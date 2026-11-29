@@ -403,6 +403,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/financement-formation-ia-opco.json",
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
@@ -4913,6 +4922,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 2,
+      "label": "#2",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/financement-formation-ia-opco.json",
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
@@ -7707,6 +7725,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 4,
+      "label": "#4",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 5,
+      "label": "#5",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/financement-formation-ia-opco.json",
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
@@ -10192,6 +10246,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 3,
+      "label": "Les sept exports qui couvrent l'essentiel d'une PME industrielle",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/financement-formation-ia-opco.json",
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
@@ -12207,6 +12271,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 9,
+      "label": "Questions fréquentes sur les exports ERP pour l'IA",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/financement-formation-ia-opco.json",
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
@@ -14096,6 +14169,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 10,
+      "label": "Faites se rejoindre vos exports avant le premier rapport.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/financement-formation-ia-opco.json",
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
@@ -15947,6 +16029,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/devis-automatise",
       "index": 0,
       "label": "Devis automatisé : la méthode pas à pas, quel que soit l'outil",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 0,
+      "label": "Exports ERP pour un assistant IA : lesquels, sous quel format, où les déposer",
       "background": "paper"
     },
     {
@@ -18802,6 +18893,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/devis-automatise",
       "index": 4,
       "label": "Automatiser un devis en six étapes",
+      "background": "paper-3"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/exports-erp-assistant-ia.json",
+      "slug": "exports-erp-assistant-ia",
+      "route": "/ressources/guides/exports-erp-assistant-ia",
+      "index": 6,
+      "label": "Mettre en place les exports en cinq étapes",
       "background": "paper-3"
     },
     {

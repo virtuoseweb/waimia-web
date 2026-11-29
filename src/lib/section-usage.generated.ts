@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 60,
+    "count": 61,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -66,6 +66,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -629,7 +630,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 103,
+    "count": 104,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -701,6 +702,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -779,7 +781,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 426,
+    "count": 430,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -846,6 +848,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -932,7 +935,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 159,
+    "count": 160,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -983,6 +986,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -1102,7 +1106,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 168,
+    "count": 169,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1185,6 +1189,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -1332,7 +1337,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 167,
+    "count": 168,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1416,6 +1421,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -1626,7 +1632,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 123,
+    "count": 124,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1703,6 +1709,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -2101,7 +2108,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 71,
+    "count": 72,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2147,6 +2154,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-tpe",
       "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/hermes-agent",

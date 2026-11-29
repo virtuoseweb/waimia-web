@@ -10164,6 +10164,72 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/exports-erp-assistant-ia",
+    "title": "Exports ERP pour un assistant IA : lesquels programmer, sous quel format, où les déposer",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/exports-erp-assistant-ia.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Exports ERP pour un assistant IA : lesquels, sous quel format, où les déposer",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les sept exports qui couvrent l'essentiel d'une PME industrielle",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Mettre en place les exports en cinq étapes",
+        "background": "paper-3"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur les exports ERP pour l'IA",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Faites se rejoindre vos exports avant le premier rapport.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/financement-formation-ia-opco",
     "title": "Financer une formation IA en entreprise : guide OPCO",
     "group": "ressources",
@@ -12336,6 +12402,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/analyser-avis-clients-ia-rgpd",
+    "title": "Analyser ses avis clients avec l'IA sans enfreindre le RGPD",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/analyser-avis-clients-ia-rgpd.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/apparaitre-dans-chatgpt-pme",
     "title": "Apparaître dans ChatGPT : ce qu'une PME contrôle, et ce qu'elle ne contrôle pas",
     "group": "blog",
@@ -12512,6 +12587,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/chatgpt-shopping-e-commerce.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/claude-artefacts-applications-bureau",
+    "title": "Artefacts Claude installés comme applications Mac et Windows : les réglages à décider en PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-artefacts-applications-bureau.json",
     "editable": false,
     "sections": []
   },
@@ -13038,6 +13122,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/ia-zendesk-intercom-vs-assistant",
+    "title": "IA de Zendesk ou d'Intercom, ou ChatGPT et Claude branchés : que choisir pour le SAV",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/ia-zendesk-intercom-vs-assistant.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/installer-hermes-agent-premier-agent",
     "title": "Installer Hermes Agent : un premier agent, pas à pas et prudemment",
     "group": "blog",
@@ -13097,6 +13190,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/plafond-depense-api-ia.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/plugin-make-claude",
+    "title": "Plugin Make pour Claude : ce qu'il peut faire dans votre compte, et les autorisations à donner en PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/plugin-make-claude.json",
     "editable": false,
     "sections": []
   },
@@ -14263,6 +14365,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
@@ -14310,6 +14413,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/ai-act-pme-utilisatrice-ia",
       "/blog/ai-caiq-questionnaire-ia",
       "/blog/ai-mode-google-ai-overviews-pme",
+      "/blog/analyser-avis-clients-ia-rgpd",
       "/blog/apparaitre-dans-chatgpt-pme",
       "/blog/application-metier-exemples-pme",
       "/blog/applications-internes-build-vs-buy-pme",
@@ -14330,6 +14434,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/chatgpt-dots-regles-personnalisees-approbations",
       "/blog/chatgpt-pro-ou-business-petite-equipe",
       "/blog/chatgpt-shopping-e-commerce",
+      "/blog/claude-artefacts-applications-bureau",
       "/blog/claude-chatgpt-mistral-offres-equipe",
       "/blog/claude-code-skills",
       "/blog/claude-cowork-windows",
@@ -14388,6 +14493,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/ia-reponse-appel-offres-pme",
       "/blog/ia-rh-pme",
       "/blog/ia-sav-pme",
+      "/blog/ia-zendesk-intercom-vs-assistant",
       "/blog/installer-hermes-agent-premier-agent",
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/logiciel-seo-ia-pme",
@@ -14395,6 +14501,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/n8n-c-est-quoi",
       "/blog/openclaw-2-0-migration-changements",
       "/blog/plafond-depense-api-ia",
+      "/blog/plugin-make-claude",
       "/blog/poc-ou-mvp-differences-pme",
       "/blog/questionnaire-securite-ia",
       "/blog/refonte-site-seo-sans-perdre-trafic",

@@ -3099,15 +3099,19 @@
       "requeteCible": "ia zendesk ou chatgpt service client",
       "intention": "Choisir entre le module d'IA vendu par l'outil de tickets et un assistant généraliste branché dessus.",
       "urlCible": "/blog/ia-zendesk-intercom-vs-assistant",
-      "angle": "Comparer, sur les pages des éditeurs lues le jour même, les modules d'IA de Zendesk et d'Intercom avec ChatGPT Business et Claude Team branchés sur le même outil : prix, ce qui part au client, contrôle humain, données. Aucun gain inventé.",
+      "angle": "Lecture du 28 novembre 2026 : les premiers résultats (eesel.ai, Botpress, Impli, HubSpot) comparent des éditeurs ou listent des outils, aucun ne confronte la définition facturée de la « résolution » chez Zendesk (vérifiée par un modèle, paliers depuis le 18 mai 2026) et chez Intercom (résolution supposée facturée, transfert de procédure facturé), ni les assistants branchés (plugin Zendesk de ChatGPT, connecteur Intercom de Claude en lecture seule, Zendesk Bridge en accès anticipé). Comparatif avec tableau, exemple illustratif chiffré aux prix publics et verdict par cas.",
       "sourcesALire": [
-        "Pages de prix et d'aide de Zendesk et Intercom sur leurs modules d'IA, lues le jour de la rédaction",
-        "https://help.openai.com/en/articles/20001512-using-zendesk-in-chatgpt-and-codex",
-        "https://claude.com/connectors/intercom"
+        "https://www.intercom.com/fr-fr/pricing (lu le 28 novembre 2026)",
+        "https://www.intercom.com/help/en/articles/8205718-fin-ai-agent-outcomes (lu le 28 novembre 2026)",
+        "https://www.zendesk.com/pricing/ (lu le 28 novembre 2026)",
+        "https://support.zendesk.com/hc/en-us/articles/9570369117338-About-automated-resolution-tiers (lu le 28 novembre 2026)",
+        "https://support.zendesk.com/hc/en-us/articles/11400026079130-Connecting-external-AI-agents-to-the-Zendesk-MCP-server-or-Zendesk-AI-agents-EAP (lu le 28 novembre 2026)",
+        "https://help.openai.com/en/articles/20001512-using-zendesk-in-chatgpt-and-codex (lu le 28 novembre 2026)",
+        "https://claude.com/connectors/intercom (lu le 28 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "planifié",
-      "pr": null,
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/32238414d140885cd9ebbe33e8ebdae736e7346b",
       "mesureAttendue": "Page indexée à la collecte suivante ; impressions sur la requête cible.",
       "resultat": null,
       "origine": "Relecture sceptique du 30 octobre 2026 de /blog/ia-sav-pme : la vraie alternative d'une PME équipée (le module IA de son outil de tickets) n'est comparée par aucune page lue ce jour (HubSpot, Aircall, Supportbench, Kayro). Volume non mesuré."
@@ -3542,15 +3546,22 @@
       "requeteCible": "analyser avis clients ia",
       "intention": "Comprendre une règle ou un dispositif et décider quoi faire lundi.",
       "urlCible": "/blog/analyser-avis-clients-ia-rgpd",
-      "angle": "Procédure : données à retirer, offre d'équipe sans entraînement, base légale, durée de conservation ; recommandations de la CNIL à lire le jour de la rédaction.",
+      "angle": "Recherche du 26 novembre 2026 : les premiers résultats (involve.me, yotpo, tensoria, dixie.consulting, ai-prompt.fr, ewolis.fr, pmeai.ca) donnent méthode et consignes ; aucun ne dit que l’export Google Business Profile embarque nom et photo de l’auteur, que retirer le nom reste une pseudonymisation (RGPD applicable), ni l’article 14. Apporté : tableau champ par champ, procédure en 8 étapes (nettoyage avant envoi, bouton de retour d’avis à couper chez Anthropic), consigne avec liste « à nettoyer », refus du classement par salarié, avis des concurrents au regard de la fiche CNIL sur le moissonnage.",
       "sourcesALire": [
-        "https://tensoria.fr/blog/analyser-avis-clients-avec-ia",
-        "Recommandations de la CNIL, à lire le jour de la rédaction"
+        "https://tensoria.fr/blog/analyser-avis-clients-avec-ia (lu le 26 novembre 2026)",
+        "https://www.involve.me/fr/blog/analyser-avis-clients-en-5-minutes (lu le 26 novembre 2026)",
+        "https://www.yotpo.com/fr/blog/avis-sur-lia-comment-analyser-les-retours-clients-pour-favoriser-la-croissance/ (lu le 26 novembre 2026)",
+        "https://www.dixie.consulting/article/analyser-avis-clients-ia-pme (lu le 26 novembre 2026)",
+        "https://ai-prompt.fr/prompts-ia-analyser-avis-clients (lu le 26 novembre 2026)",
+        "https://ewolis.fr/cas-usage-ia/analyser-des-avis-clients/ (lu le 26 novembre 2026)",
+        "https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/agents-conversationnels-et-assistants-virtuels-1 (lu le 26 novembre 2026)",
+        "https://www.cnil.fr/fr/focus-interet-legitime-collecte-par-moissonnage (lu le 26 novembre 2026)",
+        "https://developers.google.com/my-business/reference/rest/v4/accounts.locations.reviews (lu le 26 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/e51b757cda561db4b0d5e18407ab2cb75a45e944",
+      "mesureAttendue": "/blog/analyser-avis-clients-ia-rgpd, requête « analyser avis clients ia » : 0 impression au 26 novembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2026-W50.",
       "resultat": null,
       "origine": "Page Tensoria lue le 6 novembre 2026 (publiée le 19 juin 2026) : méthode d'analyse des avis par IA sans un mot sur le RGPD ni le transfert des avis vers une API. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -3744,7 +3755,7 @@
       "sourcesALire": [
         "Premiers résultats de « claude pme », « guide claude pme », « diagnostic claude pme »"
       ],
-      "semainePrevue": "2026-W48",
+      "semainePrevue": "2026-W49",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "/ressources/guides/claude-pme : « claude pme » position 17 (25 impressions), « diagnostic claude pme » position 9,3 (21), « guide claude pme » position 15,6 (18) sur 28 jours à la collecte du 8 novembre 2026. Attendu : « claude pme » sous 10. À juger à partir de 2026-W51.",
@@ -4087,15 +4098,19 @@
       "requeteCible": "export erp ia",
       "intention": "Savoir quels exports programmer depuis un ERP sans connecteur pour qu'un assistant IA travaille sur des données fiables.",
       "urlCible": "/ressources/guides/exports-erp-assistant-ia",
-      "angle": "Toutes les pages lues le 15 novembre 2026 sur Claude for Manufacturing répètent qu'il suffit de déposer des exports dans Microsoft 365, aucune ne dit lesquels, sous quel nom, à quelle fréquence, ni comment vérifier les jointures (code article, ordre de fabrication). Guide de procédure, sans offre nouvelle ; à confronter à la documentation des ERP courants lue le jour même.",
+      "angle": "Recherche du 29 novembre 2026 : les premiers résultats (the-intelligence-academy.com, dasolo.ai, coupler.io, solutions-numeriques.com, plantemoran.com, frenchweb.fr) et les concurrents (tensoria.fr, claudin.tech) parlent de qualité et de gouvernance des données sans dire quels exports programmer, sous quel format ni comment contrôler les jointures. Le guide donne les sept exports avec colonnes, clés et rythmes, sept règles de format (identifiants en texte, unités, fuseau, signe), le nommage et le dossier selon l'outil (limites de fichiers de Claude et ChatGPT), et l'ordre du contrôle des jointures tiré de la documentation data-consolidate d'Anthropic.",
       "sourcesALire": [
-        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md (lu le 15 novembre 2026)",
-        "Documentation d'export programmé des ERP cités (à lire)"
+        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md (lu le 29 novembre 2026)",
+        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/join-keys.md (lu le 29 novembre 2026)",
+        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/mismatch-classes.md (lu le 29 novembre 2026)",
+        "https://support.claude.com/en/articles/8241126-upload-files-to-claude (lu le 29 novembre 2026)",
+        "https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt (lu le 29 novembre 2026)",
+        "https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions (lu le 29 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/exports-erp-assistant-ia, requête « export erp ia » : 0 impression au 29 novembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2026-W50.",
       "resultat": null,
       "origine": "Recherche du 15 novembre 2026 pour idee-claude-for-manufacturing-pme-industrielle : logistiqueformation.fr, unite.ai/fr, pasqualepillitteri.it, dev.to/epifive renvoient tous aux exports sans les décrire."
     },
@@ -4493,6 +4508,69 @@
       "mesureAttendue": "Impressions de /blog/risques-claude-pme sur 28 jours à la collecte du 30 novembre 2026 (valeur de départ) ; pas de baisse attendue à 2026-W50.",
       "resultat": null,
       "origine": "Notes de version de la Claude Platform du 23 novembre 2026 et billet claude.com du même jour, lus pendant la veille du 24 novembre 2026."
+    },
+    {
+      "id": "actu-2026-11-25-artefacts-applications",
+      "type": "article",
+      "titreProvisoire": "Installer un artefact Claude comme application : les réglages à décider en PME",
+      "requeteCible": "claude artefact application mac windows",
+      "intention": "Savoir ce que fait « Installer comme application », ce qu'une application peut faire sur un poste, et quels réglages poser en Team ou Enterprise.",
+      "urlCible": "/blog/claude-artefacts-applications-bureau",
+      "angle": "Actualité (runbook 4.0). Recherche du 25 novembre 2026 : les pages françaises lues (unite.ai/fr, iphonesoft.fr, aialternativeto.com/fr, briefia.fr, mindaimedia.com) résument l'annonce (fenêtre, icône, notifications, trois niveaux d'autorisation, toutes offres) ; aucune ne donne les défauts Team et Enterprise réglage par réglage, l'absence de trace des installations et des actions sur le poste dans l'API de conformité, la rétention zéro qui ne couvre pas ces applications, les comptes personnels qui échappent aux réglages d'organisation, les clés MDM, ni une règle sur les éditeurs des artefacts partagés. Aucun concurrent de competitors.json n'a de page sur le sujet.",
+      "sourcesALire": [
+        "https://claude.com/resources/articles/install-as-app (lu le 25 novembre 2026)",
+        "https://support.claude.com/fr/articles/18516354-installer-un-artefact-en-tant-qu-application (lu le 25 novembre 2026)",
+        "https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans (lu le 25 novembre 2026)"
+      ],
+      "semainePrevue": "2026-W48",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/04a592ee84e854e7049ae15dfc8b6b2fea7b1b4e",
+      "mesureAttendue": "Page indexée deux collectes après la mise en production ; premières impressions sur « claude artefact application ». À juger à partir de 2026-W50.",
+      "resultat": null,
+      "origine": "Veille du 25 novembre 2026 : claude.com/blog (« Turn artifacts into Mac and Windows apps », 24 novembre 2026), fonctionnalité nouvelle d'Anthropic, absente de src/content."
+    },
+    {
+      "id": "actu-2026-11-27-plugin-make-claude",
+      "type": "article",
+      "titreProvisoire": "Plugin Make pour Claude : les autorisations à donner en PME",
+      "requeteCible": "plugin make claude",
+      "intention": "Savoir ce que le plugin Make permet à Claude de faire dans un compte Make, ce qu’il coûte et quelles autorisations donner à qui.",
+      "urlCible": "/blog/plugin-make-claude",
+      "angle": "Actualité (runbook 4.0). Recherche du 27 novembre 2026 : l’annonce de Make, skills.make.com et les guides tiers lus (tooltrim.com, flowpaja.com, hayka-pacha.io, eseospace.com, nex-automations.com, morelime2.com en extraits) décrivent l’installation, les scopes et les délais. Aucun ne liste les outils de suppression exposés, ne chiffre la consommation de crédits d’un scénario planifié créé en conversation (déclencheur facturé même à vide), ne répartit les droits par rôle entre plugin, connecteur en lancement seul et boîte à outils MCP, ni ne signale l’échéance du 30 novembre pour les plugins en Team et Enterprise. Aucun concurrent de competitors.json n’a de page sur le sujet.",
+      "sourcesALire": [
+        "https://community.make.com/t/feature-spotlight-make-plugin-for-claude/120623 (lu le 27 novembre 2026)",
+        "https://skills.make.com/ (lu le 27 novembre 2026)",
+        "https://help.make.com/make-mcp-server (lu le 27 novembre 2026)",
+        "https://developers.make.com/mcp-server (lu le 27 novembre 2026)",
+        "https://help.make.com/how-features-use-credits (lu le 27 novembre 2026)",
+        "https://support.claude.com/fr/articles/17740565-gerez-les-plugins-les-competences-et-les-connecteurs-a-partir-d-une-seule-page-plugins (lu le 27 novembre 2026)"
+      ],
+      "semainePrevue": "2026-W48",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/cf24de69f990c6f4648ab4ef3f7a602c0a0663ad",
+      "mesureAttendue": "Page indexée deux collectes après la mise en production ; premières impressions sur « plugin make claude ». À juger à partir de 2026-W50.",
+      "resultat": null,
+      "origine": "Veille du 27 novembre 2026 : flux Make Community · News (« Feature Spotlight: Make Plugin for Claude », 26 novembre 2026), fonctionnalité nouvelle de Make, absente de src/content."
+    },
+    {
+      "id": "w48-revision-mcp-skills-tasks",
+      "type": "révision",
+      "titreProvisoire": "Guide MCP : skills livrés par les serveurs, Tasks, Elicitation et File Uploads",
+      "requeteCible": "mcp claude",
+      "intention": "Savoir ce qui change pour une PME quand un serveur MCP peut livrer ses propres consignes, travailler longtemps et demander une confirmation.",
+      "urlCible": "/ressources/guides/mcp-claude",
+      "angle": "Règle 4.1-4 : l'annonce du 24 novembre 2026 rend le guide incomplet (il ne connaissait que les outils, ressources et modèles de consigne). Section ajoutée : tableau des quatre capacités avec statut par offre, conseil sur les actions irréversibles (Elicitation), interdiction des mots de passe en formulaire (spécification), vigilance sur les skills livrés par un serveur. Choisi plutôt qu'une seconde actualité : l'annonce vise d'abord les éditeurs de serveurs, et le guide MCP est la page qui porte la requête.",
+      "sourcesALire": [
+        "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more (lu le 25 novembre 2026)",
+        "https://code.claude.com/docs/en/skills (lu le 25 novembre 2026)",
+        "https://modelcontextprotocol.io/specification/2026-07-28/client/elicitation (lu le 25 novembre 2026)"
+      ],
+      "semainePrevue": "2026-W48",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/04a592ee84e854e7049ae15dfc8b6b2fea7b1b4e",
+      "mesureAttendue": "Impressions de /ressources/guides/mcp-claude sur 28 jours à la collecte du 30 novembre 2026 (valeur de départ) ; pas de baisse attendue à 2026-W50.",
+      "resultat": null,
+      "origine": "Veille du 25 novembre 2026 : claude.com/blog (« MCP servers can now ship skills, run tasks, and more with Claude », 24 novembre 2026)."
     }
   ]
 }
