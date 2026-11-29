@@ -275,6 +275,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/tableau-de-bord-direction': { label_fr: 'Tableau de bord de direction', label_en: 'Management dashboard', kind: 'service', topics: ['donnees'] },
   '/services/centralisation-donnees': { label_fr: 'Centralisation des données', label_en: 'Data centralisation', kind: 'service', topics: ['donnees'] },
   '/services/reporting-automatise': { label_fr: 'Reporting automatisé', label_en: 'Automated reporting', kind: 'service', topics: ['donnees'] },
+  '/ressources/guides/exports-erp-assistant-ia': { label_fr: "Exports ERP pour un assistant IA", label_en: 'ERP exports for an AI assistant', kind: 'guide', topics: ['donnees', 'claude'] },
   '/blog/tableau-de-bord-pme-quelles-donnees-suivre': { label_fr: 'Tableau de bord : quelles données suivre', label_en: 'Dashboard: which data to track', kind: 'article', topics: ['donnees'] },
   '/cas-usages/centraliser-donnees': { label_fr: 'Centraliser données et reporting', label_en: 'Centralise your data', kind: 'cas-usage', topics: ['donnees'] },
 

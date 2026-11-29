@@ -10154,6 +10154,72 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/exports-erp-assistant-ia",
+    "title": "Exports ERP pour un assistant IA : lesquels programmer, sous quel format, où les déposer",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/exports-erp-assistant-ia.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Exports ERP pour un assistant IA : lesquels, sous quel format, où les déposer",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les sept exports qui couvrent l'essentiel d'une PME industrielle",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Mettre en place les exports en cinq étapes",
+        "background": "paper-3"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur les exports ERP pour l'IA",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Faites se rejoindre vos exports avant le premier rapport.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/financement-formation-ia-opco",
     "title": "Financer une formation IA en entreprise : guide OPCO",
     "group": "ressources",
@@ -14260,6 +14326,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
       "/ressources/guides/devis-automatise",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",

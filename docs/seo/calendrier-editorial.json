@@ -3755,7 +3755,7 @@
       "sourcesALire": [
         "Premiers résultats de « claude pme », « guide claude pme », « diagnostic claude pme »"
       ],
-      "semainePrevue": "2026-W48",
+      "semainePrevue": "2026-W49",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "/ressources/guides/claude-pme : « claude pme » position 17 (25 impressions), « diagnostic claude pme » position 9,3 (21), « guide claude pme » position 15,6 (18) sur 28 jours à la collecte du 8 novembre 2026. Attendu : « claude pme » sous 10. À juger à partir de 2026-W51.",
@@ -4098,15 +4098,19 @@
       "requeteCible": "export erp ia",
       "intention": "Savoir quels exports programmer depuis un ERP sans connecteur pour qu'un assistant IA travaille sur des données fiables.",
       "urlCible": "/ressources/guides/exports-erp-assistant-ia",
-      "angle": "Toutes les pages lues le 15 novembre 2026 sur Claude for Manufacturing répètent qu'il suffit de déposer des exports dans Microsoft 365, aucune ne dit lesquels, sous quel nom, à quelle fréquence, ni comment vérifier les jointures (code article, ordre de fabrication). Guide de procédure, sans offre nouvelle ; à confronter à la documentation des ERP courants lue le jour même.",
+      "angle": "Recherche du 29 novembre 2026 : les premiers résultats (the-intelligence-academy.com, dasolo.ai, coupler.io, solutions-numeriques.com, plantemoran.com, frenchweb.fr) et les concurrents (tensoria.fr, claudin.tech) parlent de qualité et de gouvernance des données sans dire quels exports programmer, sous quel format ni comment contrôler les jointures. Le guide donne les sept exports avec colonnes, clés et rythmes, sept règles de format (identifiants en texte, unités, fuseau, signe), le nommage et le dossier selon l'outil (limites de fichiers de Claude et ChatGPT), et l'ordre du contrôle des jointures tiré de la documentation data-consolidate d'Anthropic.",
       "sourcesALire": [
-        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md (lu le 15 novembre 2026)",
-        "Documentation d'export programmé des ERP cités (à lire)"
+        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md (lu le 29 novembre 2026)",
+        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/join-keys.md (lu le 29 novembre 2026)",
+        "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/mismatch-classes.md (lu le 29 novembre 2026)",
+        "https://support.claude.com/en/articles/8241126-upload-files-to-claude (lu le 29 novembre 2026)",
+        "https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt (lu le 29 novembre 2026)",
+        "https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions (lu le 29 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/exports-erp-assistant-ia, requête « export erp ia » : 0 impression au 29 novembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2026-W50.",
       "resultat": null,
       "origine": "Recherche du 15 novembre 2026 pour idee-claude-for-manufacturing-pme-industrielle : logistiqueformation.fr, unite.ai/fr, pasqualepillitteri.it, dev.to/epifive renvoient tous aux exports sans les décrire."
     },
