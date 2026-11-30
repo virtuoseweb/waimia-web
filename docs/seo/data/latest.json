@@ -1,116 +1,116 @@
 {
-  "week": "2026-W48",
-  "generatedAt": "2026-11-28T06:44:35.387Z",
-  "dataDir": "docs/seo/data/2026-W48/",
+  "week": "2026-W49",
+  "generatedAt": "2026-11-30T01:21:41.317Z",
+  "dataDir": "docs/seo/data/2026-W49/",
   "steps": {
     "gsc-performance": {
       "status": "ok",
-      "durationMs": 1254
+      "durationMs": 2419
     },
     "gsc-index": {
       "status": "ok",
-      "durationMs": 482759
+      "durationMs": 483667
     },
     "gsc-news": {
       "status": "ok",
-      "durationMs": 1324
+      "durationMs": 2878
     },
     "gsc-sitemap": {
       "status": "ok",
-      "durationMs": 243
+      "durationMs": 665
     },
     "indexnow": {
       "status": "ok",
-      "durationMs": 186
+      "durationMs": 361
     },
     "indexing-api": {
       "status": "ok",
-      "durationMs": 41350
+      "durationMs": 2959
     },
     "brave-queue": {
       "status": "ok",
-      "durationMs": 113
+      "durationMs": 88
     },
     "feeds": {
       "status": "ok",
-      "durationMs": 2988
+      "durationMs": 3237
     },
     "competitors": {
       "status": "ok",
-      "durationMs": 9677
+      "durationMs": 10735
     }
   },
   "gscConfigured": true,
   "performance": {
     "periods": {
       "last7": {
-        "startDate": "2026-11-19",
-        "endDate": "2026-11-25"
+        "startDate": "2026-11-21",
+        "endDate": "2026-11-27"
       },
       "previous7": {
-        "startDate": "2026-11-12",
-        "endDate": "2026-11-18"
+        "startDate": "2026-11-14",
+        "endDate": "2026-11-20"
       },
       "last28": {
-        "startDate": "2026-10-29",
-        "endDate": "2026-11-25"
+        "startDate": "2026-10-31",
+        "endDate": "2026-11-27"
       },
       "previous28": {
-        "startDate": "2026-10-01",
-        "endDate": "2026-10-28"
+        "startDate": "2026-10-03",
+        "endDate": "2026-10-30"
       }
     },
     "kpi": {
       "last7": {
         "clicks": {
-          "current": 18,
-          "previous": 13,
-          "delta": 5,
-          "pct": 38.5
+          "current": 24,
+          "previous": 11,
+          "delta": 13,
+          "pct": 118.2
         },
         "impressions": {
-          "current": 4008,
-          "previous": 4008,
-          "delta": 0,
-          "pct": 0
+          "current": 3863,
+          "previous": 4019,
+          "delta": -156,
+          "pct": -3.9
         },
         "ctr": {
-          "current": 0.0045,
-          "previous": 0.0032,
-          "delta": 0.0013,
-          "pct": 40.6
+          "current": 0.0062,
+          "previous": 0.0027,
+          "delta": 0.0035,
+          "pct": 129.6
         },
         "position": {
-          "current": 29,
-          "previous": 28.5,
-          "delta": 0.5,
-          "pct": 1.8
+          "current": 28.5,
+          "previous": 28.4,
+          "delta": 0.1,
+          "pct": 0.4
         }
       },
       "last28": {
         "clicks": {
-          "current": 62,
-          "previous": 35,
-          "delta": 27,
-          "pct": 77.1
+          "current": 63,
+          "previous": 44,
+          "delta": 19,
+          "pct": 43.2
         },
         "impressions": {
-          "current": 15385,
-          "previous": 7241,
-          "delta": 8144,
-          "pct": 112.5
+          "current": 15472,
+          "previous": 8064,
+          "delta": 7408,
+          "pct": 91.9
         },
         "ctr": {
-          "current": 0.004,
-          "previous": 0.0048,
-          "delta": -0.0008,
-          "pct": -16.7
+          "current": 0.0041,
+          "previous": 0.0055,
+          "delta": -0.0014,
+          "pct": -25.5
         },
         "position": {
           "current": 30.3,
-          "previous": 31.1,
-          "delta": -0.8,
-          "pct": -2.6
+          "previous": 30.6,
+          "delta": -0.3,
+          "pct": -1
         }
       }
     },
@@ -126,24 +126,24 @@
       {
         "query": "application métier personnalisée",
         "path": "/blog/application-metier-exemples-pme",
-        "position": 18.8,
-        "impressions": 47,
+        "position": 18.5,
+        "impressions": 44,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "agence spécialisée en automatisation make à toulouse",
+        "path": "/implantations/toulouse",
+        "position": 20,
+        "impressions": 28,
         "clicks": 0,
         "ctr": 0
       },
       {
         "query": "sprinkable",
         "path": "/cas-clients/sprinkable-airess",
-        "position": 9.8,
-        "impressions": 26,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
-        "query": "utiliser claude pme",
-        "path": "/ressources/guides/claude-pme",
-        "position": 18.3,
-        "impressions": 25,
+        "position": 10.1,
+        "impressions": 23,
         "clicks": 0,
         "ctr": 0
       },
@@ -156,10 +156,34 @@
         "ctr": 0
       },
       {
+        "query": "utiliser claude pme",
+        "path": "/ressources/guides/claude-pme",
+        "position": 18.5,
+        "impressions": 23,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
         "query": "application métier def",
         "path": "/blog/application-metier-exemples-pme",
-        "position": 19.7,
-        "impressions": 21,
+        "position": 19.8,
+        "impressions": 22,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "diagnostic claude pme",
+        "path": "/ressources/comparatifs/claude-vs-chatgpt-pme",
+        "position": 20,
+        "impressions": 20,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "comment utiliser openclaw comme éditeur de contenu ia pour wordpress",
+        "path": "/services/integration-openclaw",
+        "position": 8.7,
+        "impressions": 19,
         "clicks": 0,
         "ctr": 0
       },
@@ -172,26 +196,10 @@
         "ctr": 0
       },
       {
-        "query": "comment utiliser openclaw comme éditeur de contenu ia pour wordpress",
-        "path": "/services/integration-openclaw",
-        "position": 8.6,
+        "query": "automatisation vocale par ia pour les entreprises marseille fr fr",
+        "path": "/implantations/marseille",
+        "position": 9.4,
         "impressions": 18,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
-        "query": "claude pme",
-        "path": "/ressources/guides/claude-pme",
-        "position": 14.3,
-        "impressions": 18,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
-        "query": "diagnostic claude pme",
-        "path": "/ressources/guides/claude-pme",
-        "position": 8.9,
-        "impressions": 17,
         "clicks": 0,
         "ctr": 0
       },
@@ -204,9 +212,17 @@
         "ctr": 0
       },
       {
-        "query": "automatisation vocale par ia pour les entreprises marseille fr fr",
-        "path": "/implantations/marseille",
-        "position": 9.6,
+        "query": "diagnostic claude pme",
+        "path": "/ressources/guides/claude-pme",
+        "position": 8.8,
+        "impressions": 16,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "claude pme",
+        "path": "/ressources/guides/claude-pme",
+        "position": 14.8,
         "impressions": 16,
         "clicks": 0,
         "ctr": 0
@@ -220,9 +236,9 @@
         "ctr": 0
       },
       {
-        "query": "claude pro team",
-        "path": "/blog/claude-pro-vs-team",
-        "position": 8.3,
+        "query": "agence intégration claude",
+        "path": "/services/integration-claude",
+        "position": 8.5,
         "impressions": 15,
         "clicks": 0,
         "ctr": 0
@@ -236,6 +252,22 @@
         "ctr": 0
       },
       {
+        "query": "claude team vs pro",
+        "path": "/blog/claude-pro-vs-team",
+        "position": 8.5,
+        "impressions": 13,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "guide claude pme",
+        "path": "/ressources/guides/claude-pme",
+        "position": 11.3,
+        "impressions": 13,
+        "clicks": 1,
+        "ctr": 0.0769
+      },
+      {
         "query": "plateforme application metier",
         "path": "/blog/application-metier-exemples-pme",
         "position": 14.4,
@@ -244,42 +276,26 @@
         "ctr": 0
       },
       {
-        "query": "claude team vs pro",
+        "query": "claude pro vs team",
         "path": "/blog/claude-pro-vs-team",
-        "position": 8.4,
+        "position": 8.2,
+        "impressions": 12,
+        "clicks": 1,
+        "ctr": 0.0833
+      },
+      {
+        "query": "claude pro team",
+        "path": "/blog/claude-pro-vs-team",
+        "position": 8.6,
         "impressions": 12,
         "clicks": 0,
         "ctr": 0
       },
       {
-        "query": "claude pro vs team",
-        "path": "/blog/claude-pro-vs-team",
-        "position": 8.4,
-        "impressions": 11,
-        "clicks": 1,
-        "ctr": 0.0909
-      },
-      {
-        "query": "agence intégration claude",
-        "path": "/services/integration-claude",
-        "position": 10.2,
-        "impressions": 11,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
-        "query": "bonnes pratiques claude pme",
-        "path": "/ressources/guides/claude-pme",
-        "position": 11.5,
-        "impressions": 11,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
-        "query": "guide claude pme",
-        "path": "/ressources/guides/claude-pme",
-        "position": 12.1,
-        "impressions": 11,
+        "query": "qu'est ce qu'une application métier",
+        "path": "/blog/application-metier-exemples-pme",
+        "position": 16.3,
+        "impressions": 12,
         "clicks": 0,
         "ctr": 0
       },
@@ -308,9 +324,9 @@
         "ctr": 0
       },
       {
-        "query": "claude max entreprise",
-        "path": "/blog/claude-max-pme",
-        "position": 9.2,
+        "query": "bonnes pratiques claude pme",
+        "path": "/ressources/guides/claude-pme",
+        "position": 10.6,
         "impressions": 10,
         "clicks": 0,
         "ctr": 0
@@ -324,14 +340,6 @@
         "ctr": 0
       },
       {
-        "query": "claude team",
-        "path": "/blog/claude-pro-vs-team",
-        "position": 13.5,
-        "impressions": 10,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
         "query": "sensibilisation claude pme",
         "path": "/ressources/guides/claude-pme",
         "position": 14.7,
@@ -340,33 +348,17 @@
         "ctr": 0
       },
       {
-        "query": "qu'est ce qu'une application métier",
-        "path": "/blog/application-metier-exemples-pme",
-        "position": 15.9,
-        "impressions": 10,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
-        "query": "claude pour pme",
-        "path": "/ressources/guides/claude-pme",
-        "position": 17.4,
-        "impressions": 10,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
         "query": "ia pme statistiques 2026",
         "path": "/blog/ia-pme-guide-complet-2026",
-        "position": 10.4,
+        "position": 11.3,
         "impressions": 9,
         "clicks": 0,
         "ctr": 0
       },
       {
-        "query": "automatiser demandes de devis pme",
-        "path": "/ressources/guides/devis-automatise",
-        "position": 10.7,
+        "query": "claude team",
+        "path": "/blog/claude-pro-vs-team",
+        "position": 11.9,
         "impressions": 9,
         "clicks": 0,
         "ctr": 0
@@ -374,7 +366,7 @@
       {
         "query": "devis automatismes",
         "path": "/ressources/guides/devis-automatise",
-        "position": 13.2,
+        "position": 15,
         "impressions": 9,
         "clicks": 0,
         "ctr": 0
@@ -396,25 +388,9 @@
         "ctr": 0
       },
       {
-        "query": "base de connaissance ia",
-        "path": "/services/base-de-connaissance-ia",
-        "position": 16.7,
-        "impressions": 9,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
         "query": "application metier c'est quoi",
         "path": "/blog/application-metier-exemples-pme",
         "position": 18.2,
-        "impressions": 9,
-        "clicks": 0,
-        "ctr": 0
-      },
-      {
-        "query": "une application métier",
-        "path": "/blog/application-metier-exemples-pme",
-        "position": 19.3,
         "impressions": 9,
         "clicks": 0,
         "ctr": 0
@@ -428,9 +404,33 @@
         "ctr": 0
       },
       {
+        "query": "logiciel d'automatisation des questionnaires de sécurité",
+        "path": "/blog/questionnaire-securite-ia",
+        "position": 12.9,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
         "query": "question de securité",
         "path": "/blog/questionnaire-securite-ia",
         "position": 14.4,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "base de connaissance ia",
+        "path": "/services/base-de-connaissance-ia",
+        "position": 16.4,
+        "impressions": 8,
+        "clicks": 0,
+        "ctr": 0
+      },
+      {
+        "query": "rapport traitement factures fournisseurs",
+        "path": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+        "position": 16.9,
         "impressions": 8,
         "clicks": 0,
         "ctr": 0
@@ -439,81 +439,81 @@
     "lowCtrPages": [
       {
         "clicks": 0,
-        "impressions": 3581,
+        "impressions": 3559,
         "ctr": 0,
-        "position": 30.2,
+        "position": 30.1,
         "expectedCtr": 0.004,
         "path": "/blog/application-metier-exemples-pme"
       },
       {
-        "clicks": 1,
-        "impressions": 1071,
-        "ctr": 0.0009,
-        "position": 36,
+        "clicks": 2,
+        "impressions": 1061,
+        "ctr": 0.0019,
+        "position": 35.3,
         "expectedCtr": 0.004,
         "path": "/ressources/guides/automatisation-factures-fournisseurs-pme"
       },
       {
         "clicks": 0,
-        "impressions": 835,
+        "impressions": 847,
         "ctr": 0,
-        "position": 34.8,
+        "position": 34.9,
         "expectedCtr": 0.004,
         "path": "/services/seo-geo-contenu"
       },
       {
         "clicks": 0,
-        "impressions": 703,
+        "impressions": 682,
         "ctr": 0,
-        "position": 39.7,
+        "position": 40.3,
         "expectedCtr": 0.004,
         "path": "/implantations/toulouse"
       },
       {
         "clicks": 0,
-        "impressions": 437,
+        "impressions": 426,
         "ctr": 0,
-        "position": 53.3,
+        "position": 54.9,
         "expectedCtr": 0.004,
         "path": "/implantations/lyon"
       },
       {
         "clicks": 0,
-        "impressions": 402,
+        "impressions": 404,
         "ctr": 0,
-        "position": 36.3,
+        "position": 36,
         "expectedCtr": 0.004,
         "path": "/services/automatisation-n8n"
       },
       {
         "clicks": 0,
-        "impressions": 367,
+        "impressions": 381,
         "ctr": 0,
-        "position": 64.2,
+        "position": 63.5,
         "expectedCtr": 0.004,
         "path": "/services/agents-ia"
       },
       {
         "clicks": 0,
-        "impressions": 336,
+        "impressions": 343,
         "ctr": 0,
-        "position": 37.6,
+        "position": 36.4,
         "expectedCtr": 0.004,
         "path": "/implantations/marseille"
       },
       {
         "clicks": 0,
-        "impressions": 307,
+        "impressions": 330,
         "ctr": 0,
-        "position": 46.2,
+        "position": 46.7,
         "expectedCtr": 0.004,
         "path": "/services/agent-support-client"
       },
       {
         "clicks": 0,
-        "impressions": 289,
+        "impressions": 291,
         "ctr": 0,
-        "position": 45.4,
+        "position": 45.9,
         "expectedCtr": 0.004,
         "path": "/implantations/lille"
       },
@@ -527,193 +527,193 @@
       },
       {
         "clicks": 0,
-        "impressions": 266,
+        "impressions": 275,
         "ctr": 0,
-        "position": 15.6,
-        "expectedCtr": 0.01,
-        "path": "/ressources/comparatifs/claude-vs-chatgpt-pme"
-      },
-      {
-        "clicks": 0,
-        "impressions": 264,
-        "ctr": 0,
-        "position": 41.8,
+        "position": 40.1,
         "expectedCtr": 0.004,
         "path": "/services/automatisation-make"
       },
       {
         "clicks": 1,
-        "impressions": 262,
-        "ctr": 0.0038,
-        "position": 18.7,
+        "impressions": 271,
+        "ctr": 0.0037,
+        "position": 15,
         "expectedCtr": 0.01,
-        "path": "/blog/ai-act-pme-utilisatrice-ia"
+        "path": "/ressources/comparatifs/claude-vs-chatgpt-pme"
       },
       {
         "clicks": 0,
-        "impressions": 239,
+        "impressions": 224,
         "ctr": 0,
-        "position": 23.5,
+        "position": 23.7,
         "expectedCtr": 0.004,
         "path": "/services/base-de-connaissance-ia"
       },
       {
-        "clicks": 2,
-        "impressions": 221,
-        "ctr": 0.009,
-        "position": 6.6,
-        "expectedCtr": 0.03,
-        "path": "/blog/chatgpt-dots-europe-disponibilite"
-      },
-      {
-        "clicks": 0,
-        "impressions": 216,
-        "ctr": 0,
-        "position": 23.8,
-        "expectedCtr": 0.004,
-        "path": "/ressources/guides/devis-automatise"
-      },
-      {
         "clicks": 1,
-        "impressions": 212,
-        "ctr": 0.0047,
+        "impressions": 209,
+        "ctr": 0.0048,
         "position": 6.6,
         "expectedCtr": 0.03,
         "path": "/blog/creer-agent-ia-claude"
       },
       {
         "clicks": 0,
-        "impressions": 191,
+        "impressions": 202,
         "ctr": 0,
-        "position": 36.9,
+        "position": 24,
+        "expectedCtr": 0.004,
+        "path": "/ressources/guides/devis-automatise"
+      },
+      {
+        "clicks": 2,
+        "impressions": 199,
+        "ctr": 0.0101,
+        "position": 6.7,
+        "expectedCtr": 0.03,
+        "path": "/blog/chatgpt-dots-europe-disponibilite"
+      },
+      {
+        "clicks": 0,
+        "impressions": 186,
+        "ctr": 0,
+        "position": 36.8,
         "expectedCtr": 0.004,
         "path": "/formations/claude"
       },
       {
         "clicks": 2,
-        "impressions": 189,
-        "ctr": 0.0106,
-        "position": 8.1,
+        "impressions": 162,
+        "ctr": 0.0123,
+        "position": 8.2,
         "expectedCtr": 0.025,
         "path": "/blog/claude-code-skills"
       },
       {
-        "clicks": 3,
-        "impressions": 163,
-        "ctr": 0.0184,
-        "position": 5.9,
-        "expectedCtr": 0.04,
-        "path": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots"
-      },
-      {
         "clicks": 0,
-        "impressions": 160,
+        "impressions": 152,
         "ctr": 0,
-        "position": 12.5,
+        "position": 12.9,
         "expectedCtr": 0.01,
         "path": "/blog/claude-max-pme"
       },
       {
         "clicks": 1,
-        "impressions": 138,
-        "ctr": 0.0072,
-        "position": 7.5,
-        "expectedCtr": 0.025,
+        "impressions": 142,
+        "ctr": 0.007,
+        "position": 7.3,
+        "expectedCtr": 0.03,
         "path": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme"
       },
       {
         "clicks": 0,
-        "impressions": 123,
+        "impressions": 127,
         "ctr": 0,
-        "position": 27.2,
+        "position": 40.4,
+        "expectedCtr": 0.004,
+        "path": "/services/consultant-ia-claude"
+      },
+      {
+        "clicks": 0,
+        "impressions": 122,
+        "ctr": 0,
+        "position": 25.5,
         "expectedCtr": 0.004,
         "path": "/ressources"
       },
       {
         "clicks": 0,
-        "impressions": 103,
+        "impressions": 116,
         "ctr": 0,
-        "position": 52.5,
+        "position": 50.2,
         "expectedCtr": 0.004,
         "path": "/formations/make"
+      },
+      {
+        "clicks": 0,
+        "impressions": 99,
+        "ctr": 0,
+        "position": 12.3,
+        "expectedCtr": 0.01,
+        "path": "/blog/questionnaire-securite-ia"
       }
     ],
     "topPages": [
       {
         "clicks": 0,
-        "impressions": 3581,
+        "impressions": 3559,
         "ctr": 0,
-        "position": 30.2,
+        "position": 30.1,
         "path": "/blog/application-metier-exemples-pme"
       },
       {
-        "clicks": 1,
-        "impressions": 1071,
-        "ctr": 0.0009,
-        "position": 36,
+        "clicks": 2,
+        "impressions": 1061,
+        "ctr": 0.0019,
+        "position": 35.3,
         "path": "/ressources/guides/automatisation-factures-fournisseurs-pme"
       },
       {
         "clicks": 0,
-        "impressions": 835,
+        "impressions": 847,
         "ctr": 0,
-        "position": 34.8,
+        "position": 34.9,
         "path": "/services/seo-geo-contenu"
       },
       {
         "clicks": 0,
-        "impressions": 703,
+        "impressions": 682,
         "ctr": 0,
-        "position": 39.7,
+        "position": 40.3,
         "path": "/implantations/toulouse"
       },
       {
         "clicks": 18,
-        "impressions": 608,
-        "ctr": 0.0296,
-        "position": 6.6,
+        "impressions": 639,
+        "ctr": 0.0282,
+        "position": 6.5,
         "path": "/blog/claude-pro-vs-team"
       },
       {
         "clicks": 0,
-        "impressions": 437,
+        "impressions": 426,
         "ctr": 0,
-        "position": 53.3,
+        "position": 54.9,
         "path": "/implantations/lyon"
       },
       {
         "clicks": 0,
-        "impressions": 402,
+        "impressions": 404,
         "ctr": 0,
-        "position": 36.3,
+        "position": 36,
         "path": "/services/automatisation-n8n"
       },
       {
         "clicks": 0,
-        "impressions": 367,
+        "impressions": 381,
         "ctr": 0,
-        "position": 64.2,
+        "position": 63.5,
         "path": "/services/agents-ia"
       },
       {
         "clicks": 0,
-        "impressions": 336,
+        "impressions": 343,
         "ctr": 0,
-        "position": 37.6,
+        "position": 36.4,
         "path": "/implantations/marseille"
       },
       {
         "clicks": 0,
-        "impressions": 307,
+        "impressions": 330,
         "ctr": 0,
-        "position": 46.2,
+        "position": 46.7,
         "path": "/services/agent-support-client"
       },
       {
         "clicks": 0,
-        "impressions": 289,
+        "impressions": 291,
         "ctr": 0,
-        "position": 45.4,
+        "position": 45.9,
         "path": "/implantations/lille"
       },
       {
@@ -725,23 +725,23 @@
       },
       {
         "clicks": 0,
-        "impressions": 266,
+        "impressions": 275,
         "ctr": 0,
-        "position": 15.6,
-        "path": "/ressources/comparatifs/claude-vs-chatgpt-pme"
-      },
-      {
-        "clicks": 0,
-        "impressions": 264,
-        "ctr": 0,
-        "position": 41.8,
+        "position": 40.1,
         "path": "/services/automatisation-make"
       },
       {
         "clicks": 1,
-        "impressions": 262,
-        "ctr": 0.0038,
-        "position": 18.7,
+        "impressions": 271,
+        "ctr": 0.0037,
+        "position": 15,
+        "path": "/ressources/comparatifs/claude-vs-chatgpt-pme"
+      },
+      {
+        "clicks": 2,
+        "impressions": 267,
+        "ctr": 0.0075,
+        "position": 18,
         "path": "/blog/ai-act-pme-utilisatrice-ia"
       }
     ],
@@ -749,65 +749,58 @@
       {
         "query": "agence seo pme",
         "clicks": 0,
-        "impressions": 811,
+        "impressions": 822,
         "ctr": 0,
-        "position": 35.1
-      },
-      {
-        "query": "application métier sur mesure",
-        "clicks": 0,
-        "impressions": 715,
-        "ctr": 0,
-        "position": 29.4
+        "position": 35.2
       },
       {
         "query": "application métier",
         "clicks": 0,
-        "impressions": 696,
+        "impressions": 697,
         "ctr": 0,
         "position": 26.8
       },
       {
+        "query": "application métier sur mesure",
+        "clicks": 0,
+        "impressions": 691,
+        "ctr": 0,
+        "position": 29.2
+      },
+      {
         "query": "applications métier",
         "clicks": 0,
-        "impressions": 337,
+        "impressions": 334,
         "ctr": 0,
-        "position": 39.1
+        "position": 39.2
       },
       {
         "query": "application métier définition",
         "clicks": 0,
-        "impressions": 301,
+        "impressions": 309,
         "ctr": 0,
-        "position": 23.6
+        "position": 24.8
       },
       {
         "query": "application métiers",
         "clicks": 0,
-        "impressions": 241,
+        "impressions": 245,
         "ctr": 0,
-        "position": 35.4
+        "position": 35.8
       },
       {
         "query": "agent ia entreprise",
         "clicks": 0,
-        "impressions": 221,
+        "impressions": 223,
         "ctr": 0,
-        "position": 74.2
+        "position": 74.1
       },
       {
         "query": "logiciel métier",
         "clicks": 0,
-        "impressions": 221,
-        "ctr": 0,
-        "position": 38.1
-      },
-      {
-        "query": "agence ia toulouse",
-        "clicks": 0,
         "impressions": 217,
         "ctr": 0,
-        "position": 54.2
+        "position": 37.6
       },
       {
         "query": "agence seo",
@@ -817,156 +810,172 @@
         "position": 90.7
       },
       {
-        "query": "automatisation factures fournisseurs",
+        "query": "agence ia toulouse",
         "clicks": 0,
-        "impressions": 200,
+        "impressions": 209,
         "ctr": 0,
-        "position": 42.7
+        "position": 55.1
       },
       {
-        "query": "agence ia lyon",
+        "query": "automatisation factures fournisseurs",
         "clicks": 0,
-        "impressions": 178,
+        "impressions": 202,
         "ctr": 0,
-        "position": 57.4
+        "position": 43.2
       },
       {
         "query": "agence n8n",
         "clicks": 0,
-        "impressions": 161,
+        "impressions": 179,
         "ctr": 0,
-        "position": 39.6
+        "position": 37.9
+      },
+      {
+        "query": "agence ia lyon",
+        "clicks": 0,
+        "impressions": 169,
+        "ctr": 0,
+        "position": 59.4
       },
       {
         "query": "applicatif métier",
         "clicks": 0,
-        "impressions": 156,
+        "impressions": 146,
         "ctr": 0,
-        "position": 37.4
+        "position": 37.5
       },
       {
         "query": "chatbot service client",
         "clicks": 0,
-        "impressions": 117,
-        "ctr": 0,
-        "position": 50.4
-      },
-      {
-        "query": "agence automatisation make",
-        "clicks": 0,
-        "impressions": 115,
-        "ctr": 0,
-        "position": 35.9
-      },
-      {
-        "query": "agence automatisation lyon",
-        "clicks": 0,
-        "impressions": 107,
+        "impressions": 124,
         "ctr": 0,
         "position": 50.9
       },
       {
-        "query": "agence no code marseille",
+        "query": "agence automatisation make",
         "clicks": 0,
-        "impressions": 97,
+        "impressions": 116,
         "ctr": 0,
-        "position": 48
+        "position": 34.6
       },
       {
-        "query": "application métier sur-mesure",
+        "query": "agence automatisation lyon",
         "clicks": 0,
-        "impressions": 96,
+        "impressions": 105,
         "ctr": 0,
-        "position": 28.9
-      },
-      {
-        "query": "agence ia montpellier",
-        "clicks": 0,
-        "impressions": 93,
-        "ctr": 0,
-        "position": 20.2
-      },
-      {
-        "query": "logiciels métiers",
-        "clicks": 0,
-        "impressions": 91,
-        "ctr": 0,
-        "position": 55.6
-      },
-      {
-        "query": "devis automatisé",
-        "clicks": 0,
-        "impressions": 90,
-        "ctr": 0,
-        "position": 26.8
+        "position": 53.3
       },
       {
         "query": "formation make",
         "clicks": 0,
-        "impressions": 88,
+        "impressions": 98,
         "ctr": 0,
-        "position": 56.6
+        "position": 53.4
       },
       {
-        "query": "agence airtable marseille",
+        "query": "agence no code marseille",
         "clicks": 0,
-        "impressions": 78,
+        "impressions": 96,
         "ctr": 0,
-        "position": 44.7
+        "position": 45.8
+      },
+      {
+        "query": "application métier sur-mesure",
+        "clicks": 0,
+        "impressions": 95,
+        "ctr": 0,
+        "position": 28.3
+      },
+      {
+        "query": "agence ia montpellier",
+        "clicks": 0,
+        "impressions": 92,
+        "ctr": 0,
+        "position": 23.7
+      },
+      {
+        "query": "logiciels métiers",
+        "clicks": 0,
+        "impressions": 84,
+        "ctr": 0,
+        "position": 54.4
       },
       {
         "query": "agent ia service client",
         "clicks": 0,
-        "impressions": 76,
+        "impressions": 80,
         "ctr": 0,
-        "position": 47.2
+        "position": 47.6
+      },
+      {
+        "query": "devis automatisé",
+        "clicks": 0,
+        "impressions": 79,
+        "ctr": 0,
+        "position": 26.9
+      },
+      {
+        "query": "qu est ce qu une application métier",
+        "clicks": 0,
+        "impressions": 74,
+        "ctr": 0,
+        "position": 23.1
       }
     ],
     "pageMovers": {
       "up": [
         {
           "path": "/blog/application-metier-exemples-pme",
-          "impressions": 3581,
-          "previousImpressions": 1024,
-          "delta": 2557,
-          "position": 30.2,
+          "impressions": 3559,
+          "previousImpressions": 1226,
+          "delta": 2333,
+          "position": 30.1,
           "previousPosition": 28.1,
           "clicks": 0
         },
         {
           "path": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-          "impressions": 1071,
-          "previousImpressions": 318,
-          "delta": 753,
-          "position": 36,
-          "previousPosition": 40.4,
-          "clicks": 1
+          "impressions": 1061,
+          "previousImpressions": 380,
+          "delta": 681,
+          "position": 35.3,
+          "previousPosition": 41,
+          "clicks": 2
         },
         {
           "path": "/services/seo-geo-contenu",
-          "impressions": 835,
-          "previousImpressions": 200,
-          "delta": 635,
-          "position": 34.8,
-          "previousPosition": 46.8,
+          "impressions": 847,
+          "previousImpressions": 201,
+          "delta": 646,
+          "position": 34.9,
+          "previousPosition": 46.7,
+          "clicks": 0
+        },
+        {
+          "path": "/services/agents-ia",
+          "impressions": 381,
+          "previousImpressions": 32,
+          "delta": 349,
+          "position": 63.5,
+          "previousPosition": 10,
           "clicks": 0
         },
         {
           "path": "/blog/claude-pro-vs-team",
-          "impressions": 608,
-          "previousImpressions": 259,
-          "delta": 349,
-          "position": 6.6,
-          "previousPosition": 9.5,
+          "impressions": 639,
+          "previousImpressions": 328,
+          "delta": 311,
+          "position": 6.5,
+          "previousPosition": 9.2,
           "clicks": 18
         },
         {
-          "path": "/services/agents-ia",
-          "impressions": 367,
-          "previousImpressions": 33,
-          "delta": 334,
-          "position": 64.2,
-          "previousPosition": 9.2,
+          "path": "/services/agent-support-client",
+          "impressions": 330,
+          "previousImpressions": 50,
+          "delta": 280,
+          "position": 46.7,
+          "previousPosition": 42.2,
           "clicks": 0
         },
         {
@@ -979,48 +988,39 @@
           "clicks": 0
         },
         {
-          "path": "/services/agent-support-client",
-          "impressions": 307,
-          "previousImpressions": 46,
-          "delta": 261,
-          "position": 46.2,
-          "previousPosition": 41.2,
-          "clicks": 0
-        },
-        {
-          "path": "/implantations/toulouse",
-          "impressions": 703,
-          "previousImpressions": 481,
-          "delta": 222,
-          "position": 39.7,
-          "previousPosition": 49.1,
-          "clicks": 0
-        },
-        {
           "path": "/implantations/marseille",
-          "impressions": 336,
-          "previousImpressions": 133,
-          "delta": 203,
-          "position": 37.6,
-          "previousPosition": 50.1,
+          "impressions": 343,
+          "previousImpressions": 157,
+          "delta": 186,
+          "position": 36.4,
+          "previousPosition": 50,
           "clicks": 0
         },
         {
           "path": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
-          "impressions": 163,
-          "previousImpressions": 2,
-          "delta": 161,
-          "position": 5.9,
-          "previousPosition": 4,
-          "clicks": 3
+          "impressions": 182,
+          "previousImpressions": 5,
+          "delta": 177,
+          "position": 6.1,
+          "previousPosition": 3.4,
+          "clicks": 4
+        },
+        {
+          "path": "/blog/ai-act-pme-utilisatrice-ia",
+          "impressions": 267,
+          "previousImpressions": 114,
+          "delta": 153,
+          "position": 18,
+          "previousPosition": 36.9,
+          "clicks": 2
         }
       ],
       "down": [
         {
           "path": "/blog/application-metier-exemples-pme",
           "impressions": 4,
-          "previousImpressions": 1024,
-          "delta": -1020,
+          "previousImpressions": 1226,
+          "delta": -1222,
           "position": 6,
           "previousPosition": 28.1,
           "clicks": 0
@@ -1028,8 +1028,8 @@
         {
           "path": "/blog/application-metier-exemples-pme",
           "impressions": 4,
-          "previousImpressions": 1024,
-          "delta": -1020,
+          "previousImpressions": 1226,
+          "delta": -1222,
           "position": 6,
           "previousPosition": 28.1,
           "clicks": 0
@@ -1037,8 +1037,8 @@
         {
           "path": "/blog/application-metier-exemples-pme",
           "impressions": 4,
-          "previousImpressions": 1024,
-          "delta": -1020,
+          "previousImpressions": 1226,
+          "delta": -1222,
           "position": 6,
           "previousPosition": 28.1,
           "clicks": 0
@@ -1046,8 +1046,8 @@
         {
           "path": "/blog/application-metier-exemples-pme",
           "impressions": 4,
-          "previousImpressions": 1024,
-          "delta": -1020,
+          "previousImpressions": 1226,
+          "delta": -1222,
           "position": 6,
           "previousPosition": 28.1,
           "clicks": 0
@@ -1055,55 +1055,55 @@
         {
           "path": "/blog/claude-pro-vs-team",
           "impressions": 1,
-          "previousImpressions": 259,
-          "delta": -258,
+          "previousImpressions": 328,
+          "delta": -327,
           "position": 7,
-          "previousPosition": 9.5,
+          "previousPosition": 9.2,
           "clicks": 0
         },
         {
           "path": "/blog/claude-pro-vs-team",
           "impressions": 1,
-          "previousImpressions": 259,
-          "delta": -258,
+          "previousImpressions": 328,
+          "delta": -327,
           "position": 7,
-          "previousPosition": 9.5,
+          "previousPosition": 9.2,
           "clicks": 0
         },
         {
           "path": "/blog/claude-pro-vs-team",
           "impressions": 1,
-          "previousImpressions": 259,
-          "delta": -258,
+          "previousImpressions": 328,
+          "delta": -327,
           "position": 7,
-          "previousPosition": 9.5,
+          "previousPosition": 9.2,
           "clicks": 0
         },
         {
           "path": "/ressources/guides/claude-pme",
-          "impressions": 230,
-          "previousImpressions": 413,
-          "delta": -183,
-          "position": 27.6,
-          "previousPosition": 32,
-          "clicks": 1
-        },
-        {
-          "path": "/implantations/montpellier",
-          "impressions": 201,
-          "previousImpressions": 287,
-          "delta": -86,
-          "position": 22.6,
-          "previousPosition": 39.5,
-          "clicks": 2
+          "impressions": 220,
+          "previousImpressions": 391,
+          "delta": -171,
+          "position": 27.7,
+          "previousPosition": 31.5,
+          "clicks": 3
         },
         {
           "path": "/services/systemes-operationnels-ia",
           "impressions": 59,
-          "previousImpressions": 129,
-          "delta": -70,
-          "position": 14.4,
-          "previousPosition": 28,
+          "previousImpressions": 133,
+          "delta": -74,
+          "position": 17.7,
+          "previousPosition": 27.3,
+          "clicks": 0
+        },
+        {
+          "path": "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
+          "impressions": 0,
+          "previousImpressions": 59,
+          "delta": -59,
+          "position": null,
+          "previousPosition": 44.7,
           "clicks": 0
         }
       ]
@@ -1112,37 +1112,37 @@
       "up": [
         {
           "query": "agence seo pme",
-          "impressions": 811,
+          "impressions": 822,
           "previousImpressions": 174,
-          "delta": 637,
-          "position": 35.1,
+          "delta": 648,
+          "position": 35.2,
           "previousPosition": 49,
           "clicks": 0
         },
         {
           "query": "application métier sur mesure",
-          "impressions": 715,
-          "previousImpressions": 80,
-          "delta": 635,
-          "position": 29.4,
-          "previousPosition": 25.9,
+          "impressions": 691,
+          "previousImpressions": 127,
+          "delta": 564,
+          "position": 29.2,
+          "previousPosition": 26.4,
           "clicks": 0
         },
         {
           "query": "application métier",
-          "impressions": 696,
-          "previousImpressions": 277,
-          "delta": 419,
+          "impressions": 697,
+          "previousImpressions": 325,
+          "delta": 372,
           "position": 26.8,
-          "previousPosition": 27.8,
+          "previousPosition": 27,
           "clicks": 0
         },
         {
           "query": "agent ia entreprise",
-          "impressions": 221,
+          "impressions": 223,
           "previousImpressions": 0,
-          "delta": 221,
-          "position": 74.2,
+          "delta": 223,
+          "position": 74.1,
           "previousPosition": null,
           "clicks": 0
         },
@@ -1156,48 +1156,48 @@
           "clicks": 0
         },
         {
-          "query": "applications métier",
-          "impressions": 337,
-          "previousImpressions": 127,
-          "delta": 210,
-          "position": 39.1,
-          "previousPosition": 34.8,
+          "query": "logiciel métier",
+          "impressions": 217,
+          "previousImpressions": 18,
+          "delta": 199,
+          "position": 37.6,
+          "previousPosition": 43.2,
           "clicks": 0
         },
         {
-          "query": "logiciel métier",
-          "impressions": 221,
-          "previousImpressions": 11,
-          "delta": 210,
-          "position": 38.1,
-          "previousPosition": 43.5,
+          "query": "applications métier",
+          "impressions": 334,
+          "previousImpressions": 149,
+          "delta": 185,
+          "position": 39.2,
+          "previousPosition": 34.2,
           "clicks": 0
         },
         {
           "query": "application métier définition",
-          "impressions": 301,
-          "previousImpressions": 113,
-          "delta": 188,
-          "position": 23.6,
-          "previousPosition": 22.1,
+          "impressions": 309,
+          "previousImpressions": 129,
+          "delta": 180,
+          "position": 24.8,
+          "previousPosition": 21.3,
           "clicks": 0
         },
         {
           "query": "application métiers",
-          "impressions": 241,
-          "previousImpressions": 95,
-          "delta": 146,
-          "position": 35.4,
-          "previousPosition": 26.6,
+          "impressions": 245,
+          "previousImpressions": 109,
+          "delta": 136,
+          "position": 35.8,
+          "previousPosition": 26.4,
           "clicks": 0
         },
         {
           "query": "automatisation factures fournisseurs",
-          "impressions": 200,
-          "previousImpressions": 55,
-          "delta": 145,
-          "position": 42.7,
-          "previousPosition": 39.8,
+          "impressions": 202,
+          "previousImpressions": 70,
+          "delta": 132,
+          "position": 43.2,
+          "previousPosition": 40,
           "clicks": 0
         }
       ],
@@ -1213,11 +1213,11 @@
         },
         {
           "query": "agence automatisation n8n",
-          "impressions": 66,
-          "previousImpressions": 112,
-          "delta": -46,
-          "position": 35.2,
-          "previousPosition": 33.6,
+          "impressions": 65,
+          "previousImpressions": 118,
+          "delta": -53,
+          "position": 37.8,
+          "previousPosition": 33.5,
           "clicks": 0
         },
         {
@@ -1230,21 +1230,30 @@
           "clicks": 0
         },
         {
-          "query": "logiciel seo ia pour pme",
-          "impressions": 2,
-          "previousImpressions": 33,
-          "delta": -31,
-          "position": 30,
-          "previousPosition": 35.1,
+          "query": "base de connaissances interne sur mesure",
+          "impressions": 1,
+          "previousImpressions": 34,
+          "delta": -33,
+          "position": 38,
+          "previousPosition": 39.4,
           "clicks": 0
         },
         {
-          "query": "base de connaissances interne sur mesure",
-          "impressions": 4,
+          "query": "logiciel seo ia pour pme",
+          "impressions": 2,
           "previousImpressions": 31,
-          "delta": -27,
-          "position": 37.8,
-          "previousPosition": 39.5,
+          "delta": -29,
+          "position": 30,
+          "previousPosition": 35.4,
+          "clicks": 0
+        },
+        {
+          "query": "agence automatisation no code toulouse",
+          "impressions": 11,
+          "previousImpressions": 37,
+          "delta": -26,
+          "position": 76,
+          "previousPosition": 69.7,
           "clicks": 0
         },
         {
@@ -1257,21 +1266,21 @@
           "clicks": 0
         },
         {
-          "query": "agence airtable montpellier",
-          "impressions": 16,
-          "previousImpressions": 38,
-          "delta": -22,
-          "position": 59.1,
-          "previousPosition": 60.2,
+          "query": "agence automatisation make",
+          "impressions": 116,
+          "previousImpressions": 137,
+          "delta": -21,
+          "position": 34.6,
+          "previousPosition": 51.4,
           "clicks": 0
         },
         {
           "query": "audit ia pme",
           "impressions": 9,
-          "previousImpressions": 31,
-          "delta": -22,
+          "previousImpressions": 30,
+          "delta": -21,
           "position": 32.1,
-          "previousPosition": 41.8,
+          "previousPosition": 41.4,
           "clicks": 0
         },
         {
@@ -1282,26 +1291,17 @@
           "position": null,
           "previousPosition": 88.7,
           "clicks": 0
-        },
-        {
-          "query": "cours claude pme",
-          "impressions": 7,
-          "previousImpressions": 24,
-          "delta": -17,
-          "position": 40.6,
-          "previousPosition": 37.9,
-          "clicks": 0
         }
       ]
     }
   },
   "keywords": {
-    "tracked": 342,
+    "tracked": 344,
     "withoutTarget": [
       "ia recrutement bordeaux"
     ],
     "targetsMissingFromSitemap": [],
-    "visible": 58,
+    "visible": 57,
     "rows": [
       {
         "query": "agence automatisation",
@@ -1314,11 +1314,14 @@
         "position": 70,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 2,
+        "impressions": 4,
         "clicks": 0,
         "rankedPage": "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
         "onTarget": false,
-        "cannibalisation": null
+        "cannibalisation": [
+          "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
+          "/services/systemes-operationnels-ia"
+        ]
       },
       {
         "query": "agence automatisation ia",
@@ -1414,9 +1417,9 @@
         "target": "/blog/application-metier-exemples-pme",
         "visible": true,
         "position": 26.8,
-        "previousPosition": 27.8,
-        "positionDelta": -1,
-        "impressions": 716,
+        "previousPosition": 27,
+        "positionDelta": -0.2,
+        "impressions": 717,
         "clicks": 0,
         "rankedPage": "/blog/application-metier-exemples-pme",
         "onTarget": true,
@@ -1432,10 +1435,10 @@
         "difficulty": 14,
         "target": "/services/applications-internes",
         "visible": true,
-        "position": 29.3,
-        "previousPosition": 25.9,
-        "positionDelta": 3.4,
-        "impressions": 818,
+        "position": 29.1,
+        "previousPosition": 26.4,
+        "positionDelta": 2.7,
+        "impressions": 793,
         "clicks": 0,
         "rankedPage": "/blog/application-metier-exemples-pme",
         "onTarget": false,
@@ -1486,10 +1489,10 @@
         "difficulty": 8,
         "target": "/services/automatisation-n8n",
         "visible": true,
-        "position": 39.2,
-        "previousPosition": 42.3,
-        "positionDelta": -3.1,
-        "impressions": 161,
+        "position": 37.5,
+        "previousPosition": 41.6,
+        "positionDelta": -4.1,
+        "impressions": 179,
         "clicks": 0,
         "rankedPage": "/services/automatisation-n8n",
         "onTarget": true,
@@ -1506,10 +1509,10 @@
         "difficulty": 28,
         "target": "/services/automatisation-n8n",
         "visible": true,
-        "position": 36.7,
-        "previousPosition": 36.9,
-        "positionDelta": -0.2,
-        "impressions": 27,
+        "position": 37.9,
+        "previousPosition": 35,
+        "positionDelta": 2.9,
+        "impressions": 24,
         "clicks": 0,
         "rankedPage": "/services/automatisation-n8n",
         "onTarget": true,
@@ -1591,10 +1594,10 @@
         "difficulty": 25,
         "target": "/services/automatisation-make",
         "visible": true,
-        "position": 51.5,
+        "position": 48.3,
         "previousPosition": 55.7,
-        "positionDelta": -4.2,
-        "impressions": 58,
+        "positionDelta": -7.4,
+        "impressions": 71,
         "clicks": 0,
         "rankedPage": "/services/automatisation-make",
         "onTarget": true,
@@ -1612,9 +1615,9 @@
         "target": "/services/agent-support-client",
         "visible": true,
         "position": 39.3,
-        "previousPosition": 50.1,
-        "positionDelta": -10.8,
-        "impressions": 34,
+        "previousPosition": 49.6,
+        "positionDelta": -10.3,
+        "impressions": 31,
         "clicks": 0,
         "rankedPage": "/services/agent-support-client",
         "onTarget": true,
@@ -1628,10 +1631,10 @@
         "difficulty": 33,
         "target": "/services/agent-support-client",
         "visible": true,
-        "position": 50.4,
+        "position": 50.9,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 117,
+        "impressions": 124,
         "clicks": 0,
         "rankedPage": "/services/agent-support-client",
         "onTarget": true,
@@ -1730,10 +1733,10 @@
         "difficulty": null,
         "target": "/ressources/guides/devis-automatise",
         "visible": true,
-        "position": 26.8,
-        "previousPosition": 54.2,
-        "positionDelta": -27.4,
-        "impressions": 90,
+        "position": 26.9,
+        "previousPosition": 45.1,
+        "positionDelta": -18.2,
+        "impressions": 79,
         "clicks": 0,
         "rankedPage": "/ressources/guides/devis-automatise",
         "onTarget": true,
@@ -1883,10 +1886,10 @@
         "difficulty": 21,
         "target": "/ressources/comparatifs/claude-vs-chatgpt-pme",
         "visible": true,
-        "position": 7.5,
-        "previousPosition": 12.7,
-        "positionDelta": -5.2,
-        "impressions": 2,
+        "position": 7,
+        "previousPosition": 11.5,
+        "positionDelta": -4.5,
+        "impressions": 1,
         "clicks": 0,
         "rankedPage": "/ressources/comparatifs/claude-vs-chatgpt-pme",
         "onTarget": true,
@@ -1917,10 +1920,10 @@
         "difficulty": 14,
         "target": "/ressources/guides/claude-cowork",
         "visible": true,
-        "position": 23,
+        "position": 22.8,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 2,
+        "impressions": 4,
         "clicks": 0,
         "rankedPage": "/ressources/guides/claude-cowork",
         "onTarget": true,
@@ -1985,10 +1988,10 @@
         "difficulty": null,
         "target": "/blog/claude-pro-vs-team",
         "visible": true,
-        "position": 8.4,
-        "previousPosition": 10,
+        "position": 8.2,
+        "previousPosition": 9.8,
         "positionDelta": -1.6,
-        "impressions": 11,
+        "impressions": 12,
         "clicks": 1,
         "rankedPage": "/blog/claude-pro-vs-team",
         "onTarget": true,
@@ -2614,12 +2617,12 @@
         "difficulty": null,
         "target": "/ressources/guides/claude-pme",
         "visible": true,
-        "position": 27.4,
-        "previousPosition": 17.2,
-        "positionDelta": 10.2,
-        "impressions": 63,
+        "position": 65.3,
+        "previousPosition": 16.9,
+        "positionDelta": 48.4,
+        "impressions": 58,
         "clicks": 0,
-        "rankedPage": "/ressources/comparatifs/claude-vs-chatgpt-pme",
+        "rankedPage": "/services/consultant-ia-claude",
         "onTarget": false,
         "cannibalisation": [
           "/blog",
@@ -2688,10 +2691,10 @@
         "difficulty": 13,
         "target": "/services/agents-ia",
         "visible": true,
-        "position": 74.2,
+        "position": 74.1,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 221,
+        "impressions": 223,
         "clicks": 0,
         "rankedPage": "/services/agents-ia",
         "onTarget": true,
@@ -2807,10 +2810,10 @@
         "difficulty": 28,
         "target": "/blog/chatbot-rh-pme",
         "visible": true,
-        "position": 50.3,
-        "previousPosition": 30,
-        "positionDelta": 20.3,
-        "impressions": 26,
+        "position": 50.4,
+        "previousPosition": 39.5,
+        "positionDelta": 10.9,
+        "impressions": 24,
         "clicks": 0,
         "rankedPage": "/blog/chatbot-rh-pme",
         "onTarget": true,
@@ -2841,10 +2844,10 @@
         "difficulty": 14,
         "target": "/ressources/outils/charte-ia-entreprise",
         "visible": true,
-        "position": 62.1,
-        "previousPosition": 62.6,
-        "positionDelta": -0.5,
-        "impressions": 11,
+        "position": 63.5,
+        "previousPosition": 60.2,
+        "positionDelta": 3.3,
+        "impressions": 10,
         "clicks": 0,
         "rankedPage": "/ressources/outils/charte-ia-entreprise",
         "onTarget": true,
@@ -2943,10 +2946,10 @@
         "difficulty": 12,
         "target": "/formations/make",
         "visible": true,
-        "position": 56.6,
-        "previousPosition": 67.9,
-        "positionDelta": -11.3,
-        "impressions": 88,
+        "position": 53.4,
+        "previousPosition": 67.3,
+        "positionDelta": -13.9,
+        "impressions": 98,
         "clicks": 0,
         "rankedPage": "/formations/make",
         "onTarget": true,
@@ -3096,10 +3099,10 @@
         "difficulty": 44,
         "target": "/formations",
         "visible": true,
-        "position": 41.8,
+        "position": 40.9,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 43,
+        "impressions": 47,
         "clicks": 0,
         "rankedPage": "/formations",
         "onTarget": true,
@@ -3164,10 +3167,10 @@
         "difficulty": 19,
         "target": "/implantations/lyon",
         "visible": true,
-        "position": 57.4,
-        "previousPosition": 62.1,
-        "positionDelta": -4.7,
-        "impressions": 178,
+        "position": 59.4,
+        "previousPosition": 60.5,
+        "positionDelta": -1.1,
+        "impressions": 169,
         "clicks": 0,
         "rankedPage": "/implantations/lyon",
         "onTarget": true,
@@ -3181,10 +3184,10 @@
         "difficulty": 30,
         "target": "/implantations/paris",
         "visible": true,
-        "position": 53.3,
+        "position": 53.8,
         "previousPosition": 46.6,
-        "positionDelta": 6.7,
-        "impressions": 54,
+        "positionDelta": 7.2,
+        "impressions": 59,
         "clicks": 0,
         "rankedPage": "/implantations/paris",
         "onTarget": true,
@@ -3198,10 +3201,10 @@
         "difficulty": 18,
         "target": "/implantations/toulouse",
         "visible": true,
-        "position": 54.2,
-        "previousPosition": 55.3,
-        "positionDelta": -1.1,
-        "impressions": 217,
+        "position": 55.1,
+        "previousPosition": 54.3,
+        "positionDelta": 0.8,
+        "impressions": 209,
         "clicks": 0,
         "rankedPage": "/implantations/toulouse",
         "onTarget": true,
@@ -3215,10 +3218,10 @@
         "difficulty": 10,
         "target": "/implantations/bordeaux",
         "visible": true,
-        "position": 32.9,
-        "previousPosition": 37.2,
-        "positionDelta": -4.3,
-        "impressions": 30,
+        "position": 32.7,
+        "previousPosition": 37.3,
+        "positionDelta": -4.6,
+        "impressions": 29,
         "clicks": 0,
         "rankedPage": "/implantations/bordeaux",
         "onTarget": true,
@@ -3232,10 +3235,10 @@
         "difficulty": null,
         "target": "/implantations/montpellier",
         "visible": true,
-        "position": 20.2,
-        "previousPosition": 26.4,
-        "positionDelta": -6.2,
-        "impressions": 93,
+        "position": 23.7,
+        "previousPosition": 20.3,
+        "positionDelta": 3.4,
+        "impressions": 92,
         "clicks": 0,
         "rankedPage": "/implantations/montpellier",
         "onTarget": true,
@@ -3521,10 +3524,10 @@
         "difficulty": 12,
         "target": "/services/agents-ia",
         "visible": true,
-        "position": 45,
-        "previousPosition": null,
-        "positionDelta": null,
-        "impressions": 8,
+        "position": 50.8,
+        "previousPosition": 35,
+        "positionDelta": 15.8,
+        "impressions": 10,
         "clicks": 0,
         "rankedPage": "/services/agent-support-client",
         "onTarget": false,
@@ -3776,10 +3779,10 @@
         "difficulty": 11,
         "target": "/services/automatisation-n8n",
         "visible": true,
-        "position": 33.9,
-        "previousPosition": 33.6,
-        "positionDelta": 0.3,
-        "impressions": 66,
+        "position": 36.5,
+        "previousPosition": 33.5,
+        "positionDelta": 3,
+        "impressions": 65,
         "clicks": 0,
         "rankedPage": "/services/automatisation-n8n",
         "onTarget": true,
@@ -4578,10 +4581,10 @@
         "difficulty": 15,
         "target": "/services/automatisation-make",
         "visible": true,
-        "position": 35.9,
-        "previousPosition": 52.3,
-        "positionDelta": -16.4,
-        "impressions": 115,
+        "position": 34.6,
+        "previousPosition": 51.4,
+        "positionDelta": -16.8,
+        "impressions": 116,
         "clicks": 0,
         "rankedPage": "/services/automatisation-make",
         "onTarget": true,
@@ -4662,14 +4665,14 @@
         "volume": 170,
         "difficulty": 28,
         "target": "/services/referencement-ia",
-        "visible": false,
-        "position": null,
+        "visible": true,
+        "position": 85,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 0,
+        "impressions": 1,
         "clicks": 0,
-        "rankedPage": null,
-        "onTarget": null,
+        "rankedPage": "/services/referencement-ia",
+        "onTarget": true,
         "cannibalisation": null
       },
       {
@@ -5241,10 +5244,10 @@
         "difficulty": 16,
         "target": "/services/agent-support-client",
         "visible": true,
-        "position": 20.8,
+        "position": 22.3,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 20,
+        "impressions": 23,
         "clicks": 0,
         "rankedPage": "/services/agent-support-client",
         "onTarget": true,
@@ -5278,7 +5281,7 @@
         "position": 50.2,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 5,
+        "impressions": 6,
         "clicks": 0,
         "rankedPage": "/services/agent-support-client",
         "onTarget": true,
@@ -5394,17 +5397,14 @@
         "difficulty": 1,
         "target": "/implantations/toulouse",
         "visible": true,
-        "position": 20.3,
+        "position": 20,
         "previousPosition": 37.2,
-        "positionDelta": -16.9,
-        "impressions": 24,
+        "positionDelta": -17.2,
+        "impressions": 28,
         "clicks": 0,
         "rankedPage": "/implantations/toulouse",
         "onTarget": true,
-        "cannibalisation": [
-          "/implantations/toulouse",
-          "/services/automatisation-make"
-        ]
+        "cannibalisation": null
       },
       {
         "query": "claude extension",
@@ -6009,10 +6009,10 @@
         "difficulty": null,
         "target": "/blog/application-metier-exemples-pme",
         "visible": true,
-        "position": 14.1,
-        "previousPosition": 21.7,
-        "positionDelta": -7.6,
-        "impressions": 7,
+        "position": 12,
+        "previousPosition": 23,
+        "positionDelta": -11,
+        "impressions": 6,
         "clicks": 0,
         "rankedPage": "/blog/application-metier-exemples-pme",
         "onTarget": true,
@@ -6043,10 +6043,10 @@
         "difficulty": null,
         "target": "/ressources/guides/automatisation-factures-fournisseurs-pme",
         "visible": true,
-        "position": 42.7,
-        "previousPosition": 39.8,
-        "positionDelta": 2.9,
-        "impressions": 200,
+        "position": 43.2,
+        "previousPosition": 40,
+        "positionDelta": 3.2,
+        "impressions": 202,
         "clicks": 0,
         "rankedPage": "/ressources/guides/automatisation-factures-fournisseurs-pme",
         "onTarget": true,
@@ -6094,10 +6094,10 @@
         "difficulty": null,
         "target": "/blog/ai-act-pme-utilisatrice-ia",
         "visible": true,
-        "position": 30.8,
-        "previousPosition": 27.8,
-        "positionDelta": 3,
-        "impressions": 4,
+        "position": 30,
+        "previousPosition": 28.8,
+        "positionDelta": 1.2,
+        "impressions": 3,
         "clicks": 0,
         "rankedPage": "/blog/ai-act-pme-utilisatrice-ia",
         "onTarget": true,
@@ -6144,14 +6144,14 @@
         "volume": null,
         "difficulty": null,
         "target": "/ressources/guides/claude-duet",
-        "visible": true,
-        "position": 6,
-        "previousPosition": 7.1,
-        "positionDelta": -1.1,
-        "impressions": 1,
+        "visible": false,
+        "position": null,
+        "previousPosition": 7,
+        "positionDelta": null,
+        "impressions": 0,
         "clicks": 0,
-        "rankedPage": "/blog/claude-duet-ou-claude-cowork",
-        "onTarget": false,
+        "rankedPage": null,
+        "onTarget": null,
         "cannibalisation": null
       },
       {
@@ -6247,11 +6247,11 @@
         "difficulty": null,
         "target": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
         "visible": true,
-        "position": 2.5,
+        "position": 2.4,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 4,
-        "clicks": 0,
+        "impressions": 7,
+        "clicks": 1,
         "rankedPage": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
         "onTarget": true,
         "cannibalisation": null
@@ -6264,10 +6264,10 @@
         "difficulty": null,
         "target": "/ressources/guides/hermes-agent",
         "visible": true,
-        "position": 23.1,
+        "position": 24.9,
         "previousPosition": 46,
-        "positionDelta": -22.9,
-        "impressions": 14,
+        "positionDelta": -21.1,
+        "impressions": 15,
         "clicks": 0,
         "rankedPage": "/services/integration-hermes-agent",
         "onTarget": false,
@@ -6620,14 +6620,14 @@
         "volume": null,
         "difficulty": null,
         "target": "/blog/chatgpt-dots-europe-disponibilite",
-        "visible": true,
-        "position": 7.2,
-        "previousPosition": 6.2,
-        "positionDelta": 1,
-        "impressions": 5,
+        "visible": false,
+        "position": null,
+        "previousPosition": 6.6,
+        "positionDelta": null,
+        "impressions": 0,
         "clicks": 0,
-        "rankedPage": "/blog/chatgpt-dots-europe-disponibilite",
-        "onTarget": true,
+        "rankedPage": null,
+        "onTarget": null,
         "cannibalisation": null
       },
       {
@@ -6843,8 +6843,8 @@
         "target": "/blog/risques-claude-pme",
         "visible": true,
         "position": 55.5,
-        "previousPosition": 14.7,
-        "positionDelta": 40.8,
+        "previousPosition": 14.6,
+        "positionDelta": 40.9,
         "impressions": 8,
         "clicks": 0,
         "rankedPage": "/ressources/guides/claude-pme",
@@ -7085,10 +7085,10 @@
         "difficulty": null,
         "target": "/ressources/guides/chatgpt-business",
         "visible": true,
-        "position": 54,
+        "position": 21.7,
         "previousPosition": null,
         "positionDelta": null,
-        "impressions": 1,
+        "impressions": 3,
         "clicks": 0,
         "rankedPage": "/blog/fiche-entreprise-chatgpt-business-hub",
         "onTarget": false,
@@ -7144,30 +7144,63 @@
         "rankedPage": null,
         "onTarget": null,
         "cannibalisation": null
+      },
+      {
+        "query": "ia zendesk ou chatgpt service client",
+        "cluster": "service-client",
+        "priority": 3,
+        "volume": null,
+        "difficulty": null,
+        "target": "/blog/ia-zendesk-intercom-vs-assistant",
+        "visible": false,
+        "position": null,
+        "previousPosition": null,
+        "positionDelta": null,
+        "impressions": 0,
+        "clicks": 0,
+        "rankedPage": null,
+        "onTarget": null,
+        "cannibalisation": null
+      },
+      {
+        "query": "export erp ia",
+        "cluster": "methode",
+        "priority": 3,
+        "volume": null,
+        "difficulty": null,
+        "target": "/ressources/guides/exports-erp-assistant-ia",
+        "visible": false,
+        "position": null,
+        "previousPosition": null,
+        "positionDelta": null,
+        "impressions": 0,
+        "clicks": 0,
+        "rankedPage": null,
+        "onTarget": null,
+        "cannibalisation": null
       }
     ]
   },
   "indexation": {
-    "sitemapUrlCount": 302,
-    "inspected": 302,
+    "sitemapUrlCount": 304,
+    "inspected": 304,
     "indexed": 232,
-    "notIndexedCount": 70,
+    "notIndexedCount": 72,
     "truncated": false,
     "byCoverageState": {
-      "Détectée, actuellement non indexée": 51,
-      "Google ne reconnaît pas cette URL": 14,
+      "Google ne reconnaît pas cette URL": 13,
+      "Détectée, actuellement non indexée": 54,
       "Exclue par la balise \"noindex\"": 5,
       "Envoyée et indexée": 232
     },
     "changes": {
       "hasPrevious": true,
-      "previousRun": "2026-11-25",
+      "previousRun": "2026-11-28",
       "newlyIndexed": [],
       "newlyNotIndexed": [],
       "firstSeen": [
-        "https://waimia.com/blog/analyser-avis-clients-ia-rgpd",
-        "https://waimia.com/blog/claude-artefacts-applications-bureau",
-        "https://waimia.com/blog/plugin-make-claude"
+        "https://waimia.com/blog/ia-zendesk-intercom-vs-assistant",
+        "https://waimia.com/ressources/guides/exports-erp-assistant-ia"
       ]
     },
     "canonicalMismatches": [],
@@ -7177,132 +7210,181 @@
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-clients/amploi",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-clients/inbound-value",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-05",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-clients/isabelle-diaz-naturopathe",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-clients/les-carnets-de-montpellier",
         "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-clients/prototypes-internes",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-05",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-clients/waimia-os",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-05",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-usages/centraliser-donnees",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-usages/finance-comptabilite",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-05",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cas-usages/rh",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-05",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/cgv",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/equipe/simon-beros",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/formations/automatisation",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/implantations",
         "coverageState": "Exclue par la balise \"noindex\"",
         "lastCrawlTime": "2026-07-25T08:35:56Z",
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/ressources/comparatifs",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-05",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/ressources/comparatifs/geo-vs-seo",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
         "path": "/ressources/comparatifs/n8n-vs-make",
-        "coverageState": "Google ne reconnaît pas cette URL",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
-      },
-      {
-        "path": "/ressources/diagnostics/maturite-ia",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
+        "weeksNotIndexed": 8
       },
       {
-        "path": "/ressources/outils/grille-taches-a-automatiser",
+        "path": "/ressources/diagnostics/maturite-ia",
         "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
+        "weeksNotIndexed": 8
+      },
+      {
+        "path": "/ressources/outils/grille-taches-a-automatiser",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-04",
+        "weeksNotIndexed": 8
+      },
+      {
+        "path": "/secteurs/e-commerce",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-05",
+        "weeksNotIndexed": 8
+      },
+      {
+        "path": "/services/automatisations",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-04",
+        "weeksNotIndexed": 8
+      },
+      {
+        "path": "/services/systeme-acquisition",
+        "coverageState": "Google ne reconnaît pas cette URL",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-04",
+        "weeksNotIndexed": 8
+      },
+      {
+        "path": "/sources-methodologie",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-04",
+        "weeksNotIndexed": 8
+      },
+      {
+        "path": "/blog/formation-ia-finance-pme",
+        "coverageState": "Google ne reconnaît pas cette URL",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-11",
+        "weeksNotIndexed": 7
+      },
+      {
+        "path": "/blog/workflow-ia-exemples-pme",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-11",
+        "weeksNotIndexed": 7
+      },
+      {
+        "path": "/ressources/comparatifs/n8n-vs-make-vs-zapier",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-11",
         "weeksNotIndexed": 7
       },
       {
@@ -7320,34 +7402,6 @@
         "weeksNotIndexed": 7
       },
       {
-        "path": "/secteurs/e-commerce",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-05",
-        "weeksNotIndexed": 7
-      },
-      {
-        "path": "/services/automatisations",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
-      },
-      {
-        "path": "/services/systeme-acquisition",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
-      },
-      {
-        "path": "/sources-methodologie",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-04",
-        "weeksNotIndexed": 7
-      },
-      {
         "path": "/blog/agent-ia-24-7-pme",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
@@ -7356,7 +7410,7 @@
       },
       {
         "path": "/blog/chatgpt-shopping-e-commerce",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
@@ -7369,13 +7423,6 @@
         "weeksNotIndexed": 6
       },
       {
-        "path": "/blog/formation-ia-finance-pme",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-11",
-        "weeksNotIndexed": 6
-      },
-      {
         "path": "/blog/logiciel-seo-ia-pme",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
@@ -7383,15 +7430,8 @@
         "weeksNotIndexed": 6
       },
       {
-        "path": "/blog/workflow-ia-exemples-pme",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-11",
-        "weeksNotIndexed": 6
-      },
-      {
         "path": "/formations/claude-code",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
@@ -7404,15 +7444,8 @@
         "weeksNotIndexed": 6
       },
       {
-        "path": "/ressources/comparatifs/n8n-vs-make-vs-zapier",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-11",
-        "weeksNotIndexed": 6
-      },
-      {
         "path": "/ressources/guides/agent-sav-architecture",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
@@ -7426,7 +7459,7 @@
       },
       {
         "path": "/ressources/guides/claude-finance-pme",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
@@ -7440,14 +7473,14 @@
       },
       {
         "path": "/ressources/guides/cout-projet-ia-pme",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
       },
       {
         "path": "/ressources/guides/llm-rag-dirigeant",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
@@ -7468,7 +7501,7 @@
       },
       {
         "path": "/ressources/guides/refonte-logiciel-metier",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
@@ -7517,14 +7550,14 @@
       },
       {
         "path": "/services/agent-traitement-documents",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
       },
       {
         "path": "/services/centralisation-donnees",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 6
@@ -7541,32 +7574,39 @@
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-25",
-        "weeksNotIndexed": 4
+        "weeksNotIndexed": 5
       },
       {
         "path": "/blog/agents-ia-toujours-actifs-pme",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-25",
-        "weeksNotIndexed": 4
-      },
-      {
-        "path": "/blog/claude-extension-chrome",
-        "coverageState": "Google ne reconnaît pas cette URL",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-10-27",
-        "weeksNotIndexed": 4
+        "weeksNotIndexed": 5
       },
       {
         "path": "/ressources/guides/claude-duet",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-25",
+        "weeksNotIndexed": 5
+      },
+      {
+        "path": "/blog/claude-extension-chrome",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-10-27",
         "weeksNotIndexed": 4
       },
       {
+        "path": "/blog/claude-for-manufacturing-pme",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-11-15",
+        "weeksNotIndexed": 2
+      },
+      {
         "path": "/blog/refonte-site-seo-sans-perdre-trafic",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-11-11",
         "weeksNotIndexed": 2
@@ -7579,17 +7619,24 @@
         "weeksNotIndexed": 2
       },
       {
-        "path": "/blog/claude-for-manufacturing-pme",
+        "path": "/blog/fusionner-chatgpt-personnel-business",
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
-        "notIndexedSince": "2026-11-15",
+        "notIndexedSince": "2026-11-23",
         "weeksNotIndexed": 1
       },
       {
         "path": "/blog/gpt-6-2-astra-sol-pme",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-11-21",
+        "weeksNotIndexed": 1
+      },
+      {
+        "path": "/blog/gpt-actions-personnalisees-mcp",
+        "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-11-23",
         "weeksNotIndexed": 1
       },
       {
@@ -7642,17 +7689,10 @@
         "weeksNotIndexed": 0
       },
       {
-        "path": "/blog/fusionner-chatgpt-personnel-business",
+        "path": "/blog/ia-zendesk-intercom-vs-assistant",
         "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
-        "notIndexedSince": "2026-11-23",
-        "weeksNotIndexed": 0
-      },
-      {
-        "path": "/blog/gpt-actions-personnalisees-mcp",
-        "coverageState": "Google ne reconnaît pas cette URL",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-11-23",
+        "notIndexedSince": "2026-11-30",
         "weeksNotIndexed": 0
       },
       {
@@ -7660,6 +7700,13 @@
         "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-11-28",
+        "weeksNotIndexed": 0
+      },
+      {
+        "path": "/ressources/guides/exports-erp-assistant-ia",
+        "coverageState": "Google ne reconnaît pas cette URL",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-11-30",
         "weeksNotIndexed": 0
       }
     ],
@@ -7715,8 +7762,8 @@
   "sitemap": {
     "submitted": true,
     "submitError": null,
-    "lastSubmitted": "2026-11-28T06:52:40.753Z",
-    "lastDownloaded": "2026-11-25T06:52:42.151Z",
+    "lastSubmitted": "2026-11-30T01:29:50.327Z",
+    "lastDownloaded": "2026-11-28T06:52:41.370Z",
     "isPending": true,
     "isSitemapsIndex": true,
     "errors": 0,
@@ -7733,400 +7780,168 @@
     "sent": 0,
     "added": 0,
     "modified": 0,
-    "lastSubmission": "2026-11-27T06:58:59.082Z",
+    "lastSubmission": "2026-11-29T06:58:59.683Z",
     "note": null
   },
   "indexingApi": {
     "status": "soumis",
     "mode": "nouvelles et modifiées",
-    "submitted": 74,
+    "submitted": 5,
     "wouldSubmit": null,
-    "added": 3,
-    "modified": 71,
-    "unchanged": 228,
-    "prioritizedNotIndexed": 4,
+    "added": 2,
+    "modified": 3,
+    "unchanged": 299,
+    "prioritizedNotIndexed": 2,
     "deferred": 0,
     "errors": 0,
     "firstError": null,
     "quota": {
-      "date": "2026-11-27",
-      "used": 74,
+      "date": "2026-11-29",
+      "used": 5,
       "cap": 200
     },
-    "lastSubmission": "2026-11-28T06:53:22.502Z",
+    "lastSubmission": "2026-11-30T01:29:54.266Z",
     "submittedPaths": [
-      "/blog/analyser-avis-clients-ia-rgpd",
-      "/blog/claude-artefacts-applications-bureau",
-      "/blog/plugin-make-claude",
-      "/actualites",
+      "/blog/ia-zendesk-intercom-vs-assistant",
+      "/ressources/guides/exports-erp-assistant-ia",
       "/blog",
       "/ressources",
-      "/ressources/guides",
-      "/ressources/guides/cout-integration-claude-pme",
-      "/ressources/guides/deepseek",
-      "/ressources/guides/devis-automatise",
-      "/ressources/guides/financement-formation-ia-opco",
-      "/ressources/guides/gemini",
-      "/ressources/guides/grok",
-      "/ressources/guides/hermes-agent",
-      "/ressources/guides/mcp-claude",
-      "/ressources/guides/mesurer-visibilite-ia-chatgpt",
-      "/ressources/guides/mistral-ai",
-      "/ressources/guides/n8n-auto-heberge-rgpd",
-      "/ressources/guides/n8n-prix",
-      "/ressources/guides/openclaw",
-      "/ressources/guides/refonte-site-internet",
-      "/ressources/guides/roi-automatisation",
-      "/ressources/guides/second-cerveau-entreprise",
-      "/ressources/guides/taches-a-automatiser-pme",
-      "/ressources/guides/tutoriel-make-tri-emails-claude",
-      "/ressources/outils",
-      "/ressources/outils/calculateur-roi-ia",
-      "/ressources/outils/charte-ia-entreprise",
-      "/ressources/outils/checklist-90-jours-claude",
-      "/ressources/outils/grille-audit-site-internet",
-      "/ressources/outils/guide-achat-claude-pme",
-      "/secteurs/batiment",
-      "/services",
-      "/services/agent-qualification-leads",
-      "/services/agent-support-client",
-      "/services/agents-ia",
-      "/services/agents-ia-open-source",
-      "/services/applications-internes",
-      "/services/audit-seo-technique",
-      "/services/automatisation-make",
-      "/services/automatisation-n8n",
-      "/services/automatisation-reseaux-sociaux",
-      "/services/base-de-connaissance-ia",
-      "/services/cold-email-b2b",
-      "/services/consultant-ia-claude",
-      "/services/crm-scoring-routing",
-      "/services/donnees-reporting",
-      "/services/integration-claude",
-      "/services/integration-hermes-agent",
-      "/services/integration-mistral-ai",
-      "/services/integration-openclaw",
-      "/services/landing-pages-tunnels",
-      "/services/lovable",
-      "/services/mvp-saas",
-      "/services/portail-client",
-      "/services/prospection-automatisee",
-      "/services/prospection-linkedin",
-      "/services/redaction-seo-contenu",
-      "/services/referencement-ia",
-      "/services/reporting-automatise",
-      "/services/seo-geo-contenu",
-      "/services/seo-local",
-      "/services/sequences-de-suivi",
-      "/services/shopify",
-      "/services/site-web-ia",
-      "/services/social-selling-ia",
-      "/services/sur-mesure-headless",
-      "/services/systeme-commercial",
-      "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
-      "/services/webflow",
-      "/services/wordpress",
-      "/tarifs",
-      "/technologies"
+      "/ressources/guides"
     ],
     "note": null
   },
   "brave": {
     "toSubmit": [
-      "https://waimia.com/blog/fusionner-chatgpt-personnel-business",
-      "https://waimia.com/blog/gpt-actions-personnalisees-mcp",
+      "https://waimia.com/blog/ia-zendesk-intercom-vs-assistant",
+      "https://waimia.com/ressources/guides/exports-erp-assistant-ia",
       "https://waimia.com/blog",
-      "https://waimia.com/blog/audit-site-internet-pme",
-      "https://waimia.com/blog/claude-ship-pme",
-      "https://waimia.com/blog/expertise-cse-projet-ia",
-      "https://waimia.com/ressources/comparatifs/geo-vs-seo",
-      "https://waimia.com/ressources/guides/audit-geo-pme",
-      "https://waimia.com/ressources/guides/cahier-des-charges-site-internet",
-      "https://waimia.com/ressources/guides/refonte-site-internet",
-      "https://waimia.com/ressources/outils/grille-audit-site-internet",
-      "https://waimia.com/secteurs/agence",
-      "https://waimia.com/secteurs/conseil",
-      "https://waimia.com/secteurs/esn",
-      "https://waimia.com/secteurs/industrie",
-      "https://waimia.com/services/audit-seo-technique",
-      "https://waimia.com/services/landing-page-google-ads",
-      "https://waimia.com/services/landing-pages-tunnels",
-      "https://waimia.com/services/lovable",
-      "https://waimia.com/services/maintenance-growth",
-      "https://waimia.com/services/publicite-en-ligne",
-      "https://waimia.com/services/redaction-seo-contenu",
-      "https://waimia.com/services/referencement-ia",
-      "https://waimia.com/services/seo-geo-contenu",
-      "https://waimia.com/services/seo-local",
-      "https://waimia.com/services/shopify",
-      "https://waimia.com/services/site-web-ia",
-      "https://waimia.com/services/sur-mesure-headless",
-      "https://waimia.com/services/systeme-acquisition",
-      "https://waimia.com/services/webflow",
-      "https://waimia.com/services/wordpress",
-      "https://waimia.com/tarifs/marketing-digital",
-      "https://waimia.com/actualites",
-      "https://waimia.com/agence",
-      "https://waimia.com/agence/methode",
-      "https://waimia.com/audit-ia-pme",
-      "https://waimia.com/blog/acces-agent-ia-identifiants-pme",
-      "https://waimia.com/blog/agent-ia-24-7-pme",
-      "https://waimia.com/blog/agent-ia-toujours-actif-missions-pme",
-      "https://waimia.com/blog/agent-ia-vs-automatisation-classique-2026",
-      "https://waimia.com/blog/agents-ia-toujours-actifs-pme",
-      "https://waimia.com/blog/ai-act-article-50-images-publicitaires",
-      "https://waimia.com/blog/ai-mode-google-ai-overviews-pme",
-      "https://waimia.com/blog/apparaitre-dans-chatgpt-pme",
-      "https://waimia.com/blog/applications-internes-build-vs-buy-pme",
-      "https://waimia.com/blog/architecte-ia-role-pme",
-      "https://waimia.com/blog/automatisation-processus-metiers-pme",
-      "https://waimia.com/blog/automatiser-relance-devis-n8n",
-      "https://waimia.com/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil",
-      "https://waimia.com/blog/avis-n8n-vs-zapier-2026",
-      "https://waimia.com/blog/bloquer-entrainement-ia-robots-txt",
-      "https://waimia.com/blog/cabler-son-crm-en-10-jours",
-      "https://waimia.com/blog/cahier-des-charges-refonte-site",
-      "https://waimia.com/blog/chatbot-rh-pme",
-      "https://waimia.com/blog/chatgpt-dots-depuis-le-lancement",
-      "https://waimia.com/blog/chatgpt-dots-europe-disponibilite",
-      "https://waimia.com/blog/chatgpt-dots-regles-personnalisees-approbations",
-      "https://waimia.com/blog/chatgpt-pro-ou-business-petite-equipe",
-      "https://waimia.com/blog/chatgpt-shopping-e-commerce",
-      "https://waimia.com/blog/claude-chatgpt-mistral-offres-equipe",
-      "https://waimia.com/blog/claude-code-skills",
-      "https://waimia.com/blog/claude-cowork-windows",
-      "https://waimia.com/blog/claude-duet-france-acces-rgpd",
-      "https://waimia.com/blog/claude-duet-lancement-21-octobre-2026",
-      "https://waimia.com/blog/claude-duet-ou-claude-cowork",
-      "https://waimia.com/blog/claude-extension-chrome",
-      "https://waimia.com/blog/claude-fable-5-2-mythos-5-2",
-      "https://waimia.com/blog/claude-for-manufacturing-pme",
-      "https://waimia.com/blog/claude-max-ou-team-petite-equipe",
-      "https://waimia.com/blog/claude-meetings-pme",
-      "https://waimia.com/blog/claude-microsoft-copilot-pme",
-      "https://waimia.com/blog/claude-pro-vs-team",
-      "https://waimia.com/blog/claude-sheets-whiteboards-data",
-      "https://waimia.com/blog/cles-api-automatisation-securite-pme",
-      "https://waimia.com/blog/cnil-email-professionnel-devine-prospection",
-      "https://waimia.com/blog/comptes-ia-personnels-depart-salarie",
-      "https://waimia.com/blog/connecter-claude-wordpress-shopify-mcp",
-      "https://waimia.com/blog/consultation-cse-ia",
-      "https://waimia.com/blog/contenu-ia-seo-google-penalise",
-      "https://waimia.com/blog/cout-agent-ia-toujours-actif",
-      "https://waimia.com/blog/creer-agent-ia-claude",
-      "https://waimia.com/blog/dossier-competences-ia-esn",
-      "https://waimia.com/blog/etre-cite-par-perplexity",
-      "https://waimia.com/blog/faux-avis-ia",
-      "https://waimia.com/blog/fiche-entreprise-chatgpt-business-hub",
-      "https://waimia.com/blog/formation-ia-cpf-qualiopi",
-      "https://waimia.com/blog/formation-ia-finance-pme",
-      "https://waimia.com/blog/formation-ia-generative-pme",
-      "https://waimia.com/blog/formation-ia-marketing-pme",
-      "https://waimia.com/blog/formation-ia-rh-pme",
-      "https://waimia.com/blog/forward-deployed-engineer",
-      "https://waimia.com/blog/geo-local-recommande-par-les-ia",
-      "https://waimia.com/blog/hermes-agent-v0-22-modeles-locaux-connecteurs",
-      "https://waimia.com/blog/ia-agence-communication",
-      "https://waimia.com/blog/ia-artisan-batiment",
-      "https://waimia.com/blog/ia-auto-hebergee-open-webui-pme",
-      "https://waimia.com/blog/ia-cabinet-comptable",
-      "https://waimia.com/blog/ia-cabinet-conseil",
-      "https://waimia.com/blog/ia-e-commercant",
-      "https://waimia.com/blog/ia-editeur-saas",
-      "https://waimia.com/blog/ia-esn",
-      "https://waimia.com/blog/ia-organisme-de-formation",
-      "https://waimia.com/blog/ia-pme-guide-complet-2026",
-      "https://waimia.com/blog/ia-pme-industrielle",
-      "https://waimia.com/blog/ia-reponse-appel-offres-pme",
-      "https://waimia.com/blog/ia-rh-pme",
-      "https://waimia.com/blog/ia-sav-pme",
-      "https://waimia.com/blog/logiciel-seo-ia-pme",
-      "https://waimia.com/blog/n8n-c-est-quoi",
-      "https://waimia.com/blog/openclaw-2-0-migration-changements",
-      "https://waimia.com/blog/questionnaire-securite-ia",
-      "https://waimia.com/blog/refonte-site-seo-sans-perdre-trafic",
-      "https://waimia.com/blog/registre-maitrise-ia-article-4",
-      "https://waimia.com/blog/relance-factures-impayees-automatique-pme",
-      "https://waimia.com/blog/risques-claude-pme",
-      "https://waimia.com/blog/saisie-automatique-factures-pme",
-      "https://waimia.com/blog/securiser-openclaw-checklist",
-      "https://waimia.com/blog/seo-geo-etre-cite-par-les-ia-generatives",
-      "https://waimia.com/blog/tableau-de-bord-pme-quelles-donnees-suivre",
-      "https://waimia.com/blog/trier-emails-entrant-claude-n8n",
-      "https://waimia.com/blog/workflow-ia-exemples-pme",
-      "https://waimia.com/cas-clients",
-      "https://waimia.com/cas-clients/amploi",
-      "https://waimia.com/cas-clients/balzeo",
-      "https://waimia.com/cas-clients/brow-x-professionnel",
-      "https://waimia.com/cas-clients/desangles-peinture",
-      "https://waimia.com/cas-clients/inbound-value",
-      "https://waimia.com/cas-clients/isabelle-diaz-naturopathe",
-      "https://waimia.com/cas-clients/les-carnets-de-montpellier",
-      "https://waimia.com/cas-clients/prototypes-internes",
-      "https://waimia.com/cas-clients/sprinkable-airess",
-      "https://waimia.com/cas-clients/virtuoseos",
-      "https://waimia.com/cas-clients/waimia-os",
-      "https://waimia.com/cas-usages",
-      "https://waimia.com/cas-usages/centraliser-donnees",
-      "https://waimia.com/cas-usages/finance-comptabilite",
-      "https://waimia.com/cas-usages/generer-plus-de-leads",
-      "https://waimia.com/cas-usages/rh",
-      "https://waimia.com/cas-usages/standardiser-processus",
-      "https://waimia.com/cas-usages/support-sav",
-      "https://waimia.com/cgv",
-      "https://waimia.com/conformite-ia",
-      "https://waimia.com/equipe/simon-beros",
-      "https://waimia.com/formations/automatisation",
-      "https://waimia.com/formations/chatgpt",
-      "https://waimia.com/formations/claude",
-      "https://waimia.com/formations/make",
-      "https://waimia.com/formations/n8n",
-      "https://waimia.com/implantations",
-      "https://waimia.com/implantations/bordeaux",
-      "https://waimia.com/implantations/dijon",
-      "https://waimia.com/implantations/lille",
-      "https://waimia.com/implantations/lyon",
-      "https://waimia.com/implantations/marseille",
-      "https://waimia.com/implantations/montpellier",
-      "https://waimia.com/implantations/nantes",
-      "https://waimia.com/implantations/paris",
-      "https://waimia.com/implantations/strasbourg",
-      "https://waimia.com/implantations/toulouse",
-      "https://waimia.com/manifesto",
-      "https://waimia.com/mentions-legales",
-      "https://waimia.com/politique-confidentialite",
       "https://waimia.com/ressources",
-      "https://waimia.com/ressources/comparatifs",
-      "https://waimia.com/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
-      "https://waimia.com/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
-      "https://waimia.com/ressources/comparatifs/claude-code-vs-cursor",
-      "https://waimia.com/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
-      "https://waimia.com/ressources/comparatifs/claude-vs-chatgpt-pme",
-      "https://waimia.com/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
-      "https://waimia.com/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
-      "https://waimia.com/ressources/comparatifs/hermes-agent-vs-openclaw",
-      "https://waimia.com/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
-      "https://waimia.com/ressources/comparatifs/mistral-vs-claude-pme",
-      "https://waimia.com/ressources/comparatifs/n8n-vs-make",
-      "https://waimia.com/ressources/comparatifs/n8n-vs-make-vs-zapier",
-      "https://waimia.com/ressources/diagnostics/maturite-ia",
-      "https://waimia.com/ressources/guides",
-      "https://waimia.com/ressources/guides/accompagnement-ia-pme",
-      "https://waimia.com/ressources/guides/agent-ia-definition",
-      "https://waimia.com/ressources/guides/agent-sav-architecture",
-      "https://waimia.com/ressources/guides/ai-act-pme-calendrier",
-      "https://waimia.com/ressources/guides/aides-financement-projet-ia",
-      "https://waimia.com/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "https://waimia.com/ressources/guides/chatgpt",
-      "https://waimia.com/ressources/guides/chatgpt-dots",
-      "https://waimia.com/ressources/guides/choisir-agence-ia-pme",
-      "https://waimia.com/ressources/guides/claude-code-entreprise",
-      "https://waimia.com/ressources/guides/claude-cowork",
-      "https://waimia.com/ressources/guides/claude-design",
-      "https://waimia.com/ressources/guides/claude-duet",
-      "https://waimia.com/ressources/guides/claude-for-small-business",
-      "https://waimia.com/ressources/guides/claude-gratuit",
-      "https://waimia.com/ressources/guides/claude-ia",
-      "https://waimia.com/ressources/guides/claude-in-chrome-entreprise",
-      "https://waimia.com/ressources/guides/claude-managed-agents",
-      "https://waimia.com/ressources/guides/claude-plugins-entreprise",
-      "https://waimia.com/ressources/guides/claude-pme",
-      "https://waimia.com/ressources/guides/claude-rgpd-pme",
-      "https://waimia.com/ressources/guides/claude-skills",
-      "https://waimia.com/ressources/guides/claude-tpe",
-      "https://waimia.com/ressources/guides/combien-coute-un-agent-ia-pme",
-      "https://waimia.com/ressources/guides/cout-integration-claude-pme",
-      "https://waimia.com/ressources/guides/cout-projet-ia-pme",
-      "https://waimia.com/ressources/guides/deepseek",
-      "https://waimia.com/ressources/guides/devis-automatise",
-      "https://waimia.com/ressources/guides/financement-formation-ia-opco",
-      "https://waimia.com/ressources/guides/gemini",
-      "https://waimia.com/ressources/guides/grok",
-      "https://waimia.com/ressources/guides/hermes-agent",
-      "https://waimia.com/ressources/guides/llm-rag-dirigeant",
-      "https://waimia.com/ressources/guides/mcp-claude",
-      "https://waimia.com/ressources/guides/mesurer-visibilite-ia-chatgpt",
-      "https://waimia.com/ressources/guides/mistral-ai",
-      "https://waimia.com/ressources/guides/n8n-auto-heberge-rgpd",
-      "https://waimia.com/ressources/guides/n8n-prix",
-      "https://waimia.com/ressources/guides/openclaw",
-      "https://waimia.com/ressources/guides/prompt-engineering-pme",
-      "https://waimia.com/ressources/guides/quel-modele-claude-choisir",
-      "https://waimia.com/ressources/guides/refonte-logiciel-metier",
-      "https://waimia.com/ressources/guides/roi-automatisation",
-      "https://waimia.com/ressources/guides/second-cerveau-entreprise",
-      "https://waimia.com/ressources/guides/taches-a-automatiser-pme",
-      "https://waimia.com/ressources/guides/tutoriel-make-tri-emails-claude",
-      "https://waimia.com/ressources/outils",
-      "https://waimia.com/ressources/outils/calculateur-roi-ia",
-      "https://waimia.com/ressources/outils/charte-ia-entreprise",
-      "https://waimia.com/ressources/outils/checklist-90-jours-claude",
-      "https://waimia.com/ressources/outils/grille-taches-a-automatiser",
-      "https://waimia.com/ressources/outils/guide-achat-claude-pme",
-      "https://waimia.com/ressources/outils/kit-conformite-claude-entreprise",
-      "https://waimia.com/secteurs/batiment",
-      "https://waimia.com/secteurs/e-commerce",
-      "https://waimia.com/secteurs/startup-logiciel",
-      "https://waimia.com/services",
-      "https://waimia.com/services/agent-qualification-leads",
-      "https://waimia.com/services/agent-support-client",
-      "https://waimia.com/services/agent-traitement-documents",
-      "https://waimia.com/services/agents-ia",
-      "https://waimia.com/services/agents-ia-open-source",
-      "https://waimia.com/services/applications-internes",
-      "https://waimia.com/services/automatisation-make",
-      "https://waimia.com/services/automatisation-n8n",
-      "https://waimia.com/services/automatisation-reseaux-sociaux",
-      "https://waimia.com/services/automatisations",
-      "https://waimia.com/services/base-de-connaissance-ia",
-      "https://waimia.com/services/centralisation-donnees",
-      "https://waimia.com/services/cold-email-b2b",
-      "https://waimia.com/services/consultant-ia-claude",
-      "https://waimia.com/services/crm-scoring-routing",
-      "https://waimia.com/services/donnees-reporting",
-      "https://waimia.com/services/integration-chatgpt-openai",
-      "https://waimia.com/services/integration-claude",
-      "https://waimia.com/services/integration-hermes-agent",
-      "https://waimia.com/services/integration-mistral-ai",
-      "https://waimia.com/services/integration-openclaw",
-      "https://waimia.com/services/mvp-saas",
-      "https://waimia.com/services/portail-client",
-      "https://waimia.com/services/prospection-automatisee",
-      "https://waimia.com/services/prospection-linkedin",
-      "https://waimia.com/services/reporting-automatise",
-      "https://waimia.com/services/sequences-de-suivi",
-      "https://waimia.com/services/social-selling-ia",
-      "https://waimia.com/services/systeme-commercial",
-      "https://waimia.com/services/systemes-operationnels-ia",
-      "https://waimia.com/services/tableau-de-bord-direction",
-      "https://waimia.com/sources-methodologie",
-      "https://waimia.com/tarifs",
-      "https://waimia.com/technologies",
-      "https://waimia.com/blog/analyser-avis-clients-ia-rgpd",
-      "https://waimia.com/blog/claude-artefacts-applications-bureau",
-      "https://waimia.com/blog/plugin-make-claude"
+      "https://waimia.com/ressources/guides"
     ],
-    "count": 272,
-    "note": "272 URL à soumettre une par une sur https://search.brave.com/submit-url (URL nouvelles ou modifiées), par la tâche planifiée « Soumission Brave hebdomadaire Waimia ». Ce script ne soumet rien."
+    "count": 5,
+    "note": "5 URL à soumettre une par une sur https://search.brave.com/submit-url (URL nouvelles ou modifiées), par la tâche planifiée « Soumission Brave hebdomadaire Waimia ». Ce script ne soumet rien."
   },
   "feeds": {
-    "entryCount": 145,
+    "entryCount": 135,
     "byTheme": {
-      "automatisation-agents": 60,
-      "seo-geo": 36,
-      "editeurs": 35,
-      "reglementation": 14
+      "automatisation-agents": 57,
+      "editeurs": 32,
+      "seo-geo": 35,
+      "reglementation": 11
     },
     "feedsInError": [],
     "entries": [
       {
-        "title": "Woman evicted after landlord's AI assistant told her she could delay rent",
-        "link": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-        "date": "2026-11-28",
+        "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+        "link": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+        "date": "2026-11-29",
+        "source": "Simon Willison's Weblog",
+        "theme": "automatisation-agents",
+        "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the…"
+      },
+      {
+        "title": "Claude and I found a dwarf planet candidate",
+        "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "date": "2026-11-29",
         "source": "Hacker News (une)",
         "theme": "automatisation-agents",
-        "summary": "Article URL: https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai Comments URL: https://news.ycombinator.com/item?id=50673521 Points: 149 #…"
+        "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 83 # Comments: 43"
+      },
+      {
+        "title": "Developing a workflow to automate repetitive tasks in XLS formats",
+        "link": "https://community.n8n.io/t/developing-a-workflow-to-automate-repetitive-tasks-in-xls-formats/331907",
+        "date": "2026-11-29",
+        "source": "n8n Community · Announcements",
+        "theme": "editeurs",
+        "summary": "I am developing a workflow in which one node needs to extract data from a PDF file—specifically a table containing payment records. Another node has already…"
+      },
+      {
+        "title": "sqlite-utils 4.2.2",
+        "link": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+        "date": "2026-11-29",
+        "source": "Simon Willison's Weblog",
+        "theme": "automatisation-agents",
+        "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf…"
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "link": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "date": "2026-11-29",
+        "source": "Hacker News (une)",
+        "theme": "automatisation-agents",
+        "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 168 # Comments: 93"
+      },
+      {
+        "title": "Click Data Coming To Google Search Console Generative Al Report",
+        "link": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+        "date": "2026-11-29",
+        "source": "Search Engine Roundtable",
+        "theme": "seo-geo",
+        "summary": "In the coming weeks, Google will add click data to reports for its Search Console Generative AI features report, according to an anonymous source. Google will…"
+      },
+      {
+        "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+        "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+        "date": "2026-11-29",
+        "source": "Hacker News (une)",
+        "theme": "automatisation-agents",
+        "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 215 # Comments: 93"
+      },
+      {
+        "title": "Google Search Ranking Volatility - The Calm Before The Storm",
+        "link": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+        "date": "2026-11-29",
+        "source": "Search Engine Roundtable",
+        "theme": "seo-geo",
+        "summary": "Google just completed the rollout of the Google November 2026 core update and then preannounced the December 2026 core update. Additionally, Google released…"
+      },
+      {
+        "title": "Suggested next nodes in the nodes panel, without AI",
+        "link": "https://community.n8n.io/t/suggested-next-nodes-in-the-nodes-panel-without-ai/331782",
+        "date": "2026-11-29",
+        "source": "n8n Community · Announcements",
+        "theme": "editeurs",
+        "summary": "The idea is: When you click + on a node’s output, show a short “Suggested” list at the top of the nodes panel: the nodes that most often come next after this…"
+      },
+      {
+        "title": "Warn in the editor when an expression points to a field that no longer exists",
+        "link": "https://community.n8n.io/t/warn-in-the-editor-when-an-expression-points-to-a-field-that-no-longer-exists/331780",
+        "date": "2026-11-29",
+        "source": "n8n Community · Announcements",
+        "theme": "editeurs",
+        "summary": "The idea is: Show a warning on a node when one of its expressions points to a path that does not exist in the upstream node’s last known output (run data or…"
+      },
+      {
+        "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+        "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "date": "2026-11-28",
+        "source": "Simon Willison's Weblog",
+        "theme": "automatisation-agents",
+        "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than…"
+      },
+      {
+        "title": "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
+        "link": "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
+        "date": "2026-11-28",
+        "source": "ActuIA",
+        "theme": "automatisation-agents",
+        "summary": "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits,…"
+      },
+      {
+        "title": "datasette-charts-pie 0.1a0",
+        "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+        "date": "2026-11-28",
+        "source": "Simon Willison's Weblog",
+        "theme": "automatisation-agents",
+        "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to…"
+      },
+      {
+        "title": "datasette-charts 0.5a0",
+        "link": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+        "date": "2026-11-28",
+        "source": "Simon Willison's Weblog",
+        "theme": "automatisation-agents",
+        "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates…"
       },
       {
         "title": "datasette-charts 0.4a0",
@@ -8137,28 +7952,12 @@
         "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually…"
       },
       {
-        "title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph",
-        "link": "https://sessiongraph.ai/",
-        "date": "2026-11-27",
-        "source": "Hacker News (une)",
-        "theme": "automatisation-agents",
-        "summary": "Article URL: https://sessiongraph.ai/ Comments URL: https://news.ycombinator.com/item?id=50671651 Points: 44 # Comments: 23"
-      },
-      {
         "title": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note via @sejournal, @MattGSouthern",
         "link": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
         "date": "2026-11-27",
         "source": "Search Engine Journal · News",
         "theme": "seo-geo",
         "summary": "Google moved its 404 guidance into Search Central and now says 410s generally get crawled less often, while treating both codes the same for indexing. The post…"
-      },
-      {
-        "title": "Prospero: Bloat-free, native AI coding harness with ImGui",
-        "link": "https://github.com/skeeto/prospero",
-        "date": "2026-11-27",
-        "source": "Hacker News (une)",
-        "theme": "automatisation-agents",
-        "summary": "Article URL: https://github.com/skeeto/prospero Comments URL: https://news.ycombinator.com/item?id=50671275 Points: 54 # Comments: 16"
       },
       {
         "title": "Google Says Promotion Mode Now Supports Shopping Campaigns via @sejournal, @MattGSouthern",
@@ -8265,14 +8064,6 @@
         "summary": "Google Merchant Center may be rolling out the Ads opportunities feature in Google Merchant Center for Agencies, which we covered twice already. Now, some…"
       },
       {
-        "title": "Copilot Has Ads From Microsoft Advertising",
-        "link": "https://www.seroundtable.com/microsoft-advertising-ads-in-copilot-42629.html",
-        "date": "2026-11-27",
-        "source": "Search Engine Roundtable",
-        "theme": "seo-geo",
-        "summary": "Microsoft is showing ads in Copilot responses to some users powered by Microsoft Advertising. I don't think this is new, I see some examples of this from…"
-      },
-      {
         "title": "IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS",
         "link": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
         "date": "2026-11-27",
@@ -8359,14 +8150,6 @@
         "source": "Simon Willison's Weblog",
         "theme": "automatisation-agents",
         "summary": "Release: datasette-mcp 0.4 Fixed for compatibility with Datasette 1.0a44 . Tags: model-context-protocol , datasette"
-      },
-      {
-        "title": "Ask Jeeves At Macy's Thanksgiving Day Parade (Old Photos)",
-        "link": "https://www.seroundtable.com/ask-jeeves-macys-thanksgiving-day-parade-42628.html",
-        "date": "2026-11-26",
-        "source": "Search Engine Roundtable",
-        "theme": "seo-geo",
-        "summary": "On Thanksgiving day we normally have the Macy's Thanksgiving Day Parade in New York City but today, for the first time, it was postponed due to weather. And…"
       },
       {
         "title": "Intelligence artificielle : quels usages dans les industries culturelles et créatives ?",
@@ -8553,28 +8336,12 @@
         "summary": "Google's crawler docs now list pageburst, which renders pages for Google Ads and ignores robots.txt, plus more existing user agents to check in server logs.…"
       },
       {
-        "title": "Quoting Scott Aaronson",
-        "link": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-        "date": "2026-11-25",
-        "source": "Simon Willison's Weblog",
-        "theme": "automatisation-agents",
-        "summary": "It’s now obvious that we’ll be getting, not one-off solutions to this or that complexity question, but a whole new continent of mathematical truth, one that…"
-      },
-      {
         "title": "🔥 Feature Spotlight: IP Whitelisting for MCP Toolboxes 🧰",
         "link": "https://community.make.com/t/feature-spotlight-ip-whitelisting-for-mcp-toolboxes/120545",
         "date": "2026-11-25",
         "source": "Make Community · News",
         "theme": "editeurs",
         "summary": "IP Whitelisting for MCP Toolboxes limits connections to trusted public IP addresses Control which networks can connect to each MCP Toolbox, alongside the…"
-      },
-      {
-        "title": "datasette-charts 0.3a0",
-        "link": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-        "date": "2026-11-25",
-        "source": "Simon Willison's Weblog",
-        "theme": "automatisation-agents",
-        "summary": "Release: datasette-charts 0.3a0 I added chart annotations to datasette-charts ! You can now render a chart and then annotate it with lines, shaded areas,…"
       },
       {
         "title": "AI Budget Monitoring Node – Remaining Credits, Usage Forecasts & Proactive Alerts",
@@ -8777,14 +8544,6 @@
         "summary": "The idea is: Add a switch “Create Customer if They Do Not Exist” to the Ticket > Create operation of the Zammad node. My use case: A bot user creates support…"
       },
       {
-        "title": "Three LLM inflection points in twelve months",
-        "link": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-        "date": "2026-11-24",
-        "source": "Simon Willison's Weblog",
-        "theme": "automatisation-agents",
-        "summary": "I gave a keynote at the AI Engineer Code Summit a couple of weeks ago, constructed around the idea that there have been three significant inflection points in…"
-      },
-      {
         "title": "Google Explains How To Send Feedback On A Core Update via @sejournal, @MattGSouthern",
         "link": "https://www.searchenginejournal.com/google-documents-advance-notice-for-significant-ranking-updates/598773/",
         "date": "2026-11-24",
@@ -8807,14 +8566,6 @@
         "source": "Abondance",
         "theme": "seo-geo",
         "summary": "Ce qu'il faut retenir : Google a préannoncé le 24 novembre 2026 sa core update de décembre 2026, sans date de lancement : un porte-parole a précisé à Search…"
-      },
-      {
-        "title": "GPT 6.2 Astra Solves a Historical Mystery",
-        "link": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-        "date": "2026-11-24",
-        "source": "Simon Willison's Weblog",
-        "theme": "automatisation-agents",
-        "summary": "GPT 6.2 Astra Solves a Historical Mystery Here's an interesting case-study in using GPT-6.2 Astra for historical research, from history professor Mark…"
       },
       {
         "title": "How Gemini is changing the game for Golden State's organization and fans.",
@@ -8969,14 +8720,6 @@
         "summary": "Le SEO aura peut-être bientôt sa propre extension ! La candidature est publique sur le site de l'ICANN, l'organisme qui coordonne les noms de domaine dans le…"
       },
       {
-        "title": "datasette-charts 0.2a1",
-        "link": "https://simonwillison.net/2026/Nov/24/datasette-charts-2/",
-        "date": "2026-11-24",
-        "source": "Simon Willison's Weblog",
-        "theme": "automatisation-agents",
-        "summary": "Release: datasette-charts 0.2a1 Minor UI improvements: Collapsing the suggested charts section now leaves the chart visible. Following a link to a chart opens…"
-      },
-      {
         "title": "Which AI models can you automate on Zapier? (OpenAI, Anthropic, Google, Moonshot AI, Z.ai, and more)",
         "link": "https://zapier.com/blog/ai-models-on-zapier",
         "date": "2026-11-24",
@@ -9097,14 +8840,6 @@
         "summary": "Ce qu'il faut retenir : Google a créé dans le robots.txt de google.com un groupe « __usage_ai-training » de 42 robots d'entraînement IA (GPTBot, ClaudeBot,…"
       },
       {
-        "title": "Les prix de près d'un marchand sur deux échappent aux robots d'IA",
-        "link": "https://www.actuia.com/actualite/les-prix-de-pres-dun-marchand-sur-deux-echappent-aux-robots-dia/",
-        "date": "2026-11-23",
-        "source": "ActuIA",
-        "theme": "automatisation-agents",
-        "summary": "Fasterize a mesuré la préparation technique de 1 469 grands sites français face aux robots et aux agents d'IA. Chez près d'un marchand sur deux, des prix ou…"
-      },
-      {
         "title": "The Monday morning incident: your “Lead Routing” workflow stopped routing",
         "link": "https://blog.n8n.io/the-monday-morning-incident-your-lead-routing-workflow-stopped-routing/",
         "date": "2026-11-23",
@@ -9175,115 +8910,11 @@
         "source": "OpenAI News",
         "theme": "editeurs",
         "summary": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations."
-      },
-      {
-        "title": "Audit event for stopped executions (who stopped it), including waiting executions",
-        "link": "https://community.n8n.io/t/audit-event-for-stopped-executions-who-stopped-it-including-waiting-executions/330232",
-        "date": "2026-11-23",
-        "source": "n8n Community · Announcements",
-        "theme": "editeurs",
-        "summary": "The idea is: When a user stops an execution (the Stop button in the UI, “Stop all”, or POST /api/v1/executions/:id/stop ), n8n should send an audit event…"
-      },
-      {
-        "title": "Perplexity and Intelligence",
-        "link": "https://openai.com/index/perplexity-and-intelligence",
-        "date": "2026-11-22",
-        "source": "OpenAI News",
-        "theme": "editeurs",
-        "summary": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities."
-      },
-      {
-        "title": "The most misunderstood graph in AI just got a major update",
-        "link": "https://www.technologyreview.com/2026/11/20/1149399/the-most-misunderstood-graph-in-ai-just-got-a-major-update/",
-        "date": "2026-11-20",
-        "source": "MIT Technology Review · AI",
-        "theme": "automatisation-agents",
-        "summary": "A new report from the AI evaluation nonprofit METR finds that some AI capabilities are continuing to improve along an exponential trajectory—but it also…"
-      },
-      {
-        "title": "LangSmith Tool Gateway: Secure, governed tool use for agents",
-        "link": "https://www.langchain.com/blog/langsmith-tool-gateway",
-        "date": "2026-11-20",
-        "source": "LangChain Blog",
-        "theme": "automatisation-agents",
-        "summary": "LangSmith Tool Gateway, now in Public Beta, handles credentials, identity, and access for every agent tool call, with policies, approvals, and traces."
-      },
-      {
-        "title": "Get your year-end tasks done with new Connected Apps.",
-        "link": "https://blog.google/products-and-platforms/products/search/connected-apps-holiday-errands/",
-        "date": "2026-11-20",
-        "source": "Google · The Keyword (Search)",
-        "theme": "seo-geo",
-        "summary": "Google Connected Apps simplify your year-end tasks. Manage groceries, credit scores, and home services directly in Search. Get the details for November 2026."
-      },
-      {
-        "title": "Why agent governance starts with observability",
-        "link": "https://www.langchain.com/blog/agent-governance-observability",
-        "date": "2026-11-20",
-        "source": "LangChain Blog",
-        "theme": "automatisation-agents",
-        "summary": "A strong AI agent governance strategy"
-      },
-      {
-        "title": "Introducing MirrorFly Teams: A Unified Collaboration Platform for Seamless Team Communication",
-        "link": "https://community.n8n.io/t/introducing-mirrorfly-teams-a-unified-collaboration-platform-for-seamless-team-communication/329820",
-        "date": "2026-11-20",
-        "source": "n8n Community · Announcements",
-        "theme": "editeurs",
-        "summary": "Is your feature request related to a problem? Please describe. Currently, users who rely on MirrorFly Teams for business communication and collaboration may…"
-      },
-      {
-        "title": "IA et éducation : une résolution mondiale pour la protection des données",
-        "link": "https://www.cnil.fr/fr/gpa-ia-education",
-        "date": "2026-11-20",
-        "source": "CNIL · Actualités",
-        "theme": "reglementation",
-        "summary": "En novembre 2026, l’Assemblée mondiale pour la protection de la vie privée (Global Privacy Assembly) a adopté une résolution sur l’intelligence artificielle…"
-      },
-      {
-        "title": "48e Assemblée mondiale pour la protection de la vie privée (GPA)",
-        "link": "https://www.cnil.fr/fr/48e-gpa",
-        "date": "2026-11-20",
-        "source": "CNIL · Actualités",
-        "theme": "reglementation",
-        "summary": "L’Assemblée mondiale pour la protection de la vie privée (ou Global Privacy Assembly), qui rassemble plus de 130 autorités de protection des données de plus de…"
-      },
-      {
-        "title": "Pixels de suivi dans les courriels : la CNIL sollicite un premier retour d’expérience sur sa recommandation",
-        "link": "https://www.cnil.fr/fr/recommandation-pixels-retour-dexperience",
-        "date": "2026-11-20",
-        "source": "CNIL · Actualités",
-        "theme": "reglementation",
-        "summary": "Le 14 avril 2026, la CNIL a publié sa recommandation sur les pixels de suivi dans les courriels. Elle invite désormais les acteurs concernés, expéditeurs de…"
-      },
-      {
-        "title": "OpenRouter Chat Model: add app attribution options (HTTP-Referer / X-OpenRouter-Title headers)",
-        "link": "https://community.n8n.io/t/openrouter-chat-model-add-app-attribution-options-http-referer-x-openrouter-title-headers/329770",
-        "date": "2026-11-20",
-        "source": "n8n Community · Announcements",
-        "theme": "editeurs",
-        "summary": "The idea is: Add an “App Attribution” option group to the OpenRouter Chat Model node. It sets the headers that OpenRouter uses to attribute requests to an app:…"
-      },
-      {
-        "title": "🔥 Feature Spotlight: Organize your scenario library with bulk actions",
-        "link": "https://community.make.com/t/feature-spotlight-organize-your-scenario-library-with-bulk-actions/120221",
-        "date": "2026-11-20",
-        "source": "Make Community · News",
-        "theme": "editeurs",
-        "summary": "Organize your scenario library in one move, not one scenario at a time Keeping a growing scenario library organized takes time when every folder move, label…"
-      },
-      {
-        "title": "Combatting adversarial distillation",
-        "link": "https://openai.com/index/combatting-adversarial-distillation",
-        "date": "2026-11-20",
-        "source": "OpenAI News",
-        "theme": "editeurs",
-        "summary": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction."
       }
     ]
   },
   "competitors": {
-    "totalNew": 3,
+    "totalNew": 7,
     "competitorsInError": [],
     "rows": [
       {
@@ -9325,42 +8956,71 @@
       {
         "domain": "claudin.tech",
         "role": "marche",
-        "urlCount": 270,
+        "urlCount": 271,
         "baseline": false,
-        "newCount": 3,
+        "newCount": 1,
         "removedCount": 0,
         "newUrls": [
           {
-            "url": "https://www.claudin.tech/blog/claude-vs-chatgpt-finance",
-            "lastmod": "2026-11-28T02:35:33+01:00",
-            "title": "Claude finance vs ChatGPT finance : que choisir ? - ClaudIn",
-            "h1": "Claude finance vs ChatGPT finance : que choisir en PME ?",
-            "description": "Claude finance vs ChatGPT finance : prix des sièges, agents de clôture, Excel, stockage des données et cas où ChatGPT gagne, pour la DAF d'une PME ou d'une ETI."
-          },
-          {
-            "url": "https://www.claudin.tech/blog/claude-rh-plugin-human-resources",
-            "lastmod": "2026-11-27T02:26:35+01:00",
-            "title": "Claude RH face au Code du travail et à l'AI Act - ClaudIn",
-            "h1": "Le plugin Claude RH face au Code du travail et à l'AI Act",
-            "description": "Claude RH : les 12 briques du plugin Human Resources d'Anthropic, celles à encadrer selon le Code du travail et l'AI Act, et 6 réglages pour une DRH."
-          },
-          {
-            "url": "https://www.claudin.tech/blog/agicap-mcp-claude",
-            "lastmod": "2026-11-26T02:24:48+01:00",
-            "title": "Agicap MCP Claude : six erreurs à éviter en PME - ClaudIn",
-            "h1": "Agicap MCP Claude : six erreurs avant d'ouvrir votre trésorerie",
-            "description": "Agicap MCP Claude : lecture seule ou écriture, abonnement, connecteur, point du lundi planifié. Six erreurs à éviter avant d'ouvrir votre trésorerie à Claude."
+            "url": "https://www.claudin.tech/blog/pigment-claude-mcp-fpa",
+            "lastmod": "2026-11-29T02:35:02+01:00",
+            "title": "Pigment Claude pour la revue des écarts FP&A - ClaudIn",
+            "h1": "Pigment Claude pour la revue mensuelle des écarts FP&A",
+            "description": "Pigment Claude : 17 outils en lecture, 88 en mode avancé, accès IA bloc par bloc. Six étapes pour connecter l'équipe FP&A et tenir la revue des écarts."
           }
         ]
       },
       {
         "domain": "tensoria.fr",
         "role": "seo",
-        "urlCount": 847,
+        "urlCount": 853,
         "baseline": false,
-        "newCount": 0,
+        "newCount": 6,
         "removedCount": 0,
-        "newUrls": []
+        "newUrls": [
+          {
+            "url": "https://tensoria.fr/formations-ia/mise-en-place-claude-entreprise",
+            "lastmod": "2026-11-29",
+            "title": "Claude en entreprise : mise en place et prise en main",
+            "h1": "Claude en entreprise : mise en place et prise en main en une journée",
+            "description": "Mise en place de Claude Team : comptes, SSO, connecteurs, projets et charte en une demi-journée, puis une demi-journée de prise en main pour l"
+          },
+          {
+            "url": "https://tensoria.fr/blog/mistral-vibe-entreprise",
+            "lastmod": "2026-11-29",
+            "title": "Mistral Vibe en entreprise, ce qui change après Le Chat",
+            "h1": "Mistral Vibe en entreprise, ce qui change après Le Chat",
+            "description": "Mistral Vibe en entreprise : ce qui change après Le Chat, l'offre Team à 24,99 $, les contrôles administrateur et ce que Mistral dit des données."
+          },
+          {
+            "url": "https://tensoria.fr/blog/rapport-intervention-photos-ia",
+            "lastmod": "2026-11-27",
+            "title": "Rapport d'intervention : automatiser la rédaction avec l'IA",
+            "h1": "Rapport d'intervention : automatiser la rédaction avec l'IA",
+            "description": "Rapport d'intervention : ce qu'il contient, où part le temps et comment choisir entre modèle Word, logiciel ou outil sur mesure."
+          },
+          {
+            "url": "https://tensoria.fr/blog/rapport-genere-ia-interface-relecture",
+            "lastmod": "2026-11-27",
+            "title": "Rapports générés par IA : pourquoi l'IA seule ne suffit pas",
+            "h1": "Rapports générés par IA : pourquoi l'IA seule ne suffit pas",
+            "description": "Sur un rapport généré par IA, le gain dépend aussi de l'écran de relecture. Retour sur un projet d'expertise et ce qu'il faut exiger d'un outil."
+          },
+          {
+            "url": "https://tensoria.fr/blog/publipostage-ou-generation-documents-ia",
+            "lastmod": "2026-11-27",
+            "title": "Publipostage ou IA : que choisir pour vos documents types ?",
+            "h1": "Publipostage ou IA : que choisir pour vos documents types ?",
+            "description": "Publipostage Word ou génération de documents par IA : quand la fusion d'un tableau suffit, où elle s'arrête, et ce qu'une IA ajoute. Tableau de décision."
+          },
+          {
+            "url": "https://tensoria.fr/blog/pre-etat-date-contenu-documents-automatisation",
+            "lastmod": "2026-11-27",
+            "title": "Pré-état daté : contenu, documents à réunir, automatisation",
+            "h1": "Pré-état daté : contenu, documents à réunir, automatisation",
+            "description": "Pré-état daté : ce qu'il contient, les documents à réunir (PV d'AG, carnet d'entretien), la différence avec l'état daté et ce qui s'automatise."
+          }
+        ]
       }
     ]
   }
