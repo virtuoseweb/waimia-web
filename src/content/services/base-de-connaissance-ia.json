@@ -3,11 +3,11 @@
   "title_fr": "Base de connaissance IA pour entreprise · Waimia",
   "seoTitle_fr": "Base de connaissance IA pour entreprise : réponses sourcées",
   "title_en": "AI knowledge base for business · Waimia",
-  "description_fr": "Une base de connaissance IA répond depuis vos documents, cite ses sources et respecte les droits d'accès. L'audit gratuit de 45 min dit si elle vaut le coût.",
+  "description_fr": "Assistant IA pour la base de connaissance de votre entreprise : projet Claude, module de votre wiki ou sur mesure. Réponses sourcées, droits respectés.",
   "description_en": "An AI knowledge base answers from your documents, cites its sources and respects access rights. The free 45-minute audit tells whether it is worth the cost.",
   "slug": "base-de-connaissance-ia",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-11-30",
   "category": "agents",
   "tags": [
     "base-de-connaissance-ia",
@@ -83,7 +83,7 @@
       },
       "kicker_fr": "§ Base de connaissance IA",
       "kicker_en": "§ AI knowledge base",
-      "h1_fr": "Base de connaissance IA : vos documents, chaque réponse avec sa source",
+      "h1_fr": "Base de connaissance IA pour entreprise : vos documents, chaque réponse avec sa source",
       "h1_en": "AI knowledge base: your documents, every answer with its source",
       "lede_fr": "Vos procédures, offres et comptes rendus existent déjà, mais restent introuvables quand on en a besoin. Nous branchons sur ces documents un assistant qui répond en français aux questions de votre équipe, avec la source. Audit gratuit de 45 minutes, cadrage de 10 heures à {{prix.sprint}} € HT, puis un pilote sur un seul service ; le reste se chiffre selon le volume de documents.",
       "lede_en": "Your procedures, offers, meeting notes and standard replies already exist, but cannot be found when needed. An AI knowledge base answers your team's questions in plain language, drawn from your documents, with the source.",
@@ -190,6 +190,68 @@
         "A few dozen pages are enough: a Claude project with those documents does the job, with no development",
         "Nobody will own keeping the documents up to date",
         "The real problem is a poorly used tool, not unfindable knowledge"
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Choisir",
+      "kicker_en": "§ Choosing",
+      "heading_fr": "Assistant IA pour la base de connaissance de l'entreprise : trois façons de faire",
+      "heading_en": "An AI assistant for your company knowledge base: three ways to do it",
+      "caption_fr": "Projets Claude décrits d'après l'aide d'Anthropic. Prix Waimia hors taxes, publics sur la page tarifs ; licences Claude en sus.",
+      "caption_en": "Claude projects as described in Anthropic's help centre. Waimia prices excl. VAT, on the pricing page; Claude licences extra.",
+      "columns_fr": [
+        "Option",
+        "Le bon choix si",
+        "Ce qu'elle ne fait pas",
+        "Ce que ça coûte"
+      ],
+      "columns_en": [
+        "Option",
+        "Right choice if",
+        "What it does not do",
+        "What it costs"
+      ],
+      "rows_fr": [
+        [
+          "Un projet Claude partagé",
+          "Quelques dizaines de documents stables, une équipe sur Claude Team ou Enterprise : documents et instructions du projet servent à chaque conversation, partage en lecture ou en écriture",
+          "Ne lit pas vos outils en continu : un document modifié se recharge à la main ; pas de droits d'accès document par document",
+          "Les licences Claude ; aucun développement"
+        ],
+        [
+          "Le module IA de votre outil de documentation",
+          "Tout votre savoir vit déjà dans un seul wiki ou un seul drive, bien tenu",
+          "Ignore ce qui vit ailleurs (messagerie, outil métier, tickets) ; vous dépendez des réglages de l'éditeur",
+          "L'option de l'éditeur, par utilisateur le plus souvent"
+        ],
+        [
+          "Un assistant sur mesure",
+          "Le savoir est éparpillé entre plusieurs outils, les droits d'accès doivent être repris tels quels, ou un agent doit s'en servir pour agir",
+          "Ne remplace pas le tri des documents ni la personne qui les tient à jour",
+          "Audit gratuit, puis sprint de cadrage à {{prix.sprint}} € HT pour 10 heures ; le reste sur devis"
+        ]
+      ],
+      "rows_en": [
+        [
+          "A shared Claude project",
+          "A few dozen stable documents, a team on Claude Team or Enterprise: project files and instructions apply to every chat, shareable with view or edit rights",
+          "Does not read your tools continuously; no per-document access rights",
+          "Claude licences; no development"
+        ],
+        [
+          "Your documentation tool's AI add-on",
+          "All your knowledge already lives in one well-kept wiki or drive",
+          "Ignores what lives elsewhere; you depend on the vendor's settings",
+          "The vendor's add-on, usually per user"
+        ],
+        [
+          "A custom assistant",
+          "Knowledge spread across several tools, access rights must be mirrored, or an agent must act on it",
+          "Does not replace sorting documents or the person who keeps them current",
+          "Free audit, then a 10-hour scoping sprint at {{prix.sprint}} € excl. VAT; the rest quoted"
+        ]
       ]
     },
     {
@@ -451,6 +513,18 @@
           "variant": "ghost"
         }
       ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic, Claude Help Center, « What are projects? », lu le 30 novembre 2026",
+      "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Help Center, « How can I create and manage projects? », lu le 30 novembre 2026",
+      "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+      "type": "enterprise"
     }
   ]
 }

@@ -781,7 +781,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 8,
+      "index": 9,
       "label": "Deux réalisations avec une base de connaissance",
       "background": "ink"
     },
@@ -2094,7 +2094,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 9,
+      "index": 10,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "paper"
     },
@@ -2649,7 +2649,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 21,
+      "index": 22,
       "label": "Six cas où vous n'avez pas besoin de Waimia",
       "background": "paper"
     },
@@ -3877,7 +3877,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 5,
+      "index": 6,
       "label": "L'architecture en mots simples",
       "background": "paper-2"
     },
@@ -7413,8 +7413,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 19,
-      "label": "#19",
+      "index": 18,
+      "label": "#18",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-pme.json",
+      "slug": "claude-pme",
+      "route": "/ressources/guides/claude-pme",
+      "index": 20,
+      "label": "#20",
       "background": "paper"
     },
     {
@@ -8781,8 +8790,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 4,
-      "label": "#4",
+      "index": 5,
+      "label": "#5",
       "background": "paper"
     },
     {
@@ -8790,8 +8799,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 6,
-      "label": "#6",
+      "index": 7,
+      "label": "#7",
       "background": "paper"
     },
     {
@@ -10024,7 +10033,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 20,
+      "index": 21,
       "label": "Ce que chaque option demande, et ce qu'elle coûte",
       "background": "paper-2"
     },
@@ -10652,6 +10661,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/base-de-connaissance-ia.json",
+      "slug": "base-de-connaissance-ia",
+      "route": "/services/base-de-connaissance-ia",
+      "index": 4,
+      "label": "Assistant IA pour la base de connaissance de l'entreprise : trois façons de faire",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/consultant-ia-claude.json",
       "slug": "consultant-ia-claude",
       "route": "/services/consultant-ia-claude",
@@ -10893,7 +10911,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 7,
+      "index": 8,
       "label": "De la première question au déploiement",
       "background": "paper-3"
     },
@@ -12139,7 +12157,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 25,
+      "index": 26,
       "label": "Déployer Claude en PME : les questions des acheteurs",
       "background": "paper"
     },
@@ -12526,7 +12544,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 11,
+      "index": 12,
       "label": "Questions fréquentes",
       "background": "paper"
     },
@@ -14028,7 +14046,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 26,
+      "index": 27,
       "label": "Vous savez par où commencer. Cadrons votre premier cas.",
       "background": "ink"
     },
@@ -14415,7 +14433,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 12,
+      "index": 13,
       "label": "Vérifions d'abord si vous en avez besoin.",
       "background": "ink"
     },
@@ -16217,7 +16235,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
       "index": 0,
-      "label": "Base de connaissance IA : vos documents, chaque réponse avec sa source",
+      "label": "Base de connaissance IA pour entreprise : vos documents, chaque réponse avec sa source",
       "background": "paper"
     },
     {
@@ -17088,7 +17106,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 18,
+      "index": 19,
       "label": "Recevez le kit conformité et administration de Claude",
       "background": "ink"
     },
@@ -17621,7 +17639,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 24,
+      "index": 25,
       "label": "Claude change chaque mois. Recevez seulement ce qui touche une PME.",
       "background": "ink"
     },
@@ -18783,7 +18801,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 22,
+      "index": 23,
       "label": "Du premier rendez-vous à l'équipe autonome",
       "background": "paper-3"
     },
@@ -20288,7 +20306,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 23,
+      "index": 24,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -20630,7 +20648,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 10,
+      "index": 11,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },

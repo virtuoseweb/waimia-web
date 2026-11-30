@@ -1228,7 +1228,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Base de connaissance IA : vos documents, chaque réponse avec sa source",
+        "label": "Base de connaissance IA pour entreprise : vos documents, chaque réponse avec sa source",
         "background": "paper"
       },
       {
@@ -1247,8 +1247,13 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-table-block",
+        "label": "Assistant IA pour la base de connaissance de l'entreprise : trois façons de faire",
+        "background": "paper-2"
+      },
+      {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#5",
         "background": "paper"
       },
       {
@@ -1258,7 +1263,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#7",
         "background": "paper"
       },
       {
@@ -9332,13 +9337,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-3"
       },
       {
+        "type": "editorial-prose",
+        "label": "#18",
+        "background": "paper"
+      },
+      {
         "type": "lead-capture-band",
         "label": "Recevez le kit conformité et administration de Claude",
         "background": "ink"
       },
       {
         "type": "editorial-prose",
-        "label": "#19",
+        "label": "#20",
         "background": "paper"
       },
       {
@@ -12291,6 +12301,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/agent-de-code-ci-github-actions",
+    "title": "Claude Code dans GitHub Actions, ou Codex : un agent de code dans votre CI sans exposer vos clés",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/agent-de-code-ci-github-actions.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/agent-ia-24-7-pme",
     "title": "Agent IA 24/7 pour une PME : ce qu'il tient seul",
     "group": "blog",
@@ -14365,6 +14384,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
     "routes": [
       "/blog",
       "/blog/acces-agent-ia-identifiants-pme",
+      "/blog/agent-de-code-ci-github-actions",
       "/blog/agent-ia-24-7-pme",
       "/blog/agent-ia-entreprise-exemples",
       "/blog/agent-ia-toujours-actif-missions-pme",
