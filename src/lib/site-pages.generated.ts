@@ -12724,6 +12724,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/claude-projets-coordinateur-team",
+    "title": "Nouveaux projets Claude : activés d'office sur Team le 9 décembre 2026, ce que le propriétaire décide avant",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-projets-coordinateur-team.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/claude-sheets-whiteboards-data",
     "title": "Claude Sheets, Whiteboards et Data, lancés le 10 novembre 2026 : ce qu'une PME règle avant de s'en servir",
     "group": "blog",
@@ -14431,6 +14440,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/claude-meetings-pme",
       "/blog/claude-microsoft-copilot-pme",
       "/blog/claude-pro-vs-team",
+      "/blog/claude-projets-coordinateur-team",
       "/blog/claude-sheets-whiteboards-data",
       "/blog/claude-ship-pme",
       "/blog/cles-api-automatisation-securite-pme",

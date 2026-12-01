@@ -4613,6 +4613,52 @@
       "mesureAttendue": "/ressources/guides/mistral-ai, requête « le chat mistral » : position 11,2 et 23 impressions sur 28 jours à la collecte du 30 novembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
       "resultat": null,
       "origine": "docs/seo/data/latest.json, collecte du 30 novembre 2026, performance.strikingDistance (cinquième ligne)."
+    },
+    {
+      "id": "actu-2026-12-01-claude-projets-team",
+      "type": "article",
+      "titreProvisoire": "Nouveaux projets Claude : activés d'office sur Team le 9 décembre 2026, ce que le propriétaire décide avant",
+      "requeteCible": "nouveaux projets claude team",
+      "intention": "Savoir ce que change la nouvelle version des projets Claude pour une organisation Team et s'il faut la laisser s'activer le 9 décembre.",
+      "urlCible": "/blog/claude-projets-coordinateur-team",
+      "angle": "Actualité (runbook 4.0). Recherche du 1er décembre 2026 : les pages lues (unite.ai/fr, neomanex.com, startuphub.ai, superpowerdaily.com) résument l'annonce (coordinateur, fils parallèles, Team par défaut le 9 décembre, exclusions ZDR et HIPAA) ; neomanex conseille « Keep disabled » sur le seul argument de la consommation. Aucune ne relève que les nouveaux projets ne sont pas partagés (la base commune d'une équipe reste en projet classique), qu'ils manquent aux exports de données, que le prérequis « Chat and Cowork unified » s'est activé d'office sur Team le 1er décembre, ni que les fils en cloud partent avec les connecteurs du compte ; aucune ne donne la marche à suivre du propriétaire Team ni de verdict par situation.",
+      "sourcesALire": [
+        "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise (lu le 1er décembre 2026)",
+        "https://support.claude.com/en/articles/18672918 (lu le 1er décembre 2026)",
+        "https://support.claude.com/en/articles/9517075-what-are-projects (lu le 1er décembre 2026)",
+        "https://support.claude.com/en/articles/18342806 (lu le 1er décembre 2026)",
+        "https://code.claude.com/docs/en/claude-projects (lu le 1er décembre 2026)",
+        "https://support.claude.com/en/articles/12138966-release-notes (lu le 1er décembre 2026)",
+        "https://claude.com/blog/projects-redesigned (lu le 1er décembre 2026)",
+        "https://www.unite.ai/fr/anthropic-expands-claude-projects-beta-to-team-and-enterprise-plans/ (lu le 1er décembre 2026)",
+        "https://neomanex.com/news/claude-projects-coordinator-beta-team-default-on-dec-9-keep-disabled (lu le 1er décembre 2026)",
+        "https://www.startuphub.ai/ai-news/artificial-intelligence/2026/anthropic-puts-claude-projects-to-work-in-parallel (lu le 1er décembre 2026)",
+        "https://superpowerdaily.com/posts/anthropic-brings-redesigned-claude-projects-to-team-and-enterprise-in-beta (lu le 1er décembre 2026)"
+      ],
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/claude-projets-coordinateur-team, requête « nouveaux projets claude team » : 0 impression au 1er décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
+      "resultat": null,
+      "origine": "Veille du 1er décembre 2026 (runbook 4.0) : claude.com/blog et notes de version de Claude du 30 novembre 2026 ; sujet absent de src/content. Volume non mesuré : à demander à Simon (Semrush)."
+    },
+    {
+      "id": "w49-revision-guide-claude-cowork-team",
+      "type": "révision",
+      "titreProvisoire": "Guide Claude Cowork : l'expérience unifiée active d'office sur Team depuis le 1er décembre 2026",
+      "requeteCible": "claude cowork team",
+      "intention": "Savoir où en est la fusion de Cowork et de la conversation sur les offres Team et Enterprise.",
+      "urlCible": "/ressources/guides/claude-cowork",
+      "angle": "Règle 4.1-4 : le guide disait « Team : fusion en bêta ». L'aide d'Anthropic pour l'offre Team indique une activation par défaut le 1er décembre 2026 (sauf « Keep disabled ») et le retrait de l'expérience séparée le 1er février 2027. Corrigé dans la liste, les deux tableaux et la FAQ, avec un lien vers l'actualité sur les nouveaux projets, dont c'est le prérequis.",
+      "sourcesALire": [
+        "https://support.claude.com/en/articles/18342806 (lu le 1er décembre 2026)"
+      ],
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/ressources/guides/claude-cowork : page à jour sur l'offre Team au 1er décembre 2026 (correction factuelle). Attendu : impressions sur 28 jours stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
+      "resultat": null,
+      "origine": "Veille du 1er décembre 2026 : support.claude.com/en/articles/18342806 (expérience unifiée sur Team) et 18672918 (nouveaux projets), qui rendent fausse la ligne « Team : fusion en bêta »."
     }
   ]
 }
