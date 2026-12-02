@@ -13165,6 +13165,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/n8n-self-healing-workflows",
+    "title": "n8n self-healing : l'Assistant prépare le correctif d'un workflow en échec, une personne décide",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/n8n-self-healing-workflows.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/openclaw-2-0-migration-changements",
     "title": "OpenClaw 2.0 : changements, migration et mise à jour sans casse",
     "group": "blog",
@@ -14489,6 +14498,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/logiciel-seo-ia-pme",
       "/blog/mods-claude-code-securite-pme",
       "/blog/n8n-c-est-quoi",
+      "/blog/n8n-self-healing-workflows",
       "/blog/openclaw-2-0-migration-changements",
       "/blog/plafond-depense-api-ia",
       "/blog/plugin-make-claude",

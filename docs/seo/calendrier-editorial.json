@@ -4659,6 +4659,55 @@
       "mesureAttendue": "/ressources/guides/claude-cowork : page à jour sur l'offre Team au 1er décembre 2026 (correction factuelle). Attendu : impressions sur 28 jours stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
       "resultat": null,
       "origine": "Veille du 1er décembre 2026 : support.claude.com/en/articles/18342806 (expérience unifiée sur Team) et 18672918 (nouveaux projets), qui rendent fausse la ligne « Team : fusion en bêta »."
+    },
+    {
+      "id": "actu-2026-12-02-n8n-self-healing",
+      "type": "article",
+      "titreProvisoire": "n8n self-healing : l'Assistant prépare le correctif d'un workflow en échec, une personne décide",
+      "requeteCible": "n8n self-healing",
+      "intention": "Savoir ce que fait l'auto-réparation des workflows n8n, sur quelles offres, ce qu'elle consomme et envoie au modèle, et s'il faut l'activer.",
+      "urlCible": "/blog/n8n-self-healing-workflows",
+      "angle": "Actualité (runbook 4.0). Recherche du 2 décembre 2026 : les pages qui se classent (docs.n8n.io, community.n8n.io, dev.to, inite.ai, urgent.news) décrivent le fonctionnement, les trois états, les offres et les limites ; aucune page en français, aucun concurrent de competitors.json. Aucune ne relève que l'enquête lit les données réelles de l'exécution, que le réglage « Send actual data values » ne se coupe plus une fois activé, que l'enquête agit avec les droits de qui l'a activée, que la 2.50.5 était une bêta en auto-hébergé, ni que l'exécution perdue reste à rattraper (risque de doublon) ; aucune ne donne de verdict par situation.",
+      "sourcesALire": [
+        "https://blog.n8n.io/introducing-self-healing-workflows/ (lu le 2 décembre 2026)",
+        "https://docs.n8n.io/build/manage-workflows/self-healing-workflows (lu le 2 décembre 2026)",
+        "https://n8n.io/pricing/ (lu le 2 décembre 2026)",
+        "https://docs.n8n.io/deploy/host-n8n/configure-n8n/set-up-n8n-assistant (lu le 2 décembre 2026)",
+        "https://docs.n8n.io/build/ways-of-building-workflows/use-the-ai-assistant (lu le 2 décembre 2026)",
+        "https://docs.n8n.io/release-notes (lu le 2 décembre 2026)",
+        "https://docs.n8n.io/changelog (lu le 2 décembre 2026)",
+        "https://community.n8n.io/t/new-in-n8n-self-healing-workflows/332747 (lu le 2 décembre 2026)",
+        "https://community.n8n.io/t/retry-re-sent-49-emails-that-had-already-gone-out-and-node-retry-on-fail-marked-it-as-success/327579 (lu le 2 décembre 2026)",
+        "https://dev.to/alifar/n8n-assistant-adds-self-healing-workflow-fixes-with-human-approval-25cd (lu le 2 décembre 2026)",
+        "https://inite.ai/en/news/n8n-adds-ai-drafted-fixes-for-failed-production-workflows (lu le 2 décembre 2026)",
+        "https://urgent.news/2026/12/01/n8n-assistant-adds-self-healing-workflow-fixes-with-human-approval (lu le 2 décembre 2026)",
+        "https://goodish.agency/building-self-healing-ai-workflows-in-n8n/ (lu le 2 décembre 2026)",
+        "https://n8n.io/workflows/13791-auto-heal-failing-workflows-with-azure-openai-n8n-api-and-slack-alerts/ (lu le 2 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/n8n-self-healing-workflows, requête « n8n self-healing » : 0 impression au 2 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
+      "resultat": null,
+      "origine": "Veille du 2 décembre 2026 (runbook 4.0) : flux « n8n Blog », « Introducing Self-healing workflows » (1er décembre 2026) ; sujet absent de src/content. Volume non mesuré : à demander à Simon (Semrush)."
+    },
+    {
+      "id": "w49-revision-workflow-erreur-n8n-self-healing",
+      "type": "révision",
+      "titreProvisoire": "Workflow d'erreur n8n : ce que l'auto-réparation ne remplace pas",
+      "requeteCible": "workflow erreur n8n",
+      "intention": "Savoir si le self-healing d'n8n rend inutile un workflow d'erreur pour les appels d'IA.",
+      "urlCible": "/blog/workflow-erreur-n8n-ia",
+      "angle": "Règle 4.1-4 : la page, sur la gestion des erreurs d'n8n, ignorait la fonction self-healing annoncée le 1er décembre 2026. Section ajoutée : trois raisons pour lesquelles elle ne remplace pas le workflow d'erreur (plafonds et clés hors de portée de l'Assistant, boîte de réception non surveillée, exécution perdue à rattraper), lien vers l'actualité.",
+      "sourcesALire": [
+        "https://docs.n8n.io/build/manage-workflows/self-healing-workflows (lu le 2 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/workflow-erreur-n8n-ia : page complétée le 2 décembre 2026. Attendu : impressions sur 28 jours stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
+      "resultat": null,
+      "origine": "Veille du 2 décembre 2026 : annonce n8n du 1er décembre 2026 qui rend la page incomplète."
     }
   ]
 }
