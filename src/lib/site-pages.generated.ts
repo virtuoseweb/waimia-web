@@ -821,7 +821,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Développement de MVP SaaS pour PME",
+        "label": "Développement de MVP SaaS sur mesure pour PME",
         "background": "paper"
       },
       {
@@ -1141,7 +1141,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Agence n8n pour PME",
+        "label": "Agence d'automatisation n8n pour PME",
         "background": "paper"
       },
       {
@@ -1854,7 +1854,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Le pilotage par la donnée, sans tableur refait à la main.",
+        "label": "Reporting et pilotage par la donnée, sans tableur refait à la main.",
         "background": "paper"
       },
       {
@@ -2169,7 +2169,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Intégrer Claude dans votre entreprise",
+        "label": "Intégration de Claude dans votre entreprise",
         "background": "paper"
       },
       {
@@ -2356,7 +2356,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Intégrer Mistral AI à vos outils métier",
+        "label": "Intégration de Mistral AI à vos outils métier",
         "background": "paper"
       },
       {
@@ -2437,7 +2437,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Une landing page de site web qui convertit et qui trie vos leads.",
+        "label": "Création de landing page : une page qui convertit et trie vos leads.",
         "background": "paper"
       },
       {
@@ -2827,7 +2827,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Social selling avec l'IA pour PME B2B",
+        "label": "Social selling LinkedIn avec l'IA pour PME B2B",
         "background": "paper"
       },
       {
@@ -3062,7 +3062,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Rédaction SEO : des articles qui répondent à une requête, relus et signés.",
+        "label": "Agence de rédaction SEO : des articles qui répondent à une requête, relus et signés.",
         "background": "paper"
       },
       {
@@ -3137,7 +3137,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Agence GEO : être cité par ChatGPT, Perplexity et Gemini.",
+        "label": "Agence GEO et référencement IA : être cité par ChatGPT, Perplexity et Gemini.",
         "background": "paper"
       },
       {
@@ -3217,7 +3217,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "SEO local : être trouvé par les clients de votre zone.",
+        "label": "Agence SEO local : être trouvé par les clients de votre zone.",
         "background": "paper"
       },
       {

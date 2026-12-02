@@ -15027,7 +15027,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "automatisation-n8n",
       "route": "/services/automatisation-n8n",
       "index": 0,
-      "label": "Agence n8n pour PME",
+      "label": "Agence d'automatisation n8n pour PME",
       "background": "paper"
     },
     {
@@ -15108,7 +15108,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "mvp-saas",
       "route": "/services/mvp-saas",
       "index": 0,
-      "label": "Développement de MVP SaaS pour PME",
+      "label": "Développement de MVP SaaS sur mesure pour PME",
       "background": "paper"
     },
     {
@@ -15135,7 +15135,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "redaction-seo-contenu",
       "route": "/services/redaction-seo-contenu",
       "index": 0,
-      "label": "Rédaction SEO : des articles qui répondent à une requête, relus et signés.",
+      "label": "Agence de rédaction SEO : des articles qui répondent à une requête, relus et signés.",
       "background": "paper"
     },
     {
@@ -15144,7 +15144,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
       "index": 0,
-      "label": "Agence GEO : être cité par ChatGPT, Perplexity et Gemini.",
+      "label": "Agence GEO et référencement IA : être cité par ChatGPT, Perplexity et Gemini.",
       "background": "paper"
     },
     {
@@ -15180,7 +15180,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "seo-local",
       "route": "/services/seo-local",
       "index": 0,
-      "label": "SEO local : être trouvé par les clients de votre zone.",
+      "label": "Agence SEO local : être trouvé par les clients de votre zone.",
       "background": "paper"
     },
     {
@@ -15288,7 +15288,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "maintenance-growth",
       "route": "src/content/services/maintenance-growth.json",
       "index": 0,
-      "label": "La maintenance qui fait vivre votre site web.",
+      "label": "Maintenance de site internet : la maintenance qui fait vivre votre site.",
       "background": "paper"
     },
     {
@@ -15297,7 +15297,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "publicite-en-ligne",
       "route": "src/content/services/publicite-en-ligne.json",
       "index": 0,
-      "label": "Votre budget publicitaire, dépensé sur les intentions qui rapportent.",
+      "label": "Agence Google Ads et Meta Ads : un budget dépensé sur les intentions qui rapportent.",
       "background": "paper"
     },
     {
@@ -16262,7 +16262,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
       "index": 0,
-      "label": "Le pilotage par la donnée, sans tableur refait à la main.",
+      "label": "Reporting et pilotage par la donnée, sans tableur refait à la main.",
       "background": "paper"
     },
     {
@@ -16280,7 +16280,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "integration-claude",
       "route": "/services/integration-claude",
       "index": 0,
-      "label": "Intégrer Claude dans votre entreprise",
+      "label": "Intégration de Claude dans votre entreprise",
       "background": "paper"
     },
     {
@@ -16298,7 +16298,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "integration-mistral-ai",
       "route": "/services/integration-mistral-ai",
       "index": 0,
-      "label": "Intégrer Mistral AI à vos outils métier",
+      "label": "Intégration de Mistral AI à vos outils métier",
       "background": "paper"
     },
     {
@@ -16316,7 +16316,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "landing-pages-tunnels",
       "route": "/services/landing-pages-tunnels",
       "index": 0,
-      "label": "Une landing page de site web qui convertit et qui trie vos leads.",
+      "label": "Création de landing page : une page qui convertit et trie vos leads.",
       "background": "paper"
     },
     {
@@ -16352,7 +16352,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "social-selling-ia",
       "route": "/services/social-selling-ia",
       "index": 0,
-      "label": "Social selling avec l'IA pour PME B2B",
+      "label": "Social selling LinkedIn avec l'IA pour PME B2B",
       "background": "paper"
     },
     {
@@ -16406,7 +16406,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "formations",
       "route": "src/content/formations/index.json",
       "index": 0,
-      "label": "Formation IA et automatisation pour vos équipes",
+      "label": "Formation IA en entreprise et automatisation pour vos équipes",
       "background": "paper"
     },
     {
