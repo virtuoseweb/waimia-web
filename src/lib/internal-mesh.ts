@@ -140,6 +140,7 @@ const PAGES: Record<string, PageDef> = {
   // ── Automatisation ──
   '/blog/automatisation-processus-metiers-pme': { label_fr: 'Automatisation des processus métiers : par où commencer', label_en: 'Business process automation: where to start', kind: 'article', topics: ['automatisation', 'conseil'] },
   '/services/systemes-operationnels-ia': { label_fr: "Agence d'automatisation IA", label_en: 'AI automation agency', kind: 'service', topics: ['automatisation', 'agents'] },
+  '/blog/n8n-3-stable-migration': { label_fr: 'n8n 3 stable : migrer ou rester en 2.x', label_en: 'n8n 3 stable: migrate or stay on 2.x', kind: 'article', topics: ['automatisation'] },
   '/blog/n8n-self-healing-workflows': { label_fr: 'n8n self-healing : quand activer l\'auto-réparation', label_en: 'n8n self-healing: when to turn on auto-repair', kind: 'article', topics: ['automatisation', 'agents'] },
   '/services/automatisations': { label_fr: 'Automatisation des processus', label_en: 'Process automation', kind: 'service', topics: ['automatisation'] },
   '/services/automatisation-n8n': { label_fr: 'Agence n8n', label_en: 'n8n agency', kind: 'service', topics: ['automatisation'] },

@@ -4708,6 +4708,82 @@
       "mesureAttendue": "/blog/workflow-erreur-n8n-ia : page complétée le 2 décembre 2026. Attendu : impressions sur 28 jours stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
       "resultat": null,
       "origine": "Veille du 2 décembre 2026 : annonce n8n du 1er décembre 2026 qui rend la page incomplète."
+    },
+    {
+      "id": "actu-2026-12-03-n8n-3-stable",
+      "type": "article",
+      "titreProvisoire": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
+      "requeteCible": "n8n 3",
+      "intention": "Savoir si n8n 3 est stable, si son instance a déjà basculé, ce qui casse et quand migrer.",
+      "urlCible": "/blog/n8n-3-stable-migration",
+      "angle": "Actualité (runbook 4.0). Recherche du 3 décembre 2026 : les pages qui se classent (augmentes.fr, forgetaboutit.fr, cinfolog.com, integrationstars.com, ayautomate.com, docs.n8n.io) datent de la bêta et annoncent la version stable « début décembre » ; aucune ne dit que la 3.4.1 est stable depuis le 1er décembre, que les étiquettes Docker latest et stable pointent vers la 3 (une instance qui se met à jour seule a pu basculer, déclencheurs arrêtés sans erreur), que le support de la 1.x est repoussé au 31 janvier 2027 ni que la 2.x est maintenue jusqu'au 1er décembre 2027 au moins. Aucun concurrent de competitors.json sur le sujet. Apport : contrôle en quatre étapes, tableau des changements qui touchent une PME, verdict par situation.",
+      "sourcesALire": [
+        "https://blog.n8n.io/n8n-v3-is-here/ (lu le 3 décembre 2026)",
+        "https://docs.n8n.io/changelog/v30-breaking-changes (lu le 3 décembre 2026)",
+        "https://docs.n8n.io/changelog/v30-migration-tool (lu le 3 décembre 2026)",
+        "https://support.n8n.io/article/how-do-i-prepare-for-n-8-n-3-0 (lu le 3 décembre 2026)",
+        "https://docs.n8n.io/hosting/installation/docker/ (lu le 3 décembre 2026)",
+        "https://docs.n8n.io/release-notes (lu le 3 décembre 2026)",
+        "https://community.n8n.io/t/announcing-n8n-version-3-0/324016 (lu le 3 décembre 2026)",
+        "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1 (lu le 3 décembre 2026)",
+        "https://augmentes.fr/blog/n8n-3-0-migration-breaking-changes (lu le 3 décembre 2026)",
+        "https://forgetaboutit.fr/blog/n8n-3-migration-automatisations-auto-hebergees/ (lu le 3 décembre 2026)",
+        "https://cinfolog.com/releases/veille-n8n-2026-10-27 (lu le 3 décembre 2026)",
+        "https://integrationstars.com/n8n/blog/n8n-3-upgrade/ (lu le 3 décembre 2026)",
+        "https://www.ayautomate.com/blog/n8n-3-0-upgrade-guide (lu le 3 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/n8n-3-stable-migration, requête « n8n 3 » : 0 impression au 3 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
+      "resultat": null,
+      "origine": "Veille du 3 décembre 2026 (runbook 4.0) : flux « n8n Blog », « n8n v3 is here - what you need to know » (2 décembre 2026) ; aucune page du site sur la version stable. Volume non mesuré : à demander à Simon (Semrush)."
+    },
+    {
+      "id": "w49-revision-dots-france-ouverture",
+      "type": "révision",
+      "titreProvisoire": "ChatGPT dots en France : ouverts depuis le 2 décembre 2026, offre par offre",
+      "requeteCible": "chatgpt dots france",
+      "intention": "Savoir si les dots sont disponibles en France, sur quelle offre, et ce qu'une PME doit régler.",
+      "urlCible": "/blog/chatgpt-dots-europe-disponibilite",
+      "angle": "Règle 4.1-4 : l'annonce d'OpenAI du 2 décembre 2026 rend la page fausse (elle disait l'offre Pro fermée à l'Europe). Recherche du 3 décembre 2026 : la presse (presse-citron.net, blogdumoderateur.com, briefia.fr, pasqualepillitteri.it) annonce l'ouverture aux abonnés Plus et Pro ; lorisgautier.fr est resté sur l'ancienne règle. Aucune ne traite les sièges Business Standard, la facturation Enterprise au 14 janvier 2027, ni le risque des dots personnels branchés sur la messagerie de l'entreprise et la manière de le contrôler (Google Workspace, Microsoft Entra). Page réécrite sur ces points.",
+      "sourcesALire": [
+        "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt (lu le 3 décembre 2026)",
+        "https://learn.chatgpt.com/docs/dots (lu le 3 décembre 2026)",
+        "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot (lu le 3 décembre 2026)",
+        "https://learn.chatgpt.com/codex/enterprise/dots-security (lu le 3 décembre 2026)",
+        "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data (lu le 3 décembre 2026)",
+        "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent (lu le 3 décembre 2026)",
+        "https://www.presse-citron.net/chatgpt-dots-disponible-france-openai/ (lu le 3 décembre 2026)",
+        "https://www.blogdumoderateur.com/chatgpt-dots-agents-ia-autonomes-openai-disponibles-france/ (lu le 3 décembre 2026)",
+        "https://www.briefia.fr/article/openai-deploie-dots-en-france-dans-les-offres-payantes (lu le 3 décembre 2026)",
+        "https://lorisgautier.fr/blog/chatgpt-dots (lu le 3 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/chatgpt-dots-europe-disponibilite, requête « chatgpt dots france » : impressions sur 28 jours à relever à la collecte du 6 décembre 2026. Attendu : hausse des impressions à deux collectes. À juger à partir de 2026-W51.",
+      "resultat": null,
+      "origine": "Veille du 3 décembre 2026 : flux « OpenAI News », « Bringing dots to more people in ChatGPT » (2 décembre 2026), et Blog du Modérateur (2 décembre 2026)."
+    },
+    {
+      "id": "idee-bloquer-agents-ia-messagerie-salaries",
+      "type": "article",
+      "titreProvisoire": "Agents IA branchés sur la messagerie des salariés : les voir et les encadrer dans Google Workspace et Microsoft 365",
+      "requeteCible": "bloquer application tierce google workspace ia",
+      "intention": "Savoir quels outils d'IA ont accès à la messagerie de l'entreprise et comment le limiter sans tout interdire.",
+      "urlCible": "/blog/agents-ia-messagerie-salaries-controle",
+      "angle": "À confirmer par la SERP : procédure pas à pas côté Google Workspace (API controls) et Microsoft Entra (consentement des utilisateurs), avec les agents personnels (dots, Claude) comme cas d'usage, et la règle à écrire dans la charte.",
+      "sourcesALire": [
+        "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data (lu le 3 décembre 2026)",
+        "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent (lu le 3 décembre 2026)"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée deux collectes après la mise en production ; impressions sur la requête cible.",
+      "resultat": null,
+      "origine": "Recherche du 3 décembre 2026 pour la révision de /blog/chatgpt-dots-europe-disponibilite : ouverture des dots aux comptes Plus en Europe (OpenAI, 2 décembre 2026) ; relecture sceptique : « la page me dit de fermer la porte sans dire où elle se trouve ». Sujet absent de src/content. Volume non mesuré."
     }
   ]
 }

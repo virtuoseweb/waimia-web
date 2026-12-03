@@ -12545,7 +12545,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/chatgpt-dots-europe-disponibilite",
-    "title": "ChatGPT dots en Europe et en France : qui y a accès ?",
+    "title": "ChatGPT dots en France : ouverts depuis le 2 décembre 2026, offre par offre",
     "group": "blog",
     "collection": "blog",
     "file": "blog/chatgpt-dots-europe-disponibilite.json",
@@ -13152,6 +13152,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/mods-claude-code-securite-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/n8n-3-stable-migration",
+    "title": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/n8n-3-stable-migration.json",
     "editable": false,
     "sections": []
   },
@@ -14497,6 +14506,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/logiciel-seo-ia-pme",
       "/blog/mods-claude-code-securite-pme",
+      "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",
       "/blog/n8n-self-healing-workflows",
       "/blog/openclaw-2-0-migration-changements",
