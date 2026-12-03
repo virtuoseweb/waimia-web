@@ -140,6 +140,8 @@ const PAGES: Record<string, PageDef> = {
   // ── Automatisation ──
   '/blog/automatisation-processus-metiers-pme': { label_fr: 'Automatisation IA en entreprise : processus et outils', label_en: 'AI automation in business: processes and tools', kind: 'article', topics: ['automatisation', 'conseil'] },
   '/services/systemes-operationnels-ia': { label_fr: "Agence d'automatisation IA", label_en: 'AI automation agency', kind: 'service', topics: ['automatisation', 'agents'] },
+  '/blog/n8n-3-stable-migration': { label_fr: 'n8n 3 stable : migrer ou rester en 2.x', label_en: 'n8n 3 stable: migrate or stay on 2.x', kind: 'article', topics: ['automatisation'] },
+  '/blog/n8n-self-healing-workflows': { label_fr: 'n8n self-healing : quand activer l\'auto-réparation', label_en: 'n8n self-healing: when to turn on auto-repair', kind: 'article', topics: ['automatisation', 'agents'] },
   '/services/automatisations': { label_fr: 'Automatisation des processus', label_en: 'Process automation', kind: 'service', topics: ['automatisation'] },
   '/services/automatisation-n8n': { label_fr: 'Agence n8n', label_en: 'n8n agency', kind: 'service', topics: ['automatisation'] },
   '/services/automatisation-make': { label_fr: 'Automatisation Make', label_en: 'Make automation', kind: 'service', topics: ['automatisation'] },
@@ -230,6 +232,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/mcp-claude': { label_fr: 'Guide MCP : brancher Claude à vos outils', label_en: 'MCP guide: connecting Claude to your tools', kind: 'guide', topics: ['claude', 'agents'] },
   '/ressources/guides/claude-fonctionnalites-pme': { label_fr: 'Guide : fonctionnalités, offres et prix de Claude', label_en: 'Guide: Claude features, plans and pricing', kind: 'guide', topics: ['claude', 'conseil'] },
   '/blog/claude-for-manufacturing-pme': { label_fr: 'Claude for Manufacturing en PME industrielle', label_en: 'Claude for Manufacturing in an industrial SMB', kind: 'article', topics: ['claude', 'conseil'] },
+  '/blog/claude-projets-coordinateur-team': { label_fr: 'Nouveaux projets Claude sur Team : décider avant le 9 décembre', label_en: 'New Claude projects on Team: decide before 9 December', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-meetings-pme': { label_fr: 'Claude Meetings : réglages et information en PME', label_en: 'Claude Meetings: settings and notice for SMBs', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-sheets-whiteboards-data': { label_fr: 'Claude Sheets, Whiteboards et Data : ce qui change en PME', label_en: 'Claude Sheets, Whiteboards and Data: what changes for an SMB', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-artefacts-applications-bureau': { label_fr: 'Artefacts Claude en applications Mac et Windows : réglages', label_en: 'Claude artifacts as Mac and Windows apps: settings', kind: 'article', topics: ['claude', 'applications'] },

@@ -12575,7 +12575,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/chatgpt-dots-europe-disponibilite",
-    "title": "ChatGPT dots en Europe et en France : qui y a accès ?",
+    "title": "ChatGPT dots en France : ouverts depuis le 2 décembre 2026, offre par offre",
     "group": "blog",
     "collection": "blog",
     "file": "blog/chatgpt-dots-europe-disponibilite.json",
@@ -12750,6 +12750,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/claude-pro-vs-team.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/claude-projets-coordinateur-team",
+    "title": "Nouveaux projets Claude : activés d'office sur Team le 9 décembre 2026, ce que le propriétaire décide avant",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-projets-coordinateur-team.json",
     "editable": false,
     "sections": []
   },
@@ -13186,11 +13195,29 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/n8n-3-stable-migration",
+    "title": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/n8n-3-stable-migration.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/n8n-c-est-quoi",
     "title": "n8n c'est quoi ? Définition, usages et limites pour une PME",
     "group": "blog",
     "collection": "blog",
     "file": "blog/n8n-c-est-quoi.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/n8n-self-healing-workflows",
+    "title": "n8n self-healing : l'Assistant prépare le correctif d'un workflow en échec, une personne décide",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/n8n-self-healing-workflows.json",
     "editable": false,
     "sections": []
   },
@@ -14470,6 +14497,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/claude-meetings-pme",
       "/blog/claude-microsoft-copilot-pme",
       "/blog/claude-pro-vs-team",
+      "/blog/claude-projets-coordinateur-team",
       "/blog/claude-sheets-whiteboards-data",
       "/blog/claude-ship-pme",
       "/blog/cles-api-automatisation-securite-pme",
@@ -14518,7 +14546,9 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/logiciel-seo-ia-pme",
       "/blog/mods-claude-code-securite-pme",
+      "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",
+      "/blog/n8n-self-healing-workflows",
       "/blog/openclaw-2-0-migration-changements",
       "/blog/plafond-depense-api-ia",
       "/blog/plugin-make-claude",

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un coordinateur au pupitre d'aiguillage : d'un seul poste,
+       plusieurs voies parallèles partent vers l'horizon, chacune avec son wagon ».
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <g id="wagon">
+      <rect x="-26" y="-30" width="52" height="26" fill="{{subject}}"/>
+      <rect x="-20" y="-25" width="12" height="9" fill="{{detail}}"/>
+      <rect x="-4" y="-25" width="12" height="9" fill="{{detail}}"/>
+      <circle cx="-14" cy="-2" r="5" fill="{{deep}}"/>
+      <circle cx="14" cy="-2" r="5" fill="{{deep}}"/>
+    </g>
+    <clipPath id="sky"><rect width="1456" height="400"/></clipPath>
+  </defs>
+
+  <!-- Ciel et grande forme : un large disque qui se lève derrière l'horizon -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <circle cx="1010" cy="400" r="260" fill="{{shape}}" clip-path="url(#sky)"/>
+  <circle cx="1010" cy="400" r="190" fill="{{light}}" opacity="0.18" clip-path="url(#sky)"/>
+
+  <!-- Sol -->
+  <rect y="400" width="1456" height="224" fill="{{ground}}"/>
+  <rect y="400" width="1456" height="3" fill="{{deep}}" opacity="0.5"/>
+
+  <!-- Cinq voies qui partent du poste (bas gauche) et s'écartent vers l'horizon -->
+  <g fill="none" stroke="{{deep}}" stroke-linecap="round" stroke-width="4">
+    <path d="M330 600 Q520 470 760 402"/>
+    <path d="M360 612 Q560 480 800 402"/>
+    <path d="M360 600 Q620 480 930 402"/>
+    <path d="M392 612 Q660 490 970 402"/>
+    <path d="M392 600 Q720 500 1100 402"/>
+    <path d="M424 612 Q770 510 1140 402"/>
+    <path d="M424 600 Q840 520 1270 402"/>
+    <path d="M456 612 Q880 530 1310 402"/>
+  </g>
+
+  <!-- Wagons à des distances différentes : chaque voie avance à son rythme -->
+  <use href="#wagon" transform="translate(600 470) scale(0.9)"/>
+  <use href="#wagon" transform="translate(860 430) scale(0.62)"/>
+  <use href="#wagon" transform="translate(830 497) scale(0.95)"/>
+  <use href="#wagon" transform="translate(1210 420) scale(0.5)"/>
+
+  <!-- Le poste d'aiguillage : une estrade et un pupitre -->
+  <rect x="120" y="560" width="300" height="64" fill="{{deep}}"/>
+  <rect x="120" y="556" width="300" height="6" fill="{{shadow}}"/>
+  <rect x="230" y="500" width="150" height="58" fill="{{shadow}}"/>
+  <rect x="236" y="494" width="138" height="8" fill="{{deep}}"/>
+  <!-- Rangée de leviers, un seul tiré -->
+  <g fill="{{deep}}">
+    <rect x="250" y="456" width="5" height="40"/>
+    <rect x="275" y="456" width="5" height="40"/>
+    <rect x="300" y="456" width="5" height="40"/>
+    <rect x="350" y="456" width="5" height="40"/>
+  </g>
+  <rect x="325" y="452" width="6" height="46" fill="{{detail}}" transform="rotate(24 328 498)"/>
+  <circle cx="346" cy="456" r="7" fill="{{detail}}"/>
+
+  <!-- L'aiguilleur, debout derrière le pupitre, de trois quarts dos -->
+  <use href="#man" transform="translate(196 558) scale(1.05)"/>
+
+  <!-- Une petite silhouette au loin, sur le quai d'arrivée -->
+  <use href="#man" transform="translate(1180 404) scale(0.42)"/>
+</svg>
