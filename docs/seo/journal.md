@@ -54,7 +54,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Commission européenne, interdiction des applications de « nudification » (2 décembre) : pratique interdite hors cible PME.
 - France Num, « IA : où en sont les TPE PME » (2 décembre) : à relire pour une prochaine révision du guide IA PME, pas un événement.
 
-**Actions du jour** (commit de contenu COMMIT_URL) : une création, une révision, des corrections factuelles.
+**Actions du jour** (commit de contenu https://github.com/virtuoseweb/waimia-web/commit/93727dc733bb74cbb464eccc3b86232f8d8e0873) : une création, une révision, des corrections factuelles.
 
 1. Création de `/blog/n8n-3-stable-migration` (entrée `actu-2026-12-03-n8n-3-stable`, actualité, silo `automatisation`).
    - Pourquoi : runbook 4.0, événement majeur non couvert (version majeure stable d'n8n, éditeur couvert).
@@ -77,7 +77,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 **GF-1** (build servi, Playwright, après défilement) : `/blog/n8n-3-stable-migration`, `/blog/chatgpt-dots-europe-disponibilite` et `/ressources/guides/chatgpt-dots` à 1440 et 390 px : 200, H1 opacité 1 sans transformation, débordement horizontal 0, 0 erreur console ; JSON-LD `NewsArticle` sur l'actualité, `Article` sur les deux autres, `BreadcrumbList`, `FAQPage`. Illustration `n8n-3-passerelle-paper.webp` servie en 200. Captures relues : à 390 px, H1, chapô et méta au-dessus de 844 px ; à 1440 px, l'illustration chevauche le H1 comme sur l'actualité de la veille (gabarit).
 
-**CI et production** : à compléter dans le commit de suivi.
+**CI et production** : `origin/main` n'avait pas avancé ; push direct sur `main` de `93727dc7`. Run CI 47054603858 : `success` (Build, SEO build de production, E2E Playwright sur le build servi). waimia.com après déploiement : `/` 200, `/blog/n8n-3-stable-migration` 200 (page qui n'existe que dans ce commit, servie comme marqueur, H1 attendu présent dans le HTML), illustration `n8n-3-passerelle-paper.webp` 200, `/blog/chatgpt-dots-europe-disponibilite` 200 (nouvelle section présente), `/ressources/guides/chatgpt-dots` 200. Aucune redirection dans le lot, aucun revert.
 
 **Calendrier** : livrées aujourd'hui `actu-2026-12-03-n8n-3-stable` et `w49-revision-dots-france-ouverture` (ajoutées, origine : veille du jour). Idée ajoutée : `idee-bloquer-agents-ia-messagerie-salaries` (recherche du jour et relecture sceptique). La création planifiée `idee-gems-gemini-competences-workspace` (2026-W49) passe de nouveau à la session suivante, sans changer de semaine. Aucune entrée abandonnée. `check-calendar.mjs` : 3 semaines d'avance après 2026-W49, 4 idées et 13 planifiées.
 
