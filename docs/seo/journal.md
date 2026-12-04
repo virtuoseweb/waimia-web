@@ -55,7 +55,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Mistral Crash Dynamics (3 décembre) : modèle de simulation industrielle de niche, aucune page du site concernée.
 - Mises à jour Google Search (AI Overviews, robots.txt, mise à jour principale) : SEO, métier de VirtuoseWeb.
 
-**Actions du jour** (commit de contenu COMMIT_A_RENSEIGNER) : une création, une révision.
+**Actions du jour** (commit de contenu https://github.com/virtuoseweb/waimia-web/commit/019f9b855b70487687c7bc5c2d5e2d54cae34a80) : une création, une révision.
 
 1. Création de `/blog/claude-managed-agents-amazon-bedrock` (entrée `actu-2026-12-04-managed-agents-bedrock`, actualité, silo `claude`).
    - Pourquoi : runbook 4.0, événement majeur non couvert (nouveau mode de distribution d'un produit d'Anthropic, première option de stockage européen pour Managed Agents).
@@ -77,7 +77,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 **GF-1** (build servi, Playwright, après défilement) : `/blog/claude-managed-agents-amazon-bedrock` et `/ressources/guides/claude-managed-agents` à 1440 et 390 px : 200, H1 opacité 1 sans transformation, débordement horizontal 0, 0 erreur console, deux tableaux rendus, illustration chargée ; JSON-LD `NewsArticle` sur l'actualité, `Article` sur le guide, `BreadcrumbList`, `FAQPage`. Captures relues : à 390 px, H1, chapô et méta au-dessus de 844 px ; à 1440 px, l'illustration chevauche la fin du H1 comme sur les actualités précédentes (gabarit, non modifié). Balayage de débordement sur tout le build non fait.
 
-**CI et production** : CI_PROD_A_RENSEIGNER
+**CI et production** : `origin/main` n'avait pas avancé ; push direct sur `main` de `019f9b85`. Run CI 47286211035 : `success` (Build, SEO build de production, E2E Playwright sur le build servi). waimia.com après déploiement : `/` 200, `/blog/claude-managed-agents-amazon-bedrock` 200 (page qui n'existe que dans ce commit, servie comme marqueur, H1 attendu présent dans le HTML), illustration `claude-managed-enclos-paper.webp` 200, `/ressources/guides/claude-managed-agents` 200 (lien vers l'actualité présent). Aucune redirection dans le lot, aucun revert.
 
 **Calendrier** : livrées aujourd'hui `actu-2026-12-04-managed-agents-bedrock` et `w49-revision-managed-agents-bedrock` (ajoutées, origine : veille du jour). La création planifiée `idee-gems-gemini-competences-workspace` (2026-W49) passe une troisième fois à la session suivante, sans changer de semaine : l'actualité obligatoire a pris la place de la création du jour. Aucune entrée abandonnée. `check-calendar.mjs` : 3 semaines d'avance après 2026-W49, 4 idées, 13 planifiées, 2 en cours (19 en stock).
 
