@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « une grande roue à aubes, la même machine qu'ailleurs,
+       tourne désormais à l'intérieur d'un enclos muré dont un homme tient la porte ;
+       un second homme, dehors, regarde par-dessus le mur ; la machine travaille
+       chez vous, derrière vos murs ». Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <!-- Ciel -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <ellipse cx="1180" cy="110" rx="120" ry="20" fill="{{light}}"/>
+  <ellipse cx="1250" cy="94" rx="64" ry="17" fill="{{light}}"/>
+  <ellipse cx="250" cy="150" rx="90" ry="16" fill="{{light}}"/>
+
+  <!-- Sol -->
+  <rect y="470" width="1456" height="154" fill="{{ground}}"/>
+  <rect y="470" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="540" width="1456" height="84" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- La grande roue, dans l'enclos : la grande forme -->
+  <g transform="translate(800 262)">
+    <circle r="200" fill="{{shape}}"/>
+    <circle r="150" fill="{{field}}"/>
+    <circle r="34" fill="{{shape}}"/>
+    <g fill="{{shape}}">
+      <rect x="-9" y="-160" width="18" height="320"/>
+      <rect x="-9" y="-160" width="18" height="320" transform="rotate(45)"/>
+      <rect x="-9" y="-160" width="18" height="320" transform="rotate(90)"/>
+      <rect x="-9" y="-160" width="18" height="320" transform="rotate(135)"/>
+    </g>
+    <circle r="12" fill="{{deep}}" opacity="0.5"/>
+  </g>
+  <!-- Pied de la roue -->
+  <path d="M752 470 L792 280 L808 280 L848 470 Z" fill="{{deep}}"/>
+
+  <!-- Mur de l'enclos, devant la roue -->
+  <g fill="{{subject}}">
+    <rect x="470" y="400" width="210" height="70"/>
+    <rect x="770" y="400" width="390" height="70"/>
+    <!-- créneaux -->
+    <rect x="470" y="388" width="26" height="12"/>
+    <rect x="520" y="388" width="26" height="12"/>
+    <rect x="570" y="388" width="26" height="12"/>
+    <rect x="620" y="388" width="26" height="12"/>
+    <rect x="770" y="388" width="26" height="12"/>
+    <rect x="820" y="388" width="26" height="12"/>
+    <rect x="870" y="388" width="26" height="12"/>
+    <rect x="920" y="388" width="26" height="12"/>
+    <rect x="970" y="388" width="26" height="12"/>
+    <rect x="1020" y="388" width="26" height="12"/>
+    <rect x="1070" y="388" width="26" height="12"/>
+    <rect x="1120" y="388" width="26" height="12"/>
+  </g>
+  <rect x="470" y="420" width="690" height="3" fill="{{light}}" opacity="0.18"/>
+  <rect x="470" y="445" width="690" height="3" fill="{{light}}" opacity="0.18"/>
+
+  <!-- Porte ouverte : un battant rabattu -->
+  <rect x="680" y="400" width="90" height="70" fill="{{deep}}" opacity="0.55"/>
+  <path d="M770 400 L812 386 L812 484 L770 470 Z" fill="{{deep}}"/>
+  <rect x="790" y="430" width="6" height="6" fill="{{light}}"/>
+
+  <!-- L'homme qui tient la porte, une clé à la main -->
+  <use href="#man" transform="translate(744 470) scale(0.8)"/>
+  <rect x="752" y="412" width="16" height="3" fill="{{subject}}"/>
+  <circle cx="770" cy="413.5" r="4.5" fill="none" stroke="{{subject}}" stroke-width="2.5"/>
+
+  <!-- L'homme dehors, à gauche, qui regarde l'enclos -->
+  <use href="#man" transform="translate(300 492) scale(0.95)"/>
+
+  <!-- Ombres portées -->
+  <ellipse cx="300" cy="494" rx="22" ry="4" fill="{{deep}}" opacity="0.3"/>
+  <rect x="470" y="470" width="690" height="10" fill="{{deep}}" opacity="0.25"/>
+</svg>

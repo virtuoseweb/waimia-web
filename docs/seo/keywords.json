@@ -3024,6 +3024,24 @@
       "target": "/blog/n8n-3-stable-migration",
       "cluster": "n8n",
       "priority": 2
+    },
+    {
+      "query": "claude managed agents bedrock",
+      "volume": null,
+      "difficulty": null,
+      "target": "/blog/claude-managed-agents-amazon-bedrock",
+      "cluster": "claude",
+      "priority": 2,
+      "source": "Veille du 4 décembre 2026 : annonce AWS du 1er décembre 2026 et billet Anthropic du 2 décembre 2026 ; requête cherchée le 4 décembre 2026 (magica.com, rohitai.com, unite.ai, dev.classmethod.jp se classent ; aucune page en français, aucun concurrent de competitors.json) ; volume non mesuré, à demander à Simon (Semrush)"
+    },
+    {
+      "query": "claude managed agents",
+      "volume": null,
+      "difficulty": null,
+      "target": "/ressources/guides/claude-managed-agents",
+      "cluster": "claude",
+      "priority": 2,
+      "source": "Requête du guide existant, ajoutée le 4 décembre 2026 pour séparer la cible du guide de celle de l actualité Bedrock ; volume non mesuré"
     }
   ]
 }
