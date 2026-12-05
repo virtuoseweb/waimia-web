@@ -8,7 +8,7 @@
   "description_en": "ChatGPT dots from OpenAI's help pages: access in Europe, Business Premium, approvals, usage limits, privacy and advice for an SMB.",
   "slug": "chatgpt-dots",
   "publishedAt": "2026-10-24T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-05",
   "category": "agents",
   "tags": [
     "chatgpt-dots",
@@ -23,6 +23,11 @@
     "noindex": false
   },
   "sources": [
+    {
+      "name": "OpenAI, ChatGPT Learn, « Meet dots » (rubrique Access : offres, paliers Pro 100, 200 et 500, régions), lu le 5 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/dots",
+      "type": "enterprise"
+    },
     {
       "name": "OpenAI, « Introducing dots », annonce du 29 septembre 2026 (relevée par extraits le 24 octobre 2026)",
       "url": "https://openai.com/index/introducing-dots/",
@@ -127,11 +132,11 @@
     },
     {
       "q": "Combien coûte ChatGPT dots ?",
-      "a": "D'après l'aide d'OpenAI, un premier dot est inclus sans surcoût dans ChatGPT Pro ou Business Premium ; selon TechCrunch, d'autres dots viendront plus tard, en options payantes. Des guides tiers donnent le siège Business Premium à 100 $ par utilisateur et par mois en annuel, 125 $ au mois. L'aide ne nomme pas le palier Pro concerné et la presse diverge : confirmez-le chez OpenAI. Sur Enterprise, les dots sont gratuits jusqu'au 13 janvier 2027 ; la facturation commence le 14 janvier 2027, au forfait selon le type de travail ou à la consommation. Vérifiez chaque montant à l'achat."
+      "a": "D'après l'aide d'OpenAI, un dot est inclus dans ChatGPT Plus, Pro (paliers Pro 100, Pro 200 et Pro 500), Business Standard et Business Premium, avec des limites d'usage sur Plus et Business Standard ; selon TechCrunch, d'autres dots viendront plus tard, en options payantes. Des guides tiers donnent le siège Business Premium à 100 $ par utilisateur et par mois en annuel, 125 $ au mois. La page « Meet dots » nomme les paliers Pro concernés : Pro 100, Pro 200 et Pro 500. Sur Enterprise, les dots sont gratuits jusqu'au 13 janvier 2027 ; la facturation commence le 14 janvier 2027, au forfait selon le type de travail ou à la consommation. Vérifiez chaque montant à l'achat."
     },
     {
       "q": "ChatGPT dots est-il disponible en France et en Europe ?",
-      "a": "Oui, depuis le 2 décembre 2026 : OpenAI a ouvert les dots dans l'Espace économique européen, en Suisse et au Royaume-Uni, sur Plus (déploiement progressif) et Pro. Business Premium est annoncé dans les régions ChatGPT prises en charge, sous réserve de l'éligibilité de l'espace de travail ; les paramètres, le chiffrement et la résidence des données peuvent jouer. Sur un siège Business, demandez à OpenAI de confirmer l'éligibilité de votre espace par écrit. Enterprise, Edu et Healthcare : un administrateur active les dots pour des rôles choisis pendant l'aperçu, puis les membres y ont accès par défaut à partir du 18 novembre 2026, sauf refus de l'espace."
+      "a": "Oui, depuis le 2 décembre 2026 : OpenAI a ouvert les dots dans l'Espace économique européen, en Suisse et au Royaume-Uni, sur Plus (déploiement progressif), Pro, Business Standard et Business Premium, ces deux derniers sous réserve de l'éligibilité de l'espace de travail ; les paramètres, le chiffrement et la résidence des données peuvent jouer. Sur un siège Business, demandez à OpenAI de confirmer l'éligibilité de votre espace par écrit. Enterprise, Edu et Healthcare : un administrateur active les dots pour des rôles choisis pendant l'aperçu, puis les membres y ont accès par défaut à partir du 18 novembre 2026, sauf refus de l'espace."
     },
     {
       "q": "Quelle différence entre un dot et une conversation ChatGPT ?",
@@ -165,11 +170,11 @@
     },
     {
       "q": "How much does ChatGPT dots cost?",
-      "a": "According to OpenAI's help centre, a first dot is included at no extra cost in ChatGPT Pro or Business Premium; more dots will come later, as paid options according to TechCrunch. Third-party readings put the Business Premium seat at $100 per user per month billed annually, $125 monthly. The Pro tier concerned is still to be confirmed with OpenAI, as the press diverges. Check every amount when you buy."
+      "a": "According to OpenAI's help centre, a dot is included in ChatGPT Plus, Pro (Pro 100, Pro 200 and Pro 500 tiers), Business Standard and Business Premium, with usage limits on Plus and Business Standard; more dots will come later, as paid options according to TechCrunch. Third-party readings put the Business Premium seat at $100 per user per month billed annually, $125 monthly. The \"Meet dots\" page names the Pro tiers concerned: Pro 100, Pro 200 and Pro 500. Check every amount when you buy."
     },
     {
       "q": "Is ChatGPT dots available in France and Europe?",
-      "a": "Yes, since 2 December 2026: OpenAI opened dots in the European Economic Area, Switzerland and the UK, on Plus (gradual rollout) and Pro. Business Premium is announced in supported ChatGPT regions, subject to workspace eligibility; workspace settings, encryption and data residency can play a part. It is the possible way in for a French company, to be checked with your account. Enterprise, Edu and Healthcare: beta off by default, enabled by an admin."
+      "a": "Yes, since 2 December 2026: OpenAI opened dots in the European Economic Area, Switzerland and the UK, on Plus (gradual rollout), Pro, Business Standard and Business Premium, the last two subject to workspace eligibility; workspace settings, encryption and data residency can play a part. It is the possible way in for a French company, to be checked with your account. Enterprise, Edu and Healthcare: beta off by default, enabled by an admin."
     },
     {
       "q": "What is the difference between a dot and a ChatGPT conversation?",
@@ -256,7 +261,7 @@
       "variant": "warn",
       "size": "md",
       "body_fr": "<strong>18 novembre 2026.</strong> Pour les espaces Enterprise, Edu et Healthcare, les membres ont accès aux dots par défaut à partir de cette date, sauf si l'espace s'y oppose ; sur Enterprise, la facturation commence le 14 janvier 2027, selon le <a href=\"https://learn.chatgpt.com/codex/enterprise/dots-admin-guide\" rel=\"noopener noreferrer\" target=\"_blank\">guide d'administration d'OpenAI</a>. Si vous administrez un espace concerné, décidez avant qui y a accès : ne laissez pas la valeur par défaut le faire à votre place.",
-      "body_en": "<strong>How this page was checked.</strong> OpenAI's pages do not open from our environment. Their content was therefore read as web search excerpts, page by page, on 24 October 2026: the \"Introducing dots\" announcement of 29 September 2026, three help centre articles, the ChatGPT release notes, the DevDay 2026 recap, the developer documentation and a post on OpenAI's developer forum. These facts are written \"according to OpenAI\". The model, the prices and the Pro tier concerned come from the press (TechCrunch, Fortune) or third-party readings: they are attributed and must be checked with OpenAI before any purchase. User reports from the forum are flagged as such."
+      "body_en": "<strong>How this page was checked.</strong> OpenAI's pages do not open from our environment. Their content was therefore read as web search excerpts, page by page, on 24 October 2026: the \"Introducing dots\" announcement of 29 September 2026, three help centre articles, the ChatGPT release notes, the DevDay 2026 recap, the developer documentation and a post on OpenAI's developer forum. These facts are written \"according to OpenAI\". The model and the prices come from the press (TechCrunch, Fortune) or third-party readings: they are attributed and must be checked with OpenAI before any purchase. User reports from the forum are flagged as such."
     },
     {
       "type": "direct-answer",
@@ -295,8 +300,8 @@
         },
         {
           "value": "1 dot inclus",
-          "label_fr": "Premier dot sans surcoût dans Pro ou Business Premium",
-          "label_en": "First dot at no extra cost in Pro or Business Premium"
+          "label_fr": "Dot inclus dans Plus, Pro, Business Standard et Business Premium",
+          "label_en": "Dot included in Plus, Pro, Business Standard and Business Premium"
         },
         {
           "value": "4 000+",
@@ -332,7 +337,7 @@
       "heading_fr": "Disponibilité, prix, limites d'usage : ce que disent les pages d'OpenAI",
       "heading_en": "Availability, price, usage limits: what OpenAI's pages say as of 24 October 2026",
       "caption_fr": "Source : pages d'OpenAI (annonce, centre d'aide, notes de version, documentation, guide d'administration) ; presse et guides tiers pour les prix. Montants en dollars, hors taxes : confirmez chacun à l'achat.",
-      "caption_en": "Read on 24 October 2026 as excerpts of OpenAI's pages (announcement, help centre, release notes, developer documentation, forum). Prices and the Pro tier come from the press or third-party readings: check them when buying. Amounts in dollars, excluding tax.",
+      "caption_en": "Read on 24 October 2026 as excerpts of OpenAI's pages (announcement, help centre, release notes, developer documentation, forum). Prices come from the press or third-party readings: check them when buying. Amounts in dollars, excluding tax.",
       "columns_fr": [
         "Point",
         "Ce qui est écrit",
@@ -371,7 +376,7 @@
         ],
         [
           "Nombre de dots",
-          "Un premier dot inclus sans surcoût dans Pro ou Business Premium ; plusieurs dots plus tard, en options payantes à prix non annoncé selon TechCrunch",
+          "Un dot inclus dans Plus, Pro, Business Standard et Business Premium ; plusieurs dots plus tard, en options payantes à prix non annoncé selon TechCrunch",
           "OpenAI (aide) ; TechCrunch pour les options"
         ],
         [
@@ -418,7 +423,7 @@
         ],
         [
           "Number of dots",
-          "A first dot included at no extra cost in Pro or Business Premium; more dots later, as paid options at an unannounced price according to TechCrunch",
+          "A dot included in Plus, Pro, Business Standard and Business Premium; more dots later, as paid options at an unannounced price according to TechCrunch",
           "OpenAI (help centre); press for the options"
         ],
         [
@@ -542,7 +547,7 @@
           "Machine cloud d'OpenAI, avec navigateur ; votre ordinateur en option",
           "Règles intégrées et règles personnalisées à quatre valeurs : agir sans demander, agir sur ordre, demander avant, passer la main",
           "Pas sur Pro ; Business Premium dans les régions prises en charge, à confirmer auprès d'OpenAI",
-          "Abonnés ChatGPT Pro ou Business Premium"
+          "Abonnés ChatGPT Plus, Pro, Business Standard ou Business Premium"
         ],
         [
           "Claude Duet",
@@ -572,7 +577,7 @@
           "OpenAI cloud machine, with a browser; your computer as an option",
           "Built-in rules and Custom Rules: allow, approve, block, without overriding built-in protections",
           "Not on Pro; Business Premium in supported regions, to check",
-          "ChatGPT Pro or Business Premium subscribers"
+          "ChatGPT Plus, Pro, Business Standard or Business Premium subscribers"
         ],
         [
           "Claude Duet",
@@ -755,14 +760,14 @@
         {
           "q_fr": "Combien coûte ChatGPT dots ?",
           "q_en": "How much does ChatGPT dots cost?",
-          "a_fr": "D'après l'aide d'OpenAI, un premier dot est inclus sans surcoût dans ChatGPT Pro ou Business Premium ; selon TechCrunch, d'autres dots viendront plus tard, en options payantes. Des guides tiers donnent le siège Business Premium à 100 $ par utilisateur et par mois en annuel, 125 $ au mois. L'aide ne nomme pas le palier Pro concerné et la presse diverge : confirmez-le chez OpenAI. Sur Enterprise, les dots sont gratuits jusqu'au 13 janvier 2027 ; la facturation commence le 14 janvier 2027, au forfait selon le type de travail ou à la consommation. Vérifiez chaque montant à l'achat.",
-          "a_en": "According to OpenAI's help centre, a first dot is included at no extra cost in ChatGPT Pro or Business Premium; more dots will come later, as paid options according to TechCrunch. Third-party readings put the Business Premium seat at $100 per user per month billed annually, $125 monthly. The Pro tier concerned is still to be confirmed with OpenAI, as the press diverges. Check every amount when you buy."
+          "a_fr": "D'après l'aide d'OpenAI, un dot est inclus dans ChatGPT Plus, Pro (paliers Pro 100, Pro 200 et Pro 500), Business Standard et Business Premium, avec des limites d'usage sur Plus et Business Standard ; selon TechCrunch, d'autres dots viendront plus tard, en options payantes. Des guides tiers donnent le siège Business Premium à 100 $ par utilisateur et par mois en annuel, 125 $ au mois. La page « Meet dots » nomme les paliers Pro concernés : Pro 100, Pro 200 et Pro 500. Sur Enterprise, les dots sont gratuits jusqu'au 13 janvier 2027 ; la facturation commence le 14 janvier 2027, au forfait selon le type de travail ou à la consommation. Vérifiez chaque montant à l'achat.",
+          "a_en": "According to OpenAI's help centre, a dot is included in ChatGPT Plus, Pro (Pro 100, Pro 200 and Pro 500 tiers), Business Standard and Business Premium, with usage limits on Plus and Business Standard; more dots will come later, as paid options according to TechCrunch. Third-party readings put the Business Premium seat at $100 per user per month billed annually, $125 monthly. The \"Meet dots\" page names the Pro tiers concerned: Pro 100, Pro 200 and Pro 500. Check every amount when you buy."
         },
         {
           "q_fr": "ChatGPT dots est-il disponible en France et en Europe ?",
           "q_en": "Is ChatGPT dots available in France and Europe?",
-          "a_fr": "Oui, depuis le 2 décembre 2026 : OpenAI a ouvert les dots dans l'Espace économique européen, en Suisse et au Royaume-Uni, sur Plus (déploiement progressif) et Pro. Business Premium est annoncé dans les régions ChatGPT prises en charge, sous réserve de l'éligibilité de l'espace de travail ; les paramètres, le chiffrement et la résidence des données peuvent jouer. Sur un siège Business, demandez à OpenAI de confirmer l'éligibilité de votre espace par écrit. Enterprise, Edu et Healthcare : un administrateur active les dots pour des rôles choisis pendant l'aperçu, puis les membres y ont accès par défaut à partir du 18 novembre 2026, sauf refus de l'espace.",
-          "a_en": "Yes, since 2 December 2026: OpenAI opened dots in the European Economic Area, Switzerland and the UK, on Plus (gradual rollout) and Pro. Business Premium is announced in supported ChatGPT regions, subject to workspace eligibility; workspace settings, encryption and data residency can play a part. It is the possible way in for a French company, to be checked with your account. Enterprise, Edu and Healthcare: beta off by default, enabled by an admin."
+          "a_fr": "Oui, depuis le 2 décembre 2026 : OpenAI a ouvert les dots dans l'Espace économique européen, en Suisse et au Royaume-Uni, sur Plus (déploiement progressif), Pro, Business Standard et Business Premium, ces deux derniers sous réserve de l'éligibilité de l'espace de travail ; les paramètres, le chiffrement et la résidence des données peuvent jouer. Sur un siège Business, demandez à OpenAI de confirmer l'éligibilité de votre espace par écrit. Enterprise, Edu et Healthcare : un administrateur active les dots pour des rôles choisis pendant l'aperçu, puis les membres y ont accès par défaut à partir du 18 novembre 2026, sauf refus de l'espace.",
+          "a_en": "Yes, since 2 December 2026: OpenAI opened dots in the European Economic Area, Switzerland and the UK, on Plus (gradual rollout), Pro, Business Standard and Business Premium, the last two subject to workspace eligibility; workspace settings, encryption and data residency can play a part. It is the possible way in for a French company, to be checked with your account. Enterprise, Edu and Healthcare: beta off by default, enabled by an admin."
         },
         {
           "q_fr": "Quelle différence entre un dot et une conversation ChatGPT ?",
