@@ -205,6 +205,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/fusionner-chatgpt-personnel-business': { label_fr: 'Fusionner un ChatGPT personnel dans Business', label_en: 'Merging a personal ChatGPT into Business', kind: 'article', topics: ['claude', 'conformite'] },
   '/ressources/guides/chatgpt': { label_fr: 'ChatGPT : le guide complet', label_en: 'ChatGPT: the complete guide', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/mistral-ai': { label_fr: 'Mistral AI et Le Chat : le guide', label_en: 'Mistral AI and Le Chat: the guide', kind: 'guide', topics: ['claude', 'conformite'] },
+  '/blog/gems-gemini-competences-workspace': { label_fr: 'Gems Gemini remplacés par les compétences sur Workspace', label_en: 'Gemini Gems replaced by skills on Workspace', kind: 'article', topics: ['claude', 'conformite'] },
   '/ressources/guides/gemini': { label_fr: 'Gemini de Google : le guide complet', label_en: "Google's Gemini: the complete guide", kind: 'guide', topics: ['claude'] },
   '/ressources/guides/deepseek': { label_fr: 'DeepSeek : le guide et vos données', label_en: 'DeepSeek: the guide and your data', kind: 'guide', topics: ['claude', 'conformite'] },
   '/ressources/guides/grok': { label_fr: 'Grok de xAI : le guide complet', label_en: "xAI's Grok: the complete guide", kind: 'guide', topics: ['claude'] },

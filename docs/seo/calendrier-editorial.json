@@ -4417,19 +4417,23 @@
     {
       "id": "idee-gems-gemini-competences-workspace",
       "type": "article",
-      "titreProvisoire": "Gems Gemini convertis en compétences : ce qui change pour une entreprise sur Google Workspace",
-      "requeteCible": "gems gemini compétences workspace",
+      "titreProvisoire": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
+      "requeteCible": "gems gemini compétences",
       "intention": "Savoir quand et comment ses Gems passent en compétences sur un compte Workspace, et ce que la conversion ne reprend pas.",
       "urlCible": "/blog/gems-gemini-competences-workspace",
-      "angle": "À confirmer par la SERP et l'aide de Google le jour de la rédaction : calendrier propre aux comptes Workspace (mars 2027 selon selectra.info, à vérifier à la source), fichiers non repris, réglages de confidentialité côté Workspace, parallèle avec la migration des GPT. Vérifier d'abord la couverture de /ressources/guides/gemini.",
+      "angle": "Confirmé par la recherche du 5 décembre 2026 : les pages lues (eesel.ai, remio.ai, selectra.info, wursta.com, scalevise.com) donnent les dates mais aucune ne dit en français que la migration de mars 2027 range les Gems en brouillons dans la seule application Gemini (rien dans Gmail ni Docs), ne traite les Gems de travail créés sur des comptes personnels (supprimés le 17 décembre 2026), ne donne les réglages de la console (création, partage externe, partage Drive des compétences), ni de tableau de tri par usage. selectra.info affirme à tort que les compétences exigent « Conserver l activité » (l aide de Google dit l inverse pour les comptes personnels ; les comptes Workspace relèvent du contrat Workspace). Calendrier Workspace confirmé à la source : 1er mars 2027 au plus tôt, pas « mars 2027 ».",
       "sourcesALire": [
-        "Pages d'aide Google Gemini sur les Gems et les compétences, lues le jour de la rédaction",
-        "https://selectra.info/telecom/actualites/marche/gems-gemini-gpts-chatgpt-a-sauvegarder-decembre (lu le 22 novembre 2026, source secondaire)"
+        "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr (lu le 5 décembre 2026)",
+        "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/prepare-for-the-transition-to-skills?hl=fr (lu le 5 décembre 2026)",
+        "https://support.google.com/gemini/answer/18560919?hl=en (lu le 5 décembre 2026)",
+        "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html (lu le 5 décembre 2026)",
+        "https://www.eesel.ai/fr/blog/gemini-skills-fonctionnement-et-fin-des-gems (lu le 5 décembre 2026)",
+        "https://selectra.info/telecom/actualites/marche/gems-gemini-gpts-chatgpt-a-sauvegarder-decembre (lu le 5 décembre 2026)"
       ],
       "semainePrevue": "2026-W49",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée deux collectes après la mise en production ; impressions sur la requête cible.",
+      "mesureAttendue": "/blog/gems-gemini-competences-workspace, requête « gems gemini compétences » : 0 impression au 5 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
       "resultat": null,
       "origine": "Recherche du 22 novembre 2026 pour /blog/gpt-actions-personnalisees-mcp : selectra.info (30 octobre 2026) rapporte la conversion des Gems en compétences, avec un calendrier distinct pour Workspace Business (mars 2027) ; sujet absent de src/content hors du guide Gemini. Volume non mesuré : à demander à Simon (Semrush)."
     },

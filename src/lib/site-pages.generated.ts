@@ -12949,6 +12949,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/gems-gemini-competences-workspace",
+    "title": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/gems-gemini-competences-workspace.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/geo-local-recommande-par-les-ia",
     "title": "GEO local : être recommandé par les IA près de chez soi",
     "group": "blog",
@@ -14492,6 +14501,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/formation-ia-rh-pme",
       "/blog/forward-deployed-engineer",
       "/blog/fusionner-chatgpt-personnel-business",
+      "/blog/gems-gemini-competences-workspace",
       "/blog/geo-local-recommande-par-les-ia",
       "/blog/gpt-6-2-astra-sol-pme",
       "/blog/gpt-actions-personnalisees-mcp",
