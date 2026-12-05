@@ -51,7 +51,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Anthropic, « Measuring model capabilities for pacing the frontier » (recherche, 4 décembre) ; OpenAI, accès des agents publics californiens (4 décembre) ; publications de recherche d'OpenAI (Hacker News, 4 et 5 décembre) : hors cible.
 - Aucun événement majeur non couvert : la création du jour vient du calendrier.
 
-**Actions du jour** (commit de contenu COMMIT_A_RENSEIGNER) : une création.
+**Actions du jour** (commit de contenu https://github.com/virtuoseweb/waimia-web/commit/7ceaa872a8ae8ab54d70b08abbd9c852f19d73a7) : une création.
 
 1. Création de `/blog/gems-gemini-competences-workspace` (entrée `idee-gems-gemini-competences-workspace`, article, silo `claude`).
    - Pourquoi : création planifiée en 2026-W49, reportée trois fois dans la semaine par les actualités obligatoires ; sans événement majeur aujourd'hui, elle passe.
@@ -70,7 +70,9 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 **GF-1** (build servi, Playwright, après défilement) : `/blog/gems-gemini-competences-workspace` à 1440 et 390 px : 200, H1 opacité 1 sans transformation, débordement horizontal 0, 0 erreur console, trois tableaux rendus, illustration chargée ; JSON-LD `Article`, `BreadcrumbList`, `FAQPage`. Captures relues : à 390 px, H1, chapô et méta au-dessus de 844 px ; à 1440 px, l'illustration chevauche la fin du H1 comme sur les billets précédents (gabarit, non modifié). Balayage de débordement sur tout le build non fait.
 
-**CI et production** : à compléter dans le commit de suivi.
+**CI et production** : `origin/main` avait avancé d'un commit de données (`6da6cc8c`, collecte relancée ce matin, `docs/seo/data/` seul) : rebase sans rebuild, puis push direct sur `main` de `7ceaa872`. Run CI 47491546580 : `success` (Build, SEO build de production, E2E Playwright sur le build servi). waimia.com après déploiement : `/` 200, `/blog/gems-gemini-competences-workspace` 200 (page qui n'existe que dans ce commit, servie comme marqueur, H1 attendu présent dans le HTML), `/blog/gems-gemini-competences-workspace.md` 200, illustration `gems-gemini-classeur-paper.webp` 200, page présente dans `/llms.txt`. Aucune redirection dans le lot, aucun revert.
+
+**Collecte relancée** : la collecte du 5 décembre 2026 (generatedAt 06:43:57 UTC) est arrivée sur `main` pendant la session ; `freshness.mjs` : « FRAÎCHE · collecte complète de 0.2 h », toutes étapes `ok`. Lue après coup, sans analyse hebdomadaire (session de production) : 28 jours, 63 clics (+9), 15 267 impressions (+47,1 %), position 28,9 (−2,8) ; 65 pages non indexées ; Indexing API « soumis », 10 URL.
 
 **Calendrier** : `idee-gems-gemini-competences-workspace` livrée (la création planifiée de 2026-W49 est tenue). Prévu ensuite (2026-W50) : `idee-portail-achat-questionnaire-securite`, `idee-questions-editeur-saas-ajoute-ia`, `idee-make-gestion-erreurs-appels-ia`, `idee-ia-entretiens-annuels-cse-rgpd`, `idee-transcription-reunions-ia-salaries`, et la révision `idee-aides-ia-bpifrance-osez-lia`. Aucune entrée ajoutée ni abandonnée. `check-calendar.mjs` : 3 semaines d'avance après 2026-W49 ; stock de 15 créations avant publication, 14 après (4 idées, 10 créations planifiées, 1 en cours).
 
