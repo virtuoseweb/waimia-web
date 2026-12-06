@@ -5,7 +5,7 @@
 // (1 capture dominante + captures secondaires) pilote par le nombre de captures.
 // Deux types : `frame` (above-fold, ratio fixe, statique) et `tall` (pleine page, la
 // fenetre defile lentement au survol, CSS only via container query units). Lien
-// "Visiter le site" en nofollow + nouvel onglet. Variante ink, mobile 1 colonne,
+// "Visiter le site" en lien suivi + nouvel onglet (S82 : lien vers le site du client). Variante ink, mobile 1 colonne,
 // reduced-motion + toucher neutralisent le defilement.
 import Kicker from '../../components/ui/atoms/Kicker.astro';
 import type { SectionByType } from '@waimia/ds-kernel';
@@ -44,7 +44,7 @@ const count = data.screens.length;
           <a
             class="sshow__visit btn btn-ghost"
             href={data.url}
-            rel="nofollow noopener noreferrer"
+            rel="noopener noreferrer"
             target="_blank"
           >
             <span>{visitLabel}</span>

@@ -1,7 +1,7 @@
 // Waimia · Co-location DS (Wave #38) · module `site-showcase` (cas clients)
 //
 // Vitrine du site livre : captures reelles presentees dans des cadres navigateur DS,
-// avec lien nofollow (nouvel onglet) vers le site en production. Deux types de capture :
+// avec lien suivi (nouvel onglet) vers le site en production. Deux types de capture :
 //   - frame : capture above-fold, cadre a ratio fixe (rendu statique).
 //   - tall  : capture pleine page (tres haute), la fenetre defile lentement au survol
 //             (CSS only, neutralise en reduced-motion et au toucher).
@@ -24,8 +24,8 @@ export const schema = z.object({
   lede_fr: z.string().optional(),
   lede_en: z.string().optional(),
   // Lien vers le site en production. Quand present, un bouton "Visiter le site" est rendu
-  // avec rel="nofollow noopener noreferrer" + target="_blank" (SEO : pas de transfert de jus,
-  // ouverture en nouvel onglet). Absent = pas de lien (ex. site hors ligne).
+  // avec rel="noopener noreferrer" + target="_blank" : lien suivi vers le site du client
+  // (tâche S82 du pack SEO/GEO, le site cité confirme la réalisation), ouverture en nouvel onglet. Absent = pas de lien (ex. site hors ligne).
   url: z.string().optional(),
   url_label_fr: z.string().optional(),
   url_label_en: z.string().optional(),
