@@ -9272,8 +9272,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "decision-list",
+        "label": "Diagnostic Claude en PME ou TPE : six questions avant d'ouvrir un compte",
+        "background": "paper"
+      },
+      {
         "type": "editorial-prose",
-        "label": "#3",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
         "background": "paper"
       },
       {
@@ -9293,7 +9303,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#7",
+        "label": "#9",
         "background": "paper"
       },
       {
@@ -9303,7 +9313,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#11",
         "background": "paper"
       },
       {
@@ -9323,7 +9333,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper-3"
       },
       {
@@ -9338,17 +9348,17 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#16",
+        "label": "#18",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
-        "label": "#17",
+        "label": "#19",
         "background": "paper-3"
       },
       {
         "type": "editorial-prose",
-        "label": "#18",
+        "label": "#20",
         "background": "paper"
       },
       {
@@ -9358,7 +9368,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#20",
+        "label": "#22",
         "background": "paper"
       },
       {

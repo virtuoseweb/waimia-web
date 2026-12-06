@@ -384,7 +384,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "decision-list": {
-    "count": 95,
+    "count": 96,
     "pages": [
       "/demonstrations/avant-apres",
       "/demonstrations/site-web-intelligent",
@@ -781,7 +781,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 431,
+    "count": 432,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",

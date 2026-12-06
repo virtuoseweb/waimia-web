@@ -2649,7 +2649,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 22,
+      "index": 3,
+      "label": "Diagnostic Claude en PME ou TPE : six questions avant d'ouvrir un compte",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-pme.json",
+      "slug": "claude-pme",
+      "route": "/ressources/guides/claude-pme",
+      "index": 24,
       "label": "Six cas où vous n'avez pas besoin de Waimia",
       "background": "paper"
     },
@@ -7359,8 +7368,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 3,
-      "label": "#3",
+      "index": 4,
+      "label": "#4",
       "background": "paper"
     },
     {
@@ -7368,8 +7377,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 7,
-      "label": "#7",
+      "index": 5,
+      "label": "#5",
       "background": "paper"
     },
     {
@@ -7386,17 +7395,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 13,
-      "label": "#13",
-      "background": "paper-3"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/claude-pme.json",
-      "slug": "claude-pme",
-      "route": "/ressources/guides/claude-pme",
-      "index": 16,
-      "label": "#16",
+      "index": 11,
+      "label": "#11",
       "background": "paper"
     },
     {
@@ -7404,8 +7404,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 17,
-      "label": "#17",
+      "index": 15,
+      "label": "#15",
       "background": "paper-3"
     },
     {
@@ -7422,8 +7422,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
+      "index": 19,
+      "label": "#19",
+      "background": "paper-3"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-pme.json",
+      "slug": "claude-pme",
+      "route": "/ressources/guides/claude-pme",
       "index": 20,
       "label": "#20",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-pme.json",
+      "slug": "claude-pme",
+      "route": "/ressources/guides/claude-pme",
+      "index": 22,
+      "label": "#22",
       "background": "paper"
     },
     {
@@ -10078,7 +10096,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 11,
+      "index": 13,
       "label": "Cinq usages qui se mesurent vite",
       "background": "paper"
     },
@@ -10087,7 +10105,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 21,
+      "index": 23,
       "label": "Ce que chaque option demande, et ce qu'elle coûte",
       "background": "paper-2"
     },
@@ -12211,7 +12229,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 26,
+      "index": 28,
       "label": "Déployer Claude en PME : les questions des acheteurs",
       "background": "paper"
     },
@@ -13369,7 +13387,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 8,
+      "index": 10,
       "label": "Par où commencer selon votre profil",
       "background": "paper-2"
     },
@@ -14109,7 +14127,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 27,
+      "index": 29,
       "label": "Vous savez par où commencer. Cadrons votre premier cas.",
       "background": "ink"
     },
@@ -16784,7 +16802,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 6,
+      "index": 8,
       "label": "Un plan, pas une promesse",
       "variant": "accent"
     },
@@ -17142,7 +17160,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 5,
+      "index": 7,
       "label": "Le guide d'achat Claude pour PME : plan, coût, configuration",
       "background": "paper-2"
     },
@@ -17151,7 +17169,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 12,
+      "index": 14,
       "label": "Recevez le pack de 8 skills Claude pour PME",
       "background": "paper-2"
     },
@@ -17160,7 +17178,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 15,
+      "index": 17,
       "label": "Le plan des 90 jours, case par case",
       "background": "paper-2"
     },
@@ -17169,7 +17187,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 19,
+      "index": 21,
       "label": "Recevez le kit conformité et administration de Claude",
       "background": "ink"
     },
@@ -17702,7 +17720,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 25,
+      "index": 27,
       "label": "Claude change chaque mois. Recevez seulement ce qui touche une PME.",
       "background": "ink"
     },
@@ -18855,7 +18873,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 14,
+      "index": 16,
       "label": "Trois phases de 30 jours, du test à l'usage d'équipe",
       "background": "paper"
     },
@@ -18864,7 +18882,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 23,
+      "index": 25,
       "label": "Du premier rendez-vous à l'équipe autonome",
       "background": "paper-3"
     },
@@ -20369,7 +20387,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 24,
+      "index": 26,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -20850,7 +20868,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 4,
+      "index": 6,
       "label": "Sept guides détaillés, une question d'acheteur chacun",
       "background": "paper"
     },
@@ -20859,7 +20877,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 10,
+      "index": 12,
       "label": "Quatre outils pour poser les prérequis",
       "background": "paper-2"
     }
