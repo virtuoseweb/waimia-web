@@ -66,6 +66,10 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // Article publicitaire retiré sans redirection (9 impressions GSC, était en production) :
   // vers la page publicité, republiée à la fusion VirtuoseWeb (23 novembre 2026).
   '/blog/google-ads-vs-meta-ads-pme-2026': '/services/publicite-en-ligne',
+  // Fusions du lot C (6 décembre 2026) : l'article SAV est repris dans le cas d'usage support, le
+  // guide du coût d'un agent dans le guide du coût d'un projet IA (une seule page par intention).
+  '/blog/ia-sav-pme': '/cas-usages/support-sav',
+  '/ressources/guides/combien-coute-un-agent-ia-pme': '/ressources/guides/cout-projet-ia-pme',
   // Secteurs hors cible, sans cas client propre.
   '/secteurs/comptabilite': '/services',
   '/secteurs/formation': '/services',

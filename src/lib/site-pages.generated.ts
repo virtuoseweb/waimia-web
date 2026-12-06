@@ -5071,6 +5071,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
         "background": "paper-2"
       },
       {
@@ -9715,99 +9720,6 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
-    "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-    "title": "Combien coûte un agent IA en PME : le coût complet",
-    "group": "ressources",
-    "collection": "guides",
-    "file": "guides/combien-coute-un-agent-ia-pme.json",
-    "editable": true,
-    "sections": [
-      {
-        "type": "hero-split-media",
-        "label": "Combien coûte un agent IA pour une PME ?",
-        "background": "paper"
-      },
-      {
-        "type": "author-byline",
-        "label": "Simon Beros",
-        "background": "paper"
-      },
-      {
-        "type": "direct-answer",
-        "label": "#2",
-        "background": "paper-2"
-      },
-      {
-        "type": "key-metric-grid",
-        "label": "Ce qui est public, ce qui se chiffre en heures",
-        "variant": "accent",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-table-block",
-        "label": "Ce qui compose le prix d'un agent IA",
-        "variant": "editorial",
-        "background": "paper-2"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#5",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#6",
-        "background": "paper-2"
-      },
-      {
-        "type": "editorial-table-block",
-        "label": "Trois budgets mensuels de fonctionnement, hypothèses écrites",
-        "variant": "editorial",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#8",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#9",
-        "background": "paper-2"
-      },
-      {
-        "type": "cta-form-inline",
-        "label": "Recevez le guide d'achat Claude pour PME",
-        "background": "paper"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Quand vous n'avez pas besoin de Waimia",
-        "background": "paper-2"
-      },
-      {
-        "type": "process-steps",
-        "label": "Comment Waimia chiffre un agent",
-        "background": "paper-3"
-      },
-      {
-        "type": "related-cards-band",
-        "label": "Pour aller plus loin",
-        "background": "paper-2"
-      },
-      {
-        "type": "faq-accordion",
-        "label": "Prix d'un agent IA : questions fréquentes",
-        "background": "paper"
-      },
-      {
-        "type": "footer-cta-band",
-        "label": "Sachez si un agent vaut son coût chez vous, avant la première heure facturée.",
-        "background": "ink"
-      }
-    ]
-  },
-  {
     "route": "/ressources/guides/cout-integration-claude-pme",
     "title": "Coût d'une intégration Claude en PME : prix détaillés",
     "group": "ressources",
@@ -9960,6 +9872,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
         "background": "paper"
       },
       {
@@ -9969,7 +9886,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#10",
+        "label": "#11",
         "background": "paper"
       },
       {
@@ -13159,15 +13076,6 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/blog/ia-sav-pme",
-    "title": "IA pour le SAV en PME : réponses types, clients mécontents et base de connaissance",
-    "group": "blog",
-    "collection": "blog",
-    "file": "blog/ia-sav-pme.json",
-    "editable": false,
-    "sections": []
-  },
-  {
     "route": "/blog/ia-zendesk-intercom-vs-assistant",
     "title": "IA de Zendesk ou d'Intercom, ou ChatGPT et Claude branchés : que choisir pour le SAV",
     "group": "blog",
@@ -14433,7 +14341,6 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -14569,7 +14476,6 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/ia-pme-industrielle",
       "/blog/ia-reponse-appel-offres-pme",
       "/blog/ia-rh-pme",
-      "/blog/ia-sav-pme",
       "/blog/ia-zendesk-intercom-vs-assistant",
       "/blog/installer-hermes-agent-premier-agent",
       "/blog/landing-page-qui-convertit-methode-2026",

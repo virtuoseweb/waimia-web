@@ -100,7 +100,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 8,
+      "index": 9,
       "label": "Simon Beros",
       "background": "paper"
     },
@@ -352,15 +352,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-tpe.json",
       "slug": "claude-tpe",
       "route": "/ressources/guides/claude-tpe",
-      "index": 1,
-      "label": "Simon Beros",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
       "index": 1,
       "label": "Simon Beros",
       "background": "paper"
@@ -626,7 +617,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 6,
+      "index": 7,
       "label": "Un agent SAV en construction pour une boutique Shopify",
       "background": "paper"
     },
@@ -1147,15 +1138,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-skills",
       "index": 14,
       "label": "Quand le faire vous-même, quand le faire faire",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 11,
-      "label": "Quand vous n'avez pas besoin de Waimia",
       "background": "paper-2"
     },
     {
@@ -1743,7 +1725,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 9,
+      "index": 10,
       "label": "Classez vos tâches avant de choisir le premier cas",
       "background": "ink"
     },
@@ -1923,7 +1905,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 12,
+      "index": 13,
       "label": "Chiffrez le gain avant de vous engager",
       "background": "ink"
     },
@@ -2308,15 +2290,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "background": "paper-2"
     },
     {
-      "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 10,
-      "label": "Recevez le guide d'achat Claude pour PME",
-      "background": "paper"
-    },
-    {
       "collection": "services",
       "file": "services/consultant-ia-claude.json",
       "slug": "consultant-ia-claude",
@@ -2667,7 +2640,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 11,
+      "index": 12,
       "label": "Qu'est-ce qui fait monter ou baisser la facture ?",
       "background": "paper"
     },
@@ -4877,15 +4850,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 2,
-      "label": "#2",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -5597,6 +5561,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/cas-usages/support-sav",
       "index": 5,
       "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "cas-usages",
+      "file": "cas-usages/support-sav.json",
+      "slug": "support-sav",
+      "route": "/cas-usages/support-sav",
+      "index": 6,
+      "label": "#6",
       "background": "paper-2"
     },
     {
@@ -7563,42 +7536,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 5,
-      "label": "#5",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 6,
-      "label": "#6",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 8,
-      "label": "#8",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 9,
-      "label": "#9",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -7658,6 +7595,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/cout-projet-ia-pme",
       "index": 8,
       "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/cout-projet-ia-pme.json",
+      "slug": "cout-projet-ia-pme",
+      "route": "/ressources/guides/cout-projet-ia-pme",
+      "index": 9,
+      "label": "#9",
       "background": "paper"
     },
     {
@@ -7665,8 +7611,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 10,
-      "label": "#10",
+      "index": 11,
+      "label": "#11",
       "background": "paper"
     },
     {
@@ -10142,26 +10088,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 4,
-      "label": "Ce qui compose le prix d'un agent IA",
-      "variant": "editorial",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 7,
-      "label": "Trois budgets mensuels de fonctionnement, hypothèses écrites",
-      "variant": "editorial",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -10219,7 +10145,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 9,
+      "index": 10,
       "label": "Quel tableau remplir pour chiffrer votre projet ?",
       "background": "paper-2"
     },
@@ -11644,7 +11570,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 11,
+      "index": 12,
       "label": "Automatisation du service client : vos questions",
       "background": "paper"
     },
@@ -12244,15 +12170,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 14,
-      "label": "Prix d'un agent IA : questions fréquentes",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -12265,7 +12182,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 14,
+      "index": 15,
       "label": "Coût d'un projet IA : questions fréquentes",
       "background": "paper"
     },
@@ -13533,7 +13450,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 12,
+      "index": 13,
       "label": "Quelles demandes reviennent chaque semaine ?",
       "background": "ink"
     },
@@ -14142,15 +14059,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 15,
-      "label": "Sachez si un agent vaut son coût chez vous, avant la première heure facturée.",
-      "background": "ink"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -14163,7 +14071,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 15,
+      "index": 16,
       "label": "Un coût complet chiffré sur un périmètre écrit, avant la première heure facturée. L'audit est gratuit.",
       "background": "ink"
     },
@@ -16006,15 +15914,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 0,
-      "label": "Combien coûte un agent IA pour une PME ?",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -16819,16 +16718,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 3,
-      "label": "Ce qui est public, ce qui se chiffre en heures",
-      "variant": "accent",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -17362,7 +17251,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 7,
+      "index": 8,
       "label": "Études de cas du marché : service client",
       "variant": "digest",
       "background": "paper-3"
@@ -18897,15 +18786,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 12,
-      "label": "Comment Waimia chiffre un agent",
-      "background": "paper-3"
-    },
-    {
-      "collection": "guides",
       "file": "guides/devis-automatise.json",
       "slug": "devis-automatise",
       "route": "/ressources/guides/devis-automatise",
@@ -19838,7 +19718,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 10,
+      "index": 11,
       "label": "Pour chiffrer avant de décider",
       "background": "paper-2"
     },
@@ -20402,15 +20282,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
-      "file": "guides/combien-coute-un-agent-ia-pme.json",
-      "slug": "combien-coute-un-agent-ia-pme",
-      "route": "/ressources/guides/combien-coute-un-agent-ia-pme",
-      "index": 13,
-      "label": "Pour aller plus loin",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
       "file": "guides/cout-integration-claude-pme.json",
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
@@ -20423,7 +20294,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 13,
+      "index": 14,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },

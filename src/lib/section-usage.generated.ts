@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 61,
+    "count": 60,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -61,7 +61,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -188,7 +187,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-duo": {
-    "count": 68,
+    "count": 67,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -207,7 +206,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-ia",
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/devis-automatise",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/refonte-site-internet",
@@ -357,12 +355,11 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "cta-form-inline": {
-    "count": 7,
+    "count": 6,
     "pages": [
       "/ressources/comparatifs/claude-platform-vs-openai-platform",
       "/ressources/comparatifs/claude-vs-chatgpt-pme",
       "/ressources/guides/choisir-agence-ia-pme",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/services/consultant-ia-claude",
       "/services/integration-claude",
       "src/content/formations/claude.json"
@@ -630,7 +627,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 104,
+    "count": 103,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -697,7 +694,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -781,7 +777,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 431,
+    "count": 429,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -843,7 +839,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -935,7 +930,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 161,
+    "count": 159,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -981,7 +976,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -1107,7 +1101,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 169,
+    "count": 168,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1185,7 +1179,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -1338,7 +1331,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 168,
+    "count": 167,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1417,7 +1410,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -1633,7 +1625,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 124,
+    "count": 123,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1705,7 +1697,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
@@ -1794,7 +1785,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "key-metric-grid": {
-    "count": 31,
+    "count": 30,
     "pages": [
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/aides-financement-projet-ia",
@@ -1815,7 +1806,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/financement-formation-ia-opco",
@@ -2109,7 +2099,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 72,
+    "count": 71,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2153,7 +2143,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/devis-automatise",
       "/ressources/guides/exports-erp-assistant-ia",
       "/ressources/guides/financement-formation-ia-opco",
@@ -2274,7 +2263,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "related-cards-band": {
-    "count": 118,
+    "count": 117,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -2344,7 +2333,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-rgpd-pme",
       "/ressources/guides/claude-skills",
       "/ressources/guides/claude-tpe",
-      "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/ressources/guides/cout-integration-claude-pme",
       "/ressources/guides/cout-projet-ia-pme",
       "/ressources/guides/deepseek",
