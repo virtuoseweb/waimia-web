@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
-import { assessPage, countWords, unknownTypes } from '../check-page-rhythm.mjs';
+import { assessPage, countWords, duplicateOpenings, unknownTypes } from '../check-page-rhythm.mjs';
 
 const ROOT = new URL('../../', import.meta.url);
 const recipe = JSON.parse(readFileSync(new URL('src/data/page-recipes.json', ROOT), 'utf8')).recipes.find((r) => r.archetype === 'service-g1');
@@ -92,4 +92,26 @@ test('rythme : FAQ de schéma et FAQ affichée contrôlées toutes les deux', ()
 
 test('rythme : comptage des mots sans balises ni espaces insécables', () => {
   assert.equal(countWords('<p>Prix fixe : 999 € HT</p>'), 4); // « € » seul n'est pas un mot
+});
+
+test('rythme (O2) : hero sans visuel signalé', () => {
+  const page = g1Page();
+  delete page.sections[0].media_src;
+  assert.match(assessPage(page, recipe).problems.join('\n'), /hero sans visuel/);
+});
+
+test('rythme (O2) : trois sections texte consécutives signalées, deux admises', () => {
+  const page = g1Page();
+  page.sections.splice(3, 0, { type: 'editorial-prose', html_fr: `<p>${words(20)}</p>` });
+  assert.doesNotMatch(assessPage(page, recipe).problems.join('\n'), /consécutives/);
+  page.sections.splice(3, 0, { type: 'rich-text', html_fr: `<p>${words(20)}</p>` });
+  assert.match(assessPage(page, recipe).problems.join('\n'), /3 sections texte consécutives à partir de la section 3/);
+});
+
+test('rythme (O2) : deux pages aux 5 mêmes sections d’ouverture signalées', () => {
+  const a = g1Page();
+  const b = g1Page();
+  assert.equal(duplicateOpenings([{ rel: 'a', page: a }, { rel: 'b', page: b }], recipe.checks.distinctOpening).length, 1);
+  b.sections[0].type = 'hero-media-medallion';
+  assert.deepEqual(duplicateOpenings([{ rel: 'a', page: a }, { rel: 'b', page: b }], recipe.checks.distinctOpening), []);
 });

@@ -12,6 +12,9 @@
  *   - `targets` : pages à refondre (S16), mesurées seulement avec --report.
  * Avec --report, toutes les pages services sont mesurées en plus (dette, non bloquante).
  *
+ * Règles O2 (R2) : visuel obligatoire dans le hero, pas plus de deux sections texte d'affilée,
+ * pas deux pages de `pages` aux mêmes 5 sections d'ouverture (le rapport compte les doublons du parc).
+ *
  * Choix de mesure :
  *   - texte français = valeurs des clés `*_fr` (dont `html_fr`), `q` et `a` ; clés `*_en`,
  *     `href`, `src`, `alt` et `media_*` ignorées ; balises retirées, espaces insécables normalisés ;
@@ -114,9 +117,30 @@ export function assessPage(page, recipe) {
   if (Array.isArray(page.faq_fr)) faqCounts.push(['faq_fr', page.faq_fr.length]);
   for (const [where, k] of faqCounts) if (k < c.faqItems[0] || k > c.faqItems[1]) problems.push(`${k} questions dans ${where} (attendu ${c.faqItems[0]} à ${c.faqItems[1]})`);
 
+  const hero = sections[0] || {};
+  if (!c.heroVisualKeys.some((k) => typeof hero[k] === 'string' ? hero[k].trim() : hero[k])) problems.push(`hero sans visuel (${c.heroVisualKeys.join(', ')})`);
+
+  let run = 0;
+  for (const [i, s] of sections.entries()) {
+    run = c.textTypes.includes(s.type) ? run + 1 : 0;
+    if (run === c.maxConsecutiveText + 1) problems.push(`${run} sections texte consécutives à partir de la section ${i + 1 - c.maxConsecutiveText}`);
+  }
+
   const mean = paras.length ? paras.reduce((t, p) => t + p.words, 0) / paras.length : 0;
   const h2 = sections.reduce((t, s) => t + (JSON.stringify(s).match(/<h2\b/g) || []).length + (s.h2_fr || s.title_fr ? 1 : 0), 0);
   return { problems, metrics: { sections: n, words, h2, maxParagraph: Math.max(0, ...paras.map((p) => p.words)), meanParagraph: Math.round(mean * 10) / 10, proof1: p1 !== -1, proof2: p2 !== -1 } };
+}
+
+/** Paires de pages qui ouvrent sur les mêmes N types de section. */
+export function duplicateOpenings(entries, n) {
+  const seen = new Map();
+  const dups = [];
+  for (const { rel, page } of entries) {
+    const key = (page.sections || []).slice(0, n).map((s) => s.type).join(' > ');
+    if (seen.has(key)) dups.push([seen.get(key), rel, key]);
+    else seen.set(key, rel);
+  }
+  return dups;
 }
 
 /** Types de la recette absents du catalogue src/sections/. */
@@ -141,28 +165,39 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   if (unknown.length) { console.error(`types absents du catalogue src/sections/ : ${unknown.join(', ')}`); process.exit(2); }
 
   let failed = 0;
+  const listed = [];
   for (const rel of recipe.pages) {
     const file = join(ROOT, rel);
     if (!existsSync(file)) { console.error(`page listée introuvable : ${rel}`); process.exit(2); }
     const page = JSON.parse(readFileSync(file, 'utf8'));
     if (!page.sections?.length) { console.error(`aucune section lue : ${rel}`); process.exit(2); }
+    listed.push({ rel, page });
     const { problems } = assessPage(page, recipe);
     console.log(`${problems.length ? 'ÉCHEC' : 'ok   '}  ${rel}`);
     for (const p of problems) console.log(`       - ${p}`);
     if (problems.length) failed += 1;
   }
-  console.log(`G1 bloquant : ${recipe.pages.length} page(s) listée(s), ${failed} en écart.`);
+  for (const [a, b, key] of duplicateOpenings(listed, recipe.checks.distinctOpening)) {
+    console.log(`ÉCHEC  ${a} et ${b} ouvrent sur les mêmes ${recipe.checks.distinctOpening} sections : ${key}`);
+    failed += 1;
+  }
+  console.log(`G1 bloquant : ${recipe.pages.length} page(s) listée(s), ${failed} écart(s).`);
 
   if (report) {
     const services = listJson(join(ROOT, 'src/content/services')).map((f) => relative(ROOT, f)).filter((f) => !f.endsWith('template-service-ref.json'));
     const all = [...new Set([...recipe.targets, ...services])];
     console.log('\nRapport (non bloquant) · sections · mots · H2 · paragraphe max · moyen · preuves 1/2 · écarts');
+    const measured = [];
     for (const rel of all) {
       const page = JSON.parse(readFileSync(join(ROOT, rel), 'utf8'));
       if (!page.sections?.length) continue;
+      measured.push({ rel, page });
       const { problems, metrics: m } = assessPage(page, recipe);
       console.log(`${rel.replace('src/content/', '').padEnd(58)} ${String(m.sections).padStart(3)} ${String(m.words).padStart(5)} ${String(m.h2).padStart(3)} ${String(m.maxParagraph).padStart(4)} ${String(m.meanParagraph).padStart(5)}  ${m.proof1 ? 'o' : '-'}/${m.proof2 ? 'o' : '-'}  ${problems.length}`);
     }
+    const dups = duplicateOpenings(measured, recipe.checks.distinctOpening);
+    console.log(`\nOuvertures identiques (${recipe.checks.distinctOpening} premières sections) : ${dups.length} page(s) en doublon d'une autre.`);
+    for (const [a, b] of dups.slice(0, 10)) console.log(`  ${b.replace('src/content/', '')} = ${a.replace('src/content/', '')}`);
   }
   process.exit(failed ? 1 : 0);
 }

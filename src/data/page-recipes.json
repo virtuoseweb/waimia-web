@@ -158,7 +158,24 @@
           "preuve-1",
           "preuve-2"
         ],
-        "proof1BeforeMiddle": true
+        "proof1BeforeMiddle": true,
+        "heroVisualKeys": [
+          "media_src",
+          "illustration",
+          "hero_image"
+        ],
+        "textTypes": [
+          "editorial-prose",
+          "rich-text",
+          "direct-answer",
+          "definition-extract",
+          "editorial-dropcap-prose",
+          "prose-aside",
+          "problem-statement",
+          "editorial-callout"
+        ],
+        "maxConsecutiveText": 2,
+        "distinctOpening": 5
       },
       "pages": [],
       "targets": [
@@ -169,7 +186,8 @@
         "src/content/services/agents-ia/agent-support-client.json",
         "src/content/formations/claude.json"
       ],
-      "targetsNote": "Pages de la tâche S16, refondues une par semaine. Chaque PR S16 déplace sa page de `targets` vers `pages`, où le contrôle devient bloquant."
+      "targetsNote": "Pages de la tâche S16, refondues une par semaine. Chaque PR S16 déplace sa page de `targets` vers `pages`, où le contrôle devient bloquant.",
+      "checksNote": "heroVisualKeys, textTypes, maxConsecutiveText et distinctOpening viennent de la tâche O2 (R2, chap. 20) : refus d'une page commerciale sans visuel dans le hero, de trois sections texte consécutives, et de deux pages G1 aux 5 mêmes sections d'ouverture."
     },
     {
       "archetype": "offer",
