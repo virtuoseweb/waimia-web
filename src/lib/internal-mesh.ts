@@ -95,6 +95,7 @@ const PILLAR_GUIDE_SILO: Map<string, Topic> = new Map(
  * 15 pages ou moins est donc listé en entier.
  */
 const DOSSIER_MAX = 15;
+/**
  * Cas client → service qu'il a réellement utilisé (pack du 6/12, chap. 7.4, tâche F2). Chaque paire
  * s'appuie sur le contenu du cas, cité ici. Lien dans les deux sens (étape 4 de buildGraph).
  * Desangles ↔ secteurs/batiment et les Carnets ↔ implantations/montpellier sont déjà liés dans le
@@ -108,8 +109,6 @@ const CASE_SERVICES: Record<string, string[]> = {
   // cases/brow-x-professionnel.json : « Brow.X : agent IA pour le SAV ».
   '/cas-clients/brow-x-professionnel': ['/services/agent-support-client'],
 };
-/** Plafond du groupe « Tout le dossier » d'un guide pilier. */
-const DOSSIER_MAX = 12;
 
 type Topic =
   | 'automatisation'
@@ -333,6 +332,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/outils/checklist-90-jours-claude': { label_fr: 'Checklist 90 jours pour déployer Claude', label_en: '90-day Claude deployment checklist', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/diagnostics/maturite-ia': { label_fr: 'Diagnostic de maturité IA', label_en: 'AI maturity diagnostic', kind: 'diagnostic', topics: ['conseil'] },
   '/ressources/outils/prix-llm-pme': { label_fr: 'Prix des LLM et simulateur de coût', label_en: 'LLM prices and cost simulator', kind: 'diagnostic', topics: ['claude', 'conseil'] },
+  '/ressources/outils/calendrier-sorties-claude': { label_fr: 'Calendrier des sorties de Claude', label_en: 'Claude release calendar', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/outils/calculateur-roi-ia': { label_fr: 'Calculateur de ROI IA', label_en: 'AI ROI calculator', kind: 'diagnostic', topics: ['conseil', 'automatisation'] },
   '/ressources/guides/roi-automatisation': { label_fr: "Guide : mesurer le ROI d'une automatisation", label_en: 'Guide: measuring automation ROI', kind: 'guide', topics: ['conseil', 'automatisation'] },
   '/ressources/outils/grille-taches-a-automatiser': { label_fr: 'Grille des tâches à automatiser', label_en: 'Task automation grid', kind: 'diagnostic', topics: ['automatisation', 'conseil'] },
