@@ -13776,6 +13776,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/meilleure-ia-pour-coder",
+    "title": "Meilleure IA pour coder en 2026 : quel assistant choisir ?",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/meilleure-ia-pour-coder.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/mods-claude-code-securite-pme",
     "title": "Mods Claude Code en entreprise : ce qu'un mod peut faire sur vos postes, et la politique à poser",
     "group": "blog",
@@ -15146,6 +15155,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/logiciel-seo-ia-pme",
       "/blog/make-gestion-erreurs-ia",
+      "/blog/meilleure-ia-pour-coder",
       "/blog/mods-claude-code-securite-pme",
       "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",
