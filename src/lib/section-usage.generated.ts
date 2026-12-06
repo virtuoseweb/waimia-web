@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 61,
+    "count": 62,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -74,6 +74,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/prompt-engineering-pme",
@@ -630,7 +631,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 104,
+    "count": 105,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -711,6 +712,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
@@ -739,7 +741,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-callout": {
-    "count": 27,
+    "count": 28,
     "pages": [
       "/conformite-ia",
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
@@ -757,6 +759,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-in-chrome-entreprise",
       "/ressources/guides/hermes-agent",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/openclaw",
       "/ressources/guides/refonte-logiciel-metier",
       "src/content/formations/automatisation.json",
@@ -781,7 +784,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 431,
+    "count": 436,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -857,6 +860,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
@@ -935,7 +939,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 161,
+    "count": 162,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -995,6 +999,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
@@ -1107,7 +1112,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 169,
+    "count": 170,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1199,6 +1204,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
@@ -1338,7 +1344,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 168,
+    "count": 169,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1431,6 +1437,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
@@ -1633,7 +1640,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 124,
+    "count": 125,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1719,6 +1726,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
@@ -1794,7 +1802,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "key-metric-grid": {
-    "count": 31,
+    "count": 32,
     "pages": [
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/aides-financement-projet-ia",
@@ -1822,6 +1830,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
@@ -1836,7 +1845,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "lead-capture-band": {
-    "count": 50,
+    "count": 51,
     "pages": [
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
       "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
@@ -1871,6 +1880,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/hermes-agent",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/openclaw",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
@@ -2109,7 +2119,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 72,
+    "count": 73,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2161,6 +2171,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/hermes-agent",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
@@ -2274,7 +2285,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "related-cards-band": {
-    "count": 118,
+    "count": 119,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -2357,6 +2368,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",
@@ -2506,7 +2518,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "tech-when-dual": {
-    "count": 61,
+    "count": 62,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -2551,6 +2563,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",

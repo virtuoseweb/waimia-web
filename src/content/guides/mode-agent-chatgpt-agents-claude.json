@@ -1,0 +1,589 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Mode agent ChatGPT et agents Claude : ce qu'ils font vraiment en PME",
+  "title_en": "ChatGPT agent mode and Claude agents: what they really do in an SMB",
+  "seoTitle_fr": "Mode agent ChatGPT : Work, agents Claude et usages PME",
+  "seoTitle_en": "ChatGPT agent mode: Work, Claude agents and SMB uses",
+  "description_fr": "Le mode agent ChatGPT n'existe plus : ChatGPT Work l'a remplacé. Ce que Work et les agents Claude font en PME, et quand n8n fait mieux.",
+  "description_en": "ChatGPT agent mode no longer exists: ChatGPT Work replaced it. What Work and Claude agents do in an SMB, and when n8n does better.",
+  "slug": "mode-agent-chatgpt-agents-claude",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "category": "agents",
+  "tags": [
+    "chatgpt",
+    "chatgpt-work",
+    "mode-agent",
+    "claude",
+    "claude-in-chrome",
+    "agents-ia",
+    "n8n",
+    "guide-pme"
+  ],
+  "sources": [
+    {
+      "name": "OpenAI, aide ChatGPT, « ChatGPT Work and Codex » (FAQ « What happened to agent mode? », offres, régions, usage), lue le 7 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, aide ChatGPT, « Using cloud browser in ChatGPT » (permissions de sites, connexion, confirmations, sites bloqués), lue le 7 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, « ChatGPT is now a partner for your most ambitious work » (annonce de ChatGPT Work, 9 juillet 2026)",
+      "url": "https://openai.com/index/chatgpt-for-your-most-ambitious-work/",
+      "type": "enterprise",
+      "publishedAt": "2026-07-09"
+    },
+    {
+      "name": "OpenAI, aide ChatGPT, « ChatGPT agent - release notes » (lancement du 17 juillet 2025), lue le 7 décembre 2026",
+      "url": "https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « Get started with ChatGPT Work » (plugins, tâches planifiées), lue le 7 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/get-started-with-work",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « Pricing » (usage inclus de Work et Codex, crédits), lue le 7 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « Browser » (navigateur intégré, extension, confirmations), lue le 7 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/browser",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « Computer Use » (macOS et Windows), lue le 7 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/computer-use",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « Plugins » (compétences et serveurs MCP), lue le 7 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/plugins",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide, « Claude Cowork and chat are one Claude » (outils, Auto et Manual, usage), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, « Claude Cowork and chat are now one Claude » (16 septembre 2026, mises à jour du 23 octobre et du 12 novembre)",
+      "url": "https://claude.com/blog/cowork-is-now-claude",
+      "type": "enterprise",
+      "publishedAt": "2026-09-16"
+    },
+    {
+      "name": "Anthropic, centre d'aide, « Claude in Chrome permissions guide » (modes d'approbation, actions interdites), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide, « Use Claude in Chrome safely » (injection de consignes, données réglementées), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide, « Get started with Claude in Chrome » (panneau latéral, Claude Desktop), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide, « Use connectors to extend Claude's capabilities » (droits, MCP, restrictions d'actions), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, page de prix de Claude (tâches planifiées, Claude Code, réserve d'usage), lue le 7 décembre 2026",
+      "url": "https://claude.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, documentation Claude Code, « Overview », lue le 7 décembre 2026",
+      "url": "https://code.claude.com/docs/en/overview",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Le mode agent de ChatGPT existe-t-il encore ?",
+      "a": "Non. L'aide d'OpenAI répond à la question « Que s'est-il passé avec le mode agent ? » que ChatGPT agent mode n'est plus disponible, et renvoie vers ChatGPT Work pour les tâches en plusieurs étapes. Si le navigateur cloud est disponible sur votre offre, Work peut l'utiliser pour réaliser des étapes sur des sites pris en charge."
+    },
+    {
+      "q": "Qu'est-ce que l'agent IA de ChatGPT aujourd'hui ?",
+      "a": "C'est ChatGPT Work, présenté par OpenAI le 9 juillet 2026 comme un agent pour les tâches longues, qui travaille sur vos applications et vos fichiers et rend des documents, des tableurs et des présentations. OpenAI propose aussi les dots, des agents toujours actifs, qui sont un produit distinct."
+    },
+    {
+      "q": "ChatGPT Work est-il gratuit ?",
+      "a": "Sur le web et le mobile, Work demande une offre payante éligible, et le navigateur cloud n'est pas disponible sur Free ni sur Go. Son usage puise dans une allocation partagée avec Codex, avec des crédits en option. Les montants des offres sont dans le guide ChatGPT Business."
+    },
+    {
+      "q": "Claude a-t-il un mode agent ?",
+      "a": "Plus de mode à choisir : Anthropic a fondu Cowork et le chat en un seul Claude, qui décide de l'outil à employer selon la demande. Les comptes qui n'ont pas encore la nouvelle version voient toujours les options Chat et Cowork. Pour piloter un navigateur, Claude utilise le navigateur intégré à Claude Desktop ou l'extension Claude in Chrome."
+    },
+    {
+      "q": "Un agent peut-il payer, réserver ou envoyer un e-mail à ma place ?",
+      "a": "Ça dépend de l'outil et du réglage. OpenAI écrit que ChatGPT demande confirmation avant ce qui crée un engagement financier, juridique ou de compte, comme une réservation ou un paiement. Anthropic interdit à Claude in Chrome les achats et la création de comptes, mais le mode « Skip all approvals » supprime tout contrôle automatique. Je garde la validation manuelle pour tout envoi."
+    },
+    {
+      "q": "Peut-on leur confier des données clients ?",
+      "a": "Traitez l'agent comme tout traitement de données personnelles : une ligne au registre, des droits minimaux, une personne qui relit. Anthropic déconseille Claude in Chrome sur les pages qui contiennent des données réglementées, et OpenAI précise que les messages et le contexte d'une tâche peuvent être conservés dans le cloud même quand le travail s'exécute en local. Pour le cadre RGPD, voir notre guide Claude et RGPD."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Does ChatGPT agent mode still exist?",
+      "a": "No. OpenAI's help answers the question \"What happened to agent mode?\" by stating that ChatGPT agent mode is no longer available, and points to ChatGPT Work for multi-step tasks. If the cloud browser is available on your plan, Work can use it to complete steps on supported websites."
+    },
+    {
+      "q": "What is ChatGPT's AI agent today?",
+      "a": "It is ChatGPT Work, introduced by OpenAI on 9 July 2026 as an agent for long tasks, which works across your apps and files and returns documents, spreadsheets and presentations. OpenAI also offers dots, always-on agents, which are a separate product."
+    },
+    {
+      "q": "Is ChatGPT Work free?",
+      "a": "On web and mobile, Work requires an eligible paid plan, and the cloud browser is not available on Free or Go. Its usage draws on an allowance shared with Codex, with optional credits. Plan amounts are in the ChatGPT Business guide."
+    },
+    {
+      "q": "Does Claude have an agent mode?",
+      "a": "There is no mode to choose any more: Anthropic merged Cowork and chat into a single Claude, which decides which tool to use depending on the request. Accounts that do not yet have the new version still see the Chat and Cowork options. To drive a browser, Claude uses the browser built into Claude Desktop or the Claude in Chrome extension."
+    },
+    {
+      "q": "Can an agent pay, book or send an email for me?",
+      "a": "It depends on the tool and the setting. OpenAI writes that ChatGPT asks for confirmation before anything that creates a financial, legal or account commitment, such as a booking or a payment. Anthropic prohibits purchases and account creation in Claude in Chrome, but the \"Skip all approvals\" mode removes every automatic check. I keep manual approval for any sending."
+    },
+    {
+      "q": "Can you hand them customer data?",
+      "a": "Treat the agent like any processing of personal data: a line in the register, minimal permissions, a person who reviews. Anthropic advises against using Claude in Chrome on pages that contain regulated data, and OpenAI states that messages and task context may be stored in the cloud even when work runs locally. For the GDPR framework, see our Claude and GDPR guide."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Mode agent ChatGPT et agents Claude",
+      "kicker_en": "§ Guide · ChatGPT agent mode and Claude agents",
+      "h1_fr": "Mode agent ChatGPT et agents Claude : <i class=\"acc\">ce qu'ils font vraiment</i> en PME",
+      "h1_en": "ChatGPT agent mode and Claude agents: <i class=\"acc\">what they really do</i> in an SMB",
+      "lede_fr": "Le mode agent ChatGPT n'existe plus : OpenAI l'a remplacé par ChatGPT Work, un agent qui mène une tâche en plusieurs étapes, ouvre un navigateur dans le cloud et rend des fichiers terminés. Chez Anthropic, la même fonction se répartit entre Claude, l'extension Claude in Chrome et Claude Code. Je dis ce que chacun fait pour une PME, dans quel ordre l'essayer, et quand un workflow n8n fait mieux.",
+      "lede_en": "ChatGPT agent mode no longer exists: OpenAI replaced it with ChatGPT Work, an agent that carries a task through several steps, opens a browser in the cloud and hands back finished files. At Anthropic, the same function is split between Claude, the Claude in Chrome extension and Claude Code. I explain what each does for an SMB, in which order to try them, and when an n8n workflow does better.",
+      "badges": [
+        {
+          "label_fr": "ChatGPT Work présenté le 9 juillet 2026",
+          "label_en": "ChatGPT Work introduced on 9 July 2026"
+        },
+        {
+          "label_fr": "Pages d'OpenAI et d'Anthropic citées",
+          "label_en": "OpenAI and Anthropic pages cited"
+        },
+        {
+          "label_fr": "Ordre d'essai pour une PME",
+          "label_en": "Order of trial for an SMB"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir le service agents IA",
+        "label_en": "See the AI agents service",
+        "href": "/services/agents-ia",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/parapluie-cadre-creme-paper.webp",
+        "alt_fr": "Un grand parapluie bleu abrite une petite équipe au sec sous une pluie de feuilles",
+        "alt_en": "A large blue umbrella keeps a small team dry under a rain of leaves",
+        "side": "right"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "7 décembre 2026",
+      "updatedDate": "7 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Que reste-t-il du mode agent de ChatGPT ?",
+      "question_en": "What is left of ChatGPT agent mode?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Rien sous ce nom : ChatGPT Work a pris sa place, réservé sur le web et le mobile aux offres payantes. Claude répond par Claude, Claude in Chrome et Claude Code. Pour une PME, ces agents tiennent bien la recherche, la préparation de documents et les saisies relues. Ils tiennent mal une tâche identique chaque jour, que n8n exécute plus sûrement.",
+      "answer_en": "Nothing under that name: ChatGPT Work took its place, limited on web and mobile to paid plans. Claude answers with Claude, Claude in Chrome and Claude Code. For an SMB, these agents handle research, document preparation and reviewed data entry well. They handle a task that is identical every day badly, which n8n runs more reliably."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Que s'est-il passé avec le mode agent, et que fait ChatGPT Work ?</h2><p>Si vous cherchez le mode agent ChatGPT, vous ne le trouverez plus : à la question « Que s'est-il passé avec le mode agent ? », l'<a href=\"https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a> répond qu'il n'est plus disponible et renvoie vers ChatGPT Work. L'outil a changé de nom, la question de fond reste la même : quelle tâche confier, avec quels droits. C'est le point de départ de notre <a href=\"/services/agents-ia\">service agents IA</a>.</p><p>ChatGPT agent avait été lancé le 17 juillet 2025, avec un navigateur virtuel qui reprenait le cœur d'Operator, d'après les <a href=\"https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">notes de version d'OpenAI</a>. Le 9 juillet 2026, OpenAI a présenté ChatGPT Work comme un agent pour des tâches longues : il travaille sur vos applications et vos fichiers, découpe un projet en étapes et rend des tableurs, présentations, documents et pages web (voir l'<a href=\"https://openai.com/index/chatgpt-for-your-most-ambitious-work/\" rel=\"noopener noreferrer\" target=\"_blank\">annonce</a>).</p><p>ChatGPT se compose désormais de trois entrées. Chat sert aux questions rapides, Work aux tâches à plusieurs étapes qui produisent un livrable, Codex au développement logiciel. Sur le web et le mobile, Work tourne dans le cloud. Dans l'application de bureau, il peut aussi utiliser des fichiers locaux et des applications avec votre autorisation ; sur le web et le mobile, il n'a pas accès à vos fichiers. Les sièges et les prix sont détaillés dans notre <a href=\"/ressources/guides/chatgpt-business\">guide ChatGPT Business</a>. Un agent, ici, est un programme qui enchaîne lui-même des étapes avec des outils : la <a href=\"/ressources/guides/agent-ia-definition\">définition d'un agent IA</a> pose le vocabulaire. ChatGPT dots, l'agent toujours actif, est un autre produit : <a href=\"/ressources/guides/chatgpt-dots\">le guide dédié</a> le décrit.</p>",
+      "html_en": "<h2>What happened to agent mode, and what does ChatGPT Work do?</h2><p>If you look for ChatGPT agent mode, you will not find it: to the question \"What happened to agent mode?\", <a href=\"https://help.openai.com/en/articles/20001275-chatgpt-work-and-codex\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's help centre</a> answers that it is no longer available and points to ChatGPT Work. The tool changed its name, the underlying question stays the same: which task to hand over, with which rights. It is the starting point of our <a href=\"/services/agents-ia\">AI agents service</a>.</p><p>ChatGPT agent launched on 17 July 2025, with a virtual browser that took over the core of Operator, according to OpenAI's <a href=\"https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">release notes</a>. On 9 July 2026, OpenAI introduced ChatGPT Work as an agent for long tasks: it works across your apps and files, breaks a project into steps and returns spreadsheets, presentations, documents and web pages (see the <a href=\"https://openai.com/index/chatgpt-for-your-most-ambitious-work/\" rel=\"noopener noreferrer\" target=\"_blank\">announcement</a>).</p><p>ChatGPT now has three entry points. Chat is for quick questions, Work for multi-step tasks that produce a deliverable, Codex for software development. On web and mobile, Work runs in the cloud. In the desktop app it can also use local files and apps with your permission; on web and mobile it cannot reach your files. Seats and prices are detailed in our <a href=\"/ressources/guides/chatgpt-business\">ChatGPT Business guide</a>. An agent, here, is a program that chains steps itself with tools: the <a href=\"/ressources/guides/agent-ia-definition\">definition of an AI agent</a> sets the vocabulary. ChatGPT dots, the always-on agent, is a separate product: <a href=\"/ressources/guides/chatgpt-dots\">the dedicated guide</a> describes it.</p>"
+    },
+    {
+      "type": "key-metric-grid",
+      "background": "paper-2",
+      "variant": "accent",
+      "columns": 4,
+      "eyebrow_fr": "§ Les repères",
+      "eyebrow_en": "§ Key figures",
+      "title_fr": "Quatre repères sur les agents de ChatGPT et de Claude",
+      "title_en": "Four figures on ChatGPT and Claude agents",
+      "metrics": [
+        {
+          "value": "9 juillet 2026",
+          "label_fr": "Annonce de ChatGPT Work par OpenAI, qui remplace le mode agent",
+          "label_en": "ChatGPT Work announced by OpenAI, replacing agent mode"
+        },
+        {
+          "value": "Hors Free et Go",
+          "label_fr": "Offres où le navigateur cloud de ChatGPT Work est disponible, dans les régions prises en charge",
+          "label_en": "Plans where the ChatGPT Work cloud browser is available, in supported regions"
+        },
+        {
+          "value": "6 à 50",
+          "label_fr": "Messages locaux par période de cinq heures avec GPT-6.2 Astra sur Plus et Business Standard, une estimation et non un plafond fixe (OpenAI)",
+          "label_en": "Local messages per five-hour period with GPT-6.2 Astra on Plus and Business Standard, an estimate and not a fixed cap (OpenAI)"
+        },
+        {
+          "value": "3 modes",
+          "label_fr": "D'approbation dans Claude in Chrome : Manually approve, Automatically approve et Skip all approvals ; le dernier supprime tout contrôle (Anthropic)",
+          "label_en": "Of approval in Claude in Chrome: Manually approve, Automatically approve and Skip all approvals; the last removes every check (Anthropic)"
+        }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ Côte à côte",
+      "kicker_en": "§ Side by side",
+      "heading_fr": "ChatGPT Work et Claude : qui fait quoi",
+      "heading_en": "ChatGPT Work and Claude: who does what",
+      "caption_fr": "Sources : aide et documentation d'OpenAI (ChatGPT Work, navigateur cloud, plugins, tarification) et aide, page de prix et documentation d'Anthropic (Claude, Claude in Chrome, connecteurs, Claude Code). Les montants des offres sont dans nos guides ChatGPT Business et Claude en PME.",
+      "caption_en": "Sources: OpenAI's help and documentation (ChatGPT Work, cloud browser, plugins, pricing) and Anthropic's help, pricing page and documentation (Claude, Claude in Chrome, connectors, Claude Code). Plan amounts are in our ChatGPT Business and Claude for SMBs guides.",
+      "columns_fr": [
+        "Fonction",
+        "ChatGPT Work",
+        "Claude"
+      ],
+      "columns_en": [
+        "Function",
+        "ChatGPT Work",
+        "Claude"
+      ],
+      "rows_fr": [
+        [
+          "Navigateur",
+          "Un navigateur cloud, séparé du vôtre, avec ses propres cookies et sessions ; la tâche continue quand vous fermez l'ordinateur. Dans l'application de bureau, un navigateur intégré ; une extension existe pour votre navigateur habituel.",
+          "Le navigateur intégré à Claude Desktop, ou votre propre Chrome avec l'extension Claude in Chrome. Anthropic conseille un profil de navigateur séparé pour les sites sensibles."
+        ],
+        [
+          "Votre ordinateur",
+          "Application de bureau sur macOS et Windows : fichiers locaux, applications et Computer Use avec votre autorisation. Sur le web et le mobile, aucun accès à vos fichiers.",
+          "Uniquement Claude Desktop ouvert : dossiers, navigateur intégré, usage de l'ordinateur. Computer use sur Pro, Max et Ultra ; en bêta sur Team et Enterprise, une fois activé par un propriétaire."
+        ],
+        [
+          "Applications connectées",
+          "Des plugins (Slack, Google Drive, SharePoint, e-mail, agendas, CRM, suivi de projet) qui peuvent contenir des compétences et des serveurs MCP. ChatGPT peut choisir une application connectée plutôt que le navigateur quand elle suffit.",
+          "Des connecteurs (Google Drive, Gmail, Microsoft 365, Slack…) et tout service MCP personnalisé. Claude hérite des droits de la personne connectée ; sur Team et Enterprise, un propriétaire peut autoriser la lecture et interdire l'écriture."
+        ],
+        [
+          "Tâches planifiées",
+          "Tâches planifiées, ou déclenchées par un événement (nouveau message Gmail ou Slack, activité d'une pull request GitHub) ; ces dernières sur Plus, Pro, Business, Enterprise et Edu.",
+          "Tâches planifiées qui peuvent tourner dans le cloud, ordinateur éteint ; la page de prix les exclut de l'offre Free."
+        ],
+        [
+          "Confirmations",
+          "ChatGPT demande confirmation avant les actions difficiles à défaire ou qui engagent (réservation, paiement). Trois règles d'accès aux sites : toujours demander, approbation automatique, toujours autoriser (déconseillé).",
+          "Réglage Auto ou Manual : Auto par défaut sur Pro, Max, Ultra et Team (déploiement en cours), Manual sur Enterprise. Dans Chrome, achats et création de comptes sont interdits quel que soit le mode."
+        ],
+        [
+          "Offres",
+          "Sur le web et le mobile, offres payantes éligibles ; dans l'application de bureau, selon votre offre et votre espace. Enterprise et Edu : un administrateur règle l'accès (Work Cloud, Work Local) par rôle.",
+          "Le chat existe sur Free ; confier une tâche et la planifier (« Hand off and schedule tasks ») demande une offre payante. Claude in Chrome : offres payantes. Claude Code : toutes les offres payantes."
+        ],
+        [
+          "Consommation",
+          "Allocation partagée avec Codex, estimée en messages par période de cinq heures, avec des crédits en option.",
+          "Une seule réserve pour le web, le bureau, le mobile et Claude Code : fenêtre de cinq heures sur la plupart des comptes, plafond hebdomadaire sur les offres payantes, sans nombre de messages fixe."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Browser",
+          "A cloud browser, separate from yours, with its own cookies and sessions; the task keeps running when you close your computer. In the desktop app, a built-in browser; an extension exists for your usual browser.",
+          "The browser built into Claude Desktop, or your own Chrome with the Claude in Chrome extension. Anthropic advises a separate browser profile for sensitive sites."
+        ],
+        [
+          "Your computer",
+          "Desktop app on macOS and Windows: local files, apps and Computer Use with your permission. On web and mobile, no access to your files.",
+          "Only with Claude Desktop open: folders, built-in browser, computer use. Computer use on Pro, Max and Ultra; in beta on Team and Enterprise once an owner turns it on."
+        ],
+        [
+          "Connected apps",
+          "Plugins (Slack, Google Drive, SharePoint, email, calendars, CRM, project trackers) that can contain skills and MCP servers. ChatGPT may pick a connected app rather than the browser when it is enough.",
+          "Connectors (Google Drive, Gmail, Microsoft 365, Slack…) and any custom MCP service. Claude inherits the connected person's permissions; on Team and Enterprise, an owner can allow reading and block writing."
+        ],
+        [
+          "Scheduled tasks",
+          "Scheduled tasks, or tasks triggered by an event (new Gmail or Slack message, GitHub pull request activity); the latter on Plus, Pro, Business, Enterprise and Edu.",
+          "Scheduled tasks that can run in the cloud with your computer off; the pricing page excludes them from the Free plan."
+        ],
+        [
+          "Confirmations",
+          "ChatGPT asks for confirmation before actions that are hard to undo or that commit you (booking, payment). Three site-access rules: always ask, auto approve, always allow (not recommended).",
+          "Auto or Manual setting: Auto by default on Pro, Max, Ultra and Team (rolling out), Manual on Enterprise. In Chrome, purchases and account creation are prohibited whatever the mode."
+        ],
+        [
+          "Plans",
+          "On web and mobile, eligible paid plans; in the desktop app, depending on your plan and workspace. Enterprise and Edu: an administrator sets access (Work Cloud, Work Local) by role.",
+          "Chat exists on Free; handing off and scheduling tasks (\"Hand off and schedule tasks\") requires a paid plan. Claude in Chrome: paid plans. Claude Code: all paid plans."
+        ],
+        [
+          "Usage",
+          "Allowance shared with Codex, estimated in messages per five-hour period, with optional credits.",
+          "A single pool for web, desktop, mobile and Claude Code: five-hour window on most accounts, weekly cap on paid plans, with no fixed message count."
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Le navigateur de ChatGPT Work : ce qu'il fait seul, ce qu'il vous demande</h2><p>Le <a href=\"https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">navigateur cloud</a> donne à Work son propre navigateur sur un ordinateur distant. Il lit des pages, clique, remplit des formulaires et enchaîne les étapes sur des sites publics ou protégés par un compte. Une tâche lancée sur le web ou le mobile continue quand vous fermez l'ordinateur, et se met en pause quand elle attend une saisie, une connexion ou une confirmation. Vous ne choisissez pas le navigateur : ChatGPT l'emploie quand il le juge utile, ou passe par une application connectée quand celle-ci suffit.</p><p>Par défaut, ChatGPT demande votre accord avant d'ouvrir un nouveau site. Dans les réglages du navigateur cloud, vous choisissez « Always ask », « Auto approve » (ChatGPT examine l'adresse et ne vous interrompt que si elle semble dangereuse) ou « Always allow », que OpenAI ne recommande pas. Des règles par site passent avant ce réglage, et l'autorisation d'un site ne dispense pas de valider un acte important. OpenAI écrit que ChatGPT est conçu pour demander confirmation avant ce qui crée un engagement financier, juridique ou de compte, comme confirmer une réservation ou régler un paiement. Mon réglage de départ en PME est « Always ask ».</p><p>La connexion passe par un formulaire sécurisé : l'identifiant et le mot de passe saisis vont directement au navigateur distant, le modèle ne les voit pas et ChatGPT ne les conserve pas. La session reste ouverte jusqu'à son expiration, ou jusqu'à ce que vous effaciez les cookies du navigateur cloud. Ce navigateur est séparé du vôtre : il n'utilise ni vos onglets, ni votre historique, ni vos mots de passe enregistrés.</p><p>Deux points comptent pour une PME. Certains sites bloquent les navigateurs automatisés, même quand ils s'ouvrent normalement chez vous ; OpenAI le reconnaît et conseille d'essayer un autre site ou d'ouvrir la page soi-même. Et la connexion par 1Password n'accepte que des comptes personnels hébergés sur 1password.com : les coffres partagés et les comptes 1Password Teams ou Business ne sont pas pris en charge à ce jour. Si les mots de passe de l'équipe vivent dans 1Password Business, prévoyez une connexion manuelle, ou mieux, un compte dédié à l'agent.</p>",
+      "html_en": "<h2>The ChatGPT Work browser: what it does alone, what it asks you</h2><p>The <a href=\"https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">cloud browser</a> gives Work its own browser on a remote computer. It reads pages, clicks, fills in forms and chains steps on public sites or sites behind an account. A task started on web or mobile keeps running when you close your computer, and pauses when it waits for input, a sign-in or a confirmation. You do not choose the browser: ChatGPT uses it when it sees fit, or goes through a connected app when that is enough.</p><p>By default, ChatGPT asks for your agreement before opening a new site. In the cloud browser settings you choose \"Always ask\", \"Auto approve\" (ChatGPT reviews the address and only interrupts you if it looks unsafe) or \"Always allow\", which OpenAI does not recommend. Per-site rules override this setting, and allowing a site does not remove the need to approve an important action. OpenAI writes that ChatGPT is designed to ask for confirmation before anything that creates a financial, legal or account commitment, such as confirming a booking or making a payment. My starting setting for an SMB is \"Always ask\".</p><p>Sign-in goes through a secure form: the username and password entered go straight to the remote browser, the model does not see them and ChatGPT does not store them. The session stays open until it expires, or until you clear the cloud browser's cookies. This browser is separate from yours: it uses none of your tabs, history or saved passwords.</p><p>Two points matter for an SMB. Some sites block automated browsers, even when they open normally for you; OpenAI acknowledges it and advises trying another site or opening the page yourself. And 1Password sign-in only accepts personal accounts hosted on 1password.com: shared vaults and 1Password Teams or Business accounts are not supported at present. If the team's passwords live in 1Password Business, plan a manual sign-in, or better, an account dedicated to the agent.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Côté Claude : un seul agent, trois outils autour</h2><p>Anthropic a fondu Cowork et le chat en un seul Claude : l'<a href=\"https://claude.com/blog/cowork-is-now-claude\" rel=\"noopener noreferrer\" target=\"_blank\">annonce</a> date du 16 septembre 2026, avec une disponibilité générale sur Enterprise le 23 octobre et sur Team le 12 novembre. Il n'y a plus de mode à choisir. Vous décrivez le résultat, Claude cherche sur le web, lit vos fichiers, exécute du code, et peut continuer dans le cloud ordinateur fermé. Ce qui touche vos fichiers locaux, le navigateur intégré ou l'usage de l'ordinateur ne fonctionne que Claude Desktop ouvert, d'après l'<a href=\"https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude</a>. Notre <a href=\"/ressources/guides/claude-cowork\">guide Claude Cowork</a> détaille ce changement, et le <a href=\"/ressources/guides/claude-pme\">guide Claude en PME</a> donne la méthode pour choisir l'offre et lancer l'usage.</p><p><strong>Claude in Chrome</strong> pilote votre navigateur : il lit, clique et remplit des formulaires, depuis le panneau latéral de Chrome ou depuis Claude. Il agit dans votre navigateur, d'où le conseil d'Anthropic d'utiliser un profil séparé sans accès aux comptes sensibles. Quel que soit le réglage, l'<a href=\"https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic</a> interdit à Claude les achats, la création de comptes et l'exécution d'instructions trouvées dans des e-mails ou des pages web, et demande votre accord explicite avant de télécharger un fichier ou de saisir une information sensible, même sur un site autorisé en permanence. Le réglage pour une équipe est dans notre <a href=\"/ressources/guides/claude-in-chrome-entreprise\">guide Claude in Chrome en entreprise</a>.</p><p><strong>Claude Code</strong> est l'agent des tâches techniques : selon sa <a href=\"https://code.claude.com/docs/en/overview\" rel=\"noopener noreferrer\" target=\"_blank\">documentation</a>, il lit une base de code, modifie des fichiers, lance des commandes et s'intègre aux outils de développement, dans le terminal, l'éditeur, l'application de bureau ou le navigateur. Il est inclus dans toutes les offres payantes et puise dans la même réserve d'usage que le reste (page de prix d'Anthropic). Une PME sans développeur n'en a pas besoin pour commencer ; <a href=\"/ressources/guides/claude-code-entreprise\">le guide Claude Code en entreprise</a> dit quand il devient utile.</p><p><strong>Les connecteurs</strong> relient Claude à vos applications : l'<a href=\"https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Anthropic</a> précise qu'ils permettent de lire les données et d'agir dans le service connecté, avec les droits de la personne qui l'a branché, et qu'un service compatible MCP peut s'ajouter comme connecteur personnalisé. Sur Team et Enterprise, un propriétaire règle chaque outil sur « Always allow », « Needs approval » ou « Blocked ». C'est le réglage que je pose en premier. Le <a href=\"/ressources/guides/mcp-claude\">guide MCP</a> explique pourquoi un connecteur vaut mieux qu'un agent qui clique.</p>",
+      "html_en": "<h2>On the Claude side: one agent, three tools around it</h2><p>Anthropic merged Cowork and chat into a single Claude: the <a href=\"https://claude.com/blog/cowork-is-now-claude\" rel=\"noopener noreferrer\" target=\"_blank\">announcement</a> is dated 16 September 2026, with general availability on Enterprise on 23 October and on Team on 12 November. There is no mode to choose any more. You describe the result, Claude searches the web, reads your files, runs code, and can carry on in the cloud with your computer closed. Anything touching your local files, the built-in browser or computer use only works with Claude Desktop open, according to <a href=\"https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Claude's help centre</a>. Our <a href=\"/ressources/guides/claude-cowork\">Claude Cowork guide</a> details the change, and the <a href=\"/ressources/guides/claude-pme\">Claude for SMBs guide</a> gives the method for choosing a plan and starting use.</p><p><strong>Claude in Chrome</strong> drives your browser: it reads, clicks and fills in forms, from the Chrome side panel or from Claude. It acts in your browser, hence Anthropic's advice to use a separate profile with no access to sensitive accounts. Whatever the setting, <a href=\"https://support.claude.com/en/articles/12902446-claude-in-chrome-permissions-guide\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's help</a> prohibits Claude from making purchases, creating accounts and following instructions found in emails or web pages, and asks for your explicit approval before downloading a file or entering sensitive information, even on an always-allowed site. Team settings are in our <a href=\"/ressources/guides/claude-in-chrome-entreprise\">Claude in Chrome for business guide</a>.</p><p><strong>Claude Code</strong> is the agent for technical tasks: according to its <a href=\"https://code.claude.com/docs/en/overview\" rel=\"noopener noreferrer\" target=\"_blank\">documentation</a>, it reads a codebase, edits files, runs commands and integrates with development tools, in the terminal, the editor, the desktop app or the browser. It is included in all paid plans and draws on the same usage pool as the rest (Anthropic's pricing page). An SMB with no developer does not need it to start; <a href=\"/ressources/guides/claude-code-entreprise\">the Claude Code for business guide</a> says when it becomes useful.</p><p><strong>Connectors</strong> link Claude to your applications: <a href=\"https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's help</a> states that they let Claude read data and act in the connected service, with the permissions of the person who connected it, and that an MCP-compatible service can be added as a custom connector. On Team and Enterprise, an owner sets each tool to \"Always allow\", \"Needs approval\" or \"Blocked\". It is the setting I put in place first. The <a href=\"/ressources/guides/mcp-claude\">MCP guide</a> explains why a connector beats an agent that clicks.</p>"
+    },
+    {
+      "type": "editorial-callout",
+      "background": "paper-2",
+      "variant": "warn",
+      "size": "md",
+      "body_fr": "<strong>Une page web peut donner des ordres à votre agent.</strong> Anthropic range l'injection de consignes cachées comme le premier risque des outils de navigation et écrit que le risque n'est pas nul (<a href=\"https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely\" rel=\"noopener noreferrer\" target=\"_blank\">aide</a>). OpenAI écrit que ses protections n'éliminent pas tous les risques (<a href=\"https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">aide</a>). Cela ne justifie pas de confier un site sensible à un agent sans relecture.",
+      "body_en": "<strong>A web page can give orders to your agent.</strong> Anthropic ranks hidden-instruction injection as the main risk of browsing tools and writes that the risk is not zero (<a href=\"https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely\" rel=\"noopener noreferrer\" target=\"_blank\">help</a>). OpenAI writes that its safeguards do not eliminate every risk (<a href=\"https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">help</a>). That does not justify handing a sensitive site to an agent without review."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Combien de tâches avant d'atteindre le plafond ?</h2><p>Chez OpenAI, Work partage la tarification de Codex. La <a href=\"https://learn.chatgpt.com/docs/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de tarification</a> donne des estimations en messages locaux par période de cinq heures pour Plus et Business Standard : de 6 à 50 avec GPT-6.2 Astra, de 17 à 180 avec GPT-6.2 Sol, de 350 à 3 000 avec GPT-6 Luna. OpenAI précise que ce ne sont pas des plafonds fixes, que les tâches dans le cloud peuvent consommer davantage que les messages locaux et que des limites hebdomadaires peuvent s'ajouter. Les offres Pro n'ont pas de limite de cinq heures à ce jour. Quand vous atteignez la limite en plein tour, l'agent peut finir ce tour ; Plus et Pro peuvent ensuite acheter des crédits.</p><p>Chez Anthropic, aucun nombre de messages : l'aide de Claude écrit que tout ce que vous faites compte dans les limites de l'offre, et que les tâches longues qui cherchent sur le web, exécutent du code ou créent des fichiers consomment généralement plus qu'une question rapide. Le chat, le bureau, le mobile et Claude Code puisent dans la même réserve.</p><p>Dans les deux cas, la fourchette est large parce que la consommation dépend du modèle, du raisonnement et de la durée de la tâche. Ma consigne : lancez les premières tâches avec une seule personne, regardez l'écran d'usage chaque jour de la première semaine, puis décidez du nombre de sièges. OpenAI recommande elle-même de consulter le tableau d'usage chaque semaine ou toutes les deux semaines.</p>",
+      "html_en": "<h2>How many tasks before you hit the cap?</h2><p>At OpenAI, Work shares Codex's pricing. The <a href=\"https://learn.chatgpt.com/docs/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">pricing page</a> gives estimates in local messages per five-hour period for Plus and Business Standard: 6 to 50 with GPT-6.2 Astra, 17 to 180 with GPT-6.2 Sol, 350 to 3,000 with GPT-6 Luna. OpenAI states these are not fixed caps, that cloud tasks can use more than local messages and that weekly limits may also apply. Pro plans have no five-hour limit at present. When you reach the limit mid-turn, the agent can finish that turn; Plus and Pro can then buy credits.</p><p>At Anthropic, no message count: Claude's help states that everything you do counts toward your plan's limits, and that long tasks that search the web, run code or create files generally use more than a quick question. Chat, desktop, mobile and Claude Code draw on the same pool.</p><p>In both cases the range is wide because consumption depends on the model, the reasoning and the length of the task. My rule: run the first tasks with a single person, look at the usage screen every day of the first week, then decide how many seats to buy. OpenAI itself recommends checking the usage dashboard every week or two.</p>"
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper-2",
+      "kicker_fr": "§ Recommandations Waimia",
+      "kicker_en": "§ Waimia recommendations",
+      "title_fr": "Que confier à un agent qui clique, et que lui refuser ?",
+      "title_en": "What to hand to an agent that clicks, and what to refuse it",
+      "aside_fr": "Mes recommandations, pas celles d'OpenAI ni d'Anthropic. Elles valent pour ChatGPT Work comme pour Claude.",
+      "aside_en": "My recommendations, not OpenAI's or Anthropic's. They apply to ChatGPT Work and to Claude alike.",
+      "use_title_fr": "À confier, avec relecture",
+      "use_title_en": "To hand over, with review",
+      "use_items_fr": [
+        "Une recherche sur des sites publics, restituée dans un tableau avec ses sources",
+        "Un brouillon de présentation, de rapport ou de tableur à partir de fichiers que vous fournissez",
+        "Le remplissage d'un formulaire sur un portail dont vous maîtrisez le compte, l'envoi restant à votre main",
+        "Une veille hebdomadaire planifiée, qui vous envoie un brouillon au lieu de publier",
+        "Un rapprochement de factures dans un outil de comptabilité, sur un compte de test d'abord"
+      ],
+      "use_items_en": [
+        "Research across public sites, returned as a table with its sources",
+        "A draft presentation, report or spreadsheet from files you provide",
+        "Filling in a form on a portal whose account you control, with the sending left to you",
+        "A weekly scheduled watch that sends you a draft instead of publishing",
+        "Reconciling invoices in an accounting tool, on a test account first"
+      ],
+      "avoid_title_fr": "À ne pas confier",
+      "avoid_title_en": "Not to hand over",
+      "avoid_items_fr": [
+        "Un paiement, un achat ou un envoi à un client sans validation humaine",
+        "Les comptes bancaires, la paie, les données de santé et les données personnelles de tiers",
+        "Des identifiants d'administrateur, ou un compte partagé par toute l'équipe",
+        "Une tâche identique chaque jour sur un outil qui a une API : c'est le rôle d'un workflow",
+        "Un site qui bloque les navigateurs automatisés : l'agent s'y arrêtera"
+      ],
+      "avoid_items_en": [
+        "A payment, a purchase or a message to a customer with no human approval",
+        "Bank accounts, payroll, health data and other people's personal data",
+        "Administrator credentials, or an account shared by the whole team",
+        "A task that is identical every day on a tool that has an API: that is a workflow's job",
+        "A site that blocks automated browsers: the agent will stall there"
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Quand un workflow n8n ou un agent sur mesure fait mieux</h2><p>Un agent qui clique dans un navigateur refait ce qu'un salarié ferait à l'écran. Quand une API ou un export existe, je pars du workflow : <a href=\"/ressources/guides/n8n-prix\">n8n</a> exécute les mêmes étapes à l'identique, avec un journal de chaque exécution et un coût par exécution que vous connaissez. L'agent de navigateur dépend en plus de ce que le site tolère : OpenAI écrit elle-même qu'un site peut bloquer ses navigateurs automatisés. Le guide <a href=\"/ressources/guides/rpa-ou-agent-ia\">RPA ou agent IA</a> détaille ce choix.</p><p>Trois cas penchent vers le workflow. La tâche revient chaque jour avec des entrées prévisibles, comme une facture fournisseur qui arrive toujours au même format. Vous avez besoin d'une trace de ce qui a été fait, pour un client ou un contrôle. Plusieurs personnes déclenchent la tâche et personne ne doit partager ses identifiants. Dans ces cas, une automatisation relevant de notre service d'<a href=\"/services/automatisations\">automatisation des processus</a> tient mieux qu'un abonnement par poste.</p><p>L'agent sur mesure, lui, se justifie quand l'entrée est du texte libre (une demande client, un dossier, un e-mail) et que la réponse demande vos données et vos règles : droits minimaux, validation humaine sur chaque action engageante, journal, clés qui restent chez vous. C'est ce que nous construisons dans le <a href=\"/services/agents-ia\">service agents IA</a>.</p><p>Et l'agent généraliste, alors ? Il garde sa place pour la tâche qui varie à chaque fois et revient peu : une recherche, une préparation de dossier, un premier jet. Là, un abonnement bien réglé bat un développement.</p>",
+      "html_en": "<h2>When an n8n workflow or a custom agent does better</h2><p>An agent that clicks in a browser redoes what an employee would do on screen. When an API or an export exists, I start from the workflow: <a href=\"/ressources/guides/n8n-prix\">n8n</a> runs the same steps identically, with a log of every run and a cost per run you know. The browser agent also depends on what the site tolerates: OpenAI itself writes that a site can block its automated browsers. The <a href=\"/ressources/guides/rpa-ou-agent-ia\">RPA or AI agent</a> guide details this choice.</p><p>Three cases lean towards the workflow. The task comes back every day with predictable inputs, like a supplier invoice that always arrives in the same format. You need a trace of what was done, for a customer or an audit. Several people trigger the task and nobody should share their credentials. In those cases, an automation from our <a href=\"/services/automatisations\">process automation service</a> holds up better than one subscription per seat.</p><p>The custom agent is justified when the input is free text (a customer request, a file, an email) and the answer needs your data and your rules: minimal permissions, human approval on every binding action, a log, keys that stay with you. That is what we build in the <a href=\"/services/agents-ia\">AI agents service</a>.</p><p>What about the general-purpose agent? It keeps its place for the task that varies each time and comes back rarely: a piece of research, a file preparation, a first draft. There, a well-configured subscription beats a development project.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Méthode Waimia",
+      "kicker_en": "§ Waimia method",
+      "h2_fr": "Dans quel ordre essayer ces agents, en quatre étapes",
+      "h2_en": "In which order to try these agents, in four steps",
+      "intro_fr": "L'ordre vaut pour ChatGPT Work comme pour Claude. Pour être accompagné : audit gratuit de 45 minutes, puis sprint de cadrage à {{prix.sprint}} € HT pour 10 heures et {{prix.horaire}} € HT de l'heure ensuite.",
+      "intro_en": "The order applies to ChatGPT Work and to Claude alike. For support: a free 45-minute audit, then a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours and €{{prix.horaire}} excl. VAT per hour afterwards.",
+      "steps": [
+        {
+          "title_fr": "Un siège, une tâche de lecture",
+          "title_en": "One seat, one reading task",
+          "body_fr": "Un abonnement payant sur un compte dédié, et une recherche sur des sites publics restituée dans un tableau. Rien à écrire, rien à envoyer : l'erreur reste sans conséquence.",
+          "body_en": "A paid subscription on a dedicated account, and a research task on public sites returned as a table. Nothing to write, nothing to send: a mistake has no consequence."
+        },
+        {
+          "title_fr": "Validation manuelle d'abord",
+          "title_en": "Manual approval first",
+          "body_fr": "ChatGPT sur « Always ask », Claude sur « Manually approve » ou « Manual ». Une ou deux applications connectées, en lecture seule quand le service le permet.",
+          "body_en": "ChatGPT on \"Always ask\", Claude on \"Manually approve\" or \"Manual\". One or two connected apps, read-only when the service allows it."
+        },
+        {
+          "title_fr": "Deux semaines de mesure",
+          "title_en": "Two weeks of measurement",
+          "body_fr": "Notez le temps avec et sans l'agent, les corrections que vous avez dû faire, les sites qui l'ont bloqué et la consommation d'usage. C'est ce journal qui décide, pas l'impression.",
+          "body_en": "Note the time with and without the agent, the corrections you had to make, the sites that blocked it and the usage consumed. This log decides, not the impression."
+        },
+        {
+          "title_fr": "Garder, planifier ou automatiser",
+          "title_en": "Keep, schedule or automate",
+          "body_fr": "Une tâche qui varie reste à l'agent, éventuellement planifiée avec un brouillon à relire. Une tâche qui revient à l'identique passe en workflow n8n.",
+          "body_en": "A task that varies stays with the agent, possibly scheduled with a draft to review. A task that comes back identically moves to an n8n workflow."
+        }
+      ]
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "charte-ia-entreprise",
+      "background": "ink",
+      "anchor_id": "charte-mode-agent",
+      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
+      "kicker_en": "§ AI policy · free PDF template",
+      "h2_fr": "Avant qu'un agent clique à votre place, écrivez ce qu'il peut faire : recevez le modèle de charte IA en PDF",
+      "h2_en": "Before an agent clicks on your behalf, write what it may do: get the AI policy template as a PDF"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Further reading",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Ouvrir ChatGPT Business en équipe",
+          "title_en": "Opening ChatGPT Business for a team",
+          "lead_fr": "Les sièges, les réglages et ce que l'offre garantit sur vos données, avant de lancer Work.",
+          "lead_en": "Seats, settings and what the plan guarantees about your data, before you launch Work.",
+          "href": "/ressources/guides/chatgpt-business"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Claude en PME : par où commencer",
+          "title_en": "Claude in an SMB: where to start",
+          "lead_fr": "Un process, des comptes professionnels, une règle d'usage écrite : la méthode en 90 jours.",
+          "lead_en": "One process, business accounts, a written usage rule: the 90-day method.",
+          "href": "/ressources/guides/claude-pme"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Robot logiciel, API ou agent : lequel choisir",
+          "title_en": "Software robot, API or agent: which to choose",
+          "lead_fr": "Deux questions tranchent entre un RPA, un workflow n8n et un agent IA.",
+          "lead_en": "Two questions decide between RPA, an n8n workflow and an AI agent.",
+          "href": "/ressources/guides/rpa-ou-agent-ia"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "h2_fr": "Mode agent ChatGPT et agents Claude : questions fréquentes",
+      "h2_en": "ChatGPT agent mode and Claude agents: frequently asked questions",
+      "items": [
+        {
+          "q_fr": "Le mode agent de ChatGPT existe-t-il encore ?",
+          "a_fr": "Non. L'aide d'OpenAI répond à la question « Que s'est-il passé avec le mode agent ? » que ChatGPT agent mode n'est plus disponible, et renvoie vers ChatGPT Work pour les tâches en plusieurs étapes. Si le navigateur cloud est disponible sur votre offre, Work peut l'utiliser pour réaliser des étapes sur des sites pris en charge.",
+          "q_en": "Does ChatGPT agent mode still exist?",
+          "a_en": "No. OpenAI's help answers the question \"What happened to agent mode?\" by stating that ChatGPT agent mode is no longer available, and points to ChatGPT Work for multi-step tasks. If the cloud browser is available on your plan, Work can use it to complete steps on supported websites."
+        },
+        {
+          "q_fr": "Qu'est-ce que l'agent IA de ChatGPT aujourd'hui ?",
+          "a_fr": "C'est ChatGPT Work, présenté par OpenAI le 9 juillet 2026 comme un agent pour les tâches longues, qui travaille sur vos applications et vos fichiers et rend des documents, des tableurs et des présentations. OpenAI propose aussi les dots, des agents toujours actifs, qui sont un produit distinct.",
+          "q_en": "What is ChatGPT's AI agent today?",
+          "a_en": "It is ChatGPT Work, introduced by OpenAI on 9 July 2026 as an agent for long tasks, which works across your apps and files and returns documents, spreadsheets and presentations. OpenAI also offers dots, always-on agents, which are a separate product."
+        },
+        {
+          "q_fr": "ChatGPT Work est-il gratuit ?",
+          "a_fr": "Sur le web et le mobile, Work demande une offre payante éligible, et le navigateur cloud n'est pas disponible sur Free ni sur Go. Son usage puise dans une allocation partagée avec Codex, avec des crédits en option. Les montants des offres sont dans le guide ChatGPT Business.",
+          "q_en": "Is ChatGPT Work free?",
+          "a_en": "On web and mobile, Work requires an eligible paid plan, and the cloud browser is not available on Free or Go. Its usage draws on an allowance shared with Codex, with optional credits. Plan amounts are in the ChatGPT Business guide."
+        },
+        {
+          "q_fr": "Claude a-t-il un mode agent ?",
+          "a_fr": "Plus de mode à choisir : Anthropic a fondu Cowork et le chat en un seul Claude, qui décide de l'outil à employer selon la demande. Les comptes qui n'ont pas encore la nouvelle version voient toujours les options Chat et Cowork. Pour piloter un navigateur, Claude utilise le navigateur intégré à Claude Desktop ou l'extension Claude in Chrome.",
+          "q_en": "Does Claude have an agent mode?",
+          "a_en": "There is no mode to choose any more: Anthropic merged Cowork and chat into a single Claude, which decides which tool to use depending on the request. Accounts that do not yet have the new version still see the Chat and Cowork options. To drive a browser, Claude uses the browser built into Claude Desktop or the Claude in Chrome extension."
+        },
+        {
+          "q_fr": "Un agent peut-il payer, réserver ou envoyer un e-mail à ma place ?",
+          "a_fr": "Ça dépend de l'outil et du réglage. OpenAI écrit que ChatGPT demande confirmation avant ce qui crée un engagement financier, juridique ou de compte, comme une réservation ou un paiement. Anthropic interdit à Claude in Chrome les achats et la création de comptes, mais le mode « Skip all approvals » supprime tout contrôle automatique. Je garde la validation manuelle pour tout envoi.",
+          "q_en": "Can an agent pay, book or send an email for me?",
+          "a_en": "It depends on the tool and the setting. OpenAI writes that ChatGPT asks for confirmation before anything that creates a financial, legal or account commitment, such as a booking or a payment. Anthropic prohibits purchases and account creation in Claude in Chrome, but the \"Skip all approvals\" mode removes every automatic check. I keep manual approval for any sending."
+        },
+        {
+          "q_fr": "Peut-on leur confier des données clients ?",
+          "a_fr": "Traitez l'agent comme tout traitement de données personnelles : une ligne au registre, des droits minimaux, une personne qui relit. Anthropic déconseille Claude in Chrome sur les pages qui contiennent des données réglementées, et OpenAI précise que les messages et le contexte d'une tâche peuvent être conservés dans le cloud même quand le travail s'exécute en local. Pour le cadre RGPD, voir notre guide Claude et RGPD.",
+          "q_en": "Can you hand them customer data?",
+          "a_en": "Treat the agent like any processing of personal data: a line in the register, minimal permissions, a person who reviews. Anthropic advises against using Claude in Chrome on pages that contain regulated data, and OpenAI states that messages and task context may be stored in the cloud even when work runs locally. For the GDPR framework, see our Claude and GDPR guide."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Agents IA en PME",
+      "kicker_en": "§ AI agents for SMBs",
+      "h2_fr": "Une tâche, des droits écrits, un journal : avant l'abonnement.",
+      "h2_en": "One task, written permissions, a log: before the subscription.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Nous regardons la tâche que vous voulez confier et les comptes concernés, puis nous disons si un agent, un workflow n8n ou rien du tout convient.",
+      "subtitle_en": "Free 45-minute video audit. We look at the task you want to hand over and the accounts involved, then tell you whether an agent, an n8n workflow or nothing at all fits.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir le service agents IA",
+          "label_en": "See the AI agents service",
+          "href": "/services/agents-ia",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
