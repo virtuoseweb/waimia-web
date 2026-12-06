@@ -12194,7 +12194,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-ia",
       "route": "/ressources/guides/claude-ia",
       "index": 17,
-      "label": "Claude IA : les questions qu'on se pose en l'ouvrant",
+      "label": "L'IA Claude : les questions qu'on se pose en l'ouvrant",
       "background": "paper"
     },
     {
