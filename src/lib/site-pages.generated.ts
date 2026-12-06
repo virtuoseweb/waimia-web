@@ -7959,6 +7959,98 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/claude-api",
+    "title": "Claude API : clé, premier appel, prix et usage en PME (2026)",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/claude-api.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Claude API : clé, premier appel, prix et usage en PME",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "Obtenir une clé et faire un premier appel, en cinq étapes",
+        "background": "paper-2"
+      },
+      {
+        "type": "code-showcase",
+        "label": "Le premier appel à l'API Claude, en curl",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Quel modèle appeler, à quel prix par million de jetons ?",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Abonnement Claude ou API Claude : ce qui change",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Appeler l'API soi-même, ou passer par un intégrateur ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "#12",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur l'API Claude",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Savoir si l'API Claude vous sert avant de payer un jeton.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/claude-code-entreprise",
     "title": "Claude Code entreprise : fonctions, prix et déploiement",
     "group": "ressources",
@@ -14416,6 +14508,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",

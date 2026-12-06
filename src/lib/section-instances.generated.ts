@@ -232,6 +232,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-mods.json",
       "slug": "claude-code-mods",
       "route": "/ressources/guides/claude-code-mods",
@@ -976,6 +985,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     }
   ],
   "code-showcase": [
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 5,
+      "label": "Le premier appel à l'API Claude, en curl",
+      "background": "paper"
+    },
     {
       "collection": "guides",
       "file": "guides/claude-skills.json",
@@ -4724,6 +4742,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -6801,6 +6828,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 11,
+      "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 9,
+      "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
       "index": 11,
       "label": "#11",
       "background": "paper"
@@ -9847,6 +9910,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 6,
+      "label": "Quel modèle appeler, à quel prix par million de jetons ?",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 8,
+      "label": "Abonnement Claude ou API Claude : ce qui change",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -12091,6 +12174,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 14,
+      "label": "Questions fréquentes sur l'API Claude",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -13989,6 +14081,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 15,
+      "label": "Savoir si l'API Claude vous sert avant de payer un jeton.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -15853,6 +15954,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 0,
+      "label": "Claude API : clé, premier appel, prix et usage en PME",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -17027,6 +17137,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/chatgpt-dots",
       "index": 14,
       "label": "Écrivez ce que l'agent peut faire seul avant de lui confier une mission : recevez le modèle de charte IA en PDF",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 12,
+      "label": "#12",
       "background": "ink"
     },
     {
@@ -18744,6 +18863,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 4,
+      "label": "Obtenir une clé et faire un premier appel, en cinq étapes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -20249,6 +20377,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 13,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -21214,6 +21351,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 10,
       "label": "Cas d'usage en PME : à confier à un dot, ou pas",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 10,
+      "label": "Appeler l'API soi-même, ou passer par un intégrateur ?",
+      "background": "paper-2"
     },
     {
       "collection": "guides",
