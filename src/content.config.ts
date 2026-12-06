@@ -55,6 +55,10 @@ const baseFields = {
   publishedAt: z.coerce.date(),
   updatedAt: z.coerce.date().optional(),
   canonical: z.string().url().optional(),
+  // Promesse propre à la page pour l'appel de 15 minutes (src/lib/quick-call.ts). Absent : promesse
+  // du silo. Texte seul, sans prix ni chiffre.
+  callPromise_fr: z.string().min(10).max(110).optional(),
+  callPromise_en: z.string().min(10).max(110).optional(),
   seo: seoBlock,
   faq_fr: faqArray,
   faq_en: faqArray,

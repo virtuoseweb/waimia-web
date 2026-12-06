@@ -11,6 +11,7 @@
 // Décision : pas de spec bar (différencie d'un Case). Le squelette est plus simple
 // et laisse 100 % du body en slot pour le HTML rich text (h2, h3, p, blockquote, code).
 
+import { quickCallCta } from '../../lib/quick-call';
 import { AUDIT_BOOKING_HREF, AUDIT_BOOKING_LABEL, AUDIT_CTA_TEXT, auditCtaBand } from '../../data/conversion';
 import Base from '../../layouts/Base.astro';
 import Bi from '../ui/atoms/Bi.astro';
@@ -112,6 +113,10 @@ interface Props {
    *  et slot `stage` rendu pleine largeur entre le héros et la prose. Défaut `essay` = rendu inchangé. */
   /** Billet : bande CTA d'audit après l'introduction (avant le premier H2 du corps). */
   midCta?: boolean;
+  /** Billet : CTA d'appel de 15 minutes dans le hero (src/lib/quick-call.ts), promesse du silo. */
+  quickCall?: boolean;
+  /** Promesse propre à la page (`callPromise_fr` / `_en`), remplace celle du silo. */
+  callPromise?: { fr?: string; en?: string };
   variant?: 'essay' | 'tool';
 }
 const {
@@ -148,6 +153,8 @@ const {
   seoTitle,
   variant = 'essay',
   midCta = false,
+  quickCall = false,
+  callPromise,
 } = Astro.props as Props;
 const isTool = variant === 'tool';
 
@@ -188,6 +195,7 @@ const heroData = {
   reading_time_fr: readingTime,
   reading_time_en: readingTime,
   ...(illustration ? { illustration: { side: 'right' as const, ...illustration } } : {}),
+  ...(quickCall ? { cta: quickCallCta({ silo, override: callPromise }) } : {}),
 } satisfies SectionByType<'hero-essay'>;
 
 const siteUrl = SITE.url;

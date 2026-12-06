@@ -13,6 +13,7 @@ import { buildArticle } from '../../../lib/seo/schema-builder';
 import { SITE } from '../../../site.config';
 import { siloLabel } from '../../../data/taxonomies';
 import { injectTunnel } from '../../../lib/internal-mesh';
+import { withQuickCallHero } from '../../../lib/quick-call';
 
 export async function getStaticPaths() {
   const entries = await getCollection('guides');
@@ -88,5 +89,5 @@ const pageLd = [articleLd];
       { label: title.split(' · ')[0] },
     ]}
   />
-  <SectionsRenderer sections={pageSections} lang={lang} />
+  <SectionsRenderer sections={withQuickCallHero(pageSections, { silo: data.category, override: { fr: data.callPromise_fr, en: data.callPromise_en } })} lang={lang} />
 </Base>

@@ -288,6 +288,13 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
           set:html={isFr ? data.h1_fr : data.h1_en}
         />
         <p class="hero-essay__lede reveal reveal-fade" set:html={isFr ? data.lede_fr : data.lede_en} />
+        {data.cta && (
+          <div class="hero-essay__cta">
+            <Button href={data.cta.href} variant={data.cta.variant === 'ghost' ? 'ghost' : 'primary'} size="lg">
+              {isFr ? data.cta.label_fr : data.cta.label_en}
+            </Button>
+          </div>
+        )}
         <div class="hero-essay__meta">
           <span>{data.author}</span>
           <span aria-hidden>·</span>
@@ -892,6 +899,9 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
     margin: var(--space-5) 0 var(--space-6);
     max-width: 760px;
     text-wrap: pretty;
+  }
+  .hero-essay__cta {
+    margin: 0 0 var(--space-6);
   }
   .hero-essay__meta {
     font-family: var(--font-mono);
