@@ -439,6 +439,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -4967,6 +4976,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -7977,6 +7995,60 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 10,
+      "label": "#10",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -10345,6 +10417,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 4,
+      "label": "Quelle méthode d'installation choisir",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 9,
+      "label": "Les autres erreurs courantes",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -12334,6 +12426,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 12,
+      "label": "Questions fréquentes sur l'installation de Claude Code",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -14232,6 +14333,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 13,
+      "label": "Installer Claude Code sur dix postes, avec les bons réglages.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -16092,6 +16202,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 0,
       "label": "Hermes Agent : l'agent open source qui apprend",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 0,
+      "label": "Comment installer Claude Code : macOS, Windows, Linux",
       "background": "paper"
     },
     {
@@ -20498,6 +20617,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 19,
       "label": "Services et repères",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 11,
+      "label": "Pour aller plus loin",
+      "background": "paper"
     },
     {
       "collection": "guides",
