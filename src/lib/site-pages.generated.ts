@@ -12846,6 +12846,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/agent-ia-gratuit",
+    "title": "Agent IA gratuit : cinq outils pour essayer, et ce qui se paie quand même",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/agent-ia-gratuit.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/agent-ia-toujours-actif-missions-pme",
     "title": "Agent IA toujours actif : sept missions concrètes pour une PME",
     "group": "blog",
@@ -14974,6 +14983,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/agent-de-code-ci-github-actions",
       "/blog/agent-ia-24-7-pme",
       "/blog/agent-ia-entreprise-exemples",
+      "/blog/agent-ia-gratuit",
       "/blog/agent-ia-toujours-actif-missions-pme",
       "/blog/agent-ia-vs-automatisation-classique-2026",
       "/blog/agents-ia-toujours-actifs-pme",

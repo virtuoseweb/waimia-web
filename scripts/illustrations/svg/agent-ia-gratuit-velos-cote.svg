@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « agent IA gratuit » : le vélo est prêté, la côte ne
+       l'est pas. Quatre bicyclettes en libre-service attendent au pied d'une colline ; une
+       cinquième, enfourchée par un homme en costume, attaque la longue montée vers un grand
+       soleil posé sur le plateau. Aucun texte. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Bicyclette de profil, roues posées sur y=0, longueur ~102. -->
+    <g id="bike" fill="none" stroke="{{subject}}" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="-30" cy="-22" r="20" stroke-width="4"/>
+      <circle cx="30" cy="-22" r="20" stroke-width="4"/>
+      <path d="M-30 -22 L-4 -22 L-11 -52 Z" stroke-width="3.5"/>
+      <path d="M-4 -22 L20 -50 L-11 -50" stroke-width="3.5"/>
+      <path d="M20 -50 L30 -22" stroke-width="3.5"/>
+      <path d="M20 -50 L18 -60 L27 -62" stroke-width="3.5"/>
+      <rect x="-19" y="-58" width="15" height="4" fill="{{subject}}" stroke="none"/>
+      <circle cx="-4" cy="-22" r="4" fill="{{subject}}" stroke="none"/>
+    </g>
+    <!-- Cycliste en costume, posé sur la selle de #bike. -->
+    <g id="rider">
+      <use href="#bike"/>
+      <!-- buste penché sur le guidon : on force dans la côte -->
+      <path d="M-17 -54 L-3 -56 L24 -74 L14 -88 Z" fill="{{subject}}"/>
+      <circle cx="25" cy="-88" r="8" fill="{{subject}}"/>
+      <path d="M20 -78 L27 -62" stroke="{{subject}}" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M-10 -56 L10 -48 L0 -26" fill="none" stroke="{{subject}}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="-4" y="-27" width="10" height="4" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <!-- Ciel en bandes, du terracotta en haut au clair à l'horizon -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <path d="M150 120 q14 -30 52 -24 q18 -28 58 -14 q32 -14 54 12 q34 0 40 28 L136 122 Z" fill="{{detail}}"/>
+
+  <!-- Grand soleil posé sur le plateau -->
+  <circle cx="1230" cy="318" r="160" fill="{{shape}}"/>
+
+  <!-- La colline : pied plat à gauche, longue montée, plateau à droite -->
+  <path d="M420 624 Q510 482 610 472 L900 472 L1180 341 Q1276 310 1456 314 L1456 624 Z" fill="{{ground}}"/>
+
+  <!-- Quatre vélos en libre-service, au pied de la côte -->
+  <use href="#bike" transform="translate(560 472) scale(1.15)"/>
+  <use href="#bike" transform="translate(660 472) scale(1.15)"/>
+  <use href="#bike" transform="translate(760 472) scale(1.15)"/>
+  <use href="#bike" transform="translate(860 472) scale(1.15)"/>
+
+  <!-- Le cinquième, en pleine montée -->
+  <use href="#rider" transform="translate(1030 411) rotate(-25) scale(1.55)"/>
+</svg>
