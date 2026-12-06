@@ -69,18 +69,21 @@ const pageTransitionId = Astro.url.pathname
   <div class="wrap-wide">
     {/* S97 (décision D32, 3 décembre 2026) : bandeau décoratif « Accueil · FR · Édition
         française · Disponible » retiré. La molécule MastheadRow reste au catalogue. */}
-    {/* Headline · dit le métier en une phrase (refonte positionnement 2026-10) · signature
-        typographique conservée : serif display, italiques, un accent terracotta. */}
+    {/* Headline · S99 (reprend S74) : la requête visée, « agence IA », ouvre le H1 ; cible
+        « PME et ETI » choisie par Simon le 6 décembre 2026. La suite reprend la définition du
+        métier (sitemap.ts, mega-menu.ts). Un seul accent terracotta. */}
     <h1 id="hero-heading" class="hero-headline reveal-mask-up" transition:name={`hero-h1-${pageTransitionId}`}>
       {lang === 'fr' ? (
         <>
-          Studio de développement <i>IA</i><br />
-          et cabinet d'<i class="acc">automatisation</i> pour PME.
+          Agence IA pour PME et ETI :<br />
+          studio de développement<br />
+          et cabinet d'<i class="acc">automatisation</i>.
         </>
       ) : (
         <>
-          AI development studio<br />
-          and <i class="acc">automation</i> practice for SMEs.
+          AI agency for SMEs and mid-sized companies:<br />
+          development studio<br />
+          and <i class="acc">automation</i> practice.
         </>
       )}
     </h1>
