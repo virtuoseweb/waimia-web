@@ -718,7 +718,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 10,
+      "index": 13,
       "label": "Un cas en cours, et le projet interne qui pose les garde-fous",
       "background": "ink"
     },
@@ -1199,7 +1199,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 7,
+      "index": 10,
       "label": "Exemple : le SAV d'un distributeur B2B",
       "background": "paper"
     },
@@ -2022,7 +2022,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 13,
+      "index": 16,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "paper"
     },
@@ -2793,7 +2793,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 9,
+      "index": 12,
       "label": "Je déconseille un chatbot de support si",
       "background": "paper"
     },
@@ -3778,7 +3778,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 8,
+      "index": 11,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -8697,6 +8697,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agents-ia/agent-support-client.json",
+      "slug": "agent-support-client",
+      "route": "/services/agent-support-client",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/agents-ia/agent-support-client.json",
+      "slug": "agent-support-client",
+      "route": "/services/agent-support-client",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/agents-ia/agent-support-client.json",
+      "slug": "agent-support-client",
+      "route": "/services/agent-support-client",
+      "index": 9,
+      "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia/agent-traitement-documents.json",
       "slug": "agent-traitement-documents",
       "route": "/services/agent-traitement-documents",
@@ -11120,8 +11147,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 12,
-      "label": "#12",
+      "index": 15,
+      "label": "#15",
       "variant": "media"
     },
     {
@@ -12535,7 +12562,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 14,
+      "index": 17,
       "label": "Chatbot et agent de service client : vos questions",
       "background": "paper-2"
     },
@@ -14433,7 +14460,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 15,
+      "index": 18,
       "label": "Combien de demandes identiques recevez-vous chaque semaine ?",
       "background": "ink"
     },
@@ -18021,7 +18048,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 11,
+      "index": 14,
       "label": "Prix d'un chatbot de service client",
       "background": "paper"
     },
