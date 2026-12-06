@@ -102,12 +102,12 @@ export const data: LeadMagnetPage = {
     '/services/site-web-ia',
     '/services/audit-seo-technique',
   ],
-  seoTitle_fr: "Grille d'audit de site internet : corriger ou refaire",
+  seoTitle_fr: "Grille d'audit de site internet : 8 axes en 45 minutes (PDF)",
   seoTitle_en: 'Website audit grid: fix it or rebuild it (free PDF)',
   seoDescription_fr:
     "Grille d'audit de site internet en PDF : huit axes à cocher, comment vérifier chaque point et critères pour choisir entre corriger et refaire. Gratuit.",
   seoDescription_en:
     'Website audit grid as a free PDF: eight axes to tick, how to check each point and criteria to choose between fixing and rebuilding your site.',
   publishedAt: '2026-10-16',
-  updatedAt: '2026-11-11',
+  updatedAt: '2026-12-06',
 };
