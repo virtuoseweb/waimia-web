@@ -83,6 +83,9 @@ Pages écartées (raison) :
 | S11, S73 | déjà en PR #207 |
 | S12, A7 (paramètres de suivi du formulaire) | écartées : annexe M, M.5 lecture 3 « On garde les paramètres » ; décision du 15/10/2026 rappelée dans `ContactConversion.astro`, qui lit déjà le fragment |
 | S13 surveillance de robots.txt | PR #225 : contrôle quotidien (navigateur et Googlebot), l'échec du workflow `robots-watch` est l'alerte ; production conforme le 6/12 |
+| D15 / Q1 (étape 3 de la fusion) | tâche de Simon : fusionner #200 (mergeable, sans échec de CI le 6/12), puis 301 de virtuoseweb.fr et changement d'adresse dans la Search Console |
+| S15 gabarit G1 révisé | PR #226 : recette `service-g1` et `check-page-rhythm` (bloquant sur `pages`, vide ; rapport sur toutes les pages services) |
+| S16 refonte G1 (6 pages, une par semaine) | dépend de la photo de Simon (S95, lot B) pour le hero et de cas avant/après chiffrés et sourcés pour la preuve n° 1 ; chaque PR déplace sa page de `targets` vers `pages` |
 | S76, S79, S80, S81, S82, S104, S75, S63 | à faire |
 | S65, S66, S67, S71 (maillage) | à faire |
 | S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
