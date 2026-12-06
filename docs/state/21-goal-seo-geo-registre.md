@@ -127,27 +127,27 @@ Source : annexe L, L.4 (A09). Contrôle d'existence sur `origin/main` (chemin co
 | # | Page | État |
 |---|---|---|
 | 1 | `guides/prix-claude` | bloquée : D24 (hub prix) |
-| 2 | `guides/claude-desktop` | rédigé et commité (`feat/l4-claude-desktop`, fc27df16) ; sources relues (prérequis macOS 13, Windows 10, Ubuntu 22.04, Debian 12) ; build de preuve groupé avec 3 et 7 |
-| 3 | `guides/claude-api` | en rédaction (`feat/l4-claude-api`) |
+| 2 | `guides/claude-desktop` | PR [#240](https://github.com/virtuoseweb/waimia-web/pull/240) ; CTA bas 567 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
+| 3 | `guides/claude-api` | PR [#241](https://github.com/virtuoseweb/waimia-web/pull/241) ; CTA bas 545 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
 | 4 | `services/developpement-sur-mesure` | bloquée, question à Simon : quelle offre la page vend-elle (périmètre, délais, fourchette de prix à inscrire dans `src/data/pricing.ts`), et quels projets livrés peut-elle citer ? |
 | 5 | `formations/ia-entreprise` | bloquée, question à Simon : programme, durée, format, prix et financement (OPCO, Qualiopi ?) de cette formation |
 | 6 | `services/agent-vocal-ia` | bloquée, question à Simon : Waimia vend-il des agents vocaux, avec quel outil, quel prix et quelle preuve ? |
-| 7 | `guides/installer-claude-code` | en rédaction (`feat/l4-installer-claude-code`) |
+| 7 | `guides/installer-claude-code` | PR [#242](https://github.com/virtuoseweb/waimia-web/pull/242) ; commandes recoupées avec code.claude.com/docs/en/setup.md ; débordement de 383 px trouvé puis corrigé (règle `pre` étendue à `editorial-prose`) ; lien depuis `claude-code-entreprise` ; CTA bas 591 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
 | 8 | `services/erp-crm-sur-mesure` | bloquée : dépend de 4 ; à distinguer de `comparatifs/crm-sur-mesure-vs-crm-du-marche` (requête « crm sur mesure » au calendrier, W42) |
 | 9 | `formations/agents-ia` | bloquée : dépend de 5 |
-| 10 | `blog/agent-ia-gratuit` | à faire, sourçable |
-| 11 | `guides/installer-n8n` | à faire, sourçable (documentation n8n) |
+| 10 | `blog/agent-ia-gratuit` | PR [#243](https://github.com/virtuoseweb/waimia-web/pull/243) ; faits recoupés (claude.com/pricing, conditions grand public Anthropic Europe, n8n.io/pricing) ; CTA bas 686 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
+| 11 | `guides/installer-n8n` | en rédaction (`feat/l4-installer-n8n`) |
 | 12 | `ressources/templates-n8n` + 10 modèles | bloquée : dépend de 11 et demande un nouveau gabarit programmatique (tâche dédiée DS, AGENTS.md) |
 | 13 | `outils/calendrier-sorties-claude` | bloquée : dépend de 1 (D24) |
 | 14 | `outils/prix-llm-pme` | bloquée : dépend de 1 (D24) |
-| 15 | `guides/automatisation-comptable` | à faire, sourçable |
+| 15 | `guides/automatisation-comptable` | rédigé et commité (`feat/l4-automatisation-comptable`, 019f3bc6) ; calendrier et « aucune sanction en 2026 » recoupés (communiqué n° 980, Service-Public A18953) ; build de preuve groupé avec 11 |
 | 16 | `blog/remplacer-excel-par-une-application` | bloquée : dépend de 4 |
 | 17 | `ressources/exemples-landing-pages` | bloquée, question à Simon : quelles landing pages réelles (clients ou Waimia) peut-on montrer, avec leur accord ? |
 | 18 | `secteurs/juridique` | bloquée : D5 |
 | 19 | `secteurs/rh-recrutement` | bloquée : D5 |
 | 20 | `secteurs/immobilier` | bloquée : D5 |
-| 21 | `blog/meilleure-ia-pour-coder` | à faire, sourçable |
-| 22 | `blog/ia-pour-powerpoint-entreprise` | à faire, sourçable |
+| 21 | `blog/meilleure-ia-pour-coder` | en rédaction (`feat/l4-meilleure-ia-pour-coder`) |
+| 22 | `blog/ia-pour-powerpoint-entreprise` | en rédaction (`feat/l4-ia-pour-powerpoint-entreprise`) |
 | 23 | `blog/claude-cowork-vs-claude-code` | à faire, sourçable |
 | 24 | `blog/dust-vs-agent-sur-mesure` | à faire, sourçable (pages publiques de Dust) |
 | 25 | `blog/limova-avis-alternative` | à faire après les autres : comparatif d'un concurrent nommé, chaque affirmation renvoie à sa page publique |
