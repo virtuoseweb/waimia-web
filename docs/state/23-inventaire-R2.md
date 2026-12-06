@@ -32,11 +32,11 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | B2 | (vide) | à-faire | `git grep` « à la une » sur origin/main : aucun bloc sur la home ni /ressources (seulement la démo quote-spotlight). |  |
 | B3 | (vide) | à-vérifier | Les 7 pages outils ont une page .astro (src/pages/ressources/outils/) ; le JSON ne compte que ~60 mots (charte-ia-entreprise.json : 59), mais le texte rendu n'a pas été mesuré. |  |
 | B4 | (vide) | bloquée D14 | Liste à produire après B1 à B3 ; B1 est bloquée (D14) et B2 à faire. |  |
-| C1 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
-| C2 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
-| C3 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
-| C4 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
-| C5 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
+| C1 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
+| C2 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
+| C3 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
+| C4 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
+| C5 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
 | C6 | (vide) | à-vérifier | F6 claude-max : blog/claude-max-pme et claude-max-ou-team-petite-equipe existent, aucune 301 ; la seconde est à fusionner dans le hub prix (D24, goal-registre :55), mais la composition de F6 (chap. 06.1) n'est pas dans le pack. |  |
 | C7 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
 | C8 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
@@ -89,7 +89,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | I1 | (vide) | à-vérifier | docs/seo/keywords.json : 352 entrées ; la liste des 66 requêtes du chap. 02.12 n'est pas dans le pack. PR #224 en ajoute 36. |  |
 | I2 | (vide) | à-vérifier | docs/seo/ROUTINE.md:459 couvre clics, impressions, CTR, position, indexation ; le tableau du chap. 13.2 (domaines référents, citations GEO, leads) n'est pas dans le pack. |  |
 | I3 | (vide) | à-faire | Échéance fin décembre 2026 ; rien d'écrit à ce jour. Dépend des relevés S24/S91. |  |
-| J1 | (vide) | à-faire | src/content/blog/claude-extension-chrome.json existe, aucune 301 (astro.config.mjs, depublished.ts) vers guides/claude-in-chrome-entreprise. |  |
+| J1 | (vide) | bloquée | GSC 28 j : article 35 impressions, guide cible 1 ; question à Simon avant 301. |  |
 | J2 | (vide) | à-vérifier | audits/audit-ia-pme.json (rendu par src/pages/audit-ia-pme.astro) : pas de seoTitle_fr, title « Audit IA gratuit pour PME : 45 min, vos tâches classées » contient « audit ia ». État atteint mais antérieur à la rédaction de la tâche (updatedAt 2026-11-11) : on ne sait pas si J2 visait autre chose. |  |
 | J3 | (vide) | caduque | Remplacée par M2 (« l'optimiser au lieu de la créer », page guides/claude-fonctionnalites-pme) ; le hub final est S41 (D24). |  |
 | J4 | (vide) | bloquée J4 | R1 J4 « en attente » : Simon doit confirmer qu'il peut revendre ou configurer des licences Claude. |  |
@@ -233,7 +233,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S62 | Simon | Simon | Demandes d'ajout koino et La Fabrique du Net (e-mails de Simon). |  |
 | S63 | agent | en PR | PR #233 : 21 pages ; 25 sans « IA » nominal en tête ou déjà conformes (liste dans la PR) ; 16 après fusion des PR ouvertes. |  |
 | S64 | Simon | Simon | Position Tracking Semrush (compte partagé qui efface les projets). |  |
-| S65 | agent | à-faire | docs/seo/carte-thematique* absent d'origin/main ; data/carte-thematique-waimia.csv à verser. |  |
+| S65 | agent | en PR | PR #234. |  |
 | S66 | agent | à-faire | goal-registre :84 « à faire » ; guides/claude-ia à 30 liens entrants visés. |  |
 | S67 | agent | à-faire | goal-registre :84 « à faire ». |  |
 | S68 | agent, après D25 | bloquée D25 | D25 « nouvelle », non tranchée (goal-registre :87). |  |

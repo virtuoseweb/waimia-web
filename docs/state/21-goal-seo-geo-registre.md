@@ -95,7 +95,11 @@ Pages écartées (raison) :
 | S81 paragraphes trop longs (5 pages) | PR #232 : texte conservé, `<p>` rendus = production + coupes |
 | S63 « intelligence artificielle » en toutes lettres | PR #233 : 21 pages sur 46 examinées ; 3 déjà conformes, 22 sans « IA » nominal dans le premier paragraphe ou un H2 (liste dans la PR) ; 16 pages des PR ouvertes après leur fusion |
 | S76, S104, S75 | à faire ; S76 (`guides/claude-ia`) après #207, S104 (`formations/claude`) et S75 après #228 |
-| S65, S66, S67, S71 (maillage) | à faire |
+| S90 preuve consolidée (6/12) | build des 10 PR réunies : 122 pages incomplètes sur 306 (base 160) ; 49 pages touchées, 38 complètes ; 390×844 sans débordement ni erreur JS ; CTA du hero absent des articles de blog (gabarit, S94). 11 pages partielles écartées : `etre-cite-par-perplexity` (seul « comment » manque au title), `ia-pme-guide-complet-2026` (title et H1 en « IA », S63 dans le chapeau), `saisie-automatique-factures-pme` (title et H1 sur « saisie automatique des factures », requête S45 dans le chapeau), `bordeaux` et `marseille` (cible S45 incohérente, carte L suivie), `cout-integration-claude-pme` (H1 « Combien coûte », synonyme de prix), comparatif quelle IA (« PME » absent du H1), `kit-conformite-claude-entreprise`, `base-de-connaissance-ia` et `integration-chatgpt-openai` (« entreprise » absent des 100 premiers mots), `site-web-ia` (H1 « Agence site web ») ; reprise possible après fusion |
+| S65 carte thématique | PR #234 : `docs/seo/carte-thematique-waimia.csv` (332 URL) et sa règle |
+| J1 fusion extension Chrome (F17) | bloquée, question à Simon : GSC 28 j (5/11 au 2/12) donne 35 impressions à `blog/claude-extension-chrome` et 1 au guide cible ; la 301 enverrait la page qui se positionne vers celle qui ne se positionne pas. Fusionner quand même ? |
+| C1 à C5, S70 (n8n-vs-make) | écartées pour l'instant : aucune requête partagée entre les pages de chaque groupe dans l'export GSC 28 j du 5/12 (`docs/seo/data/2026-W49/gsc-performance.json`, 524 lignes page × requête) ; condition « si GSC confirme » non remplie |
+| S66, S67, S71 (maillage) | à faire, après fusion des PR S90 (pages sources communes) |
 | S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
 | S41 hub prix | bloquée par D24 |
 | S68 | bloquée par D25 |
