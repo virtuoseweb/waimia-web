@@ -1118,7 +1118,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 12,
+      "index": 14,
       "label": "Quand acheter et configurer Claude seul, quand se faire accompagner",
       "background": "paper-2"
     },
@@ -2613,7 +2613,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 11,
+      "index": 13,
       "label": "La règle de choix, cas par cas",
       "background": "paper"
     },
@@ -7089,6 +7089,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
+      "index": 6,
+      "label": "#6",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-fonctionnalites-pme.json",
+      "slug": "claude-fonctionnalites-pme",
+      "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 7,
       "label": "#7",
       "background": "paper"
@@ -7100,6 +7109,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 9,
       "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-fonctionnalites-pme.json",
+      "slug": "claude-fonctionnalites-pme",
+      "route": "/ressources/guides/claude-fonctionnalites-pme",
+      "index": 11,
+      "label": "#11",
       "background": "paper"
     },
     {
@@ -9980,7 +9998,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 4,
-      "label": "Les offres Claude, ligne par ligne",
+      "label": "Prix de chaque offre Claude, ligne par ligne",
       "background": "paper-2"
     },
     {
@@ -9988,7 +10006,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 8,
+      "index": 10,
       "label": "Fonctionnalités, administration et données : la matrice par offre",
       "background": "paper-3"
     },
@@ -12148,7 +12166,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 16,
+      "index": 18,
       "label": "Prix et offres de Claude : questions fréquentes",
       "background": "paper"
     },
@@ -13342,7 +13360,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 6,
+      "index": 8,
       "label": "Trois fonctionnalités qui changent le travail d'une PME",
       "background": "paper-2"
     },
@@ -14046,7 +14064,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 17,
+      "index": 19,
       "label": "Savoir quelle offre Claude prendre, et pour combien de sièges, avant la première facture.",
       "background": "ink"
     },
@@ -15911,7 +15929,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 0,
-      "label": "Claude Pro, Max, Team : offres et prix en PME",
+      "label": "Prix de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
       "background": "paper"
     },
     {
@@ -16725,7 +16743,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 3,
-      "label": "Offres entreprise, prix par siège et par mois, hors TVA",
+      "label": "Offres entreprise : prix par siège et par mois",
       "variant": "accent",
       "background": "paper"
     },
@@ -17079,7 +17097,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 10,
+      "index": 12,
       "label": "Le guide d'achat Claude pour PME : plan, coût, configuration",
       "background": "ink"
     },
@@ -17675,7 +17693,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 15,
+      "index": 17,
       "label": "Les offres Claude changent vite. Soyez prévenu quand ça vous concerne.",
       "background": "ink"
     },
@@ -18792,7 +18810,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 13,
+      "index": 15,
       "label": "Comment Waimia déploie Claude dans une PME",
       "background": "paper-3"
     },
@@ -20315,7 +20333,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 14,
+      "index": 16,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },

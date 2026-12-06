@@ -1,7 +1,7 @@
 {
   "$schema": "../../schemas/generated/guides.page.schema.json",
-  "title_fr": "Claude Pro, Max, Team : offres, prix et usages en PME",
-  "title_en": "Claude: features, plans and pricing for an SMB",
+  "title_fr": "Prix de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
+  "title_en": "Claude pricing in 2026: Pro, Max, Team and Enterprise for an SMB",
   "seoTitle_fr": "Prix de Claude 2026 : abonnement Pro, Max, Team, Enterprise",
   "description_fr": "Combien coûte Claude ? Prix de chaque offre (Free, Pro, Max, Ultra, Team, Enterprise), Claude Code inclus ou non, et quelle offre choisir pour une PME.",
   "description_en": "Claude pricing 2026: Free, Pro, Max, Team and Enterprise in dollars, what each plan includes, the shared quota and your data. The guide to choose.",
@@ -20,23 +20,38 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, page tarifs de Claude, lue le 11 novembre 2026",
+      "name": "Anthropic, page de prix de Claude en France (TVA 20 % comprise), lue le 6 décembre 2026",
+      "url": "https://claude.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, page de prix de Claude en dollars hors taxe, lue le 6 décembre 2026",
       "url": "https://claude.com/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, aide : offre Team et usage par siège",
+      "name": "Anthropic, aide : What is the Team plan?, lue le 6 décembre 2026",
       "url": "https://support.claude.com/en/articles/9266767",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, aide : facturation d'Enterprise, lue le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/11526368",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, documentation : prix de l'API, lue le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, documentation : crédits API de Max, Ultra et Team, lue le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
       "type": "enterprise"
     },
     {
       "name": "Anthropic, Enterprise en libre-service",
       "url": "https://claude.com/blog/self-serve-enterprise",
-      "type": "enterprise"
-    },
-    {
-      "name": "Anthropic, aide : offre Enterprise",
-      "url": "https://support.claude.com/en/articles/11526368",
       "type": "enterprise"
     },
     {
@@ -126,24 +141,32 @@
   },
   "faq_fr": [
     {
+      "q": "Quel abonnement Claude pour une équipe de 5 personnes ?",
+      "a": "Team Standard pour les 5, soit 110 € par mois à l'année (TVA comprise), ou 4 sièges Standard et 1 Premium pour un gros utilisateur, soit 196 €. Cinq comptes Pro coûtent 90 € à l'année, mais sans administration ni conditions commerciales sur les données."
+    },
+    {
+      "q": "Claude est-il gratuit ?",
+      "a": "Oui, en Free : chat, recherche web, fichiers, mémoire, connecteurs, Claude Design, Docs et Slides, avec une utilisation limitée toutes les 5 heures et chaque semaine. Claude Code, Claude in Chrome et les modèles Opus demandent une offre payante, à partir de Pro."
+    },
+    {
       "q": "Combien coûte Claude pour une entreprise ?",
-      "a": "Anthropic affiche Team Standard à 25 $ par siège et par mois (20 $ en annuel), Team Premium à 125 $ (100 $ en annuel) et Enterprise à 20 $ par siège et par mois facturé à l'année, plus l'usage au tarif de l'API. Team démarre à 2 sièges. Prix en dollars, hors TVA et hors taux de change."
+      "a": "Anthropic affiche Team Standard à 25 $ par siège et par mois (20 $ en annuel), Team Premium à 125 $ (100 $ en annuel) et Enterprise à 20 $ par siège et par mois facturé à l'année, plus l'usage au tarif de l'API. Team démarre à 2 sièges. Prix en dollars, hors TVA et hors taux de change."
     },
     {
       "q": "Claude Pro ou Claude Team : lequel pour une petite équipe ?",
-      "a": "Team, dès deux personnes. Pro est un compte individuel soumis aux conditions grand public : chacun gère son réglage d'entraînement, et personne n'administre les accès. Team passe sous conditions commerciales (pas d'entraînement par défaut), ajoute la console d'administration et l'authentification unique, pour 20 $ par siège et par mois en annuel."
+      "a": "Team, dès deux personnes. Pro est un compte individuel soumis aux conditions grand public : chacun gère son réglage d'entraînement, et personne n'administre les accès. Team passe sous conditions commerciales (pas d'entraînement par défaut), ajoute la console d'administration et l'authentification unique, pour 20 $ par siège et par mois en annuel."
     },
     {
       "q": "Claude Pro, Professional, Max : quelle différence ?",
-      "a": "Il n'existe pas d'offre nommée « Professional » dans la grille d'Anthropic : Free, Pro, Max, Ultra, Team et Enterprise. L'entrée payante individuelle est Pro, à 20 $ par mois (17 $ en annuel). Max coûte 100 $ par mois pour 5 fois l'usage de Pro, Ultra 200 $ pour 10 fois l'usage hebdomadaire. Ce sont des comptes individuels aux conditions grand public ; Team ajoute l'administration et les conditions commerciales dès 2 sièges. Prix en dollars, hors TVA."
+      "a": "Il n'existe pas d'offre nommée « Professional » dans la grille d'Anthropic : Free, Pro, Max, Ultra, Team et Enterprise. L'entrée payante individuelle est Pro, à 20 $ par mois (17 $ en annuel). Max coûte 100 $ par mois pour 5 fois l'usage de Pro, Ultra 200 $ pour 10 fois l'usage hebdomadaire. Ce sont des comptes individuels aux conditions grand public ; Team ajoute l'administration et les conditions commerciales dès 2 sièges. Prix en dollars, hors TVA."
     },
     {
       "q": "Que contient Claude Max ?",
-      "a": "Claude Max est l'abonnement individuel pour un usage intensif : 100 $ par mois, 5 fois l'usage de Pro. Claude Code y est inclus, comme en Pro, et Fable compte jusqu'à la moitié de la limite hebdomadaire. Max reste soumis aux conditions grand public, sans administration et avec un réglage d'entraînement propre à chaque utilisateur. Pour une équipe, l'entrée est Team, avec un siège Premium pour les profils intensifs."
+      "a": "Claude Max est l'abonnement individuel pour un usage intensif : 100 $ par mois, 5 fois l'usage de Pro. Claude Code y est inclus, comme en Pro, et Fable compte jusqu'à la moitié de la limite hebdomadaire. Max reste soumis aux conditions grand public, sans administration et avec un réglage d'entraînement propre à chaque utilisateur. Pour une équipe, l'entrée est Team, avec un siège Premium pour les profils intensifs."
     },
     {
       "q": "Quel est le tarif de Claude Enterprise ?",
-      "a": "Enterprise coûte 20 $ par siège et par mois, facturé annuellement, plus la consommation au tarif de l'API. L'achat peut se faire en ligne, sans commercial, avec au moins 20 sièges d'après Anthropic. Le chiffre de « 50 sièges à 125 $ » correspond à un ancien modèle."
+      "a": "Enterprise coûte 20 $ par siège et par mois, facturé annuellement, plus la consommation au tarif de l'API. L'achat peut se faire en ligne, sans commercial, avec au moins 20 sièges d'après Anthropic. Le chiffre de « 50 sièges à 125 $ » correspond à un ancien modèle."
     },
     {
       "q": "Claude Code est-il inclus dans l'abonnement ?",
@@ -151,7 +174,7 @@
     },
     {
       "q": "Les prix de Claude sont-ils en euros, TVA comprise ?",
-      "a": "Non. Anthropic publie sa grille en dollars, et son aide indique un prix en devise locale là où c'est possible, avec des taxes incluses dans le prix affiché dans certaines régions et ajoutées au paiement dans d'autres. Les montants sont donc en dollars hors taxes. Les prix en euros vus sur des blogs sont des conversions, pas des tarifs publiés par Anthropic."
+      "a": "Oui, en France. La page de prix d'Anthropic affiche des euros TVA de 20 % comprise : Pro à 18 € par mois à l'année, Team Standard à 22 € par siège. La grille américaine reste en dollars hors taxe, et Enterprise n'est affiché qu'en dollars hors taxe."
     },
     {
       "q": "Nos données servent-elles à entraîner Claude, et restent-elles en Europe ?",
@@ -167,6 +190,14 @@
     }
   ],
   "faq_en": [
+    {
+      "q": "Which Claude plan for a team of 5?",
+      "a": "Team Standard for all five, or four Standard seats and one Premium seat for a heavy user. Five Pro accounts cost less but come with no administration and consumer data terms."
+    },
+    {
+      "q": "Is Claude free?",
+      "a": "Yes, on Free: chat, web search, files, memory, connectors, Claude Design, Docs and Slides, with limited usage every 5 hours and every week. Claude Code, Claude in Chrome and the Opus models need a paid plan, from Pro."
+    },
     {
       "q": "How much does Claude cost for a business?",
       "a": "As of 15 October 2026, Anthropic lists Team Standard at $25 per seat per month ($20 billed annually), Team Premium at $125 ($100 annually), and Enterprise at $20 per seat per month billed annually, plus usage at API rates. Team starts at 2 seats. Prices in dollars, excluding VAT and exchange rates."
@@ -193,7 +224,7 @@
     },
     {
       "q": "Are Claude prices in euros, including VAT?",
-      "a": "No. Anthropic publishes its price list in dollars. As of 6 October 2026, its help centre says prices show in local currency where supported, with taxes included in the displayed price in some regions and added at checkout in others. Amounts in this guide are therefore in dollars excluding tax. Euro prices seen on blogs are conversions, not prices published by Anthropic."
+      "a": "In France, yes. Anthropic's pricing page shows euros with 20% VAT included: Pro at €18 a month billed annually, Team Standard at €22 per seat. The US list stays in dollars excluding tax, and Enterprise is shown only in dollars excluding tax."
     },
     {
       "q": "Is our data used to train Claude, and does it stay in Europe?",
@@ -218,24 +249,24 @@
         "alt_en": "Illustration: a small figure facing a huge cabinet of open drawers, each holding one tool",
         "side": "right"
       },
-      "kicker_fr": "§ Guide d'achat",
-      "kicker_en": "§ Buyer's guide",
-      "h1_fr": "Claude Pro, Max, Team : offres et <i class=\"acc\">prix</i> en PME",
-      "h1_en": "Claude: features, plans and <i class=\"acc\">pricing</i> for an SMB",
-      "lede_fr": "Claude est gratuit en Free, coûte 20 $ par mois en Pro, 100 $ en Max et 200 $ en Ultra. En équipe, Team Standard coûte 25 $ par siège et par mois (20 $ en annuel) dès 2 sièges, avec un quota partagé entre le chat, Cowork et Claude Code. Prix Anthropic en dollars, hors TVA.",
-      "lede_en": "Five plans, two seat types and a quota shared between chat, Cowork and Claude Code: the plan is chosen on each person's usage. Anthropic's price list rechecked on 15 October 2026.",
+      "kicker_fr": "Prix et abonnements",
+      "kicker_en": "Pricing and plans",
+      "h1_fr": "<i class=\"acc\">Prix</i> de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
+      "h1_en": "Claude <i class=\"acc\">pricing</i> in 2026: Pro, Max, Team and Enterprise for an SMB",
+      "lede_fr": "Prix de Claude au 6 décembre 2026 : gratuit en Free, 18 € par mois en Pro facturé à l'année, 108 € en Max et 216 € en Ultra. En équipe, un siège Team Standard coûte 22 € par mois à l'année, dès 2 sièges. Prix affichés par Anthropic en France, TVA de 20 % comprise.",
+      "lede_en": "Claude pricing on 6 December 2026: free on Free, $20 a month on Pro ($17 billed annually), $100 on Max and $200 on Ultra. For a team, a Team Standard seat costs $25 a month ($20 billed annually), from 2 seats. Anthropic's US prices, excluding tax.",
       "badges": [
         {
-          "label_fr": "Grille officielle d'Anthropic",
-          "label_en": "Anthropic's prices rechecked on 15 October 2026"
+          "label_fr": "Grille du 6 décembre 2026",
+          "label_en": "Price list rechecked on 6 December 2026"
         },
         {
-          "label_fr": "Prix en dollars, hors TVA",
-          "label_en": "Prices in dollars, excl. VAT"
+          "label_fr": "Euros TTC et dollars HT",
+          "label_en": "Euros incl. VAT and dollars excl. tax"
         },
         {
-          "label_fr": "Fusion Cowork expliquée",
-          "label_en": "Cowork merger explained"
+          "label_fr": "API et Claude Code inclus",
+          "label_en": "API and Claude Code included"
         }
       ],
       "cta_primary": {
@@ -269,8 +300,8 @@
       "question_en": "How much does Claude cost for an SMB?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Claude est gratuit en Free, coûte 20 $ par mois en Pro, 100 $ en Max et 200 $ en Ultra. Pour une équipe, Team Standard coûte 25 $ par siège et par mois (20 $ en annuel) dès 2 sièges, Team Premium 125 $ (100 $ en annuel). Enterprise : 20 $ par siège et par mois en annuel, plus l'usage au tarif de l'API. Prix en dollars, hors TVA.",
-      "answer_en": "Claude is free on Free, costs $20 a month on Pro and from $100 on Max. For a team, Team Standard costs $25 per seat per month ($20 billed annually) from 2 seats, Team Premium $125 ($100 annually). Enterprise: $20 per seat per month billed annually, plus usage at API rates. Anthropic prices rechecked on 15 October 2026, excl. VAT."
+      "answer_fr": "Claude est gratuit en Free. En France, Anthropic affiche Pro à 18 € par mois facturé à l'année (21,60 € au mois), Max à 108 € et Ultra à 216 €. Pour une équipe, le siège Team Standard coûte 22 € par mois à l'année (25,25 € au mois) dès 2 sièges, le siège Premium 108 € (126,28 €). Ces prix incluent la TVA de 20 %. Enterprise : 20 $ HT par siège et par mois à l'année, 20 sièges minimum, plus l'usage au tarif de l'API.",
+      "answer_en": "Claude is free on Free. Pro costs $20 a month ($17 billed annually), Max $100 and Ultra $200. For a team, a Team Standard seat costs $25 a month ($20 billed annually) from 2 seats, a Premium seat $125 ($100). Enterprise: $20 per seat per month billed annually, 20-seat minimum, plus usage at API rates. US prices excluding tax, rechecked on 6 December 2026."
     },
     {
       "type": "key-metric-grid",
@@ -279,156 +310,184 @@
       "columns": 4,
       "eyebrow_fr": "§ Les quatre chiffres à retenir",
       "eyebrow_en": "§ The four figures to remember",
-      "title_fr": "Offres entreprise, prix par siège et par mois, hors TVA",
-      "title_en": "Business plans, price per seat per month, excl. VAT",
+      "title_fr": "Offres entreprise : prix par siège et par mois",
+      "title_en": "Business plans: price per seat per month",
       "metrics": [
         {
           "value": "2 sièges",
-          "label_fr": "Minimum pour ouvrir une organisation Team, pas 5",
-          "label_en": "Minimum to open a Team organisation, not 5"
+          "label_fr": "Minimum pour ouvrir une organisation Team, jusqu'à 150",
+          "label_en": "Minimum to open a Team organisation, up to 150"
         },
         {
-          "value": "20 $",
-          "label_fr": "Team Standard en annuel, 25 $ en mensuel",
-          "label_en": "Team Standard billed annually, $25 monthly"
+          "value": "22 €",
+          "label_fr": "Team Standard à l'année, TVA comprise ; 25,25 € au mois",
+          "label_en": "Team Standard billed annually in France, VAT included; $20 excl. tax"
         },
         {
-          "value": "100 $",
-          "label_fr": "Team Premium en annuel, 125 $ en mensuel",
-          "label_en": "Team Premium billed annually, $125 monthly"
+          "value": "108 €",
+          "label_fr": "Team Premium à l'année, TVA comprise ; 126,28 € au mois",
+          "label_en": "Team Premium billed annually in France, VAT included; $100 excl. tax"
         },
         {
-          "value": "20 $ + usage",
-          "label_fr": "Enterprise : siège annuel plus consommation au tarif de l'API",
-          "label_en": "Enterprise: annual seat plus consumption at API rates"
+          "value": "20 $ HT",
+          "label_fr": "Enterprise : siège à l'année, 20 sièges minimum, plus l'usage au tarif de l'API",
+          "label_en": "Enterprise: annual seat, 20-seat minimum, plus usage at API rates"
         }
       ]
     },
     {
       "type": "editorial-table-block",
       "background": "paper-2",
-      "kicker_fr": "§ Grille officielle",
-      "kicker_en": "§ Official price list",
-      "heading_fr": "Les offres Claude, ligne par ligne",
-      "heading_en": "Claude's plans, line by line",
-      "caption_fr": "Source : page tarifs de Claude (claude.com/pricing) et aides d'Anthropic. Prix en dollars, hors TVA et hors taux de change. L'usage est exprimé en multiple de l'offre Pro, par session, comme le fait Anthropic. Le minimum de 20 sièges vaut pour tout Enterprise, libre-service compris.",
-      "caption_en": "Source: Claude's pricing page (claude.com/pricing), rechecked on 15 October 2026, and Anthropic's help centre, read on 5 October 2026. Prices in dollars, excluding VAT and exchange rates. Usage is expressed as a multiple of Pro, per session, as Anthropic does. The 20-seat minimum applies to all Enterprise plans, self-serve included, per Anthropic's help centre.",
+      "kicker_fr": "Grille officielle",
+      "kicker_en": "Official price list",
+      "heading_fr": "Prix de chaque offre Claude, ligne par ligne",
+      "heading_en": "Price of each Claude plan, line by line",
+      "caption_fr": "Source : page de prix de Claude au 6 décembre 2026, en version française (claude.com/fr/pricing, prix TVA de 20 % comprise) et américaine (claude.com/pricing, dollars hors taxe), et aides d'Anthropic sur Team et Enterprise. L'usage est exprimé en multiple de l'offre Pro, comme le fait Anthropic.",
+      "caption_en": "Source: Claude's pricing page read on 6 December 2026, French version (claude.com/fr/pricing, 20% VAT included) and US version (claude.com/pricing, dollars excluding tax), and Anthropic's help articles on Team and Enterprise. Usage is expressed as a multiple of Pro, as Anthropic does.",
       "columns_fr": [
         "Offre",
-        "Prix mensuel",
-        "Facturé à l'année",
+        "Prix en France, TTC, au mois",
+        "Prix en France, TTC, à l'année",
+        "En dollars HT",
         "Usage",
-        "Pour qui",
         "À savoir"
       ],
       "columns_en": [
         "Plan",
-        "Monthly price",
-        "Billed annually",
+        "France, incl. VAT, monthly",
+        "France, incl. VAT, annual",
+        "US dollars excl. tax",
         "Usage",
-        "For whom",
         "Worth knowing"
       ],
       "rows_fr": [
         [
           "Free",
-          "0 $",
-          "0 $",
+          "0 €",
+          "0 €",
+          "0 $",
           "Limité",
-          "Tester seul",
           "Chat, recherche web, fichiers, mémoire, connecteurs, Claude Design, Docs et Slides ; pas de Claude Code"
         ],
         [
           "Pro",
-          "20 $",
-          "17 $ par mois (200 $ par an)",
+          "21,60 €",
+          "18 € par mois (216 € d'avance)",
+          "20 $ au mois, 17 $ à l'année",
           "Référence",
-          "Un utilisateur régulier",
-          "Ajoute Claude Code et des projets sans plafond affiché ; compte individuel"
+          "Ajoute Claude Code, Claude in Chrome et Microsoft 365 ; compte individuel"
         ],
         [
           "Max",
-          "100 $",
-          "Non affiché",
+          "108 €",
+          "Mensuel seulement",
+          "100 $",
           "5 fois Pro",
-          "Un utilisateur intensif",
-          "Conditions grand public ; pas d'administration. Ultra : 200 $ par mois, 10 fois l'usage hebdomadaire de Pro"
+          "100 $ de crédits API par mois ; conditions grand public, pas d'administration"
+        ],
+        [
+          "Ultra",
+          "216 €",
+          "Mensuel seulement",
+          "200 $",
+          "10 fois Pro par semaine",
+          "Sans limite de 5 heures pour les comptes vérifiés ; 200 $ de crédits API par mois"
         ],
         [
           "Team Standard",
-          "25 $ par siège",
-          "20 $ par siège",
-          "1,25 fois Pro",
-          "Équipes de 2 à 150 personnes",
-          "Administration, authentification unique, pas d'entraînement par défaut"
+          "25,25 € par siège",
+          "22 € par siège",
+          "25 $ au mois, 20 $ à l'année",
+          "1,25 fois Pro par session",
+          "De 2 à 150 sièges ; administration, authentification unique, pas d'entraînement par défaut"
         ],
         [
           "Team Premium",
-          "125 $ par siège",
-          "100 $ par siège",
-          "6,25 fois Pro",
-          "Profils intensifs, développeurs",
-          "Mêmes fonctions que Standard, quota plus large"
+          "126,28 € par siège",
+          "108 € par siège",
+          "125 $ au mois, 100 $ à l'année",
+          "6,25 fois Pro par session",
+          "Se mélange aux sièges Standard ; Fable jusqu'à la moitié de la limite hebdomadaire"
         ],
         [
           "Enterprise",
-          "20 $ par siège plus l'usage",
-          "Oui, obligatoire",
+          "Non affiché en euros",
+          "Obligatoire",
+          "20 $ HT par siège, plus l'usage au tarif de l'API",
           "Au tarif de l'API",
-          "Organisations qui doivent tout tracer",
-          "SCIM, journaux d'audit, rétention personnalisée, filtrage IP"
+          "20 sièges minimum ; SCIM, journaux d'audit, rétention personnalisée"
         ]
       ],
       "rows_en": [
         [
           "Free",
-          "$0",
+          "€0",
+          "€0",
           "$0",
           "Limited",
-          "Trying it alone",
           "Chat, web search, files, memory, connectors, Claude Design, Docs and Slides; no Claude Code"
         ],
         [
           "Pro",
-          "$20",
-          "$17 a month ($200 a year)",
+          "€21.60",
+          "€18 a month (€216 upfront)",
+          "$20 monthly, $17 annually",
           "Baseline",
-          "One regular user",
-          "Adds Claude Code and projects with no listed cap; individual account"
+          "Adds Claude Code, Claude in Chrome and Microsoft 365; individual account"
         ],
         [
           "Max",
-          "From $100",
-          "Not shown",
-          "5 or 20 times Pro",
-          "One heavy user",
-          "Consumer terms; no administration"
+          "€108",
+          "Monthly only",
+          "$100",
+          "5 times Pro",
+          "$100 of API credits a month; consumer terms, no administration"
+        ],
+        [
+          "Ultra",
+          "€216",
+          "Monthly only",
+          "$200",
+          "10 times Pro per week",
+          "No 5-hour limit for verified accounts; $200 of API credits a month"
         ],
         [
           "Team Standard",
-          "$25 per seat",
-          "$20 per seat",
-          "1.25 times Pro",
-          "Teams of 2 to 150",
-          "Admin, single sign-on, no training by default"
+          "€25.25 per seat",
+          "€22 per seat",
+          "$25 monthly, $20 annually",
+          "1.25 times Pro per session",
+          "2 to 150 seats; admin, single sign-on, no training by default"
         ],
         [
           "Team Premium",
-          "$125 per seat",
-          "$100 per seat",
-          "6.25 times Pro",
-          "Heavy users, developers",
-          "Same features as Standard, larger quota"
+          "€126.28 per seat",
+          "€108 per seat",
+          "$125 monthly, $100 annually",
+          "6.25 times Pro per session",
+          "Mixes with Standard seats; Fable up to half the weekly limit"
         ],
         [
           "Enterprise",
-          "$20 per seat plus usage",
-          "Yes, required",
+          "Not shown in euros",
+          "Required",
+          "$20 per seat excl. tax, plus usage at API rates",
           "At API rates",
-          "Organisations that must trace everything",
-          "SCIM, audit logs, custom retention, IP allowlisting"
+          "20-seat minimum; SCIM, audit logs, custom retention"
         ]
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"api\">Prix de l'API Claude et de Claude Code</h2>\n<p>Claude Code est inclus dans toutes les offres payantes. Il puise dans le même quota que le chat : une session de code intensive consomme ce que vous n'utiliserez plus dans la conversation. Au-delà du quota, les crédits d'utilisation sont facturés aux tarifs standards de l'API. En Enterprise, tout l'usage, Claude Code compris, est facturé à ces tarifs, en plus du siège.</p>\n<p>L'API se paie au volume, en dollars par million de jetons (tokens), selon la <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">grille d'Anthropic</a> au 6 décembre 2026&nbsp;:</p>\n<table><thead><tr><th>Modèle</th><th>Entrée</th><th>Sortie</th><th>Pour quoi</th></tr></thead><tbody>\n<tr><td>Claude Fable 5.2</td><td>8 $</td><td>40 $</td><td>Les tâches longues et difficiles</td></tr>\n<tr><td>Claude Opus 5.5</td><td>4 $</td><td>20 $</td><td>Le code et le travail d'entreprise au quotidien</td></tr>\n<tr><td>Claude Sonnet 5.5</td><td>2 $</td><td>10 $</td><td>Le code et les agents, à coût moyen</td></tr>\n<tr><td>Claude Haiku 5.5</td><td>0,10 $</td><td>0,50 $</td><td>Les traitements en volume (jusqu'à 100 000 jetons par requête ; 0,50 $ et 2,50 $ au-delà)</td></tr>\n</tbody></table>\n<p>Max, Ultra et Team donnent en plus des crédits API mensuels&nbsp;: 100 $ pour Max, 200 $ pour Ultra, 20 $ par siège Standard et 100 $ par siège Premium en Team, mis en commun et plafonnés à 500 $ par mois. Ces crédits servent à construire sur la plateforme Claude (API, agents, Agent SDK). Ils ne couvrent ni Claude Code ni un dépassement de quota dans les applications, d'après la <a href=\"https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers\" rel=\"noopener noreferrer\" target=\"_blank\">documentation d'Anthropic</a>. Free, Pro et Enterprise n'en ont pas.</p>",
+      "html_en": "<h2 id=\"api\">Claude API and Claude Code pricing</h2>\n<p>Claude Code is included in every paid plan and draws on the same quota as chat. Beyond the quota, usage credits are billed at standard API rates. On Enterprise, all usage, Claude Code included, is billed at those rates on top of the seat.</p>\n<p>The API is pay-as-you-go, in dollars per million tokens, per <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's price list</a> read on 6 December 2026:</p>\n<table><thead><tr><th>Model</th><th>Input</th><th>Output</th></tr></thead><tbody>\n<tr><td>Claude Fable 5.2</td><td>$8</td><td>$40</td></tr>\n<tr><td>Claude Opus 5.5</td><td>$4</td><td>$20</td></tr>\n<tr><td>Claude Sonnet 5.5</td><td>$2</td><td>$10</td></tr>\n<tr><td>Claude Haiku 5.5</td><td>$0.10</td><td>$0.50</td></tr>\n</tbody></table>\n<p>Max, Ultra and Team add monthly API credits: $100 on Max, $200 on Ultra, $20 per Standard seat and $100 per Premium seat on Team, pooled and capped at $500 a month. They cover the Claude Platform, not Claude Code nor extra usage in the apps.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"cout-equipe\">Combien coûte Claude pour 3, 5 et 10 personnes</h2>\n<p>Totaux mensuels en euros, TVA de 20 % comprise, calculés par Waimia sur les prix affichés en France le 6 décembre 2026. Le cas courant est celui d'un ou deux gros utilisateurs au milieu de profils légers.</p>\n<table><thead><tr><th>Formule</th><th>3 personnes, dont 1 gros utilisateur</th><th>5 personnes, dont 1 gros utilisateur</th><th>10 personnes, dont 2 gros utilisateurs</th></tr></thead><tbody>\n<tr><td>Pro à l'année pour les autres, Max pour les gros utilisateurs</td><td>144 €</td><td>180 €</td><td>360 €</td></tr>\n<tr><td>Team à l'année, Standard et Premium pour les gros utilisateurs</td><td>152 €</td><td>196 €</td><td>392 €</td></tr>\n<tr><td>Team au mois, Standard et Premium pour les gros utilisateurs</td><td>176,78 €</td><td>227,28 €</td><td>454,56 €</td></tr>\n</tbody></table>\n<p>Sur ces profils, Pro plus Max revient moins cher que Team à l'année de 8, 16 et 32 € par mois. Cet écart paie l'administration, le partage des projets et les conditions commerciales sur les données. Max est une offre individuelle (onglet « Individuel » de la page de prix), sans console d'administration, où chacun règle seul l'entraînement sur ses données. Dès que des documents clients circulent, je pars de Team, et je n'en sors que pour un besoin d'Ultra, qu'aucun siège Team ne couvre. Le détail par profil est dans <a href=\"/blog/claude-pro-vs-team\">Claude Pro ou Team</a> et <a href=\"/blog/claude-max-pme\">Claude Max en PME</a>.</p>",
+      "html_en": "<h2 id=\"team-cost\">What Claude costs for 3, 5 and 10 people</h2>\n<p>Monthly totals in euros, 20% VAT included, calculated by Waimia from the prices shown in France on 6 December 2026, with one or two heavy users among light profiles.</p>\n<table><thead><tr><th>Setup</th><th>3 people, 1 heavy user</th><th>5 people, 1 heavy user</th><th>10 people, 2 heavy users</th></tr></thead><tbody>\n<tr><td>Annual Pro for the others, Max for heavy users</td><td>€144</td><td>€180</td><td>€360</td></tr>\n<tr><td>Annual Team, Standard plus Premium for heavy users</td><td>€152</td><td>€196</td><td>€392</td></tr>\n<tr><td>Monthly Team, Standard plus Premium for heavy users</td><td>€176.78</td><td>€227.28</td><td>€454.56</td></tr>\n</tbody></table>\n<p>The gap pays for administration, project sharing and commercial data terms. A Max subscription stays a single-person account.</p>"
     },
     {
       "type": "editorial-prose",
@@ -441,8 +500,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Claude Pro, Max et Ultra : prix et limites pour un usage individuel</h2>\n<p>Claude Pro coûte 20 $ par mois, ou 17 $ par mois facturé à l'année. <a href=\"/blog/claude-max-pme\">Claude Max</a> coûte 100 $ par mois pour 5 fois l'usage de Pro. Ultra, à 200 $ par mois, vise les journées entières de tâches longues : 10 fois l'usage hebdomadaire de Pro, sans limite de 5 heures pour les comptes vérifiés. Ce sont des comptes individuels, soumis aux conditions grand public : pas de console d'administration, et chacun règle lui-même l'entraînement sur ses données. Prix en dollars, hors TVA.</p>\n<p>Dès que deux personnes mettent des documents de l'entreprise dans Claude, <a href=\"/blog/claude-pro-vs-team\">passez à Team</a> : conditions commerciales, administration et authentification unique dès 2 sièges. Je ne laisse jamais une équipe sur des comptes Pro personnels une fois que des documents clients y circulent. Le cadre complet du déploiement est dans le <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a>. Pour l'offre gratuite, ses limites et la clause d'usage non commercial des conditions grand public européennes, qui vise aussi Pro et Max, voyez <a href=\"/ressources/guides/claude-gratuit\">Claude gratuit</a>. Pour une structure de moins de dix personnes, <a href=\"/ressources/guides/claude-tpe\">Claude pour une TPE</a>. Pour arbitrer entre Max et Team à 3, 5 ou 10 personnes, le calcul est dans <a href=\"/blog/claude-max-ou-team-petite-equipe\">Claude Max ou Team pour une petite équipe</a>.</p>\n<h2>Trois points de la grille qui changent la décision d'une PME</h2>\n<p>Team commence à 2 sièges, pas à 5 : la grille d'Anthropic dit 2 à 150. Un dirigeant et son associé peuvent ouvrir une organisation Team dès aujourd'hui, avec les conditions commerciales qui vont avec : pas d'entraînement sur leurs données par défaut, une console d'administration, l'authentification unique.</p>\n<p>Enterprise n'est plus « 50 sièges à 125 $ ». C'était l'ancien modèle. Depuis l'Enterprise en libre-service, Anthropic facture 20 $ par siège et par mois à l'année, avec un minimum de 20 sièges, plus la consommation au tarif de l'API. Le prix final dépend donc de l'usage réel plus que du nombre de sièges : une équipe peu active paie peu, une équipe de développeurs sur Claude Code paie beaucoup.</p>\n<p>Le quota, enfin, est partagé. En Team et Enterprise, le chat, Cowork et Claude Code puisent dans le même quota par siège, sur une fenêtre glissante de 5 heures et une limite hebdomadaire. Un développeur qui passe sa matinée sur Claude Code peut se retrouver bloqué pour rédiger un e-mail l'après-midi, et c'est ce détail qui décide qui reçoit un siège Premium. Si vous ne voulez pas deviner cette répartition, le service <a href=\"/services/integration-claude\">Claude en entreprise</a> choisit l'offre et le nombre de sièges avec vous, avant la première facture.</p>\n<h3>Et le prix en euros ?</h3>\n<p>Anthropic ne publie pas de grille en euros. Son <a href=\"https://support.claude.com/en/articles/8325606\" rel=\"noopener noreferrer\" target=\"_blank\">aide</a> parle d'un prix « en devise locale là où c'est possible », avec des taxes incluses dans le prix affiché dans certaines régions et ajoutées au paiement dans d'autres. On raisonne donc en dollars hors taxes, comme la page tarifs d'Anthropic. Les montants en euros qui circulent sur les blogs sont des conversions, pas des prix publiés. Nos tarifs d'accompagnement sont en euros HT sur la page <a href=\"/tarifs\">tarifs</a>.</p>",
-      "html_en": "<h2>Claude Pro and Claude Max: prices and limits for individual use</h2>\n<p>Claude Pro costs $20 a month, or $17 a month billed annually. <a href=\"/blog/claude-max-pme\">Claude Max</a> starts at $100 a month and gives 5 or 20 times Pro's usage per session. These are individual accounts under consumer terms: no admin console, and each user sets their own training preference. Anthropic prices rechecked on 15 October 2026, in dollars, excluding VAT.</p>\n<p>Once two people put company documents into Claude, <a href=\"/blog/claude-pro-vs-team\">move to Team</a>: commercial terms, administration and single sign-on from 2 seats. For the free plan, its limits and the non-commercial use clause of the European consumer terms, which also covers Pro and Max, see the <a href=\"/ressources/guides/claude-gratuit\">Free Claude</a> guide. For a business of fewer than ten people, see <a href=\"/ressources/guides/claude-tpe\">Claude for a very small business</a>. To choose between Max and Team at 3, 5 or 10 people, the calculation is in <a href=\"/blog/claude-max-ou-team-petite-equipe\">Claude Max or Team for a small team</a>.</p>\n<h2>Three points of the price list to check before you copy it</h2>\n<p>Three points of the price list change an SMB's decision. Each is taken from Anthropic's pricing page, rechecked on 15 October 2026, and help centre, read on 5 and 6 October 2026: check them at the source before copying them into a budget.</p>\n<p><strong>Team starts at 2 seats, not 5.</strong> Anthropic's price list says 2 to 150. A founder and a partner can open a Team organisation today, with commercial terms: no training on their data by default, an admin console, single sign-on.</p>\n<p><strong>Enterprise is no longer \"50 seats at $125\".</strong> That was the old model. Since self-serve Enterprise launched, Anthropic charges $20 per seat per month billed annually, plus consumption at API rates. The final price depends on real usage, not on seat count alone.</p>\n<p><strong>The quota is shared.</strong> On Team and Enterprise, chat, Cowork and Claude Code draw on the same per-seat quota, over a rolling 5-hour window and a weekly limit. A developer who spends the morning in Claude Code can be blocked from drafting an email in the afternoon. That detail decides who gets a Premium seat.</p>\n<h3>What about euro prices?</h3>\n<p>Anthropic publishes no euro price list. As of 6 October 2026, its <a href=\"https://support.claude.com/en/articles/8325606\" rel=\"noopener noreferrer\" target=\"_blank\">help centre</a> gives Pro at $20 a month in the US, \"in your local currency where supported\", with taxes included in the displayed price in some regions and added at checkout in others. So we work in dollars excluding tax, as Anthropic's pricing page does. Euro amounts on blogs are conversions, not published prices. Waimia's own support fees are in euros excl. VAT on the <a href=\"/tarifs\">pricing</a> page.</p>"
+      "html_fr": "<h2>Claude Pro, Max et Ultra : prix et limites pour un usage individuel</h2>\n<p>Claude Pro coûte 20 $ par mois, ou 17 $ par mois facturé à l'année. <a href=\"/blog/claude-max-pme\">Claude Max</a> coûte 100 $ par mois pour 5 fois l'usage de Pro. Ultra, à 200 $ par mois, vise les journées entières de tâches longues : 10 fois l'usage hebdomadaire de Pro, sans limite de 5 heures pour les comptes vérifiés. Ce sont des comptes individuels, soumis aux conditions grand public : pas de console d'administration, et chacun règle lui-même l'entraînement sur ses données. Prix en dollars, hors TVA.</p>\n<p>Dès que deux personnes mettent des documents de l'entreprise dans Claude, <a href=\"/blog/claude-pro-vs-team\">passez à Team</a> : conditions commerciales, administration et authentification unique dès 2 sièges. Je ne laisse jamais une équipe sur des comptes Pro personnels une fois que des documents clients y circulent. Le cadre complet du déploiement est dans le <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a>. Pour l'offre gratuite, ses limites et la clause d'usage non commercial des conditions grand public européennes, qui vise aussi Pro et Max, voyez <a href=\"/ressources/guides/claude-gratuit\">Claude gratuit</a>. Pour une structure de moins de dix personnes, <a href=\"/ressources/guides/claude-tpe\">Claude pour une TPE</a>. Pour arbitrer entre Max et Team à 3, 5 ou 10 personnes, le calcul est dans <a href=\"/ressources/guides/claude-fonctionnalites-pme#cout-equipe\">Claude Max ou Team pour une petite équipe</a>.</p>\n<h2>Trois points de la grille qui changent la décision d'une PME</h2>\n<p>Team commence à 2 sièges, pas à 5 : la grille d'Anthropic dit 2 à 150. Un dirigeant et son associé peuvent ouvrir une organisation Team dès aujourd'hui, avec les conditions commerciales qui vont avec : pas d'entraînement sur leurs données par défaut, une console d'administration, l'authentification unique.</p>\n<p>Enterprise n'est plus « 50 sièges à 125 $ ». C'était l'ancien modèle. Depuis l'Enterprise en libre-service, Anthropic facture 20 $ par siège et par mois à l'année, avec un minimum de 20 sièges, plus la consommation au tarif de l'API. Le prix final dépend donc de l'usage réel plus que du nombre de sièges : une équipe peu active paie peu, une équipe de développeurs sur Claude Code paie beaucoup.</p>\n<p>Le quota, enfin, est partagé. En Team et Enterprise, le chat, Cowork et Claude Code puisent dans le même quota par siège, sur une fenêtre glissante de 5 heures et une limite hebdomadaire. Un développeur qui passe sa matinée sur Claude Code peut se retrouver bloqué pour rédiger un e-mail l'après-midi, et c'est ce détail qui décide qui reçoit un siège Premium. Si vous ne voulez pas deviner cette répartition, le service <a href=\"/services/integration-claude\">Claude en entreprise</a> choisit l'offre et le nombre de sièges avec vous, avant la première facture.</p>\n<h3>Et le prix en euros ?</h3>\n<p>Anthropic ne publie pas de grille en euros. Son <a href=\"https://support.claude.com/en/articles/8325606\" rel=\"noopener noreferrer\" target=\"_blank\">aide</a> parle d'un prix « en devise locale là où c'est possible », avec des taxes incluses dans le prix affiché dans certaines régions et ajoutées au paiement dans d'autres. On raisonne donc en dollars hors taxes, comme la page tarifs d'Anthropic. Les montants en euros qui circulent sur les blogs sont des conversions, pas des prix publiés. Nos tarifs d'accompagnement sont en euros HT sur la page <a href=\"/tarifs\">tarifs</a>.</p>",
+      "html_en": "<h2>Claude Pro and Claude Max: prices and limits for individual use</h2>\n<p>Claude Pro costs $20 a month, or $17 a month billed annually. <a href=\"/blog/claude-max-pme\">Claude Max</a> starts at $100 a month and gives 5 or 20 times Pro's usage per session. These are individual accounts under consumer terms: no admin console, and each user sets their own training preference. Anthropic prices rechecked on 15 October 2026, in dollars, excluding VAT.</p>\n<p>Once two people put company documents into Claude, <a href=\"/blog/claude-pro-vs-team\">move to Team</a>: commercial terms, administration and single sign-on from 2 seats. For the free plan, its limits and the non-commercial use clause of the European consumer terms, which also covers Pro and Max, see the <a href=\"/ressources/guides/claude-gratuit\">Free Claude</a> guide. For a business of fewer than ten people, see <a href=\"/ressources/guides/claude-tpe\">Claude for a very small business</a>. To choose between Max and Team at 3, 5 or 10 people, the calculation is in <a href=\"/ressources/guides/claude-fonctionnalites-pme#cout-equipe\">Claude Max or Team for a small team</a>.</p>\n<h2>Three points of the price list to check before you copy it</h2>\n<p>Three points of the price list change an SMB's decision. Each is taken from Anthropic's pricing page, rechecked on 15 October 2026, and help centre, read on 5 and 6 October 2026: check them at the source before copying them into a budget.</p>\n<p><strong>Team starts at 2 seats, not 5.</strong> Anthropic's price list says 2 to 150. A founder and a partner can open a Team organisation today, with commercial terms: no training on their data by default, an admin console, single sign-on.</p>\n<p><strong>Enterprise is no longer \"50 seats at $125\".</strong> That was the old model. Since self-serve Enterprise launched, Anthropic charges $20 per seat per month billed annually, plus consumption at API rates. The final price depends on real usage, not on seat count alone.</p>\n<p><strong>The quota is shared.</strong> On Team and Enterprise, chat, Cowork and Claude Code draw on the same per-seat quota, over a rolling 5-hour window and a weekly limit. A developer who spends the morning in Claude Code can be blocked from drafting an email in the afternoon. That detail decides who gets a Premium seat.</p>\n<h3>What about euro prices?</h3>\n<p>Anthropic publishes no euro price list. As of 6 October 2026, its <a href=\"https://support.claude.com/en/articles/8325606\" rel=\"noopener noreferrer\" target=\"_blank\">help centre</a> gives Pro at $20 a month in the US, \"in your local currency where supported\", with taxes included in the displayed price in some regions and added at checkout in others. So we work in dollars excluding tax, as Anthropic's pricing page does. Euro amounts on blogs are conversions, not published prices. Waimia's own support fees are in euros excl. VAT on the <a href=\"/tarifs\">pricing</a> page.</p>"
     },
     {
       "type": "feature-zigzag",
@@ -758,7 +817,7 @@
           "side": "left"
         }
       ],
-      "html_fr": "<h2>Ce que coûte le quota partagé</h2>\n<p>Le prix d'un siège ne dit pas combien de travail il permet. En Team et Enterprise, chaque siège reçoit un quota par fenêtre glissante de 5 heures, plus une limite hebdomadaire, et le <a href=\"https://code.claude.com/docs/en/costs\" rel=\"noopener noreferrer\" target=\"_blank\">chat, Cowork et Claude Code y puisent ensemble</a>. Un siège Team Standard donne 1,25 fois l'usage de Pro par session ; un siège Premium, 6,25 fois. Le modèle choisi pèse aussi sur la vitesse à laquelle le quota s'épuise : voir <a href=\"/ressources/guides/quel-modele-claude-choisir\">quel modèle Claude choisir</a>.</p>\n<p>Au-delà du quota, l'organisation achète des crédits d'usage et plafonne leur dépense par organisation, groupe ou membre. Je règle ces plafonds avant d'inviter la première personne : sans eux, un seul utilisateur enthousiaste peut faire déraper le budget du mois.</p>\n<p>La bonne répartition se décide sur l'usage, pas sur le titre. La plupart des postes (direction, commerce, administration) tiennent en Standard. Les développeurs sur Claude Code et les profils qui lancent des tâches longues chaque jour justifient un siège Premium. Payer Premium pour tout le monde, c'est payer cinq fois le prix de Standard (100 $ contre 20 $ en annuel) pour des postes qui n'en ont pas l'usage.</p>\n<h2>Claude Code prix : le coût d'un poste de développeur</h2>\n<p>En facturation à l'usage, Anthropic observe un coût moyen d'environ 13 $ par développeur et par jour actif, soit 150 à 250 $ par mois, et moins de 30 $ par jour pour 90 % des utilisateurs. Ce sont les chiffres à retenir pour estimer Enterprise, où l'usage est facturé <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">au tarif de l'API</a>. En Team, le même développeur consomme son quota de siège, et Premium à 100 $ par mois en annuel devient la référence à comparer. Pour choisir entre outils de développement, voyez le comparatif <a href=\"/ressources/comparatifs/claude-code-vs-cursor\">Claude Code vs Cursor</a>.</p>\n<h2>Vos données : entraînement, stockage, Europe</h2>\n<p>Sur Free, Pro et Max, l'entraînement est un réglage personnel, sous les <a href=\"https://www.anthropic.com/news/updates-to-our-consumer-terms\" rel=\"noopener noreferrer\" target=\"_blank\">conditions grand public</a>. S'il l'accepte, ses conversations peuvent être conservées sous forme dé-identifiée jusqu'à 5 ans ; sinon, la rétention est de 30 jours. Cela vaut aussi pour Claude Code utilisé avec ces comptes. En Team, Enterprise et API, l'entraînement est coupé par défaut.</p>\n<p>Les données sont <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">stockées aux États-Unis par défaut</a>, et le traitement peut passer par les États-Unis, l'Europe, l'Asie ou l'Australie. Enterprise facturé à l'usage peut imposer une inférence aux seuls États-Unis. Anthropic ne propose pas d'hébergement européen pour les apps Claude.</p>\n<p>Si l'Europe est une exigence, la <a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer\" target=\"_blank\">page conformité d'Anthropic</a> renvoie vers l'API via AWS Bedrock ou Google Vertex, avec un routage limité à l'Europe ; Microsoft Foundry en Europe est annoncé. Sur l'API d'Anthropic, l'option de résidence des données est facturée 1,1 fois le tarif. Anthropic affiche SOC 2 Type 2, ISO 27001, 27017 et 27018, CSA STAR, et un accord de traitement des données (DPA).</p>\n<p>Un point à inscrire au registre : Cowork conserve l'historique de ses sessions sur le poste, hors de la rétention standard, sans gestion ni suppression centralisée possible pour l'administrateur. Si vos règles imposent un effacement, écrivez-le dans votre <a href=\"/ressources/outils/charte-ia-entreprise\">charte IA</a> et vérifiez-le sur les postes. Pour le cadre légal, voyez la page <a href=\"/conformite-ia\">conformité IA</a>.</p>",
+      "html_fr": "<h2>Ce que coûte le quota partagé</h2>\n<p>Le prix d'un siège ne dit pas combien de travail il permet. En Team et Enterprise, chaque siège reçoit un quota par fenêtre glissante de 5 heures, plus une limite hebdomadaire, et le <a href=\"https://code.claude.com/docs/en/costs\" rel=\"noopener noreferrer\" target=\"_blank\">chat, Cowork et Claude Code y puisent ensemble</a>. Un siège Team Standard donne 1,25 fois l'usage de Pro par session ; un siège Premium, 6,25 fois. Le modèle choisi pèse aussi sur la vitesse à laquelle le quota s'épuise : voir <a href=\"/ressources/guides/quel-modele-claude-choisir\">quel modèle Claude choisir</a>.</p>\n<p>Au-delà du quota, l'organisation achète des crédits d'usage et plafonne leur dépense par organisation, groupe ou membre. Je règle ces plafonds avant d'inviter la première personne : sans eux, un seul utilisateur enthousiaste peut faire déraper le budget du mois.</p>\n<p>La bonne répartition se décide sur l'usage, pas sur le titre. La plupart des postes (direction, commerce, administration) tiennent en Standard. Les développeurs sur Claude Code et les profils qui lancent des tâches longues chaque jour justifient un siège Premium. Payer Premium pour tout le monde, c'est payer cinq fois le prix de Standard (100 $ contre 20 $ en annuel) pour des postes qui n'en ont pas l'usage.</p>\n<h2>Claude Code prix : le coût d'un poste de développeur</h2>\n<p>En facturation à l'usage, Anthropic observe un coût moyen d'environ 13 $ par développeur et par jour actif, soit 150 à 250 $ par mois, et moins de 30 $ par jour pour 90 % des utilisateurs. Ce sont les chiffres à retenir pour estimer Enterprise, où l'usage est facturé <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">au tarif de l'API</a>. En Team, le même développeur consomme son quota de siège, et Premium à 100 $ par mois en annuel devient la référence à comparer. Pour choisir entre outils de développement, voyez le comparatif <a href=\"/ressources/comparatifs/claude-code-vs-cursor\">Claude Code vs Cursor</a>.</p>\n<h2>Vos données : entraînement, stockage, Europe</h2>\n<p>Sur Free, Pro et Max, l'entraînement est un réglage personnel, sous les <a href=\"https://www.anthropic.com/news/updates-to-our-consumer-terms\" rel=\"noopener noreferrer\" target=\"_blank\">conditions grand public</a>. S'il l'accepte, ses conversations peuvent être conservées sous forme dé-identifiée jusqu'à 5 ans ; sinon, la rétention est de 30 jours. Cela vaut aussi pour Claude Code utilisé avec ces comptes. En Team, Enterprise et API, l'entraînement est coupé par défaut.</p>\n<p>Les données sont <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">stockées aux États-Unis par défaut</a>, et le traitement peut passer par les États-Unis, l'Europe, l'Asie ou l'Australie. Enterprise facturé à l'usage peut imposer une inférence aux seuls États-Unis. Anthropic ne propose pas d'hébergement européen pour les apps Claude.</p>\n<p>Si l'Europe est une exigence, la <a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer\" target=\"_blank\">page conformité d'Anthropic</a> renvoie vers l'API via AWS Bedrock ou Google Vertex, avec un routage limité à l'Europe ; Microsoft Foundry en Europe est annoncé. Sur l'API d'Anthropic, l'option de résidence des données est facturée 1,1 fois le tarif. Anthropic affiche SOC 2 Type 2, ISO 27001, 27017 et 27018, CSA STAR, et un accord de traitement des données (DPA).</p>\n<p>Un point à inscrire au registre : Cowork conserve l'historique de ses sessions sur le poste, hors de la rétention standard, sans gestion ni suppression centralisée possible pour l'administrateur. Si vos règles imposent un effacement, écrivez-le dans votre <a href=\"/ressources/outils/charte-ia-entreprise\">charte IA</a> et vérifiez-le sur les postes. Pour le cadre légal, voyez la page <a href=\"/conformite-ia\">conformité IA</a>.</p>",
       "html_en": "<h2>What the shared quota costs</h2>\n<p>A seat's price does not tell you how much work it allows. On Team and Enterprise, each seat has a quota measured over a rolling 5-hour window and over the week. <a href=\"https://code.claude.com/docs/en/costs\" rel=\"noopener noreferrer\" target=\"_blank\">Chat, Cowork and Claude Code draw on it together</a>. A Team Standard seat gives 1.25 times Pro usage per session; a Premium seat, 6.25 times. The model chosen also affects how fast the quota runs out: see <a href=\"/ressources/guides/quel-modele-claude-choisir\">which Claude model to choose</a>.</p>\n<p>Beyond the quota, the organisation can buy usage credits, with caps per organisation, group or member. Set those caps on day one.</p>\n<p>Allocate by usage, not by job title. Most roles fit in Standard. Developers on Claude Code and people running long tasks daily justify Premium. Paying Premium for everyone means paying five times the Standard price ($100 against $20 billed annually) for roles that do not need it.</p>\n<h2>Claude Code pricing: the cost of a developer seat</h2>\n<p>On usage billing, Anthropic observes about $13 per developer per active day, $150 to $250 a month, and under $30 a day for 90% of users. Use these figures to estimate Enterprise, where usage is billed <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">at API rates</a>. On Team, the same developer uses the seat quota: Premium at $100 a month billed annually is the figure to compare. To choose a coding tool, see <a href=\"/ressources/comparatifs/claude-code-vs-cursor\">Claude Code vs Cursor</a>.</p>\n<h2>Your data: training, storage, Europe</h2>\n<p><strong>Training.</strong> On Free, Pro and Max, <a href=\"https://www.anthropic.com/news/updates-to-our-consumer-terms\" rel=\"noopener noreferrer\" target=\"_blank\">consumer terms</a> apply: each user sets training. If accepted, conversations may be kept de-identified for up to 5 years; otherwise retention is 30 days. This also applies to Claude Code used with those accounts. On Team, Enterprise and the API, Anthropic does not train on your data by default.</p>\n<p><strong>Storage.</strong> Data is <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">stored in the United States by default</a>, and processing may run in the United States, Europe, Asia or Australia. Usage-billed Enterprise can require US-only inference. Anthropic offers no European hosting for the Claude apps.</p>\n<p><strong>If Europe is a requirement.</strong> Anthropic's <a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer\" target=\"_blank\">compliance page</a> points to the API through AWS Bedrock or Google Vertex, with routing limited to Europe; Microsoft Foundry in Europe is announced. On Anthropic's API, data residency costs 1.1 times the rate. Anthropic lists SOC 2 Type 2, ISO 27001, 27017 and 27018, CSA STAR and a DPA.</p>\n<p><strong>The point for your records register.</strong> Local Cowork session history is not covered by the standard retention policy and cannot be managed or deleted centrally by admins. If your rules require deletion, write it in your <a href=\"/ressources/outils/charte-ia-entreprise\">AI policy</a> and check it on devices. For the legal frame, see <a href=\"/conformite-ia\">AI compliance</a>.</p>"
     },
     {
@@ -965,32 +1024,44 @@
       "h2_en": "Claude pricing and plans: frequently asked questions",
       "items": [
         {
+          "q_fr": "Quel abonnement Claude pour une équipe de 5 personnes ?",
+          "a_fr": "Team Standard pour les 5, soit 110 € par mois à l'année (TVA comprise), ou 4 sièges Standard et 1 Premium pour un gros utilisateur, soit 196 €. Cinq comptes Pro coûtent 90 € à l'année, mais sans administration ni conditions commerciales sur les données.",
+          "q_en": "Which Claude plan for a team of 5?",
+          "a_en": "Team Standard for all five, or four Standard seats and one Premium seat for a heavy user. Five Pro accounts cost less but come with no administration and consumer data terms."
+        },
+        {
+          "q_fr": "Claude est-il gratuit ?",
+          "a_fr": "Oui, en Free : chat, recherche web, fichiers, mémoire, connecteurs, Claude Design, Docs et Slides, avec une utilisation limitée toutes les 5 heures et chaque semaine. Claude Code, Claude in Chrome et les modèles Opus demandent une offre payante, à partir de Pro.",
+          "q_en": "Is Claude free?",
+          "a_en": "Yes, on Free: chat, web search, files, memory, connectors, Claude Design, Docs and Slides, with limited usage every 5 hours and every week. Claude Code, Claude in Chrome and the Opus models need a paid plan, from Pro."
+        },
+        {
           "q_fr": "Combien coûte Claude pour une entreprise ?",
-          "a_fr": "Anthropic affiche Team Standard à 25 $ par siège et par mois (20 $ en annuel), Team Premium à 125 $ (100 $ en annuel) et Enterprise à 20 $ par siège et par mois facturé à l'année, plus l'usage au tarif de l'API. Team démarre à 2 sièges. Prix en dollars, hors TVA et hors taux de change.",
+          "a_fr": "Anthropic affiche Team Standard à 25 $ par siège et par mois (20 $ en annuel), Team Premium à 125 $ (100 $ en annuel) et Enterprise à 20 $ par siège et par mois facturé à l'année, plus l'usage au tarif de l'API. Team démarre à 2 sièges. Prix en dollars, hors TVA et hors taux de change.",
           "q_en": "How much does Claude cost for a business?",
           "a_en": "As of 15 October 2026, Anthropic lists Team Standard at $25 per seat per month ($20 billed annually), Team Premium at $125 ($100 annually), and Enterprise at $20 per seat per month billed annually, plus usage at API rates. Team starts at 2 seats. Prices in dollars, excluding VAT and exchange rates."
         },
         {
           "q_fr": "Claude Pro ou Claude Team : lequel pour une petite équipe ?",
-          "a_fr": "Team, dès deux personnes. Pro est un compte individuel soumis aux conditions grand public : chacun gère son réglage d'entraînement, et personne n'administre les accès. Team passe sous conditions commerciales (pas d'entraînement par défaut), ajoute la console d'administration et l'authentification unique, pour 20 $ par siège et par mois en annuel.",
+          "a_fr": "Team, dès deux personnes. Pro est un compte individuel soumis aux conditions grand public : chacun gère son réglage d'entraînement, et personne n'administre les accès. Team passe sous conditions commerciales (pas d'entraînement par défaut), ajoute la console d'administration et l'authentification unique, pour 20 $ par siège et par mois en annuel.",
           "q_en": "Claude Pro or Claude Team for a small team?",
           "a_en": "Team, from two people. Pro is an individual account under consumer terms: each person manages their own training setting and nobody administers access. Team uses commercial terms (no training by default), adds the admin console and single sign-on, for $20 per seat per month billed annually."
         },
         {
           "q_fr": "Claude Pro, Professional, Max : quelle différence ?",
-          "a_fr": "Il n'existe pas d'offre nommée « Professional » dans la grille d'Anthropic : Free, Pro, Max, Ultra, Team et Enterprise. L'entrée payante individuelle est Pro, à 20 $ par mois (17 $ en annuel). Max coûte 100 $ par mois pour 5 fois l'usage de Pro, Ultra 200 $ pour 10 fois l'usage hebdomadaire. Ce sont des comptes individuels aux conditions grand public ; Team ajoute l'administration et les conditions commerciales dès 2 sièges. Prix en dollars, hors TVA.",
+          "a_fr": "Il n'existe pas d'offre nommée « Professional » dans la grille d'Anthropic : Free, Pro, Max, Ultra, Team et Enterprise. L'entrée payante individuelle est Pro, à 20 $ par mois (17 $ en annuel). Max coûte 100 $ par mois pour 5 fois l'usage de Pro, Ultra 200 $ pour 10 fois l'usage hebdomadaire. Ce sont des comptes individuels aux conditions grand public ; Team ajoute l'administration et les conditions commerciales dès 2 sièges. Prix en dollars, hors TVA.",
           "q_en": "Which is which: Claude Pro, Professional or Max?",
           "a_en": "Anthropic's price list has five plans: Free, Pro, Max, Team and Enterprise. There is no plan called \"Professional\" on that list: the entry individual plan is Pro, at $20 a month ($17 billed annually). Max starts at $100 a month, for 5 or 20 times Pro's usage. Both are individual accounts under consumer terms; Team adds administration and commercial terms from 2 seats. Prices rechecked on 15 October 2026, excluding VAT."
         },
         {
           "q_fr": "Que contient Claude Max ?",
-          "a_fr": "Claude Max est l'abonnement individuel pour un usage intensif : 100 $ par mois, 5 fois l'usage de Pro. Claude Code y est inclus, comme en Pro, et Fable compte jusqu'à la moitié de la limite hebdomadaire. Max reste soumis aux conditions grand public, sans administration et avec un réglage d'entraînement propre à chaque utilisateur. Pour une équipe, l'entrée est Team, avec un siège Premium pour les profils intensifs.",
+          "a_fr": "Claude Max est l'abonnement individuel pour un usage intensif : 100 $ par mois, 5 fois l'usage de Pro. Claude Code y est inclus, comme en Pro, et Fable compte jusqu'à la moitié de la limite hebdomadaire. Max reste soumis aux conditions grand public, sans administration et avec un réglage d'entraînement propre à chaque utilisateur. Pour une équipe, l'entrée est Team, avec un siège Premium pour les profils intensifs.",
           "q_en": "What does Claude Max include?",
           "a_en": "Claude Max is the individual plan for heavy use. It starts at $100 a month and gives 5 or 20 times Pro's usage per session. Claude Code is included, as on Pro. It remains under consumer terms: no administration, and a training setting specific to each user. For a team, the entry point is Team, with a Premium seat for heavy users. Prices rechecked on 15 October 2026, excluding VAT."
         },
         {
           "q_fr": "Quel est le tarif de Claude Enterprise ?",
-          "a_fr": "Enterprise coûte 20 $ par siège et par mois, facturé annuellement, plus la consommation au tarif de l'API. L'achat peut se faire en ligne, sans commercial, avec au moins 20 sièges d'après Anthropic. Le chiffre de « 50 sièges à 125 $ » correspond à un ancien modèle.",
+          "a_fr": "Enterprise coûte 20 $ par siège et par mois, facturé annuellement, plus la consommation au tarif de l'API. L'achat peut se faire en ligne, sans commercial, avec au moins 20 sièges d'après Anthropic. Le chiffre de « 50 sièges à 125 $ » correspond à un ancien modèle.",
           "q_en": "What does Claude Enterprise cost?",
           "a_en": "Enterprise costs $20 per seat per month, billed annually, plus consumption billed at API rates. It can be bought online without a sales call; according to Anthropic, that route requires at least 20 seats. The \"50 seats at $125\" figure is an old model."
         },
@@ -1002,9 +1073,9 @@
         },
         {
           "q_fr": "Les prix de Claude sont-ils en euros, TVA comprise ?",
-          "a_fr": "Non. Anthropic publie sa grille en dollars, et son aide indique un prix en devise locale là où c'est possible, avec des taxes incluses dans le prix affiché dans certaines régions et ajoutées au paiement dans d'autres. Les montants sont donc en dollars hors taxes. Les prix en euros vus sur des blogs sont des conversions, pas des tarifs publiés par Anthropic.",
+          "a_fr": "Oui, en France. La page de prix d'Anthropic affiche des euros TVA de 20 % comprise : Pro à 18 € par mois à l'année, Team Standard à 22 € par siège. La grille américaine reste en dollars hors taxe, et Enterprise n'est affiché qu'en dollars hors taxe.",
           "q_en": "Are Claude prices in euros, including VAT?",
-          "a_en": "No. Anthropic publishes its price list in dollars. As of 6 October 2026, its help centre says prices show in local currency where supported, with taxes included in the displayed price in some regions and added at checkout in others. Amounts in this guide are therefore in dollars excluding tax. Euro prices seen on blogs are conversions, not prices published by Anthropic."
+          "a_en": "In France, yes. Anthropic's pricing page shows euros with 20% VAT included: Pro at €18 a month billed annually, Team Standard at €22 per seat. The US list stays in dollars excluding tax, and Enterprise is shown only in dollars excluding tax."
         },
         {
           "q_fr": "Nos données servent-elles à entraîner Claude, et restent-elles en Europe ?",
