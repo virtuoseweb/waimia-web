@@ -15785,7 +15785,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
       "index": 0,
-      "label": "Choisir une agence IA quand on dirige une PME",
+      "label": "Comment choisir une agence IA quand on dirige une PME",
       "background": "paper"
     },
     {
