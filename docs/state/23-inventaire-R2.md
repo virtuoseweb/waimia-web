@@ -32,11 +32,11 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | B2 | (vide) | à-faire | `git grep` « à la une » sur origin/main : aucun bloc sur la home ni /ressources (seulement la démo quote-spotlight). |  |
 | B3 | (vide) | à-vérifier | Les 7 pages outils ont une page .astro (src/pages/ressources/outils/) ; le JSON ne compte que ~60 mots (charte-ia-entreprise.json : 59), mais le texte rendu n'a pas été mesuré. |  |
 | B4 | (vide) | bloquée D14 | Liste à produire après B1 à B3 ; B1 est bloquée (D14) et B2 à faire. |  |
-| C1 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
-| C2 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
-| C3 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
-| C4 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
-| C5 | (vide) | écartée | aucune requête partagée dans l'export GSC 28 j du 5/12 (2026-W49) : condition « si GSC confirme » non remplie. |  |
+| C1 | (vide) | écartée | aucune requête partagée dans l'export GSC du 5/12 (2026-W49, périodes last28 et previous28) : condition « si GSC confirme » non remplie. |  |
+| C2 | (vide) | écartée | aucune requête partagée dans l'export GSC du 5/12 (2026-W49, périodes last28 et previous28) : condition « si GSC confirme » non remplie. |  |
+| C3 | (vide) | écartée | aucune requête partagée dans l'export GSC du 5/12 (2026-W49, périodes last28 et previous28) : condition « si GSC confirme » non remplie. |  |
+| C4 | (vide) | écartée | aucune requête partagée dans l'export GSC du 5/12 (2026-W49, périodes last28 et previous28) : condition « si GSC confirme » non remplie. |  |
+| C5 | (vide) | en cours | GSC 8/10 au 4/11 : 6 requêtes partagées entre guides/chatgpt-dots et deux actualités ; fusion et 301 sur feat/s46-fusion-chatgpt-dots. |  |
 | C6 | (vide) | à-vérifier | F6 claude-max : blog/claude-max-pme et claude-max-ou-team-petite-equipe existent, aucune 301 ; la seconde est à fusionner dans le hub prix (D24, goal-registre :55), mais la composition de F6 (chap. 06.1) n'est pas dans le pack. |  |
 | C7 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
 | C8 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
