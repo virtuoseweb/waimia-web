@@ -200,7 +200,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S29 | Simon | Simon | Présence hebdomadaire sur Reddit et forums (compte de Simon). |  |
 | S30 | agent + Simon | à-faire | guides/claude-gratuit.json existe ; PR #224 ajoute la requête « claude gratuit » à keywords.json. Agent : ciblage ; Simon : demande d'indexation GSC. |  |
 | S31 | agent | bloquée D25 | services/seo-geo-contenu.json : seoTitle_fr « Agence SEO pour PME : visites suivies jusqu'à la demande » ; referencement-ia porte déjà « Agence GEO : être cité par ChatGPT et Perplexity, mesuré ». D25 doit trancher qui porte « agence GEO ». |  |
-| S32 | agent | en-PR #262 | alternateName et mention sur /agence, JSON-LD vérifié sur build servi. |  |
+| S32 | agent | bloquée (tâche DS, #262 ouverte) | alternateName et mention sur /agence, JSON-LD vérifié sur build servi. |  |
 | S33 | Simon | Simon | Suivi mensuel Semrush AI Search (compte partagé) dans docs/seo/geo-baseline/ (absent). |  |
 | S34 | agent | à-faire | Rejeu trimestriel Ahrefs Batch Analysis des 60 URL ; liste exports3/33 absente du dépôt. Accès Ahrefs requis ; première échéance à fixer. |  |
 | S35 | agent | à-faire | docs/seo/ROUTINE.md ne contient aucune règle « nouveauté Claude sous 48 h dans la page de fond » (les 48 h citées concernent le sitemap news et la fraîcheur). |  |
@@ -234,7 +234,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S63 | agent | en PR | PR #233 : 21 pages ; 25 sans « IA » nominal en tête ou déjà conformes (liste dans la PR) ; 16 après fusion des PR ouvertes. |  |
 | S64 | Simon | Simon | Position Tracking Semrush (compte partagé qui efface les projets). |  |
 | S65 | agent | en PR | PR #234. |  |
-| S66 | agent | en-PR #256 | 46 contenus ; liens entrants mesurés sur build servi (claude-ia 35, application-metier 13, n8n 18, choisir-agence 17). |  |
+| S66 | agent | bloquée (#236) | 46 contenus ; liens entrants mesurés sur build servi (claude-ia 35, application-metier 13, n8n 18, choisir-agence 17). |  |
 | S67 | agent | en-PR #257 | 2 pages passent de 0 à 1 lien contextuel ; partie doublons écartée. |  |
 | S68 | agent, après D25 | bloquée D25 | D25 « nouvelle », non tranchée (goal-registre :87). |  |
 | S69 | agent, après D26 | bloquée D26 | D26 « nouvelle », non tranchée (goal-registre :88). |  |
