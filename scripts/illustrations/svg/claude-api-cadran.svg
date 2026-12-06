@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « Claude API » : passer son premier appel. Un cadran de
+       téléphone géant se lève sur l'horizon comme un soleil ; une petite femme glisse la main
+       dans un trou et le fait tourner. Un cordon torsadé part du cadran et file vers la droite.
+       Aucun chiffre, aucun texte. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Femme debout de profil, tournée vers la droite, bras levé ; pieds à y=0. -->
+    <g id="dialer">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <circle cx="-6" cy="-95" r="5" fill="{{subject}}"/>
+      <path d="M-8 -81 Q0 -85 8 -81 L9 -52 L-9 -52 Z" fill="{{subject}}"/>
+      <path d="M-10 -53 L10 -53 L8 -24 L-8 -24 Z" fill="{{subject}}"/>
+      <rect x="-6" y="-25" width="4" height="23" fill="{{subject}}"/>
+      <rect x="2" y="-25" width="4" height="23" fill="{{subject}}"/>
+      <path d="M-8 -3 L-1 -3 L-1 0 L-8 0 Z M1 -3 L10 -3 L10 0 L1 0 Z" fill="{{subject}}"/>
+      <!-- bras levé vers l'avant -->
+      <path d="M3 -78 L22 -88" stroke="{{subject}}" stroke-width="4.5" stroke-linecap="round"/>
+      <!-- bras tombant -->
+      <path d="M-4 -78 L-8 -56" stroke="{{subject}}" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <clipPath id="above"><rect width="1456" height="470"/></clipPath>
+  </defs>
+
+  <!-- Ciel en bandes, du bleu en haut au crème à l'horizon -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <path d="M120 150 q14 -30 52 -24 q18 -28 58 -14 q32 -14 54 12 q34 0 40 28 L106 152 Z" fill="{{detail}}"/>
+
+  <!-- Le cadran géant, posé sur l'horizon -->
+  <g clip-path="url(#above)">
+    <circle cx="880" cy="290" r="205" fill="{{shape}}"/>
+    <circle cx="880" cy="290" r="205" fill="none" stroke="{{deep}}" stroke-width="6"/>
+    <!-- trous pour les doigts : on voit le disque fixe, plus clair, au travers -->
+    <g fill="{{light}}">
+      <circle cx="748" cy="338" r="30"/>
+      <circle cx="790" cy="397" r="30"/>
+      <circle cx="856" cy="428" r="30"/>
+      <circle cx="928" cy="422" r="30"/>
+      <circle cx="987" cy="380" r="30"/>
+      <circle cx="1018" cy="314" r="30"/>
+      <circle cx="1012" cy="242" r="30"/>
+      <circle cx="970" cy="183" r="30"/>
+      <circle cx="904" cy="152" r="30"/>
+      <circle cx="832" cy="158" r="30"/>
+    </g>
+    <!-- moyeu central -->
+    <circle cx="880" cy="290" r="58" fill="{{deep}}"/>
+    <circle cx="880" cy="290" r="44" fill="{{pale}}"/>
+    <circle cx="880" cy="290" r="8" fill="{{deep}}"/>
+  </g>
+  <!-- butée métallique, dans l'intervalle sans trou -->
+  <path d="M700 196 L742 214 L736 226 L694 208 Z" fill="{{shadow}}"/>
+
+  <!-- Butte locale -->
+  <path d="M420 624 Q540 476 700 468 L1200 468 Q1330 474 1440 624 Z" fill="{{ground}}"/>
+
+  <!-- Cordon torsadé : tombe du bas du cadran, court sur la butte et descend hors champ -->
+  <path d="M1060 400 c 14 -18 30 -2 18 12 c 14 -18 30 -2 18 12 c 14 -18 30 -2 18 12 c 14 -18 30 -2 18 12 c 14 -16 30 0 16 12 C 1150 466, 1170 465, 1200 465 Q1326 470 1436 624" fill="none" stroke="{{shadow}}" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- La femme compose le numéro : main glissée dans le premier trou -->
+  <use href="#dialer" transform="translate(711 468) scale(1.7)"/>
+</svg>
