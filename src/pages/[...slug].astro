@@ -75,7 +75,7 @@ function slugToTitle(s: string): string {
 // Mapping page → titre court selon la racine (utilisé pour les hubs et le Stub fallback)
 const TITLES: Record<string, { kicker: { fr: string; en: string }; title: { fr: string; en: string }; body: { fr: string; en: string } }> = {
   offres: {
-    kicker: { fr: '§ Hub : Offres', en: '§ Hub: Services' },
+    kicker: { fr: 'Hub : Offres', en: 'Hub: Services' },
     title: { fr: "Quatre paliers, une couche continue.", en: 'Four tiers, one continuous layer.' },
     body: {
       fr: "De l'audit process à l'infrastructure souveraine. Cette page sera la pyramide complète, avec grille tarifaire et trajectoire de chaque palier.",
@@ -83,7 +83,7 @@ const TITLES: Record<string, { kicker: { fr: string; en: string }; title: { fr: 
     },
   },
   solutions: {
-    kicker: { fr: '§ Hub : Solutions', en: '§ Hub: Solutions' },
+    kicker: { fr: 'Hub : Solutions', en: 'Hub: Solutions' },
     title: { fr: "IA agentique pour chaque métier.", en: 'Agentic AI for every department.' },
     body: {
       fr: "Six métiers, cinq industries. Cette page croisera les départements et leurs contraintes réglementaires (HIPAA, ACPR, SecNumCloud).",
@@ -91,7 +91,7 @@ const TITLES: Record<string, { kicker: { fr: string; en: string }; title: { fr: 
     },
   },
   technologies: {
-    kicker: { fr: '§ Hub : Technologies', en: '§ Hub: Technologies' },
+    kicker: { fr: 'Hub : Technologies', en: 'Hub: Technologies' },
     title: { fr: "Anthropic d'abord. Open-source quand il faut.", en: 'Anthropic first. Open-source when needed.' },
     body: {
       fr: "Claude Opus 4.8 · Sonnet 4.6 · Haiku 4.5 · Skills · MCP · Managed Agents. Et la voie open-source : vLLM, Ollama, Llama 4, DeepSeek, Qwen, GLM-5.",
@@ -99,7 +99,7 @@ const TITLES: Record<string, { kicker: { fr: string; en: string }; title: { fr: 
     },
   },
   ressources: {
-    kicker: { fr: '§ Hub : Ressources', en: '§ Hub: Resources' },
+    kicker: { fr: 'Hub : Ressources', en: 'Hub: Resources' },
     title: { fr: "Notes de terrain. Preuves. Outils gratuits.", en: 'Field notes. Proofs. Free tools.' },
     body: {
       fr: "Pensé pour le GEO/AIO autant que pour les humains. Calculateur TCO, calculateur ROI, checklist AI Act, blog, cookbooks.",
@@ -107,7 +107,7 @@ const TITLES: Record<string, { kicker: { fr: string; en: string }; title: { fr: 
     },
   },
   agence: {
-    kicker: { fr: '§ Le studio', en: '§ The studio' },
+    kicker: { fr: 'Le studio', en: 'The studio' },
     title: { fr: "Un studio solo. Une posture.", en: 'A solo studio. One posture.' },
     body: {
       fr: "Vision Process Intelligence, méthode, ancrage Bordeaux.",
@@ -115,7 +115,7 @@ const TITLES: Record<string, { kicker: { fr: string; en: string }; title: { fr: 
     },
   },
   contact: {
-    kicker: { fr: '§ Réserver un audit', en: '§ Book an audit' },
+    kicker: { fr: 'Réserver un audit', en: 'Book an audit' },
     title: { fr: "Parlons concret.", en: "Let's get concrete." },
     body: {
       fr: "Audit IA gratuit de 45 minutes, en visio. Sprint de cadrage de 10 heures pour 999 € HT.",
@@ -123,7 +123,7 @@ const TITLES: Record<string, { kicker: { fr: string; en: string }; title: { fr: 
     },
   },
   careers: {
-    kicker: { fr: '§ Carrières', en: '§ Careers' },
+    kicker: { fr: 'Carrières', en: 'Careers' },
     title: { fr: "Pour les opérateurs d'agents.", en: 'For agent operators.' },
     body: {
       fr: "Pas pour les vendeurs de slides. On cherche des architectes Claude, des SRE, des PMs orienter livrable.",

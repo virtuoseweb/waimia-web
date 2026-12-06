@@ -73,7 +73,7 @@ const hasReveal = Boolean(revealMode) && resolvedCases.some((c) => c.media_src);
 
     {isEmpty ? (
       <div class="cases-empty reveal">
-        <Kicker tone="accent" class="cases-empty__kicker">§ {emptyKicker}</Kicker>
+        <Kicker tone="accent" class="cases-empty__kicker">{emptyKicker}</Kicker>
         <p class="cases-empty__body">{emptyBody}</p>
       </div>
     ) : (

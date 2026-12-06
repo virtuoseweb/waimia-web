@@ -63,8 +63,8 @@ const hero: SectionByType<'hero-hub-masthead'> = {
   variant: 'listing',
   decoration: false,
   align: 'left',
-  kicker_fr: '§ Implantations · Bordeaux et neuf autres villes',
-  kicker_en: '§ Locations · Bordeaux and nine other cities',
+  kicker_fr: 'Implantations · Bordeaux et neuf autres villes',
+  kicker_en: 'Locations · Bordeaux and nine other cities',
   h1_fr: '<span>Agence IA en France :</span><br/><span><i>où le studio intervient</i>.</span>',
   h1_en: '<span>AI agency in France:</span><br/><span><i>where the studio works</i>.</span>',
   lede_fr: "Nous sommes basés à Bordeaux et travaillons à distance pour des PME et ETI partout en France. Deux moments valent le déplacement : l'audit, et l'atelier de cadrage ou la formation, quand plusieurs personnes doivent se mettre d'accord. Dix villes ci-dessous : Bordeaux, Montpellier, Lyon, Toulouse, Paris, Strasbourg, Lille, Marseille, Dijon et Nantes.",
@@ -99,10 +99,10 @@ const cardBands: SectionData[] = chunkCards(cards).map((chunk, i) => ({
   type: 'related-cards-band',
   background: i % 2 === 0 ? 'paper' : 'paper-2',
   ...(i === 0
-    ? { kicker_fr: '§ Les villes', kicker_en: '§ The cities' }
+    ? { kicker_fr: 'Les villes', kicker_en: 'The cities' }
     : {
-        kicker_fr: `§ De ${cityOf(chunk[0].title_fr)} à ${cityOf(chunk[chunk.length - 1].title_fr)}`,
-        kicker_en: `§ From ${cityOf(chunk[0].title_fr)} to ${cityOf(chunk[chunk.length - 1].title_fr)}`,
+        kicker_fr: `De ${cityOf(chunk[0].title_fr)} à ${cityOf(chunk[chunk.length - 1].title_fr)}`,
+        kicker_en: `From ${cityOf(chunk[0].title_fr)} to ${cityOf(chunk[chunk.length - 1].title_fr)}`,
       }),
   cards: chunk,
 }) satisfies SectionByType<'related-cards-band'>);

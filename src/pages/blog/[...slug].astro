@@ -105,7 +105,7 @@ const relatedCards = d.relatedPosts.length > 0
       .map((id) => allBlog.find((b) => b.id === id))
       .filter(Boolean)
       .map((c) => ({
-        kicker: `§ Blog · ${siloLabel(c!.data.category)}`,
+        kicker: `Blog · ${siloLabel(c!.data.category)}`,
         title_fr: c!.data.title_fr,
         title_en: c!.data.title_en,
         lead_fr: c!.data.description_fr,

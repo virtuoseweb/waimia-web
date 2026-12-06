@@ -1,4 +1,5 @@
 ---
+import { sansParagraphe } from '../../../lib/sur-titre';
 // Molécule · RelatedCards · 3 cards à la fin d'une page (cas, articles, services liés)
 //
 // Pattern récurrent (≥ 3 occurrences) :
@@ -38,7 +39,7 @@ const { cards, class: extraClass = '' } = Astro.props;
 <div class={`related-grid qgrid ${extraClass}`.trim()}>
   {cards.map((c) => (
     <a class="related-card" href={c.href} data-silo={c.silo}>
-      <span class="related-k">{c.kicker}</span>
+      <span class="related-k">{sansParagraphe(c.kicker)}</span>
       <h3 class="related-title"><Bi fr={c.title_fr} en={c.title_en} /></h3>
       <p class="related-lead"><Bi fr={c.lead_fr} en={c.lead_en} /></p>
       <span class="related-go" aria-hidden>→</span>
