@@ -11627,7 +11627,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Quel modèle Claude choisir : Opus, Sonnet ou Haiku ?",
+        "label": "Claude Opus, Sonnet ou Haiku : quel modèle choisir ?",
         "background": "paper"
       },
       {
@@ -12993,7 +12993,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/claude-pro-vs-team",
-    "title": "Claude Pro vs Team : lequel choisir pour une petite équipe",
+    "title": "Claude Pro vs Team : différences, prix et lequel choisir pour une équipe",
     "group": "blog",
     "collection": "blog",
     "file": "blog/claude-pro-vs-team.json",

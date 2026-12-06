@@ -16500,7 +16500,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
       "index": 0,
-      "label": "Quel modèle Claude choisir : Opus, Sonnet ou Haiku ?",
+      "label": "Claude Opus, Sonnet ou Haiku : quel modèle choisir ?",
       "background": "paper"
     },
     {
