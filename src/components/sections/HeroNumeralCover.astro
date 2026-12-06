@@ -29,8 +29,8 @@ const ctaSecondary = data.cta_secondary;
 const numeralValue = data.numeral_value;
 const numeralCap = isFr ? data.numeral_cap_fr : data.numeral_cap_en;
 const numeralSub = isFr ? (data.numeral_sub_fr ?? '') : (data.numeral_sub_en ?? data.numeral_sub_fr ?? '');
-const serviceLabel = kicker || (isFr ? '§ 01 · Service' : '§ 01 · Service');
-const guaranteeLabel = isFr ? '§ 02 · Garantie' : '§ 02 · Guarantee';
+const serviceLabel = kicker || (isFr ? '01 · Service' : '01 · Service');
+const guaranteeLabel = isFr ? '02 · Garantie' : '02 · Guarantee';
 const railAria = isFr ? 'Souveraineté des données' : 'Data sovereignty';
 ---
 <section class="z6" data-bg={isInk ? 'ink' : undefined}>

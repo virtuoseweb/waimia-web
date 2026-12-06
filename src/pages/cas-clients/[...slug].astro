@@ -72,7 +72,7 @@ const relatedCards: RelatedCardInput[] = [...sameKind, ...allCases.filter((c) =>
   .filter((c) => c.id !== entry.id)
   .slice(0, 3)
   .map((c) => ({
-    kicker: c.data.kind === 'interne' ? `§ Projet interne · ${c.data.sector_fr}` : `§ Cas · ${c.data.sector_fr}`,
+    kicker: c.data.kind === 'interne' ? `Projet interne · ${c.data.sector_fr}` : `Cas · ${c.data.sector_fr}`,
     title_fr: c.data.title_fr,
     title_en: c.data.title_en,
     lead_fr: c.data.impact_fr,

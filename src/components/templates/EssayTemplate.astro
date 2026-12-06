@@ -284,7 +284,7 @@ const articleLd = buildArticle({
         </div>
         {sources && sources.length > 0 && (
           <aside class="essay-sources">
-            <span class="essay-sources-label">§ Sources</span>
+            <span class="essay-sources-label">Sources</span>
             <ul class="essay-sources-list">
               {sources.map(src => (
                 <li class="essay-source-item">
@@ -321,13 +321,13 @@ const articleLd = buildArticle({
               <div class="essay-related-cross__grid">
                 {relatedCasesData?.map(cas => (
                   <a href={cas.href} class="related-card related-card--case">
-                    <Kicker as="span">{lang === 'en' ? '§ Customer case' : '§ Cas client'}</Kicker>
+                    <Kicker as="span">{lang === 'en' ? 'Customer case' : 'Cas client'}</Kicker>
                     <h3>{cas.title}</h3>
                   </a>
                 ))}
                 {relatedOffresData?.map(off => (
                   <a href={off.href} class="related-card related-card--offre">
-                    <Kicker as="span">{lang === 'en' ? '§ Service' : '§ Offre'}</Kicker>
+                    <Kicker as="span">{lang === 'en' ? 'Service' : 'Offre'}</Kicker>
                     <h3>{off.title}</h3>
                   </a>
                 ))}
@@ -338,12 +338,12 @@ const articleLd = buildArticle({
         </div>
         {authorSlug && (
           <div class="essay-footer-author">
-            <Kicker>§ Auteur</Kicker>
+            <Kicker>Auteur</Kicker>
             <AuthorCard authorSlug={authorSlug} variant="mini" />
           </div>
         )}
         <div class="essay-footer-cta">
-          <Kicker>§ Audit IA</Kicker>
+          <Kicker>Audit IA</Kicker>
           <p class="essay-cta-text">{AUDIT_CTA_TEXT.middle[lang === 'en' ? 'en' : 'fr']}</p>
           <a href={AUDIT_BOOKING_HREF} class="essay-cta-link">{AUDIT_BOOKING_LABEL.fr} →</a>
         </div>
@@ -473,17 +473,6 @@ const articleLd = buildArticle({
   color: var(--ink);
   max-width: 880px;
   text-wrap: balance;
-}
-.essay-prose :global(h2)::before {
-  content: '§';
-  display: inline-block;
-  margin-right: 0.4em;
-  color: var(--accent-text);
-  font-style: normal;
-  font-family: var(--font-mono);
-  font-size: 0.6em;
-  vertical-align: 0.2em;
-  letter-spacing: 0;
 }
 .essay-prose :global(h2 i) { font-style: italic; color: var(--accent-text); }
 .essay-prose :global(h3) {

@@ -4,10 +4,14 @@
 // Cf docs/06-coding-standards.md §4 (nommage atomes/molécules)
 //
 // Usage :
-//   <Kicker>§ 01 · LEDE</Kicker>
-//   <Kicker tone="accent">§ FIG II</Kicker>
+//   <Kicker>01 · LEDE</Kicker>
+//   <Kicker tone="accent">FIG II</Kicker>
 //   <Kicker tone="dim">/feed.xml</Kicker>
 //   <Kicker as="span" class="extra-class">…</Kicker>
+//
+// Un « § » initial dans le contenu est retiré au rendu (S97, cf lib/sur-titre.ts).
+
+import { sansParagraphe } from '../../../lib/sur-titre';
 
 interface Props {
   /** Élément HTML rendu (`div` par défaut). */
@@ -45,7 +49,6 @@ const color = tone === 'accent' ? 'var(--accent-text)'
 const sizeCSS = size === 11 ? 'var(--text-kicker)' : `${size}px`;
 const lsCSS = letterSpacing === '.14em' ? 'var(--tracking-kicker)' : letterSpacing;
 const style = `font-family:var(--font-mono);font-size:${sizeCSS};letter-spacing:${lsCSS};text-transform:${textTransform};color:${color}`;
+const contenu = Astro.slots.has('default') ? sansParagraphe(await Astro.slots.render('default')) : '';
 ---
-<Tag class={`u-kicker ${extraClass}`.trim()} style={style}>
-  <slot />
-</Tag>
+<Tag class={`u-kicker ${extraClass}`.trim()} style={style} set:html={contenu} />

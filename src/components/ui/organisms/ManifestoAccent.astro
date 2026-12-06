@@ -19,7 +19,7 @@ const lang = langFromPath(Astro.url.pathname);
 
   <div class="wrap-wide" style="position:relative;z-index:1">
     <Kicker class="manifesto-accent-kicker">
-      § {lang === 'fr' ? 'Manifeste · Viewport 02' : 'Manifesto · Viewport 02'}
+      {lang === 'fr' ? 'Manifeste · Viewport 02' : 'Manifesto · Viewport 02'}
     </Kicker>
 
     <p id="manifesto-accent-anchor" class="manifesto-accent-text reveal u-serif">

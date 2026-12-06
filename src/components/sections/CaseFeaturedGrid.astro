@@ -61,7 +61,7 @@ const itemLabel = isFr ? data.item_label_fr ?? 'Cas' : data.item_label_en ?? 'Ca
     )}
     <div class="cas-grid reveal-stagger">
       <a href={featured.href} class="cas-card cas-card--featured">
-        <Kicker tone="muted" letterSpacing=".08em" class="cas-card-kicker">{`§ ${itemLabel} ${featured.caseNum} · ${featured.sector}${featured.duration ? ` · ${featured.duration}` : ''}`}</Kicker>
+        <Kicker tone="muted" letterSpacing=".08em" class="cas-card-kicker">{`${itemLabel} ${featured.caseNum} · ${featured.sector}${featured.duration ? ` · ${featured.duration}` : ''}`}</Kicker>
         <span class="cas-card-provenance">{provenanceLabel(featured.firstParty, featured.inProgress)}</span>
         <CardTitle class="cas-card-title">{featured.title}</CardTitle>
         <p class="cas-card-headline">{featured.headline}</p>
@@ -83,7 +83,7 @@ const itemLabel = isFr ? data.item_label_fr ?? 'Cas' : data.item_label_en ?? 'Ca
           <a href={c.href} class="cas-card cas-card--row">
             <span class="cas-card-index" aria-hidden="true">{c.caseNum}</span>
             <div class="cas-card-body">
-              <Kicker tone="muted" letterSpacing=".08em" class="cas-card-kicker">§ {c.sector}{c.duration ? ` · ${c.duration}` : ''}</Kicker>
+              <Kicker tone="muted" letterSpacing=".08em" class="cas-card-kicker">{c.sector}{c.duration ? ` · ${c.duration}` : ''}</Kicker>
               <span class="cas-card-provenance">{provenanceLabel(c.firstParty, c.inProgress)}</span>
               <CardTitle class="cas-card-title">{c.title}</CardTitle>
               <p class="cas-card-headline">{c.headline}</p>

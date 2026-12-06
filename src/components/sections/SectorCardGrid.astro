@@ -19,7 +19,7 @@ const ctaLabel = isFr ? data.cta_label_fr : data.cta_label_en;
   <div class="sectors-grid reveal-stagger">
     {data.sectors.map((s) => (
       <a href={s.href} class="sector-card">
-        <span class="sector-card-kicker">§ {isFr ? s.kicker_fr : s.kicker_en}</span>
+        <span class="sector-card-kicker">{isFr ? s.kicker_fr : s.kicker_en}</span>
         <h2 class="sector-card-title">{isFr ? s.title_fr : s.title_en}</h2>
         <p class="sector-card-pain">{isFr ? s.pain_fr : s.pain_en}</p>
         <span class="sector-card-cta">{ctaLabel}</span>

@@ -11,6 +11,7 @@
 
 import { resolveSectionRefs } from '../../lib/resolve-section-refs';
 import { loadSections } from '../../lib/lazy-section';
+import { retirerParagraphes } from '../../lib/sur-titre';
 import type { SectionData } from '@waimia/ds-kernel';
 import type { RelatedLinksData } from '../../lib/internal-mesh';
 import RelatedLinks from './RelatedLinks.astro';
@@ -21,7 +22,8 @@ interface Props {
 }
 
 const { sections, lang } = Astro.props;
-const resolved = await Promise.all(sections.map((s) => resolveSectionRefs(s, lang)));
+// S97 : « § » initial retiré de chaque texte de section (cf lib/sur-titre.ts).
+const resolved = (await Promise.all(sections.map((s) => resolveSectionRefs(s, lang)))).map(retirerParagraphes);
 // Chargement paresseux des seuls types rendus : leurs styles sont injectés dans le <head>
 // de CETTE page (cf lib/lazy-section.ts), au lieu d'une feuille commune aux 221 sections.
 const components = await loadSections(resolved.map((s) => s.type));

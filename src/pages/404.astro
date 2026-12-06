@@ -23,7 +23,7 @@ const lang = langFromPath(Astro.url.pathname);
 >
   <main class="err">
     <div class="wrap-wide err-wrap">
-      <Kicker class="err-code">{lang === 'fr' ? '§ Erreur 404 · page introuvable' : '§ Error 404 · not found'}</Kicker>
+      <Kicker class="err-code">{lang === 'fr' ? 'Erreur 404 · page introuvable' : 'Error 404 · not found'}</Kicker>
       <h1 class="err-h1 reveal-mask-up">
         {lang === 'fr' ? (<>Cette <i>page</i><br />n'existe pas (encore).</>) : (<>This <i>page</i><br />doesn't exist (yet).</>)}
       </h1>

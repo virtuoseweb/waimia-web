@@ -90,8 +90,8 @@ const hero: SectionByType<'hero-hub-masthead'> = {
   variant: 'hub',
   decoration: false,
   align: 'left',
-  kicker_fr: "§ Cas d'usage · ce que l'IA débloque concrètement",
-  kicker_en: '§ Use cases · what AI unblocks concretely',
+  kicker_fr: "Cas d'usage · ce que l'IA débloque concrètement",
+  kicker_en: 'Use cases · what AI unblocks concretely',
   h1_fr: '<span>Cas d\'usage <i>IA</i> en PME :</span><br/><span>le gain réel, pas une démo.</span>',
   h1_en: '<span><i>AI</i> use cases:</span><br/><span>real gain, not a demo.</span>',
   lede_fr: "Partez de votre blocage : administratif, données éparpillées, suivi commercial qui s'oublie. Ou de votre fonction : support, comptabilité, RH. Chaque page dit ce qu'on automatise en premier, dans quel ordre et où s'arrêter. Plus bas, nos réalisations, puis des cas menés par d'autres entreprises, sourcés et rangés à part.",
@@ -129,13 +129,13 @@ const bandsFor = (items: Card[], kicker: { fr: string; en: string }, background:
   }) satisfies SectionByType<'related-cards-band'>);
 
 const cardBands: SectionData[] = [
-  ...bandsFor(cards.filter((c) => !FUNCTION_HREFS.has(c.href)), { fr: '§ Par problème à résoudre', en: '§ By problem to solve' }, 'paper'),
-  ...bandsFor(cards.filter((c) => FUNCTION_HREFS.has(c.href)), { fr: "§ Par fonction de l'entreprise", en: '§ By business function' }, 'paper-2'),
+  ...bandsFor(cards.filter((c) => !FUNCTION_HREFS.has(c.href)), { fr: 'Par problème à résoudre', en: 'By problem to solve' }, 'paper'),
+  ...bandsFor(cards.filter((c) => FUNCTION_HREFS.has(c.href)), { fr: "Par fonction de l'entreprise", en: 'By business function' }, 'paper-2'),
 ];
 
 const waimiaWorkBands: SectionData[] = bandsFor(
   waimiaWork,
-  { fr: '§ Réalisations Waimia', en: '§ Waimia work' },
+  { fr: 'Réalisations Waimia', en: 'Waimia work' },
   'paper',
 );
 
@@ -143,8 +143,8 @@ const marketCases: SectionByType<'market-cases'> = {
   type: 'market-cases',
   background: 'paper-3',
   variant: 'digest',
-  kicker_fr: '§ Études de cas du marché',
-  kicker_en: '§ Market case studies',
+  kicker_fr: 'Études de cas du marché',
+  kicker_en: 'Market case studies',
   h2_fr: 'Études de cas du marché',
   h2_en: 'Market case studies',
   intro_fr: "Des déploiements réels, publiés par les entreprises elles-mêmes ou par les éditeurs de leurs outils, rangés par fonction : support, finance, RH. Le détail de ce qui a été automatisé et la citation exacte sont sur la page de chaque fonction.",

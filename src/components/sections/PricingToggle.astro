@@ -44,7 +44,7 @@ const toggleId = `pricing-toggle-${Math.random().toString(36).slice(2, 8)}`;
             <span class="pricing-toggle__badge">{isFr ? 'Recommandé' : 'Recommended'}</span>
           )}
           <header class="pricing-toggle__card-hd">
-            <span class="pricing-toggle__idx">§ {String(i + 1).padStart(2, '0')}</span>
+            <span class="pricing-toggle__idx">{String(i + 1).padStart(2, '0')}</span>
             <strong class="pricing-toggle__name">{isFr ? tier.name_fr : tier.name_en}</strong>
           </header>
           <div class="pricing-toggle__price">

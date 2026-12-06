@@ -1067,13 +1067,8 @@ a:not([class]):hover,
 .mega-col[data-need] li:last-child .mega-link:hover {
   border-bottom-color: var(--hairline);
 }
-.mega-link .arr {
-  flex: none;
-  color: var(--accent-text);
-  font-size: var(--text-small);
-}
-/* Pill « Offre phare » · aligné à droite de la ligne, n'altère ni la flèche
-   ni le label (flex baseline + margin-left auto). */
+/* Pill « Offre phare » · aligné à droite de la ligne, n'altère pas
+   le label (flex baseline + margin-left auto). */
 .mega-link .flag {
   flex: none;
   margin-left: auto;
