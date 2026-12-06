@@ -16262,7 +16262,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
       "index": 0,
-      "label": "Reporting et pilotage par la donnée, sans tableur refait à la main.",
+      "label": "Reporting PME et pilotage par la donnée, sans tableur refait à la main.",
       "background": "paper"
     },
     {
@@ -16298,7 +16298,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "integration-mistral-ai",
       "route": "/services/integration-mistral-ai",
       "index": 0,
-      "label": "Intégration de Mistral AI à vos outils métier",
+      "label": "Agence d'intégration Mistral AI pour vos outils métier",
       "background": "paper"
     },
     {

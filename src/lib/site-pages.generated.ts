@@ -1854,7 +1854,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Reporting et pilotage par la donnée, sans tableur refait à la main.",
+        "label": "Reporting PME et pilotage par la donnée, sans tableur refait à la main.",
         "background": "paper"
       },
       {
@@ -2356,7 +2356,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Intégration de Mistral AI à vos outils métier",
+        "label": "Agence d'intégration Mistral AI pour vos outils métier",
         "background": "paper"
       },
       {
