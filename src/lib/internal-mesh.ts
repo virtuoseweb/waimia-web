@@ -92,13 +92,16 @@ const PILLAR_GUIDE_SILO: Map<string, Topic> = new Map(
 /**
  * Cas client → service qu'il a réellement utilisé (pack du 6/12, chap. 7.4, tâche F2). Chaque paire
  * s'appuie sur le contenu du cas, cité ici. Lien dans les deux sens (étape 4 de buildGraph).
- * Brow.X → agent-support-client et Desangles → secteurs/batiment sont déjà liés par les anneaux.
+ * Desangles ↔ secteurs/batiment et les Carnets ↔ implantations/montpellier sont déjà liés dans le
+ * contenu, dans les deux sens.
  */
 const CASE_SERVICES: Record<string, string[]> = {
   // cases/amploi.json : « Amploi : site Astro, CRM HubSpot et skills Claude ».
   '/cas-clients/amploi': ['/formations/claude-code'],
   // cases/inbound-value.json : « Serveur MCP réalisé pour l'agence Inbound Value ».
   '/cas-clients/inbound-value': ['/services/agents-ia'],
+  // cases/brow-x-professionnel.json : « Brow.X : agent IA pour le SAV ».
+  '/cas-clients/brow-x-professionnel': ['/services/agent-support-client'],
 };
 /** Plafond du groupe « Tout le dossier » d'un guide pilier. */
 const DOSSIER_MAX = 12;
