@@ -13452,6 +13452,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/dust-vs-agent-sur-mesure",
+    "title": "Dust vs agent sur mesure : le comparatif pour une PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/dust-vs-agent-sur-mesure.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/etre-cite-par-perplexity",
     "title": "Être cité par Perplexity : ce que le moteur lit, ce que vous contrôlez",
     "group": "blog",
@@ -15137,6 +15146,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/cout-agent-ia-toujours-actif",
       "/blog/creer-agent-ia-claude",
       "/blog/dossier-competences-ia-esn",
+      "/blog/dust-vs-agent-sur-mesure",
       "/blog/etre-cite-par-perplexity",
       "/blog/expertise-cse-projet-ia",
       "/blog/facture-electronique-reception-pme",

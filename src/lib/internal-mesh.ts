@@ -178,6 +178,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/taches-a-automatiser-pme': { label_fr: "Guide : quelles tâches automatiser d'abord", label_en: 'Guide: which tasks to automate first', kind: 'guide', topics: ['automatisation', 'conseil'] },
   '/blog/agent-ia-gratuit': { label_fr: 'Agent IA gratuit : cinq outils pour essayer', label_en: 'Free AI agent: five tools to try', kind: 'article', topics: ['agents'] },
   '/blog/agent-ia-vs-automatisation-classique-2026': { label_fr: 'Agent IA ou automatisation : choisir étape par étape', label_en: 'AI agent or automation: choosing step by step', kind: 'article', topics: ['agents', 'automatisation'] },
+  '/blog/dust-vs-agent-sur-mesure': { label_fr: 'Dust ou agent sur mesure : que choisir en PME', label_en: 'Dust or a custom agent: what an SME should choose', kind: 'article', topics: ['agents'] },
   '/ressources/guides/agent-ia-definition': { label_fr: 'Agent IA : définition et limites', label_en: 'AI agent: definition and limits', kind: 'guide', topics: ['agents', 'automatisation'] },
   '/ressources/guides/llm-rag-dirigeant': { label_fr: 'LLM et RAG : définitions pour dirigeants', label_en: 'LLM and RAG: definitions for business owners', kind: 'guide', topics: ['agents', 'claude'] },
   '/blog/workflow-ia-exemples-pme': { label_fr: 'Workflow IA : cinq exemples concrets', label_en: 'AI workflow: five concrete examples', kind: 'article', topics: ['automatisation', 'agents'] },
