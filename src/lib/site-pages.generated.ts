@@ -11135,6 +11135,104 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+    "title": "Mode agent ChatGPT et agents Claude : ce qu'ils font vraiment en PME",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/mode-agent-chatgpt-agents-claude.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Mode agent ChatGPT et agents Claude : ce qu'ils font vraiment en PME",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "key-metric-grid",
+        "label": "Quatre repères sur les agents de ChatGPT et de Claude",
+        "variant": "accent",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "ChatGPT Work et Claude : qui fait quoi",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-callout",
+        "label": "#8",
+        "variant": "warn",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Que confier à un agent qui clique, et que lui refuser ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "Dans quel ordre essayer ces agents, en quatre étapes",
+        "background": "paper-2"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "Avant qu'un agent clique à votre place, écrivez ce qu'il peut faire : recevez le modèle de charte IA en PDF",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Mode agent ChatGPT et agents Claude : questions fréquentes",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Une tâche, des droits écrits, un journal : avant l'abonnement.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/n8n-auto-heberge-rgpd",
     "title": "n8n auto-hébergé ou cloud : que change le RGPD ?",
     "group": "ressources",
@@ -14578,6 +14676,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
+      "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
       "/ressources/guides/openclaw",

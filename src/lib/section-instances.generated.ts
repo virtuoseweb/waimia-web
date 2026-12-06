@@ -475,6 +475,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -5021,6 +5030,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -5434,6 +5452,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 2,
       "label": "#2",
       "variant": "info",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 8,
+      "label": "#8",
+      "variant": "warn",
       "background": "paper-2"
     },
     {
@@ -8247,6 +8275,51 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 9,
+      "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 11,
+      "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -10652,6 +10725,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 5,
+      "label": "ChatGPT Work et Claude : qui fait quoi",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -12588,6 +12671,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 15,
+      "label": "Mode agent ChatGPT et agents Claude : questions fréquentes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -14486,6 +14578,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 16,
+      "label": "Une tâche, des droits écrits, un journal : avant l'abonnement.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -16350,6 +16451,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 0,
+      "label": "Mode agent ChatGPT et agents Claude : ce qu'ils font vraiment en PME",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -17107,6 +17217,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 4,
+      "label": "Quatre repères sur les agents de ChatGPT et de Claude",
+      "variant": "accent",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-prix.json",
       "slug": "n8n-prix",
       "route": "/ressources/guides/n8n-prix",
@@ -17479,6 +17599,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/mistral-ai",
       "index": 13,
       "label": "Avant d'ouvrir Vibe à l'équipe, fixez ce qui n'y entre jamais : recevez le modèle de charte IA en PDF",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 13,
+      "label": "Avant qu'un agent clique à votre place, écrivez ce qu'il peut faire : recevez le modèle de charte IA en PDF",
       "background": "ink"
     },
     {
@@ -19187,6 +19316,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 12,
+      "label": "Dans quel ordre essayer ces agents, en quatre étapes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-prix.json",
       "slug": "n8n-prix",
       "route": "/ressources/guides/n8n-prix",
@@ -20755,6 +20893,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 14,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/n8n-auto-heberge-rgpd.json",
       "slug": "n8n-auto-heberge-rgpd",
       "route": "/ressources/guides/n8n-auto-heberge-rgpd",
@@ -21602,6 +21749,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "index": 10,
       "label": "Que peut-on conclure du relevé, et que faut-il s'interdire ?",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/mode-agent-chatgpt-agents-claude.json",
+      "slug": "mode-agent-chatgpt-agents-claude",
+      "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "index": 10,
+      "label": "Que confier à un agent qui clique, et que lui refuser ?",
       "background": "paper-2"
     },
     {
