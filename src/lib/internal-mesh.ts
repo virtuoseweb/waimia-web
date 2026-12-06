@@ -248,6 +248,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/connecter-claude-wordpress-shopify-mcp': { label_fr: 'Connecter Claude à WordPress et Shopify', label_en: 'Connecting Claude to WordPress and Shopify', kind: 'article', topics: ['claude', 'web'] },
   '/ressources/guides/claude-for-small-business': { label_fr: 'Claude for Small Business en France', label_en: 'Claude for Small Business in France', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/claude-desktop': { label_fr: 'Claude Desktop : installer et utiliser l\'application', label_en: 'Claude Desktop: install and use the app', kind: 'guide', topics: ['claude'] },
+  '/ressources/guides/claude-api': { label_fr: 'API Claude : clé, premier appel et prix', label_en: 'Claude API: key, first call and pricing', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/claude-cowork': { label_fr: 'Claude Cowork est désormais Claude', label_en: 'Claude Cowork is now Claude', kind: 'guide', topics: ['claude', 'conformite'] },
   '/ressources/guides/mcp-claude': { label_fr: 'Guide MCP : brancher Claude à vos outils', label_en: 'MCP guide: connecting Claude to your tools', kind: 'guide', topics: ['claude', 'agents'] },
   '/ressources/guides/claude-fonctionnalites-pme': { label_fr: 'Guide : fonctionnalités, offres et prix de Claude', label_en: 'Guide: Claude features, plans and pricing', kind: 'guide', topics: ['claude', 'conseil'] },
