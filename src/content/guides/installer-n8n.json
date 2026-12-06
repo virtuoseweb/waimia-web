@@ -1,0 +1,476 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Installer n8n avec Docker en une commande (2026)",
+  "title_en": "Install n8n with Docker in one command (2026)",
+  "description_fr": "Installer n8n avec Docker : la commande officielle, la machine qu'il faut, les réglages de sécurité, la mise à jour et quand choisir n8n Cloud.",
+  "description_en": "Install n8n with Docker: the official command, the machine you need, security settings, updates and when to choose n8n Cloud.",
+  "slug": "installer-n8n",
+  "publishedAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-06",
+  "category": "automatisation",
+  "tags": [
+    "n8n",
+    "docker",
+    "installation",
+    "auto-hebergement",
+    "automatisation",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "Documentation n8n, Host n8n, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, One-line setup, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Install using Docker Compose, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Install with Docker, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-with-docker",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Install with npm, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/install-with-npm",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Production requirements, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, v3.0 breaking changes, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/changelog/v30-breaking-changes",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Security checklist for production, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/security-checklist",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Set up SSL, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/security/set-up-ssl",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Set a custom encryption key, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/configuration-examples/set-a-custom-encryption-key",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Set the timezone, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/configure-n8n/basic-configuration/configuration-examples/set-the-timezone",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Back up and restore, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/backup-and-restore",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Update n8n, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/host-n8n/keep-n8n-running/update-n8n",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Choose how to use n8n, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/choose-how-to-use-n8n",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, Try free then choose a plan, lu le 6 décembre 2026",
+      "url": "https://docs.n8n.io/deploy/use-n8n-cloud/start-your-free-trial",
+      "type": "enterprise"
+    },
+    {
+      "name": "n8n sur GitHub, script get-n8n.sh, lu le 6 décembre 2026",
+      "url": "https://github.com/n8n-io/n8n/blob/master/docker/get-n8n.sh",
+      "type": "enterprise"
+    },
+    {
+      "name": "n8n sur GitHub, fichier get-n8n-compose.yml, lu le 6 décembre 2026",
+      "url": "https://github.com/n8n-io/n8n/blob/master/docker/get-n8n-compose.yml",
+      "type": "enterprise"
+    },
+    {
+      "name": "n8n sur GitHub, version n8n@3.4.4, 4 décembre 2026",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.4",
+      "type": "enterprise",
+      "publishedAt": "2026-12-04"
+    },
+    {
+      "name": "Documentation Docker, Get Docker, lu le 6 décembre 2026",
+      "url": "https://docs.docker.com/get-started/get-docker/",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Comment installer n8n sur Windows ?",
+      "a": "Passez par WSL : installez Docker Desktop avec l'intégration WSL2, ouvrez un terminal WSL et lancez curl -fsSL https://get.n8n.io | sh. Le script ne tourne ni dans l'invite de commandes ni dans PowerShell."
+    },
+    {
+      "q": "Faut-il Docker pour installer n8n ?",
+      "a": "Oui. Depuis n8n 3.0, n8n n'est distribué que par Docker : la commande en une ligne, Docker Compose ou Helm sur Kubernetes. Le paquet npm reste sur la dernière version 2.x et demande Node.js entre 20.19 et 24.x. Avec Docker, l'image contient la bonne version de Node.js."
+    },
+    {
+      "q": "Quelle machine pour faire tourner n8n avec Docker ?",
+      "a": "Au moins 4 Go de RAM et 2 vCPU d'après la page Docker Compose de n8n, parce que le bac à sable de n8n Assistant utilise Docker dans Docker. Pour la production, n8n recommande un hôte Linux 64 bits."
+    },
+    {
+      "q": "Comment mettre à jour n8n installé avec Docker ?",
+      "a": "Relancez la commande avec l'option --upgrade : elle change les numéros de version du fichier .env, télécharge les images et redémarre, sans toucher à vos données. Sauvegardez avant, et visez une mise à jour par mois au moins."
+    },
+    {
+      "q": "n8n est-il gratuit en auto-hébergé ?",
+      "a": "L'édition Community est gratuite et couvre presque toutes les fonctions, d'après la documentation de n8n. Le coût réel vient du serveur et du temps de maintenance."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "How do I install n8n on Windows?",
+      "a": "Go through WSL: install Docker Desktop with the WSL2 integration, open a WSL terminal and run curl -fsSL https://get.n8n.io | sh. The script runs in neither Command Prompt nor PowerShell."
+    },
+    {
+      "q": "Do I need Docker to install n8n?",
+      "a": "Yes. Since n8n 3.0, n8n is only distributed through Docker: the one-line command, Docker Compose or Helm on Kubernetes. The npm package stays on the last 2.x release and requires Node.js between 20.19 and 24.x. With Docker, the image contains the right Node.js version."
+    },
+    {
+      "q": "What machine do I need to run n8n with Docker?",
+      "a": "At least 4 GB of RAM and 2 vCPUs according to n8n's Docker Compose page, because the n8n Assistant sandbox uses Docker in Docker. For production, n8n recommends a 64-bit Linux host."
+    },
+    {
+      "q": "How do I update n8n installed with Docker?",
+      "a": "Run the command again with the --upgrade option: it changes the version numbers in the .env file, pulls the images and restarts, without touching your data. Back up first, and aim for at least one update a month."
+    },
+    {
+      "q": "Is self-hosted n8n free?",
+      "a": "The Community edition is free and covers almost every feature, according to n8n's documentation. The real cost is the server and the maintenance time."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Installer n8n",
+      "kicker_en": "§ Guide · Install n8n",
+      "h1_fr": "Installer n8n avec Docker : <i class=\"acc\">une commande, puis les réglages</i>",
+      "h1_en": "Install n8n with Docker: <i class=\"acc\">one command, then the settings</i>",
+      "lede_fr": "Pour installer n8n, installez Docker puis lancez une seule commande, curl -fsSL https://get.n8n.io | sh : elle crée la configuration et démarre n8n, accessible sur http://localhost:5678. C'est la méthode que n8n met en avant en décembre 2026 ; npm n'installe plus que la version 2.x.",
+      "lede_en": "To install n8n, install Docker, then run a single command, curl -fsSL https://get.n8n.io | sh: it creates the configuration and starts n8n, reachable at http://localhost:5678. It is the method n8n puts first in December 2026; npm now only installs version 2.x.",
+      "badges": [
+        {
+          "label_fr": "Documentation officielle de n8n",
+          "label_en": "Official n8n documentation"
+        },
+        {
+          "label_fr": "État au 6 décembre 2026",
+          "label_en": "As of 6 December 2026"
+        },
+        {
+          "label_fr": "n8n 3.4.4 stable",
+          "label_en": "n8n 3.4.4 stable"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Le RGPD en auto-hébergement",
+        "label_en": "GDPR when self-hosting",
+        "href": "/ressources/guides/n8n-auto-heberge-rgpd",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "6 décembre 2026",
+      "updatedDate": "6 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Quelle est la commande pour installer n8n ?",
+      "question_en": "What is the command to install n8n?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Installez Docker, puis lancez curl -fsSL https://get.n8n.io | sh. Le script vérifie Docker, crée un dossier n8n, génère les secrets, télécharge les images et démarre n8n sur le port 5678. Prévoyez au moins 4 Go de RAM et 2 vCPU, sur une machine qui ne fait que ça. Telle quelle, cette installation convient pour essayer n8n ; pour la production, n8n demande PostgreSQL, un proxy avec certificat et une sauvegarde.",
+      "answer_en": "Install Docker, then run curl -fsSL https://get.n8n.io | sh. The script checks Docker, creates an n8n folder, generates the secrets, downloads the images and starts n8n on port 5678. Plan for at least 4 GB of RAM and 2 vCPUs, on a machine that does nothing else. As it stands, this installation suits trying n8n out; for production, n8n asks for PostgreSQL, a proxy with a certificate and a backup."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Que faut-il avant d'installer n8n ?</h2><p><a href=\"/blog/n8n-c-est-quoi\">n8n</a> est un outil d'automatisation de workflows, qu'on installe chez soi ou qu'on loue hébergé.</p><p>Selon n8n, l'auto-hébergement s'adresse à des utilisateurs expérimentés, parce qu'une erreur peut coûter des données, ouvrir une faille ou provoquer une panne. Si gérer un serveur n'est pas votre métier, n8n recommande n8n Cloud, et je suis d'accord avec lui. Sinon, il vous faut trois choses.</p><ul><li>Docker avec le plugin Compose v2 : Docker Desktop sur Mac, Windows et Linux, ou Docker Engine sur un serveur Linux sans interface graphique. La commande exige ce plugin et non l'ancien binaire <code>docker-compose</code>.</li><li>Linux, macOS ou, sous Windows, WSL avec l'intégration WSL2 de Docker Desktop. L'invite de commandes et PowerShell ne comprennent pas le script.</li><li>Au moins 4 Go de RAM et 2 vCPU. C'est le minimum de la page Docker Compose de n8n pour cette pile.</li></ul>",
+      "html_en": "<h2>What do you need before installing n8n?</h2><p><a href=\"/blog/n8n-c-est-quoi\">n8n</a> is a workflow automation tool that you either install yourself or rent hosted.</p><p>According to n8n, self-hosting is for experienced users, because a mistake can cost you data, open a security hole or cause downtime. If running a server is not your trade, n8n recommends n8n Cloud, and I agree with it. Otherwise, you need three things.</p><ul><li>Docker with the Compose v2 plugin: Docker Desktop on Mac, Windows and Linux, or Docker Engine on a Linux server without a graphical interface. The command requires that plugin, not the old <code>docker-compose</code> binary.</li><li>Linux, macOS or, on Windows, WSL with Docker Desktop's WSL2 integration. Command Prompt and PowerShell cannot run the script.</li><li>At least 4 GB of RAM and 2 vCPUs. That is the minimum on n8n's Docker Compose page for this stack.</li></ul>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Installer n8n avec Docker : la commande en une ligne</h2><p>Ouvrez un terminal et lancez la commande que n8n met en tête de sa documentation d'hébergement.</p><pre><code>curl -fsSL https://get.n8n.io | sh</code></pre><p>Le script vérifie que Docker tourne, crée un dossier <code>n8n</code> dans le répertoire courant, écrit la configuration avec des secrets uniques, télécharge n8n et le démarre. Relancé, il ne change rien si n8n est déjà là. Le premier démarrage prend un moment. Le script n'affiche l'adresse qu'une fois l'instance prête.</p><p>Sur votre poste, ouvrez alors <code>http://localhost:5678</code> et créez tout de suite le compte propriétaire. D'après la documentation de sauvegarde de n8n, la première personne qui termine cet écran devient propriétaire. Sur un serveur, le fichier Compose publie le port 5678 dès le démarrage, et cet écran serait joignable par n'importe qui. Filtrez ce port au pare-feu avant de lancer le script, puis passez par le proxy décrit plus bas, car n8n demande de ne pas exposer son processus directement à Internet.</p><p>Je lis toujours un script avant de l'exécuter sur un serveur, et n8n explique comment.</p><pre><code>curl -fsSL https://get.n8n.io -o get-n8n.sh\nless get-n8n.sh   # review it\nsh get-n8n.sh</code></pre><p>Pour arrêter n8n puis le relancer, depuis le dossier où vous avez lancé le script. N'ajoutez jamais <code>-v</code> à la première commande, car elle supprime les données.</p><pre><code>docker compose -f ./n8n/compose.yml down\ndocker compose -f ./n8n/compose.yml up -d</code></pre>",
+      "html_en": "<h2>Install n8n with Docker: the one-line command</h2><p>Open a terminal and run the command n8n puts at the top of its hosting documentation.</p><pre><code>curl -fsSL https://get.n8n.io | sh</code></pre><p>The script checks that Docker is running, creates an <code>n8n</code> folder in the current directory, writes the configuration with unique secrets, downloads n8n and starts it. Run again, it changes nothing if n8n is already there. The first start takes a while: the script only prints the address once the instance is ready.</p><p>On your workstation, open <code>http://localhost:5678</code> and create the owner account right away: according to n8n's backup documentation, the first person to complete that screen becomes the owner. On a server, the Compose file publishes port 5678 as soon as it starts, and that screen would be reachable by anyone. Filter that port at the firewall before running the script, then go through the proxy described below: n8n asks you not to expose its process directly to the Internet.</p><p>I always read a script before running it on a server, and n8n explains how.</p><pre><code>curl -fsSL https://get.n8n.io -o get-n8n.sh\nless get-n8n.sh   # review it\nsh get-n8n.sh</code></pre><p>To stop n8n and start it again, from the folder where you ran the script. Never add <code>-v</code> to the first command: it deletes the data.</p><pre><code>docker compose -f ./n8n/compose.yml down\ndocker compose -f ./n8n/compose.yml up -d</code></pre>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>n8n Docker : ce que cette commande installe vraiment</h2><p>Le script ne lance pas qu'un conteneur n8n. Il écrit un fichier Compose qui démarre plusieurs services, et il faut savoir lesquels avant de brancher la machine sur Internet.</p>",
+      "html_en": "<h2>n8n Docker: what this command really installs</h2><p>The script does not just start an n8n container. It writes a Compose file that starts several services, and you need to know which ones before connecting the machine to the Internet.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ La pile installée",
+      "kicker_en": "§ The installed stack",
+      "heading_fr": "Les services démarrés par la commande en une ligne",
+      "heading_en": "The services started by the one-line command",
+      "caption_fr": "Source : documentation n8n (One-line setup, Install using Docker Compose) et fichier get-n8n-compose.yml, état au 6 décembre 2026.",
+      "caption_en": "Source: n8n documentation (One-line setup, Install using Docker Compose) and the get-n8n-compose.yml file, as of 6 December 2026.",
+      "columns_fr": [
+        "Service",
+        "Rôle"
+      ],
+      "columns_en": [
+        "Service",
+        "Role"
+      ],
+      "rows_fr": [
+        [
+          "n8n",
+          "L'éditeur de workflows, sur le port 5678. Les données vont dans SQLite, un simple fichier, dans un volume Docker."
+        ],
+        [
+          "runners",
+          "Exécute le code des nœuds Code (JavaScript et Python) dans un conteneur séparé."
+        ],
+        [
+          "sandbox-certs et sandbox-api",
+          "sandbox-certs génère les certificats, une seule fois. sandbox-api pilote le bac à sable de n8n Assistant."
+        ],
+        [
+          "sandbox-runner-1",
+          "Crée et fait tourner les bacs à sable. Conteneur privilégié, Docker dans Docker."
+        ],
+        [
+          "searxng",
+          "Moteur de recherche web interne, utilisé par n8n Assistant."
+        ]
+      ],
+      "rows_en": [
+        [
+          "n8n",
+          "The workflow editor, on port 5678. Data goes into SQLite, a plain file, in a Docker volume."
+        ],
+        [
+          "runners",
+          "Runs the code of Code nodes (JavaScript and Python) in a separate container."
+        ],
+        [
+          "sandbox-certs and sandbox-api",
+          "sandbox-certs generates the certificates, once. sandbox-api drives the n8n Assistant sandbox."
+        ],
+        [
+          "sandbox-runner-1",
+          "Creates and runs the sandboxes. Privileged container, Docker in Docker."
+        ],
+        [
+          "searxng",
+          "Internal web search engine, used by n8n Assistant."
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<p>n8n Assistant, l'assistant d'intelligence artificielle qui construit et corrige des workflows depuis un chat, reste éteint tant que vous n'ajoutez pas la clé d'un fournisseur de modèle, mais les services qui le portent démarrent toujours.</p><p>Le conteneur à surveiller est <code>sandbox-runner-1</code>. Il tourne en mode privilégié, avec Docker dans Docker, ce qui isole mal, et n8n le traite comme l'équivalent de root sur la machine hôte. Son bac à sable est prévu pour le développement et les tests, pas pour la production, et n8n demande une machine ou une VM dédiée, sans autre service dessus, et de ne jamais l'exposer. Seul le port 5678 est fait pour être joignable de l'extérieur, derrière un proxy dès que l'instance sert vraiment.</p><p>Je prends une machine virtuelle qui ne fait que ça. Pour une instance d'équipe, n8n recommande PostgreSQL plutôt que SQLite, et sa page Docker Compose décrit l'ajout d'un service <code>postgres</code>.</p>",
+      "html_en": "<p>n8n Assistant, the artificial intelligence assistant that builds and fixes workflows from a chat, stays off until you add a model provider key, but the services behind it always start.</p><p>The container to watch is <code>sandbox-runner-1</code>. It runs privileged, with Docker in Docker, which isolates poorly: n8n treats it as the equivalent of root on the host machine. Its sandbox is meant for development and testing, not production: n8n asks for a dedicated machine or VM with no other service on it, and never to expose it. Only port 5678 is meant to be reachable from outside, behind a proxy once the instance is used for real.</p><p>I use a virtual machine that does nothing else. For a team instance, n8n recommends PostgreSQL rather than SQLite, and its Docker Compose page describes how to add a <code>postgres</code> service.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Et la commande docker run, qu'en reste-t-il ?</h2><p>C'est celle qu'on trouve partout pour « n8n docker ». n8n la documente encore, mais sa page affiche en tête que son contenu est obsolète et renvoie vers Docker Compose. Mettez votre fuseau horaire à la place de <code>YOUR_TIMEZONE</code>.</p><pre><code>docker volume create n8n_data\ndocker run -it --rm \\\n --name n8n \\\n -p 5678:5678 \\\n -e GENERIC_TIMEZONE=\"&lt;YOUR_TIMEZONE&gt;\" \\\n -e TZ=\"&lt;YOUR_TIMEZONE&gt;\" \\\n -e N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true \\\n -v n8n_data:/home/node/.n8n \\\n n8nio/n8n</code></pre><p>Elle ouvre le port 5678 et garde vos données dans un volume <code>n8n_data</code>. Faute de version précisée, Docker tire l'étiquette <code>latest</code>, qui pointe vers la version 3 depuis le 1er décembre 2026, d'après <a href=\"/blog/n8n-3-stable-migration\">notre article sur la sortie de n8n 3</a>. Je la réserve à un essai rapide sur un poste de travail.</p>",
+      "html_en": "<h2>And the docker run command, what is left of it?</h2><p>It is the one you find everywhere for \"n8n docker\". n8n still documents it, but its page states at the top that the content is outdated and points to Docker Compose. Put your timezone in place of <code>YOUR_TIMEZONE</code>.</p><pre><code>docker volume create n8n_data\ndocker run -it --rm \\\n --name n8n \\\n -p 5678:5678 \\\n -e GENERIC_TIMEZONE=\"&lt;YOUR_TIMEZONE&gt;\" \\\n -e TZ=\"&lt;YOUR_TIMEZONE&gt;\" \\\n -e N8N_ENFORCE_SETTINGS_FILE_PERMISSIONS=true \\\n -v n8n_data:/home/node/.n8n \\\n n8nio/n8n</code></pre><p>It opens port 5678 and keeps your data in an <code>n8n_data</code> volume. With no version specified, Docker pulls the <code>latest</code> tag, which has pointed to version 3 since 1 December 2026, according to <a href=\"/blog/n8n-3-stable-migration\">our article on the n8n 3 release</a>. I keep it for a quick test on a workstation.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>npm ne fournit plus la dernière version de n8n</h2><p>Les commandes <code>npx n8n</code> et <code>npm install n8n -g</code> figurent toujours dans la documentation, mais n8n 3.0 et les versions suivantes ne sont plus publiées sur npm, où le paquet reste sur la dernière 2.x. Il demande Node.js entre 20.19 et 24.x, et n8n Assistant n'y est pas disponible. Pour n8n 3, il faut passer par Docker, avec la commande en une ligne, Docker Compose ou Helm.</p><p>Si vous tournez déjà avec npm, votre installation continue de fonctionner pour l'instant, mais n8n demande de passer à une installation par Docker avant la 3.0.</p>",
+      "html_en": "<h2>npm no longer delivers the latest n8n</h2><p>The <code>npx n8n</code> and <code>npm install n8n -g</code> commands are still in the documentation, but n8n 3.0 and later are no longer published on npm: the package stays on the last 2.x release. It requires Node.js between 20.19 and 24.x, and n8n Assistant is not available with it. For n8n 3, you have to go through Docker, with the one-line command, Docker Compose or Helm.</p><p>If you already run on npm, your installation keeps working for now, but n8n asks you to move to a Docker-based installation before 3.0.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Les réglages à poser avant d'ouvrir n8n aux autres</h2><p>L'installation ne vous protège de rien d'elle-même. Cinq réglages couvrent l'essentiel, d'après la liste de contrôle de sécurité de n8n et ses pages de configuration.</p><ul><li>Le fuseau horaire. Par défaut c'est America/New_York, et le nœud Schedule s'en sert pour décider de l'heure de lancement. Ajoutez <code>GENERIC_TIMEZONE=Europe/Paris</code> au fichier <code>./n8n/.env</code>, puis relancez avec <code>docker compose -f ./n8n/compose.yml up -d</code>.</li><li>Les comptes. Le premier est le propriétaire de l'instance, et n8n conseille de ne pas s'en servir au quotidien, de donner à chacun les droits minimaux et de retirer les comptes inactifs. Les webhooks qui reçoivent des données de l'extérieur doivent exiger une authentification, et l'API publique se désactive si personne ne l'utilise.</li><li>La clé de chiffrement. n8n chiffre vos identifiants avec une clé créée au premier lancement, rangée dans le dossier <code>.n8n</code>, donc ici dans le volume <code>n8n-data</code>. Sans elle, les identifiants enregistrés sont perdus. Gardez-en une copie hors du serveur, et ne la changez jamais sur une base existante, sinon n8n refuse de démarrer.</li><li>La sauvegarde. Elle contient le dossier <code>.n8n</code> et, avec PostgreSQL, la base. Avec SQLite, arrêtez n8n avant de copier, sinon la copie peut être incohérente.</li><li>HTTPS et pare-feu. Ne laissez pas n8n en face d'Internet sans proxy. n8n recommande un proxy inverse (Traefik, NGINX) qui termine le TLS et renouvelle les certificats. Réglez ensuite <code>N8N_WEBHOOK_URL</code> sur l'adresse https publique et <code>N8N_PROXY_HOPS=1</code>. Sans cela, n8n affiche des adresses de webhook en http, et ceux déjà enregistrés chez des services externes cessent de marcher. Avant la 2.30.0, la variable s'appelle <code>WEBHOOK_URL</code>.</li></ul><p>Les journaux d'exécution, la télémétrie et les durées de conservation relèvent du RGPD. Ils sont traités dans le guide <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">n8n auto-hébergé ou cloud : que change le RGPD ?</a></p>",
+      "html_en": "<h2>The settings to apply before opening n8n to others</h2><p>The installation protects you from nothing by itself. Five settings cover the essentials, according to n8n's security checklist and its configuration pages.</p><ul><li>The timezone. The default is America/New_York, and the Schedule node uses it to decide when to start. Add <code>GENERIC_TIMEZONE=Europe/Paris</code> to the <code>./n8n/.env</code> file, then restart with <code>docker compose -f ./n8n/compose.yml up -d</code>.</li><li>The accounts. The first one is the instance owner: n8n advises not using it for daily work, giving everyone minimal rights and removing inactive accounts. Webhooks that receive data from outside must require authentication, and the public API is turned off if nobody uses it.</li><li>The encryption key. n8n encrypts your credentials with a key created at first launch, stored in the <code>.n8n</code> folder, so here in the <code>n8n-data</code> volume. Without it, saved credentials are lost. Keep a copy off the server, and never change it on an existing database: n8n would refuse to start.</li><li>The backup. It contains the <code>.n8n</code> folder and, with PostgreSQL, the database. With SQLite, stop n8n before copying, or the copy may be inconsistent.</li><li>HTTPS and firewall. Do not leave n8n facing the Internet without a proxy. n8n recommends a reverse proxy (Traefik, NGINX) that terminates TLS and renews certificates. Then set <code>N8N_WEBHOOK_URL</code> to the public https address and <code>N8N_PROXY_HOPS=1</code>: without that, n8n shows http webhook addresses, and the ones already registered with external services stop working. Before 2.30.0, the variable is called <code>WEBHOOK_URL</code>.</li></ul><p>Execution logs, telemetry and retention periods fall under the GDPR. They are covered in the guide <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">self-hosted or cloud n8n: what does the GDPR change?</a></p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Comment mettre à jour n8n ?</h2><p>n8n sort une version mineure presque chaque semaine. Sa documentation conseille de mettre à jour souvent, au moins une fois par mois, de lire les notes de version pour repérer les changements qui cassent la compatibilité, et de faire une sauvegarde complète avant. Au 6 décembre 2026, la version stable est la 3.4.4.</p><p>Avec la commande en une ligne, une seule suffit.</p><pre><code>curl -fsSL https://get.n8n.io | sh -s -- --upgrade</code></pre><p>Elle modifie deux lignes du fichier <code>.env</code>, <code>N8N_VERSION</code> et <code>N8N_SANDBOX_VERSION</code>, télécharge les images et redémarre, sans toucher à vos données ni à vos secrets. Visez un numéro de version précis, jamais <code>latest</code> ni <code>stable</code>.</p><p>Pour un fichier Compose géré à la main, n8n documente ces commandes, à lancer dans le dossier du fichier.</p><pre><code>cd &lt;/path/to/your/compose/file/directory&gt;\ndocker compose pull\ndocker compose down\ndocker compose up -d</code></pre><p>Si vous gérez à la main le fichier généré par le script, l'image y suit <code>N8N_VERSION</code>. Changez ce numéro dans le <code>.env</code> avant le <code>pull</code>, sinon rien de nouveau ne descend.</p>",
+      "html_en": "<h2>How do you update n8n?</h2><p>n8n ships a minor version almost every week. Its documentation advises updating often, at least once a month, reading the release notes to spot breaking changes, and taking a full backup first. On 6 December 2026, the stable version is 3.4.4.</p><p>With the one-line command, a single one is enough.</p><pre><code>curl -fsSL https://get.n8n.io | sh -s -- --upgrade</code></pre><p>It edits two lines of the <code>.env</code> file, <code>N8N_VERSION</code> and <code>N8N_SANDBOX_VERSION</code>, pulls the images and restarts, without touching your data or your secrets. Aim for a precise version number, never <code>latest</code> or <code>stable</code>.</p><p>For a Compose file you manage by hand, n8n documents these commands, to run in the folder holding the file.</p><pre><code>cd &lt;/path/to/your/compose/file/directory&gt;\ndocker compose pull\ndocker compose down\ndocker compose up -d</code></pre><p>If you manage the file the script generates by hand, the image there follows <code>N8N_VERSION</code>. Change that number in the <code>.env</code> before the <code>pull</code>, otherwise nothing new comes down.</p>"
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper-2",
+      "kicker_fr": "§ Choisir",
+      "kicker_en": "§ Choosing",
+      "title_fr": "Installer n8n soi-même ou prendre n8n Cloud",
+      "title_en": "Installing n8n yourself or taking n8n Cloud",
+      "aside_fr": "Ces critères reprennent le tableau de choix de n8n, avec mon avis.",
+      "aside_en": "These criteria follow n8n's own choice table, with my view.",
+      "use_title_fr": "Installez n8n vous-même si",
+      "use_title_en": "Install n8n yourself if",
+      "use_items_fr": [
+        "Vous voulez garder la main sur le déploiement et la configuration",
+        "Vous voulez utiliser gratuitement l'édition Community, qui offre presque toutes les fonctions",
+        "Quelqu'un sait tenir un serveur : sauvegardes, mises à jour, certificats",
+        "Votre cas d'usage demande une configuration sur mesure"
+      ],
+      "use_items_en": [
+        "You want to keep control of deployment and configuration",
+        "You want to use the Community edition for free, which offers almost every feature",
+        "Someone knows how to run a server: backups, updates, certificates",
+        "Your use case needs a custom configuration"
+      ],
+      "avoid_title_fr": "Prenez n8n Cloud si",
+      "avoid_title_en": "Take n8n Cloud if",
+      "avoid_items_fr": [
+        "Vous voulez démarrer tout de suite, sans rien installer",
+        "Personne n'a l'expertise technique pour gérer un serveur",
+        "Vous ne voulez pas gérer l'infrastructure : n8n s'occupe de l'hébergement, des mises à jour et de la montée en charge",
+        "Vous voulez essayer d'abord : l'essai dure 14 jours, avec les fonctions de l'offre Pro et une limite de 1 000 exécutions"
+      ],
+      "avoid_items_en": [
+        "You want to start right away, without installing anything",
+        "Nobody has the technical expertise to run a server",
+        "You do not want to manage infrastructure: n8n handles hosting, updates and scaling",
+        "You want to try first: the trial lasts 14 days, with Pro plan features and a limit of 1,000 executions"
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Que coûte l'une ou l'autre voie ?</h2><p>L'édition Community auto-hébergée n'a pas de licence à payer, mais le serveur, les mises à jour et le temps d'administration se paient autrement : le détail chiffré est dans le guide sur le <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a>. L'essai de n8n Cloud est un bon moyen de décider avant d'installer quoi que ce soit.</p><p>Si personne chez vous ne veut tenir ce serveur, la conception, l'hébergement et la supervision de vos workflows sont le travail de notre service d'<a href=\"/services/automatisation-n8n\">automatisation n8n</a>.</p>",
+      "html_en": "<h2>What does each route cost?</h2><p>The self-hosted Community edition has no licence to pay for, but the server, the updates and the admin time are paid for in other ways: the figures are in the guide on <a href=\"/ressources/guides/n8n-prix\">n8n pricing</a>. The n8n Cloud trial is a good way to decide before installing anything.</p><p>If nobody on your side wants to run that server, designing, hosting and supervising your workflows is the job of our <a href=\"/services/automatisation-n8n\">n8n automation</a> service.</p>"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "n8n auto-hébergé et RGPD",
+          "title_en": "Self-hosted n8n and the GDPR",
+          "lead_fr": "Où sont les données, comment purger les journaux, quel hébergeur choisir.",
+          "lead_en": "Where the data lives, how to purge logs, which host to choose.",
+          "href": "/ressources/guides/n8n-auto-heberge-rgpd"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "n8n prix",
+          "title_en": "n8n pricing",
+          "lead_fr": "Les offres Cloud, la licence auto-hébergée et le coût complet pour une PME.",
+          "lead_en": "Cloud plans, the self-hosted licence and the full cost for an SMB.",
+          "href": "/ressources/guides/n8n-prix"
+        },
+        {
+          "kicker_fr": "Article",
+          "kicker_en": "Article",
+          "title_fr": "n8n 3 passe en version stable",
+          "title_en": "n8n 3 becomes the stable version",
+          "lead_fr": "Migrer maintenant ou rester en 2.x, et comment vérifier votre instance.",
+          "lead_en": "Migrate now or stay on 2.x, and how to check your instance.",
+          "href": "/blog/n8n-3-stable-migration"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Installer n8n : questions fréquentes",
+      "h2_en": "Installing n8n: frequently asked questions",
+      "items": [
+        {
+          "q_fr": "Comment installer n8n sur Windows ?",
+          "q_en": "How do I install n8n on Windows?",
+          "a_fr": "Passez par WSL : installez Docker Desktop avec l'intégration WSL2, ouvrez un terminal WSL et lancez curl -fsSL https://get.n8n.io | sh. Le script ne tourne ni dans l'invite de commandes ni dans PowerShell.",
+          "a_en": "Go through WSL: install Docker Desktop with the WSL2 integration, open a WSL terminal and run curl -fsSL https://get.n8n.io | sh. The script runs in neither Command Prompt nor PowerShell."
+        },
+        {
+          "q_fr": "Faut-il Docker pour installer n8n ?",
+          "q_en": "Do I need Docker to install n8n?",
+          "a_fr": "Oui. Depuis n8n 3.0, n8n n'est distribué que par Docker : la commande en une ligne, Docker Compose ou Helm sur Kubernetes. Le paquet npm reste sur la dernière version 2.x et demande Node.js entre 20.19 et 24.x. Avec Docker, l'image contient la bonne version de Node.js.",
+          "a_en": "Yes. Since n8n 3.0, n8n is only distributed through Docker: the one-line command, Docker Compose or Helm on Kubernetes. The npm package stays on the last 2.x release and requires Node.js between 20.19 and 24.x. With Docker, the image contains the right Node.js version."
+        },
+        {
+          "q_fr": "Quelle machine pour faire tourner n8n avec Docker ?",
+          "q_en": "What machine do I need to run n8n with Docker?",
+          "a_fr": "Au moins 4 Go de RAM et 2 vCPU d'après la page Docker Compose de n8n, parce que le bac à sable de n8n Assistant utilise Docker dans Docker. Pour la production, n8n recommande un hôte Linux 64 bits.",
+          "a_en": "At least 4 GB of RAM and 2 vCPUs according to n8n's Docker Compose page, because the n8n Assistant sandbox uses Docker in Docker. For production, n8n recommends a 64-bit Linux host."
+        },
+        {
+          "q_fr": "Comment mettre à jour n8n installé avec Docker ?",
+          "q_en": "How do I update n8n installed with Docker?",
+          "a_fr": "Relancez la commande avec l'option --upgrade : elle change les numéros de version du fichier .env, télécharge les images et redémarre, sans toucher à vos données. Sauvegardez avant, et visez une mise à jour par mois au moins.",
+          "a_en": "Run the command again with the --upgrade option: it changes the version numbers in the .env file, pulls the images and restarts, without touching your data. Back up first, and aim for at least one update a month."
+        },
+        {
+          "q_fr": "n8n est-il gratuit en auto-hébergé ?",
+          "q_en": "Is self-hosted n8n free?",
+          "a_fr": "L'édition Community est gratuite et couvre presque toutes les fonctions, d'après la documentation de n8n. Le coût réel vient du serveur et du temps de maintenance.",
+          "a_en": "The Community edition is free and covers almost every feature, according to n8n's documentation. The real cost is the server and the maintenance time."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Installer n8n",
+      "kicker_en": "§ Install n8n",
+      "h2_fr": "Installer n8n est la partie facile. Le tenir sécurisé et à jour est le vrai travail.",
+      "h2_en": "Installing n8n is the easy part. Keeping it secure and up to date is the real work.",
+      "subtitle_fr": "L'audit de 45 minutes est gratuit. On regarde ce que vous voulez automatiser, et on vous dit si n8n Cloud, votre propre serveur ou un hébergement géré vous convient le mieux.",
+      "subtitle_en": "The 45-minute audit is free. We look at what you want to automate, and tell you whether n8n Cloud, your own server or managed hosting suits you best.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Comment se passe l'audit",
+          "label_en": "How the audit works",
+          "href": "/audit-ia-pme",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
