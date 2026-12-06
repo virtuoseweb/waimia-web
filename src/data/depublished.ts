@@ -78,6 +78,11 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // `_index.astro` (src/pages/secteurs, src/pages/demonstrations) pour sortir du routing.
   '/secteurs': '/services',
   '/demonstrations': '/services',
+  // Fusion dans le guide ChatGPT dots (S46, 6 décembre 2026) : les deux billets se faisaient
+  // concurrence avec le guide sur les mêmes requêtes (« chatgpt dots », « chatgpt dots france »,
+  // « chatgpt dots europe »). Faits et sources versés dans le guide ; fichiers de contenu conservés.
+  '/blog/chatgpt-dots-depuis-le-lancement': '/ressources/guides/chatgpt-dots',
+  '/blog/chatgpt-dots-europe-disponibilite': '/ressources/guides/chatgpt-dots',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */
