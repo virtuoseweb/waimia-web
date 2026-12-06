@@ -127,34 +127,42 @@ Source : annexe L, L.4 (A09). Contrôle d'existence sur `origin/main` (chemin co
 | # | Page | État |
 |---|---|---|
 | 1 | `guides/prix-claude` | bloquée : D24 (hub prix) |
-| 2 | `guides/claude-desktop` | PR [#240](https://github.com/virtuoseweb/waimia-web/pull/240) ; CTA bas 567 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
-| 3 | `guides/claude-api` | PR [#241](https://github.com/virtuoseweb/waimia-web/pull/241) ; CTA bas 545 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
+| 2 | `guides/claude-desktop` | PR [#240](https://github.com/virtuoseweb/waimia-web/pull/240) ; CTA bas 567 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI relancée |
+| 3 | `guides/claude-api` | PR [#241](https://github.com/virtuoseweb/waimia-web/pull/241) ; CTA bas 545 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI relancée |
 | 4 | `services/developpement-sur-mesure` | bloquée, question à Simon : quelle offre la page vend-elle (périmètre, délais, fourchette de prix à inscrire dans `src/data/pricing.ts`), et quels projets livrés peut-elle citer ? |
 | 5 | `formations/ia-entreprise` | bloquée, question à Simon : programme, durée, format, prix et financement (OPCO, Qualiopi ?) de cette formation |
 | 6 | `services/agent-vocal-ia` | bloquée, question à Simon : Waimia vend-il des agents vocaux, avec quel outil, quel prix et quelle preuve ? |
-| 7 | `guides/installer-claude-code` | PR [#242](https://github.com/virtuoseweb/waimia-web/pull/242) ; commandes recoupées avec code.claude.com/docs/en/setup.md ; débordement de 383 px trouvé puis corrigé (règle `pre` étendue à `editorial-prose`) ; lien depuis `claude-code-entreprise` ; CTA bas 591 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
+| 7 | `guides/installer-claude-code` | PR [#242](https://github.com/virtuoseweb/waimia-web/pull/242) ; commandes recoupées avec code.claude.com/docs/en/setup.md ; débordement de 383 px trouvé puis corrigé (règle `pre` étendue à `editorial-prose`) ; lien depuis `claude-code-entreprise` ; CTA bas 591 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI relancée |
 | 8 | `services/erp-crm-sur-mesure` | bloquée : dépend de 4 ; à distinguer de `comparatifs/crm-sur-mesure-vs-crm-du-marche` (requête « crm sur mesure » au calendrier, W42) |
 | 9 | `formations/agents-ia` | bloquée : dépend de 5 |
-| 10 | `blog/agent-ia-gratuit` | PR [#243](https://github.com/virtuoseweb/waimia-web/pull/243) ; faits recoupés (claude.com/pricing, conditions grand public Anthropic Europe, n8n.io/pricing) ; CTA bas 686 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 |
-| 11 | `guides/installer-n8n` | en rédaction (`feat/l4-installer-n8n`) |
+| 10 | `blog/agent-ia-gratuit` | PR [#243](https://github.com/virtuoseweb/waimia-web/pull/243) ; faits recoupés (claude.com/pricing, conditions grand public Anthropic Europe, n8n.io/pricing) ; CTA bas 686 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; CI en cours ; fusion après #236, dans l'ordre #240 à #243 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI relancée |
+| 11 | `guides/installer-n8n` | PR [#245](https://github.com/virtuoseweb/waimia-web/pull/245) ; faits recoupés sur docs.n8n.io (installation en une ligne, 3.0 hors npm) ; preuve sur build servi `WAIMIA_INTERNAL_TOOLS=0` : requête OUI dans title, H1, 1er paragraphe ; GF-1 OK, CTA bas 592 px ; 21 étapes du CI à 0 ; CI en cours |
 | 12 | `ressources/templates-n8n` + 10 modèles | bloquée : dépend de 11 et demande un nouveau gabarit programmatique (tâche dédiée DS, AGENTS.md) |
 | 13 | `outils/calendrier-sorties-claude` | bloquée : dépend de 1 (D24) |
 | 14 | `outils/prix-llm-pme` | bloquée : dépend de 1 (D24) |
-| 15 | `guides/automatisation-comptable` | rédigé et commité (`feat/l4-automatisation-comptable`, 019f3bc6) ; calendrier et « aucune sanction en 2026 » recoupés (communiqué n° 980, Service-Public A18953) ; build de preuve groupé avec 11 |
+| 15 | `guides/automatisation-comptable` | PR [#244](https://github.com/virtuoseweb/waimia-web/pull/244) ; calendrier et « aucune sanction en 2026 » recoupés (communiqué n° 980, Service-Public A18953) ; preuve sur build servi : requête OUI ×3 ; GF-1 OK, CTA bas 613 px ; 21 étapes du CI à 0 ; CI en cours |
 | 16 | `blog/remplacer-excel-par-une-application` | bloquée : dépend de 4 |
 | 17 | `ressources/exemples-landing-pages` | bloquée, question à Simon : quelles landing pages réelles (clients ou Waimia) peut-on montrer, avec leur accord ? |
 | 18 | `secteurs/juridique` | bloquée : D5 |
 | 19 | `secteurs/rh-recrutement` | bloquée : D5 |
 | 20 | `secteurs/immobilier` | bloquée : D5 |
-| 21 | `blog/meilleure-ia-pour-coder` | en rédaction (`feat/l4-meilleure-ia-pour-coder`) |
-| 22 | `blog/ia-pour-powerpoint-entreprise` | en rédaction (`feat/l4-ia-pour-powerpoint-entreprise`) |
-| 23 | `blog/claude-cowork-vs-claude-code` | à faire, sourçable |
+| 21 | `blog/meilleure-ia-pour-coder` | rédigé et commité (`feat/l4-meilleure-ia-pour-coder`, d76920c3) ; Cursor devenu Grok Build (annonce du 30/11/2026) et fin de Gemini CLI pour les comptes personnels (18/06/2026) recoupés ; hero en dessin ; build de preuve à venir |
+| 22 | `blog/ia-pour-powerpoint-entreprise` | rédigé et commité (`feat/l4-ia-pour-powerpoint-entreprise`, 4ee40848) ; add-in Claude pour PowerPoint et bascule Microsoft du 9/12/2026 recoupés ; Gamma écarté (403) ; hero en dessin ; build de preuve à venir |
+| 23 | `blog/claude-cowork-vs-claude-code` | en rédaction (`feat/l4-claude-cowork-vs-claude-code`) |
 | 24 | `blog/dust-vs-agent-sur-mesure` | à faire, sourçable (pages publiques de Dust) |
 | 25 | `blog/limova-avis-alternative` | à faire après les autres : comparatif d'un concurrent nommé, chaque affirmation renvoie à sa page publique |
 | 26 | `blog/automatiser-veille-claude-n8n` | à faire, sourçable |
 | 27 | Claude en panne (test de 3 mois, chap. 25.4) | bloquée, question à Simon : lancer ce test de 3 mois (page utilitaire « is claude down », source de statut status.claude.com) ? |
 
 Cadence de L.4 : 3 publications par semaine. Les PR de création s'ouvrent dans l'ordre, la fusion suit le registre.
+
+### Pages en production à corriger, trouvées pendant les créations L.4 (6/12)
+
+| Page | Constat sourcé | Échéance |
+|---|---|---|
+| `comparatifs/claude-code-vs-cursor` | Cursor est devenu Grok Build le 30/11/2026 ; `cursor.com/pricing` redirige (308) vers `grok.com/pricing` ; les offres Cursor citées sont fermées aux nouveaux clients | déjà fausse |
+| `blog/claude-microsoft-copilot-pme` | écrit « coupé par défaut » ; learn.microsoft.com (copilot-anthropic-apps) : au 9/12/2026, Claude activé pour tous les utilisateurs des tenants sans choix, déjà actif par défaut pour les tenants UE créés après le 25/03/2026 | 9/12/2026 |
+| `blog/relance-factures-impayees-automatique-pme` | cite l'article L441-10 « en vigueur jusqu'au 1er janvier 2027 » : texte à relire sur Légifrance (403 en curl) | 1/1/2027 |
 
 ## Mesures de clôture à porter (avis du 6/12)
 
