@@ -77,9 +77,12 @@ Pages écartées (raison) :
 | S90 silo S9 | PR #220 ; 9 → 12 sur 16 |
 | S90 silo S10 | PR #221 ; 11 → 12 sur 28 |
 | S90 silo S6 | PR #218 ; 7 → 8 sur 9 |
-| S90 silo S8 | PR #219 ; 9 → 12 sur 30 |
+| S90 silo S8 | PR #219 ; 9 → 12 sur 30 ; fusion pas avant le 14/12 (title de `site-web-ia`, `updatedAt` 23/11, règle des 3 semaines) |
 | S90 silo T | écarté : cibles S45 surtout des restes d'import OPSC ; à reprendre avec S70 et les pages secteurs |
-| S90 `docs/seo/keywords.json` d'accord avec la table | Simon a tranché le 6/12 : PR dédiée selon `22-keywords-alignement-s45.md` |
+| S90 `docs/seo/keywords.json` d'accord avec la table | PR #224 (6 cibles, 36 requêtes) ; Simon a tranché le 6/12 : PR dédiée selon `22-keywords-alignement-s45.md` |
+| S11, S73 | déjà en PR #207 |
+| S12, A7 (paramètres de suivi du formulaire) | écartées : annexe M, M.5 lecture 3 « On garde les paramètres » ; décision du 15/10/2026 rappelée dans `ContactConversion.astro`, qui lit déjà le fragment |
+| S13 surveillance de robots.txt | PR #225 : contrôle quotidien (navigateur et Googlebot), l'échec du workflow `robots-watch` est l'alerte ; production conforme le 6/12 |
 | S76, S79, S80, S81, S82, S104, S75, S63 | à faire |
 | S65, S66, S67, S71 (maillage) | à faire |
 | S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
