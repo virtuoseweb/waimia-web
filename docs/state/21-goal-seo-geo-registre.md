@@ -70,7 +70,7 @@ Pages écartées (raison) :
 |---|---|
 | S90 silo S4 | PR #214 ; pages complètes 35 → 44 sur 63 |
 | S90 silo S2 | PR #215 ; 19 → 25 sur 31 |
-| S90 silo S3 | PR #216 ; 17 → 22 sur 32 ; question à Simon : qui porte « agence automatisation ia » (`systemes-operationnels-ia` ou `automatisations`) |
+| S90 silo S3 | PR #216 ; 17 → 22 sur 32 ; Simon a tranché le 6/12 : `services/automatisations` porte « agence automatisation ia » (tâche à part, après `keywords.json`) |
 | S90 silo S1 | PR #222 ; 6 → 11 sur 28 ; title et méta de l'accueil après la fusion de #213 |
 | S90 silo S7 | PR #223 ; 8 → 10 sur 13 |
 | S90 silo S5 | PR #217 ; 7 → 10 sur 13 |
@@ -79,11 +79,11 @@ Pages écartées (raison) :
 | S90 silo S6 | PR #218 ; 7 → 8 sur 9 |
 | S90 silo S8 | PR #219 ; 9 → 12 sur 30 |
 | S90 silo T | écarté : cibles S45 surtout des restes d'import OPSC ; à reprendre avec S70 et les pages secteurs |
-| S90 `docs/seo/keywords.json` d'accord avec la table | proposition dans `22-keywords-alignement-s45.md` ; pas d'édition (fichier de la routine), décision de Simon |
+| S90 `docs/seo/keywords.json` d'accord avec la table | Simon a tranché le 6/12 : PR dédiée selon `22-keywords-alignement-s45.md` |
 | S76, S79, S80, S81, S82, S104, S75, S63 | à faire |
 | S65, S66, S67, S71 (maillage) | à faire |
 | S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
 | S41 hub prix | bloquée par D24 |
 | S68 | bloquée par D25 |
 | S69 | bloquée par D26 |
-| S72 et créations L.4 | hors de ce goal (goal n° 2 proposé) |
+| S72 et créations L.4 | dans ce goal depuis le 6/12 (arbitrage de Simon), après S49 |
