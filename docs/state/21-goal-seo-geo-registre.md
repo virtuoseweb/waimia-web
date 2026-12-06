@@ -130,7 +130,7 @@ Pages écartées (raison) :
 | O4 études de cas au gabarit G4 | **bloquée** : le hero `hero-case-study` n'a pas de CTA (critère de livraison non atteignable sans tâche DS, voir F2), et O4 suit O1 (gabarits de `page-recipes.json`). Question à Simon : Ouvres-tu la tâche DS « CTA dans hero-case-study » (question groupée sur les CTA de hero) ? |
 | S68 | bloquée par D25. Question à Simon : quelle page porte « agence GEO », `services/referencement-ia` ou `services/seo-geo-contenu` ? |
 | S69 | bloquée par D26 non tranchée. Question à Simon : tranches-tu D26 telle que posée dans le pack du 6/12 ? |
-| S72 et créations L.4 | dans ce goal depuis le 6/12 (arbitrage de Simon), après S49 |
+| S72 et créations L.4 | dans ce goal depuis le 6/12 (arbitrage de Simon), après S49 ; une ligne par création dans `24-tri-R2.tsv` (L4-01 à L4-27) et dans R3 |
 | Preuves du 6/12, nuit | Build de production servi au head de chaque PR, GF-1 à 390×844 sur les pages touchées, mesure S90 (requête S45 dans title, H1 et 100 premiers mots après le H1). Détail dans `24-tri-R2.tsv`. |
 | J8 `/formations/chatgpt` | **livrée** : CI verte sur 4a3055ca ([#230](https://github.com/virtuoseweb/waimia-web/pull/230)) ; « formation chatgpt entreprise » dans title, H1 et premier paragraphe ; CTA 523 px, 0 débordement, 0 erreur JS. |
 | D6 titles des formations | **bloquée** : n8n et chatgpt dans [#230](https://github.com/virtuoseweb/waimia-web/pull/230) (CTA 409 et 523 px), claude dans #228 (fusionnée) ; claude-code pas avant le 7/12 (3 semaines). Question à Simon : fusionnes-tu #230 ? |
@@ -172,7 +172,7 @@ Source : annexe L, L.4 (A09). Contrôle d'existence sur `origin/main` (chemin co
 
 | # | Page | État |
 |---|---|---|
-| 1 | `guides/prix-claude` | **livrée** : D24 validé le 6/12 ; le hub est porté par `guides/claude-fonctionnalites-pme`, sans nouvelle URL : PR [#253](https://github.com/virtuoseweb/waimia-web/pull/253) (voir S41) |
+| 1 | `guides/prix-claude` | en PR (CI verte sur 7ee7f64b, preuve du build seul de #253 en cours) : D24 validé le 6/12 ; le hub est porté par `guides/claude-fonctionnalites-pme`, sans nouvelle URL : PR [#253](https://github.com/virtuoseweb/waimia-web/pull/253) (voir S41) |
 | 2 | `guides/claude-desktop` | PR [#240](https://github.com/virtuoseweb/waimia-web/pull/240) ; CTA bas 567 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI verte sur le dernier head `38ae3f48` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
 | 3 | `guides/claude-api` | PR [#241](https://github.com/virtuoseweb/waimia-web/pull/241) ; CTA bas 545 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI verte sur le dernier head `4946ca83` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
 | 4 | `services/developpement-sur-mesure` | bloquée, question à Simon : quelle offre la page vend-elle (périmètre, délais, fourchette de prix à inscrire dans `src/data/pricing.ts`), et quels projets livrés peut-elle citer ? |
