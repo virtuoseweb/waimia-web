@@ -10,7 +10,7 @@
 
 ### `about-story-split`
 
-> Récit fondateur en deux colonnes : texte narratif de mission à gauche, timeline de jalons datés à droite. Raconte l’histoire de la marque sans verbiage.
+> Récit fondateur en deux colonnes : texte narratif de mission à gauche, timeline de jalons datés à droite. Raconte l’histoire de la marque sans verbiage.
 > AboutStorySplit · src/components/sections/AboutStorySplit.astro · marketing/about-sections
 > status : stable · tags : about, mission, split, story, timeline
 
@@ -43,7 +43,7 @@
 
 ### `announcement-banner`
 
-> Bandeau d’annonce/promo fin : badge optionnel, texte court et lien, bouton de fermeture optionnel (dismissible), variantes accent, encre ou paper-2.
+> Bandeau d’annonce/promo fin : badge optionnel, texte court et lien, bouton de fermeture optionnel (dismissible), variantes accent, encre ou paper-2.
 > AnnouncementBanner · src/components/sections/AnnouncementBanner.astro · marketing/banner-sections
 > status : stable · tags : alert, announcement, banner, dismissible, promo, strip
 
@@ -76,7 +76,7 @@
 
 ### `breadcrumb-bar`
 
-> Fil d'Ariane « classic » : barre de navigation standard (ol mono uppercase, séparateurs /), posée sous le header fixe. Modèle sobre de la catégorie breadcrumb, à côté du modèle éditorial masthead-bar. 100% DS-driven.
+> Fil d'Ariane « classic » : barre de navigation standard (ol mono uppercase, séparateurs /), posée sous le header fixe. Modèle sobre de la catégorie breadcrumb, à côté du modèle éditorial masthead-bar. 100% DS-driven.
 > BreadcrumbBar · src/components/sections/BreadcrumbBar.astro · marketing/breadcrumb-sections
 > status : stable · tags : breadcrumb, chrome, classic, navigation
 
@@ -92,7 +92,7 @@
 
 ### `masthead-bar`
 
-> Bande de chrome haut : fil d'Ariane intégré au masthead éditorial (méta lieu, édition, statut), posée sous le header fixe et au-dessus du hero. Composant autonome, universel (home incluse). Variante paper et ink.
+> Bande de chrome haut : fil d'Ariane intégré au masthead éditorial (méta lieu, édition, statut), posée sous le header fixe et au-dessus du hero. Composant autonome, universel (home incluse). Variante paper et ink.
 > MastheadBar · src/components/sections/MastheadBar.astro · marketing/breadcrumb-sections
 > status : stable · tags : breadcrumb, chrome, editorial, masthead
 
@@ -155,7 +155,7 @@
 
 ### `comparison-pricing-callout`
 
-> Bloc « pourquoi nous » en trois colonnes de propositions de valeur, terminé par un CTA et une mention. Sert de pont entre les features et la page tarifaire.
+> Bloc « pourquoi nous » en trois colonnes de propositions de valeur, terminé par un CTA et une mention. Sert de pont entre les features et la page tarifaire.
 > ComparisonPricingCallout · src/components/sections/ComparisonPricingCallout.astro · marketing/comparison-sections
 > status : stable · tags : bridge, callout, comparison, pricing, value-prop
 
@@ -202,21 +202,21 @@
 | `h2_fr` | string | oui |  |  |
 | `rows` | array | oui |  | min:2 |
 
-**Tokens** : `--accent` `--accent-rgb` `--accent-text` `--dur-fast` `--ease-out` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--ink` `--leading-body` `--leading-h3` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--space-1` `--space-2` `--space-3` `--space-4` `--space-5` `--spacing-block` `--text-body` `--text-h2` `--text-h3` `--text-small` `--tracking-mono`
+**Tokens** : `--accent` `--accent-rgb` `--accent-text` `--dur-fast` `--ease-out` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--ink` `--leading-body` `--leading-h3` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--space-1` `--space-2` `--space-3` `--space-4` `--space-5` `--spacing-block` `--text-body` `--text-h2` `--text-h3` `--text-kicker` `--text-small` `--tracking-mono`
 
 **Classes scoped** : .comparison-table .comparison-table__bool .comparison-table__bool--no .comparison-table__bool--yes .comparison-table__cell .comparison-table__feature .comparison-table__wrap .pcm .pcm__body .pcm__btn .pcm__cell .pcm__cell--featured .pcm__col-feature .pcm__col-plan .pcm__col-plan--featured .pcm__feature .pcm__feature-label .pcm__glyph .pcm__glyph--no .pcm__glyph--yes .pcm__group .pcm__plan-cta .pcm__plan-name .pcm__plan-note .pcm__plan-price .pcm__row .pcm__scroll .pcm__table .pcm__value .sr-only
 
 **Tailwind** : sr-only
 
-**Dette hardcode** : 11 valeur(s) — -1px, .14em, 100%, 180px, 1px, 200px, 2px, 40%
+**Dette hardcode** : 13 valeur(s) — -1px, .14em, 100%, 180px, 1px, 200px, 2px, 40%
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-rgb --accent-text. Typographie : --font-mono --font-sans. Dette : 11 litteral(s) hardcode(s) (-1px, .14em, 100%).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-rgb --accent-text. Typographie : --font-mono --font-sans. Dette : 13 litteral(s) hardcode(s) (-1px, .14em, 100%).
 
 ---
 
 ### `department-stack`
 
-> Stack outils en table éditoriale : en-tête eyebrow et titre display, aside Callout, EditorialTable catégorie/outil/rôle.
+> Stack outils en table éditoriale : en-tête eyebrow et titre display, aside Callout, EditorialTable catégorie/outil/rôle.
 > EditorialTableBlock · src/components/sections/EditorialTableBlock.astro · marketing/comparison-sections
 > status : stable · tags : editorial, solutions, stack, table, tools
 
@@ -237,9 +237,9 @@
 | `h2_fr` | string | oui |  |  |
 | `rows` | array | oui |  | min:1 max:12 |
 
-**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--gut` `--hairline` `--ink` `--leading-h1` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-md` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-6` `--space-8` `--space-9` `--text-h1`
+**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--gut` `--hairline` `--ink` `--leading-h2` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-md` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-6` `--space-8` `--space-9` `--text-h2`
 
-**Classes scoped** : .astro .callout .ed-table .ed-table-block .ed-table-block-h2 .ed-table-block-kicker .ed-table-caption .ed-table-editorial .ed-table-figure .ed-table-td .ed-table-th .ed-table-tr .eyebrow .section-eyebrow .sol-aside .sol-sec .sol-sec-hd .sol-sec-paper .sol-stack-grid .sol-tools .tech-aside .tech-models-table-wrap .tech-sec .tech-sec-hd .tech-sec-paper .wrap
+**Classes scoped** : .astro .callout .ed-table .ed-table-block .ed-table-block-h2 .ed-table-block-kicker .ed-table-caption .ed-table-editorial .ed-table-figure .ed-table-td .ed-table-th .ed-table-tr .eyebrow .md .section-eyebrow .sol-aside .sol-sec .sol-sec-hd .sol-sec-paper .sol-stack-grid .sol-tools .tech-aside .tech-models-table-wrap .tech-sec .tech-sec-hd .tech-sec-paper .wrap
 
 **Tailwind** : col-12 col-aside col-prose
 
@@ -251,7 +251,7 @@
 
 ### `editorial-table-block`
 
-> Comparateur éditorial : en-tête kicker mono et titre display, puis tableau EditorialTable bilingue (colonnes, lignes, caption).
+> Comparateur éditorial : en-tête kicker mono et titre display, puis tableau EditorialTable bilingue (colonnes, lignes, caption).
 > EditorialTableBlock · src/components/sections/EditorialTableBlock.astro · marketing/comparison-sections
 > status : stable · tags : comparator, comparison, editorial, rows, table
 
@@ -272,9 +272,9 @@
 | `rows_fr` | array | oui |  | min:2 max:6 |
 | `variant` | enum | non | editorial | default | compact | editorial |
 
-**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--gut` `--hairline` `--ink` `--leading-h1` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-md` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-6` `--space-8` `--space-9` `--text-h1`
+**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--gut` `--hairline` `--ink` `--leading-h2` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-md` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-6` `--space-8` `--space-9` `--text-h2`
 
-**Classes scoped** : .astro .callout .ed-table .ed-table-block .ed-table-block-h2 .ed-table-block-kicker .ed-table-caption .ed-table-editorial .ed-table-figure .ed-table-td .ed-table-th .ed-table-tr .eyebrow .section-eyebrow .sol-aside .sol-sec .sol-sec-hd .sol-sec-paper .sol-stack-grid .sol-tools .tech-aside .tech-models-table-wrap .tech-sec .tech-sec-hd .tech-sec-paper .wrap
+**Classes scoped** : .astro .callout .ed-table .ed-table-block .ed-table-block-h2 .ed-table-block-kicker .ed-table-caption .ed-table-editorial .ed-table-figure .ed-table-td .ed-table-th .ed-table-tr .eyebrow .md .section-eyebrow .sol-aside .sol-sec .sol-sec-hd .sol-sec-paper .sol-stack-grid .sol-tools .tech-aside .tech-models-table-wrap .tech-sec .tech-sec-hd .tech-sec-paper .wrap
 
 **Tailwind** : col-12 col-aside col-prose
 
@@ -286,7 +286,7 @@
 
 ### `fit-columns`
 
-> Section de qualification fit/no-fit sur fond ink : kicker, titre display, intro callout et deux colonnes Oui/Non d items.
+> Section de qualification fit/no-fit sur fond ink : kicker, titre display, intro callout et deux colonnes Oui/Non d items.
 > FitColumnsSection · src/components/sections/FitColumnsSection.astro · marketing/comparison-sections
 > status : stable · tags : fit, ink, qualification, two-columns, yes-no
 
@@ -341,9 +341,9 @@
 | `title_en` | string | oui |  |  |
 | `title_fr` | string | oui |  |  |
 
-**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--gut` `--hairline` `--ink` `--leading-h1` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-md` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-6` `--space-8` `--space-9` `--text-h1`
+**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--gut` `--hairline` `--ink` `--leading-h2` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-md` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-6` `--space-8` `--space-9` `--text-h2`
 
-**Classes scoped** : .astro .callout .ed-table .ed-table-block .ed-table-block-h2 .ed-table-block-kicker .ed-table-caption .ed-table-editorial .ed-table-figure .ed-table-td .ed-table-th .ed-table-tr .eyebrow .section-eyebrow .sol-aside .sol-sec .sol-sec-hd .sol-sec-paper .sol-stack-grid .sol-tools .tech-aside .tech-models-table-wrap .tech-sec .tech-sec-hd .tech-sec-paper .wrap
+**Classes scoped** : .astro .callout .ed-table .ed-table-block .ed-table-block-h2 .ed-table-block-kicker .ed-table-caption .ed-table-editorial .ed-table-figure .ed-table-td .ed-table-th .ed-table-tr .eyebrow .md .section-eyebrow .sol-aside .sol-sec .sol-sec-hd .sol-sec-paper .sol-stack-grid .sol-tools .tech-aside .tech-models-table-wrap .tech-sec .tech-sec-hd .tech-sec-paper .wrap
 
 **Tailwind** : col-12 col-aside col-prose
 
@@ -379,19 +379,19 @@
 | `use_title_en` | string | oui |  |  |
 | `use_title_fr` | string | oui |  |  |
 
-**Tokens** : `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--gut` `--hairline` `--ink` `--leading-h1` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--space-2` `--space-4` `--space-6` `--space-9` `--text-glyph` `--text-h1` `--text-h3`
+**Tokens** : `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-h2` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--space-2` `--space-4` `--space-6` `--space-9` `--text-glyph` `--text-h2` `--text-h3`
 
-**Classes scoped** : .astro .tech-aside .tech-sec .tech-sec-hd .tech-when-col--avoid .tech-when-col--use .tech-when-dual .tech-when-kicker .tech-when-list .tech-when-list--avoid .tech-when-list--use .wrap
+**Classes scoped** : .astro .tech-aside .tech-sec .tech-sec-hd .tech-when-col--avoid .tech-when-col--use .tech-when-dual .tech-when-kicker .tech-when-list .tech-when-list--avoid .tech-when-list--use
 
-**Dette hardcode** : 7 valeur(s) — -0.018em, 1240px, 18px, 1px, 20px, 480px, 800px
+**Dette hardcode** : 6 valeur(s) — -0.018em, 18px, 1px, 20px, 480px, 800px
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-6. Couleur : --accent-text --ink --muted. Typographie : --font-mono --font-sans. Dette : 7 litteral(s) hardcode(s) (-0.018em, 1240px, 18px).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-6. Couleur : --accent-text --ink --muted. Typographie : --font-mono --font-sans. Dette : 6 litteral(s) hardcode(s) (-0.018em, 18px, 1px).
 
 ---
 
 ### `versus-competitors`
 
-> Comparatif « nous vs alternatives » avec colonne « nous » mise en avant, lignes de critères groupées et cellules check / cross / partiel. Distinct de la matrice tarifaire interne.
+> Comparatif « nous vs alternatives » avec colonne « nous » mise en avant, lignes de critères groupées et cellules check / cross / partiel. Distinct de la matrice tarifaire interne.
 > VersusCompetitors · src/components/sections/VersusCompetitors.astro · marketing/comparison-sections
 > status : stable · tags : comparison, competitors, highlight, table, versus
 
@@ -484,7 +484,7 @@
 
 ### `contact-form`
 
-> Section contact avec formulaire (nom, email, message) et colonne coordonnées, action vers /api/contact, bilingue.
+> Section contact avec formulaire (nom, email, téléphone, message) et colonne coordonnées, action vers /api/contact, bilingue.
 > ContactForm · src/components/sections/ContactForm.astro · marketing/contact-sections
 > status : stable · tags : contact, email, form, lead, message, name
 
@@ -526,7 +526,7 @@
 
 ### `article-grid`
 
-> Grille de cartes d’articles/blog : image optionnelle, tag, titre, date, temps de lecture, extrait, auteur et lien, en 2 ou 3 colonnes. Le classique éditorial B2B.
+> Grille de cartes d’articles/blog : image optionnelle, tag, titre, date, temps de lecture, extrait, auteur et lien, en 2 ou 3 colonnes. Le classique éditorial B2B.
 > ArticleGrid · src/components/sections/ArticleGrid.astro · marketing/content-listing-sections
 > status : stable · tags : articles, blog, cards, editorial, grid, listing
 
@@ -558,7 +558,7 @@
 
 ### `publications-panel`
 
-> Panneau publications d’un profil : entete + callout manifeste + liste de publications + index de ressources recentes + lien « tout voir ».
+> Panneau publications d’un profil : entete + callout manifeste + liste de publications + index de ressources recentes + lien « tout voir ».
 > PublicationsPanel · src/sections/publications-panel/Component.astro · marketing/content-listing-sections
 > status : stable · tags : author, byline, eeat, index, manifesto, publications, resources
 
@@ -593,7 +593,7 @@
 
 ### `resource-card-grid`
 
-> Grille de ressources téléchargeables : type (livre blanc, cookbook, outil), titre, description, format, badge gated et CTA, en 2 ou 3 colonnes.
+> Grille de ressources téléchargeables : type (livre blanc, cookbook, outil), titre, description, format, badge gated et CTA, en 2 ou 3 colonnes.
 > ResourceCardGrid · src/components/sections/ResourceCardGrid.astro · marketing/content-listing-sections
 > status : stable · tags : cards, cta, downloads, grid, lead-magnet, resources
 
@@ -623,7 +623,7 @@
 
 ### `sector-card-grid`
 
-> Grille de hubs sectoriels en cartes cliquables : ICP en kicker, secteur, douleur en une phrase et CTA, en 3 colonnes sur fond hairline.
+> Grille de hubs sectoriels en cartes cliquables : ICP en kicker, secteur, douleur en une phrase et CTA, en 3 colonnes sur fond hairline.
 > SectorCardGrid · src/sections/sector-card-grid/Component.astro · marketing/content-listing-sections
 > status : stable · tags : cards, grid, hub, industries, navigation, sectors
 
@@ -673,7 +673,7 @@
 
 ### `definition-extract`
 
-> Bloc GEO « format extractible » : kicker mono, gros statement serif avec le terme défini en accent, rangée de pills, puis un bandeau de specs mono. Sobre, fond paper, pensé pour la citation par les moteurs génératifs.
+> Bloc GEO « format extractible » : kicker mono, gros statement serif avec le terme défini en accent, rangée de pills, puis un bandeau de specs mono. Sobre, fond paper, pensé pour la citation par les moteurs génératifs.
 > DefinitionExtract · src/components/sections/DefinitionExtract.astro · marketing/content-sections
 > status : stable · tags : answer, definition, eeat, extractible, geo
 
@@ -700,7 +700,7 @@
 
 ### `direct-answer`
 
-> Bloc GEO « réponse directe » en tête de page : reformule une question implicite, définit éventuellement une entité, puis délivre une réponse directe de 2 à 4 phrases en colonne de lecture. Sobre, éditorial, fond alterné.
+> Bloc GEO « réponse directe » en tête de page : reformule une question implicite, définit éventuellement une entité, puis délivre une réponse directe de 2 à 4 phrases en colonne de lecture. Sobre, éditorial, fond alterné.
 > DirectAnswer · src/components/sections/DirectAnswer.astro · marketing/content-sections
 > status : stable · tags : answer, content, definition, direct-answer, geo
 
@@ -728,7 +728,7 @@
 
 ### `editorial-callout`
 
-> Encadré éditorial composant l'atome Callout (info, citation, note, avertissement, manifeste) : hairline accent, citation source optionnelle, tailles et alignements. Pour ponctuer une prose.
+> Encadré éditorial composant l'atome Callout (info, citation, note, avertissement, manifeste) : hairline accent, citation source optionnelle, tailles et alignements. Pour ponctuer une prose.
 > EditorialCallout · src/components/sections/EditorialCallout.astro · marketing/content-sections
 > status : stable · tags : aside, callout, content, editorial, note, quote
 
@@ -753,7 +753,7 @@
 
 ### `editorial-dingbat-rule`
 
-> Séparateur ornemental éditorial composant l'atome Dingbat (fleuron, asterisme, fin d'article, règle) : transition entre chapitres avec légendes optionnelles au-dessus et en dessous.
+> Séparateur ornemental éditorial composant l'atome Dingbat (fleuron, asterisme, fin d'article, règle) : transition entre chapitres avec légendes optionnelles au-dessus et en dessous.
 > EditorialDingbatRule · src/components/sections/EditorialDingbatRule.astro · marketing/content-sections
 > status : stable · tags : content, dingbat, editorial, ornament, rule, separator
 
@@ -780,7 +780,7 @@
 
 ### `editorial-dropcap-prose`
 
-> Ouverture d'article éditoriale composant l'atome DropCap : initiale magnifiée (serif, mono ou accent) sur un paragraphe d'accroche, suivie de paragraphes de prose. Pour entrer dans un long-form.
+> Ouverture d'article éditoriale composant l'atome DropCap : initiale magnifiée (serif, mono ou accent) sur un paragraphe d'accroche, suivie de paragraphes de prose. Pour entrer dans un long-form.
 > EditorialDropcapProse · src/components/sections/EditorialDropcapProse.astro · marketing/content-sections
 > status : stable · tags : article, content, dropcap, editorial, opening, prose
 
@@ -806,7 +806,7 @@
 
 ### `editorial-prose`
 
-> Wrapper de prose éditoriale tokenisé : colonne de lecture (largeur prose ou wide), fond alterné, héberge un contenu long via slot (corps MDX). Préserve la typographie du DS sans réécrire le texte.
+> Wrapper de prose éditoriale tokenisé : colonne de lecture (largeur prose ou wide), fond alterné, héberge un contenu long via slot (corps MDX). Préserve la typographie du DS sans réécrire le texte.
 > EditorialProse · src/components/sections/EditorialProse.astro · marketing/content-sections
 > status : stable · tags : content, editorial, geo, long-form, mdx, prose
 
@@ -820,9 +820,9 @@
 | `html_fr` | string | non |  |  |
 | `maxWidth` | enum | non |  | prose | wide |
 
-**Tokens** : `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--hairline-strong` `--ink` `--leading-body` `--leading-h2` `--muted` `--paper` `--paper-2` `--paper-3` `--radius-lg` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-9` `--text-body` `--text-h2` `--text-h3` `--text-kicker` `--tracking-kicker` `--wrap-prose` `--wrap-wide`
+**Tokens** : `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--gut` `--hairline` `--hairline-strong` `--ink` `--leading-body` `--leading-h2` `--muted` `--paper` `--paper-2` `--paper-3` `--radius-lg` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-9` `--text-body` `--text-h2` `--text-h3` `--text-kicker` `--tracking-kicker` `--wrap-prose` `--wrap-wide`
 
-**Classes scoped** : .editorial-prose .editorial-prose__col .editorial-prose__figure .sector-body
+**Classes scoped** : .css .editorial-prose .editorial-prose__col .editorial-prose__figure .sec-prose-band .sector-body
 
 **Dette hardcode** : 6 valeur(s) — -0.018em, 100%, 1px, 2px, 700px, clamp(220px, 32%, 300px)
 
@@ -848,7 +848,7 @@
 
 ### `keyword-strip`
 
-> Bande d’items inline mono-majuscule separes par « · » : mots-cles (sans lien) ou liens sociaux/contact. Generique, reutilisable pour tout profil.
+> Bande d’items inline mono-majuscule separes par « · » : mots-cles (sans lien) ou liens sociaux/contact. Generique, reutilisable pour tout profil.
 > KeywordStrip · src/sections/keyword-strip/Component.astro · marketing/content-sections
 > status : stable · tags : author, contact, expertise, inline, keyword, social, strip, tags
 
@@ -879,7 +879,7 @@
 
 ### `market-cases`
 
-> Rubrique « Études de cas du marché » : cas réels documentés et réalisés par des tiers. Chaque fiche porte le libellé « Cas documenté, non réalisé par Waimia », la citation exacte du résultat, ses limites, le lien vers la source et la date de lecture. Registre froid (filet complémentaire, pointillés) distinct des preuves Waimia. Contenu global lu dans src/data/market-cases.ts.
+> Rubrique « Études de cas du marché » : cas réels documentés et réalisés par des tiers. Chaque fiche porte le libellé « Cas documenté, non réalisé par Waimia », la citation exacte du résultat, ses limites, le lien vers la source et la date de lecture. Registre froid (filet complémentaire, pointillés) distinct des preuves Waimia. Contenu global lu dans src/data/market-cases.ts.
 > MarketCases · src/sections/market-cases/Component.astro · marketing/content-sections
 > status : stable · tags : case-study, citation, eeat, market, sources, third-party
 
@@ -908,7 +908,7 @@
 
 ### `numbered-layer-list`
 
-> Liste de couches numerotees : rang serif accent + titre + intro + sous-puces « → ». Ideale pour presenter une stack, des livrables ou des rangs par couche.
+> Liste de couches numerotees : rang serif accent + titre + intro + sous-puces « → ». Ideale pour presenter une stack, des livrables ou des rangs par couche.
 > NumberedLayerList · src/sections/numbered-layer-list/Component.astro · marketing/content-sections
 > status : stable · tags : deliverables, editorial, layers, list, numbered, ranked, stack
 
@@ -961,7 +961,7 @@
 
 ### `rich-text`
 
-> Section de corps riche : un corps Markdown bilingue rendu en HTML au build avec les styles prose du design system. Edition de corps editorial in-context sans backend (le Markdown vit dans le document de page, versionne avec le code). Titres, listes, liens, gras/italique ; mesure de ligne bornee ; variante ink lisible.
+> Section de corps riche : un corps Markdown bilingue rendu en HTML au build avec les styles prose du design system. Edition de corps editorial in-context sans backend (le Markdown vit dans le document de page, versionne avec le code). Titres, listes, liens, gras/italique ; mesure de ligne bornee ; variante ink lisible.
 > RichText · src/sections/rich-text/Component.astro · marketing/content-sections
 > status : stable · tags : body, content, editorial, markdown, prose, richtext
 
@@ -1023,7 +1023,7 @@
 
 ### `closing-cta-band`
 
-> Bande CTA de cloture sur fond ink : kicker + titre display-lg (accent italique) + bouton primaire. Titre rendu en HTML (accent <em>).
+> Bande CTA de cloture sur fond ink : kicker + titre display-lg (accent italique) + bouton primaire. Titre rendu en HTML (accent <em>).
 > ClosingCtaBand · src/sections/closing-cta-band/Component.astro · marketing/cta-sections
 > status : stable · tags : author, band, closing, conversion, cta, ink
 
@@ -1114,7 +1114,7 @@
 
 ### `cta-form-inline`
 
-> Bande CTA avec mini-formulaire inline (email et bouton), pour capter un lead ou une inscription newsletter à l'instant d'intention. Prop optionnelle `lead_magnet` (slug) : le fichier est livré par e-mail en pièce jointe.
+> Bande CTA avec mini-formulaire inline (email et bouton), pour capter un lead ou une inscription newsletter à l'instant d'intention. Prop optionnelle `lead_magnet` (slug) : le formulaire demande aussi prénom et nom (téléphone et entreprise facultatifs) et le fichier est livré par e-mail en pièce jointe.
 > CtaFormInline · src/components/sections/CtaFormInline.astro · marketing/cta-sections
 > status : stable · tags : capture, cta, email, form, inline, lead, lead-magnet, newsletter
 
@@ -1140,13 +1140,13 @@
 
 **Tokens** : `--accent` `--accent-text` `--dur-fast` `--dur-trim` `--ease` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-body` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-sm` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-7` `--text-body` `--text-small`
 
-**Classes scoped** : .cta-form .cta-form__body .cta-form__btn .cta-form__confirm .cta-form__error .cta-form__form .cta-form__inner .cta-form__input .cta-form__input--error .cta-form__optin .cta-form__row .sr-only
+**Classes scoped** : .cta-form .cta-form__body .cta-form__btn .cta-form__confirm .cta-form__error .cta-form__form .cta-form__inner .cta-form__input .cta-form__input--error .cta-form__legal .cta-form__optin .cta-form__row .sr-only
 
 **Tailwind** : sr-only
 
-**Dette hardcode** : 10 valeur(s) — -1px, 0.01em, 0.06em, 10px, 15px, 1px, 200px, 2px
+**Dette hardcode** : 11 valeur(s) — -1px, 0.01em, 0.06em, 10px, 15px, 1px, 200px, 2px
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 10 litteral(s) hardcode(s) (-1px, 0.01em, 0.06em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 11 litteral(s) hardcode(s) (-1px, 0.01em, 0.06em).
 
 ---
 
@@ -1177,7 +1177,7 @@
 
 ### `cta-split-visual`
 
-> Bandeau CTA asymetrique 2 colonnes : texte kicker/titre/body/boutons a gauche, visuel SVG decoratif a droite. Distinct des CTA centres.
+> Bandeau CTA asymetrique 2 colonnes : texte kicker/titre/body/boutons a gauche, visuel SVG decoratif a droite. Distinct des CTA centres.
 > CtaSplitVisual · src/components/sections/CtaSplitVisual.astro · marketing/cta-sections
 > status : stable · tags : banner, cta, split, visual
 
@@ -1207,7 +1207,7 @@
 
 ### `department-cta`
 
-> Clôture CTA sur fond ink : Dingbat, titre display italique, body et deux boutons (rendez-vous + lien secondaire).
+> Clôture CTA sur fond ink : Dingbat, titre display italique, body et deux boutons (rendez-vous + lien secondaire).
 > CtaFinal · src/components/sections/CtaFinal.astro · marketing/cta-sections
 > status : stable · tags : closing, conversion, cta, dark, solutions
 
@@ -1266,19 +1266,19 @@
 | `subtitle_html_fr` | string | non |  |  |
 | `texture` | enum | non |  | signature-grid |
 
-**Tokens** : `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-h2` `--leading-lede` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-band` `--section-grand` `--space-10` `--space-12` `--space-3` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-h1`
+**Tokens** : `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-h2` `--leading-lede` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-band` `--section-base` `--space-10` `--space-12` `--space-3` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-h1`
 
-**Classes scoped** : .actions .align .footer-cta .footer-cta__actions .footer-cta__copy .footer-cta__inner .footer-cta__subtitle .footer-cta--rounded .header .justify .signature-grid
+**Classes scoped** : .actions .align .footer-cta .footer-cta__actions .footer-cta__copy .footer-cta__inner .footer-cta__subtitle .footer-cta--rounded .header .justify .md .signature-grid
 
-**Dette hardcode** : 4 valeur(s) — 1px, 768px, 860px, clamp(var(--space-6)
+**Dette hardcode** : 8 valeur(s) — 1px, 256px, 53px, 768px, 840px, 860px, 96px, clamp(var(--space-6)
 
-**Agent** : Layout : `actionsAlign`, `background`, `contentAlign`, `density`, `layout`, `texture` (schema, 0 CSS). Espacement : --space-10 --space-12 --space-3. Couleur : --ink --muted --paper. Typographie : --font-sans --fw-medium. Dette : 4 litteral(s) hardcode(s) (1px, 768px, 860px).
+**Agent** : Layout : `actionsAlign`, `background`, `contentAlign`, `density`, `layout`, `texture` (schema, 0 CSS). Espacement : --space-10 --space-12 --space-3. Couleur : --ink --muted --paper. Typographie : --font-sans --fw-medium. Dette : 8 litteral(s) hardcode(s) (1px, 256px, 53px).
 
 ---
 
 ### `lead-capture-band`
 
-> Bande de capture d'e-mail d'une ressource (lead magnet) : titre fort, accroche, liste de ce que l'e-mail apporte, un seul champ, bouton primaire, mention RGPD courte et aperçu (couverture dessinée ou illustration). Mode `required` (fichier verrouillé, envoyé en pièce jointe) ou `open` (résultat d'un outil déjà affiché, l'e-mail en garde la version). Variantes `band` (pleine largeur) et `card` (dans un article). Moteur : organism LeadCapture → POST /api/lead-magnet.
+> Bande de capture d'e-mail d'une ressource (lead magnet) : titre fort, accroche, liste de ce que l'e-mail apporte, formulaire court (prénom, nom et e-mail obligatoires, téléphone et entreprise facultatifs), bouton primaire, mention RGPD courte et aperçu (couverture dessinée ou illustration). Mode `required` (fichier verrouillé, envoyé en pièce jointe) ou `open` (résultat d'un outil déjà affiché, l'e-mail en garde la version). Variantes `band` (pleine largeur) et `card` (dans un article). Moteur : organism LeadCapture → POST /api/lead-magnet.
 > LeadCaptureBand · src/sections/lead-capture-band/Component.astro · marketing/cta-sections
 > status : stable · tags : capture, conversion, email, form, lead, lead-magnet, pdf, rgpd
 
@@ -1303,19 +1303,19 @@
 | `submit_label_fr` | string | non |  |  |
 | `variant` | enum | non |  | band | card |
 
-**Tokens** : `--accent` `--accent-sur-clair` `--accent-text` `--font-display` `--font-mono` `--font-sans` `--fw-regular` `--fw-semibold` `--hairline-strong` `--header-height` `--ink` `--leading-body` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-sm` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--text-body` `--text-h2` `--text-h3` `--text-small` `--tracking-mono`
+**Tokens** : `--accent` `--accent-sur-clair` `--accent-text` `--font-display` `--font-mono` `--font-sans` `--fw-regular` `--fw-semibold` `--hairline-strong` `--header-height` `--ink` `--leading-body` `--leading-h3` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-sm` `--radius-xs` `--section-base` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--text-body` `--text-h2` `--text-h3` `--text-kicker` `--text-small` `--tracking-mono`
 
-**Classes scoped** : .cv-btn .cv-label .cv-note .lc-optin .lcb .lcb__body .lcb__cover .lcb__cover-f .lcb__cover-k .lcb__cover-m .lcb__cover-rule .lcb__cover-t .lcb__form .lcb__h2 .lcb__head .lcb__img .lcb__in .lcb__list .lcb__preview
+**Classes scoped** : .cv-btn .cv-label .cv-note .lc-optin .lcb .lcb__body .lcb__cover .lcb__cover-f .lcb__cover-k .lcb__cover-lines .lcb__cover-m .lcb__cover-rule .lcb__cover-t .lcb__form .lcb__h2 .lcb__head .lcb__img .lcb__in .lcb__list .lcb__preview
 
-**Dette hardcode** : 20 valeur(s) — -0.01em, -0.024em, -1px, 0.42em, 100%, 11px, 12px, 16px
+**Dette hardcode** : 23 valeur(s) — -0.01em, -0.024em, -1px, 0.42em, 100%, 12px, 150px, 16px
 
-**Agent** : Layout : `mode`, `variant` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent --accent-sur-clair --accent-text. Typographie : --font-display --font-mono. Dette : 20 litteral(s) hardcode(s) (-0.01em, -0.024em, -1px).
+**Agent** : Layout : `mode`, `variant` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent --accent-sur-clair --accent-text. Typographie : --font-display --font-mono. Dette : 23 litteral(s) hardcode(s) (-0.01em, -0.024em, -1px).
 
 ---
 
 ### `newsletter-band`
 
-> Bande newsletter fond sombre : titre éditorial large à gauche, formulaire capture email à droite.
+> Bande newsletter fond sombre : titre éditorial large à gauche, formulaire capture email à droite.
 > NewsletterBand · src/components/sections/NewsletterBand.astro · marketing/cta-sections
 > status : stable · tags : band, capture, dark, email, newsletter
 
@@ -1352,7 +1352,7 @@
 
 ### `tunnel-step-nav`
 
-> Pied de navigation d'étape tunnel : lien prev optionnel + cta (primary/accent/ghost) + barre méta (lecture + retour offre).
+> Pied de navigation d'étape tunnel : lien prev optionnel + cta (primary/accent/ghost) + barre méta (lecture + retour offre).
 > TunnelStepNav · src/components/sections/TunnelStepNav.astro · marketing/cta-sections
 > status : stable · tags : cta, footer, meta, nav, prev, step, tunnel
 
@@ -1400,13 +1400,13 @@
 | `kicker_fr` | string | non |  |  |
 | `open_first` | boolean | non |  |  |
 
-**Tokens** : `--dur-fast` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-3` `--space-4` `--space-5` `--text-body` `--text-h3` `--text-small`
+**Tokens** : `--dur-fast` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-3` `--space-3` `--space-4` `--space-5` `--text-body` `--text-h3` `--text-small`
 
 **Classes scoped** : .faq-accordion .faq-accordion__a .faq-accordion__arrow .faq-accordion__intro .faq-accordion__item .faq-accordion__q .faq-accordion__q-label
 
 **Dette hardcode** : 3 valeur(s) — 1px, 2px, 56px
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-4 --space-5. Couleur : --ink --muted --paper. Typographie : --font-mono --font-sans. Dette : 3 litteral(s) hardcode(s) (1px, 2px, 56px).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-3 --space-4 --space-5. Couleur : --ink --muted --paper. Typographie : --font-mono --font-sans. Dette : 3 litteral(s) hardcode(s) (1px, 2px, 56px).
 
 ---
 
@@ -1501,7 +1501,7 @@
 
 ### `architecture-diagram`
 
-> Diagramme d'architecture signature : N canaux d'entrée vers un système central et M sorties, avec boucle d'amélioration continue.
+> Diagramme d'architecture signature : N canaux d'entrée vers un système central et M sorties, avec boucle d'amélioration continue.
 > ArchitectureDiagram · src/components/sections/ArchitectureDiagram.astro · marketing/feature-sections
 > status : stable · tags : architecture, diagram, svg, system
 
@@ -1582,7 +1582,7 @@
 
 ### `challenges-grid`
 
-> Grille 2x2 de défis ou pain-points : numéro en coin, icône, titre et texte par carte, border-left accent et élévation au survol. Pose le problème avant la solution sur une landing.
+> Grille 2x2 de défis ou pain-points : numéro en coin, icône, titre et texte par carte, border-left accent et élévation au survol. Pose le problème avant la solution sur une landing.
 > ChallengesGrid · src/components/sections/ChallengesGrid.astro · marketing/feature-sections
 > status : stable · tags : challenges, frictions, grid, numbered, painpoint, problems
 
@@ -1668,7 +1668,7 @@
 
 ### `decision-list`
 
-> Arbre de décision : en-tête kicker et titre display à gauche, liste ordonnée numérotée d items à droite, hairlines fines.
+> Arbre de décision : en-tête kicker et titre display à gauche, liste ordonnée numérotée d items à droite, hairlines fines.
 > DecisionList · src/components/sections/DecisionList.astro · marketing/feature-sections
 > status : stable · tags : decision, editorial, guide, list, numbered
 
@@ -1790,7 +1790,7 @@
 
 ### `feature-accordion`
 
-> Features en progressive disclosure : accordéon natif <details>, chaque item ouvre un détail explicatif et une métadonnée optionnelle. Premier item ouvrable par défaut.
+> Features en progressive disclosure : accordéon natif <details>, chaque item ouvre un détail explicatif et une métadonnée optionnelle. Premier item ouvrable par défaut.
 > FeatureAccordion · src/components/sections/FeatureAccordion.astro · marketing/feature-sections
 > status : stable · tags : accordion, details, feature, progressive-disclosure, saas
 
@@ -1820,7 +1820,7 @@
 
 ### `feature-comparison-grid`
 
-> Différenciation légère « nous vs eux » en grille de cartes : 2 ou 3 colonnes, lignes cochées ou barrées, colonne mise en avant. Plus léger que la table comparative.
+> Différenciation légère « nous vs eux » en grille de cartes : 2 ou 3 colonnes, lignes cochées ou barrées, colonne mise en avant. Plus léger que la table comparative.
 > FeatureComparisonGrid · src/components/sections/FeatureComparisonGrid.astro · marketing/feature-sections
 > status : stable · tags : comparison, differentiation, feature, grid, us-vs-them
 
@@ -1884,7 +1884,7 @@
 
 ### `feature-split-media`
 
-> Une feature majeure exposée en deux colonnes : texte et points clés d’un côté, mockup ou capture de l’autre. Le champ reversed permet d’alterner les côtés au fil de la page.
+> Une feature majeure exposée en deux colonnes : texte et points clés d’un côté, mockup ou capture de l’autre. Le champ reversed permet d’alterner les côtés au fil de la page.
 > FeatureSplitMedia · src/components/sections/FeatureSplitMedia.astro · marketing/feature-sections
 > status : stable · tags : feature, media, mockup, reversed, split
 
@@ -1930,7 +1930,7 @@
 
 ### `feature-tabs`
 
-> Section fonctionnalites en onglets cliquables : barre de tabs aria-compliant + panneau texte/visuel. Interactif vanilla JS, 0 dependance.
+> Section fonctionnalites en onglets cliquables : barre de tabs aria-compliant + panneau texte/visuel. Interactif vanilla JS, 0 dependance.
 > FeatureTabs · src/components/sections/FeatureTabs.astro · marketing/feature-sections
 > status : stable · tags : feature, interactive, tabbed, tabs
 
@@ -2132,7 +2132,7 @@
 
 ### `manifesto-block`
 
-> Bloc manifeste intercalary : kicker mono § + grand bloc display italique sans box, span accent terracotta, respiration éditoriale forte.
+> Bloc manifeste intercalary : kicker mono § + grand bloc display italique sans box, span accent terracotta, respiration éditoriale forte.
 > ManifestoBlock · src/components/sections/ManifestoBlock.astro · marketing/feature-sections
 > status : stable · tags : editorial, italic, large-display, manifesto, statement
 
@@ -2158,7 +2158,7 @@
 
 ### `media-bento`
 
-> Bento media asymetrique : tuiles image avec grand titre superpose et zoom au survol (layouts feature-2, quad, mosaic).
+> Bento media asymetrique : tuiles image avec grand titre superpose et zoom au survol (layouts feature-2, quad, mosaic).
 > MediaBento · src/components/sections/MediaBento.astro · marketing/feature-sections
 > status : stable · tags : bento, gallery, hover, media, projects
 
@@ -2226,7 +2226,7 @@
 
 ### `offer-rail`
 
-> Offres en onglets (familles) : diptyque ou trio de cartes relie a une rangee de services par une dorsale line-art dessinee au scroll. Une branche peut etre teintee (token --complementary). Vanilla JS aria, 0 dependance.
+> Offres en onglets (familles) : diptyque ou trio de cartes relie a une rangee de services par une dorsale line-art dessinee au scroll. Une branche peut etre teintee (token --complementary). Vanilla JS aria, 0 dependance.
 > OfferRail · src/sections/offer-rail/Component.astro · marketing/feature-sections
 > status : stable · tags : interactive, offers, pricing-adjacent, rail, services, tabs
 
@@ -2285,7 +2285,7 @@
 
 ### `operating-layer`
 
-> Section couche opérationnelle fond sombre : chapter label + h2 + lede + CTA, console terminal mockup à droite, strip 4 attributs en pied.
+> Section couche opérationnelle fond sombre : chapter label + h2 + lede + CTA, console terminal mockup à droite, strip 4 attributs en pied.
 > OperatingLayer · src/components/sections/OperatingLayer.astro · marketing/feature-sections
 > status : stable · tags : attributes, console, dark, mockup, platform, terminal
 
@@ -2320,7 +2320,7 @@
 
 ### `pain-points`
 
-> Points de friction métier : en-tête eyebrow et titre display, aside Callout, frise Timeline numérotée des frictions.
+> Points de friction métier : en-tête eyebrow et titre display, aside Callout, frise Timeline numérotée des frictions.
 > PainPoints · src/components/sections/PainPoints.astro · marketing/feature-sections
 > status : stable · tags : editorial, friction, pain-points, solutions, timeline
 
@@ -2351,7 +2351,7 @@
 
 ### `pain-severity-list`
 
-> Liste éditoriale de pain-points sur fond ink, classés par sévérité : chaque item porte un label severity vertical (mono) et un glyphe (◆▲●○), un titre serif, une description, et une ligne mono « → correctif ». Séparateurs hairline, reveal-stagger.
+> Liste éditoriale de pain-points sur fond ink, classés par sévérité : chaque item porte un label severity vertical (mono) et un glyphe (◆▲●○), un titre serif, une description, et une ligne mono « → correctif ». Séparateurs hairline, reveal-stagger.
 > PainSeverityList · src/components/sections/PainSeverityList.astro · marketing/feature-sections
 > status : stable · tags : editorial, ink, pain-points, problems, severity
 
@@ -2402,7 +2402,7 @@
 
 ### `photo-cluster`
 
-> Composition editoriale : photo lead + grappe de photos decalees (layouts lead-cluster, scatter, duo).
+> Composition editoriale : photo lead + grappe de photos decalees (layouts lead-cluster, scatter, duo).
 > PhotoCluster · src/components/sections/PhotoCluster.astro · marketing/feature-sections
 > status : stable · tags : cluster, editorial, gallery, photo, team
 
@@ -2463,7 +2463,7 @@
 
 ### `problems-grid`
 
-> Grille de problèmes/frictions auto-fit (3 cards min) : num + kicker + h3 + body, séparateurs hairline 1px.
+> Grille de problèmes/frictions auto-fit (3 cards min) : num + kicker + h3 + body, séparateurs hairline 1px.
 > FeatureGrid · src/components/sections/FeatureGrid.astro · marketing/feature-sections
 > status : stable · tags : cards, frictions, grid, numbered, problems
 
@@ -2644,7 +2644,7 @@
 
 ### `statement-orbit`
 
-> Statement éditorial pleine largeur : carte ink qui s'étend de 80 % à 100 % au scroll, titre serif accent, lede, CTA, et un média globe filaire (réseau en orbite). Pose un concept sous un hero.
+> Statement éditorial pleine largeur : carte ink qui s'étend de 80 % à 100 % au scroll, titre serif accent, lede, CTA, et un média globe filaire (réseau en orbite). Pose un concept sous un hero.
 > StatementOrbit · src/components/sections/StatementOrbit.astro · marketing/feature-sections
 > status : stable · tags : editorial, ink, network, orbit, scroll-expand, statement
 
@@ -2675,7 +2675,7 @@
 
 ### `sticky-scroll-storytelling`
 
-> Storytelling au scroll : rail de texte sticky dont l'etape active passe en accent, colonne media sticky dont l'image change en fondu. Mobile = stepper empile.
+> Storytelling au scroll : rail de texte sticky dont l'etape active passe en accent, colonne media sticky dont l'image change en fondu. Mobile = stepper empile.
 > StickyScrollStorytelling · src/sections/sticky-scroll-storytelling/Component.astro · marketing/feature-sections
 > status : stable · tags : bleed, editorial, expand-ink, inline-media, ledger, media, method, narrative, scroll, steps, sticky, storytelling
 
@@ -2691,7 +2691,7 @@
 
 ### `system-flow`
 
-> Rangée horizontale de cartes d'étapes sur fond ink, reliées par des flèches accent, qui raconte le flux du système (site → lead → scoring → CRM → apprentissage). En-tête « Fig. N » + méta mono, grand titre serif avec dernier mot en accent, lede courte, puis une ligne « ↺ boucle d'amélioration continue ». Reveal-stagger, responsive (scroll horizontal / colonne empilée en mobile).
+> Rangée horizontale de cartes d'étapes sur fond ink, reliées par des flèches accent, qui raconte le flux du système (site → lead → scoring → CRM → apprentissage). En-tête « Fig. N » + méta mono, grand titre serif avec dernier mot en accent, lede courte, puis une ligne « ↺ boucle d'amélioration continue ». Reveal-stagger, responsive (scroll horizontal / colonne empilée en mobile).
 > SystemFlow · src/components/sections/SystemFlow.astro · marketing/feature-sections
 > status : stable · tags : architecture, flow, ink, loop, steps, system
 
@@ -2753,7 +2753,7 @@
 
 ### `tech-positioning-split`
 
-> Prise de position technologique en split 50/50 : kicker, titre display, aside, statement manifesto et facts mono clé/valeur.
+> Prise de position technologique en split 50/50 : kicker, titre display, aside, statement manifesto et facts mono clé/valeur.
 > TechPositioningSplit · src/components/sections/TechPositioningSplit.astro · marketing/feature-sections
 > status : stable · tags : editorial, manifesto, positioning, split, technologies
 
@@ -2846,7 +2846,7 @@
 
 ### `why-stalls`
 
-> Section éditoriale "pourquoi X cale" : chapter label sticky à gauche + N FIG rows à droite avec row-lines.
+> Section éditoriale "pourquoi X cale" : chapter label sticky à gauche + N FIG rows à droite avec row-lines.
 > WhyStalls · src/components/sections/WhyStalls.astro · marketing/feature-sections
 > status : stable · tags : editorial, figures, stalls, sticky, why
 
@@ -2939,9 +2939,9 @@
 
 ### `site-showcase`
 
-> Vitrine du site livre : captures reelles dans des cadres navigateur, capture pleine page qui defile au survol, lien nofollow vers le site en production.
+> Vitrine du site livre : captures reelles dans des cadres navigateur, capture pleine page qui defile au survol, lien suivi vers le site en production.
 > SiteShowcase · src/sections/site-showcase/Component.astro · marketing/gallery-sections
-> status : stable · tags : browser-frame, case-study, nofollow, result, screenshots, showcase
+> status : stable · tags : browser-frame, case-study, client-link, result, screenshots, showcase
 
 **Props**
 
@@ -2974,7 +2974,7 @@
 
 ### `hero-academy-hub`
 
-> Hero hub académie : kicker mono, h1 display, lede et bande de stats mono (cours, parcours, alumni).
+> Hero hub académie : kicker mono, h1 display, lede et bande de stats mono (cours, parcours, alumni).
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : stable · tags : academy, hero, school, stats
 
@@ -2992,19 +2992,19 @@
 | `stats_label_en` | string | non |  |  |
 | `stats_label_fr` | string | non |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-asymmetric-grid`
 
-> Héro plein écran en grille multi-lignes asymétrique : titre serif pleine largeur, rangée 2 colonnes (label + lede + 2 CTA à gauche, label + puces fléchées à droite), puis bande de 4 KPI dont la dernière cellule est inversée en ink. Variante paper et ink, responsive.
+> Héro plein écran en grille multi-lignes asymétrique : titre serif pleine largeur, rangée 2 colonnes (label + lede + 2 CTA à gauche, label + puces fléchées à droite), puis bande de 4 KPI dont la dernière cellule est inversée en ink. Variante paper et ink, responsive.
 > HeroAsymmetricGrid · src/components/sections/HeroAsymmetricGrid.astro · marketing/hero-header-sections
 > status : stable · tags : asymmetric, editorial, grid, hero, kpi
 
@@ -3074,7 +3074,7 @@
 
 ### `hero-author`
 
-> Hero de page auteur : 2-col copy/portrait, breadcrumb équipe, role eyebrow, h1 split prénom+nom italic accent, lede display.
+> Hero de page auteur : 2-col copy/portrait, breadcrumb équipe, role eyebrow, h1 split prénom+nom italic accent, lede display.
 > HeroSplit · src/components/sections/HeroSplit.astro · marketing/hero-header-sections
 > status : stable · tags : author, hero, portrait, profile
 
@@ -3098,15 +3098,15 @@
 
 **Classes scoped** : .author-hero .author-portrait .css .g12 .g12--full .hero-author .hero-author__bc .hero-author__copy .hero-author__eyebrow .hero-author__h1 .hero-author__lede .hero-author__portrait .hero-author__portrait-frame .hero-lead-magnet .hero-lead-magnet__cover .hero-lead-magnet__download .hero-lead-magnet__download-label .hero-lead-magnet__grid .hero-lead-magnet__h1 .hero-lead-magnet__kicker .hero-lead-magnet__lede .hero-lead-magnet__meta .hero-lead-magnet__panel .hero-split .hero-split__inner .hero-split__left .hero-split__meta .hero-split__right .hero-split__right-inner .start-9 .wrap-wide
 
-**Dette hardcode** : 30 valeur(s) — -0.015em, -0.03em, -8px, 0.1em, 100%, 120%, 1200px, 12px
+**Dette hardcode** : 29 valeur(s) — -0.015em, -0.03em, -8px, 0.1em, 100%, 120%, 1200px, 12px
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 30 litteral(s) hardcode(s) (-0.015em, -0.03em, -8px).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 29 litteral(s) hardcode(s) (-0.015em, -0.03em, -8px).
 
 ---
 
 ### `hero-baseline-stats`
 
-> Héro plein écran à impact typographique : kicker, titre serif géant et lede court en tête, rangée de 4 KPI poussée en baseline (séparée par une hairline forte). CTA optionnel, pas de média. Variante paper et ink, responsive (KPI 2 colonnes sur mobile).
+> Héro plein écran à impact typographique : kicker, titre serif géant et lede court en tête, rangée de 4 KPI poussée en baseline (séparée par une hairline forte). CTA optionnel, pas de média. Variante paper et ink, responsive (KPI 2 colonnes sur mobile).
 > HeroBaselineStats · src/components/sections/HeroBaselineStats.astro · marketing/hero-header-sections
 > status : stable · tags : baseline, display, hero, kpi, stats
 
@@ -3136,7 +3136,7 @@
 
 ### `hero-capability-band`
 
-> Héro plein écran : titre serif accent et lede alignés à gauche (~70 % de large), puis une bande de capacités asymétrique pleine largeur de 5 cellules dont la 3e (large, accent) porte un KPI serif, les 4 autres des capacités mono. Variante paper et ink, responsive.
+> Héro plein écran : titre serif accent et lede alignés à gauche (~70 % de large), puis une bande de capacités asymétrique pleine largeur de 5 cellules dont la 3e (large, accent) porte un KPI serif, les 4 autres des capacités mono. Variante paper et ink, responsive.
 > HeroCapabilityBand · src/components/sections/HeroCapabilityBand.astro · marketing/hero-header-sections
 > status : stable · tags : band, capabilities, hero, kpi
 
@@ -3167,7 +3167,7 @@
 
 ### `hero-card-cover`
 
-> Héro plein écran en deux colonnes : discours éditorial (kicker, titre serif, lede, badges pills, 2 CTA) à gauche, carte ink sombre (média line-art + mini-KPI) à droite. La carte reste sombre en mode paper. Variante paper et ink, responsive (1 colonne sur mobile).
+> Héro plein écran en deux colonnes : discours éditorial (kicker, titre serif, lede, badges pills, 2 CTA) à gauche, carte ink sombre (média line-art + mini-KPI) à droite. La carte reste sombre en mode paper. Variante paper et ink, responsive (1 colonne sur mobile).
 > HeroCardCover · src/components/sections/HeroCardCover.astro · marketing/hero-header-sections
 > status : stable · tags : card, cover, hero, ink, kpi, media
 
@@ -3220,13 +3220,13 @@
 | `num_label_fr` | string | non |  |  |
 | `specs` | array | non |  | min:2 max:6 |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background`, `illustration` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background`, `illustration` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
@@ -3249,19 +3249,19 @@
 | `lede_en` | string | oui |  |  |
 | `lede_fr` | string | oui |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-centered-band`
 
-> Héro plein écran centré (kicker, titre serif, lede, 2 CTA) suivi d'une bande de capacités ink pleine largeur : 4 cellules (label mono accent + description), sombre dans les deux modes. Variante paper et ink, responsive.
+> Héro plein écran centré (kicker, titre serif, lede, 2 CTA) suivi d'une bande de capacités ink pleine largeur : 4 cellules (label mono accent + description), sombre dans les deux modes. Variante paper et ink, responsive.
 > HeroCenteredBand · src/components/sections/HeroCenteredBand.astro · marketing/hero-header-sections
 > status : stable · tags : band, capabilities, centered, hero, ink
 
@@ -3291,7 +3291,7 @@
 
 ### `hero-conversion-funnel`
 
-> Hero magnétique flagship : kicker num + h1 monumental, lede, meta pills, benefits checklist, ligne preuve mono, double CTA et grille stats 4-col.
+> Hero magnétique flagship : kicker num + h1 monumental, lede, meta pills, benefits checklist, ligne preuve mono, double CTA et grille stats 4-col.
 > HeroHubStats · src/components/sections/HeroHubStats.astro · marketing/hero-header-sections
 > status : stable · tags : benefits, conversion, flagship, funnel, hero, stats
 
@@ -3330,7 +3330,7 @@
 
 ### `hero-course`
 
-> Hero de page cours/formation : kicker accent + title + lede + meta-pills (niveau/durée/format/prix) + cta-group primary/ghost.
+> Hero de page cours/formation : kicker accent + title + lede + meta-pills (niveau/durée/format/prix) + cta-group primary/ghost.
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : stable · tags : course, hero, meta, pills, training
 
@@ -3349,19 +3349,19 @@
 | `type_label_en` | string | oui |  |  |
 | `type_label_fr` | string | oui |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-detail-menu`
 
-> Hero d'entrée de menu détail : kicker parent + numéro § accent + h1 + lede sobre, idéal pour sous-pages catalogue.
+> Hero d'entrée de menu détail : kicker parent + numéro § accent + h1 + lede sobre, idéal pour sous-pages catalogue.
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : stable · tags : detail, hero, menu, nested
 
@@ -3378,19 +3378,19 @@
 | `parent_kicker_en` | string | oui |  |  |
 | `parent_kicker_fr` | string | oui |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-editorial-kpi`
 
-> Héro plein écran éditorial asymétrique (~65/35) : colonne dominante (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail léger à droite avec 3 KPI serif verticaux séparés par hairlines. Variante paper et ink, responsive.
+> Héro plein écran éditorial asymétrique (~65/35) : colonne dominante (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail léger à droite avec 3 KPI serif verticaux séparés par hairlines. Variante paper et ink, responsive.
 > HeroEditorialKpi · src/components/sections/HeroEditorialKpi.astro · marketing/hero-header-sections
 > status : stable · tags : asymmetric, editorial, hero, kpi
 
@@ -3422,7 +3422,7 @@
 
 ### `hero-editorial-masthead`
 
-> Héro plein écran éditorial : bande masthead mono 4 colonnes (fil d'Ariane + méta) sous le titre serif, puis rangée 2 colonnes (lede + 2 CTA à gauche, 4 KPI en micro-grille 2×2 à droite). Pas de média. Variante paper et ink, responsive.
+> Héro plein écran éditorial : bande masthead mono 4 colonnes (fil d'Ariane + méta) sous le titre serif, puis rangée 2 colonnes (lede + 2 CTA à gauche, 4 KPI en micro-grille 2×2 à droite). Pas de média. Variante paper et ink, responsive.
 > HeroEditorialMasthead · src/components/sections/HeroEditorialMasthead.astro · marketing/hero-header-sections
 > status : stable · tags : breadcrumb, editorial, hero, kpi, masthead
 
@@ -3476,19 +3476,19 @@
 | `reading_time_en` | string | non |  |  |
 | `reading_time_fr` | string | non |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-form-inline`
 
-> Hero de capture lead above-the-fold : promesse à gauche, formulaire email/CTA à droite postant sur /api/newsletter, points de réassurance optionnels.
+> Hero de capture lead above-the-fold : promesse à gauche, formulaire email/CTA à droite postant sur /api/newsletter, points de réassurance optionnels.
 > HeroFormInline · src/components/sections/HeroFormInline.astro · marketing/hero-header-sections
 > status : stable · tags : above-fold, capture, form, hero, lead, newsletter
 
@@ -3546,7 +3546,7 @@
 
 ### `hero-grid-12`
 
-> Héro plein écran en vraie grille 12 colonnes éditoriale : kicker et sigle en rangée 1, titre serif sur 9 colonnes, puis lede, puces et CTA empilés répartis librement sur la dernière rangée (hairlines entre les rangées). Variante paper et ink, responsive (1 colonne sur mobile).
+> Héro plein écran en vraie grille 12 colonnes éditoriale : kicker et sigle en rangée 1, titre serif sur 9 colonnes, puis lede, puces et CTA empilés répartis librement sur la dernière rangée (hairlines entre les rangées). Variante paper et ink, responsive (1 colonne sur mobile).
 > HeroGrid12 · src/components/sections/HeroGrid12.astro · marketing/hero-header-sections
 > status : stable · tags : bullets, cta, editorial, grid, hero
 
@@ -3577,7 +3577,7 @@
 
 ### `hero-home`
 
-> Hero d'accueil Waimia : mini-map 3×2 de 6 territoires opérationnels, 3 preuves verticales, double CTA et signature géométrique V·9.
+> Hero d'accueil Waimia : mini-map 3×2 de 6 territoires opérationnels, 3 preuves verticales, double CTA et signature géométrique V·9.
 > HeroHome · src/components/sections/HeroHome.astro · marketing/hero-header-sections
 > status : stable · tags : hero, home, minimap, proofs, signature
 
@@ -3632,19 +3632,19 @@
 | `list_border` | boolean | non |  |  |
 | `top_pad` | string | non |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-hub-masthead`
 
-> Masthead unifié paramétrable (variant hub|listing|detail) : absorbe hero-hub-listing et hero-utility-masthead. hub = kicker mono + h1 italique display + lede court ; listing = deco SVG optionnelle + h1 monumental + lede révélée ; detail = kicker optionnel + h1 + lede display italique, alignement gauche ou centré.
+> Masthead unifié paramétrable (variant hub|listing|detail) : absorbe hero-hub-listing et hero-utility-masthead. hub = kicker mono + h1 italique display + lede court ; listing = deco SVG optionnelle + h1 monumental + lede révélée ; detail = kicker optionnel + h1 + lede display italique, alignement gauche ou centré.
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : stable · tags : hero, hub, index, masthead, unified, variant
 
@@ -3667,19 +3667,19 @@
 | `transition_id` | string | non |  |  |
 | `variant` | enum | non | hub | hub | listing | detail |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `align`, `background`, `scale`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `align`, `background`, `scale`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-hub-stats`
 
-> Hero hub avec stats : meta kicker double + numéro § accent + h1 maximal, lede, grille KeyMetric 4-col en pied avec accent.
+> Hero hub avec stats : meta kicker double + numéro § accent + h1 maximal, lede, grille KeyMetric 4-col en pied avec accent.
 > HeroHubStats · src/components/sections/HeroHubStats.astro · marketing/hero-header-sections
 > status : stable · tags : hero, hub, masthead, pillar, stats
 
@@ -3709,7 +3709,7 @@
 
 ### `hero-landing`
 
-> Hero magnétique landing : eyebrow mono, h1 italique avec emphasis, lede, double CTA et bandeau de disponibilité.
+> Hero magnétique landing : eyebrow mono, h1 italique avec emphasis, lede, double CTA et bandeau de disponibilité.
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : stable · tags : cta, hero, landing, magnetic
 
@@ -3729,13 +3729,13 @@
 | `lede_en` | string | oui |  |  |
 | `lede_fr` | string | oui |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
@@ -3770,15 +3770,15 @@
 
 **Classes scoped** : .author-hero .author-portrait .css .g12 .g12--full .hero-author .hero-author__bc .hero-author__copy .hero-author__eyebrow .hero-author__h1 .hero-author__lede .hero-author__portrait .hero-author__portrait-frame .hero-lead-magnet .hero-lead-magnet__cover .hero-lead-magnet__download .hero-lead-magnet__download-label .hero-lead-magnet__grid .hero-lead-magnet__h1 .hero-lead-magnet__kicker .hero-lead-magnet__lede .hero-lead-magnet__meta .hero-lead-magnet__panel .hero-split .hero-split__inner .hero-split__left .hero-split__meta .hero-split__right .hero-split__right-inner .start-9 .wrap-wide
 
-**Dette hardcode** : 30 valeur(s) — -0.015em, -0.03em, -8px, 0.1em, 100%, 120%, 1200px, 12px
+**Dette hardcode** : 29 valeur(s) — -0.015em, -0.03em, -8px, 0.1em, 100%, 120%, 1200px, 12px
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 30 litteral(s) hardcode(s) (-0.015em, -0.03em, -8px).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 29 litteral(s) hardcode(s) (-0.015em, -0.03em, -8px).
 
 ---
 
 ### `hero-liquid`
 
-> Hero manifeste à fond canvas liquide (terracotta animé) : eyebrow, grand titre display italique, lede et CTAs sur fond sombre.
+> Hero manifeste à fond canvas liquide (terracotta animé) : eyebrow, grand titre display italique, lede et CTAs sur fond sombre.
 > HeroLiquid · src/components/sections/HeroLiquid.astro · marketing/hero-header-sections
 > status : stable · tags : canvas, dark, hero, manifesto, react-island
 
@@ -3811,7 +3811,7 @@
 
 ### `hero-magazine-cover`
 
-> Héro plein écran « couverture magazine » : bande masthead mono 4 colonnes en haut, titre serif géant centré dominant, fine règle accent, tagline display italic, un seul CTA centré. Variante paper et ink, responsive (masthead 2 colonnes sur mobile).
+> Héro plein écran « couverture magazine » : bande masthead mono 4 colonnes en haut, titre serif géant centré dominant, fine règle accent, tagline display italic, un seul CTA centré. Variante paper et ink, responsive (masthead 2 colonnes sur mobile).
 > HeroMagazineCover · src/components/sections/HeroMagazineCover.astro · marketing/hero-header-sections
 > status : stable · tags : cover, editorial, hero, magazine, masthead
 
@@ -3840,7 +3840,7 @@
 
 ### `hero-manifesto`
 
-> Hero editorial de page de marque : fond canvas liquide + 3 zones (meta band, titre display italique + sous-titre, intro + CTA + rangee de pied), plein viewport sombre.
+> Hero editorial de page de marque : fond canvas liquide + 3 zones (meta band, titre display italique + sous-titre, intro + CTA + rangee de pied), plein viewport sombre.
 > HeroManifesto · src/sections/hero-manifesto/Component.astro · marketing/hero-header-sections
 > status : stable · tags : canvas, dark, editorial, full-viewport, hero, manifesto, react-island
 
@@ -3877,7 +3877,7 @@
 
 ### `hero-masthead-card`
 
-> Héro plein écran asymétrique (~64/36) : colonne principale (kicker, titre serif accent, lede, badges pills mono, 2 CTA, sous-CTA), rail droit avec une carte média line-art ink réduite + 2 micro-KPI mono. Variante paper et ink, responsive.
+> Héro plein écran asymétrique (~64/36) : colonne principale (kicker, titre serif accent, lede, badges pills mono, 2 CTA, sous-CTA), rail droit avec une carte média line-art ink réduite + 2 micro-KPI mono. Variante paper et ink, responsive.
 > HeroMastheadCard · src/components/sections/HeroMastheadCard.astro · marketing/hero-header-sections
 > status : stable · tags : hero, kpi, masthead, media
 
@@ -3901,7 +3901,7 @@
 | `media_alt_fr` | string | non |  |  |
 | `media_src` | string | oui |  |  |
 
-**Tokens** : `--accent-rgb` `--accent-text` `--dur-hover` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-regular` `--fw-semibold` `--hairline` `--header-height` `--hero-chrome-above` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-lede` `--paper` `--paper-2` `--radius-lg` `--radius-pill` `--space-1` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--text-h1` `--text-lede` `--text-numeral-md` `--text-small` `--tracking-display` `--tracking-mono-tight` `--viewport-h`
+**Tokens** : `--accent-rgb` `--accent-text` `--dur-hover` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-regular` `--fw-semibold` `--hairline` `--header-height` `--hero-chrome-above` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-lede` `--paper` `--paper-2` `--radius-lg` `--radius-pill` `--space-1` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--text-body` `--text-h1` `--text-lede` `--text-numeral-md` `--text-small` `--tracking-display` `--tracking-mono-tight` `--viewport-h`
 
 **Classes scoped** : .acc .btn .hmc .hmc__badge .hmc__badges .hmc__cta-sub .hmc__ctas .hmc__fig .hmc__grid .hmc__kpi .hmc__kpi-label .hmc__kpi-num .hmc__kpis .hmc__lede .hmc__main .hmc__media .hmc__media-svg .hmc__rail .hmc__title .signature-grid
 
@@ -3913,7 +3913,7 @@
 
 ### `hero-media-medallion`
 
-> Héro plein écran en deux colonnes : texte (kicker, titre serif, lede, 2 CTA) à gauche, médaillon média line-art surmontant des KPI verticaux hairline à droite. Variante paper et ink, responsive (1 colonne sur mobile).
+> Héro plein écran en deux colonnes : texte (kicker, titre serif, lede, 2 CTA) à gauche, médaillon média line-art surmontant des KPI verticaux hairline à droite. Variante paper et ink, responsive (1 colonne sur mobile).
 > HeroMediaMedallion · src/components/sections/HeroMediaMedallion.astro · marketing/hero-header-sections
 > status : stable · tags : cta, hero, kpi, medallion, media
 
@@ -3946,7 +3946,7 @@
 
 ### `hero-numeral-cover`
 
-> Héro plein écran asymétrique (~60/40) : colonne principale (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec un grand numéral serif éditorial (caption + sous-stat mono) encadré de hairlines. Stat de couverture, pas un média. Variante paper et ink, responsive.
+> Héro plein écran asymétrique (~60/40) : colonne principale (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec un grand numéral serif éditorial (caption + sous-stat mono) encadré de hairlines. Stat de couverture, pas un média. Variante paper et ink, responsive.
 > HeroNumeralCover · src/components/sections/HeroNumeralCover.astro · marketing/hero-header-sections
 > status : stable · tags : asymmetric, cover, hero, numeral
 
@@ -3982,7 +3982,7 @@
 
 ### `hero-offer-detail`
 
-> Hero de page offre détail : SVG cercles concentriques signature, breadcrumb, tier kicker, h1 + lead italique, CTA et meta.
+> Hero de page offre détail : SVG cercles concentriques signature, breadcrumb, tier kicker, h1 + lead italique, CTA et meta.
 > HeroOfferDetail · src/components/sections/HeroOfferDetail.astro · marketing/hero-header-sections
 > status : stable · tags : concentric-svg, detail, hero, offer, tier
 
@@ -4048,7 +4048,7 @@
 
 ### `hero-problem-index`
 
-> Hero d'index par problème : décor SVG rectangle rotated 12°, h1 monumental, lede italique et phrase canonique.
+> Hero d'index par problème : décor SVG rectangle rotated 12°, h1 monumental, lede italique et phrase canonique.
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : stable · tags : decoration, hero, hub, problem, svg
 
@@ -4067,19 +4067,19 @@
 | `lede_fr` | string | non |  |  |
 | `transition_id` | string | non |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-scope-minimap`
 
-> Héro plein écran asymétrique (~60/40) : colonne dominante (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec une mini-map de 6 capacités en 2 colonnes (label mono accent + items), hairlines. Montre le périmètre, pas un média. Variante paper et ink, responsive.
+> Héro plein écran asymétrique (~60/40) : colonne dominante (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec une mini-map de 6 capacités en 2 colonnes (label mono accent + items), hairlines. Montre le périmètre, pas un média. Variante paper et ink, responsive.
 > HeroScopeMinimap · src/components/sections/HeroScopeMinimap.astro · marketing/hero-header-sections
 > status : stable · tags : asymmetric, hero, minimap, scope
 
@@ -4111,7 +4111,7 @@
 
 ### `hero-sector`
 
-> Hero de page secteur ou département : SVG rotated 15° accent, dept kicker, h1 + lead italique, CTA et meta, tags secteurs.
+> Hero de page secteur ou département : SVG rotated 15° accent, dept kicker, h1 + lead italique, CTA et meta, tags secteurs.
 > HeroOfferDetail · src/components/sections/HeroOfferDetail.astro · marketing/hero-header-sections
 > status : stable · tags : department, hero, sector, tags
 
@@ -4162,19 +4162,19 @@
 | `metrics` | array | non |  | min:2 max:4 |
 | `service_num` | string | oui |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-service-masthead`
 
-> Masthead service sobre : kicker § Service N + h1 display + lede display muted, sans décor SVG.
+> Masthead service sobre : kicker § Service N + h1 display + lede display muted, sans décor SVG.
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : stable · tags : hero, masthead, service, simple
 
@@ -4189,19 +4189,19 @@
 | `lede_fr` | string | oui |  |  |
 | `service_num` | string | oui |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
 ### `hero-social-proof`
 
-> Hero centré avec preuve sociale above-the-fold : titre, CTA, note clients optionnelle et bande de chiffres clés (StatRow) sous le pli haut.
+> Hero centré avec preuve sociale above-the-fold : titre, CTA, note clients optionnelle et bande de chiffres clés (StatRow) sous le pli haut.
 > HeroSocialProof · src/components/sections/HeroSocialProof.astro · marketing/hero-header-sections
 > status : stable · tags : above-fold, hero, rating, social-proof, stats, trust
 
@@ -4258,15 +4258,15 @@
 
 **Classes scoped** : .author-hero .author-portrait .css .g12 .g12--full .hero-author .hero-author__bc .hero-author__copy .hero-author__eyebrow .hero-author__h1 .hero-author__lede .hero-author__portrait .hero-author__portrait-frame .hero-lead-magnet .hero-lead-magnet__cover .hero-lead-magnet__download .hero-lead-magnet__download-label .hero-lead-magnet__grid .hero-lead-magnet__h1 .hero-lead-magnet__kicker .hero-lead-magnet__lede .hero-lead-magnet__meta .hero-lead-magnet__panel .hero-split .hero-split__inner .hero-split__left .hero-split__meta .hero-split__right .hero-split__right-inner .start-9 .wrap-wide
 
-**Dette hardcode** : 30 valeur(s) — -0.015em, -0.03em, -8px, 0.1em, 100%, 120%, 1200px, 12px
+**Dette hardcode** : 29 valeur(s) — -0.015em, -0.03em, -8px, 0.1em, 100%, 120%, 1200px, 12px
 
-**Agent** : Layout : `right_block` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 30 litteral(s) hardcode(s) (-0.015em, -0.03em, -8px).
+**Agent** : Layout : `right_block` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 29 litteral(s) hardcode(s) (-0.015em, -0.03em, -8px).
 
 ---
 
 ### `hero-split-media`
 
-> Héro plein écran en deux colonnes : texte (kicker, titre serif, lede, badges pills, 2 CTA) à gauche, carte média line-art à droite. Variante paper et ink, responsive (1 colonne sur mobile).
+> Héro plein écran en deux colonnes : texte (kicker, titre serif, lede, badges pills, 2 CTA) à gauche, carte média line-art à droite. Variante paper et ink, responsive (1 colonne sur mobile).
 > HeroSplitMedia · src/components/sections/HeroSplitMedia.astro · marketing/hero-header-sections
 > status : stable · tags : cta, hero, media, split
 
@@ -4292,19 +4292,19 @@
 | `subtitle_en` | string | non |  |  |
 | `subtitle_fr` | string | non |  |  |
 
-**Tokens** : `--accent-rgb` `--accent-text` `--dur-hover` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--header-height` `--hero-chrome-above` `--ink` `--ink-2` `--leading-h1` `--leading-lede` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--radius-lg` `--radius-pill` `--space-1` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-9` `--text-body` `--text-display` `--text-fine` `--text-h1` `--text-h3` `--text-micro` `--text-small` `--tracking-body` `--tracking-display` `--tracking-mono-tight` `--viewport-h`
+**Tokens** : `--accent-rgb` `--accent-text` `--dur-hover` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--header-height` `--hero-chrome-above` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-lede` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-rgb` `--radius-lg` `--radius-pill` `--space-1` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-9` `--text-body` `--text-display` `--text-h1` `--text-h3` `--text-micro` `--text-small` `--tracking-body` `--tracking-display` `--tracking-mono-tight` `--viewport-h`
 
-**Classes scoped** : .acc .btn .hsm .hsm--illus .hsm--illus-left .hsm--illus-right .hsm-badge .hsm-badges .hsm-ctas .hsm-def-kicker .hsm-grid .hsm-illus .hsm-illus-wrap .hsm-kicker .hsm-lede .hsm-media .hsm-subtitle .hsm-text--illus .hsm-title .hsm-title--illus .masthead-bar .problem-statement__text .u-serif-accent
+**Classes scoped** : .acc .btn .hsm .hsm--illus .hsm--illus-left .hsm--illus-right .hsm-badge .hsm-badges .hsm-ctas .hsm-def-kicker .hsm-grid .hsm-illus .hsm-illus-wrap .hsm-kicker .hsm-lede .hsm-lede--solo .hsm-media .hsm-subtitle .hsm-text--illus .hsm-title .hsm-title--illus .masthead-bar .problem-statement__text .u-serif-accent
 
-**Dette hardcode** : 16 valeur(s) — -0.015em, 0px, 100%, 1px, 38%, 45%, 50%, 60%
+**Dette hardcode** : 17 valeur(s) — -0.015em, 0px, 100%, 1px, 2px, 38%, 45%, 50%
 
-**Agent** : Espacement : --space-1 --space-10 --space-2. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 16 litteral(s) hardcode(s) (-0.015em, 0px, 100%).
+**Agent** : Espacement : --space-1 --space-10 --space-2. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-display --font-mono. Dette : 17 litteral(s) hardcode(s) (-0.015em, 0px, 100%).
 
 ---
 
 ### `hero-stack-rhythm`
 
-> Héro plein écran en une seule colonne resserrée, au rythme vertical généreux : fil d'Ariane, kicker, titre serif, lede, badges inline séparés par hairlines, 2 CTA, bande de 4 KPI. Variante paper et ink, responsive.
+> Héro plein écran en une seule colonne resserrée, au rythme vertical généreux : fil d'Ariane, kicker, titre serif, lede, badges inline séparés par hairlines, 2 CTA, bande de 4 KPI. Variante paper et ink, responsive.
 > HeroStackRhythm · src/components/sections/HeroStackRhythm.astro · marketing/hero-header-sections
 > status : stable · tags : breadcrumb, hero, kpi, rhythm, stack
 
@@ -4336,7 +4336,7 @@
 
 ### `hero-summary-rail`
 
-> Héro plein écran asymétrique (~70/30) façon revue : colonne principale (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec un sommaire typographique de 3 entrées (label mono accent + titre serif court + sous-ligne). Zéro média. Variante paper et ink, responsive.
+> Héro plein écran asymétrique (~70/30) façon revue : colonne principale (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec un sommaire typographique de 3 entrées (label mono accent + titre serif court + sous-ligne). Zéro média. Variante paper et ink, responsive.
 > HeroSummaryRail · src/components/sections/HeroSummaryRail.astro · marketing/hero-header-sections
 > status : stable · tags : asymmetric, hero, magazine, summary
 
@@ -4368,7 +4368,7 @@
 
 ### `hero-tech-layer`
 
-> Hero de couche technologique : triangles SVG signature, layer badge (claude/os/orch), h1 + lead italique, CTA et meta.
+> Hero de couche technologique : triangles SVG signature, layer badge (claude/os/orch), h1 + lead italique, CTA et meta.
 > HeroOfferDetail · src/components/sections/HeroOfferDetail.astro · marketing/hero-header-sections
 > status : stable · tags : hero, layer, technology, triangles
 
@@ -4400,7 +4400,7 @@
 
 ### `hero-tech-signature`
 
-> Héro plein écran asymétrique (~68/32) à signature dominante (trame éditoriale + sigil) : colonne principale (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec 2 grands numéraux serif. Variante paper et ink, responsive.
+> Héro plein écran asymétrique (~68/32) à signature dominante (trame éditoriale + sigil) : colonne principale (kicker, titre serif accent, lede, 2 CTA, sous-CTA), rail droit avec 2 grands numéraux serif. Variante paper et ink, responsive.
 > HeroTechSignature · src/components/sections/HeroTechSignature.astro · marketing/hero-header-sections
 > status : stable · tags : asymmetric, hero, kpi, signature
 
@@ -4432,7 +4432,7 @@
 
 ### `hero-thin-media`
 
-> Héro plein écran très asymétrique (~72/28) : colonne dominante (kicker, titre serif accent, lede, badges pills mono, 2 CTA), rail droit avec une bande média line-art verticale mince (currentColor, lisible paper et ink). Variante paper et ink, responsive.
+> Héro plein écran très asymétrique (~72/28) : colonne dominante (kicker, titre serif accent, lede, badges pills mono, 2 CTA), rail droit avec une bande média line-art verticale mince (currentColor, lisible paper et ink). Variante paper et ink, responsive.
 > HeroThinMedia · src/components/sections/HeroThinMedia.astro · marketing/hero-header-sections
 > status : stable · tags : asymmetric, hero, media, thin
 
@@ -4465,7 +4465,7 @@
 
 ### `hero-trizone`
 
-> Héro plein écran multi-zones : titre serif accent pleine largeur, puis une rangée de 3 zones asymétriques séparées par hairlines (lede + 2 CTA · mini-map 6 capacités · 2 KPI serif). Variante paper et ink, responsive.
+> Héro plein écran multi-zones : titre serif accent pleine largeur, puis une rangée de 3 zones asymétriques séparées par hairlines (lede + 2 CTA · mini-map 6 capacités · 2 KPI serif). Variante paper et ink, responsive.
 > HeroTrizone · src/components/sections/HeroTrizone.astro · marketing/hero-header-sections
 > status : stable · tags : hero, kpi, minimap, trizone
 
@@ -4498,7 +4498,7 @@
 
 ### `hero-tunnel-step`
 
-> Hero d'étape de tunnel : kicker accent + barre de progression [01][02]... + h1 (variante hero ou section) + lede.
+> Hero d'étape de tunnel : kicker accent + barre de progression [01][02]... + h1 (variante hero ou section) + lede.
 > HeroTunnelStep · src/components/sections/HeroTunnelStep.astro · marketing/hero-header-sections
 > status : stable · tags : funnel, hero, progress, step, tunnel
 
@@ -4528,7 +4528,7 @@
 
 ### `hero-utility-masthead`
 
-> (déprécié → hero-hub-masthead variant=detail) Masthead utilitaire générique (about, méthode, academy intro) : kicker, h1 monumental, lede display italique, alignement gauche ou centré.
+> (déprécié → hero-hub-masthead variant=detail) Masthead utilitaire générique (about, méthode, academy intro) : kicker, h1 monumental, lede display italique, alignement gauche ou centré.
 > HeroCentered · src/components/sections/HeroCentered.astro · marketing/hero-header-sections
 > status : deprecated · tags : editorial, hero, masthead, utility
 
@@ -4545,13 +4545,13 @@
 | `lede_en` | string | oui |  |  |
 | `lede_fr` | string | oui |  |  |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-13` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
+**Tokens** : `--accent` `--accent-text` `--dur-fast` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--gut` `--hahub-top-pad` `--hairline` `--hairline-strong` `--hcs-h1-gap` `--hcs-top-pad` `--he-top-pad` `--header-height` `--hero-course-top-pad` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-h2` `--leading-lede` `--leading-prose` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--radius-xs` `--sec-grid` `--sec-pad` `--section-base` `--space-1` `--space-10` `--space-11` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--spec-cols` `--text-body` `--text-display` `--text-h1` `--text-h2` `--text-h3` `--text-small` `--tracking-display` `--tracking-mono` `--tracking-mono-tight` `--wrap-prose`
 
 **Classes scoped** : .css .hero-academy-hub .hero-academy-hub__heading .hero-academy-hub__hero .hero-academy-hub__kicker .hero-academy-hub__lede .hero-academy-hub__stats .hero-academy-hub__stats-text .hero-academy-hub--unwrapped .hero-case-study .hero-case-study__deco .hero-case-study__eyebrow .hero-case-study__h1 .hero-case-study__illus .hero-case-study__mast .hero-case-study__mast--illus .hero-case-study__mast--left .hero-case-study__mast--right .hero-case-study__num .hero-case-study__spec .hero-case-study__spec-l .hero-case-study__spec-v .hero-case-study__specs .hero-case-study__specs-grid .hero-centered .hero-centered__ctas .hero-centered__inner .hero-course .hero-course__btn-ghost .hero-course__btn-primary .hero-course__btn-primary--disabled .hero-course__cta .hero-course__hd .hero-course__hd--legacy-ghost .hero-course__lede .hero-course__pill .hero-course__pill--accent .hero-course__pill--price .hero-course__pills .hero-course__title .hero-detail-menu .hero-detail-menu__h1 .hero-detail-menu__lede .hero-detail-menu__num .hero-detail-menu__parent .hero-essay .hero-essay__h1 .hero-essay__hd .hero-essay__hd--illus .hero-essay__hd--left .hero-essay__hd--right .hero-essay__illus .hero-essay__image .hero-essay__kicker .hero-essay__lede .hero-essay__meta .hero-hub-listing .hero-hub-listing__deco .hero-hub-listing__filters .hero-hub-listing__h1 .hero-hub-listing__kicker .hero-hub-listing__lede .hero-hub-listing--bordered .hero-hub-listing--standard .hero-hub-masthead .hero-hub-masthead__h1 .hero-hub-masthead__kicker .hero-hub-masthead__lede .hero-hub-masthead--standard .hero-landing .hero-landing__avail .hero-landing__btn-primary .hero-landing__btn-secondary .hero-landing__ctas .hero-landing__eyebrow .hero-landing__h1 .hero-landing__lede .hero-problem-index .hero-problem-index__canonical .hero-problem-index__geo .hero-problem-index__h1 .hero-problem-index__kicker .hero-problem-index__lede .hero-service-detail .hero-service-detail__h1 .hero-service-detail__lede .hero-service-detail__metric .hero-service-detail__metric-l .hero-service-detail__metric-v .hero-service-detail__metrics .hero-service-detail__num .hero-service-masthead .hero-service-masthead__h1 .hero-service-masthead__lede .hero-service-masthead__num .hero-utility .hero-utility__h1 .hero-utility__kicker .hero-utility__lede .hero-utility__role .hero-utility--centered .hero-utility--standard .wrap-wide
 
-**Dette hardcode** : 38 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
+**Dette hardcode** : 37 valeur(s) — -0.015em, -0.01em, -0.028em, -0.02em, .1em, #118, 0.06em, 0.1em
 
-**Agent** : Layout : `align`, `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 38 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
+**Agent** : Layout : `align`, `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-11. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 37 litteral(s) hardcode(s) (-0.015em, -0.01em, -0.028em).
 
 ---
 
@@ -4582,7 +4582,7 @@
 
 ### `tunnel-step-hero`
 
-> Hero d'étape tunnel V2 : kicker calculé (offre_label + step/progress_total) + barre [NN] + h1 (hero ou section) + lede.
+> Hero d'étape tunnel V2 : kicker calculé (offre_label + step/progress_total) + barre [NN] + h1 (hero ou section) + lede.
 > HeroTunnelStep · src/components/sections/HeroTunnelStep.astro · marketing/hero-header-sections
 > status : stable · tags : funnel, hero, kicker-computed, progress, step, tunnel
 
@@ -4612,7 +4612,7 @@
 
 ### `course-catalog-table`
 
-> Tableau du catalogue formations : titre de section et lignes (#, titre, niveau en pill, durée, prix, flèche), une formation par ligne.
+> Tableau du catalogue formations : titre de section et lignes (#, titre, niveau en pill, durée, prix, flèche), une formation par ligne.
 > CourseCatalogTable · src/components/sections/CourseCatalogTable.astro · marketing/index-sections
 > status : stable · tags : catalog, courses, school, table
 
@@ -4639,7 +4639,7 @@
 
 ### `learning-path-list`
 
-> Liste de parcours : titre de section et une ligne par parcours (titre en gras + description).
+> Liste de parcours : titre de section et une ligne par parcours (titre en gras + description).
 > LearningPathList · src/components/sections/LearningPathList.astro · marketing/index-sections
 > status : stable · tags : list, paths, school
 
@@ -4686,21 +4686,21 @@
 | `list_html_en` | string | non |  |  |
 | `list_html_fr` | string | non |  |  |
 
-**Tokens** : `--font-mono` `--font-sans` `--fw-medium` `--fw-semibold` `--hairline` `--ink` `--ink-2` `--leading-lede` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--section-loose` `--space-3` `--space-4` `--space-5` `--space-6` `--space-9` `--text-display` `--text-h3` `--text-small`
+**Tokens** : `--font-mono` `--font-sans` `--fw-medium` `--fw-semibold` `--hairline` `--header-height` `--ink` `--ink-2` `--leading-lede` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--section-loose` `--space-3` `--space-4` `--space-5` `--space-6` `--space-8` `--space-9` `--text-display` `--text-h3` `--text-small`
 
 **Classes scoped** : .demo-list-row .list-body .list-filters .list-footer .list-h1 .list-hd .list-kicker .list-lede
 
 **Tailwind** : list-body list-filters list-footer list-h1 list-hd list-kicker list-lede
 
-**Dette hardcode** : 5 valeur(s) — -0.015em, #118, 140px, 1px, 760px
+**Dette hardcode** : 4 valeur(s) — -0.015em, #118, 1px, 760px
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-3 --space-4 --space-5. Couleur : --ink --ink-2 --muted. Typographie : --font-mono --font-sans. Dette : 5 litteral(s) hardcode(s) (-0.015em, #118, 140px).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-3 --space-4 --space-5. Couleur : --ink --ink-2 --muted. Typographie : --font-mono --font-sans. Dette : 4 litteral(s) hardcode(s) (-0.015em, #118, 1px).
 
 ---
 
 ### `related-links`
 
-> Bloc compact de maillage interne : groupes de liens internes contextuels en colonnes, avec petit label de groupe et description optionnelle. Renforce le SEO et oriente la navigation en fin de page.
+> Bloc compact de maillage interne : groupes de liens internes contextuels en colonnes, avec petit label de groupe et description optionnelle. Renforce le SEO et oriente la navigation en fin de page.
 > RelatedLinks · src/sections/related-links/Component.astro · marketing/index-sections
 > status : stable · tags : compact, explorer, liens internes, maillage, navigation, seo
 
@@ -4721,7 +4721,7 @@
 
 ### `used-service-callout`
 
-> Encadre compact « offre(s) utilisee(s) » : liste de cross-liens vers les services mobilises sur un projet, bord gauche accent.
+> Encadre compact « offre(s) utilisee(s) » : liste de cross-liens vers les services mobilises sur un projet, bord gauche accent.
 > UsedServiceCallout · src/sections/used-service-callout/Component.astro · marketing/index-sections
 > status : stable · tags : callout, case-study, cross-link, internal-mesh, services
 
@@ -4778,7 +4778,7 @@
 
 ### `integrations-grid`
 
-> Grille de logos d’intégrations groupés par catégorie (CRM, communication, données). Répond à l’objection « est-ce que ça se branche à nos outils ? » d’un coup d’œil.
+> Grille de logos d’intégrations groupés par catégorie (CRM, communication, données). Répond à l’objection « est-ce que ça se branche à nos outils ? » d’un coup d’œil.
 > IntegrationsGrid · src/components/sections/IntegrationsGrid.astro · marketing/logo-sections
 > status : stable · tags : connectors, ecosystem, grid, integrations, logos
 
@@ -4807,7 +4807,7 @@
 
 ### `logo-marquee`
 
-> Bandeau de logos image à défilement infini (« ils nous font confiance »), marquee CSS, grayscale optionnel. Respecte prefers-reduced-motion. Distinct du marquee-band texte mono.
+> Bandeau de logos image à défilement infini (« ils nous font confiance »), marquee CSS, grayscale optionnel. Respecte prefers-reduced-motion. Distinct du marquee-band texte mono.
 > LogoMarquee · src/components/sections/LogoMarquee.astro · marketing/logo-sections
 > status : stable · tags : image, logos, marquee, scroll, trusted-by
 
@@ -4916,7 +4916,7 @@
 
 ### `asymmetric-services`
 
-> Services en rangées asymétriques (AsymmetricServiceRow) qui alternent gauche/droite : numéro display, nom, body et flèche, signature de /manifesto Acte II.
+> Services en rangées asymétriques (AsymmetricServiceRow) qui alternent gauche/droite : numéro display, nom, body et flèche, signature de /manifesto Acte II.
 > AsymmetricServices · src/components/sections/AsymmetricServices.astro · marketing/manifesto-sections
 > status : stable · tags : alternating, asymmetric, editorial, manifesto, rows, services
 
@@ -4949,7 +4949,7 @@
 
 ### `bordered-pullquote`
 
-> Citation manifeste a filet gauche : corps large avec accent italique + signature mono. Rendu du corps en HTML (accent <i>).
+> Citation manifeste a filet gauche : corps large avec accent italique + signature mono. Rendu du corps en HTML (accent <i>).
 > BorderedPullquote · src/sections/bordered-pullquote/Component.astro · marketing/manifesto-sections
 > status : stable · tags : author, bordered, editorial, manifesto, pullquote, quote
 
@@ -4976,7 +4976,7 @@
 
 ### `manifesto-act`
 
-> Acte numéroté de manifeste : label sticky (numéro romain + sous-titre), statement XL et rangée de chiffres massifs optionnelle, tone encre ou paper.
+> Acte numéroté de manifeste : label sticky (numéro romain + sous-titre), statement XL et rangée de chiffres massifs optionnelle, tone encre ou paper.
 > ManifestoAct · src/components/sections/ManifestoAct.astro · marketing/manifesto-sections
 > status : stable · tags : act, ink, manifesto, numbered, stats, sticky
 
@@ -5007,7 +5007,7 @@
 
 ### `manifesto-statement`
 
-> Déclaration manifeste plein écran : kicker mono et statement XL en sans, relevés italiques serif, tone encre (interlude console) ou terracotta avec grille translucide.
+> Déclaration manifeste plein écran : kicker mono et statement XL en sans, relevés italiques serif, tone encre (interlude console) ou terracotta avec grille translucide.
 > ManifestoStatement · src/components/sections/ManifestoStatement.astro · marketing/manifesto-sections
 > status : stable · tags : accent, editorial, fullscreen, ink, manifesto, statement
 
@@ -5037,7 +5037,7 @@
 
 ### `cta-newsletter-footer`
 
-> Capture email compacte multi-colonne de type pré-footer : titre, champ, bouton et mention RGPD sur une ligne. Sombre par défaut pour clore la page sur l’abonnement.
+> Capture email compacte multi-colonne de type pré-footer : titre, champ, bouton et mention RGPD sur une ligne. Sombre par défaut pour clore la page sur l’abonnement.
 > CtaNewsletterFooter · src/components/sections/CtaNewsletterFooter.astro · marketing/newsletter-sections
 > status : stable · tags : capture, cta, email, newsletter, pre-footer
 
@@ -5106,7 +5106,7 @@
 
 ### `engagement-ledger`
 
-> Registre tarifaire : un parcours d’engagement lu ligne à ligne (repère d’étape, prestation, contenu, durée, prix aligné à droite, action). Ni cartes ni onglets : tout le parcours visible d’un regard, avec un bloc de lignes secondaires en retrait.
+> Registre tarifaire : un parcours d’engagement lu ligne à ligne (repère d’étape, prestation, contenu, durée, prix aligné à droite, action). Ni cartes ni onglets : tout le parcours visible d’un regard, avec un bloc de lignes secondaires en retrait.
 > EngagementLedger · src/sections/engagement-ledger/Component.astro · marketing/pricing-sections
 > status : stable · tags : engagement, ledger, pricing, rate-card, steps
 
@@ -5129,7 +5129,7 @@
 
 **Tokens** : `--accent-text` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--hairline` `--ink` `--ink-2` `--leading-h2` `--leading-h3` `--leading-lede` `--leading-relaxed` `--muted` `--paper` `--paper-rgb` `--space-1` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--text-body` `--text-h2` `--text-h3` `--text-small` `--text-title-lg` `--tracking-display` `--tracking-mono-tight` `--wrap-read`
 
-**Classes scoped** : .is-entry .ledger .ledger__aside .ledger__aside-body .ledger__aside-head .ledger__aside-items .ledger__aside-price .ledger__aside-title .ledger__body .ledger__cost .ledger__cta .ledger__footnote .ledger__head .ledger__includes .ledger__lede .ledger__name .ledger__price .ledger__row .ledger__rows .ledger__step .ledger__terms .ledger__title
+**Classes scoped** : .is-entry .ledger .ledger__aside .ledger__aside-body .ledger__aside-head .ledger__aside-items .ledger__aside-price .ledger__aside-title .ledger__body .ledger__cost .ledger__cta .ledger__footnote .ledger__head .ledger__includes .ledger__lede .ledger__name .ledger__price .ledger__row .ledger__rows .ledger__step .ledger__terms .ledger__title .ledger--page
 
 **Dette hardcode** : 12 valeur(s) — 0.25em, 0.35em, 0.45em, 0.7em, 1100px, 15rem, 18rem, 1px
 
@@ -5139,7 +5139,7 @@
 
 ### `pricing-cards`
 
-> Grille de 2 à 4 cartes de prix côte à côte avec une carte « Recommandé » mise en avant, prix, période, features et CTA par carte. Ancrage par contraste.
+> Grille de 2 à 4 cartes de prix côte à côte avec une carte « Recommandé » mise en avant, prix, période, features et CTA par carte. Ancrage par contraste.
 > PricingCards · src/components/sections/PricingCards.astro · marketing/pricing-sections
 > status : stable · tags : cards, plans, pricing, recommended, tiers
 
@@ -5166,7 +5166,7 @@
 | `placement` | unknown | oui |  |  |
 | `tiers` | array | oui |  | min:2 max:4 |
 
-**Tokens** : `--accent-rgb` `--accent-sur-clair` `--accent-text` `--dur-hover` `--dur-trim` `--ease` `--font-mono` `--font-sans` `--fw-regular` `--fw-semibold` `--hairline` `--hairline-strong` `--ink` `--ink-2` `--leading-body` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--pricing-cards-gap` `--radius-pill` `--sec-col-min` `--space-1` `--space-12` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--text-h2` `--text-h3` `--text-small`
+**Tokens** : `--accent-rgb` `--accent-sur-clair` `--accent-text` `--dur-hover` `--dur-trim` `--ease` `--font-mono` `--font-sans` `--fw-regular` `--fw-semibold` `--hairline` `--hairline-strong` `--ink` `--ink-2` `--leading-body` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--pricing-cards-gap` `--radius-pill` `--sec-col-min` `--space-1` `--space-12` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--space-9` `--spacing-block` `--text-h2` `--text-h3` `--text-small` `--wrap-prose`
 
 **Classes scoped** : .actions .align .css .header .is-featured .justify .pricing-cards .pricing-cards__badge .pricing-cards__btn .pricing-cards__card .pricing-cards__card-hd .pricing-cards__features .pricing-cards__footnote .pricing-cards__grid .pricing-cards__header .pricing-cards__idx .pricing-cards__lede .pricing-cards__name .pricing-cards__period .pricing-cards__price .pricing-cards__price-k .sec-collection .sec-grid .sec-item .wrap-wide
 
@@ -5196,21 +5196,21 @@
 | `plans` | array | oui |  | min:2 max:4 |
 | `rows` | array | oui |  | min:2 |
 
-**Tokens** : `--accent` `--accent-rgb` `--accent-text` `--dur-fast` `--ease-out` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--ink` `--leading-body` `--leading-h3` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--space-1` `--space-2` `--space-3` `--space-4` `--space-5` `--spacing-block` `--text-body` `--text-h2` `--text-h3` `--text-small` `--tracking-mono`
+**Tokens** : `--accent` `--accent-rgb` `--accent-text` `--dur-fast` `--ease-out` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--ink` `--leading-body` `--leading-h3` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--space-1` `--space-2` `--space-3` `--space-4` `--space-5` `--spacing-block` `--text-body` `--text-h2` `--text-h3` `--text-kicker` `--text-small` `--tracking-mono`
 
 **Classes scoped** : .comparison-table .comparison-table__bool .comparison-table__bool--no .comparison-table__bool--yes .comparison-table__cell .comparison-table__feature .comparison-table__wrap .pcm .pcm__body .pcm__btn .pcm__cell .pcm__cell--featured .pcm__col-feature .pcm__col-plan .pcm__col-plan--featured .pcm__feature .pcm__feature-label .pcm__glyph .pcm__glyph--no .pcm__glyph--yes .pcm__group .pcm__plan-cta .pcm__plan-name .pcm__plan-note .pcm__plan-price .pcm__row .pcm__scroll .pcm__table .pcm__value .sr-only
 
 **Tailwind** : sr-only
 
-**Dette hardcode** : 11 valeur(s) — -1px, .14em, 100%, 180px, 1px, 200px, 2px, 40%
+**Dette hardcode** : 13 valeur(s) — -1px, .14em, 100%, 180px, 1px, 200px, 2px, 40%
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-rgb --accent-text. Typographie : --font-mono --font-sans. Dette : 11 litteral(s) hardcode(s) (-1px, .14em, 100%).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-rgb --accent-text. Typographie : --font-mono --font-sans. Dette : 13 litteral(s) hardcode(s) (-1px, .14em, 100%).
 
 ---
 
 ### `pricing-single-highlight`
 
-> Offre mono-produit en grand format : une carte large centrée avec prix d'ancrage, liste de bénéfices, garantie et CTA fort. Idéal landing mono-offre.
+> Offre mono-produit en grand format : une carte large centrée avec prix d'ancrage, liste de bénéfices, garantie et CTA fort. Idéal landing mono-offre.
 > PricingSingleHighlight · src/components/sections/PricingSingleHighlight.astro · marketing/pricing-sections
 > status : stable · tags : anchor, guarantee, highlight, offer, pricing, single
 
@@ -5306,9 +5306,9 @@
 
 **Tailwind** : sr-only
 
-**Dette hardcode** : 27 valeur(s) — -1px, -4px, .12em, 100%, 10px, 112px, 144px, 156px
+**Dette hardcode** : 30 valeur(s) — -1px, -4px, .12em, 100%, 10px, 112px, 1180px, 144px
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 27 litteral(s) hardcode(s) (-1px, -4px, .12em).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 30 litteral(s) hardcode(s) (-1px, -4px, .12em).
 
 ---
 
@@ -5349,7 +5349,7 @@
 
 ### `diagnostic-stages`
 
-> Auto-diagnostic « Où en êtes-vous ? » : 4 à 6 stades de maturité en cards horizontales cliquables, le stade courant relevé en accent (« vous êtes ici »). Situe le visiteur et l’oriente vers l’étape suivante (conversion + qualification). Déclinaison optionnelle `quizCta` : bande CTA (carte ink illustration + bouton) sous la piste, qui pousse au quiz d’auto-positionnement.
+> Auto-diagnostic « Où en êtes-vous ? » : 4 à 6 stades de maturité en cards horizontales cliquables, le stade courant relevé en accent (« vous êtes ici »). Situe le visiteur et l’oriente vers l’étape suivante (conversion + qualification). Déclinaison optionnelle `quizCta` : bande CTA (carte ink illustration + bouton) sous la piste, qui pousse au quiz d’auto-positionnement.
 > DiagnosticStages · src/components/sections/DiagnosticStages.astro · marketing/process-sections
 > status : stable · tags : conversion, diagnostic, maturity, quiz-cta, self-assessment, stages
 
@@ -5384,7 +5384,7 @@
 
 ### `journey-steps`
 
-> Parcours en 3 temps : icône cercle avec badge numéro, titre, description et pill highlight par étape, connecteur accent entre étapes. Horizontal desktop, vertical mobile. Idéal funnel ou onboarding.
+> Parcours en 3 temps : icône cercle avec badge numéro, titre, description et pill highlight par étape, connecteur accent entre étapes. Horizontal desktop, vertical mobile. Idéal funnel ou onboarding.
 > JourneySteps · src/components/sections/JourneySteps.astro · marketing/process-sections
 > status : stable · tags : funnel, journey, onboarding, parcours, process, steps
 
@@ -5411,7 +5411,7 @@
 
 ### `method-diagram-list`
 
-> Bloc methode : entete + diagramme de process (SVG de marque) + liste numerotee de phases (numero mono + titre + corps).
+> Bloc methode : entete + diagramme de process (SVG de marque) + liste numerotee de phases (numero mono + titre + corps).
 > MethodDiagramList · src/sections/method-diagram-list/Component.astro · marketing/process-sections
 > status : stable · tags : author, diagram, method, numbered, process, steps
 
@@ -5439,7 +5439,7 @@
 
 ### `process-steps`
 
-> « Comment ça marche » en étapes numérotées verticales : numéro, titre, description et meta par étape, connecteurs visuels entre paliers, fonds paper à ink.
+> « Comment ça marche » en étapes numérotées verticales : numéro, titre, description et meta par étape, connecteurs visuels entre paliers, fonds paper à ink.
 > ProcessSteps · src/components/sections/ProcessSteps.astro · marketing/process-sections
 > status : stable · tags : how-it-works, method, numbered, onboarding, process, steps
 
@@ -5470,7 +5470,7 @@
 
 ### `key-metric-grid`
 
-> Grille de métriques chiffrées magnifiées (style FT/Bloomberg) composant l'atome KeyMetric : chiffre dominant, label mono, delta optionnel. Axes size/align/variant et 2 à 4 colonnes, fond alterné.
+> Grille de métriques chiffrées magnifiées (style FT/Bloomberg) composant l'atome KeyMetric : chiffre dominant, label mono, delta optionnel. Axes size/align/variant et 2 à 4 colonnes, fond alterné.
 > KeyMetricGrid · src/components/sections/KeyMetricGrid.astro · marketing/stats-sections
 > status : stable · tags : editorial, grid, key-metric, kpi, metrics, stats
 
@@ -5527,7 +5527,7 @@
 
 ### `metric-shift`
 
-> Comparaison avant → après : valeur initiale et finale magnifiées, delta.
+> Comparaison avant → après : valeur initiale et finale magnifiées, delta.
 > MetricShift · src/components/sections/MetricShift.astro · marketing/stats-sections
 > status : stable · tags : before-after, metrics, proof, results
 
@@ -5585,7 +5585,7 @@
 
 ### `roi-band`
 
-> Bande ROI sur fond ink : en-tête eyebrow et titre display, chiffres KeyMetric placés en asymétrie 6/5.
+> Bande ROI sur fond ink : en-tête eyebrow et titre display, chiffres KeyMetric placés en asymétrie 6/5.
 > RoiBand · src/components/sections/RoiBand.astro · marketing/stats-sections
 > status : stable · tags : metrics, proof, roi, solutions, stats
 
@@ -5699,7 +5699,7 @@
 
 ### `stats-bento`
 
-> Quatre KPI en grille bento de tailles inegales : une grande cellule avec chiffre geant et trois cellules secondaires, plus un bandeau bas pleine largeur.
+> Quatre KPI en grille bento de tailles inegales : une grande cellule avec chiffre geant et trois cellules secondaires, plus un bandeau bas pleine largeur.
 > StatsBento · src/components/sections/StatsBento.astro · marketing/stats-sections
 > status : stable · tags : bento, kpi, metrics, stats
 
@@ -5734,7 +5734,7 @@
 
 ### `data-table`
 
-> Table de données neutre générique : en-tête optionnel, colonnes avec alignements, lignes et cellules typées (emphase), zébrures et légende. Distincte des tables habillées terminal ou éditoriale.
+> Table de données neutre générique : en-tête optionnel, colonnes avec alignements, lignes et cellules typées (emphase), zébrures et légende. Distincte des tables habillées terminal ou éditoriale.
 > DataTable · src/components/sections/DataTable.astro · marketing/table-sections
 > status : stable · tags : comparison, data, neutral, rows, striped, table
 
@@ -5767,7 +5767,7 @@
 
 ### `editorial-write-feed`
 
-> Feed éditorial en lignes cliquables (EditorialWriteRow) : date, tag, texte et flèche par ligne, tone paper ou ink, lien meta type /feed.xml.
+> Feed éditorial en lignes cliquables (EditorialWriteRow) : date, tag, texte et flèche par ligne, tone paper ou ink, lien meta type /feed.xml.
 > EditorialWriteFeed · src/components/sections/EditorialWriteFeed.astro · marketing/table-sections
 > status : stable · tags : changelog, editorial, feed, rows, table, writing
 
@@ -5797,7 +5797,7 @@
 
 ### `terminal-table`
 
-> Table terminal configurable (frame TerminalTable) : en-tête kicker/meta, titre, puis colonnes, headers et lignes cliquables avec rôle typographique par cellule.
+> Table terminal configurable (frame TerminalTable) : en-tête kicker/meta, titre, puis colonnes, headers et lignes cliquables avec rôle typographique par cellule.
 > TerminalTableSection · src/components/sections/TerminalTableSection.astro · marketing/table-sections
 > status : stable · tags : console, data, rows, services, table, terminal
 
@@ -5832,7 +5832,7 @@
 
 ### `author-byline`
 
-> Ligne auteur compacte E-E-A-T sous un h1 d'article : avatar optionnel, nom, rôle, dates de publication et mise à jour, lien vers la page profil. Beaucoup plus léger qu'un hero auteur.
+> Ligne auteur compacte E-E-A-T sous un h1 d'article : avatar optionnel, nom, rôle, dates de publication et mise à jour, lien vers la page profil. Beaucoup plus léger qu'un hero auteur.
 > AuthorByline · src/components/sections/AuthorByline.astro · marketing/team-sections
 > status : stable · tags : article, author, byline, eeat, team
 
@@ -5863,7 +5863,7 @@
 
 ### `team-bio-grid`
 
-> Grille d’équipe : photo, nom, rôle et bio courte par membre, en 2 à 4 colonnes alignées. Idéale pour une page À propos ou Équipe qui humanise la marque.
+> Grille d’équipe : photo, nom, rôle et bio courte par membre, en 2 à 4 colonnes alignées. Idéale pour une page À propos ou Équipe qui humanise la marque.
 > TeamBioGrid · src/components/sections/TeamBioGrid.astro · marketing/team-sections
 > status : stable · tags : about, bio, grid, people, team
 
@@ -5895,7 +5895,7 @@
 
 ### `agentic-terminal`
 
-> Mockup IDE agentique : fenêtre macOS, explorateur de fichiers, prompt utilisateur et bloc de code qui s'écrit en direct caractère par caractère, puis message de succès, footer stats et badges. Fond encre, accent terracotta.
+> Mockup IDE agentique : fenêtre macOS, explorateur de fichiers, prompt utilisateur et bloc de code qui s'écrit en direct caractère par caractère, puis message de succès, footer stats et badges. Fond encre, accent terracotta.
 > AgenticTerminal · src/components/sections/AgenticTerminal.astro · marketing/terminal-sections
 > status : stable · tags : agentic, animated, cli, code, ide, live, terminal, typing
 
@@ -5939,7 +5939,7 @@
 
 ### `code-showcase`
 
-> Vitrine de code annoté pour devtools/SaaS technique : copy explicative, bloc code mono avec numéros de ligne et commentaires bilingues alignés, label fichier et langage, tone encre ou paper.
+> Vitrine de code annoté pour devtools/SaaS technique : copy explicative, bloc code mono avec numéros de ligne et commentaires bilingues alignés, label fichier et langage, tone encre ou paper.
 > CodeShowcase · src/components/sections/CodeShowcase.astro · marketing/terminal-sections
 > status : stable · tags : code, devtools, mono, saas, showcase, syntax
 
@@ -5972,7 +5972,7 @@
 
 ### `product-reel`
 
-> Reel produit scroll-driven : étapes à gauche pilotées au scroll, console terminal à droite dont le contenu change par écran. Viewport sticky.
+> Reel produit scroll-driven : étapes à gauche pilotées au scroll, console terminal à droite dont le contenu change par écran. Viewport sticky.
 > ProductReel · src/components/sections/ProductReel.astro · marketing/terminal-sections
 > status : stable · tags : interactive, product, scroll-driven, scrollytelling, showcase, sticky, terminal
 
@@ -5988,7 +5988,7 @@
 
 ### `terminal-metrics-strip`
 
-> Strip KPI télémétrie tout mono : 2 à 6 cellules clé/valeur bordées de hairlines, esthétique console (uptime, agents, release), fonds paper, paper-2 ou ink.
+> Strip KPI télémétrie tout mono : 2 à 6 cellules clé/valeur bordées de hairlines, esthétique console (uptime, agents, release), fonds paper, paper-2 ou ink.
 > TerminalMetricsStrip · src/components/sections/TerminalMetricsStrip.astro · marketing/terminal-sections
 > status : stable · tags : kpi, metrics, mono, strip, telemetry, terminal
 
@@ -6013,7 +6013,7 @@
 
 ### `terminal-mockup`
 
-> Console terminal configurable (frame TerminalMockup) : copy optionnelle à gauche, lignes cmd/out/ok/comment et curseur clignotant, layout split ou pleine largeur.
+> Console terminal configurable (frame TerminalMockup) : copy optionnelle à gauche, lignes cmd/out/ok/comment et curseur clignotant, layout split ou pleine largeur.
 > TerminalMockupSection · src/components/sections/TerminalMockupSection.astro · marketing/terminal-sections
 > status : stable · tags : cli, console, mockup, platform, split, terminal
 
@@ -6103,7 +6103,7 @@
 
 ### `case-featured-grid`
 
-> Grille de cas clients « featured » : un cas mis en avant (colonne large, cover optionnelle) plus des cas secondaires en lignes numérotées, avec chip de provenance.
+> Grille de cas clients « featured » : un cas mis en avant (colonne large, cover optionnelle) plus des cas secondaires en lignes numérotées, avec chip de provenance.
 > CaseFeaturedGrid · src/components/sections/CaseFeaturedGrid.astro · marketing/testimonial-sections
 > status : stable · tags : case-study, featured, grid, listing, proof
 
@@ -6141,7 +6141,7 @@
 
 ### `case-split`
 
-> Cas client en split dark/light 50/50 : récit du cas à gauche (titre, body, CTA) et résultats chiffrés à droite.
+> Cas client en split dark/light 50/50 : récit du cas à gauche (titre, body, CTA) et résultats chiffrés à droite.
 > CaseSplit · src/components/sections/CaseSplit.astro · marketing/testimonial-sections
 > status : stable · tags : case-study, results, solutions, split, testimonial
 
@@ -6172,7 +6172,7 @@
 
 ### `case-spotlight`
 
-> Vitrine de cas concret insérable partout : carte INK avec visuel habillé + titre serti d’un relevé accent, citation à barre accent, métriques massives latérales, tags méta et CTA. Levier de conversion à fort impact.
+> Vitrine de cas concret insérable partout : carte INK avec visuel habillé + titre serti d’un relevé accent, citation à barre accent, métriques massives latérales, tags méta et CTA. Levier de conversion à fort impact.
 > CaseSpotlight · src/components/sections/CaseSpotlight.astro · marketing/testimonial-sections
 > status : stable · tags : case, conversion, dark, metrics, proof, spotlight
 
@@ -6211,7 +6211,7 @@
 
 ### `editorial-case-grid`
 
-> Grille editoriale de cas clients : en-tete numerote + titre + intro, puis cartes EditorialCaseCard en 2 colonnes avec decalage vertical alterne (signature /manifesto Acte IV).
+> Grille editoriale de cas clients : en-tete numerote + titre + intro, puis cartes EditorialCaseCard en 2 colonnes avec decalage vertical alterne (signature /manifesto Acte IV).
 > EditorialCaseGrid · src/sections/editorial-case-grid/Component.astro · marketing/testimonial-sections
 > status : stable · tags : cards, case-study, editorial, manifesto, proof, stagger
 
@@ -6243,7 +6243,7 @@
 
 ### `off-proof`
 
-> Signal terrain : citation client (PullQuote) à gauche et grille de chiffres KeyMetric à droite, en asymétrie 5/7 avec séparateur Dingbat.
+> Signal terrain : citation client (PullQuote) à gauche et grille de chiffres KeyMetric à droite, en asymétrie 5/7 avec séparateur Dingbat.
 > OffProof · src/components/sections/OffProof.astro · marketing/testimonial-sections
 > status : stable · tags : metrics, offres, proof, quote, testimonial
 
@@ -6302,7 +6302,7 @@
 
 ### `quote-spotlight`
 
-> Grande citation pleine lumiere sur fond paper-2 : guillemet decoratif, texte display italique, auteur avec avatar rond.
+> Grande citation pleine lumiere sur fond paper-2 : guillemet decoratif, texte display italique, auteur avec avatar rond.
 > QuoteSpotlight · src/components/sections/QuoteSpotlight.astro · marketing/testimonial-sections
 > status : stable · tags : editorial, quote, spotlight, testimonial
 
@@ -6389,7 +6389,7 @@
 
 ### `testimonial-logo-metric`
 
-> Carte de preuve B2B la plus persuasive : logo client + citation attribuée + métrique d’impact chiffrée par carte. Combine preuve sociale, autorité de marque et résultat mesuré.
+> Carte de preuve B2B la plus persuasive : logo client + citation attribuée + métrique d’impact chiffrée par carte. Combine preuve sociale, autorité de marque et résultat mesuré.
 > TestimonialLogoMetric · src/components/sections/TestimonialLogoMetric.astro · marketing/testimonial-sections
 > status : stable · tags : b2b, logo, metric, social-proof, testimonial
 
@@ -6416,7 +6416,7 @@
 
 ### `testimonial-metrics`
 
-> Témoignage chiffré : grande citation serif d’un côté + grille de 3 à 4 métriques massives de l’autre, reliées par une barre accent. Combine la voix client et le résultat mesuré en un seul bloc de réassurance.
+> Témoignage chiffré : grande citation serif d’un côté + grille de 3 à 4 métriques massives de l’autre, reliées par une barre accent. Combine la voix client et le résultat mesuré en un seul bloc de réassurance.
 > TestimonialMetrics · src/components/sections/TestimonialMetrics.astro · marketing/testimonial-sections
 > status : stable · tags : b2b, metrics, proof, quote, testimonial
 
@@ -6448,7 +6448,7 @@
 
 ### `testimonial-single-spotlight`
 
-> Un seul témoignage en plein écran : grande citation, portrait, logo client et attribution nom/rôle. Donne tout le poids à une voix client, sombre par défaut.
+> Un seul témoignage en plein écran : grande citation, portrait, logo client et attribution nom/rôle. Donne tout le poids à une voix client, sombre par défaut.
 > TestimonialSingleSpotlight · src/components/sections/TestimonialSingleSpotlight.astro · marketing/testimonial-sections
 > status : stable · tags : portrait, quote, single, spotlight, testimonial
 
@@ -6480,7 +6480,7 @@
 
 ### `testimonial-wall`
 
-> Mur d'avis masonry : citations clients surlignées, note moyenne et profils LinkedIn pour une preuve sociale dense.
+> Mur d'avis masonry : citations clients surlignées, note moyenne et profils LinkedIn pour une preuve sociale dense.
 > TestimonialWall · src/sections/testimonial-wall/Component.astro · marketing/testimonial-sections
 > status : stable · tags : masonry, social-proof, testimonials, wall
 
@@ -6511,7 +6511,7 @@
 
 ### `curriculum-timeline`
 
-> Bloc curriculum : entete + frise verticale (experience / formation / distinctions) sur fond paper-2. Compose l’atome Timeline.
+> Bloc curriculum : entete + frise verticale (experience / formation / distinctions) sur fond paper-2. Compose l’atome Timeline.
 > CurriculumTimeline · src/sections/curriculum-timeline/Component.astro · marketing/timelines
 > status : stable · tags : author, curriculum, education, eeat, experience, timeline
 
@@ -6540,7 +6540,7 @@
 
 ### `editorial-timeline`
 
-> Frise chronologique éditoriale composant l'atome Timeline : axe gauche, points, numéros, dates, titres et descriptions, vertical ou horizontal. Pour une méthode ou un parcours en N phases.
+> Frise chronologique éditoriale composant l'atome Timeline : axe gauche, points, numéros, dates, titres et descriptions, vertical ou horizontal. Pour une méthode ou un parcours en N phases.
 > EditorialTimeline · src/components/sections/EditorialTimeline.astro · marketing/timelines
 > status : stable · tags : dated, editorial, method, phases, steps, timeline
 
@@ -6568,7 +6568,7 @@
 
 ### `how-we-ship`
 
-> Section "comment on livre", sticky pin scrub : N étapes avec numline et stage cards animées au scroll (graceful degradation mobile).
+> Section "comment on livre", sticky pin scrub : N étapes avec numline et stage cards animées au scroll (graceful degradation mobile).
 > HowWeShip · src/components/sections/HowWeShip.astro · marketing/timelines
 > status : stable · tags : pin, process, scrub, steps, sticky, timeline
 
@@ -6633,7 +6633,7 @@
 
 ### `method-stepline`
 
-> Timeline de méthode horizontale sur fond clair : ligne hairline traversée de nœuds accent, chaque nœud surmonté d'un numéro mono, d'un titre serif et d'un sous-label mono. En-tête kicker à gauche, durée à droite. Reveal-stagger, empilage en colonne en mobile.
+> Timeline de méthode horizontale sur fond clair : ligne hairline traversée de nœuds accent, chaque nœud surmonté d'un numéro mono, d'un titre serif et d'un sous-label mono. En-tête kicker à gauche, durée à droite. Reveal-stagger, empilage en colonne en mobile.
 > MethodStepline · src/components/sections/MethodStepline.astro · marketing/timelines
 > status : stable · tags : horizontal, method, process, steps, timeline
 
@@ -6779,7 +6779,7 @@
 
 ### `timeline-horizontal`
 
-> Frise chronologique horizontale datée (roadmap) : événements à statut (done/active/upcoming), date, label et body, scroll-snap horizontal, empilement vertical sur mobile.
+> Frise chronologique horizontale datée (roadmap) : événements à statut (done/active/upcoming), date, label et body, scroll-snap horizontal, empilement vertical sur mobile.
 > TimelineHorizontal · src/components/sections/TimelineHorizontal.astro · marketing/timelines
 > status : stable · tags : dated, horizontal, milestones, roadmap, scroll, timeline
 
@@ -6810,7 +6810,7 @@
 
 ### `eeat-panel`
 
-> Panneau E-E-A-T auteur/autorité à 4 variantes (media, columns, light, hero) : dashboard bento ou colonnes accent qui rassemblent auteur, repères, secteurs, articles, services, outil et engagements. Contenu single-source (EEAT_PACK), avis honnête (engagements + note studio solo, 0 témoignage). Variantes ink/paper, reveal-stagger, responsive.
+> Panneau E-E-A-T auteur/autorité à 4 variantes (media, columns, light, hero) : dashboard bento ou colonnes accent qui rassemblent auteur, repères, secteurs, articles, services, outil et engagements. Contenu single-source (EEAT_PACK), avis honnête (engagements + note studio solo, 0 témoignage). Variantes ink/paper, reveal-stagger, responsive.
 > EeatPanel · src/components/sections/EeatPanel.astro · marketing/trust-sections
 > status : stable · tags : author, authority, bento, dashboard, eeat, trust
 
@@ -6821,23 +6821,23 @@
 | `background` | enum | non |  | ink | paper |
 | `eyebrow` | string | non |  |  |
 | `lead` | string | non |  |  |
-| `silo` | enum | non |  | acquisition | commercial | ops | hub | generic |
+| `silo` | enum | non |  | acquisition | commercial | ops | hub | generic | web | apps |
 | `title` | string | non |  |  |
 | `variant` | enum | non | media | media | columns | light | hero |
 
-**Tokens** : `--accent` `--accent-ink` `--accent-sur-clair` `--accent-sur-sombre` `--accent-text` `--dur-reveal` `--dur-trim` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-semibold` `--hairline` `--ink` `--ink-rgb` `--leading-h2` `--leading-h3` `--leading-relaxed` `--muted` `--paper` `--paper-rgb` `--radius-full` `--radius-lg` `--radius-md` `--radius-pill` `--section-base` `--shadow-lift` `--space-1` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-glyph` `--text-h2` `--text-h3` `--text-micro` `--text-numeral-md` `--text-small` `--tracking-mono` `--tracking-mono-tight`
+**Tokens** : `--accent` `--accent-ink` `--accent-sur-clair` `--accent-sur-sombre` `--accent-text` `--dur-reveal` `--dur-trim` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-semibold` `--hairline` `--ink` `--ink-rgb` `--leading-h2` `--leading-h3` `--leading-relaxed` `--muted` `--paper` `--paper-rgb` `--radius-full` `--radius-lg` `--radius-md` `--radius-pill` `--section-base` `--shadow-lift` `--space-1` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-glyph` `--text-h2` `--text-h3` `--text-kicker` `--text-numeral-md` `--text-small` `--tracking-mono` `--tracking-mono-tight`
 
 **Classes scoped** : .eep .eep--columns .eep--hero .eep--light .eep--media .eep-band .eep-band__cap .eep-band__img .eep-bio .eep-bio--sm .eep-cap .eep-cell .eep-cell--author .eep-cell--commit .eep-cell--cta .eep-cell--focus .eep-cell--hero .eep-cell--media .eep-cell--media-a .eep-cell--media-b .eep-cell--read .eep-cell--reperes .eep-cell--sectors .eep-cell--services .eep-celllabel .eep-celllabel--ink .eep-chip .eep-chips .eep-col .eep-col--accent .eep-colbody .eep-colhd .eep-colhd--accent .eep-collabel .eep-collabel--ink .eep-cols .eep-commit .eep-commit__detail .eep-commit__label .eep-commits .eep-creds .eep-creds__badge .eep-creds__item .eep-creds__label .eep-creds__list .eep-creds__scope .eep-creds__text .eep-cta .eep-cta__glyph .eep-cta__title .eep-exp .eep-exp__item .eep-focus__label .eep-focus__num .eep-grid .eep-hd .eep-hero__cap .eep-hero__img .eep-hero__kicker .eep-hero__line .eep-honesty .eep-hub .eep-hub__glyph .eep-hubs .eep-hubs--row .eep-img .eep-kicker .eep-kicker__dot .eep-lead .eep-link .eep-link__kicker .eep-link__label .eep-link--flat .eep-links .eep-meta .eep-mlabel .eep-mlist .eep-mrow .eep-myear .eep-name .eep-name--ink .eep-name--sm .eep-reveal .eep-reveal__img .eep-role .eep-role--ink .is-on .reveal-stagger .ts
 
-**Dette hardcode** : 19 valeur(s) — -0.015em, -28px, 0.5em, 100%, 12rem, 14rem, 16rem, 18rem
+**Dette hardcode** : 17 valeur(s) — -0.015em, 0.5em, 100%, 12rem, 14rem, 16rem, 18rem, 1px
 
-**Agent** : Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 19 litteral(s) hardcode(s) (-0.015em, -28px, 0.5em).
+**Agent** : Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 17 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%).
 
 ---
 
 ### `provenance-chip`
 
-> Chip de provenance E-E-A-T : badge plein (projet realise) ou outline (etude sources tierces), cliquable vers la page methodologie.
+> Chip de provenance E-E-A-T : badge plein (projet realise) ou outline (etude sources tierces), cliquable vers la page methodologie.
 > ProvenanceChip · src/sections/provenance-chip/Component.astro · marketing/trust-sections
 > status : stable · tags : badge, case-study, chip, eeat, provenance, trust
 
@@ -6913,13 +6913,13 @@
 | `sections` | array | oui |  | min:1 max:12 |
 | `version` | string | non |  |  |
 
-**Tokens** : `--accent-text` `--dur-trim` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--ink` `--ink-2` `--leading-h2` `--leading-lede` `--leading-prose` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--section-loose` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-display` `--text-h1` `--text-h3` `--text-small` `--tracking-mono-tight`
+**Tokens** : `--accent-text` `--dur-trim` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--header-height` `--ink` `--ink-2` `--leading-h2` `--leading-lede` `--leading-prose` `--muted` `--paper` `--paper-2` `--paper-3` `--paper-rgb` `--section-loose` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-display` `--text-h1` `--text-h3` `--text-small` `--tracking-mono-tight`
 
 **Classes scoped** : .trust-body .trust-footer-version .trust-grid .trust-h1 .trust-hd .trust-kicker .trust-lede .trust-legal-footer .trust-meta .trust-sections .trust-toc .trust-toc-k
 
-**Dette hardcode** : 19 valeur(s) — -0.028em, -0.02em, #118, 0.1em, 0.5em, 1.2em, 1.4em, 1.5em
+**Dette hardcode** : 18 valeur(s) — -0.028em, -0.02em, #118, 0.1em, 0.5em, 1.2em, 1.4em, 1.5em
 
-**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-text --ink --ink-2. Typographie : --font-display --font-mono. Dette : 19 litteral(s) hardcode(s) (-0.028em, -0.02em, #118).
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-2 --space-3. Couleur : --accent-text --ink --ink-2. Typographie : --font-display --font-mono. Dette : 18 litteral(s) hardcode(s) (-0.028em, -0.02em, #118).
 
 ---
 
