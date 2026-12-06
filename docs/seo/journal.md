@@ -51,7 +51,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - MAI Transcribe 2.5 (Microsoft), Google Antigravity (Hacker News, 6 décembre) : hors des éditeurs couverts ou outil de développement. Aucune page.
 - Aucun événement majeur non couvert : la création du jour vient du calendrier.
 
-**Actions du jour** (commit de contenu COMMIT_A_RENSEIGNER) : une création, une révision.
+**Actions du jour** (commit de contenu https://github.com/virtuoseweb/waimia-web/commit/135df5c097b4281b9120c6d42d80a7693eb8074e) : une création, une révision.
 
 1. Création de `/blog/make-gestion-erreurs-ia` (entrée `idee-make-gestion-erreurs-appels-ia`, article, silo `automatisation`).
    - Pourquoi : aucune création planifiée ne restait en 2026-W49 ; première création de 2026-W50 avancée, choisie parce que ses sources sont toutes des documentations officielles lisibles le jour même et qu'elle complète `/blog/workflow-erreur-n8n-ia` et `/services/automatisation-make`.
@@ -75,7 +75,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 **GF-1** (build servi, Playwright, après défilement) : `/blog/make-gestion-erreurs-ia`, `/blog/plafond-depense-api-ia` et `/blog/workflow-erreur-n8n-ia` à 1440 et 390 px : 200, H1 opacité 1 sans transformation, débordement horizontal 0, 0 erreur console, tableaux rendus, illustration chargée ; JSON-LD `Article`, `BreadcrumbList`, `FAQPage`. Capture relue à 390 px : H1, chapô, méta et illustration au-dessus de 844 px. Balayage de débordement sur tout le build non fait.
 
-**CI et production** : SUIVI_A_RENSEIGNER
+**CI et production** : `origin/main` n'avait pas avancé ; push direct sur `main` de `135df5c0`. Run CI 47621029103 : `success` (Build, SEO build de production, E2E Playwright sur le build servi). waimia.com après déploiement : `/` 200, `/blog/make-gestion-erreurs-ia` 200 (page qui n'existe que dans ce commit, servie comme marqueur, H1 attendu présent dans le HTML), `/blog/make-gestion-erreurs-ia.md` 200, illustration `make-gestion-casiers-paper.webp` 200, page présente dans `/llms.txt`, `/blog/plafond-depense-api-ia` sert « code 2309 pour l'organisation ». Aucune redirection dans le lot, aucun revert.
 
 **Calendrier** : `idee-make-gestion-erreurs-appels-ia` (avancée de 2026-W50) et `w49-revision-codes-mistral-plafonds` (ajoutée, origine : glossaire Mistral lu aujourd'hui) livrées. Ajoutée : `idee-zapier-erreurs-etapes-ia` (idée, origine : recherche du jour, Zapier seul outil d'automatisation suivi sans page sur les erreurs des étapes IA). Prévu ensuite (2026-W50) : `idee-portail-achat-questionnaire-securite`, `idee-questions-editeur-saas-ajoute-ia`, `idee-ia-entretiens-annuels-cse-rgpd`, `idee-transcription-reunions-ia-salaries`, et la révision `idee-aides-ia-bpifrance-osez-lia`. Aucune entrée abandonnée. `check-calendar.mjs` : 3 semaines d'avance après 2026-W49 ; stock de 14 créations après publication (5 idées, 9 créations planifiées).
 
