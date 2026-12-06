@@ -781,7 +781,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 9,
+      "index": 11,
       "label": "Deux réalisations avec une base de connaissance",
       "background": "ink"
     },
@@ -2094,7 +2094,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 10,
+      "index": 12,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "paper"
     },
@@ -3877,7 +3877,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 6,
+      "index": 8,
       "label": "L'architecture en mots simples",
       "background": "paper-2"
     },
@@ -8835,9 +8835,18 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 5,
-      "label": "#5",
-      "background": "paper"
+      "index": 3,
+      "label": "#3",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/base-de-connaissance-ia.json",
+      "slug": "base-de-connaissance-ia",
+      "route": "/services/base-de-connaissance-ia",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
     },
     {
       "collection": "services",
@@ -8846,6 +8855,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/base-de-connaissance-ia",
       "index": 7,
       "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/base-de-connaissance-ia.json",
+      "slug": "base-de-connaissance-ia",
+      "route": "/services/base-de-connaissance-ia",
+      "index": 9,
+      "label": "#9",
       "background": "paper"
     },
     {
@@ -10718,8 +10736,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 4,
-      "label": "Assistant IA pour la base de connaissance de l'entreprise : trois façons de faire",
+      "index": 5,
+      "label": "Assistant IA sur vos documents : Claude Projects, Copilot ou solution sur mesure",
       "background": "paper-2"
     },
     {
@@ -10965,7 +10983,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 8,
+      "index": 10,
       "label": "De la première question au déploiement",
       "background": "paper-3"
     },
@@ -12598,7 +12616,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 12,
+      "index": 14,
       "label": "Questions fréquentes",
       "background": "paper"
     },
@@ -14496,7 +14514,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 13,
+      "index": 15,
       "label": "Vérifions d'abord si vous en avez besoin.",
       "background": "ink"
     },
@@ -20711,7 +20729,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 11,
+      "index": 13,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -21472,7 +21490,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/base-de-connaissance-ia.json",
       "slug": "base-de-connaissance-ia",
       "route": "/services/base-de-connaissance-ia",
-      "index": 3,
+      "index": 4,
       "label": "Quand ça vaut le coût, et quand non",
       "background": "paper"
     },
