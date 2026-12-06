@@ -1,0 +1,605 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Claude API : clé, premier appel, prix et usage en PME (2026)",
+  "title_en": "Claude API: key, first call, pricing and use in an SMB (2026)",
+  "seoTitle_fr": "Claude API : clé, premier appel et prix en PME (2026)",
+  "seoTitle_en": "Claude API: key, first call and pricing for SMBs (2026)",
+  "description_fr": "Claude API : obtenir une clé, faire un premier appel en curl, prix au jeton, différence avec l'abonnement et cas où passer par un intégrateur.",
+  "description_en": "Claude API: get a key, make a first curl call, per-token pricing, how it differs from a subscription and when to use an integrator.",
+  "slug": "claude-api",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "category": "claude",
+  "cluster": "claude",
+  "tags": [
+    "claude-api",
+    "api-claude",
+    "claude",
+    "anthropic",
+    "cle-api",
+    "prix-api",
+    "guide-pme"
+  ],
+  "sources": [
+    {
+      "name": "Anthropic, Get started with Claude, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/get-started",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Get your Claude API key, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/get-api-key",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, API overview, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/api/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Models overview, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Pricing, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Rate limits, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/api/rate-limits",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, API credits for Max, Ultra, and Team plans, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Data residency, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/manage-claude/data-residency",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, API and data retention, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Why is Claude API usage billed separately from my paid Claude plan?, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Can I have a Claude account and a Console account?, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/8987223-can-i-have-a-claude-account-and-a-console-account",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, How do I pay for my Claude API usage?, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/8977456-how-do-i-pay-for-my-claude-api-usage",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic Privacy Center, How long do you store my organization's data?, lu le 6 décembre 2026",
+      "url": "https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data",
+      "type": "enterprise",
+      "publishedAt": "2026-07-01"
+    },
+    {
+      "name": "Anthropic Privacy Center, Is my data used for model training?, lu le 6 décembre 2026",
+      "url": "https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training",
+      "type": "enterprise",
+      "publishedAt": "2026-08-18"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Comment obtenir une clé API Claude ?",
+      "a": "Créez un compte sur la Claude Console, ouvrez la page API keys et cliquez sur Create key. Choisissez nom, durée et périmètre, puis copiez la clé : la Console ne l'affiche qu'une fois. Si le bouton manque, votre rôle ne le permet pas, ou un administrateur a désactivé la création."
+    },
+    {
+      "q": "Combien coûte l'API Claude ?",
+      "a": "Elle se paie au jeton, en dollars, avec des crédits prépayés. Au 6 décembre 2026, Sonnet 5.5 coûte 2 $ par million de jetons en entrée et 10 $ en sortie. L'API de traitement par lots retire 50 % du prix, pour les tâches qui peuvent attendre."
+    },
+    {
+      "q": "Un abonnement Pro ou Team donne-t-il accès à l'API ?",
+      "a": "Non : l'API se facture à part, depuis un compte Console distinct. Max, Ultra et Team incluent toutefois des crédits mensuels d'API (100 $, 200 $, jusqu'à 500 $ mutualisés), à réclamer en liant une organisation Console. Pro et Enterprise n'y ont pas droit."
+    },
+    {
+      "q": "Anthropic garde-t-il mes données et s'en sert-il pour entraîner Claude ?",
+      "a": "Par défaut, non pour l'entraînement. Le centre de confidentialité d'Anthropic annonce la suppression des entrées et sorties sous 30 jours, sauf accord de rétention zéro. Un contenu signalé peut être gardé jusqu'à 2 ans."
+    },
+    {
+      "q": "Quels modèles puis-je appeler avec l'API Claude ?",
+      "a": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) et Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 existe aussi, en accès limité aux organisations vérifiées."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "How do I get a Claude API key?",
+      "a": "Create an account on the Claude Console, open the API keys page and click Create key. Pick a name, an expiry and a scope, then copy the key: the Console shows it only once. If the button is missing, your role does not allow it, or an administrator has turned key creation off."
+    },
+    {
+      "q": "How much does the Claude API cost?",
+      "a": "It is billed per token, in dollars, with prepaid credits. As of 6 December 2026, Sonnet 5.5 costs $2 per million input tokens and $10 output. The batch API takes 50% off, for tasks that can wait."
+    },
+    {
+      "q": "Does a Pro or Team subscription include API access?",
+      "a": "No: the API is billed separately, from a separate Console account. Max, Ultra and Team do include monthly API credits ($100, $200, up to $500 pooled), claimed by linking a Console organization. Pro and Enterprise are not eligible."
+    },
+    {
+      "q": "Does Anthropic keep my data and train Claude on it?",
+      "a": "By default, not for training. Anthropic's privacy center states inputs and outputs are deleted within 30 days, unless a zero-retention agreement applies. Flagged content can be kept for up to 2 years."
+    },
+    {
+      "q": "Which models can I call with the Claude API?",
+      "a": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) and Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 also exists, with limited access for verified organizations."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Claude API",
+      "kicker_en": "§ Guide · Claude API",
+      "h1_fr": "Claude API : <i class=\"acc\">clé, premier appel</i>, prix et usage en PME",
+      "h1_en": "Claude API: <i class=\"acc\">key, first call</i>, pricing and use in an SMB",
+      "lede_fr": "Claude API est l'interface qui permet à votre propre code d'utiliser les modèles d'intelligence artificielle de Claude, par des requêtes envoyées à api.anthropic.com. Ce n'est pas l'application Claude : on l'ouvre depuis la Claude Console, avec une clé secrète, et on la paie au jeton, à part de tout abonnement.",
+      "lede_en": "The Claude API lets your own code use Claude's artificial intelligence models, through requests sent to api.anthropic.com. It is not the Claude app: you open it from the Claude Console, with a secret key, and pay per token, separately from any subscription.",
+      "badges": [
+        {
+          "label_fr": "Prix au 6 décembre 2026",
+          "label_en": "Prices as of 6 December 2026"
+        },
+        {
+          "label_fr": "Sources Anthropic",
+          "label_en": "Official Anthropic sources"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "6 décembre 2026",
+      "updatedDate": "6 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "L'API Claude est-elle comprise dans l'abonnement Claude ?",
+      "question_en": "Is the Claude API included in a Claude subscription?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Non. L'abonnement ouvre l'application ; l'API passe par un compte Console distinct, facturé à part. Seuls Max, Ultra et Team incluent des crédits mensuels d'API.",
+      "answer_en": "No. The subscription opens the app; the API goes through a separate Console account, billed separately. Only Max, Ultra and Team include monthly API credits."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce que contient l'API Claude</h2><p>Quand vous parlez à <a href=\"/ressources/guides/claude-ia\">Claude IA</a> dans l'application, vous utilisez un produit fini. L'API en est l'envers : votre outil envoie une requête HTTP, Claude répond en JSON, et votre code décide quoi en faire : remplir une fiche, trier un e-mail.</p><p>Le cœur est l'API Messages. Autour, Anthropic documente le traitement par lots, le comptage de jetons, le dépôt de fichiers et les skills. Les agents hébergés sont en bêta : ils ont <a href=\"/ressources/guides/claude-managed-agents\">leur propre guide</a>. Claude s'appelle aussi depuis AWS, Google Cloud et Azure, avec la facturation du fournisseur ; <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">le comparatif des deux plateformes</a> aide à choisir.</p>",
+      "html_en": "<h2>What the Claude API contains</h2><p>When you talk to <a href=\"/ressources/guides/claude-ia\">Claude AI</a> in the app, you use a finished product. The API is its other side: your tool sends an HTTP request, Claude answers in JSON, and your code decides what to do with it: fill in a record, sort an email.</p><p>The core is the Messages API. Around it, Anthropic documents batch processing, token counting, file upload and skills. Hosted agents are in beta: they have <a href=\"/ressources/guides/claude-managed-agents\">their own guide</a>. Claude can also be called from AWS, Google Cloud and Azure, with the provider's billing; <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">the comparison of the two platforms</a> helps choose.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Premier appel",
+      "kicker_en": "§ First call",
+      "h2_fr": "Obtenir une clé et faire un premier appel, en cinq étapes",
+      "h2_en": "Getting a key and making a first call, in five steps",
+      "intro_fr": "Je prépare un compte client dans cet ordre.",
+      "intro_en": "I set up a client account in this order.",
+      "steps": [
+        {
+          "title_fr": "Créer le compte Claude Console",
+          "title_en": "Create the Claude Console account",
+          "body_fr": "Sur platform.claude.com. La même adresse que votre compte Claude convient : les deux comptes restent indépendants.",
+          "body_en": "At platform.claude.com. The same address as your Claude account is fine: the two accounts stay independent."
+        },
+        {
+          "title_fr": "Acheter des crédits",
+          "title_en": "Buy credits",
+          "body_fr": "L'usage est prépayé, et sans crédits l'API s'arrête. Abonné Max, Ultra ou Team, liez d'abord votre organisation Console pour réclamer vos crédits mensuels.",
+          "body_en": "Usage is prepaid, and without credits the API stops. On Max, Ultra or Team, link your Console organization first to claim your monthly credits."
+        },
+        {
+          "title_fr": "Créer la clé",
+          "title_en": "Create the key",
+          "body_fr": "Page API keys, bouton Create key. Choisissez nom, durée (non modifiable) et périmètre. La Console affiche la clé une seule fois : copiez-la dans un gestionnaire de secrets.",
+          "body_en": "API keys page, Create key button. Choose name, lifetime (cannot be changed) and scope. The Console shows the key once: copy it into a secrets manager."
+        },
+        {
+          "title_fr": "La poser dans l'environnement",
+          "title_en": "Set it in the environment",
+          "body_fr": "export ANTHROPIC_API_KEY=\"sk-ant-...\" dans le terminal. Jamais dans le code ni dans un fichier partagé.",
+          "body_en": "export ANTHROPIC_API_KEY=\"sk-ant-...\" in the terminal. Never in the code or in a shared file."
+        },
+        {
+          "title_fr": "Envoyer la requête",
+          "title_en": "Send the request",
+          "body_fr": "Une requête POST à l'API Messages, ci-dessous. Claude répond par un JSON avec son texte et le décompte des jetons.",
+          "body_en": "A POST request to the Messages API, below. Claude replies with JSON containing its text and the token count."
+        }
+      ]
+    },
+    {
+      "type": "code-showcase",
+      "background": "paper",
+      "tone": "ink",
+      "kicker_fr": "§ Requête",
+      "kicker_en": "§ Request",
+      "h2_fr": "Le premier appel à l'API Claude, en curl",
+      "h2_en": "The first Claude API call, in curl",
+      "intro_fr": "Requête reprise du démarrage rapide d'Anthropic (onglet cURL, clé d'API). Pour le développement en local, Anthropic recommande plutôt la connexion par sa ligne de commande ant.",
+      "intro_en": "Request taken from Anthropic's quickstart (cURL tab, API key). For local development Anthropic rather recommends signing in with its ant command line.",
+      "label": "premier-appel.sh",
+      "lang_label": "curl",
+      "show_line_numbers": true,
+      "lines": [
+        {
+          "text": "curl https://api.anthropic.com/v1/messages \\"
+        },
+        {
+          "text": "  -H \"content-type: application/json\" \\"
+        },
+        {
+          "text": "  -H \"x-api-key: $ANTHROPIC_API_KEY\" \\",
+          "comment_fr": "votre clé, lue dans l'environnement",
+          "comment_en": "your key, read from the environment"
+        },
+        {
+          "text": "  -H \"anthropic-version: 2026-10-21\" \\",
+          "comment_fr": "version de l'API, obligatoire",
+          "comment_en": "API version, required"
+        },
+        {
+          "text": "  -d '{"
+        },
+        {
+          "text": "    \"model\": \"claude-opus-5-5\",",
+          "comment_fr": "ou claude-sonnet-5-5, moitié prix",
+          "comment_en": "or claude-sonnet-5-5, half the price"
+        },
+        {
+          "text": "    \"max_tokens\": 1000,"
+        },
+        {
+          "text": "    \"messages\": ["
+        },
+        {
+          "text": "      {"
+        },
+        {
+          "text": "        \"role\": \"user\","
+        },
+        {
+          "text": "        \"content\": \"What should I search for to find the latest developments in renewable energy?\"",
+          "comment_fr": "votre question, en français si vous voulez",
+          "comment_en": "your question, in any language"
+        },
+        {
+          "text": "      }"
+        },
+        {
+          "text": "    ]"
+        },
+        {
+          "text": "  }'"
+        }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Modèles",
+      "kicker_en": "§ Models",
+      "heading_fr": "Quel modèle appeler, à quel prix par million de jetons ?",
+      "heading_en": "Which model to call, at what price per million tokens?",
+      "caption_fr": "Prix en dollars au 6 décembre 2026, d'après Anthropic. Haiku 5.5 passe à 0,50 $ et 2,50 $ au-delà de 100 000 jetons par requête. Fenêtre de 1 M de jetons pour les quatre.",
+      "caption_en": "Prices in dollars as of 6 December 2026, from Anthropic. Haiku 5.5 rises to $0.50 and $2.50 beyond 100,000 tokens per request. 1M-token window for all four.",
+      "columns_fr": [
+        "Modèle",
+        "Identifiant API",
+        "Entrée / sortie",
+        "Usage selon Anthropic"
+      ],
+      "columns_en": [
+        "Model",
+        "API ID",
+        "Input / output",
+        "Use according to Anthropic"
+      ],
+      "rows_fr": [
+        [
+          "Fable 5.2",
+          "claude-fable-5-2",
+          "8 $ / 40 $",
+          "Raisonnement exigeant, tâches d'agent longues"
+        ],
+        [
+          "Opus 5.5",
+          "claude-opus-5-5",
+          "4 $ / 20 $",
+          "Tâches longues de code et de connaissance"
+        ],
+        [
+          "Sonnet 5.5",
+          "claude-sonnet-5-5",
+          "2 $ / 10 $",
+          "Meilleur compromis vitesse et intelligence"
+        ],
+        [
+          "Haiku 5.5",
+          "claude-haiku-5-5",
+          "dès 0,10 $ / 0,50 $",
+          "Gros volumes : tri, extraction, routage"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Fable 5.2",
+          "claude-fable-5-2",
+          "$8 / $40",
+          "Demanding reasoning, long agentic tasks"
+        ],
+        [
+          "Opus 5.5",
+          "claude-opus-5-5",
+          "$4 / $20",
+          "Long coding and knowledge tasks"
+        ],
+        [
+          "Sonnet 5.5",
+          "claude-sonnet-5-5",
+          "$2 / $10",
+          "Best combination of speed and intelligence"
+        ],
+        [
+          "Haiku 5.5",
+          "claude-haiku-5-5",
+          "from $0.10 / $0.50",
+          "High volume: sorting, extraction, routing"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Combien coûte l'API Claude, et comment éviter la mauvaise surprise ?</h2><p>Vous payez des jetons, des fragments de mots, en entrée (ce que vous envoyez) et en sortie (ce que Claude écrit), cette dernière coûtant cinq fois plus. Exemple illustratif : 1 000 requêtes de 2 000 jetons en entrée et 500 en sortie sur Sonnet 5.5, soit 2 M de jetons à 2 $ et 0,5 M à 10 $ : 9 $, ou 4,50 $ par l'API de lots, asynchrone.</p><p>La documentation d'Anthropic conseille de partir d'Opus 5.5. Je commence plutôt par Sonnet 5.5, deux fois moins cher, et je ne monte que si mon jeu de test échoue ; <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide du choix de modèle</a> détaille la méthode. Depuis Claude 4.7, le même texte donne environ 30 % de jetons en plus : un devis fait sur un ancien modèle ne se compare pas tel quel.</p><p>Seules les requêtes réussies sont facturées. Chaque palier a un plafond de dépense mensuel, 500 $ pour Start ; une organisation neuve peut démarrer avec des limites de débit plus basses. Le plafond atteint, l'API répond en erreur jusqu'au mois suivant. Posez votre propre plafond dans la Console.</p>",
+      "html_en": "<h2>How much does the Claude API cost, and how to avoid a bad surprise?</h2><p>You pay for tokens, word fragments, on input (what you send) and on output (what Claude writes), the latter costing five times more. Illustrative example: 1,000 requests of 2,000 input tokens and 500 output tokens on Sonnet 5.5, that is 2M tokens at $2 and 0.5M at $10: $9. Or $4.50 through the asynchronous batch API.</p><p>Anthropic's documentation suggests starting with Opus 5.5. I start with Sonnet 5.5 instead, half the price, and only move up if my test set fails; <a href=\"/ressources/guides/quel-modele-claude-choisir\">the model choice guide</a> details the method. Since Claude 4.7, the same text gives about 30% more tokens: a quote made on an older model is not directly comparable.</p><p>Only successful requests are billed. Each tier has a monthly spend cap, $500 for Start; a new organization may start with lower rate limits. Once the cap is reached, the API returns errors until the next month. Set your own limit in the Console.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Abonnement ou API",
+      "kicker_en": "§ Subscription or API",
+      "heading_fr": "Abonnement Claude ou API Claude : ce qui change",
+      "heading_en": "Claude subscription or Claude API: what changes",
+      "caption_fr": "Crédits réclamables après 7 jours d'abonnement, sans report d'un cycle à l'autre. Ils ne couvrent ni Claude Code ni l'usage supplémentaire des applications.",
+      "caption_en": "Credits can be claimed after 7 days on a plan, with no rollover between cycles. They cover neither Claude Code nor extra usage in the apps.",
+      "columns_fr": [
+        "Point",
+        "Abonnement (Pro, Max, Team)",
+        "API Claude (Console)"
+      ],
+      "columns_en": [
+        "Point",
+        "Subscription (Pro, Max, Team)",
+        "Claude API (Console)"
+      ],
+      "rows_fr": [
+        [
+          "Pour qui",
+          "Une personne qui parle à Claude dans l'application",
+          "Du code qui appelle Claude depuis un outil ou un flux"
+        ],
+        [
+          "Compte",
+          "Compte Claude",
+          "Compte Console, indépendant du premier"
+        ],
+        [
+          "Facturation",
+          "Forfait de l'offre",
+          "Crédits prépayés, au jeton"
+        ],
+        [
+          "Crédits d'API inclus",
+          "Max 100 $ par mois, Ultra 200 $, Team 20 $ par siège Standard et 100 $ par siège Premium (500 $ au plus, mutualisés). Ni Pro ni Enterprise.",
+          "Dépensés avant vos crédits achetés"
+        ]
+      ],
+      "rows_en": [
+        [
+          "For whom",
+          "A person talking to Claude in the app",
+          "Code that calls Claude from a tool or a flow"
+        ],
+        [
+          "Account",
+          "Claude account",
+          "Console account, independent of the first"
+        ],
+        [
+          "Billing",
+          "The plan's flat fee",
+          "Prepaid credits, per token"
+        ],
+        [
+          "API credits included",
+          "Max $100 a month, Ultra $200, Team $20 per Standard seat and $100 per Premium seat ($500 at most, pooled). Neither Pro nor Enterprise.",
+          "Spent before your purchased credits"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Que deviennent vos données quand vous passez par l'API ?</h2><p>Par défaut, Anthropic n'entraîne pas ses modèles sur les entrées et sorties de ses produits commerciaux, dont l'API, sauf retour explicite de votre part. Son centre de confidentialité annonce leur suppression sous 30 jours, sauf accord contraire, et jusqu'à 2 ans pour un contenu signalé.</p><p>La rétention zéro se demande aux équipes commerciales d'Anthropic, organisation par organisation. Elle ne couvre ni la Console ni le playground, et Fable 5.2 en est exclu sauf autorisation d'Anthropic : il impose 30 jours de rétention.</p><p>L'inférence se règle sur « global » (par défaut) ou « us », ce dernier coûtant 10 % de plus ; le stockage au repos n'existe qu'en « us ». La page de résidence des données ne propose pas de zone européenne : si vos données doivent y rester, voyez <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">le comparatif des plateformes</a>. Pour les données personnelles, lisez d'abord <a href=\"/ressources/guides/claude-rgpd-pme\">notre guide RGPD de Claude</a>.</p>",
+      "html_en": "<h2>What happens to your data when you go through the API?</h2><p>By default, Anthropic does not train its models on the inputs and outputs of its commercial products, the API included, unless you explicitly send feedback. Its privacy center states they are deleted within 30 days, unless otherwise agreed, and kept up to 2 years for flagged content.</p><p>Zero retention is requested from Anthropic's sales team, organization by organization. It covers neither the Console nor the playground, and Fable 5.2 is excluded unless Anthropic authorizes it: it requires 30-day retention.</p><p>Inference is set to \"global\" (default) or \"us\", the latter costing 10% more; storage at rest exists only in \"us\". The data residency page offers no European region: if your data must stay there, see <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">the platform comparison</a>. For personal data, first read <a href=\"/ressources/guides/claude-rgpd-pme\">our Claude GDPR guide</a>.</p>"
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper-2",
+      "kicker_fr": "§ Recommandations Waimia",
+      "kicker_en": "§ Waimia recommendations",
+      "title_fr": "Appeler l'API soi-même, ou passer par un intégrateur ?",
+      "title_en": "Call the API yourself, or go through an integrator?",
+      "aside_fr": "Recommandations de Waimia, pas d'Anthropic.",
+      "aside_en": "Waimia's recommendations, not Anthropic's.",
+      "use_title_fr": "Faites-le vous-même si",
+      "use_title_en": "Do it yourself if",
+      "use_items_fr": [
+        "Quelqu'un écrit et maintient des scripts, et la tâche tient en une requête : résumer, classer, extraire.",
+        "Vous testez une idée : le playground de la Console et quelques dollars de crédits suffisent.",
+        "Les données ne sont pas personnelles, ou leur hébergement est tranché."
+      ],
+      "use_items_en": [
+        "Someone writes and maintains scripts, and the task fits in one request: summarize, classify, extract.",
+        "You are testing an idea: the Console playground and a few dollars of credits are enough.",
+        "The data is not personal, or its hosting is settled."
+      ],
+      "avoid_title_fr": "Passez par un intégrateur si",
+      "avoid_title_en": "Go through an integrator if",
+      "avoid_items_fr": [
+        "Personne ne peut surveiller la clé, les erreurs et les plafonds une fois l'outil en production.",
+        "L'outil doit lire et écrire dans votre ERP, votre CRM ou votre messagerie, avec reprise sur erreur : c'est de l'intégration, pas un appel d'API.",
+        "Le modèle doit se choisir sur vos cas réels, puis se migrer : Sonnet 5.5 ne sera pas retiré avant le 28 septembre 2027.",
+        "La clé, les données et le code doivent rester chez vous. Un prestataire qui disparaît ne doit rien emporter."
+      ],
+      "avoid_items_en": [
+        "Nobody can watch the key, errors and spend caps once the tool is in production.",
+        "The tool must read and write in your ERP, CRM or mailbox, with recovery on error: that is integration work, not an API call.",
+        "The model must be picked on your real cases, then migrated: Sonnet 5.5 will not be retired before 28 September 2027.",
+        "The key, the data and the code must stay with you. A provider who disappears should take nothing with them."
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Par où commencer en PME</h2><p>Une tâche, un modèle, un plafond de dépense, une personne qui relit. Avant d'ouvrir un compte Console, vérifiez que l'application ne fait pas déjà le travail : <a href=\"/ressources/guides/claude-fonctionnalites-pme\">les fonctionnalités de Claude pour une PME</a> couvrent beaucoup de cas sans code. Pour relier Claude à vos outils, <a href=\"/ressources/guides/mcp-claude\">le guide MCP</a> explique le protocole.</p><p>Pour ne pas porter la clé, le suivi des coûts et la maintenance, <a href=\"/services/integration-claude\">notre service d'intégration de Claude</a> cadre la tâche, la teste sur vos cas et vous laisse la clé.</p>",
+      "html_en": "<h2>Where to start in an SMB</h2><p>One task, one model, one spend cap, one person who reviews. Before opening a Console account, check that the app does not already do the job: <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude's features for an SMB</a> cover many cases without code. To connect Claude to your tools, <a href=\"/ressources/guides/mcp-claude\">the MCP guide</a> explains the protocol.</p><p>To avoid carrying the key, cost tracking and maintenance, <a href=\"/services/integration-claude\">our Claude integration service</a> scopes the task, tests it on your cases and leaves you the key.</p>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "guide-achat-claude-pme",
+      "background": "ink",
+      "anchor_id": "guide-achat-api"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Choisir entre Opus, Sonnet et Haiku",
+          "title_en": "Choosing between Opus, Sonnet and Haiku",
+          "lead_fr": "Prix par modèle et test sur vos cas.",
+          "lead_en": "Price per model and testing on your cases.",
+          "href": "/ressources/guides/quel-modele-claude-choisir"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Ce que coûte un projet Claude de bout en bout",
+          "title_en": "What a Claude project costs end to end",
+          "lead_fr": "Licences, API, intégration, maintenance.",
+          "lead_en": "Licences, API, integration, maintenance.",
+          "href": "/ressources/guides/cout-integration-claude-pme"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Claude et la protection des données de vos clients",
+          "title_en": "Claude and the protection of your customers' data",
+          "lead_fr": "Ce qu'il faut régler avant de brancher un outil.",
+          "lead_en": "What to settle before connecting a tool.",
+          "href": "/ressources/guides/claude-rgpd-pme"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "h2_fr": "Questions fréquentes sur l'API Claude",
+      "h2_en": "Claude API FAQ",
+      "items": [
+        {
+          "q_fr": "Comment obtenir une clé API Claude ?",
+          "q_en": "How do I get a Claude API key?",
+          "a_fr": "Créez un compte sur la Claude Console, ouvrez la page API keys et cliquez sur Create key. Choisissez nom, durée et périmètre, puis copiez la clé : la Console ne l'affiche qu'une fois. Si le bouton manque, votre rôle ne le permet pas, ou un administrateur a désactivé la création.",
+          "a_en": "Create an account on the Claude Console, open the API keys page and click Create key. Pick a name, an expiry and a scope, then copy the key: the Console shows it only once. If the button is missing, your role does not allow it, or an administrator has turned key creation off."
+        },
+        {
+          "q_fr": "Combien coûte l'API Claude ?",
+          "q_en": "How much does the Claude API cost?",
+          "a_fr": "Elle se paie au jeton, en dollars, avec des crédits prépayés. Au 6 décembre 2026, Sonnet 5.5 coûte 2 $ par million de jetons en entrée et 10 $ en sortie. L'API de traitement par lots retire 50 % du prix, pour les tâches qui peuvent attendre.",
+          "a_en": "It is billed per token, in dollars, with prepaid credits. As of 6 December 2026, Sonnet 5.5 costs $2 per million input tokens and $10 output. The batch API takes 50% off, for tasks that can wait."
+        },
+        {
+          "q_fr": "Un abonnement Pro ou Team donne-t-il accès à l'API ?",
+          "q_en": "Does a Pro or Team subscription include API access?",
+          "a_fr": "Non : l'API se facture à part, depuis un compte Console distinct. Max, Ultra et Team incluent toutefois des crédits mensuels d'API (100 $, 200 $, jusqu'à 500 $ mutualisés), à réclamer en liant une organisation Console. Pro et Enterprise n'y ont pas droit.",
+          "a_en": "No: the API is billed separately, from a separate Console account. Max, Ultra and Team do include monthly API credits ($100, $200, up to $500 pooled), claimed by linking a Console organization. Pro and Enterprise are not eligible."
+        },
+        {
+          "q_fr": "Anthropic garde-t-il mes données et s'en sert-il pour entraîner Claude ?",
+          "q_en": "Does Anthropic keep my data and train Claude on it?",
+          "a_fr": "Par défaut, non pour l'entraînement. Le centre de confidentialité d'Anthropic annonce la suppression des entrées et sorties sous 30 jours, sauf accord de rétention zéro. Un contenu signalé peut être gardé jusqu'à 2 ans.",
+          "a_en": "By default, not for training. Anthropic's privacy center states inputs and outputs are deleted within 30 days, unless a zero-retention agreement applies. Flagged content can be kept for up to 2 years."
+        },
+        {
+          "q_fr": "Quels modèles puis-je appeler avec l'API Claude ?",
+          "q_en": "Which models can I call with the Claude API?",
+          "a_fr": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) et Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 existe aussi, en accès limité aux organisations vérifiées.",
+          "a_en": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) and Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 also exists, with limited access for verified organizations."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Claude en PME",
+      "kicker_en": "§ Claude for SMBs",
+      "h2_fr": "Savoir si l'API Claude vous sert avant de payer un jeton.",
+      "h2_en": "Know whether the Claude API is for you before paying for a token.",
+      "subtitle_fr": "L'audit de 45 minutes est gratuit : vos tâches, vos données, et un ou deux chantiers classés, dont ceux qui n'ont pas besoin d'API.",
+      "subtitle_en": "The 45-minute audit is free: your tasks, your data, and one or two ranked projects, including the ones that need no API.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Faire intégrer Claude",
+          "label_en": "Have Claude integrated",
+          "href": "/services/integration-claude",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
