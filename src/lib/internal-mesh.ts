@@ -426,6 +426,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/registre-maitrise-ia-article-4': { label_fr: "Registre de maîtrise de l'IA (article 4) : modèle", label_en: 'AI literacy record (Article 4): template', kind: 'article', topics: ['conformite', 'formation'] },
   '/blog/dossier-competences-ia-esn': { label_fr: "Dossier de compétences avec l'IA : RGPD et AI Act", label_en: 'AI skills files: GDPR and AI Act', kind: 'article', topics: ['conformite', 'conseil'] },
   '/blog/ai-act-article-50-images-publicitaires': { label_fr: 'Images publicitaires IA : quand les signaler', label_en: 'AI ad images: when to label them', kind: 'article', topics: ['conformite', 'acquisition'] },
+  '/blog/ia-pour-powerpoint-entreprise': { label_fr: 'IA pour PowerPoint en entreprise : quel outil choisir', label_en: 'AI for PowerPoint at work: which tool to choose', kind: 'article', topics: ['claude'] },
   '/blog/claude-code-skills': { label_fr: 'Skills Claude Code : créer et partager en équipe', label_en: 'Claude Code skills: create and share as a team', kind: 'article', topics: ['claude', 'applications'] },
   '/blog/refonte-site-seo-sans-perdre-trafic': { label_fr: 'Refonte SEO : la liste de contrôle et le suivi mesuré', label_en: 'Redesign SEO: checklist and measured follow-up', kind: 'article', topics: ['web'] },
   '/blog/cahier-des-charges-refonte-site': { label_fr: 'Cahier des charges de refonte : les cinq annexes', label_en: 'Redesign specification: the five appendices', kind: 'article', topics: ['web'] },
