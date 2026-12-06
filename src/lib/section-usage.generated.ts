@@ -478,8 +478,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "definition-extract": {
-    "count": 52,
+    "count": 53,
     "pages": [
+      "/ressources/comparatifs/geo-vs-seo",
       "/services/agent-qualification-leads",
       "/services/agent-support-client",
       "/services/agent-traitement-documents",

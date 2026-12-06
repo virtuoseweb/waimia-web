@@ -5937,12 +5937,17 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "GEO vs SEO.",
+        "label": "GEO vs SEO et AEO.",
         "background": "paper"
       },
       {
         "type": "direct-answer",
         "label": "#1",
+        "background": "paper-2"
+      },
+      {
+        "type": "definition-extract",
+        "label": "L'AEO en une définition",
         "background": "paper-2"
       },
       {
