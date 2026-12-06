@@ -2032,7 +2032,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "agent-traitement-documents",
       "route": "/services/agent-traitement-documents",
       "index": 10,
-      "label": "Où en est votre entreprise avec l'IA ?",
+      "label": "Où en est votre entreprise avec l'intelligence artificielle ?",
       "background": "paper"
     },
     {

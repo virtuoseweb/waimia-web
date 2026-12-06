@@ -386,7 +386,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "cta-final",
-        "label": "Où en est votre entreprise avec l'IA ?",
+        "label": "Où en est votre entreprise avec l'intelligence artificielle ?",
         "background": "paper"
       },
       {
