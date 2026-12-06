@@ -11086,6 +11086,102 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/installer-n8n",
+    "title": "Installer n8n avec Docker en une commande (2026)",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/installer-n8n.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Installer n8n avec Docker : une commande, puis les réglages",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les services démarrés par la commande en une ligne",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Installer n8n soi-même ou prendre n8n Cloud",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#13",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Installer n8n : questions fréquentes",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Installer n8n est la partie facile. Le tenir sécurisé et à jour est le vrai travail.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/llm-rag-dirigeant",
     "title": "LLM et RAG : les définitions utiles à un dirigeant de PME · Waimia",
     "group": "ressources",
@@ -13137,24 +13233,6 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/blog/chatgpt-dots-depuis-le-lancement",
-    "title": "ChatGPT dots depuis le lancement : ce qui a changé en octobre 2026",
-    "group": "blog",
-    "collection": "blog",
-    "file": "blog/chatgpt-dots-depuis-le-lancement.json",
-    "editable": false,
-    "sections": []
-  },
-  {
-    "route": "/blog/chatgpt-dots-europe-disponibilite",
-    "title": "ChatGPT dots en France : ouverts depuis le 2 décembre 2026, offre par offre",
-    "group": "blog",
-    "collection": "blog",
-    "file": "blog/chatgpt-dots-europe-disponibilite.json",
-    "editable": false,
-    "sections": []
-  },
-  {
     "route": "/blog/chatgpt-dots-regles-personnalisees-approbations",
     "title": "ChatGPT dots : règles personnalisées et approbations, mode d'emploi",
     "group": "blog",
@@ -15064,6 +15142,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
       "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -15129,8 +15208,6 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/cahier-des-charges-refonte-site",
       "/blog/cepd-interet-legitime-ia-lignes-directrices",
       "/blog/chatbot-rh-pme",
-      "/blog/chatgpt-dots-depuis-le-lancement",
-      "/blog/chatgpt-dots-europe-disponibilite",
       "/blog/chatgpt-dots-regles-personnalisees-approbations",
       "/blog/chatgpt-pro-ou-business-petite-equipe",
       "/blog/chatgpt-shopping-e-commerce",
