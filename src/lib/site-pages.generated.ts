@@ -12502,6 +12502,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/automatiser-veille-claude-n8n",
+    "title": "Automatiser sa veille avec n8n et Claude, pas à pas",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/automatiser-veille-claude-n8n.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/avis-n8n-vs-zapier-2026",
     "title": "n8n vs Zapier en 2026 : notre verdict par cas d'usage",
     "group": "blog",
@@ -14496,6 +14505,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/automatisation-processus-metiers-pme",
       "/blog/automatiser-relance-devis-n8n",
       "/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil",
+      "/blog/automatiser-veille-claude-n8n",
       "/blog/avis-n8n-vs-zapier-2026",
       "/blog/bloquer-entrainement-ia-robots-txt",
       "/blog/brain-circuit",
