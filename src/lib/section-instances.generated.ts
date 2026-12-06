@@ -15452,7 +15452,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "rh",
       "route": "/cas-usages/rh",
       "index": 0,
-      "label": "Automatisation RH et IA : ce qu’on automatise en PME, ce qu’on évite",
+      "label": "Automatisation RH par l’IA : ce qu’on automatise en PME, ce qu’on évite",
       "background": "paper"
     },
     {
