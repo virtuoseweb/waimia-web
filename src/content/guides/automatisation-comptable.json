@@ -1,0 +1,357 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "category": "automatisation",
+  "description_en": "Accounting automation for SMBs: what a tool handles, the order to start in, the checks to keep and what e-invoicing changes.",
+  "description_fr": "Automatisation comptable en PME : ce qu'un outil prend en charge, l'ordre pour démarrer, les contrôles à garder et ce que change la facture électronique.",
+  "faq_en": [
+    {
+      "q": "Does my SMB already have to act on e-invoicing?",
+      "a": "Yes, for receiving: since 1 September 2026 you must have chosen an approved platform to receive your suppliers' invoices. Issuing only binds you by 1 September 2027 at the latest (DGFiP, factsheet 3)."
+    },
+    {
+      "q": "Is a PDF received by email still acceptable?",
+      "a": "Yes. According to the DGFiP practical guide, an invoice received by email, as a PDF or on paper must not be set aside for that reason alone, if it matches a real transaction. You can pay it and deduct the VAT, without paying twice an invoice received through two channels."
+    },
+    {
+      "q": "Does accounting automation replace the chartered accountant?",
+      "a": "No. The tool reads, matches and proposes; approval, payment, validation of entries and tax returns stay with a person. Your chartered accountant can even be the intermediary through which you receive your invoices."
+    },
+    {
+      "q": "Which task should I start with?",
+      "a": "With receiving and de-duplicating invoices, then data entry. I keep customer reminders for later, once invoicing is clean. If you hesitate, the free 45-minute audit ranks your tasks."
+    },
+    {
+      "q": "Can you send your invoices to an AI tool?",
+      "a": "It is decided data item by data item. The CNIL recommends an internal charter of permitted and forbidden uses: if the vendor may reuse the data, some personal or confidential data must stay out. Test first on invoices with no sensitive data."
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Ma PME doit-elle déjà agir sur la facture électronique ?",
+      "a": "Oui, pour la réception : depuis le 1er septembre 2026, vous devez avoir choisi une plateforme agréée pour recevoir les factures de vos fournisseurs. L'émission ne vous oblige qu'au 1er septembre 2027 au plus tard (DGFiP, fiche 3)."
+    },
+    {
+      "q": "Un PDF reçu par e-mail est-il encore recevable ?",
+      "a": "Oui. Selon le guide pratique de la DGFiP, une facture reçue par e-mail, en PDF ou sur papier ne doit pas être écartée pour cette seule raison, si elle correspond à une opération réelle. Vous pouvez la payer et déduire la TVA, sans payer deux fois une même facture reçue par deux canaux."
+    },
+    {
+      "q": "L'automatisation comptable remplace-t-elle l'expert-comptable ?",
+      "a": "Non. L'outil lit, rapproche et propose ; l'approbation, le paiement, la validation des écritures et les déclarations restent à une personne. Votre expert-comptable peut d'ailleurs être l'intermédiaire par lequel vous recevez vos factures."
+    },
+    {
+      "q": "Par quelle tâche commencer ?",
+      "a": "Par la réception et le dédoublonnage des factures, puis la saisie. Je garde les relances clients pour la suite, une fois la facturation propre. Si vous hésitez, l'audit gratuit de 45 minutes classe vos tâches."
+    },
+    {
+      "q": "Peut-on envoyer ses factures à un outil d'IA ?",
+      "a": "Cela se décide donnée par donnée. La CNIL recommande une charte interne des usages autorisés et interdits : si l'éditeur peut réutiliser les données, certaines données personnelles ou confidentielles doivent rester dehors. Testez d'abord sur des factures sans donnée sensible."
+    }
+  ],
+  "publishedAt": "2026-12-06",
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · automatisation",
+      "kicker_en": "§ Guide · automation",
+      "h1_fr": "<i class=\"acc\">Automatisation comptable</i> en PME : quoi déléguer, et dans quel ordre",
+      "h1_en": "<i class=\"acc\">Accounting automation</i> for SMBs: what to delegate, and in what order",
+      "lede_fr": "L'automatisation comptable d'une PME consiste à faire lire, rapprocher et relancer par un outil, pendant qu'une personne valide les écritures, approuve et paie. Je commence par la réception des factures, puis la saisie, le contrôle contre la commande et enfin les relances clients, parce que la facture électronique impose déjà la première étape.",
+      "lede_en": "Accounting automation in an SMB means a tool reads, matches and chases, while a person validates the entries, approves and pays. I start with receiving invoices, then data entry, checking against the order and finally customer reminders, because e-invoicing already makes the first step mandatory.",
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir le service",
+        "label_en": "See the service",
+        "href": "/services/automatisations",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "6 décembre 2026",
+      "updatedDate": "6 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Qu'est-ce que l'automatisation comptable ?",
+      "question_en": "What is accounting automation?",
+      "term_fr": "Définition",
+      "term_en": "Definition",
+      "answer_fr": "L'automatisation comptable est l'ensemble des tâches de comptabilité qu'un outil exécute sans ressaisie : réception et lecture des pièces, rapprochement avec la commande, proposition d'imputation, relance des clients en retard. Elle prépare, elle ne certifie pas : l'écriture, l'approbation, le paiement et la déclaration restent à une personne. Quand la forme des pièces varie, c'est l'intelligence artificielle qui lit ; pour le reste, une règle dans votre logiciel suffit.",
+      "answer_en": "Accounting automation is the set of bookkeeping tasks a tool performs without re-keying: receiving and reading documents, matching them with the order, proposing an allocation, chasing late customers. It prepares, it does not certify: the entry, the approval, the payment and the tax return stay with a person. When documents vary in form, artificial intelligence does the reading; for the rest, a rule in your software is enough."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Dans quel ordre automatiser sa comptabilité ?</h2>\n<p>Je commence par la réception, parce que le calendrier ne vous laisse pas le choix. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques : sans plateforme choisie, il n'y a rien à automatiser en aval. Le détail est dans notre billet sur <a href=\"/blog/facture-electronique-reception-pme\">la réception des factures électroniques</a>.</p>\n<p>La saisie vient ensuite. Un PDF, un scan et une facture structurée ne se lisent pas pareil, et les contrôles sans IA (totaux recalculés, doublon, changement d'IBAN) se posent avant de chercher un meilleur modèle. Tout est dans <a href=\"/blog/saisie-automatique-factures-pme\">la saisie automatique des factures</a>.</p>\n<p>Troisième chantier, le contrôle contre la commande et l'imputation. C'est le cœur du <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">guide sur l'automatisation des factures fournisseurs</a>, avec le test à faire sur vos propres factures avant tout devis. Pour cadrer l'ensemble comme un projet, nous pouvons <a href=\"/services/automatisations\">automatiser vos processus</a> dans cet ordre.</p>\n<p>Les relances clients ferment la marche, parce qu'elles dépendent d'une facturation propre. Une règle calée sur l'échéance suffit pour démarrer, et l'IA sert surtout à lire les réponses des clients : voir <a href=\"/blog/relance-factures-impayees-automatique-pme\">la relance automatique des factures impayées</a>. Entre professionnels, Service-Public Entreprendre indique que les pénalités de retard s'appliquent sans rappel ni mise en demeure, et que l'indemnité forfaitaire de 40 € figure dans vos conditions générales de vente et sur vos factures.</p>\n<p>La clôture et la trésorerie viennent après, quand ces quatre flux tiennent : <a href=\"/ressources/guides/claude-finance-pme\">Claude pour la finance d'une PME</a> dit qui prépare et qui valide. Pour classer vos autres chantiers, voyez <a href=\"/ressources/guides/taches-a-automatiser-pme\">quelles tâches automatiser d'abord</a>.</p>",
+      "html_en": "<h2>In what order should you automate your accounting?</h2>\n<p>I start with receiving invoices, because the calendar leaves you no choice. Since 1 September 2026, every company must be able to receive electronic invoices: with no platform chosen, there is nothing to automate downstream. The detail is in our article on <a href=\"/blog/facture-electronique-reception-pme\">receiving electronic invoices</a>.</p>\n<p>Data entry comes next. A PDF, a scan and a structured invoice are not read the same way, and the checks that need no AI (recomputed totals, duplicates, IBAN changes) go in before you look for a better model. It is all in <a href=\"/blog/saisie-automatique-factures-pme\">automatic invoice data entry</a>.</p>\n<p>Third, checking against the order and allocating the cost. That is the core of the <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">guide to supplier invoice automation</a>, with the test to run on your own invoices before any quote. To scope it all as a project, we can <a href=\"/services/automatisations\">automate your processes</a> in that order.</p>\n<p>Customer reminders come last, because they depend on clean invoicing. A rule set on the due date is enough to start, and AI mostly reads customers' replies: see <a href=\"/blog/relance-factures-impayees-automatique-pme\">automatic reminders for unpaid invoices</a>. Between businesses, Service-Public Entreprendre states that late-payment penalties apply without a reminder or formal notice, and that the 40 € flat recovery fee appears in your general terms of sale and on your invoices.</p>\n<p>Closing and cash come after, once these four flows hold: <a href=\"/ressources/guides/claude-finance-pme\">Claude for an SMB's finance function</a> says who prepares and who approves. To rank your other projects, see <a href=\"/ressources/guides/taches-a-automatiser-pme\">which tasks to automate first</a>.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Les quatre chantiers",
+      "kicker_en": "§ The four workstreams",
+      "heading_fr": "Ce que l'outil fait, ce qui reste à une personne",
+      "heading_en": "What the tool does, what stays with a person",
+      "caption_fr": "Ordre que je recommande à une PME : ce n'est pas une norme.",
+      "caption_en": "The order I recommend to an SMB: it is not a standard.",
+      "columns_fr": [
+        "Chantier",
+        "Ce que l'outil fait",
+        "Ce qui reste à une personne"
+      ],
+      "columns_en": [
+        "Workstream",
+        "What the tool does",
+        "What stays with a person"
+      ],
+      "rows_fr": [
+        [
+          "1. Réception",
+          "Collecte par la plateforme agréée et par une adresse dédiée, détection des doublons",
+          "Choisir la plateforme, décider qui peut envoyer une facture"
+        ],
+        [
+          "2. Saisie",
+          "Lit fournisseur, numéro, dates, montants et TVA, prépare l'écriture",
+          "Relire les champs douteux, valider l'écriture"
+        ],
+        [
+          "3. Contrôle et imputation",
+          "Compare à la commande, signale écarts et doublons, propose le compte",
+          "Trancher l'écart, approuver, payer"
+        ],
+        [
+          "4. Relances clients",
+          "Envoie la séquence calée sur l'échéance",
+          "Litiges, gros comptes, mise en demeure"
+        ]
+      ],
+      "rows_en": [
+        [
+          "1. Receipt",
+          "Collects through the approved platform and a dedicated address, detects duplicates",
+          "Choosing the platform, deciding who may send an invoice"
+        ],
+        [
+          "2. Data entry",
+          "Reads supplier, number, dates, amounts and VAT, prepares the entry",
+          "Reviewing doubtful fields, validating the entry"
+        ],
+        [
+          "3. Checks and allocation",
+          "Compares with the order, flags gaps and duplicates, proposes the account",
+          "Settling the gap, approving, paying"
+        ],
+        [
+          "4. Customer reminders",
+          "Sends the sequence set on the due date",
+          "Disputes, key accounts, formal notice"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce que change la facture électronique, au 6 décembre 2026</h2>\n<p>Selon les fiches de la DGFiP mises à jour en juin et en octobre 2026, toute entreprise doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026. Les grandes entreprises et les entreprises de taille intermédiaire émettent depuis cette date ; les PME et les microentreprises le feront au plus tard le 1er septembre 2027. Jusque-là, vous recevrez un mélange de factures électroniques et de PDF : un PDF simple n'est pas une facture électronique.</p>\n<p>La réception passe par une plateforme agréée, choisie directement ou par votre logiciel de gestion, votre logiciel de comptabilité, votre expert-comptable ou votre banque. impots.gouv.fr publie la liste des plateformes : opérateurs immatriculés, et opérateurs en attente d'immatriculation définitive. Une facture électronique respecte une forme normée : la lecture pèse moins, le contrôle pèse plus.</p>\n<p>Le piège de la période, c'est le doublon : la même facture peut arriver par la plateforme et par e-mail. La DGFiP demande de comparer le numéro, le fournisseur, le client, la date et les montants, de retenir une facture de référence et de marquer les autres comme doublons. Ce contrôle se programme, et je le pose avant tout le reste.</p>\n<p>Deux points touchent la comptabilité de près. Pour les prestations de services dont la TVA est exigible à l'encaissement, le fournisseur transmet la date et le montant encaissés par le statut « Encaissée » de la facture : votre suivi des paiements, qui arrête aussi vos relances, doit donc être exact. Ensuite, les ventes à des particuliers ou à l'étranger restent hors facture électronique, mais leurs données partent par e-reporting, sur le même calendrier que l'émission.</p>\n<p>Sur les sanctions, deux messages officiels. Le 1er septembre 2026, le ministre de l'Action et des Comptes publics a déclaré qu'« aucune sanction ne sera appliquée en 2026 ». Le guide pratique de la DGFiP, plus nuancé, réserve la tolérance aux entreprises engagées dans une mise en conformité sérieuse et prévoit, pour la réception, une mise en demeure de trois mois avant toute amende. Je retiens la version prudente : gardez la trace de vos démarches.</p>",
+      "html_en": "<h2>What e-invoicing changes, as of 6 December 2026</h2>\n<p>According to the DGFiP factsheets updated in June and October 2026, every company must be able to receive electronic invoices since 1 September 2026. Large companies and mid-caps issue them from that date; SMBs and micro-enterprises will do so by 1 September 2027 at the latest. Until then you will receive a mix of electronic invoices and PDFs: a plain PDF is not an electronic invoice.</p>\n<p>Receiving goes through an approved platform, chosen directly or through your management software, your accounting software, your chartered accountant or your bank. impots.gouv.fr publishes the list of platforms: registered operators, and operators awaiting final registration. An electronic invoice follows a standardised form: reading matters less, checking matters more.</p>\n<p>The trap of the period is the duplicate: the same invoice can arrive through the platform and by email. The DGFiP asks you to compare the number, supplier, customer, date and amounts, to keep one reference invoice and to mark the others as duplicates. This check can be programmed, and I put it before everything else.</p>\n<p>Two points touch accounting closely. For services whose VAT is due on receipt of payment, the supplier sends the date and amount collected through the invoice's \"Collected\" status: your payment tracking, which also stops your reminders, must therefore be exact. Then, sales to individuals or abroad stay outside e-invoicing, but their data goes out through e-reporting, on the same calendar as issuing.</p>\n<p>On penalties, two official messages. On 1 September 2026, the minister for Action and Public Accounts stated that \"no penalty will be applied in 2026\". The DGFiP practical guide, more nuanced, reserves the tolerance for companies engaged in serious compliance and provides, for receiving, a three-month formal notice before any fine. I take the cautious version: keep a record of your steps.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Ce que l'automatisation comptable ne fait pas</h2>\n<p>Elle ne remplace ni votre logiciel comptable ni votre expert-comptable : elle alimente la saisie, elle ne la certifie pas. Ce que fait un cabinet et ce qui reste à l'expert est dans <a href=\"/cas-usages/finance-comptabilite\">le cas d'usage finance et comptabilité</a> ; <a href=\"/blog/ia-cabinet-comptable\">l'article sur l'IA pour cabinet comptable</a> compare les offres aux cabinets.</p>\n<p>Je garde trois contrôles, quel que soit l'outil. Celui qui saisit, celui qui approuve et celui qui paie ne sont pas la même entité, même quand l'une d'elles est une IA. Tout changement d'IBAN se vérifie par un rappel au fournisseur, sur un numéro déjà dans votre fichier. Un échantillon de pièces se relit chaque mois, champ par champ.</p>\n<p>Côté données, la CNIL recommande une charte interne qui fixe les usages autorisés et interdits d'une IA générative, avec l'exclusion de certaines données confidentielles ou personnelles selon le mode de déploiement. Une facture d'indépendant contient un nom, une adresse, parfois un IBAN : décidez ce qui part chez un éditeur avant le premier essai.</p>\n<p>Ne l'automatisez pas si vos factures sont rares et toutes au même gabarit : une règle dans votre logiciel, ou la saisie à la main, coûte moins cher qu'un projet. Pas davantage tant que personne ne sait décrire le circuit d'une facture ; Service-Public Entreprendre demande d'ailleurs aux entreprises de cartographier leurs flux de facturation. Je n'avance aucun gain chiffré : mesurez sur vos pièces avant de promettre quoi que ce soit.</p>",
+      "html_en": "<h2>What accounting automation does not do</h2>\n<p>It replaces neither your accounting software nor your chartered accountant: it feeds data entry, it does not certify it. What a firm does and what stays with the accountant is in <a href=\"/cas-usages/finance-comptabilite\">the finance and accounting use case</a>; <a href=\"/blog/ia-cabinet-comptable\">the article on AI for accounting firms</a> compares the offers for firms.</p>\n<p>I keep three checks, whatever the tool. The person who enters, the one who approves and the one who pays are not the same entity, even when one of them is an AI. Every IBAN change is checked by calling the supplier back, on a number already in your file. A sample of documents is reread every month, field by field.</p>\n<p>On data, the CNIL recommends an internal charter that sets permitted and forbidden uses of generative AI, excluding some confidential or personal data depending on the deployment mode. A sole trader's invoice holds a name, an address, sometimes an IBAN: decide what goes to a vendor before the first trial.</p>\n<p>Do not automate if your invoices are rare and all share one layout: a rule in your software, or typing by hand, costs less than a project. Nor while nobody can describe an invoice's path; Service-Public Entreprendre also asks companies to map their invoicing flows. I give no figure for gains: measure on your documents before promising anything."
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "grille-taches-a-automatiser",
+      "background": "ink",
+      "anchor_id": "recevoir-grille-taches",
+      "kicker_fr": "§ Grille gratuite",
+      "kicker_en": "§ Free worksheet",
+      "h2_fr": "Classez vos tâches avant d'en automatiser une",
+      "h2_en": "Rank your tasks before automating one"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Du PDF à l'imputation",
+          "title_en": "From PDF to allocation",
+          "lead_fr": "Cinq étapes, deux seuils et le test avant devis.",
+          "lead_en": "Five steps, two thresholds and the test before a quote.",
+          "href": "/ressources/guides/automatisation-factures-fournisseurs-pme"
+        },
+        {
+          "kicker_fr": "Cas d'usage",
+          "kicker_en": "Use case",
+          "title_fr": "Ce qui reste à l'expert-comptable",
+          "title_en": "What stays with the accountant",
+          "lead_fr": "Ce que l'IA prend en charge, ce qui reste humain.",
+          "lead_en": "What AI handles, what stays human.",
+          "href": "/cas-usages/finance-comptabilite"
+        },
+        {
+          "kicker_fr": "Billet",
+          "kicker_en": "Article",
+          "title_fr": "Relancer sans abîmer la relation",
+          "title_en": "Chasing without hurting the relationship",
+          "lead_fr": "La séquence type et les cas qui restent à une personne.",
+          "lead_en": "The standard sequence and the cases that stay with a person.",
+          "href": "/blog/relance-factures-impayees-automatique-pme"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "h2_fr": "Automatisation comptable : questions fréquentes",
+      "h2_en": "Accounting automation: frequently asked questions",
+      "items": [
+        {
+          "q_fr": "Ma PME doit-elle déjà agir sur la facture électronique ?",
+          "a_fr": "Oui, pour la réception : depuis le 1er septembre 2026, vous devez avoir choisi une plateforme agréée pour recevoir les factures de vos fournisseurs. L'émission ne vous oblige qu'au 1er septembre 2027 au plus tard (DGFiP, fiche 3).",
+          "q_en": "Does my SMB already have to act on e-invoicing?",
+          "a_en": "Yes, for receiving: since 1 September 2026 you must have chosen an approved platform to receive your suppliers' invoices. Issuing only binds you by 1 September 2027 at the latest (DGFiP, factsheet 3)."
+        },
+        {
+          "q_fr": "Un PDF reçu par e-mail est-il encore recevable ?",
+          "a_fr": "Oui. Selon le guide pratique de la DGFiP, une facture reçue par e-mail, en PDF ou sur papier ne doit pas être écartée pour cette seule raison, si elle correspond à une opération réelle. Vous pouvez la payer et déduire la TVA, sans payer deux fois une même facture reçue par deux canaux.",
+          "q_en": "Is a PDF received by email still acceptable?",
+          "a_en": "Yes. According to the DGFiP practical guide, an invoice received by email, as a PDF or on paper must not be set aside for that reason alone, if it matches a real transaction. You can pay it and deduct the VAT, without paying twice an invoice received through two channels."
+        },
+        {
+          "q_fr": "L'automatisation comptable remplace-t-elle l'expert-comptable ?",
+          "a_fr": "Non. L'outil lit, rapproche et propose ; l'approbation, le paiement, la validation des écritures et les déclarations restent à une personne. Votre expert-comptable peut d'ailleurs être l'intermédiaire par lequel vous recevez vos factures.",
+          "q_en": "Does accounting automation replace the chartered accountant?",
+          "a_en": "No. The tool reads, matches and proposes; approval, payment, validation of entries and tax returns stay with a person. Your chartered accountant can even be the intermediary through which you receive your invoices."
+        },
+        {
+          "q_fr": "Par quelle tâche commencer ?",
+          "a_fr": "Par la réception et le dédoublonnage des factures, puis la saisie. Je garde les relances clients pour la suite, une fois la facturation propre. Si vous hésitez, l'audit gratuit de 45 minutes classe vos tâches.",
+          "q_en": "Which task should I start with?",
+          "a_en": "With receiving and de-duplicating invoices, then data entry. I keep customer reminders for later, once invoicing is clean. If you hesitate, the free 45-minute audit ranks your tasks."
+        },
+        {
+          "q_fr": "Peut-on envoyer ses factures à un outil d'IA ?",
+          "a_fr": "Cela se décide donnée par donnée. La CNIL recommande une charte interne des usages autorisés et interdits : si l'éditeur peut réutiliser les données, certaines données personnelles ou confidentielles doivent rester dehors. Testez d'abord sur des factures sans donnée sensible.",
+          "q_en": "Can you send your invoices to an AI tool?",
+          "a_en": "It is decided data item by data item. The CNIL recommends an internal charter of permitted and forbidden uses: if the vendor may reuse the data, some personal or confidential data must stay out. Test first on invoices with no sensitive data."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Avant de choisir un outil",
+      "kicker_en": "§ Before choosing a tool",
+      "h2_fr": "Vos pièces, vos flux, un ordre de marche.",
+      "h2_en": "Your documents, your flows, an order of march.",
+      "subtitle_fr": "Quarante-cinq minutes en visio, gratuites et sans engagement. On cartographie vos flux de pièces, on repère ce qu'un logiciel du marché couvre déjà, et vous repartez avec un premier chantier classé.",
+      "subtitle_en": "Forty-five minutes on a call, free and with no commitment. We map your document flows, spot what off-the-shelf software already covers, and you leave with a first ranked project.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir le service",
+          "label_en": "See the service",
+          "href": "/services/automatisations",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "slug": "automatisation-comptable",
+  "sources": [
+    {
+      "name": "Direction générale des Finances publiques, fiche 1 « Que va-t-il se passer pour mon entreprise en matière de facturation ? » (mise à jour juin 2026), lue le 6 décembre 2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf",
+      "type": "state"
+    },
+    {
+      "name": "Direction générale des Finances publiques, fiche 3 « À partir de quelle date mon entreprise doit-elle être prête à recevoir des factures électroniques ? Et à en émettre ? » (mise à jour octobre 2026), lue le 6 décembre 2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-3_tpe_a-partir-de-quand-mon-entreprise-doit-etre-prete.pdf",
+      "type": "state"
+    },
+    {
+      "name": "Direction générale des Finances publiques, fiche 6 « Depuis le 1er septembre 2026, comment mon entreprise reçoit-elle les factures électroniques de ses fournisseurs ? » (mise à jour octobre 2026), lue le 6 décembre 2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-6_comment-mon-entreprise-va-recevoir-les-factures.pdf",
+      "type": "state"
+    },
+    {
+      "name": "Direction générale des Finances publiques, Facturation électronique : guide pratique de démarrage au 1er septembre 2026 (juillet 2026), questions 1, 3, 5, 28 et 29, lu le 6 décembre 2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf",
+      "type": "state"
+    },
+    {
+      "name": "Direction générale des Finances publiques, Foire aux questions « Je découvre la facturation électronique » (version du 1er septembre 2026), questions 1.1, 1.3, 3.1 et 10, lue le 6 décembre 2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/faq---fe_je-decouvre-la-facturation-electronique.pdf",
+      "type": "state"
+    },
+    {
+      "name": "impots.gouv.fr, Je consulte la liste des plateformes agréées (page modifiée le 23 novembre 2026), lue le 6 décembre 2026",
+      "url": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees",
+      "type": "state"
+    },
+    {
+      "name": "Ministère de l'Action et des Comptes publics, communiqué n° 980 « La facturation électronique démarre aujourd'hui : priorité à l'accompagnement des entreprises » (1er septembre 2026), lu le 6 décembre 2026",
+      "url": "https://presse.economie.gouv.fr/la-facturation-demarre-aujourdhui-priorite-a-laccompagnement-des-entreprises/",
+      "type": "state",
+      "publishedAt": "2026-09-01"
+    },
+    {
+      "name": "Service-Public Entreprendre, La facturation électronique est effective depuis le 1er septembre 2026 (publié le 2 septembre 2026), lu le 6 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/actualites/A18953",
+      "type": "state",
+      "publishedAt": "2026-09-02"
+    },
+    {
+      "name": "Service-Public Entreprendre, Délais de paiement entre professionnels et pénalités de retard (vérifié le 7 août 2026), lu le 6 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F23211",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, Les questions-réponses de la CNIL sur l'utilisation d'un système d'IA générative, lu le 6 décembre 2026",
+      "url": "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative",
+      "type": "state"
+    }
+  ],
+  "tags": [
+    "automatisation-comptable",
+    "facture-electronique",
+    "factures-fournisseurs",
+    "relance-factures",
+    "comptabilite",
+    "pme",
+    "guide-pme"
+  ],
+  "title_en": "Accounting automation: what to delegate, and in what order",
+  "title_fr": "Automatisation comptable : quoi déléguer, dans quel ordre",
+  "updatedAt": "2026-12-06"
+}
