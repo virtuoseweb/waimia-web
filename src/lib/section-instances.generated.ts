@@ -169,6 +169,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -4724,6 +4733,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -6543,6 +6561,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/audit-geo-pme",
       "index": 14,
       "label": "#14",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 6,
+      "label": "#6",
       "background": "paper-2"
     },
     {
@@ -10148,6 +10193,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 4,
+      "label": "Ce que l'outil fait, ce qui reste à une personne",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -12568,6 +12623,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 9,
+      "label": "Automatisation comptable : questions fréquentes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -14502,6 +14566,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 10,
+      "label": "Vos pièces, vos flux, un ordre de marche.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -16402,6 +16475,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 0,
+      "label": "Automatisation comptable en PME : quoi déléguer, et dans quel ordre",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -17649,6 +17731,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/ai-act-pme-calendrier",
       "index": 4,
       "label": "#4",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 7,
+      "label": "Classez vos tâches avant d'en automatiser une",
       "background": "ink"
     },
     {
@@ -20884,6 +20975,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "audit-geo-pme",
       "route": "/ressources/guides/audit-geo-pme",
       "index": 16,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 8,
       "label": "Pour aller plus loin",
       "background": "paper"
     },

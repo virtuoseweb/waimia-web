@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « automatisation comptable » : déléguer dans l'ordre,
+       garder le contrôle. Contre un grand panneau, quatre corbeilles à courrier en cascade ;
+       les feuilles tombent seules de l'une à l'autre, en vrac en haut, bien rangées en bas.
+       Au pied, un homme prend la dernière feuille et la relit. Aucun texte.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Corbeille vue de profil, ouverte vers la droite ; fond à y=0, largeur 170. -->
+    <g id="tray">
+      <path d="M0 -54 L14 -54 L18 -14 L216 -14 L230 -32 L238 -32 L226 0 L4 0 Z" fill="{{subject}}"/>
+    </g>
+    <!-- Pile de feuilles vue par la tranche -->
+    <g id="stack">
+      <rect x="-90" y="-8" width="180" height="8" fill="{{light}}"/>
+      <rect x="-90" y="-8" width="180" height="8" fill="none" stroke="{{deep}}" stroke-width="1.6"/>
+    </g>
+    <!-- Feuille vue de face, en chute -->
+    <g id="leaf">
+      <rect x="-26" y="-18" width="52" height="36" fill="{{light}}"/>
+      <rect x="-26" y="-18" width="52" height="36" fill="none" stroke="{{deep}}" stroke-width="1.8"/>
+      <rect x="-18" y="-8" width="32" height="3" fill="{{detail}}"/>
+      <rect x="-18" y="1" width="24" height="3" fill="{{detail}}"/>
+    </g>
+    <!-- Homme debout de profil, tourné vers la gauche, une feuille tenue bras tendu. -->
+    <g id="reader">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-15" y="-3" width="13" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <path d="M-6 -76 L-30 -64" stroke="{{subject}}" stroke-width="5" stroke-linecap="round"/>
+      <g transform="translate(-38 -66) rotate(-70)">
+        <rect x="-16" y="-11" width="32" height="22" fill="{{light}}"/>
+        <rect x="-16" y="-11" width="32" height="22" fill="none" stroke="{{deep}}" stroke-width="1.5"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Fond papier -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <g transform="translate(-100 0)">
+  <!-- Sol local -->
+  <ellipse cx="900" cy="478" rx="440" ry="34" fill="{{ground}}"/>
+
+  <!-- Le grand panneau, adossé : le mur de la cascade -->
+  <rect x="700" y="86" width="380" height="390" fill="{{shape}}"/>
+  <rect x="1080" y="86" width="16" height="390" fill="{{pale}}"/>
+
+  <!-- Une facture arrive d'en haut -->
+  <use href="#leaf" transform="translate(930 112) rotate(16) scale(0.9)"/>
+
+  <!-- Corbeille 1, en haut : feuilles en vrac -->
+  <use href="#stack" transform="translate(838 166) rotate(-3)"/>
+  <use href="#stack" transform="translate(842 158) rotate(4)"/>
+  <use href="#stack" transform="translate(836 148) rotate(-5)"/>
+  <use href="#tray" transform="translate(720 180)"/>
+  <!-- chute vers la corbeille 2 -->
+  <use href="#leaf" transform="translate(994 196) rotate(28)"/>
+  <use href="#leaf" transform="translate(968 226) rotate(-14)"/>
+
+  <!-- Corbeille 2, ouverte vers la gauche -->
+  <use href="#stack" transform="translate(942 261) rotate(2)"/>
+  <use href="#stack" transform="translate(940 253) rotate(-1)"/>
+  <use href="#tray" transform="translate(1060 275) scale(-1 1)"/>
+  <!-- chute vers la corbeille 3 -->
+  <use href="#leaf" transform="translate(788 292) rotate(-26)"/>
+  <use href="#leaf" transform="translate(818 322) rotate(12)"/>
+
+  <!-- Corbeille 3 -->
+  <use href="#stack" transform="translate(838 356)"/>
+  <use href="#stack" transform="translate(838 348)"/>
+  <use href="#stack" transform="translate(838 340)"/>
+  <use href="#tray" transform="translate(720 370)"/>
+  <!-- chute vers la corbeille 4 -->
+  <use href="#leaf" transform="translate(994 386) rotate(26)"/>
+  <use href="#leaf" transform="translate(968 414) rotate(-8)"/>
+
+  <!-- Corbeille 4, posée au sol : pile nette -->
+  <use href="#stack" transform="translate(942 462)"/>
+  <use href="#stack" transform="translate(942 454)"/>
+  <use href="#stack" transform="translate(942 446)"/>
+  <use href="#stack" transform="translate(942 438)"/>
+  <use href="#stack" transform="translate(942 430)"/>
+  <use href="#tray" transform="translate(1060 476) scale(-1 1)"/>
+
+  <!-- L'homme relit la dernière feuille, le contrôle reste à lui -->
+  <use href="#reader" transform="translate(1150 476) scale(1.55)"/>
+  </g>
+</svg>

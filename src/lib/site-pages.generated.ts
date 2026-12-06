@@ -7299,6 +7299,72 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/automatisation-comptable",
+    "title": "Automatisation comptable : quoi déléguer, dans quel ordre",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/automatisation-comptable.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Automatisation comptable en PME : quoi déléguer, et dans quel ordre",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Ce que l'outil fait, ce qui reste à une personne",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "Classez vos tâches avant d'en automatiser une",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Automatisation comptable : questions fréquentes",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Vos pièces, vos flux, un ordre de marche.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
     "title": "Automatisation des factures fournisseurs : ce qu'on délègue à l'IA, ce qu'on contrôle",
     "group": "ressources",
@@ -14906,6 +14972,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
