@@ -10663,6 +10663,102 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/installer-n8n",
+    "title": "Installer n8n avec Docker en une commande (2026)",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/installer-n8n.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Installer n8n avec Docker : une commande, puis les réglages",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les services démarrés par la commande en une ligne",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Installer n8n soi-même ou prendre n8n Cloud",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#13",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Installer n8n : questions fréquentes",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Installer n8n est la partie facile. Le tenir sécurisé et à jour est le vrai travail.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/llm-rag-dirigeant",
     "title": "LLM et RAG : les définitions utiles à un dirigeant de PME · Waimia",
     "group": "ressources",
@@ -14443,6 +14539,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",

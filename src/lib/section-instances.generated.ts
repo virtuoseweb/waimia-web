@@ -439,6 +439,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -4967,6 +4976,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -7977,6 +7995,87 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 4,
+      "label": "#4",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 9,
+      "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 10,
+      "label": "#10",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 11,
+      "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 13,
+      "label": "#13",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -10345,6 +10444,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 6,
+      "label": "Les services démarrés par la commande en une ligne",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -12334,6 +12443,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 15,
+      "label": "Installer n8n : questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -14232,6 +14350,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 16,
+      "label": "Installer n8n est la partie facile. Le tenir sécurisé et à jour est le vrai travail.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -16092,6 +16219,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 0,
       "label": "Hermes Agent : l'agent open source qui apprend",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 0,
+      "label": "Installer n8n avec Docker : une commande, puis les réglages",
       "background": "paper"
     },
     {
@@ -20501,6 +20637,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 14,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -21358,6 +21503,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 13,
       "label": "Hermes Agent en PME : à confier, à ne pas confier",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 12,
+      "label": "Installer n8n soi-même ou prendre n8n Cloud",
+      "background": "paper-2"
     },
     {
       "collection": "guides",
