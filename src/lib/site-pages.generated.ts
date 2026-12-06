@@ -13195,6 +13195,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/limova-avis-alternative",
+    "title": "Limova avis : prix, limites et alternative sur mesure",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/limova-avis-alternative.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/logiciel-seo-ia-pme",
     "title": "Logiciel SEO IA pour PME : faut-il en acheter un ?",
     "group": "blog",
@@ -14573,6 +14582,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/ia-zendesk-intercom-vs-assistant",
       "/blog/installer-hermes-agent-premier-agent",
       "/blog/landing-page-qui-convertit-methode-2026",
+      "/blog/limova-avis-alternative",
       "/blog/logiciel-seo-ia-pme",
       "/blog/make-gestion-erreurs-ia",
       "/blog/mods-claude-code-securite-pme",
