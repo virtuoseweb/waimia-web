@@ -31,8 +31,6 @@ Pages retouchées (title, H1 ou intro ; aucun fait ajouté) :
 
 | Page | Requête | Changement |
 |---|---|---|
-| `services/integration-claude` | intégration claude | title « Agence Claude : intégration de Claude en PME, audit gratuit » |
-| `services/integration-mistral-ai` | agence intégration mistral ai | title « Agence d'intégration Mistral AI : européen, auto-hébergeable » |
 | `services/integration-chatgpt-openai` | chatgpt entreprise | H1 « … en entreprise, dans vos outils métier » |
 | `guides/cout-integration-claude-pme` | prix intégration claude | title « Prix d'une intégration… », intro ouvre sur « Le prix d'une intégration Claude » |
 | `guides/gemini` | gemini entreprise | title et H1 « Gemini en entreprise » |
@@ -50,6 +48,7 @@ Pages écartées (raison) :
 
 | Page | Requête S45 | Raison |
 |---|---|---|
+| `services/integration-claude`, `services/integration-mistral-ai` | intégration claude ; agence intégration mistral ai | déjà traitées par la PR #205 (S85, vague 1) |
 | `guides/claude-pme` | déployer claude pme | la cible de la carte L, « claude pme », est déjà dans title, H1 et intro |
 | `blog/chatgpt-dots-europe-disponibilite` | chatgpt dots europe | la cible de la carte L, « chatgpt dots en France », est déjà en place |
 | `blog/chatgpt-dots-depuis-le-lancement` | chatgpt dots nouveautés | actualité à fusionner dans `chatgpt-dots` (L.2) ; « chatgpt dots » est en place |
