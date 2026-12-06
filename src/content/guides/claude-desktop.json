@@ -1,0 +1,453 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Claude Desktop : télécharger, installer, bien l'utiliser",
+  "title_en": "Claude Desktop: download, install, use it well",
+  "description_fr": "Claude Desktop, l'application de bureau de Claude : système requis, installation sur Mac, Windows et Linux, et ce qu'elle change face au navigateur.",
+  "description_en": "Claude Desktop, the Claude desktop app: system requirements, installing on Mac, Windows and Linux, and what it changes compared with the browser.",
+  "slug": "claude-desktop",
+  "publishedAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-06",
+  "category": "claude",
+  "tags": [
+    "claude-desktop",
+    "claude",
+    "anthropic",
+    "installation",
+    "mcp",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "Anthropic, Download Claude (page de téléchargement et FAQ), lu le 6 décembre 2026",
+      "url": "https://claude.com/download",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Install Claude Desktop, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/10065433-install-claude-desktop",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, When to use desktop and web connectors, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/11725091-when-to-use-desktop-and-web-connectors",
+      "type": "enterprise",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "name": "Centre d'aide Claude, Getting Started with Local MCP Servers on Claude Desktop, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Enabling and using the desktop extension allowlist, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12592343-enabling-and-using-the-desktop-extension-allowlist",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Deploying enterprise-grade MCP servers with desktop extensions, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12702546-deploying-enterprise-grade-mcp-servers-with-desktop-extensions",
+      "type": "enterprise",
+      "publishedAt": "2026-08-05"
+    },
+    {
+      "name": "Centre d'aide Claude, Claude Cowork and chat are one Claude, lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Claude Desktop est-il gratuit ?",
+      "a": "L'application se télécharge et se connecte avec un compte de n'importe quelle offre, Free comprise, et le chat y est disponible partout. Claude Code et Claude Cowork dans l'application demandent une offre payante : Pro, Max, Ultra, Team ou Enterprise. Les prix sont dans notre guide des fonctionnalités de Claude pour une PME."
+    },
+    {
+      "q": "Comment installer Claude Desktop sur Windows ou sur Mac ?",
+      "a": "Téléchargez le fichier sur claude.com/download, ouvrez-le, lancez Claude depuis Applications (Mac) ou le menu Démarrer (Windows), puis connectez-vous. Il faut macOS 13 (Ventura) ou plus, ou Windows 10 ou plus. Une version Windows Arm 64 et une version Microsoft Store existent aussi."
+    },
+    {
+      "q": "Claude Desktop existe-t-il sur Linux ?",
+      "a": "Oui, en bêta au 6 décembre 2026, sur Ubuntu 22.04 LTS ou plus et Debian 12 ou plus, en x64 et en arm64. Anthropic recommande de l'installer depuis son dépôt apt, pour que les mises à jour arrivent avec celles du système. L'utilisation de l'ordinateur et la dictée ne sont pas disponibles."
+    },
+    {
+      "q": "Quelle différence entre Claude Desktop et claude.ai dans le navigateur ?",
+      "a": "Le compte, les conversations, les projets et la mémoire sont les mêmes. L'application ajoute le dock avec un raccourci global et les extensions de bureau. Selon l'offre, elle donne aussi accès à un dossier de votre ordinateur, au navigateur intégré et à l'utilisation de l'ordinateur, application ouverte."
+    },
+    {
+      "q": "Peut-on utiliser MCP et des connecteurs dans Claude Desktop ?",
+      "a": "Oui. Les connecteurs distants (Google Drive, Slack, Notion) marchent partout. Les extensions de bureau font tourner un serveur MCP en local et ne marchent que dans Claude Desktop et Claude Code : Settings > Desktop app, bouton Manage à côté d'Extensions."
+    },
+    {
+      "q": "Comment déployer Claude Desktop sur les postes d'une entreprise ?",
+      "a": "Anthropic propose des installeurs MSIX pour Windows et PKG pour Mac, le contrôle des versions, le SSO automatique sur les appareils gérés et la pré-approbation des extensions. Sur Team et Enterprise, un propriétaire peut aussi activer la liste d'autorisation des extensions, désactivée par défaut."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is Claude Desktop free?",
+      "a": "The app can be downloaded and signed in to with an account on any plan, Free included, and chat is available everywhere. Claude Code and Claude Cowork in the app need a paid plan: Pro, Max, Ultra, Team or Enterprise. Prices are in our guide to Claude features for an SMB."
+    },
+    {
+      "q": "How do I install Claude Desktop on Windows or Mac?",
+      "a": "Download the file at claude.com/download, open it, launch Claude from Applications (Mac) or the Start menu (Windows), then sign in. You need macOS 13 (Ventura) or later, or Windows 10 or later. A Windows Arm 64 version and a Microsoft Store version also exist."
+    },
+    {
+      "q": "Does Claude Desktop exist on Linux?",
+      "a": "Yes, in beta as of 6 December 2026, on Ubuntu 22.04 LTS or later and Debian 12 or later, on x64 and arm64. Anthropic recommends installing it from its apt repository, so updates arrive with the system's own. Computer use and dictation are not available."
+    },
+    {
+      "q": "What is the difference between Claude Desktop and claude.ai in the browser?",
+      "a": "The account, conversations, projects and memory are the same. The app adds the dock with a global shortcut and desktop extensions. Depending on the plan, it also gives access to a folder on your computer, the built-in browser and computer use, with the app open."
+    },
+    {
+      "q": "Can I use MCP and connectors in Claude Desktop?",
+      "a": "Yes. Remote connectors (Google Drive, Slack, Notion) work everywhere. Desktop extensions run an MCP server locally and only work in Claude Desktop and Claude Code: Settings > Desktop app, Manage button next to Extensions."
+    },
+    {
+      "q": "How do I deploy Claude Desktop across a company's computers?",
+      "a": "Anthropic offers MSIX installers for Windows and PKG installers for Mac, version control, automatic SSO sign-in on managed devices and pre-approval of extensions. On Team and Enterprise, an owner can also turn on the extension allowlist, which is off by default."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Claude Desktop",
+      "kicker_en": "§ Guide · Claude Desktop",
+      "h1_fr": "Claude Desktop : <i class=\"acc\">télécharger, installer, bien s'en servir</i>",
+      "h1_en": "Claude Desktop: <i class=\"acc\">download, install, put it to work</i>",
+      "lede_fr": "Claude Desktop est l'application de bureau de Claude, l'assistant d'intelligence artificielle d'Anthropic, disponible sur macOS, Windows et Linux (bêta). C'est le même compte et les mêmes conversations que sur le web, avec en plus l'accès à vos dossiers, des extensions locales et un raccourci pour appeler Claude de n'importe où.",
+      "lede_en": "Claude Desktop is the desktop app for Claude, Anthropic's artificial intelligence assistant, available on macOS, Windows and Linux (beta). It is the same account and the same conversations as on the web, plus access to your folders, local extensions and a shortcut to call Claude from anywhere.",
+      "badges": [
+        {
+          "label_fr": "Mac, Windows, Linux (bêta)",
+          "label_en": "Mac, Windows, Linux (beta)"
+        },
+        {
+          "label_fr": "Sources officielles Anthropic",
+          "label_en": "Official Anthropic sources"
+        },
+        {
+          "label_fr": "État au 6 décembre 2026",
+          "label_en": "Status as of 6 December 2026"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comparer les offres de Claude",
+        "label_en": "Compare Claude plans",
+        "href": "/ressources/guides/claude-fonctionnalites-pme",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "6 décembre 2026",
+      "updatedDate": "6 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Faut-il un abonnement payant pour Claude Desktop ?",
+      "question_en": "Do you need a paid plan for Claude Desktop?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Non pour l'application : elle se télécharge et se connecte avec un compte de toute offre, Free comprise, et le chat y est inclus partout. Oui pour aller plus loin : Claude Code et Claude Cowork dans l'application demandent Pro, Max, Ultra, Team ou Enterprise, d'après l'aide d'Anthropic au 6 décembre 2026.",
+      "answer_en": "Not for the app: it can be downloaded and signed in to with an account on any plan, Free included, and chat is included everywhere. Yes to go further: Claude Code and Claude Cowork in the app need Pro, Max, Ultra, Team or Enterprise, per Anthropic's help center as of 6 December 2026."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce que l'application ajoute au navigateur</h2><p>Claude Desktop n'est pas un autre produit. Votre compte, vos conversations, vos projets, votre mémoire et vos préférences se synchronisent entre le bureau, le web et le mobile ; les bases sont dans notre guide <a href=\"/ressources/guides/claude-ia\">Claude IA</a>. Seules les sessions locales de Claude Cowork restent sur l'appareil.</p><p>Tout ce qui touche à vos fichiers ou à vos applications demande que l'application reste ouverte : c'est la ligne du tableau que je retiens. Une tâche longue continue dans le cloud si vous fermez l'ordinateur ; celle qui range votre dossier Ventes, non.</p>",
+      "html_en": "<h2>What the app adds to the browser</h2><p>Claude Desktop is not a different product. Your account, conversations, projects, memory and preferences sync across desktop, web and mobile; the basics are in our guide <a href=\"/ressources/guides/claude-ia\">Claude AI</a>. Only the local sessions of Claude Cowork stay on the device.</p><p>Anything that touches your files or applications needs the app to stay open: that is the line of the table I keep in mind. A long task keeps running in the cloud if you close your computer; the one tidying your Sales folder does not.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Navigateur ou application",
+      "kicker_en": "§ Browser or app",
+      "heading_fr": "Ce que Claude Desktop change par rapport au navigateur",
+      "heading_en": "What Claude Desktop changes compared with the browser",
+      "caption_fr": "D'après la page de téléchargement de Claude et les articles d'aide « Claude Cowork and chat are one Claude » et « When to use desktop and web connectors », au 6 décembre 2026.",
+      "caption_en": "Based on Claude's download page and the help articles \"Claude Cowork and chat are one Claude\" and \"When to use desktop and web connectors\", as of 6 December 2026.",
+      "columns_fr": [
+        "Besoin",
+        "Dans le navigateur",
+        "Dans Claude Desktop"
+      ],
+      "columns_en": [
+        "Need",
+        "In the browser",
+        "In Claude Desktop"
+      ],
+      "rows_fr": [
+        [
+          "Conversations, projets, mémoire",
+          "Synchronisés",
+          "Synchronisés"
+        ],
+        [
+          "Connecteurs distants (Google Drive, Slack)",
+          "Oui",
+          "Oui"
+        ],
+        [
+          "Extensions de bureau (fichiers locaux, base sur localhost)",
+          "Non : ni web ni mobile",
+          "Oui, ainsi que dans Claude Code"
+        ],
+        [
+          "Dossier de votre ordinateur ouvert à Claude",
+          "Réservé à l'application",
+          "Oui, application ouverte, offres payantes"
+        ],
+        [
+          "Utilisation de l'ordinateur (Claude clique et tape)",
+          "Réservé à l'application",
+          "Pro, Max, Ultra ; Team et Enterprise en bêta, activée par un propriétaire"
+        ],
+        [
+          "Accès rapide",
+          "Un onglet",
+          "Dock et raccourci global (Quick Entry)"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Conversations, projects, memory",
+          "Synced",
+          "Synced"
+        ],
+        [
+          "Remote connectors (Google Drive, Slack)",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Desktop extensions (local files, localhost database)",
+          "No: not on web or mobile",
+          "Yes, as well as in Claude Code"
+        ],
+        [
+          "A folder on your computer opened to Claude",
+          "Reserved to the app",
+          "Yes, app open, paid plans"
+        ],
+        [
+          "Computer use (Claude clicks and types)",
+          "Reserved to the app",
+          "Pro, Max, Ultra; Team and Enterprise in beta, turned on by an owner"
+        ],
+        [
+          "Quick access",
+          "A tab",
+          "Dock and global shortcut (Quick Entry)"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "§ Installation",
+      "kicker_en": "§ Installation",
+      "h2_fr": "Installer Claude Desktop sur Mac ou Windows en quatre étapes",
+      "h2_en": "Installing Claude Desktop on Mac or Windows in four steps",
+      "intro_fr": "Il faut macOS 13 (Ventura) ou plus, ou Windows 10 ou plus. Linux est traité plus bas.",
+      "intro_en": "You need macOS 13 (Ventura) or later, or Windows 10 or later. Linux is covered below.",
+      "steps": [
+        {
+          "title_fr": "Télécharger",
+          "title_en": "Download",
+          "body_fr": "Sur claude.com/download, choisissez macOS ou Windows (version standard, Arm 64 ou Microsoft Store).",
+          "body_en": "At claude.com/download, choose macOS or Windows (standard, Arm 64 or Microsoft Store version)."
+        },
+        {
+          "title_fr": "Ouvrir le fichier",
+          "title_en": "Open the file",
+          "body_fr": "L'ouverture du fichier téléchargé termine l'installation.",
+          "body_en": "Opening the downloaded file completes the installation."
+        },
+        {
+          "title_fr": "Lancer Claude",
+          "title_en": "Launch Claude",
+          "body_fr": "Depuis le dossier Applications sur Mac, depuis le menu Démarrer sous Windows.",
+          "body_en": "From the Applications folder on Mac, from the Start menu on Windows."
+        },
+        {
+          "title_fr": "Se connecter",
+          "title_en": "Sign in",
+          "body_fr": "Avec le compte Claude de la personne : c'est lui qui porte l'offre, donc les fonctions disponibles.",
+          "body_en": "With the person's Claude account: it carries the plan, hence the features available."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Linux, canaux de version et mises à jour</h2><p>Sous Linux, Anthropic recommande son dépôt apt plutôt qu'un fichier .deb téléchargé : le fichier ne vous inscrit pas aux mises à jour. L'application ne se met pas à jour seule, c'est la commande apt upgrade qui s'en charge. Aujourd'hui, l'utilisation de l'ordinateur et la dictée n'y sont pas disponibles, et le raccourci global fonctionne sous X11 mais passe par le portail GlobalShortcuts sous Wayland.</p><p>Sur Mac et Windows, deux canaux existent, réglables dans Settings &gt; Desktop app, rubrique Release channel. Stable est le défaut : moins de versions, plus de tests. Latest livre une version environ par jour, et peut être moins fiable. Pour une PME, je laisse Stable partout : une correction qui arrive quelques jours plus tard coûte moins qu'une régression un lundi matin. Pas de choix de canal avec une installation Microsoft Store, ni sur un poste où votre IT a posé une politique Claude : l'application suit alors Stable.</p>",
+      "html_en": "<h2>Linux, release channels and updates</h2><p>On Linux, Anthropic recommends its apt repository over a downloaded .deb file: the file does not enrol you in updates. The app does not update itself; the apt upgrade command does. Today, computer use and dictation are not available there, and the global shortcut works on X11 but goes through the GlobalShortcuts portal on Wayland.</p><p>On Mac and Windows, two channels exist, set in Settings &gt; Desktop app, under Release channel. Stable is the default: fewer versions, more testing. Latest delivers about one version a day, and can be less reliable. For an SMB I leave Stable everywhere: a fix that arrives a few days later costs less than a regression on a Monday morning. No channel choice with a Microsoft Store install, nor on a machine where your IT has set a Claude policy: the app then follows Stable.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Extensions, connecteurs et MCP sur le poste</h2><p>Claude se branche à vos outils de deux façons, d'après l'aide d'Anthropic. Les connecteurs distants (Slack, Notion, Linear, GitHub, vos services en ligne) marchent partout : web, mobile, bureau, Claude Code. Les extensions de bureau font tourner un serveur MCP en local et ne fonctionnent que dans Claude Desktop et Claude Code. On les choisit quand l'outil est sur la machine : un dossier, une base sur localhost, une application de bureau. Pour comprendre MCP et les droits à lui donner, lisez notre <a href=\"/ressources/guides/mcp-claude\">guide MCP de Claude</a>.</p><p>Une extension s'installe depuis Settings &gt; Desktop app, bouton Manage à côté d'Extensions. Un fichier .mcpb s'ajoute par Advanced settings, puis Install Extension. Elle tourne sur votre poste avec vos droits : je l'installe comme un logiciel, en sachant qui l'édite et ce qu'elle lit, et je n'en ajoute qu'une à la fois.</p><p>Pour confier à Claude des tâches dans vos dossiers, voir le guide <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a>.</p>",
+      "html_en": "<h2>Extensions, connectors and MCP on the computer</h2><p>Claude connects to your tools in two ways, according to Anthropic's help center. Remote connectors (Slack, Notion, Linear, GitHub, your online services) work everywhere: web, mobile, desktop, Claude Code. Desktop extensions run an MCP server locally and only work in Claude Desktop and Claude Code. You choose them when the tool is on the machine: a folder, a database on localhost, a desktop application. To understand MCP and the rights to give it, read our <a href=\"/ressources/guides/mcp-claude\">guide to MCP in Claude</a>.</p><p>An extension is installed from Settings &gt; Desktop app, Manage button next to Extensions. A .mcpb file is added through Advanced settings, then Install Extension. It runs on your computer with your rights: I install it like any software, knowing who publishes it and what it reads, and I add one at a time.</p><p>To hand tasks to Claude in your folders, see the <a href=\"/ressources/guides/claude-cowork\">Claude Cowork</a> guide.</p>"
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper-2",
+      "kicker_fr": "§ Recommandations Waimia",
+      "kicker_en": "§ Waimia recommendations",
+      "title_fr": "Installer l'application, ou rester sur le navigateur",
+      "title_en": "Install the app, or stay on the browser",
+      "aside_fr": "Ces recommandations sont celles de Waimia, pas celles d'Anthropic.",
+      "aside_en": "These recommendations are Waimia's, not Anthropic's.",
+      "use_title_fr": "Installez l'application si",
+      "use_title_en": "Install the app if",
+      "use_items_fr": [
+        "Claude doit lire ou ranger un dossier de votre poste",
+        "Un outil tourne sur la machine et demande une extension de bureau",
+        "Un développeur veut Claude Code, avec revue des changements locaux dans l'application",
+        "Vous voulez piloter les versions sur un parc de postes"
+      ],
+      "use_items_en": [
+        "Claude must read or tidy a folder on your computer",
+        "A tool runs on the machine and needs a desktop extension",
+        "A developer wants Claude Code, with review of local changes in the app",
+        "You want to control versions across a fleet of computers"
+      ],
+      "avoid_title_fr": "Restez sur le navigateur si",
+      "avoid_title_en": "Stay on the browser if",
+      "avoid_items_fr": [
+        "Vos besoins tiennent en questions et relectures",
+        "Le poste est partagé ou non géré, et vous ne contrôlez pas ce qui s'y installe",
+        "Personne n'a encore écrit quels dossiers et quelles extensions sont admis",
+        "Vous êtes en Team ou Enterprise et la liste d'autorisation n'est pas activée : tout le registre est ouvert"
+      ],
+      "avoid_items_en": [
+        "Your needs boil down to questions and reviews",
+        "The computer is shared or unmanaged, and you do not control what gets installed",
+        "Nobody has written yet which folders and extensions are allowed",
+        "You are on Team or Enterprise and the allowlist is not on: the whole registry is open"
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>En entreprise : déployer, figer les versions, cadrer les extensions</h2><p>Anthropic décrit un déploiement standard : installeurs MSIX sous Windows et PKG sous Mac, contrôle des versions pour tester et valider à votre rythme, authentification SSO automatique sur les appareils gérés, pré-approbation des extensions. Quelle offre prendre, et ce que chacune coûte : voir notre guide des <a href=\"/ressources/guides/claude-fonctionnalites-pme\">fonctionnalités de Claude pour une PME</a>.</p><p>Le point qui surprend est la liste d'autorisation des extensions, réservée aux propriétaires des offres Team et Enterprise. Elle est désactivée par défaut : tant que personne ne l'active, chaque utilisateur accède à tout le registre. Elle se règle dans Organization settings &gt; Connectors, onglet Desktop. Une fois active, elle supprime de force les extensions déjà installées et bloque toute nouvelle extension absente de la liste. Elle ne protège pas contre la modification locale des fichiers d'une extension. Anthropic conseille de la configurer hors des heures de travail ; une politique posée sur la machine l'emporte sur ces réglages.</p><p>Pour une équipe, j'active la liste, vide, avant que les postes ne s'installent, je garde Stable, et j'écris en une page quels dossiers Claude peut ouvrir et quelles extensions sont admises. Poser ces réglages sur vos postes, avec la règle d'usage qui va avec, c'est le travail de notre <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p>",
+      "html_en": "<h2>In business: deploy, freeze versions, frame extensions</h2><p>Anthropic describes a standard deployment: MSIX installers on Windows and PKG installers on Mac, version control to test and approve at your own pace, automatic SSO sign-in on managed devices and pre-approval of extensions. Which plan to take, and what each costs: see our guide to <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude features for an SMB</a>.</p><p>The point that surprises is the extension allowlist, reserved for owners of Team and Enterprise plans. It is off by default: until someone turns it on, every user reaches the whole registry. It is set in Organization settings &gt; Connectors, Desktop tab. Once on, it force-deletes extensions already installed and blocks any new extension missing from the list. It does not protect against local tampering with an extension's files. Anthropic advises configuring it outside working hours; a policy set on the machine overrides these settings.</p><p>For a team, I turn the list on, empty, before the computers get set up, I keep Stable, and I write one page on which folders Claude may open and which extensions are allowed. Setting these up on your computers, with the usage rule that goes with them, is the work of our <a href=\"/services/integration-claude\">Claude integration for business</a>.</p>"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "MCP expliqué aux dirigeants",
+          "title_en": "MCP explained to business owners",
+          "lead_fr": "Ce qu'un serveur MCP peut lire et faire, et les droits à donner.",
+          "lead_en": "What an MCP server can read and do, and the rights to give it.",
+          "href": "/ressources/guides/mcp-claude"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Cowork et Claude réunis",
+          "title_en": "Cowork and Claude merged",
+          "lead_fr": "Tâches, dossiers de confiance et réglages d'administration.",
+          "lead_en": "Tasks, trusted folders and admin settings.",
+          "href": "/ressources/guides/claude-cowork"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Les offres de Claude pour une PME",
+          "title_en": "Claude plans for an SMB",
+          "lead_fr": "Quelle offre pour quel usage, avec les prix.",
+          "lead_en": "Which plan for which use, with prices.",
+          "href": "/ressources/guides/claude-fonctionnalites-pme"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes sur Claude Desktop",
+      "h2_en": "Claude Desktop FAQ",
+      "items": [
+        {
+          "q_fr": "Claude Desktop est-il gratuit ?",
+          "q_en": "Is Claude Desktop free?",
+          "a_fr": "L'application se télécharge et se connecte avec un compte de n'importe quelle offre, Free comprise, et le chat y est disponible partout. Claude Code et Claude Cowork dans l'application demandent une offre payante : Pro, Max, Ultra, Team ou Enterprise. Les prix sont dans notre guide des fonctionnalités de Claude pour une PME.",
+          "a_en": "The app can be downloaded and signed in to with an account on any plan, Free included, and chat is available everywhere. Claude Code and Claude Cowork in the app need a paid plan: Pro, Max, Ultra, Team or Enterprise. Prices are in our guide to Claude features for an SMB."
+        },
+        {
+          "q_fr": "Comment installer Claude Desktop sur Windows ou sur Mac ?",
+          "q_en": "How do I install Claude Desktop on Windows or Mac?",
+          "a_fr": "Téléchargez le fichier sur claude.com/download, ouvrez-le, lancez Claude depuis Applications (Mac) ou le menu Démarrer (Windows), puis connectez-vous. Il faut macOS 13 (Ventura) ou plus, ou Windows 10 ou plus. Une version Windows Arm 64 et une version Microsoft Store existent aussi.",
+          "a_en": "Download the file at claude.com/download, open it, launch Claude from Applications (Mac) or the Start menu (Windows), then sign in. You need macOS 13 (Ventura) or later, or Windows 10 or later. A Windows Arm 64 version and a Microsoft Store version also exist."
+        },
+        {
+          "q_fr": "Claude Desktop existe-t-il sur Linux ?",
+          "q_en": "Does Claude Desktop exist on Linux?",
+          "a_fr": "Oui, en bêta au 6 décembre 2026, sur Ubuntu 22.04 LTS ou plus et Debian 12 ou plus, en x64 et en arm64. Anthropic recommande de l'installer depuis son dépôt apt, pour que les mises à jour arrivent avec celles du système. L'utilisation de l'ordinateur et la dictée ne sont pas disponibles.",
+          "a_en": "Yes, in beta as of 6 December 2026, on Ubuntu 22.04 LTS or later and Debian 12 or later, on x64 and arm64. Anthropic recommends installing it from its apt repository, so updates arrive with the system's own. Computer use and dictation are not available."
+        },
+        {
+          "q_fr": "Quelle différence entre Claude Desktop et claude.ai dans le navigateur ?",
+          "q_en": "What is the difference between Claude Desktop and claude.ai in the browser?",
+          "a_fr": "Le compte, les conversations, les projets et la mémoire sont les mêmes. L'application ajoute le dock avec un raccourci global et les extensions de bureau. Selon l'offre, elle donne aussi accès à un dossier de votre ordinateur, au navigateur intégré et à l'utilisation de l'ordinateur, application ouverte.",
+          "a_en": "The account, conversations, projects and memory are the same. The app adds the dock with a global shortcut and desktop extensions. Depending on the plan, it also gives access to a folder on your computer, the built-in browser and computer use, with the app open."
+        },
+        {
+          "q_fr": "Peut-on utiliser MCP et des connecteurs dans Claude Desktop ?",
+          "q_en": "Can I use MCP and connectors in Claude Desktop?",
+          "a_fr": "Oui. Les connecteurs distants (Google Drive, Slack, Notion) marchent partout. Les extensions de bureau font tourner un serveur MCP en local et ne marchent que dans Claude Desktop et Claude Code : Settings > Desktop app, bouton Manage à côté d'Extensions.",
+          "a_en": "Yes. Remote connectors (Google Drive, Slack, Notion) work everywhere. Desktop extensions run an MCP server locally and only work in Claude Desktop and Claude Code: Settings > Desktop app, Manage button next to Extensions."
+        },
+        {
+          "q_fr": "Comment déployer Claude Desktop sur les postes d'une entreprise ?",
+          "q_en": "How do I deploy Claude Desktop across a company's computers?",
+          "a_fr": "Anthropic propose des installeurs MSIX pour Windows et PKG pour Mac, le contrôle des versions, le SSO automatique sur les appareils gérés et la pré-approbation des extensions. Sur Team et Enterprise, un propriétaire peut aussi activer la liste d'autorisation des extensions, désactivée par défaut.",
+          "a_en": "Anthropic offers MSIX installers for Windows and PKG installers for Mac, version control, automatic SSO sign-in on managed devices and pre-approval of extensions. On Team and Enterprise, an owner can also turn on the extension allowlist, which is off by default."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Claude en PME",
+      "kicker_en": "§ Claude for SMBs",
+      "h2_fr": "Savoir quoi installer, sur quels postes, avec quelles règles.",
+      "h2_en": "Know what to install, on which computers, under which rules.",
+      "subtitle_fr": "L'audit de 45 minutes est gratuit. On repère ce que Claude doit faire chez vous et les réglages à poser avant d'installer quoi que ce soit.",
+      "subtitle_en": "The 45-minute audit is free. We identify what Claude should do in your company and the settings to put in place before installing anything.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        }
+      ]
+    }
+  ]
+}
