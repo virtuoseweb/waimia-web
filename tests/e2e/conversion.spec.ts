@@ -250,15 +250,15 @@ for (const [path, selector, endpoint] of FORMULAIRES) for (const allersRetours o
   });
 }
 
-// Identité du lead (15 novembre 2026) : un lead réduit à une adresse e-mail était inexploitable.
-// Les deux formulaires qui postent vers /api/lead-magnet exigent prénom et nom, acceptent un
-// téléphone et une entreprise facultatifs, et les envoient dans le corps du POST. API interceptée.
+// Formulaires de ressource à deux champs (décision D31 de Simon, 3 décembre 2026, qui remplace
+// celle du 15 novembre) : e-mail obligatoire, entreprise facultative, aucun champ d'identité.
+// `_t` reste envoyé (l'API classe une demande sans `_t` en [Suspect]). API interceptée.
 const FORMULAIRES_LEAD: Array<[string, string, string]> = [
   ["/ressources/outils/pack-skills-claude-pme", "main [data-lcb] form[data-lead-form]", "main [data-lcb] [data-lead-error]"],
   ["/services/integration-claude", ".cta-form form[data-lead-magnet]", ".cta-form [data-nl-error]"],
 ];
 for (const [path, selector, errorSel] of FORMULAIRES_LEAD) {
-  test(`lead magnet : prénom et nom obligatoires, identité dans le POST (${path})`, async ({ page }) => {
+  test(`lead magnet : deux champs, e-mail obligatoire, aucune identité dans le POST (${path})`, async ({ page }) => {
     const bodies: Record<string, unknown>[] = [];
     await page.route((url) => url.pathname === "/api/lead-magnet", (route) => {
       bodies.push(route.request().postDataJSON());
@@ -269,28 +269,22 @@ for (const [path, selector, errorSel] of FORMULAIRES_LEAD) {
     if (await refuser.isVisible()) await refuser.click();
     const form = page.locator(selector).first();
     await form.scrollIntoViewIfNeeded();
+    for (const name of ["firstName", "lastName", "phone"]) {
+      await expect(form.locator(`input[name="${name}"]`)).toHaveCount(0);
+    }
     const submit = form.locator('button[type="submit"]');
     await submit.click();
-    await expect(page.locator(errorSel).first()).toContainText(/prénom/i);
-    await expect(form.locator('input[name="firstName"]')).toHaveAttribute("aria-invalid", "true");
-    await form.locator('input[name="firstName"]').fill("Claire");
-    await form.locator('input[name="lastName"]').fill("Martin");
-    await form.locator('input[name="email"]').fill("claire.martin@example.com");
-    await form.locator('input[name="phone"]').fill("123");
-    await submit.click();
-    await expect(form.locator('input[name="phone"]')).toHaveAttribute("aria-invalid", "true");
+    await expect(page.locator(errorSel).first()).toContainText(/e-?mail/i);
+    await expect(form.locator('input[name="email"]')).toHaveAttribute("aria-invalid", "true");
     expect(bodies).toHaveLength(0);
-    await form.locator('input[name="phone"]').fill("06 12 34 56 78");
+    // Une adresse personnelle est acceptée (aucun blocage Gmail).
+    await form.locator('input[name="email"]').fill("claire.martin@gmail.com");
     await form.locator('input[name="company"]').fill("Atelier Durand");
     await page.waitForTimeout(2100); // délai anti-robot côté serveur (_t), sans effet ici mais réaliste
     await submit.click();
     await expect.poll(() => bodies.length).toBe(1);
-    expect(bodies[0]).toMatchObject({
-      firstName: "Claire",
-      lastName: "Martin",
-      email: "claire.martin@example.com",
-      phone: "06 12 34 56 78",
-      company: "Atelier Durand",
-    });
+    expect(bodies[0]).toMatchObject({ email: "claire.martin@gmail.com", company: "Atelier Durand" });
+    expect(bodies[0]).toHaveProperty("_t");
+    for (const key of ["firstName", "lastName", "phone"]) expect(bodies[0]).not.toHaveProperty(key);
   });
 }
