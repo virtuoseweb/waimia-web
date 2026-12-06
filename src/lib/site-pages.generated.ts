@@ -1247,18 +1247,28 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper-2"
+      },
+      {
         "type": "tech-when-dual",
         "label": "Quand ça vaut le coût, et quand non",
         "background": "paper"
       },
       {
         "type": "editorial-table-block",
-        "label": "Assistant IA pour la base de connaissance de l'entreprise : trois façons de faire",
+        "label": "Assistant IA sur vos documents : Claude Projects, Copilot ou solution sur mesure",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#5",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
         "background": "paper"
       },
       {
@@ -1268,7 +1278,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#7",
+        "label": "#9",
         "background": "paper"
       },
       {
