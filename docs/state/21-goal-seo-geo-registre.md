@@ -1,0 +1,170 @@
+# Registre d'exécution du chantier SEO/GEO et conversion (décembre 2026)
+
+Une ligne par tâche du backlog agent (`P03-backlog-agent.md`, pack du 6/12) et, pour S90, une ligne par page.
+États : **livrée** (PR, CI verte, preuve), **bloquée** (dépendance nommée), **écartée** (raison sourcée), **à faire**.
+Copie tenue à jour sur le Drive (dossier du pack), sous le nom `R3-registre-execution.md`.
+
+Instrument S90 : `s90-measure.py` (requête « final » de la table S45 cherchée, sans accents ni mots vides, dans le `<title>`, le premier `<h1>` et les 100 premiers mots après le H1, sur `dist/client`). Base du 6/12 sur le build d'`origin/main` `ecb41eac` : 160 pages sur 306 où la requête manque à au moins un des trois.
+
+## Lot A (brief du 6/12)
+
+| Tâche | État | PR |
+|---|---|---|
+| S93 formulaire à deux champs | livrée | #210 |
+| S96 `.acc` sans italique | livrée | #211 |
+| S97 sur-titres sans « § », bandeau et flèches | livrée | #212 |
+| S99 H1 de l'accueil « Agence IA pour PME et ETI » | livrée | #213 |
+
+## Lot B
+
+| Tâche | État | Dépendance |
+|---|---|---|
+| S94 CTA 15 min | PR #236, CI verte : lien donné par Simon le 6/12 (`cal.com/simon-beros-eg1hc4/15min`, gratuit) en tête des articles, guides, comparatifs et diagnostics ; 390×844 sur build servi : 16 pages sur 18 avec CTA entre 501 et 712 px, 0 débordement, 0 erreur JS ; `/contact` (embed Cal) et `diagnostics/maturite-ia` (CTA à 11 891 px) identiques en production, hors périmètre |
+| S95 photo au-dessus des boutons d'audit | bloquée | aucune photo de Simon dans le dépôt (seul portrait : une illustration) : fichier photo à fournir. Question à Simon : peux-tu fournir une photo de toi (portrait, droits d'usage) pour le bloc d'audit ? |
+| S92 e-mail J+3 | bloquée | accord de Simon sur le texte. Question à Simon : valides-tu le texte de la relance J+3 (mention D31) ? |
+| D30 prix Claude Team publié | bloquée | décision de Simon. Question à Simon : publie-t-on le prix de Claude Team sur le site ? |
+| S78 hreflang | bloquée | décision D27 non tranchée. Question à Simon : tranches-tu D27 (hreflang) telle que posée dans le pack du 6/12 ? |
+
+## S90, silo S4 Claude et LLM (PR silo S4)
+
+Pages retouchées (title, H1 ou intro ; aucun fait ajouté) :
+
+| Page | Requête | Changement |
+|---|---|---|
+| `services/integration-chatgpt-openai` | chatgpt entreprise | H1 « … en entreprise, dans vos outils métier » |
+| `guides/cout-integration-claude-pme` | prix intégration claude | title « Prix d'une intégration… », intro ouvre sur « Le prix d'une intégration Claude » |
+| `guides/gemini` | gemini entreprise | title et H1 « Gemini en entreprise » |
+| `guides/mcp-claude` | mcp claude | H1 « MCP et Claude : le Model Context Protocol… » |
+| `blog/claude-cowork-windows` | claude cowork windows | chapeau ouvre sur « Claude Cowork » |
+| `services/consultant-ia-claude` | consultant ia pme | intro ouvre sur « Consultant IA » |
+| `comparatifs/chatgpt-claude-gemini-perplexity-pme` | quelle ia pour une pme | title « Quelle IA pour une PME ? … », intro « Pour une PME, … » |
+| `blog/chatgpt-dots-regles-personnalisees-approbations` | chatgpt dots règles | title « règles personnalisées » au lieu de « Custom Rules » |
+| `outils/checklist-90-jours-claude` | checklist claude en 90 jours | intro « Cette checklist … en 90 jours » |
+| `outils/pack-skills-claude-pme` | pack de 8 skills claude | intro « Un pack de 8 skills Claude » |
+| `blog/chatgpt-pro-ou-business-petite-equipe` | chatgpt pro ou business | chapeau ouvre sur « ChatGPT Pro » |
+| `blog/claude-meetings-pme` | claude meetings en pme | chapeau « réglages en PME » |
+
+Pages écartées (raison) :
+
+| Page | Requête S45 | Raison |
+|---|---|---|
+| `services/integration-claude`, `services/integration-mistral-ai` | intégration claude ; agence intégration mistral ai | déjà traitées par la PR #205 (S85, vague 1) |
+| `guides/claude-pme` | déployer claude pme | la cible de la carte L, « claude pme », est déjà dans title, H1 et intro |
+| `blog/chatgpt-dots-europe-disponibilite` | chatgpt dots europe | la cible de la carte L, « chatgpt dots en France », est déjà en place |
+| `blog/chatgpt-dots-depuis-le-lancement` | chatgpt dots nouveautés | actualité à fusionner dans `chatgpt-dots` (L.2) ; « chatgpt dots » est en place |
+| `blog/claude-max-ou-team-petite-equipe` | claude max ou team | à fusionner dans le hub prix (D24) |
+| `blog/claude-duet-lancement-21-octobre-2026` | claude duet sortie | actualité à fusionner dans `claude-duet` (L.2) |
+| `blog/claude-design-standalone-fermeture-14-decembre-2026` | claude design fermeture | actualité à fusionner après le 14/12 (L.2) ; « ferme » est dans le title |
+| `blog/claude-chatgpt-mistral-offres-equipe` | claude team premium | 40 recherches par mois ; l'intention prix ira au hub prix (D24) |
+| `blog/claude-code-skills` | skill le conseil | pas une requête : reste de l'import OPSC |
+| `guides/claude-tpe` | sensibilisation claude tpe | idem |
+| `guides/claude-in-chrome-entreprise` | connecteur google chrome claude | idem ; la page vise l'extension, déjà nommée |
+| `guides/deepseek` | deepseek platform | 1 impression, déjà position 4 |
+| `guides/chatgpt` | fonctionnement de chatgpt | 3 impressions, position 87 ; le guide vise « chatgpt c'est quoi », en place |
+| `blog/claude-artefacts-applications-bureau` | artefact claude en application mac | H1 « Installer un artefact Claude comme application » couvre l'intention ; seul « Mac » manque |
+| `outils/guide-achat-claude-pme` | guide d'achat claude 2026 | seule l'année manque au H1 ; pas d'année ajoutée au H1 d'un PDF |
+
+## Suite
+
+| Tâche | État |
+|---|---|
+| S90 silo S4 | PR #214 ; pages complètes 35 → 44 sur 63 |
+| S90 silo S2 | PR #215 ; 19 → 25 sur 31 |
+| S90 silo S3 | PR #216 ; 17 → 22 sur 32 ; Simon a tranché le 6/12 : « agence automatisation ia » reste sur `systemes-operationnels-ia` (annexe M, M.10) |
+| S90 silo S1 | PR #222 ; 6 → 11 sur 28 ; title et méta de l'accueil après la fusion de #213 |
+| S90 silo S7 | PR #223 ; 8 → 10 sur 13 |
+| S90 silo S5 | PR #217 ; 7 → 10 sur 13 |
+| S90 silo S9 | PR #220 ; 9 → 12 sur 16 |
+| S90 silo S10 | PR #221 ; 11 → 12 sur 28 |
+| S90 silo S6 | PR #218 ; 7 → 8 sur 9 |
+| S90 silo S8 | PR #219 ; 9 → 12 sur 30 ; fusion pas avant le 14/12 (title de `site-web-ia`, `updatedAt` 23/11, règle des 3 semaines) |
+| S90 silo T | écarté : cibles S45 surtout des restes d'import OPSC ; à reprendre avec S70 et les pages secteurs |
+| S90 `docs/seo/keywords.json` d'accord avec la table | PR #224 (6 cibles, 36 requêtes) ; Simon a tranché le 6/12 : PR dédiée selon `22-keywords-alignement-s45.md` |
+| S11, S73 | déjà en PR #207 |
+| S12, A7 (paramètres de suivi du formulaire) | écartées : annexe M, M.5 lecture 3 « On garde les paramètres » ; décision du 15/10/2026 rappelée dans `ContactConversion.astro`, qui lit déjà le fragment |
+| S13 surveillance de robots.txt | PR #225 : contrôle quotidien (navigateur et Googlebot), l'échec du workflow `robots-watch` est l'alerte ; production conforme le 6/12 |
+| D15 / Q1 (étape 3 de la fusion) | confiée par Simon le 6/12 : #200 corrigée (Outscale, qualification échue le 30/11) puis fusion après CI ; redirections 301 en un saut dans sitewebastro#8 (282 règles + repli), à fusionner après #200 ; sitewebastro#8 fusionnée, 10 URL en 301 vers waimia.com en production le 6/12 ; changement d'adresse Search Console validé et confirmé le 6/12 (migration en cours, début 6 décembre 2026). Livrée |
+| S15 gabarit G1 révisé | PR #226 : recette `service-g1` et `check-page-rhythm` (bloquant sur `pages`, vide ; rapport sur toutes les pages services) |
+| S16 refonte G1 (6 pages, une par semaine) | dépend de la photo de Simon (S95, lot B) pour le hero et de cas avant/après chiffrés et sourcés pour la preuve n° 1 ; chaque PR déplace sa page de `targets` vers `pages` |
+| S6 pages formation au gabarit produit | schéma `Course` et 2 `CourseInstance` déjà émis en production (claude, make, claude-code, n8n, relevé du 6/12) ; restent les dates de session et les avis, données de Simon |
+| P1 titles et métas, vague 1 | PR #228 : 10 pages (8 éligibles au 6/12, application-metier et claude-fonctionnalites au 7/12 : fusion pas avant le 7/12) ; date du 6/12 à reporter dans le journal SEO par la routine ; vagues 2 et 3 après #205, #216, #219, #222 et les 3 semaines |
+| S80 liens externes (et S20) | PR #227 : 1 276 liens testés le 6/12 ; La Lettre du conseil vers sa copie archivée, phrase Zeliq retirée ; brochure Euromed (marseille, dans #222) après #222 ; 69 liens en 403 à ouvrir à la main |
+| S82 liens clients suivis | PR #229 : `site-showcase` sans `nofollow` (Amploi, Balzeo, Carnets de Montpellier) |
+| D6, J8 titles des formations sans jeton de prix | PR #230 : n8n et chatgpt ; claude-code après #220 et pas avant le 7/12 ; claude et make dans #228 |
+| S79 title distinct du H1 | PR #231 : 4 pages ; claude-code-mods à partir du 10/12, tarifs/marketing-digital à partir du 14/12 |
+| S81 paragraphes trop longs (5 pages) | PR #232 : texte conservé, `<p>` rendus = production + coupes |
+| S63 « intelligence artificielle » en toutes lettres | PR #233 : 21 pages sur 46 examinées ; 3 déjà conformes, 22 sans « IA » nominal dans le premier paragraphe ou un H2 (liste dans la PR) ; 16 pages des PR ouvertes après leur fusion |
+| S76, S104, S75 | bloquée : chaque page est déjà modifiée par une PR ouverte (S76 `guides/claude-ia` par #207 ; S104 `formations/claude` et S75 par #228), et la règle des fichiers disjoints interdit une seconde PR sur ces fichiers. Question à Simon : fusionner #207 et #228 (CI verte) pour que S76, S104 et S75 partent dans la foulée ? |
+| S90 preuve consolidée (6/12) | build des 10 PR réunies : 122 pages incomplètes sur 306 (base 160) ; 49 pages touchées, 38 complètes ; 390×844 sans débordement ni erreur JS ; CTA du hero absent des articles de blog (gabarit, S94). 11 pages partielles écartées : `etre-cite-par-perplexity` (seul « comment » manque au title), `ia-pme-guide-complet-2026` (title et H1 en « IA », S63 dans le chapeau), `saisie-automatique-factures-pme` (title et H1 sur « saisie automatique des factures », requête S45 dans le chapeau), `bordeaux` et `marseille` (cible S45 incohérente, carte L suivie), `cout-integration-claude-pme` (H1 « Combien coûte », synonyme de prix), comparatif quelle IA (« PME » absent du H1), `kit-conformite-claude-entreprise`, `base-de-connaissance-ia` et `integration-chatgpt-openai` (« entreprise » absent des 100 premiers mots), `site-web-ia` (H1 « Agence site web ») ; reprise possible après fusion |
+| S65 carte thématique | PR #234 : `docs/seo/carte-thematique-waimia.csv` (332 URL) et sa règle |
+| J1 fusion extension Chrome (F17) | bloquée, question à Simon : GSC 28 j (5/11 au 2/12) donne 35 impressions à `blog/claude-extension-chrome` et 1 au guide cible ; la 301 enverrait la page qui se positionne vers celle qui ne se positionne pas. Fusionner quand même ? |
+| C1 à C4, S70 (n8n-vs-make) | écartées pour l'instant : aucune requête partagée entre les pages de chaque groupe dans l'export GSC du 5/12 (`docs/seo/data/2026-W49/gsc-performance.json`, périodes 5/11 au 2/12 et 8/10 au 4/11) ; condition « si GSC confirme » non remplie |
+| C5, S46 ChatGPT Dots | PR #238, CI verte sur a1ec3a06 (rouge corrigé : billets retirés de la collection, liens repointés) : GSC 8/10 au 4/11 confirme 6 requêtes partagées entre le guide et deux actualités (« chatgpt dots », « chatgpt dots europe », « chatgpt dots france »…) ; fusion dans le guide et 301 ; guide à 590 px de CTA, `check-redirects` 0 ; après fusion : regles-personnalisees, chatgpt-pro-ou-business (#214) et cible keywords.json |
+| S66, S67, S71 (maillage) | bloquée : les pages sources du maillage sont celles des PR S90 ouvertes (#214 à #223), fichiers non disjoints. Question à Simon : fusionner les PR S90 dans l'ordre du registre pour lancer S66, S67 et S71 ? Partie « doublons » de S67 écartée le 6/12 : `/audits/audit-ia-pme`, `/audits/conformite-ia`, `/audits/audit-site-web-intelligent` et `/formations/formations` sont des chemins de fichiers source, jamais servis (404 en production, absents du sitemap, 0 impression GSC sur 8 semaines ; `internal-mesh.ts` l. 514 documente déjà `/formations/formations` → `/formations`) ; aucune 301 à poser |
+| S46, S61, S70 (cannibalisations) | S46 : #238 ; S61 : #239 (risques et simon beros traitées, diagnostic déjà fusionné, manifeste écartée, 7 pages suroptimisées bloquées faute de liste dans l'annexe K et `opsc_ideas_292.json` ; question à Simon : quelles sont les 7 pages suroptimisées visées par S61 ?) ; S70 écartée (voir C1 à C4) |
+| S41 hub prix | bloquée par D24. Question à Simon : valides-tu D24, la création du hub « Prix de Claude » (S41) qui reprend l'intention prix de `claude-fonctionnalites-pme` et de `claude-max-ou-team-petite-equipe` ? |
+| S68 | bloquée par D25. Question à Simon : quelle page porte « agence GEO », `services/referencement-ia` ou `services/seo-geo-contenu` ? |
+| S69 | bloquée par D26 non tranchée. Question à Simon : tranches-tu D26 telle que posée dans le pack du 6/12 ? |
+| S72 et créations L.4 | dans ce goal depuis le 6/12 (arbitrage de Simon), après S49 |
+
+## Inventaire R2
+
+Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254 lignes, C et E éclatées) : état, preuve lue, ordre §6. C'est la liste de travail du goal ; ce registre-ci garde les décisions et les PR.
+
+## Ajouts du 6/12 au soir
+
+| Tâche | État |
+|---|---|
+| J7, L10 concurrents | PR #235 (accord de Simon) : wearetandem.ai, claudeagency.fr, ziema.fr ; GENIAL, IA4OPS, Do Ingenia après lecture de l'annexe J |
+| S49 IA agentique | PR #237, CI verte : section sourcée (Anthropic, « Building effective agents ») ; ancre depuis `services/agents-ia` après #228 |
+| A4, A6 | questions reposées à Simon avec leur source (P04 l. 257 et l. 310) |
+| S6 dates et avis | bloquée : dates de session et avis réels à fournir, rien d'inventé. Question à Simon : quelles dates de session et quels avis clients réels (avec accord) publier ? |
+
+## Créations L.4 (S72), classement du 6/12
+
+Source : annexe L, L.4 (A09). Contrôle d'existence sur `origin/main` (chemin complet de collection et de page) : aucune des 27 n'existe. Aucune n'est planifiée au calendrier de la routine (`urlCible` et `requeteCible` croisées). Chaque création ajoute sa ligne à `docs/seo/carte-thematique-waimia.csv`, qui est dans #234 : la ligne est portée dans la PR de la page et ajoutée à la carte après fusion de #234.
+
+| # | Page | État |
+|---|---|---|
+| 1 | `guides/prix-claude` | bloquée : D24 (hub prix). Question à Simon : valides-tu D24, la création du hub « Prix de Claude » (S41) qui reprend l'intention prix de `claude-fonctionnalites-pme` et de `claude-max-ou-team-petite-equipe` ? |
+| 2 | `guides/claude-desktop` | PR [#240](https://github.com/virtuoseweb/waimia-web/pull/240) ; CTA bas 567 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI verte sur le dernier head `38ae3f48` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
+| 3 | `guides/claude-api` | PR [#241](https://github.com/virtuoseweb/waimia-web/pull/241) ; CTA bas 545 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI verte sur le dernier head `4946ca83` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
+| 4 | `services/developpement-sur-mesure` | bloquée, question à Simon : quelle offre la page vend-elle (périmètre, délais, fourchette de prix à inscrire dans `src/data/pricing.ts`), et quels projets livrés peut-elle citer ? |
+| 5 | `formations/ia-entreprise` | bloquée, question à Simon : programme, durée, format, prix et financement (OPCO, Qualiopi ?) de cette formation |
+| 6 | `services/agent-vocal-ia` | bloquée, question à Simon : Waimia vend-il des agents vocaux, avec quel outil, quel prix et quelle preuve ? |
+| 7 | `guides/installer-claude-code` | PR [#242](https://github.com/virtuoseweb/waimia-web/pull/242) ; commandes recoupées avec code.claude.com/docs/en/setup.md ; débordement de 383 px trouvé puis corrigé (règle `pre` étendue à `editorial-prose`) ; lien depuis `claude-code-entreprise` ; CTA bas 591 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI verte sur le dernier head `ed0c7800` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
+| 8 | `services/erp-crm-sur-mesure` | bloquée : dépend de 4, même question à Simon que n° 4 ; à distinguer de `comparatifs/crm-sur-mesure-vs-crm-du-marche` (requête « crm sur mesure » au calendrier, W42) |
+| 9 | `formations/agents-ia` | bloquée : dépend de 5, même question à Simon que n° 5 |
+| 10 | `blog/agent-ia-gratuit` | PR [#243](https://github.com/virtuoseweb/waimia-web/pull/243) ; faits recoupés (claude.com/pricing, conditions grand public Anthropic Europe, n8n.io/pricing) ; CTA bas 686 px ; preuve sur build servi (`proof/l4-guides`, avec #236) : requête dans title, H1 et 1er paragraphe OUI ; GF-1 390×844 OK, débordement 0, 0 erreur JS ; portes head, seo, static-quality, silos, emdash, ai-tells, news à 0 ; hero SVG dédié (moteur B) ajouté après un rouge CI `check-hero-illustrations` ; CI verte sur le dernier head `e15eabc8` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
+| 11 | `guides/installer-n8n` | PR [#245](https://github.com/virtuoseweb/waimia-web/pull/245) ; faits recoupés sur docs.n8n.io (installation en une ligne, 3.0 hors npm) ; preuve sur build servi `WAIMIA_INTERNAL_TOOLS=0` : requête OUI dans title, H1, 1er paragraphe ; GF-1 OK, CTA bas 592 px ; 21 étapes du CI à 0 ; CI verte sur le dernier head `000f2928` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
+| 12 | `ressources/templates-n8n` + 10 modèles | bloquée : dépend de 11 (#245) et demande un nouveau gabarit programmatique (tâche dédiée DS, AGENTS.md). Question à Simon : ouvres-tu la tâche DS du gabarit « modèle n8n » et quels 10 modèles publier ? |
+| 13 | `outils/calendrier-sorties-claude` | bloquée : dépend de 1 (D24) ; même question à Simon que n° 1 |
+| 14 | `outils/prix-llm-pme` | bloquée : dépend de 1 (D24) ; même question à Simon que n° 1 |
+| 15 | `guides/automatisation-comptable` | PR [#244](https://github.com/virtuoseweb/waimia-web/pull/244) ; calendrier et « aucune sanction en 2026 » recoupés (communiqué n° 980, Service-Public A18953) ; preuve sur build servi : requête OUI ×3 ; GF-1 OK, CTA bas 613 px ; 21 étapes du CI à 0 ; CI verte sur le dernier head `2817d484` (Build, SEO, E2E) ; livrée, en attente de fusion : ordre #236, puis #240, #241, #242, #243, #244, #245 |
+| 16 | `blog/remplacer-excel-par-une-application` | bloquée : dépend de 4, même question à Simon que n° 4 |
+| 17 | `ressources/exemples-landing-pages` | bloquée, question à Simon : quelles landing pages réelles (clients ou Waimia) peut-on montrer, avec leur accord ? |
+| 18 | `secteurs/juridique` | bloquée : D5 (pages secteurs en attente). Question à Simon : ouvres-tu ce secteur, avec quel cas client ou quelle preuve réelle ? |
+| 19 | `secteurs/rh-recrutement` | bloquée : D5 (pages secteurs en attente). Question à Simon : ouvres-tu ce secteur, avec quel cas client ou quelle preuve réelle ? |
+| 20 | `secteurs/immobilier` | bloquée : D5 (pages secteurs en attente). Question à Simon : ouvres-tu ce secteur, avec quel cas client ou quelle preuve réelle ? |
+| 21 | `blog/meilleure-ia-pour-coder` | PR [#246](https://github.com/virtuoseweb/waimia-web/pull/246) ; Cursor devenu Grok Build (annonce du 30/11/2026) et fin de Gemini CLI pour les comptes personnels (18/06/2026) recoupés ; hero SVG dédié (curling) ; preuve sur build servi `WAIMIA_INTERNAL_TOOLS=0` : requête OUI dans title, H1, 1er paragraphe ; GF-1 390×844 OK, CTA bas 588 px, débordement 0, 0 erreur JS ; 20 étapes du CI à 0 ; CI verte sur le dernier head `2aff44a1` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #245 |
+| 22 | `blog/ia-pour-powerpoint-entreprise` | PR [#247](https://github.com/virtuoseweb/waimia-web/pull/247) ; add-in Claude pour PowerPoint et bascule Microsoft du 9/12/2026 recoupés ; Gamma écarté (403) ; hero SVG dédié (papier peint) ; preuve sur build servi : requête « ia pour powerpoint » OUI ×3 ; GF-1 OK, CTA bas 653 px ; 20 étapes du CI à 0 ; CI verte sur le dernier head `45350bf1` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #246 |
+| 23 | `blog/claude-cowork-vs-claude-code` | PR [#248](https://github.com/virtuoseweb/waimia-web/pull/248) ; fusion de Cowork et du chat en un seul Claude (16/09/2026) recoupée ; hero SVG dédié (piano) ; preuve sur build servi : requête OUI ×3 ; GF-1 OK, CTA bas 621 px ; 20 étapes du CI à 0 ; CI verte sur le dernier head `29b018ac` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #247 |
+| 24 | `blog/dust-vs-agent-sur-mesure` | PR [#249](https://github.com/virtuoseweb/waimia-web/pull/249) ; prix et plafonds recoupés sur dust.tt/home/pricing et claude.com/pricing ; hero SVG dédié (taxi et capot) ; preuve sur build servi : requête OUI dans title, H1, 1er paragraphe (H1 et chapeau corrigés pour la forme exacte) ; GF-1 OK, CTA bas 621 px ; 20 étapes du CI à 0 ; CI verte sur le dernier head `44e0759a` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #248 |
+| 25 | `blog/limova-avis-alternative` | PR [#251](https://github.com/virtuoseweb/waimia-web/pull/251) ; chaque affirmation renvoie à une page publique de Limova (CGV du 2/12/2026, tarifs, offres, FAQ, confidentialité), faits clés recoupés ; rien testé, dit dans le texte ; hero SVG dédié (cabine d'essayage) ; preuve sur build servi : requête OUI ×3 ; GF-1 OK, CTA bas 621 px ; 20 étapes du CI à 0 ; CI verte sur le dernier head `35363676` (Build, SEO, E2E) ; livrée, en attente de fusion ; relecture de Simon recommandée (concurrent nommé) ; fusion après #250 |
+| 26 | `blog/automatiser-veille-claude-n8n` | PR [#250](https://github.com/virtuoseweb/waimia-web/pull/250) ; nœuds lus sur docs.n8n.io, prix Haiku et Sonnet 5.5 recoupés ; pas de cannibalisation avec `veille-reglementaire-automatisee-pme` ; hero SVG dédié (lentille) ; preuve sur build servi : requête « automatiser veille » au mot près (« automatiser sa veille ») dans title, H1, 1er paragraphe ; GF-1 OK, CTA bas 627 px ; 20 étapes du CI à 0 ; CI verte sur le dernier head `d8e92ba5` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #249 |
+| 27 | Claude en panne (test de 3 mois, chap. 25.4) | bloquée, question à Simon : lancer ce test de 3 mois (page utilitaire « is claude down », source de statut status.claude.com) ? |
+
+Cadence de L.4 : 3 publications par semaine. Les PR de création s'ouvrent dans l'ordre, la fusion suit le registre.
+
+### Pages en production à corriger, trouvées pendant les créations L.4 (6/12)
+
+| Page | Constat sourcé | Échéance |
+|---|---|---|
+| `comparatifs/claude-code-vs-cursor` | Cursor est devenu Grok Build le 30/11/2026 ; `cursor.com/pricing` redirige (308) vers `grok.com/pricing` ; les offres Cursor citées sont fermées aux nouveaux clients | déjà fausse |
+| `blog/claude-microsoft-copilot-pme` | écrit « coupé par défaut » ; learn.microsoft.com (copilot-anthropic-apps) : au 9/12/2026, Claude activé pour tous les utilisateurs des tenants sans choix, déjà actif par défaut pour les tenants UE créés après le 25/03/2026 | 9/12/2026 |
+| `blog/relance-factures-impayees-automatique-pme` | cite l'article L441-10 « en vigueur jusqu'au 1er janvier 2027 » : texte à relire sur Légifrance (403 en curl) | 1/1/2027 |
+
+## Mesures de clôture à porter (avis du 6/12)
+
+- Requête cible dans title, H1 et premier paragraphe, mesurée le 6/12 sur le build réuni `proof/s94-s61` : « chatgpt dots » (S46) et « agent ia » (S49) présentes dans les trois ; « risques claude pme » sous la forme « Risques de Claude en PME » ; « mods claude code » dans le title et le H1, « Un mod Claude Code » dans le premier paragraphe. GF-1 390×844 : 6 pages sur 6 avec CTA entre 590 et 653 px, 0 débordement, 0 erreur JS (commentaires de #237, #238, #239).
+- S61 : le CTA des deux articles touchés passe avec #236 (S94) ; fusion de #239 après #236. `/mentions-legales` n'a pas de CTA, par choix : page légale.

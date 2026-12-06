@@ -2280,7 +2280,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Intégrer ChatGPT et OpenAI à vos outils métier",
+        "label": "Intégrer ChatGPT et OpenAI en entreprise, dans vos outils métier",
         "background": "paper"
       },
       {
@@ -10337,7 +10337,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Gemini : le guide complet de l'IA de Google",
+        "label": "Gemini en entreprise : le guide complet de l'IA de Google",
         "background": "paper"
       },
       {
@@ -10766,7 +10766,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "MCP (Model Context Protocol) expliqué à un dirigeant de PME",
+        "label": "MCP et Claude : le Model Context Protocol expliqué à un dirigeant de PME",
         "background": "paper"
       },
       {
