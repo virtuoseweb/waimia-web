@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « automatiser sa veille avec n8n et Claude » : la
+       lentille ardente. Une large bande de lumière part d'un grand soleil et traverse une
+       lentille montée sur un pied ; de l'autre côté, elle se resserre en un seul point, sur
+       la feuille qu'une lectrice tient devant elle. Toute la semaine en une page.
+       Fond en ton fixe {{light}} (distribution touche-bleue posée sur fond clair, lisible
+       sous le titre) ; seul le verre de la lentille porte le bleu. Aucun texte.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Lectrice debout de profil, tournée vers la gauche, feuille tenue devant elle ; pieds à y=0. -->
+    <g id="reader">
+      <rect x="-9" y="-46" width="8" height="44" fill="{{subject}}"/>
+      <rect x="1" y="-46" width="8" height="44" fill="{{subject}}"/>
+      <rect x="-14" y="-3" width="13" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="-4" y="-3" width="13" height="3" rx="1.5" fill="{{subject}}"/>
+      <path d="M-11 -84 Q0 -88 11 -84 L15 -44 L-15 -44 Z" fill="{{subject}}"/>
+      <rect x="-3" y="-91" width="6" height="8" fill="{{subject}}"/>
+      <circle cx="0" cy="-97" r="7.5" fill="{{subject}}"/>
+      <circle cx="6.5" cy="-101" r="5" fill="{{subject}}"/>
+      <path d="M-5 -80 L-21 -66" stroke="{{subject}}" stroke-width="5.5" stroke-linecap="round"/>
+      <rect x="-36" y="-80" width="17" height="24" fill="{{light}}" stroke="{{subject}}" stroke-width="2.5"/>
+    </g>
+  </defs>
+
+  <!-- Fond papier clair, beaucoup d'air -->
+  <rect width="1456" height="624" fill="{{light}}"/>
+
+  <!-- Sol local -->
+  <ellipse cx="850" cy="478" rx="320" ry="24" fill="{{ground}}"/>
+
+  <!-- La lumière : large en entrant, resserrée en un point en sortant -->
+  <path d="M729 92 L891 189 L789 351 L631 248 Z" fill="{{pale}}"/>
+  <path d="M891 189 L986 392 L789 351 Z" fill="{{pale}}"/>
+
+  <!-- Grand soleil -->
+  <circle cx="680" cy="170" r="92" fill="{{shape}}"/>
+
+  <!-- Pied de la lentille, fixé en son centre -->
+  <rect x="835" y="270" width="11" height="206" fill="{{subject}}"/>
+  <rect x="826" y="356" width="29" height="8" rx="2" fill="{{subject}}"/>
+  <path d="M840 450 L810 476 M840 450 L870 476" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- La lentille, tournée vers le soleil : verre bleu, épaisse monture sombre -->
+  <ellipse cx="840" cy="270" rx="34" ry="96" transform="rotate(32 840 270)" fill="{{detail}}" stroke="{{subject}}" stroke-width="11"/>
+
+  <!-- La lectrice reçoit le point de lumière sur sa feuille -->
+  <use href="#reader" transform="translate(1022 476) scale(1.3)"/>
+</svg>
+
