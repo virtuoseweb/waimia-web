@@ -453,6 +453,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ai-act-article-50-images-publicitaires': { label_fr: 'Images publicitaires IA : quand les signaler', label_en: 'AI ad images: when to label them', kind: 'article', topics: ['conformite', 'acquisition'] },
   '/blog/meilleure-ia-pour-coder': { label_fr: 'Meilleure IA pour coder : choisir selon son cas', label_en: 'Best AI for coding: choosing for your case', kind: 'article', topics: ['claude'] },
   '/blog/ia-pour-powerpoint-entreprise': { label_fr: 'IA pour PowerPoint en entreprise : quel outil choisir', label_en: 'AI for PowerPoint at work: which tool to choose', kind: 'article', topics: ['claude'] },
+  '/blog/claude-cowork-vs-claude-code': { label_fr: 'Claude Cowork vs Claude Code : lequel pour qui', label_en: 'Claude Cowork vs Claude Code: which one for whom', kind: 'article', topics: ['claude'] },
   '/blog/claude-code-skills': { label_fr: 'Skills Claude Code : créer et partager en équipe', label_en: 'Claude Code skills: create and share as a team', kind: 'article', topics: ['claude', 'applications'] },
   '/blog/refonte-site-seo-sans-perdre-trafic': { label_fr: 'Refonte SEO : la liste de contrôle et le suivi mesuré', label_en: 'Redesign SEO: checklist and measured follow-up', kind: 'article', topics: ['web'] },
   '/blog/cahier-des-charges-refonte-site': { label_fr: 'Cahier des charges de refonte : les cinq annexes', label_en: 'Redesign specification: the five appendices', kind: 'article', topics: ['web'] },

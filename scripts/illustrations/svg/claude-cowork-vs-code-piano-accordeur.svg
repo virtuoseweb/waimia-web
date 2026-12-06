@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « Claude Cowork vs Claude Code » : deux métiers autour
+       du même instrument. Un piano à queue, couvercle levé, devant un grand disque : une
+       pianiste joue au clavier pendant qu'un accordeur, penché sur la queue, travaille dans
+       la mécanique. L'un se sert de l'instrument, l'autre en règle l'intérieur ; il faut
+       parfois les deux. Aucun texte. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Pianiste assise de profil, tournée vers la droite (retournée à l'usage) ; pieds à y=0. -->
+    <g id="pianist">
+      <rect x="-30" y="-50" width="36" height="6" fill="{{detail}}"/>
+      <rect x="-32" y="-98" width="6" height="54" fill="{{detail}}"/>
+      <rect x="-30" y="-44" width="4" height="44" fill="{{detail}}"/>
+      <rect x="1" y="-44" width="4" height="44" fill="{{detail}}"/>
+      <path d="M-22 -50 L4 -50 L2 -90 Q-8 -95 -18 -90 Z" fill="{{subject}}"/>
+      <circle cx="-7" cy="-103" r="9" fill="{{subject}}"/>
+      <circle cx="-15" cy="-108" r="6" fill="{{subject}}"/>
+      <rect x="-14" y="-58" width="40" height="10" fill="{{subject}}"/>
+      <rect x="18" y="-50" width="8" height="47" fill="{{subject}}"/>
+      <rect x="18" y="-4" width="15" height="4" fill="{{subject}}"/>
+      <path d="M-4 -84 L28 -64" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <!-- Accordeur debout derrière la caisse, buste penché sous le couvercle, bras plongé dans
+         la mécanique (la main disparaît derrière le bord) ; pieds à y=0. -->
+    <g id="tuner" fill="{{subject}}" stroke="{{subject}}" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-4 -46 L-10 -2" stroke-width="9.5" fill="none"/>
+      <path d="M-4 -46 L8 -2" stroke-width="9.5" fill="none"/>
+      <rect x="-18" y="-4" width="14" height="4" rx="2" stroke="none"/>
+      <rect x="4" y="-4" width="15" height="4" rx="2" stroke="none"/>
+      <path d="M-13 -48 L5 -46 L20 -82 L3 -88 Z" stroke="none"/>
+      <circle cx="19" cy="-93" r="8.5" stroke="none"/>
+      <path d="M11 -97 Q19 -105 27 -96 L26 -93 Q19 -99 12 -94 Z" stroke="none"/>
+      <path d="M16 -80 L34 -54" stroke-width="6.5" fill="none"/>
+    </g>
+  </defs>
+
+  <!-- Fond papier, beaucoup d'air -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <!-- Grand disque derrière le piano -->
+  <circle cx="850" cy="282" r="178" fill="{{shape}}"/>
+
+  <!-- Sol local -->
+  <ellipse cx="860" cy="474" rx="330" ry="24" fill="{{ground}}"/>
+
+  <!-- L'accordeur, debout derrière la caisse -->
+  <use href="#tuner" transform="translate(762 472) scale(1.5)"/>
+
+  <!-- Le piano à queue : couvercle levé et sa béquille -->
+  <path d="M962 378 L702 246 L696 254 L956 384 Z" fill="{{subject}}"/>
+  <rect x="722" y="260" width="5" height="120" fill="{{subject}}"/>
+  <!-- pupitre vierge -->
+  <path d="M962 380 L972 350 L992 350 L984 380 Z" fill="{{light}}"/>
+  <!-- bord de la table d'harmonie, ouverte -->
+  <rect x="694" y="374" width="296" height="6" fill="{{detail}}"/>
+  <!-- caisse, queue arrondie à gauche -->
+  <path d="M704 380 L990 380 L990 414 L704 414 Q680 397 704 380 Z" fill="{{subject}}"/>
+  <!-- clavier -->
+  <rect x="990" y="400" width="34" height="10" fill="{{light}}"/>
+  <rect x="990" y="398" width="34" height="3" fill="{{subject}}"/>
+  <rect x="990" y="410" width="34" height="5" fill="{{subject}}"/>
+  <!-- pieds et lyre des pédales -->
+  <rect x="712" y="414" width="14" height="58" fill="{{subject}}"/>
+  <rect x="966" y="414" width="14" height="58" fill="{{subject}}"/>
+  <rect x="928" y="414" width="6" height="46" fill="{{subject}}"/>
+  <rect x="918" y="458" width="26" height="6" fill="{{subject}}"/>
+
+  <!-- La pianiste au clavier -->
+  <use href="#pianist" transform="translate(1050 472) scale(-0.95 0.95)"/>
+</svg>
