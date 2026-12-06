@@ -8,7 +8,8 @@ import { upsertSubscriber } from "../../lib/mailerlite";
 import DevisRecap from "../../lib/emails/DevisRecap";
 import InternalLeadAlert, { internalLeadSubject } from "../../lib/emails/InternalLeadAlert";
 import { z } from "zod";
-import { isBotSubmission } from "../../lib/honeypot";
+import { hasTiming, isBotSubmission } from "../../lib/honeypot";
+import { sendSuspectAlert } from "../../lib/suspect-alert";
 import { SITE } from "../../site.config";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, leadSourceRows, refererPath } from "../../lib/lead-source";
 
@@ -105,9 +106,11 @@ export const ALL: APIRoute = async ({ request }) => {
     return Response.json({ ok: false, error: msg("invalid_body") }, { status: 400, headers: CORS_HEADERS });
   }
 
-  // Anti-robots (champ piège `website`, soumission trop rapide `_t`) : faux succès silencieux,
-  // AVANT toute validation, tout e-mail et tout appel externe.
-  if (isBotSubmission(rawPayload)) {
+  // Anti-robots (champ piège `website`, soumission trop rapide ou sans horodatage `_t`) : faux
+  // succès, AVANT toute validation et tout e-mail au visiteur. La demande part quand même à
+  // l'équipe, marquée [Suspect] : une vraie personne n'est jamais perdue en silence.
+  if (isBotSubmission(rawPayload) || !hasTiming(rawPayload)) {
+    await sendSuspectAlert("devis", rawPayload);
     return Response.json({ ok: true }, { status: 200, headers: CORS_HEADERS });
   }
 
@@ -152,6 +155,7 @@ export const ALL: APIRoute = async ({ request }) => {
       sendEmail({
         to: EMAIL_INTERNAL_TO,
         subject: internalLeadSubject(`devis ${slug} ${budget}`, email),
+        replyTo: email,
         html: InternalLeadAlert({
           source: "devis",
           email,

@@ -21,7 +21,7 @@ const placeholder = isFr ? data.placeholder_fr : data.placeholder_en;
 const submit = isFr ? data.submit_label_fr : data.submit_label_en;
 const hint = isFr ? data.hint_fr : data.hint_en;
 // Ressource verrouillée : `lead_magnet` (slug) → /api/lead-magnet, livraison par e-mail en pièce jointe.
-// Ajoute prénom et nom (obligatoires), téléphone et entreprise (facultatifs) : un lead identifiable.
+// Deux champs (décision D31, 3 décembre 2026) : e-mail professionnel obligatoire, entreprise facultative.
 const leadMagnet = data.lead_magnet;
 const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/newsletter');
 ---
@@ -37,29 +37,19 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
     <form class="cta-form__form" action={action} method="post" novalidate data-nl-form data-lead-magnet={leadMagnet}>
       <FormGuard />
       <div class="cta-form__row" data-lead={leadMagnet ? '' : undefined}>
-        {leadMagnet && (
-          <>
-            <label for="cta-form-first" class="sr-only">{isFr ? 'Prénom' : 'First name'}</label>
-            <input id="cta-form-first" name="firstName" type="text" required maxlength="100" autocomplete="given-name" placeholder={isFr ? 'Prénom' : 'First name'} aria-describedby="cta-form-error" class="cta-form__input" />
-            <label for="cta-form-last" class="sr-only">{isFr ? 'Nom' : 'Last name'}</label>
-            <input id="cta-form-last" name="lastName" type="text" required maxlength="100" autocomplete="family-name" placeholder={isFr ? 'Nom' : 'Last name'} aria-describedby="cta-form-error" class="cta-form__input" />
-          </>
-        )}
-        <label for="cta-form-email" class="sr-only">Email</label>
+        <label for="cta-form-email" class="sr-only">{leadMagnet ? (isFr ? 'E-mail professionnel' : 'Work email') : 'Email'}</label>
         <input
           id="cta-form-email"
           name="email"
           type="email"
           required
           autocomplete="email"
-          placeholder={placeholder}
+          placeholder={leadMagnet ? (isFr ? 'E-mail professionnel' : 'Work email') : placeholder}
           aria-describedby="cta-form-error cta-form-hint"
           class="cta-form__input"
         />
         {leadMagnet && (
           <>
-            <label for="cta-form-phone" class="sr-only">{isFr ? 'Téléphone (facultatif)' : 'Phone (optional)'}</label>
-            <input id="cta-form-phone" name="phone" type="tel" maxlength="30" autocomplete="tel" inputmode="tel" placeholder={isFr ? 'Téléphone (facultatif)' : 'Phone (optional)'} aria-describedby="cta-form-error" class="cta-form__input" />
             <label for="cta-form-company" class="sr-only">{isFr ? 'Entreprise (facultatif)' : 'Company (optional)'}</label>
             <input id="cta-form-company" name="company" type="text" maxlength="100" autocomplete="organization" placeholder={isFr ? 'Entreprise (facultatif)' : 'Company (optional)'} aria-describedby="cta-form-error" class="cta-form__input" />
           </>
@@ -74,7 +64,7 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
       )}
       {leadMagnet && (
         <p class="cta-form__legal">
-          {isFr ? 'Si vous laissez un numéro, nous pouvons vous rappeler à propos de cette ressource. ' : 'If you leave a number, we may call you back about this resource. '}
+          {isFr ? 'Responsable : Waimia (VirtuoseWeb). ' : 'Controller: Waimia (VirtuoseWeb). '}
           <a href="/politique-confidentialite">{isFr ? 'Confidentialité' : 'Privacy'}</a>.
         </p>
       )}
@@ -110,8 +100,9 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
 
   .cta-form__form { display: flex; flex-direction: column; gap: 10px; }
   .cta-form__row { display: flex; gap: 10px; flex-wrap: wrap; }
-  /* Ressource verrouillée : Prénom | Nom, E-mail | Téléphone, Entreprise | bouton. */
+  /* Ressource verrouillée : E-mail | Entreprise, puis le bouton sur toute la largeur. */
   .cta-form__row[data-lead] { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cta-form__row[data-lead] .cta-form__btn { grid-column: 1 / -1; }
   .cta-form__row[data-lead] .cta-form__input { min-width: 0; }
   .cta-form__legal { margin: 0; font-size: var(--text-small); line-height: var(--leading-body); color: var(--muted); }
   .cta-form__legal a { color: inherit; text-decoration: underline; }
@@ -198,21 +189,12 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
     var section = form.closest('[data-nl-lang]');
     var lang = section ? section.dataset.nlLang : 'fr';
     var email = form.querySelector('input[name="email"]');
-    var first = form.querySelector('input[name="firstName"]');
-    var last = form.querySelector('input[name="lastName"]');
-    var phone = form.querySelector('input[name="phone"]');
     var company = form.querySelector('input[name="company"]');
-    var inputs = [first, last, email, phone, company].filter(Boolean);
+    var inputs = [email, company].filter(Boolean);
     var honeypot = form.querySelector('input[name="website"]');
     var errorEl = form.querySelector('[data-nl-error]');
     var btn = form.querySelector('.cta-form__btn');
     var fr = lang === 'fr';
-    var MSG_PHONE = fr ? 'Numéro invalide (exemple : 06 12 34 56 78), ou laissez le champ vide.' : 'Invalid phone number, or leave the field empty.';
-    // Même règle que src/lib/phone.ts (serveur) : format libre, 9 à 15 chiffres.
-    function phoneOk(v) {
-      var digits = v.replace(/\D/g, '').length;
-      return /^\+?[\d\s().-]+$/.test(v) && digits >= 9 && digits <= 15;
-    }
     function showError(msg, field) {
       if (!errorEl) return;
       errorEl.textContent = msg;
@@ -233,24 +215,16 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
       e.preventDefault();
       clearError();
       var slug = form.dataset.leadMagnet;
-      // Ressource verrouillée : prénom et nom obligatoires, téléphone et entreprise facultatifs.
-      if (slug && first && !first.value.trim()) { showError(fr ? 'Indiquez votre prénom.' : 'Enter your first name.', first); first.focus(); return; }
-      if (slug && last && !last.value.trim()) { showError(fr ? 'Indiquez votre nom.' : 'Enter your last name.', last); last.focus(); return; }
       var value = email ? email.value.trim() : '';
       if (!value || !EMAIL_RE.test(value)) {
         showError(fr ? 'Adresse email invalide.' : 'Invalid email address.');
         if (email) email.focus();
         return;
       }
-      var tel = phone ? phone.value.trim() : '';
-      if (tel && !phoneOk(tel)) { showError(MSG_PHONE, phone); phone.focus(); return; }
       if (btn) btn.disabled = true;
       var payload = { email: value, lang: lang, website: honeypot ? honeypot.value : '', _t: (form.querySelector('input[name="_t"]') || {}).value || '', source: window.wmLeadSource ? window.wmLeadSource() : undefined };
       if (slug) {
         payload.slug = slug;
-        payload.firstName = first ? first.value.trim() : '';
-        payload.lastName = last ? last.value.trim() : '';
-        if (tel) payload.phone = tel;
         if (company && company.value.trim()) payload.company = company.value.trim();
         var optin = form.querySelector('input[name="newsletter"]');
         if (optin && optin.checked) payload.newsletter = true;
@@ -272,8 +246,7 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
           var msg = data.error;
           var bad = slug && data.code === 'invalid_fields' ? (data.fields || []) : [];
           if (bad.length) {
-            var target = bad.indexOf('firstName') > -1 ? first : bad.indexOf('lastName') > -1 ? last : bad.indexOf('phone') > -1 ? phone : company;
-            showError(target === phone ? MSG_PHONE : (fr ? 'Vérifiez ce champ.' : 'Check this field.'), target);
+            showError(fr ? 'Vérifiez ce champ.' : 'Check this field.', company);
             if (btn) btn.disabled = false;
             return;
           }
