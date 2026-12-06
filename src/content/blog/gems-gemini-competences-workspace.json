@@ -1,0 +1,202 @@
+{
+  "title_fr": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
+  "title_en": "Gemini Gems replaced by skills: what a Google Workspace company should do",
+  "seoTitle_fr": "Gems Gemini et compétences : le plan pour Google Workspace",
+  "seoTitle_en": "Gemini Gems to skills: the plan for Google Workspace",
+  "h1_fr": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
+  "description_fr": "Gems Gemini remplacés par les compétences : dates pour Workspace, Gems de comptes personnels supprimés le 17 décembre, où reconstruire, réglages admin.",
+  "description_en": "Gemini Gems become skills: Workspace dates, personal-account Gems deleted on December 17, where to rebuild each Gem, admin settings to set.",
+  "excerpt_fr": "Sur Workspace, les Gems tiennent jusqu'en mars 2027 au plus tôt, mais la migration automatique les range dans l'application Gemini, pas dans Gmail ni Docs. Les Gems de travail créés sur des comptes personnels disparaissent le 17 décembre. Tableau de tri, réglages de la console, exemple.",
+  "excerpt_en": "On Workspace, Gems last until March 2027 at the earliest, but automatic migration puts them in the Gemini app, not Gmail or Docs. Work Gems on personal accounts are deleted on December 17. Sorting table, admin settings, example.",
+  "publishedAt": "2026-12-05",
+  "updatedAt": "2026-12-05",
+  "editorialType": "Tutorial",
+  "type": "post",
+  "author": "simon-beros",
+  "category": "claude",
+  "tags": [
+    "gemini",
+    "google-workspace",
+    "competences",
+    "skills",
+    "migration"
+  ],
+  "readingTime": 9,
+  "relatedPosts": [
+    "fusionner-chatgpt-personnel-business",
+    "gpt-actions-personnalisees-mcp",
+    "claude-chatgpt-mistral-offres-equipe"
+  ],
+  "slug": "gems-gemini-competences-workspace",
+  "sources": [
+    {
+      "name": "Google Workspace, aide administrateur, « À propos de la transition des Gems vers les compétences » (mise à jour du 9 novembre 2026), lu le 5 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide administrateur, « Préparer votre organisation à la transition vers les compétences », lu le 5 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/prepare-for-the-transition-to-skills?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace Updates, « Introducing skills in the Gemini app and Workspace, plus what's next for Gems » (30 septembre 2026, mis à jour le 9 novembre), lu le 5 décembre 2026",
+      "url": "https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Gemini Apps Help, « About the transition from Gems to skills » (comptes personnels, fichiers non repris), lu le 5 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/18560919?hl=en",
+      "type": "enterprise"
+    },
+    {
+      "name": "Gemini Apps Help, « Create & manage skills for Gemini Apps » (Conserver l'activité, types de fichiers, 100 Mo), lu le 5 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/17094296?co=GENIE.Platform%3DDesktop&hl=en",
+      "type": "enterprise"
+    },
+    {
+      "name": "Gemini Apps Help, « Transfer skills from other platforms to Gemini Apps » (import de skills Claude), lu le 5 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/18977944",
+      "type": "enterprise"
+    },
+    {
+      "name": "Workspace Studio Help, « Learn how skills work in Google Workspace & Google Workspace Studio », lu le 5 décembre 2026",
+      "url": "https://support.google.com/workspace-studio/answer/17307546?hl=en",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide administrateur, « Allow people to use skills in Studio and Gemini in Workspace », lu le 5 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/studio/turn-skills-on-or-off",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide administrateur, « Allow people to share skills externally », lu le 5 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/studio/allow-skill-sharing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, aide administrateur, « Turn Gemini skill sharing on or off », lu le 5 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-skill-sharing-on-or-off",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, guide de démarrage de Workspace Studio pour les administrateurs (journaux d'événements), lu le 5 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/studio/get-started-workspace-studio-set-up-guide-for-admins",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace, « Generative AI in Google Workspace Privacy Hub » (mise à jour du 6 octobre 2026), lu le 5 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Quand les Gems Gemini disparaissent-ils sur Google Workspace ?",
+      "a": "Pas avant le 1er mars 2027 pour les éditions Business et Enterprise, et pas avant le 1er juin 2027 pour l'enseignement, selon l'aide administrateur de Google. D'ici là, les Gems se créent, se modifient et s'utilisent depuis les paramètres de l'application Gemini. Google annoncera le détail de la migration au moins 30 jours avant."
+    },
+    {
+      "q": "Les Gems sont-ils convertis automatiquement en compétences ?",
+      "a": "Oui, mais seulement dans l'application Gemini, et en brouillons inactifs que leur créateur doit relire et activer. La conversion garde le nom, la description, les consignes et les fichiers pris en charge. Elle ne crée aucune compétence dans Gmail, Docs ou Workspace Studio : celles-là se reconstruisent à la main."
+    },
+    {
+      "q": "Que deviennent les Gems créés sur un compte Google personnel ?",
+      "a": "Ils sont en lecture seule depuis le 17 novembre 2026 et seront supprimés le 17 décembre 2026, fichiers compris. Google les recopie en compétences, sans les fichiers audio, vidéo, GitHub, les archives ni les anciens formats Office (.doc, .xls, .ppt). Un Gem de travail sur un compte personnel doit être exporté et remis dans le compte de l'entreprise avant cette date."
+    },
+    {
+      "q": "Une compétence créée dans l'application Gemini est-elle disponible dans Gmail ?",
+      "a": "Non. Les compétences de l'application Gemini, de Google Workspace (Workspace Studio) et de Gemini Enterprise ne se synchronisent pas. Pour se servir d'une compétence dans Gmail, Docs, Slides, Drive ou Chat, il faut la créer dans Workspace Studio."
+    },
+    {
+      "q": "Les compétences exigent-elles le réglage « Conserver l'activité » ?",
+      "a": "Sur un compte personnel, l'aide de Google indique que les compétences fonctionnent réglage désactivé, sans accès aux applications connectées comme Agenda ou Drive. Sur un compte Workspace, ce sont les engagements du contrat Workspace qui s'appliquent : conversations et fichiers ne sont ni relus par des humains ni utilisés pour entraîner les modèles sans votre autorisation."
+    },
+    {
+      "q": "Peut-on importer dans Gemini un skill créé pour Claude ?",
+      "a": "Oui. Les compétences de Gemini utilisent le format ouvert SKILL.md, et l'aide de Google décrit l'import de skills créés sur d'autres plateformes, dont Claude, dans l'application Gemini. Le dossier ne doit pas dépasser 100 Mo ni 100 fichiers, et les scripts qui appellent internet sont bloqués."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "When do Gemini Gems go away on Google Workspace?",
+      "a": "No sooner than March 1, 2027 for Business and Enterprise editions, and June 1, 2027 for Education, according to Google's admin help. Google will share migration details at least 30 days in advance."
+    },
+    {
+      "q": "Are Gems converted to skills automatically?",
+      "a": "Yes, but only in the Gemini app, as inactive drafts their creator must review and activate. No skill is created in Gmail, Docs or Workspace Studio."
+    },
+    {
+      "q": "What happens to Gems on personal Google accounts?",
+      "a": "They became read only on November 17, 2026 and will be deleted on December 17, 2026, files included. Work Gems on personal accounts should be exported before that date."
+    },
+    {
+      "q": "Is a skill created in the Gemini app available in Gmail?",
+      "a": "No. Skills in the Gemini app, Google Workspace and Gemini Enterprise do not sync. Build the skill in Workspace Studio to use it in Gmail, Docs, Slides, Drive or Chat."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "en-bref",
+      "text": "En bref"
+    },
+    {
+      "depth": 2,
+      "slug": "definitions",
+      "text": "Gem et compétence : ce qui change"
+    },
+    {
+      "depth": 2,
+      "slug": "dates",
+      "text": "Les dates, selon votre type de compte"
+    },
+    {
+      "depth": 2,
+      "slug": "comptes-personnels",
+      "text": "Le risque immédiat : les Gems de travail sur des comptes personnels"
+    },
+    {
+      "depth": 2,
+      "slug": "workspace-studio",
+      "text": "Les flux Workspace Studio : à corriger avant mars"
+    },
+    {
+      "depth": 2,
+      "slug": "ou-reconstruire",
+      "text": "Où reconstruire chaque Gem"
+    },
+    {
+      "depth": 2,
+      "slug": "fichiers",
+      "text": "Où ranger les fichiers de référence"
+    },
+    {
+      "depth": 2,
+      "slug": "reglages",
+      "text": "Les réglages à poser dans la console d'administration"
+    },
+    {
+      "depth": 2,
+      "slug": "exemple",
+      "text": "Exemple illustratif : une PME de 35 personnes et ses 14 Gems"
+    },
+    {
+      "depth": 2,
+      "slug": "ne-pas-faire",
+      "text": "Ce que je déconseille"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"en-bref\">En bref</h2>\n<p>Google remplace les Gems de Gemini par les compétences (skills en anglais). Sur un compte Google Workspace Business ou Enterprise, les Gems restent utilisables au moins jusqu'au 1er mars 2027, selon <a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide administrateur de Google Workspace</a>. À la migration, ceux qui restent sont convertis en brouillons de compétences inactifs, uniquement dans l'application Gemini : pas dans Gmail, Docs ou Drive, et pas dans les flux de Workspace Studio.</p>\n<p>L'urgence est ailleurs : les Gems créés par vos salariés sur leur compte Google personnel seront supprimés le 17 décembre 2026, fichiers compris. Si l'un d'eux sert au travail, c'est la première chose à traiter, avant les congés. Ensuite seulement viennent les flux Workspace Studio qui contiennent une étape « Demander à un Gem », qui s'arrêteront à la migration, puis le tri des Gems de l'entreprise.</p>\n\n<h2 id=\"definitions\">Gem et compétence : ce qui change</h2>\n<p>Un Gem est une version personnalisée de Gemini, avec ses consignes et ses fichiers, qu'on ouvre dans une fenêtre à part de l'application Gemini. Une compétence est un ensemble de consignes réutilisables, avec des fichiers de référence en option, que Gemini applique dans n'importe quelle conversation : on l'appelle en tapant <code>/</code> suivi de son nom, ou Gemini la choisit seul quand la demande correspond à sa description. Plusieurs compétences se combinent dans une même demande, ce qu'un Gem ne permettait pas.</p>\n<p>Une compétence s'écrit au format ouvert <code>SKILL.md</code>, un fichier Markdown. C'est le même format que les <a href=\"/ressources/guides/claude-skills\">skills de Claude</a> : Google indique dans son <a href=\"https://support.google.com/gemini/answer/18977944\" rel=\"noopener noreferrer\" target=\"_blank\">aide sur le transfert de compétences</a> qu'un skill créé pour Claude s'importe dans l'application Gemini. Si votre entreprise utilise les deux assistants, écrivez vos consignes une fois, dans un dossier que vous gardez, et importez-les de chaque côté.</p>\n<p>Une compétence vit à l'un de trois endroits, qui ne se synchronisent pas. Une compétence créée dans l'application Gemini n'apparaît pas dans Gmail, et inversement. Les compétences de Workspace sont incluses dans les éditions Business Starter, Standard et Plus et Enterprise Standard et Plus, pour les utilisateurs majeurs, selon <a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google</a> : rien à acheter en plus, sauf pour Gemini Enterprise.</p>\n<table>\n<thead><tr><th>Où vit la compétence</th><th>Où vos équipes s'en servent</th><th>Qui la contrôle</th><th>Ce qui manque encore</th></tr></thead>\n<tbody>\n<tr><td>Application Gemini (gemini.google.com)</td><td>Dans l'application web ou mobile, menu « Personnaliser »</td><td>Réglages d'accès à l'application Gemini, par unité organisationnelle ; partage par liens stockés dans Drive</td><td>Liens directs vers des fichiers Drive annoncés « bientôt » ; fichiers importés à la main</td></tr>\n<tr><td>Google Workspace (Workspace Studio)</td><td>Gmail, Docs, Slides, Drive et Chat sur le web, flux Workspace Studio</td><td>Réglages des compétences de Workspace Studio, journaux, règles DLP, partage Drive</td><td>Pas de pièce jointe directe ; ni Sheets ni Meet</td></tr>\n<tr><td>Gemini Enterprise</td><td>Application web Gemini Enterprise, menu « Compétences »</td><td>Registre centralisé : audit, approbation, déploiement par service</td><td>Licence Gemini Enterprise à part</td></tr>\n</tbody>\n</table>\n<p>Selon la page de Google <a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/prepare-for-the-transition-to-skills?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">« Préparer votre organisation à la transition vers les compétences »</a>, les compétences sont pour l'instant disponibles en anglais, dans l'application comme dans Workspace, d'autres langues devant suivre. Google ne dit pas ce que cela change pour une équipe dont l'interface est en français. Vérifiez sur deux ou trois comptes pilotes que les compétences apparaissent et que des consignes écrites en français donnent le résultat attendu, avant d'annoncer quoi que ce soit.</p>\n<p>Si vous découvrez Gemini en entreprise, notre <a href=\"/ressources/guides/gemini\">guide Gemini pour une PME</a> fait le point sur les offres Workspace, les prix et les données, et le <a href=\"/ressources/guides/claude-pme\">guide pour déployer un assistant IA en PME</a> donne l'ordre des étapes.</p>\n\n<h2 id=\"dates\">Les dates, selon votre type de compte</h2>\n<table>\n<thead><tr><th>Date</th><th>Compte Google personnel</th><th>Workspace Business et Enterprise</th></tr></thead>\n<tbody>\n<tr><td>9 novembre 2026</td><td>Sans objet</td><td>Début du déploiement des compétences dans Workspace Studio, Gmail, Docs, Slides, Drive et Chat</td></tr>\n<tr><td>17 novembre 2026</td><td>Les Gems passent en lecture seule, Google les recopie en compétences</td><td>Les Gems passent dans les paramètres de l'application Gemini ; on peut toujours les créer, les modifier et les utiliser</td></tr>\n<tr><td>17 décembre 2026</td><td>Les Gems et leurs fichiers sont supprimés</td><td>Rien ne change</td></tr>\n<tr><td>1er mars 2027 au plus tôt</td><td>Sans objet</td><td>Plus de création, de modification ni d'usage des Gems ; conversion des Gems restants en brouillons inactifs dans l'application Gemini ; arrêt des étapes « Demander à un Gem »</td></tr>\n</tbody>\n</table>\n<p>Sources : <a href=\"https://support.google.com/gemini/answer/18560919?hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">aide Gemini sur la transition</a> pour les comptes personnels, <a href=\"https://workspaceupdates.googleblog.com/2026/09/skills-gemini-app-workspace.html\" rel=\"noopener noreferrer\" target=\"_blank\">blog Workspace Updates</a> et aide administrateur pour Workspace. Google s'engage à donner le détail de la migration automatique aux administrateurs au moins 30 jours avant son début : mars 2027 est un plancher, pas une date ferme.</p>\n\n<h2 id=\"comptes-personnels\">Le risque immédiat : les Gems de travail sur des comptes personnels</h2>\n<p>Quand un salarié a essayé Gemini sur son compte Gmail personnel avant que l'entreprise ne s'équipe, son Gem peut contenir vos tarifs, votre charte, des modèles de réponse, parfois des documents internes en connaissance. Ce Gem-là ne suit pas le calendrier de Workspace : il est en lecture seule depuis le 17 novembre et sera supprimé le 17 décembre 2026.</p>\n<p>Google recopie ces Gems en compétences sur le compte personnel, mais pas tous les fichiers. Selon <a href=\"https://support.google.com/gemini/answer/18560919?hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">son aide</a>, ne passent pas : les fichiers GitHub, l'audio, la vidéo, les anciens formats Office (<code>.doc</code>, <code>.xls</code>, <code>.ppt</code>) et les archives. Au-delà de 100 Mo par compétence, Google retire d'abord les fichiers les plus lourds.</p>\n<p>Posez la question cette semaine, par écrit, à toute l'équipe : « Avez-vous un Gem ou une compétence qui sert au travail sur un compte personnel ? » Pour chaque réponse positive, le salarié télécharge les fichiers de connaissance du Gem (bouton Modifier, puis chaque fichier, puis Télécharger), copie ses consignes, et vous les remettez dans le compte de l'entreprise. Ne laissez pas ce contenu vivre sur un compte que vous ne contrôlez pas : c'est le même problème que les conversations ChatGPT d'un compte personnel, traité dans notre article sur la <a href=\"/blog/fusionner-chatgpt-personnel-business\">fusion d'un ChatGPT personnel dans l'espace de l'entreprise</a>.</p>\n<p>Sur la confidentialité, <a href=\"https://selectra.info/telecom/actualites/marche/gems-gemini-gpts-chatgpt-a-sauvegarder-decembre\" rel=\"noopener noreferrer\" target=\"_blank\">selectra.info</a> écrit qu'une compétence exige le réglage « Conserver l'activité », qui autorise Google à entraîner ses modèles sur les conversations. Pour un compte personnel, l'aide de Google dit aujourd'hui l'inverse : les compétences fonctionnent réglage désactivé, mais sans les applications connectées (Agenda, Drive). Pour un compte Workspace, la question ne se pose pas dans les mêmes termes : selon le <a href=\"https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité de Google Workspace</a>, vos conversations et fichiers dans l'application Gemini ne sont ni relus par des humains ni utilisés pour entraîner des modèles sans votre autorisation, en vertu de votre contrat Workspace.</p>\n\n<h2 id=\"workspace-studio\">Les flux Workspace Studio : à corriger avant mars</h2>\n<p>Depuis le 13 octobre 2026, on ne peut plus créer de flux Workspace Studio avec l'étape « Demander à un Gem », selon le <a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">calendrier de Google</a>. Les flux existants tournent encore, et s'arrêteront à la migration, en mars 2027 au plus tôt. Si personne ne les corrige, le tri d'e-mails ou le résumé qu'ils produisaient chaque matin ne se fait plus.</p>\n<p>Il faut remplacer chaque étape « Demander à un Gem » par une étape « Demander à Gemini », et y brancher une compétence créée dans Workspace Studio. L'administrateur retrouve les propriétaires des flux et des compétences dans les journaux d'événements de Workspace Studio, filtrables par flux, par étape et par compétence, selon le <a href=\"https://knowledge.workspace.google.com/admin/studio/get-started-workspace-studio-set-up-guide-for-admins\" rel=\"noopener noreferrer\" target=\"_blank\">guide de démarrage de Workspace Studio</a>.</p>\n\n<h2 id=\"ou-reconstruire\">Où reconstruire chaque Gem</h2>\n<p>La migration automatique de mars ne range rien au bon endroit pour une entreprise : elle met tout en brouillon dans l'application Gemini. Un Gem dont vos commerciaux se servaient pour répondre aux e-mails doit vivre dans Workspace, là où ils écrivent. Je trierais ainsi :</p>\n<table>\n<thead><tr><th>Usage du Gem</th><th>Décision</th><th>Où</th></tr></thead>\n<tbody>\n<tr><td>Ouvert par personne depuis des semaines, ou créé pour un test</td><td>Le supprimer avant la migration</td><td>Nulle part</td></tr>\n<tr><td>Sert à rédiger ou relire des e-mails, des documents, des présentations</td><td>Le reconstruire à la main</td><td>Workspace Studio (utilisable dans Gmail, Docs, Slides, Drive, Chat)</td></tr>\n<tr><td>Appelé dans un flux Workspace Studio</td><td>Le reconstruire et corriger l'étape du flux</td><td>Workspace Studio</td></tr>\n<tr><td>Utilisé seul, dans l'application Gemini, avec des fichiers importés</td><td>Laisser la migration le convertir, ou le refaire si vous voulez le partager</td><td>Application Gemini</td></tr>\n<tr><td>Utilisé par toute l'entreprise avec un besoin d'approbation</td><td>Le reconstruire dans le registre si vous avez la licence</td><td>Gemini Enterprise</td></tr>\n</tbody>\n</table>\n<p>Ne reconstruisez pas tout. Une compétence que personne n'appelle encombre la liste, et Gemini choisit seul parmi les compétences actives à partir de leur description. Google plafonne à 100 compétences actives par utilisateur, justement pour éviter les « conflits de routage », selon sa page de préparation à la transition. Les pages d'aide de Google ne décrivent aucun inventaire des Gems dans la console d'administration : l'inventaire passe par les créateurs, avec une question simple à toute l'équipe.</p>\n\n<h2 id=\"fichiers\">Où ranger les fichiers de référence</h2>\n<p>Dans Workspace Studio, une compétence n'accepte pas de pièce jointe. Google recommande de ranger les documents de référence dans Drive et de coller leurs liens dans les consignes. Quand la compétence est partagée, le destinataire reçoit une copie indépendante, et il doit avoir accès aux fichiers Drive cités : le partage de la compétence ne donne pas ce droit, selon <a href=\"https://support.google.com/workspace-studio/answer/17307546?hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide de Workspace Studio</a>.</p>\n<p>Mettez la grille tarifaire, la charte et les modèles dans un dossier Drive de l'entreprise, partagé aux bonnes personnes, et ne laissez dans la compétence que la consigne et les liens. Quand le tarif change, vous modifiez un document, et toutes les copies de la compétence lisent la nouvelle version. À l'inverse, des consignes qui recopient les prix dans le texte divergent dès la première copie.</p>\n<p>Dans l'application Gemini, c'est l'inverse pour l'instant : les fichiers s'importent à la main, 100 Mo au total, et pour modifier un fichier il faut téléverser à nouveau toute la compétence, selon <a href=\"https://support.google.com/gemini/answer/17094296?co=GENIE.Platform%3DDesktop&amp;hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide sur la création de compétences</a>. Gardez ces fichiers ailleurs, dans un dossier versionné, jamais seulement dans la compétence.</p>\n\n<h2 id=\"reglages\">Les réglages à poser dans la console d'administration</h2>\n<p>Trois réglages décident de ce que vos salariés peuvent faire (libellés anglais de la console). Il faut un compte qui a le droit d'administrer les paramètres des services ; dans une PME sans informaticien, c'est le titulaire du rôle de super administrateur de Workspace.</p>\n<ul>\n<li>Qui peut créer et utiliser des compétences dans Workspace : menu Apps, Google Workspace, Workspace Studio, puis Skills, « Create and use skills », par unité organisationnelle (<a href=\"https://knowledge.workspace.google.com/admin/studio/turn-skills-on-or-off\" rel=\"noopener noreferrer\" target=\"_blank\">aide</a>). Désactiver ce réglage rend aussi inutilisables les compétences existantes.</li>\n<li>Le partage des compétences Workspace hors de votre domaine : même menu, « Sharing outside your domain » (<a href=\"https://knowledge.workspace.google.com/admin/studio/allow-skill-sharing\" rel=\"noopener noreferrer\" target=\"_blank\">aide</a>). Une compétence partagée par lien emporte le texte, les adresses e-mail et les liens Drive de son auteur.</li>\n<li>Le partage des compétences de l'application Gemini : menu Generative AI, Gemini app, Sharing, « Skill sharing » (<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/turn-skill-sharing-on-or-off\" rel=\"noopener noreferrer\" target=\"_blank\">aide</a>). Ces compétences sont stockées dans Drive sous forme de fichier ZIP : vos règles de partage externe de Drive et vos règles DLP s'y appliquent.</li>\n</ul>\n<p>Pour une PME, je fermerais le partage externe dans les deux cas, et j'ouvrirais la création à une unité organisationnelle pilote avant de l'ouvrir à tous. Une compétence qui contient vos conditions commerciales ne doit pas pouvoir sortir par un lien.</p>\n\n<h2 id=\"exemple\">Exemple illustratif : une PME de 35 personnes et ses 14 Gems</h2>\n<p>Prenons une entreprise de services de 35 personnes sur Workspace Business Standard. L'inventaire, fait par un questionnaire de cinq minutes, remonte 14 Gems : 5 tests jamais réutilisés, 4 servant à l'équipe commerciale pour rédiger des relances et des propositions, 1 appelé chaque matin par un flux Workspace Studio qui résume les demandes entrantes, 2 utilisés seuls dans l'application par la comptable, et 2 sur des comptes personnels.</p>\n<p>On traite d'abord les 2 Gems personnels avant le 17 décembre, fichiers téléchargés et rangés dans Drive ; les 5 tests supprimés ; le flux corrigé avec une étape « Demander à Gemini » et une compétence Workspace ; les 4 Gems commerciaux refondus en 2 compétences Workspace qui pointent vers le même dossier Drive de tarifs et de modèles ; les 2 Gems de la comptable laissés à la migration automatique, qu'elle activera en mars. Il reste 4 compétences à maintenir au lieu de 14 Gems.</p>\n\n<h2 id=\"ne-pas-faire\">Ce que je déconseille</h2>\n<p>Ne comptez pas sur la migration automatique pour un Gem qui sert hors de l'application Gemini : elle ne le mettra ni dans Gmail ni dans Docs, et il arrivera en brouillon inactif que quelqu'un doit penser à activer.</p>\n<p>Ne lancez pas une campagne de reconstruction à toute l'entreprise tant que les compétences ne sont disponibles qu'en anglais dans votre console et que vos pilotes ne les ont pas essayées sur leurs vraies tâches.</p>\n<p>Une compétence ne s'exécute que quand quelqu'un écrit à Gemini, ou dans un flux Workspace Studio. Si le travail doit se faire seul, à chaque e-mail reçu ou chaque lundi, il relève d'un flux ou d'un outil comme n8n ou Make, avec une compétence au plus pour fixer le ton.</p>\n<p>Si vous voulez de l'aide pour trier vos Gems, écrire des consignes qui tiennent et décider ce qui doit devenir un flux, c'est le travail de notre <a href=\"/services/consultant-ia-claude\">accompagnement de consultant IA</a>. L'<a href=\"/audit-ia-pme\">audit IA gratuit</a> sert à faire cet inventaire avec vous avant d'engager quoi que ce soit. Si votre équipe utilise aussi ChatGPT, la même question se pose pour les GPT personnalisés : notre article sur la <a href=\"/blog/gpt-actions-personnalisees-mcp\">reconstruction des actions des GPT</a> détaille ce qui ne migre pas.</p>",
+      "html_en": "<h2 id=\"en-bref\">In short</h2>\n<p>Google is replacing Gemini Gems with skills. On Google Workspace Business and Enterprise accounts, Gems keep working until March 1, 2027 at the earliest, according to <a href=\"https://knowledge.workspace.google.com/p/gems-migration\" rel=\"noopener noreferrer\" target=\"_blank\">Google's admin help</a>. Remaining Gems then become inactive draft skills in the Gemini app only, not in Gmail, Docs or Workspace Studio flows.</p>\n<p>Two deadlines come first: work Gems built on employees' personal Google accounts are deleted on December 17, 2026, with their files, and Workspace Studio flows with an \"Ask a Gem\" step stop at migration. Inventory your Gems, delete the unused ones, rebuild the useful ones where people actually work (Workspace Studio for email and documents), keep reference files in a company Drive folder, and close external skill sharing in the Admin console. The full version of this article is in French.</p>"
+    }
+  ],
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/gems-gemini-classeur-paper.webp",
+    "alt_fr": "Un homme apporte une grosse pierre taillée vers un grand meuble à tiroirs où un collègue range des fiches",
+    "alt_en": "A man carries a large cut gem toward a tall drawer cabinet where a colleague files cards",
+    "side": "right"
+  }
+}

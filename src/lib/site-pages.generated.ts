@@ -1061,7 +1061,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Automatisation de vos processus métier",
+        "label": "Automatisation IA de vos processus métier",
         "background": "paper"
       },
       {
@@ -1105,13 +1105,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "ink"
       },
       {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper-2"
+      },
+      {
         "type": "pricing-cards",
         "label": "Combien coûte l'automatisation d'un processus",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#10",
+        "label": "#11",
         "variant": "media"
       },
       {
@@ -2275,7 +2280,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Intégrer ChatGPT et OpenAI à vos outils métier",
+        "label": "Intégrer ChatGPT et OpenAI en entreprise, dans vos outils métier",
         "background": "paper"
       },
       {
@@ -2951,13 +2956,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "ink"
       },
       {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
         "type": "pricing-cards",
         "label": "Prix du référencement naturel",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#9",
+        "label": "#10",
         "variant": "media"
       },
       {
@@ -10327,7 +10337,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Gemini : le guide complet de l'IA de Google",
+        "label": "Gemini en entreprise : le guide complet de l'IA de Google",
         "background": "paper"
       },
       {
@@ -10756,7 +10766,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "MCP (Model Context Protocol) expliqué à un dirigeant de PME",
+        "label": "MCP et Claude : le Model Context Protocol expliqué à un dirigeant de PME",
         "background": "paper"
       },
       {
@@ -11615,23 +11625,13 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "decision-list",
-        "label": "Ce qu'il faut réunir avant de lancer une refonte",
-        "background": "paper"
-      },
-      {
-        "type": "process-steps",
-        "label": "Les étapes d'une refonte de site internet",
-        "background": "paper-3"
-      },
-      {
         "type": "editorial-prose",
-        "label": "#5",
+        "label": "#3",
         "background": "paper"
       },
       {
-        "type": "comparison-duo",
-        "label": "Balzeo : une boutique migrée sans perdre ses URL",
+        "type": "tech-when-dual",
+        "label": "Signes qu'il faut refondre votre site, et cas où s'abstenir",
         "background": "paper-2"
       },
       {
@@ -11642,17 +11642,47 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
+        "type": "decision-list",
+        "label": "Checklist de recadrage : ce qu'il faut réunir avant de lancer une refonte",
         "background": "paper-2"
       },
       {
-        "type": "tech-when-dual",
-        "label": "Refondre votre site, ou s'en abstenir",
+        "type": "process-steps",
+        "label": "Les étapes d'une refonte de site internet",
+        "background": "paper-3"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
         "label": "#10",
+        "background": "paper-2"
+      },
+      {
+        "type": "comparison-duo",
+        "label": "Balzeo : une boutique migrée en huit semaines, sans perdre ses URL",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#12",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#13",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#14",
         "background": "paper"
       },
       {
@@ -12446,7 +12476,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/automatisation-processus-metiers-pme",
-    "title": "Automatisation des processus métiers : par où commencer en PME",
+    "title": "Automatisation IA en entreprise : processus et outils",
     "group": "blog",
     "collection": "blog",
     "file": "blog/automatisation-processus-metiers-pme.json",
@@ -12545,7 +12575,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/chatgpt-dots-europe-disponibilite",
-    "title": "ChatGPT dots en Europe et en France : qui y a accès ?",
+    "title": "ChatGPT dots en France : ouverts depuis le 2 décembre 2026, offre par offre",
     "group": "blog",
     "collection": "blog",
     "file": "blog/chatgpt-dots-europe-disponibilite.json",
@@ -12679,6 +12709,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/claude-managed-agents-amazon-bedrock",
+    "title": "Claude Managed Agents arrive sur Amazon Bedrock : ce que ça change pour une PME européenne",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-managed-agents-amazon-bedrock.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/claude-max-ou-team-petite-equipe",
     "title": "Claude Max ou Ultra pour une petite équipe : moins cher que Team ?",
     "group": "blog",
@@ -12756,6 +12795,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/cles-api-automatisation-securite-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia",
+    "title": "Cloud souverain français : comparatif Scaleway, OVHcloud, Outscale pour l'IA",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia.json",
     "editable": false,
     "sections": []
   },
@@ -12936,6 +12984,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/fusionner-chatgpt-personnel-business.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/gems-gemini-competences-workspace",
+    "title": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/gems-gemini-competences-workspace.json",
     "editable": false,
     "sections": []
   },
@@ -13147,11 +13204,29 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/make-gestion-erreurs-ia",
+    "title": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/make-gestion-erreurs-ia.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/mods-claude-code-securite-pme",
     "title": "Mods Claude Code en entreprise : ce qu'un mod peut faire sur vos postes, et la politique à poser",
     "group": "blog",
     "collection": "blog",
     "file": "blog/mods-claude-code-securite-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/n8n-3-stable-migration",
+    "title": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/n8n-3-stable-migration.json",
     "editable": false,
     "sections": []
   },
@@ -14444,6 +14519,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/claude-extension-chrome",
       "/blog/claude-fable-5-2-mythos-5-2",
       "/blog/claude-for-manufacturing-pme",
+      "/blog/claude-managed-agents-amazon-bedrock",
       "/blog/claude-max-ou-team-petite-equipe",
       "/blog/claude-max-pme",
       "/blog/claude-meetings-pme",
@@ -14453,6 +14529,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/claude-sheets-whiteboards-data",
       "/blog/claude-ship-pme",
       "/blog/cles-api-automatisation-securite-pme",
+      "/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia",
       "/blog/cnil-email-professionnel-devine-prospection",
       "/blog/comptes-ia-personnels-depart-salarie",
       "/blog/connecter-claude-wordpress-shopify-mcp",
@@ -14473,6 +14550,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/formation-ia-rh-pme",
       "/blog/forward-deployed-engineer",
       "/blog/fusionner-chatgpt-personnel-business",
+      "/blog/gems-gemini-competences-workspace",
       "/blog/geo-local-recommande-par-les-ia",
       "/blog/gpt-6-2-astra-sol-pme",
       "/blog/gpt-actions-personnalisees-mcp",
@@ -14496,7 +14574,9 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/installer-hermes-agent-premier-agent",
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/logiciel-seo-ia-pme",
+      "/blog/make-gestion-erreurs-ia",
       "/blog/mods-claude-code-securite-pme",
+      "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",
       "/blog/n8n-self-healing-workflows",
       "/blog/openclaw-2-0-migration-changements",

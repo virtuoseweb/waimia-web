@@ -1,0 +1,172 @@
+{
+  "title_fr": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
+  "title_en": "n8n 3 is now stable: migrate now or stay on 2.x",
+  "seoTitle_fr": "n8n 3 stable : migrer ou rester en 2.x ?",
+  "seoTitle_en": "n8n 3 stable: migrate or stay on 2.x?",
+  "h1_fr": "n8n 3 en version stable : faut-il migrer votre instance maintenant ?",
+  "h1_en": "n8n 3 is stable: should you migrate your instance now?",
+  "description_fr": "n8n 3 est stable depuis le 1er décembre 2026. Instance auto-hébergée déjà basculée, nœuds retirés, rapport de migration : quoi vérifier et quand migrer.",
+  "description_en": "n8n 3 has been stable since 1 December 2026. Self-hosted instances already switched, removed nodes, migration report: what to check and when to migrate.",
+  "excerpt_fr": "Depuis le 1er décembre 2026, n8n 3 est la version par défaut sur n8n Cloud et Docker Hub, et la 2.x passe en maintenance jusqu'au 1er décembre 2027. Le contrôle à faire aujourd'hui si votre n8n se met à jour seul, ce qui casse dans une PME, et quand migrer.",
+  "excerpt_en": "Since 1 December 2026, n8n 3 is the default on n8n Cloud and Docker Hub, and 2.x moves to maintenance until 1 December 2027. The check to run today if your n8n updates itself, what breaks in an SME, and when to migrate.",
+  "publishedAt": "2026-12-03T08:01:37+01:00",
+  "updatedAt": "2026-12-03T08:01:37+01:00",
+  "editorialType": "Note",
+  "type": "actualite",
+  "author": "simon-beros",
+  "category": "automatisation",
+  "tags": [
+    "n8n",
+    "migration",
+    "mise-a-jour",
+    "auto-hebergement",
+    "automatisation",
+    "actualite-ia"
+  ],
+  "readingTime": 8,
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/n8n-3-passerelle-paper.webp",
+    "alt_fr": "Un homme trie des caisses sur un plateau bas pendant qu'un autre monte une passerelle vers un plateau plus haut",
+    "alt_en": "A man sorts crates on a low plateau while another climbs a footbridge to a higher plateau",
+    "side": "right"
+  },
+  "sources": [
+    {
+      "name": "n8n, « n8n v3 is here - what you need to know » (2 décembre 2026), lu le 3 décembre 2026",
+      "url": "https://blog.n8n.io/n8n-v3-is-here/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "Documentation n8n, « v3.0 Breaking changes », lu le 3 décembre 2026",
+      "url": "https://docs.n8n.io/changelog/v30-breaking-changes",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, « v3.0 Migration tool », lu le 3 décembre 2026",
+      "url": "https://docs.n8n.io/changelog/v30-migration-tool",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide n8n, « How do I prepare for n8n 3.0? », lu le 3 décembre 2026",
+      "url": "https://support.n8n.io/article/how-do-i-prepare-for-n-8-n-3-0",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation n8n, « Install with Docker », lu le 3 décembre 2026",
+      "url": "https://docs.n8n.io/hosting/installation/docker/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Forum n8n, « Announcing n8n version 3.0 » (23 octobre 2026), lu le 3 décembre 2026",
+      "url": "https://community.n8n.io/t/announcing-n8n-version-3-0/324016",
+      "type": "enterprise",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "name": "GitHub n8n-io/n8n, version n8n@3.4.1 (26 novembre 2026), lu le 3 décembre 2026",
+      "url": "https://github.com/n8n-io/n8n/releases/tag/n8n%403.4.1",
+      "type": "enterprise",
+      "publishedAt": "2026-11-26"
+    }
+  ],
+  "relatedCases": [],
+  "relatedPosts": [
+    "n8n-self-healing-workflows",
+    "workflow-erreur-n8n-ia",
+    "n8n-c-est-quoi"
+  ],
+  "slug": "n8n-3-stable-migration",
+  "faq_fr": [
+    {
+      "q": "n8n 3 est-il sorti en version stable ?",
+      "a": "Oui. n8n 3.4.1 est la première version stable de la branche 3, et la 3 est la version par défaut sur n8n Cloud, Docker Hub et GitHub depuis le 1er décembre 2026, selon l'annonce d'n8n du 2 décembre. La bêta 3.0.0 était sortie le 27 octobre 2026."
+    },
+    {
+      "q": "Faut-il migrer vers n8n 3 tout de suite ?",
+      "a": "Non. La branche 2.x reçoit les correctifs de sécurité et de bugs critiques jusqu'au 1er décembre 2027 au moins. Les nouvelles fonctions n'arrivent plus qu'en 3.x, donc mieux vaut planifier la migration dans l'année, après avoir traité le rapport de migration sur une copie de l'instance."
+    },
+    {
+      "q": "n8n Cloud passe-t-il automatiquement en version 3 ?",
+      "a": "Non. n8n Cloud reste dans votre version majeure et vous choisissez quand passer en 3. En auto-hébergé, les étiquettes Docker latest et stable pointent vers la 3 depuis le 1er décembre 2026 : une instance qui se met à jour seule sur ces étiquettes a pu basculer sans décision."
+    },
+    {
+      "q": "Peut-on revenir de n8n 3 à n8n 2 ?",
+      "a": "Pas directement. n8n indique que le passage en 3.x est à sens unique : revenir en 2.x suppose de restaurer une sauvegarde faite avant la mise à jour, et de perdre ce qui a tourné depuis. D'où la sauvegarde complète et le test sur une instance de copie avant la production."
+    },
+    {
+      "q": "Quels nœuds disparaissent dans n8n 3 ?",
+      "a": "Notamment Function, Function Item, Item Lists, Cron, Interval, l'ancien nœud OpenAI, OpenAI Assistant, la version 1 de l'AI Agent et AI Transform. La plupart ont un remplaçant (Code, Schedule Trigger, nœud OpenAI actuel). Un workflow publié qui contient un nœud retiré ne s'active plus au démarrage de la 3."
+    },
+    {
+      "q": "Où trouver le rapport de migration de n8n ?",
+      "a": "Dans Settings, Migration Report, à partir de la version 2.39. n8n conseille de passer d'abord à la dernière 2.x. Le rapport classe les problèmes par niveau d'impact et propose pour certains une migration automatique, enregistrée comme nouvelle version du workflow à vérifier avant publication."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is n8n 3 out as a stable release?",
+      "a": "Yes. n8n 3.4.1 is the first stable release of the 3 branch, and 3 has been the default on n8n Cloud, Docker Hub and GitHub since 1 December 2026, according to n8n's announcement of 2 December."
+    },
+    {
+      "q": "Should I migrate to n8n 3 right away?",
+      "a": "No. The 2.x branch gets security and critical bug fixes until at least 1 December 2027. New features ship on 3.x only, so plan the migration within the year, after working through the migration report on a copy of the instance."
+    },
+    {
+      "q": "Does n8n Cloud move to version 3 automatically?",
+      "a": "No. Cloud stays on your major version until you choose. Self-hosted, the latest and stable Docker tags point to 3 since 1 December 2026, so an instance that auto-updates on those tags may have switched."
+    },
+    {
+      "q": "Can I roll back from n8n 3 to n8n 2?",
+      "a": "Not directly. n8n says the move is one way: going back means restoring a backup taken before the upgrade."
+    },
+    {
+      "q": "Which nodes are removed in n8n 3?",
+      "a": "Among others Function, Function Item, Item Lists, Cron, Interval, the legacy OpenAI node, OpenAI Assistant, AI Agent version 1 and AI Transform. Most have a replacement. A published workflow with a removed node no longer activates on 3."
+    },
+    {
+      "q": "Where is the n8n migration report?",
+      "a": "In Settings, Migration Report, from version 2.39. n8n advises moving to the latest 2.x first."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "essentiel",
+      "text": "Ce qu'n8n a changé le 1er décembre 2026"
+    },
+    {
+      "depth": 2,
+      "slug": "deja-migre",
+      "text": "Votre instance a peut-être déjà basculé"
+    },
+    {
+      "depth": 2,
+      "slug": "ce-qui-casse",
+      "text": "Ce qui casse le plus souvent dans une PME"
+    },
+    {
+      "depth": 2,
+      "slug": "rapport",
+      "text": "Le rapport de migration fait l'essentiel de l'inventaire"
+    },
+    {
+      "depth": 2,
+      "slug": "avis",
+      "text": "Migrer maintenant ou attendre : mon avis par situation"
+    },
+    {
+      "depth": 2,
+      "slug": "marche",
+      "text": "La marche à suivre, dans l'ordre"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"essentiel\">Ce qu'n8n a changé le 1er décembre 2026</h2>\n<p>n8n 3 est la version stable d'n8n depuis le 1er décembre 2026 : la 3.4.1 est la première version stable de la branche 3 (les versions 3 précédentes étaient des bêtas), et c'est désormais la version proposée par défaut sur n8n Cloud, sur Docker Hub et sur GitHub, <a href=\"https://blog.n8n.io/n8n-v3-is-here/\" rel=\"noopener noreferrer\" target=\"_blank\">selon l'annonce d'n8n du 2 décembre</a>. La branche 2.x passe en maintenance : correctifs de sécurité et de bugs critiques jusqu'au 1er décembre 2027 au moins, et plus aucune nouvelle fonction. Vous n'êtes pas obligé de migrer aujourd'hui. En revanche, si votre n8n auto-hébergé se met à jour tout seul, il a peut-être déjà migré sans vous.</p>\n<p>n8n 3 n'apporte pas de grande nouveauté visible. C'est une version de ménage : n8n y a regroupé les changements qui cassent la compatibilité (nœuds anciens retirés, réglages de sécurité plus stricts, installation par Docker obligatoire). Le passage de la 2.x à la 3.x est à sens unique : on ne redescend pas, on restaure une sauvegarde. Si vous débutez avec l'outil, <a href=\"/blog/n8n-c-est-quoi\">n8n, c'est quoi</a> pose les bases ; si vous cherchez quoi automatiser ensuite, notre <a href=\"/ressources/guides/taches-a-automatiser-pme\">guide pour choisir les tâches à automatiser</a> part de vos processus, pas de l'outil.</p>\n<table>\n<thead><tr><th>Branche</th><th>Statut depuis le 1er décembre 2026</th><th>Support annoncé par n8n</th></tr></thead>\n<tbody>\n<tr><td>3.x</td><td>Stable, seule à recevoir les nouvelles fonctions</td><td>Date de fin non annoncée</td></tr>\n<tr><td>2.x</td><td>Maintenance : sécurité et bugs critiques</td><td>Jusqu'au 1er décembre 2027 au moins</td></tr>\n<tr><td>1.x</td><td>Fin de support</td><td>31 janvier 2027, un mois plus tard que la date annoncée en octobre</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"deja-migre\">Votre instance a peut-être déjà basculé</h2>\n<p>C'est le point que je vérifierais en premier, avant toute réflexion sur la migration. Sur n8n Cloud, rien ne bouge seul : l'hébergement d'n8n reste dans votre version majeure et c'est vous qui choisissez de passer en 3. En auto-hébergé, c'est l'inverse. n8n écrit que les étiquettes Docker <code>latest</code> et <code>stable</code> pointent maintenant vers la 3. Or la commande d'installation de sa propre <a href=\"https://docs.n8n.io/hosting/installation/docker/\" rel=\"noopener noreferrer\" target=\"_blank\">documentation Docker</a> n'indique aucune version : elle tire <code>latest</code>. Un serveur installé ainsi, puis mis à jour automatiquement (tâche planifiée, outil de mise à jour des conteneurs, script du prestataire), est passé en 3 au premier redémarrage après le 1er décembre.</p>\n<p>Ce passage ne fait pas toujours de bruit. D'après la <a href=\"https://docs.n8n.io/changelog/v30-breaking-changes\" rel=\"noopener noreferrer\" target=\"_blank\">liste des changements de la 3.0</a>, un workflow publié qui contient un nœud retiré ne s'active pas au démarrage : son déclencheur cesse de partir. Une relance planifiée sur un vieux nœud Cron ne plante pas, elle ne tourne plus. Personne ne reçoit d'erreur, puisqu'il n'y a pas d'exécution.</p>\n<p>Le contrôle se fait depuis l'interface d'n8n, sans toucher au serveur :</p>\n<ol>\n<li>Ouvrez Settings, Personal, et lisez le numéro de version en bas de la barre latérale gauche, comme l'indique <a href=\"https://support.n8n.io/article/how-do-i-prepare-for-n-8-n-3-0\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'n8n</a>.</li>\n<li>S'il commence par 3 alors que personne n'a décidé de migrer, ouvrez la liste des workflows publiés et repérez ceux qui ne sont plus actifs.</li>\n<li>Dans l'historique des exécutions, comparez les jours qui précèdent et qui suivent la mise à jour pour vos workflows planifiés : un workflow quotidien sans exécution depuis la mise à jour est le symptôme.</li>\n<li>S'il commence par 2, demandez à la personne qui gère le serveur quelle étiquette d'image est utilisée. Si c'est <code>latest</code> ou <code>stable</code>, faites-la remplacer par un numéro de version 2.x précis, comme n8n le recommande, jusqu'à ce que la migration soit préparée.</li>\n</ol>\n<p>Si l'instance a déjà basculé et que des workflows se sont arrêtés, ne cherchez pas à revenir en arrière en changeant l'image : n8n précise qu'il n'existe pas de retour de la 3 vers la 2 autrement qu'en restaurant une sauvegarde, et vous perdriez ce qui a tourné depuis. Réparez les workflows en 3, à partir du rapport de migration décrit plus bas, puis rattrapez à la main ce qui n'est pas parti.</p>\n\n<h2 id=\"ce-qui-casse\">Ce qui casse le plus souvent dans une PME</h2>\n<p>La liste complète compte plusieurs dizaines de lignes, dont beaucoup ne touchent que des réglages de serveur. Pour des workflows de gestion (relances, synchronisations CRM, tri d'e-mails, appels à un modèle d'IA), ce sont celles-ci qui comptent :</p>\n<table>\n<thead><tr><th>Changement de la 3</th><th>Ce que vous voyez</th><th>Remplacement indiqué par n8n</th></tr></thead>\n<tbody>\n<tr><td>Nœuds Cron et Interval retirés</td><td>Le workflow publié ne s'active plus, la planification s'arrête</td><td>Schedule Trigger</td></tr>\n<tr><td>Nœuds Function, Function Item et Item Lists retirés</td><td>Les exécutions échouent</td><td>Code, ou Split Out, Aggregate, Sort selon l'usage</td></tr>\n<tr><td>Ancien nœud OpenAI, OpenAI Assistant et OpenAI Model retirés</td><td>Les exécutions échouent</td><td>Le nœud OpenAI actuel, qui reste</td></tr>\n<tr><td>Nœud AI Agent en version 1 et ses anciens modes retirés</td><td>Les exécutions échouent, sans migration automatique</td><td>AI Agent récent en mode Tools Agent, à reconfigurer et retester</td></tr>\n<tr><td>AI Transform</td><td>Le nœud ne peut plus tourner</td><td>Code, à migrer depuis le rapport avant la mise à jour</td></tr>\n<tr><td>Délai d'une tâche du nœud Code ramené de 5 minutes à 1 minute</td><td>Les traitements longs s'arrêtent en erreur</td><td>Réglage explicite du délai par la personne qui gère le serveur</td></tr>\n<tr><td>Slack Trigger sans secret de signature</td><td>Le workflow ne s'active plus</td><td>Ajouter le secret de signature à l'identifiant Slack</td></tr>\n<tr><td>Gmail Trigger ancien (avant 1.4)</td><td>Brouillons ignorés, e-mails envoyés ou programmés qui ne déclenchent plus</td><td>Activer le filtre des brouillons, ou planifier une lecture Gmail</td></tr>\n<tr><td>Installation par npm ou npx</td><td>Plus prise en charge</td><td>Passage à Docker avant la mise à jour</td></tr>\n</tbody>\n</table>\n<p>L'AI Agent en version 1 est la ligne qui demandera du travail : n8n n'a pas de migration automatique, car les anciennes options ne se transposent pas toutes. Si vos agents ont été montés sur une ancienne version du nœud, attendez-vous à les reprendre. Le délai d'une minute du nœud Code (le nœud où l'on écrit du JavaScript) touche les workflows qui transforment de gros volumes ou attendent une réponse d'API dans du code : demandez à la personne qui a construit vos workflows lesquels sont concernés.</p>\n\n<h2 id=\"rapport\">Le rapport de migration fait l'essentiel de l'inventaire</h2>\n<p>Le rapport de migration d'n8n est un écran qui liste, avant la mise à jour, les workflows et les réglages de l'instance que la 3 va toucher. Il se trouve dans Settings, Migration Report, à partir de la version 2.39 ; n8n conseille de passer d'abord à la dernière 2.x, qui en a la version la plus récente. Selon la <a href=\"https://docs.n8n.io/changelog/v30-migration-tool\" rel=\"noopener noreferrer\" target=\"_blank\">documentation du rapport</a>, chaque problème porte un niveau d'impact, du plus grave au plus bénin : mise à jour bloquée, exécutions qui échoueront, exécutions qui pourraient échouer, comportement modifié, fonction retirée.</p>\n<p>Pour une partie des cas, un bouton Migrate réécrit les nœuds concernés, par exemple un Cron remplacé par un Schedule Trigger. Le résultat est enregistré comme une nouvelle version du workflow, que vous publiez ou non. Les administrateurs voient tous les workflows et l'onglet des réglages de l'instance ; les autres utilisateurs ne voient que les workflows qu'ils peuvent modifier. Dans <a href=\"https://blog.n8n.io/n8n-v3-is-here/\" rel=\"noopener noreferrer\" target=\"_blank\">son annonce du 2 décembre</a>, n8n indique aussi que son serveur MCP peut lire le rapport et migrer des workflows depuis Claude ou ChatGPT, à condition d'avoir activé l'accès MCP sur chaque workflow.</p>\n<p>Je ne laisserais pas un assistant migrer seul des workflows qui envoient des e-mails à des clients ou écrivent dans une comptabilité. La migration automatique ne change que les nœuds : n8n lui-même demande de vérifier que la sortie reste celle attendue. Un rapport vide ne dit pas non plus que tout ira bien : n8n renvoie dans ce cas à la liste des changements pour ce que l'outil ne détecte pas.</p>\n\n<h2 id=\"avis\">Migrer maintenant ou attendre : mon avis par situation</h2>\n<table>\n<thead><tr><th>Votre situation</th><th>Ce que je ferais</th></tr></thead>\n<tbody>\n<tr><td>n8n Cloud, en 2.x</td><td>Rien d'urgent. Ouvrir le rapport ce mois-ci pour mesurer le travail, migrer au premier trimestre 2027.</td></tr>\n<tr><td>Auto-hébergé, image en <code>latest</code> ou <code>stable</code>, encore en 2.x</td><td>Figer une version 2.x aujourd'hui, puis préparer la migration à froid.</td></tr>\n<tr><td>Auto-hébergé, déjà passé en 3 sans le décider</td><td>Contrôler les workflows inactifs et les exécutions manquantes, réparer en 3, rattraper ce qui n'est pas parti.</td></tr>\n<tr><td>Agents IA construits avec l'AI Agent en version 1</td><td>Planifier leur reprise maintenant : c'est le poste le plus long, et il n'est pas automatique.</td></tr>\n<tr><td>Encore en 1.x</td><td>Passer en 2.x avant le 31 janvier 2027 : il n'y a pas de chemin direct vers la 3.</td></tr>\n<tr><td>Installation par npm</td><td>Passer à Docker d'abord ; c'est le chantier qui conditionne tout le reste.</td></tr>\n</tbody>\n</table>\n<p>Ne pas migrer tout de suite est un choix défendable : la 2.x reste corrigée pendant un an. Le risque est d'attendre l'automne 2027 et de découvrir alors que les nouveautés des douze derniers mois, comme <a href=\"/blog/n8n-self-healing-workflows\">l'auto-réparation des workflows</a>, demandent une version que vous n'avez pas. Je viserais une migration au premier trimestre, sur une copie de l'instance, quand personne n'attend une clôture comptable.</p>\n\n<h2 id=\"marche\">La marche à suivre, dans l'ordre</h2>\n<ol>\n<li>Figez la version de l'image Docker si elle suit <code>latest</code> ou <code>stable</code>.</li>\n<li>Passez à la dernière 2.x et ouvrez le rapport de migration. Traitez d'abord « mise à jour bloquée » et « exécutions qui échoueront ».</li>\n<li>Pour chaque workflow signalé, migrez depuis le rapport ou corrigez à la main, puis testez sur une copie, avec des données de test.</li>\n<li>Faites une sauvegarde complète : base de données et dossier de données d'n8n, et notez où se trouve la clé de chiffrement des identifiants.</li>\n<li>Mettez à jour une instance de test d'abord, puis la production, à une heure creuse.</li>\n<li>Le lendemain, comparez les exécutions de chaque workflow planifié à celles de la veille de la mise à jour. Gardez votre <a href=\"/blog/workflow-erreur-n8n-ia\">workflow d'erreur</a> et ses alertes actifs pendant toute l'opération.</li>\n</ol>\n<p>À éviter : migrer la production directement « parce que le rapport est vert », profiter de la mise à jour pour changer d'hébergement en même temps, et lancer l'opération sans savoir qui détient la clé de chiffrement. Pour l'hébergement lui-même, notre <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">guide n8n auto-hébergé et RGPD</a> détaille ce qu'il faut garder sous la main.</p>\n<p>Une montée de version majeure est le moment où l'on découvre qui a construit quoi, et où. Si vos workflows n8n ont été montés par plusieurs personnes au fil des ans, c'est ce que nous reprenons dans notre <a href=\"/services/automatisation-n8n\">accompagnement n8n</a> : inventaire, reprise des nœuds retirés, tests, puis mise à jour. L'<a href=\"/audit-ia-pme\">audit gratuit</a> part de votre instance réelle.</p>\n",
+      "html_en": "<h2 id=\"essentiel\">What n8n changed on 1 December 2026</h2>\n<p>n8n 3 has been n8n's stable version since 1 December 2026: 3.4.1 is the first stable release of the 3 branch (earlier 3 releases were betas), and it is now the default version on n8n Cloud, Docker Hub and GitHub, <a href=\"https://blog.n8n.io/n8n-v3-is-here/\" rel=\"noopener noreferrer\" target=\"_blank\">according to n8n's announcement of 2 December</a>. The 2.x branch moves to maintenance: security and critical bug fixes until at least 1 December 2027, and no new features. You do not have to migrate today. But if your self-hosted n8n updates itself, it may already have migrated without you.</p>\n<p>n8n 3 brings no big visible feature. It is a clean-up release that groups the breaking changes (legacy nodes removed, stricter security defaults, Docker required for self-hosting). Moving from 2.x to 3.x is one way: you do not downgrade, you restore a backup. New to the tool? Start with <a href=\"/blog/n8n-c-est-quoi\">what is n8n</a>; to decide what to automate next, our <a href=\"/ressources/guides/taches-a-automatiser-pme\">guide to choosing tasks to automate</a> starts from your processes.</p>\n<table>\n<thead><tr><th>Branch</th><th>Status since 1 December 2026</th><th>Support announced by n8n</th></tr></thead>\n<tbody>\n<tr><td>3.x</td><td>Stable, the only branch getting new features</td><td>End date not announced</td></tr>\n<tr><td>2.x</td><td>Maintenance: security and critical bugs</td><td>Until at least 1 December 2027</td></tr>\n<tr><td>1.x</td><td>End of support</td><td>31 January 2027 (pushed back one month)</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"deja-migre\">Your instance may already have switched</h2>\n<p>This is what I would check first. On n8n Cloud nothing moves on its own: you stay on your major version and choose when to go to 3. Self-hosted, it is the opposite. n8n says the Docker tags <code>latest</code> and <code>stable</code> now point to 3, and the install command in its own <a href=\"https://docs.n8n.io/hosting/installation/docker/\" rel=\"noopener noreferrer\" target=\"_blank\">Docker documentation</a> sets no version, so it pulls <code>latest</code>. A server installed that way and updated automatically moved to 3 at its first restart after 1 December.</p>\n<p>That switch is not always noisy. Per the <a href=\"https://docs.n8n.io/changelog/v30-breaking-changes\" rel=\"noopener noreferrer\" target=\"_blank\">3.0 breaking changes</a>, a published workflow containing a removed node does not activate at startup: its trigger stops firing. A scheduled follow-up built on an old Cron node does not crash, it simply stops running, and nobody gets an error because there is no execution.</p>\n<ol>\n<li>Open Settings, Personal, and read the version number at the bottom of the left sidebar, as <a href=\"https://support.n8n.io/article/how-do-i-prepare-for-n-8-n-3-0\" rel=\"noopener noreferrer\" target=\"_blank\">n8n's help center</a> describes.</li>\n<li>If it starts with 3 and nobody decided to migrate, list your published workflows and spot the inactive ones.</li>\n<li>In the execution history, compare the days before and after the update for scheduled workflows.</li>\n<li>If it starts with 2, ask who runs the server which image tag is used, and pin a precise 2.x version if it is <code>latest</code> or <code>stable</code>.</li>\n</ol>\n<p>If the instance already switched, do not try to go back by changing the image: n8n says there is no path from 3 to 2 other than restoring a backup. Fix the workflows on 3 using the migration report, then catch up by hand on what did not run.</p>\n\n<h2 id=\"ce-qui-casse\">What breaks most often in an SME</h2>\n<table>\n<thead><tr><th>Change in 3</th><th>What you see</th><th>Replacement given by n8n</th></tr></thead>\n<tbody>\n<tr><td>Cron and Interval nodes removed</td><td>Published workflow no longer activates</td><td>Schedule Trigger</td></tr>\n<tr><td>Function, Function Item, Item Lists removed</td><td>Executions fail</td><td>Code, or Split Out, Aggregate, Sort</td></tr>\n<tr><td>Legacy OpenAI, OpenAI Assistant and OpenAI Model nodes removed</td><td>Executions fail</td><td>The current OpenAI node</td></tr>\n<tr><td>AI Agent version 1 and its old modes removed</td><td>Executions fail, no automatic migration</td><td>Recent AI Agent in Tools Agent mode, reconfigured and retested</td></tr>\n<tr><td>AI Transform</td><td>Node can no longer run</td><td>Code, migrated from the report before upgrading</td></tr>\n<tr><td>Code node task timeout cut from 5 minutes to 1</td><td>Long jobs stop with an error</td><td>Explicit timeout set on the server</td></tr>\n<tr><td>Slack Trigger without signing secret</td><td>Workflow no longer activates</td><td>Add the signing secret to the Slack credential</td></tr>\n<tr><td>Old Gmail Trigger (before 1.4)</td><td>Drafts ignored, sent or scheduled emails no longer trigger</td><td>Turn on the drafts filter, or schedule a Gmail read</td></tr>\n<tr><td>npm or npx install</td><td>No longer supported</td><td>Move to Docker before upgrading</td></tr>\n</tbody>\n</table>\n<p>AI Agent version 1 is the line that will take work: there is no automatic migration. The one-minute Code timeout hits the older workflows that process large volumes in code, often the ones whose author has left.</p>\n\n<h2 id=\"rapport\">The migration report does most of the inventory</h2>\n<p>n8n's migration report lists, before the upgrade, the workflows and instance settings that 3 will affect. It lives in Settings, Migration Report, from version 2.39; n8n advises moving to the latest 2.x first. Per the <a href=\"https://docs.n8n.io/changelog/v30-migration-tool\" rel=\"noopener noreferrer\" target=\"_blank\">report documentation</a>, each issue carries an impact level: upgrade blocked, executions will fail, executions might fail, behavior changes, capability removed. For some issues a Migrate button rewrites the nodes and saves a new workflow version. Since 2 December, n8n's MCP server can also read the report and migrate workflows from Claude or ChatGPT, once MCP access is enabled per workflow.</p>\n<p>I would not let an assistant migrate alone workflows that email customers or write to accounting: the automatic migration changes nodes only, and n8n itself asks you to check the output. An empty report does not mean all is well either.</p>\n\n<h2 id=\"avis\">Migrate now or wait: my take by situation</h2>\n<table>\n<thead><tr><th>Your situation</th><th>What I would do</th></tr></thead>\n<tbody>\n<tr><td>n8n Cloud, on 2.x</td><td>Nothing urgent. Open the report this month, migrate in Q1 2027.</td></tr>\n<tr><td>Self-hosted, image on <code>latest</code> or <code>stable</code>, still on 2.x</td><td>Pin a 2.x version today, then prepare the migration calmly.</td></tr>\n<tr><td>Self-hosted, already on 3 without deciding it</td><td>Check inactive workflows and missing executions, fix on 3, catch up.</td></tr>\n<tr><td>AI agents built on AI Agent version 1</td><td>Plan their rework now: it is the longest item and not automatic.</td></tr>\n<tr><td>Still on 1.x</td><td>Move to 2.x before 31 January 2027: there is no direct path to 3.</td></tr>\n<tr><td>npm install</td><td>Move to Docker first.</td></tr>\n</tbody>\n</table>\n<p>Not migrating right away is defensible: 2.x stays patched for a year. The risk is waiting until autumn 2027 and finding that a year of new features, such as <a href=\"/blog/n8n-self-healing-workflows\">self-healing workflows</a>, need a version you do not have.</p>\n\n<h2 id=\"marche\">The steps, in order</h2>\n<ol>\n<li>Pin the Docker image version if it follows <code>latest</code> or <code>stable</code>.</li>\n<li>Move to the latest 2.x, open the migration report, handle blocking and failing issues first.</li>\n<li>Migrate or fix each flagged workflow, then test on a copy with test data.</li>\n<li>Take a full backup of the database and n8n data folder, and note where the credentials encryption key lives.</li>\n<li>Upgrade a test instance first, then production, at a quiet time.</li>\n<li>The next day, compare executions of each scheduled workflow with the day before the upgrade, and keep your <a href=\"/blog/workflow-erreur-n8n-ia\">error workflow</a> active throughout.</li>\n</ol>\n<p>A major upgrade is when you find out who built what. If your n8n workflows were built by several people over the years, that is what our <a href=\"/services/automatisation-n8n\">n8n support</a> takes over: inventory, rework of removed nodes, tests, then upgrade. The <a href=\"/audit-ia-pme\">free audit</a> starts from your real instance. For hosting, see our <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">self-hosted n8n and GDPR guide</a>.</p>\n"
+    }
+  ],
+  "lead_magnet": "grille-taches-a-automatiser"
+}

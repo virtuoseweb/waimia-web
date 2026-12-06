@@ -138,8 +138,9 @@ interface PageDef {
 
 const PAGES: Record<string, PageDef> = {
   // ── Automatisation ──
-  '/blog/automatisation-processus-metiers-pme': { label_fr: 'Automatisation des processus métiers : par où commencer', label_en: 'Business process automation: where to start', kind: 'article', topics: ['automatisation', 'conseil'] },
+  '/blog/automatisation-processus-metiers-pme': { label_fr: 'Automatisation IA en entreprise : processus et outils', label_en: 'AI automation in business: processes and tools', kind: 'article', topics: ['automatisation', 'conseil'] },
   '/services/systemes-operationnels-ia': { label_fr: "Agence d'automatisation IA", label_en: 'AI automation agency', kind: 'service', topics: ['automatisation', 'agents'] },
+  '/blog/n8n-3-stable-migration': { label_fr: 'n8n 3 stable : migrer ou rester en 2.x', label_en: 'n8n 3 stable: migrate or stay on 2.x', kind: 'article', topics: ['automatisation'] },
   '/blog/n8n-self-healing-workflows': { label_fr: 'n8n self-healing : quand activer l\'auto-réparation', label_en: 'n8n self-healing: when to turn on auto-repair', kind: 'article', topics: ['automatisation', 'agents'] },
   '/services/automatisations': { label_fr: 'Automatisation des processus', label_en: 'Process automation', kind: 'service', topics: ['automatisation'] },
   '/services/automatisation-n8n': { label_fr: 'Agence n8n', label_en: 'n8n agency', kind: 'service', topics: ['automatisation'] },
@@ -150,6 +151,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/n8n-c-est-quoi': { label_fr: "n8n, c'est quoi", label_en: 'What is n8n', kind: 'article', topics: ['automatisation'] },
   '/blog/avis-n8n-vs-zapier-2026': { label_fr: 'n8n ou Zapier : notre avis', label_en: 'n8n vs Zapier: our take', kind: 'article', topics: ['automatisation'] },
   '/blog/workflow-erreur-n8n-ia': { label_fr: "Workflow d'erreur n8n pour les appels IA", label_en: 'n8n error workflow for AI calls', kind: 'article', topics: ['automatisation', 'agents'] },
+  '/blog/make-gestion-erreurs-ia': { label_fr: "Gestion des erreurs Make pour les appels IA", label_en: 'Make error handling for AI calls', kind: 'article', topics: ['automatisation', 'agents'] },
   '/blog/plafond-depense-api-ia': { label_fr: "Plafonner la dépense d'une API d'IA", label_en: 'Capping AI API spend', kind: 'article', topics: ['automatisation', 'agents'] },
   '/blog/cles-api-automatisation-securite-pme': { label_fr: 'Clés API dans n8n et Make : les sécuriser', label_en: 'Securing API keys in n8n and Make', kind: 'article', topics: ['automatisation', 'conformite'] },
   '/cas-usages/standardiser-processus': { label_fr: "Automatiser l'administratif", label_en: 'Standardise processes', kind: 'cas-usage', topics: ['automatisation'] },
@@ -204,6 +206,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/fusionner-chatgpt-personnel-business': { label_fr: 'Fusionner un ChatGPT personnel dans Business', label_en: 'Merging a personal ChatGPT into Business', kind: 'article', topics: ['claude', 'conformite'] },
   '/ressources/guides/chatgpt': { label_fr: 'ChatGPT : le guide complet', label_en: 'ChatGPT: the complete guide', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/mistral-ai': { label_fr: 'Mistral AI et Le Chat : le guide', label_en: 'Mistral AI and Le Chat: the guide', kind: 'guide', topics: ['claude', 'conformite'] },
+  '/blog/gems-gemini-competences-workspace': { label_fr: 'Gems Gemini remplacés par les compétences sur Workspace', label_en: 'Gemini Gems replaced by skills on Workspace', kind: 'article', topics: ['claude', 'conformite'] },
   '/ressources/guides/gemini': { label_fr: 'Gemini de Google : le guide complet', label_en: "Google's Gemini: the complete guide", kind: 'guide', topics: ['claude'] },
   '/ressources/guides/deepseek': { label_fr: 'DeepSeek : le guide et vos données', label_en: 'DeepSeek: the guide and your data', kind: 'guide', topics: ['claude', 'conformite'] },
   '/ressources/guides/grok': { label_fr: 'Grok de xAI : le guide complet', label_en: "xAI's Grok: the complete guide", kind: 'guide', topics: ['claude'] },
@@ -240,6 +243,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/claude-fable-5-2-mythos-5-2': { label_fr: 'Claude Fable 5.2 et Mythos 5.2 : ce qui change en PME', label_en: 'Claude Fable 5.2 and Mythos 5.2: what changes for an SMB', kind: 'article', topics: ['claude', 'conseil'] },
   '/ressources/guides/quel-modele-claude-choisir': { label_fr: 'Quel modèle Claude choisir : Opus, Sonnet ou Haiku', label_en: 'Which Claude model to choose: Opus, Sonnet or Haiku', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/claude-managed-agents': { label_fr: 'Claude Managed Agents : prix, limites et données', label_en: 'Claude Managed Agents: pricing, limits and data', kind: 'guide', topics: ['claude', 'agents'] },
+  '/blog/claude-managed-agents-amazon-bedrock': { label_fr: 'Claude Managed Agents sur Amazon Bedrock : données et limites', label_en: 'Claude Managed Agents on Amazon Bedrock: data and limits', kind: 'article', topics: ['claude', 'agents', 'conformite'] },
   '/ressources/guides/claude-tpe': { label_fr: 'Claude pour une TPE : abonnement et premiers usages', label_en: 'Claude for a very small business: plan and first uses', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/claude-in-chrome-entreprise': { label_fr: 'Claude in Chrome en entreprise : installer et encadrer', label_en: 'Claude in Chrome for business: install and govern', kind: 'guide', topics: ['claude', 'conformite'] },
   '/ressources/guides/prompt-engineering-pme': { label_fr: 'Prompt engineering en PME : méthode et gabarits', label_en: 'Prompt engineering for SMBs: method and templates', kind: 'guide', topics: ['formation', 'claude'] },
@@ -376,6 +380,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/formation-ia-marketing-pme': { label_fr: 'Formation IA marketing en PME', label_en: 'AI marketing training for SMBs', kind: 'article', topics: ['formation', 'acquisition'] },
   '/blog/agent-ia-24-7-pme': { label_fr: 'Agent IA 24/7 en PME : ce qui reste humain', label_en: '24/7 AI agent for SMBs: what stays human', kind: 'article', topics: ['agents', 'automatisation'] },
   '/ressources/guides/cahier-des-charges-site-internet': { label_fr: 'Cahier des charges de site internet : le guide', label_en: 'Website specification: the guide', kind: 'guide', topics: ['web'] },
+  '/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia': { label_fr: 'Cloud souverain français pour l\'IA : Scaleway, OVHcloud, Outscale', label_en: 'French sovereign cloud for AI: Scaleway, OVHcloud, Outscale', kind: 'article', topics: ['conformite'] },
   '/blog/ia-auto-hebergee-open-webui-pme': { label_fr: 'IA auto-hébergée avec Open WebUI : pour quelle PME', label_en: 'Self-hosted AI with Open WebUI: for which SMB', kind: 'article', topics: ['conformite', 'claude'] },
   '/blog/audit-site-internet-pme': { label_fr: 'Audit de site internet : la grille avant refonte', label_en: 'Website audit: the grid before a redesign', kind: 'article', topics: ['web'] },
   '/blog/formation-ia-generative-pme': { label_fr: 'Formation IA générative : le programme à exiger', label_en: 'Generative AI training: the programme to ask for', kind: 'article', topics: ['formation', 'conformite'] },

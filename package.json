@@ -7,7 +7,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "prebuild": "node scripts/gen-section-aggregate.mjs && node scripts/gen-section-usage.mjs && node scripts/gen-section-instances.mjs && node scripts/gen-site-pages.mjs && node scripts/check-content-refs.mjs",
+    "prebuild": "node scripts/gen-section-aggregate.mjs && node scripts/gen-section-usage.mjs && node scripts/gen-section-instances.mjs && node scripts/gen-site-pages.mjs && node scripts/check-content-refs.mjs && node scripts/check-escaped-hrefs.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
@@ -37,6 +37,7 @@
     "check:page-schemas": "npx tsx scripts/check-page-schemas.mjs",
     "check:section-aggregate": "node scripts/check-section-aggregate.mjs",
     "check:content-refs": "node scripts/check-content-refs.mjs",
+    "check:escaped-hrefs": "node scripts/check-escaped-hrefs.mjs",
     "check:touchpoints": "node scripts/check-touchpoints.mjs",
     "check:internal-links": "node scripts/check-internal-links.mjs",
     "check:no-emdash": "node scripts/check-no-emdash.mjs",
