@@ -84,11 +84,19 @@ export const data: LeadMagnetPage = {
       q: 'Comment reçoit-on le pack ?',
       a: "Par e-mail, en deux pièces jointes : le ZIP des skills et le PDF du mode d'emploi. L'inscription à la lettre Waimia est facultative et séparée.",
     },
+    {
+      q: "Par quel skill commencer ?",
+      a: "Par l'un des deux skills prêts à servir, le compte rendu de réunion ou la fiche de poste : rien à compléter avant, et vous jugez vite la qualité du résultat. Les six autres attendent d'abord votre fichier : grille de prix, conditions de paiement, indicateurs, charte.",
+    },
+    {
+      q: "Un skill remplace-t-il une relecture ?",
+      a: "Non. Le skill de devis sort « hors grille » tout prix absent de votre grille et la fiche de poste écarte les critères discriminatoires, mais un brouillon reste un brouillon : devis et relances d'impayés se relisent avant envoi. Le mode d'emploi décrit trois essais de recette à passer avant de diffuser un skill à l'équipe.",
+    },
   ],
   faq_en: [
     {
       q: 'Which Claude plans do these skills work on?',
-      a: "On claude.ai, custom skills require code execution to be enabled; Anthropic's developer documentation lists Pro, Max, Team and Enterprise, and the help center also includes the free plan. In Claude Code, you just copy the folder into .claude/skills. Checked on 5 October 2026.",
+      a: "On claude.ai, custom skills require code execution to be enabled; Anthropic's developer documentation lists Pro, Max, Team and Enterprise, and the help center also includes the free plan. In Claude Code, you just copy the folder into .claude/skills.",
     },
     {
       q: 'Do I need to code to install or edit them?',
@@ -105,6 +113,14 @@ export const data: LeadMagnetPage = {
     {
       q: 'How do I receive the pack?',
       a: 'By email, as two attachments: the skills ZIP and the PDF guide. Signing up to the Waimia letter is optional and separate.',
+    },
+    {
+      q: "Which skill should I start with?",
+      a: "One of the two ready-to-use skills, minutes or job description: nothing to fill in first, and you judge the quality of the result quickly. The other six wait for your file first: price list, payment terms, KPIs, style guide.",
+    },
+    {
+      q: "Does a skill replace a review?",
+      a: "No. The quote skill flags any price missing from your list as off-list and the job description rules out discriminatory criteria, but a draft remains a draft: quotes and payment reminders are reviewed before sending. The guide describes three acceptance tests to run before rolling a skill out to the team.",
     },
   ],
   relatedPages: [

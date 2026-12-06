@@ -781,7 +781,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 431,
+    "count": 435,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -935,7 +935,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 161,
+    "count": 163,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",

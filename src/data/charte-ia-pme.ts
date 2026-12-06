@@ -6,8 +6,8 @@
 // reste affiché, y compris dans le PDF statique.
 //
 // Ce texte est un MODÈLE de règles internes, pas un avis juridique. Il ne cite aucun
-// fait sur un produit tiers. La seule référence réglementaire datée (article 4 du
-// règlement européen sur l'IA) est sourcée dans `sources`.
+// fait sur un produit tiers. Les références réglementaires (article 4 du
+// règlement européen sur l'IA) sont sourcées dans `charterSources`.
 
 export const charterVars = [
   { key: 'entreprise', label: "Nom de l'entreprise", placeholder: "Nom de l'entreprise" },
@@ -127,8 +127,13 @@ export const charterClosing =
 
 export const charterSources = [
   {
-    label: "Commission européenne, « Maîtrise de l'IA : questions et réponses » (article 4 du règlement (UE) 2024/1689, en application depuis le 2 février 2025)",
+    label: "Règlement (UE) 2026/1744 du 8 juillet 2026, article 1er, point 5 (nouvelle rédaction de l'article 4 du règlement (UE) 2024/1689)",
+    href: 'https://eur-lex.europa.eu/eli/reg/2026/1744/oj',
+    checked: 'lu le 6 décembre 2026',
+  },
+  {
+    label: "Commission européenne, « Maîtrise de l'IA : questions et réponses » (mise à jour le 26 novembre 2026)",
     href: 'https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers',
-    checked: 'vérifié le 4 octobre 2026',
+    checked: 'lue le 6 décembre 2026',
   },
 ];

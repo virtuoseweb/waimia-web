@@ -7318,19 +7318,51 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "tech-when-dual",
-        "label": "Logiciel du marché ou agent sur mesure : lequel choisir ?",
+        "type": "editorial-prose",
+        "label": "#10",
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#11",
+        "type": "editorial-table-block",
+        "label": "Ce que chaque outil affiche pour une facture fournisseur",
+        "variant": "editorial",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
         "label": "#12",
         "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Logiciel du marché ou agent sur mesure : lequel choisir ?",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#14",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#16",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Exemple : 150 factures par mois",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#18",
+        "background": "paper-2"
       },
       {
         "type": "lead-capture-band",

@@ -84,6 +84,14 @@ export const data: LeadMagnetPage = {
       q: 'Que devient mon adresse e-mail ?',
       a: "Elle sert à vous envoyer le PDF. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic.",
     },
+    {
+      q: "À partir de combien de personnes Team coûte-t-il plus que Enterprise ?",
+      a: "Le guide calcule ce seuil d'équilibre à partir des formules de l'extrait : Team se facture au siège, Enterprise au siège plus l'usage au tarif de l'API. Le résultat dépend de ce que vos équipes consomment, pas seulement de leur nombre. C'est pour cela que les trois budgets de 5, 15 et 40 personnes sont posés avec leurs hypothèses, que vous remplacez par les vôtres.",
+    },
+    {
+      q: "Le guide sert-il si nous passons uniquement par l'API ?",
+      a: "Peu. Il traite d'abord des abonnements Claude pour des équipes. Un seul chapitre couvre l'API, Bedrock et Vertex : résidence des données en Europe, intégration dans vos outils, traitements en lot, et les cas où l'API n'est pas la réponse. Si votre projet est un produit appelant l'API, ce chapitre et le plan à 90 jours sont les seuls utiles.",
+    },
   ],
   faq_en: [
     {
@@ -101,6 +109,14 @@ export const data: LeadMagnetPage = {
     {
       q: 'What happens to my email address?',
       a: 'It is used to send you the PDF. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click.',
+    },
+    {
+      q: "From how many people does Team cost more than Enterprise?",
+      a: "The guide works out this break-even from the formulas in the extract: Team is billed per seat, Enterprise per seat plus usage at API rates. The result depends on what your teams consume, not only on their number. That is why the three budgets for 5, 15 and 40 people are set out with their assumptions, which you replace with yours.",
+    },
+    {
+      q: "Is the guide useful if we only go through the API?",
+      a: "Barely. It deals first with Claude subscriptions for teams. A single chapter covers the API, Bedrock and Vertex: data residency in Europe, integration into your tools, batch processing, and the cases where the API is not the answer. If your project is a product calling the API, that chapter and the 90-day plan are the only useful parts.",
     },
   ],
   relatedPages: [
