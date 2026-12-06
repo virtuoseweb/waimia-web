@@ -117,6 +117,15 @@ h3 i {
   font-style: italic;
   font-weight: var(--fw-regular);
 }
+/* S96 (décision D32 de Simon, 3 décembre 2026) : l'accent `.acc` n'est plus jamais en italique.
+   Il reste en Instrument Serif romain (face normale chargée dans fonts.css), couleur conservée.
+   `!important` assumé et limité à cette seule propriété : une centaine de règles scopées
+   (`.x__h2 :global(i)`, `.sss__header h2 i`…) posent l'italique avec une spécificité plus forte ;
+   une règle unique ici évite autant d'overrides dispersés, et s'annule en une ligne. */
+i.acc,
+em.acc {
+  font-style: normal !important;
+}
 /* Exception signature HERO : le h1 du hero home reste en Instrument Serif (élément
    signature intouché par la directive typo). Le composant Hero.astro porte déjà sa
    propre règle scopée display ; ce filet global garantit la persistance de l'exception
