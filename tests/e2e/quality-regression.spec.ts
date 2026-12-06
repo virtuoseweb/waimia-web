@@ -15,8 +15,8 @@ test.describe.skip("Quality sweep · régressions verrouillées", () => {
   /* ───── 1. hreflang FR-only ne pointe pas vers un miroir EN inexistant (404) ─────
    * Les pages FR-only (tunnels de conversion, bienvenue/*) ne doivent PAS émettre
    * `hreflang="en-US"` : il pointerait vers une URL /en/... qui n'existe pas.
-   * Contrôle positif sur la home bilingue pour prouver que le test n'est pas vacue. */
-  test("hreflang · pages FR-only n'émettent pas en-US (anti-404)", async ({
+   * Depuis D27 (site monolingue FR) aucune page n'émet de hreflang. */
+  test("hreflang · aucune page testée n'émet de hreflang", async ({
     page,
   }) => {
     // /offres/<offre>/tunnel/<step> · segment /tunnel/ = FR-only (i18n.ts FR_ONLY_PATH_SEGMENTS)
@@ -24,22 +24,21 @@ test.describe.skip("Quality sweep · régressions verrouillées", () => {
     const tunnelHtml = await page.content();
     expect(
       tunnelHtml,
-      "tunnel FR-only ne doit pas émettre hreflang en-US (cible 404)",
-    ).not.toContain('hreflang="en-US"');
+      "le tunnel ne doit émettre aucun hreflang",
+    ).not.toContain("hreflang=");
 
     // /bienvenue/contact · thank-you FR-only (i18n.ts FR_ONLY_STATIC)
     await page.goto("/bienvenue/contact");
     const bienvenueHtml = await page.content();
     expect(
       bienvenueHtml,
-      "bienvenue/contact FR-only ne doit pas émettre hreflang en-US (cible 404)",
-    ).not.toContain('hreflang="en-US"');
+      "bienvenue/contact ne doit émettre aucun hreflang",
+    ).not.toContain("hreflang=");
 
-    // CONTRÔLE POSITIF · la home est bilingue → DOIT émettre au moins un hreflang.
-    // Garantit que l'assertion not.toContain ci-dessus n'est pas trivialement vraie.
+    // Site monolingue FR (D27) : la home n'émet plus aucun hreflang non plus.
     await page.goto("/");
     const homeHtml = await page.content();
-    expect(homeHtml, "home bilingue doit émettre des hreflang").toContain(
+    expect(homeHtml, "la home ne doit émettre aucun hreflang").not.toContain(
       "hreflang=",
     );
   });

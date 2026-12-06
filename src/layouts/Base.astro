@@ -214,11 +214,8 @@ if (meshDelegated && meshHandoff) meshHandoff.mesh = autoMesh;
       }}
     />
 
-    {/* Hreflang · site monolingue FR : la page est sa propre version fr-FR et x-default.
-        Aucun alternate en-US (le miroir /en n'existe pas). twitter:site n'est pas émis :
-        le compte déclaré dans site.config n'existe pas sur X (404 vérifié le 4 octobre 2026). */}
-    <link rel="alternate" hreflang={HREFLANG[lang]} href={canonicalUrl} />
-    <link rel="alternate" hreflang="x-default" href={canonicalUrl} />
+    {/* Aucun hreflang : site monolingue FR, la langue est portée par <html lang> (décision D27, 7 décembre 2026).
+        twitter:site n'est pas émis : le compte déclaré dans site.config n'existe pas sur X (404 vérifié le 4 octobre 2026). */}
     <link rel="alternate" type="application/rss+xml" title="Waimia · Blog" href="/rss.xml" />
     {hasMarkdownMirror && <link rel="alternate" type="text/markdown" href={markdownHref} />}
 

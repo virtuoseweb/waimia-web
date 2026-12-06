@@ -114,11 +114,8 @@ else {
 for (const p of publicPages) {
   const en = p.links.filter((l) => l.href === '/en' || l.href.startsWith('/en/'));
   if (en.length > 0) err('langue', `${p.pathname} lie ${en[0].href} (le miroir /en n'existe pas)`);
-  for (const a of p.alternates) {
-    if (!['fr-FR', 'x-default'].includes(a.hreflang)) err('langue', `${p.pathname} déclare un alternate ${a.hreflang}`);
-    else if (p.canonical && a.href !== p.canonical) err('langue', `${p.pathname} : alternate ${a.hreflang} (${a.href}) différent du canonical`);
-  }
-  if (!p.noindex && !p.alternates.some((a) => a.hreflang === 'x-default')) err('langue', `${p.pathname} sans x-default`);
+  // Site monolingue FR (décision D27) : aucun alternate hreflang, la langue vient de <html lang>.
+  for (const a of p.alternates) err('langue', `${p.pathname} déclare un alternate hreflang ${a.hreflang}`);
 }
 if (pages.some((p) => p.pathname === '/en' || p.pathname.startsWith('/en/'))) err('langue', 'des pages /en sont générées');
 

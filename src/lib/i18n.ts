@@ -37,7 +37,7 @@ export function alternateHref(pathname: string, currentLang: Lang): string {
  */
 export const HREFLANG: Record<Lang, string> = { fr: 'fr-FR', en: 'en-US' };
 
-// Pages statiques FR qui n'ont pas de miroir EN (→ pas de hreflang en-US à émettre).
+// Pages statiques FR qui n'ont pas de miroir EN (le miroir EN est coupé).
 const FR_ONLY_STATIC = new Set([
   // Refonte v7 2026-06-29 · hub /offres supprimé. Audit de maturité fusionné dans
   // /audit-ia-pme (dilution, 2026-07-14) : page top-level FR-only (pas de miroir /en).
@@ -81,7 +81,6 @@ const FR_ONLY_PREFIXES = [
 
 // Routes EN-only : pages servies uniquement sous /en/* sans miroir FR
 // (le FR a été redirigé ailleurs — cf astro.config redirects /ressources/cas → /cas-clients).
-// Empêche l'émission d'un hreflang="fr-FR" pointant vers une 404.
 const EN_ONLY_PREFIXES = [
   '/en/ressources/cas', // /en/ressources/cas + /en/ressources/cas/{plateau,halcyon,caserne,northbound,virtuoseos}
 ];
@@ -92,17 +91,16 @@ const FR_ONLY_PATH_SEGMENTS = ['/tunnel/'];
 
 /**
  * Retourne `true` si la page à `pathname` a un miroir anglais.
- * Utilisé pour n'émettre `hreflang="en-US"` que sur les pages effectivement traduites.
+ * Aucun hreflang n'est émis (D27) ; sert au switcher de langue (Header.astro).
  */
 export function hasBilingualMirror(pathname: string): boolean {
   // P0.2-I · lancement FR monolingue : le miroir /en n'est plus généré.
-  // On force `false` → plus de hreflang="en-US" émis (Base.astro) ni de
-  // switcher de langue (Header.astro) pointant vers un /en/* en 404.
+  // On force `false` → plus de switcher de langue (Header.astro) pointant vers un /en/* en 404.
   // Infra i18n conservée : retirer ce court-circuit pour réactiver l'EN
   // (la logique data-driven FR_ONLY/EN_ONLY ci-dessous reste valide).
   return false;
   /* eslint-disable no-unreachable */
-  // Pages EN-only (servies sous /en/* sans miroir FR) → pas de hreflang fr-FR (404).
+  // Pages EN-only (servies sous /en/* sans miroir FR) → pas de miroir FR.
   if (EN_ONLY_PREFIXES.some((p) => pathname.startsWith(p))) return false;
   if (FR_ONLY_STATIC.has(pathname)) return false;
   // Segments FR-only au milieu du chemin (ex. /offres/<offre>/tunnel/N).
