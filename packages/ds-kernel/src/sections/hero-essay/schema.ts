@@ -3,7 +3,7 @@
 // z vient d'astro:content (build Astro + pattern codegen). Imports partages reresolus.
 
 import { z } from 'zod';
-import { heroIllustrationSchema } from '../_shared/subschemas';
+import { ctaSchema, heroIllustrationSchema } from '../_shared/subschemas';
 
 export const schema = z.object({
   type: z.literal('hero-essay'),
@@ -24,4 +24,7 @@ export const schema = z.object({
   // Habillage editorial : illustration duotone en overlap, le h1 passe par-dessus.
   // Optionnel → rendu inchange sans ce champ (les articles texte-seul restent identiques).
   illustration: heroIllustrationSchema.optional(),
+  // CTA optionnel sous le lede (bouton dans l'en-tête, au-dessus de la ligne de flottaison).
+  // Absent : rendu inchangé.
+  cta: ctaSchema.optional(),
 });

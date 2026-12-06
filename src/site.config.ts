@@ -57,6 +57,15 @@ export const SITE = {
     username: 'simonberos',
     event: 'audit',
     namespace: 'audit',
+    /**
+     * Appel court de 15 minutes (gratuit, vérifié le 6 décembre 2026), proposé en tête des
+     * articles, guides et ressources. Autre compte que `username` ci-dessus : le `15min` de
+     * `simonberos` est PAYANT, ne jamais l'utiliser ici.
+     */
+    quick: {
+      username: 'simon-beros-eg1hc4',
+      event: '15min',
+    },
   },
 } as const;
 

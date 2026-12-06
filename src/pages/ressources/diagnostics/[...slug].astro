@@ -11,6 +11,7 @@ import SectionsRenderer from '../../../components/sections/SectionsRenderer.astr
 import MastheadBar from '../../../components/sections/MastheadBar.astro';
 import { buildArticle } from '../../../lib/seo/schema-builder';
 import { SITE } from '../../../site.config';
+import { withQuickCallHero } from '../../../lib/quick-call';
 
 export async function getStaticPaths() {
   // `maturite-ia` a sa route explicite (maturite-ia.astro : diagnostic interactif).
@@ -59,5 +60,5 @@ const pageLd = [articleLd];
       { label: title.split(' · ')[0] },
     ]}
   />
-  <SectionsRenderer sections={data.sections!} lang={lang} />
+  <SectionsRenderer sections={withQuickCallHero(data.sections!, { silo: data.category, override: { fr: data.callPromise_fr, en: data.callPromise_en } })} lang={lang} />
 </Base>
