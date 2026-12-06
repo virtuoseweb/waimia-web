@@ -155,6 +155,7 @@ Pages écartées (raison) :
 | P6, F3, P7 | P6 et F3 **en PR** [#279](https://github.com/virtuoseweb/waimia-web/pull/279) (check-internal-mesh : règles 21.6 et 7.5 en avertissements, 16 tests) ; P7 dans ce registre : `26-indexation-a-demander.md` (16 pages pour Simon, S88). Sans page cible : livrées dès la CI verte. |
 | A8, P2, R5, R7, S1, S5, S10, S101 | A8 **écartée** (R2 : 0 lien entrant cassé). **Bloquées** : R7, S5 (gabarit G8 dans page-recipes, #226) ; P2 (#232, #238, #256, #278) ; R5 (3 semaines, le 14/12) ; S10 (fin de phase 1, date à fixer par Simon) ; S101 (#273, #278, title figé au 27/12) ; S1 (export Ahrefs des concurrents à fournir). |
 | B2, R9 | B2 **en PR** [#280](https://github.com/virtuoseweb/waimia-web/pull/280) (bloc « À la une », 10 liens, accueil et /ressources). R9 **écartée** : l'étiquette « Bibliothèque » / « Sur waimia · N » existe déjà dans la fiche du catalogue. |
+| S2, S47, S77 | **Bloquées** (lignes mixtes) : pages libres en PR, les autres attendent les fusions. S2 : [#281](https://github.com/virtuoseweb/waimia-web/pull/281) (modèle Claude, refonte, tarifs). S47 : [#282](https://github.com/virtuoseweb/waimia-web/pull/282) (accueil, agents open source, facture électronique). S77 : aucune page libre, l'accueil est dans #282. |
 | B3, D7, K4, D8 outils et guide factures | [#273](https://github.com/virtuoseweb/waimia-web/pull/273) : pages outils épaissies, charte (règlement (UE) 2026/1744 relu sur EUR-Lex), comparatif d'outils de factures ; preuve en cours. |
 
 ## Inventaire R2
