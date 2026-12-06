@@ -19,7 +19,7 @@ Instrument S90 : `s90-measure.py` (requête « final » de la table S45 cherché
 
 | Tâche | État | Dépendance |
 |---|---|---|
-| S94 CTA 15 min | en preuve : lien donné par Simon le 6/12 (`cal.com/simon-beros-eg1hc4/15min`, gratuit) ; `feat/s94-cta-15min` (articles, 51 guides, 15 comparatifs, 3 diagnostics) |
+| S94 CTA 15 min | PR #236 : lien donné par Simon le 6/12 (`cal.com/simon-beros-eg1hc4/15min`, gratuit) en tête des articles, guides, comparatifs et diagnostics ; 390×844 sur build servi : 16 pages sur 18 avec CTA entre 501 et 712 px, 0 débordement, 0 erreur JS ; `/contact` (embed Cal) et `diagnostics/maturite-ia` (CTA à 11 891 px) identiques en production, hors périmètre |
 | S95 photo au-dessus des boutons d'audit | bloquée | aucune photo de Simon dans le dépôt (seul portrait : une illustration) : fichier photo à fournir |
 | S92 e-mail J+3 | bloquée | accord de Simon sur le texte |
 | D30 prix Claude Team publié | bloquée | décision de Simon |
@@ -83,7 +83,7 @@ Pages écartées (raison) :
 | S11, S73 | déjà en PR #207 |
 | S12, A7 (paramètres de suivi du formulaire) | écartées : annexe M, M.5 lecture 3 « On garde les paramètres » ; décision du 15/10/2026 rappelée dans `ContactConversion.astro`, qui lit déjà le fragment |
 | S13 surveillance de robots.txt | PR #225 : contrôle quotidien (navigateur et Googlebot), l'échec du workflow `robots-watch` est l'alerte ; production conforme le 6/12 |
-| D15 / Q1 (étape 3 de la fusion) | confiée par Simon le 6/12 : #200 corrigée (Outscale, qualification échue le 30/11) puis fusion après CI ; redirections 301 en un saut dans sitewebastro#8 (282 règles + repli), à fusionner après #200 ; changement d'adresse Search Console ensuite |
+| D15 / Q1 (étape 3 de la fusion) | confiée par Simon le 6/12 : #200 corrigée (Outscale, qualification échue le 30/11) puis fusion après CI ; redirections 301 en un saut dans sitewebastro#8 (282 règles + repli), à fusionner après #200 ; sitewebastro#8 fusionnée, 10 URL en 301 vers waimia.com en production le 6/12 ; changement d'adresse Search Console validé et confirmé le 6/12 (migration en cours, début 6 décembre 2026). Livrée |
 | S15 gabarit G1 révisé | PR #226 : recette `service-g1` et `check-page-rhythm` (bloquant sur `pages`, vide ; rapport sur toutes les pages services) |
 | S16 refonte G1 (6 pages, une par semaine) | dépend de la photo de Simon (S95, lot B) pour le hero et de cas avant/après chiffrés et sourcés pour la preuve n° 1 ; chaque PR déplace sa page de `targets` vers `pages` |
 | S6 pages formation au gabarit produit | schéma `Course` et 2 `CourseInstance` déjà émis en production (claude, make, claude-code, n8n, relevé du 6/12) ; restent les dates de session et les avis, données de Simon |
@@ -99,7 +99,7 @@ Pages écartées (raison) :
 | S65 carte thématique | PR #234 : `docs/seo/carte-thematique-waimia.csv` (332 URL) et sa règle |
 | J1 fusion extension Chrome (F17) | bloquée, question à Simon : GSC 28 j (5/11 au 2/12) donne 35 impressions à `blog/claude-extension-chrome` et 1 au guide cible ; la 301 enverrait la page qui se positionne vers celle qui ne se positionne pas. Fusionner quand même ? |
 | C1 à C4, S70 (n8n-vs-make) | écartées pour l'instant : aucune requête partagée entre les pages de chaque groupe dans l'export GSC du 5/12 (`docs/seo/data/2026-W49/gsc-performance.json`, périodes 5/11 au 2/12 et 8/10 au 4/11) ; condition « si GSC confirme » non remplie |
-| C5, S46 ChatGPT Dots | en cours (`feat/s46-fusion-chatgpt-dots`) : GSC 8/10 au 4/11 confirme 6 requêtes partagées entre le guide et deux actualités (« chatgpt dots », « chatgpt dots europe », « chatgpt dots france »…) ; fusion dans le guide et 301 |
+| C5, S46 ChatGPT Dots | PR #238 : GSC 8/10 au 4/11 confirme 6 requêtes partagées entre le guide et deux actualités (« chatgpt dots », « chatgpt dots europe », « chatgpt dots france »…) ; fusion dans le guide et 301 ; guide à 590 px de CTA, `check-redirects` 0 ; après fusion : regles-personnalisees, chatgpt-pro-ou-business (#214) et cible keywords.json |
 | S66, S67, S71 (maillage) | à faire, après fusion des PR S90 (pages sources communes) |
 | S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
 | S41 hub prix | bloquée par D24 |
@@ -116,6 +116,6 @@ Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254
 | Tâche | État |
 |---|---|
 | J7, L10 concurrents | PR #235 (accord de Simon) : wearetandem.ai, claudeagency.fr, ziema.fr ; GENIAL, IA4OPS, Do Ingenia après lecture de l'annexe J |
-| S49 IA agentique | `feat/s49-ia-agentique` : section sourcée (Anthropic, « Building effective agents ») ; ancre depuis `services/agents-ia` après #228 |
+| S49 IA agentique | PR #237 : section sourcée (Anthropic, « Building effective agents ») ; ancre depuis `services/agents-ia` après #228 |
 | A4, A6 | questions reposées à Simon avec leur source (P04 l. 257 et l. 310) |
 | S6 dates et avis | bloquée : dates de session et avis réels à fournir, rien d'inventé |
