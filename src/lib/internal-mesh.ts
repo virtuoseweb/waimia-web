@@ -312,6 +312,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/n8n-auto-heberge-rgpd': { label_fr: 'n8n auto-hébergé ou cloud : que change le RGPD ?', label_en: 'Self-hosted n8n or cloud: what does the GDPR change?', kind: 'guide', topics: ['conformite', 'automatisation'] },
   '/ressources/outils/checklist-90-jours-claude': { label_fr: 'Checklist 90 jours pour déployer Claude', label_en: '90-day Claude deployment checklist', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/diagnostics/maturite-ia': { label_fr: 'Diagnostic de maturité IA', label_en: 'AI maturity diagnostic', kind: 'diagnostic', topics: ['conseil'] },
+  '/ressources/outils/calendrier-sorties-claude': { label_fr: 'Calendrier des sorties de Claude', label_en: 'Claude release calendar', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/outils/calculateur-roi-ia': { label_fr: 'Calculateur de ROI IA', label_en: 'AI ROI calculator', kind: 'diagnostic', topics: ['conseil', 'automatisation'] },
   '/ressources/guides/roi-automatisation': { label_fr: "Guide : mesurer le ROI d'une automatisation", label_en: 'Guide: measuring automation ROI', kind: 'guide', topics: ['conseil', 'automatisation'] },
   '/ressources/outils/grille-taches-a-automatiser': { label_fr: 'Grille des tâches à automatiser', label_en: 'Task automation grid', kind: 'diagnostic', topics: ['automatisation', 'conseil'] },
