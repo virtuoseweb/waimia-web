@@ -11452,13 +11452,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
         "type": "editorial-table-block",
         "label": "Pour quelle tâche choisir Opus, Sonnet ou Haiku ?",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
-        "label": "#7",
+        "label": "#8",
         "background": "paper"
       },
       {
@@ -11468,7 +11473,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#10",
         "background": "paper"
       },
       {
@@ -11483,7 +11488,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#12",
+        "label": "#13",
         "background": "paper"
       },
       {
@@ -11673,16 +11678,26 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#12",
-        "background": "paper-2"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#13",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
+        "label": "#13",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
         "label": "#14",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#16",
         "background": "paper"
       },
       {
