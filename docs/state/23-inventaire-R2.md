@@ -53,7 +53,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | D3 | (vide) | à-vérifier | services/agents-ia/agent-support-client.json : aucune occurrence de WhatsApp, HubSpot ni e-commerce ; services/agent-support-client.json absent. Préciser l'emplacement avant de conclure. |  |
 | D4 | (vide) | à-vérifier | blog/application-metier-exemples-pme.json : title « Application métier : définition et exemples par service en PME » ne contient plus « sur mesure » ; lien d'ancre exacte vers le service non vérifié. S75 reprend ce billet. |  |
 | D5 | (vide) | à-vérifier | seoTitle_fr actuels (le <title> réel) : agents-ia « Agents IA pour entreprise : un agent par mission, supervisé », systemes-operationnels-ia « Agence automatisation IA : workflows, agents, audit gratuit », automatisation-n8n « Agence n8n pour PME : prix, délais, exemples de flux », integration-claude « Agence Claude, intégrateur Claude pour PME : audit gratuit » ; la cible du chap. 05 n'est pas dans le pack. PR #205 retouche integration-claude et automatisation-n8n. |  |
-| D6 | (vide) | à-faire | formations/claude-code, n8n, claude : seoTitle_fr porte encore le jeton « dès {{prix.formation.f1}} € HT par session » (ex. formations/n8n.json). Claude-code modifiée le 16/11 : pas avant le 07/12. |  |
+| D6 | (vide) | en PR | PR #230 (n8n) ; claude dans #228 ; claude-code après #220, pas avant le 7/12. |  |
 | D7 | (vide) | à-vérifier | outils/charte-ia-entreprise.json : 59 mots (R2 : 61), mais la page rendue est src/pages/ressources/outils/charte-ia-entreprise.astro, non mesurée. PR #221 ne touche que title, H1 et intro. |  |
 | D8 | (vide) | à-vérifier | guides/automatisation-factures-fournisseurs-pme.json : 3 343 mots, cite déjà la facturation électronique (lignes 39 et 224) ; comparatif d'outils et ROI non confirmés. S101 reprend ce guide. |  |
 | D9 | (vide) | à-vérifier | comparatifs/formateur-ia-organisme-freelance-agence.json existe ; title et H2 non lus. |  |
@@ -96,7 +96,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | J5 | (vide) | bloquée (accord de Simon, hors R1) | Page /agence-ia : accord de Simon requis (R2). Aucune page agence-ia sur origin/main. |  |
 | J6 | (vide) | caduque | Remplacée par S4 (6 avis d'outils, 1 par semaine, gabarit G8), elle-même bloquée par D19 et D20. |  |
 | J7 | (vide) | à-faire | docs/seo/competitors.json : 6 concurrents (dernier ajout tensoria.fr, 2026-11-02) ; ni ClaudIn-GENIAL-IA4OPS ni les concurrents du chap. 15 ajoutés. |  |
-| J8 | (vide) | à-faire | formations/chatgpt.json : seoTitle_fr « Formation ChatGPT en entreprise : dès {{prix.formation.f1}} € HT par session » : « formation chatgpt » présent mais jeton de prix encore dans le title. |  |
+| J8 | (vide) | en PR | PR #230 (title « Formation ChatGPT en entreprise : méthode, GPT et API »). |  |
 | J9 | (vide) | à-faire | guides/hermes-agent.json : seoTitle_fr « Hermes Agent : installation, sécurité, prix (2026) », sans « hermes ia » ; page révisée par la routine depuis le 30/11 sans changer le title. |  |
 | K1 | (vide) | à-faire | Aucune page /services/ia-marketing ; seule lp/systeme-ia-marketing.json (noindex). |  |
 | K2 | (vide) | à-faire | cas-usages/support-sav.json : pas de seoTitle_fr, title « Automatisation du service client : par où commencer · Waimia », pas « IA service client en PME ». Règle des 3 semaines levée (updatedAt 11/11). |  |
@@ -145,7 +145,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | O5 | (vide) | à-faire | Les lead magnets existent (src/content/outils/) mais le gabarit G5 n'existe pas (O1 à faire). |  |
 | O6 | (vide) | à-faire | Gabarit G9 inexistant (O1 à faire). |  |
 | O7 | (vide) | à-faire | Aucune table article → service lié → lead magnet générée depuis `cluster`. |  |
-| P1 | (vide) | à-faire | data/titles-metas-reco-2026-11-30.csv absent d'origin/main ; PR #205 retouche 14 pages mais sur la table S45, pas sur ce CSV. | 3-12 (inféré : « titles et metas en 3 vagues ») |
+| P1 | (vide) | en PR | PR #228, vague 1 (10 pages) ; vagues 2 et 3 après #205, #216, #219, #222 et les 3 semaines. | 3-12 (inféré : « titles et metas en 3 vagues ») |
 | P2 | (vide) | à-faire | Aucun arbitrage des 5 grappes de 21.3 versé ; recoupe S46, S61, S70. |  |
 | P3 | (vide) | à-faire | Fusions de 21.4 : aucune 301 ajoutée depuis le 23/11 (derniers commits de depublished.ts : 266d84d5). |  |
 | P4 | (vide) | à-faire | src/integrations/sitemap-hygiene.mjs ne retire que noindex, redirigées, canoniques ; aucune règle « actualité > 90 jours sans impression ». |  |
@@ -231,7 +231,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S60 | agent | à-vérifier | Même mécanique que S85/S90 (table S45, PR #205 et #214 à #223) ; recouvrement exact avec les listes OPSC (138 H1, 83 titles) non établi. |  |
 | S61 | agent | à-vérifier | Page claude-pme retouchée par la routine le 30/11 (7c6c3f02) et le 01/12 (59bfe4c9), risques-claude-pme touchée depuis le 23/11 ; les 4 cannibalisations de K.4.4 non relues. |  |
 | S62 | Simon | Simon | Demandes d'ajout koino et La Fabrique du Net (e-mails de Simon). |  |
-| S63 | agent | à-faire | goal-registre :83 « à faire ». |  |
+| S63 | agent | en PR | PR #233 : 21 pages ; 25 sans « IA » nominal en tête ou déjà conformes (liste dans la PR) ; 16 après fusion des PR ouvertes. |  |
 | S64 | Simon | Simon | Position Tracking Semrush (compte partagé qui efface les projets). |  |
 | S65 | agent | à-faire | docs/seo/carte-thematique* absent d'origin/main ; data/carte-thematique-waimia.csv à verser. |  |
 | S66 | agent | à-faire | goal-registre :84 « à faire » ; guides/claude-ia à 30 liens entrants visés. |  |
@@ -247,10 +247,10 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S76 | agent | à-faire | goal-registre :83 « à faire ». |  |
 | S77 | agent | à-faire | Tableaux M.2 hors pack ; aucun commit. |  |
 | S78 | agent, PR, après D27 | bloquée D27 | D27 « nouvelle », non tranchée (goal-registre :26). |  |
-| S79 | agent | à-faire | goal-registre :83 « à faire ». |  |
-| S80 | agent | à-faire | En cours : balayage de 1 276 liens externes le 6/12, 3 vrais 404 (zeliq, La Lettre du conseil, brochure Euromed). |  |
-| S81 | agent | à-faire | goal-registre :83 « à faire ». |  |
-| S82 | agent, PR | à-faire | goal-registre :83 « à faire » ; cas sous src/content/cases/ (amploi, balzeo, les-carnets-de-montpellier) sans attribut de lien suivi relevé. |  |
+| S79 | agent | en PR | PR #231 : 4 pages ; claude-code-mods à partir du 10/12, tarifs/marketing-digital à partir du 14/12. |  |
+| S80 | agent | en PR | PR #227 : zeliq et La Lettre du conseil ; brochure Euromed après #222 ; 69 liens en 403 à ouvrir à la main. |  |
+| S81 | agent | en PR | PR #232 : 5 pages. |  |
+| S82 | agent, PR | en PR | PR #229 : `site-showcase` sans nofollow. |  |
 | S83 | agent | à-faire | Aucune 301 d'URL cassée avec backlinks ajoutée (derniers commits de redirections : 266d84d5). Export Ahrefs requis. |  |
 | S84 | Simon | Simon | Demandes d'ajout codeur.com, index-ia.fr, etc. (e-mails de Simon). |  |
 | S85 | agent, PR avec S42 | en-PR #205 | Vague 1 : PR #205 (14 pages commerciales). Vagues suivantes : S90. |  |

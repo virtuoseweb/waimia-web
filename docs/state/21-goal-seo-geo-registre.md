@@ -87,8 +87,14 @@ Pages écartées (raison) :
 | S15 gabarit G1 révisé | PR #226 : recette `service-g1` et `check-page-rhythm` (bloquant sur `pages`, vide ; rapport sur toutes les pages services) |
 | S16 refonte G1 (6 pages, une par semaine) | dépend de la photo de Simon (S95, lot B) pour le hero et de cas avant/après chiffrés et sourcés pour la preuve n° 1 ; chaque PR déplace sa page de `targets` vers `pages` |
 | S6 pages formation au gabarit produit | schéma `Course` et 2 `CourseInstance` déjà émis en production (claude, make, claude-code, n8n, relevé du 6/12) ; restent les dates de session et les avis, données de Simon |
-| P1 titles et métas, vague 1 | en cours : 8 pages éligibles au 6/12 et 2 au 7/12 ; écartées pour l'instant : villes de #222, n8n, make, referencement-ia et mvp-saas de #205, devis-automatise de #216, site-web-ia de #219, seo-geo-contenu (#200, `updatedAt` 23/11), titles à garder (claude-pme, consultant-ia-claude, audit-ia-pme) |
-| S76, S79, S80, S81, S82, S104, S75, S63 | à faire |
+| P1 titles et métas, vague 1 | PR #228 : 10 pages (8 éligibles au 6/12, application-metier et claude-fonctionnalites au 7/12 : fusion pas avant le 7/12) ; date du 6/12 à reporter dans le journal SEO par la routine ; vagues 2 et 3 après #205, #216, #219, #222 et les 3 semaines |
+| S80 liens externes (et S20) | PR #227 : 1 276 liens testés le 6/12 ; La Lettre du conseil vers sa copie archivée, phrase Zeliq retirée ; brochure Euromed (marseille, dans #222) après #222 ; 69 liens en 403 à ouvrir à la main |
+| S82 liens clients suivis | PR #229 : `site-showcase` sans `nofollow` (Amploi, Balzeo, Carnets de Montpellier) |
+| D6, J8 titles des formations sans jeton de prix | PR #230 : n8n et chatgpt ; claude-code après #220 et pas avant le 7/12 ; claude et make dans #228 |
+| S79 title distinct du H1 | PR #231 : 4 pages ; claude-code-mods à partir du 10/12, tarifs/marketing-digital à partir du 14/12 |
+| S81 paragraphes trop longs (5 pages) | PR #232 : texte conservé, `<p>` rendus = production + coupes |
+| S63 « intelligence artificielle » en toutes lettres | PR #233 : 21 pages sur 46 examinées ; 3 déjà conformes, 22 sans « IA » nominal dans le premier paragraphe ou un H2 (liste dans la PR) ; 16 pages des PR ouvertes après leur fusion |
+| S76, S104, S75 | à faire ; S76 (`guides/claude-ia`) après #207, S104 (`formations/claude`) et S75 après #228 |
 | S65, S66, S67, S71 (maillage) | à faire |
 | S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
 | S41 hub prix | bloquée par D24 |
