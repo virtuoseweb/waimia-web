@@ -280,6 +280,21 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
         "type": "comparison-duo",
         "label": "Exemple : le SAV d'un distributeur B2B",
         "background": "paper"
@@ -306,7 +321,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#12",
+        "label": "#15",
         "variant": "media"
       },
       {
