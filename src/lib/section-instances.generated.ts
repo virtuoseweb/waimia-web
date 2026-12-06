@@ -16095,7 +16095,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "aides-financement-projet-ia",
       "route": "/ressources/guides/aides-financement-projet-ia",
       "index": 0,
-      "label": "Aides et financements d'un projet IA en PME : ce qui existe en 2026",
+      "label": "Financement IA PME : les aides qui existent en 2026",
       "background": "paper"
     },
     {
@@ -16383,7 +16383,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
       "index": 0,
-      "label": "Financement d'une formation IA en entreprise : OPCO, devis, convention",
+      "label": "Financer une formation IA par l'OPCO : devis, convention, paiement",
       "background": "paper"
     },
     {
@@ -16473,7 +16473,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "n8n-prix",
       "route": "/ressources/guides/n8n-prix",
       "index": 0,
-      "label": "n8n prix : tarifs 2026 et coût complet pour une PME",
+      "label": "n8n prix 2026 : tarifs et coût complet pour une PME",
       "background": "paper"
     },
     {
@@ -16536,7 +16536,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "roi-automatisation",
       "route": "/ressources/guides/roi-automatisation",
       "index": 0,
-      "label": "Mesurer le ROI d'une automatisation ou d'un projet IA : la méthode complète",
+      "label": "Calcul du ROI d'une automatisation ou d'un projet IA : la méthode complète",
       "background": "paper"
     },
     {
@@ -16545,7 +16545,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "rpa-ou-agent-ia",
       "route": "/ressources/guides/rpa-ou-agent-ia",
       "index": 0,
-      "label": "RPA, automatisation par API ou agent IA : comment choisir",
+      "label": "RPA ou agent IA : comment choisir, sans oublier l'automatisation par API",
       "background": "paper"
     },
     {
@@ -16572,7 +16572,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "tutoriel-make-tri-emails-claude",
       "route": "/ressources/guides/tutoriel-make-tri-emails-claude",
       "index": 0,
-      "label": "Trier ses e-mails avec Claude dans Make : le scénario pas à pas",
+      "label": "Tutoriel Make : trier ses e-mails avec Claude, le scénario pas à pas",
       "background": "paper"
     },
     {
