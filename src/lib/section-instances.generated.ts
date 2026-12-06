@@ -3250,6 +3250,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   ],
   "definition-extract": [
     {
+      "collection": "comparatifs",
+      "file": "comparatifs/geo-vs-seo.json",
+      "slug": "geo-vs-seo",
+      "route": "/ressources/comparatifs/geo-vs-seo",
+      "index": 2,
+      "label": "L'AEO en une définition",
+      "background": "paper-2"
+    },
+    {
       "collection": "services",
       "file": "services/agents-ia/agent-qualification-leads.json",
       "slug": "agent-qualification-leads",
@@ -9636,7 +9645,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/geo-vs-seo.json",
       "slug": "geo-vs-seo",
       "route": "/ressources/comparatifs/geo-vs-seo",
-      "index": 2,
+      "index": 3,
       "label": "GEO et SEO, critère par critère",
       "variant": "editorial",
       "background": "paper"
@@ -9646,7 +9655,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/geo-vs-seo.json",
       "slug": "geo-vs-seo",
       "route": "/ressources/comparatifs/geo-vs-seo",
-      "index": 4,
+      "index": 5,
       "label": "Six situations, six verdicts",
       "variant": "editorial",
       "background": "paper"
@@ -12033,7 +12042,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/geo-vs-seo.json",
       "slug": "geo-vs-seo",
       "route": "/ressources/comparatifs/geo-vs-seo",
-      "index": 6,
+      "index": 7,
       "label": "Ce que vous nous demandez",
       "background": "paper"
     },
@@ -13434,7 +13443,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/geo-vs-seo.json",
       "slug": "geo-vs-seo",
       "route": "/ressources/comparatifs/geo-vs-seo",
-      "index": 3,
+      "index": 4,
       "label": "Trois conséquences pour un budget",
       "background": "paper-2"
     },
@@ -13931,7 +13940,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/geo-vs-seo.json",
       "slug": "geo-vs-seo",
       "route": "/ressources/comparatifs/geo-vs-seo",
-      "index": 7,
+      "index": 8,
       "label": "Avant de payer du GEO, mesurez où vous en êtes.",
       "background": "ink"
     },
@@ -15805,7 +15814,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "geo-vs-seo",
       "route": "/ressources/comparatifs/geo-vs-seo",
       "index": 0,
-      "label": "GEO vs SEO.",
+      "label": "GEO vs SEO et AEO.",
       "background": "paper"
     },
     {
@@ -20191,7 +20200,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/geo-vs-seo.json",
       "slug": "geo-vs-seo",
       "route": "/ressources/comparatifs/geo-vs-seo",
-      "index": 5,
+      "index": 6,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
