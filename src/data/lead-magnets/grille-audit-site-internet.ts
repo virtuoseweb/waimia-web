@@ -13,7 +13,7 @@ export const data: LeadMagnetPage = {
   kicker_fr: 'PDF · Dirigeants et responsables de PME',
   kicker_en: 'PDF · SMB owners and managers',
   promise_fr:
-    "Corriger votre site ou le refaire : la grille que je passe en rendez-vous vous le fait trancher en 45 minutes. Huit axes à cocher, pour chacun le geste ou l'outil gratuit qui vérifie le point et le signal d'alerte à repérer, puis une règle de décision.",
+    "Corriger votre site internet ou le refaire : cette grille d'audit, celle que je passe en rendez-vous, vous le fait trancher en 45 minutes. Huit axes à cocher, pour chacun le geste ou l'outil gratuit qui vérifie le point et le signal d'alerte à repérer, puis une règle de décision.",
   promise_en:
     "Audit your site in 45 minutes with the grid Waimia uses in meetings. Eight axes to tick, the gesture or free tool to check each point, the warning sign to look for, then a decision: fix the current site or rebuild it.",
   format_fr: 'PDF A4 · 10 pages',
@@ -102,12 +102,12 @@ export const data: LeadMagnetPage = {
     '/services/site-web-ia',
     '/services/audit-seo-technique',
   ],
-  seoTitle_fr: "Grille d'audit de site internet : corriger ou refaire",
+  seoTitle_fr: "Grille d'audit de site internet : 8 axes en 45 minutes (PDF)",
   seoTitle_en: 'Website audit grid: fix it or rebuild it (free PDF)',
   seoDescription_fr:
     "Grille d'audit de site internet en PDF : huit axes à cocher, comment vérifier chaque point et critères pour choisir entre corriger et refaire. Gratuit.",
   seoDescription_en:
     'Website audit grid as a free PDF: eight axes to tick, how to check each point and criteria to choose between fixing and rebuilding your site.',
   publishedAt: '2026-10-16',
-  updatedAt: '2026-11-11',
+  updatedAt: '2026-12-06',
 };
