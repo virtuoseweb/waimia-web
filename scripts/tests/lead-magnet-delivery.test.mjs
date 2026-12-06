@@ -70,7 +70,7 @@ const magnets = {
   'sans-fichier': { title: 'Sans fichier', path: '/x' },
 };
 const deps = { magnets, baseDirs: [tmp] };
-const good = { firstName: 'Claire', lastName: 'Martin', email: 'visiteur@example.com', slug: 'faux-guide', lang: 'fr', website: '' };
+const good = { firstName: 'Claire', lastName: 'Martin', email: 'visiteur@example.com', slug: 'faux-guide', lang: 'fr', website: '', _t: String(Date.now() - 60_000) };
 const reset = () => {
   received = [];
   process.env.RESEND_API_KEY = 'test_key_factice';
@@ -194,7 +194,7 @@ test('slug inconnu rejeté (y compris propriété héritée) ; e-mail invalide r
   assert.equal(received.length, 0);
 });
 
-test('honeypot : faux succès identique, aucun e-mail, aucun fichier lu, même avec slug inconnu', async () => {
+test('honeypot : faux succès identique, rien au visiteur, aucun fichier lu, alerte [Suspect] à l’équipe', async () => {
   reset();
   const ok = await processLeadMagnet(good, deps);
   const before = received.length;
@@ -210,22 +210,35 @@ test('honeypot : faux succès identique, aucun e-mail, aucun fichier lu, même a
   assert.equal(botUnknown.status, 200);
   assert.equal(botUnknown.body.ok, true);
   assert.equal(touched, false, 'aucune racine de fichiers consultée');
-  assert.equal(received.length, 0, 'aucun e-mail');
+  assert.equal(received.length, 2, 'une alerte [Suspect] par demande écartée');
+  for (const r of received) {
+    assert.ok(r.body.subject.startsWith('[Suspect] lead-magnet'), r.body.subject);
+    assert.notEqual(r.body.to[0], good.email, 'rien ne part chez le visiteur');
+    assert.ok(r.body.subject.includes('champ piège'), 'la raison est dans l’objet');
+  }
   assert.equal(ok.status, bot.status, 'même statut que le succès');
   assert.ok(before > 0);
 });
 
-test('délai minimal : soumission < 2 s après le chargement = robot (faux succès silencieux)', async () => {
+test('délai minimal et horodatage absent : faux succès, alerte [Suspect], rien au visiteur', async () => {
   reset();
   const now = Date.now();
   const fast = await processLeadMagnet({ ...good, _t: String(now - 500) }, { ...deps, now });
   assert.equal(fast.status, 200);
   assert.deepEqual(Object.keys(fast.body), ['ok']);
-  assert.equal(received.length, 0);
+  assert.equal(received.length, 1);
+  assert.ok(received[0].body.subject.includes('moins de 2 s'), received[0].body.subject);
+  assert.notEqual(received[0].body.to[0], good.email);
+  received = [];
   const slow = await processLeadMagnet({ ...good, _t: String(now - 5000) }, { ...deps, now });
   assert.equal(slow.body.delivered, true);
-  const noT = await processLeadMagnet(good, deps);
-  assert.equal(noT.body.delivered, true, 'sans horodatage : pas de rejet');
+  received = [];
+  const { _t, ...sansT } = good;
+  const noT = await processLeadMagnet(sansT, deps);
+  assert.deepEqual(noT.body, { ok: true }, 'sans horodatage : faux succès, rien livré');
+  assert.equal(received.length, 1, 'mais une alerte [Suspect] à l’équipe');
+  assert.ok(received[0].body.subject.includes('horodatage absent'), received[0].body.subject);
+  assert.equal(received[0].body.reply_to, good.email, 'répondre au suspect reste possible');
 });
 
 test('sendEmail : attachments ajoutés au corps JSON, absents sinon', async () => {
@@ -266,10 +279,11 @@ test('isBotSubmission : champ piège, horodatage, cas neutres', async () => {
   assert.equal(isBotSubmission(null, now), false);
 });
 
+const T = () => String(Date.now() - 60_000);
 const post = (url, body) =>
   new Request(`http://localhost${url}`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-forwarded-for': `10.0.0.${Math.floor(Math.random() * 250)}` }, body: JSON.stringify(body) });
 
-test('endpoints newsletter, contact, devis : honeypot = faux succès silencieux, aucun e-mail', async () => {
+test('endpoints newsletter, contact, devis : honeypot = faux succès, rien au robot, [Suspect] à l’équipe pour contact et devis', async () => {
   reset();
   for (const name of ['newsletter', 'contact', 'devis']) {
     const { ALL } = await import(srcUrl(`pages/api/${name}.ts`));
@@ -280,14 +294,18 @@ test('endpoints newsletter, contact, devis : honeypot = faux succès silencieux,
     assert.equal(fast.status, 200, name);
     assert.deepEqual(await fast.json(), { ok: true }, name);
   }
-  assert.equal(received.length, 0, 'aucun e-mail pour aucun des trois');
+  assert.equal(received.length, 4, 'deux alertes [Suspect] pour contact, deux pour devis, aucune pour la newsletter');
+  for (const r of received) {
+    assert.ok(/^\[Suspect\] (contact|devis) · bot@example\.com · /.test(r.body.subject), r.body.subject);
+    assert.notEqual(r.body.to[0], 'bot@example.com', 'rien ne part chez le robot');
+  }
 });
 
 test('endpoint contact : la provenance et la page du formulaire arrivent dans l’alerte interne', async () => {
   reset();
   const { ALL } = await import(srcUrl('pages/api/contact.ts'));
   const req = post('/api/contact', {
-    email: 'prospect@example.com', name: 'Prospect Test', brief: 'Un besoin réel.', phone: '06 12 34 56 78',
+    email: 'prospect@example.com', name: 'Prospect Test', brief: 'Un besoin réel.', phone: '06 12 34 56 78', _t: T(),
     source: { landing: '/ressources/guides/claude-pme', entry: 'google.com', prev: '/services/agents-ia' },
   });
   req.headers.set('referer', 'http://localhost/contact?offer=audit-ia-pme');
@@ -295,6 +313,8 @@ test('endpoint contact : la provenance et la page du formulaire arrivent dans l�
   assert.equal(res.status, 200);
   const internal = received.find((x) => x.body.to?.[0] !== 'prospect@example.com');
   assert.ok(internal, 'alerte interne envoyée');
+  assert.ok(internal.body.subject.startsWith('[Lead] '), 'une vraie demande reste un [Lead]');
+  assert.equal(internal.body.reply_to, 'prospect@example.com', 'Répondre écrit directement au prospect');
   for (const s of ['google.com', '/ressources/guides/claude-pme', '/services/agents-ia', 'Page du formulaire', '/contact']) {
     assert.ok(internal.body.html.includes(s), `alerte interne sans « ${s} »`);
   }
@@ -304,7 +324,7 @@ test('endpoint contact : la provenance et la page du formulaire arrivent dans l�
 
 test('endpoint contact : le téléphone est obligatoire et arrive dans l’alerte interne', async () => {
   const { ALL } = await import(srcUrl('pages/api/contact.ts'));
-  const base = { email: 'prospect@example.com', name: 'Prospect Test', brief: 'Un besoin réel.' };
+  const base = { email: 'prospect@example.com', name: 'Prospect Test', brief: 'Un besoin réel.', _t: T() };
   for (const phone of [undefined, '', 'abc', '12345', '0612345678901234567']) {
     reset();
     const res = await ALL({ request: post('/api/contact', phone === undefined ? base : { ...base, phone }) });
@@ -328,8 +348,9 @@ test('endpoint lead-magnet (route Astro) : honeypot et slug inconnu', async () =
   const res = await ALL({ request: post('/api/lead-magnet', { email: 'bot@example.com', slug: 'checklist-90-jours-claude', website: 'x' }) });
   assert.equal(res.status, 200);
   assert.deepEqual(await res.json(), { ok: true });
-  assert.equal(received.length, 0);
-  const unknown = await ALL({ request: post('/api/lead-magnet', { firstName: 'Ok', lastName: 'Test', email: 'ok@example.com', slug: 'nope' }) });
+  assert.equal(received.length, 1, 'une alerte [Suspect], rien au robot');
+  assert.notEqual(received[0].body.to[0], 'bot@example.com');
+  const unknown = await ALL({ request: post('/api/lead-magnet', { firstName: 'Ok', lastName: 'Test', email: 'ok@example.com', slug: 'nope', _t: T() }) });
   assert.equal(unknown.status, 400);
   assert.equal((await unknown.json()).code, 'unknown_resource');
 });
@@ -423,4 +444,19 @@ test('revue PR 189 : lien tel: sans « (0) », objet sans caractère de contrôl
   const internal = received.find((x) => x.body.to?.[0] !== 'visiteur@example.com');
   assert.ok(internal.body.html.includes('href="tel:+33612345678"'), 'le « (0) » n’est pas composé');
   assert.ok(!/[\u0000-\u001F\u202A-\u202E]/.test(internal.body.subject), 'objet sans contrôle ni bidi');
+});
+
+test('alerte [Suspect] : champs échappés, objet sans caractère de contrôle, raison lisible', async () => {
+  reset();
+  const { sendSuspectAlert } = await import(srcUrl('lib/suspect-alert.ts'));
+  await sendSuspectAlert('contact', { email: 'x@example.com\r\nBcc: autre@example.com', brief: '<script>alert(1)</script>', website: 'http://spam' });
+  assert.equal(received.length, 1);
+  const { subject, html, reply_to } = received[0].body;
+  assert.ok(!/[\r\n]/.test(subject), 'objet sur une ligne');
+  assert.ok(!html.includes('<script>'), 'HTML échappé');
+  assert.ok(html.includes('champ piège rempli'), 'raison dans le corps');
+  assert.notEqual(reply_to, 'x@example.com\r\nBcc: autre@example.com', 'adresse invalide jamais en Répondre à');
+  const { botReason } = await import(srcUrl('lib/honeypot.ts'));
+  assert.equal(botReason({ _t: T() }), null);
+  assert.match(botReason({}), /horodatage absent/);
 });

@@ -14,8 +14,8 @@
  *    au visiteur ET à l'alerte interne, renvoyé en base64 (`pdf`) pour téléchargement immédiat,
  *    jamais stocké. Échec du PDF : e-mail sans pièce jointe, alerte marquée, `pdf: null` + `warning`
  *    (décision Simon, 11 octobre 2026) ;
- *  - honeypot `website` ou soumission trop rapide : faux succès silencieux, AVANT toute
- *    validation, lecture de fichier, e-mail ou appel externe.
+ *  - honeypot `website`, soumission trop rapide ou sans horodatage : faux succès, AVANT toute
+ *    validation, lecture de fichier ou e-mail au visiteur ; la demande part à l'équipe en [Suspect].
  *
  * Lecture des fichiers privés (fonction Vercel). Les fichiers de `private/telechargements/`
  * sont déclarés à la fonction par `adapter: vercel({ includeFiles })` (astro.config.mjs) :
@@ -32,7 +32,8 @@ import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { sendEmail, EMAIL_INTERNAL_TO, emitEvent } from "./resend";
 import { upsertSubscriber } from "./mailerlite";
-import { isBotSubmission } from "./honeypot";
+import { hasTiming, isBotSubmission } from "./honeypot";
+import { sendSuspectAlert } from "./suspect-alert";
 import { isValidPhone } from "./phone";
 import LeadMagnetDelivery from "./emails/LeadMagnetDelivery";
 import InternalLeadAlert, { internalLeadSubject } from "./emails/InternalLeadAlert";
@@ -177,7 +178,9 @@ async function readPrivateFile(rel: string, baseDirs: string[]): Promise<Buffer 
 
 export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps = {}): Promise<DeliveryResult> {
   // 1. Anti-robots : avant TOUT (validation, lecture de fichier, e-mail, appel externe).
-  if (isBotSubmission(rawPayload, deps.now)) {
+  // Faux succès sans rien lire ni envoyer au visiteur ; l'équipe reçoit la demande en [Suspect].
+  if (isBotSubmission(rawPayload, deps.now) || !hasTiming(rawPayload)) {
+    await sendSuspectAlert("lead-magnet", rawPayload, deps.now);
     return { status: 200, body: { ok: true } };
   }
 
@@ -325,6 +328,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
       await sendEmail({
         to: EMAIL_INTERNAL_TO,
         subject: internalLeadSubject(digest ? digest.toolLabel : slug, email, fullName),
+        replyTo: email,
         html: InternalLeadAlert({
           source: "lead-magnet",
           email,
