@@ -70,7 +70,7 @@ Pages écartées (raison) :
 |---|---|
 | S90 silo S4 | PR #214 ; pages complètes 35 → 44 sur 63 |
 | S90 silo S2 | PR #215 ; 19 → 25 sur 31 |
-| S90 silo S3 | PR #216 ; 17 → 22 sur 32 ; Simon a tranché le 6/12 : `services/automatisations` porte « agence automatisation ia » (tâche à part, après `keywords.json`) |
+| S90 silo S3 | PR #216 ; 17 → 22 sur 32 ; Simon a tranché le 6/12 : « agence automatisation ia » reste sur `systemes-operationnels-ia` (annexe M, M.10) |
 | S90 silo S1 | PR #222 ; 6 → 11 sur 28 ; title et méta de l'accueil après la fusion de #213 |
 | S90 silo S7 | PR #223 ; 8 → 10 sur 13 |
 | S90 silo S5 | PR #217 ; 7 → 10 sur 13 |

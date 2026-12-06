@@ -1,14 +1,14 @@
 # Goal : chantier SEO/GEO et conversion de waimia.com (décembre 2026)
 
 Arbitrages de Simon du 6/12/2026, intégrés ci-dessous :
-- `services/automatisations` porte « agence automatisation ia » (carte L), et non plus `systemes-operationnels-ia` ;
+- « agence automatisation ia » reste sur `systemes-operationnels-ia`, comme le corrige l'annexe M (M.7, M.8, M.10) ; `services/automatisations` garde « automatisation des processus » (choix initial pour la carte L retiré le même jour, après lecture de M.10) ;
 - `docs/seo/keywords.json` est aligné sur la table S45 dans une PR dédiée ;
 - les 27 créations de L.4 entrent dans ce goal ;
 - aucune limite au nombre de PR ouvertes ; l'agent tient l'ordre de fusion dans le registre.
 
 Texte à fixer comme goal :
 
-> **Terminé quand** chaque tâche « agent » du pack SEO/GEO du 6/12 (backlog `P03-backlog-agent.md` et les 27 créations de L.4) est dans l'un de ces trois états, consigné dans le registre R3 du Drive et dans `docs/state/21-goal-seo-geo-registre.md`, avec une ligne par tâche :
+> **Terminé quand** chaque tâche du registre `R2-backlog.md` du pack (227 tâches, lots A à S, S91 à S105 de l'annexe N compris) et chacune des 27 créations de L.4 est dans l'un de ces trois états, consigné dans le registre R3 du Drive et dans `docs/state/21-goal-seo-geo-registre.md`, avec une ligne par tâche :
 > 1. **livrée** : PR ouverte vers `main`, CI verte sur son dernier head, preuve sur le build de production servi en local (mesure avant/après chiffrée, capture si visuel), lien de la PR ;
 > 2. **bloquée** : la dépendance est nommée (décision Dxx de Simon, élément à fournir, accès manquant, fait introuvable) avec la question exacte à poser ;
 > 3. **écartée** : raison sourcée (déjà fait sur `main`, cible de la table S45 incohérente, contredit une décision).
@@ -29,7 +29,7 @@ Texte à fixer comme goal :
 
 1. S90 : PR #214 à #223 (silos S4, S2, S3, S1, S7, S5, S9, S10, S6, S8). Le silo T est repris avec S70 et les pages secteurs.
 2. `keywords.json` : PR dédiée, selon `22-keywords-alignement-s45.md` (6 cibles où S45 a raison, requêtes absentes à 150 recherches par mois ou plus, cas S70 laissé en attente).
-3. « agence automatisation ia » : `services/automatisations` la porte (title, H1, intro) ; `systemes-operationnels-ia` la retire et garde son intention propre, sans cannibalisation ; maillage entre les deux.
+3. Inventaire : une ligne par ID de R2 dans le registre, avec son état (« agent », « Simon », « routine », « caduque : fusion du 23/11 », « déjà fait ») ; l'exécution suit ensuite l'ordre du chap. 28 §6 (P01), puis du chap. 14 (P03), après vérification dans `R1-decisions.md` de la décision dont la tâche dépend.
 4. Petites tâches à PR unique : S76, S79, S80, S81, S82, S104, S75, S63.
 5. Maillage : S65 (carte dans `docs/seo/`), S66, S67, S71.
 6. Cannibalisations et fusions sans décision en attente : S46, S61, S70 (redirection seulement si GSC le confirme, sinon « bloquée »).
@@ -43,6 +43,7 @@ Texte à fixer comme goal :
 - Une PR par tâche ou par silo, branche partie d'`origin/main` à jour, fichiers disjoints des autres PR ouvertes ; à la fin de chaque PR : lien, CI, preuve, reste à faire.
 - Ne toucher ni aux tâches planifiées ni aux fichiers de données de la routine SEO quotidienne (`docs/seo/ROUTINE.md`), sauf la PR `keywords.json` décidée par Simon le 6/12.
 - Garder FormGuard et `_t`.
+- Pas de nouveau title sur une page modifiée depuis moins de 3 semaines (règle 5 de l'index du pack) ; la vérifier aussi sur les PR S90 avant leur fusion.
 - Question de tri : est-ce que ça rapproche Simon d'un rendez-vous client ?
 
 ## Garde-fous de volume
