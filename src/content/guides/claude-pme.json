@@ -316,11 +316,53 @@
       "answer_en": "Start from a process, not the tool: a weekly, low-risk, measurable task. Open business accounts (Team from two people), write a usage rule, measure time spent before and after. Once that first use case holds, train the team and expand. Allow about 90 days for team-wide use."
     },
     {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Diagnostic",
+      "kicker_en": "§ Diagnostic",
+      "heading_fr": "Diagnostic Claude en PME ou TPE : six questions avant d'ouvrir un compte",
+      "heading_en": "Claude readiness diagnostic for an SMB: six questions before you open an account",
+      "items": [
+        {
+          "label_fr": "Vos données métier sont-elles centralisées et à jour, ou éparpillées entre plusieurs outils ?",
+          "label_en": "Is your business data centralised and up to date, or scattered across several tools?"
+        },
+        {
+          "label_fr": "Avez-vous repéré une tâche précise et récurrente où Claude ferait gagner du temps ?",
+          "label_en": "Have you spotted a precise, recurring task where Claude would save time?"
+        },
+        {
+          "label_fr": "Vos process récurrents sont-ils écrits, ou restent-ils dans la tête de l'équipe ?",
+          "label_en": "Are your recurring processes written down, or do they stay in the team's heads?"
+        },
+        {
+          "label_fr": "Vos équipes savent-elles vérifier une réponse de Claude, et ce qu'on ne lui confie jamais ?",
+          "label_en": "Does your team know how to check a Claude answer, and what you never hand to it?"
+        },
+        {
+          "label_fr": "Une règle d'usage dit-elle quelles données peuvent passer par Claude ?",
+          "label_en": "Does a usage rule say which data can go through Claude?"
+        },
+        {
+          "label_fr": "La direction a-t-elle un cap et un budget, ou attend-elle un résultat sans cadrage ?",
+          "label_en": "Does leadership have a direction and a budget, or does it expect a result without scoping?"
+        }
+      ]
+    },
+    {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<p><strong>Avant d’ouvrir les comptes, situez votre point de départ.</strong> Le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> situe votre PME en 10 questions, avec un résultat immédiat, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur de ROI</a> chiffre les heures récupérables et le budget à ne pas dépasser pour un retour en 12 mois. Gratuits ; le calculateur envoie son résultat par e-mail.</p>\n<p>Vous êtes moins de dix et sans service informatique ? Le guide <a href=\"/ressources/guides/claude-tpe\">Claude pour une TPE</a> va droit à l’abonnement et aux premiers usages.</p>\n<p>Vous découvrez Claude ? Le <a href=\"/ressources/guides/claude-ia\">guide Claude IA</a> dit ce que c'est, où l'ouvrir et comment lui parler, avant qu'on parle de déploiement.</p>",
-      "html_en": "<p><strong>Before opening accounts, find your starting point.</strong> The <a href=\"/ressources/diagnostics/maturite-ia\">AI maturity diagnostic</a> places your SMB in 10 questions, with an immediate result, and the <a href=\"/ressources/outils/calculateur-roi-ia\">ROI calculator</a> estimates the hours you can recover and the budget not to exceed for a 12-month return. Both are free; the calculator emails its result.</p>\n<p>Fewer than ten people and no IT department? The guide <a href=\"/ressources/guides/claude-tpe\">Claude for a very small business</a> goes straight to the plan and the first uses.</p>\n<p>New to Claude? The <a href=\"/ressources/guides/claude-ia\">Claude AI guide</a> explains what it is, where to open it and how to talk to it, before deployment comes into it.</p>",
+      "html_fr": "<p>Un seul « non » sur ces six questions suffit à faire échouer un déploiement : les données, les process, les compétences, la gouvernance et le cas d'usage tiennent ensemble, et le maillon faible bloque les autres. Brancher Claude sur un terrain flou ne fait qu'accélérer le désordre. Posez d'abord ce point, puis connectez Claude à vos outils. Six « oui » : passez au plan d'action plus bas.</p>",
+      "html_en": "<p>A single \"no\" among these six questions is enough to sink a deployment: data, processes, skills, governance and use case hold together, and the weakest link blocks the rest. Wiring Claude to fuzzy ground only speeds up the mess. Fix that point first, then connect Claude to your tools. Six \"yes\": go on to the action plan below.</p>",
+      "figures": []
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<p><strong>Pour aller plus loin que ces six questions,</strong> le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> situe votre PME en 10 questions, avec un résultat immédiat, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur de ROI</a> chiffre les heures récupérables et le budget à ne pas dépasser pour un retour en 12 mois. Gratuits ; le calculateur envoie son résultat par e-mail.</p>\n<p>Vous êtes moins de dix et sans service informatique ? Le guide <a href=\"/ressources/guides/claude-tpe\">Claude pour une TPE</a> va droit à l’abonnement et aux premiers usages.</p>\n<p>Vous découvrez Claude ? Le <a href=\"/ressources/guides/claude-ia\">guide Claude IA</a> dit ce que c'est, où l'ouvrir et comment lui parler, avant qu'on parle de déploiement.</p>",
+      "html_en": "<p><strong>To go further than these six questions,</strong> the <a href=\"/ressources/diagnostics/maturite-ia\">AI maturity diagnostic</a> places your SMB in 10 questions, with an immediate result, and the <a href=\"/ressources/outils/calculateur-roi-ia\">ROI calculator</a> estimates the hours you can recover and the budget not to exceed for a 12-month return. Both are free; the calculator emails its result.</p>\n<p>Fewer than ten people and no IT department? The guide <a href=\"/ressources/guides/claude-tpe\">Claude for a very small business</a> goes straight to the plan and the first uses.</p>\n<p>New to Claude? The <a href=\"/ressources/guides/claude-ia\">Claude AI guide</a> explains what it is, where to open it and how to talk to it, before deployment comes into it.</p>",
       "figures": []
     },
     {
