@@ -12637,6 +12637,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/claude-cowork-vs-claude-code",
+    "title": "Claude Cowork vs Claude Code : le travail de bureau ou le code",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-cowork-vs-claude-code.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/claude-cowork-windows",
     "title": "Claude Cowork sur Windows : oui, mais l'installation dépend de l'offre",
     "group": "blog",
@@ -14511,6 +14520,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/claude-artefacts-applications-bureau",
       "/blog/claude-chatgpt-mistral-offres-equipe",
       "/blog/claude-code-skills",
+      "/blog/claude-cowork-vs-claude-code",
       "/blog/claude-cowork-windows",
       "/blog/claude-design-standalone-fermeture-14-decembre-2026",
       "/blog/claude-duet-france-acces-rgpd",
