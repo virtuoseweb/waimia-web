@@ -2739,7 +2739,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 11,
+      "index": 12,
       "label": "Quand monter ou descendre de gamme ?",
       "background": "paper"
     },
@@ -8412,8 +8412,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 7,
-      "label": "#7",
+      "index": 6,
+      "label": "#6",
       "background": "paper"
     },
     {
@@ -8421,8 +8421,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 9,
-      "label": "#9",
+      "index": 8,
+      "label": "#8",
       "background": "paper"
     },
     {
@@ -8430,8 +8430,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 12,
-      "label": "#12",
+      "index": 10,
+      "label": "#10",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/quel-modele-claude-choisir.json",
+      "slug": "quel-modele-claude-choisir",
+      "route": "/ressources/guides/quel-modele-claude-choisir",
+      "index": 13,
+      "label": "#13",
       "background": "paper"
     },
     {
@@ -8504,7 +8513,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/refonte-site-internet",
       "index": 12,
       "label": "#12",
-      "background": "paper-2"
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -8513,7 +8522,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/refonte-site-internet",
       "index": 13,
       "label": "#13",
-      "background": "paper"
+      "background": "paper-2"
     },
     {
       "collection": "guides",
@@ -8522,6 +8531,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/refonte-site-internet",
       "index": 14,
       "label": "#14",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/refonte-site-internet.json",
+      "slug": "refonte-site-internet",
+      "route": "/ressources/guides/refonte-site-internet",
+      "index": 15,
+      "label": "#15",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/refonte-site-internet.json",
+      "slug": "refonte-site-internet",
+      "route": "/ressources/guides/refonte-site-internet",
+      "index": 16,
+      "label": "#16",
       "background": "paper"
     },
     {
@@ -10705,7 +10732,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 6,
+      "index": 7,
       "label": "Pour quelle tâche choisir Opus, Sonnet ou Haiku ?",
       "background": "paper"
     },
@@ -10714,7 +10741,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 8,
+      "index": 9,
       "label": "Que coûte le classement de 1 000 e-mails selon le modèle ?",
       "background": "paper-2"
     },
@@ -10723,7 +10750,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 10,
+      "index": 11,
       "label": "Quels modèles Claude sont accessibles dans chaque offre ?",
       "background": "paper"
     },
@@ -12600,7 +12627,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 16,
+      "index": 17,
       "label": "Modèles Claude : questions fréquentes",
       "background": "paper"
     },
@@ -12618,7 +12645,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/refonte-site-internet.json",
       "slug": "refonte-site-internet",
       "route": "/ressources/guides/refonte-site-internet",
-      "index": 17,
+      "index": 19,
       "label": "Refonte de site internet : questions fréquentes",
       "background": "paper"
     },
@@ -14498,7 +14525,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 17,
+      "index": 18,
       "label": "Le bon modèle pour chaque tâche, testé sur vos cas avant la première facture.",
       "background": "ink"
     },
@@ -14516,7 +14543,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/refonte-site-internet.json",
       "slug": "refonte-site-internet",
       "route": "/ressources/guides/refonte-site-internet",
-      "index": 18,
+      "index": 20,
       "label": "Savoir s'il faut corriger votre site ou le refaire.",
       "background": "ink"
     },
@@ -17468,7 +17495,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 13,
+      "index": 14,
       "label": "Le guide d'achat Claude pour PME : plan, coût, configuration",
       "background": "ink"
     },
@@ -17486,7 +17513,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/refonte-site-internet.json",
       "slug": "refonte-site-internet",
       "route": "/ressources/guides/refonte-site-internet",
-      "index": 15,
+      "index": 17,
       "label": "Corriger ou refaire ? Passez votre site à la grille d'audit",
       "background": "ink"
     },
@@ -19190,7 +19217,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 14,
+      "index": 15,
       "label": "Comment Waimia choisit le modèle d'une automatisation ?",
       "background": "paper-3"
     },
@@ -20776,7 +20803,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
-      "index": 15,
+      "index": 16,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -20794,7 +20821,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/refonte-site-internet.json",
       "slug": "refonte-site-internet",
       "route": "/ressources/guides/refonte-site-internet",
-      "index": 16,
+      "index": 18,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },

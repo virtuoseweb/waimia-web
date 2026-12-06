@@ -626,11 +626,17 @@
     {
       "type": "faq-accordion",
       "background": "paper",
-      "kicker_fr": "FAQ · 9 questions",
-      "kicker_en": "FAQ · 9 questions",
+      "kicker_fr": "FAQ · 10 questions",
+      "kicker_en": "FAQ · 10 questions",
       "h2_fr": "Questions sur les tarifs du marketing digital",
       "h2_en": "Digital marketing pricing questions",
       "items": [
+        {
+          "q_fr": "Combien coûte un site internet ?",
+          "q_en": "How much does a website cost?",
+          "a_fr": "À prix fixe, sans devis, selon la taille de votre structure : {{prix.web.solo.site}} € HT pour une vitrine de 5 pages, {{prix.web.tpe.site}} € HT pour 6 à 12 pages, {{prix.web.pme.site}} € HT pour environ 20 pages. Domaine, textes, photos et abonnements d'outils s'ajoutent. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.solo}} € HT par mois.",
+          "a_en": "At a fixed price, with no quote, by size of business: €{{prix.web.solo.site.en}} ex VAT for a 5-page showcase, €{{prix.web.tpe.site.en}} ex VAT for 6 to 12 pages, €{{prix.web.pme.site.en}} ex VAT for about 20 pages. Domain, copy, photos and tool subscriptions come on top. With no up-front payment, the subscription website starts at €{{prix.web.waas.solo.en}} ex VAT a month."
+        },
         {
           "q_fr": "Y a-t-il des devis ?",
           "q_en": "Are there quotes?",
