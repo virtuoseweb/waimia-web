@@ -12,7 +12,7 @@ export const data: LeadMagnetPage = {
   kicker_fr: 'ZIP + PDF · Dirigeants et équipes',
   kicker_en: 'ZIP + PDF · Owners and teams',
   promise_fr:
-    "Huit skills Claude à adapter à votre entreprise, du devis au rapport mensuel, avec les fichiers à compléter et un zip par skill pour claude.ai. Le mode d'emploi couvre l'installation, le réglage sur vos prix et vos procédures, le test et les erreurs fréquentes.",
+    "Un pack de 8 skills Claude à adapter à votre entreprise, du devis au rapport mensuel, avec les fichiers à compléter et un zip par skill pour claude.ai. Le mode d'emploi couvre l'installation, le réglage sur vos prix et vos procédures, le test et les erreurs fréquentes.",
   promise_en:
     'Eight skills ready to adapt to your business, from quotes to the monthly report, with their fill-in files and one zip per skill for claude.ai. Plus a guide to install them, tune them to your prices and procedures, test them and avoid common mistakes.',
   format_fr: 'ZIP (8 skills) · PDF A4 de 11 pages',
