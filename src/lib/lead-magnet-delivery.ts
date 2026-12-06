@@ -56,7 +56,7 @@ export const MSGS = {
     not_configured: `L'envoi d'e-mail est indisponible pour le moment. Écrivez-nous à ${SITE.email}.`,
     resource_unavailable: `Ce fichier est momentanément indisponible. Écrivez-nous à ${SITE.email}, nous vous l'envoyons.`,
     invalid_result: "Les réponses envoyées sont incomplètes ou hors limites. Vérifiez le formulaire et réessayez.",
-    invalid_fields: "Prénom, nom ou téléphone manquant ou invalide.",
+    invalid_fields: "Un champ est invalide (entreprise trop longue ou téléphone mal formé).",
   },
   en: {
     invalid_email: "Invalid email address.",
@@ -67,7 +67,7 @@ export const MSGS = {
     not_configured: `Email delivery is unavailable right now. Write to ${SITE.email}.`,
     resource_unavailable: `This file is temporarily unavailable. Write to ${SITE.email} and we will send it to you.`,
     invalid_result: "The answers sent are incomplete or out of range. Check the form and try again.",
-    invalid_fields: "First name, last name or phone missing or invalid.",
+    invalid_fields: "A field is invalid (company too long or malformed phone).",
   },
 } as const;
 
@@ -90,11 +90,13 @@ export const LeadMagnetSchema = z.object({
   email: z.string().email().max(200),
   slug: z.string().min(1).max(100),
   /**
-   * Identité OBLIGATOIRE (décision Simon, 15 novembre 2026) : un lead réduit à une adresse
-   * Gmail ne dit ni qui écrit ni pour quelle entreprise.
+   * Formulaire à deux champs (décision D31 de Simon, 3 décembre 2026, qui remplace celle du
+   * 15 novembre) : e-mail obligatoire, entreprise facultative, aucun blocage des adresses
+   * personnelles. Prénom, nom et téléphone restent ACCEPTÉS, facultatifs : une page servie
+   * depuis un cache avant le changement les envoie encore.
    */
-  firstName: z.string().trim().min(1).max(100),
-  lastName: z.string().trim().min(1).max(100),
+  firstName: optionalText(z.string().trim().max(100)),
+  lastName: optionalText(z.string().trim().max(100)),
   /** Facultatifs : téléphone (9 à 15 chiffres, cf lib/phone.ts) et entreprise. */
   phone: optionalText(z.string().trim().max(30).refine(isValidPhone)),
   company: optionalText(z.string().trim().max(100)),
@@ -201,7 +203,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
     return { status: 400, body: { ok: false, code: "invalid_request", error: msg("invalid_request", rawLang) } };
   }
   const { email, lang, slug, firstName, lastName, phone, company, role, summary, headline, source } = parsed.data;
-  const fullName = `${firstName} ${lastName}`;
+  const fullName = [firstName, lastName].filter(Boolean).join(" ") || undefined;
   const optIn = Boolean(parsed.data.newsletter);
   const magnets = deps.magnets ?? (LEAD_MAGNETS as Readonly<Record<string, LeadMagnetEntry>>);
   if (!Object.prototype.hasOwnProperty.call(magnets, slug)) {
@@ -370,7 +372,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
       await Promise.all([
         emitEvent("lead_magnet_downloaded", { email, firstName, slug, ...leadAttribution(source) }),
         // Groupe MailerLite « newsletter » (le même que /api/newsletter) : le consentement porte sur la lettre.
-        upsertSubscriber({ email, name: firstName, fields: { last_name: lastName }, groups: ["114701253078942792"] }),
+        upsertSubscriber({ email, name: firstName, fields: lastName ? { last_name: lastName } : undefined, groups: ["114701253078942792"] }),
       ]);
     }
     const maskedEmail = email.replace(/(?<=.{3}).(?=.*@)/g, "*");

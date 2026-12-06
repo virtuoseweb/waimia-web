@@ -384,21 +384,43 @@ test('slug d’outil sans result : 400 invalid_result, rien envoyé, même avec 
   assert.equal(received.length, 0);
 });
 
-// Identité du lead (15 novembre 2026) : un lead réduit à une adresse Gmail était inexploitable.
-test('identité : prénom et nom obligatoires, 400 invalid_fields avec la liste des champs, rien envoyé', async () => {
+// Formulaire à deux champs (décision D31, 3 décembre 2026, qui remplace l'identité obligatoire du
+// 15 novembre) : e-mail obligatoire, entreprise facultative, aucune adresse personnelle bloquée.
+test('deux champs : e-mail seul accepté, adresse Gmail acceptée, alerte et objet sans nom', async () => {
   reset();
-  const { firstName, lastName, ...sansNom } = good;
-  const r = await processLeadMagnet(sansNom, deps);
-  assert.equal(r.status, 400);
-  assert.equal(r.body.code, 'invalid_fields');
-  assert.deepEqual([...r.body.fields].sort(), ['firstName', 'lastName']);
-  const blanc = await processLeadMagnet({ ...good, firstName: '   ' }, deps);
-  assert.equal(blanc.status, 400, 'un prénom fait d’espaces est refusé');
-  assert.deepEqual(blanc.body.fields, ['firstName']);
-  assert.equal(received.length, 0, 'aucun e-mail sans identité');
-  // L'e-mail invalide garde son code dédié, même si le nom manque aussi.
-  const both = await processLeadMagnet({ ...sansNom, email: 'pas-un-email' }, deps);
-  assert.equal(both.body.code, 'invalid_email');
+  const { firstName, lastName, ...deuxChamps } = good;
+  const seul = await processLeadMagnet(deuxChamps, deps);
+  assert.equal(seul.status, 200, 'e-mail seul accepté (ni prénom, ni nom, ni téléphone)');
+  const internal = received.find((x) => x.body.to?.[0] !== 'visiteur@example.com');
+  assert.equal(internal.body.subject, '[Lead] faux-guide · visiteur@example.com', 'objet sans nom ni « undefined »');
+  assert.ok(!internal.body.html.includes('undefined'), 'alerte interne sans « undefined »');
+  reset();
+  const perso = await processLeadMagnet({ ...deuxChamps, email: 'claire.martin@gmail.com', company: 'Atelier Durand' }, deps);
+  assert.equal(perso.status, 200, 'adresse personnelle acceptée, aucun blocage');
+  const alerte = received.find((x) => x.body.to?.[0] !== 'claire.martin@gmail.com');
+  assert.ok(alerte.body.html.includes('Atelier Durand'), 'entreprise transmise à l’alerte interne');
+  assert.ok(received.some((x) => x.body.to?.[0] === 'claire.martin@gmail.com'), 'le fichier part vers l’adresse Gmail');
+});
+
+test('deux champs : entreprise trop longue → 400 invalid_fields [company] ; e-mail invalide garde son code', async () => {
+  reset();
+  const { firstName, lastName, ...deuxChamps } = good;
+  const long = await processLeadMagnet({ ...deuxChamps, company: 'x'.repeat(101) }, deps);
+  assert.equal(long.status, 400);
+  assert.equal(long.body.code, 'invalid_fields');
+  assert.deepEqual(long.body.fields, ['company']);
+  const bad = await processLeadMagnet({ ...deuxChamps, email: 'pas-un-email' }, deps);
+  assert.equal(bad.body.code, 'invalid_email');
+  assert.equal(received.length, 0, 'rien envoyé');
+});
+
+test('page en cache : prénom, nom vides ou fournis restent acceptés (compatibilité)', async () => {
+  reset();
+  const blanc = await processLeadMagnet({ ...good, firstName: '   ', lastName: '' }, deps);
+  assert.equal(blanc.status, 200, 'champs d’identité vides tolérés');
+  reset();
+  const ancien = await processLeadMagnet(good, deps);
+  assert.equal(ancien.status, 200, 'ancien formulaire (prénom et nom) toujours accepté');
 });
 
 test('téléphone facultatif : vide accepté, invalide refusé ; entreprise facultative', async () => {
