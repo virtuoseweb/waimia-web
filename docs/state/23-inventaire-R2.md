@@ -76,7 +76,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | E12 | (vide) | à-faire | ressources/templates-n8n + 10 templates testés : Aucune page templates-n8n ni dossier de templates sur origin/main. Q8 publie 3 templates sur GitHub. |  |
 | E13-E24 | (vide) | caduque | Liste du chap. 06.5, remplacée par L.4 (annexe L) : l'index du pack dit « A09 remplace 3.4, 6.5 et 25.4 pour l'ordre de création » (00-INDEX.md, ligne A09) ; l'ordre est piloté par S72. |  |
 | F1 | (vide) | à-faire | Aucun plan de liens par silo versé (docs/strategy/ ne contient ni 07.3 ni script de contrôle dédié) ; recoupe S66, S67, S71. |  |
-| F2 | (vide) | à-faire | Liens cas clients ↔ services (chap. 07.4) : aucun commit ni fichier identifié ; chap. 07 absent du pack. |  |
+| F2 | #264 | bloquée | Les 5 paires cas ↔ service liées dans les deux sens (table `CASE_SERVICES`) ; hero des cas sans CTA (`hero-case-study`), tâche DS ; voir le registre. | #264 |
 | F3 | (vide) | fait-main | Fonction lue, antérieure à R2 : scripts/check-internal-mesh.mjs (commit 936e04f0, 2026-10-04) rapporte sur dist/client les liens entrants contextuels et orphelines ; exécuté à chaque CI (.github/workflows/ci.yml:196). Pas de lancement hebdomadaire distinct. |  |
 | G1 | (vide) | à-faire | docs/seo/outreach/ absent de origin/main. |  |
 | G2 | (vide) | à-faire | docs/seo/outreach/fiches.md absent ; docs/seo/backlinks-annuaires.md (21/10) ne contient pas les textes de fiches alignés sur l'énoncé d'entité. |  |
@@ -117,7 +117,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | L9 | (vide) | bloquée D10 | /services/equipe-a-la-demande absent ; D10 « en attente » (R1 recommande : produit, pas page SEO). |  |
 | L10 | (vide) | à-faire | docs/seo/competitors.json : aucune entrée ziema.fr. |  |
 | L11 | (vide) | à-faire | Aucun champ « besoin » ni « budget » dans src/pages/contact.astro ni les formulaires (git grep name=budget/besoin : 0). |  |
-| L12 | (vide) | à-vérifier | docs/seo/journal.md (vague 1 du 14/10) : CTA du hero au-dessus de la bannière sur 10 pages sur 11, exception /tarifs mobile (CTA à 907 px pour 844). Pas de re-mesure sur le build actuel. |  |
+| L12 | #263 | en PR | Re-mesure du 6/12 sur 312 pages à 390×844 : 3 CTA masqués ; rh corrigé par #263, startup-logiciel après #233, tarifs/marketing-digital faux positif ; voir le registre. | #263 |
 | L13 | (vide) | à-faire | Aucune section « Coût de ce que vous payez déjà » dans src/content ni src/sections. |  |
 | L14 | (vide) | à-faire | docs/directives/04c absent (`git grep 04c docs/directives` : 0). |  |
 | M1 | (vide) | à-faire | Ordre de priorité de K2 puis K7 ; K2 non fait, K7 incertain. |  |
