@@ -19,7 +19,7 @@ Instrument S90 : `s90-measure.py` (requête « final » de la table S45 cherché
 
 | Tâche | État | Dépendance |
 |---|---|---|
-| S94 CTA 15 min | PR #236 : lien donné par Simon le 6/12 (`cal.com/simon-beros-eg1hc4/15min`, gratuit) en tête des articles, guides, comparatifs et diagnostics ; 390×844 sur build servi : 16 pages sur 18 avec CTA entre 501 et 712 px, 0 débordement, 0 erreur JS ; `/contact` (embed Cal) et `diagnostics/maturite-ia` (CTA à 11 891 px) identiques en production, hors périmètre |
+| S94 CTA 15 min | PR #236, CI verte : lien donné par Simon le 6/12 (`cal.com/simon-beros-eg1hc4/15min`, gratuit) en tête des articles, guides, comparatifs et diagnostics ; 390×844 sur build servi : 16 pages sur 18 avec CTA entre 501 et 712 px, 0 débordement, 0 erreur JS ; `/contact` (embed Cal) et `diagnostics/maturite-ia` (CTA à 11 891 px) identiques en production, hors périmètre |
 | S95 photo au-dessus des boutons d'audit | bloquée | aucune photo de Simon dans le dépôt (seul portrait : une illustration) : fichier photo à fournir |
 | S92 e-mail J+3 | bloquée | accord de Simon sur le texte |
 | D30 prix Claude Team publié | bloquée | décision de Simon |
@@ -99,9 +99,9 @@ Pages écartées (raison) :
 | S65 carte thématique | PR #234 : `docs/seo/carte-thematique-waimia.csv` (332 URL) et sa règle |
 | J1 fusion extension Chrome (F17) | bloquée, question à Simon : GSC 28 j (5/11 au 2/12) donne 35 impressions à `blog/claude-extension-chrome` et 1 au guide cible ; la 301 enverrait la page qui se positionne vers celle qui ne se positionne pas. Fusionner quand même ? |
 | C1 à C4, S70 (n8n-vs-make) | écartées pour l'instant : aucune requête partagée entre les pages de chaque groupe dans l'export GSC du 5/12 (`docs/seo/data/2026-W49/gsc-performance.json`, périodes 5/11 au 2/12 et 8/10 au 4/11) ; condition « si GSC confirme » non remplie |
-| C5, S46 ChatGPT Dots | PR #238 : GSC 8/10 au 4/11 confirme 6 requêtes partagées entre le guide et deux actualités (« chatgpt dots », « chatgpt dots europe », « chatgpt dots france »…) ; fusion dans le guide et 301 ; guide à 590 px de CTA, `check-redirects` 0 ; après fusion : regles-personnalisees, chatgpt-pro-ou-business (#214) et cible keywords.json |
+| C5, S46 ChatGPT Dots | PR #238 (CI rouge corrigée par a1ec3a06 : billets retirés de la collection, liens repointés) : GSC 8/10 au 4/11 confirme 6 requêtes partagées entre le guide et deux actualités (« chatgpt dots », « chatgpt dots europe », « chatgpt dots france »…) ; fusion dans le guide et 301 ; guide à 590 px de CTA, `check-redirects` 0 ; après fusion : regles-personnalisees, chatgpt-pro-ou-business (#214) et cible keywords.json |
 | S66, S67, S71 (maillage) | à faire, après fusion des PR S90 (pages sources communes) |
-| S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
+| S46, S61, S70 (cannibalisations) | S46 : #238 ; S61 : #239 (risques et simon beros traitées, diagnostic déjà fusionné, manifeste écartée, 7 pages suroptimisées bloquées faute de liste dans l'annexe K et `opsc_ideas_292.json`) ; S70 écartée (voir C1 à C4) |
 | S41 hub prix | bloquée par D24 |
 | S68 | bloquée par D25 |
 | S69 | bloquée par D26 |
@@ -116,6 +116,47 @@ Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254
 | Tâche | État |
 |---|---|
 | J7, L10 concurrents | PR #235 (accord de Simon) : wearetandem.ai, claudeagency.fr, ziema.fr ; GENIAL, IA4OPS, Do Ingenia après lecture de l'annexe J |
-| S49 IA agentique | PR #237 : section sourcée (Anthropic, « Building effective agents ») ; ancre depuis `services/agents-ia` après #228 |
+| S49 IA agentique | PR #237, CI verte : section sourcée (Anthropic, « Building effective agents ») ; ancre depuis `services/agents-ia` après #228 |
 | A4, A6 | questions reposées à Simon avec leur source (P04 l. 257 et l. 310) |
 | S6 dates et avis | bloquée : dates de session et avis réels à fournir, rien d'inventé |
+
+## Créations L.4 (S72), classement du 6/12
+
+Source : annexe L, L.4 (A09). Contrôle d'existence sur `origin/main` (chemin complet de collection et de page) : aucune des 27 n'existe. Aucune n'est planifiée au calendrier de la routine (`urlCible` et `requeteCible` croisées). Chaque création ajoute sa ligne à `docs/seo/carte-thematique-waimia.csv`, qui est dans #234 : la ligne est portée dans la PR de la page et ajoutée à la carte après fusion de #234.
+
+| # | Page | État |
+|---|---|---|
+| 1 | `guides/prix-claude` | bloquée : D24 (hub prix) |
+| 2 | `guides/claude-desktop` | en rédaction (`feat/l4-claude-desktop`) |
+| 3 | `guides/claude-api` | en rédaction (`feat/l4-claude-api`) |
+| 4 | `services/developpement-sur-mesure` | bloquée, question à Simon : quelle offre la page vend-elle (périmètre, délais, fourchette de prix à inscrire dans `src/data/pricing.ts`), et quels projets livrés peut-elle citer ? |
+| 5 | `formations/ia-entreprise` | bloquée, question à Simon : programme, durée, format, prix et financement (OPCO, Qualiopi ?) de cette formation |
+| 6 | `services/agent-vocal-ia` | bloquée, question à Simon : Waimia vend-il des agents vocaux, avec quel outil, quel prix et quelle preuve ? |
+| 7 | `guides/installer-claude-code` | en rédaction (`feat/l4-installer-claude-code`) |
+| 8 | `services/erp-crm-sur-mesure` | bloquée : dépend de 4 ; à distinguer de `comparatifs/crm-sur-mesure-vs-crm-du-marche` (requête « crm sur mesure » au calendrier, W42) |
+| 9 | `formations/agents-ia` | bloquée : dépend de 5 |
+| 10 | `blog/agent-ia-gratuit` | à faire, sourçable |
+| 11 | `guides/installer-n8n` | à faire, sourçable (documentation n8n) |
+| 12 | `ressources/templates-n8n` + 10 modèles | bloquée : dépend de 11 et demande un nouveau gabarit programmatique (tâche dédiée DS, AGENTS.md) |
+| 13 | `outils/calendrier-sorties-claude` | bloquée : dépend de 1 (D24) |
+| 14 | `outils/prix-llm-pme` | bloquée : dépend de 1 (D24) |
+| 15 | `guides/automatisation-comptable` | à faire, sourçable |
+| 16 | `blog/remplacer-excel-par-une-application` | bloquée : dépend de 4 |
+| 17 | `ressources/exemples-landing-pages` | bloquée, question à Simon : quelles landing pages réelles (clients ou Waimia) peut-on montrer, avec leur accord ? |
+| 18 | `secteurs/juridique` | bloquée : D5 |
+| 19 | `secteurs/rh-recrutement` | bloquée : D5 |
+| 20 | `secteurs/immobilier` | bloquée : D5 |
+| 21 | `blog/meilleure-ia-pour-coder` | à faire, sourçable |
+| 22 | `blog/ia-pour-powerpoint-entreprise` | à faire, sourçable |
+| 23 | `blog/claude-cowork-vs-claude-code` | à faire, sourçable |
+| 24 | `blog/dust-vs-agent-sur-mesure` | à faire, sourçable (pages publiques de Dust) |
+| 25 | `blog/limova-avis-alternative` | à faire après les autres : comparatif d'un concurrent nommé, chaque affirmation renvoie à sa page publique |
+| 26 | `blog/automatiser-veille-claude-n8n` | à faire, sourçable |
+| 27 | Claude en panne (test de 3 mois, chap. 25.4) | bloquée, question à Simon : lancer ce test de 3 mois (page utilitaire « is claude down », source de statut status.claude.com) ? |
+
+Cadence de L.4 : 3 publications par semaine. Les PR de création s'ouvrent dans l'ordre, la fusion suit le registre.
+
+## Mesures de clôture à porter (avis du 6/12)
+
+- Requête cible dans title, H1 et premier paragraphe, mesurée le 6/12 sur le build réuni `proof/s94-s61` : « chatgpt dots » (S46) et « agent ia » (S49) présentes dans les trois ; « risques claude pme » sous la forme « Risques de Claude en PME » ; « mods claude code » dans le title et le H1, « Un mod Claude Code » dans le premier paragraphe. GF-1 390×844 : 6 pages sur 6 avec CTA entre 590 et 653 px, 0 débordement, 0 erreur JS (commentaires de #237, #238, #239).
+- S61 : le CTA des deux articles touchés passe avec #236 (S94) ; fusion de #239 après #236. `/mentions-legales` n'a pas de CTA, par choix : page légale.
