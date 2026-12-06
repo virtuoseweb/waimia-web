@@ -18,7 +18,8 @@ export async function getStaticPaths() {
     // Entrées à route explicite (charte-ia-entreprise.astro, grille-taches-a-automatiser.astro,
     // checklist-90-jours-claude.astro) :
     // elles n'ont ni inputs ni outputs, leur JSON ne sert qu'au listing du hub.
-    .filter((entry) => entry.data.inputs.length > 0 && entry.data.outputs.length > 0)
+    // Outil de référence sans calculateur (calendrier-sorties-claude) : rendu par son corps seul.
+    .filter((entry) => (entry.data.inputs.length > 0 && entry.data.outputs.length > 0) || (entry.data.body_sections?.length ?? 0) > 0)
     .map((entry) => ({
       params: { slug: entry.id },
       props: { entry },
@@ -44,7 +45,7 @@ const heroIllustration = d.heroIllustration ?? outilHeroIllustration(entry.id);
 const captureSlug = d.captureEmail && entry.id in LEAD_MAGNETS ? (entry.id as LeadMagnetSlug) : null;
 
 // Libellé affiché du type logique (le type du JSON reste inchangé).
-const TYPE_LABEL: Record<string, string> = { calculator: 'calculateur' };
+const TYPE_LABEL: Record<string, string> = { calculator: 'calculateur', template: 'référence' };
 ---
 <EssayTemplate
   title={d.title_fr}

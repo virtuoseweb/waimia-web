@@ -12471,6 +12471,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/ressources/outils/calendrier-sorties-claude",
+    "title": "Sorties de Claude en 2026 : calendrier des modèles et des offres",
+    "group": "ressources",
+    "collection": "outils",
+    "file": "outils/calendrier-sorties-claude.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/ressources/outils/charte-ia-entreprise",
     "title": "Charte IA pour PME et TPE : modèle gratuit (PDF et Word)",
     "group": "ressources",
@@ -14692,6 +14701,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/tutoriel-make-tri-emails-claude",
       "/ressources/outils",
       "/ressources/outils/calculateur-roi-ia",
+      "/ressources/outils/calendrier-sorties-claude",
       "/ressources/outils/charte-ia-entreprise",
       "/ressources/outils/checklist-90-jours-claude",
       "/ressources/outils/grille-audit-site-internet",
