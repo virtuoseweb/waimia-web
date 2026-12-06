@@ -86,6 +86,8 @@ Pages écartées (raison) :
 | D15 / Q1 (étape 3 de la fusion) | tâche de Simon : fusionner #200 (mergeable, sans échec de CI le 6/12), puis 301 de virtuoseweb.fr et changement d'adresse dans la Search Console |
 | S15 gabarit G1 révisé | PR #226 : recette `service-g1` et `check-page-rhythm` (bloquant sur `pages`, vide ; rapport sur toutes les pages services) |
 | S16 refonte G1 (6 pages, une par semaine) | dépend de la photo de Simon (S95, lot B) pour le hero et de cas avant/après chiffrés et sourcés pour la preuve n° 1 ; chaque PR déplace sa page de `targets` vers `pages` |
+| S6 pages formation au gabarit produit | schéma `Course` et 2 `CourseInstance` déjà émis en production (claude, make, claude-code, n8n, relevé du 6/12) ; restent les dates de session et les avis, données de Simon |
+| P1 titles et métas, vague 1 | en cours : 8 pages éligibles au 6/12 et 2 au 7/12 ; écartées pour l'instant : villes de #222, n8n, make, referencement-ia et mvp-saas de #205, devis-automatise de #216, site-web-ia de #219, seo-geo-contenu (#200, `updatedAt` 23/11), titles à garder (claude-pme, consultant-ia-claude, audit-ia-pme) |
 | S76, S79, S80, S81, S82, S104, S75, S63 | à faire |
 | S65, S66, S67, S71 (maillage) | à faire |
 | S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
@@ -93,3 +95,7 @@ Pages écartées (raison) :
 | S68 | bloquée par D25 |
 | S69 | bloquée par D26 |
 | S72 et créations L.4 | dans ce goal depuis le 6/12 (arbitrage de Simon), après S49 |
+
+## Inventaire R2
+
+Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254 lignes, C et E éclatées) : état, preuve lue, ordre §6. C'est la liste de travail du goal ; ce registre-ci garde les décisions et les PR.
