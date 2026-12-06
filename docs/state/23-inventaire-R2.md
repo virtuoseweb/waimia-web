@@ -200,7 +200,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S29 | Simon | Simon | Présence hebdomadaire sur Reddit et forums (compte de Simon). |  |
 | S30 | agent + Simon | à-faire | guides/claude-gratuit.json existe ; PR #224 ajoute la requête « claude gratuit » à keywords.json. Agent : ciblage ; Simon : demande d'indexation GSC. |  |
 | S31 | agent | bloquée D25 | services/seo-geo-contenu.json : seoTitle_fr « Agence SEO pour PME : visites suivies jusqu'à la demande » ; referencement-ia porte déjà « Agence GEO : être cité par ChatGPT et Perplexity, mesuré ». D25 doit trancher qui porte « agence GEO ». |  |
-| S32 | agent | à-faire | Aucune occurrence de « wimea » dans src/ ni docs/seo/ROUTINE.md ; `alternateName` à ajouter au schéma Organization (schema-builder.ts). |  |
+| S32 | agent | en-PR #262 | alternateName et mention sur /agence, JSON-LD vérifié sur build servi. |  |
 | S33 | Simon | Simon | Suivi mensuel Semrush AI Search (compte partagé) dans docs/seo/geo-baseline/ (absent). |  |
 | S34 | agent | à-faire | Rejeu trimestriel Ahrefs Batch Analysis des 60 URL ; liste exports3/33 absente du dépôt. Accès Ahrefs requis ; première échéance à fixer. |  |
 | S35 | agent | à-faire | docs/seo/ROUTINE.md ne contient aucune règle « nouveauté Claude sous 48 h dans la page de fond » (les 48 h citées concernent le sitemap news et la fraîcheur). |  |
