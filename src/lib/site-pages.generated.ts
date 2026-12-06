@@ -7863,7 +7863,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Choisir une agence IA quand on dirige une PME",
+        "label": "Comment choisir une agence IA quand on dirige une PME",
         "background": "paper"
       },
       {
