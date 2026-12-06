@@ -99,7 +99,7 @@ Pages écartées (raison) :
 | S65 carte thématique | PR #234 : `docs/seo/carte-thematique-waimia.csv` (332 URL) et sa règle |
 | J1 fusion extension Chrome (F17) | bloquée, question à Simon : GSC 28 j (5/11 au 2/12) donne 35 impressions à `blog/claude-extension-chrome` et 1 au guide cible ; la 301 enverrait la page qui se positionne vers celle qui ne se positionne pas. Fusionner quand même ? |
 | C1 à C4, S70 (n8n-vs-make) | écartées pour l'instant : aucune requête partagée entre les pages de chaque groupe dans l'export GSC du 5/12 (`docs/seo/data/2026-W49/gsc-performance.json`, périodes 5/11 au 2/12 et 8/10 au 4/11) ; condition « si GSC confirme » non remplie |
-| C5, S46 ChatGPT Dots | PR #238 (CI rouge corrigée par a1ec3a06 : billets retirés de la collection, liens repointés) : GSC 8/10 au 4/11 confirme 6 requêtes partagées entre le guide et deux actualités (« chatgpt dots », « chatgpt dots europe », « chatgpt dots france »…) ; fusion dans le guide et 301 ; guide à 590 px de CTA, `check-redirects` 0 ; après fusion : regles-personnalisees, chatgpt-pro-ou-business (#214) et cible keywords.json |
+| C5, S46 ChatGPT Dots | PR #238, CI verte sur a1ec3a06 (rouge corrigé : billets retirés de la collection, liens repointés) : GSC 8/10 au 4/11 confirme 6 requêtes partagées entre le guide et deux actualités (« chatgpt dots », « chatgpt dots europe », « chatgpt dots france »…) ; fusion dans le guide et 301 ; guide à 590 px de CTA, `check-redirects` 0 ; après fusion : regles-personnalisees, chatgpt-pro-ou-business (#214) et cible keywords.json |
 | S66, S67, S71 (maillage) | à faire, après fusion des PR S90 (pages sources communes). Partie « doublons » de S67 écartée le 6/12 : `/audits/audit-ia-pme`, `/audits/conformite-ia`, `/audits/audit-site-web-intelligent` et `/formations/formations` sont des chemins de fichiers source, jamais servis (404 en production, absents du sitemap, 0 impression GSC sur 8 semaines ; `internal-mesh.ts` l. 514 documente déjà `/formations/formations` → `/formations`) ; aucune 301 à poser |
 | S46, S61, S70 (cannibalisations) | S46 : #238 ; S61 : #239 (risques et simon beros traitées, diagnostic déjà fusionné, manifeste écartée, 7 pages suroptimisées bloquées faute de liste dans l'annexe K et `opsc_ideas_292.json`) ; S70 écartée (voir C1 à C4) |
 | S41 hub prix | bloquée par D24 |
@@ -127,7 +127,7 @@ Source : annexe L, L.4 (A09). Contrôle d'existence sur `origin/main` (chemin co
 | # | Page | État |
 |---|---|---|
 | 1 | `guides/prix-claude` | bloquée : D24 (hub prix) |
-| 2 | `guides/claude-desktop` | en rédaction (`feat/l4-claude-desktop`) |
+| 2 | `guides/claude-desktop` | rédigé et commité (`feat/l4-claude-desktop`, fc27df16) ; sources relues (prérequis macOS 13, Windows 10, Ubuntu 22.04, Debian 12) ; build de preuve groupé avec 3 et 7 |
 | 3 | `guides/claude-api` | en rédaction (`feat/l4-claude-api`) |
 | 4 | `services/developpement-sur-mesure` | bloquée, question à Simon : quelle offre la page vend-elle (périmètre, délais, fourchette de prix à inscrire dans `src/data/pricing.ts`), et quels projets livrés peut-elle citer ? |
 | 5 | `formations/ia-entreprise` | bloquée, question à Simon : programme, durée, format, prix et financement (OPCO, Qualiopi ?) de cette formation |
