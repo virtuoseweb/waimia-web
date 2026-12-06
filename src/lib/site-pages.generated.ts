@@ -4902,7 +4902,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Automatisation RH et IA : ce qu’on automatise en PME, ce qu’on évite",
+        "label": "Automatisation RH par l’IA : ce qu’on automatise en PME, ce qu’on évite",
         "background": "paper"
       },
       {
