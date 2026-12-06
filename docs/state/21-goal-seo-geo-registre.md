@@ -157,6 +157,7 @@ Pages écartées (raison) :
 | B2, R9 | B2 **en PR** [#280](https://github.com/virtuoseweb/waimia-web/pull/280) (bloc « À la une », 10 liens, accueil et /ressources). R9 **écartée** : l'étiquette « Bibliothèque » / « Sur waimia · N » existe déjà dans la fiche du catalogue. |
 | S2, S47, S77 | **Bloquées** (lignes mixtes) : pages libres en PR, les autres attendent les fusions. S2 : [#281](https://github.com/virtuoseweb/waimia-web/pull/281) (modèle Claude, refonte, tarifs). S47 : [#282](https://github.com/virtuoseweb/waimia-web/pull/282) (accueil, agents open source, facture électronique). S77 : aucune page libre, l'accueil est dans #282. |
 | P4 | **Bloquée** : la condition « sans lien externe » n'a aucune donnée dans le dépôt ; la plus ancienne des 17 actualités date du 24/10/2026, la règle serait sans effet avant le 22/01/2027. Question posée : impressions GSC seules avec exceptions à la main, ou export Ahrefs ? |
+| K5 | **En PR** [#283](https://github.com/virtuoseweb/waimia-web/pull/283) : guide « Mode agent ChatGPT et agents Claude ». Le mode agent a disparu au profit de ChatGPT Work (aide OpenAI relue le 7/12) ; la requête reste portée par le title, le H1 et le premier paragraphe. |
 | B3, D7, K4, D8 outils et guide factures | [#273](https://github.com/virtuoseweb/waimia-web/pull/273) : pages outils épaissies, charte (règlement (UE) 2026/1744 relu sur EUR-Lex), comparatif d'outils de factures ; preuve en cours. |
 
 ## Inventaire R2
