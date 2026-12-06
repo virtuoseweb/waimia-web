@@ -8949,7 +8949,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "faq-accordion",
-        "label": "Claude IA : les questions qu'on se pose en l'ouvrant",
+        "label": "L'IA Claude : les questions qu'on se pose en l'ouvrant",
         "background": "paper"
       },
       {
