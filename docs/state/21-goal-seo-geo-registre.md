@@ -1,0 +1,80 @@
+# Registre d'exécution du chantier SEO/GEO et conversion (décembre 2026)
+
+Une ligne par tâche du backlog agent (`P03-backlog-agent.md`, pack du 6/12) et, pour S90, une ligne par page.
+États : **livrée** (PR, CI verte, preuve), **bloquée** (dépendance nommée), **écartée** (raison sourcée), **à faire**.
+Copie tenue à jour sur le Drive (dossier du pack), sous le nom `R3-registre-execution.md`.
+
+Instrument S90 : `s90-measure.py` (requête « final » de la table S45 cherchée, sans accents ni mots vides, dans le `<title>`, le premier `<h1>` et les 100 premiers mots après le H1, sur `dist/client`). Base du 6/12 sur le build d'`origin/main` `ecb41eac` : 160 pages sur 306 où la requête manque à au moins un des trois.
+
+## Lot A (brief du 6/12)
+
+| Tâche | État | PR |
+|---|---|---|
+| S93 formulaire à deux champs | livrée | #210 |
+| S96 `.acc` sans italique | livrée | #211 |
+| S97 sur-titres sans « § », bandeau et flèches | livrée | #212 |
+| S99 H1 de l'accueil « Agence IA pour PME et ETI » | livrée | #213 |
+
+## Lot B
+
+| Tâche | État | Dépendance |
+|---|---|---|
+| S94 CTA 15 min | bloquée | lien Cal 15 min de Simon |
+| S95 photo au-dessus des boutons d'audit | bloquée | photo de Simon |
+| S92 e-mail J+3 | bloquée | accord de Simon sur le texte |
+| D30 prix Claude Team publié | bloquée | décision de Simon |
+| S78 hreflang | bloquée | décision D27 |
+
+## S90, silo S4 Claude et LLM (PR silo S4)
+
+Pages retouchées (title, H1 ou intro ; aucun fait ajouté) :
+
+| Page | Requête | Changement |
+|---|---|---|
+| `services/integration-claude` | intégration claude | title « Agence Claude : intégration de Claude en PME, audit gratuit » |
+| `services/integration-mistral-ai` | agence intégration mistral ai | title « Agence d'intégration Mistral AI : européen, auto-hébergeable » |
+| `services/integration-chatgpt-openai` | chatgpt entreprise | H1 « … en entreprise, dans vos outils métier » |
+| `guides/cout-integration-claude-pme` | prix intégration claude | title « Prix d'une intégration… », intro ouvre sur « Le prix d'une intégration Claude » |
+| `guides/gemini` | gemini entreprise | title et H1 « Gemini en entreprise » |
+| `guides/mcp-claude` | mcp claude | H1 « MCP et Claude : le Model Context Protocol… » |
+| `blog/claude-cowork-windows` | claude cowork windows | chapeau ouvre sur « Claude Cowork » |
+| `services/consultant-ia-claude` | consultant ia pme | intro ouvre sur « Consultant IA » |
+| `comparatifs/chatgpt-claude-gemini-perplexity-pme` | quelle ia pour une pme | title « Quelle IA pour une PME ? … », intro « Pour une PME, … » |
+| `blog/chatgpt-dots-regles-personnalisees-approbations` | chatgpt dots règles | title « règles personnalisées » au lieu de « Custom Rules » |
+| `outils/checklist-90-jours-claude` | checklist claude en 90 jours | intro « Cette checklist … en 90 jours » |
+| `outils/pack-skills-claude-pme` | pack de 8 skills claude | intro « Un pack de 8 skills Claude » |
+| `blog/chatgpt-pro-ou-business-petite-equipe` | chatgpt pro ou business | chapeau ouvre sur « ChatGPT Pro » |
+| `blog/claude-meetings-pme` | claude meetings en pme | chapeau « réglages en PME » |
+
+Pages écartées (raison) :
+
+| Page | Requête S45 | Raison |
+|---|---|---|
+| `guides/claude-pme` | déployer claude pme | la cible de la carte L, « claude pme », est déjà dans title, H1 et intro |
+| `blog/chatgpt-dots-europe-disponibilite` | chatgpt dots europe | la cible de la carte L, « chatgpt dots en France », est déjà en place |
+| `blog/chatgpt-dots-depuis-le-lancement` | chatgpt dots nouveautés | actualité à fusionner dans `chatgpt-dots` (L.2) ; « chatgpt dots » est en place |
+| `blog/claude-max-ou-team-petite-equipe` | claude max ou team | à fusionner dans le hub prix (D24) |
+| `blog/claude-duet-lancement-21-octobre-2026` | claude duet sortie | actualité à fusionner dans `claude-duet` (L.2) |
+| `blog/claude-design-standalone-fermeture-14-decembre-2026` | claude design fermeture | actualité à fusionner après le 14/12 (L.2) ; « ferme » est dans le title |
+| `blog/claude-chatgpt-mistral-offres-equipe` | claude team premium | 40 recherches par mois ; l'intention prix ira au hub prix (D24) |
+| `blog/claude-code-skills` | skill le conseil | pas une requête : reste de l'import OPSC |
+| `guides/claude-tpe` | sensibilisation claude tpe | idem |
+| `guides/claude-in-chrome-entreprise` | connecteur google chrome claude | idem ; la page vise l'extension, déjà nommée |
+| `guides/deepseek` | deepseek platform | 1 impression, déjà position 4 |
+| `guides/chatgpt` | fonctionnement de chatgpt | 3 impressions, position 87 ; le guide vise « chatgpt c'est quoi », en place |
+| `blog/claude-artefacts-applications-bureau` | artefact claude en application mac | H1 « Installer un artefact Claude comme application » couvre l'intention ; seul « Mac » manque |
+| `outils/guide-achat-claude-pme` | guide d'achat claude 2026 | seule l'année manque au H1 ; pas d'année ajoutée au H1 d'un PDF |
+
+## Suite
+
+| Tâche | État |
+|---|---|
+| S90 silos S2, S3, S1, S7, S5, S9, S10, S6, S8, T | à faire, dans cet ordre |
+| S90 `docs/seo/keywords.json` d'accord avec la table | à faire après les silos |
+| S76, S79, S80, S81, S82, S104, S75, S63 | à faire |
+| S65, S66, S67, S71 (maillage) | à faire |
+| S46, S61, S70 (cannibalisations) | à faire, redirection seulement si GSC confirme |
+| S41 hub prix | bloquée par D24 |
+| S68 | bloquée par D25 |
+| S69 | bloquée par D26 |
+| S72 et créations L.4 | hors de ce goal (goal n° 2 proposé) |
