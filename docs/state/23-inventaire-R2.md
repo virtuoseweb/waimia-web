@@ -116,15 +116,15 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | L8 | (vide) | bloquée D9, D11 | Doit lier L2 et L5, toutes deux bloquées (D9, D11) ; aucun article sur origin/main. |  |
 | L9 | (vide) | bloquée D10 | /services/equipe-a-la-demande absent ; D10 « en attente » (R1 recommande : produit, pas page SEO). |  |
 | L10 | (vide) | à-faire | docs/seo/competitors.json : aucune entrée ziema.fr. |  |
-| L11 | (vide) | à-faire | Aucun champ « besoin » ni « budget » dans src/pages/contact.astro ni les formulaires (git grep name=budget/besoin : 0). |  |
+| L11 | agent | bloquée (#209, #210) | `api/contact.ts` appartient à #209 et #210 ; schéma zod non strict, les champs non déclarés sont retirés ; voir le registre. |  |
 | L12 | agent | en-PR #263 | Re-mesure du 6/12 sur 312 pages à 390×844 : 3 CTA masqués ; rh corrigé par #263, startup-logiciel après #233, tarifs/marketing-digital faux positif ; voir le registre. |  |
 | L13 | (vide) | à-faire | Aucune section « Coût de ce que vous payez déjà » dans src/content ni src/sections. |  |
-| L14 | (vide) | à-faire | docs/directives/04c absent (`git grep 04c docs/directives` : 0). |  |
+| L14 | agent | en-PR #265 | Section 4 bis (04c) ajoutée à la directive de voix ; application aux heros à suivre. |  |
 | M1 | (vide) | à-faire | Ordre de priorité de K2 puis K7 ; K2 non fait, K7 incertain. |  |
 | M2 | (vide) | à-faire | guides/claude-fonctionnalites-pme.json : seoTitle_fr « Prix de Claude en 2026 : Pro, Max, Team pour une PME » (comme dans R2), updatedAt 2026-11-16 ; optimisation non faite. Recoupe S41 (D24). |  |
 | M3 | (vide) | à-faire | PR #222 ne touche que l'intro de 8 pages villes ; title et H1 « agence IA [ville] » des 10 pages implantations non alignés. Règle des 3 semaines et indexation à vérifier d'abord. |  |
 | M4 | (vide) | bloquée D3 | Pages secteurs : D3 « en attente ». |  |
-| M5 | (vide) | à-faire | services/seo-geo-contenu/referencement-ia.json : aucune section « audit GEO / audit de visibilité IA » identifiée ; PR #205 touche la page (title et H1) sans cette section. |  |
+| M5 | agent | bloquée (#205, D25) | referencement-ia.json appartient à #205 ; D25 non tranchée. |  |
 | M6 | (vide) | bloquée D11 | Page « agence logiciel métier » : arbitrage avec L5 (bloquée D11) à rendre d'abord. |  |
 | M7 | (vide) | bloquée D10 | Dépend de L9, elle-même bloquée par D10. |  |
 | M8 | (vide) | à-faire | docs/seo/keywords.json : « ia service client », « automatisation des processus rh », « agence logiciel métier » absents. |  |
