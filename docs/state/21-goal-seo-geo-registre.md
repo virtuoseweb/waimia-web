@@ -119,6 +119,8 @@ Pages écartées (raison) :
 
 ## Inventaire R2
 
+Tri du 6/12 au soir, une ligne par tâche dans l'un des états du goal : `24-tri-R2.tsv` (254 lignes ; 8 livrées, 31 en PR avec preuve à compléter, 88 bloquées avec leur question, 20 écartées avec leur source, 75 à faire par un agent dont 12 qui rapprochent d'un rendez-vous, 30 tâches de Simon, 2 de la routine). Ce fichier fait foi pour l'état ; ce registre garde les décisions et les preuves.
+
 Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254 lignes, C et E éclatées) : état, preuve lue, ordre §6. C'est la liste de travail du goal ; ce registre-ci garde les décisions et les PR.
 
 ## Ajouts du 6/12 au soir
