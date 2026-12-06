@@ -19,8 +19,8 @@ Instrument S90 : `s90-measure.py` (requête « final » de la table S45 cherché
 
 | Tâche | État | Dépendance |
 |---|---|---|
-| S94 CTA 15 min | bloquée | lien Cal 15 min de Simon |
-| S95 photo au-dessus des boutons d'audit | bloquée | photo de Simon |
+| S94 CTA 15 min | en preuve : lien donné par Simon le 6/12 (`cal.com/simon-beros-eg1hc4/15min`, gratuit) ; `feat/s94-cta-15min` (articles, 51 guides, 15 comparatifs, 3 diagnostics) |
+| S95 photo au-dessus des boutons d'audit | bloquée | aucune photo de Simon dans le dépôt (seul portrait : une illustration) : fichier photo à fournir |
 | S92 e-mail J+3 | bloquée | accord de Simon sur le texte |
 | D30 prix Claude Team publié | bloquée | décision de Simon |
 | S78 hreflang | bloquée | décision D27 |
@@ -83,7 +83,7 @@ Pages écartées (raison) :
 | S11, S73 | déjà en PR #207 |
 | S12, A7 (paramètres de suivi du formulaire) | écartées : annexe M, M.5 lecture 3 « On garde les paramètres » ; décision du 15/10/2026 rappelée dans `ContactConversion.astro`, qui lit déjà le fragment |
 | S13 surveillance de robots.txt | PR #225 : contrôle quotidien (navigateur et Googlebot), l'échec du workflow `robots-watch` est l'alerte ; production conforme le 6/12 |
-| D15 / Q1 (étape 3 de la fusion) | tâche de Simon : fusionner #200 (mergeable, sans échec de CI le 6/12), puis 301 de virtuoseweb.fr et changement d'adresse dans la Search Console |
+| D15 / Q1 (étape 3 de la fusion) | confiée par Simon le 6/12 : #200 corrigée (Outscale, qualification échue le 30/11) puis fusion après CI ; redirections 301 en un saut dans sitewebastro#8 (282 règles + repli), à fusionner après #200 ; changement d'adresse Search Console ensuite |
 | S15 gabarit G1 révisé | PR #226 : recette `service-g1` et `check-page-rhythm` (bloquant sur `pages`, vide ; rapport sur toutes les pages services) |
 | S16 refonte G1 (6 pages, une par semaine) | dépend de la photo de Simon (S95, lot B) pour le hero et de cas avant/après chiffrés et sourcés pour la preuve n° 1 ; chaque PR déplace sa page de `targets` vers `pages` |
 | S6 pages formation au gabarit produit | schéma `Course` et 2 `CourseInstance` déjà émis en production (claude, make, claude-code, n8n, relevé du 6/12) ; restent les dates de session et les avis, données de Simon |
@@ -110,3 +110,12 @@ Pages écartées (raison) :
 ## Inventaire R2
 
 Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254 lignes, C et E éclatées) : état, preuve lue, ordre §6. C'est la liste de travail du goal ; ce registre-ci garde les décisions et les PR.
+
+## Ajouts du 6/12 au soir
+
+| Tâche | État |
+|---|---|
+| J7, L10 concurrents | PR #235 (accord de Simon) : wearetandem.ai, claudeagency.fr, ziema.fr ; GENIAL, IA4OPS, Do Ingenia après lecture de l'annexe J |
+| S49 IA agentique | `feat/s49-ia-agentique` : section sourcée (Anthropic, « Building effective agents ») ; ancre depuis `services/agents-ia` après #228 |
+| A4, A6 | questions reposées à Simon avec leur source (P04 l. 257 et l. 310) |
+| S6 dates et avis | bloquée : dates de session et avis réels à fournir, rien d'inventé |
