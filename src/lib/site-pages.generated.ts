@@ -13704,6 +13704,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/ia-pour-powerpoint-entreprise",
+    "title": "IA pour PowerPoint : quel outil choisir en entreprise ?",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/ia-pour-powerpoint-entreprise.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/ia-reponse-appel-offres-pme",
     "title": "IA et réponse à un appel d'offres : ce qu'une PME peut préparer, ce qu'elle garde",
     "group": "blog",
@@ -15147,6 +15156,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/ia-organisme-de-formation",
       "/blog/ia-pme-guide-complet-2026",
       "/blog/ia-pme-industrielle",
+      "/blog/ia-pour-powerpoint-entreprise",
       "/blog/ia-reponse-appel-offres-pme",
       "/blog/ia-rh-pme",
       "/blog/ia-sav-pme",
