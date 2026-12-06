@@ -45,7 +45,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | C11 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | C12 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | C13 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
-| C14 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
+| C14 | agent | bloquée (#256) | #256 possède src/content/services/automatisations.json (liens S66) ; voir le registre. |  |
 | C15 | (vide) | à-vérifier | F15 claude-pme + diagnostic : depublished.ts : `/ressources/diagnostics/claude-pme` → `/ressources/guides/claude-pme` existe, mais date de 936e04f0 (2026-10-04), avant le chap. 06.1 (23/11) : F15 vise sans doute d'autres pages encore vivantes ; le chap. 06.1 n'est pas dans le pack. |  |
 | C16 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | D1 | (vide) | à-vérifier | services/agents-ia.json existe (updatedAt 11/11) ; seule 1 ligne contient « 12 agents/douze/tableau » : tableau des 12 agents, H2 sur mesure contre étagère, prix et FAQ non confirmés. |  |
@@ -141,7 +141,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | O1 | (vide) | à-faire | src/data/page-recipes.json contient 5 recettes anciennes (dernier commit c8433a5b, 2026-07-16), pas 11 gabarits G1 à G11. |  |
 | O2 | (vide) | en-PR #226 | Règles ajoutées à check-page-rhythm (hero sans visuel, 3 sections texte d'affilée, 5 mêmes sections d'ouverture), PR #226. |  |
 | O3 | (vide) | caduque | Remplacée par S15 et S16 (gabarit G1 révisé, une page tête par semaine). |  |
-| O4 | (vide) | à-faire | Aucune trace de réécriture des 12 études de cas au gabarit G4 (src/content/cases/ : 11 fichiers). |  |
+| O4 | agent | bloquée (tâche DS, O1) | le hero hero-case-study n'a pas de CTA (critère de livraison non atteignable sans tâche DS, voir F2), et O4 suit O1 (gabarits de page-recipes.json) ; voir le registre. |  |
 | O5 | (vide) | à-faire | Les lead magnets existent (src/content/outils/) mais le gabarit G5 n'existe pas (O1 à faire). |  |
 | O6 | (vide) | à-faire | Gabarit G9 inexistant (O1 à faire). |  |
 | O7 | (vide) | à-faire | Aucune table article → service lié → lead magnet générée depuis `cluster`. |  |
@@ -207,7 +207,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S36 | agent, après D23 | bloquée D23 | D23 (classement comparatif d'agences avec Waimia) « nouvelle », non tranchée. |  |
 | S37 | agent | à-faire | implantations/bordeaux.json (updatedAt 11/11) non réduit à 7 à 8 sections ; chevauche R4. |  |
 | S38 | agent | bloquée D25 | Page « Agence GEO » sur seo-geo-contenu : dépend de D25 (qui porte « agence GEO »). |  |
-| S39 | agent | à-faire | Accueil version courte centrée sur la preuve : non fait ; PR #213 ne change que le H1. |  |
+| S39 | agent | bloquée (#212, #213) | #212 et #213 possèdent les fichiers de l'accueil ; voir le registre. |  |
 | S40 | Simon | Simon | Suivi trimestriel du panel Semrush (compte partagé). |  |
 | S41 | agent, après D24 | bloquée D24 | Hub « Prix de Claude » absent ; D24 « nouvelle », non tranchée. Goal-registre :86 la confirme bloquée. |  |
 | S42 | agent | en-PR #205 | PR #205 : integration-claude.json et donnees-reporting.json ; accueil via #213 (H1) ; automatisations laissée à systemes-operationnels-ia (goal-registre :73, M.10) ; agent-support-client et agents-ia-open-source relèvent des silos S90 (#215). Partiel. |  |
