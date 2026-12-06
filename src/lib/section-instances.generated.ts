@@ -6738,8 +6738,35 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
+      "index": 7,
+      "label": "#7",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
       "index": 8,
       "label": "#8",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
+      "index": 9,
+      "label": "#9",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
+      "index": 11,
+      "label": "#11",
       "background": "paper-2"
     },
     {
@@ -12231,7 +12258,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 9,
+      "index": 12,
       "label": "Questions fréquentes sur ChatGPT Business",
       "background": "paper"
     },
@@ -14129,7 +14156,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 10,
+      "index": 13,
       "label": "Des sièges qui servent, et une liste écrite de ce qui n'y entre pas.",
       "background": "ink"
     },
@@ -18884,7 +18911,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 7,
+      "index": 10,
       "label": "Ouvrir ChatGPT Business dans une PME, en six étapes",
       "background": "paper-3"
     },

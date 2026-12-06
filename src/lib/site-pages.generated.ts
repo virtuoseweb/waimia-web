@@ -7780,13 +7780,28 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper-2"
+      },
+      {
         "type": "process-steps",
         "label": "Ouvrir ChatGPT Business dans une PME, en six étapes",
         "background": "paper-3"
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#11",
         "background": "paper-2"
       },
       {
