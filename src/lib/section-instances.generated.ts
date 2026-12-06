@@ -736,7 +736,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 11,
+      "index": 13,
       "label": "Trois réalisations avec des agents",
       "background": "ink"
     },
@@ -1217,7 +1217,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 8,
+      "index": 10,
       "label": "Exemple : la boîte contact@ d'une PME de services",
       "background": "paper"
     },
@@ -2040,7 +2040,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 14,
+      "index": 16,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "paper"
     },
@@ -2811,7 +2811,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 7,
+      "index": 8,
       "label": "Moteur ouvert, agent d'éditeur ou automatisation : le bon choix",
       "background": "paper-2"
     },
@@ -2820,7 +2820,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 10,
+      "index": 12,
       "label": "Un agent IA n'est pas la bonne réponse si",
       "background": "paper"
     },
@@ -3796,7 +3796,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 9,
+      "index": 11,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -8702,7 +8702,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/agents-ia",
       "index": 4,
       "label": "#4",
-      "background": "paper"
+      "background": "paper-3"
     },
     {
       "collection": "services",
@@ -8711,7 +8711,25 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/agents-ia",
       "index": 5,
       "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "/services/agents-ia",
+      "index": 6,
+      "label": "#6",
       "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "/services/agents-ia",
+      "index": 9,
+      "label": "#9",
+      "background": "paper-3"
     },
     {
       "collection": "services",
@@ -11102,8 +11120,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 13,
-      "label": "#13",
+      "index": 15,
+      "label": "#15",
       "variant": "media"
     },
     {
@@ -12517,7 +12535,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 17,
+      "index": 19,
       "label": "Agents IA : vos questions",
       "background": "paper-2"
     },
@@ -14415,7 +14433,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 18,
+      "index": 20,
       "label": "Quelle tâche confieriez-vous à un agent ?",
       "background": "ink"
     },
@@ -18003,8 +18021,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 12,
-      "label": "Combien coûte un agent IA",
+      "index": 14,
+      "label": "Combien coûte un agent IA en entreprise ?",
       "background": "paper"
     },
     {
@@ -19053,7 +19071,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 6,
+      "index": 7,
       "label": "Construire un agent autour d'un moteur ouvert, en cinq étapes",
       "background": "paper"
     },
@@ -20666,7 +20684,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 15,
+      "index": 17,
       "label": "Agents d'éditeur : Anthropic et OpenAI",
       "background": "paper"
     },
@@ -20675,7 +20693,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
-      "index": 16,
+      "index": 18,
       "label": "Agents open source : Hermes Agent et OpenClaw",
       "background": "paper-2"
     },

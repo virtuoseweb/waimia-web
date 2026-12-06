@@ -87,11 +87,16 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#4",
-        "background": "paper"
+        "background": "paper-3"
       },
       {
         "type": "editorial-prose",
         "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
         "background": "paper-2"
       },
       {
@@ -103,6 +108,11 @@ export const SITE_PAGES: SitePage[] = [
         "type": "decision-list",
         "label": "Moteur ouvert, agent d'éditeur ou automatisation : le bon choix",
         "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper-3"
       },
       {
         "type": "comparison-duo",
@@ -126,12 +136,12 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "pricing-cards",
-        "label": "Combien coûte un agent IA",
+        "label": "Combien coûte un agent IA en entreprise ?",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#13",
+        "label": "#15",
         "variant": "media"
       },
       {
