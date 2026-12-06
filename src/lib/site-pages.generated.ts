@@ -1784,7 +1784,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Automatisation de votre CRM",
+        "label": "Automatisation CRM et CRM IA pour PME",
         "background": "paper"
       },
       {

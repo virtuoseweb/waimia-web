@@ -15144,7 +15144,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "crm-scoring-routing",
       "route": "/services/crm-scoring-routing",
       "index": 0,
-      "label": "Automatisation de votre CRM",
+      "label": "Automatisation CRM et CRM IA pour PME",
       "background": "paper"
     },
     {
