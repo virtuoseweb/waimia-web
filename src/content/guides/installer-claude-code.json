@@ -1,0 +1,442 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Comment installer Claude Code : macOS, Windows et Linux",
+  "title_en": "How to install Claude Code: macOS, Windows and Linux",
+  "seoTitle_fr": "Comment installer Claude Code sur Mac, Windows, Linux",
+  "seoTitle_en": "How to install Claude Code on Mac, Windows and Linux",
+  "description_fr": "Installer Claude Code en une ligne sur macOS, Windows ou Linux : prérequis, connexion, première session, vérification, mise à jour et désinstallation.",
+  "description_en": "Install Claude Code with one line on macOS, Windows or Linux: requirements, sign-in, first session, checking, updating and uninstalling.",
+  "slug": "installer-claude-code",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "category": "claude",
+  "tags": [
+    "claude-code",
+    "installation",
+    "tutoriel",
+    "terminal",
+    "guide-pme"
+  ],
+  "sources": [
+    {
+      "name": "Anthropic, Claude Code, Advanced setup, lu le 6 décembre 2026",
+      "url": "https://code.claude.com/docs/en/setup",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, Quickstart, lu le 6 décembre 2026",
+      "url": "https://code.claude.com/docs/en/quickstart",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, Terminal guide for new users, lu le 6 décembre 2026",
+      "url": "https://code.claude.com/docs/en/terminal-guide",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, Troubleshoot installation and login, lu le 6 décembre 2026",
+      "url": "https://code.claude.com/docs/en/troubleshoot-install",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, Authentication, lu le 6 décembre 2026",
+      "url": "https://code.claude.com/docs/en/authentication",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, Overview, lu le 6 décembre 2026",
+      "url": "https://code.claude.com/docs/en/overview",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Quels sont les prérequis pour installer Claude Code ?",
+      "a": "Un système récent (macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10, Alpine 3.19), 4 Go de mémoire vive, un processeur x64 ou ARM64, internet, et un abonnement payant à Claude ou un compte Console."
+    },
+    {
+      "q": "Faut-il installer Node.js pour utiliser Claude Code ?",
+      "a": "Non pour le programme d'installation natif : la liste des prérequis d'Anthropic ne le mentionne pas. Node.js 22 ou plus n'est exigé que pour une installation par npm."
+    },
+    {
+      "q": "Peut-on installer Claude Code sur Windows sans WSL ?",
+      "a": "Oui. L'installation native se lance depuis PowerShell ou CMD, sans droits d'administrateur. Git for Windows est facultatif. WSL 2 sert aux outils Linux et au bac à sable, que Windows natif ne prend pas en charge."
+    },
+    {
+      "q": "Quel compte faut-il pour se connecter à Claude Code ?",
+      "a": "Un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Claude Console. L'offre gratuite de claude.ai n'inclut pas Claude Code, d'après la documentation d'Anthropic au 6 décembre 2026."
+    },
+    {
+      "q": "Que faire quand le terminal répond « command not found: claude » ?",
+      "a": "L'installation a réussi, mais le dossier ~/.local/bin n'est pas dans le PATH. Ajoutez-le à la configuration de votre shell, ouvrez une nouvelle fenêtre de terminal et relancez claude --version."
+    },
+    {
+      "q": "Comment mettre à jour Claude Code ?",
+      "a": "Avec le programme natif, la mise à jour se fait seule ; claude update la force. Avec Homebrew, WinGet ou npm, elle est manuelle."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What are the requirements to install Claude Code?",
+      "a": "A recent system (macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10, Alpine 3.19), 4 GB of RAM, an x64 or ARM64 processor, internet, and a paid Claude subscription or a Console account."
+    },
+    {
+      "q": "Do I need to install Node.js to use Claude Code?",
+      "a": "Not for the native installer: Anthropic's requirements list does not mention it. Node.js 22 or later is only required for an npm install."
+    },
+    {
+      "q": "Can I install Claude Code on Windows without WSL?",
+      "a": "Yes. The native install runs from PowerShell or CMD, without administrator rights. Git for Windows is optional. WSL 2 is for Linux toolchains and the sandbox, which native Windows does not support."
+    },
+    {
+      "q": "Which account do I need to sign in to Claude Code?",
+      "a": "A Pro, Max, Ultra, Team or Enterprise subscription, or a Claude Console account. The free claude.ai plan does not include Claude Code, according to Anthropic's documentation as of 6 December 2026."
+    },
+    {
+      "q": "What should I do when the terminal says \"command not found: claude\"?",
+      "a": "The install worked, but the ~/.local/bin folder is not in the PATH. Add it to your shell configuration, open a new terminal window and run claude --version again."
+    },
+    {
+      "q": "How do I update Claude Code?",
+      "a": "With the native installer, the update happens by itself; claude update forces it. With Homebrew, WinGet or npm, it is manual."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Claude Code",
+      "kicker_en": "§ Guide · Claude Code",
+      "h1_fr": "Comment installer Claude Code : <i class=\"acc\">macOS, Windows, Linux</i>",
+      "h1_en": "How to install Claude Code: <i class=\"acc\">macOS, Windows, Linux</i>",
+      "lede_fr": "Pour installer Claude Code, l'assistant d'intelligence artificielle d'Anthropic, ouvrez un terminal et collez la ligne du programme d'installation natif, la méthode recommandée sur macOS, Windows et Linux. Tapez ensuite claude, connectez-vous dans le navigateur avec votre compte, puis vérifiez avec claude --version.",
+      "lede_en": "To install Claude Code, Anthropic's artificial intelligence assistant, open a terminal and paste the line for the native installer, the recommended method on macOS, Windows and Linux. Then type claude, sign in with your account in the browser, and check with claude --version.",
+      "badges": [
+        {
+          "label_fr": "Documentation officielle d'Anthropic",
+          "label_en": "Official Anthropic documentation"
+        },
+        {
+          "label_fr": "État au 6 décembre 2026",
+          "label_en": "As of 6 December 2026"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "6 décembre 2026",
+      "updatedDate": "6 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Comment installer Claude Code ?",
+      "question_en": "How do you install Claude Code?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Au 6 décembre 2026, Anthropic recommande le programme d'installation natif : une ligne à coller dans le terminal, qui se met ensuite à jour tout seul. Il faut un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Console : l'offre gratuite de claude.ai ne donne pas accès à Claude Code.",
+      "answer_en": "As of 6 December 2026, Anthropic recommends the native installer: one line to paste into the terminal, which then keeps itself up to date. You need a Pro, Max, Ultra, Team or Enterprise subscription, or a Console account: the free claude.ai plan does not include Claude Code."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce qu'il faut avoir avant de commencer</h2><p>Claude Code est l'assistant de programmation de <a href=\"/ressources/guides/claude-ia\">Claude d'Anthropic</a> qui travaille dans vos fichiers : il lit un dossier, modifie des fichiers et lance des commandes.</p><p>Côté machine, la <a href=\"https://code.claude.com/docs/en/setup\" rel=\"noopener noreferrer\" target=\"_blank\">page d'installation d'Anthropic</a> demande :</p><ul><li>macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10 ou Alpine Linux 3.19, ou plus récent ;</li><li>4 Go de mémoire vive et un processeur x64 ou ARM64 ;</li><li>une connexion internet, depuis un pays pris en charge par Anthropic ;</li><li>un shell : Bash, Zsh, PowerShell ou CMD.</li></ul><p>Côté compte : un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Claude Console. L'offre gratuite de claude.ai n'en fait pas partie. Les abonnements sont comparés dans notre <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide des fonctionnalités de Claude pour une PME</a>.</p><p>Node.js ne figure pas dans les prérequis, et Git y est facultatif. Node.js 22 ou plus n'est exigé que par l'installation avec npm : inutile de l'installer d'abord. Sur un poste de PME, je recommande le programme natif : il se met à jour seul et n'exige rien d'installé avant.</p>",
+      "html_en": "<h2>What you need before you start</h2><p>Claude Code is the coding assistant of <a href=\"/ressources/guides/claude-ia\">Anthropic's Claude</a> that works in your files: it reads a folder, edits files and runs commands.</p><p>On the machine side, <a href=\"https://code.claude.com/docs/en/setup\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's setup page</a> asks for:</p><ul><li>macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10 or Alpine Linux 3.19, or later;</li><li>4 GB of RAM and an x64 or ARM64 processor;</li><li>an internet connection, from a country Anthropic supports;</li><li>a shell: Bash, Zsh, PowerShell or CMD.</li></ul><p>On the account side: a Pro, Max, Ultra, Team or Enterprise subscription, or a Claude Console account. The free claude.ai plan is not included. Subscriptions are compared in our <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide to Claude features for an SMB</a>.</p><p>Node.js is not in the requirements, and Git is optional there. Node.js 22 or later is only required for installing with npm: no need to install it first. On an SMB machine, I recommend the native installer: it updates itself and needs nothing installed beforehand.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Choisir",
+      "kicker_en": "§ Choose",
+      "heading_fr": "Quelle méthode d'installation choisir",
+      "heading_en": "Which installation method to choose",
+      "caption_fr": "D'après la page d'installation d'Anthropic.",
+      "caption_en": "Based on Anthropic's advanced setup page.",
+      "columns_fr": [
+        "Méthode",
+        "Mise à jour",
+        "Quand la choisir"
+      ],
+      "columns_en": [
+        "Method",
+        "Updates",
+        "When to choose it"
+      ],
+      "rows_fr": [
+        [
+          "Programme natif (recommandé)",
+          "Automatique",
+          "Un poste isolé : le cas de la plupart des PME"
+        ],
+        [
+          "Homebrew",
+          "Manuelle",
+          "Vous utilisez déjà Homebrew"
+        ],
+        [
+          "WinGet",
+          "Manuelle",
+          "Votre parc Windows passe par WinGet"
+        ],
+        [
+          "apt, dnf, apk",
+          "Avec le système",
+          "Un parc Linux géré"
+        ],
+        [
+          "npm",
+          "Manuelle",
+          "Seulement si Node.js 22 est déjà là, jamais avec sudo"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Native installer (recommended)",
+          "Automatic",
+          "A single machine: the case for most SMBs"
+        ],
+        [
+          "Homebrew",
+          "Manual",
+          "You already use Homebrew"
+        ],
+        [
+          "WinGet",
+          "Manual",
+          "Your Windows fleet goes through WinGet"
+        ],
+        [
+          "apt, dnf, apk",
+          "With the system",
+          "A managed Linux fleet"
+        ],
+        [
+          "npm",
+          "Manual",
+          "Only if Node.js 22 is already there, never with sudo"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Installer Claude Code sur macOS et Linux</h2><p>Ouvrez un terminal. Sur Mac : Cmd + Espace, tapez Terminal, puis Entrée. Sur Linux : Ctrl + Alt + T sur la plupart des distributions. Collez cette ligne et validez :</p><pre><code>curl -fsSL https://claude.ai/install.sh | bash</code></pre><p>Rien ne s'affiche pendant le téléchargement : laissez la fenêtre ouverte. À la fin, le terminal écrit « Claude Code successfully installed! ». Avec Homebrew, c'est cette ligne :</p><pre><code>brew install --cask claude-code</code></pre><p>Sur Alpine, installez d'abord bash et curl :</p><pre><code>apk add bash curl</code></pre><p>Pour apt, dnf et apk, Claude Code publie des dépôts signés. Leur installation passe par la vérification d'une clé : lisez la <a href=\"https://code.claude.com/docs/en/setup#install-with-linux-package-managers\" rel=\"noopener noreferrer\" target=\"_blank\">procédure d'Anthropic</a> à la source.</p><h2>Installer Claude Code sur Windows</h2><p>Windows a deux terminaux, avec deux commandes. PowerShell affiche <code>PS C:\\Users\\vous&gt;</code> en début de ligne, CMD affiche <code>C:\\Users\\vous&gt;</code>. Ouvrez PowerShell (Win + X, puis Windows PowerShell ou Terminal) et collez :</p><pre><code>irm https://claude.ai/install.ps1 | iex</code></pre><p>Dans CMD, c'est celle-ci, en entier :</p><pre><code>curl -fsSL https://claude.ai/install.cmd -o install.cmd &amp;&amp; install.cmd &amp;&amp; del install.cmd</code></pre><p>Pas besoin d'être administrateur. Git for Windows est facultatif : sans lui, Claude Code exécute ses commandes avec PowerShell, avec lui il passe par Git Bash. Avec WinGet, la ligne est celle-ci :</p><pre><code>winget install Anthropic.ClaudeCode</code></pre><p>Autre voie, WSL : lancez la ligne Linux dans votre distribution et démarrez <code>claude</code> depuis ce terminal.</p>",
+      "html_en": "<h2>Installing Claude Code on macOS and Linux</h2><p>Open a terminal. On a Mac: Cmd + Space, type Terminal, then Enter. On Linux: Ctrl + Alt + T on most distributions. Paste this line and press Enter:</p><pre><code>curl -fsSL https://claude.ai/install.sh | bash</code></pre><p>Nothing shows while it downloads: leave the window open. When it finishes, the terminal prints \"Claude Code successfully installed!\". With Homebrew, use this line:</p><pre><code>brew install --cask claude-code</code></pre><p>On Alpine, install bash and curl first:</p><pre><code>apk add bash curl</code></pre><p>For apt, dnf and apk, Claude Code publishes signed repositories. Installing from them means verifying a key: read <a href=\"https://code.claude.com/docs/en/setup#install-with-linux-package-managers\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's procedure</a> at the source.</p><h2>Installing Claude Code on Windows</h2><p>Windows has two terminals, with two commands. PowerShell shows <code>PS C:\\Users\\you&gt;</code> at the start of a line, CMD shows <code>C:\\Users\\you&gt;</code>. Open PowerShell (Win + X, then Windows PowerShell or Terminal) and paste:</p><pre><code>irm https://claude.ai/install.ps1 | iex</code></pre><p>In CMD, use this one, in full:</p><pre><code>curl -fsSL https://claude.ai/install.cmd -o install.cmd &amp;&amp; install.cmd &amp;&amp; del install.cmd</code></pre><p>You do not need to be an administrator. Git for Windows is optional: without it, Claude Code runs its commands with PowerShell, with it, it goes through Git Bash. With WinGet, the line is:</p><pre><code>winget install Anthropic.ClaudeCode</code></pre><p>Other route, WSL: run the Linux line in your distribution and start <code>claude</code> from that terminal.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Vérifier que l'installation a fonctionné</h2><p>Ouvrez une nouvelle fenêtre de terminal, puis lancez :</p><pre><code>claude --version</code></pre><p>Une installation qui marche affiche un numéro de version suivi de « (Claude Code) ». Pour un contrôle plus fin, <code>claude doctor</code> affiche en lecture seule l'état de l'installation et des réglages, avec les avertissements et leurs correctifs :</p><pre><code>claude doctor</code></pre><h2>Se connecter et lancer une première session</h2><p>Placez-vous dans le dossier à travailler et lancez Claude Code, en remplaçant le chemin par le vôtre :</p><pre><code>cd /path/to/your/project\nclaude</code></pre><p>Au premier lancement, un navigateur s'ouvre pour vous connecter. Sinon, la touche c copie l'adresse de connexion à coller dans le navigateur. Si la page affiche un code, collez-le en entier, dièse du milieu compris, à l'invite « Paste code here if prompted ». Le terminal affiche alors « Login successful ». Pour changer de compte, tapez <code>/login</code>.</p><p>Posez ensuite une question sur le dossier, par exemple « what does this project do? », l'exemple de la documentation. Claude Code lit seul les fichiers dont il a besoin. <code>/help</code> liste les commandes. Pour une première session, prenez un dossier de test : Claude Code demande d'ordinaire avant de modifier un fichier, mais autant apprendre sans enjeu. Le terminal vous rebute ? Anthropic propose aussi une application de bureau, pour macOS et Windows.</p>",
+      "html_en": "<h2>Checking that the installation worked</h2><p>Open a new terminal window, then run:</p><pre><code>claude --version</code></pre><p>A working installation prints a version number followed by \"(Claude Code)\". For a finer check, <code>claude doctor</code> prints, read-only, the state of the installation and settings, with warnings and their fixes:</p><pre><code>claude doctor</code></pre><h2>Signing in and starting a first session</h2><p>Go to the folder you want to work on and start Claude Code, replacing the path with your own:</p><pre><code>cd /path/to/your/project\nclaude</code></pre><p>On first launch, a browser opens for you to sign in. Otherwise, the c key copies the sign-in address to paste into your browser. If the page shows a code, paste it in full, including the hash in the middle, at the \"Paste code here if prompted\" prompt. The terminal then prints \"Login successful\". To switch accounts, type <code>/login</code>.</p><p>Then ask a question about the folder, for example \"what does this project do?\", the documentation's own example. Claude Code reads the files it needs by itself. <code>/help</code> lists the commands. For a first session, pick a test folder: Claude Code usually asks before changing a file, but you might as well learn with nothing at stake. Not keen on the terminal? Anthropic also offers a desktop app, for macOS and Windows.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Mettre à jour Claude Code</h2><p>Avec le programme natif, rien à faire : Claude Code cherche une mise à jour au démarrage puis régulièrement, la télécharge en arrière-plan, et elle s'applique au lancement suivant. Pour la forcer :</p><pre><code>claude update</code></pre><p>Homebrew, WinGet, apt, dnf et apk ne se mettent pas à jour seuls par défaut : relancez <code>brew upgrade claude-code</code>, <code>winget upgrade Anthropic.ClaudeCode</code> ou la mise à jour système. Avec npm : <code>npm install -g @anthropic-ai/claude-code@latest</code>.</p><p>Dans <code>/config</code>, le canal <code>stable</code> sert une version vieille d'environ une semaine ; <code>latest</code> reçoit tout dès la sortie. Pour des postes que personne ne veut dépanner un lundi matin, je prendrais stable. Attention : sur une installation native, ce choix peut ramener à une version plus ancienne que la vôtre ; dans <code>/config</code>, l'option qui garde la version actuelle évite le recul.</p><h2>Désinstaller Claude Code</h2><p>La commande dépend de la méthode d'installation. Programme natif sur macOS, Linux ou WSL :</p><pre><code>rm -f ~/.local/bin/claude\nrm -rf ~/.local/share/claude</code></pre><p>Sur Windows, dans PowerShell :</p><pre><code>Remove-Item -Path \"$env:USERPROFILE\\.local\\bin\\claude.exe\" -Force\nRemove-Item -Path \"$env:USERPROFILE\\.local\\share\\claude\" -Recurse -Force</code></pre><p>Avec Homebrew : <code>brew uninstall --cask claude-code</code> (ou <code>claude-code@latest</code> selon le cask installé). Avec WinGet : <code>winget uninstall Anthropic.ClaudeCode</code>. Avec npm : <code>npm uninstall -g @anthropic-ai/claude-code</code>. Si <code>claude</code> répond encore, une seconde installation traîne : <code>which -a claude</code> (macOS, Linux) ou <code>where.exe claude</code> (Windows) la trouvent. Vos réglages et l'historique des sessions vivent dans <code>~/.claude</code> et <code>~/.claude.json</code> : les supprimer efface tout, gardez-les si vous réinstallez.</p>",
+      "html_en": "<h2>Updating Claude Code</h2><p>With the native installer there is nothing to do: Claude Code checks for an update at startup and periodically, downloads it in the background, and it applies at the next launch. To force it:</p><pre><code>claude update</code></pre><p>Homebrew, WinGet, apt, dnf and apk do not update themselves by default: rerun <code>brew upgrade claude-code</code>, <code>winget upgrade Anthropic.ClaudeCode</code> or the system update. With npm: <code>npm install -g @anthropic-ai/claude-code@latest</code>.</p><p>In <code>/config</code>, the <code>stable</code> channel serves a version about a week old; <code>latest</code> gets everything as soon as it ships. For machines nobody wants to debug on a Monday morning, I would pick stable. Mind this: on a native install, that choice can move you back to a version older than yours; in <code>/config</code>, the option that keeps your current version avoids the step back.</p><h2>Uninstalling Claude Code</h2><p>The command depends on the installation method. Native installer on macOS, Linux or WSL:</p><pre><code>rm -f ~/.local/bin/claude\nrm -rf ~/.local/share/claude</code></pre><p>On Windows, in PowerShell:</p><pre><code>Remove-Item -Path \"$env:USERPROFILE\\.local\\bin\\claude.exe\" -Force\nRemove-Item -Path \"$env:USERPROFILE\\.local\\share\\claude\" -Recurse -Force</code></pre><p>With Homebrew: <code>brew uninstall --cask claude-code</code> (or <code>claude-code@latest</code> depending on the cask installed). With WinGet: <code>winget uninstall Anthropic.ClaudeCode</code>. With npm: <code>npm uninstall -g @anthropic-ai/claude-code</code>. If <code>claude</code> still answers, a second installation is lying around: <code>which -a claude</code> (macOS, Linux) or <code>where.exe claude</code> (Windows) will find it. Your settings and session history live in <code>~/.claude</code> and <code>~/.claude.json</code>: deleting them wipes everything, keep them if you reinstall.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Réparer l'erreur « command not found: claude »</h2><p>C'est la première erreur de la liste d'Anthropic : l'installation a réussi, mais le dossier <code>~/.local/bin</code> (<code>%USERPROFILE%\\.local\\bin</code> sous Windows) n'est pas dans le PATH de votre shell. Sur Mac, où Zsh est le shell par défaut :</p><pre><code>echo 'export PATH=\"$HOME/.local/bin:$PATH\"' &gt;&gt; ~/.zshrc\nsource ~/.zshrc</code></pre><p>Sur Linux avec Bash :</p><pre><code>echo 'export PATH=\"$HOME/.local/bin:$PATH\"' &gt;&gt; ~/.bashrc\nsource ~/.bashrc</code></pre><p>Sous Windows, dans PowerShell, puis redémarrez le terminal :</p><pre><code>$currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')\n[Environment]::SetEnvironmentVariable('PATH', \"$currentPath;$env:USERPROFILE\\.local\\bin\", 'User')</code></pre><p>Ouvrez ensuite une nouvelle fenêtre : un terminal déjà ouvert garde l'ancien PATH.</p>",
+      "html_en": "<h2>Fixing the \"command not found: claude\" error</h2><p>This is the first error on Anthropic's list: the install worked, but the <code>~/.local/bin</code> folder (<code>%USERPROFILE%\\.local\\bin</code> on Windows) is not in your shell's PATH. On a Mac, where Zsh is the default shell:</p><pre><code>echo 'export PATH=\"$HOME/.local/bin:$PATH\"' &gt;&gt; ~/.zshrc\nsource ~/.zshrc</code></pre><p>On Linux with Bash:</p><pre><code>echo 'export PATH=\"$HOME/.local/bin:$PATH\"' &gt;&gt; ~/.bashrc\nsource ~/.bashrc</code></pre><p>On Windows, in PowerShell, then restart the terminal:</p><pre><code>$currentPath = [Environment]::GetEnvironmentVariable('PATH', 'User')\n[Environment]::SetEnvironmentVariable('PATH', \"$currentPath;$env:USERPROFILE\\.local\\bin\", 'User')</code></pre><p>Then open a new window: a terminal that was already open keeps the old PATH.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ Dépanner",
+      "kicker_en": "§ Troubleshoot",
+      "heading_fr": "Les autres erreurs courantes",
+      "heading_en": "The other common errors",
+      "caption_fr": "D'après la page de dépannage d'Anthropic, au 6 décembre 2026.",
+      "caption_en": "Based on Anthropic's troubleshooting page, as of 6 December 2026.",
+      "columns_fr": [
+        "Ce que vous voyez",
+        "Cause",
+        "Remède"
+      ],
+      "columns_en": [
+        "What you see",
+        "Cause",
+        "Fix"
+      ],
+      "rows_fr": [
+        [
+          "'irm' is not recognized, ou The token '&&' is not a valid statement separator",
+          "La commande d'un terminal collée dans l'autre",
+          "PowerShell pour la commande irm, CMD pour la commande curl"
+        ],
+        [
+          "syntax error near unexpected token '<', ou erreur 403 au téléchargement",
+          "Une page web est revenue à la place du script",
+          "Suivre la page de dépannage d'Anthropic, qui propose d'autres méthodes"
+        ],
+        [
+          "Claude Code on Windows requires either Git for Windows (for bash) or PowerShell",
+          "Aucun des deux shells n'a été trouvé",
+          "Installer Git for Windows, ou ajouter PowerShell au PATH"
+        ],
+        [
+          "This organization has been disabled, malgré un abonnement actif",
+          "Une ancienne clé ANTHROPIC_API_KEY, restée dans votre profil de shell, passe avant l'abonnement",
+          "Supprimer la variable et la retirer du profil de shell"
+        ]
+      ],
+      "rows_en": [
+        [
+          "'irm' is not recognized, or The token '&&' is not a valid statement separator",
+          "One terminal's command pasted into the other",
+          "PowerShell for the irm command, CMD for the curl command"
+        ],
+        [
+          "syntax error near unexpected token '<', or a 403 error on download",
+          "A web page came back instead of the script",
+          "Follow Anthropic's troubleshooting page, which offers other methods"
+        ],
+        [
+          "Claude Code on Windows requires either Git for Windows (for bash) or PowerShell",
+          "Neither shell was found",
+          "Install Git for Windows, or add PowerShell to the PATH"
+        ],
+        [
+          "This organization has been disabled, despite an active subscription",
+          "An old ANTHROPIC_API_KEY left in your shell profile takes precedence over the subscription",
+          "Unset the variable and remove it from the shell profile"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Après l'installation : équipes, extensions, formation</h2><p>Un poste installé n'est pas un déploiement. Dès que plusieurs personnes s'y mettent, droits, permissions et politique d'usage comptent : voir <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>. Pour l'étendre avec du code, voyez les <a href=\"/ressources/guides/claude-code-mods\">mods Claude Code</a>. Entre Claude Code et un éditeur assisté, le <a href=\"/ressources/comparatifs/claude-code-vs-cursor\">comparatif Claude Code et Cursor</a> tranche. Pour que vos équipes l'utilisent sans tâtonner, y compris sans formation de développeur, notre <a href=\"/formations/claude-code\">formation Claude Code</a> part de leurs propres tâches.</p>",
+      "html_en": "<h2>After the install: teams, extensions, training</h2><p>One installed machine is not a rollout. Once several people use it, rights, permissions and the usage policy matter: see <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code for business</a>. To extend it with code, see the <a href=\"/ressources/guides/claude-code-mods\">Claude Code mods</a>. Between Claude Code and an AI-assisted editor, the <a href=\"/ressources/comparatifs/claude-code-vs-cursor\">Claude Code vs Cursor comparison</a> settles it. For your teams to use it without fumbling, including without developer training, our <a href=\"/formations/claude-code\">Claude Code training</a> starts from their own tasks.</p>"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Going further",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Déployer Claude Code dans une équipe",
+          "title_en": "Rolling Claude Code out to a team",
+          "lead_fr": "Sécurité, permissions et coûts, avant le deuxième poste.",
+          "lead_en": "Security, permissions and costs to settle before the second machine.",
+          "href": "/ressources/guides/claude-code-entreprise"
+        },
+        {
+          "kicker_fr": "Comparatif",
+          "kicker_en": "Comparison",
+          "title_fr": "Terminal ou éditeur assisté",
+          "title_en": "Terminal or AI editor",
+          "lead_fr": "Un agent dans le terminal ou un éditeur assisté.",
+          "lead_en": "A terminal agent or an AI-assisted editor.",
+          "href": "/ressources/comparatifs/claude-code-vs-cursor"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Un intégrateur pour Claude",
+          "title_en": "An integrator for Claude",
+          "lead_fr": "Réglages d'administration, connecteurs, règles d'usage.",
+          "lead_en": "Admin settings, connectors, usage rules.",
+          "href": "/services/integration-claude"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "h2_fr": "Questions fréquentes sur l'installation de Claude Code",
+      "h2_en": "Frequently asked questions about installing Claude Code",
+      "items": [
+        {
+          "q_fr": "Quels sont les prérequis pour installer Claude Code ?",
+          "a_fr": "Un système récent (macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10, Alpine 3.19), 4 Go de mémoire vive, un processeur x64 ou ARM64, internet, et un abonnement payant à Claude ou un compte Console.",
+          "q_en": "What are the requirements to install Claude Code?",
+          "a_en": "A recent system (macOS 13.0, Windows 10 version 1809, Ubuntu 20.04, Debian 10, Alpine 3.19), 4 GB of RAM, an x64 or ARM64 processor, internet, and a paid Claude subscription or a Console account."
+        },
+        {
+          "q_fr": "Faut-il installer Node.js pour utiliser Claude Code ?",
+          "a_fr": "Non pour le programme d'installation natif : la liste des prérequis d'Anthropic ne le mentionne pas. Node.js 22 ou plus n'est exigé que pour une installation par npm.",
+          "q_en": "Do I need to install Node.js to use Claude Code?",
+          "a_en": "Not for the native installer: Anthropic's requirements list does not mention it. Node.js 22 or later is only required for an npm install."
+        },
+        {
+          "q_fr": "Peut-on installer Claude Code sur Windows sans WSL ?",
+          "a_fr": "Oui. L'installation native se lance depuis PowerShell ou CMD, sans droits d'administrateur. Git for Windows est facultatif. WSL 2 sert aux outils Linux et au bac à sable, que Windows natif ne prend pas en charge.",
+          "q_en": "Can I install Claude Code on Windows without WSL?",
+          "a_en": "Yes. The native install runs from PowerShell or CMD, without administrator rights. Git for Windows is optional. WSL 2 is for Linux toolchains and the sandbox, which native Windows does not support."
+        },
+        {
+          "q_fr": "Quel compte faut-il pour se connecter à Claude Code ?",
+          "a_fr": "Un abonnement Pro, Max, Ultra, Team ou Enterprise, ou un compte Claude Console. L'offre gratuite de claude.ai n'inclut pas Claude Code, d'après la documentation d'Anthropic au 6 décembre 2026.",
+          "q_en": "Which account do I need to sign in to Claude Code?",
+          "a_en": "A Pro, Max, Ultra, Team or Enterprise subscription, or a Claude Console account. The free claude.ai plan does not include Claude Code, according to Anthropic's documentation as of 6 December 2026."
+        },
+        {
+          "q_fr": "Que faire quand le terminal répond « command not found: claude » ?",
+          "a_fr": "L'installation a réussi, mais le dossier ~/.local/bin n'est pas dans le PATH. Ajoutez-le à la configuration de votre shell, ouvrez une nouvelle fenêtre de terminal et relancez claude --version.",
+          "q_en": "What should I do when the terminal says \"command not found: claude\"?",
+          "a_en": "The install worked, but the ~/.local/bin folder is not in the PATH. Add it to your shell configuration, open a new terminal window and run claude --version again."
+        },
+        {
+          "q_fr": "Comment mettre à jour Claude Code ?",
+          "a_fr": "Avec le programme natif, la mise à jour se fait seule ; claude update la force. Avec Homebrew, WinGet ou npm, elle est manuelle.",
+          "q_en": "How do I update Claude Code?",
+          "a_en": "With the native installer, the update happens by itself; claude update forces it. With Homebrew, WinGet or npm, it is manual."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Claude Code",
+      "kicker_en": "§ Claude Code",
+      "h2_fr": "Installer Claude Code sur dix postes, avec les bons réglages.",
+      "h2_en": "Install Claude Code on ten machines, with the right settings.",
+      "subtitle_fr": "L'audit de 45 minutes est gratuit. On regarde qui doit utiliser Claude Code chez vous et avec quels réglages, et vous repartez avec un plan de déploiement.",
+      "subtitle_en": "The 45-minute audit is free. We look at who should use Claude Code in your company and with which settings, and you leave with a rollout plan.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Faire déployer par Waimia",
+          "label_en": "Have Waimia deploy it",
+          "href": "/services/integration-claude",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
