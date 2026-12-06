@@ -241,6 +241,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
@@ -4787,6 +4796,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
@@ -7065,6 +7083,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 11,
       "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 9,
+      "label": "#9",
       "background": "paper"
     },
     {
@@ -10238,6 +10292,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 4,
+      "label": "Ce que Claude Desktop change par rapport au navigateur",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
@@ -12428,6 +12492,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 11,
+      "label": "Questions fréquentes sur Claude Desktop",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
@@ -14335,6 +14408,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 12,
+      "label": "Savoir quoi installer, sur quels postes, avec quelles règles.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
@@ -16204,6 +16286,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 0,
       "label": "Claude Design : usages en PME, limites et alternatives",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 0,
+      "label": "Claude Desktop : télécharger, installer, bien s'en servir",
       "background": "paper"
     },
     {
@@ -19127,6 +19218,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 5,
+      "label": "Installer Claude Desktop sur Mac ou Windows en quatre étapes",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
@@ -20641,6 +20741,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 10,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
@@ -21605,6 +21714,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 12,
       "label": "Claude Design suffit, ou il faut un professionnel ?",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 8,
+      "label": "Installer l'application, ou rester sur le navigateur",
       "background": "paper-2"
     },
     {
