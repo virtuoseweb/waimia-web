@@ -211,18 +211,18 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S40 | Simon | Simon | Suivi trimestriel du panel Semrush (compte partagé). |  |
 | S41 | agent, après D24 | bloquée D24 | Hub « Prix de Claude » absent ; D24 « nouvelle », non tranchée. Goal-registre :86 la confirme bloquée. |  |
 | S42 | agent | en-PR #205 | PR #205 : integration-claude.json et donnees-reporting.json ; accueil via #213 (H1) ; automatisations laissée à systemes-operationnels-ia (goal-registre :73, M.10) ; agent-support-client et agents-ia-open-source relèvent des silos S90 (#215). Partiel. |  |
-| S43 | agent | à-faire | Aucun guide claude-desktop ; guides/claude-code-entreprise.json existe, section installation et prix non confirmée. |  |
+| S43 | agent | en-PR #240 | `guides/claude-desktop` créé (L.4 n° 2), PR #240 ; voir le registre. |  |
 | S44 | agent | caduque | Tranchée par l'audit Semrush du 02/12 : JSON-LD lu sur 100 % des pages sans erreur (P01 §14 point 1, ligne 259). |  |
 | S45 | agent | en-PR #205 | PR #205 ajoute docs/seo/table-requetes-par-page.csv (table versée au dépôt). |  |
 | S46 | agent | à-vérifier | Pages dots et agent-ia-toujours-actif révisées par la routine depuis le 23/11 (commits 93727dc7, f69591a2, 4712e8a1) ; goal-registre :85 « à faire », mais l'état des 4 cannibalisations n'est pas relu. |  |
 | S47 | agent | à-faire | 17 pages listées au K.3/K.4.2 (hors pack) ; goal-registre ne les mentionne pas comme faites. |  |
 | S48 | agent + Simon | à-faire | Agent : hub formations, sections ville, mention Qualiopi. Simon : accord Akigora. D29 (03/12) tranche les villes gardées. |  |
-| S49 | agent | à-faire | guides/agent-ia-definition.json existe ; section « IA agentique » non confirmée ; goal-registre :89 la place avant S72. |  |
-| S50 | agent | à-faire | Aucune page « Installer n8n » ; guides/n8n-auto-heberge-rgpd.json existe. |  |
+| S49 | agent | en-PR #237 | section « IA agentique » sourcée, PR #237, CI verte. |  |
+| S50 | agent | en-PR #245 | `guides/installer-n8n` créé (L.4 n° 11), PR #245. |  |
 | S51 | agent | à-vérifier | Coché « oui » dans R2 (relevé Ahrefs du 01/12) ; aucune trace sur origin/main. |  |
 | S52 | Simon | Simon | Éligibilité à l'annuaire partenaires de claude.com (compte de Simon). |  |
 | S53 | Simon | Simon | Ouvrir la newsletter Substack (compte de Simon). |  |
-| S54 | agent | à-faire | guides/ai-act-pme-calendrier.json existe ; « Calendrier des sorties Claude 2026 » et « Prix des LLM pour PME » absents. |  |
+| S54 | agent | bloquée (#236) | `outils/prix-llm-pme` (#258) et `outils/calendrier-sorties-claude` (#259) créés ; critère CTA en attente de `quickCall` (#236). |  |
 | S55 | Simon | Simon | Campagne de 10 contacts éditoriaux sur 6 mois (e-mails de Simon). |  |
 | S56 | agent | à-vérifier | Coché « oui » dans R2 (reprise du 01/12, annexe) ; aucune trace sur origin/main. |  |
 | S57 | agent, puis Simon pour l'envoi | à-faire | docs/seo/disavow-waimia.txt absent (seul disavow-candidats-2026-10-13.txt) ; nécessite l'export Ahrefs ; l'envoi reste à Simon. |  |
@@ -234,17 +234,17 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S63 | agent | en PR | PR #233 : 21 pages ; 25 sans « IA » nominal en tête ou déjà conformes (liste dans la PR) ; 16 après fusion des PR ouvertes. |  |
 | S64 | Simon | Simon | Position Tracking Semrush (compte partagé qui efface les projets). |  |
 | S65 | agent | en PR | PR #234. |  |
-| S66 | agent | à-faire | goal-registre :84 « à faire » ; guides/claude-ia à 30 liens entrants visés. |  |
-| S67 | agent | à-faire | goal-registre :84 « à faire ». |  |
+| S66 | agent | en-PR #256 | 46 contenus ; liens entrants mesurés sur build servi (claude-ia 35, application-metier 13, n8n 18, choisir-agence 17). |  |
+| S67 | agent | en-PR #257 | 2 pages passent de 0 à 1 lien contextuel ; partie doublons écartée. |  |
 | S68 | agent, après D25 | bloquée D25 | D25 « nouvelle », non tranchée (goal-registre :87). |  |
 | S69 | agent, après D26 | bloquée D26 | D26 « nouvelle », non tranchée (goal-registre :88). |  |
-| S70 | agent | à-faire | goal-registre :85 « à faire, redirection seulement si GSC confirme » ; les 4 pages « toujours actif » existent. |  |
-| S71 | agent | à-faire | goal-registre :84 « à faire » ; aucun bloc « Pour aller plus loin » par sous-thème. |  |
-| S72 | agent | à-faire | goal-registre :89 : dans le goal depuis le 6/12, après S49 ; S65 (carte) d'abord. |  |
+| S70 | agent | écartée | aucune requête partagée dans l'export GSC du 5/12 ; condition « si GSC confirme » non remplie (registre). |  |
+| S71 | agent | en-PR #261 + bloquée | dossier des guides piliers à 15 liens (#261) ; sources des piliers et sous-piliers : questions à Simon (registre). |  |
+| S72 | agent | en-PR (#240 à #251, #258, #259) | créations L.4 faisables en PR ; les autres bloquées, une question chacune (registre). |  |
 | S73 | agent, PR | en-PR #207 | PR #207 : src/content/guides/claude-ia.json, scripts/check-escaped-hrefs.mjs et package.json (garde au prebuild) ; CI SUCCESS. | 1 (via S11) |
 | S74 | agent | caduque | Reprise par S99 (H1 « Agence IA pour PME », R2 : « reprend S74 ») ; PR #213. La section de 250 mots « Comment se passe une mission » n'est pas dans S99 : à rattacher à S39 si voulue. |  |
-| S75 | agent | à-faire | goal-registre :83 « à faire » ; le seoTitle_fr a déjà 57 caractères avec « Application métier » (« Application métier : définition simple et exemples en PME ») : restent schéma ou image, section comparative, réduction du texte. |  |
-| S76 | agent | à-faire | goal-registre :83 « à faire ». |  |
+| S75 | agent | bloquée (#256, 27/12) | title modifié le 6/12 (règle des 3 semaines) ; maillage du pilier dans #256. |  |
+| S76 | agent | en-PR #254 | CI verte, requête OUI ×3. |  |
 | S77 | agent | à-faire | Tableaux M.2 hors pack ; aucun commit. |  |
 | S78 | agent, PR, après D27 | bloquée D27 | D27 « nouvelle », non tranchée (goal-registre :26). |  |
 | S79 | agent | en PR | PR #231 : 4 pages ; claude-code-mods à partir du 10/12, tarifs/marketing-digital à partir du 14/12. |  |
@@ -272,7 +272,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S101 | agent, une page par semaine | à-faire | Remonter application-metier-exemples-pme puis automatisation-factures-fournisseurs-pme, une page par semaine ; aucune mesure à 4 semaines. |  |
 | S102 | Simon | Simon | Fiches Sortlist, La Fabrique du Net, Cloudlist ; demandes aux clients (compte de Simon). |  |
 | S103 | routine, mensuel | routine | Qui = routine, mensuel ; revue du CTR des positions 1 à 10 (ROUTINE.md, collecte GSC). |  |
-| S104 | agent, PR | à-faire | goal-registre :83 « à faire » ; mention OPCO dans les CTA des actualités Claude et formations/claude. |  |
+| S104 | agent, PR | en-PR #255 + bloquée (#236) | `formations/claude` dans #255 ; CTA des actualités après #236. |  |
 | S105 | agent, PR, après une clé d'API Umami fournie par Simon | bloquée (clé API Umami de Simon, hors R1) | R2 : après une clé d'API Umami fournie par Simon. PR #208 couvre une lecture Umami hebdomadaire par navigateur, pas l'API. |  |
 
 ## Résumé
