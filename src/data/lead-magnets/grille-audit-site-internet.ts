@@ -13,7 +13,7 @@ export const data: LeadMagnetPage = {
   kicker_fr: 'PDF · Dirigeants et responsables de PME',
   kicker_en: 'PDF · SMB owners and managers',
   promise_fr:
-    "Corriger votre site ou le refaire : la grille que je passe en rendez-vous vous le fait trancher en 45 minutes. Huit axes à cocher, pour chacun le geste ou l'outil gratuit qui vérifie le point et le signal d'alerte à repérer, puis une règle de décision.",
+    "Corriger votre site internet ou le refaire : cette grille d'audit, celle que je passe en rendez-vous, vous le fait trancher en 45 minutes. Huit axes à cocher, pour chacun le geste ou l'outil gratuit qui vérifie le point et le signal d'alerte à repérer, puis une règle de décision.",
   promise_en:
     "Audit your site in 45 minutes with the grid Waimia uses in meetings. Eight axes to tick, the gesture or free tool to check each point, the warning sign to look for, then a decision: fix the current site or rebuild it.",
   format_fr: 'PDF A4 · 10 pages',
