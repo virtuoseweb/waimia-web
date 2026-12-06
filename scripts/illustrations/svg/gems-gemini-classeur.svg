@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un homme porte une grosse pierre taillée vers un grand
+       meuble à tiroirs, dont un collègue, sur une échelle, range des fiches dans
+       les tiroirs ouverts ; la pierre précieuse unique devient une série de fiches
+       qu'on combine ». Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <g id="drawer">
+      <rect x="0" y="0" width="64" height="40" fill="{{shape}}"/>
+      <rect x="0" y="0" width="64" height="40" fill="none" stroke="{{deep}}" stroke-width="3" opacity="0.45"/>
+      <rect x="24" y="17" width="16" height="6" rx="3" fill="{{light}}"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <ellipse cx="260" cy="120" rx="110" ry="18" fill="{{light}}"/>
+  <ellipse cx="330" cy="104" rx="56" ry="15" fill="{{light}}"/>
+  <ellipse cx="1240" cy="150" rx="90" ry="16" fill="{{light}}"/>
+
+  <!-- Sol -->
+  <rect y="480" width="1456" height="144" fill="{{ground}}"/>
+  <rect y="480" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="548" width="1456" height="76" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- Le grand meuble à tiroirs : la grande forme -->
+  <rect x="700" y="96" width="420" height="384" fill="{{shape}}"/>
+  <rect x="690" y="84" width="440" height="16" fill="{{shape}}"/>
+  <g transform="translate(722 116)">
+    <use href="#drawer" transform="translate(0 0)"/>
+    <use href="#drawer" transform="translate(78 0)"/>
+    <use href="#drawer" transform="translate(156 0)"/>
+    <use href="#drawer" transform="translate(234 0)"/>
+    <use href="#drawer" transform="translate(312 0)"/>
+    <use href="#drawer" transform="translate(0 54)"/>
+    <use href="#drawer" transform="translate(78 54)"/>
+    <use href="#drawer" transform="translate(234 54)"/>
+    <use href="#drawer" transform="translate(312 54)"/>
+    <use href="#drawer" transform="translate(0 108)"/>
+    <use href="#drawer" transform="translate(156 108)"/>
+    <use href="#drawer" transform="translate(234 108)"/>
+    <use href="#drawer" transform="translate(312 108)"/>
+    <use href="#drawer" transform="translate(0 162)"/>
+    <use href="#drawer" transform="translate(78 162)"/>
+    <use href="#drawer" transform="translate(156 162)"/>
+    <use href="#drawer" transform="translate(312 162)"/>
+    <use href="#drawer" transform="translate(0 216)"/>
+    <use href="#drawer" transform="translate(78 216)"/>
+    <use href="#drawer" transform="translate(156 216)"/>
+    <use href="#drawer" transform="translate(234 216)"/>
+    <use href="#drawer" transform="translate(312 216)"/>
+    <use href="#drawer" transform="translate(0 270)"/>
+    <use href="#drawer" transform="translate(78 270)"/>
+    <use href="#drawer" transform="translate(156 270)"/>
+    <use href="#drawer" transform="translate(234 270)"/>
+    <use href="#drawer" transform="translate(312 270)"/>
+  </g>
+  <!-- Tiroirs ouverts : cases sombres et tiroirs tirés, fiches qui dépassent -->
+  <rect x="878" y="170" width="64" height="40" fill="{{deep}}"/>
+  <rect x="878" y="170" width="64" height="40" fill="{{deep}}"/>
+  <path d="M878 210 L862 226 L946 226 L942 210 Z" fill="{{shape}}"/>
+  <rect x="868" y="200" width="70" height="26" fill="{{shape}}"/>
+  <rect x="880" y="188" width="8" height="16" fill="{{light}}"/>
+  <rect x="894" y="184" width="8" height="20" fill="{{light}}"/>
+  <rect x="908" y="190" width="8" height="14" fill="{{light}}"/>
+  <rect x="800" y="224" width="64" height="40" fill="{{deep}}"/>
+  <rect x="956" y="278" width="64" height="40" fill="{{deep}}"/>
+  <rect x="1034" y="278" width="64" height="40" fill="{{deep}}"/>
+  <rect x="1028" y="306" width="74" height="24" fill="{{shape}}"/>
+  <rect x="1040" y="294" width="8" height="16" fill="{{light}}"/>
+  <rect x="1056" y="290" width="8" height="20" fill="{{light}}"/>
+  <!-- Pieds du meuble -->
+  <rect x="712" y="480" width="18" height="10" fill="{{deep}}"/>
+  <rect x="1090" y="480" width="18" height="10" fill="{{deep}}"/>
+
+  <!-- Échelle contre le meuble -->
+  <g fill="{{subject}}">
+    <rect x="618" y="190" width="7" height="292" transform="rotate(6 650 482)"/>
+    <rect x="676" y="190" width="7" height="292" transform="rotate(6 650 482)"/>
+  </g>
+  <g fill="{{subject}}" transform="rotate(6 650 482)">
+    <rect x="621" y="230" width="60" height="5"/>
+    <rect x="621" y="280" width="60" height="5"/>
+    <rect x="621" y="330" width="60" height="5"/>
+    <rect x="621" y="380" width="60" height="5"/>
+    <rect x="621" y="430" width="60" height="5"/>
+  </g>
+  <!-- L'homme sur l'échelle, une fiche à la main vers le tiroir ouvert -->
+  <use href="#man" transform="translate(667 331) scale(0.8)"/>
+  <path d="M674 272 L708 250" stroke="{{subject}}" stroke-width="6" stroke-linecap="round"/>
+  <rect x="704" y="234" width="12" height="18" fill="{{light}}" transform="rotate(20 710 243)"/>
+
+  <!-- L'homme qui apporte la grosse pierre taillée -->
+  <use href="#man" transform="translate(360 486)"/>
+  <g transform="translate(398 382)">
+    <path d="M-46 0 L-26 -26 L26 -26 L46 0 L0 58 Z" fill="{{detail}}"/>
+    <path d="M-46 0 L46 0" stroke="{{deep}}" stroke-width="3" opacity="0.5"/>
+    <path d="M-26 -26 L-12 0 L0 58 L12 0 L26 -26" fill="none" stroke="{{deep}}" stroke-width="3" opacity="0.5"/>
+    <path d="M-26 -26 L-10 -10 L0 -26 L10 -10 L26 -26" fill="{{light}}" opacity="0.35"/>
+  </g>
+  <path d="M368 412 L386 398" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Le socle vide, derrière, d'où vient la pierre -->
+  <rect x="140" y="420" width="70" height="60" fill="{{deep}}" opacity="0.8"/>
+  <rect x="130" y="410" width="90" height="12" fill="{{deep}}"/>
+
+  <!-- Ombres portées -->
+  <ellipse cx="362" cy="487" rx="26" ry="4" fill="{{deep}}" opacity="0.3"/>
+  <rect x="700" y="482" width="420" height="8" fill="{{deep}}" opacity="0.25"/>
+</svg>

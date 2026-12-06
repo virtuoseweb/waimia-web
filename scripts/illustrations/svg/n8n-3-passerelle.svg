@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « deux plateaux séparés par un ravin : à gauche le plateau bas,
+       où un homme trie des caisses (une mise de côté), à droite un plateau plus haut ;
+       une passerelle étroite monte de l'un à l'autre, et un second homme la gravit
+       avec une caisse ; rien ne redescend ». Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <g id="crate">
+      <rect x="0" y="0" width="40" height="32" fill="{{shape}}"/>
+      <rect x="0" y="0" width="40" height="5" fill="{{deep}}" opacity="0.35"/>
+      <rect x="18" y="5" width="4" height="27" fill="{{deep}}" opacity="0.3"/>
+    </g>
+  </defs>
+
+  <!-- Ciel -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <circle cx="1120" cy="150" r="78" fill="{{light}}"/>
+  <ellipse cx="300" cy="120" rx="110" ry="20" fill="{{light}}"/>
+  <ellipse cx="370" cy="104" rx="60" ry="17" fill="{{light}}"/>
+
+  <!-- Fond du ravin -->
+  <rect y="520" width="1456" height="104" fill="{{deep}}"/>
+
+  <!-- Plateau bas, à gauche -->
+  <path d="M0 440 L610 440 L640 470 L622 520 L0 520 Z" fill="{{ground}}"/>
+  <rect y="440" width="610" height="4" fill="{{deep}}" opacity="0.4"/>
+  <path d="M0 470 L610 470 L630 500 L0 500 Z" fill="{{soft}}" opacity="0.35"/>
+
+  <!-- Plateau haut, à droite : la grande forme -->
+  <path d="M860 300 L1456 300 L1456 520 L846 520 L872 420 L850 360 Z" fill="{{shape}}"/>
+  <rect x="860" y="300" width="596" height="5" fill="{{deep}}" opacity="0.35"/>
+  <path d="M900 340 L1456 340 L1456 352 L896 352 Z" fill="{{deep}}" opacity="0.18"/>
+
+  <!-- Passerelle montante -->
+  <g fill="{{subject}}">
+    <path d="M560 440 L870 300 L870 308 L566 448 Z"/>
+    <rect x="600" y="400" width="4" height="40"/>
+    <rect x="700" y="356" width="4" height="40"/>
+    <rect x="800" y="312" width="4" height="40"/>
+  </g>
+  <path d="M560 412 L870 272" stroke="{{subject}}" stroke-width="3" fill="none"/>
+
+  <!-- Caisses triées sur le plateau bas -->
+  <use href="#crate" transform="translate(240 408)"/>
+  <use href="#crate" transform="translate(284 408)"/>
+  <use href="#crate" transform="translate(262 376)"/>
+  <use href="#crate" transform="translate(340 408)"/>
+  <!-- la caisse mise de côté, sombre, à l'écart -->
+  <g transform="translate(120 410) rotate(-8)">
+    <rect x="0" y="0" width="40" height="32" fill="{{deep}}"/>
+    <rect x="18" y="0" width="4" height="32" fill="{{shadow}}" opacity="0.5"/>
+  </g>
+
+  <!-- L'homme qui inspecte, une feuille à la main -->
+  <use href="#man" transform="translate(205 440) scale(0.95)"/>
+  <rect x="210" y="364" width="16" height="20" fill="{{light}}" transform="rotate(12 218 374)"/>
+
+  <!-- L'homme qui monte avec une caisse -->
+  <use href="#man" transform="translate(735 361) scale(0.85)"/>
+  <rect x="728" y="299" width="30" height="24" fill="{{shape}}"/>
+  <rect x="728" y="299" width="30" height="4" fill="{{deep}}" opacity="0.35"/>
+
+  <!-- Caisses déjà arrivées en haut -->
+  <g fill="{{subject}}">
+    <rect x="980" y="268" width="40" height="32"/>
+    <rect x="1024" y="268" width="40" height="32"/>
+  </g>
+  <rect x="998" y="268" width="4" height="32" fill="{{light}}" opacity="0.4"/>
+  <rect x="1042" y="268" width="4" height="32" fill="{{light}}" opacity="0.4"/>
+</svg>

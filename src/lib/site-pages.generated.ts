@@ -12545,7 +12545,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/chatgpt-dots-europe-disponibilite",
-    "title": "ChatGPT dots en Europe et en France : qui y a accès ?",
+    "title": "ChatGPT dots en France : ouverts depuis le 2 décembre 2026, offre par offre",
     "group": "blog",
     "collection": "blog",
     "file": "blog/chatgpt-dots-europe-disponibilite.json",
@@ -12675,6 +12675,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/claude-for-manufacturing-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/claude-managed-agents-amazon-bedrock",
+    "title": "Claude Managed Agents arrive sur Amazon Bedrock : ce que ça change pour une PME européenne",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-managed-agents-amazon-bedrock.json",
     "editable": false,
     "sections": []
   },
@@ -12940,6 +12949,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/gems-gemini-competences-workspace",
+    "title": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/gems-gemini-competences-workspace.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/geo-local-recommande-par-les-ia",
     "title": "GEO local : être recommandé par les IA près de chez soi",
     "group": "blog",
@@ -13147,11 +13165,29 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/make-gestion-erreurs-ia",
+    "title": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/make-gestion-erreurs-ia.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/mods-claude-code-securite-pme",
     "title": "Mods Claude Code en entreprise : ce qu'un mod peut faire sur vos postes, et la politique à poser",
     "group": "blog",
     "collection": "blog",
     "file": "blog/mods-claude-code-securite-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/n8n-3-stable-migration",
+    "title": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/n8n-3-stable-migration.json",
     "editable": false,
     "sections": []
   },
@@ -14444,6 +14480,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/claude-extension-chrome",
       "/blog/claude-fable-5-2-mythos-5-2",
       "/blog/claude-for-manufacturing-pme",
+      "/blog/claude-managed-agents-amazon-bedrock",
       "/blog/claude-max-ou-team-petite-equipe",
       "/blog/claude-max-pme",
       "/blog/claude-meetings-pme",
@@ -14473,6 +14510,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/formation-ia-rh-pme",
       "/blog/forward-deployed-engineer",
       "/blog/fusionner-chatgpt-personnel-business",
+      "/blog/gems-gemini-competences-workspace",
       "/blog/geo-local-recommande-par-les-ia",
       "/blog/gpt-6-2-astra-sol-pme",
       "/blog/gpt-actions-personnalisees-mcp",
@@ -14496,7 +14534,9 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/installer-hermes-agent-premier-agent",
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/logiciel-seo-ia-pme",
+      "/blog/make-gestion-erreurs-ia",
       "/blog/mods-claude-code-securite-pme",
+      "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",
       "/blog/n8n-self-healing-workflows",
       "/blog/openclaw-2-0-migration-changements",

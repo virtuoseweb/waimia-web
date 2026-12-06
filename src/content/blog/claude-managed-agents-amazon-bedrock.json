@@ -1,0 +1,179 @@
+{
+  "title_fr": "Claude Managed Agents arrive sur Amazon Bedrock : ce que ça change pour une PME européenne",
+  "title_en": "Claude Managed Agents comes to Amazon Bedrock: what changes for a European SMB",
+  "seoTitle_fr": "Claude Managed Agents sur Amazon Bedrock : PME et RGPD",
+  "seoTitle_en": "Claude Managed Agents on Amazon Bedrock: SMBs and GDPR",
+  "h1_fr": "Claude Managed Agents sur Amazon Bedrock : faut-il y faire tourner vos agents ?",
+  "h1_en": "Claude Managed Agents on Amazon Bedrock: should your agents run there?",
+  "description_fr": "Claude Managed Agents est sur Amazon Bedrock en aperçu depuis le 1er décembre 2026 : régions européennes, profil eu., fonctions absentes, coût réel et avis.",
+  "description_en": "Claude Managed Agents is on Amazon Bedrock in preview since 1 December 2026: European Regions, eu. profile, missing features, real cost and advice.",
+  "excerpt_fr": "Depuis le 1er décembre 2026, AWS exploite Claude Managed Agents sur Bedrock, avec un stockage possible à Francfort, en Irlande ou à Stockholm. Il faut aussi régler le modèle sur un profil européen, et l'aperçu n'a ni recherche web, ni coffres, ni budget de session.",
+  "excerpt_en": "Since 1 December 2026, AWS operates Claude Managed Agents on Bedrock, with storage possible in Frankfurt, Ireland or Stockholm. You also need to set the model to a European profile, and the preview has no web search, vaults or session budgets.",
+  "publishedAt": "2026-12-04T08:02:56+01:00",
+  "updatedAt": "2026-12-04T08:02:56+01:00",
+  "editorialType": "Note",
+  "type": "actualite",
+  "author": "simon-beros",
+  "category": "claude",
+  "tags": [
+    "claude-managed-agents",
+    "amazon-bedrock",
+    "aws",
+    "agents-ia",
+    "rgpd",
+    "actualite-ia"
+  ],
+  "readingTime": 8,
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/claude-managed-enclos-paper.webp",
+    "alt_fr": "Une grande roue bleue tourne derrière un mur d'enceinte dont un homme tient la porte, clé en main",
+    "alt_en": "A large blue wheel turns behind an enclosure wall whose gate a man holds open, key in hand",
+    "side": "right"
+  },
+  "sources": [
+    {
+      "name": "AWS, « Claude Managed Agents for Amazon Bedrock is now available in preview » (1er décembre 2026), lu le 4 décembre 2026",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-01"
+    },
+    {
+      "name": "Anthropic, « New ways to build with Claude on AWS » (2 décembre 2026), lu le 4 décembre 2026",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "type": "enterprise",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "Amazon, « AWS and Anthropic bring Claude on-premises via AI Factories » (2 décembre 2026), lu le 4 décembre 2026",
+      "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents",
+      "type": "enterprise",
+      "publishedAt": "2026-12-02"
+    },
+    {
+      "name": "Documentation AWS, « Claude Managed Agents for Amazon Bedrock (preview) », lu le 4 décembre 2026",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation AWS, « Claude Managed Agents preview availability and limitations », lu le 4 décembre 2026",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-limitations.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation AWS, fiche Claude Sonnet 5.5 sur Bedrock, lu le 4 décembre 2026",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation AWS, « Data retention » (Amazon Bedrock), lu le 4 décembre 2026",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "AWS, tarifs d'Amazon Bedrock AgentCore, lu le 4 décembre 2026",
+      "url": "https://aws.amazon.com/bedrock/agentcore/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation Anthropic, « Claude Managed Agents for Amazon Bedrock », lu le 4 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/managed-agents/amazon-bedrock",
+      "type": "enterprise"
+    },
+    {
+      "name": "Documentation Anthropic, « Pricing », lu le 4 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    }
+  ],
+  "relatedCases": [],
+  "relatedPosts": [
+    "creer-agent-ia-claude",
+    "cout-agent-ia-toujours-actif",
+    "claude-fable-5-2-mythos-5-2"
+  ],
+  "slug": "claude-managed-agents-amazon-bedrock",
+  "faq_fr": [
+    {
+      "q": "Claude Managed Agents est-il disponible sur Amazon Bedrock ?",
+      "a": "Oui, en aperçu public depuis le 1er décembre 2026, dans 14 régions AWS dont Francfort, l'Irlande, Londres et Stockholm. AWS exploite et facture le service ; les outils de l'agent tournent dans votre compte AWS."
+    },
+    {
+      "q": "Les données restent-elles en Europe avec Managed Agents sur Bedrock ?",
+      "a": "L'historique, les sessions et les mémoires restent dans la région où vous créez le projet. Le traitement du modèle dépend du profil choisi : eu. le garde dans des régions européennes, global. l'autorise partout dans le monde."
+    },
+    {
+      "q": "Combien coûte Claude Managed Agents sur Bedrock ?",
+      "a": "Pendant l'aperçu, il n'y a pas de frais pour le service lui-même. Vous payez les jetons du modèle au tarif Bedrock, le temps d'AgentCore Runtime, Amazon S3, et le stockage ECR et CloudWatch, facturés même au repos. AWS prévient que la tarification peut changer à la disponibilité générale."
+    },
+    {
+      "q": "Quelles fonctions manquent sur la version Bedrock ?",
+      "a": "Pendant l'aperçu : la recherche et la lecture web intégrées, les coffres de secrets, les budgets de session, les skills et l'API de fichiers d'Anthropic, les webhooks et les serveurs MCP appelés par URL. AWS propose pour chacune un équivalent à monter soi-même."
+    },
+    {
+      "q": "Faut-il passer par Bedrock plutôt que par Anthropic pour un agent Claude ?",
+      "a": "Si vous êtes déjà sur AWS et que l'agent traite des données personnelles, Bedrock est aujourd'hui la seule façon d'avoir Managed Agents avec un stockage en Europe. Sans compte AWS, ou avec un agent qui dépend de la recherche web et des coffres d'Anthropic, attendez la disponibilité générale."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is Claude Managed Agents available on Amazon Bedrock?",
+      "a": "Yes, in public preview since 1 December 2026, in 14 AWS Regions including Frankfurt, Ireland, London and Stockholm. AWS operates and bills the service; the agent's tools run in your AWS account."
+    },
+    {
+      "q": "Does data stay in Europe with Managed Agents on Bedrock?",
+      "a": "History, sessions and memories stay in the Region where you create the project. Model processing depends on the chosen profile: eu. keeps it in European Regions, global. allows it anywhere in the world."
+    },
+    {
+      "q": "How much does Claude Managed Agents cost on Bedrock?",
+      "a": "During the preview there is no fee for the service itself. You pay model tokens at Bedrock rates, AgentCore Runtime time, Amazon S3, and ECR and CloudWatch storage, billed even when idle. AWS warns pricing may change at general availability."
+    },
+    {
+      "q": "Which features are missing from the Bedrock version?",
+      "a": "During the preview: built-in web search and fetch, secret vaults, session budgets, Anthropic's skills and Files API, webhooks and MCP servers called by URL. AWS offers an equivalent you build yourself for each."
+    },
+    {
+      "q": "Should I use Bedrock rather than Anthropic for a Claude agent?",
+      "a": "If you are already on AWS and the agent processes personal data, Bedrock is currently the only way to get Managed Agents with storage in Europe. With no AWS account, or with an agent that depends on Anthropic's web search and vaults, wait for general availability."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "essentiel",
+      "text": "Ce qu'AWS et Anthropic ont annoncé le 1er et le 2 décembre 2026"
+    },
+    {
+      "depth": 2,
+      "slug": "europe",
+      "text": "Où passent vos données : la région ne suffit pas, le modèle compte autant"
+    },
+    {
+      "depth": 2,
+      "slug": "manques",
+      "text": "Ce que la version Bedrock ne fait pas encore"
+    },
+    {
+      "depth": 2,
+      "slug": "cout",
+      "text": "Ce que vous payez vraiment"
+    },
+    {
+      "depth": 2,
+      "slug": "avis",
+      "text": "Mon avis par situation"
+    },
+    {
+      "depth": 2,
+      "slug": "marche",
+      "text": "La marche à suivre pour un pilote"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"essentiel\">Ce qu'AWS et Anthropic ont annoncé le 1er et le 2 décembre 2026</h2>\n<p>Claude Managed Agents, le service d'Anthropic qui fait tourner un agent Claude pendant des minutes ou des heures, existe depuis le 1er décembre 2026 sur Amazon Bedrock, en aperçu public. À la différence de la version d'Anthropic, sur Bedrock, c'est AWS qui exploite le service, stocke l'historique des sessions et facture, et les outils de l'agent tournent dans votre propre compte AWS (<a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/\" rel=\"noopener noreferrer\" target=\"_blank\">annonce d'AWS</a>, <a href=\"https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws\" rel=\"noopener noreferrer\" target=\"_blank\">billet d'Anthropic du 2 décembre</a>). Le service est proposé dans 14 régions AWS, dont quatre en Europe : Francfort, Irlande, Londres et Stockholm.</p>\n<p>Qui est concerné : une entreprise qui a déjà un compte AWS et un développeur, interne ou prestataire, à l'aise avec les droits d'accès d'AWS (IAM). Si vous n'avez pas de compte AWS, cette annonce ne vous concerne pas encore : n'en ouvrez pas un pour cela. Aucune date de disponibilité générale n'est annoncée.</p>\n<p>Pour une PME européenne, c'est la première façon d'utiliser Managed Agents avec un stockage en Europe. Jusqu'ici, sur la plateforme d'Anthropic, la zone de stockage du service ne pouvait être que « us », et la session active y est facturée 0,08 $ l'heure (<a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs d'Anthropic</a>) ; notre <a href=\"/ressources/guides/claude-managed-agents\">guide Claude Managed Agents</a> détaille cette version. Le même jour, Anthropic et AWS ont aussi annoncé Claude dans les AWS AI Factories, c'est-à-dire les modèles Claude installés dans le centre de données du client : une offre pour les banques et les grandes organisations régulées, qui ne concerne pas une PME.</p>\n<table>\n<thead><tr><th>Critère</th><th>Managed Agents chez Anthropic</th><th>Managed Agents sur Amazon Bedrock (aperçu)</th></tr></thead>\n<tbody>\n<tr><td>Qui exploite le service</td><td>Anthropic</td><td>AWS</td></tr>\n<tr><td>Où sont stockés l'historique et les mémoires</td><td>Zone « us » uniquement</td><td>La région AWS choisie (Francfort, Irlande, Londres, Stockholm en Europe)</td></tr>\n<tr><td>Où s'exécutent les commandes et fichiers de l'agent</td><td>Bac à sable d'Anthropic, ou le vôtre</td><td>Votre compte AWS (AgentCore Runtime) ou votre machine</td></tr>\n<tr><td>Facturation</td><td>Jetons + 0,08 $ par heure de session active</td><td>Jetons au tarif Bedrock + ressources AWS ; pas de frais de service pendant l'aperçu</td></tr>\n<tr><td>Recherche web, coffres de secrets, skills d'Anthropic</td><td>Oui</td><td>Non pendant l'aperçu</td></tr>\n<tr><td>Statut</td><td>Bêta</td><td>Aperçu (« Beta Service » au sens des conditions d'AWS)</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"europe\">Où passent vos données : la région ne suffit pas, le modèle compte autant</h2>\n<p>C'est le réglage que je vérifierais avant tout le reste. Sur Bedrock, deux choses distinctes se règlent. La première est la région du service : l'agent, ses sessions, son historique et ses mémoires sont stockés dans la région AWS où vous créez le projet, jusqu'à ce que vous les supprimiez (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\" rel=\"noopener noreferrer\" target=\"_blank\">documentation AWS</a>). Paris ne figure pas dans la liste : en Europe, ce sera Francfort, l'Irlande ou Stockholm, Londres étant hors de l'Union.</p>\n<p>La seconde est l'endroit où tourne le modèle. Selon la <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-limitations.html\" rel=\"noopener noreferrer\" target=\"_blank\">page des limites de l'aperçu</a>, l'agent désigne son modèle par un identifiant de profil d'inférence dont le préfixe décide de la géographie : <code>eu.</code> garde le traitement dans des régions européennes, <code>global.</code> l'autorise dans n'importe quelle région commerciale du monde. En clair, c'est une ligne de la configuration de l'agent, que votre développeur doit choisir et que vous devez lui demander de vous montrer. Pour Claude Sonnet 5.5 appelé depuis Francfort, le profil <code>eu.</code> peut router vers Francfort, Stockholm, Milan, l'Espagne, l'Irlande et Paris ; appelé depuis Londres, il peut aussi passer par Londres (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">fiche du modèle sur Bedrock</a>). Un agent créé en Irlande avec un modèle en <code>global.</code> garde donc son historique en Europe mais peut faire traiter ses requêtes ailleurs.</p>\n<p>Ce choix a un prix : Anthropic indique que, sur Bedrock, les points d'accès régionaux et multirégionaux coûtent 10 % de plus que les points d'accès globaux, à partir des modèles 4.5 (<a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs d'Anthropic</a>). Pour des données personnelles, je paierais ces 10 % sans hésiter.</p>\n<p>Côté contrat, AWS écrit que Managed Agents est un « contenu tiers » fourni par Anthropic, soumis aux mêmes conditions que les modèles Anthropic sur Bedrock, et Amazon précise que les données du client ne sont pas partagées avec Anthropic (<a href=\"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\" rel=\"noopener noreferrer\" target=\"_blank\">annonce d'Amazon</a>). Votre sous-traitant pour ce service est donc AWS, pas Anthropic. Deux réserves de l'aperçu, en revanche : les droits d'audit du client ne s'appliquent qu'à la disponibilité générale, et Claude Fable, le modèle le plus puissant d'Anthropic, exige un mode de conservation dans lequel AWS garde les requêtes jusqu'à 30 jours pour revue (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html\" rel=\"noopener noreferrer\" target=\"_blank\">conservation des données sur Bedrock</a>). Restez sur Opus, Sonnet ou Haiku si vous visez la conservation zéro.</p>\n\n<h2 id=\"manques\">Ce que la version Bedrock ne fait pas encore</h2>\n<p>Un agent conçu sur la plateforme d'Anthropic ne se déplace pas tel quel. AWS liste les fonctions absentes de l'aperçu, et elles ne sont pas mineures pour un agent de gestion :</p>\n<ul>\n<li><strong>Pas de recherche ni de lecture web intégrées</strong> : il faut passer par un outil de recherche branché sur une passerelle AgentCore. Ne vous fiez pas aux articles qui disent le contraire, comme <a href=\"https://www.unite.ai/?p=543660\" rel=\"noopener noreferrer\" target=\"_blank\">celui d'Unite.AI</a> : la documentation d'AWS dit que la configuration est refusée.</li>\n<li><strong>Pas de coffre de secrets</strong> : les identifiants vont dans AWS Secrets Manager et un outil les récupère.</li>\n<li><strong>Pas de budget de session</strong> : sur la plateforme d'Anthropic, on peut plafonner la dépense d'une session ; ici, c'est à votre application de compter les jetons et d'interrompre l'agent. Posez aussi une alerte AWS Budgets.</li>\n<li><strong>Pas de skills d'Anthropic ni d'API de fichiers</strong> : les skills sont des dossiers dans l'image ou dans Amazon S3, les fichiers passent par S3.</li>\n<li><strong>Serveurs MCP uniquement par une passerelle AgentCore</strong>, pas par une simple URL.</li>\n<li><strong>Aucune isolation par utilisateur dans un projet</strong> : ce sont les droits IAM du projet qui décident qui voit les sessions et les mémoires. Un agent partagé par plusieurs services d'une même PME voit tout ce que le projet contient.</li>\n</ul>\n<p>Enfin, les protections Enterprise Frontier Safeguards, annoncées pour Bedrock le même jour, ne couvrent pas encore les sessions Managed Agents, selon <a href=\"https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>.</p>\n\n<h2 id=\"cout\">Ce que vous payez vraiment</h2>\n<p>Il n'y a pas de frais pour Managed Agents pendant l'aperçu, mais l'agent ne tourne pas gratuitement. AWS liste ce qui est facturé (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\" rel=\"noopener noreferrer\" target=\"_blank\">rubrique « Charges »</a>) : les jetons du modèle au tarif Bedrock, le temps d'exécution d'AgentCore Runtime, Amazon S3 pour les fichiers, et le stockage de l'image dans Amazon ECR et des journaux dans CloudWatch, facturés même quand aucune session ne tourne. Les vérifications automatiques de permissions consomment aussi des jetons. AWS prévient que la tarification peut changer à la disponibilité générale.</p>\n<p>Pour fixer un ordre de grandeur, AgentCore Runtime affiche 0,1276 $ par vCPU-heure et 0,0169 $ par Go-heure en consommation sur processeur Arm (<a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">tarifs AgentCore</a>). Exemple illustratif : une session d'une heure avec 1 vCPU réellement actif 10 minutes et 2 Go de mémoire coûte environ 0,021 $ de calcul et 0,034 $ de mémoire, soit 0,055 $ hors jetons. C'est du même ordre que les 0,08 $ par heure de la plateforme d'Anthropic : le choix ne se fait pas sur ce poste. Les jetons pèsent plus lourd : dans l'exemple d'Anthropic, une heure de session sur Claude Opus 5.5 avec 50 000 jetons en entrée et 15 000 en sortie coûte 0,50 $ de jetons au tarif d'Anthropic ; Bedrock publie ses propres tarifs, et le profil européen y coûte 10 % de plus que le profil global. Multipliez par le nombre de sessions par mois pour obtenir votre ordre de grandeur, puis testez sur un vrai dossier : la consommation de jetons varie beaucoup d'une tâche à l'autre.</p>\n\n<h2 id=\"avis\">Mon avis par situation</h2>\n<table>\n<thead><tr><th>Votre situation</th><th>Ce que je ferais</th></tr></thead>\n<tbody>\n<tr><td>Vous êtes déjà sur AWS, avec un développeur ou un prestataire qui connaît IAM, et l'agent doit traiter des données personnelles</td><td>Un pilote sur Bedrock en région Francfort ou Irlande, modèle en profil <code>eu.</code>, sur un processus sans données sensibles d'abord.</td></tr>\n<tr><td>Vous n'avez pas de compte AWS</td><td>N'en ouvrez pas un pour cela : il faudrait régler IAM, AgentCore, la conservation des données et les alertes de budget avant d'écrire la première consigne de l'agent. Pour un agent qui relance, trie ou synchronise, un orchestrateur comme n8n avec l'API de Claude suffit le plus souvent.</td></tr>\n<tr><td>Votre agent tourne déjà sur la plateforme d'Anthropic avec recherche web, coffres ou skills</td><td>Ne migrez pas pendant l'aperçu. Notez les fonctions qui vous manqueraient et attendez la disponibilité générale.</td></tr>\n<tr><td>Votre client exige un audit de vos sous-traitants</td><td>Attendez la disponibilité générale : les droits d'audit ne s'appliquent pas pendant l'aperçu.</td></tr>\n</tbody>\n</table>\n<p>Dans tous les cas, ne branchez pas un aperçu sur un processus que personne ne surveille : AWS rappelle que l'API, les noms d'actions IAM et les points d'accès peuvent changer avant la disponibilité générale.</p>\n\n<h2 id=\"marche\">La marche à suivre pour un pilote</h2>\n<ol>\n<li>Choisissez une tâche longue et répétitive, sans données personnelles pour commencer : rapprochement de fichiers, préparation d'un dossier, revue de documents internes.</li>\n<li>Créez le projet dans une région de l'Union (Francfort, Irlande ou Stockholm) et choisissez un modèle en profil <code>eu.</code>.</li>\n<li>Réglez le mode de conservation des données de la région sur « none » si votre politique l'exige, et n'utilisez pas Claude Fable.</li>\n<li>Gardez la permission « always_ask » sur les outils qui écrivent ou envoient quelque chose : selon <a href=\"https://platform.claude.com/docs/en/managed-agents/amazon-bedrock\" rel=\"noopener noreferrer\" target=\"_blank\">la documentation d'Anthropic</a>, sans réglage explicite, une boîte d'outils reçoit le mode « auto » sur Bedrock.</li>\n<li>Posez une alerte AWS Budgets et faites compter les jetons par votre application, puisque le budget de session n'existe pas encore.</li>\n<li>Supprimez les sessions terminées : AWS conserve l'historique jusqu'à ce que vous le fassiez.</li>\n</ol>\n<p>Si vous hésitez entre cet agent, un workflow n8n ou un simple assistant, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> part de votre processus pour trancher, et <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">la checklist RGPD des agents IA</a> liste ce qu'il faut documenter avant la mise en service.</p>",
+      "html_en": "<h2 id=\"essentiel\">What AWS and Anthropic announced on 1 and 2 December 2026</h2>\n<p>Claude Managed Agents, Anthropic's service that runs a Claude agent for minutes or hours, has been available on Amazon Bedrock in public preview since 1 December 2026. Unlike Anthropic's version, on Bedrock, AWS operates the service, stores the session history and bills it, and the agent's tools run in your own AWS account (<a href=\"https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/\" rel=\"noopener noreferrer\" target=\"_blank\">AWS announcement</a>, <a href=\"https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's post of 2 December</a>). It is offered in 14 AWS Regions, four of them in Europe: Frankfurt, Ireland, London and Stockholm.</p>\n<p>Who this is for: a company that already has an AWS account and a developer, in-house or external, comfortable with AWS access rights (IAM). If you have no AWS account, this announcement does not concern you yet: do not open one for it. No general availability date has been announced.</p>\n<p>For a European SMB, this is the first way to use Managed Agents with storage in Europe. Until now, on Anthropic's platform, the service's storage zone could only be \"us\", and an active session is billed $0.08 per hour (<a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic pricing</a>); our <a href=\"/ressources/guides/claude-managed-agents\">Claude Managed Agents guide</a> covers that version. The same day, Anthropic and AWS also announced Claude in AWS AI Factories, meaning Claude models installed in the customer's own data center: an offer for banks and large regulated organisations, not for an SMB.</p>\n<table>\n<thead><tr><th>Criterion</th><th>Managed Agents at Anthropic</th><th>Managed Agents on Amazon Bedrock (preview)</th></tr></thead>\n<tbody>\n<tr><td>Who operates the service</td><td>Anthropic</td><td>AWS</td></tr>\n<tr><td>Where history and memories are stored</td><td>\"us\" zone only</td><td>The chosen AWS Region (Frankfurt, Ireland, London, Stockholm in Europe)</td></tr>\n<tr><td>Where the agent's commands and files run</td><td>Anthropic's sandbox, or yours</td><td>Your AWS account (AgentCore Runtime) or your machine</td></tr>\n<tr><td>Billing</td><td>Tokens + $0.08 per active session-hour</td><td>Tokens at Bedrock rates + AWS resources; no service fee during the preview</td></tr>\n<tr><td>Web search, secret vaults, Anthropic skills</td><td>Yes</td><td>Not during the preview</td></tr>\n<tr><td>Status</td><td>Beta</td><td>Preview (\"Beta Service\" under AWS terms)</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"europe\">Where your data goes: the Region is not enough, the model matters as much</h2>\n<p>This is the setting I would check before anything else. Two separate things are set on Bedrock. The first is the service Region: the agent, its sessions, history and memories are stored in the AWS Region where you create the project, until you delete them (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\" rel=\"noopener noreferrer\" target=\"_blank\">AWS documentation</a>). Paris is not on the list: in Europe it will be Frankfurt, Ireland or Stockholm, London being outside the Union.</p>\n<p>The second is where the model runs. According to the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock-limitations.html\" rel=\"noopener noreferrer\" target=\"_blank\">preview limitations page</a>, the agent names its model by an inference profile ID whose prefix sets the geography: <code>eu.</code> keeps processing in European Regions, <code>global.</code> allows any commercial Region worldwide. Put simply, it is one line in the agent's configuration, which your developer chooses and which you should ask to see. For Claude Sonnet 5.5 called from Frankfurt, the <code>eu.</code> profile can route to Frankfurt, Stockholm, Milan, Spain, Ireland and Paris; called from London, it can also use London (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">Bedrock model card</a>). An agent created in Ireland with a <code>global.</code> model therefore keeps its history in Europe but may have its requests processed elsewhere.</p>\n<p>That choice has a price: Anthropic states that on Bedrock, regional and multi-region endpoints cost 10% more than global endpoints, from the 4.5 models onward (<a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic pricing</a>). For personal data, I would pay that 10% without hesitation.</p>\n<p>On the contract side, AWS writes that Managed Agents is \"Third-Party Content\" provided by Anthropic, under the same terms as Anthropic models on Bedrock, and Amazon states that customer data is not shared with Anthropic (<a href=\"https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents\" rel=\"noopener noreferrer\" target=\"_blank\">Amazon announcement</a>). Your processor for this service is therefore AWS, not Anthropic. Two preview caveats, however: customer audit rights only apply at general availability, and Claude Fable, Anthropic's most capable model, requires a retention mode in which AWS keeps requests for up to 30 days for review (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/data-retention.html\" rel=\"noopener noreferrer\" target=\"_blank\">Bedrock data retention</a>). Stay on Opus, Sonnet or Haiku if you aim for zero retention.</p>\n\n<h2 id=\"manques\">What the Bedrock version does not do yet</h2>\n<p>An agent built on Anthropic's platform does not move as is. AWS lists the features missing from the preview, and they are not minor for a business agent:</p>\n<ul>\n<li><strong>No built-in web search or web fetch</strong>: you go through a search tool behind an AgentCore Gateway. Do not rely on articles that say otherwise, such as <a href=\"https://www.unite.ai/?p=543660\" rel=\"noopener noreferrer\" target=\"_blank\">Unite.AI's</a>: the AWS documentation says the configuration is refused.</li>\n<li><strong>No secret vaults</strong>: credentials go into AWS Secrets Manager and a tool fetches them.</li>\n<li><strong>No session budget</strong>: on Anthropic's platform you can cap a session's spend; here your application must count tokens and interrupt the agent. Set an AWS Budgets alert too.</li>\n<li><strong>No Anthropic skills or Files API</strong>: skills are folders in the image or in Amazon S3, files go through S3.</li>\n<li><strong>MCP servers only through an AgentCore Gateway</strong>, not by a plain URL.</li>\n<li><strong>No per-user isolation within a project</strong>: the project's IAM permissions decide who sees sessions and memories. An agent shared by several departments of one SMB sees everything the project holds.</li>\n</ul>\n<p>Finally, Enterprise Frontier Safeguards, announced for Bedrock the same day, do not yet cover Managed Agents sessions, according to <a href=\"https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>.</p>\n\n<h2 id=\"cout\">What you actually pay</h2>\n<p>There is no Managed Agents fee during the preview, but the agent does not run for free. AWS lists what is billed (<a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/claude-managed-agents-bedrock.html\" rel=\"noopener noreferrer\" target=\"_blank\">\"Charges\" section</a>): model tokens at Bedrock rates, AgentCore Runtime time, Amazon S3 for files, and storage of the image in Amazon ECR and of logs in CloudWatch, billed even when no session is running. Automatic permission checks also consume tokens. AWS warns that pricing may change at general availability.</p>\n<p>For an order of magnitude, AgentCore Runtime lists $0.1276 per vCPU-hour and $0.0169 per GB-hour on consumption pricing on Arm (<a href=\"https://aws.amazon.com/bedrock/agentcore/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">AgentCore pricing</a>). Illustrative example: a one-hour session with 1 vCPU actually busy for 10 minutes and 2 GB of memory costs about $0.021 of compute and $0.034 of memory, so $0.055 before tokens. That is in the same range as the $0.08 per hour on Anthropic's platform: the choice is not made on this line. Tokens weigh more: in Anthropic's example, a one-hour session on Claude Opus 5.5 with 50,000 input and 15,000 output tokens costs $0.50 in tokens at Anthropic's rates; Bedrock publishes its own prices, and the European profile costs 10% more there than the global one. Multiply by your monthly number of sessions for an order of magnitude, then test on a real case: token use varies a lot from one task to another.</p>\n\n<h2 id=\"avis\">My take by situation</h2>\n<table>\n<thead><tr><th>Your situation</th><th>What I would do</th></tr></thead>\n<tbody>\n<tr><td>You already run on AWS, with a developer or provider who knows IAM, and the agent must process personal data</td><td>A pilot on Bedrock in Frankfurt or Ireland, model on an <code>eu.</code> profile, on a process without sensitive data first.</td></tr>\n<tr><td>You have no AWS account</td><td>Do not open one for this: you would have to set up IAM, AgentCore, data retention and budget alerts before writing the agent's first instruction. For an agent that chases, sorts or syncs, an orchestrator such as n8n with Claude's API is usually enough.</td></tr>\n<tr><td>Your agent already runs on Anthropic's platform with web search, vaults or skills</td><td>Do not migrate during the preview. List the features you would lose and wait for general availability.</td></tr>\n<tr><td>Your customer requires an audit of your processors</td><td>Wait for general availability: audit rights do not apply during the preview.</td></tr>\n</tbody>\n</table>\n<p>In every case, do not plug a preview into a process nobody watches: AWS notes that the API, IAM action names and endpoints may change before general availability.</p>\n\n<h2 id=\"marche\">Steps for a pilot</h2>\n<ol>\n<li>Pick a long, repetitive task with no personal data to start: file reconciliation, preparing a dossier, reviewing internal documents.</li>\n<li>Create the project in an EU Region (Frankfurt, Ireland or Stockholm) and choose a model on an <code>eu.</code> profile.</li>\n<li>Set the Region's data retention mode to \"none\" if your policy requires it, and do not use Claude Fable.</li>\n<li>Keep the \"always_ask\" permission on tools that write or send anything: according to <a href=\"https://platform.claude.com/docs/en/managed-agents/amazon-bedrock\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's documentation</a>, without an explicit setting a toolset gets the \"auto\" mode on Bedrock.</li>\n<li>Set an AWS Budgets alert and have your application count tokens, since session budgets do not exist yet.</li>\n<li>Delete finished sessions: AWS keeps the history until you do.</li>\n</ol>\n<p>If you are torn between this agent, an n8n workflow or a simple assistant, the <a href=\"/audit-ia-pme\">free AI audit</a> starts from your process to decide, and the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a> lists what to document before going live.</p>"
+    }
+  ],
+  "lead_magnet": "guide-achat-claude-pme"
+}

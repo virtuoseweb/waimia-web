@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un homme trie des enveloppes dans un grand casier à trois
+       cases : un tapis ramène les unes en boucle, un collègue porte la dernière vers un
+       grand signal rond ». Le tri des erreurs : relancer, écarter, alerter.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <g id="env">
+      <rect x="0" y="0" width="34" height="22" fill="{{light}}"/>
+      <path d="M0 0 L17 12 L34 0" fill="none" stroke="{{deep}}" stroke-width="2.5"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <ellipse cx="240" cy="110" rx="100" ry="16" fill="{{light}}"/>
+  <ellipse cx="300" cy="96" rx="50" ry="13" fill="{{light}}"/>
+
+  <!-- Le grand signal rond : la grande forme -->
+  <rect x="1124" y="300" width="14" height="180" fill="{{subject}}"/>
+  <circle cx="1131" cy="250" r="190" fill="{{shape}}"/>
+  <circle cx="1131" cy="250" r="190" fill="none" stroke="{{deep}}" stroke-width="6" opacity="0.35"/>
+
+  <!-- Sol -->
+  <rect y="480" width="1456" height="144" fill="{{ground}}"/>
+  <rect y="480" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="550" width="1456" height="74" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- Le casier de tri à trois cases -->
+  <rect x="470" y="170" width="270" height="310" fill="{{soft}}"/>
+  <rect x="460" y="158" width="290" height="16" fill="{{soft}}"/>
+  <rect x="490" y="196" width="70" height="120" fill="{{deep}}"/>
+  <rect x="570" y="196" width="70" height="120" fill="{{deep}}"/>
+  <rect x="650" y="196" width="70" height="120" fill="{{deep}}"/>
+  <use href="#env" transform="translate(508 290) rotate(-8)"/>
+  <use href="#env" transform="translate(500 270)"/>
+  <use href="#env" transform="translate(588 288)"/>
+  <use href="#env" transform="translate(668 290) rotate(6)"/>
+  <rect x="490" y="340" width="230" height="10" fill="{{deep}}" opacity="0.4"/>
+
+  <!-- Le tapis qui ramène les enveloppes en boucle -->
+  <path d="M470 452 L190 452 A62 62 0 0 1 190 328 L400 328" fill="none" stroke="{{deep}}" stroke-width="16"/>
+  <circle cx="250" cy="452" r="9" fill="{{light}}"/>
+  <circle cx="330" cy="452" r="9" fill="{{light}}"/>
+  <circle cx="410" cy="452" r="9" fill="{{light}}"/>
+  <use href="#env" transform="translate(280 418)"/>
+  <use href="#env" transform="translate(370 418)"/>
+  <use href="#env" transform="translate(220 294)"/>
+  <use href="#env" transform="translate(320 294)"/>
+  <rect x="400" y="320" width="14" height="160" fill="{{deep}}"/>
+  <rect x="176" y="452" width="12" height="28" fill="{{deep}}"/>
+
+  <!-- Le trieur devant le casier -->
+  <use href="#man" transform="translate(800 480) scale(1.55)"/>
+  <use href="#env" transform="translate(728 300) rotate(-12)"/>
+  <path d="M785 360 L756 322" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Le collègue qui porte la dernière enveloppe vers le signal -->
+  <use href="#man" transform="translate(990 480) scale(1.3)"/>
+  <path d="M1002 390 L1024 368" stroke="{{subject}}" stroke-width="6" stroke-linecap="round"/>
+  <use href="#env" transform="translate(1016 346) rotate(10)"/>
+</svg>
