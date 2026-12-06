@@ -190,6 +190,8 @@ function buildOrganization(): JsonLdObject {
     '@type': 'Organization',
     '@id': SCHEMA_IDS.organization,
     name: SITE.name,
+    // Graphie fautive recherchée (« wimea », 260 recherches par mois, pack SEO du 6/12, S32).
+    alternateName: 'Wimea',
     legalName: SITE.legalName,
     url: `${SITE_URL}/`,
     logo: { '@type': 'ImageObject', url: LOGO_URL, width: 256, height: 256 },
