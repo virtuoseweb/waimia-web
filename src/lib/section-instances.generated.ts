@@ -1905,7 +1905,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "index": 14,
+      "index": 20,
       "label": "Faites passer vos factures par l'audit avant de choisir un outil",
       "background": "ink"
     },
@@ -6486,9 +6486,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "index": 11,
-      "label": "#11",
-      "background": "paper-2"
+      "index": 10,
+      "label": "#10",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -6498,6 +6498,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 12,
       "label": "#12",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-factures-fournisseurs-pme.json",
+      "slug": "automatisation-factures-fournisseurs-pme",
+      "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+      "index": 14,
+      "label": "#14",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-factures-fournisseurs-pme.json",
+      "slug": "automatisation-factures-fournisseurs-pme",
+      "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+      "index": 15,
+      "label": "#15",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-factures-fournisseurs-pme.json",
+      "slug": "automatisation-factures-fournisseurs-pme",
+      "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+      "index": 16,
+      "label": "#16",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-factures-fournisseurs-pme.json",
+      "slug": "automatisation-factures-fournisseurs-pme",
+      "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+      "index": 18,
+      "label": "#18",
+      "background": "paper-2"
     },
     {
       "collection": "guides",
@@ -9796,6 +9832,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-factures-fournisseurs-pme.json",
+      "slug": "automatisation-factures-fournisseurs-pme",
+      "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+      "index": 11,
+      "label": "Ce que chaque outil affiche pour une facture fournisseur",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-factures-fournisseurs-pme.json",
+      "slug": "automatisation-factures-fournisseurs-pme",
+      "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+      "index": 17,
+      "label": "Exemple : 150 factures par mois",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/cahier-des-charges-site-internet.json",
       "slug": "cahier-des-charges-site-internet",
       "route": "/ressources/guides/cahier-des-charges-site-internet",
@@ -12130,7 +12186,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "index": 16,
+      "index": 22,
       "label": "Automatisation des factures fournisseurs : questions fréquentes",
       "background": "paper"
     },
@@ -14028,7 +14084,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "index": 17,
+      "index": 23,
       "label": "Un échantillon de vos factures, un tableau d'écarts, une décision.",
       "background": "ink"
     },
@@ -17097,7 +17153,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "index": 13,
+      "index": 19,
       "label": "Avant d'envoyer vos factures à un modèle : fixez les données autorisées avec la charte IA",
       "background": "ink"
     },
@@ -20288,7 +20344,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "index": 15,
+      "index": 21,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -21283,7 +21339,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
-      "index": 10,
+      "index": 13,
       "label": "Logiciel du marché ou agent sur mesure : lequel choisir ?",
       "background": "paper"
     },

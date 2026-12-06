@@ -56,7 +56,7 @@ export const data: LeadMagnetPage = {
     "<li><strong>Historique local des sessions Cowork</strong> : non soumis à la politique de rétention standard, et ni gérable ni supprimable centralement par l'administrateur. À écrire dans la politique d'usage.</li>" +
     "</ul>",
   extract_en:
-    '<p><strong>Extract from part 1: three of the settings in the kit.</strong> Source: Claude help on Cowork settings for Team and Enterprise, read on 5 October 2026.</p>' +
+    '<p><strong>Extract from part 1: three of the settings in the kit.</strong> Source: Claude help on Cowork settings for Team and Enterprise.</p>' +
     '<ul>' +
     '<li><strong>Running Cowork in the cloud</strong>: on by default on Team, off by default on Enterprise. On Team, decide it explicitly: a cloud task runs with the device off.</li>' +
     '<li><strong>Connectors\' "Always allow"</strong>: off by default. Keep it that way until the actions concerned are listed.</li>' +
@@ -83,6 +83,14 @@ export const data: LeadMagnetPage = {
       q: 'Les informations seront-elles encore justes dans six mois ?',
       a: "Pas toutes : les offres de Claude changent vite, et la fusion de Cowork dans Claude est en cours. Chaque fait est daté et sourcé, vous pouvez donc le revérifier. Le <a href=\"/ressources/guides/claude-plugins-entreprise\">guide des plugins Claude en entreprise</a> est mis à jour en ligne.",
     },
+    {
+      q: "Qui doit remplir quoi dans le kit ?",
+      a: "Le dirigeant, le DSI et le DPO n'ont pas besoin d'être la même personne. Le kit sépare les réglages à vérifier dans la console d'administration, qui reviennent au DSI ou à l'administrateur, et les documents à remplir à plusieurs : trame d'analyse en huit questions, registre des usages, politique d'usage d'une page. Chaque trame se termine par une décision datée.",
+    },
+    {
+      q: "Et si nous n'avons qu'un seul usage de Claude ?",
+      a: "Le registre des usages tient alors en une ligne et la trame d'analyse se remplit une fois. Les réglages d'administration restent à vérifier : une valeur par défaut qui vous expose compte même pour un seul usage, comme l'exécution de Cowork dans le cloud, activée par défaut en Team.",
+    },
   ],
   faq_en: [
     {
@@ -104,6 +112,14 @@ export const data: LeadMagnetPage = {
     {
       q: 'Will the information still be accurate in six months?',
       a: 'Not all of it: Claude plans change fast (Cowork is being merged into Claude). Each fact is dated and sourced so you can re-check it. The <a href="/ressources/guides/claude-plugins-entreprise">Claude plugins for business guide</a> is kept up to date online.',
+    },
+    {
+      q: "Who fills in what in the kit?",
+      a: "The owner, the IT lead and the DPO do not have to be the same person. The kit separates the settings to check in the admin console, which fall to the IT lead or admin, and the documents to fill in together: the eight-question assessment frame, the usage register, the one-page usage policy. Each frame ends with a dated decision.",
+    },
+    {
+      q: "What if we have only one use of Claude?",
+      a: "The usage register is then a single line and the assessment frame is filled in once. The admin settings are still worth checking: a default that exposes you matters even for one use, such as running Cowork in the cloud, on by default on Team.",
     },
   ],
   relatedPages: [
