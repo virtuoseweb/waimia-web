@@ -10543,7 +10543,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Hermes Agent : l'agent open source qui apprend",
+        "label": "Hermes Agent : l'agent IA open source qui apprend",
         "background": "paper"
       },
       {

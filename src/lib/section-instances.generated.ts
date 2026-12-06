@@ -16091,7 +16091,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "hermes-agent",
       "route": "/ressources/guides/hermes-agent",
       "index": 0,
-      "label": "Hermes Agent : l'agent open source qui apprend",
+      "label": "Hermes Agent : l'agent IA open source qui apprend",
       "background": "paper"
     },
     {
