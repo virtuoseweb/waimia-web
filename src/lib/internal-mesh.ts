@@ -89,6 +89,17 @@ const PILLAR_GUIDE: Partial<Record<Topic, string>> = Object.fromEntries(
 const PILLAR_GUIDE_SILO: Map<string, Topic> = new Map(
   Object.entries(PILLAR_GUIDE).map(([silo, guide]) => [guide as string, silo as Topic]),
 );
+/**
+ * Cas client → service qu'il a réellement utilisé (pack du 6/12, chap. 7.4, tâche F2). Chaque paire
+ * s'appuie sur le contenu du cas, cité ici. Lien dans les deux sens (étape 4 de buildGraph).
+ * Brow.X → agent-support-client et Desangles → secteurs/batiment sont déjà liés par les anneaux.
+ */
+const CASE_SERVICES: Record<string, string[]> = {
+  // cases/amploi.json : « Amploi : site Astro, CRM HubSpot et skills Claude ».
+  '/cas-clients/amploi': ['/formations/claude-code'],
+  // cases/inbound-value.json : « Serveur MCP réalisé pour l'agence Inbound Value ».
+  '/cas-clients/inbound-value': ['/services/agents-ia'],
+};
 /** Plafond du groupe « Tout le dossier » d'un guide pilier. */
 const DOSSIER_MAX = 12;
 
@@ -630,6 +641,21 @@ function buildGraph(root: string): Graph {
     if (money && money !== route && live.has(money) && !links.includes(money) && allowed(route, money)) {
       links.unshift(money);
       inbound.set(money, (inbound.get(money) ?? 0) + 1);
+    }
+  }
+
+  // 4. Cas client ↔ service réellement utilisé (CASE_SERVICES) : le cas lie son service et le
+  //    service lie son cas, en tête des liens émis, dans les deux sens.
+  for (const [kase, services] of Object.entries(CASE_SERVICES)) {
+    if (!live.has(kase)) continue;
+    for (const service of services) {
+      if (!live.has(service)) continue;
+      for (const [from, to] of [[kase, service], [service, kase]] as const) {
+        const links = out.get(from);
+        if (!links || links.includes(to) || !allowed(from, to)) continue;
+        links.unshift(to);
+        inbound.set(to, (inbound.get(to) ?? 0) + 1);
+      }
     }
   }
 
