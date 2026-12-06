@@ -8568,7 +8568,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/ressources/guides/claude-fonctionnalites-pme",
-    "title": "Claude Pro, Max, Team : offres, prix et usages en PME",
+    "title": "Prix de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
     "group": "ressources",
     "collection": "guides",
     "file": "guides/claude-fonctionnalites-pme.json",
@@ -8576,7 +8576,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Claude Pro, Max, Team : offres et prix en PME",
+        "label": "Prix de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
         "background": "paper"
       },
       {
@@ -8591,18 +8591,28 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "key-metric-grid",
-        "label": "Offres entreprise, prix par siège et par mois, hors TVA",
+        "label": "Offres entreprise : prix par siège et par mois",
         "variant": "accent",
         "background": "paper"
       },
       {
         "type": "editorial-table-block",
-        "label": "Les offres Claude, ligne par ligne",
+        "label": "Prix de chaque offre Claude, ligne par ligne",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
         "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
         "background": "paper"
       },
       {
@@ -8612,7 +8622,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#7",
+        "label": "#9",
         "background": "paper"
       },
       {
@@ -8622,7 +8632,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#11",
         "background": "paper"
       },
       {
