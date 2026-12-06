@@ -23,31 +23,31 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | A1 | (vide) | caduque | Statut R2 « à revoir : fusion du 23/11 » ; D1 et D8 caduques (R1). |  |
 | A2 | (vide) | caduque | Statut R2 « à revoir : fusion du 23/11 » ; D1 caduque (R1). |  |
 | A3 | (vide) | à-vérifier | 3 des 7 faits : reduire-reporting (src/data/depublished.ts:58), integration-crm et relance-devis (astro.config.mjs:329 et :335). Restent brain-circuit (page vivante, lien WelcomeNewsletter.ts:29) ; audits/audit-ia-pme et conformite-ia sont des entrées de collection rendues par src/pages/audit-ia-pme.astro (getEntry), formations/formations n'a pas de fichier : rôle de ces « doublons » non établi. |  |
-| A4 | (vide) | à-faire | docs/seo/data/2026-W49/indexing-api.json (05/12) liste encore 3 URL « added » ; run.mjs appelle indexing-api.mjs. Son en-tête dit que Simon l'utilise volontairement : confirmer avant retrait. |  |
+| A4 | (vide) | Simon | l'en-tête de indexing-api.mjs dit que Simon l'utilise volontairement : retrait seulement sur sa décision. |  |
 | A5 | (vide) | bloquée D4 | scripts/seo-routine/check-calendar.mjs : MAX_CREATIONS_PER_WEEK = Infinity (décision du 11/11, ROUTINE section 4). D4 « à confirmer » (R1). |  |
-| A6 | (vide) | à-faire | scripts/check-internal-mesh.mjs a un seuil de 3 liens contextuels mais en mode avertissement, hors garde de publication ; aucun test dans scripts/seo-routine/tests. |  |
+| A6 | (vide) | Simon | garde de 3 liens entrants : bloquerait des publications de la routine ; décision de Simon. |  |
 | A7 | (vide) | caduque | Écartée avec S12 (même décision). |  |
 | A8 | (vide) | à-faire | Priorité basse (R2). Aucune règle 301/410 par famille d'URL dans astro.config.mjs ; Broken backlinks = 0 selon R2. |  |
 | B1 | (vide) | bloquée D14 | src/data/mega-menu.ts garde le méga-menu « Solutions », pas les 6 entrées. Validation de Simon sur la navigation, D14 (menu « Offres ») en attente ; rattachement à D14 par recoupement. |  |
 | B2 | (vide) | à-faire | `git grep` « à la une » sur origin/main : aucun bloc sur la home ni /ressources (seulement la démo quote-spotlight). |  |
 | B3 | (vide) | à-vérifier | Les 7 pages outils ont une page .astro (src/pages/ressources/outils/) ; le JSON ne compte que ~60 mots (charte-ia-entreprise.json : 59), mais le texte rendu n'a pas été mesuré. |  |
 | B4 | (vide) | bloquée D14 | Liste à produire après B1 à B3 ; B1 est bloquée (D14) et B2 à faire. |  |
-| C1 | (vide) | à-faire | F1 n8n-vs-make (+ zapier) : comparatifs/n8n-vs-make.json et n8n-vs-make-vs-zapier.json existent tous deux, aucune 301. Chevauche S70 (redirection « si GSC confirme »). |  |
-| C2 | (vide) | à-faire | F2 claude-code-vs-cursor (+ codex, vibe) : comparatifs/claude-code-vs-cursor.json et claude-code-vs-codex-vs-vibe.json existent tous deux, aucune 301. |  |
-| C3 | (vide) | à-faire | F3 agent IA 24/7 : blog/agent-ia-24-7-pme, agent-ia-toujours-actif-missions-pme, agents-ia-toujours-actifs-pme existent, aucune 301. Chevauche S70. |  |
-| C4 | (vide) | à-faire | F4 claude-duet : guides/claude-duet + 3 articles blog/claude-duet-* existent, aucune 301 ; docs/state/21-goal-seo-geo-registre.md:56 les dit « à fusionner dans claude-duet (L.2) ». Chevauche S46. |  |
-| C5 | (vide) | à-faire | F5 chatgpt-dots : guides/chatgpt-dots + 3 articles blog/chatgpt-dots-* existent, aucune 301 ; goal-registre :54 « à fusionner dans chatgpt-dots (L.2) ». Chevauche S46. |  |
+| C1 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
+| C2 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
+| C3 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
+| C4 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
+| C5 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
 | C6 | (vide) | à-vérifier | F6 claude-max : blog/claude-max-pme et claude-max-ou-team-petite-equipe existent, aucune 301 ; la seconde est à fusionner dans le hub prix (D24, goal-registre :55), mais la composition de F6 (chap. 06.1) n'est pas dans le pack. |  |
-| C7 | (vide) | à-faire | F7 grok/deepseek → comparatif : guides/grok.json et guides/deepseek.json existent, aucun comparatif grok-deepseek dans src/content/comparatifs/. |  |
-| C8 | (vide) | à-faire | F8 rh : Aucune 301 du thème dans depublished.ts ni astro.config.mjs ; pages cas-usages/rh, blog/ia-rh-pme, chatbot-rh-pme, formation-ia-rh-pme coexistent. Pages absorbées à identifier (chap. 06.1 absent du pack). |  |
-| C9 | (vide) | à-faire | F9 sav : Aucune 301 du thème ; cas-usages/support-sav, blog/ia-sav-pme, guides/agent-sav-architecture coexistent. Pages absorbées à identifier (chap. 06.1 absent du pack). |  |
+| C7 | (vide) | bloquée | fusion avec 301 seulement si GSC confirme la cannibalisation (S46, S70) : relevé GSC à faire. |  |
+| C8 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
+| C9 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | C10 | (vide) | à-vérifier | F10 finance-comptabilite : Seule trace : `/secteurs/comptabilite` → `/services` (depublished.ts:70), qui n'est pas une fusion vers cas-usages/finance-comptabilite. Chap. 06.1 absent du pack. |  |
-| C11 | (vide) | à-faire | F11 batiment : Aucune 301 du thème ; secteurs/batiment et blog/ia-artisan-batiment coexistent. Pages absorbées à identifier (chap. 06.1 absent du pack). |  |
-| C12 | (vide) | à-faire | F12 e-commerce : Aucune 301 du thème ; secteurs/e-commerce et blog/chatgpt-shopping-e-commerce coexistent. Pages absorbées à identifier (chap. 06.1 absent du pack). |  |
-| C13 | (vide) | à-faire | F13 industrie-logistique : Aucune 301 du thème ; secteurs/industrie et blog/ia-pme-industrielle coexistent. Pages absorbées à identifier (chap. 06.1 absent du pack). |  |
-| C14 | (vide) | à-faire | F14 automatisations (matrice) : Aucune 301 du thème dans depublished.ts ni astro.config.mjs ; services/automatisations.json toujours en place. Contenu de la matrice à lire au chap. 06.1 (absent du pack). |  |
+| C11 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
+| C12 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
+| C13 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
+| C14 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | C15 | (vide) | à-vérifier | F15 claude-pme + diagnostic : depublished.ts : `/ressources/diagnostics/claude-pme` → `/ressources/guides/claude-pme` existe, mais date de 936e04f0 (2026-10-04), avant le chap. 06.1 (23/11) : F15 vise sans doute d'autres pages encore vivantes ; le chap. 06.1 n'est pas dans le pack. |  |
-| C16 | (vide) | à-faire | F16 coût projet / logiciel : Aucune 301 du thème ; guides/cout-projet-ia-pme, combien-coute-un-agent-ia-pme, cout-integration-claude-pme, refonte-logiciel-metier coexistent. Chap. 06.1 absent du pack. |  |
+| C16 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | D1 | (vide) | à-vérifier | services/agents-ia.json existe (updatedAt 11/11) ; seule 1 ligne contient « 12 agents/douze/tableau » : tableau des 12 agents, H2 sur mesure contre étagère, prix et FAQ non confirmés. |  |
 | D2 | (vide) | à-vérifier | services/base-de-connaissance-ia.json existe (17 lignes citent RAG ou chatbot interne) ; H2 et FAQ demandés non confirmés. |  |
 | D3 | (vide) | à-vérifier | services/agents-ia/agent-support-client.json : aucune occurrence de WhatsApp, HubSpot ni e-commerce ; services/agent-support-client.json absent. Préciser l'emplacement avant de conclure. |  |
@@ -95,11 +95,11 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | J4 | (vide) | bloquée J4 | R1 J4 « en attente » : Simon doit confirmer qu'il peut revendre ou configurer des licences Claude. |  |
 | J5 | (vide) | bloquée (accord de Simon, hors R1) | Page /agence-ia : accord de Simon requis (R2). Aucune page agence-ia sur origin/main. |  |
 | J6 | (vide) | caduque | Remplacée par S4 (6 avis d'outils, 1 par semaine, gabarit G8), elle-même bloquée par D19 et D20. |  |
-| J7 | (vide) | à-faire | docs/seo/competitors.json : 6 concurrents (dernier ajout tensoria.fr, 2026-11-02) ; ni ClaudIn-GENIAL-IA4OPS ni les concurrents du chap. 15 ajoutés. |  |
+| J7 | (vide) | Simon ou routine | docs/seo/competitors.json est un fichier de configuration lu par la routine (ROUTINE.md §281, check-config) : même régime que keywords.json, PR sur décision de Simon. |  |
 | J8 | (vide) | en PR | PR #230 (title « Formation ChatGPT en entreprise : méthode, GPT et API »). |  |
-| J9 | (vide) | à-faire | guides/hermes-agent.json : seoTitle_fr « Hermes Agent : installation, sécurité, prix (2026) », sans « hermes ia » ; page révisée par la routine depuis le 30/11 sans changer le title. |  |
+| J9 | (vide) | bloquée | guides/hermes-agent révisé par la routine le 30/11 : nouveau title pas avant le 21/12 (règle des 3 semaines). |  |
 | K1 | (vide) | à-faire | Aucune page /services/ia-marketing ; seule lp/systeme-ia-marketing.json (noindex). |  |
-| K2 | (vide) | à-faire | cas-usages/support-sav.json : pas de seoTitle_fr, title « Automatisation du service client : par où commencer · Waimia », pas « IA service client en PME ». Règle des 3 semaines levée (updatedAt 11/11). |  |
+| K2 | (vide) | bloquée | cas-usages/support-sav est dans #215 (S90, requête S45 « automatisation du service client ») ; K2 vise « IA service client en PME » : cible à trancher, puis après fusion de #215. |  |
 | K3 | (vide) | à-faire | services/crm-scoring-routing.json : seoTitle_fr « Automatisation CRM : notation, affectation en 2 à 4 semaines », sans « CRM IA ». |  |
 | K4 | (vide) | en-PR #221 | PR #221 : title « Charte IA d'entreprise : modèle gratuit pour PME (PDF, Word) » et H1 « Charte IA d'entreprise : un modèle à adapter pour PME » (charte-ia-entreprise.astro). Partiel : H2 « conformité IA en entreprise » et lien audit non vus. |  |
 | K5 | (vide) | à-faire | Aucun guide « mode agent ChatGPT » dans src/content (seule une FAQ de claude-code-vs-cursor mentionne le mode agent). |  |
