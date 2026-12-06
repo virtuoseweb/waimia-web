@@ -13165,6 +13165,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/make-gestion-erreurs-ia",
+    "title": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/make-gestion-erreurs-ia.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/mods-claude-code-securite-pme",
     "title": "Mods Claude Code en entreprise : ce qu'un mod peut faire sur vos postes, et la politique à poser",
     "group": "blog",
@@ -14525,6 +14534,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/installer-hermes-agent-premier-agent",
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/logiciel-seo-ia-pme",
+      "/blog/make-gestion-erreurs-ia",
       "/blog/mods-claude-code-securite-pme",
       "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",

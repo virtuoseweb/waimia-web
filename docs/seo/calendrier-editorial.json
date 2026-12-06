@@ -4375,19 +4375,24 @@
     {
       "id": "idee-make-gestion-erreurs-appels-ia",
       "type": "article",
-      "titreProvisoire": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral : Break, Resume ou Ignore",
+      "titreProvisoire": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral",
       "requeteCible": "make gestion des erreurs",
       "intention": "Choisir le bon gestionnaire d'erreurs de Make selon l'erreur renvoyée par l'API du modèle.",
       "urlCible": "/blog/make-gestion-erreurs-ia",
-      "angle": "Hypothèse à vérifier par la SERP : le pendant Make de /blog/workflow-erreur-n8n-ia. Les codes des éditeurs diffèrent (plafond : 400 chez Anthropic, 429 chez OpenAI, 402 chez Mistral) ; associer chaque code à une directive de Make, lue dans l'aide de Make le jour de la rédaction.",
+      "angle": "Recherche du 6 décembre 2026 : les pages françaises qui se classent (aedigitalagency.com, getbatch.fr, flowpaja.com, agentland.fr, lelab0.com, 404-collective.com) décrivent les cinq gestionnaires, dont trois avec les anciens noms Break et Ignore (renommés Retry et Skip le 26 mai 2026) ; aucune ne croise les codes des éditeurs d IA avec les types d erreurs de Make. Apport : tableau codes Anthropic, OpenAI, Mistral et traitement par Make ; le 429 de budget (OpenAI, plafond du palier Anthropic) rangé en RateLimitError et relancé huit fois sur près de huit heures ; le plafond Anthropic en 400 ; module de l éditeur ou HTTP ; procédure avec test de chaque erreur et routeur à trois branches ; « ce que je déconseille ». Création avancée de 2026-W50 : aucune création planifiée ne restait en 2026-W49.",
       "sourcesALire": [
-        "Aide de Make sur les gestionnaires d'erreurs (à lire)",
-        "https://docs.mistral.ai/resources/error-glossary (lu le 20 novembre 2026)"
+        "https://help.make.com/Overview-of-error-handling (lu le 6 décembre 2026)",
+        "https://help.make.com/fix-errors-and-warnings (lu le 6 décembre 2026)",
+        "https://help.make.com/automatic-retry-of-incomplete-executions (lu le 6 décembre 2026)",
+        "https://apps.make.com/http (lu le 6 décembre 2026)",
+        "https://platform.claude.com/docs/en/api/errors (lu le 6 décembre 2026)",
+        "https://developers.openai.com/api/docs/guides/error-codes (lu le 6 décembre 2026)",
+        "https://docs.mistral.ai/resources/error-glossary (lu le 6 décembre 2026)"
       ],
-      "semainePrevue": "2026-W50",
-      "statut": "planifié",
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/make-gestion-erreurs-ia, requête « make gestion des erreurs » : 0 impression au 6 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W51.",
       "resultat": null,
       "origine": "Recherche du 20 novembre 2026 pour /blog/workflow-erreur-n8n-ia : aucune des pages lues ne traite les erreurs des API d'IA dans Make ; le site a /services/automatisation-make. Volume non mesuré : à demander à Simon."
     },
@@ -4861,6 +4866,43 @@
       "mesureAttendue": "/ressources/guides/chatgpt-dots : impressions sur 28 jours à relever à la collecte du 6 décembre 2026. Attendu : stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
       "resultat": null,
       "origine": "Demande de Simon du 5 décembre 2026 ; annonce OpenAI du 2 décembre 2026 et page « Meet dots » lues le 5 décembre 2026."
+    },
+    {
+      "id": "w49-revision-codes-mistral-plafonds",
+      "type": "révision",
+      "titreProvisoire": "Codes d erreur des plafonds Mistral corrigés (2309 et 2310)",
+      "requeteCible": "plafond dépense api ia",
+      "intention": "Reconnaître l erreur renvoyée par Mistral quand un plafond de dépense est atteint.",
+      "urlCible": "/blog/plafond-depense-api-ia",
+      "angle": "Règle 4.1-4 : le glossaire des erreurs de Mistral (lu le 6 décembre 2026) donne désormais 2309 (organisation), 2310 (espace de travail), 2311 à 2313 (groupe, utilisateur, clé) et 2300 pour le plafond mensuel du client ; 2301 n existe plus. Les pages /blog/plafond-depense-api-ia (FR, EN, tableau) et /blog/workflow-erreur-n8n-ia (tableau) disaient 2300 pour l organisation et 2301 pour l espace de travail. Corrigé, source et updatedAt au 6 décembre 2026.",
+      "sourcesALire": [
+        "https://docs.mistral.ai/resources/error-glossary (lu le 6 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W49",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/plafond-depense-api-ia : impressions sur 28 jours à relever à la collecte suivante. Attendu : stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
+      "resultat": null,
+      "origine": "Recherche du 6 décembre 2026 pour /blog/make-gestion-erreurs-ia : lecture du glossaire des erreurs de Mistral."
+    },
+    {
+      "id": "idee-zapier-erreurs-etapes-ia",
+      "type": "article",
+      "titreProvisoire": "Erreurs des étapes IA dans Zapier : Autoreplay, chemins d erreur et plafonds de dépense",
+      "requeteCible": "zapier gestion des erreurs",
+      "intention": "Savoir quoi relancer et quoi arrêter quand une étape Zapier qui appelle Claude, OpenAI ou Mistral échoue.",
+      "urlCible": "/blog/zapier-erreurs-etapes-ia",
+      "angle": "Hypothèse à vérifier par la SERP : pendant Zapier des pages n8n et Make ; croiser les codes des éditeurs avec la relance automatique de Zapier (aide de Zapier à lire le jour de la rédaction), sans rien promettre de neuf.",
+      "sourcesALire": [
+        "Aide de Zapier sur la relance automatique et la gestion des erreurs (à lire)",
+        "https://docs.mistral.ai/resources/error-glossary (lu le 6 décembre 2026)"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Recherche du 6 décembre 2026 pour /blog/make-gestion-erreurs-ia : les pages lues (aedigitalagency.com, getbatch.fr, flowpaja.com) traitent Make seul ; le site couvre n8n (/blog/workflow-erreur-n8n-ia) et Make, pas Zapier, alors que Zapier publie dans les flux suivis (Zapier Blog, 4 décembre 2026)."
     }
   ]
 }
