@@ -9,7 +9,7 @@ export const prerender = true;
  * (décision du 14 octobre 2026). L'offre est présentée dans son ordre : (1) automatisation et
  * agents IA, (2) applications métier, (3) conseil et formation, (4) sites web et outils commerciaux.
  *
- * Séquence (8 slots) · alternance paper/ink :
+ * Séquence (8 slots, plus le bloc 05 bis « À la une ») · alternance paper/ink :
  *   01 Hero (organism home, paper) · H1 métier + l'offre en trois lignes
  *   02 L'offre (#offres) · offer-rail CATALOGUE (paper) · un onglet par domaine, dans l'ordre
  *   03 Méthode · sticky-scroll-storytelling CATALOGUE (ink) · audit, pilote, mesure, transfert
@@ -35,6 +35,7 @@ import FooterMarquee from '../components/ui/organisms/FooterMarquee.astro';
 import homeVariantC from '../data/page-variants/home/c.json';
 import type { SectionData } from '@waimia/ds-kernel';
 import { offerRail, maturityStages, mediaDashboard, methodOverrides, faqConfig } from '../data/home-sections';
+import { aLaUne } from '../data/a-la-une';
 
 const sectionsC = homeVariantC.sections as any[];
 const cByType = (t: string) => sectionsC.find((s) => s.type === t);
@@ -77,6 +78,9 @@ const faqItems = faqConfig.idx.map((i) => ({ q: faqAll[i].q_fr, a: faqAll[i].a_f
 
   {/* 05 · Où en êtes-vous · 5 stades + bande diagnostic (paper-2) */}
   <SectionsRenderer sections={[maturityStages]} lang="fr" />
+
+  {/* 05 bis · À la une · related-links CATALOGUE (paper), 10 liens internes · src/data/a-la-une.ts */}
+  <SectionsRenderer sections={[aLaUne]} lang="fr" />
 
   {/* 06 · Qui · le fondateur (ink) */}
   <SectionsRenderer sections={[mediaDashboard]} lang="fr" />
