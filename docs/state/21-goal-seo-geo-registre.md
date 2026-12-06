@@ -131,6 +131,19 @@ Pages écartées (raison) :
 | S68 | bloquée par D25. Question à Simon : quelle page porte « agence GEO », `services/referencement-ia` ou `services/seo-geo-contenu` ? |
 | S69 | bloquée par D26 non tranchée. Question à Simon : tranches-tu D26 telle que posée dans le pack du 6/12 ? |
 | S72 et créations L.4 | dans ce goal depuis le 6/12 (arbitrage de Simon), après S49 |
+| Preuves du 6/12, nuit | Build de production servi au head de chaque PR, GF-1 à 390×844 sur les pages touchées, mesure S90 (requête S45 dans title, H1 et 100 premiers mots après le H1). Détail dans `24-tri-R2.tsv`. |
+| J8 `/formations/chatgpt` | **livrée** : CI verte sur 4a3055ca ([#230](https://github.com/virtuoseweb/waimia-web/pull/230)) ; « formation chatgpt entreprise » dans title, H1 et premier paragraphe ; CTA 523 px, 0 débordement, 0 erreur JS. |
+| D6 titles des formations | **bloquée** : n8n et chatgpt dans [#230](https://github.com/virtuoseweb/waimia-web/pull/230) (CTA 409 et 523 px), claude dans #228 (fusionnée) ; claude-code pas avant le 7/12 (3 semaines). Question à Simon : fusionnes-tu #230 ? |
+| J7, L10, O2, S13, S15, S65 | **livrées** : tâches sans page cible, CI verte sur le dernier head ([#235](https://github.com/virtuoseweb/waimia-web/pull/235), [#226](https://github.com/virtuoseweb/waimia-web/pull/226), [#225](https://github.com/virtuoseweb/waimia-web/pull/225), [#234](https://github.com/virtuoseweb/waimia-web/pull/234)). |
+| S20, S80 liens externes | **bloquées** par [#236](https://github.com/virtuoseweb/waimia-web/pull/236) : [#227](https://github.com/virtuoseweb/waimia-web/pull/227) CI verte ; l'article cnil-email-professionnel a son CTA à 2 569 px (les articles n'ont pas de CTA de hero). Question à Simon : fusionnes-tu #236 ? |
+| S81 paragraphes longs | **bloquée** par [#236](https://github.com/virtuoseweb/waimia-web/pull/236) : [#232](https://github.com/virtuoseweb/waimia-web/pull/232) CI verte, 0 débordement, 0 erreur JS ; 4 articles sur 5 avec CTA entre 2 419 et 3 439 px. |
+| S63 « intelligence artificielle » | **bloquée** par [#236](https://github.com/virtuoseweb/waimia-web/pull/236) : [#233](https://github.com/virtuoseweb/waimia-web/pull/233) CI verte, 21 pages, 0 débordement, 0 erreur JS ; 12 articles avec CTA entre 2 196 et 2 720 px. |
+| S42, S45, S85 (#205) | Mesure S90 sur d4a8c41a : premier paragraphe faux sur 11 pages sur 13. Corrigé dans [#205](https://github.com/virtuoseweb/waimia-web/pull/205) (a95c170f, ledes de 11 pages, H1 de reporting et de Mistral AI, seoTitle de social selling) ; preuve en cours. |
+| S21, S79 (#231) | 3 guides : requête dans title, H1 et intro, CTA 569 à 638 px. Grille d'audit : requête S45 « grille audit site web » sans volume (S45.csv l.221) ; la page garde « site internet » (audit site internet, 1 300/mois) et la porte désormais dans sa promesse ([#231](https://github.com/virtuoseweb/waimia-web/pull/231), d7ca74ee) ; preuve en cours. |
+| I1, K8, M8 keywords.json | **bloquées** : 24 requêtes sourcées dans [#224](https://github.com/virtuoseweb/waimia-web/pull/224) (45d3450b) ; le reste attend une page ou un KD (`25-keywords-en-attente.json`). Questions à Simon : KD des 14 requêtes sans difficulté ; cible de « chatgpt entreprise » ; page de « claude team » et de « agence logiciel métier ». |
+| C9, C16 fusions | **bloquées** par #238 (possède `src/data/depublished.ts`, où vont les 301) : faites sur la branche `feat/fusions-lotc` (6cef132a), sans PR ni build. Question à Simon : fusionnes-tu #238 ? |
+| C15 diagnostic Claude PME | [#271](https://github.com/virtuoseweb/waimia-web/pull/271) : six questions dans `guides/claude-pme`, 301 existante ; preuve en cours. |
+| C7, C8, C10, P3 | **bloquées** : fichiers possédés par #256 (C7, C10, P3), #263 (C8), #233 (C10), #232 (P3). Question à Simon : fusionnes-tu #256, #263, #233 et #232 ? |
 
 ## Inventaire R2
 
