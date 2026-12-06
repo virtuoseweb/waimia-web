@@ -89,8 +89,12 @@ const PILLAR_GUIDE: Partial<Record<Topic, string>> = Object.fromEntries(
 const PILLAR_GUIDE_SILO: Map<string, Topic> = new Map(
   Object.entries(PILLAR_GUIDE).map(([silo, guide]) => [guide as string, silo as Topic]),
 );
-/** Plafond du groupe « Tout le dossier » d'un guide pilier. */
-const DOSSIER_MAX = 12;
+/**
+ * Plafond du groupe « Tout le dossier » d'un guide pilier : 15, seuil de la règle L.3 n° 2 du pack du
+ * 6/12 (le pilier liste toutes ses grappes ; au-delà de 15 liens, on crée un sous-pilier). Un silo de
+ * 15 pages ou moins est donc listé en entier.
+ */
+const DOSSIER_MAX = 15;
 
 type Topic =
   | 'automatisation'
