@@ -16073,7 +16073,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "gemini",
       "route": "/ressources/guides/gemini",
       "index": 0,
-      "label": "Gemini : le guide complet de l'IA de Google",
+      "label": "Gemini en entreprise : le guide complet de l'IA de Google",
       "background": "paper"
     },
     {
@@ -16109,7 +16109,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "mcp-claude",
       "route": "/ressources/guides/mcp-claude",
       "index": 0,
-      "label": "MCP (Model Context Protocol) expliqué à un dirigeant de PME",
+      "label": "MCP et Claude : le Model Context Protocol expliqué à un dirigeant de PME",
       "background": "paper"
     },
     {
@@ -16334,7 +16334,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "integration-chatgpt-openai",
       "route": "/services/integration-chatgpt-openai",
       "index": 0,
-      "label": "Intégrer ChatGPT et OpenAI à vos outils métier",
+      "label": "Intégrer ChatGPT et OpenAI en entreprise, dans vos outils métier",
       "background": "paper"
     },
     {
