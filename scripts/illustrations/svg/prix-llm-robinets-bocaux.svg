@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « Prix des API d'IA pour une PME » : on paie au volume,
+       et chaque fournisseur a son débit. Quatre robinets descendent du ciel au-dessus de
+       quatre bocaux gradués identiques ; les filets d'eau n'ont pas la même largeur, les
+       niveaux montent différemment. Une femme compare et note, un homme regarde.
+       Le liquide = {{subject}} (bleu en objet-bleu-terracotta) ; les personnes en {{shadow}}.
+       Aucun chiffre, aucun texte. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Femme de profil, tournée vers la droite, carnet tenu devant elle ; pieds à y=0. -->
+    <g id="reader">
+      <circle cx="0" cy="-90" r="7.5" fill="{{shadow}}"/>
+      <circle cx="-6" cy="-95" r="5" fill="{{shadow}}"/>
+      <path d="M-8 -81 Q0 -85 8 -81 L9 -52 L-9 -52 Z" fill="{{shadow}}"/>
+      <path d="M-10 -53 L10 -53 L8 -24 L-8 -24 Z" fill="{{shadow}}"/>
+      <rect x="-6" y="-25" width="4" height="23" fill="{{shadow}}"/>
+      <rect x="2" y="-25" width="4" height="23" fill="{{shadow}}"/>
+      <path d="M-8 -3 L-1 -3 L-1 0 L-8 0 Z M1 -3 L10 -3 L10 0 L1 0 Z" fill="{{shadow}}"/>
+      <!-- bras plié qui tient le carnet devant la poitrine -->
+      <path d="M3 -78 L9 -60 L21 -66" fill="none" stroke="{{shadow}}" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- carnet ouvert, incliné, tenu loin du visage -->
+      <path d="M17 -72 L31 -76 L33 -62 L19 -58 Z" fill="{{light}}"/>
+      <!-- bras tombant -->
+      <path d="M-4 -78 L-7 -56" stroke="{{shadow}}" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <!-- Homme vu de dos (sans col), mains dans le dos ; pieds à y=0. -->
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{shadow}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{shadow}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+    </g>
+    <!-- Robinet suspendu : tuyau venu du haut, corps, bec, manette en biais ; bec à y=0. -->
+    <g id="tap">
+      <rect x="-13" y="-210" width="26" height="160" fill="{{shadow}}"/>
+      <rect x="-22" y="-58" width="44" height="34" rx="8" fill="{{shadow}}"/>
+      <rect x="-11" y="-28" width="22" height="28" fill="{{shadow}}"/>
+      <path d="M8 -54 L44 -86" stroke="{{shadow}}" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="46" cy="-88" r="9" fill="{{shadow}}"/>
+    </g>
+    <!-- Bocal gradué, sans le liquide : paroi, fond ; base à y=0, 150 × 250. -->
+    <g id="jar-glass">
+      <rect x="-75" y="-250" width="150" height="250" rx="10" fill="{{light}}"/>
+    </g>
+    <g id="jar-front">
+      <rect x="-75" y="-250" width="150" height="250" rx="10" fill="none" stroke="{{deep}}" stroke-width="5"/>
+      <rect x="-82" y="-256" width="164" height="12" rx="4" fill="{{deep}}"/>
+      <!-- trois graduations courtes, détachées, sur le flanc gauche -->
+      <rect x="-60" y="-190" width="24" height="4" fill="{{deep}}"/>
+      <rect x="-60" y="-130" width="24" height="4" fill="{{deep}}"/>
+      <rect x="-60" y="-70" width="24" height="4" fill="{{deep}}"/>
+    </g>
+    <clipPath id="above-ground"><rect width="1456" height="505"/></clipPath>
+  </defs>
+
+  <!-- Fond chaud et grand disque derrière les bocaux -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <circle cx="705" cy="380" r="260" fill="{{shape}}" clip-path="url(#above-ground)"/>
+
+  <!-- Sol -->
+  <rect y="505" width="1456" height="119" fill="{{ground}}"/>
+  <rect y="505" width="1456" height="3" fill="{{deep}}"/>
+
+  <!-- Quatre robinets, becs à y=205 -->
+  <use href="#tap" transform="translate(420 205)"/>
+  <use href="#tap" transform="translate(610 205)"/>
+  <use href="#tap" transform="translate(800 205)"/>
+  <use href="#tap" transform="translate(990 205)"/>
+
+  <!-- Bocal 1 : filet moyen, bien rempli -->
+  <use href="#jar-glass" transform="translate(420 505)"/>
+  <rect x="348" y="345" width="144" height="157" rx="8" fill="{{subject}}"/>
+  <circle cx="397" cy="331" r="5" fill="{{subject}}"/>
+  <circle cx="445" cy="325" r="4" fill="{{subject}}"/>
+  <rect x="409" y="205" width="22" height="142" fill="{{subject}}"/>
+  <use href="#jar-front" transform="translate(420 505)"/>
+
+  <!-- Bocal 2 : filet fin, à peine rempli -->
+  <use href="#jar-glass" transform="translate(610 505)"/>
+  <rect x="538" y="430" width="144" height="72" rx="8" fill="{{subject}}"/>
+  <circle cx="593" cy="416" r="5" fill="{{subject}}"/>
+  <circle cx="629" cy="410" r="4" fill="{{subject}}"/>
+  <rect x="605" y="205" width="10" height="227" fill="{{subject}}"/>
+  <use href="#jar-front" transform="translate(610 505)"/>
+
+  <!-- Bocal 3 : gros filet, presque plein -->
+  <use href="#jar-glass" transform="translate(800 505)"/>
+  <rect x="728" y="290" width="144" height="212" rx="8" fill="{{subject}}"/>
+  <circle cx="773" cy="276" r="5" fill="{{subject}}"/>
+  <circle cx="829" cy="270" r="4" fill="{{subject}}"/>
+  <rect x="785" y="205" width="30" height="87" fill="{{subject}}"/>
+  <use href="#jar-front" transform="translate(800 505)"/>
+
+  <!-- Bocal 4 : goutte à goutte, presque vide -->
+  <use href="#jar-glass" transform="translate(990 505)"/>
+  <rect x="918" y="462" width="144" height="40" rx="8" fill="{{subject}}"/>
+  <rect x="987" y="205" width="6" height="40" rx="3" fill="{{subject}}"/>
+  <ellipse cx="990" cy="300" rx="5" ry="8" fill="{{subject}}"/>
+  <ellipse cx="990" cy="380" rx="5" ry="8" fill="{{subject}}"/>
+  <use href="#jar-front" transform="translate(990 505)"/>
+
+  <!-- Ombres portées des bocaux sur le sol -->
+  <rect x="345" y="508" width="150" height="6" fill="{{soft}}"/>
+  <rect x="535" y="508" width="150" height="6" fill="{{soft}}"/>
+  <rect x="725" y="508" width="150" height="6" fill="{{soft}}"/>
+  <rect x="915" y="508" width="150" height="6" fill="{{soft}}"/>
+
+  <!-- La femme compare et note ; l'homme regarde -->
+  <use href="#reader" transform="translate(1185 578) scale(-1.8 1.8)"/>
+  <use href="#man" transform="translate(268 566) scale(1.6)"/>
+</svg>

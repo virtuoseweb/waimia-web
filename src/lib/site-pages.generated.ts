@@ -12324,6 +12324,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/ressources/outils/prix-llm-pme",
+    "title": "Prix des LLM en 2026 : API Claude, GPT, Gemini et Mistral",
+    "group": "ressources",
+    "collection": "outils",
+    "file": "outils/prix-llm-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog",
     "title": "Blog",
     "group": "blog",
@@ -14478,7 +14487,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/outils/grille-taches-a-automatiser",
       "/ressources/outils/guide-achat-claude-pme",
       "/ressources/outils/kit-conformite-claude-entreprise",
-      "/ressources/outils/pack-skills-claude-pme"
+      "/ressources/outils/pack-skills-claude-pme",
+      "/ressources/outils/prix-llm-pme"
     ]
   },
   {
