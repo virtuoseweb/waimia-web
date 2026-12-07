@@ -1121,6 +1121,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "background": "paper-2"
     }
   ],
+  "commitments-grid": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 9,
+      "label": "Ce que vous gardez, quoi qu'il arrive",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 9,
+      "label": "Ce que vous gardez, quoi qu'il arrive",
+      "background": "paper-2"
+    }
+  ],
   "comparison-duo": [
     {
       "collection": "audits",
@@ -1361,7 +1381,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 7,
+      "index": 8,
       "label": "Exemple : le suivi d'interventions dans une entreprise de maintenance",
       "background": "paper"
     },
@@ -1719,6 +1739,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   ],
   "comparison-table": [
     {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 7,
+      "label": "Acheter un outil ou faire construire le vôtre",
+      "background": "paper-2"
+    },
+    {
       "collection": "comparatifs",
       "file": "comparatifs/claude-code-vs-codex-vs-vibe.json",
       "slug": "claude-code-vs-codex-vs-vibe",
@@ -1786,7 +1815,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 5,
+      "index": 6,
       "label": "Application métier ou logiciel du marché : comment décider",
       "background": "paper"
     },
@@ -1798,6 +1827,53 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 4,
       "label": "Ce que contient chaque offre",
       "background": "paper"
+    }
+  ],
+  "cost-already-paid": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 2,
+      "label": "L'implémentation de l'IA vous paraît floue et chère ? Additionnez d'abord ce que vous payez déjà.",
+      "background": "ink"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 2,
+      "label": "Un logiciel métier sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/agents-ia/agent-support-client.json",
+      "slug": "agent-support-client",
+      "route": "/services/agent-support-client",
+      "index": 14,
+      "label": "Ce que vous coûtent les mêmes questions, année après année",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/applications-internes.json",
+      "slug": "applications-internes",
+      "route": "/services/applications-internes",
+      "index": 2,
+      "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/automatisations.json",
+      "slug": "automatisations",
+      "route": "/services/automatisations",
+      "index": 11,
+      "label": "Ce que vous coûte la ressaisie, chaque année",
+      "background": "ink"
     }
   ],
   "cta-final": [
@@ -2130,7 +2206,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 16,
+      "index": 17,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "paper"
     },
@@ -2193,7 +2269,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 13,
+      "index": 14,
       "label": "Classez vos tâches avant de choisir le premier cas",
       "background": "paper"
     },
@@ -2325,6 +2401,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 9,
+      "label": "Quel cas confier à un agent ?",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -2348,6 +2433,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude-code.json",
       "index": 8,
       "label": "Où en est votre entreprise avec l'IA ?",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 9,
+      "label": "Commencez par la liste des tâches",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 8,
+      "label": "Classez vos tâches avant de choisir",
       "background": "ink"
     },
     {
@@ -2393,7 +2496,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 10,
+      "index": 13,
       "label": "Fixez vos règles d'usage de l'IA avant qu'un prestataire touche vos données",
       "background": "paper-2"
     },
@@ -2723,7 +2826,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 13,
+      "index": 16,
       "label": "Les cas où Waimia n'est pas le bon choix",
       "background": "paper"
     },
@@ -2984,7 +3087,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 9,
+      "index": 10,
       "label": "Ne faites pas développer d'application si",
       "background": "paper"
     },
@@ -3305,6 +3408,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 3,
+      "label": "À l'issue, vos équipes savent",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -3374,6 +3486,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 10,
       "label": "Niveau 3 : à l'issue, vous savez construire un système IA avec Claude",
       "background": "paper-3"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 3,
+      "label": "À l'issue, vos équipes savent",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 2,
+      "label": "À l'issue, vos équipes savent",
+      "background": "paper"
     },
     {
       "collection": "formations",
@@ -3454,7 +3584,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 3,
+      "index": 4,
       "label": "Définition",
       "background": "paper"
     },
@@ -3978,7 +4108,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 8,
+      "index": 9,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -5491,6 +5621,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -5521,6 +5660,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "formations/claude.json",
       "slug": "claude",
       "route": "src/content/formations/claude.json",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
       "index": 1,
       "label": "#1",
       "background": "paper-2"
@@ -5787,6 +5944,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 8,
+      "label": "#8",
+      "variant": "note",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -5823,6 +5990,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 9,
       "label": "#9",
       "variant": "quote",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 8,
+      "label": "#8",
+      "variant": "note",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 7,
+      "label": "#7",
+      "variant": "note",
       "background": "paper"
     },
     {
@@ -7301,9 +7488,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 9,
-      "label": "#9",
-      "background": "ink"
+      "index": 10,
+      "label": "#10",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -7312,6 +7499,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/choisir-agence-ia-pme",
       "index": 11,
       "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 12,
+      "label": "#12",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 14,
+      "label": "#14",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 21,
+      "label": "#21",
       "background": "paper"
     },
     {
@@ -9713,8 +9927,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 4,
-      "label": "#4",
+      "index": 5,
+      "label": "#5",
       "background": "paper-2"
     },
     {
@@ -9722,8 +9936,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 6,
-      "label": "#6",
+      "index": 7,
+      "label": "#7",
       "background": "paper-2"
     },
     {
@@ -10340,6 +10554,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 12,
+      "label": "#12",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -10409,6 +10650,60 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 13,
       "label": "#13",
       "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 12,
+      "label": "#12",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 4,
+      "label": "#4",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 5,
+      "label": "#5",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 11,
+      "label": "#11",
+      "background": "paper"
     },
     {
       "collection": "formations",
@@ -10996,7 +11291,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
       "index": 7,
-      "label": "La grille de décision : huit critères, trois éliminatoires",
+      "label": "La grille de décision : dix critères, trois éliminatoires",
       "background": "paper-2"
     },
     {
@@ -11004,7 +11299,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 12,
+      "index": 9,
+      "label": "Agence IA en France : huit agences comparées sur ce qu'elles publient",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 15,
       "label": "Huit points à écrire dans le devis ou le contrat",
       "background": "paper-2"
     },
@@ -12055,6 +12360,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 2,
+      "label": "Sans code ou avec code : ce que chaque parcours couvre",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 7,
+      "label": "Prérequis, format, durée et tarif",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -12155,6 +12480,36 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 2,
+      "label": "Direction, équipes, référents : le parcours de chacun",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 7,
+      "label": "Prérequis, format, durée et tarif",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 6,
+      "label": "Prérequis, format, durée et tarif",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/make.json",
       "slug": "make",
       "route": "src/content/formations/make.json",
@@ -12242,6 +12597,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 4,
+      "label": "Le programme, module par module",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -12314,6 +12678,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 4,
+      "label": "Le programme, module par module",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 3,
+      "label": "Le programme, module par module",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
       "file": "formations/make.json",
       "slug": "make",
       "route": "src/content/formations/make.json",
@@ -12355,8 +12737,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 15,
-      "label": "#15",
+      "index": 16,
+      "label": "#16",
       "variant": "media"
     },
     {
@@ -12400,8 +12782,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 10,
-      "label": "#10",
+      "index": 11,
+      "label": "#11",
       "variant": "media"
     },
     {
@@ -12445,8 +12827,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 12,
-      "label": "#12",
+      "index": 13,
+      "label": "#13",
       "variant": "media"
     },
     {
@@ -13056,6 +13438,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 8,
+      "label": "Avant de réserver l'audit",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 8,
+      "label": "Ce que vous demandez avant de signer",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
       "file": "lp/site-web-intelligent.json",
       "slug": "site-web-intelligent",
       "route": "/lp/site-web-intelligent",
@@ -13401,7 +13801,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 17,
+      "index": 20,
       "label": "Choisir une agence IA : vos questions",
       "background": "paper"
     },
@@ -13878,7 +14278,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 17,
+      "index": 18,
       "label": "Chatbot et agent de service client : vos questions",
       "background": "paper-2"
     },
@@ -13923,7 +14323,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 11,
+      "index": 12,
       "label": "Application métier sur mesure : vos questions",
       "background": "paper-2"
     },
@@ -13968,7 +14368,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 14,
+      "index": 15,
       "label": "Automatisation des processus : vos questions",
       "background": "paper-2"
     },
@@ -14370,6 +14770,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 11,
+      "label": "Questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -14401,6 +14810,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude",
       "route": "src/content/formations/claude.json",
       "index": 18,
+      "label": "Questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 11,
+      "label": "Questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 10,
       "label": "Questions fréquentes",
       "background": "paper"
     },
@@ -14485,6 +14912,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/lp/hub",
       "index": 1,
       "label": "Repérez votre situation, on vous mène à la bonne page",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 5,
+      "label": "Sept modules, à combiner selon votre chantier",
       "background": "paper"
     },
     {
@@ -15080,6 +15516,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 10,
+      "label": "Quelle tâche votre équipe refait-elle chaque semaine ?",
+      "background": "ink"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 10,
+      "label": "Quel fichier fait tourner votre métier ?",
+      "background": "ink"
+    },
+    {
+      "collection": "lp",
       "file": "lp/site-web-intelligent.json",
       "slug": "site-web-intelligent",
       "route": "/lp/site-web-intelligent",
@@ -15425,7 +15879,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 18,
+      "index": 22,
       "label": "Un prestataire qui vous dit où il n'est pas utile. Ça se vérifie en 45 minutes.",
       "background": "ink"
     },
@@ -15902,7 +16356,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 18,
+      "index": 19,
       "label": "Combien de demandes identiques recevez-vous chaque semaine ?",
       "background": "ink"
     },
@@ -15947,7 +16401,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 12,
+      "index": 13,
       "label": "Quel tableur fait office de logiciel chez vous ?",
       "background": "ink"
     },
@@ -15992,7 +16446,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 15,
+      "index": 16,
       "label": "Quel process vous coûte le plus d'heures chaque semaine ?",
       "background": "ink"
     },
@@ -16394,6 +16848,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 13,
+      "label": "Votre cas d'agent est le programme.",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -16426,6 +16889,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude.json",
       "index": 19,
       "label": "Le programme se monte sur vos tâches.",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 13,
+      "label": "Le parcours se choisit sur vos tâches.",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 12,
+      "label": "Vos documents de service sont le programme.",
       "background": "ink"
     },
     {
@@ -17096,6 +17577,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "background": "paper"
     },
     {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 0,
+      "label": "Implémentation IA en entreprise : de l'audit gratuit à un système qui tourne",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 0,
+      "label": "Logiciel métier sur mesure : votre process, pas celui d'un éditeur",
+      "background": "paper"
+    },
+    {
       "collection": "comparatifs",
       "file": "comparatifs/chatgpt-claude-gemini-perplexity-pme.json",
       "slug": "chatgpt-claude-gemini-perplexity-pme",
@@ -17398,7 +17897,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
       "index": 0,
-      "label": "Comment choisir une agence IA quand on dirige une PME",
+      "label": "Choisir une agence IA en France : 10 critères, 8 agences comparées",
       "background": "paper"
     },
     {
@@ -18096,6 +18595,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 0,
+      "label": "Formation agents IA",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -18128,6 +18636,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude.json",
       "index": 0,
       "label": "Formation Claude et agents IA",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 0,
+      "label": "Formation IA en entreprise",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 0,
+      "label": "Formation IA pour les restaurants et les hôtels",
       "background": "paper"
     },
     {
@@ -18293,6 +18819,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 8,
       "label": "La relance de devis s'assemble au reste du système commercial",
       "background": "paper-3"
+    }
+  ],
+  "icon-trio": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 3,
+      "label": "Une IA qui travaille, pas une démo",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 3,
+      "label": "Un seul outil, celui de votre métier",
+      "background": "paper"
     }
   ],
   "key-metric-grid": [
@@ -19320,6 +19866,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   ],
   "method-timeline": [
     {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 7,
+      "label": "Quatre étapes, chacune décidée séparément",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 6,
+      "label": "De l'audit à la remise du code, étape par étape",
+      "background": "paper-2"
+    },
+    {
       "collection": "services",
       "file": "services/template-service-ref.json",
       "slug": "template-service-ref",
@@ -19344,7 +19908,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 16,
+      "index": 19,
       "label": "Les changements de Claude qui comptent pour une PME, une fois par mois",
       "background": "ink"
     },
@@ -19464,6 +20028,46 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 19,
       "label": "OpenClaw change chaque semaine. Soyez prévenu de ce qui compte.",
       "background": "paper-3"
+    }
+  ],
+  "objection-handler": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 4,
+      "label": "Ce que vous nous demandez avant de vous engager",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 4,
+      "label": "Le sur-mesure, ça vous paraît long et cher ?",
+      "background": "paper-2"
+    }
+  ],
+  "pain-points": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 1,
+      "label": "Vous vous reconnaissez ?",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 1,
+      "label": "Vous vous reconnaissez ?",
+      "background": "paper-2"
     }
   ],
   "pain-severity-list": [
@@ -19633,6 +20237,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   "pricing-cards": [
     {
       "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 6,
+      "label": "Un parcours, deux prix",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 5,
+      "label": "Trois façons de commencer, un seul taux horaire",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
       "file": "lp/site-web-intelligent.json",
       "slug": "site-web-intelligent",
       "route": "/lp/site-web-intelligent",
@@ -19681,7 +20303,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 14,
+      "index": 15,
       "label": "Prix d'un chatbot de service client",
       "background": "paper"
     },
@@ -19771,7 +20393,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 11,
+      "index": 12,
       "label": "Combien coûte l'automatisation d'un processus",
       "background": "paper"
     },
@@ -20470,7 +21092,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 14,
+      "index": 17,
       "label": "Si vous choisissez Waimia : comment Waimia travaille",
       "background": "paper-2"
     },
@@ -21093,7 +21715,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 2,
+      "index": 3,
       "label": "En bref",
       "background": "paper"
     },
@@ -22137,7 +22759,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 15,
+      "index": 18,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
@@ -22764,6 +23386,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 10,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -22795,6 +23426,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude",
       "route": "src/content/formations/claude.json",
       "index": 17,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 10,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 9,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -22864,7 +23513,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "formations",
       "route": "src/content/formations/index.json",
       "index": 2,
-      "label": "Six formations, toutes construites sur vos tâches",
+      "label": "Les formations, toutes construites sur vos tâches",
       "background": "paper"
     }
   ],

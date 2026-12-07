@@ -69,6 +69,27 @@
     "alt_en": "An apprentice shapes a vase on a potter's wheel while the trainer shows the gesture, an image of training by practice.",
     "side": "right"
   },
+  "showcase": {
+    "kicker_fr": "Le résultat, en ligne",
+    "kicker_en": "The result, live",
+    "h2_fr": "Le site <i>livré</i>",
+    "h2_en": "The <i>delivered</i> site",
+    "lede_fr": "Captures réelles du site en production, pas une maquette.",
+    "lede_en": "Real screenshots of the site in production, not a mockup.",
+    "url": "https://createca.vercel.app/",
+    "url_label_fr": "Visiter le site",
+    "url_label_en": "Visit the site",
+    "screens": [
+      {
+        "src": "/images/cases/createca/home.webp",
+        "alt_fr": "Page d'accueil de Createca, centre d'art-thérapie à Bordeaux.",
+        "alt_en": "Home page of Createca, art therapy centre in Bordeaux.",
+        "kind": "frame",
+        "caption_fr": "Dès l'accueil : le centre, ses ateliers, la formation et la prochaine session, avec un bouton pour demander un premier entretien.",
+        "caption_en": "From the home page: the centre, its workshops, the training course and the next session, with a button to request a first interview."
+      }
+    ]
+  },
   "author": "simon-beros",
   "featured": false,
   "contextStatement_fr": "Résultat : un site lisible sur tous les écrans, que Lighthouse mesure à 100 sur 100 en accessibilité sur les pages mesurées et à 99 sur 100 en performance mobile sur l'accueil (21 octobre 2026), et que l'équipe peut mettre à jour en écrivant en français à un agent IA. Contexte : Createca, centre d'art-thérapie et organisme de formation à Bordeaux, avait un site sans réglage pour les mobiles, servi sans connexion sécurisée. Nous l'avons refait en gardant ses textes et ses images.",

@@ -253,10 +253,10 @@
   .start-8 {
     grid-column-start: auto;
   }
-  /* Aside : passe sous le prose en mobile, plus discret */
+  /* Aside : passe sous le prose en mobile, plus discret par la taille seule
+     (une opacité ferait passer le texte --muted sous le contraste AA, S19). */
   .col-aside {
     font-size: var(--text-small);
-    opacity: 0.85;
   }
 }
 
@@ -270,7 +270,6 @@
   }
   .col-aside {
     grid-column: 1 / span 8;
-    opacity: 0.85;
     font-size: var(--text-small);
   }
   .col-pull-left,

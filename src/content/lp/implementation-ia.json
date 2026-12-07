@@ -1,0 +1,555 @@
+{
+  "title_fr": "Implémentation IA en entreprise : le parcours et les prix",
+  "title_en": "AI implementation for business: the path and the prices",
+  "description_fr": "Implémentation IA en entreprise : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT de l'heure. Aucun prix par module.",
+  "description_en": "AI implementation for business: free 45-minute audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour. No price per module.",
+  "slug": "implementation-ia",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "gabarit": "landing",
+  "category": "conseil",
+  "tags": [
+    "implementation-ia",
+    "parcours-ia",
+    "audit-ia",
+    "cadrage-ia"
+  ],
+  "seo": {
+    "noindex": true,
+    "serviceType": "Implémentation de l'IA en entreprise : audit, cadrage, réalisation et accompagnement",
+    "priceRange": "dès {{prix.sprint}} €",
+    "priceMin": 999
+  },
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Implémentation IA",
+      "kicker_en": "§ AI implementation",
+      "h1_fr": "Implémentation IA en entreprise : de l'audit gratuit à un système qui <i class=\"acc\">tourne</i>",
+      "h1_en": "AI implementation for business: from the free audit to a system that <i class=\"acc\">runs</i>",
+      "lede_fr": "Vous avez essayé des outils d'IA et le travail de l'équipe n'a pas changé. Notre implémentation IA part d'un process précis : l'IA est branchée à vos outils, avec un humain qui valide. Audit gratuit, sprint de cadrage à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT de l'heure.",
+      "lede_en": "You have tried AI tools and your team's work has not changed. Our AI implementation starts from a precise process: the AI is connected to your tools, with a human who approves. Free audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour.",
+      "badges": [
+        {
+          "label_fr": "Audit gratuit de 45 minutes",
+          "label_en": "Free 45-minute audit"
+        },
+        {
+          "label_fr": "Aucun prix par module",
+          "label_en": "No price per module"
+        },
+        {
+          "label_fr": "Code et workflows chez vous",
+          "label_en": "Code and workflows with you"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir les prix",
+        "label_en": "See the prices",
+        "href": "#prix",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "pain-points",
+      "background": "paper-2",
+      "eyebrow_fr": "§ Les signes",
+      "eyebrow_en": "§ The signs",
+      "h2_fr": "Vous vous reconnaissez ?",
+      "h2_en": "Does this sound like you?",
+      "items": [
+        {
+          "num": "01",
+          "title_fr": "Des licences payées, peu utilisées",
+          "title_en": "Licences paid for, little used",
+          "body_fr": "Chacun a son compte, personne ne s'en sert de la même façon, et rien n'est branché à vos outils.",
+          "body_en": "Everyone has an account, nobody uses it the same way, and nothing is connected to your tools."
+        },
+        {
+          "num": "02",
+          "title_fr": "Des essais sans suite",
+          "title_en": "Trials that go nowhere",
+          "body_fr": "Une démo qui impressionne un mardi, puis plus rien : personne ne sait qui la fait tourner ni à quoi elle sert.",
+          "body_en": "A demo that impresses on a Tuesday, then nothing: nobody knows who runs it or what it is for."
+        },
+        {
+          "num": "03",
+          "title_fr": "Les mêmes tâches, d'un outil à l'autre",
+          "title_en": "The same tasks, from one tool to another",
+          "body_fr": "Recopier une commande, relancer un devis, mettre le CRM à jour : chaque tâche est courte, mais elle revient chaque semaine.",
+          "body_en": "Copying an order, chasing a quote, updating the CRM: each task is short, but it comes back every week."
+        },
+        {
+          "num": "04",
+          "title_fr": "Un prix annoncé avant d'avoir vu vos process",
+          "title_en": "A price quoted before anyone has seen your processes",
+          "body_fr": "Le même module demande peu de temps sur un flux propre et beaucoup sur des données dispersées. Un prix par brique est faux d'avance.",
+          "body_en": "The same module takes little time on a clean flow and a lot on scattered data. A price per brick is wrong in advance."
+        }
+      ]
+    },
+    {
+      "type": "cost-already-paid",
+      "background": "ink",
+      "anchor_id": "cout",
+      "kicker_fr": "§ Ce que vous payez déjà",
+      "kicker_en": "§ What you already pay",
+      "h2_fr": "L'implémentation de l'IA vous paraît floue et chère ? Additionnez d'abord ce que vous payez déjà.",
+      "h2_en": "Does AI implementation sound vague and expensive? First add up what you already pay.",
+      "lede_fr": "Des abonnements qui se paient chaque mois, des tâches qui reviennent chaque semaine : aucune des deux lignes ne s'arrête toute seule. Mettez vos chiffres, le calcul court sur cinq ans.",
+      "lede_en": "Subscriptions paid every month, tasks that come back every week: neither line stops by itself. Enter your figures, the calculation runs over five years.",
+      "inputs": [
+        {
+          "key": "licences",
+          "label_fr": "Abonnements d'IA et d'outils de l'équipe, par mois",
+          "label_en": "The team's AI and tool subscriptions, per month",
+          "kind": "eur",
+          "min": 0,
+          "max": 5000,
+          "step": 50,
+          "value": 300,
+          "hypothesis": true,
+          "note_fr": "Les licences que le chantier remplacerait ou rendrait inutiles.",
+          "note_en": "The licences the project would replace or make redundant."
+        },
+        {
+          "key": "heures",
+          "label_fr": "Heures de tâches répétitives par semaine, toute l'équipe",
+          "label_en": "Hours of repetitive tasks per week, whole team",
+          "unit_fr": "h par semaine",
+          "unit_en": "h per week",
+          "min": 0,
+          "max": 80,
+          "step": 1,
+          "value": 10,
+          "hypothesis": true,
+          "note_fr": "Celles qui suivent toujours les mêmes étapes, d'un outil à l'autre.",
+          "note_en": "The ones that always follow the same steps, from one tool to another."
+        },
+        {
+          "key": "coutHeure",
+          "label_fr": "Coût chargé d'une heure de travail",
+          "label_en": "Loaded cost of one hour of work",
+          "kind": "eur",
+          "min": 20,
+          "max": 150,
+          "step": 5,
+          "value": 50,
+          "hypothesis": true,
+          "note_fr": "Salaire et charges ramenés à l'heure ; même valeur de départ que le calculateur de ROI.",
+          "note_en": "Salary and payroll charges per hour; same starting value as the ROI calculator."
+        },
+        {
+          "key": "semaines",
+          "label_fr": "Semaines travaillées par an",
+          "label_en": "Weeks worked per year",
+          "unit_fr": "semaines",
+          "unit_en": "weeks",
+          "min": 40,
+          "max": 52,
+          "step": 1,
+          "value": 46,
+          "slider": false,
+          "hypothesis": true,
+          "note_fr": "Les 52 semaines de l'année, moins les 5 semaines de congés payés et les jours fériés.",
+          "note_en": "The 52 weeks of the year, minus the 5 weeks of paid leave and public holidays.",
+          "sources": [
+            {
+              "label_fr": "Service-Public.fr, congés payés du salarié dans le secteur privé",
+              "label_en": "Service-Public.fr, paid leave for private-sector employees (in French)",
+              "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+              "read_at": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "label_fr": "Abonnements",
+          "label_en": "Subscriptions",
+          "factors": [
+            "licences"
+          ],
+          "multiplier": 12
+        },
+        {
+          "label_fr": "Tâches répétitives",
+          "label_en": "Repetitive tasks",
+          "factors": [
+            "heures",
+            "coutHeure",
+            "semaines"
+          ],
+          "multiplier": 1
+        }
+      ],
+      "horizon_years": 5,
+      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours, puis la mise en œuvre à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution.",
+      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days, then the build at €{{prix.horaire}} excl. VAT per hour, on a time estimated with you and approved before work starts."
+    },
+    {
+      "type": "icon-trio",
+      "background": "paper",
+      "kicker_fr": "§ Imaginez l'inverse",
+      "kicker_en": "§ Imagine the opposite",
+      "h2_fr": "Une IA qui travaille, pas une démo",
+      "h2_en": "AI that works, not a demo",
+      "items": [
+        {
+          "title_fr": "Un process, pas un effet de démonstration",
+          "title_en": "A process, not a demo effect",
+          "body_fr": "L'IA travaille sur une tâche précise de votre quotidien, avec un humain qui valide et un journal de ce qu'elle fait.",
+          "body_en": "AI works on a precise task from your day, with a human who approves and a log of what it does."
+        },
+        {
+          "title_fr": "Vos outils, branchés",
+          "title_en": "Your tools, connected",
+          "body_fr": "Elle lit et écrit dans les logiciels que vous utilisez déjà, par API ou par MCP.",
+          "body_en": "It reads and writes in the software you already use, through APIs or MCP."
+        },
+        {
+          "title_fr": "Un système qui reste à vous",
+          "title_en": "A system that stays yours",
+          "body_fr": "Le code et les workflows sont livrés chez vous, avec le dépôt et l'hébergement à votre nom.",
+          "body_en": "The code and workflows are delivered to you, with the repository and hosting in your name."
+        }
+      ]
+    },
+    {
+      "type": "objection-handler",
+      "background": "paper-2",
+      "h2_fr": "Ce que vous nous demandez avant de vous engager",
+      "h2_en": "What you ask before committing",
+      "objections": [
+        {
+          "objection_fr": "Je veux un prix par module avant de m'engager.",
+          "objection_en": "I want a price per module before I commit.",
+          "response_fr": "Un prix par module donnerait un total avant d'avoir regardé votre process, et ce total serait faux. Nous fixons d'abord le périmètre au sprint de cadrage, {{prix.sprint}} € HT à prix fixe. La réalisation se chiffre ensuite sur un temps estimé, à {{prix.horaire}} € HT de l'heure, que vous validez avant que nous commencions.",
+          "response_en": "A price per module would give a total before anyone has looked at your process, and that total would be wrong. We fix the scope first at the scoping sprint, €{{prix.sprint.en}} excl. VAT, fixed price. The build is then quoted on an estimated time, at €{{prix.horaire}} excl. VAT per hour, which you approve before we start."
+        },
+        {
+          "objection_fr": "Et si l'IA se trompe ?",
+          "objection_en": "What if the AI gets it wrong?",
+          "response_fr": "Chaque action sensible passe par une validation humaine, et tout est consigné dans un journal. À l'audit, nous vous disons aussi quand il vaut mieux ne pas le faire.",
+          "response_en": "Every sensitive action goes through human approval, and everything is recorded in a log. At the audit, we also tell you when it is better not to do it."
+        },
+        {
+          "objection_fr": "Je ne veux pas dépendre d'un prestataire.",
+          "objection_en": "I do not want to depend on a provider.",
+          "response_fr": "Le code et les workflows sont livrés chez vous, le dépôt et l'hébergement sont à votre nom. Un autre prestataire peut reprendre le travail sans nous.",
+          "response_en": "The code and workflows are delivered to you, and the repository and hosting are in your name. Another provider can take over without us."
+        }
+      ]
+    },
+    {
+      "type": "feature-grid",
+      "background": "paper",
+      "columns": "3",
+      "kicker_fr": "§ Les modules",
+      "kicker_en": "§ The modules",
+      "h2_fr": "Sept modules, à combiner selon votre chantier",
+      "h2_en": "Seven modules, to combine for your project",
+      "lede_fr": "Vous les retenez à l'audit ou au cadrage. Aucun n'a de prix propre : le prix suit le temps de projet, estimé avec vous.",
+      "lede_en": "You choose them at the audit or the scoping. None has a price of its own: the price follows project time, estimated with you.",
+      "features": [
+        {
+          "title_fr": "Automatisations",
+          "title_en": "Automations",
+          "body_fr": "Workflows n8n ou Make, avec de l'IA là où une règle ne suffit pas, un journal et des alertes.",
+          "body_en": "n8n or Make workflows, with AI where a rule is not enough, a log and alerts."
+        },
+        {
+          "title_fr": "Agents IA",
+          "title_en": "AI agents",
+          "body_fr": "Un agent par mission, supervisé, branché à vos outils.",
+          "body_en": "One agent per mission, supervised, connected to your tools."
+        },
+        {
+          "title_fr": "Applications métier",
+          "title_en": "Business applications",
+          "body_fr": "Un logiciel développé pour un seul process, code source remis.",
+          "body_en": "Software built for a single process, source code handed over."
+        },
+        {
+          "title_fr": "Claude en entreprise",
+          "title_en": "Claude in the company",
+          "body_fr": "Choix de l'offre, intégration à vos outils, règles d'usage et un référent formé.",
+          "body_en": "Choice of plan, integration with your tools, usage rules and a trained point person."
+        },
+        {
+          "title_fr": "Base de connaissance",
+          "title_en": "Knowledge base",
+          "body_fr": "Un assistant qui répond depuis vos documents, avec des réponses sourcées et vos droits d'accès respectés.",
+          "body_en": "An assistant that answers from your documents, with sourced answers and your access rights respected."
+        },
+        {
+          "title_fr": "Données et reporting",
+          "title_en": "Data and reporting",
+          "body_fr": "Vos sources réunies, des indicateurs définis une seule fois.",
+          "body_en": "Your sources brought together, indicators defined once."
+        },
+        {
+          "title_fr": "Formation",
+          "title_en": "Training",
+          "body_fr": "L'équipe monte en compétence. Les formats sont chiffrés à part, sur la page des formations.",
+          "body_en": "The team builds its skills. Formats are priced separately, on the training page."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "anchor": "prix",
+      "columns": "3",
+      "kicker_fr": "§ Les prix",
+      "kicker_en": "§ The prices",
+      "h2_fr": "Un parcours, deux prix",
+      "h2_en": "One path, two prices",
+      "lede_fr": "L'audit est gratuit et le sprint de cadrage est à prix fixe. La réalisation se chiffre sur devis, à {{prix.horaire}} € HT de l'heure. Aucun module n'a de prix propre.",
+      "lede_en": "The audit is free and the scoping sprint is fixed-price. The build is quoted, at €{{prix.horaire}} excl. VAT per hour. No module has a price of its own.",
+      "tiers": [
+        {
+          "name_fr": "Audit IA",
+          "name_en": "AI audit",
+          "price": "Gratuit",
+          "period_fr": "45 min · visio",
+          "period_en": "45 min · video call",
+          "features_fr": [
+            "Pour qui : une PME ou une ETI qui veut savoir où l'IA a sa place",
+            "Ce qu'on livre : une cartographie écrite, un ou deux chantiers classés, un avis net",
+            "Sans engagement"
+          ],
+          "features_en": [
+            "For whom: an SME or mid-size company that wants to know where AI belongs",
+            "What we deliver: a written task map, one or two ranked projects, a clear opinion",
+            "No commitment"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT · prix fixe",
+          "period_en": "10 h · excl. VAT · fixed price",
+          "features_fr": [
+            "Ce qu'on livre : le premier chantier fixé, avec périmètre, données, outils à brancher et risques",
+            "Délai et temps estimé de la réalisation, écrits avant que vous signiez",
+            "Déduit du projet si vous signez sous 30 jours"
+          ],
+          "features_en": [
+            "What we deliver: the first project fixed, with scope, data, tools to connect and risks",
+            "Timeline and estimated build time, written before you sign",
+            "Deducted from the project if you sign within 30 days"
+          ],
+          "cta": {
+            "label_fr": "Lancer un sprint de cadrage →",
+            "label_en": "Start a scoping sprint →",
+            "href": "/contact?offer=sprint-cadrage",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Réalisation",
+          "name_en": "Build",
+          "price": "{{prix.horaire}} €",
+          "period_fr": "de l'heure · HT · sur devis",
+          "period_en": "per hour · excl. VAT · on quote",
+          "features_fr": [
+            "Temps de projet estimé avec vous, validé avant exécution",
+            "Développement fait avec l'IA : nos agents orchestrent la construction",
+            "Validation humaine et journal des actions",
+            "Code et workflows livrés chez vous"
+          ],
+          "features_en": [
+            "Project time estimated with you, approved before work starts",
+            "Built with AI: our agents orchestrate the development",
+            "Human approval and action log",
+            "Code and workflows delivered to you"
+          ],
+          "cta": {
+            "label_fr": "Cadrer mon projet →",
+            "label_en": "Scope my project →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "ghost"
+          },
+          "featured": false
+        }
+      ],
+      "footnote_fr": "Prix hors taxes. Si vous signez le projet sous 30 jours, les {{prix.sprint}} € HT du sprint de cadrage sont déduits du total. Prix en vigueur au {{prix.maj}}.",
+      "footnote_en": "Prices exclude VAT. If you sign the project within 30 days, the €{{prix.sprint.en}} of the scoping sprint is deducted from the total. Prices as of {{prix.maj.en}}."
+    },
+    {
+      "type": "method-timeline",
+      "background": "paper",
+      "layout": "numbered-rows",
+      "kicker_fr": "§ Le parcours",
+      "kicker_en": "§ The path",
+      "h2_fr": "Quatre étapes, chacune décidée séparément",
+      "h2_en": "Four steps, each decided separately",
+      "lede_fr": "Vous pouvez vous arrêter après l'audit ou après le cadrage.",
+      "lede_en": "You can stop after the audit or after the scoping.",
+      "steps": [
+        {
+          "num": "01",
+          "label_fr": "Audit gratuit",
+          "label_en": "Free audit",
+          "meta_fr": "45 minutes",
+          "meta_en": "45 minutes",
+          "body_fr": "On passe vos process en revue, tâche par tâche. → Vous repartez avec une cartographie écrite, un ou deux chantiers classés et un avis net.",
+          "body_en": "We go through your processes task by task. → You leave with a written task map, one or two ranked projects and a clear opinion."
+        },
+        {
+          "num": "02",
+          "label_fr": "Sprint de cadrage",
+          "label_en": "Scoping sprint",
+          "meta_fr": "10 h · {{prix.sprint}} € HT",
+          "meta_en": "10 h · €{{prix.sprint.en}} excl. VAT",
+          "body_fr": "On fixe le premier chantier : périmètre, données, outils à brancher, risques. → Vous lisez le temps estimé et le délai avant de signer.",
+          "body_en": "We fix the first project: scope, data, tools to connect, risks. → You read the estimated time and the timeline before signing."
+        },
+        {
+          "num": "03",
+          "label_fr": "Implémentation",
+          "label_en": "Implementation",
+          "meta_fr": "Sur devis, à l'heure",
+          "meta_en": "On quote, hourly",
+          "body_fr": "Le chantier est construit lot par lot et mis en production, branché à vos outils. Chaque lot est validé par vous avant d'être construit. → Vous obtenez un système en production, avec validation humaine et journal des actions.",
+          "body_en": "The project is built batch by batch and put into production, connected to your tools. Each batch is approved by you before it is built. → You get a system in production, with human approval and an action log."
+        },
+        {
+          "num": "04",
+          "label_fr": "Accompagnement",
+          "label_en": "Support",
+          "meta_fr": "Sans engagement de durée",
+          "meta_en": "No minimum term",
+          "body_fr": "Maintenance mensuelle des workflows, agents et applications livrés ; formation de l'équipe, chiffrée à part. → Vous arrêtez quand vous voulez.",
+          "body_en": "Monthly maintenance of the delivered workflows, agents and applications; team training, priced separately. → You stop whenever you want."
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "open_first": true,
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequently asked questions",
+      "h2_fr": "Avant de réserver l'audit",
+      "h2_en": "Before you book the audit",
+      "items": [
+        {
+          "q_fr": "Combien coûte une implémentation IA ?",
+          "q_en": "How much does an AI implementation cost?",
+          "a_fr": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution. Il n'y a pas de prix par module.",
+          "a_en": "The 45-minute audit is free. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. The build is then quoted, at €{{prix.horaire}} excl. VAT per hour, on a time estimated with you and approved before work starts. There is no price per module."
+        },
+        {
+          "q_fr": "Pourquoi n'y a-t-il pas de prix par module ?",
+          "q_en": "Why is there no price per module?",
+          "a_fr": "Parce que le prix suit le temps de projet, pas la brique choisie. Nous fixons d'abord le périmètre, le délai et le temps estimé, puis la réalisation se chiffre sur ce temps.",
+          "a_en": "Because the price follows project time, not the brick chosen. We fix the scope, the timeline and the estimated time first, then the build is quoted on that time."
+        },
+        {
+          "q_fr": "Combien de temps dure une implémentation ?",
+          "q_en": "How long does an implementation take?",
+          "a_fr": "Nous ne donnons pas de délai type : sans périmètre écrit, ce serait une promesse sans appui. Le délai se fixe au sprint de cadrage, avant que vous signiez.",
+          "a_en": "We give no standard timeline: without a written scope, it would be a promise with nothing behind it. The timeline is set at the scoping sprint, before you sign."
+        },
+        {
+          "q_fr": "Puis-je m'arrêter après l'audit ?",
+          "q_en": "Can I stop after the audit?",
+          "a_fr": "Oui, et après le cadrage aussi. Chaque étape se décide séparément. L'audit est gratuit et sans engagement.",
+          "a_en": "Yes, and after the scoping too. Each step is decided separately. The audit is free and without commitment."
+        },
+        {
+          "q_fr": "Qui garde le code et les workflows ?",
+          "q_en": "Who keeps the code and the workflows?",
+          "a_fr": "Vous. Le code et les workflows sont livrés chez vous, avec le dépôt et l'hébergement à votre nom. Un autre prestataire peut reprendre le travail sans nous.",
+          "a_en": "You do. The code and workflows are delivered to you, with the repository and hosting in your name. Another provider can take over without us."
+        },
+        {
+          "q_fr": "Et après la mise en production ?",
+          "q_en": "And after going live?",
+          "a_fr": "La maintenance se prend au mois, dès {{prix.maintenance.p1}} € HT, sans engagement de durée. Les interventions hors forfait coûtent {{prix.horaire}} € HT de l'heure.",
+          "a_en": "Maintenance is monthly, from €{{prix.maintenance.p1}} excl. VAT, with no minimum term. Interventions outside the plan cost €{{prix.horaire}} excl. VAT per hour."
+        }
+      ]
+    },
+    {
+      "type": "commitments-grid",
+      "background": "paper-2",
+      "kicker_fr": "§ Nos engagements",
+      "kicker_en": "§ Our commitments",
+      "h2_fr": "Ce que vous gardez, quoi qu'il arrive",
+      "h2_en": "What you keep, whatever happens",
+      "commitments": [
+        {
+          "title_fr": "Le code et les workflows sont à vous",
+          "title_en": "The code and workflows are yours",
+          "body_fr": "Livrés chez vous, avec le dépôt et l'hébergement à votre nom.",
+          "body_en": "Delivered to you, with the repository and hosting in your name."
+        },
+        {
+          "title_fr": "Aucun prix par module",
+          "title_en": "No price per module",
+          "body_fr": "Le prix suit le temps de projet, estimé avec vous et validé avant exécution.",
+          "body_en": "The price follows project time, estimated with you and approved before work starts."
+        },
+        {
+          "title_fr": "Un humain valide, tout est consigné",
+          "title_en": "A human approves, everything is recorded",
+          "body_fr": "Validation humaine des actions sensibles et journal de ce que fait l'IA.",
+          "body_en": "Human approval of sensitive actions and a log of what the AI does."
+        },
+        {
+          "title_fr": "Chaque étape se décide seule",
+          "title_en": "Each step is decided on its own",
+          "body_fr": "Vous pouvez vous arrêter après l'audit ou après le cadrage.",
+          "body_en": "You can stop after the audit or after the scoping."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_en": "§ Free AI audit",
+      "h2_fr": "Quelle tâche votre équipe refait-elle chaque semaine ?",
+      "h2_en": "Which task does your team redo every week?",
+      "subtitle_fr": "Quarante-cinq minutes pour regarder vos process et dire où l'IA a sa place. Et où elle n'en a pas.",
+      "subtitle_en": "Forty-five minutes to look at your processes and say where AI belongs. And where it does not.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir les tarifs",
+          "label_en": "See pricing",
+          "href": "/tarifs",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
