@@ -2,8 +2,8 @@
   "title_fr": "Intégrer l'IA dans son SaaS : produit, support et ventes, pour startups et éditeurs",
   "seoTitle_fr": "Intégrer l'IA dans son SaaS : produit, support, ventes",
   "title_en": "Integrating AI into your SaaS: product, support and sales, for startups and software vendors",
-  "description_fr": "Intégrer l'IA dans son SaaS : assistant dans le produit, serveur MCP, support et demandes de démo automatisés. Audit gratuit de 45 minutes.",
-  "description_en": "Integrating AI into your SaaS: an assistant in the product, an MCP server, automated support and demo requests. Free 45-minute audit.",
+  "description_fr": "Intégrer l'IA dans son SaaS : agent de support, assistant dans le produit, serveur MCP et demandes de démo automatisées. Audit gratuit de 45 minutes.",
+  "description_en": "Integrating AI into your SaaS: a support agent, an in-product assistant, an MCP server and automated demo requests. Free 45-minute audit.",
   "slug": "startup-logiciel",
   "publishedAt": "2026-06-15",
   "icp_fr": "Startups, SaaS et éditeurs de logiciel",
@@ -70,17 +70,19 @@
     "tickets resolved without the team"
   ],
   "metricsHero": [],
-  "caseRef": "amploi",
+  "caseRefs": [
+    "inbound-value"
+  ],
   "visible": true,
   "ctaPrimary_fr": "Réserver l'audit gratuit →",
   "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
       "q": "Combien coûte l'intégration d'une fonction IA dans un SaaS ?",
-      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur vos données. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure. Le coût d'usage du modèle est facturé au volume par son fournisseur et grimpe avec vos utilisateurs : nous l'estimons pendant le sprint, avant que vous vous engagiez sur la suite."
+      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur vos données ; il se déduit du projet signé sous 30 jours. La réalisation se facture ensuite {{prix.horaire}} € HT de l'heure. Le coût d'usage du modèle est facturé au volume par son fournisseur et grimpe avec vos utilisateurs : nous l'estimons pendant le sprint, avant que vous vous engagiez sur la suite."
     },
     {
       "q": "Faut-il choisir Claude, GPT ou Mistral ?",
@@ -100,13 +102,13 @@
     },
     {
       "q": "Et si je n'ai pas encore de produit ?",
-      "a": "Nous le construisons : Waimia développe des MVP SaaS, avec inscription, comptes séparés et paiement. C'est une autre offre, décrite sur la page MVP SaaS. L'audit gratuit sert à choisir par où commencer."
+      "a": "Nous le construisons : Waimia développe des MVP SaaS, avec inscription, comptes séparés et paiement, en temps de projet réalisé avec l'IA et facturé {{prix.horaire}} € HT de l'heure. C'est décrit sur la page MVP SaaS. L'audit gratuit sert à choisir par où commencer."
     }
   ],
   "faq_en": [
     {
       "q": "How much does adding an AI feature to a SaaS cost?",
-      "a": "The 45-minute audit is free. The scoping sprint is {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on your data. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT. What follows is billed at {{prix.horaire}} € ex VAT per hour. The usage cost of the model, billed by volume by its provider, rises with the number of users: we estimate it during the sprint."
+      "a": "The 45-minute audit is free. The scoping sprint is {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on your data; it is deducted from the project if signed within 30 days. The build is then billed at {{prix.horaire}} € ex VAT per hour. The usage cost of the model, billed by volume by its provider, rises with your users: we estimate it during the sprint, before you commit to what follows."
     },
     {
       "q": "Should we pick Claude, GPT or Mistral?",
@@ -126,7 +128,7 @@
     },
     {
       "q": "What if I do not have a product yet?",
-      "a": "We can build it: Waimia develops SaaS MVPs, with sign-up, separate accounts and payment. That is a separate offer, described on the SaaS MVP page; the free audit is for choosing where to start."
+      "a": "We build it: Waimia develops SaaS MVPs, with sign-up, separate accounts and payment, as project time done with AI and billed at {{prix.horaire}} € ex VAT per hour. It is described on the SaaS MVP page. The free audit helps choose where to start."
     }
   ],
   "body_sections": [
@@ -134,8 +136,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Où l'intelligence artificielle sert un éditeur de logiciel</h2>\n<p>À deux endroits : dans le produit, là où vos utilisateurs la voient, et autour, dans le support, les ventes et la publication. Les écueils se ressemblent. Le fournisseur du modèle facture au volume, donc votre coût d'usage monte avec vos utilisateurs. Les données de chaque client doivent rester cloisonnées. Et une réponse fausse affichée dans votre produit, c'est vous qui la signez. Nous commençons par une seule fonction, en prototype testé, avant toute mise en production. Notre article sur <a href=\"/blog/ia-editeur-saas\">l'IA pour un éditeur SaaS</a> prolonge le sujet ; si le produit n'existe pas encore, le <a href=\"/services/mvp-saas\">développement de MVP SaaS</a> couvre sa première version.</p>\n<h2>Six usages, et ce qui les tient en sécurité</h2>\n<p>Je déconseille de commencer par l'assistant dans le produit si votre documentation a du retard : il répond depuis elle et en hérite les trous. Commencez plutôt par le support ou le routage des démos, qui se mesurent facilement.</p>\n<ul>\n<li>L'assistant dans le produit répond depuis votre documentation et les données du compte, avec les droits de l'utilisateur qui pose la question. Avant l'ouverture, on le passe sur un jeu de questions dont on connaît les réponses, et on fixe un plafond de coût d'usage. Voir les <a href=\"/services/agents-ia\">agents IA</a> et <a href=\"/services/integration-claude\">Claude en entreprise</a>.</li>\n<li>Un serveur MCP laisse Claude, ou un autre assistant, agir dans votre produit. Chaque action est listée, rattachée aux droits d'un compte et journalisée ; toute écriture ou suppression passe par une confirmation humaine. Le principe est expliqué dans le guide <a href=\"/ressources/guides/mcp-claude\">MCP Claude</a>.</li>\n<li>Les outils internes (back-office, administration, tableaux de suivi) remplacent vos tableurs. Le code vous est remis, les accès sont à votre nom. Voir le <a href=\"/services/applications-internes\">logiciel sur mesure</a> et l'article <a href=\"/blog/applications-internes-build-vs-buy-pme\">développer ou acheter</a>.</li>\n<li>Le support de premier niveau : un agent répond aux questions de prise en main depuis votre documentation, ouvre un ticket propre pour le reste et passe la main à une personne quand il doute. On le relit de près les premières semaines. Voir l'<a href=\"/services/agent-support-client\">agent IA de service client</a>.</li>\n<li>La publication de contenu passe par le dépôt. Des skills y sont livrés ; un agent Claude s'en sert pour rédiger, commiter et déclencher le déploiement. Tout laisse un historique et reste relisible.</li>\n<li>Les demandes entrantes et la prospection : une demande de démo crée une fiche dans le CRM le jour même, et la prospection vise des comptes B2B ciblés, avec un intérêt légitime documenté et une désinscription en un clic. Voir l'<a href=\"/services/crm-scoring-routing\">automatisation CRM</a> et la <a href=\"/services/prospection-automatisee\">prospection automatisée</a>.</li>\n</ul>\n<h2>Les briques déjà livrées</h2>\n<p>Pas encore d'assistant livré dans le logiciel d'un éditeur tiers. Deux projets portent en revanche des briques que vous retrouverez dans la liste ci-dessus.</p>\n<p>Chez <a href=\"/cas-clients/amploi\">Amploi</a>, entreprise adaptée, nous avons livré en six semaines le site marketing : les demandes du site arrivent dans HubSpot par la Forms API, et des skills de création de contenu sont livrés dans un dépôt GitHub, qu'Amploi connecte à un agent Claude : l'agent écrit, commite et déclenche le déploiement sur Vercel. Routage des demandes entrantes et publication par un agent, donc, sur un site marketing.</p>\n<p>Pour <a href=\"/cas-clients/inbound-value\">Inbound Value</a>, agence partenaire, nous avons réalisé sur Lovable un serveur MCP qui génère des sites hub de preuve sociale à partir des preuves enregistrées par l'entreprise et d'un chat IA, en texte ou en vocal.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : nous suivons le trajet d'une demande de démo et celui d'un ticket de support, et vous repartez avec un ou deux chantiers classés. Les prix du sprint et du pilote sont sur la page des <a href=\"/tarifs\">tarifs</a>.</p>",
-      "html_en": "<h2>Where AI serves a software vendor</h2>\n<p>For a software vendor, AI fits in two places: in the product, where your users see it, and around it, in support, sales and publishing. The pitfalls are the same: a usage cost billed by volume by the model provider, each customer's data to keep separate, answers to verify before launch. So we start with a single feature, as a tested prototype, before taking it to production. If you are starting from scratch, the <a href=\"/services/mvp-saas\">SaaS MVP</a> page describes the first version of the product; this page assumes a product that exists or is being built.</p>\n<h2>Six uses, and the safeguard for each</h2>\n<ul>\n<li><strong>An assistant in the product.</strong> It answers from your documentation and the account's data. Safeguard: rights limited to what the user already sees, answers verified on a set of questions before launch, a usage cost cap. See <a href=\"/services/agents-ia\">AI agents</a> and <a href=\"/services/integration-claude\">Claude in business</a>.</li>\n<li><strong>An MCP server.</strong> It lets Claude or another assistant act in your product. Safeguard: actions listed one by one, per-account rights, a log, human confirmation before any write or delete. The principle is explained in the <a href=\"/ressources/guides/mcp-claude\">MCP Claude</a> guide.</li>\n<li><strong>Internal tools.</strong> Back office, administration, tracking dashboards that replace spreadsheets. Safeguard: code handed over, access in your name. See <a href=\"/services/applications-internes\">custom software</a> and the article <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy</a>.</li>\n<li><strong>First-level support.</strong> An agent answers onboarding questions from your documentation and opens a clean ticket for the rest. Safeguard: reviewed in the first weeks, escalation to a person. See <a href=\"/services/agent-support-client\">AI customer service agent</a>.</li>\n<li><strong>Content publishing.</strong> Skills delivered in a repository, which a Claude agent uses to write, commit and trigger deployment. Safeguard: everything goes through the repository, hence a history and a possible review.</li>\n<li><strong>Inbound requests and prospecting.</strong> A demo request creates a CRM record the same day. Safeguard: targeted B2B accounts, documented legitimate interest, one-click unsubscribe. See <a href=\"/services/crm-scoring-routing\">CRM automation</a> and <a href=\"/services/prospection-automatisee\">automated prospecting</a>.</li>\n</ul>\n<h2>Two software projects delivered</h2>\n<p><a href=\"/cas-clients/amploi\">Amploi</a>, an \"entreprise adaptée\" (adapted company) that relies on the VigiScope platform: the project did not cover that platform, but its marketing site, request routing and content publishing. The project delivered, in six weeks, an Astro site with a custom-configured TinaCMS (pages composed by drag and drop), site requests routed into HubSpot through the Forms API, a readability layer for AI engines (schema.org graph and llm.md file), and content creation skills in a GitHub repository: Amploi connects them to a Claude agent, which writes, commits and triggers the deployment on Vercel. Google PageSpeed Insights gave 100 out of 100 in all four categories, on mobile and desktop, on 5 October 2026, on the production site. No commercial impact figure is published.</p>\n<p><a href=\"/cas-clients/inbound-value\">Inbound Value</a>, a Waimia partner agency: an MCP server built on Lovable, in Inbound Value's workspace, that generates social proof hub sites from the proofs the company records and an AI chat, by text or voice. The case file describes neither the review rules before publication nor the hosting of the generated sites, and publishes no impact figure.</p>\n<p>What these two projects are not: an AI feature built into a third-party vendor's product. They show the building blocks (MCP server, CRM routing, publishing by an agent), not yet an assistant delivered inside a client's software. The other uses in the list (assistant in the product, internal tools, support, prospecting) are what we offer, not references.</p>\n<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>, 45 minutes. The scoping sprint, {{prix.sprint.en}} € ex VAT for 10 hours, delivers a tested prototype. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, as on the <a href=\"/tarifs\">pricing</a> page.</p>"
+      "html_fr": "<p>Dans un éditeur de logiciel, ce sont souvent les développeurs qui répondent au support : les mêmes questions de prise en main reviennent chaque semaine, chaque ticket sort quelqu'un de son code, et la documentation a toujours un trimestre de retard. Intégrer l'IA dans son SaaS commence rarement par le produit. Le premier gain se trouve dans le support, qui se mesure facilement, avant l'assistant que vos utilisateurs voient.</p>\n<h2>Agent IA pour éditeur de logiciel</h2>\n<p>Je commence par un agent de support de premier niveau. Il répond aux questions de prise en main depuis votre documentation, ouvre un ticket propre quand la réponse n'y est pas, et passe la main à une personne quand il doute. Avant l'ouverture, on le passe sur un jeu de questions dont vous connaissez les réponses, et on le relit de près les premières semaines. Si votre documentation a du retard, l'agent en hérite les trous : on commence par elle. Voir l'<a href=\"/services/agent-support-client\">agent IA de service client</a>, l'architecture décrite dans le guide <a href=\"/ressources/guides/agent-sav-architecture\">agent SAV</a> et notre article sur <a href=\"/blog/ia-editeur-saas\">l'IA pour un éditeur SaaS</a>.</p>\n<h2>Intégrer l'IA dans le produit</h2>\n<p>Un assistant dans le produit répond depuis votre documentation et les données du compte, avec les droits de l'utilisateur qui pose la question. Le fournisseur du modèle facture au volume : votre coût d'usage monte avec vos utilisateurs, donc on fixe un plafond avant l'ouverture. Une réponse fausse affichée dans votre produit, c'est vous qui la signez.</p>\n<p>L'autre porte est un serveur MCP, qui laisse Claude ou un autre assistant agir dans votre produit. Linear le fait : son <a href=\"https://linear.app/docs/mcp\" rel=\"noopener noreferrer\" target=\"_blank\">serveur MCP</a> se connecte directement à Claude et à Cursor, avec des outils pour chercher, créer et modifier des tickets, des projets et des commentaires. Chez nous, chaque action exposée est listée, rattachée aux droits d'un compte, et toute écriture ou suppression passe par une confirmation. Le principe est expliqué dans le guide <a href=\"/ressources/guides/mcp-claude\">MCP Claude</a> ; l'<a href=\"/services/integration-claude\">intégration de Claude</a> couvre la mise en œuvre.</p>\n<h2>Les automatisations autour du produit</h2>\n<ul>\n<li>Une demande de démo crée une fiche dans le CRM le jour même, routée vers la bonne personne : <a href=\"/services/crm-scoring-routing\">automatisation CRM</a>.</li>\n<li>La prospection vise des comptes B2B ciblés, avec un intérêt légitime documenté et une désinscription en un clic : <a href=\"/services/prospection-automatisee\">prospection automatisée</a>.</li>\n<li>La publication de contenu passe par le dépôt : des skills y sont livrés, un agent Claude les utilise pour rédiger et déclencher le déploiement. Tout laisse un historique relisible.</li>\n<li>Les outils internes (back-office, administration) remplacent vos tableurs : <a href=\"/services/applications-internes\">logiciel sur mesure</a>.</li>\n</ul>\n<h2>Études de cas du marché : éditeurs de logiciel</h2>\n<p>Nous n'avons pas encore livré d'assistant dans le logiciel d'un éditeur tiers. Les trois cas suivants viennent d'éditeurs qui ont déployé un agent de support. Ce ne sont pas des clients de Waimia, et leurs chiffres sont publiés par Intercom, l'éditeur de l'agent Fin qu'ils utilisent.</p>\n<p><strong>Gamma</strong>, outil de présentations par IA, plus de 50 millions d'utilisateurs. D'après l'<a href=\"https://fin.ai/customers/gamma\" rel=\"noopener noreferrer\" target=\"_blank\">étude de cas</a>, Fin intervient dans toutes les conversations de support et en résout 75 % de bout en bout, soit plus de 18 000 résolutions par mois. La part traitée à la main est passée de 94 % à 24 %, avec une satisfaction stable à 84 %.</p>\n<p><strong>Glean</strong>, éditeur de recherche d'entreprise par IA. Trois mois après le lancement, Fin gère 100 % des conversations par chat ; 83 % se terminent sans intervention humaine, avec une satisfaction de 95 %, selon l'<a href=\"https://fin.ai/customers/glean\" rel=\"noopener noreferrer\" target=\"_blank\">étude de cas</a>.</p>\n<p><strong>Omie</strong>, ERP en ligne brésilien pour PME, plus de 180 000 entreprises clientes et environ 1,37 million de conversations par an. Fin résout environ 80 % des conversations, d'après l'<a href=\"https://fin.ai/customers/omie\" rel=\"noopener noreferrer\" target=\"_blank\">étude de cas</a>. Omie a démarré par ses canaux les plus fréquentés et par un gros travail sur le contenu d'aide avant de brancher l'agent à ses systèmes. Ce que j'en retiens : le résultat dépend de la qualité de l'aide, et l'agent ne vaut que ce que vaut ce qu'il lit.</p>\n<h2>Si le produit n'existe pas encore</h2>\n<p>Nous développons aussi votre SaaS sur mesure : <a href=\"/services/mvp-saas\">MVP SaaS</a> avec inscription, comptes séparés et paiement. C'est du temps de projet, réalisé avec l'IA et orchestré par nos agents, facturé {{prix.horaire}} € HT de l'heure.</p>\n<h2>Les briques déjà livrées</h2>\n<p>Chez <a href=\"/cas-clients/amploi\">Amploi</a>, entreprise adaptée, nous avons livré en six semaines le site marketing : les demandes du site arrivent dans HubSpot, et des skills de création de contenu sont livrés dans un dépôt GitHub, qu'Amploi connecte à un agent Claude. Pour <a href=\"/cas-clients/inbound-value\">Inbound Value</a>, agence partenaire, nous avons réalisé un serveur MCP qui génère des sites hub de preuve sociale. Ni l'un ni l'autre n'est un assistant dans un logiciel d'éditeur : ce sont les briques que vous retrouvez ci-dessus.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : nous suivons le trajet d'une demande de démo et celui d'un ticket de support, et vous repartez avec un ou deux chantiers classés. Le sprint de cadrage coûte {{prix.sprint}} € HT et se déduit du projet signé sous 30 jours. Voir les <a href=\"/tarifs\">tarifs</a>.</p>",
+      "html_en": "<p>In a software company, developers are often the ones answering support: the same onboarding questions come back every week, every ticket pulls someone out of their code, and the documentation is always a quarter behind. Adding AI to your SaaS rarely starts with the product. The first gain is in support, which is easy to measure, before the assistant your users see.</p>\n<h2>AI agent for a software vendor</h2>\n<p>I start with a first-line support agent. It answers onboarding questions from your documentation, opens a clean ticket when the answer is not there, and hands over to a person when it doubts. Before opening, we run it on a set of questions whose answers you know, and we review it closely for the first weeks. If your documentation is behind, the agent inherits its gaps: we start there. See the <a href=\"/services/agent-support-client\">customer service AI agent</a>, the architecture described in the <a href=\"/ressources/guides/agent-sav-architecture\">support agent guide</a> and our article on <a href=\"/blog/ia-editeur-saas\">AI for a SaaS vendor</a>.</p>\n<h2>Adding AI to the product</h2>\n<p>An in-product assistant answers from your documentation and the account's data, with the rights of the user asking. The model provider bills by volume: your usage cost rises with your users, so we set a ceiling before opening. A wrong answer displayed in your product is one you sign.</p>\n<p>The other door is an MCP server, which lets Claude or another assistant act in your product. Linear does it: its <a href=\"https://linear.app/docs/mcp\" rel=\"noopener noreferrer\" target=\"_blank\">MCP server</a> connects directly to Claude and Cursor, with tools to search, create and update issues, projects and comments. For us, each exposed action is listed, tied to an account's rights, and any write or deletion goes through a confirmation. The principle is explained in the <a href=\"/ressources/guides/mcp-claude\">MCP Claude</a> guide; <a href=\"/services/integration-claude\">Claude integration</a> covers the implementation.</p>\n<h2>The automations around the product</h2>\n<ul>\n<li>A demo request creates a CRM record the same day, routed to the right person: <a href=\"/services/crm-scoring-routing\">CRM automation</a>.</li>\n<li>Prospecting targets chosen B2B accounts, with a documented legitimate interest and a one-click unsubscribe: <a href=\"/services/prospection-automatisee\">automated prospecting</a>.</li>\n<li>Content publishing goes through the repository: skills are delivered there, a Claude agent uses them to write and trigger deployment. Everything leaves a readable history.</li>\n<li>Internal tools (back office, administration) replace your spreadsheets: <a href=\"/services/applications-internes\">custom software</a>.</li>\n</ul>\n<h2>Market case studies: software vendors</h2>\n<p>We have not yet delivered an assistant inside a third-party vendor's software. The three cases below come from vendors who deployed a support agent. They are not Waimia clients, and their figures are published by Intercom, the maker of the Fin agent they use.</p>\n<p><strong>Gamma</strong>, an AI presentation tool with more than 50 million users. According to the <a href=\"https://fin.ai/customers/gamma\" rel=\"noopener noreferrer\" target=\"_blank\">case study</a>, Fin takes part in every support conversation and resolves 75% of them end to end, over 18,000 resolutions a month. The share handled manually went from 94% to 24%, with satisfaction steady at 84%.</p>\n<p><strong>Glean</strong>, an AI enterprise search vendor. Three months after launch, Fin handles 100% of chat conversations; 83% end without human intervention, with 95% satisfaction, according to the <a href=\"https://fin.ai/customers/glean\" rel=\"noopener noreferrer\" target=\"_blank\">case study</a>.</p>\n<p><strong>Omie</strong>, a Brazilian online ERP for small businesses, with more than 180,000 client companies and about 1.37 million conversations a year. Fin resolves about 80% of conversations, according to the <a href=\"https://fin.ai/customers/omie\" rel=\"noopener noreferrer\" target=\"_blank\">case study</a>. Omie started with its busiest channels and a lot of work on help content before connecting the agent to its systems. What I take from it: the result depends on the quality of the help, and the agent is only worth what it reads.</p>\n<h2>If the product does not exist yet</h2>\n<p>We also build your SaaS to order: an <a href=\"/services/mvp-saas\">SaaS MVP</a> with sign-up, separate accounts and payment. It is project time, done with AI and orchestrated by our agents, billed at {{prix.horaire}} € ex VAT per hour.</p>\n<h2>The building blocks already delivered</h2>\n<p>For <a href=\"/cas-clients/amploi\">Amploi</a>, a sheltered-employment company, we delivered the marketing site in six weeks: site requests land in HubSpot, and content-creation skills are delivered in a GitHub repository that Amploi connects to a Claude agent. For <a href=\"/cas-clients/inbound-value\">Inbound Value</a>, a partner agency, we built an MCP server that generates social proof hub sites. Neither is an assistant inside a vendor's software: they are the building blocks you find above.</p>\n<h2>Where to start</h2>\n<p>With the free <a href=\"/audit-ia-pme\">AI audit</a>: we follow the path of a demo request and of a support ticket, and you leave with one or two ranked projects. The scoping sprint costs {{prix.sprint.en}} € ex VAT and is deducted from the project if signed within 30 days. See the <a href=\"/tarifs\">pricing</a>.</p>"
     }
   ],
   "methodSteps": [
@@ -159,10 +161,10 @@
     },
     {
       "num": "03",
-      "label_fr": "Pilote : la fonction en production",
-      "label_en": "Pilot: the feature in production",
-      "body_fr": "La fonction retenue se branche à votre produit, à votre CRM ou à votre documentation, avec des droits par compte et un journal des actions. Le code vous est remis.",
-      "body_en": "The chosen feature is wired to your product, your CRM or your documentation, with per-account rights and an action log. The pilot starts from {{prix.pilote.en}} € ex VAT; the code is handed over.",
+      "label_fr": "Réalisation : la fonction en production",
+      "label_en": "Build: the feature in production",
+      "body_fr": "La fonction retenue se branche à votre produit, à votre CRM ou à votre documentation, avec des droits par compte et un journal des actions. Le code vous est remis. Le temps de projet, réalisé avec l'IA et orchestré par nos agents, se facture {{prix.horaire}} € HT de l'heure.",
+      "body_en": "The chosen feature is wired to your product, your CRM or your documentation, with per-account rights and an action log. The code is handed over. Project time, done with AI and orchestrated by our agents, is billed at {{prix.horaire}} € ex VAT per hour.",
       "meta_fr": "Semaines 3 à 6",
       "meta_en": "Weeks 3 to 6"
     },
@@ -170,8 +172,8 @@
       "num": "04",
       "label_fr": "Extension et suivi",
       "label_en": "Extension and tracking",
-      "body_fr": "Les autres fonctions s'ajoutent une à une. Un tableau lisible suit ce qui compte : fonctions en production, tickets résolus sans l'équipe, délai de prise en charge d'une démo. Le tarif horaire s'applique ensuite.",
-      "body_en": "Further features are added one by one, and a readable dashboard tracks what matters: features in production, tickets handled, demo requests handled. The hourly rate applies after that.",
+      "body_fr": "Les autres fonctions s'ajoutent une à une. Un tableau lisible suit ce qui compte : fonctions en production, tickets résolus sans l'équipe, délai de prise en charge d'une démo.",
+      "body_en": "Further features are added one by one, and a readable dashboard tracks what matters: features in production, tickets handled, demo requests handled.",
       "meta_fr": "Ensuite",
       "meta_en": "Then"
     }
@@ -186,26 +188,26 @@
       "kicker_en": "§ From prototype to production",
       "h2_fr": "Prix de l'IA et du développement pour un éditeur de logiciel",
       "h2_en": "Price of AI and development for a software vendor",
-      "lede_fr": "Un sprint de cadrage à prix fixe, qui livre un prototype testé sur vos données. La mise en production vient ensuite, avec le pilote. Vous gardez tout.",
-      "lede_en": "We start with a fixed-price scoping sprint: it delivers a prototype tested on your data. Going into production is part of the pilot. You keep everything.",
+      "lede_fr": "Un sprint de cadrage à prix fixe, qui livre un prototype testé sur vos données. La réalisation vient ensuite, à l'heure. Vous gardez tout.",
+      "lede_en": "A fixed-price scoping sprint that delivers a prototype tested on your data. The build follows, by the hour. You keep everything.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
+          "period_fr": "10 h · HT",
           "period_en": "10 h · ex VAT",
           "features_fr": [
             "Une fonction cadrée : assistant, serveur MCP ou routage des démos",
             "Un prototype testé sur vos vraies données",
             "Le modèle choisi pour le besoin, le coût d'usage estimé",
-            "Un plan et un temps estimé pour la mise en production"
+            "Déduit du projet signé sous 30 jours"
           ],
           "features_en": [
             "Scoping of one feature: assistant, MCP server or demo routing",
             "A prototype tested on your real data",
             "Model chosen for the need, usage cost estimated",
-            "A plan and an estimated time for going into production"
+            "Deducted from the project if signed within 30 days"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -216,22 +218,22 @@
           "featured": true
         },
         {
-          "name_fr": "Pilote",
-          "name_en": "Pilot",
-          "price": "dès {{prix.pilote}} €",
-          "period_fr": "mise en production · HT",
-          "period_en": "going into production · ex VAT",
+          "name_fr": "Réalisation à l'heure",
+          "name_en": "Hourly build",
+          "price": "{{prix.horaire}} €",
+          "period_fr": "de l'heure · HT",
+          "period_en": "per hour · ex VAT",
           "features_fr": [
             "La fonction en production, branchée à votre produit, à votre CRM ou à votre documentation",
+            "Temps de projet réalisé avec l'IA, orchestré par nos agents",
             "Droits par compte, journal des actions, code remis",
-            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
-            "Les workflows, les accès et les données restent à vous"
+            "Sans abonnement imposé : les workflows, les accès et les données restent à vous"
           ],
           "features_en": [
             "Feature in production, wired to your product, CRM or documentation",
+            "Project time done with AI, orchestrated by our agents",
             "Per-account rights, action log, code handed over",
-            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
-            "You keep the workflows, the access and the data"
+            "No forced subscription: you keep the workflows, the access and the data"
           ],
           "cta": {
             "label_fr": "Cadrer la suite →",
@@ -243,9 +245,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-11-11",
-  "caseRefs": [
-    "amploi",
-    "inbound-value"
-  ]
+  "updatedAt": "2026-12-07"
 }
