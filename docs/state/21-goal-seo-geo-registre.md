@@ -318,21 +318,37 @@ Contrôle refait dans la session, sur toutes les lignes « livrée » du TSV :
   - B2 : bloc « À la une » sur l'accueil et /ressources ;
   - J1 : dépannage dans le guide Claude in Chrome.
 
-## État par tâche, une ligne par tâche (tiré de `24-tri-R2.tsv` le 7/12)
+## Lots du 7/12 après les réponses de Simon (#325 à #333)
 
-Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 133 livrées, 93 bloquées, 55 écartées.
+| PR | Tâches | État | Preuve |
+|---|---|---|---|
+| #325 | D12 | en production | énoncé d'entité, sameAs LinkedIn et France Num, knowsAbout ; JSON-LD et /llms.txt lus sur waimia.com |
+| #326 | A3 (brain-circuit) | en production | 410 et `X-Robots-Tag: noindex` servis, e-mail de bienvenue repointé |
+| #327 | B1 | en production | menu à 6 entrées ; GF-1 390 sur la production : 12 KO sur 325 (11 connus et brain-circuit en 410, voulu) |
+| #328 | O4 (7 cas) | en production | 0 KO sur 7 ; restent Createca, Izakaya (lot en cours) |
+| #329 | E2, E4, E5, J4, K1, L4-04, L4-06, L4-08, L4-16, L5, L6, L8, M6 | en production | build servi fc6f7a62 : 334 pages, aucun KO nouveau, 0 rouge ; production : 11 requêtes sur 11, 0 KO sur 9. L5 reste bloquée (capture et chiffres réels) |
+| #330 | S92 | PR ouverte, CI verte, fusion par Simon | 32 tests node, build servi e16c752e sans KO nouveau ; `RELANCE_SECRET` à créer |
+| #331 | A3 (doublons) | en production | 3 routes 301 servies vers /formations, /audit-ia-pme, /conformite-ia |
+| #332 | S38, S68 | en production | « agence geo » au title, H1 et premier paragraphe de referencement-ia |
+| #333 | D10, S48 | en production | 6 requêtes villes sur 6, 0 KO sur 4 ; 10 pages villes avec la section formation (Qualiopi d'Akigora) |
+
+Ordre de fusion tenu : #325, #326, #327, #328, #329, #331, #332, #333 ; #330 attend Simon.
+
+## État par tâche, une ligne par tâche (tiré de `24-tri-R2.tsv`, régénéré à chaque mise à jour)
+
+Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 162 livrées, 54 bloquées, 65 écartées.
 
 | Tâche | État | PR |
 |---|---|---|
 | A1 | écartée | – |
 | A2 | écartée | – |
-| A3 | bloquée | – |
+| A3 | livrée | #326, #331 |
 | A4 | bloquée | – |
 | A5 | écartée | – |
 | A6 | bloquée | – |
 | A7 | écartée | – |
 | A8 | écartée | – |
-| B1 | bloquée | – |
+| B1 | livrée | #327 |
 | B2 | livrée | #280 |
 | B3 | livrée | #273 |
 | B4 | bloquée | – |
@@ -360,17 +376,17 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | D6 | livrée | #230 ; #228 ; #320 |
 | D7 | livrée | #273 |
 | D8 | livrée | #273 |
-| D9 | bloquée | – |
-| D10 | bloquée | – |
+| D9 | livrée | #177 |
+| D10 | livrée | #333 |
 | D11 | livrée | #290 (b4f1e405, en production le 7/12) |
-| D12 | bloquée | – |
+| D12 | livrée | #325 |
 | D17 | écartée | – |
 | D21 | écartée | – |
 | E1 | bloquée | – |
-| E2 | bloquée | – |
+| E2 | livrée | #329 |
 | E3 | bloquée | – |
-| E4 | bloquée | – |
-| E5 | bloquée | – |
+| E4 | livrée | #329 |
+| E5 | livrée | #329 |
 | E6 | écartée | #240 |
 | E7 | livrée | #241 |
 | E8 | écartée | #253 |
@@ -396,13 +412,13 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | J1 | livrée | #291 |
 | J2 | écartée | – |
 | J3 | écartée | – |
-| J4 | bloquée | – |
+| J4 | livrée | #329 |
 | J5 | écartée | – |
 | J6 | bloquée | – |
 | J7 | livrée | #235 |
 | J8 | livrée | #230 |
 | J9 | livrée | #270, #287 |
-| K1 | bloquée | – |
+| K1 | livrée | #329 |
 | K2 | livrée | #291, #292 |
 | K3 | livrée | #269 |
 | K4 | livrée | #273 |
@@ -414,10 +430,10 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | L2 | bloquée | – |
 | L3 | bloquée | – |
 | L4 | écartée | – |
-| L5 | bloquée | – |
-| L6 | bloquée | – |
+| L5 | bloquée | #329 |
+| L6 | livrée | #329 |
 | L7 | livrée | #290 (b4f1e405, en production le 7/12) |
-| L8 | bloquée | – |
+| L8 | livrée | #329 |
 | L9 | écartée | – |
 | L10 | livrée | #235 |
 | L11 | livrée | #291 |
@@ -429,7 +445,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | M3 | écartée | – |
 | M4 | bloquée | – |
 | M5 | livrée | #289 (f657fb44, en production le 7/12) |
-| M6 | bloquée | – |
+| M6 | livrée | #329 |
 | M7 | écartée | – |
 | M8 | livrée | #291 |
 | M9 | bloquée | – |
@@ -445,7 +461,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | O1 | livrée | #297 |
 | O2 | livrée | #226 |
 | O3 | bloquée | – |
-| O4 | bloquée | #291 |
+| O4 | bloquée | #328 |
 | O5 | livrée | #306 |
 | O6 | livrée | #310 |
 | O7 | livrée | #291 |
@@ -503,14 +519,14 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S28 | écartée | – |
 | S29 | écartée | – |
 | S30 | livrée | #289 (f657fb44, en production le 7/12) |
-| S31 | bloquée | – |
+| S31 | écartée | – |
 | S32 | livrée | #291 |
 | S33 | écartée | – |
 | S34 | bloquée | – |
 | S35 | livrée | #291 |
 | S36 | bloquée | – |
 | S37 | bloquée | – |
-| S38 | bloquée | – |
+| S38 | livrée | #205, #332 |
 | S39 | livrée | #293 |
 | S40 | écartée | – |
 | S41 | livrée | #253 |
@@ -520,7 +536,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S45 | livrée | #205 |
 | S46 | livrée | #238 |
 | S47 | livrée | #294, #295, #296 |
-| S48 | bloquée | – |
+| S48 | livrée | #333 |
 | S49 | livrée | #237 |
 | S50 | livrée | #245 |
 | S51 | écartée | – |
@@ -540,7 +556,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S65 | livrée | #234 |
 | S66 | livrée | #256 |
 | S67 | livrée | #257 |
-| S68 | bloquée | – |
+| S68 | livrée | #205, #332 |
 | S69 | livrée | #287 |
 | S70 | écartée | – |
 | S71 | livrée | #302 |
@@ -564,7 +580,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S89 | écartée | – |
 | S90 | livrée | #312 ; #310 ; #315 ; #316 ; #317 ; #318 |
 | S91 | écartée | – |
-| S92 | bloquée | – |
+| S92 | livrée | #330 |
 | S93 | livrée | #210 |
 | S94 | livrée | #236 |
 | S95 | bloquée | – |
@@ -581,11 +597,11 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | L4-01 | livrée | #253 |
 | L4-02 | livrée | #240 |
 | L4-03 | livrée | #241 |
-| L4-04 | bloquée | – |
+| L4-04 | livrée | #329 |
 | L4-05 | bloquée | – |
-| L4-06 | bloquée | – |
+| L4-06 | livrée | #329 |
 | L4-07 | livrée | #242 |
-| L4-08 | bloquée | – |
+| L4-08 | livrée | #329 |
 | L4-09 | bloquée | – |
 | L4-10 | livrée | #243 |
 | L4-11 | livrée | #245 |
@@ -593,7 +609,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | L4-13 | livrée | #259, #288 |
 | L4-14 | livrée | #258, #288 |
 | L4-15 | livrée | #244 |
-| L4-16 | bloquée | – |
+| L4-16 | livrée | #329 |
 | L4-17 | bloquée | – |
 | L4-18 | livrée | #303 |
 | L4-19 | livrée | #303 |
