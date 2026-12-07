@@ -12,6 +12,12 @@ export const demo: DemoData = {
     h1_en: 'Rebuild <i>delivery</i>.<br/>Not the org chart.',
     lede_fr: 'Câbler l\'IA dans vos workflows existants, sans déplacer un poste, sans changer un outil.',
     lede_en: 'Wire AI into your existing workflows, no role moved, no tool replaced.',
+    cta: {
+      label_fr: "Réserver l'audit gratuit",
+      label_en: 'Book the free audit',
+      href: '/contact?offer=audit-ia-pme&intent=audit',
+      variant: 'primary',
+    },
     stats: [
       { value: '5 j', label_fr: 'pour cibler le levier', label_en: 'to pinpoint the lever', emphasis: false },
       { value: '4 sem.', label_fr: 'au premier workflow', label_en: 'to first workflow', emphasis: true },

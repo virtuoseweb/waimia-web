@@ -6820,7 +6820,7 @@
     "categorySlug": "hero-header-sections",
     "subcategory": "Hero Header Sections",
     "status": "stable",
-    "description_fr": "Hero d'étude de cas avec décor géométrique, titre et barre de spécifications (client, secteur, durée).",
+    "description_fr": "Hero d'étude de cas avec décor géométrique, titre, CTA optionnel sous le titre et barre de spécifications (client, secteur, durée).",
     "requiredProps": [
       {
         "name": "case_num",
@@ -6840,6 +6840,10 @@
         "name": "background",
         "type": "enum",
         "constraint": "paper | paper-2 | paper-3 | ink"
+      },
+      {
+        "name": "cta",
+        "type": "object"
       },
       {
         "name": "eyebrow_en",
@@ -7520,6 +7524,10 @@
         "constraint": "paper | paper-2 | paper-3 | ink"
       },
       {
+        "name": "cta",
+        "type": "object"
+      },
+      {
         "name": "hero_image",
         "type": "string"
       },
@@ -8028,7 +8036,7 @@
     "categorySlug": "hero-header-sections",
     "subcategory": "Hero Header Sections",
     "status": "stable",
-    "description_fr": "Hero hub avec stats : meta kicker double + numéro § accent + h1 maximal, lede, grille KeyMetric 4-col en pied avec accent.",
+    "description_fr": "Hero hub avec stats : meta kicker double + numéro § accent + h1 maximal, lede, CTA optionnel, grille KeyMetric 4-col en pied avec accent.",
     "requiredProps": [
       {
         "name": "h1_en",
@@ -8064,6 +8072,10 @@
         "name": "background",
         "type": "enum",
         "constraint": "paper | paper-2 | paper-3 | ink"
+      },
+      {
+        "name": "cta",
+        "type": "object"
       },
       {
         "name": "stats",

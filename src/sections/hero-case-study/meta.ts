@@ -17,7 +17,7 @@ export const meta: SectionMeta = {
     layoutFacets: ['3-col', 'centered'],
     tags: ['hero', 'case-study', 'specs', 'decoration'],
     status: 'stable',
-    description_fr: "Hero d'étude de cas avec décor géométrique, titre et barre de spécifications (client, secteur, durée).",
-    description_en: 'Case study hero with geometric decoration, headline, and a specification bar (client, sector, duration).',
+    description_fr: "Hero d'étude de cas avec décor géométrique, titre, CTA optionnel sous le titre et barre de spécifications (client, secteur, durée).",
+    description_en: 'Case study hero with geometric decoration, headline, optional CTA under the headline, and a specification bar (client, sector, duration).',
   
 };

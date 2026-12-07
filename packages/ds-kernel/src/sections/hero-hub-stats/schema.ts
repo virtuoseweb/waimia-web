@@ -3,6 +3,7 @@
 // z vient d'astro:content (build Astro + pattern codegen). Imports partages reresolus.
 
 import { z } from 'zod';
+import { ctaSchema } from '../_shared/subschemas';
 
 export const schema = z.object({
   type: z.literal('hero-hub-stats'),
@@ -14,6 +15,9 @@ export const schema = z.object({
   h1_en: z.string(),
   lede_fr: z.string(),
   lede_en: z.string(),
+  // CTA optionnel sous le lede (bouton dans l'en-tête, au-dessus de la ligne de flottaison).
+  // Absent : rendu inchangé.
+  cta: ctaSchema.optional(),
   stats: z
     .array(
       z.object({

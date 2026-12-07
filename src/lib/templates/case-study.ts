@@ -90,6 +90,14 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
           ...(data.illustration
             ? { illustration: { ...data.illustration, side: data.illustration.side ?? 'right' } }
             : {}),
+          // CTA d'audit sous le titre : sans lui, le premier bouton de la page arrivait entre
+          // 5 939 et 11 188 px à 390×844. Libellé et lien depuis data/conversion.ts.
+          cta: {
+            label_fr: AUDIT_BOOKING_LABEL.fr,
+            label_en: AUDIT_BOOKING_LABEL.en,
+            href: AUDIT_BOOKING_HREF,
+            variant: 'primary',
+          },
           specs: [
             data.kind === 'interne'
               ? { label_fr: 'Projet', label_en: 'Project', value: data.client }
