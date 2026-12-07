@@ -2437,6 +2437,99 @@
     }
   },
   {
+    "type": "cost-already-paid",
+    "category": "marketing",
+    "categorySlug": "stats-sections",
+    "subcategory": "Stats Sections",
+    "status": "stable",
+    "description_fr": "« Coût de ce que vous payez déjà » (16.10) : le titre pose l'objection prix, un exemple étiqueté calcule côté serveur ce que le prospect paie aujourd'hui (abonnements, heures de ressaisie, questions répétées), cumulé année par année en barres, avec ses hypothèses écrites sous le graphique (étiquette « hypothèse » ou source publique datée, exigée par le schéma). Côté navigateur, 1 à 3 curseurs recalculent ; les barres s'animent, les montants jamais. En face : le prix d'entrée Waimia par jetons `{{prix.*}}`, le CTA audit et un lien vers le calculateur ROI. Fond ink par défaut.",
+    "requiredProps": [
+      {
+        "name": "h2_en",
+        "type": "string",
+        "constraint": "min:1"
+      },
+      {
+        "name": "h2_fr",
+        "type": "string",
+        "constraint": "min:1"
+      },
+      {
+        "name": "inputs",
+        "type": "array",
+        "constraint": "min:2 max:5"
+      },
+      {
+        "name": "offer_en",
+        "type": "string",
+        "constraint": "min:1"
+      },
+      {
+        "name": "offer_fr",
+        "type": "string",
+        "constraint": "min:1"
+      },
+      {
+        "name": "terms",
+        "type": "array",
+        "constraint": "min:1 max:3"
+      }
+    ],
+    "optionalProps": [
+      {
+        "name": "anchor_id",
+        "type": "string"
+      },
+      {
+        "name": "background",
+        "type": "enum",
+        "constraint": "paper | paper-2 | paper-3 | ink"
+      },
+      {
+        "name": "calculator_href",
+        "type": "string"
+      },
+      {
+        "name": "calculator_label_en",
+        "type": "string"
+      },
+      {
+        "name": "calculator_label_fr",
+        "type": "string"
+      },
+      {
+        "name": "cta",
+        "type": "object"
+      },
+      {
+        "name": "horizon_years",
+        "type": "number",
+        "constraint": "int min:2 max:10",
+        "default": "5"
+      },
+      {
+        "name": "kicker_en",
+        "type": "string"
+      },
+      {
+        "name": "kicker_fr",
+        "type": "string"
+      },
+      {
+        "name": "lede_en",
+        "type": "string"
+      },
+      {
+        "name": "lede_fr",
+        "type": "string"
+      }
+    ],
+    "hasDemo": false,
+    "demo": {
+      "type": "cost-already-paid"
+    }
+  },
+  {
     "type": "course-catalog-table",
     "category": "marketing",
     "categorySlug": "index-sections",

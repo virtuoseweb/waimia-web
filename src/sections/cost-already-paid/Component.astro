@@ -1,0 +1,472 @@
+---
+// Waimia · module `cost-already-paid` · Component.
+// « Coût de ce que vous payez déjà » (pack SEO/GEO, chap. 16.10, tâche L13).
+//
+// Rendu serveur : un exemple étiqueté, calculé avec les valeurs par défaut du JSON, son
+// graphique cumulé année par année et ses hypothèses écrites sous le graphique (étiquette
+// « hypothèse » ou source publique, garde-fou porté par le schéma). Sans JavaScript, tout est
+// lisible : les curseurs restent désactivés et affichent les valeurs de l'exemple.
+// Côté navigateur (script natif, sans dépendance) : les curseurs recalculent ; les barres
+// s'animent (Web Animations, coupées sous prefers-reduced-motion), les montants s'affichent
+// directement à leur valeur finale, jamais en compteur (règle L7 du pack).
+// Prix Waimia : jetons `{{prix.*}}` de src/data/pricing.ts, résolus ici (démo du catalogue
+// comprise ; un jeton inconnu fait échouer le build).
+// Fonds : paper / paper-2 / paper-3 / ink (défaut ink, idiome [data-bg='ink'] de global.css).
+// Tokens DS uniquement ; aucune largeur ni hauteur en attribut style : les barres sont des
+// <rect> SVG dont la géométrie est un attribut.
+import type { SectionByType } from '@waimia/ds-kernel';
+import { costFactorErrors } from '@waimia/ds-kernel/sections/cost-already-paid/schema';
+import Kicker from '../../components/ui/atoms/Kicker.astro';
+import Button from '../../components/ui/atoms/Button.astro';
+import { applyPricingTokens } from '../../data/pricing';
+import { AUDIT_BOOKING_HREF, AUDIT_BOOKING_LABEL } from '../../data/conversion';
+import { localizeHref } from '../../lib/i18n';
+import { computeCost, formatCostEur, formatCostNumber } from '../../components/sections/cost-already-paid-calc';
+
+interface Props {
+  data: SectionByType<'cost-already-paid'>;
+  lang: 'fr' | 'en';
+}
+
+const { lang } = Astro.props;
+const data = applyPricingTokens(Astro.props.data);
+const isFr = lang === 'fr';
+
+const factorErrors = costFactorErrors(data);
+if (factorErrors.length) throw new Error(`cost-already-paid : ${factorErrors.join(' ; ')}`);
+
+const bg = data.background ?? 'ink';
+const years = data.horizon_years ?? 5;
+const t = <T,>(fr: T, en: T) => (isFr ? fr : en);
+
+const inputs = data.inputs.map((i) => ({
+  key: i.key,
+  label: t(i.label_fr, i.label_en),
+  unit: t(i.unit_fr, i.unit_en) ?? '',
+  kind: i.kind ?? 'number',
+  min: i.min,
+  max: i.max,
+  step: i.step ?? 1,
+  value: i.value,
+  slider: i.slider !== false,
+  hypothesis: i.hypothesis === true,
+  note: t(i.note_fr, i.note_en),
+  sources: (i.sources ?? []).map((s) => ({ label: t(s.label_fr, s.label_en), url: s.url, readAt: s.read_at })),
+}));
+const terms = data.terms.map((term) => ({ label: t(term.label_fr, term.label_en), factors: term.factors, multiplier: term.multiplier ?? 1 }));
+
+const values = Object.fromEntries(inputs.map((i) => [i.key, i.value]));
+const model = { terms: terms.map(({ factors, multiplier }) => ({ factors, multiplier })), years };
+const result = computeCost(model, values);
+
+const fmtValue = (i: (typeof inputs)[number], v: number) =>
+  i.kind === 'eur' ? formatCostEur(v, lang) : `${formatCostNumber(v, lang)}${i.unit ? ` ${i.unit}` : ''}`;
+
+// Géométrie : une colonne de 10 unités par année, barre de 6 centrée ; hauteur sur 100.
+const COL = 10;
+const BAR = 6;
+const bars = result.cumulative.map((_, yi) => {
+  let base = 100;
+  const segs = result.termsYear.map((ty, ti) => {
+    const h = result.scaleMax > 0 ? (ty * (yi + 1) * 100) / result.scaleMax : 0;
+    base -= h;
+    return { ti, y: base, h };
+  });
+  return { x: yi * COL + (COL - BAR) / 2, segs };
+});
+
+const uid = `cap-${data.anchor_id ?? Math.abs([...data.h2_fr].reduce((a, c) => (a * 31 + c.charCodeAt(0)) | 0, 7)).toString(36)}`;
+const kicker = t(data.kicker_fr, data.kicker_en);
+const h2 = t(data.h2_fr, data.h2_en);
+const lede = t(data.lede_fr, data.lede_en);
+const offer = t(data.offer_fr, data.offer_en);
+const cta = data.cta ?? { label_fr: AUDIT_BOOKING_LABEL.fr, label_en: AUDIT_BOOKING_LABEL.en, href: AUDIT_BOOKING_HREF, variant: 'primary' as const };
+const calcHref = localizeHref(data.calculator_href ?? '/ressources/outils/calculateur-roi-ia', lang);
+const calcLabel = t(data.calculator_label_fr, data.calculator_label_en) ?? t('Faire le calcul détaillé', 'Run the detailed calculation');
+
+const copy = {
+  example: t('Exemple\u00a0: nos hypothèses, à remplacer par vos chiffres', 'Example: our assumptions, to replace with your figures'),
+  yours: t('Calcul avec vos chiffres', 'Calculated with your figures'),
+  sumLabel: t(`payés en ${years} ans, d'après ces chiffres`, `paid over ${years} years, based on these figures`),
+  perYear: t('par an', 'a year'),
+  year: (n: number) => t(`An ${n}`, `Year ${n}`),
+  scale: t('Échelle du graphique\u00a0: 0 à', 'Chart scale: 0 to'),
+  hypTitle: t("Les hypothèses de l'exemple", 'The assumptions behind the example'),
+  hyp: t('Hypothèse', 'Assumption'),
+  source: t('Source', 'Source'),
+  controls: t('Vos chiffres', 'Your figures'),
+  controlsHint: t('Déplacez les curseurs\u00a0: le calcul suit vos chiffres.', 'Move the sliders: the calculation follows your figures.'),
+  chartLabel: t('Cumul de ce que vous payez, année par année', 'What you pay, added up year by year'),
+};
+
+// Modèle transmis au script : clés, bornes, formats, libellés d'unité (aucun texte de page).
+const clientModel = JSON.stringify({
+  lang,
+  years,
+  terms: model.terms,
+  inputs: inputs.map((i) => ({ key: i.key, kind: i.kind, unit: i.unit, value: i.value })),
+});
+---
+
+<section class="cap cap" id={data.anchor_id} data-cap data-bg={bg} aria-labelledby={`${uid}-h`} data-cap-model={clientModel}>
+  <div class="wrap-wide cap__in">
+    <header class="cap__head">
+      {kicker && <Kicker tone="accent">{kicker}</Kicker>}
+      <h2 class="cap__h2" id={`${uid}-h`} set:html={h2} />
+      {lede && <p class="cap__lede" set:html={lede} />}
+    </header>
+
+    <figure class="cap__fig" aria-labelledby={`${uid}-cap`}>
+      <figcaption class="cap__total" id={`${uid}-cap`}>
+        <span class="cap__tag" data-cap-tag data-yours={copy.yours}>{copy.example}</span>
+        <span class="cap__sum-line" aria-live="polite">
+          <span class="cap__sum" data-cap-sum>{formatCostEur(result.cumulative[years - 1], lang)}</span>
+          <span class="cap__sum-label">{copy.sumLabel}</span>
+        </span>
+      </figcaption>
+
+      <div class="cap__chart" role="group" aria-label={copy.chartLabel}>
+        <ol class="cap__amounts">
+          {result.cumulative.map((c, yi) => (
+            <li><span class="cap__sr">{copy.year(yi + 1)}{isFr ? ' : ' : ': '}</span><span data-cap-cum={yi}>{formatCostEur(c, lang)}</span></li>
+          ))}
+        </ol>
+        <svg class="cap__svg" viewBox={`0 0 ${years * COL} 100`} preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          {[25, 50, 75].map((y) => <line class="cap__grid" x1="0" x2={years * COL} y1={y} y2={y} vector-effect="non-scaling-stroke" />)}
+          {bars.map((b, yi) => (
+            <g class="cap__bar" data-cap-bar={yi}>
+              {b.segs.map((s) => <rect class={`cap__seg cap__seg--${s.ti}`} data-cap-seg={s.ti} x={b.x} y={s.y.toFixed(3)} width={BAR} height={s.h.toFixed(3)} />)}
+            </g>
+          ))}
+          <line class="cap__base" x1="0" x2={years * COL} y1="100" y2="100" vector-effect="non-scaling-stroke" />
+        </svg>
+        <ol class="cap__years" aria-hidden="true">
+          {result.cumulative.map((_, yi) => <li>{copy.year(yi + 1)}</li>)}
+        </ol>
+      </div>
+
+      <ul class="cap__terms">
+        {terms.map((term, ti) => (
+          <li class={`cap__term cap__term--${ti}`}>
+            <span class="cap__swatch" aria-hidden="true"></span>
+            <span class="cap__term-label">{term.label}{isFr ? ' : ' : ': '}</span>
+            <span class="cap__term-val"><span data-cap-term={ti}>{formatCostEur(result.termsYear[ti], lang)}</span> {copy.perYear}</span>
+          </li>
+        ))}
+      </ul>
+      <p class="cap__scale">{copy.scale} <span data-cap-scale>{formatCostEur(result.scaleMax, lang)}</span></p>
+    </figure>
+
+    <div class="cap__side">
+      <div class="cap__controls" data-cap-controls>
+        <p class="cap__side-h">{copy.controls}</p>
+        <p class="cap__hint" data-cap-hint hidden>{copy.controlsHint}</p>
+        {inputs.filter((i) => i.slider).map((i) => (
+          <div class="cap__field">
+            <div class="cap__field-row">
+              <label class="cap__label" for={`${uid}-${i.key}`}>{i.label}</label>
+              <output class="cap__out" for={`${uid}-${i.key}`} data-cap-out={i.key}>{fmtValue(i, i.value)}</output>
+            </div>
+            <input
+              class="cap__range"
+              type="range"
+              id={`${uid}-${i.key}`}
+              min={i.min}
+              max={i.max}
+              step={i.step}
+              value={i.value}
+              data-cap-in={i.key}
+              disabled
+            />
+          </div>
+        ))}
+      </div>
+
+      <div class="cap__hyp">
+        <p class="cap__side-h">{copy.hypTitle}</p>
+        <dl class="cap__hyp-list">
+          {inputs.map((i) => (
+            <div class="cap__hyp-item">
+              <dt>{i.label}</dt>
+              <dd>
+                <span class="cap__hyp-val">{fmtValue(i, i.value)}</span>
+                {i.hypothesis && <span class="cap__badge">{copy.hyp}</span>}
+                {i.note && <span class="cap__hyp-note">{i.note}</span>}
+                {i.sources.map((s) => (
+                  <span class="cap__hyp-src">{copy.source}{isFr ? ' : ' : ': '}<a href={s.url} rel="noopener" data-read-at={s.readAt}>{s.label}</a></span>
+                ))}
+              </dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </div>
+
+    <div class="cap__offer">
+      <p class="cap__offer-text" set:html={offer} />
+      <div class="cap__actions">
+        <Button href={localizeHref(cta.href, lang)} variant={cta.variant === 'ghost' ? 'ghost' : cta.variant === 'accent' ? 'accent' : 'primary'} size="lg">{t(cta.label_fr, cta.label_en)}</Button>
+        <a class="cap__calc" href={calcHref}>{calcLabel}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { computeCost, formatCostEur, formatCostNumber } from '../../components/sections/cost-already-paid-calc';
+
+  type ClientModel = {
+    lang: 'fr' | 'en';
+    years: number;
+    terms: { factors: string[]; multiplier: number }[];
+    inputs: { key: string; kind: 'eur' | 'number'; unit: string; value: number }[];
+  };
+
+  const reduce = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const ms = (raw: string, fallback: number) => {
+    const v = raw.trim();
+    if (v.endsWith('ms')) return Number.parseFloat(v) || fallback;
+    if (v.endsWith('s')) return (Number.parseFloat(v) || fallback / 1000) * 1000;
+    return fallback;
+  };
+
+  function setup(root: HTMLElement) {
+    if (root.dataset.capReady) return;
+    root.dataset.capReady = '1';
+    const model = JSON.parse(root.dataset.capModel ?? '{}') as ClientModel;
+    const { lang } = model;
+    const values: Record<string, number> = Object.fromEntries(model.inputs.map((i) => [i.key, i.value]));
+    const css = getComputedStyle(document.documentElement);
+    const dur = ms(css.getPropertyValue('--dur-reveal'), 900);
+    const ease = css.getPropertyValue('--ease').trim() || 'ease-out';
+
+    const bars = [...root.querySelectorAll<SVGGElement>('[data-cap-bar]')];
+    const heightOf = (g: SVGGElement) => [...g.querySelectorAll('rect')].reduce((a, r) => a + Number(r.getAttribute('height') || 0), 0);
+    const fmtInput = (key: string, v: number) => {
+      const def = model.inputs.find((i) => i.key === key);
+      if (!def) return String(v);
+      return def.kind === 'eur' ? formatCostEur(v, lang) : `${formatCostNumber(v, lang)}${def.unit ? ` ${def.unit}` : ''}`;
+    };
+
+    function render(animate: boolean) {
+      const r = computeCost({ terms: model.terms, years: model.years }, values);
+      const set = (sel: string, text: string) => root.querySelectorAll(sel).forEach((el) => { el.textContent = text; });
+      set('[data-cap-sum]', formatCostEur(r.cumulative[model.years - 1] ?? 0, lang));
+      set('[data-cap-scale]', formatCostEur(r.scaleMax, lang));
+      r.cumulative.forEach((c, yi) => set(`[data-cap-cum="${yi}"]`, formatCostEur(c, lang)));
+      r.termsYear.forEach((v, ti) => set(`[data-cap-term="${ti}"]`, formatCostEur(v, lang)));
+      bars.forEach((g, yi) => {
+        const before = heightOf(g);
+        let base = 100;
+        g.querySelectorAll('rect').forEach((rect, ti) => {
+          const h = r.scaleMax > 0 ? ((r.termsYear[ti] ?? 0) * (yi + 1) * 100) / r.scaleMax : 0;
+          base -= h;
+          rect.setAttribute('y', base.toFixed(3));
+          rect.setAttribute('height', h.toFixed(3));
+        });
+        const after = heightOf(g);
+        if (animate && !reduce() && after > 0 && before !== after) {
+          g.animate([{ transform: `scaleY(${before / after})` }, { transform: 'scaleY(1)' }], { duration: Math.round(dur / 2), easing: ease });
+        }
+      });
+    }
+
+    // Curseurs et consigne : actifs et visibles seulement quand le script tourne.
+    root.querySelector<HTMLElement>('[data-cap-hint]')?.removeAttribute('hidden');
+    root.querySelectorAll<HTMLInputElement>('[data-cap-in]').forEach((input) => {
+      input.disabled = false;
+      input.addEventListener('input', () => {
+        const key = input.dataset.capIn as string;
+        values[key] = Number(input.value);
+        root.querySelectorAll(`[data-cap-out="${key}"]`).forEach((o) => { o.textContent = fmtInput(key, values[key]); });
+        const tag = root.querySelector<HTMLElement>('[data-cap-tag]');
+        if (tag?.dataset.yours) tag.textContent = tag.dataset.yours;
+        render(true);
+      });
+    });
+
+    // Remplissage des barres à l'entrée dans l'écran, une fois.
+    if (!reduce() && 'IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (!entries.some((e) => e.isIntersecting)) return;
+        io.disconnect();
+        bars.forEach((g, yi) => {
+          g.animate([{ transform: 'scaleY(0)' }, { transform: 'scaleY(1)' }], { duration: dur, easing: ease, delay: yi * 90, fill: 'backwards' });
+        });
+      }, { threshold: 0.35 });
+      const chart = root.querySelector('.cap__chart');
+      if (chart) io.observe(chart);
+    }
+  }
+
+  const init = () => document.querySelectorAll<HTMLElement>('[data-cap]').forEach(setup);
+  init();
+  document.addEventListener('astro:page-load', init);
+</script>
+
+<style>
+  .cap.cap { padding: var(--section-base) 0; scroll-margin-top: var(--header-height); }
+  .cap.cap [hidden] { display: none !important; }
+  .cap[data-bg='paper'] { background: var(--paper); }
+  .cap[data-bg='paper-2'] { background: var(--paper-2); }
+  .cap[data-bg='paper-3'] { background: var(--paper-3); }
+  .cap[data-bg='ink'] { background: var(--ink); color: var(--paper); }
+
+  /* Grille : en-tête pleine largeur ; graphique (7) | curseurs et hypothèses (5) ; réponse en bas. */
+  .cap.cap .cap__in {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    grid-template-areas: 'head head' 'fig side' 'offer offer';
+    column-gap: var(--space-10);
+    row-gap: var(--space-8);
+    align-items: start;
+  }
+  .cap.cap .cap__head { grid-area: head; max-width: 62ch; }
+  .cap.cap .cap__fig { grid-area: fig; margin: 0; min-width: 0; }
+  .cap.cap .cap__side { grid-area: side; display: grid; gap: var(--space-7); min-width: 0; }
+  .cap.cap .cap__offer { grid-area: offer; }
+
+  .cap.cap .cap__h2 {
+    font-family: var(--font-sans);
+    font-size: calc(var(--text-h2) * 0.76);
+    line-height: var(--leading-h3);
+    letter-spacing: var(--tracking-display);
+    font-weight: var(--fw-semibold);
+    color: inherit;
+    margin: var(--space-2) 0 var(--space-3);
+    padding: 0;
+    text-wrap: balance;
+  }
+  .cap.cap .cap__h2::before { content: none; }
+  .cap.cap .cap__h2 :global(i) { font-family: var(--font-display); font-weight: var(--fw-regular); color: var(--accent-text); }
+  .cap.cap .cap__lede { margin: 0; font-size: var(--text-body); line-height: var(--leading-body); color: var(--muted); max-width: 58ch; text-wrap: pretty; }
+
+  /* Total : le chiffre de la page, affiché à sa valeur finale (pas de compteur). */
+  .cap.cap .cap__total { display: grid; gap: var(--space-2); margin-bottom: var(--space-6); }
+  .cap.cap .cap__tag {
+    justify-self: start;
+    font-size: var(--text-small);
+    line-height: var(--leading-body);
+    color: var(--muted);
+    border-left: 2px solid var(--accent-text);
+    padding-left: var(--space-3);
+  }
+  .cap.cap .cap__sum-line { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--space-3); }
+  .cap.cap .cap__sum {
+    font-family: var(--font-display);
+    font-size: var(--text-numeral-md);
+    line-height: var(--leading-h1);
+    letter-spacing: var(--tracking-display);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .cap.cap .cap__sum-label { font-size: var(--text-body); color: var(--muted); }
+
+  /* Graphique : montants (HTML) au-dessus, barres (SVG) au centre, années (HTML) dessous. */
+  .cap.cap .cap__chart { display: grid; gap: var(--space-2); }
+  .cap.cap .cap__amounts,
+  .cap.cap .cap__years {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    text-align: center;
+  }
+  .cap.cap .cap__amounts li,
+  .cap.cap .cap__years li { margin: 0; padding: 0; }
+  .cap.cap .cap__amounts li::marker,
+  .cap.cap .cap__years li::marker { content: none; }
+  .cap.cap .cap__amounts { font-size: var(--text-small); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .cap.cap .cap__amounts li:last-child { font-weight: var(--fw-semibold); }
+  .cap.cap .cap__years { font-size: var(--text-fine); color: var(--muted); }
+  .cap.cap .cap__svg { display: block; width: 100%; height: calc(var(--space-14) * 1.4); overflow: visible; }
+  .cap.cap .cap__grid { stroke: var(--hairline); stroke-width: 1; stroke-dasharray: 2 4; }
+  .cap.cap .cap__base { stroke: var(--hairline-strong); stroke-width: 1; }
+  .cap.cap .cap__bar { transform-box: fill-box; transform-origin: 50% 100%; }
+  .cap.cap .cap__seg--0 { fill: var(--accent-text); }
+  .cap.cap .cap__seg--1 { fill: var(--muted); }
+  .cap.cap .cap__seg--2 { fill: var(--hairline-strong); }
+
+  .cap.cap .cap__terms { list-style: none; margin: var(--space-5) 0 0; padding: 0; display: grid; gap: var(--space-2); }
+  .cap.cap .cap__term { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; column-gap: var(--space-2); font-size: var(--text-small); line-height: var(--leading-body); }
+  .cap.cap .cap__term::marker { content: none; }
+  .cap.cap .cap__swatch { flex: none; width: var(--space-3); height: var(--space-3); border-radius: var(--radius-xs); align-self: center; }
+  .cap.cap .cap__term--0 .cap__swatch { background: var(--accent-text); }
+  .cap.cap .cap__term--1 .cap__swatch { background: var(--muted); }
+  .cap.cap .cap__term--2 .cap__swatch { background: var(--hairline-strong); }
+  .cap.cap .cap__term-val { font-variant-numeric: tabular-nums; font-weight: var(--fw-medium); }
+  .cap.cap .cap__scale { margin: var(--space-3) 0 0; font-size: var(--text-fine); color: var(--muted); }
+
+  /* Colonne droite : curseurs, puis hypothèses de l'exemple. */
+  .cap.cap .cap__side-h { margin: 0 0 var(--space-2); font-size: var(--text-small); font-weight: var(--fw-semibold); }
+  .cap.cap .cap__hint { margin: 0 0 var(--space-4); font-size: var(--text-small); line-height: var(--leading-body); color: var(--muted); }
+  .cap.cap .cap__field { display: grid; gap: var(--space-2); padding: var(--space-3) 0; border-top: 1px solid var(--hairline); }
+  .cap.cap .cap__field-row { display: flex; justify-content: space-between; align-items: baseline; gap: var(--space-3); }
+  .cap.cap .cap__label { font-size: var(--text-small); line-height: var(--leading-body); }
+  .cap.cap .cap__out { flex: none; font-size: var(--text-small); font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .cap.cap .cap__range { width: 100%; margin: 0; accent-color: var(--accent-text); min-height: var(--space-7); cursor: pointer; }
+  .cap.cap .cap__range:disabled { cursor: default; opacity: 0.6; }
+  .cap.cap .cap__range:focus-visible { outline: 2px solid var(--accent-text); outline-offset: var(--space-1); }
+
+  .cap.cap .cap__hyp-list { margin: 0; display: grid; }
+  .cap.cap .cap__hyp-item { padding: var(--space-3) 0; border-top: 1px solid var(--hairline); display: grid; gap: var(--space-1); }
+  .cap.cap .cap__hyp-item dt { font-size: var(--text-small); line-height: var(--leading-body); color: var(--muted); }
+  .cap.cap .cap__hyp-item dd { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--space-1) var(--space-3); font-size: var(--text-small); line-height: var(--leading-body); }
+  .cap.cap .cap__hyp-val { font-weight: var(--fw-semibold); font-variant-numeric: tabular-nums; }
+  .cap.cap .cap__badge {
+    font-size: var(--text-fine);
+    line-height: var(--leading-body);
+    padding: 0 var(--space-2);
+    border: 1px solid var(--hairline-strong);
+    border-radius: var(--radius-pill);
+    color: var(--muted);
+  }
+  .cap.cap .cap__hyp-note { flex-basis: 100%; color: var(--muted); }
+  .cap.cap .cap__hyp-src { flex-basis: 100%; color: var(--muted); }
+  .cap.cap .cap__hyp-src a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; }
+
+  /* Réponse : ce qu'on oppose, prix par jetons, puis l'action. */
+  .cap.cap .cap__offer {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: var(--space-5) var(--space-8);
+    padding-top: var(--space-7);
+    border-top: 1px solid var(--hairline-strong);
+  }
+  .cap.cap .cap__offer-text { margin: 0; max-width: 60ch; font-size: calc(var(--text-body) * 1.12); line-height: var(--leading-lede); text-wrap: pretty; }
+  .cap.cap .cap__offer-text :global(strong) { font-weight: var(--fw-semibold); }
+  .cap.cap .cap__actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3) var(--space-6); }
+  .cap.cap .cap__calc { font-size: var(--text-small); color: inherit; text-decoration: underline; text-underline-offset: 0.25em; }
+  .cap.cap .cap__calc:hover { color: var(--accent-text); }
+
+  .cap.cap .cap__sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  @media (max-width: 960px) {
+    .cap.cap .cap__in {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas: 'head' 'fig' 'side' 'offer';
+      row-gap: var(--space-7);
+    }
+    .cap.cap .cap__offer { grid-template-columns: minmax(0, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .cap.cap .cap__svg { height: var(--space-14); }
+    .cap.cap .cap__sum { font-size: var(--text-numeral-sm); }
+    /* Colonnes étroites : seul le cumul final garde son montant (le total est déjà affiché en grand),
+       aligné à droite pour ne déborder que sur les colonnes vides. */
+    .cap.cap .cap__amounts li:not(:last-child) > span:not(.cap__sr) { visibility: hidden; }
+    .cap.cap .cap__amounts li:last-child { text-align: end; }
+    .cap.cap .cap__actions { flex-direction: column; align-items: stretch; }
+    .cap.cap .cap__calc { align-self: start; }
+  }
+</style>

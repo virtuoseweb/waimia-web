@@ -1,0 +1,246 @@
+{
+  "name": "Veille réglementaire avec fiches et décision humaine",
+  "nodes": [
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000054",
+      "name": "Lisez-moi",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -200
+      ],
+      "parameters": {
+        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n",
+        "height": 180,
+        "width": 460
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000047",
+      "name": "Chaque lundi à 7 h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 7
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000048",
+      "name": "Flux RSS 1",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.2,
+      "position": [
+        260,
+        110
+      ],
+      "parameters": {
+        "url": "https://VOTRE-FLUX-RSS-1",
+        "options": {}
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000049",
+      "name": "Flux RSS 2",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1.2,
+      "position": [
+        260,
+        290
+      ],
+      "parameters": {
+        "url": "https://VOTRE-FLUX-RSS-2",
+        "options": {}
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000050",
+      "name": "Réunir les flux",
+      "type": "n8n-nodes-base.merge",
+      "typeVersion": 3,
+      "position": [
+        520,
+        200
+      ],
+      "parameters": {
+        "numberInputs": 2
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000051",
+      "name": "Écarter les textes déjà vus",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        780,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const vus = $getWorkflowStaticData('global');\nvus.liens = vus.liens ?? [];\nconst nouveaux = [];\nfor (const it of $input.all()) {\n  const l = it.json.link;\n  if (l && !vus.liens.includes(l)) { vus.liens.push(l); nouveaux.push({ json: { titre: it.json.title, lien: l, extrait: String(it.json.contentSnippet ?? '').slice(0, 800) } }); }\n}\nvus.liens = vus.liens.slice(-2000);\nreturn nouveaux.length ? [{ json: { textes: nouveaux.map((n) => n.json) } }] : [];"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000052",
+      "name": "Claude : fiches de veille",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1040,
+        200
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 1500, system: \"Tu prépares une fiche de veille réglementaire pour le responsable d'une PME. Pour chaque texte : titre, lien, résumé en deux phrases, extrait cité tel quel entre guillemets, et question à trancher. Tu ne décides jamais si le texte s'applique à l'entreprise : cette décision revient à la personne nommée. Tu ne cites que ce qui figure dans les données fournies. Présente le résultat en texte simple.\", messages: [{ role: 'user', content: JSON.stringify($json.textes) }] }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "name": "Votre clé API Anthropic (en-tête x-api-key)"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000053",
+      "name": "Envoyer à la personne responsable",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        1300,
+        200
+      ],
+      "parameters": {
+        "resource": "message",
+        "operation": "send",
+        "sendTo": "responsable@exemple.invalid",
+        "subject": "Veille réglementaire de la semaine",
+        "message": "={{ $json.content[0].text }}",
+        "options": {}
+      },
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Votre compte Gmail"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Chaque lundi à 7 h": {
+      "main": [
+        [
+          {
+            "node": "Flux RSS 1",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Flux RSS 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Flux RSS 1": {
+      "main": [
+        [
+          {
+            "node": "Réunir les flux",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Flux RSS 2": {
+      "main": [
+        [
+          {
+            "node": "Réunir les flux",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Réunir les flux": {
+      "main": [
+        [
+          {
+            "node": "Écarter les textes déjà vus",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Écarter les textes déjà vus": {
+      "main": [
+        [
+          {
+            "node": "Claude : fiches de veille",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude : fiches de veille": {
+      "main": [
+        [
+          {
+            "node": "Envoyer à la personne responsable",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [],
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

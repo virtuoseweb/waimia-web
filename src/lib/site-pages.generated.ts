@@ -405,13 +405,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "ink"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûtent les mêmes questions, année après année",
+        "background": "paper-2"
+      },
+      {
         "type": "pricing-cards",
         "label": "Prix d'un chatbot de service client",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#15",
+        "label": "#16",
         "variant": "media"
       },
       {
@@ -785,6 +790,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
         "type": "proof-bar",
         "label": "En bref",
         "background": "paper"
@@ -796,7 +806,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#5",
         "background": "paper-2"
       },
       {
@@ -806,7 +816,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#7",
         "background": "paper-2"
       },
       {
@@ -826,7 +836,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#10",
+        "label": "#11",
         "variant": "media"
       },
       {
@@ -1220,13 +1230,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûte la ressaisie, chaque année",
+        "background": "ink"
+      },
+      {
         "type": "pricing-cards",
         "label": "Combien coûte l'automatisation d'un processus",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#12",
+        "label": "#13",
         "variant": "media"
       },
       {
@@ -4911,7 +4926,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/isabelle-diaz-naturopathe",
-    "title": "Isabelle Diaz : site IA et contenu automatisé",
+    "title": "Isabelle Diaz, naturopathe : site administrable par chatbot, mission en cours",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/isabelle-diaz-naturopathe.json",
@@ -4929,7 +4944,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/prototypes-internes",
-    "title": "Prototypes internes : LegiCheck, entretien, quiz",
+    "title": "Prototypes internes : LegiCheck vérifie par règles, l'IA ne fait que résumer",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/prototypes-internes.json",
@@ -4947,7 +4962,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/virtuoseos",
-    "title": "VirtuoseOS : le premier OS à agents IA du studio",
+    "title": "VirtuoseOS : le premier OS à agents IA du studio, remplacé par Waimia OS",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/virtuoseos.json",
@@ -4956,7 +4971,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/waimia-os",
-    "title": "Waimia OS : un OS à agents IA multi-entreprises",
+    "title": "Waimia OS : un OS à agents IA sous mandat, en construction",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/waimia-os.json",
@@ -13674,6 +13689,14 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/ressources/templates-n8n",
+    "title": "Templates n8n",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog",
     "title": "Blog",
     "group": "blog",
@@ -15902,7 +15925,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/outils/guide-achat-claude-pme",
       "/ressources/outils/kit-conformite-claude-entreprise",
       "/ressources/outils/pack-skills-claude-pme",
-      "/ressources/outils/prix-llm-pme"
+      "/ressources/outils/prix-llm-pme",
+      "/ressources/templates-n8n"
     ]
   },
   {
