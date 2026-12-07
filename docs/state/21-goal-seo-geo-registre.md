@@ -163,7 +163,7 @@ Pages écartées (raison) :
 
 ## Inventaire R2
 
-Tri du 6/12 au soir, une ligne par tâche dans l'un des états du goal : `24-tri-R2.tsv` (254 lignes ; 8 livrées, 31 en PR avec preuve à compléter, 88 bloquées avec leur question, 20 écartées avec leur source, 75 à faire par un agent dont 12 qui rapprochent d'un rendez-vous, 30 tâches de Simon, 2 de la routine). Ce fichier fait foi pour l'état ; ce registre garde les décisions et les preuves.
+Une ligne par tâche dans l'un des états du goal : `24-tri-R2.tsv` (281 lignes). Décompte du 7/12 après #291 : 111 livrées, 93 bloquées avec leur dépendance ou leur question, 55 écartées avec leur source, 21 à faire, 1 en PR (P7, via #260). Le décompte du tri initial du 6/12 au soir (8 livrées, 75 à faire) est périmé. Ce fichier fait foi pour l'état ; ce registre garde les décisions et les preuves.
 
 Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254 lignes, C et E éclatées) : état, preuve lue, ordre §6. C'est la liste de travail du goal ; ce registre-ci garde les décisions et les PR.
 
@@ -224,3 +224,20 @@ Cadence de L.4 : 3 publications par semaine. Les PR de création s'ouvrent dans 
 
 - Requête cible dans title, H1 et premier paragraphe, mesurée le 6/12 sur le build réuni `proof/s94-s61` : « chatgpt dots » (S46) et « agent ia » (S49) présentes dans les trois ; « risques claude pme » sous la forme « Risques de Claude en PME » ; « mods claude code » dans le title et le H1, « Un mod Claude Code » dans le premier paragraphe. GF-1 390×844 : 6 pages sur 6 avec CTA entre 590 et 653 px, 0 débordement, 0 erreur JS (commentaires de #237, #238, #239).
 - S61 : le CTA des deux articles touchés passe avec #236 (S94) ; fusion de #239 après #236. `/mentions-legales` n'a pas de CTA, par choix : page légale.
+
+## Lots du 7/12 (autorisation totale de Simon)
+
+| PR | Contenu | Production |
+|---|---|---|
+| #288 (75dd5b94) | outils : bouton d'appel de 15 min dans le héros (L.4 n° 13 et 14) | contrôlée le 7/12 |
+| #289 (f657fb44) | lot D : grappe RH, fusions avec 301, contenus commerciaux | contrôlée le 7/12 |
+| #290 (b4f1e405) | lot E : prix non animés (L7), texte visible sans JS (S18), lien Gemini (D11) | contrôlée le 7/12 : « 999 € HT » fixe |
+| #291 (6fbbc037) | vague F : L11, L12, F2, S32, H1, O7, S104, C6, J1, K2, K8, M8, S35, S20 ; R5 en partie, Q6 en partie, F1 avancée | contrôlée le 7/12 dans Chrome : 301 servies, CTA de `/agence` et des cas clients, `data-cta-intent`, champs `besoin` et `budget`, ancre `#max-ou-team` |
+
+Preuves de #291 sur le build de production servi (4cff09a1) : GF-1 390×844 sur 321 pages, 27 KO contre 40 sur la base, 0 nouveau ; 30 portes du job CI à 0 ; débordement nul à 1440 et 390 sur 321 pages ; e2e 86 passés ; envoi du formulaire intercepté ; revue indépendante sans défaut bloquant (retouches : liste d'intentions unique, mesure Umami documentée dans `docs/mesure-des-leads.md`, rupture de série `cta_audit` au 7/12).
+
+Décisions prises dans la vague F :
+- `cta_intent` par défaut : comparatif = outil ; actualité du silo Claude = formation ; silo formation = formation ; slug n8n = n8n ; silo web ou applications = projet-dev ; silo Claude = outil ; silos automatisation, agents, commercial, acquisition = prestataire ; sinon comprendre.
+- Guides et comparatifs : champ présent, rendu par intention non branché (passent par `SectionsRenderer`). Suivi à ouvrir si la mesure Umami des billets le justifie.
+- Hub Claude : la phrase « Anthropic ne publie pas de grille en euros » contredisait le tableau en euros affiché en France ; réécrite (page tarifs en dollars HT, prix affiché en euros TTC en France, crédits en dollars).
+- F1 : pas de lien « Managed Agents » vers une base documentaire (le texte parle de fichiers de bac à sable et de mémoire d'agent).
