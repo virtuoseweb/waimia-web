@@ -397,7 +397,6 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/mesurer-visibilite-ia-chatgpt': { label_fr: 'Mesurer sa visibilité dans ChatGPT : le protocole', label_en: 'Measuring your ChatGPT visibility: the protocol', kind: 'guide', topics: ['acquisition'] },
   '/blog/ai-mode-google-ai-overviews-pme': { label_fr: 'AI Mode et AI Overviews de Google : que faire en PME', label_en: 'Google AI Mode and AI Overviews: what a small business does', kind: 'article', topics: ['acquisition'] },
   '/blog/geo-local-recommande-par-les-ia': { label_fr: 'GEO local : être recommandé par les IA', label_en: 'Local GEO: getting recommended by AIs', kind: 'article', topics: ['acquisition'] },
-  '/blog/chatgpt-shopping-e-commerce': { label_fr: 'ChatGPT Shopping : que corriger dans sa boutique', label_en: 'ChatGPT Shopping: what to fix in your shop', kind: 'article', topics: ['acquisition', 'web'] },
   '/ressources/guides/audit-geo-pme': { label_fr: 'Audit GEO : ce qu\'il vérifie, comment le mener', label_en: 'GEO audit: what it checks, how to run it', kind: 'guide', topics: ['acquisition'] },
   '/blog/etre-cite-par-perplexity': { label_fr: 'Être cité par Perplexity', label_en: 'Getting cited by Perplexity', kind: 'article', topics: ['acquisition'] },
   '/blog/bloquer-entrainement-ia-robots-txt': { label_fr: "Bloquer l'entraînement des IA dans robots.txt", label_en: 'Opting out of AI training in robots.txt', kind: 'article', topics: ['acquisition', 'conformite'] },
@@ -422,10 +421,8 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-pme-industrielle': { label_fr: 'IA en PME industrielle : qualité, modes opératoires', label_en: 'AI for industrial SMBs: quality, maintenance', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-cabinet-conseil': { label_fr: 'IA en cabinet de conseil : propositions, synthèses, slides', label_en: 'AI for consulting firms: proposals, slides', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/ia-cabinet-comptable': { label_fr: 'IA en cabinet comptable : balance, pièces, bilan', label_en: 'AI for accounting firms: balance, documents', kind: 'article', topics: ['conseil', 'conformite'] },
-  '/blog/ia-artisan-batiment': { label_fr: 'IA pour artisan du bâtiment : devis, chantier, relances', label_en: 'AI for building trades: quotes, site reports', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/claude-cowork-windows': { label_fr: 'Claude Cowork sur Windows : installation et limites', label_en: 'Claude Cowork on Windows: installation and limits', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-max-pme': { label_fr: 'Claude Max en PME : pour qui, et quand Pro suffit', label_en: 'Claude Max for an SMB: who it is for', kind: 'article', topics: ['claude', 'conseil'] },
-  '/blog/ia-e-commercant': { label_fr: 'IA pour e-commerçant : fiches produits, avis, visuels', label_en: 'AI for online shops: product pages, reviews', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/ia-organisme-de-formation': { label_fr: 'IA en organisme de formation : programmes, quiz, AI Act', label_en: 'AI for training providers: programmes, quizzes', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-equipe-commerciale': { label_fr: 'IA pour équipe commerciale : RDV, prospection, CRM', label_en: 'AI for sales teams: meetings, prospecting, CRM', kind: 'article', topics: ['commercial', 'conseil'] },
   '/blog/ia-agence-communication': { label_fr: 'IA en agence de communication : briefs, visuels, AI Act', label_en: 'AI for agencies: briefs, visuals, AI Act', kind: 'article', topics: ['conseil', 'acquisition'] },
@@ -872,7 +869,7 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
   ],
   [C + 'geo-vs-seo']: [
     { label_fr: 'Comprendre le GEO', label_en: 'Understanding GEO', hrefs: [B + 'seo-geo-etre-cite-par-les-ia-generatives', B + 'contenu-ia-seo-google-penalise', B + 'ai-mode-google-ai-overviews-pme', B + 'bloquer-entrainement-ia-robots-txt'] },
-    { label_fr: 'Appliquer', label_en: 'Applying it', hrefs: [B + 'apparaitre-dans-chatgpt-pme', B + 'etre-cite-par-perplexity', B + 'geo-local-recommande-par-les-ia', B + 'fiche-entreprise-chatgpt-business-hub', B + 'chatgpt-shopping-e-commerce'] },
+    { label_fr: 'Appliquer', label_en: 'Applying it', hrefs: [B + 'apparaitre-dans-chatgpt-pme', B + 'etre-cite-par-perplexity', B + 'geo-local-recommande-par-les-ia', B + 'fiche-entreprise-chatgpt-business-hub'] },
     { label_fr: 'Mesurer', label_en: 'Measuring', hrefs: [G + 'audit-geo-pme', G + 'mesurer-visibilite-ia-chatgpt'] },
   ],
   // ── S10 · Conformité, sécurité, gouvernance ──
