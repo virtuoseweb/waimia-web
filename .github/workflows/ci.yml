@@ -106,6 +106,10 @@ jobs:
       - name: Test · estimateur sur mesure
         run: npx tsx --test scripts/tests/custom-estimate.test.mjs
 
+      # A4 et P4 (Q5, Q9) : lastmod ne bouge qu'aux vraies modifications ; actualités > 90 j sans impression hors sitemap.
+      - name: Test · hygiène du sitemap (lastmod, actualités)
+        run: node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs
+
       # Règle de build Vercel (ignoreCommand) : aucune preview, pas de build pour
       # un changement que le build ne lit pas. Un faux `curl` y simule l'API GitHub.
       - name: Test · règle de build Vercel (ignoreCommand)

@@ -315,6 +315,8 @@ const SECTION_USAGE: Array<{ id: SectionType; consumers: string[] }> = [
   { id: 'pricing-tabs-showcase', consumers: ['src/pages/tarifs/marketing-digital.astro'] },
   // Refonte positionnement 2026-10 : registre tarifaire de /tarifs (remplace pricing-tabs-showcase sur la page).
   { id: 'engagement-ledger',     consumers: ['src/pages/tarifs.astro'] },
+  // H2 (2026-12) : estimateur sur mesure, posé en JSON sur /services/developpement-sur-mesure (consommateurs JSON indexés par gen-section-instances).
+  { id: 'project-estimator',     consumers: [] },
   // Études de cas du marché (2026-10) : cas tiers sourcés, contenu global src/data/market-cases.ts.
   { id: 'market-cases',          consumers: ['src/pages/cas-usages/index.astro'] },
   { id: 'prose-aside',           consumers: ['src/components/templates/AuthorPageTemplate.astro'] },
