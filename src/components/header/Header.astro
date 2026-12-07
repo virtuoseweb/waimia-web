@@ -192,7 +192,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                               <li>
                                 {sub.soon ? (
                                   <span class="mega-link is-soon">
-                                    <span class="arr" aria-hidden="true">→</span>
                                     <span class="t">{t(sub.label, lang)}</span>
                                     {sub.badge && <span class="flag">{t(sub.badge, lang)}</span>}
                                   </span>
@@ -204,7 +203,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                                     href={lh(sub.href)}
                                     data-module-key={sub.href}
                                   >
-                                    <span class="arr" aria-hidden="true">→</span>
                                     <span class="t">{t(sub.label, lang)}</span>
                                     {sub.badge && <span class="flag">{t(sub.badge, lang)}</span>}
                                   </a>
@@ -248,7 +246,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                     if (!isSelectable(sys)) {
                       return (
                         <span class="mega-sys-opt is-soon">
-                          <span class="arr" aria-hidden="true">→</span>
                           <span class="t">{t(sys.label, lang)}</span>
                           {sys.badge && <span class="flag">{t(sys.badge, lang)}</span>}
                         </span>
@@ -264,7 +261,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                         aria-controls={groupId}
                         aria-current={isActive ? 'true' : undefined}
                       >
-                        <span class="arr" aria-hidden="true">→</span>
                         <span class="t">{t(sys.label, lang)}</span>
                         {sys.badge && <span class="flag">{t(sys.badge, lang)}</span>}
                         <span class="ind" aria-hidden="true">›</span>
@@ -277,7 +273,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                         aria-controls={groupId}
                         aria-current={isActive ? 'true' : undefined}
                       >
-                        <span class="arr" aria-hidden="true">→</span>
                         <span class="t">{t(sys.label, lang)}</span>
                         {sys.badge && <span class="flag">{t(sys.badge, lang)}</span>}
                         <span class="ind" aria-hidden="true">›</span>
@@ -317,13 +312,11 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                               <li>
                                 {sub.soon ? (
                                   <span class="mega-link is-soon">
-                                    <span class="arr" aria-hidden="true">→</span>
                                     <span class="t">{t(sub.label, lang)}</span>
                                     {sub.badge && <span class="flag">{t(sub.badge, lang)}</span>}
                                   </span>
                                 ) : (
                                   <a class="mega-link" href={lh(sub.href)}>
-                                    <span class="arr" aria-hidden="true">→</span>
                                     <span class="t">{t(sub.label, lang)}</span>
                                     {sub.badge && <span class="flag">{t(sub.badge, lang)}</span>}
                                   </a>
@@ -357,7 +350,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                 <li>
                   {sub.soon ? (
                     <span class="mega-link is-soon">
-                      {isNeed && <span class="arr" aria-hidden="true">→</span>}
                       <span class="t">{t(sub.label, lang)}</span>
                       {sub.badge && <span class="flag">{t(sub.badge, lang)}</span>}
                       {!isNeed && sub.description && <span class="sub">{t(sub.description, lang)}</span>}
@@ -365,7 +357,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
                     </span>
                   ) : (
                     <a class="mega-link" href={lh(sub.href)}>
-                      {isNeed && <span class="arr" aria-hidden="true">→</span>}
                       <span class="t">{t(sub.label, lang)}</span>
                       {sub.badge && <span class="flag">{t(sub.badge, lang)}</span>}
                       {!isNeed && sub.description && <span class="sub">{t(sub.description, lang)}</span>}
@@ -1158,12 +1149,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
     color: var(--accent-text);
   }
   .mega-sys-opt .t { flex: 1; }
-  .mega-sys-opt .arr {
-    flex: none;
-    color: var(--accent-text);
-    font-size: var(--text-small);
-  }
-  .mega-sys-opt.is-soon .arr { color: var(--muted); }
   /* Chevron indicateur : discret, révélé sur hover/actif. */
   .mega-sys-opt .ind {
     flex: none;
@@ -1361,9 +1346,6 @@ const isCurrentSection = (parentHref?: string, matchPrefixes?: string[]) => {
   /* Module actif (col 2) : léger fond + accent, comme le sélecteur système. */
   .mega-link--module.is-active {
     color: var(--accent-text);
-  }
-  .mega-link--module.is-active .arr {
-    opacity: 1;
   }
 
   /* Featured : le stack occupe le slot featured (320px) ; une variante visible.

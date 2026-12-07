@@ -26,7 +26,7 @@ const ctaSub = isFr ? (data.cta_sub_fr ?? '') : (data.cta_sub_en ?? data.cta_sub
 const ctaPrimary = data.cta_primary;
 const ctaSecondary = data.cta_secondary;
 const kpis = data.kpis.map((k) => ({ num: k.num, cap: isFr ? k.cap_fr : k.cap_en }));
-const resultsLabel = isFr ? '§ 02 · Résultats' : '§ 02 · Results';
+const resultsLabel = isFr ? '02 · Résultats' : '02 · Results';
 ---
 <section class="z4" data-bg={isInk ? 'ink' : undefined}>
   <div class:list={['signature-grid', { 'on-dark': isInk }]}></div>

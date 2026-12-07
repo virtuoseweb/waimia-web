@@ -9,6 +9,8 @@ export const prerender = true;
 // src/lib/resources-hub.ts.
 import Base from '../../layouts/Base.astro';
 import ResourcesHub from '../../components/ui/organisms/ResourcesHub.astro';
+import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
+import { aLaUne } from '../../data/a-la-une';
 import { SITE } from '../../site.config';
 import { buildCollectionPage } from '../../lib/seo/schema-builder';
 import { getResourceItems } from '../../lib/resources-hub';
@@ -32,4 +34,6 @@ const collectionLd = buildCollectionPage(
   jsonLd={collectionLd}
 >
   <ResourcesHub items={items} />
+  {/* À la une · related-links CATALOGUE, même donnée que la home (src/data/a-la-une.ts) */}
+  <SectionsRenderer sections={[aLaUne]} lang={lang} />
 </Base>

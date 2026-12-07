@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « Préparer les exports de son ERP pour un assistant IA » :
+       à gauche, une immense armoire à tiroirs (l'ERP) ; un tiroir ouvert laisse partir,
+       la nuit, une file de feuilles toutes identiques, suspendues à un fil comme du linge,
+       jusqu'à une table où une petite silhouette en pose deux côte à côte pour les
+       comparer. Un croissant de lune : l'export programmé tourne pendant la nuit.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-92" r="8" fill="{{subject}}"/>
+      <path d="M-10 -82 Q0 -86 10 -82 L11 -48 L-11 -48 Z" fill="{{subject}}"/>
+      <path d="M-3 -82 L0 -74 L3 -82 Z" fill="{{light}}"/>
+      <rect x="-9" y="-49" width="7" height="47" fill="{{subject}}"/>
+      <rect x="2" y="-49" width="7" height="47" fill="{{subject}}"/>
+      <path d="M-11 -3 L-1 -3 L-1 0 L-11 0 Z M1 -3 L11 -3 L11 0 L1 0 Z" fill="{{subject}}"/>
+    </g>
+    <g id="sheet">
+      <rect x="-22" y="0" width="44" height="58" fill="{{light}}"/>
+      <path d="M-14 14 L14 14 M-14 24 L14 24 M-14 34 L14 34 M-14 44 L6 44" stroke="{{deep}}" stroke-width="3"/>
+      <rect x="-4" y="-6" width="8" height="10" fill="{{shadow}}"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <!-- Croissant de lune -->
+  <circle cx="1240" cy="110" r="46" fill="{{light}}"/>
+  <circle cx="1262" cy="96" r="42" fill="{{field}}"/>
+
+  <!-- Sol, horizon bas -->
+  <rect y="520" width="1456" height="104" fill="{{ground}}"/>
+  <rect y="514" width="1456" height="8" fill="{{deep}}"/>
+
+  <!-- La grande armoire à tiroirs -->
+  <rect x="150" y="110" width="300" height="404" fill="{{shape}}"/>
+  <rect x="140" y="98" width="320" height="16" fill="{{shadow}}"/>
+  <g fill="none" stroke="{{deep}}" stroke-width="6">
+    <rect x="172" y="132" width="256" height="60"/>
+    <rect x="172" y="208" width="256" height="60"/>
+    <rect x="172" y="360" width="256" height="60"/>
+    <rect x="172" y="436" width="256" height="60"/>
+  </g>
+  <g fill="{{shadow}}">
+    <rect x="284" y="156" width="32" height="10"/>
+    <rect x="284" y="232" width="32" height="10"/>
+    <rect x="284" y="384" width="32" height="10"/>
+    <rect x="284" y="460" width="32" height="10"/>
+  </g>
+  <!-- le tiroir ouvert -->
+  <rect x="172" y="284" width="256" height="60" fill="{{shadow}}"/>
+  <path d="M428 284 L520 300 L520 360 L428 344 Z" fill="{{deep}}"/>
+  <path d="M428 284 L520 300 L520 312 L428 296 Z" fill="{{soft}}"/>
+
+  <!-- Le fil tendu, du tiroir à la table -->
+  <path d="M516 306 L1150 330" stroke="{{shadow}}" stroke-width="4"/>
+  <rect x="1146" y="320" width="10" height="196" fill="{{shadow}}"/>
+
+  <!-- Les feuilles identiques suspendues -->
+  <use href="#sheet" transform="translate(590 314)"/>
+  <use href="#sheet" transform="translate(680 317)"/>
+  <use href="#sheet" transform="translate(770 321)"/>
+  <use href="#sheet" transform="translate(860 324)"/>
+  <use href="#sheet" transform="translate(950 327)"/>
+
+  <!-- La table de contrôle -->
+  <rect x="1000" y="440" width="270" height="12" fill="{{shadow}}"/>
+  <rect x="1012" y="452" width="10" height="64" fill="{{shadow}}"/>
+  <rect x="1248" y="452" width="10" height="64" fill="{{shadow}}"/>
+  <!-- deux feuilles posées côte à côte -->
+  <rect x="1150" y="424" width="44" height="16" fill="{{light}}"/>
+  <rect x="1202" y="424" width="44" height="16" fill="{{detail}}"/>
+  <!-- la silhouette qui compare, penchée -->
+  <circle cx="1112" cy="352" r="8" fill="{{subject}}"/>
+  <path d="M1100 362 Q1112 358 1124 364 L1130 440 L1098 440 Z" fill="{{subject}}"/>
+  <path d="M1122 380 L1166 418" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+  <rect x="1101" y="438" width="8" height="78" fill="{{subject}}"/>
+  <rect x="1116" y="438" width="8" height="78" fill="{{subject}}"/>
+
+  <!-- Une petite silhouette au pied de l'armoire, pour l'échelle -->
+  <use href="#man" transform="translate(500 514) scale(0.9)"/>
+
+  <!-- Ombre au sol -->
+  <path d="M150 524 L470 524 L520 548 L200 548 Z" fill="{{deep}}" opacity="0.35"/>
+</svg>

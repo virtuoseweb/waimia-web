@@ -1,12 +1,12 @@
 {
   "title_fr": "Formation Claude et agents IA en entreprise · Waimia",
-  "seoTitle_fr": "Formation Claude en entreprise : dès {{prix.formation.f1}} € HT par session",
+  "seoTitle_fr": "Formation Claude en entreprise : {{prix.formation.f1.heures}} h ou {{prix.formation.f2.heures}} h, en équipe",
   "title_en": "Claude and AI agents training for companies · Waimia",
-  "description_fr": "Formation Claude en entreprise, trois niveaux : de l'application à Claude Platform et Claude Code, sur vos projets. {{prix.formation.f1.heures}} ou {{prix.formation.f2.heures}} h, prix par session. Via Akigora.",
+  "description_fr": "Formation Claude pour équipes : consignes, projets, skills, règles d'usage. {{prix.formation.f1.heures}} h à {{prix.formation.f1}} € HT ou {{prix.formation.f2.heures}} h à {{prix.formation.f2}} € HT par session, en intra, sur vos cas.",
   "description_en": "In-company Claude training, three levels: from the app to Claude Platform and Claude Code, on your projects. {{prix.formation.f1.heures}} or {{prix.formation.f2.heures}} hours, priced per session. Via Akigora.",
   "slug": "claude",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-06",
   "tags": [
     "formation-claude",
     "formation-claude-code",
@@ -120,6 +120,10 @@
       "lede_fr": "Une licence que personne n'a apprise finit en correcteur d'e-mails. La formation Claude suit trois niveaux, du premier usage au développement : vos équipes confient de vraies tâches à Claude, le branchent à leurs outils et savent où s'arrêter, et les profils techniques construisent avec Claude Platform ou avec Claude Code.",
       "lede_en": "Three levels, from first use to development. Your teams learn to hand real tasks to Claude, connect it to their tools and know where to stop. Technical profiles build with Claude Platform or Claude Code. A licence nobody was taught to use ends up as an email proofreader: that is the hidden cost of a rollout.",
       "badges": [
+        {
+          "label_fr": "Finançable selon votre OPCO",
+          "label_en": "Fundable depending on your OPCO"
+        },
         {
           "label_fr": "Intra-entreprise",
           "label_en": "In-company"
@@ -903,8 +907,8 @@
       "kicker_en": "§ Training",
       "h2_fr": "Le programme se monte sur vos tâches.",
       "h2_en": "The programme is built on your tasks.",
-      "subtitle_fr": "45 minutes, gratuites : on repère les tâches à confier à Claude, le niveau de départ de l'équipe, et on vous dit si une formation est utile.",
-      "subtitle_en": "45 minutes, free: we spot the tasks to hand to Claude and the team's starting level, and tell you whether training is useful.",
+      "subtitle_fr": "45 minutes, gratuites : on repère les tâches à confier à Claude, le niveau de départ de l'équipe, et on vous dit si une formation est utile. Finançable selon votre OPCO : la formation passe par Akigora, certifié Qualiopi, et on vérifie la prise en charge avec vous au cadrage.",
+      "subtitle_en": "45 minutes, free: we spot the tasks to hand to Claude and the team's starting level, and tell you whether training is useful. Fundable depending on your OPCO: the training goes through Akigora, Qualiopi-certified, and we check funding with you at scoping.",
       "buttons": [
         {
           "label_fr": "Recevoir un programme sur mes tâches et un devis",

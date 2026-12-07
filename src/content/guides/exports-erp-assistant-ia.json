@@ -1,0 +1,471 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Exports ERP pour un assistant IA : lesquels programmer, sous quel format, où les déposer",
+  "title_en": "ERP exports for an AI assistant: which to schedule, in what format, where to drop them",
+  "seoTitle_fr": "Exports ERP pour l'IA : lesquels, quel format, où",
+  "seoTitle_en": "ERP exports for AI: which ones, format, where",
+  "description_fr": "Quels exports ERP donner à Claude ou ChatGPT sans connecteur : sept fichiers, leurs colonnes et clés, le format, le dossier et le contrôle des jointures.",
+  "description_en": "Which ERP exports to give Claude or ChatGPT without a connector: seven files, their columns and keys, format, folder and the join check.",
+  "slug": "exports-erp-assistant-ia",
+  "publishedAt": "2026-11-29T00:00:00.000Z",
+  "updatedAt": "2026-11-29",
+  "category": "donnees",
+  "tags": [
+    "erp",
+    "export",
+    "donnees",
+    "claude",
+    "chatgpt",
+    "industrie",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "Anthropic, README du plugin Claude for Manufacturing (GitHub), lu le 29 novembre 2026",
+      "url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, compétence data-consolidate du plugin Claude for Manufacturing (GitHub), lu le 29 novembre 2026",
+      "url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/SKILL.md",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, clés de jointure et échelle de normalisation de data-consolidate (GitHub), lu le 29 novembre 2026",
+      "url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/join-keys.md",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, les huit classes d'écarts de data-consolidate (GitHub), lu le 29 novembre 2026",
+      "url": "https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/mismatch-classes.md",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, contrats d'échange du plugin Claude for Manufacturing (GitHub), lu le 29 novembre 2026",
+      "url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-for-manufacturing/shared/contracts",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, aide de Claude, « Upload files to Claude », lu le 29 novembre 2026",
+      "url": "https://support.claude.com/en/articles/8241126-upload-files-to-claude",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, aide de Claude, « Connect to Microsoft 365 », lu le 29 novembre 2026",
+      "url": "https://support.claude.com/en/articles/15183774-connect-to-microsoft-365",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, aide de Claude, « Microsoft 365 connector security guide », lu le 29 novembre 2026",
+      "url": "https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Uploading files and audio to ChatGPT », lu le 29 novembre 2026",
+      "url": "https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Data analysis with ChatGPT », lu le 29 novembre 2026",
+      "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+      "type": "enterprise"
+    },
+    {
+      "name": "Microsoft, aide d'Excel, « Conserver les zéros non significatifs et les grands nombres », lu le 29 novembre 2026",
+      "url": "https://support.microsoft.com/fr-fr/Excel/keeping-leading-zeros-and-large-numbers",
+      "type": "enterprise"
+    },
+    {
+      "name": "Microsoft, aide d'Excel, « Définir des conversions automatiques de données », lu le 29 novembre 2026",
+      "url": "https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Odoo, documentation 17.0, « Exporter et importer des données », lu le 29 novembre 2026",
+      "url": "https://www.odoo.com/documentation/17.0/fr/applications/essentials/export_import_data.html",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "CSV ou Excel : quel format d'export pour ChatGPT ou Claude ?",
+      "a": "Les deux sont lus. Le CSV en UTF-8 reste le plus sûr pour un export programmé : une seule table, pas de mise en forme, pas de conversion automatique tant qu'on ne l'ouvre pas dans Excel. Claude n'accepte les fichiers XLSX que si l'exécution de code est activée sur le compte, selon son aide. Gardez l'XLSX pour un fichier qu'une personne remplit à la main, comme une gamme tenue dans un tableur."
+    },
+    {
+      "q": "Faut-il un connecteur ERP pour utiliser l'IA en PME ?",
+      "a": "Non. Anthropic écrit que onze des douze compétences simples de son plugin Claude for Manufacturing fonctionnent sans connecteur, sur un dossier de CSV, et présente les exports programmés comme la voie prévue. Un connecteur rend la donnée plus fraîche ; il devient nécessaire quand la question demande l'état à la minute."
+    },
+    {
+      "q": "À quelle fréquence exporter les données de l'ERP ?",
+      "a": "Chaque nuit pour ce qui bouge chaque jour (commandes, ordres de fabrication, production, stocks), après la dernière équipe. Chaque semaine, et après chaque modification, pour les référentiels (articles, gammes). L'heure compte autant que la fréquence : deux exports qui ne couvrent pas la même période créent de faux écarts."
+    },
+    {
+      "q": "Pourquoi l'IA trouve des écarts entre mes fichiers ERP ?",
+      "a": "Le plus souvent parce que les exports ne couvrent pas la même période, ensuite parce qu'une clé ne s'écrit pas pareil des deux côtés : préfixe, tiret, zéros supprimés par Excel, révision accolée au code. Les vrais orphelins et les doublons viennent après. Demandez à l'assistant de classer les écarts par cause avant toute correction."
+    },
+    {
+      "q": "Quelle taille de fichier ChatGPT et Claude acceptent-ils ?",
+      "a": "ChatGPT limite un CSV ou un classeur à environ 50 Mo selon la taille des lignes, et un projet Business ou Enterprise à 40 fichiers. Claude accepte 500 Mo par fichier dans une conversation, 20 fichiers au plus, et 30 Mo par fichier dans un projet, dont le contenu doit tenir dans le contexte. Pour un projet, déposez la période utile plutôt que l'historique complet."
+    },
+    {
+      "q": "Où déposer les exports pour que l'assistant les lise ?",
+      "a": "Dans un dossier que l'outil sait lire : SharePoint ou OneDrive avec le connecteur Microsoft 365 de Claude, Google Drive, OneDrive ou SharePoint pour ChatGPT quand l'espace a activé ces applications, ou directement dans un projet. Avec un connecteur, l'assistant voit tout ce que voit la personne connectée : un site dédié aux exports, réservé au pilote, limite les erreurs de fichier."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "CSV or Excel: which export format for ChatGPT or Claude?",
+      "a": "Both are read. UTF-8 CSV remains the safest for a scheduled export: one table, no formatting, no automatic conversion as long as nobody opens it in Excel. Claude only accepts XLSX files when code execution is enabled on the account, according to its help page. Keep XLSX for a file a person fills in by hand, such as a routing kept in a spreadsheet."
+    },
+    {
+      "q": "Do you need an ERP connector to use AI in an SMB?",
+      "a": "No. Anthropic writes that eleven of the twelve atomic skills of its Claude for Manufacturing plugin work with no connector, on a folder of CSVs, and presents scheduled exports as the designed path. A connector makes data fresher; it becomes necessary when the question needs the state to the minute."
+    },
+    {
+      "q": "How often should you export ERP data?",
+      "a": "Nightly for what moves every day (orders, work orders, output, stock), after the last shift. Weekly, and after every change, for master data (items, routings). The time matters as much as the frequency: two exports that do not cover the same period create false mismatches."
+    },
+    {
+      "q": "Why does the AI find mismatches between my ERP files?",
+      "a": "Most often because the exports do not cover the same period, then because a key is not written the same way on both sides: prefix, hyphen, zeros stripped by Excel, revision attached to the code. Real orphans and duplicates come after. Ask the assistant to sort mismatches by cause before any fix."
+    },
+    {
+      "q": "What file size do ChatGPT and Claude accept?",
+      "a": "ChatGPT limits a CSV or spreadsheet to about 50 MB depending on row size, and a Business or Enterprise project to 40 files. Claude accepts 500 MB per file in a chat, up to 20 files, and 30 MB per file in a project, whose content must fit in the context. For a project, drop the useful period rather than the full history."
+    },
+    {
+      "q": "Where should exports go so the assistant can read them?",
+      "a": "In a folder the tool can read: SharePoint or OneDrive with Claude's Microsoft 365 connector, Google Drive, OneDrive or SharePoint for ChatGPT when the workspace has enabled those apps, or directly in a project. With a connector, the assistant sees everything the signed-in person sees: a site dedicated to exports, limited to the pilot, reduces wrong-file errors."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Données et IA",
+      "kicker_en": "§ Guide · Data and AI",
+      "h1_fr": "Exports ERP pour un assistant IA : <i class=\"acc\">lesquels, sous quel format, où les déposer</i>",
+      "h1_en": "ERP exports for an AI assistant: <i class=\"acc\">which ones, in what format, where to drop them</i>",
+      "lede_fr": "Sans connecteur entre votre ERP et Claude ou ChatGPT, l'assistant travaille sur des fichiers exportés. La qualité de ses réponses dépend alors de quatre choix : quels exports, quelles colonnes, quel rythme, quel dossier. Voici les miens, avec le contrôle des jointures à faire avant de croire un chiffre.",
+      "lede_en": "With no connector between your ERP and Claude or ChatGPT, the assistant works on exported files. The quality of its answers then depends on four choices: which exports, which columns, how often, which folder. Here are mine, with the join check to run before trusting a figure.",
+      "badges": [
+        {
+          "label_fr": "Mis à jour le 29 novembre 2026",
+          "label_en": "Updated on 29 November 2026"
+        },
+        {
+          "label_fr": "D'après la documentation d'Anthropic, d'OpenAI et de Microsoft",
+          "label_en": "From Anthropic, OpenAI and Microsoft documentation"
+        },
+        {
+          "label_fr": "Procédure pour PME",
+          "label_en": "SMB procedure"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir le plugin Claude for Manufacturing",
+        "label_en": "See the Claude for Manufacturing plugin",
+        "href": "/blog/claude-for-manufacturing-pme",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/exports-erp-tiroirs-paper.webp",
+        "alt_fr": "Une grande armoire bleue à tiroirs ; d'un tiroir ouvert part un fil de feuilles identiques vers une table de contrôle",
+        "alt_en": "A tall blue filing cabinet; from an open drawer, a line of identical sheets runs to an inspection table",
+        "side": "right"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "29 novembre 2026",
+      "updatedDate": "29 novembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "question_fr": "Quels exports de son ERP donner à un assistant IA ?",
+      "question_en": "Which ERP exports should you give an AI assistant?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Un export ERP pour un assistant IA est un fichier CSV ou XLSX que l'ERP produit à heure fixe, avec toujours les mêmes colonnes, dans un dossier que l'assistant sait lire (SharePoint, OneDrive, Google Drive ou un projet). Le socle d'une PME industrielle tient en sept exports (articles, commandes clients ouvertes, ordres de fabrication, production réalisée, achats et réceptions, stocks, gammes) ; on commence par les deux ou trois qu'exige une question précise. Ils doivent partager les mêmes clés (code article, numéro d'ordre de fabrication, numéro de commande, lot, fournisseur), écrites comme du texte. Anthropic présente ces exports programmés comme la voie prévue de son plugin Claude for Manufacturing.",
+      "answer_en": "An ERP export for an AI assistant is a CSV or XLSX file the ERP produces at a fixed time, always with the same columns, in a folder the assistant can read (SharePoint, OneDrive, Google Drive or a project). The base of an industrial SMB is seven exports (items, open sales orders, work orders, actual output, purchases and receipts, stock, routings); you start with the two or three a specific question needs. They must share the same keys (part number, work order number, sales order number, lot, supplier), written as text. Anthropic presents these scheduled exports as the designed path of its Claude for Manufacturing plugin."
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Les exports à programmer",
+      "kicker_en": "§ The exports to schedule",
+      "heading_fr": "Les sept exports qui couvrent l'essentiel d'une PME industrielle",
+      "heading_en": "The seven exports that cover most of an industrial SMB",
+      "caption_fr": "Liste des entrées tirée de la compétence data-consolidate du plugin Claude for Manufacturing d'Anthropic ; colonnes et rythmes : recommandation de Waimia, à adapter à votre ERP. Une PME de négoce ou de services garde les lignes articles, commandes, achats et stocks.",
+      "caption_en": "List of inputs taken from the data-consolidate skill of Anthropic's Claude for Manufacturing plugin; columns and cadences: Waimia's recommendation, to adapt to your ERP. A trading or services SMB keeps the items, orders, purchases and stock rows.",
+      "columns_fr": [
+        "Export",
+        "Colonnes indispensables",
+        "Clé qui le relie aux autres",
+        "Rythme conseillé",
+        "Il répond à"
+      ],
+      "columns_en": [
+        "Export",
+        "Must-have columns",
+        "Key that links it to the others",
+        "Suggested cadence",
+        "It answers"
+      ],
+      "rows_fr": [
+        [
+          "Articles (référentiel)",
+          "Code article, libellé, révision, unité, famille, statut actif",
+          "Code article, source de vérité de toutes les autres",
+          "Chaque semaine, et après chaque création d'article",
+          "« De quelle pièce parle-t-on ? »"
+        ],
+        [
+          "Commandes clients ouvertes",
+          "Numéro de commande, ligne, code article, quantité, unité, date promise, client",
+          "Numéro de commande, code article",
+          "Chaque nuit",
+          "Retards, charge, priorités du jour"
+        ],
+        [
+          "Ordres de fabrication",
+          "Numéro d'OF, code article, quantité prévue, statut, dates de début et de fin",
+          "Numéro d'OF, code article, numéro de commande",
+          "Chaque nuit",
+          "Ce qui est lancé, ce qui est en retard"
+        ],
+        [
+          "Production réalisée",
+          "Numéro d'OF, poste ou équipe, journée de production, quantité bonne, rebut avec motif",
+          "Numéro d'OF",
+          "Chaque nuit, après la dernière équipe",
+          "Le rapport du matin, le rendement"
+        ],
+        [
+          "Achats et réceptions",
+          "Numéro de commande fournisseur, code fournisseur, code article, prix, devise, date de réception, lot",
+          "Code fournisseur, code article, lot",
+          "Chaque nuit",
+          "Prix réellement payés, retards fournisseurs"
+        ],
+        [
+          "Stocks",
+          "Code article, emplacement, quantité, unité, date et heure de l'état",
+          "Code article",
+          "Chaque nuit, à heure fixe",
+          "Ruptures, couverture"
+        ],
+        [
+          "Gammes (si vous chiffrez des devis)",
+          "Code article, révision, numéro d'opération, poste de charge, temps de réglage, temps unitaire, unité de temps",
+          "Code article et révision",
+          "Après chaque modification",
+          "Le chiffrage d'un devis"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Items (master)",
+          "Part number, description, revision, unit, family, active status",
+          "Part number, source of truth for all the others",
+          "Weekly, and after each new item",
+          "\"Which part are we talking about?\""
+        ],
+        [
+          "Open sales orders",
+          "Order number, line, part number, quantity, unit, promised date, customer",
+          "Order number, part number",
+          "Nightly",
+          "Late orders, load, today's priorities"
+        ],
+        [
+          "Production work orders",
+          "Work order number, part number, planned quantity, status, start and end dates",
+          "Work order number, part number, sales order number",
+          "Nightly",
+          "What is released, what is late"
+        ],
+        [
+          "Actual output",
+          "Work order number, station or shift, production day, good quantity, scrap with reason",
+          "Work order number",
+          "Nightly, after the last shift",
+          "The morning report, efficiency"
+        ],
+        [
+          "Purchases and receipts",
+          "Purchase order number, supplier code, part number, price, currency, receipt date, lot",
+          "Supplier code, part number, lot",
+          "Nightly",
+          "Prices actually paid, supplier delays"
+        ],
+        [
+          "Stock",
+          "Part number, location, quantity, unit, snapshot date and time",
+          "Part number",
+          "Nightly, at a fixed time",
+          "Shortages, coverage"
+        ],
+        [
+          "Routings (if you quote)",
+          "Part number, revision, operation number, work centre, setup time, run time per unit, time unit",
+          "Part number and revision",
+          "After every change",
+          "Pricing a quote"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"format\">Le format : sept règles qui évitent les jointures fausses</h2>\n<p>L'<a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI sur l'analyse de données</a> demande des en-têtes explicites sur la première ligne, une ligne par enregistrement, et aucun tableau multiple, ligne vide ou colonne vide qui coupe les données. Le <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">README du plugin Claude for Manufacturing</a> indique que onze de ses douze compétences simples tournent sur un dossier de CSV, et sa documentation fixe ce qu'un fichier doit porter pour être joint aux autres. Les sept règles qui suivent en découlent.</p>\n<ol>\n<li><strong>Un fichier, un sujet.</strong> Pas de totaux, de sous-totaux ni de cellules fusionnées. Un état imprimable de l'ERP n'est pas un export : demandez la liste brute.</li>\n<li><strong>Les identifiants en texte.</strong> Excel supprime les zéros non significatifs à l'ouverture d'un CSV (00123 devient 123) et tronque les nombres de plus de 15 chiffres, selon l'<a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Microsoft sur les conversions automatiques</a>. N'ouvrez jamais un export dans Excel avant de le déposer, et si quelqu'un doit le retravailler, qu'il l'importe par Power Query en forçant les colonnes de codes en texte, comme l'<a href=\"https://support.microsoft.com/fr-fr/Excel/keeping-leading-zeros-and-large-numbers\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'Excel</a> le décrit. La perte des zéros est une des huit classes d'écarts que le plugin d'Anthropic sait reconnaître.</li>\n<li><strong>Une unité par colonne de quantité, une devise par montant.</strong> Le plugin refuse d'additionner une quantité exprimée en pièces et une autre en cartons de douze ; une colonne « unité » évite qu'il bloque.</li>\n<li><strong>L'unité de temps dans l'en-tête.</strong> « temps_reglage_h », « temps_unitaire_min » : la <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/join-keys.md\" rel=\"noopener noreferrer\" target=\"_blank\">documentation des clés de jointure</a> rappelle que 0,12 est un temps plausible en heures comme en minutes, et que l'unité ne se devine pas à la taille du nombre.</li>\n<li><strong>Des dates complètes, avec le fuseau.</strong> AAAA-MM-JJ, l'heure quand elle compte, et le fuseau de l'ERP noté dans le fichier de description. Les <a href=\"https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-for-manufacturing/shared/contracts\" rel=\"noopener noreferrer\" target=\"_blank\">contrats d'échange du plugin</a> n'acceptent aucune date sans fuseau.</li>\n<li><strong>Le signe des quantités expliqué.</strong> Certains ERP écrivent en négatif les quantités qui sortent du stock ; NetSuite le fait sur les lignes de commande, Infor M3 non, d'après la même documentation. Notez la convention de votre ERP.</li>\n<li><strong>L'encodage et les séparateurs déclarés.</strong> UTF-8, et le séparateur de colonnes et de décimales écrit dans le fichier de description. Un export français avec point-virgule et virgule décimale se lit très bien, à condition que ce soit dit.</li>\n</ol>",
+      "html_en": "<h2 id=\"format\">Format: seven rules that prevent false joins</h2>\n<p><a href=\"https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's data analysis help page</a> asks for descriptive headers on the first row, one row per record, and no multiple tables, empty rows or empty columns splitting the data. The <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">Claude for Manufacturing plugin README</a> states that eleven of its twelve atomic skills run on a folder of CSVs, and its documentation sets what a file must carry to be joined to the others. The seven rules below follow from it.</p>\n<ol>\n<li><strong>One file, one subject.</strong> No totals, subtotals or merged cells. A printable ERP report is not an export: ask for the raw list.</li>\n<li><strong>Identifiers as text.</strong> Excel strips leading zeros when it opens a CSV (00123 becomes 123) and truncates numbers longer than 15 digits, according to <a href=\"https://support.microsoft.com/fr-fr/Excel/set-automatic-data-conversions\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft's help on automatic data conversions</a>. Never open an export in Excel before dropping it, and if someone has to rework it, they should import it through Power Query with code columns forced to text, as <a href=\"https://support.microsoft.com/fr-fr/Excel/keeping-leading-zeros-and-large-numbers\" rel=\"noopener noreferrer\" target=\"_blank\">Excel's help</a> describes. Lost zeros are one of the eight mismatch classes Anthropic's plugin recognises.</li>\n<li><strong>One unit per quantity column, one currency per amount.</strong> The plugin refuses to add a quantity in pieces to one in boxes of twelve; a \"unit\" column keeps it from stopping.</li>\n<li><strong>The time unit in the header.</strong> \"setup_h\", \"run_min_per_unit\": the <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/join-keys.md\" rel=\"noopener noreferrer\" target=\"_blank\">join key documentation</a> points out that 0.12 is a plausible time in hours and in minutes, and that the unit cannot be guessed from the size of the number.</li>\n<li><strong>Full dates, with the time zone.</strong> YYYY-MM-DD, the time when it matters, and the ERP's time zone written in the description file. The plugin's <a href=\"https://github.com/anthropics/claude-plugins-official/tree/main/plugins/claude-for-manufacturing/shared/contracts\" rel=\"noopener noreferrer\" target=\"_blank\">handoff contracts</a> accept no date without a zone.</li>\n<li><strong>The sign of quantities explained.</strong> Some ERPs write quantities leaving stock as negative; NetSuite does on order lines, Infor M3 does not, according to the same documentation. Write down your ERP's convention.</li>\n<li><strong>Encoding and separators declared.</strong> UTF-8, and the column and decimal separators written in the description file. A French export with semicolons and decimal commas reads fine, as long as it is stated.</li>\n</ol>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"depot\">Le nom et le dossier : ce que l'assistant verra vraiment</h2>\n<p>Je range chaque logiciel source dans son dossier, et j'y garde deux choses : le fichier courant, toujours au même nom (<code>erp_ordres-fabrication.csv</code>), remplacé chaque nuit, et une copie datée dans un sous-dossier d'archives (<code>erp_ordres-fabrication_2026-11-28.csv</code>). Le nom fixe sert aux consignes et aux tâches programmées ; les copies datées servent quand on veut comparer deux semaines. La compétence data-consolidate fait d'ailleurs ce tri elle-même : devant un dossier de fichiers quotidiens, elle propose le dernier dépôt ou une plage de dates, et annonce la fraîcheur de chaque source avant toute jointure.</p>\n<p>Où déposer, selon l'outil :</p>\n<ul>\n<li><strong>Claude avec le connecteur Microsoft 365</strong> : Claude cherche dans les sites et bibliothèques SharePoint et dans OneDrive, avec les droits délégués de la personne connectée (<a href=\"https://support.claude.com/en/articles/15183774-connect-to-microsoft-365\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude sur Microsoft 365</a>). Il voit donc tout ce que cette personne voit. Un site SharePoint dédié aux exports, réservé aux personnes du pilote, évite qu'une recherche ramène le mauvais fichier. Un administrateur Entra peut aussi couper SharePoint, la messagerie ou OneDrive permission par permission (<a href=\"https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide\" rel=\"noopener noreferrer\" target=\"_blank\">guide de sécurité du connecteur</a>).</li>\n<li><strong>Claude sans connecteur</strong> : un projet accepte des fichiers de 30 Mo au plus, tant que leur contenu tient dans le contexte ; une conversation, 20 fichiers de 500 Mo au plus (<a href=\"https://support.claude.com/en/articles/8241126-upload-files-to-claude\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude sur les fichiers</a>). Un export de six mois d'ordres de fabrication dépasse vite ce que le projet garde utilement : déposez la période utile.</li>\n<li><strong>ChatGPT</strong> : un CSV ou un classeur est limité à environ 50 Mo selon la taille des lignes, et un projet Business ou Enterprise garde 40 fichiers au plus (<a href=\"https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI sur les fichiers</a>). Les fichiers peuvent aussi venir de Google Drive, OneDrive ou SharePoint quand l'espace a activé ces applications.</li>\n</ul>\n<p>Un fichier de description accompagne les exports : une ligne par colonne, avec son sens, son unité, la clé qu'elle porte et le logiciel qui fait foi. C'est lui que l'assistant lit en premier, et c'est lui qui répond à la question « qu'appelle-t-on une commande en retard ici ? ».</p>",
+      "html_en": "<h2 id=\"depot\">Name and folder: what the assistant will actually see</h2>\n<p>I give each source system its own folder and keep two things in it: the current file, always under the same name (<code>erp_work-orders.csv</code>), replaced every night, and a dated copy in an archive subfolder (<code>erp_work-orders_2026-11-28.csv</code>). The fixed name serves instructions and scheduled tasks; the dated copies serve when you want to compare two weeks. The data-consolidate skill does this sorting itself: faced with a folder of daily files, it offers the latest drop or a date range, and states each source's freshness before any join.</p>\n<p>Where to drop them, depending on the tool:</p>\n<ul>\n<li><strong>Claude with the Microsoft 365 connector</strong>: Claude searches SharePoint sites and libraries and OneDrive, with the delegated permissions of the signed-in person (<a href=\"https://support.claude.com/en/articles/15183774-connect-to-microsoft-365\" rel=\"noopener noreferrer\" target=\"_blank\">Claude's Microsoft 365 help page</a>). It sees everything that person sees. A SharePoint site dedicated to exports, limited to the pilot's members, keeps a search from returning the wrong file. An Entra administrator can also cut off SharePoint, mail or OneDrive permission by permission (<a href=\"https://support.claude.com/en/articles/12684923-microsoft-365-connector-security-guide\" rel=\"noopener noreferrer\" target=\"_blank\">connector security guide</a>).</li>\n<li><strong>Claude without a connector</strong>: a project accepts files of up to 30 MB, as long as their content fits in the context; a chat, up to 20 files of 500 MB (<a href=\"https://support.claude.com/en/articles/8241126-upload-files-to-claude\" rel=\"noopener noreferrer\" target=\"_blank\">Claude's file help page</a>). Six months of work orders quickly exceed what a project keeps usefully: drop the period you need.</li>\n<li><strong>ChatGPT</strong>: a CSV or spreadsheet is limited to about 50 MB depending on row size, and a Business or Enterprise project keeps up to 40 files (<a href=\"https://help.openai.com/en/articles/8555545-uploading-files-and-audio-to-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's file help page</a>). Files can also come from Google Drive, OneDrive or SharePoint when the workspace has enabled those apps.</li>\n</ul>\n<p>A description file comes with the exports: one line per column, with its meaning, its unit, the key it carries and the system that is authoritative. The assistant reads it first, and it answers the question \"what counts as a late order here?\".</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Méthode Waimia",
+      "kicker_en": "§ Waimia method",
+      "h2_fr": "Mettre en place les exports en cinq étapes",
+      "h2_en": "Setting up the exports in five steps",
+      "intro_fr": "Pour être accompagné : audit gratuit de 45 minutes, puis sprint de cadrage à {{prix.sprint}} € HT pour 10 heures et {{prix.horaire}} € HT de l'heure ensuite.",
+      "intro_en": "For support: a free 45-minute audit, then a scoping sprint at €{{prix.sprint}} excl. VAT for 10 hours and €{{prix.horaire}} excl. VAT per hour after that.",
+      "steps": [
+        {
+          "title_fr": "Une question d'abord",
+          "title_en": "A question first",
+          "body_fr": "Partez d'une question que quelqu'un se pose chaque semaine (« quels OF sont en retard et pourquoi ? »), pas de l'ERP entier. Elle désigne les deux ou trois exports utiles.",
+          "body_en": "Start from a question someone asks every week (\"which work orders are late, and why?\"), not from the whole ERP. It points to the two or three useful exports."
+        },
+        {
+          "title_fr": "Les colonnes et les clés",
+          "title_en": "Columns and keys",
+          "body_fr": "Pour chaque export, la liste des colonnes du tableau ci-dessus, et la clé qui le relie aux autres. Vérifiez que la clé s'écrit pareil des deux côtés : même préfixe, mêmes zéros, révision à part.",
+          "body_en": "For each export, the columns from the table above, and the key linking it to the others. Check that the key is written the same way on both sides: same prefix, same zeros, revision kept separate."
+        },
+        {
+          "title_fr": "L'export programmé",
+          "title_en": "The scheduled export",
+          "body_fr": "Faites programmer l'export par l'ERP ou son intégrateur, à heure fixe, après la dernière équipe. Selon la documentation d'Odoo, un modèle d'export enregistré garde la même liste de champs d'une fois sur l'autre ; un gros export se découpe en lots pour éviter le dépassement de délai.",
+          "body_en": "Have the ERP or its integrator schedule the export at a fixed time, after the last shift. According to Odoo's documentation, a saved export template keeps the same field list each time; a large export is split into batches to avoid timeouts."
+        },
+        {
+          "title_fr": "Le fichier de description",
+          "title_en": "The description file",
+          "body_fr": "Une ligne par colonne : sens, unité, clé, logiciel qui fait foi, convention de signe, fuseau horaire, séparateurs. Une demi-page suffit.",
+          "body_en": "One line per column: meaning, unit, key, authoritative system, sign convention, time zone, separators. Half a page is enough."
+        },
+        {
+          "title_fr": "Le contrôle des jointures",
+          "title_en": "The join check",
+          "body_fr": "Demandez à l'assistant, avant toute analyse, combien de lignes de chaque fichier ne trouvent pas de partenaire, classées par cause. Corrigez à la source, dans l'export, jamais dans la réponse.",
+          "body_en": "Before any analysis, ask the assistant how many rows in each file find no partner, sorted by cause. Fix it at the source, in the export, never in the answer."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"controle\">Vérifier les jointures avant de croire un chiffre</h2>\n<p>Une jointure est le rapprochement de deux fichiers sur une clé commune, par exemple le numéro d'ordre de fabrication. La <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/join-keys.md\" rel=\"noopener noreferrer\" target=\"_blank\">documentation d'Anthropic</a> prend l'exemple d'une même pièce écrite PN-4471-B dans l'ERP, 4471B dans l'export de production et 4471-B Rev 2 dans le contrôle qualité : aucune ne correspond telle quelle. La compétence data-consolidate applique alors une échelle de normalisation, dans cet ordre : espaces en trop, casse, ponctuation, zéros perdus, suffixe de révision. Les trois premiers échelons se proposent d'office ; les deux derniers changent le sens et demandent une validation.</p>\n<p>Les <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/mismatch-classes.md\" rel=\"noopener noreferrer\" target=\"_blank\">huit classes d'écarts</a> du plugin se ramènent à quatre vérifications, dans cet ordre :</p>\n<ol>\n<li><strong>La fenêtre de dates d'abord.</strong> Deux exports qui ne couvrent pas la même période fabriquent des écarts sur toutes les clés à la fois. D'après la documentation du plugin, elle explique la plupart des gros écarts.</li>\n<li><strong>La forme des clés ensuite</strong> : ponctuation, casse, zéros, révision.</li>\n<li><strong>Les vrais orphelins enfin</strong> : un OF déclaré en production qui n'existe pas dans l'ERP se règle avec l'atelier : aucune normalisation ne le fera apparaître.</li>\n<li><strong>Les doublons, jamais tranchés par l'outil.</strong> Le même OF deux fois avec deux quantités : le plugin montre les deux lignes et ne choisit pas, ni par la somme ni par la plus grande.</li>\n</ol>\n<p><strong>Exemple illustratif.</strong> L'export des ordres de fabrication part à 2 h et couvre jusqu'à minuit ; l'export de production de l'atelier part à 6 h et couvre la nuit jusqu'à 5 h. Le matin, les OF lancés après minuit apparaissent en production sans exister dans l'ERP : la fenêtre est décalée. On corrige l'heure de l'export, et le rapport se remet d'aplomb.</p>\n<p>Sans le plugin, avec ChatGPT ou Claude seul, la même consigne marche : « Avant de répondre, dis-moi pour chaque fichier la période couverte, puis le nombre de lignes sans correspondance par clé, classées entre fenêtre de dates, format de clé, orphelin et doublon. Ne corrige rien sans me demander. »</p>",
+      "html_en": "<h2 id=\"controle\">Check the joins before trusting a figure</h2>\n<p>A join matches two files on a shared key, such as the work order number. <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/join-keys.md\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's documentation</a> takes the example of one part written PN-4471-B in the ERP, 4471B in the production export and 4471-B Rev 2 in quality inspection: none matches as is. The data-consolidate skill then applies a normalisation ladder, in this order: stray whitespace, case, punctuation, lost zeros, revision suffix. The first three rungs are proposed automatically; the last two change meaning and need approval.</p>\n<p>The plugin's <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/skills/data-consolidate/reference/mismatch-classes.md\" rel=\"noopener noreferrer\" target=\"_blank\">eight mismatch classes</a> come down to four checks, in this order:</p>\n<ol>\n<li><strong>The date window first.</strong> Two exports that do not cover the same period create mismatches on every key at once. According to the plugin's documentation, it explains most large mismatch counts.</li>\n<li><strong>Key shape next</strong>: punctuation, case, zeros, revision.</li>\n<li><strong>Real orphans last</strong>: a work order reported in production that does not exist in the ERP is settled with the shop floor: no normalisation will make it appear.</li>\n<li><strong>Duplicates, never settled by the tool.</strong> The same work order twice with two quantities: the plugin shows both rows and picks neither, by sum or by the larger one.</li>\n</ol>\n<p><strong>Illustrative example.</strong> The work order export runs at 2 a.m. and covers up to midnight; the shop's production export runs at 6 a.m. and covers the night up to 5 a.m. In the morning, work orders released after midnight show up in production without existing in the ERP: the window is shifted. You fix the export time, and the report falls back into line.</p>\n<p>Without the plugin, with ChatGPT or Claude alone, the same instruction works: \"Before answering, tell me the period each file covers, then the number of rows without a match per key, sorted into date window, key format, orphan and duplicate. Do not fix anything without asking me.\"</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"quand\">Quand je ne passerais pas par des exports</h2>\n<ul>\n<li><strong>Un connecteur existe pour votre ERP</strong> : le plugin d'Anthropic en lit deux, Oracle NetSuite et Infor M3, et même avec Infor M3 les gammes passent encore par un export (<a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">README du plugin</a>). Le détail par logiciel est dans <a href=\"/blog/claude-for-manufacturing-pme\">Claude for Manufacturing en PME industrielle</a>.</li>\n<li><strong>La question demande la donnée à la minute</strong> : un stock pour servir un client au téléphone ne se lit pas dans l'export de la nuit. Là, c'est une intégration, avec un accès en lecture à l'ERP.</li>\n<li><strong>L'export contient des données personnelles qui ne servent pas la question</strong> : paie, absences, coordonnées de salariés. Retirez ces colonnes de l'export, n'y comptez pas sur la consigne. Les règles côté outil sont dans <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et le RGPD en PME</a>.</li>\n<li><strong>Personne n'est responsable des exports</strong> : un export qui casse sans que personne le voie donne un rapport faux le lendemain. Nommez quelqu'un, et faites écrire en tête de chaque réponse la date du fichier lu.</li>\n</ul>\n<p>Ce que ça demande chez vous : quelqu'un qui connaît l'ERP pour lister les colonnes et les clés, l'intégrateur de l'ERP pour programmer l'export si l'équipe ne sait pas le faire, et la personne qui pose la question pour tenir le fichier de description et relire les trois premiers rapports.</p>\n<p>Si votre ERP ne sait pas programmer un export, ou si les clés ne se ressemblent pas d'un logiciel à l'autre, c'est le travail de notre service <a href=\"/services/donnees-reporting\">données et reporting</a> ; le branchement de Claude sur vos outils relève de l'<a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>. Pour décider par où commencer, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> dure 45 minutes en visio, et l'industrie a sa page dédiée : <a href=\"/secteurs/industrie\">IA pour l'industrie</a>.</p>",
+      "html_en": "<h2 id=\"quand\">When I would not use exports</h2>\n<ul>\n<li><strong>A connector exists for your ERP</strong>: Anthropic's plugin reads two, Oracle NetSuite and Infor M3, and even with Infor M3 routings still come through an export (<a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">plugin README</a>). The detail by system is in <a href=\"/blog/claude-for-manufacturing-pme\">Claude for Manufacturing in an industrial SMB</a>.</li>\n<li><strong>The question needs data to the minute</strong>: stock for serving a customer on the phone cannot be read from last night's export. That calls for an integration with read access to the ERP.</li>\n<li><strong>The export holds personal data the question does not need</strong>: payroll, absences, employee contact details. Remove those columns from the export; do not rely on an instruction. The tool-side rules are in <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a>.</li>\n<li><strong>Nobody owns the exports</strong>: an export that breaks unnoticed gives a wrong report the next day. Name someone, and have every answer start with the date of the file it read.</li>\n</ul>\n<p>What it asks of your team: someone who knows the ERP to list columns and keys, the ERP's integrator to schedule the export if the team cannot, and the person asking the question to keep the description file and review the first three reports.</p>\n<p>If your ERP cannot schedule an export, or if keys look different from one system to the next, that is the work of our <a href=\"/services/donnees-reporting\">data and reporting service</a>; wiring Claude into your tools is <a href=\"/services/integration-claude\">Claude integration for companies</a>. To decide where to start, the <a href=\"/audit-ia-pme\">free AI audit</a> takes 45 minutes by video, and manufacturing has its own page: <a href=\"/secteurs/industrie\">AI for manufacturing</a>.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes sur les exports ERP pour l'IA",
+      "h2_en": "Frequently asked questions on ERP exports for AI",
+      "items": [
+        {
+          "q_fr": "CSV ou Excel : quel format d'export pour ChatGPT ou Claude ?",
+          "q_en": "CSV or Excel: which export format for ChatGPT or Claude?",
+          "a_fr": "Les deux sont lus. Le CSV en UTF-8 reste le plus sûr pour un export programmé : une seule table, pas de mise en forme, pas de conversion automatique tant qu'on ne l'ouvre pas dans Excel. Claude n'accepte les fichiers XLSX que si l'exécution de code est activée sur le compte, selon son aide. Gardez l'XLSX pour un fichier qu'une personne remplit à la main, comme une gamme tenue dans un tableur.",
+          "a_en": "Both are read. UTF-8 CSV remains the safest for a scheduled export: one table, no formatting, no automatic conversion as long as nobody opens it in Excel. Claude only accepts XLSX files when code execution is enabled on the account, according to its help page. Keep XLSX for a file a person fills in by hand, such as a routing kept in a spreadsheet."
+        },
+        {
+          "q_fr": "Faut-il un connecteur ERP pour utiliser l'IA en PME ?",
+          "q_en": "Do you need an ERP connector to use AI in an SMB?",
+          "a_fr": "Non. Anthropic écrit que onze des douze compétences simples de son plugin Claude for Manufacturing fonctionnent sans connecteur, sur un dossier de CSV, et présente les exports programmés comme la voie prévue. Un connecteur rend la donnée plus fraîche ; il devient nécessaire quand la question demande l'état à la minute.",
+          "a_en": "No. Anthropic writes that eleven of the twelve atomic skills of its Claude for Manufacturing plugin work with no connector, on a folder of CSVs, and presents scheduled exports as the designed path. A connector makes data fresher; it becomes necessary when the question needs the state to the minute."
+        },
+        {
+          "q_fr": "À quelle fréquence exporter les données de l'ERP ?",
+          "q_en": "How often should you export ERP data?",
+          "a_fr": "Chaque nuit pour ce qui bouge chaque jour (commandes, ordres de fabrication, production, stocks), après la dernière équipe. Chaque semaine, et après chaque modification, pour les référentiels (articles, gammes). L'heure compte autant que la fréquence : deux exports qui ne couvrent pas la même période créent de faux écarts.",
+          "a_en": "Nightly for what moves every day (orders, work orders, output, stock), after the last shift. Weekly, and after every change, for master data (items, routings). The time matters as much as the frequency: two exports that do not cover the same period create false mismatches."
+        },
+        {
+          "q_fr": "Pourquoi l'IA trouve des écarts entre mes fichiers ERP ?",
+          "q_en": "Why does the AI find mismatches between my ERP files?",
+          "a_fr": "Le plus souvent parce que les exports ne couvrent pas la même période, ensuite parce qu'une clé ne s'écrit pas pareil des deux côtés : préfixe, tiret, zéros supprimés par Excel, révision accolée au code. Les vrais orphelins et les doublons viennent après. Demandez à l'assistant de classer les écarts par cause avant toute correction.",
+          "a_en": "Most often because the exports do not cover the same period, then because a key is not written the same way on both sides: prefix, hyphen, zeros stripped by Excel, revision attached to the code. Real orphans and duplicates come after. Ask the assistant to sort mismatches by cause before any fix."
+        },
+        {
+          "q_fr": "Quelle taille de fichier ChatGPT et Claude acceptent-ils ?",
+          "q_en": "What file size do ChatGPT and Claude accept?",
+          "a_fr": "ChatGPT limite un CSV ou un classeur à environ 50 Mo selon la taille des lignes, et un projet Business ou Enterprise à 40 fichiers. Claude accepte 500 Mo par fichier dans une conversation, 20 fichiers au plus, et 30 Mo par fichier dans un projet, dont le contenu doit tenir dans le contexte. Pour un projet, déposez la période utile plutôt que l'historique complet.",
+          "a_en": "ChatGPT limits a CSV or spreadsheet to about 50 MB depending on row size, and a Business or Enterprise project to 40 files. Claude accepts 500 MB per file in a chat, up to 20 files, and 30 MB per file in a project, whose content must fit in the context. For a project, drop the useful period rather than the full history."
+        },
+        {
+          "q_fr": "Où déposer les exports pour que l'assistant les lise ?",
+          "q_en": "Where should exports go so the assistant can read them?",
+          "a_fr": "Dans un dossier que l'outil sait lire : SharePoint ou OneDrive avec le connecteur Microsoft 365 de Claude, Google Drive, OneDrive ou SharePoint pour ChatGPT quand l'espace a activé ces applications, ou directement dans un projet. Avec un connecteur, l'assistant voit tout ce que voit la personne connectée : un site dédié aux exports, réservé au pilote, limite les erreurs de fichier.",
+          "a_en": "In a folder the tool can read: SharePoint or OneDrive with Claude's Microsoft 365 connector, Google Drive, OneDrive or SharePoint for ChatGPT when the workspace has enabled those apps, or directly in a project. With a connector, the assistant sees everything the signed-in person sees: a site dedicated to exports, limited to the pilot, reduces wrong-file errors."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Données et IA",
+      "kicker_en": "§ Data and AI",
+      "h2_fr": "Faites se rejoindre vos exports avant le premier rapport.",
+      "h2_en": "Make your exports join up before the first report.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "Free 45-minute video audit. You leave with a written map and one or two ranked projects.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir le service données et reporting",
+          "label_en": "See the data and reporting service",
+          "href": "/services/donnees-reporting",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

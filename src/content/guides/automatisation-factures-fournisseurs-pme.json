@@ -2,13 +2,13 @@
   "$schema": "../../schemas/generated/guides.page.schema.json",
   "title_fr": "Automatisation des factures fournisseurs : ce qu'on délègue à l'IA, ce qu'on contrôle",
   "title_en": "Supplier invoice automation: what you delegate to AI, what you check",
-  "seoTitle_fr": "Automatisation des factures fournisseurs : étapes, contrôles",
+  "seoTitle_fr": "Automatisation des factures fournisseurs : méthode PME 2026",
   "seoTitle_en": "Supplier invoice automation: steps and controls",
-  "description_fr": "Ce qu'une IA fait sur une facture fournisseur : lecture, rapprochement, imputation, les contrôles à garder et le test à faire avant de signer un devis.",
-  "description_en": "Receipt, reading, matching, allocation: what an AI does on a supplier invoice, the controls to keep and the test before a quote. Checked on 16 October 2026.",
+  "description_fr": "Automatiser les factures fournisseurs : cinq étapes, de la réception à la validation, les contrôles à garder et ce que change la facture électronique en 2026.",
+  "description_en": "Receipt, reading, matching, allocation: what an AI does on a supplier invoice, the controls to keep and the test before a quote.",
   "slug": "automatisation-factures-fournisseurs-pme",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-06",
   "category": "agents",
   "tags": [
     "factures-fournisseurs",
@@ -39,6 +39,71 @@
       "name": "Direction générale des Finances publiques, guide pratique de la facturation électronique (juillet 2026), réponse 3 sur les factures reçues par mail, PDF ou papier, lu le 16 octobre 2026",
       "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf",
       "type": "state"
+    },
+    {
+      "name": "Direction générale des Finances publiques, « Je consulte la liste des plateformes agréées » (page modifiée le 23 novembre 2026) et listes PDF des opérateurs immatriculés, lue le 6 décembre 2026",
+      "url": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees",
+      "type": "state"
+    },
+    {
+      "name": "Pennylane, Gestion des achats, lue le 6 décembre 2026",
+      "url": "https://www.pennylane.com/fr/gestion-achats",
+      "type": "enterprise"
+    },
+    {
+      "name": "Pennylane, Tarifs, lue le 6 décembre 2026",
+      "url": "https://www.pennylane.com/fr/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Pennylane, centre d'aide, « Découvrir l'OCR Pennylane », lue le 6 décembre 2026",
+      "url": "https://help.pennylane.com/fr/articles/18639-decouvrir-l-ocr-pennylane",
+      "type": "enterprise"
+    },
+    {
+      "name": "Qonto, Factures fournisseurs, lue le 6 décembre 2026",
+      "url": "https://qonto.com/fr/invoicing/supplier-invoices",
+      "type": "enterprise"
+    },
+    {
+      "name": "Qonto, Tarifs, lue le 6 décembre 2026",
+      "url": "https://qonto.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Qonto, centre d'aide, « Qu'est-ce que le module Gestion des factures fournisseurs ? » (mis à jour le 2 novembre 2026), lue le 6 décembre 2026",
+      "url": "https://support-fr.qonto.com/hc/fr/articles/34954360188433-Qu-est-ce-que-le-module-Gestion-des-factures-fournisseurs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Dext, Tarifs entreprises TPE et PME, lue le 6 décembre 2026",
+      "url": "https://dext.com/fr/tarifs/entreprise-tpe-pme",
+      "type": "enterprise"
+    },
+    {
+      "name": "Dext, centre d'aide, « Extraction des données dans Dext » (19 février 2026), lue le 6 décembre 2026",
+      "url": "https://help.dext.com/fr/articles/208499-extraction-des-donnees-dans-dext",
+      "type": "enterprise"
+    },
+    {
+      "name": "Libeo, Fonctionnalités, lue le 6 décembre 2026",
+      "url": "https://libeo.io/fonctionnalites",
+      "type": "enterprise"
+    },
+    {
+      "name": "Libeo, Factures fournisseurs, lue le 6 décembre 2026",
+      "url": "https://libeo.io/fonctionnalites/factures-fournisseurs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Libeo, Automatisations, lue le 6 décembre 2026",
+      "url": "https://libeo.io/fonctionnalites/automatisations",
+      "type": "enterprise"
+    },
+    {
+      "name": "Libeo, Tarifs, lue le 6 décembre 2026",
+      "url": "https://libeo.io/tarifs",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -62,6 +127,10 @@
       "a": "Dans la plupart des cas, d'abord un logiciel spécialisé. Passez le même échantillon de vos factures dans l'outil et comptez les exceptions qui restent manuelles : si elles sont rares, le logiciel suffit. Un agent sur mesure se discute quand le temps perdu tient à une règle qui vous est propre, par exemple une imputation liée à votre logiciel métier. Waimia le dit à l'audit, même quand la réponse est « prenez un outil existant »."
     },
     {
+      "q": "Pennylane, Qonto, Dext ou Libeo : lequel choisir pour les factures fournisseurs ?",
+      "a": "Aucun des quatre ne se choisit sur un tableau. Si vous avez déjà l'un d'eux, regardez d'abord ce qu'il lit de vos factures. Pennylane et Dext sont des outils de comptabilité, Qonto et Libeo partent du paiement, et Libeo ne figure pas sur la liste des plateformes agréées de la DGFiP. Passez le même échantillon de vos factures dans l'outil que vous envisagez, comptez les écarts, puis comparez au coût."
+    },
+    {
       "q": "Quelle fiabilité de lecture attendre ?",
       "a": "Elle dépend de vos factures : un PDF numérique propre se lit mieux qu'un scan de travers. Aucun taux sérieux ne se donne avant mesure. Passez un échantillon de vos factures, comptez les écarts champ par champ et fixez les seuils à partir de ce compte."
     },
@@ -77,7 +146,7 @@
   "faq_en": [
     {
       "q": "From when must an SMB receive and issue electronic invoices?",
-      "a": "According to the DGFiP factsheet 1 (updated June 2026, read on 16 October 2026), every company must be able to receive electronic invoices since 1 September 2026. Large companies and mid-caps must issue them from that date; SMBs and micro-enterprises by 1 September 2027 at the latest. Invoices go through an approved platform, whose list is published on impots.gouv.fr."
+      "a": "According to the DGFiP factsheet 1 (updated June 2026), every company must be able to receive electronic invoices since 1 September 2026. Large companies and mid-caps must issue them from that date; SMBs and micro-enterprises by 1 September 2027 at the latest. Invoices go through an approved platform, whose list is published on impots.gouv.fr."
     },
     {
       "q": "What can an AI automate when processing a supplier invoice?",
@@ -92,16 +161,20 @@
       "a": "In most cases, a specialised tool first. Run the same sample of your invoices through the tool and count the exceptions left manual: if they are rare, the software is enough. A custom agent is worth discussing when the lost time comes from a rule that is yours alone, for example an allocation tied to your business software. Waimia says so at the audit, even when the answer is \"take an existing tool\"."
     },
     {
+      "q": "Pennylane, Qonto, Dext or Libeo: which one for supplier invoices?",
+      "a": "None of the four should be chosen from a table. If you already have one of them, first look at what it reads of your invoices. Pennylane and Dext are accounting tools, Qonto and Libeo start from payment, and Libeo is not on the DGFiP list of approved platforms. Run the same sample of your invoices through the tool you are considering, count the errors, then compare with the cost."
+    },
+    {
       "q": "What reading reliability should I expect?",
       "a": "It depends on your invoices: a clean digital PDF reads better than a crooked scan. No serious rate can be given before measuring. The test is to run a sample of your invoices, count errors field by field and set the thresholds from that count."
     },
     {
       "q": "How much does supplier invoice automation cost?",
-      "a": "We found no sourced market price: vendors list their prices on their sites. At Waimia, a document processing agent starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour; going into production is part of the pilot, from €{{prix.pilote.en}} excl. VAT. Model usage, billed by volume, comes on top. Checked on 16 October 2026."
+      "a": "Software vendors list their prices on their sites. At Waimia, a document processing agent starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour; going into production is part of the pilot, from €{{prix.pilote.en}} excl. VAT. Model usage, billed by volume, comes on top."
     },
     {
       "q": "Will PDF invoices disappear?",
-      "a": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (July 2026, reread on 16 October 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
+      "a": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (July 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
     }
   ],
   "sections": [
@@ -119,15 +192,15 @@
       "h1_fr": "<i class=\"acc\">Automatisation des factures fournisseurs</i> : ce qu'on délègue à l'IA, ce qu'on contrôle",
       "h1_en": "<i class=\"acc\">Supplier invoice automation</i>: what you delegate to AI, what you check",
       "lede_fr": "Une IA peut lire une facture fournisseur, la rapprocher de la commande et proposer son imputation. Elle n'approuve ni ne paie. Le parcours tient en cinq étapes ; viennent ensuite les contrôles à garder, le test à faire sur vos factures avant tout devis et le critère pour choisir entre logiciel du marché et agent sur mesure.",
-      "lede_en": "An AI can read a supplier invoice, match it to the order and propose its allocation. It neither approves nor pays. This guide gives the five-step flow, the controls to keep, the test to run on your invoices and the software-or-custom criterion.",
+      "lede_en": "An AI can read a supplier invoice, match it to the order and propose its allocation. It neither approves nor pays. The flow comes in five steps; then the controls to keep, the test to run on your invoices before any quote and the criterion for choosing between off-the-shelf software and a custom agent.",
       "badges": [
         {
           "label_fr": "Calendrier tiré de la fiche DGFiP",
-          "label_en": "Timeline reread on the DGFiP factsheet"
+          "label_en": "Timeline taken from the DGFiP factsheet"
         },
         {
           "label_fr": "Un test sur vos factures avant tout devis",
-          "label_en": "Sources checked on 16 October 2026"
+          "label_en": "A test on your invoices before any quote"
         },
         {
           "label_fr": "Aucun gain chiffré repris d'un éditeur",
@@ -166,13 +239,13 @@
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
       "answer_fr": "Cinq étapes : réception, extraction des champs, rapprochement avec la commande, imputation, validation. L'outil lit, compare et propose ; une personne approuve et paie. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques (DGFiP), et les PME doivent en émettre au plus tard le 1er septembre 2027. Avant tout devis, passez un échantillon de vos propres factures dans l'outil. Un logiciel du marché suffit si vos exceptions sont rares.",
-      "answer_en": "Five steps: receipt, field extraction, matching with the order, allocation, approval. The tool reads, compares and proposes; a person approves and pays. Since 1 September 2026, every company must be able to receive electronic invoices (DGFiP); SMBs must issue them by 1 September 2027 at the latest. Before any quote, test on a sample of your own invoices. Off-the-shelf software is enough if your exceptions are rare. Checked on 16 October 2026."
+      "answer_en": "Five steps: receipt, field extraction, matching with the order, allocation, approval. The tool reads, compares and proposes; a person approves and pays. Since 1 September 2026, every company must be able to receive electronic invoices (DGFiP); SMBs must issue them by 1 September 2027 at the latest. Before any quote, test on a sample of your own invoices. Off-the-shelf software is enough if your exceptions are rare."
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "html_fr": "<p>Ici, « agent IA » désigne un programme qui lit, compare et propose, sans décider seul. Si le terme vous est flou, le guide <a href=\"/ressources/guides/agent-ia-definition\">agent IA : définition, coût et limites</a> le pose proprement.</p>\n<h2>Que dit le calendrier de la facture électronique pour la réception ?</h2>\n<p>Les pages d'éditeurs ne racontent pas la même histoire que l'administration. Le guide de <a href=\"https://www.lido.app/fr/automatisation-factures-fournisseurs\" rel=\"noopener noreferrer\" target=\"_blank\">Lido</a> (mai 2026) écrit que la réforme « entre dans sa phase opérationnelle à partir de septembre 2026 pour les grandes entreprises et les ETI ». L'article de <a href=\"https://www.spendesk.com/fr/blog/automatisation-comptable-pme/\" rel=\"noopener noreferrer\" target=\"_blank\">Spendesk</a> (mis à jour en août 2026) écrit « les grandes entreprises et ETI dès septembre 2026, les PME dès septembre 2027 ». Ni l'une ni l'autre de ces phrases ne dit qu'une PME doit déjà pouvoir recevoir ces factures.</p>\n<p>C'est pourtant ce que dit la <a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">fiche 1 de la DGFiP</a> (mise à jour en juin 2026), qui distingue deux obligations. Le tableau ci-dessous les reprend.</p>",
-      "html_en": "<h2>What does the e-invoicing timeline say about receiving?</h2>\n<p>Vendor pages do not tell the same story. The <a href=\"https://www.lido.app/fr/automatisation-factures-fournisseurs\" rel=\"noopener noreferrer\" target=\"_blank\">Lido</a> guide (published 19 May 2026) writes that the reform \"enters its operational phase from September 2026 for large companies and mid-caps\". The <a href=\"https://www.spendesk.com/fr/blog/automatisation-comptable-pme/\" rel=\"noopener noreferrer\" target=\"_blank\">Spendesk</a> article (updated 7 August 2026) writes \"large companies and mid-caps from September 2026, SMBs from September 2027\". Neither sentence says that an SMB must already be able to receive these invoices.</p>\n<p>The <a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">DGFiP factsheet 1</a> (French tax administration, updated June 2026, read on 16 October 2026) distinguishes two obligations. The table below reproduces it.</p>"
+      "html_en": "<p>Here, \"AI agent\" means a program that reads, compares and proposes, without deciding alone. If the term is fuzzy, the guide <a href=\"/ressources/guides/agent-ia-definition\">AI agent: definition, cost and limits</a> sets it out properly.</p>\n<h2>What does the e-invoicing timeline say about receiving?</h2>\n<p>Vendor pages do not tell the same story as the tax administration. The <a href=\"https://www.lido.app/fr/automatisation-factures-fournisseurs\" rel=\"noopener noreferrer\" target=\"_blank\">Lido</a> guide (May 2026) writes that the reform \"enters its operational phase from September 2026 for large companies and mid-caps\". The <a href=\"https://www.spendesk.com/fr/blog/automatisation-comptable-pme/\" rel=\"noopener noreferrer\" target=\"_blank\">Spendesk</a> article (updated August 2026) writes \"large companies and mid-caps from September 2026, SMBs from September 2027\". Neither sentence says that an SMB must already be able to receive these invoices.</p>\n<p>That is what <a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">DGFiP factsheet 1</a> says (updated June 2026), and it distinguishes two obligations. The table below reproduces them.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -182,7 +255,7 @@
       "heading_fr": "Quand recevoir, quand émettre, selon la taille de l'entreprise ?",
       "heading_en": "When to receive, when to issue, by company size?",
       "caption_fr": "Source : fiche 1 de la DGFiP, mise à jour en juin 2026. PME : de 10 à moins de 250 salariés, avec un chiffre d'affaires sous 50 M€ ou un total de bilan sous 43 M€ ; microentreprise : moins de 10 salariés et moins de 2 M€.",
-      "caption_en": "Source: DGFiP factsheet 1, updated June 2026, read on 16 October 2026. SMB: 10 to fewer than 250 employees, with turnover under €50m or a balance sheet total under €43m; micro-enterprise: fewer than 10 employees and under €2m.",
+      "caption_en": "Source: DGFiP factsheet 1, updated June 2026. SMB: 10 to fewer than 250 employees, with turnover under €50m or a balance sheet total under €43m; micro-enterprise: fewer than 10 employees and under €2m.",
       "columns_fr": [
         "Entreprise",
         "Recevoir des factures électroniques",
@@ -222,7 +295,7 @@
       "type": "editorial-prose",
       "background": "paper",
       "html_fr": "<p>La fiche précise qu'une facture électronique respecte une forme normée, porte certaines mentions sous un format donné et transite par une plateforme agréée, dont la liste est publiée sur impots.gouv.fr. Un PDF ordinaire, un scan papier ou un document généré par le logiciel puis envoyé par e-mail n'est plus conforme. La fiche avance aussi, pour la facturation électronique, une économie de 50 % à 75 % par rapport au papier : c'est une estimation de l'administration, pas une mesure de votre entreprise. Ce que la réception change concrètement pour une PME (plateforme, formats, PDF encore reçus) est détaillé dans <a href=\"/blog/facture-electronique-reception-pme\">notre billet sur la réception des factures électroniques</a>.</p>\n<p>Ma lecture : pour une PME, la réception est déjà obligatoire, et l'émission ne le devient qu'en 2027. Tant que vos fournisseurs PME n'émettent pas obligatoirement, vous continuerez à recevoir des PDF. Il vous faut donc un parcours qui lise les deux formes.</p>",
-      "html_en": "<p>The factsheet states that an electronic invoice follows a standard form, carries certain mentions in a given format and goes through an approved platform, whose list is published on impots.gouv.fr. An ordinary PDF, a paper scan or a document generated by the software and sent by email is no longer compliant. The factsheet also puts forward, for e-invoicing, a saving of 50% to 75% compared with paper: that is an estimate by the administration, not a measurement of your company. What receiving changes in practice for a small business (platform, formats, PDFs still received) is covered in <a href=\"/blog/facture-electronique-reception-pme\">our post on receiving e-invoices</a>.</p>\n<p><strong>What I conclude</strong>, with no source saying it in so many words: for an SMB, receiving is already in scope and issuing only comes in 2027. While your SMB suppliers are not yet required to issue, you can keep receiving PDFs. You therefore need a flow that reads both forms.</p>"
+      "html_en": "<p>The factsheet states that an electronic invoice follows a standard form, carries certain mentions in a given format and goes through an approved platform, whose list is published on impots.gouv.fr. An ordinary PDF, a paper scan or a document generated by the software and sent by email is no longer compliant. The factsheet also puts forward, for e-invoicing, a saving of 50% to 75% compared with paper: that is an estimate by the administration, not a measurement of your company. What receiving changes in practice for a small business (platform, formats, PDFs still received) is covered in <a href=\"/blog/facture-electronique-reception-pme\">our post on receiving e-invoices</a>.</p>\n<p>My reading: for an SMB, receiving is already mandatory and issuing only becomes so in 2027. As long as your SMB suppliers are not required to issue, you will keep receiving PDFs. You therefore need a flow that reads both forms.</p>"
     },
     {
       "type": "process-steps",
@@ -297,6 +370,93 @@
       "body_en": "Illustrative scenario, not a client case. On a batch of 30 invoices, the tool reads the usual suppliers' invoices without error, but gets credit notes and two crooked scans wrong. The decision is not \"AI does not work\": credit notes and scans go to review every time, the rest follows the threshold. No measurement is attached to this example."
     },
     {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Pennylane, Qonto, Dext ou Libeo : que fait chacun d'une facture fournisseur ?</h2>\n<p>Ces quatre noms reviennent dès qu'on cherche à automatiser ses factures fournisseurs, et ils ne font pas le même métier. Pennylane et Dext partent de la comptabilité : ils lisent la facture et préparent l'écriture. Qonto et Libeo partent du paiement : ils lisent la facture pour préparer le virement. Aucun des quatre n'est un agent sur mesure.</p>\n<p>Le tableau reprend ce que chaque éditeur affiche sur ses propres pages, et le statut de plateforme agréée tel que la DGFiP le publie. Ce que chaque outil lit juste sur vos factures à vous, seul l'échantillon de tout à l'heure le dit.</p>",
+      "html_en": "<h2>Pennylane, Qonto, Dext or Libeo: what does each one do with a supplier invoice?</h2>\n<p>These four names come up as soon as you look to automate supplier invoices, and they do not do the same job. Pennylane and Dext start from accounting: they read the invoice and prepare the entry. Qonto and Libeo start from payment: they read the invoice to prepare the transfer. None of the four is a custom agent.</p>\n<p>The table reproduces what each vendor shows on its own pages, and the approved-platform status as the DGFiP publishes it. What each tool reads correctly on your own invoices, only the sample from earlier can tell.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Le comparatif",
+      "kicker_en": "§ The comparison",
+      "heading_fr": "Ce que chaque outil affiche pour une facture fournisseur",
+      "heading_en": "What each tool shows for a supplier invoice",
+      "caption_fr": "Sources : pages produit, tarifs et centre d'aide de chaque éditeur ; liste des plateformes agréées de la DGFiP (page mise à jour le 23 novembre 2026). Prix hors taxes, tels qu'affichés : ils changent.",
+      "caption_en": "Sources: product, pricing and help-centre pages of each vendor; DGFiP list of approved platforms (page updated 23 November 2026). Prices excluding VAT, as displayed: they change.",
+      "columns_fr": [
+        "Outil",
+        "Réception et lecture",
+        "Validation et paiement",
+        "Plateforme agréée et prix affiché"
+      ],
+      "columns_en": [
+        "Tool",
+        "Receipt and reading",
+        "Approval and payment",
+        "Approved platform and listed price"
+      ],
+      "rows_fr": [
+        [
+          "Pennylane",
+          "Factures reçues par adresse e-mail dédiée, drive ou application mobile. L'OCR lit montant, TVA, échéance, fournisseur et IBAN ; l'écriture se génère après validation. Un doublon aux informations proches lève une alerte à traiter à la main.",
+          "Rôles de validateur et de payeur. Paiement en un clic via Qonto ou le Compte Pro Pennylane, ou export XML pour des virements multiples.",
+          "Plateforme agréée, immatriculée le 11 décembre 2025. De 7 à 79 € HT par mois et par utilisateur : règlement des factures fournisseurs en un clic dès l'offre à 7 € (Compte Pro requis), paiement intégré à 14 €, circuit de validation à un niveau à 79 €."
+        ],
+        [
+          "Qonto",
+          "Les factures électroniques arrivent par la plateforme agréée de Qonto ou ses connexions. L'outil lit fournisseur, IBAN, montant et échéance, détecte la TVA et les doublons. Le rapprochement automatique avec la transaction existe, mais Qonto écrit lui-même qu'il peut être limité.",
+          "Paiement en un clic, programmé, en SEPA ou SWIFT. Paiements groupés et délégation de la gestion des factures dès l'offre Essential ; circuits de validation à plusieurs niveaux et double validation : module Contrôle des dépenses d'équipe.",
+          "Plateforme agréée, immatriculée le 18 décembre 2025. Offre TPE/PME à partir de 49 € HT par mois (Essential, facturée 588 € à l'année) ; offre Indépendants à 9 € HT par mois."
+        ],
+        [
+          "Dext",
+          "Réception par e-mail, application mobile ou connecteurs de fournisseurs. L'extraction relève fournisseur, numéro, dates, montants hors taxes et toutes taxes comprises, TVA et mode de paiement, en général sous 30 minutes, parfois en plusieurs heures. Elle propose un compte de charge quand aucune règle n'existe.",
+          "Dext n'annonce pas de fonction de paiement : il prépare la saisie, le règlement se fait ailleurs.",
+          "Plateforme agréée, immatriculée le 11 décembre 2025. Réception de factures électroniques gratuite ; 25 € HT par mois pour 250 documents par mois, en abonnement annuel."
+        ],
+        [
+          "Libeo",
+          "L'OCR capte montants, échéances et coordonnées bancaires. L'outil associe la facture à ses avoirs, bons de commande, bons de livraison et devis, attribue le compte de charge et de TVA d'après votre historique, et signale les doublons.",
+          "Virement depuis Libeo, programmé ou en masse. IBAN contrôlé contre le SIREN du fournisseur, alerte en cas de changement d'IBAN. Circuits d'approbation par catégorie, montant ou fournisseur.",
+          "Absente des deux listes de plateformes agréées de la DGFiP ; Libeo se dit compatible avec la facture électronique. Prix sur devis."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Pennylane",
+          "Invoices received through a dedicated email address, a drive or the mobile app. OCR reads amount, VAT, due date, supplier and IBAN; the accounting entry is generated after validation. A near-identical duplicate raises an alert to clear by hand.",
+          "Approver and payer roles. One-click payment through Qonto or the Pennylane Pro Account, or an XML export for batch transfers.",
+          "Approved platform, registered 11 December 2025. From €7 to €79 excl. VAT per month per user: one-click settlement of supplier invoices from the €7 plan (Pro Account required), integrated payment at €14, a one-level approval flow at €79."
+        ],
+        [
+          "Qonto",
+          "Electronic invoices arrive through Qonto's approved platform or its connections. The tool reads supplier, IBAN, amount and due date, and detects VAT and duplicates. Automatic matching with the transaction exists, but Qonto itself writes that it can be limited.",
+          "One-click payment, scheduled, SEPA or SWIFT. Batch payments and delegated invoice handling from the Essential plan; multi-level approval flows and double approval: Team spend control module.",
+          "Approved platform, registered 18 December 2025. SMB plan from €49 excl. VAT per month (Essential, billed €588 a year); Freelancer plan at €9 excl. VAT per month."
+        ],
+        [
+          "Dext",
+          "Receipt by email, mobile app or supplier connectors. Extraction picks up supplier, number, dates, amounts excluding and including tax, VAT and payment method, usually within 30 minutes, sometimes several hours. It suggests an expense account when no rule exists.",
+          "Dext does not advertise a payment function: it prepares the entry, settlement happens elsewhere.",
+          "Approved platform, registered 11 December 2025. Receiving electronic invoices is free; €25 excl. VAT per month for 250 documents a month, on an annual plan."
+        ],
+        [
+          "Libeo",
+          "OCR captures amounts, due dates and bank details. The tool links the invoice to its credit notes, purchase orders, delivery notes and quotes, assigns the expense and VAT account from your history, and flags duplicates.",
+          "Transfer from Libeo, scheduled or in bulk. IBAN checked against the supplier's SIREN, alert on an IBAN change. Approval flows by category, amount or supplier.",
+          "Absent from both DGFiP lists of approved platforms; Libeo says it is compatible with e-invoicing. Price on quote."
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<p>Regardez d'abord ce que vous avez déjà : un compte professionnel ou un logiciel de comptabilité lit peut-être déjà vos factures, et Pennylane se branche à Qonto pour le paiement. Le statut de plateforme agréée dit que l'outil sait émettre et recevoir une facture électronique, pas qu'il lit bien vos scans de travers. Libeo n'est pas sur la liste de la DGFiP : son rôle commence après la réception, alors qu'une plateforme agréée doit recevoir vos factures électroniques. Vérifiez laquelle avant de brancher Libeo à côté.</p>\n<p>Les gains affichés ne se comparent pas. Libeo annonce 75 % de temps gagné sur le paiement des factures sur une page, et 75 % sur le traitement comptable sur une autre, sans dire comment c'est mesuré. Je n'en retiens aucun : choisissez sur l'échantillon, pas sur le tableau.</p>",
+      "html_en": "<p>Start with what you already have: a business account or an accounting package may already read your invoices, and Pennylane connects to Qonto for payment. The approved-platform status says the tool can issue and receive an electronic invoice, not that it reads your crooked scans well. Libeo is not on the DGFiP list: its role starts after receipt, whereas an approved platform has to receive your electronic invoices. Check which one does before plugging Libeo in alongside.</p>\n<p>The gains each vendor shows cannot be compared. Libeo announces 75% time saved on paying invoices on one page, and 75% on accounting processing on another, without saying how it is measured. I keep none of them: choose on the sample, not on the table.</p>"
+    },
+    {
       "type": "tech-when-dual",
       "background": "paper",
       "kicker_fr": "§ Le critère",
@@ -341,8 +501,105 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Que coûte l'automatisation des factures ?</h2>\n<p>Côté prix, un agent de traitement de documents démarre chez Waimia par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT par heure selon le nombre de types de documents et d'outils à connecter. S'ajoute l'usage du modèle, facturé au volume par son éditeur. Les tarifs des éditeurs de logiciels changent et se demandent sur leurs sites. Détail sur la page des <a href=\"/tarifs\">tarifs</a> et dans le guide <a href=\"/ressources/guides/combien-coute-un-agent-ia-pme\">combien coûte un agent IA en PME</a>.</p>\n<ul>\n<li>Les gains de temps et les taux d'erreur que publient les éditeurs sont des estimations ou des scénarios. Je n'en reprends aucun : seule votre mesure compte.</li>\n<li>La fiche de la DGFiP vise les factures échangées entre professionnels en France. Avec un fournisseur établi à l'étranger, prévoyez de continuer à lire des PDF.</li>\n<li>Pour la conservation et l'archivage des factures, faites-vous confirmer les règles par votre expert-comptable.</li>\n</ul>\n<p>Sur les PDF reçus pendant la transition, le <a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">guide pratique de la DGFiP</a> (réponse 3) permet de les traiter, de les payer et de déduire la TVA ; le détail est dans <a href=\"/blog/facture-electronique-reception-pme\">notre billet sur la réception</a>.</p>",
-      "html_en": "<h2>What does automation cost, and what this guide does not know</h2>\n<p>On price, a document processing agent starts at Waimia with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour depending on the number of document types and tools to connect. Model usage, billed by volume by its vendor, comes on top. I did not collect vendor prices: they change and are requested on their sites. Details on the <a href=\"/tarifs\">pricing page</a> and in the guide <a href=\"/ressources/guides/combien-coute-un-agent-ia-pme\">how much an AI agent costs an SMB</a>.</p>\n<p>What this guide does not know:</p>\n<ul>\n<li>I read no independent measurement of time saved or error rate. Vendor figures are estimates or scenarios; I take none.</li>\n<li>The DGFiP factsheet covers invoices exchanged between professionals in France. I did not read the rule that applies to a supplier established abroad: plan to read PDFs.</li>\n<li>I did not reread the rules on retaining and archiving invoices and I assert nothing about them here. Ask your accountant.</li>\n<li>On PDFs received during the transition, the <a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">DGFiP practical guide</a> (answer 3) lets you process them, pay them and deduct VAT; details are in <a href=\"/blog/facture-electronique-reception-pme\">our post on receiving e-invoices</a>.</li>\n<li>The first results were read on 16 October 2026 through a web search summary, not on the Google France results page.</li>\n<li>The sample scenario is illustrative, with no measurement.</li>\n</ul>"
+      "html_fr": "<h2>Que coûte l'automatisation des factures ?</h2>\n<p>Côté prix, un agent de traitement de documents démarre chez Waimia par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT par heure selon le nombre de types de documents et d'outils à connecter. S'ajoute l'usage du modèle, facturé au volume par son éditeur. Les tarifs des éditeurs changent : ceux du comparatif sont ceux que leurs pages affichent, à vérifier avant toute décision. Détail sur la page des <a href=\"/tarifs\">tarifs</a> et dans le guide <a href=\"/ressources/guides/combien-coute-un-agent-ia-pme\">combien coûte un agent IA en PME</a>.</p>\n<ul>\n<li>Les gains de temps et les taux d'erreur que publient les éditeurs sont des estimations ou des scénarios. Je n'en reprends aucun : seule votre mesure compte.</li>\n<li>La fiche de la DGFiP vise les factures échangées entre professionnels en France. Avec un fournisseur établi à l'étranger, prévoyez de continuer à lire des PDF.</li>\n<li>Pour la conservation et l'archivage des factures, faites-vous confirmer les règles par votre expert-comptable.</li>\n</ul>\n<p>Sur les PDF reçus pendant la transition, le <a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">guide pratique de la DGFiP</a> (réponse 3) permet de les traiter, de les payer et de déduire la TVA ; le détail est dans <a href=\"/blog/facture-electronique-reception-pme\">notre billet sur la réception</a>.</p>",
+      "html_en": "<h2>What does invoice automation cost?</h2>\n<p>On price, a document processing agent starts at Waimia with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour depending on the number of document types and tools to connect. Model usage, billed by volume by its vendor, comes on top. Vendor prices change: those in the comparison are the ones their pages display, to check before any decision. Details on the <a href=\"/tarifs\">pricing page</a> and in the guide <a href=\"/ressources/guides/combien-coute-un-agent-ia-pme\">how much an AI agent costs an SMB</a>.</p>\n<ul>\n<li>The time savings and error rates that vendors publish are estimates or scenarios. I take none of them: only your own measurement counts.</li>\n<li>The DGFiP factsheet covers invoices exchanged between professionals in France. With a supplier established abroad, plan to keep reading PDFs.</li>\n<li>For retaining and archiving invoices, have your accountant confirm the rules.</li>\n</ul>\n<p>On PDFs received during the transition, the <a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">DGFiP practical guide</a> (answer 3) lets you process them, pay them and deduct VAT; the detail is in <a href=\"/blog/facture-electronique-reception-pme\">our post on receiving e-invoices</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Quel gain attendre : un exemple chiffré à refaire avec vos chiffres</h2>\n<p>Le gain se calcule avec trois chiffres que vous avez déjà : le nombre de factures par mois, le temps que prend aujourd'hui la saisie d'une facture, et le coût horaire de la personne qui la fait. Le tableau ci-dessous est un exemple : les hypothèses sont posées pour montrer le calcul, ce n'est ni une mesure ni un cas client.</p>",
+      "html_en": "<h2>What gain to expect: a worked example to redo with your own figures</h2>\n<p>The gain is worked out from three figures you already have: invoices per month, the time one invoice takes to key today, and the hourly cost of the person who does it. The table below is an example: the assumptions are set to show the calculation. It is neither a measurement nor a client case.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ Le calcul",
+      "kicker_en": "§ The calculation",
+      "heading_fr": "Exemple : 150 factures par mois",
+      "heading_en": "Example: 150 invoices a month",
+      "caption_fr": "Exemple chiffré, hypothèses à remplacer par les résultats de votre échantillon de 30 factures. Ce n'est pas une mesure.",
+      "caption_en": "Worked example, assumptions to replace with the results of your 30-invoice sample. It is not a measurement.",
+      "columns_fr": [
+        "Ligne",
+        "Hypothèse ou calcul",
+        "Résultat"
+      ],
+      "columns_en": [
+        "Line",
+        "Assumption or calculation",
+        "Result"
+      ],
+      "rows_fr": [
+        [
+          "Factures reçues",
+          "Hypothèse",
+          "150 par mois"
+        ],
+        [
+          "Saisie manuelle",
+          "Hypothèse : 6 minutes par facture",
+          "15 h par mois"
+        ],
+        [
+          "Relecture avec l'outil",
+          "Hypothèse : 2 minutes par facture",
+          "5 h par mois"
+        ],
+        [
+          "Temps libéré",
+          "15 h moins 5 h",
+          "10 h par mois"
+        ],
+        [
+          "Valeur du temps libéré",
+          "Hypothèse : 35 € de coût horaire chargé",
+          "350 € par mois"
+        ],
+        [
+          "À retrancher",
+          "Abonnement, usage du modèle, mise en place, temps de paramétrage",
+          "À renseigner"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Invoices received",
+          "Assumption",
+          "150 a month"
+        ],
+        [
+          "Manual keying",
+          "Assumption: 6 minutes per invoice",
+          "15 h a month"
+        ],
+        [
+          "Review with the tool",
+          "Assumption: 2 minutes per invoice",
+          "5 h a month"
+        ],
+        [
+          "Time freed",
+          "15 h minus 5 h",
+          "10 h a month"
+        ],
+        [
+          "Value of the time freed",
+          "Assumption: €35 loaded hourly cost",
+          "€350 a month"
+        ],
+        [
+          "To deduct",
+          "Subscription, model usage, setup, configuration time",
+          "To fill in"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<p>Ce calcul oublie ce que je regarde en premier : les exceptions. Si 20 % des factures (avoirs, scans, nouveaux fournisseurs) prennent dix minutes au lieu de deux, le temps libéré tombe de 10 h à 6 h par mois. C'est pour cela que l'échantillon compte les écarts avant tout chiffrage.</p>\n<p>Pour refaire le calcul avec vos hypothèses, le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur de ROI de l'IA</a> donne le temps récupérable et le budget maximal. Le contexte d'un service financier est sur la page du <a href=\"/cas-usages/finance-comptabilite\">cas d'usage finance et comptabilité</a>. Et si l'économie annuelle ne couvre pas l'outil et sa mise en place, gardez la saisie.</p>",
+      "html_en": "<p>This calculation leaves out what I look at first: exceptions. If 20% of invoices (credit notes, scans, new suppliers) take ten minutes instead of two, the time freed drops from 10 h to 6 h a month. That is why the sample counts errors before any figure is put on the project.</p>\n<p>To redo the calculation with your own assumptions, the <a href=\"/ressources/outils/calculateur-roi-ia\">AI ROI calculator</a> gives the recoverable time and the maximum budget. The finance-team context is on the <a href=\"/cas-usages/finance-comptabilite\">finance and accounting use case</a> page. And if the yearly saving does not cover the tool and its setup, keep the keying.</p>"
     },
     {
       "type": "lead-capture-band",
@@ -413,7 +670,7 @@
           "q_fr": "À partir de quand une PME doit-elle recevoir et émettre des factures électroniques ?",
           "q_en": "From when must an SMB receive and issue electronic invoices?",
           "a_fr": "D'après la fiche 1 de la DGFiP (mise à jour en juin 2026), toute entreprise doit pouvoir recevoir des factures électroniques depuis le 1er septembre 2026. Les grandes entreprises et les ETI doivent en émettre depuis cette date ; les PME et les microentreprises, au plus tard le 1er septembre 2027. Les factures transitent par une plateforme agréée, dont la liste est publiée sur impots.gouv.fr.",
-          "a_en": "According to the DGFiP factsheet 1 (updated June 2026, read on 16 October 2026), every company must be able to receive electronic invoices since 1 September 2026. Large companies and mid-caps must issue them from that date; SMBs and micro-enterprises by 1 September 2027 at the latest. Invoices go through an approved platform, whose list is published on impots.gouv.fr."
+          "a_en": "According to the DGFiP factsheet 1 (updated June 2026), every company must be able to receive electronic invoices since 1 September 2026. Large companies and mid-caps must issue them from that date; SMBs and micro-enterprises by 1 September 2027 at the latest. Invoices go through an approved platform, whose list is published on impots.gouv.fr."
         },
         {
           "q_fr": "Que peut automatiser une IA dans le traitement d'une facture fournisseur ?",
@@ -434,6 +691,12 @@
           "a_en": "In most cases, a specialised tool first. Run the same sample of your invoices through the tool and count the exceptions left manual: if they are rare, the software is enough. A custom agent is worth discussing when the lost time comes from a rule that is yours alone, for example an allocation tied to your business software. Waimia says so at the audit, even when the answer is \"take an existing tool\"."
         },
         {
+          "q_fr": "Pennylane, Qonto, Dext ou Libeo : lequel choisir pour les factures fournisseurs ?",
+          "q_en": "Pennylane, Qonto, Dext or Libeo: which one for supplier invoices?",
+          "a_fr": "Aucun des quatre ne se choisit sur un tableau. Si vous avez déjà l'un d'eux, regardez d'abord ce qu'il lit de vos factures. Pennylane et Dext sont des outils de comptabilité, Qonto et Libeo partent du paiement, et Libeo ne figure pas sur la liste des plateformes agréées de la DGFiP. Passez le même échantillon de vos factures dans l'outil que vous envisagez, comptez les écarts, puis comparez au coût.",
+          "a_en": "None of the four should be chosen from a table. If you already have one of them, first look at what it reads of your invoices. Pennylane and Dext are accounting tools, Qonto and Libeo start from payment, and Libeo is not on the DGFiP list of approved platforms. Run the same sample of your invoices through the tool you are considering, count the errors, then compare with the cost."
+        },
+        {
           "q_fr": "Quelle fiabilité de lecture attendre ?",
           "q_en": "What reading reliability should I expect?",
           "a_fr": "Elle dépend de vos factures : un PDF numérique propre se lit mieux qu'un scan de travers. Aucun taux sérieux ne se donne avant mesure. Passez un échantillon de vos factures, comptez les écarts champ par champ et fixez les seuils à partir de ce compte.",
@@ -443,13 +706,13 @@
           "q_fr": "Combien coûte l'automatisation des factures fournisseurs ?",
           "q_en": "How much does supplier invoice automation cost?",
           "a_fr": "Les éditeurs de logiciels donnent leurs tarifs sur leurs sites. Chez Waimia, un agent de traitement de documents démarre par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT par heure ; la mise en production relève du pilote, dès {{prix.pilote}} € HT. L'usage du modèle, facturé au volume, s'ajoute.",
-          "a_en": "We found no sourced market price: vendors list their prices on their sites. At Waimia, a document processing agent starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour; going into production is part of the pilot, from €{{prix.pilote.en}} excl. VAT. Model usage, billed by volume, comes on top. Checked on 16 October 2026."
+          "a_en": "Software vendors list their prices on their sites. At Waimia, a document processing agent starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour; going into production is part of the pilot, from €{{prix.pilote.en}} excl. VAT. Model usage, billed by volume, comes on top."
         },
         {
           "q_fr": "Les factures PDF vont-elles disparaître ?",
           "q_en": "Will PDF invoices disappear?",
           "a_fr": "Pas du jour au lendemain. La fiche de la DGFiP indique qu'un PDF ordinaire n'est plus conforme à la réglementation, et que les PME n'ont l'obligation d'émettre des factures électroniques qu'au 1er septembre 2027. Le guide pratique de la DGFiP (juillet 2026) précise qu'une facture reçue par mail, en PDF ou sur papier ne doit pas être écartée pour ce seul motif si elle correspond à une opération réelle et comporte les éléments nécessaires. Prévoyez donc un parcours qui lise les deux formes.",
-          "a_en": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (July 2026, reread on 16 October 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
+          "a_en": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (July 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
         }
       ]
     },

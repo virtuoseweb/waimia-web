@@ -38,7 +38,7 @@ const isFr = lang === 'fr';
           <span>{data.name}</span>
         </nav>
       )}
-      <span class="hero-author__eyebrow">§ {isFr ? data.role_fr : data.role_en}</span>
+      <span class="hero-author__eyebrow">{isFr ? data.role_fr : data.role_en}</span>
       <h1 class="hero-author__h1 reveal-mask-up u-serif-accent-em" transition:name={transitionId ? `hero-h1-${transitionId}` : undefined}>
         {data.name_lead.trimEnd()}{' '}<em>{data.name_accent}</em>
       </h1>

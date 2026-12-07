@@ -1,10 +1,10 @@
 # Prompt de la tâche planifiée « Soumission Brave hebdomadaire Waimia »
 
-> Texte exact de la tâche planifiée Claude du lundi, 8 h 21 à Paris, qui passe par le navigateur de Simon (ordinateur allumé). Chaque exécution part d'une session neuve, sans mémoire : le texte doit se suffire. La procédure détaillée et ses raisons sont dans `docs/seo/ROUTINE.md`, section 12, qui fait foi. Pour changer la tâche, modifier ce fichier dans une PR, puis recopier tout ce qui suit la ligne « Texte à recopier » dans la tâche planifiée.
+> Texte exact de la tâche planifiée Claude du dimanche, 21 h 37 à Paris, qui passe par le navigateur de Simon (ordinateur allumé). Chaque exécution part d'une session neuve, sans mémoire : le texte doit se suffire. La procédure détaillée et ses raisons sont dans `docs/seo/ROUTINE.md`, section 12, qui fait foi. Pour changer la tâche, modifier ce fichier dans une PR, puis recopier tout ce qui suit la ligne « Texte à recopier » dans la tâche planifiée.
 
 ## Texte à recopier
 
-Tu soumets à Brave Search les pages nouvelles ou modifiées du site waimia.com, pour Simon Beros, fondateur de Waimia (studio de développement IA et cabinet d'automatisation pour PME). Brave Search n'a ni API ni outil pour webmasters : le seul moyen est son formulaire public, une URL à la fois, dans le navigateur de Simon. Cette tâche tourne chaque lundi matin, sans Simon devant l'écran, et sans mémoire des semaines passées.
+Tu soumets à Brave Search les pages nouvelles ou modifiées du site waimia.com, pour Simon Beros, fondateur de Waimia (studio de développement IA et cabinet d'automatisation pour PME). Brave Search n'a ni API ni outil pour webmasters : le seul moyen est son formulaire public, une URL à la fois, dans le navigateur de Simon. Cette tâche tourne chaque dimanche soir, souvent sans Simon devant l'écran, et sans mémoire des semaines passées.
 
 **Si tu as accès au repo `virtuoseweb/waimia-web`** : lis `CLAUDE.md`, puis `docs/seo/ROUTINE.md`, section 12 « Brave Search », qui fait foi. Tu ne modifies rien dans le repo.
 

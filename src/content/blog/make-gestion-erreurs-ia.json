@@ -1,0 +1,204 @@
+{
+  "title_fr": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral",
+  "title_en": "Make error handling for Claude, OpenAI and Mistral calls",
+  "seoTitle_fr": "Gestion des erreurs Make : appels à Claude, OpenAI, Mistral",
+  "seoTitle_en": "Make error handling for AI API calls",
+  "h1_fr": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral",
+  "description_fr": "Retry, Skip, Resume : quel gestionnaire d'erreurs Make pour chaque code de Claude, OpenAI et Mistral, et le 429 de budget que Make peut relancer huit heures.",
+  "description_en": "Retry, Skip, Resume: which Make error handler for each Claude, OpenAI and Mistral error code, and the budget 429 Make may retry for eight hours.",
+  "excerpt_fr": "Make range tout 429 en limite de débit et peut le relancer seul pendant près de huit heures, y compris quand il veut dire budget épuisé. Pour un appel à Claude, OpenAI ou Mistral, il faut trier l'erreur de l'éditeur sur une route d'erreur : Retry pour le passager, une alerte pour le budget, Skip pour la donnée refusée.",
+  "excerpt_en": "Make treats every 429 as a rate limit and retries it for almost eight hours, even when it means budget exhausted. For Claude, OpenAI or Mistral calls, sort the provider's error on an error route.",
+  "publishedAt": "2026-12-06",
+  "updatedAt": "2026-12-06",
+  "editorialType": "Tutorial",
+  "type": "post",
+  "author": "simon-beros",
+  "category": "automatisation",
+  "tags": [
+    "make",
+    "erreurs",
+    "api",
+    "claude",
+    "openai",
+    "mistral"
+  ],
+  "readingTime": 9,
+  "lead_magnet": "grille-taches-a-automatiser",
+  "relatedPosts": [
+    "workflow-erreur-n8n-ia",
+    "plafond-depense-api-ia",
+    "cles-api-automatisation-securite-pme"
+  ],
+  "slug": "make-gestion-erreurs-ia",
+  "sources": [
+    {
+      "name": "Make, Overview of error handling, lu le 6 décembre 2026",
+      "url": "https://help.make.com/Overview-of-error-handling",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, Retry error handler, lu le 6 décembre 2026",
+      "url": "https://help.make.com/retry-error-handler",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, Fix errors and warnings (types d'erreurs), lu le 6 décembre 2026",
+      "url": "https://help.make.com/fix-errors-and-warnings",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, Fix rate limit errors, lu le 6 décembre 2026",
+      "url": "https://help.make.com/fix-rate-limit-errors",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, Automatic retry of incomplete executions, lu le 6 décembre 2026",
+      "url": "https://help.make.com/automatic-retry-of-incomplete-executions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, Incomplete executions, lu le 6 décembre 2026",
+      "url": "https://help.make.com/incomplete-executions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, HTTP modules (Return error if HTTP request fails), lu le 6 décembre 2026",
+      "url": "https://apps.make.com/http",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make Community, Error handlers Update (26 mai 2026), lu le 6 décembre 2026",
+      "url": "https://community.make.com/t/error-handlers-update/109506",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make Community, corps d'une réponse HTTP en erreur (juillet 2024), lu le 6 décembre 2026",
+      "url": "https://community.make.com/t/how-to-get-the-body-of-a-http-module-with-an-error-code/45167",
+      "type": "journal"
+    },
+    {
+      "name": "Make, Make Code, lu le 6 décembre 2026",
+      "url": "https://apps.make.com/code",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude API errors, lu le 6 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/api/errors",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, Error codes, lu le 6 décembre 2026",
+      "url": "https://developers.openai.com/api/docs/guides/error-codes",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, Error glossary, lu le 6 décembre 2026",
+      "url": "https://docs.mistral.ai/resources/error-glossary",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Quelle est la différence entre Break et Retry dans Make ?",
+      "a": "Aucune dans le fonctionnement : Make a renommé Break en Retry, et Ignore en Skip, le 26 mai 2026. Retry met le lot en échec de côté en exécution incomplète et le relance automatiquement ou à la main ; il exige d'activer le stockage des exécutions incomplètes dans les réglages du scénario."
+    },
+    {
+      "q": "Make relance-t-il automatiquement une erreur 429 ?",
+      "a": "Oui, si le stockage des exécutions incomplètes est activé : Make classe le 429 en RateLimitError et relance le passage huit fois, de 1 minute à 7 h 51 après l'erreur, et suspend 20 minutes un scénario planifié. Un 429 de crédit ou de plafond épuisé chez OpenAI suit ce traitement si votre module le classe en RateLimitError : provoquez l'erreur une fois pour le vérifier."
+    },
+    {
+      "q": "Pourquoi mon scénario Make s'est-il désactivé ?",
+      "a": "Par défaut, Make désactive un scénario planifié après trois erreurs de suite (réglage Number of consecutive errors) et un scénario déclenché par webhook dès la première erreur. Une erreur de connexion à l'application (401 ou 403) ne peut pas être rattrapée par un gestionnaire d'erreurs."
+    },
+    {
+      "q": "Faut-il activer les exécutions incomplètes dans Make ?",
+      "a": "Oui pour tout scénario qui appelle une API d'IA : sans elles, Retry ne fonctionne pas et Make ne relance pas seul les limites de débit et les pannes. Le stockage est limité selon votre formule ; surveillez l'onglet des exécutions incomplètes."
+    },
+    {
+      "q": "Quelle erreur renvoie l'API Claude quand le plafond de dépense est atteint ?",
+      "a": "Une erreur 400 invalid_request_error pour un plafond posé sur l'organisation ou un espace de travail, selon Anthropic. Le plafond mensuel du palier renvoie un 429 rate_limit_error avec le code enforced_spend_limit_reached, sans en-tête retry-after."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What is the difference between Break and Retry in Make?",
+      "a": "None in behavior: Make renamed Break to Retry, and Ignore to Skip, on 26 May 2026. Retry stores the failed bundle as an incomplete execution and retries it automatically or by hand; it requires incomplete executions to be enabled."
+    },
+    {
+      "q": "Does Make retry a 429 error automatically?",
+      "a": "Yes, with incomplete executions on: Make classifies a 429 as a RateLimitError and retries eight times, from 1 minute to 7h51 after the error. An OpenAI credit or spend-limit 429 gets the same treatment if your module classifies it as a RateLimitError: trigger it once to check."
+    },
+    {
+      "q": "Why was my Make scenario deactivated?",
+      "a": "By default Make deactivates a scheduled scenario after three errors in a row, and a webhook-triggered one on the first error. A 401 or 403 connection error cannot be caught by an error handler."
+    },
+    {
+      "q": "Should I enable incomplete executions in Make?",
+      "a": "Yes for any scenario calling an AI API: without them Retry does not work and Make does not retry rate limits and outages on its own."
+    },
+    {
+      "q": "What error does the Claude API return when a spend limit is reached?",
+      "a": "A 400 invalid_request_error for a limit you set on the organization or a workspace. The usage tier's monthly cap returns a 429 rate_limit_error with the code enforced_spend_limit_reached and no retry-after header."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "en-bref",
+      "text": "En bref"
+    },
+    {
+      "depth": 2,
+      "slug": "definitions",
+      "text": "Gestionnaire d'erreurs, route d'erreur, exécution incomplète"
+    },
+    {
+      "depth": 2,
+      "slug": "par-defaut",
+      "text": "Ce que Make fait d'une erreur quand vous n'avez rien prévu"
+    },
+    {
+      "depth": 2,
+      "slug": "codes",
+      "text": "Les erreurs de Claude, OpenAI et Mistral vues par Make"
+    },
+    {
+      "depth": 2,
+      "slug": "piege-429",
+      "text": "Le 429 qui n'est pas une limite de débit"
+    },
+    {
+      "depth": 2,
+      "slug": "module-ou-http",
+      "text": "Module de l'éditeur ou module HTTP"
+    },
+    {
+      "depth": 2,
+      "slug": "procedure",
+      "text": "La procédure, étape par étape"
+    },
+    {
+      "depth": 2,
+      "slug": "resume-rollback",
+      "text": "Resume et Rollback autour d'un appel d'IA"
+    },
+    {
+      "depth": 2,
+      "slug": "ne-pas-faire",
+      "text": "Ce que je déconseille"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"en-bref\">En bref</h2>\n<p>La gestion des erreurs dans Make repose sur cinq gestionnaires d'erreurs : Retry (l'ancien Break), Skip (l'ancien Ignore), Resume, Commit et Rollback. Pour un scénario qui appelle Claude, ChatGPT ou Mistral, le bon choix dépend de l'erreur renvoyée par l'éditeur du modèle, et Make ne la lit pas comme vous : selon sa documentation, tout code 429 devient une <code>RateLimitError</code>, que Make relance seul pendant près de huit heures, même quand ce 429 veut dire « budget épuisé ».</p>\n<p>Ma règle sur un appel de modèle : une limite de débit ou une surcharge se relancent avec Retry, un plafond de dépense ou un crédit vide s'arrêtent avec une alerte à la personne qui tient le budget, une donnée refusée part chez un humain avec l'élément en cause. Les trois cas se trient sur une route d'erreur, et ce tri se teste avant la mise en production.</p>\n<p>Si vous dirigez l'entreprise sans construire les scénarios vous-même, posez deux questions à celui qui les a faits : a-t-il provoqué une fois l'erreur « crédit épuisé » pour voir ce que Make en fait, et qui reçoit l'alerte ce jour-là ?</p>\n\n<h2 id=\"definitions\">Gestionnaire d'erreurs, route d'erreur, exécution incomplète</h2>\n<p>Un gestionnaire d'erreurs Make est le module placé au bout d'une route d'erreur : il décide de ce que fait le scénario quand le module auquel la route est accrochée échoue. La route d'erreur, en pointillés dans l'éditeur, s'ajoute par un clic droit sur le module puis « Add error handler » ; elle peut contenir d'autres modules avant le gestionnaire, une alerte Slack ou un e-mail par exemple. Selon <a href=\"https://help.make.com/Overview-of-error-handling\" rel=\"noopener noreferrer\" target=\"_blank\">la vue d'ensemble de Make</a>, un gestionnaire qui se déclenche ne consomme pas d'opération.</p>\n<p>Une exécution incomplète est un passage du scénario que Make met de côté au module en échec, avec ses données et la suite du parcours, pour le reprendre plus tard, seul ou à la main. <a href=\"https://help.make.com/incomplete-executions\" rel=\"noopener noreferrer\" target=\"_blank\">Le stockage des exécutions incomplètes</a> est désactivé par défaut : il s'active dans les réglages du scénario, champ « Store incomplete executions ».</p>\n<p>Deux noms ont changé le 26 mai 2026, d'après <a href=\"https://community.make.com/t/error-handlers-update/109506\" rel=\"noopener noreferrer\" target=\"_blank\">l'annonce de Make sur sa communauté</a> : Break s'appelle Retry, Ignore s'appelle Skip, sans changement de comportement.</p>\n<table>\n<thead><tr><th>Gestionnaire</th><th>Ce qu'il fait</th><th>Statut du passage</th><th>Sur un appel à un modèle d'IA</th></tr></thead>\n<tbody>\n<tr><td>Retry (ex-Break)</td><td>Met le lot en échec de côté en exécution incomplète, relancée automatiquement (3 essais toutes les 15 minutes par défaut) ou à la main ; les autres lots continuent</td><td>Avertissement</td><td>Limite de débit, surcharge ; plafond de dépense avec relance automatique désactivée</td></tr>\n<tr><td>Skip (ex-Ignore)</td><td>Écarte le lot en échec et passe au suivant</td><td>Succès</td><td>Texte refusé par le modèle dans un lot de cent, toujours précédé d'une alerte</td></tr>\n<tr><td>Resume</td><td>Remplace la sortie du module en échec par une valeur de substitution et continue</td><td>Succès</td><td>Rarement : seulement si la valeur de repli est acceptable comme résultat définitif</td></tr>\n<tr><td>Commit</td><td>Arrête le passage et valide ce qui a été écrit dans les modules transactionnels</td><td>Avertissement</td><td>Quand les étapes déjà faites tiennent seules</td></tr>\n<tr><td>Rollback</td><td>Arrête le passage et annule ce qui peut l'être ; c'est le comportement par défaut sans gestionnaire ni exécutions incomplètes</td><td>Erreur</td><td>Presque jamais en premier choix : il compte pour la désactivation du scénario</td></tr>\n</tbody>\n</table>\n<p>Source : <a href=\"https://help.make.com/Overview-of-error-handling\" rel=\"noopener noreferrer\" target=\"_blank\">Make, vue d'ensemble de la gestion des erreurs</a> et <a href=\"https://help.make.com/retry-error-handler\" rel=\"noopener noreferrer\" target=\"_blank\">page du gestionnaire Retry</a>.</p>\n\n<h2 id=\"par-defaut\">Ce que Make fait d'une erreur quand vous n'avez rien prévu</h2>\n<p>Sans gestionnaire et sans exécutions incomplètes, Make applique Rollback : le passage s'arrête en erreur. Au bout de trois erreurs de suite (réglage « Number of consecutive errors », 3 par défaut), Make désactive le scénario ; un scénario lancé par un webhook est désactivé dès la première erreur, selon <a href=\"https://help.make.com/Overview-of-error-handling\" rel=\"noopener noreferrer\" target=\"_blank\">la documentation de Make</a>.</p>\n<p>Make classe chaque erreur dans un type, et <a href=\"https://help.make.com/fix-errors-and-warnings\" rel=\"noopener noreferrer\" target=\"_blank\">sa page des types d'erreurs</a> relie trois d'entre eux à des codes HTTP :</p>\n<ul>\n<li>un 429 donne une <code>RateLimitError</code> ;</li>\n<li>un 502, 503 ou 504 donne une <code>ConnectionError</code> ;</li>\n<li>un 401 ou 403 donne une <code>AccountValidationError</code>, qu'aucun gestionnaire d'erreurs ne peut rattraper parce qu'elle survient à l'initialisation du scénario.</li>\n</ul>\n<p>Les deux premières reçoivent un traitement à part. Sur un scénario planifié, <a href=\"https://help.make.com/fix-rate-limit-errors\" rel=\"noopener noreferrer\" target=\"_blank\">Make suspend le scénario 20 minutes</a>. Avec les exécutions incomplètes activées, <a href=\"https://help.make.com/automatic-retry-of-incomplete-executions\" rel=\"noopener noreferrer\" target=\"_blank\">il relance ensuite le passage en échec</a> 1 minute, 11 minutes, 21 minutes, 51 minutes, 1 h 21, 1 h 51, 4 h 51 et 7 h 51 après l'erreur, soit huit essais. Le passage se termine en avertissement, pas en erreur : il ne compte pas pour la désactivation.</p>\n<p>Le reste tombe dans d'autres types (<code>DataError</code> quand l'application tierce refuse la donnée, <code>RuntimeError</code> quand aucune autre catégorie ne convient) que Make ne relance pas seul.</p>\n\n<h2 id=\"codes\">Les erreurs de Claude, OpenAI et Mistral vues par Make</h2>\n<p>Les trois éditeurs n'utilisent pas les mêmes codes pour le même problème, et Make leur applique une règle HTTP générique qui ne suffit pas à trier.</p>\n<table>\n<thead><tr><th>Situation</th><th>Anthropic (Claude)</th><th>OpenAI</th><th>Mistral AI</th><th>Ce qu'en fait Make, d'après ses codes</th><th>Gestionnaire à poser</th></tr></thead>\n<tbody>\n<tr><td>Limite de débit dépassée</td><td>429 <code>rate_limit_error</code></td><td>429, ou 429 <code>slow_down</code></td><td>429, code <code>1300</code></td><td><code>RateLimitError</code>, relancée seule</td><td>Retry, relance automatique</td></tr>\n<tr><td>Modèle ou service surchargé</td><td>529 <code>overloaded_error</code> ; 500 <code>api_error</code></td><td>503 <code>server_is_overloaded</code> ; 500</td><td>429 ou 503, codes <code>3505</code> et <code>3801</code> ; 500, 502</td><td>502 et 503 : <code>ConnectionError</code>, relancée seule ; 500 et 529 : aucun lien documenté</td><td>Retry, relance automatique</td></tr>\n<tr><td>Plafond de dépense que vous avez posé</td><td>400 <code>invalid_request_error</code></td><td>429 <code>organization_spend_limit_exceeded</code>, <code>project_spend_limit_exceeded</code> ou <code>api_key_spend_limit_exceeded</code></td><td>402, codes <code>2309</code> à <code>2313</code>, ou <code>2300</code> pour le plafond de dépassement mensuel</td><td>OpenAI : traité comme une limite de débit et relancé huit fois ; Anthropic et Mistral : pas de relance</td><td>Alerte au budget, puis Retry sans relance automatique</td></tr>\n<tr><td>Crédit épuisé, facturation bloquée, plafond du palier atteint</td><td>429 <code>rate_limit_error</code> avec le code <code>enforced_spend_limit_reached</code> ; 402 <code>billing_error</code></td><td>429 <code>credit_balance_exhausted</code> ou <code>organization_usage_limit_exceeded</code></td><td>402, codes <code>2308</code>, <code>2303</code> ou <code>2314</code></td><td>Les 429 : traités comme une limite de débit et relancés huit fois</td><td>Alerte à celui qui paie, puis Retry sans relance automatique</td></tr>\n<tr><td>Clé d'API invalide ou révoquée</td><td>401 <code>authentication_error</code></td><td>401</td><td>401 <code>{\"detail\": \"Invalid API Key\"}</code></td><td><code>AccountValidationError</code> : aucun gestionnaire ne l'attrape</td><td>Aucun : reconnecter la clé, surveiller les e-mails de Make</td></tr>\n<tr><td>Requête refusée (texte trop long, paramètre faux)</td><td>400 <code>invalid_request_error</code> ; 413 <code>request_too_large</code></td><td>400</td><td>400 (code <code>3059</code> pour un texte trop long) ; 422</td><td>Pas de relance ; type selon le module</td><td>Alerte avec l'élément en cause, puis Skip</td></tr>\n</tbody>\n</table>\n<p>Sources : <a href=\"https://platform.claude.com/docs/en/api/errors\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, erreurs de l'API</a>, <a href=\"https://developers.openai.com/api/docs/guides/error-codes\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI, codes d'erreur</a>, <a href=\"https://docs.mistral.ai/resources/error-glossary\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI, glossaire des erreurs</a>, <a href=\"https://help.make.com/fix-errors-and-warnings\" rel=\"noopener noreferrer\" target=\"_blank\">Make, types d'erreurs</a>.</p>\n<p>Lisez la colonne « Ce qu'en fait Make » comme ce que donnent les règles de Make appliquées aux codes des éditeurs, pas comme un constat sur votre compte : l'application Make que vous utilisez peut classer l'erreur autrement. La page des types d'erreurs de Make en donne elle-même un exemple, puisque l'épuisement des jetons dans un module OpenAI y sort en <code>RuntimeError</code>, pas en <code>RateLimitError</code>. Le seul moyen de savoir est de provoquer l'erreur une fois (procédure plus bas) et de lire le type affiché dans l'historique du scénario.</p>\n\n<h2 id=\"piege-429\">Le 429 qui n'est pas une limite de débit</h2>\n<p>OpenAI écrit noir sur blanc qu'une erreur de facturation, de dépense ou de quota ne se règle pas en réessayant : il faut d'abord relever le crédit ou la limite. Anthropic précise que le 429 du plafond mensuel du palier n'a pas d'en-tête <code>retry-after</code> et échoue jusqu'au retour de l'accès. Make, lui, voit un 429 et applique sa règle : suspension du scénario planifié, puis huit relances étalées sur près de huit heures, avec un statut d'avertissement que personne ne regarde.</p>\n<p>Pendant ce temps, les demandes de vos clients, les factures ou les courriels à trier s'empilent en exécutions incomplètes, et la personne qui peut remettre du crédit ne le sait pas. Si l'option « Process data in order » est active, <a href=\"https://help.make.com/fix-rate-limit-errors\" rel=\"noopener noreferrer\" target=\"_blank\">Make met même le scénario en pause</a> tant que les exécutions incomplètes ne sont pas traitées.</p>\n<p>Le cas inverse existe chez Anthropic : le plafond de dépense que vous avez posé vous-même sur l'organisation ou un espace de travail renvoie un 400, comme une requête mal formée. Une surveillance qui ne guette que les 429 ne le voit pas, et un Skip posé pour écarter les textes trop longs l'écarte aussi, en silence. Le réglage des plafonds chez chaque éditeur est détaillé dans <a href=\"/blog/plafond-depense-api-ia\">plafonner la dépense d'une API d'IA</a>.</p>\n\n<h2 id=\"module-ou-http\">Module de l'éditeur ou module HTTP</h2>\n<p>Make propose des applications pour Anthropic Claude, OpenAI et Mistral AI. Elles évitent d'écrire l'appel, mais vous ne choisissez ni le type d'erreur ni le texte du message qu'elles renvoient.</p>\n<p>Le module HTTP « Make a request » donne plus de contrôle. <a href=\"https://apps.make.com/http\" rel=\"noopener noreferrer\" target=\"_blank\">Son option avancée</a> « Return error if HTTP request fails » fait échouer le module sur toute réponse 4xx ou 5xx ; laissée à « No », elle laisse passer la réponse avec son code de statut. Sur <a href=\"https://community.make.com/t/how-to-get-the-body-of-a-http-module-with-an-error-code/45167\" rel=\"noopener noreferrer\" target=\"_blank\">le forum de Make</a>, la réponse donnée à un utilisateur qui cherchait le corps d'une réponse en erreur est nette : quand le module échoue, le corps n'est pas disponible, et le contournement consiste à laisser l'option à « No » puis à trier avec un routeur et des filtres sur le code de statut. Vous lisez alors le type et le code de l'éditeur dans le corps, mais vous perdez la relance automatique de Make, qui ne voit plus d'erreur.</p>\n<p>Mon choix dépend de ce que montre le test de la procédure ci-dessous. Si le message d'erreur du module de l'éditeur contient le code de l'éditeur (<code>credit_balance_exhausted</code>, <code>2308</code>, « spend limit »), je garde le module de l'éditeur et je trie sur ce message. S'il ne le contient pas, je passe par HTTP avec l'option à « No », et pour les erreurs passagères je renvoie l'élément vers une route Retry en le faisant échouer exprès, par exemple avec un module <a href=\"https://apps.make.com/code\" rel=\"noopener noreferrer\" target=\"_blank\">Make Code</a> qui lève une erreur (<code>throw</code>). Make Code est en bêta ouverte, réservé aux formules payantes.</p>\n\n<h2 id=\"procedure\">La procédure, étape par étape</h2>\n<ol>\n<li>Dans les réglages du scénario, passez « Store incomplete executions » à « Yes ». Le gestionnaire Retry ne fonctionne pas sans, et c'est ce réglage qui déclenche les relances automatiques des limites de débit et des pannes. Les exécutions incomplètes gardent chez Make les données du passage en échec jusqu'à leur résolution : ne laissez pas la file s'accumuler.</li>\n<li>Toujours dans les réglages avancés, regardez « Number of consecutive errors ». Je laisse 3 sur un scénario qui écrit dans la comptabilité : mieux vaut s'arrêter que d'insister.</li>\n<li>Provoquez chaque erreur une fois, sur une copie du scénario et une clé de test. Une clé volontairement fausse donne le 401. Un plafond très bas sur un projet de test chez OpenAI, un espace de travail chez Anthropic ou une clé chez Mistral donne l'erreur de dépense réelle. Un texte plus long que la fenêtre du modèle donne le 400. Notez, dans l'historique, le type d'erreur et le message exact que Make affiche pour chacun.</li>\n<li>Sur le module qui appelle le modèle, ajoutez une route d'erreur (clic droit, « Add error handler »), puis un routeur avec trois branches filtrées sur ce que vous avez noté à l'étape 3.</li>\n<li>Branche budget : message contenant le code de plafond ou de crédit. Un e-mail ou un message Slack à la personne qui tient le budget de l'API, puis Retry avec « Automatically complete execution » à « No ». Rien n'est perdu : une fois le crédit remis, les exécutions incomplètes se relancent en une fois depuis l'onglet du scénario.</li>\n<li>Branche donnée refusée : une alerte au référent du processus avec l'identifiant de l'élément (numéro de demande, adresse de l'expéditeur), puis Skip. Le reste du lot passe.</li>\n<li>Branche par défaut, pour les limites de débit et les surcharges : Retry avec relance automatique. Les 3 essais toutes les 15 minutes par défaut suffisent pour un tri de courriels ; pour une réponse attendue par un client dans l'heure, rapprochez-les.</li>\n<li>Dans chaque alerte, mettez le nom du scénario, le module, le type et le message d'erreur, et l'élément traité. Une alerte « le scénario a échoué » sans contexte ne permet à personne d'agir.</li>\n<li>Un filtre qui lit le texte du message casse en silence si l'éditeur ou l'application Make change ce texte : refaites le test de l'étape 3 à chaque mise à jour du module ou changement de modèle.</li>\n</ol>\n<p>L'erreur de clé (401) n'entre dans aucune branche : Make ne la passe pas aux gestionnaires. Pour elle, vérifiez qui reçoit les e-mails de Make sur l'organisation, et rangez les clés comme le décrit <a href=\"/blog/cles-api-automatisation-securite-pme\">notre page sur les clés d'API dans les automatisations</a>.</p>\n\n<h2 id=\"resume-rollback\">Resume et Rollback autour d'un appel d'IA</h2>\n<p>Je ne mets presque jamais Resume derrière un appel de modèle. La valeur de substitution continue son chemin comme une vraie réponse : une catégorie « Autre » dans le CRM, un résumé vide dans un dossier client, un brouillon de réponse générique envoyé à un prospect. Le passage est marqué en succès, donc personne ne regarde. Si la valeur de repli n'est pas acceptable comme résultat définitif, c'est Retry qu'il faut, pour que l'élément reste récupérable.</p>\n<p>Rollback n'annule que ce qu'écrivent les modules transactionnels, comme Data store ou MySQL, selon <a href=\"https://help.make.com/Overview-of-error-handling\" rel=\"noopener noreferrer\" target=\"_blank\">la documentation de Make</a>. Un courriel envoyé, une fiche créée dans le CRM ou un message posté restent. Placez donc l'appel au modèle avant les actions irréversibles, pas après : s'il échoue, rien n'est encore parti.</p>\n\n<h2 id=\"ne-pas-faire\">Ce que je déconseille</h2>\n<ul>\n<li>Compter sur les relances automatiques de Make pour tout 429 sans avoir testé ce que renvoie un plafond de dépense : chez OpenAI, c'est huit relances inutiles et une file qui grossit.</li>\n<li>Poser Skip seul, sans alerte sur la même route : c'est le moyen le plus sûr de perdre des demandes sans que personne ne le sache.</li>\n<li>Activer « Process data in order » sur un scénario d'IA sans branche budget : un crédit vide bloque toute la file jusqu'à ce que quelqu'un s'en aperçoive.</li>\n</ul>\n<p>Si vos automatisations tournent sur n8n plutôt que sur Make, la même logique y est détaillée dans <a href=\"/blog/workflow-erreur-n8n-ia\">le workflow d'erreur n8n pour les appels à Claude, OpenAI et Mistral</a>. Pour choisir quelles tâches valent une automatisation fiable avant d'en multiplier les scénarios, partez de <a href=\"/ressources/guides/taches-a-automatiser-pme\">notre guide des tâches à automatiser en premier</a>. Et si vous voulez des scénarios Make livrés avec ce tri, ces alertes et un test de chaque erreur avant la mise en production, c'est ce que nous faisons dans <a href=\"/services/automatisation-make\">nos missions d'automatisation Make</a>.</p>",
+      "html_en": "<h2 id=\"en-bref\">In short</h2>\n<p>Make error handling relies on five error handlers: Retry (formerly Break), Skip (formerly Ignore), Resume, Commit and Rollback. For a scenario that calls Claude, ChatGPT or Mistral, the right choice depends on the error the model provider returns, and Make does not read it the way you do: per its documentation, every 429 becomes a <code>RateLimitError</code>, which Make retries on its own for almost eight hours, even when that 429 means \"budget exhausted\".</p>\n<p>My rule for a model call: retry rate limits and overloads with Retry, stop spend limits and empty credit with an alert to whoever owns the budget, and send rejected data to a human with the item at fault. Sort the three on an error route, and test that sorting before going live.</p>\n\n<h2 id=\"definitions\">Error handler, error route, incomplete execution</h2>\n<p>A Make error handler is the module at the end of an error route: it decides what the scenario does when the module the route hangs off fails. You add the route by right-clicking the module, then \"Add error handler\"; it can hold other modules before the handler, such as a Slack alert. Per <a href=\"https://help.make.com/Overview-of-error-handling\" rel=\"noopener noreferrer\" target=\"_blank\">Make's overview</a>, a triggered handler consumes no operation.</p>\n<p>An incomplete execution is a scenario run that Make sets aside at the failing module, with its data and remaining steps, to resume later automatically or by hand. <a href=\"https://help.make.com/incomplete-executions\" rel=\"noopener noreferrer\" target=\"_blank\">Storing incomplete executions</a> is off by default; turn it on in scenario settings.</p>\n<p>Two names changed on 26 May 2026, per <a href=\"https://community.make.com/t/error-handlers-update/109506\" rel=\"noopener noreferrer\" target=\"_blank\">Make's community announcement</a>: Break became Retry and Ignore became Skip, with no change in behavior.</p>\n<table>\n<thead><tr><th>Handler</th><th>What it does</th><th>Run status</th><th>On an AI model call</th></tr></thead>\n<tbody>\n<tr><td>Retry (formerly Break)</td><td>Stores the failed bundle as an incomplete execution, retried automatically (3 tries every 15 minutes by default) or by hand</td><td>Warning</td><td>Rate limits, overloads; spend limits with automatic retry off</td></tr>\n<tr><td>Skip (formerly Ignore)</td><td>Drops the failed bundle and moves on</td><td>Success</td><td>A text the model rejects in a batch, always after an alert</td></tr>\n<tr><td>Resume</td><td>Replaces the failed output with a substitute value</td><td>Success</td><td>Rarely: only if the fallback is acceptable as a final result</td></tr>\n<tr><td>Commit</td><td>Stops the run and commits transactional changes</td><td>Warning</td><td>When completed steps stand on their own</td></tr>\n<tr><td>Rollback</td><td>Stops the run and reverts what it can; the default without a handler or incomplete executions</td><td>Error</td><td>Rarely first choice: it counts toward deactivation</td></tr>\n</tbody>\n</table>\n\n<h2 id=\"par-defaut\">What Make does when you planned nothing</h2>\n<p>Without a handler or incomplete executions, Make applies Rollback. After three errors in a row (the default \"Number of consecutive errors\") it deactivates the scenario; a webhook-triggered scenario is deactivated on the first error.</p>\n<p><a href=\"https://help.make.com/fix-errors-and-warnings\" rel=\"noopener noreferrer\" target=\"_blank\">Make's error types page</a> ties three types to HTTP codes: a 429 is a <code>RateLimitError</code>, a 502, 503 or 504 a <code>ConnectionError</code>, and a 401 or 403 an <code>AccountValidationError</code>, which no error handler can catch. For the first two, a scheduled scenario is suspended for 20 minutes and, with incomplete executions on, <a href=\"https://help.make.com/automatic-retry-of-incomplete-executions\" rel=\"noopener noreferrer\" target=\"_blank\">Make retries the run</a> 1, 11, 21 and 51 minutes, then 1h21, 1h51, 4h51 and 7h51 after the error: eight tries, ending in a warning rather than an error.</p>\n\n<h2 id=\"codes\">Claude, OpenAI and Mistral errors as Make sees them</h2>\n<table>\n<thead><tr><th>Situation</th><th>Anthropic (Claude)</th><th>OpenAI</th><th>Mistral AI</th><th>What Make does, by its codes</th><th>Handler to use</th></tr></thead>\n<tbody>\n<tr><td>Rate limit</td><td>429 <code>rate_limit_error</code></td><td>429, or 429 <code>slow_down</code></td><td>429, code <code>1300</code></td><td><code>RateLimitError</code>, retried</td><td>Retry, automatic</td></tr>\n<tr><td>Overload</td><td>529 <code>overloaded_error</code>; 500</td><td>503 <code>server_is_overloaded</code>; 500</td><td>429 or 503, codes <code>3505</code>, <code>3801</code>; 500, 502</td><td>502, 503: <code>ConnectionError</code>, retried; 500, 529: no documented mapping</td><td>Retry, automatic</td></tr>\n<tr><td>Spend limit you set</td><td>400 <code>invalid_request_error</code></td><td>429 <code>organization_spend_limit_exceeded</code>, <code>project_spend_limit_exceeded</code>, <code>api_key_spend_limit_exceeded</code></td><td>402, codes <code>2309</code> to <code>2313</code>, or <code>2300</code></td><td>OpenAI: treated as a rate limit, retried eight times</td><td>Budget alert, then Retry without automatic retry</td></tr>\n<tr><td>Credit exhausted, tier cap</td><td>429 with <code>enforced_spend_limit_reached</code>; 402 <code>billing_error</code></td><td>429 <code>credit_balance_exhausted</code>, <code>organization_usage_limit_exceeded</code></td><td>402, codes <code>2308</code>, <code>2303</code>, <code>2314</code></td><td>The 429s: treated as rate limits</td><td>Alert the payer, then Retry without automatic retry</td></tr>\n<tr><td>Invalid or revoked key</td><td>401</td><td>401</td><td>401</td><td><code>AccountValidationError</code>: not catchable</td><td>None: reconnect, watch Make's emails</td></tr>\n<tr><td>Rejected request</td><td>400; 413</td><td>400</td><td>400 (<code>3059</code>); 422</td><td>Not retried</td><td>Alert with the item, then Skip</td></tr>\n</tbody>\n</table>\n<p>Sources: <a href=\"https://platform.claude.com/docs/en/api/errors\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, <a href=\"https://developers.openai.com/api/docs/guides/error-codes\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI</a>, <a href=\"https://docs.mistral.ai/resources/error-glossary\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI</a>, <a href=\"https://help.make.com/fix-errors-and-warnings\" rel=\"noopener noreferrer\" target=\"_blank\">Make</a>. The Make column applies Make's rules to the providers' codes; the app you use may classify an error differently (Make's own page lists token exhaustion in an OpenAI module as a <code>RuntimeError</code>). Trigger each error once and read the type in the scenario history.</p>\n\n<h2 id=\"piege-429\">The 429 that is not a rate limit</h2>\n<p>OpenAI states that retrying billing, spend or quota errors won't restore access. Anthropic says a tier spend-cap 429 has no <code>retry-after</code> header and keeps failing. Make sees a 429 and retries for almost eight hours, with a warning status nobody reads, while work piles up as incomplete executions. With \"Process data in order\" on, <a href=\"https://help.make.com/fix-rate-limit-errors\" rel=\"noopener noreferrer\" target=\"_blank\">Make pauses the scenario</a> until they are processed. Conversely, an Anthropic spend limit you set returns a 400, which a Skip meant for oversized texts drops silently. See <a href=\"/blog/plafond-depense-api-ia\">capping AI API spend</a>.</p>\n\n<h2 id=\"module-ou-http\">Provider module or HTTP module</h2>\n<p>Make has apps for Anthropic Claude, OpenAI and Mistral AI, but you choose neither the error type nor the message they return. The HTTP \"Make a request\" module has an <a href=\"https://apps.make.com/http\" rel=\"noopener noreferrer\" target=\"_blank\">advanced option</a>, \"Return error if HTTP request fails\"; set to \"No\", the response passes through with its status code and body, which you can route on, at the cost of Make's automatic retries. If the provider module's error message contains the provider code, I keep it and filter on the message; if not, I use HTTP with the option off and, for transient errors, fail the item on purpose (for instance with a <a href=\"https://apps.make.com/code\" rel=\"noopener noreferrer\" target=\"_blank\">Make Code</a> <code>throw</code>, open beta, paid plans) to send it to a Retry route.</p>\n\n<h2 id=\"procedure\">Step by step</h2>\n<ol>\n<li>Turn on \"Store incomplete executions\" in scenario settings.</li>\n<li>Check \"Number of consecutive errors\"; I keep 3 on scenarios that write to accounting.</li>\n<li>Trigger each error once on a copy: a wrong key (401), a very low spend limit on a test project, workspace or key (the real spend error), an oversized text (400). Note the type and message Make shows.</li>\n<li>Add an error route to the model module, then a router with three filtered branches.</li>\n<li>Budget branch: alert the budget owner, then Retry with automatic completion off; rerun the stored executions once credit is back.</li>\n<li>Rejected-data branch: alert the process owner with the item ID, then Skip.</li>\n<li>Default branch: Retry with automatic completion on.</li>\n<li>Put scenario name, module, error type and message, and the item in every alert.</li>\n</ol>\n\n<h2 id=\"resume-rollback\">Resume and Rollback around an AI call</h2>\n<p>I almost never put Resume after a model call: the substitute travels on as a real answer while the run shows success. Rollback only reverts transactional modules such as Data store or MySQL; a sent email or a CRM record stays. Place the model call before irreversible actions.</p>\n\n<h2 id=\"ne-pas-faire\">What I advise against</h2>\n<ul>\n<li>Relying on Make's automatic retries for every 429 without testing what a spend limit returns.</li>\n<li>Using Skip without an alert on the same route.</li>\n<li>Turning on \"Process data in order\" on an AI scenario without a budget branch.</li>\n</ul>\n<p>On n8n, the same logic is covered in <a href=\"/blog/workflow-erreur-n8n-ia\">the n8n error workflow for Claude, OpenAI and Mistral calls</a>. To pick which tasks deserve automation first, see <a href=\"/ressources/guides/taches-a-automatiser-pme\">our guide to tasks to automate</a>, and for Make scenarios delivered with this sorting and a test of each error, <a href=\"/services/automatisation-make\">our Make automation work</a>.</p>"
+    }
+  ],
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/make-gestion-casiers-paper.webp",
+    "alt_fr": "Un homme trie des enveloppes dans un casier, un tapis en fait boucler, un collègue en porte une vers un grand disque bleu",
+    "alt_en": "A man files envelopes into a three-slot rack, a conveyor loops them back, a colleague carries one toward a big blue disc",
+    "side": "right"
+  }
+}

@@ -241,8 +241,8 @@ const expertiseData = author.expertise.length > 0
 // ── POURQUOI WAIMIA → prose-aside (kicker lateral + corps MDX en slot). ──
 const whyData = {
   type: 'prose-aside',
-  kicker_fr: '§ Pourquoi Waimia',
-  kicker_en: '§ Why Waimia',
+  kicker_fr: 'Pourquoi Waimia',
+  kicker_en: 'Why Waimia',
 } satisfies ProseAsideData;
 
 // ── PULLQUOTE MANIFESTE → bordered-pullquote (contenu generique, accent <i>). ──
@@ -260,8 +260,8 @@ const pullquoteData = {
 const essaysData = essays.length > 0
   ? ({
       type: 'signed-writing-list',
-      kicker_fr: '§ Articles de fond',
-      kicker_en: '§ Long-form articles',
+      kicker_fr: 'Articles de fond',
+      kicker_en: 'Long-form articles',
       title_fr: 'Ce que je publie',
       title_en: 'What I publish',
       items: essays.map((essay) => ({
@@ -311,8 +311,8 @@ const methodSteps = [
 ];
 const methodData = {
   type: 'method-diagram-list',
-  kicker_fr: '§ Méthode',
-  kicker_en: '§ Method',
+  kicker_fr: 'Méthode',
+  kicker_en: 'Method',
   title_fr: 'Comment je travaille',
   title_en: 'How I work',
   steps: methodSteps,
@@ -351,8 +351,8 @@ const curriculumEvents = [
 const curriculumData = curriculumEvents.length > 0
   ? ({
       type: 'curriculum-timeline',
-      kicker_fr: '§ Curriculum',
-      kicker_en: '§ Curriculum',
+      kicker_fr: 'Curriculum',
+      kicker_en: 'Curriculum',
       title_fr: 'Curriculum',
       title_en: 'Curriculum',
       emphasis: true,
@@ -388,8 +388,8 @@ const resourceRows = resourceGroups
 
 const publicationsData = {
   type: 'publications-panel',
-  kicker_fr: '§ Publications',
-  kicker_en: '§ Publications',
+  kicker_fr: 'Publications',
+  kicker_en: 'Publications',
   title_fr: 'Articles, notes, manifestes',
   title_en: 'Articles, notes, manifestos',
   manifesto_html_fr:
@@ -422,8 +422,8 @@ const socialData = socialItems.length > 0
       tone: 'ink',
       pad: 'base',
       topRule: true,
-      kicker_fr: '§ Suivre',
-      kicker_en: '§ Follow',
+      kicker_fr: 'Suivre',
+      kicker_en: 'Follow',
       items: socialItems.map((item) => ({ label: item.label, href: item.url, external: item.external })),
     } satisfies KeywordStripData)
   : null;
@@ -431,8 +431,8 @@ const socialData = socialItems.length > 0
 // ── CTA DE CLOTURE → closing-cta-band (ink, accent <em>). ──
 const ctaData = {
   type: 'closing-cta-band',
-  kicker_fr: '§ Travailler ensemble',
-  kicker_en: '§ Work together',
+  kicker_fr: 'Travailler ensemble',
+  kicker_en: 'Work together',
   h2_html_fr: 'Quarante-cinq minutes pour <em>repérer ce qui vaut le coup.</em>',
   h2_html_en: 'On Tuesday we wire.<em> On Friday we measure.</em>',
   button_label_fr: `${AUDIT_BOOKING_LABEL.fr} →`,

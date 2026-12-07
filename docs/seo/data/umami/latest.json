@@ -1,0 +1,54 @@
+{
+  "readAt": "2026-12-06T21:13:00+01:00",
+  "status": "ok",
+  "source": "Umami Cloud, tableau de bord lu dans Chrome",
+  "websiteId": "28ad2e51-a08d-4a77-88b0-5820e08b267a",
+  "segment": { "id": "93171031-bd3f-4824-811b-c058daba6290", "name": "Visiteurs réels (hors Singapour et Chine)", "applied": true },
+  "period": "7 derniers jours",
+  "kpi": { "visitors": 128, "visits": 134, "views": 163, "bounceRatePct": 87, "visitDurationSeconds": 18 },
+  "topPages": [
+    { "path": "/", "visitors": 16 },
+    { "path": "/blog/claude-pro-vs-team", "visitors": 7 },
+    { "path": "/services/mvp-saas", "visitors": 5 },
+    { "path": "/services/automatisation-n8n", "visitors": 4 },
+    { "path": "/ressources/guides/grok", "visitors": 3 },
+    { "path": "/services/site-web-ia", "visitors": 3 },
+    { "path": "/tarifs", "visitors": 3 },
+    { "path": "/library/family/split-media", "visitors": 2 },
+    { "path": "/course-category/wordpress", "visitors": 2 },
+    { "path": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots", "visitors": 2 }
+  ],
+  "referrers": [
+    { "referrer": "google.com", "visitors": 23 },
+    { "referrer": "chatgpt.com", "visitors": 1 },
+    { "referrer": "com.linkedin.android", "visitors": 1 },
+    { "referrer": "search.google.com", "visitors": 1 },
+    { "referrer": "qwant.com", "visitors": 1 },
+    { "referrer": "fr.search.yahoo.com", "visitors": 1 },
+    { "referrer": "balzeo.com", "visitors": 1 }
+  ],
+  "countries": [
+    { "country": "France", "visitors": 37 },
+    { "country": "United States", "visitors": 37 },
+    { "country": "Brazil", "visitors": 6 },
+    { "country": "Vietnam", "visitors": 4 },
+    { "country": "Malaysia", "visitors": 3 },
+    { "country": "Indonesia", "visitors": 3 },
+    { "country": "Hong Kong SAR China", "visitors": 3 },
+    { "country": "Colombia", "visitors": 3 },
+    { "country": "India", "visitors": 2 },
+    { "country": "Ireland", "visitors": 2 }
+  ],
+  "events": {
+    "total": 12,
+    "unique": 5,
+    "rows": [
+      { "name": "lecture_50", "count": 7 },
+      { "name": "cta_ressource", "count": 2 },
+      { "name": "cta_audit", "count": 1 },
+      { "name": "contact_submitted", "count": 1 },
+      { "name": "lecture_90", "count": 1 }
+    ]
+  },
+  "note": "Page Events : 10 visiteurs et 10 visites ont déclenché des événements. Tableau Event / Count lu dans l'onglet « Chart ». La section 15 « Umami » de docs/seo/ROUTINE.md est absente de main au 2026-12-06 (sections 0 à 14 seulement) ; lecture faite selon le prompt de la tâche."
+}

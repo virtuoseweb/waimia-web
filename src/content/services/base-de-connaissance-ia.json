@@ -3,11 +3,11 @@
   "title_fr": "Base de connaissance IA pour entreprise · Waimia",
   "seoTitle_fr": "Base de connaissance IA pour entreprise : réponses sourcées",
   "title_en": "AI knowledge base for business · Waimia",
-  "description_fr": "Une base de connaissance IA répond depuis vos documents, cite ses sources et respecte les droits d'accès. L'audit gratuit de 45 min dit si elle vaut le coût.",
+  "description_fr": "Assistant IA pour la base de connaissance de votre entreprise : projet Claude, module de votre wiki ou sur mesure. Réponses sourcées, droits respectés.",
   "description_en": "An AI knowledge base answers from your documents, cites its sources and respects access rights. The free 45-minute audit tells whether it is worth the cost.",
   "slug": "base-de-connaissance-ia",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-06",
   "category": "agents",
   "tags": [
     "base-de-connaissance-ia",
@@ -41,6 +41,10 @@
       "a": "Oui. Une base de connaissance réduit les réponses inventées, elle ne les supprime pas. D'où les sources citées à chaque réponse, et un assistant qui doit dire qu'il ne sait pas quand rien ne correspond. Nous mesurons la qualité sur une liste de questions réelles avant d'ouvrir l'outil à l'équipe."
     },
     {
+      "q": "Comment l'assistant suit-il les mises à jour des documents ?",
+      "a": "Quand un document change dans votre outil, l'index se met à jour et l'assistant répond ensuite avec la nouvelle version. Le point faible n'est pas technique : un document périmé reste une source tant que personne ne le retire. Nous désignons donc un responsable par famille de documents, qui remplace ou retire les versions dépassées, et le journal des questions montre ce qui manque ou ce qui se contredit. Ces règles de mise à jour vous sont remises à la passation."
+    },
+    {
       "q": "Combien ça coûte ?",
       "a": "Après l'audit gratuit, le cadrage se fait par un sprint de 10 heures à {{prix.sprint}} € HT, comme sur la page tarifs. Le reste se chiffre sur devis : le prix dépend du volume de documents, du nombre de sources à brancher et de la finesse des droits d'accès. L'audit vérifie d'abord qu'une solution simple, sans développement, ne répond pas déjà au besoin."
     }
@@ -67,8 +71,12 @@
       "a": "Yes. A knowledge base reduces made-up answers, it does not remove them. That is why each answer cites its sources and the assistant must say it does not know when nothing matches. We measure quality on a list of real questions before opening it to the team."
     },
     {
+      "q": "How does the assistant keep up with document updates?",
+      "a": "When a document changes in your tool, the index updates and the assistant then answers with the new version. The weak point is not technical: an outdated document stays a source as long as nobody removes it. So we name an owner per document family, who replaces or removes superseded versions, and the question log shows what is missing or contradictory. These update rules are handed over to you at the end of the engagement."
+    },
+    {
       "q": "How much does it cost?",
-      "a": "Quoted after the free audit. Cost depends mostly on document volume, the number of sources to connect and how fine-grained access rights are. The audit first checks whether a simple, no-development solution meets the need."
+      "a": "After the free audit, scoping is a 10-hour sprint at {{prix.sprint}} € excl. VAT, as on the pricing page. The rest is quoted: the price depends on document volume, the number of sources to connect and how fine-grained access rights are. The audit first checks whether a simple, no-development solution already meets the need."
     }
   ],
   "sections": [
@@ -83,9 +91,9 @@
       },
       "kicker_fr": "§ Base de connaissance IA",
       "kicker_en": "§ AI knowledge base",
-      "h1_fr": "Base de connaissance IA : vos documents, chaque réponse avec sa source",
+      "h1_fr": "Base de connaissance IA pour entreprise : vos documents, chaque réponse avec sa source",
       "h1_en": "AI knowledge base: your documents, every answer with its source",
-      "lede_fr": "Vos procédures, offres et comptes rendus existent déjà, mais restent introuvables quand on en a besoin. Nous branchons sur ces documents un assistant qui répond en français aux questions de votre équipe, avec la source. Audit gratuit de 45 minutes, cadrage de 10 heures à {{prix.sprint}} € HT, puis un pilote sur un seul service ; le reste se chiffre selon le volume de documents.",
+      "lede_fr": "Vos procédures, offres et comptes rendus existent déjà, mais restent introuvables quand on en a besoin. Nous en faisons une base de connaissance IA d’entreprise qui répond en français aux questions de votre équipe, avec la source. Audit gratuit de 45 minutes, cadrage de 10 heures à {{prix.sprint}} € HT, puis un pilote sur un seul service ; le reste se chiffre selon le volume de documents.",
       "lede_en": "Your procedures, offers, meeting notes and standard replies already exist, but cannot be found when needed. An AI knowledge base answers your team's questions in plain language, drawn from your documents, with the source.",
       "badges": [
         {
@@ -157,6 +165,13 @@
       "answer_en": "An AI knowledge base (or company knowledge base) is an internal assistant connected to your documents. It answers with what your company has written, not with what a model knows in general: procedures, contract templates, product sheets, tickets. Every answer points to the original document, and each person only sees what they can already open."
     },
     {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "figures": [],
+      "html_fr": "<h2>Chatbot interne d'entreprise : ce que c'est</h2>\n<p>Un chatbot interne est un assistant que vos salariés interrogent en langage courant sur les documents de l'entreprise : une procédure, une clause type, un tarif, la marche à suivre pour un dossier. Chaque réponse indique le document d'où elle vient, pour que la personne puisse le vérifier.</p>\n<p>Il se distingue d'un chatbot client par son public et ses droits. Le chatbot client répond à vos clients, depuis votre documentation et vos outils, et passe la main à une personne quand il le faut ; il a sa propre page, <a href=\"/services/agent-support-client\">chatbot et agent de service client</a>. Le chatbot interne répond à vos salariés, identifiés, sur des documents qui ne doivent pas sortir de l'entreprise : chacun n'y reçoit que ce qu'il a déjà le droit d'ouvrir.</p>\n<p>La base de connaissance est ce qui le rend utile : sans elle, il répond avec ce que le modèle sait en général ; avec elle, il répond avec ce que votre entreprise a écrit. Les sections suivantes décrivent cette base et les façons de la mettre en place.</p>",
+      "html_en": "<h2>Internal company chatbot: what it is</h2>\n<p>An internal chatbot is an assistant your employees ask, in plain language, about company documents: a procedure, a contract template, a price, the steps for a case. Every answer names the document it comes from, so the person can check it.</p>\n<p>It differs from a customer chatbot in audience and rights. A customer chatbot answers your customers, from your documentation and your tools, and hands over to a person when needed; it has its own page, <a href=\"/services/agent-support-client\">customer service chatbot and agent</a>. An internal chatbot answers your employees, who are identified, on documents that must not leave the company: each person only gets what they are already allowed to open.</p>\n<p>The knowledge base is what makes it useful: without it, the chatbot answers from what the model knows in general; with it, it answers from what your company has written. The next sections describe that base and the ways to set it up.</p>"
+    },
+    {
       "type": "tech-when-dual",
       "background": "paper",
       "kicker_fr": "§ Décision",
@@ -191,6 +206,87 @@
         "Nobody will own keeping the documents up to date",
         "The real problem is a poorly used tool, not unfindable knowledge"
       ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Choisir",
+      "kicker_en": "§ Choosing",
+      "heading_fr": "Assistant IA sur vos documents : Claude Projects, Copilot ou solution sur mesure",
+      "heading_en": "AI assistant on your documents: Claude Projects, Copilot or a custom solution",
+      "caption_fr": "Projets Claude et Copilot décrits d'après les pages d'aide et de prix de leurs éditeurs, relevées le 6 décembre 2026 (liens sous le tableau). Prix Waimia hors taxes, publics sur la page tarifs ; licences Claude et Microsoft en sus.",
+      "caption_en": "Claude projects and Copilot as described on the vendors' help and pricing pages, read on 6 December 2026 (links below the table). Waimia prices excl. VAT, on the pricing page; Claude and Microsoft licences extra.",
+      "columns_fr": [
+        "Option",
+        "Le bon choix si",
+        "Ce qu'elle ne fait pas",
+        "Ce que ça coûte"
+      ],
+      "columns_en": [
+        "Option",
+        "Right choice if",
+        "What it does not do",
+        "What it costs"
+      ],
+      "rows_fr": [
+        [
+          "Un projet Claude partagé",
+          "Quelques dizaines de documents stables, une équipe sur Claude Team ou Enterprise : documents et instructions du projet servent à chaque conversation, partage en lecture ou en écriture",
+          "Ne lit pas vos outils en continu : un document modifié se recharge à la main ; pas de droits d'accès document par document",
+          "Les licences Claude ; aucun développement"
+        ],
+        [
+          "Microsoft 365 Copilot",
+          "Vos documents vivent déjà dans SharePoint et OneDrive, avec des partages bien tenus : Copilot s'appuie sur les droits existants de chaque utilisateur",
+          "Ne corrige pas des partages trop larges : il remonte tout ce que l'utilisateur peut déjà ouvrir. Ne trie pas les documents",
+          "26,00 € HT par utilisateur et par mois en paiement annuel (Copilot Business : 18,20 € HT au tarif normal, 15,60 € HT en offre le 6 décembre 2026, jusqu'à 300 utilisateurs) ; applications Microsoft 365 non incluses"
+        ],
+        [
+          "Le module IA de votre outil de documentation",
+          "Tout votre savoir vit déjà dans un seul wiki ou un seul drive, bien tenu",
+          "Ignore ce qui vit ailleurs (messagerie, outil métier, tickets) ; vous dépendez des réglages de l'éditeur",
+          "L'option de l'éditeur, par utilisateur le plus souvent"
+        ],
+        [
+          "Un assistant sur mesure",
+          "Le savoir est éparpillé entre plusieurs outils, les droits d'accès doivent être repris tels quels, ou un agent doit s'en servir pour agir",
+          "Ne remplace pas le tri des documents ni la personne qui les tient à jour",
+          "Audit gratuit, puis sprint de cadrage à {{prix.sprint}} € HT pour 10 heures ; le reste sur devis"
+        ]
+      ],
+      "rows_en": [
+        [
+          "A shared Claude project",
+          "A few dozen stable documents, a team on Claude Team or Enterprise: project files and instructions apply to every chat, shareable with view or edit rights",
+          "Does not read your tools continuously; no per-document access rights",
+          "Claude licences; no development"
+        ],
+        [
+          "Microsoft 365 Copilot",
+          "Your documents already live in SharePoint and OneDrive, with well-kept sharing: Copilot relies on each user's existing rights",
+          "Does not fix over-broad sharing: it surfaces whatever the user can already open. Does not sort documents",
+          "26.00 € excl. VAT per user per month, billed annually (Copilot Business: 18.20 € excl. VAT list price, 15.60 € excl. VAT on offer on 6 December 2026, up to 300 users); Microsoft 365 apps not included"
+        ],
+        [
+          "Your documentation tool's AI add-on",
+          "All your knowledge already lives in one well-kept wiki or drive",
+          "Ignores what lives elsewhere; you depend on the vendor's settings",
+          "The vendor's add-on, usually per user"
+        ],
+        [
+          "A custom assistant",
+          "Knowledge spread across several tools, access rights must be mirrored, or an agent must act on it",
+          "Does not replace sorting documents or the person who keeps them current",
+          "Free audit, then a 10-hour scoping sprint at {{prix.sprint}} € excl. VAT; the rest quoted"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "figures": [],
+      "html_fr": "<h3>Claude Projects</h3>\n<p>Un projet réunit des documents, du texte ou du code, et des instructions propres au projet : Claude s'en sert dans chaque conversation du projet (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude, « What are projects? »</a>). Les projets existent sur toutes les offres, gratuite comprise, qui est limitée à cinq projets. Sur les offres payantes (Pro, Max, Ultra, Team, Enterprise), Claude passe seul en mode RAG quand les documents approchent la limite du contexte, et la capacité peut être multipliée jusqu'à 10 (<a href=\"https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Claude, « Retrieval augmented generation (RAG) for projects »</a>). Sur Team et Enterprise, un projet classique se partage avec les membres de l'organisation, mais pas la nouvelle version en bêta ; un membre en lecture seule y voit tout le contenu, documents et instructions compris (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">même article</a>).</p>\n<h3>Microsoft 365 Copilot</h3>\n<p>Copilot respecte les droits SharePoint et OneDrive existants : il ne résume et ne cite que ce que l'utilisateur est déjà autorisé à consulter. Un contenu déjà trop partagé remonte donc à toute personne qui y a accès (<a href=\"https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-architecture-data-protection-auditing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft Learn, « Data protection and auditing for Microsoft Copilot »</a>). Vérifiez vos partages avant de l'activer.</p>\n<p>Copilot Chat est inclus sans frais supplémentaires avec un abonnement Microsoft 365 éligible, mais il s'appuie sur le web ; la conversation ancrée dans vos données professionnelles relève de la licence Microsoft 365 Copilot, à 26,00 € HT par utilisateur et par mois en paiement annuel (<a href=\"https://www.microsoft.com/fr-fr/copilot/pricing/enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, offres et prix de Copilot pour les grandes entreprises</a>). Pour une structure de 300 utilisateurs au plus, Microsoft 365 Copilot Business coûte 18,20 € HT par utilisateur et par mois au tarif normal, affiché à 15,60 € HT en offre le 6 décembre 2026 (<a href=\"https://www.microsoft.com/fr-fr/microsoft-365/business/microsoft-365-plans-and-pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, tarifs Microsoft 365 pour les PME</a>). Les applications Microsoft 365 ne sont pas incluses dans ces prix, relevés le 6 décembre 2026.</p>\n<h3>Quand le sur-mesure se justifie</h3>\n<p>Il se justifie quand l'un de ces quatre points est bloquant.</p>\n<ul>\n<li><strong>Le volume.</strong> Vos documents dépassent ce qu'un projet absorbe, même en mode RAG.</li>\n<li><strong>Les sources multiples.</strong> Le savoir est réparti entre un drive, une messagerie, un outil métier et des tickets, et non dans un seul espace.</li>\n<li><strong>Les droits fins.</strong> Les droits doivent suivre chaque document : dans un projet partagé, un membre voit tout le projet, et Copilot vaut ce que valent vos partages SharePoint.</li>\n<li><strong>La traçabilité.</strong> Il vous faut la source de chaque réponse et un journal des questions posées, pour voir ce qui manque dans la documentation.</li>\n</ul>\n<p>Si aucun ne vous concerne, un projet Claude ou Copilot suffit, et c'est ce que vérifie d'abord l'<a href=\"/audit-ia-pme\">audit gratuit</a>.</p>",
+      "html_en": "<h3>Claude Projects</h3>\n<p>A project gathers documents, text or code, and project-specific instructions: Claude uses them in every chat of the project (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">Claude help, \"What are projects?\"</a>). Projects exist on every plan, the free one included, which is limited to five projects. On paid plans (Pro, Max, Ultra, Team, Enterprise), Claude switches to RAG mode on its own when documents approach the context limit, and capacity can grow up to 10 times (<a href=\"https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects\" rel=\"noopener noreferrer\" target=\"_blank\">Claude help, \"Retrieval augmented generation (RAG) for projects\"</a>). On Team and Enterprise, a classic project can be shared with the members of the organisation, but the new beta version cannot; a view-only member sees everything in it, documents and instructions included (<a href=\"https://support.claude.com/en/articles/9517075-what-are-projects\" rel=\"noopener noreferrer\" target=\"_blank\">same article</a>).</p>\n<h3>Microsoft 365 Copilot</h3>\n<p>Copilot respects existing SharePoint and OneDrive permissions: it only summarises and references content the user is already authorised to access. Content that is already over-shared therefore surfaces to anyone who has access to it (<a href=\"https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-architecture-data-protection-auditing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft Learn, \"Data protection and auditing for Microsoft Copilot\"</a>). Check your sharing before turning it on.</p>\n<p>Copilot Chat is included at no extra cost with an eligible Microsoft 365 subscription, but it is grounded in the web; the chat grounded in your work data comes with the Microsoft 365 Copilot licence, at 26.00 € excl. VAT per user per month, billed annually (<a href=\"https://www.microsoft.com/fr-fr/copilot/pricing/enterprise\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, Copilot plans and pricing for large organisations</a>). For organisations of up to 300 users, Microsoft 365 Copilot Business has a list price of 18.20 € excl. VAT per user per month, shown at 15.60 € excl. VAT on offer on 6 December 2026 (<a href=\"https://www.microsoft.com/fr-fr/microsoft-365/business/microsoft-365-plans-and-pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Microsoft, Microsoft 365 pricing for small and medium businesses</a>). Microsoft 365 apps are not included in these prices, read on 6 December 2026.</p>\n<h3>When a custom build is justified</h3>\n<p>It is justified when one of these four points is a blocker.</p>\n<ul>\n<li><strong>Volume.</strong> Your documents exceed what a project can absorb, even in RAG mode.</li>\n<li><strong>Multiple sources.</strong> Knowledge is spread across a drive, a mailbox, a business tool and tickets, not held in one place.</li>\n<li><strong>Fine-grained rights.</strong> Rights must follow each document: in a shared project, a member sees the whole project, and Copilot is only as good as your SharePoint sharing.</li>\n<li><strong>Traceability.</strong> You need the source of every answer and a log of the questions asked, to see what is missing in the documentation.</li>\n</ul>\n<p>If none applies, a Claude project or Copilot is enough, and that is what the <a href=\"/audit-ia-pme\">free audit</a> checks first.</p>"
     },
     {
       "type": "editorial-prose",
@@ -420,10 +516,16 @@
           "a_en": "Yes. A knowledge base reduces made-up answers, it does not remove them. That is why each answer cites its sources and the assistant must say it does not know when nothing matches. We measure quality on a list of real questions before opening it to the team."
         },
         {
+          "q_fr": "Comment l'assistant suit-il les mises à jour des documents ?",
+          "q_en": "How does the assistant keep up with document updates?",
+          "a_fr": "Quand un document change dans votre outil, l'index se met à jour et l'assistant répond ensuite avec la nouvelle version. Le point faible n'est pas technique : un document périmé reste une source tant que personne ne le retire. Nous désignons donc un responsable par famille de documents, qui remplace ou retire les versions dépassées, et le journal des questions montre ce qui manque ou ce qui se contredit. Ces règles de mise à jour vous sont remises à la passation.",
+          "a_en": "When a document changes in your tool, the index updates and the assistant then answers with the new version. The weak point is not technical: an outdated document stays a source as long as nobody removes it. So we name an owner per document family, who replaces or removes superseded versions, and the question log shows what is missing or contradictory. These update rules are handed over to you at the end of the engagement."
+        },
+        {
           "q_fr": "Combien ça coûte ?",
           "q_en": "How much does it cost?",
           "a_fr": "Après l'audit gratuit, le cadrage se fait par un sprint de 10 heures à {{prix.sprint}} € HT, comme sur la page tarifs. Le reste se chiffre sur devis : le prix dépend du volume de documents, du nombre de sources à brancher et de la finesse des droits d'accès. L'audit vérifie d'abord qu'une solution simple, sans développement, ne répond pas déjà au besoin.",
-          "a_en": "Quoted after the free audit. Cost depends mostly on document volume, the number of sources to connect and how fine-grained access rights are. The audit first checks whether a simple, no-development solution meets the need."
+          "a_en": "After the free audit, scoping is a 10-hour sprint at {{prix.sprint}} € excl. VAT, as on the pricing page. The rest is quoted: the price depends on document volume, the number of sources to connect and how fine-grained access rights are. The audit first checks whether a simple, no-development solution already meets the need."
         }
       ]
     },
@@ -451,6 +553,38 @@
           "variant": "ghost"
         }
       ]
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic, Claude Help Center, « What are projects? », lu le 30 novembre 2026",
+      "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Help Center, « How can I create and manage projects? », lu le 30 novembre 2026",
+      "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Help Center, « Retrieval augmented generation (RAG) for projects », lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/11473015-retrieval-augmented-generation-rag-for-projects",
+      "type": "enterprise"
+    },
+    {
+      "name": "Microsoft, Microsoft Learn, « Data protection and auditing for Microsoft Copilot », lu le 6 décembre 2026",
+      "url": "https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-architecture-data-protection-auditing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Microsoft, « Offres et prix de Microsoft Copilot pour les entreprises », lu le 6 décembre 2026",
+      "url": "https://www.microsoft.com/fr-fr/copilot/pricing/enterprise",
+      "type": "enterprise"
+    },
+    {
+      "name": "Microsoft, « Tarifs Microsoft 365 pour les PME : offres et fonctionnalités », lu le 6 décembre 2026",
+      "url": "https://www.microsoft.com/fr-fr/microsoft-365/business/microsoft-365-plans-and-pricing",
+      "type": "enterprise"
     }
   ]
 }

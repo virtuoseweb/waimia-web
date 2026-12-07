@@ -16,6 +16,7 @@ import CtaFinal from '../../../components/sections/CtaFinal.astro';
 import ToolIntro from '../../../components/ui/organisms/conversion/ToolIntro.astro';
 import CharterDocument from '../../../components/ui/organisms/conversion/CharterDocument.astro';
 import LeadCaptureBand from '../../../sections/lead-capture-band/Component.astro';
+import EditorialProse from '../../../sections/editorial-prose/Component.astro';
 import UsedServiceCallout from '../../../sections/used-service-callout/Component.astro';
 import { toolExit } from '../../../lib/internal-mesh';
 import ResourceLinks from '../../../components/ui/organisms/conversion/ResourceLinks.astro';
@@ -24,7 +25,7 @@ import { SITE } from '../../../site.config';
 import { CHARTE_HREF, auditCtaFinal } from '../../../data/conversion';
 import { charterArticles } from '../../../data/charte-ia-pme';
 
-const title = 'Charte IA pour PME et TPE : modèle gratuit (PDF et Word)';
+const title = "Charte IA d'entreprise : modèle gratuit pour PME (PDF, Word)";
 const description = "Charte IA pour PME et TPE : modèle gratuit en neuf articles (outils autorisés, données interdites, validation humaine). Word sans e-mail, PDF par e-mail.";
 const ld = buildArticle({
   headline: title,
@@ -53,8 +54,8 @@ const exit = toolExit('/ressources/outils/charte-ia-entreprise');
   />
   <ToolIntro
     illustration={hero}
-    h1="Charte IA pour PME : un modèle à adapter"
-    lede={`Une charte IA est le document interne qui fixe quels outils d'IA vos équipes utilisent, avec quelles données, et qui relit ce qui en sort. Le modèle tient en ${charterArticles.length} articles courts, lisibles en entier ci-dessous, et vaut pour Claude, ChatGPT, Gemini ou une IA intégrée à vos logiciels. Adaptez-le à votre entreprise, exportez-le en Word.`}
+    h1="Charte IA d'entreprise : un modèle à adapter pour PME"
+    lede={`Une charte IA d'entreprise est le document interne qui fixe quels outils d'IA vos équipes utilisent, avec quelles données, et qui relit ce qui en sort. Le modèle tient en ${charterArticles.length} articles courts, lisibles en entier ci-dessous, et vaut pour Claude, ChatGPT, Gemini ou une IA intégrée à vos logiciels. Adaptez-le à votre entreprise, exportez-le en Word.`}
     facts={[
       { label: 'Format', value: 'En ligne, Word, PDF par e-mail' },
       { label: 'Longueur', value: `${charterArticles.length} articles, 8 min de lecture` },
@@ -62,6 +63,7 @@ const exit = toolExit('/ressources/outils/charte-ia-entreprise');
     ]}
   />
   <CharterDocument />
+  <EditorialProse lang="fr" data={{ type: 'editorial-prose', background: 'paper-2', html_fr: "<h2>Conformité IA en entreprise : ce que la charte couvre</h2>\n<p>Une charte n'est pas un dossier de conformité, mais c'est la pièce qui montre le plus simplement ce que vous avez mis en place. L'article 4 du règlement européen sur l'IA, applicable depuis le 2 février 2025, impose aux entreprises qui utilisent des systèmes d'IA de prendre des mesures pour favoriser le développement de la maîtrise de l'IA par leur personnel. Le règlement (UE) 2026/1744, en vigueur depuis juillet 2026, a précisé que cette obligation ne force pas à garantir un niveau donné de maîtrise à chaque personne. D'après la FAQ de la Commission, aucune formation obligatoire ni aucun certificat n'est exigé, et un registre interne des formations et des initiatives peut documenter la démarche.</p>\n<p>Les articles 8 et 9 du modèle font ce travail : un référent, une formation initiale avec un rappel annuel, une révision datée. Rien ne vous oblige à nommer un responsable de l'IA ni à créer une structure de gouvernance, la Commission le dit explicitement. Le référent est un choix d'organisation, pas une exigence.</p>\n<p>Dans une TPE, le référent est souvent le dirigeant, et la formation tient en une séance où l'on passe en revue la liste des outils autorisés et les données interdites de l'article 3. Dans une PME où plusieurs services utilisent des outils différents, je conseille un référent distinct de la direction : il reçoit les signalements de l'article 9 et tient la liste des outils à jour.</p>\n<p>La charte ne remplace pas l'analyse de vos traitements de données personnelles, ni les obligations de transparence du règlement si vous mettez un assistant face à vos clients. Notre page <a href=\"/conformite-ia\">conformité IA</a> et le <a href=\"/ressources/guides/ai-act-pme-calendrier\">calendrier de l'AI Act pour les PME</a> disent ce qui s'applique à une entreprise de votre taille. Pour choisir par quelle tâche commencer, l'<a href=\"/audit-ia-pme\">audit gratuit de 45 minutes</a> passe vos process en revue.</p>" }} />
   <LeadCaptureBand lang="fr" data={{ type: 'lead-capture-band', lead_magnet: 'charte-ia-entreprise', background: 'ink', anchor_id: 'recevoir-le-pdf' }} />
   <ResourceLinks exclude={['charte']} />
   {exit && <div class="wrap-wide"><UsedServiceCallout data={exit} lang="fr" /></div>}

@@ -103,6 +103,51 @@ que les autres taisent, on préfère un système qui tourne à une démo qui bri
 - **Définition nette** des notions clés (« X est… »), autonome.
 - **Fin de page** = la prochaine étape concrète du lecteur, puis le tunnel du silo (section 5).
 
+## 4 bis. Copy de conversion (04c) : la zone vente
+
+Source : pack SEO du 6/12/2026, rapport complet, chapitre 16.11 (tâche L14). Une page de
+service a deux zones, qui n'ont pas le même registre.
+
+- **Zone vente** : hero, douleurs, coût, offres, garanties, CTA. On écrit pour que le
+  prospect se reconnaisse et décide. Phrases courtes, le prospect au centre.
+- **Zone expertise** : définition, méthode détaillée, déclinaisons, FAQ longue. Elle garde
+  le registre des sections 3 et 4, qui porte le SEO et le GEO.
+
+Mécaniques autorisées en zone vente :
+
+1. **La douleur dans les mots du client** : un détail qu'il vit, pas une explication
+   (« vous ressaisissez les mêmes données dans trois outils »).
+2. **Un titre qui pose l'objection** plutôt qu'un titre qui décrit (« Le sur-mesure vous
+   paraît cher ? » plutôt que « Ce que nous construisons »). Un ou deux par page.
+3. **L'ancrage** : comparer le prix à ce que le client paie déjà (abonnements, heures de
+   ressaisie), avec ses propres chiffres ou un exemple étiqueté « exemple ».
+4. **Une paire de contraste courte**, une seule par zone (« Le code est à vous. »). Pas en
+   série : la règle « zéro slop » de la section 3 s'applique toujours.
+5. **Prix, délai et inversion du risque tôt dans la page** : prix ferme, code livré,
+   garantie. Les prix passent par les jetons de `src/data/pricing.ts` (`{{prix.sprint}}`…),
+   jamais en dur, pour qu'aucune page ne contredise la grille.
+6. **Chaque étape de méthode finit par ce que le client obtient**
+   (« → vous validez l'écran avant qu'on écrive une ligne de code »).
+7. **La ligne de réassurance sous le CTA** : durée, absence d'engagement, ce qui suit
+   (« 30 minutes, sans engagement, prix ferme après cadrage »), si elle est vraie.
+
+Interdits, en plus de ceux de la section 2 bis :
+
+- un chiffre de résultat qui ne vient pas d'un cas de `src/content/cases/` ou d'une source
+  citée (pas de « +40 % », de « 95 % d'adoption » ni de « ROI en 6 mois ») ;
+- deux prix différents pour la même offre selon la page ;
+- le vocabulaire générique d'agence (« experts », « solutions », « performances »)
+  à la place du détail ;
+- un hero qui définit au lieu de vendre : la définition descend en zone expertise
+  (bloc `direct-answer` ou `definition-extract`), le hero garde la requête cible dans le H1 ;
+- un hero dont le bas du CTA passe sous la ligne de flottaison à 390×844 : on raccourcit
+  le chapô plutôt que de pousser le bouton.
+
+Exemple de réécriture, tiré du rapport (`/services/applications-internes`) : H1
+« Application métier sur mesure : votre process, pas celui d'un éditeur » (la requête en
+tête), H2 « Ce qu'on construit (et ce qu'on refuse de construire) », une section « Vous
+vous reconnaissez ? » en quatre cartes de douleurs, puis la section coût.
+
 ## 5. Le tunnel de chaque contenu
 
 Chaque article, actualité, comparatif et outil donne du poids à son silo

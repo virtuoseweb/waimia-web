@@ -6,7 +6,7 @@
   "description_en": "Claude Cowork has been merging into Claude since 16 September 2026: where each feature went, price, Windows version and admin settings.",
   "slug": "claude-cowork",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-01",
   "category": "claude",
   "tags": [
     "claude-cowork",
@@ -73,6 +73,11 @@
       "url": "https://www.anthropic.com/news/claude-for-small-business",
       "type": "enterprise",
       "publishedAt": "2026-05-13"
+    },
+    {
+      "name": "Aide de Claude, « Set up and manage the new unified Claude experience for your Team organization », lu le 1er décembre 2026",
+      "url": "https://support.claude.com/en/articles/18342806",
+      "type": "enterprise"
     }
   ],
   "faq_fr": [
@@ -94,7 +99,7 @@
     },
     {
       "q": "Mon équipe est en Team ou Enterprise : qu'est-ce qui change ?",
-      "a": "Sur Team, la fusion est en bêta ; sur Enterprise, elle est disponible là où l'option « Chat and Cowork unified » est activée. Relisez vos réglages d'administration de Cowork avant de l'activer."
+      "a": "Sur Team, l'option « Chat and Cowork unified » s'est activée d'office le 1er décembre 2026, sauf si un propriétaire l'avait gardée éteinte, et l'expérience séparée disparaît le 1er février 2027. Sur Enterprise, la fusion est disponible là où cette option est activée. Relisez vos réglages de connecteurs et d'accès réseau dans les paramètres de l'organisation."
     },
     {
       "q": "Où sont passées mes tâches planifiées et mes dossiers ?",
@@ -294,7 +299,7 @@
         [
           "Team et Enterprise",
           "Conversation et Cowork séparés",
-          "Team : fusion en bêta. Enterprise : disponible là où l'option « Chat and Cowork unified » est activée"
+          "Team : « Chat and Cowork unified » actif d'office depuis le 1er décembre 2026, expérience séparée retirée le 1er février 2027. Enterprise : disponible là où l'option est activée"
         ]
       ],
       "rows_en": [
@@ -336,7 +341,7 @@
         [
           "Team and Enterprise",
           "Chat and Cowork separate",
-          "Team: merge in beta. Enterprise: available where the \"Chat and Cowork unified\" option is turned on"
+          "Team: \"Chat and Cowork unified\" on by default since 1 December 2026, separate experience retired on 1 February 2027. Enterprise: available where the option is turned on"
         ]
       ],
       "variant": "editorial"
@@ -352,8 +357,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce qui est déployé, et ce qui ne l'est pas</h2><p>La formule d'Anthropic sur sa page produit est courte : « Claude Cowork is now just Claude ». La réalité est plus progressive :</p><ul><li><strong>Pro, Max et Ultra</strong> : la fusion se déploie sur le web, l'application de bureau et le mobile, « dans les semaines qui viennent » selon l'annonce du 16 septembre.</li><li><strong>L'offre gratuite</strong> : annoncée « bientôt », sans date.</li><li><strong>Team et Enterprise</strong> : sur Team, la fusion est en bêta ; sur Enterprise, elle est en disponibilité générale depuis le 23 octobre 2026. Dans les deux cas, elle est disponible là où l'option « Chat and Cowork unified » est activée.</li><li><strong>Le nom Cowork</strong> : il reste dans l'aide officielle, dans les titres d'articles et dans les réglages d'administration (Organization settings &gt; Cowork).</li></ul><p>Certains articles de presse parlent de la « fin de Cowork ». La source primaire parle de fusion. Je ne retirerais donc pas Cowork de vos règles internes : renommez-le si vous voulez, mais gardez le périmètre. Pour situer Cowork parmi les autres briques de Claude, notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> donne la vue d'ensemble.</p><h2>Le nouveau vocabulaire</h2><ul><li><strong>Une tâche</strong> : ce qu'on appelait une session Cowork. <a href=\"/blog/creer-agent-ia-claude\">Claude planifie, travaille dans vos fichiers et vos outils connectés</a>, puis rend un livrable.</li><li><strong>Recents</strong> : la liste unique où se trouvent conversations et tâches.</li><li><strong>Trusted folders</strong> : les dossiers de votre ordinateur que Claude Desktop a le droit de lire et d'écrire.</li><li><strong>/schedule</strong> : la commande qui crée une tâche planifiée, exécutée dans le cloud.</li><li><strong>Auto et Manual</strong> : les deux réglages d'autonomie, Auto par défaut sauf sur Enterprise.</li></ul><p>La même annonce a lancé Claude Docs et Claude Slides en bêta, et intégré Claude Design aux conversations : voir le guide <a href=\"/ressources/guides/claude-design\">Claude Design</a>.</p>",
-      "html_en": "<h2>What is rolled out, and what is not</h2><p>Anthropic's product page puts it briefly: \"Claude Cowork is now just Claude\". The reality is more gradual:</p><ul><li><strong>Pro, Max and Ultra</strong>: the merge is rolling out on web, desktop and mobile, \"over the coming weeks\" per the 16 September announcement.</li><li><strong>The free plan</strong>: announced \"soon\", with no date.</li><li><strong>Team and Enterprise</strong>: on Team, the merge is in beta; on Enterprise, it has been generally available since 23 October 2026. In both cases, it is available where the \"Chat and Cowork unified\" option is turned on.</li><li><strong>The Cowork name</strong>: it remains in the official help center, in article titles and in admin settings (Organization settings &gt; Cowork).</li></ul><p>Some press articles talk about \"the end of Cowork\". The primary source talks about a merge. So do not drop Cowork from your internal rules: rename it if you like, but keep the scope.</p><h2>The new vocabulary</h2><ul><li><strong>A task</strong>: what used to be a Cowork session. <a href=\"/blog/creer-agent-ia-claude\">Claude plans, works in your files and connected tools</a>, then hands back a deliverable.</li><li><strong>Recents</strong>: the single list holding conversations and tasks.</li><li><strong>Trusted folders</strong>: the folders on your computer that Claude Desktop may read and write.</li><li><strong>/schedule</strong>: the command that creates a scheduled task, run in the cloud.</li><li><strong>Auto and Manual</strong>: the two autonomy settings, Auto by default except on Enterprise.</li></ul><p>The same announcement launched Claude Docs and Claude Slides in beta and built Claude Design into conversations: see our <a href=\"/ressources/guides/claude-design\">Claude Design</a> guide.</p>"
+      "html_fr": "<h2>Ce qui est déployé, et ce qui ne l'est pas</h2><p>La formule d'Anthropic sur sa page produit est courte : « Claude Cowork is now just Claude ». La réalité est plus progressive :</p><ul><li><strong>Pro, Max et Ultra</strong> : la fusion se déploie sur le web, l'application de bureau et le mobile, « dans les semaines qui viennent » selon l'annonce du 16 septembre.</li><li><strong>L'offre gratuite</strong> : annoncée « bientôt », sans date.</li><li><strong>Team et Enterprise</strong> : sur Enterprise, la fusion est en disponibilité générale depuis le 23 octobre 2026, là où l'option « Chat and Cowork unified » est activée. Sur Team, cette option s'est activée d'office le 1er décembre 2026, sauf si un propriétaire l'avait gardée éteinte, et l'expérience séparée sera retirée le 1er février 2027, selon <a href=\"https://support.claude.com/en/articles/18342806\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'Anthropic pour l'offre Team</a>. Elle est aussi le prérequis de la nouvelle version des projets, qui s'active sur Team à partir du 9 décembre : voir <a href=\"/blog/claude-projets-coordinateur-team\">ce que le propriétaire décide avant</a>.</li><li><strong>Le nom Cowork</strong> : il reste dans l'aide officielle, dans les titres d'articles et dans les réglages d'administration (Organization settings &gt; Cowork).</li></ul><p>Certains articles de presse parlent de la « fin de Cowork ». La source primaire parle de fusion. Je ne retirerais donc pas Cowork de vos règles internes : renommez-le si vous voulez, mais gardez le périmètre. Pour situer Cowork parmi les autres briques de Claude, notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> donne la vue d'ensemble.</p><h2>Le nouveau vocabulaire</h2><ul><li><strong>Une tâche</strong> : ce qu'on appelait une session Cowork. <a href=\"/blog/creer-agent-ia-claude\">Claude planifie, travaille dans vos fichiers et vos outils connectés</a>, puis rend un livrable.</li><li><strong>Recents</strong> : la liste unique où se trouvent conversations et tâches.</li><li><strong>Trusted folders</strong> : les dossiers de votre ordinateur que Claude Desktop a le droit de lire et d'écrire.</li><li><strong>/schedule</strong> : la commande qui crée une tâche planifiée, exécutée dans le cloud.</li><li><strong>Auto et Manual</strong> : les deux réglages d'autonomie, Auto par défaut sauf sur Enterprise.</li></ul><p>La même annonce a lancé Claude Docs et Claude Slides en bêta, et intégré Claude Design aux conversations : voir le guide <a href=\"/ressources/guides/claude-design\">Claude Design</a>.</p>",
+      "html_en": "<h2>What is rolled out, and what is not</h2><p>Anthropic's product page puts it briefly: \"Claude Cowork is now just Claude\". The reality is more gradual:</p><ul><li><strong>Pro, Max and Ultra</strong>: the merge is rolling out on web, desktop and mobile, \"over the coming weeks\" per the 16 September announcement.</li><li><strong>The free plan</strong>: announced \"soon\", with no date.</li><li><strong>Team and Enterprise</strong>: on Enterprise, the merge has been generally available since 23 October 2026, where the \"Chat and Cowork unified\" option is turned on. On Team, that option turned on by default on 1 December 2026, unless an owner kept it off, and the separate experience will be retired on 1 February 2027, according to <a href=\"https://support.claude.com/en/articles/18342806\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's help for the Team plan</a>. It is also the prerequisite for the new version of projects, which turns on for Team from 9 December: see <a href=\"/blog/claude-projets-coordinateur-team\">what the owner decides first</a>.</li><li><strong>The Cowork name</strong>: it remains in the official help center, in article titles and in admin settings (Organization settings &gt; Cowork).</li></ul><p>Some press articles talk about \"the end of Cowork\". The primary source talks about a merge. So do not drop Cowork from your internal rules: rename it if you like, but keep the scope.</p><h2>The new vocabulary</h2><ul><li><strong>A task</strong>: what used to be a Cowork session. <a href=\"/blog/creer-agent-ia-claude\">Claude plans, works in your files and connected tools</a>, then hands back a deliverable.</li><li><strong>Recents</strong>: the single list holding conversations and tasks.</li><li><strong>Trusted folders</strong>: the folders on your computer that Claude Desktop may read and write.</li><li><strong>/schedule</strong>: the command that creates a scheduled task, run in the cloud.</li><li><strong>Auto and Manual</strong>: the two autonomy settings, Auto by default except on Enterprise.</li></ul><p>The same announcement launched Claude Docs and Claude Slides in beta and built Claude Design into conversations: see our <a href=\"/ressources/guides/claude-design\">Claude Design</a> guide.</p>"
     },
     {
       "type": "editorial-prose",
@@ -478,13 +483,13 @@
         [
           "Team Standard",
           "25 $ par siège et par mois, 20 $ en annuel, de 2 à 150 sièges",
-          "Incluses, fusion en bêta",
+          "Incluses, fusion active d'office depuis le 1er décembre 2026",
           "1,25 fois Pro par session"
         ],
         [
           "Team Premium",
           "125 $ par siège et par mois, 100 $ en annuel",
-          "Incluses, fusion en bêta",
+          "Incluses, fusion active d'office depuis le 1er décembre 2026",
           "6,25 fois Pro par session"
         ],
         [
@@ -522,13 +527,13 @@
         [
           "Team Standard",
           "$25 per seat per month, $20 billed annually, 2 to 150 seats",
-          "Included, merge in beta",
+          "Included, merge on by default since 1 December 2026",
           "1.25 times Pro per session"
         ],
         [
           "Team Premium",
           "$125 per seat per month, $100 billed annually",
-          "Included, merge in beta",
+          "Included, merge on by default since 1 December 2026",
           "6.25 times Pro per session"
         ],
         [
@@ -722,8 +727,8 @@
         {
           "q_fr": "Mon équipe est en Team ou Enterprise : qu'est-ce qui change ?",
           "q_en": "My team is on Team or Enterprise: what changes?",
-          "a_fr": "Sur Team, la fusion est en bêta ; sur Enterprise, elle est disponible là où l'option « Chat and Cowork unified » est activée. Relisez vos réglages d'administration de Cowork avant de l'activer.",
-          "a_en": "On Team, the merge is in beta; on Enterprise, it is available where the \"Chat and Cowork unified\" option is turned on. Review your Cowork admin settings before turning it on."
+          "a_fr": "Sur Team, l'option « Chat and Cowork unified » s'est activée d'office le 1er décembre 2026, sauf si un propriétaire l'avait gardée éteinte, et l'expérience séparée disparaît le 1er février 2027. Sur Enterprise, la fusion est disponible là où cette option est activée. Relisez vos réglages de connecteurs et d'accès réseau dans les paramètres de l'organisation.",
+          "a_en": "On Team, the \"Chat and Cowork unified\" option turned on by default on 1 December 2026, unless an owner kept it off, and the separate experience goes away on 1 February 2027. On Enterprise, the merge is available where that option is turned on. Review your connector and network access settings in organisation settings."
         },
         {
           "q_fr": "Où sont passées mes tâches planifiées et mes dossiers ?",

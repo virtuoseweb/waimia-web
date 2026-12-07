@@ -128,8 +128,8 @@ const count = (n: number, fr: [string, string], en: [string, string]) =>
 const clientGridData = {
   type: 'case-featured-grid' as const,
   anchor_id: 'realisations-clients',
-  kicker_fr: `§ 01 · ${count(clientCases.length, ['mission', 'missions'], ['engagement', 'engagements'])}`,
-  kicker_en: `§ 01 · ${count(clientCases.length, ['mission', 'missions'], ['engagement', 'engagements'])}`,
+  kicker_fr: `01 · ${count(clientCases.length, ['mission', 'missions'], ['engagement', 'engagements'])}`,
+  kicker_en: `01 · ${count(clientCases.length, ['mission', 'missions'], ['engagement', 'engagements'])}`,
   h2_fr: 'Réalisations <i>clients</i>',
   h2_en: 'Client <i>work</i>',
   lede_fr:
@@ -142,8 +142,8 @@ const clientGridData = {
 const internalGridData = {
   type: 'case-featured-grid' as const,
   anchor_id: 'projets-internes',
-  kicker_fr: `§ 02 · ${count(internalProjects.length, ['projet', 'projets'], ['project', 'projects'])}`,
-  kicker_en: `§ 02 · ${count(internalProjects.length, ['projet', 'projets'], ['project', 'projects'])}`,
+  kicker_fr: `02 · ${count(internalProjects.length, ['projet', 'projets'], ['project', 'projects'])}`,
+  kicker_en: `02 · ${count(internalProjects.length, ['projet', 'projets'], ['project', 'projects'])}`,
   h2_fr: 'Projets <i>internes</i>',
   h2_en: 'Internal <i>projects</i>',
   lede_fr:
@@ -165,8 +165,8 @@ const spotlightData = {
   type: 'case-spotlight' as const,
   background: 'ink' as const,
   variant: 'media-right' as const,
-  kicker_fr: '§ Un cas concret',
-  kicker_en: '§ A concrete case',
+  kicker_fr: 'Un cas concret',
+  kicker_en: 'A concrete case',
   title_fr: 'Site en ligne en six semaines, plus de 35 abonnés payants à trois mois',
   title_en: 'From no online presence to a paying community',
   media_src: '/images/editorial/bandshowingtv.webp',
@@ -196,8 +196,8 @@ const mastheadData = {
   variant: 'hub' as const,
   decoration: false,
   align: 'left' as const,
-  kicker_fr: '§ Réalisations · cas clients et projets internes',
-  kicker_en: '§ Work · client cases and internal projects',
+  kicker_fr: 'Réalisations · cas clients et projets internes',
+  kicker_en: 'Work · client cases and internal projects',
   h1_fr: '<span><i>Réalisations</i> :</span><br/><span>ce qui est construit, ce qui est en cours.</span>',
   h1_en: '<span><i>Work</i>:</span><br/><span>what is built, what is in progress.</span>',
   lede_fr: "Un site deux fois plus rapide, un artisan visible en référencement local, un agent IA branché sur Notion : voici ce qui a été construit, pour des clients nommés et pour nous-mêmes. Un chiffre est toujours mesuré sur les données du client. Quand rien n'est mesuré, la fiche le dit.",
@@ -221,7 +221,7 @@ const mastheadData = {
   ) : (
     <section class="cas-grid-outer wrap-wide">
       <div class="cas-empty reveal">
-        <div class="cas-empty-kicker">§ {lang === 'fr' ? 'Études de cas à venir' : 'Case studies coming soon'}</div>
+        <div class="cas-empty-kicker">{lang === 'fr' ? 'Études de cas à venir' : 'Case studies coming soon'}</div>
         <p class="cas-empty-body">
           {lang === 'fr'
             ? "Nous publions un cas uniquement après mesure du résultat et accord du client. Les premiers dossiers arrivent. En attendant, parlons de votre projet : nous montrons concrètement comment nous travaillons."

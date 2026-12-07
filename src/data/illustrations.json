@@ -8104,6 +8104,25 @@
       "source": "claude-svg"
     },
     {
+      "slug": "cloud-souverain-francais-enclos",
+      "paper": "/images/illustrations/ds/cloud-souverain-francais-enclos-paper.webp",
+      "ink": "/images/illustrations/ds/cloud-souverain-francais-enclos-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Un jardin derrière un mur à créneaux, ses arbres qui dépassent ; dehors, une silhouette et des feuilles de papier emportées par le vent",
+      "alt_en": "A garden behind a crenellated wall, its trees showing above; outside, a figure and sheets of paper blown away by the wind",
+      "tags": [
+        "souverainete",
+        "cloud",
+        "hebergement",
+        "donnees"
+      ],
+      "fallback": true,
+      "palette": "tritone",
+      "cast": "ciel-bleu",
+      "source": "gpt-image-2"
+    },
+    {
       "slug": "claude-ship-tampon",
       "paper": "/images/illustrations/ds/claude-ship-tampon-paper.webp",
       "ink": "/images/illustrations/ds/claude-ship-tampon-ink.webp",
@@ -8141,6 +8160,276 @@
       "palette": "tritone",
       "cast": "forme-bleue",
       "drawing": "claude-artefacts-cles",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "analyser-avis-tamis",
+      "paper": "/images/illustrations/ds/analyser-avis-tamis-paper.webp",
+      "ink": "/images/illustrations/ds/analyser-avis-tamis-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Un homme verse des fiches d'avis dans un grand tamis : les badges nominatifs restent pris, seul le texte passe",
+      "alt_en": "A man pours review cards into a large sieve: name badges stay caught, only the text falls through",
+      "tags": [
+        "avis-clients",
+        "rgpd",
+        "donnees-personnelles",
+        "tri"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "analyser-avis-tamis",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "plugin-make-leviers",
+      "paper": "/images/illustrations/ds/plugin-make-leviers-paper.webp",
+      "ink": "/images/illustrations/ds/plugin-make-leviers-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Un homme parle dans un cornet relié par un câble à un tableau de leviers bleu dont une rangée est sous cadenas",
+      "alt_en": "A man speaks into a horn wired to a blue lever board whose lower row is locked behind a grille",
+      "tags": [
+        "automatisation",
+        "make",
+        "autorisations",
+        "controle",
+        "connecteur"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "plugin-make-leviers",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "ia-zendesk-compteur",
+      "paper": "/images/illustrations/ds/ia-zendesk-compteur-paper.webp",
+      "ink": "/images/illustrations/ds/ia-zendesk-compteur-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Une file de petits clients devant un guichet coiffé d'un grand cadran de compteur ; à droite, un employé travaille sous une lampe",
+      "alt_en": "A queue of small customers before a counter topped by a huge meter dial; on the right, a clerk works under a desk lamp",
+      "tags": [
+        "service-client",
+        "tickets",
+        "facturation",
+        "assistant",
+        "comparatif"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "ia-zendesk-compteur",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "exports-erp-tiroirs",
+      "paper": "/images/illustrations/ds/exports-erp-tiroirs-paper.webp",
+      "ink": "/images/illustrations/ds/exports-erp-tiroirs-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Une grande armoire bleue à tiroirs ; d'un tiroir ouvert part un fil de feuilles identiques vers une table de contrôle",
+      "alt_en": "A tall blue filing cabinet; from an open drawer, a line of identical sheets runs to an inspection table",
+      "tags": [
+        "donnees",
+        "export",
+        "erp",
+        "organisation"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "exports-erp-tiroirs",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "agent-de-cadenas",
+      "paper": "/images/illustrations/ds/agent-de-cadenas-paper.webp",
+      "ink": "/images/illustrations/ds/agent-de-cadenas-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Des caisses passent sous une arche en forme de cadenas ; un inspecteur contrôle la sortie, une clé reste sous vitre",
+      "alt_en": "Crates pass under a padlock-shaped arch; an inspector checks the exit, one key stays behind glass",
+      "tags": [
+        "code",
+        "securite",
+        "controle",
+        "automatisation"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "agent-de-cadenas",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "claude-projets-aiguillage",
+      "paper": "/images/illustrations/ds/claude-projets-aiguillage-paper.webp",
+      "ink": "/images/illustrations/ds/claude-projets-aiguillage-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Un aiguilleur près d'un pupitre à leviers ; de son poste, plusieurs voies portent des wagons vers un grand disque bleu",
+      "alt_en": "A signalman by a lever desk; from his post, several tracks carry wagons towards a large blue disc on the horizon",
+      "tags": [
+        "claude",
+        "projets",
+        "coordination",
+        "parallele",
+        "organisation"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "claude-projets-aiguillage",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "n8n-self-grue",
+      "paper": "/images/illustrations/ds/n8n-self-grue-paper.webp",
+      "ink": "/images/illustrations/ds/n8n-self-grue-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Une grue tient une travée neuve au-dessus du vide d'un viaduc ; au pied, un homme a la main sur le levier",
+      "alt_en": "A crane holds a new span above the gap in a viaduct; at its foot, a man has his hand on the lever",
+      "tags": [
+        "n8n",
+        "automatisation",
+        "erreurs",
+        "maintenance",
+        "validation"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "ciel-bleu",
+      "drawing": "n8n-self-healing-grue",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "n8n-3-passerelle",
+      "paper": "/images/illustrations/ds/n8n-3-passerelle-paper.webp",
+      "ink": "/images/illustrations/ds/n8n-3-passerelle-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Un homme trie des caisses sur un plateau bas pendant qu'un autre monte une passerelle vers un plateau plus haut",
+      "alt_en": "A man sorts crates on a low plateau while another climbs a footbridge to a higher plateau",
+      "tags": [
+        "n8n",
+        "migration",
+        "mise-a-jour",
+        "automatisation"
+      ],
+      "fallback": false,
+      "palette": "duotone",
+      "cast": "degrade-aube",
+      "drawing": "n8n-3-passerelle",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "claude-managed-enclos",
+      "paper": "/images/illustrations/ds/claude-managed-enclos-paper.webp",
+      "ink": "/images/illustrations/ds/claude-managed-enclos-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Une grande roue bleue tourne derrière un mur d'enceinte dont un homme tient la porte, clé en main",
+      "alt_en": "A large blue wheel turns behind an enclosure wall whose gate a man holds open, key in hand",
+      "tags": [
+        "agents",
+        "cloud",
+        "donnees",
+        "enclos",
+        "hebergement"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "managed-agents-enclos",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "gems-gemini-classeur",
+      "paper": "/images/illustrations/ds/gems-gemini-classeur-paper.webp",
+      "ink": "/images/illustrations/ds/gems-gemini-classeur-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Un homme apporte une grosse pierre taillée vers un grand meuble à tiroirs où un collègue range des fiches",
+      "alt_en": "A man carries a large cut gem toward a tall drawer cabinet where a colleague files cards",
+      "tags": [
+        "gemini",
+        "competences",
+        "migration",
+        "organisation"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "gems-gemini-classeur",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "make-gestion-casiers",
+      "paper": "/images/illustrations/ds/make-gestion-casiers-paper.webp",
+      "ink": "/images/illustrations/ds/make-gestion-casiers-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Un homme trie des enveloppes dans un casier, un tapis en fait boucler, un collègue en porte une vers un grand disque bleu",
+      "alt_en": "A man files envelopes into a three-slot rack, a conveyor loops them back, a colleague carries one toward a big blue disc",
+      "tags": [
+        "automatisation",
+        "erreurs",
+        "tri",
+        "alerte",
+        "make"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "forme-bleue",
+      "drawing": "make-erreurs-casiers",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "hero-prix-llm-pme",
+      "paper": "/images/illustrations/ds/hero-prix-llm-pme-paper.webp",
+      "ink": "/images/illustrations/ds/hero-prix-llm-pme-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Quatre robinets versent un filet plus ou moins large dans quatre bocaux gradués inégalement remplis, une femme note.",
+      "alt_en": "Four taps pour streams of different widths into four graduated jars filled to different levels; a woman takes notes.",
+      "tags": [
+        "prix",
+        "comparatif",
+        "api",
+        "volume",
+        "cout-a-l-usage",
+        "tarification"
+      ],
+      "fallback": false,
+      "palette": "tritone",
+      "cast": "objet-bleu-terracotta",
+      "drawing": "prix-llm-robinets-bocaux",
+      "source": "claude-svg"
+    },
+    {
+      "slug": "hero-calendrier-sorties-claude",
+      "paper": "/images/illustrations/ds/hero-calendrier-sorties-claude-paper.webp",
+      "ink": "/images/illustrations/ds/hero-calendrier-sorties-claude-ink.webp",
+      "width": 1456,
+      "height": 624,
+      "alt_fr": "Dans un ciel de nuit, des lunes du croissant à la pleine lune suivent un pointillé ; un homme note leur passage.",
+      "alt_en": "In a night sky, moons from crescent to full follow a dotted path while a man on a hill notes them down.",
+      "tags": [
+        "calendrier",
+        "claude",
+        "versions",
+        "nouveautes",
+        "progression",
+        "veille"
+      ],
+      "fallback": false,
+      "palette": "duotone",
+      "cast": "contre-jour",
+      "drawing": "calendrier-claude-lunes",
       "source": "claude-svg"
     }
   ]

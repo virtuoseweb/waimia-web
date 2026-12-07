@@ -107,6 +107,14 @@ jobs:
       - name: Test · règle de build Vercel (ignoreCommand)
         run: node --test scripts/seo-routine/tests/vercel-ignore-build.test.mjs
 
+      # Contrôle quotidien de robots.txt (S13) : le contrôle doit accepter le fichier que le build écrit.
+      - name: Test · contrôle de robots.txt
+        run: node --test scripts/seo-routine/tests/robots-check.test.mjs
+
+      # Gabarit G1 révisé (S15) : bloquant sur les pages listées dans la recette service-g1.
+      - name: Test · rythme des pages G1
+        run: node --test scripts/tests/check-page-rhythm.test.mjs && node scripts/check-page-rhythm.mjs
+
       # Gate gutter canonique : le gutter horizontal du site est UNIQUE = var(--gut) (tokens.css,
       # responsive 32→20→16px). Interdit tout override de padding horizontal sur .wrap/.wrap-wide/
       # .wrap-tight (ex. padding: 0 var(--space-8)) et tout usage du token fantôme var(--space-page-x).

@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/guides.page.schema.json",
   "title_fr": "Déployer Claude en PME : le guide complet (2026)",
-  "seoTitle_fr": "Guide Claude pour PME : déploiement, coût, plan 90 jours",
+  "seoTitle_fr": "Claude en PME : guide pour l'utiliser, coût et plan 90 jours",
   "title_en": "Deploying Claude in an SMB: the complete guide (2026)",
-  "description_fr": "Guide Claude pour PME : par où commencer, prérequis, coût réel, risques, plan sur 90 jours et sept guides détaillés. Ressources gratuites.",
+  "description_fr": "Utiliser Claude en PME : par où commencer, prérequis, bonnes pratiques d'équipe, coût réel, risques et plan sur 90 jours. Ressources gratuites.",
   "description_en": "Deploying Claude in an SMB: where to start by role, prerequisites, real cost, risks, a 90-day plan and 7 detailed guides. Free resources.",
   "slug": "claude-pme",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-11-30T00:00:00.000Z",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -102,6 +102,16 @@
       "name": "Claude Academy, installer le plugin Claude for Small Business, lu le 6 octobre 2026",
       "url": "https://academy.claude.com/tutorials/how-to-install-the-claude-for-small-business-plugin",
       "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Help Center, « How can I create and manage projects? », lu le 30 novembre 2026",
+      "url": "https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Help Center, « What are projects? », lu le 30 novembre 2026",
+      "url": "https://support.claude.com/en/articles/9517075-what-are-projects",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -147,6 +157,10 @@
     {
       "q": "Faut-il former les équipes ?",
       "a": "Oui, c'est ce qui décide de l'adoption. Une demi-journée pour les bons réflexes (formuler une demande, vérifier une réponse, savoir ce qu'on ne colle jamais) et un référent interne qui répond aux questions et tient les consignes partagées. Pour les développeurs, Anthropic propose une formation gratuite à Claude Code (Claude Academy). Pour une équipe métier, une formation sur ses propres tâches s'oublie moins vite qu'un exemple générique."
+    },
+    {
+      "q": "Quelles bonnes pratiques pour utiliser Claude en PME ?",
+      "a": "Un projet Claude par tâche récurrente, avec ses documents et ses instructions ; la mémoire du compte désactivée sur les projets sensibles ; une source jointe à chaque demande, avec le passage cité ; une relecture humaine de ce qui sort de l'entreprise ; une charte d'une page. Notez aussi, dès le premier mois, le temps gagné et ce qu'il a fallu corriger, tâche par tâche."
     },
     {
       "q": "Quelle différence entre skills, plugins et connecteurs ?",
@@ -209,6 +223,10 @@
     {
       "q": "Do teams need training?",
       "a": "Yes, it decides adoption. Half a day for the right habits and an internal lead who answers questions and maintains shared instructions. For developers, Anthropic offers free Claude Code training (Claude Academy). For business teams, training on their own tasks sticks better."
+    },
+    {
+      "q": "What are good practices for using Claude in an SMB?",
+      "a": "One Claude project per recurring task, with its reference files and instructions; shared context in the project rather than in each chat; a source given before each request; human review of anything that leaves the company; a one-page policy listing what never gets pasted. Add a rough log of time saved from the first month."
     },
     {
       "q": "What is the difference between skills, plugins and connectors?",
@@ -298,11 +316,53 @@
       "answer_en": "Start from a process, not the tool: a weekly, low-risk, measurable task. Open business accounts (Team from two people), write a usage rule, measure time spent before and after. Once that first use case holds, train the team and expand. Allow about 90 days for team-wide use."
     },
     {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Diagnostic",
+      "kicker_en": "§ Diagnostic",
+      "heading_fr": "Diagnostic Claude en PME ou TPE : six questions avant d'ouvrir un compte",
+      "heading_en": "Claude readiness diagnostic for an SMB: six questions before you open an account",
+      "items": [
+        {
+          "label_fr": "Vos données métier sont-elles centralisées et à jour, ou éparpillées entre plusieurs outils ?",
+          "label_en": "Is your business data centralised and up to date, or scattered across several tools?"
+        },
+        {
+          "label_fr": "Avez-vous repéré une tâche précise et récurrente où Claude ferait gagner du temps ?",
+          "label_en": "Have you spotted a precise, recurring task where Claude would save time?"
+        },
+        {
+          "label_fr": "Vos process récurrents sont-ils écrits, ou restent-ils dans la tête de l'équipe ?",
+          "label_en": "Are your recurring processes written down, or do they stay in the team's heads?"
+        },
+        {
+          "label_fr": "Vos équipes savent-elles vérifier une réponse de Claude, et ce qu'on ne lui confie jamais ?",
+          "label_en": "Does your team know how to check a Claude answer, and what you never hand to it?"
+        },
+        {
+          "label_fr": "Une règle d'usage dit-elle quelles données peuvent passer par Claude ?",
+          "label_en": "Does a usage rule say which data can go through Claude?"
+        },
+        {
+          "label_fr": "La direction a-t-elle un cap et un budget, ou attend-elle un résultat sans cadrage ?",
+          "label_en": "Does leadership have a direction and a budget, or does it expect a result without scoping?"
+        }
+      ]
+    },
+    {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<p><strong>Avant d’ouvrir les comptes, situez votre point de départ.</strong> Le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> situe votre PME en 10 questions, avec un résultat immédiat, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur de ROI</a> chiffre les heures récupérables et le budget à ne pas dépasser pour un retour en 12 mois. Gratuits ; le calculateur envoie son résultat par e-mail.</p>\n<p>Vous êtes moins de dix et sans service informatique ? Le guide <a href=\"/ressources/guides/claude-tpe\">Claude pour une TPE</a> va droit à l’abonnement et aux premiers usages.</p>\n<p>Vous découvrez Claude ? Le <a href=\"/ressources/guides/claude-ia\">guide Claude IA</a> dit ce que c'est, où l'ouvrir et comment lui parler, avant qu'on parle de déploiement.</p>",
-      "html_en": "<p><strong>Before opening accounts, find your starting point.</strong> The <a href=\"/ressources/diagnostics/maturite-ia\">AI maturity diagnostic</a> places your SMB in 10 questions, with an immediate result, and the <a href=\"/ressources/outils/calculateur-roi-ia\">ROI calculator</a> estimates the hours you can recover and the budget not to exceed for a 12-month return. Both are free; the calculator emails its result.</p>\n<p>Fewer than ten people and no IT department? The guide <a href=\"/ressources/guides/claude-tpe\">Claude for a very small business</a> goes straight to the plan and the first uses.</p>\n<p>New to Claude? The <a href=\"/ressources/guides/claude-ia\">Claude AI guide</a> explains what it is, where to open it and how to talk to it, before deployment comes into it.</p>",
+      "html_fr": "<p>Un seul « non » sur ces six questions suffit à faire échouer un déploiement : les données, les process, les compétences, la gouvernance et le cas d'usage tiennent ensemble, et le maillon faible bloque les autres. Brancher Claude sur un terrain flou ne fait qu'accélérer le désordre. Posez d'abord ce point, puis connectez Claude à vos outils. Six « oui » : passez au plan d'action plus bas.</p>",
+      "html_en": "<p>A single \"no\" among these six questions is enough to sink a deployment: data, processes, skills, governance and use case hold together, and the weakest link blocks the rest. Wiring Claude to fuzzy ground only speeds up the mess. Fix that point first, then connect Claude to your tools. Six \"yes\": go on to the action plan below.</p>",
+      "figures": []
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<p><strong>Pour aller plus loin que ces six questions,</strong> le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> situe votre PME en 10 questions, avec un résultat immédiat, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur de ROI</a> chiffre les heures récupérables et le budget à ne pas dépasser pour un retour en 12 mois. Gratuits ; le calculateur envoie son résultat par e-mail.</p>\n<p>Vous êtes moins de dix et sans service informatique ? Le guide <a href=\"/ressources/guides/claude-tpe\">Claude pour une TPE</a> va droit à l’abonnement et aux premiers usages.</p>\n<p>Vous découvrez Claude ? Le <a href=\"/ressources/guides/claude-ia\">guide Claude IA</a> dit ce que c'est, où l'ouvrir et comment lui parler, avant qu'on parle de déploiement.</p>",
+      "html_en": "<p><strong>To go further than these six questions,</strong> the <a href=\"/ressources/diagnostics/maturite-ia\">AI maturity diagnostic</a> places your SMB in 10 questions, with an immediate result, and the <a href=\"/ressources/outils/calculateur-roi-ia\">ROI calculator</a> estimates the hours you can recover and the budget not to exceed for a 12-month return. Both are free; the calculator emails its result.</p>\n<p>Fewer than ten people and no IT department? The guide <a href=\"/ressources/guides/claude-tpe\">Claude for a very small business</a> goes straight to the plan and the first uses.</p>\n<p>New to Claude? The <a href=\"/ressources/guides/claude-ia\">Claude AI guide</a> explains what it is, where to open it and how to talk to it, before deployment comes into it.</p>",
       "figures": []
     },
     {
@@ -820,6 +880,12 @@
       "html_en": "<h2>The risks to frame before opening accounts</h2><p>Claude is framed like any other online software. What exposes an SMB is use without rules. Five points, by urgency.</p><ul><li><strong>Personal accounts.</strong> Free, Pro and Max follow consumer terms: each user sets whether chats train the models (kept up to 5 years if accepted, 30 days otherwise). Team, Enterprise and the API: no training by default. The free plan's limits and the non-commercial use clause of the European terms are covered in the <a href=\"/ressources/guides/claude-gratuit\">Free Claude</a> guide.</li><li><strong>Storage location.</strong> Claude apps store data in the United States by default, with no EU hosting offered as of 5 October 2026. EU residency means the API via AWS Bedrock or Google Vertex.</li><li><strong>Connectors.</strong> Read-only first, a dedicated service account, \"Always allow\" left off until actions are listed.</li><li><strong>The agent acts.</strong> Keep the default Manual setting for anything that sends, pays or deletes.</li><li><strong>Cowork local history.</strong> It sits outside standard retention and admins cannot manage or delete it centrally.</li></ul><p>The legal frame is summarised on our <a href=\"/conformite-ia\">AI compliance</a> page, and the <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR guide</a> covers Anthropic's sources, the DPA and the register.</p>"
     },
     {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"bonnes-pratiques\">Utiliser Claude au quotidien : sept bonnes pratiques à montrer à l'équipe la première semaine</h2>\n<p>Les habitudes comptent plus que les consignes savantes. Voici celles que je fais installer dès l'ouverture des comptes, sur les vrais dossiers de l'équipe.</p>\n<ol>\n<li><strong>Un projet par tâche récurrente.</strong> Un projet Claude est un espace de travail avec ses propres conversations, ses documents de référence et ses instructions, qui s'appliquent à chaque conversation du projet, selon <a href=\"https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide d'Anthropic</a>. Le projet « Devis » contient votre grille et deux devis types ; personne ne recolle le contexte chaque matin. Gardez ce projet commun en projet classique : la nouvelle version des projets, qui arrive sur l'offre Team à partir du 9 décembre 2026, ne se partage pas entre collègues (voir <a href=\"/blog/claude-projets-coordinateur-team\">le réglage à décider avant</a>).</li>\n<li><strong>Mettre le contexte dans le projet, pas dans la conversation.</strong> Une conversation ne voit pas les autres conversations du projet : ce qui doit servir à toute l'équipe va dans les documents du projet. Nommez les fichiers clairement, « grille-tarifaire-2026.pdf » plutôt que « doc1.pdf ».</li>\n<li><strong>Isoler la mémoire des projets sensibles.</strong> Chaque projet a sa propre mémoire, mais Claude y mêle par défaut la mémoire de vos conversations hors projet, et ce qu'il retient dans le projet peut ressortir ailleurs si la mémoire est activée. Pour un projet RH ou un dossier client confidentiel, désactivez « Use account memory » dans les réglages du projet.</li>\n<li><strong>Donner la source, puis demander.</strong> Joignez le contrat, la fiche produit ou l'export, et demandez à Claude de citer le passage qui fonde sa réponse : une réponse sans passage cité se traite comme un brouillon.</li>\n<li><strong>Relire les chiffres, les noms et les dates avant tout envoi.</strong> La règle à afficher : ce qui sort de l'entreprise est relu par une personne, et c'est elle qui signe.</li>\n<li><strong>Savoir ce qui ne se colle jamais.</strong> Données de santé, identifiants et mots de passe, pièces d'un dossier RH, informations couvertes par un accord de confidentialité client. La liste tient sur une page : c'est la charte d'usage, et le <a href=\"/ressources/outils/kit-conformite-claude-entreprise\">kit conformité et administration de Claude</a> en donne un modèle.</li>\n<li><strong>Noter le temps gagné dès le premier mois.</strong> Un tableur partagé avec cinq colonnes suffit : la date, la tâche, le temps qu'elle prenait sans Claude, le temps avec, et ce qu'il a fallu corriger. La dernière colonne est la plus utile : elle dit quelles tâches confier et lesquelles reprendre.</li>\n</ol>\n<p>Pour la sensibilisation, une heure sur le poste de chacun vaut mieux qu'une matinée de présentation : un quart d'heure sur la charte, une demi-heure pendant laquelle chaque personne crée son premier projet sur une tâche de sa semaine, un quart d'heure pour partager ce qui a marché. Sur Team et Enterprise, les projets qui servent se partagent ensuite, en lecture ou en écriture. Si vous voulez une session construite sur vos tâches, notre <a href=\"/formations/claude\">formation Claude</a> part de vos dossiers ; pour une très petite équipe, le <a href=\"/ressources/guides/claude-tpe\">guide Claude pour une TPE</a> va plus vite.</p>",
+      "html_en": "<h2 id=\"bonnes-pratiques\">Using Claude day to day: seven habits to show the team in week one</h2>\n<p>One project per recurring task, with its reference files and instructions; context goes in the project, not the chat, because chats in a project do not see each other; switch off \"Use account memory\" on sensitive projects, since project memory otherwise mixes with account memory; give the source and ask Claude to quote the passage it relies on; have a person check anything that leaves the company; keep a one-page list of what never gets pasted; and log time saved in a five-column sheet (date, task, time before, time with Claude, what had to be fixed). Keep shared team projects as classic projects: the new version of projects, reaching the Team plan from 9 December 2026, cannot be shared between colleagues (see <a href=\"/blog/claude-projets-coordinateur-team\">the setting to decide first</a>). Run awareness as one hour at each person's desk: policy, a first project on a real task, then sharing what worked.</p>"
+    },
+    {
       "type": "lead-capture-band",
       "lead_magnet": "kit-conformite-claude-entreprise",
       "background": "ink",
@@ -1120,6 +1186,12 @@
           "q_en": "Do teams need training?",
           "a_fr": "Oui, c'est ce qui décide de l'adoption. Une demi-journée pour les bons réflexes (formuler une demande, vérifier une réponse, savoir ce qu'on ne colle jamais) et un référent interne qui répond aux questions et tient les consignes partagées. Pour les développeurs, Anthropic propose une formation gratuite à Claude Code (Claude Academy). Pour une équipe métier, une formation sur ses propres tâches s'oublie moins vite qu'un exemple générique.",
           "a_en": "Yes, it decides adoption. Half a day for the right habits and an internal lead who answers questions and maintains shared instructions. For developers, Anthropic offers free Claude Code training (Claude Academy). For business teams, training on their own tasks sticks better."
+        },
+        {
+          "q_fr": "Quelles bonnes pratiques pour utiliser Claude en PME ?",
+          "q_en": "What are good practices for using Claude in an SMB?",
+          "a_fr": "Un projet Claude par tâche récurrente, avec ses documents et ses instructions ; la mémoire du compte désactivée sur les projets sensibles ; une source jointe à chaque demande, avec le passage cité ; une relecture humaine de ce qui sort de l'entreprise ; une charte d'une page. Notez aussi, dès le premier mois, le temps gagné et ce qu'il a fallu corriger, tâche par tâche.",
+          "a_en": "One Claude project per recurring task, with its reference files and instructions; shared context in the project rather than in each chat; a source given before each request; human review of anything that leaves the company; a one-page policy listing what never gets pasted. Add a rough log of time saved from the first month."
         },
         {
           "q_fr": "Quelle différence entre skills, plugins et connecteurs ?",

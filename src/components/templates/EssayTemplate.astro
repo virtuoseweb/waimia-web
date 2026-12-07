@@ -11,6 +11,7 @@
 // Décision : pas de spec bar (différencie d'un Case). Le squelette est plus simple
 // et laisse 100 % du body en slot pour le HTML rich text (h2, h3, p, blockquote, code).
 
+import { quickCallCta } from '../../lib/quick-call';
 import { AUDIT_BOOKING_HREF, AUDIT_BOOKING_LABEL, AUDIT_CTA_TEXT, auditCtaBand } from '../../data/conversion';
 import Base from '../../layouts/Base.astro';
 import Bi from '../ui/atoms/Bi.astro';
@@ -112,6 +113,10 @@ interface Props {
    *  et slot `stage` rendu pleine largeur entre le héros et la prose. Défaut `essay` = rendu inchangé. */
   /** Billet : bande CTA d'audit après l'introduction (avant le premier H2 du corps). */
   midCta?: boolean;
+  /** Billet : CTA d'appel de 15 minutes dans le hero (src/lib/quick-call.ts), promesse du silo. */
+  quickCall?: boolean;
+  /** Promesse propre à la page (`callPromise_fr` / `_en`), remplace celle du silo. */
+  callPromise?: { fr?: string; en?: string };
   variant?: 'essay' | 'tool';
 }
 const {
@@ -148,6 +153,8 @@ const {
   seoTitle,
   variant = 'essay',
   midCta = false,
+  quickCall = false,
+  callPromise,
 } = Astro.props as Props;
 const isTool = variant === 'tool';
 
@@ -188,6 +195,7 @@ const heroData = {
   reading_time_fr: readingTime,
   reading_time_en: readingTime,
   ...(illustration ? { illustration: { side: 'right' as const, ...illustration } } : {}),
+  ...(quickCall ? { cta: quickCallCta({ silo, override: callPromise }) } : {}),
 } satisfies SectionByType<'hero-essay'>;
 
 const siteUrl = SITE.url;
@@ -284,7 +292,7 @@ const articleLd = buildArticle({
         </div>
         {sources && sources.length > 0 && (
           <aside class="essay-sources">
-            <span class="essay-sources-label">§ Sources</span>
+            <span class="essay-sources-label">Sources</span>
             <ul class="essay-sources-list">
               {sources.map(src => (
                 <li class="essay-source-item">
@@ -321,13 +329,13 @@ const articleLd = buildArticle({
               <div class="essay-related-cross__grid">
                 {relatedCasesData?.map(cas => (
                   <a href={cas.href} class="related-card related-card--case">
-                    <Kicker as="span">{lang === 'en' ? '§ Customer case' : '§ Cas client'}</Kicker>
+                    <Kicker as="span">{lang === 'en' ? 'Customer case' : 'Cas client'}</Kicker>
                     <h3>{cas.title}</h3>
                   </a>
                 ))}
                 {relatedOffresData?.map(off => (
                   <a href={off.href} class="related-card related-card--offre">
-                    <Kicker as="span">{lang === 'en' ? '§ Service' : '§ Offre'}</Kicker>
+                    <Kicker as="span">{lang === 'en' ? 'Service' : 'Offre'}</Kicker>
                     <h3>{off.title}</h3>
                   </a>
                 ))}
@@ -338,12 +346,12 @@ const articleLd = buildArticle({
         </div>
         {authorSlug && (
           <div class="essay-footer-author">
-            <Kicker>§ Auteur</Kicker>
+            <Kicker>Auteur</Kicker>
             <AuthorCard authorSlug={authorSlug} variant="mini" />
           </div>
         )}
         <div class="essay-footer-cta">
-          <Kicker>§ Audit IA</Kicker>
+          <Kicker>Audit IA</Kicker>
           <p class="essay-cta-text">{AUDIT_CTA_TEXT.middle[lang === 'en' ? 'en' : 'fr']}</p>
           <a href={AUDIT_BOOKING_HREF} class="essay-cta-link">{AUDIT_BOOKING_LABEL.fr} →</a>
         </div>
@@ -473,17 +481,6 @@ const articleLd = buildArticle({
   color: var(--ink);
   max-width: 880px;
   text-wrap: balance;
-}
-.essay-prose :global(h2)::before {
-  content: '§';
-  display: inline-block;
-  margin-right: 0.4em;
-  color: var(--accent-text);
-  font-style: normal;
-  font-family: var(--font-mono);
-  font-size: 0.6em;
-  vertical-align: 0.2em;
-  letter-spacing: 0;
 }
 .essay-prose :global(h2 i) { font-style: italic; color: var(--accent-text); }
 .essay-prose :global(h3) {

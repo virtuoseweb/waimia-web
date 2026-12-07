@@ -102,9 +102,9 @@ const html = rawHtml ? labelTableCells(rawHtml) : rawHtml;
     padding-top: var(--space-6);
     border-top: 1px solid var(--hairline);
   }
-  /* Compteur editorial « § 01 · § 02 » (signature mono de marque, atome Kicker). */
+  /* Compteur editorial « 01 · 02 » (signature mono de marque, atome Kicker). */
   .editorial-prose__col :global(h2)::before {
-    content: '§ ' counter(prose-section, decimal-leading-zero);
+    content: counter(prose-section, decimal-leading-zero);
     display: block;
     font-family: var(--font-mono);
     font-size: var(--text-kicker);
@@ -113,9 +113,9 @@ const html = rawHtml ? labelTableCells(rawHtml) : rawHtml;
     color: var(--accent-text);
     margin-bottom: var(--space-3);
   }
-  /* Un seul h2 dans le bloc : rien a compter, pas de « § 01 » (le compteur est
+  /* Un seul h2 dans le bloc : rien a compter, pas de « 01 » (le compteur est
      remis a zero par section ; un numero sans suite serait une sequence inventee).
-     Les blocs a plusieurs h2 gardent § 01, § 02… */
+     Les blocs a plusieurs h2 gardent 01, 02… (« § » retiré, S97) */
   .editorial-prose__col :global(h2:only-of-type)::before {
     content: none;
   }

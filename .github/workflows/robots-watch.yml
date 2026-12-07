@@ -1,0 +1,26 @@
+name: robots.txt · contrôle quotidien
+
+# Tâche S13 du pack SEO/GEO (chap. 26.2) : la Search Console a relevé trois échecs de lecture de
+# robots.txt (10/10, 06/11, 09/11). Google suspend l'exploration tant qu'il ne peut pas le lire.
+# Ce workflow le lit chaque jour, en navigateur et en Googlebot, et échoue au moindre écart :
+# l'échec envoie la notification GitHub habituelle. Il ne commite rien et ne touche pas à la routine.
+
+on:
+  schedule:
+    - cron: '41 6 * * *' # chaque jour, 06:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  robots:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: Lire robots.txt en production
+        run: node scripts/seo-routine/robots-check.mjs

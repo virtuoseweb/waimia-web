@@ -14,7 +14,9 @@ export type BiText = Record<Lang, string>;
  *  - `guide` : guide pilier du silo, que tout article, comparatif et outil du silo lie ;
  *  - `magnet` : ressource gratuite par défaut du silo (clé de LEAD_MAGNETS, src/data/conversion.ts) ;
  *  - `question` : question injectée en tête du bandeau CTA des articles, écrite pour
- *    que la phrase garde un sens quel que soit l'article du silo.
+ *    que la phrase garde un sens quel que soit l'article du silo ;
+ *  - `call` : sujet du silo, complété dans la promesse de l'appel de 15 minutes
+ *    (src/lib/quick-call.ts) : « pour savoir par où commencer sur <call> ».
  * Ajouter un silo = ajouter son thème au maillage ET une entrée ici (le schéma Zod
  * de `category` dérive de ces clés).
  */
@@ -25,6 +27,7 @@ export const SILOS = {
     guide: '/ressources/guides/taches-a-automatiser-pme',
     magnet: 'grille-taches-a-automatiser',
     question: { fr: 'Quelles tâches automatiser en premier chez vous ?', en: 'Which tasks should you automate first?' },
+    call: { fr: "l'automatisation", en: "automation" },
   },
   agents: {
     label: { fr: 'Agents IA', en: 'AI agents' },
@@ -32,6 +35,7 @@ export const SILOS = {
     guide: '/ressources/guides/agent-ia-definition',
     magnet: 'calculateur-roi-ia',
     question: { fr: 'Un agent IA aurait-il sa place dans votre équipe ?', en: 'Would an AI agent earn its place in your team?' },
+    call: { fr: "les agents IA", en: "AI agents" },
   },
   claude: {
     label: { fr: 'Claude et assistants IA', en: 'Claude and AI assistants' },
@@ -39,6 +43,7 @@ export const SILOS = {
     guide: '/ressources/guides/claude-pme',
     magnet: 'guide-achat-claude-pme',
     question: { fr: "Comment Claude s'intégrerait-il à vos outils et à vos équipes ?", en: 'How would Claude fit your tools and your team?' },
+    call: { fr: "Claude en entreprise", en: "Claude at work" },
   },
   // Cluster site web (décision Simon du 14 octobre 2026, point 3) : séparé de l'acquisition.
   web: {
@@ -47,6 +52,7 @@ export const SILOS = {
     guide: '/ressources/guides/cahier-des-charges-site-internet',
     magnet: 'grille-audit-site-internet',
     question: { fr: 'Votre site vous amène-t-il des demandes, ou seulement des visites ?', en: 'Does your website bring in enquiries, or only visits?' },
+    call: { fr: "votre site web", en: "your website" },
   },
   applications: {
     label: { fr: 'Applications métier', en: 'Business apps' },
@@ -54,6 +60,7 @@ export const SILOS = {
     guide: '/ressources/guides/refonte-logiciel-metier',
     magnet: 'calculateur-roi-ia',
     question: { fr: 'Une application métier remplacerait-elle vos tableurs ?', en: 'Could a business app replace your spreadsheets?' },
+    call: { fr: "une application métier", en: "a business app" },
   },
   commercial: {
     label: { fr: 'Prospection et CRM', en: 'Prospecting and CRM' },
@@ -61,6 +68,7 @@ export const SILOS = {
     guide: '/ressources/guides/devis-automatise',
     magnet: 'calculateur-roi-ia',
     question: { fr: 'Combien de relances et de devis vous échappent chaque mois ?', en: 'How many follow-ups and quotes slip through each month?' },
+    call: { fr: "votre prospection", en: "your prospecting" },
   },
   acquisition: {
     label: { fr: 'Acquisition et visibilité', en: 'Acquisition and visibility' },
@@ -68,6 +76,7 @@ export const SILOS = {
     guide: '/ressources/guides/audit-geo-pme',
     magnet: 'grille-audit-site-internet',
     question: { fr: 'Google et les assistants IA vous citent-ils quand on cherche votre métier ?', en: 'Do Google and AI assistants cite you when people search for what you do?' },
+    call: { fr: "votre visibilité", en: "your visibility" },
   },
   donnees: {
     label: { fr: 'Données et pilotage', en: 'Data and reporting' },
@@ -75,6 +84,7 @@ export const SILOS = {
     guide: '/ressources/guides/roi-automatisation',
     magnet: 'calculateur-roi-ia',
     question: { fr: 'Vos chiffres arrivent-ils à temps pour décider ?', en: 'Do your numbers arrive in time to decide?' },
+    call: { fr: "vos données", en: "your data" },
   },
   conseil: {
     label: { fr: 'Stratégie IA', en: 'AI strategy' },
@@ -82,6 +92,7 @@ export const SILOS = {
     guide: '/ressources/guides/accompagnement-ia-pme',
     magnet: 'diagnostic-maturite-ia',
     question: { fr: "Par où commencer avec l'IA dans votre entreprise ?", en: 'Where should your company start with AI?' },
+    call: { fr: "votre stratégie IA", en: "your AI strategy" },
   },
   conformite: {
     label: { fr: 'Conformité IA et RGPD', en: 'AI compliance and GDPR' },
@@ -89,6 +100,7 @@ export const SILOS = {
     guide: '/ressources/guides/ai-act-pme-calendrier',
     magnet: 'charte-ia-entreprise',
     question: { fr: "Vos usages de l'IA sont-ils en règle avec l'AI Act et le RGPD ?", en: 'Are your AI uses compliant with the AI Act and GDPR?' },
+    call: { fr: "la conformité IA", en: "AI compliance" },
   },
   formation: {
     label: { fr: 'Formation IA', en: 'AI training' },
@@ -96,6 +108,7 @@ export const SILOS = {
     guide: '/ressources/guides/financement-formation-ia-opco',
     magnet: 'diagnostic-maturite-ia',
     question: { fr: "Vos équipes savent-elles se servir de l'IA au quotidien ?", en: 'Can your teams use AI day to day?' },
+    call: { fr: "la formation IA", en: "AI training" },
   },
   studio: {
     label: { fr: 'Le studio', en: 'The studio' },
@@ -103,8 +116,9 @@ export const SILOS = {
     guide: undefined,
     magnet: 'diagnostic-maturite-ia',
     question: { fr: 'Envie de voir comment nous travaillerions ensemble ?', en: 'Want to see how we would work together?' },
+    call: { fr: "votre projet", en: "your project" },
   },
-} as const satisfies Record<string, { label: BiText; pillar: string; guide: string | undefined; magnet: string; question: BiText }>;
+} as const satisfies Record<string, { label: BiText; pillar: string; guide: string | undefined; magnet: string; question: BiText; call: BiText }>;
 
 export type Silo = keyof typeof SILOS;
 export const SILO_KEYS = Object.keys(SILOS) as [Silo, ...Silo[]];
