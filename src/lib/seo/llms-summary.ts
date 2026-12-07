@@ -30,7 +30,7 @@ const NUMBER_WORDS_FR = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six'
 const eur = (value: number) => formatEur(value).replace(/[  ]/g, ' ');
 
 /** Résumé d'une phrase (citation en tête de llms.txt et de llms-full.txt). */
-export const LLMS_SUMMARY = `${SITE.name} est un studio de développement IA et un cabinet d'automatisation des processus pour PME et ETI de 10 à 250 salariés. Basé à Bordeaux, missions à distance partout en France.`;
+export const LLMS_SUMMARY = `${SITE.name} est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les PME et ETI. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.`;
 
 /** Paragraphes de contexte, dans l'ordre : offre, parcours et prix, formations, garde-fous, contact. */
 export function llmsDetails(): string[] {

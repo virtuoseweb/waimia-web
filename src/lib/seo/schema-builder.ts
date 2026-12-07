@@ -123,7 +123,7 @@ export const SCHEMA_IDS = {
 
 /** Description courte de l'entreprise (positionnement du brief, pas une identité « Claude »). */
 export const ORGANIZATION_DESCRIPTION =
-  "Studio de développement IA et cabinet de transformation IA et d'automatisation des processus pour PME et ETI : conseil, intégration, développement d'applications métier et formation.";
+  "Waimia est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les PME et ETI. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.";
 
 /** Zone desservie : missions à distance ou sur site dans ces villes, et partout en France. */
 export const AREA_SERVED: JsonLdObject[] = [
@@ -212,18 +212,18 @@ function buildOrganization(): JsonLdObject {
       availableLanguage: ['fr'],
       areaServed: { '@type': 'Country', name: 'France' },
     },
-    sameAs: [...SITE.sameAs],
+    // Profils de l'entreprise : LinkedIn, fiche Google, fiche Activateur France Num (son URL est waimia.com).
+    sameAs: [...SITE.sameAs, FRANCE_NUM_PROFILE],
+    // Liste du chap. 3.2 du pack SEO du 6/12/2026 (énoncé d'entité), plus RAG et RGPD déjà déclarés.
     knowsAbout: [
-      'Automatisation des processus',
       'Agents IA',
-      'Intégration IA',
+      'Automatisation des processus',
+      'Claude (Anthropic)',
       'n8n',
       'Make',
-      'Claude',
-      'OpenAI',
-      'Applications métier sur mesure',
+      'Développement logiciel sur mesure',
+      'Formation IA en entreprise',
       'Bases de connaissance (RAG)',
-      'Formation IA et automatisation',
       'RGPD',
       'AI Act',
     ],
