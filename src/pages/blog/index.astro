@@ -10,6 +10,8 @@ export const prerender = true;
 import Base from '../../layouts/Base.astro';
 import ResourcesHub from '../../components/ui/organisms/ResourcesHub.astro';
 import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
+import EditorialProse from '../../components/sections/EditorialProse.astro';
+import ArticleGrid from '../../components/sections/ArticleGrid.astro';
 import type { SectionData } from '@waimia/ds-kernel';
 import { SITE } from '../../site.config';
 import { langFromPath } from '../../lib/i18n';
@@ -17,13 +19,15 @@ import { getResourceItems } from '../../lib/resources-hub';
 import { buildCollectionPage } from '../../lib/seo/schema-builder';
 import { hubNoindex } from '../../lib/seo/hub-index';
 import { meshForBlogHub } from '../../lib/internal-mesh';
-import { RESOURCE_VIEWS } from '../../data/ressources-hub-sections';
+import { RESOURCE_VIEWS, g9Blocks } from '../../data/ressources-hub-sections';
 
 const lang = langFromPath(Astro.url.pathname);
 const isFr = lang === 'fr';
 const v = RESOURCE_VIEWS.articles;
 const items = await getResourceItems();
 const shown = items.filter((i) => i.kind === 'articles');
+// Gabarit G9 : introduction, sélection de six, regroupement par sous-thème (ressources-hub-sections.ts).
+const g9 = g9Blocks('articles', items);
 
 const collectionLd = buildCollectionPage(
   isFr ? v.collection_name_fr : v.collection_name_en,
@@ -43,6 +47,9 @@ const meshSection = { ...meshForBlogHub(lang), background: 'paper-3' as const } 
 >
   <ResourcesHub items={items} activeKind="articles">
     <Fragment slot="after-list">
+      <EditorialProse data={g9.intro} lang={lang} />
+      <ArticleGrid data={g9.selection} lang={lang} srTitle="Sélection éditoriale" />
+      <EditorialProse data={g9.groups} lang={lang} />
       <SectionsRenderer sections={[meshSection]} lang={lang} />
     </Fragment>
   </ResourcesHub>

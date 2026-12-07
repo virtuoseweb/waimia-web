@@ -11,7 +11,7 @@ import type { SectionByType, SectionData } from '@waimia/ds-kernel';
 import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
 import MastheadBar from '../../components/sections/MastheadBar.astro';
 import { SITE } from '../../site.config';
-import { buildServicesHubCatalog } from '../../lib/seo/schema-builder';
+import { buildServicesHubCatalog, buildCollectionPage } from '../../lib/seo/schema-builder';
 import { serviceDomains } from '../../lib/seo/service-catalog';
 import { AUDIT_BOOKING_HREF } from '../../data/sitemap';
 import { AUDIT_PROMISE, AUDIT_BOOKING_LABEL } from '../../data/conversion';
@@ -30,7 +30,7 @@ const heroData = {
   variant: 'hub' as const,
   kicker_fr: 'Solutions · Waimia',
   kicker_en: 'Solutions · Waimia',
-  h1_fr: 'Services IA pour PME :<br/><i>automatiser, développer, conseiller</i>.',
+  h1_fr: 'Prestataire IA pour PME :<br/><i>automatiser, développer, conseiller</i>.',
   h1_en: 'AI services for SMEs:<br/><i>automate, build, advise</i>.',
   lede_fr: "Prestataire IA des PME, nous relions vos outils, développons les logiciels qui manquent et formons vos équipes. À distance, ou sur site dans <a href=\"/implantations\">dix villes en France</a>.",
   lede_en: 'Waimia is an AI development studio and a process automation practice for SMEs. It connects your tools, builds the software that is missing, then trains your teams. Remote or, depending on the project, on site in <a href="/implantations">ten cities across France</a>.',
@@ -38,6 +38,49 @@ const heroData = {
   align: 'left' as const,
   cta: { label_fr: AUDIT_BOOKING_LABEL.fr, label_en: AUDIT_BOOKING_LABEL.en, href: AUDIT_BOOKING_HREF, variant: 'primary' as const },
 } satisfies SectionByType<'hero-hub-masthead'>;
+
+// Gabarit G9 (hub) : introduction de 150 à 300 mots avec la requête du hub, puis sélection de six
+// pages, une phrase chacune. Les groupes (offer-tier-grid, un paragraphe et une page de tête
+// chacun), la bande de maillage et le CTA final existent déjà plus bas.
+const introData = {
+  type: 'editorial-prose' as const,
+  background: 'paper' as const,
+  maxWidth: 'prose' as const,
+  html_fr: `<h2>Un prestataire IA pour PME : ce que nous faisons</h2>
+<p>Waimia est un prestataire IA pour PME : un studio de développement et une pratique d'automatisation des processus. Nous relions vos outils, développons les logiciels qui manquent, puis formons vos équipes pour qu'elles gardent la main.</p>
+<p>Les services IA pour PME se rangent par bloc. L'automatisation et les agents IA forment le cœur du travail : workflows sur n8n ou Make, agents sur Claude ou OpenAI, avec une validation humaine sur les actions sensibles. Les applications métier remplacent le tableur qui ne suffit plus, après vérification qu'un outil existant ne fait pas déjà le travail. Le conseil et la formation viennent avant et après le projet : audit, feuille de route, intégration de Claude, équipes formées via Akigora, organisme certifié Qualiopi. Le marketing digital regroupe le site web, le SEO et le GEO, et la publicité en ligne.</p>
+<p>Un prestataire IA se juge sur ce qu'il livre et sur ce qu'il vous laisse. Chez Waimia, le code d'une application interne est livré et hébergé chez vous, les <a href="/tarifs">tarifs</a> sont affichés, et l'<a href="/audit-ia-pme">audit gratuit de 45 minutes</a> dit par où commencer, ou s'il vaut mieux ne rien faire.</p>`,
+} satisfies SectionByType<'editorial-prose'>;
+
+// Sélection éditoriale : six pages, une phrase chacune, en deux groupes de trois (related-links).
+const selectionData = {
+  type: 'related-links' as const,
+  background: 'paper-2' as const,
+  kicker_fr: '§ La sélection',
+  kicker_en: '§ Editor’s picks',
+  h2_fr: 'Six services à ouvrir en premier',
+  h2_en: 'Six services to open first',
+  groups: [
+    {
+      label_fr: 'Automatiser',
+      label_en: 'Automate',
+      links: [
+        { label_fr: 'Automatisation des processus', label_en: 'Process automation', href: '/services/automatisations', desc_fr: 'Les workflows, sur n8n ou Make, qui font circuler une donnée saisie une seule fois.', desc_en: 'The workflows, on n8n or Make, that carry data entered only once.' },
+        { label_fr: 'Agents IA', label_en: 'AI agents', href: '/services/agents-ia', desc_fr: 'Des agents sur Claude ou OpenAI, dans un périmètre défini, avec une validation humaine sur les actions sensibles.', desc_en: 'Agents on Claude or OpenAI, within a defined scope, with human validation on sensitive actions.' },
+        { label_fr: 'Intégration Claude', label_en: 'Claude integration', href: '/services/integration-claude', desc_fr: 'Claude déployé dans l’entreprise et branché à vos outils, avec un référent IA formé et les règles d’usage.', desc_en: 'Claude deployed in the company and connected to your tools, with a trained AI lead and usage rules.' },
+      ],
+    },
+    {
+      label_fr: 'Développer et conseiller',
+      label_en: 'Build and advise',
+      links: [
+        { label_fr: 'Applications internes', label_en: 'Internal applications', href: '/services/applications-internes', desc_fr: 'Une interface conçue avec ceux qui s’en servent, branchée à vos données, dont le code est livré chez vous.', desc_en: 'An interface designed with its users, connected to your data, with the code delivered to you.' },
+        { label_fr: 'Consultant IA', label_en: 'AI consultant', href: '/services/consultant-ia-claude', desc_fr: 'Un état des lieux par équipe, trois chantiers au plus et une charte d’usage de l’IA.', desc_en: 'An assessment per team, three projects at most and an AI usage policy.' },
+        { label_fr: 'Audit IA PME', label_en: 'SME AI audit', href: '/audit-ia-pme', desc_fr: 'En visio, vos processus passés en revue tâche par tâche, sans qu’il vous en coûte un euro.', desc_en: 'On a video call, your processes reviewed task by task, at no cost.' },
+      ],
+    },
+  ],
+} satisfies SectionByType<'related-links'>;
 
 // 1 · Automatisation et agents IA (ink, bloc principal)
 const automationData = {
@@ -329,9 +372,23 @@ const ctaData = {
   background: 'ink' as const,
 } satisfies SectionByType<'cta-final'>;
 
+// JSON-LD · CollectionPage + ItemList : les pages de service effectivement liées sur cette page
+// (cartes, offres et bande de maillage), sans doublon. Le catalogue OfferCatalog reste émis.
+const listedHrefs = [...new Set(
+  [automationData, applicationsData, conseilData, webData].flatMap((d) => [d.featured_card.href, ...d.offers.map((o) => o.href)])
+    .concat(supportData.cards.map((c) => c.href)),
+)];
+const collectionLd = buildCollectionPage(
+  'Services IA pour PME : automatisation, agents, logiciels',
+  'Les services Waimia pour PME : automatisation, agents IA, applications métier, conseil, formation et marketing digital.',
+  listedHrefs.map((href) => `${SITE.url}${href}`),
+);
+
 // Page composable : séquence de sections rendue par <SectionsRenderer> (registry).
 const sections = [
   heroData,
+  introData,
+  selectionData,
   automationData,
   applicationsData,
   conseilData,
@@ -341,9 +398,9 @@ const sections = [
 ] satisfies SectionData[];
 ---
 <Base
-  title="Services IA pour PME : automatisation, agents, logiciels"
+  title="Prestataire IA pour PME : services, automatisation, agents"
   description="Tous les services Waimia pour PME et ETI : automatisation, agents IA, applications métier, conseil, formation. Tarifs affichés, audit gratuit 45 min."
-  jsonLd={solutionsJsonLd}
+  jsonLd={[solutionsJsonLd, collectionLd]}
 >
 
   <div class="wrap-wide" style="padding-top: 24px;">

@@ -12,6 +12,8 @@
 //   • le CTA final.
 import type { SectionByType } from '@waimia/ds-kernel';
 import { AUDIT_BOOKING_HREF, AUDIT_BOOKING_LABEL } from './conversion';
+import { SILOS, type Silo } from './taxonomies';
+import type { ResourceItem } from '../lib/resources-hub';
 
 // ── EN-TÊTE · list-index-section (paper, statique) ──
 export const indexHeadData = {
@@ -191,3 +193,173 @@ export const ctaData = {
   cta_secondary: { label_fr: "Ce que couvre l'audit →", label_en: 'What the audit covers →', href: '/audit-ia-pme', variant: 'ghost' as const },
   background: 'paper' as const,
 } satisfies SectionByType<'cta-final'>;
+
+// ─────────────────────────────────────────────────────────────────────────────
+// GABARIT G9 · blocs éditoriaux des hubs /ressources, /ressources/guides et /blog
+// ─────────────────────────────────────────────────────────────────────────────
+// Introduction (editorial-prose), sélection de six contenus (article-grid), regroupement par
+// sous-thème avec un paragraphe et le guide pilier du groupe (editorial-prose). Titres et
+// libellés de lien viennent des items du hub (src/lib/resources-hub.ts) : un titre renommé suit
+// tout seul. Le pilier d'un groupe est SILOS[silo].guide (src/data/taxonomies.ts), source
+// unique. Une URL absente des items fait échouer le build, jamais un lien mort. Le site est
+// monolingue FR : les champs _en que les schémas exigent sont renseignés, sans être servis.
+// Les phrases de sélection et de groupe reprennent les descriptions des pages liées.
+export type G9View = 'all' | 'guides' | 'articles';
+
+type G9Pick = { href: string; phrase_fr: string; phrase_en: string };
+type G9Group = { silo: Silo; paragraph_fr: string };
+
+const G9: Record<G9View, {
+  intro_h2_fr: string;
+  intro_html_fr: string;
+  selection_kicker_fr: string;
+  selection_kicker_en: string;
+  selection_h2_fr: string;
+  selection_h2_en: string;
+  picks: G9Pick[];
+  groups_h2_fr: string;
+  groups: G9Group[];
+}> = {
+  all: {
+    intro_h2_fr: 'Le diagnostic IA PME, puis le reste',
+    intro_html_fr: `<p>Un diagnostic IA PME situe votre entreprise avant que vous ne choisissiez un outil, un prestataire ou un budget. Le <a href="/ressources/diagnostics/maturite-ia">diagnostic de maturité IA</a> de Waimia tient en dix questions : il donne un niveau de maturité de 1 à 5 et le point à traiter en premier. Le résultat est immédiat, sans e-mail.</p>
+<p>Ce niveau dit où vous en êtes ; les autres ressources servent à avancer. Les guides expliquent comment déployer Claude, quelles tâches automatiser d'abord, ce que coûte un projet et ce que demandent le RGPD et l'AI Act. Les comparatifs posent les critères, puis tranchent entre deux outils. Les outils gratuits chiffrent un gain, cadrent un projet ou aident à préparer la conformité. Les articles réunissent des notes de terrain signées Simon Beros.</p>
+<p>Un diagnostic reste un questionnaire. Pour regarder vos tâches réelles, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> passe vos processus en revue, tâche par tâche, et dit par où commencer, ou s'il vaut mieux ne rien faire.</p>`,
+    selection_kicker_fr: '§ La sélection',
+    selection_kicker_en: '§ Editor’s picks',
+    selection_h2_fr: 'Six ressources à ouvrir en premier',
+    selection_h2_en: 'Six resources to open first',
+    picks: [
+      { href: '/ressources/diagnostics/maturite-ia', phrase_fr: 'Dix questions, un niveau de 1 à 5 et le point à traiter en premier, sans e-mail.', phrase_en: 'Ten questions, a level from 1 to 5 and the first point to address, no email.' },
+      { href: '/ressources/guides/taches-a-automatiser-pme', phrase_fr: 'Cinq critères et une grille de décision pour choisir la première tâche à automatiser.', phrase_en: 'Five criteria and a decision grid to pick the first task to automate.' },
+      { href: '/ressources/outils/calculateur-roi-ia', phrase_fr: 'Chiffre vos gains en heures et donne le budget maximal pour un retour en 12 mois.', phrase_en: 'Sizes your gains in hours and gives the maximum budget for a 12-month return.' },
+      { href: '/ressources/guides/claude-pme', phrase_fr: 'Par où commencer avec Claude, son coût réel, ses risques et un plan sur 90 jours.', phrase_en: 'Where to start with Claude, its real cost, its risks and a 90-day plan.' },
+      { href: '/ressources/guides/cout-projet-ia-pme', phrase_fr: 'Les huit postes de coût d\'un projet IA, avec des prix publics et une méthode d\'estimation.', phrase_en: 'The eight cost items of an AI project, with public prices and an estimation method.' },
+      { href: '/ressources/comparatifs/claude-vs-chatgpt-pme', phrase_fr: 'Prix des offres d\'équipe, règles sur vos données et connexion à vos outils, pour choisir celui que vous saurez encadrer.', phrase_en: 'Team plan prices, data rules and tool connections, to pick the one you can govern.' },
+    ],
+    groups_h2_fr: 'Les ressources par thème',
+    groups: [
+      { silo: 'claude', paragraph_fr: 'Claude se découvre par le guide, puis par les offres et les réglages : ce que c\'est, où l\'ouvrir, comment lui parler et ce qu\'il ne faut pas lui confier. Les ressources suivent ensuite l\'usage en équipe : prix des offres, Claude Code, skills, plugins, RGPD, avec un guide d\'achat et une checklist de 90 jours.' },
+      { silo: 'automatisation', paragraph_fr: 'Avant d\'installer un outil, il faut choisir la tâche : cinq critères, une grille de décision, des exemples par fonction. La suite est plus technique : installer n8n, comparer n8n, Make et Zapier, suivre un tutoriel Make avec Claude, automatiser la comptabilité. La grille des tâches à automatiser existe aussi en outil gratuit.' },
+      { silo: 'agents', paragraph_fr: 'Un agent IA se distingue d\'un chatbot et d\'une automatisation, et le guide pilier le montre dans un tableau. Les ressources voisines chiffrent le coût d\'usage, décrivent l\'architecture d\'un agent de SAV et listent les points RGPD à vérifier avant de déployer.' },
+      { silo: 'conseil', paragraph_fr: 'Une stratégie IA commence par la forme de l\'accompagnement : audit, sprint de cadrage, formation ou régie. Le guide pilier aide à choisir et dit où s\'arrêter. Autour, on trouve le coût d\'un projet IA, le calcul du ROI, les aides de financement et un calculateur ROI gratuit.' },
+      { silo: 'conformite', paragraph_fr: 'Une PME qui utilise ChatGPT ou Claude est déployeur au sens de l\'AI Act : l\'article pilier donne une grille par usage. Les autres ressources détaillent l\'obligation de signaler un chatbot ou un agent IA depuis le 2 août 2026, la checklist RGPD de 12 points et un modèle de charte IA.' },
+    ],
+  },
+  guides: {
+    intro_h2_fr: 'Les guides IA PME : comprendre, chiffrer, déployer',
+    intro_html_fr: `<p>Les guides IA PME de Waimia suivent un même fil : comprendre, chiffrer, puis déployer. Chaque guide donne l'ordre des étapes, l'outil et le bouton, ce qui casse en premier, et cite ses sources. Chaque guide est daté et relu, et les chiffres cités portent leur source.</p>
+<p>Trois guides pour commencer. <a href="/ressources/guides/claude-pme">Déployer Claude en PME</a> pose les prérequis, le coût réel et un plan sur 90 jours. <a href="/ressources/guides/taches-a-automatiser-pme">Les tâches à automatiser d'abord</a> donne cinq critères et une grille de décision pour choisir un premier chantier. <a href="/ressources/guides/cout-projet-ia-pme">Les huit postes de coût d'un projet IA</a> se chiffrent avec des prix publics et une méthode d'estimation.</p>
+<p>Les guides se regroupent par thème : Claude, automatisation, agents IA, stratégie et conformité. Chaque thème a un guide pilier, qui sert de point d'entrée. La liste complète se filtre par thème et se cherche par mot-clé. Si vous préférez parler de votre cas plutôt que lire, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> part de vos tâches réelles.</p>`,
+    selection_kicker_fr: '§ La sélection',
+    selection_kicker_en: '§ Editor’s picks',
+    selection_h2_fr: 'Six guides à lire en premier',
+    selection_h2_en: 'Six guides to read first',
+    picks: [
+      { href: '/ressources/guides/claude-pme', phrase_fr: 'Les prérequis, les bonnes pratiques d\'équipe, le coût réel et les risques de Claude en PME.', phrase_en: 'Prerequisites, team practices, real cost and risks of Claude in an SME.' },
+      { href: '/ressources/guides/taches-a-automatiser-pme', phrase_fr: 'Cinq critères, une grille de décision et les tâches à ne pas automatiser.', phrase_en: 'Five criteria, a decision grid and the tasks not to automate.' },
+      { href: '/ressources/guides/agent-ia-definition', phrase_fr: 'Ce qui distingue un agent IA d\'un chatbot, son coût d\'usage et les questions à poser à un vendeur.', phrase_en: 'What sets an AI agent apart from a chatbot, its running cost and the questions to ask a vendor.' },
+      { href: '/ressources/guides/cout-projet-ia-pme', phrase_fr: 'Huit postes de coût, avec des prix publics d\'API, de licences et de serveur.', phrase_en: 'Eight cost items, with public API, licence and server prices.' },
+      { href: '/ressources/guides/rgpd-agents-ia-checklist', phrase_fr: 'Douze points à vérifier avant de déployer un agent IA qui traite des données personnelles.', phrase_en: 'Twelve points to check before deploying an AI agent that handles personal data.' },
+      { href: '/ressources/guides/roi-automatisation', phrase_fr: 'Mesure de départ, coût complet et seuil de rentabilité, avec un tableau de calcul à refaire.', phrase_en: 'Starting measure, full cost and break-even point, with a calculation table to redo.' },
+    ],
+    groups_h2_fr: 'Les guides par thème',
+    groups: [
+      { silo: 'claude', paragraph_fr: 'Le thème le plus fourni. Il couvre l\'ouverture de Claude, les offres et leurs prix, Claude Code, les skills, les plugins, MCP et le RGPD, puis les guides ChatGPT, Gemini et Mistral. Le guide pilier explique ce que Claude est, comment lui parler et ce qu\'il ne faut pas lui confier.' },
+      { silo: 'automatisation', paragraph_fr: 'Du choix de la tâche à l\'outil : la grille de décision, l\'installation de n8n avec Docker, le prix de n8n, un tutoriel Make qui trie les e-mails avec Claude, l\'automatisation comptable et RPA ou agent IA. Le guide pilier donne les critères pour décider quoi automatiser en premier.' },
+      { silo: 'agents', paragraph_fr: 'Définition, architecture d\'un agent de SAV, OpenClaw, Hermes Agent, mode agent de ChatGPT et agents Claude, factures fournisseurs automatisées. Le guide pilier pose les mots avant les outils : agent, chatbot, automatisation, et ce que coûte leur usage.' },
+      { silo: 'conseil', paragraph_fr: 'Les guides de cadrage : formes d\'accompagnement, coût d\'un projet IA, calcul du ROI et aides au financement, dont le Diag Data IA et le Prêt Boost IA. Le guide pilier compare l\'audit, le sprint de cadrage, la formation et la régie.' },
+      { silo: 'conformite', paragraph_fr: 'Le RGPD et l\'AI Act appliqués aux agents, aux chatbots et à n8n : checklist de 12 points, article 50 sur la transparence, hébergement des données. Le pilier pour une PME qui utilise ChatGPT ou Claude est un article du blog, qui détaille ses obligations par usage.' },
+    ],
+  },
+  articles: {
+    intro_h2_fr: 'Un blog IA PME écrit depuis le terrain',
+    intro_html_fr: `<p>Ce blog IA PME réunit les notes de terrain de Simon Beros sur l'intelligence artificielle et l'automatisation : agents IA, n8n, Claude, CRM, conformité. Chaque article est daté, signé et sourcé, avec les coûts et les limites quand ils comptent.</p>
+<p>On y trouve des tutoriels pas à pas, comme la <a href="/blog/automatiser-relance-devis-n8n">relance de devis avec n8n</a> ; des comparatifs d'offres, comme <a href="/blog/claude-chatgpt-mistral-offres-equipe">Claude Team, ChatGPT Business et Mistral Vibe Team</a> ; des grilles de lecture de textes, comme l'<a href="/blog/ai-act-pme-utilisatrice-ia">AI Act pour une PME qui utilise ChatGPT ou Claude</a> ; et des essais, comme le calcul entre développer un outil sur mesure et acheter un SaaS.</p>
+<p>Les articles se regroupent par thème, avec un guide pilier pour chacun. Les actualités de l'IA ont leur propre page, avec l'heure et les sources de chaque billet. Une <a href="#newsletter">newsletter mensuelle</a> reprend l'essentiel, sans promotion. Pour savoir ce qui s'applique à votre entreprise, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> part de vos tâches réelles.</p>`,
+    selection_kicker_fr: '§ La sélection',
+    selection_kicker_en: '§ Editor’s picks',
+    selection_h2_fr: 'Six articles à lire en premier',
+    selection_h2_en: 'Six articles to read first',
+    picks: [
+      { href: '/blog/agent-ia-entreprise-exemples', phrase_fr: 'Des exemples d\'agents IA par fonction, avec leurs garde-fous et des prix publics datés.', phrase_en: 'Examples of AI agents by function, with their guardrails and dated public prices.' },
+      { href: '/blog/automatiser-relance-devis-n8n', phrase_fr: 'Un tutoriel n8n pour relancer un devis à J+3 et J+7, arrêté dès que le client répond.', phrase_en: 'An n8n tutorial to follow up a quote at D+3 and D+7, stopped as soon as the client replies.' },
+      { href: '/blog/claude-chatgpt-mistral-offres-equipe', phrase_fr: 'Prix, sièges, crédits API, entraînement et hébergement des offres d\'équipe, comparés.', phrase_en: 'Prices, seats, API credits, training and hosting of team plans, compared.' },
+      { href: '/blog/ai-act-pme-utilisatrice-ia', phrase_fr: 'Les obligations d\'une PME qui utilise ChatGPT ou Claude, avec une grille par usage.', phrase_en: 'The obligations of an SME that uses ChatGPT or Claude, with a grid by use.' },
+      { href: '/blog/apparaitre-dans-chatgpt-pme', phrase_fr: 'Le robot à autoriser, deux erreurs courantes et six contrôles à faire vous-même.', phrase_en: 'The robot to allow, two common mistakes and six checks to run yourself.' },
+      { href: '/blog/audit-site-internet-pme', phrase_fr: 'La grille d\'audit avant une refonte : ce qui se corrige seul, ce qui justifie de refaire.', phrase_en: 'The audit grid before a redesign: what fixes itself, what justifies a rebuild.' },
+    ],
+    groups_h2_fr: 'Les articles par thème',
+    groups: [
+      { silo: 'claude', paragraph_fr: 'Le thème le plus fourni : skills de Claude Code, Claude Cowork face à Claude Code, installation de l\'agent de code dans GitHub Actions, offres d\'équipe comparées. Le guide pilier donne la base avant ces cas précis.' },
+      { silo: 'agents', paragraph_fr: 'Agent IA 24/7, agent toujours actif, exemples par fonction, agent gratuit, accès sans exposer les identifiants de la PME : ce qu\'un agent traite seul, ce qui attend un humain et comment le superviser. Le guide pilier définit l\'agent avant ces usages.' },
+      { silo: 'automatisation', paragraph_fr: 'Des tutoriels n8n, comme la relance de devis ou la veille avec Claude, un avis n8n ou Zapier, et des questions de sécurité, comme le rangement des clés API. Le guide pilier aide à choisir la première tâche à automatiser.' },
+      { silo: 'acquisition', paragraph_fr: 'Être trouvé par Google et par les assistants IA : AI Mode et AI Overviews, apparaître dans ChatGPT, bloquer l\'entraînement des IA dans robots.txt, contenu IA et SEO. Le guide pilier est l\'audit GEO à faire soi-même.' },
+      { silo: 'conformite', paragraph_fr: 'L\'AI Act appliqué aux visuels publicitaires, le questionnaire AI-CAIQ, l\'analyse d\'avis clients et le RGPD. Le pilier est l\'article sur les obligations d\'une PME qui utilise ChatGPT ou Claude.' },
+    ],
+  },
+};
+
+const escHtml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+
+function g9Find(items: ResourceItem[], href: string): ResourceItem {
+  const item = items.find((i) => i.href === href);
+  if (!item) throw new Error(`G9 : ${href} absent des items du hub (page inexistante, noindex ou renommée).`);
+  return item;
+}
+
+/** Les trois blocs G9 d'un hub : introduction, sélection de six, regroupement par sous-thème. */
+export function g9Blocks(view: G9View, items: ResourceItem[]): {
+  intro: SectionByType<'editorial-prose'>;
+  selection: SectionByType<'article-grid'>;
+  groups: SectionByType<'editorial-prose'>;
+} {
+  const g = G9[view];
+  const selection = {
+    type: 'article-grid' as const,
+    background: 'paper-2' as const,
+    columns: '3' as const,
+    kicker_fr: g.selection_kicker_fr,
+    kicker_en: g.selection_kicker_en,
+    h2_fr: g.selection_h2_fr,
+    h2_en: g.selection_h2_en,
+    articles: g.picks.map((p) => {
+      const it = g9Find(items, p.href);
+      const kind = RESOURCE_KINDS.find((k) => k.key === it.kind);
+      return {
+        tag_fr: it.tag_fr ?? kind?.tag_fr,
+        tag_en: it.tag_en ?? kind?.tag_en,
+        title_fr: it.title_fr,
+        title_en: it.title_en,
+        excerpt_fr: p.phrase_fr,
+        excerpt_en: p.phrase_en,
+        href: p.href,
+      };
+    }),
+  } satisfies SectionByType<'article-grid'>;
+
+  const groupsHtml = g.groups
+    .map((gr) => {
+      const pillar = SILOS[gr.silo].guide;
+      if (!pillar) throw new Error(`G9 : le silo ${gr.silo} n'a pas de guide pilier.`);
+      const it = g9Find(items, pillar);
+      return `<h3>${escHtml(SILOS[gr.silo].label.fr)}</h3>\n<p>${gr.paragraph_fr}</p>\n<p>Pour commencer : <a href="${pillar}">${escHtml(it.title_fr)}</a>.</p>`;
+    })
+    .join('\n');
+
+  return {
+    intro: {
+      type: 'editorial-prose' as const,
+      background: 'paper' as const,
+      maxWidth: 'prose' as const,
+      html_fr: `<h2>${g.intro_h2_fr}</h2>\n${g.intro_html_fr}`,
+    },
+    selection,
+    groups: {
+      type: 'editorial-prose' as const,
+      background: 'paper' as const,
+      maxWidth: 'prose' as const,
+      html_fr: `<h2>${g.groups_h2_fr}</h2>\n${groupsHtml}`,
+    },
+  };
+}
