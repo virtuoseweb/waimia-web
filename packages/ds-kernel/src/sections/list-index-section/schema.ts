@@ -3,6 +3,7 @@
 // z vient d'astro:content (build Astro + pattern codegen). Imports partages reresolus.
 
 import { z } from 'zod';
+import { ctaSchema } from '../_shared/subschemas';
 
 export const schema = z.object({
   type: z.literal('list-index-section'),
@@ -21,4 +22,7 @@ export const schema = z.object({
   list_html_en: z.string().optional(),
   footer_html_fr: z.string().optional(),
   footer_html_en: z.string().optional(),
+  // CTA sous le lede (bouton dans l'en-tête, au-dessus de la ligne de flottaison).
+  // Absent : le composant pose l'appel de 15 minutes (src/lib/quick-call.ts).
+  cta: ctaSchema.optional(),
 });

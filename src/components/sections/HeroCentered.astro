@@ -13,6 +13,7 @@
 import type { SectionByType } from '@waimia/ds-kernel';
 import Kicker from '../ui/atoms/Kicker.astro';
 import Button from '../ui/atoms/Button.astro';
+import { quickCallCta } from '../../lib/quick-call';
 
 interface Props {
   data:
@@ -106,6 +107,13 @@ const heroDateIso = (label: string | undefined): string | undefined => {
 const rv = reveal ? ' reveal' : '';
 const mastScale = data.type === 'hero-hub-masthead' ? (data.scale ?? (data.variant === 'listing' ? 'standard' : 'monumental')) : undefined;
 const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {};
+// Mastheads de hub et utilitaires : CTA sous le lede, au-dessus de la ligne de flottaison.
+// Champ `cta` absent : appel de 15 minutes (src/lib/quick-call.ts), promesse sans silo.
+const mastCta = data.type === 'hero-hub-masthead' || data.type === 'hero-utility-masthead'
+  ? (data.cta ?? quickCallCta())
+  : undefined;
+const mastCtaLabel = mastCta ? (isFr ? mastCta.label_fr : mastCta.label_en) : '';
+const mastCtaVariant = mastCta?.variant === 'ghost' ? 'ghost' : 'primary';
 ---
 {data.type === 'hero-hub-masthead' ? (
   data.variant === 'listing' ? (
@@ -120,6 +128,11 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
         <Kicker class="hero-hub-listing__kicker">{isFr ? data.kicker_fr : data.kicker_en}</Kicker>
         <h1 class="hero-hub-listing__h1 reveal-mask-up u-serif-accent" set:html={isFr ? data.h1_fr : data.h1_en} />
         <p class="hero-hub-listing__lede reveal reveal-fade">{isFr ? data.lede_fr : data.lede_en}</p>
+        {mastCta && (
+          <div class="hero-hub-listing__cta">
+            <Button href={mastCta.href} variant={mastCtaVariant} size="lg">{mastCtaLabel}</Button>
+          </div>
+        )}
       </div>
     </section>
   ) : data.variant === 'detail' ? (
@@ -131,6 +144,11 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
         <h1 class={`hero-utility__h1 u-serif-accent${rv}`} set:html={isFr ? data.h1_fr : data.h1_en} />
         {(isFr ? data.role_fr : data.role_en) && <p class={`hero-utility__role${rv}`} set:html={isFr ? data.role_fr : (data.role_en ?? data.role_fr)} />}
         <p class={`hero-utility__lede${rv}`} set:html={isFr ? data.lede_fr : data.lede_en} />
+        {mastCta && (
+          <div class="hero-utility__cta">
+            <Button href={mastCta.href} variant={mastCtaVariant} size="lg">{mastCtaLabel}</Button>
+          </div>
+        )}
       </div>
     </section>
   ) : (
@@ -139,6 +157,11 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
         <Kicker class="hero-hub-masthead__kicker">{isFr ? data.kicker_fr : data.kicker_en}</Kicker>
         <h1 class="hero-hub-masthead__h1 reveal-mask-up u-serif-accent" set:html={isFr ? data.h1_fr : data.h1_en} transition:name={data.transition_id ? `hero-h1-${data.transition_id}` : undefined} />
         <p class="hero-hub-masthead__lede" set:html={isFr ? data.lede_fr : data.lede_en} />
+        {mastCta && (
+          <div class="hero-hub-masthead__cta">
+            <Button href={mastCta.href} variant={mastCtaVariant} size="lg">{mastCtaLabel}</Button>
+          </div>
+        )}
       </div>
     </section>
   )
@@ -187,6 +210,11 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
       )}
       <h1 class={`hero-utility__h1 u-serif-accent${rv}`} set:html={isFr ? data.h1_fr : data.h1_en} />
       <p class={`hero-utility__lede${rv}`} set:html={isFr ? data.lede_fr : data.lede_en} />
+      {mastCta && (
+        <div class="hero-utility__cta">
+          <Button href={mastCta.href} variant={mastCtaVariant} size="lg">{mastCtaLabel}</Button>
+        </div>
+      )}
     </div>
   </section>
 ) : data.type === 'hero-academy-hub' ? (
@@ -676,6 +704,11 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
   }
   .hero-utility[data-bg='ink'] .hero-utility__h1 { color: var(--paper); }
   .hero-utility[data-bg='ink'] .hero-utility__lede { color: rgba(var(--paper-rgb), 0.7); }
+
+  /* ── CTA des mastheads (hub, listing, detail, utility) : même marge que le lede. ── */
+  .hero-hub-masthead__cta,
+  .hero-hub-listing__cta,
+  .hero-utility__cta { margin: var(--space-6) 0 0; }
 
   /* ── scale=standard : échelle utilitaire des mastheads (réutilise le token h1-hero, 0 nouveau token) ── */
   .hero-hub-masthead--standard .hero-hub-masthead__h1,

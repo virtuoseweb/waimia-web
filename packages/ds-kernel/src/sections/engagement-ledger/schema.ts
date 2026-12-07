@@ -43,6 +43,9 @@ export const schema = z.object({
   h2_en: z.string().optional(),
   lede_fr: z.string().optional(),
   lede_en: z.string().optional(),
+  // CTA de l'en-tête, rendu seulement quand la section porte le h1 de la page (tête de page).
+  // Absent : réservation de l'audit gratuit (src/data/conversion.ts), CTA des pages commerciales.
+  cta: ctaSchema.optional(),
   rows: z.array(rowSchema).min(2).max(8),
   // Lignes secondaires (prestations annexes) : rendues en retrait, sans CTA plein.
   aside: z
