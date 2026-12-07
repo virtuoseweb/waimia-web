@@ -1,0 +1,271 @@
+{
+  "title_fr": "IA immobilier : ce qu'une agence ou un cabinet de gestion peut automatiser",
+  "seoTitle_fr": "IA immobilier : cas d'usage, mandats, données, prix",
+  "title_en": "AI for real estate: what an agency or a property management firm can automate",
+  "seoTitle_en": "AI for real estate: use cases, mandates, data, price",
+  "description_fr": "IA immobilier : ce qu'une agence automatise (annonces, demandes, relances) et ce qui reste hors de l'IA, mandats et données compris. Audit gratuit.",
+  "description_en": "AI for real estate: what an agency can automate (listings, requests, reminders) and what stays outside AI, mandates and data included. Free audit.",
+  "slug": "immobilier",
+  "publishedAt": "2026-12-07",
+  "icp_fr": "Agences immobilières et cabinets de gestion locative",
+  "icp_en": "Real estate agencies and rental management firms",
+  "icpSize": {
+    "min": 1,
+    "max": 50
+  },
+  "pains_fr": [
+    {
+      "title": "Les demandes arrivent par plusieurs portes",
+      "body": "Portails, formulaire du site, appel, courriel : la même personne écrit deux fois et personne ne le voit. Le négociateur trie à la main avant de pouvoir rappeler."
+    },
+    {
+      "title": "L'annonce part incomplète",
+      "body": "Honoraires, classement énergétique, charges : une mention manque et l'annonce est à reprendre. Le contrôle se fait à l'œil, au moment de publier."
+    },
+    {
+      "title": "Les relances se font quand on y pense",
+      "body": "Rendez-vous à confirmer, acquéreur à rappeler, mandat qui approche de son terme : l'échéance existe dans l'agenda de quelqu'un, pas dans l'agence."
+    },
+    {
+      "title": "Les pièces du locataire circulent en vrac",
+      "body": "Les pièces arrivent par courriel, certaines sortent de la liste autorisée, et elles restent dans les boîtes bien après la décision."
+    }
+  ],
+  "pains_en": [
+    {
+      "title": "Requests come through several doors",
+      "body": "Portals, website form, phone call, email: the same person writes twice and nobody notices. The agent sorts by hand before being able to call back."
+    },
+    {
+      "title": "The listing goes out incomplete",
+      "body": "Fees, energy rating, charges: a mention is missing and the listing has to be redone. The check is done by eye, at the moment of publishing."
+    },
+    {
+      "title": "Reminders happen when someone remembers",
+      "body": "Appointment to confirm, buyer to call back, mandate nearing its end: the deadline exists in someone's calendar, not in the agency."
+    },
+    {
+      "title": "A tenant's documents circulate in bulk",
+      "body": "Documents arrive by email, some fall outside the authorised list, and they stay in mailboxes long after the decision."
+    }
+  ],
+  "workflowsCible": [],
+  "kpis_fr": [
+    "mentions contrôlées avant publication",
+    "demandes affectées au bon négociateur",
+    "relances faites à date"
+  ],
+  "kpis_en": [
+    "mentions checked before publication",
+    "requests assigned to the right agent",
+    "reminders sent on time"
+  ],
+  "metricsHero": [],
+  "visible": true,
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Un agent IA peut-il publier une annonce immobilière seul ?",
+      "a": "Nous ne le branchons pas sur la publication sans validation. Une annonce de vente doit afficher le prix, qui du vendeur ou de l'acquéreur paie les honoraires et, quand c'est l'acquéreur, leur montant en pourcentage ; une annonce de location, le loyer, les charges, la commune et la surface ; les deux, le classement énergétique. Un contrôle à règles fixes vérifie ces mentions, puis un négociateur valide. Le détail légal est dans la section sur les annonces."
+    },
+    {
+      "q": "Un chatbot immobilier doit-il dire qu'il est une IA ?",
+      "a": "Dans la plupart des cas, oui. L'article 50, paragraphe 1, de l'AI Act demande aux fournisseurs de concevoir un système destiné à interagir directement avec des personnes de façon qu'elles soient informées qu'elles parlent à une IA, sauf si cela ressort clairement du point de vue d'une personne normalement informée, compte tenu des circonstances. L'information doit être donnée au plus tard à la première interaction. Nous prévoyons la mention dès le cadrage."
+    },
+    {
+      "q": "Peut-on faire noter les candidats locataires par une IA ?",
+      "a": "Nous ne le construisons pas. L'annexe III, point 5 b), de l'AI Act vise les systèmes destinés à évaluer la solvabilité des personnes physiques, et le considérant 58 cite le logement. Selon notre lecture, un outil de notation de candidats s'en approche, avec des obligations qui jouent à partir du 2 décembre 2027. Le choix du locataire reste une décision humaine. Ceci n'est pas un avis juridique : demandez confirmation à votre conseil."
+    },
+    {
+      "q": "Quelles pièces d'un candidat locataire une IA peut-elle lire ?",
+      "a": "Seulement celles de la liste fixée par le décret du 5 novembre 2015. Selon la CNIL, relevés de compte bancaire, carte Vitale ou extrait de casier judiciaire ne peuvent pas être exigés, et le référentiel sur la gestion locative recommande de supprimer ou de renvoyer les pièces superflues. Il juge en principe adéquate une conservation de trois mois en base active pour les données de solvabilité. Où l'outil tourne et chez quel fournisseur de modèle : deux points à fixer avant tout prototype."
+    },
+    {
+      "q": "ChatGPT ou Claude suffisent-ils pour rédiger mes annonces ?",
+      "a": "Ils rédigent un texte, pas le contrôle qui va avec. Un modèle ne sait pas que le classement énergétique manque à la fiche, ni qui paie les honoraires : il faut une règle fixe avant la diffusion. Et si votre logiciel métier a déjà un rédacteur d'annonces, gardez-le : l'audit dit s'il suffit."
+    },
+    {
+      "q": "Combien coûte l'IA pour une agence immobilière ?",
+      "a": "L'audit est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur une tâche choisie ensemble. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour la suite."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Can an AI agent publish a property listing on its own?",
+      "a": "We do not connect it to publication without validation. A sale listing must show the price, who pays the fees and, when it is the buyer, their amount as a percentage; a rental listing, the rent, the charges, the municipality and the living area; both, the energy rating. A fixed-rule check verifies these mentions, then an agent validates. The legal detail is in the section on listings."
+    },
+    {
+      "q": "Must a real estate chatbot say it is an AI?",
+      "a": "In most cases, yes. Article 50(1) of the AI Act asks providers to design a system intended to interact directly with people so that they are informed they are talking to an AI, unless this is clear from the point of view of a reasonably well-informed person given the circumstances. The information must be given at the latest at the first interaction. We plan the notice from the scoping stage."
+    },
+    {
+      "q": "Can an AI score rental applicants?",
+      "a": "We do not build it. Annex III, point 5(b), of the AI Act covers systems intended to evaluate the creditworthiness of natural persons, and recital 58 cites housing. In our reading, an applicant-scoring tool comes close to it, with obligations that apply from 2 December 2027. Choosing the tenant stays a human decision. This is not legal advice: ask your counsel to confirm."
+    },
+    {
+      "q": "Which documents of a rental applicant can an AI read?",
+      "a": "Only those on the list set by the decree of 5 November 2015. According to the CNIL, bank statements, the Vitale card or a criminal record extract cannot be demanded, and the reference framework on rental management recommends deleting or returning surplus documents. It considers a three-month retention in the active database adequate in principle for solvency data. Where the tool runs and with which model provider: two points to fix before any prototype."
+    },
+    {
+      "q": "Are ChatGPT or Claude enough to write my listings?",
+      "a": "They write a text, not the check that goes with it. A model does not know that the energy rating is missing from the record, or who pays the fees: a fixed rule is needed before publication. And if your industry software already has a listing writer, keep it: the audit says whether it is enough."
+    },
+    {
+      "q": "How much does AI cost for a real estate agency?",
+      "a": "The audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on a task chosen together. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT per hour for what follows."
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>IA immobilier : ce que l'IA prépare dans une agence, et ce qu'elle ne décide pas</h2>\n<p>IA immobilier, ou intelligence artificielle appliquée à l'immobilier, recouvre les outils qui préparent le travail d'une agence ou d'un cabinet de gestion : premier jet d'annonce, tri des demandes, relances, liste des pièces d'un dossier. Elle ne signe aucun mandat, ne fixe aucun prix et ne retient aucun candidat locataire : le titulaire de la carte professionnelle décide.</p>\n<p>Les données d'une agence se rangent en trois niveaux. La fiche d'un bien est écrite pour être publiée. Les coordonnées d'un acquéreur ou d'un propriétaire sont des données personnelles. Les pièces d'un candidat locataire sont financières, et c'est là que le cadre est le plus strict. Nous commençons par le premier. Je déconseille de démarrer par la sélection de candidats, où le risque est maximal et le résultat se vérifie mal.</p>",
+      "html_en": "<h2>AI for real estate: what AI prepares in an agency, and what it does not decide</h2>\n<p>AI for real estate (IA immobilier, or artificial intelligence applied to property) covers the tools that prepare the work of an agency or a property management firm: first draft of a listing, sorting requests, reminders, the list of documents in a file. It signs no mandate, sets no price and selects no rental applicant: the holder of the professional card decides.</p>\n<p>An agency's data falls into three levels. A property record is written to be published. The contact details of a buyer or an owner are personal data. A rental applicant's documents are financial, and that is where the framework is strictest. We start with the first. I advise against starting with applicant selection, where the risk is highest and the result is hard to check.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2>Sept tâches, l'outil, ce que ça change, le risque</h2>\n<p>Le niveau de risque est notre appréciation, pas une classification du règlement. Les trois outils sont ceux que nous utilisons : Claude, n8n et l'agent sur mesure.</p>\n<table><thead><tr><th>Tâche</th><th>Outil</th><th>Ce que ça change</th><th>Risque</th></tr></thead><tbody><tr><td>Premier jet de la description d'une annonce, à partir de la fiche du bien</td><td>Claude</td><td>Le négociateur corrige un texte au lieu de l'écrire</td><td>Faible à moyen : le texte ne contient que ce que la fiche contient</td></tr><tr><td>Contrôle des mentions avant publication (prix, honoraires, classement énergétique, loyer, charges, surface)</td><td>n8n, règles fixes</td><td>Une annonce incomplète est bloquée avant d'atteindre le portail</td><td>Faible : règle fixe, sans IA</td></tr><tr><td>Tri des demandes reçues par les portails, le site et les courriels</td><td>Agent sur mesure</td><td>Chaque demande est typée (achat, vente, location, estimation), résumée et affectée</td><td>Moyen : données personnelles</td></tr><tr><td>Réponses aux questions courantes du site (visites, pièces à fournir, honoraires affichés)</td><td>Chatbot et base de connaissance</td><td>Moins d'appels sur ce qui est déjà affiché, sans conseil individuel ni estimation</td><td>Moyen : le chatbot doit se déclarer comme IA</td></tr><tr><td>Relances : rendez-vous, acquéreurs, mandats qui approchent de leur terme</td><td>n8n</td><td>Les échéances sont vues avant, pas après</td><td>Moyen : une relance commerciale suit les règles de la prospection</td></tr><tr><td>Liste des pièces et diagnostics manquants d'un dossier de vente</td><td>n8n et Claude</td><td>Le dossier est complet avant l'avant-contrat</td><td>Moyen</td></tr><tr><td>Réception et tri des pièces d'un candidat locataire, rejet de celles qui sortent de la liste</td><td>n8n</td><td>Seules les pièces autorisées restent dans le dossier, et elles sont purgées à date</td><td>Élevé : pièces financières</td></tr></tbody></table>\n<p>Une huitième ligne manque volontairement : la note de solvabilité d'un candidat locataire. Nous ne la construisons pas, la raison est plus bas. Une ligne à risque élevé exige trois réponses avant tout pilote : où tourne l'outil, ce que le fournisseur du modèle conserve, qui valide.</p>",
+      "html_en": "<h2>Seven tasks, the tool, what changes, the risk</h2>\n<p>The risk level is our own judgement, not a classification from the regulation. The three tools are the ones we use: Claude, n8n and the custom agent.</p>\n<table><thead><tr><th>Task</th><th>Tool</th><th>What changes</th><th>Risk</th></tr></thead><tbody><tr><td>First draft of a listing description, from the property record</td><td>Claude</td><td>The agent edits a text instead of writing it</td><td>Low to medium: the text only holds what the record holds</td></tr><tr><td>Checking the required mentions before publication (price, fees, energy rating, rent, charges, floor area)</td><td>n8n, fixed rules</td><td>An incomplete listing is stopped before it reaches the portal</td><td>Low: fixed rule, no AI</td></tr><tr><td>Sorting requests received through portals, the website and emails</td><td>Custom agent</td><td>Each request is typed (purchase, sale, rental, valuation), summarised and assigned</td><td>Medium: personal data</td></tr><tr><td>Answers to common website questions (viewings, documents to provide, displayed fees)</td><td>Chatbot and knowledge base</td><td>Fewer calls on what is already displayed, with no individual advice and no valuation</td><td>Medium: the chatbot must declare itself as AI</td></tr><tr><td>Reminders: appointments, buyers, mandates nearing their end</td><td>n8n</td><td>Deadlines are seen before, not after</td><td>Medium: a commercial reminder follows the rules on prospecting</td></tr><tr><td>List of missing documents and surveys in a sale file</td><td>n8n and Claude</td><td>The file is complete before the preliminary contract</td><td>Medium</td></tr><tr><td>Receiving and sorting a rental applicant's documents, rejecting those outside the list</td><td>n8n</td><td>Only authorised documents stay in the file, and they are purged on schedule</td><td>High: financial documents</td></tr></tbody></table>\n<p>An eighth line is missing on purpose: scoring a rental applicant's solvency. We do not build it, the reason is below. A high-risk line needs three answers before any pilot: where the tool runs, what the model provider keeps, who validates.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Agent IA immobilier et chatbot immobilier : ce qu'ils font, ce qu'ils annoncent</h2>\n<p>Un agent IA immobilier lit une demande, la résume, la classe et prépare la réponse ou la relance ; un négociateur valide avant l'envoi. Un chatbot immobilier répond sur le site à des questions déjà tranchées : conditions de visite, pièces à fournir, honoraires affichés. Il ne chiffre pas un bien et ne donne aucun conseil juridique ou fiscal individuel.</p>\n<p>Le chatbot parle à des particuliers, il doit donc se déclarer. L'<a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">article 50, paragraphe 1, de l'AI Act</a> demande aux fournisseurs de concevoir un système destiné à interagir directement avec des personnes de façon qu'elles sachent qu'elles parlent à une IA, sauf si c'est évident vu les circonstances ; le paragraphe 5 fixe le moment : au plus tard à la première interaction. Le règlement s'applique depuis le 2 août 2026. Nous prévoyons cette mention dès le cadrage. Le guide sur <a href=\"/ressources/guides/chatbot-transparence-article-50\">l'obligation de transparence des chatbots</a> détaille le point.</p>",
+      "html_en": "<h2>AI agent and chatbot for real estate: what they do, what they declare</h2>\n<p>A real estate AI agent reads a request, summarises it, classifies it and prepares the reply or the reminder; an agent validates before it goes out. A real estate chatbot answers on the website questions that are already settled: viewing conditions, documents to provide, displayed fees. It does not price a property and gives no individual legal or tax advice.</p>\n<p>The chatbot talks to private individuals, so it must declare itself. <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">Article 50(1) of the AI Act</a> asks providers to design a system intended to interact directly with people so that they know they are talking to an AI, unless it is obvious given the circumstances; paragraph 5 sets the moment: at the latest at the first interaction. The regulation has applied since 2 August 2026. We plan this notice from the scoping stage. The guide on <a href=\"/ressources/guides/chatbot-transparence-article-50\">transparency obligations for chatbots</a> covers the point.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Mandats, annonces, données, AI Act : ce qui encadre l'IA d'une agence</h2>\n<h3>Carte professionnelle et mandats</h3>\n<p>Les activités d'entremise ne peuvent être exercées que par les titulaires d'une <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037826209\" rel=\"noopener noreferrer\" target=\"_blank\">carte professionnelle</a> délivrée par la chambre de commerce et d'industrie (loi du 2 janvier 1970, article 3). Le titulaire de la mention « Transactions sur immeubles et fonds de commerce » ne peut négocier ou s'engager sans <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033202014\" rel=\"noopener noreferrer\" target=\"_blank\">mandat écrit préalablement délivré par l'une des parties</a> ; les mandats sont inscrits par ordre chronologique sur un registre, et mandats comme registre sont conservés dix ans (décret du 20 juillet 1972, article 72). La <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028806911\" rel=\"noopener noreferrer\" target=\"_blank\">loi</a> demande en outre que la convention écrite précise les moyens employés pour diffuser les annonces (article 6).</p>\n<p>Un mandat préparé par l'IA est un projet : le titulaire de la carte le fait signer, l'inscrit au registre et le conserve. Si un outil publie lui-même vos annonces, faites vérifier par votre conseil que le mandat décrit ce moyen de diffusion : c'est notre lecture de l'article 6, pas un avis juridique.</p>\n<h3>Annonces</h3>\n<p>Pour une vente, l'<a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033888549\" rel=\"noopener noreferrer\" target=\"_blank\">arrêté du 10 janvier 2017</a> impose d'indiquer le prix de vente, à qui incombe le paiement des honoraires et, quand l'acquéreur les paie, leur montant TTC en pourcentage du prix hors honoraires, précédé de « Honoraires : » (article 3). Pour une location, il impose le loyer mensuel, les charges récupérables, le dépôt de garantie éventuel, les honoraires à la charge du locataire, la commune et la surface habitable (article 4). Le <a href=\"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000043818607/\" rel=\"noopener noreferrer\" target=\"_blank\">code de la construction et de l'habitation</a> ajoute, pour une annonce de bien soumis au diagnostic de performance énergétique et présentée par voie électronique, les classements énergétique et climatique, lisibles et en couleur (article R126-22).</p>\n<p>Un texte généré depuis la fiche d'un bien ne contient que ce que la fiche contient. D'où une règle fixe avant la diffusion : une mention manque, l'annonce ne part pas.</p>\n<h3>Données des acquéreurs, candidats et locataires</h3>\n<p>Le <a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">référentiel de la CNIL sur la gestion locative</a> (6 mai 2021) borne ce qu'un outil peut lire. Pendant la recherche d'un logement, seules l'identité, les coordonnées et les critères de recherche sont pertinents ; la situation professionnelle ou financière ne l'est pas. Au stade de la solvabilité, les pièces sont celles que fixe le décret du 5 novembre 2015, et le référentiel recommande de supprimer ou de renvoyer les pièces superflues. Selon la <a href=\"https://www.cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, relevés de compte bancaire, carte Vitale ou extrait de casier judiciaire ne peuvent pas être exigés, et une pièce non autorisée expose à une amende pouvant aller jusqu'à 3 000 €, ou 15 000 € pour une personne morale. Le référentiel juge en principe adéquate une conservation de trois mois en base active pour ces données. Un agent qui reçoit des pièces les trie donc, rejette ce qui est hors liste et purge à date : c'est du paramétrage, pas de l'IA.</p>\n<p>Les relances commerciales suivent la <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel\" rel=\"noopener noreferrer\" target=\"_blank\">règle de la CNIL sur la prospection électronique</a> : consentement préalable pour un particulier, sauf client déjà servi pour des services similaires, simple droit d'opposition entre professionnels, et dans chaque message l'identité de l'émetteur et un moyen simple de refuser.</p>\n<h3>AI Act</h3>\n<p>Le règlement ne traite pas l'immobilier comme un secteur à part. Deux points vous concernent. D'abord l'article 4, dans sa version issue du <a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj\" rel=\"noopener noreferrer\" target=\"_blank\">règlement (UE) 2026/1744</a> : fournisseurs et déployeurs prennent des mesures pour favoriser le développement de la maîtrise de l'IA par leur personnel, sans garantir un niveau précis à chaque individu. Ensuite l'annexe III, point 5 b), range parmi les systèmes à haut risque ceux destinés à évaluer la solvabilité des personnes physiques ou à établir leur note de crédit, hors détection de fraudes financières ; le considérant 58 cite le logement parmi les services essentiels concernés. Selon notre lecture, un outil qui note les candidats à une location s'en approche. Nous n'en construisons pas : le choix du locataire reste une décision humaine. La CNIL range d'ailleurs la notation d'une personne et la décision automatisée parmi les critères qui rendent l'analyse d'impact obligatoire dès que deux sont réunis. Pour les systèmes de l'annexe III, ces obligations jouent à partir du 2 décembre 2027. Avant d'envisager un tel outil, faites valider le point par votre conseil : ceci n'est pas un avis juridique.</p>",
+      "html_en": "<h2>Mandates, listings, data, AI Act: what frames AI in an agency</h2>\n<h3>Professional card and mandates</h3>\n<p>Brokerage activities may only be carried out by holders of a <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037826209\" rel=\"noopener noreferrer\" target=\"_blank\">professional card</a> issued by the chamber of commerce and industry (Law of 2 January 1970, article 3). The holder of the \"Transactions sur immeubles et fonds de commerce\" endorsement may not negotiate or commit without a <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033202014\" rel=\"noopener noreferrer\" target=\"_blank\">written mandate given beforehand by one of the parties</a>; mandates are entered in chronological order in a register, and both mandates and register are kept for ten years (Decree of 20 July 1972, article 72). The <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000028806911\" rel=\"noopener noreferrer\" target=\"_blank\">law</a> also requires the written agreement to state the means used to publish listings (article 6).</p>\n<p>A mandate prepared by AI is a draft: the card holder has it signed, enters it in the register and keeps it. For a tool that publishes your listings itself, have your counsel check that the mandate describes that means of publication. This is our reading of article 6, not legal advice.</p>\n<h3>Listings</h3>\n<p>For a sale, the <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000033888549\" rel=\"noopener noreferrer\" target=\"_blank\">order of 10 January 2017</a> requires the sale price, who pays the fees and, when the buyer pays them, their amount including VAT as a percentage of the price excluding fees, preceded by the word \"Honoraires\" (article 3). For a rental, it requires the monthly rent, recoverable charges, any deposit, the fees charged to the tenant, the municipality and the living area (article 4). The <a href=\"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000043818607/\" rel=\"noopener noreferrer\" target=\"_blank\">Construction and Housing Code</a> adds, for a listing of a property subject to the energy performance diagnostic and shown electronically, the energy and climate ratings, legible and in colour (article R126-22).</p>\n<p>A text generated from a property record only holds what the record holds. Hence a fixed rule before publication: as long as a mention is missing, the listing does not go out.</p>\n<h3>Data on buyers, applicants and tenants</h3>\n<p>The <a href=\"https://www.cnil.fr/sites/default/files/atoms/files/referentiel_relatif_aux_traitements_de_donnees_personnelles_mis_en_oeuvre_dans_le_cadre_de_la_gestion_locative.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL reference framework on rental management</a> (6 May 2021) sets the limits of what a tool may read. While someone is looking for a home, only identity, contact details and search criteria are relevant; professional or financial situation is not. At the solvency stage, the documents are those set by the decree of 5 November 2015, and the framework recommends deleting or returning surplus documents. According to the <a href=\"https://www.cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, bank statements, the Vitale card or a criminal record extract cannot be demanded, and an unauthorised document exposes the requester to a fine of up to EUR 3,000, or EUR 15,000 for a legal entity. The framework considers a three-month retention in the active database adequate in principle for this data. An agent that receives documents therefore sorts them, rejects what is outside the list and purges on schedule: that is configuration, not AI.</p>\n<p>Commercial reminders follow the <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL rule on electronic prospecting</a>: prior consent for an individual, except for a customer already served for similar services, a simple right to object between professionals, and in every message the sender's identity and a simple way to refuse.</p>\n<h3>AI Act</h3>\n<p>The regulation does not treat real estate as a sector of its own. Two points concern you. First, article 4, in the version issued by <a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj\" rel=\"noopener noreferrer\" target=\"_blank\">Regulation (EU) 2026/1744</a>: providers and deployers take measures to promote the development of AI literacy among their staff, without guaranteeing a specific level for each individual. Second, Annex III, point 5(b), lists as high-risk the systems intended to evaluate the creditworthiness of natural persons or establish their credit score, except for detecting financial fraud; recital 58 cites housing among the essential services concerned. In our reading, a tool that scores rental applicants comes close to it. We do not build one: choosing the tenant stays a human decision. The CNIL also lists scoring a person and automated decision-making among the criteria that make an impact assessment mandatory once two are met. For Annex III systems, these obligations apply from 2 December 2027. Before considering such a tool, have your counsel validate the point: this is not legal advice.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Hektor, Apimo, Modelo : quand le logiciel métier suffit</h2>\n<p>Les éditeurs de logiciels d'agence ont déjà intégré de l'IA : ne la refaites pas. <a href=\"https://www.la-boite-immo.com/visibilite/contenu-automatise\" rel=\"noopener noreferrer\" target=\"_blank\">Hektor</a> propose Hektor Voice, un assistant qui rédige une annonce à partir de la fiche du bien ; l'éditeur écrit que le texte s'appuie exclusivement sur les données saisies et recommande de le relire avant publication. <a href=\"https://apimo.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Apimo</a> annonce sur sa page d'accueil un rédacteur intelligent d'annonces, une traduction automatique et du home staging. <a href=\"https://www.modelo.fr/mia/\" rel=\"noopener noreferrer\" target=\"_blank\">Modelo</a> présente MIA, qui prépare mandats, relances et comptes rendus ; selon l'éditeur, envois, signatures et publications attendent la validation de l'agence sauf autorisation d'agir seule, et chaque action est notée dans l'historique du dossier.</p>\n<p>Si votre logiciel couvre le besoin, gardez-le. Nous intervenons autour, sur le contrôle des mentions avant diffusion, le tri des demandes de plusieurs portails, le lien entre votre CRM et vos autres outils et un tableau de suivi. L'audit dit si l'outil que vous payez déjà suffit.</p>",
+      "html_en": "<h2>Hektor, Apimo, Modelo: when the industry software is enough</h2>\n<p>The vendors of agency software have already built in AI: do not rebuild it. <a href=\"https://www.la-boite-immo.com/visibilite/contenu-automatise\" rel=\"noopener noreferrer\" target=\"_blank\">Hektor</a> offers Hektor Voice, an assistant that writes a listing from the property record; the vendor says the text relies exclusively on the data entered and recommends reviewing it before publication. <a href=\"https://apimo.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Apimo</a> advertises on its home page a smart listing writer, automatic translation and home staging. <a href=\"https://www.modelo.fr/mia/\" rel=\"noopener noreferrer\" target=\"_blank\">Modelo</a> presents MIA, which prepares mandates, reminders and reports; according to the vendor, sending, signing and publishing wait for the agency's approval unless it allows MIA to act alone, and every action is noted in the file history.</p>\n<p>If your software covers the need, keep it. We step in around it, on checking mentions before publication, sorting requests from several portals, linking your CRM and your other tools, and a tracking dashboard. The audit says whether the tool you already pay for is enough.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Ce que nous montrons, et ce que nous ne montrons pas</h2>\n<p>Nos <a href=\"/cas-clients\">cas clients</a> publiés ne comptent aucune agence immobilière, et nous n'avançons aucun chiffre d'impact pour ce métier. La grille de cas montre trois clients d'autres secteurs, avec leur secteur réel. Ces cas montrent la méthode : un système qui tourne, une validation humaine, un journal. Deux cas d'usage détaillent les mécanismes repris ici : le <a href=\"/cas-usages/generer-plus-de-leads\">suivi des demandes entrantes</a>, où chaque demande devient une fiche affectée le jour même, et la <a href=\"/cas-usages/standardiser-processus\">standardisation des procédés administratifs</a>, qui couvre les dossiers clients.</p>",
+      "html_en": "<h2>What we show, and what we do not show</h2>\n<p>Our published <a href=\"/cas-clients\">case studies</a> include no real estate agency, and we give no impact figure for this trade. The case grid shows three clients from other sectors, with their real sector. These cases show the method: a system that runs, human validation, a log. Two use cases detail the mechanisms reused here: <a href=\"/cas-usages/generer-plus-de-leads\">following up incoming requests</a>, where each request becomes a record assigned the same day, and <a href=\"/cas-usages/standardiser-processus\">standardising administrative processes</a>, which covers client files.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : 45 minutes sur vos tâches répétitives, avec pour chacune la nature des données qu'elle touche. Vous saurez ce qui peut partir en prototype et ce qui reste hors de l'IA. Selon la tâche, la suite passe par un <a href=\"/services/agent-qualification-leads\">agent de qualification des demandes</a>, un <a href=\"/services/agent-support-client\">agent de service client</a> pour le chatbot, ou une <a href=\"/services/automatisations\">automatisation</a>. Les prix sont plus haut et sur la page des <a href=\"/tarifs\">tarifs</a>. Avant tout branchement, la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">liste de contrôle RGPD pour un agent IA</a> énumère les points à vérifier, et le billet sur <a href=\"/blog/ai-act-pme-utilisatrice-ia\">les obligations d'une PME qui utilise l'IA</a> reprend l'AI Act côté utilisateur.</p>",
+      "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>: 45 minutes on your repetitive tasks, with the kind of data each one touches. You will know what can go into a prototype and what stays outside AI. Depending on the task, what follows is a <a href=\"/services/agent-qualification-leads\">request qualification agent</a>, a <a href=\"/services/agent-support-client\">customer service agent</a> for the chatbot, or an <a href=\"/services/automatisations\">automation</a>. Prices are above and on the <a href=\"/tarifs\">pricing</a> page. Before any connection, the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for an AI agent</a> lists the points to check, and the post on <a href=\"/blog/ai-act-pme-utilisatrice-ia\">the obligations of an SME that uses AI</a> covers the AI Act from the user's side.</p>"
+    }
+  ],
+  "methodSteps": [
+    {
+      "num": "01",
+      "label_fr": "Audit gratuit de 45 minutes",
+      "label_en": "Free 45-minute audit",
+      "body_fr": "On passe vos tâches répétitives en revue (annonces, demandes entrantes, relances, dossiers) et, pour chacune, on note ce qu'elle touche : la fiche d'un bien, les coordonnées d'un prospect ou les pièces d'un candidat locataire. Vous gardez une carte écrite : ce que l'IA peut prendre, ce qui reste hors d'elle, que nous travaillions ensemble ou non.",
+      "body_en": "We go through your repetitive tasks (listings, incoming requests, reminders, files) and, for each, note what it touches: a property record, a prospect's contact details or a rental applicant's documents. You keep a written map: what AI can take on, what stays outside it, whether or not we work together."
+    },
+    {
+      "num": "02",
+      "label_fr": "Sprint de cadrage : un prototype sur la tâche la moins sensible",
+      "label_en": "Scoping sprint: a prototype on the least sensitive task",
+      "body_fr": "Dix heures pour cadrer la première tâche, par exemple le contrôle des mentions d'une annonce ou le tri des demandes, et la faire tourner sur des fiches de biens ou des demandes sans pièces personnelles. Vous recevez un prototype testé et une fiche qui dit ce que l'outil lit, où va le résultat, ce qui est conservé et combien de temps.",
+      "body_en": "Ten hours to scope the first task, for example checking a listing's mentions or sorting requests, and run it on property records or requests with no personal documents. You receive a tested prototype and a sheet saying what the tool reads, where the result goes, what is kept and for how long."
+    },
+    {
+      "num": "03",
+      "label_fr": "Pilote : en production, validé par un négociateur",
+      "label_en": "Pilot: in production, validated by an agent",
+      "body_fr": "La tâche tourne dans vos outils, avec validation par un négociateur avant toute publication ou tout envoi et un journal des actions. Le pilote démarre dès {{prix.pilote}} € HT.",
+      "body_en": "The task runs in your tools, with validation by an agent before anything is published or sent and an action log. The pilot starts from {{prix.pilote.en}} € ex VAT."
+    },
+    {
+      "num": "04",
+      "label_fr": "Suivi sur vos propres chiffres",
+      "label_en": "Tracking on your own figures",
+      "body_fr": "Un tableau tient les comptes de ce qui a été contrôlé, validé et corrigé. Vous voyez ce que l'outil change chez vous, sans résultat promis d'avance.",
+      "body_en": "A simple dashboard counts what was checked, validated and corrected. You see what the tool changes in your agency, with no result promised in advance."
+    }
+  ],
+  "offer_sections": [
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Du prototype à la production",
+      "kicker_en": "§ From prototype to production",
+      "h2_fr": "Prix de l'IA pour une agence immobilière ou un cabinet de gestion",
+      "h2_en": "Price of AI for a real estate agency or a property management firm",
+      "lede_fr": "Un sprint de cadrage à prix fixe, sur la tâche la moins sensible. Le pilote ne démarre que si le prototype tient.",
+      "lede_en": "A fixed-price scoping sprint first, on the least sensitive task. The pilot only goes ahead if the prototype holds.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Cadrage de la première tâche : contrôle des mentions, tri des demandes ou relances",
+            "Un prototype testé sur des fiches de biens ou des demandes sans pièces personnelles",
+            "Ce que l'outil lit, où va le résultat et ce qui est conservé, par écrit dès le cadrage",
+            "Un plan et un temps estimé pour la mise en production"
+          ],
+          "features_en": [
+            "Scoping of the first task: checking mentions, sorting requests or reminders",
+            "A prototype tested on property records or requests with no personal documents",
+            "What the tool reads, where the result goes and what is kept, in writing from the scoping stage",
+            "A plan and an estimated time for going into production"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Pilote",
+          "name_en": "Pilot",
+          "price": "dès {{prix.pilote}} €",
+          "period_fr": "mise en production · HT",
+          "period_en": "going into production · ex VAT",
+          "features_fr": [
+            "La tâche en production, branchée à vos outils",
+            "Validation par un négociateur avant toute publication ou tout envoi, journal des actions",
+            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Vous gardez les workflows, les accès et les données"
+          ],
+          "features_en": [
+            "The task in production, wired to your tools",
+            "Validation by an agent before anything is published or sent, action log",
+            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "You keep the workflows, the access and the data"
+          ],
+          "cta": {
+            "label_fr": "Cadrer la suite →",
+            "label_en": "Scope what follows →",
+            "href": "/contact?offer=agents-ia&intent=suite",
+            "variant": "ghost"
+          }
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07"
+}
