@@ -310,6 +310,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/automatisation-reseaux-sociaux': { label_fr: 'Automatisation des réseaux sociaux', label_en: 'Social media automation', kind: 'service', topics: ['commercial'] },
   '/services/cold-email-b2b': { label_fr: 'Cold email B2B', label_en: 'B2B cold email', kind: 'service', topics: ['commercial'] },
   '/services/crm-scoring-routing': { label_fr: 'Automatisation CRM', label_en: 'CRM automation', kind: 'service', topics: ['commercial', 'donnees'] },
+  '/ressources/comparatifs/meilleurs-crm-pme': { label_fr: 'Meilleur CRM pour PME', label_en: 'Best CRM for SMBs', kind: 'comparatif', topics: ['commercial'] },
   '/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche': { label_fr: 'CRM sur mesure ou CRM du marché', label_en: 'Custom or off-the-shelf CRM', kind: 'comparatif', topics: ['commercial', 'applications'] },
   '/services/sequences-de-suivi': { label_fr: 'Relance automatisée des devis et factures', label_en: 'Automated quote and invoice follow-ups', kind: 'service', topics: ['commercial'] },
   '/ressources/guides/devis-automatise': { label_fr: 'Guide : automatiser ses devis', label_en: 'Guide: automating your quotes', kind: 'guide', topics: ['commercial', 'automatisation'] },
