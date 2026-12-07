@@ -1,7 +1,12 @@
 {
   "_meta": {
     "purpose": "Recettes d'archetypes de page composable Waimia. Chaque recette = sequence ordonnee de section.type a poser dans le frontmatter MDX `sections:` (ou inline .astro pour les hubs sans collection). Source : pages composables REELLES du repo (cf `derivedFrom`), pas inventee. Lookup props exactes par type -> src/data/section-quickref.json. Gate de validite -> build (throw si sections vide) + check:touchpoints + check-internal-links.",
-    "collectionsComposable": ["services", "cases", "offres"],
+    "collectionsComposable": [
+      "services",
+      "cases",
+      "offres"
+    ],
+    "gabarits": "Les entrées `g1-service` à `g11-implantation` (champ `gabarit`) déclarent les 11 gabarits du chap. 20.3 du rapport SEO/GEO du 6/12/2026 : route, sections, variantes d'ouverture, longueurs, schémas, et `manque` pour les blocs sans type de section au catalogue (tâche DS à part). Contrôle : scripts/check-page-gabarit.mjs. G1 renvoie à `service-g1`, qui fait foi.",
     "note": "secteur-hub n'a PAS de collection (le champ `sections:` n'existe pas sur `secteurs`) : les hubs sont des pages .astro autonomes (acquerir/operer/piloter) avec un tableau `sections` inline passe a SectionsRenderer. home est bespoke (organisms hors catalogue), non couverte par une recette composable."
   },
   "recipes": [
@@ -260,6 +265,600 @@
         "faq-accordion",
         "cta-band"
       ]
+    },
+    {
+      "archetype": "g1-service",
+      "gabarit": "G1",
+      "description": "Page service, pilier commercial indexé : se classer sur « [service] pour PME » ou « agence [service] » et convertir en audit. Renvoi : la recette de référence est `service-g1` (gabarit G1 révisé, dix blocs, seuils et contrôle dans check-page-rhythm) ; cette entrée ne duplique ni sections ni seuils, elle déclare seulement le gabarit pour le contrôle check-page-gabarit.",
+      "route": "/services/<slug>",
+      "collection": "services",
+      "indexable": true,
+      "renvoi": "service-g1",
+      "variantesOuverture": [
+        "hero-split-media",
+        "hero-media-medallion",
+        "hero-masthead-card"
+      ],
+      "longueurs": {
+        "mots": [
+          1500,
+          3000
+        ],
+        "medianeObservee": 2709,
+        "note": "Chap. 20.3 : 1 500 à 3 000 mots. Le G1 révisé (26.5) resserre à 1 200 à 1 800 mots : seuils de la recette `service-g1`, qui fait foi pour les pages services."
+      },
+      "schemas": {
+        "obligatoires": [
+          "Service",
+          "Offer",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "optionnels": [
+          "AggregateRating (seulement avec des avis vérifiables, Google)"
+        ]
+      },
+      "derivedFrom": "Chap. 20.3 (G1) et 26.5 (G1 révisé) ; recette `service-g1`"
+    },
+    {
+      "archetype": "g2-offre",
+      "gabarit": "G2",
+      "description": "Page produit ou offre packagée à prix affiché (menu « Offres », gabarit Ziema) ; requête transactionnelle (prix, tarif, clé en main, abonnement). Hero avec prix et délai dans le sous-titre, trois cartes de prix, formulaire à choix fermés.",
+      "route": "/offres/<slug>",
+      "collection": "offres",
+      "indexable": true,
+      "routeNote": "Route réservée : aucune page /offres/* n'est publiée (l'ancien hub /offres est redirigé en 301, voir src/content.config.ts). Le gabarit est prêt pour la première offre packagée.",
+      "manque": [
+        "Hero avec capture produit et prix dans le sous-titre : hero-offer-detail n'a ni champ média ni champ prix (tier, lead et meta seulement).",
+        "Formulaire avec besoin et budget en choix fermés : contact-form n'expose que nom, e-mail et message."
+      ],
+      "sections": [
+        "hero-offer-detail",
+        "pain-points",
+        "icon-trio",
+        "pricing-cards",
+        "method-timeline",
+        "tech-stack-band",
+        "case-card-grid",
+        "versus-competitors",
+        "faq-accordion",
+        "commitments-grid",
+        "contact-form"
+      ],
+      "variantesOuverture": [
+        "hero-offer-detail",
+        "hero-split-media",
+        "hero-conversion-funnel"
+      ],
+      "longueurs": {
+        "mots": null,
+        "note": "Aucune longueur fixée par le chap. 20.3 pour ce gabarit."
+      },
+      "schemas": {
+        "obligatoires": [
+          "Product ou Service",
+          "Offer (avec priceSpecification)",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "optionnels": [
+          "AggregateRating (seulement avec des avis vérifiables, Google)"
+        ]
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G2) et 20.4"
+    },
+    {
+      "archetype": "g3-landing",
+      "gabarit": "G3",
+      "description": "Landing page de campagne `/lp/*`, noindex : un seul objectif, pas de menu complet (logo plus CTA), pas de lien sortant hors preuves. Message en miroir de l'annonce ou de l'e-mail (même promesse mot pour mot dans le H1). Neuf sections dans l'ordre du G3 révisé (24.4) : la tension monte avant le prix et la preuve arrive dès le deuxième écran.",
+      "route": "/lp/<slug>",
+      "collection": "lp",
+      "indexable": false,
+      "ordreSource": "24.4",
+      "blocks": [
+        {
+          "rang": 1,
+          "id": "hero",
+          "types": [
+            "hero-landing"
+          ],
+          "note": "Promesse, prix d'entrée et délai, capture d'une vraie réalisation, CTA, 3 coches. Formulaire visible dès le premier écran sur desktop (20.3)."
+        },
+        {
+          "rang": 2,
+          "id": "preuve-courte",
+          "types": [
+            "proof-bar"
+          ],
+          "note": "1 cas en une ligne chiffrée, logos et badges."
+        },
+        {
+          "rang": 3,
+          "id": "douleurs",
+          "types": [
+            "pain-points"
+          ],
+          "note": "3 cartes (pas 4), dans les mots du métier ciblé."
+        },
+        {
+          "rang": 4,
+          "id": "cout",
+          "types": [
+            "roi-band"
+          ],
+          "note": "Coût de ce que vous payez déjà, avec les chiffres du prospect (16.10) ; remplace « imaginez l'inverse » et le comparatif."
+        },
+        {
+          "rang": 5,
+          "id": "offres",
+          "types": [
+            "pricing-cards"
+          ],
+          "note": "3 cartes : Pour qui, Ce qu'on livre, Délai, Garantie."
+        },
+        {
+          "rang": 6,
+          "id": "cas",
+          "types": [
+            "case-split"
+          ],
+          "note": "1 seul cas détaillé, avec captures et chiffres avant/après."
+        },
+        {
+          "rang": 7,
+          "id": "methode",
+          "types": [
+            "method-timeline"
+          ],
+          "note": "Compacte : 3 ou 4 étapes, chacune avec ce que le client obtient."
+        },
+        {
+          "rang": 8,
+          "id": "faq",
+          "types": [
+            "faq-accordion"
+          ],
+          "note": "5 questions d'objections."
+        },
+        {
+          "rang": 9,
+          "id": "cta-formulaire",
+          "types": [
+            "contact-form"
+          ],
+          "note": "Besoin et budget en choix fermés, engagements en liste courte."
+        }
+      ],
+      "manque": [
+        "Calcul du coût interactif avec les chiffres du prospect (16.10) : roi-band est une bande de chiffres statique, aucun type interactif au catalogue.",
+        "Hero landing avec capture d'une vraie réalisation et formulaire dans le premier écran : hero-landing n'a ni champ média ni formulaire.",
+        "Formulaire avec besoin et budget en choix fermés : contact-form n'expose que nom, e-mail et message.",
+        "Mise en page sans menu complet (logo plus CTA) : question de layout, pas de type de section."
+      ],
+      "sections": [
+        "hero-landing",
+        "proof-bar",
+        "pain-points",
+        "roi-band",
+        "pricing-cards",
+        "case-split",
+        "method-timeline",
+        "faq-accordion",
+        "contact-form"
+      ],
+      "variantesOuverture": [
+        "hero-landing",
+        "hero-conversion-funnel",
+        "hero-form-inline"
+      ],
+      "longueurs": {
+        "sections": [
+          9,
+          9
+        ],
+        "mots": null,
+        "note": "24.4 vise la brièveté (neuf sections contre douze chez Ziema) ; aucune longueur en mots n'est fixée."
+      },
+      "schemas": {
+        "obligatoires": [],
+        "optionnels": [],
+        "note": "Aucun schéma : page noindex (20.4)."
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 24.4 (G3 révisé en 9 sections) et 20.3 (G3)"
+    },
+    {
+      "archetype": "g4-cas-client",
+      "gabarit": "G4",
+      "description": "Étude de cas `/cas-clients/*` : le maillon le plus faible (1 311 mots en médiane, peu de chiffres). Résultat chiffré dans le H1, fiche résumée, avant, architecture, trois à cinq chiffres avant/après sourcés, citation du client, ce qu'on referait différemment, services utilisés. Distinguer visuellement les cas Waimia des cas de marché.",
+      "route": "/cas-clients/<slug>",
+      "collection": "cases",
+      "indexable": true,
+      "sections": [
+        "hero-case-study",
+        "spec-bar",
+        "why-stalls",
+        "architecture-diagram",
+        "metric-shift",
+        "quote-spotlight",
+        "editorial-callout",
+        "used-service-callout",
+        "cta-final"
+      ],
+      "variantesOuverture": [
+        "hero-case-study",
+        "hero-split-media",
+        "hero-editorial-kpi"
+      ],
+      "longueurs": {
+        "mots": null,
+        "medianeObservee": 1311,
+        "note": "Chap. 20.3 ne fixe pas de longueur ; la médiane observée (1 311 mots) est jugée trop courte."
+      },
+      "schemas": {
+        "obligatoires": [
+          "Article",
+          "BreadcrumbList"
+        ],
+        "optionnels": [
+          "Review (seulement si la citation est réelle)",
+          "about : Organization du client"
+        ]
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G4) et 20.4"
+    },
+    {
+      "archetype": "g5-lead-magnet",
+      "gabarit": "G5",
+      "description": "Lead magnet `/ressources/outils/*` : promesse du livrable et aperçu visuel, ce qu'on y trouve, pour qui, formulaire court (3 champs au plus), séquence qui suit annoncée honnêtement, FAQ. Page indexable avec un vrai contenu en clair, sinon elle ne se classe pas sur « modèle charte ia » ou « calculateur roi ia ».",
+      "route": "/ressources/outils/<slug>",
+      "collection": "outils",
+      "indexable": true,
+      "manque": [
+        "Aperçu de 3 pages du PDF ou capture du modèle : hero-lead-magnet n'affiche qu'une couverture (cover_url).",
+        "Formulaire à 3 champs au plus (prénom, e-mail, entreprise) : lead-capture-band exige prénom, nom et e-mail.",
+        "Séquence qui suit annoncée honnêtement : aucun type dédié, editorial-callout en tient lieu."
+      ],
+      "sections": [
+        "hero-lead-magnet",
+        "inclusions-list",
+        "fit-columns",
+        "editorial-prose",
+        "lead-capture-band",
+        "editorial-callout",
+        "faq-accordion"
+      ],
+      "variantesOuverture": [
+        "hero-lead-magnet",
+        "hero-split-media",
+        "hero-form-inline"
+      ],
+      "longueurs": {
+        "mots": [
+          300,
+          800
+        ],
+        "medianeObservee": 1213,
+        "note": "300 à 800 mots utiles en clair (20.3). `editorial-prose` porte ce texte indexable ; il est ajouté au déroulé du rapport pour le tenir."
+      },
+      "schemas": {
+        "obligatoires": [
+          "WebPage ou Article",
+          "FAQPage"
+        ],
+        "optionnels": [
+          "DigitalDocument"
+        ]
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G5) et 20.4"
+    },
+    {
+      "archetype": "g6-article",
+      "gabarit": "G6",
+      "description": "Article SEO/GEO `/blog/*` : réponse en 40 à 60 mots sous le H1, bloc « En bref » (3 à 5 points), corps en H2 formulés en questions, un tableau ou un schéma au moins, sources datées, encadré de conversion contextuel au milieu (service lié, jamais un bandeau générique), FAQ, auteur. Liens : 1 page service (ancre exacte de la requête commerciale), 1 guide pilier, 1 article frère.",
+      "route": "/blog/<slug>",
+      "collection": "blog",
+      "indexable": true,
+      "manque": [
+        "Bloc « En bref » en 3 à 5 puces : editorial-callout en tient lieu, sans structure de liste.",
+        "Sources datées : aucun type de section dédié."
+      ],
+      "sections": [
+        "hero-essay",
+        "direct-answer",
+        "editorial-callout",
+        "editorial-prose",
+        "editorial-table-block",
+        "used-service-callout",
+        "editorial-prose",
+        "faq-accordion",
+        "author-byline",
+        "related-links"
+      ],
+      "variantesOuverture": [
+        "hero-essay",
+        "hero-editorial-masthead",
+        "hero-author"
+      ],
+      "longueurs": {
+        "mots": null,
+        "reponseDirecte": [
+          40,
+          60
+        ],
+        "medianeObservee": 3288,
+        "note": "Chap. 20.3 fixe la réponse directe à 40 à 60 mots, pas de longueur totale."
+      },
+      "schemas": {
+        "obligatoires": [
+          "Article",
+          "Person (auteur)",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "optionnels": [
+          "HowTo (tutoriels)"
+        ]
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G6) et 20.4"
+    },
+    {
+      "archetype": "g7-guide-pilier",
+      "gabarit": "G7",
+      "description": "Guide pilier `/ressources/guides/*` : comme G6, plus long, avec sommaire cliquable, schéma de synthèse, lead magnet lié en milieu et en fin, et une section « Quand faire appel à un prestataire » qui renvoie vers G1. Un guide pilier par cluster (Claude, automatisation, agents, application métier, site web, SEO/GEO, IA par métier).",
+      "route": "/ressources/guides/<slug>",
+      "collection": "guides",
+      "indexable": true,
+      "manque": [
+        "Sommaire cliquable : aucun type de sommaire en page ; hero-summary-rail est un hero à trois entrées, pas une table des matières.",
+        "Sommaire et schéma de synthèse liés au sujet : system-flow est le type le plus proche du schéma, sans lien avec le contenu du guide."
+      ],
+      "sections": [
+        "hero-essay",
+        "direct-answer",
+        "editorial-callout",
+        "editorial-prose",
+        "system-flow",
+        "editorial-table-block",
+        "cta-form-inline",
+        "editorial-prose",
+        "used-service-callout",
+        "faq-accordion",
+        "lead-capture-band",
+        "author-byline",
+        "related-links"
+      ],
+      "variantesOuverture": [
+        "hero-essay",
+        "hero-pillar-hub",
+        "hero-summary-rail"
+      ],
+      "longueurs": {
+        "mots": [
+          3000,
+          5000
+        ],
+        "medianeObservee": 3962,
+        "note": "3 000 à 5 000 mots (20.3)."
+      },
+      "schemas": {
+        "obligatoires": [
+          "Article",
+          "Person (auteur)",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "optionnels": [
+          "HowTo (tutoriels)"
+        ]
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G7) et 20.4"
+    },
+    {
+      "archetype": "g8-comparatif",
+      "gabarit": "G8",
+      "description": "Comparatif `/ressources/comparatifs/*` : verdict par profil dès le premier écran, tableau comparatif complet, critères détaillés, prix datés et sourcés, cas où aucun des deux ne convient (renvoi vers le sur-mesure), FAQ.",
+      "route": "/ressources/comparatifs/<slug>",
+      "collection": "comparatifs",
+      "indexable": true,
+      "sections": [
+        "hero-editorial-masthead",
+        "decision-list",
+        "comparison-table",
+        "editorial-prose",
+        "data-table",
+        "editorial-callout",
+        "faq-accordion",
+        "author-byline"
+      ],
+      "variantesOuverture": [
+        "hero-editorial-masthead",
+        "hero-split",
+        "hero-essay"
+      ],
+      "longueurs": {
+        "mots": null,
+        "medianeObservee": 3481,
+        "note": "Chap. 20.3 ne fixe pas de longueur."
+      },
+      "schemas": {
+        "obligatoires": [
+          "Article",
+          "Person (auteur)",
+          "FAQPage",
+          "BreadcrumbList"
+        ],
+        "optionnels": [
+          "ItemList (comparatifs)",
+          "HowTo (tutoriels)"
+        ]
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G8) et 20.4"
+    },
+    {
+      "archetype": "g9-hub",
+      "gabarit": "G9",
+      "description": "Hub (`/ressources`, `/ressources/guides`, `/blog`, `/services`, `/cas-clients`) : se classer seul sur une requête générique et distribuer l'autorité. Introduction de 150 à 300 mots avec la requête du hub, sélection éditoriale (les 6 contenus les plus utiles, une phrase chacun), regroupement par sous-thème avec un paragraphe par groupe, lien vers le guide pilier de chaque groupe, liste complète filtrable, CTA.",
+      "route": [
+        "/ressources",
+        "/ressources/guides",
+        "/blog",
+        "/services",
+        "/cas-clients"
+      ],
+      "collection": null,
+      "indexable": true,
+      "indexableNote": "Règle déjà décidée : hub indexé seulement s'il liste au moins 3 pages indexables.",
+      "routeNote": "`route` est une liste de routes exactes (pas de <slug>). Les autres listes (/ressources/comparatifs, /ressources/outils, /implantations, /formations, /cas-usages) ne sont pas citées par le chap. 20.3 : elles restent sans gabarit tant que Simon ne les ajoute pas.",
+      "manque": [
+        "Regroupement par sous-thème avec un paragraphe d'introduction par groupe : editorial-split-grid est un split blog et livres blancs, à valider.",
+        "Sélection éditoriale de 6 contenus avec une phrase chacun : article-grid n'impose ni le nombre ni la phrase."
+      ],
+      "sections": [
+        "hero-hub-masthead",
+        "editorial-prose",
+        "article-grid",
+        "editorial-split-grid",
+        "related-links",
+        "list-index-section",
+        "cta-band"
+      ],
+      "variantesOuverture": [
+        "hero-hub-masthead",
+        "hero-hub-stats",
+        "hero-pillar-hub"
+      ],
+      "longueurs": {
+        "mots": null,
+        "introduction": [
+          150,
+          300
+        ],
+        "note": "Introduction de 150 à 300 mots (20.3) ; pas de longueur totale."
+      },
+      "schemas": {
+        "obligatoires": [
+          "CollectionPage",
+          "ItemList"
+        ],
+        "optionnels": []
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G9) et 20.4"
+    },
+    {
+      "archetype": "g10-secteur",
+      "gabarit": "G10",
+      "description": "Page secteur `/secteurs/*` : ouvrir sur le process douloureux du métier, H2 « Agent IA pour [métier] », section coût adaptée, cas du secteur (réel ou de marché, clairement distingué), réglementation propre au métier (secret professionnel, HDS…), offres, FAQ métier.",
+      "route": "/secteurs/<slug>",
+      "collection": "secteurs",
+      "indexable": true,
+      "manque": [
+        "Réglementation propre au métier : aucun type dédié, editorial-prose en tient lieu (trust-legal-section est un masthead documentaire de pages légales)."
+      ],
+      "sections": [
+        "hero-sector",
+        "pain-severity-list",
+        "use-case-index",
+        "roi-band",
+        "market-cases",
+        "editorial-prose",
+        "offer-tier-grid",
+        "faq-accordion",
+        "cta-final"
+      ],
+      "variantesOuverture": [
+        "hero-sector",
+        "hero-problem-index",
+        "hero-split-media"
+      ],
+      "longueurs": {
+        "mots": null,
+        "medianeObservee": 1837,
+        "note": "Chap. 20.3 renvoie au chap. 18 pour le détail ; aucune longueur fixée ici."
+      },
+      "schemas": {
+        "obligatoires": [],
+        "optionnels": [],
+        "note": "Non fixés par le chap. 20.4 ; à reprendre du chap. 18 (non relu pour ce lot)."
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G10)"
+    },
+    {
+      "archetype": "g11-implantation",
+      "gabarit": "G11",
+      "description": "Page implantation `/implantations/*` : H1 « Agence IA à [ville] » (requête exacte), preuve locale réelle, trois cas d'usage liés au tissu économique de la ville (sourcés CCI, Insee), offres et prix identiques partout, modalités (visio, déplacement, délais), FAQ locale. Garde-fou de la PR #200 : pas de page ville supplémentaire tant que la position pondérée des pages existantes n'est pas sous 30.",
+      "route": "/implantations/<slug>",
+      "collection": "implantations",
+      "indexable": true,
+      "manque": [
+        "Preuve locale réelle (clients, partenaires, événements, zone d'intervention) : social-proof est un mur de logos, sans texte de preuve locale."
+      ],
+      "sections": [
+        "hero-split-media",
+        "direct-answer",
+        "social-proof",
+        "use-case-index",
+        "pricing-cards",
+        "inclusions-list",
+        "faq-accordion",
+        "cta-final"
+      ],
+      "variantesOuverture": [
+        "hero-split-media",
+        "hero-sector",
+        "hero-atlas"
+      ],
+      "longueurs": {
+        "mots": null,
+        "medianeObservee": 1523,
+        "note": "Chap. 20.3 ne fixe pas de longueur."
+      },
+      "schemas": {
+        "obligatoires": [
+          "Service avec areaServed"
+        ],
+        "optionnels": [
+          "LocalBusiness (uniquement avec une adresse réelle)"
+        ]
+      },
+      "derivedFrom": "Rapport SEO/GEO du 6/12/2026, chap. 20.3 (G11) et 20.4"
+    },
+    {
+      "archetype": "hors-gabarit",
+      "gabarit": "HG",
+      "description": "Pages déclarées hors des 11 gabarits du chap. 20.3 : accueil (composition bespoke), pages institutionnelles et légales, contact et pages de remerciement, tarifs, formations, cas d'usage, diagnostic, démonstration, et hubs de second niveau que le rapport ne range pas dans G9 (/implantations, /lp, /ressources/comparatifs, /ressources/outils). Les déclarer ici permet au contrôle de distinguer une page oubliée d'une page singulière. Une page de cette liste qui reçoit un gabarit en sort.",
+      "route": [
+        "/",
+        "/actualites",
+        "/agence",
+        "/agence/methode",
+        "/audit-ia-pme",
+        "/bienvenue/<slug>",
+        "/cas-usages",
+        "/cas-usages/<slug>",
+        "/cgv",
+        "/conformite-ia",
+        "/contact",
+        "/demonstrations/<slug>",
+        "/equipe/<slug>",
+        "/formations",
+        "/formations/<slug>",
+        "/implantations",
+        "/lp",
+        "/manifesto",
+        "/mentions-legales",
+        "/plan-du-site",
+        "/politique-confidentialite",
+        "/ressources/comparatifs",
+        "/ressources/diagnostics/<slug>",
+        "/ressources/outils",
+        "/sources-methodologie",
+        "/tarifs",
+        "/tarifs/<slug>",
+        "/technologies"
+      ],
+      "indexable": null,
+      "sections": [],
+      "derivedFrom": "scripts/check-page-gabarit.mjs sur le build du 7/12 (321 URL : 40 hors des 11 gabarits)"
     }
   ]
 }
