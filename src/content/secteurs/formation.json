@@ -1,106 +1,108 @@
 {
-  "title_fr": "Site web et IA pour les organismes de formation : remplir les sessions et produire sans s'épuiser",
-  "title_en": "Website and AI for training providers: fill your cohorts and produce without burning out",
-  "description_fr": "Organismes de formation, CFA et edtech : un site qui remplit les sessions et une IA qui produit les supports, pendant que le suivi Qualiopi se gère tout seul.",
-  "description_en": "Training providers, apprenticeship centers and edtech: a site that fills your cohorts and an AI that produces your materials, while Qualiopi tracking runs itself.",
+  "title_fr": "IA pour organisme de formation : sessions, devis et supports",
+  "seoTitle_fr": "IA pour organisme de formation : agent IA et automatisations",
+  "title_en": "AI for training providers: sessions, quotes and materials",
+  "description_fr": "IA pour organisme de formation : un agent IA prépare conventions, convocations et devis, l'IA aide à concevoir les supports. Audit gratuit de 45 minutes.",
+  "description_en": "AI for training providers: an AI agent prepares agreements, convocations and quotes, AI helps design materials. Free 45-minute audit.",
   "slug": "formation",
   "publishedAt": "2026-06-29",
   "icp_fr": "Organismes de formation, CFA et edtech certifiés Qualiopi",
-  "icp_en": "Qualiopi-certified training providers, apprenticeship centers and edtech",
+  "icp_en": "Training providers, apprenticeship centres and edtech, Qualiopi-certified",
   "icpSize": {
     "min": 5,
     "max": 200
   },
   "pains_fr": [
     {
-      "title": "Des sessions qui peinent à se remplir",
-      "body": "Une session sous le seuil de rentabilité, c'est un programme reporté ou annulé. Quand l'inscription dépend du bouche-à-oreille et de quelques relances manuelles, le taux de remplissage devient une loterie de mois en mois."
+      "title": "Des documents de session à produire à la main",
+      "body": "Convention, convocations, émargement, attestation : les mêmes champs se recopient d'un outil à l'autre, session après session."
     },
     {
-      "title": "Produire les supports prend tout le temps des formateurs",
-      "body": "Slides, syllabus, quiz, études de cas, fiches : la matière pédagogique se périme vite et se réécrit sans fin. Le temps passé à produire et actualiser est du temps en moins pour enseigner et vendre."
+      "title": "Des supports à refaire à chaque programme",
+      "body": "Concevoir un programme, ses supports et ses évaluations demande des heures de rédaction et de structuration que le formateur n'a pas pour la pédagogie."
     },
     {
-      "title": "Invisible sur les intentions de recherche formation",
-      "body": "Les apprenants et les financeurs cherchent une compétence, un format, un financement, une ville. Si vos programmes ne ressortent pas sur ces requêtes, ils choisissent l'organisme qui, lui, est visible et lisible."
+      "title": "Des preuves qualité à rassembler",
+      "body": "Questionnaires, indicateurs, pièces justificatives : tout existe quelque part, rien n'est regroupé au moment de l'audit."
     },
     {
-      "title": "L'administratif Qualiopi grignote les marges",
-      "body": "Émargements, preuves, suivi des indicateurs, relances apprenants, bilans : la charge administrative pèse sur des équipes déjà petites. Chaque heure de paperasse est une heure non facturable."
+      "title": "Des données de stagiaires à protéger",
+      "body": "Un organisme manipule des données personnelles de stagiaires et de financeurs. Les outils d'IA se testent donc avec un cadre posé dès le départ."
     }
   ],
   "pains_en": [
     {
-      "title": "Cohorts that struggle to fill up",
-      "body": "A session below break-even means a postponed or cancelled program. When enrollment depends on word of mouth and a few manual follow-ups, the fill rate becomes a month-to-month lottery."
+      "title": "Session documents produced by hand",
+      "body": "Agreement, convocations, attendance, certificate: the same fields are copied from one tool to another, session after session."
     },
     {
-      "title": "Producing materials eats all the trainers' time",
-      "body": "Slides, syllabi, quizzes, case studies, handouts: teaching material ages fast and gets rewritten endlessly. Time spent producing and updating is time taken away from teaching and selling."
+      "title": "Materials redone for every programme",
+      "body": "Designing a programme, its materials and its assessments takes hours of writing and structuring that the trainer does not have for teaching."
     },
     {
-      "title": "Invisible on training search intent",
-      "body": "Learners and funders search for a skill, a format, a funding scheme, a city. If your programs don't surface on those queries, they pick the provider who is visible and readable instead."
+      "title": "Quality evidence to gather",
+      "body": "Questionnaires, indicators, supporting documents: everything exists somewhere, nothing is gathered at audit time."
     },
     {
-      "title": "Qualiopi paperwork erodes margins",
-      "body": "Attendance sheets, evidence, indicator tracking, learner follow-ups, reports: the administrative load weighs on already small teams. Every hour of paperwork is a non-billable hour."
+      "title": "Trainee data to protect",
+      "body": "A provider handles personal data of trainees and funders. AI tools are therefore tested within a framework set from the start."
     }
   ],
-  "workflowsCible": [
-    "site qui remplit les sessions (SEO/GEO + landing par programme)",
-    "production et actualisation des supports pédagogiques",
-    "assistant apprenant et suivi administratif"
-  ],
+  "workflowsCible": [],
   "kpis_fr": [
-    "taux de remplissage des sessions",
-    "coût d'acquisition par inscrit",
-    "heures administratives économisées"
+    "Documents de session préparés",
+    "Données de stagiaires protégées",
+    "Relecture humaine avant envoi"
   ],
   "kpis_en": [
-    "session fill rate",
-    "acquisition cost per enrollment",
-    "admin hours saved"
+    "Session documents prepared",
+    "Trainee data protected",
+    "Human review before sending"
   ],
-  "metricsHero": [
-    {
-      "value": "47 %",
-      "label_fr": "des apprenants démarrent leur recherche de formation sur un moteur de recherche (Education Dynamics 2023)",
-      "label_en": "of learners begin their training search on a search engine (Education Dynamics 2023)"
-    }
+  "metricsHero": [],
+  "caseRefs": [
+    "inbound-value"
   ],
   "visible": true,
-  "ctaPrimary_fr": "Cadrer mon remplissage →",
-  "ctaPrimary_en": "Frame my enrollment →",
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "Comment un site peut-il vraiment remplir mes sessions plutôt que juste exister ?",
-      "a": "En partant des intentions de recherche réelles : une page par programme qui répond à ce que cherchent apprenants et financeurs (compétence, format, financement, ville), une visibilité SEO et GEO sur ces requêtes, et un parcours d'inscription qui qualifie et relance. Le site devient un canal d'inscription mesurable, pas une plaquette."
+      "q": "Combien coûte un agent IA pour un organisme de formation ?",
+      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT : il livre un prototype testé sur vos propres sessions, et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Le coût d'usage du modèle est facturé au volume par son fournisseur."
     },
     {
-      "q": "L'IA peut-elle produire mes supports sans dénaturer ma pédagogie ?",
-      "a": "L'IA accélère la production et l'actualisation à partir de votre matière et de votre cadre pédagogique : trames de slides, quiz, fiches, déclinaisons par public. Vous gardez la main sur le fond et la validation. L'objectif est de rendre du temps aux formateurs, pas de remplacer leur expertise."
+      "q": "Peut-on donner des données de stagiaires à une IA ?",
+      "a": "Il faut minimiser et cadrer : l'agent ne voit que les champs utiles, les noms s'anonymisent quand le traitement s'y prête, et on vérifie avant de brancher les conditions du fournisseur sur la conservation des données. Le guide RGPD des agents IA donne la liste de contrôle."
     },
     {
-      "q": "En quoi l'IA aide-t-elle sur la charge Qualiopi ?",
-      "a": "On automatise le répétitif autour de la certification : relances apprenants, mise en forme des preuves, suivi des indicateurs, préparation des bilans. Les équipes valident au lieu de tout saisir à la main. La certification reste votre responsabilité ; on allège la mécanique qui la sous-tend."
+      "q": "L'IA peut-elle concevoir un programme de formation ?",
+      "a": "Elle prépare le découpage et des premières versions de supports à partir de votre référentiel. Le formateur corrige et signe : une formation se construit sur ce qu'il sait faire passer, et un total d'heures ou un objectif faux ne se voient qu'à la relecture."
+    },
+    {
+      "q": "Proposez-vous aussi des formations à l'IA ?",
+      "a": "Oui, via Akigora, organisme certifié Qualiopi : Waimia apporte le formateur et le contenu. Une prise en charge est possible selon votre situation, vérifiée avant tout engagement."
     }
   ],
   "faq_en": [
     {
-      "q": "How can a site actually fill my cohorts rather than just exist?",
-      "a": "By starting from real search intent: one page per program answering what learners and funders look for (skill, format, funding, city), SEO and GEO visibility on those queries, and an enrollment journey that qualifies and follows up. The site becomes a measurable enrollment channel, not a brochure."
+      "q": "How much does an AI agent cost for a training provider?",
+      "a": "The 45-minute audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT: it delivers a prototype tested on your own sessions and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. The model's usage cost is billed by volume by its provider."
     },
     {
-      "q": "Can AI produce my materials without distorting my teaching?",
-      "a": "AI speeds up production and updates from your content and pedagogical framework: slide outlines, quizzes, handouts, variations by audience. You keep control of the substance and the validation. The goal is to give time back to trainers, not to replace their expertise."
+      "q": "Can trainee data be given to an AI?",
+      "a": "You need to minimise and frame: the agent only sees the useful fields, names are anonymised when the processing allows it, and before wiring anything we check the provider's terms on data retention. The GDPR guide for AI agents gives the checklist."
     },
     {
-      "q": "How does AI help with the Qualiopi workload?",
-      "a": "We automate the repetitive work around certification: learner follow-ups, formatting of evidence, indicator tracking, report preparation. Teams validate instead of entering everything by hand. Certification stays your responsibility; we lighten the mechanics behind it."
+      "q": "Can AI design a training programme?",
+      "a": "It prepares the breakdown and first versions of materials from your framework. The trainer corrects and signs: a course is built on what they can get across, and a wrong total of hours or a wrong objective only shows at review."
+    },
+    {
+      "q": "Do you also offer AI training?",
+      "a": "Yes, through Akigora, a Qualiopi-certified organisation: Waimia provides the trainer and the content. Funding may be available depending on your situation, checked before any commitment."
     }
   ],
   "body_sections": [
@@ -108,7 +110,9 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"le-marché-de-la-formation-en-chiffres\">Le marché de la formation, en chiffres</h2>\n<p>La recherche d’une formation commence en ligne. Selon <strong>Education Dynamics\n(2023)</strong>, <strong>47 % des apprenants démarrent leur recherche sur un moteur de\nrecherche</strong>, avant même de connaître les organismes. Pour un programme, être\nvisible et lisible sur les bonnes intentions (une compétence, un format, un\nfinancement, une ville) décide souvent du remplissage de la session. Un\ncatalogue qui ne ressort pas, c’est une place perdue au profit de l’organisme\nqui, lui, répond à la requête.</p>\n<h2 id=\"ce-quon-câble-pour-un-organisme-de-formation\">Ce qu’on câble pour un organisme de formation</h2>\n<p>On part du terrain : un site qui remplit les sessions (SEO et GEO sur les\nintentions formation, une landing par programme, un parcours d’inscription qui\nqualifie et relance), la production et l’actualisation des supports\npédagogiques par l’IA à partir de votre matière, et un assistant apprenant\ncouplé à l’automatisation du suivi administratif Qualiopi. Les premiers cas de\nce secteur sont en préparation : on publie un cas une fois le résultat mesuré et\nl’accord du client obtenu, jamais avant.</p>\n<blockquote>\n<p>Chiffre de marché reporté depuis une source tierce (Education Dynamics). Ce ne\nsont pas nos résultats client : nos résultats mesurés vivront dans les cas. La\ncertification Qualiopi reste la responsabilité de l’organisme ; nous allégeons\nla mécanique administrative, nous ne la certifions pas.</p>\n</blockquote>"
+      "html_fr": "<p>Un organisme de formation passe plus de temps à produire des documents qu'à former. Pour chaque session, il faut une convention, des convocations, une feuille d'émargement, une attestation, des relances de pièces manquantes, un devis pour le prochain client, et les preuves que le référentiel qualité demande. Les mêmes champs se recopient d'un outil à l'autre. L'IA pour un organisme de formation vise ce travail administratif, puis la conception des supports ; le formateur garde la pédagogie.</p>\n<h2>Agent IA pour organisme de formation</h2>\n<p>L'agent administratif de session est le premier à mettre en place. À partir de la fiche de session dans votre outil de gestion, il prépare la convention, les convocations, l'attestation et les relances de pièces manquantes, puis il s'arrête avant l'envoi : une personne relit ce qui engage l'organisme. Les données de stagiaires sont des données personnelles ; on minimise ce que l'agent voit, on anonymise quand c'est possible, et on vérifie les conditions du fournisseur du modèle. Voir nos <a href=\"/services/agents-ia\">agents IA</a>, l'<a href=\"/services/agent-traitement-documents\">agent de traitement de documents</a> et le <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">guide RGPD des agents IA</a>.</p>\n<h2>Les automatisations autour de la session</h2>\n<ul>\n<li>Le devis de formation préparé à partir de la demande et de votre catalogue, relu avant envoi : <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a>.</li>\n<li>Le rappel avant la session et le questionnaire de satisfaction après, avec les réponses rassemblées dans un tableau pour vos indicateurs.</li>\n<li>La conception du programme et des supports à partir du référentiel de la formation : l'IA prépare le découpage et les premières versions, le formateur corrige et signe.</li>\n<li>Le suivi du financement (OPCO, CPF, fonds propres) et des relances de dossier : le guide sur le <a href=\"/ressources/guides/financement-formation-ia-opco\">financement d'une formation IA par l'OPCO</a> décrit le cadre, l'article <a href=\"/blog/formation-ia-cpf-qualiopi\">formation IA, CPF et Qualiopi</a> le complète.</li>\n</ul>\n<p>Notre article <a href=\"/blog/ia-organisme-de-formation\">l'IA pour un organisme de formation</a> détaille ces usages.</p>\n<h2>Études de cas du marché : organismes de formation</h2>\n<p>Nous n'avons pas encore livré de projet dans ce secteur. Les trois cas suivants viennent de tiers : ce ne sont pas des clients de Waimia. Leurs chiffres sont ceux que leurs auteurs publient, souvent des éditeurs ou des prestataires qui vendent l'outil en question.</p>\n<p><strong>Campus Pro</strong>, PME de formation en Hauts-de-France, 6 M€ de chiffre d'affaires. Pour chaque nouvelle formation, les équipes construisaient à la main un tableau récapitulatif (blocs, modules, séquences, séances) à partir d'un PDF, avec des résultats différents selon les personnes. Un outil lit désormais le PDF et génère le tableau par une chaîne de prompts, exporté dans un Google Sheets partagé. Bpifrance note des écarts entre le total d'heures attendu et la sortie du modèle, qui ont obligé à ajouter une boucle de vérification, et trois mois de suivi après le déploiement pour affiner le format. Le gain n'est pas chiffré : réduction du temps de création, standardisation, moins d'erreurs de saisie. Source : <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/campuspro\" rel=\"noopener noreferrer\" target=\"_blank\">fiche Bpifrance</a>.</p>\n<p><strong>Nouvel R Formation</strong>, organisme créé en 2014 et certifié Qualiopi. Trois permanents ont été formés à l'IA générative sur dix journées étalées sur deux semaines, avec un audit des usages, les principes de minimisation du RGPD et une anonymisation systématique des données de stagiaires. Résultats publiés par Astrobia, l'organisme qui a mené l'accompagnement : 50 % de temps en moins sur la production des supports pédagogiques et 100 % des documents administratifs récurrents assistés par l'IA. Source : <a href=\"https://www.astrobia.fr/cas-clients/formation-ia-nouvel-r-formation\" rel=\"noopener noreferrer\" target=\"_blank\">cas client Astrobia</a>.</p>\n<p><strong>L'OPPBTP</strong>, organisme de prévention du bâtiment et des travaux publics, qui vend aussi des formations. Après le changement de CRM et d'outil de gestion de la formation la même année, ses 340 collaborateurs saisissaient les devis à la main. Lemon Learning, l'éditeur d'une plateforme d'adoption, déclare que son assistant IA et ses étapes automatiques remplissent les champs à la place du conseiller : un devis de formation en 3 minutes au lieu de 9, soit environ 2 400 heures économisées par an. Source : <a href=\"https://lemonlearning.com/fr/clients/oppbtp-guides-auto\" rel=\"noopener noreferrer\" target=\"_blank\">témoignage Lemon Learning</a>.</p>\n<p>Les gains les mieux décrits portent sur la saisie et la mise en forme, pas sur la pédagogie, et chaque projet garde une relecture humaine.</p>\n<h2>Former vos équipes à l'IA</h2>\n<p>Waimia forme aussi les entreprises à Claude, ChatGPT, n8n et Make, sur leurs cas réels, via Akigora, organisme certifié Qualiopi : voir les <a href=\"/formations\">formations</a>.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> de 45 minutes : nous suivons une session de la demande au dossier clos et nous classons ce qui peut s'automatiser. Le sprint de cadrage coûte {{prix.sprint}} € HT et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Voir les <a href=\"/tarifs\">tarifs</a>.</p>",
+      "html_en": "<p>A training provider spends more time producing documents than training. For each session you need an agreement, convocations, an attendance sheet, a certificate, reminders for missing documents, a quote for the next client, and the evidence the quality framework asks for. The same fields are copied from one tool to another. AI for a training provider targets this administrative work, then the design of materials; the trainer keeps the teaching.</p>\n<h2>AI agent for a training provider</h2>\n<p>The session administration agent is the first to set up. From the session record in your management tool, it prepares the agreement, the convocations, the certificate and reminders for missing documents, then stops before sending: a person reviews what commits the organisation. Trainee data is personal data; we minimise what the agent sees, anonymise where possible, and check the model provider's terms. See our <a href=\"/services/agents-ia\">AI agents</a>, the <a href=\"/services/agent-traitement-documents\">document processing agent</a> and the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR guide for AI agents</a>.</p>\n<h2>The automations around the session</h2>\n<ul>\n<li>The training quote prepared from the request and your catalogue, reviewed before sending: <a href=\"/ressources/guides/devis-automatise\">automated quote</a>.</li>\n<li>The reminder before the session and the satisfaction questionnaire after, with answers gathered in a table for your indicators.</li>\n<li>Designing the programme and materials from the course framework: AI prepares the breakdown and first versions, the trainer corrects and signs.</li>\n<li>Tracking funding (OPCO, CPF, own funds) and file reminders: the guide on <a href=\"/ressources/guides/financement-formation-ia-opco\">funding an AI training through the OPCO</a> describes the framework, the article <a href=\"/blog/formation-ia-cpf-qualiopi\">AI training, CPF and Qualiopi</a> completes it.</li>\n</ul>\n<p>Our article <a href=\"/blog/ia-organisme-de-formation\">AI for a training provider</a> details these uses.</p>\n<h2>Market case studies: training providers</h2>\n<p>We have not yet delivered a project in this sector. The three cases below come from third parties: they are not Waimia clients. Their figures are those their authors publish, often vendors or providers who sell the tool in question.</p>\n<p><strong>Campus Pro</strong>, a training SME in Hauts-de-France, €6M in revenue. For each new course, teams built a summary table by hand (blocks, modules, sequences, sessions) from a PDF, with different results depending on the person. A tool now reads the PDF and generates the table through a chain of prompts, exported to a shared Google Sheets. Bpifrance notes gaps between the expected total of hours and the model's output, which required a verification loop, and three months of follow-up after deployment to refine the format. The gain is not quantified: shorter creation time, standardisation, fewer input errors. Source: <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/campuspro\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance case sheet</a>.</p>\n<p><strong>Nouvel R Formation</strong>, a provider founded in 2014 and Qualiopi certified. Three permanent staff were trained in generative AI over ten days spread across two weeks, with an audit of uses, GDPR minimisation principles and systematic anonymisation of trainee data. Results published by Astrobia, the organisation that ran the support: 50% less time producing teaching materials and 100% of recurring administrative documents assisted by AI. Source: <a href=\"https://www.astrobia.fr/cas-clients/formation-ia-nouvel-r-formation\" rel=\"noopener noreferrer\" target=\"_blank\">Astrobia client case</a>.</p>\n<p><strong>OPPBTP</strong>, the French building and public works prevention body, which also sells training. After changing its CRM and training management tool in the same year, its 340 employees entered quotes by hand. Lemon Learning, the vendor of an adoption platform, states that its AI assistant and automatic steps fill in the fields for the adviser: a training quote in 3 minutes instead of 9, about 2,400 hours saved a year. Source: <a href=\"https://lemonlearning.com/fr/clients/oppbtp-guides-auto\" rel=\"noopener noreferrer\" target=\"_blank\">Lemon Learning testimonial</a>.</p>\n<p>The best-documented gains concern data entry and formatting, not teaching, and every project keeps a human review.</p>\n<h2>Training your teams in AI</h2>\n<p>Waimia also trains companies in Claude, ChatGPT, n8n and Make, on their real cases, through Akigora, a Qualiopi-certified organisation: see the <a href=\"/formations\">training courses</a>.</p>\n<h2>Where to start</h2>\n<p>With the free 45-minute <a href=\"/audit-ia-pme\">AI audit</a>: we follow a session from the request to the closed file and rank what can be automated. The scoping sprint costs {{prix.sprint.en}} € ex VAT and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. See the <a href=\"/tarifs\">pricing</a>.</p>"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07"
 }
