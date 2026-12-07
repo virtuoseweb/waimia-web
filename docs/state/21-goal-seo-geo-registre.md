@@ -272,12 +272,15 @@ Décisions prises dans la vague F :
 | #316 (ac941912) | S90, S60, S79 lot E3 : 13 pages services, /implantations, /tarifs/marketing-digital | contrôlée le 7/12 : 26 requêtes sur 26 ; GF-1 0 KO sur 15 |
 | #317 (387c4cb1) | S90, S60, S79 lot E2 : 12 pages ressources | contrôlée le 7/12 : 15 requêtes présentes, 9 écartées avec raison ; GF-1 0 KO sur 12 |
 | #318 | S90 : title de ai-act-article-50, retour de la requête S45 sortie avec #315 | voir la ligne S90 du TSV |
+| #320 (1e3a883b) | D6 : title de /formations/claude-code sans jeton de prix | contrôlée le 7/12 : title servi, CTA à 547 px |
+| #321 (1e1e3ee4) | R5 : « prix site internet » dans le title de /tarifs/marketing-digital, avec le bénéfice S79 | contrôlée le 7/12 : title servi, CTA à 806 px |
+| #322 | S101, 2e page : guide factures fournisseurs (conservation, valeur probante, formats, fraude), sources officielles | voir la ligne S101 du TSV |
 
 Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `a.u-pill-cta`. Avant, les boutons pilule du héros du manifeste étaient ignorés, et la page était comptée KO à tort.
 
 État au soir du 7/12 : les 281 lignes du TSV sont dans l'un des trois états (133 livrées, 93 bloquées, 55 écartées). S90 est bloquée par la fenêtre de 3 semaines pour 18 pages, avec la même question que S60. 13 pages sont écartées, chacune avec sa raison (voir la ligne S90 du TSV).
 
-Lot E (7/12, après la réponse de Simon « Non, passe maintenant » sur la règle des 3 semaines) : #315 à #318. S90, S60 et S79 passent à « livrée ». Les 281 lignes : 136 livrées, 90 bloquées, 55 écartées. Mesure de production après fusion : 306 requêtes S45, 270 complètes, 21 pages non servies (301 ou pages légales), 15 écartées avec raison ; S60 : 86 idées présentes, 22 écartées avec raison ; GF-1 de production à 390×844 sur 325 pages : 0 débordement, 0 erreur JS.
+Lot E (7/12, après la réponse de Simon « Non, passe maintenant » sur la règle des 3 semaines) : #315 à #318. S90, S60 et S79 passent à « livrée ». Les 281 lignes : 136 livrées, 90 bloquées, 55 écartées. Puis, Simon ayant étendu la levée à D3, D5, D6, R5 et S101 (« Oui, passe maintenant ») : D3 et D5 déjà couvertes par #316, D6 (#320), R5 (#321), S101 (#322). Les 281 lignes : 141 livrées, 85 bloquées, 55 écartées. Mesure de production après fusion : 306 requêtes S45, 270 complètes, 21 pages non servies (301 ou pages légales), 15 écartées avec raison ; S60 : 86 idées présentes, 22 écartées avec raison ; GF-1 de production à 390×844 sur 325 pages : 0 débordement, 0 erreur JS.
 
 ## Ordre 1 à 8 du goal : état de chaque étape (7/12 au soir)
 
@@ -351,10 +354,10 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | C16 | livrée | #289 (f657fb44, en production le 7/12) |
 | D1 | livrée | #268 |
 | D2 | livrée | #266 |
-| D3 | bloquée | #267 |
+| D3 | livrée | #267 ; #316 |
 | D4 | livrée | #228 |
-| D5 | bloquée | – |
-| D6 | bloquée | #230 |
+| D5 | livrée | #316 |
+| D6 | livrée | #230 ; #228 ; #320 |
 | D7 | livrée | #273 |
 | D8 | livrée | #273 |
 | D9 | bloquée | – |
@@ -465,7 +468,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | R2 | écartée | – |
 | R3 | écartée | – |
 | R4 | livrée | #274 |
-| R5 | bloquée | #291 |
+| R5 | livrée | #291 ; #321 |
 | R6 | livrée | #289 (f657fb44, en production le 7/12) |
 | R7 | bloquée | #305 |
 | R8 | livrée | #297 |
@@ -570,7 +573,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S98 | bloquée | – |
 | S99 | livrée | #213 |
 | S100 | écartée | – |
-| S101 | bloquée | #296 |
+| S101 | livrée | #296 ; #322 |
 | S102 | écartée | – |
 | S103 | écartée | – |
 | S104 | livrée | #291 |
