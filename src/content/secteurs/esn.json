@@ -1,98 +1,108 @@
 {
-  "title_fr": "Site web et IA pour les ESN : attirer les talents et prouver l'expertise avant le premier appel",
-  "seoTitle_fr": "Site web et IA pour ESN : attirer talents et clients",
-  "title_en": "Website and AI for IT services firms: attract talent and prove expertise before the first call",
-  "description_fr": "Site web et IA pour ESN et sociétés de conseil IT : marque-employeur, preuve d'expertise, talents et clients, plus une intégration Claude pour vos équipes.",
-  "description_en": "Website and AI for IT services and consulting firms: employer brand, proof of expertise, talent and clients, plus a Claude integration for your teams.",
+  "title_fr": "IA pour ESN : appels d'offres, staffing et cadre d'usage",
+  "seoTitle_fr": "IA pour ESN : agent IA, staffing et appels d'offres",
+  "title_en": "AI for IT services firms: tenders, staffing and a framework of use",
+  "description_fr": "IA pour ESN : un agent IA prépare vos réponses à appel d'offres et vos dossiers de compétences, des automatisations suivent le staffing. Audit gratuit.",
+  "description_en": "AI for IT services firms: an AI agent prepares tender responses and skills files, automations follow staffing. Free audit.",
   "slug": "esn",
   "publishedAt": "2026-06-29",
   "icp_fr": "ESN, sociétés de conseil IT et éditeurs de services numériques",
-  "icp_en": "IT services, IT consulting and digital services firms",
+  "icp_en": "IT services firms, IT consultancies and digital services providers",
   "icpSize": {
     "min": 20,
     "max": 500
   },
   "pains_fr": [
     {
-      "title": "La guerre des talents se gagne avant l'entretien",
-      "body": "Un développeur senior compare plusieurs ESN avant de postuler. Si votre site ne montre ni vos projets, ni votre culture technique, ni ce qui vous sépare des autres, le bon profil passe son chemin sans vous écrire."
+      "title": "Un appel d'offres, une échéance courte",
+      "body": "Retrouver les profils disponibles, réécrire les dossiers de compétences au gabarit du client, chiffrer et relire : la réponse mobilise ceux qui devraient vendre."
     },
     {
-      "title": "L'inter-contrat coûte cher et se subit",
-      "body": "Chaque consultant sur le banc pèse sur la marge. Quand le staffing dépend du carnet d'adresses de quelques commerciaux, les creux arrivent sans prévenir, et aucun flux de missions ne les amortit."
+      "title": "Le staffing tenu dans des tableurs",
+      "body": "Disponibilités, compétences, intercontrats : l'information est répartie entre plusieurs outils, et le bon profil se trouve parce que quelqu'un s'en souvient."
     },
     {
-      "title": "Prouver une expertise technique, c'est difficile à l'écrit",
-      "body": "Tout le monde affiche les mêmes logos de technologies et les mêmes promesses. Sans projet décrit, sans article technique qui tient debout, le prospect ne distingue pas un vrai savoir-faire d'un discours de vente."
+      "title": "Des consultants qui utilisent l'IA sans règle",
+      "body": "Chacun avec son compte, certains sur du code client. Le risque contractuel est pour l'ESN, pas pour l'outil."
     },
     {
-      "title": "Le pipeline tient à quelques chasseurs",
-      "body": "Quand les appels d'offres dépendent de deux ou trois personnes, la croissance plafonne et le risque se concentre. Si l'une d'elles part, son pipeline part avec elle."
+      "title": "Des licences achetées, peu d'usage",
+      "body": "Distribuer des licences ne crée pas d'usage. Sans cas concrets ni accès aux outils de travail, la dépense monte et la valeur reste mesurée trop tard."
     }
   ],
   "pains_en": [
     {
-      "title": "The talent war is won before the interview",
-      "body": "A senior developer compares several firms before applying. If your site shows neither your projects, your tech culture nor what sets you apart, the best profiles look elsewhere without ever writing to you."
+      "title": "A tender, a short deadline",
+      "body": "Finding available profiles, rewriting skills files in the client's template, pricing and reviewing: the response mobilises the people who should be selling."
     },
     {
-      "title": "Bench time is expensive and stays invisible",
-      "body": "Every consultant on the bench eats into the margin. Without a site that generates a steady flow of qualified assignments, staffing depends on a few salespeople's address books and bench time is endured rather than steered."
+      "title": "Staffing held in spreadsheets",
+      "body": "Availability, skills, bench time: the information is spread across several tools, and the right profile is found because somebody remembers it."
     },
     {
-      "title": "Proving tech expertise is hard in writing",
-      "body": "Everyone displays the same technology logos and the same promises. Without concrete cases or readable technical content, the prospect can't tell genuine expertise from a sales pitch."
+      "title": "Consultants using AI with no rule",
+      "body": "Each with their own account, some on client code. The contractual risk is the IT firm's, not the tool's."
     },
     {
-      "title": "The pipeline rests on a few hunters",
-      "body": "When acquisition depends on two or three people landing the bids, growth plateaus and risk concentrates. The day one of them leaves, the pipeline leaves with them."
+      "title": "Licences bought, little use",
+      "body": "Handing out licences does not create use. Without concrete cases or access to work tools, spend rises and value is measured too late."
     }
   ],
-  "workflowsCible": [
-    "un site marque-employeur : projets, stack, culture technique",
-    "un site de preuve : cas détaillés et contenu technique",
-    "Claude Code déployé chez vos consultants volontaires",
-    "des agents sur vos tâches répétitives, avec un référent IA"
+  "workflowsCible": [],
+  "kpis_fr": [
+    "Réponses à appel d'offres préparées",
+    "Présélection de profils",
+    "Cadre d'usage pour les consultants"
   ],
-  "kpis_fr": [],
   "kpis_en": [
-    "qualified applications",
-    "bench rate",
-    "qualified inbound assignments"
+    "Tender responses prepared",
+    "Profile shortlist",
+    "A framework of use for consultants"
   ],
   "metricsHero": [],
+  "caseRefs": [
+    "inbound-value"
+  ],
   "visible": true,
-  "ctaPrimary_fr": "Cadrer ma marque-employeur →",
-  "ctaPrimary_en": "Frame my employer brand →",
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "Un site peut-il vraiment m'aider à recruter des développeurs ?",
-      "a": "Oui. Un candidat senior se renseigne avant de postuler : vos projets, votre stack, votre façon de travailler. Un site qui montre cela concrètement attire les bons profils et écarte les mauvais appariements, côté recrutement comme côté commercial."
+      "q": "Combien coûte un agent IA pour une ESN ?",
+      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT : il livre un prototype testé sur vos propres appels d'offres et profils, et se déduit du projet signé sous 30 jours. Ensuite, {{prix.horaire}} € HT de l'heure. Le coût d'usage du modèle est facturé au volume par son fournisseur."
     },
     {
-      "q": "Comment intégrer Claude dans une ESN sans casser nos process existants ?",
-      "a": "On commence petit : Claude Code sur quelques équipes volontaires, un référent IA désigné en interne, une gouvernance claire sur les usages et les données. Vous maîtrisez l'outil avant de le vendre, preuves internes à l'appui, sans toucher à vos processus en cours."
+      "q": "Peut-on utiliser l'IA sur le code de nos clients ?",
+      "a": "Cela dépend d'abord de votre contrat avec chaque client. Ce qu'il autorise se vérifie avant d'installer quoi que ce soit ; on ajoute ensuite des règles d'accès, une revue humaine avant livraison et un outil qui garde une trace."
     },
     {
-      "q": "Comment réduire mon inter-contrat avec un meilleur site ?",
-      "a": "Un site ne fait pas disparaître l'inter-contrat, il desserre sa dépendance aux chasseurs. Des demandes entrantes qualifiées, triées dès leur arrivée, s'ajoutent au flux du réseau commercial. Moins de creux, un staffing qu'on pilote au lieu de le subir."
+      "q": "Un agent peut-il choisir le bon consultant pour un appel d'offres ?",
+      "a": "Il propose une présélection à partir de votre base de profils et de leurs disponibilités. Le directeur d'agence décide : un staffing tient aussi aux personnes, à leurs envies et à l'historique avec le client."
+    },
+    {
+      "q": "Sous-traitez-vous du développement pour des ESN ?",
+      "a": "Oui, en marque blanche : du temps de projet, réalisé avec l'IA et orchestré par nos agents, facturé {{prix.horaire}} € HT de l'heure. Le code est remis à votre client. Voir la page de partenariat."
     }
   ],
   "faq_en": [
     {
-      "q": "Can a site really help me recruit developers?",
-      "a": "Yes. Senior candidates research you before applying: your projects, your stack, the way you work. A site that shows this concretely, rather than generic promises, attracts the right profiles and filters out poor fits. It's pre-qualification, on the recruiting side as much as the sales side."
+      "q": "How much does an AI agent cost for an IT services firm?",
+      "a": "The 45-minute audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT: it delivers a prototype tested on your own tenders and profiles, and is deducted from the project if signed within 30 days. After that, {{prix.horaire}} € ex VAT per hour. The model's usage cost is billed by volume by its provider."
     },
     {
-      "q": "How do I integrate Claude into an IT services firm without breaking our existing processes?",
-      "a": "We start small and useful: deploy Claude Code on a few volunteer teams, appoint an internal AI lead, set clear governance (which uses, which data). Practice before preaching. You master the tool you'll later sell to clients, with internal proof to back it up."
+      "q": "Can we use AI on our clients' code?",
+      "a": "It depends first on your contract with each client. What it allows is checked before installing anything; then we add access rules, human review before delivery and a tool that keeps a trace."
     },
     {
-      "q": "How can a better site reduce my bench time?",
-      "a": "Bench time is endured when the flow of assignments depends on a few hunters. A proof site that generates qualified inbound requests, paired with automated qualification, turns acquisition into a reproducible system. Fewer troughs, a staffing you steer instead of suffer."
+      "q": "Can an agent choose the right consultant for a tender?",
+      "a": "It proposes a shortlist from your profile base and their availability. The branch director decides: staffing also depends on people, their wishes and the history with the client."
+    },
+    {
+      "q": "Do you subcontract development for IT services firms?",
+      "a": "Yes, in white label: project time, done with AI and orchestrated by our agents, billed at {{prix.horaire}} € ex VAT per hour. The code is handed over to your client. See the partnership page."
     }
   ],
   "body_sections": [
@@ -100,12 +110,9 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Deux acheteurs, un seul site</h2>\n<p>Une ESN vend à deux publics qui se ressemblent : le candidat qui compare avant de postuler, le décideur qui compare avant de répondre. Le premier cherche des projets et une culture technique, le second la preuve qu’on a déjà fait ce qu’il demande. Un même contenu sert les deux, un cas détaillé avec sa stack et ses contraintes. Sur les profils tendus, le candidat qui ne trouve rien sur vous a déjà trois autres onglets ouverts.</p>\n<h2>Montrer les projets, pas les logos</h2>\n<p>Tout le monde affiche les mêmes logos de technologies. Ce qui distingue une ESN, c’est un projet décrit avec sa stack, ses contraintes et ce qui a failli casser, et un article technique signé par le consultant qui a résolu le problème. Je conseille de laisser parler vos consultants plutôt qu’un service marketing : un candidat senior sent tout de suite la différence. La trame de ce site tient dans notre <a href=\"/ressources/guides/cahier-des-charges-site-internet\">guide du cahier des charges</a>, et la <a href=\"/services/site-web-ia\">création de site</a> suit.</p>\n<h2>La pratique avant la prédication</h2>\n<p>Vous vendrez Claude à vos clients, commencez par vos équipes. Claude Code sur quelques équipes volontaires, un référent IA nommé, des règles écrites : quelles données, quels dépôts, quels clients. Je déconseille le déploiement général d’emblée, car des règles se testent mieux sur quelques volontaires que sur toute la société. Notre guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a> couvre fonctions, prix et déploiement ; la page <a href=\"/services/integration-claude\">intégration Claude</a> décrit l’accompagnement.</p>\n<p>Deux points demandent une vigilance propre aux ESN : le code et les données de vos clients, puis les dossiers de compétences, où l’AI Act et le RGPD s’invitent. L’article <a href=\"/blog/ia-esn\">IA pour ESN</a> compare les outils sur ces points ; celui sur les <a href=\"/blog/dossier-competences-ia-esn\">dossiers de compétences</a> détaille ce qu’une ESN vérifie.</p>\n<p>Pour savoir ce qui paie le plus vite chez vous, passez par l’<a href=\"/audit-ia-pme\">audit IA gratuit</a>, ou prenez votre point de départ avec le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a>.</p>"
+      "html_fr": "<p>Une ESN perd ses journées entre un appel d'offres et un dossier de compétences. L'appel d'offres arrive avec une échéance courte ; il faut retrouver qui est disponible, réécrire des CV au gabarit du client, chiffrer, relire. Pendant ce temps, les consultants en mission utilisent l'IA chacun de leur côté, sans règle sur le code du client. L'IA pour une ESN n'a de sens que si elle règle les deux : la réponse commerciale et le cadre d'usage.</p>\n<h2>Agent IA pour ESN</h2>\n<p>Le premier agent utile prépare la réponse. Il lit l'appel d'offres, repère les exigences et les pièges (pénalités, périmètre flou), cherche dans votre base de profils ceux qui correspondent, et met en forme les dossiers de compétences au gabarit demandé. Le commercial relit, ajuste, décide ; l'agent ne propose jamais un consultant qu'il n'a pas trouvé dans votre base. Voir nos <a href=\"/services/agents-ia\">agents IA</a>, l'article <a href=\"/blog/ia-reponse-appel-offres-pme\">l'IA pour répondre à un appel d'offres</a> et celui sur le <a href=\"/blog/dossier-competences-ia-esn\">dossier de compétences avec l'IA</a>.</p>\n<h2>Les automatisations autour du staffing</h2>\n<ul>\n<li>Le rapprochement des disponibilités et des compétences, présenté en présélection au directeur d'agence, qui garde la décision.</li>\n<li>Les comptes rendus d'activité et la relance des saisies manquantes en fin de mois, sans courir après chaque consultant. Voir les <a href=\"/services/automatisations\">automatisations</a>.</li>\n<li>Le reporting mensuel (marge, taux d'occupation, intercontrat) assemblé depuis vos outils : <a href=\"/services/donnees-reporting\">données et reporting</a>.</li>\n<li>La veille des appels d'offres et des demandes entrantes, triée par métier et par délai.</li>\n</ul>\n<h2>Cadrer l'IA chez vos consultants</h2>\n<p>La première question est contractuelle : ce que votre contrat avec le client autorise sur son code et ses données. Ensuite viennent les règles d'accès, la revue humaine avant livraison et un outil qui laisse une trace. <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a> décrit ce cadre, et l'article <a href=\"/blog/ia-esn\">l'IA pour une ESN</a> prolonge le sujet.</p>\n<h2>Études de cas du marché : ESN</h2>\n<p>Nous n'avons pas encore livré de projet dans ce secteur. Les deux cas suivants viennent de tiers : ce ne sont pas des clients de Waimia.</p>\n<p><strong>Cognizant.</strong> En novembre 2025, Anthropic a annoncé que Cognizant mettrait Claude à disposition de 350 000 collaborateurs au maximum, avec Claude Code pour le code, les tests, la documentation et l'exploitation. L'ESN aligne aussi Claude, MCP et l'Agent SDK sur ses plateformes d'ingénierie pour que ses clients branchent l'IA à leurs données et à leurs applications, d'après l'<a href=\"https://www.anthropic.com/news/cognizant-partnership\" rel=\"noopener noreferrer\" target=\"_blank\">annonce d'Anthropic</a>. Aucun résultat chiffré n'est publié : c'est une annonce de déploiement.</p>\n<p><strong>Sopra Steria, en Norvège.</strong> Le groupe donne ses chiffres et ses erreurs dans un <a href=\"https://kommunikasjon.ntb.no/pressemelding/19163830/apner-om-egne-ki-feil-dette-ville-sopra-steria-gjort-annerledes?lang=no\" rel=\"noopener noreferrer\" target=\"_blank\">communiqué du 3 décembre 2026</a> (en norvégien). 552 collaborateurs ont accès à Claude ; 86 % des licences Enterprise sont utilisées chaque mois, et environ 37 % le sont trop peu pour justifier leur coût. Le livre blanc liste cinq erreurs, dont des licences distribuées sans cas d'usage, un lancement sans accès aux outils de travail (messagerie, bases de connaissance, CRM), une formation traitée comme une action unique, et une valeur mesurée trop tard alors que les coûts étaient suivis dès le début. En août, après une formation pratique et l'obligation d'activité pour garder sa licence, la part des utilisateurs au plus bas niveau d'usage est passée de 63 % à 30 %. Ce que j'en retiens : une licence n'est pas un usage, et l'outil ne sert que branché sur les systèmes où vos équipes travaillent.</p>\n<h2>Sous-traiter la partie technique</h2>\n<p>Une ESN peut aussi nous confier du développement sur mesure en marque blanche : du temps de projet, réalisé avec l'IA et orchestré par nos agents, facturé {{prix.horaire}} € HT de l'heure, avec un code remis à votre client. Les conditions sont sur la page <a href=\"/secteurs/agence\">partenariat en marque blanche</a>. Les cabinets de conseil ont leur page <a href=\"/secteurs/conseil\">conseil</a>, les autres prestataires de services leur page <a href=\"/secteurs/services-b2b\">sociétés de services B2B</a>.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> de 45 minutes : nous suivons une réponse à appel d'offres, du dépôt au dossier envoyé, et nous vous disons ce qu'un agent peut en préparer. Le sprint de cadrage coûte {{prix.sprint}} € HT, déduit du projet signé sous 30 jours. Voir les <a href=\"/tarifs\">tarifs</a>.</p>",
+      "html_en": "<p>An IT services firm loses its days between a tender and a skills file. The tender arrives with a short deadline; you need to find who is available, rewrite CVs in the client's template, price, review. Meanwhile, consultants on assignment use AI each on their own, with no rule on the client's code. AI for an IT services firm only makes sense if it settles both: the commercial answer and the framework of use.</p>\n<h2>AI agent for an IT services firm</h2>\n<p>The first useful agent prepares the response. It reads the tender, spots the requirements and the traps (penalties, vague scope), searches your profile base for the matching ones, and formats the skills files in the requested template. The salesperson reviews, adjusts, decides; the agent never proposes a consultant it did not find in your base. See our <a href=\"/services/agents-ia\">AI agents</a>, the article <a href=\"/blog/ia-reponse-appel-offres-pme\">AI for answering a tender</a> and the one on the <a href=\"/blog/dossier-competences-ia-esn\">skills file with AI</a>.</p>\n<h2>The automations around staffing</h2>\n<ul>\n<li>Matching availability and skills, presented as a shortlist to the branch director, who keeps the decision.</li>\n<li>Activity reports and chasing missing entries at month end, without running after each consultant. See <a href=\"/services/automatisations\">automations</a>.</li>\n<li>Monthly reporting (margin, occupancy rate, bench time) assembled from your tools: <a href=\"/services/donnees-reporting\">data and reporting</a>.</li>\n<li>Monitoring of tenders and inbound requests, sorted by trade and deadline.</li>\n</ul>\n<h2>Framing AI among your consultants</h2>\n<p>The first question is contractual: what your contract with the client allows on their code and data. Then come access rules, human review before delivery and a tool that leaves a trace. <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code in the enterprise</a> describes this framework, and the article <a href=\"/blog/ia-esn\">AI for an IT services firm</a> extends the subject.</p>\n<h2>Market case studies: IT services firms</h2>\n<p>We have not yet delivered a project in this sector. The two cases below come from third parties: they are not Waimia clients.</p>\n<p><strong>Cognizant.</strong> In November 2025, Anthropic announced that Cognizant would make Claude available to up to 350,000 employees, with Claude Code for code, tests, documentation and operations. The firm is also aligning Claude, MCP and the Agent SDK with its engineering platforms so clients can connect AI to their data and applications, according to <a href=\"https://www.anthropic.com/news/cognizant-partnership\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's announcement</a>. No measured result is published: it is a rollout announcement.</p>\n<p><strong>Sopra Steria, in Norway.</strong> The group shares its figures and its mistakes in a <a href=\"https://kommunikasjon.ntb.no/pressemelding/19163830/apner-om-egne-ki-feil-dette-ville-sopra-steria-gjort-annerledes?lang=no\" rel=\"noopener noreferrer\" target=\"_blank\">press release of 3 December 2026</a> (in Norwegian). 552 employees have access to Claude; 86% of Enterprise licences are used each month, and about 37% are used too little to justify their cost. The white paper lists five mistakes, including licences handed out without use cases, a launch without access to work tools (mail, knowledge bases, CRM), training treated as a one-off, and value measured too late although costs were tracked from the start. In August, after hands-on training and a rule that a licence requires activity, the share of users at the lowest usage level fell from 63% to 30%. What I take from it: a licence is not a use, and the tool only helps when wired to the systems where your teams work.</p>\n<h2>Subcontracting the technical part</h2>\n<p>An IT services firm can also hand us custom development in white label: project time, done with AI and orchestrated by our agents, billed at {{prix.horaire}} € ex VAT per hour, with the code handed over to your client. Terms are on the <a href=\"/secteurs/agence\">white-label partnership</a> page. Consulting firms have their <a href=\"/secteurs/conseil\">own page</a>, and other service providers theirs for <a href=\"/secteurs/services-b2b\">B2B services companies</a>.</p>\n<h2>Where to start</h2>\n<p>With the free 45-minute <a href=\"/audit-ia-pme\">AI audit</a>: we follow a tender response from the notice to the file sent, and tell you what an agent can prepare. The scoping sprint costs {{prix.sprint.en}} € ex VAT, deducted from the project if signed within 30 days. See the <a href=\"/tarifs\">pricing</a>.</p>"
     }
   ],
-  "caseRef": "inbound-value",
-  "caseRefs": [
-    "inbound-value"
-  ],
-  "updatedAt": "2026-11-11"
+  "updatedAt": "2026-12-07"
 }

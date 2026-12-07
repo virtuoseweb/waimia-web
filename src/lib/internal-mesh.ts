@@ -320,6 +320,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/crm-scoring-routing': { label_fr: 'Automatisation CRM', label_en: 'CRM automation', kind: 'service', topics: ['commercial', 'donnees'] },
   '/ressources/comparatifs/meilleurs-crm-pme': { label_fr: 'Meilleur CRM pour PME', label_en: 'Best CRM for SMBs', kind: 'comparatif', topics: ['commercial'] },
   '/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche': { label_fr: 'CRM sur mesure ou CRM du marché', label_en: 'Custom or off-the-shelf CRM', kind: 'comparatif', topics: ['commercial', 'applications'] },
+  '/ressources/comparatifs/logiciel-gestion-chantier-btp': { label_fr: 'Logiciel BTP\u00a0: gestion de chantier', label_en: 'Construction software: site management', kind: 'comparatif', topics: ['applications'] },
   '/services/sequences-de-suivi': { label_fr: 'Relance automatisée des devis et factures', label_en: 'Automated quote and invoice follow-ups', kind: 'service', topics: ['commercial'] },
   '/ressources/guides/devis-automatise': { label_fr: 'Guide : automatiser ses devis', label_en: 'Guide: automating your quotes', kind: 'guide', topics: ['commercial', 'automatisation'] },
   '/blog/cabler-son-crm-en-10-jours': { label_fr: 'Câbler son CRM en 10 jours', label_en: 'Wire your CRM in 10 days', kind: 'article', topics: ['commercial', 'donnees'] },

@@ -4714,7 +4714,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/agence",
-    "title": "Site web et IA pour les agences marketing et com : prouver votre valeur par l'exemple",
+    "title": "Partenariat agences : Waimia en marque blanche",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/agence.json",
@@ -4723,7 +4723,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/batiment",
-    "title": "IA pour le bâtiment : ce qu'un artisan ou une TPE peut automatiser",
+    "title": "IA pour artisans du bâtiment et du BTP : devis, relances, tri des demandes",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/batiment.json",
@@ -4732,7 +4732,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/comptabilite",
-    "title": "Site web et IA pour les cabinets comptables : vendre le conseil, pas la saisie",
+    "title": "Automatisation comptable et IA pour cabinets d'expertise comptable",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/comptabilite.json",
@@ -4741,7 +4741,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/conseil",
-    "title": "Site web et IA pour les cabinets de conseil : rendre l'expertise lisible avant le premier appel",
+    "title": "IA pour cabinet de conseil : de la proposition au livrable",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/conseil.json",
@@ -4759,7 +4759,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/esn",
-    "title": "Site web et IA pour les ESN : attirer les talents et prouver l'expertise avant le premier appel",
+    "title": "IA pour ESN : appels d'offres, staffing et cadre d'usage",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/esn.json",
@@ -4768,7 +4768,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/formation",
-    "title": "Site web et IA pour les organismes de formation : remplir les sessions et produire sans s'épuiser",
+    "title": "IA pour organisme de formation : sessions, devis et supports",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/formation.json",
@@ -4804,7 +4804,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/liberal-independant",
-    "title": "IA et automatisation pour professions libérales : moins d'administratif",
+    "title": "IA pour profession libérale : dossiers, devis et comptes rendus",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/liberal-independant.json",
@@ -4822,7 +4822,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/services-b2b",
-    "title": "Site web et IA pour les services B2B : convaincre pendant que l'acheteur s'auto-évalue",
+    "title": "IA pour sociétés de services B2B : de la demande au devis, sans ressaisie",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/services-b2b.json",
@@ -4840,7 +4840,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/therapeutes",
-    "title": "Site et prise de rendez-vous pour thérapeutes et praticiens",
+    "title": "Assistant téléphonique IA pour thérapeute : des rendez-vous sans interrompre la séance",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/therapeutes.json",
@@ -4879,6 +4879,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/brow-x-professionnel.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/cas-clients/createca",
+    "title": "Createca : site d'organisme de formation et agent IA pour le mettre à jour",
+    "group": "cas-clients",
+    "collection": "cases",
+    "file": "cases/createca.json",
     "editable": false,
     "sections": []
   },
@@ -6474,6 +6483,79 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Le moteur compte moins que la façon de l'exploiter.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+    "title": "Logiciel BTP : gestion de chantier pour une PME ou un artisan · Waimia",
+    "group": "ressources",
+    "collection": "comparatifs",
+    "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Logiciel BTP : lequel choisir pour la gestion de chantier ?",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#1",
+        "background": "paper-2"
+      },
+      {
+        "type": "decision-list",
+        "label": "Mon verdict, profil par profil",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Qui vise quoi, et ce que chaque éditeur affiche",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Devis, planning, mobile, situations, compta : ce que chaque logiciel décrit",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-callout",
+        "label": "#6",
+        "variant": "warn",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper-2"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Logiciel BTP : vos questions",
+        "background": "paper-2"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Un logiciel BTP qui ne colle pas à vos chantiers ?",
         "background": "ink"
       }
     ]
@@ -15666,6 +15748,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/cas-clients/amploi",
       "/cas-clients/balzeo",
       "/cas-clients/brow-x-professionnel",
+      "/cas-clients/createca",
       "/cas-clients/desangles-peinture",
       "/cas-clients/inbound-value",
       "/cas-clients/isabelle-diaz-naturopathe",
@@ -15710,6 +15793,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",

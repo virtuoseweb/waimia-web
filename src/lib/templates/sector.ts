@@ -87,8 +87,8 @@ const SECTOR_COPY: Record<string, {
   agence: {
     zigzagLede_fr: "Une agence vend sa façon de penser : on outille ce qui la montre, ce qui accélère la production et ce qui nourrit les briefs. Vos créatifs gardent la main sur le rendu.",
     zigzagLede_en: 'An agency sells how it thinks: we tool what shows it, what speeds up production and what feeds the briefs. Your creatives keep control of the output.',
-    ctaSubtitle_fr: "On regarde votre production et vos briefs en 45 minutes, et on vous dit quelles étapes répétitives peuvent sortir de vos journées.",
-    ctaSubtitle_en: 'We look at your production and briefs in 45 minutes, and tell you which repetitive steps can leave your days.',
+    ctaSubtitle_fr: "On regarde en 45 minutes un projet IA que vos clients vous demandent, et on vous dit ce que nous pouvons fabriquer pour vous en marque blanche.",
+    ctaSubtitle_en: 'We look in 45 minutes at an AI project your clients are asking you for, and tell you what we can build for you in white label.',
     workflowBodies_fr: [
       "Vos cas, votre méthode et vos démonstrations sur un site que l'équipe met à jour sans développeur. Un prospect voit ce que vous faites avant de vous appeler.",
       "Déclinaisons, adaptations de formats, premières versions : l'IA prépare à partir de votre charte et de vos exemples validés, vos créatifs reprennent et signent.",
@@ -121,8 +121,8 @@ const SECTOR_COPY: Record<string, {
   esn: {
     zigzagLede_fr: "Une ESN recrute et vend des compétences : on outille ce qui les prouve en ligne, puis l'usage de l'IA chez vos consultants, avec un cadre.",
     zigzagLede_en: 'An IT services firm hires and sells skills: we tool what proves them online, then AI use among your consultants, with a framework.',
-    ctaSubtitle_fr: "On regarde votre recrutement, vos preuves techniques et l'usage de l'IA chez vos consultants en 45 minutes, et on vous dit par où commencer.",
-    ctaSubtitle_en: "We look at your hiring, technical proof and your consultants' AI use in 45 minutes, and tell you where to start.",
+    ctaSubtitle_fr: "On suit une réponse à appel d'offres en 45 minutes, du dépôt au dossier envoyé, et on vous dit ce qu'un agent peut préparer et ce qui doit rester à une personne.",
+    ctaSubtitle_en: 'We follow a tender response in 45 minutes, from the notice to the file sent, and tell you what an agent can prepare and what must stay with a person.',
     workflowBodies_fr: [
       "Les projets, la stack et la façon de travailler racontés par vos équipes. Un candidat sait à quoi ressemblera sa mission avant le premier entretien.",
       "Des cas détaillés et des articles techniques écrits avec vos consultants, publiés sans passer par un développeur. Vos commerciaux ont une page à envoyer pour chaque compétence.",
@@ -189,8 +189,8 @@ const SECTOR_COPY: Record<string, {
   'liberal-independant': {
     zigzagLede_fr: 'On construit l\'autorité, pas la brochure : être trouvé sur vos requêtes métier, rassurer, ouvrir un contact simple. Un actif qui vous appartient, hors plateformes.',
     zigzagLede_en: 'We build authority, not a brochure: get found on your trade queries, reassure, open a simple contact. An asset you own, off-platform.',
-    ctaSubtitle_fr: 'On regarde votre visibilité et votre présence en ligne en 45 minutes, et on vous dit vite où vous perdez des contacts.',
-    ctaSubtitle_en: 'We look at your visibility and online presence in 45 minutes, and tell you quickly where you are losing contacts.',
+    ctaSubtitle_fr: 'On suit un de vos dossiers de l\'ouverture à la facture en 45 minutes, et on vous dit vite quelles tâches peuvent sortir de vos soirées.',
+    ctaSubtitle_en: 'We follow one of your files from opening to invoice in 45 minutes, and tell you quickly which tasks can leave your evenings.',
     workflowBodies_fr: [
       'Un site qui prouve votre expertise plutôt qu\'une fiche d\'annuaire interchangeable : votre angle, vos publications, vos références. Il travaille pendant vos rendez-vous.',
       'Être trouvé sur vos requêtes métier sur Google, et cité dans les réponses des moteurs IA où une part croissante de vos clients cherche désormais un nom.',
@@ -205,8 +205,8 @@ const SECTOR_COPY: Record<string, {
   therapeutes: {
     zigzagLede_fr: 'On travaille la confiance et le créneau, pas le décor : expliquer votre approche, rassurer, rendre la prise de rendez-vous évidente. Sans dépendre d\'une plateforme.',
     zigzagLede_en: 'We work trust and the booking slot, not the decor: explain your approach, reassure, make booking obvious. Without depending on a platform.',
-    ctaSubtitle_fr: 'On regarde votre visibilité locale et votre prise de rendez-vous en 45 minutes, et on vous dit vite ce qui freine les demandes.',
-    ctaSubtitle_en: 'We look at your local visibility and booking flow in 45 minutes, and tell you quickly what is holding requests back.',
+    ctaSubtitle_fr: 'En 45 minutes, on reprend les appels d\'une semaine type, on liste les données qu\'un assistant verrait et on vous dit ce qui peut s\'automatiser.',
+    ctaSubtitle_en: 'In 45 minutes, we go through the calls of a typical week, list the data an assistant would see and tell you what can be automated.',
     workflowBodies_fr: [
       'Votre approche expliquée sans jargon, votre cadre, vos avis : le nouveau patient hésitant est rassuré avant le premier échange, là où la décision se prend.',
       'Des créneaux visibles et réservables en quelques clics. Fini le téléphone qui sonne dans le vide et les allers-retours par mail qui découragent.',

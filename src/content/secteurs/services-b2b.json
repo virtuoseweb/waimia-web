@@ -1,103 +1,108 @@
 {
-  "title_fr": "Site web et IA pour les services B2B : convaincre pendant que l'acheteur s'auto-évalue",
-  "title_en": "Website and AI for B2B services: convince while the buyer self-educates",
-  "description_fr": "PME de services B2B : un site qui explique, prouve et qualifie pour que vous arriviez au premier contact en position forte.",
-  "description_en": "B2B services SMBs: a site that explains, proves and qualifies so you reach the first contact in a strong position.",
+  "title_fr": "IA pour sociétés de services B2B : de la demande au devis, sans ressaisie",
+  "seoTitle_fr": "IA pour sociétés de services B2B : agent IA et relances",
+  "title_en": "AI for B2B services companies: from request to quote, without re-keying",
+  "description_fr": "IA pour sociétés de services B2B : un agent IA qualifie les demandes, prépare les devis et relance, une personne valide. Audit gratuit de 45 minutes.",
+  "description_en": "AI for B2B services companies: an AI agent qualifies requests, prepares quotes and follows up, a person validates. Free 45-minute audit.",
   "slug": "services-b2b",
   "publishedAt": "2026-06-15",
   "icp_fr": "PME de services professionnels B2B",
-  "icp_en": "B2B professional services SMBs",
+  "icp_en": "B2B professional services SMEs",
   "icpSize": {
     "min": 5,
     "max": 200
   },
   "pains_fr": [
     {
-      "title": "L'acheteur décide avant même de vous parler",
-      "body": "La majeure partie du parcours d'achat B2B se fait en autonomie. Si votre site ne prouve pas votre valeur pendant cette phase, vous n'êtes même pas dans la liste finale."
+      "title": "Une demande qui traîne avant d'être qualifiée",
+      "body": "Un e-mail attend dans une boîte partagée, quelqu'un le lit, le qualifie à la main. Le prospect qui n'a pas eu de réponse dans la journée appelle un concurrent."
     },
     {
-      "title": "Un site qui ne prouve rien",
-      "body": "Sans cas, sans méthode lisible, sans preuve de résultat, le prospect ne peut pas vous distinguer d'un concurrent. Le discours commercial arrive trop tard, quand le choix est déjà fait."
+      "title": "Des devis écrits entre deux rendez-vous",
+      "body": "Chaque devis repart d'une page blanche ou du dernier document. Les erreurs de prix et les oublis de conditions se glissent là."
     },
     {
-      "title": "Des leads non qualifiés qui font perdre du temps",
-      "body": "Les demandes entrantes mélangent curieux, mauvais fit et vraies opportunités. Sans qualification en amont, l'équipe commerciale brûle des heures sur des dossiers qui n'aboutiront pas."
+      "title": "Des relances qui n'ont jamais lieu",
+      "body": "Le devis part, personne n'y revient. Sans rappel, la décision se prend sans vous."
     },
     {
-      "title": "Un pipeline qui repose sur quelques personnes",
-      "body": "Quand l'acquisition dépend du réseau de deux ou trois personnes, la croissance plafonne et le risque est concentré. Le système n'est pas reproductible."
+      "title": "Un reporting qui se refait chaque mois",
+      "body": "Demandes, devis, signatures et délais vivent dans trois fichiers. Le point de fin de mois dépend de celui qui sait les rapprocher."
     }
   ],
   "pains_en": [
     {
-      "title": "The buyer decides before even talking to you",
-      "body": "Most of the B2B buying journey happens autonomously. If your site doesn't prove your value during that phase, you're not even on the shortlist."
+      "title": "A request that sits before it is qualified",
+      "body": "An e-mail waits in a shared inbox, someone reads it and qualifies it by hand. The prospect who did not get an answer the same day calls a competitor."
     },
     {
-      "title": "A site that proves nothing",
-      "body": "Without cases, a readable method or proof of results, the prospect can't tell you apart from a competitor. The sales pitch arrives too late, once the choice is made."
+      "title": "Quotes written between two meetings",
+      "body": "Each quote starts from a blank page or the last document. Price errors and forgotten terms slip in there."
     },
     {
-      "title": "Unqualified leads that waste time",
-      "body": "Inbound requests mix curious browsers, poor fits and real opportunities. Without upstream qualification, the sales team burns hours on deals that won't close."
+      "title": "Follow-ups that never happen",
+      "body": "The quote goes out, nobody comes back to it. Without a reminder, the decision is made without you."
     },
     {
-      "title": "A pipeline resting on a few people",
-      "body": "When acquisition depends on two or three people's network, growth plateaus and risk concentrates. The system isn't reproducible."
+      "title": "Reporting redone every month",
+      "body": "Requests, quotes, signatures and lead times live in three files. The month-end review depends on the person who knows how to match them."
     }
   ],
-  "workflowsCible": [
-    "site de preuve (cas, méthode)",
-    "qualification des leads entrants",
-    "pipeline reproductible et relancé"
-  ],
+  "workflowsCible": [],
   "kpis_fr": [
-    "leads qualifiés",
-    "taux de transformation",
-    "coût d'acquisition"
+    "Demandes qualifiées par un agent",
+    "Devis préparés",
+    "Relances validées avant envoi"
   ],
   "kpis_en": [
-    "qualified leads",
-    "win rate",
-    "acquisition cost"
+    "Requests qualified by an agent",
+    "Quotes prepared",
+    "Follow-ups validated before sending"
   ],
-  "metricsHero": [
-    {
-      "value": "81 %",
-      "label_fr": "des acheteurs B2B ont un fournisseur préféré dès le 1er contact (6sense 2024)",
-      "label_en": "of B2B buyers have a preferred vendor at first contact (6sense 2024)"
-    },
-    {
-      "value": "70 %",
-      "label_fr": "du parcours d'achat fait avant le 1er contact (6sense 2024)",
-      "label_en": "of the buying journey done before the first contact (6sense 2024)"
-    }
+  "metricsHero": [],
+  "caseRefs": [
+    "inbound-value"
   ],
-  "visible": false,
-  "ctaPrimary_fr": "Cadrer mon pipeline →",
-  "ctaPrimary_en": "Frame my pipeline →",
+  "visible": true,
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "Mon métier est très spécifique, un site peut-il vraiment qualifier mes leads ?",
-      "a": "Oui, justement parce qu'il est spécifique : un site qui explique clairement pour qui vous travaillez et prouve vos résultats fait fuir les mauvais fit et attire les bons. C'est de la qualification en amont, pas un formulaire générique."
+      "q": "Combien coûte un agent IA pour une société de services B2B ?",
+      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT : il livre un prototype testé sur vos demandes et vos devis réels, et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Le coût d'usage du modèle est facturé au volume par son fournisseur : nous l'estimons pendant le sprint."
     },
     {
-      "q": "Comment rendre mon acquisition moins dépendante de quelques personnes ?",
-      "a": "On transforme ce qui repose sur le réseau en système : un site de preuve, un contenu qui fait venir, une qualification automatisée. L'acquisition devient reproductible au lieu de reposer sur la disponibilité de deux commerciaux."
+      "q": "L'agent envoie-t-il les devis et les relances tout seul ?",
+      "a": "Non, pas au départ. Il prépare, vous validez, et l'envoi automatique ne se discute qu'après quelques semaines de relecture, sur les cas simples. Tout ce qui engage un prix ou une promesse passe par une personne."
+    },
+    {
+      "q": "Peut-on automatiser la prospection sans enfreindre le RGPD ?",
+      "a": "C'est possible, à condition de cibler des comptes B2B avec un intérêt légitime documenté, de garder la source du contact et d'offrir une désinscription en un clic. La checklist du guide RGPD des agents IA liste les points à vérifier avant l'envoi."
+    },
+    {
+      "q": "Travaillez-vous en marque blanche pour les sociétés de services ?",
+      "a": "Oui : nous fabriquons les agents et les automatisations que vous proposez à vos clients, et vous restez leur interlocuteur. Les conditions se fixent sur devis."
     }
   ],
   "faq_en": [
     {
-      "q": "My field is very specific, can a site really qualify my leads?",
-      "a": "Yes, precisely because it's specific: a site that clearly states who you work for and proves your results repels poor fits and attracts good ones. That's upstream qualification, not a generic form."
+      "q": "How much does an AI agent cost for a B2B services company?",
+      "a": "The 45-minute audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT: it delivers a prototype tested on your real requests and quotes, and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. The model's usage cost is billed by volume by its provider: we estimate it during the sprint."
     },
     {
-      "q": "How do I make acquisition less dependent on a few people?",
-      "a": "We turn what rests on the network into a system: a proof site, content that brings people in, automated qualification. Acquisition becomes reproducible instead of resting on two salespeople's availability."
+      "q": "Does the agent send quotes and follow-ups on its own?",
+      "a": "No, not at first. It prepares, you validate, and automatic sending is only discussed after a few weeks of review, on simple cases. Anything that commits a price or a promise goes through a person."
+    },
+    {
+      "q": "Can prospecting be automated without breaching GDPR?",
+      "a": "It is possible, provided you target B2B accounts with a documented legitimate interest, keep the contact's source and offer a one-click unsubscribe. The checklist in the GDPR guide for AI agents lists the points to check before sending."
+    },
+    {
+      "q": "Do you work in white label for services companies?",
+      "a": "Yes: we build the agents and automations you offer your clients, and you remain their contact. Terms are set by quote."
     }
   ],
   "body_sections": [
@@ -105,7 +110,9 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"le-marché-des-services-b2b-en-chiffres\">Le marché des services B2B, en chiffres</h2>\n<p>En B2B, la partie se joue avant le premier rendez-vous. Selon <strong>6sense (2024)</strong>,\n<strong>81 % des acheteurs B2B ont déjà un fournisseur préféré au moment du premier\ncontact commercial</strong>, et <strong>près de 70 % du parcours d’achat est déjà fait à ce moment-là</strong>.\nAutrement dit : votre site, vos cas et votre contenu sont vos meilleurs\ncommerciaux pendant la phase décisive, celle où l’acheteur compare seul. Un site\nqui ne prouve rien pendant cette phase, c’est une place perdue sur la liste\nfinale.</p>\n<h2 id=\"ce-quon-câble-pour-une-pme-de-services\">Ce qu’on câble pour une PME de services</h2>\n<p>On part du terrain : un site de preuve (cas, méthode, résultats), une\nqualification des leads entrants et un pipeline reproductible et relancé. Les\npremiers cas de ce secteur sont en préparation : on publie un cas une fois le\nrésultat mesuré et l’accord du client obtenu, jamais avant.</p>\n<blockquote>\n<p>Chiffres de marché reportés depuis une source tierce (<a href=\"/sources-methodologie#source-6sense\">6sense</a>). Ce ne sont pas\nnos résultats client : nos résultats mesurés vivront dans les cas.</p>\n</blockquote>"
+      "html_fr": "<p>Dans une société de services B2B, le goulot n'est pas la compétence, c'est le trajet d'une demande. Un e-mail arrive, quelqu'un le lit, le qualifie à la main, rédige un devis entre deux rendez-vous, puis oublie de relancer. À la fin du mois, le reporting se refait à partir de trois fichiers. L'IA pour une société de services B2B vise ce trajet : elle prépare, trie et relance, et une personne décide.</p>\n<h2>Agent IA pour société de services B2B</h2>\n<p>Le premier agent à mettre en place qualifie les demandes entrantes. Il lit le message, extrait le besoin, la taille de l'entreprise et le délai, vérifie si le contact existe déjà dans le CRM, crée ou met à jour la fiche, et propose un créneau de rendez-vous. Quand la demande est floue ou sort de votre périmètre, il la passe à une personne avec le contexte déjà résumé. Voir l'<a href=\"/services/agent-qualification-leads\">agent de qualification de leads</a> et l'<a href=\"/services/crm-scoring-routing\">automatisation CRM</a>.</p>\n<h2>Les automatisations qui prennent le relais</h2>\n<ul>\n<li>Le devis préparé à partir de la demande et de vos tarifs, relu avant envoi : le <a href=\"/ressources/guides/devis-automatise\">guide du devis automatisé</a> détaille la mécanique.</li>\n<li>Les relances de devis et de prospects, rédigées selon l'échange précédent, validées avant envoi et arrêtées dès la réponse : <a href=\"/services/sequences-de-suivi\">séquences de suivi</a>.</li>\n<li>La veille sur vos comptes cibles, qui remonte une raison de les contacter plutôt qu'une liste : <a href=\"/services/prospection-automatisee\">prospection automatisée</a>.</li>\n<li>Le reporting hebdomadaire (demandes reçues, devis envoyés, signés, délais) assemblé sans ressaisie : <a href=\"/services/donnees-reporting\">données et reporting</a>.</li>\n</ul>\n<p>La différence entre une automatisation classique et un agent se joue sur les cas flous : l'article <a href=\"/blog/agent-ia-vs-automatisation-classique-2026\">agent IA ou automatisation classique</a> aide à choisir, et le guide <a href=\"/ressources/guides/taches-a-automatiser-pme\">tâches à automatiser en PME</a> à classer les candidates.</p>\n<h2>Études de cas du marché : sociétés de services B2B</h2>\n<p>Nous n'avons pas encore livré de projet dans ce secteur. Les trois cas suivants viennent de tiers : ce ne sont pas des clients de Waimia. Ils sont publiés par Bpifrance dans sa série de cas d'usage de l'IA, à partir de déclarations des entreprises.</p>\n<p><strong>CISTEME</strong>, PME de services aux entreprises en Nouvelle-Aquitaine. Un agent IA assure une veille continue de l'actualité scientifique et technologique de ses domaines (IoT, photonique, micro-ondes), croise les sources et identifie des prospects qualifiés. Le gain déclaré est de 5 à 6 heures par semaine et par personne, soit environ 60 heures par semaine pour l'équipe, pour un coût de mise en œuvre inférieur à 50 000 €. Le point d'attention noté par Bpifrance : des équipes habituées à des usages informels de l'IA reproduisent ces habitudes si l'adoption n'est pas accompagnée. Source : <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/cisteme\" rel=\"noopener noreferrer\" target=\"_blank\">fiche Bpifrance</a>.</p>\n<p><strong>Applidev</strong>, société de services aux entreprises en Pays de la Loire, 720 000 € de chiffre d'affaires. Un agent analyse les e-mails entrants, qualifie les prospects, propose des rendez-vous et met à jour le CRM en temps réel. Trois ingénieurs IA l'ont développé en quatre à six mois, pour moins de 50 000 € ; il est ensuite devenu un produit vendu à des clients. Bpifrance retient une hausse du taux de transformation, sans la chiffrer, et un point d'attention : la fiabilité des données de l'ERP et du CRM, ainsi que la conformité au RGPD. Source : <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/applidev\" rel=\"noopener noreferrer\" target=\"_blank\">fiche Bpifrance</a>.</p>\n<p><strong>Un groupe européen de distribution et d'intégration de solutions électroniques</strong>, 60 M€ de chiffre d'affaires, cas publié sans nom par Bpifrance. L'entreprise reçoit environ 10 000 demandes de devis par an, dont près de la moitié sous 150 €, à 10 à 30 minutes chacune, et ne pouvait pas répondre à environ 20 % d'entre elles. Un agent lit la demande, interroge les fournisseurs et prépare le devis. Résultats déclarés : 100 % des devis sous 150 € traités automatiquement, 80 % de ceux de 150 à 1 500 € avec relecture par un technico-commercial, et 20 % de chiffre d'affaires en plus à effectif constant. La preuve de concept a pris trois mois, avec un développement entièrement spécifique. Source : <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/anonyme-e\" rel=\"noopener noreferrer\" target=\"_blank\">fiche Bpifrance</a>.</p>\n<p>Point commun de ces trois cas : le gain vient d'un trajet précis (veille, qualification, devis), pas de l'IA en général, et chacun a gardé une personne pour relire ce qui engage.</p>\n<h2>Une société de services peut aussi être partenaire</h2>\n<p>Si vous vendez des services à des entreprises et que vos clients vous demandent de l'IA, nous pouvons fabriquer en marque blanche les agents et les automatisations, avec une personne de chez vous comme interlocuteur. Voir le <a href=\"/secteurs/agence\">partenariat en marque blanche</a>. Les cabinets de conseil ont leur page <a href=\"/secteurs/conseil\">conseil</a>.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : nous suivons une demande entrante, de l'e-mail au devis envoyé, et vous repartez avec un ou deux chantiers classés. Le sprint de cadrage coûte {{prix.sprint}} € HT et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Voir les <a href=\"/tarifs\">tarifs</a>.</p>",
+      "html_en": "<p>In a B2B services company, the bottleneck is not skill, it is the path of a request. An e-mail arrives, someone reads it, qualifies it by hand, writes a quote between two meetings, then forgets to follow up. At month end, reporting is rebuilt from three files. AI for a B2B services company targets that path: it prepares, sorts and follows up, and a person decides.</p>\n<h2>AI agent for a B2B services company</h2>\n<p>The first agent to set up qualifies inbound requests. It reads the message, extracts the need, the company size and the deadline, checks whether the contact already exists in the CRM, creates or updates the record, and proposes a meeting slot. When the request is vague or outside your scope, it hands it to a person with the context already summarised. See the <a href=\"/services/agent-qualification-leads\">lead qualification agent</a> and <a href=\"/services/crm-scoring-routing\">CRM automation</a>.</p>\n<h2>The automations that take over</h2>\n<ul>\n<li>The quote prepared from the request and your rates, reviewed before sending: the <a href=\"/ressources/guides/devis-automatise\">automated quote guide</a> details the mechanics.</li>\n<li>Quote and prospect follow-ups, drafted from the previous exchange, validated before sending and stopped as soon as there is a reply: <a href=\"/services/sequences-de-suivi\">follow-up sequences</a>.</li>\n<li>Monitoring of your target accounts, which surfaces a reason to contact them instead of a list: <a href=\"/services/prospection-automatisee\">automated prospecting</a>.</li>\n<li>Weekly reporting (requests received, quotes sent, signed, lead times) assembled without re-keying: <a href=\"/services/donnees-reporting\">data and reporting</a>.</li>\n</ul>\n<p>The difference between a classic automation and an agent shows on vague cases: the article <a href=\"/blog/agent-ia-vs-automatisation-classique-2026\">AI agent or classic automation</a> helps choose, and the guide <a href=\"/ressources/guides/taches-a-automatiser-pme\">tasks to automate in a small business</a> helps rank candidates.</p>\n<h2>Market case studies: B2B services companies</h2>\n<p>We have not yet delivered a project in this sector. The three cases below come from third parties: they are not Waimia clients. They are published by Bpifrance in its series of AI use cases, from the companies' own statements.</p>\n<p><strong>CISTEME</strong>, a business-services SME in Nouvelle-Aquitaine. An AI agent runs continuous monitoring of scientific and technology news in its fields (IoT, photonics, microwaves), cross-checks sources and identifies qualified prospects. The reported gain is 5 to 6 hours a week per person, about 60 hours a week for the team, for an implementation cost under €50,000. The point Bpifrance flags: teams used to informal AI habits repeat them if adoption is not supported. Source: <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/cisteme\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance case sheet</a>.</p>\n<p><strong>Applidev</strong>, a business-services company in Pays de la Loire, €720,000 in revenue. An agent analyses inbound e-mails, qualifies prospects, proposes meetings and updates the CRM in real time. Three AI engineers built it in four to six months for under €50,000; it later became a product sold to clients. Bpifrance notes a higher conversion rate, without quantifying it, and one point of attention: the reliability of ERP and CRM data, and GDPR compliance. Source: <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/applidev\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance case sheet</a>.</p>\n<p><strong>A European group distributing and integrating electronic solutions</strong>, €60M in revenue, published without a name by Bpifrance. The company receives about 10,000 quote requests a year, nearly half under €150, at 10 to 30 minutes each, and could not answer about 20% of them. An agent reads the request, queries suppliers and prepares the quote. Reported results: 100% of quotes under €150 handled automatically, 80% of those between €150 and €1,500 with review by a technical salesperson, and 20% more revenue with the same headcount. The proof of concept took three months, with fully custom development. Source: <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/anonyme-e\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance case sheet</a>.</p>\n<p>What these three cases share: the gain comes from a precise path (monitoring, qualification, quoting), not from AI in general, and each kept a person to review what commits the company.</p>\n<h2>A services company can also be a partner</h2>\n<p>If you sell services to businesses and your clients ask you for AI, we can build the agents and automations in white label, with one of your people as the contact. See the <a href=\"/secteurs/agence\">white-label partnership</a>. Consulting firms have their <a href=\"/secteurs/conseil\">own page</a>.</p>\n<h2>Where to start</h2>\n<p>With the free <a href=\"/audit-ia-pme\">AI audit</a>: we follow an inbound request, from the e-mail to the quote sent, and you leave with one or two ranked projects. The scoping sprint costs {{prix.sprint.en}} € ex VAT and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. See the <a href=\"/tarifs\">pricing</a>.</p>"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07"
 }
