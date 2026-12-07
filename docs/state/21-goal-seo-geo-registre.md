@@ -273,6 +273,29 @@ Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `
 
 État au soir du 7/12 : les 281 lignes du TSV sont dans l'un des trois états (133 livrées, 93 bloquées, 55 écartées). S90 est bloquée par la fenêtre de 3 semaines pour 18 pages, avec la même question que S60. 13 pages sont écartées, chacune avec sa raison (voir la ligne S90 du TSV).
 
+## Vérification des livrées (7/12 au soir)
+
+Contrôle refait dans la session, sur toutes les lignes « livrée » du TSV :
+
+- **PR.** Les 80 PR citées par les 133 livrées sont fusionnées. Leur CI est verte sur le dernier head : 73 avec Build, SEO et E2E en succès, 7 avec 4 succès et 1 job sauté. Aucun échec.
+- **GF-1 en production (waimia.com, 390×844).** Sur 325 pages : 314 OK, 0 débordement, 0 erreur JS, un H1 visible par page. Les 11 KO sont sans CTA au-dessus de la ligne de flottaison :
+  - pages légales : CGV, mentions légales, confidentialité ;
+  - /contact, /plan-du-site, /sources-methodologie ;
+  - les 3 pages /bienvenue (après inscription) ;
+  - /equipe/simon-beros ;
+  - le questionnaire /ressources/diagnostics/maturite-ia.
+
+  Aucune n'est la cible d'une ligne livrée.
+- **L.4.** Les 19 créations livrées répondent en production :
+  - 18 dans ce relevé : CTA entre 545 et 803 px, 0 débordement, 0 erreur JS ;
+  - /secteurs/immobilier, contrôlée après #309 : CTA à 823 px.
+- **S90 en production** (requête S45 dans le title, le H1 et le premier paragraphe, HTML servi, 0 page « Vercel Security Checkpoint »). Sur 306 requêtes, 31 pages présentes sont incomplètes. Toutes sont couvertes par la ligne S90 : 18 bloquées par la fenêtre de 3 semaines, 13 écartées avec leur raison. Les livrées qui citent ces pages ont une autre cible, vérifiée dans le HTML de production :
+  - R4 : section « Agence de référencement et site web à Bordeaux » ;
+  - K2 : title et H1 de /cas-usages/support-sav ;
+  - S32 : « Wimea » sur /agence ;
+  - B2 : bloc « À la une » sur l'accueil et /ressources ;
+  - J1 : dépannage dans le guide Claude in Chrome.
+
 ## État par tâche, une ligne par tâche (tiré de `24-tri-R2.tsv` le 7/12)
 
 Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 133 livrées, 93 bloquées, 55 écartées.
