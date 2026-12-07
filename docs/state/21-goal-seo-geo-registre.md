@@ -280,7 +280,7 @@ Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `
 
 État au soir du 7/12 : les 281 lignes du TSV sont dans l'un des trois états (133 livrées, 93 bloquées, 55 écartées). S90 est bloquée par la fenêtre de 3 semaines pour 18 pages, avec la même question que S60. 13 pages sont écartées, chacune avec sa raison (voir la ligne S90 du TSV).
 
-Lot E (7/12, après la réponse de Simon « Non, passe maintenant » sur la règle des 3 semaines) : #315 à #318. S90, S60 et S79 passent à « livrée ». Les 281 lignes : 136 livrées, 90 bloquées, 55 écartées. Puis, Simon ayant étendu la levée à D3, D5, D6, R5 et S101 (« Oui, passe maintenant ») : D3 et D5 déjà couvertes par #316, D6 (#320), R5 (#321), S101 (#322). Les 281 lignes : 141 livrées, 85 bloquées, 55 écartées. Mesure de production après fusion : 306 requêtes S45, 270 complètes, 21 pages non servies (301 ou pages légales), 15 écartées avec raison ; S60 : 86 idées présentes, 22 écartées avec raison ; GF-1 de production à 390×844 sur 325 pages : 0 débordement, 0 erreur JS.
+Lot E (7/12, après la réponse de Simon « Non, passe maintenant » sur la règle des 3 semaines) : #315 à #318. S90, S60 et S79 passent à « livrée ». Les 281 lignes : 136 livrées, 90 bloquées, 55 écartées. Puis, Simon ayant étendu la levée à D3, D5, D6, R5 et S101 (« Oui, passe maintenant ») : D3 et D5 déjà couvertes par #316, D6 (#320), R5 (#321), S101 (#322). Les 281 lignes : 141 livrées, 85 bloquées, 55 écartées. Le 7/12 au soir, Simon a répondu aux 38 questions (`docs/state/25-reponses-simon-2026-12-07.md`) : 9 tâches passent à « écartée » sur sa décision (A5, P5, S72, E12, J5, L9, M7, Q7, S10), 66 sont débloquées et à exécuter (question soldée, réponse en colonne raison), 10 restent bloquées sur une dépendance nommée (photo de Simon : O3, S16, S37, S95 ; YouTube : S22 ; exports Ahrefs : S1, M9, S34, S83 ; export Semrush : S57). Les 281 lignes : 141 livrées, 76 bloquées, 64 écartées. Trois PR seront fusionnées par Simon lui-même, à sa demande : H2 (`pricing.ts`), S92 (relance J+3), J6 et S4 (avis d'outils). Mesure de production après fusion : 306 requêtes S45, 270 complètes, 21 pages non servies (301 ou pages légales), 15 écartées avec raison ; S60 : 86 idées présentes, 22 écartées avec raison ; GF-1 de production à 390×844 sur 325 pages : 0 débordement, 0 erreur JS.
 
 ## Ordre 1 à 8 du goal : état de chaque étape (7/12 au soir)
 
@@ -328,7 +328,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | A2 | écartée | – |
 | A3 | bloquée | – |
 | A4 | bloquée | – |
-| A5 | bloquée | – |
+| A5 | écartée | – |
 | A6 | bloquée | – |
 | A7 | écartée | – |
 | A8 | écartée | – |
@@ -377,7 +377,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | E9 | livrée | #242 |
 | E10 | bloquée | – |
 | E11 | bloquée | – |
-| E12 | bloquée | – |
+| E12 | écartée | – |
 | E13-E24 | écartée | – |
 | F1 | livrée | #291, #301 |
 | F2 | livrée | #291 |
@@ -397,7 +397,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | J2 | écartée | – |
 | J3 | écartée | – |
 | J4 | bloquée | – |
-| J5 | bloquée | – |
+| J5 | écartée | – |
 | J6 | bloquée | – |
 | J7 | livrée | #235 |
 | J8 | livrée | #230 |
@@ -418,7 +418,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | L6 | bloquée | – |
 | L7 | livrée | #290 (b4f1e405, en production le 7/12) |
 | L8 | bloquée | – |
-| L9 | bloquée | – |
+| L9 | écartée | – |
 | L10 | livrée | #235 |
 | L11 | livrée | #291 |
 | L12 | livrée | #291 |
@@ -430,7 +430,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | M4 | bloquée | – |
 | M5 | livrée | #289 (f657fb44, en production le 7/12) |
 | M6 | bloquée | – |
-| M7 | bloquée | – |
+| M7 | écartée | – |
 | M8 | livrée | #291 |
 | M9 | bloquée | – |
 | N1 | bloquée | – |
@@ -453,7 +453,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | P2 | livrée | #289 (f657fb44, en production le 7/12) |
 | P3 | livrée | #289 (f657fb44, en production le 7/12) |
 | P4 | bloquée | – |
-| P5 | bloquée | – |
+| P5 | écartée | – |
 | P6 | livrée | #279 |
 | P7 | livrée | #260 |
 | Q1 | livrée | #200 |
@@ -462,7 +462,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | Q4 | écartée | – |
 | Q5 | écartée | – |
 | Q6 | livrée | #291, #292 |
-| Q7 | bloquée | – |
+| Q7 | écartée | – |
 | Q8 | bloquée | – |
 | R1 | écartée | – |
 | R2 | écartée | – |
@@ -482,7 +482,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S7 | livrée | #307 |
 | S8 | écartée | – |
 | S9 | écartée | – |
-| S10 | bloquée | – |
+| S10 | écartée | – |
 | S11 | écartée | #207 |
 | S12 | écartée | – |
 | S13 | livrée | #225 |
@@ -544,7 +544,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S69 | livrée | #287 |
 | S70 | écartée | – |
 | S71 | livrée | #302 |
-| S72 | bloquée | #240-#251, #253, #258, #259 |
+| S72 | écartée | #240-#251, #253, #258, #259 |
 | S73 | livrée | #207 |
 | S74 | écartée | – |
 | S75 | livrée | #228, #296 |
