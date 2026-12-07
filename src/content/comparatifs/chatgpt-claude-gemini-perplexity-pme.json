@@ -104,6 +104,61 @@
       "name": "Perplexity, centre d'aide : Enterprise onboarding guide (prix mensuel et annuel des sièges), lu le 16 octobre 2026",
       "url": "https://www.perplexity.ai/help-center/en/articles/12742827-perplexity-enterprise-onboarding-guide",
       "type": "enterprise"
+    },
+    {
+      "name": "SpaceXSI, page des offres (The X Subscription), lue le 11 novembre 2026",
+      "url": "https://x.ai/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "SpaceXSI, page Grok pour les entreprises (Business et Enterprise), lue le 11 novembre 2026",
+      "url": "https://x.ai/grok/business",
+      "type": "enterprise"
+    },
+    {
+      "name": "SpaceXSI, documentation : points d'accès régionaux, lus le 11 novembre 2026",
+      "url": "https://docs.x.ai/developers/advanced-api-usage/regions",
+      "type": "enterprise"
+    },
+    {
+      "name": "SpaceXSI, avenant Europe à la politique de confidentialité, lu le 11 novembre 2026",
+      "url": "https://x.ai/legal/europe-privacy-policy-addendum",
+      "type": "enterprise"
+    },
+    {
+      "name": "DeepSeek, politique de confidentialité (mise à jour le 10 février 2026), lu le 11 novembre 2026",
+      "url": "https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html",
+      "type": "enterprise",
+      "publishedAt": "2026-02-10"
+    },
+    {
+      "name": "DeepSeek API Docs, Models & Pricing, lu le 11 novembre 2026",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Garante per la protezione dei dati personali, provvedimento du 30 janvier 2025 [doc. web 10098477], lu le 11 novembre 2026",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10098477",
+      "type": "state",
+      "publishedAt": "2025-01-30"
+    },
+    {
+      "name": "Berlin Commissioner for Data Protection, communiqué du 27 juin 2025 sur DeepSeek, lu le 11 novembre 2026",
+      "url": "https://www.datenschutz-berlin.de/fileadmin/user_upload/pdf/pressemitteilungen/2025/20250627-BlnBDI-Press-Release_DeepSeek.pdf",
+      "type": "state",
+      "publishedAt": "2025-06-27"
+    },
+    {
+      "name": "Hugging Face, fiche DeepSeek-V4.1-Flash-1017 (licence MIT), lu le 11 novembre 2026",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "type": "enterprise",
+      "publishedAt": "2026-10-17"
+    },
+    {
+      "name": "Hugging Face, fiche DeepSeek-V4-Pro-0813 (licence MIT), lu le 11 novembre 2026",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+      "type": "enterprise",
+      "publishedAt": "2026-08-13"
     }
   ],
   "seo": {
@@ -133,6 +188,10 @@
     {
       "q": "Peut-on classer ces quatre IA par qualité de réponse ?",
       "a": "Non. Je n'ai mesuré la qualité d'aucun des quatre : les faits sont ceux que les éditeurs publient (prix, limites, conditions sur les données, fonctions). Je déploie Claude par défaut, par choix d'outillage et non par classement : le bon outil se décide sur vos tâches et sur un test."
+    },
+    {
+      "q": "Grok ou DeepSeek pour une PME ?",
+      "a": "Aucun des deux n'est mon premier choix. Grok est utile pour la veille en direct sur X, mais ses données du service grand public sont traitées aux États-Unis et aucun hébergement européen n'est documenté pour l'API. DeepSeek stocke en Chine continentale les données de son application et de son site, et deux autorités européennes ont jugé ce schéma illicite ; ses modèles ouverts, sous licence MIT, peuvent tourner sur votre propre serveur."
     }
   ],
   "faq_en": [
@@ -159,6 +218,10 @@
     {
       "q": "Does this comparison rank the models by quality?",
       "a": "No. We did not measure the quality of any of the four. The comparison collects facts published by the vendors: prices, limits, data conditions, features. We deploy Claude by default as a tooling choice, not a ranking: the right tool is decided on your tasks and on a test."
+    },
+    {
+      "q": "Grok or DeepSeek for an SMB?",
+      "a": "Neither is my first choice. Grok is useful for live monitoring of X, but its consumer-service data is processed in the United States and no European hosting is documented for the API. DeepSeek stores the data of its app and website in mainland China, and two European authorities judged that arrangement unlawful; its open models, under the MIT licence, can run on your own server."
     }
   ],
   "sections": [
@@ -709,6 +772,12 @@
       "html_en": "<h2>What does this comparison not measure?</h2>\n<p><strong>Answer quality.</strong> We did not test any of the four on your tasks and we do not reuse the vendors' rankings. It is decided on ten real cases, scored blind by the person who does the task.</p>\n<p><strong>API limits.</strong> The file figures above are those of the apps. API limits differ: for Claude and OpenAI on the developer side, see <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform or OpenAI Platform</a>.</p>\n<p><strong>European models.</strong> If your constraint is hosting in the Union, see <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI or Claude</a>.</p>\n<p><strong>The law.</strong> The data commitments are the vendors'. The processing agreement, transfers and retention are read with your lawyer or your DPO. This comparison is not legal advice.</p>\n<p><strong>Time.</strong> Prices, limits and plan names move several times a year. The date at the top of the page says when they were last read.</p>"
     },
     {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"et-grok\">Et Grok ?</h2>\n<p>Grok est l'assistant de SpaceXSI, une société distincte de X. Il cherche en direct sur le web et sur les publications publiques de X : c'est ce qui le distingue des quatre outils ci-dessus, pour de la veille sur une marque ou un concurrent. L'offre gratuite est limitée ; Plus coûte 8 $ par mois, Premium 30 $, et Grok Business 30 $ par utilisateur et par mois, avec la mention « No training » sur sa page. Sur un compte personnel, l'entraînement sur vos contenus reste possible. Pour le service grand public, l'avenant Europe de SpaceXSI indique un traitement des informations personnelles aux États-Unis ; la documentation de l'API ne propose qu'un point d'accès mondial et un point d'accès américain, sans hébergement européen documenté.</p>\n<p>Mon avis : je ne ferais pas de Grok le premier assistant d'une PME française. Je le garde pour la veille sur X, en ouvrant la source avant de reprendre un chiffre dans un message client, et seulement avec des conditions écrites par SpaceXSI pour l'offre achetée.</p>\n<h2 id=\"et-deepseek\">Et DeepSeek ?</h2>\n<p>DeepSeek est édité par Hangzhou DeepSeek Artificial Intelligence, en Chine. Sa politique de confidentialité du 10 février 2026 dit que l'application et le site collectent, traitent et stockent les données directement en Chine continentale, et je n'y trouve ni contrat de sous-traitance ni clauses contractuelles types. Le Garante italien a ordonné le 30 janvier 2025 une limitation définitive du traitement des données des personnes situées en Italie, et la commissaire de Berlin a jugé le transfert vers la Chine illicite le 27 juin 2025. L'API est bon marché (0,15 $ en entrée et 0,60 $ en sortie par million de jetons pour Flash, en heures creuses), mais elle part vers la même destination que l'application.</p>\n<p>Les modèles V4 sont en revanche publiés sous licence MIT : exécutés sur un serveur que vous maîtrisez, ils ne renvoient rien à DeepSeek. Il faut compter 510 Go de poids pour Flash et environ 893 Go pour Pro. Mon avis : DeepSeek convient à des textes publics, jamais à des noms de clients, des CV ou du code interne. Pour une équipe sans informaticien, comparez d'abord les quatre assistants ci-dessus, qui proposent des conditions professionnelles.</p>",
+      "html_en": "<h2 id=\"et-grok\">And Grok?</h2>\n<p>Grok is SpaceXSI's assistant, a company separate from X. It searches live on the web and on public posts on X, which sets it apart from the four tools above for monitoring a brand or a competitor. The free tier is limited; Plus costs $8 a month, Premium $30, and Grok Business $30 per user per month, with \"No training\" shown on its page. On a personal account, training on your content remains possible. For the consumer service, SpaceXSI's Europe addendum states that personal information is processed in the United States; the API documentation offers only a global endpoint and a US endpoint, with no documented European hosting.</p>\n<p>My view: I would not make Grok the first assistant of a French SMB. I keep it for monitoring X, opening the source before quoting a figure in a customer message, and only with terms SpaceXSI has written down for the plan you buy.</p>\n<h2 id=\"et-deepseek\">And DeepSeek?</h2>\n<p>DeepSeek is published by Hangzhou DeepSeek Artificial Intelligence, in China. Its privacy policy of 10 February 2026 says the app and the website collect, process and store data directly in mainland China, and I find no processing agreement or standard contractual clauses in it. The Italian Garante ordered a definitive limitation on processing the data of people located in Italy on 30 January 2025, and Berlin's commissioner judged the transfer to China unlawful on 27 June 2025. The API is cheap ($0.15 in and $0.60 out per million tokens for Flash, off-peak), but it goes to the same destination as the app.</p>\n<p>The V4 models, however, are published under the MIT licence: run on a server you control, they send nothing back to DeepSeek. Count 510 GB of weights for Flash and about 893 GB for Pro. My view: DeepSeek suits public texts, never customer names, CVs or internal code. For a team without an IT person, compare the four assistants above first: they offer business terms.</p>"
+    },
+    {
       "type": "lead-capture-band",
       "lead_magnet": "guide-achat-claude-pme",
       "background": "ink",
@@ -749,7 +818,7 @@
           "title_en": "Claude for a very small business: plan and first uses",
           "lead_fr": "Team dès 2 sièges, Pro sous conditions grand public, trois usages de départ.",
           "lead_en": "Team from 2 seats, Pro under consumer terms, three first uses.",
-          "href": "/ressources/guides/claude-tpe"
+          "href": "/ressources/guides/claude-pme"
         }
       ]
     },
@@ -794,6 +863,12 @@
           "a_fr": "Non. Je n'ai mesuré la qualité d'aucun des quatre : les faits sont ceux que les éditeurs publient (prix, limites, conditions sur les données, fonctions). Je déploie Claude par défaut, par choix d'outillage et non par classement : le bon outil se décide sur vos tâches et sur un test.",
           "q_en": "Does this comparison rank the models by quality?",
           "a_en": "No. We did not measure the quality of any of the four. The comparison collects facts published by the vendors: prices, limits, data conditions, features. We deploy Claude by default as a tooling choice, not a ranking: the right tool is decided on your tasks and on a test."
+        },
+        {
+          "q_fr": "Grok ou DeepSeek pour une PME ?",
+          "q_en": "Grok or DeepSeek for an SMB?",
+          "a_fr": "Aucun des deux n'est mon premier choix. Grok est utile pour la veille en direct sur X, mais ses données du service grand public sont traitées aux États-Unis et aucun hébergement européen n'est documenté pour l'API. DeepSeek stocke en Chine continentale les données de son application et de son site, et deux autorités européennes ont jugé ce schéma illicite ; ses modèles ouverts, sous licence MIT, peuvent tourner sur votre propre serveur.",
+          "a_en": "Neither is my first choice. Grok is useful for live monitoring of X, but its consumer-service data is processed in the United States and no European hosting is documented for the API. DeepSeek stores the data of its app and website in mainland China, and two European authorities judged that arrangement unlawful; its open models, under the MIT licence, can run on your own server."
         }
       ]
     },
