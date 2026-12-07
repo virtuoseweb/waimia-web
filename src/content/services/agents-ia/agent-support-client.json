@@ -510,6 +510,72 @@
       "all_href": "/cas-clients"
     },
     {
+      "type": "cost-already-paid",
+      "background": "paper-2",
+      "kicker_fr": "§ Le coût des questions répétées",
+      "kicker_en": "§ The cost of repeated questions",
+      "h2_fr": "Ce que vous coûtent les mêmes questions, année après année",
+      "h2_en": "What the same questions cost you, year after year",
+      "lede_fr": "Où en est ma commande, comment renvoyer un produit, quel délai : les mêmes réponses, écrites à la main, des centaines de fois. Mettez votre volume et le temps passé par réponse.",
+      "lede_en": "Where is my order, how do I return a product, how long will it take: the same answers, written by hand, hundreds of times. Enter your volume and the time spent per answer.",
+      "inputs": [
+        {
+          "key": "demandes",
+          "label_fr": "Demandes répétitives reçues par mois",
+          "label_en": "Repetitive requests received per month",
+          "unit_fr": "demandes",
+          "unit_en": "requests",
+          "min": 0,
+          "max": 3000,
+          "step": 10,
+          "value": 300,
+          "hypothesis": true
+        },
+        {
+          "key": "minutes",
+          "label_fr": "Minutes passées par demande",
+          "label_en": "Minutes spent per request",
+          "unit_fr": "min",
+          "unit_en": "min",
+          "min": 1,
+          "max": 30,
+          "step": 1,
+          "value": 6,
+          "hypothesis": true,
+          "note_fr": "Lire, chercher la commande, répondre.",
+          "note_en": "Reading, looking up the order, replying."
+        },
+        {
+          "key": "coutHeure",
+          "label_fr": "Coût chargé d'une heure de travail",
+          "label_en": "Loaded cost of one hour of work",
+          "kind": "eur",
+          "min": 20,
+          "max": 150,
+          "step": 5,
+          "value": 50,
+          "hypothesis": true,
+          "note_fr": "Salaire et charges ramenés à l'heure ; même valeur de départ que le calculateur de ROI.",
+          "note_en": "Salary and payroll charges per hour; same starting value as the ROI calculator."
+        }
+      ],
+      "terms": [
+        {
+          "label_fr": "Réponses écrites à la main",
+          "label_en": "Answers written by hand",
+          "factors": [
+            "demandes",
+            "minutes",
+            "coutHeure"
+          ],
+          "multiplier": 0.2
+        }
+      ],
+      "horizon_years": 5,
+      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, puis le pilote qui met l'agent en production, dès {{prix.pilote}} € HT. Ce que l'agent ne sait pas traiter passe à une personne de votre équipe, avec l'historique.",
+      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, then the pilot that puts the agent into production, from €{{prix.pilote.en}} excl. VAT. What the agent cannot handle goes to a person on your team, with the history."
+    },
+    {
       "type": "pricing-cards",
       "background": "paper",
       "layout": "grid-asym",

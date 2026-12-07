@@ -405,13 +405,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "ink"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûtent les mêmes questions, année après année",
+        "background": "paper-2"
+      },
+      {
         "type": "pricing-cards",
         "label": "Prix d'un chatbot de service client",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#15",
+        "label": "#16",
         "variant": "media"
       },
       {
@@ -785,6 +790,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
         "type": "proof-bar",
         "label": "En bref",
         "background": "paper"
@@ -796,7 +806,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#5",
         "background": "paper-2"
       },
       {
@@ -806,7 +816,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#7",
         "background": "paper-2"
       },
       {
@@ -826,7 +836,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#10",
+        "label": "#11",
         "variant": "media"
       },
       {
@@ -1220,13 +1230,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûte la ressaisie, chaque année",
+        "background": "ink"
+      },
+      {
         "type": "pricing-cards",
         "label": "Combien coûte l'automatisation d'un processus",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#12",
+        "label": "#13",
         "variant": "media"
       },
       {

@@ -2,7 +2,7 @@
 
 > Machine-readable catalog of all registry section types.
 > Source : `gen-section-manifest.mjs` (deterministic, do not edit by hand).
-> Sections : 224
+> Sections : 225
 
 ---
 
@@ -143,13 +143,13 @@
 | `without_title_en` | string | oui |  |  |
 | `without_title_fr` | string | oui |  |  |
 
-**Tokens** : `--accent-rgb` `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-h3` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-3` `--radius-sm` `--shadow-paper-lift` `--space-1` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-9` `--text-h3` `--text-small`
+**Tokens** : `--accent-rgb` `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--ink-2` `--leading-h3` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--radius-sm` `--shadow-paper-lift` `--space-1` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-9` `--text-h3` `--text-small`
 
-**Classes scoped** : .comparison-duo .comparison-duo__badge .comparison-duo__badge--with .comparison-duo__badge--without .comparison-duo__card .comparison-duo__card--with .comparison-duo__card-header .comparison-duo__card-title .comparison-duo__card-title--with .comparison-duo__glyph .comparison-duo__grid .comparison-duo__header .comparison-duo__item .comparison-duo__item--with .comparison-duo__item--without .comparison-duo__list
+**Classes scoped** : .comparison-duo .comparison-duo__badge .comparison-duo__badge--with .comparison-duo__badge--without .comparison-duo__card .comparison-duo__card--with .comparison-duo__card-header .comparison-duo__card-title .comparison-duo__card-title--with .comparison-duo__glyph .comparison-duo__grid .comparison-duo__header .comparison-duo__item .comparison-duo__item--with .comparison-duo__item--without .comparison-duo__list .css
 
-**Dette hardcode** : 4 valeur(s) — 0.14em, 1px, 2px, 768px
+**Dette hardcode** : 5 valeur(s) — 0.14em, 1px, 25%, 2px, 768px
 
-**Agent** : Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 4 litteral(s) hardcode(s) (0.14em, 1px, 2px).
+**Agent** : Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 5 litteral(s) hardcode(s) (0.14em, 1px, 25%).
 
 ---
 
@@ -5475,6 +5475,44 @@
 
 ## Stats Sections
 
+### `cost-already-paid`
+
+> « Coût de ce que vous payez déjà » (16.10) : le titre pose l'objection prix, un exemple étiqueté calcule côté serveur ce que le prospect paie aujourd'hui (abonnements, heures de ressaisie, questions répétées), cumulé année par année en barres, avec ses hypothèses écrites sous le graphique (étiquette « hypothèse » ou source publique datée, exigée par le schéma). Côté navigateur, 1 à 3 curseurs recalculent ; les barres s'animent, les montants jamais. En face : le prix d'entrée Waimia par jetons `{{prix.*}}`, le CTA audit et un lien vers le calculateur ROI. Fond ink par défaut.
+> CostAlreadyPaid · src/sections/cost-already-paid/Component.astro · marketing/stats-sections
+> status : stable · tags : abonnements, calcul, conversion, cout, curseurs, hypotheses, objection-prix, roi
+
+**Props**
+
+| Champ | Type | Req | Default | Contrainte |
+|---|---|---|---|---|
+| `anchor_id` | string | non |  |  |
+| `background` | enum | non |  | paper | paper-2 | paper-3 | ink |
+| `calculator_href` | string | non |  |  |
+| `calculator_label_en` | string | non |  |  |
+| `calculator_label_fr` | string | non |  |  |
+| `cta` | object | non |  |  |
+| `h2_en` | string | oui |  | min:1 |
+| `h2_fr` | string | oui |  | min:1 |
+| `horizon_years` | number | non | 5 | int min:2 max:10 |
+| `inputs` | array | oui |  | min:2 max:5 |
+| `kicker_en` | string | non |  |  |
+| `kicker_fr` | string | non |  |  |
+| `lede_en` | string | non |  |  |
+| `lede_fr` | string | non |  |  |
+| `offer_en` | string | oui |  | min:1 |
+| `offer_fr` | string | oui |  | min:1 |
+| `terms` | array | oui |  | min:1 max:3 |
+
+**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--hairline-strong` `--header-height` `--ink` `--leading-body` `--leading-h1` `--leading-h3` `--leading-lede` `--muted` `--paper` `--paper-2` `--paper-3` `--radius-pill` `--radius-xs` `--section-base` `--space-1` `--space-10` `--space-14` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-fine` `--text-h2` `--text-numeral-md` `--text-numeral-sm` `--text-small` `--tracking-display`
+
+**Classes scoped** : .cap .cap__actions .cap__amounts .cap__badge .cap__bar .cap__base .cap__calc .cap__chart .cap__field .cap__field-row .cap__fig .cap__grid .cap__h2 .cap__head .cap__hint .cap__hyp-item .cap__hyp-list .cap__hyp-note .cap__hyp-src .cap__hyp-val .cap__in .cap__label .cap__lede .cap__offer .cap__offer-text .cap__out .cap__range .cap__scale .cap__seg--0 .cap__seg--1 .cap__seg--2 .cap__side .cap__side-h .cap__sr .cap__sum .cap__sum-label .cap__sum-line .cap__svg .cap__swatch .cap__tag .cap__term .cap__term--0 .cap__term--1 .cap__term--2 .cap__term-val .cap__terms .cap__total .cap__years
+
+**Dette hardcode** : 8 valeur(s) — 0.25em, 0.2em, 100%, 1px, 2px, 50%, 600px, 960px
+
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-14. Couleur : --accent-text --ink --muted. Typographie : --font-display --font-sans. Dette : 8 litteral(s) hardcode(s) (0.25em, 0.2em, 100%).
+
+---
+
 ### `key-metric-grid`
 
 > Grille de métriques chiffrées magnifiées (style FT/Bloomberg) composant l'atome KeyMetric : chiffre dominant, label mono, delta optionnel. Axes size/align/variant et 2 à 4 colonnes, fond alterné.
@@ -6836,9 +6874,9 @@
 
 **Classes scoped** : .eep .eep--columns .eep--hero .eep--light .eep--media .eep-band .eep-band__cap .eep-band__img .eep-bio .eep-bio--sm .eep-cap .eep-cell .eep-cell--author .eep-cell--commit .eep-cell--cta .eep-cell--focus .eep-cell--hero .eep-cell--media .eep-cell--media-a .eep-cell--media-b .eep-cell--read .eep-cell--reperes .eep-cell--sectors .eep-cell--services .eep-celllabel .eep-celllabel--ink .eep-chip .eep-chips .eep-col .eep-col--accent .eep-colbody .eep-colhd .eep-colhd--accent .eep-collabel .eep-collabel--ink .eep-cols .eep-commit .eep-commit__detail .eep-commit__label .eep-commits .eep-creds .eep-creds__badge .eep-creds__item .eep-creds__label .eep-creds__list .eep-creds__scope .eep-creds__text .eep-cta .eep-cta__glyph .eep-cta__title .eep-exp .eep-exp__item .eep-focus__label .eep-focus__num .eep-grid .eep-hd .eep-hero__cap .eep-hero__img .eep-hero__kicker .eep-hero__line .eep-honesty .eep-hub .eep-hub__glyph .eep-hubs .eep-hubs--row .eep-img .eep-kicker .eep-kicker__dot .eep-lead .eep-link .eep-link__kicker .eep-link__label .eep-link--flat .eep-links .eep-meta .eep-mlabel .eep-mlist .eep-mrow .eep-myear .eep-name .eep-name--ink .eep-name--sm .eep-reveal .eep-reveal__img .eep-role .eep-role--ink .is-on .reveal-stagger .ts
 
-**Dette hardcode** : 17 valeur(s) — -0.015em, 0.5em, 100%, 12rem, 14rem, 16rem, 18rem, 1px
+**Dette hardcode** : 18 valeur(s) — -0.015em, 0.5em, 100%, 12rem, 14rem, 16rem, 18rem, 1px
 
-**Agent** : Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 17 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%).
+**Agent** : Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 18 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%).
 
 ---
 

@@ -454,6 +454,83 @@
       "html_en": "<h2>Agency, consultant or freelancer: who builds your workflows</h2>\n<p>Three profiles sell automation, and they do not deliver the same thing. A freelancer suits a bounded workflow: one tool to connect, a clear rule, someone on your side to take it over. A consultant delivers a decision, a document you defend in committee; they will not wire up your CRM. Calling in an agency makes sense when the automation crosses several tools and several teams, or has to keep running when the person who built it is away.</p>\n<p>My test is one question: if this provider disappears tomorrow, what do you still have? With us, workflows run on your own n8n or Make accounts, the documentation is written and an owner on your team can read the log. Any other provider can pick the work up. The grid in the guide <a href=\"/ressources/guides/choisir-agence-ia-pme\">choosing an AI agency in an SMB</a> applies as is to an automation provider.</p>\n<h2>How to choose your automation agency: five warning signs</h2>\n<p>They show from the first meeting, before anything is signed.</p>\n<ul>\n<li>You are quoted a price without a single question about your tools, their APIs and your volumes.</li>\n<li>Workflows run on the provider's account: you rent a result you can neither export nor take over.</li>\n<li>No execution log, no alert: you will learn about a failure from a customer.</li>\n<li>You are sold an AI agent for a rule that can be written as \"if, then\": it will cost more to maintain than a plain workflow.</li>\n<li>Nothing is documented and nobody on your side is trained: every change goes back through the provider.</li>\n</ul>\n<p>Also be wary of a percentage gain announced before your task has been measured. The ROI calculation for an automation starts from your hours, not from an average.</p>"
     },
     {
+      "type": "cost-already-paid",
+      "background": "ink",
+      "kicker_fr": "§ Le coût de la ressaisie",
+      "kicker_en": "§ The cost of retyping",
+      "h2_fr": "Ce que vous coûte la ressaisie, chaque année",
+      "h2_en": "What retyping costs you, every year",
+      "lede_fr": "Recopier une commande, relancer un devis, mettre le CRM à jour : chaque tâche est courte, mais elle revient chaque semaine. Additionnez vos heures sur cinq ans.",
+      "lede_en": "Copying an order, chasing a quote, updating the CRM: each task is short, but it comes back every week. Add up your hours over five years.",
+      "inputs": [
+        {
+          "key": "heures",
+          "label_fr": "Heures de tâches répétitives par semaine, toute l'équipe",
+          "label_en": "Hours of repetitive tasks per week, whole team",
+          "unit_fr": "h par semaine",
+          "unit_en": "h per week",
+          "min": 0,
+          "max": 80,
+          "step": 1,
+          "value": 8,
+          "hypothesis": true,
+          "note_fr": "Celles qui suivent toujours les mêmes étapes, d'un outil à l'autre.",
+          "note_en": "The ones that always follow the same steps, from one tool to another."
+        },
+        {
+          "key": "coutHeure",
+          "label_fr": "Coût chargé d'une heure de travail",
+          "label_en": "Loaded cost of one hour of work",
+          "kind": "eur",
+          "min": 20,
+          "max": 150,
+          "step": 5,
+          "value": 50,
+          "hypothesis": true,
+          "note_fr": "Salaire et charges ramenés à l'heure ; même valeur de départ que le calculateur de ROI.",
+          "note_en": "Salary and payroll charges per hour; same starting value as the ROI calculator."
+        },
+        {
+          "key": "semaines",
+          "label_fr": "Semaines travaillées par an",
+          "label_en": "Weeks worked per year",
+          "unit_fr": "semaines",
+          "unit_en": "weeks",
+          "min": 40,
+          "max": 52,
+          "step": 1,
+          "value": 46,
+          "slider": false,
+          "hypothesis": true,
+          "note_fr": "Les 52 semaines de l'année, moins les 5 semaines de congés payés et les jours fériés.",
+          "note_en": "The 52 weeks of the year, minus the 5 weeks of paid leave and public holidays.",
+          "sources": [
+            {
+              "label_fr": "Service-Public.fr, congés payés du salarié dans le secteur privé",
+              "label_en": "Service-Public.fr, paid leave for private-sector employees (in French)",
+              "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2258",
+              "read_at": "2026-12-07"
+            }
+          ]
+        }
+      ],
+      "terms": [
+        {
+          "label_fr": "Tâches répétitives",
+          "label_en": "Repetitive tasks",
+          "factors": [
+            "heures",
+            "coutHeure",
+            "semaines"
+          ],
+          "multiplier": 1
+        }
+      ],
+      "horizon_years": 5,
+      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, la mise en production par le pilote, dès {{prix.pilote}} € HT, puis, si vous la voulez, une maintenance dès {{prix.maintenance.p1}} € HT par mois.",
+      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, going live through the pilot, from €{{prix.pilote.en}} excl. VAT, then, if you want it, maintenance from €{{prix.maintenance.p1}} excl. VAT a month."
+    },
+    {
       "type": "pricing-cards",
       "background": "paper",
       "layout": "grid-asym",
