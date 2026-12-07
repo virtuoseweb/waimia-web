@@ -2,7 +2,7 @@
 
 > Machine-readable catalog of all registry section types.
 > Source : `gen-section-manifest.mjs` (deterministic, do not edit by hand).
-> Sections : 224
+> Sections : 225
 
 ---
 
@@ -5474,6 +5474,44 @@
 ---
 
 ## Stats Sections
+
+### `cost-already-paid`
+
+> « Coût de ce que vous payez déjà » (16.10) : le titre pose l'objection prix, un exemple étiqueté calcule côté serveur ce que le prospect paie aujourd'hui (abonnements, heures de ressaisie, questions répétées), cumulé année par année en barres, avec ses hypothèses écrites sous le graphique (étiquette « hypothèse » ou source publique datée, exigée par le schéma). Côté navigateur, 1 à 3 curseurs recalculent ; les barres s'animent, les montants jamais. En face : le prix d'entrée Waimia par jetons `{{prix.*}}`, le CTA audit et un lien vers le calculateur ROI. Fond ink par défaut.
+> CostAlreadyPaid · src/sections/cost-already-paid/Component.astro · marketing/stats-sections
+> status : stable · tags : abonnements, calcul, conversion, cout, curseurs, hypotheses, objection-prix, roi
+
+**Props**
+
+| Champ | Type | Req | Default | Contrainte |
+|---|---|---|---|---|
+| `anchor_id` | string | non |  |  |
+| `background` | enum | non |  | paper | paper-2 | paper-3 | ink |
+| `calculator_href` | string | non |  |  |
+| `calculator_label_en` | string | non |  |  |
+| `calculator_label_fr` | string | non |  |  |
+| `cta` | object | non |  |  |
+| `h2_en` | string | oui |  | min:1 |
+| `h2_fr` | string | oui |  | min:1 |
+| `horizon_years` | number | non | 5 | int min:2 max:10 |
+| `inputs` | array | oui |  | min:2 max:5 |
+| `kicker_en` | string | non |  |  |
+| `kicker_fr` | string | non |  |  |
+| `lede_en` | string | non |  |  |
+| `lede_fr` | string | non |  |  |
+| `offer_en` | string | oui |  | min:1 |
+| `offer_fr` | string | oui |  | min:1 |
+| `terms` | array | oui |  | min:1 max:3 |
+
+**Tokens** : `--accent-text` `--font-display` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--hairline-strong` `--header-height` `--ink` `--leading-body` `--leading-h1` `--leading-h3` `--leading-lede` `--muted` `--paper` `--paper-2` `--paper-3` `--radius-pill` `--radius-xs` `--section-base` `--space-1` `--space-10` `--space-14` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-8` `--text-body` `--text-fine` `--text-h2` `--text-numeral-md` `--text-numeral-sm` `--text-small` `--tracking-display`
+
+**Classes scoped** : .cap .cap__actions .cap__amounts .cap__badge .cap__bar .cap__base .cap__calc .cap__chart .cap__field .cap__field-row .cap__fig .cap__grid .cap__h2 .cap__head .cap__hint .cap__hyp-item .cap__hyp-list .cap__hyp-note .cap__hyp-src .cap__hyp-val .cap__in .cap__label .cap__lede .cap__offer .cap__offer-text .cap__out .cap__range .cap__scale .cap__seg--0 .cap__seg--1 .cap__seg--2 .cap__side .cap__side-h .cap__sr .cap__sum .cap__sum-label .cap__sum-line .cap__svg .cap__swatch .cap__tag .cap__term .cap__term--0 .cap__term--1 .cap__term--2 .cap__term-val .cap__terms .cap__total .cap__years
+
+**Dette hardcode** : 8 valeur(s) — 0.25em, 0.2em, 100%, 1px, 2px, 50%, 600px, 960px
+
+**Agent** : Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-14. Couleur : --accent-text --ink --muted. Typographie : --font-display --font-sans. Dette : 8 litteral(s) hardcode(s) (0.25em, 0.2em, 100%).
+
+---
 
 ### `key-metric-grid`
 

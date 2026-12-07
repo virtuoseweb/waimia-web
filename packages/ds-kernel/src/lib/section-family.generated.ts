@@ -31,6 +31,7 @@ export const SECTION_FAMILY: Record<SectionType, string> = {
   'comparison-pricing-callout': 'band',
   'comparison-table': 'table',
   'contact-form': 'form-panel',
+  'cost-already-paid': 'stat-grid',
   'course-catalog-table': 'table',
   'cta-band': 'band',
   'cta-final': 'band',

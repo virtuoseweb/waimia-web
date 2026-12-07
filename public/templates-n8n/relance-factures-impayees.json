@@ -1,0 +1,259 @@
+{
+  "name": "Relance des factures impayées avec brouillon Claude",
+  "nodes": [
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000026",
+      "name": "Lisez-moi",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -200
+      ],
+      "parameters": {
+        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n",
+        "height": 180,
+        "width": 460
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000020",
+      "name": "Chaque lundi à 8 h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 8
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000021",
+      "name": "Lire les factures",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        260,
+        200
+      ],
+      "parameters": {
+        "operation": "read",
+        "documentId": {
+          "__rl": true,
+          "value": "ID_DE_VOTRE_FEUILLE",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Factures",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Votre compte Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000022",
+      "name": "Repérer les retards",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        520,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const out = [];\nfor (const it of $input.all()) {\n  const f = it.json;\n  if (f.statut !== 'à encaisser' || f.litige === 'oui') continue;\n  const retard = Math.floor((Date.now() - new Date(f.echeance).getTime()) / 86400000);\n  const palier = retard >= 30 ? 3 : retard >= 15 ? 2 : retard >= 1 ? 1 : 0;\n  if (palier && palier > Number(f.paliers_envoyes || 0)) out.push({ json: { ...f, retard, palier } });\n}\nreturn out;"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000023",
+      "name": "Claude : rédiger la relance",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        780,
+        200
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 600, system: \"Tu rédiges, pour une PME française, un e-mail de relance de facture impayée. Ton : courtois au palier 1, ferme et factuel au palier 2, dernier rappel avant échange téléphonique au palier 3. N'invente aucun montant, aucune date, aucune pénalité : utilise seulement les données fournies. Pas de menace. Réponds uniquement avec le texte de l'e-mail, sans objet.\", messages: [{ role: 'user', content: 'Palier : ' + $json.palier + '\\nClient : ' + $json.client + '\\nFacture : ' + $json.numero + '\\nMontant : ' + $json.montant + '\\nÉchéance : ' + $json.echeance + '\\nJours de retard : ' + $json.retard }] }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "name": "Votre clé API Anthropic (en-tête x-api-key)"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000024",
+      "name": "Brouillon de relance",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        1040,
+        200
+      ],
+      "parameters": {
+        "resource": "draft",
+        "operation": "create",
+        "subject": "={{ 'Facture ' + $('Repérer les retards').item.json.numero + ' : rappel d\\'échéance' }}",
+        "message": "={{ $json.content[0].text }}",
+        "options": {
+          "sendTo": "={{ $('Repérer les retards').item.json.email }}"
+        }
+      },
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Votre compte Gmail"
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000025",
+      "name": "Noter le palier",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1300,
+        200
+      ],
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "ID_DE_VOTRE_FEUILLE",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Factures",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "numero": "={{ $('Repérer les retards').item.json.numero }}",
+            "paliers_envoyes": "={{ $('Repérer les retards').item.json.palier }}"
+          },
+          "matchingColumns": [
+            "numero"
+          ],
+          "schema": []
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Votre compte Google Sheets"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Chaque lundi à 8 h": {
+      "main": [
+        [
+          {
+            "node": "Lire les factures",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire les factures": {
+      "main": [
+        [
+          {
+            "node": "Repérer les retards",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Repérer les retards": {
+      "main": [
+        [
+          {
+            "node": "Claude : rédiger la relance",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude : rédiger la relance": {
+      "main": [
+        [
+          {
+            "node": "Brouillon de relance",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Brouillon de relance": {
+      "main": [
+        [
+          {
+            "node": "Noter le palier",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [],
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

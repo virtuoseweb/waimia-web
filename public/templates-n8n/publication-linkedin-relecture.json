@@ -1,0 +1,261 @@
+{
+  "name": "Publication LinkedIn avec relecture humaine",
+  "nodes": [
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000085",
+      "name": "Lisez-moi",
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        -200
+      ],
+      "parameters": {
+        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n",
+        "height": 180,
+        "width": 460
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000079",
+      "name": "Chaque lundi à 9 h",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        0,
+        200
+      ],
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1
+              ],
+              "triggerAtHour": 9
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000080",
+      "name": "Lire les idées de posts",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        260,
+        200
+      ],
+      "parameters": {
+        "operation": "read",
+        "documentId": {
+          "__rl": true,
+          "value": "ID_DE_VOTRE_FEUILLE",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Idees",
+          "mode": "name"
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Votre compte Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000081",
+      "name": "Prendre la première idée",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        520,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "const idee = $input.all().map((i) => i.json).find((l) => l.statut === 'idée');\nreturn idee ? [{ json: idee }] : [];"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000082",
+      "name": "Claude : rédiger le post",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        780,
+        200
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "anthropic-version",
+              "value": "2023-06-01"
+            },
+            {
+              "name": "content-type",
+              "value": "application/json"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 700, system: \"Tu rédiges un post LinkedIn en français pour le dirigeant d'une PME, à partir de l'idée et des faits fournis. Phrases courtes, ton direct, première personne, 900 caractères au plus, sans hashtags en rafale ni formule d'accroche toute faite. N'invente aucun chiffre, aucun client, aucun résultat : si un fait manque, écris-le entre crochets pour que l'auteur le complète.\", messages: [{ role: 'user', content: 'Idée : ' + $json.idee + '\\nFaits fournis : ' + ($json.faits ?? '') }] }) }}",
+        "options": {
+          "timeout": 60000
+        }
+      },
+      "credentials": {
+        "httpHeaderAuth": {
+          "name": "Votre clé API Anthropic (en-tête x-api-key)"
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 2,
+      "waitBetweenTries": 5000
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000083",
+      "name": "Enregistrer « à relire »",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.5,
+      "position": [
+        1040,
+        200
+      ],
+      "parameters": {
+        "operation": "update",
+        "documentId": {
+          "__rl": true,
+          "value": "ID_DE_VOTRE_FEUILLE",
+          "mode": "id"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "Idees",
+          "mode": "name"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "id": "={{ $('Prendre la première idée').item.json.id }}",
+            "statut": "à relire",
+            "texte": "={{ $json.content[0].text }}"
+          },
+          "matchingColumns": [
+            "id"
+          ],
+          "schema": []
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Votre compte Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000084",
+      "name": "Prévenir la personne qui relit",
+      "type": "n8n-nodes-base.slack",
+      "typeVersion": 2.3,
+      "position": [
+        1300,
+        200
+      ],
+      "parameters": {
+        "select": "channel",
+        "channelId": {
+          "__rl": true,
+          "value": "#contenu",
+          "mode": "name"
+        },
+        "text": "={{ 'Un post LinkedIn attend votre relecture dans la feuille Idees (ligne ' + $('Prendre la première idée').item.json.id + '). Rien n\\'est publié tant que vous n\\'avez pas changé le statut.' }}",
+        "otherOptions": {}
+      },
+      "credentials": {
+        "slackApi": {
+          "name": "Votre compte Slack"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Chaque lundi à 9 h": {
+      "main": [
+        [
+          {
+            "node": "Lire les idées de posts",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire les idées de posts": {
+      "main": [
+        [
+          {
+            "node": "Prendre la première idée",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prendre la première idée": {
+      "main": [
+        [
+          {
+            "node": "Claude : rédiger le post",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Claude : rédiger le post": {
+      "main": [
+        [
+          {
+            "node": "Enregistrer « à relire »",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enregistrer « à relire »": {
+      "main": [
+        [
+          {
+            "node": "Prévenir la personne qui relit",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "pinData": {},
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "tags": [],
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

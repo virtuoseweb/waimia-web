@@ -1361,7 +1361,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 7,
+      "index": 8,
       "label": "Exemple : le suivi d'interventions dans une entreprise de maintenance",
       "background": "paper"
     },
@@ -1786,7 +1786,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 5,
+      "index": 6,
       "label": "Application métier ou logiciel du marché : comment décider",
       "background": "paper"
     },
@@ -1798,6 +1798,35 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 4,
       "label": "Ce que contient chaque offre",
       "background": "paper"
+    }
+  ],
+  "cost-already-paid": [
+    {
+      "collection": "services",
+      "file": "services/agents-ia/agent-support-client.json",
+      "slug": "agent-support-client",
+      "route": "/services/agent-support-client",
+      "index": 14,
+      "label": "Ce que vous coûtent les mêmes questions, année après année",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/applications-internes.json",
+      "slug": "applications-internes",
+      "route": "/services/applications-internes",
+      "index": 2,
+      "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/automatisations.json",
+      "slug": "automatisations",
+      "route": "/services/automatisations",
+      "index": 11,
+      "label": "Ce que vous coûte la ressaisie, chaque année",
+      "background": "ink"
     }
   ],
   "cta-final": [
@@ -2130,7 +2159,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 16,
+      "index": 17,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "paper"
     },
@@ -2193,7 +2222,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 13,
+      "index": 14,
       "label": "Classez vos tâches avant de choisir le premier cas",
       "background": "paper"
     },
@@ -3011,7 +3040,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 9,
+      "index": 10,
       "label": "Ne faites pas développer d'application si",
       "background": "paper"
     },
@@ -3508,7 +3537,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 3,
+      "index": 4,
       "label": "Définition",
       "background": "paper"
     },
@@ -4032,7 +4061,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 8,
+      "index": 9,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -9851,8 +9880,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 4,
-      "label": "#4",
+      "index": 5,
+      "label": "#5",
       "background": "paper-2"
     },
     {
@@ -9860,8 +9889,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 6,
-      "label": "#6",
+      "index": 7,
+      "label": "#7",
       "background": "paper-2"
     },
     {
@@ -12661,8 +12690,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 15,
-      "label": "#15",
+      "index": 16,
+      "label": "#16",
       "variant": "media"
     },
     {
@@ -12706,8 +12735,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 10,
-      "label": "#10",
+      "index": 11,
+      "label": "#11",
       "variant": "media"
     },
     {
@@ -12751,8 +12780,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 12,
-      "label": "#12",
+      "index": 13,
+      "label": "#13",
       "variant": "media"
     },
     {
@@ -14184,7 +14213,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 17,
+      "index": 18,
       "label": "Chatbot et agent de service client : vos questions",
       "background": "paper-2"
     },
@@ -14229,7 +14258,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 11,
+      "index": 12,
       "label": "Application métier sur mesure : vos questions",
       "background": "paper-2"
     },
@@ -14274,7 +14303,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 14,
+      "index": 15,
       "label": "Automatisation des processus : vos questions",
       "background": "paper-2"
     },
@@ -16235,7 +16264,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 18,
+      "index": 19,
       "label": "Combien de demandes identiques recevez-vous chaque semaine ?",
       "background": "ink"
     },
@@ -16280,7 +16309,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 12,
+      "index": 13,
       "label": "Quel tableur fait office de logiciel chez vous ?",
       "background": "ink"
     },
@@ -16325,7 +16354,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 15,
+      "index": 16,
       "label": "Quel process vous coûte le plus d'heures chaque semaine ?",
       "background": "ink"
     },
@@ -20068,7 +20097,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 14,
+      "index": 15,
       "label": "Prix d'un chatbot de service client",
       "background": "paper"
     },
@@ -20158,7 +20187,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 11,
+      "index": 12,
       "label": "Combien coûte l'automatisation d'un processus",
       "background": "paper"
     },
@@ -21480,7 +21509,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 2,
+      "index": 3,
       "label": "En bref",
       "background": "paper"
     },
