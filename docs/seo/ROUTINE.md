@@ -12,7 +12,7 @@ Ce document est exécuté chaque jour par une session Claude planifiée, sans Si
 
 - **Les mesures** (Search Console, indexation, flux, concurrents) viennent de la collecte par API, commitée dans le repo sous `docs/seo/data/`. Tu n'ouvres ni Search Console, ni Bing Webmaster Tools, ni aucune console dans un navigateur.
 - **La recherche en ligne fait partie du travail.** Avant d'écrire, tu cherches la requête et tu lis réellement les pages qui se classent, celles des concurrents et les sources primaires, avec les outils de recherche et de lecture web de la session (section 5.1). Une page écrite sans cette lecture n'est pas livrable.
-- Le navigateur de Simon ne sert qu'à Brave Search, qui n'a pas d'API, et seulement dans la tâche planifiée dédiée (section 12), pas dans cette session.
+- Le navigateur de Simon ne sert qu'à deux tâches planifiées du dimanche soir, jamais à cette session : la soumission à Brave Search, qui n'a pas d'API (section 12), et la lecture du tableau de bord Umami Cloud, dont l'offre gratuite n'a pas d'API (section 15).
 
 ## Qui fait quoi, et quand
 
@@ -22,7 +22,8 @@ Ce document est exécuté chaque jour par une session Claude planifiée, sans Si
 | Soumission à Google (sitemap, Indexing API) et à Bing et partenaires (IndexNow) | Dans la collecte | Le même workflow (API) |
 | File Brave de la collecte (`latest.json > brave.toSubmit`) | Dans la collecte | Le même workflow (`brave-queue.mjs`, ne soumet rien) |
 | Recherche en ligne, créations (et révisions le lundi), push sur `main`, calendrier, brouillon LinkedIn, journal, compte rendu | Tous les jours, 7 h 42 à Paris | Session Claude quotidienne (ce runbook ; sections 1 à 11 le lundi, version de production les autres jours). Texte de la tâche : `docs/seo/prompts/routine-quotidienne.md` |
-| Soumission à Brave Search, file calculée par la tâche elle-même | Lundi matin (8 h 21 à Paris) | Tâche planifiée « Soumission Brave hebdomadaire Waimia », dans le navigateur de Simon, ordinateur allumé (section 12). Texte de la tâche : `docs/seo/prompts/brave.md` |
+| Relevé d'audience Umami (segment « Visiteurs réels »), écrit dans `docs/seo/data/umami/` | Dimanche soir (21 h 13 à Paris) | Tâche planifiée « Lecture Umami hebdomadaire Waimia », dans le navigateur de Simon, ordinateur allumé (section 15). Texte de la tâche : `docs/seo/prompts/umami.md` |
+| Soumission à Brave Search, file calculée par la tâche elle-même | Dimanche soir (21 h 37 à Paris) | Tâche planifiée « Soumission Brave hebdomadaire Waimia », dans le navigateur de Simon, ordinateur allumé (section 12). Texte de la tâche : `docs/seo/prompts/brave.md` |
 | Bilan mensuel | Premier lundi du mois | La session du lundi, en plus du reste (section 13) |
 | Relevé des liens entrants : domaines référents, ancres de spam, actions manuelles | Premier lundi du mois | Simon dans Search Console (l'API ne l'expose pas) ; la session reporte son relevé dans le bilan (section 13, point 5) |
 | Déploiement : push sur `main` (un par exécution, un seul build), contrôle de la CI et de la production, revert si régression | Tous les jours, en fin de session | Session Claude quotidienne (section 8) |
@@ -71,7 +72,7 @@ Ce qu'il faut savoir sur le point 3, sans l'enjoliver :
 
 Conséquences pour toi :
 
-- **Tu n'as rien à soumettre toi-même**, à aucun moteur. Après le push sur `main` et le déploiement, les pages créées ou modifiées partent à la collecte suivante, par IndexNow et par l'Indexing API, et la tâche Brave du lundi suivant les trouve dans le sitemap. Ne lance ni `indexing-api.mjs`, ni `indexnow.mjs`, ne relance pas le workflow hors du cas de la section 10, n'ouvre pas le formulaire de Brave. (`brave-queue.mjs --from-sitemap` ne soumet rien et n'écrit rien : tu peux le lancer pour reporter la file dans ton compte rendu.)
+- **Tu n'as rien à soumettre toi-même**, à aucun moteur. Après le push sur `main` et le déploiement, les pages créées ou modifiées partent à la collecte suivante, par IndexNow et par l'Indexing API, et la tâche Brave du dimanche soir suivant les trouve dans le sitemap. Ne lance ni `indexing-api.mjs`, ni `indexnow.mjs`, ne relance pas le workflow hors du cas de la section 10, n'ouvre pas le formulaire de Brave. (`brave-queue.mjs --from-sitemap` ne soumet rien et n'écrit rien : tu peux le lancer pour reporter la file dans ton compte rendu.)
 - Une page modifiée n'est repérée, par la collecte comme par la tâche Brave, que si son `lastmod` change dans le sitemap, donc si `updatedAt` a été mis à jour dans son fichier de contenu (section 5.5). C'est une raison de plus de le faire à chaque révision de fond, et seulement dans ce cas.
 - Une notification acceptée ne prouve pas l'indexation. La seule mesure reste `indexation` dans `latest.json` (inspection d'URL). N'écris jamais « indexée » parce qu'une URL figure dans `indexingApi.submittedPaths`.
 - Une page non indexée se traite toujours par la section 4.1, règle 3 (enrichir, mailler, fusionner ou rediriger, ou corriger un bug), pas par une nouvelle soumission.
@@ -98,6 +99,7 @@ Si un commit « SEO AAAA-MM-JJ » du jour est déjà sur `origin/main` (`git log
 3. `docs/seo/calendrier-editorial.json` : les entrées de ta semaine, celles en retard, celles à juger (section 4.5).
 4. `docs/seo/keywords.json` : mots-clés suivis, page cible, grappe, priorité.
 5. Au besoin, les fichiers détaillés de la dernière collecte (voir le tableau ci-dessus).
+6. `docs/seo/data/umami/latest.json`, le relevé d'audience Umami du dimanche soir, et son statut (section 15). Tous les jours, même hors du lundi : son statut décide d'une alerte en tête du compte rendu.
 
 Contrôles avant d'aller plus loin :
 
@@ -399,7 +401,7 @@ Preuve visuelle (GF-1) pour toute page créée ou dont la structure a changé : 
 
 Décision de Simon du 11 novembre 2026 : la routine déploie elle-même, sans PR. `main` sert la production et Vercel ne construit que `main`. Les gates locaux de la section 7 sont la barrière d'avant ; la CI qui tourne ensuite sur `main` est un contrôle d'après, que tu surveilles et dont tu défais l'échec.
 
-0. Tu ne soumets aucune URL aux moteurs. Une fois le push fait et la production déployée, la collecte suivante envoie les pages créées ou modifiées à IndexNow et à l'Indexing API (section 0), et la tâche Brave du lundi suivant les prend dans le sitemap (section 12).
+0. Tu ne soumets aucune URL aux moteurs. Une fois le push fait et la production déployée, la collecte suivante envoie les pages créées ou modifiées à IndexNow et à l'Indexing API (section 0), et la tâche Brave du dimanche soir suivant les prend dans le sitemap (section 12).
 1. Restaure le board régénéré par le hook de commit : `git checkout docs/state/00-BOARD.md` avant chaque commit. Ne le commite jamais.
 2. Ajoute les fichiers un par un (`git add <chemin>`), jamais `git add -A`.
 3. **Commit 1, le contenu** (en français, message « SEO AAAA-MM-JJ : <actions> ») : pages, illustrations, `internal-mesh.ts`, `keywords.json`, redirections et dépublications éventuelles, avec le calendrier, le journal et le brouillon `docs/seo/posts/AAAA-MM-JJ.md` (sections 4.5, 9 et 5.7). Les entrées livrées y restent « en cours ». Le corps du message dit, par action, l'entrée du calendrier et la donnée qui la motive, la recherche lue (liens et dates) et les sources primaires.
@@ -462,6 +464,8 @@ Court, en français, sans jargon inutile. Du mardi au dimanche, seuls les blocs 
 4. **État du calendrier** : ce qui a été livré cette semaine ; ce qui est prévu la semaine suivante ; les entrées ajoutées, avec la donnée qui les justifie ; les entrées abandonnées ou replanifiées, et pourquoi ; le nombre de semaines d'avance (`check-calendar.mjs`). Si aucune création n'a été livrée, la raison (section 4.4) vient ici, en première ligne.
 5. **Décisions prises et gestes qui te restent** : d'abord les décisions que la session a tranchées seule (une ligne chacune : la décision, la donnée, comment la défaire) : idée reformulée ou abandonnée, fusion, redirection ou dépublication, page non indexée traitée, flux remplacé, silo ou section de repli, panne de collecte ; ensuite, sans attendre de réponse, les gestes que seul Simon peut faire de ses mains : page à « demander l'indexation » dans Search Console, volumes Semrush, relevé des liens entrants, erreur de l'Indexing API qui demande son compte (compte de service non propriétaire, API non activée), publication du post LinkedIn.
 
+**Alerte Umami, tous les jours.** Avant le bloc 1 (ou le bloc 3 du mardi au dimanche), lis `docs/seo/data/umami/latest.json` et applique la règle de la section 15, « Alerte ». Si elle déclenche, sa ligne est la **première ligne** du compte rendu, et elle se répète chaque jour tant que le statut ne revient pas à `ok`. Le lundi, le bloc 1 donne en plus les chiffres Umami de la semaine (section 15, « Lecture »).
+
 N'écris jamais « validé » ou « terminé » sans la sortie de commande correspondante.
 
 ## 12. Brave Search
@@ -482,7 +486,7 @@ Une soumission acceptée ne garantit ni exploration ni indexation, et la routine
 
 | Acteur | Rôle |
 | --- | --- |
-| Tâche planifiée « Soumission Brave hebdomadaire Waimia » (lundi, 8 h 21 à Paris) | Calcule sa file elle-même, puis la soumet au formulaire par le navigateur de Simon. Elle exige son ordinateur allumé. C'est une décision de Simon : c'est le seul usage de son navigateur dans toute la routine. Texte de la tâche : `docs/seo/prompts/brave.md`. |
+| Tâche planifiée « Soumission Brave hebdomadaire Waimia » (dimanche, 21 h 37 à Paris, depuis le 6 décembre 2026 : Simon est plus souvent devant son ordinateur le dimanche soir que le lundi matin) | Calcule sa file elle-même, puis la soumet au formulaire par le navigateur de Simon. Elle exige son ordinateur allumé. C'est une décision de Simon : avec la lecture Umami (section 15), c'est le seul usage de son navigateur dans toute la routine. Texte de la tâche : `docs/seo/prompts/brave.md`. |
 | Collecte (`scripts/seo-routine/brave-queue.mjs`, dans `run.mjs`) | Calcule en plus la file des URL nouvelles ou dont le `lastmod` a changé depuis la collecte précédente, et l'écrit dans `latest.json > brave.toSubmit`. Ne soumet rien. La tâche l'ajoute à sa file quand elle existe ; elle n'en a pas besoin. |
 | Session hebdomadaire de contenu (ce runbook) | Ne soumet rien, n'ouvre pas le formulaire. Reporte dans son compte rendu la taille de la file du moment (section 11). |
 
@@ -595,3 +599,32 @@ Depuis le 24 octobre 2026, un billet qui répond à un événement précis est u
 - `scripts/seo-routine/gsc-news.mjs` (étape `gsc-news` de la routine) relève sur 28 jours, contre les 28 précédents, les impressions et clics de `discover`, `googleNews` et `news`, par page. « Aucune donnée » est un résultat normal tant que Google ne montre pas le site : ne pas le lire comme une panne.
 - L'apparence **« À la une »** (Top stories) n'a pas de valeur dans l'API. Elle se suit à la main dans l'interface Search Console, filtre « Apparence dans les résultats de recherche » quand la propriété le propose. Ne pas inventer de chiffre à partir de l'API.
 - Lecture : une actualité qui n'a aucune impression au bout de sept jours n'est pas un échec de la technique (les trois rapports ne se remplissent que si Google la montre) ; regarder d'abord si la page est indexée (`gsc-index`), puis la position sur la requête de l'événement.
+
+## 15. Umami : audience lue dans le tableau de bord
+
+Umami Cloud (offre gratuite, sans cookie) mesure l'audience de waimia.com depuis le 10 novembre 2026 : visiteurs, pages, référents, et les événements posés par `src/layouts/Base.astro` (`cta_audit`, `cta_ressource`, `contact_submitted`, `lecture_25` à `lecture_90`). L'offre gratuite n'a pas d'API. Décision de Simon du 6 décembre 2026 : garder Umami Cloud tel quel et lire son tableau de bord une fois par semaine, dans son Chrome où il est connecté, plutôt qu'auto-héberger Umami. Le passage à une instance auto-hébergée (Vercel et Neon, avec API) reste possible le jour où il faudra suivre plusieurs sites ou garder plus de 6 mois d'historique.
+
+**Qui fait quoi.**
+
+| Acteur | Rôle |
+| --- | --- |
+| Tâche planifiée « Lecture Umami hebdomadaire Waimia » (dimanche, 21 h 13 à Paris) | Ouvre deux pages du tableau de bord (vue d'ensemble et événements, 7 derniers jours, segment « Visiteurs réels (hors Singapour et Chine) »), en relève le texte, écrit `docs/seo/data/umami/latest.json` et `docs/seo/data/umami/AAAA-MM-JJ.json`, puis pousse ces seuls fichiers sur `main` (sous `docs/`, aucun redéploiement). Ne saisit jamais d'identifiant, ne lit ni cookie ni jeton, n'appelle aucune adresse d'Umami hors du navigateur. Texte : `docs/seo/prompts/umami.md`. |
+| Session quotidienne (ce runbook) | Lit `latest.json` chaque jour pour l'alerte ; le lundi, en tire les chiffres de la semaine. N'ouvre jamais Umami. |
+| Simon | Se reconnecte à Umami Cloud dans Chrome quand l'alerte le demande. |
+
+**Statuts.** `ok` (lu, segment appliqué) ; `segment_absent` (lu, mais robots compris : chiffres à ne pas comparer aux semaines `ok`) ; `reconnexion_requise` (page de connexion ou session expirée) ; `navigateur_injoignable` (Mac éteint ou en veille, Chrome fermé, extension déconnectée) ; `erreur` (page ouverte, chiffres illisibles : interface changée). Hors `ok` et `segment_absent`, les chiffres valent `null`.
+
+**Alerte.** La tâche du dimanche envoie elle-même une notification à Simon quand elle ne peut pas lire. La session reprend l'alerte dans son compte rendu, en première ligne, tous les jours jusqu'au retour à `ok` :
+
+| Ce que tu lis | Première ligne du compte rendu |
+| --- | --- |
+| `status: "reconnexion_requise"` | « ACTION SIMON : reconnecte-toi à Umami Cloud dans Chrome (https://cloud.umami.is, compte contact@virtuoseweb.fr), puis relance la tâche « Lecture Umami hebdomadaire Waimia ». Dernière lecture réussie : <date du dernier fichier `ok`>. » |
+| `status: "navigateur_injoignable"` | « ACTION SIMON : la lecture Umami du dimanche n'a pas trouvé Chrome. Laisse ton Mac allumé avec Chrome ouvert le dimanche soir, ou relance la tâche « Lecture Umami hebdomadaire Waimia ». » |
+| `status: "erreur"` | « Lecture Umami en échec : <`note`>. La tâche est à revoir (`docs/seo/prompts/umami.md`). » |
+| `latest.json` absent, ou `readAt` de plus de 8 jours | « ACTION SIMON : aucune lecture Umami depuis <date de `readAt`, ou « jamais »>. La tâche du dimanche n'est pas partie ou n'a pas pu écrire : vérifie qu'elle est active et que ton Mac est allumé le dimanche soir. » |
+| Deux dimanches de suite sans `ok` | Ajoute à la ligne : « Deuxième semaine sans mesure d'audience. » |
+
+L'alerte ne bloque rien : la production de contenu continue. Tu ne relances pas la tâche toi-même et tu n'ouvres jamais Umami.
+
+**Lecture, le lundi.** Dans le bloc 1 du compte rendu : visiteurs, visites, pages vues, taux de rebond et durée de visite de la semaine, comparés au fichier daté précédent quand les deux sont `ok` (variation calculée par toi, pas relevée sur la page) ; les 3 premières pages et les 3 premiers référents ; les événements par nom. `contact_submitted` supérieur à 0 vient en tête du bloc : « X demande(s) de contact cette semaine ». Rapproche les pages vues des clics Search Console de la même semaine sans les additionner : ce sont deux mesures différentes. Ne compare jamais une semaine `segment_absent` à une semaine `ok`.
+
