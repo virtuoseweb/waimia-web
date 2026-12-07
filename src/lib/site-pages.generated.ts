@@ -8824,6 +8824,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#7",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
         "background": "paper"
       },
       {
@@ -8833,7 +8838,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#10",
         "background": "paper"
       },
       {
@@ -8843,7 +8848,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#12",
         "background": "paper"
       },
       {
@@ -9182,7 +9187,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/ressources/guides/claude-in-chrome-entreprise",
-    "title": "Claude in Chrome en entreprise : installer, régler, encadrer l'extension",
+    "title": "Claude in Chrome : installer l'extension, usages et sécurité en entreprise",
     "group": "ressources",
     "collection": "guides",
     "file": "guides/claude-in-chrome-entreprise.json",
@@ -9190,7 +9195,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Extension Claude in Chrome en entreprise : installer, régler, encadrer",
+        "label": "Claude in Chrome : installer l'extension, usages et sécurité en entreprise",
         "background": "paper"
       },
       {
@@ -9236,6 +9241,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
         "type": "tech-when-dual",
         "label": "Que confier à Claude in Chrome, et que garder hors du navigateur ?",
         "background": "paper"
@@ -9247,7 +9257,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#12",
         "background": "paper"
       },
       {
