@@ -31,7 +31,7 @@ const isFr = lang === 'fr';
     <div class="svc-cat-list reveal-stagger">
       {data.services.map((svc) => (
         <a class="svc-row reveal" href={svc.href}>
-          <span class="svc-num">§ {svc.num}</span>
+          <span class="svc-num">{svc.num}</span>
           <div class="svc-body">
             <div class="svc-title">
               <Bi fr={svc.title_fr} en={svc.title_en} />

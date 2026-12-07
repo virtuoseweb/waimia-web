@@ -146,7 +146,7 @@ export function essayLeadSlug(data: Pick<EssayData, 'lead_magnet' | 'category'>)
 
 /** Kicker éditorial « § Blog · <libellé du silo> ». */
 function essayKicker(data: EssayData): string {
-  return `§ ${data.type === 'actualite' ? 'Actualité' : 'Blog'} · ${siloLabel(data.category)}`;
+  return `${data.type === 'actualite' ? 'Actualité' : 'Blog'} · ${siloLabel(data.category)}`;
 }
 
 /**

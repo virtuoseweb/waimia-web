@@ -30,9 +30,9 @@ const capacities = data.minimap.map((c) => ({
   items: isFr ? c.items_fr : c.items_en,
 }));
 const kpis = data.kpis.map((k) => ({ num: k.num, cap: isFr ? k.cap_fr : k.cap_en }));
-const serviceLabel = kicker || (isFr ? '§ 01 · Service' : '§ 01 · Service');
-const scopeLabel = isFr ? '§ 02 · Périmètre' : '§ 02 · Scope';
-const resultsLabel = isFr ? '§ 03 · Résultats' : '§ 03 · Results';
+const serviceLabel = kicker || (isFr ? '01 · Service' : '01 · Service');
+const scopeLabel = isFr ? '02 · Périmètre' : '02 · Scope';
+const resultsLabel = isFr ? '03 · Résultats' : '03 · Results';
 const scopeAria = isFr ? 'Périmètre opérationnel · 6 territoires' : 'Operational scope · 6 territories';
 ---
 <section class="z5" data-bg={isInk ? 'ink' : undefined}>

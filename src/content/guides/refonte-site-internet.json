@@ -8,7 +8,7 @@
   "description_en": "Website redesign: when to start, the seven steps, 301 redirects to keep your search rankings, what it costs, in-house or with an agency.",
   "slug": "refonte-site-internet",
   "publishedAt": "2026-10-14T00:00:00.000Z",
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
   "category": "web",
   "tags": [
     "refonte",
@@ -23,6 +23,31 @@
       "name": "Google Search Central, « Migrations de sites », lue le 23 novembre 2026",
       "url": "https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes?hl=fr",
       "type": "enterprise"
+    },
+    {
+      "name": "Wix, créer un site avec l'IA (AI website builder), lue le 6 décembre 2026",
+      "url": "https://www.wix.com/ai-website-builder",
+      "type": "enterprise"
+    },
+    {
+      "name": "Webflow, AI site builder, lue le 6 décembre 2026",
+      "url": "https://webflow.com/ai-site-builder",
+      "type": "enterprise"
+    },
+    {
+      "name": "Webflow, plans et tarifs, lus le 6 décembre 2026",
+      "url": "https://webflow.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Framer, plans et tarifs, lus le 6 décembre 2026",
+      "url": "https://www.framer.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Framer, Framer AI, lue le 6 décembre 2026",
+      "url": "https://www.framer.com/ai/",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -32,6 +57,10 @@
     {
       "q": "Combien coûte une refonte de site internet ?",
       "a": "Chez Waimia, le prix est fixe et suit la taille de votre structure, sans devis : la refonte d'un site de PME d'environ 20 pages, redirections et migration de contenu comprises, coûte {{prix.web.pme.site}} € HT. Ailleurs, le prix suit le nombre de gabarits, les contenus à reprendre, les intégrations et la table de redirections, bien plus que le graphisme."
+    },
+    {
+      "q": "Combien coûte un site internet ?",
+      "a": "Chez Waimia, de {{prix.web.solo.site}} € HT pour une vitrine de 5 pages à {{prix.web.pme.site}} € HT pour environ 20 pages, à prix fixe et sans devis ; un site de 6 à 12 pages coûte {{prix.web.tpe.site}} € HT. Domaine, textes, photos et abonnements d'outils s'ajoutent. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.solo}} € HT par mois."
     },
     {
       "q": "Comment choisir une agence de refonte de site web ?",
@@ -56,12 +85,20 @@
     {
       "q": "Faut-il prévenir Google d'un changement de nom de domaine ?",
       "a": "Oui. Pour un changement de domaine ou de sous-domaine, Google demande un changement d'adresse dans Search Console, en plus des redirections 301 de toutes les pages. Un passage de HTTP à HTTPS n'en demande pas. Google conseille aussi de ne pas changer de domaine, de plateforme et de mise en page en même temps."
+    },
+    {
+      "q": "Quelle IA pour créer un site internet ?",
+      "a": "Un constructeur de site à IA intégrée comme Wix, Webflow ou Framer : il génère pages, textes et mise en page à partir d'une description, et il héberge le site. Comptez de 10 $ à 30 $ par mois chez Framer et de 15 $ à 25 $ chez Webflow, en facturation annuelle, hors taxes. Le résultat est un premier jet : relisez-le, et gardez votre table de redirections."
     }
   ],
   "faq_en": [
     {
       "q": "How much does a website redesign cost?",
       "a": "At Waimia, the price is fixed and follows the size of your business, with no quote: redesigning an SME site of about 20 pages, redirects and content migration included, costs €{{prix.web.pme.site.en}} excl. VAT. Elsewhere, the price follows the number of templates, the content to carry over, the integrations and the redirect table, far more than the design."
+    },
+    {
+      "q": "How much does a website cost?",
+      "a": "At Waimia, from €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase to €{{prix.web.pme.site.en}} excl. VAT for about 20 pages, at a fixed price with no quote; a site of 6 to 12 pages costs €{{prix.web.tpe.site.en}} excl. VAT. Domain, copy, photos and tool subscriptions come on top. With no up-front payment, the subscription website starts at €{{prix.web.waas.solo.en}} excl. VAT a month."
     },
     {
       "q": "How do you choose a website redesign agency?",
@@ -86,6 +123,10 @@
     {
       "q": "Do you need to tell Google about a domain name change?",
       "a": "Yes. For a domain or subdomain change, Google asks you to submit a change of address in Search Console, on top of 301 redirects for every page. It is not needed for a move from HTTP to HTTPS. Google also advises against changing domain, platform and layout at the same time."
+    },
+    {
+      "q": "Which AI to use to build a website?",
+      "a": "A website builder with built-in AI such as Wix, Webflow or Framer: it generates pages, copy and layout from a description, and hosts the site. Budget $10 to $30 a month on Framer and $15 to $25 on Webflow, billed yearly, before tax. The result is a first pass: read it again, and keep your redirect table."
     }
   ],
   "sections": [
@@ -140,7 +181,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "14 octobre 2026",
-      "updatedDate": "23 novembre 2026"
+      "updatedDate": "7 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -452,15 +493,27 @@
     },
     {
       "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Combien coûte un site internet ?</h2>\n<p>Chez Waimia, un site internet coûte {{prix.web.solo.site}} € HT pour une vitrine de 5 pages, {{prix.web.tpe.site}} € HT pour 6 à 12 pages et {{prix.web.pme.site}} € HT pour environ 20 pages, à prix fixe et sans devis. Le prix suit le nombre de pages, les contenus repris et les outils reliés, bien plus que le graphisme.</p>\n<p>Ces prix couvrent la mise en place. Le nom de domaine, les textes, les photos et les abonnements des outils restent à votre charge. Sans mise de départ, le <a href=\"/tarifs/marketing-digital\">site par abonnement</a> démarre à {{prix.web.waas.solo}} € HT par mois, hébergement, maintenance et petites modifications compris, avec un engagement de 24 mois.</p>\n<p>Méfiez-vous d'un prix annoncé sans le nombre de pages ni ce qui est repris de l'ancien site : c'est de là que viennent les écarts entre devis. La grille complète, boutiques comprises, est sur la page <a href=\"/tarifs/marketing-digital\">tarifs</a>.</p>",
+      "html_en": "<h2>How much does a website cost?</h2>\n<p>At Waimia, a website costs €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase, €{{prix.web.tpe.site.en}} excl. VAT for 6 to 12 pages and €{{prix.web.pme.site.en}} excl. VAT for about 20 pages, at a fixed price with no quote. The price follows the number of pages, the content carried over and the tools connected, far more than the design.</p>\n<p>These prices cover the set-up. The domain name, the copy, the photos and the tool subscriptions stay on your side. With no up-front payment, the <a href=\"/tarifs/marketing-digital\">subscription website</a> starts at €{{prix.web.waas.solo.en}} excl. VAT a month, hosting, maintenance and small changes included, with a 24-month commitment.</p>\n<p>Be wary of a price quoted without the number of pages or what is carried over from the old site: that is where quotes diverge. The full grid, shops included, is on the <a href=\"/tarifs/marketing-digital\">pricing</a> page.</p>"
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Ce qui fait varier le coût d'une refonte</h2>\n<p>Le prix dépend moins du graphisme que du volume à reprendre. Quatre postes le font bouger.</p>\n<ul><li>Les gabarits : une page de service, un article et une fiche produit sont autant de modèles à concevoir.</li><li>Les contenus : repris tels quels, réécrits, ou migrés d'une autre plateforme avec leurs images et leurs PDF.</li><li>Les intégrations : formulaires reliés à un CRM, paiement, catalogue, espace client.</li><li>Les redirections : la table grossit avec le nombre de pages et de fiches produits.</li></ul>\n<p>Chez Waimia, la refonte suit la grille par taille, à prix fixe et sans devis : pour une PME, environ 20 pages avec redirections des anciennes URL et migration de contenu coûtent {{prix.web.pme.site}} € HT. Une structure plus petite relève de la grille de sa taille, avec un site dès {{prix.web.solo.site}} € HT ; le cadrage dit ce que la refonte comprend. Le détail est sur la page <a href=\"/services/site-web-ia\">création et refonte de site</a>. Cherchez dans tout devis une ligne « redirections » : sans elle, le chiffrage est incomplet.</p>\n<p>Après la mise en ligne, l'entretien est facultatif et sans engagement : Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois, Boutique et TPE à {{prix.web.maintenance.boutique}} €, Sérénité à {{prix.web.maintenance.serenite}} € avec deux heures d'intervention incluses par mois. Le détail est sur la page <a href=\"/tarifs/marketing-digital\">tarifs</a>.</p>",
-      "html_en": "<h2>What makes the cost of a redesign vary</h2>\n<p>The price of a redesign depends less on the design than on the volume to carry over. Four items make it vary.</p>\n<ul><li>The number of templates: a service page, an article and a product page are each a model to design.</li><li>Carrying over the content: copied as is, rewritten, or migrated from another platform with its images and PDFs.</li><li>The integrations: forms connected to a CRM, payment, catalogue, customer area.</li><li>The redirect table: it grows with the number of pages and product pages.</li></ul>\n<p>At Waimia, a redesign follows the grid by size, at a fixed price with no quote: for an SME, about 20 pages with old-URL redirects and content migration cost €{{prix.web.pme.site.en}} excl. VAT. A smaller business falls under the grid for its size, with a site from €{{prix.web.solo.site.en}} excl. VAT; the scoping call says what the redesign includes. Details are on the <a href=\"/services/site-web-ia\">website creation and redesign</a> page. Look for a \"redirects\" line in any quote: without it, the pricing is incomplete.</p>\n<p>After go-live, maintenance is optional, with no commitment: Essential at €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, Shop and small business at €{{prix.web.maintenance.boutique.en}}, Peace of mind at €{{prix.web.maintenance.serenite.en}} with two hours of work included each month. Details are on the <a href=\"/tarifs/marketing-digital\">pricing</a> page.</p>"
+      "html_fr": "<h2>Ce qui fait varier le coût d'une refonte</h2>\n<p>Le prix dépend moins du graphisme que du volume à reprendre. Quatre postes le font bouger.</p>\n<ul><li>Les gabarits : une page de service, un article et une fiche produit sont autant de modèles à concevoir.</li><li>Les contenus : repris tels quels, réécrits, ou migrés d'une autre plateforme avec leurs images et leurs PDF.</li><li>Les intégrations : formulaires reliés à un CRM, paiement, catalogue, espace client.</li><li>Les redirections : la table grossit avec le nombre de pages et de fiches produits.</li></ul>\n<p>Chez Waimia, la refonte suit la grille par taille, à prix fixe et sans devis : pour une PME, environ 20 pages avec redirections des anciennes URL et migration de contenu coûtent {{prix.web.pme.site}} € HT. Le cadrage dit ce que la refonte comprend. Le détail est sur la page <a href=\"/services/site-web-ia\">création et refonte de site</a>. Cherchez dans tout devis une ligne « redirections » : sans elle, le chiffrage est incomplet.</p>\n<p>Après la mise en ligne, l'entretien est facultatif et sans engagement : Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois, Boutique et TPE à {{prix.web.maintenance.boutique}} €, Sérénité à {{prix.web.maintenance.serenite}} € avec deux heures d'intervention incluses par mois. Le détail est sur la page <a href=\"/tarifs/marketing-digital\">tarifs</a>.</p>",
+      "html_en": "<h2>What makes the cost of a redesign vary</h2>\n<p>The price of a redesign depends less on the design than on the volume to carry over. Four items make it vary.</p>\n<ul><li>The number of templates: a service page, an article and a product page are each a model to design.</li><li>Carrying over the content: copied as is, rewritten, or migrated from another platform with its images and PDFs.</li><li>The integrations: forms connected to a CRM, payment, catalogue, customer area.</li><li>The redirect table: it grows with the number of pages and product pages.</li></ul>\n<p>At Waimia, a redesign follows the grid by size, at a fixed price with no quote: for an SME, about 20 pages with old-URL redirects and content migration cost €{{prix.web.pme.site.en}} excl. VAT. The scoping call says what the redesign includes. Details are on the <a href=\"/services/site-web-ia\">website creation and redesign</a> page. Look for a \"redirects\" line in any quote: without it, the pricing is incomplete.</p>\n<p>After go-live, maintenance is optional, with no commitment: Essential at €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, Shop and small business at €{{prix.web.maintenance.boutique.en}}, Peace of mind at €{{prix.web.maintenance.serenite.en}} with two hours of work included each month. Details are on the <a href=\"/tarifs/marketing-digital\">pricing</a> page.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "html_fr": "<h2>Refonte en interne ou avec une agence</h2>\n<p>La refonte en interne tient quand le site compte peu de pages, tourne sur une plateforme que votre équipe sait déjà éditer et ne porte aucun trafic de recherche à protéger. Une personne avec du temps suffit alors.</p>\n<p>Dès que le site reçoit des visites par Google, la difficulté change de nature. Écrire une table de redirections, tester chaque URL sur une adresse à part et lire Search Console après la bascule sont des gestes de métier, qui s'apprennent sinon sur votre trafic. Je recommande de confier au moins ce volet à quelqu'un qui l'a déjà fait.</p>\n<p>Le partage que je conseille entre les deux : votre équipe écrit et valide les contenus, parce que personne d'autre ne connaît vos clients, et le prestataire reprend la structure, les redirections et la recette. Les textes restent le goulot d'étranglement, et aucune agence ne les écrit à votre place sans votre temps. Pour chiffrer le volet que vous confiez, la grille de prix est sur la page <a href=\"/services/site-web-ia\">création et refonte de site</a>.</p>",
       "html_en": "<h2>Redesign in-house or with an agency</h2>\n<p>An in-house redesign works when the site has few pages, runs on a platform your team already knows how to edit, and carries no search traffic to protect. One person with time is then enough.</p>\n<p>As soon as the site gets visits from Google, the difficulty changes in kind. Writing a redirect table, testing every URL on a separate address and reading Search Console after go-live are trade skills, which otherwise get learned on your traffic. I recommend handing over at least that part to someone who has done it before.</p>\n<p>The split I advise between the two: your team writes and approves the content, because nobody else knows your customers, and the contractor handles the structure, the redirects and the acceptance testing. The text remains the bottleneck, and no agency writes it for you without your time. To price the part you hand over, the price grid is on the <a href=\"/services/site-web-ia\">website creation and redesign</a> page.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Quelle IA pour créer un site internet ?</h2>\n<p>Pour un site de PME, prenez un constructeur à IA intégrée (Wix, Webflow ou Framer) plutôt qu'un assistant de conversation seul. À partir d'une description, il génère les pages, les textes et la mise en page, et il héberge le site. Webflow et Framer parlent eux-mêmes d'un brouillon ou d'un premier jet : prévoyez de tout relire.</p>\n<p>Les trois fonctionnent de la même façon : vous décrivez l'activité, l'IA propose le plan du site, puis vous modifiez à la main. Chez <a href=\"https://www.wix.com/ai-website-builder\" rel=\"noopener noreferrer\" target=\"_blank\">Wix</a>, brancher un domaine à vous ou encaisser en ligne demande un plan Premium. Chez <a href=\"https://webflow.com/ai-site-builder\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a>, un domaine à vous demande un plan payant, et le plan gratuit se limite à 2 pages statiques. Framer réclame aussi un plan payant pour un domaine à vous.</p>\n<p>Côté prix, <a href=\"https://www.framer.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Framer</a> affiche 10 $ par mois (Basic) et 30 $ (Pro), <a href=\"https://webflow.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a> 15 $ (Basic) et 25 $ (Premium), en facturation annuelle et hors taxes, Webflow comptant par site. La licence pèse donc peu : le coût d'un site vient du temps passé à le structurer, à l'écrire et à le relier.</p>\n<p>Si le site actuel reçoit des visites de Google, générez le nouveau à côté et gardez la table de redirections. Framer liste les redirections de site dans son plan Pro (30 $ par mois), pas dans le plan Basic. Nous livrons des sites sur Webflow ou Framer ; ce que nous ajoutons à l'IA de l'outil, c'est le relevé de l'existant, la table de redirections et la recette. Voyez notre <a href=\"/services/site-web-ia\">création et refonte de site</a>.</p>",
+      "html_en": "<h2>Which AI to use to build a website?</h2>\n<p>For an SME site, pick a website builder with built-in AI (Wix, Webflow or Framer) rather than a chat assistant on its own. From a description, it generates the pages, the copy and the layout, and it hosts the site. Webflow and Framer themselves speak of a draft or a first pass: plan to read everything again.</p>\n<p>All three work the same way: you describe the business, the AI proposes the site plan, then you edit by hand. On <a href=\"https://www.wix.com/ai-website-builder\" rel=\"noopener noreferrer\" target=\"_blank\">Wix</a>, connecting your own domain or taking payments online requires a Premium plan. On <a href=\"https://webflow.com/ai-site-builder\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a>, your own domain requires a paid plan, and the free plan is limited to 2 static pages. Framer also asks for a paid plan to use your own domain.</p>\n<p>On price, <a href=\"https://www.framer.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Framer</a> shows $10 a month (Basic) and $30 (Pro), <a href=\"https://webflow.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a> $15 (Basic) and $25 (Premium), billed yearly and before tax, with Webflow pricing per site. The licence therefore weighs little: the cost of a site comes from the time spent structuring it, writing it and connecting it.</p>\n<p>If the current site gets visits from Google, generate the new one alongside it and keep the redirect table. Framer lists site redirects in its Pro plan ($30 a month), not in the Basic plan. We deliver sites on Webflow or Framer; what we add to the tool's AI is the audit of the existing site, the redirect table and the acceptance test. See our <a href=\"/services/site-web-ia\">website creation and redesign</a> page.</p>"
     },
     {
       "type": "editorial-prose",
@@ -526,6 +579,12 @@
           "a_en": "At Waimia, the price is fixed and follows the size of your business, with no quote: redesigning an SME site of about 20 pages, redirects and content migration included, costs €{{prix.web.pme.site.en}} excl. VAT. Elsewhere, the price follows the number of templates, the content to carry over, the integrations and the redirect table, far more than the design."
         },
         {
+          "q_fr": "Combien coûte un site internet ?",
+          "a_fr": "Chez Waimia, de {{prix.web.solo.site}} € HT pour une vitrine de 5 pages à {{prix.web.pme.site}} € HT pour environ 20 pages, à prix fixe et sans devis ; un site de 6 à 12 pages coûte {{prix.web.tpe.site}} € HT. Domaine, textes, photos et abonnements d'outils s'ajoutent. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.solo}} € HT par mois.",
+          "q_en": "How much does a website cost?",
+          "a_en": "At Waimia, from €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase to €{{prix.web.pme.site.en}} excl. VAT for about 20 pages, at a fixed price with no quote; a site of 6 to 12 pages costs €{{prix.web.tpe.site.en}} excl. VAT. Domain, copy, photos and tool subscriptions come on top. With no up-front payment, the subscription website starts at €{{prix.web.waas.solo.en}} excl. VAT a month."
+        },
+        {
           "q_fr": "Comment choisir une agence de refonte de site web ?",
           "a_fr": "Regardez ce que le devis prévoit pour le référencement : une table de redirections URL par URL, des essais sur une adresse à part, un suivi après la mise en ligne. Vérifiez aussi qui écrit les contenus, et que le domaine, l'hébergement et le code restent à votre nom. Une agence qui refait le site sans avoir relevé l'existant vous fait courir un risque.",
           "q_en": "How do you choose a website redesign agency?",
@@ -560,6 +619,12 @@
           "a_fr": "Oui. Pour un changement de domaine ou de sous-domaine, Google demande un changement d'adresse dans Search Console, en plus des redirections 301 de toutes les pages. Un passage de HTTP à HTTPS n'en demande pas. Google conseille aussi de ne pas changer de domaine, de plateforme et de mise en page en même temps.",
           "q_en": "Do you need to tell Google about a domain name change?",
           "a_en": "Yes. For a domain or subdomain change, Google asks you to submit a change of address in Search Console, on top of 301 redirects for every page. It is not needed for a move from HTTP to HTTPS. Google also advises against changing domain, platform and layout at the same time."
+        },
+        {
+          "q_fr": "Quelle IA pour créer un site internet ?",
+          "a_fr": "Un constructeur de site à IA intégrée comme Wix, Webflow ou Framer : il génère pages, textes et mise en page à partir d'une description, et il héberge le site. Comptez de 10 $ à 30 $ par mois chez Framer et de 15 $ à 25 $ chez Webflow, en facturation annuelle, hors taxes. Le résultat est un premier jet : relisez-le, et gardez votre table de redirections.",
+          "q_en": "Which AI to use to build a website?",
+          "a_en": "A website builder with built-in AI such as Wix, Webflow or Framer: it generates pages, copy and layout from a description, and hosts the site. Budget $10 to $30 a month on Framer and $15 to $25 on Webflow, billed yearly, before tax. The result is a first pass: read it again, and keep your redirect table."
         }
       ]
     },

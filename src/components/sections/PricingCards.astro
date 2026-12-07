@@ -63,7 +63,7 @@ const colRatio = data.layout === 'grid-asym' ? (data.colRatio ?? 'equal') : unde
             <span class="pricing-cards__badge">{isFr ? 'Recommandé' : 'Recommended'}</span>
           )}
           <header class="pricing-cards__card-hd">
-            <span class="pricing-cards__idx">§ {String(i + 1).padStart(2, '0')}</span>
+            <span class="pricing-cards__idx">{String(i + 1).padStart(2, '0')}</span>
             <strong class="pricing-cards__name">{isFr ? tier.name_fr : tier.name_en}</strong>
           </header>
           <div class="pricing-cards__price">

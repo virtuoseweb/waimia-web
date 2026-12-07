@@ -64,8 +64,8 @@ const hero: SectionByType<'hero-hub-masthead'> = {
   variant: 'listing',
   decoration: false,
   align: 'left',
-  kicker_fr: '§ Démonstrations · voir avant de croire',
-  kicker_en: '§ Demonstrations · see before you believe',
+  kicker_fr: 'Démonstrations · voir avant de croire',
+  kicker_en: 'Demonstrations · see before you believe',
   h1_fr: '<span>Démonstrations</span><br/><span><i>concrètes</i>.</span>',
   h1_en: '<span>Concrete</span><br/><span><i>demonstrations</i>.</span>',
   lede_fr: "Des démonstrations réelles de ce que l'IA produit dans votre contexte. Pas de slides : des cas qui tournent, mesurés et reproductibles.",
@@ -97,7 +97,7 @@ const cardBands: SectionData[] = chunkCards(cards).map((chunk, i) => ({
   type: 'related-cards-band',
   background: i % 2 === 0 ? 'paper' : 'paper-2',
   ...(i === 0
-    ? { kicker_fr: '§ Les démonstrations disponibles', kicker_en: '§ Available demonstrations' }
+    ? { kicker_fr: 'Les démonstrations disponibles', kicker_en: 'Available demonstrations' }
     : {}),
   cards: chunk,
 }) satisfies SectionByType<'related-cards-band'>);

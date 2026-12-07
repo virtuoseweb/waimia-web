@@ -1,5 +1,5 @@
 {
-  "$comment": "Concurrents suivis par scripts/seo-routine/competitors.mjs. role : seo = concurrent réel dans les résultats Google (brief Semrush d'octobre 2026), marche = concurrent d'offre. sitemap = URL déclarée dans le robots.txt du site (vérifiée le 4 octobre 2026).",
+  "$comment": "Concurrents suivis par scripts/seo-routine/competitors.mjs. role : seo = concurrent réel dans les résultats Google (brief Semrush d'octobre 2026), marche = concurrent d'offre. sitemap = URL déclarée dans le robots.txt du site (vérifiée le 4 octobre 2026, et le 6 décembre 2026 pour les ajouts).",
   "competitors": [
     {
       "domain": "kayro.ai",
@@ -36,6 +36,24 @@
       "role": "seo",
       "sitemap": "https://tensoria.fr/sitemap.xml",
       "watch": "Studio IA pour PME : guides d'actualité réglementaire (fiche CNIL du 16 octobre 2026), pages Claude pour PME. Ajouté le 2 novembre 2026 : en tête sur « reconstitution adresse email professionnelle cnil », visible sur « claude pme »."
+    },
+    {
+      "domain": "wearetandem.ai",
+      "role": "seo",
+      "sitemap": "https://www.wearetandem.ai/sitemap.xml",
+      "watch": "Cité dans l'AI Overview sur « agence automatisation ia » (pack SEO/GEO du 6/12/2026, M.7, S84). Ajouté le 6 décembre 2026 (J7)."
+    },
+    {
+      "domain": "claudeagency.fr",
+      "role": "seo",
+      "sitemap": "https://claudeagency.fr/sitemap-index.xml",
+      "watch": "Cité par les moteurs génératifs sur « quelle agence pour intégrer Claude dans une PME » et « prix de Claude Team pour une PME » (pack du 6/12/2026, chap. 26). Ajouté le 6 décembre 2026 (J7)."
+    },
+    {
+      "domain": "ziema.fr",
+      "role": "marche",
+      "sitemap": "https://www.ziema.fr/sitemap.xml",
+      "watch": "Concurrent d'offre développement et modèle de forme (benchmark du chap. 16, tâche L10). Ajouté le 6 décembre 2026."
     }
   ]
 }

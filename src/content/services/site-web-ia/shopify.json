@@ -24,8 +24,48 @@
       "type": "enterprise"
     },
     {
-      "name": "Shopify Help Center, « Creating and managing URL redirects » (lu le 12 octobre 2026)",
+      "name": "Shopify Help Center, « Creating and managing URL redirects » (lu les 12 octobre et 6 décembre 2026)",
       "url": "https://help.shopify.com/en/manual/online-store/menus-and-links/url-redirect",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify Help Center, « How search engine optimization (SEO) works » (lu le 6 décembre 2026)",
+      "url": "https://help.shopify.com/en/manual/promoting-marketing/seo/seo-overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify Help Center, « Managing collection settings » (lu le 6 décembre 2026)",
+      "url": "https://help.shopify.com/en/manual/products/collections/collection-settings",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify.dev, « Liquid filters: within » (lu le 6 décembre 2026)",
+      "url": "https://shopify.dev/docs/api/liquid/filters/within",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify.dev, « Liquid objects: variant » (lu le 6 décembre 2026)",
+      "url": "https://shopify.dev/docs/api/liquid/objects/variant",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify.dev, « Liquid filters: structured_data » (lu le 6 décembre 2026)",
+      "url": "https://shopify.dev/docs/api/liquid/filters/structured_data",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify.dev, « Performance best practices for Shopify themes » (lu le 6 décembre 2026)",
+      "url": "https://shopify.dev/docs/storefronts/themes/best-practices/performance",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify.dev, « Remove or optimize apps causing render-blocking issues » (lu le 6 décembre 2026)",
+      "url": "https://shopify.dev/docs/storefronts/themes/best-practices/performance/remove-render-blocking-apps",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify.dev, « Identify and remove fake performance apps » (lu le 6 décembre 2026)",
+      "url": "https://shopify.dev/docs/storefronts/themes/best-practices/performance/fake-performance-apps",
       "type": "enterprise"
     }
   ],
@@ -403,8 +443,8 @@
           "side": "left"
         }
       ],
-      "html_fr": "<h2>Migrer depuis WooCommerce ou PrestaShop</h2>\n<p>Cinq temps, dans cet ordre : inventaire, import, thème, redirections, bascule. Le piège se cache dans les adresses. Shopify impose sa structure d'URL, donc chaque ancienne adresse doit pointer vers la nouvelle, sinon vos fiches produits repartent de zéro dans Google. Nous passons une vraie commande avec un vrai paiement avant la bascule, puis nous contrôlons les redirections.</p>\n<h2>Ce qui tourne mal en premier</h2>\n<p>Une règle de stock mal pensée bloque des commandes valides : chaque automatisation de stock porte donc un seuil de sécurité. Côté SAV, nous préparons la réponse et une personne l'envoie, surtout quand il s'agit d'un remboursement ou d'un geste commercial.</p>",
-      "html_en": "<h2>Migrating from WooCommerce or PrestaShop</h2>\n<p>A migration is prepared in five steps: inventory, import, theme, redirects, switch. The trap is in the addresses: Shopify imposes its structure, so every old URL must be redirected to the new one, otherwise product page visibility restarts from zero. We test a real order with payment before the switch, then check the redirects afterwards.</p>\n<h2>What can go wrong</h2>\n<p>Too many apps: each adds a subscription and code. Automations with no safety threshold: a badly thought stock rule blocks valid orders. Automatic support with no approval: we prepare, we do not let it send alone on a refund or a commercial gesture.</p>"
+      "html_fr": "<h2>Migrer depuis WooCommerce ou PrestaShop</h2>\n<p>Cinq temps, dans cet ordre : inventaire, import, thème, redirections, bascule. Le piège se cache dans les adresses. Shopify impose sa structure d'URL, donc chaque ancienne adresse doit pointer vers la nouvelle, sinon vos fiches produits repartent de zéro dans Google. Nous passons une vraie commande avec un vrai paiement avant la bascule, puis nous contrôlons les redirections.</p>\n<h2>SEO Shopify</h2>\n<p>Shopify génère seul le sitemap.xml et le robots.txt, ajoute des balises canoniques aux pages et intègre le balisage produit à ses thèmes, selon son aide. Ce qui reste à surveiller tient en quatre sujets : les adresses et leurs doublons, les données structurées, la vitesse et les redirections.</p>\n<p>Shopify fixe les chemins /products et /collections. L'identifiant d'URL de chaque produit et de chaque collection se règle dans le bloc de référencement de la fiche ; choisissez-le une fois, car l'aide de Shopify déconseille de modifier trop souvent celui d'une collection. Un même produit peut répondre à plusieurs adresses : /products/mon-produit, /collections/ma-collection/products/mon-produit quand le lien passe par le filtre within, et /products/mon-produit?variant=… pour une variante. La documentation développeur de Shopify avertit que la page produit a le même contenu sur ces adresses séparées et demande d'en mesurer l'effet SEO. Les balises canoniques automatiques sont là pour éviter ces doublons dans les résultats de recherche ; nous vérifions quand même, sur le thème retenu, vers quelle adresse pointent les liens des listes de produits.</p>\n<p>Quand le thème s'appuie sur le filtre structured_data, il sort un Product, ou un ProductGroup si le produit a des variantes, à partir des données de la fiche, si bien qu'un prix ou une disponibilité faux se corrigent dans l'admin, pas dans le thème. Avant d'ajouter notre propre JSON-LD, nous comptons les blocs Product dans le HTML rendu, pour ne pas doubler celui du thème ou d'une application.</p>\n<p>Google utilise les Core Web Vitals comme signal de classement, rappelle Shopify, et le JavaScript, celui du thème comme celui des applications installées, est l'une des premières causes d'un INP dégradé et d'un LCP retardé. Un thème admis au Theme Store a obtenu au moins 60 de moyenne au Lighthouse sur une boutique de test de Shopify. C'est un plancher, pas la mesure de votre boutique chargée d'applications. Je commence par retirer les applications inutiles, en double ou remplaçables par une fonction native, et je me méfie des services de « vitesse » qui trompent les outils de test ; Shopify recommande de les écarter.</p>\n<p>À la migration, une redirection Shopify ne part que d'une adresse en erreur : si l'ancienne adresse charge encore une page valide, elle ne s'applique pas. L'import par fichier CSV charge toute la table d'un coup, dans la limite de 100 000 redirections hors formule Plus. Quand vous changez l'identifiant d'une collection, Shopify propose de créer la redirection depuis l'ancienne adresse, et il vaut mieux l'accepter.</p>\n<h2>Ce qui tourne mal en premier</h2>\n<p>Une règle de stock mal pensée bloque des commandes valides : chaque automatisation de stock porte donc un seuil de sécurité. Côté SAV, nous préparons la réponse et une personne l'envoie, surtout quand il s'agit d'un remboursement ou d'un geste commercial.</p>",
+      "html_en": "<h2>Migrating from WooCommerce or PrestaShop</h2>\n<p>A migration is prepared in five steps: inventory, import, theme, redirects, switch. The trap is in the addresses: Shopify imposes its structure, so every old URL must be redirected to the new one, otherwise product page visibility restarts from zero. We test a real order with payment before the switch, then check the redirects afterwards.</p>\n<h2>Shopify SEO</h2>\n<p>Shopify generates the sitemap.xml and robots.txt on its own, adds canonical tags to pages and builds product markup into its themes, according to its help centre. What is left to watch comes down to four topics: addresses and their duplicates, structured data, speed and redirects.</p>\n<p>Shopify fixes the /products and /collections paths. The URL handle of each product and collection is set in the search engine listing block of its page; pick it once, because Shopify's help centre advises against editing a collection's handle too often. The same product can answer on several addresses: /products/my-product, /collections/my-collection/products/my-product when the link goes through the within filter, and /products/my-product?variant=… for a variant. Shopify's developer documentation warns that the product page has the same content on these separate addresses and asks you to weigh the SEO effect. The automatic canonical tags are there to keep these duplicates out of search results; we still check, on the chosen theme, which address the links in product lists point to.</p>\n<p>When the theme relies on the structured_data filter, it outputs a Product, or a ProductGroup if the product has variants, from the data on the product page, so a wrong price or availability is fixed in the admin, not in the theme. Before adding our own JSON-LD, we count the Product blocks in the rendered HTML, so as not to double the one from the theme or an app.</p>\n<p>Google uses Core Web Vitals as a ranking signal, Shopify points out, and JavaScript, from the theme as much as from installed apps, is one of the main causes of a poor INP and a delayed LCP. A theme accepted in the Theme Store scored an average of at least 60 on Lighthouse on a Shopify test store. That is a floor, not a measure of your store loaded with apps. I start by removing unused apps, duplicates and those a native feature can replace, and I distrust \"speed\" services that fool test tools; Shopify recommends removing them.</p>\n<p>During a migration, a Shopify redirect only fires from a broken address: if the old address still loads a valid page, the redirect does not apply. Importing a CSV file loads the whole table at once, within a limit of 100,000 redirects outside the Plus plan. When you change a collection's handle, Shopify offers to create the redirect from the old address, and you should accept it.</p>\n<h2>What can go wrong</h2>\n<p>Too many apps: each adds a subscription and code. Automations with no safety threshold: a badly thought stock rule blocks valid orders. Automatic support with no approval: we prepare, we do not let it send alone on a refund or a commercial gesture.</p>"
     },
     {
       "type": "hover-reveal-list",

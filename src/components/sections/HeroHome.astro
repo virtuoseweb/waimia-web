@@ -31,7 +31,7 @@ const offerHref = data.offer_href ?? (isFr ? '/services' : '/en/services');
 
     <div class="hero-home__sub">
       <div>
-        <Kicker class="hero-home__fig">§ 01 · {isFr ? 'Promesse' : 'Promise'}</Kicker>
+        <Kicker class="hero-home__fig">01 · {isFr ? 'Promesse' : 'Promise'}</Kicker>
         <p class="hero-home__lede reveal reveal-fade" set:html={isFr ? data.lede_fr : data.lede_en} />
 
         <ul class="hero-home__minimap reveal reveal-fade" aria-label={isFr ? 'Périmètre opérationnel · 6 territoires' : 'Operational scope · 6 territories'}>
@@ -55,7 +55,7 @@ const offerHref = data.offer_href ?? (isFr ? '/services' : '/en/services');
       </div>
 
       <div>
-        <Kicker class="hero-home__fig">§ 02 · {isFr ? 'Résultats concrets' : 'Concrete results'}</Kicker>
+        <Kicker class="hero-home__fig">02 · {isFr ? 'Résultats concrets' : 'Concrete results'}</Kicker>
         <ul class="hero-home__proofs reveal reveal-fade" aria-label={isFr ? 'Preuves de résultats' : 'Result proofs'}>
           {data.proofs.map((p) => (
             <li class="hero-home__proof">

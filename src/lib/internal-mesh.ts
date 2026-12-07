@@ -89,8 +89,26 @@ const PILLAR_GUIDE: Partial<Record<Topic, string>> = Object.fromEntries(
 const PILLAR_GUIDE_SILO: Map<string, Topic> = new Map(
   Object.entries(PILLAR_GUIDE).map(([silo, guide]) => [guide as string, silo as Topic]),
 );
-/** Plafond du groupe « Tout le dossier » d'un guide pilier. */
-const DOSSIER_MAX = 12;
+/**
+ * Plafond du groupe « Tout le dossier » d'un guide pilier : 15, seuil de la règle L.3 n° 2 du pack du
+ * 6/12 (le pilier liste toutes ses grappes ; au-delà de 15 liens, on crée un sous-pilier). Un silo de
+ * 15 pages ou moins est donc listé en entier.
+ */
+const DOSSIER_MAX = 15;
+/**
+ * Cas client → service qu'il a réellement utilisé (pack du 6/12, chap. 7.4, tâche F2). Chaque paire
+ * s'appuie sur le contenu du cas, cité ici. Lien dans les deux sens (étape 4 de buildGraph).
+ * Desangles ↔ secteurs/batiment et les Carnets ↔ implantations/montpellier sont déjà liés dans le
+ * contenu, dans les deux sens.
+ */
+const CASE_SERVICES: Record<string, string[]> = {
+  // cases/amploi.json : « Amploi : site Astro, CRM HubSpot et skills Claude ».
+  '/cas-clients/amploi': ['/formations/claude-code'],
+  // cases/inbound-value.json : « Serveur MCP réalisé pour l'agence Inbound Value ».
+  '/cas-clients/inbound-value': ['/services/agents-ia'],
+  // cases/brow-x-professionnel.json : « Brow.X : agent IA pour le SAV ».
+  '/cas-clients/brow-x-professionnel': ['/services/agent-support-client'],
+};
 
 type Topic =
   | 'automatisation'
@@ -165,6 +183,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/agent-ia-entreprise-exemples': { label_fr: 'Agent IA en entreprise : exemples par fonction', label_en: 'AI agents in business: examples by function', kind: 'article', topics: ['agents', 'automatisation'] },
   '/ressources/guides/claude-duet': { label_fr: "Claude Duet : l'agent proactif d'Anthropic", label_en: "Claude Duet: Anthropic's proactive agent", kind: 'guide', topics: ['claude', 'agents'] },
   '/ressources/guides/chatgpt-dots': { label_fr: 'ChatGPT dots : les agents toujours actifs d\'OpenAI', label_en: "ChatGPT dots: OpenAI's always-on agents", kind: 'guide', topics: ['agents', 'claude'] },
+  '/ressources/guides/mode-agent-chatgpt-agents-claude': { label_fr: 'Mode agent ChatGPT et agents Claude en PME', label_en: 'ChatGPT agent mode and Claude agents for SMEs', kind: 'guide', topics: ['agents', 'claude'] },
   '/ressources/comparatifs/claude-duet-vs-chatgpt-dots': { label_fr: 'Claude Duet ou ChatGPT dots', label_en: 'Claude Duet or ChatGPT dots', kind: 'comparatif', topics: ['agents', 'claude'] },
   '/ressources/guides/hermes-agent': { label_fr: "Hermes Agent : l'agent open source qui apprend", label_en: 'Hermes Agent: the open source agent that learns', kind: 'guide', topics: ['agents', 'automatisation'] },
   '/ressources/guides/openclaw': { label_fr: 'OpenClaw 2.0 : fonctions, sécurité et usage en entreprise', label_en: 'OpenClaw 2.0: features, security and business use', kind: 'guide', topics: ['agents', 'automatisation'] },
@@ -312,6 +331,8 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/n8n-auto-heberge-rgpd': { label_fr: 'n8n auto-hébergé ou cloud : que change le RGPD ?', label_en: 'Self-hosted n8n or cloud: what does the GDPR change?', kind: 'guide', topics: ['conformite', 'automatisation'] },
   '/ressources/outils/checklist-90-jours-claude': { label_fr: 'Checklist 90 jours pour déployer Claude', label_en: '90-day Claude deployment checklist', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/diagnostics/maturite-ia': { label_fr: 'Diagnostic de maturité IA', label_en: 'AI maturity diagnostic', kind: 'diagnostic', topics: ['conseil'] },
+  '/ressources/outils/prix-llm-pme': { label_fr: 'Prix des LLM et simulateur de coût', label_en: 'LLM prices and cost simulator', kind: 'diagnostic', topics: ['claude', 'conseil'] },
+  '/ressources/outils/calendrier-sorties-claude': { label_fr: 'Calendrier des sorties de Claude', label_en: 'Claude release calendar', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/outils/calculateur-roi-ia': { label_fr: 'Calculateur de ROI IA', label_en: 'AI ROI calculator', kind: 'diagnostic', topics: ['conseil', 'automatisation'] },
   '/ressources/guides/roi-automatisation': { label_fr: "Guide : mesurer le ROI d'une automatisation", label_en: 'Guide: measuring automation ROI', kind: 'guide', topics: ['conseil', 'automatisation'] },
   '/ressources/outils/grille-taches-a-automatiser': { label_fr: 'Grille des tâches à automatiser', label_en: 'Task automation grid', kind: 'diagnostic', topics: ['automatisation', 'conseil'] },
@@ -630,6 +651,21 @@ function buildGraph(root: string): Graph {
     if (money && money !== route && live.has(money) && !links.includes(money) && allowed(route, money)) {
       links.unshift(money);
       inbound.set(money, (inbound.get(money) ?? 0) + 1);
+    }
+  }
+
+  // 4. Cas client ↔ service réellement utilisé (CASE_SERVICES) : le cas lie son service et le
+  //    service lie son cas, en tête des liens émis, dans les deux sens.
+  for (const [kase, services] of Object.entries(CASE_SERVICES)) {
+    if (!live.has(kase)) continue;
+    for (const service of services) {
+      if (!live.has(service)) continue;
+      for (const [from, to] of [[kase, service], [service, kase]] as const) {
+        const links = out.get(from);
+        if (!links || links.includes(to) || !allowed(from, to)) continue;
+        links.unshift(to);
+        inbound.set(to, (inbound.get(to) ?? 0) + 1);
+      }
     }
   }
 

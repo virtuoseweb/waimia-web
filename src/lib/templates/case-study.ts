@@ -79,9 +79,9 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
         section: {
           type: 'hero-case-study',
           case_num: caseNum,
-          // Legacy hardcodait '§ Cas client' même en EN (parité 0-régression).
-          eyebrow_fr: data.kind === 'interne' ? '§ Projet interne' : '§ Cas client',
-          eyebrow_en: data.kind === 'interne' ? '§ Internal project' : '§ Cas client',
+          // Legacy hardcodait 'Cas client' même en EN (parité 0-régression).
+          eyebrow_fr: data.kind === 'interne' ? 'Projet interne' : 'Cas client',
+          eyebrow_en: data.kind === 'interne' ? 'Internal project' : 'Cas client',
           ...(data.kind === 'interne' ? { num_label_fr: 'Projet', num_label_en: 'Project' } : {}),
           // Espace insécable avant « : » (typographie française) : évite un deux-points orphelin
           // en début de ligne quand le titre passe sur plusieurs lignes en corps display.
@@ -146,8 +146,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
         if (hasContextStatement) {
           return {
             type: 'problem-statement',
-            kicker_fr: '§ Le contexte',
-            kicker_en: '§ Context',
+            kicker_fr: 'Le contexte',
+            kicker_en: 'Context',
             statement_fr: data.contextStatement_fr ?? data.contextStatement_en ?? '',
             statement_en: data.contextStatement_en ?? data.contextStatement_fr ?? '',
             ...(data.contextStats && data.contextStats.length > 0 ? { stats: data.contextStats } : {}),
@@ -187,8 +187,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
       when: ({ data }) => Boolean(data.phases && data.phases.length >= 2),
       build: ({ data }) => ({
         type: 'method-timeline',
-        kicker_fr: "§ 02 · L'approche",
-        kicker_en: '§ 02 · The approach',
+        kicker_fr: "02 · L'approche",
+        kicker_en: '02 · The approach',
         h2_fr: data.approachHeading_fr ?? "Ce qu'on a câblé.",
         h2_en: data.approachHeading_en ?? 'What we built.',
         steps: data.phases!,
@@ -201,8 +201,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
       when: ({ data }) => Boolean(data.deliverableCards && data.deliverableCards.length >= 2),
       build: ({ data }) => ({
         type: 'deliverables-grid',
-        kicker_fr: data.deliverablesKicker_fr ?? '§ Livré',
-        kicker_en: data.deliverablesKicker_en ?? '§ Shipped',
+        kicker_fr: data.deliverablesKicker_fr ?? 'Livré',
+        kicker_en: data.deliverablesKicker_en ?? 'Shipped',
         title_fr: data.deliverablesHeading_fr ?? "Ce qu'on a livré.",
         title_en: data.deliverablesHeading_en ?? 'What we shipped.',
         items: data.deliverableCards!,
@@ -244,8 +244,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
       when: ({ data }) => Boolean(data.shifts && data.shifts.length >= 2),
       build: ({ data }) => ({
         type: 'metric-shift',
-        kicker_fr: '§ Avant → après',
-        kicker_en: '§ Before → after',
+        kicker_fr: 'Avant → après',
+        kicker_en: 'Before → after',
         shifts: data.shifts!,
         background: 'ink',
       } satisfies SectionByType<'metric-shift'>),
@@ -288,8 +288,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
         if (!data.pullQuote_fr) {
           return {
             type: 'problem-statement',
-            kicker_fr: data.impactKicker_fr ?? '§ Le résultat',
-            kicker_en: data.impactKicker_en ?? '§ The result',
+            kicker_fr: data.impactKicker_fr ?? 'Le résultat',
+            kicker_en: data.impactKicker_en ?? 'The result',
             statement_fr: data.impact_fr,
             statement_en: data.impact_en ?? data.impact_fr,
           } satisfies SectionByType<'problem-statement'>;
@@ -325,8 +325,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
         return {
           section: {
             type: 'tech-stack-band',
-            kicker_fr: '§ 04 · La stack',
-            kicker_en: '§ 04 · The stack',
+            kicker_fr: '04 · La stack',
+            kicker_en: '04 · The stack',
             lead_fr: leadFr,
             lead_en: leadEn,
             pills: data.stack.map((s) => ({ label_fr: s, label_en: s, kind: 'primary' as const })),
@@ -348,8 +348,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
       build: ({ data }) => ({
         type: 'faq-accordion',
         background: 'paper-2',
-        kicker_fr: '§ Questions fréquentes',
-        kicker_en: '§ Frequently asked',
+        kicker_fr: 'Questions fréquentes',
+        kicker_en: 'Frequently asked',
         h2_fr: 'Les questions sur ce projet.',
         h2_en: 'Questions about this project.',
         open_first: true,
@@ -375,8 +375,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
       when: ({ relatedCards }) => relatedCards.length >= 2,
       build: ({ relatedCards }) => ({
         type: 'related-cards-band',
-        kicker_fr: '§ Autres réalisations',
-        kicker_en: '§ Other work',
+        kicker_fr: 'Autres réalisations',
+        kicker_en: 'Other work',
         cards: relatedCards.slice(0, 3).map((c) => ({
           kicker_fr: c.kicker,
           kicker_en: c.kicker,
@@ -397,8 +397,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
         return {
           type: 'footer-cta-band',
           background: 'ink',
-          kicker_fr: '§ Travaillons ensemble',
-          kicker_en: '§ Work with us',
+          kicker_fr: 'Travaillons ensemble',
+          kicker_en: 'Work with us',
           h2_fr: data.ctaHeading_fr ?? 'Votre prochain chantier doit produire des <i>résultats</i>.',
           h2_en: data.ctaHeading_en ?? 'Your next project should produce <i>results</i>.',
           subtitle_fr:

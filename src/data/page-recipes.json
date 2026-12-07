@@ -30,6 +30,166 @@
       ]
     },
     {
+      "archetype": "service-g1",
+      "description": "Gabarit G1 révisé des pages services (pack SEO/GEO, P04 26.5, tâche S15) : il remplace la recette « service » pour les pages qui vendent. Dix blocs dans cet ordre, la décision pour le lecteur ; la profondeur part dans le guide associé, qui reçoit un lien d'ancre exacte. Contenu en JSON : src/content/services/<slug>.json (ou la collection de la page), champ `sections`. Contrôle : scripts/check-page-rhythm.mjs, bloquant sur `pages`, rapport sur toutes les pages services.",
+      "collection": "services",
+      "route": "/services/<slug>",
+      "file": "src/content/services/<slug>.json",
+      "derivedFrom": "P04 26.5 (gabarit G1 révisé), mesures du 30/11 face aux pages mieux classées",
+      "sections": [
+        "hero-split-media",
+        "proof-bar",
+        "direct-answer",
+        "deliverables-grid",
+        "metric-shift",
+        "method-timeline",
+        "pricing-cards",
+        "testimonial-block",
+        "faq-accordion",
+        "cta-final"
+      ],
+      "blocks": [
+        {
+          "id": "hero",
+          "types": [
+            "hero-split-media",
+            "hero-media-medallion",
+            "hero-masthead-card"
+          ],
+          "note": "H1 = requête + promesse de résultat ; sous-titre de 2 lignes ; 2 CTA ; photo de Simon ou du client (media_src) avec une phrase ; 3 puces de réassurance. Manque : aucun hero n'a de champ dédié « portrait + phrase » ; media_src porte la photo (S95)."
+        },
+        {
+          "id": "chiffres",
+          "types": [
+            "proof-bar"
+          ],
+          "note": "Bandeau de chiffres, déjà en place. Ce n'est pas un bloc de preuve."
+        },
+        {
+          "id": "reponse-directe",
+          "types": [
+            "direct-answer",
+            "definition-extract"
+          ],
+          "note": "40 à 60 mots, pour les moteurs IA. Manque : direct-answer n'affiche pas de schéma à côté ; system-flow est le type le plus proche, en section à part."
+        },
+        {
+          "id": "livrables",
+          "types": [
+            "deliverables-grid"
+          ],
+          "note": "En cartes, pas en paragraphes."
+        },
+        {
+          "id": "preuve-1",
+          "types": [
+            "metric-shift",
+            "case-split",
+            "case-spotlight",
+            "testimonial-metrics",
+            "case-card-grid"
+          ],
+          "note": "Un cas client avant/après chiffré, avec capture de l'outil, dans la première moitié de la page. Chiffres sourcés uniquement."
+        },
+        {
+          "id": "methode",
+          "types": [
+            "method-timeline",
+            "process-steps",
+            "editorial-timeline"
+          ],
+          "note": "Frise de 3 à 5 étapes avec délais."
+        },
+        {
+          "id": "prix",
+          "types": [
+            "pricing-cards"
+          ],
+          "note": "3 paliers, avec « ce que vous payez déjà » (chap. 16.10)."
+        },
+        {
+          "id": "preuve-2",
+          "types": [
+            "logo-wall",
+            "logo-marquee",
+            "testimonial-block",
+            "testimonial-single-spotlight",
+            "testimonial-logo-metric",
+            "quote-spotlight",
+            "media-block"
+          ],
+          "note": "Logos, témoignage ou vidéo de démonstration de 60 à 90 s (media-block : media_kind video ou embed seulement). Type différent de la preuve n° 1."
+        },
+        {
+          "id": "faq",
+          "types": [
+            "faq-accordion"
+          ],
+          "note": "5 à 7 questions issues des PAA et de l'annexe H."
+        },
+        {
+          "id": "cta",
+          "types": [
+            "cta-final",
+            "footer-cta-band"
+          ],
+          "note": "Avec réassurance (« 45 minutes, sans engagement, cartographie écrite »)."
+        }
+      ],
+      "checks": {
+        "sections": [
+          9,
+          11
+        ],
+        "words": [
+          1200,
+          1800
+        ],
+        "paragraphMaxWords": 30,
+        "directAnswerWords": [
+          40,
+          60
+        ],
+        "faqItems": [
+          5,
+          7
+        ],
+        "proofBlocks": [
+          "preuve-1",
+          "preuve-2"
+        ],
+        "proof1BeforeMiddle": true,
+        "heroVisualKeys": [
+          "media_src",
+          "illustration",
+          "hero_image"
+        ],
+        "textTypes": [
+          "editorial-prose",
+          "rich-text",
+          "direct-answer",
+          "definition-extract",
+          "editorial-dropcap-prose",
+          "prose-aside",
+          "problem-statement",
+          "editorial-callout"
+        ],
+        "maxConsecutiveText": 2,
+        "distinctOpening": 5
+      },
+      "pages": [],
+      "targets": [
+        "src/content/services/automatisations/automatisation-n8n.json",
+        "src/content/services/automatisation-make.json",
+        "src/content/services/applications-internes.json",
+        "src/content/services/seo-geo-contenu.json",
+        "src/content/services/agents-ia/agent-support-client.json",
+        "src/content/formations/claude.json"
+      ],
+      "targetsNote": "Pages de la tâche S16, refondues une par semaine. Chaque PR S16 déplace sa page de `targets` vers `pages`, où le contrôle devient bloquant.",
+      "checksNote": "heroVisualKeys, textTypes, maxConsecutiveText et distinctOpening viennent de la tâche O2 (R2, chap. 20) : refus d'une page commerciale sans visuel dans le hero, de trois sections texte consécutives, et de deux pages G1 aux 5 mêmes sections d'ouverture."
+    },
+    {
       "archetype": "offer",
       "description": "Page offre/produit : hero offre detail -> media -> probleme -> methode -> livrables -> reassurance -> CTA. Plus produit que la page service (centree sur une offre nommee).",
       "collection": "services",

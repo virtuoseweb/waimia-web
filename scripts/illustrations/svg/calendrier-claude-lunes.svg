@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « Calendrier des sorties de Claude en 2026 » : une
+       chronologie sans chiffres. Dans un ciel de nuit, des lunes se succèdent le long d'une
+       trajectoire pointillée, chacune un peu plus grande et plus éclairée que la précédente,
+       jusqu'à une grande pleine lune. Un homme, debout sur la colline, note leur passage.
+       Chaque lune est un disque entier (part non éclairée en {{shape}}) pour ne jamais se lire
+       comme une lettre. Aucun texte. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Homme de profil tourné vers la droite, tête levée, carnet tenu devant lui ; pieds à y=0. -->
+    <g id="observer">
+      <circle cx="2" cy="-91" r="7.5" fill="{{subject}}"/>
+      <path d="M-5 -97 Q2 -103 9 -96 L8 -93 Q2 -98 -4 -93 Z" fill="{{subject}}"/>
+      <path d="M-10 -80 Q0 -85 9 -80 L11 -44 L-11 -44 Z" fill="{{subject}}"/>
+      <rect x="-10" y="-46" width="8.5" height="44" fill="{{subject}}"/>
+      <rect x="1.5" y="-46" width="8.5" height="44" fill="{{subject}}"/>
+      <rect x="-11" y="-3" width="10" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="13" height="3" rx="1.5" fill="{{subject}}"/>
+      <!-- bras qui tient le carnet, coude au corps -->
+      <path d="M4 -77 L10 -58 L22 -62" fill="none" stroke="{{subject}}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- carnet, loin du visage -->
+      <path d="M19 -66 L33 -76 L38 -62 L24 -53 Z" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <!-- Ciel de nuit -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <!-- La procession des lunes, de la lunule à la pleine lune -->
+  <g fill="{{detail}}"><circle cx="406" cy="358" r="3.5"/><circle cx="439" cy="330" r="3.5"/><circle cx="473" cy="304" r="3.5"/><circle cx="542" cy="259" r="3.5"/><circle cx="577" cy="241" r="3.5"/><circle cx="613" cy="224" r="3.5"/><circle cx="685" cy="200" r="3.5"/><circle cx="720" cy="191" r="3.5"/><circle cx="757" cy="184" r="3.5"/><circle cx="828" cy="177" r="3.5"/><circle cx="863" cy="177" r="3.5"/><circle cx="899" cy="178" r="3.5"/><circle cx="997" cy="191" r="3.5"/><circle cx="1060" cy="205" r="3.5"/><circle cx="1124" cy="225" r="3.5"/></g>
+  <circle cx="374" cy="389" r="30" fill="{{shape}}"/>
+  <path d="M 373.7 358.6 A 30 30 0 0 1 373.7 418.6 A 22.8 30 0 0 0 373.7 358.6 Z" fill="{{subject}}"/>
+  <circle cx="507" cy="281" r="37" fill="{{shape}}"/>
+  <path d="M 506.8 243.5 A 37 37 0 0 1 506.8 317.5 A 16.3 37 0 0 0 506.8 243.5 Z" fill="{{subject}}"/>
+  <circle cx="650" cy="211" r="44" fill="{{shape}}"/>
+  <path d="M 649.7 166.6 A 44 44 0 0 1 649.7 254.6 L 649.7 166.6 Z" fill="{{subject}}"/>
+  <circle cx="793" cy="180" r="51" fill="{{shape}}"/>
+  <path d="M 793.2 128.6 A 51 51 0 0 1 793.2 230.6 A 20.4 51 0 0 1 793.2 128.6 Z" fill="{{subject}}"/>
+  <circle cx="936" cy="181" r="58" fill="{{shape}}"/>
+  <path d="M 935.6 123.2 A 58 58 0 0 1 935.6 239.2 A 41.8 58 0 0 1 935.6 123.2 Z" fill="{{subject}}"/>
+  <circle cx="1190" cy="290" r="124" fill="{{subject}}"/>
+
+  <!-- Sol et colline de l'observateur -->
+  <path d="M0 506 L0 624 L1456 624 L1456 506 Z" fill="{{ground}}"/>
+  <path d="M0 470 Q150 452 330 506 L0 506 Z" fill="{{ground}}"/>
+  <path d="M0 470 Q150 452 330 506 L1456 506" fill="none" stroke="{{detail}}" stroke-width="4"/>
+
+  <!-- L'homme note le passage -->
+  <use href="#observer" transform="translate(150 466) scale(1.65)"/>
+</svg>

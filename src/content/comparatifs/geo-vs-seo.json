@@ -2,17 +2,18 @@
   "$schema": "../../schemas/generated/comparatifs.page.schema.json",
   "title_fr": "GEO vs SEO · où mettre le budget, par critère et par cas",
   "title_en": "GEO vs SEO · where to put the budget, criteria and verdict by case",
-  "seoTitle_fr": "GEO vs SEO : où investir en PME, critères et verdict",
-  "description_fr": "GEO vs SEO pour décider d'un budget : tableau de critères, verdict par cas, et ce que Google écrit d'une prestation GEO vendue à part.",
-  "description_en": "GEO vs SEO to decide a budget: criteria table, verdict by case, and what Google writes about a GEO service sold separately.",
+  "seoTitle_fr": "GEO vs SEO et AEO : où investir en PME, le verdict",
+  "description_fr": "GEO vs SEO, et où se place l'AEO : critères, verdict par cas, et ce que Google écrit d'une prestation GEO ou AEO vendue à part.",
+  "description_en": "GEO vs SEO, and where AEO fits: criteria, verdict by case, and what Google writes about a GEO or AEO service sold separately.",
   "slug": "geo-vs-seo",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-06T00:00:00.000Z",
   "category": "acquisition",
   "tags": [
     "geo",
     "seo",
     "generative-engine-optimization",
+    "aeo",
     "visibilite-ia",
     "contenu-seo-geo",
     "site-web-intelligent"
@@ -27,7 +28,11 @@
     },
     {
       "q": "Qu'est-ce que le GEO concrètement ?",
-      "a": "GEO, pour Generative Engine Optimization, désigne le travail pour être cité par les moteurs de réponse. Le terme vient d'une étude de chercheurs de Princeton présentée à KDD 2024. Le SEO vise une position dans une liste de liens ; le GEO vise une mention dans une réponse rédigée, ce qui ne se mesure pas de la même façon."
+      "a": "GEO, pour Generative Engine Optimization, désigne le travail pour être visible et cité dans les réponses des moteurs génératifs. Le terme vient d'une étude d'Aggarwal et de ses coauteurs, acceptée à KDD 2024. Le SEO vise une position dans une liste de liens ; le GEO vise une mention dans une réponse rédigée, ce qui ne se mesure pas de la même façon."
+    },
+    {
+      "q": "Qu'est-ce que l'AEO, et où se place-t-il entre le SEO et le GEO ?",
+      "a": "AEO signifie answer engine optimization, GEO generative engine optimization. Google cite les deux sigles comme des termes qui décrivent un travail de visibilité dans la recherche par IA, et dit que, de son point de vue, ce travail reste du SEO. Je les traite comme deux noms du même chantier : des pages indexées, des passages sourcés, un relevé des réponses. Le SEO en est le socle ; l'AEO et le GEO en sont la part qui vise la citation dans une réponse. Si un prestataire vend l'AEO comme un service distinct, demandez-lui ce qu'il fait de plus que le SEO."
     },
     {
       "q": "Pourquoi mon site bien référencé n'est jamais cité par les IA ?",
@@ -35,11 +40,11 @@
     },
     {
       "q": "Comment savoir si une IA cite ma marque ?",
-      "a": "Pour Google, la Search Console a un rapport « IA générative », étendu à tous les sites le 31 août 2026 : il donne les impressions de vos pages dans les Aperçus IA et le Mode IA, par page, pays, appareil et date. Pour ChatGPT, Claude et Perplexity, on mesure à la main : on pose les questions de votre marché, on note qui est cité, avec quelle source, et on recommence après travaux."
+      "a": "Pour Google, la Search Console a un rapport « IA générative », étendu à tous les sites le 31 août 2026 : il donne les clics, les impressions et le CTR de vos pages dans les Aperçus IA et le Mode IA, par page, pays, appareil et date. Pour ChatGPT, Claude et Perplexity, on mesure à la main : on pose les questions de votre marché, on note qui est cité, avec quelle source, et on recommence après travaux."
     },
     {
       "q": "Que dit Google d'une prestation « GEO » ou « AEO » ?",
-      "a": "Dans son guide de mai 2026, Google écrit que, de son point de vue, optimiser pour la recherche générative, c'est du SEO, et il invite à confronter les conseils « GEO » de tiers à sa documentation. Il ajoute qu'aucun outil tiers n'a accès à ses systèmes internes de classement ou d'IA, et liste ce qu'on peut ignorer côté Google : fichiers llms.txt, découpage en petits morceaux, réécriture pour l'IA, mentions artificielles. Quand un prestataire vend l'un de ces points comme indispensable à Google, je demande sur quoi il s'appuie."
+      "a": "Dans son guide de mai 2026, Google écrit que, de son point de vue, optimiser pour la recherche générative, c'est du SEO, et il invite à confronter les conseils « GEO » de tiers à sa documentation. Sa page sur les conseils de tiers précise que les outils tiers n'ont pas accès à ses données internes de classement. Le guide liste ce qu'on peut ignorer côté Google : fichiers llms.txt, découpage en petits morceaux, réécriture pour l'IA, mentions artificielles. Quand un prestataire vend l'un de ces points comme indispensable à Google, je demande sur quoi il s'appuie."
     },
     {
       "q": "Faut-il deux stratégies de contenu séparées ?",
@@ -61,7 +66,11 @@
     },
     {
       "q": "What is GEO in practice?",
-      "a": "Generative Engine Optimization, a term coined in a Princeton researchers' study presented at KDD 2024: the work of being cited by answer engines. Where SEO aims for a position in a list of links, GEO aims for a mention inside a written answer."
+      "a": "Generative Engine Optimization, a term introduced by Aggarwal and co-authors in a study accepted at KDD 2024: the work of being visible and cited in the answers of generative engines. Where SEO aims for a position in a list of links, GEO aims for a mention inside a written answer."
+    },
+    {
+      "q": "What is AEO, and where does it sit between SEO and GEO?",
+      "a": "AEO stands for answer engine optimization, GEO for generative engine optimization. Google cites both as terms describing work on visibility in AI search, and says that, from its point of view, that work is still SEO. I treat them as two names for the same job: indexed pages, sourced passages, a record of the answers. SEO is the foundation; AEO and GEO are the part aimed at being cited in an answer. If a provider sells AEO as a separate service, ask what it does beyond SEO."
     },
     {
       "q": "Why is my well-ranked site never cited by AIs?",
@@ -69,11 +78,11 @@
     },
     {
       "q": "How do I know if an AI cites my brand?",
-      "a": "For Google, Search Console has a “generative AI” report, extended to all sites on 31 August 2026: it gives the impressions of your pages in AI Overviews and AI Mode, by page, country, device and date. For ChatGPT, Claude and Perplexity, I found no equivalent in the publishers' documentation: we ask your market's questions, note who is cited, with which source, and repeat after the work."
+      "a": "For Google, Search Console has a “generative AI” report, extended to all sites on 31 August 2026: it gives the clicks, impressions and CTR of your pages in AI Overviews and AI Mode, by page, country, device and date. For ChatGPT, Claude and Perplexity, I found no equivalent in the publishers' documentation: we ask your market's questions, note who is cited, with which source, and repeat after the work."
     },
     {
       "q": "What does Google say about a “GEO” or “AEO” service?",
-      "a": "Its May 2026 guide writes that, from its point of view, optimising for generative search is SEO, and invites you to check third-party “GEO” advice against its documentation. It also says no third-party tool has access to its internal ranking or AI systems. It lists what you can ignore on Google's side: llms.txt files, chunking, rewriting for AI, inauthentic mentions."
+      "a": "Its May 2026 guide writes that, from its point of view, optimising for generative search is SEO, and invites you to check third-party “GEO” advice against its documentation. Its page on third-party advice adds that third-party tools have no access to Google's internal ranking data. The guide lists what you can ignore on Google's side: llms.txt files, chunking, rewriting for AI, inauthentic mentions."
     },
     {
       "q": "Do I need two separate content strategies?",
@@ -90,27 +99,46 @@
   ],
   "sources": [
     {
-      "name": "Google Search Central, Optimizing your website for generative AI features on Google Search (annoncé le 15 mai 2026, mis à jour le 10 juillet 2026)",
+      "name": "Google Search Central, Optimizing your website for generative AI features on Google Search (publié le 15 mai 2026, mis à jour le 2 décembre 2026), lu le 6 décembre 2026",
       "url": "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
       "type": "enterprise",
       "publishedAt": "2026-05-15"
     },
     {
-      "name": "Google Search Central, AI features and your website",
-      "url": "https://developers.google.com/search/docs/appearance/ai-features",
-      "type": "enterprise",
-      "publishedAt": "2025-12-10"
+      "name": "Google Search Central, Guidance on third-party SEO tools and advice (mis à jour le 5 juin 2026), lu le 6 décembre 2026",
+      "url": "https://developers.google.com/search/docs/fundamentals/third-party-seo",
+      "type": "enterprise"
     },
     {
-      "name": "Aide Search Console, Generative AI performance report (Search)",
+      "name": "Google Search Central, journal des mises à jour (15 mai et 1er décembre 2026), lu le 6 décembre 2026",
+      "url": "https://developers.google.com/search/updates",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Search Console, Generative AI performance report (Search), lu le 6 décembre 2026",
       "url": "https://support.google.com/webmasters/answer/16984139",
       "type": "enterprise"
     },
     {
-      "name": "Aggarwal et al., GEO: Generative Engine Optimization, KDD 2024",
+      "name": "Aggarwal et al., GEO: Generative Engine Optimization, KDD 2024, lu le 6 décembre 2026",
       "url": "https://arxiv.org/abs/2311.09735",
       "type": "research",
       "author": "Pranjal Aggarwal, Vishvak Murahari, Tanmay Rajpurohit, Ashwin Kalyan, Karthik Narasimhan, Ameet Deshpande"
+    },
+    {
+      "name": "OpenAI, Overview of OpenAI Crawlers (OAI-SearchBot et GPTBot), lu le 6 décembre 2026",
+      "url": "https://developers.openai.com/api/docs/bots",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Does Anthropic crawl data from the web, and how can site owners block the crawler? (Claude-SearchBot), lu le 6 décembre 2026",
+      "url": "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+      "type": "enterprise"
+    },
+    {
+      "name": "Perplexity, Perplexity Crawlers (PerplexityBot), lu le 6 décembre 2026",
+      "url": "https://docs.perplexity.ai/docs/resources/perplexity-crawlers",
+      "type": "enterprise"
     }
   ],
   "sections": [
@@ -119,12 +147,12 @@
       "background": "paper",
       "kicker_fr": "§ Comparatif GEO vs SEO",
       "kicker_en": "§ GEO vs SEO comparison",
-      "h1_fr": "GEO vs <i class=\"acc\">SEO</i>.",
-      "h1_en": "GEO vs <i class=\"acc\">SEO</i>.",
-      "definition_kicker_fr": "De quoi parle-t-on ?",
-      "definition_kicker_en": "What are we comparing?",
-      "lede_fr": "Le SEO vous fait trouver dans les résultats de Google. Le GEO vise la <i>citation</i> dans les réponses des assistants. Je compare les deux pour décider d'un budget : quoi financer d'abord, quoi mesurer avant de payer, quoi refuser. Avant de commander quoi que ce soit, faites les contrôles de notre <a href=\"/ressources/guides/audit-geo-pme\">guide d'audit GEO</a>.",
-      "lede_en": "SEO gets you found in Google's results. GEO aims at being <i>cited</i> in assistants' answers. This comparison is for deciding a budget: what to fund first, what to measure before paying, what to refuse.",
+      "h1_fr": "GEO vs <i class=\"acc\">SEO</i> et AEO.",
+      "h1_en": "GEO vs <i class=\"acc\">SEO</i> and AEO.",
+      "definition_kicker_fr": "GEO vs SEO, de quoi parle-t-on ?",
+      "definition_kicker_en": "GEO vs SEO, what are we comparing?",
+      "lede_fr": "GEO vs SEO, c'est une différence de cible. Le SEO vous fait trouver dans les résultats de Google, le GEO (appelé parfois AEO) vise la <i>citation</i> dans les réponses des assistants. Je compare les deux pour décider d'un budget : quoi financer d'abord, quoi mesurer avant de payer, quoi refuser. Avant de commander, faites les contrôles de notre <a href=\"/ressources/guides/audit-geo-pme\">guide d'audit GEO</a>.",
+      "lede_en": "GEO vs SEO comes down to a difference of target. SEO gets you found in Google's results, GEO (sometimes called AEO) aims at being <i>cited</i> in assistants' answers. This comparison is for deciding a budget: what to fund first, what to measure before paying, what to refuse.",
       "badges": [
         {
           "label_fr": "Tableau de critères · verdict par cas",
@@ -132,7 +160,7 @@
         },
         {
           "label_fr": "Guide de Google sur l'IA générative",
-          "label_en": "Google sources read on 16 October 2026"
+          "label_en": "Google's guide on generative AI"
         },
         {
           "label_fr": "Le SEO reste le socle",
@@ -165,8 +193,30 @@
       "question_en": "What's the difference between GEO and SEO, and which to fund first?",
       "term_fr": "GEO vs SEO",
       "term_en": "GEO vs SEO",
-      "answer_fr": "Le SEO vise une position dans les résultats de Google, le GEO une citation dans la réponse rédigée d'un assistant comme ChatGPT, Claude ou Perplexity. Pour Google, viser ses réponses IA relève du SEO : son guide du 15 mai 2026 le dit. Financez d'abord des pages indexées et utiles. Une ligne GEO à part ne se justifie que pour les autres assistants, et se décide après un premier relevé. C'est mon ordre de dépense.",
-      "answer_en": "SEO aims at a position in Google's results, GEO at a citation in the written answer of an assistant such as ChatGPT, Claude or Perplexity. For Google, aiming at its AI answers is SEO: its 15 May 2026 guide says so. Fund indexed, useful pages first. A separate GEO line is only justified for the other assistants, and is decided after a first measurement. This is Waimia's reading."
+      "answer_fr": "Le SEO vise une position dans les résultats de Google, le GEO (appelé parfois AEO) une citation dans la réponse rédigée d'un assistant comme ChatGPT, Claude ou Perplexity. Pour Google, viser ses réponses IA relève du SEO : son guide du 15 mai 2026 le dit. Financez d'abord des pages indexées et utiles. Une ligne GEO à part ne se justifie que pour les autres assistants, et se décide après un premier relevé. C'est mon ordre de dépense.",
+      "answer_en": "SEO aims at a position in Google's results, GEO (sometimes called AEO) at a citation in the written answer of an assistant such as ChatGPT, Claude or Perplexity. For Google, aiming at its AI answers is SEO: its 15 May 2026 guide says so. Fund indexed, useful pages first. A separate GEO line is only justified for the other assistants, and is decided after a first measurement. This is Waimia's reading."
+    },
+    {
+      "type": "definition-extract",
+      "background": "paper-2",
+      "kicker_fr": "§ L'AEO en une définition",
+      "kicker_en": "§ AEO in one definition",
+      "statement_fr": "L'<i class=\"acc\">AEO</i>, pour answer engine optimization, désigne le travail pour être visible dans les réponses de la recherche par IA : Aperçus IA et Mode IA de Google, ChatGPT, Claude, Perplexity. Google cite ce terme avec celui de GEO (generative engine optimization) et dit que, de son point de vue, ce travail reste du SEO. Pour moi, l'AEO est un synonyme du GEO : le sigle change, pas le chantier.",
+      "statement_en": "<i class=\"acc\">AEO</i>, for answer engine optimization, is the work of being visible in the answers of AI search: Google's AI Overviews and AI Mode, ChatGPT, Claude, Perplexity. Google cites the term alongside GEO (generative engine optimization) and says that, from its point of view, this work is still SEO. To me, AEO is a synonym of GEO: the acronym changes, not the job.",
+      "pills": [
+        {
+          "label_fr": "AEO, answer engine",
+          "label_en": "AEO, answer engine"
+        },
+        {
+          "label_fr": "GEO, generative engine",
+          "label_en": "GEO, generative engine"
+        },
+        {
+          "label_fr": "SEO, le socle commun",
+          "label_en": "SEO, the shared foundation"
+        }
+      ]
     },
     {
       "type": "editorial-table-block",
@@ -176,8 +226,8 @@
       "kicker_en": "§ Decision criteria",
       "heading_fr": "GEO et SEO, critère par critère",
       "heading_en": "GEO and SEO, criterion by criterion",
-      "caption_fr": "Ma lecture du guide de Google du 15 mai 2026 (mis à jour le 10 juillet 2026), de l'aide de la Search Console et de l'étude Aggarwal et al. (KDD 2024). Aucun coût de marché n'est avancé : il dépend du périmètre.",
-      "caption_en": "Waimia's reading of Google's 15 May 2026 guide (updated 10 July 2026), the Search Console help and the Aggarwal et al. study (KDD 2024), reread on 16 October 2026. No market cost is given: it depends on scope.",
+      "caption_fr": "Ma lecture du guide de Google du 15 mai 2026 (mis à jour le 2 décembre 2026), de l'aide de la Search Console et de l'étude Aggarwal et al. (KDD 2024). Aucun coût de marché n'est avancé : il dépend du périmètre.",
+      "caption_en": "Waimia's reading of Google's 15 May 2026 guide (updated 2 December 2026), the Search Console help and the Aggarwal et al. study (KDD 2024). No market cost is given: it depends on scope.",
       "columns_fr": [
         "Critère",
         "SEO",
@@ -206,7 +256,7 @@
         ],
         [
           "Mesure",
-          "Search Console : clics, positions, et un rapport IA générative (impressions)",
+          "Search Console : clics, positions, et un rapport IA générative (clics, impressions, CTR)",
           "Relevé répété à la main sur un panel de questions : un taux de présence, pas un rang"
         ],
         [
@@ -248,7 +298,7 @@
         ],
         [
           "Measurement",
-          "Search Console: clicks, positions, and a generative AI report (impressions)",
+          "Search Console: clicks, positions, and a generative AI report (clicks, impressions, CTR)",
           "Hand-made, repeated record on a question panel: a presence rate, not a rank"
         ],
         [
@@ -345,8 +395,8 @@
           "kicker_en": "Consequence 03",
           "h3_fr": "Mesurer avant de payer",
           "h3_en": "Measure before paying",
-          "body_fr": "La Search Console donne les impressions de vos pages dans les fonctions d'IA de Google, pour tous les sites depuis le 31 août 2026. Pour les autres assistants, il faut un relevé répété à la main. Chiffrez le budget après un premier relevé, pas avant.",
-          "body_en": "Search Console gives the impressions of your pages in Google's AI features, for all sites since 31 August 2026. For the other assistants, you need a repeated hand-made record. Size the budget after a first record, not before.",
+          "body_fr": "La Search Console donne les clics et les impressions de vos pages dans les fonctions d'IA de Google, pour tous les sites depuis le 31 août 2026. Pour les autres assistants, il faut un relevé répété à la main. Chiffrez le budget après un premier relevé, pas avant.",
+          "body_en": "Search Console gives the clicks and impressions of your pages in Google's AI features, for all sites since 31 August 2026. For the other assistants, you need a repeated hand-made record. Size the budget after a first record, not before.",
           "points": [
             {
               "label_fr": "Rapport IA générative de la Search Console",
@@ -507,8 +557,14 @@
         {
           "q_fr": "Qu'est-ce que le GEO concrètement ?",
           "q_en": "What is GEO in practice?",
-          "a_fr": "GEO, pour Generative Engine Optimization, désigne le travail pour être cité par les moteurs de réponse. Le terme vient d'une étude de chercheurs de Princeton présentée à KDD 2024. Le SEO vise une position dans une liste de liens ; le GEO vise une mention dans une réponse rédigée, ce qui ne se mesure pas de la même façon.",
-          "a_en": "Generative Engine Optimization, a term coined in a Princeton researchers' study presented at KDD 2024: the work of being cited by answer engines. Where SEO aims for a position in a list of links, GEO aims for a mention inside a written answer."
+          "a_fr": "GEO, pour Generative Engine Optimization, désigne le travail pour être visible et cité dans les réponses des moteurs génératifs. Le terme vient d'une étude d'Aggarwal et de ses coauteurs, acceptée à KDD 2024. Le SEO vise une position dans une liste de liens ; le GEO vise une mention dans une réponse rédigée, ce qui ne se mesure pas de la même façon.",
+          "a_en": "Generative Engine Optimization, a term introduced by Aggarwal and co-authors in a study accepted at KDD 2024: the work of being visible and cited in the answers of generative engines. Where SEO aims for a position in a list of links, GEO aims for a mention inside a written answer."
+        },
+        {
+          "q_fr": "Qu'est-ce que l'AEO, et où se place-t-il entre le SEO et le GEO ?",
+          "q_en": "What is AEO, and where does it sit between SEO and GEO?",
+          "a_fr": "AEO signifie answer engine optimization, GEO generative engine optimization. Google cite les deux sigles comme des termes qui décrivent un travail de visibilité dans la recherche par IA, et dit que, de son point de vue, ce travail reste du SEO. Je les traite comme deux noms du même chantier : des pages indexées, des passages sourcés, un relevé des réponses. Le SEO en est le socle ; l'AEO et le GEO en sont la part qui vise la citation dans une réponse. Si un prestataire vend l'AEO comme un service distinct, demandez-lui ce qu'il fait de plus que le SEO.",
+          "a_en": "AEO stands for answer engine optimization, GEO for generative engine optimization. Google cites both as terms describing work on visibility in AI search, and says that, from its point of view, that work is still SEO. I treat them as two names for the same job: indexed pages, sourced passages, a record of the answers. SEO is the foundation; AEO and GEO are the part aimed at being cited in an answer. If a provider sells AEO as a separate service, ask what it does beyond SEO."
         },
         {
           "q_fr": "Pourquoi mon site bien référencé n'est jamais cité par les IA ?",
@@ -519,14 +575,14 @@
         {
           "q_fr": "Comment savoir si une IA cite ma marque ?",
           "q_en": "How do I know if an AI cites my brand?",
-          "a_fr": "Pour Google, la Search Console a un rapport « IA générative », étendu à tous les sites le 31 août 2026 : il donne les impressions de vos pages dans les Aperçus IA et le Mode IA, par page, pays, appareil et date. Pour ChatGPT, Claude et Perplexity, on mesure à la main : on pose les questions de votre marché, on note qui est cité, avec quelle source, et on recommence après travaux.",
-          "a_en": "For Google, Search Console has a “generative AI” report, extended to all sites on 31 August 2026: it gives the impressions of your pages in AI Overviews and AI Mode, by page, country, device and date. For ChatGPT, Claude and Perplexity, I found no equivalent in the publishers' documentation: we ask your market's questions, note who is cited, with which source, and repeat after the work."
+          "a_fr": "Pour Google, la Search Console a un rapport « IA générative », étendu à tous les sites le 31 août 2026 : il donne les clics, les impressions et le CTR de vos pages dans les Aperçus IA et le Mode IA, par page, pays, appareil et date. Pour ChatGPT, Claude et Perplexity, on mesure à la main : on pose les questions de votre marché, on note qui est cité, avec quelle source, et on recommence après travaux.",
+          "a_en": "For Google, Search Console has a “generative AI” report, extended to all sites on 31 August 2026: it gives the clicks, impressions and CTR of your pages in AI Overviews and AI Mode, by page, country, device and date. For ChatGPT, Claude and Perplexity, I found no equivalent in the publishers' documentation: we ask your market's questions, note who is cited, with which source, and repeat after the work."
         },
         {
           "q_fr": "Que dit Google d'une prestation « GEO » ou « AEO » ?",
           "q_en": "What does Google say about a “GEO” or “AEO” service?",
-          "a_fr": "Dans son guide de mai 2026, Google écrit que, de son point de vue, optimiser pour la recherche générative, c'est du SEO, et il invite à confronter les conseils « GEO » de tiers à sa documentation. Il ajoute qu'aucun outil tiers n'a accès à ses systèmes internes de classement ou d'IA, et liste ce qu'on peut ignorer côté Google : fichiers llms.txt, découpage en petits morceaux, réécriture pour l'IA, mentions artificielles. Quand un prestataire vend l'un de ces points comme indispensable à Google, je demande sur quoi il s'appuie.",
-          "a_en": "Its May 2026 guide writes that, from its point of view, optimising for generative search is SEO, and invites you to check third-party “GEO” advice against its documentation. It also says no third-party tool has access to its internal ranking or AI systems. It lists what you can ignore on Google's side: llms.txt files, chunking, rewriting for AI, inauthentic mentions."
+          "a_fr": "Dans son guide de mai 2026, Google écrit que, de son point de vue, optimiser pour la recherche générative, c'est du SEO, et il invite à confronter les conseils « GEO » de tiers à sa documentation. Sa page sur les conseils de tiers précise que les outils tiers n'ont pas accès à ses données internes de classement. Le guide liste ce qu'on peut ignorer côté Google : fichiers llms.txt, découpage en petits morceaux, réécriture pour l'IA, mentions artificielles. Quand un prestataire vend l'un de ces points comme indispensable à Google, je demande sur quoi il s'appuie.",
+          "a_en": "Its May 2026 guide writes that, from its point of view, optimising for generative search is SEO, and invites you to check third-party “GEO” advice against its documentation. Its page on third-party advice adds that third-party tools have no access to Google's internal ranking data. The guide lists what you can ignore on Google's side: llms.txt files, chunking, rewriting for AI, inauthentic mentions."
         },
         {
           "q_fr": "Faut-il deux stratégies de contenu séparées ?",
