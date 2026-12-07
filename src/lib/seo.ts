@@ -15,6 +15,7 @@ import {
   buildService,
   buildWebSite,
   SCHEMA_IDS,
+  absoluteUrl,
 } from './seo/schema-builder';
 
 /** JSON-LD `Organization` (identité unique du site). */
@@ -70,6 +71,34 @@ export function article(opts: {
  */
 export function faqPage(items: Array<{ q: string; a: string }>) {
   return buildFAQPage(items) ?? { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: [] };
+}
+
+/**
+ * JSON-LD `VideoObject`. À n'émettre que depuis la section qui AFFICHE la vidéo (media-block,
+ * media_kind video) : une vidéo balisée mais absente de la page est refusée par
+ * scripts/check-jsonld.mjs (règle honnêteté).
+ */
+export function videoObject(v: {
+  name: string;
+  description: string;
+  contentUrl: string;
+  thumbnailUrl: string;
+  uploadDate: string;
+  duration?: string;
+  inLanguage: string;
+}) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'VideoObject',
+    name: v.name,
+    description: v.description,
+    contentUrl: absoluteUrl(v.contentUrl),
+    thumbnailUrl: absoluteUrl(v.thumbnailUrl),
+    uploadDate: v.uploadDate,
+    ...(v.duration ? { duration: v.duration } : {}),
+    inLanguage: v.inLanguage,
+    publisher: { '@id': SCHEMA_IDS.organization },
+  };
 }
 
 /** JSON-LD `BreadcrumbList`. */

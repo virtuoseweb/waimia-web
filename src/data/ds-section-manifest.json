@@ -4710,10 +4710,6 @@
         "value": "#686159"
       },
       {
-        "name": "--muted-2",
-        "value": "#746C63"
-      },
-      {
         "name": "--paper",
         "value": "#F6F1E8"
       },
@@ -5683,7 +5679,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -33582,6 +33578,11 @@
         "constraint": "full | inset"
       },
       {
+        "name": "duration",
+        "type": "string",
+        "required": false
+      },
+      {
         "name": "height",
         "type": "number",
         "required": false
@@ -33593,9 +33594,29 @@
         "constraint": "image | svg | video | embed"
       },
       {
+        "name": "poster",
+        "type": "string",
+        "required": false
+      },
+      {
         "name": "src",
         "type": "string",
         "required": true
+      },
+      {
+        "name": "upload_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "video_title_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "video_title_fr",
+        "type": "string",
+        "required": false
       },
       {
         "name": "width",

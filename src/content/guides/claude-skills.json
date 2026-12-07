@@ -7,7 +7,7 @@
   "description_en": "Claude Skills: how they work, SKILL.md structure, sharing limits, security, 6 SMB examples and cost in time. Do it yourself or have it done.",
   "slug": "claude-skills",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
   "category": "claude",
   "cluster": "claude-pme",
   "tags": [
@@ -205,7 +205,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "7 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -216,6 +216,30 @@
       "term_en": "Claude Skill (Agent Skill)",
       "answer_fr": "Un skill Claude est un dossier qui contient une procédure écrite (le fichier SKILL.md) et, si besoin, des modèles ou des scripts. Claude garde en tête son nom et sa description, puis charge la procédure seulement quand une demande y correspond. Il fonctionne sur claude.ai, dans Claude Code et par l'API ; seuls claude.ai et Claude Code se synchronisent entre eux.",
       "answer_en": "A Claude skill is a folder holding a written procedure (the SKILL.md file) and, if needed, templates or scripts. Claude keeps its name and description in mind, then loads the procedure only when a request matches it. It works on claude.ai, in Claude Code and through the API; only claude.ai and Claude Code sync with each other."
+    },
+    {
+      "type": "media-block",
+      "background": "paper",
+      "display": "inset",
+      "media_kind": "video",
+      "src": "/videos/claude-skills-capsule.webm",
+      "poster": "/videos/claude-skills-capsule.jpg",
+      "width": 1280,
+      "height": 720,
+      "alt_fr": "Capsule animée sans son : ce qu'est un skill Claude, comment il se charge, comment il se partage et comment en écrire un bon.",
+      "alt_en": "Silent animated capsule: what a Claude skill is, how it loads, how it is shared and how to write a good one.",
+      "caption_fr": "Les skills Claude en six plans, sans son. Le texte affiché est transcrit juste en dessous.",
+      "caption_en": "Claude skills in six shots, without sound. The on-screen text (in French) is transcribed and translated just below.",
+      "video_title_fr": "Les skills Claude en six plans",
+      "video_title_en": "Claude skills in six shots",
+      "upload_date": "2026-12-07",
+      "duration": "PT1M17S"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"capsule-transcription\">Transcription de la capsule</h2><p>La capsule n'a pas de son. Voici le texte affiché, plan par plan.</p><ol><li>Un skill Claude est une procédure écrite que Claude relit au bon moment. Votre façon de chiffrer un devis, de relancer un impayé, de rédiger un compte rendu. À l'écran s'écrit le fichier <code>skills/relance-facture-impayee/SKILL.md</code>, dont l'extrait est détaillé plus bas.</li><li>Un dossier, un fichier SKILL.md : un en-tête de deux champs, puis la procédure. Et, si besoin, des modèles ou des scripts. Étiquette : « En-tête : un nom, une description » ; fichier compagnon : <code>modeles-relance.md</code>.</li><li>Claude garde en tête le nom et la description. Il charge la procédure seulement quand une demande y correspond. Étiquettes : « Toujours chargés : ~100 tokens » et « Procédure : chargée au déclenchement » ; « Votre demande » : « Rédige la relance de cette facture impayée. »</li><li>Il s'installe une fois. Sur Team et Enterprise, il se partage à toute une équipe.</li><li>Un bon skill fixe une procédure qui existe déjà. On l'écrit avec ses exceptions et ses interdits, puis on teste sur trois cas réels. Liste cochée : « Description : quoi et quand, avec vos mots », « Interdits écrits noir sur blanc », « Trois essais : normal, incomplet, hors sujet ».</li><li>Vos procédures en skills qui tournent, pour toute l'équipe. Un audit gratuit repère les tâches qui valent un skill. Bouton : <a href=\"/contact?offer=audit-ia-pme&intent=audit\">Réserver l'audit gratuit</a>, waimia.com.</li></ol>",
+      "html_en": "<h2 id=\"capsule-transcription\">Capsule transcript</h2><p>The capsule has no sound and its on-screen text is in French. Here is that text in English, shot by shot.</p><ol><li>A Claude skill is a written procedure that Claude rereads at the right moment. Your way of pricing a quote, chasing an unpaid invoice, writing meeting minutes. On screen, the file <code>skills/relance-facture-impayee/SKILL.md</code> is typed out; the excerpt is detailed further down.</li><li>A folder, a SKILL.md file: a two-field header, then the procedure. And, if needed, templates or scripts. Label: “Header: a name, a description”; companion file: <code>modeles-relance.md</code>.</li><li>Claude keeps the name and the description in mind. It loads the procedure only when a request matches it. Labels: “Always loaded: ~100 tokens” and “Procedure: loaded when triggered”; “Your request”: “Write the reminder for this unpaid invoice.”</li><li>It is installed once. On Team and Enterprise, it can be shared with a whole team.</li><li>A good skill fixes a procedure that already exists. You write it down with its exceptions and prohibitions, then test it on three real cases. Checklist: “Description: what and when, in your words”, “Prohibitions written down in black and white”, “Three tests: normal, incomplete, off-topic”.</li><li>Your procedures as working skills, for the whole team. A free audit spots the tasks worth a skill. Button: <a href=\"/contact?offer=audit-ia-pme&intent=audit\">Book the free audit</a>, waimia.com.</li></ol>"
     },
     {
       "type": "key-metric-grid",

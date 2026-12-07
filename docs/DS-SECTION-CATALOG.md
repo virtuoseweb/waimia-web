@@ -2922,9 +2922,14 @@
 | `caption_en` | string | non |  |  |
 | `caption_fr` | string | non |  |  |
 | `display` | enum | non |  | full | inset |
+| `duration` | string | non |  |  |
 | `height` | number | non |  |  |
 | `media_kind` | enum | oui |  | image | svg | video | embed |
+| `poster` | string | non |  |  |
 | `src` | string | oui |  |  |
+| `upload_date` | string | non |  |  |
+| `video_title_en` | string | non |  |  |
+| `video_title_fr` | string | non |  |  |
 | `width` | number | non |  |  |
 
 **Tokens** : `--hairline` `--ink` `--paper` `--paper-2` `--paper-3` `--section-base` `--space-4` `--wrap-prose`

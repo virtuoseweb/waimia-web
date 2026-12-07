@@ -1,5 +1,7 @@
 ---
 import type { SectionByType } from '@waimia/ds-kernel';
+import JsonLd from '../seo/JsonLd.astro';
+import { videoObject } from '../../lib/seo';
 
 interface Props {
   data: SectionByType<'media-block'>;
@@ -9,8 +11,23 @@ const { data, lang } = Astro.props;
 const isFr = lang === 'fr';
 const caption = isFr ? data.caption_fr : data.caption_en;
 const alt = isFr ? data.alt_fr : data.alt_en;
+const videoTitle = isFr ? data.video_title_fr : data.video_title_en;
+// VideoObject seulement pour une vidéo affichée, titrée, datée, avec affiche et description.
+const videoLd =
+  data.media_kind === 'video' && videoTitle && data.upload_date && data.poster && alt
+    ? videoObject({
+        name: videoTitle,
+        description: alt,
+        contentUrl: data.src,
+        thumbnailUrl: data.poster,
+        uploadDate: data.upload_date,
+        duration: data.duration,
+        inLanguage: isFr ? 'fr-FR' : 'en-US',
+      })
+    : null;
 ---
 
+{videoLd && <JsonLd data={videoLd} />}
 <figure class="media-block" data-bg={data.background} data-kind={data.media_kind} data-display={data.display}>
   <div class="wrap-wide">
   {/* alt fourni par l'editeur = image de contenu ; vide = decorative assumee (WCAG 1.1.1). */}
@@ -25,8 +42,21 @@ const alt = isFr ? data.alt_fr : data.alt_en;
       class="media-block__img"
     />
   )}
+  {/* Vidéo : lecture à la demande (pas d'autoplay, preload none), affiche optionnelle, muette et
+      en ligne sur mobile (capsules sans piste son) ; width/height réservent la hauteur avant chargement. */}
   {data.media_kind === 'video' && (
-    <video src={data.src} controls preload="none" class="media-block__video" />
+    <video
+      src={data.src}
+      poster={data.poster}
+      width={data.width}
+      height={data.height}
+      aria-label={alt}
+      controls
+      muted
+      playsinline
+      preload="none"
+      class="media-block__video"
+    />
   )}
   {data.media_kind === 'embed' && (
     <iframe src={data.src} class="media-block__embed" loading="lazy" title={alt ?? ''} />
