@@ -1,9 +1,9 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
-  "title_fr": "Relance automatisée des devis et des factures · Waimia",
-  "seoTitle_fr": "Relance automatisée de devis et factures : étapes et pièges",
+  "title_fr": "Relance automatique des devis et des factures · Waimia",
+  "seoTitle_fr": "Relance automatique de devis et factures : étapes et pièges",
   "title_en": "Automated follow-ups for quotes and invoices · Waimia",
-  "description_fr": "Relance automatisée des devis et des factures : l'ordre des vérifications avant chaque envoi, ce qui casse, un scénario illustratif. Dès {{prix.sprint}} € HT.",
+  "description_fr": "Relance automatique des devis et des factures : l'ordre des vérifications avant chaque envoi, ce qui casse, un scénario illustratif. Dès {{prix.sprint}} € HT.",
   "description_en": "Automated follow-ups for quotes and invoices: the order of checks before each send, what breaks, an illustrative scenario. From €{{prix.sprint.en}} excl. VAT.",
   "slug": "sequences-de-suivi",
   "publishedAt": "2026-07-13T00:00:00.000Z",
@@ -102,9 +102,9 @@
       },
       "kicker_fr": "§ Relance automatisée",
       "kicker_en": "§ Automated follow-ups",
-      "h1_fr": "<i class=\"acc\">Relance automatisée</i> des devis et des factures",
+      "h1_fr": "<i class=\"acc\">Relance automatique</i> des devis et des factures",
       "h1_en": "<i class=\"acc\">Automated follow-ups</i> for quotes and invoices",
-      "lede_fr": "Un devis est parti, le client ne dit rien. Une relance automatisée envoie un message à date fixe tant qu'il n'a ni répondu, ni signé, ni payé, et s'arrête dès que l'un des trois arrive. Ce qui la rend fiable, ce n'est pas le texte : c'est l'ordre des vérifications avant chaque envoi. Nous la branchons sur votre CRM et votre facturation, et votre commercial valide chaque envoi.",
+      "lede_fr": "Un devis est parti, le client ne dit rien. Une relance automatique de devis envoie un message à date fixe tant qu'il n'a ni répondu, ni signé, ni payé, et s'arrête dès que l'un des trois arrive. Ce qui la rend fiable, ce n'est pas le texte : c'est l'ordre des vérifications avant chaque envoi. Nous la branchons sur votre CRM et votre facturation, et votre commercial valide chaque envoi.",
       "lede_en": "An automated follow-up sends a message on a set date as long as the client has not replied, signed or paid, and stops as soon as one of the three happens. What makes it reliable is not the text, it is the order of checks before each send. Waimia wires it to your CRM and invoicing, and the salesperson approves the send.",
       "badges": [
         {

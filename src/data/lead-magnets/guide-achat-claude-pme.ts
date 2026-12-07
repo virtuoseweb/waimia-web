@@ -7,12 +7,12 @@ import type { LeadMagnetPage } from './types';
 
 export const data: LeadMagnetPage = {
   slug: 'guide-achat-claude-pme',
-  title_fr: "Guide d'achat Claude pour PME : plan, coût, configuration",
-  title_en: "Claude buyer's guide for SMBs: plan, cost, setup",
+  title_fr: "Guide d'achat Claude 2026 pour PME : plan, coût, configuration",
+  title_en: "Claude 2026 buyer's guide for SMBs: plan, cost, setup",
   kicker_fr: 'PDF · Dirigeants et responsables de PME',
   kicker_en: 'PDF · SMB owners and managers',
   promise_fr:
-    "Quelle offre Claude prendre, pour quel budget, et comment la configurer dès le premier jour. Trois budgets calculés pour 5, 15 et 40 personnes, avec les formules et les hypothèses écrites, les pièges d'achat et les questions à poser avant de signer.",
+    "Le guide d'achat Claude 2026 : quelle offre prendre, pour quel budget, et comment la configurer dès le premier jour. Trois budgets calculés pour 5, 15 et 40 personnes, avec les formules et les hypothèses écrites, les pièges d'achat et les questions à poser avant de signer.",
   promise_en:
     "Choose the right Claude plan, cost your team's budget and set it up properly from day one. Three budgets worked out for 5, 15 and 40 people, with formulas and assumptions written out, buying traps and the questions to ask before signing.",
   format_fr: 'PDF A4 · 14 pages',
