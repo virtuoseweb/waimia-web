@@ -7233,6 +7233,14 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/exemples-landing-pages",
+    "title": "Exemples landing pages",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/ressources/guides",
     "title": "Guides",
     "group": "ressources",
@@ -15849,6 +15857,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/diagnostics/maturite-ia",
       "/ressources/diagnostics/referent-ia",
       "/ressources/diagnostics/site-web-intelligent",
+      "/ressources/exemples-landing-pages",
       "/ressources/guides",
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/agent-ia-definition",
