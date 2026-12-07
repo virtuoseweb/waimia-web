@@ -286,6 +286,14 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/branding"
     ]
   },
+  "cost-already-paid": {
+    "count": 3,
+    "pages": [
+      "/services/agent-support-client",
+      "/services/applications-internes",
+      "/services/automatisations"
+    ]
+  },
   "cta-band": {
     "count": 3,
     "pages": [

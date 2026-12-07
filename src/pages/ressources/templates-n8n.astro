@@ -1,0 +1,148 @@
+---
+export const prerender = true;
+
+// Page SSG · /ressources/templates-n8n · bibliothèque de 10 modèles de workflow n8n à télécharger (JSON).
+// Route explicite (pas de collection) : la page rend des sections CATALOGUÉES (hero-split-media,
+// direct-answer, editorial-table-block, editorial-prose, faq-accordion, footer-cta-band) via
+// SectionsRenderer, comme /audit-ia-pme. Le contenu vit dans src/data/templates-n8n.ts ; les fichiers
+// JSON sont servis depuis public/templates-n8n/. Un seul fichier de page (règle des deux pages
+// programmatiques par semaine), pas de [slug] par modèle.
+// Décision de Simon du 7 décembre 2026 (Q19) : publié sans preuve d'exécution, indexé, sans
+// « testé » ni « éprouvé » : la page dit que les modèles sont à importer puis à adapter.
+
+import Base from '../../layouts/Base.astro';
+import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
+import MastheadBar from '../../components/sections/MastheadBar.astro';
+import { buildArticle } from '../../lib/seo/schema-builder';
+import { SITE } from '../../site.config';
+import {
+  TEMPLATES_N8N,
+  TEMPLATES_N8N_SOURCES,
+  templatesIntroHtml,
+  templatesBodyHtml,
+  templatesSourcesHtml,
+} from '../../data/templates-n8n';
+
+const seoTitle = 'Templates n8n : 10 workflows à télécharger (JSON)';
+const description =
+  "Templates n8n pour PME : 10 workflows JSON à importer (tri d'e-mails, relances, factures, leads, veille, SAV), avec Claude. À adapter à vos comptes.";
+
+const nb = (s: string) => s.replace(/([^\s>]) ([:;?!»])/g, '$1 $2');
+
+const sections = [
+  {
+    type: 'hero-split-media',
+    background: 'paper',
+    kicker_fr: '§ Ressources · Templates n8n',
+    h1_fr: 'Templates n8n : <i class="acc">dix workflows à importer et à adapter</i>',
+    lede_fr: nb(
+      "Ces templates n8n sont dix workflows pour PME, en fichiers JSON à importer dans n8n : tri des e-mails, relance des devis et des factures, qualification de leads, veille, rapport de KPI, onboarding, SAV et publication LinkedIn. Ils appellent Claude quand le texte change à chaque fois. Ils n'ont pas été exécutés sur vos comptes : on les importe, on les adapte, on les essaie à la main.",
+    ),
+    badges: [{ label_fr: 'Fichiers JSON sans identifiant' }, { label_fr: 'Documentation lue le 7 décembre 2026' }, { label_fr: '10 modèles' }],
+    cta_primary: { label_fr: 'Réserver l\'audit gratuit', href: '/contact?offer=audit-ia-pme&intent=audit', variant: 'primary' },
+    cta_secondary: { label_fr: 'On l\'installe pour vous', href: '/services/automatisation-n8n', variant: 'ghost' },
+    illustration: {
+      src: '/images/illustrations/ds/mcp-standard-bleu-paper.webp',
+      alt_fr: 'Une opératrice relie par des câbles un standard géant à trois machines posées au loin',
+      alt_en: 'An operator wires a giant switchboard to three machines standing in the distance',
+      side: 'right',
+    },
+  },
+  {
+    type: 'author-byline',
+    background: 'paper',
+    authorId: 'simon-beros',
+    name: 'Simon Beros',
+    role_fr: 'Fondateur de Waimia · ingénieur IA et automatisation',
+    role_en: 'Founder of Waimia · AI and automation engineer',
+    profileHref: '/equipe/simon-beros',
+    publishedDate: '7 décembre 2026',
+    updatedDate: '7 décembre 2026',
+  },
+  {
+    type: 'direct-answer',
+    background: 'paper-2',
+    question_fr: 'Où trouver des templates n8n pour une PME française ?',
+    term_fr: 'Réponse courte',
+    answer_fr: nb(
+      "Ici : dix templates n8n en JSON, à télécharger un par un. Chacun décrit le problème métier, les nœuds, les prérequis et l'installation en trois étapes. Importez le fichier, rattachez vos comptes, lancez une exécution manuelle puis activez. Les modèles n'ont pas été exécutés sur vos comptes : ils sont à adapter, et rien n'y part chez un client sans relecture.",
+    ),
+  },
+  { type: 'editorial-prose', background: 'paper', html_fr: templatesIntroHtml },
+  {
+    type: 'editorial-table-block',
+    background: 'paper-2',
+    kicker_fr: '§ Les dix modèles',
+    heading_fr: 'Les templates n8n en un coup d\'œil',
+    caption_fr: 'Chaque modèle a sa fiche plus bas, avec les nœuds, les prérequis, l\'installation et le lien de téléchargement du fichier JSON.',
+    columns_fr: ['Modèle', 'Déclencheur', 'Fichier'],
+    rows_fr: TEMPLATES_N8N.map((t) => [
+      t.nom,
+      nb(t.declencheur),
+      `${t.slug}.json`,
+    ]),
+    variant: 'default',
+  },
+  { type: 'editorial-prose', background: 'paper', html_fr: `<h2>Les dix modèles, un par un</h2>${templatesBodyHtml.join('')}` },
+  { type: 'editorial-prose', background: 'paper-2', html_fr: templatesSourcesHtml },
+  {
+    type: 'faq-accordion',
+    background: 'paper',
+    h2_fr: 'Templates n8n : questions fréquentes',
+    items: [
+      {
+        q_fr: 'Comment importer un template n8n ?',
+        a_fr: nb("Téléchargez le fichier JSON, ouvrez n8n, créez un workflow, puis menu du workflow et « Import from File ». L'import par adresse a été retiré dans n8n 3.0, selon la documentation lue le 7 décembre 2026."),
+      },
+      {
+        q_fr: 'Ces templates n8n ont-ils été exécutés ?',
+        a_fr: nb("Non, pas sur vos comptes : ce sont des modèles à importer puis à adapter (identifiants, comptes, colonnes, consignes). Lancez toujours une exécution manuelle sur une donnée de test avant d'activer le workflow."),
+      },
+      {
+        q_fr: 'Faut-il une clé d\'API pour utiliser Claude dans ces workflows ?',
+        a_fr: nb("Oui, une clé d'API Anthropic, que vous enregistrez dans un identifiant n8n de type Header Auth. Elle n'est jamais dans les fichiers. Le coût dépend du modèle choisi et du volume : consultez la grille tarifaire d'Anthropic avant de l'estimer."),
+      },
+      {
+        q_fr: 'Puis-je utiliser Make ou Zapier à la place ?',
+        a_fr: nb("Les fichiers sont au format n8n et ne s'importent que dans n8n. La logique se reconstruit dans un autre outil ; le comparatif n8n ou Make donne les critères de choix."),
+      },
+    ],
+  },
+  {
+    type: 'footer-cta-band',
+    background: 'ink',
+    rounded: true,
+    kicker_fr: '§ Templates n8n',
+    h2_fr: 'Un modèle importé n\'est pas encore votre workflow.',
+    subtitle_fr: nb("On l'installe pour vous : connexion à vos comptes, adaptation à vos données, workflow d'erreur et supervision. L'audit de 45 minutes est gratuit et dit par quel modèle commencer."),
+    buttons: [
+      { label_fr: 'Réserver l\'audit gratuit', href: '/contact?offer=audit-ia-pme&intent=audit', variant: 'primary' },
+      { label_fr: 'Notre service n8n', href: '/services/automatisation-n8n', variant: 'ghost' },
+    ],
+  },
+] as any[];
+
+// JSON-LD métier : un Article, comme les guides. BreadcrumbList vient de <MastheadBar>, FAQPage de
+// la section `faq-accordion` (source canonique) : pas de doublon ajouté ici.
+const articleLd = buildArticle({
+  headline: 'Templates n8n : 10 workflows à télécharger (JSON)',
+  description,
+  datePublished: '2026-12-07',
+  dateModified: '2026-12-07',
+  mainEntityOfPage: `${SITE.url}/ressources/templates-n8n`,
+  articleSection: 'Automatisation',
+  citation: TEMPLATES_N8N_SOURCES.map((s) => s.url),
+});
+---
+
+<Base title={seoTitle} description={description} jsonLd={[articleLd]}>
+  <MastheadBar
+    lang="fr"
+    items={[
+      { label: 'Accueil', href: '/' },
+      { label: 'Ressources', href: '/ressources' },
+      { label: 'Templates n8n' },
+    ]}
+  />
+  <SectionsRenderer sections={sections} lang="fr" />
+</Base>

@@ -365,7 +365,9 @@ const services = defineCollection({
 //     src/pages/lp/[...slug].astro (sans masthead, noindex). ───
 const lp = defineCollection({
   loader: glob({ pattern: '**/*.json', base: './src/content/lp' }),
-  schema: composablePageSchema,
+  // `gabarit: "landing"` : la page passe par le template 13 emplacements (src/lib/templates/landing.ts,
+  // pack SEO/GEO 16.6, L1). Absent : rendu `sections` historique, à l'identique.
+  schema: composablePageSchema.extend({ gabarit: z.literal('landing').optional() }),
 });
 
 // ─── Collections v7 (refonte SEO/GEO) ───

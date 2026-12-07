@@ -230,6 +230,7 @@ import closingCtaBandComponent from '../sections/closing-cta-band/Component.astr
 import offerRailComponent from '../sections/offer-rail/Component.astro';
 import marketCasesComponent from '../sections/market-cases/Component.astro';
 import projectEstimatorComponent from '../sections/project-estimator/Component.astro';
+import costAlreadyPaidComponent from '../sections/cost-already-paid/Component.astro';
 
 export const SECTION_COMPONENTS: Record<SectionType, AstroComponent> = {
   'hero-form-inline': heroFormInlineComponent,
@@ -457,4 +458,5 @@ export const SECTION_COMPONENTS: Record<SectionType, AstroComponent> = {
   'offer-rail': offerRailComponent,
   'market-cases': marketCasesComponent,
   'project-estimator': projectEstimatorComponent,
+  'cost-already-paid': costAlreadyPaidComponent,
 };

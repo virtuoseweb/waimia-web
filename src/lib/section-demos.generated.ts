@@ -230,6 +230,7 @@ import { demo as closingCtaBandDemo } from '../sections/closing-cta-band/demo';
 import { demo as offerRailDemo } from '../sections/offer-rail/demo';
 import { demo as marketCasesDemo } from '../sections/market-cases/demo';
 import { demo as projectEstimatorDemo } from '../sections/project-estimator/demo';
+import { demo as costAlreadyPaidDemo } from '../sections/cost-already-paid/demo';
 
 export const SECTION_DEMOS: Record<SectionType, DemoData> = {
   'hero-form-inline': heroFormInlineDemo,
@@ -457,4 +458,5 @@ export const SECTION_DEMOS: Record<SectionType, DemoData> = {
   'offer-rail': offerRailDemo,
   'market-cases': marketCasesDemo,
   'project-estimator': projectEstimatorDemo,
+  'cost-already-paid': costAlreadyPaidDemo,
 };
