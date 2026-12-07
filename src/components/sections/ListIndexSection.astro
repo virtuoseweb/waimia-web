@@ -4,6 +4,8 @@
 import type { SectionByType } from '@waimia/ds-kernel';
 import { langFromPath } from '../../lib/i18n';
 import Kicker from '../ui/atoms/Kicker.astro';
+import Button from '../ui/atoms/Button.astro';
+import { quickCallCta } from '../../lib/quick-call';
 
 interface Props {
   data?: SectionByType<'list-index-section'>;
@@ -28,6 +30,9 @@ const finalKicker = kicker ?? (isFr ? data?.kicker_fr : data?.kicker_en) ?? '';
 const filtersHtml = isFr ? data?.filters_html_fr : data?.filters_html_en;
 const listHtml = isFr ? data?.list_html_fr : data?.list_html_en;
 const hasFilters = Astro.slots.has('filters') || Boolean(filtersHtml);
+// CTA sous le lede, au-dessus de la ligne de flottaison. Champ `cta` absent : appel de
+// 15 minutes (src/lib/quick-call.ts), promesse sans silo.
+const cta = data?.cta ?? quickCallCta();
 ---
 
 <section class="list-hd" data-bg={data?.background}>
@@ -39,6 +44,11 @@ const hasFilters = Astro.slots.has('filters') || Boolean(filtersHtml);
     <p class="list-lede">
       {Astro.slots.has('lede') ? <slot name="lede" /> : <Fragment set:html={finalDescription} />}
     </p>
+    <div class="list-cta">
+      <Button href={cta.href} variant={cta.variant === 'ghost' ? 'ghost' : 'primary'} size="lg">
+        {isFr ? cta.label_fr : cta.label_en}
+      </Button>
+    </div>
 
     {hasFilters && (
       <div class="list-filters">
@@ -84,6 +94,7 @@ const hasFilters = Astro.slots.has('filters') || Boolean(filtersHtml);
     line-height: var(--leading-lede);
     text-wrap: pretty;
   }
+  .list-cta { margin: var(--space-6) 0 0; }
   .list-filters {
     margin-top: var(--space-9);
     display: flex;

@@ -6,6 +6,7 @@
 import type { SectionByType } from '@waimia/ds-kernel';
 import Kicker from '../../components/ui/atoms/Kicker.astro';
 import Button from '../../components/ui/atoms/Button.astro';
+import { AUDIT_BOOKING_HREF, AUDIT_BOOKING_LABEL } from '../../data/conversion';
 
 interface Props {
   data: SectionByType<'engagement-ledger'>;
@@ -22,6 +23,11 @@ const footnote = isFr ? data.footnote_fr : data.footnote_en;
 const uid = `ledger-${Math.random().toString(36).slice(2, 8)}`;
 // Niveau des titres de ligne : h2 quand la section porte le h1 de la page, h3 sinon.
 const RowHeading = h1 ? 'h2' : 'h3';
+// CTA de l'en-tête, seulement en tête de page (h1) : champ `cta` absent, réservation de
+// l'audit gratuit (src/data/conversion.ts), le CTA des pages commerciales.
+const headCta = h1
+  ? (data.cta ?? { label_fr: AUDIT_BOOKING_LABEL.fr, label_en: AUDIT_BOOKING_LABEL.en, href: AUDIT_BOOKING_HREF })
+  : undefined;
 ---
 
 <section class:list={['ledger sec-base', h1 && 'ledger--page']} data-bg={data.background} aria-labelledby={`${uid}-title`}>
@@ -31,6 +37,11 @@ const RowHeading = h1 ? 'h2' : 'h3';
       {h1 && <h1 id={`${uid}-title`} class="ledger__title" set:html={h1} />}
       {!h1 && h2 && <h2 id={`${uid}-title`} class="ledger__title sec-base-h2" set:html={h2} />}
       {lede && <p class="ledger__lede">{lede}</p>}
+      {headCta && (
+        <div class="ledger__head-cta">
+          <Button href={headCta.href} variant="primary" size="lg">{isFr ? headCta.label_fr : headCta.label_en}</Button>
+        </div>
+      )}
     </header>
 
     <ol class="ledger__rows">
@@ -104,6 +115,7 @@ const RowHeading = h1 ? 'h2' : 'h3';
     color: var(--ink);
     text-wrap: balance;
   }
+  .ledger__head-cta { margin-top: var(--space-2); }
   .ledger__lede {
     margin: 0;
     max-width: 62ch;

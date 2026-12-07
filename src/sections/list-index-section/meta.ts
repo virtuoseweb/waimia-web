@@ -13,11 +13,11 @@ export const meta: SectionMeta = {
     contentMode: 'instance',
     effects: ['scroll-reveal'],
     interactions: ['scroll'],
-    elements: [],
+    elements: ['buttons'],
     layoutFacets: ['1-col'],
     tags: ['index', 'listing', 'filters', 'resources'],
     status: 'stable',
-    description_fr: 'Masthead de listing avec filtres optionnels, conteneur de liste ouvert et footer custom.',
-    description_en: 'Listing masthead with optional filters, open list container, and custom footer.',
+    description_fr: 'Masthead de listing avec bouton sous le lede (champ cta, appel de 15 minutes par défaut), filtres optionnels, conteneur de liste ouvert et footer custom.',
+    description_en: 'Listing masthead with a button under the lede (cta field, 15-minute call by default), optional filters, open list container, and custom footer.',
   
 };
