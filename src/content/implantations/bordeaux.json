@@ -58,7 +58,7 @@
     },
     {
       "q": "Combien coûte une mission ?",
-      "a": "L'audit de 45 minutes est gratuit. Si une suite a du sens, le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, comme sur la page tarifs. Le reste se chiffre sur devis, une fois le périmètre connu."
+      "a": "L'audit de 45 minutes est gratuit. Si une suite a du sens, le sprint de cadrage pour lancer un projet coûte {{prix.sprint}} € HT pour 10 heures, comme sur la page tarifs. Le reste se chiffre sur devis, une fois le périmètre connu."
     }
   ],
   "faq_en": [
@@ -88,7 +88,7 @@
     },
     {
       "q": "How much does an engagement cost?",
-      "a": "The 45-minute audit is free. After that, the scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours, as listed on the pricing page. Everything else is quoted after the audit, once the scope is known."
+      "a": "The 45-minute audit is free. After that, the scoping sprint to launch a project is €{{prix.sprint.en}} excl. VAT for 10 hours, as listed on the pricing page. Everything else is quoted after the audit, once the scope is known."
     }
   ],
   "sections": [
@@ -141,8 +141,8 @@
       "question_en": "Where is the Waimia AI agency in Bordeaux?",
       "term_fr": "Agence IA à Bordeaux",
       "term_en": "AI agency in Bordeaux",
-      "answer_fr": "Waimia est installée au 221 avenue de la République, 33200 Bordeaux, dans le quartier de Caudéran. Nous y concevons des automatisations, mettons des agents IA en production dans vos outils et formons les équipes de PME et d'ETI. L'audit de 45 minutes est gratuit, chez vous ou en visio.",
-      "answer_en": "Waimia's headquarters are in Bordeaux: 221 avenue de la République, 33200 Bordeaux, in the Caudéran district. Simon Beros automates your processes, puts AI agents into production in your tools and trains your team. The 45-minute audit is free, at your premises or by video."
+      "answer_fr": "Waimia, agence IA locale, est installée au 221 avenue de la République, 33200 Bordeaux, dans le quartier de Caudéran. Nous y conduisons vos projets du diagnostic à la production (automatisations, agents IA dans vos outils) et formons les équipes de PME et d'ETI. L'audit de 45 minutes est gratuit, chez vous ou en visio.",
+      "answer_en": "Waimia, a local AI agency, has its headquarters in Bordeaux: 221 avenue de la République, 33200 Bordeaux, in the Caudéran district. Simon Beros takes your projects from diagnosis to production (automations, AI agents in your tools) and trains your team. The 45-minute audit is free, at your premises or by video."
     },
     {
       "type": "editorial-prose",
@@ -175,8 +175,8 @@
         {
           "title_fr": "Pilote en production",
           "title_en": "Pilot in production",
-          "body_fr": "Un premier processus tourne dans vos outils, sur de vrais cas. Les actions sensibles passent par une validation humaine.",
-          "body_en": "A first process runs in your tools, on real cases, with human approval on sensitive actions."
+          "body_fr": "Un premier projet IA tourne dans vos outils, sur de vrais cas. Les actions sensibles passent par une validation humaine.",
+          "body_en": "A first AI project runs in your tools, on real cases, with human approval on sensitive actions."
         },
         {
           "title_fr": "Mesure",
@@ -197,8 +197,8 @@
       "background": "ink",
       "h2_fr": "Où en est votre entreprise avec l'IA ?",
       "h2_en": "Where does your company stand with AI?",
-      "body_fr": "Le diagnostic de maturité prend quelques minutes. Il donne un niveau et une première piste, affichés tout de suite ; vous pouvez aussi les recevoir par e-mail.",
-      "body_en": "The maturity diagnostic takes a few minutes and gives you a level and a first lead. The result shows right away; you can also receive it by e-mail.",
+      "body_fr": "Le diagnostic de maturité prend quelques minutes. Il donne un niveau et une première piste pour votre stratégie IA, affichés tout de suite ; vous pouvez aussi les recevoir par e-mail.",
+      "body_en": "The maturity diagnostic takes a few minutes and gives you a level and a first lead for your AI strategy. The result shows right away; you can also receive it by e-mail.",
       "cta_primary": {
         "label_fr": "Faire le diagnostic",
         "label_en": "Take the diagnostic",
@@ -286,8 +286,8 @@
         {
           "q_fr": "Combien coûte une mission ?",
           "q_en": "How much does an engagement cost?",
-          "a_fr": "L'audit de 45 minutes est gratuit. Si une suite a du sens, le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, comme sur la page tarifs. Le reste se chiffre sur devis, une fois le périmètre connu.",
-          "a_en": "The 45-minute audit is free. After that, the scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours, as listed on the pricing page. Everything else is quoted after the audit, once the scope is known."
+          "a_fr": "L'audit de 45 minutes est gratuit. Si une suite a du sens, le sprint de cadrage pour lancer un projet coûte {{prix.sprint}} € HT pour 10 heures, comme sur la page tarifs. Le reste se chiffre sur devis, une fois le périmètre connu.",
+          "a_en": "The 45-minute audit is free. After that, the scoping sprint to launch a project is €{{prix.sprint.en}} excl. VAT for 10 hours, as listed on the pricing page. Everything else is quoted after the audit, once the scope is known."
         }
       ]
     },
