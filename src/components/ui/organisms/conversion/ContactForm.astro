@@ -12,6 +12,7 @@ import FormGuard from '../../atoms/FormGuard.astro';
 // de la page (/contact) à partir de l'URL : ?offer=audit-ia-pme&intent=audit.
 import './form.css';
 import { CONTACT_SUBJECTS } from '../../../../data/conversion';
+import { CONTACT_BESOINS, CONTACT_BUDGETS } from '../../../../data/contact-choices';
 import { SITE } from '../../../../site.config';
 
 interface Props {
@@ -39,6 +40,26 @@ const id = (k: string) => `${idPrefix}-${k}`;
     <select class="cv-select" id={id('subject')} name="subject" data-contact-subject>
       {CONTACT_SUBJECTS.map((s) => (
         <option value={s.value}>{s.label}</option>
+      ))}
+    </select>
+  </div>
+
+  <div class="cv-field">
+    <label class="cv-label" for={id('besoin')}>Votre besoin <span class="cv-opt">(facultatif)</span></label>
+    <select class="cv-select" id={id('besoin')} name="besoin">
+      <option value="">Choisir</option>
+      {CONTACT_BESOINS.map((o) => (
+        <option value={o.value}>{o.label}</option>
+      ))}
+    </select>
+  </div>
+
+  <div class="cv-field">
+    <label class="cv-label" for={id('budget')}>Budget envisagé <span class="cv-opt">(facultatif)</span></label>
+    <select class="cv-select" id={id('budget')} name="budget">
+      <option value="">Choisir</option>
+      {CONTACT_BUDGETS.map((o) => (
+        <option value={o.value}>{o.label}</option>
       ))}
     </select>
   </div>

@@ -12,6 +12,7 @@ import { hasTiming, isBotSubmission } from "../../lib/honeypot";
 import { sendSuspectAlert } from "../../lib/suspect-alert";
 import { isValidPhone } from "../../lib/phone";
 import { SITE } from "../../site.config";
+import { BesoinSchema, BudgetSchema, libelleBesoin, libelleBudget } from "../../data/contact-choices";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, leadSourceRows, refererPath } from "../../lib/lead-source";
 
 export const prerender = false;
@@ -72,6 +73,9 @@ const ContactSchema = z.object({
   role: z.string().max(100).optional(),
   /** Objet choisi dans le formulaire (audit, projet, formation, autre). */
   subject: z.enum(["audit", "projet", "formation", "autre"]).optional(),
+  /** Besoin et budget : choix fermés facultatifs (src/data/contact-choices.ts), hors liste = ignoré. */
+  besoin: BesoinSchema,
+  budget: BudgetSchema,
   /** Paramètres d'URL d'origine (?offer=…&intent=…), slugs uniquement. */
   offer: z.string().regex(/^[a-z0-9-]{1,60}$/).optional().or(z.literal("")),
   intent: z.string().regex(/^[a-z0-9-]{1,40}$/).optional().or(z.literal("")),
@@ -126,10 +130,12 @@ export const ALL: APIRoute = async ({ request }) => {
       { status: 400, headers: CORS_HEADERS },
     );
   }
-  const { email, lang, name, brief, phone, company, role, website, subject, offer, intent, source } = parsed.data;
+  const { email, lang, name, brief, phone, company, role, website, subject, besoin, budget, offer, intent, source } = parsed.data;
   const page = refererPath(request);
   const details = [
     ...(subject ? [{ label: "Objet", value: subject }] : []),
+    ...(besoin ? [{ label: "Besoin", value: libelleBesoin(besoin) ?? besoin }] : []),
+    ...(budget ? [{ label: "Budget", value: libelleBudget(budget) ?? budget }] : []),
     ...(offer ? [{ label: "Offre (URL)", value: offer }] : []),
     ...(intent ? [{ label: "Intention (URL)", value: intent }] : []),
     ...(name ? [{ label: "Nom", value: name }] : []),
