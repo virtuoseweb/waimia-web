@@ -13674,6 +13674,14 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/ressources/templates-n8n",
+    "title": "Templates n8n",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog",
     "title": "Blog",
     "group": "blog",
@@ -15902,7 +15910,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/outils/guide-achat-claude-pme",
       "/ressources/outils/kit-conformite-claude-entreprise",
       "/ressources/outils/pack-skills-claude-pme",
-      "/ressources/outils/prix-llm-pme"
+      "/ressources/outils/prix-llm-pme",
+      "/ressources/templates-n8n"
     ]
   },
   {
