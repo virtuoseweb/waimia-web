@@ -35,6 +35,8 @@
     "gen:site-pages": "node scripts/gen-site-pages.mjs",
     "gen:page-schemas": "npx tsx scripts/gen-page-schemas.mjs",
     "check:page-schemas": "npx tsx scripts/check-page-schemas.mjs",
+    "check:page-gabarit": "node scripts/check-page-gabarit.mjs",
+    "check:page-similarity": "node scripts/check-page-similarity.mjs",
     "check:section-aggregate": "node scripts/check-section-aggregate.mjs",
     "check:content-refs": "node scripts/check-content-refs.mjs",
     "check:escaped-hrefs": "node scripts/check-escaped-hrefs.mjs",
