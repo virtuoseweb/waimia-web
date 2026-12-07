@@ -4710,6 +4710,10 @@
         "value": "#686159"
       },
       {
+        "name": "--muted-2",
+        "value": "#746C63"
+      },
+      {
         "name": "--paper",
         "value": "#F6F1E8"
       },
@@ -5449,6 +5453,346 @@
       ]
     },
     "agentGuide": "Layout : `background` (schema, 0 CSS). Espacement : --space-10 --space-3 --space-4. Couleur : --accent-text --ink --muted. Typographie : --font-mono --font-sans. Dette : 10 litteral(s) hardcode(s) (-1px, 0.06em, 0.1em)."
+  },
+  {
+    "id": "cost-already-paid",
+    "component": {
+      "name": "CostAlreadyPaid",
+      "path": "src/sections/cost-already-paid/Component.astro"
+    },
+    "usage": "library",
+    "consumers": [],
+    "category": "marketing",
+    "categorySlug": "stats-sections",
+    "subcategory": "Stats Sections",
+    "tags": [
+      "abonnements",
+      "calcul",
+      "conversion",
+      "cout",
+      "curseurs",
+      "hypotheses",
+      "objection-prix",
+      "roi"
+    ],
+    "status": "stable",
+    "description_fr": "« Coût de ce que vous payez déjà » (16.10) : le titre pose l'objection prix, un exemple étiqueté calcule côté serveur ce que le prospect paie aujourd'hui (abonnements, heures de ressaisie, questions répétées), cumulé année par année en barres, avec ses hypothèses écrites sous le graphique (étiquette « hypothèse » ou source publique datée, exigée par le schéma). Côté navigateur, 1 à 3 curseurs recalculent ; les barres s'animent, les montants jamais. En face : le prix d'entrée Waimia par jetons `{{prix.*}}`, le CTA audit et un lien vers le calculateur ROI. Fond ink par défaut.",
+    "description_en": "“What you already pay” (16.10): the heading states the price objection, a labelled example computes server-side what the prospect pays today (subscriptions, retyping hours, repeated questions), added up year by year as bars, with its assumptions written under the chart (an “assumption” label or a dated public source, required by the schema). In the browser, 1 to 3 sliders recalculate; bars animate, amounts never do. Opposite: the Waimia entry price through `{{prix.*}}` tokens, the audit CTA and a link to the ROI calculator. Ink background by default.",
+    "schemaFields": [
+      {
+        "name": "anchor_id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "background",
+        "type": "enum",
+        "required": false,
+        "constraint": "paper | paper-2 | paper-3 | ink"
+      },
+      {
+        "name": "calculator_href",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "calculator_label_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "calculator_label_fr",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "cta",
+        "type": "object",
+        "required": false
+      },
+      {
+        "name": "h2_en",
+        "type": "string",
+        "required": true,
+        "constraint": "min:1"
+      },
+      {
+        "name": "h2_fr",
+        "type": "string",
+        "required": true,
+        "constraint": "min:1"
+      },
+      {
+        "name": "horizon_years",
+        "type": "number",
+        "required": false,
+        "default": "5",
+        "constraint": "int min:2 max:10"
+      },
+      {
+        "name": "inputs",
+        "type": "array",
+        "required": true,
+        "constraint": "min:2 max:5"
+      },
+      {
+        "name": "kicker_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "kicker_fr",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "lede_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "lede_fr",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "offer_en",
+        "type": "string",
+        "required": true,
+        "constraint": "min:1"
+      },
+      {
+        "name": "offer_fr",
+        "type": "string",
+        "required": true,
+        "constraint": "min:1"
+      },
+      {
+        "name": "terms",
+        "type": "array",
+        "required": true,
+        "constraint": "min:1 max:3"
+      }
+    ],
+    "scopedClasses": [
+      "cap",
+      "cap__actions",
+      "cap__amounts",
+      "cap__badge",
+      "cap__bar",
+      "cap__base",
+      "cap__calc",
+      "cap__chart",
+      "cap__field",
+      "cap__field-row",
+      "cap__fig",
+      "cap__grid",
+      "cap__h2",
+      "cap__head",
+      "cap__hint",
+      "cap__hyp-item",
+      "cap__hyp-list",
+      "cap__hyp-note",
+      "cap__hyp-src",
+      "cap__hyp-val",
+      "cap__in",
+      "cap__label",
+      "cap__lede",
+      "cap__offer",
+      "cap__offer-text",
+      "cap__out",
+      "cap__range",
+      "cap__scale",
+      "cap__seg--0",
+      "cap__seg--1",
+      "cap__seg--2",
+      "cap__side",
+      "cap__side-h",
+      "cap__sr",
+      "cap__sum",
+      "cap__sum-label",
+      "cap__sum-line",
+      "cap__svg",
+      "cap__swatch",
+      "cap__tag",
+      "cap__term",
+      "cap__term--0",
+      "cap__term--1",
+      "cap__term--2",
+      "cap__term-val",
+      "cap__terms",
+      "cap__total",
+      "cap__years"
+    ],
+    "tokensUsed": [
+      {
+        "name": "--accent-text",
+        "value": "var(--accent-sur-clair)"
+      },
+      {
+        "name": "--font-display",
+        "value": "\"Instrument Serif\", \"Instrument Serif Fallback\", ui-serif, Georgia, serif"
+      },
+      {
+        "name": "--font-sans",
+        "value": "\"Inter Tight\", \"Inter Tight Fallback\", ui-sans-serif, system-ui, sans-serif"
+      },
+      {
+        "name": "--fw-medium",
+        "value": "500"
+      },
+      {
+        "name": "--fw-regular",
+        "value": "400"
+      },
+      {
+        "name": "--fw-semibold",
+        "value": "600"
+      },
+      {
+        "name": "--hairline",
+        "value": "rgba(var(--ink-rgb), 0.09)"
+      },
+      {
+        "name": "--hairline-strong",
+        "value": "rgba(var(--ink-rgb), 0.18)"
+      },
+      {
+        "name": "--header-height",
+        "value": "72px"
+      },
+      {
+        "name": "--ink",
+        "value": "#0C0B09"
+      },
+      {
+        "name": "--leading-body",
+        "value": "1.5"
+      },
+      {
+        "name": "--leading-h1",
+        "value": "0.96"
+      },
+      {
+        "name": "--leading-h3",
+        "value": "1.1"
+      },
+      {
+        "name": "--leading-lede",
+        "value": "1.4"
+      },
+      {
+        "name": "--muted",
+        "value": "#6B6560"
+      },
+      {
+        "name": "--paper",
+        "value": "#F6F1E8"
+      },
+      {
+        "name": "--paper-2",
+        "value": "#EFE9DD"
+      },
+      {
+        "name": "--paper-3",
+        "value": "#E6E0D0"
+      },
+      {
+        "name": "--radius-pill",
+        "value": "999px"
+      },
+      {
+        "name": "--radius-xs",
+        "value": "2px"
+      },
+      {
+        "name": "--section-base",
+        "value": "var(--space-11)"
+      },
+      {
+        "name": "--space-1",
+        "value": "0.25rem"
+      },
+      {
+        "name": "--space-10",
+        "value": "clamp(calc(5rem * var(--fl-space-shrink)), calc((5rem * var(--fl-space-shrink)) + (5rem * (1 - var(--fl-space-shrink))) * (100vw - (var(--fl-min-vw) * 1px)) / ((var(--fl-max-vw) - var(--fl-min-vw)) * 1px)), 5rem)"
+      },
+      {
+        "name": "--space-14",
+        "value": "clamp(calc(12.5rem * var(--fl-space-shrink)), calc((12.5rem * var(--fl-space-shrink)) + (12.5rem * (1 - var(--fl-space-shrink))) * (100vw - (var(--fl-min-vw) * 1px)) / ((var(--fl-max-vw) - var(--fl-min-vw)) * 1px)), 12.5rem)"
+      },
+      {
+        "name": "--space-2",
+        "value": "0.5rem"
+      },
+      {
+        "name": "--space-3",
+        "value": "0.75rem"
+      },
+      {
+        "name": "--space-4",
+        "value": "1rem"
+      },
+      {
+        "name": "--space-5",
+        "value": "1.5rem"
+      },
+      {
+        "name": "--space-6",
+        "value": "2rem"
+      },
+      {
+        "name": "--space-7",
+        "value": "clamp(calc(2.5rem * var(--fl-space-shrink)), calc((2.5rem * var(--fl-space-shrink)) + (2.5rem * (1 - var(--fl-space-shrink))) * (100vw - (var(--fl-min-vw) * 1px)) / ((var(--fl-max-vw) - var(--fl-min-vw)) * 1px)), 2.5rem)"
+      },
+      {
+        "name": "--space-8",
+        "value": "clamp(calc(3rem * var(--fl-space-shrink)), calc((3rem * var(--fl-space-shrink)) + (3rem * (1 - var(--fl-space-shrink))) * (100vw - (var(--fl-min-vw) * 1px)) / ((var(--fl-max-vw) - var(--fl-min-vw)) * 1px)), 3rem)"
+      },
+      {
+        "name": "--text-body",
+        "value": "clamp(15px, 1vw, 17px)"
+      },
+      {
+        "name": "--text-fine",
+        "value": "11px"
+      },
+      {
+        "name": "--text-h2",
+        "value": "clamp(26px, 3.6vw, 52px)"
+      },
+      {
+        "name": "--text-numeral-md",
+        "value": "52px"
+      },
+      {
+        "name": "--text-numeral-sm",
+        "value": "32px"
+      },
+      {
+        "name": "--text-small",
+        "value": "13px"
+      },
+      {
+        "name": "--tracking-display",
+        "value": "-0.025em"
+      }
+    ],
+    "tailwindUtils": [],
+    "hardcodedLiterals": {
+      "count": 8,
+      "samples": [
+        "0.25em",
+        "0.2em",
+        "100%",
+        "1px",
+        "2px",
+        "50%",
+        "600px",
+        "960px"
+      ]
+    },
+    "agentGuide": "Layout : `background` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-14. Couleur : --accent-text --ink --muted. Typographie : --font-display --font-sans. Dette : 8 litteral(s) hardcode(s) (0.25em, 0.2em, 100%)."
   },
   {
     "id": "course-catalog-table",
