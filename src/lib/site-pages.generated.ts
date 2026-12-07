@@ -8432,7 +8432,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/ressources/guides/choisir-agence-ia-pme",
-    "title": "Choisir une agence IA en PME : le guide honnête",
+    "title": "Agence IA en France : 10 critères pour choisir, et 8 agences comparées (2026)",
     "group": "ressources",
     "collection": "guides",
     "file": "guides/choisir-agence-ia-pme.json",
@@ -8440,7 +8440,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Comment choisir une agence IA quand on dirige une PME",
+        "label": "Choisir une agence IA en France : 10 critères, 8 agences comparées",
         "background": "paper"
       },
       {
@@ -8475,7 +8475,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-table-block",
-        "label": "La grille de décision : huit critères, trois éliminatoires",
+        "label": "La grille de décision : dix critères, trois éliminatoires",
         "background": "paper-2"
       },
       {
@@ -8484,8 +8484,24 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-table-block",
+        "label": "Agence IA en France : huit agences comparées sur ce qu'elles publient",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#12",
         "background": "ink"
       },
       {
@@ -8495,7 +8511,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#14",
         "background": "paper"
       },
       {
@@ -8526,6 +8542,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "faq-accordion",
         "label": "Choisir une agence IA : vos questions",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#21",
         "background": "paper"
       },
       {
