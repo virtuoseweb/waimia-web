@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 70,
+    "count": 71,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -34,6 +34,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/cas-usages/standardiser-processus",
       "/cas-usages/support-sav",
       "/ressources/comparatifs/claude-platform-vs-openai-platform",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/agent-ia-definition",
@@ -400,7 +401,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "decision-list": {
-    "count": 99,
+    "count": 100,
     "pages": [
       "/demonstrations/avant-apres",
       "/demonstrations/site-web-intelligent",
@@ -413,6 +414,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -651,7 +653,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 119,
+    "count": 120,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -679,6 +681,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -775,7 +778,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-callout": {
-    "count": 29,
+    "count": 30,
     "pages": [
       "/conformite-ia",
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
@@ -783,6 +786,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/claude-vs-chatgpt-pme",
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -819,7 +823,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 513,
+    "count": 515,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -847,6 +851,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -986,7 +991,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 176,
+    "count": 178,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -998,6 +1003,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -1171,7 +1177,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 182,
+    "count": 183,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1210,6 +1216,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -1415,7 +1422,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 181,
+    "count": 182,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1455,6 +1462,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -1721,7 +1729,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 139,
+    "count": 140,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1755,6 +1763,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -2399,7 +2408,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "related-cards-band": {
-    "count": 131,
+    "count": 132,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -2433,6 +2442,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",

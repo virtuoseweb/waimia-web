@@ -115,6 +115,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 10,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/meilleurs-crm-pme.json",
       "slug": "meilleurs-crm-pme",
       "route": "/ressources/comparatifs/meilleurs-crm-pme",
@@ -2585,6 +2594,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 2,
+      "label": "Mon verdict, profil par profil",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/meilleurs-crm-pme.json",
       "slug": "meilleurs-crm-pme",
       "route": "/ressources/comparatifs/meilleurs-crm-pme",
@@ -4681,6 +4699,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/lovable-vs-developpement-sur-mesure.json",
       "slug": "lovable-vs-developpement-sur-mesure",
       "route": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
@@ -5610,6 +5637,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 6,
+      "label": "#6",
+      "variant": "warn",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/lovable-vs-developpement-sur-mesure.json",
       "slug": "lovable-vs-developpement-sur-mesure",
       "route": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
@@ -6411,6 +6448,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "index": 14,
       "label": "#14",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 5,
+      "label": "#5",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 7,
+      "label": "#7",
       "background": "paper-2"
     },
     {
@@ -10566,6 +10621,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 3,
+      "label": "Qui vise quoi, et ce que chaque éditeur affiche",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 4,
+      "label": "Devis, planning, mobile, situations, compta : ce que chaque logiciel décrit",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/lovable-vs-developpement-sur-mesure.json",
       "slug": "lovable-vs-developpement-sur-mesure",
       "route": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
@@ -13107,6 +13182,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 9,
+      "label": "Logiciel BTP : vos questions",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/lovable-vs-developpement-sur-mesure.json",
       "slug": "lovable-vs-developpement-sur-mesure",
       "route": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
@@ -15122,6 +15206,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 11,
+      "label": "Un logiciel BTP qui ne colle pas à vos chantiers ?",
+      "background": "ink"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/lovable-vs-developpement-sur-mesure.json",
       "slug": "lovable-vs-developpement-sur-mesure",
       "route": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
@@ -17090,6 +17183,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "index": 0,
       "label": "Hermes Agent vs OpenClaw : lequel pour une entreprise ?",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 0,
+      "label": "Logiciel BTP : lequel choisir pour la gestion de chantier ?",
       "background": "paper"
     },
     {
@@ -21822,6 +21924,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 16,
       "label": "Nos services",
       "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+      "slug": "logiciel-gestion-chantier-btp",
+      "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+      "index": 8,
+      "label": "Pour aller plus loin",
+      "background": "paper"
     },
     {
       "collection": "comparatifs",
