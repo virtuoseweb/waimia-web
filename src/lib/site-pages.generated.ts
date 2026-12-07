@@ -4422,7 +4422,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/amploi",
-    "title": "Amploi : site Astro, CRM HubSpot et skills Claude",
+    "title": "Amploi : site Astro en 6 semaines, PageSpeed 100/100",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/amploi.json",
@@ -4444,6 +4444,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/brow-x-professionnel.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/cas-clients/createca",
+    "title": "Createca : site d'organisme de formation et agent IA pour le mettre à jour",
+    "group": "cas-clients",
+    "collection": "cases",
+    "file": "cases/createca.json",
     "editable": false,
     "sections": []
   },
@@ -4476,7 +4485,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/les-carnets-de-montpellier",
-    "title": "Les Carnets de Montpellier : média payant, agent IA",
+    "title": "Les Carnets de Montpellier : 35+ abonnés payants en 3 mois",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/les-carnets-de-montpellier.json",
@@ -15207,6 +15216,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/cas-clients/amploi",
       "/cas-clients/balzeo",
       "/cas-clients/brow-x-professionnel",
+      "/cas-clients/createca",
       "/cas-clients/desangles-peinture",
       "/cas-clients/inbound-value",
       "/cas-clients/isabelle-diaz-naturopathe",
