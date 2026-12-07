@@ -1,0 +1,264 @@
+{
+  "title_fr": "Avocat IA : ce qu'un cabinet ou une étude notariale peut automatiser",
+  "seoTitle_fr": "Avocat IA : cas d'usage, secret professionnel, prix",
+  "title_en": "AI for lawyers: what a law firm or notary office can automate",
+  "seoTitle_en": "AI for lawyers: use cases, professional secrecy, price",
+  "description_fr": "Avocat IA ou IA notaire : ce qu'un cabinet automatise sans toucher au secret professionnel, et ce qui reste hors de l'IA. Audit gratuit de 45 minutes.",
+  "description_en": "AI for lawyers and notaries: what a firm can automate without touching professional secrecy, and what stays outside AI. Free 45-minute audit.",
+  "slug": "juridique",
+  "publishedAt": "2026-12-07",
+  "icp_fr": "Cabinets d'avocats et études notariales",
+  "icp_en": "Law firms and notary offices",
+  "icpSize": {
+    "min": 1,
+    "max": 50
+  },
+  "pains_fr": [
+    {
+      "title": "Le secret interdit le copier-coller",
+      "body": "Le chatbot ouvert dans un onglet, le dossier client collé dedans : le secret professionnel couvre les pièces du dossier, et le guide du CNB demande de ne jamais les communiquer à une IA générative. Le réflexe est pourtant vite pris quand l'échéance approche."
+    },
+    {
+      "title": "La veille se fait le soir",
+      "body": "Textes, décisions, circulaires : suivre ce qui change dans vos matières prend des heures que le dossier en cours réclame déjà."
+    },
+    {
+      "title": "Les mêmes courriers réécrits",
+      "body": "Mise en demeure, relance, convocation : le modèle existe quelque part dans le cabinet, et chacun retape sa version."
+    },
+    {
+      "title": "Des pièces qui arrivent en vrac",
+      "body": "Le client envoie ses pièces en plusieurs courriels. Quelqu'un les nomme, les classe et repère celles qui manquent, avant le rendez-vous."
+    }
+  ],
+  "pains_en": [
+    {
+      "title": "Secrecy rules out copy-paste",
+      "body": "The chatbot open in a tab, the client file pasted into it: professional secrecy covers the documents in the file, and the CNB guide says never to give them to a generative AI. The reflex is quickly acquired when a deadline looms."
+    },
+    {
+      "title": "Monitoring happens in the evening",
+      "body": "Texts, decisions, circulars: keeping up with what changes in your areas takes hours the current file already demands."
+    },
+    {
+      "title": "The same letters rewritten",
+      "body": "Formal notice, reminder, summons: the template exists somewhere in the firm, and everyone retypes their own version."
+    },
+    {
+      "title": "Documents that arrive in bulk",
+      "body": "The client sends documents in several emails. Someone names them, files them and spots the missing ones, before the meeting."
+    }
+  ],
+  "workflowsCible": [],
+  "kpis_fr": [
+    "veille sur textes publics",
+    "courriers relus, non retapés",
+    "pièces triées avant le rendez-vous"
+  ],
+  "kpis_en": [
+    "monitoring of public texts",
+    "letters reviewed, not retyped",
+    "documents sorted before the meeting"
+  ],
+  "metricsHero": [],
+  "visible": true,
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Un avocat peut-il utiliser l'IA sur les dossiers de ses clients ?",
+      "a": "Le guide du CNB demande de ne jamais communiquer à une IA générative des données relatives aux dossiers ou aux clients, et de pseudonymiser ou d'anonymiser avant tout usage. Nous commençons donc par les tâches sans donnée de dossier : veille, modèles de courriers, planning. Pour les pièces d'un dossier, l'hébergement et le fournisseur du modèle se tranchent avant tout prototype."
+    },
+    {
+      "q": "ChatGPT ou Claude suffisent-ils pour un cabinet ?",
+      "a": "Le guide du CNB recommande la plus grande prudence avec les IA génératives gratuites, qui ne garantissent pas la protection du secret professionnel. Un abonnement payant ne règle pas tout : il faut encore savoir ce que le fournisseur conserve, où il traite les données et si elles servent à l'entraînement. Nous le notons dès le cadrage."
+    },
+    {
+      "q": "L'AI Act classe-t-il l'IA d'un cabinet d'avocats à haut risque ?",
+      "a": "À la lecture de l'annexe III, point 8 a), le haut risque vise les systèmes utilisés par les autorités judiciaires ou en leur nom, et de façon similaire dans le règlement extrajudiciaire des litiges. Un outil de préparation interne au cabinet n'y figure pas. L'obligation de maîtrise de l'IA (article 4) vous concerne en revanche. Ce n'est pas un avis juridique : faites confirmer le point par votre conseil, surtout si vous êtes médiateur ou arbitre."
+    },
+    {
+      "q": "L'IA peut-elle rédiger un acte notarié ?",
+      "a": "Elle peut préparer un projet à partir de vos modèles ; le notaire relit, corrige et valide. Le guide de l'IEJ du Conseil supérieur du notariat rappelle que le notaire est seul responsable de l'acte et reste tenu au secret professionnel, qui s'étend à ses collaborateurs et à ses prestataires. Un projet préparé par l'IA ne change rien à cette responsabilité."
+    },
+    {
+      "q": "Faut-il remplacer votre outil de recherche juridique ?",
+      "a": "Non. Pour la recherche juridique, les éditeurs spécialisés ont leurs bases et leurs équipes. Nous travaillons ce qui les entoure : vos courriers type, vos courriels, vos rappels, votre facturation. L'audit dit si votre outil actuel suffit."
+    },
+    {
+      "q": "Combien coûte l'IA pour un cabinet ou une étude ?",
+      "a": "L'audit est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur une tâche choisie ensemble. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour la suite."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Can a lawyer use AI on clients' files?",
+      "a": "The CNB guide asks lawyers never to give a generative AI data about files or clients, and to pseudonymise or anonymise before any use. We therefore start with tasks that involve no file data: monitoring, letter templates, scheduling. For the documents in a file, hosting and the model provider are settled before any prototype."
+    },
+    {
+      "q": "Are ChatGPT or Claude enough for a law firm?",
+      "a": "The CNB guide recommends great caution with free generative AI, which does not guarantee protection of professional secrecy. A paid subscription does not settle everything: you still need to know what the provider keeps, where it processes the data and whether it is used for training. We note it at scoping."
+    },
+    {
+      "q": "Does the AI Act classify a law firm's AI as high-risk?",
+      "a": "On a reading of Annex III, point 8(a), high risk covers systems used by judicial authorities or on their behalf, and similarly in alternative dispute resolution. A tool for the firm's internal preparation is not listed. The AI literacy obligation (article 4) does concern you. This is not legal advice: have your counsel confirm the point, especially if you act as a mediator or arbitrator."
+    },
+    {
+      "q": "Can AI draft a notarial deed?",
+      "a": "It can prepare a draft from your templates; the notary reads, corrects and validates. The IEJ guide of the Conseil supérieur du notariat recalls that the notary alone is responsible for the deed and remains bound by professional secrecy, which extends to collaborators and service providers. A draft prepared by AI changes nothing about that responsibility."
+    },
+    {
+      "q": "Should we replace our legal research tool?",
+      "a": "No. For legal research, the specialist publishers have their databases and their teams. We work on what surrounds them: your standard letters, your emails, your reminders, your invoicing. The audit tells you whether your current tool is enough."
+    },
+    {
+      "q": "How much does AI cost for a firm or a notary office?",
+      "a": "The audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on a task chosen together. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT per hour for what follows."
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Avocat IA : ce que l'IA prépare dans un cabinet, et ce qu'elle ne touche pas</h2>\n<p>Avocat IA désigne les outils qui préparent le travail du cabinet : veille sur les textes publics, premiers jets de courriers, tri des pièces. Une IA ne reçoit pas les dossiers de vos clients tant que le secret professionnel n'est pas tenu, et ne signe rien : le juriste décide. L'IA notaire suit la même ligne : l'acte reste celui du notaire.</p>\n<p>Je classe les données en trois niveaux. Les textes et décisions publics ne posent aucun problème de secret. Vos propres modèles de documents en posent peu. Les pièces d'un dossier sont tout le sujet, traité plus bas. Nous ouvrons donc par le premier niveau, et je déconseille de commencer par la rédaction d'actes ou la relecture des contrats de vos clients : le résultat est difficile à vérifier et le risque est maximal.</p>",
+      "html_en": "<h2>AI for lawyers: what AI prepares in a firm, and what it does not touch</h2>\n<p>AI for lawyers (avocat IA) means the tools that prepare the firm's work: monitoring public texts, first drafts of letters, sorting documents. An AI does not receive your clients' files unless professional secrecy is upheld, and it signs nothing: the lawyer decides. AI for notaries follows the same line: the deed stays the notary's.</p>\n<p>I sort data into three levels. Public texts and decisions raise no secrecy issue. Your own document templates raise little. The documents in a client file are the whole subject, covered below. So we start with the first level, and I advise against starting with drafting deeds or reviewing your clients' contracts: the result is hard to check and the risk is highest.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2>Huit tâches, l'outil, ce qui change, le risque</h2>\n<p>L'automatisation de documents juridiques part des modèles du cabinet : l'outil remplit, le juriste valide. Le niveau de risque est notre appréciation, pas une classification du règlement. Les trois outils sont ceux que nous utilisons : Claude, n8n et l'agent sur mesure.</p>\n<table><thead><tr><th>Tâche</th><th>Outil</th><th>Ce que ça change</th><th>Risque</th></tr></thead><tbody><tr><td>Veille sur les textes et décisions publics</td><td>n8n et Claude</td><td>Un relevé trié par matière, que le juriste lit au lieu de le chercher</td><td>Faible : données publiques</td></tr><tr><td>Recherche et synthèse sur sources publiques, avec les références</td><td>Agent sur mesure, comme LegiCheck</td><td>Une première note sourcée ; chaque citation reste à vérifier</td><td>Faible à moyen : une référence erronée se glisse vite</td></tr><tr><td>Premier jet d'un courrier type depuis un modèle du cabinet</td><td>Claude</td><td>Le modèle est rempli, le juriste corrige</td><td>Moyen : à faire sur des données pseudonymisées</td></tr><tr><td>Relances d'honoraires, confirmations de rendez-vous, planning</td><td>n8n</td><td>Moins de relances à la main</td><td>Faible</td></tr><tr><td>Réponses aux questions pratiques du site (horaires, pièces à fournir, déroulé)</td><td>Agent et base de connaissance</td><td>Moins d'appels pour des questions déjà tranchées, sans réponse juridique individuelle</td><td>Moyen</td></tr><tr><td>Tri, nommage et liste des pièces manquantes avant un rendez-vous</td><td>n8n et Claude</td><td>Le dossier est prêt quand le client arrive</td><td>Élevé : ce sont les pièces du dossier</td></tr><tr><td>Relecture d'un contrat contre la liste de clauses du cabinet</td><td>Agent sur mesure</td><td>Les écarts sont signalés, le juriste tranche</td><td>Élevé : texte du client, couvert par le secret</td></tr><tr><td>Étude notariale : liste des pièces à fournir avant la signature, rappels au client</td><td>n8n</td><td>Le client arrive avec les bonnes pièces ; le notaire rédige et valide l'acte</td><td>Moyen</td></tr></tbody></table>\n<p>Les lignes à risque élevé ne partent pas en pilote avant trois réponses : où l'outil tourne, ce que le fournisseur du modèle conserve, et qui relit. Elles se tranchent avec le cadre qui suit.</p>",
+      "html_en": "<h2>Eight tasks, the tool, what changes, the risk</h2>\n<p>Legal document automation starts from the firm's templates: the tool fills in, the lawyer validates. The risk level is our own judgement, not a classification from the regulation. The three tools are the ones we use: Claude, n8n and the custom agent.</p>\n<table><thead><tr><th>Task</th><th>Tool</th><th>What changes</th><th>Risk</th></tr></thead><tbody><tr><td>Monitoring public texts and decisions</td><td>n8n and Claude</td><td>A digest sorted by area, which the lawyer reads instead of searching for</td><td>Low: public data</td></tr><tr><td>Research and summary on public sources, with references</td><td>Custom agent, like LegiCheck</td><td>A first sourced note; every citation still has to be checked</td><td>Low to medium: a wrong reference slips in easily</td></tr><tr><td>First draft of a standard letter from a firm template</td><td>Claude</td><td>The template is filled in, the lawyer corrects</td><td>Medium: do it on pseudonymised data</td></tr><tr><td>Fee reminders, appointment confirmations, scheduling</td><td>n8n</td><td>Fewer manual reminders</td><td>Low</td></tr><tr><td>Answers to practical questions on the website (hours, documents to bring, process)</td><td>Agent and knowledge base</td><td>Fewer calls for questions already settled, with no individual legal answer</td><td>Medium</td></tr><tr><td>Sorting, naming and listing missing documents before a meeting</td><td>n8n and Claude</td><td>The file is ready when the client arrives</td><td>High: these are the documents in the client file</td></tr><tr><td>Reviewing a contract against the firm's list of clauses</td><td>Custom agent</td><td>Deviations are flagged, the lawyer decides</td><td>High: the client's text, covered by secrecy</td></tr><tr><td>Notary office: list of documents to provide before signing, reminders to the client</td><td>n8n</td><td>The client arrives with the right documents; the notary drafts and validates the deed</td><td>Medium</td></tr></tbody></table>\n<p>High-risk lines do not go into a pilot before three answers: where the tool runs, what the model provider keeps, and who reviews. They are settled with the framework below.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Secret professionnel, RGPD, AI Act : ce qui encadre l'IA d'un cabinet</h2>\n<h3>Avocats</h3>\n<p>Le secret couvre, en toutes matières, <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023780802\" rel=\"noopener noreferrer\" target=\"_blank\">les consultations, les correspondances avec le client et les confrères, les notes d'entretien et toutes les pièces du dossier</a> (loi du 31 décembre 1971, article 66-5). Le <a href=\"https://cnb.avocat.fr/rin/titre-premier-des-principes\" rel=\"noopener noreferrer\" target=\"_blank\">règlement intérieur national</a> le dit « général, absolu et illimité dans le temps » (article 2.1) et impose à l'avocat de le faire respecter par les membres du personnel de son cabinet et par « toute personne qui coopère avec lui dans son activité professionnelle » (article 2.3). La révélation d'un secret par son dépositaire est punie d'un an d'emprisonnement et de 15 000 euros d'amende (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417945\" rel=\"noopener noreferrer\" target=\"_blank\">code pénal, article 226-13</a>).</p>\n<p>Le <a href=\"https://cnb.avocat.fr/actualite/le-cnb-adopte-un-guide-sur-la-deontologie-et-l-intelligence-artificielle\" rel=\"noopener noreferrer\" target=\"_blank\">guide du CNB sur la déontologie et l'IA</a> (avril 2026) en tire la règle pratique : ne jamais communiquer à une IA générative de données relatives aux dossiers ou aux clients, nom du client compris, et pseudonymiser ou anonymiser avant tout usage. Il demande aussi de vérifier systématiquement les résultats. Pour le choix de l'outil, il retient d'abord le lieu d'hébergement, puis la nationalité de l'entreprise qui détient les serveurs, en excluant celles soumises à des dispositions extraterritoriales, « comme les entreprises américaines en l'état actuel de leur législation ». Claude est conçu par <a href=\"https://www.anthropic.com/legal/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic PBC, dont l'adresse enregistrée est à San Francisco</a> : ce point se tranche avant de le brancher sur des données de dossier. Il reste beaucoup à faire sur des données publiques et des textes pseudonymisés.</p>\n<p>Le RGPD s'ajoute : un cabinet qui confie des données personnelles à un outil ne peut faire appel qu'à un sous-traitant qui présente des garanties suffisantes (<a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" rel=\"noopener noreferrer\" target=\"_blank\">article 28, paragraphe 1</a>).</p>\n<p>Côté <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">AI Act</a>, l'annexe III, point 8 a), range en haut risque les systèmes destinés aux autorités judiciaires ou utilisés en leur nom pour rechercher et interpréter les faits ou la loi, ou utilisés de manière similaire lors du règlement extrajudiciaire d'un litige. À la lecture du texte, un outil que le cabinet emploie pour préparer ses propres dossiers n'y figure pas ; si vous intervenez comme médiateur ou arbitre, faites relire ce point par votre conseil. L'obligation qui vous concerne déjà est la maîtrise de l'IA : dans sa version issue du <a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj\" rel=\"noopener noreferrer\" target=\"_blank\">règlement (UE) 2026/1744</a>, l'article 4 impose aux déployeurs de prendre des mesures pour favoriser le développement de la maîtrise de l'IA par leur personnel et par les personnes qui font fonctionner les systèmes pour leur compte, sans garantir un niveau précis à chaque individu. Les obligations des systèmes de l'annexe III s'appliquent, elles, à compter du 2 décembre 2027.</p>\n<h3>IA notaire</h3>\n<p><a href=\"https://www.notaires.fr/fr/lexique/secret-professionnel\" rel=\"noopener noreferrer\" target=\"_blank\">Le site des notaires de France</a> le rappelle : le secret professionnel s'applique au notaire et à toute personne travaillant dans son office. Le guide de l'Institut d'études juridiques du <a href=\"https://www.csn.notaires.fr/fr/actualites/introduction-lintelligence-artificielle-le-nouveau-guide-juridique-de-liej\" rel=\"noopener noreferrer\" target=\"_blank\">Conseil supérieur du notariat</a> (décembre 2025) fixe trois principes pour l'IA : le respect absolu du secret, la maîtrise du traitement des données personnelles, la responsabilité pleine et entière de l'acte notarié. Il cite aussi l'article 8.1 du règlement professionnel du notariat, selon lequel le notaire veille à ce que ses collaborateurs et ses prestataires soient instruits de l'obligation de secret (<a href=\"https://www.labase-lextenso.fr/documents/standard/guide-pratique-iej-introduction-intelligence-artificielle-2025-6a477b770a03c526141919.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">guide de l'IEJ, PDF</a>). Pour nous, cela se traduit simplement : l'IA prépare un projet, le notaire relit, rédige et valide.</p>",
+      "html_en": "<h2>Professional secrecy, GDPR, AI Act: what frames AI in a firm</h2>\n<h3>Lawyers</h3>\n<p>Secrecy covers, in all matters, <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000023780802\" rel=\"noopener noreferrer\" target=\"_blank\">consultations, correspondence with the client and with colleagues, interview notes and all documents in the file</a> (Law of 31 December 1971, article 66-5). The <a href=\"https://cnb.avocat.fr/rin/titre-premier-des-principes\" rel=\"noopener noreferrer\" target=\"_blank\">national internal rules</a> call it general, absolute and unlimited in time (article 2.1) and require the lawyer to have it respected by the firm's staff and by any person who cooperates with them in their professional activity (article 2.3). Disclosure of a secret by the person who holds it is punished by one year of imprisonment and a EUR 15,000 fine (<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006417945\" rel=\"noopener noreferrer\" target=\"_blank\">Criminal Code, article 226-13</a>).</p>\n<p>The <a href=\"https://cnb.avocat.fr/actualite/le-cnb-adopte-un-guide-sur-la-deontologie-et-l-intelligence-artificielle\" rel=\"noopener noreferrer\" target=\"_blank\">CNB guide on ethics and AI</a> (April 2026) draws the practical rule: never give a generative AI data about files or clients, client names included, and pseudonymise or anonymise before any use. It also asks for systematic checking of results. To choose a tool, it looks first at where data is hosted, then at the nationality of the company that owns the servers, excluding those subject to extraterritorial provisions, such as American companies under their current legislation. Claude is built by <a href=\"https://www.anthropic.com/legal/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic PBC, whose registered address is in San Francisco</a>: that point must be settled before connecting it to client file data. A lot remains to be done on public data and pseudonymised texts.</p>\n<p>GDPR adds to this: a firm that entrusts personal data to a tool may only use a processor that provides sufficient guarantees (<a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" rel=\"noopener noreferrer\" target=\"_blank\">article 28(1)</a>).</p>\n<p>As for the <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">AI Act</a>, Annex III, point 8(a), lists as high-risk the systems intended for judicial authorities, or used on their behalf, to research and interpret facts and the law, or used in a similar way in alternative dispute resolution. On a reading of the text, a tool the firm uses to prepare its own files is not listed; if you act as a mediator or arbitrator, have your counsel read that point. The obligation that already concerns you is AI literacy: in the version resulting from <a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj\" rel=\"noopener noreferrer\" target=\"_blank\">Regulation (EU) 2026/1744</a>, article 4 requires deployers to take measures to promote the development of AI literacy among their staff and the people operating the systems on their behalf, without guaranteeing a specific level for each individual. The obligations for Annex III systems apply from 2 December 2027.</p>\n<h3>AI for notaries</h3>\n<p><a href=\"https://www.notaires.fr/fr/lexique/secret-professionnel\" rel=\"noopener noreferrer\" target=\"_blank\">The French notaries' website</a> states it: professional secrecy applies to the notary and to anyone working in their office. The guide from the Institute of Legal Studies of the <a href=\"https://www.csn.notaires.fr/fr/actualites/introduction-lintelligence-artificielle-le-nouveau-guide-juridique-de-liej\" rel=\"noopener noreferrer\" target=\"_blank\">Conseil supérieur du notariat</a> (December 2025) sets three principles for AI: absolute respect for secrecy, control of personal data processing, full and entire responsibility for the notarial deed. It also cites article 8.1 of the notarial professional rules, under which the notary sees that collaborators and service providers are instructed on the duty of secrecy (<a href=\"https://www.labase-lextenso.fr/documents/standard/guide-pratique-iej-introduction-intelligence-artificielle-2025-6a477b770a03c526141919.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">IEJ guide, PDF</a>). For us, this simply means: AI prepares a draft, the notary reads, drafts and validates.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Lexis+ et les éditeurs juridiques : quand l'outil du marché suffit</h2>\n<p>Pour la recherche juridique, les éditeurs spécialisés ont leurs bases : ne les refaites pas. <a href=\"https://www.lexisnexis.com/fr-fr\" rel=\"noopener noreferrer\" target=\"_blank\">LexisNexis</a> propose Lexis+ avec Protégé, des solutions d'IA juridique pour la rédaction, la recherche et l'automatisation des workflows, et annonce un développement avec supervision humaine d'experts juridiques. Le CNB publie de son côté <a href=\"https://cnb.avocat.fr/mettre-l-ia-generative-au-service-de-la-pratique-de-l-avocat\" rel=\"noopener noreferrer\" target=\"_blank\">une grille d'auto-évaluation</a> pour choisir un logiciel juridique augmenté par l'IA générative : elle compare les éditeurs sur la souveraineté, la confidentialité et la réutilisation possible des données des clients par les modèles.</p>\n<p>Si un outil du marché couvre votre besoin, gardez-le. Nous intervenons là où aucun n'est branché chez vous : vos modèles de courriers, vos courriels, votre facturation, vos rappels, et un prototype sur mesure quand le besoin est spécifique.</p>",
+      "html_en": "<h2>Lexis+ and legal publishers: when the market tool is enough</h2>\n<p>For legal research, the specialist publishers have their databases: do not rebuild them. <a href=\"https://www.lexisnexis.com/fr-fr\" rel=\"noopener noreferrer\" target=\"_blank\">LexisNexis</a> offers Lexis+ with Protégé, legal AI solutions for drafting, research and workflow automation, and says it is developed with human supervision by legal experts. The CNB, for its part, publishes <a href=\"https://cnb.avocat.fr/mettre-l-ia-generative-au-service-de-la-pratique-de-l-avocat\" rel=\"noopener noreferrer\" target=\"_blank\">a self-assessment grid</a> for choosing legal software augmented by generative AI: it compares publishers on sovereignty, confidentiality and the possible reuse of clients' data by the models.</p>\n<p>If a market tool covers your need, keep it. We step in where none is connected in your firm: your letter templates, your emails, your invoicing, your reminders, and a custom prototype when the need is specific.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>LegiCheck, un prototype interne et non un cas client</h2>\n<p><a href=\"/cas-clients/prototypes-internes\">LegiCheck</a> est une plateforme d'analyse juridique que nous avons construite en interne. Elle croise Légifrance, Judilibre, Sirene et BODACC pour vérifier des textes, des contrats et des documents. La vérification repose sur un moteur de règles (clauses abusives, délais, montants légaux, statut des articles) ; l'IA n'y rédige qu'un briefing de synthèse, avec pour consigne de n'inventer ni citation ni article, de signaler toute information manquante et de rappeler que le résultat est indicatif, sans valeur juridique. Le dépôt contient des tests automatisés.</p>\n<p>C'est un prototype : aucun cabinet n'apparaît dans nos cas clients publiés, et aucun chiffre d'impact n'est avancé. Ce qu'il montre, c'est la méthode : des règles d'abord, des données publiques, une IA cantonnée à la synthèse et un résultat présenté comme indicatif.</p>",
+      "html_en": "<h2>LegiCheck, an internal prototype and not a client case</h2>\n<p><a href=\"/cas-clients/prototypes-internes\">LegiCheck</a> is a legal analysis platform we built in-house. It cross-checks Légifrance, Judilibre, Sirene and BODACC to verify texts, contracts and documents. Verification rests on a rules engine (unfair clauses, deadlines, legal amounts, article status); the AI only writes a summary briefing, instructed to invent no quotation and no article, to flag any missing information and to state that the result is indicative, with no legal value. The repository contains automated tests.</p>\n<p>It is a prototype: no law firm appears in our published case studies, and no impact figure is given. What it shows is the method: rules first, public data, an AI confined to summarising, and a result presented as indicative.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : 45 minutes sur vos tâches répétitives, avec pour chacune la nature des données qu'elle touche. Nous vous disons ce qui peut partir en prototype et ce qui reste hors de l'IA. Selon la tâche, la suite passe par un <a href=\"/services/agents-ia\">agent IA</a>, une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> ou une <a href=\"/services/automatisations\">automatisation</a>. Les prix sont plus haut et sur la page des <a href=\"/tarifs\">tarifs</a>. Avant de brancher quoi que ce soit, la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">liste de contrôle RGPD pour un agent IA</a> donne les points à vérifier ; le billet sur <a href=\"/blog/ai-act-pme-utilisatrice-ia\">les obligations d'une PME qui utilise l'IA</a> détaille l'AI Act côté utilisateur.</p>",
+      "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>: 45 minutes on your repetitive tasks, with the kind of data each one touches. We tell you what can go into a prototype and what stays outside AI. Depending on the task, what follows is an <a href=\"/services/agents-ia\">AI agent</a>, a <a href=\"/services/base-de-connaissance-ia\">knowledge base</a> or an <a href=\"/services/automatisations\">automation</a>. Prices are above and on the <a href=\"/tarifs\">pricing</a> page. Before connecting anything, the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for an AI agent</a> gives the points to check; the post on <a href=\"/blog/ai-act-pme-utilisatrice-ia\">the obligations of an SME that uses AI</a> covers the AI Act from the user's side.</p>"
+    }
+  ],
+  "methodSteps": [
+    {
+      "num": "01",
+      "label_fr": "Audit gratuit de 45 minutes",
+      "label_en": "Free 45-minute audit",
+      "body_fr": "On passe vos tâches répétitives en revue et, pour chacune, on note ce qu'elle touche : données publiques, modèles du cabinet ou pièces d'un dossier. Vous repartez avec une carte écrite de ce que l'IA peut prendre et de ce qui reste hors d'elle, même si nous ne travaillons pas ensemble.",
+      "body_en": "We go through your repetitive tasks and, for each, note what it touches: public data, firm templates or documents from a file. You leave with a written map of what AI can take on and what stays outside it, even if we do not work together."
+    },
+    {
+      "num": "02",
+      "label_fr": "Sprint de cadrage : un prototype sur la tâche la moins sensible",
+      "label_en": "Scoping sprint: a prototype on the least sensitive task",
+      "body_fr": "Dix heures pour cadrer la première tâche et la faire tourner sur des données publiques ou des textes pseudonymisés. Vous repartez avec un prototype testé et la liste de ce que l'outil lit, de l'endroit où le résultat part et de ce qui est conservé.",
+      "body_en": "Ten hours to scope the first task and run it on public data or pseudonymised texts. You leave with a tested prototype and a list of what the tool reads, where the result goes and what is kept."
+    },
+    {
+      "num": "03",
+      "label_fr": "Pilote : en production, relu par un juriste",
+      "label_en": "Pilot: in production, reviewed by a lawyer",
+      "body_fr": "La tâche tourne dans vos outils, avec relecture par un juriste avant tout envoi et un journal des actions. Le pilote démarre dès {{prix.pilote}} € HT.",
+      "body_en": "The task runs in your tools, with review by a lawyer before anything goes out and an action log. The pilot starts from {{prix.pilote.en}} € ex VAT."
+    },
+    {
+      "num": "04",
+      "label_fr": "Suivi sur vos propres chiffres",
+      "label_en": "Tracking on your own figures",
+      "body_fr": "Un tableau tient les comptes de ce qui a été préparé, relu et corrigé. Vous voyez ce que l'outil change chez vous, sans résultat promis d'avance.",
+      "body_en": "A simple dashboard counts what was prepared, reviewed and corrected. You see what the tool changes in your firm, with no result promised in advance."
+    }
+  ],
+  "offer_sections": [
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Du prototype à la production",
+      "kicker_en": "§ From prototype to production",
+      "h2_fr": "Prix de l'IA pour un cabinet d'avocats ou une étude notariale",
+      "h2_en": "Price of AI for a law firm or a notary office",
+      "lede_fr": "Un sprint de cadrage à prix fixe d'abord, sur la tâche la moins sensible. Le pilote ne s'engage que si le prototype tient.",
+      "lede_en": "We start with a fixed-price scoping sprint on the least sensitive task. Going into production is part of the pilot. You keep everything.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Cadrage de la première tâche : veille, courriers type ou relances",
+            "Un prototype testé sur des données publiques ou pseudonymisées",
+            "Ce que l'outil lit, où le résultat part, ce qui est conservé : notés dès le cadrage",
+            "Un plan et un temps estimé pour la mise en production"
+          ],
+          "features_en": [
+            "Scoping of the first task: monitoring, standard letters or reminders",
+            "A prototype tested on public or pseudonymised data",
+            "What the tool reads, where the result goes, what is kept: noted at scoping",
+            "A plan and an estimated time for going into production"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Pilote",
+          "name_en": "Pilot",
+          "price": "dès {{prix.pilote}} €",
+          "period_fr": "mise en production · HT",
+          "period_en": "going into production · ex VAT",
+          "features_fr": [
+            "La tâche en production, branchée à vos outils",
+            "Relecture par un juriste avant tout envoi, journal des actions",
+            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Vous gardez les workflows, les accès et les données"
+          ],
+          "features_en": [
+            "The task in production, wired to your tools",
+            "Review by a lawyer before anything goes out, action log",
+            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "You keep the workflows, the access and the data"
+          ],
+          "cta": {
+            "label_fr": "Cadrer la suite →",
+            "label_en": "Scope what follows →",
+            "href": "/contact?offer=agents-ia&intent=suite",
+            "variant": "ghost"
+          }
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07"
+}
