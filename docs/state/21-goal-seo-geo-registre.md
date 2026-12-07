@@ -160,7 +160,7 @@ Pages écartées (raison) :
 | S2, S47, S77 | **Bloquées** (lignes mixtes) : pages libres en PR, les autres attendent les fusions. S2 : [#281](https://github.com/virtuoseweb/waimia-web/pull/281) (modèle Claude, refonte, tarifs). S47 : [#282](https://github.com/virtuoseweb/waimia-web/pull/282) (accueil, agents open source, facture électronique). S77 : aucune page libre, l'accueil est dans #282. |
 | P4 | **Bloquée** : la condition « sans lien externe » n'a aucune donnée dans le dépôt ; la plus ancienne des 17 actualités date du 24/10/2026, la règle serait sans effet avant le 22/01/2027. Question posée : impressions GSC seules avec exceptions à la main, ou export Ahrefs ? |
 | K5 | **En PR** [#283](https://github.com/virtuoseweb/waimia-web/pull/283) : guide « Mode agent ChatGPT et agents Claude ». Le mode agent a disparu au profit de ChatGPT Work (aide OpenAI relue le 7/12) ; la requête reste portée par le title, le H1 et le premier paragraphe. |
-| S60 | **Bloquée** (ligne mixte) : 27 idées OPSC appliquées sur 20 pages, [#284](https://github.com/virtuoseweb/waimia-web/pull/284) (18 pages) plus #281 et #282 ; 213 idées attendent les fusions ou la fin du délai de 3 semaines. |
+| S60 | **Bloquée** (ligne mixte) : 27 idées OPSC appliquées sur 20 pages, [#284](https://github.com/virtuoseweb/waimia-web/pull/284) (18 pages) plus #281 et #282 ; 213 idées attendent les fusions ou la fin du délai de 3 semaines. Passée à **livrée** le 7/12 au soir, après le lot E (#315 à #318). |
 | B3, D7, K4, D8 outils et guide factures | [#273](https://github.com/virtuoseweb/waimia-web/pull/273) : pages outils épaissies, charte (règlement (UE) 2026/1744 relu sur EUR-Lex), comparatif d'outils de factures ; preuve en cours. |
 
 ## Inventaire R2
@@ -268,19 +268,25 @@ Décisions prises dans la vague F :
 | #310 (aee370d1) | O6 : hubs au gabarit G9 ; title et H1 de /services sur « prestataire ia » | contrôlée le 7/12 : 5 hubs, CTA entre 567 et 822 px, un `CollectionPage` et un `ItemList` chacun |
 | #311 (8f85dd28) | S27 : RGAA, contrastes paper-3, eeat-panel et comparison-duo, étiquette de la newsletter | contrôlée le 7/12 : 0 contraste en échec sur 3 gabarits, aux deux tailles |
 | #312 (7a6385e7) | S90 lot D : /tarifs, /technologies, /services/sur-mesure-headless | contrôlée le 7/12 : 3 pages complètes, CTA à 605, 703 et 523 px |
+| #315 (7e83952d) | S90, S60 lot E1 : 11 articles du blog (règle des 3 semaines levée par Simon le 7/12) | contrôlée le 7/12 : 28 requêtes présentes sur 34, 6 écartées avec raison ; GF-1 0 KO sur 11 |
+| #316 (ac941912) | S90, S60, S79 lot E3 : 13 pages services, /implantations, /tarifs/marketing-digital | contrôlée le 7/12 : 26 requêtes sur 26 ; GF-1 0 KO sur 15 |
+| #317 (387c4cb1) | S90, S60, S79 lot E2 : 12 pages ressources | contrôlée le 7/12 : 15 requêtes présentes, 9 écartées avec raison ; GF-1 0 KO sur 12 |
+| #318 | S90 : title de ai-act-article-50, retour de la requête S45 sortie avec #315 | voir la ligne S90 du TSV |
 
 Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `a.u-pill-cta`. Avant, les boutons pilule du héros du manifeste étaient ignorés, et la page était comptée KO à tort.
 
 État au soir du 7/12 : les 281 lignes du TSV sont dans l'un des trois états (133 livrées, 93 bloquées, 55 écartées). S90 est bloquée par la fenêtre de 3 semaines pour 18 pages, avec la même question que S60. 13 pages sont écartées, chacune avec sa raison (voir la ligne S90 du TSV).
 
+Lot E (7/12, après la réponse de Simon « Non, passe maintenant » sur la règle des 3 semaines) : #315 à #318. S90, S60 et S79 passent à « livrée ». Les 281 lignes : 136 livrées, 90 bloquées, 55 écartées. Mesure de production après fusion : 306 requêtes S45, 270 complètes, 21 pages non servies (301 ou pages légales), 15 écartées avec raison ; S60 : 86 idées présentes, 22 écartées avec raison ; GF-1 de production à 390×844 sur 325 pages : 0 débordement, 0 erreur JS.
+
 ## Ordre 1 à 8 du goal : état de chaque étape (7/12 au soir)
 
 | Étape | État | Preuve |
 |---|---|---|
-| 1. Finir S90 (#214 à #223) | #214 à #223 fusionnées ; lots A à D (#304, #312) et O6 (#310) en production. La suite S90 est **bloquée** sur 18 pages par la fenêtre de 3 semaines, avec une question à Simon ; 13 pages sont écartées avec leur raison. | ligne S90 du TSV |
+| 1. Finir S90 (#214 à #223) | **livrée** : #214 à #223, lots A à E (#304, #312, #315 à #318) et O6 (#310) en production. 270 requêtes S45 complètes sur 306, 21 pages non servies, 15 écartées avec leur raison. | ligne S90 du TSV |
 | 2. PR keywords.json (`22-keywords-alignement-s45.md`) | **livrée** : #224 (38 requêtes), puis #291 (K8, M8). En production, `keywords.json` donne « agence automatisation ia » à `/services/systemes-operationnels-ia`. | lignes I1, K8, M8 |
 | 3. « agence automatisation ia » | Arbitré par Simon le 6/12 (`20-goal-seo-geo-conversion.md`, ligne 4) : la requête **reste** sur `systemes-operationnels-ia` (annexe M, M.10), et `automatisations` garde « automatisation des processus ». En production le 7/12 : le title de `systemes-operationnels-ia` est « Agence automatisation IA : workflows, agents, audit gratuit ». Le title et le H1 de `automatisations` ne la portent pas : elle n'y apparaît que dans la FAQ qui distingue les deux pages. Pas de cannibalisation. | D5, S90 silo S3 |
-| 4. S76, S79, S80, S81, S82, S104, S75, S63 | livrées : S76 (#254), S80 (#227), S81 (#232), S82 (#229), S104 (#291), S75 (#228, #296), S63 (#233). S79 **bloquée** (#231 fait 4 pages sur 6 ; les 2 autres sortent de la fenêtre les 10 et 14/12), avec une question à Simon. | TSV |
+| 4. S76, S79, S80, S81, S82, S104, S75, S63 | livrées : S76 (#254), S80 (#227), S81 (#232), S82 (#229), S104 (#291), S75 (#228, #296), S63 (#233). S79 livrée (#231, puis #316 et #317 pour les 2 dernières pages, règle des 3 semaines levée le 7/12). | TSV |
 | 5. S65, S66, S67, S71 | livrées : #234, #256, #257, #302 | TSV |
 | 6. S46, S61, S70 | S46 livrée (#238), S61 livrée (#239, #300). S70 **écartée** : aucune requête partagée dans l'export GSC du 5/12, donc la condition « si GSC confirme » n'est pas remplie et rien n'est redirigé. | TSV |
 | 7. S49 | livrée (#237) | TSV |
@@ -302,7 +308,7 @@ Contrôle refait dans la session, sur toutes les lignes « livrée » du TSV :
 - **L.4.** Les 19 créations livrées répondent en production :
   - 18 dans ce relevé : CTA entre 545 et 803 px, 0 débordement, 0 erreur JS ;
   - /secteurs/immobilier, contrôlée après #309 : CTA à 823 px.
-- **S90 en production** (requête S45 dans le title, le H1 et le premier paragraphe, HTML servi, 0 page « Vercel Security Checkpoint »). Sur 306 requêtes, 31 pages présentes sont incomplètes. Toutes sont couvertes par la ligne S90 : 18 bloquées par la fenêtre de 3 semaines, 13 écartées avec leur raison. Les livrées qui citent ces pages ont une autre cible, vérifiée dans le HTML de production :
+- **S90 en production** (requête S45 dans le title, le H1 et le premier paragraphe, HTML servi, 0 page « Vercel Security Checkpoint »). Sur 306 requêtes, 31 pages présentes sont incomplètes. Toutes sont couvertes par la ligne S90 : 18 bloquées par la fenêtre de 3 semaines, 13 écartées avec leur raison. Ces 18 pages ont été reprises ensuite par le lot E (#315 à #318), voir « Lots du 7/12, suite ». Les livrées qui citent ces pages ont une autre cible, vérifiée dans le HTML de production :
   - R4 : section « Agence de référencement et site web à Bordeaux » ;
   - K2 : title et H1 de /cas-usages/support-sav ;
   - S32 : « Wimea » sur /agence ;
@@ -523,7 +529,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S57 | bloquée | – |
 | S58 | livrée | #276 |
 | S59 | bloquée | – |
-| S60 | bloquée | #284 |
+| S60 | livrée | #284 ; #281 ; #282 ; #315 ; #316 ; #317 ; #318 |
 | S61 | livrée | #239, #300 |
 | S62 | écartée | – |
 | S63 | livrée | #233 |
@@ -542,7 +548,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S76 | livrée | #254 |
 | S77 | livrée | #282, #294, #295, #296 |
 | S78 | livrée | #287 |
-| S79 | bloquée | #231 |
+| S79 | livrée | #231 ; #316 ; #317 |
 | S80 | livrée | #227 |
 | S81 | livrée | #232 |
 | S82 | livrée | #229 |
@@ -553,7 +559,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S87 | écartée | – |
 | S88 | écartée | – |
 | S89 | écartée | – |
-| S90 | bloquée | #312 ; #310 |
+| S90 | livrée | #312 ; #310 ; #315 ; #316 ; #317 ; #318 |
 | S91 | écartée | – |
 | S92 | bloquée | – |
 | S93 | livrée | #210 |
