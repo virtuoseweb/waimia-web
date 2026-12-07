@@ -3066,6 +3066,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
         "type": "method-stepline",
         "label": "Un chantier GEO en six étapes",
         "background": "paper-3"
@@ -3092,7 +3097,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#11",
+        "label": "#12",
         "variant": "media"
       },
       {
@@ -3698,6 +3703,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
         "type": "hover-reveal-list",
         "label": "WordPress, ou une autre base",
         "background": "paper-3"
@@ -3714,7 +3724,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#11",
+        "label": "#12",
         "variant": "media"
       },
       {
@@ -4839,6 +4849,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#8",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
         "background": "paper-3"
       },
       {
@@ -5469,13 +5484,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "cta-inline",
+        "label": "#15",
+        "background": "paper-2"
+      },
+      {
         "type": "lead-capture-band",
         "label": "Avant de laisser un agent agir en votre nom, écrivez la règle : recevez le modèle de charte IA en PDF",
         "background": "ink"
       },
       {
         "type": "editorial-prose",
-        "label": "#16",
+        "label": "#17",
         "background": "paper-2"
       },
       {

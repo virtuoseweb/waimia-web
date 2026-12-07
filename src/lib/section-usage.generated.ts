@@ -371,6 +371,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/formations/claude.json"
     ]
   },
+  "cta-inline": {
+    "count": 1,
+    "pages": [
+      "/ressources/comparatifs/claude-duet-vs-chatgpt-dots"
+    ]
+  },
   "curriculum-timeline": {
     "count": 1,
     "pages": [
@@ -786,7 +792,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 488,
+    "count": 491,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
