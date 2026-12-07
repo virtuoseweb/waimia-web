@@ -7,10 +7,10 @@
 // (4) sites web et outils commerciaux. Fusion VirtuoseWeb dans Waimia (décision de Simon du
 // 23 novembre 2026) : le web, le SEO et la publicité reviennent, en dernier onglet, l'IA reste en tête.
 //
-// Séquence de la page (src/pages/index.astro) : Hero · Offre (offer-rail) · Méthode
-// (sticky-scroll) · Réalisations (case-card-grid) · Où en êtes-vous (diagnostic-stages) ·
-// Qui (eeat-panel) · FAQ · Action. Sections retirées car sans information utile à la
-// décision : mur de logos, « la boucle », « la tension », bento de chiffres.
+// Séquence de la page (src/pages/index.astro) : Hero · Réalisations (case-card-grid) ·
+// Offre (offer-rail) · Méthode (sticky-scroll) · À la une · Qui (eeat-panel) · FAQ · Action.
+// Sections retirées car sans information utile à la décision : mur de logos, « la boucle »,
+// « la tension », bento de chiffres, « Où en êtes-vous » (diagnostic-stages, S39 du 7/12/2026).
 //
 // Les cas, la méthode et les réponses de FAQ restent sourcés dans
 // `src/data/page-variants/home/c.json` (source unique, mergée dans la page).
@@ -200,65 +200,6 @@ export const offerRail = {
     },
   ],
 } as unknown as SectionData;
-
-// ── 05 · Où en êtes-vous · diagnostic-stages CATALOGUE + bande CTA quiz (axe quizCta).
-// 5 stades de maturité d'une PME face à l'automatisation (current = stade 2, cas le plus
-// fréquent). Fond paper-2 ; la carte quiz est TOUJOURS ink (rendue par le composant).
-export const maturityStages: SectionData = {
-  type: 'diagnostic-stages',
-  background: 'paper-2',
-  density: 'base',
-  kicker_fr: '§ Où en êtes-vous ?',
-  kicker_en: '§ Where do you stand?',
-  h2_fr: 'Cinq stades, du <i class="acc">tout-manuel</i> au système qui tourne.',
-  h2_en: 'Five stages, from <i class="acc">all-manual</i> to a system that runs.',
-  lede_fr: 'Situez votre entreprise. Beaucoup de PME en sont au stade 2 : des outils, mais rien qui les relie.',
-  lede_en: 'Place your company. Many SMEs are at stage 2: tools, but nothing connecting them.',
-  stages: [
-    {
-      glyph: '○', phase_fr: 'Stade 1', phase_en: 'Stage 1',
-      title_fr: 'Tout à la main', title_en: 'All by hand',
-      body_fr: 'Les tâches répétitives occupent les équipes. Rien n’est outillé, tout repose sur des personnes et sur leur mémoire.',
-      body_en: 'Repetitive tasks occupy the teams. Nothing is tooled, everything rests on people and their memory.',
-    },
-    {
-      glyph: '◔', phase_fr: 'Stade 2', phase_en: 'Stage 2', current: true,
-      title_fr: 'Outils dispersés', title_en: 'Scattered tools',
-      body_fr: 'Un CRM, des logiciels, des tableurs, mais déconnectés. La donnée se ressaisit à la main d’un outil à l’autre.',
-      body_en: 'A CRM, software, spreadsheets, but disconnected. Data is re-keyed by hand from one tool to the next.',
-    },
-    {
-      glyph: '◑', phase_fr: 'Stade 3', phase_en: 'Stage 3',
-      title_fr: 'Premières automatisations', title_en: 'First automations',
-      body_fr: 'Quelques workflows, un premier agent sur une tâche ciblée, un gain que vous mesurez.',
-      body_en: 'A few workflows, a first agent on a targeted task, a gain you measure.',
-    },
-    {
-      glyph: '◕', phase_fr: 'Stade 4', phase_en: 'Stage 4',
-      title_fr: 'Système connecté', title_en: 'Connected system',
-      body_fr: 'Applications et agents branchés à vos outils. La donnée circule sans ressaisie, les actions sont journalisées.',
-      body_en: 'Applications and agents connected to your tools. Data flows without re-keying, actions are logged.',
-    },
-    {
-      glyph: '●', phase_fr: 'Stade 5', phase_en: 'Stage 5',
-      title_fr: 'L’équipe pilote, le système exécute', title_en: 'The team steers, the system executes',
-      body_fr: 'Les processus répétitifs tournent seuls, sous supervision. L’équipe sait les faire évoluer sans prestataire.',
-      body_en: 'Repetitive processes run on their own, under supervision. The team knows how to evolve them without a provider.',
-    },
-  ],
-  quizCta: {
-    eyebrow_fr: '§ Diagnostic de maturité', eyebrow_en: '§ Maturity diagnostic',
-    title_fr: 'À quel stade est votre PME aujourd’hui ?',
-    title_en: 'Which stage is your company at today?',
-    body_fr: 'Situez votre PME sur les cinq niveaux et repartez avec les prochaines étapes concrètes pour monter d’un cran.',
-    body_en: 'Place your company on the five levels and leave with the concrete next steps to climb one level.',
-    cta_label_fr: 'Faire le diagnostic →', cta_label_en: 'Run the diagnostic →',
-    cta_href: '/ressources/diagnostics/maturite-ia',
-    media_alt_fr: 'Illustration : évaluer des options et trancher pour avancer d’un stade.',
-    media_alt_en: 'Illustration: weighing options and deciding to move up a stage.',
-    note_fr: 'Gratuit · 5 min · sans formulaire', note_en: 'Free · 5 min · no form',
-  },
-} as SectionData;
 
 // ── 06 · Qui · eeat-panel variant media (INK) = profil du fondateur, repères, liens.
 // Silo `ops` : le maillage du panneau pointe vers l'automatisation et les agents IA.

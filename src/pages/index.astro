@@ -9,20 +9,22 @@ export const prerender = true;
  * (décision du 14 octobre 2026). L'offre est présentée dans son ordre : (1) automatisation et
  * agents IA, (2) applications métier, (3) conseil et formation, (4) sites web et outils commerciaux.
  *
- * Séquence (8 slots, plus le bloc 05 bis « À la une ») · alternance paper/ink :
+ * Séquence (7 slots, plus le bloc « À la une ») · alternance paper/ink. Depuis le 7/12/2026
+ * (S39), la preuve passe en tête : les réalisations chiffrées suivent le hero, le détail de
+ * l'offre reste dans les pages services.
  *   01 Hero (organism home, paper) · H1 métier + l'offre en trois lignes
- *   02 L'offre (#offres) · offer-rail CATALOGUE (paper) · un onglet par domaine, dans l'ordre
- *   03 Méthode · sticky-scroll-storytelling CATALOGUE (ink) · audit, pilote, mesure, transfert
- *   04 Réalisations · case-card-grid CATALOGUE (paper) · cas réels, chiffres des études de cas
- *   05 Où en êtes-vous · diagnostic-stages CATALOGUE + bande quiz (paper-2)
- *   06 Qui · eeat-panel variant media (ink) · le fondateur, seul, assumé
- *   07 FAQ · 6 questions (paper)
- *   08 Action · BookSession (ink) + FooterMarquee
+ *   02 Réalisations · case-card-grid CATALOGUE (ink) · cas réels, chiffres des études de cas
+ *   03 L'offre (#offres) · offer-rail CATALOGUE (paper) · un onglet par domaine, dans l'ordre
+ *   04 Méthode · sticky-scroll-storytelling CATALOGUE (ink) · audit, pilote, mesure, transfert
+ *   05 Qui · eeat-panel variant media (ink) · le fondateur, seul, assumé
+ *   06 FAQ · 6 questions (paper)
+ *   07 Action · BookSession (ink) + FooterMarquee
  * (ScrollProgress en pied = expérience de marque, hors séquence. BootSplash retiré le 14 octobre
  *  2026 : son voile plein écran de 1,7 s repoussait tout le rendu, Speed Index mobile jusqu'à 5 s.)
  *
  * Retirées (aucune information utile à la décision) : mur de logos, « la boucle »
- * (statement-orbit), « la tension » (3 cartes de douleurs), bento de chiffres pré-FAQ.
+ * (statement-orbit), « la tension » (3 cartes de douleurs), bento de chiffres pré-FAQ,
+ * « Où en êtes-vous » (diagnostic-stages, S39 ; le diagnostic reste relié depuis « À la une »).
  * Toutes les sections passent par SectionsRenderer ou un organism : 0 markup inline.
  */
 import Base from '../layouts/Base.astro';
@@ -34,7 +36,7 @@ import BookSession from '../components/ui/organisms/BookSession.astro';
 import FooterMarquee from '../components/ui/organisms/FooterMarquee.astro';
 import homeVariantC from '../data/page-variants/home/c.json';
 import type { SectionData } from '@waimia/ds-kernel';
-import { offerRail, maturityStages, mediaDashboard, methodOverrides, faqConfig } from '../data/home-sections';
+import { offerRail, mediaDashboard, methodOverrides, faqConfig } from '../data/home-sections';
 import { aLaUne } from '../data/a-la-une';
 
 const sectionsC = homeVariantC.sections as any[];
@@ -52,11 +54,13 @@ const methodStory = {
   ...methodOverrides,
 } as SectionData;
 
-// 04 · Réalisations · base c.json case-card-grid (cas réels, source unique), fond paper.
+// 02 · Réalisations · base c.json case-card-grid (cas réels, source unique), fond ink (celui de
+// c.json) pour alterner avec le hero paper.
 // density 'base' : c.json porte 'ample' (--space-12, 99 px en mobile) ; la home garde le cran --section-base des autres sections.
-const casesHome = { ...cByType('case-card-grid'), background: 'paper', density: 'base' } as SectionData;
+// fig_num : c.json porte « Fig. 05 » (sa 5e place d'origine) ; seule figure numérotée de la page, elle devient « Fig. 01 ».
+const casesHome = { ...cByType('case-card-grid'), density: 'base', fig_num: 'Fig. 01' } as SectionData;
 
-// 07 · FAQ · questions ET réponses de c.json (source unique), sélection par `faqConfig.idx`.
+// 06 · FAQ · questions ET réponses de c.json (source unique), sélection par `faqConfig.idx`.
 const faqAll = cByType('faq-accordion').items as any[];
 const faqItems = faqConfig.idx.map((i) => ({ q: faqAll[i].q_fr, a: faqAll[i].a_fr }));
 ---
@@ -67,25 +71,22 @@ const faqItems = faqConfig.idx.map((i) => ({ q: faqAll[i].q_fr, a: faqAll[i].a_f
   {/* 01 · Hero · le métier en une phrase + l'offre en trois lignes */}
   <Hero />
 
-  {/* 02 · L'offre · offer-rail CATALOGUE · `anchor: 'offres'` (dans la donnée) = cible #offres */}
-  <SectionsRenderer sections={[offerRail]} lang="fr" />
-
-  {/* 03 · Méthode · audit, pilote, mesure, transfert (ink) */}
-  <SectionsRenderer sections={[methodStory]} lang="fr" />
-
-  {/* 04 · Réalisations · cas réels (paper) */}
+  {/* 02 · Réalisations · cas réels chiffrés, la preuve d'abord (ink) */}
   <SectionsRenderer sections={[casesHome]} lang="fr" />
 
-  {/* 05 · Où en êtes-vous · 5 stades + bande diagnostic (paper-2) */}
-  <SectionsRenderer sections={[maturityStages]} lang="fr" />
+  {/* 03 · L'offre · offer-rail CATALOGUE · `anchor: 'offres'` (dans la donnée) = cible #offres */}
+  <SectionsRenderer sections={[offerRail]} lang="fr" />
 
-  {/* 05 bis · À la une · related-links CATALOGUE (paper), 10 liens internes · src/data/a-la-une.ts */}
+  {/* 04 · Méthode · audit, pilote, mesure, transfert (ink) */}
+  <SectionsRenderer sections={[methodStory]} lang="fr" />
+
+  {/* 04 bis · À la une · related-links CATALOGUE (paper), 10 liens internes · src/data/a-la-une.ts */}
   <SectionsRenderer sections={[aLaUne]} lang="fr" />
 
-  {/* 06 · Qui · le fondateur (ink) */}
+  {/* 05 · Qui · le fondateur (ink) */}
   <SectionsRenderer sections={[mediaDashboard]} lang="fr" />
 
-  {/* 07 · FAQ · Q.01 prix ouverte */}
+  {/* 06 · FAQ · Q.01 prix ouverte */}
   <FaqAccordion
     items={faqItems}
     heading={faqConfig.heading}
@@ -94,7 +95,7 @@ const faqItems = faqConfig.idx.map((i) => ({ q: faqAll[i].q_fr, a: faqAll[i].a_f
     openFirst
   />
 
-  {/* 08 · Action · BookSession (ink) + FooterMarquee */}
+  {/* 07 · Action · BookSession (ink) + FooterMarquee */}
   <BookSession />
   <FooterMarquee />
 
