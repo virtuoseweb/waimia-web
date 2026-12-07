@@ -251,6 +251,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/installer-claude-code': { label_fr: 'Installer Claude Code sur macOS, Windows et Linux', label_en: 'Install Claude Code on macOS, Windows and Linux', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/claude-cowork': { label_fr: 'Claude Cowork est désormais Claude', label_en: 'Claude Cowork is now Claude', kind: 'guide', topics: ['claude', 'conformite'] },
   '/ressources/guides/mcp-claude': { label_fr: 'Guide MCP : brancher Claude à vos outils', label_en: 'MCP guide: connecting Claude to your tools', kind: 'guide', topics: ['claude', 'agents'] },
+  '/ressources/guides/claude-en-panne': { label_fr: 'Claude en panne : vérifier, contourner', label_en: 'Claude down: check and work around', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/claude-fonctionnalites-pme': { label_fr: 'Guide : fonctionnalités, offres et prix de Claude', label_en: 'Guide: Claude features, plans and pricing', kind: 'guide', topics: ['claude', 'conseil'] },
   '/blog/claude-for-manufacturing-pme': { label_fr: 'Claude for Manufacturing en PME industrielle', label_en: 'Claude for Manufacturing in an industrial SMB', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-projets-coordinateur-team': { label_fr: 'Nouveaux projets Claude sur Team : décider avant le 9 décembre', label_en: 'New Claude projects on Team: decide before 9 December', kind: 'article', topics: ['claude', 'conformite'] },
