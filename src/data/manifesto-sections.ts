@@ -29,7 +29,6 @@ import { AUDIT_BOOKING_LABEL } from './conversion';
 export const FIELD_NOTE_LINKS: Record<string, string> = {
   'Consulting firms: where the 8-week proposal-automation lever sits.': '/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil',
   'HubSpot + Claude: the unglamorous pattern that actually ships.': '/blog/cabler-son-crm-en-10-jours',
-  'Against the brain-circuit aesthetic.': '/blog/brain-circuit',
   'GEO: what Google documents, what the study suggests, what is not proven': '/blog/seo-geo-etre-cite-par-les-ia-generatives',
   'AI for SMBs in 2026: the complete guide': '/blog/ia-pme-guide-complet-2026',
   'RevOps rebuild: reconnect site, CRM, follow-ups into one pipeline.': '/blog/cabler-son-crm-en-10-jours',

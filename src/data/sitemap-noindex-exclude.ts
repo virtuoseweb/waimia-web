@@ -84,5 +84,4 @@ export const NOINDEX_SITEMAP_PATHS: ReadonlySet<string> = new Set([
   // sont désormais REDIRIGÉS en 301 (src/data/depublished.ts → REDIRECTED_PATHS) : ils ne
   // sont plus générés, donc plus à exclure. Le hub /implantations est repassé indexable.
   // Une page hors positionnement reste en ligne en noindex (seo.noindex dans le contenu).
-  "/blog/brain-circuit",
 ]);
