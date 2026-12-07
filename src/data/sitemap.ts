@@ -131,6 +131,9 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
         { href: '/formations/claude', label: { en: 'Claude training', fr: 'Formation Claude' } },
         { href: '/formations/claude-code', label: { en: 'Claude Code training', fr: 'Formation Claude Code' } },
         { href: '/formations/chatgpt', label: { en: 'ChatGPT training', fr: 'Formation ChatGPT' } },
+        { href: '/formations/ia-entreprise', label: { en: 'In-company AI training', fr: 'Formation IA en entreprise' } },
+        { href: '/formations/agents-ia', label: { en: 'AI agents training', fr: 'Formation agents IA' } },
+        { href: '/formations/ia-hotellerie-restauration', label: { en: 'AI training for hotels and restaurants', fr: "Formation IA pour l'hôtellerie et la restauration" } },
       ],
     },
     {

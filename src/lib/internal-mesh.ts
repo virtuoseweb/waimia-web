@@ -358,6 +358,9 @@ const PAGES: Record<string, PageDef> = {
   '/formations/claude': { label_fr: 'Formation Claude', label_en: 'Claude training', kind: 'formation', topics: ['formation', 'claude'] },
   '/formations/claude-code': { label_fr: 'Formation Claude Code', label_en: 'Claude Code training', kind: 'formation', topics: ['formation', 'claude'] },
   '/formations/chatgpt': { label_fr: 'Formation ChatGPT', label_en: 'ChatGPT training', kind: 'formation', topics: ['formation', 'claude'] },
+  '/formations/ia-entreprise': { label_fr: 'Formation IA en entreprise', label_en: 'In-company AI training', kind: 'formation', topics: ['formation', 'conseil'] },
+  '/formations/agents-ia': { label_fr: 'Formation agents IA', label_en: 'AI agents training', kind: 'formation', topics: ['formation', 'agents'] },
+  '/formations/ia-hotellerie-restauration': { label_fr: "Formation IA pour l'hôtellerie et la restauration", label_en: 'AI training for hotels and restaurants', kind: 'formation', topics: ['formation', 'conseil'] },
   '/blog/formation-ia-cpf-qualiopi': { label_fr: 'Financer une formation IA : CPF, OPCO', label_en: 'Funding AI training: CPF, OPCO', kind: 'article', topics: ['formation', 'conseil'] },
   '/blog/formation-ia-finance-pme': { label_fr: 'Formation IA pour une équipe finance', label_en: 'AI training for finance teams', kind: 'article', topics: ['formation', 'donnees'] },
 
