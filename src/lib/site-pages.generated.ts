@@ -10634,13 +10634,23 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Ce que la documentation d'Anthropic fixe",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#6",
         "background": "paper"
       },
       {
@@ -10650,7 +10660,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#8",
         "background": "paper"
       },
       {
@@ -10661,12 +10671,12 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#10",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#11",
         "background": "paper-2"
       },
       {
@@ -10687,7 +10697,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper"
       },
       {
