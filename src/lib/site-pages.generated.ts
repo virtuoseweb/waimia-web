@@ -14146,6 +14146,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/dust-avis-prix",
+    "title": "Dust avis : prix, crédits et limites pour une PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/dust-avis-prix.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/dust-vs-agent-sur-mesure",
     "title": "Dust vs agent sur mesure : le comparatif pour une PME",
     "group": "blog",
@@ -14497,6 +14506,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/make-avis-prix",
+    "title": "Make avis : prix, crédits et limites pour une PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/make-avis-prix.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/make-gestion-erreurs-ia",
     "title": "Gestion des erreurs Make pour les appels à Claude, OpenAI et Mistral",
     "group": "blog",
@@ -14511,6 +14529,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/meilleure-ia-pour-coder.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/microsoft-365-copilot-avis-prix",
+    "title": "Microsoft 365 Copilot : prix, avis et limites en PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/microsoft-365-copilot-avis-prix.json",
     "editable": false,
     "sections": []
   },
@@ -15868,6 +15895,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/cout-agent-ia-toujours-actif",
       "/blog/creer-agent-ia-claude",
       "/blog/dossier-competences-ia-esn",
+      "/blog/dust-avis-prix",
       "/blog/dust-vs-agent-sur-mesure",
       "/blog/etre-cite-par-perplexity",
       "/blog/expertise-cse-projet-ia",
@@ -15907,8 +15935,10 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/landing-page-qui-convertit-methode-2026",
       "/blog/limova-avis-alternative",
       "/blog/logiciel-seo-ia-pme",
+      "/blog/make-avis-prix",
       "/blog/make-gestion-erreurs-ia",
       "/blog/meilleure-ia-pour-coder",
+      "/blog/microsoft-365-copilot-avis-prix",
       "/blog/mods-claude-code-securite-pme",
       "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",
