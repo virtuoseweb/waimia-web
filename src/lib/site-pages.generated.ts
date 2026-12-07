@@ -13360,15 +13360,6 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/blog/brain-circuit",
-    "title": "Cerveau-circuit : l'iconographie IA, un théâtre",
-    "group": "blog",
-    "collection": "blog",
-    "file": "blog/brain-circuit.json",
-    "editable": false,
-    "sections": []
-  },
-  {
     "route": "/blog/cabler-son-crm-en-10-jours",
     "title": "Câbler son CRM en 10 jours : la méthode",
     "group": "blog",
@@ -15379,7 +15370,6 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/automatiser-veille-claude-n8n",
       "/blog/avis-n8n-vs-zapier-2026",
       "/blog/bloquer-entrainement-ia-robots-txt",
-      "/blog/brain-circuit",
       "/blog/cabler-son-crm-en-10-jours",
       "/blog/cahier-des-charges-refonte-site",
       "/blog/cepd-interet-legitime-ia-lignes-directrices",
