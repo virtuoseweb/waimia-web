@@ -21,7 +21,7 @@ export const data: LeadMagnetPage = {
   forWho_fr: [
     "Le dirigeant de PME dont le site date, et qui veut savoir s'il faut le corriger ou le refaire avant de demander des devis.",
     "Le responsable marketing ou commercial qui se demande pourquoi le site produit si peu de demandes.",
-    "Le référent web qui doit monter un cahier des charges, et justifier une refonte ou l'écarter.",
+    "Le référent web qui mène l'audit interne du site avant le cahier des charges, et doit justifier une refonte ou l'écarter.",
   ],
   forWho_en: [
     'The SMB owner whose site is ageing and who wonders whether to fix it or rebuild it before asking for quotes.',
@@ -29,9 +29,9 @@ export const data: LeadMagnetPage = {
     'The web lead who must prepare a specification and justify a rebuild, or rule it out.',
   ],
   inside_fr: [
-    { title: 'Comment utiliser la grille', desc: "Le déroulé en 45 minutes, la règle « corriger d'abord, remesurer ensuite » et ce que la grille ne couvre pas." },
+    { title: 'Comment utiliser la grille', desc: "Le déroulé en 45 minutes, la règle d'amélioration continue « corriger d'abord, remesurer ensuite » et ce que la grille ne couvre pas." },
     { title: 'Huit axes à cocher', desc: "Conversion, vitesse et Core Web Vitals, mobile, indexation et Search Console, contenus, citabilité par les IA, technique et sécurité, mesure. Pour chaque point, comment le vérifier et quel signal d'alerte repérer." },
-    { title: 'Ce qui se corrige, ce qui pèse vers la refonte', desc: "Par axe, les défauts qui se règlent sans refonte et ceux qui tiennent à la plateforme." },
+    { title: 'Ce qui se corrige, ce qui pèse vers la refonte', desc: "Par axe, les défauts dont la mise en œuvre se fait sans refonte et ceux qui tiennent à la plateforme." },
     { title: 'Une notation simple', desc: 'Une lettre par axe, une règle de décision et les trois critères de refonte, avec les conseils de Google pour une migration.' },
     { title: 'Choisir la solution technique', desc: 'Site statique, rendu serveur, hybride, puis WordPress, Webflow, CMS headless, Lovable ou site sur mesure : quand choisir chacun, et la limite à connaître.' },
     { title: 'La méthode Waimia', desc: "Premier rendez-vous, audit gratuit de 45 minutes, style, pièces à réunir, maquette validée avant développement, et les deux packs d'heures." },
