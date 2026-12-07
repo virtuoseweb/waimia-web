@@ -139,7 +139,7 @@ const SECTOR_LINKS: Record<string, EeatLink> = {
   'agence': { label: 'Agences marketing et com', href: '/secteurs/agence', kicker: 'Secteur' },
   'conseil': { label: 'Cabinets de conseil', href: '/secteurs/conseil', kicker: 'Secteur' },
   'esn': { label: 'ESN', href: '/secteurs/esn', kicker: 'Secteur' },
-  'industrie': { label: 'PME industrielles', href: '/secteurs/industrie', kicker: 'Secteur' },
+  'industrie': { label: 'Industrie et logistique', href: '/secteurs/industrie-logistique', kicker: 'Secteur' },
 };
 
 const ARTICLE_LINKS: Record<string, EeatLink> = {
