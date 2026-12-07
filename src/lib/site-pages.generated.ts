@@ -4857,7 +4857,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/amploi",
-    "title": "Amploi : site Astro, CRM HubSpot et skills Claude",
+    "title": "Amploi : site Astro en 6 semaines, PageSpeed 100/100",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/amploi.json",
@@ -4911,7 +4911,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/les-carnets-de-montpellier",
-    "title": "Les Carnets de Montpellier : média payant, agent IA",
+    "title": "Les Carnets de Montpellier : 35+ abonnés payants en 3 mois",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/les-carnets-de-montpellier.json",
@@ -6474,6 +6474,79 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Le moteur compte moins que la façon de l'exploiter.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+    "title": "Logiciel BTP : gestion de chantier pour une PME ou un artisan · Waimia",
+    "group": "ressources",
+    "collection": "comparatifs",
+    "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Logiciel BTP : lequel choisir pour la gestion de chantier ?",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#1",
+        "background": "paper-2"
+      },
+      {
+        "type": "decision-list",
+        "label": "Mon verdict, profil par profil",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Qui vise quoi, et ce que chaque éditeur affiche",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Devis, planning, mobile, situations, compta : ce que chaque logiciel décrit",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-callout",
+        "label": "#6",
+        "variant": "warn",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper-2"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Logiciel BTP : vos questions",
+        "background": "paper-2"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Un logiciel BTP qui ne colle pas à vos chantiers ?",
         "background": "ink"
       }
     ]
@@ -15710,6 +15783,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
