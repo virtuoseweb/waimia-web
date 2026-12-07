@@ -341,8 +341,8 @@ export const MM_AGENCY_NEW: MegaMenu = {
 };
 
 // ─── PRIMARY NAV
-// Miroir de cohérence du premier niveau servi (MEGA_MENU) : Solutions · Cas d'usage ·
-// Réalisations · Ressources · Le studio. Aucun consommateur direct aujourd'hui.
+// Ancien premier niveau (Solutions · Cas d'usage · Réalisations · Ressources · Le studio).
+// Le menu servi est MEGA_MENU (6 entrées depuis le 7/12/2026). Aucun consommateur direct aujourd'hui.
 export const PRIMARY_NAV: Array<MegaMenu | SimpleNav> = [
   MM_SOLUTIONS_NEW,
   MM_OFFRES_NEW,
@@ -478,6 +478,9 @@ export const FOOTER_LEAN: FooterCol[] = [
       footerItem('/tarifs'),
       footerItem('/tarifs/marketing-digital'),
       footerItem('/formations'),
+      // Sortis du menu principal à six entrées (7 décembre 2026) : liés depuis le pied.
+      footerItem('/cas-usages'),
+      footerItem('/agence/methode'),
     ],
   },
   {
@@ -485,6 +488,7 @@ export const FOOTER_LEAN: FooterCol[] = [
     items: [
       footerItem('/agence'),
       footerItem('/cas-clients'),
+      footerItem('/conformite-ia'),
       footerItem('/ressources'),
       footerItem('/blog'),
       footerItem('/actualites'),
