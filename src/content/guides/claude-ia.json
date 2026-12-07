@@ -66,6 +66,21 @@
       "name": "Anthropic, confidentialité : lieu de stockage des données",
       "url": "https://privacy.claude.com/en/articles/7996890",
       "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, politique de confidentialité (responsable du traitement, adresse enregistrée), lue le 7 décembre 2026",
+      "url": "https://www.anthropic.com/legal/privacy",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Get started with Claude (accès, applications, âge minimum), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/8114491-get-started-with-claude",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, How to use Claude in your preferred language, lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/10769299-how-to-use-claude-in-your-preferred-language",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -75,6 +90,10 @@
     {
       "q": "Faut-il installer l'application de bureau pour utiliser Claude ?",
       "a": "Non. Claude tourne dans le navigateur et sur iOS et Android. L'application de bureau (macOS et Windows) ajoute l'accès aux dossiers et aux applications de votre ordinateur : installez-la si votre travail vit là, sinon le web suffit."
+    },
+    {
+      "q": "Comment utiliser Claude ?",
+      "a": "Créez un compte gratuit sur claude.ai : rien à installer. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue."
     },
     {
       "q": "Pourquoi Claude m'annonce-t-il une limite alors que j'ai peu écrit ?",
@@ -93,6 +112,10 @@
       "a": "Claude est l'assistant où l'on écrit, où l'on dépose des documents et d'où sortent des fichiers. Claude Code se branche sur un projet de développement : il explore le code, le modifie et contrôle le résultat par les tests. Pour rédiger, analyser ou résumer, vous n'avez pas besoin du second."
     },
     {
+      "q": "Claude est-il français ?",
+      "a": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco, aux États-Unis. Il parle en revanche français : la version web et l'application de bureau acceptent le français dans leurs réglages, et il répond dans la langue de votre message."
+    },
+    {
       "q": "Qui fabrique Claude, et faut-il l'héberger en Europe ?",
       "a": "Claude est fabriqué par Anthropic PBC. L'application range vos données aux États-Unis et n'offre pas d'option européenne. Une exigence d'hébergement européen oblige à contourner l'application, par l'API de Bedrock ou de Vertex : le guide Claude et RGPD déroule les conséquences."
     }
@@ -101,6 +124,10 @@
     {
       "q": "Do you need the desktop app to use Claude?",
       "a": "No. Claude runs in the browser and on iOS and Android. The desktop app (macOS and Windows) adds access to the folders and applications on your computer: install it if your work lives there, otherwise the web is enough."
+    },
+    {
+      "q": "How do you use Claude?",
+      "a": "Create a free account on claude.ai: nothing to install. Put a document you know by heart in a project, then ask a question you already have the answer to. You see where Claude goes wrong. Then ask for a file rather than a text, and review it as you would a colleague's."
     },
     {
       "q": "Why does Claude announce a limit when I have hardly written anything?",
@@ -117,6 +144,10 @@
     {
       "q": "What is the difference between Claude and Claude Code?",
       "a": "Claude is the assistant where you write, drop documents and get files back. Claude Code plugs into a development project: it explores the code, changes it and checks the result with tests. To write, analyse or summarise, you do not need the second."
+    },
+    {
+      "q": "Is Claude French?",
+      "a": "No. Claude is made by Anthropic PBC, whose registered address is in San Francisco, in the United States. It does speak French, though: the web version and the desktop app accept French in their settings, and it answers in the language of your message."
     },
     {
       "q": "Who makes Claude, and does it have to be hosted in Europe?",
@@ -193,8 +224,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"definition\">Ce que Claude vous rend : un document, un tableur, une présentation</h2>\n<p>Claude est fabriqué par Anthropic PBC. Sur sa <a href=\"https://claude.com/product/overview\" target=\"_blank\" rel=\"noopener noreferrer\">page produit</a>, Anthropic décrit Claude comme un assistant de travail qu'on charge de tâches en plusieurs étapes.</p>\n<p>Vous décrivez le résultat voulu et vous pointez les fichiers et les outils à utiliser ; Claude rend un document, un tableur ou une présentation que vous modifiez ensuite. Un moteur de recherche vous renvoie des pages. Claude vous renvoie du travail fait, à relire.</p>\n<p>Côté entreprise, ma position tient en une ligne : un assistant se déploie à partir d'une tâche, pas d'un abonnement. Comptes, règles d'usage, plan sur 90 jours : la méthode d'entreprise vit dans le <a href=\"/ressources/guides/claude-pme\">guide Claude pour PME</a>. Ici, on reste du côté de l'utilisateur.</p>",
-      "html_en": "<h2 id=\"definition\">What Claude hands back: a document, a spreadsheet, a presentation</h2>\n<p>Claude is made by Anthropic PBC. On its <a href=\"https://claude.com/product/overview\" target=\"_blank\" rel=\"noopener noreferrer\">product page</a>, Anthropic describes Claude as a work assistant you can task with multi-step jobs.</p>\n<p>You describe the result you want and point to the files and tools to use; Claude returns a document, a spreadsheet or a presentation that you then edit. A search engine returns pages. Claude returns finished work, to be reviewed.</p>\n<p>For a business, my position fits on one line: an assistant is rolled out from a task, not from a subscription. Accounts, usage rules, 90-day plan: the business method lives in the <a href=\"/ressources/guides/claude-pme\">guide to Claude for SMBs</a>. Here, we stay on the user's side.</p>"
+      "html_fr": "<h2 id=\"definition\">Ce que Claude vous rend : un document, un tableur, une présentation</h2>\n<p>Anthropic Claude, c'est l'assistant que fabrique Anthropic PBC. Sur sa <a href=\"https://claude.com/product/overview\" target=\"_blank\" rel=\"noopener noreferrer\">page produit</a>, Anthropic le décrit comme un assistant de travail qu'on charge de tâches en plusieurs étapes.</p>\n<p>Vous décrivez le résultat voulu et vous pointez les fichiers et les outils à utiliser ; Claude rend un document, un tableur ou une présentation que vous modifiez ensuite. Un moteur de recherche vous renvoie des pages. Claude vous renvoie du travail fait, à relire.</p>\n<p>Côté entreprise, ma position tient en une ligne : un assistant se déploie à partir d'une tâche, pas d'un abonnement. Comptes, règles d'usage, plan sur 90 jours : la méthode d'entreprise vit dans le <a href=\"/ressources/guides/claude-pme\">guide Claude pour PME</a>. Ici, on reste du côté de l'utilisateur.</p>",
+      "html_en": "<h2 id=\"definition\">What Claude hands back: a document, a spreadsheet, a presentation</h2>\n<p>Anthropic Claude is the assistant made by Anthropic PBC. On its <a href=\"https://claude.com/product/overview\" target=\"_blank\" rel=\"noopener noreferrer\">product page</a>, Anthropic describes it as a work assistant you can task with multi-step jobs.</p>\n<p>You describe the result you want and point to the files and tools to use; Claude returns a document, a spreadsheet or a presentation that you then edit. A search engine returns pages. Claude returns finished work, to be reviewed.</p>\n<p>For a business, my position fits on one line: an assistant is rolled out from a task, not from a subscription. Accounts, usage rules, 90-day plan: the business method lives in the <a href=\"/ressources/guides/claude-pme\">guide to Claude for SMBs</a>. Here, we stay on the user's side.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -304,8 +335,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<p>Deux de ces portes méritent une phrase de plus. <a href=\"/ressources/guides/claude-cowork\">Cowork</a>, qui menait les tâches longues sur vos fichiers, n'existe plus comme mode à part depuis la fusion du 16 septembre 2026. <a href=\"/ressources/guides/claude-duet\">Duet</a> n'est pas encore ouvert à tout le monde, et je n'organise rien autour d'un outil sur liste d'attente.</p>",
-      "html_en": "<p>Two of these doors deserve one more sentence. <a href=\"/ressources/guides/claude-cowork\">Cowork</a>, which ran long tasks on your files, has not been a separate mode since the merger of 16 September 2026. <a href=\"/ressources/guides/claude-duet\">Duet</a> is not open to everyone yet, and I do not organise anything around a tool on a waitlist.</p>"
+      "html_fr": "<p>Deux de ces portes méritent une phrase de plus. <a href=\"/ressources/guides/claude-cowork\">Cowork</a>, qui menait les tâches longues sur vos fichiers, n'existe plus comme mode à part depuis la fusion du 16 septembre 2026. <a href=\"/ressources/guides/claude-duet\">Duet</a> n'est pas encore ouvert à tout le monde, et je n'organise rien autour d'un outil sur liste d'attente.</p>\n<h2>Comment utiliser Claude ?</h2>\n<p>Ouvrez claude.ai dans un navigateur, créez un compte avec une adresse e-mail, puis écrivez à Claude comme à un collègue : ce que vous voulez, pour qui, sous quelle forme. Joignez le document utile à la tâche. Les applications de bureau et mobiles sont facultatives, et il faut avoir 18 ans.</p>",
+      "html_en": "<p>Two of these doors deserve one more sentence. <a href=\"/ressources/guides/claude-cowork\">Cowork</a>, which ran long tasks on your files, has not been a separate mode since the merger of 16 September 2026. <a href=\"/ressources/guides/claude-duet\">Duet</a> is not open to everyone yet, and I do not organise anything around a tool on a waitlist.</p>\n<h2>How do you use Claude?</h2>\n<p>Open claude.ai in a browser, create an account with an email address, then write to Claude as you would to a colleague: what you want, for whom, in what form. Attach the document the task needs. The desktop and mobile apps are optional, and you must be 18 or older.</p>"
     },
     {
       "type": "process-steps",
@@ -600,6 +631,12 @@
           "a_en": "No. Claude runs in the browser and on iOS and Android. The desktop app (macOS and Windows) adds access to the folders and applications on your computer: install it if your work lives there, otherwise the web is enough."
         },
         {
+          "q_fr": "Comment utiliser Claude ?",
+          "q_en": "How do you use Claude?",
+          "a_fr": "Créez un compte gratuit sur claude.ai : rien à installer. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue.",
+          "a_en": "Create a free account on claude.ai: nothing to install. Put a document you know by heart in a project, then ask a question you already have the answer to. You see where Claude goes wrong. Then ask for a file rather than a text, and review it as you would a colleague's."
+        },
+        {
           "q_fr": "Pourquoi Claude m'annonce-t-il une limite alors que j'ai peu écrit ?",
           "q_en": "Why does Claude announce a limit when I have hardly written anything?",
           "a_fr": "Claude ne compte pas les messages. Il pèse la longueur de vos échanges, la version choisie et les fonctions lancées, sur un cycle de 5 heures qui glisse et sur la semaine. Ouvrez un fil par sujet et gardez Sonnet ou Haiku pour le courant : Opus et Fable vident la jauge plus vite.",
@@ -622,6 +659,12 @@
           "q_en": "What is the difference between Claude and Claude Code?",
           "a_fr": "Claude est l'assistant où l'on écrit, où l'on dépose des documents et d'où sortent des fichiers. Claude Code se branche sur un projet de développement : il explore le code, le modifie et contrôle le résultat par les tests. Pour rédiger, analyser ou résumer, vous n'avez pas besoin du second.",
           "a_en": "Claude is the assistant where you write, drop documents and get files back. Claude Code plugs into a development project: it explores the code, changes it and checks the result with tests. To write, analyse or summarise, you do not need the second."
+        },
+        {
+          "q_fr": "Claude est-il français ?",
+          "q_en": "Is Claude French?",
+          "a_fr": "Non. Claude est fabriqué par Anthropic PBC, dont l'adresse enregistrée est à San Francisco, aux États-Unis. Il parle en revanche français : la version web et l'application de bureau acceptent le français dans leurs réglages, et il répond dans la langue de votre message.",
+          "a_en": "No. Claude is made by Anthropic PBC, whose registered address is in San Francisco, in the United States. It does speak French, though: the web version and the desktop app accept French in their settings, and it answers in the language of your message."
         },
         {
           "q_fr": "Qui fabrique Claude, et faut-il l'héberger en Europe ?",
