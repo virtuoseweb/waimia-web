@@ -380,6 +380,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/lovable': { label_fr: 'Agence Lovable', label_en: 'Lovable agency', kind: 'service', topics: ['web'] },
   '/services/sur-mesure-headless': { label_fr: 'Site sur mesure : Astro et CMS headless', label_en: 'Custom website: Astro and headless CMS', kind: 'service', topics: ['web'] },
   '/services/landing-pages-tunnels': { label_fr: 'Landing pages et tunnels', label_en: 'Landing pages and funnels', kind: 'service', topics: ['web'] },
+  '/ressources/exemples-landing-pages': { label_fr: 'Landing page exemple : six pages réelles analysées', label_en: 'Landing page examples: six real pages analysed', kind: 'guide', topics: ['web'] },
   '/secteurs/agence': { label_fr: 'Site web et IA pour les agences', label_en: 'Website and AI for agencies', kind: 'secteur', topics: ['web'], emit: false },
   '/secteurs/conseil': { label_fr: 'Site web et IA pour les cabinets de conseil', label_en: 'Website and AI for consulting firms', kind: 'secteur', topics: ['web'], emit: false },
   '/secteurs/esn': { label_fr: 'Site web et IA pour les ESN', label_en: 'Website and AI for IT services firms', kind: 'secteur', topics: ['web'], emit: false },
