@@ -4883,6 +4883,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/cas-clients/createca",
+    "title": "Createca : site d'organisme de formation et agent IA pour le mettre à jour",
+    "group": "cas-clients",
+    "collection": "cases",
+    "file": "cases/createca.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/cas-clients/desangles-peinture",
     "title": "Desangles Peinture : SEO local, de la page 6 à 1",
     "group": "cas-clients",
@@ -8505,7 +8514,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/ressources/guides/choisir-agence-ia-pme",
-    "title": "Choisir une agence IA en PME : le guide honnête",
+    "title": "Agence IA en France : 10 critères pour choisir, et 8 agences comparées (2026)",
     "group": "ressources",
     "collection": "guides",
     "file": "guides/choisir-agence-ia-pme.json",
@@ -8513,7 +8522,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Comment choisir une agence IA quand on dirige une PME",
+        "label": "Choisir une agence IA en France : 10 critères, 8 agences comparées",
         "background": "paper"
       },
       {
@@ -8548,7 +8557,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-table-block",
-        "label": "La grille de décision : huit critères, trois éliminatoires",
+        "label": "La grille de décision : dix critères, trois éliminatoires",
         "background": "paper-2"
       },
       {
@@ -8557,8 +8566,24 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-table-block",
+        "label": "Agence IA en France : huit agences comparées sur ce qu'elles publient",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#12",
         "background": "ink"
       },
       {
@@ -8568,7 +8593,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#14",
         "background": "paper"
       },
       {
@@ -8599,6 +8624,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "faq-accordion",
         "label": "Choisir une agence IA : vos questions",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#21",
         "background": "paper"
       },
       {
@@ -15739,6 +15769,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/cas-clients/amploi",
       "/cas-clients/balzeo",
       "/cas-clients/brow-x-professionnel",
+      "/cas-clients/createca",
       "/cas-clients/desangles-peinture",
       "/cas-clients/inbound-value",
       "/cas-clients/isabelle-diaz-naturopathe",
