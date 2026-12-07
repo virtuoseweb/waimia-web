@@ -273,6 +273,19 @@ Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `
 
 État au soir du 7/12 : les 281 lignes du TSV sont dans l'un des trois états (133 livrées, 93 bloquées, 55 écartées). S90 est bloquée par la fenêtre de 3 semaines pour 18 pages, avec la même question que S60. 13 pages sont écartées, chacune avec sa raison (voir la ligne S90 du TSV).
 
+## Ordre 1 à 8 du goal : état de chaque étape (7/12 au soir)
+
+| Étape | État | Preuve |
+|---|---|---|
+| 1. Finir S90 (#214 à #223) | #214 à #223 fusionnées ; lots A à D (#304, #312) et O6 (#310) en production. La suite S90 est **bloquée** sur 18 pages par la fenêtre de 3 semaines, avec une question à Simon ; 13 pages sont écartées avec leur raison. | ligne S90 du TSV |
+| 2. PR keywords.json (`22-keywords-alignement-s45.md`) | **livrée** : #224 (38 requêtes), puis #291 (K8, M8). En production, `keywords.json` donne « agence automatisation ia » à `/services/systemes-operationnels-ia`. | lignes I1, K8, M8 |
+| 3. « agence automatisation ia » | Arbitré par Simon le 6/12 (`20-goal-seo-geo-conversion.md`, ligne 4) : la requête **reste** sur `systemes-operationnels-ia` (annexe M, M.10), et `automatisations` garde « automatisation des processus ». En production le 7/12 : le title de `systemes-operationnels-ia` est « Agence automatisation IA : workflows, agents, audit gratuit ». Le title et le H1 de `automatisations` ne la portent pas : elle n'y apparaît que dans la FAQ qui distingue les deux pages. Pas de cannibalisation. | D5, S90 silo S3 |
+| 4. S76, S79, S80, S81, S82, S104, S75, S63 | livrées : S76 (#254), S80 (#227), S81 (#232), S82 (#229), S104 (#291), S75 (#228, #296), S63 (#233). S79 **bloquée** (#231 fait 4 pages sur 6 ; les 2 autres sortent de la fenêtre les 10 et 14/12), avec une question à Simon. | TSV |
+| 5. S65, S66, S67, S71 | livrées : #234, #256, #257, #302 | TSV |
+| 6. S46, S61, S70 | S46 livrée (#238), S61 livrée (#239, #300). S70 **écartée** : aucune requête partagée dans l'export GSC du 5/12, donc la condition « si GSC confirme » n'est pas remplie et rien n'est redirigé. | TSV |
+| 7. S49 | livrée (#237) | TSV |
+| 8. 27 créations L.4 | 19 livrées et en production (CTA entre 545 et 823 px) ; 8 **bloquées** (faits ou accès à fournir par Simon, question posée sur chaque ligne). S41 livrée (#253) après la validation de D24 par Simon le 6/12. | lignes L4-01 à L4-27 |
+
 ## Vérification des livrées (7/12 au soir)
 
 Contrôle refait dans la session, sur toutes les lignes « livrée » du TSV :
