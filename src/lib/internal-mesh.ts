@@ -833,7 +833,7 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
     { label_fr: 'Méthode', label_en: 'Method', hrefs: [G + 'taches-a-automatiser-pme', G + 'roi-automatisation', O + 'grille-taches-a-automatiser'] },
   ],
   [B + 'n8n-c-est-quoi']: [
-    { label_fr: 'n8n', label_en: 'n8n', hrefs: [S + 'automatisation-n8n', G + 'n8n-prix', G + 'n8n-auto-heberge-rgpd', G + 'nod-n8n', B + 'workflow-erreur-n8n-ia', B + 'avis-n8n-vs-zapier-2026', C + 'n8n-vs-make'] },
+    { label_fr: 'n8n', label_en: 'n8n', hrefs: [S + 'automatisation-n8n', G + 'n8n-prix', G + 'n8n-auto-heberge-rgpd', B + 'workflow-erreur-n8n-ia', B + 'avis-n8n-vs-zapier-2026', C + 'n8n-vs-make'] },
     { label_fr: 'Processus métier', label_en: 'Business processes', hrefs: [G + 'automatisation-factures-fournisseurs-pme', B + 'saisie-automatique-factures-pme', B + 'relance-factures-impayees-automatique-pme', B + 'facture-electronique-reception-pme', G + 'devis-automatise', B + 'cabler-son-crm-en-10-jours'] },
   ],
   // ── S5 · Logiciel et application sur mesure ──
