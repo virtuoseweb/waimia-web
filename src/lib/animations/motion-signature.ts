@@ -169,6 +169,8 @@ interface ParsedMetric {
 // Gere « ×2,4 » / « −57 % » / « +18 » / « 100 ». Refuse « 23→100 » (2 nombres) → fallback.
 function parseMetric(text: string): ParsedMetric | null {
   const trimmed = text.trim();
+  // Un prix ne s'anime pas (L7) : un montant qui défile de 0 se lit comme un prix incertain.
+  if (/[€$£]|\bEUR\b/.test(trimmed)) return null;
   // Tous les groupes numeriques (chiffres + separateur decimal , ou .).
   const numMatches = trimmed.match(/\d[\d\s .,]*\d|\d/g);
   if (!numMatches || numMatches.length !== 1) return null;

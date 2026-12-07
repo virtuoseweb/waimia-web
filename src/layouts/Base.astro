@@ -242,6 +242,8 @@ if (meshDelegated && meshHandoff) meshHandoff.mesh = autoMesh;
     <link rel="sitemap" href="/sitemap-index.xml" />
 
     <ClientRouter />
+    {/* S18 : sans JavaScript, aucun état d'apparition ne masque le texte. Inerte quand le JS tourne. */}
+    <noscript set:html={'<style>main *{opacity:1!important;filter:none!important}main [class*="reveal"],main [class*="reveal"]>*,main .clip-up{transform:none!important;clip-path:none!important}</style>'} />
     <slot name="head" />
     {/* Umami Cloud (offre Hobby, sans cookie) : parcours, entonnoirs et UTM de tous les visiteurs.
         Production seulement (`data-domains`) : ni le local ni un autre hôte ne sont comptés. */}
