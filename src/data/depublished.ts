@@ -106,6 +106,12 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // Chrome. Fichiers conservés (noindex), liens entrants repointés.
   '/blog/claude-max-ou-team-petite-equipe': '/ressources/guides/claude-fonctionnalites-pme',
   '/blog/claude-extension-chrome': '/ressources/guides/claude-in-chrome-entreprise',
+  // Fusions C11 et C12 du pack SEO (7 décembre 2026) : les billets « IA par métier » et ChatGPT Shopping
+  // concurrençaient les pages secteurs sur « ia btp » et « ia e-commerce ». Faits et sources versés dans
+  // /secteurs/batiment et /secteurs/e-commerce ; fichiers conservés, liens entrants repointés.
+  '/blog/ia-artisan-batiment': '/secteurs/batiment',
+  '/blog/ia-e-commercant': '/secteurs/e-commerce',
+  '/blog/chatgpt-shopping-e-commerce': '/secteurs/e-commerce',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */
