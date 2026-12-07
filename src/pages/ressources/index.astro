@@ -10,17 +10,21 @@ export const prerender = true;
 import Base from '../../layouts/Base.astro';
 import ResourcesHub from '../../components/ui/organisms/ResourcesHub.astro';
 import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
+import EditorialProse from '../../components/sections/EditorialProse.astro';
+import ArticleGrid from '../../components/sections/ArticleGrid.astro';
 import { aLaUne } from '../../data/a-la-une';
 import { SITE } from '../../site.config';
 import { buildCollectionPage } from '../../lib/seo/schema-builder';
 import { getResourceItems } from '../../lib/resources-hub';
-import { RESOURCE_VIEWS } from '../../data/ressources-hub-sections';
+import { RESOURCE_VIEWS, g9Blocks } from '../../data/ressources-hub-sections';
 import { langFromPath } from '../../lib/i18n';
 
 const lang = langFromPath(Astro.url.pathname);
 const isFr = lang === 'fr';
 const v = RESOURCE_VIEWS.all;
 const items = await getResourceItems();
+// Gabarit G9 : introduction, sélection de six, regroupement par sous-thème (ressources-hub-sections.ts).
+const g9 = g9Blocks('all', items);
 
 const collectionLd = buildCollectionPage(
   isFr ? v.collection_name_fr : v.collection_name_en,
@@ -33,7 +37,13 @@ const collectionLd = buildCollectionPage(
   description={isFr ? v.description_fr : v.description_en}
   jsonLd={collectionLd}
 >
-  <ResourcesHub items={items} />
+  <ResourcesHub items={items}>
+    <Fragment slot="after-list">
+      <EditorialProse data={g9.intro} lang={lang} />
+      <ArticleGrid data={g9.selection} lang={lang} srTitle="Sélection éditoriale" />
+      <EditorialProse data={g9.groups} lang={lang} />
+    </Fragment>
+  </ResourcesHub>
   {/* À la une · related-links CATALOGUE, même donnée que la home (src/data/a-la-une.ts) */}
   <SectionsRenderer sections={[aLaUne]} lang={lang} />
 </Base>

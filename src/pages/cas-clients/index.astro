@@ -13,6 +13,8 @@ import HeroCentered from '../../components/sections/HeroCentered.astro';
 import CaseFeaturedGrid from '../../components/sections/CaseFeaturedGrid.astro';
 import CaseSpotlight from '../../components/sections/CaseSpotlight.astro';
 import CtaFinal from '../../components/sections/CtaFinal.astro';
+import EditorialProse from '../../components/sections/EditorialProse.astro';
+import ArticleGrid from '../../components/sections/ArticleGrid.astro';
 import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
 import { buildCollectionPage, buildBreadcrumbList } from '../../lib/seo/schema-builder';
 import { meshForCasClientsHub } from '../../lib/internal-mesh';
@@ -91,6 +93,50 @@ const toCard = (e: CaseEntry, i: number) => {
 const clientCases = caseEntries.filter((e) => e.data.kind === 'client').map(toCard);
 const internalProjects = caseEntries.filter((e) => e.data.kind === 'interne').map(toCard);
 const featuredCases = [...clientCases, ...internalProjects];
+
+// Gabarit G9 (hub) : introduction de 150 à 300 mots avec la requête du hub, puis sélection de six
+// réalisations, une phrase chacune (la phrase d'accroche de la fiche, `card.headline`). Les deux
+// groupes (réalisations clients, projets internes), leur paragraphe et le CTA existent plus bas.
+const introData = {
+  type: 'editorial-prose' as const,
+  background: 'paper' as const,
+  maxWidth: 'prose' as const,
+  html_fr: `<h2>Des réalisations IA : ce qui est mesuré, ce qui ne l'est pas</h2>
+<p>Ces réalisations IA se rangent en deux familles. Les réalisations clients sont des missions pour des clients nommés : chaque fiche sépare le volet site et marketing du volet IA, dit ce que fait l'IA et ce que valide une personne, et indique ce qui est mesuré. Les projets internes sont ce que le studio construit pour lui-même : des systèmes d'exploitation à agents IA et des prototypes, présentés avec leur état réel, en construction, prototype ou remplacé.</p>
+<p>Un chiffre n'apparaît que s'il est mesuré sur les données du client. Quand rien n'est mesuré, la fiche le dit, et aucun témoignage n'est mis en scène. Les réalisations vont d'un site deux fois plus rapide à un agent IA qui prépare les réponses du SAV, une personne validant avant envoi, en passant par un artisan visible en référencement local.</p>
+<p>Pour savoir quel chantier câbler chez vous, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> classe vos tâches. Les <a href="/services">services</a> détaillent ensuite ce que nous livrons.</p>`,
+} satisfies SectionByType<'editorial-prose'>;
+
+const SELECTION_SLUGS = [
+  'les-carnets-de-montpellier',
+  'balzeo',
+  'desangles-peinture',
+  'amploi',
+  'brow-x-professionnel',
+  'waimia-os',
+];
+const selectionData = {
+  type: 'article-grid' as const,
+  background: 'paper-2' as const,
+  columns: '3' as const,
+  kicker_fr: '§ La sélection',
+  kicker_en: '§ Editor’s picks',
+  h2_fr: 'Six réalisations à ouvrir en premier',
+  h2_en: 'Six projects to open first',
+  articles: SELECTION_SLUGS.map((slug) => {
+    const c = featuredCases.find((x) => x.slug === slug);
+    if (!c) throw new Error(`cas-clients : la fiche ${slug} n'est pas dans la collection cases (carte absente).`);
+    return {
+      tag_fr: c.sector_fr,
+      tag_en: c.sector_en,
+      title_fr: c.title_fr,
+      title_en: c.title_en,
+      excerpt_fr: c.headline_fr,
+      excerpt_en: c.headline_en,
+      href: c.href,
+    };
+  }),
+} satisfies SectionByType<'article-grid'>;
 
 const caseItems = caseEntries.map((e) => `${SITE.url}/cas-clients/${e.data.slug ?? e.id}`);
 const collectionLd = buildCollectionPage(
@@ -214,6 +260,8 @@ const mastheadData = {
 
   {featuredCases.length > 0 ? (
     <>
+      <EditorialProse data={introData} lang={lang} />
+      <ArticleGrid data={selectionData} lang={lang} srTitle="Sélection éditoriale" />
       {clientCases.length > 0 && <CaseFeaturedGrid data={clientGridData} lang={lang} />}
       <CaseSpotlight data={spotlightData} lang={lang} />
       {internalProjects.length > 0 && <CaseFeaturedGrid data={internalGridData} lang={lang} />}
