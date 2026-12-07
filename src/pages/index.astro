@@ -57,7 +57,8 @@ const methodStory = {
 // 02 · Réalisations · base c.json case-card-grid (cas réels, source unique), fond ink (celui de
 // c.json) pour alterner avec le hero paper.
 // density 'base' : c.json porte 'ample' (--space-12, 99 px en mobile) ; la home garde le cran --section-base des autres sections.
-const casesHome = { ...cByType('case-card-grid'), density: 'base' } as SectionData;
+// fig_num : c.json porte « Fig. 05 » (sa 5e place d'origine) ; seule figure numérotée de la page, elle devient « Fig. 01 ».
+const casesHome = { ...cByType('case-card-grid'), density: 'base', fig_num: 'Fig. 01' } as SectionData;
 
 // 06 · FAQ · questions ET réponses de c.json (source unique), sélection par `faqConfig.idx`.
 const faqAll = cByType('faq-accordion').items as any[];
