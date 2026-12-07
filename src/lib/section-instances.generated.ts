@@ -2393,7 +2393,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 10,
+      "index": 13,
       "label": "Fixez vos règles d'usage de l'IA avant qu'un prestataire touche vos données",
       "background": "paper-2"
     },
@@ -2723,7 +2723,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 13,
+      "index": 16,
       "label": "Les cas où Waimia n'est pas le bon choix",
       "background": "paper"
     },
@@ -7301,9 +7301,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 9,
-      "label": "#9",
-      "background": "ink"
+      "index": 10,
+      "label": "#10",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -7312,6 +7312,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/choisir-agence-ia-pme",
       "index": 11,
       "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 12,
+      "label": "#12",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 14,
+      "label": "#14",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 21,
+      "label": "#21",
       "background": "paper"
     },
     {
@@ -10996,7 +11023,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
       "index": 7,
-      "label": "La grille de décision : huit critères, trois éliminatoires",
+      "label": "La grille de décision : dix critères, trois éliminatoires",
       "background": "paper-2"
     },
     {
@@ -11004,7 +11031,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 12,
+      "index": 9,
+      "label": "Agence IA en France : huit agences comparées sur ce qu'elles publient",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/choisir-agence-ia-pme.json",
+      "slug": "choisir-agence-ia-pme",
+      "route": "/ressources/guides/choisir-agence-ia-pme",
+      "index": 15,
       "label": "Huit points à écrire dans le devis ou le contrat",
       "background": "paper-2"
     },
@@ -13401,7 +13438,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 17,
+      "index": 20,
       "label": "Choisir une agence IA : vos questions",
       "background": "paper"
     },
@@ -15425,7 +15462,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 18,
+      "index": 22,
       "label": "Un prestataire qui vous dit où il n'est pas utile. Ça se vérifie en 45 minutes.",
       "background": "ink"
     },
@@ -17398,7 +17435,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
       "index": 0,
-      "label": "Comment choisir une agence IA quand on dirige une PME",
+      "label": "Choisir une agence IA en France : 10 critères, 8 agences comparées",
       "background": "paper"
     },
     {
@@ -19344,7 +19381,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 16,
+      "index": 19,
       "label": "Les changements de Claude qui comptent pour une PME, une fois par mois",
       "background": "ink"
     },
@@ -20470,7 +20507,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 14,
+      "index": 17,
       "label": "Si vous choisissez Waimia : comment Waimia travaille",
       "background": "paper-2"
     },
@@ -22137,7 +22174,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/choisir-agence-ia-pme.json",
       "slug": "choisir-agence-ia-pme",
       "route": "/ressources/guides/choisir-agence-ia-pme",
-      "index": 15,
+      "index": 18,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
