@@ -2023,6 +2023,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "project-estimator",
+        "label": "Estimer mon projet : une fourchette en trois questions",
+        "background": "paper-3"
+      },
+      {
         "type": "faq-accordion",
         "label": "Logiciel sur mesure : vos questions",
         "background": "paper-2"

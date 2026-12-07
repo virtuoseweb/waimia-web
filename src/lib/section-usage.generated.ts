@@ -2344,6 +2344,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/formations/index.json"
     ]
   },
+  "project-estimator": {
+    "count": 1,
+    "pages": [
+      "/services/developpement-sur-mesure"
+    ]
+  },
   "proof-bar": {
     "count": 66,
     "pages": [

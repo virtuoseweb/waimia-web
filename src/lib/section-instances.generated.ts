@@ -14355,7 +14355,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/developpement-sur-mesure.json",
       "slug": "developpement-sur-mesure",
       "route": "/services/developpement-sur-mesure",
-      "index": 9,
+      "index": 10,
       "label": "Logiciel sur mesure : vos questions",
       "background": "paper-2"
     },
@@ -16406,7 +16406,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/developpement-sur-mesure.json",
       "slug": "developpement-sur-mesure",
       "route": "/services/developpement-sur-mesure",
-      "index": 10,
+      "index": 11,
       "label": "Quel outil faites-vous encore à la main ?",
       "background": "ink"
     },
@@ -21373,6 +21373,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 4,
       "label": "Comment se passe une formation",
       "background": "paper"
+    }
+  ],
+  "project-estimator": [
+    {
+      "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 9,
+      "label": "Estimer mon projet : une fourchette en trois questions",
+      "background": "paper-3"
     }
   ],
   "proof-bar": [
