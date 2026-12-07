@@ -1,0 +1,470 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Claude en panne : vérifier, contourner",
+  "title_en": "Claude down: check it, work around it",
+  "seoTitle_fr": "Claude en panne (is Claude down) : vérifier, contourner",
+  "seoTitle_en": "Is Claude down? Check the status, work around it",
+  "description_fr": "Is Claude down ? Lisez status.claude.com, distinguez panne, surcharge et limite d'usage, puis gardez l'équipe au travail avec un plan de repli.",
+  "description_en": "Is Claude down? Read status.claude.com, tell an outage from an overload or a usage limit, then keep the team working with a fallback plan.",
+  "slug": "claude-en-panne",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "category": "claude",
+  "cluster": "claude",
+  "tags": [
+    "claude",
+    "claude-en-panne",
+    "is-claude-down",
+    "status-claude",
+    "continuite",
+    "guide-pme"
+  ],
+  "sources": [
+    {
+      "name": "Anthropic, Claude Status (composants, états, incidents, abonnements), page lue le 7 décembre 2026",
+      "url": "https://status.claude.com/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Troubleshoot Claude error messages (30 octobre 2026), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/12466728-troubleshoot-claude-error-messages",
+      "type": "enterprise",
+      "publishedAt": "2026-10-30"
+    },
+    {
+      "name": "Centre d'aide Claude, How do usage and length limits work? (4 novembre 2026), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/11647753-how-do-usage-and-length-limits-work",
+      "type": "enterprise",
+      "publishedAt": "2026-11-04"
+    },
+    {
+      "name": "Centre d'aide Claude, Why is Claude API usage billed separately from my paid Claude plan? (30 octobre 2026), lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/9876003-why-is-claude-api-usage-billed-separately-from-my-paid-claude-plan",
+      "type": "enterprise",
+      "publishedAt": "2026-10-30"
+    },
+    {
+      "name": "Centre d'aide Claude, How do I pay for my Claude API usage?, lu le 7 décembre 2026",
+      "url": "https://support.claude.com/en/articles/8977456-how-do-i-pay-for-my-claude-api-usage",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude API errors, lu le 7 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/api/errors",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Rate limits, lu le 7 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/api/rate-limits",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Code, Error reference, lu le 7 décembre 2026",
+      "url": "https://code.claude.com/docs/en/errors",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Comment savoir si Claude est en panne ?",
+      "a": "Ouvrez status.claude.com : la page liste les composants (claude.ai, Console, API, Claude Code, Claude Cowork) avec leur état, et les incidents en cours avec leurs mises à jour. Un incident listé pour votre composant est une panne. Sans incident, c'est probablement une surcharge, votre limite d'usage ou votre connexion ; mais la page publie parfois après le début de l'impact (le 25 novembre 2026, l'incident n'est apparu qu'une fois résolu), donc une erreur qui dure et touche vos collègues justifie de la recharger plus tard."
+    },
+    {
+      "q": "Pourquoi Claude ne répond pas alors que tout est « Operational » ?",
+      "a": "Trois causes possibles. Une panne que la page n'affiche pas encore, car elle publie parfois avec retard. Une surcharge : Anthropic précise que ces cas ne sont pas des pannes et n'apparaissent pas sur la page d'état ; réessayez dans quelques minutes. Ou votre limite d'usage, dont le message donne l'heure de réinitialisation. Pour une erreur de connexion, l'aide d'Anthropic conseille de couper le VPN, de désactiver les extensions du navigateur et de vider le cache et les cookies."
+    },
+    {
+      "q": "Combien de temps dure une panne de Claude ?",
+      "a": "Anthropic ne publie pas de durée type. En novembre et début décembre 2026, la page d'état montre 18 minutes (Haiku 5.5, le 24), 24 minutes (cinq modèles, le 25), 20 minutes (Fable 5.2, le 27), trois heures et demie pour le retard des crédits achetés (le 2 décembre, en UTC) et, chez un fournisseur amont, près de sept jours pour la disparition du complément Claude pour Microsoft 365 sur Mac (du 19 au 26 novembre, comptes Microsoft personnels). Cinq incidents ne font pas une statistique : préparez-vous à plus long."
+    },
+    {
+      "q": "Un abonnement payant protège-t-il d'une panne ?",
+      "a": "Non. Selon l'aide d'Anthropic, les offres payantes donnent plus d'usage et un accès prioritaire en période de forte affluence, ce qui concerne la surcharge, pas la panne. Une panne touche tous les utilisateurs ou presque, et Anthropic écrit ne pas garantir un service ininterrompu."
+    },
+    {
+      "q": "Que faire quand j'ai atteint ma limite d'usage ?",
+      "a": "Attendre la réinitialisation, dont le message donne l'heure, ou passer à une offre supérieure, dont les limites s'appliquent aussitôt. Avec les crédits d'usage activés sur un plan payant, le travail continue à la consommation au lieu de s'arrêter. Changer de modèle ne lève ni la limite de session ni la limite de semaine."
+    },
+    {
+      "q": "Peut-on utiliser l'API quand claude.ai est en panne ?",
+      "a": "Parfois. Les composants sont suivis séparément : si l'incident ne nomme que claude.ai, l'API peut rester disponible. Elle suppose un compte Console, une clé et des crédits déjà en place, car elle se facture à part de l'abonnement. Si l'incident nomme l'API, la bascule ne sert à rien, et Claude Code, qui l'appelle, est touché aussi."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "How do I know if Claude is down?",
+      "a": "Open status.claude.com: the page lists the components (claude.ai, Console, API, Claude Code, Claude Cowork) with their state, and ongoing incidents with their updates. An incident listed for your component is an outage. With no incident, it is probably an overload, your usage limit or your connection; but the page sometimes publishes after the impact has started (on 25 November 2026, the incident only appeared once resolved), so an error that lasts and hits your colleagues is worth checking again later."
+    },
+    {
+      "q": "Why is Claude not answering when everything shows \"Operational\"?",
+      "a": "Three possible causes. An outage the page does not show yet, because it sometimes publishes late. An overload: Anthropic states these cases are not outages and do not appear on the status page; try again in a few minutes. Or your usage limit, whose message gives the reset time. For a login error, Anthropic's help advises turning off the VPN, disabling browser extensions and clearing the cache and cookies."
+    },
+    {
+      "q": "How long does a Claude outage last?",
+      "a": "Anthropic publishes no typical duration. In November and early December 2026, the status page shows 18 minutes (Haiku 5.5, on the 24th), 24 minutes (five models, on the 25th), 20 minutes (Fable 5.2, on the 27th), three and a half hours for the purchased-credits delay (2 December, in UTC) and, at an upstream provider, nearly seven days for the Claude add-in for Microsoft 365 vanishing on Mac (19 to 26 November, personal Microsoft accounts). Five incidents are not a statistic: prepare for longer."
+    },
+    {
+      "q": "Does a paid subscription protect against an outage?",
+      "a": "No. According to Anthropic's help, paid plans give more usage and priority access during high-traffic periods, which concerns overload, not outages. An outage hits all or most users, and Anthropic writes that it does not guarantee uninterrupted service."
+    },
+    {
+      "q": "What should I do when I hit my usage limit?",
+      "a": "Wait for the reset, whose time the message gives, or move to a higher plan, whose limits apply right away. With usage credits enabled on a paid plan, work continues on pay-as-you-go instead of stopping. Switching models lifts neither the session limit nor the weekly limit."
+    },
+    {
+      "q": "Can you use the API when claude.ai is down?",
+      "a": "Sometimes. Components are tracked separately: if the incident names only claude.ai, the API may stay available. It needs a Console account, a key and credits already in place, because it is billed separately from the subscription. If the incident names the API, switching is useless, and Claude Code, which calls it, is hit too."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/style-13-paper.webp",
+        "alt_fr": "Un réveil posé sur une table de nuit, la nuit",
+        "alt_en": "An alarm clock on a nightstand at night",
+        "side": "right"
+      },
+      "kicker_fr": "§ Guide",
+      "kicker_en": "§ Guide",
+      "h1_fr": "Claude <i class=\"acc\">en panne</i> : vérifier, contourner",
+      "h1_en": "Claude <i class=\"acc\">down</i>: check it, work around it",
+      "lede_fr": "Claude en panne, ou simple message d'erreur ? « Is Claude down » se vérifie en une minute sur status.claude.com, composant par composant. Un statut au vert avec une erreur à l'écran n'exclut pas une panne : la page publie parfois après coup. Mais ce peut être aussi une surcharge ou votre limite d'usage, et ces cas ne se contournent pas pareil. Ensuite, un plan de repli pour les jours où Claude tombe vraiment.",
+      "lede_en": "Is Claude down, or is it just an error message? You can check in a minute on status.claude.com, component by component. A green status with an error on screen does not rule out an outage: the page sometimes publishes after the fact. But it can also be an overload or your own usage limit, and those cases are not worked around the same way. Then, a fallback plan for the days Claude really goes down.",
+      "badges": [
+        {
+          "label_fr": "Faits tirés des pages d'Anthropic",
+          "label_en": "Facts taken from Anthropic's pages"
+        },
+        {
+          "label_fr": "Aucune donnée en temps réel",
+          "label_en": "No real-time data"
+        },
+        {
+          "label_fr": "Incidents datés, heures en UTC",
+          "label_en": "Dated incidents, times in UTC"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Faire intégrer Claude proprement",
+        "label_en": "Have Claude integrated properly",
+        "href": "/services/integration-claude",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "7 décembre 2026",
+      "updatedDate": "7 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Claude est-il en panne ?",
+      "question_en": "Is Claude down?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Ouvrez status.claude.com et regardez le composant que vous utilisez (claude.ai, API, Claude Code). Un incident listé pour lui, c'est une panne. Sans incident, c'est probablement une surcharge, que la page d'état ne montre pas selon Anthropic, ou votre limite d'usage, qui ne concerne que votre compte. Probablement : la page publie parfois après le début de l'impact, donc une erreur qui dure et touche vos collègues justifie de la recharger un peu plus tard. Ce que Claude fait à l'instant se lit sur status.claude.com, pas dans un article.",
+      "answer_en": "Open status.claude.com and look at the component you use (claude.ai, API, Claude Code). An incident listed for it means an outage. With no incident, it is probably an overload, which Anthropic says the status page does not show, or your usage limit, which only concerns your account. Probably: the page sometimes publishes after the impact has started, so an error that lasts and hits your colleagues is worth checking again a little later. What Claude is doing right now is read on status.claude.com, not in an article."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"statut\">Que montre status.claude.com, et comment être prévenu ?</h2>\n<p>La page d'état d'Anthropic liste six composants : <strong>claude.ai</strong>, la Console (platform.claude.com), l'API (api.anthropic.com), Claude Code, Claude Cowork et Claude for Government. Un groupe à part suit Claude sur les plateformes cloud : AWS, Microsoft Foundry et Google Cloud. Chaque composant prend l'un de cinq états : Operational, Degraded Performance, Partial Outage, Major Outage ou Maintenance, avec la disponibilité des 90 derniers jours.</p>\n<p>Un incident y suit ses phases (Investigating, Identified, Monitoring, Resolved), horodatées en UTC. À la clôture, Anthropic donne la fenêtre d'impact en heure du Pacifique et en UTC. Parmi d'autres, la page décrivait fin novembre 2026 trois incidents aux périmètres différents :</p>\n<ul>\n<li>le 24 novembre, des erreurs élevées sur Claude Haiku 5.5 seul, de 17:09 à 17:27 UTC ;</li>\n<li>le 25 novembre, des erreurs élevées sur cinq modèles (Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5), de 04:52 à 05:16 UTC ;</li>\n<li>le 27 novembre, des erreurs sur Fable 5.2, relevées sur claude.ai, de 10:20 à 10:40 UTC.</li>\n</ul>\n<p>Un modèle, cinq modèles, un modèle sur une surface : lisez ce que l'incident nomme avant de changer quoi que ce soit. La page publie aussi avec retard. Le 25 novembre, l'impact a couru de 04:52 à 05:16 UTC et l'incident n'a été publié qu'à 05:32 UTC, une fois résolu. Le 27 novembre, l'impact commençait à 10:20 UTC et le premier message est tombé à 10:34. Un statut vert en plein incident est donc possible : si l'erreur dure et touche plusieurs collègues, rechargez la page un peu plus tard. Et une panne n'est pas toujours un arrêt. Le 2 décembre, l'arrivée de crédits achetés a été retardée sur claude.ai et platform.claude.com, et certains clients pouvaient rester bloqués après leur achat, de 01:00 à 04:30 UTC.</p>\n<p>Pour ne pas surveiller la page à la main, abonnez-vous : elle propose l'e-mail, le SMS, Slack, Microsoft Teams, un webhook et les flux Atom et RSS. Je branche Slack ou Teams sur le canal de l'équipe : l'alerte arrive là où les gens se plaignent déjà.</p>",
+      "html_en": "<h2 id=\"status\">What does status.claude.com show, and how do you get alerted?</h2>\n<p>Anthropic's status page lists six components: <strong>claude.ai</strong>, the Console (platform.claude.com), the API (api.anthropic.com), Claude Code, Claude Cowork and Claude for Government. A separate group tracks Claude on cloud platforms: AWS, Microsoft Foundry and Google Cloud. Each component takes one of five states: Operational, Degraded Performance, Partial Outage, Major Outage or Maintenance, with uptime over the last 90 days.</p>\n<p>An incident goes through its phases (Investigating, Identified, Monitoring, Resolved), timestamped in UTC. When it closes, Anthropic gives the impact window in Pacific time and in UTC. Among others, the page described in late November 2026 three incidents with different scopes:</p>\n<ul>\n<li>on 24 November, elevated errors on Claude Haiku 5.5 alone, from 17:09 to 17:27 UTC;</li>\n<li>on 25 November, elevated errors on five models (Fable 5.2, Mythos 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5), from 04:52 to 05:16 UTC;</li>\n<li>on 27 November, errors on Fable 5.2, reported on claude.ai, from 10:20 to 10:40 UTC.</li>\n</ul>\n<p>One model, five models, one model on one surface: read what the incident names before changing anything. The page also publishes late. On 25 November, the impact ran from 04:52 to 05:16 UTC and the incident was only published at 05:32 UTC, once resolved. On 27 November, the impact began at 10:20 UTC and the first message came at 10:34. A green status during an incident is therefore possible: if the error lasts and hits several colleagues, reload the page a little later. And an outage is not always a shutdown. On 2 December, the arrival of purchased credits was delayed on claude.ai and platform.claude.com, and some customers could remain blocked after buying them, from 01:00 to 04:30 UTC.</p>\n<p>To avoid watching the page by hand, subscribe: it offers email, SMS, Slack, Microsoft Teams, a webhook and Atom and RSS feeds. I connect Slack or Teams to the team channel: the alert lands where people already complain.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Panne, surcharge ou limite",
+      "kicker_en": "§ Outage, overload or limit",
+      "heading_fr": "Panne, surcharge ou limite d'usage : quel message avez-vous ?",
+      "heading_en": "Outage, overload or usage limit: which message do you have?",
+      "caption_fr": "Messages et codes d'après le centre d'aide Claude et la documentation de l'API Claude ; les messages de l'application sont cités en anglais, comme Anthropic les publie.",
+      "caption_en": "Messages and codes from the Claude help center and the Claude API documentation; app messages are quoted as Anthropic publishes them.",
+      "columns_fr": [
+        "Ce que vous voyez",
+        "Ce que c'est",
+        "Ce que vous faites"
+      ],
+      "columns_en": [
+        "What you see",
+        "What it is",
+        "What you do"
+      ],
+      "rows_fr": [
+        [
+          "« 5-hour limit reached » ou « You've reached your weekly limit »",
+          "La limite de votre plan, session de cinq heures ou semaine. Elle ne concerne que votre compte.",
+          "Attendre l'heure de réinitialisation affichée, activer les crédits d'usage si votre plan le permet, ou changer d'offre. Changer d'application n'aide pas : claude.ai, Claude Code et Desktop comptent sur la même limite."
+        ],
+        [
+          "« Due to unexpected capacity constraints, Claude is unable to respond to your message »",
+          "Une surcharge générale. Anthropic précise que ce n'est pas une panne et que ces cas n'apparaissent pas sur la page d'état.",
+          "Réessayer dans quelques minutes."
+        ],
+        [
+          "API 529, overloaded_error",
+          "L'API est temporairement surchargée par un trafic élevé, tous utilisateurs confondus. Ce n'est pas votre quota.",
+          "Réessayer avec un délai croissant ; le SDK le fait deux fois par défaut. Dans Claude Code, passer sur un autre modèle avec /model, car la capacité y est suivie par modèle."
+        ],
+        [
+          "API 429, rate_limit_error",
+          "Une limite de débit de votre organisation, ou son plafond mensuel de dépense. Une montée brutale de l'usage peut aussi en déclencher une.",
+          "Suivre l'en-tête retry-after quand il existe. Avec le code enforced_spend_limit_reached il n'y en a pas : l'API reste fermée jusqu'au 1er du mois suivant à 00:00 UTC, sauf demande d'une limite supérieure."
+        ],
+        [
+          "API 500, api_error, ou 504, timeout_error",
+          "Une erreur interne chez Anthropic (500), ou une requête qui dépasse le délai (504).",
+          "Regarder status.claude.com. Si l'erreur dure sans incident affiché, écrire au support avec le request_id de la réponse. Pour les longues requêtes, passer en streaming."
+        ],
+        [
+          "Un incident listé sur status.claude.com pour votre composant",
+          "Une panne au sens d'Anthropic : service indisponible ou très dégradé pour tous les utilisateurs ou presque.",
+          "Suivre l'incident, puis appliquer les gestes ci-dessous selon le composant et le modèle nommés."
+        ]
+      ],
+      "rows_en": [
+        [
+          "\"5-hour limit reached\" or \"You've reached your weekly limit\"",
+          "Your plan's limit, five-hour session or week. It only concerns your account.",
+          "Wait for the reset time shown, turn on usage credits if your plan allows it, or change plan. Switching apps does not help: claude.ai, Claude Code and Desktop count against the same limit."
+        ],
+        [
+          "\"Due to unexpected capacity constraints, Claude is unable to respond to your message\"",
+          "A general overload. Anthropic states it is not an outage and that these cases do not appear on the status page.",
+          "Try again in a few minutes."
+        ],
+        [
+          "API 529, overloaded_error",
+          "The API is temporarily overloaded by high traffic across all users. It is not your quota.",
+          "Retry with a growing delay; the SDK does it twice by default. In Claude Code, switch to another model with /model, since capacity is tracked per model there."
+        ],
+        [
+          "API 429, rate_limit_error",
+          "A rate limit on your organization, or its monthly spend cap. A sharp rise in usage can also trigger one.",
+          "Follow the retry-after header when there is one. With the enforced_spend_limit_reached code there is none: the API stays closed until 00:00 UTC on the 1st of next month, unless you request a higher limit."
+        ],
+        [
+          "API 500, api_error, or 504, timeout_error",
+          "An internal error at Anthropic (500), or a request that exceeds the time limit (504).",
+          "Check status.claude.com. If the error lasts with no incident shown, write to support with the response's request_id. For long requests, switch to streaming."
+        ],
+        [
+          "An incident listed on status.claude.com for your component",
+          "An outage in Anthropic's sense: service unavailable or heavily degraded for all or most users.",
+          "Follow the incident, then apply the steps below according to the component and model named."
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Pendant la panne",
+      "kicker_en": "§ During the outage",
+      "h2_fr": "Claude est vraiment en panne : cinq gestes, dans cet ordre",
+      "h2_en": "Claude is really down: five steps, in this order",
+      "intro_fr": "La plupart des équipes relancent dix fois le même message. Je fais autre chose, dans cet ordre.",
+      "intro_en": "Most teams resend the same message ten times. I do something else, in this order.",
+      "steps": [
+        {
+          "title_fr": "Lire l'incident, pas la couleur",
+          "title_en": "Read the incident, not the colour",
+          "body_fr": "Quels composants (claude.ai, API, Claude Code) et quels modèles sont nommés ? Cela décide de tout le reste. Claude Code appelle l'API à chaque réponse : si l'API est touchée, lui aussi.",
+          "body_en": "Which components (claude.ai, API, Claude Code) and which models are named? That decides everything else. Claude Code calls the API for every response: if the API is hit, so is it."
+        },
+        {
+          "title_fr": "Ne pas relancer en boucle",
+          "title_en": "Do not resend in a loop",
+          "body_fr": "Claude Code réessaie déjà jusqu'à dix fois, avec un délai croissant, avant d'afficher une erreur. Vos automatisations doivent faire pareil, avec un plafond de tentatives, et alerter une personne au-delà.",
+          "body_en": "Claude Code already retries up to ten times, with a growing delay, before showing an error. Your automations must do the same, with a cap on attempts, and alert a person beyond it."
+        },
+        {
+          "title_fr": "Changer de modèle si l'incident n'en nomme qu'un",
+          "title_en": "Switch model if the incident names only one",
+          "body_fr": "Dans la documentation de Claude Code, Anthropic conseille de changer de modèle face à une surcharge (529), la capacité y étant suivie par modèle. Quand un incident ne nomme qu'un modèle, j'en tire la même conséquence : essayez-en un autre, d'abord sur une tâche sans risque, car il ne répond pas à l'identique. Une limite de session ou de semaine, elle, se partage entre les modèles.",
+          "body_en": "In the Claude Code documentation, Anthropic advises switching model on an overload (529), since capacity is tracked per model there. When an incident names only one model, I draw the same conclusion: try another one, first on a low-risk task, because it does not answer identically. A session or weekly limit, on the other hand, is shared across models."
+        },
+        {
+          "title_fr": "Basculer vers l'API seulement si elle n'est pas touchée",
+          "title_en": "Switch to the API only if it is not hit",
+          "body_fr": "Les composants sont suivis séparément : si l'incident ne nomme que claude.ai, l'API peut rester disponible. Elle exige un compte Console, une clé et, en général, des crédits prépayés, car elle se facture à part de l'abonnement. Le jour de la panne n'est pas le moment d'ouvrir ce compte.",
+          "body_en": "Components are tracked separately: if the incident names only claude.ai, the API may stay available. It needs a Console account, a key and, usually, prepaid credits, because it is billed separately from the subscription. The day of the outage is not the time to open that account."
+        },
+        {
+          "title_fr": "Sortir le travail critique de l'outil",
+          "title_en": "Get critical work out of the tool",
+          "body_fr": "Consignes, modèles de réponse et listes de contrôle vivent dans un document partagé de l'équipe, pas seulement dans un projet Claude. Quelqu'un doit pouvoir les coller ailleurs, ou faire la tâche à la main.",
+          "body_en": "Instructions, reply templates and checklists live in a shared team document, not only in a Claude project. Someone must be able to paste them elsewhere, or do the task by hand."
+        }
+      ]
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper-2",
+      "kicker_fr": "§ Mon avis",
+      "kicker_en": "§ My view",
+      "title_fr": "Faut-il un plan de continuité pour Claude ?",
+      "title_en": "Do you need a continuity plan for Claude?",
+      "aside_fr": "Mon avis : une page, écrite avant le premier incident.",
+      "aside_en": "My view: one page, written before the first incident.",
+      "use_title_fr": "Écrivez-le dès que",
+      "use_title_en": "Write it as soon as",
+      "use_items_fr": [
+        "Une échéance client passe par Claude : devis, réponses, relances, rapports",
+        "Une automatisation appelle l'API en continu : tri d'e-mails, factures, support",
+        "Plusieurs personnes partagent le même compte ou la même limite d'usage",
+        "Vos consignes n'existent que dans l'outil"
+      ],
+      "use_items_en": [
+        "A client deadline goes through Claude: quotes, replies, follow-ups, reports",
+        "An automation calls the API continuously: email sorting, invoices, support",
+        "Several people share the same account or the same usage limit",
+        "Your instructions exist only inside the tool"
+      ],
+      "avoid_title_fr": "Passez votre tour si",
+      "avoid_title_en": "Skip it if",
+      "avoid_items_fr": [
+        "Claude vous sert seul, pour le confort : une heure de panne se rattrape à la main",
+        "Vous exigez zéro interruption : Anthropic écrit ne pas garantir un service ininterrompu, et aucune page papier n'y change rien. Ce besoin se traite par l'architecture."
+      ],
+      "avoid_items_en": [
+        "Claude serves you alone, for comfort: an hour of outage is made up by hand",
+        "You demand zero interruption: Anthropic writes that it does not guarantee uninterrupted service, and no paper plan changes that. That need is solved by architecture."
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"plan\">Le plan de continuité d'une PME tient en cinq lignes</h2>\n<ol>\n<li>Un référent surveille la page d'état et reçoit les alertes.</li>\n<li>Trois à cinq tâches ne peuvent pas attendre. Chacune a sa version manuelle, écrite.</li>\n<li>Un second modèle est testé à froid, sur des données sans enjeu. Un autre fournisseur a ses propres conditions : validez-les avant la panne, avec le <a href=\"/ressources/guides/claude-rgpd-pme\">guide Claude et RGPD</a>.</li>\n<li>Chaque automatisation met ses échecs en file, réessaie avec délai et prévient une personne. Une tâche ratée ne doit jamais disparaître en silence.</li>\n<li>Une fois par trimestre, coupez l'accès à Claude une heure et regardez ce qui casse.</li>\n</ol>\n<p>Les lignes 1 et 4 se font dans l'outil de flux, pas dans un document. C'est le cœur d'une <a href=\"/services/integration-claude\">intégration de Claude en entreprise</a> : une intégration qui tourne se juge le jour où le fournisseur tombe. Pour le compte Console et la clé, voir le <a href=\"/ressources/guides/claude-api\">guide de l'API Claude</a> ; pour le choix du modèle de repli, <a href=\"/ressources/guides/quel-modele-claude-choisir\">quel modèle Claude choisir</a>.</p>",
+      "html_en": "<h2 id=\"plan-en\">A company's continuity plan fits in five lines</h2>\n<ol>\n<li>One person watches the status page and receives the alerts.</li>\n<li>Three to five tasks cannot wait. Each has its manual version, written down.</li>\n<li>A second model is tested cold, on low-stakes data. Another vendor has its own terms: validate them before the outage, with the <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR guide</a>.</li>\n<li>Each automation queues its failures, retries with a delay and alerts a person. A failed task must never vanish silently.</li>\n<li>Once a quarter, cut off access to Claude for an hour and see what breaks.</li>\n</ol>\n<p>Lines 1 and 4 are done in the workflow tool, not in a document. That is the core of a <a href=\"/services/integration-claude\">Claude integration for business</a>: an integration that runs is judged the day the vendor goes down. For the Console account and the key, see the <a href=\"/ressources/guides/claude-api\">Claude API guide</a>; for choosing the fallback model, <a href=\"/ressources/guides/quel-modele-claude-choisir\">which Claude model to choose</a>.</p>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "guide-achat-claude-pme",
+      "background": "ink",
+      "anchor_id": "guide-achat-claude"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Further reading",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "L'API Claude en PME",
+          "title_en": "The Claude API for SMBs",
+          "lead_fr": "Compte Console, clé, crédits prépayés : ce qu'il faut avoir en place avant la panne.",
+          "lead_en": "Console account, key, prepaid credits: what must be in place before the outage.",
+          "href": "/ressources/guides/claude-api"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Quel modèle Claude choisir",
+          "title_en": "Which Claude model to choose",
+          "lead_fr": "Opus, Sonnet, Haiku, Fable : le repli commence par connaître les écarts entre modèles.",
+          "lead_en": "Opus, Sonnet, Haiku, Fable: a fallback starts with knowing how the models differ.",
+          "href": "/ressources/guides/quel-modele-claude-choisir"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Claude et RGPD en PME",
+          "title_en": "Claude and GDPR for SMBs",
+          "lead_fr": "Avant de basculer vers un autre fournisseur : ce que chaque offre change pour vos données.",
+          "lead_en": "Before switching to another vendor: what each plan changes for your data.",
+          "href": "/ressources/guides/claude-rgpd-pme"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Claude en panne : questions fréquentes",
+      "h2_en": "Claude down: frequently asked questions",
+      "items": [
+        {
+          "q_fr": "Comment savoir si Claude est en panne ?",
+          "a_fr": "Ouvrez status.claude.com : la page liste les composants (claude.ai, Console, API, Claude Code, Claude Cowork) avec leur état, et les incidents en cours avec leurs mises à jour. Un incident listé pour votre composant est une panne. Sans incident, c'est probablement une surcharge, votre limite d'usage ou votre connexion ; mais la page publie parfois après le début de l'impact (le 25 novembre 2026, l'incident n'est apparu qu'une fois résolu), donc une erreur qui dure et touche vos collègues justifie de la recharger plus tard.",
+          "q_en": "How do I know if Claude is down?",
+          "a_en": "Open status.claude.com: the page lists the components (claude.ai, Console, API, Claude Code, Claude Cowork) with their state, and ongoing incidents with their updates. An incident listed for your component is an outage. With no incident, it is probably an overload, your usage limit or your connection; but the page sometimes publishes after the impact has started (on 25 November 2026, the incident only appeared once resolved), so an error that lasts and hits your colleagues is worth checking again later."
+        },
+        {
+          "q_fr": "Pourquoi Claude ne répond pas alors que tout est « Operational » ?",
+          "a_fr": "Trois causes possibles. Une panne que la page n'affiche pas encore, car elle publie parfois avec retard. Une surcharge : Anthropic précise que ces cas ne sont pas des pannes et n'apparaissent pas sur la page d'état ; réessayez dans quelques minutes. Ou votre limite d'usage, dont le message donne l'heure de réinitialisation. Pour une erreur de connexion, l'aide d'Anthropic conseille de couper le VPN, de désactiver les extensions du navigateur et de vider le cache et les cookies.",
+          "q_en": "Why is Claude not answering when everything shows \"Operational\"?",
+          "a_en": "Three possible causes. An outage the page does not show yet, because it sometimes publishes late. An overload: Anthropic states these cases are not outages and do not appear on the status page; try again in a few minutes. Or your usage limit, whose message gives the reset time. For a login error, Anthropic's help advises turning off the VPN, disabling browser extensions and clearing the cache and cookies."
+        },
+        {
+          "q_fr": "Combien de temps dure une panne de Claude ?",
+          "a_fr": "Anthropic ne publie pas de durée type. En novembre et début décembre 2026, la page d'état montre 18 minutes (Haiku 5.5, le 24), 24 minutes (cinq modèles, le 25), 20 minutes (Fable 5.2, le 27), trois heures et demie pour le retard des crédits achetés (le 2 décembre, en UTC) et, chez un fournisseur amont, près de sept jours pour la disparition du complément Claude pour Microsoft 365 sur Mac (du 19 au 26 novembre, comptes Microsoft personnels). Cinq incidents ne font pas une statistique : préparez-vous à plus long.",
+          "q_en": "How long does a Claude outage last?",
+          "a_en": "Anthropic publishes no typical duration. In November and early December 2026, the status page shows 18 minutes (Haiku 5.5, on the 24th), 24 minutes (five models, on the 25th), 20 minutes (Fable 5.2, on the 27th), three and a half hours for the purchased-credits delay (2 December, in UTC) and, at an upstream provider, nearly seven days for the Claude add-in for Microsoft 365 vanishing on Mac (19 to 26 November, personal Microsoft accounts). Five incidents are not a statistic: prepare for longer."
+        },
+        {
+          "q_fr": "Un abonnement payant protège-t-il d'une panne ?",
+          "a_fr": "Non. Selon l'aide d'Anthropic, les offres payantes donnent plus d'usage et un accès prioritaire en période de forte affluence, ce qui concerne la surcharge, pas la panne. Une panne touche tous les utilisateurs ou presque, et Anthropic écrit ne pas garantir un service ininterrompu.",
+          "q_en": "Does a paid subscription protect against an outage?",
+          "a_en": "No. According to Anthropic's help, paid plans give more usage and priority access during high-traffic periods, which concerns overload, not outages. An outage hits all or most users, and Anthropic writes that it does not guarantee uninterrupted service."
+        },
+        {
+          "q_fr": "Que faire quand j'ai atteint ma limite d'usage ?",
+          "a_fr": "Attendre la réinitialisation, dont le message donne l'heure, ou passer à une offre supérieure, dont les limites s'appliquent aussitôt. Avec les crédits d'usage activés sur un plan payant, le travail continue à la consommation au lieu de s'arrêter. Changer de modèle ne lève ni la limite de session ni la limite de semaine.",
+          "q_en": "What should I do when I hit my usage limit?",
+          "a_en": "Wait for the reset, whose time the message gives, or move to a higher plan, whose limits apply right away. With usage credits enabled on a paid plan, work continues on pay-as-you-go instead of stopping. Switching models lifts neither the session limit nor the weekly limit."
+        },
+        {
+          "q_fr": "Peut-on utiliser l'API quand claude.ai est en panne ?",
+          "a_fr": "Parfois. Les composants sont suivis séparément : si l'incident ne nomme que claude.ai, l'API peut rester disponible. Elle suppose un compte Console, une clé et des crédits déjà en place, car elle se facture à part de l'abonnement. Si l'incident nomme l'API, la bascule ne sert à rien, et Claude Code, qui l'appelle, est touché aussi.",
+          "q_en": "Can you use the API when claude.ai is down?",
+          "a_en": "Sometimes. Components are tracked separately: if the incident names only claude.ai, the API may stay available. It needs a Console account, a key and credits already in place, because it is billed separately from the subscription. If the incident names the API, switching is useless, and Claude Code, which calls it, is hit too."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Continuité",
+      "kicker_en": "§ Continuity",
+      "h2_fr": "Vos automatisations Claude tiennent-elles un jour de panne ?",
+      "h2_en": "Would your Claude automations survive a day of outage?",
+      "subtitle_fr": "Audit gratuit de 45 minutes : nous listons ce qui dépend de Claude chez vous, et ce qui s'arrête le jour où il ne répond plus.",
+      "subtitle_en": "The 45-minute audit is free. We list what depends on Claude in your company, and what stops the day it stops answering.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Faire intégrer Claude par Waimia",
+          "label_en": "Have Waimia integrate Claude",
+          "href": "/services/integration-claude",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
