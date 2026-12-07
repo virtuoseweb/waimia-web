@@ -265,5 +265,10 @@ Décisions prises dans la vague F :
 | #307 (bf5de679) | S7 / L.4 n° 27 : Claude en panne et test de 3 mois | contrôlée le 7/12 : CTA à 589 px |
 | #308 (4d9be331) | DS : CTA dans les heros de hub, utilitaires et listes ; ledes resserrées (S90) | contrôlée le 7/12 : 14 pages, CTA entre 545 et 822 px |
 | #309 (f8b8c74c) | L.4 n° 20 : secteur immobilier | contrôlée le 7/12 : CTA à 823 px |
+| #310 (aee370d1) | O6 : hubs au gabarit G9 ; title et H1 de /services sur « prestataire ia » | contrôlée le 7/12 : 5 hubs, CTA entre 567 et 822 px, un `CollectionPage` et un `ItemList` chacun |
+| #311 (8f85dd28) | S27 : RGAA, contrastes paper-3, eeat-panel et comparison-duo, étiquette de la newsletter | contrôlée le 7/12 : 0 contraste en échec sur 3 gabarits, aux deux tailles |
+| #312 (7a6385e7) | S90 lot D : /tarifs, /technologies, /services/sur-mesure-headless | contrôlée le 7/12 : 3 pages complètes, CTA à 605, 703 et 523 px |
 
 Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `a.u-pill-cta`. Avant, les boutons pilule du héros du manifeste étaient ignorés, et la page était comptée KO à tort.
+
+État au soir du 7/12 : les 281 lignes du TSV sont dans l'un des trois états (133 livrées, 93 bloquées, 55 écartées). S90 est bloquée par la fenêtre de 3 semaines pour 18 pages, avec la même question que S60. 13 pages sont écartées, chacune avec sa raison (voir la ligne S90 du TSV).
