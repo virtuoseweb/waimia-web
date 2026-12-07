@@ -1,104 +1,120 @@
 {
-  "title_fr": "Site web et IA pour les cabinets comptables : vendre le conseil, pas la saisie",
-  "title_en": "Website and AI for accounting firms: sell advisory, not data entry",
-  "description_fr": "Cabinets d'expertise comptable : un site qui attire les bons clients et vend la mission de conseil, et l'IA qui libère du temps sur la production.",
-  "description_en": "Accounting firms: a site that attracts the right clients and sells advisory work, plus AI that frees up time on production.",
+  "title_fr": "Automatisation comptable et IA pour cabinets d'expertise comptable",
+  "title_en": "Accounting automation and AI for accounting firms",
+  "description_fr": "Automatisation comptable pour cabinets d'expertise : saisie, factures fournisseurs, relances de pièces, agent IA, Sage, Pennylane. Audit gratuit de 45 min.",
+  "description_en": "Accounting automation for accounting firms: data entry, supplier invoices, document reminders, an AI agent, Sage and Pennylane. Free 45-minute audit.",
   "slug": "comptabilite",
   "publishedAt": "2026-06-29",
-  "icp_fr": "Cabinets d'expertise comptable et sociaux",
-  "icp_en": "Accounting and payroll firms",
+  "icp_fr": "Cabinets d'expertise comptable",
+  "icp_en": "Accounting firms",
   "icpSize": {
     "min": 5,
     "max": 150
   },
   "pains_fr": [
     {
-      "title": "La tenue se banalise, les honoraires se tassent",
-      "body": "La production comptable est de plus en plus automatisée et comparée au prix. Si votre site présente le cabinet comme un teneur de comptes parmi d'autres, vous vous battez sur le tarif au lieu de vendre votre vraie valeur : le conseil."
+      "title": "Les pièces arrivent tard et en vrac",
+      "body": "Le client envoie ses factures après la relance, en plusieurs courriels, en photo ou en PDF. Quelqu'un les ouvre, les range et cherche ce qui manque, la veille de la clôture."
     },
     {
-      "title": "Trop de temps sur la saisie, pas assez sur l'accompagnement",
-      "body": "La collecte de pièces, les relances clients et la production documentaire absorbent les heures de l'équipe. Le conseil à forte valeur, celui qui justifie les honoraires et fidélise, passe toujours après l'urgence du déclaratif."
+      "title": "La saisie des factures d'achat se refait à la main",
+      "body": "Le logiciel du cabinet lit une partie des factures. Le reste se tape ligne à ligne, avec le risque d'une imputation fausse que personne ne revoit."
     },
     {
-      "title": "Le conseil ne se vend pas tout seul",
-      "body": "Les clients viennent pour le bilan obligatoire, pas pour une mission de pilotage. Sans discours clair sur ce que le cabinet apporte au-delà de la tenue, les missions de conseil restent rares et l'expert-comptable reste perçu comme un coût, pas un partenaire."
+      "title": "Les relances de pièces se font au téléphone",
+      "body": "Un mouvement bancaire sans justificatif attend que quelqu'un décroche. Le collaborateur appelle, relance, réécrit le même message à chaque client."
     },
     {
-      "title": "Un recrutement tendu sur un métier sous pression",
-      "body": "Les profils qualifiés sont rares et chers. Quand chaque collaborateur passe ses journées sur des tâches répétitives plutôt que sur du conseil, le cabinet peine à attirer et à garder les talents qui voudraient justement faire un métier à valeur ajoutée."
+      "title": "Le conseil passe après le déclaratif",
+      "body": "Tant que la production absorbe les journées, la révision et l'accompagnement du dirigeant se font à la fin, vite, ou pas du tout."
     }
   ],
   "pains_en": [
     {
-      "title": "Bookkeeping is commoditizing, fees are flattening",
-      "body": "Accounting production is increasingly automated and compared on price. If your site presents the firm as just another bookkeeper, you compete on rate instead of selling your real value: advisory."
+      "title": "Documents arrive late and all at once",
+      "body": "The client sends invoices after the reminder, in several emails, as photos or PDFs. Someone opens them, files them and looks for what is missing, the day before the closing."
     },
     {
-      "title": "Too much time on data entry, not enough on advisory",
-      "body": "Document collection, client follow-ups and paperwork eat up the team's hours. High-value advisory, the kind that justifies fees and builds loyalty, always comes after the urgency of compliance filings."
+      "title": "Purchase invoice entry is redone by hand",
+      "body": "The firm's software reads part of the invoices. The rest is typed line by line, with the risk of a wrong posting nobody reviews."
     },
     {
-      "title": "Advisory doesn't sell itself",
-      "body": "Clients come for the mandatory financial statements, not for a strategic engagement. Without a clear message on what the firm delivers beyond bookkeeping, advisory work stays rare and the accountant is seen as a cost, not a partner."
+      "title": "Missing documents are chased by phone",
+      "body": "A bank movement without a receipt waits for someone to pick up. The staff member calls, chases and rewrites the same message for each client."
     },
     {
-      "title": "A tight job market for a profession under pressure",
-      "body": "Qualified profiles are scarce and expensive. When every staff member spends their days on repetitive tasks rather than advisory, the firm struggles to attract and keep the talent that actually wants a high-value role."
+      "title": "Advisory comes after compliance filings",
+      "body": "As long as production fills the days, review and advice to the manager happen at the end, in a hurry, or not at all."
     }
   ],
-  "workflowsCible": [
-    "site de preuve qui vend le conseil",
-    "production documentaire assistée par IA",
-    "assistant de réponse aux questions clients",
-    "base de connaissance réglementaire structurée"
-  ],
+  "workflowsCible": [],
   "kpis_fr": [
-    "honoraires de conseil",
-    "temps passé sur la production",
-    "taux de fidélisation client"
+    "pièces relancées sans appel",
+    "écritures préparées avant relecture",
+    "temps rendu au conseil"
   ],
   "kpis_en": [
-    "advisory fees",
-    "time spent on production",
-    "client retention rate"
+    "documents chased without a call",
+    "entries prepared before review",
+    "time given back to advisory"
   ],
-  "metricsHero": [
-    {
-      "value": "70 %",
-      "label_fr": "des tâches comptables courantes sont automatisables (OCDE, IA et travail 2023)",
-      "label_en": "of routine accounting tasks are automatable (OECD, AI and work 2023)"
-    },
-    {
-      "value": "30 %",
-      "label_fr": "des effectifs des cabinets partiront d'ici 2030 (Observatoire des métiers de l'expertise comptable)",
-      "label_en": "of accounting-firm staff will leave by 2030 (French accounting professions observatory)"
-    }
-  ],
+  "metricsHero": [],
   "visible": true,
-  "ctaPrimary_fr": "Cadrer mon cabinet →",
-  "ctaPrimary_en": "Frame my firm →",
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "Un site peut-il vraiment m'aider à vendre du conseil plutôt que de la tenue ?",
-      "a": "Oui, c'est même son rôle principal. Un site qui explique pour qui vous travaillez, qui prouve par des cas ce que vous changez dans une PME et qui parle de pilotage plutôt que de saisie attire des clients déjà ouverts au conseil. Le bon site qualifie la demande avant le premier rendez-vous."
+      "q": "Peut-on automatiser la saisie comptable avec l'IA ?",
+      "a": "Une grande partie, oui : la réception des pièces, la lecture des factures, la proposition d'imputation et les relances. Le collaborateur relit chaque écriture avant qu'elle soit validée. Les logiciels du marché font déjà une partie de la lecture : nous travaillons autour, sur les flux que l'outil ne couvre pas."
     },
     {
-      "q": "Intégrer Claude dans mon cabinet, ça veut dire remplacer mes collaborateurs ?",
-      "a": "Non. L'idée est de retirer aux collaborateurs les tâches répétitives, la production documentaire, le tri de pièces, la première réponse aux questions clients récurrentes, pour qu'ils passent plus de temps sur le conseil. C'est un assistant qui s'appuie sur votre base de connaissance, pas un remplacement, et chaque sortie reste validée par un humain."
+      "q": "Faut-il changer de logiciel pour automatiser ?",
+      "a": "Non, en règle générale. Nous branchons ce que votre logiciel expose, par API ou par export, et nous disons dans l'audit si l'outil que vous payez déjà suffit. Changer de logiciel est un projet à part, que nous déconseillons de coupler à une première automatisation."
+    },
+    {
+      "q": "Qu'est-ce qu'un agent IA comptable ?",
+      "a": "Un assistant branché sur les données du cabinet qui prépare une réponse à un client ou une synthèse de révision. Un collaborateur valide avant l'envoi. Il ne signe rien et ne répond pas seul à une question de fiscalité individuelle."
+    },
+    {
+      "q": "Les données de mes clients restent-elles confidentielles ?",
+      "a": "C'est le point à régler avant tout branchement. Nous notons dès le cadrage ce que l'outil lit, où il tourne et ce que le fournisseur du modèle conserve. La CNIL recommande de limiter la saisie de données personnelles dans un système accessible par API, et nous commençons par les tâches qui n'en exigent pas."
+    },
+    {
+      "q": "Combien coûte l'automatisation d'une tâche comptable ?",
+      "a": "Un sprint de cadrage à {{prix.sprint}} € HT, puis un pilote dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour la suite. Le détail est dans la section des prix, plus haut, et sur la page des tarifs."
+    },
+    {
+      "q": "Peut-on former mon équipe en même temps ?",
+      "a": "Oui. La formation passe par Akigora, organisme certifié Qualiopi, sur vos propres dossiers. Elle est utile quand l'équipe doit relire les sorties d'un outil, ce qui est le cas dès le premier jour."
     }
   ],
   "faq_en": [
     {
-      "q": "Can a website really help me sell advisory instead of bookkeeping?",
-      "a": "Yes, that's its core purpose. A site that states who you work for, proves through cases what you change inside an SMB and talks about steering rather than data entry attracts clients already open to advisory. The right site qualifies the request before the first meeting."
+      "q": "Can accounting data entry be automated with AI?",
+      "a": "A large part of it, yes: receiving documents, reading invoices, proposing a posting and reminders. A staff member reviews every entry before it is approved. Market software already does part of the reading: we work around it, on the flows the tool does not cover."
     },
     {
-      "q": "Does integrating Claude in my firm mean replacing my staff?",
-      "a": "No. The point is to take repetitive tasks off your staff: paperwork, document sorting, first-line answers to recurring client questions, so they spend more time on advisory. It's an assistant built on your knowledge base, not a replacement, and every output stays reviewed by a human."
+      "q": "Do we need to change software to automate?",
+      "a": "As a rule, no. We connect what your software exposes, by API or export, and the audit says whether the tool you already pay for is enough. Changing software is a separate project, and we advise against coupling it with a first automation."
+    },
+    {
+      "q": "What is an accounting AI agent?",
+      "a": "An assistant wired to the firm's data that prepares an answer to a client or a review summary. A staff member approves before it goes out. It signs nothing and does not answer an individual tax question on its own."
+    },
+    {
+      "q": "Does my clients' data stay confidential?",
+      "a": "That is the point to settle before any connection. At scoping we note what the tool reads, where it runs and what the model provider keeps. The CNIL recommends limiting personal data entered into an API-accessed system, and we start with tasks that do not need any."
+    },
+    {
+      "q": "How much does automating an accounting task cost?",
+      "a": "A scoping sprint at {{prix.sprint.en}} € ex VAT, then a pilot from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT per hour for what follows. The detail is in the price section above and on the pricing page."
+    },
+    {
+      "q": "Can my team be trained at the same time?",
+      "a": "Yes. Training goes through Akigora, a Qualiopi-certified organisation, on your own files. It is useful when the team must review a tool's outputs, which is the case from day one."
     }
   ],
   "body_sections": [
@@ -106,7 +122,160 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"le-marché-des-cabinets-comptables-sous-tension\">Le marché des cabinets comptables, sous tension</h2>\n<p>La tenue se banalise. La production comptable est de plus en plus automatisée, et\nselon l’<strong>OCDE (IA et travail, 2023)</strong>, une large part des tâches comptables\ncourantes est automatisable. Le risque n’est pas de disparaître, il est de se\nfaire enfermer dans un rôle de teneur de comptes comparé au prix. Or la vraie\nvaleur d’un cabinet, celle qui fidélise et soutient les honoraires, c’est le\nconseil : le pilotage, l’anticipation, l’accompagnement des dirigeants. Le métier\nse tend d’ailleurs côté ressources : selon l’<strong>Observatoire des métiers de\nl’expertise comptable</strong>, <strong>30 % des effectifs des cabinets partiront d’ici 2030</strong>.\nChaque heure de collaborateur devient trop rare pour la passer sur de la saisie\nplutôt que sur le conseil. Si votre site ne porte que la tenue, le client ne vient\nchercher que la tenue.</p>\n<h2 id=\"ce-quon-câble-pour-un-cabinet\">Ce qu’on câble pour un cabinet</h2>\n<p>On agit sur deux fronts. Côté acquisition, un <strong>site de preuve qui vend le\nconseil</strong> : un discours clair sur les missions à valeur ajoutée, des cas qui\nmontrent ce que le cabinet change concrètement dans une PME, une qualification\nqui attire les clients déjà ouverts au pilotage plutôt que les chasseurs de prix.\nCôté productivité, l’<strong>intégration de Claude</strong> pour libérer du temps sur la\nproduction : assistance à la production documentaire, premier niveau de réponse\naux questions clients récurrentes, et structuration d’une base de connaissance\nréglementaire interrogeable, pour que l’expertise du cabinet soit disponible vite\net sans tout refouiller. Chaque sortie de l’IA reste validée par un collaborateur :\non accélère la production, on ne délègue pas la responsabilité.</p>\n<p>Les premiers cas de ce secteur sont en préparation : on publie un cas une fois le\nrésultat mesuré et l’accord du client obtenu, jamais avant.</p>\n<blockquote>\n<p>Chiffres de marché reportés depuis des sources tierces (OCDE, Observatoire des\nmétiers de l’expertise comptable). Ce ne sont pas nos résultats client : nos\nrésultats mesurés vivront dans les cas.</p>\n</blockquote>"
+      "html_fr": "<h2 id=\"automatisation-comptable\">Automatisation comptable : de la pièce reçue à l'écriture relue</h2>\n<p>L'automatisation comptable prend en charge ce qui précède l'écriture : réception des pièces, lecture, proposition d'imputation, relance de ce qui manque. L'expert-comptable relit et valide, l'outil ne signe rien. Nous commençons par la collecte et la saisie, là où partent les heures, et nous laissons le conseil à l'équipe.</p>\n<p>Le process le plus pénible d'un cabinet n'est pas la saisie elle-même, c'est l'attente. Les pièces arrivent après la relance, en plusieurs fois, sous trois formats, et quelqu'un les rapproche de la banque au dernier moment. Le logiciel du cabinet lit déjà beaucoup de factures : nous ne le remplaçons pas. Nous travaillons autour, sur la réception, le rangement, les relances et le contrôle avant relecture.</p>",
+      "html_en": "<h2 id=\"accounting-automation\">Accounting automation: from the received document to the reviewed entry</h2>\n<p>Accounting automation takes over what comes before the entry: receiving documents, reading them, proposing a posting, chasing what is missing. The accountant reviews and approves, the tool signs nothing. We start with collection and entry, where the hours go, and leave advisory to the team.</p>\n<p>The most painful process in a firm is not the entry itself, it is the waiting. Documents arrive after the reminder, in several batches, in three formats, and someone matches them to the bank at the last moment. The firm's software already reads many invoices: we do not replace it. We work around it, on reception, filing, reminders and the check before review.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"agent-ia-comptable\">Agent IA comptable : répondre aux clients, préparer la révision</h2>\n<p>Un agent IA comptable est un assistant branché sur les données du cabinet, qui prépare une réponse ou une synthèse et laisse la décision à un collaborateur. Un exemple : un client écrit « où en est mon bilan, que manque-t-il ? ». L'agent lit le dossier dans l'outil du cabinet (statut de l'exercice, pièces manquantes), rédige la réponse, et le collaborateur la valide d'un clic avant l'envoi.</p>\n<p>Même schéma pour la révision : l'agent compare les comptes d'un exercice à l'autre, liste les écarts avec la pièce qui les explique, et l'expert décide de ceux qui méritent une question au client. Je déconseille de lui confier la réponse à une question de fiscalité individuelle : la responsabilité reste celle du cabinet, et une erreur plausible est pire qu'une absence de réponse.</p>\n<p>Les données de vos clients sont des données personnelles. La <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a> indique que, pour des données personnelles ou une documentation sensible, un déploiement sur site est généralement plus sûr, et qu'avec un système sous forme d'API la maîtrise revient presque entièrement au fournisseur : elle demande d'éviter autant que possible d'y saisir des données personnelles. Nous le traitons dès le cadrage. Voir aussi la page <a href=\"/cas-usages/finance-comptabilite\">IA pour expert-comptable</a>, qui détaille les cas d'usage et le secret professionnel, et nos <a href=\"/services/agents-ia\">agents IA</a>.</p>",
+      "html_en": "<h2 id=\"accounting-ai-agent\">AI agent for accounting: answering clients, preparing the review</h2>\n<p>An accounting AI agent is an assistant wired to the firm's data, which prepares an answer or a summary and leaves the decision to a staff member. An example: a client writes \"where is my annual statement, what is missing?\". The agent reads the file in the firm's tool (status of the financial year, missing documents), drafts the answer, and a staff member approves it with one click before it goes out.</p>\n<p>Same pattern for review: the agent compares the accounts from one year to the next, lists the gaps with the document that explains them, and the accountant decides which deserve a question to the client. I advise against giving it the answer to an individual tax question: responsibility stays with the firm, and a plausible error is worse than no answer.</p>\n<p>Your clients' data is personal data. The <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a> says that for personal data or sensitive documentation an on-site deployment is generally safer, and that with an API-based system control rests almost entirely with the provider: it asks to avoid entering personal data there as far as possible. We deal with this at scoping. See also the page <a href=\"/cas-usages/finance-comptabilite\">AI for accountants</a>, which details use cases and professional secrecy, and our <a href=\"/services/agents-ia\">AI agents</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"saisie-comptable\">Saisie comptable : sept tâches, l'outil, ce que ça change, le risque</h2>\n<p>L'automatisation de la saisie comptable ne couvre pas tout le travail d'un cabinet. Le niveau de risque est notre appréciation, pas une classification réglementaire.</p>\n<table><thead><tr><th>Tâche</th><th>Outil</th><th>Ce que ça change</th><th>Risque</th></tr></thead><tbody><tr><td>Réception des pièces (courriel, dossier partagé, application)</td><td>n8n</td><td>Chaque pièce est rangée au dossier du bon client, le client reçoit un accusé</td><td>Faible</td></tr><tr><td>Lecture des factures d'achat et proposition d'imputation</td><td>L'outil du cabinet, Claude pour les cas hors modèle</td><td>L'écriture arrive préparée, le collaborateur valide</td><td>Moyen : une imputation fausse passe vite</td></tr><tr><td>Contrôle avant relecture : doublon, montant inhabituel, TVA absente</td><td>n8n et Claude</td><td>Les anomalies sont signalées avec la pièce concernée</td><td>Moyen</td></tr><tr><td>Relance des pièces manquantes (mouvements bancaires sans justificatif)</td><td>n8n</td><td>Le client reçoit la liste de ce qu'il doit envoyer, sans appel</td><td>Faible</td></tr><tr><td>Factures fournisseurs : collecte, rapprochement, échéances</td><td>n8n ou Make</td><td>Les factures sont rapprochées des paiements prévus et les écarts remontent</td><td>Moyen</td></tr><tr><td>Réponses aux questions courantes des clients (pièces, délais, échéances)</td><td>Agent et base de connaissance du cabinet</td><td>Moins d'appels pour des questions déjà tranchées, aucun conseil individuel</td><td>Moyen</td></tr><tr><td>Préparation de la révision : écarts d'un exercice à l'autre</td><td>Claude</td><td>L'expert arrive avec la liste des points à regarder</td><td>Élevé : c'est le cœur de la mission</td></tr></tbody></table>\n<p>Je commence par la relance des pièces manquantes. Aucune écriture n'en dépend, le message est celui que vous avez approuvé une fois, et vous mesurez vite sur vos propres dossiers ce que l'outil change. La saisie vient ensuite, et seulement si l'outil de votre logiciel ne la couvre pas déjà.</p>",
+      "html_en": "<h2 id=\"data-entry\">Accounting data entry: seven tasks, the tool, what changes, the risk</h2>\n<p>Automating accounting data entry does not cover all of a firm's work. The risk level is our own assessment, not a regulatory classification.</p>\n<table><thead><tr><th>Task</th><th>Tool</th><th>What changes</th><th>Risk</th></tr></thead><tbody><tr><td>Receiving documents (email, shared folder, app)</td><td>n8n</td><td>Each document is filed under the right client, the client gets an acknowledgement</td><td>Low</td></tr><tr><td>Reading purchase invoices and proposing a posting</td><td>The firm's own tool, Claude for cases outside the template</td><td>The entry arrives prepared, the staff member approves</td><td>Medium: a wrong posting slips through easily</td></tr><tr><td>Check before review: duplicate, unusual amount, missing VAT</td><td>n8n and Claude</td><td>Anomalies are flagged with the document concerned</td><td>Medium</td></tr><tr><td>Chasing missing documents (bank movements without a receipt)</td><td>n8n</td><td>The client gets the list of what to send, without a call</td><td>Low</td></tr><tr><td>Supplier invoices: collection, matching, due dates</td><td>n8n or Make</td><td>Invoices are matched to planned payments and gaps surface</td><td>Medium</td></tr><tr><td>Answers to routine client questions (documents, deadlines, due dates)</td><td>Agent and the firm's knowledge base</td><td>Fewer calls for questions already settled, no individual advice</td><td>Medium</td></tr><tr><td>Review preparation: gaps from one year to the next</td><td>Claude</td><td>The accountant arrives with the list of points to look at</td><td>High: it is the core of the engagement</td></tr></tbody></table>\n<p>I start with chasing missing documents. No entry depends on it, the message is the one you approved once, and you quickly measure on your own files what the tool changes. Entry comes next, and only if your software's own tool does not already cover it.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"factures-fournisseurs\">Factures fournisseurs : collecte, rapprochement, relances</h2>\n<p>Pour un cabinet, l'automatisation de la comptabilité fournisseurs est surtout un problème de circulation : la facture est dans la boîte du client, dans celle du cabinet ou sur un portail, et personne ne sait laquelle est payée. Nous faisons arriver chaque facture au même endroit, nous la rapprochons du paiement prévu et nous signalons ce qui ne correspond pas. Le collaborateur tranche.</p>\n<p>La réception des factures électroniques change aussi la donne pour vos clients : le billet <a href=\"/blog/facture-electronique-reception-pme\">facture électronique : la réception pour une PME</a> dit ce qui est obligatoire et quand, et le guide <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">automatisation des factures fournisseurs</a> détaille la méthode, étape par étape. Pour la logique d'ensemble, voir notre guide sur l'<a href=\"/ressources/guides/automatisation-comptable\">automatisation comptable</a>.</p>",
+      "html_en": "<h2 id=\"supplier-invoices\">Supplier invoices: collection, matching, reminders</h2>\n<p>For a firm, automating supplier accounting is mostly a circulation problem: the invoice is in the client's mailbox, in the firm's or on a portal, and nobody knows which one has been paid. We make every invoice arrive in the same place, match it to the planned payment and flag what does not fit. The staff member decides.</p>\n<p>Receiving electronic invoices also changes things for your clients: the post <a href=\"/blog/facture-electronique-reception-pme\">electronic invoicing: receiving for an SME</a> says what is mandatory and when, and the guide <a href=\"/ressources/guides/automatisation-factures-fournisseurs-pme\">automating supplier invoices</a> details the method, step by step. For the overall logic, see our guide on <a href=\"/ressources/guides/automatisation-comptable\">accounting automation</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"sage-pennylane\">Sage et Pennylane : brancher plutôt que remplacer</h2>\n<p>Les éditeurs ont déjà intégré l'automatisation de la saisie : ne la refaites pas. <a href=\"https://www.sage.com/fr-fr/experts-comptables/saisie-comptable-automatique/\" rel=\"noopener noreferrer\" target=\"_blank\">Sage</a> inclut dans Sage for Accountants une saisie automatique par OCR pour 100 factures et 50 relevés bancaires, avec des frais au-delà, et écrit que l'IA extrait et préremplit les informations : « il ne vous restera plus qu'à valider ». L'offre s'intègre à Sage Génération Experts.</p>\n<p><a href=\"https://help.pennylane.com/fr/articles/18770-utiliser-les-api-publiques-pennylane\" rel=\"noopener noreferrer\" target=\"_blank\">Pennylane</a> propose trois API publiques, dont une pour les entreprises (accessible avec un abonnement Essentiel ou supérieur) et une pour les cabinets, qui permet de récupérer les écritures d'un dossier, ses pièces et sa GED. L'éditeur précise qu'il n'est pas nécessaire de développer une application sur mesure : une intégration Make ou tout outil capable d'appeler une API suffit pour certaines actions.</p>\n<p>Notre rôle est donc celui de la jonction : relier votre logiciel, vos clients et vos outils, avec des alertes quand un flux casse. Si votre logiciel suffit, l'audit vous le dit et vous repartez avec la carte écrite. Pour les flux, voir l'<a href=\"/services/automatisation-n8n\">automatisation avec n8n</a> et l'<a href=\"/services/automatisation-make\">automatisation avec Make</a>.</p>",
+      "html_en": "<h2 id=\"sage-pennylane-en\">Sage and Pennylane: connect rather than replace</h2>\n<p>The vendors have already built entry automation: do not redo it. <a href=\"https://www.sage.com/fr-fr/experts-comptables/saisie-comptable-automatique/\" rel=\"noopener noreferrer\" target=\"_blank\">Sage</a> includes in Sage for Accountants automatic OCR entry for 100 invoices and 50 bank statements, with fees beyond that, and writes that the AI extracts and pre-fills the data: \"all that is left is to validate\". The offer integrates with Sage Génération Experts.</p>\n<p><a href=\"https://help.pennylane.com/fr/articles/18770-utiliser-les-api-publiques-pennylane\" rel=\"noopener noreferrer\" target=\"_blank\">Pennylane</a> offers three public APIs, including one for companies (available with an Essential plan or higher) and one for accounting firms, which can retrieve a file's entries, documents and document store. The vendor states that no custom application is needed: a Make integration or any tool able to call an API is enough for some actions.</p>\n<p>Our role is therefore the junction: connecting your software, your clients and your tools, with alerts when a flow breaks. If your software is enough, the audit says so and you leave with the written map. For the flows, see <a href=\"/services/automatisation-n8n\">automation with n8n</a> and <a href=\"/services/automatisation-make\">automation with Make</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"formation-equipe-cabinet\">Former l'équipe du cabinet à Claude</h2>\n<p>Un outil que l'équipe n'ose pas ouvrir ne rend rien. Nous formons les collaborateurs sur leurs propres dossiers : quoi demander, quoi ne jamais coller, comment relire une sortie. Les formations passent par Akigora, organisme certifié Qualiopi, et le programme est décrit sur la page <a href=\"/formations/claude\">formation Claude et agents IA en entreprise</a>.</p>\n<p>Nous n'avons livré aucun projet de comptabilité à ce jour, et nous préférons le dire : les cas du marché plus haut sont ceux d'autres, avec leurs limites. Ce que nous apportons, ce sont des briques éprouvées sur d'autres fonctions (relier des outils, lire des documents, router une validation), vérifiées sur vos propres pièces avant toute mise en service.</p>\n<h2 id=\"par-ou-commencer\">Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : 45 minutes sur votre circuit de pièces, de la réception à l'écriture. Selon la tâche, la suite passe par une <a href=\"/services/automatisations\">automatisation</a>, un <a href=\"/services/agents-ia\">agent IA</a> ou une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a>. Les prix sont plus haut et sur la page des <a href=\"/tarifs\">tarifs</a>. Pour classer vos tâches avant l'audit, la <a href=\"/ressources/outils/grille-taches-a-automatiser\">grille des tâches à automatiser</a> prend dix minutes.</p>",
+      "html_en": "<h2 id=\"train-the-firm\">Training the firm's team on Claude</h2>\n<p>A tool the team dares not open returns nothing. We train staff on their own files: what to ask, what never to paste, how to review an output. Training goes through Akigora, a Qualiopi-certified organisation, and the programme is described on the page <a href=\"/formations/claude\">Claude and AI agents training for companies</a>.</p>\n<p>We have not delivered an accounting project to date, and we prefer to say so: the market cases above are other people's, with their limits. What we bring are building blocks proven on other functions (linking tools, reading documents, routing an approval), checked on your own documents before anything goes live.</p>\n<h2 id=\"where-to-start\">Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>: 45 minutes on your document flow, from receipt to entry. Depending on the task, what follows is an <a href=\"/services/automatisations\">automation</a>, an <a href=\"/services/agents-ia\">AI agent</a> or a <a href=\"/services/base-de-connaissance-ia\">knowledge base</a>. Prices are above and on the <a href=\"/tarifs\">pricing page</a>. To rank your tasks before the audit, the <a href=\"/ressources/outils/grille-taches-a-automatiser\">task grid</a> takes ten minutes.</p>"
+    }
+  ],
+  "seoTitle_fr": "Automatisation comptable et IA pour cabinets d'expertise",
+  "seoTitle_en": "Accounting automation and AI for accounting firms",
+  "updatedAt": "2026-12-07",
+  "methodSteps": [
+    {
+      "num": "01",
+      "label_fr": "Audit gratuit de 45 minutes",
+      "label_en": "Free 45-minute audit",
+      "body_fr": "On suit le trajet d'une pièce, du client à l'écriture, et on note à chaque étape qui la touche et avec quel outil. Vous repartez avec une carte écrite et une ou deux tâches classées, même si nous ne travaillons pas ensemble.",
+      "body_en": "We follow a document from the client to the entry and note at each step who touches it and with which tool. You leave with a written map and one or two ranked tasks, even if we do not work together."
+    },
+    {
+      "num": "02",
+      "label_fr": "Sprint de cadrage : un prototype sur la tâche la moins risquée",
+      "label_en": "Scoping sprint: a prototype on the least risky task",
+      "body_fr": "Dix heures pour cadrer la première tâche, en général la relance des pièces, et la faire tourner sur de vrais dossiers. Vous repartez avec un prototype testé et la liste de ce que l'outil lit, de l'endroit où le résultat part et de ce qui est conservé.",
+      "body_en": "Ten hours to scope the first task, usually document reminders, and run it on real files. You leave with a tested prototype and a list of what the tool reads, where the result goes and what is kept."
+    },
+    {
+      "num": "03",
+      "label_fr": "Pilote : en production, relu par un collaborateur",
+      "label_en": "Pilot: in production, reviewed by a staff member",
+      "body_fr": "La tâche tourne dans vos outils, avec relecture avant tout envoi et un journal des actions. Le pilote démarre dès {{prix.pilote}} € HT.",
+      "body_en": "The task runs in your tools, with review before anything goes out and an action log. The pilot starts from {{prix.pilote.en}} € ex VAT."
+    },
+    {
+      "num": "04",
+      "label_fr": "Suivi sur vos propres chiffres",
+      "label_en": "Tracking on your own figures",
+      "body_fr": "Un tableau compte ce qui a été préparé, relu et corrigé. Vous voyez ce que l'outil change chez vous, sans résultat promis d'avance.",
+      "body_en": "A simple dashboard counts what was prepared, reviewed and corrected. You see what the tool changes in your firm, with no result promised in advance."
+    }
+  ],
+  "offer_sections": [
+    {
+      "type": "market-cases",
+      "anchor": "etudes-de-cas-du-marche",
+      "background": "paper-3",
+      "variant": "full",
+      "kicker_fr": "§ Études de cas du marché",
+      "kicker_en": "§ Market case studies",
+      "h2_fr": "Études de cas du marché : comptabilité et finance",
+      "h2_en": "Market case studies: accounting and finance",
+      "intro_fr": "Quatre cas français, deux cabinets d'expertise comptable et deux entreprises, tous publiés par l'éditeur de l'outil : lisez leurs chiffres comme des annonces d'éditeur. Tous reposent sur des logiciels spécialisés, pas sur des agents sur mesure, et c'est la première leçon.",
+      "intro_en": "Four French cases, two accounting firms and two companies, all published by the tool's vendor: read their figures as vendor announcements. All rely on specialised software, not custom agents, and that is the first lesson.",
+      "groups": [
+        {
+          "function": "finance-comptabilite"
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Du prototype à la production",
+      "kicker_en": "§ From prototype to production",
+      "h2_fr": "Prix de l'automatisation comptable pour un cabinet",
+      "h2_en": "Price of accounting automation for a firm",
+      "lede_fr": "Un sprint de cadrage à prix fixe d'abord, sur la tâche la moins risquée. Le pilote ne s'engage que si le prototype tient.",
+      "lede_en": "We start with a fixed-price scoping sprint on the least risky task. Going into production is part of the pilot. You keep everything.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Cadrage de la première tâche : relance des pièces, rangement ou contrôle avant relecture",
+            "Un prototype testé sur de vrais dossiers",
+            "Ce que l'outil lit, où le résultat part, ce qui est conservé : notés dès le cadrage",
+            "Un plan et un temps estimé pour la mise en production"
+          ],
+          "features_en": [
+            "Scoping of the first task: document reminders, filing or check before review",
+            "A prototype tested on real files",
+            "What the tool reads, where the result goes, what is kept: noted at scoping",
+            "A plan and an estimated time for going into production"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Pilote",
+          "name_en": "Pilot",
+          "price": "dès {{prix.pilote}} €",
+          "period_fr": "mise en production · HT",
+          "period_en": "going into production · ex VAT",
+          "features_fr": [
+            "La tâche en production, branchée à votre logiciel comptable",
+            "Relecture par un collaborateur avant tout envoi, journal des actions",
+            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Vous gardez les workflows, les accès et les données"
+          ],
+          "features_en": [
+            "The task in production, wired to your accounting software",
+            "Review by a staff member before anything goes out, action log",
+            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "You keep the workflows, the access and the data"
+          ],
+          "cta": {
+            "label_fr": "Cadrer la suite →",
+            "label_en": "Scope what follows →",
+            "href": "/contact?offer=automatisations&intent=suite",
+            "variant": "ghost"
+          }
+        }
+      ]
     }
   ]
 }

@@ -260,7 +260,7 @@ export default defineConfig({
     // Audit #60 A5 2026-07-16 · gabarit interne `template-service-ref` sorti du routing
     // (visible:false → getStaticPaths). Le fichier de contenu reste la référence interne.
     '/services/template-service-ref': '/services',
-    // (/secteurs/services-b2b : 301 désormais portée par REDIRECTED_PATHS, cible /services.)
+    // (/secteurs/services-b2b : republiée le 7/12/2026, D3 ; sa 301 vers /services est retirée.)
     // Refonte V8 2026-07-12 · retitrage + renommage de slugs des 2 offres phares
     // (docs/strategy/10 §0bis.3, décisions Simon). Les anciennes URLs prod-live indexées
     // sont 301 vers les nouveaux slugs orientés requête réelle. Les URLs nues

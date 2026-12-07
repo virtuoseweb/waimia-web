@@ -1,8 +1,9 @@
 {
-  "title_fr": "Site et prise de rendez-vous pour thérapeutes et praticiens",
-  "title_en": "Website and booking for therapists and practitioners",
-  "description_fr": "Thérapeutes et praticiens : une présence en ligne claire et une prise de rendez-vous simple. Un volet site, hors de notre cœur de métier automatisation.",
-  "description_en": "Therapists and practitioners: a clear online presence and simple booking. A site strand, outside our core automation trade.",
+  "title_fr": "Assistant téléphonique IA pour thérapeute : des rendez-vous sans interrompre la séance",
+  "seoTitle_fr": "Assistant téléphonique IA pour cabinet de thérapeute",
+  "title_en": "AI phone assistant for therapists: appointments without interrupting the session",
+  "description_fr": "Assistant téléphonique IA pour thérapeute : il décroche, prend les rendez-vous et passe la main. Ce que dit la règle HDS sur les données de santé.",
+  "description_en": "AI phone assistant for therapists: it picks up, books appointments and hands over. What the HDS rule says about health data.",
   "slug": "therapeutes",
   "publishedAt": "2026-06-15",
   "icp_fr": "Thérapeutes et praticiens du bien-être",
@@ -13,81 +14,95 @@
   },
   "pains_fr": [
     {
-      "title": "Une visibilité entièrement louée aux plateformes",
-      "body": "Annuaires et plateformes de prise de rendez-vous captent la relation et prélèvent leur part. Sans site propre, vous n'existez en ligne que tant que vous payez votre place."
+      "title": "Le téléphone sonne pendant la séance",
+      "body": "On ne peut pas décrocher. Le patient laisse un message vague, ou appelle ailleurs."
     },
     {
-      "title": "Un site qui ne met pas en confiance",
-      "body": "En santé et bien-être, la confiance est tout. Un site daté, sans présentation claire de votre approche ni preuve de sérieux, fait douter au moment où le patient choisit."
+      "title": "Des rappels qui coûtent du temps",
+      "body": "Chaque message demande de réécouter, de rappeler, de redemander ce qui manque, puis seulement de réserver."
     },
     {
-      "title": "Des créneaux vides faute de nouvelles demandes",
-      "body": "Quand l'acquisition repose sur le bouche-à-oreille et une plateforme, le flux de nouveaux patients est irrégulier. Les trous dans l'agenda coûtent cher et stressent."
+      "title": "Des règles de planning qu'on explique cent fois",
+      "body": "Durée selon le motif, délai minimum, créneaux d'urgence : ce que vous savez par cœur doit être redit à chaque appel."
     },
     {
-      "title": "Une prise de rendez-vous qui décourage",
-      "body": "Entre le téléphone qui sonne dans le vide, les allers-retours par mail et l'absence de créneaux visibles, un nouveau patient hésitant abandonne. La friction au moment de réserver coûte des rendez-vous qui étaient à portée."
+      "title": "Des données de santé à ne pas exposer",
+      "body": "Dès qu'un outil note un motif de consultation, la question de l'hébergement se pose. Elle se règle avant l'installation, pas après."
     }
   ],
   "pains_en": [
     {
-      "title": "Visibility entirely rented from platforms",
-      "body": "Directories and booking platforms capture the relationship and take their cut. Without your own site, you only exist online as long as you pay for your spot."
+      "title": "The phone rings during the session",
+      "body": "You cannot pick up. The patient leaves a vague message, or calls elsewhere."
     },
     {
-      "title": "A site that doesn't build trust",
-      "body": "In health and wellness, trust is everything. A dated site, without a clear presentation of your approach or proof of seriousness, raises doubt at the moment the patient chooses."
+      "title": "Call backs that cost time",
+      "body": "Each message means listening again, calling back, asking again for what is missing, and only then booking."
     },
     {
-      "title": "Empty slots for lack of new requests",
-      "body": "When acquisition rests on word of mouth and a platform, the flow of new patients is irregular. Gaps in the schedule are costly and stressful."
+      "title": "Scheduling rules explained a hundred times",
+      "body": "Duration by reason, minimum notice, emergency slots: what you know by heart has to be said again on every call."
     },
     {
-      "title": "A booking flow that discourages",
-      "body": "Between calls that go unanswered, back-and-forth emails and no visible slots, a hesitant new patient gives up. Friction at the moment of booking costs appointments that were within reach."
+      "title": "Health data not to be exposed",
+      "body": "As soon as a tool notes the reason for a consultation, the question of hosting arises. It is settled before installation, not after."
     }
   ],
-  "workflowsCible": [
-    "présentation claire de votre approche",
-    "prise de rendez-vous sans friction",
-    "visibilité locale et avis"
-  ],
+  "workflowsCible": [],
   "kpis_fr": [
-    "demandes de nouveaux patients",
-    "taux de remplissage de l'agenda",
-    "part de demandes hors plateforme"
+    "Assistant téléphonique",
+    "Règles du cabinet appliquées",
+    "Hébergement HDS vérifié"
   ],
   "kpis_en": [
-    "new patient requests",
-    "schedule fill rate",
-    "share of off-platform requests"
+    "Phone assistant",
+    "Practice rules applied",
+    "HDS hosting checked"
   ],
   "metricsHero": [],
-  "caseRef": "isabelle-diaz-naturopathe",
+  "caseRefs": [
+    "inbound-value"
+  ],
   "visible": true,
   "ctaPrimary_fr": "Réserver l'audit gratuit →",
   "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "J'ai déjà une plateforme de rendez-vous, ai-je besoin d'un site ?",
-      "a": "Oui, en complément. La plateforme gère la réservation, mais le site propre vous rend trouvable, explique votre approche et rassure. Les deux ensemble génèrent nettement plus de demandes qu'une plateforme seule."
+      "q": "Combien coûte un assistant téléphonique IA pour un thérapeute ?",
+      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT : il livre le cadrage de l'assistant, la liste des données qu'il verrait et un prototype testé, et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Le coût d'usage de la voix et du modèle est facturé au volume par les fournisseurs."
     },
     {
-      "q": "Comment un site peut-il m'aider à remplir mon agenda ?",
-      "a": "En vous rendant visible localement (SEO, fiche), en rassurant les nouveaux patients et en fluidifiant la prise de contact. L'objectif est un flux de demandes plus régulier, moins dépendant du bouche-à-oreille."
+      "q": "Un assistant téléphonique doit-il être hébergé HDS ?",
+      "a": "Si l'assistant enregistre des données de santé à caractère personnel, leur hébergement numérique relève de l'article L. 1111-8 du Code de la santé publique et exige un hébergeur certifié HDS. Dire si une donnée précise en relève revient à votre délégué à la protection des données ou à un juriste ; le cadrage liste ces données avant tout branchement."
+    },
+    {
+      "q": "L'assistant peut-il répondre à une question médicale ?",
+      "a": "Non. Il ne donne aucun avis. Il prend le rendez-vous, transmet le message, et toute mention d'urgence est redirigée vers une personne ou vers le 15."
+    },
+    {
+      "q": "L'appelant sait-il qu'il parle à une IA ?",
+      "a": "Oui, l'assistant se présente comme tel au début de l'appel. C'est une obligation de transparence, détaillée dans notre guide sur les chatbots et l'article 50 du règlement européen sur l'IA."
     }
   ],
   "faq_en": [
     {
-      "q": "I already have a booking platform, do I need a site?",
-      "a": "Yes, as a complement. The platform handles booking, but your own site makes you findable, explains your approach and reassures. Together they generate far more requests than a platform alone."
+      "q": "How much does an AI phone assistant cost for a therapist?",
+      "a": "The 45-minute audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT: it delivers the assistant's scope, the list of data it would see and a tested prototype, and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. The usage cost of voice and model is billed by volume by the providers."
     },
     {
-      "q": "How can a site help me fill my schedule?",
-      "a": "By making you locally visible (SEO, listing), reassuring new patients and smoothing first contact. The goal is a steadier flow of requests, less dependent on word of mouth."
+      "q": "Must a phone assistant be HDS-hosted?",
+      "a": "If the assistant records personal health data, its digital hosting falls under article L. 1111-8 of the French Public Health Code and requires an HDS-certified host. Whether a given piece of data falls under it is for your data protection officer or a lawyer to say; scoping lists this data before anything is connected."
+    },
+    {
+      "q": "Can the assistant answer a medical question?",
+      "a": "No. It gives no advice. It books the appointment, passes on the message, and any mention of an emergency is redirected to a person or to 15."
+    },
+    {
+      "q": "Does the caller know they are talking to an AI?",
+      "a": "Yes, the assistant introduces itself as such at the start of the call. It is a transparency obligation, detailed in our guide on chatbots and article 50 of the European AI regulation."
     }
   ],
   "body_sections": [
@@ -95,8 +110,9 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que nous faisons pour un praticien, et ce que nous ne faisons pas</h2>\n<p>Waimia est un studio d'automatisation et de développement IA pour PME et ETI. Un praticien seul n'a généralement pas le volume de tâches répétitives qui justifie une automatisation. Ce que nous pouvons apporter relève du volet site : une présence en ligne claire, une prise de rendez-vous simple et une base de référencement local, comme décrit sur la page <a href=\"/services/site-web-ia\">création de site</a>.</p>\n<h2>Un cas réel, en cours</h2>\n<p>La mission menée pour <a href=\"/cas-clients/isabelle-diaz-naturopathe\">Isabelle Diaz, naturopathe</a>, est en cours : aucun résultat n'est annoncé avant d'avoir été mesuré.</p>",
-      "html_en": "<h2>What we do for a practitioner, and what we do not</h2>\n<p>Waimia is an automation and AI development studio for SMBs. A solo practitioner generally lacks the volume of repetitive tasks that justifies automation. What we can bring belongs to the site strand: a clear online presence, simple booking and a local SEO base, as described on the <a href=\"/services/site-web-ia\">website creation</a> page.</p>\n<h2>A real case, ongoing</h2>\n<p>The engagement for <a href=\"/cas-clients/isabelle-diaz-naturopathe\">Isabelle Diaz, naturopath</a>, is ongoing: no result is announced before being measured.</p>"
+      "html_fr": "<p>Un thérapeute ne peut pas interrompre une séance pour répondre au téléphone. Le patient tombe sur un répondeur qui ne sait pas poser de question, laisse un message vague, attend un rappel qui arrive en fin de journée, et parfois appelle un autre cabinet. Un assistant téléphonique IA règle ce point précis : il décroche, comprend la demande, propose un créneau et transmet à l'équipe une demande complète. Ce que l'assistant enregistre pose en revanche une question de réglementation, traitée plus bas.</p>\n<h2>Agent IA pour thérapeute : l'assistant téléphonique</h2>\n<p>L'assistant que nous cadrons fait quatre choses. Il décroche quand vous êtes en séance ou quand la ligne est occupée. Il identifie la demande (nouveau rendez-vous, déplacement, annulation, question pratique). Il propose des créneaux lus dans votre agenda et applique vos règles : durée selon le motif, délai minimum, créneaux réservés aux urgences. Et il passe la main à une personne pour tout ce qu'il ne doit pas traiter. Il ne donne aucun avis et ne répond jamais à une question sur un traitement ; toute mention d'urgence est redirigée vers une personne ou vers le 15. Voir nos <a href=\"/services/agents-ia\">agents IA</a> et l'<a href=\"/services/agent-support-client\">agent IA de service client</a>, dont l'assistant téléphonique est une variante. Le <a href=\"/ressources/guides/chatbot-transparence-article-50\">guide sur la transparence des chatbots</a> rappelle qu'un appelant doit savoir qu'il parle à une machine.</p>\n<h2>Données de santé et hébergement HDS</h2>\n<p>En France, l'hébergement de données de santé à caractère personnel recueillies à l'occasion d'activités de prévention, de diagnostic, de soins ou de suivi social et médico-social, sur support numérique, doit être assuré par un hébergeur titulaire d'un certificat de conformité : c'est l'article L. 1111-8 du Code de la santé publique, au II, <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049577902\" rel=\"noopener noreferrer\" target=\"_blank\">publié sur Légifrance</a>. L'Agence du numérique en santé présente la <a href=\"https://esante.gouv.fr/produits-services/cybersecurite/hds\" rel=\"noopener noreferrer\" target=\"_blank\">certification HDS</a> comme le cadre de cet hébergement, et précise dans sa foire aux questions que le chiffrement et la pseudonymisation ne retirent pas l'obligation de certification, car la nature de la donnée ne change pas.</p>\n<p>Un assistant qui note le motif d'une consultation manipule donc très probablement des données de santé. Savoir si une donnée précise en relève revient à votre délégué à la protection des données ou à un juriste : nous ne le tranchons pas à votre place. Notre méthode tient en deux règles. Avant tout projet, nous listons les données que l'assistant verrait. Et tant qu'un hébergeur certifié HDS n'est pas identifié pour celles qui relèvent de la santé, nous ne les branchons pas. Un assistant limité à la prise de rendez-vous peut parfois s'en tenir à moins de données ; c'est ce que le cadrage vérifie.</p>\n<p>Le marché fait de même. Doctolib, qui déploie progressivement son assistant téléphonique depuis octobre 2025, indique dans son <a href=\"https://media.doctolib.com/image/upload/mkg/file/raport_d_impact_2026_FR.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">rapport d'impact 2026</a> héberger les données traitées dans ses services en Europe chez des hébergeurs certifiés HDS.</p>\n<h2>Les automatisations autour du cabinet</h2>\n<ul>\n<li>Le rappel de rendez-vous par SMS ou e-mail, sans contenu de santé dans le message.</li>\n<li>La liste d'attente : quand un créneau se libère, la personne suivante est prévenue.</li>\n<li>La relance administrative après une séance (règlement, prochain rendez-vous), selon vos règles : <a href=\"/services/sequences-de-suivi\">séquences de suivi</a>.</li>\n<li>Le tri des messages reçus par e-mail et par le formulaire du site, avec une réponse préparée que vous validez : <a href=\"/services/automatisations\">automatisations</a>.</li>\n</ul>\n<p>Côté Waimia, nous n'avons pas encore livré d'assistant téléphonique ni de projet dans un cabinet de santé. Un praticien qui exerce seul trouvera aussi nos pages sur les <a href=\"/secteurs/liberal-independant\">professions libérales</a> pour le suivi des dossiers et des devis.</p>\n<h2>Études de cas du marché : thérapeutes et cabinets de santé</h2>\n<p>Les trois cas suivants viennent de tiers : ce ne sont pas des clients de Waimia. Deux sont publiés par l'éditeur de l'assistant, avec ses chiffres. Aucun n'est un cabinet de thérapeute au sens strict, mais tous traitent le même problème : le téléphone qui sonne quand personne ne peut répondre.</p>\n<p><strong>La Clinique mutualiste de Pessac</strong>, en Gironde. Le centre d'imagerie médicale ne pouvait pas traiter environ 300 appels par jour, faute de disponibilité. La clinique a testé un assistant vocal développé par Sairen, puis l'a déployé de façon pérenne en imagerie, puis dans les consultations d'orthopédie, de nutrition et d'anesthésie. Elle annonce un objectif de meilleure disponibilité téléphonique et de délais d'attente réduits, sans chiffre de résultat. La clinique précise que l'outil doit soutenir les équipes, non les remplacer. Source : <a href=\"https://www.clinique-pessac.fr/275-actualites/1340-centre-d-imagerie-medicale-et-consultations-de-pessac-deploiement-d-un-assistant-vocal-intelligent.html\" rel=\"noopener noreferrer\" target=\"_blank\">actualité de la clinique</a>, 10 juin 2026.</p>\n<p><strong>start.physio</strong>, huit cabinets de physiothérapie en Suisse romande, où la permanence téléphonique n'était assurée que quelques heures par jour. Rednea, l'éditeur de l'assistant, publie ces chiffres : plus de 300 appels traités par mois, 95 % arrivant quand l'accueil est fermé ou que le physiothérapeute est occupé, une demande qui passe de 4 à 5 minutes de traitement à 1 minute, environ 15 heures gagnées par mois, et six semaines entre la première ligne de test et le déploiement dans les huit cabinets. Source : <a href=\"https://www.rednea.ch/customers/start-physio-case-study-fr.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">étude de cas Rednea</a>. Le cadre suisse n'est pas le cadre français.</p>\n<p><strong>Ortho-Passion</strong>, cabinet d'orthodontie à Perwez, en Belgique. L'assistante vocale de Caryvox prend les rendez-vous directement dans l'agenda Progenda, choisit la durée parmi neuf types de rendez-vous selon l'âge du patient et applique les règles du cabinet (âge minimum, délai de 12 heures, urgences intercalées, date de naissance pour les nouveaux patients). Elle a décroché 315 appels entre le 13 juillet et le 9 octobre 2026, d'après le <a href=\"https://caryvox.ai/blog/cas-client-ortho-passion-orthodontiste-perwez-ia-vocale\" rel=\"noopener noreferrer\" target=\"_blank\">récit publié par Caryvox</a>. Le cadre belge n'est pas le cadre français : la règle HDS décrite plus haut ne s'y applique pas telle quelle.</p>\n<p>Le gain mesuré porte sur les appels décrochés et le temps de traitement, jamais sur la qualité des soins, et les règles du cabinet (durées, urgences, âges) sont ce qui fait marcher l'assistant.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> de 45 minutes : nous écoutons votre téléphone sur une semaine type (qui appelle, pour quoi, à quel moment) et nous listons les données que verrait un assistant. Vous repartez avec une réponse sur ce qui peut être automatisé, et sur ce qui doit attendre un hébergeur certifié. Le sprint de cadrage coûte {{prix.sprint}} € HT et se déduit du projet signé sous 30 jours ; ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Voir les <a href=\"/tarifs\">tarifs</a>.</p>",
+      "html_en": "<p>A therapist cannot interrupt a session to answer the phone. The patient reaches an answering machine that cannot ask a question, leaves a vague message, waits for a call back that comes at the end of the day, and sometimes calls another practice. An AI phone assistant settles that precise point: it picks up, understands the request, proposes a slot and passes a complete request to the team. What the assistant records does raise a regulatory question, covered below.</p>\n<h2>AI agent for a therapist: the phone assistant</h2>\n<p>The assistant we scope does four things. It picks up when you are in session or the line is busy. It identifies the request (new appointment, rescheduling, cancellation, practical question). It proposes slots read from your calendar and applies your rules: duration by reason, minimum notice, slots reserved for emergencies. And it hands over to a person for anything it must not handle. It gives no advice and never answers a question about a treatment; any mention of an emergency is redirected to a person or to 15 (the French emergency medical number). See our <a href=\"/services/agents-ia\">AI agents</a> and the <a href=\"/services/agent-support-client\">customer service AI agent</a>, of which the phone assistant is a variant. The <a href=\"/ressources/guides/chatbot-transparence-article-50\">guide on chatbot transparency</a> reminds us that a caller must know they are talking to a machine.</p>\n<h2>Health data and HDS hosting</h2>\n<p>In France, hosting personal health data collected during prevention, diagnosis, care or social and medico-social follow-up, on digital media, must be provided by a host holding a certificate of conformity: that is article L. 1111-8 of the Public Health Code, section II, <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049577902\" rel=\"noopener noreferrer\" target=\"_blank\">published on Légifrance</a>. The Agence du numérique en santé presents the <a href=\"https://esante.gouv.fr/produits-services/cybersecurite/hds\" rel=\"noopener noreferrer\" target=\"_blank\">HDS certification</a> as the framework for this hosting, and states in its FAQ that encryption and pseudonymisation do not remove the certification obligation, because the nature of the data does not change.</p>\n<p>An assistant that notes the reason for a consultation therefore very probably handles health data. Whether a given piece of data falls under it is for your data protection officer or a lawyer to decide: we do not decide for you. Our method comes down to two rules. Before any project, we list the data the assistant would see. And as long as no HDS-certified host has been identified for the data that is health data, we do not connect it. An assistant limited to booking can sometimes make do with less data; that is what scoping checks.</p>\n<p>The market does the same. Doctolib, which has been rolling out its phone assistant progressively since October 2025, states in its <a href=\"https://media.doctolib.com/image/upload/mkg/file/raport_d_impact_2026_FR.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">2026 impact report</a> that it hosts the data processed in its services in Europe with HDS-certified hosts.</p>\n<h2>The automations around the practice</h2>\n<ul>\n<li>Appointment reminders by SMS or e-mail, with no health content in the message.</li>\n<li>The waiting list: when a slot frees up, the next person is notified.</li>\n<li>Administrative follow-up after a session (payment, next appointment), according to your rules: <a href=\"/services/sequences-de-suivi\">follow-up sequences</a>.</li>\n<li>Sorting messages received by e-mail and through the site form, with a prepared reply you validate: <a href=\"/services/automatisations\">automations</a>.</li>\n</ul>\n<p>On Waimia's side, we have not yet delivered a phone assistant or a project in a healthcare practice. A practitioner working alone will also find our page on <a href=\"/secteurs/liberal-independant\">liberal professions</a> for file and quote follow-up.</p>\n<h2>Market case studies: therapists and healthcare practices</h2>\n<p>The three cases below come from third parties: they are not Waimia clients. Two are published by the assistant's vendor, with its figures. None is a therapist's practice in the strict sense, but all deal with the same problem: the phone ringing when nobody can answer.</p>\n<p><strong>The Clinique mutualiste de Pessac</strong>, in Gironde. The medical imaging centre could not handle about 300 calls a day for lack of availability. The clinic tested a voice assistant developed by Sairen, then deployed it permanently in imaging, then in orthopaedics, nutrition and anaesthesia consultations. It states a goal of better phone availability and shorter waiting times, with no result figure. The clinic says the tool must support the teams, not replace them. Source: <a href=\"https://www.clinique-pessac.fr/275-actualites/1340-centre-d-imagerie-medicale-et-consultations-de-pessac-deploiement-d-un-assistant-vocal-intelligent.html\" rel=\"noopener noreferrer\" target=\"_blank\">the clinic's news item</a>, 10 June 2026.</p>\n<p><strong>start.physio</strong>, eight physiotherapy practices in French-speaking Switzerland, where phone cover was only provided a few hours a day. Rednea, the assistant's vendor, publishes these figures: more than 300 calls handled a month, 95% arriving when reception is closed or the physiotherapist is busy, a request going from 4 to 5 minutes of handling to 1 minute, about 15 hours saved a month, and six weeks between the first test line and rollout in all eight practices. Source: <a href=\"https://www.rednea.ch/customers/start-physio-case-study-fr.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Rednea case study</a>. The Swiss framework is not the French one.</p>\n<p><strong>Ortho-Passion</strong>, an orthodontic practice in Perwez, Belgium. Caryvox's voice assistant books appointments directly in the practice's Progenda calendar, picks the duration among nine appointment types according to the patient's age and applies the practice's rules (minimum age, 12-hour notice, emergencies slotted in, date of birth for new patients). It answered 315 calls between 13 July and 9 October 2026, according to the <a href=\"https://caryvox.ai/blog/cas-client-ortho-passion-orthodontiste-perwez-ia-vocale\" rel=\"noopener noreferrer\" target=\"_blank\">account published by Caryvox</a>. The Belgian framework is not the French one: the HDS rule described above does not apply there as is.</p>\n<p>The measured gain concerns calls answered and handling time, never quality of care, and the practice's rules (durations, emergencies, ages) are what makes the assistant work.</p>\n<h2>Where to start</h2>\n<p>With the free 45-minute <a href=\"/audit-ia-pme\">AI audit</a>: we listen to your phone over a typical week (who calls, why, when) and list the data an assistant would see. You leave with an answer on what can be automated and what must wait for a certified host. The scoping sprint costs {{prix.sprint.en}} € ex VAT and is deducted from the project if signed within 30 days; after that, work is billed at {{prix.horaire}} € ex VAT per hour. See the <a href=\"/tarifs\">pricing</a>.</p>"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07"
 }
