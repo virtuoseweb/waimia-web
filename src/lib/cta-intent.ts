@@ -29,8 +29,8 @@ import {
 import { siloCtaText } from '../data/taxonomies';
 import { MONEY_PAGE, TUNNEL_SERVICE_CALL } from './internal-mesh';
 
-export const CTA_INTENTS = ['formation', 'prestataire', 'outil', 'comprendre', 'projet-dev', 'n8n'] as const;
-export type CtaIntent = (typeof CTA_INTENTS)[number];
+import { CTA_INTENTS, type CtaIntent } from '../data/cta-intents';
+export { CTA_INTENTS, type CtaIntent };
 
 export interface CtaIntentInput {
   collection: 'blog' | 'guides' | 'comparatifs';
