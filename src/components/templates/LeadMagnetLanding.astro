@@ -21,7 +21,7 @@ import ToolIntro from '../ui/organisms/conversion/ToolIntro.astro';
 import LeadCaptureBand from '../../sections/lead-capture-band/Component.astro';
 import { buildArticle } from '../../lib/seo/schema-builder';
 import { SITE } from '../../site.config';
-import { LEAD_MAGNETS, auditCtaFinal, type LeadMagnetSlug } from '../../data/conversion';
+import { LEAD_MAGNETS, auditCtaFinal, type LeadMagnetEntry, type LeadMagnetSlug } from '../../data/conversion';
 import type { LeadMagnetPage } from '../../data/lead-magnets/types';
 
 interface Props {
@@ -45,6 +45,9 @@ const title = pick(data.title_fr, data.title_en);
 const faq = pick(data.faq_fr, data.faq_en);
 const inside = pick(data.inside_fr, data.inside_en);
 const forWho = pick(data.forWho_fr, data.forWho_en);
+const body = pick(data.body_fr, data.body_en);
+// Séquence annoncée = ce que fait POST /api/lead-magnet : un seul e-mail, avec les pièces jointes de LEAD_MAGNETS.
+const files = ((magnet as LeadMagnetEntry).attachments ?? []).map((a) => a.filename);
 const strip = (h: string) => h.replace(/<[^>]+>/g, '');
 
 const articleLd = buildArticle({
@@ -121,11 +124,50 @@ const cta = auditCtaFinal(
     </div>
   </section>
 
+  {body && (
+    <section class="lml lml-body">
+      <div class="wrap-wide lml-in lml-in--one">
+        <div class="lml-prose" set:html={body} />
+      </div>
+    </section>
+  )}
+
   <section class="lml lml-extract" aria-labelledby="lml-extract-h">
     <div class="wrap-wide lml-in lml-in--one">
       <h2 class="lml-h2" id="lml-extract-h">{pick('Un extrait', 'An extract')}</h2>
       <div class="lml-prose" set:html={pick(data.extract_fr, data.extract_en)} />
       <p class="lml-note">{pick("Ceci n'est qu'un extrait : le fichier complet est envoyé par e-mail.", 'This is only an extract: the full file is sent by email.')}</p>
+    </div>
+  </section>
+
+  <section class="lml" aria-labelledby="lml-after-h">
+    <div class="wrap-wide lml-in lml-in--one">
+      <h2 class="lml-h2" id="lml-after-h">{pick("Ce qui se passe après l'envoi", 'What happens after you submit')}</h2>
+      <div class="lml-prose">
+        {fr ? (
+          <>
+            <p>
+              Un seul e-mail part vers l'adresse saisie{files.length > 0 && <>, avec en pièce jointe : {files.join(' et ')}</>}.
+              Il contient aussi le lien de cette page et celui de l'audit gratuit de 45 minutes. Si rien n'arrive d'ici quelques minutes, regardez dans les indésirables.
+            </p>
+            <p>
+              Vous ne recevez rien d'autre, sauf si vous cochez la case de la lettre mensuelle : un envoi par mois, désinscription en un clic.
+              Sans la case, votre adresse n'est ajoutée à aucune liste. Waimia reçoit en interne une notification de la demande, avec l'adresse et l'entreprise si vous l'avez renseignée.
+            </p>
+          </>
+        ) : (
+          <>
+            <p>
+              A single email goes to the address you entered{files.length > 0 && <>, with attached: {files.join(' and ')}</>}.
+              It also carries the link to this page and the one to the free 45-minute audit. If nothing arrives within a few minutes, check your spam folder.
+            </p>
+            <p>
+              You receive nothing else unless you tick the monthly newsletter box: one send a month, unsubscribe in one click.
+              Without the box, your address is added to no list. Waimia receives an internal notification of the request, with your address and company if you entered it.
+            </p>
+          </>
+        )}
+      </div>
     </div>
   </section>
 
@@ -176,6 +218,9 @@ const cta = auditCtaFinal(
   .lml-extract { background: var(--paper-2); }
   .lml-prose { font-size: var(--text-body); line-height: var(--leading-body); color: var(--ink); }
   .lml-prose :global(p) { margin: 0 0 var(--space-3); }
+  .lml-body .lml-prose :global(h2) { font-family: var(--font-sans); font-size: var(--text-h3); line-height: 1.2; letter-spacing: -0.012em; font-weight: var(--fw-semibold); margin: var(--space-5) 0 var(--space-3); }
+  .lml-body .lml-prose :global(h2:first-child) { margin-top: 0; }
+  .lml-body .lml-prose :global(ul) { margin: 0 0 var(--space-3); padding-left: 1.1em; }
   .lml-note { font-size: var(--text-small); color: var(--muted); margin: var(--space-4) 0 0; }
   .lml-faq { border-top: 1px solid var(--ink); }
   .lml-faq details { border-bottom: 1px solid var(--hairline-strong); padding: var(--space-3) 0; }
