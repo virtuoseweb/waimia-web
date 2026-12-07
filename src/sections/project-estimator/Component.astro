@@ -77,7 +77,7 @@ const t = isFr
       {lede && <p class="pe__lede">{lede}</p>}
     </div>
 
-    <form class="pe__form" data-estimator-form onsubmit="return false">
+    <form class="pe__form" data-estimator-form data-form-local onsubmit="return false">
       {CUSTOM_ESTIMATE_QUESTIONS.map((q) => (
         <fieldset class="pe__q" data-q={q.id} hidden>
           <legend class="pe__legend">{isFr ? q.label.fr : q.label.en}</legend>
