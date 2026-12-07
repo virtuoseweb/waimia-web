@@ -118,7 +118,8 @@ const bodyHide = pl?.body?.hideOn;
 
   .comparison-duo__badge--without {
     background: var(--paper-3);
-    color: var(--muted);
+    /* --muted donne 4,36 sur paper-3 : même calcul que [data-bg='paper-3'] (global.css), 5,41. */
+    color: color-mix(in srgb, var(--ink-2) 25%, var(--muted-2));
   }
 
   .comparison-duo__badge--with {
