@@ -11,7 +11,7 @@ export const data: LeadMagnetPage = {
   kicker_fr: 'Kit PDF · Dirigeants et DSI',
   kicker_en: 'PDF kit · Owners and IT leads',
   promise_fr:
-    "Les réglages Team et Enterprise à vérifier avant d'ouvrir le premier compte, les points RGPD qui comptent, et les documents à remplir pour décider usage par usage. Chaque fait sur Claude est sourcé et daté ; ce qui dépend de votre contrat ou de votre conseil est marqué « à vérifier ».",
+    "Claude en entreprise : les réglages Team et Enterprise à vérifier avant d'ouvrir le premier compte, les points RGPD qui comptent, et les documents à remplir pour décider usage par usage. Chaque fait sur Claude est sourcé et daté ; ce qui dépend de votre contrat ou de votre conseil est marqué « à vérifier ».",
   promise_en:
     'The Team and Enterprise settings to check before the first account, the GDPR points that really matter, and the documents to fill in to decide use by use. Every fact about Claude is sourced and dated; what depends on your contract or your adviser is flagged "to check".',
   format_fr: 'PDF A4 · 11 pages',
