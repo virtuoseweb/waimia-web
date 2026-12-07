@@ -1,0 +1,44 @@
+# Réponses de Simon aux 38 questions du goal SEO/GEO (7/12/2026)
+
+Recueillies par questionnaire le 7/12/2026. Elles débloquent les 85 tâches bloquées de `24-tri-R2.tsv`. Règle transversale : sans preuve client, la page présente des études de cas du marché sourcées, jamais de chiffre ni de client inventé.
+
+- Q1 D3 : réécrire TOUS les secteurs ; sans preuve client, la page présente des « Études de cas du marché » (ex. « Études de cas du marché : comptabilité et finance »).
+- Q2 D25 : « agence GEO » portée par services/referencement-ia.
+- Q3 B1/B4 : menu à 6 entrées validé (Agents IA, Automatisation, Claude, Sur mesure, Formations, Cas clients), bouton Audit, « Offres » en variante légère.
+- Q4 D4 : pas de cadence fixe.
+- Q5 A4 : garder l'Indexing API ; en plus, sitemap XML propre déclaré dans GSC, <lastmod> mis à jour seulement lors de vraies modifications de contenu.
+- Q6 A6 : garde bloquante, moins de 3 liens contextuels entrants = publication refusée, routine comprise.
+- Q7 A3 : blog/brain-circuit en 410 et changer l'e-mail de bienvenue.
+- Q8 D9 : formateur-ia ne porte pas « formation ia » (reste à /formations).
+- Q9 P4 : impressions GSC + liste d'exceptions.
+- Q10 J5 : pas de page /agence-ia, l'accueil porte la requête.
+- Q11 S36 : refonte de choisir-agence-ia-pme d'abord.
+- Q12 N6 : page partenaires marque blanche en noindex, avec réécriture de secteurs/agence.
+- Q13 Q7 : baromètre reporté après la phase 1.
+- Q14 Q8 : dépôt GitHub public autorisé, sous l'organisation virtuoseweb.
+- Q15 S10 : pas de date de fin, on fait tout au fur et à mesure, sans limite.
+- Q16 S92 : relance J+3 rédigée par moi, soumise en PR.
+- Q17 S19 : relever les tokens de texte secondaire (contraste AA), tâche DS dédiée.
+- Q18 : ouvrir les tâches DS L1 (landing 13 sections) et L13 (« Coût de ce que vous payez déjà ») ; pas E12.
+- Q19 L4-12 : templates n8n publiés sans preuve d'exécution, INDEXÉS ; idem pour les skills Claude / ChatGPT / Mistral.
+- Q20 J4 : configuration des licences Claude Team/Enterprise seulement, pas de revente.
+- Q21 E4, L4-06 : agents vocaux = oui, page sur devis (outil, prix, preuve non fournis : rien d'inventé).
+- Q22 K1 : oui, pilier /services/ia-marketing lié au marketing digital (« on ne fait pas de marketing digital sans IA ») ; mettre en avant le résultat / bénéfice client, l'IA comme élément différenciant, argument de vente et preuve d'expertise avec les outils actuels.
+- Q23 L9, M7 : pas d'abonnement, rester à 99 €/h.
+- Q24 E2, E5, L4-04, L4-08, L4-16 : sur mesure sur devis, sans chiffres inventés, études de cas du marché ; mode de calcul énonçable : temps de projet réalisé avec l'IA, orchestration du développement par nos agents à 99 €/h.
+- Q25 L2, L5, L8, M6 : sprint 999 € déduit du projet signé sous 30 jours.
+- Q26 L3, L6 : pas de prix par module, 999 € puis 99 €/h.
+- Q27 H2 : fourchettes de pricing.ts alignées sur 999 € et 99 €/h, relues par Simon en PR.
+- Q28 E1, E3, N8, S6, L4-05, L4-09 : formations sur devis, sans dates, sans prix/financement/avis inventés.
+- Q29 S48 : Akigora autorise déjà la mention « certification Qualiopi d'Akigora » (villes D29 : voir relance).
+- Q30 S95, O3, S16, S37 : Simon dépose une photo dans public/images/simon/.
+- Q31 O3, S16, S37 : études de cas du marché sourcées en attendant les chiffres.
+- Q32 O4, D11, S98, L4-17 : accords clients déjà obtenus (lesquels : voir relance).
+- Q33 D10 : Toulouse, Lyon, Paris gardées avec études du marché local sourcées, sans faux client local.
+- Q34 E10, E11, N2 : juridique, avocats, RH en études de cas du marché.
+- Q35 J6, S4 : avis d'outils rédigés depuis la doc officielle, relus par Simon en PR.
+- Q36 R7 : comparatif BTP sur sources publiques (logiciels les plus utilisés), sans épiloguer sur l'absence de cas vus ; ton expert qui donne confiance.
+- Q37 D12, S22, S59 : sameAs = profils déjà connus (LinkedIn, France Num) ; vidéos : créer des capsules motion design optimisées marketing avec Claude, et les intégrer.
+- Q38 accès : pas de clé API Umami ; une routine consulte déjà le tableau de bord Umami : s'en servir (lire l'existant). Ahrefs, Semrush : non fournis.
+- Relance D29 : garder toutes les villes actuelles pour les formations (mention Qualiopi d'Akigora autorisée).
+- Relance accords clients (étude de cas nommée, capture, citation) : Balzeo, Amploi, Les Carnets de Montpellier, Inbound Value, Brow.X, airess.net, sprinkable.com, Createca (organisme de formation), Izakaya Marrakech (https://izakaya-marrakech.vercel.app/fr/), Desangles Peinture.
