@@ -17,6 +17,10 @@ export type BiText = Record<Lang, string>;
  *    que la phrase garde un sens quel que soit l'article du silo ;
  *  - `call` : sujet du silo, complété dans la promesse de l'appel de 15 minutes
  *    (src/lib/quick-call.ts) : « pour savoir par où commencer sur <call> ».
+ * Alignement sur la carte thématique (docs/seo/carte-thematique-waimia.csv, annexe L, lot S71) : `guide`
+ * (et `pillar` pour `claude`) = pilier info de la carte quand il est univoque, vivant et indexable. Les
+ * CLÉS ne bougent jamais (`category` de ~300 contenus, thème du maillage, `?silo=<clé>` du filtre).
+ * Écarts laissés : docs/state/27-sous-piliers-proposition.md, section « Alignement de SILOS ».
  * Ajouter un silo = ajouter son thème au maillage ET une entrée ici (le schéma Zod
  * de `category` dérive de ces clés).
  */
@@ -39,8 +43,8 @@ export const SILOS = {
   },
   claude: {
     label: { fr: 'Claude et assistants IA', en: 'Claude and AI assistants' },
-    pillar: '/ressources/guides/claude-pme',
-    guide: '/ressources/guides/claude-pme',
+    pillar: '/ressources/guides/claude-ia',
+    guide: '/ressources/guides/claude-ia',
     magnet: 'guide-achat-claude-pme',
     question: { fr: "Comment Claude s'intégrerait-il à vos outils et à vos équipes ?", en: 'How would Claude fit your tools and your team?' },
     call: { fr: "Claude en entreprise", en: "Claude at work" },
@@ -57,7 +61,7 @@ export const SILOS = {
   applications: {
     label: { fr: 'Applications métier', en: 'Business apps' },
     pillar: '/services/applications-internes',
-    guide: '/ressources/guides/refonte-logiciel-metier',
+    guide: '/blog/application-metier-exemples-pme',
     magnet: 'calculateur-roi-ia',
     question: { fr: 'Une application métier remplacerait-elle vos tableurs ?', en: 'Could a business app replace your spreadsheets?' },
     call: { fr: "une application métier", en: "a business app" },
@@ -81,7 +85,7 @@ export const SILOS = {
   donnees: {
     label: { fr: 'Données et pilotage', en: 'Data and reporting' },
     pillar: '/services/donnees-reporting',
-    guide: '/ressources/guides/roi-automatisation',
+    guide: '/blog/tableau-de-bord-pme-quelles-donnees-suivre',
     magnet: 'calculateur-roi-ia',
     question: { fr: 'Vos chiffres arrivent-ils à temps pour décider ?', en: 'Do your numbers arrive in time to decide?' },
     call: { fr: "vos données", en: "your data" },

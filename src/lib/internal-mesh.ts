@@ -584,6 +584,15 @@ function buildGraph(root: string): Graph {
   const out = new Map<string, string[]>(emitters.map((r) => [r, []]));
   for (const route of emitters) {
     const links = out.get(route)!;
+    // Un PILIER à blocs par sous-thème (PILLAR_GROUPS) n'émet que les pages de ses blocs : pas d'anneau,
+    // pour que chaque lien compté en entrant soit un lien réellement rendu (plafond 5 x 6, voir meshForPillar).
+    const pillarGroups = PILLAR_GROUPS[route];
+    if (pillarGroups) {
+      for (const href of pillarGroups.flatMap((g) => g.hrefs)) {
+        if (href !== route && live.has(href) && !links.includes(href) && allowed(route, href)) links.push(href);
+      }
+      continue;
+    }
     // Un HUB de service émet d'abord TOUS ses enfants du catalogue (colonne du menu Solutions,
     // sitemap.ts : même source que l'OfferCatalog JSON-LD), puis complète par les anneaux.
     if ((SERVICE_HUB_PATHS as readonly string[]).includes(route)) {
@@ -766,6 +775,105 @@ const HUB_GROUPS: Record<string, Array<{ label_fr: string; label_en: string; hre
   ],
 };
 
+export type PillarGroup = { label_fr: string; label_en: string; hrefs: string[] };
+
+/** Titre du bloc d'un pilier à blocs par sous-thème (règle 2 de L.3 : « Pour aller plus loin »). */
+const PILLAR_H2 = { fr: 'Pour aller plus loin', en: 'Keep exploring' };
+
+const B = '/blog/';
+const G = '/ressources/guides/';
+const C = '/ressources/comparatifs/';
+const O = '/ressources/outils/';
+const S = '/services/';
+
+/**
+ * Piliers de la carte thématique (docs/seo/carte-thematique-waimia.csv, annexe L du pack du 6/12) : bloc
+ * « Pour aller plus loin » par sous-thème (L.3, règle 2). Sous-thèmes et pages pris dans L.2 ; seules les
+ * pages vivantes et indexables s'affichent (filtre `live`, une page absente ou noindex disparaît).
+ * 5 blocs de 6 liens au plus, 15 liens déclarés au plus par pilier : au-delà, les pages vont dans un
+ * sous-pilier (docs/state/27-sous-piliers-proposition.md). Aucune entrée à ajouter à PAGES pour en
+ * déclarer une : toute page citée ici doit déjà y être. S1 (agence) et S8 (site web) n'ont pas de
+ * sous-thèmes dans L.2 : aucun bloc. Un pilier qui n'émet pas de maillage (`emit: false`, ex. /formations)
+ * ne peut pas en porter.
+ */
+export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
+  // ── S4 · Claude et LLM en entreprise ──
+  [G + 'claude-ia']: [
+    { label_fr: 'Accès et offres', label_en: 'Access and plans', hrefs: [G + 'claude-pme', G + 'claude-gratuit', B + 'claude-pro-vs-team', B + 'claude-max-pme'] },
+    { label_fr: 'Produits', label_en: 'Products', hrefs: [G + 'claude-cowork', G + 'claude-skills', G + 'claude-design', G + 'mcp-claude'] },
+    { label_fr: 'Claude Code', label_en: 'Claude Code', hrefs: [G + 'claude-code-entreprise', B + 'claude-code-skills', C + 'claude-code-vs-cursor'] },
+    { label_fr: 'Choisir et coûter', label_en: 'Choosing and costs', hrefs: [G + 'quel-modele-claude-choisir', G + 'cout-integration-claude-pme', O + 'guide-achat-claude-pme'] },
+  ],
+  [C + 'chatgpt-claude-gemini-perplexity-pme']: [
+    { label_fr: 'Les autres LLM, un par un', label_en: 'The other LLMs, one by one', hrefs: [G + 'chatgpt', G + 'chatgpt-business', G + 'mistral-ai', G + 'gemini'] },
+    { label_fr: 'Comparer les offres', label_en: 'Comparing plans', hrefs: [C + 'claude-vs-chatgpt-pme', C + 'mistral-vs-claude-pme', C + 'claude-platform-vs-openai-platform', B + 'claude-chatgpt-mistral-offres-equipe'] },
+  ],
+  [S + 'integration-claude']: [
+    { label_fr: 'Offres voisines', label_en: 'Related services', hrefs: [S + 'integration-chatgpt-openai', S + 'integration-mistral-ai', S + 'consultant-ia-claude'] },
+    { label_fr: 'Pour décider', label_en: 'To decide', hrefs: [G + 'claude-ia', G + 'cout-integration-claude-pme', G + 'quel-modele-claude-choisir', O + 'guide-achat-claude-pme'] },
+  ],
+  // ── S2 · Agents IA ──
+  [S + 'agents-ia']: [
+    { label_fr: 'Agents sur mesure', label_en: 'Custom agents', hrefs: [S + 'agent-support-client', S + 'agent-qualification-leads', S + 'agent-traitement-documents', S + 'base-de-connaissance-ia'] },
+    { label_fr: 'Agents open source', label_en: 'Open source agents', hrefs: [S + 'agents-ia-open-source', S + 'integration-hermes-agent', S + 'integration-openclaw'] },
+    { label_fr: 'Comprendre avant de choisir', label_en: 'Understand before choosing', hrefs: [G + 'agent-ia-definition', B + 'agent-ia-vs-automatisation-classique-2026', B + 'cout-agent-ia-toujours-actif'] },
+  ],
+  [G + 'agent-ia-definition']: [
+    { label_fr: 'Comprendre et coûter', label_en: 'Understanding and costs', hrefs: [B + 'agent-ia-vs-automatisation-classique-2026', B + 'agent-ia-entreprise-exemples', G + 'rpa-ou-agent-ia'] },
+    { label_fr: 'Créer son agent', label_en: 'Building your agent', hrefs: [B + 'creer-agent-ia-claude', G + 'agent-sav-architecture', B + 'installer-hermes-agent-premier-agent'] },
+    { label_fr: 'Open source', label_en: 'Open source', hrefs: [G + 'hermes-agent', G + 'openclaw', C + 'hermes-agent-vs-openclaw'] },
+  ],
+  // ── S3 · Automatisation des processus ──
+  [S + 'automatisations']: [
+    { label_fr: 'Outils', label_en: 'Tools', hrefs: [S + 'automatisation-n8n', S + 'automatisation-make', S + 'systemes-operationnels-ia'] },
+    { label_fr: 'Prospection et CRM', label_en: 'Prospecting and CRM', hrefs: [S + 'crm-scoring-routing', S + 'sequences-de-suivi', S + 'prospection-automatisee'] },
+    { label_fr: 'Méthode', label_en: 'Method', hrefs: [G + 'taches-a-automatiser-pme', G + 'roi-automatisation', O + 'grille-taches-a-automatiser'] },
+  ],
+  [B + 'n8n-c-est-quoi']: [
+    { label_fr: 'n8n', label_en: 'n8n', hrefs: [S + 'automatisation-n8n', G + 'n8n-prix', G + 'n8n-auto-heberge-rgpd', B + 'workflow-erreur-n8n-ia', B + 'avis-n8n-vs-zapier-2026', C + 'n8n-vs-make'] },
+    { label_fr: 'Processus métier', label_en: 'Business processes', hrefs: [G + 'automatisation-factures-fournisseurs-pme', B + 'saisie-automatique-factures-pme', B + 'relance-factures-impayees-automatique-pme', B + 'facture-electronique-reception-pme', G + 'devis-automatise', B + 'cabler-son-crm-en-10-jours'] },
+  ],
+  // ── S5 · Logiciel et application sur mesure ──
+  [B + 'application-metier-exemples-pme']: [
+    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'applications-internes', S + 'mvp-saas', S + 'portail-client', S + 'back-office-sur-mesure', S + 'lovable'] },
+    { label_fr: 'Comparer et décider', label_en: 'Compare and decide', hrefs: [B + 'applications-internes-build-vs-buy-pme', G + 'refonte-logiciel-metier', C + 'lovable-vs-developpement-sur-mesure', C + 'crm-sur-mesure-vs-crm-du-marche'] },
+    { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/prototypes-internes', '/cas-clients/waimia-os'] },
+  ],
+  [S + 'applications-internes']: [
+    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'mvp-saas', S + 'portail-client', S + 'back-office-sur-mesure'] },
+    { label_fr: 'À lire avant de décider', label_en: 'Read before deciding', hrefs: [B + 'application-metier-exemples-pme', B + 'applications-internes-build-vs-buy-pme', G + 'refonte-logiciel-metier'] },
+    { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/prototypes-internes'] },
+  ],
+  // ── S6 · Données, reporting, pilotage ──
+  [S + 'donnees-reporting']: [
+    { label_fr: 'Centraliser les données', label_en: 'Centralising data', hrefs: [S + 'centralisation-donnees', '/cas-usages/centraliser-donnees'] },
+    { label_fr: 'À lire', label_en: 'Reading', hrefs: [B + 'tableau-de-bord-pme-quelles-donnees-suivre', G + 'second-cerveau-entreprise', G + 'llm-rag-dirigeant'] },
+  ],
+  [B + 'tableau-de-bord-pme-quelles-donnees-suivre']: [
+    { label_fr: 'Cadrer ses données', label_en: 'Framing your data', hrefs: ['/cas-usages/centraliser-donnees', S + 'centralisation-donnees', G + 'exports-erp-assistant-ia', B + 'claude-sheets-whiteboards-data'] },
+    { label_fr: 'Interroger ses données avec l\'IA', label_en: 'Querying your data with AI', hrefs: [G + 'second-cerveau-entreprise', G + 'llm-rag-dirigeant'] },
+  ],
+  // ── S7 · GEO ──
+  [S + 'referencement-ia']: [
+    { label_fr: 'Se faire citer par les IA', label_en: 'Getting cited by AI', hrefs: [B + 'apparaitre-dans-chatgpt-pme', B + 'etre-cite-par-perplexity', B + 'seo-geo-etre-cite-par-les-ia-generatives', B + 'ai-mode-google-ai-overviews-pme'] },
+    { label_fr: 'Mesurer sa visibilité', label_en: 'Measuring visibility', hrefs: [G + 'audit-geo-pme', G + 'mesurer-visibilite-ia-chatgpt', C + 'geo-vs-seo'] },
+    { label_fr: 'Visibilité locale', label_en: 'Local visibility', hrefs: [B + 'geo-local-recommande-par-les-ia', B + 'fiche-entreprise-chatgpt-business-hub'] },
+  ],
+  [C + 'geo-vs-seo']: [
+    { label_fr: 'Comprendre le GEO', label_en: 'Understanding GEO', hrefs: [B + 'seo-geo-etre-cite-par-les-ia-generatives', B + 'contenu-ia-seo-google-penalise', B + 'ai-mode-google-ai-overviews-pme', B + 'bloquer-entrainement-ia-robots-txt'] },
+    { label_fr: 'Appliquer', label_en: 'Applying it', hrefs: [B + 'apparaitre-dans-chatgpt-pme', B + 'etre-cite-par-perplexity', B + 'geo-local-recommande-par-les-ia', B + 'fiche-entreprise-chatgpt-business-hub', B + 'chatgpt-shopping-e-commerce'] },
+    { label_fr: 'Mesurer', label_en: 'Measuring', hrefs: [G + 'audit-geo-pme', G + 'mesurer-visibilite-ia-chatgpt'] },
+  ],
+  // ── S10 · Conformité, sécurité, gouvernance ──
+  ['/conformite-ia']: [
+    { label_fr: 'AI Act', label_en: 'AI Act', hrefs: [B + 'ai-act-pme-utilisatrice-ia', G + 'chatbot-transparence-article-50', B + 'registre-maitrise-ia-article-4'] },
+    { label_fr: 'RGPD, CNIL et avis en ligne', label_en: 'GDPR, CNIL and online reviews', hrefs: [G + 'claude-rgpd-pme', B + 'cepd-interet-legitime-ia-lignes-directrices', B + 'faux-avis-ia'] },
+    { label_fr: 'CSE', label_en: 'Works council', hrefs: [B + 'consultation-cse-ia', B + 'expertise-cse-projet-ia'] },
+    { label_fr: 'Sécurité', label_en: 'Security', hrefs: [B + 'questionnaire-securite-ia', B + 'ai-caiq-questionnaire-ia', B + 'comptes-ia-personnels-depart-salarie'] },
+    { label_fr: 'Outils', label_en: 'Tools', hrefs: [O + 'charte-ia-entreprise', O + 'kit-conformite-claude-entreprise'] },
+  ],
+};
+
 /** Découpe tout groupe de plus de 6 liens en groupes successifs « (suite) ». */
 function chunkGroups(groups: RelatedGroupOut[]): RelatedGroupOut[] {
   const out: RelatedGroupOut[] = [];
@@ -833,6 +941,8 @@ export function hasMesh(pathname: string): boolean {
 export function meshForPath(pathname: string, _lang: Lang = 'fr'): RelatedLinksData | null {
   const links = graph().out.get(normalize(pathname));
   if (!links || links.length === 0) return null;
+  const pillarGroups = PILLAR_GROUPS[normalize(pathname)];
+  if (pillarGroups) return meshForPillar(pillarGroups, links);
   const dossierSilo = PILLAR_GUIDE_SILO.get(normalize(pathname));
   if (dossierSilo) return meshForPillarGuide(normalize(pathname), dossierSilo, links);
   const hub = HUB_GROUPS[normalize(pathname)];
@@ -848,6 +958,49 @@ export function meshForPath(pathname: string, _lang: Lang = 'fr'): RelatedLinksD
   }
   const rest = links.filter((l) => !placed.has(l));
   return assemble([...groups, ...groupByKind(rest)]);
+}
+
+/**
+ * Pilier à blocs par sous-thème (L.3, règle 2 du pack du 6/12) : un groupe titré par sous-thème, chacun
+ * limité aux pages vivantes déclarées dans PILLAR_GROUPS, dans l'ordre de la déclaration. Les liens
+ * ajoutés ensuite par le calcul (page de service ou guide du silo, cas client) suivent, groupés par
+ * nature, dans les places de groupe restantes ; un lien déclaré n'est jamais tronqué. Une déclaration
+ * qui dépasse le plafond du schéma (5 groupes de 6 liens) échoue au build : les liens en trop vont
+ * dans un sous-pilier (docs/state/27-sous-piliers-proposition.md), pas dans une troncature muette.
+ */
+function meshForPillar(declared: PillarGroup[], links: string[]): RelatedLinksData {
+  const { live } = graph();
+  const placed = new Set<string>();
+  const groups: RelatedGroupOut[] = [];
+  for (const g of declared) {
+    if (g.hrefs.length > MAX_LINKS_PER_GROUP) {
+      throw new Error(`internal-mesh : le bloc « ${g.label_fr} » compte ${g.hrefs.length} liens (plafond ${MAX_LINKS_PER_GROUP}).`);
+    }
+    const inGroup = g.hrefs.filter((h) => live.has(h) && links.includes(h));
+    inGroup.forEach((h) => placed.add(h));
+    if (inGroup.length > 0) groups.push({ label_fr: g.label_fr, label_en: g.label_en, links: inGroup.map(toLink) });
+  }
+  if (declared.length > MAX_GROUPS) {
+    throw new Error(`internal-mesh : ${declared.length} blocs déclarés pour un pilier (plafond ${MAX_GROUPS}).`);
+  }
+  const room = Math.max(0, MAX_GROUPS - groups.length);
+  const rest = chunkGroups(groupByKind(links.filter((l) => !placed.has(l))));
+  return assemble([...groups, ...capTo(rest, room)], PILLAR_H2);
+}
+
+/** Ramène des groupes à `max` groupes en fusionnant les derniers (6 liens au plus par groupe fusionné). */
+function capTo(groups: RelatedGroupOut[], max: number): RelatedGroupOut[] {
+  const out = [...groups];
+  while (out.length > max && out.length > 1) {
+    const b = out.pop()!;
+    const a = out.pop()!;
+    out.push({
+      label_fr: 'Pour aller plus loin',
+      label_en: 'Keep exploring',
+      links: [...a.links, ...b.links].slice(0, MAX_LINKS_PER_GROUP),
+    });
+  }
+  return out.slice(0, max);
 }
 
 /**
