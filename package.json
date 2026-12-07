@@ -77,6 +77,7 @@
     "check:redirects": "node scripts/check-redirects.mjs",
     "check:public-surface": "node scripts/check-public-surface.mjs",
     "check:internal-mesh": "node scripts/check-internal-mesh.mjs",
+    "check:maillage": "node scripts/check-maillage.mjs",
     "check:tunnels": "node scripts/check-tunnels.mjs",
     "check:related-links-groups": "node scripts/check-related-links-groups.mjs",
     "check:menu-labels": "npx tsx scripts/check-menu-labels.mjs",
