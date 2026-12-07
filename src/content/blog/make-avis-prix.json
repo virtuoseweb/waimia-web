@@ -1,0 +1,197 @@
+{
+  "title_fr": "Make avis : prix, crédits et limites pour une PME",
+  "title_en": "Make review: price, credits and limits for an SME",
+  "seoTitle_fr": "Make avis : prix 2026, crédits et limites en PME",
+  "seoTitle_en": "Make review: 2026 price, credits and limits",
+  "h1_fr": "Make avis : prix, crédits, limites et intégration en PME",
+  "description_fr": "Make avis et prix au 7 décembre 2026 : Core à 9 $ par mois en annuel pour 10 000 crédits, ce que consomme un scénario, hébergement UE, limites et alternatives.",
+  "description_en": "Make review and pricing as of 7 December 2026: Core at $9 a month billed annually for 10,000 credits, what a scenario uses, EU hosting, limits and alternatives.",
+  "excerpt_fr": "Make, la plateforme d'automatisation au crédit : prix des offres Core, Pro et Teams, ce que consomme un scénario, hébergement et RGPD, limites, et les cas où n8n convient mieux.",
+  "excerpt_en": "Make, the credit-based automation platform: Core, Pro and Teams prices, what a scenario uses, hosting and GDPR, limits, and the cases where n8n fits better. State as of 7 December 2026.",
+  "publishedAt": "2026-12-07",
+  "editorialType": "Review",
+  "type": "post",
+  "author": "simon-beros",
+  "category": "automatisation",
+  "tags": [
+    "make",
+    "make-avis",
+    "make-prix",
+    "automatisation",
+    "credits",
+    "no-code",
+    "n8n",
+    "pme"
+  ],
+  "readingTime": 7,
+  "updatedAt": "2026-12-07",
+  "lead_magnet": "grille-taches-a-automatiser",
+  "sources": [
+    {
+      "name": "Make, page de prix (crédits, expiration, file d'attente des webhooks), au 7 décembre 2026",
+      "url": "https://www.make.com/en/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, comparaison avec Zapier (prix de départ, applications, courbe d'apprentissage), au 7 décembre 2026",
+      "url": "https://www.make.com/en/compare/make-vs-zapier",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, grille de prix publique des offres (mensuel et annuel), au 7 décembre 2026",
+      "url": "https://www.make.com/api/cashier/public/products?type=PLAN",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, aide : crédits, au 7 décembre 2026",
+      "url": "https://help.make.com/credits",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, aide : opérations, au 7 décembre 2026",
+      "url": "https://help.make.com/operations",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, aide : crédits supplémentaires, au 7 décembre 2026",
+      "url": "https://help.make.com/extra-credits",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, aide : abonnements mensuels et annuels, au 7 décembre 2026",
+      "url": "https://help.make.com/monthly-and-annual-subscriptions",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, aide : planifier un scénario, au 7 décembre 2026",
+      "url": "https://help.make.com/schedule-a-scenario",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make Academy, planification d'un scénario (intervalle minimal), au 7 décembre 2026",
+      "url": "https://academy-content.make.com/courses/make-basics-modules/05-scheduling-your-scenario/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, aide : organisations et zones de données, au 7 décembre 2026",
+      "url": "https://help.make.com/organizations",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, aide : fournisseurs IA et zones de données, au 7 décembre 2026",
+      "url": "https://help.make.com/ai-providers-and-data-zones-in-make",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, sécurité et conformité, au 7 décembre 2026",
+      "url": "https://www.make.com/security",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, confidentialité et RGPD, au 7 décembre 2026",
+      "url": "https://www.make.com/privacy-and-gdpr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, liste des sous-traitants (décembre 2025), au 7 décembre 2026",
+      "url": "https://cdn.make.com/cms/documents/make-sub-processors-november-2025.pdf",
+      "type": "enterprise"
+    }
+  ],
+  "relatedPosts": [
+    "avis-n8n-vs-zapier-2026",
+    "plugin-make-claude",
+    "make-gestion-erreurs-ia"
+  ],
+  "slug": "make-avis-prix",
+  "faq_fr": [
+    {
+      "q": "Make est-il gratuit ?",
+      "a": "Make a une offre gratuite : 1 000 crédits par mois et au moins 15 minutes entre deux exécutions planifiées. Un scénario qui interroge toutes les 15 minutes consomme à lui seul environ 2 880 crédits par mois, d'après la documentation des opérations : l'offre gratuite sert à essayer, pas à produire."
+    },
+    {
+      "q": "Combien coûte Make pour une PME ?",
+      "a": "Au 7 décembre 2026, pour 10 000 crédits par mois : Core à 9 $ par mois en facturation annuelle (10,59 $ en mensuel), Pro à 16 $ et Teams à 29 $. Le prix monte avec le volume de crédits, et les crédits supplémentaires coûtent 25 % de plus que ceux de l'offre."
+    },
+    {
+      "q": "Où Make héberge-t-il mes données ?",
+      "a": "Chaque organisation est rattachée à une zone, Union européenne ou États-Unis, choisie à la création et impossible à changer ensuite. Les journaux d'exécution gardent les données traitées 30 jours par défaut. Les fonctions IA suivent leurs propres règles : consultez l'aide de Make sur les zones de données des fournisseurs IA."
+    },
+    {
+      "q": "Make ou n8n : lequel choisir ?",
+      "a": "Make quand votre équipe métier doit lire et modifier les scénarios elle-même, avec des volumes modérés. n8n quand les workflows sont longs, volumineux ou doivent rester sur votre infrastructure. Les critères détaillés sont dans le comparatif n8n vs Make."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is Make free?",
+      "a": "Make has a free plan: 1,000 credits a month and at least 15 minutes between two scheduled runs. A scenario that checks every 15 minutes uses about 2,880 credits a month on its own, according to the operations documentation: the free plan is for trying, not for production."
+    },
+    {
+      "q": "How much does Make cost for an SME?",
+      "a": "As of 7 December 2026, for 10,000 credits a month: Core at $9 a month billed annually ($10.59 monthly), Pro at $16 and Teams at $29. The price rises with the credit volume, and extra credits cost 25% more than plan credits."
+    },
+    {
+      "q": "Where does Make host my data?",
+      "a": "Each organisation is tied to a zone, European Union or United States, chosen at creation and impossible to change afterwards. Execution logs keep processed data for 30 days by default. AI features follow their own rules: check Make's help on AI provider data zones."
+    },
+    {
+      "q": "Make or n8n: which one?",
+      "a": "Make when your business team must read and edit the scenarios itself, with moderate volumes. n8n when workflows are long, heavy or must stay on your infrastructure. The detailed criteria are in the n8n vs Make comparison."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "en-bref",
+      "text": "Make avis : la réponse courte"
+    },
+    {
+      "depth": 2,
+      "slug": "ce-que-fait-make",
+      "text": "Ce que fait Make"
+    },
+    {
+      "depth": 2,
+      "slug": "prix",
+      "text": "Ce que Make coûte"
+    },
+    {
+      "depth": 2,
+      "slug": "credits",
+      "text": "Comment les crédits partent"
+    },
+    {
+      "depth": 2,
+      "slug": "integration",
+      "text": "Intégration en PME : données, hébergement, RGPD"
+    },
+    {
+      "depth": 2,
+      "slug": "limites",
+      "text": "Où Make s'arrête"
+    },
+    {
+      "depth": 2,
+      "slug": "a-eviter",
+      "text": "Quand ne pas prendre Make"
+    },
+    {
+      "depth": 2,
+      "slug": "ce-quon-y-branche",
+      "text": "Ce que Waimia branche sur Make"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"en-bref\">Make avis : la réponse courte</h2>\n<p>Make avis : Make est une plateforme d'automatisation en ligne où l'on dessine, étape par étape, le chemin d'une donnée d'une application à l'autre. Elle convient à une PME dont l'équipe veut lire et corriger elle-même ses scénarios, avec des volumes modérés. Elle convient moins quand les scénarios deviennent longs ou volumineux, ou quand les données doivent rester sur votre propre infrastructure : n8n est alors plus indiqué.</p>\n<p>Waimia construit des scénarios Make pour des PME (<a href=\"/services/automatisation-make\">notre page agence Make</a>) : je ne suis pas neutre, et je dis plus bas quand je le déconseille. Les prix et les règles viennent des pages de prix et de l'aide de Make, au 7 décembre 2026. Pour le face-à-face avec n8n, lisez <a href=\"/ressources/comparatifs/n8n-vs-make\">n8n vs Make</a>.</p>\n<h2 id=\"ce-que-fait-make\">Ce que fait Make</h2>\n<p>Un scénario part d'un déclencheur : un formulaire reçu, un e-mail, une ligne ajoutée dans une feuille. Des modules lisent, transforment et écrivent les données ; des filtres et des routeurs gèrent les embranchements. Make annonce plus de 3 000 applications prêtes à l'emploi, dont des modules Anthropic Claude, OpenAI, Google et Microsoft Azure AI (<a href=\"https://www.make.com/en/compare/make-vs-zapier\" rel=\"noopener noreferrer\" target=\"_blank\">page de comparaison avec Zapier</a>). La FAQ de sa <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de prix</a> en annonce encore 1 000 : vérifiez vos propres outils dans le catalogue plutôt que de vous fier au chiffre.</p>\n<p>Make propose aussi des agents IA, construits dans le même éditeur de scénarios, et un plugin qui permet de piloter Make depuis Claude. J'ai détaillé <a href=\"/blog/plugin-make-claude\">les autorisations à donner à ce plugin</a>.</p>\n<h2 id=\"prix\">Ce que Make coûte</h2>\n<p>Make facture au crédit. Au 7 décembre 2026, voici les offres pour 10 000 crédits par mois, avec des prix affichés en dollars.</p>\n<table><thead><tr><th>Offre</th><th>Annuel, par mois</th><th>Mensuel</th><th>À savoir</th></tr></thead><tbody>\n<tr><td>Free</td><td>0 $</td><td>0 $</td><td>1 000 crédits par mois ; 15 minutes au minimum entre deux exécutions planifiées</td></tr>\n<tr><td>Core</td><td>9 $ (108 $ par an)</td><td>10,59 $</td><td>Les crédits se remettent à zéro chaque mois, même en facturation annuelle</td></tr>\n<tr><td>Pro</td><td>16 $ (192 $ par an)</td><td>18,82 $</td><td>En annuel, une enveloppe de 120 000 crédits à répartir sur l'année</td></tr>\n<tr><td>Teams</td><td>29 $ (348 $ par an)</td><td>34,12 $</td><td>Même enveloppe annuelle que Pro</td></tr>\n<tr><td>Enterprise</td><td>Sur devis</td><td>Sur devis</td><td>SSO et engagement de disponibilité de 99,5 %</td></tr>\n</tbody></table>\n<p>Le prix monte avec le volume : 20 000 crédits sur Core coûtent 16 $ par mois en annuel et 18,82 $ en mensuel. Make affiche 9, 16 et 29 $ « à partir de 10 000 crédits » sur sa <a href=\"https://www.make.com/en/compare/make-vs-zapier\" rel=\"noopener noreferrer\" target=\"_blank\">page de comparaison</a> ; sa <a href=\"https://www.make.com/api/cashier/public/products?type=PLAN\" rel=\"noopener noreferrer\" target=\"_blank\">grille de prix publique</a> détaille le mensuel et l'annuel.</p>\n<h2 id=\"credits\">Comment les crédits partent</h2>\n<p>Chaque action d'un module compte un crédit : lire un enregistrement, écrire une ligne, envoyer un message. Les routeurs et les gestionnaires d'erreur (Rollback, Break, Resume, Commit, Ignore) n'en consomment pas, selon la <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de prix</a>. Un déclencheur planifié compte une opération à chaque vérification, quel que soit le nombre de données retournées (<a href=\"https://help.make.com/operations\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Make sur les opérations</a>), et un scénario s'exécute par défaut toutes les 15 minutes (<a href=\"https://help.make.com/schedule-a-scenario\" rel=\"noopener noreferrer\" target=\"_blank\">aide sur la planification</a>).</p>\n<p>Le calcul est vite fait : 96 vérifications par jour donnent environ 2 880 crédits par mois pour le seul déclencheur, soit près de trois fois les 1 000 crédits de l'offre gratuite. Quand l'application le permet, je prends un déclencheur instantané, par webhook, qui ne s'exécute qu'à l'arrivée d'une donnée. Exemple : un scénario de huit modules exécuté 500 fois dans le mois consomme environ 4 000 crédits.</p>\n<p>Les crédits expirent à la fin de la période. Quand ils sont épuisés, les scénarios s'arrêtent ; les webhooks entrants attendent dans une file, dans la limite du stockage de votre offre, puis sont traités à la recharge. Les crédits supplémentaires coûtent 25 % de plus que ceux de l'offre, d'après l'<a href=\"https://help.make.com/extra-credits\" rel=\"noopener noreferrer\" target=\"_blank\">aide sur les crédits supplémentaires</a>, et se paient par carte : si vous en achetez tous les mois, montez d'un palier.</p>\n<p>Avec l'IA, deux régimes coexistent selon l'<a href=\"https://help.make.com/credits\" rel=\"noopener noreferrer\" target=\"_blank\">aide sur les crédits</a>. Un module d'un fournisseur tiers (Claude, OpenAI, Gemini) compte un crédit par opération, et vous payez les jetons au fournisseur avec votre propre clé. Avec le fournisseur IA intégré de Make, les crédits suivent les jetons : pour Claude Sonnet 5, un crédit couvre 452 jetons en entrée ou 90 en sortie, donc une réponse de 500 jetons coûte environ 6 crédits. Make annonce un changement de ces taux pour les modèles recommandés à partir du 10 décembre 2026.</p>\n<h2 id=\"integration\">Intégration en PME : données, hébergement, RGPD</h2>\n<p>Chaque organisation Make est rattachée à une zone de données, Union européenne ou États-Unis, choisie à la création et impossible à changer ensuite (<a href=\"https://help.make.com/organizations\" rel=\"noopener noreferrer\" target=\"_blank\">aide sur les organisations</a>). Pour une PME européenne, créez l'organisation en zone UE dès le premier jour. Dans la <a href=\"https://cdn.make.com/cms/documents/make-sub-processors-november-2025.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">liste de ses sous-traitants</a>, AWS héberge le service, en Irlande pour les offres hors Enterprise et en Allemagne pour Enterprise.</p>\n<p>Make se dit conforme au RGPD et certifié SOC 2 de type II (<a href=\"https://www.make.com/security\" rel=\"noopener noreferrer\" target=\"_blank\">page sécurité</a>). Son programme de protection des données est porté par Celonis, groupe affilié à Make, et Make propose un accord de traitement des données (DPA), avec la liste de ses sous-traitants (<a href=\"https://www.make.com/privacy-and-gdpr\" rel=\"noopener noreferrer\" target=\"_blank\">page RGPD</a>). Les journaux d'exécution gardent les données traitées 30 jours par défaut : filtrez tôt, et ne faites traverser un scénario qu'aux champs utiles.</p>\n<p>Un point que la zone UE ne règle pas. Selon l'<a href=\"https://help.make.com/ai-providers-and-data-zones-in-make\" rel=\"noopener noreferrer\" target=\"_blank\">aide sur les fournisseurs IA et les zones de données</a>, Maia, l'assistant de Make, et la recherche web IA passent par OpenAI aux États-Unis, et une connexion avec votre propre clé Anthropic suit le routage de votre compte Anthropic, sans garantie européenne. Avant de brancher un modèle sur des données personnelles, lisez la page d'aide de Make, puis notre <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>.</p>\n<h2 id=\"limites\">Où Make s'arrête</h2>\n<p>Make est un service en ligne : vos scénarios et leurs journaux tournent chez lui, en zone UE ou US. n8n, lui, peut s'auto-héberger ; les critères sont dans <a href=\"/ressources/comparatifs/n8n-vs-make\">le comparatif n8n vs Make</a>.</p>\n<p>La facture suit la forme du scénario, pas le nombre d'utilisateurs. Une boucle sur 200 lignes fait tourner 200 fois les modules qui la suivent, selon l'aide sur les opérations. C'est pourquoi je découpe un processus en scénarios courts et je filtre au début. Make reconnaît par ailleurs, sur sa page de comparaison, une courbe d'apprentissage plus longue que Zapier : routeurs, structures de données et gestion des erreurs demandent du temps à une équipe non technique.</p>\n<p>Enfin, un compte sans crédits arrête tout. Activez l'achat automatique de crédits, ou surveillez la consommation scénario par scénario.</p>\n<h2 id=\"a-eviter\">Quand ne pas prendre Make</h2>\n<ul>\n<li>Vos données personnelles doivent rester sur votre infrastructure : prenez n8n auto-hébergé.</li>\n<li>Vos scénarios brassent de gros volumes ou de longues boucles : comparez la facture en crédits avec <a href=\"/ressources/guides/n8n-prix\">le prix de n8n</a>.</li>\n<li>Personne, chez vous ou chez un prestataire, ne suivra les scénarios : un scénario sans responsable se dégrade sans bruit.</li>\n<li>La tâche n'est pas stabilisée, ou ne revient que quelques fois par mois : une règle de messagerie ou un tableur suffit.</li>\n<li>Une erreur ne se rattrape pas (paiement, envoi à un client) et personne ne validera : ajoutez une étape humaine avant d'automatiser.</li>\n</ul>\n<h2 id=\"ce-quon-y-branche\">Ce que Waimia branche sur Make</h2>\n<p>Trois scénarios servent de point de départ. Une demande entrante, par formulaire ou par e-mail, devient une fiche CRM créée, affectée et signalée à la bonne personne. Un devis resté sans réponse après le délai que vous fixez déclenche une relance préparée, qui part après votre validation. Une affaire signée ouvre le dossier, les tâches et les accès dans vos outils, toujours dans le même ordre.</p>\n<p>Chaque scénario est construit dans votre organisation Make, avec un gestionnaire d'erreur sur les modules qui peuvent échouer et une alerte vers la personne responsable. Nous suivons les crédits consommés scénario par scénario, nous documentons, et une personne de votre équipe reprend la main. L'abonnement Make reste à votre nom. Pour les appels à Claude dans un scénario, lisez <a href=\"/blog/make-gestion-erreurs-ia\">la gestion des erreurs Make</a>.</p>\n<p>La mission commence par un <a href=\"/audit-ia-pme\">audit gratuit de 45 minutes</a>, que vous pouvez <a href=\"/contact?offer=audit-ia-pme&amp;intent=audit\">réserver ici</a>. Vient ensuite le sprint de cadrage de 10 heures, à {{prix.sprint}} € HT. Le détail est sur la page <a href=\"/services/automatisation-make\">agence Make</a>, et notre <a href=\"/formations/make\">formation Make</a> rend votre équipe autonome sur ses scénarios.</p>",
+      "html_en": "<h2 id=\"en-bref\">Make review: the short answer</h2>\n<p>Make review: Make is an online automation platform where you draw, step by step, the path of a piece of data from one application to another. It suits an SME whose team wants to read and fix its own scenarios, with moderate volumes. It fits less well when scenarios get long or heavy, or when data must stay on your own infrastructure: n8n is then the better pick.</p>\n<p>Waimia builds Make scenarios for SMEs (<a href=\"/services/automatisation-make\">our Make agency page</a>): I am not neutral, and I say below when I advise against it. Prices and rules come from Make's pricing pages and help centre, as of 7 December 2026. For the head-to-head with n8n, read <a href=\"/ressources/comparatifs/n8n-vs-make\">n8n vs Make</a>.</p>\n<h2 id=\"ce-que-fait-make\">What Make does</h2>\n<p>A scenario starts from a trigger: a form received, an email, a row added to a sheet. Modules read, transform and write the data; filters and routers handle branching. Make claims more than 3,000 ready-made applications, including Anthropic Claude, OpenAI, Google and Microsoft Azure AI modules (<a href=\"https://www.make.com/en/compare/make-vs-zapier\" rel=\"noopener noreferrer\" target=\"_blank\">Zapier comparison page</a>). The FAQ of its <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">pricing page</a> still says 1,000: check your own tools in the catalogue rather than trusting the number.</p>\n<p>Make also offers AI agents, built in the same scenario editor, and a plugin that lets you drive Make from Claude. I detailed <a href=\"/blog/plugin-make-claude\">the permissions to grant that plugin</a>.</p>\n<h2 id=\"prix\">What Make costs</h2>\n<p>Make bills by the credit. As of 7 December 2026, here are the plans for 10,000 credits a month, with prices shown in dollars.</p>\n<table><thead><tr><th>Plan</th><th>Annual, per month</th><th>Monthly</th><th>Good to know</th></tr></thead><tbody>\n<tr><td>Free</td><td>$0</td><td>$0</td><td>1,000 credits a month; at least 15 minutes between two scheduled runs</td></tr>\n<tr><td>Core</td><td>$9 ($108 a year)</td><td>$10.59</td><td>Credits reset every month, even on annual billing</td></tr>\n<tr><td>Pro</td><td>$16 ($192 a year)</td><td>$18.82</td><td>On annual billing, a pool of 120,000 credits to spread over the year</td></tr>\n<tr><td>Teams</td><td>$29 ($348 a year)</td><td>$34.12</td><td>Same annual pool as Pro</td></tr>\n<tr><td>Enterprise</td><td>Quote</td><td>Quote</td><td>SSO and a 99.5% availability commitment</td></tr>\n</tbody></table>\n<p>The price rises with volume: 20,000 credits on Core cost $16 a month billed annually and $18.82 billed monthly. Make shows $9, $16 and $29 \"starting at 10,000 credits\" on its <a href=\"https://www.make.com/en/compare/make-vs-zapier\" rel=\"noopener noreferrer\" target=\"_blank\">comparison page</a>; its <a href=\"https://www.make.com/api/cashier/public/products?type=PLAN\" rel=\"noopener noreferrer\" target=\"_blank\">public price grid</a> gives the monthly and annual figures.</p>\n<h2 id=\"credits\">How credits are spent</h2>\n<p>Each module action counts one credit: reading a record, writing a row, sending a message. Routers and error handlers (Rollback, Break, Resume, Commit, Ignore) use none, according to the <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">pricing page</a>. A scheduled trigger counts one operation per check, whatever the number of items returned (<a href=\"https://help.make.com/operations\" rel=\"noopener noreferrer\" target=\"_blank\">Make help on operations</a>), and a scenario runs every 15 minutes by default (<a href=\"https://help.make.com/schedule-a-scenario\" rel=\"noopener noreferrer\" target=\"_blank\">scheduling help</a>).</p>\n<p>The arithmetic is quick: 96 checks a day make about 2,880 credits a month for the trigger alone, nearly three times the 1,000 credits of the free plan. When the application allows it, I pick an instant trigger, through a webhook, which only runs when data arrives. Example: an eight-module scenario run 500 times in a month uses about 4,000 credits.</p>\n<p>Credits expire at the end of the period. When they run out, scenarios stop; incoming webhooks wait in a queue, within your plan's storage, and are processed once credits are added. Extra credits cost 25% more than plan credits, according to the <a href=\"https://help.make.com/extra-credits\" rel=\"noopener noreferrer\" target=\"_blank\">extra credits help</a>, and are paid by card: if you buy them every month, move up a tier.</p>\n<p>With AI, two regimes coexist, per the <a href=\"https://help.make.com/credits\" rel=\"noopener noreferrer\" target=\"_blank\">credits help</a>. A third-party provider module (Claude, OpenAI, Gemini) counts one credit per operation, and you pay the provider for tokens with your own key. With Make's built-in AI provider, credits follow tokens: for Claude Sonnet 5, one credit covers 452 input tokens or 90 output tokens, so a 500-token answer costs about 6 credits. Make announces a change to these rates for recommended models from 10 December 2026.</p>\n<h2 id=\"integration\">Fitting it into an SME: data, hosting, GDPR</h2>\n<p>Each Make organisation is tied to a data zone, European Union or United States, chosen at creation and impossible to change afterwards (<a href=\"https://help.make.com/organizations\" rel=\"noopener noreferrer\" target=\"_blank\">organisations help</a>). For a European SME, create the organisation in the EU zone from day one. In its <a href=\"https://cdn.make.com/cms/documents/make-sub-processors-november-2025.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">sub-processor list</a>, AWS hosts the service, in Ireland for plans other than Enterprise and in Germany for Enterprise.</p>\n<p>Make says it is GDPR-compliant and SOC 2 Type II certified (<a href=\"https://www.make.com/security\" rel=\"noopener noreferrer\" target=\"_blank\">security page</a>). Its data protection programme is run by Celonis, a group affiliated with Make, and Make offers a data processing agreement (DPA) with its list of sub-processors (<a href=\"https://www.make.com/privacy-and-gdpr\" rel=\"noopener noreferrer\" target=\"_blank\">GDPR page</a>). Execution logs keep processed data for 30 days by default: filter early, and let only the useful fields cross a scenario.</p>\n<p>One point the EU zone does not settle. According to the <a href=\"https://help.make.com/ai-providers-and-data-zones-in-make\" rel=\"noopener noreferrer\" target=\"_blank\">help page on AI providers and data zones</a>, Maia, Make's assistant, and AI web search go through OpenAI in the United States, and a connection with your own Anthropic key follows the routing of your Anthropic account, with no European guarantee. Before connecting a model to personal data, read Make's help page, then our <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a>.</p>\n<h2 id=\"limites\">Where Make stops</h2>\n<p>Make is an online service: your scenarios and their logs run at its end, in the EU or US zone. n8n can be self-hosted; the criteria are in <a href=\"/ressources/comparatifs/n8n-vs-make\">the n8n vs Make comparison</a>.</p>\n<p>The bill follows the shape of the scenario, not the number of users. A loop over 200 rows runs the modules after it 200 times, according to the operations help. That is why I split a process into short scenarios and filter at the start. Make also admits, on its comparison page, a longer learning curve than Zapier: routers, data structures and error handling take time for a non-technical team.</p>\n<p>Finally, an account with no credits stops everything. Turn on automatic credit purchase, or watch consumption scenario by scenario.</p>\n<h2 id=\"a-eviter\">When not to pick Make</h2>\n<ul>\n<li>Your personal data must stay on your own infrastructure: take self-hosted n8n.</li>\n<li>Your scenarios process large volumes or long loops: compare the credit bill with <a href=\"/ressources/guides/n8n-prix\">n8n pricing</a>.</li>\n<li>Nobody, in-house or at a provider, will monitor the scenarios: a scenario without an owner degrades silently.</li>\n<li>The task is not stable, or comes up only a few times a month: a mail rule or a spreadsheet is enough.</li>\n<li>A mistake cannot be undone (a payment, a message to a customer) and nobody will validate: add a human step before automating.</li>\n</ul>\n<h2 id=\"ce-quon-y-branche\">What Waimia connects to Make</h2>\n<p>Three scenarios are the starting point. An incoming request, by form or email, becomes a CRM record created, assigned and flagged to the right person. A quote left unanswered after the delay you set triggers a prepared follow-up, sent after your approval. A signed deal opens the file, the tasks and the access in your tools, always in the same order.</p>\n<p>Each scenario is built in your own Make organisation, with an error handler on modules that can fail and an alert to the person in charge. We track credits used scenario by scenario, we document, and someone on your team takes over. The Make subscription stays in your name. For calls to Claude inside a scenario, read <a href=\"/blog/make-gestion-erreurs-ia\">Make error handling</a>.</p>\n<p>The engagement starts with a <a href=\"/audit-ia-pme\">free 45-minute audit</a>, which you can <a href=\"/contact?offer=audit-ia-pme&amp;intent=audit\">book here</a>. Then comes the 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT. Details are on the <a href=\"/services/automatisation-make\">Make agency</a> page, and our <a href=\"/formations/make\">Make training</a> makes your team independent on its own scenarios.</p>"
+    }
+  ],
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/ecommerce-commandes-synchronisees-paper.webp",
+    "alt_fr": "Un tapis roulant de colis relie un entrepôt à une camionnette sous un ciel bleu",
+    "alt_en": "A conveyor belt of parcels links a warehouse to a van under a blue sky"
+  }
+}
