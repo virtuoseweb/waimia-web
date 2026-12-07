@@ -242,7 +242,7 @@
       "rows_fr": [
         [
           "Prix d'entrée payant",
-          "Starter, à partir de 7 $ par siège et par mois, 20 $ affichés à côté : le prix dépend de la période de facturation et d'une remise réservée aux nouveaux clients, voir la page tarifs",
+          "Starter, entre 7 $ et 20 $ par siège et par mois selon la période de facturation et une remise réservée aux nouveaux clients, voir la page tarifs",
           "Lite, 14 € par siège et par mois, facturation annuelle",
           "Starter Suite, 25 € par utilisateur et par mois, facturation mensuelle ou annuelle"
         ],
@@ -254,7 +254,7 @@
         ],
         [
           "Scoring des leads",
-          "À partir de Professional (90 $), jusqu'à 5 scores ; jusqu'à 10 en Enterprise",
+          "À partir de Professional, jusqu'à 5 scores ; jusqu'à 10 en Enterprise",
           "Scoring personnalisé à partir de Premium (59 €)",
           "Scoring des opportunités à partir de Core (195 €), d'après la FAQ de la page en anglais"
         ],
@@ -298,7 +298,7 @@
       "rows_en": [
         [
           "Entry price (paid)",
-          "Starter, from $7 per seat per month, with $20 shown next to it: the price depends on the billing period and on a discount for new customers only, see the pricing page",
+          "Starter, between $7 and $20 per seat per month depending on the billing period and a new-customer discount, see the pricing page",
           "Lite, €14 per seat per month, billed annually",
           "Starter Suite, €25 per user per month, billed monthly or annually"
         ],
@@ -310,7 +310,7 @@
         ],
         [
           "Lead scoring",
-          "From Professional ($90), up to 5 scores; up to 10 in Enterprise",
+          "From Professional, up to 5 scores; up to 10 in Enterprise",
           "Custom scoring from Premium (€59)",
           "Opportunity scoring from Core (€195), according to the English page FAQ"
         ],
@@ -413,8 +413,8 @@
               "emphasis": true
             },
             {
-              "text_fr": "À partir de 7 $ (20 $ affichés à côté)",
-              "text_en": "From $7 ($20 shown next to it)",
+              "text_fr": "Entre 7 $ et 20 $ par mois, selon la période de facturation et une remise réservée aux nouveaux clients",
+              "text_en": "Between $7 and $20 a month, depending on the billing period and a new-customer discount",
               "emphasis": false
             },
             {
@@ -432,8 +432,8 @@
               "emphasis": true
             },
             {
-              "text_fr": "À partir de 90 $ (100 $ affichés à côté, selon la période de facturation)",
-              "text_en": "From $90 ($100 shown next to it, depending on the billing period)",
+              "text_fr": "Entre 90 $ et 100 $ par mois, selon la période de facturation",
+              "text_en": "Between $90 and $100 a month, depending on the billing period",
               "emphasis": false
             },
             {
@@ -646,8 +646,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Exemple : cinq commerciaux pendant un an</h2>\n<p><em>Exemple aux prix publics de décembre 2026, hors taxes, un an de facturation annuelle, sans temps de paramétrage. Chaque ligne reste dans sa devise.</em></p>\n<ul>\n<li>Pipedrive Premium, l'offre qui affiche scoring et routage ensemble : 59 € × 5 × 12 mois = 3 540 €.</li>\n<li>Salesforce Pro Suite : 100 € × 5 × 12 mois = 6 000 €. Starter Suite, sans les devis ni les prévisions de Pro Suite : 25 € × 5 × 12 mois = 1 500 €.</li>\n<li>HubSpot Professional, au prix d'appel de 90 $, première année avec la mise en route obligatoire : 90 $ × 5 × 12 mois + 1 500 $ = 6 900 $.</li>\n</ul>\n<p>L'écart ne vient pas seulement du prix du siège. Il vient de la fonction que vous cherchez : si vous n'avez besoin que de noter et d'affecter les leads, demandez-vous si une automatisation placée à côté d'une offre d'entrée ne suffit pas, avant de payer l'offre du dessus pour cinq personnes.</p>\n<h2>Et le CRM sur mesure ?</h2>\n<p>C'est la quatrième option, pas la meilleure par défaut. Un CRM du marché suffit tant que vos ventes suivent le schéma contact, entreprise, affaire. Le sur mesure se défend dans trois cas : votre objet central n'est pas une affaire, le CRM doit vivre dans votre produit, ou beaucoup d'utilisateurs occasionnels rendent le prix par siège absurde. Le calcul sur trois ans, les prix publics et la troisième voie (garder le CRM et construire autour) sont dans le <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">comparatif CRM sur mesure ou CRM du marché</a>.</p>\n<h2>Après le choix : brancher, nettoyer, automatiser</h2>\n<p>Le CRM n'est que la base de données commerciale. Ce qui coûte du temps, c'est la reprise des données : doublons, champs à moitié remplis, étapes de pipeline abandonnées. Notre <a href=\"/services/crm-scoring-routing\">automatisation CRM</a> démarre par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT : audit du CRM, nettoyage, premières règles de notation et d'affectation. Ensuite, nous estimons les heures avec vous, et la régie coûte {{prix.horaire}} € HT de l'heure. La licence du CRM reste à votre charge, auprès de son éditeur. Pour la méthode jour par jour, lisez <a href=\"/blog/cabler-son-crm-en-10-jours\">câbler son CRM en 10 jours</a>.</p>",
-      "html_en": "<h2>Example: five salespeople for a year</h2>\n<p><em>Example at the public prices of December 2026, excluding tax, one year of annual billing, with no setup time. Each line stays in its own currency.</em></p>\n<ul>\n<li>Pipedrive Premium, the plan that lists scoring and routing together: €59 × 5 × 12 months = €3,540.</li>\n<li>Salesforce Pro Suite: €100 × 5 × 12 months = €6,000. Starter Suite, without the quotes and forecasts of Pro Suite: €25 × 5 × 12 months = €1,500.</li>\n<li>HubSpot Professional, at the starting price of $90, first year with the mandatory onboarding: $90 × 5 × 12 months + $1,500 = $6,900.</li>\n</ul>\n<p>The gap does not come only from the seat price. It comes from the function you are after: if you only need to score and assign leads, ask yourself whether an automation placed next to an entry plan is enough, before paying for the plan above for five people.</p>\n<h2>And the custom CRM?</h2>\n<p>It is the fourth option, not the best by default. An off-the-shelf CRM is enough as long as your sales follow the contact, company, deal pattern. Custom is justified in three cases: your central object is not a deal, the CRM must live inside your product, or many occasional users make the per-seat price absurd. The three-year calculation, the public prices and the third way (keep the CRM and build around it) are in the <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">custom CRM or off-the-shelf CRM comparison</a>.</p>\n<h2>After the choice: wire, clean, automate</h2>\n<p>The CRM is only the sales database. What costs time is data migration: duplicates, half-filled fields, abandoned pipeline stages. Our <a href=\"/services/crm-scoring-routing\">CRM automation</a> starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT: CRM audit, cleaning, first scoring and assignment rules. After that, we estimate the hours with you, and time and materials cost €{{prix.horaire}} excl. VAT per hour. The CRM licence stays with you, paid to its vendor. For the day-by-day method, read <a href=\"/blog/cabler-son-crm-en-10-jours\">wire your CRM in 10 days</a>.</p>"
+      "html_fr": "<h2>Exemple : cinq commerciaux pendant un an</h2>\n<p><em>Exemple aux prix publics de décembre 2026, hors taxes, un an de facturation annuelle, sans temps de paramétrage. Chaque ligne reste dans sa devise.</em></p>\n<ul>\n<li>Pipedrive Premium, l'offre qui affiche scoring et routage ensemble : 59 € × 5 × 12 mois = 3 540 €.</li>\n<li>Salesforce Pro Suite : 100 € × 5 × 12 mois = 6 000 €. Starter Suite, sans les devis ni les prévisions de Pro Suite : 25 € × 5 × 12 mois = 1 500 €.</li>\n<li>HubSpot Professional : pas de total ici, car le prix par siège affiché (entre 90 $ et 100 $ par mois) dépend de la période de facturation, que la page tarifs ne permet pas de rattacher à chaque montant. S'y ajoute la première année la mise en route obligatoire de 1 500 $.</li>\n</ul>\n<p>L'écart ne vient pas seulement du prix du siège. Il vient de la fonction que vous cherchez : si vous n'avez besoin que de noter et d'affecter les leads, demandez-vous si une automatisation placée à côté d'une offre d'entrée ne suffit pas, avant de payer l'offre du dessus pour cinq personnes.</p>\n<h2>Et le CRM sur mesure ?</h2>\n<p>C'est la quatrième option, pas la meilleure par défaut. Un CRM du marché suffit tant que vos ventes suivent le schéma contact, entreprise, affaire. Le sur mesure se défend dans trois cas : votre objet central n'est pas une affaire, le CRM doit vivre dans votre produit, ou beaucoup d'utilisateurs occasionnels rendent le prix par siège absurde. Le calcul sur trois ans, les prix publics et la troisième voie (garder le CRM et construire autour) sont dans le <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">comparatif CRM sur mesure ou CRM du marché</a>.</p>\n<h2>Après le choix : brancher, nettoyer, automatiser</h2>\n<p>Le CRM n'est que la base de données commerciale. Ce qui coûte du temps, c'est la reprise des données : doublons, champs à moitié remplis, étapes de pipeline abandonnées. Notre <a href=\"/services/crm-scoring-routing\">automatisation CRM</a> démarre par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT : audit du CRM, nettoyage, premières règles de notation et d'affectation. Ensuite, nous estimons les heures avec vous, et la régie coûte {{prix.horaire}} € HT de l'heure. La licence du CRM reste à votre charge, auprès de son éditeur. Pour la méthode jour par jour, lisez <a href=\"/blog/cabler-son-crm-en-10-jours\">câbler son CRM en 10 jours</a>.</p>",
+      "html_en": "<h2>Example: five salespeople for a year</h2>\n<p><em>Example at the public prices of December 2026, excluding tax, one year of annual billing, with no setup time. Each line stays in its own currency.</em></p>\n<ul>\n<li>Pipedrive Premium, the plan that lists scoring and routing together: €59 × 5 × 12 months = €3,540.</li>\n<li>Salesforce Pro Suite: €100 × 5 × 12 months = €6,000. Starter Suite, without the quotes and forecasts of Pro Suite: €25 × 5 × 12 months = €1,500.</li>\n<li>HubSpot Professional: no total here, because the displayed per-seat price (between $90 and $100 a month) depends on the billing period, and the pricing page does not tie each amount to a period. In the first year, add the mandatory $1,500 onboarding.</li>\n</ul>\n<p>The gap does not come only from the seat price. It comes from the function you are after: if you only need to score and assign leads, ask yourself whether an automation placed next to an entry plan is enough, before paying for the plan above for five people.</p>\n<h2>And the custom CRM?</h2>\n<p>It is the fourth option, not the best by default. An off-the-shelf CRM is enough as long as your sales follow the contact, company, deal pattern. Custom is justified in three cases: your central object is not a deal, the CRM must live inside your product, or many occasional users make the per-seat price absurd. The three-year calculation, the public prices and the third way (keep the CRM and build around it) are in the <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">custom CRM or off-the-shelf CRM comparison</a>.</p>\n<h2>After the choice: wire, clean, automate</h2>\n<p>The CRM is only the sales database. What costs time is data migration: duplicates, half-filled fields, abandoned pipeline stages. Our <a href=\"/services/crm-scoring-routing\">CRM automation</a> starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT: CRM audit, cleaning, first scoring and assignment rules. After that, we estimate the hours with you, and time and materials cost €{{prix.horaire}} excl. VAT per hour. The CRM licence stays with you, paid to its vendor. For the day-by-day method, read <a href=\"/blog/cabler-son-crm-en-10-jours\">wire your CRM in 10 days</a>.</p>"
     },
     {
       "type": "related-cards-band",
