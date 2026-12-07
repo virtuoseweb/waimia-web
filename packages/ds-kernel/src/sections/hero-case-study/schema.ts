@@ -3,6 +3,7 @@
 // z vient d'astro:content (build Astro + pattern codegen). Imports partages reresolus.
 
 import { z } from 'zod';
+import { ctaSchema } from '../_shared/subschemas';
 
 export const schema = z.object({
   type: z.literal('hero-case-study'),
@@ -28,6 +29,9 @@ export const schema = z.object({
       side: z.enum(['left', 'right']).default('right'),
     })
     .optional(),
+  // CTA optionnel sous le titre (bouton dans l'en-tête, au-dessus de la ligne de flottaison).
+  // Absent : rendu inchangé.
+  cta: ctaSchema.optional(),
   specs: z
     .array(
       z.object({

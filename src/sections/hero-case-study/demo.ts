@@ -10,6 +10,12 @@ export const demo: DemoData = {
     eyebrow_en: '§ Case study',
     h1_fr: 'Scale-up SaaS B2B · <i>pipeline réactivé</i> en 10 semaines.',
     h1_en: 'B2B SaaS scale-up · <i>pipeline reactivated</i> in 10 weeks.',
+    cta: {
+      label_fr: "Réserver l'audit gratuit",
+      label_en: 'Book the free audit',
+      href: '/contact?offer=audit-ia-pme&intent=audit',
+      variant: 'primary',
+    },
     illustration: {
       src: '/images/illustrations/ds/super-girl-paper.webp',
       alt_fr: 'Une figure dynamique qui capte et qualifie les leads, illustration éditoriale duotone.',

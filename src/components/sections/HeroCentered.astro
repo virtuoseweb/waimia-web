@@ -333,6 +333,13 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
         <span class="hero-case-study__eyebrow">{isFr ? data.eyebrow_fr : data.eyebrow_en}</span>
         <Kicker class="hero-case-study__num">{`${isFr ? data.num_label_fr ?? 'Cas' : data.num_label_en ?? 'Case'} ${data.case_num}`}</Kicker>
         <h1 class="hero-case-study__h1 reveal-mask-up u-serif-accent" style={h1Gap ? `--hcs-h1-gap: ${h1Gap}` : undefined} transition:name={transitionId ? `hero-h1-${transitionId}` : undefined} set:html={isFr ? data.h1_fr : data.h1_en} />
+        {data.cta && (
+          <div class="hero-case-study__cta">
+            <Button href={data.cta.href} variant={data.cta.variant === 'ghost' ? 'ghost' : 'primary'} size="lg">
+              {isFr ? data.cta.label_fr : data.cta.label_en}
+            </Button>
+          </div>
+        )}
       </div>
     </div>
     {data.specs && data.specs.length > 0 && (
@@ -1029,6 +1036,8 @@ const primaryAttrs = ctaPrimaryExternal ? { target: '_blank', rel: 'noopener nor
     color: var(--ink);
     margin: 0 0 var(--hcs-h1-gap, 0);
   }
+  /* CTA optionnel sous le h1 : l'espace h1→CTA vient de --hcs-h1-gap ; marge basse pour le cas sans gap. */
+  .hero-case-study__cta { margin-top: var(--space-5); }
   .hero-case-study__specs { padding: 0 var(--space-6) var(--space-7); border-bottom: 1px solid var(--hairline); }
   .hero-case-study__specs-grid {
     display: grid;
