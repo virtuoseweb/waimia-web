@@ -201,6 +201,13 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/pages/secteurs/_index.astro"
     ]
   },
+  "commitments-grid": {
+    "count": 2,
+    "pages": [
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier"
+    ]
+  },
   "comparison-duo": {
     "count": 66,
     "pages": [
@@ -273,8 +280,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-table": {
-    "count": 9,
+    "count": 10,
     "pages": [
+      "/lp/logiciel-metier",
       "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
       "/ressources/comparatifs/claude-code-vs-cursor",
       "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
@@ -287,8 +295,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "cost-already-paid": {
-    "count": 3,
+    "count": 5,
     "pages": [
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/services/agent-support-client",
       "/services/applications-internes",
       "/services/automatisations"
@@ -1206,7 +1216,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 186,
+    "count": 188,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1231,6 +1241,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/implantations/paris",
       "/implantations/strasbourg",
       "/implantations/toulouse",
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
@@ -1397,9 +1409,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "feature-grid": {
-    "count": 15,
+    "count": 16,
     "pages": [
       "/lp/hub",
+      "/lp/implementation-ia",
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
       "/services/automatisation-reseaux-sociaux",
@@ -1454,7 +1467,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 185,
+    "count": 187,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1480,6 +1493,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/implantations/strasbourg",
       "/implantations/toulouse",
       "/lp/hub",
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
@@ -1764,7 +1779,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 143,
+    "count": 145,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1788,6 +1803,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/implantations/paris",
       "/implantations/strasbourg",
       "/implantations/toulouse",
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
       "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
       "/ressources/comparatifs/claude-code-vs-cursor",
@@ -1943,6 +1960,13 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/services/sequences-de-suivi/relance-devis.json"
     ]
   },
+  "icon-trio": {
+    "count": 2,
+    "pages": [
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier"
+    ]
+  },
   "key-metric-grid": {
     "count": 33,
     "pages": [
@@ -2095,8 +2119,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "method-timeline": {
-    "count": 2,
+    "count": 4,
     "pages": [
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/services/template-service-ref",
       "src/pages/cas-clients/[...slug].astro"
     ]
@@ -2127,6 +2153,13 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/pages/technologies.astro"
     ]
   },
+  "objection-handler": {
+    "count": 2,
+    "pages": [
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier"
+    ]
+  },
   "offer-rail": {
     "count": 1,
     "pages": [
@@ -2141,8 +2174,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "pain-points": {
-    "count": 5,
+    "count": 7,
     "pages": [
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "src/content/solutions/agent-marketing-commercial.mdx",
       "src/content/solutions/content-marketing-ia.mdx",
       "src/content/solutions/contenu-seo-geo-ia.mdx",
@@ -2180,8 +2215,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "pricing-cards": {
-    "count": 65,
+    "count": 67,
     "pages": [
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",

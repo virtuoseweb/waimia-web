@@ -4430,6 +4430,136 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/lp/implementation-ia",
+    "title": "Implémentation IA en entreprise : le parcours et les prix",
+    "group": "landing",
+    "collection": "lp",
+    "file": "lp/implementation-ia.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Implémentation IA en entreprise : de l'audit gratuit à un système qui tourne",
+        "background": "paper"
+      },
+      {
+        "type": "pain-points",
+        "label": "Vous vous reconnaissez ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "L'implémentation de l'IA vous paraît floue et chère ? Additionnez d'abord ce que vous payez déjà.",
+        "background": "ink"
+      },
+      {
+        "type": "icon-trio",
+        "label": "Une IA qui travaille, pas une démo",
+        "background": "paper"
+      },
+      {
+        "type": "objection-handler",
+        "label": "Ce que vous nous demandez avant de vous engager",
+        "background": "paper-2"
+      },
+      {
+        "type": "feature-grid",
+        "label": "Sept modules, à combiner selon votre chantier",
+        "background": "paper"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Un parcours, deux prix",
+        "background": "paper-2"
+      },
+      {
+        "type": "method-timeline",
+        "label": "Quatre étapes, chacune décidée séparément",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Avant de réserver l'audit",
+        "background": "paper"
+      },
+      {
+        "type": "commitments-grid",
+        "label": "Ce que vous gardez, quoi qu'il arrive",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Quelle tâche votre équipe refait-elle chaque semaine ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/lp/logiciel-metier",
+    "title": "Logiciel métier sur mesure : votre process, pas un éditeur",
+    "group": "landing",
+    "collection": "lp",
+    "file": "lp/logiciel-metier.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Logiciel métier sur mesure : votre process, pas celui d'un éditeur",
+        "background": "paper"
+      },
+      {
+        "type": "pain-points",
+        "label": "Vous vous reconnaissez ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "Un logiciel métier sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
+        "type": "icon-trio",
+        "label": "Un seul outil, celui de votre métier",
+        "background": "paper"
+      },
+      {
+        "type": "objection-handler",
+        "label": "Le sur-mesure, ça vous paraît long et cher ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Trois façons de commencer, un seul taux horaire",
+        "background": "paper"
+      },
+      {
+        "type": "method-timeline",
+        "label": "De l'audit à la remise du code, étape par étape",
+        "background": "paper-2"
+      },
+      {
+        "type": "comparison-table",
+        "label": "Acheter un outil ou faire construire le vôtre",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Ce que vous demandez avant de signer",
+        "background": "paper"
+      },
+      {
+        "type": "commitments-grid",
+        "label": "Ce que vous gardez, quoi qu'il arrive",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Quel fichier fait tourner votre métier ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/lp/site-web-intelligent",
     "title": "Site web intelligent pour PME · un site qui fait avancer la vente",
     "group": "landing",
@@ -15756,6 +15886,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
     "label_fr": "Landing (/lp)",
     "routes": [
       "/lp/hub",
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
