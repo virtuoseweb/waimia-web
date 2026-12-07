@@ -73,7 +73,7 @@ const LINKS_PER_TOPIC = 3;
  * (src/data/taxonomies.ts), sauf `claude` dont le pilier est un guide : la page de service
  * est alors l'intégration Claude. Une page absente ou noindex est ignorée (filtre `live`).
  */
-const MONEY_PAGE: Record<Topic, string> = Object.fromEntries(
+export const MONEY_PAGE: Record<Topic, string> = Object.fromEntries(
   Object.entries(SILOS).map(([silo, def]) => [silo, silo === 'claude' ? '/services/integration-claude' : def.pillar]),
 ) as Record<Topic, string>;
 /** Natures de page qui portent le lien vers la page de service de leur silo. */
@@ -931,7 +931,7 @@ export function meshForRessource(ressource: RessourceMeshInput = {}, lang: Lang 
  * et comparatifs qui ne lient pas déjà leur page de service (`injectTunnel`).
  * Voix : docs/directives/04-voix-redactionnelle.md.
  */
-const TUNNEL_SERVICE_CALL: Record<Topic, { fr: string; label_fr: string; en: string; label_en: string }> = {
+export const TUNNEL_SERVICE_CALL: Record<Topic, { fr: string; label_fr: string; en: string; label_en: string }> = {
   automatisation: {
     fr: "Choisir la tâche ne suffit pas, il faut qu'elle tourne sans que personne la surveille. C'est ce que nous construisons, sur vos outils et avec vos accès.",
     label_fr: "Voir l'automatisation des processus",

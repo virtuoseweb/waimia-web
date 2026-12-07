@@ -59,6 +59,9 @@ const baseFields = {
   // du silo. Texte seul, sans prix ni chiffre.
   callPromise_fr: z.string().min(10).max(110).optional(),
   callPromise_en: z.string().min(10).max(110).optional(),
+  // Intention de lecture : choisit le CTA du milieu et de fin des billets (src/lib/cta-intent.ts).
+  // Absent : défaut calculé par collection, silo et slug. Liste tenue en parallèle de CTA_INTENTS.
+  cta_intent: z.enum(['formation', 'prestataire', 'outil', 'comprendre', 'projet-dev', 'n8n']).optional(),
   seo: seoBlock,
   faq_fr: faqArray,
   faq_en: faqArray,

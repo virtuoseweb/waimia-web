@@ -12,6 +12,7 @@
 // et laisse 100 % du body en slot pour le HTML rich text (h2, h3, p, blockquote, code).
 
 import { quickCallCta } from '../../lib/quick-call';
+import { CTA_ROW_KIND_LABEL, type CtaPlan } from '../../lib/cta-intent';
 import { AUDIT_BOOKING_HREF, AUDIT_BOOKING_LABEL, AUDIT_CTA_TEXT, auditCtaBand } from '../../data/conversion';
 import Base from '../../layouts/Base.astro';
 import Bi from '../ui/atoms/Bi.astro';
@@ -117,6 +118,8 @@ interface Props {
   quickCall?: boolean;
   /** Promesse propre à la page (`callPromise_fr` / `_en`), remplace celle du silo. */
   callPromise?: { fr?: string; en?: string };
+  /** Billet : CTA du milieu (service et ressource liés) et de fin selon l'intention (src/lib/cta-intent.ts). Absent : audit au milieu et en fin, rendu historique. */
+  ctaPlan?: CtaPlan;
   variant?: 'essay' | 'tool';
 }
 const {
@@ -155,6 +158,7 @@ const {
   midCta = false,
   quickCall = false,
   callPromise,
+  ctaPlan,
 } = Astro.props as Props;
 const isTool = variant === 'tool';
 
@@ -176,7 +180,8 @@ const bodyIntroHtml = introEnd > 0 ? localizedBodyHtml.slice(0, introEnd) : loca
 const bodyRestHtml = introEnd > 0 ? localizedBodyHtml.slice(introEnd) : '';
 // Préréglage boîte `cta-inline` du composant catalogué cta-band (in-flow, colonne de lecture).
 // Accroche `top`, distincte de la bande finale (siloCtaText).
-const midCtaData = introEnd > 0
+const midRows = ctaPlan?.rows ?? [];
+const midCtaData = introEnd > 0 && !ctaPlan
   ? ({ ...auditCtaBand({ promise: 'top' }), type: 'cta-inline' } satisfies SectionByType<'cta-inline'>)
   : null;
 const localizedHeadings = filterHeadingsForHtml(headings, localizedBodyHtml);
@@ -211,12 +216,12 @@ const absoluteImage = image
 const articleSection = category ?? kicker.replace(/^§\s*/, '').split('·')[0]?.trim();
 const ctaData = {
   type: 'cta-band',
-  text_fr: siloCtaText(silo, 'fr'),
-  text_en: siloCtaText(silo, 'en'),
+  text_fr: ctaPlan?.end.text_fr ?? siloCtaText(silo, 'fr'),
+  text_en: ctaPlan?.end.text_en ?? siloCtaText(silo, 'en'),
   cta: {
-    label_fr: `${AUDIT_BOOKING_LABEL.fr} →`,
-    label_en: `${AUDIT_BOOKING_LABEL.en} →`,
-    href: AUDIT_BOOKING_HREF,
+    label_fr: ctaPlan?.end.label_fr ?? `${AUDIT_BOOKING_LABEL.fr} →`,
+    label_en: ctaPlan?.end.label_en ?? `${AUDIT_BOOKING_LABEL.en} →`,
+    href: ctaPlan?.end.href ?? AUDIT_BOOKING_HREF,
     variant: 'primary',
   },
   background: 'paper-2',
@@ -278,6 +283,18 @@ const articleLd = buildArticle({
             <div class="essay-mid-cta">
               <CtaBandSection data={midCtaData} lang={lang} />
             </div>
+          )}
+          {introEnd > 0 && midRows.length > 0 && (
+            <aside class="essay-mid-cta essay-mid-box" data-cta-intent={ctaPlan?.intent} data-cta-slot="mid">
+              <div class="essay-mid-list">
+                {midRows.map((row) => (
+                  <div class="essay-mid-row">
+                    <span class="essay-mid-kind">{CTA_ROW_KIND_LABEL[row.kind][lang === 'en' ? 'en' : 'fr']}</span>
+                    <a href={row.href} class="essay-cta-link">{lang === 'en' ? row.label_en : row.label_fr} →</a>
+                  </div>
+                ))}
+              </div>
+            </aside>
           )}
           {bodyRestHtml && <Fragment set:html={bodyRestHtml} />}
           {leadSection?.type === 'lead-capture-band' && <LeadCaptureBand data={leadSection} lang={lang} />}
@@ -367,7 +384,9 @@ const articleLd = buildArticle({
     />
   )}
 
-  <CtaBandSection data={ctaData} lang={lang} />
+  <div data-cta-intent={ctaPlan?.intent} data-cta-slot={ctaPlan ? 'end' : undefined}>
+    <CtaBandSection data={ctaData} lang={lang} />
+  </div>
 </Base>
 
 <script>
@@ -495,6 +514,22 @@ const articleLd = buildArticle({
    exclues par :not(.essay-mid-cta *)) ; la boîte suit la colonne de lecture. */
 .essay-mid-cta { margin: var(--space-6) 0 var(--space-7); }
 .essay-mid-cta :global(.wrap-wide) { padding-inline: 0; max-width: none; }
+/* Encadré « service lié et ressource liée » : même boîte que cta-inline (filet, fond paper-2). */
+.essay-mid-box {
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--hairline);
+  background: var(--paper-2);
+}
+.essay-mid-list { display: flex; flex-direction: column; gap: var(--space-3); }
+.essay-mid-row { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
+.essay-mid-kind {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  letter-spacing: var(--tracking-mono-tight);
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.essay-mid-box .essay-cta-link { overflow-wrap: anywhere; }
 
 .essay-prose :global(blockquote) {
   border-left: 2px solid var(--ink-2);
