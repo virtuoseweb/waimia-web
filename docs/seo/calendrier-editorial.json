@@ -76,10 +76,10 @@
         "docs/seo/data/<semaine>/gsc-performance.json (requêtes réelles de la page)"
       ],
       "semainePrevue": "2026-W43",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 100,
       "mesureAttendue": "Requête « roi ia » : 8 impressions et position 5,8 ; page : 11 impressions et position 12,2 sur 28 jours à la collecte du 4 octobre 2026. Attendu : plus de 30 impressions sur la page. À juger deux collectes après la mise en production.",
-      "resultat": "Révisé le 16 octobre 2026 (vague 11). Effet à lire dans gsc-performance.json quatre semaines après. réponse directe sur la formule du ROI au-dessus de l'outil, FAQ servie en accordéon avec FAQPage.",
+      "resultat": "gagné : 7 puis 59 impressions sur 28 jours, position 37,3 puis 19,0, 0 clic (collecte du 7 décembre 2026, 28 jours au 4 décembre contre les 28 précédents). Indexée.",
       "origine": "docs/seo/data/latest.json (collecte du 4 octobre 2026), performance.topQueries et topPages."
     },
     {
@@ -2016,10 +2016,10 @@
         "https://www.claudin.tech/blog/claude-cowork-navigateur-integre-securite (lu le 26 octobre 2026)"
       ],
       "semainePrevue": "2026-W44",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 139,
       "mesureAttendue": "/blog/claude-extension-chrome, requête « claude extension chrome » : page absente du sitemap au 25 octobre 2026. Attendu : page indexée et premières impressions sur la requête, classées sur le billet et non sur le guide, deux collectes après la mise en production (à juger à partir de 2026-W47).",
-      "resultat": null,
+      "resultat": "gagné : 0 puis 484 impressions sur 28 jours, position 7,9, 1 clic, CTR 0,21 % (collecte du 7 décembre 2026). Indexée. Page fusionnée le 7 décembre 2026 dans /ressources/guides/claude-in-chrome-entreprise (301, lot F-fusions) : le CTR se suit désormais sur le guide.",
       "origine": "Satellite planifié le 16 octobre 2026 (règle guides piliers et satellites de Simon) ; volume non mesuré (la requête parente « claude extension » : 1 000, KD 27)."
     },
     {
@@ -2357,10 +2357,10 @@
         "https://github.com/openclaw/openclaw/issues/7827"
       ],
       "semainePrevue": "2026-W43",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 135,
       "mesureAttendue": "Page inconnue de Google à la mise en ligne : à lire à la collecte 2026-W44.",
-      "resultat": null,
+      "resultat": "gagné : 8 puis 37 impressions sur 28 jours, position 17,5 puis 11,1, 1 clic (collecte du 7 décembre 2026). Indexée.",
       "origine": "Décision de Simon du 24 octobre 2026 (création assumée sur le thème agents IA toujours actifs et moteurs ouverts ; remplace « renforcer sans créer » de docs/audits/2026-10-13-strategie-seo-geo.md pour ce thème). Sous-service lié depuis la page parente et le méga-menu."
     },
     {
@@ -2469,10 +2469,10 @@
         "https://openai.com/index/introducing-dots/"
       ],
       "semainePrevue": "2026-W43",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 135,
       "mesureAttendue": "Page inconnue de Google à la mise en ligne (jamais inspectée) : à lire à la collecte 2026-W44 (indexée oui ou non, impressions sur la requête cible) puis à celle d'après ; clics transmis aux pages de service et à l'audit gratuit.",
-      "resultat": null,
+      "resultat": "gagné : 8 puis 36 impressions sur 28 jours, position 7,5 puis 6,4, 0 clic (collecte du 7 décembre 2026). Indexée.",
       "origine": "Décision de Simon du 24 octobre 2026 (création assumée sur le thème agents IA toujours actifs et moteurs ouverts ; remplace « renforcer sans créer » de docs/audits/2026-10-13-strategie-seo-geo.md pour ce thème). Satellite du guide ChatGPT dots."
     },
     {
@@ -2488,10 +2488,10 @@
         "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
       ],
       "semainePrevue": "2026-W43",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 135,
       "mesureAttendue": "Page inconnue de Google à la mise en ligne (jamais inspectée) : à lire à la collecte 2026-W44 (indexée oui ou non, impressions sur la requête cible) puis à celle d'après ; clics transmis aux pages de service et à l'audit gratuit.",
-      "resultat": null,
+      "resultat": "gagné : 11 puis 35 impressions sur 28 jours, position 7,9 puis 8,3, 0 clic (collecte du 7 décembre 2026). Indexée.",
       "origine": "Décision de Simon du 24 octobre 2026 (création assumée sur le thème agents IA toujours actifs et moteurs ouverts ; remplace « renforcer sans créer » de docs/audits/2026-10-13-strategie-seo-geo.md pour ce thème). Satellite du guide ChatGPT dots ; à réviser après la fin du premier mois (conditions d'usage à publier par OpenAI)."
     },
     {
@@ -3037,10 +3037,10 @@
         "Page Bpifrance de l'Accélérateur IA (conseil.bpifrance.fr), à lire"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
+      "statut": "abandonné",
       "pr": null,
       "mesureAttendue": "/ressources/guides/aides-financement-projet-ia, requête « diagnostic data ia bpifrance » : position et impressions à relever dans la collecte suivant la révision. À juger deux collectes après la mise en production.",
-      "resultat": null,
+      "resultat": "Abandonnée le 7 décembre 2026 après quatre reports : la page officielle Osez l'IA (relue le 23 novembre 2026) donne les chiffres déjà présents dans /ressources/guides/aides-financement-projet-ia ; le reste de l'angle ne repose que sur des sources secondaires (Infogreffe) ; aucune impression mesurée sur « diagnostic data ia bpifrance ». À rouvrir si Bpifrance ou entreprises.gouv.fr publient un changement.",
       "origine": "Recherche en ligne du 28 octobre 2026 pour /blog/ia-pme-industrielle : la fiche Infogreffe de l'Accélérateur IA & Industrie sort dans les premiers résultats de « intelligence artificielle pour les PME industrielles guide », et la page officielle Osez l'IA (mise à jour le 28 septembre 2026) liste le Diagnostic Data IA à 10 000 € HT pris en charge à 40 %. Aucune page de waimia.com ne porte le sujet. Volume non mesuré : à demander à Simon dans Semrush."
     },
     {
@@ -3170,9 +3170,9 @@
       "type": "article",
       "intention": "Comprendre une règle récente et décider quoi faire lundi.",
       "semainePrevue": "2026-W46",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 165,
-      "resultat": null,
+      "resultat": "gagné : 0 puis 30 impressions sur 28 jours, position 6,4, 0 clic (collecte du 7 décembre 2026). Indexée.",
       "id": "idee-ai-act-article-50-images-publicitaires",
       "titreProvisoire": "Images publicitaires générées par IA : quand faut-il les signaler (AI Act, article 50)",
       "requeteCible": "image publicitaire ia obligation de signaler",
@@ -4130,10 +4130,10 @@
         "Premiers résultats de « agence ia montpellier »"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/153293fd7b40b315095c12fdfcd470e043cce835",
       "mesureAttendue": "/implantations/montpellier, requête « agence ia montpellier » : position 15,3 et 91 impressions sur 28 jours à la collecte du 23 novembre 2026. Attendu : position sous 10. À juger à partir de 2026-W51.",
-      "resultat": null,
+      "resultat": "stable : 231 puis 210 impressions sur 28 jours (-9 %), position 34,2 puis 26,1, 2 clics (collecte du 7 décembre 2026). Indexée.",
       "origine": "docs/seo/data/latest.json, collecte du 15 novembre 2026, performance.strikingDistance (deuxième ligne)."
     },
     {
@@ -4733,7 +4733,7 @@
         "src/content/blog/agents-ia-toujours-actifs-pme.json et /ressources/comparatifs/claude-duet-vs-chatgpt-dots (pages existantes à relier)"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
       "mesureAttendue": "Page indexée à la collecte suivante ; impressions sur « nod n8n » et « n8n nod » ; clics vers /services/automatisation-n8n et /blog/n8n-c-est-quoi.",
       "resultat": null,
@@ -4924,6 +4924,64 @@
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 6 décembre 2026 pour /blog/make-gestion-erreurs-ia : les pages lues (aedigitalagency.com, getbatch.fr, flowpaja.com) traitent Make seul ; le site couvre n8n (/blog/workflow-erreur-n8n-ia) et Make, pas Zapier, alors que Zapier publie dans les flux suivis (Zapier Blog, 4 décembre 2026)."
+    },
+    {
+      "id": "w50-revision-hub-claude-max-ultra-en",
+      "type": "révision",
+      "titreProvisoire": "Révision : offres Max et Ultra dans la version anglaise du hub Claude",
+      "requeteCible": "claude pricing",
+      "intention": "Connaître les offres et prix de Claude.",
+      "urlCible": "/ressources/guides/claude-fonctionnalites-pme",
+      "angle": "Relevé mensuel des prix (runbook 13, point 6) : prix en dollars identiques à claude.com/pricing ; la version anglaise décrivait encore Max « 5 or 20 times » et cinq offres, sans Ultra. Corrigé dans trois passages (deux FAQ et une section).",
+      "sourcesALire": [
+        "https://claude.com/pricing (lu le 7 décembre 2026)",
+        "https://claude.com/pricing/team (lu le 7 décembre 2026)",
+        "https://platform.claude.com/docs/en/about-claude/pricing (lu le 7 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Aucune mesure de position attendue (correction de fait). Contrôle : aucune occurrence de « 5 or 20 times » servie sur la page en production.",
+      "resultat": null,
+      "origine": "Relevé mensuel des prix de Claude du 7 décembre 2026 (runbook 13, point 6)."
+    },
+    {
+      "id": "idee-anthropic-academy-cours-gratuits",
+      "type": "article",
+      "titreProvisoire": "Anthropic Academy : les cours gratuits sur Claude, et lesquels donner à une équipe de PME",
+      "requeteCible": "anthropic academy",
+      "intention": "Savoir ce que couvrent les cours gratuits d'Anthropic et s'ils suffisent à former une équipe.",
+      "urlCible": "/blog/anthropic-academy-cours-claude",
+      "angle": "Hypothèse à vérifier par la SERP : trier les cours par rôle (dirigeant, utilisateur, développeur), dire ce qu'ils ne couvrent pas (charte, données, cas métier) et quand une formation encadrée devient utile, sans promettre d'offre nouvelle (formations via Akigora).",
+      "sourcesALire": [
+        "https://tensoria.fr/blog/anthropic-academy-cours-claude-gratuits (concurrent, nouvelle page de la collecte du 7 décembre 2026)",
+        "Catalogue officiel d'Anthropic Academy, à lire"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "competitors.rows[].newUrls de la collecte du 7 décembre 2026 : tensoria.fr publie « Anthropic Academy : les cours gratuits sur Claude » et « Quelle formation Claude choisir » ; requête suivie « formation claude ia » en position 28."
+    },
+    {
+      "id": "w51-revision-ai-act-pme-utilisatrice",
+      "type": "révision",
+      "titreProvisoire": "Révision : AI Act pour une PME utilisatrice d'IA",
+      "requeteCible": "ai act pme",
+      "intention": "Savoir ce que l'AI Act impose à une PME qui utilise des outils d'IA.",
+      "urlCible": "/blog/ai-act-pme-utilisatrice-ia",
+      "angle": "Règle 4.1-1 : position 16,3 sur « ai act pme ». À vérifier par la SERP : dates du règlement omnibus IA 2026/1744 (haut risque Annexe III au 2 décembre 2027) et obligations de formation, relues à la source primaire.",
+      "sourcesALire": [
+        "https://digital-strategy.ec.europa.eu/fr/news/ai-omnibus-enters-force",
+        "Premiers résultats de « ai act pme »"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "/blog/ai-act-pme-utilisatrice-ia, requête « ai act pme » : position 16,3 et 48 impressions sur 28 jours au 7 décembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "performance.strikingDistance de la collecte du 7 décembre 2026 : « ai act pme », position 16,3, 48 impressions (première ligne)."
     }
   ]
 }

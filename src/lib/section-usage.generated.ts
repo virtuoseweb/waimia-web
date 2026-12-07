@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 67,
+    "count": 70,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -34,6 +34,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/cas-usages/standardiser-processus",
       "/cas-usages/support-sav",
       "/ressources/comparatifs/claude-platform-vs-openai-platform",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/agent-ia-definition",
       "/ressources/guides/agent-sav-architecture",
@@ -52,6 +53,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -82,6 +84,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
@@ -384,8 +387,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "data-table": {
-    "count": 4,
+    "count": 5,
     "pages": [
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/diagnostics/claude-pme",
       "/ressources/diagnostics/referent-ia",
       "/ressources/diagnostics/site-web-intelligent",
@@ -393,7 +397,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "decision-list": {
-    "count": 94,
+    "count": 95,
     "pages": [
       "/demonstrations/avant-apres",
       "/demonstrations/site-web-intelligent",
@@ -406,6 +410,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
       "/ressources/comparatifs/site-web-intelligent-vs-wordpress",
@@ -634,7 +639,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 110,
+    "count": 113,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -663,6 +668,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -692,6 +698,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -723,6 +730,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -749,7 +757,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-callout": {
-    "count": 28,
+    "count": 29,
     "pages": [
       "/conformite-ia",
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
@@ -758,6 +766,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/guides/audit-geo-pme",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -792,7 +801,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 494,
+    "count": 502,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -821,6 +830,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -845,6 +855,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -876,6 +887,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -950,7 +962,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 171,
+    "count": 174,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -963,6 +975,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -987,6 +1000,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -1018,6 +1032,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -1126,7 +1141,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 173,
+    "count": 176,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1166,6 +1181,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -1195,6 +1211,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -1226,6 +1243,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -1361,7 +1379,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 172,
+    "count": 175,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1402,6 +1420,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -1431,6 +1450,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -1462,6 +1482,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -1658,7 +1679,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 130,
+    "count": 133,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1693,6 +1714,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -1721,6 +1743,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -1752,6 +1775,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -1825,7 +1849,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "key-metric-grid": {
-    "count": 32,
+    "count": 33,
     "pages": [
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/aides-financement-projet-ia",
@@ -1855,6 +1879,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -1868,7 +1893,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "lead-capture-band": {
-    "count": 53,
+    "count": 55,
     "pages": [
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
       "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
@@ -1886,6 +1911,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -1906,6 +1932,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mistral-ai",
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
@@ -2138,7 +2165,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 75,
+    "count": 77,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2173,6 +2200,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
       "/ressources/guides/claude-gratuit",
@@ -2194,6 +2222,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mistral-ai",
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -2304,7 +2333,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "related-cards-band": {
-    "count": 124,
+    "count": 127,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -2339,6 +2368,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -2366,6 +2396,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -2395,6 +2426,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
@@ -2542,7 +2574,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "tech-when-dual": {
-    "count": 65,
+    "count": 67,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -2574,6 +2606,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-for-small-business",
       "/ressources/guides/claude-gratuit",
       "/ressources/guides/claude-in-chrome-entreprise",
@@ -2593,6 +2626,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",

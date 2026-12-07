@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-07",
+  "instrument": "Claude Code (sous-agent), WebFetch + Exa web_fetch sans connexion ni navigateur, relevé du 2026-12-07 ; aucun rendu SERP Google exploitable, aucune réponse Perplexity/ChatGPT lue",
+  "queries": [
+    {
+      "query": "ai act pme",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "WebFetch google.com/search : refusé (robots_disallowed), rien récupéré ; Exa web_fetch : CRAWL_LIVECRAWL_TIMEOUT. SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "WebFetch perplexity.ai/search : refusé (robots_disallowed) ; Exa web_fetch : CRAWL_EMPTY_CONTENT. Aucune réponse lue.",
+        "chatgpt": "Exa web_fetch chatgpt.com/?q=ai+act+pme : coquille de page « Log in to get answers based on saved chats… », aucune réponse rendue (connexion requise)."
+      }
+    },
+    {
+      "query": "agence spécialisée en automatisation make à toulouse",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "Exa web_fetch google.com/search : CRAWL_LIVECRAWL_TIMEOUT, rien récupéré (WebFetch refusé par robots_disallowed sur google.com/search). SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "Non tenté pour cette requête après échec sur « ai act pme » (WebFetch : robots_disallowed ; Exa : CRAWL_EMPTY_CONTENT). Aucune réponse lue.",
+        "chatgpt": "Non tenté individuellement : l'essai sur « ai act pme » a rendu une coquille demandant la connexion, sans réponse (connexion requise)."
+      }
+    },
+    {
+      "query": "outil métier",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "Exa web_fetch google.com/search : CRAWL_HTTP_429 (limitation de débit/anti-robot de Google), rien récupéré. SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "Non tenté pour cette requête après échec sur « ai act pme » (WebFetch : robots_disallowed ; Exa : CRAWL_EMPTY_CONTENT). Aucune réponse lue.",
+        "chatgpt": "Non tenté individuellement : l'essai sur « ai act pme » a rendu une coquille demandant la connexion, sans réponse (connexion requise)."
+      }
+    },
+    {
+      "query": "assistant ia pour base de connaissance entreprise",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "Exa web_fetch google.com/search : CRAWL_HTTP_429 (limitation de débit/anti-robot de Google), rien récupéré. SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "Non tenté pour cette requête après échec sur « ai act pme » (WebFetch : robots_disallowed ; Exa : CRAWL_EMPTY_CONTENT). Aucune réponse lue.",
+        "chatgpt": "Non tenté individuellement : l'essai sur « ai act pme » a rendu une coquille demandant la connexion, sans réponse (connexion requise)."
+      }
+    },
+    {
+      "query": "sprinkable",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "Exa web_fetch google.com/search : page de redirection « Cliquez ici si, d'ici quelques secondes, vous n'avez pas été redirigé », sans résultat ni bloc AI Overview. SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "Non tenté pour cette requête après échec sur « ai act pme » (WebFetch : robots_disallowed ; Exa : CRAWL_EMPTY_CONTENT). Aucune réponse lue.",
+        "chatgpt": "Non tenté individuellement : l'essai sur « ai act pme » a rendu une coquille demandant la connexion, sans réponse (connexion requise)."
+      }
+    },
+    {
+      "query": "roi ia",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "Exa web_fetch google.com/search : page de redirection « Cliquez ici si, d'ici quelques secondes, vous n'avez pas été redirigé », sans résultat ni bloc AI Overview. SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "Non tenté pour cette requête après échec sur « ai act pme » (WebFetch : robots_disallowed ; Exa : CRAWL_EMPTY_CONTENT). Aucune réponse lue.",
+        "chatgpt": "Non tenté individuellement : l'essai sur « ai act pme » a rendu une coquille demandant la connexion, sans réponse (connexion requise)."
+      }
+    },
+    {
+      "query": "claude skills",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "Exa web_fetch google.com/search : page de redirection « Cliquez ici si, d'ici quelques secondes, vous n'avez pas été redirigé », sans résultat ni bloc AI Overview. SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "Non tenté pour cette requête après échec sur « ai act pme » (WebFetch : robots_disallowed ; Exa : CRAWL_EMPTY_CONTENT). Aucune réponse lue.",
+        "chatgpt": "Non tenté individuellement : l'essai sur « ai act pme » a rendu une coquille demandant la connexion, sans réponse (connexion requise)."
+      }
+    },
+    {
+      "query": "agence geo",
+      "date": "2026-12-07",
+      "googleAiOverview": null,
+      "waimiaCite": null,
+      "urlCitee": null,
+      "concurrentsCites": [],
+      "perplexity": null,
+      "chatgpt": null,
+      "abstention": {
+        "google": "Exa web_fetch google.com/search : page de redirection « Cliquez ici si, d'ici quelques secondes, vous n'avez pas été redirigé », sans résultat ni bloc AI Overview. SERP non rendue comme un navigateur, rien n'en est déduit.",
+        "perplexity": "Non tenté pour cette requête après échec sur « ai act pme » (WebFetch : robots_disallowed ; Exa : CRAWL_EMPTY_CONTENT). Aucune réponse lue.",
+        "chatgpt": "Non tenté individuellement : l'essai sur « ai act pme » a rendu une coquille demandant la connexion, sans réponse (connexion requise)."
+      }
+    }
+  ]
+}

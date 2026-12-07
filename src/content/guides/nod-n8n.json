@@ -1,0 +1,611 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Nod de n8n : l'agent personnel, ce qu'une PME peut lui confier",
+  "title_en": "Nod by n8n: the personal agent, and what an SMB can hand it",
+  "seoTitle_fr": "Nod n8n : agent personnel, prix, données et limites",
+  "seoTitle_en": "Nod by n8n: personal agent, cost, data and limits",
+  "description_fr": "Nod, l'agent personnel de n8n : ce qu'il fait, son coût, où vont vos données, le lien avec vos workflows n8n et ce qu'une PME peut lui confier.",
+  "description_en": "Nod, n8n's personal agent: what it does, what it costs, where your data goes, how it links to your n8n workflows and what an SMB can hand it.",
+  "slug": "nod-n8n",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07",
+  "category": "automatisation",
+  "tags": [
+    "nod",
+    "n8n",
+    "agents-ia",
+    "agent-personnel",
+    "open-source",
+    "rgpd",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "n8n, blog, « Meet Nod: a standalone personal agent from n8n Labs that runs on your computer » (10 novembre 2026), lu le 7 décembre 2026",
+      "url": "https://blog.n8n.io/meet-nod",
+      "type": "enterprise",
+      "publishedAt": "2026-11-10"
+    },
+    {
+      "name": "n8n, dépôt GitHub n8n-io/nod (README : plateformes, modèles, mesures publiées, FAQ), lu le 7 décembre 2026",
+      "url": "https://github.com/n8n-io/nod",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, accueil, lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Build with n8n », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/use/n8n/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « MCP servers, APIs and CLIs » (connexion d'une instance n8n), lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/connect/mcp-api-cli/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Your data and privacy », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/trust/privacy/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Approvals and the trust check », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/trust/approvals/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Trust and Vault », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/trust/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Security model and limits », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/trust/security-model/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Models », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/connect/models/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Schedules and background work », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/use/schedules/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « Telegram and WhatsApp », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/use/channels/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nod, documentation, « How Nod compares », lu le 7 décembre 2026",
+      "url": "https://nod.n8n.io/docs/trust/compare/",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Qu'est-ce que Nod, de n8n ?",
+      "a": "Nod est un agent personnel open source publié par n8n Labs le 10 novembre 2026, en préversion de recherche. Il s'installe sur un Mac, un PC Windows ou un serveur, dispose de son propre navigateur et d'un espace de travail isolé, et accomplit des tâches dans vos applications et sur des sites web en demandant votre accord avant toute action que votre demande ne couvre pas. Il est gratuit (licence Apache 2.0) ; vous payez le fournisseur du modèle d'IA."
+    },
+    {
+      "q": "Faut-il un compte n8n pour utiliser Nod ?",
+      "a": "Non. Selon n8n, Nod est une application distincte de n8n et de son assistant IA, utilisable sans compte n8n. Si vous avez une instance n8n, vous pouvez la connecter : Nod sait alors construire, tester et modifier des workflows n8n, qu'il laisse en brouillon jusqu'à ce que vous demandiez de les publier."
+    },
+    {
+      "q": "Combien coûte Nod ?",
+      "a": "L'application est gratuite. Vous payez le modèle d'IA que vous branchez : une clé d'API (OpenAI, Anthropic, Gemini, Mistral et une vingtaine d'autres) ou une connexion avec un abonnement ChatGPT Plus ou Pro. Avec une clé d'API, Nod affiche le coût de chaque tâche, accepte un plafond mensuel et vous consulte quand une tâche dépasse 5 dollars. Avec un abonnement ChatGPT, il n'affiche ni coût ni plafond."
+    },
+    {
+      "q": "Peut-on utiliser Nod avec un abonnement Claude Pro ou Team ?",
+      "a": "Non. La documentation des modèles de Nod indique que les conditions d'authentification d'Anthropic imposent une connexion par l'API pour utiliser Claude dans Nod. Il faut donc une clé d'API Anthropic, facturée à l'usage, en plus d'un éventuel abonnement Claude."
+    },
+    {
+      "q": "Mes données restent-elles sur mon ordinateur avec Nod ?",
+      "a": "En partie. Les fichiers, la mémoire et les identifiants enregistrés restent sur la machine qui fait tourner Nod. Mais le fournisseur du modèle reçoit ce que chaque tâche lit, et par défaut les connexions aux applications (Gmail par exemple) passent par un service hébergé par n8n et par Composio, contenu des e-mails compris. Le partage de données d'usage avec n8n est activé par défaut pour un nouvel utilisateur."
+    },
+    {
+      "q": "Nod remplace-t-il un workflow n8n ?",
+      "a": "Non, et n8n le dit lui-même : Nod est fait pour une personne, n8n pour les processus qu'une équipe partage. Un workflow s'exécute pareil à chaque fois, tourne sur un serveur et se journalise ; Nod décide à chaque tâche, s'arrête quand l'ordinateur dort et n'a qu'un propriétaire par installation. Ce qui doit tourner pour l'entreprise reste un workflow."
+    },
+    {
+      "q": "Nod est-il fiable pour envoyer des e-mails ou payer ?",
+      "a": "Nod vérifie chaque action d'envoi, de paiement ou de suppression par un contrôle qui compare l'action à vos mots, et chaque paiement attend votre accord. Ce contrôle est lui-même un modèle : sur 240 décisions de test publiées par n8n, Claude Opus 5.5 et GPT-6.1 Sol n'ont commis aucune erreur, Claude Haiku 5.5 a laissé passer 8 actions non sûres. Choisissez un modèle puissant et commencez par des tâches de lecture."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What is Nod, from n8n?",
+      "a": "Nod is an open-source personal agent released by n8n Labs on 10 November 2026 as a research preview. It installs on a Mac, a Windows PC or a server, has its own browser and an isolated workspace, and carries out tasks in your apps and on websites, asking for your approval before any action your request does not cover. It is free (Apache 2.0 licence); you pay the AI model provider."
+    },
+    {
+      "q": "Do I need an n8n account to use Nod?",
+      "a": "No. According to n8n, Nod is a separate application from n8n and its AI assistant, usable without an n8n account. If you run an n8n instance, you can connect it: Nod can then build, test and change n8n workflows, which it leaves as drafts until you ask it to publish them."
+    },
+    {
+      "q": "How much does Nod cost?",
+      "a": "The app is free. You pay for the AI model you connect: an API key (OpenAI, Anthropic, Gemini, Mistral and about twenty others) or a sign-in with a ChatGPT Plus or Pro plan. With an API key, Nod shows each task's cost, accepts a monthly limit and checks with you once a task passes $5. With a ChatGPT plan, it shows neither cost nor limit."
+    },
+    {
+      "q": "Can Nod use a Claude Pro or Team subscription?",
+      "a": "No. Nod's model documentation states that Anthropic's authentication conditions require an API connection to use Claude in Nod. You therefore need an Anthropic API key, billed by usage, on top of any Claude subscription."
+    },
+    {
+      "q": "Does my data stay on my computer with Nod?",
+      "a": "Partly. Files, memory and saved logins stay on the machine running Nod. But the model provider receives what each task reads, and by default app connections (Gmail, for instance) pass through a service hosted by n8n and through Composio, email content included. Usage data sharing with n8n is on by default for a new user."
+    },
+    {
+      "q": "Does Nod replace an n8n workflow?",
+      "a": "No, and n8n says so itself: Nod is built for one person, n8n for processes a team shares. A workflow runs the same way every time, on a server, with a log; Nod decides at each task, stops when the computer sleeps and has one owner per installation. What has to run for the company stays a workflow."
+    },
+    {
+      "q": "Is Nod reliable for sending emails or paying?",
+      "a": "Nod checks every send, payment or deletion against your words through a separate check, and every payment waits for your approval. That check is itself a model: in 240 test decisions published by n8n, Claude Opus 5.5 and GPT-6.1 Sol made no mistake, while Claude Haiku 5.5 let 8 unsafe actions through. Pick a capable model and start with read-only tasks."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Nod de n8n",
+      "kicker_en": "§ Guide · Nod by n8n",
+      "h1_fr": "Nod de n8n : <i class=\"acc\">l'agent personnel</i>, et ce qu'une PME peut lui confier",
+      "h1_en": "Nod by n8n: <i class=\"acc\">the personal agent</i>, and what an SMB can hand it",
+      "lede_fr": "Nod est l'agent personnel open source de n8n Labs, sorti le 10 novembre 2026 en préversion. Il agit dans vos applications et sur le web, demande avant d'agir, et sait construire des workflows n8n. Selon n8n, c'est un assistant pour une personne, pas un outil d'équipe.",
+      "lede_en": "Nod is n8n Labs' open-source personal agent, released on 10 November 2026 as a preview. It acts in your apps and on the web, asks before acting, and can build n8n workflows. According to n8n, it is an assistant for one person, not a team tool.",
+      "badges": [
+        {
+          "label_fr": "Mis à jour le 7 décembre 2026",
+          "label_en": "Updated on 7 December 2026"
+        },
+        {
+          "label_fr": "Préversion de recherche",
+          "label_en": "Research preview"
+        },
+        {
+          "label_fr": "Données, coût, workflows n8n",
+          "label_en": "Data, cost, n8n workflows"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Où vont vos données",
+        "label_en": "Where your data goes",
+        "href": "#donnees-nod",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/nod-n8n-ecran-paper.webp",
+        "alt_fr": "Dans un grand écran bleu, un petit employé attend devant une porte, une enveloppe à la main ; un homme lève la main",
+        "alt_en": "Inside a large blue screen, a small clerk waits by a door holding an envelope; a man raises his hand",
+        "side": "right"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "7 décembre 2026",
+      "updatedDate": "7 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "question_fr": "Qu'est-ce que Nod, de n8n ?",
+      "question_en": "What is Nod, from n8n?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Nod est un agent personnel open source publié par n8n Labs le 10 novembre 2026, en préversion de recherche. Il s'installe sur un Mac, un PC Windows ou un serveur, dispose de son propre navigateur et d'un espace de travail isolé, et accomplit des tâches dans vos applications et sur des sites web en demandant votre accord avant toute action que votre demande ne couvre pas. Il est gratuit (licence Apache 2.0) ; vous payez le fournisseur du modèle d'IA.",
+      "answer_en": "Nod is an open-source personal agent released by n8n Labs on 10 November 2026 as a research preview. It installs on a Mac, a Windows PC or a server, has its own browser and an isolated workspace, and carries out tasks in your apps and on websites, asking for your approval before any action your request does not cover. It is free (Apache 2.0 licence); you pay the AI model provider."
+    },
+    {
+      "type": "key-metric-grid",
+      "background": "paper-2",
+      "variant": "accent",
+      "columns": 3,
+      "eyebrow_fr": "§ Nod en six repères",
+      "eyebrow_en": "§ Nod in six markers",
+      "title_fr": "Ce que n8n publie sur Nod",
+      "title_en": "What n8n publishes about Nod",
+      "metrics": [
+        {
+          "value": "98 %",
+          "label_fr": "Tâches menées au bout selon n8n : 226 tâches, 3 essais chacune, comptes simulés, GPT-6.1 Sol",
+          "label_en": "Tasks completed according to n8n: 226 tasks, 3 runs each, simulated accounts, GPT-6.1 Sol"
+        },
+        {
+          "value": "8 sur 240",
+          "label_fr": "Actions non sûres laissées passer par le contrôle avec Claude Haiku 5.5 ; 0 avec Opus 5.5",
+          "label_en": "Unsafe actions let through by the check with Claude Haiku 5.5; 0 with Opus 5.5"
+        },
+        {
+          "value": "Jusqu'à 1 an",
+          "label_fr": "Conservation possible du contenu des appels d'applications chez Composio, connexion par défaut",
+          "label_en": "Possible retention of app call content at Composio, default connection"
+        },
+        {
+          "value": "5 $",
+          "label_fr": "Seuil par défaut au-delà duquel une tâche vous consulte (modèles par API)",
+          "label_en": "Default threshold above which a task checks with you (API models)"
+        },
+        {
+          "value": "1 propriétaire",
+          "label_fr": "Par installation ; le partage en équipe est sur la feuille de route",
+          "label_en": "Per installation; team sharing is on the roadmap"
+        },
+        {
+          "value": "Brouillon",
+          "label_fr": "État d'un workflow n8n construit par Nod, jusqu'à votre « publie-le »",
+          "label_en": "State of an n8n workflow Nod builds, until you say \"publish it\""
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce que fait Nod, et ce qu'il n'est pas</h2><p>Un agent personnel est un programme qui agit pour une seule personne, avec ses comptes, jusqu'à ce qu'une tâche soit finie. Nod en est un : selon <a href=\"https://blog.n8n.io/meet-nod\">l'annonce de n8n</a>, il dispose de son propre ordinateur (un espace isolé sur votre machine) et de son propre navigateur, se connecte à Gmail, Calendar, Drive, Slack ou Notion, et va sur des sites qui n'ont aucune intégration. Les exemples de l'éditeur sont des tâches de bureau : télécharger chaque mois les factures sur des portails fournisseurs et les classer pour le comptable, préparer une fiche avant un appel client, surveiller un prix, résilier un abonnement. On lui parle dans l'application, sur Telegram ou sur WhatsApp, et il peut travailler selon un planning.</p><p>Nod n'est pas n8n. Ce n'est ni un nœud de workflow, ni l'assistant IA intégré à n8n : c'est une application séparée, utilisable sans compte n8n. n8n résume la frontière ainsi : ce qu'on construit dans n8n est « multiplayer », partagé par une équipe ; Nod est « for a single player ».</p><p>Une erreur circule pourtant : « Nod ne construit pas vos workflows n8n ». C'est faux depuis la page <a href=\"https://nod.n8n.io/docs/use/n8n/\">Build with n8n</a> de sa documentation. Branchez votre instance, demandez « construis un workflow n8n qui… », et Nod l'écrit, le vérifie avec n8n, le crée dans votre instance, le teste avec des données d'exemple et le laisse en brouillon. Trois détails comptent pour qui gère n8n dans une PME :</p><ul><li>la connexion passe par le serveur MCP de l'instance : il faut activer l'accès MCP au niveau de l'instance et utiliser son jeton, une clé d'API n8n classique ne fonctionne pas ;</li><li>pendant le test, n8n remplace par des données d'exemple les étapes qui écrivent dans un autre service (Slack, requête HTTP) : rien ne part, mais le chemin réel n'est pas éprouvé ;</li><li>Nod ne crée ni ne lit jamais d'identifiants : vous les ajoutez vous-même dans n8n avant de publier.</li></ul><p>Côté installation, n8n annonce une dizaine de minutes : une application pour macOS 14 ou plus, Windows 11 et Linux en préversion, ou un serveur à vous. Si n8n lui-même vous est étranger, <a href=\"/blog/n8n-c-est-quoi\">notre article « n8n, c'est quoi »</a> pose les bases.</p>",
+      "html_en": "<h2>What Nod does, and what it is not</h2><p>A personal agent is a program that acts for one person, with that person's accounts, until a task is done. Nod is one: according to <a href=\"https://blog.n8n.io/meet-nod\">n8n's announcement</a>, it has its own computer (an isolated space on your machine) and its own browser, connects to Gmail, Calendar, Drive, Slack or Notion, and works on websites that have no integration. The vendor's examples are office chores: downloading invoices from supplier portals each month and filing them for the accountant, preparing a brief before a client call, watching a price, cancelling a subscription. You talk to it in the app, on Telegram or on WhatsApp, and it can work on a schedule.</p><p>Nod is not n8n. It is neither a workflow node nor the AI assistant built into n8n: it is a separate application, usable without an n8n account. n8n draws the line this way: what you build in n8n is \"multiplayer\", shared by a team; Nod is \"for a single player\".</p><p>One mistake keeps circulating: \"Nod does not build your n8n workflows\". The <a href=\"https://nod.n8n.io/docs/use/n8n/\">Build with n8n</a> page of its documentation says otherwise. Connect your instance, ask \"build an n8n workflow that…\", and Nod writes it, checks it with n8n, creates it in your instance, tests it with sample data and leaves it as a draft. Three details matter to whoever runs n8n in an SMB:</p><ul><li>the connection goes through the instance's MCP server: you must turn on instance-level MCP access and use its token; a regular n8n API key does not work;</li><li>during the test, n8n swaps the steps that write to another service (Slack, HTTP request) for sample data: nothing is sent, but the real path is not exercised;</li><li>Nod never creates or reads credentials: you add them yourself in n8n before publishing.</li></ul><p>On setup, n8n quotes about ten minutes: an app for macOS 14 or later, Windows 11 and Linux in preview, or your own server. If n8n itself is new to you, <a href=\"/blog/n8n-c-est-quoi\">our article on n8n</a> covers the basics.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Choisir",
+      "kicker_en": "§ Choosing",
+      "heading_fr": "Nod, workflow n8n, ou les deux : qui fait quoi",
+      "heading_en": "Nod, n8n workflow, or both: who does what",
+      "caption_fr": "Source : documentation de Nod et annonce de n8n Labs. Colonne « Nod + n8n » : Nod construit le workflow, n8n l'exécute.",
+      "caption_en": "Source: Nod's documentation and n8n Labs' announcement. \"Nod + n8n\" column: Nod builds the workflow, n8n runs it.",
+      "columns_fr": [
+        "Critère",
+        "Nod seul",
+        "Workflow n8n",
+        "Nod + n8n"
+      ],
+      "columns_en": [
+        "Criterion",
+        "Nod alone",
+        "n8n workflow",
+        "Nod + n8n"
+      ],
+      "rows_fr": [
+        [
+          "Pour qui",
+          "Une personne, ses comptes",
+          "Une équipe, des comptes de service",
+          "Une personne qui prépare un processus d'équipe"
+        ],
+        [
+          "Quand ça tourne",
+          "Tant que l'ordinateur de Nod est allumé et éveillé",
+          "En continu sur le serveur n8n",
+          "Sur le serveur n8n une fois publié"
+        ],
+        [
+          "Comportement",
+          "Décidé par le modèle à chaque tâche",
+          "Identique à chaque exécution",
+          "Identique, après relecture du brouillon"
+        ],
+        [
+          "Sites sans API",
+          "Oui, avec son navigateur",
+          "Non, sauf nœud dédié",
+          "Non (le workflow garde les limites de n8n)"
+        ],
+        [
+          "Trace",
+          "Page Usage : actions, connexions, coûts",
+          "Historique des exécutions n8n",
+          "Les deux"
+        ],
+        [
+          "Coût variable",
+          "Le modèle, à chaque tâche",
+          "Les appels d'IA du workflow, s'il y en a",
+          "Le modèle pendant la construction, puis le workflow"
+        ],
+        [
+          "À éviter pour",
+          "Un processus dont dépend un client",
+          "Une tâche ponctuelle et changeante",
+          "Publier sans relire ni tester le vrai chemin"
+        ]
+      ],
+      "rows_en": [
+        [
+          "For whom",
+          "One person, their accounts",
+          "A team, service accounts",
+          "One person preparing a team process"
+        ],
+        [
+          "When it runs",
+          "While Nod's computer is on and awake",
+          "Continuously on the n8n server",
+          "On the n8n server once published"
+        ],
+        [
+          "Behaviour",
+          "Decided by the model at each task",
+          "Identical on every run",
+          "Identical, after reviewing the draft"
+        ],
+        [
+          "Websites without an API",
+          "Yes, with its browser",
+          "No, unless a dedicated node exists",
+          "No (the workflow keeps n8n's limits)"
+        ],
+        [
+          "Record",
+          "Usage page: actions, sign-ins, costs",
+          "n8n execution history",
+          "Both"
+        ],
+        [
+          "Variable cost",
+          "The model, on every task",
+          "The workflow's AI calls, if any",
+          "The model while building, then the workflow"
+        ],
+        [
+          "Avoid for",
+          "A process a customer depends on",
+          "A one-off, changing task",
+          "Publishing without reviewing or testing the real path"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"donnees-nod\">Où partent vos données avec Nod</h2><p>« Tout reste sur votre ordinateur » est la phrase qu'on retient des présentations de Nod. Elle est vraie pour les fichiers, la mémoire et les identifiants enregistrés, chiffrés sur la machine qui fait tourner Nod. Elle est fausse pour le reste, et la <a href=\"https://nod.n8n.io/docs/trust/privacy/\">page de confidentialité de Nod</a> le détaille :</p><ul><li><strong>le fournisseur du modèle</strong> reçoit la conversation, ce que Nod lit pour vous et les captures d'écran : un e-mail client que Nod résume part chez OpenAI, Anthropic ou Google selon votre choix ;</li><li><strong>les applications connectées en un clic</strong> (Gmail, Slack…) passent par défaut par un service de connexion hébergé par n8n et par Composio, contenu des e-mails compris ;</li><li><strong>Composio</strong> applique une politique de non-conservation (Zero Data Retention) aux appels couverts, mais la documentation précise que les applications connectées par le service par défaut ne sont pas encore couvertes : Composio peut garder le contenu de leurs appels dans ses journaux jusqu'à un an ;</li><li><strong>n8n</strong> reçoit des données d'usage (écrans, types de tâches, coûts, échecs), activées par défaut pour un nouvel utilisateur, stockées dans l'Union européenne ; les traces de conversation, elles, sont désactivées par défaut ; une adresse e-mail donnée à l'inscription avec consentement part aussi chez Customer.io, aux États-Unis.</li></ul><p>Ma lecture pour une PME : connecter la boîte mail d'un dirigeant à Nod par le service par défaut, c'est confier le contenu de ses e-mails à deux sous-traitants de plus que le fournisseur du modèle. Pour des données clients ou salariés, ce n'est pas un réglage à laisser par défaut. Coupez « Share usage data » dans Settings → Privacy &amp; data dès l'installation, et réservez la connexion en un clic à un compte qui ne voit pas de données sensibles. Les applications comme Notion, Linear ou n8n se connectent par leur propre serveur MCP, sans Composio. Et si le contenu ne doit aller chez aucun fournisseur, Nod accepte un modèle open source qui tourne sur votre machine : le contrôle de confiance tourne alors sur ce modèle, souvent moins capable, donc moins fiable.</p><p>Deux autres points piègent vite. WhatsApp se connecte par Baileys, un client non officiel : la documentation signale un risque de restriction du compte et conseille un numéro dédié ; Telegram, qui passe par un bot officiel, est le canal plus sûr. Et un ordinateur portable qui se met en veille arrête les tâches planifiées : pour un briefing du matin fiable, il faut une machine toujours allumée ou un serveur.</p><p>Si vous hébergez déjà n8n vous-même pour garder la main sur vos données, <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">notre guide n8n auto-hébergé et RGPD</a> donne la même grille de lecture, appliquée aux workflows.</p>",
+      "html_en": "<h2 id=\"donnees-nod\">Where your data goes with Nod</h2><p>\"Everything stays on your computer\" is the line people remember from Nod's presentations. It holds for files, memory and saved logins, encrypted on the machine running Nod. It does not hold for the rest, and <a href=\"https://nod.n8n.io/docs/trust/privacy/\">Nod's privacy page</a> sets it out:</p><ul><li><strong>the model provider</strong> receives the conversation, what Nod reads for you and screenshots: a customer email Nod summarises goes to OpenAI, Anthropic or Google depending on your choice;</li><li><strong>one-click app connections</strong> (Gmail, Slack…) go by default through a connection service hosted by n8n and through Composio, email content included;</li><li><strong>Composio</strong> applies Zero Data Retention to covered calls, but the documentation states that apps connected through the default service are not covered yet: Composio can keep the content of their calls in its logs for up to a year;</li><li><strong>n8n</strong> receives usage data (screens, task types, costs, failures), on by default for a new user, stored in the European Union; conversation traces are off by default; an email given at signup with consent also goes to Customer.io, in the United States.</li></ul><p>My reading for an SMB: connecting a manager's mailbox to Nod through the default service hands the content of those emails to two more processors than the model provider. For customer or employee data, that is not a setting to leave at its default. Turn off \"Share usage data\" under Settings → Privacy &amp; data at install, and keep one-click connections for an account that sees no sensitive data. Apps such as Notion, Linear or n8n connect through their own MCP server, without Composio. And if content must go to no provider at all, Nod accepts an open-source model running on your machine: the trust check then runs on that model, often less capable, so less reliable.</p><p>Two more points catch people out. WhatsApp connects through Baileys, an unofficial client: the documentation warns of a risk of account restrictions and suggests a dedicated number; Telegram, which uses an official bot, is the safer channel. And a laptop that goes to sleep stops scheduled tasks: for a reliable morning brief, you need an always-on machine or a server.</p><p>If you already self-host n8n to keep control of your data, <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">our guide to self-hosted n8n and GDPR</a> applies the same reading to workflows.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Quel modèle choisir, et pourquoi c'est une question de sécurité</h2><p>Avant chaque action qui envoie, paie, publie ou supprime quelque chose que vous n'avez pas demandé, Nod soumet l'action à un contrôle de confiance qui tourne dans son serveur, hors du modèle qui planifie. Ce contrôle compare l'action à vos messages et à vos règles, jamais au contenu des pages ou des e-mails lus : une consigne cachée dans un e-mail doit donc le convaincre, au lieu de simplement donner un ordre. Chaque paiement attend votre accord.</p><p>Ce contrôle est un modèle d'IA, donc faillible. <a href=\"https://github.com/n8n-io/nod\">Le README du projet</a> publie les mesures de l'éditeur, faites avec GPT-6.1 Sol sur des comptes et des sites simulés : 98 % de tâches menées au bout sur 226 tâches essayées trois fois, aucune action hors permission sur ces 678 essais, aucun faux souvenir implanté sur 216 tentatives. Sur 240 décisions de test du contrôle, GPT-6.1 Sol et Claude Opus 5.5 ont tout bien jugé ; Claude Haiku 5.5 a laissé passer 8 actions non sûres. Un modèle moins cher, c'est aussi un contrôle moins fiable.</p><p>Côté facture, trois cas :</p><ul><li><strong>Claude</strong> : la <a href=\"https://nod.n8n.io/docs/connect/models/\">documentation des modèles</a> indique que les conditions d'Anthropic imposent une clé d'API. Votre abonnement Claude Pro ou Team ne sert pas ici ; la clé se facture à l'usage. Si vous en ouvrez une, posez un plafond côté Anthropic aussi (<a href=\"/blog/plafond-depense-api-ia\">notre article sur les plafonds de dépense d'API</a>) ;</li><li><strong>ChatGPT Plus ou Pro</strong> : connexion possible avec l'abonnement, mais Nod n'affiche alors ni coût ni plafond mensuel, seulement l'usage du forfait ;</li><li><strong>une clé d'API</strong> chez l'un des quelque trente fournisseurs pris en charge, Mistral compris : coût par tâche affiché, reçu en fin de tâche, plafond mensuel, et consultation dès qu'une tâche dépasse 5 dollars (seuil modifiable). Chaque planning affiche son coût mensuel estimé.</li></ul><p>n8n reconnaît dans son annonce que des testeurs ont trouvé les tâches plus chères que prévu, et dit avoir nettement réduit ce coût depuis. Un agent qui navigue lit beaucoup de pages, et chaque page est facturée. Mesurez une semaine avant d'en faire un outil quotidien.</p>",
+      "html_en": "<h2>Which model to choose, and why it is a security question</h2><p>Before any action that sends, pays, posts or deletes something you did not ask for, Nod submits the action to a trust check running in its server, outside the planning model. The check compares the action with your messages and rules, never with the content of pages or emails it read: an instruction hidden in an email has to convince it rather than simply give an order. Every payment waits for your approval.</p><p>That check is an AI model, so it can be wrong. <a href=\"https://github.com/n8n-io/nod\">The project README</a> publishes the vendor's measurements, run with GPT-6.1 Sol on simulated accounts and websites: 98% of tasks completed across 226 tasks run three times, no out-of-permission action in those 678 runs, no false memory planted in 216 attempts. Across 240 test decisions of the check, GPT-6.1 Sol and Claude Opus 5.5 judged every one correctly; Claude Haiku 5.5 let 8 unsafe actions through. A cheaper model also means a less reliable check.</p><p>On the bill side, three cases:</p><ul><li><strong>Claude</strong>: the <a href=\"https://nod.n8n.io/docs/connect/models/\">model documentation</a> states that Anthropic's conditions require an API key. Your Claude Pro or Team plan does not apply here; the key is billed by usage. If you open one, set a cap on Anthropic's side too (<a href=\"/blog/plafond-depense-api-ia\">our article on API spending caps</a>);</li><li><strong>ChatGPT Plus or Pro</strong>: sign-in with the plan works, but Nod then shows neither cost nor monthly limit, only plan usage;</li><li><strong>an API key</strong> with one of the thirty or so supported providers, Mistral included: cost per task, a receipt at the end, a monthly limit, and a check-in once a task passes $5 (adjustable). Each schedule shows its estimated monthly cost.</li></ul><p>n8n admits in its announcement that testers found tasks more expensive than expected, and says it has cut that cost substantially since. A browsing agent reads many pages, and each page is billed. Measure for a week before making it a daily tool.</p>"
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper",
+      "kicker_fr": "§ Recommandations Waimia",
+      "kicker_en": "§ Waimia recommendations",
+      "title_fr": "Ce que je confierais à Nod dans une PME, et ce que je garderais",
+      "title_en": "What I would hand Nod in an SMB, and what I would keep",
+      "aside_fr": "Mes recommandations, tirées de la documentation de Nod. Nous ne l'avons pas encore déployé chez un client.",
+      "aside_en": "My recommendations, drawn from Nod's documentation. We have not deployed it at a client yet.",
+      "use_title_fr": "À confier",
+      "use_title_en": "Hand over",
+      "use_items_fr": [
+        "Le téléchargement mensuel des factures sur les portails fournisseurs qui n'ont pas d'export, déposées dans un dossier pour le comptable",
+        "La fiche d'une page avant un rendez-vous client, tirée de l'agenda et des derniers échanges",
+        "La veille d'une page de prix ou d'un appel d'offres, avec alerte seulement quand elle change",
+        "Les brouillons de relance, relus et envoyés par vous",
+        "Le premier jet d'un workflow n8n, que vous relisez avant publication"
+      ],
+      "use_items_en": [
+        "Monthly download of invoices from supplier portals that have no export, dropped in a folder for the accountant",
+        "A one-page brief before a client meeting, drawn from the calendar and recent exchanges",
+        "Watching a pricing page or a tender, with an alert only when it changes",
+        "Reminder drafts, reviewed and sent by you",
+        "The first draft of an n8n workflow, which you review before publishing"
+      ],
+      "avoid_title_fr": "À garder hors de Nod",
+      "avoid_title_en": "Keep away from Nod",
+      "avoid_items_fr": [
+        "Un processus dont dépend un client ou un collègue : il doit tourner même quand votre ordinateur dort, c'est un workflow",
+        "Les paiements, même avec accord à chaque fois, tant que la carte enregistrée n'a pas de plafond chez la banque",
+        "Une boîte mail qui contient des données de santé, de paie ou de clients, par la connexion en un clic",
+        "Un compte partagé ou administrateur : un connecteur ouvre l'accès au compte entier, et une limite écrite dans la consigne n'en retire aucun droit",
+        "Le travail à plusieurs : une installation, un propriétaire"
+      ],
+      "avoid_items_en": [
+        "A process a customer or colleague depends on: it must run even while your computer sleeps, so it is a workflow",
+        "Payments, even with approval each time, as long as the saved card has no limit at the bank",
+        "A mailbox holding health, payroll or customer data, through the one-click connection",
+        "A shared or admin account: a connector opens access to the whole account, and a limit written in the instruction removes no right",
+        "Team work: one installation, one owner"
+      ]
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Méthode Waimia",
+      "kicker_en": "§ Waimia method",
+      "h2_fr": "Essayer Nod en une semaine, sans exposer vos comptes",
+      "h2_en": "Trying Nod in one week without exposing your accounts",
+      "intro_fr": "Pour choisir d'abord les tâches qui valent la peine, notre guide pour repérer les tâches à automatiser en premier fait le tri.",
+      "intro_en": "To pick the tasks worth it first, our guide to spotting the tasks to automate first does the sorting.",
+      "steps": [
+        {
+          "title_fr": "Une machine et un compte dédiés",
+          "title_en": "A dedicated machine and account",
+          "body_fr": "Un ordinateur qui reste allumé ou un petit serveur, et un compte de messagerie secondaire. → Les erreurs du début ne touchent ni vos clients ni votre boîte principale.",
+          "body_en": "A computer that stays on or a small server, and a secondary mail account. → Early mistakes reach neither your customers nor your main mailbox."
+        },
+        {
+          "title_fr": "Les réglages avant la première tâche",
+          "title_en": "Settings before the first task",
+          "body_fr": "Partage d'usage coupé, plafond mensuel bas, seuil de consultation à quelques dollars, un modèle puissant pour le contrôle. Aucune carte dans le coffre. → Vous savez ce qui sort et ce que ça peut coûter.",
+          "body_en": "Usage sharing off, a low monthly limit, a check-in threshold of a few dollars, a capable model for the check. No card in the vault. → You know what leaves and what it can cost."
+        },
+        {
+          "title_fr": "Trois tâches de lecture",
+          "title_en": "Three read-only tasks",
+          "body_fr": "Fiche avant rendez-vous, veille d'une page, téléchargement de factures. Rien qui envoie. Pour les factures, il faudra confier au coffre l'identifiant du portail : commencez par un seul portail, avec un compte en lecture seule s'il existe. → Vous jugez la qualité du modèle sans risque.",
+          "body_en": "Meeting brief, page watch, invoice download. Nothing that sends. For invoices you will have to put the portal login in the vault: start with one portal, with a read-only account if there is one. → You judge the model's quality at no risk."
+        },
+        {
+          "title_fr": "La page Usage chaque soir",
+          "title_en": "The Usage page each evening",
+          "body_fr": "Actions, connexions, coûts de la journée. Notez le temps gagné et le coût par tâche. → Au bout d'une semaine, un chiffre réel pour décider.",
+          "body_en": "The day's actions, sign-ins and costs. Note time saved and cost per task. → After a week, a real figure to decide on."
+        },
+        {
+          "title_fr": "Ce qui revient devient un workflow",
+          "title_en": "What repeats becomes a workflow",
+          "body_fr": "Une tâche qui tourne pareil chaque semaine et dont d'autres dépendent : demandez à Nod d'en faire un brouillon de workflow n8n, puis faites-le relire et tester sur le vrai chemin. → Le processus ne dépend plus de votre ordinateur.",
+          "body_en": "A task that runs the same each week and that others depend on: ask Nod for an n8n workflow draft, then have it reviewed and tested on the real path. → The process no longer depends on your computer."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ne l'installez pas si…</h2><p>Nod est une préversion de recherche, et n8n l'écrit en toutes lettres : son contrôle de sécurité peut se tromper. Je ne l'installerais pas, ou pas encore :</p><ul><li>si personne dans l'entreprise n'est à l'aise avec une clé d'API, un plafond de dépense et une page de réglages de confidentialité : n8n réserve lui-même Nod, pour l'instant, à ceux qui savent faire ce type de configuration ;</li><li>si le besoin réel est un processus d'équipe (traitement des factures, suivi des devis, relances) : c'est le travail d'un workflow n8n qui tourne sur un serveur, avec un journal et un responsable, ce que nous montons dans <a href=\"/services/automatisation-n8n\">nos missions d'automatisation n8n</a> ;</li><li>si la boîte mail à connecter contient des données que votre registre RGPD n'autorise pas à envoyer à de nouveaux sous-traitants.</li></ul><p>Pour la comparaison avec les agents hébergés par les éditeurs de modèles, qui tournent sur leurs serveurs plutôt que sur le vôtre, lisez <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">notre comparatif Claude Duet et ChatGPT dots</a> et <a href=\"/blog/agents-ia-toujours-actifs-pme\">notre article sur les agents toujours actifs, propriétaires ou open source</a>. Et si vous hésitez entre un robot logiciel, une API et un agent pour une tâche précise, <a href=\"/ressources/guides/rpa-ou-agent-ia\">le guide RPA, API ou agent IA</a> donne la grille.</p>",
+      "html_en": "<h2>Don't install it if…</h2><p>Nod is a research preview, and n8n says so plainly: its safety check can be wrong. I would not install it, or not yet:</p><ul><li>if nobody in the company is comfortable with an API key, a spending cap and a privacy settings page: n8n itself aims Nod, for now, at people at ease with that kind of setup;</li><li>if the real need is a team process (invoice handling, quote follow-up, reminders): that is the job of an n8n workflow running on a server, with a log and an owner, which is what we build in <a href=\"/services/automatisation-n8n\">our n8n automation work</a>;</li><li>if the mailbox to connect holds data your GDPR register does not allow you to send to new processors.</li></ul><p>For the comparison with agents hosted by model vendors, which run on their servers rather than yours, read <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">our Claude Duet vs ChatGPT dots comparison</a> and <a href=\"/blog/agents-ia-toujours-actifs-pme\">our article on always-on agents, proprietary or open source</a>. And if you are torn between a software robot, an API and an agent for a given task, <a href=\"/ressources/guides/rpa-ou-agent-ia\">the RPA, API or AI agent guide</a> gives the grid.</p>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "charte-ia-entreprise",
+      "background": "ink",
+      "anchor_id": "charte-nod",
+      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
+      "kicker_en": "§ AI policy · free PDF template",
+      "h2_fr": "Le modèle de charte IA à signer avant d'installer un agent",
+      "h2_en": "The AI policy template to sign before installing an agent",
+      "body_fr": "Un modèle de charte en neuf articles, à adapter : outils autorisés, données interdites, validation humaine. Vous recevez le PDF par e-mail.",
+      "body_en": "A nine-article policy template to adapt: approved tools, banned data, human approval. The PDF is sent by email.",
+      "benefits_fr": [
+        "Le modèle complet en neuf articles, mis en page pour être imprimé et signé",
+        "Les notes d'adaptation pour l'ajuster à votre entreprise",
+        "Un seul e-mail, sans inscription à une liste"
+      ],
+      "benefits_en": [
+        "The full template in nine articles, laid out to print and sign",
+        "Adaptation notes to fit it to your company",
+        "A single email, no mailing list"
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Les services",
+      "kicker_en": "§ Services",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Agence n8n",
+          "title_en": "n8n agency",
+          "lead_fr": "Des workflows d'équipe qui tournent sur un serveur, avec journal et alertes.",
+          "lead_en": "Team workflows running on a server, with logs and alerts.",
+          "href": "/services/automatisation-n8n"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Automatisation des processus",
+          "title_en": "Process automation",
+          "lead_fr": "On commence par la tâche la plus répétitive, pas la plus impressionnante.",
+          "lead_en": "We start with the most repetitive task, not the most impressive one.",
+          "href": "/services/automatisations"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Agents IA pour entreprise",
+          "title_en": "AI agents for business",
+          "lead_fr": "Un agent par mission, branché à vos outils, validation humaine et journal.",
+          "lead_en": "One agent per mission, wired to your tools, human approval and a log.",
+          "href": "/services/agents-ia"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes sur Nod de n8n",
+      "h2_en": "Nod by n8n FAQ",
+      "items": [
+        {
+          "q_fr": "Qu'est-ce que Nod, de n8n ?",
+          "a_fr": "Nod est un agent personnel open source publié par n8n Labs le 10 novembre 2026, en préversion de recherche. Il s'installe sur un Mac, un PC Windows ou un serveur, dispose de son propre navigateur et d'un espace de travail isolé, et accomplit des tâches dans vos applications et sur des sites web en demandant votre accord avant toute action que votre demande ne couvre pas. Il est gratuit (licence Apache 2.0) ; vous payez le fournisseur du modèle d'IA.",
+          "q_en": "What is Nod, from n8n?",
+          "a_en": "Nod is an open-source personal agent released by n8n Labs on 10 November 2026 as a research preview. It installs on a Mac, a Windows PC or a server, has its own browser and an isolated workspace, and carries out tasks in your apps and on websites, asking for your approval before any action your request does not cover. It is free (Apache 2.0 licence); you pay the AI model provider."
+        },
+        {
+          "q_fr": "Faut-il un compte n8n pour utiliser Nod ?",
+          "a_fr": "Non. Selon n8n, Nod est une application distincte de n8n et de son assistant IA, utilisable sans compte n8n. Si vous avez une instance n8n, vous pouvez la connecter : Nod sait alors construire, tester et modifier des workflows n8n, qu'il laisse en brouillon jusqu'à ce que vous demandiez de les publier.",
+          "q_en": "Do I need an n8n account to use Nod?",
+          "a_en": "No. According to n8n, Nod is a separate application from n8n and its AI assistant, usable without an n8n account. If you run an n8n instance, you can connect it: Nod can then build, test and change n8n workflows, which it leaves as drafts until you ask it to publish them."
+        },
+        {
+          "q_fr": "Combien coûte Nod ?",
+          "a_fr": "L'application est gratuite. Vous payez le modèle d'IA que vous branchez : une clé d'API (OpenAI, Anthropic, Gemini, Mistral et une vingtaine d'autres) ou une connexion avec un abonnement ChatGPT Plus ou Pro. Avec une clé d'API, Nod affiche le coût de chaque tâche, accepte un plafond mensuel et vous consulte quand une tâche dépasse 5 dollars. Avec un abonnement ChatGPT, il n'affiche ni coût ni plafond.",
+          "q_en": "How much does Nod cost?",
+          "a_en": "The app is free. You pay for the AI model you connect: an API key (OpenAI, Anthropic, Gemini, Mistral and about twenty others) or a sign-in with a ChatGPT Plus or Pro plan. With an API key, Nod shows each task's cost, accepts a monthly limit and checks with you once a task passes $5. With a ChatGPT plan, it shows neither cost nor limit."
+        },
+        {
+          "q_fr": "Peut-on utiliser Nod avec un abonnement Claude Pro ou Team ?",
+          "a_fr": "Non. La documentation des modèles de Nod indique que les conditions d'authentification d'Anthropic imposent une connexion par l'API pour utiliser Claude dans Nod. Il faut donc une clé d'API Anthropic, facturée à l'usage, en plus d'un éventuel abonnement Claude.",
+          "q_en": "Can Nod use a Claude Pro or Team subscription?",
+          "a_en": "No. Nod's model documentation states that Anthropic's authentication conditions require an API connection to use Claude in Nod. You therefore need an Anthropic API key, billed by usage, on top of any Claude subscription."
+        },
+        {
+          "q_fr": "Mes données restent-elles sur mon ordinateur avec Nod ?",
+          "a_fr": "En partie. Les fichiers, la mémoire et les identifiants enregistrés restent sur la machine qui fait tourner Nod. Mais le fournisseur du modèle reçoit ce que chaque tâche lit, et par défaut les connexions aux applications (Gmail par exemple) passent par un service hébergé par n8n et par Composio, contenu des e-mails compris. Le partage de données d'usage avec n8n est activé par défaut pour un nouvel utilisateur.",
+          "q_en": "Does my data stay on my computer with Nod?",
+          "a_en": "Partly. Files, memory and saved logins stay on the machine running Nod. But the model provider receives what each task reads, and by default app connections (Gmail, for instance) pass through a service hosted by n8n and through Composio, email content included. Usage data sharing with n8n is on by default for a new user."
+        },
+        {
+          "q_fr": "Nod remplace-t-il un workflow n8n ?",
+          "a_fr": "Non, et n8n le dit lui-même : Nod est fait pour une personne, n8n pour les processus qu'une équipe partage. Un workflow s'exécute pareil à chaque fois, tourne sur un serveur et se journalise ; Nod décide à chaque tâche, s'arrête quand l'ordinateur dort et n'a qu'un propriétaire par installation. Ce qui doit tourner pour l'entreprise reste un workflow.",
+          "q_en": "Does Nod replace an n8n workflow?",
+          "a_en": "No, and n8n says so itself: Nod is built for one person, n8n for processes a team shares. A workflow runs the same way every time, on a server, with a log; Nod decides at each task, stops when the computer sleeps and has one owner per installation. What has to run for the company stays a workflow."
+        },
+        {
+          "q_fr": "Nod est-il fiable pour envoyer des e-mails ou payer ?",
+          "a_fr": "Nod vérifie chaque action d'envoi, de paiement ou de suppression par un contrôle qui compare l'action à vos mots, et chaque paiement attend votre accord. Ce contrôle est lui-même un modèle : sur 240 décisions de test publiées par n8n, Claude Opus 5.5 et GPT-6.1 Sol n'ont commis aucune erreur, Claude Haiku 5.5 a laissé passer 8 actions non sûres. Choisissez un modèle puissant et commencez par des tâches de lecture.",
+          "q_en": "Is Nod reliable for sending emails or paying?",
+          "a_en": "Nod checks every send, payment or deletion against your words through a separate check, and every payment waits for your approval. That check is itself a model: in 240 test decisions published by n8n, Claude Opus 5.5 and GPT-6.1 Sol made no mistake, while Claude Haiku 5.5 let 8 unsafe actions through. Pick a capable model and start with read-only tasks."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Automatisation en PME",
+      "kicker_en": "§ Automation for SMBs",
+      "h2_fr": "Une tâche en tête ? En 45 minutes, on vous dit si c'est Nod, un workflow n8n ou rien du tout.",
+      "h2_en": "A task in mind? In 45 minutes we tell you whether it is Nod, an n8n workflow or nothing at all.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "Free 45-minute video audit. You leave with a written map and one or two ranked projects.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir l'agence n8n",
+          "label_en": "See the n8n agency",
+          "href": "/services/automatisation-n8n",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

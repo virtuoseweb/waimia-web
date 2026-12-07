@@ -166,6 +166,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/n8n-prix': { label_fr: 'n8n : prix et coût complet', label_en: 'n8n: pricing and full cost', kind: 'guide', topics: ['automatisation'] },
   '/ressources/guides/rpa-ou-agent-ia': { label_fr: 'RPA, API ou agent IA : comment choisir', label_en: 'RPA, API or AI agent: how to choose', kind: 'guide', topics: ['automatisation', 'agents'] },
   '/blog/n8n-c-est-quoi': { label_fr: "n8n, c'est quoi", label_en: 'What is n8n', kind: 'article', topics: ['automatisation'] },
+  '/ressources/guides/nod-n8n': { label_fr: 'Nod, l\'agent personnel de n8n', label_en: "Nod, n8n's personal agent", kind: 'guide', topics: ['automatisation', 'agents'] },
   '/blog/avis-n8n-vs-zapier-2026': { label_fr: 'n8n ou Zapier : notre avis', label_en: 'n8n vs Zapier: our take', kind: 'article', topics: ['automatisation'] },
   '/blog/workflow-erreur-n8n-ia': { label_fr: "Workflow d'erreur n8n pour les appels IA", label_en: 'n8n error workflow for AI calls', kind: 'article', topics: ['automatisation', 'agents'] },
   '/blog/make-gestion-erreurs-ia': { label_fr: "Gestion des erreurs Make pour les appels IA", label_en: 'Make error handling for AI calls', kind: 'article', topics: ['automatisation', 'agents'] },
@@ -832,7 +833,7 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
     { label_fr: 'Méthode', label_en: 'Method', hrefs: [G + 'taches-a-automatiser-pme', G + 'roi-automatisation', O + 'grille-taches-a-automatiser'] },
   ],
   [B + 'n8n-c-est-quoi']: [
-    { label_fr: 'n8n', label_en: 'n8n', hrefs: [S + 'automatisation-n8n', G + 'n8n-prix', G + 'n8n-auto-heberge-rgpd', B + 'workflow-erreur-n8n-ia', B + 'avis-n8n-vs-zapier-2026', C + 'n8n-vs-make'] },
+    { label_fr: 'n8n', label_en: 'n8n', hrefs: [S + 'automatisation-n8n', G + 'n8n-prix', G + 'n8n-auto-heberge-rgpd', G + 'nod-n8n', B + 'workflow-erreur-n8n-ia', B + 'avis-n8n-vs-zapier-2026', C + 'n8n-vs-make'] },
     { label_fr: 'Processus métier', label_en: 'Business processes', hrefs: [G + 'automatisation-factures-fournisseurs-pme', B + 'saisie-automatique-factures-pme', B + 'relance-factures-impayees-automatique-pme', B + 'facture-electronique-reception-pme', G + 'devis-automatise', B + 'cabler-son-crm-en-10-jours'] },
   ],
   // ── S5 · Logiciel et application sur mesure ──

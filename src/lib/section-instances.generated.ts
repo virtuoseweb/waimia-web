@@ -114,6 +114,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "background": "paper"
     },
     {
+      "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 10,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
       "collection": "guides",
       "file": "guides/accompagnement-ia-pme.json",
       "slug": "accompagnement-ia-pme",
@@ -271,6 +280,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
       "index": 1,
       "label": "Simon Beros",
       "background": "paper"
@@ -541,6 +559,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/n8n-prix.json",
       "slug": "n8n-prix",
       "route": "/ressources/guides/n8n-prix",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
       "index": 1,
       "label": "Simon Beros",
       "background": "paper"
@@ -2384,6 +2411,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   ],
   "data-table": [
     {
+      "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 5,
+      "label": "Ce que coûte chaque offre, par siège et par mois",
+      "background": "paper-2"
+    },
+    {
       "collection": "diagnostics",
       "file": "diagnostics/claude-pme.json",
       "slug": "claude-pme",
@@ -2518,6 +2554,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "index": 10,
       "label": "Choisir selon votre situation",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 2,
+      "label": "Mon verdict, profil de PME par profil",
       "background": "paper"
     },
     {
@@ -4537,6 +4582,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/mistral-vs-claude-pme.json",
       "slug": "mistral-vs-claude-pme",
       "route": "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -4792,6 +4846,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-duet.json",
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
       "index": 2,
       "label": "#2",
       "background": "paper-2"
@@ -5074,6 +5137,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 2,
       "label": "#2",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 2,
+      "label": "#2",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -5383,6 +5455,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "label": "#5",
       "variant": "quote",
       "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 6,
+      "label": "#6",
+      "variant": "warn",
+      "background": "paper"
     },
     {
       "collection": "comparatifs",
@@ -6194,6 +6276,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "index": 8,
       "label": "#8",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 4,
+      "label": "#4",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 7,
+      "label": "#7",
       "background": "paper"
     },
     {
@@ -7284,6 +7384,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 16,
       "label": "#16",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -8714,6 +8832,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/n8n-prix",
       "index": 14,
       "label": "#14",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 4,
+      "label": "#4",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 6,
+      "label": "#6",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 7,
+      "label": "#7",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 10,
+      "label": "#10",
       "background": "paper"
     },
     {
@@ -10169,6 +10323,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 3,
+      "label": "HubSpot, Pipedrive, Salesforce : critère par critère",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/mistral-vs-claude-pme.json",
       "slug": "mistral-vs-claude-pme",
       "route": "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -10660,6 +10824,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 4,
+      "label": "Panne, surcharge ou limite d'usage : quel message avez-vous ?",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-finance-pme.json",
       "slug": "claude-finance-pme",
       "route": "/ressources/guides/claude-finance-pme",
@@ -11022,7 +11196,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "hermes-agent",
       "route": "/ressources/guides/hermes-agent",
       "index": 4,
-      "label": "Ce qu'il faut pour faire tourner Hermes Agent",
+      "label": "Ce qu'il faut pour faire tourner Hermes",
       "variant": "editorial",
       "background": "paper"
     },
@@ -11032,7 +11206,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "hermes-agent",
       "route": "/ressources/guides/hermes-agent",
       "index": 10,
-      "label": "Les postes de coût de Hermes Agent, un par un",
+      "label": "Les postes de coût d'Hermes, un par un",
       "variant": "editorial",
       "background": "paper-2"
     },
@@ -11204,6 +11378,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "label": "Trois budgets mensuels de fonctionnement, hypothèses écrites",
       "variant": "editorial",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 5,
+      "label": "Nod, workflow n8n, ou les deux : qui fait quoi",
+      "variant": "editorial",
+      "background": "paper-2"
     },
     {
       "collection": "guides",
@@ -11681,7 +11865,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "hermes-agent",
       "route": "/ressources/guides/hermes-agent",
       "index": 5,
-      "label": "Hermes Agent en quatre dates",
+      "label": "Hermes en quatre dates",
       "background": "paper-2"
     },
     {
@@ -12617,6 +12801,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 9,
+      "label": "Ce que vous nous demandez sur les CRM",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/mistral-vs-claude-pme.json",
       "slug": "mistral-vs-claude-pme",
       "route": "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -12874,6 +13067,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-duet",
       "index": 19,
       "label": "Questions fréquentes sur Claude Duet",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 10,
+      "label": "Claude en panne : questions fréquentes",
       "background": "paper"
     },
     {
@@ -13153,6 +13355,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/n8n-prix",
       "index": 16,
       "label": "Prix de n8n : questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 13,
+      "label": "Questions fréquentes sur Nod de n8n",
       "background": "paper"
     },
     {
@@ -14551,6 +14762,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 11,
+      "label": "Le bon CRM se choisit sur votre processus, pas sur une grille de prix.",
+      "background": "ink"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/mistral-vs-claude-pme.json",
       "slug": "mistral-vs-claude-pme",
       "route": "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -14808,6 +15028,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-duet",
       "index": 21,
       "label": "Un agent qui travaille pour vous, sans attendre une liste d'attente.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 11,
+      "label": "Vos automatisations Claude tiennent-elles un jour de panne ?",
       "background": "ink"
     },
     {
@@ -15087,6 +15316,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/n8n-prix",
       "index": 17,
       "label": "n8n Cloud ou auto-hébergé : décidez avant le premier workflow.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 14,
+      "label": "Une tâche en tête ? En 45 minutes, on vous dit si c'est Nod, un workflow n8n ou rien du tout.",
       "background": "ink"
     },
     {
@@ -15850,7 +16088,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
       "index": 0,
-      "label": "Chatbot et agent IA pour votre service client",
+      "label": "Chatbot SAV et agent IA pour votre service client",
       "background": "paper"
     },
     {
@@ -15859,7 +16097,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "agent-traitement-documents",
       "route": "/services/agent-traitement-documents",
       "index": 0,
-      "label": "Agent IA de traitement de documents : factures, devis, contrats",
+      "label": "Automatisation des factures par un agent IA de traitement de documents",
       "background": "paper"
     },
     {
@@ -15985,7 +16223,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "redaction-seo-contenu",
       "route": "/services/redaction-seo-contenu",
       "index": 0,
-      "label": "Agence de rédaction SEO : des articles qui répondent à une requête, relus et signés.",
+      "label": "Agence de rédaction SEO pour PME : des articles qui répondent à une requête, relus et signés.",
       "background": "paper"
     },
     {
@@ -16030,7 +16268,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "shopify",
       "route": "/services/shopify",
       "index": 0,
-      "label": "Agence Shopify : votre boutique en ligne, créée, refondue ou migrée.",
+      "label": "Agence Shopify : création, refonte, migration et maintenance de votre site.",
       "background": "paper"
     },
     {
@@ -16039,7 +16277,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "site-web-ia",
       "route": "/services/site-web-ia",
       "index": 0,
-      "label": "Agence site web : un site qui vend, pas une vitrine qui dort.",
+      "label": "Création de site internet pour PME : un site qui vend, pas une vitrine qui dort.",
       "background": "paper"
     },
     {
@@ -16057,7 +16295,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "systeme-acquisition",
       "route": "/services/systeme-acquisition",
       "index": 0,
-      "label": "Des outils de visibilité web pour générer des leads B2B.",
+      "label": "Acquisition client B2B : des outils de visibilité web pour générer des leads.",
       "background": "paper"
     },
     {
@@ -16066,7 +16304,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "systeme-commercial",
       "route": "/services/systeme-commercial",
       "index": 0,
-      "label": "Un développement commercial B2B sur une seule base.",
+      "label": "Un système commercial B2B sur une seule base.",
       "background": "paper"
     },
     {
@@ -16120,7 +16358,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "maintenance-growth",
       "route": "src/content/services/maintenance-growth.json",
       "index": 0,
-      "label": "Maintenance de site internet : la maintenance qui fait vivre votre site.",
+      "label": "Agence de maintenance de site web : la maintenance qui fait vivre votre site internet.",
       "background": "paper"
     },
     {
@@ -16176,7 +16414,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "generer-plus-de-leads",
       "route": "/cas-usages/generer-plus-de-leads",
       "index": 0,
-      "label": "Automatiser le suivi commercial",
+      "label": "Automatiser le suivi des leads",
       "background": "paper"
     },
     {
@@ -16212,7 +16450,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "standardiser-processus",
       "route": "/cas-usages/standardiser-processus",
       "index": 0,
-      "label": "Standardiser et automatiser les tâches administratives",
+      "label": "Standardisation des procédés administratifs : écrire, puis automatiser",
       "background": "paper"
     },
     {
@@ -16221,7 +16459,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
       "index": 0,
-      "label": "Automatisation du service client et du SAV",
+      "label": "IA et automatisation du service client et du SAV",
       "background": "paper"
     },
     {
@@ -16230,7 +16468,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "conformite-ia",
       "route": "/conformite-ia",
       "index": 0,
-      "label": "Conformité IA : AI Act et RGPD pour les PME",
+      "label": "Conformité AI Act et RGPD : ce que doit régler une PME qui utilise l'IA",
       "background": "paper"
     },
     {
@@ -16329,7 +16567,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "strasbourg",
       "route": "/implantations/strasbourg",
       "index": 0,
-      "label": "Agence IA et automatisation à Strasbourg",
+      "label": "Agence IA à Strasbourg : agents LLM et automatisation",
       "background": "paper"
     },
     {
@@ -16347,7 +16585,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "chatgpt-claude-gemini-perplexity-pme",
       "route": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
       "index": 0,
-      "label": "ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 ?",
+      "label": "ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 pour une PME ?",
       "background": "paper"
     },
     {
@@ -16442,6 +16680,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 0,
+      "label": "Meilleur CRM pour PME : HubSpot, Pipedrive ou Salesforce",
+      "background": "paper"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/mistral-vs-claude-pme.json",
       "slug": "mistral-vs-claude-pme",
       "route": "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -16527,7 +16774,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "agent-sav-architecture",
       "route": "/ressources/guides/agent-sav-architecture",
       "index": 0,
-      "label": "Agent IA de service client (SAV) : architecture, garde-fous, mesure",
+      "label": "Architecture d'un agent IA de SAV : garde-fous, mesure",
       "background": "paper"
     },
     {
@@ -16694,6 +16941,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 0,
+      "label": "Claude en panne : vérifier, contourner",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-finance-pme.json",
       "slug": "claude-finance-pme",
       "route": "/ressources/guides/claude-finance-pme",
@@ -16707,7 +16963,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 0,
-      "label": "Prix de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
+      "label": "Prix de l'abonnement Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
       "background": "paper"
     },
     {
@@ -16815,7 +17071,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "cout-integration-claude-pme",
       "route": "/ressources/guides/cout-integration-claude-pme",
       "index": 0,
-      "label": "Combien coûte une intégration Claude en PME ?",
+      "label": "Combien coûte une intégration Claude en PME ? Le prix en deux factures",
       "background": "paper"
     },
     {
@@ -16860,7 +17116,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "financement-formation-ia-opco",
       "route": "/ressources/guides/financement-formation-ia-opco",
       "index": 0,
-      "label": "Financer une formation IA par l'OPCO : devis, convention, paiement",
+      "label": "Financement d'une formation IA par l'OPCO : devis, convention, paiement",
       "background": "paper"
     },
     {
@@ -16969,6 +17225,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/n8n-prix",
       "index": 0,
       "label": "n8n prix 2026 : tarifs et coût complet pour une PME",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 0,
+      "label": "Nod de n8n : l'agent personnel, et ce qu'une PME peut lui confier",
       "background": "paper"
     },
     {
@@ -17094,7 +17359,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "applications-internes",
       "route": "/services/applications-internes",
       "index": 0,
-      "label": "Application métier et logiciel sur mesure",
+      "label": "Agence de logiciel métier : application sur mesure",
       "background": "paper"
     },
     {
@@ -17166,7 +17431,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "integration-claude",
       "route": "/services/integration-claude",
       "index": 0,
-      "label": "Intégration de Claude dans votre entreprise",
+      "label": "Agence d'intégration de Claude dans votre entreprise",
       "background": "paper"
     },
     {
@@ -17202,7 +17467,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "landing-pages-tunnels",
       "route": "/services/landing-pages-tunnels",
       "index": 0,
-      "label": "Création de landing page : une page qui convertit et trie vos leads.",
+      "label": "Création de landing page pour PME : une page qui convertit et trie vos leads.",
       "background": "paper"
     },
     {
@@ -17229,7 +17494,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "sequences-de-suivi",
       "route": "/services/sequences-de-suivi",
       "index": 0,
-      "label": "Relance automatisée des devis et des factures",
+      "label": "Relance automatique des devis et des factures",
       "background": "paper"
     },
     {
@@ -17732,6 +17997,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 3,
+      "label": "Ce que n8n publie sur Nod",
+      "variant": "accent",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/openclaw.json",
       "slug": "openclaw",
       "route": "/ressources/guides/openclaw",
@@ -17914,6 +18189,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-duet",
       "index": 15,
       "label": "Avant de laisser un agent agir en votre nom : le kit conformité et administration de Claude",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 8,
+      "label": "#8",
       "background": "ink"
     },
     {
@@ -18121,6 +18405,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "index": 13,
       "label": "Avant qu'un agent clique à votre place, écrivez ce qu'il peut faire : recevez le modèle de charte IA en PDF",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 11,
+      "label": "Le modèle de charte IA à signer avant d'installer un agent",
       "background": "ink"
     },
     {
@@ -18581,7 +18874,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "hermes-agent",
       "route": "/ressources/guides/hermes-agent",
       "index": 21,
-      "label": "Hermes Agent publie vite. Soyez prévenu des versions qui comptent.",
+      "label": "Hermes publie vite. Soyez prévenu des versions qui comptent.",
       "background": "paper-3"
     },
     {
@@ -19613,6 +19906,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 5,
+      "label": "Claude est vraiment en panne : cinq gestes, dans cet ordre",
+      "background": "paper-3"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
@@ -19807,6 +20109,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/n8n-prix",
       "index": 13,
       "label": "Chiffrer votre cas en cinq étapes",
+      "background": "paper-3"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 9,
+      "label": "Essayer Nod en une semaine, sans exposer vos comptes",
       "background": "paper-3"
     },
     {
@@ -20884,6 +21195,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/meilleurs-crm-pme.json",
+      "slug": "meilleurs-crm-pme",
+      "route": "/ressources/comparatifs/meilleurs-crm-pme",
+      "index": 8,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/mistral-vs-claude-pme.json",
       "slug": "mistral-vs-claude-pme",
       "route": "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -21140,6 +21460,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
       "index": 18,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 9,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -21421,6 +21750,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 15,
       "label": "Pour aller plus loin",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 12,
+      "label": "Les services",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -22140,6 +22478,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-en-panne.json",
+      "slug": "claude-en-panne",
+      "route": "/ressources/guides/claude-en-panne",
+      "index": 6,
+      "label": "Faut-il un plan de continuité pour Claude ?",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-for-small-business.json",
       "slug": "claude-for-small-business",
       "route": "/ressources/guides/claude-for-small-business",
@@ -22243,7 +22590,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "hermes-agent",
       "route": "/ressources/guides/hermes-agent",
       "index": 13,
-      "label": "Hermes Agent en PME : à confier, à ne pas confier",
+      "label": "Hermes en PME : à confier, à ne pas confier",
       "background": "paper"
     },
     {
@@ -22307,6 +22654,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/n8n-prix",
       "index": 12,
       "label": "Quand n8n vaut son prix, et quand il ne le vaut pas",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/nod-n8n.json",
+      "slug": "nod-n8n",
+      "route": "/ressources/guides/nod-n8n",
+      "index": 8,
+      "label": "Ce que je confierais à Nod dans une PME, et ce que je garderais",
       "background": "paper"
     },
     {

@@ -256,7 +256,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Chatbot et agent IA pour votre service client",
+        "label": "Chatbot SAV et agent IA pour votre service client",
         "background": "paper"
       },
       {
@@ -361,7 +361,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Agent IA de traitement de documents : factures, devis, contrats",
+        "label": "Automatisation des factures par un agent IA de traitement de documents",
         "background": "paper"
       },
       {
@@ -696,7 +696,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Application métier et logiciel sur mesure",
+        "label": "Agence de logiciel métier : application sur mesure",
         "background": "paper"
       },
       {
@@ -2064,7 +2064,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Intégration de Claude dans votre entreprise",
+        "label": "Agence d'intégration de Claude dans votre entreprise",
         "background": "paper"
       },
       {
@@ -2332,7 +2332,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Création de landing page : une page qui convertit et trie vos leads.",
+        "label": "Création de landing page pour PME : une page qui convertit et trie vos leads.",
         "background": "paper"
       },
       {
@@ -2962,7 +2962,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Agence de rédaction SEO : des articles qui répondent à une requête, relus et signés.",
+        "label": "Agence de rédaction SEO pour PME : des articles qui répondent à une requête, relus et signés.",
         "background": "paper"
       },
       {
@@ -3194,7 +3194,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/services/sequences-de-suivi",
-    "title": "Relance automatisée des devis et des factures · Waimia",
+    "title": "Relance automatique des devis et des factures · Waimia",
     "group": "offres",
     "collection": "services",
     "file": "services/sequences-de-suivi.json",
@@ -3202,7 +3202,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Relance automatisée des devis et des factures",
+        "label": "Relance automatique des devis et des factures",
         "background": "paper"
       },
       {
@@ -3284,7 +3284,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Agence site web : un site qui vend, pas une vitrine qui dort.",
+        "label": "Création de site internet pour PME : un site qui vend, pas une vitrine qui dort.",
         "background": "paper"
       },
       {
@@ -3439,7 +3439,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Agence Shopify : votre boutique en ligne, créée, refondue ou migrée.",
+        "label": "Agence Shopify : création, refonte, migration et maintenance de votre site.",
         "background": "paper"
       },
       {
@@ -3749,7 +3749,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Des outils de visibilité web pour générer des leads B2B.",
+        "label": "Acquisition client B2B : des outils de visibilité web pour générer des leads.",
         "background": "paper"
       },
       {
@@ -3809,7 +3809,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-masthead-card",
-        "label": "Un développement commercial B2B sur une seule base.",
+        "label": "Un système commercial B2B sur une seule base.",
         "background": "paper"
       },
       {
@@ -4341,11 +4341,29 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/secteurs/immobilier",
+    "title": "IA immobilier : ce qu'une agence ou un gestionnaire peut automatiser",
+    "group": "secteurs",
+    "collection": "secteurs",
+    "file": "secteurs/immobilier.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/secteurs/industrie",
-    "title": "Site web et IA pour les PME industrielles : rendre votre savoir-faire lisible et captable",
+    "title": "IA et site web pour les PME de l'industrie : rendre votre savoir-faire lisible et captable",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/industrie.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/secteurs/juridique",
+    "title": "Avocat IA : ce qu'un cabinet ou une étude notariale peut automatiser",
+    "group": "secteurs",
+    "collection": "secteurs",
+    "file": "secteurs/juridique.json",
     "editable": false,
     "sections": []
   },
@@ -4355,6 +4373,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/liberal-independant.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/secteurs/rh-recrutement",
+    "title": "IA recrutement : ce qu'une PME peut automatiser, et ce que l'AI Act encadre",
+    "group": "secteurs",
+    "collection": "secteurs",
+    "file": "secteurs/rh-recrutement.json",
     "editable": false,
     "sections": []
   },
@@ -4369,7 +4396,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/startup-logiciel",
-    "title": "IA pour startups et éditeurs de logiciel : produit, support et ventes",
+    "title": "Intégrer l'IA dans son SaaS : produit, support et ventes, pour startups et éditeurs",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/startup-logiciel.json",
@@ -4647,7 +4674,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Automatiser le suivi commercial",
+        "label": "Automatiser le suivi des leads",
         "background": "paper"
       },
       {
@@ -4896,7 +4923,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-usages/standardiser-processus",
-    "title": "Standardiser et automatiser l'administratif en PME · Waimia",
+    "title": "Standardisation des procédés administratifs en PME · Waimia",
     "group": "cas-usages",
     "collection": "cas-usages",
     "file": "cas-usages/standardiser-processus.json",
@@ -4904,7 +4931,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Standardiser et automatiser les tâches administratives",
+        "label": "Standardisation des procédés administratifs : écrire, puis automatiser",
         "background": "paper"
       },
       {
@@ -4954,7 +4981,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Automatisation du service client et du SAV",
+        "label": "IA et automatisation du service client et du SAV",
         "background": "paper"
       },
       {
@@ -5202,7 +5229,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 ?",
+        "label": "ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 pour une PME ?",
         "background": "paper"
       },
       {
@@ -6088,6 +6115,78 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/comparatifs/meilleurs-crm-pme",
+    "title": "Meilleur CRM pour PME : HubSpot, Pipedrive ou Salesforce",
+    "group": "ressources",
+    "collection": "comparatifs",
+    "file": "comparatifs/meilleurs-crm-pme.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Meilleur CRM pour PME : HubSpot, Pipedrive ou Salesforce",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#1",
+        "background": "paper-2"
+      },
+      {
+        "type": "decision-list",
+        "label": "Mon verdict, profil de PME par profil",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "HubSpot, Pipedrive, Salesforce : critère par critère",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
+        "type": "data-table",
+        "label": "Ce que coûte chaque offre, par siège et par mois",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-callout",
+        "label": "#6",
+        "variant": "warn",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Ce que vous nous demandez sur les CRM",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Le bon CRM se choisit sur votre processus, pas sur une grille de prix.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/comparatifs/mistral-vs-claude-pme",
     "title": "Mistral AI vs Claude : lequel choisir en PME · Waimia",
     "group": "ressources",
@@ -6801,7 +6900,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/ressources/guides/agent-sav-architecture",
-    "title": "Agent IA de service client (SAV) : architecture, garde-fous, mesure",
+    "title": "Architecture d'un agent IA de SAV : garde-fous, mesure",
     "group": "ressources",
     "collection": "guides",
     "file": "guides/agent-sav-architecture.json",
@@ -6809,7 +6908,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agent IA de service client (SAV) : architecture, garde-fous, mesure",
+        "label": "Architecture d'un agent IA de SAV : garde-fous, mesure",
         "background": "paper"
       },
       {
@@ -8687,6 +8786,77 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/claude-en-panne",
+    "title": "Claude en panne : vérifier, contourner",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/claude-en-panne.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Claude en panne : vérifier, contourner",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Panne, surcharge ou limite d'usage : quel message avez-vous ?",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Claude est vraiment en panne : cinq gestes, dans cet ordre",
+        "background": "paper-3"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Faut-il un plan de continuité pour Claude ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "#8",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Claude en panne : questions fréquentes",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Vos automatisations Claude tiennent-elles un jour de panne ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/claude-finance-pme",
     "title": "Claude pour la finance d'une PME : factures fournisseurs, clôture, trésorerie",
     "group": "ressources",
@@ -8787,7 +8957,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Prix de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
+        "label": "Prix de l'abonnement Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
         "background": "paper"
       },
       {
@@ -10068,7 +10238,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Combien coûte une intégration Claude en PME ?",
+        "label": "Combien coûte une intégration Claude en PME ? Le prix en deux factures",
         "background": "paper"
       },
       {
@@ -10505,7 +10675,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Financer une formation IA par l'OPCO : devis, convention, paiement",
+        "label": "Financement d'une formation IA par l'OPCO : devis, convention, paiement",
         "background": "paper"
       },
       {
@@ -10820,13 +10990,13 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-table-block",
-        "label": "Ce qu'il faut pour faire tourner Hermes Agent",
+        "label": "Ce qu'il faut pour faire tourner Hermes",
         "variant": "editorial",
         "background": "paper"
       },
       {
         "type": "editorial-timeline",
-        "label": "Hermes Agent en quatre dates",
+        "label": "Hermes en quatre dates",
         "background": "paper-2"
       },
       {
@@ -10852,7 +11022,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-table-block",
-        "label": "Les postes de coût de Hermes Agent, un par un",
+        "label": "Les postes de coût d'Hermes, un par un",
         "variant": "editorial",
         "background": "paper-2"
       },
@@ -10868,7 +11038,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "tech-when-dual",
-        "label": "Hermes Agent en PME : à confier, à ne pas confier",
+        "label": "Hermes en PME : à confier, à ne pas confier",
         "background": "paper"
       },
       {
@@ -10908,7 +11078,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "newsletter-signup-section",
-        "label": "Hermes Agent publie vite. Soyez prévenu des versions qui comptent.",
+        "label": "Hermes publie vite. Soyez prévenu des versions qui comptent.",
         "background": "paper-3"
       },
       {
@@ -11741,6 +11911,93 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "n8n Cloud ou auto-hébergé : décidez avant le premier workflow.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/ressources/guides/nod-n8n",
+    "title": "Nod de n8n : l'agent personnel, ce qu'une PME peut lui confier",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/nod-n8n.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Nod de n8n : l'agent personnel, et ce qu'une PME peut lui confier",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper"
+      },
+      {
+        "type": "key-metric-grid",
+        "label": "Ce que n8n publie sur Nod",
+        "variant": "accent",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Nod, workflow n8n, ou les deux : qui fait quoi",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper-2"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Ce que je confierais à Nod dans une PME, et ce que je garderais",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "Essayer Nod en une semaine, sans exposer vos comptes",
+        "background": "paper-3"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "Le modèle de charte IA à signer avant d'installer un agent",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Les services",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur Nod de n8n",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Une tâche en tête ? En 45 minutes, on vous dit si c'est Nod, un workflow n8n ou rien du tout.",
         "background": "ink"
       }
     ]
@@ -12790,7 +13047,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/ressources/outils/calculateur-roi-ia",
-    "title": "Calculateur ROI IA : temps récupérable et budget maximal",
+    "title": "Calcul du ROI IA : temps récupérable et budget maximal",
     "group": "ressources",
     "collection": "outils",
     "file": "outils/calculateur-roi-ia.json",
@@ -13680,7 +13937,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/ia-equipe-commerciale",
-    "title": "IA pour équipe commerciale : préparer les rendez-vous, prospecter dans les règles, tenir le CRM",
+    "title": "IA pour la prospection commerciale : préparer les rendez-vous, écrire dans les règles, tenir le CRM",
     "group": "blog",
     "collection": "blog",
     "file": "blog/ia-equipe-commerciale.json",
@@ -13869,7 +14126,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/plafond-depense-api-ia",
-    "title": "Plafonner la dépense d'une API d'IA : OpenAI, Claude et Mistral",
+    "title": "Plafond de dépense d'une API d'IA : OpenAI, Claude et Mistral",
     "group": "blog",
     "collection": "blog",
     "file": "blog/plafond-depense-api-ia.json",
@@ -13914,7 +14171,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/blog/registre-maitrise-ia-article-4",
-    "title": "Registre de maîtrise de l'IA : la trace de l'article 4 de l'AI Act, modèle à copier",
+    "title": "Registre des usages IA : la trace de l'article 4 de l'AI Act, modèle à copier",
     "group": "blog",
     "collection": "blog",
     "file": "blog/registre-maitrise-ia-article-4.json",
@@ -14185,7 +14442,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Conformité IA : AI Act et RGPD pour les PME",
+        "label": "Conformité AI Act et RGPD : ce que doit régler une PME qui utilise l'IA",
         "background": "paper"
       },
       {
@@ -14731,7 +14988,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agence IA et automatisation à Strasbourg",
+        "label": "Agence IA à Strasbourg : agents LLM et automatisation",
         "background": "paper"
       },
       {
@@ -14941,8 +15198,11 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/secteurs/e-commerce",
       "/secteurs/esn",
       "/secteurs/formation",
+      "/secteurs/immobilier",
       "/secteurs/industrie",
+      "/secteurs/juridique",
       "/secteurs/liberal-independant",
+      "/secteurs/rh-recrutement",
       "/secteurs/services-b2b",
       "/secteurs/startup-logiciel",
       "/secteurs/therapeutes"
@@ -15001,6 +15261,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+      "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/comparatifs/n8n-vs-make",
       "/ressources/comparatifs/n8n-vs-make-vs-zapier",
@@ -15032,6 +15293,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/claude-design",
       "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
+      "/ressources/guides/claude-en-panne",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -15063,6 +15325,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
       "/ressources/guides/n8n-auto-heberge-rgpd",
       "/ressources/guides/n8n-prix",
+      "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
       "/ressources/guides/quel-modele-claude-choisir",
