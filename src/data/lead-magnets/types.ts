@@ -35,6 +35,12 @@ export interface LeadMagnetPage {
   /** Extrait court en HTML (10 % du contenu au plus ; jamais le contenu complet). */
   extract_fr: string;
   extract_en: string;
+  /**
+   * Texte indexable en clair (gabarit G5 : 300 à 800 mots), en HTML, rendu entre « Pour qui » et l'extrait.
+   * Reprend le contenu réel du livrable (sommaire, PDF source) sans le livrer en entier.
+   */
+  body_fr?: string;
+  body_en?: string;
   faq_fr: LeadMagnetFaq[];
   faq_en: LeadMagnetFaq[];
   /** Chemins de pages liées (JSON-LD `relatedLink`) ; le bloc visible vient du maillage calculé (internal-mesh). */
