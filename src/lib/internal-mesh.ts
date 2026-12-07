@@ -73,7 +73,7 @@ const LINKS_PER_TOPIC = 3;
  * (src/data/taxonomies.ts), sauf `claude` dont le pilier est un guide : la page de service
  * est alors l'intégration Claude. Une page absente ou noindex est ignorée (filtre `live`).
  */
-const MONEY_PAGE: Record<Topic, string> = Object.fromEntries(
+export const MONEY_PAGE: Record<Topic, string> = Object.fromEntries(
   Object.entries(SILOS).map(([silo, def]) => [silo, silo === 'claude' ? '/services/integration-claude' : def.pillar]),
 ) as Record<Topic, string>;
 /** Natures de page qui portent le lien vers la page de service de leur silo. */
@@ -411,7 +411,6 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-cabinet-conseil': { label_fr: 'IA en cabinet de conseil : propositions, synthèses, slides', label_en: 'AI for consulting firms: proposals, slides', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/ia-cabinet-comptable': { label_fr: 'IA en cabinet comptable : balance, pièces, bilan', label_en: 'AI for accounting firms: balance, documents', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-artisan-batiment': { label_fr: 'IA pour artisan du bâtiment : devis, chantier, relances', label_en: 'AI for building trades: quotes, site reports', kind: 'article', topics: ['conseil', 'commercial'] },
-  '/blog/claude-extension-chrome': { label_fr: 'Extension Claude pour Chrome : installer et dépanner', label_en: 'Claude extension for Chrome: install and troubleshoot', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-cowork-windows': { label_fr: 'Claude Cowork sur Windows : installation et limites', label_en: 'Claude Cowork on Windows: installation and limits', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-max-pme': { label_fr: 'Claude Max en PME : pour qui, et quand Pro suffit', label_en: 'Claude Max for an SMB: who it is for', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/ia-e-commercant': { label_fr: 'IA pour e-commerçant : fiches produits, avis, visuels', label_en: 'AI for online shops: product pages, reviews', kind: 'article', topics: ['conseil', 'commercial'] },
@@ -422,7 +421,6 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-esn': { label_fr: "IA pour ESN : appels d'offres, dossiers, staffing", label_en: 'AI for IT services firms: tenders, staffing', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/claude-chatgpt-mistral-offres-equipe': { label_fr: 'Claude Team, ChatGPT Business ou Mistral Vibe Team : comparatif', label_en: 'Claude Team, ChatGPT Business or Mistral Vibe Team compared', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-pro-vs-team': { label_fr: 'Claude Pro ou Team : lequel choisir', label_en: 'Claude Pro vs Team: which to choose', kind: 'article', topics: ['claude', 'conseil'] },
-  '/blog/claude-max-ou-team-petite-equipe': { label_fr: 'Claude Max, Ultra ou Team : coût pour 3 à 10 personnes', label_en: 'Claude Max, Ultra or Team: cost for 3 to 10 people', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/chatgpt-pro-ou-business-petite-equipe': { label_fr: 'ChatGPT Pro ou Business : coût pour 3 à 10 personnes', label_en: 'ChatGPT Pro or Business: cost for 3 to 10 people', kind: 'article', topics: ['conseil', 'claude'] },
   '/blog/risques-claude-pme': { label_fr: 'Risques de Claude en PME : 8 risques et leurs réglages', label_en: 'Risks of Claude in a small business', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/questionnaire-securite-ia': { label_fr: "Questionnaire de sécurité client : répondre avec l'IA", label_en: 'Customer security questionnaires with AI', kind: 'article', topics: ['conformite', 'claude'] },
@@ -931,7 +929,7 @@ export function meshForRessource(ressource: RessourceMeshInput = {}, lang: Lang 
  * et comparatifs qui ne lient pas déjà leur page de service (`injectTunnel`).
  * Voix : docs/directives/04-voix-redactionnelle.md.
  */
-const TUNNEL_SERVICE_CALL: Record<Topic, { fr: string; label_fr: string; en: string; label_en: string }> = {
+export const TUNNEL_SERVICE_CALL: Record<Topic, { fr: string; label_fr: string; en: string; label_en: string }> = {
   automatisation: {
     fr: "Choisir la tâche ne suffit pas, il faut qu'elle tourne sans que personne la surveille. C'est ce que nous construisons, sur vos outils et avec vos accès.",
     label_fr: "Voir l'automatisation des processus",

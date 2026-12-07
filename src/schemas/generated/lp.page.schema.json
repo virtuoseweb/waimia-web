@@ -41,6 +41,27 @@
       "type": "string",
       "format": "uri"
     },
+    "callPromise_fr": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 110
+    },
+    "callPromise_en": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 110
+    },
+    "cta_intent": {
+      "type": "string",
+      "enum": [
+        "formation",
+        "prestataire",
+        "outil",
+        "comprendre",
+        "projet-dev",
+        "n8n"
+      ]
+    },
     "seo": {
       "type": "object",
       "properties": {

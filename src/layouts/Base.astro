@@ -344,10 +344,16 @@ if (meshDelegated && meshHandoff) meshHandoff.mesh = autoMesh;
           try {
             const a = e.target instanceof Element ? e.target.closest('a[href]') : null;
             if (!a || !window.umami || typeof window.umami.track !== 'function') return;
-            const name = ctaOf(a);
+            // Blocs d'intention des billets (data-cta-intent, milieu et fin) : l'intention est jointe au clic,
+            // et un lien de service ou de formation, ignoré par ctaOf, est compté en `cta_intent`.
+            const box = a.closest('[data-cta-intent]');
+            const intent = box ? box.getAttribute('data-cta-intent') : null;
+            const name = ctaOf(a) || (intent ? 'cta_intent' : null);
             if (!name) return;
             const zone = a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : 'page';
-            window.umami.track(name, { page: location.pathname, zone, cible: (a.getAttribute('href') || '').slice(0, 120) });
+            const data = { page: location.pathname, zone, cible: (a.getAttribute('href') || '').slice(0, 120) };
+            if (intent && box) { data.intent = intent; data.bloc = box.getAttribute('data-cta-slot') || ''; }
+            window.umami.track(name, data);
           } catch (_) { /* mesure seulement */ }
         }, true);
         // Profondeur de lecture des articles et ressources (50 % puis 90 %), une fois par page :

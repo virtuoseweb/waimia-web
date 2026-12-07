@@ -99,6 +99,11 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/ressources/guides/ai-act-pme-calendrier': '/blog/ai-act-pme-utilisatrice-ia',
   '/blog/ia-rh-pme': '/cas-usages/rh',
   '/blog/chatbot-rh-pme': '/cas-usages/rh',
+  // Fusions du lot F (7 décembre 2026) : coût Max, Ultra ou Team versé dans le guide prix de Claude
+  // (section « max-ou-team »), installation et dépannage de l'extension versés dans le guide Claude in
+  // Chrome. Fichiers conservés (noindex), liens entrants repointés.
+  '/blog/claude-max-ou-team-petite-equipe': '/ressources/guides/claude-fonctionnalites-pme',
+  '/blog/claude-extension-chrome': '/ressources/guides/claude-in-chrome-entreprise',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */

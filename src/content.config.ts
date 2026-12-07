@@ -4,6 +4,7 @@
 
 import { defineCollection, reference, z } from 'astro:content';
 import { SILO_KEYS } from './data/taxonomies';
+import { CTA_INTENTS } from './data/cta-intents';
 import { glob as rawGlob } from 'astro/loaders';
 import { applyPricingTokens, PRICING_TOKENS_SIGNATURE } from './data/pricing';
 import { sectionsArraySchema } from '@waimia/ds-kernel';
@@ -59,6 +60,9 @@ const baseFields = {
   // du silo. Texte seul, sans prix ni chiffre.
   callPromise_fr: z.string().min(10).max(110).optional(),
   callPromise_en: z.string().min(10).max(110).optional(),
+  // Intention de lecture : choisit le CTA du milieu et de fin des billets (src/lib/cta-intent.ts).
+  // Absent : défaut calculé par collection, silo et slug. Liste unique : src/data/cta-intents.ts.
+  cta_intent: z.enum(CTA_INTENTS).optional(),
   seo: seoBlock,
   faq_fr: faqArray,
   faq_en: faqArray,

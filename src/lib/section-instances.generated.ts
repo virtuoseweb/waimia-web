@@ -1181,7 +1181,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 14,
+      "index": 15,
       "label": "Quand acheter et configurer Claude seul, quand se faire accompagner",
       "background": "paper-2"
     },
@@ -2651,7 +2651,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 13,
+      "index": 14,
       "label": "La règle de choix, cas par cas",
       "background": "paper"
     },
@@ -7364,6 +7364,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 7,
       "label": "#7",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-fonctionnalites-pme.json",
+      "slug": "claude-fonctionnalites-pme",
+      "route": "/ressources/guides/claude-fonctionnalites-pme",
+      "index": 8,
+      "label": "#8",
       "background": "paper"
     },
     {
@@ -7371,8 +7380,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 9,
-      "label": "#9",
+      "index": 10,
+      "label": "#10",
       "background": "paper"
     },
     {
@@ -7380,8 +7389,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 11,
-      "label": "#11",
+      "index": 12,
+      "label": "#12",
       "background": "paper"
     },
     {
@@ -7551,8 +7560,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-in-chrome-entreprise.json",
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
-      "index": 11,
-      "label": "#11",
+      "index": 9,
+      "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-in-chrome-entreprise.json",
+      "slug": "claude-in-chrome-entreprise",
+      "route": "/ressources/guides/claude-in-chrome-entreprise",
+      "index": 12,
+      "label": "#12",
       "background": "paper"
     },
     {
@@ -10654,7 +10672,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 10,
+      "index": 11,
       "label": "Fonctionnalités, administration et données : la matrice par offre",
       "background": "paper-3"
     },
@@ -12863,7 +12881,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 18,
+      "index": 19,
       "label": "Prix et offres de Claude : questions fréquentes",
       "background": "paper"
     },
@@ -12899,7 +12917,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-in-chrome-entreprise.json",
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
-      "index": 14,
+      "index": 15,
       "label": "Claude in Chrome en entreprise : questions fréquentes",
       "background": "paper"
     },
@@ -14066,7 +14084,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 8,
+      "index": 9,
       "label": "Trois fonctionnalités qui changent le travail d'une PME",
       "background": "paper-2"
     },
@@ -14797,7 +14815,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 19,
+      "index": 20,
       "label": "Savoir quelle offre Claude prendre, et pour combien de sièges, avant la première facture.",
       "background": "ink"
     },
@@ -14833,7 +14851,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-in-chrome-entreprise.json",
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
-      "index": 15,
+      "index": 16,
       "label": "Une liste de sites, une règle d'une page, un groupe pilote : avant l'installation.",
       "background": "ink"
     },
@@ -16716,7 +16734,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
       "index": 0,
-      "label": "Extension Claude in Chrome en entreprise : installer, régler, encadrer",
+      "label": "Claude in Chrome : installer l'extension, usages et sécurité en entreprise",
       "background": "paper"
     },
     {
@@ -17903,7 +17921,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 12,
+      "index": 13,
       "label": "Le guide d'achat Claude pour PME : plan, coût, configuration",
       "background": "ink"
     },
@@ -17939,7 +17957,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-in-chrome-entreprise.json",
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
-      "index": 12,
+      "index": 13,
       "label": "Avant de déployer à l'équipe : recevez le kit conformité et administration de Claude",
       "background": "ink"
     },
@@ -18490,7 +18508,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 17,
+      "index": 18,
       "label": "Les offres Claude changent vite. Soyez prévenu quand ça vous concerne.",
       "background": "ink"
     },
@@ -19589,7 +19607,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 15,
+      "index": 16,
       "label": "Comment Waimia déploie Claude dans une PME",
       "background": "paper-3"
     },
@@ -19625,7 +19643,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-in-chrome-entreprise.json",
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
-      "index": 10,
+      "index": 11,
       "label": "Comment mener un pilote en quatre temps ?",
       "background": "paper-2"
     },
@@ -21130,7 +21148,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 16,
+      "index": 17,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -21157,7 +21175,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-in-chrome-entreprise.json",
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
-      "index": 13,
+      "index": 14,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -22134,7 +22152,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-in-chrome-entreprise.json",
       "slug": "claude-in-chrome-entreprise",
       "route": "/ressources/guides/claude-in-chrome-entreprise",
-      "index": 9,
+      "index": 10,
       "label": "Que confier à Claude in Chrome, et que garder hors du navigateur ?",
       "background": "paper"
     },
