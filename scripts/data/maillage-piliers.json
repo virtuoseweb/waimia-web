@@ -1,0 +1,846 @@
+{
+  "$comment": "Plan de liens du rapport SEO chapitre 07 (7.3 par silo, 7.4 cas clients) en données, lu par scripts/check-maillage.mjs. Les URL sont résolues contre le build de production du 7 décembre 2026 (main 89a41f90) ; statut = présence dans ce build. ancreOrigine : rapport = ancre donnée par le rapport, proposee = ancre proposée ici, à valider avant pose. ancresExactes = requêtes de docs/seo/keywords.json dont target est le pilier ou ses équivalents, plus requete_cible de la carte thématique. Local (7.3, dernière ligne) et liens de menu : hors données, voir regles.",
+  "version": 1,
+  "sourceRapport": "rapport SEO complet, chapitre 07, sections 7.3 et 7.4",
+  "dateBuild": "2026-12-07",
+  "regles": {
+    "ancresExactesMax": 0.3,
+    "premierTiers": "1/3",
+    "local": "Chaque ville lie les 3 services les plus demandés localement (GSC) et 1 cas client ; les services lient les villes depuis un bloc « Nous intervenons à… ». Règle sans cible nommée : non mesurée par le script.",
+    "menu": "Les entrées « menu » du tableau 7.3 sont de la navigation : exclues du contextuel, non contrôlées."
+  },
+  "silos": [
+    {
+      "id": "agents-ia",
+      "nom": "Agents IA",
+      "origine": "rapport 7.3",
+      "carteSilos": [
+        "S2"
+      ],
+      "pilier": "/services/agents-ia",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "agent ia entreprise",
+        "agent ia 24/7 pour pme",
+        "agence de développement ia",
+        "agence chatbot ia",
+        "intégration des agents ia",
+        "agence agent ia",
+        "consultant chatbot ia",
+        "agence création agents ia",
+        "agent ia pour entreprise",
+        "agent ia sur mesure"
+      ],
+      "sources": [
+        {
+          "url": "/ressources/guides/agent-ia-definition",
+          "ancre": "agents IA pour entreprise",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/creer-agent-ia-claude",
+          "ancre": "faire concevoir un agent IA sur mesure",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/agent-ia-entreprise-exemples",
+          "ancre": "agent IA entreprise",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/agent-ia-vs-automatisation-classique-2026",
+          "ancre": "agents IA en entreprise",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/cout-agent-ia-toujours-actif",
+          "ancre": "déployer un agent IA",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/",
+          "ancre": "nos agents IA pour entreprise",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc service de la home, ancre non donnée par le rapport"
+        }
+      ]
+    },
+    {
+      "id": "automatisation",
+      "nom": "Automatisation des processus",
+      "origine": "rapport 7.3",
+      "carteSilos": [
+        "S3"
+      ],
+      "pilier": "/services/automatisations",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "automatisation ia",
+        "automatisation des processus",
+        "agence automatisation ia"
+      ],
+      "sources": [
+        {
+          "url": "/ressources/guides/taches-a-automatiser-pme",
+          "ancre": "automatisation des processus",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/roi-automatisation",
+          "ancre": "automatisation des processus",
+          "ancreOrigine": "rapport",
+          "statut": "presente",
+          "note": "rapport : idem"
+        },
+        {
+          "url": "/ressources/guides/automatisation-factures-fournisseurs-pme",
+          "ancre": "automatiser vos processus",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/devis-automatise",
+          "ancre": "automatiser vos processus",
+          "ancreOrigine": "rapport",
+          "statut": "presente",
+          "note": "rapport : idem"
+        },
+        {
+          "url": "/blog/relance-factures-impayees-automatique-pme",
+          "ancre": "automatiser vos processus",
+          "ancreOrigine": "rapport",
+          "statut": "presente",
+          "note": "rapport : idem"
+        }
+      ],
+      "note": "Le rapport cite aussi le menu comme source : liens de navigation, hors périmètre contextuel."
+    },
+    {
+      "id": "n8n",
+      "nom": "Automatisation n8n",
+      "origine": "rapport 7.3",
+      "carteSilos": [],
+      "pilier": "/services/automatisation-n8n",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "agence n8n",
+        "automatisation n8n",
+        "agence automatisation n8n",
+        "freelance n8n",
+        "expert n8n"
+      ],
+      "sources": [
+        {
+          "url": "/blog/n8n-c-est-quoi",
+          "ancre": "automatisation n8n pour PME",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/n8n-prix",
+          "ancre": "mettre en place n8n dans votre entreprise",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/n8n-auto-heberge-rgpd",
+          "ancre": "notre accompagnement n8n",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/comparatifs/n8n-vs-make",
+          "ancre": "agence n8n",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/trier-emails-entrant-claude-n8n",
+          "ancre": "faire construire ce workflow n8n",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/automatiser-relance-devis-n8n",
+          "ancre": "automatiser vos relances avec n8n",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/workflow-erreur-n8n-ia",
+          "ancre": "fiabiliser vos workflows n8n",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/formations/n8n",
+          "ancre": "notre service d'automatisation n8n",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/implantations/toulouse",
+          "ancre": "agence n8n à Toulouse",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        }
+      ],
+      "note": "Sous-silo de S3 (sous-pilier de la carte). « futurs templates n8n » du rapport : pages à venir, non listées."
+    },
+    {
+      "id": "claude",
+      "nom": "Claude et LLM en entreprise",
+      "origine": "rapport 7.3",
+      "carteSilos": [
+        "S4"
+      ],
+      "pilier": "/services/integration-claude",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "intégration ia",
+        "claude entreprise",
+        "agence claude",
+        "intégration claude"
+      ],
+      "sources": [
+        {
+          "url": "/blog/claude-pro-vs-team",
+          "ancre": "intégrateur Claude pour PME",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/claude-max-pme",
+          "ancre": "intégrer Claude dans votre entreprise",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/claude-code-skills",
+          "ancre": "intégration de Claude en entreprise",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/claude-cowork",
+          "ancre": "nous intégrons Claude chez vous",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/claude-skills",
+          "ancre": "intégrer Claude à vos outils",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/claude-pme",
+          "ancre": "intégration Claude pour PME",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/claude-rgpd-pme",
+          "ancre": "déployer Claude dans un cadre RGPD",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/claude-fonctionnalites-pme",
+          "ancre": "nous déployons Claude pour votre PME",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/mcp-claude",
+          "ancre": "connecter Claude à vos outils",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        }
+      ],
+      "note": "« futurs claude-desktop et claude-api » du rapport : pages à venir, non listées."
+    },
+    {
+      "id": "formation",
+      "nom": "Formation IA",
+      "origine": "rapport 7.3",
+      "carteSilos": [
+        "S9"
+      ],
+      "pilier": "/formations",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [
+        {
+          "url": "/formations/ia-entreprise",
+          "statut": "absente"
+        }
+      ],
+      "ancresExactes": [
+        "formateur ia",
+        "formation ia entreprise",
+        "formation ia",
+        "formation intelligence artificielle",
+        "formation ia générative"
+      ],
+      "sources": [
+        {
+          "url": "/blog/formation-ia-cpf-qualiopi",
+          "ancre": "formation IA en entreprise",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/financement-formation-ia-opco",
+          "ancre": "nos formations IA",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/formation-ia-rh-pme",
+          "ancre": "formation IA pour vos équipes RH",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/formation-ia-finance-pme",
+          "ancre": "formation IA pour la finance",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/formation-ia-marketing-pme",
+          "ancre": "formation IA pour le marketing",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/formation-ia-generative-pme",
+          "ancre": "se former à l'IA générative",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
+          "ancre": "formateur IA",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "page à 278 impressions selon le rapport"
+        },
+        {
+          "url": "/blog/claude-code-skills",
+          "ancre": "formation Claude Code",
+          "ancreOrigine": "rapport",
+          "statut": "presente",
+          "cible": "/formations/claude-code"
+        },
+        {
+          "url": "/implantations/bordeaux",
+          "ancre": "formation IA à Bordeaux",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/dijon",
+          "ancre": "formation IA à Dijon",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/lille",
+          "ancre": "formation IA à Lille",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/lyon",
+          "ancre": "formation IA à Lyon",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/marseille",
+          "ancre": "formation IA à Marseille",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/montpellier",
+          "ancre": "formation IA à Montpellier",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/nantes",
+          "ancre": "formation IA à Nantes",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/paris",
+          "ancre": "formation IA à Paris",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/strasbourg",
+          "ancre": "formation IA à Strasbourg",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        },
+        {
+          "url": "/implantations/toulouse",
+          "ancre": "formation IA à Toulouse",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "bloc formation de la page ville (rapport)"
+        }
+      ],
+      "note": "Le rapport vise aussi /formations/ia-entreprise (pilier à créer, absent du build) : liens vers /formations en attendant."
+    },
+    {
+      "id": "sur-mesure",
+      "nom": "Logiciel et application sur mesure",
+      "origine": "rapport 7.3",
+      "carteSilos": [
+        "S5"
+      ],
+      "pilier": "/services/developpement-sur-mesure",
+      "pilierStatut": "absente",
+      "piliersEquivalents": [
+        "/services/applications-internes"
+      ],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "logiciel sur mesure",
+        "application métier sur mesure",
+        "développement logiciel sur mesure",
+        "logiciel métier sur mesure",
+        "agence logiciel métier"
+      ],
+      "sources": [
+        {
+          "url": "/blog/application-metier-exemples-pme",
+          "ancre": "application métier sur mesure",
+          "ancreOrigine": "rapport",
+          "statut": "presente",
+          "cible": "/services/applications-internes",
+          "note": "3 535 impressions selon le rapport"
+        },
+        {
+          "url": "/blog/applications-internes-build-vs-buy-pme",
+          "ancre": "développer une application interne sur mesure",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "cible": "/services/applications-internes"
+        },
+        {
+          "url": "/blog/poc-ou-mvp-differences-pme",
+          "ancre": "lancer votre MVP SaaS",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "cible": "/services/mvp-saas"
+        },
+        {
+          "url": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
+          "ancre": "développement sur mesure",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "cible": "/services/applications-internes"
+        },
+        {
+          "url": "/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche",
+          "ancre": "CRM et ERP sur mesure",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "cible": "/services/erp-crm-sur-mesure",
+          "note": "cible absente du build"
+        },
+        {
+          "url": "/ressources/guides/refonte-logiciel-metier",
+          "ancre": "refondre votre logiciel métier sur mesure",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "cible": "/services/applications-internes"
+        },
+        {
+          "url": "/cas-clients/inbound-value",
+          "ancre": "développement d'applications internes sur mesure",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "cible": "/services/applications-internes",
+          "note": "cas cité dans la ligne Sur mesure du rapport"
+        }
+      ],
+      "note": "Pilier développement-sur-mesure absent du build : les liens visent le sous-pilier applications-internes (équivalent accepté)."
+    },
+    {
+      "id": "conformite",
+      "nom": "Conformité, sécurité, gouvernance",
+      "origine": "rapport 7.3",
+      "carteSilos": [
+        "S10"
+      ],
+      "pilier": "/conformite-ia",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "ia rgpd",
+        "conformité ia",
+        "conformité ai act",
+        "conformité ai act pme"
+      ],
+      "sources": [
+        {
+          "url": "/blog/ai-act-pme-utilisatrice-ia",
+          "ancre": "audit de conformité IA",
+          "ancreOrigine": "rapport",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/ai-act-pme-calendrier",
+          "ancre": "conformité à l'AI Act",
+          "ancreOrigine": "proposee",
+          "statut": "absente",
+          "note": "URL en 301 vers /blog/ai-act-pme-utilisatrice-ia dans le build"
+        },
+        {
+          "url": "/ressources/guides/rgpd-agents-ia-checklist",
+          "ancre": "conformité IA et RGPD",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/claude-rgpd-pme",
+          "ancre": "accompagnement conformité IA",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/chatbot-transparence-article-50",
+          "ancre": "mise en conformité IA",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/registre-maitrise-ia-article-4",
+          "ancre": "audit de conformité IA",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/outils/charte-ia-entreprise",
+          "ancre": "conformité IA en entreprise",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        }
+      ]
+    },
+    {
+      "id": "base-connaissance",
+      "nom": "Base de connaissance",
+      "origine": "rapport 7.3",
+      "carteSilos": [],
+      "pilier": "/services/base-de-connaissance-ia",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "chatbot interne entreprise",
+        "base de connaissance ia entreprise"
+      ],
+      "sources": [
+        {
+          "url": "/ressources/guides/llm-rag-dirigeant",
+          "ancre": "base de connaissance IA pour votre entreprise",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/second-cerveau-entreprise",
+          "ancre": "mettre en place une base de connaissance IA",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/claude-managed-agents",
+          "ancre": "base de connaissance IA",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/blog/ia-auto-hebergee-open-webui-pme",
+          "ancre": "chatbot interne sur vos documents",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        }
+      ],
+      "note": "Sous-silo de S2 (grappe commerciale de la carte)."
+    },
+    {
+      "id": "service-client",
+      "nom": "Service client",
+      "origine": "rapport 7.3",
+      "carteSilos": [],
+      "pilier": "/services/agent-support-client",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "agence chatbot",
+        "chatbot service client",
+        "chatbot helpdesk",
+        "chatbot sav",
+        "chatbot support it",
+        "chatbot support client",
+        "chatbot support informatique",
+        "chatbot call center",
+        "chatbot relation client",
+        "ia service client"
+      ],
+      "sources": [
+        {
+          "url": "/cas-usages/support-sav",
+          "ancre": "agent IA de support client",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/ressources/guides/agent-sav-architecture",
+          "ancre": "agent IA service client",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        },
+        {
+          "url": "/cas-clients/brow-x-professionnel",
+          "ancre": "agent de support client",
+          "ancreOrigine": "proposee",
+          "statut": "presente",
+          "note": "« cas Brow.X » du rapport"
+        },
+        {
+          "url": "/secteurs/e-commerce",
+          "ancre": "IA pour le service client e-commerce",
+          "ancreOrigine": "proposee",
+          "statut": "presente"
+        }
+      ],
+      "note": "Sous-silo de S2 (grappe commerciale de la carte)."
+    },
+    {
+      "id": "donnees-reporting",
+      "nom": "Données, reporting, pilotage",
+      "origine": "carte (hors tableau 7.3)",
+      "carteSilos": [
+        "S6"
+      ],
+      "pilier": "/services/donnees-reporting",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "agence data ia",
+        "reporting pme"
+      ],
+      "sources": [],
+      "note": "Silo absent du tableau 7.3 : pilier pris dans la carte thématique, sans source planifiée. Sert seulement au contrôle (a)."
+    },
+    {
+      "id": "geo",
+      "nom": "GEO : visibilité dans les moteurs IA",
+      "origine": "carte (hors tableau 7.3)",
+      "carteSilos": [
+        "S7"
+      ],
+      "pilier": "/services/referencement-ia",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "audit geo ia",
+        "agence geo",
+        "agence de référencement ia",
+        "référencement geo",
+        "référencement ia"
+      ],
+      "sources": [],
+      "note": "Silo absent du tableau 7.3 : pilier pris dans la carte thématique, sans source planifiée. Sert seulement au contrôle (a)."
+    },
+    {
+      "id": "seo-acquisition",
+      "nom": "Site web, SEO et acquisition",
+      "origine": "carte (hors tableau 7.3)",
+      "carteSilos": [
+        "S8"
+      ],
+      "pilier": "/services/seo-geo-contenu",
+      "pilierStatut": "presente",
+      "piliersEquivalents": [
+        "/services/site-web-ia",
+        "/services/systeme-acquisition"
+      ],
+      "piliersComplementaires": [],
+      "ancresExactes": [
+        "agence ia marketing",
+        "agence seo ia",
+        "agence de référencement",
+        "agence seo",
+        "agence seo pme",
+        "création site internet pme",
+        "acquisition b2b"
+      ],
+      "sources": [],
+      "note": "Silo absent du tableau 7.3 : pilier pris dans la carte thématique, sans source planifiée. Sert seulement au contrôle (a)."
+    }
+  ],
+  "casClients": {
+    "versService": [
+      {
+        "cas": "/cas-clients/amploi",
+        "cibles": [
+          {
+            "url": "/services/developpement-sur-mesure",
+            "ancre": "développement sur mesure",
+            "ancreOrigine": "proposee",
+            "equivalents": [
+              "/services/applications-internes"
+            ],
+            "statut": "absente"
+          },
+          {
+            "url": "/formations/claude-code",
+            "ancre": "formation Claude Code",
+            "ancreOrigine": "proposee",
+            "statut": "presente"
+          }
+        ],
+        "statut": "presente"
+      },
+      {
+        "cas": "/cas-clients/brow-x-professionnel",
+        "cibles": [
+          {
+            "url": "/services/agent-support-client",
+            "ancre": "agent IA de support client",
+            "ancreOrigine": "proposee",
+            "statut": "presente"
+          }
+        ],
+        "statut": "presente"
+      },
+      {
+        "cas": "/cas-clients/inbound-value",
+        "cibles": [
+          {
+            "url": "/services/agents-ia",
+            "ancre": "agents IA sur mesure",
+            "ancreOrigine": "proposee",
+            "statut": "presente"
+          },
+          {
+            "url": "/ressources/guides/mcp-claude",
+            "ancre": "serveurs MCP pour Claude",
+            "ancreOrigine": "proposee",
+            "note": "« MCP » du rapport lu comme le guide mcp-claude",
+            "statut": "presente"
+          }
+        ],
+        "statut": "presente"
+      },
+      {
+        "cas": "/cas-clients/desangles-peinture",
+        "groupe": "desangles",
+        "cibles": [
+          {
+            "url": "/implantations/montpellier",
+            "ancre": "agence IA à Montpellier",
+            "ancreOrigine": "proposee",
+            "statut": "presente"
+          },
+          {
+            "url": "/secteurs/batiment",
+            "ancre": "IA pour le bâtiment",
+            "ancreOrigine": "proposee",
+            "statut": "presente"
+          }
+        ],
+        "statut": "presente"
+      },
+      {
+        "cas": "/cas-clients/les-carnets-de-montpellier",
+        "cibles": [
+          {
+            "url": "/implantations/montpellier",
+            "ancre": "agence IA à Montpellier",
+            "ancreOrigine": "proposee",
+            "statut": "presente"
+          }
+        ],
+        "statut": "presente"
+      }
+    ],
+    "reciproques": [
+      {
+        "service": "/services/applications-internes",
+        "cas": "/cas-clients/amploi",
+        "ancre": "cas client Amploi",
+        "statut": "presente"
+      },
+      {
+        "service": "/formations/claude-code",
+        "cas": "/cas-clients/amploi",
+        "ancre": "cas client Amploi",
+        "statut": "presente"
+      },
+      {
+        "service": "/services/agent-support-client",
+        "cas": "/cas-clients/brow-x-professionnel",
+        "ancre": "cas client Brow.X",
+        "statut": "presente"
+      },
+      {
+        "service": "/services/agents-ia",
+        "cas": "/cas-clients/inbound-value",
+        "ancre": "cas client Inbound Value",
+        "statut": "presente"
+      },
+      {
+        "service": "/implantations/montpellier",
+        "cas": "/cas-clients/desangles-peinture",
+        "ancre": "cas client Desangles Peinture",
+        "statut": "presente"
+      },
+      {
+        "service": "/implantations/montpellier",
+        "cas": "/cas-clients/les-carnets-de-montpellier",
+        "ancre": "cas client Les Carnets de Montpellier",
+        "statut": "presente"
+      }
+    ]
+  }
+}
