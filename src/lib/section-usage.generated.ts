@@ -195,7 +195,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-duo": {
-    "count": 68,
+    "count": 66,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -248,7 +248,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/shopify",
@@ -256,7 +255,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/social-selling-ia",
       "/services/sur-mesure-headless",
       "/services/systeme-commercial",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -290,7 +288,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "cta-final": {
-    "count": 69,
+    "count": 67,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -345,13 +343,11 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/integration-openclaw",
       "/services/prospection-automatisee",
       "/services/prospection-linkedin",
-      "/services/reporting-automatise",
       "/services/sequences-de-suivi",
       "/services/social-selling-ia",
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "src/components/templates/ConversionFunnelTemplate.astro",
       "src/components/templates/UtilityTemplate.astro",
       "src/content/formations/automatisation.json",
@@ -391,7 +387,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "decision-list": {
-    "count": 96,
+    "count": 94,
     "pages": [
       "/demonstrations/avant-apres",
       "/demonstrations/site-web-intelligent",
@@ -468,13 +464,11 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
       "/services/site-web-ia",
       "/services/social-selling-ia",
-      "/services/tableau-de-bord-direction",
       "src/content/demonstrations/integration-claude.json",
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
@@ -485,7 +479,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "definition-extract": {
-    "count": 53,
+    "count": 51,
     "pages": [
       "/ressources/comparatifs/geo-vs-seo",
       "/services/agent-qualification-leads",
@@ -521,7 +515,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -532,7 +525,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "src/content/services/crm-scoring-routing/integration-crm.json",
@@ -543,7 +535,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "deliverables-grid": {
-    "count": 59,
+    "count": 57,
     "pages": [
       "/audit-site-web-intelligent",
       "/conformite-ia",
@@ -586,7 +578,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -595,7 +586,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/social-selling-ia",
       "/services/sur-mesure-headless",
       "/services/systeme-commercial",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -927,7 +917,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -935,7 +924,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/site-web-ia",
       "/services/social-selling-ia",
       "/services/sur-mesure-headless",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "secteurs/[...slug]",
@@ -1067,7 +1055,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "eeat-panel": {
-    "count": 56,
+    "count": 54,
     "pages": [
       "/audit-ia-pme",
       "/services/agent-qualification-leads",
@@ -1105,7 +1093,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -1116,7 +1103,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "src/content/services/crm-scoring-routing/integration-crm.json",
@@ -1134,7 +1120,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 175,
+    "count": 173,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1281,7 +1267,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -1292,7 +1277,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -1371,7 +1355,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 174,
+    "count": 172,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1519,7 +1503,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -1530,7 +1513,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -1631,7 +1613,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-masthead-card": {
-    "count": 36,
+    "count": 34,
     "pages": [
       "/services/agent-qualification-leads",
       "/services/agent-support-client",
@@ -1652,7 +1634,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/shopify",
@@ -1661,7 +1642,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "src/content/services/crm-scoring-routing/integration-crm.json",
@@ -1958,7 +1938,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "method-stepline": {
-    "count": 26,
+    "count": 24,
     "pages": [
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
@@ -1978,9 +1958,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-local",
-      "/services/tableau-de-bord-direction",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -2045,7 +2023,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "pain-severity-list": {
-    "count": 20,
+    "count": 18,
     "pages": [
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
@@ -2059,9 +2037,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/naming-et-positionnement",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-local",
-      "/services/tableau-de-bord-direction",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -2076,7 +2052,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "pricing-cards": {
-    "count": 61,
+    "count": 59,
     "pages": [
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
@@ -2117,7 +2093,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -2128,7 +2103,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -2237,7 +2211,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "proof-bar": {
-    "count": 62,
+    "count": 60,
     "pages": [
       "/lp/hub",
       "/lp/site-web-intelligent",
@@ -2280,7 +2254,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -2291,7 +2264,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",

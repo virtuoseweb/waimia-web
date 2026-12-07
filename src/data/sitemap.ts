@@ -89,9 +89,7 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
         { href: '/services/portail-client', label: { en: 'Client portal', fr: 'Portail client' } },
         { href: '/services/back-office-sur-mesure', label: { en: 'Custom back office', fr: 'Back-office sur mesure' } },
         { href: '/services/donnees-reporting', label: { en: 'Data and reporting', fr: 'Données et reporting' } },
-        { href: '/services/tableau-de-bord-direction', label: { en: 'Management dashboard', fr: 'Tableau de bord de direction' } },
         { href: '/services/centralisation-donnees', label: { en: 'Data centralisation', fr: 'Centralisation des données' } },
-        { href: '/services/reporting-automatise', label: { en: 'Automated reporting', fr: 'Reporting automatisé' } },
       ],
     },
     {

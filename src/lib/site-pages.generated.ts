@@ -1913,6 +1913,16 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper-2"
+      },
+      {
         "type": "comparison-duo",
         "label": "Exemple type : le reporting mensuel d'une PME de services",
         "background": "paper"
@@ -1934,7 +1944,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#8",
+        "label": "#10",
         "variant": "media"
       },
       {
@@ -2035,166 +2045,6 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Combien de fois par mois exportez-vous le même fichier ?",
-        "background": "ink"
-      }
-    ]
-  },
-  {
-    "route": "/services/donnees-reporting/reporting-automatise",
-    "title": "Reporting automatisé hebdomadaire et mensuel pour PME · Waimia",
-    "group": "offres",
-    "collection": "services",
-    "file": "services/donnees-reporting/reporting-automatise.json",
-    "editable": true,
-    "sections": [
-      {
-        "type": "hero-masthead-card",
-        "label": "Reporting automatisé : le rapport est prêt, vous le relisez, il part",
-        "background": "paper"
-      },
-      {
-        "type": "proof-bar",
-        "label": "En bref",
-        "background": "paper"
-      },
-      {
-        "type": "definition-extract",
-        "label": "Définition",
-        "background": "paper"
-      },
-      {
-        "type": "pain-severity-list",
-        "label": "Ce que coûte un reporting refait à chaque période.",
-        "background": "ink"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "method-stepline",
-        "label": "De la collecte à l'archive, en six étapes",
-        "background": "paper-3"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple type : le rapport mensuel d'un prestataire à son client",
-        "background": "paper"
-      },
-      {
-        "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
-        "background": "paper-3"
-      },
-      {
-        "type": "decision-list",
-        "label": "Ne l'automatisez pas si",
-        "background": "paper"
-      },
-      {
-        "type": "pricing-cards",
-        "label": "Prix d'un reporting automatisé",
-        "background": "paper"
-      },
-      {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
-      },
-      {
-        "type": "cta-final",
-        "label": "Chiffrez le gain avant de vous engager",
-        "background": "paper"
-      },
-      {
-        "type": "faq-accordion",
-        "label": "Reporting automatisé : vos questions",
-        "background": "paper-2"
-      },
-      {
-        "type": "footer-cta-band",
-        "label": "Quel rapport refaites-vous à chaque période sans l'avoir choisi ?",
-        "background": "ink"
-      }
-    ]
-  },
-  {
-    "route": "/services/donnees-reporting/tableau-de-bord-direction",
-    "title": "Tableau de bord de direction pour dirigeant de PME · Waimia",
-    "group": "offres",
-    "collection": "services",
-    "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-    "editable": true,
-    "sections": [
-      {
-        "type": "hero-masthead-card",
-        "label": "Un tableau de bord de direction qui tient sur un écran",
-        "background": "paper"
-      },
-      {
-        "type": "proof-bar",
-        "label": "En bref",
-        "background": "paper"
-      },
-      {
-        "type": "definition-extract",
-        "label": "Définition",
-        "background": "paper"
-      },
-      {
-        "type": "pain-severity-list",
-        "label": "Comment un tableau de direction échoue.",
-        "background": "ink"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "method-stepline",
-        "label": "De la décision à l'écran, en cinq étapes",
-        "background": "paper-3"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Un tableau qui informe, ou un tableau qui décore",
-        "background": "paper"
-      },
-      {
-        "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
-        "background": "paper-3"
-      },
-      {
-        "type": "decision-list",
-        "label": "Ne commandez pas ce tableau si",
-        "background": "paper"
-      },
-      {
-        "type": "pricing-cards",
-        "label": "Prix d'un tableau de bord de direction",
-        "background": "paper"
-      },
-      {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
-      },
-      {
-        "type": "cta-final",
-        "label": "Chiffrez le gain avant de vous engager",
-        "background": "paper"
-      },
-      {
-        "type": "faq-accordion",
-        "label": "Tableau de bord de direction : vos questions",
-        "background": "paper-2"
-      },
-      {
-        "type": "footer-cta-band",
-        "label": "Quelle décision attend un chiffre que vous n'avez pas ?",
         "background": "ink"
       }
     ]
@@ -14977,8 +14827,6 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/services/crm-scoring-routing",
       "/services/donnees-reporting",
       "/services/donnees-reporting/centralisation-donnees",
-      "/services/donnees-reporting/reporting-automatise",
-      "/services/donnees-reporting/tableau-de-bord-direction",
       "/services/integration-claude",
       "/services/integration-claude/integration-chatgpt-openai",
       "/services/integration-claude/integration-mistral-ai",

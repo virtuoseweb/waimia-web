@@ -333,6 +333,8 @@ export default defineConfig({
     '/services/naming-et-positionnement': '/services/site-web-ia',
     '/services/charte-graphique-brand-book': '/services/site-web-ia',
     '/services/relance-devis': '/services/sequences-de-suivi',
+    '/services/reporting-automatise': '/services/donnees-reporting',
+    '/services/tableau-de-bord-direction': '/services/donnees-reporting',
     // Pages Claude en doublon de la page service (pages statiques renommées `_…astro`
     // pour sortir du routing, sources conservées) + démonstration dépubliée par id.
     '/expertise-claude': '/services/integration-claude',

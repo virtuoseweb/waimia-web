@@ -24,6 +24,9 @@ export const DEPUBLISHED_SERVICES: Readonly<Record<string, string>> = {
   'charte-graphique-brand-book': 'site-web-ia',
   'integration-crm': 'crm-scoring-routing',
   'relance-devis': 'sequences-de-suivi',
+  // Fusion S69 (D26, 7 décembre 2026) : les deux déclinaisons sont versées dans la page mère.
+  'reporting-automatise': 'donnees-reporting',
+  'tableau-de-bord-direction': 'donnees-reporting',
 };
 
 export const DEPUBLISHED_SERVICE_IDS: ReadonlySet<string> = new Set(Object.keys(DEPUBLISHED_SERVICES));
