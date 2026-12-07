@@ -97,7 +97,8 @@
     "ds:apply": "node scripts/apply-ds-export.mjs",
     "check:jargon": "node scripts/check-jargon.mjs",
     "test:claude-hooks": "node --test \"scripts/claude/tests/*.test.mjs\"",
-    "test:table-labels": "node --test scripts/tests/table-labels.test.mjs"
+    "test:table-labels": "node --test scripts/tests/table-labels.test.mjs",
+    "test:sitemap": "node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs"
   },
   "dependencies": {
     "@waimia/atelier-ui": "workspace:*",

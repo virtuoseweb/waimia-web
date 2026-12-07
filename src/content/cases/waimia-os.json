@@ -1,12 +1,14 @@
 {
-  "title_fr": "Waimia OS : un OS à agents IA multi-entreprises",
-  "title_en": "Waimia OS: a multi-company agentic OS",
-  "description_fr": "Projet interne en construction : un système à agents IA pour exploiter une entreprise, avec agents bornés, appels d'outils tracés et validation humaine.",
-  "description_en": "Internal project under construction: an agentic system to run a company, with bounded agents, traced tool calls and human validation.",
+  "title_fr": "Waimia OS : un OS à agents IA sous mandat, en construction",
+  "seoTitle_fr": "Waimia OS : OS à agents IA sous mandat, projet interne",
+  "title_en": "Waimia OS: an agentic OS with agents under mandate, under construction",
+  "seoTitle_en": "Waimia OS: agentic OS with agents under mandate",
+  "description_fr": "Projet interne de Waimia, pas un cas client : un OS à agents IA sous mandat, appels d'outils tracés, validation humaine. État mesuré le 7 décembre 2026.",
+  "description_en": "Waimia's internal project, not a client case: an agentic OS with agents under mandate, traced tool calls, human validation. State measured 7 December 2026.",
   "slug": "waimia-os",
   "kind": "interne",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-07",
   "provenance": "first-party",
   "category": "agents",
   "tags": [
@@ -27,29 +29,34 @@
     "Application de bureau Electron",
     "Monorepo pnpm"
   ],
-  "impact_fr": "En construction. Premier modèle métier prouvé : « Projet web d'agence », utilisé en interne. Agents bornés par rôle et mandat, appels d'outils tracés, validation humaine sur les sorties sensibles.",
-  "impact_en": "Under construction. First proven business template: “Agency web project”, used internally. Agents bounded by role and mandate, traced tool calls, human validation on sensitive outputs. No impact figure published to date.",
+  "impact_fr": "En construction. Projet interne : aucun résultat client à présenter. Relevé du 7 décembre 2026 : 3 429 exigences au registre du produit, dont 2 156 avec un scénario de preuve. Aucun chiffre d'usage n'est publié : ni temps gagné, ni revenu, ni nombre d'utilisateurs.",
+  "impact_en": "Under construction. Internal project: no client result to show. Count of 7 December 2026: 3,429 requirements in the product register, 2,156 of them with a proof scenario. No usage figure is published: no time saved, no revenue, no number of users.",
   "impactKicker_fr": "§ Où en est le projet",
   "impactKicker_en": "§ Where the project stands",
   "author": "simon-beros",
   "featured": false,
-  "contextStatement_fr": "Waimia OS est le produit actuel, successeur de VirtuoseOS : le système d'exploitation à agents IA que le studio construit pour lui-même, pour créer ou reprendre une entreprise et l'exploiter de bout en bout, de la vente à la comptabilité. Il se distribue comme une bibliothèque de modèles métier installables.",
-  "contextStatement_en": "Waimia OS is the agentic operating system the studio is building for itself: to start or take over a company and run it end to end, from sales to accounting. It is distributed as a library of installable business templates. The first proven template, “Agency web project”, is used by Simon Beros for Waimia and VirtuoseWeb. The product is under construction.",
+  "contextStatement_fr": "État : en construction, aucun usage mesuré. Relevé du 7 décembre 2026 : 460 migrations de base de données, 89 écrans, 3 429 exigences au registre du produit, dont 2 156 avec un scénario de preuve. Contexte : Waimia OS est un projet interne, pas un cas client. Successeur de VirtuoseOS, c'est un progiciel que l'agence installe et configure, et que le studio construit d'abord pour lui-même : créer ou reprendre une entreprise et l'exploiter de bout en bout, de la vente à la comptabilité.",
+  "contextStatement_en": "State: under construction, no usage measured. Count of 7 December 2026: 460 database migrations, 89 screens, 3,429 requirements in the product register, 2,156 of them with a proof scenario. Context: Waimia OS is an internal project, not a client case. Successor to VirtuoseOS, it is a software package the agency installs and configures, and that the studio builds first for itself: to start or take over a company and run it end to end, from sales to accounting.",
   "contextStats": [
     {
-      "value": "254",
-      "label_fr": "Migrations de base de données",
-      "label_en": "Database migrations"
+      "value": "460",
+      "label_fr": "Migrations de base de données (7 déc. 2026)",
+      "label_en": "Database migrations (7 Dec 2026)"
     },
     {
-      "value": "298",
-      "label_fr": "Exigences inscrites au registre du produit",
-      "label_en": "Requirements in the product register"
+      "value": "89",
+      "label_fr": "Écrans servis par l'instance (7 déc. 2026)",
+      "label_en": "Screens served by the instance (7 Dec 2026)"
     },
     {
-      "value": "177",
-      "label_fr": "Exigences dotées d'un scénario de preuve",
-      "label_en": "Requirements with a proof scenario"
+      "value": "3 429",
+      "label_fr": "Exigences au registre du produit (7 déc. 2026)",
+      "label_en": "Requirements in the product register (7 Dec 2026)"
+    },
+    {
+      "value": "2 156",
+      "label_fr": "Exigences avec un scénario de preuve : un scénario existant ne dit pas qu'il passe",
+      "label_en": "Requirements with a proof scenario: an existing scenario does not mean it passes"
     }
   ],
   "bottlenecks": [
@@ -84,10 +91,10 @@
   "phases": [
     {
       "num": "01",
-      "label_fr": "Une base PostgreSQL, deux déploiements",
-      "label_en": "A PostgreSQL base, two modes",
-      "body_fr": "Le même code tourne de deux façons : auto-hébergé, une instance par entreprise, ou en SaaS, une base partagée cloisonnée par espace. Le cloisonnement se joue dans la base, ligne par ligne.",
-      "body_en": "The same code serves two deployments: self-hosted, one instance per company, and SaaS, a shared database partitioned by workspace. Isolation is enforced in the database, at row level.",
+      "label_fr": "Une base PostgreSQL, un seul code",
+      "label_en": "A PostgreSQL base, a single codebase",
+      "body_fr": "Le code métier reste sur le serveur, jamais chez le client. Il sert une base partagée cloisonnée par espace (SaaS) ou une instance dédiée que l'éditeur opère. Le schéma porte l'identifiant d'espace partout, et le cloisonnement se joue dans la base, ligne par ligne. L'auto-hébergé distribué est abandonné depuis le 13 octobre 2026 : le code n'est pas publié.",
+      "body_en": "The business code stays on the server, never on the client. It serves a shared database partitioned by workspace (SaaS) or a dedicated instance operated by the publisher. The schema carries the workspace identifier everywhere, and isolation is enforced in the database, row by row. Distributed self-hosting has been dropped since 13 October 2026: the code is not published.",
       "meta_fr": "Données",
       "meta_en": "Data"
     },
@@ -95,8 +102,8 @@
       "num": "02",
       "label_fr": "Des verbes, pas des écritures libres",
       "label_en": "Verbs, not free writes",
-      "body_fr": "Un agent ne modifie rien directement. Chaque action passe par un verbe du domaine, une commande métier précise, exécutée par un exécuteur unique. Les sorties sensibles attendent dans une file de signatures humaines, et un journal d'audit en ajout seul garde la trace sans qu'on puisse la réécrire.",
-      "body_en": "Every action goes through a domain verb, run by a single executor. A queue of human signatures and an append-only audit log complete the set-up.",
+      "body_fr": "Un agent ne modifie rien directement. Chaque action passe par un verbe du domaine, une commande métier précise, exécutée par un exécuteur unique. Par défaut, les sorties sensibles attendent dans une file de signatures humaines, et un journal d'audit en ajout seul garde la trace sans qu'on puisse la réécrire.",
+      "body_en": "An agent changes nothing directly. Every action goes through a domain verb, a precise business command run by a single executor. By default, sensitive outputs wait in a queue of human signatures, and an append-only audit log keeps the trace with no way to rewrite it.",
       "meta_fr": "Domaine",
       "meta_en": "Domain"
     },
@@ -105,7 +112,7 @@
       "label_fr": "Des agents sous mandat",
       "label_en": "Agents under mandate",
       "body_fr": "Un agent doit d'abord se déclarer. Il reçoit un rôle, un mandat borné et un plafond d'appels de modèle, puis n'agit que par les outils internes de l'application. Chaque appel laisse une trace.",
-      "body_en": "An agent is declared, given a role, a bounded mandate and a cap on model calls. It acts through tools internal to the application, and every call is traced.",
+      "body_en": "An agent must first declare itself. It is given a role, a bounded mandate and a cap on model calls, then acts only through the application's internal tools. Every call leaves a trace.",
       "meta_fr": "Agents",
       "meta_en": "Agents"
     },
@@ -114,7 +121,7 @@
       "label_fr": "Un moteur de flux et un ouvrier",
       "label_en": "A flow engine and a worker",
       "body_fr": "Une procédure se découpe en étapes typées, avec déclencheurs, reprise et trace de chaque étape. Un ouvrier les fait tourner en arrière-plan, hors de l'interface.",
-      "body_en": "Procedures run as typed steps, with triggers, resumption and a step trace. A worker runs them outside the interface.",
+      "body_en": "A procedure is split into typed steps, with triggers, resumption and a trace of each step. A worker runs them in the background, outside the interface.",
       "meta_fr": "Exécution",
       "meta_en": "Execution"
     },
@@ -132,33 +139,33 @@
       "label_fr": "Plusieurs portes d'entrée",
       "label_en": "Several entry points",
       "body_fr": "Une application web, une application de bureau, un installateur en ligne de commande et un serveur MCP, par lequel un assistant de code appelle les verbes de l'instance.",
-      "body_en": "A web application, a desktop application, a command-line installer and an MCP server, through which a coding assistant calls the instance’s verbs.",
+      "body_en": "A web application, a desktop application, a command-line installer and an MCP server, through which a coding assistant calls the instance's verbs.",
       "meta_fr": "Accès",
       "meta_en": "Access"
     }
   ],
   "deliverableCards": [
     {
-      "title_fr": "Autonomie réglable",
-      "title_en": "Adjustable autonomy",
-      "body_fr": "Le niveau d'autonomie se règle par opération, par agent ou par espace. Cinq modes de conversation, Manuel par défaut. Une politique absente ou ambiguë ne vaut jamais accord.",
-      "body_en": "Adjustable per operation, per agent or per workspace. Five conversation modes, the default is Manual. A missing or ambiguous policy never counts as consent.",
+      "title_fr": "Six niveaux d'autonomie",
+      "title_en": "Six autonomy levels",
+      "body_fr": "Manuel, Plan, Accepter les modifications, Auto, Ignorer les permissions et Autonome. Par défaut, les écritures internes non signées s'exécutent ; un verbe signé est préparé pour une signature humaine, jamais appliqué. Ignorer et Autonome exigent l'activation d'une personne qui en a le droit, avec des bornes fixées à l'activation.",
+      "body_en": "Manual, Plan, Accept edits, Auto, Ignore permissions and Autonomous. By default, unsigned internal writes run; a signed verb is prepared for a human signature, never applied. Ignore and Autonomous require activation by a person with the right to do so, with limits set at activation.",
       "format_fr": "GARDE-FOU",
       "format_en": "GUARDRAIL"
     },
     {
-      "title_fr": "Validation humaine",
-      "title_en": "Human validation",
-      "body_fr": "Obligatoire sur les sorties sensibles, qui attendent dans une file de signatures humaines.",
-      "body_en": "Mandatory on sensitive outputs. They wait in a queue of human signatures.",
+      "title_fr": "Validation humaine par défaut",
+      "title_en": "Human validation by default",
+      "body_fr": "Tout ce qui sort vers un tiers ou exige une signature est préparé et attend une personne. Les signatures que la loi réserve à la personne lui restent, même sous Ignorer.",
+      "body_en": "Anything that goes out to a third party or requires a signature is prepared and waits for a person. Signatures that the law reserves to the person stay with her, even under Ignore.",
       "format_fr": "GARDE-FOU",
       "format_en": "GUARDRAIL"
     },
     {
       "title_fr": "Contenu tiers, geste bloqué",
       "title_en": "Third-party content, action blocked",
-      "body_fr": "Un tour de conversation qui a lu un contenu tiers ne fait plus aucun geste sortant sans accord humain explicite, y compris dans le mode le plus autonome.",
-      "body_en": "A conversation turn that has read third-party content makes no outgoing action without explicit human consent, even in the most autonomous mode.",
+      "body_fr": "Un tour de conversation qui a lu un contenu tiers (courriel reçu, ticket, formulaire public, page web) ne fait aucun geste sortant sans accord humain explicite, Ignorer compris. Au niveau Autonome, un double contrôle des textes remplace cet accord ; sans verdict, le geste devient une proposition à la personne.",
+      "body_en": "A conversation turn that has read third-party content (received email, ticket, public form, web page) makes no outgoing action without explicit human consent, Ignore included. At the Autonomous level, a double check of the texts replaces that consent; without a verdict, the action becomes a proposal to the person.",
       "format_fr": "GARDE-FOU",
       "format_en": "GUARDRAIL"
     },
@@ -188,13 +195,13 @@
     }
   ],
   "bottlenecksHeading_fr": "Le premier OS montrait plus d'écrans que de boucles fermées.",
-  "bottlenecksHeading_en": "The problem addressed.",
+  "bottlenecksHeading_en": "The first OS showed more screens than closed loops.",
   "approachHeading_fr": "L'architecture, en clair.",
   "approachHeading_en": "The architecture, in plain terms.",
   "deliverablesKicker_fr": "§ En construction",
   "deliverablesKicker_en": "§ Under construction",
-  "deliverablesHeading_fr": "Les garde-fous, tels qu'ils sont écrits.",
-  "deliverablesHeading_en": "The guardrails, as written.",
+  "deliverablesHeading_fr": "Les garde-fous, tels que le code les pose.",
+  "deliverablesHeading_en": "The guardrails, as the code sets them.",
   "stackLead_fr": "PostgreSQL pour les données, Next.js pour l'instance, un serveur MCP pour les assistants de code, un ouvrier pour les flux, Electron pour le bureau, le tout dans un monorepo pnpm.",
   "stackLead_en": "PostgreSQL for data, Next.js for the instance, an MCP server for coding assistants, a worker for flows, Electron for the desktop, all in a pnpm monorepo.",
   "ctaHeading_fr": "Des agents qui agissent, <i>sous mandat</i>.",
@@ -207,19 +214,23 @@
     "sector_en": "Agentic operating system",
     "title_fr": "Waimia OS",
     "title_en": "Waimia OS",
-    "headline_fr": "Un système à agents IA pour exploiter une entreprise de bout en bout : agents bornés, appels tracés, validation humaine.",
-    "headline_en": "An agentic system to run a company end to end: bounded agents, traced calls, human validation.",
+    "headline_fr": "Projet interne : un système à agents IA pour exploiter une entreprise de bout en bout. Agents bornés, appels tracés, validation humaine.",
+    "headline_en": "Internal project: an agentic system to run a company end to end. Bounded agents, traced calls, human validation.",
     "duration_fr": "En construction",
     "duration_en": "Under construction"
   },
   "faq_fr": [
     {
       "q": "Waimia OS est-il terminé ?",
-      "a": "Non. Il est en construction. Le premier modèle métier prouvé est « Projet web d'agence », utilisé par Simon Beros pour Waimia et VirtuoseWeb."
+      "a": "Non, il est en construction : 2 156 des 3 429 exigences du registre ont un scénario de preuve (relevé du 7 décembre 2026). Le premier modèle métier composé s'appelle « Projet web d'agence »."
     },
     {
       "q": "Un agent peut-il agir sans validation ?",
-      "a": "Cela dépend du réglage choisi par opération, par agent ou par espace. La validation humaine reste obligatoire sur les sorties sensibles, et un tour qui a lu un contenu tiers ne fait aucun geste sortant sans accord explicite."
+      "a": "Cela dépend du niveau d'autonomie. Par défaut, les écritures internes non signées s'exécutent et tout verbe signé attend une signature humaine. Ignorer et Autonome lèvent une partie de ces attentes, après activation par une personne et avec des bornes. Un tour qui a lu un contenu tiers ne fait aucun geste sortant sans accord explicite, sauf au niveau Autonome, où un double contrôle des textes décide."
+    },
+    {
+      "q": "Peut-on installer Waimia OS soi-même ?",
+      "a": "Non. Le code n'est pas publié et l'auto-hébergé distribué est abandonné depuis le 13 octobre 2026. Le produit se déploie sur une base partagée cloisonnée par espace, ou sur une instance dédiée que l'éditeur opère."
     },
     {
       "q": "Quel rapport avec les missions clients ?",
@@ -229,11 +240,15 @@
   "faq_en": [
     {
       "q": "Is Waimia OS finished?",
-      "a": "No. It is under construction. The first proven business template is “Agency web project”, used by Simon Beros for Waimia and VirtuoseWeb."
+      "a": "No, it is under construction: 2,156 of the register's 3,429 requirements have a proof scenario (count of 7 December 2026). The first composed business template is called \"Agency web project\"."
     },
     {
       "q": "Can an agent act without validation?",
-      "a": "It depends on the setting chosen per operation, per agent or per workspace. Human validation stays mandatory on sensitive outputs, and a turn that has read third-party content makes no outgoing action without explicit consent."
+      "a": "It depends on the autonomy level. By default, unsigned internal writes run and any signed verb waits for a human signature. Ignore and Autonomous lift part of those waits, after activation by a person and with limits. A turn that has read third-party content makes no outgoing action without explicit consent, except at the Autonomous level, where a double check of the texts decides."
+    },
+    {
+      "q": "Can you install Waimia OS yourself?",
+      "a": "No. The code is not published and distributed self-hosting has been dropped since 13 October 2026. The product runs on a shared database partitioned by workspace, or on a dedicated instance that the publisher operates."
     },
     {
       "q": "How does it relate to client work?",
@@ -245,8 +260,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Les agents exécutent, la personne décide</h2>\n<p>Les agents exécutent des procédures installées, par des outils internes à l'application, dans les limites de leur rôle et de leur mandat. Le dialogue compose des vues à partir de blocs, de données et de droits réels. La personne choisit le niveau d'autonomie, signe les sorties sensibles et peut reprendre à la main toute capacité confiée à un agent. Je tiens à cette dernière clause : sans crédit de modèle, le travail devient une tâche humaine, pas un écran bloqué.</p>\n<h2>Où en est le chantier</h2>\n<p>Au 5 octobre 2026 : 254 migrations de base de données, 68 écrans, 298 exigences inscrites au registre du produit. Sur ces 298 exigences, 177 ont un scénario de preuve automatisé et 121 n'en ont pas encore. Un scénario existant ne dit pas qu'il passe : l'état se rejoue par une commande, il ne se lit pas dans un document. Ces nombres mesurent l'avancement du chantier. Aucun chiffre d'usage n'est publié : ni temps gagné, ni revenu, ni nombre d'utilisateurs.</p>\n<p>Les fonctions de l'entreprise arrivent flux par flux, pas toutes à la fois.</p>\n<h2>Ce qu'il reste à faire</h2>\n<p>Le socle n'est pas terminé. Je gèle les phases métier tant qu'il ne tient pas ses propres exigences, hors sécurité et facture électronique. Il manque encore la synchronisation en temps réel, les vues de base, une corbeille qui garde trente jours, des compétences d'agents versionnées et les consoles d'administration. Côté métier, la récurrence, la trésorerie et la reprise comptable n'ont pas encore de scénario de preuve.</p>\n<h2>D'où il vient, où il sert</h2>\n<p>Waimia OS est le produit actuel ; <a href=\"/cas-clients/virtuoseos\">VirtuoseOS</a>, le prototype qu'il remplace, a sa propre page. Les mêmes principes s'appliquent en mission : un agent sous mandat chez vous passe par notre <a href=\"/services/agents-ia\">service agents IA</a>, et le cadre légal par notre page <a href=\"/conformite-ia\">conformité IA</a>.</p>",
-      "html_en": "<h2>What the AI does, what people do</h2>\n<ul>\n<li><strong>Agents</strong> run installed procedures, through tools internal to the application, within the limits of their role and mandate. The dialogue composes views from real blocks, data and rights.</li>\n<li><strong>The person</strong> chooses the level of autonomy, signs sensitive outputs and can take over by hand any capability given to an agent.</li>\n</ul>\n<h2>Progress</h2>\n<p>Under construction. Counts taken in the repository on 5 October 2026: 254 database migrations, 68 screens, 298 requirements in the product register. 177 have an automated proof scenario, 121 do not yet. Having a scenario does not mean the scenario passes: the state is replayed by a command, not read in a document. These numbers measure a build, not a result.</p>\n<p>The first proven template is “Agency web project”. The other functions of the company arrive flow by flow, not all at once.</p>\n<h2>What remains to be done</h2>\n<p>The base is not finished. Business phases are frozen until it meets its own requirements, except security and electronic invoicing. Still to come, among others: real-time synchronisation, base views, a thirty-day bin, versioned agent skills and the administration consoles. On the business side, recurrence, cash flow and accounting takeover have no proof scenario yet.</p>\n<h2>What is measured</h2>\n<p>No impact figure published to date: no time saved, no revenue, no number of users. The project that came before it is described on the <a href=\"/cas-clients/virtuoseos\">VirtuoseOS</a> page. The same principles are applied in client work: see <a href=\"/services/agents-ia\">AI agents</a> and <a href=\"/conformite-ia\">AI compliance</a>.</p>"
+      "html_fr": "<p>Waimia OS est un projet interne de Waimia, pas une mission client. C'est un système d'exploitation à agents IA : un progiciel que l'agence installe et configure, puis qui sert à faire tourner une entreprise de la vente à la comptabilité. Nous le construisons d'abord pour nous, avec les principes que nous défendons en mission : un agent borné, des appels tracés, une validation humaine par défaut sur les sorties sensibles. Pour un agent sous mandat chez vous, voyez notre <a href=\"/services/agents-ia\">service agents IA</a>.</p>\n<h2>Les agents exécutent, la personne décide</h2>\n<p>Les agents exécutent des procédures installées, par des outils internes à l'application, dans les limites de leur rôle et de leur mandat. Le dialogue compose des vues à partir de blocs, de données et de droits réels. La personne choisit le niveau d'autonomie. Par défaut, ce qui sort vers un tiers ou exige une signature attend sa décision, et elle peut reprendre à la main toute capacité confiée à un agent. Je tiens à cette dernière clause : sans crédit de modèle, le travail devient une tâche humaine, pas un écran bloqué.</p>\n<h2>Six niveaux d'autonomie, un défaut prudent</h2>\n<p>Le produit compte six niveaux : Manuel, Plan, Accepter les modifications, Auto, Ignorer les permissions et Autonome. Le défaut est Accepter les modifications : les écritures internes non signées s'exécutent, un verbe signé reste préparé pour une signature humaine. Ignorer et Autonome demandent qu'une personne les active, avec des bornes. Un tour qui a lu un contenu tiers (courriel reçu, ticket, formulaire public, page web) ne fait aucun geste sortant sans accord humain explicite, Ignorer compris. Au niveau Autonome, un double contrôle des textes remplace cet accord, et sans verdict le geste redevient une proposition à la personne. Je ne présente pas ce garde-fou comme une garantie : le double contrôle réduit le risque d'injection, il ne le supprime pas.</p>\n<h2>Où en est le chantier</h2>\n<p>Relevé du 7 décembre 2026 : 460 migrations de base de données, 89 écrans, 3 429 exigences inscrites au registre du produit. Sur ces 3 429 exigences, 2 156 ont un scénario de preuve automatisé et 1 273 n'en ont pas encore. Un scénario existant ne dit pas qu'il passe : l'état se rejoue par une commande, il ne se lit pas dans un document. Le registre ne compte aucune exigence bloquante ouverte (une bloquante touche un droit, un mandat, l'isolation entre espaces, un consentement ou la sécurité) et 1 148 limites de finition. Ces nombres mesurent l'avancement du chantier, pas un résultat : aucun chiffre d'usage n'est publié, ni temps gagné, ni revenu, ni nombre d'utilisateurs.</p>\n<p>Les fonctions de l'entreprise arrivent flux par flux, pas toutes à la fois. Le premier modèle métier composé s'appelle « Projet web d'agence ».</p>\n<h2>Ce qu'il reste à faire</h2>\n<p>Le socle compte 1 155 exigences sans scénario de preuve. Tant que l'usage réel n'est pas mesuré, je ne promets aucun résultat.</p>\n<h2>Ce que je referais autrement</h2>\n<p>Je n'écrirais plus de chiffres à la main dans le dépôt. Le 4 octobre 2026, le README a retiré ses tableaux de comptes : ils étaient périmés, et un nombre écrit dans un fichier est faux dès que le voisin grandit. Chaque mesure se refait maintenant par sa commande, et l'état du chantier est généré. Les nombres que je donne ici suivent la même règle, avec leur date de relevé.</p>\n<h2>D'où il vient</h2>\n<p><a href=\"/cas-clients/virtuoseos\">VirtuoseOS</a> est le prototype que Waimia OS remplace. Il montrait beaucoup d'écrans pour peu de boucles fermées ; la règle du nouveau produit est que ce qui est affiché est vrai, ce qui est annoncé est fait, ce qui manque est dit. Le cadre légal des agents en entreprise se lit sur notre page <a href=\"/conformite-ia\">conformité IA</a>. Pour apprendre à piloter un agent vous-même, notre <a href=\"/formations/claude-code\">formation Claude Code</a> part de votre projet.</p>",
+      "html_en": "<p>Waimia OS is an internal Waimia project, not a client engagement. It is an agentic operating system: a software package the agency installs and configures, then used to run a company from sales to accounting. We build it first for ourselves, with the principles we defend on client work: a bounded agent, traced calls, human validation by default on sensitive outputs. For an agent under mandate in your company, see our <a href=\"/services/agents-ia\">AI agents service</a>.</p>\n<h2>Agents execute, the person decides</h2>\n<p>Agents run installed procedures, through tools internal to the application, within the limits of their role and mandate. The dialogue composes views from real blocks, data and rights. The person chooses the autonomy level. By default, anything that goes out to a third party or requires a signature waits for her decision, and she can take over by hand any capability given to an agent. I hold to that last clause: without model credit, the work becomes a human task, not a blocked screen.</p>\n<h2>Six autonomy levels, a cautious default</h2>\n<p>The product has six levels: Manual, Plan, Accept edits, Auto, Ignore permissions and Autonomous. The default is Accept edits: unsigned internal writes run, a signed verb stays prepared for a human signature. Ignore and Autonomous require a person to activate them, with limits. A turn that has read third-party content (received email, ticket, public form, web page) makes no outgoing action without explicit human consent, Ignore included. At the Autonomous level, a double check of the texts replaces that consent, and without a verdict the action goes back to being a proposal to the person. I do not present this guardrail as a guarantee: the double check reduces the risk of injection, it does not remove it.</p>\n<h2>Where the build stands</h2>\n<p>Count of 7 December 2026: 460 database migrations, 89 screens, 3,429 requirements in the product register. Of those 3,429, 2,156 have an automated proof scenario and 1,273 do not yet. An existing scenario does not say it passes: the state is replayed by a command, it is not read in a document. The register has no open blocking requirement (a blocking one touches a right, a mandate, isolation between workspaces, a consent or security) and 1,148 open finishing limits. These numbers measure build progress, not a result: no usage figure is published, no time saved, no revenue, no number of users.</p>\n<p>The company's functions arrive flow by flow, not all at once. The first composed business template is called \"Agency web project\".</p>\n<h2>What remains to be done</h2>\n<p>The base has 1,155 requirements without a proof scenario. Until real use is measured, I promise no result.</p>\n<h2>What I would do differently</h2>\n<p>I would stop writing figures by hand in the repository. On 4 October 2026 the README dropped its tables of counts: they were out of date, and a number written in a file is wrong as soon as its neighbour grows. Each measure is now redone by its command, and the build state is generated. The numbers I give here follow the same rule, with their count date.</p>\n<h2>Where it comes from</h2>\n<p><a href=\"/cas-clients/virtuoseos\">VirtuoseOS</a> is the prototype that Waimia OS replaces. It showed many screens for few closed loops; the new product's rule is that what is shown is true, what is announced is done, what is missing is said. The legal framework for agents in business is on our <a href=\"/conformite-ia\">AI compliance</a> page. To learn to steer an agent yourself, our <a href=\"/formations/claude-code\">Claude Code training</a> starts from your own project.</p>"
     }
   ]
 }

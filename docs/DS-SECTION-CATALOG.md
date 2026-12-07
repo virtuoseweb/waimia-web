@@ -4832,9 +4832,9 @@
 
 **Classes scoped** : .logo-marquee .logo-marquee__item .logo-marquee__kicker .logo-marquee__track .logo-marquee__viewport
 
-**Dette hardcode** : 8 valeur(s) — -50%, #6B6560, 100%, 132px, 32px, 40px, 8%, 92%
+**Dette hardcode** : 7 valeur(s) — -50%, 100%, 132px, 32px, 40px, 8%, 92%
 
-**Agent** : Layout : `background`, `speed` (schema, 0 CSS). Espacement : --space-4 --space-5 --space-7. Couleur : --ink --paper --paper-2. Dette : 8 litteral(s) hardcode(s) (-50%, #6B6560, 100%).
+**Agent** : Layout : `background`, `speed` (schema, 0 CSS). Espacement : --space-4 --space-5 --space-7. Couleur : --ink --paper --paper-2. Dette : 7 litteral(s) hardcode(s) (-50%, 100%, 132px).
 
 ---
 
@@ -6895,13 +6895,13 @@
 | `label_fr` | string | oui |  |  |
 | `variant` | enum | non |  | solid | outline |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--ease` `--font-mono` `--hairline-strong` `--paper` `--paper-2` `--radius-pill` `--space-2` `--space-4` `--space-5` `--space-6` `--text-small` `--tracking-mono-tight`
+**Tokens** : `--accent-sur-clair` `--accent-text` `--dur-fast` `--ease` `--font-mono` `--hairline-strong` `--paper` `--paper-2` `--radius-pill` `--space-2` `--space-4` `--space-5` `--space-6` `--text-small` `--tracking-mono-tight`
 
 **Classes scoped** : .provenance-chip .provenance-chip__chip .provenance-chip__chip--outline .provenance-chip__chip--solid
 
 **Dette hardcode** : 1 valeur(s) — 1px
 
-**Agent** : Layout : `variant` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-5. Couleur : --accent --accent-text --paper. Typographie : --font-mono --text-small. Dette : 1 litteral(s) hardcode(s) (1px).
+**Agent** : Layout : `variant` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-5. Couleur : --accent-sur-clair --accent-text --paper. Typographie : --font-mono --text-small. Dette : 1 litteral(s) hardcode(s) (1px).
 
 ---
 
