@@ -1,104 +1,108 @@
 {
-  "title_fr": "Site web et IA pour les cabinets de conseil : rendre l'expertise lisible avant le premier appel",
-  "seoTitle_fr": "Site web et IA pour cabinets de conseil : méthode lisible",
-  "title_en": "Website and AI for consulting firms: make expertise legible before the first call",
-  "description_fr": "Site web et IA pour cabinets de conseil : rendez votre méthode lisible, prouvez votre expertise et qualifiez les demandes, au-delà du réseau des associés.",
-  "description_en": "Website and AI for consulting firms: make your method legible, prove your expertise and qualify requests, beyond the partners' network.",
+  "title_fr": "IA pour cabinet de conseil : de la proposition au livrable",
+  "seoTitle_fr": "IA pour cabinet de conseil : agent IA et automatisations",
+  "title_en": "AI for a consulting firm: from proposal to deliverable",
+  "description_fr": "IA pour cabinet de conseil : un agent IA prépare vos propositions et livrables à partir de vos écrits, sans exposer les dossiers clients. Audit gratuit.",
+  "description_en": "AI for a consulting firm: an AI agent prepares proposals and deliverables from your own writing, without exposing client files. Free audit.",
   "slug": "conseil",
   "publishedAt": "2026-06-29",
-  "icp_fr": "Cabinets de conseil (pluri-associés)",
-  "icp_en": "Consulting firms (multi-partner)",
+  "icp_fr": "Cabinets de conseil, de la structure pluri-associés à la boutique",
+  "icp_en": "Consulting firms, from multi-partner practices to boutiques",
   "icpSize": {
-    "min": 1,
+    "min": 2,
     "max": 100
   },
   "pains_fr": [
     {
-      "title": "Tout le monde dit la même chose",
-      "body": "Stratégie, transformation, accompagnement sur mesure : un acheteur qui lit trois sites de cabinets lit trois fois le même vocabulaire. Sans angle ni méthode visible, il tranche sur le prix ou sur la recommandation d'un tiers."
+      "title": "La proposition qu'on réécrit à chaque demande",
+      "body": "Le modèle est le dernier rapport, la mémoire est celle d'un associé. Chaque proposition prend une soirée, et les bons arguments d'une mission ne servent pas à la suivante."
     },
     {
-      "title": "Une expertise qu'on ne peut pas montrer du doigt",
-      "body": "Vous vendez un raisonnement, pas un produit qu'on pose sur la table. Si le site ne montre ni votre façon de cadrer un problème, ni vos étapes, ni la forme d'un livrable, l'acheteur n'a aucune prise pour vous juger avant de vous parler."
+      "title": "Le savoir enfermé dans les dossiers de mission",
+      "body": "Un chiffre déjà sourcé, une méthode déjà éprouvée : tout existe quelque part, dans un dossier que seul son auteur sait retrouver."
     },
     {
-      "title": "Un pipeline qui tient à deux ou trois agendas",
-      "body": "Quand les missions arrivent par relation, la croissance plafonne à l'agenda des associés. Le risque se concentre sur eux, et rien ne se transmet le jour où l'un d'eux lève le pied."
+      "title": "Des prospects relancés trop tard",
+      "body": "Entre deux missions, la relance passe après la livraison. Le prospect qui n'a pas eu de nouvelle signe avec le cabinet qui a répondu."
     },
     {
-      "title": "Des demandes entrantes qui n'ont rien à faire là",
-      "body": "Hors périmètre, budget sans rapport, simple curiosité : sans cadrage en amont, un bon dossier se perd parmi les appels exploratoires, et chacun de ces appels coûte des heures facturables."
+      "title": "Des livrables intermédiaires qui mangent le temps",
+      "body": "Benchmarks, synthèses, mises en forme : ce travail reste nécessaire, mais il prend la place de l'analyse que le client paie."
     }
   ],
   "pains_en": [
     {
-      "title": "Everyone says the same thing",
-      "body": "Strategy, transformation, tailored support: consulting vocabulary is interchangeable from one firm to the next. Without a visible angle or method, the prospect sees only promises that look alike and decides on price or referral."
+      "title": "The proposal rewritten at every request",
+      "body": "The template is the last report, the memory is a partner's. Every proposal takes an evening, and a good argument from one engagement does not serve the next."
     },
     {
-      "title": "Intangible expertise, hard to prove",
-      "body": "Your value lives in your reasoning, not in a product you can display. If the site doesn't show how you think, how you frame a problem, how you deliver, the buyer has nothing to evaluate before talking to you."
+      "title": "Knowledge locked in engagement folders",
+      "body": "A figure already sourced, a method already proven: it all exists somewhere, in a folder only its author can find."
     },
     {
-      "title": "A pipeline resting on the partners' network",
-      "body": "When engagements come through word of mouth and personal relationships, growth is capped by two or three people's calendar. Risk concentrates, and nothing transfers when a partner steps back."
+      "title": "Prospects chased too late",
+      "body": "Between two engagements, the follow-up comes after delivery. The prospect who heard nothing signs with the firm that answered."
     },
     {
-      "title": "Poorly calibrated inbound requests",
-      "body": "Without upstream framing, requests mix out-of-scope engagements, incompatible budgets and genuinely good fits. Each poorly qualified exploratory call costs billable hours."
+      "title": "Intermediate deliverables eating the time",
+      "body": "Benchmarks, syntheses, formatting: this work is still needed, but it takes the place of the analysis the client pays for."
     }
   ],
-  "workflowsCible": [
-    "un site qui montre votre méthode et vos cas anonymisés",
-    "des demandes entrantes qualifiées avant le premier appel",
-    "la mémoire des missions passées, interrogeable",
-    "des agents de recherche et de synthèse pour vos livrables"
+  "workflowsCible": [],
+  "kpis_fr": [
+    "Propositions préparées par un agent",
+    "Cloisonnement par mission",
+    "Le consultant conclut"
   ],
-  "kpis_fr": [],
   "kpis_en": [
-    "qualified inquiries",
-    "inquiry-to-engagement rate",
-    "deliverable production time"
+    "Proposals prepared by an agent",
+    "Partitioned by engagement",
+    "The consultant concludes"
   ],
-  "metricsHero": [
-    {
-      "value": "70 %",
-      "label_fr": "du parcours d'achat B2B est fait avant le 1er contact (6sense 2024)",
-      "label_en": "of the B2B buying journey is done before the first contact (6sense 2024)"
-    }
+  "metricsHero": [],
+  "caseRefs": [
+    "inbound-value"
   ],
   "visible": true,
-  "ctaPrimary_fr": "Cadrer mon acquisition →",
-  "ctaPrimary_en": "Frame my acquisition →",
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "Je ne peux pas publier mes cas clients, ils sont confidentiels. Comment prouver mon expertise ?",
-      "a": "La preuve ne passe pas que par des logos. Nous rendons votre méthode lisible, nous publions des cas anonymisés validés avec le client (contexte, démarche, résultat, sans nom) et nous mettons en avant ce que vos associés écrivent et disent. L'acheteur juge un raisonnement, pas seulement un carnet d'adresses."
+      "q": "Combien coûte un agent IA pour un cabinet de conseil ?",
+      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT : il livre un prototype testé sur vos propres propositions, et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Le coût d'usage du modèle est facturé au volume par son fournisseur : nous l'estimons pendant le sprint."
     },
     {
-      "q": "Comment l'IA peut-elle aider un cabinet sans dénaturer le conseil sur mesure ?",
-      "a": "Elle ne touche pas à ce qui fait la valeur d'un cabinet : le raisonnement de l'associé. Elle reprend le reste, la recherche préalable, la mise en forme, la mémoire des missions, et rend du temps facturable. Nous la branchons sur vos outils et vos données, sans les exposer."
+      "q": "Les dossiers de nos clients restent-ils confidentiels ?",
+      "a": "C'est la condition de départ. On cloisonne par mission, on règle les droits d'accès à la source et on vérifie, avant de brancher quoi que ce soit, les conditions du fournisseur du modèle sur la conservation et l'usage des données. Si un dossier ne peut pas sortir de votre système, l'agent ne le lit pas."
     },
     {
-      "q": "Comment rendre mon acquisition moins dépendante du réseau des associés ?",
-      "a": "En transformant ce qui repose sur les relations en système : un site qui rend l'expertise lisible, du contenu qui fait venir les bons profils, une qualification qui filtre avant l'agenda. L'acquisition devient reproductible au lieu de tenir à la disponibilité de deux ou trois personnes."
+      "q": "L'IA peut-elle rédiger nos livrables ?",
+      "a": "Elle prépare : recherche, synthèse des sources, premier jet avec ses références. Le consultant relit, tranche et signe, parce qu'un livrable engage le cabinet. Sans cette relecture, un agent produit des phrases plausibles et parfois fausses."
+    },
+    {
+      "q": "Pouvez-vous travailler pour nous en marque blanche ?",
+      "a": "Oui. Nous fabriquons les agents et les automatisations que vous recommandez à vos clients, et vous restez leur interlocuteur. Les conditions se fixent sur devis : voir la page de partenariat en marque blanche."
     }
   ],
   "faq_en": [
     {
-      "q": "I can't publish my client cases, they're confidential. How do I prove expertise?",
-      "a": "Proof isn't only about logos. We make your method legible (how you frame a problem, your steps, your typical deliverables), publish anonymized cases approved with the client (context, approach, result, no names), and support your thought leadership. The buyer evaluates your reasoning, not just your contact book."
+      "q": "How much does an AI agent cost for a consulting firm?",
+      "a": "The 45-minute audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT: it delivers a prototype tested on your own proposals and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. The model's usage cost is billed by volume by its provider: we estimate it during the sprint."
     },
     {
-      "q": "How can AI help a firm without diluting bespoke advisory?",
-      "a": "AI doesn't replace your judgment, it offloads what doesn't need you. Capitalizing knowledge accumulated across engagements, speeding up upstream research and synthesis, cutting the time spent formatting deliverables: the partner keeps the value of reasoning and reclaims billable time. We wire AI into your tools, on your data, without exposing it."
+      "q": "Do our clients' files stay confidential?",
+      "a": "It is the starting condition. We partition by engagement, set access rights at the source and, before wiring anything, check the model provider's terms on data retention and use. If a file cannot leave your system, the agent does not read it."
     },
     {
-      "q": "How do I make acquisition less dependent on the partners' network?",
-      "a": "We turn what rests on relationships into a system: a site that makes expertise legible, content that attracts the right profiles, qualification that filters upstream. Acquisition becomes reproducible instead of depending on two or three people's availability alone."
+      "q": "Can AI write our deliverables?",
+      "a": "It prepares: research, source synthesis, a first draft with its references. The consultant reviews, decides and signs, because a deliverable binds the firm. Without that review, an agent produces plausible sentences that are sometimes wrong."
+    },
+    {
+      "q": "Can you work for us in white label?",
+      "a": "Yes. We build the agents and automations you recommend to your clients, and you remain their contact. Terms are set by quote: see the white-label partnership page."
     }
   ],
   "body_sections": [
@@ -106,13 +110,9 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Un acheteur de conseil décide avant de vous appeler</h2>\n<p>D’après <a href=\"https://learn.g2.com/kerry-cunningham-a-new-reality-of-b2b-buying\">6sense (2024)</a>, un acheteur B2B a fait près de 70 % de son parcours avant d’écrire à un fournisseur. Dans le conseil, où il n’y a rien à toucher, c’est votre site qui lui parle pendant qu’il compare, seul, trois cabinets aux discours voisins. S’il n’y trouve ni votre méthode, ni la forme de vos livrables, ni un raisonnement, vous n’êtes pas au rendez-vous, et personne ne vous le dira.</p>\n<h2>Montrer comment vous pensez</h2>\n<p>Un cabinet vend un raisonnement, le site doit donc l’exposer : comment vous cadrez un problème, dans quel ordre vous avancez, à quoi ressemble un livrable type. Je préfère un cas anonymisé et précis à vingt logos sans histoire. Si vous partez d’une page blanche, commencez par notre guide pour <a href=\"/ressources/guides/cahier-des-charges-site-internet\">cadrer un site internet</a> ; la <a href=\"/services/site-web-ia\">création du site</a> vient après.</p>\n<h2>Ce que l’intelligence artificielle fait dans un cabinet, et ce qu’elle laisse à l’associé</h2>\n<p>Elle travaille sur trois terrains. La recherche et la synthèse avant une mission. La mémoire des missions passées : ce que le cabinet a déjà résolu dort dans des dossiers que personne ne rouvre. La mise en forme des livrables, qui avale des heures sans valeur de conseil.</p>\n<p>Je déconseille d’indexer tous les dossiers d’un coup. On commence par un type de mission, on vérifie que les réponses citent les bons documents, puis on élargit. Techniquement, c’est une <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a> qui répond depuis vos documents en citant ses sources, ou une <a href=\"/services/integration-claude\">intégration Claude</a> branchée à vos outils. Pour choisir l’outil et trier les données de mission à ne pas lui confier, l’article <a href=\"/blog/ia-cabinet-conseil\">IA pour cabinet de conseil</a> compare Claude, ChatGPT et Mistral.</p>\n<h2>Sortir du réseau des associés</h2>\n<p>À quoi ressemble ce système dans un cabinet ? Une page par type de mission, un formulaire qui pose trois questions de cadrage (périmètre, budget, échéance) et un tri qui passe avant l’agenda de l’associé. Une partie du réseau devient un flux régulier. Une partie seulement : la recommandation d’un ancien client reste précieuse, et tant mieux. Notre page <a href=\"/services/systeme-acquisition\">système d’acquisition</a> décrit la chaîne, et l’article sur les <a href=\"/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil\">relances B2B sans commercial dédié</a> montre comment un cabinet tient ses suites.</p>\n<p>Pour savoir par où commencer chez vous, l’<a href=\"/audit-ia-pme\">audit IA gratuit</a> passe votre site et vos demandes entrantes au crible. Le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> donne un premier repère en dix questions.</p>"
+      "html_fr": "<p>Dans un cabinet de conseil, une proposition commerciale se réécrit presque à chaque demande, entre deux missions, avec le dernier rapport comme modèle. Les chiffres déjà sourcés dorment dans des dossiers de mission que personne ne rouvre. Les prospects relancés tard sont ceux qui signent ailleurs. L'IA pour un cabinet de conseil ne remplace pas le consultant : elle prépare ce qui précède son jugement, et il conclut.</p>\n<h2>Agent IA pour cabinet de conseil</h2>\n<p>Je commencerais par un agent de préparation de proposition. Une demande arrive ; l'agent lit vos propositions passées, cite celles qui ressemblent le plus au besoin, et prépare un premier jet avec la structure, les références internes et les points à vérifier. Le consultant corrige, tranche, signe. Sans accès à vos dossiers, un agent invente ; branché sur eux, il cite, et chaque phrase se remonte à sa source. Voir nos <a href=\"/services/agents-ia\">agents IA</a> et la <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a>.</p>\n<p>Tout le sujet est la confidentialité. Les dossiers d'un client ne doivent jamais remonter dans la réponse faite à un autre : on cloisonne par mission, on règle les droits d'accès à la source, on vérifie au cadrage les conditions du fournisseur du modèle. Le <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">guide RGPD des agents IA</a> donne la liste de contrôle.</p>\n<h2>Les automatisations qui suivent</h2>\n<ul>\n<li>La relance des prospects, rédigée à partir du contexte de l'échange et validée avant envoi : voir l'article sur l'<a href=\"/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil\">automatisation des relances B2B pour un cabinet de conseil</a>.</li>\n<li>Le compte rendu de réunion, transformé en tâches et en fiche dans le CRM, sans ressaisie. Voir l'<a href=\"/services/crm-scoring-routing\">automatisation CRM</a>.</li>\n<li>Le suivi du temps passé et du staffing, rapproché des budgets de mission dans un tableau unique : <a href=\"/services/donnees-reporting\">données et reporting</a>.</li>\n<li>La recherche documentaire et la synthèse de sources avant un livrable : l'agent prépare et cite, le consultant conclut. Notre article <a href=\"/blog/ia-cabinet-conseil\">l'IA pour un cabinet de conseil</a> détaille ces usages.</li>\n</ul>\n<h2>Études de cas du marché : cabinets de conseil</h2>\n<p>Nous n'avons pas encore livré de projet dans ce secteur. Les trois cas suivants viennent de tiers : ce ne sont pas des clients de Waimia. Les chiffres sont ceux que ces organisations publient elles-mêmes.</p>\n<p><strong>McKinsey, la plateforme Lilli.</strong> Depuis son déploiement dans toute la firme en juillet 2023, 72 % des collaborateurs l'utilisent, avec jusqu'à 30 % de temps gagné sur la recherche et la synthèse de connaissances, et plus de 500 000 requêtes par mois, d'après la <a href=\"https://www.mckinsey.com/capabilities/tech-and-ai/how-we-help-clients/rewiring-the-way-mckinsey-works-with-lilli\" rel=\"noopener noreferrer\" target=\"_blank\">page publiée par McKinsey</a>. Ce que j'en retiens : le gain vient de la connaissance propre du cabinet, pas du modèle seul. Un petit cabinet n'a pas besoin de Lilli, mais de la même idée appliquée à ses propres écrits.</p>\n<p><strong>AI Builders, cabinet de conseil en stratégie IA.</strong> Wavestone publie le <a href=\"https://www.wavestone.com/fr/clients-story/ai-builders-reinvente-conseil-claude/\" rel=\"noopener noreferrer\" target=\"_blank\">retour d'AI Builders</a> : environ 60 licences Claude et une cinquantaine de Skills tirés de ses kits méthodologiques servent au quotidien. Le cabinet annonce un gain de l'ordre de 40 % sur la mise en forme des livrables intermédiaires, ce qui libère jusqu'à 30 % de temps pour l'argumentation et la qualité des recommandations.</p>\n<p><strong>Accenture et Anthropic.</strong> En décembre 2025, les deux entreprises ont annoncé un partenariat : un groupe dédié à Claude chez Accenture et environ 30 000 de ses professionnels appelés à être formés à Claude, selon l'<a href=\"https://www.anthropic.com/news/anthropic-accenture-partnership\" rel=\"noopener noreferrer\" target=\"_blank\">annonce d'Anthropic</a>. Aucun résultat chiffré n'y figure : c'est un signal de marché, pas une preuve de gain.</p>\n<h2>Vous vendez de l'IA à vos clients sans l'équipe pour la livrer</h2>\n<p>Un cabinet de conseil peut aussi être partenaire : nous fabriquons en marque blanche les agents et les automatisations que vous recommandez à vos clients, et vous restez leur seul interlocuteur. Les conditions sont sur la page <a href=\"/secteurs/agence\">partenariat en marque blanche</a>. Les sociétés d'ingénierie informatique ont leur page <a href=\"/secteurs/esn\">ESN</a>, et les autres prestataires de services leur page <a href=\"/secteurs/services-b2b\">sociétés de services B2B</a>.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> de 45 minutes : nous suivons le trajet d'une demande, de la première prise de contact à la proposition signée, et vous repartez avec un ou deux chantiers classés. Si vous voulez un prototype, le sprint de cadrage coûte {{prix.sprint}} € HT et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Les détails sont sur la page des <a href=\"/tarifs\">tarifs</a>.</p>",
+      "html_en": "<p>In a consulting firm, a proposal is rewritten almost every time, between two engagements, using the last report as a template. Figures that have already been sourced sleep in engagement folders nobody reopens. Prospects chased late are the ones who sign elsewhere. AI for a consulting firm does not replace the consultant: it prepares what comes before their judgement, and they conclude.</p>\n<h2>AI agent for a consulting firm</h2>\n<p>I would start with a proposal-preparation agent. A request comes in; the agent reads your past proposals, cites the ones closest to the need, and prepares a first draft with the structure, internal references and points to check. The consultant corrects, decides, signs. Without access to your files, an agent invents; wired to them, it cites, and every sentence traces back to its source. See our <a href=\"/services/agents-ia\">AI agents</a> and the <a href=\"/services/base-de-connaissance-ia\">AI knowledge base</a>.</p>\n<p>The whole issue is confidentiality. One client's files must never surface in the answer given to another: we partition by engagement, set access rights at the source, and check the model provider's terms at scoping. The <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR guide for AI agents</a> gives the checklist.</p>\n<h2>The automations that follow</h2>\n<ul>\n<li>Prospect follow-ups, drafted from the context of the exchange and validated before sending: see the article on <a href=\"/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil\">automating B2B follow-ups for a consulting firm</a>.</li>\n<li>The meeting minutes, turned into tasks and a CRM record without re-keying. See <a href=\"/services/crm-scoring-routing\">CRM automation</a>.</li>\n<li>Time tracking and staffing, matched to engagement budgets in one table: <a href=\"/services/donnees-reporting\">data and reporting</a>.</li>\n<li>Desk research and source synthesis before a deliverable: the agent prepares and cites, the consultant concludes. Our article <a href=\"/blog/ia-cabinet-conseil\">AI for a consulting firm</a> details these uses.</li>\n</ul>\n<h2>Market case studies: consulting firms</h2>\n<p>We have not yet delivered a project in this sector. The three cases below come from third parties: they are not Waimia clients. The figures are the ones these organisations publish themselves.</p>\n<p><strong>McKinsey, the Lilli platform.</strong> Since its firm-wide rollout in July 2023, 72% of colleagues use it, with up to 30% time saved on searching and synthesising knowledge and more than 500,000 prompts a month, according to the <a href=\"https://www.mckinsey.com/capabilities/tech-and-ai/how-we-help-clients/rewiring-the-way-mckinsey-works-with-lilli\" rel=\"noopener noreferrer\" target=\"_blank\">page published by McKinsey</a>. What I take from it: the gain comes from the firm's own knowledge, not from the model alone. A small firm does not need Lilli, but the same idea applied to its own writing.</p>\n<p><strong>AI Builders, an AI strategy consulting firm.</strong> Wavestone publishes <a href=\"https://www.wavestone.com/fr/clients-story/ai-builders-reinvente-conseil-claude/\" rel=\"noopener noreferrer\" target=\"_blank\">AI Builders' account</a>: about 60 Claude licences and around fifty Skills drawn from its methodology kits are used daily. The firm reports a gain of about 40% on formatting intermediate deliverables, freeing up to 30% of time for argumentation and the quality of recommendations.</p>\n<p><strong>Accenture and Anthropic.</strong> In December 2025 the two companies announced a partnership: a dedicated Claude group at Accenture and about 30,000 of its professionals due to be trained on Claude, according to <a href=\"https://www.anthropic.com/news/anthropic-accenture-partnership\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's announcement</a>. No measured result is given: it is a market signal, not proof of a gain.</p>\n<h2>You sell AI to your clients without the team to deliver it</h2>\n<p>A consulting firm can also be a partner: we build in white label the agents and automations you recommend to your clients, and you remain their only point of contact. Terms are on the <a href=\"/secteurs/agence\">white-label partnership</a> page. IT services firms have their <a href=\"/secteurs/esn\">own page</a>, and other service providers theirs for <a href=\"/secteurs/services-b2b\">B2B services companies</a>.</p>\n<h2>Where to start</h2>\n<p>With the free 45-minute <a href=\"/audit-ia-pme\">AI audit</a>: we follow the path of a request, from first contact to the signed proposal, and you leave with one or two ranked projects. If you want a prototype, the scoping sprint costs {{prix.sprint.en}} € ex VAT and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. Details are on the <a href=\"/tarifs\">pricing page</a>.</p>"
     }
   ],
-  "caseRef": "amploi",
-  "caseRefs": [
-    "amploi",
-    "inbound-value"
-  ],
-  "updatedAt": "2026-11-11"
+  "updatedAt": "2026-12-07"
 }
