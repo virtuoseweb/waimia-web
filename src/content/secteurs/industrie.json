@@ -100,12 +100,136 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Votre site parle aux acheteurs avant que vous ne répondiez</h2>\n<p>Quand un donneur d’ordre compare trois sous-traitants, il le fait d’abord devant son écran, pas au téléphone. Il y cherche vos capacités, vos certifications, vos références, et il écarte en silence celui qui ne les montre pas. Au moment où il vous appelle, la liste courte est déjà faite. Les questions à se poser avant de commander un site sont dans notre guide <a href=\"/ressources/guides/cahier-des-charges-site-internet\">sur le cahier des charges d’un site internet</a>.</p>\n<h2>Ce que nous construisons pour une PME industrielle</h2>\n<p>Un site technique d’abord : les process, les capacités machine, les matières travaillées, les certifications, les types de pièces, tout ce qu’un acheteur pèse avant de demander un prix. Nous avons créé dans cet esprit <a href=\"/cas-clients/sprinkable-airess\">le site du groupe Sprinkable et le blog d’Airess</a>, spécialiste de la protection incendie : deux surfaces WordPress pour une entreprise dont les acheteurs comparent les références avant le premier appel.</p>\n<p>Vient ensuite la demande de prix. Un formulaire qui pose les questions que votre bureau d’études poserait de toute façon (matière, quantité, plan, délai) évite trois mails d’aller-retour avant de chiffrer. Je déconseille le formulaire à cinq champs : il remplit la boîte mail de demandes impossibles à chiffrer.</p>\n<h2>Réunir la documentation, puis l’interroger</h2>\n<p>La référence pièce, la gamme, le dernier devis, la fiche de non-conformité : tout existe, mais dans trois outils et quelques têtes. Chaque recherche mange un temps que personne ne facture. Nous branchons un assistant Claude sur la documentation existante, spécifications, fiches, historiques, pour que vos équipes retrouvent une réponse en quelques secondes. On commence par un périmètre précis, une famille de pièces ou un service. C’est le métier de la <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a> ; l’article <a href=\"/blog/ia-pme-industrielle\">IA pour PME industrielle</a> dit ce qu’il faut garder hors de l’outil, secret industriel en tête.</p>\n<p>Pour savoir par où commencer, l’<a href=\"/audit-ia-pme\">audit IA gratuit</a> passe vos demandes de prix au crible, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur ROI</a> chiffre le temps récupérable sur le reporting et la recherche d’information.</p>"
+      "html_fr": "\n<h2>IA pour l'industrie : ce qu'elle change autour de la production</h2>\n<p>Une demande de prix arrive avec un plan en PDF. Le chiffreur cherche la gamme du dernier lot comparable dans l'ERP, dans un tableur et dans la mémoire d'un collègue ; deux heures plus tard le devis part, ou il ne part pas. À l'atelier, une non-conformité se rédige le soir à partir de notes griffonnées. C'est ce travail de recherche et de rédaction, autour de la production, que l'IA pour l'industrie prend en charge : elle retrouve, rapproche et prépare, et une personne valide. Elle ne pilote aucune machine et ne remplace ni l'ERP ni la GMAO.</p>\n",
+      "html_en": "<h2>AI for industry: what it changes around production</h2>\n<p>A price request arrives with a drawing as a PDF. The estimator looks for the routing of the last comparable batch in the ERP, in a spreadsheet and in a colleague's memory; two hours later the quote goes out, or it does not. In the workshop, a nonconformance is written in the evening from scribbled notes. That research and writing work, around production, is what AI for industry takes on: it finds, matches and prepares, and a person approves. It runs no machine and replaces neither the ERP nor the maintenance system.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "\n<h2 id=\"agent-ia-industrie\">Agent IA pour l'industrie : un assistant sur vos gammes, vos non-conformités et vos devis</h2>\n<p>Un agent IA pour une PME industrielle est un assistant qui répond à partir des documents de l'usine et cite ses sources. Un exemple : le chiffreur demande « quelle gamme avons-nous utilisée pour le dernier support en 316L, et à quel coût matière ? ». L'agent cherche dans vos exports d'ERP, vos gammes et vos anciens devis, renvoie les lignes trouvées avec leur référence, et répond « introuvable » quand il ne trouve rien. Le chiffreur reprend la gamme, l'ajuste, et c'est lui qui envoie le devis. Même principe côté qualité : l'opérateur décrit le défaut, l'agent prépare la fiche de non-conformité à partir de votre modèle, l'ingénieur qualité la corrige et la signe.</p>\n<p>On commence par une famille de pièces ou un service, avec nos <a href=\"/services/agents-ia\">agents IA</a> et une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> alimentée par vos exports.</p>\n",
+      "html_en": "<h2 id=\"ai-agent-industry\">AI agent for industry: an assistant on your routings, nonconformances and quotes</h2>\n<p>An AI agent for an industrial SMB is an assistant that answers from the plant's documents and cites its sources. An example: the estimator asks \"which routing did we use for the last 316L bracket, and at what material cost?\". The agent searches your ERP exports, routings and past quotes, returns the lines found with their reference, and answers \"not found\" when it finds nothing. The estimator takes the routing, adjusts it, and sends the quote themselves. Same principle on the quality side: the operator describes the defect, the agent prepares the nonconformance sheet from your template, the quality engineer corrects and signs it.</p>\n<p>We start with one part family or one department, with our <a href=\"/services/agents-ia\">AI agents</a> and a <a href=\"/services/base-de-connaissance-ia\">knowledge base</a> fed by your exports.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Votre site parle aux acheteurs avant que vous ne répondiez</h2>\n<p>Quand un donneur d’ordre compare trois sous-traitants, il le fait d’abord devant son écran, pas au téléphone. Il y cherche vos capacités, vos certifications, vos références, et il écarte en silence celui qui ne les montre pas. Au moment où il vous appelle, la liste courte est déjà faite. Les questions à se poser avant de commander un site sont dans notre guide <a href=\"/ressources/guides/cahier-des-charges-site-internet\">sur le cahier des charges d’un site internet</a>.</p>",
+      "html_en": "<h2>Your website talks to buyers before you answer</h2>\n<p>When a buyer compares three subcontractors, they do it on their screen first, not over the phone. They look for your capabilities, your certifications and your references, and silently drop the one that does not show them. By the time they call you, the shortlist is already made. The questions to ask before commissioning a website are in our guide on the <a href=\"/ressources/guides/cahier-des-charges-site-internet\">website specification</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Ce que nous construisons pour une PME industrielle</h2>\n<p>Un site technique d’abord : les process, les capacités machine, les matières travaillées, les certifications, les types de pièces, tout ce qu’un acheteur pèse avant de demander un prix. Nous avons créé dans cet esprit <a href=\"/cas-clients/sprinkable-airess\">le site du groupe Sprinkable et le blog d’Airess</a>, spécialiste de la protection incendie : deux surfaces WordPress pour une entreprise dont les acheteurs comparent les références avant le premier appel.</p>\n<p>Vient ensuite la demande de prix. Un formulaire qui pose les questions que votre bureau d’études poserait de toute façon (matière, quantité, plan, délai) évite trois mails d’aller-retour avant de chiffrer. Je déconseille le formulaire à cinq champs : il remplit la boîte mail de demandes impossibles à chiffrer.</p>",
+      "html_en": "<h2>What we build for an industrial SMB</h2>\n<p>A technical website first: processes, machine capabilities, materials worked, certifications, types of parts, everything a buyer weighs before asking for a price. In that spirit we created <a href=\"/cas-clients/sprinkable-airess\">the Sprinkable group site and the Airess blog</a>, a fire protection specialist: two WordPress surfaces for a company whose buyers compare references before the first call.</p>\n<p>Next comes the price request. A form that asks the questions your engineering office would ask anyway (material, quantity, drawing, lead time) avoids three rounds of email before quoting. I advise against the five-field form: it fills the inbox with requests that cannot be priced.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Réunir la documentation, puis l’interroger</h2>\n<p>La référence pièce, la gamme, le dernier devis, la fiche de non-conformité : tout existe, mais dans trois outils et quelques têtes. Chaque recherche mange un temps que personne ne facture. Nous branchons un assistant Claude sur la documentation existante, spécifications, fiches, historiques, pour que vos équipes retrouvent une réponse en quelques secondes. On commence par un périmètre précis, une famille de pièces ou un service. C’est le métier de la <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a> . Ce qu’il faut garder hors de l’outil, secret industriel en tête, est détaillé plus bas.</p>",
+      "html_en": "<h2>Gather the documentation, then query it</h2>\n<p>The part reference, the routing, the last quote, the nonconformance sheet: everything exists, but in three tools and a few heads. Every search eats time nobody invoices. We connect a Claude assistant to the existing documentation (specifications, sheets, histories) so your teams find an answer in seconds. We start with a precise scope, a part family or a department. That is the job of the <a href=\"/services/base-de-connaissance-ia\">AI knowledge base</a>. What to keep out of the tool, trade secrets first, is detailed below.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "\n<h2 id=\"secret-industriel\">Secret industriel : ce qui ne se colle pas dans n'importe quel compte</h2>\n<p>Selon l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037266553\" rel=\"noopener noreferrer\" target=\"_blank\">article L151-1 du code de commerce</a>, est protégée au titre du secret des affaires toute information qui n'est pas généralement connue, qui a une valeur commerciale du fait de son caractère secret et qui fait l'objet de mesures de protection raisonnables de la part de son détenteur. Une gamme de fabrication déposée dans un compte gratuit personnel se défend donc mal comme information protégée. Avant de confier un document de l'usine à un outil, vérifiez dans les conditions de l'offre que vos contenus ne servent pas à entraîner le modèle et où ils sont hébergés ; un plan client n'y entre qu'avec l'accord écrit du client. Pour votre cas, voyez votre conseil juridique.</p>\n",
+      "html_en": "<h2 id=\"trade-secret\">Trade secrets: what does not go into just any account</h2>\n<p>Under <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037266553\" rel=\"noopener noreferrer\" target=\"_blank\">article L151-1 of the French Commercial Code</a>, any information is protected as a trade secret if it is not generally known, has commercial value because it is secret and is subject to reasonable protection measures by its holder. A manufacturing routing placed in a free personal account is therefore hard to defend as protected information. Before entrusting a plant document to a tool, check in the offer's terms that your content is not used to train the model and where it is hosted; a client's drawing goes in only with the client's written consent. For your case, ask your legal counsel.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "\n<h2 id=\"claude-for-manufacturing\">Claude for Manufacturing : ce que le plugin d'Anthropic fait en atelier</h2>\n<p>Claude for Manufacturing est un plugin d'Anthropic qui ajoute à Claude 17 compétences (12 simples et 5 enchaînements) pour chiffrer une affaire, rédiger une non-conformité et son 8D, diagnostiquer une panne et sortir le rapport de production du matin. Selon le <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">README du plugin</a>, il travaille avec Microsoft 365, Oracle NetSuite, Infor M3 et Autodesk Fusion ; tout autre ERP ou logiciel passe par des exports programmés, et 11 des 12 compétences simples fonctionnent avec un simple dossier de fichiers CSV. Toute compétence qui modifierait quelque chose s'arrête d'abord pour votre accord.</p>\n<p>Anthropic le décrit comme une implémentation de référence, non maintenue activement et fournie en l'état. Ses compétences sont une base : le jour où l'une ne colle plus à votre gamme ou à votre formulaire 8D, c'est vous ou votre prestataire qui la corrigez. Prévoyez quelqu'un pour cela avant d'en faire un outil quotidien. Il ne remplace ni votre ERP ni une intégration sur vos données ; il vaut surtout comme point de départ pour le rapport du matin.</p>\n",
+      "html_en": "<h2 id=\"claude-for-manufacturing\">Claude for Manufacturing: what Anthropic's plugin does in a workshop</h2>\n<p>Claude for Manufacturing is an Anthropic plugin that adds 17 skills to Claude (12 atomic and 5 chains) to quote a job, write a nonconformance and its 8D, diagnose a breakdown and produce the morning production report. According to the <a href=\"https://github.com/anthropics/claude-plugins-official/blob/main/plugins/claude-for-manufacturing/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">plugin README</a>, it works with Microsoft 365, Oracle NetSuite, Infor M3 and Autodesk Fusion; any other ERP or software goes through scheduled exports, and 11 of the 12 atomic skills run with just a folder of CSV files. Any skill that would change something pauses first for your approval.</p>\n<p>Anthropic describes it as a reference implementation, not actively maintained and provided as is. Its skills are a base: the day one no longer fits your routing or your 8D form, you or your provider fix it. Plan for someone to do that before making it a daily tool. It replaces neither your ERP nor an integration on your data; it is mostly worth it as a starting point for the morning report.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "\n<h2 id=\"etudes-de-cas-du-marche\">Études de cas du marché : industrie</h2>\n<p>Trois cas d'entreprises industrielles françaises publiés par France Num et par Bpifrance, avec la source de chacun. Aucun n'est un client de Waimia ; les chiffres sont ceux des entreprises ou des prestataires qui ont réalisé les projets.</p>\n<h3>EIST, chaudronnerie et tôlerie, 5 salariés (Lyon)</h3>\n<p><strong>Cas documenté, non réalisé par Waimia.</strong> Le dirigeant a fait entraîner un outil d'IA sur l'historique de l'entreprise pour prédire phases de fabrication, temps, coûts matière, marges et prix d'un devis à partir d'un fichier 3D. Selon le <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/analyse-et-exploitation-des-donnees-metiers-avec-lia-7\" rel=\"noopener noreferrer\" target=\"_blank\">témoignage publié par France Num</a>, le devis passe de parfois 2 heures à une dizaine de minutes, avec une conformité estimée à 90 % par l'entreprise, et le dirigeant vérifie chaque devis avant validation. Limites : le projet a duré six à huit mois, dont une grande part de nettoyage des données de l'ERP, des nomenclatures et des gammes ; le dirigeant dit lui-même que sans données propres l'outil n'est pas fiable, et l'entreprise a été accompagnée et financée par la Région Auvergne-Rhône-Alpes.</p>\n<h3>Dedienne Aerospace, aéronautique (Occitanie)</h3>\n<p><strong>Cas documenté, non réalisé par Waimia.</strong> Dans un programme d'accompagnement de Bpifrance, l'entreprise a déployé une solution d'IA sur mesure, intégrée à l'ERP, qui vérifie la conformité des devis et des conditions clients en interrogeant une base de plusieurs milliers de références ; elle a été co-développée avec les équipes d'administration des ventes. Selon la <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/Dedienne-Aerospace\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de Bpifrance</a>, le gain est de 1,75 jour de productivité par semaine pour ces équipes, pour une mise en œuvre de quatre à six mois et un coût compris entre 50 000 et 100 000 €. Limites : une entreprise de taille intermédiaire (la fiche la classe ETI), un projet à plusieurs dizaines de milliers d'euros, et un gain annoncé sans méthode de mesure détaillée.</p>\n<h3>GMP Industries, PME (Nouvelle-Aquitaine)</h3>\n<p><strong>Cas documenté, non réalisé par Waimia.</strong> L'entreprise gérait son planning de production sur des supports physiques. Elle a mis en place un outil construit avec Make qui génère un planning par personne selon les compétences, la charge, les commandes à venir et les échéances. Selon la <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/GMP-Industries\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de Bpifrance</a>, rédigée par un expert du prestataire Superdev, le temps de planification passe d'environ 6 heures à 10 minutes par semaine, pour une mise en œuvre de deux mois (dont sept semaines de développement) et un coût inférieur à 50 000 €. Limites : une fiche écrite par le prestataire qui a livré le projet, sans mesure de l'effet sur les retards ou la qualité du planning.</p>",
+      "html_en": "<h2 id=\"market-case-studies\">Market case studies: industry</h2>\n<p>Three cases of French industrial companies published by France Num and Bpifrance, with the source of each. None is a Waimia client; the figures are those of the companies or the providers who carried out the projects.</p>\n<h3>EIST, boilermaking and sheet metal, 5 employees (Lyon)</h3>\n<p><strong>Documented case, not delivered by Waimia.</strong> The manager had an AI tool trained on the company's history to predict manufacturing phases, times, material costs, margins and the price of a quote from a 3D file. According to the <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/analyse-et-exploitation-des-donnees-metiers-avec-lia-7\" rel=\"noopener noreferrer\" target=\"_blank\">testimonial published by France Num</a>, a quote goes from sometimes 2 hours to about ten minutes, with a conformity estimated at 90% by the company, and the manager checks every quote before approval. Limits: the project lasted six to eight months, a large part of it cleaning ERP data, bills of materials and routings; the manager says himself that without clean data the tool is not reliable, and the company was supported and funded by the Auvergne-Rhône-Alpes Region.</p>\n<h3>Dedienne Aerospace, aerospace (Occitanie)</h3>\n<p><strong>Documented case, not delivered by Waimia.</strong> In a Bpifrance support programme, the company deployed a custom AI solution, integrated with the ERP, that checks the conformity of quotes and customer terms by querying a base of several thousand references; it was co-developed with the sales administration teams. According to the <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/Dedienne-Aerospace\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance case sheet</a>, the gain is 1.75 days of productivity per week for these teams, for an implementation of four to six months and a cost between €50,000 and €100,000. Limits: a mid-cap company (the sheet classes it as ETI), a project costing tens of thousands of euros, and a gain announced without a detailed measurement method.</p>\n<h3>GMP Industries, SME (Nouvelle-Aquitaine)</h3>\n<p><strong>Documented case, not delivered by Waimia.</strong> The company managed its production schedule on physical media. It set up a tool built with Make that generates a schedule per person according to skills, load, upcoming orders and deadlines. According to the <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/GMP-Industries\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance case sheet</a>, written by an expert from the provider Superdev, scheduling time goes from about 6 hours to 10 minutes per week, for a two-month implementation (seven weeks of development) and a cost under €50,000. Limits: a sheet written by the provider that delivered the project, with no measure of the effect on delays or schedule quality.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Par où commencer</h2>\n<p>L’<a href=\"/audit-ia-pme\">audit IA gratuit</a> passe vos demandes de prix au crible, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur ROI</a> chiffre le temps récupérable sur le reporting et la recherche d’information.</p>",
+      "html_en": "<h2>Where to start</h2>\n<p>The <a href=\"/audit-ia-pme\">free AI audit</a> goes through your price requests, and the <a href=\"/ressources/outils/calculateur-roi-ia\">ROI calculator</a> estimates the time that can be recovered on reporting and information search.</p>"
     }
   ],
   "caseRef": "sprinkable-airess",
   "caseRefs": [
     "sprinkable-airess"
   ],
-  "updatedAt": "2026-11-11"
+  "updatedAt": "2026-12-07",
+  "offer_sections": [
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Du prototype à la production",
+      "kicker_en": "§ From prototype to production",
+      "h2_fr": "Prix de l'IA pour une PME industrielle",
+      "h2_en": "Price of AI for an industrial SMB",
+      "lede_fr": "Un sprint à prix fixe pour éprouver l'assistant sur vos propres documents ; le pilote ne s'engage qu'ensuite.",
+      "lede_en": "We start with a fixed-price scoping sprint that tests the assistant on your own documents. Going into production is part of the pilot. You keep everything.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Cadrage d'une famille de pièces ou d'un service",
+            "Un assistant testé sur vos gammes, devis ou fiches de non-conformité",
+            "Secret industriel et hébergement traités dès le cadrage",
+            "Un plan et un temps estimé pour la mise en production"
+          ],
+          "features_en": [
+            "Scoping of one part family or one department",
+            "An assistant tested on your routings, quotes or nonconformance sheets",
+            "Trade secrets and hosting dealt with at scoping",
+            "A plan and an estimated time for going into production"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Pilote",
+          "name_en": "Pilot",
+          "price": "dès {{prix.pilote}} €",
+          "period_fr": "mise en production · HT",
+          "period_en": "going into production · ex VAT",
+          "features_fr": [
+            "Assistant en production sur vos exports ERP et vos documents",
+            "Validation humaine avant tout envoi, journal des actions",
+            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Vous gardez les workflows, les accès et les données"
+          ],
+          "features_en": [
+            "Assistant in production on your ERP exports and documents",
+            "Human approval before anything is sent, action log",
+            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "You keep the workflows, the access and the data"
+          ],
+          "cta": {
+            "label_fr": "Cadrer la suite →",
+            "label_en": "Scope what follows →",
+            "href": "/contact?offer=automatisations&intent=suite",
+            "variant": "ghost"
+          }
+        }
+      ]
+    }
+  ]
 }

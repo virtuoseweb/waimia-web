@@ -1,0 +1,562 @@
+{
+  "$schema": "../../schemas/generated/comparatifs.page.schema.json",
+  "title_fr": "Logiciel BTP : gestion de chantier pour une PME ou un artisan · Waimia",
+  "title_en": "Construction software: site management for an SME or a tradesperson · Waimia",
+  "seoTitle_fr": "Logiciel BTP : 6 logiciels de gestion de chantier comparés",
+  "seoTitle_en": "Construction software: 6 site-management tools compared",
+  "description_fr": "Logiciel BTP : Obat, Batappli, Tolteck, Graneet, EBP et Codial comparés sur leurs prix publics de décembre 2026, avec un verdict par profil.",
+  "description_en": "Construction software: Obat, Batappli, Tolteck, Graneet, EBP and Codial compared on their public December 2026 prices, with a verdict by company profile.",
+  "slug": "logiciel-gestion-chantier-btp",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07",
+  "category": "applications",
+  "tags": [
+    "logiciel-btp",
+    "gestion-de-chantier",
+    "planning-chantier",
+    "logiciel-devis-batiment",
+    "obat",
+    "batappli",
+    "tolteck",
+    "graneet",
+    "comparatif"
+  ],
+  "sources": [
+    {
+      "name": "Obat, page Tarifs (grilles micro-entreprise, artisan seul et TPE/PME, options, tableau comparatif des fonctions), lue le 7 décembre 2026",
+      "url": "https://www.obat.fr/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Obat, page d'accueil (planning de chantier, sous-traitants, achats, questions fréquentes), lue le 7 décembre 2026",
+      "url": "https://www.obat.fr/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Batappli, page Tarifs (offres Devis et Artisan, prix mensuels et annuels, options), lue le 7 décembre 2026",
+      "url": "https://www.batappli.fr/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Batappli, page Fonctionnalités (situations, planning, export comptable, facture électronique), lue le 7 décembre 2026",
+      "url": "https://www.batappli.fr/fonctionnalites",
+      "type": "enterprise"
+    },
+    {
+      "name": "Tolteck, page Tarifs (offre unique, prix mensuel et annuel), lue le 7 décembre 2026",
+      "url": "https://www.tolteck.com/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Tolteck, page Fonctionnalités (devis, acomptes, hors connexion, utilisateurs illimités), lue le 7 décembre 2026",
+      "url": "https://www.tolteck.com/fonctionnalites",
+      "type": "enterprise"
+    },
+    {
+      "name": "Graneet, page d'accueil (cible de 2 à 100 M€ de chiffre d'affaires, situations, planning, application mobile, intégrations comptables), lue le 7 décembre 2026",
+      "url": "https://www.graneet.com/fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Graneet, page Tarifs (offres Essentiel, Avancé, Expert et Premium, utilisateurs inclus, démonstration), lue le 7 décembre 2026",
+      "url": "https://www.graneet.com/fr/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "EBP, page Bâtiment ELITE (fonctions, tarif sur devis, modules complémentaires, partenaires), lue le 7 décembre 2026",
+      "url": "https://www.ebp.com/logiciel-devis-facture-batiment/batiment-elite/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Codial, page Codial Bâtiment (devis, situations, planning, applications mobiles, intégrations), lue le 7 décembre 2026",
+      "url": "https://www.codial.fr/logiciel-gestion-erp-pgi/codial-batiment.html",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Quel est le meilleur logiciel de gestion de chantier pour un artisan seul ?",
+      "a": "Celui qui sort vos devis et vos factures sans vous faire payer ce que vous n'utilisez pas. D'après leurs pages publiques, Tolteck propose une offre unique à 25 € HT par mois (19 € en annuel) et Obat démarre à 32 € HT par mois pour une micro-entreprise, 49 € pour un artisan assujetti à la TVA. Les achats et la rentabilité de chantier viennent avec le palier Croissance d'Obat ; Tolteck ne présente ni planning ni situations."
+    },
+    {
+      "q": "Combien coûte un logiciel BTP pour une TPE de cinq personnes ?",
+      "a": "De 25 € à 159 € HT par mois pour cinq personnes, sur les prix publiés. Tolteck reste à 25 € HT par mois, puisque ses pages annoncent des utilisateurs illimités. Chez Batappli, l'offre Artisan coûte 79 € HT par mois pour un utilisateur et 19 € par utilisateur ajouté : 155 € HT pour cinq accès. Chez Obat, la grille TPE/PME Croissance coûte 79 € HT par mois avec un accès, plus 20 € par licence utilisateur : 159 € HT pour cinq. Ce sont des calculs à partir des prix affichés, à faire confirmer par un devis. Graneet, EBP et Codial n'affichent aucun prix."
+    },
+    {
+      "q": "Quel logiciel BTP gère les factures de situation ?",
+      "a": "Les situations (facturation à l'avancement) figurent sur les pages d'Obat, de Batappli, de Graneet, d'EBP Bâtiment ELITE et de Codial, avec la retenue de garantie citée par Obat, Graneet et Codial. Tolteck présente des factures d'acompte et intermédiaires, sans parler de situations. Avant de signer, demandez une démonstration sur un de vos chantiers en cours : un décompte avec avenants et retenue est ce qui sépare les outils."
+    },
+    {
+      "q": "Un logiciel BTP fait-il le planning de chantier ?",
+      "a": "Cela dépend du logiciel et de l'offre. Obat affiche un planning de chantier, un plan de charge et des rapports d'intervention dans la grille TPE/PME Croissance. Batappli présente un planning des clients, des employés et des sous-traitants. Graneet, EBP et Codial décrivent un planning des équipes. Tolteck n'en présente pas. Si votre vrai besoin est d'affecter douze compagnons à six chantiers, testez ce point en premier."
+    },
+    {
+      "q": "Peut-on relier un logiciel BTP à sa comptabilité ou à un CRM ?",
+      "a": "Pour la comptabilité, oui : Graneet cite Pennylane, Sage, Cegid Quadra et ACD, Batappli un export automatisé vers de nombreux logiciels, Obat un export et une connexion à Pennylane, Codial un transfert vers votre logiciel comptable, EBP son module Comptabilité ELITE. Pour un CRM ou un planning externe, aucun de ces éditeurs ne présente d'interface ouverte, hormis le serveur MCP de Graneet pour interroger ses données : on passe par les exports, ou par une automatisation construite sur mesure."
+    },
+    {
+      "q": "Quand faut-il faire développer un logiciel plutôt que l'acheter ?",
+      "a": "Quand le contournement coûte plus que la construction : ressaisie du même chantier dans trois outils, règles de prix ou de sous-traitance que le logiciel ne modélise pas, suivi qualité tenu dans un tableur à côté. Le sprint de cadrage coûte {{prix.sprint}} € HT, déduit du projet si vous signez sous 30 jours, puis le temps de réalisation est facturé {{prix.horaire}} € HT de l'heure."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What is the best site-management software for a solo tradesperson?",
+      "a": "The one that gets your quotes and invoices out without charging for what you do not use. According to their public pages, Tolteck has a single plan at €25 excl. VAT a month (€19 billed annually) and Obat starts at €32 excl. VAT a month for a micro-business, €49 for a VAT-registered tradesperson. Purchasing and site profitability come with Obat's Growth tier; Tolteck presents neither planning nor progress invoices."
+    },
+    {
+      "q": "How much does construction software cost for a five-person small business?",
+      "a": "From €25 to €159 excl. VAT a month for five people, on published prices. Tolteck stays at €25 a month, since its pages advertise unlimited users. At Batappli, the Artisan plan costs €79 excl. VAT a month for one user and €19 per added user: €155 for five seats. At Obat, the SME Growth tier costs €79 a month with one seat, plus €20 per user licence: €159 for five. These are calculations from listed prices, to be confirmed by a quote. Graneet, EBP and Codial list no price."
+    },
+    {
+      "q": "Which construction software handles progress invoices?",
+      "a": "Progress invoices appear on the pages of Obat, Batappli, Graneet, EBP Bâtiment ELITE and Codial, with the retention of guarantee named by Obat, Graneet and Codial. Tolteck presents deposit and interim invoices, without mentioning progress invoices. Before signing, ask for a demonstration on one of your live projects: a statement with variations and retention is what separates the tools."
+    },
+    {
+      "q": "Does construction software do site planning?",
+      "a": "It depends on the software and the plan. Obat lists a site planning, a workload plan and intervention reports in the SME Growth tier. Batappli presents a planning of clients, employees and subcontractors. Graneet, EBP and Codial describe team planning. Tolteck presents none. If your real need is to assign twelve workers to six sites, test that first."
+    },
+    {
+      "q": "Can construction software be linked to accounting or a CRM?",
+      "a": "For accounting, yes: Graneet names Pennylane, Sage, Cegid Quadra and ACD, Batappli an automated export to many packages, Obat an export and a connection to Pennylane, Codial a transfer to your accounting software, EBP its Comptabilité ELITE module. For a CRM or an external planning tool, none of these vendors presents an open interface, apart from Graneet's MCP server to query its data: you go through exports, or through an automation built to measure."
+    },
+    {
+      "q": "When should you have software built rather than buy it?",
+      "a": "When the workaround costs more than the build: the same site retyped in three tools, pricing or subcontracting rules the software does not model, quality follow-up kept in a spreadsheet on the side. The scoping sprint costs €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days; build time is then billed at €{{prix.horaire}} excl. VAT per hour."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Comparatif logiciel BTP",
+      "kicker_en": "§ Construction software comparison",
+      "h1_fr": "Logiciel BTP : <i class=\"acc\">lequel choisir</i> pour la gestion de chantier ?",
+      "h1_en": "Construction software: <i class=\"acc\">which to choose</i> for site management?",
+      "definition_kicker_fr": "En une phrase",
+      "definition_kicker_en": "In one sentence",
+      "lede_fr": "Le bon logiciel BTP dépend de votre taille : un artisan seul prend Tolteck ou Obat, une TPE de 5 à 20 personnes Batappli ou Obat, une PME multi-chantiers Graneet, EBP ou Codial. Prix publics de décembre 2026.",
+      "lede_en": "The right construction software depends on your size: a solo tradesperson takes Tolteck or Obat, a 5 to 20-person small business Batappli or Obat, a multi-site SME Graneet, EBP or Codial. Public prices of December 2026.",
+      "badges": [
+        {
+          "label_fr": "Six logiciels comparés",
+          "label_en": "Six packages compared"
+        },
+        {
+          "label_fr": "Prix de décembre 2026",
+          "label_en": "December 2026 prices"
+        },
+        {
+          "label_fr": "Verdict par profil",
+          "label_en": "Verdict by profile"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir l'application métier sur mesure",
+        "label_en": "See the custom business application",
+        "href": "/services/applications-internes",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/forward-deployed-engineer-passerelle-paper.webp",
+        "alt_fr": "Une silhouette avec sa caisse à outils traverse une passerelle entre une grande tour et un petit atelier",
+        "alt_en": "A figure with a toolbox crosses a footbridge between a tall tower and a small workshop",
+        "side": "right"
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Quel logiciel BTP choisir pour gérer ses chantiers ?",
+      "question_en": "Which construction software should you choose to manage your sites?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Tolteck ou Obat pour un artisan seul qui veut des devis et des factures qui partent vite. Batappli Artisan ou Obat Croissance pour une TPE qui facture à l'avancement et planifie ses équipes. Graneet, EBP Bâtiment ELITE ou Codial pour une PME qui suit la marge de plusieurs chantiers à la fois. Si vos règles ne rentrent dans aucun des six, on branche le logiciel au reste de l'entreprise ou on construit l'outil qui manque.",
+      "answer_en": "Tolteck or Obat for a solo tradesperson who wants quotes and invoices out fast. Batappli Artisan or Obat Growth for a small business that bills on progress and plans its crews. Graneet, EBP Bâtiment ELITE or Codial for an SME that tracks the margin of several sites at once. If your rules fit none of the six, you plug the software into the rest of the company or build the missing tool."
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Quand choisir lequel",
+      "kicker_en": "§ When to choose which",
+      "heading_fr": "Mon verdict, profil par profil",
+      "heading_en": "My verdict, profile by profile",
+      "items": [
+        {
+          "label_fr": "Artisan seul, chantiers courts, devis à sortir le soir même : Tolteck, 25 € HT par mois (19 € en annuel), une seule offre utilisable sans réseau. Prenez plutôt Obat, à 32 € HT par mois en micro-entreprise ou 49 € pour un artisan assujetti à la TVA, si vous voulez la bibliothèque de 30 000 ouvrages et l'application mobile.",
+          "label_en": "Solo tradesperson, short jobs, quotes to send the same evening: Tolteck, €25 excl. VAT a month (€19 billed annually), a single plan that works offline. Take Obat instead, at €32 excl. VAT a month as a micro-business or €49 for a VAT-registered tradesperson, if you want the library of 30,000 works and the mobile app."
+        },
+        {
+          "label_fr": "TPE de 5 à 20 personnes, chantiers de plusieurs semaines facturés par situations : Batappli Artisan, 79 € HT par mois pour un utilisateur plus 19 € par utilisateur ajouté, ou Obat Croissance de la grille TPE/PME, 79 € HT par mois avec planning de chantier et plan de charge. Pour cinq personnes, cela fait 155 € et 159 € HT par mois : un calcul tiré des prix publics, à confirmer par un devis.",
+          "label_en": "Small business of 5 to 20 people, jobs of several weeks billed by progress invoices: Batappli Artisan, €79 excl. VAT a month for one user plus €19 per added user, or Obat Growth from the SME grid, €79 excl. VAT a month with site planning and workload plan. For five people that comes to €155 and €159 a month: a calculation from public prices, to be confirmed by a quote."
+        },
+        {
+          "label_fr": "PME de 20 personnes et plus, plusieurs conducteurs de travaux, une marge à suivre chantier par chantier : Graneet, qui vise les entreprises de 2 à 100 M€ de chiffre d'affaires, ou EBP Bâtiment ELITE et Codial si vous préférez passer par un revendeur ou un intégrateur agréé. Aucun des trois n'affiche de prix : prévoyez une démonstration sur vos chantiers.",
+          "label_en": "SME of 20 people or more, several site managers, a margin to track site by site: Graneet, which targets companies with €2M to €100M in revenue, or EBP Bâtiment ELITE and Codial if you prefer a reseller or an approved integrator. None of the three lists a price: plan a demonstration on your own sites."
+        },
+        {
+          "label_fr": "Vos règles ne rentrent dans aucun des six (sous-traitance par lots, contrôle qualité, client et chantier dans la même base) : connectez le logiciel au reste de l'entreprise, ou faites développer l'application qui manque.",
+          "label_en": "Your rules fit none of the six (subcontracting by lot, quality control, client and site in the same database): connect the software to the rest of the company, or have the missing application built."
+        }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "anchor": "prix",
+      "background": "paper-2",
+      "variant": "editorial",
+      "kicker_fr": "§ Prix et cible",
+      "kicker_en": "§ Prices and target",
+      "heading_fr": "Qui vise quoi, et ce que chaque éditeur affiche",
+      "heading_en": "Who targets what, and what each vendor lists",
+      "caption_fr": "Prix publics de décembre 2026, en euros hors taxes, tels que les éditeurs les écrivent sur leurs pages tarifs. Obat, Batappli et Tolteck facturent par mois ou à l'année ; les trois autres ne publient pas de prix. Les offres changent souvent : relisez la grille le jour de la commande.",
+      "caption_en": "Public prices of December 2026, in euros excluding VAT, as vendors write them on their pricing pages. Obat, Batappli and Tolteck bill monthly or annually; the other three publish no price. Plans change often: re-read the grid on the day you order.",
+      "columns_fr": [
+        "Logiciel",
+        "Pour qui",
+        "Prix publics, hors taxes",
+        "Essai ou démonstration"
+      ],
+      "columns_en": [
+        "Software",
+        "Who it targets",
+        "Public prices, excl. VAT",
+        "Trial or demo"
+      ],
+      "rows_fr": [
+        [
+          "Obat",
+          "Micro-entreprise, artisan seul, TPE et PME de 2 à 50 personnes : trois grilles de prix",
+          "Grille TPE/PME : Pro 49 € par mois (39 € en annuel), Croissance 79 € (69 €), troisième palier 129 € (109 €). Micro-entreprise : 32 €, 52 € et 95 € (25 €, 45 € et 85 € en annuel). Licence utilisateur en plus : 20 € par mois ou 200 € par an. Devis vocal par IA : 29 € par mois",
+          "Essai gratuit"
+        ],
+        [
+          "Batappli",
+          "Entreprises du bâtiment, de l'auto-entrepreneur à la PME",
+          "Devis 39 € par mois, Artisan 79 € par mois, pour un utilisateur ; en annuel, 426 € et 869 € par an. Utilisateur ou société en plus : 19 € par mois",
+          "Essai gratuit de 10 jours, démonstration personnalisée"
+        ],
+        [
+          "Tolteck",
+          "Micro-entrepreneurs, artisans, sociétés (SARL, SAS)",
+          "Une seule offre : 25 € par mois, ou 19 € par mois en annuel (228 € pour un an). Utilisateurs et appareils illimités",
+          "Un mois d'essai gratuit"
+        ],
+        [
+          "Graneet",
+          "PME du BTP de 2 à 100 M€ de chiffre d'affaires",
+          "Aucun prix public. Offres Essentiel (3 utilisateurs inclus), Avancé (7), Expert (15) et Premium (sur mesure)",
+          "Démonstration sur demande"
+        ],
+        [
+          "EBP Bâtiment ELITE",
+          "PME du bâtiment, tous corps d'état",
+          "« Sur devis », écrit par l'éditeur ; le formulaire distingue 1 à 4 utilisateurs et 5 et plus",
+          "Démonstration sur demande, revendeurs certifiés"
+        ],
+        [
+          "Codial Bâtiment",
+          "Artisans, TPE et PME ; ERP modulaire",
+          "Aucun prix publié. Vendu avec un intégrateur agréé ; installation locale, cloud ou web",
+          "Démonstration gratuite"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Obat",
+          "Micro-business, solo tradesperson, small and mid-sized firms of 2 to 50 people: three price grids",
+          "SME grid: Pro €49 a month (€39 billed annually), Growth €79 (€69), third tier €129 (€109). Micro-business: €32, €52 and €95 (€25, €45 and €85 annually). User licence on top: €20 a month or €200 a year. AI voice quotes: €29 a month",
+          "Free trial"
+        ],
+        [
+          "Batappli",
+          "Construction firms, from the sole trader to the SME",
+          "Quote plan €39 a month, Artisan €79 a month, for one user; billed annually, €426 and €869 a year. Extra user or company: €19 a month",
+          "10-day free trial, personal demonstration"
+        ],
+        [
+          "Tolteck",
+          "Sole traders, tradespeople, companies (SARL, SAS)",
+          "A single plan: €25 a month, or €19 a month billed annually (€228 for the year). Unlimited users and devices",
+          "One month free trial"
+        ],
+        [
+          "Graneet",
+          "Construction SMEs with €2M to €100M in revenue",
+          "No public price. Plans Essentiel (3 users included), Avancé (7), Expert (15) and Premium (custom)",
+          "Demo on request"
+        ],
+        [
+          "EBP Bâtiment ELITE",
+          "Construction SMEs, all trades",
+          "\"On quote\", as written by the vendor; the form distinguishes 1 to 4 users and 5 or more",
+          "Demo on request, certified resellers"
+        ],
+        [
+          "Codial Bâtiment",
+          "Tradespeople, small businesses and SMEs; modular ERP",
+          "No published price. Sold through an approved integrator; local, cloud or web installation",
+          "Free demo"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "anchor": "criteres",
+      "background": "paper",
+      "variant": "editorial",
+      "kicker_fr": "§ Critères",
+      "kicker_en": "§ Criteria",
+      "heading_fr": "Devis, planning, mobile, situations, compta : ce que chaque logiciel décrit",
+      "heading_en": "Quotes, planning, mobile, progress invoices, accounting: what each package describes",
+      "caption_fr": "D'après les pages produit des éditeurs, décembre 2026. « Non présenté » signifie que l'éditeur ne présente pas la fonction, pas qu'elle n'existe pas : demandez-la en démonstration.",
+      "caption_en": "From the vendors' product pages, December 2026. \"Not presented\" means the vendor does not present the function, not that it does not exist: ask for it in a demonstration.",
+      "columns_fr": [
+        "Logiciel",
+        "Devis et chiffrage",
+        "Planning et chantier sur mobile",
+        "Factures de situation",
+        "Compta et intégrations"
+      ],
+      "columns_en": [
+        "Software",
+        "Quotes and costing",
+        "Planning and mobile site work",
+        "Progress invoices",
+        "Accounting and integrations"
+      ],
+      "rows_fr": [
+        [
+          "Obat",
+          "Bibliothèque de 30 000 ouvrages avec prix et temps de pose, 300 modèles de devis, signature électronique ; devis vocal par IA en option",
+          "Planning de chantier, plan de charge, suivi des temps et rapports d'intervention dans la grille TPE/PME Croissance ; la page d'accueil décrit aussi un diagramme de Gantt et le pointage des heures ; application iOS et Android",
+          "Acomptes, situations, situations détaillées et retenues de garantie listés dans la grille de comparaison",
+          "Exports Excel, accès comptable, connexion à Pennylane et à d'autres logiciels comptables ; facture électronique via la plateforme agréée Iopole"
+        ],
+        [
+          "Batappli",
+          "Bibliothèque BatiChiffrage de plus de 47 000 ouvrages, assistant IA de devis (8 devis par mois dans l'offre Devis), import et export Excel pour un DPGF",
+          "Planning des clients, des employés et des sous-traitants ; gestion des chantiers et suivi de chantier dans l'offre Artisan ; accès sur tablette et smartphone",
+          "Acomptes, avoirs et situations dès l'offre Devis ; situations d'avancement et décompte général dans la liste des fonctions",
+          "Export automatisé vers la comptabilité, paiement en ligne Stripe dans l'offre Artisan ; facture électronique incluse via eFacture"
+        ],
+        [
+          "Tolteck",
+          "Bibliothèque d'ouvrages intégrée, modèle de devis réutilisable, gestion des marges, import des listes de matériaux de Point.P, Cédéo et La Plateforme du Bâtiment",
+          "Planning non présenté ; fonctionne sur PC, Mac, tablette et smartphone, même sans réseau",
+          "Acomptes et factures intermédiaires ; situations non présentées",
+          "Facture électronique en réception et en émission via une plateforme agréée intégrée ; export comptable non présenté"
+        ],
+        [
+          "Graneet",
+          "Chiffrage et devis, import automatique de devis, DPGF et BPU (de 3 à 60 par mois selon l'offre)",
+          "Planning des compagnons, suivi des temps, variables de paie ; application mobile (pointage, rapports vocaux, documents de chantier) en option",
+          "Situations à l'avancement, retenue de garantie, travaux supplémentaires, autoliquidation de TVA, DGD",
+          "Vers Pennylane, Sage, Cegid Quadra et ACD ; facture électronique via Pennylane ; MCP Graneet pour interroger ses données depuis ChatGPT ou Claude"
+        ],
+        [
+          "EBP Bâtiment ELITE",
+          "Devis par tranches, lots, variantes ; bibliothèques Batiprix et BatiChiffrage ; calcul des métrés ; réponse aux appels d'offres",
+          "Planning et suivi de chantiers ; application mobile EBP Bâtiment ; synchronisation avec le logiciel",
+          "Situations de travaux et factures d'avancement",
+          "Module Comptabilité ELITE du même éditeur ; plateforme agréée Shine intégrée ; partenaires Tarifeo, Spigao, Praxedo, Nuxidev"
+        ],
+        [
+          "Codial Bâtiment",
+          "Modèles, chapitres, tranches, métré, marge en temps réel, signature électronique ; bases Batiprix et Tarifeo ; devis depuis des plans Edicad, Desa, Prodevis",
+          "Planning de chantier avec affectation des équipes et des engins ; applications mobiles (chantiers, interventions, stocks, temps passés, devis)",
+          "Factures de situation avec retenue de garantie, délégations de paiement, cautions, compte prorata",
+          "Transfert automatique vers votre logiciel de comptabilité ; envoi et réception de factures électroniques ; achats chez Rexel, Sonepar, Würth et d'autres"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Obat",
+          "Library of 30,000 works with prices and fitting times, 300 quote templates, e-signature; AI voice quotes as an option",
+          "Site planning, workload plan, time tracking and intervention reports in the SME Growth tier; the home page also describes a Gantt chart and hour clocking; iOS and Android app",
+          "Deposits, progress invoices, detailed progress invoices and retention of guarantee listed in the comparison grid",
+          "Excel exports, accountant access, connection to Pennylane and other accounting software; e-invoicing through the approved platform Iopole"
+        ],
+        [
+          "Batappli",
+          "BatiChiffrage library of over 47,000 works, AI quote assistant (8 quotes a month in the Quote plan), Excel import and export for a bill of quantities",
+          "Planning of clients, employees and subcontractors; site management and follow-up in the Artisan plan; access on tablet and smartphone",
+          "Deposits, credit notes and progress invoices from the Quote plan; progress statements and final account in the function list",
+          "Automated export to accounting, Stripe online payment in the Artisan plan; e-invoicing included through eFacture"
+        ],
+        [
+          "Tolteck",
+          "Built-in library of works, reusable quote template, margin tracking, import of material lists from Point.P, Cédéo and La Plateforme du Bâtiment",
+          "Planning not presented; works on PC, Mac, tablet and smartphone, even offline",
+          "Deposit and interim invoices; progress invoices not presented",
+          "E-invoicing, receiving and sending, through an integrated approved platform; accounting export not presented"
+        ],
+        [
+          "Graneet",
+          "Costing and quotes, automatic import of quotes, bills of quantities and unit-price schedules (3 to 60 a month depending on the plan)",
+          "Crew planning, time tracking, payroll variables; mobile app (clock-in, voice reports, site documents) as an option",
+          "Progress invoicing, retention of guarantee, extra works, VAT reverse charge, final account",
+          "To Pennylane, Sage, Cegid Quadra and ACD; e-invoicing through Pennylane; Graneet MCP to query your data from ChatGPT or Claude"
+        ],
+        [
+          "EBP Bâtiment ELITE",
+          "Quotes by tranche, lot and variant; Batiprix and BatiChiffrage libraries; quantity take-offs; tender responses",
+          "Site planning and follow-up; EBP Bâtiment mobile app; synchronisation with the software",
+          "Works progress statements and progress invoices",
+          "Comptabilité ELITE module from the same vendor; Shine approved platform built in; partners Tarifeo, Spigao, Praxedo, Nuxidev"
+        ],
+        [
+          "Codial Bâtiment",
+          "Templates, chapters, tranches, take-offs, real-time margin, e-signature; Batiprix and Tarifeo databases; quotes from Edicad, Desa and Prodevis plans",
+          "Site planning with assignment of crews and machines; mobile apps (sites, interventions, stock, time spent, quotes)",
+          "Progress invoices with retention of guarantee, payment delegations, sureties, joint account",
+          "Automatic transfer to your accounting software; sending and receiving e-invoices; purchasing from Rexel, Sonepar, Würth and others"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Les six logiciels, un par un</h2>\n<p>Je retiens de chaque éditeur ce qui fait sa force et ce qui doit vous faire hésiter. Quand votre besoin dépasse ce que décrit une ligne du tableau, on passe à l'<a href=\"/blog/application-metier-exemples-pme\">application métier sur mesure</a>.</p>\n<h3>Obat : on démarre au devis, on monte par paliers</h3>\n<p><a href=\"https://www.obat.fr/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Obat</a> publie trois grilles selon la taille, et chaque palier ajoute un métier : le devis d'abord, puis les achats et la rentabilité de chantier, puis le planning côté TPE et PME. Le point d'attention est le coût d'équipe : le planning ne figure que dans la grille TPE/PME, et chaque collaborateur en plus est une licence à 20 € HT par mois.</p>\n<h3>Batappli : le prix par utilisateur est lisible, les situations sont dans l'offre de base</h3>\n<p><a href=\"https://www.batappli.fr/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Batappli</a> liste les acomptes, les avoirs et les situations dès l'offre Devis à 39 € HT par mois, et réserve à l'offre Artisan à 79 € les chantiers, le stock et les fournisseurs. À cinq utilisateurs, l'addition monte à 155 € HT par mois ; à dix, à 250 €. Si vous voulez un seul abonnement qui grossit avec l'équipe, c'est le plus facile à chiffrer.</p>\n<h3>Tolteck : le moins cher, limité aux devis et aux factures</h3>\n<p><a href=\"https://www.tolteck.com/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Tolteck</a> ne vend qu'une offre à 25 € HT par mois, avec des utilisateurs illimités et un fonctionnement hors connexion. En contrepartie, ses pages ne présentent ni planning de chantier ni factures de situation. Je le réserve à celui qui fait des chantiers courts, avec un acompte et une facture finale, et qui n'a besoin ni d'un planning ni d'une facturation à l'avancement.</p>\n<h3>Graneet : pensé pour le conducteur de travaux et la direction financière</h3>\n<p><a href=\"https://www.graneet.com/fr/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Graneet</a> s'adresse aux entreprises de 2 à 100 M€ de chiffre d'affaires, avec un suivi de la marge par chantier, des achats rattachés au bon chantier et les spécificités du BTP dans ses situations. Il ne publie aucun prix, l'application mobile est en option et il se vend sur démonstration. Un artisan seul n'y trouvera pas son compte ; une PME avec une équipe finance, si.</p>\n<h3>EBP Bâtiment ELITE : sur devis, par des revendeurs certifiés</h3>\n<p><a href=\"https://www.ebp.com/logiciel-devis-facture-batiment/batiment-elite/\" rel=\"noopener noreferrer\" target=\"_blank\">EBP Bâtiment ELITE</a> couvre devis, situations, achats, stocks et planning, sur Windows et Mac. Il se chiffre sur devis, et la page range la maintenance, la gestion des affaires et la comptabilité parmi les solutions complémentaires : demandez le total avec les modules dont vous avez besoin, pas le prix du socle.</p>\n<h3>Codial : un ERP modulaire, installé avec un intégrateur</h3>\n<p><a href=\"https://www.codial.fr/logiciel-gestion-erp-pgi/codial-batiment.html\" rel=\"noopener noreferrer\" target=\"_blank\">Codial Bâtiment</a> affiche des connexions très nombreuses, des plans Edicad aux achats chez Rexel ou Sonepar, et se monte brique par brique. Aucun prix n'est publié et il est proposé avec un intégrateur agréé : je le vois comme un projet, pas comme un abonnement que l'on prend un soir.</p>\n<h2>Planning de chantier : le critère qui sépare vraiment</h2>\n<p>Les six décrivent un devis et une facture ; le planning de chantier est l'endroit où ils divergent : Tolteck n'en propose pas, Obat l'ajoute dans sa grille TPE/PME Croissance, Batappli planifie clients, employés et sous-traitants, et Graneet, EBP et Codial décrivent une affectation des équipes. Si votre difficulté est de placer douze compagnons sur six chantiers, testez ce point en premier, avec vos chantiers en cours, pas avec la démonstration standard.</p>",
+      "html_en": "<h2>The six packages, one by one</h2>\n<p>I note for each vendor what makes it strong and what should make you hesitate. When your need goes beyond what a table row describes, you move to a <a href=\"/blog/application-metier-exemples-pme\">custom business application</a>.</p>\n<h3>Obat: start with quotes, climb tier by tier</h3>\n<p><a href=\"https://www.obat.fr/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Obat</a> publishes three grids by company size, and each tier adds a function: quotes first, then purchasing and site profitability, then planning on the SME side. The thing to watch is the cost of a team: planning appears only in the SME grid, and each extra colleague is a licence at €20 excl. VAT a month.</p>\n<h3>Batappli: a readable per-user price, progress invoices in the base plan</h3>\n<p><a href=\"https://www.batappli.fr/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Batappli</a> lists deposits, credit notes and progress invoices from the Quote plan at €39 excl. VAT a month, and keeps sites, stock and suppliers for the Artisan plan at €79. With five users, the bill rises to €155 a month; with ten, to €250. If you want a single subscription that grows with the team, it is the easiest to price.</p>\n<h3>Tolteck: the cheapest, limited to quotes and invoices</h3>\n<p><a href=\"https://www.tolteck.com/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Tolteck</a> sells one plan at €25 excl. VAT a month, with unlimited users and offline operation. In return, its pages present neither site planning nor progress invoices. I reserve it for short jobs with a deposit and a final invoice, for someone who needs neither a planning tool nor progress invoicing.</p>\n<h3>Graneet: built for the site manager and the finance team</h3>\n<p><a href=\"https://www.graneet.com/fr/tarifs\" rel=\"noopener noreferrer\" target=\"_blank\">Graneet</a> targets companies with €2M to €100M in revenue, with margin tracking per site, purchases tied to the right site and construction specifics in its progress invoices. It publishes no price, the mobile app is an option and it is sold on demonstration. A solo tradesperson will not find a fit; an SME with a finance team will.</p>\n<h3>EBP Bâtiment ELITE: on quote, through certified resellers</h3>\n<p><a href=\"https://www.ebp.com/logiciel-devis-facture-batiment/batiment-elite/\" rel=\"noopener noreferrer\" target=\"_blank\">EBP Bâtiment ELITE</a> covers quotes, progress invoices, purchasing, stock and planning, on Windows and Mac. It is priced on quote, and the page files maintenance, job management and accounting under complementary solutions: ask for the total with the modules you need, not the price of the core.</p>\n<h3>Codial: a modular ERP, installed with an integrator</h3>\n<p><a href=\"https://www.codial.fr/logiciel-gestion-erp-pgi/codial-batiment.html\" rel=\"noopener noreferrer\" target=\"_blank\">Codial Bâtiment</a> lists a very large number of connections, from Edicad plans to purchasing at Rexel or Sonepar, and is built block by block. No price is published and it is offered with an approved integrator: I see it as a project, not a subscription you take out one evening.</p>\n<h2>Site planning: the criterion that really separates them</h2>\n<p>All six describe a quote and an invoice; site planning is where they diverge: Tolteck offers none, Obat adds it in its SME Growth tier, Batappli plans clients, employees and subcontractors, and Graneet, EBP and Codial describe crew assignment. If your difficulty is placing twelve workers on six sites, test that first, with your live sites, not the standard demo.</p>"
+    },
+    {
+      "type": "editorial-callout",
+      "background": "paper",
+      "variant": "warn",
+      "size": "md",
+      "body_fr": "Le prix affiché est celui d'un utilisateur. Chez Obat et Batappli, chaque accès en plus ajoute 19 ou 20 € HT par mois et le devis vocal d'Obat 29 € HT par mois ; Graneet, EBP et Codial n'affichent rien. Demandez le total pour votre effectif, ligne par ligne, avant de comparer.",
+      "body_en": "The listed price is for one user. At Obat and Batappli, each extra seat adds €19 or €20 excl. VAT a month and Obat's voice quote €29 a month; Graneet, EBP and Codial list nothing. Ask for the total for your headcount, line by line, before comparing."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Quand aucun ne convient : connecter ou faire sur mesure</h2>\n<p>Ces logiciels couvrent le devis, la facture et, selon l'offre, le planning. Ils couvrent mal ce qui est propre à votre entreprise. Deux situations reviennent, et elles n'ont pas la même réponse.</p>\n<p>La première est celle où le logiciel tient ses promesses et où c'est ce qui l'entoure qui fait mal : la demande du client arrive par mail, le chantier est recréé à la main, la comptabilité ressaisit. Ne changez pas de logiciel, branchez-le. Les exports et les connexions comptables décrits plus haut suffisent souvent ; au-delà, nous construisons l'automatisation avec n8n ou Make quand l'éditeur ouvre un export ou une interface. C'est le travail décrit sur la page <a href=\"/services/applications-internes\">application métier sur mesure</a>, et la méthode côté devis est dans notre <a href=\"/ressources/guides/devis-automatise\">guide du devis automatisé</a>.</p>\n<p>La seconde est celle où le logiciel ne sait pas faire votre métier : des coefficients par corps d'état, une sous-traitance par lots avec ses propres règles de paiement, un contrôle qualité avec procès-verbaux et levées de réserves, ou un client et un chantier qui doivent vivre dans la même base. Là, aucun des six n'est le bon outil, et un tableur à côté finit par coûter plus cher que le développement. La page <a href=\"/services/erp-crm-sur-mesure\">ERP et CRM sur mesure</a> décrit ce que nous construisons, et l'article <a href=\"/blog/remplacer-excel-par-une-application\">remplacer Excel par une application</a> donne la méthode pour sortir du tableur sans casser le travail en cours.</p>\n<p>Le prix suit le temps de projet. Le sprint de cadrage coûte {{prix.sprint}} € HT : il fixe le périmètre, le délai et le temps estimé, et il est déduit du projet si vous signez sous 30 jours. La suite est facturée {{prix.horaire}} € HT de l'heure, code remis, dépôt et hébergement à votre nom. Si vous hésitez entre un logiciel du marché et un développement, <a href=\"/blog/ia-artisan-batiment\">l'article sur l'IA pour l'artisan du bâtiment</a> montre où un assistant s'arrête et où le logiciel de devis commence.</p>",
+      "html_en": "<h2>When none fits: connect or build to measure</h2>\n<p>These packages cover the quote, the invoice and, depending on the plan, planning. They cover poorly what is specific to your company. Two situations come back, and they do not have the same answer.</p>\n<p>The first is when the software keeps its promises and what surrounds it hurts: the client request arrives by email, the site is recreated by hand, accounting retypes. Do not change software, plug it in. The exports and accounting connections described above are often enough; beyond that, we build the automation with n8n or Make when the vendor opens an export or an interface. That is the work described on the <a href=\"/services/applications-internes\">custom business application</a> page, and the quote method is in our <a href=\"/ressources/guides/devis-automatise\">automated quote guide</a>.</p>\n<p>The second is when the software cannot do your trade: coefficients per trade, subcontracting by lot with its own payment rules, quality control with minutes and snagging, or a client and a site that must live in the same database. There, none of the six is the right tool, and a spreadsheet on the side ends up costing more than the development. The <a href=\"/services/erp-crm-sur-mesure\">custom ERP and CRM</a> page describes what we build, and the article <a href=\"/blog/remplacer-excel-par-une-application\">replacing Excel with an application</a> gives the method for leaving the spreadsheet without breaking ongoing work.</p>\n<p>The price follows project time. The scoping sprint costs €{{prix.sprint.en}} excl. VAT: it sets the scope, the lead time and the estimated time, and it is deducted from the project if you sign within 30 days. The rest is billed at €{{prix.horaire}} excl. VAT per hour, with the code delivered and the repository and hosting in your name. If you hesitate between off-the-shelf software and a build, <a href=\"/blog/ia-artisan-batiment\">the article on AI for the building tradesperson</a> shows where an assistant stops and quote software begins.</p>"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Going further",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Application métier sur mesure",
+          "title_en": "Custom business application",
+          "lead_fr": "Un outil pour vos chantiers et vos équipes, branché à vos logiciels, code remis.",
+          "lead_en": "A tool for your sites and teams, connected to your software, code delivered.",
+          "href": "/services/applications-internes"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "ERP et CRM sur mesure",
+          "title_en": "Custom ERP and CRM",
+          "lead_fr": "Clients, devis, chantiers et facturation dans une seule base que vous possédez.",
+          "lead_en": "Clients, quotes, sites and invoicing in a single database that you own.",
+          "href": "/services/erp-crm-sur-mesure"
+        },
+        {
+          "kicker_fr": "Article",
+          "kicker_en": "Article",
+          "title_fr": "Exemples d'applications métier en PME",
+          "title_en": "Examples of business applications in SMEs",
+          "lead_fr": "Acheter ou faire développer : les situations types et le seuil de décision.",
+          "lead_en": "Buy or build: typical situations and the decision threshold.",
+          "href": "/blog/application-metier-exemples-pme"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "h2_fr": "Logiciel BTP : vos questions",
+      "h2_en": "Construction software: your questions",
+      "items": [
+        {
+          "q_fr": "Quel est le meilleur logiciel de gestion de chantier pour un artisan seul ?",
+          "a_fr": "Celui qui sort vos devis et vos factures sans vous faire payer ce que vous n'utilisez pas. D'après leurs pages publiques, Tolteck propose une offre unique à 25 € HT par mois (19 € en annuel) et Obat démarre à 32 € HT par mois pour une micro-entreprise, 49 € pour un artisan assujetti à la TVA. Les achats et la rentabilité de chantier viennent avec le palier Croissance d'Obat ; Tolteck ne présente ni planning ni situations.",
+          "q_en": "What is the best site-management software for a solo tradesperson?",
+          "a_en": "The one that gets your quotes and invoices out without charging for what you do not use. According to their public pages, Tolteck has a single plan at €25 excl. VAT a month (€19 billed annually) and Obat starts at €32 excl. VAT a month for a micro-business, €49 for a VAT-registered tradesperson. Purchasing and site profitability come with Obat's Growth tier; Tolteck presents neither planning nor progress invoices."
+        },
+        {
+          "q_fr": "Combien coûte un logiciel BTP pour une TPE de cinq personnes ?",
+          "a_fr": "De 25 € à 159 € HT par mois pour cinq personnes, sur les prix publiés. Tolteck reste à 25 € HT par mois, puisque ses pages annoncent des utilisateurs illimités. Chez Batappli, l'offre Artisan coûte 79 € HT par mois pour un utilisateur et 19 € par utilisateur ajouté : 155 € HT pour cinq accès. Chez Obat, la grille TPE/PME Croissance coûte 79 € HT par mois avec un accès, plus 20 € par licence utilisateur : 159 € HT pour cinq. Ce sont des calculs à partir des prix affichés, à faire confirmer par un devis. Graneet, EBP et Codial n'affichent aucun prix.",
+          "q_en": "How much does construction software cost for a five-person small business?",
+          "a_en": "From €25 to €159 excl. VAT a month for five people, on published prices. Tolteck stays at €25 a month, since its pages advertise unlimited users. At Batappli, the Artisan plan costs €79 excl. VAT a month for one user and €19 per added user: €155 for five seats. At Obat, the SME Growth tier costs €79 a month with one seat, plus €20 per user licence: €159 for five. These are calculations from listed prices, to be confirmed by a quote. Graneet, EBP and Codial list no price."
+        },
+        {
+          "q_fr": "Quel logiciel BTP gère les factures de situation ?",
+          "a_fr": "Les situations (facturation à l'avancement) figurent sur les pages d'Obat, de Batappli, de Graneet, d'EBP Bâtiment ELITE et de Codial, avec la retenue de garantie citée par Obat, Graneet et Codial. Tolteck présente des factures d'acompte et intermédiaires, sans parler de situations. Avant de signer, demandez une démonstration sur un de vos chantiers en cours : un décompte avec avenants et retenue est ce qui sépare les outils.",
+          "q_en": "Which construction software handles progress invoices?",
+          "a_en": "Progress invoices appear on the pages of Obat, Batappli, Graneet, EBP Bâtiment ELITE and Codial, with the retention of guarantee named by Obat, Graneet and Codial. Tolteck presents deposit and interim invoices, without mentioning progress invoices. Before signing, ask for a demonstration on one of your live projects: a statement with variations and retention is what separates the tools."
+        },
+        {
+          "q_fr": "Un logiciel BTP fait-il le planning de chantier ?",
+          "a_fr": "Cela dépend du logiciel et de l'offre. Obat affiche un planning de chantier, un plan de charge et des rapports d'intervention dans la grille TPE/PME Croissance. Batappli présente un planning des clients, des employés et des sous-traitants. Graneet, EBP et Codial décrivent un planning des équipes. Tolteck n'en présente pas. Si votre vrai besoin est d'affecter douze compagnons à six chantiers, testez ce point en premier.",
+          "q_en": "Does construction software do site planning?",
+          "a_en": "It depends on the software and the plan. Obat lists a site planning, a workload plan and intervention reports in the SME Growth tier. Batappli presents a planning of clients, employees and subcontractors. Graneet, EBP and Codial describe team planning. Tolteck presents none. If your real need is to assign twelve workers to six sites, test that first."
+        },
+        {
+          "q_fr": "Peut-on relier un logiciel BTP à sa comptabilité ou à un CRM ?",
+          "a_fr": "Pour la comptabilité, oui : Graneet cite Pennylane, Sage, Cegid Quadra et ACD, Batappli un export automatisé vers de nombreux logiciels, Obat un export et une connexion à Pennylane, Codial un transfert vers votre logiciel comptable, EBP son module Comptabilité ELITE. Pour un CRM ou un planning externe, aucun de ces éditeurs ne présente d'interface ouverte, hormis le serveur MCP de Graneet pour interroger ses données : on passe par les exports, ou par une automatisation construite sur mesure.",
+          "q_en": "Can construction software be linked to accounting or a CRM?",
+          "a_en": "For accounting, yes: Graneet names Pennylane, Sage, Cegid Quadra and ACD, Batappli an automated export to many packages, Obat an export and a connection to Pennylane, Codial a transfer to your accounting software, EBP its Comptabilité ELITE module. For a CRM or an external planning tool, none of these vendors presents an open interface, apart from Graneet's MCP server to query its data: you go through exports, or through an automation built to measure."
+        },
+        {
+          "q_fr": "Quand faut-il faire développer un logiciel plutôt que l'acheter ?",
+          "a_fr": "Quand le contournement coûte plus que la construction : ressaisie du même chantier dans trois outils, règles de prix ou de sous-traitance que le logiciel ne modélise pas, suivi qualité tenu dans un tableur à côté. Le sprint de cadrage coûte {{prix.sprint}} € HT, déduit du projet si vous signez sous 30 jours, puis le temps de réalisation est facturé {{prix.horaire}} € HT de l'heure.",
+          "q_en": "When should you have software built rather than buy it?",
+          "a_en": "When the workaround costs more than the build: the same site retyped in three tools, pricing or subcontracting rules the software does not model, quality follow-up kept in a spreadsheet on the side. The scoping sprint costs €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days; build time is then billed at €{{prix.horaire}} excl. VAT per hour."
+        }
+      ]
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "7 décembre 2026",
+      "updatedDate": "7 décembre 2026"
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_en": "§ Free AI audit",
+      "h2_fr": "Un logiciel BTP qui ne colle pas à vos chantiers ?",
+      "h2_en": "Construction software that does not fit your sites?",
+      "subtitle_fr": "Un audit de 45 minutes regarde où vous ressaisissez devis, planning et compta, et dit si une connexion suffit ou s'il faut construire l'outil qui manque.",
+      "subtitle_en": "A 45-minute audit looks at where you retype quotes, planning and accounting, and says whether a connection is enough or the missing tool needs building.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Comment se passe l'audit",
+          "label_en": "How the audit works",
+          "href": "/audit-ia-pme",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
