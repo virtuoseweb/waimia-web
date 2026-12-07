@@ -269,7 +269,7 @@ export const MM_RESOURCES: MegaMenu = {
         { href: '/ressources/outils/guide-achat-claude-pme', label: { en: "Claude buyer's guide for SMBs (PDF)", fr: "Guide d'achat Claude pour PME (PDF)" } },
         { href: '/ressources/outils/grille-audit-site-internet', label: { en: 'Website audit grid (PDF)', fr: "Grille d'audit de site internet (PDF)" } },
         { href: '/ressources/guides/mcp-claude', label: { en: 'MCP guide: connecting Claude to your tools', fr: 'Guide MCP : brancher Claude à vos outils' } },
-        { href: '/ressources/guides/ai-act-pme-calendrier', label: { en: 'AI Act: the timeline for an SME', fr: 'AI Act : le calendrier pour une PME' } },
+        { href: '/blog/ai-act-pme-utilisatrice-ia', label: { en: 'AI Act: the timeline for an SME', fr: 'AI Act : le calendrier pour une PME' } },
         { href: '/ressources/guides/roi-automatisation', label: { en: 'Guide: computing automation ROI', fr: "Guide : calculer le ROI d'une automatisation" } },
         { href: '/ressources/guides/taches-a-automatiser-pme', label: { en: 'Guide: which tasks to automate first', fr: "Guide : quelles tâches automatiser d'abord" } },
         { href: '/ressources/comparatifs/n8n-vs-make', label: { en: 'n8n or Make', fr: 'n8n ou Make' } },

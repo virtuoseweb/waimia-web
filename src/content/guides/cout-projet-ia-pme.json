@@ -45,6 +45,11 @@
       "name": "Intercom, tarification de Fin AI Agent (0,99 $ par outcome), lue le 15 octobre 2026",
       "url": "https://www.intercom.com/pricing",
       "type": "enterprise"
+    },
+    {
+      "name": "Make, page tarifs, lue le 6 octobre 2026",
+      "url": "https://www.make.com/en/pricing",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -78,6 +83,14 @@
     {
       "q": "Quel retour attendre d'un projet IA ?",
       "a": "Pas de chiffre sans mesure de départ. Le retour se calcule avec vos volumes, vos temps et votre coût horaire chargé : seuil de rentabilité = coût de mise en place ÷ gain mensuel net. Le calculateur de ROI et le guide du ROI refont ce calcul sur vos chiffres."
+    },
+    {
+      "q": "Quel est le poste le plus cher d'un agent IA ?",
+      "a": "Dans la plupart des cas, l'intégration : elle se compte en heures de travail, alors que le modèle se compte en dollars. Un petit volume de texte ne rend donc pas l'agent bon marché, c'est le temps de construction qui pèse."
+    },
+    {
+      "q": "Faut-il quelqu'un en interne pour superviser un agent IA ?",
+      "a": "Oui, au moins une personne référente. Elle valide les actions irréversibles, contrôle un échantillon des autres et traite les cas hors cadre. Son temps est un coût réel : actions à valider par semaine multipliées par minutes de relecture."
     }
   ],
   "faq_en": [
@@ -108,6 +121,14 @@
     {
       "q": "What return should you expect from an AI project?",
       "a": "No figure without a starting measurement. The return is calculated from your volumes, your times and your loaded hourly cost: break-even = set-up cost ÷ net monthly gain. Waimia publishes no average gain and no invented client result. The ROI calculator and the ROI guide redo the method on your figures."
+    },
+    {
+      "q": "What is the most expensive item of an AI agent?",
+      "a": "In most cases, integration: it is counted in hours of work, while the model is counted in dollars. A small volume of text therefore does not make the agent cheap; build time is what weighs."
+    },
+    {
+      "q": "Do you need someone in-house to supervise an AI agent?",
+      "a": "Yes, at least one person in charge. They approve irreversible actions, check a sample of the others and handle cases outside the frame. Their time is a real cost: actions to approve each week multiplied by minutes of review."
     }
   ],
   "sections": [
@@ -632,6 +653,13 @@
     },
     {
       "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"cout-agent-ia\">Combien coûte un agent IA, en particulier ?</h2>\n<p>Un agent IA n'ajoute pas de poste aux huit : il en mobilise cinq, le modèle, l'orchestration, l'intégration, la maintenance et la supervision humaine. Le modèle se paie à l'API, au jeton, jamais par abonnement, et sur des tâches de tri ou d'extraction c'est la ligne la plus petite : l'exemple des 1 000 e-mails, plus haut, le chiffre. L'intégration pèse presque toujours le plus lourd. Il faut brancher l'agent à vos outils, écrire ses consignes, définir quand il s'arrête et passe la main, puis le tester sur vos cas réels. Cela se compte en heures.</p>\n<p>L'orchestration réserve une surprise d'unité. Chez Make, <a href=\"/ressources/comparatifs/n8n-vs-make-vs-zapier\">chaque action d'un module consomme un crédit</a> ; n8n compte un lancement complet du workflow. Un agent de dix étapes use donc environ dix crédits chez Make, une exécution chez n8n. Selon la <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page tarifs de Make</a>, l'entrée de gamme (Core) est à 9 $ par mois pour 10 000 crédits. Le guide des <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a> détaille l'autre côté.</p>\n<p>La supervision est le poste que les devis oublient, parce qu'elle se planifie au lieu de se facturer : c'est le temps de quelqu'un chez vous. Comptez les actions que l'agent prépare par semaine, gardez celles qui ne se rattrapent pas (envoi à un client, paiement, suppression), et multipliez par les minutes de relecture, mesurées sur vingt cas réels. Je déconseille de tout valider comme de ne rien valider : une validation humaine sur les actions irréversibles, un contrôle par échantillon sur les autres, et une règle d'escalade écrite. Pour voir ce qu'est un agent avant de le chiffrer, lisez <a href=\"/ressources/guides/agent-ia-definition\">sa définition et ses limites</a> ; la page <a href=\"/services/agents-ia\">agents IA pour entreprise</a> dit ce que nous livrons.</p>",
+      "html_en": "<h2 id=\"cout-agent-ia\">How much does an AI agent cost, specifically?</h2>\n<p>An AI agent does not add an item to the eight: it draws on five of them, the model, orchestration, integration, maintenance and human supervision. The model is paid through the API, per token, never by subscription, and on sorting or extraction tasks it is the smallest line: the 1,000-email example above prices it. Integration almost always weighs the most. The agent has to be connected to your tools, given its instructions, told when to stop and hand over, then tested on your real cases. That is counted in hours.</p>\n<p>Orchestration holds a surprise in its unit. On Make, <a href=\"/ressources/comparatifs/n8n-vs-make-vs-zapier\">every module action uses a credit</a>; n8n counts one full workflow run. A ten-step agent therefore uses about ten credits on Make and one execution on n8n. According to <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Make's pricing page</a>, the entry plan (Core) is $9 a month for 10,000 credits. The <a href=\"/ressources/guides/n8n-prix\">n8n pricing guide</a> covers the other side.</p>\n<p>Supervision is the item quotes forget, because it is planned rather than invoiced: it is someone's time on your side. Count the actions the agent prepares each week, keep those that cannot be undone (sending to a customer, a payment, a deletion), and multiply by the minutes of review, measured on twenty real cases. I advise against validating everything and against validating nothing: human approval on irreversible actions, sample checks on the rest, and a written escalation rule. To see what an agent is before pricing it, read <a href=\"/ressources/guides/agent-ia-definition\">its definition and limits</a>; the <a href=\"/services/agents-ia\">AI agents for business</a> page says what we deliver.</p>",
+      "figures": []
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
       "html_fr": "<h2>Comment estimer le coût complet de votre projet ?</h2>\n<p>Trois blocs à additionner sur la première année, en gardant à part ce qui ne se paie qu'une fois.</p>\n<ul><li>La mise en place, une fois : audit, cadrage, développement et intégration, formation initiale, plus les heures internes de recette.</li><li>Le fonctionnement, chaque mois : API ou licences, orchestration, hébergement, maintenance.</li><li>La supervision, chaque mois : le temps de celui ou celle qui relit, valide les actions sensibles et traite les cas hors cadre, au coût horaire chargé.</li></ul>\n<p>D'où la formule <strong>coût de la première année = mise en place + 12 × (fonctionnement + supervision)</strong>. Le tableau qui suit en donne les lignes. Les prix publics ci-dessus remplissent les lignes 4 et 5, la grille Waimia les lignes 2, 3, 6 et 7 ; les lignes 1 et 8 se mesurent chez vous. Je ne donne pas de total, qui dépendrait de chiffres que vous seul avez. Si vous préférez remplir ce tableau à plusieurs, notre <a href=\"/services/consultant-ia-claude\">accompagnement par un consultant IA</a> livre un périmètre écrit et un coût complet avant la première heure facturée.</p>",
       "html_en": "<h2>How do you estimate the full cost of your project?</h2>\n<p>Add up three blocks over the first year, then separate what is one-off from what recurs each month.</p>\n<ul>\n<li><strong>The set-up cost</strong> (once): audit, scoping, development and integration, initial training, plus the internal hours for acceptance testing.</li>\n<li><strong>The running cost</strong> (each month): API or licences, orchestration, hosting, maintenance.</li>\n<li><strong>The supervision cost</strong> (each month): the time of the person who reviews, approves sensitive actions and handles out-of-scope cases, multiplied by their loaded hourly cost.</li>\n</ul>\n<p>The formula: <strong>first-year cost = set-up + 12 × (running + supervision)</strong>. The next table gives the lines to fill in. The public prices from the previous table feed lines 4 and 5; the Waimia grid feeds lines 2, 3, 6 and 7; lines 1 and 8 are measured in your own company. We give no total: it would depend on figures only you have.</p>"
@@ -825,11 +853,11 @@
         {
           "kicker_fr": "Guide",
           "kicker_en": "Guide",
-          "title_fr": "Combien coûte un agent IA en PME : le coût complet",
-          "title_en": "How much does an AI agent cost an SMB: the full cost",
-          "lead_fr": "Les cinq postes d'un agent IA (modèle, orchestration, intégration, maintenance, supervision), avec les prix publics.",
-          "lead_en": "How much does an AI agent cost an SMB?",
-          "href": "/ressources/guides/combien-coute-un-agent-ia-pme"
+          "title_fr": "Agent IA : définition et limites",
+          "title_en": "AI agent: definition and limits",
+          "lead_fr": "Ce qu'est un agent, ce qu'il n'est pas, et quand préférer une règle.",
+          "lead_en": "What an agent is, what it is not, and when to prefer a rule.",
+          "href": "/ressources/guides/agent-ia-definition"
         },
         {
           "kicker_fr": "Guide",
@@ -898,6 +926,18 @@
           "a_fr": "Pas de chiffre sans mesure de départ. Le retour se calcule avec vos volumes, vos temps et votre coût horaire chargé : seuil de rentabilité = coût de mise en place ÷ gain mensuel net. Le calculateur de ROI et le guide du ROI refont ce calcul sur vos chiffres.",
           "q_en": "What return should you expect from an AI project?",
           "a_en": "No figure without a starting measurement. The return is calculated from your volumes, your times and your loaded hourly cost: break-even = set-up cost ÷ net monthly gain. Waimia publishes no average gain and no invented client result. The ROI calculator and the ROI guide redo the method on your figures."
+        },
+        {
+          "q_fr": "Quel est le poste le plus cher d'un agent IA ?",
+          "q_en": "What is the most expensive item of an AI agent?",
+          "a_fr": "Dans la plupart des cas, l'intégration : elle se compte en heures de travail, alors que le modèle se compte en dollars. Un petit volume de texte ne rend donc pas l'agent bon marché, c'est le temps de construction qui pèse.",
+          "a_en": "In most cases, integration: it is counted in hours of work, while the model is counted in dollars. A small volume of text therefore does not make the agent cheap; build time is what weighs."
+        },
+        {
+          "q_fr": "Faut-il quelqu'un en interne pour superviser un agent IA ?",
+          "q_en": "Do you need someone in-house to supervise an AI agent?",
+          "a_fr": "Oui, au moins une personne référente. Elle valide les actions irréversibles, contrôle un échantillon des autres et traite les cas hors cadre. Son temps est un coût réel : actions à valider par semaine multipliées par minutes de relecture.",
+          "a_en": "Yes, at least one person in charge. They approve irreversible actions, check a sample of the others and handle cases outside the frame. Their time is a real cost: actions to approve each week multiplied by minutes of review."
         }
       ]
     },
