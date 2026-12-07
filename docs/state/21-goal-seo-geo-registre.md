@@ -272,3 +272,291 @@ Décisions prises dans la vague F :
 Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `a.u-pill-cta`. Avant, les boutons pilule du héros du manifeste étaient ignorés, et la page était comptée KO à tort.
 
 État au soir du 7/12 : les 281 lignes du TSV sont dans l'un des trois états (133 livrées, 93 bloquées, 55 écartées). S90 est bloquée par la fenêtre de 3 semaines pour 18 pages, avec la même question que S60. 13 pages sont écartées, chacune avec sa raison (voir la ligne S90 du TSV).
+
+## État par tâche, une ligne par tâche (tiré de `24-tri-R2.tsv` le 7/12)
+
+Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 133 livrées, 93 bloquées, 55 écartées.
+
+| Tâche | État | PR |
+|---|---|---|
+| A1 | écartée | – |
+| A2 | écartée | – |
+| A3 | bloquée | – |
+| A4 | bloquée | – |
+| A5 | bloquée | – |
+| A6 | bloquée | – |
+| A7 | écartée | – |
+| A8 | écartée | – |
+| B1 | bloquée | – |
+| B2 | livrée | #280 |
+| B3 | livrée | #273 |
+| B4 | bloquée | – |
+| C1 | écartée | – |
+| C2 | écartée | – |
+| C3 | écartée | – |
+| C4 | écartée | – |
+| C5 | livrée | #238 |
+| C6 | livrée | #291 |
+| C7 | livrée | #289 (f657fb44, en production le 7/12) |
+| C8 | livrée | #289 (f657fb44, en production le 7/12) |
+| C9 | livrée | #289 (f657fb44, en production le 7/12) |
+| C10 | livrée | #289 (f657fb44, en production le 7/12) |
+| C11 | bloquée | – |
+| C12 | bloquée | – |
+| C13 | bloquée | – |
+| C14 | livrée | #289 (f657fb44, en production le 7/12) |
+| C15 | livrée | #271 |
+| C16 | livrée | #289 (f657fb44, en production le 7/12) |
+| D1 | livrée | #268 |
+| D2 | livrée | #266 |
+| D3 | bloquée | #267 |
+| D4 | livrée | #228 |
+| D5 | bloquée | – |
+| D6 | bloquée | #230 |
+| D7 | livrée | #273 |
+| D8 | livrée | #273 |
+| D9 | bloquée | – |
+| D10 | bloquée | – |
+| D11 | livrée | #290 (b4f1e405, en production le 7/12) |
+| D12 | bloquée | – |
+| D17 | écartée | – |
+| D21 | écartée | – |
+| E1 | bloquée | – |
+| E2 | bloquée | – |
+| E3 | bloquée | – |
+| E4 | bloquée | – |
+| E5 | bloquée | – |
+| E6 | écartée | #240 |
+| E7 | livrée | #241 |
+| E8 | écartée | #253 |
+| E9 | livrée | #242 |
+| E10 | bloquée | – |
+| E11 | bloquée | – |
+| E12 | bloquée | – |
+| E13-E24 | écartée | – |
+| F1 | livrée | #291, #301 |
+| F2 | livrée | #291 |
+| F3 | livrée | #279 |
+| G1 | livrée | #272 |
+| G2 | livrée | #272 |
+| G3 | livrée | #272 |
+| G4 | livrée | #272 |
+| G5 | livrée | #272 |
+| H1 | livrée | #291 |
+| H2 | bloquée | – |
+| H3 | livrée | #289 (f657fb44, en production le 7/12) |
+| I1 | livrée | #224 |
+| I2 | bloquée | – |
+| I3 | bloquée | – |
+| J1 | livrée | #291 |
+| J2 | écartée | – |
+| J3 | écartée | – |
+| J4 | bloquée | – |
+| J5 | bloquée | – |
+| J6 | bloquée | – |
+| J7 | livrée | #235 |
+| J8 | livrée | #230 |
+| J9 | livrée | #270, #287 |
+| K1 | bloquée | – |
+| K2 | livrée | #291, #292 |
+| K3 | livrée | #269 |
+| K4 | livrée | #273 |
+| K5 | livrée | #283 |
+| K6 | livrée | #277 |
+| K7 | livrée | #289 (f657fb44, en production le 7/12) |
+| K8 | livrée | #291 |
+| L1 | bloquée | – |
+| L2 | bloquée | – |
+| L3 | bloquée | – |
+| L4 | écartée | – |
+| L5 | bloquée | – |
+| L6 | bloquée | – |
+| L7 | livrée | #290 (b4f1e405, en production le 7/12) |
+| L8 | bloquée | – |
+| L9 | bloquée | – |
+| L10 | livrée | #235 |
+| L11 | livrée | #291 |
+| L12 | livrée | #291 |
+| L13 | bloquée | – |
+| L14 | livrée | #265 |
+| M1 | livrée | #289, #291, #292 |
+| M2 | livrée | #253 |
+| M3 | écartée | – |
+| M4 | bloquée | – |
+| M5 | livrée | #289 (f657fb44, en production le 7/12) |
+| M6 | bloquée | – |
+| M7 | bloquée | – |
+| M8 | livrée | #291 |
+| M9 | bloquée | – |
+| N1 | bloquée | – |
+| N2 | bloquée | – |
+| N3 | livrée | #289 (f657fb44, en production le 7/12) |
+| N4 | bloquée | – |
+| N5 | bloquée | – |
+| N6 | bloquée | – |
+| N7 | bloquée | – |
+| N8 | bloquée | – |
+| N9 | bloquée | – |
+| O1 | livrée | #297 |
+| O2 | livrée | #226 |
+| O3 | bloquée | – |
+| O4 | bloquée | #291 |
+| O5 | livrée | #306 |
+| O6 | livrée | #310 |
+| O7 | livrée | #291 |
+| P1 | livrée | #228 |
+| P2 | livrée | #289 (f657fb44, en production le 7/12) |
+| P3 | livrée | #289 (f657fb44, en production le 7/12) |
+| P4 | bloquée | – |
+| P5 | bloquée | – |
+| P6 | livrée | #279 |
+| P7 | livrée | #260 |
+| Q1 | livrée | #200 |
+| Q2 | écartée | – |
+| Q3 | écartée | – |
+| Q4 | écartée | – |
+| Q5 | écartée | – |
+| Q6 | livrée | #291, #292 |
+| Q7 | bloquée | – |
+| Q8 | bloquée | – |
+| R1 | écartée | – |
+| R2 | écartée | – |
+| R3 | écartée | – |
+| R4 | livrée | #274 |
+| R5 | bloquée | #291 |
+| R6 | livrée | #289 (f657fb44, en production le 7/12) |
+| R7 | bloquée | #305 |
+| R8 | livrée | #297 |
+| R9 | écartée | – |
+| S1 | bloquée | – |
+| S2 | livrée | #281, #294 |
+| S3 | livrée | #289 (f657fb44, en production le 7/12) |
+| S4 | bloquée | – |
+| S5 | livrée | #305 |
+| S6 | bloquée | – |
+| S7 | livrée | #307 |
+| S8 | écartée | – |
+| S9 | écartée | – |
+| S10 | bloquée | – |
+| S11 | écartée | #207 |
+| S12 | écartée | – |
+| S13 | livrée | #225 |
+| S14 | écartée | – |
+| S15 | livrée | #226 |
+| S16 | bloquée | – |
+| S17 | livrée | #278 |
+| S18 | livrée | #290 (b4f1e405, en production le 7/12) |
+| S19 | bloquée | – |
+| S20 | livrée | #291 |
+| S21 | livrée | #231 |
+| S22 | bloquée | – |
+| S23 | écartée | – |
+| S24 | écartée | – |
+| S25 | bloquée | – |
+| S26 | livrée | #289 (f657fb44, en production le 7/12) |
+| S27 | livrée | #311 |
+| S28 | écartée | – |
+| S29 | écartée | – |
+| S30 | livrée | #289 (f657fb44, en production le 7/12) |
+| S31 | bloquée | – |
+| S32 | livrée | #291 |
+| S33 | écartée | – |
+| S34 | bloquée | – |
+| S35 | livrée | #291 |
+| S36 | bloquée | – |
+| S37 | bloquée | – |
+| S38 | bloquée | – |
+| S39 | livrée | #293 |
+| S40 | écartée | – |
+| S41 | livrée | #253 |
+| S42 | livrée | #205 |
+| S43 | livrée | #240 |
+| S44 | écartée | – |
+| S45 | livrée | #205 |
+| S46 | livrée | #238 |
+| S47 | livrée | #294, #295, #296 |
+| S48 | bloquée | – |
+| S49 | livrée | #237 |
+| S50 | livrée | #245 |
+| S51 | écartée | – |
+| S52 | écartée | – |
+| S53 | écartée | – |
+| S54 | livrée | #288 (75dd5b94, en production le 7/12) |
+| S55 | écartée | – |
+| S56 | écartée | – |
+| S57 | bloquée | – |
+| S58 | livrée | #276 |
+| S59 | bloquée | – |
+| S60 | bloquée | #284 |
+| S61 | livrée | #239, #300 |
+| S62 | écartée | – |
+| S63 | livrée | #233 |
+| S64 | écartée | – |
+| S65 | livrée | #234 |
+| S66 | livrée | #256 |
+| S67 | livrée | #257 |
+| S68 | bloquée | – |
+| S69 | livrée | #287 |
+| S70 | écartée | – |
+| S71 | livrée | #302 |
+| S72 | bloquée | #240-#251, #253, #258, #259 |
+| S73 | livrée | #207 |
+| S74 | écartée | – |
+| S75 | livrée | #228, #296 |
+| S76 | livrée | #254 |
+| S77 | livrée | #282, #294, #295, #296 |
+| S78 | livrée | #287 |
+| S79 | bloquée | #231 |
+| S80 | livrée | #227 |
+| S81 | livrée | #232 |
+| S82 | livrée | #229 |
+| S83 | bloquée | – |
+| S84 | écartée | – |
+| S85 | livrée | #205 |
+| S86 | écartée | – |
+| S87 | écartée | – |
+| S88 | écartée | – |
+| S89 | écartée | – |
+| S90 | bloquée | #312 ; #310 |
+| S91 | écartée | – |
+| S92 | bloquée | – |
+| S93 | livrée | #210 |
+| S94 | livrée | #236 |
+| S95 | bloquée | – |
+| S96 | livrée | #211 |
+| S97 | livrée | #212 |
+| S98 | bloquée | – |
+| S99 | livrée | #213 |
+| S100 | écartée | – |
+| S101 | bloquée | #296 |
+| S102 | écartée | – |
+| S103 | écartée | – |
+| S104 | livrée | #291 |
+| S105 | bloquée | #208 |
+| L4-01 | livrée | #253 |
+| L4-02 | livrée | #240 |
+| L4-03 | livrée | #241 |
+| L4-04 | bloquée | – |
+| L4-05 | bloquée | – |
+| L4-06 | bloquée | – |
+| L4-07 | livrée | #242 |
+| L4-08 | bloquée | – |
+| L4-09 | bloquée | – |
+| L4-10 | livrée | #243 |
+| L4-11 | livrée | #245 |
+| L4-12 | bloquée | #245 |
+| L4-13 | livrée | #259, #288 |
+| L4-14 | livrée | #258, #288 |
+| L4-15 | livrée | #244 |
+| L4-16 | bloquée | – |
+| L4-17 | bloquée | – |
+| L4-18 | livrée | #303 |
+| L4-19 | livrée | #303 |
+| L4-20 | livrée | #309 |
+| L4-21 | livrée | #246 |
+| L4-22 | livrée | #247 |
+| L4-23 | livrée | #248 |
+| L4-24 | livrée | #249 |
+| L4-25 | livrée | #251 |
+| L4-26 | livrée | #250 |
+| L4-27 | livrée | #307 |
