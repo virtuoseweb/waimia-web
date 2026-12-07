@@ -4422,7 +4422,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/amploi",
-    "title": "Amploi : site Astro, CRM HubSpot et skills Claude",
+    "title": "Amploi : site Astro en 6 semaines, PageSpeed 100/100",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/amploi.json",
@@ -4476,7 +4476,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/les-carnets-de-montpellier",
-    "title": "Les Carnets de Montpellier : média payant, agent IA",
+    "title": "Les Carnets de Montpellier : 35+ abonnés payants en 3 mois",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/les-carnets-de-montpellier.json",
@@ -14716,7 +14716,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/implantations/lyon",
-    "title": "Agence IA à Lyon : automatisation et agents IA · Waimia",
+    "title": "Agence IA à Lyon : automatisation, agents IA, formation · Waimia",
     "group": "autres",
     "collection": "implantations",
     "file": "implantations/lyon.json",
@@ -14724,7 +14724,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agence IA et automatisation à Lyon",
+        "label": "Agence IA à Lyon : automatisation, agents IA et formation",
         "background": "paper"
       },
       {
@@ -14921,7 +14921,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/implantations/paris",
-    "title": "Agence IA à Paris : automatisation et formation · Waimia",
+    "title": "Agence IA à Paris : agents IA, automatisation, formation · Waimia",
     "group": "autres",
     "collection": "implantations",
     "file": "implantations/paris.json",
@@ -14929,7 +14929,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agence IA à Paris, sans bureau à Paris",
+        "label": "Agence IA à Paris : agents IA, automatisation et formation",
         "background": "paper"
       },
       {
@@ -15021,7 +15021,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/implantations/toulouse",
-    "title": "Agence IA à Toulouse : automatisation et agents IA · Waimia",
+    "title": "Agence IA à Toulouse : n8n, agents IA et formation · Waimia",
     "group": "autres",
     "collection": "implantations",
     "file": "implantations/toulouse.json",
@@ -15029,7 +15029,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agence IA et automatisation à Toulouse",
+        "label": "Agence IA à Toulouse : automatisation, n8n et formation",
         "background": "paper"
       },
       {
