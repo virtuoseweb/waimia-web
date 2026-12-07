@@ -204,6 +204,11 @@ jobs:
         run: node scripts/check-internal-mesh.mjs
         continue-on-error: true
 
+      # Q6 (décision du 7 décembre 2026) : une page indexable sous 3 liens contextuels entrants
+      # refuse la publication. Dette existante figée dans scripts/data/entrants-contextuels-reference.json.
+      - name: Liens contextuels entrants (bloquant, seuil 3)
+        run: node scripts/check-entrants-contextuels.mjs
+
       # Tunnel de silo : chaque article, guide, comparatif et outil lie le guide pilier, la page
       # de service, une ressource gratuite et l'audit (src/lib/internal-mesh.ts, essay.ts).
       - name: Gate tunnels de silo
