@@ -2325,6 +2325,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 9,
+      "label": "Quel cas confier à un agent ?",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -2348,6 +2357,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude-code.json",
       "index": 8,
       "label": "Où en est votre entreprise avec l'IA ?",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 9,
+      "label": "Commencez par la liste des tâches",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 8,
+      "label": "Classez vos tâches avant de choisir",
       "background": "ink"
     },
     {
@@ -3305,6 +3332,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 3,
+      "label": "À l'issue, vos équipes savent",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -3374,6 +3410,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 10,
       "label": "Niveau 3 : à l'issue, vous savez construire un système IA avec Claude",
       "background": "paper-3"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 3,
+      "label": "À l'issue, vos équipes savent",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 2,
+      "label": "À l'issue, vos équipes savent",
+      "background": "paper"
     },
     {
       "collection": "formations",
@@ -5491,6 +5545,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -5521,6 +5584,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "formations/claude.json",
       "slug": "claude",
       "route": "src/content/formations/claude.json",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 1,
+      "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
       "index": 1,
       "label": "#1",
       "background": "paper-2"
@@ -5787,6 +5868,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 8,
+      "label": "#8",
+      "variant": "note",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -5823,6 +5914,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 9,
       "label": "#9",
       "variant": "quote",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 8,
+      "label": "#8",
+      "variant": "note",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 7,
+      "label": "#7",
+      "variant": "note",
       "background": "paper"
     },
     {
@@ -10367,6 +10478,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 12,
+      "label": "#12",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -10436,6 +10574,60 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 13,
       "label": "#13",
       "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 12,
+      "label": "#12",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 4,
+      "label": "#4",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 5,
+      "label": "#5",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 11,
+      "label": "#11",
+      "background": "paper"
     },
     {
       "collection": "formations",
@@ -12092,6 +12284,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 2,
+      "label": "Sans code ou avec code : ce que chaque parcours couvre",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 7,
+      "label": "Prérequis, format, durée et tarif",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -12192,6 +12404,36 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 2,
+      "label": "Direction, équipes, référents : le parcours de chacun",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 7,
+      "label": "Prérequis, format, durée et tarif",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 6,
+      "label": "Prérequis, format, durée et tarif",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/make.json",
       "slug": "make",
       "route": "src/content/formations/make.json",
@@ -12279,6 +12521,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 4,
+      "label": "Le programme, module par module",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -12347,6 +12598,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude.json",
       "index": 11,
       "label": "Programme du niveau 3 : deux parcours, un tronc commun",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 4,
+      "label": "Le programme, module par module",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 3,
+      "label": "Le programme, module par module",
       "background": "paper-3"
     },
     {
@@ -14407,6 +14676,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 11,
+      "label": "Questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -14438,6 +14716,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude",
       "route": "src/content/formations/claude.json",
       "index": 18,
+      "label": "Questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 11,
+      "label": "Questions fréquentes",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 10,
       "label": "Questions fréquentes",
       "background": "paper"
     },
@@ -16431,6 +16727,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 13,
+      "label": "Votre cas d'agent est le programme.",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -16463,6 +16768,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude.json",
       "index": 19,
       "label": "Le programme se monte sur vos tâches.",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 13,
+      "label": "Le parcours se choisit sur vos tâches.",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 12,
+      "label": "Vos documents de service sont le programme.",
       "background": "ink"
     },
     {
@@ -18133,6 +18456,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 0,
+      "label": "Formation agents IA",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -18165,6 +18497,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude.json",
       "index": 0,
       "label": "Formation Claude et agents IA",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 0,
+      "label": "Formation IA en entreprise",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 0,
+      "label": "Formation IA pour les restaurants et les hôtels",
       "background": "paper"
     },
     {
@@ -22801,6 +23151,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
+      "file": "formations/agents-ia.json",
+      "slug": "agents-ia",
+      "route": "src/content/formations/agents-ia.json",
+      "index": 10,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
       "file": "formations/automatisation.json",
       "slug": "automatisation",
       "route": "src/content/formations/automatisation.json",
@@ -22832,6 +23191,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude",
       "route": "src/content/formations/claude.json",
       "index": 17,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-entreprise.json",
+      "slug": "ia-entreprise",
+      "route": "src/content/formations/ia-entreprise.json",
+      "index": 10,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/ia-hotellerie-restauration.json",
+      "slug": "ia-hotellerie-restauration",
+      "route": "src/content/formations/ia-hotellerie-restauration.json",
+      "index": 9,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -22901,7 +23278,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "formations",
       "route": "src/content/formations/index.json",
       "index": 2,
-      "label": "Six formations, toutes construites sur vos tâches",
+      "label": "Les formations, toutes construites sur vos tâches",
       "background": "paper"
     }
   ],
