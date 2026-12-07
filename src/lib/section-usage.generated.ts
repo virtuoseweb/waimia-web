@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 62,
+    "count": 67,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -40,6 +40,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -47,7 +48,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-mods",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -70,6 +73,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -176,8 +181,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "code-showcase": {
-    "count": 2,
+    "count": 3,
     "pages": [
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-skills",
       "/ressources/guides/prompt-engineering-pme"
     ]
@@ -189,7 +195,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-duo": {
-    "count": 68,
+    "count": 66,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -242,7 +248,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/shopify",
@@ -250,7 +255,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/social-selling-ia",
       "/services/sur-mesure-headless",
       "/services/systeme-commercial",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -284,7 +288,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "cta-final": {
-    "count": 69,
+    "count": 67,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -339,13 +343,11 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/integration-openclaw",
       "/services/prospection-automatisee",
       "/services/prospection-linkedin",
-      "/services/reporting-automatise",
       "/services/sequences-de-suivi",
       "/services/social-selling-ia",
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "src/components/templates/ConversionFunnelTemplate.astro",
       "src/components/templates/UtilityTemplate.astro",
       "src/content/formations/automatisation.json",
@@ -385,7 +387,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "decision-list": {
-    "count": 96,
+    "count": 94,
     "pages": [
       "/demonstrations/avant-apres",
       "/demonstrations/site-web-intelligent",
@@ -462,13 +464,11 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
       "/services/site-web-ia",
       "/services/social-selling-ia",
-      "/services/tableau-de-bord-direction",
       "src/content/demonstrations/integration-claude.json",
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
@@ -479,7 +479,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "definition-extract": {
-    "count": 53,
+    "count": 51,
     "pages": [
       "/ressources/comparatifs/geo-vs-seo",
       "/services/agent-qualification-leads",
@@ -515,7 +515,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -526,7 +525,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "src/content/services/crm-scoring-routing/integration-crm.json",
@@ -537,7 +535,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "deliverables-grid": {
-    "count": 59,
+    "count": 57,
     "pages": [
       "/audit-site-web-intelligent",
       "/conformite-ia",
@@ -580,7 +578,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -589,7 +586,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/social-selling-ia",
       "/services/sur-mesure-headless",
       "/services/systeme-commercial",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -632,7 +628,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 105,
+    "count": 110,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -675,6 +671,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -682,10 +679,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -709,6 +708,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -785,7 +786,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 456,
+    "count": 482,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -823,6 +824,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -830,10 +832,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -857,6 +861,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -911,7 +917,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -919,7 +924,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/site-web-ia",
       "/services/social-selling-ia",
       "/services/sur-mesure-headless",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "secteurs/[...slug]",
@@ -940,7 +944,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 164,
+    "count": 171,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -962,6 +966,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -969,10 +974,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -996,6 +1003,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -1046,7 +1055,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "eeat-panel": {
-    "count": 56,
+    "count": 54,
     "pages": [
       "/audit-ia-pme",
       "/services/agent-qualification-leads",
@@ -1084,7 +1093,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -1095,7 +1103,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "src/content/services/crm-scoring-routing/integration-crm.json",
@@ -1113,7 +1120,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 170,
+    "count": 173,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1167,6 +1174,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -1174,10 +1182,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -1201,6 +1211,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -1255,7 +1267,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -1266,7 +1277,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -1345,7 +1355,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 169,
+    "count": 172,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1400,6 +1410,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -1407,10 +1418,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -1434,6 +1447,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -1488,7 +1503,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -1499,7 +1513,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -1600,7 +1613,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-masthead-card": {
-    "count": 36,
+    "count": 34,
     "pages": [
       "/services/agent-qualification-leads",
       "/services/agent-support-client",
@@ -1621,7 +1634,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/shopify",
@@ -1630,7 +1642,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/webflow",
       "/services/wordpress",
       "src/content/services/crm-scoring-routing/integration-crm.json",
@@ -1641,7 +1652,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 125,
+    "count": 130,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1689,6 +1700,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -1696,10 +1708,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -1723,6 +1737,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -1846,7 +1862,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "lead-capture-band": {
-    "count": 51,
+    "count": 53,
     "pages": [
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
       "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
@@ -1854,10 +1870,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/mistral-vs-claude-pme",
       "/ressources/guides/ai-act-pme-calendrier",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatgpt",
       "/ressources/guides/chatgpt-dots",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
@@ -1920,7 +1938,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "method-stepline": {
-    "count": 26,
+    "count": 24,
     "pages": [
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
@@ -1940,9 +1958,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-local",
-      "/services/tableau-de-bord-direction",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -2007,7 +2023,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "pain-severity-list": {
-    "count": 20,
+    "count": 18,
     "pages": [
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
@@ -2021,9 +2037,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/naming-et-positionnement",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-local",
-      "/services/tableau-de-bord-direction",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -2038,7 +2052,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "pricing-cards": {
-    "count": 61,
+    "count": 59,
     "pages": [
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
@@ -2079,7 +2093,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -2090,7 +2103,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -2120,7 +2132,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 73,
+    "count": 75,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2148,10 +2160,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-for-small-business",
@@ -2197,7 +2211,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "proof-bar": {
-    "count": 62,
+    "count": 60,
     "pages": [
       "/lp/hub",
       "/lp/site-web-intelligent",
@@ -2240,7 +2254,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/reporting-automatise",
       "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
@@ -2251,7 +2264,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-acquisition",
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
-      "/services/tableau-de-bord-direction",
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
@@ -2286,7 +2298,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "related-cards-band": {
-    "count": 119,
+    "count": 124,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -2334,16 +2346,19 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
       "/ressources/guides/chatgpt",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -2365,6 +2380,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -2519,7 +2536,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "tech-when-dual": {
-    "count": 62,
+    "count": 65,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -2545,9 +2562,11 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
       "/ressources/guides/chatgpt-dots",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-for-small-business",
       "/ressources/guides/claude-gratuit",
@@ -2561,6 +2580,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",

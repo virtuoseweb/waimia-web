@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « Dust vs agent sur mesure » : prendre le taxi ou
+       entretenir sa propre voiture. Devant un grand disque, sur une route claire, un taxi à
+       damier emmène une passagère ; à côté, un homme penché sous le capot levé de sa propre
+       voiture la règle lui-même. Louer et se laisser conduire, ou posséder et entretenir.
+       Aucun texte. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Voiture des années 60 de profil, tournée vers la droite ; roues posées sur y=0. -->
+    <g id="body">
+      <path d="M-100 -12 L-100 -34 Q-100 -42 -90 -43 L-52 -45 L-36 -70 Q-32 -75 -24 -75 L32 -75 Q40 -75 46 -68 L62 -45 L92 -42 Q102 -41 102 -32 L102 -12 Z" fill="{{subject}}"/>
+      <path d="M-31 -47 L-21 -68 L-2 -68 L-2 -47 Z" fill="{{detail}}"/>
+      <path d="M4 -47 L4 -68 L30 -68 Q36 -68 40 -62 L51 -47 Z" fill="{{detail}}"/>
+      <rect x="-106" y="-26" width="10" height="6" rx="2" fill="{{detail}}"/>
+      <rect x="98" y="-26" width="10" height="6" rx="2" fill="{{detail}}"/>
+      <circle cx="-62" cy="-16" r="16" fill="{{subject}}"/>
+      <circle cx="64" cy="-16" r="16" fill="{{subject}}"/>
+      <circle cx="-62" cy="-16" r="5.5" fill="{{detail}}"/>
+      <circle cx="64" cy="-16" r="5.5" fill="{{detail}}"/>
+    </g>
+    <!-- Le taxi : lanterne de toit, bande à damier, chauffeur et passagère aux vitres. -->
+    <g id="taxi">
+      <use href="#body"/>
+      <rect x="-10" y="-86" width="24" height="11" rx="2" fill="{{detail}}"/>
+      <g fill="{{detail}}">
+        <rect x="-92" y="-36" width="8" height="5"/><rect x="-76" y="-36" width="8" height="5"/>
+        <rect x="-60" y="-36" width="8" height="5"/><rect x="-44" y="-36" width="8" height="5"/>
+        <rect x="-28" y="-36" width="8" height="5"/><rect x="-12" y="-36" width="8" height="5"/>
+        <rect x="4" y="-36" width="8" height="5"/><rect x="20" y="-36" width="8" height="5"/>
+        <rect x="36" y="-36" width="8" height="5"/><rect x="52" y="-36" width="8" height="5"/>
+        <rect x="68" y="-36" width="8" height="5"/><rect x="84" y="-36" width="8" height="5"/>
+      </g>
+      <!-- chauffeur à casquette -->
+      <path d="M10 -47 Q20 -55 32 -47 Z" fill="{{subject}}"/>
+      <circle cx="21" cy="-57" r="7" fill="{{subject}}"/>
+      <path d="M14 -61 L30 -61 L32 -58 L14 -58 Z" fill="{{subject}}"/>
+      <!-- passagère au chignon -->
+      <path d="M-26 -47 Q-15 -55 -5 -47 Z" fill="{{subject}}"/>
+      <circle cx="-15" cy="-57" r="7" fill="{{subject}}"/>
+      <circle cx="-21" cy="-62" r="4.5" fill="{{subject}}"/>
+    </g>
+    <!-- Sa propre voiture : capot levé, le propriétaire penché sur le moteur. -->
+    <g id="own">
+      <use href="#body"/>
+      <path d="M56 -45 L96 -104" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+      <rect x="62" y="-48" width="34" height="4" fill="{{detail}}"/>
+      <g fill="{{subject}}" stroke="{{subject}}" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M120 -42 L114 -2" stroke-width="8.5" fill="none"/>
+        <path d="M120 -42 L130 -2" stroke-width="8.5" fill="none"/>
+        <rect x="106" y="-4" width="12" height="4" rx="2" stroke="none"/>
+        <rect x="126" y="-4" width="13" height="4" rx="2" stroke="none"/>
+        <path d="M128 -46 L112 -38 L94 -62 L106 -72 Z" stroke="none"/>
+        <circle cx="96" cy="-74" r="7.5" stroke="none"/>
+        <path d="M101 -62 L80 -48" stroke-width="5.5" fill="none"/>
+      </g>
+    </g>
+  </defs>
+
+  <!-- Ciel en bandes, du bleu en haut au clair à l'horizon -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <!-- Grand disque derrière les deux voitures -->
+  <circle cx="820" cy="318" r="168" fill="{{shape}}"/>
+
+  <!-- Route locale -->
+  <ellipse cx="830" cy="474" rx="360" ry="40" fill="{{ground}}"/>
+
+  <!-- Le taxi s'éloigne vers la gauche ; au premier plan, la voiture du propriétaire reste à l'arrêt -->
+  <use href="#taxi" transform="translate(686 452) scale(-0.78 0.78)"/>
+  <use href="#own" transform="translate(880 492) scale(1.1)"/>
+</svg>

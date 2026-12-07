@@ -24,6 +24,9 @@ export const DEPUBLISHED_SERVICES: Readonly<Record<string, string>> = {
   'charte-graphique-brand-book': 'site-web-ia',
   'integration-crm': 'crm-scoring-routing',
   'relance-devis': 'sequences-de-suivi',
+  // Fusion S69 (D26, 7 décembre 2026) : les deux déclinaisons sont versées dans la page mère.
+  'reporting-automatise': 'donnees-reporting',
+  'tableau-de-bord-direction': 'donnees-reporting',
 };
 
 export const DEPUBLISHED_SERVICE_IDS: ReadonlySet<string> = new Set(Object.keys(DEPUBLISHED_SERVICES));
@@ -78,6 +81,11 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // `_index.astro` (src/pages/secteurs, src/pages/demonstrations) pour sortir du routing.
   '/secteurs': '/services',
   '/demonstrations': '/services',
+  // Fusion dans le guide ChatGPT dots (S46, 6 décembre 2026) : les deux billets se faisaient
+  // concurrence avec le guide sur les mêmes requêtes (« chatgpt dots », « chatgpt dots france »,
+  // « chatgpt dots europe »). Faits et sources versés dans le guide ; fichiers de contenu conservés.
+  '/blog/chatgpt-dots-depuis-le-lancement': '/ressources/guides/chatgpt-dots',
+  '/blog/chatgpt-dots-europe-disponibilite': '/ressources/guides/chatgpt-dots',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */

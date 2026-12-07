@@ -1913,6 +1913,16 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper-2"
+      },
+      {
         "type": "comparison-duo",
         "label": "Exemple type : le reporting mensuel d'une PME de services",
         "background": "paper"
@@ -1934,7 +1944,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#8",
+        "label": "#10",
         "variant": "media"
       },
       {
@@ -2035,166 +2045,6 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Combien de fois par mois exportez-vous le même fichier ?",
-        "background": "ink"
-      }
-    ]
-  },
-  {
-    "route": "/services/donnees-reporting/reporting-automatise",
-    "title": "Reporting automatisé hebdomadaire et mensuel pour PME · Waimia",
-    "group": "offres",
-    "collection": "services",
-    "file": "services/donnees-reporting/reporting-automatise.json",
-    "editable": true,
-    "sections": [
-      {
-        "type": "hero-masthead-card",
-        "label": "Reporting automatisé : le rapport est prêt, vous le relisez, il part",
-        "background": "paper"
-      },
-      {
-        "type": "proof-bar",
-        "label": "En bref",
-        "background": "paper"
-      },
-      {
-        "type": "definition-extract",
-        "label": "Définition",
-        "background": "paper"
-      },
-      {
-        "type": "pain-severity-list",
-        "label": "Ce que coûte un reporting refait à chaque période.",
-        "background": "ink"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "method-stepline",
-        "label": "De la collecte à l'archive, en six étapes",
-        "background": "paper-3"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple type : le rapport mensuel d'un prestataire à son client",
-        "background": "paper"
-      },
-      {
-        "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
-        "background": "paper-3"
-      },
-      {
-        "type": "decision-list",
-        "label": "Ne l'automatisez pas si",
-        "background": "paper"
-      },
-      {
-        "type": "pricing-cards",
-        "label": "Prix d'un reporting automatisé",
-        "background": "paper"
-      },
-      {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
-      },
-      {
-        "type": "cta-final",
-        "label": "Chiffrez le gain avant de vous engager",
-        "background": "paper"
-      },
-      {
-        "type": "faq-accordion",
-        "label": "Reporting automatisé : vos questions",
-        "background": "paper-2"
-      },
-      {
-        "type": "footer-cta-band",
-        "label": "Quel rapport refaites-vous à chaque période sans l'avoir choisi ?",
-        "background": "ink"
-      }
-    ]
-  },
-  {
-    "route": "/services/donnees-reporting/tableau-de-bord-direction",
-    "title": "Tableau de bord de direction pour dirigeant de PME · Waimia",
-    "group": "offres",
-    "collection": "services",
-    "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-    "editable": true,
-    "sections": [
-      {
-        "type": "hero-masthead-card",
-        "label": "Un tableau de bord de direction qui tient sur un écran",
-        "background": "paper"
-      },
-      {
-        "type": "proof-bar",
-        "label": "En bref",
-        "background": "paper"
-      },
-      {
-        "type": "definition-extract",
-        "label": "Définition",
-        "background": "paper"
-      },
-      {
-        "type": "pain-severity-list",
-        "label": "Comment un tableau de direction échoue.",
-        "background": "ink"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "method-stepline",
-        "label": "De la décision à l'écran, en cinq étapes",
-        "background": "paper-3"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Un tableau qui informe, ou un tableau qui décore",
-        "background": "paper"
-      },
-      {
-        "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
-        "background": "paper-3"
-      },
-      {
-        "type": "decision-list",
-        "label": "Ne commandez pas ce tableau si",
-        "background": "paper"
-      },
-      {
-        "type": "pricing-cards",
-        "label": "Prix d'un tableau de bord de direction",
-        "background": "paper"
-      },
-      {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
-      },
-      {
-        "type": "cta-final",
-        "label": "Chiffrez le gain avant de vous engager",
-        "background": "paper"
-      },
-      {
-        "type": "faq-accordion",
-        "label": "Tableau de bord de direction : vos questions",
-        "background": "paper-2"
-      },
-      {
-        "type": "footer-cta-band",
-        "label": "Quelle décision attend un chiffre que vous n'avez pas ?",
         "background": "ink"
       }
     ]
@@ -7299,6 +7149,72 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/automatisation-comptable",
+    "title": "Automatisation comptable : quoi déléguer, dans quel ordre",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/automatisation-comptable.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Automatisation comptable en PME : quoi déléguer, et dans quel ordre",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Ce que l'outil fait, ce qui reste à une personne",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "Classez vos tâches avant d'en automatiser une",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Automatisation comptable : questions fréquentes",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Vos pièces, vos flux, un ordre de marche.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
     "title": "Automatisation des factures fournisseurs : ce qu'on délègue à l'IA, ce qu'on contrôle",
     "group": "ressources",
@@ -8046,6 +7962,98 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/claude-api",
+    "title": "Claude API : clé, premier appel, prix et usage en PME (2026)",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/claude-api.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Claude API : clé, premier appel, prix et usage en PME",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "Obtenir une clé et faire un premier appel, en cinq étapes",
+        "background": "paper-2"
+      },
+      {
+        "type": "code-showcase",
+        "label": "Le premier appel à l'API Claude, en curl",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Quel modèle appeler, à quel prix par million de jetons ?",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Abonnement Claude ou API Claude : ce qui change",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Appeler l'API soi-même, ou passer par un intégrateur ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "#12",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur l'API Claude",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Savoir si l'API Claude vous sert avant de payer un jeton.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/claude-code-entreprise",
     "title": "Claude Code entreprise : fonctions, prix et déploiement",
     "group": "ressources",
@@ -8434,6 +8442,82 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Savoir ce que Claude Design peut produire chez vous, et ce qu'il faut confier à un pro.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/ressources/guides/claude-desktop",
+    "title": "Claude Desktop : télécharger, installer, bien l'utiliser",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/claude-desktop.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Claude Desktop : télécharger, installer, bien s'en servir",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Ce que Claude Desktop change par rapport au navigateur",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Installer Claude Desktop sur Mac ou Windows en quatre étapes",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Installer l'application, ou rester sur le navigateur",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur Claude Desktop",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Savoir quoi installer, sur quels postes, avec quelles règles.",
         "background": "ink"
       }
     ]
@@ -10770,6 +10854,184 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/installer-claude-code",
+    "title": "Comment installer Claude Code : macOS, Windows et Linux",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/installer-claude-code.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Comment installer Claude Code : macOS, Windows, Linux",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Quelle méthode d'installation choisir",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les autres erreurs courantes",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper-2"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur l'installation de Claude Code",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Installer Claude Code sur dix postes, avec les bons réglages.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/ressources/guides/installer-n8n",
+    "title": "Installer n8n avec Docker en une commande (2026)",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/installer-n8n.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Installer n8n avec Docker : une commande, puis les réglages",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les services démarrés par la commande en une ligne",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "Installer n8n soi-même ou prendre n8n Cloud",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#13",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Installer n8n : questions fréquentes",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Installer n8n est la partie facile. Le tenir sécurisé et à jour est le vrai travail.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/llm-rag-dirigeant",
     "title": "LLM et RAG : les définitions utiles à un dirigeant de PME · Waimia",
     "group": "ressources",
@@ -12596,6 +12858,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/agent-ia-gratuit",
+    "title": "Agent IA gratuit : cinq outils pour essayer, et ce qui se paie quand même",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/agent-ia-gratuit.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/agent-ia-toujours-actif-missions-pme",
     "title": "Agent IA toujours actif : sept missions concrètes pour une PME",
     "group": "blog",
@@ -12740,6 +13011,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/automatiser-veille-claude-n8n",
+    "title": "Automatiser sa veille avec n8n et Claude, pas à pas",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/automatiser-veille-claude-n8n.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/avis-n8n-vs-zapier-2026",
     "title": "n8n vs Zapier en 2026 : notre verdict par cas d'usage",
     "group": "blog",
@@ -12803,24 +13083,6 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/blog/chatgpt-dots-depuis-le-lancement",
-    "title": "ChatGPT dots depuis le lancement : ce qui a changé en octobre 2026",
-    "group": "blog",
-    "collection": "blog",
-    "file": "blog/chatgpt-dots-depuis-le-lancement.json",
-    "editable": false,
-    "sections": []
-  },
-  {
-    "route": "/blog/chatgpt-dots-europe-disponibilite",
-    "title": "ChatGPT dots en France : ouverts depuis le 2 décembre 2026, offre par offre",
-    "group": "blog",
-    "collection": "blog",
-    "file": "blog/chatgpt-dots-europe-disponibilite.json",
-    "editable": false,
-    "sections": []
-  },
-  {
     "route": "/blog/chatgpt-dots-regles-personnalisees-approbations",
     "title": "ChatGPT dots : règles personnalisées et approbations, mode d'emploi",
     "group": "blog",
@@ -12871,6 +13133,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/claude-code-skills.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/claude-cowork-vs-claude-code",
+    "title": "Claude Cowork vs Claude Code : le travail de bureau ou le code",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-cowork-vs-claude-code.json",
     "editable": false,
     "sections": []
   },
@@ -13114,6 +13385,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/dossier-competences-ia-esn.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/dust-vs-agent-sur-mesure",
+    "title": "Dust vs agent sur mesure : le comparatif pour une PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/dust-vs-agent-sur-mesure.json",
     "editable": false,
     "sections": []
   },
@@ -13379,6 +13659,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/ia-pour-powerpoint-entreprise",
+    "title": "IA pour PowerPoint : quel outil choisir en entreprise ?",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/ia-pour-powerpoint-entreprise.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/ia-reponse-appel-offres-pme",
     "title": "IA et réponse à un appel d'offres : ce qu'une PME peut préparer, ce qu'elle garde",
     "group": "blog",
@@ -13433,6 +13722,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/limova-avis-alternative",
+    "title": "Limova avis : prix, limites et alternative sur mesure",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/limova-avis-alternative.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/logiciel-seo-ia-pme",
     "title": "Logiciel SEO IA pour PME : faut-il en acheter un ?",
     "group": "blog",
@@ -13447,6 +13745,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/make-gestion-erreurs-ia.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/meilleure-ia-pour-coder",
+    "title": "Meilleure IA pour coder en 2026 : quel assistant choisir ?",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/meilleure-ia-pour-coder.json",
     "editable": false,
     "sections": []
   },
@@ -14520,8 +14827,6 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/services/crm-scoring-routing",
       "/services/donnees-reporting",
       "/services/donnees-reporting/centralisation-donnees",
-      "/services/donnees-reporting/reporting-automatise",
-      "/services/donnees-reporting/tableau-de-bord-direction",
       "/services/integration-claude",
       "/services/integration-claude/integration-chatgpt-openai",
       "/services/integration-claude/integration-mistral-ai",
@@ -14647,6 +14952,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/ai-act-pme-calendrier",
       "/ressources/guides/aides-financement-projet-ia",
       "/ressources/guides/audit-geo-pme",
+      "/ressources/guides/automatisation-comptable",
       "/ressources/guides/automatisation-factures-fournisseurs-pme",
       "/ressources/guides/cahier-des-charges-site-internet",
       "/ressources/guides/chatbot-transparence-article-50",
@@ -14654,10 +14960,12 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/chatgpt-business",
       "/ressources/guides/chatgpt-dots",
       "/ressources/guides/choisir-agence-ia-pme",
+      "/ressources/guides/claude-api",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-code-mods",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/claude-design",
+      "/ressources/guides/claude-desktop",
       "/ressources/guides/claude-duet",
       "/ressources/guides/claude-finance-pme",
       "/ressources/guides/claude-fonctionnalites-pme",
@@ -14681,6 +14989,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/installer-claude-code",
+      "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -14721,6 +15031,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/agent-de-code-ci-github-actions",
       "/blog/agent-ia-24-7-pme",
       "/blog/agent-ia-entreprise-exemples",
+      "/blog/agent-ia-gratuit",
       "/blog/agent-ia-toujours-actif-missions-pme",
       "/blog/agent-ia-vs-automatisation-classique-2026",
       "/blog/agents-ia-toujours-actifs-pme",
@@ -14737,6 +15048,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/automatisation-processus-metiers-pme",
       "/blog/automatiser-relance-devis-n8n",
       "/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil",
+      "/blog/automatiser-veille-claude-n8n",
       "/blog/avis-n8n-vs-zapier-2026",
       "/blog/bloquer-entrainement-ia-robots-txt",
       "/blog/brain-circuit",
@@ -14744,14 +15056,13 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/cahier-des-charges-refonte-site",
       "/blog/cepd-interet-legitime-ia-lignes-directrices",
       "/blog/chatbot-rh-pme",
-      "/blog/chatgpt-dots-depuis-le-lancement",
-      "/blog/chatgpt-dots-europe-disponibilite",
       "/blog/chatgpt-dots-regles-personnalisees-approbations",
       "/blog/chatgpt-pro-ou-business-petite-equipe",
       "/blog/chatgpt-shopping-e-commerce",
       "/blog/claude-artefacts-applications-bureau",
       "/blog/claude-chatgpt-mistral-offres-equipe",
       "/blog/claude-code-skills",
+      "/blog/claude-cowork-vs-claude-code",
       "/blog/claude-cowork-windows",
       "/blog/claude-design-standalone-fermeture-14-decembre-2026",
       "/blog/claude-duet-france-acces-rgpd",
@@ -14779,6 +15090,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/cout-agent-ia-toujours-actif",
       "/blog/creer-agent-ia-claude",
       "/blog/dossier-competences-ia-esn",
+      "/blog/dust-vs-agent-sur-mesure",
       "/blog/etre-cite-par-perplexity",
       "/blog/expertise-cse-projet-ia",
       "/blog/facture-electronique-reception-pme",
@@ -14808,14 +15120,17 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/ia-organisme-de-formation",
       "/blog/ia-pme-guide-complet-2026",
       "/blog/ia-pme-industrielle",
+      "/blog/ia-pour-powerpoint-entreprise",
       "/blog/ia-reponse-appel-offres-pme",
       "/blog/ia-rh-pme",
       "/blog/ia-sav-pme",
       "/blog/ia-zendesk-intercom-vs-assistant",
       "/blog/installer-hermes-agent-premier-agent",
       "/blog/landing-page-qui-convertit-methode-2026",
+      "/blog/limova-avis-alternative",
       "/blog/logiciel-seo-ia-pme",
       "/blog/make-gestion-erreurs-ia",
+      "/blog/meilleure-ia-pour-coder",
       "/blog/mods-claude-code-securite-pme",
       "/blog/n8n-3-stable-migration",
       "/blog/n8n-c-est-quoi",

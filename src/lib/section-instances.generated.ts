@@ -169,6 +169,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -232,9 +241,27 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-mods.json",
       "slug": "claude-code-mods",
       "route": "/ressources/guides/claude-code-mods",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
       "index": 1,
       "label": "Simon Beros",
       "background": "paper"
@@ -433,6 +460,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/grok.json",
       "slug": "grok",
       "route": "/ressources/guides/grok",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
       "index": 1,
       "label": "Simon Beros",
       "background": "paper"
@@ -987,6 +1032,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   "code-showcase": [
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 5,
+      "label": "Le premier appel à l'API Claude, en curl",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
@@ -1325,7 +1379,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 4,
+      "index": 6,
       "label": "Exemple type : le reporting mensuel d'une PME de services",
       "background": "paper"
     },
@@ -1466,15 +1520,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 6,
-      "label": "Exemple type : le rapport mensuel d'un prestataire à son client",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -1535,15 +1580,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 3,
       "label": "Externaliser à une agence de SDR, ou installer un système",
       "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 6,
-      "label": "Un tableau qui informe, ou un tableau qui décore",
-      "background": "paper"
     },
     {
       "collection": "services",
@@ -2139,7 +2175,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 9,
+      "index": 11,
       "label": "Chiffrez le gain avant de vous engager",
       "background": "paper"
     },
@@ -2176,15 +2212,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "prospection-linkedin",
       "route": "/services/prospection-linkedin",
       "index": 12,
-      "label": "Chiffrez le gain avant de vous engager",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 11,
       "label": "Chiffrez le gain avant de vous engager",
       "background": "paper"
     },
@@ -2231,15 +2258,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 9,
       "label": "Classez vos tâches avant de choisir le premier cas",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 11,
-      "label": "Chiffrez le gain avant de vous engager",
       "background": "paper"
     },
     {
@@ -2973,7 +2991,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 6,
+      "index": 8,
       "label": "Ne lancez pas ce chantier si",
       "background": "paper"
     },
@@ -3096,15 +3114,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 8,
-      "label": "Ne l'automatisez pas si",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -3147,15 +3156,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 8,
       "label": "Quand je déconseille le social selling assisté par IA",
       "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 8,
-      "label": "Ne commandez pas ce tableau si",
-      "background": "paper"
     },
     {
       "collection": "demonstrations",
@@ -3566,15 +3566,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 2,
-      "label": "Définition",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -3662,15 +3653,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 2,
       "label": "Définition",
       "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 2,
-      "label": "Définition",
-      "background": "paper"
     },
     {
       "collection": "services",
@@ -3958,7 +3940,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 5,
+      "index": 7,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -4108,15 +4090,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 7,
-      "label": "Ce qui vous reste à la fin",
-      "background": "paper-3"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -4186,15 +4159,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 4,
       "label": "Ce que vous récupérez concrètement",
       "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 7,
-      "label": "Ce qui vous reste à la fin",
-      "background": "paper-3"
     },
     {
       "collection": "services",
@@ -4688,6 +4652,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -4751,6 +4724,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -4783,6 +4765,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 1,
       "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 2,
+      "label": "#2",
       "background": "paper-2"
     },
     {
@@ -4990,6 +4981,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 1,
       "label": "#1",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 2,
+      "label": "#2",
       "background": "paper-2"
     },
     {
@@ -6484,6 +6493,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -6916,6 +6952,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 9,
+      "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 11,
+      "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -7065,6 +7137,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 11,
       "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 9,
+      "label": "#9",
       "background": "paper"
     },
     {
@@ -8113,6 +8221,141 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 10,
+      "label": "#10",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 4,
+      "label": "#4",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 9,
+      "label": "#9",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 10,
+      "label": "#10",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 11,
+      "label": "#11",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 13,
+      "label": "#13",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/llm-rag-dirigeant.json",
       "slug": "llm-rag-dirigeant",
       "route": "/ressources/guides/llm-rag-dirigeant",
@@ -9193,6 +9436,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/donnees-reporting.json",
+      "slug": "donnees-reporting",
+      "route": "/services/donnees-reporting",
+      "index": 4,
+      "label": "#4",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/donnees-reporting.json",
+      "slug": "donnees-reporting",
+      "route": "/services/donnees-reporting",
+      "index": 5,
+      "label": "#5",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
@@ -9382,15 +9643,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 4,
-      "label": "#4",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -9468,15 +9720,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/sur-mesure-headless",
       "index": 3,
       "label": "#3",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 4,
-      "label": "#4",
       "background": "paper-2"
     },
     {
@@ -9959,6 +10202,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 4,
+      "label": "Ce que l'outil fait, ce qui reste à une personne",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -10138,6 +10391,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 6,
+      "label": "Quel modèle appeler, à quel prix par million de jetons ?",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 8,
+      "label": "Abonnement Claude ou API Claude : ce qui change",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -10233,6 +10506,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 9,
       "label": "Quatre usages concrets en PME, et ce qui reste à faire",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 4,
+      "label": "Ce que Claude Desktop change par rapport au navigateur",
       "variant": "editorial",
       "background": "paper-2"
     },
@@ -10633,6 +10916,36 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "label": "Les postes de coût de Hermes Agent, un par un",
       "variant": "editorial",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 4,
+      "label": "Quelle méthode d'installation choisir",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 9,
+      "label": "Les autres erreurs courantes",
+      "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 6,
+      "label": "Les services démarrés par la commande en une ligne",
+      "variant": "editorial",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -11538,8 +11851,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 8,
-      "label": "#8",
+      "index": 10,
+      "label": "#10",
       "variant": "media"
     },
     {
@@ -11688,15 +12001,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 10,
-      "label": "#10",
-      "variant": "media"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -11783,15 +12087,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 8,
       "label": "#8",
-      "variant": "media"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 10,
-      "label": "#10",
       "variant": "media"
     },
     {
@@ -12329,6 +12624,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 9,
+      "label": "Automatisation comptable : questions fréquentes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -12392,6 +12696,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 14,
+      "label": "Questions fréquentes sur l'API Claude",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -12424,6 +12737,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 15,
       "label": "Questions fréquentes sur Claude Design",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 11,
+      "label": "Questions fréquentes sur Claude Desktop",
       "background": "paper"
     },
     {
@@ -12631,6 +12953,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 20,
       "label": "Questions fréquentes sur Hermes Agent",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 12,
+      "label": "Questions fréquentes sur l'installation de Claude Code",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 15,
+      "label": "Installer n8n : questions fréquentes",
       "background": "paper"
     },
     {
@@ -12971,7 +13311,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 10,
+      "index": 12,
       "label": "Données et pilotage : vos questions",
       "background": "paper-2"
     },
@@ -13121,15 +13461,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 12,
-      "label": "Reporting automatisé : vos questions",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -13216,15 +13547,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 10,
       "label": "Automatisation IA : vos questions",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 12,
-      "label": "Tableau de bord de direction : vos questions",
       "background": "paper-2"
     },
     {
@@ -14236,6 +14558,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 10,
+      "label": "Vos pièces, vos flux, un ordre de marche.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -14299,6 +14630,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 15,
+      "label": "Savoir si l'API Claude vous sert avant de payer un jeton.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -14331,6 +14671,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 17,
       "label": "Savoir ce que Claude Design peut produire chez vous, et ce qu'il faut confier à un pro.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 12,
+      "label": "Savoir quoi installer, sur quels postes, avec quelles règles.",
       "background": "ink"
     },
     {
@@ -14538,6 +14887,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 22,
       "label": "Savoir si Hermes Agent a sa place chez vous, et à quelles conditions.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 13,
+      "label": "Installer Claude Code sur dix postes, avec les bons réglages.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 16,
+      "label": "Installer n8n est la partie facile. Le tenir sécurisé et à jour est le vrai travail.",
       "background": "ink"
     },
     {
@@ -14878,7 +15245,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 11,
+      "index": 13,
       "label": "Combien de jours par mois passez-vous à compiler des chiffres ?",
       "background": "ink"
     },
@@ -15028,15 +15395,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 13,
-      "label": "Quel rapport refaites-vous à chaque période sans l'avoir choisi ?",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -15123,15 +15481,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 11,
       "label": "Quarante-cinq minutes pour savoir quoi automatiser.",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 13,
-      "label": "Quelle décision attend un chiffre que vous n'avez pas ?",
       "background": "ink"
     },
     {
@@ -15540,15 +15889,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 0,
-      "label": "Reporting automatisé : le rapport est prêt, vous le relisez, il part",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -15617,15 +15957,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 0,
       "label": "Agence d'automatisation IA pour PME",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 0,
-      "label": "Un tableau de bord de direction qui tient sur un écran",
       "background": "paper"
     },
     {
@@ -16109,6 +16440,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 0,
+      "label": "Automatisation comptable en PME : quoi déléguer, et dans quel ordre",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -16172,6 +16512,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 0,
+      "label": "Claude API : clé, premier appel, prix et usage en PME",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -16204,6 +16553,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 0,
       "label": "Claude Design : usages en PME, limites et alternatives",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 0,
+      "label": "Claude Desktop : télécharger, installer, bien s'en servir",
       "background": "paper"
     },
     {
@@ -16411,6 +16769,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 0,
       "label": "Hermes Agent : l'agent IA open source qui apprend",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 0,
+      "label": "Comment installer Claude Code : macOS, Windows, Linux",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 0,
+      "label": "Installer n8n avec Docker : une commande, puis les réglages",
       "background": "paper"
     },
     {
@@ -17333,6 +17709,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 7,
+      "label": "Classez vos tâches avant d'en automatiser une",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -17365,6 +17750,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/chatgpt-dots",
       "index": 14,
       "label": "Écrivez ce que l'agent peut faire seul avant de lui confier une mission : recevez le modèle de charte IA en PDF",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 12,
+      "label": "#12",
       "background": "ink"
     },
     {
@@ -17880,29 +18274,11 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 5,
-      "label": "De la collecte à l'archive, en six étapes",
-      "background": "paper-3"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
       "index": 6,
       "label": "Un chantier de SEO local en six étapes",
-      "background": "paper-3"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 5,
-      "label": "De la décision à l'écran, en cinq étapes",
       "background": "paper-3"
     },
     {
@@ -18210,29 +18586,11 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 3,
-      "label": "Ce que coûte un reporting refait à chaque période.",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
       "index": 4,
       "label": "Pourquoi vos clients de proximité ne vous trouvent pas",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 3,
-      "label": "Comment un tableau de direction échoue.",
       "background": "ink"
     },
     {
@@ -18485,7 +18843,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 7,
+      "index": 9,
       "label": "Prix : un sprint de cadrage, puis sur devis",
       "background": "paper"
     },
@@ -18635,15 +18993,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 9,
-      "label": "Prix d'un reporting automatisé",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -18739,15 +19088,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 7,
       "label": "Quatre socles pour câbler votre système",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 9,
-      "label": "Prix d'un tableau de bord de direction",
       "background": "paper"
     },
     {
@@ -19091,6 +19431,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 4,
+      "label": "Obtenir une clé et faire un premier appel, en cinq étapes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -19124,6 +19473,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 13,
       "label": "Comment Waimia s'y prend",
       "background": "paper-3"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 5,
+      "label": "Installer Claude Desktop sur Mac ou Windows en quatre étapes",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -19885,15 +20243,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 1,
-      "label": "En bref",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -19978,15 +20327,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/systemes-operationnels-ia.json",
       "slug": "systemes-operationnels-ia",
       "route": "/services/systemes-operationnels-ia",
-      "index": 1,
-      "label": "En bref",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
       "index": 1,
       "label": "En bref",
       "background": "paper"
@@ -20542,6 +20882,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/automatisation-comptable.json",
+      "slug": "automatisation-comptable",
+      "route": "/ressources/guides/automatisation-comptable",
+      "index": 8,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/automatisation-factures-fournisseurs-pme.json",
       "slug": "automatisation-factures-fournisseurs-pme",
       "route": "/ressources/guides/automatisation-factures-fournisseurs-pme",
@@ -20605,6 +20954,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 13,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -20636,6 +20994,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-design",
       "route": "/ressources/guides/claude-design",
       "index": 14,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 10,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -20853,6 +21220,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 19,
       "label": "Services et repères",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-claude-code.json",
+      "slug": "installer-claude-code",
+      "route": "/ressources/guides/installer-claude-code",
+      "index": 11,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 14,
+      "label": "Pour aller plus loin",
       "background": "paper-2"
     },
     {
@@ -21582,6 +21967,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/claude-api.json",
+      "slug": "claude-api",
+      "route": "/ressources/guides/claude-api",
+      "index": 10,
+      "label": "Appeler l'API soi-même, ou passer par un intégrateur ?",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-mods.json",
       "slug": "claude-code-mods",
       "route": "/ressources/guides/claude-code-mods",
@@ -21605,6 +21999,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-design",
       "index": 12,
       "label": "Claude Design suffit, ou il faut un professionnel ?",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-desktop.json",
+      "slug": "claude-desktop",
+      "route": "/ressources/guides/claude-desktop",
+      "index": 8,
+      "label": "Installer l'application, ou rester sur le navigateur",
       "background": "paper-2"
     },
     {
@@ -21723,6 +22126,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 13,
       "label": "Hermes Agent en PME : à confier, à ne pas confier",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/installer-n8n.json",
+      "slug": "installer-n8n",
+      "route": "/ressources/guides/installer-n8n",
+      "index": 12,
+      "label": "Installer n8n soi-même ou prendre n8n Cloud",
+      "background": "paper-2"
     },
     {
       "collection": "guides",

@@ -469,9 +469,7 @@ const SOLUTIONS: MegaMenuSection = {
                 {
                   label: { fr: 'Déclinaisons', en: 'Editions' },
                   links: [
-                    { label: { fr: 'Tableau de bord de direction', en: 'Management dashboard' }, href: '/services/tableau-de-bord-direction' },
                     { label: { fr: 'Centralisation des données', en: 'Data centralisation' }, href: '/services/centralisation-donnees' },
-                    { label: { fr: 'Reporting automatisé', en: 'Automated reporting' }, href: '/services/reporting-automatise' },
                   ],
                 },
               ],

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · Claude dessine · héros « IA pour PowerPoint en entreprise » : le raccord du
+       papier peint. Un pan de mur seul sur une plaine claire, tapissé de lés à losanges ;
+       sur son escabeau, un tapissier pose le dernier lé et le motif tombe exactement dans
+       celui des autres. Chaque nouvelle diapositive garde la charte. Aucun texte.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <!-- Tapissier debout de profil, tourné vers la gauche, bras levé avec sa brosse ; pieds à y=0. -->
+    <g id="hanger" fill="{{detail}}">
+      <rect x="-10" y="-46" width="9" height="44"/>
+      <rect x="1" y="-46" width="9" height="44"/>
+      <rect x="-14" y="-3" width="13" height="3" rx="1.5"/>
+      <rect x="-3" y="-3" width="13" height="3" rx="1.5"/>
+      <path d="M-12 -82 Q0 -86 12 -82 L13 -44 L-13 -44 Z"/>
+      <rect x="-3" y="-86" width="6" height="6"/>
+      <circle cx="0" cy="-93" r="8"/>
+      <path d="M-8 -96 Q0 -104 8 -96 L8 -93 Q0 -98 -8 -93 Z"/>
+      <path d="M-6 -78 L-34 -102" stroke="{{detail}}" stroke-width="6" stroke-linecap="round"/>
+      <path d="M6 -78 L10 -52" stroke="{{detail}}" stroke-width="5.5" stroke-linecap="round"/>
+      <rect x="-45" y="-116" width="9" height="24" rx="2"/>
+    </g>
+  </defs>
+
+  <!-- Fond papier, beaucoup d'air -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <!-- Sol local -->
+  <ellipse cx="800" cy="480" rx="380" ry="26" fill="{{ground}}"/>
+
+  <!-- Le pan de mur, nu -->
+  <rect x="552" y="140" width="456" height="338" fill="{{shape}}"/>
+  <rect x="546" y="132" width="468" height="10" fill="{{mid}}"/>
+
+  <!-- Quatre lés déjà posés -->
+    <rect x="560" y="150" width="88" height="320" fill="{{subject}}"/>
+    <g fill="{{light}}"><path d="M571 147 L580 160 L571 173 L562 160 Z"/><path d="M615 147 L624 160 L615 173 L606 160 Z"/><path d="M593 187 L602 200 L593 213 L584 200 Z"/><path d="M637 187 L646 200 L637 213 L628 200 Z"/><path d="M571 227 L580 240 L571 253 L562 240 Z"/><path d="M615 227 L624 240 L615 253 L606 240 Z"/><path d="M593 267 L602 280 L593 293 L584 280 Z"/><path d="M637 267 L646 280 L637 293 L628 280 Z"/><path d="M571 307 L580 320 L571 333 L562 320 Z"/><path d="M615 307 L624 320 L615 333 L606 320 Z"/><path d="M593 347 L602 360 L593 373 L584 360 Z"/><path d="M637 347 L646 360 L637 373 L628 360 Z"/><path d="M571 387 L580 400 L571 413 L562 400 Z"/><path d="M615 387 L624 400 L615 413 L606 400 Z"/><path d="M593 427 L602 440 L593 453 L584 440 Z"/><path d="M637 427 L646 440 L637 453 L628 440 Z"/></g>
+    <rect x="646.5" y="150" width="3" height="320" fill="{{pale}}"/>
+    <rect x="648" y="150" width="88" height="320" fill="{{subject}}"/>
+    <g fill="{{light}}"><path d="M659 147 L668 160 L659 173 L650 160 Z"/><path d="M703 147 L712 160 L703 173 L694 160 Z"/><path d="M681 187 L690 200 L681 213 L672 200 Z"/><path d="M725 187 L734 200 L725 213 L716 200 Z"/><path d="M659 227 L668 240 L659 253 L650 240 Z"/><path d="M703 227 L712 240 L703 253 L694 240 Z"/><path d="M681 267 L690 280 L681 293 L672 280 Z"/><path d="M725 267 L734 280 L725 293 L716 280 Z"/><path d="M659 307 L668 320 L659 333 L650 320 Z"/><path d="M703 307 L712 320 L703 333 L694 320 Z"/><path d="M681 347 L690 360 L681 373 L672 360 Z"/><path d="M725 347 L734 360 L725 373 L716 360 Z"/><path d="M659 387 L668 400 L659 413 L650 400 Z"/><path d="M703 387 L712 400 L703 413 L694 400 Z"/><path d="M681 427 L690 440 L681 453 L672 440 Z"/><path d="M725 427 L734 440 L725 453 L716 440 Z"/></g>
+    <rect x="734.5" y="150" width="3" height="320" fill="{{pale}}"/>
+    <rect x="736" y="150" width="88" height="320" fill="{{subject}}"/>
+    <g fill="{{light}}"><path d="M747 147 L756 160 L747 173 L738 160 Z"/><path d="M791 147 L800 160 L791 173 L782 160 Z"/><path d="M769 187 L778 200 L769 213 L760 200 Z"/><path d="M813 187 L822 200 L813 213 L804 200 Z"/><path d="M747 227 L756 240 L747 253 L738 240 Z"/><path d="M791 227 L800 240 L791 253 L782 240 Z"/><path d="M769 267 L778 280 L769 293 L760 280 Z"/><path d="M813 267 L822 280 L813 293 L804 280 Z"/><path d="M747 307 L756 320 L747 333 L738 320 Z"/><path d="M791 307 L800 320 L791 333 L782 320 Z"/><path d="M769 347 L778 360 L769 373 L760 360 Z"/><path d="M813 347 L822 360 L813 373 L804 360 Z"/><path d="M747 387 L756 400 L747 413 L738 400 Z"/><path d="M791 387 L800 400 L791 413 L782 400 Z"/><path d="M769 427 L778 440 L769 453 L760 440 Z"/><path d="M813 427 L822 440 L813 453 L804 440 Z"/></g>
+    <rect x="822.5" y="150" width="3" height="320" fill="{{pale}}"/>
+    <rect x="824" y="150" width="88" height="320" fill="{{subject}}"/>
+    <g fill="{{light}}"><path d="M835 147 L844 160 L835 173 L826 160 Z"/><path d="M879 147 L888 160 L879 173 L870 160 Z"/><path d="M857 187 L866 200 L857 213 L848 200 Z"/><path d="M901 187 L910 200 L901 213 L892 200 Z"/><path d="M835 227 L844 240 L835 253 L826 240 Z"/><path d="M879 227 L888 240 L879 253 L870 240 Z"/><path d="M857 267 L866 280 L857 293 L848 280 Z"/><path d="M901 267 L910 280 L901 293 L892 280 Z"/><path d="M835 307 L844 320 L835 333 L826 320 Z"/><path d="M879 307 L888 320 L879 333 L870 320 Z"/><path d="M857 347 L866 360 L857 373 L848 360 Z"/><path d="M901 347 L910 360 L901 373 L892 360 Z"/><path d="M835 387 L844 400 L835 413 L826 400 Z"/><path d="M879 387 L888 400 L879 413 L870 400 Z"/><path d="M857 427 L866 440 L857 453 L848 440 Z"/><path d="M901 427 L910 440 L901 453 L892 440 Z"/></g>
+    <rect x="910.5" y="150" width="3" height="320" fill="{{pale}}"/>
+
+  <!-- Le dernier lé, posé par le haut ; le bas reste roulé -->
+  <rect x="912" y="150" width="88" height="230" fill="{{subject}}"/><g fill="{{light}}"><path d="M923 147 L932 160 L923 173 L914 160 Z"/><path d="M967 147 L976 160 L967 173 L958 160 Z"/><path d="M945 187 L954 200 L945 213 L936 200 Z"/><path d="M989 187 L998 200 L989 213 L980 200 Z"/><path d="M923 227 L932 240 L923 253 L914 240 Z"/><path d="M967 227 L976 240 L967 253 L958 240 Z"/><path d="M945 267 L954 280 L945 293 L936 280 Z"/><path d="M989 267 L998 280 L989 293 L980 280 Z"/><path d="M923 307 L932 320 L923 333 L914 320 Z"/><path d="M967 307 L976 320 L967 333 L958 320 Z"/><path d="M945 347 L954 360 L945 373 L936 360 Z"/><path d="M989 347 L998 360 L989 373 L980 360 Z"/></g>
+  <rect x="906" y="376" width="100" height="20" rx="9" fill="{{subject}}"/>
+  <rect x="910" y="384" width="92" height="3" fill="{{light}}"/>
+
+  <!-- Escabeau -->
+  <g stroke="{{mid}}" stroke-width="6" stroke-linecap="round">
+    <path d="M1020 478 L1052 280"/>
+    <path d="M1092 478 L1062 280"/>
+    <path d="M1027 436 L1086 436"/>
+    <path d="M1034 396 L1080 396"/>
+    <path d="M1040 356 L1074 356"/>
+  </g>
+  <rect x="1040" y="274" width="30" height="9" fill="{{mid}}"/>
+
+  <!-- Le tapissier lisse le haut du lé -->
+  <use href="#hanger" transform="translate(1056 356) scale(1.3)"/>
+</svg>

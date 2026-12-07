@@ -461,7 +461,8 @@ a:not([class]):hover,
   border-radius: var(--radius-sm);
   padding: 0.1em 0.35em;
 }
-.prose pre {
+/* Blocs de code des guides (`editorial-prose`) : même cadre que `.prose`, défilement horizontal plutôt qu'un débordement de page. */
+:is(.prose, .editorial-prose__col) pre {
   margin: 0 0 var(--space-4);
   padding: var(--space-4);
   background: var(--paper-3);
@@ -469,7 +470,7 @@ a:not([class]):hover,
   border-radius: var(--radius-sm);
   overflow-x: auto;
 }
-.prose pre code {
+:is(.prose, .editorial-prose__col) pre code {
   background: transparent;
   border: 0;
   padding: 0;

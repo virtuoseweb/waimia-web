@@ -58,11 +58,11 @@ test("page service : citable sans JavaScript", async ({ browser }) => {
   const res = await page.goto(SERVICE);
   expect(res?.status()).toBe(200);
 
-  // Un seul h1, canonical sans slash final, hreflang limité à fr-FR + x-default.
+  // Un seul h1, canonical sans slash final, aucun hreflang (site monolingue FR, D27).
   expect(await page.locator("h1").count()).toBe(1);
   expect(await page.locator('link[rel="canonical"]').getAttribute("href")).toBe(`https://waimia.com${SERVICE}`);
   const hreflangs = await page.locator('link[rel="alternate"][hreflang]').evaluateAll((els) => els.map((e) => e.getAttribute("hreflang")));
-  expect(hreflangs.sort()).toEqual(["fr-FR", "x-default"]);
+  expect(hreflangs).toEqual([]);
   expect(await page.locator('meta[name="twitter:site"]').count()).toBe(0);
 
   // Auteur et date de mise à jour en HTML statique.

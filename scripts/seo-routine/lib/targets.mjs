@@ -22,13 +22,25 @@ function contentBasenames(dir, out = new Set()) {
 }
 
 let CONTENT = null;
+let REDIRECTS = null;
+
+/** Redirections 301 de src/data/depublished.ts (REDIRECTED_PATHS) : chemin source → cible. */
+function redirectedPaths() {
+  const src = readFileSync(join(ROOT, 'src', 'data', 'depublished.ts'), 'utf8');
+  const block = src.match(/export const REDIRECTED_PATHS[^=]*=\s*\{([\s\S]*?)\n\};/)?.[1] ?? '';
+  return new Map([...block.matchAll(/^\s*'([^']+)':\s*'([^']+)'/gm)].map((m) => [m[1], m[2]]));
+}
 
 /**
  * Une cible existe si une route statique src/pages lui correspond, ou un contenu JSON du même
  * nom que son dernier segment (index.json pour un hub de collection). Heuristique : elle ne
- * vérifie pas que le contenu est rangé dans la collection du préfixe.
+ * vérifie pas que le contenu est rangé dans la collection du préfixe. Une page redirigée en 301
+ * (src/data/depublished.ts) existe si sa cible existe : l'URL répond toujours.
  */
 export function targetExists(target) {
+  REDIRECTS ??= redirectedPaths();
+  const dest = REDIRECTS.get(target);
+  if (dest && dest !== target) return targetExists(dest);
   CONTENT ??= contentBasenames(join(ROOT, 'src', 'content'));
   const rel = target.replace(/^\//, '');
   const pages = join(ROOT, 'src', 'pages');
