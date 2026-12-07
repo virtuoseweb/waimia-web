@@ -1,0 +1,46 @@
+---
+export const prerender = true;
+
+// Page SSG · /ressources/exemples-landing-pages · six pages réelles de clients (captures du 7 décembre
+// 2026) jugées sur cinq points. Route explicite (pas de collection), sur le patron de
+// /ressources/templates-n8n : sections CATALOGUÉES uniquement (hero-split-media, author-byline,
+// direct-answer, editorial-prose, site-showcase, editorial-table-block, faq-accordion, footer-cta-band)
+// rendues par SectionsRenderer. Le contenu vit dans src/data/exemples-landing-pages.ts ; les captures
+// WebP dans public/images/ressources/exemples-landing-pages/. Requête cible : « landing page exemple ».
+// Accords clients : Q32 (docs/state/25-reponses-simon-2026-12-07.md). Pas de JSON-LD ajouté hors Article :
+// BreadcrumbList vient de <MastheadBar>, FAQPage de la section `faq-accordion`.
+
+import Base from '../../layouts/Base.astro';
+import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
+import MastheadBar from '../../components/sections/MastheadBar.astro';
+import { buildArticle } from '../../lib/seo/schema-builder';
+import { SITE } from '../../site.config';
+import {
+  exemplesSections,
+  EXEMPLES_SEO_TITLE,
+  EXEMPLES_DESCRIPTION,
+  SOURCES_EXEMPLES,
+} from '../../data/exemples-landing-pages';
+
+const articleLd = buildArticle({
+  headline: EXEMPLES_SEO_TITLE,
+  description: EXEMPLES_DESCRIPTION,
+  datePublished: '2026-12-07',
+  dateModified: '2026-12-07',
+  mainEntityOfPage: `${SITE.url}/ressources/exemples-landing-pages`,
+  articleSection: 'Site web',
+  citation: SOURCES_EXEMPLES.map((s) => s.url),
+});
+---
+
+<Base title={EXEMPLES_SEO_TITLE} description={EXEMPLES_DESCRIPTION} jsonLd={[articleLd]}>
+  <MastheadBar
+    lang="fr"
+    items={[
+      { label: 'Accueil', href: '/' },
+      { label: 'Ressources', href: '/ressources' },
+      { label: 'Exemples de landing pages' },
+    ]}
+  />
+  <SectionsRenderer sections={exemplesSections} lang="fr" />
+</Base>

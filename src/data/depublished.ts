@@ -112,6 +112,12 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/blog/ia-artisan-batiment': '/secteurs/batiment',
   '/blog/ia-e-commercant': '/secteurs/e-commerce',
   '/blog/chatgpt-shopping-e-commerce': '/secteurs/e-commerce',
+  // Fusion C13 du pack SEO (7 décembre 2026) : la page secteur « industrie » devient
+  // /secteurs/industrie-logistique (IA et automatisation, flux logistiques compris) et absorbe les billets
+  // « IA en PME industrielle » et « Claude for Manufacturing » ; fichiers de billets conservés, liens repointés.
+  '/secteurs/industrie': '/secteurs/industrie-logistique',
+  '/blog/ia-pme-industrielle': '/secteurs/industrie-logistique',
+  '/blog/claude-for-manufacturing-pme': '/secteurs/industrie-logistique',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */
