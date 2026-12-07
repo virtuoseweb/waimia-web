@@ -4723,7 +4723,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/batiment",
-    "title": "IA pour artisans et TPE du bâtiment : devis, relances, tri des demandes",
+    "title": "IA pour artisans du bâtiment et du BTP : devis, relances, tri des demandes",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/batiment.json",
