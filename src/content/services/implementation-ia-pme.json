@@ -1,0 +1,504 @@
+{
+  "$schema": "../../schemas/generated/services.page.schema.json",
+  "title_fr": "Implémentation IA en PME : parcours, modules et prix · Waimia",
+  "seoTitle_fr": "Implémentation IA en PME : parcours, modules, prix",
+  "description_fr": "Implémentation IA en PME : audit gratuit, sprint de cadrage {{prix.sprint}} € HT déduit du projet signé sous 30 jours, puis {{prix.horaire}} € HT de l'heure.",
+  "title_en": "AI implementation for SMEs: path, modules and pricing · Waimia",
+  "seoTitle_en": "AI implementation for SMEs: path, modules, pricing",
+  "description_en": "AI implementation for SMBs: free audit, scoping sprint €{{prix.sprint.en}} excl. VAT deducted from the project if you sign within 30 days, then €{{prix.horaire}} an hour.",
+  "slug": "implementation-ia-pme",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "category": "conseil",
+  "tags": [
+    "implementation-ia",
+    "implementation-ia-pme",
+    "parcours-ia",
+    "audit-ia",
+    "cadrage-ia",
+    "maintenance-ia"
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Implémentation de l'IA en PME : audit, cadrage, réalisation et maintenance",
+    "priceRange": "dès {{prix.sprint}} €",
+    "priceMin": 999
+  },
+  "faq_fr": [
+    {
+      "q": "Combien coûte une implémentation IA en PME ?",
+      "a": "Il n'y a pas de prix par module. L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution."
+    },
+    {
+      "q": "Pourquoi n'y a-t-il pas de prix par module ?",
+      "a": "Parce que le même module demande peu de temps sur un flux propre et beaucoup sur des données dispersées. Un prix par brique donnerait un total avant d'avoir regardé votre process. Nous fixons d'abord le périmètre, le délai et le temps estimé, puis la réalisation se chiffre sur ce temps."
+    },
+    {
+      "q": "Quelles sont les étapes d'une implémentation IA ?",
+      "a": "Quatre : l'audit gratuit de 45 minutes, le sprint de cadrage de 10 heures, la réalisation sur devis, puis le suivi et la formation. Chaque étape se décide séparément : vous pouvez vous arrêter après l'audit ou après le cadrage."
+    },
+    {
+      "q": "Combien de temps dure une implémentation IA ?",
+      "a": "Le délai dépend du périmètre et se fixe au sprint de cadrage, avant que vous signiez. Nous ne donnons pas de délai type : sans périmètre écrit, ce serait une promesse sans appui."
+    },
+    {
+      "q": "Le sprint de cadrage est-il déduit du projet ?",
+      "a": "Oui, si vous signez le projet sous 30 jours : les {{prix.sprint}} € HT du sprint sont alors déduits du total. Passé ce délai, ils ne le sont pas."
+    },
+    {
+      "q": "Qui garde le code et les données ?",
+      "a": "Vous. Le code et les workflows sont livrés chez vous, avec le dépôt et l'hébergement à votre nom. Un autre prestataire peut reprendre le travail sans nous."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "How much does AI implementation cost for an SME?",
+      "a": "There is no price per module. The 45-minute audit is free. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. The build is then quoted at €{{prix.horaire}} excl. VAT per hour, on a time estimate made with you and approved before work starts."
+    },
+    {
+      "q": "Why is there no price per module?",
+      "a": "Because the same module can take little time on a clean flow and a lot on scattered data. A price per building block would give a total before anyone has looked at your process. We first fix scope, timeline and estimated time, then the build is quoted on that time."
+    },
+    {
+      "q": "What are the steps of an AI implementation?",
+      "a": "Four: the free 45-minute audit, the 10-hour scoping sprint, the build on quote, then follow-up and training. Each step is decided separately: you can stop after the audit or after the scoping."
+    },
+    {
+      "q": "How long does an AI implementation take?",
+      "a": "The timeline depends on the scope and is set at the scoping sprint, before you sign. We do not quote a typical timeline: without a written scope, it would be a promise with nothing behind it."
+    },
+    {
+      "q": "Is the scoping sprint deducted from the project?",
+      "a": "Yes, if you sign the project within 30 days: the €{{prix.sprint.en}} excl. VAT of the sprint is then deducted from the total. After that, it is not."
+    },
+    {
+      "q": "Who keeps the code and the data?",
+      "a": "You do. Code and workflows are delivered to you, with the repository and hosting in your name. Another provider can take over without us."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/checklist-90-jours-claude-sentier-paper.webp",
+        "alt_fr": "Illustration : un sentier en lacets monte une colline, une borne par étape, un drapeau au sommet",
+        "alt_en": "Illustration: a switchback path climbs a hill, one marker per step, a flag at the top",
+        "side": "right"
+      },
+      "kicker_fr": "§ Implémentation IA",
+      "kicker_en": "§ AI implementation",
+      "h1_fr": "Implémentation IA en <i class=\"acc\">PME</i> : le parcours, les modules, le prix",
+      "h1_en": "AI implementation for <i class=\"acc\">SMEs</i>: the path, the modules, the price",
+      "lede_fr": "Nous implémentons l'IA dans les PME et ETI de 10 à 250 personnes, de l'audit à la maintenance : un parcours en quatre étapes, des modules que vous combinez et deux prix, le sprint de cadrage à {{prix.sprint}} € HT puis {{prix.horaire}} € HT de l'heure.",
+      "lede_en": "We implement AI in SMBs and mid-size companies of 10 to 250 people, from audit to maintenance: a four-step path, modules you combine and two prices, the scoping sprint at €{{prix.sprint.en}} excl. VAT then €{{prix.horaire}} excl. VAT per hour.",
+      "badges": [
+        {
+          "label_fr": "Un parcours en 4 étapes",
+          "label_en": "A four-step path"
+        },
+        {
+          "label_fr": "Modules combinables",
+          "label_en": "Combinable modules"
+        },
+        {
+          "label_fr": "Pas de prix par module",
+          "label_en": "No price per module"
+        },
+        {
+          "label_fr": "Code et workflows chez vous",
+          "label_en": "Code and workflows with you"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir les prix",
+        "label_en": "See the prices",
+        "href": "#prix",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ In short",
+      "metrics": [
+        {
+          "value": "{{prix.sprint}} € HT",
+          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours, puis {{prix.horaire}} € HT de l'heure",
+          "label_en": "10-hour scoping sprint, deducted from the project if you sign within 30 days, then €{{prix.horaire}} per hour excl. VAT",
+          "emphasis": true
+        },
+        {
+          "value": "Gratuit",
+          "label_fr": "l'audit de 45 minutes, en visio",
+          "label_en": "the 45-minute audit, by video call",
+          "emphasis": false
+        },
+        {
+          "value": "Aucun prix par module",
+          "label_fr": "le prix suit le temps de projet, pas la brique choisie",
+          "label_en": "the price follows project time, not the module chosen",
+          "emphasis": false
+        },
+        {
+          "value": "Fixé au cadrage",
+          "label_fr": "le délai de la réalisation, écrit avant votre signature",
+          "label_en": "the timeline for the build, written down before you sign",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "definition-extract",
+      "background": "paper",
+      "kicker_fr": "§ Définition",
+      "kicker_en": "§ Definition",
+      "statement_fr": "<i class=\"acc\">Implémenter l'IA</i> dans une PME, c'est la mettre au travail sur un process précis : branchée à vos outils et à vos données, avec un humain qui valide et un journal de ce qu'elle fait. Cela passe par quatre étapes : un audit, un cadrage, une réalisation, puis le suivi.",
+      "statement_en": "To <i class=\"acc\">implement AI</i> in an SMB is to put it to work on a precise process: connected to your tools and data, with a human who approves and a log of what it does. It takes four steps: an audit, a scoping, a build, then follow-up.",
+      "pills": [
+        {
+          "label_fr": "Audit",
+          "label_en": "Audit"
+        },
+        {
+          "label_fr": "Cadrage",
+          "label_en": "Scoping"
+        },
+        {
+          "label_fr": "Réalisation",
+          "label_en": "Build"
+        },
+        {
+          "label_fr": "Suivi",
+          "label_en": "Follow-up"
+        }
+      ],
+      "specs": [
+        {
+          "label_fr": "Branchée à vos outils",
+          "label_en": "Connected to your tools"
+        },
+        {
+          "label_fr": "Validation humaine",
+          "label_en": "Human approval"
+        },
+        {
+          "label_fr": "Journal des actions",
+          "label_en": "Action log"
+        },
+        {
+          "label_fr": "Code et données chez vous",
+          "label_en": "Code and data with you"
+        }
+      ]
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "question_fr": "Combien coûte une implémentation IA en PME ?",
+      "question_en": "How much does AI implementation cost for an SME?",
+      "term_fr": "Implémentation IA",
+      "term_en": "AI implementation",
+      "answer_fr": "Il n'y a pas de prix par module. L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution.",
+      "answer_en": "There is no price per module. The 45-minute audit is free. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. The build is then quoted at €{{prix.horaire}} excl. VAT per hour, on a time estimate made with you and approved before work starts."
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Le parcours",
+      "kicker_en": "§ The path",
+      "h2_fr": "Une implémentation IA en quatre étapes",
+      "h2_en": "An AI implementation in four steps",
+      "intro_fr": "Chaque étape se décide séparément : vous pouvez vous arrêter après l'audit ou après le cadrage.",
+      "intro_en": "Each step is decided separately: you can stop after the audit or after the scoping.",
+      "steps": [
+        {
+          "title_fr": "Audit gratuit",
+          "title_en": "Free audit",
+          "meta_fr": "45 minutes",
+          "meta_en": "45 minutes",
+          "body_fr": "Nous passons vos process en revue, tâche par tâche. Vous repartez avec une cartographie écrite, un ou deux chantiers classés et un avis net : faire, attendre ou ne pas faire.",
+          "body_en": "We go through your processes task by task. You leave with a written task map, one or two ranked projects and a clear opinion: do it, wait, or don't."
+        },
+        {
+          "title_fr": "Sprint de cadrage",
+          "title_en": "Scoping sprint",
+          "meta_fr": "10 h · prix fixe",
+          "meta_en": "10 h · fixed price",
+          "body_fr": "Dix heures pour fixer le premier chantier : périmètre, données, outils à brancher, risques, et le temps estimé de la réalisation. Les {{prix.sprint}} € HT du sprint sont déduits du projet si vous signez sous 30 jours.",
+          "body_en": "Ten hours to fix the first project: scope, data, tools to connect, risks, and the estimated build time. The €{{prix.sprint.en}} excl. VAT of the sprint is deducted from the project if you sign within 30 days."
+        },
+        {
+          "title_fr": "Réalisation",
+          "title_en": "Build",
+          "meta_fr": "Sur devis, à l'heure",
+          "meta_en": "On quote, hourly",
+          "body_fr": "Le premier chantier est construit et mis en production, branché à vos outils. Chaque lot est estimé en heures et validé avant d'être construit. Le délai est celui écrit au sprint.",
+          "body_en": "The first project is built and put into production, connected to your tools. Each batch is estimated in hours and approved before it is built. The timeline is the one written at the sprint."
+        },
+        {
+          "title_fr": "Suivi et formation",
+          "title_en": "Follow-up and training",
+          "meta_fr": "Sans engagement de durée",
+          "meta_en": "No minimum term",
+          "body_fr": "Maintenance mensuelle des workflows, agents et applications livrés ; formation de l'équipe sur devis. Vous arrêtez quand vous voulez.",
+          "body_en": "Monthly maintenance of the delivered workflows, agents and applications; team training on quote. You stop whenever you want."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"modules\">Les modules, à combiner selon le chantier</h2>\n<p>Un module est une brique que vous retenez à l'audit ou au cadrage. Aucun n'a de prix propre : le prix suit le temps de projet, estimé avec vous.</p>\n<table>\n<thead><tr><th>Module</th><th>Ce qu'il fait</th><th>Pour en savoir plus</th></tr></thead>\n<tbody>\n<tr><td>Automatisations</td><td>Workflows n8n ou Make, IA là où une règle ne suffit pas, journal et alertes</td><td><a href=\"/services/automatisations\">Automatisation des processus métier</a></td></tr>\n<tr><td>Agents IA</td><td>Un agent par mission, supervisé, branché à vos outils</td><td><a href=\"/services/agents-ia\">Agents IA pour entreprise</a></td></tr>\n<tr><td>Applications métier</td><td>Un logiciel développé pour un seul process, code source remis</td><td><a href=\"/services/applications-internes\">Application métier sur mesure</a></td></tr>\n<tr><td>Claude en entreprise</td><td>Choix de l'offre, intégration connectée à vos outils, règles d'usage, référent formé</td><td><a href=\"/services/integration-claude\">Intégration de Claude</a></td></tr>\n<tr><td>Base de connaissance</td><td>Un assistant qui répond depuis vos documents, avec des réponses sourcées et vos droits d'accès respectés</td><td><a href=\"/services/base-de-connaissance-ia\">Base de connaissance IA</a></td></tr>\n<tr><td>Données et reporting</td><td>Vos sources réunies, des indicateurs définis une fois</td><td><a href=\"/services/donnees-reporting\">Données et pilotage d'activité</a></td></tr>\n<tr><td>Formation</td><td>Montée en compétence de l'équipe, sur devis</td><td><a href=\"/formations\">Formations IA</a></td></tr>\n</tbody>\n</table>\n",
+      "html_en": "<h2 id=\"modules\">The modules, combined to suit the project</h2>\n<p>A module is a building block you choose at the audit or the scoping. None has a price of its own: the price follows the project time, estimated with you.</p>\n<table>\n<thead><tr><th>Module</th><th>What it does</th><th>Learn more</th></tr></thead>\n<tbody>\n<tr><td>Automations</td><td>n8n or Make workflows, AI where a rule is not enough, log and alerts</td><td><a href=\"/services/automatisations\">Business process automation</a></td></tr>\n<tr><td>AI agents</td><td>One agent per mission, supervised, connected to your tools</td><td><a href=\"/services/agents-ia\">AI agents for business</a></td></tr>\n<tr><td>Business applications</td><td>Software built for a single process, source code handed over</td><td><a href=\"/services/applications-internes\">Custom business application</a></td></tr>\n<tr><td>Claude at work</td><td>Plan choice, integration with your tools, usage rules, a trained lead</td><td><a href=\"/services/integration-claude\">Claude integration</a></td></tr>\n<tr><td>Knowledge base</td><td>An assistant that answers from your documents, with sourced answers and your access rights respected</td><td><a href=\"/services/base-de-connaissance-ia\">AI knowledge base</a></td></tr>\n<tr><td>Data and reporting</td><td>Your sources brought together, indicators defined once</td><td><a href=\"/services/donnees-reporting\">Data and business steering</a></td></tr>\n<tr><td>Training</td><td>Team skill-up, on quote</td><td><a href=\"/formations\">AI training</a></td></tr>\n</tbody>\n</table>\n"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"pas-de-prix-par-module\">Pourquoi il n'y a pas de prix par module</h2>\n<p>Un prix par module donnerait un total avant d'avoir regardé votre process, et ce total serait faux : le même module peut demander peu de temps sur un flux propre et beaucoup sur des données dispersées. Nous faisons l'inverse. Le sprint de cadrage fixe le périmètre, le délai et le temps estimé ; la réalisation se chiffre sur ce temps, à {{prix.horaire}} € HT de l'heure, et vous validez avant que nous commencions.</p>\n<p>Le mode de calcul est celui du temps de projet réalisé avec l'IA : nos agents orchestrent le développement, et vous payez le temps du projet.</p>\n<p>Les postes de coût d'un projet IA (modèle, orchestration, intégration, maintenance, supervision) sont détaillés dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme\">combien coûte un projet IA en PME</a>. Pour un logiciel, les fourchettes publiées par les prestataires sont dans <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">combien coûte un logiciel métier sur mesure en 2026</a>. Pour choisir la forme d'accompagnement (audit, sprint, formation ou régie), lisez le guide <a href=\"/ressources/guides/accompagnement-ia-pme\">accompagnement IA en PME</a>. La maintenance après livraison est présentée sur la <a href=\"/tarifs#paliers-maintenance\">page des tarifs</a>.</p>\n",
+      "html_en": "<h2 id=\"no-price-per-module\">Why there is no price per module</h2>\n<p>A price per module would give a total before anyone has looked at your process, and that total would be wrong: the same module can take little time on a clean flow and a lot on scattered data. We do the opposite. The scoping sprint fixes scope, timeline and estimated time; the build is quoted on that time, at €{{prix.horaire}} excl. VAT per hour, and you approve before we start.</p>\n<p>The calculation method is project time carried out with AI: our agents orchestrate the development, and you pay for the project time.</p>\n<p>The cost items of an AI project (model, orchestration, integration, maintenance, supervision) are detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme\">how much does an AI project cost an SMB</a>. For software, the ranges providers publish are in <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">how much does custom business software cost in 2026</a>. To choose the form of support (audit, sprint, training or time and materials), read the guide <a href=\"/ressources/guides/accompagnement-ia-pme\">AI support for SMBs</a>. Maintenance after delivery is presented on the <a href=\"/tarifs#paliers-maintenance\">pricing page</a>.</p>\n"
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "anchor": "prix",
+      "kicker_fr": "§ Les prix",
+      "kicker_en": "§ The prices",
+      "h2_fr": "Combien coûte une implémentation IA",
+      "h2_en": "How much does an AI implementation cost",
+      "lede_fr": "Un parcours, deux prix. L'audit est gratuit et le sprint de cadrage est à prix fixe. La réalisation se chiffre sur devis : le prix suit le temps de projet, estimé avec vous et validé avant que nous commencions, et le délai se fixe au sprint.",
+      "lede_en": "One path, two prices. The audit is free and the scoping sprint is fixed-price. The build is quoted: the price follows the project time, estimated with you and approved before we start, and the timeline is set at the sprint.",
+      "tiers": [
+        {
+          "name_fr": "Audit IA",
+          "name_en": "AI audit",
+          "price": "Gratuit",
+          "period_fr": "45 min · visio",
+          "period_en": "45 min · video call",
+          "features_fr": [
+            "45 minutes en visio, gratuit et sans engagement",
+            "Vos process passés en revue, tâche par tâche",
+            "Une cartographie écrite et un ou deux chantiers classés",
+            "Un avis net : faire, attendre ou ne pas faire"
+          ],
+          "features_en": [
+            "45 minutes by video call, free and with no commitment",
+            "Your processes reviewed task by task",
+            "A written task map and one or two ranked projects",
+            "A clear opinion: do it, wait, or don't"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT · prix fixe",
+          "period_en": "10 h · ex VAT · fixed price",
+          "features_fr": [
+            "Le premier chantier fixé : périmètre, données, outils à brancher, risques",
+            "Délai de la réalisation écrit avant que vous signiez",
+            "Un premier livrable utilisable",
+            "Déduit du projet si vous signez sous 30 jours"
+          ],
+          "features_en": [
+            "The first project fixed: scope, data, tools to connect, risks",
+            "Timeline for the build written down before you sign",
+            "A first usable deliverable",
+            "Deducted from the project if you sign within 30 days"
+          ],
+          "cta": {
+            "label_fr": "Lancer un sprint de cadrage →",
+            "label_en": "Start a scoping sprint →",
+            "href": "/contact?offer=sprint-cadrage",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Réalisation sur devis",
+          "name_en": "Build on quote",
+          "price": "{{prix.horaire}} €",
+          "period_fr": "de l'heure · HT · sur devis",
+          "period_en": "per hour · ex VAT · on quote",
+          "features_fr": [
+            "Temps de projet estimé avec vous, validé avant exécution",
+            "Développement réalisé avec l'IA : nos agents orchestrent la construction",
+            "Validation humaine et journal des actions",
+            "Code et workflows livrés chez vous"
+          ],
+          "features_en": [
+            "Project time estimated with you, approved before work starts",
+            "Built with AI: our agents orchestrate the development",
+            "Human approval and action log",
+            "Code and workflows delivered to you"
+          ],
+          "cta": {
+            "label_fr": "Cadrer mon projet →",
+            "label_en": "Scope my project →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "ghost"
+          },
+          "featured": false
+        }
+      ],
+      "footnote_fr": "Prix hors taxes. Le sprint de cadrage est à prix fixe : si vous signez le projet sous 30 jours, ses {{prix.sprint}} € HT sont déduits du total. La réalisation se chiffre sur devis, au temps de projet estimé avec vous et validé avant exécution. Prix en vigueur au {{prix.maj}}.",
+      "footnote_en": "Prices exclude VAT. The scoping sprint is fixed-price: if you sign the project within 30 days, its €{{prix.sprint.en}} excl. VAT is deducted from the total. The build is quoted on the project time we estimate with you and you approve before work starts. Prices valid as of {{prix.maj.en}}."
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Quand ne pas le faire",
+      "kicker_en": "§ When not to do it",
+      "heading_fr": "N'implémentez pas d'IA si",
+      "heading_en": "Do not implement AI if",
+      "items": [
+        {
+          "label_fr": "Le process change encore chaque semaine : vous automatiseriez un flux à refaire.",
+          "label_en": "The process still changes every week: you would automate a flow you will redo."
+        },
+        {
+          "label_fr": "Un logiciel du marché fait déjà le travail, sans contournement.",
+          "label_en": "Off-the-shelf software already does the job, without workarounds."
+        },
+        {
+          "label_fr": "Personne chez vous ne peut valider ce que l'IA produit.",
+          "label_en": "Nobody in-house can approve what the AI produces."
+        },
+        {
+          "label_fr": "Vous cherchez un effet de démonstration plutôt qu'un système qui tourne.",
+          "label_en": "You want a demo effect rather than a system that runs."
+        }
+      ]
+    },
+    {
+      "type": "eeat-panel",
+      "variant": "media",
+      "silo": "ops"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequently asked questions",
+      "h2_fr": "Implémentation IA en PME : vos questions",
+      "h2_en": "AI implementation for SMEs: your questions",
+      "items": [
+        {
+          "q_fr": "Combien coûte une implémentation IA en PME ?",
+          "a_fr": "Il n'y a pas de prix par module. L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution.",
+          "q_en": "How much does AI implementation cost for an SME?",
+          "a_en": "There is no price per module. The 45-minute audit is free. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. The build is then quoted at €{{prix.horaire}} excl. VAT per hour, on a time estimate made with you and approved before work starts."
+        },
+        {
+          "q_fr": "Pourquoi n'y a-t-il pas de prix par module ?",
+          "a_fr": "Parce que le même module demande peu de temps sur un flux propre et beaucoup sur des données dispersées. Un prix par brique donnerait un total avant d'avoir regardé votre process. Nous fixons d'abord le périmètre, le délai et le temps estimé, puis la réalisation se chiffre sur ce temps.",
+          "q_en": "Why is there no price per module?",
+          "a_en": "Because the same module can take little time on a clean flow and a lot on scattered data. A price per building block would give a total before anyone has looked at your process. We first fix scope, timeline and estimated time, then the build is quoted on that time."
+        },
+        {
+          "q_fr": "Quelles sont les étapes d'une implémentation IA ?",
+          "a_fr": "Quatre : l'audit gratuit de 45 minutes, le sprint de cadrage de 10 heures, la réalisation sur devis, puis le suivi et la formation. Chaque étape se décide séparément : vous pouvez vous arrêter après l'audit ou après le cadrage.",
+          "q_en": "What are the steps of an AI implementation?",
+          "a_en": "Four: the free 45-minute audit, the 10-hour scoping sprint, the build on quote, then follow-up and training. Each step is decided separately: you can stop after the audit or after the scoping."
+        },
+        {
+          "q_fr": "Combien de temps dure une implémentation IA ?",
+          "a_fr": "Le délai dépend du périmètre et se fixe au sprint de cadrage, avant que vous signiez. Nous ne donnons pas de délai type : sans périmètre écrit, ce serait une promesse sans appui.",
+          "q_en": "How long does an AI implementation take?",
+          "a_en": "The timeline depends on the scope and is set at the scoping sprint, before you sign. We do not quote a typical timeline: without a written scope, it would be a promise with nothing behind it."
+        },
+        {
+          "q_fr": "Le sprint de cadrage est-il déduit du projet ?",
+          "a_fr": "Oui, si vous signez le projet sous 30 jours : les {{prix.sprint}} € HT du sprint sont alors déduits du total. Passé ce délai, ils ne le sont pas.",
+          "q_en": "Is the scoping sprint deducted from the project?",
+          "a_en": "Yes, if you sign the project within 30 days: the €{{prix.sprint.en}} excl. VAT of the sprint is then deducted from the total. After that, it is not."
+        },
+        {
+          "q_fr": "Qui garde le code et les données ?",
+          "a_fr": "Vous. Le code et les workflows sont livrés chez vous, avec le dépôt et l'hébergement à votre nom. Un autre prestataire peut reprendre le travail sans nous.",
+          "q_en": "Who keeps the code and the data?",
+          "a_en": "You do. Code and workflows are delivered to you, with the repository and hosting in your name. Another provider can take over without us."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Les formes d'accompagnement",
+          "title_en": "The forms of support",
+          "lead_fr": "Audit, sprint de cadrage, formation ou régie : comment choisir, et où s'arrêter.",
+          "lead_en": "Audit, scoping sprint, training or time and materials: how to choose, and where to stop.",
+          "href": "/ressources/guides/accompagnement-ia-pme"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Les postes de coût d'un projet IA",
+          "title_en": "The cost items of an AI project",
+          "lead_fr": "Modèle, orchestration, intégration, maintenance, supervision : ce qui pèse dans la facture.",
+          "lead_en": "Model, orchestration, integration, maintenance, supervision: what weighs on the bill.",
+          "href": "/ressources/guides/cout-projet-ia-pme"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Le conseil avant de construire",
+          "title_en": "Advice before building",
+          "lead_fr": "État des lieux, cas d'usage chiffrés et feuille de route, avant de lancer un chantier.",
+          "lead_en": "Assessment, costed use cases and a roadmap, before launching a project.",
+          "href": "/services/consultant-ia-claude"
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_en": "§ Free AI audit",
+      "h2_fr": "Par quel chantier commencer ?",
+      "h2_en": "Which project should come first?",
+      "subtitle_fr": "Quarante-cinq minutes pour regarder vos process et trancher : implémenter, attendre ou ne pas le faire.",
+      "subtitle_en": "Forty-five minutes to look at your processes and decide: implement, wait, or don't.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "La méthode Waimia",
+          "label_en": "The Waimia method",
+          "href": "/agence/methode",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

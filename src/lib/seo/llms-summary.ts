@@ -46,7 +46,7 @@ export function llmsDetails(): string[] {
   const training = TRAINING_FORMATS.map((f) => `${f.hours} heures pour ${eur(f.price)} HT`).join(' ou ');
   const path = [
     `- Audit IA : gratuit (${eur(0)}), ${AUDIT_DURATION_MIN} minutes en visio, sans engagement.`,
-    `- Sprint de cadrage : ${eur(SCOPING_SPRINT_EUR)} HT, ${SCOPING_SPRINT_HOURS} heures, prix fixe.`,
+    `- Sprint de cadrage : ${eur(SCOPING_SPRINT_EUR)} HT, ${SCOPING_SPRINT_HOURS} heures, prix fixe, déduit du projet signé sous 30 jours.`,
     `- Pilote (un premier système en production) : dès ${eur(PILOT_FLOOR_EUR)} HT.`,
     `- Déploiement sur mesure : dès ${eur(DEPLOYMENT_FLOOR_EUR)} HT, devis ferme après audit.`,
     `- Maintenance (accompagnement continu), trois paliers mensuels :\n${maintenance}`,

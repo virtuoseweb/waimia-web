@@ -1,0 +1,486 @@
+{
+  "$schema": "../../schemas/generated/services.page.schema.json",
+  "title_fr": "ERP et CRM sur mesure pour PME · Waimia",
+  "seoTitle_fr": "ERP et CRM sur mesure : agence de développement, devis",
+  "title_en": "Custom ERP and CRM for SMEs · Waimia",
+  "seoTitle_en": "Custom ERP and CRM: development agency, quote",
+  "description_fr": "ERP et CRM sur mesure pour PME : quand configurer un outil suffit, quand développer. Sur devis, après un sprint de cadrage de {{prix.sprint}} € HT.",
+  "description_en": "Custom ERP and CRM for SMEs: when configuring a tool is enough, when to build. Quoted after a €{{prix.sprint.en}} excl. VAT scoping sprint.",
+  "slug": "erp-crm-sur-mesure",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "category": "applications",
+  "tags": [
+    "erp-sur-mesure",
+    "crm-sur-mesure",
+    "developpement-erp",
+    "developpement-crm",
+    "logiciel-de-gestion"
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Développement d'ERP et de CRM sur mesure pour PME",
+    "priceRange": "dès {{prix.sprint}} €",
+    "priceMin": 999
+  },
+  "sources": [
+    {
+      "name": "DGFiP, fiche 1 « Que va-t-il se passer pour mon entreprise en matière de facturation ? » (mise à jour juin 2026), lue le 7 décembre 2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-1_que-va-t-il-se-passer-pour-mon-entreprise.pdf",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, Le registre des activités de traitement, lu le 7 décembre 2026",
+      "url": "https://www.cnil.fr/fr/RGPD-le-registre-des-activites-de-traitement",
+      "type": "state"
+    },
+    {
+      "name": "Dolibarr, ERP et CRM open source (site officiel), lu le 7 décembre 2026",
+      "url": "https://www.dolibarr.fr/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Odoo, dépôt GitHub officiel (présentation des applications), lu le 7 décembre 2026",
+      "url": "https://github.com/odoo/odoo",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Combien coûte un CRM sur mesure ?",
+      "a": "Sur devis, sans prix par module. Nous commençons par un sprint de cadrage de {{prix.sprint}} € HT (10 h), déduit du projet signé sous 30 jours. Le projet est ensuite chiffré en heures de projet réalisées avec l'IA, à {{prix.horaire}} € HT de l'heure."
+    },
+    {
+      "q": "Combien coûte un ERP sur mesure ?",
+      "a": "Sur devis aussi, et le même calcul : le temps de projet, réalisé avec l'IA, orchestré par nos agents, à {{prix.horaire}} € HT de l'heure. Le périmètre dépend des modules : nous livrons d'abord celui qui coûte le plus de ressaisie."
+    },
+    {
+      "q": "CRM sur mesure ou CRM du marché : comment choisir ?",
+      "a": "Configurez un CRM du marché tant que votre cycle de vente y tient. Faites développer quand vous le contournez chaque jour, ou quand votre façon de vendre est ce qui vous distingue. Le comparatif détaille le coût sur trois ans."
+    },
+    {
+      "q": "Un ERP sur mesure peut-il émettre des factures électroniques ?",
+      "a": "Oui, en le connectant à une plateforme agréée. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; les PME doivent en émettre dès le 1er septembre 2027."
+    },
+    {
+      "q": "Peut-on reprendre les données de notre CRM actuel ?",
+      "a": "Oui, par API quand l'outil en propose une, sinon par import ou par export planifié. Nous vérifions au cadrage ce que chaque outil permet de lire et d'écrire, avant de promettre une reprise."
+    },
+    {
+      "q": "Un ERP sur mesure pour le BTP, c'est possible ?",
+      "a": "Oui, le principe est le même : le cadrage fixe vos étapes (devis, suivi de chantier, achats), puis nous construisons module par module. Des logiciels BTP du marché existent : nous les comparons avec vous avant de développer."
+    },
+    {
+      "q": "ERP ou CRM : par lequel commencer ?",
+      "a": "Par le CRM si votre difficulté est de vendre et de relancer. Par l'ERP si elle est de produire, stocker et facturer. Nous cadrons un module à la fois, celui qui coûte le plus de ressaisie."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "How much does a custom CRM cost?",
+      "a": "On quote, with no price per module. We start with a scoping sprint of €{{prix.sprint.en}} excl. VAT (10 h), deducted from the project if you sign within 30 days. The project is then quoted in project hours delivered with AI, at €{{prix.horaire}} excl. VAT an hour."
+    },
+    {
+      "q": "How much does a custom ERP cost?",
+      "a": "On quote too, with the same calculation: project time, delivered with AI, orchestrated by our agents, at €{{prix.horaire}} excl. VAT an hour. The scope depends on the modules: we deliver first the one that costs the most re-keying."
+    },
+    {
+      "q": "Custom CRM or off-the-shelf CRM: how to choose?",
+      "a": "Configure an off-the-shelf CRM as long as your sales cycle fits in it. Build when you work around it every day, or when the way you sell is what sets you apart. The comparison details the cost over three years."
+    },
+    {
+      "q": "Can a custom ERP issue electronic invoices?",
+      "a": "Yes, by connecting it to an approved platform. Since 1 September 2026, every company must be able to receive electronic invoices; SMEs must issue them from 1 September 2027."
+    },
+    {
+      "q": "Can you take over the data from our current CRM?",
+      "a": "Yes, through an API when the tool offers one, otherwise through import or a scheduled export. At scoping we check what each tool lets us read and write, before promising a takeover."
+    },
+    {
+      "q": "Is a custom ERP for construction possible?",
+      "a": "Yes, the principle is the same: scoping fixes your steps (quotes, site tracking, purchasing), then we build module by module. Off-the-shelf construction software exists: we compare it with you before building."
+    },
+    {
+      "q": "ERP or CRM: which one first?",
+      "a": "The CRM if your difficulty is selling and following up. The ERP if it is producing, storing and invoicing. We scope one module at a time, the one that costs the most re-keying."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/refonte-logiciel-metier-grue-module-paper.webp",
+        "alt_fr": "Illustration : une grue retire un module usé d'un immeuble de modules, un module neuf attend au sol",
+        "alt_en": "Illustration: a crane removes a worn module from a building of modules, a new module waits on the ground",
+        "side": "right"
+      },
+      "kicker_fr": "§ ERP et CRM sur mesure",
+      "kicker_en": "§ Custom ERP and CRM",
+      "h1_fr": "ERP et CRM <i class=\"acc\">sur mesure</i> : le logiciel qui suit votre process",
+      "h1_en": "Custom ERP and CRM: <i class=\"acc\">the software</i> that follows your process",
+      "lede_fr": "Un CRM sur mesure et un ERP sur mesure se développent pour un seul cycle : le vôtre. Sur devis, après un sprint de cadrage à {{prix.sprint}} € HT.",
+      "lede_en": "A custom CRM and a custom ERP are built for a single cycle: yours. Quoted after a scoping sprint at €{{prix.sprint.en}} excl. VAT.",
+      "badges": [
+        {
+          "label_fr": "Sur devis",
+          "label_en": "On quote"
+        },
+        {
+          "label_fr": "Marché d'abord",
+          "label_en": "Market first"
+        },
+        {
+          "label_fr": "Module par module",
+          "label_en": "Module by module"
+        },
+        {
+          "label_fr": "Code remis",
+          "label_en": "Code handed over"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme#site-web-logiciel",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ In short",
+      "metrics": [
+        {
+          "value": "Sur devis",
+          "label_fr": "chaque projet est chiffré après le cadrage, sans prix par module",
+          "label_en": "each project is quoted after scoping, with no price per module",
+          "emphasis": true
+        },
+        {
+          "value": "{{prix.sprint}} € HT",
+          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
+          "label_en": "10-hour scoping sprint, deducted from the project if you sign within 30 days",
+          "emphasis": false
+        },
+        {
+          "value": "{{prix.horaire}} € HT / h",
+          "label_fr": "temps de projet réalisé avec l'IA, orchestré par nos agents",
+          "label_en": "project time delivered with AI, orchestrated by our agents",
+          "emphasis": false
+        },
+        {
+          "value": "D'abord le marché",
+          "label_fr": "nous vérifions qu'un CRM ou un ERP existant, configuré, ne suffit pas",
+          "label_en": "we check that an existing CRM or ERP, configured, is not enough",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "question_fr": "Qu'est-ce qu'un ERP ou un CRM sur mesure ?",
+      "question_en": "What is a custom ERP or CRM?",
+      "term_fr": "ERP et CRM sur mesure",
+      "term_en": "Custom ERP and CRM",
+      "answer_fr": "Un CRM sur mesure gère vos contacts, votre pipeline et vos devis selon votre cycle de vente. Un ERP sur mesure y ajoute commandes, stock et facturation. Écrits pour votre entreprise, ils remplacent un logiciel du marché quand celui-ci vous force à contourner votre process.",
+      "answer_en": "A custom CRM manages your contacts, pipeline and quotes according to your sales cycle. A custom ERP adds orders, stock and invoicing. Written for your company, they replace off-the-shelf software when it forces you to work around your process."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Configurer d'abord, développer ensuite</h2>\n<p>Je commence par la question inverse : un outil du marché suffit-il, une fois configuré ? Souvent oui, et il coûte moins cher.</p>\n<p>Dolibarr, ERP et CRM open source, s'installe chez vous ou s'utilise en ligne. Odoo propose un CRM, la facturation et la gestion d'entrepôt dans une même suite open source.</p>\n<h2>Quand développer</h2>\n<p>Votre cycle de vente ou de production ne rentre dans aucun de ces outils. Ou vous les contournez chaque jour, avec un tableur à côté.</p>\n<p>Pour le CRM, le comparatif <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">CRM sur mesure ou CRM du marché</a> chiffre le coût sur trois ans.</p>\n<p>Pour automatiser un CRM existant, voyez l'<a href=\"/services/crm-scoring-routing\">automatisation CRM et le routage des leads</a>.</p>\n<p>Quand le besoin dépasse un seul outil, nous développons le <a href=\"/services/developpement-sur-mesure\">logiciel sur mesure</a> complet.</p>",
+      "html_en": "<h2>Configure first, build second</h2>\n<p>I start with the opposite question: does an off-the-shelf tool do the job, once configured? Often yes, and it costs less.</p>\n<p>Dolibarr, an open source ERP and CRM, installs on your side or runs online. Odoo offers a CRM, invoicing and warehouse management in one open source suite.</p>\n<h2>When to build</h2>\n<p>Your sales or production cycle fits none of these tools. Or you work around them every day, with a spreadsheet on the side.</p>\n<p>For CRM, the comparison <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">custom CRM or off-the-shelf CRM</a> puts a cost on three years.</p>\n<p>To automate an existing CRM, see <a href=\"/services/crm-scoring-routing\">CRM automation and lead routing</a>.</p>\n<p>When the need goes beyond a single tool, we build the complete <a href=\"/services/developpement-sur-mesure\">custom software</a>.</p>"
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper-3",
+      "kicker_fr": "§ Ce que ça couvre",
+      "kicker_en": "§ What it covers",
+      "title_fr": "Ce que couvre un ERP ou un CRM sur mesure",
+      "title_en": "What a custom ERP or CRM covers",
+      "lead_fr": "Nous construisons module par module, en commençant par celui qui coûte le plus de ressaisie.",
+      "lead_en": "We build module by module, starting with the one that costs the most re-keying.",
+      "items": [
+        {
+          "title_fr": "Contacts et pipeline",
+          "title_en": "Contacts and pipeline",
+          "body_fr": "Une fiche par client, des étapes de vente à votre image, l'historique des échanges.",
+          "body_en": "One record per client, sales stages that match yours, the history of exchanges.",
+          "format_fr": "CRM",
+          "format_en": "CRM"
+        },
+        {
+          "title_fr": "Devis et facturation",
+          "title_en": "Quotes and invoicing",
+          "body_fr": "Devis, factures et relances, reliés à une plateforme agréée pour la facture électronique.",
+          "body_en": "Quotes, invoices and reminders, connected to an approved platform for e-invoicing.",
+          "format_fr": "DEVIS",
+          "format_en": "QUOTES"
+        },
+        {
+          "title_fr": "Commandes et stock",
+          "title_en": "Orders and stock",
+          "body_fr": "Suivi des commandes, des achats et des stocks, avec les alertes dont vous avez besoin.",
+          "body_en": "Order, purchase and stock tracking, with the alerts you need.",
+          "format_fr": "STOCK",
+          "format_en": "STOCK"
+        },
+        {
+          "title_fr": "Droits et historique",
+          "title_en": "Rights and history",
+          "body_fr": "Accès par rôle, journal de chaque modification, sauvegardes.",
+          "body_en": "Role-based access, a log of every change, backups.",
+          "format_fr": "DROITS",
+          "format_en": "RIGHTS"
+        }
+      ]
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "fig_num": "Fig. 04",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Work",
+      "spec_fr": "Réalisations · données reprises des fiches publiées",
+      "spec_en": "Work · data taken from the published pages",
+      "h2_fr": "Ce que nous avons construit autour des données métier",
+      "h2_en": "What we have built around business data",
+      "case_label_fr": "CAS",
+      "case_label_en": "CASE",
+      "sector_label_fr": "Secteur · État",
+      "sector_label_en": "Sector · Status",
+      "impact_label_fr": "Ce que dit la fiche",
+      "impact_label_en": "What the page says",
+      "cases": [
+        {
+          "ref": "cases/waimia-os"
+        },
+        {
+          "ref": "cases/amploi"
+        },
+        {
+          "ref": "cases/prototypes-internes"
+        }
+      ],
+      "all_label_fr": "Voir toutes les réalisations →",
+      "all_label_en": "See all work →",
+      "all_href": "/cas-clients"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Facturation électronique : prévoir la plateforme agréée</h2>\n<p>Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques, selon la DGFiP.</p>\n<p>Les PME et microentreprises doivent en émettre dès le 1er septembre 2027. Un PDF envoyé par e-mail n'est alors plus conforme : la facture passe par une plateforme agréée.</p>\n<p>Un ERP sur mesure qui émet des factures doit donc se connecter à une plateforme agréée. Nous le prévoyons dès le cadrage.</p>\n<h2>Un registre dès le départ</h2>\n<p>Un CRM stocke clients, prospects et fournisseurs. Pour la CNIL, ce sont des traitements non occasionnels, donc inscrits au registre.</p>\n<p>Cette obligation vaut aussi sous 250 salariés. Nous livrons la liste des données stockées, leur finalité et leur durée de conservation, prête pour votre registre.</p>\n<p>La validation juridique reste chez votre juriste ou votre DPO.</p>",
+      "html_en": "<h2>Electronic invoicing: plan for the approved platform</h2>\n<p>Since 1 September 2026, every company must be able to receive electronic invoices, according to the French tax authority.</p>\n<p>SMEs and micro-enterprises must issue them from 1 September 2027. A PDF sent by e-mail is then no longer compliant: the invoice goes through an approved platform.</p>\n<p>A custom ERP that issues invoices must therefore connect to an approved platform. We plan for it from scoping.</p>\n<h2>A register from day one</h2>\n<p>A CRM stores clients, prospects and suppliers. For the French data protection authority (CNIL), these are non-occasional processing operations, so they belong in the register.</p>\n<p>This obligation also applies below 250 employees. We deliver the list of stored data, their purpose and retention period, ready for your register.</p>\n<p>Legal validation stays with your lawyer or your DPO.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Méthode Waimia",
+      "kicker_en": "§ Waimia method",
+      "h2_fr": "Du cadrage à la bascule, en cinq étapes",
+      "h2_en": "From scoping to switchover, in five steps",
+      "intro_fr": "Le cadrage est un sprint à prix fixe. La suite se chiffre avec vous, avant toute signature.",
+      "intro_en": "Scoping is a fixed-price sprint. What follows is quoted with you, before anything is signed.",
+      "steps": [
+        {
+          "title_fr": "Audit gratuit de 45 minutes",
+          "title_en": "Free 45-minute audit",
+          "meta_fr": "Audit",
+          "meta_en": "Audit",
+          "body_fr": "Nous regardons votre cycle de vente ou de production et disons si un outil du marché suffit. → Vous repartez avec une réponse, même si elle est « configurez ».",
+          "body_en": "We look at your sales or production cycle and say whether an off-the-shelf tool is enough. → You leave with an answer, even if it is \"configure\"."
+        },
+        {
+          "title_fr": "Sprint de cadrage",
+          "title_en": "Scoping sprint",
+          "meta_fr": "{{prix.sprint}} € HT · 10 h",
+          "meta_en": "€{{prix.sprint.en}} excl. VAT · 10 h",
+          "body_fr": "Nous cartographions le cycle, choisissons le premier module et prototypons un écran. → Vous validez avant la construction ; le montant est déduit du projet signé sous 30 jours.",
+          "body_en": "We map the cycle, choose the first module and prototype a screen. → You approve before the build; the amount is deducted from the project if you sign within 30 days."
+        },
+        {
+          "title_fr": "Devis",
+          "title_en": "Quote",
+          "meta_fr": "Estimation",
+          "meta_en": "Estimate",
+          "body_fr": "Le temps de projet est estimé avec vous, au taux de {{prix.horaire}} € HT de l'heure. → Vous connaissez le total et le délai avant de signer.",
+          "body_en": "The project time is estimated with you, at €{{prix.horaire}} excl. VAT an hour. → You know the total and the lead time before you sign."
+        },
+        {
+          "title_fr": "Construction module par module",
+          "title_en": "Build module by module",
+          "meta_fr": "Réalisation",
+          "meta_en": "Delivery",
+          "body_fr": "Nos agents orchestrent le développement, une personne relit et teste. Le module qui coûte le plus de ressaisie passe en premier. → Vous voyez le premier module tourner avant le suivant.",
+          "body_en": "Our agents orchestrate the development, a person reviews and tests. The module that costs the most re-keying goes first. → You see the first module running before the next."
+        },
+        {
+          "title_fr": "Reprise des données et bascule",
+          "title_en": "Data takeover and switchover",
+          "meta_fr": "Livraison",
+          "meta_en": "Handover",
+          "body_fr": "Import de vos fichiers et de votre CRM actuel, puis une courte période de double saisie. → Vous éteignez l'ancien outil quand les chiffres concordent.",
+          "body_en": "Import of your files and your current CRM, then a short period of double entry. → You switch off the old tool when the figures match."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Deux façons d'engager",
+      "kicker_en": "§ Two ways to engage",
+      "h2_fr": "Combien coûte un ERP ou un CRM sur mesure ?",
+      "h2_en": "How much does a custom ERP or CRM cost?",
+      "lede_fr": "Le prix se calcule sur le temps de projet, réalisé avec l'IA : nos agents orchestrent le développement, à {{prix.horaire}} € HT de l'heure.",
+      "lede_en": "The price is calculated on project time, delivered with AI: our agents orchestrate the development, at €{{prix.horaire}} excl. VAT an hour.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Cycle de vente ou de production cartographié",
+            "Décision écrite : configurer ou développer",
+            "Un premier écran prototypé et testé",
+            "Déduit du projet signé sous 30 jours"
+          ],
+          "features_en": [
+            "Sales or production cycle mapped",
+            "Written decision: configure or build",
+            "A first screen prototyped and tested",
+            "Deducted from the project if you sign within 30 days"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
+          "price": "Sur devis",
+          "period_fr": "estimé avec vous · HT",
+          "period_en": "estimated with you · ex VAT",
+          "features_fr": [
+            "Temps de projet estimé ensemble, puis validé",
+            "Développement module par module",
+            "Reprise de vos données et bascule",
+            "Code, accès et documentation remis"
+          ],
+          "features_en": [
+            "Project time estimated together, then approved",
+            "Development module by module",
+            "Takeover of your data and switchover",
+            "Code, access and documentation handed over"
+          ],
+          "cta": {
+            "label_fr": "Demander un devis →",
+            "label_en": "Ask for a quote →",
+            "href": "/contact?offer=erp-crm-sur-mesure&intent=devis",
+            "variant": "ghost"
+          }
+        }
+      ],
+      "footnote_fr": "Le sprint de cadrage ({{prix.sprint}} € HT) est déduit du projet signé sous 30 jours. Pas de prix par module ni d'abonnement : les évolutions suivantes se facturent {{prix.horaire}} € HT de l'heure.",
+      "footnote_en": "The scoping sprint (€{{prix.sprint.en}} excl. VAT) is deducted from the project if you sign within 30 days. No price per module, no subscription: later changes are billed at €{{prix.horaire}} excl. VAT an hour."
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequently asked questions",
+      "h2_fr": "ERP et CRM sur mesure : vos questions",
+      "h2_en": "Custom ERP and CRM: your questions",
+      "items": [
+        {
+          "q_fr": "Combien coûte un CRM sur mesure ?",
+          "a_fr": "Sur devis, sans prix par module. Nous commençons par un sprint de cadrage de {{prix.sprint}} € HT (10 h), déduit du projet signé sous 30 jours. Le projet est ensuite chiffré en heures de projet réalisées avec l'IA, à {{prix.horaire}} € HT de l'heure.",
+          "q_en": "How much does a custom CRM cost?",
+          "a_en": "On quote, with no price per module. We start with a scoping sprint of €{{prix.sprint.en}} excl. VAT (10 h), deducted from the project if you sign within 30 days. The project is then quoted in project hours delivered with AI, at €{{prix.horaire}} excl. VAT an hour."
+        },
+        {
+          "q_fr": "Combien coûte un ERP sur mesure ?",
+          "a_fr": "Sur devis aussi, et le même calcul : le temps de projet, réalisé avec l'IA, orchestré par nos agents, à {{prix.horaire}} € HT de l'heure. Le périmètre dépend des modules : nous livrons d'abord celui qui coûte le plus de ressaisie.",
+          "q_en": "How much does a custom ERP cost?",
+          "a_en": "On quote too, with the same calculation: project time, delivered with AI, orchestrated by our agents, at €{{prix.horaire}} excl. VAT an hour. The scope depends on the modules: we deliver first the one that costs the most re-keying."
+        },
+        {
+          "q_fr": "CRM sur mesure ou CRM du marché : comment choisir ?",
+          "a_fr": "Configurez un CRM du marché tant que votre cycle de vente y tient. Faites développer quand vous le contournez chaque jour, ou quand votre façon de vendre est ce qui vous distingue. Le comparatif détaille le coût sur trois ans.",
+          "q_en": "Custom CRM or off-the-shelf CRM: how to choose?",
+          "a_en": "Configure an off-the-shelf CRM as long as your sales cycle fits in it. Build when you work around it every day, or when the way you sell is what sets you apart. The comparison details the cost over three years."
+        },
+        {
+          "q_fr": "Un ERP sur mesure peut-il émettre des factures électroniques ?",
+          "a_fr": "Oui, en le connectant à une plateforme agréée. Depuis le 1er septembre 2026, toute entreprise doit pouvoir recevoir des factures électroniques ; les PME doivent en émettre dès le 1er septembre 2027.",
+          "q_en": "Can a custom ERP issue electronic invoices?",
+          "a_en": "Yes, by connecting it to an approved platform. Since 1 September 2026, every company must be able to receive electronic invoices; SMEs must issue them from 1 September 2027."
+        },
+        {
+          "q_fr": "Peut-on reprendre les données de notre CRM actuel ?",
+          "a_fr": "Oui, par API quand l'outil en propose une, sinon par import ou par export planifié. Nous vérifions au cadrage ce que chaque outil permet de lire et d'écrire, avant de promettre une reprise.",
+          "q_en": "Can you take over the data from our current CRM?",
+          "a_en": "Yes, through an API when the tool offers one, otherwise through import or a scheduled export. At scoping we check what each tool lets us read and write, before promising a takeover."
+        },
+        {
+          "q_fr": "Un ERP sur mesure pour le BTP, c'est possible ?",
+          "a_fr": "Oui, le principe est le même : le cadrage fixe vos étapes (devis, suivi de chantier, achats), puis nous construisons module par module. Des logiciels BTP du marché existent : nous les comparons avec vous avant de développer.",
+          "q_en": "Is a custom ERP for construction possible?",
+          "a_en": "Yes, the principle is the same: scoping fixes your steps (quotes, site tracking, purchasing), then we build module by module. Off-the-shelf construction software exists: we compare it with you before building."
+        },
+        {
+          "q_fr": "ERP ou CRM : par lequel commencer ?",
+          "a_fr": "Par le CRM si votre difficulté est de vendre et de relancer. Par l'ERP si elle est de produire, stocker et facturer. Nous cadrons un module à la fois, celui qui coûte le plus de ressaisie.",
+          "q_en": "ERP or CRM: which one first?",
+          "a_en": "The CRM if your difficulty is selling and following up. The ERP if it is producing, storing and invoicing. We scope one module at a time, the one that costs the most re-keying."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_en": "§ Free AI audit",
+      "h2_fr": "Votre CRM vous suit-il, ou le contournez-vous ?",
+      "h2_en": "Does your CRM keep up with you, or do you work around it?",
+      "subtitle_fr": "Quarante-cinq minutes pour regarder votre cycle et trancher : configurer un outil existant, ou développer.",
+      "subtitle_en": "In 45 minutes, we look at your cycle and decide: configure an existing tool, or build.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir les tarifs",
+          "label_en": "See pricing",
+          "href": "/tarifs",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,451 @@
+{
+  "$schema": "../../schemas/generated/services.page.schema.json",
+  "title_fr": "IA marketing pour PME : agents, contenus et leads · Waimia",
+  "title_en": "AI marketing for SMBs: agents, content and leads · Waimia",
+  "seoTitle_fr": "IA marketing pour PME : agents, contenus et leads",
+  "seoTitle_en": "AI marketing for SMBs: agents, content and leads",
+  "description_fr": "IA marketing pour PME : site, contenus, SEO et GEO, relances et rapports menés avec des agents IA, mesurés en demandes reçues. Cadrage {{prix.sprint}} € HT.",
+  "description_en": "AI marketing for SMBs: website, content, SEO and GEO, follow-ups and reports run with AI agents, measured in requests received. Scoping €{{prix.sprint.en}} excl. VAT.",
+  "slug": "ia-marketing",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07",
+  "category": "acquisition",
+  "tags": [
+    "ia-marketing",
+    "agent-ia-marketing",
+    "marketing-ia",
+    "marketing-digital",
+    "acquisition-clients"
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Marketing digital mené avec des agents IA pour PME",
+    "priceRange": "dès {{prix.sprint}} €",
+    "priceMin": 999
+  },
+  "faq_fr": [
+    {
+      "q": "Qu'est-ce que l'IA marketing ?",
+      "a": "Ce sont les agents et les automatisations qui préparent, publient et mesurent le marketing d'une entreprise : contenus, référencement, relances, tri des demandes, rapports. L'agent prépare, une personne valide, et le résultat se mesure en demandes reçues."
+    },
+    {
+      "q": "Combien coûte l'IA marketing pour une PME ?",
+      "a": "Le cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet s'il est signé sous 30 jours. Les prix fixes du site et des packs mensuels sont publiés sur la page des tarifs du marketing digital. Le sur mesure, agents et automatisations, se chiffre sur devis à {{prix.horaire}} € HT de l'heure, sur un temps de projet estimé avec vous et réalisé avec l'IA."
+    },
+    {
+      "q": "Mes contenus seront-ils écrits par l'IA ?",
+      "a": "Préparés par des agents, oui ; publiés sans relecture, non. Une personne de votre équipe, ou nous, valide chaque texte avant sa sortie, et chaque sortie est tracée. Sur la relecture à exiger, notre note sur la formation à l'IA marketing donne la liste."
+    },
+    {
+      "q": "IA marketing ou agence de marketing classique : quelle différence ?",
+      "a": "Une agence classique vend des heures de production. Ici, les agents prennent la production répétitive et vous payez la conception, la validation et la mesure. Nous ne faisons pas de marketing digital sans IA : c'est notre façon de travailler, pas une option à ajouter."
+    },
+    {
+      "q": "Par quoi commencer si mon budget est serré ?",
+      "a": "Par le point de départ : d'où viennent vos demandes aujourd'hui, et où elles se perdent. L'audit de 45 minutes est gratuit ; il se termine sur un ou deux chantiers classés. Le premier peut être un formulaire branché au CRM ou une relance de devis plutôt qu'un agent."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What is AI marketing?",
+      "a": "It is the agents and automations that prepare, publish and measure a company's marketing: content, search visibility, follow-ups, request triage, reports. The agent prepares, a person validates, and the result is measured in requests received."
+    },
+    {
+      "q": "How much does AI marketing cost an SMB?",
+      "a": "Scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if signed within 30 days. Fixed prices for the website and monthly packs are published on the digital marketing pricing page. Custom work, agents and automations, is quoted at €{{prix.horaire}} per hour excl. VAT, on a project time estimated with you and delivered with AI."
+    },
+    {
+      "q": "Will my content be written by AI?",
+      "a": "Prepared by agents, yes; published without review, no. Someone on your team, or us, validates each text before it goes out, and every output is logged. Our note on AI marketing training lists what to review."
+    },
+    {
+      "q": "AI marketing or a traditional marketing agency: what is the difference?",
+      "a": "A traditional agency sells production hours. Here, agents take the repetitive production and you pay for design, validation and measurement. We do not do digital marketing without AI: it is how we work, not an add-on."
+    },
+    {
+      "q": "Where do I start if my budget is tight?",
+      "a": "With the starting point: where your requests come from today, and where they get lost. The 45-minute audit is free and ends with one or two ranked projects. The first can be a form connected to the CRM or a quote follow-up rather than an agent."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/style-17-paper.webp",
+        "alt_fr": "Une petite silhouette d'où jaillit une immense vague en arc",
+        "alt_en": "A small figure from which an immense arching wave springs",
+        "side": "right"
+      },
+      "kicker_fr": "§ IA marketing",
+      "kicker_en": "§ AI marketing",
+      "h1_fr": "<i class=\"acc\">IA marketing</i> pour PME : un marketing digital mesuré en demandes reçues, pas en clics",
+      "h1_en": "<i class=\"acc\">AI marketing</i> for SMBs: digital marketing measured in requests received, not clicks",
+      "lede_fr": "L'IA marketing, chez Waimia, ce sont des agents qui préparent vos contenus, trient vos demandes et relancent vos devis, et une personne qui valide. Vous suivez un seul chiffre : les demandes qui arrivent. Cadrage à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours.",
+      "lede_en": "AI marketing, at Waimia, means agents that prepare your content, sort your requests and follow up your quotes, and a person who validates. You track one number: requests that arrive. Scoping at €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
+      "badges": [
+        {
+          "label_fr": "Mesuré en demandes reçues",
+          "label_en": "Measured in requests received"
+        },
+        {
+          "label_fr": "Une personne valide chaque sortie",
+          "label_en": "A person validates every output"
+        },
+        {
+          "label_fr": "Branché à votre CRM",
+          "label_en": "Connected to your CRM"
+        },
+        {
+          "label_fr": "Prix fixes publiés",
+          "label_en": "Published fixed prices"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir les tarifs marketing digital",
+        "label_en": "See digital marketing pricing",
+        "href": "/tarifs/marketing-digital",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ In short",
+      "metrics": [
+        {
+          "value": "Avant et après",
+          "label_fr": "demandes reçues et origine, relevées au départ puis comparées après la mise en production",
+          "label_en": "requests received and their origin, recorded at the start then compared after go-live",
+          "emphasis": true
+        },
+        {
+          "value": "{{prix.sprint}} € HT",
+          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
+          "label_en": "10-hour scoping sprint, deducted from the project if signed within 30 days",
+          "emphasis": false
+        },
+        {
+          "value": "{{prix.horaire}} € HT",
+          "label_fr": "de l'heure pour le sur mesure, sur devis validé avant chaque sprint",
+          "label_en": "per hour for custom work, quote validated before each sprint",
+          "emphasis": false
+        },
+        {
+          "value": "À vous",
+          "label_fr": "accès, contenus, agents et documentation",
+          "label_en": "access, content, agents and documentation",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Qu'est-ce que l'IA marketing, et qu'est-ce qu'un agent IA marketing ?",
+      "question_en": "What is AI marketing, and what is an AI marketing agent?",
+      "term_fr": "IA marketing",
+      "term_en": "AI marketing",
+      "answer_fr": "L'IA marketing regroupe les agents et automatisations qui produisent, publient et mesurent le marketing d'une entreprise : contenus, référencement sur Google et dans les moteurs IA, relances, tri des demandes, rapports. Chez Waimia, le marketing digital passe toujours par l'IA : l'agent prépare, une personne valide, le résultat se mesure en demandes reçues.",
+      "answer_en": "AI marketing is the set of agents and automations that produce, publish and measure a company's marketing: content, visibility on Google and in AI engines, follow-ups, request triage, reports. At Waimia, digital marketing always goes through AI: the agent prepares, a person validates, the result is measured in requests received."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Pourquoi nous ne faisons pas de marketing digital sans IA</h2>\n<p>Le marketing digital d'une PME est fait de tâches qui reviennent : rédiger, publier, relancer, trier les demandes, mesurer. L'IA les prend en charge au rythme où elles reviennent, à condition qu'une personne valide ce qui sort. Sans elle, vous payez des heures de saisie. Avec elle, vous payez de la conception, de la validation et de la mesure.</p>\n<p>Ce que cela change pour vous : des contenus préparés par des agents et relus par une personne, des demandes qui arrivent dans le CRM déjà triées, des relances qui partent à l'heure, un rapport régulier qui ne dépend de personne. Nous relevons le point de départ (combien de demandes, d'où elles viennent), puis nous mesurons ce qui a bougé après la mise en production.</p>\n<p>C'est aussi notre différence. Nous construisons avec les outils actuels, Claude, Claude Code, des agents reliés à vos outils par MCP, et nous le montrons sur des réalisations publiées, plus bas, plutôt que par des promesses.</p>\n<h2>Agent IA marketing : ce qu'il prépare, ce qu'il ne publie pas seul</h2>\n<p>Un agent IA marketing prépare : brouillons d'articles, veille sur vos sujets, fiches de comptes cibles, rapports. Il ne publie rien seul et n'envoie rien à un client sans validation. Chaque sortie est tracée, et vous pouvez tout arrêter. Ce qu'une équipe doit relire avant publication est détaillé dans notre note sur la <a href=\"/blog/formation-ia-marketing-pme\">formation à l'IA marketing</a>, utile si votre équipe veut apprendre à s'en servir elle-même.</p>",
+      "html_en": "<h2>Why we do not do digital marketing without AI</h2>\n<p>An SMB's digital marketing is made of tasks that keep coming back: writing, publishing, following up, sorting requests, measuring. AI takes them on at the pace they return, provided a person validates what goes out. Without it, you pay for hours of data entry. With it, you pay for design, validation and measurement.</p>\n<p>What it changes for you: content prepared by agents and reviewed by a person, requests that reach the CRM already sorted, follow-ups that go out on time, a regular report that depends on nobody. We record the starting point (how many requests, where they come from), then measure what has moved after go-live.</p>\n<p>It is also our difference. We build with today's tools, Claude, Claude Code, agents connected to your tools through MCP, and we show it on published work, below, rather than through promises.</p>\n<h2>AI marketing agent: what it prepares, what it does not publish alone</h2>\n<p>An AI marketing agent prepares: article drafts, monitoring of your topics, target-account sheets, reports. It publishes nothing alone and sends nothing to a customer without validation. Every output is logged, and you can stop everything. What a team must review before publishing is detailed in our note on <a href=\"/blog/formation-ia-marketing-pme\">AI marketing training</a>, useful if your team wants to learn to use it itself.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2>Marketing IA : six résultats, six chantiers</h2>\n<p>Le marketing digital qui produit des demandes tient en six résultats. Pour chacun, l'IA fait la part répétitive et la page indiquée détaille le chantier. Les prix fixes du site et des packs mensuels sont sur la page <a href=\"/tarifs/marketing-digital\">tarifs du marketing digital</a> ; l'offre d'ensemble est celle du <a href=\"/services/systeme-acquisition\">système d'acquisition</a>.</p>\n<table><thead><tr><th>Ce que vous voulez</th><th>Ce que l'IA fait</th><th>Page de détail</th></tr></thead><tbody><tr><td>Être trouvé sur Google et dans les moteurs IA</td><td>Recherche, rédaction préparée, balisage ; une personne relit avant publication</td><td><a href=\"/services/seo-geo-contenu\">SEO, GEO et contenu</a></td></tr><tr><td>Recevoir des demandes propres</td><td>Une page par offre, un formulaire qui qualifie, des leads triés dans votre CRM</td><td><a href=\"/services/landing-pages-tunnels\">Landing pages et tunnels</a></td></tr><tr><td>Ne perdre aucune demande</td><td>Fiches sans ressaisie, leads notés et affectés au bon commercial</td><td><a href=\"/services/crm-scoring-routing\">CRM, scoring et routage</a></td></tr><tr><td>Relancer au bon moment</td><td>Devis et factures relancés selon leur statut, validés avant l'envoi</td><td><a href=\"/services/sequences-de-suivi\">Séquences de suivi</a></td></tr><tr><td>Aller chercher des comptes cibles</td><td>Recherche de comptes, e-mails envoyés, LinkedIn préparé et validé par une personne</td><td><a href=\"/services/prospection-automatisee\">Prospection automatisée</a></td></tr><tr><td>Savoir ce qui marche</td><td>Sources réunies, indicateurs définis une fois, rapport régulier</td><td><a href=\"/services/donnees-reporting\">Données et reporting</a></td></tr></tbody></table>\n<p>La publicité en ligne et la création du site complètent la liste : <a href=\"/services/publicite-en-ligne\">publicité en ligne</a> et <a href=\"/services/site-web-ia\">site web</a>. Commencez par celui qui bouche la fuite la plus visible. Beaucoup de PME n'ont pas besoin d'agent pour démarrer.</p>",
+      "html_en": "<h2>AI-driven marketing: six results, six workstreams</h2>\n<p>Digital marketing that produces requests comes down to six results. For each, AI does the repetitive part and the page shown details the workstream. Fixed prices for the website and monthly packs are on the <a href=\"/tarifs/marketing-digital\">digital marketing pricing</a> page; the overall offer is the <a href=\"/services/systeme-acquisition\">acquisition system</a>.</p>\n<table><thead><tr><th>What you want</th><th>What AI does</th><th>Detail page</th></tr></thead><tbody><tr><td>Be found on Google and in AI engines</td><td>Research, prepared writing, markup; a person reviews before publication</td><td><a href=\"/services/seo-geo-contenu\">SEO, GEO and content</a></td></tr><tr><td>Receive clean requests</td><td>One page per offer, a form that qualifies, leads sorted into your CRM</td><td><a href=\"/services/landing-pages-tunnels\">Landing pages and funnels</a></td></tr><tr><td>Lose no request</td><td>Records without re-entry, leads scored and assigned to the right salesperson</td><td><a href=\"/services/crm-scoring-routing\">CRM, scoring and routing</a></td></tr><tr><td>Follow up at the right time</td><td>Quotes and invoices followed up by status, validated before sending</td><td><a href=\"/services/sequences-de-suivi\">Follow-up sequences</a></td></tr><tr><td>Go after target accounts</td><td>Account research, emails sent, LinkedIn prepared and validated by a person</td><td><a href=\"/services/prospection-automatisee\">Automated prospecting</a></td></tr><tr><td>Know what works</td><td>Sources brought together, indicators defined once, regular report</td><td><a href=\"/services/donnees-reporting\">Data and reporting</a></td></tr></tbody></table>\n<p>Online advertising and website creation complete the list: <a href=\"/services/publicite-en-ligne\">online advertising</a> and <a href=\"/services/site-web-ia\">website</a>. Start with the one that plugs the most visible leak. Many SMBs do not need an agent to get started.</p>"
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "fig_num": "Fig. 05",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Work",
+      "spec_fr": "Réalisations · données reprises des fiches publiées",
+      "spec_en": "Work · data taken from the published pages",
+      "h2_fr": "Deux réalisations : le site branché au CRM, et l'agent qui prépare",
+      "h2_en": "Two pieces of work: the site connected to the CRM, and the agent that prepares",
+      "case_label_fr": "CAS",
+      "case_label_en": "CASE",
+      "sector_label_fr": "Secteur · Durée",
+      "sector_label_en": "Sector · Duration",
+      "impact_label_fr": "Ce que dit la fiche",
+      "impact_label_en": "What the page says",
+      "cases": [
+        {
+          "ref": "cases/amploi"
+        },
+        {
+          "ref": "cases/les-carnets-de-montpellier"
+        }
+      ],
+      "all_label_fr": "Voir toutes les réalisations →",
+      "all_label_en": "See all work →",
+      "all_href": "/cas-clients"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "§ Quand ne pas le faire",
+      "kicker_en": "§ When not to do it",
+      "heading_fr": "Je déconseille l'IA marketing si",
+      "heading_en": "I advise against AI marketing if",
+      "items": [
+        {
+          "label_fr": "Votre offre n'est pas claire : l'IA multiplierait un message flou.",
+          "label_en": "Your offer is not clear: AI would multiply a blurry message."
+        },
+        {
+          "label_fr": "Vous voulez publier en volume sans que personne relise.",
+          "label_en": "You want to publish in volume with nobody reviewing."
+        },
+        {
+          "label_fr": "Personne chez vous ne peut valider un texte ou une relance en quelques minutes.",
+          "label_en": "Nobody on your side can validate a text or follow-up in a few minutes."
+        },
+        {
+          "label_fr": "Vous attendez un effet en quelques jours : le référencement ne se juge pas à cette échelle.",
+          "label_en": "You expect an effect within days: search visibility is not judged on that scale."
+        },
+        {
+          "label_fr": "Votre besoin est un seul tableau de bord : le reporting suffit, sans agent.",
+          "label_en": "Your need is a single dashboard: reporting is enough, no agent required."
+        }
+      ]
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Comment on démarre",
+      "kicker_en": "§ How we start",
+      "h2_fr": "De la mesure de départ au chantier qui tourne",
+      "h2_en": "From the starting measurement to the workstream running",
+      "intro_fr": "Les durées dépendent du nombre de chantiers et des outils à brancher ; elles s'écrivent au cadrage.",
+      "intro_en": "Durations depend on the number of workstreams and tools to connect; they are written down during scoping.",
+      "steps": [
+        {
+          "title_fr": "Audit gratuit",
+          "title_en": "Free audit",
+          "meta_fr": "45 minutes",
+          "meta_en": "45 minutes",
+          "body_fr": "D'où viennent vos demandes aujourd'hui, où elles se perdent, ce qui prend du temps à votre équipe. Vous repartez avec un ou deux chantiers classés.",
+          "body_en": "Where your requests come from today, where they get lost, what takes your team's time. You leave with one or two ranked projects."
+        },
+        {
+          "title_fr": "Sprint de cadrage",
+          "title_en": "Scoping sprint",
+          "meta_fr": "10 heures · {{prix.sprint}} € HT",
+          "meta_en": "10 hours · €{{prix.sprint.en}} excl. VAT",
+          "body_fr": "Mesure de départ posée, chantier prioritaire cadré, premier agent ou première automatisation essayé sur vos données. Le montant est déduit du projet s'il est signé sous 30 jours.",
+          "body_en": "Starting measurement set, priority workstream scoped, first agent or automation tried on your data. The amount is deducted from the project if signed within 30 days."
+        },
+        {
+          "title_fr": "Mise en production",
+          "title_en": "Production",
+          "meta_fr": "{{prix.horaire}} € HT de l'heure",
+          "meta_en": "€{{prix.horaire}} per hour excl. VAT",
+          "body_fr": "Le temps est estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement. Vous validez l'estimation avant chaque sprint.",
+          "body_en": "Time is estimated with you and delivered with AI: our agents orchestrate the development. You validate the estimate before each sprint."
+        },
+        {
+          "title_fr": "Mesure avant et après",
+          "title_en": "Measurement before and after",
+          "meta_fr": "À chaque sprint",
+          "meta_en": "At each sprint",
+          "body_fr": "Demandes reçues, origine, délai de réponse, comparés au point de départ avant de décider de la suite. On arrête ce qui ne produit rien.",
+          "body_en": "Requests received, origin, response time, compared with the starting point before deciding what follows. We stop what produces nothing."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Deux façons d'engager",
+      "kicker_en": "§ Two ways to engage",
+      "h2_fr": "Prix de l'IA marketing : un sprint, puis des prix publiés ou un devis",
+      "h2_en": "AI marketing price: a sprint, then published prices or a quote",
+      "lede_fr": "Le cadrage est à prix fixe et déduit du projet signé sous 30 jours. Ensuite, deux voies : la grille publiée pour le site et les packs, le devis pour le sur mesure.",
+      "lede_en": "Scoping is fixed-price and deducted from the project if signed within 30 days. After that, two paths: the published grid for the website and packs, a quote for custom work.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Mesure de départ : demandes reçues et origine",
+            "Chantier prioritaire cadré",
+            "Un premier agent ou une première automatisation essayé",
+            "Plan chiffré pour la suite"
+          ],
+          "features_en": [
+            "Starting measurement: requests received and origin",
+            "Priority workstream scoped",
+            "A first agent or automation tried",
+            "Costed plan for what follows"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Marketing en continu",
+          "name_en": "Ongoing marketing",
+          "price": "Prix publiés ou devis",
+          "period_fr": "HT",
+          "period_en": "ex VAT",
+          "features_fr": [
+            "Site, maintenance, packs SEO et publicité : grille à prix fixe sur la page tarifs",
+            "Agents et automatisations sur mesure : devis, {{prix.horaire}} € HT de l'heure",
+            "Temps estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement",
+            "Vous gardez les accès, les contenus et la documentation"
+          ],
+          "features_en": [
+            "Website, maintenance, SEO and advertising packs: fixed-price grid on the pricing page",
+            "Custom agents and automations: quote, €{{prix.horaire}} per hour excl. VAT",
+            "Time estimated with you and delivered with AI: our agents orchestrate the development",
+            "You keep the access, the content and the documentation"
+          ],
+          "cta": {
+            "label_fr": "Voir les tarifs marketing digital →",
+            "label_en": "See digital marketing pricing →",
+            "href": "/tarifs/marketing-digital",
+            "variant": "ghost"
+          }
+        }
+      ],
+      "footnote_fr": "Pas d'abonnement obligatoire, pas de captivité : vos comptes et vos contenus restent à votre nom.",
+      "footnote_en": "No mandatory subscription, no lock-in: your accounts and content stay in your name."
+    },
+    {
+      "type": "eeat-panel",
+      "variant": "media",
+      "silo": "acquisition"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequently asked questions",
+      "h2_fr": "IA marketing : vos questions",
+      "h2_en": "AI marketing: your questions",
+      "items": [
+        {
+          "q_fr": "Qu'est-ce que l'IA marketing ?",
+          "a_fr": "Ce sont les agents et les automatisations qui préparent, publient et mesurent le marketing d'une entreprise : contenus, référencement, relances, tri des demandes, rapports. L'agent prépare, une personne valide, et le résultat se mesure en demandes reçues.",
+          "q_en": "What is AI marketing?",
+          "a_en": "It is the agents and automations that prepare, publish and measure a company's marketing: content, search visibility, follow-ups, request triage, reports. The agent prepares, a person validates, and the result is measured in requests received."
+        },
+        {
+          "q_fr": "Combien coûte l'IA marketing pour une PME ?",
+          "a_fr": "Le cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet s'il est signé sous 30 jours. Les prix fixes du site et des packs mensuels sont publiés sur la page des tarifs du marketing digital. Le sur mesure, agents et automatisations, se chiffre sur devis à {{prix.horaire}} € HT de l'heure, sur un temps de projet estimé avec vous et réalisé avec l'IA.",
+          "q_en": "How much does AI marketing cost an SMB?",
+          "a_en": "Scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if signed within 30 days. Fixed prices for the website and monthly packs are published on the digital marketing pricing page. Custom work, agents and automations, is quoted at €{{prix.horaire}} per hour excl. VAT, on a project time estimated with you and delivered with AI."
+        },
+        {
+          "q_fr": "Mes contenus seront-ils écrits par l'IA ?",
+          "a_fr": "Préparés par des agents, oui ; publiés sans relecture, non. Une personne de votre équipe, ou nous, valide chaque texte avant sa sortie, et chaque sortie est tracée. Sur la relecture à exiger, notre note sur la formation à l'IA marketing donne la liste.",
+          "q_en": "Will my content be written by AI?",
+          "a_en": "Prepared by agents, yes; published without review, no. Someone on your team, or us, validates each text before it goes out, and every output is logged. Our note on AI marketing training lists what to review."
+        },
+        {
+          "q_fr": "IA marketing ou agence de marketing classique : quelle différence ?",
+          "a_fr": "Une agence classique vend des heures de production. Ici, les agents prennent la production répétitive et vous payez la conception, la validation et la mesure. Nous ne faisons pas de marketing digital sans IA : c'est notre façon de travailler, pas une option à ajouter.",
+          "q_en": "AI marketing or a traditional marketing agency: what is the difference?",
+          "a_en": "A traditional agency sells production hours. Here, agents take the repetitive production and you pay for design, validation and measurement. We do not do digital marketing without AI: it is how we work, not an add-on."
+        },
+        {
+          "q_fr": "Par quoi commencer si mon budget est serré ?",
+          "a_fr": "Par le point de départ : d'où viennent vos demandes aujourd'hui, et où elles se perdent. L'audit de 45 minutes est gratuit ; il se termine sur un ou deux chantiers classés. Le premier peut être un formulaire branché au CRM ou une relance de devis plutôt qu'un agent.",
+          "q_en": "Where do I start if my budget is tight?",
+          "a_en": "With the starting point: where your requests come from today, and where they get lost. The 45-minute audit is free and ends with one or two ranked projects. The first can be a form connected to the CRM or a quote follow-up rather than an agent."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Système d'acquisition client B2B",
+          "title_en": "B2B customer acquisition system",
+          "lead_fr": "Site, SEO, GEO, landing pages et publicité sur une même base.",
+          "lead_en": "Website, SEO, GEO, landing pages and advertising on one base.",
+          "href": "/services/systeme-acquisition"
+        },
+        {
+          "kicker_fr": "Tarifs",
+          "kicker_en": "Pricing",
+          "title_fr": "Tarifs du marketing digital",
+          "title_en": "Digital marketing pricing",
+          "lead_fr": "Site, maintenance, packs SEO et publicité à prix fixe.",
+          "lead_en": "Website, maintenance, SEO and advertising packs at fixed prices.",
+          "href": "/tarifs/marketing-digital"
+        },
+        {
+          "kicker_fr": "Note",
+          "kicker_en": "Note",
+          "title_fr": "Formation IA marketing",
+          "title_en": "AI marketing training",
+          "lead_fr": "Le programme à exiger pour une équipe de PME.",
+          "lead_en": "The programme to demand for an SMB team.",
+          "href": "/blog/formation-ia-marketing-pme"
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_en": "§ Free AI audit",
+      "h2_fr": "D'où viennent vos demandes, et où se perdent-elles ?",
+      "h2_en": "Where do your requests come from, and where do they get lost?",
+      "subtitle_fr": "Quarante-cinq minutes : nous regardons votre point de départ et ce qui prend du temps à votre équipe. Vous repartez avec un ou deux chantiers classés.",
+      "subtitle_en": "Forty-five minutes: we look at your starting point and what takes your team's time. You leave with one or two ranked projects.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Système d'acquisition",
+          "label_en": "Acquisition system",
+          "href": "/services/systeme-acquisition",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
