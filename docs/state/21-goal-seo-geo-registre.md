@@ -336,14 +336,14 @@ Ordre de fusion tenu : #325, #326, #327, #328, #329, #331, #332, #333 ; #330 att
 
 ## État par tâche, une ligne par tâche (tiré de `24-tri-R2.tsv`, régénéré à chaque mise à jour)
 
-Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 178 livrées, 38 bloquées, 65 écartées.
+Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 184 livrées, 32 bloquées, 65 écartées.
 
 | Tâche | État | PR |
 |---|---|---|
 | A1 | écartée | – |
 | A2 | écartée | – |
 | A3 | livrée | #326, #331 |
-| A4 | bloquée | – |
+| A4 | livrée | #341 |
 | A5 | écartée | – |
 | A6 | bloquée | – |
 | A7 | écartée | – |
@@ -362,8 +362,8 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | C8 | livrée | #289 (f657fb44, en production le 7/12) |
 | C9 | livrée | #289 (f657fb44, en production le 7/12) |
 | C10 | livrée | #289 (f657fb44, en production le 7/12) |
-| C11 | bloquée | – |
-| C12 | bloquée | – |
+| C11 | livrée | #342 |
+| C12 | livrée | #342 |
 | C13 | bloquée | – |
 | C14 | livrée | #289 (f657fb44, en production le 7/12) |
 | C15 | livrée | #271 |
@@ -404,7 +404,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | G4 | livrée | #272 |
 | G5 | livrée | #272 |
 | H1 | livrée | #291 |
-| H2 | bloquée | – |
+| H2 | livrée | #344 |
 | H3 | livrée | #289 (f657fb44, en production le 7/12) |
 | I1 | livrée | #224 |
 | I2 | bloquée | – |
@@ -468,7 +468,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | P1 | livrée | #228 |
 | P2 | livrée | #289 (f657fb44, en production le 7/12) |
 | P3 | livrée | #289 (f657fb44, en production le 7/12) |
-| P4 | bloquée | – |
+| P4 | livrée | #341 |
 | P5 | écartée | – |
 | P6 | livrée | #279 |
 | P7 | livrée | #260 |
@@ -507,7 +507,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S16 | bloquée | – |
 | S17 | livrée | #278 |
 | S18 | livrée | #290 (b4f1e405, en production le 7/12) |
-| S19 | bloquée | – |
+| S19 | livrée | #345 |
 | S20 | livrée | #291 |
 | S21 | livrée | #231 |
 | S22 | bloquée | – |
