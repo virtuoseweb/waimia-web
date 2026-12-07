@@ -30,7 +30,9 @@ import { readFile } from "node:fs/promises";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
-import { sendEmail, EMAIL_INTERNAL_TO, emitEvent } from "./resend";
+import { sendEmail, cancelEmail, EMAIL_INTERNAL_TO, emitEvent } from "./resend";
+import { RELANCE_DELAY_MS, refusUrl, relanceEnabled } from "./relance";
+import RelanceJ3, { relanceHeaders, relanceSubject } from "./emails/RelanceJ3";
 import { upsertSubscriber } from "./mailerlite";
 import { hasTiming, isBotSubmission } from "./honeypot";
 import { sendSuspectAlert } from "./suspect-alert";
@@ -276,6 +278,39 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
       : `${magnet.title} · votre fichier en pièce jointe`
     : `${magnet.title} · la version à garder`;
 
+  // 3 ter. Relance J+3 : planifiée AVANT l'e-mail de livraison, car le lien de refus porte son id.
+  // Sans secret, ou si la planification échoue : ni relance ni lien (jamais de faux succès).
+  let relanceId: string | null = null;
+  let refus: string | null = null;
+  if (relanceEnabled()) {
+    try {
+      const planned = await sendEmail({
+        to: email,
+        subject: relanceSubject(magnet.title, lang),
+        html: RelanceJ3({ title: magnet.title, lang }),
+        headers: relanceHeaders(),
+        scheduledAt: new Date((deps.now ?? Date.now()) + RELANCE_DELAY_MS).toISOString(),
+        tags: [
+          { name: "event", value: "relance_j3" },
+          { name: "magnet", value: slug },
+        ],
+      });
+      if (!planned.skipped && planned.id) {
+        relanceId = planned.id;
+        refus = refusUrl(planned.id);
+      }
+    } catch (err) {
+      console.error("[lead-magnet] relance J+3 non planifiée", err);
+    }
+    if (relanceId && !refus) {
+      await cancelEmail(relanceId);
+      relanceId = null;
+    }
+  }
+  const cancelRelance = async () => {
+    if (relanceId) await cancelEmail(relanceId);
+  };
+
   try {
     // 4. E-mail au visiteur d'abord : sans lui, rien d'autre ne part.
     const delivery = await sendEmail({
@@ -288,6 +323,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         lang,
         summary: isToolSlug ? undefined : summary,
         auditUrl: `${SITE.url}${AUDIT_BOOKING_HREF}`,
+        ...(refus ? { refusUrl: refus } : {}),
         ...(digest
           ? {
               report: {
@@ -316,6 +352,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
     // Pas de clé d'envoi : rien n'est parti. On le dit, on n'affiche pas un succès.
     if (delivery.skipped) {
       console.error("[api/lead-magnet] RESEND_API_KEY absente : e-mail non envoyé", { slug });
+      await cancelRelance();
       return { status: 503, body: { ok: false, code: "email_not_configured", error: msg("not_configured", lang) } };
     }
 
@@ -387,6 +424,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         slug,
         attached: hasFiles,
         subscribed: optIn,
+        relance: relanceId !== null,
         ...(toolResult
           ? {
               pdf: report ? { filename: report.filename, base64: report.base64 } : null,
@@ -397,6 +435,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
     };
   } catch (err) {
     console.error("[api/lead-magnet] error", err);
+    await cancelRelance();
     return { status: 502, body: { ok: false, code: "send_failed", error: msg("send_failed", lang) } };
   }
 }

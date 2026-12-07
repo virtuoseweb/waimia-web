@@ -29,12 +29,17 @@ const { LEAD_MAGNETS } = await import(srcUrl('data/conversion.ts'));
 let server;
 let received = [];
 let failNext = false;
+let failAfter = null;
 before(async () => {
   server = http.createServer((req, res) => {
     let data = '';
     req.on('data', (c) => (data += c));
     req.on('end', () => {
       received.push({ url: req.url, auth: req.headers.authorization, body: data ? JSON.parse(data) : null });
+      if (failAfter !== null && received.filter((x) => x.url === '/emails').length > failAfter && req.url === '/emails') {
+        res.writeHead(500, { 'content-type': 'application/json' });
+        return res.end('{"message":"boom"}');
+      }
       if (failNext) {
         failNext = false;
         res.writeHead(500, { 'content-type': 'application/json' });
@@ -73,6 +78,7 @@ const deps = { magnets, baseDirs: [tmp] };
 const good = { firstName: 'Claire', lastName: 'Martin', email: 'visiteur@example.com', slug: 'faux-guide', lang: 'fr', website: '', _t: String(Date.now() - 60_000) };
 const reset = () => {
   received = [];
+  delete process.env.RELANCE_SECRET;
   process.env.RESEND_API_KEY = 'test_key_factice';
 };
 
@@ -481,4 +487,106 @@ test('alerte [Suspect] : champs échappés, objet sans caractère de contrôle, 
   const { botReason } = await import(srcUrl('lib/honeypot.ts'));
   assert.equal(botReason({ _t: T() }), null);
   assert.match(botReason({}), /horodatage absent/);
+});
+
+// ───── Relance personnelle J+3 (lot S92) ─────
+const SECRET = 'secret-de-test-relance-0123456789';
+const { verifyRelanceSignature, signRelanceId } = await import(srcUrl('lib/relance.ts'));
+const refusRoute = await import(srcUrl('pages/api/relance/refus.ts'));
+const refusGet = (qs) => refusRoute.GET({ url: new URL(`https://waimia.com/api/relance/refus?${qs}`) });
+const refusReq = (qs) => {
+  const body = new URLSearchParams(qs);
+  return refusRoute.POST({ request: new Request('https://waimia.com/api/relance/refus', { method: 'POST', body, headers: { 'content-type': 'application/x-www-form-urlencoded' } }) });
+};
+const planned = () => received.filter((x) => x.url === '/emails' && x.body.scheduled_at);
+
+test('relance J+3 : planifiée à +3 jours après succès, lien de refus signé et vérifiable dans l’e-mail de livraison', async () => {
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  const now = Date.now();
+  const r = await processLeadMagnet(good, { ...deps, now });
+  assert.equal(r.status, 200);
+  assert.equal(r.body.relance, true);
+  const [rel] = planned();
+  assert.ok(rel, 'relance planifiée');
+  assert.equal(rel.body.to[0], 'visiteur@example.com');
+  assert.equal(new Date(rel.body.scheduled_at).getTime(), now + 3 * 24 * 3600 * 1000);
+  assert.match(rel.body.headers['List-Unsubscribe'], /^<mailto:.+>$/);
+  assert.ok(!rel.body.attachments, 'la relance ne porte aucun fichier');
+  assert.equal((rel.body.html.match(/\?/g) || []).length >= 1, true);
+  const delivery = received.find((x) => x.body.to?.[0] === 'visiteur@example.com' && !x.body.scheduled_at);
+  const m = delivery.body.html.match(/api\/relance\/refus\?id=([^&"]+)&amp;sig=([0-9a-f]{64})|api\/relance\/refus\?id=([^&"]+)&sig=([0-9a-f]{64})/);
+  assert.ok(m, 'lien de refus dans la livraison');
+  const id = m[1] ?? m[3];
+  const sig = m[2] ?? m[4];
+  assert.equal(id, 'fake-id');
+  assert.ok(verifyRelanceSignature(id, sig));
+  assert.ok(!verifyRelanceSignature(id, sig.replace(/.$/, sig.endsWith('0') ? '1' : '0')));
+  assert.ok(delivery.body.html.includes('refuser en un clic'));
+  assert.ok(!received.some((x) => /cancel/.test(x.url)), 'rien annulé en cas de succès');
+});
+
+test('relance J+3 : ni planification ni lien sans secret', async () => {
+  reset();
+  delete process.env.RELANCE_SECRET;
+  const r = await processLeadMagnet(good, deps);
+  assert.equal(r.status, 200);
+  assert.equal(r.body.relance, false);
+  assert.equal(planned().length, 0);
+  assert.ok(!received.some((x) => (x.body?.html ?? '').includes('relance/refus')));
+});
+
+test('relance J+3 : absente en faux succès anti-bot', async () => {
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  const r = await processLeadMagnet({ ...good, website: 'http://spam.example' }, deps);
+  assert.equal(r.status, 200);
+  assert.equal(planned().length, 0);
+  assert.ok(!received.some((x) => x.body.to?.[0] === 'visiteur@example.com'));
+});
+
+test('relance J+3 : annulée si la livraison échoue', async () => {
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  const r = await processLeadMagnet({ ...good, slug: 'faux-absent' }, deps);
+  assert.equal(r.status, 503);
+  assert.equal(planned().length, 0, 'fichier absent : rien planifié');
+
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  failAfter = 1; // la relance (1re requête) passe, la livraison (2e) échoue
+  const f = await processLeadMagnet(good, deps);
+  failAfter = null;
+  assert.equal(f.status, 502);
+  assert.equal(planned().length, 1);
+  assert.deepEqual(received.filter((x) => /cancel/.test(x.url)).map((x) => x.url), ['/emails/fake-id/cancel'], 'relance annulée');
+});
+
+test('endpoint de refus : signature fausse ou absente refusée sans appel Resend ; signature valide annule', async () => {
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  const bad = await refusReq('id=fake-id&sig=' + 'a'.repeat(64));
+  assert.equal(bad.status, 400);
+  assert.equal((await refusReq('id=fake-id')).status, 400);
+  assert.equal((await refusReq('sig=' + 'a'.repeat(64))).status, 400);
+  assert.equal(received.filter((x) => /cancel/.test(x.url)).length, 0, 'aucun appel Resend sur signature fausse');
+  const body = await bad.text();
+  assert.ok(!body.includes(SECRET) && !body.includes('fake-id'), 'aucune fuite');
+
+  // GET (ouverture du lien, y compris par un scanner de messagerie) : confirmation, AUCUNE annulation.
+  const confirm = await refusGet(`id=fake-id&sig=${signRelanceId('fake-id')}`);
+  assert.equal(confirm.status, 200);
+  assert.ok((await confirm.text()).includes('method="post"'), 'bouton de confirmation');
+  assert.equal(received.filter((x) => /cancel/.test(x.url)).length, 0, 'GET n’annule rien');
+  assert.equal((await refusGet('id=fake-id&sig=' + 'a'.repeat(64))).status, 400);
+
+  const ok = await refusReq(`id=fake-id&sig=${signRelanceId('fake-id')}`);
+  assert.equal(ok.status, 200);
+  const cancels = received.filter((x) => /cancel/.test(x.url));
+  assert.equal(cancels.length, 1);
+  assert.equal(cancels[0].url, '/emails/fake-id/cancel');
+  assert.equal(cancels[0].auth, 'Bearer test_key_factice');
+
+  delete process.env.RELANCE_SECRET;
+  assert.equal((await refusReq(`id=fake-id&sig=${'a'.repeat(64)}`)).status, 400, 'sans secret : tout est refusé');
 });

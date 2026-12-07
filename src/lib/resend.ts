@@ -86,6 +86,10 @@ interface SendArgs {
   replyTo?: string;
   /** Pièces jointes · `content` en Base64 (40 Mo max par e-mail après encodage) */
   attachments?: { filename: string; content: string }[];
+  /** Envoi différé, ISO 8601 (Resend : 30 jours au plus à l'avance). */
+  scheduledAt?: string;
+  /** En-têtes personnalisés (ex. List-Unsubscribe). */
+  headers?: Record<string, string>;
 }
 
 export async function sendEmail({
@@ -95,6 +99,8 @@ export async function sendEmail({
   tags,
   replyTo,
   attachments,
+  scheduledAt,
+  headers,
 }: SendArgs) {
   const apiKey = resendApiKey();
   if (!apiKey) {
@@ -110,6 +116,8 @@ export async function sendEmail({
     reply_to: replyTo ?? EMAIL_REPLY_TO,
     ...(tags && tags.length > 0 ? { tags } : {}),
     ...(attachments && attachments.length > 0 ? { attachments } : {}),
+    ...(scheduledAt ? { scheduled_at: scheduledAt } : {}),
+    ...(headers && Object.keys(headers).length > 0 ? { headers } : {}),
   };
 
   const response = await fetch(`${resendApiUrl()}/emails`, {
@@ -129,6 +137,29 @@ export async function sendEmail({
 
   const data = (await response.json()) as { id?: string };
   return { id: data.id, skipped: false };
+}
+
+/**
+ * Annule un e-mail planifié (POST /emails/{id}/cancel, doc Resend consultée le 2026-12-07).
+ * Jamais de faux succès : `ok` n'est vrai que si Resend a répondu 2xx.
+ */
+export async function cancelEmail(id: string): Promise<{ ok: boolean }> {
+  const apiKey = resendApiKey();
+  if (!apiKey || !id) return { ok: false };
+  try {
+    const response = await fetch(`${resendApiUrl()}/emails/${encodeURIComponent(id)}/cancel`, {
+      method: "POST",
+      headers: { Authorization: `Bearer ${apiKey}` },
+    });
+    if (!response.ok) {
+      console.error("[resend] cancel error", response.status);
+      return { ok: false };
+    }
+    return { ok: true };
+  } catch (err) {
+    console.error("[resend] cancel failed", err);
+    return { ok: false };
+  }
 }
 
 /* ───── Helper · événement Automations ─────

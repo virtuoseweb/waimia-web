@@ -147,22 +147,22 @@ const cta = auditCtaFinal(
         {fr ? (
           <>
             <p>
-              Un seul e-mail part vers l'adresse saisie{files.length > 0 && <>, avec en pièce jointe : {files.join(' et ')}</>}.
+              Un premier e-mail part tout de suite vers l'adresse saisie{files.length > 0 && <>, avec en pièce jointe : {files.join(' et ')}</>}.
               Il contient aussi le lien de cette page et celui de l'audit gratuit de 45 minutes. Si rien n'arrive d'ici quelques minutes, regardez dans les indésirables.
             </p>
             <p>
-              Vous ne recevez rien d'autre, sauf si vous cochez la case de la lettre mensuelle : un envoi par mois, désinscription en un clic.
+              Simon vous écrit une seule fois, trois jours plus tard, avec une question : le lien pour refuser cet e-mail en un clic figure dans le message de livraison. Rien d'autre ne suit, sauf si vous cochez la case de la lettre mensuelle (un envoi par mois, désinscription en un clic).
               Sans la case, votre adresse n'est ajoutée à aucune liste. Waimia reçoit en interne une notification de la demande, avec l'adresse et l'entreprise si vous l'avez renseignée.
             </p>
           </>
         ) : (
           <>
             <p>
-              A single email goes to the address you entered{files.length > 0 && <>, with attached: {files.join(' and ')}</>}.
+              A first email goes right away to the address you entered{files.length > 0 && <>, with attached: {files.join(' and ')}</>}.
               It also carries the link to this page and the one to the free 45-minute audit. If nothing arrives within a few minutes, check your spam folder.
             </p>
             <p>
-              You receive nothing else unless you tick the monthly newsletter box: one send a month, unsubscribe in one click.
+              Simon writes to you once, three days later, with a single question: the link to decline that email in one click is in the delivery message. Nothing else follows unless you tick the monthly newsletter box (one send a month, unsubscribe in one click).
               Without the box, your address is added to no list. Waimia receives an internal notification of the request, with your address and company if you entered it.
             </p>
           </>
