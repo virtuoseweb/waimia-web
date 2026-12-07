@@ -89,7 +89,7 @@ const grayscale = data.grayscale ?? true;
   }
   /* Fond clair : silhouette MONOCHROME unie (grayscale + brightness(0) = noir plat,
      supprime les luminances intrinsèques inégales des logos couleur). L'opacité cale
-     le ton sur le « muted » du DS (#6B6560 ≈ silhouette noire à ~.55 sur paper) →
+     le ton sur le « muted » du DS (≈ silhouette noire à ~.55 sur paper) →
      un mur de logos d'UNE seule tonalité, lisible et sobre (pattern « trusted by »).
      Hover → logo d'origine en couleur (récompense d'interaction sur une grille sobre). */
   .logo-marquee[data-grayscale='true'] .logo-marquee__item img {

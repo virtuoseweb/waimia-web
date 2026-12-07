@@ -44,10 +44,11 @@ const label = lang === 'en' ? data.label_en : data.label_fr;
     text-decoration: none;
     transition: opacity var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
   }
+  /* S19 (Q17) : texte paper de 13 px sur --accent = 4,02, sous l'AA ; --accent-sur-clair donne 5,57. */
   .provenance-chip__chip--solid {
-    background: var(--accent);
+    background: var(--accent-sur-clair);
     color: var(--paper);
-    border: 1px solid var(--accent);
+    border: 1px solid var(--accent-sur-clair);
   }
   .provenance-chip__chip--solid:hover { opacity: 0.85; }
   .provenance-chip__chip--outline {

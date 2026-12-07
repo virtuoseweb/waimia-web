@@ -116,7 +116,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -794,7 +794,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -1022,7 +1022,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -1399,7 +1399,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -1610,7 +1610,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -1819,7 +1819,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -1952,7 +1952,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--space-12",
@@ -2126,7 +2126,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -2523,7 +2523,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -2816,7 +2816,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -3070,7 +3070,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -3323,7 +3323,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -3547,7 +3547,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -3923,7 +3923,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -4095,7 +4095,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -4373,7 +4373,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -4657,7 +4657,8 @@
       "comparison-duo__item",
       "comparison-duo__item--with",
       "comparison-duo__item--without",
-      "comparison-duo__list"
+      "comparison-duo__list",
+      "css"
     ],
     "tokensUsed": [
       {
@@ -4689,6 +4690,10 @@
         "value": "#0C0B09"
       },
       {
+        "name": "--ink-2",
+        "value": "#1A1814"
+      },
+      {
         "name": "--leading-h3",
         "value": "1.1"
       },
@@ -4698,7 +4703,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
+      },
+      {
+        "name": "--muted-2",
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -4759,15 +4768,16 @@
     ],
     "tailwindUtils": [],
     "hardcodedLiterals": {
-      "count": 4,
+      "count": 5,
       "samples": [
         "0.14em",
         "1px",
+        "25%",
         "2px",
         "768px"
       ]
     },
-    "agentGuide": "Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 4 litteral(s) hardcode(s) (0.14em, 1px, 2px)."
+    "agentGuide": "Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 5 litteral(s) hardcode(s) (0.14em, 1px, 25%)."
   },
   {
     "id": "comparison-pricing-callout",
@@ -4890,7 +4900,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -5084,11 +5094,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -5357,7 +5367,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -5545,7 +5555,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -5906,7 +5916,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -6164,7 +6174,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -6491,7 +6501,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -6658,7 +6668,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -6966,7 +6976,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -7297,7 +7307,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -7660,7 +7670,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -7949,7 +7959,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -8201,7 +8211,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -8460,7 +8470,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -8677,7 +8687,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -8873,7 +8883,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -9296,7 +9306,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -9651,7 +9661,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -9819,7 +9829,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -9998,7 +10008,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -10211,7 +10221,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -10381,7 +10391,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -10824,7 +10834,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -10929,7 +10939,7 @@
     ],
     "tailwindUtils": [],
     "hardcodedLiterals": {
-      "count": 17,
+      "count": 18,
       "samples": [
         "-0.015em",
         "0.5em",
@@ -10941,7 +10951,7 @@
         "1px"
       ]
     },
-    "agentGuide": "Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 17 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%)."
+    "agentGuide": "Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 18 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%)."
   },
   {
     "id": "engagement-ledger",
@@ -11116,7 +11126,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -11311,7 +11321,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -11507,7 +11517,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -11660,7 +11670,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -11845,7 +11855,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -12020,7 +12030,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -12326,7 +12336,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -12680,7 +12690,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -12906,7 +12916,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -13158,7 +13168,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -13389,7 +13399,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -13603,7 +13613,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -13802,7 +13812,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -13924,7 +13934,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -14251,11 +14261,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -14550,7 +14560,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -15105,7 +15115,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -15377,7 +15387,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -15833,7 +15843,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -16244,11 +16254,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -16669,11 +16679,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -16950,7 +16960,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -17260,7 +17270,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -17677,11 +17687,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -18104,11 +18114,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -18629,7 +18639,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -19021,11 +19031,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -19302,7 +19312,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -19631,7 +19641,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -20241,11 +20251,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -20711,11 +20721,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -21054,7 +21064,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -21472,11 +21482,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -21835,7 +21845,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -22274,7 +22284,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -23018,7 +23028,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -23574,7 +23584,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -23880,7 +23890,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -24294,11 +24304,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -24872,7 +24882,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -25267,11 +25277,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -25684,11 +25694,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -25970,7 +25980,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -26222,7 +26232,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -26570,7 +26580,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -26830,7 +26840,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -27336,7 +27346,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -28324,7 +28334,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -28687,11 +28697,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -28960,7 +28970,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -29170,7 +29180,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -29524,7 +29534,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--section-loose",
@@ -29779,7 +29789,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -30184,7 +30194,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -30370,7 +30380,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -30578,7 +30588,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -30769,7 +30779,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--space-12",
@@ -31005,11 +31015,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -31190,7 +31200,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -31389,7 +31399,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -31575,10 +31585,9 @@
     ],
     "tailwindUtils": [],
     "hardcodedLiterals": {
-      "count": 8,
+      "count": 7,
       "samples": [
         "-50%",
-        "#6B6560",
         "100%",
         "132px",
         "32px",
@@ -31587,7 +31596,7 @@
         "92%"
       ]
     },
-    "agentGuide": "Layout : `background`, `speed` (schema, 0 CSS). Espacement : --space-4 --space-5 --space-7. Couleur : --ink --paper --paper-2. Dette : 8 litteral(s) hardcode(s) (-50%, #6B6560, 100%)."
+    "agentGuide": "Layout : `background`, `speed` (schema, 0 CSS). Espacement : --space-4 --space-5 --space-7. Couleur : --ink --paper --paper-2. Dette : 7 litteral(s) hardcode(s) (-50%, 100%, 132px)."
   },
   {
     "id": "logo-wall",
@@ -31856,7 +31865,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -32342,7 +32351,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -32838,7 +32847,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -33088,7 +33097,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -33798,7 +33807,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -34047,7 +34056,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -34233,7 +34242,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -34414,7 +34423,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -34669,7 +34678,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -34836,7 +34845,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -34983,7 +34992,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -35147,7 +35156,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -35668,11 +35677,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -36121,7 +36130,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -36339,7 +36348,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -36734,7 +36743,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -37017,7 +37026,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -37285,11 +37294,11 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--muted-2",
-        "value": "#746C63"
+        "value": "#686159"
       },
       {
         "name": "--paper",
@@ -37574,7 +37583,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -37761,7 +37770,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -37984,7 +37993,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -38257,7 +38266,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -38453,7 +38462,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -38734,7 +38743,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -39005,7 +39014,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -39254,7 +39263,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -39525,8 +39534,8 @@
     ],
     "tokensUsed": [
       {
-        "name": "--accent",
-        "value": "#C94F2E"
+        "name": "--accent-sur-clair",
+        "value": "#A83D20"
       },
       {
         "name": "--accent-text",
@@ -39592,7 +39601,7 @@
         "1px"
       ]
     },
-    "agentGuide": "Layout : `variant` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-5. Couleur : --accent --accent-text --paper. Typographie : --font-mono --text-small. Dette : 1 litteral(s) hardcode(s) (1px)."
+    "agentGuide": "Layout : `variant` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-5. Couleur : --accent-sur-clair --accent-text --paper. Typographie : --font-mono --text-small. Dette : 1 litteral(s) hardcode(s) (1px)."
   },
   {
     "id": "publications-panel",
@@ -39753,7 +39762,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -40065,7 +40074,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -40221,7 +40230,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -40474,7 +40483,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -40817,7 +40826,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -41012,7 +41021,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -41305,7 +41314,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -41574,7 +41583,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -41806,7 +41815,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -42032,7 +42041,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -42206,7 +42215,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -42318,7 +42327,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -42482,7 +42491,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -42709,7 +42718,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -42873,7 +42882,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -43284,7 +43293,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -43488,7 +43497,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -43645,7 +43654,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -44141,7 +44150,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -44334,7 +44343,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -44547,7 +44556,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -44721,7 +44730,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -44915,7 +44924,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -45129,7 +45138,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -45287,7 +45296,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -45509,7 +45518,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -45640,7 +45649,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -45854,7 +45863,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -46057,7 +46066,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -46374,7 +46383,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -46595,7 +46604,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -46797,7 +46806,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -47053,7 +47062,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -47172,7 +47181,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -47349,7 +47358,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -47527,7 +47536,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -47775,7 +47784,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -47994,7 +48003,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -48191,7 +48200,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -48427,7 +48436,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -48583,7 +48592,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -48758,7 +48767,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -49002,7 +49011,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
@@ -49200,7 +49209,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--section-grand",
@@ -49433,7 +49442,7 @@
       },
       {
         "name": "--muted",
-        "value": "#6B6560"
+        "value": "#67615D"
       },
       {
         "name": "--paper",
