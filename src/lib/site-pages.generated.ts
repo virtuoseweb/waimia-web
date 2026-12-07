@@ -8832,13 +8832,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#9",
+        "background": "paper"
+      },
+      {
         "type": "feature-zigzag",
         "label": "Trois fonctionnalités qui changent le travail d'une PME",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#10",
+        "label": "#11",
         "background": "paper"
       },
       {
@@ -8848,7 +8853,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#12",
+        "label": "#13",
         "background": "paper"
       },
       {

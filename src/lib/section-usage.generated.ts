@@ -792,7 +792,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 493,
+    "count": 494,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
