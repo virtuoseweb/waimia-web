@@ -1,0 +1,600 @@
+{
+  "$schema": "../../schemas/generated/services.page.schema.json",
+  "title_fr": "Agent vocal IA pour PME : cadrage et mise en place · Waimia",
+  "title_en": "AI voice agent for SMBs: scoping and rollout · Waimia",
+  "seoTitle_fr": "Agent vocal IA en PME : ce qu'il fait, cadre légal",
+  "seoTitle_en": "AI voice agent for SMBs: what it does, legal framework",
+  "description_fr": "Agent vocal IA pour PME : il décroche, répond depuis vos sources, passe la main à une personne. Cadre légal, limites, cadrage {{prix.sprint}} € HT, sur devis.",
+  "description_en": "AI voice agent for SMBs: it picks up, answers from your sources, hands over to a person. Legal framework, limits, scoping €{{prix.sprint.en}} excl. VAT, on quote.",
+  "slug": "agent-vocal-ia",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07",
+  "category": "agents",
+  "tags": [
+    "agent-vocal-ia",
+    "agent-telephonique-ia",
+    "agent-ia",
+    "service-client",
+    "rgpd",
+    "ai-act"
+  ],
+  "sources": [
+    {
+      "name": "Règlement (UE) 2024/1689 (AI Act), articles 50 et 113, version publiée au Journal officiel, lu le 7 décembre 2026",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra",
+      "type": "state",
+      "publishedAt": "2024-07-12"
+    },
+    {
+      "name": "Règlement (UE) 2026/1744 (omnibus IA), modifications de l'AI Act, lu le 7 décembre 2026",
+      "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32026R1744",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, lignes directrices sur les obligations de transparence de l'article 50 (C(2026) 5054, 20 juillet 2026, non contraignantes), lues le 7 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/sites/default/files/2026-07/guidelines_on_the_implementation_of_the_transparency_obligations_for_certain_ai_systems_under_article_50_of_the_ai_act_bzptwqhk0ikg1dtlddap41psfy_131215.pdf",
+      "type": "state",
+      "publishedAt": "2026-07-20"
+    },
+    {
+      "name": "CNIL, prospection commerciale par téléphone (hors automate d'appel) : quelles sont les règles ? (10 juin 2026)",
+      "url": "https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles",
+      "type": "state",
+      "publishedAt": "2026-06-10"
+    },
+    {
+      "name": "CNIL, la prospection commerciale par courrier électronique, SMS-MMS et automate d'appel (10 juin 2026)",
+      "url": "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel",
+      "type": "state",
+      "publishedAt": "2026-06-10"
+    },
+    {
+      "name": "Légifrance, code de la consommation, article L. 223-1 (en vigueur depuis le 11 août 2026), lu le 7 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155931",
+      "type": "state"
+    },
+    {
+      "name": "DGCCRF, les règles du démarchage téléphonique s'imposant aux entreprises (27 juillet 2026), lue le 7 décembre 2026",
+      "url": "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises",
+      "type": "state",
+      "publishedAt": "2026-07-27"
+    },
+    {
+      "name": "CNIL Direct, enregistrement ou écoute des conversations téléphoniques : faut-il informer ses clients ?",
+      "url": "https://www.cnil.fr/fr/cnil-direct/question/enregistrement-ou-ecoute-des-conversations-telephoniques-faut-il-informer-ses",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, l'enregistrement des conversations téléphoniques afin d'établir la preuve de la formation d'un contrat (25 avril 2022)",
+      "url": "https://www.cnil.fr/fr/lenregistrement-des-conversations-telephoniques-afin-detablir-la-preuve-de-la-formation-dun-contrat",
+      "type": "state",
+      "publishedAt": "2022-04-25"
+    }
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Agent vocal IA et agent téléphonique pour PME",
+    "priceRange": "dès {{prix.sprint}} €",
+    "priceMin": 999
+  },
+  "faq_fr": [
+    {
+      "q": "Combien coûte un agent vocal IA ?",
+      "a": "Nous ne publions pas de prix d'agent vocal : il dépend du nombre d'appels, de la téléphonie et des outils à connecter. Le point de départ est un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours. La suite se chiffre sur devis, à {{prix.horaire}} € HT de l'heure, sur une estimation validée avec vous. La voix et la téléphonie sont facturées à part par leurs éditeurs, selon votre volume d'appels."
+    },
+    {
+      "q": "Faut-il dire à l'appelant qu'il parle à une IA ?",
+      "a": "Oui. L'article 50, paragraphe 1, de l'AI Act, applicable depuis le 2 août 2026, prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA, sauf si cela ressort clairement des circonstances. Nous mettons l'annonce dans la première phrase de l'agent, comme la Commission le recommande à l'oral dans ses lignes directrices, qui ne sont pas contraignantes."
+    },
+    {
+      "q": "Un agent vocal peut-il rappeler mes prospects ?",
+      "a": "Vers des particuliers, la prospection par téléphone exige leur consentement préalable depuis le 11 août 2026 (article L. 223-1 du code de la consommation). Vers des professionnels, la CNIL admet l'intérêt légitime quand le sujet a un rapport avec leur métier, avec information et droit d'opposition. Nous recommandons de commencer par les appels entrants."
+    },
+    {
+      "q": "Peut-on enregistrer les appels ?",
+      "a": "Si vous enregistrez ou écoutez les appels, la CNIL demande d'informer l'appelant au moment de l'appel : objectif, destinataires, droit d'opposition, droit d'accès, par un message en début d'appel complété par un renvoi vers votre site. Elle écarte l'enregistrement déclenché par défaut sur tous les appels quand il sert à prouver un contrat. Nous fixons pendant le cadrage ce qui est gardé et combien de temps."
+    },
+    {
+      "q": "Un agent vocal remplace-t-il mon standard ?",
+      "a": "Il le décharge. Il prend les appels répétitifs à faible enjeu, et passe à une personne les litiges, les urgences et tout ce que ses sources ne couvrent pas. Ce que devient le poste est votre décision, pas celle de l'agent."
+    },
+    {
+      "q": "Quelle différence avec un chatbot de service client ?",
+      "a": "La logique est la même : des sources écrites, des outils aux droits limités, des règles de passage à une personne. L'oral ajoute des difficultés propres, comme les noms et numéros à faire répéter, une ligne bruyante ou un appelant qui coupe la parole. Un chatbot écrit se lance souvent d'abord, l'agent vocal reprend ses règles."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "How much does an AI voice agent cost?",
+      "a": "We do not publish a price for voice agents: it depends on call volume, telephony and the tools to connect. The starting point is a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if it is signed within 30 days. What follows is quoted, at €{{prix.horaire}} per hour excl. VAT, on an estimate we validate with you. Voice and telephony are billed separately by their vendors, based on your call volume."
+    },
+    {
+      "q": "Must the caller be told they are talking to an AI?",
+      "a": "Yes. Article 50(1) of the AI Act, applicable since 2 August 2026, provides that people must be informed that they are interacting with an AI system, unless this is clear from the circumstances. We put the disclosure in the agent's first sentence, as the Commission recommends for voice in its non-binding guidelines."
+    },
+    {
+      "q": "Can a voice agent call my prospects back?",
+      "a": "Towards consumers, telephone prospecting requires their prior consent since 11 August 2026 (article L. 223-1 of the French Consumer Code). Towards businesses, the CNIL accepts legitimate interest when the subject relates to their profession, with information and a right to object. We recommend starting with inbound calls."
+    },
+    {
+      "q": "Can calls be recorded?",
+      "a": "If you record or listen to calls, the CNIL asks you to inform the caller at the time of the call: purpose, recipients, right to object, right of access, through a message at the start of the call and a pointer to your website. It rules out recording triggered by default on every call when it serves to prove a contract. During scoping we decide what is kept and for how long."
+    },
+    {
+      "q": "Does a voice agent replace my switchboard?",
+      "a": "It relieves it. It takes repetitive, low-stakes calls and hands disputes, emergencies and anything its sources do not cover to a person. What happens to the role is your decision, not the agent's."
+    },
+    {
+      "q": "How is it different from a customer service chatbot?",
+      "a": "The logic is the same: written sources, tools with limited rights, rules for handing over to a person. Speech adds its own difficulties, such as names and numbers to repeat, a noisy line or a caller who interrupts. A written chatbot often goes first, and the voice agent reuses its rules."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/mcp-standard-aube-paper.webp",
+        "alt_fr": "Une opératrice relie par des câbles un standard géant à trois machines posées au loin",
+        "alt_en": "A switchboard operator connects a giant switchboard by cables to three machines in the distance",
+        "side": "right"
+      },
+      "kicker_fr": "§ Agent vocal IA",
+      "kicker_en": "§ AI voice agent",
+      "h1_fr": "<i class=\"acc\">Agent vocal IA</i> pour PME : un standard qui décroche, une personne qui garde la main",
+      "h1_en": "<i class=\"acc\">AI voice agent</i> for SMBs: a switchboard that picks up, a person who stays in charge",
+      "lede_fr": "Un agent vocal IA, ou agent téléphonique IA, décroche à votre place, comprend la demande, répond depuis vos sources et passe l'appel à une personne quand il ne sait pas. Page sur devis : le cadrage coûte {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours.",
+      "lede_en": "An AI voice agent, or AI telephone agent, picks up for you, understands the request, answers from your sources and hands the call to a person when it does not know. On quote: scoping costs €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
+      "badges": [
+        {
+          "label_fr": "Appels entrants d'abord",
+          "label_en": "Inbound calls first"
+        },
+        {
+          "label_fr": "Annonce « IA » dès la première phrase",
+          "label_en": "\"AI\" disclosed in the first sentence"
+        },
+        {
+          "label_fr": "Passage à une personne",
+          "label_en": "Handover to a person"
+        },
+        {
+          "label_fr": "Sur devis",
+          "label_en": "On quote"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir le cadre légal",
+        "label_en": "See the legal framework",
+        "href": "#cadre-legal",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ In short",
+      "metrics": [
+        {
+          "value": "Sur devis",
+          "label_fr": "pas de prix d'agent vocal affiché : il dépend du volume d'appels et des outils",
+          "label_en": "no listed voice agent price: it depends on call volume and tools",
+          "emphasis": true
+        },
+        {
+          "value": "{{prix.sprint}} € HT",
+          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
+          "label_en": "10-hour scoping sprint, deducted from the project if signed within 30 days",
+          "emphasis": false
+        },
+        {
+          "value": "Appel entrant",
+          "label_fr": "le point de départ que nous recommandons",
+          "label_en": "the starting point we recommend",
+          "emphasis": false
+        },
+        {
+          "value": "À vous",
+          "label_fr": "scénarios d'appel, règles de passage et journal des appels",
+          "label_en": "call scripts, handover rules and call log",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Agent vocal IA, agent téléphonique IA, agent conversationnel téléphonique : quelle différence ?",
+      "question_en": "AI voice agent, AI telephone agent, conversational phone agent: what is the difference?",
+      "term_fr": "Agent vocal IA",
+      "term_en": "AI voice agent",
+      "answer_fr": "Un agent vocal IA tient une conversation par téléphone : il comprend la demande à l'oral, répond avec une voix de synthèse depuis vos sources et agit dans vos outils, agenda ou CRM. « Agent téléphonique IA » et « agent conversationnel téléphonique » désignent la même chose. Quand il ne sait pas, il passe l'appel à une personne.",
+      "answer_en": "An AI voice agent holds a conversation over the phone: it understands the request by ear, answers in a synthetic voice from your sources and acts in your tools, such as calendar or CRM. \"AI telephone agent\" and \"conversational phone agent\" mean the same thing. When it does not know, it hands the call to a person."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Ce que fait un agent vocal IA dans une PME</h2>\n<p>Le cas qui marche le mieux : l'appel entrant, répétitif, à faible enjeu. Le cabinet qui ne décroche pas pendant les rendez-vous, l'artisan sur un chantier, le service après-vente qui reçoit toujours la même question sur un délai. L'agent décroche, identifie la demande, répond depuis vos sources (horaires, conditions, état d'une commande), prend un rendez-vous dans l'agenda ou crée une fiche dans le CRM, puis laisse un résumé à une personne.</p>\n<p>C'est l'agent du <a href=\"/services/agent-support-client\">chatbot de service client</a>, avec la voix en plus : mêmes sources, mêmes règles d'escalade. Pour poser les termes avant de décider, lisez notre <a href=\"/ressources/guides/agent-ia-definition\">guide sur ce qu'est un agent IA</a> ; la mécanique des sources et des outils est celle de <a href=\"/services/agents-ia\">nos agents IA</a>.</p>\n<h2>Ce qu'il ne fait pas</h2>\n<p>Il ne tranche pas un litige, ne gère pas une urgence, n'annonce pas une mauvaise nouvelle. Il ne devine pas non plus : sans source, il le dit et passe l'appel. Et je déconseille de lui confier la prospection de particuliers par téléphone, pour une raison de droit qui compte plus que la technique (plus bas).</p>\n<h2>Où un agent téléphonique casse en premier</h2>\n<p>À l'oral, l'appelant n'a pas de page à relire. Trois points cèdent avant les autres. Les noms propres et les numéros : un nom de client, une adresse, une référence de commande, qu'il faut faire répéter ou épeler. La ligne : un chantier, une voiture, un haut-parleur. L'interruption : l'appelant coupe la parole, et l'agent doit s'arrêter au lieu de finir sa phrase. Nous les testons sur des appels de test avant tout lancement, pas sur vos clients.</p>",
+      "html_en": "<h2>What an AI voice agent does in an SMB</h2>\n<p>The case that works best: the inbound call, repetitive and low-stakes. The practice that cannot pick up during appointments, the craftsman on a site, the after-sales desk that gets the same question about a delay. The agent picks up, identifies the request, answers from your sources (opening hours, terms, order status), books an appointment in the calendar or creates a CRM record, then leaves a summary for a person.</p>\n<p>It is the agent behind the <a href=\"/services/agent-support-client\">customer service chatbot</a>, with a voice: same sources, same escalation rules. To set the terms first, read our <a href=\"/ressources/guides/agent-ia-definition\">guide to what an AI agent is</a>; the mechanics of sources and tools are those of <a href=\"/services/agents-ia\">our AI agents</a>.</p>\n<h2>What it does not do</h2>\n<p>It does not settle a dispute, handle an emergency or deliver bad news. It does not guess either: without a source, it says so and hands the call over. And I advise against giving it telephone prospecting of consumers, for a legal reason that matters more than the technology (below).</p>\n<h2>Where a phone agent breaks first</h2>\n<p>On the phone, the caller has no page to reread. Three points give way before the others. Proper names and numbers: a client name, an address, an order reference, which must be repeated or spelled. The line: a building site, a car, a speakerphone. Interruption: the caller talks over the agent, who must stop instead of finishing the sentence. We test them on test calls before any launch, not on your customers.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "anchor": "appel-entrant-sortant",
+      "kicker_fr": "§ Entrant ou sortant",
+      "kicker_en": "§ Inbound or outbound",
+      "heading_fr": "Quel appel confier à un agent vocal",
+      "heading_en": "Which calls to give a voice agent",
+      "caption_fr": "Lecture des fiches de la CNIL et de la DGCCRF de 2026. Un cas particulier se tranche avec votre DPO ou votre avocat.",
+      "caption_en": "Reading of the 2026 CNIL and DGCCRF guidance. A specific case is settled with your DPO or lawyer.",
+      "columns_fr": [
+        "Appel",
+        "Ce que disent les sources",
+        "Notre position"
+      ],
+      "columns_en": [
+        "Call",
+        "What the sources say",
+        "Our position"
+      ],
+      "rows_fr": [
+        [
+          "Un client ou un prospect vous appelle",
+          "L'IA doit être annoncée ; l'enregistrement, s'il existe, doit être signalé",
+          "Point de départ recommandé"
+        ],
+        [
+          "Rappel d'un client sur un contrat en cours",
+          "Exception au consentement quand l'appel a un rapport avec le contrat (CNIL)",
+          "Possible, avec un périmètre écrit"
+        ],
+        [
+          "Prospection d'un professionnel",
+          "Information et droit d'opposition ; intérêt légitime si le sujet touche sa profession (CNIL)",
+          "Possible, après avis de votre juriste"
+        ],
+        [
+          "Prospection d'un particulier",
+          "Consentement préalable obligatoire depuis le 11 août 2026, horaires et fréquence encadrés",
+          "À éviter avec un agent vocal"
+        ]
+      ],
+      "rows_en": [
+        [
+          "A customer or prospect calls you",
+          "The AI must be disclosed; recording, if any, must be flagged",
+          "Recommended starting point"
+        ],
+        [
+          "Call back to a customer on an ongoing contract",
+          "Exception to consent when the call relates to the contract (CNIL)",
+          "Possible, with a written scope"
+        ],
+        [
+          "Prospecting a business",
+          "Information and right to object; legitimate interest if the subject touches their profession (CNIL)",
+          "Possible, after your lawyer's opinion"
+        ],
+        [
+          "Prospecting a consumer",
+          "Prior consent mandatory since 11 August 2026, hours and frequency regulated",
+          "To avoid with a voice agent"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"cadre-legal\">Quel cadre légal pour un agent vocal IA ?</h2>\n<p>Trois textes reviennent. C'est notre lecture des sources officielles ; votre DPO ou votre avocat tranche pour votre cas.</p>\n<h3>L'appelant doit savoir qu'il parle à une IA</h3>\n<p>L'<a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra\" rel=\"noopener noreferrer\" target=\"_blank\">article 50 de l'AI Act</a> prévoit, à son paragraphe 1, que les systèmes destinés à interagir directement avec des personnes soient conçus pour les informer qu'elles parlent à une IA, sauf si cela ressort clairement des circonstances. Le règlement s'applique depuis le 2 août 2026. L'obligation pèse sur le fournisseur du système.</p>\n<p>Selon les <a href=\"https://ai-act-service-desk.ec.europa.eu/en/resources\" rel=\"noopener noreferrer\" target=\"_blank\">lignes directrices de la Commission</a>, non contraignantes, c'est celui qui développe un système d'IA, ou le fait développer, et le met en service sous son nom, y compris pour son propre usage : votre PME peut l'être. Les mêmes lignes citent les assistants vocaux comme exemple et recommandent, au téléphone, une déclaration à voix haute en début d'échange, répétée dans les échanges longs. Chez nous, c'est la première phrase de l'agent.</p>\n<h3>Prospecter par téléphone : le consentement avant l'appel</h3>\n<p>Depuis le 11 août 2026, <a href=\"https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles\" rel=\"noopener noreferrer\" target=\"_blank\">la CNIL</a> le rappelle : un consommateur ne peut être démarché par téléphone qu'avec son consentement préalable, sauf appel lié à un contrat en cours. L'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155931\" rel=\"noopener noreferrer\" target=\"_blank\">article L. 223-1 du code de la consommation</a> vise le démarchage fait directement ou par un tiers agissant pour le compte du professionnel. La <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de la DGCCRF</a> ajoute des jours et des horaires, une preuve du consentement à conserver, et la fin immédiate de l'appel si la personne s'oppose.</p>\n<p>Vers des professionnels, la CNIL parle d'information et de droit d'opposition, avec l'intérêt légitime possible quand l'appel a un rapport avec leur profession. La CNIL traite aussi <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel\" rel=\"noopener noreferrer\" target=\"_blank\">l'automate d'appel</a>. Qu'on y range ou non un agent vocal, le conseil ne change pas.</p>\n<h3>Ce que l'agent entend et garde</h3>\n<p>Dès que l'appel est enregistré ou écouté, la CNIL demande d'<a href=\"https://www.cnil.fr/fr/cnil-direct/question/enregistrement-ou-ecoute-des-conversations-telephoniques-faut-il-informer-ses\" rel=\"noopener noreferrer\" target=\"_blank\">informer l'appelant au moment de l'appel</a> : objectif, destinataires, droit d'opposition, droit d'accès. Pour la preuve d'un contrat, elle écarte <a href=\"https://www.cnil.fr/fr/lenregistrement-des-conversations-telephoniques-afin-detablir-la-preuve-de-la-formation-dun-contrat\" rel=\"noopener noreferrer\" target=\"_blank\">l'enregistrement déclenché par défaut sur tous les appels</a>. Le reste (base légale, durée de conservation, sous-traitants) se travaille avec la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">liste de points RGPD pour les agents IA</a> et le <a href=\"/ressources/guides/ai-act-pme-calendrier\">calendrier de l'AI Act pour une PME</a>.</p>\n<h3>Notre conseil : l'appel entrant d'abord</h3>\n<p>L'appelant qui vous appelle a pris l'initiative. Accueil, prise de rendez-vous, qualification, réponse aux questions fréquentes : ces cas ne relèvent pas du démarchage. Nous commençons là. Un agent qui rappelle des particuliers pour vendre est un autre projet, et il se joue d'abord chez votre juriste.</p>",
+      "html_en": "<h2 id=\"cadre-legal\">What legal framework for an AI voice agent?</h2>\n<p>Three texts come up. This is our reading of the official sources; your DPO or lawyer settles your case.</p>\n<h3>The caller must know they are talking to an AI</h3>\n<p><a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra\" rel=\"noopener noreferrer\" target=\"_blank\">Article 50 of the AI Act</a> provides, in paragraph 1, that systems intended to interact directly with people be designed to inform them that they are talking to an AI, unless this is clear from the circumstances. The regulation applies since 2 August 2026. The obligation falls on the provider of the system.</p>\n<p>According to the Commission's <a href=\"https://ai-act-service-desk.ec.europa.eu/en/resources\" rel=\"noopener noreferrer\" target=\"_blank\">guidelines</a>, which are not binding, that is whoever develops an AI system, or has it developed, and puts it into service under its own name, including for its own use: your company can be one. The same guidelines give voice assistants as an example and recommend, on the phone, a spoken statement at the start of the exchange, repeated in long exchanges. With us, it is the agent's first sentence.</p>\n<h3>Prospecting by phone: consent before the call</h3>\n<p>Since 11 August 2026, <a href=\"https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles\" rel=\"noopener noreferrer\" target=\"_blank\">the CNIL</a> reminds us that a consumer may be cold-called only with prior consent, except for a call tied to an ongoing contract. <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042155931\" rel=\"noopener noreferrer\" target=\"_blank\">Article L. 223-1 of the Consumer Code</a> covers solicitation made directly or by a third party acting on the professional's behalf. The <a href=\"https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/les-regles-du-demarchage-telephonique-simposant-aux-entreprises\" rel=\"noopener noreferrer\" target=\"_blank\">DGCCRF sheet</a> adds days and hours, proof of consent to keep, and an immediate end to the call if the person objects.</p>\n<p>Towards businesses, the CNIL speaks of information and a right to object, with legitimate interest possible when the call relates to their profession. The CNIL also covers <a href=\"https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel\" rel=\"noopener noreferrer\" target=\"_blank\">automated calling systems</a>. Whether or not a voice agent belongs there, the advice does not change.</p>\n<h3>What the agent hears and keeps</h3>\n<p>As soon as a call is recorded or listened to, the CNIL asks you to <a href=\"https://www.cnil.fr/fr/cnil-direct/question/enregistrement-ou-ecoute-des-conversations-telephoniques-faut-il-informer-ses\" rel=\"noopener noreferrer\" target=\"_blank\">inform the caller at the time of the call</a>: purpose, recipients, right to object, right of access. To prove a contract, it rules out <a href=\"https://www.cnil.fr/fr/lenregistrement-des-conversations-telephoniques-afin-detablir-la-preuve-de-la-formation-dun-contrat\" rel=\"noopener noreferrer\" target=\"_blank\">recording triggered by default on every call</a>. The rest (legal basis, retention period, processors) is worked through with the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a> and the <a href=\"/ressources/guides/ai-act-pme-calendrier\">AI Act timeline for an SMB</a>.</p>\n<h3>Our advice: inbound calls first</h3>\n<p>A caller who phones you took the initiative. Reception, booking, qualification, answers to frequent questions: these cases are not cold-calling. We start there. An agent that calls consumers back to sell is another project, and it is first played out with your lawyer.</p>"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper-2",
+      "kicker_fr": "§ Quand ne pas le faire",
+      "kicker_en": "§ When not to do it",
+      "heading_fr": "Je déconseille un agent vocal si",
+      "heading_en": "I advise against a voice agent if",
+      "items": [
+        {
+          "label_fr": "Vous voulez prospecter des particuliers par téléphone : sans consentement préalable, c'est interdit.",
+          "label_en": "You want to cold-call consumers: without prior consent, it is forbidden."
+        },
+        {
+          "label_fr": "Presque chaque appel est un cas particulier qui demande un expert.",
+          "label_en": "Nearly every call is a special case that needs an expert."
+        },
+        {
+          "label_fr": "Vos appelants sont souvent en situation d'urgence : une personne doit décrocher.",
+          "label_en": "Your callers are often in an emergency: a person must pick up."
+        },
+        {
+          "label_fr": "Vos procédures ne sont pas écrites, et personne n'a le temps de les écrire.",
+          "label_en": "Your procedures are not written and nobody has time to write them."
+        },
+        {
+          "label_fr": "Vous espérez que l'appelant ne remarque pas qu'il parle à une IA : il doit le savoir.",
+          "label_en": "You hope the caller will not notice they are talking to an AI: they must know."
+        }
+      ]
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Comment on cadre un projet",
+      "kicker_en": "§ How we scope a project",
+      "h2_fr": "Du premier appel à l'agent en service",
+      "h2_en": "From the first call to the agent in service",
+      "intro_fr": "Aucune durée n'est promise ici : elle dépend du nombre de scénarios d'appel et des outils à connecter, et elle s'écrit au cadrage.",
+      "intro_en": "No duration is promised here: it depends on the number of call scenarios and the tools to connect, and it is written down during scoping.",
+      "steps": [
+        {
+          "title_fr": "Audit gratuit",
+          "title_en": "Free audit",
+          "meta_fr": "45 minutes",
+          "meta_en": "45 minutes",
+          "body_fr": "Les appels que vous recevez, à quelle heure, pour quoi. Ce qu'un agent peut prendre, ce qui reste humain. Si un agent vocal n'est pas justifié, nous vous le disons.",
+          "body_en": "The calls you receive, when, for what. What an agent can take, what stays human. If a voice agent is not justified, we tell you."
+        },
+        {
+          "title_fr": "Sprint de cadrage",
+          "title_en": "Scoping sprint",
+          "meta_fr": "10 heures · {{prix.sprint}} € HT",
+          "meta_en": "10 hours · €{{prix.sprint.en}} excl. VAT",
+          "body_fr": "Scénarios d'appel écrits, règles de passage à une personne, annonce de l'IA et information de l'appelant rédigées, choix de la voix et de la téléphonie avec vous, premier scénario essayé sur des appels de test. Le montant est déduit du projet s'il est signé sous 30 jours.",
+          "body_en": "Written call scripts, handover rules, AI disclosure and caller information drafted, voice and telephony chosen with you, first scenario tried on test calls. The amount is deducted from the project if signed within 30 days."
+        },
+        {
+          "title_fr": "Devis",
+          "title_en": "Quote",
+          "meta_fr": "{{prix.horaire}} € HT de l'heure",
+          "meta_en": "€{{prix.horaire}} per hour excl. VAT",
+          "body_fr": "Le temps de projet est estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement. Vous validez l'estimation avant chaque sprint.",
+          "body_en": "Project time is estimated with you and delivered with AI: our agents orchestrate the development. You validate the estimate before each sprint."
+        },
+        {
+          "title_fr": "Mise en service progressive",
+          "title_en": "Gradual rollout",
+          "meta_fr": "Selon le volume",
+          "meta_en": "Depending on volume",
+          "body_fr": "Un seul type d'appel au début, aux heures où personne ne décroche. Le journal des appels est relu chaque semaine, les règles de passage corrigées.",
+          "body_en": "One call type at first, at hours when nobody picks up. The call log is reviewed weekly and the handover rules corrected."
+        }
+      ]
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper",
+      "kicker_fr": "§ Ce que vous gardez",
+      "kicker_en": "§ What you keep",
+      "title_fr": "Ce qui vous reste à la fin",
+      "title_en": "What you keep at the end",
+      "lead_fr": "L'agent peut changer d'outil de voix ou de téléphonie : ce qui vous appartient reste.",
+      "lead_en": "The agent can change voice or telephony tool: what belongs to you stays.",
+      "items": [
+        {
+          "title_fr": "Les scénarios d'appel",
+          "title_en": "The call scripts",
+          "body_fr": "Ce que l'agent répond, à quelle condition, avec quelle source.",
+          "body_en": "What the agent answers, under which condition, from which source.",
+          "format_fr": "SCÉNARIOS",
+          "format_en": "SCRIPTS"
+        },
+        {
+          "title_fr": "Les règles de passage",
+          "title_en": "The handover rules",
+          "body_fr": "Quand l'appel va à une personne, laquelle, avec quel résumé.",
+          "body_en": "When the call goes to a person, which one, with what summary.",
+          "format_fr": "RÈGLES",
+          "format_en": "RULES"
+        },
+        {
+          "title_fr": "Le texte d'annonce et d'information",
+          "title_en": "The disclosure and information text",
+          "body_fr": "La phrase qui annonce l'IA, l'information sur l'enregistrement, la page de renvoi.",
+          "body_en": "The sentence that discloses the AI, the recording information, the pointer page.",
+          "format_fr": "TEXTES",
+          "format_en": "TEXTS"
+        },
+        {
+          "title_fr": "Le journal des appels",
+          "title_en": "The call log",
+          "body_fr": "Les appels traités, les passages à une personne, les échecs, relisibles chaque semaine.",
+          "body_en": "Handled calls, handovers, failures, reviewable every week.",
+          "format_fr": "JOURNAL",
+          "format_en": "LOG"
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Deux façons d'engager",
+      "kicker_en": "§ Two ways to engage",
+      "h2_fr": "Prix d'un agent vocal IA : le cadrage, puis un devis",
+      "h2_en": "Price of an AI voice agent: scoping, then a quote",
+      "lede_fr": "Nous ne publions pas de prix d'agent vocal, parce qu'il dépend du volume d'appels, de la téléphonie et des outils branchés. Ce qui est fixe : le sprint de cadrage, déduit du projet signé sous 30 jours.",
+      "lede_en": "We do not publish a voice agent price, because it depends on call volume, telephony and connected tools. What is fixed: the scoping sprint, deducted from the project if signed within 30 days.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Scénarios d'appel et règles de passage écrits",
+            "Annonce de l'IA et information de l'appelant rédigées",
+            "Voix et téléphonie choisies avec vous",
+            "Un premier scénario essayé sur des appels de test"
+          ],
+          "features_en": [
+            "Call scripts and handover rules written",
+            "AI disclosure and caller information drafted",
+            "Voice and telephony chosen with you",
+            "A first scenario tried on test calls"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Agent en service",
+          "name_en": "Agent in service",
+          "price": "Sur devis",
+          "period_fr": "estimé avec vous · HT",
+          "period_en": "estimated with you · ex VAT",
+          "features_fr": [
+            "Temps de projet estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement",
+            "{{prix.horaire}} € HT de l'heure, estimation validée avant chaque sprint",
+            "Voix et téléphonie facturées par leurs éditeurs, selon votre volume d'appels",
+            "Vous gardez les scénarios, les accès et la documentation"
+          ],
+          "features_en": [
+            "Project time estimated with you and delivered with AI: our agents orchestrate the development",
+            "€{{prix.horaire}} per hour excl. VAT, estimate validated before each sprint",
+            "Voice and telephony billed by their vendors, based on your call volume",
+            "You keep the scripts, the access and the documentation"
+          ],
+          "cta": {
+            "label_fr": "Cadrer l'agent en service →",
+            "label_en": "Scope the agent in service →",
+            "href": "/contact?offer=agent-vocal-ia&intent=suite",
+            "variant": "ghost"
+          }
+        }
+      ],
+      "footnote_fr": "Pas d'abonnement, pas de captivité : les comptes de voix et de téléphonie sont ouverts à votre nom.",
+      "footnote_en": "No subscription, no lock-in: voice and telephony accounts are opened in your name."
+    },
+    {
+      "type": "eeat-panel",
+      "variant": "media",
+      "silo": "ops"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequently asked questions",
+      "h2_fr": "Agent vocal IA : vos questions",
+      "h2_en": "AI voice agent: your questions",
+      "items": [
+        {
+          "q_fr": "Combien coûte un agent vocal IA ?",
+          "a_fr": "Nous ne publions pas de prix d'agent vocal : il dépend du nombre d'appels, de la téléphonie et des outils à connecter. Le point de départ est un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours. La suite se chiffre sur devis, à {{prix.horaire}} € HT de l'heure, sur une estimation validée avec vous. La voix et la téléphonie sont facturées à part par leurs éditeurs, selon votre volume d'appels.",
+          "q_en": "How much does an AI voice agent cost?",
+          "a_en": "We do not publish a price for voice agents: it depends on call volume, telephony and the tools to connect. The starting point is a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if it is signed within 30 days. What follows is quoted, at €{{prix.horaire}} per hour excl. VAT, on an estimate we validate with you. Voice and telephony are billed separately by their vendors, based on your call volume."
+        },
+        {
+          "q_fr": "Faut-il dire à l'appelant qu'il parle à une IA ?",
+          "a_fr": "Oui. L'article 50, paragraphe 1, de l'AI Act, applicable depuis le 2 août 2026, prévoit que les personnes soient informées qu'elles interagissent avec un système d'IA, sauf si cela ressort clairement des circonstances. Nous mettons l'annonce dans la première phrase de l'agent, comme la Commission le recommande à l'oral dans ses lignes directrices, qui ne sont pas contraignantes.",
+          "q_en": "Must the caller be told they are talking to an AI?",
+          "a_en": "Yes. Article 50(1) of the AI Act, applicable since 2 August 2026, provides that people must be informed that they are interacting with an AI system, unless this is clear from the circumstances. We put the disclosure in the agent's first sentence, as the Commission recommends for voice in its non-binding guidelines."
+        },
+        {
+          "q_fr": "Un agent vocal peut-il rappeler mes prospects ?",
+          "a_fr": "Vers des particuliers, la prospection par téléphone exige leur consentement préalable depuis le 11 août 2026 (article L. 223-1 du code de la consommation). Vers des professionnels, la CNIL admet l'intérêt légitime quand le sujet a un rapport avec leur métier, avec information et droit d'opposition. Nous recommandons de commencer par les appels entrants.",
+          "q_en": "Can a voice agent call my prospects back?",
+          "a_en": "Towards consumers, telephone prospecting requires their prior consent since 11 August 2026 (article L. 223-1 of the French Consumer Code). Towards businesses, the CNIL accepts legitimate interest when the subject relates to their profession, with information and a right to object. We recommend starting with inbound calls."
+        },
+        {
+          "q_fr": "Peut-on enregistrer les appels ?",
+          "a_fr": "Si vous enregistrez ou écoutez les appels, la CNIL demande d'informer l'appelant au moment de l'appel : objectif, destinataires, droit d'opposition, droit d'accès, par un message en début d'appel complété par un renvoi vers votre site. Elle écarte l'enregistrement déclenché par défaut sur tous les appels quand il sert à prouver un contrat. Nous fixons pendant le cadrage ce qui est gardé et combien de temps.",
+          "q_en": "Can calls be recorded?",
+          "a_en": "If you record or listen to calls, the CNIL asks you to inform the caller at the time of the call: purpose, recipients, right to object, right of access, through a message at the start of the call and a pointer to your website. It rules out recording triggered by default on every call when it serves to prove a contract. During scoping we decide what is kept and for how long."
+        },
+        {
+          "q_fr": "Un agent vocal remplace-t-il mon standard ?",
+          "a_fr": "Il le décharge. Il prend les appels répétitifs à faible enjeu, et passe à une personne les litiges, les urgences et tout ce que ses sources ne couvrent pas. Ce que devient le poste est votre décision, pas celle de l'agent.",
+          "q_en": "Does a voice agent replace my switchboard?",
+          "a_en": "It relieves it. It takes repetitive, low-stakes calls and hands disputes, emergencies and anything its sources do not cover to a person. What happens to the role is your decision, not the agent's."
+        },
+        {
+          "q_fr": "Quelle différence avec un chatbot de service client ?",
+          "a_fr": "La logique est la même : des sources écrites, des outils aux droits limités, des règles de passage à une personne. L'oral ajoute des difficultés propres, comme les noms et numéros à faire répéter, une ligne bruyante ou un appelant qui coupe la parole. Un chatbot écrit se lance souvent d'abord, l'agent vocal reprend ses règles.",
+          "q_en": "How is it different from a customer service chatbot?",
+          "a_en": "The logic is the same: written sources, tools with limited rights, rules for handing over to a person. Speech adds its own difficulties, such as names and numbers to repeat, a noisy line or a caller who interrupts. A written chatbot often goes first, and the voice agent reuses its rules."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "RGPD et agents IA : 12 points à vérifier",
+          "title_en": "GDPR and AI agents: 12 points to check",
+          "lead_fr": "Base légale, durées de conservation, sous-traitants, avant de déployer.",
+          "lead_en": "Legal basis, retention periods, processors, before deploying.",
+          "href": "/ressources/guides/rgpd-agents-ia-checklist"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "AI Act pour PME : le calendrier",
+          "title_en": "AI Act for SMBs: the timeline",
+          "lead_fr": "Ce qui s'applique à vous, et à quelle date.",
+          "lead_en": "What applies to you, and from when.",
+          "href": "/ressources/guides/ai-act-pme-calendrier"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Chatbot de service client",
+          "title_en": "Customer service chatbot",
+          "lead_fr": "Le même agent à l'écrit : email, formulaire, chat.",
+          "lead_en": "The same agent in writing: email, form, chat.",
+          "href": "/services/agent-support-client"
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit IA gratuit",
+      "kicker_en": "§ Free AI audit",
+      "h2_fr": "Combien d'appels répétitifs recevez-vous chaque semaine ?",
+      "h2_en": "How many repetitive calls do you receive each week?",
+      "subtitle_fr": "Quarante-cinq minutes : vos appels, vos horaires, ce qu'un agent peut prendre. Vous repartez en sachant si un agent vocal est justifié à votre volume.",
+      "subtitle_en": "Forty-five minutes: your calls, your hours, what an agent can take. You leave knowing whether a voice agent is justified at your volume.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Agents IA pour entreprise",
+          "label_en": "AI agents for business",
+          "href": "/services/agents-ia",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
