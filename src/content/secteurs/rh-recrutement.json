@@ -1,0 +1,264 @@
+{
+  "title_fr": "IA recrutement : ce qu'une PME peut automatiser, et ce que l'AI Act encadre",
+  "seoTitle_fr": "IA recrutement : cas d'usage, AI Act, outils, prix",
+  "title_en": "AI recruitment: what an SME can automate, and what the AI Act governs",
+  "seoTitle_en": "AI recruitment: use cases, AI Act, tools, price",
+  "description_fr": "IA recrutement en PME : offre, planning d'entretiens, CV, relances, et ce que l'AI Act classe à haut risque. Audit gratuit de 45 minutes.",
+  "description_en": "AI recruitment in SMEs: job ad, interview scheduling, CVs, follow-ups, and what the AI Act classes as high-risk. Free 45-minute audit.",
+  "slug": "rh-recrutement",
+  "publishedAt": "2026-12-07",
+  "icp_fr": "PME qui recrutent et cabinets de recrutement",
+  "icp_en": "SMEs that hire and recruitment agencies",
+  "icpSize": {
+    "min": 10,
+    "max": 250
+  },
+  "pains_fr": [
+    {
+      "title": "Le candidat sans réponse",
+      "body": "Les candidatures arrivent par le site, par une annonce, par courriel. L'accusé de réception part quand quelqu'un y pense, et le candidat qui n'a rien reçu ne se plaint pas : il accepte une autre offre."
+    },
+    {
+      "title": "Le planning d'entretiens par courriel",
+      "body": "Trois créneaux proposés, deux refusés, un oublié. Chaque entretien coûte une demi-douzaine de messages avant d'avoir lieu."
+    },
+    {
+      "title": "Des CV dans toutes les boîtes",
+      "body": "Le CV est dans la messagerie du dirigeant, dans celle du manager et sur un bureau. Personne ne sait combien de temps il reste, ni qui peut le lire."
+    },
+    {
+      "title": "L'outil promet de trier, qui répond ?",
+      "body": "Un logiciel note les candidats en une seconde. Le jour où un candidat demande pourquoi il a été écarté, c'est l'employeur qui doit répondre, pas l'éditeur."
+    }
+  ],
+  "pains_en": [
+    {
+      "title": "The candidate with no reply",
+      "body": "Applications arrive through the website, an ad, email. The acknowledgement goes out when someone remembers, and the candidate who got nothing does not complain: they take another offer."
+    },
+    {
+      "title": "Interview scheduling by email",
+      "body": "Three slots proposed, two refused, one forgotten. Each interview costs half a dozen messages before it happens."
+    },
+    {
+      "title": "CVs in every inbox",
+      "body": "The CV is in the manager's mailbox, in the owner's and on a desk. Nobody knows how long it stays, or who may read it."
+    },
+    {
+      "title": "The tool promises to screen, who answers?",
+      "body": "Software scores candidates in a second. The day a candidate asks why they were rejected, the employer has to answer, not the vendor."
+    }
+  ],
+  "workflowsCible": [],
+  "kpis_fr": [
+    "réponse à chaque candidat",
+    "entretiens planifiés sans allers-retours",
+    "CV purgés à échéance"
+  ],
+  "kpis_en": [
+    "a reply to every candidate",
+    "interviews scheduled without round-trips",
+    "CVs purged on schedule"
+  ],
+  "metricsHero": [],
+  "visible": true,
+  "ctaPrimary_fr": "Réserver l'audit gratuit →",
+  "ctaPrimary_en": "Book a free AI audit →",
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Un outil qui classe les candidats est-il interdit ?",
+      "a": "Non, il est classé à haut risque (annexe III, point 4 a), sauf dérogation de l'article 6, paragraphe 3, examinée au cas par cas, et jamais si l'outil profile les candidats. Ses obligations s'appliquent à partir du 2 décembre 2027. Le code du travail et le RGPD s'appliquent déjà : information du candidat, finalité des données, pas de décision exclusivement automatisée."
+    },
+    {
+      "q": "Quels outils IA pour le recrutement, si je veux rester hors du haut risque ?",
+      "a": "Ceux qui font de la logistique : accusés de réception, planning des entretiens, premier jet d'offre relu, trame d'entretien, rangement des CV avec date de purge, relances. Vérifiez deux choses chez tout outil du marché : qu'il ne note ni ne classe les candidats, et qu'il ne cible pas la diffusion de vos offres, car l'annexe III cite aussi la publication d'offres d'emploi ciblées."
+    },
+    {
+      "q": "Faut-il dire aux candidats qu'une IA intervient ?",
+      "a": "Oui pour les méthodes et techniques d'aide au recrutement : le code du travail impose d'informer expressément le candidat avant leur mise en œuvre (L1221-8). La CNIL ajoute d'informer des décisions automatisées, comme un tri algorithmique. Un accusé de réception rédigé avec l'aide d'un outil ne tranche rien, mais l'outil et ses données se déclarent dans l'information donnée aux candidats."
+    },
+    {
+      "q": "Un outil d'IA de recrutement change-t-il quelque chose pour le CSE ?",
+      "a": "La CNIL demande d'informer le CSE avant d'utiliser ou de modifier des méthodes ou techniques d'aide au recrutement. À partir du 2 décembre 2027, l'AI Act ajoute pour les systèmes à haut risque l'information des représentants des travailleurs avant la mise en service. Posez la question à votre conseil en droit social avant le pilote ; nous lui remettons la description technique."
+    },
+    {
+      "q": "Combien de temps garder les CV ?",
+      "a": "La CNIL admet qu'un candidat non retenu reste dans un vivier deux ans au plus en principe à compter du dernier contact, à condition qu'il en ait été informé. C'est pourquoi nous rangeons les CV avec une date de purge dès le premier jour."
+    },
+    {
+      "q": "Combien coûte l'automatisation du recrutement ?",
+      "a": "L'audit est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur une tâche choisie ensemble, accusés de réception ou planning d'entretiens par exemple. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour la suite."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is a tool that ranks candidates banned?",
+      "a": "No, it is classed as high-risk (Annex III, point 4(a)), unless the article 6(3) derogation applies, examined case by case, and never if the tool profiles candidates. Its obligations apply from 2 December 2027. The labour code and GDPR already apply: informing the candidate, purpose of the data, no solely automated decision."
+    },
+    {
+      "q": "Which AI tools for recruitment if I want to stay out of high risk?",
+      "a": "Those that do logistics: acknowledgements, interview scheduling, a reviewed first draft of the job ad, interview outline, filing CVs with a purge date, follow-ups. Check two things on any market tool: that it neither scores nor ranks candidates, and that it does not target the distribution of your job ads, since Annex III also cites placing targeted job advertisements."
+    },
+    {
+      "q": "Do we have to tell candidates that AI is involved?",
+      "a": "Yes for recruitment aid methods and techniques: the labour code requires expressly informing the candidate before they are used (L1221-8). The CNIL adds informing about automated decisions, such as algorithmic screening. An acknowledgement drafted with a tool decides nothing, but the tool and its data are declared in the information given to candidates."
+    },
+    {
+      "q": "Does an AI recruitment tool change anything for the works council (CSE)?",
+      "a": "The CNIL asks to inform the CSE before using or changing recruitment aid methods or techniques. From 2 December 2027, the AI Act adds, for high-risk systems, informing workers' representatives before the system is put into service. Ask your employment law counsel before the pilot; we hand them the technical description."
+    },
+    {
+      "q": "How long can we keep CVs?",
+      "a": "The CNIL accepts that an unsuccessful candidate stays in a talent pool for two years at most as a rule from the last contact, provided they were informed. That is why we file CVs with a purge date from day one."
+    },
+    {
+      "q": "How much does recruitment automation cost?",
+      "a": "The audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on a task chosen together, such as acknowledgements or interview scheduling. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT per hour for what follows."
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>IA recrutement : ce qu'elle automatise, ce qu'elle laisse à une personne</h2>\n<p>L'IA recrutement automatise la logistique : offre, accusés de réception, planning des entretiens, rangement des CV, relances. Elle ne choisit pas les candidats. L'AI Act classe à haut risque l'analyse, le filtrage et l'évaluation des candidatures : nous automatisons ce qui précède et suit, et nous ne mettons pas en place de tri sans cadre de conformité posé avant.</p>\n<p>L'automatisation des processus RH au sens large (arrivée d'un salarié, rappels d'échéances, paie, congés) a sa <a href=\"/cas-usages/rh\">page dédiée</a>. Celle-ci traite du recrutement, là où l'AI Act classe des usages à haut risque. Si vous recrutez quelques postes par an, la première tâche à confier à un outil est l'accusé de réception, parce qu'un candidat sans réponse finit par accepter une autre offre. Le tri n'est pas la première tâche.</p>",
+      "html_en": "<h2>AI recruitment: what it automates, what it leaves to a person</h2>\n<p>AI recruitment automates the logistics: writing the job ad, acknowledgements, interview scheduling, filing CVs, follow-ups. It does not choose candidates. The AI Act classes as high-risk the analysis, filtering and evaluation of applications: we automate what comes before and after, and we do not set up screening without a compliance framework laid down first.</p>\n<p>HR process automation in the wider sense (a new hire's arrival, deadline reminders, payroll, leave) has its <a href=\"/cas-usages/rh\">own page</a>. This one covers recruitment, where the AI Act classes uses as high-risk. If you hire a few people a year, the first task to give a tool is the acknowledgement, because a candidate with no reply ends up taking another offer. Screening is not the first task.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2>Sept tâches, l'outil, ce que ça change, le risque</h2>\n<p>Le niveau de risque est notre appréciation, avec le renvoi à l'AI Act quand il y a lieu ; ce n'est pas une classification officielle. Les trois outils sont ceux que nous utilisons : Claude, n8n et l'agent sur mesure.</p>\n<table><thead><tr><th>Tâche</th><th>Outil</th><th>Ce que ça change</th><th>Risque</th></tr></thead><tbody><tr><td>Accusé de réception et réponse aux questions courantes des candidats</td><td>n8n et Claude</td><td>Chaque candidat reçoit une réponse, sans que le recruteur y passe sa journée</td><td>Faible</td></tr><tr><td>Planning des entretiens : créneaux, convocations, rappels</td><td>n8n</td><td>Moins d'allers-retours par courriel</td><td>Faible</td></tr><tr><td>Premier jet de l'offre d'emploi depuis la fiche de poste</td><td>Claude</td><td>Le recruteur relit au lieu de partir d'une page blanche</td><td>Faible : relire les critères pour écarter toute formulation discriminatoire</td></tr><tr><td>Trame d'entretien tirée du poste</td><td>Claude</td><td>Les mêmes questions pour chaque candidat</td><td>Faible : les questions restent liées à l'emploi</td></tr><tr><td>Rangement des CV dans une base consultable, avec date de purge</td><td>n8n</td><td>Un vivier retrouvable, purgé à échéance</td><td>Moyen : données personnelles, durée de conservation</td></tr><tr><td>Résumé d'un CV pour le recruteur</td><td>Claude</td><td>Une lecture plus rapide du dossier</td><td>Moyen à élevé : dépend de ce que le résumé met en avant, à qualifier avant de lancer</td></tr><tr><td>Tri, notation ou classement des candidats</td><td>Agent sur mesure</td><td>Une liste restreinte produite par la machine</td><td>Élevé : annexe III, point 4 a) ; nous ne le mettons pas en place sans cadre de conformité posé avant</td></tr></tbody></table>\n<p>Les cinq premières lignes sont de la logistique : elles ne décident rien sur une personne. Les deux dernières touchent au cœur du règlement, et la section suivante dit pourquoi.</p>",
+      "html_en": "<h2>Seven tasks, the tool, what changes, the risk</h2>\n<p>The risk level is our own judgement, with a reference to the AI Act where relevant; it is not an official classification. The three tools are the ones we use: Claude, n8n and the custom agent.</p>\n<table><thead><tr><th>Task</th><th>Tool</th><th>What changes</th><th>Risk</th></tr></thead><tbody><tr><td>Acknowledgement and answers to candidates' common questions</td><td>n8n and Claude</td><td>Every candidate gets a reply, without the recruiter spending the day on it</td><td>Low</td></tr><tr><td>Interview scheduling: slots, invitations, reminders</td><td>n8n</td><td>Fewer email round-trips</td><td>Low</td></tr><tr><td>First draft of the job ad from the job description</td><td>Claude</td><td>The recruiter reviews instead of starting from a blank page</td><td>Low: check the criteria to rule out any discriminatory wording</td></tr><tr><td>Interview outline drawn from the role</td><td>Claude</td><td>The same questions for every candidate</td><td>Low: questions stay linked to the job</td></tr><tr><td>Filing CVs in a searchable base, with a purge date</td><td>n8n</td><td>A talent pool you can search, purged on schedule</td><td>Medium: personal data, retention period</td></tr><tr><td>CV summary for the recruiter</td><td>Claude</td><td>Faster reading of the file</td><td>Medium to high: depends on what the summary highlights, to be qualified before launch</td></tr><tr><td>Screening, scoring or ranking candidates</td><td>Custom agent</td><td>A shortlist produced by the machine</td><td>High: Annex III, point 4(a); we do not set it up without a compliance framework laid down first</td></tr></tbody></table>\n<p>The first five lines are logistics: they decide nothing about a person. The last two touch the core of the regulation, and the next section says why.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>AI Act, RGPD, code du travail : ce qui encadre l'IA en recrutement</h2>\n<p>L'annexe III de l'<a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">AI Act</a> range en haut risque, au point 4 a), les systèmes destinés au recrutement ou à la sélection de personnes physiques, « en particulier pour publier des offres d'emploi ciblées, analyser et filtrer les candidatures et évaluer les candidats ». Le point 4 b) ajoute les décisions sur les conditions de travail, la promotion ou le licenciement, l'attribution de tâches d'après le comportement individuel, et le suivi et l'évaluation des performances.</p>\n<p>Un système de l'annexe III n'est pas à haut risque lorsqu'il ne présente pas de risque important pour les droits fondamentaux, et l'article 6, paragraphe 3, le retient dès qu'une de ces quatre conditions est remplie : une tâche procédurale étroite ; l'amélioration du résultat d'une activité humaine déjà réalisée ; la détection d'écarts par rapport aux habitudes de décision, sans se substituer à l'évaluation humaine ; une tâche préparatoire à une évaluation. Il reste toujours à haut risque s'il effectue un profilage de personnes physiques, et le fournisseur qui invoque la dérogation documente son évaluation. C'est ce qui sépare le planning d'entretiens, au cas par cas, du classement de candidats.</p>\n<p>Le <a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj\" rel=\"noopener noreferrer\" target=\"_blank\">règlement (UE) 2026/1744</a> fixe au 2 décembre 2027 l'application des obligations des systèmes de l'annexe III, au lieu du 2 août 2026 prévu au départ. Deux règles ne dépendent pas de cette date. Depuis le 2 février 2025, l'AI Act interdit d'utiliser un système pour inférer les émotions d'une personne sur le lieu de travail, sauf raisons médicales ou de sécurité (article 5, paragraphe 1, point f) : la question se pose pour tout outil qui prétend lire les émotions d'un candidat en entretien vidéo. Et l'article 4 impose aux déployeurs de prendre des mesures pour favoriser le développement de la maîtrise de l'IA par leur personnel. À partir de décembre 2027, l'employeur qui met en service un système à haut risque sur le lieu de travail devra aussi informer les représentants des travailleurs et les travailleurs concernés (article 26, paragraphe 7).</p>\n<p>Le droit français s'applique sans attendre. Dans le <a href=\"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006189415/\" rel=\"noopener noreferrer\" target=\"_blank\">code du travail</a>, les informations demandées à un candidat ne peuvent avoir pour finalité que d'apprécier sa capacité à occuper l'emploi ou ses aptitudes professionnelles (L1221-6). Le candidat est expressément informé, avant leur mise en œuvre, des méthodes et techniques d'aide au recrutement utilisées à son égard, qui doivent être pertinentes au regard de la finalité (L1221-8). Aucune information le concernant ne peut être collectée par un dispositif qu'il ne connaît pas (L1221-9). Et personne ne peut être écarté d'une procédure de recrutement pour l'un des motifs que liste l'<a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045391841\" rel=\"noopener noreferrer\" target=\"_blank\">article L1132-1</a>.</p>\n<p>Le <a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" rel=\"noopener noreferrer\" target=\"_blank\">RGPD</a> donne à chacun le droit de ne pas faire l'objet d'une décision fondée exclusivement sur un traitement automatisé qui produit des effets juridiques ou l'affecte de manière significative (article 22). Pour un recrutement en PME, la <a href=\"https://cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a> demande d'informer les candidats, y compris de l'existence d'une prise de décision automatisée comme une solution algorithmique de tri, d'informer le CSE avant d'utiliser ou de modifier des méthodes d'aide au recrutement, et de limiter la conservation : un candidat non retenu peut figurer dans un vivier deux ans au plus en principe à compter du dernier contact, s'il en a été informé. Pour savoir quand consulter le CSE, voir <a href=\"/blog/consultation-cse-ia\">notre billet sur la consultation du CSE avant un outil d'IA</a>.</p>",
+      "html_en": "<h2>AI Act, GDPR, labour code: what frames AI in recruitment</h2>\n<p>Annex III of the <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">AI Act</a> lists as high-risk, in point 4(a), systems intended for the recruitment or selection of natural persons, in particular to place targeted job advertisements, to analyse and filter job applications, and to evaluate candidates. Point 4(b) adds decisions on working conditions, promotion or termination, the allocation of tasks based on individual behaviour, and the monitoring and evaluation of performance.</p>\n<p>An Annex III system is not high-risk when it poses no significant risk to fundamental rights, and article 6(3) accepts this as soon as one of four conditions is met: a narrow procedural task; improving the result of a previously completed human activity; detecting deviations from usual decision-making patterns without replacing human assessment; a task preparatory to an assessment. It always remains high-risk if it profiles natural persons, and the provider relying on the derogation documents its assessment. That is what separates interview scheduling, case by case, from ranking candidates.</p>\n<p><a href=\"https://eur-lex.europa.eu/eli/reg/2026/1744/oj\" rel=\"noopener noreferrer\" target=\"_blank\">Regulation (EU) 2026/1744</a> sets 2 December 2027 as the date from which the obligations for Annex III systems apply, instead of the 2 August 2026 originally planned. Two rules do not depend on that date. Since 2 February 2025, the AI Act prohibits using a system to infer the emotions of a person in the workplace, except for medical or safety reasons (article 5(1)(f)): the question arises for any tool claiming to read a candidate's emotions in a video interview. And article 4 requires deployers to take measures to promote the development of AI literacy among their staff. From December 2027, an employer putting a high-risk system into service in the workplace will also have to inform workers' representatives and the workers concerned (article 26(7)).</p>\n<p>French law applies without waiting. Under the <a href=\"https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006072050/LEGISCTA000006189415/\" rel=\"noopener noreferrer\" target=\"_blank\">labour code</a>, the information asked of a candidate may only serve to assess their ability to hold the job or their professional skills (L1221-6). The candidate is expressly informed, before they are used, of the recruitment aid methods and techniques applied to them, which must be relevant to their purpose (L1221-8). No information about a candidate may be collected by a system they do not know about (L1221-9). And no one may be excluded from a recruitment procedure on any of the grounds listed in <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045391841\" rel=\"noopener noreferrer\" target=\"_blank\">article L1132-1</a>.</p>\n<p>The <a href=\"https://eur-lex.europa.eu/eli/reg/2016/679/oj\" rel=\"noopener noreferrer\" target=\"_blank\">GDPR</a> gives everyone the right not to be subject to a decision based solely on automated processing that produces legal effects or similarly significantly affects them (article 22). For recruitment in an SME, the <a href=\"https://cnil.fr/fr/recrutement-et-donnees-personnelles-dans-les-tpepme-cinq-questions-incontournables-se-poser\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a> asks to inform candidates, including of automated decision-making such as an algorithmic screening solution, to inform the works council (CSE) before using or changing recruitment aid methods, and to limit retention: an unsuccessful candidate may stay in a talent pool for two years at most as a rule from the last contact, if informed. To know when to consult the CSE, see <a href=\"/blog/consultation-cse-ia\">our post on consulting the CSE before an AI tool</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Outils IA recrutement : ce que vendent Teamtailor et Workable, et la question du déployeur</h2>\n<p><a href=\"https://www.teamtailor.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Teamtailor</a> se présente comme un logiciel de suivi des candidatures, « l'ATS derrière les bons recrutements », avec un module d'IA qui « repère les bons profils, rédige les annonces, résume les CV ». <a href=\"https://www.workable.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Workable</a> décrit un logiciel de recrutement et de RH piloté par des agents : l'un évalue chaque candidat entrant sur jusqu'à 14 critères de poste, note chaque candidat dès sa candidature avec le raisonnement affiché, fait avancer automatiquement les profils forts et écarte les refus évidents, chaque décision pouvant être modifiée.</p>\n<p>Ces outils ne sont pas interdits. Mais « analyser et filtrer les candidatures » et « évaluer les candidats » sont les termes mêmes de l'annexe III, point 4 a) : la dérogation de l'article 6, paragraphe 3 se juge outil par outil. Si vous en achetez un, demandez à l'éditeur sa classification, sa documentation et la manière dont le candidat est informé. L'information du candidat vous incombe.</p>\n<p>Si un ATS couvre déjà votre suivi des candidatures, gardez-le. Nous travaillons ce qui l'entoure chez vous : l'accusé de réception, le planning des entretiens, le rangement et la purge des CV, les relances.</p>",
+      "html_en": "<h2>AI recruitment tools: what Teamtailor and Workable sell, and the deployer's question</h2>\n<p><a href=\"https://www.teamtailor.com/fr/\" rel=\"noopener noreferrer\" target=\"_blank\">Teamtailor</a> presents itself as applicant tracking software, the ATS behind good hires, with an AI module that spots the right profiles, writes job ads, summarises CVs. <a href=\"https://www.workable.com/\" rel=\"noopener noreferrer\" target=\"_blank\">Workable</a> describes recruiting and HR software run by agents: one evaluates every inbound candidate against up to 14 job criteria, scores each candidate as they apply with the reasoning shown, automatically advances strong fits and routes out clear rejections, and each call can be overridden.</p>\n<p>These tools are not banned. But analyse and filter applications and evaluate candidates are the very terms of Annex III, point 4(a): the article 6(3) derogation is judged tool by tool. If you buy one, ask the vendor for its classification, its documentation and how the candidate is informed. Informing the candidate is on you.</p>\n<p>If an ATS already covers your application tracking, keep it. We work on what surrounds it in your company: acknowledgements, interview scheduling, filing and purging CVs, follow-ups.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Ce que nous montrons, et ce que nous ne montrons pas</h2>\n<p>Notre page <a href=\"/cas-usages/rh\">automatisation RH</a> détaille l'administratif (arrivée d'un salarié, rappels d'échéances, éléments de paie) et ce que nous refusons d'y mettre. Aucun résultat de recrutement n'est avancé ici, et nous n'en annonçons aucun. Un prototype testé sur vos propres échanges avec des candidats vaut mieux qu'une promesse.</p>\n<p>Si l'équipe qui recrute doit apprendre à utiliser ces outils, <a href=\"/blog/formation-ia-rh-pme\">le programme à exiger d'une formation IA RH</a> liste ce qu'il faut y trouver.</p>",
+      "html_en": "<h2>What we show, and what we do not</h2>\n<p>Our <a href=\"/cas-usages/rh\">HR automation</a> page details the admin side (a new hire's arrival, deadline reminders, payroll items) and what we refuse to put in it. No recruitment result is claimed here, and we announce none. A prototype tested on your own exchanges with candidates is worth more than a promise.</p>\n<p>If the team that recruits needs to learn these tools, <a href=\"/blog/formation-ia-rh-pme\">the programme to demand from an HR AI training</a> lists what it should include.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> : nous suivons une offre de sa publication à la signature et nous vous disons ce qui peut partir en prototype. La suite relève d'une <a href=\"/services/automatisations\">automatisation</a>, d'un <a href=\"/services/agents-ia\">agent IA</a> pour les réponses aux candidats, ou d'une <a href=\"/services/base-de-connaissance-ia\">base de connaissance</a> pour les questions courantes. Les prix sont plus haut et sur la page des <a href=\"/tarifs\">tarifs</a>. Avant de brancher quoi que ce soit sur des CV, la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">liste de contrôle RGPD pour un agent IA</a> donne les points à vérifier.</p>",
+      "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>: we follow a job opening from posting to signature and tell you what can go into a prototype. What follows is an <a href=\"/services/automatisations\">automation</a>, an <a href=\"/services/agents-ia\">AI agent</a> for replies to candidates, or a <a href=\"/services/base-de-connaissance-ia\">knowledge base</a> for common questions. Prices are above and on the <a href=\"/tarifs\">pricing</a> page. Before connecting anything to CVs, the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for an AI agent</a> gives the points to check.</p>"
+    }
+  ],
+  "methodSteps": [
+    {
+      "num": "01",
+      "label_fr": "Audit gratuit de 45 minutes",
+      "label_en": "Free 45-minute audit",
+      "body_fr": "On suit une offre de sa publication à la signature : où arrivent les candidatures, qui répond, où traînent les CV. Vous repartez avec une carte écrite des étapes que l'IA peut prendre et de celles qui restent à une personne, même si nous ne travaillons pas ensemble.",
+      "body_en": "We follow a job opening from posting to signature: where applications arrive, who replies, where CVs sit. You leave with a written map of the steps AI can take on and those that stay with a person, even if we do not work together."
+    },
+    {
+      "num": "02",
+      "label_fr": "Sprint de cadrage : un prototype sur une tâche de logistique",
+      "label_en": "Scoping sprint: a prototype on a logistics task",
+      "body_fr": "Dix heures pour cadrer la première tâche, accusés de réception ou planning d'entretiens, et la faire tourner sur de vrais échanges. Vous repartez avec un prototype testé, la liste de ce que l'outil lit, la durée de conservation prévue et la manière dont le candidat est informé.",
+      "body_en": "Ten hours to scope the first task, acknowledgements or interview scheduling, and run it on real exchanges. You leave with a tested prototype, a list of what the tool reads, the planned retention period and how the candidate is informed."
+    },
+    {
+      "num": "03",
+      "label_fr": "Pilote : en production sur vos outils",
+      "label_en": "Pilot: in production on your tools",
+      "body_fr": "La tâche tourne dans vos outils, avec une validation humaine avant tout envoi sensible et un journal des actions. Le pilote démarre dès {{prix.pilote}} € HT.",
+      "body_en": "The task runs in your tools, with human approval before anything sensitive goes out and an action log. The pilot starts from {{prix.pilote.en}} € ex VAT."
+    },
+    {
+      "num": "04",
+      "label_fr": "Suivi sur vos propres chiffres",
+      "label_en": "Tracking on your own figures",
+      "body_fr": "Un tableau tient trois comptes : candidatures reçues, réponses envoyées, entretiens planifiés. Vous voyez ce que l'outil change chez vous, sans résultat promis d'avance.",
+      "body_en": "A simple dashboard keeps three counts: applications received, replies sent, interviews scheduled. You see what the tool changes in your company, with no result promised in advance."
+    }
+  ],
+  "offer_sections": [
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "layout": "grid-asym",
+      "colRatio": "2-3",
+      "kicker_fr": "§ Du prototype à la production",
+      "kicker_en": "§ From prototype to production",
+      "h2_fr": "Prix de l'automatisation du recrutement par l'IA",
+      "h2_en": "Price of AI recruitment automation",
+      "lede_fr": "Un sprint de cadrage à prix fixe d'abord, sur une tâche de logistique. Le pilote ne s'engage que si le prototype tient.",
+      "lede_en": "We start with a fixed-price scoping sprint on a logistics task. Going into production is part of the pilot. You keep everything.",
+      "tiers": [
+        {
+          "name_fr": "Sprint de cadrage",
+          "name_en": "Scoping sprint",
+          "price": "{{prix.sprint}} €",
+          "period_fr": "10 h · HT",
+          "period_en": "10 h · ex VAT",
+          "features_fr": [
+            "Cadrage de la première tâche : accusés de réception, planning d'entretiens ou premier jet d'offre",
+            "Un prototype testé sur de vrais échanges avec des candidats",
+            "Information des candidats et durée de conservation notées dès le cadrage",
+            "Un plan et un temps estimé pour la mise en production"
+          ],
+          "features_en": [
+            "Scoping of the first task: acknowledgements, interview scheduling or first draft of the job ad",
+            "A prototype tested on real exchanges with candidates",
+            "Candidate information and retention period noted at scoping",
+            "A plan and an estimated time for going into production"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Pilote",
+          "name_en": "Pilot",
+          "price": "dès {{prix.pilote}} €",
+          "period_fr": "mise en production · HT",
+          "period_en": "going into production · ex VAT",
+          "features_fr": [
+            "La tâche en production, branchée à vos outils",
+            "Validation humaine avant tout envoi sensible, journal des actions",
+            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Vous gardez les workflows, les accès et les données"
+          ],
+          "features_en": [
+            "The task in production, wired to your tools",
+            "Human approval before anything sensitive goes out, action log",
+            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "You keep the workflows, the access and the data"
+          ],
+          "cta": {
+            "label_fr": "Cadrer la suite →",
+            "label_en": "Scope what follows →",
+            "href": "/contact?offer=automatisations&intent=suite",
+            "variant": "ghost"
+          }
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-07"
+}
