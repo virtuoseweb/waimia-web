@@ -80,6 +80,11 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // le 2026-10-05, startup-logiciel en noindex faute de cas éditeur réel). Pages statiques renommées
   // `_index.astro` (src/pages/secteurs, src/pages/demonstrations) pour sortir du routing.
   '/secteurs': '/services',
+  // Doublons orphelins relevés au chap. 06.3 du pack du 6/12 (A3) : servis en 404 depuis la refonte,
+  // présents dans le crawl de la carte thématique. Un seul saut vers la page canonique.
+  '/formations/formations': '/formations',
+  '/audits/audit-ia-pme': '/audit-ia-pme',
+  '/audits/conformite-ia': '/conformite-ia',
   '/demonstrations': '/services',
   // Fusion dans le guide ChatGPT dots (S46, 6 décembre 2026) : les deux billets se faisaient
   // concurrence avec le guide sur les mêmes requêtes (« chatgpt dots », « chatgpt dots france »,
