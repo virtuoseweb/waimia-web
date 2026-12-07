@@ -17,6 +17,7 @@ import { blogHeroIllustration } from '../../lib/hero-illustrations';
 import { buildEssayProps, type EssayContext } from '../../lib/templates/essay';
 import { siloLabel } from '../../data/taxonomies';
 import { formatNewsDateTime } from '../../lib/news';
+import { planCta } from '../../lib/cta-intent';
 
 export async function getStaticPaths() {
   const entries = await getLiveCollection('blog');
@@ -131,8 +132,10 @@ const ctx: EssayContext = {
   relatedOffresData,
 };
 const essayProps = buildEssayProps(ctx);
+// CTA du milieu et de fin selon l'intention de lecture (champ `cta_intent`, sinon défaut calculé).
+const ctaPlan = planCta({ collection: 'blog', id: entry.id, category: d.category, type: d.type, cta_intent: d.cta_intent, lead_magnet: d.lead_magnet });
 ---
-<EssayTemplate {...essayProps} midCta quickCall callPromise={{ fr: d.callPromise_fr, en: d.callPromise_en }} seoTitle={d.seoTitle_fr} noindex={d.seo?.noindex}>
+<EssayTemplate {...essayProps} midCta ctaPlan={ctaPlan} quickCall callPromise={{ fr: d.callPromise_fr, en: d.callPromise_en }} seoTitle={d.seoTitle_fr} noindex={d.seo?.noindex}>
   <Fragment slot="headline">{d.h1_fr ?? d.title_fr}</Fragment>
   <Fragment slot="lede">{d.description_fr}</Fragment>
   <Fragment slot="body" set:html={bodyHtml} />
