@@ -1,10 +1,10 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
   "title_fr": "Agent IA de traitement de documents · Waimia",
-  "seoTitle_fr": "Agent IA de traitement de documents : factures, contrats",
+  "seoTitle_fr": "Automatisation des factures par agent IA : devis, contrats",
   "title_en": "AI document processing agent · Waimia",
-  "description_fr": "Agent IA qui lit vos factures, devis et contrats, extrait les champs, crée l'écriture, relecture humaine sous le seuil. Dès {{prix.sprint}} € HT. Audit gratuit.",
-  "description_en": "AI agent that reads invoices, quotes and contracts, extracts fields, creates the entry, human review under the threshold. From €{{prix.sprint.en}} excl. VAT. Free audit.",
+  "description_fr": "Automatisation des factures : un agent IA lit factures, devis et contrats, extrait les champs, crée l'écriture, relecture humaine sous le seuil. Dès {{prix.sprint}} € HT.",
+  "description_en": "Invoice automation: an AI agent reads invoices, quotes and contracts, extracts fields, creates the entry, human review under the threshold. From €{{prix.sprint.en}} excl. VAT.",
   "slug": "agent-traitement-documents",
   "publishedAt": "2026-10-12T00:00:00.000Z",
   "updatedAt": "2026-11-11",
@@ -88,9 +88,9 @@
       "background": "paper",
       "kicker_fr": "§ Agent de traitement de documents",
       "kicker_en": "§ Document processing agent",
-      "h1_fr": "Agent IA de <i class=\"acc\">traitement de documents</i> : factures, devis, contrats",
-      "h1_en": "AI <i class=\"acc\">document processing</i> agent: invoices, quotes, contracts",
-      "lede_fr": "Chaque semaine, quelqu'un ressaisit des factures, des devis, des contrats. Notre agent de traitement de documents les lit à sa place, extrait les champs, les contrôle et crée l'écriture dans votre outil. Sous le seuil de confiance, une personne relit.",
+      "h1_fr": "Automatisation des factures par un agent IA de <i class=\"acc\">traitement de documents</i>",
+      "h1_en": "Invoice automation with an AI <i class=\"acc\">document processing</i> agent",
+      "lede_fr": "Chaque semaine, quelqu'un ressaisit des factures, des devis, des contrats. L'automatisation des factures passe par notre agent de traitement de documents : il les lit à sa place, extrait les champs, les contrôle et crée l'écriture dans votre outil. Sous le seuil de confiance, une personne relit.",
       "lede_en": "A document processing agent reads your invoices, quotes and contracts, extracts the fields, checks them and creates the entry in your tool; below the confidence threshold, human review. For SMBs that re-key these documents every week.",
       "badges": [
         {
