@@ -45,12 +45,12 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | C11 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | C12 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
 | C13 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
-| C14 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
+| C14 | agent | bloquée (#256) | #256 possède src/content/services/automatisations.json (liens S66) ; voir le registre. |  |
 | C15 | (vide) | à-vérifier | F15 claude-pme + diagnostic : depublished.ts : `/ressources/diagnostics/claude-pme` → `/ressources/guides/claude-pme` existe, mais date de 936e04f0 (2026-10-04), avant le chap. 06.1 (23/11) : F15 vise sans doute d'autres pages encore vivantes ; le chap. 06.1 n'est pas dans le pack. |  |
 | C16 | (vide) | bloquée | chap. 06.1 (pages absorbées par fusion) absent du pack : aucune 301 sans source. |  |
-| D1 | (vide) | à-vérifier | services/agents-ia.json existe (updatedAt 11/11) ; seule 1 ligne contient « 12 agents/douze/tableau » : tableau des 12 agents, H2 sur mesure contre étagère, prix et FAQ non confirmés. |  |
-| D2 | (vide) | à-vérifier | services/base-de-connaissance-ia.json existe (17 lignes citent RAG ou chatbot interne) ; H2 et FAQ demandés non confirmés. |  |
-| D3 | (vide) | à-vérifier | services/agents-ia/agent-support-client.json : aucune occurrence de WhatsApp, HubSpot ni e-commerce ; services/agent-support-client.json absent. Préciser l'emplacement avant de conclure. |  |
+| D1 | agent | en-PR #268 | services/agents-ia.json existe (updatedAt 11/11) ; seule 1 ligne contient « 12 agents/douze/tableau » : tableau des 12 agents, H2 sur mesure contre étagère, prix et FAQ non confirmés. |  |
+| D2 | agent | en-PR #266 | services/base-de-connaissance-ia.json existe (17 lignes citent RAG ou chatbot interne) ; H2 et FAQ demandés non confirmés. |  |
+| D3 | agent | bloquée #267 (title au 27/12) | services/agents-ia/agent-support-client.json : aucune occurrence de WhatsApp, HubSpot ni e-commerce ; services/agent-support-client.json absent. Préciser l'emplacement avant de conclure. |  |
 | D4 | (vide) | à-vérifier | blog/application-metier-exemples-pme.json : title « Application métier : définition et exemples par service en PME » ne contient plus « sur mesure » ; lien d'ancre exacte vers le service non vérifié. S75 reprend ce billet. |  |
 | D5 | (vide) | à-vérifier | seoTitle_fr actuels (le <title> réel) : agents-ia « Agents IA pour entreprise : un agent par mission, supervisé », systemes-operationnels-ia « Agence automatisation IA : workflows, agents, audit gratuit », automatisation-n8n « Agence n8n pour PME : prix, délais, exemples de flux », integration-claude « Agence Claude, intégrateur Claude pour PME : audit gratuit » ; la cible du chap. 05 n'est pas dans le pack. PR #205 retouche integration-claude et automatisation-n8n. |  |
 | D6 | (vide) | en PR | PR #230 (n8n) ; claude dans #228 ; claude-code après #220, pas avant le 7/12. |  |
@@ -76,7 +76,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | E12 | (vide) | à-faire | ressources/templates-n8n + 10 templates testés : Aucune page templates-n8n ni dossier de templates sur origin/main. Q8 publie 3 templates sur GitHub. |  |
 | E13-E24 | (vide) | caduque | Liste du chap. 06.5, remplacée par L.4 (annexe L) : l'index du pack dit « A09 remplace 3.4, 6.5 et 25.4 pour l'ordre de création » (00-INDEX.md, ligne A09) ; l'ordre est piloté par S72. |  |
 | F1 | (vide) | à-faire | Aucun plan de liens par silo versé (docs/strategy/ ne contient ni 07.3 ni script de contrôle dédié) ; recoupe S66, S67, S71. |  |
-| F2 | (vide) | à-faire | Liens cas clients ↔ services (chap. 07.4) : aucun commit ni fichier identifié ; chap. 07 absent du pack. |  |
+| F2 | agent | bloquée (tâche DS), #264 | Les 5 paires cas ↔ service liées dans les deux sens (table `CASE_SERVICES`) ; hero des cas sans CTA (`hero-case-study`), tâche DS ; voir le registre. |  |
 | F3 | (vide) | fait-main | Fonction lue, antérieure à R2 : scripts/check-internal-mesh.mjs (commit 936e04f0, 2026-10-04) rapporte sur dist/client les liens entrants contextuels et orphelines ; exécuté à chaque CI (.github/workflows/ci.yml:196). Pas de lancement hebdomadaire distinct. |  |
 | G1 | (vide) | à-faire | docs/seo/outreach/ absent de origin/main. |  |
 | G2 | (vide) | à-faire | docs/seo/outreach/fiches.md absent ; docs/seo/backlinks-annuaires.md (21/10) ne contient pas les textes de fiches alignés sur l'énoncé d'entité. |  |
@@ -116,15 +116,15 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | L8 | (vide) | bloquée D9, D11 | Doit lier L2 et L5, toutes deux bloquées (D9, D11) ; aucun article sur origin/main. |  |
 | L9 | (vide) | bloquée D10 | /services/equipe-a-la-demande absent ; D10 « en attente » (R1 recommande : produit, pas page SEO). |  |
 | L10 | (vide) | à-faire | docs/seo/competitors.json : aucune entrée ziema.fr. |  |
-| L11 | (vide) | à-faire | Aucun champ « besoin » ni « budget » dans src/pages/contact.astro ni les formulaires (git grep name=budget/besoin : 0). |  |
-| L12 | (vide) | à-vérifier | docs/seo/journal.md (vague 1 du 14/10) : CTA du hero au-dessus de la bannière sur 10 pages sur 11, exception /tarifs mobile (CTA à 907 px pour 844). Pas de re-mesure sur le build actuel. |  |
+| L11 | agent | bloquée (#209, #210) | `api/contact.ts` appartient à #209 et #210 ; schéma zod non strict, les champs non déclarés sont retirés ; voir le registre. |  |
+| L12 | agent | en-PR #263 | Re-mesure du 6/12 sur 312 pages à 390×844 : 3 CTA masqués ; rh corrigé par #263, startup-logiciel après #233, tarifs/marketing-digital faux positif ; voir le registre. |  |
 | L13 | (vide) | à-faire | Aucune section « Coût de ce que vous payez déjà » dans src/content ni src/sections. |  |
-| L14 | (vide) | à-faire | docs/directives/04c absent (`git grep 04c docs/directives` : 0). |  |
+| L14 | agent | en-PR #265 | Section 4 bis (04c) ajoutée à la directive de voix ; application aux heros à suivre. |  |
 | M1 | (vide) | à-faire | Ordre de priorité de K2 puis K7 ; K2 non fait, K7 incertain. |  |
 | M2 | (vide) | à-faire | guides/claude-fonctionnalites-pme.json : seoTitle_fr « Prix de Claude en 2026 : Pro, Max, Team pour une PME » (comme dans R2), updatedAt 2026-11-16 ; optimisation non faite. Recoupe S41 (D24). |  |
 | M3 | (vide) | à-faire | PR #222 ne touche que l'intro de 8 pages villes ; title et H1 « agence IA [ville] » des 10 pages implantations non alignés. Règle des 3 semaines et indexation à vérifier d'abord. |  |
 | M4 | (vide) | bloquée D3 | Pages secteurs : D3 « en attente ». |  |
-| M5 | (vide) | à-faire | services/seo-geo-contenu/referencement-ia.json : aucune section « audit GEO / audit de visibilité IA » identifiée ; PR #205 touche la page (title et H1) sans cette section. |  |
+| M5 | agent | bloquée (#205, D25) | referencement-ia.json appartient à #205 ; D25 non tranchée. |  |
 | M6 | (vide) | bloquée D11 | Page « agence logiciel métier » : arbitrage avec L5 (bloquée D11) à rendre d'abord. |  |
 | M7 | (vide) | bloquée D10 | Dépend de L9, elle-même bloquée par D10. |  |
 | M8 | (vide) | à-faire | docs/seo/keywords.json : « ia service client », « automatisation des processus rh », « agence logiciel métier » absents. |  |
@@ -141,7 +141,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | O1 | (vide) | à-faire | src/data/page-recipes.json contient 5 recettes anciennes (dernier commit c8433a5b, 2026-07-16), pas 11 gabarits G1 à G11. |  |
 | O2 | (vide) | en-PR #226 | Règles ajoutées à check-page-rhythm (hero sans visuel, 3 sections texte d'affilée, 5 mêmes sections d'ouverture), PR #226. |  |
 | O3 | (vide) | caduque | Remplacée par S15 et S16 (gabarit G1 révisé, une page tête par semaine). |  |
-| O4 | (vide) | à-faire | Aucune trace de réécriture des 12 études de cas au gabarit G4 (src/content/cases/ : 11 fichiers). |  |
+| O4 | agent | bloquée (tâche DS, O1) | le hero hero-case-study n'a pas de CTA (critère de livraison non atteignable sans tâche DS, voir F2), et O4 suit O1 (gabarits de page-recipes.json) ; voir le registre. |  |
 | O5 | (vide) | à-faire | Les lead magnets existent (src/content/outils/) mais le gabarit G5 n'existe pas (O1 à faire). |  |
 | O6 | (vide) | à-faire | Gabarit G9 inexistant (O1 à faire). |  |
 | O7 | (vide) | à-faire | Aucune table article → service lié → lead magnet générée depuis `cluster`. |  |
@@ -200,29 +200,29 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S29 | Simon | Simon | Présence hebdomadaire sur Reddit et forums (compte de Simon). |  |
 | S30 | agent + Simon | à-faire | guides/claude-gratuit.json existe ; PR #224 ajoute la requête « claude gratuit » à keywords.json. Agent : ciblage ; Simon : demande d'indexation GSC. |  |
 | S31 | agent | bloquée D25 | services/seo-geo-contenu.json : seoTitle_fr « Agence SEO pour PME : visites suivies jusqu'à la demande » ; referencement-ia porte déjà « Agence GEO : être cité par ChatGPT et Perplexity, mesuré ». D25 doit trancher qui porte « agence GEO ». |  |
-| S32 | agent | à-faire | Aucune occurrence de « wimea » dans src/ ni docs/seo/ROUTINE.md ; `alternateName` à ajouter au schéma Organization (schema-builder.ts). |  |
+| S32 | agent | bloquée (tâche DS, #262 ouverte) | alternateName et mention sur /agence, JSON-LD vérifié sur build servi. |  |
 | S33 | Simon | Simon | Suivi mensuel Semrush AI Search (compte partagé) dans docs/seo/geo-baseline/ (absent). |  |
 | S34 | agent | à-faire | Rejeu trimestriel Ahrefs Batch Analysis des 60 URL ; liste exports3/33 absente du dépôt. Accès Ahrefs requis ; première échéance à fixer. |  |
 | S35 | agent | à-faire | docs/seo/ROUTINE.md ne contient aucune règle « nouveauté Claude sous 48 h dans la page de fond » (les 48 h citées concernent le sitemap news et la fraîcheur). |  |
 | S36 | agent, après D23 | bloquée D23 | D23 (classement comparatif d'agences avec Waimia) « nouvelle », non tranchée. |  |
 | S37 | agent | à-faire | implantations/bordeaux.json (updatedAt 11/11) non réduit à 7 à 8 sections ; chevauche R4. |  |
 | S38 | agent | bloquée D25 | Page « Agence GEO » sur seo-geo-contenu : dépend de D25 (qui porte « agence GEO »). |  |
-| S39 | agent | à-faire | Accueil version courte centrée sur la preuve : non fait ; PR #213 ne change que le H1. |  |
+| S39 | agent | bloquée (#212, #213) | #212 et #213 possèdent les fichiers de l'accueil ; voir le registre. |  |
 | S40 | Simon | Simon | Suivi trimestriel du panel Semrush (compte partagé). |  |
 | S41 | agent, après D24 | bloquée D24 | Hub « Prix de Claude » absent ; D24 « nouvelle », non tranchée. Goal-registre :86 la confirme bloquée. |  |
 | S42 | agent | en-PR #205 | PR #205 : integration-claude.json et donnees-reporting.json ; accueil via #213 (H1) ; automatisations laissée à systemes-operationnels-ia (goal-registre :73, M.10) ; agent-support-client et agents-ia-open-source relèvent des silos S90 (#215). Partiel. |  |
-| S43 | agent | à-faire | Aucun guide claude-desktop ; guides/claude-code-entreprise.json existe, section installation et prix non confirmée. |  |
+| S43 | agent | en-PR #240 | `guides/claude-desktop` créé (L.4 n° 2), PR #240 ; voir le registre. |  |
 | S44 | agent | caduque | Tranchée par l'audit Semrush du 02/12 : JSON-LD lu sur 100 % des pages sans erreur (P01 §14 point 1, ligne 259). |  |
 | S45 | agent | en-PR #205 | PR #205 ajoute docs/seo/table-requetes-par-page.csv (table versée au dépôt). |  |
 | S46 | agent | à-vérifier | Pages dots et agent-ia-toujours-actif révisées par la routine depuis le 23/11 (commits 93727dc7, f69591a2, 4712e8a1) ; goal-registre :85 « à faire », mais l'état des 4 cannibalisations n'est pas relu. |  |
 | S47 | agent | à-faire | 17 pages listées au K.3/K.4.2 (hors pack) ; goal-registre ne les mentionne pas comme faites. |  |
 | S48 | agent + Simon | à-faire | Agent : hub formations, sections ville, mention Qualiopi. Simon : accord Akigora. D29 (03/12) tranche les villes gardées. |  |
-| S49 | agent | à-faire | guides/agent-ia-definition.json existe ; section « IA agentique » non confirmée ; goal-registre :89 la place avant S72. |  |
-| S50 | agent | à-faire | Aucune page « Installer n8n » ; guides/n8n-auto-heberge-rgpd.json existe. |  |
+| S49 | agent | en-PR #237 | section « IA agentique » sourcée, PR #237, CI verte. |  |
+| S50 | agent | en-PR #245 | `guides/installer-n8n` créé (L.4 n° 11), PR #245. |  |
 | S51 | agent | à-vérifier | Coché « oui » dans R2 (relevé Ahrefs du 01/12) ; aucune trace sur origin/main. |  |
 | S52 | Simon | Simon | Éligibilité à l'annuaire partenaires de claude.com (compte de Simon). |  |
 | S53 | Simon | Simon | Ouvrir la newsletter Substack (compte de Simon). |  |
-| S54 | agent | à-faire | guides/ai-act-pme-calendrier.json existe ; « Calendrier des sorties Claude 2026 » et « Prix des LLM pour PME » absents. |  |
+| S54 | agent | bloquée (#236) | `outils/prix-llm-pme` (#258) et `outils/calendrier-sorties-claude` (#259) créés ; critère CTA en attente de `quickCall` (#236). |  |
 | S55 | Simon | Simon | Campagne de 10 contacts éditoriaux sur 6 mois (e-mails de Simon). |  |
 | S56 | agent | à-vérifier | Coché « oui » dans R2 (reprise du 01/12, annexe) ; aucune trace sur origin/main. |  |
 | S57 | agent, puis Simon pour l'envoi | à-faire | docs/seo/disavow-waimia.txt absent (seul disavow-candidats-2026-10-13.txt) ; nécessite l'export Ahrefs ; l'envoi reste à Simon. |  |
@@ -234,17 +234,17 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S63 | agent | en PR | PR #233 : 21 pages ; 25 sans « IA » nominal en tête ou déjà conformes (liste dans la PR) ; 16 après fusion des PR ouvertes. |  |
 | S64 | Simon | Simon | Position Tracking Semrush (compte partagé qui efface les projets). |  |
 | S65 | agent | en PR | PR #234. |  |
-| S66 | agent | à-faire | goal-registre :84 « à faire » ; guides/claude-ia à 30 liens entrants visés. |  |
-| S67 | agent | à-faire | goal-registre :84 « à faire ». |  |
+| S66 | agent | bloquée (#236) | 46 contenus ; liens entrants mesurés sur build servi (claude-ia 35, application-metier 13, n8n 18, choisir-agence 17). |  |
+| S67 | agent | en-PR #257 | 2 pages passent de 0 à 1 lien contextuel ; partie doublons écartée. |  |
 | S68 | agent, après D25 | bloquée D25 | D25 « nouvelle », non tranchée (goal-registre :87). |  |
 | S69 | agent, après D26 | bloquée D26 | D26 « nouvelle », non tranchée (goal-registre :88). |  |
-| S70 | agent | à-faire | goal-registre :85 « à faire, redirection seulement si GSC confirme » ; les 4 pages « toujours actif » existent. |  |
-| S71 | agent | à-faire | goal-registre :84 « à faire » ; aucun bloc « Pour aller plus loin » par sous-thème. |  |
-| S72 | agent | à-faire | goal-registre :89 : dans le goal depuis le 6/12, après S49 ; S65 (carte) d'abord. |  |
+| S70 | agent | écartée | aucune requête partagée dans l'export GSC du 5/12 ; condition « si GSC confirme » non remplie (registre). |  |
+| S71 | agent | en-PR #261 + bloquée | dossier des guides piliers à 15 liens (#261) ; sources des piliers et sous-piliers : questions à Simon (registre). |  |
+| S72 | agent | en-PR (#240 à #251, #258, #259) | créations L.4 faisables en PR ; les autres bloquées, une question chacune (registre). |  |
 | S73 | agent, PR | en-PR #207 | PR #207 : src/content/guides/claude-ia.json, scripts/check-escaped-hrefs.mjs et package.json (garde au prebuild) ; CI SUCCESS. | 1 (via S11) |
 | S74 | agent | caduque | Reprise par S99 (H1 « Agence IA pour PME », R2 : « reprend S74 ») ; PR #213. La section de 250 mots « Comment se passe une mission » n'est pas dans S99 : à rattacher à S39 si voulue. |  |
-| S75 | agent | à-faire | goal-registre :83 « à faire » ; le seoTitle_fr a déjà 57 caractères avec « Application métier » (« Application métier : définition simple et exemples en PME ») : restent schéma ou image, section comparative, réduction du texte. |  |
-| S76 | agent | à-faire | goal-registre :83 « à faire ». |  |
+| S75 | agent | bloquée (#256, 27/12) | title modifié le 6/12 (règle des 3 semaines) ; maillage du pilier dans #256. |  |
+| S76 | agent | en-PR #254 | CI verte, requête OUI ×3. |  |
 | S77 | agent | à-faire | Tableaux M.2 hors pack ; aucun commit. |  |
 | S78 | agent, PR, après D27 | bloquée D27 | D27 « nouvelle », non tranchée (goal-registre :26). |  |
 | S79 | agent | en PR | PR #231 : 4 pages ; claude-code-mods à partir du 10/12, tarifs/marketing-digital à partir du 14/12. |  |
@@ -272,7 +272,7 @@ Source de l'état : `origin/main` au commit `ecb41eac` (SEO 2026-12-06) et PR ou
 | S101 | agent, une page par semaine | à-faire | Remonter application-metier-exemples-pme puis automatisation-factures-fournisseurs-pme, une page par semaine ; aucune mesure à 4 semaines. |  |
 | S102 | Simon | Simon | Fiches Sortlist, La Fabrique du Net, Cloudlist ; demandes aux clients (compte de Simon). |  |
 | S103 | routine, mensuel | routine | Qui = routine, mensuel ; revue du CTR des positions 1 à 10 (ROUTINE.md, collecte GSC). |  |
-| S104 | agent, PR | à-faire | goal-registre :83 « à faire » ; mention OPCO dans les CTA des actualités Claude et formations/claude. |  |
+| S104 | agent, PR | en-PR #255 + bloquée (#236) | `formations/claude` dans #255 ; CTA des actualités après #236. |  |
 | S105 | agent, PR, après une clé d'API Umami fournie par Simon | bloquée (clé API Umami de Simon, hors R1) | R2 : après une clé d'API Umami fournie par Simon. PR #208 couvre une lecture Umami hebdomadaire par navigateur, pas l'API. |  |
 
 ## Résumé
