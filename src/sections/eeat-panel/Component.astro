@@ -693,14 +693,15 @@ const hasReveal = variant !== 'columns' && revealLinks.some((l) => l.media);
 
   /* CTA case accent */
   .eep-cell--cta {
-    background: var(--accent);
+    /* RGAA 3.2 (S27) : texte crème sur var(--accent) = 4,02 ; sur accent-sur-clair = 5,57. */
+    background: var(--accent-sur-clair);
     color: var(--accent-ink);
     text-decoration: none;
     justify-content: space-between;
     transition: background var(--dur-trim) var(--ease);
   }
-  .eep-cell--cta:hover { background: var(--accent-sur-clair); }
-  .eep-celllabel--ink { color: var(--accent-ink); opacity: 0.72; }
+  .eep-cell--cta:hover { background: color-mix(in srgb, var(--accent-sur-clair) 80%, var(--ink)); }
+  .eep-celllabel--ink { color: var(--accent-ink); opacity: 0.88; }
   .eep-cta__title {
     font-family: var(--font-sans);
     font-size: var(--text-h3);
@@ -718,7 +719,7 @@ const hasReveal = variant !== 'columns' && revealLinks.some((l) => l.media);
 
   /* Case focus accent (chiffre-repère, media) */
   .eep-cell--focus {
-    background: var(--accent);
+    background: var(--accent-sur-clair);
     color: var(--accent-ink);
     justify-content: flex-end;
   }

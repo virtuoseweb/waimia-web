@@ -2023,6 +2023,12 @@ a:not([class]):hover,
 .sec-paper-3 {
   background: var(--paper-3);
 }
+/* RGAA 3.2 (S27) : --muted (#6B6560) tombe à 4,34 sur paper-3, sous le seuil AA de 4,5.
+   Sur ce fond, le texte atténué est assombri par calcul sur les tokens existants (5,41). */
+[data-bg='paper-3'],
+.sec-paper-3 {
+  --muted: color-mix(in srgb, var(--ink-2) 25%, var(--muted-2));
+}
 .sec-dark {
   background: var(--ink);
   color: var(--paper);

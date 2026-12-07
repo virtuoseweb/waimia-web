@@ -9,6 +9,8 @@ interface Props {
 
 const { lang: propLang, variant = 'card' } = Astro.props;
 const lang = propLang ?? langFromPath(Astro.url.pathname);
+// Ids uniques par instance : la molécule peut être rendue deux fois sur une page (section et pied de page).
+const uid = `${variant}-${Math.random().toString(36).slice(2, 8)}`;
 ---
 
 <section class={`nl-signup nl-${variant} reveal-fade`} data-nl-lang={lang}>
@@ -28,23 +30,23 @@ const lang = propLang ?? langFromPath(Astro.url.pathname);
   <form class="nl-form" novalidate data-nl-form>
     <FormGuard />
     <div class="nl-row">
-      <label for={`nl-email-${variant}`} class="sr-only">Email</label>
+      <label for={`nl-email-${uid}`} class="sr-only">Email</label>
       <input
-        id={`nl-email-${variant}`}
+        id={`nl-email-${uid}`}
         name="email"
         type="email"
         required
         autocomplete="email"
         placeholder={lang === 'fr' ? 'votre@email.com' : 'your@email.com'}
-        aria-describedby={`nl-error-${variant} nl-hint-${variant}`}
+        aria-describedby={`nl-error-${uid} nl-hint-${uid}`}
         class="nl-input"
       />
       <button type="submit" class="nl-btn" data-mag="0.15">
         {lang === 'fr' ? "S'abonner" : 'Subscribe'}
       </button>
     </div>
-    <p id={`nl-error-${variant}`} class="nl-error" aria-live="assertive" hidden data-nl-error></p>
-    <p id={`nl-hint-${variant}`} class="nl-hint">
+    <p id={`nl-error-${uid}`} class="nl-error" aria-live="assertive" hidden data-nl-error></p>
+    <p id={`nl-hint-${uid}`} class="nl-hint">
       {lang === 'fr' ? 'Sans spam · Désinscription en 1 clic' : 'No spam · Unsubscribe anytime'}
     </p>
   </form>
