@@ -1,93 +1,108 @@
 {
-  "title_fr": "IA et automatisation pour professions libérales : moins d'administratif",
-  "title_en": "AI and automation for independent professionals: less admin",
-  "description_fr": "Cabinets et professions libérales : ouverture de dossiers, relances de pièces, facturation et abonnements gérés sans saisie manuelle.",
-  "description_en": "Firms and independent professionals: file opening, document reminders, invoicing and subscriptions handled with no manual entry.",
+  "title_fr": "IA pour profession libérale : dossiers, devis et comptes rendus",
+  "seoTitle_fr": "IA pour profession libérale : agent IA et automatisations",
+  "title_en": "AI for liberal professions: files, quotes and reports",
+  "description_fr": "IA pour profession libérale : un agent IA suit vos dossiers, relance les pièces manquantes et prépare devis et comptes rendus. Audit gratuit de 45 minutes.",
+  "description_en": "AI for liberal professions: an AI agent tracks your files, chases missing documents and prepares quotes and reports. Free 45-minute audit.",
   "slug": "liberal-independant",
   "publishedAt": "2026-06-15",
-  "icp_fr": "Libéraux et indépendants en solo (droit, expertise, média, création)",
-  "icp_en": "Solo independents and professionals (law, expertise, media, creative)",
+  "icp_fr": "Libéraux et indépendants en solo (droit, expertise, conseil, média, création)",
+  "icp_en": "Solo liberal professionals and independents (law, expertise, consulting, media, creative)",
   "icpSize": {
     "min": 1,
     "max": 20
   },
   "pains_fr": [
     {
-      "title": "Le client se renseigne en ligne avant même de vous appeler",
-      "body": "La décision se prend largement avant le premier contact. Si on ne vous trouve pas, ou si le site ne rassure pas, le prospect choisit quelqu'un d'autre sans que vous le sachiez."
+      "title": "L'administratif se fait le soir",
+      "body": "Pièces à réunir, relances, comptes rendus, facturation : chaque dossier laisse une heure de travail qui n'est facturée à personne."
     },
     {
-      "title": "Une visibilité dépendante des plateformes et des annuaires",
-      "body": "Annuaires, marketplaces, réseaux : autant d'intermédiaires qui captent la relation et la marge. Sans site d'autorité propre, vous louez votre visibilité au lieu de la posséder."
+      "title": "Un suivi qui tient à votre mémoire",
+      "body": "Qui a envoyé quoi, qui attend une réponse : l'état des dossiers vit dans une boîte mail et dans votre tête. Une relance oubliée coûte un client ou un paiement."
     },
     {
-      "title": "Le trafic organique des médias et contenus s'effondre",
-      "body": "Pour ceux qui vivent du contenu, le moteur de recherche envoie de moins en moins de monde. Sans présence dans les réponses IA, l'audience fond année après année."
+      "title": "Des écrits qu'on ne retrouve pas",
+      "body": "Vos modèles, vos notes et vos actes passés existent, mais pas là où vous les cherchez au moment de rédiger."
     },
     {
-      "title": "Pas de temps pour le marketing",
-      "body": "Le métier passe avant la prospection. Le site reste figé, le contenu rare, et l'acquisition repose sur la recommandation, donc sur la chance."
+      "title": "Un secret professionnel à ne pas exposer",
+      "body": "Les données de vos clients ne doivent pas finir dans un outil grand public. Cela ne s'oublie qu'une fois."
     }
   ],
   "pains_en": [
     {
-      "title": "Clients research online before they even call you",
-      "body": "The decision is largely made before the first contact. If you can't be found, or the site doesn't reassure, the prospect picks someone else without you ever knowing."
+      "title": "Administration done in the evening",
+      "body": "Documents to gather, reminders, reports, invoicing: every file leaves an hour of work that is billed to nobody."
     },
     {
-      "title": "Visibility dependent on platforms and directories",
-      "body": "Directories, marketplaces, networks: intermediaries that capture the relationship and the margin. Without your own authority site, you rent your visibility instead of owning it."
+      "title": "Tracking that relies on your memory",
+      "body": "Who sent what, who is waiting for an answer: the state of files lives in a mailbox and in your head. A forgotten reminder costs a client or a payment."
     },
     {
-      "title": "Organic media and content traffic is collapsing",
-      "body": "For those who live off content, search engines send fewer and fewer people. Without presence in AI answers, the audience shrinks year after year."
+      "title": "Writing you cannot find",
+      "body": "Your templates, notes and past deeds exist, but not where you look for them when you start drafting."
     },
     {
-      "title": "No time for marketing",
-      "body": "The work comes before prospecting. The site stays frozen, content is rare, and acquisition rests on referral, hence on luck."
+      "title": "Professional secrecy not to be exposed",
+      "body": "Your clients' data must not end up in a consumer tool. That mistake is only made once."
     }
   ],
-  "workflowsCible": [
-    "site d'autorité personnel",
-    "SEO et GEO pour être trouvé",
-    "prise de contact fluide"
-  ],
+  "workflowsCible": [],
   "kpis_fr": [
-    "demandes de contact qualifiées",
-    "visibilité sur les requêtes métier",
-    "part de trafic non dépendant des plateformes"
+    "Suivi de dossier par un agent",
+    "Validation avant tout envoi",
+    "Données clients sous votre contrôle"
   ],
   "kpis_en": [
-    "qualified contact requests",
-    "visibility on trade queries",
-    "share of platform-independent traffic"
+    "File tracking by an agent",
+    "Validation before anything is sent",
+    "Client data under your control"
   ],
   "metricsHero": [],
-  "caseRef": "les-carnets-de-montpellier",
+  "caseRefs": [
+    "inbound-value"
+  ],
   "visible": true,
   "ctaPrimary_fr": "Réserver l'audit gratuit →",
   "ctaPrimary_en": "Book a free AI audit →",
   "seo": {
-    "noindex": true
+    "noindex": false
   },
   "faq_fr": [
     {
-      "q": "Je suis seul, ai-je vraiment besoin d'un site d'autorité ?",
-      "a": "Oui, justement parce que vous êtes seul : le site travaille pour vous quand vous êtes en rendez-vous. Il vous rend trouvable, crédible et joignable sans dépendre d'un annuaire qui prend sa commission."
+      "q": "Combien coûte un agent IA pour une profession libérale ?",
+      "a": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT : il livre un prototype testé sur vos propres dossiers, et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Le coût d'usage du modèle est facturé au volume par son fournisseur."
     },
     {
-      "q": "Qu'est-ce que le GEO et pourquoi ça compte pour moi ?",
-      "a": "Le GEO, c'est être cité dans les réponses des moteurs IA. Comme une part croissante de vos clients y cherche des recommandations, y être présent devient aussi important qu'être bien classé sur Google."
+      "q": "Mes données clients sont-elles protégées ?",
+      "a": "C'est la condition de départ. On travaille dans un espace dont vous maîtrisez les accès, avec un fournisseur dont on a lu les conditions de conservation des données, et on liste avant de commencer ce que l'agent voit. Si une donnée ne doit pas sortir de votre système, il ne la lit pas."
+    },
+    {
+      "q": "L'IA peut-elle remplacer mon assistante ou mon secrétariat ?",
+      "a": "Elle reprend les tâches répétitives : relances, classement, comptes rendus. Elle ne remplace pas l'accueil d'un client ni un jugement. Une personne relit tout ce qui engage votre responsabilité."
+    },
+    {
+      "q": "Je suis seul : est-ce que cela vaut le coup ?",
+      "a": "Seulement si une tâche répétitive vous prend plus de quelques heures par mois. L'audit sert à le mesurer ; s'il ne vaut pas le coup, nous vous le disons."
     }
   ],
   "faq_en": [
     {
-      "q": "I work alone, do I really need an authority site?",
-      "a": "Yes, precisely because you work alone: the site works for you while you're in meetings. It makes you findable, credible and reachable without depending on a directory that takes a cut."
+      "q": "How much does an AI agent cost for a liberal profession?",
+      "a": "The 45-minute audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT: it delivers a prototype tested on your own files and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. The model's usage cost is billed by volume by its provider."
     },
     {
-      "q": "What is GEO and why does it matter to me?",
-      "a": "GEO means being cited in AI engine answers. As a growing share of your clients look there for recommendations, being present becomes as important as ranking well on Google."
+      "q": "Is my clients' data protected?",
+      "a": "It is the starting condition. We work in a space whose access you control, with a provider whose data-retention terms we have read, and we list what the agent sees before starting. If a piece of data must not leave your system, it does not read it."
+    },
+    {
+      "q": "Can AI replace my assistant or my secretariat?",
+      "a": "It takes over repetitive tasks: reminders, filing, reports. It does not replace welcoming a client or a judgement. A person reviews anything that engages your responsibility."
+    },
+    {
+      "q": "I work alone: is it worth it?",
+      "a": "Only if a repetitive task takes you more than a few hours a month. The audit is there to measure it; if it is not worth it, we tell you."
     }
   ],
   "body_sections": [
@@ -95,8 +110,9 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce qui s'automatise dans un cabinet</h2>\n<p>L'administratif récurrent : ouverture de dossier, collecte et relance des pièces, génération des documents types, facturation. La démarche est décrite dans le cas d'usage <a href=\"/cas-usages/standardiser-processus\">automatiser les tâches administratives</a>. Elle a du sens à partir de quelques collaborateurs ; un professionnel seul a rarement le volume qui la justifie.</p>\n<h2>Ce qui reste humain</h2>\n<p>Le conseil, l'analyse du dossier et la relation avec le client.</p>\n<h2>Un cas réel</h2>\n<p>Pour <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>, média d'un historien indépendant, les abonnements, le paiement récurrent et l'ouverture des accès tournent sans saisie manuelle. Pour regarder vos tâches administratives, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>What automates in a firm</h2>\n<p>Recurring admin: file opening, collecting and chasing documents, generating template documents, invoicing. The approach is described in the use case <a href=\"/cas-usages/standardiser-processus\">automating administrative tasks</a>. It makes sense from a few staff upwards; a solo professional rarely has the volume to justify it.</p>\n<h2>What stays human</h2>\n<p>Advice, case analysis and the client relationship.</p>\n<h2>A real case</h2>\n<p>For <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>, an independent historian's media outlet, subscriptions, recurring payment and access opening run with no manual entry. To look at your admin tasks, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
+      "html_fr": "<p>Quand on exerce seul ou à deux, l'administratif se fait le soir. Un dossier client demande de réunir des pièces par e-mail, de relancer ceux qui ne répondent pas, de rédiger un compte rendu, de chiffrer, de facturer. Chaque heure passée là est une heure de moins pour la consultation ou le dossier qui rapporte. L'IA pour une profession libérale n'a de sens que si elle reprend ce travail sans toucher à ce qui relève de votre responsabilité : le conseil, la décision, la signature.</p>\n<h2>Agent IA pour profession libérale</h2>\n<p>L'agent de suivi de dossier est celui que je mettrais en premier. À l'ouverture d'un dossier, il envoie la liste des pièces à fournir, relance poliment celles qui manquent, classe ce qui arrive et prépare un résumé de l'état du dossier avant chaque rendez-vous. Rien ne part sans votre validation au début ; l'envoi automatique ne se discute que sur les relances simples, après quelques semaines. Voir nos <a href=\"/services/agents-ia\">agents IA</a>, l'<a href=\"/services/agent-traitement-documents\">agent de traitement de documents</a> et la page sur les <a href=\"/services/automatisations\">automatisations</a>.</p>\n<p>La règle de départ, pour toute profession tenue au secret professionnel : aucune donnée de client ne va dans un outil grand public. On travaille dans un espace dont vous maîtrisez les accès, avec un fournisseur dont on a lu les conditions de conservation des données. Le <a href=\"/ressources/guides/claude-rgpd-pme\">guide Claude et RGPD</a> et la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a> donnent les points à vérifier.</p>\n<h2>Les automatisations qui vous rendent des soirées</h2>\n<ul>\n<li>Le devis ou la proposition préparés à partir de la demande et de vos tarifs, relus avant envoi : <a href=\"/ressources/guides/devis-automatise\">devis automatisé</a>.</li>\n<li>Le compte rendu de rendez-vous, à partir de vos notes, mis en forme dans votre modèle.</li>\n<li>La facturation et les relances d'impayés, déclenchées par l'état du dossier plutôt que par votre mémoire : <a href=\"/services/sequences-de-suivi\">séquences de suivi</a>.</li>\n<li>Une base de vos propres écrits (modèles, actes, notes de veille) interrogeable en une question : <a href=\"/services/base-de-connaissance-ia\">base de connaissance IA</a>.</li>\n</ul>\n<p>Un exemple chez un indépendant : pour <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>, un historien qui a lancé son média payant, nous avons mis en place un agent sur Notion, une base documentaire sur son Drive et un système de création de contenu. C'est un projet de média, pas de cabinet : il montre la mécanique, pas un résultat transposable.</p>\n<h2>Études de cas du marché : professions libérales</h2>\n<p>Nous n'avons pas encore livré de projet dans un cabinet libéral. Les trois cas suivants viennent de tiers : ce ne sont pas des clients de Waimia.</p>\n<p><strong>SAM, conseil en stratégie de retraite.</strong> Une entreprise de deux personnes à Oraison, dans les Alpes-de-Haute-Provence, dont l'activité reposait sur des e-mails et des fichiers Excel. Après avoir intégré des outils d'IA et d'automatisation, la durée de traitement d'un dossier est passée de 6 heures à moins de 2 h 30, et la satisfaction des clients de 4,2 à 4,7 sur 5, selon le <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/dans-les\" rel=\"noopener noreferrer\" target=\"_blank\">témoignage publié par France Num</a>, qui cite SAM parmi les finalistes du prix « IA » 2025 des Trophées numériques de la CPME.</p>\n<p><strong>Desnoix Avocats.</strong> Un cabinet d'un peu moins de vingt personnes, à Tours, Blois et Aix-en-Provence, en droit des assurances et lutte anti-fraude. Dans un <a href=\"https://www.doctrine.fr/avis/emeric-desnoix\" rel=\"noopener noreferrer\" target=\"_blank\">témoignage publié par l'éditeur</a> de l'outil juridique qu'il utilise, l'associé fondateur décrit un assistant branché sur les propres modèles et actes du cabinet : les collaborateurs soumettent leurs conclusions à l'IA avant la relecture de l'associé. Aucun chiffre n'est donné, mais une règle l'est : aucun acte entièrement numérique ne sort du cabinet sans validation humaine. C'est la bonne règle de départ.</p>\n<p><strong>Chambre des notaires de la cour d'appel de Caen.</strong> Face à plus de 70 offices créés et une population notariale doublée, la Chambre a construit un chatbot juridique sur une base documentaire structurée, qui répond avec des sources fiables. Elle déclare une exactitude des réponses améliorée de 76 %, d'après la <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/CNCAC\" rel=\"noopener noreferrer\" target=\"_blank\">fiche Bpifrance</a>. C'est un organisme professionnel, pas un cabinet, mais la phrase de sa directrice vaut pour tout libéral : « probablement juste » n'est pas un standard acceptable.</p>\n<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> de 45 minutes : nous suivons un dossier de l'ouverture à la facture et vous savez quelles tâches sortent de vos soirées. Le sprint de cadrage coûte {{prix.sprint}} € HT et se déduit du projet signé sous 30 jours. Ensuite, le travail se facture {{prix.horaire}} € HT de l'heure. Voir les <a href=\"/tarifs\">tarifs</a>. Si vous êtes thérapeute ou praticien de santé, la page sur l'<a href=\"/secteurs/therapeutes\">assistant téléphonique</a> traite aussi de l'hébergement des données de santé.</p>",
+      "html_en": "<p>When you practise alone or with one partner, administration is done in the evening. A client file means gathering documents by e-mail, chasing those who do not reply, writing a report, pricing, invoicing. Every hour spent there is an hour less for the consultation or the file that pays. AI for a liberal profession only makes sense if it takes over this work without touching what is your responsibility: advice, decision, signature.</p>\n<h2>AI agent for a liberal profession</h2>\n<p>The file-tracking agent is the one I would put first. When a file opens, it sends the list of documents to provide, politely chases the missing ones, sorts what arrives and prepares a summary of the file's state before each meeting. Nothing goes out without your validation at first; automatic sending is only discussed for simple reminders, after a few weeks. See our <a href=\"/services/agents-ia\">AI agents</a>, the <a href=\"/services/agent-traitement-documents\">document processing agent</a> and the page on <a href=\"/services/automatisations\">automations</a>.</p>\n<p>The starting rule, for any profession bound by professional secrecy: no client data goes into a consumer tool. We work in a space whose access you control, with a provider whose data-retention terms we have read. The <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR guide</a> and the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a> give the points to check.</p>\n<h2>The automations that give your evenings back</h2>\n<ul>\n<li>The quote or proposal prepared from the request and your rates, reviewed before sending: <a href=\"/ressources/guides/devis-automatise\">automated quote</a>.</li>\n<li>The meeting report, from your notes, formatted in your template.</li>\n<li>Invoicing and overdue reminders, triggered by the file's status rather than by your memory: <a href=\"/services/sequences-de-suivi\">follow-up sequences</a>.</li>\n<li>A base of your own writing (templates, deeds, watch notes) you can query in one question: <a href=\"/services/base-de-connaissance-ia\">AI knowledge base</a>.</li>\n</ul>\n<p>An example with an independent: for <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a>, a historian who launched a paid media outlet, we set up an agent on Notion, a document base on his Drive and a content-creation system. It is a media project, not a practice: it shows the mechanics, not a transferable result.</p>\n<h2>Market case studies: liberal professions</h2>\n<p>We have not yet delivered a project in a liberal practice. The three cases below come from third parties: they are not Waimia clients.</p>\n<p><strong>SAM, retirement strategy consulting.</strong> A two-person business in Oraison, Alpes-de-Haute-Provence, whose activity relied on e-mails and Excel files. After adopting AI and automation tools, the handling time of a file went from 6 hours to under 2 h 30, and client satisfaction from 4.2 to 4.7 out of 5, according to the <a href=\"https://www.francenum.gouv.fr/guides-et-conseils/intelligence-artificielle/automatisation-et-optimisation-des-processus/dans-les\" rel=\"noopener noreferrer\" target=\"_blank\">testimonial published by France Num</a>, which lists SAM among the finalists of the 2025 “AI” prize of the CPME digital trophies.</p>\n<p><strong>Desnoix Avocats.</strong> A firm of just under twenty people in Tours, Blois and Aix-en-Provence, in insurance law and anti-fraud. In a <a href=\"https://www.doctrine.fr/avis/emeric-desnoix\" rel=\"noopener noreferrer\" target=\"_blank\">testimonial published by the vendor</a> of the legal tool he uses, the founding partner describes an assistant plugged into the firm's own templates and deeds: staff submit their pleadings to the AI before the partner's review. No figure is given, but a rule is: no fully digital document leaves the firm without human validation. It is the right starting rule.</p>\n<p><strong>Chamber of notaries of the Caen court of appeal.</strong> Facing more than 70 new offices and a doubled notary population, the Chamber built a legal chatbot on a structured document base that answers with reliable sources. It reports answer accuracy improved by 76%, according to the <a href=\"https://conseil.bpifrance.fr/accelerez-ia/cas-usage/CNCAC\" rel=\"noopener noreferrer\" target=\"_blank\">Bpifrance case sheet</a>. It is a professional body, not a practice, but its director's sentence holds for any liberal profession: “probably right” is not an acceptable standard.</p>\n<h2>Where to start</h2>\n<p>With the free 45-minute <a href=\"/audit-ia-pme\">AI audit</a>: we follow a file from opening to invoice and you know which tasks leave your evenings. The scoping sprint costs {{prix.sprint.en}} € ex VAT and is deducted from the project if signed within 30 days. After that, work is billed at {{prix.horaire}} € ex VAT per hour. See the <a href=\"/tarifs\">pricing</a>. If you are a therapist or healthcare practitioner, the page on the <a href=\"/secteurs/therapeutes\">phone assistant</a> also covers the hosting of health data.</p>"
     }
-  ]
+  ],
+  "updatedAt": "2026-12-07"
 }
