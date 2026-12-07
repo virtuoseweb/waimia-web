@@ -203,7 +203,7 @@ export const auditWebSection = {
     "<li><strong>Développer sur mesure.</strong> Quand le circuit est propre à votre métier et que le tableur ou le logiciel du marché ne suit plus.</li>",
     "<li><strong>Prendre un outil du marché.</strong> Quand un outil existant couvre le circuit sans contournement. C'est moins cher, et on vous le dit.</li>",
     "</ul>",
-    `<p>Le prix vient d'un devis écrit après l'audit. Quand le périmètre reste flou, un sprint de cadrage (${sprintFr}, prix fixe) arrête le périmètre, le planning et les jalons avant signature. Le détail des offres est sur les pages <a href="/services/site-web-ia">création et refonte de site web</a> et <a href="/services/applications-internes">application métier sur mesure</a> ; pour examiner le référencement d'un site en entier, voir l'<a href="/services/audit-seo-technique">audit SEO technique</a>.</p>`,
+    `<p>Le prix vient d'un devis écrit après l'audit. Quand le périmètre reste flou, un sprint de cadrage (${sprintFr}, prix fixe, déduit du projet signé sous 30 jours) arrête le périmètre, le planning et les jalons avant signature. Le détail des offres est sur les pages <a href="/services/site-web-ia">création et refonte de site web</a> et <a href="/services/applications-internes">application métier sur mesure</a> ; pour examiner le référencement d'un site en entier, voir l'<a href="/services/audit-seo-technique">audit SEO technique</a>.</p>`,
   ].join('\n'),
   html_en: [
     "<h2>A website or custom software: the same audit</h2>",
@@ -228,6 +228,6 @@ export const auditWebSection = {
     "<li><strong>Build it custom.</strong> When the process is specific to your business and the spreadsheet or off-the-shelf software no longer keeps up.</li>",
     "<li><strong>Buy an existing tool.</strong> When an existing tool covers the process without workarounds. It costs less, and we tell you so.</li>",
     "</ul>",
-    `<p>The price comes from a written quote after the audit. When the scope is unclear, a ${sprintEn} fixes the scope, schedule and milestones before signing. The offers are detailed on the <a href="/services/site-web-ia">website creation and redesign</a> and <a href="/services/applications-internes">custom business software</a> pages; for a full review of a site's search visibility, see the <a href="/services/audit-seo-technique">technical SEO audit</a>.</p>`,
+    `<p>The price comes from a written quote after the audit. When the scope is unclear, a ${sprintEn}, deducted from the project if you sign within 30 days, fixes the scope, schedule and milestones before signing. The offers are detailed on the <a href="/services/site-web-ia">website creation and redesign</a> and <a href="/services/applications-internes">custom business software</a> pages; for a full review of a site's search visibility, see the <a href="/services/audit-seo-technique">technical SEO audit</a>.</p>`,
   ].join('\n'),
 } satisfies SectionByType<'editorial-prose'> & { anchor: string };

@@ -57,6 +57,86 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/services/agent-vocal-ia",
+    "title": "Agent vocal IA pour PME : cadrage et mise en place · Waimia",
+    "group": "offres",
+    "collection": "services",
+    "file": "services/agent-vocal-ia.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Agent vocal IA pour PME : un standard qui décroche, une personne qui garde la main",
+        "background": "paper"
+      },
+      {
+        "type": "proof-bar",
+        "label": "En bref",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Quel appel confier à un agent vocal",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "decision-list",
+        "label": "Je déconseille un agent vocal si",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Du premier appel à l'agent en service",
+        "background": "paper-3"
+      },
+      {
+        "type": "deliverables-grid",
+        "label": "Ce qui vous reste à la fin",
+        "background": "paper"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Prix d'un agent vocal IA : le cadrage, puis un devis",
+        "background": "paper-2"
+      },
+      {
+        "type": "eeat-panel",
+        "label": "#10",
+        "variant": "media"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Agent vocal IA : vos questions",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Combien d'appels répétitifs recevez-vous chaque semaine ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/services/agents-ia",
     "title": "Agence agents IA pour entreprise : conception et production",
     "group": "offres",
@@ -700,6 +780,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "pricing-cards",
+        "label": "Combien coûte une application métier sur mesure",
+        "background": "paper-2"
+      },
+      {
         "type": "proof-bar",
         "label": "En bref",
         "background": "paper"
@@ -711,7 +796,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#3",
+        "label": "#4",
         "background": "paper-2"
       },
       {
@@ -721,7 +806,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#5",
+        "label": "#6",
         "background": "paper-2"
       },
       {
@@ -737,11 +822,6 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "decision-list",
         "label": "Ne faites pas développer d'application si",
-        "background": "paper"
-      },
-      {
-        "type": "pricing-cards",
-        "label": "Combien coûte une application sur mesure",
         "background": "paper"
       },
       {
@@ -1890,6 +1970,71 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/services/developpement-sur-mesure",
+    "title": "Développement de logiciel sur mesure pour PME · Waimia",
+    "group": "offres",
+    "collection": "services",
+    "file": "services/developpement-sur-mesure.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Logiciel sur mesure : nous développons l'outil que le marché ne vend pas",
+        "background": "paper"
+      },
+      {
+        "type": "proof-bar",
+        "label": "En bref",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper-2"
+      },
+      {
+        "type": "deliverables-grid",
+        "label": "Ce qui vous reste à la fin",
+        "background": "paper-3"
+      },
+      {
+        "type": "case-card-grid",
+        "label": "Trois réalisations sur mesure",
+        "background": "ink"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "De l'audit à la mise en production, en cinq étapes",
+        "background": "paper-2"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Combien coûte un logiciel sur mesure ?",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Logiciel sur mesure : vos questions",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Quel outil faites-vous encore à la main ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/services/donnees-reporting",
     "title": "Données et pilotage d'activité pour PME · Waimia",
     "group": "offres",
@@ -2050,6 +2195,221 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Combien de fois par mois exportez-vous le même fichier ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/services/erp-crm-sur-mesure",
+    "title": "ERP et CRM sur mesure pour PME · Waimia",
+    "group": "offres",
+    "collection": "services",
+    "file": "services/erp-crm-sur-mesure.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "ERP et CRM sur mesure : le logiciel qui suit votre process",
+        "background": "paper"
+      },
+      {
+        "type": "proof-bar",
+        "label": "En bref",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper-2"
+      },
+      {
+        "type": "deliverables-grid",
+        "label": "Ce que couvre un ERP ou un CRM sur mesure",
+        "background": "paper-3"
+      },
+      {
+        "type": "case-card-grid",
+        "label": "Ce que nous avons construit autour des données métier",
+        "background": "ink"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "Du cadrage à la bascule, en cinq étapes",
+        "background": "paper-2"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Combien coûte un ERP ou un CRM sur mesure ?",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "ERP et CRM sur mesure : vos questions",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Votre CRM vous suit-il, ou le contournez-vous ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/services/ia-marketing",
+    "title": "IA marketing pour PME : agents, contenus et leads · Waimia",
+    "group": "offres",
+    "collection": "services",
+    "file": "services/ia-marketing.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "IA marketing pour PME : un marketing digital mesuré en demandes reçues, pas en clics",
+        "background": "paper"
+      },
+      {
+        "type": "proof-bar",
+        "label": "En bref",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper-2"
+      },
+      {
+        "type": "case-card-grid",
+        "label": "Deux réalisations : le site branché au CRM, et l'agent qui prépare",
+        "background": "ink"
+      },
+      {
+        "type": "decision-list",
+        "label": "Je déconseille l'IA marketing si",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "De la mesure de départ au chantier qui tourne",
+        "background": "paper-3"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Prix de l'IA marketing : un sprint, puis des prix publiés ou un devis",
+        "background": "paper-2"
+      },
+      {
+        "type": "eeat-panel",
+        "label": "#9",
+        "variant": "media"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "IA marketing : vos questions",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "D'où viennent vos demandes, et où se perdent-elles ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/services/implementation-ia-pme",
+    "title": "Implémentation IA en PME : parcours, modules et prix · Waimia",
+    "group": "offres",
+    "collection": "services",
+    "file": "services/implementation-ia-pme.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Implémentation IA en PME : le parcours, les modules, le prix",
+        "background": "paper"
+      },
+      {
+        "type": "proof-bar",
+        "label": "En bref",
+        "background": "paper"
+      },
+      {
+        "type": "definition-extract",
+        "label": "Définition",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "Une implémentation IA en quatre étapes",
+        "background": "paper-3"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Combien coûte une implémentation IA",
+        "background": "paper"
+      },
+      {
+        "type": "decision-list",
+        "label": "N'implémentez pas d'IA si",
+        "background": "paper"
+      },
+      {
+        "type": "eeat-panel",
+        "label": "#9",
+        "variant": "media"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Implémentation IA en PME : vos questions",
+        "background": "paper-2"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Par quel chantier commencer ?",
         "background": "ink"
       }
     ]
@@ -2383,6 +2743,81 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Votre landing page attire-t-elle les bonnes demandes ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/services/licences-claude-team-enterprise",
+    "title": "Licences Claude Team et Enterprise : configuration et gouvernance · Waimia",
+    "group": "offres",
+    "collection": "services",
+    "file": "services/licences-claude-team-enterprise.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Licences Claude Team et Enterprise : configuration et gouvernance",
+        "background": "paper"
+      },
+      {
+        "type": "proof-bar",
+        "label": "En bref",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Ce qui change côté administration",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Du choix des sièges à l'administrateur formé",
+        "background": "paper-3"
+      },
+      {
+        "type": "deliverables-grid",
+        "label": "Ce qui vous reste à la fin",
+        "background": "paper"
+      },
+      {
+        "type": "decision-list",
+        "label": "Vous n'avez pas besoin de nous si",
+        "background": "paper-2"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Combien coûte la configuration de vos licences Claude",
+        "background": "paper"
+      },
+      {
+        "type": "eeat-panel",
+        "label": "#9",
+        "variant": "media"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Licences Claude Team et Enterprise : vos questions",
+        "background": "paper-2"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Qui utilise Claude chez vous, et sur quel compte ?",
         "background": "ink"
       }
     ]
@@ -4279,7 +4714,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/agence",
-    "title": "Site web et IA pour les agences marketing et com : prouver votre valeur par l'exemple",
+    "title": "Partenariat agences : Waimia en marque blanche",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/agence.json",
@@ -4288,7 +4723,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/batiment",
-    "title": "IA pour le bâtiment : ce qu'un artisan ou une TPE peut automatiser",
+    "title": "IA pour artisans du bâtiment et du BTP : devis, relances, tri des demandes",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/batiment.json",
@@ -4297,7 +4732,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/comptabilite",
-    "title": "Site web et IA pour les cabinets comptables : vendre le conseil, pas la saisie",
+    "title": "Automatisation comptable et IA pour cabinets d'expertise comptable",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/comptabilite.json",
@@ -4306,7 +4741,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/conseil",
-    "title": "Site web et IA pour les cabinets de conseil : rendre l'expertise lisible avant le premier appel",
+    "title": "IA pour cabinet de conseil : de la proposition au livrable",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/conseil.json",
@@ -4324,7 +4759,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/esn",
-    "title": "Site web et IA pour les ESN : attirer les talents et prouver l'expertise avant le premier appel",
+    "title": "IA pour ESN : appels d'offres, staffing et cadre d'usage",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/esn.json",
@@ -4333,7 +4768,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/formation",
-    "title": "Site web et IA pour les organismes de formation : remplir les sessions et produire sans s'épuiser",
+    "title": "IA pour organisme de formation : sessions, devis et supports",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/formation.json",
@@ -4369,7 +4804,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/liberal-independant",
-    "title": "IA et automatisation pour professions libérales : moins d'administratif",
+    "title": "IA pour profession libérale : dossiers, devis et comptes rendus",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/liberal-independant.json",
@@ -4387,7 +4822,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/services-b2b",
-    "title": "Site web et IA pour les services B2B : convaincre pendant que l'acheteur s'auto-évalue",
+    "title": "IA pour sociétés de services B2B : de la demande au devis, sans ressaisie",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/services-b2b.json",
@@ -4405,7 +4840,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/secteurs/therapeutes",
-    "title": "Site et prise de rendez-vous pour thérapeutes et praticiens",
+    "title": "Assistant téléphonique IA pour thérapeute : des rendez-vous sans interrompre la séance",
     "group": "secteurs",
     "collection": "secteurs",
     "file": "secteurs/therapeutes.json",
@@ -13648,6 +14083,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/combien-coute-logiciel-metier-sur-mesure",
+    "title": "Combien coûte un logiciel métier sur mesure en 2026 ?",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/combien-coute-logiciel-metier-sur-mesure.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/comptes-ia-personnels-depart-salarie",
     "title": "Départ d'un salarié : que faire de ses comptes d'IA personnels",
     "group": "blog",
@@ -14184,6 +14628,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/relance-factures-impayees-automatique-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/remplacer-excel-par-une-application",
+    "title": "Remplacer Excel par une application : quand, comment, combien",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/remplacer-excel-par-une-application.json",
     "editable": false,
     "sections": []
   },
@@ -14725,7 +15178,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/implantations/lyon",
-    "title": "Agence IA à Lyon : automatisation et agents IA · Waimia",
+    "title": "Agence IA à Lyon : automatisation, agents IA, formation · Waimia",
     "group": "autres",
     "collection": "implantations",
     "file": "implantations/lyon.json",
@@ -14733,7 +15186,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agence IA et automatisation à Lyon",
+        "label": "Agence IA à Lyon : automatisation, agents IA et formation",
         "background": "paper"
       },
       {
@@ -14930,7 +15383,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/implantations/paris",
-    "title": "Agence IA à Paris : automatisation et formation · Waimia",
+    "title": "Agence IA à Paris : agents IA, automatisation, formation · Waimia",
     "group": "autres",
     "collection": "implantations",
     "file": "implantations/paris.json",
@@ -14938,7 +15391,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agence IA à Paris, sans bureau à Paris",
+        "label": "Agence IA à Paris : agents IA, automatisation et formation",
         "background": "paper"
       },
       {
@@ -15030,7 +15483,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/implantations/toulouse",
-    "title": "Agence IA à Toulouse : automatisation et agents IA · Waimia",
+    "title": "Agence IA à Toulouse : n8n, agents IA et formation · Waimia",
     "group": "autres",
     "collection": "implantations",
     "file": "implantations/toulouse.json",
@@ -15038,7 +15491,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Agence IA et automatisation à Toulouse",
+        "label": "Agence IA à Toulouse : automatisation, n8n et formation",
         "background": "paper"
       },
       {
@@ -15125,6 +15578,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
     "label_fr": "Offres et services",
     "routes": [
       "/services",
+      "/services/agent-vocal-ia",
       "/services/agents-ia",
       "/services/agents-ia/agent-qualification-leads",
       "/services/agents-ia/agent-support-client",
@@ -15147,12 +15601,17 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/services/branding/refonte-de-marque",
       "/services/consultant-ia-claude",
       "/services/crm-scoring-routing",
+      "/services/developpement-sur-mesure",
       "/services/donnees-reporting",
       "/services/donnees-reporting/centralisation-donnees",
+      "/services/erp-crm-sur-mesure",
+      "/services/ia-marketing",
+      "/services/implementation-ia-pme",
       "/services/integration-claude",
       "/services/integration-claude/integration-chatgpt-openai",
       "/services/integration-claude/integration-mistral-ai",
       "/services/landing-pages-tunnels",
+      "/services/licences-claude-team-enterprise",
       "/services/prospection-automatisee",
       "/services/prospection-automatisee/automatisation-reseaux-sociaux",
       "/services/prospection-automatisee/cold-email-b2b",
@@ -15411,6 +15870,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/cles-api-automatisation-securite-pme",
       "/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia",
       "/blog/cnil-email-professionnel-devine-prospection",
+      "/blog/combien-coute-logiciel-metier-sur-mesure",
       "/blog/comptes-ia-personnels-depart-salarie",
       "/blog/connecter-claude-wordpress-shopify-mcp",
       "/blog/consultation-cse-ia",
@@ -15471,6 +15931,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/refonte-site-seo-sans-perdre-trafic",
       "/blog/registre-maitrise-ia-article-4",
       "/blog/relance-factures-impayees-automatique-pme",
+      "/blog/remplacer-excel-par-une-application",
       "/blog/risques-claude-pme",
       "/blog/saisie-automatique-factures-pme",
       "/blog/securiser-openclaw-checklist",

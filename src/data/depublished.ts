@@ -69,17 +69,19 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // Article publicitaire retiré sans redirection (9 impressions GSC, était en production) :
   // vers la page publicité, republiée à la fusion VirtuoseWeb (23 novembre 2026).
   '/blog/google-ads-vs-meta-ads-pme-2026': '/services/publicite-en-ligne',
-  // Secteurs hors cible, sans cas client propre.
-  '/secteurs/comptabilite': '/services',
-  '/secteurs/formation': '/services',
-  '/secteurs/services-b2b': '/services',
-  '/secteurs/therapeutes': '/services',
-  '/secteurs/liberal-independant': '/services',
+  // Secteurs : les cinq pages en 301 vers /services (comptabilité, formation, services B2B,
+  // thérapeutes, libéral) sont republiées le 7/12/2026 (D3, Q1 : toutes les pages secteurs
+  // réécrites, avec des études de cas du marché sourcées). Le hub /secteurs reste redirigé.
   // Hubs retirés (décision Simon 2026-10) : les trois pages secteur et la démonstration
   // restantes restent publiées sans page d'index (batiment et e-commerce indexables depuis
   // le 2026-10-05, startup-logiciel en noindex faute de cas éditeur réel). Pages statiques renommées
   // `_index.astro` (src/pages/secteurs, src/pages/demonstrations) pour sortir du routing.
   '/secteurs': '/services',
+  // Doublons orphelins relevés au chap. 06.3 du pack du 6/12 (A3) : servis en 404 depuis la refonte,
+  // présents dans le crawl de la carte thématique. Un seul saut vers la page canonique.
+  '/formations/formations': '/formations',
+  '/audits/audit-ia-pme': '/audit-ia-pme',
+  '/audits/conformite-ia': '/conformite-ia',
   '/demonstrations': '/services',
   // Fusion dans le guide ChatGPT dots (S46, 6 décembre 2026) : les deux billets se faisaient
   // concurrence avec le guide sur les mêmes requêtes (« chatgpt dots », « chatgpt dots france »,

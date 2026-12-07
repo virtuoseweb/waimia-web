@@ -886,6 +886,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 5,
+      "label": "Trois réalisations sur mesure",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 5,
+      "label": "Ce que nous avons construit autour des données métier",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 5,
+      "label": "Deux réalisations : le site branché au CRM, et l'agent qui prépare",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
       "file": "services/integration-claude.json",
       "slug": "integration-claude",
       "route": "/services/integration-claude",
@@ -1325,7 +1352,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 6,
+      "index": 7,
       "label": "Exemple : le suivi d'interventions dans une entreprise de maintenance",
       "background": "paper"
     },
@@ -1750,7 +1777,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 4,
+      "index": 5,
       "label": "Application métier ou logiciel du marché : comment décider",
       "background": "paper"
     },
@@ -2900,6 +2927,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 6,
+      "label": "Je déconseille un agent vocal si",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -2930,7 +2966,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 8,
+      "index": 9,
       "label": "Ne faites pas développer d'application si",
       "background": "paper"
     },
@@ -3053,11 +3089,29 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 6,
+      "label": "Je déconseille l'IA marketing si",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
       "index": 8,
       "label": "Cette offre n'est pas la bonne si",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 8,
+      "label": "N'implémentez pas d'IA si",
       "background": "paper"
     },
     {
@@ -3095,6 +3149,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 6,
       "label": "Une landing page ne changera rien si",
       "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 7,
+      "label": "Vous n'avez pas besoin de nous si",
+      "background": "paper-2"
     },
     {
       "collection": "services",
@@ -3373,7 +3436,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 2,
+      "index": 3,
       "label": "Définition",
       "background": "paper"
     },
@@ -3481,6 +3544,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
+      "index": 2,
+      "label": "Définition",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
       "index": 2,
       "label": "Définition",
       "background": "paper"
@@ -3858,6 +3930,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 8,
+      "label": "Ce qui vous reste à la fin",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -3879,7 +3960,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 7,
+      "index": 8,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -3993,11 +4074,29 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 4,
+      "label": "Ce qui vous reste à la fin",
+      "background": "paper-3"
+    },
+    {
+      "collection": "services",
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
       "index": 7,
       "label": "Ce qui vous reste à la fin",
+      "background": "paper-3"
+    },
+    {
+      "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 4,
+      "label": "Ce que couvre un ERP ou un CRM sur mesure",
       "background": "paper-3"
     },
     {
@@ -4062,6 +4161,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 5,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 6,
+      "label": "Ce qui vous reste à la fin",
+      "background": "paper"
     },
     {
       "collection": "services",
@@ -5257,6 +5365,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/automatisation-make.json",
       "slug": "automatisation-make",
       "route": "/services/automatisation-make",
@@ -5290,6 +5407,51 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 3,
       "label": "#3",
       "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 2,
+      "label": "#2",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 2,
+      "label": "#2",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
     },
     {
       "collection": "demonstrations",
@@ -9412,6 +9574,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -9478,8 +9658,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 3,
-      "label": "#3",
+      "index": 4,
+      "label": "#4",
       "background": "paper-2"
     },
     {
@@ -9487,8 +9667,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 5,
-      "label": "#5",
+      "index": 6,
+      "label": "#6",
       "background": "paper-2"
     },
     {
@@ -9682,6 +9862,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 3,
+      "label": "#3",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 6,
+      "label": "#6",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
@@ -9709,11 +9907,65 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 3,
+      "label": "#3",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 6,
+      "label": "#6",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 4,
+      "label": "#4",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
       "index": 7,
       "label": "#7",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 6,
+      "label": "#6",
       "background": "paper-2"
     },
     {
@@ -9795,6 +10047,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/landing-pages-tunnels",
       "index": 3,
       "label": "#3",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 4,
+      "label": "#4",
       "background": "paper-2"
     },
     {
@@ -11612,6 +11873,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 4,
+      "label": "Quel appel confier à un agent vocal",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/automatisations/automatisation-n8n.json",
       "slug": "automatisation-n8n",
       "route": "/services/automatisation-n8n",
@@ -11677,6 +11947,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 4,
       "label": "Les critères qui décident, un par un",
       "variant": "editorial",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 3,
+      "label": "Ce qui change côté administration",
       "background": "paper"
     },
     {
@@ -12016,6 +12295,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 10,
+      "label": "#10",
+      "variant": "media"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -12160,11 +12448,29 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 9,
+      "label": "#9",
+      "variant": "media"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
       "index": 10,
       "label": "#10",
+      "variant": "media"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 9,
+      "label": "#9",
       "variant": "media"
     },
     {
@@ -12219,6 +12525,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/landing-pages-tunnels",
       "index": 8,
       "label": "#8",
+      "variant": "media"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 9,
+      "label": "#9",
       "variant": "media"
     },
     {
@@ -13494,6 +13809,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 11,
+      "label": "Agent vocal IA : vos questions",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -13638,6 +13962,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 9,
+      "label": "Logiciel sur mesure : vos questions",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
@@ -13647,11 +13980,38 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 9,
+      "label": "ERP et CRM sur mesure : vos questions",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 10,
+      "label": "IA marketing : vos questions",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
       "index": 11,
       "label": "Création d'identité de marque : vos questions",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 10,
+      "label": "Implémentation IA en PME : vos questions",
       "background": "paper-2"
     },
     {
@@ -13706,6 +14066,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/landing-pages-tunnels",
       "index": 9,
       "label": "Landing pages et tunnels : vos questions",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 10,
+      "label": "Licences Claude Team et Enterprise : vos questions",
       "background": "paper-2"
     },
     {
@@ -15455,6 +15824,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 13,
+      "label": "Combien d'appels répétitifs recevez-vous chaque semaine ?",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -15599,6 +15977,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 10,
+      "label": "Quel outil faites-vous encore à la main ?",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
@@ -15608,11 +15995,38 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 10,
+      "label": "Votre CRM vous suit-il, ou le contournez-vous ?",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 12,
+      "label": "D'où viennent vos demandes, et où se perdent-elles ?",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
       "index": 12,
       "label": "Que dit votre marque de vous aujourd'hui ?",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 12,
+      "label": "Par quel chantier commencer ?",
       "background": "ink"
     },
     {
@@ -15667,6 +16081,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/landing-pages-tunnels",
       "index": 10,
       "label": "Votre landing page attire-t-elle les bonnes demandes ?",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 12,
+      "label": "Qui utilise Claude chez vous, et sur quel compte ?",
       "background": "ink"
     },
     {
@@ -16522,7 +16945,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "lyon",
       "route": "/implantations/lyon",
       "index": 0,
-      "label": "Agence IA et automatisation à Lyon",
+      "label": "Agence IA à Lyon : automatisation, agents IA et formation",
       "background": "paper"
     },
     {
@@ -16558,7 +16981,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "paris",
       "route": "/implantations/paris",
       "index": 0,
-      "label": "Agence IA à Paris, sans bureau à Paris",
+      "label": "Agence IA à Paris : agents IA, automatisation et formation",
       "background": "paper"
     },
     {
@@ -16576,7 +16999,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "toulouse",
       "route": "/implantations/toulouse",
       "index": 0,
-      "label": "Agence IA et automatisation à Toulouse",
+      "label": "Agence IA à Toulouse : automatisation, n8n et formation",
       "background": "paper"
     },
     {
@@ -17337,6 +17760,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 0,
+      "label": "Agent vocal IA pour PME : un standard qui décroche, une personne qui garde la main",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -17409,11 +17841,47 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 0,
+      "label": "Logiciel sur mesure : nous développons l'outil que le marché ne vend pas",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
       "index": 0,
       "label": "Reporting PME et pilotage par la donnée, sans tableur refait à la main.",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 0,
+      "label": "ERP et CRM sur mesure : le logiciel qui suit votre process",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 0,
+      "label": "IA marketing pour PME : un marketing digital mesuré en demandes reçues, pas en clics",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 0,
+      "label": "Implémentation IA en PME : le parcours, les modules, le prix",
       "background": "paper"
     },
     {
@@ -17468,6 +17936,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/landing-pages-tunnels",
       "index": 0,
       "label": "Création de landing page pour PME : une page qui convertit et trie vos leads.",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 0,
+      "label": "Licences Claude Team et Enterprise : configuration et gouvernance",
       "background": "paper"
     },
     {
@@ -19117,6 +19594,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 9,
+      "label": "Prix d'un agent vocal IA : le cadrage, puis un devis",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -19138,9 +19624,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 9,
-      "label": "Combien coûte une application sur mesure",
-      "background": "paper"
+      "index": 1,
+      "label": "Combien coûte une application métier sur mesure",
+      "background": "paper-2"
     },
     {
       "collection": "services",
@@ -19252,6 +19738,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 8,
+      "label": "Combien coûte un logiciel sur mesure ?",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
@@ -19261,11 +19756,38 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 8,
+      "label": "Combien coûte un ERP ou un CRM sur mesure ?",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 8,
+      "label": "Prix de l'IA marketing : un sprint, puis des prix publiés ou un devis",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
       "index": 9,
       "label": "Prix d'une création d'identité de marque",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 7,
+      "label": "Combien coûte une implémentation IA",
       "background": "paper"
     },
     {
@@ -19320,6 +19842,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/landing-pages-tunnels",
       "index": 7,
       "label": "Prix d'une landing page et d'un tunnel",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 8,
+      "label": "Combien coûte la configuration de vos licences Claude",
       "background": "paper"
     },
     {
@@ -20194,6 +20725,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 7,
+      "label": "Du premier appel à l'agent en service",
+      "background": "paper-3"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -20226,6 +20766,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/consultant-ia-claude",
       "index": 12,
       "label": "Comment se déroule une mission de conseil IA",
+      "background": "paper-3"
+    },
+    {
+      "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 7,
+      "label": "De l'audit à la mise en production, en cinq étapes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 7,
+      "label": "Du cadrage à la bascule, en cinq étapes",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 7,
+      "label": "De la mesure de départ au chantier qui tourne",
+      "background": "paper-3"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 4,
+      "label": "Une implémentation IA en quatre étapes",
       "background": "paper-3"
     },
     {
@@ -20272,6 +20848,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 5,
       "label": "Sécuriser et déployer OpenClaw en cinq étapes",
       "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 5,
+      "label": "Du choix des sièges à l'administrateur formé",
+      "background": "paper-3"
     },
     {
       "collection": "services",
@@ -20376,6 +20961,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 1,
+      "label": "En bref",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -20397,7 +20991,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/applications-internes.json",
       "slug": "applications-internes",
       "route": "/services/applications-internes",
-      "index": 1,
+      "index": 2,
       "label": "En bref",
       "background": "paper"
     },
@@ -20520,6 +21114,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/developpement-sur-mesure.json",
+      "slug": "developpement-sur-mesure",
+      "route": "/services/developpement-sur-mesure",
+      "index": 1,
+      "label": "En bref",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
@@ -20529,9 +21132,36 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/erp-crm-sur-mesure.json",
+      "slug": "erp-crm-sur-mesure",
+      "route": "/services/erp-crm-sur-mesure",
+      "index": 1,
+      "label": "En bref",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 1,
+      "label": "En bref",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
+      "index": 1,
+      "label": "En bref",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
       "index": 1,
       "label": "En bref",
       "background": "paper"
@@ -20586,6 +21216,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/landing-pages-tunnels.json",
       "slug": "landing-pages-tunnels",
       "route": "/services/landing-pages-tunnels",
+      "index": 1,
+      "label": "En bref",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
       "index": 1,
       "label": "En bref",
       "background": "paper"
@@ -21870,6 +22509,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agent-vocal-ia.json",
+      "slug": "agent-vocal-ia",
+      "route": "/services/agent-vocal-ia",
+      "index": 12,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/agents-ia.json",
       "slug": "agents-ia",
       "route": "/services/agents-ia",
@@ -21933,6 +22581,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/ia-marketing.json",
+      "slug": "ia-marketing",
+      "route": "/services/ia-marketing",
+      "index": 11,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
+      "file": "services/implementation-ia-pme.json",
+      "slug": "implementation-ia-pme",
+      "route": "/services/implementation-ia-pme",
+      "index": 11,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/integration-claude.json",
       "slug": "integration-claude",
       "route": "/services/integration-claude",
@@ -21955,6 +22621,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "integration-openclaw",
       "route": "/services/integration-openclaw",
       "index": 13,
+      "label": "Pour aller plus loin",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/licences-claude-team-enterprise.json",
+      "slug": "licences-claude-team-enterprise",
+      "route": "/services/licences-claude-team-enterprise",
+      "index": 11,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
