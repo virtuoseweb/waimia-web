@@ -203,7 +203,7 @@ Source : annexe L, L.4 (A09). Contrôle d'existence sur `origin/main` (chemin co
 | 17 | `ressources/exemples-landing-pages` | bloquée, question à Simon : quelles landing pages réelles (clients ou Waimia) peut-on montrer, avec leur accord ? |
 | 18 | `secteurs/juridique` | **livrée** : #303 (3fa3f076), en production le 7/12. |
 | 19 | `secteurs/rh-recrutement` | **livrée** : #303 (3fa3f076), en production le 7/12. |
-| 20 | `secteurs/immobilier` | bloquée : D5 (pages secteurs en attente). Question à Simon : ouvres-tu ce secteur, avec quel cas client ou quelle preuve réelle ? |
+| 20 | `secteurs/immobilier` | **livrée** : #309 (f8b8c74c), en production le 7/12 (CTA à 823 px). |
 | 21 | `blog/meilleure-ia-pour-coder` | PR [#246](https://github.com/virtuoseweb/waimia-web/pull/246) ; Cursor devenu Grok Build (annonce du 30/11/2026) et fin de Gemini CLI pour les comptes personnels (18/06/2026) recoupés ; hero SVG dédié (curling) ; preuve sur build servi `WAIMIA_INTERNAL_TOOLS=0` : requête OUI dans title, H1, 1er paragraphe ; GF-1 390×844 OK, CTA bas 588 px, débordement 0, 0 erreur JS ; 20 étapes du CI à 0 ; CI verte sur le dernier head `2aff44a1` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #245 |
 | 22 | `blog/ia-pour-powerpoint-entreprise` | PR [#247](https://github.com/virtuoseweb/waimia-web/pull/247) ; add-in Claude pour PowerPoint et bascule Microsoft du 9/12/2026 recoupés ; Gamma écarté (403) ; hero SVG dédié (papier peint) ; preuve sur build servi : requête « ia pour powerpoint » OUI ×3 ; GF-1 OK, CTA bas 653 px ; 20 étapes du CI à 0 ; CI verte sur le dernier head `45350bf1` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #246 |
 | 23 | `blog/claude-cowork-vs-claude-code` | PR [#248](https://github.com/virtuoseweb/waimia-web/pull/248) ; fusion de Cowork et du chat en un seul Claude (16/09/2026) recoupée ; hero SVG dédié (piano) ; preuve sur build servi : requête OUI ×3 ; GF-1 OK, CTA bas 621 px ; 20 étapes du CI à 0 ; CI verte sur le dernier head `29b018ac` (Build, SEO, E2E) ; livrée, en attente de fusion ; fusion après #247 |
@@ -263,6 +263,7 @@ Décisions prises dans la vague F :
 | #305 (25e9e7cd) | S5 / R7 n° 1 : meilleur CRM pour PME, gabarit G8, illustration de hero | contrôlée le 7/12 : CTA à 612 px |
 | #306 (dd38c304) | O5 : six lead magnets au gabarit G5 | contrôlée le 7/12 : 6 pages, CTA entre 424 et 565 px |
 | #307 (bf5de679) | S7 / L.4 n° 27 : Claude en panne et test de 3 mois | contrôlée le 7/12 : CTA à 589 px |
-| #308 | DS : CTA dans les heros de hub, utilitaires et listes ; ledes resserrées (S90) | en cours |
+| #308 (4d9be331) | DS : CTA dans les heros de hub, utilitaires et listes ; ledes resserrées (S90) | contrôlée le 7/12 : 14 pages, CTA entre 545 et 822 px |
+| #309 (f8b8c74c) | L.4 n° 20 : secteur immobilier | contrôlée le 7/12 : CTA à 823 px |
 
 Instrument GF-1 élargi le 7/12 : le premier CTA est cherché parmi `a.btn` et `a.u-pill-cta`. Avant, les boutons pilule du héros du manifeste étaient ignorés, et la page était comptée KO à tort.
