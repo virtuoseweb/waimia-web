@@ -463,7 +463,6 @@ const PAGES: Record<string, PageDef> = {
   '/equipe/simon-beros': { label_fr: 'Simon Beros, fondateur', label_en: 'Simon Beros, founder', kind: 'studio', topics: ['studio'], emit: false },
   '/technologies': { label_fr: 'Les technologies utilisées', label_en: 'Technologies used', kind: 'studio', topics: ['studio', 'automatisation'], emit: false },
   '/manifesto': { label_fr: 'Le manifeste', label_en: 'The manifesto', kind: 'studio', topics: ['studio'], emit: false },
-  '/blog/brain-circuit': { label_fr: "L'iconographie de l'IA", label_en: 'The iconography of AI', kind: 'article', topics: ['studio'] },
   '/implantations': { label_fr: 'Où le studio intervient', label_en: 'Where the studio works', kind: 'implantation', topics: ['studio', 'acquisition'], emit: false },
   '/implantations/bordeaux': { label_fr: 'Agence IA à Bordeaux', label_en: 'AI agency in Bordeaux', kind: 'implantation', topics: ['studio', 'acquisition'] },
   '/implantations/montpellier': { label_fr: 'Agence IA à Montpellier', label_en: 'AI agency in Montpellier', kind: 'implantation', topics: ['studio', 'acquisition'] },

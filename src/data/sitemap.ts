@@ -578,7 +578,6 @@ export const FIELD_NOTES = [
   { date: '05.2026', tag: { en: 'ESSAY',      fr: 'ESSAI' },   text: { en: 'AI for SMBs in 2026: the complete guide',                                         fr: 'IA pour PME en 2026 : le guide complet.' } },
   { date: '05.2026', tag: { en: 'FIELD NOTE', fr: 'NOTE' },    text: { en: 'Consulting firms: where the 8-week proposal-automation lever sits.',              fr: 'Cabinets de conseil : automatiser les relances B2B sans commercial dédié.' } },
   { date: '04.2026', tag: { en: 'METHOD',    fr: 'MÉTHODE' },  text: { en: 'HubSpot + Claude: the unglamorous pattern that actually ships.',                  fr: 'Câbler son CRM en 10 jours : la méthode.' } },
-  { date: '04.2026', tag: { en: 'ESSAY',      fr: 'ESSAI' },   text: { en: 'Against the brain-circuit aesthetic.',                                            fr: 'Cerveau-circuit : l’iconographie IA, un théâtre.' } },
 ];
 
 // Six prestations du studio, dans l'ordre de l'offre (refonte positionnement 2026-10) :
