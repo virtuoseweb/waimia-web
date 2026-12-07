@@ -245,6 +245,7 @@ const AGENTS_IA: MegaMenuSection = {
     '/services/base-de-connaissance-ia',
     '/services/agent-qualification-leads',
     '/services/agent-traitement-documents',
+    '/services/agent-vocal-ia',
     '/services/agents-ia-open-source',
     '/services/integration-hermes-agent',
     '/services/integration-openclaw',
@@ -262,6 +263,7 @@ const AGENTS_IA: MegaMenuSection = {
         { label: { fr: 'Base de connaissance IA', en: 'AI knowledge base' }, href: '/services/base-de-connaissance-ia' },
         { label: { fr: 'Agent de qualification de leads', en: 'Lead qualification agent' }, href: '/services/agent-qualification-leads' },
         { label: { fr: 'Agent de traitement de documents', en: 'Document processing agent' }, href: '/services/agent-traitement-documents' },
+        { label: { fr: 'Agent vocal IA', en: 'AI voice agent' }, href: '/services/agent-vocal-ia' },
       ],
     },
     {
@@ -295,6 +297,8 @@ const AUTOMATISATION: MegaMenuSection = {
     '/services/systemes-operationnels-ia',
     '/services/automatisation-n8n',
     '/services/automatisation-make',
+    '/services/implementation-ia-pme',
+    '/services/ia-marketing',
     '/services/systeme-commercial',
     '/services/prospection-automatisee',
     '/services/prospection-linkedin',
@@ -316,6 +320,7 @@ const AUTOMATISATION: MegaMenuSection = {
         { label: { fr: 'Automatisation IA pour PME', en: 'AI automation for SMEs' }, href: '/services/systemes-operationnels-ia' },
         { label: { fr: 'Agence n8n', en: 'n8n agency' }, href: '/services/automatisation-n8n' },
         { label: { fr: 'Agence Make', en: 'Make agency' }, href: '/services/automatisation-make' },
+        { label: { fr: 'Implémentation IA en PME', en: 'AI implementation for SMEs' }, href: '/services/implementation-ia-pme' },
       ],
     },
     {
@@ -329,6 +334,7 @@ const AUTOMATISATION: MegaMenuSection = {
         { label: { fr: 'Réseaux sociaux', en: 'Social media' }, href: '/services/automatisation-reseaux-sociaux' },
         { label: { fr: 'Cold email B2B', en: 'B2B cold email' }, href: '/services/cold-email-b2b' },
         { label: { fr: 'CRM, scoring et routing', en: 'CRM, scoring and routing' }, href: '/services/crm-scoring-routing' },
+        { label: { fr: 'IA marketing', en: 'AI marketing' }, href: '/services/ia-marketing' },
       ],
     },
   ],
@@ -367,6 +373,7 @@ const CLAUDE: MegaMenuSection = {
     '/services/integration-mistral-ai',
     '/services/integration-chatgpt-openai',
     '/services/consultant-ia-claude',
+    '/services/licences-claude-team-enterprise',
   ],
   lead: {
     fr: 'Claude, ChatGPT ou Mistral branchés à vos outils métier, en production.',
@@ -386,6 +393,7 @@ const CLAUDE: MegaMenuSection = {
       title: { fr: 'Pour décider', en: 'To decide' },
       links: [
         { label: { fr: 'Consultant IA', en: 'AI consultant' }, href: '/services/consultant-ia-claude' },
+        { label: { fr: 'Licences Claude Team et Enterprise', en: 'Claude Team and Enterprise licences' }, href: '/services/licences-claude-team-enterprise' },
         { label: { fr: 'Guide : déployer Claude en PME', en: 'Guide: deploying Claude in an SME' }, href: '/ressources/guides/claude-pme' },
         { label: { fr: 'Claude ou ChatGPT pour une PME', en: 'Claude or ChatGPT for an SME' }, href: '/ressources/comparatifs/claude-vs-chatgpt-pme' },
         { label: { fr: 'Formation Claude', en: 'Claude training' }, href: '/formations/claude' },
@@ -411,6 +419,8 @@ const SUR_MESURE: MegaMenuSection = {
   label: { fr: 'Sur mesure', en: 'Custom build' },
   parentHref: '/services/applications-internes',
   matchPrefixes: [
+    '/services/developpement-sur-mesure',
+    '/services/erp-crm-sur-mesure',
     '/services/mvp-saas',
     '/services/portail-client',
     '/services/back-office-sur-mesure',
@@ -426,6 +436,8 @@ const SUR_MESURE: MegaMenuSection = {
       kicker: { fr: 'APPLICATIONS MÉTIER', en: 'BUSINESS APPLICATIONS' },
       title: { fr: 'Applications métier', en: 'Business applications' },
       links: [
+        { label: { fr: 'Développement sur mesure', en: 'Custom software development' }, href: '/services/developpement-sur-mesure' },
+        { label: { fr: 'ERP et CRM sur mesure', en: 'Custom ERP and CRM' }, href: '/services/erp-crm-sur-mesure' },
         { label: { fr: 'MVP SaaS', en: 'SaaS MVP' }, href: '/services/mvp-saas' },
         { label: { fr: 'Portail client', en: 'Client portal' }, href: '/services/portail-client' },
         { label: { fr: 'Back-office sur mesure', en: 'Custom back office' }, href: '/services/back-office-sur-mesure' },
