@@ -17038,7 +17038,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "lyon",
       "route": "/implantations/lyon",
       "index": 0,
-      "label": "Agence IA et automatisation à Lyon",
+      "label": "Agence IA à Lyon : automatisation, agents IA et formation",
       "background": "paper"
     },
     {
@@ -17074,7 +17074,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "paris",
       "route": "/implantations/paris",
       "index": 0,
-      "label": "Agence IA à Paris, sans bureau à Paris",
+      "label": "Agence IA à Paris : agents IA, automatisation et formation",
       "background": "paper"
     },
     {
@@ -17092,7 +17092,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "toulouse",
       "route": "/implantations/toulouse",
       "index": 0,
-      "label": "Agence IA et automatisation à Toulouse",
+      "label": "Agence IA à Toulouse : automatisation, n8n et formation",
       "background": "paper"
     },
     {
