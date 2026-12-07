@@ -86,6 +86,19 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // « chatgpt dots europe »). Faits et sources versés dans le guide ; fichiers de contenu conservés.
   '/blog/chatgpt-dots-depuis-le-lancement': '/ressources/guides/chatgpt-dots',
   '/blog/chatgpt-dots-europe-disponibilite': '/ressources/guides/chatgpt-dots',
+  // Fusions du lot D2 (7 décembre 2026) : une page par intention. Contenu utile versé dans la cible,
+  // fichiers conservés (noindex), liens entrants repointés. Les guides passent par live-collection.
+  '/ressources/guides/grok': '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme',
+  '/ressources/guides/deepseek': '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme',
+  '/blog/ia-sav-pme': '/cas-usages/support-sav',
+  '/ressources/guides/claude-finance-pme': '/cas-usages/finance-comptabilite',
+  '/blog/workflow-ia-exemples-pme': '/services/automatisations',
+  '/blog/automatisation-processus-metiers-pme': '/services/automatisations',
+  '/ressources/guides/combien-coute-un-agent-ia-pme': '/ressources/guides/cout-projet-ia-pme',
+  '/ressources/guides/claude-tpe': '/ressources/guides/claude-pme',
+  '/ressources/guides/ai-act-pme-calendrier': '/blog/ai-act-pme-utilisatrice-ia',
+  '/blog/ia-rh-pme': '/cas-usages/rh',
+  '/blog/chatbot-rh-pme': '/cas-usages/rh',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */

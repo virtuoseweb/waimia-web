@@ -64,7 +64,8 @@ const ROUTES = [
   "/ressources/guides/roi-automatisation",
   "/ressources/guides/taches-a-automatiser-pme",
   "/ressources/guides/mcp-claude",
-  "/ressources/guides/ai-act-pme-calendrier",
+  // ai-act-pme-calendrier fusionné dans cet article (301, P3, 7 décembre 2026).
+  "/blog/ai-act-pme-utilisatrice-ia",
   "/ressources/comparatifs/claude-platform-vs-openai-platform",
 ];
 

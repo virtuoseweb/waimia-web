@@ -46,7 +46,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/finance-comptabilite.json",
       "slug": "finance-comptabilite",
       "route": "/cas-usages/finance-comptabilite",
-      "index": 9,
+      "index": 10,
       "label": "Simon Beros",
       "background": "paper"
     },
@@ -82,7 +82,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/rh.json",
       "slug": "rh",
       "route": "/cas-usages/rh",
-      "index": 11,
+      "index": 12,
       "label": "Simon Beros",
       "background": "paper"
     },
@@ -100,7 +100,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 8,
+      "index": 9,
       "label": "Simon Beros",
       "background": "paper"
     },
@@ -662,7 +662,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/finance-comptabilite.json",
       "slug": "finance-comptabilite",
       "route": "/cas-usages/finance-comptabilite",
-      "index": 7,
+      "index": 8,
       "label": "Waimia n’a pas encore livré de projet de comptabilité",
       "background": "paper"
     },
@@ -671,7 +671,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/rh.json",
       "slug": "rh",
       "route": "/cas-usages/rh",
-      "index": 9,
+      "index": 10,
       "label": "Aucun projet RH livré à ce jour : notre plan d’arrivée",
       "background": "paper"
     },
@@ -680,7 +680,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 6,
+      "index": 7,
       "label": "Un agent SAV en construction pour une boutique Shopify",
       "background": "paper"
     },
@@ -817,7 +817,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 8,
+      "index": 9,
       "label": "Deux projets où la saisie manuelle a disparu",
       "background": "ink"
     },
@@ -898,7 +898,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 9,
+      "index": 10,
       "label": "Deux sites livrés avec une couche GEO",
       "background": "ink"
     },
@@ -979,7 +979,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/site-web-ia/wordpress.json",
       "slug": "wordpress",
       "route": "/services/wordpress",
-      "index": 9,
+      "index": 10,
       "label": "Deux sites WordPress livrés : une boutique migrée, un média payant",
       "background": "ink"
     },
@@ -1334,7 +1334,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 5,
+      "index": 6,
       "label": "Exemple : la demande de devis reçue par formulaire",
       "background": "paper"
     },
@@ -1752,7 +1752,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/finance-comptabilite.json",
       "slug": "finance-comptabilite",
       "route": "/cas-usages/finance-comptabilite",
-      "index": 10,
+      "index": 11,
       "label": "Quelle tâche comptable vous coûte le plus d’heures ?",
       "background": "ink"
     },
@@ -1770,7 +1770,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/rh.json",
       "slug": "rh",
       "route": "/cas-usages/rh",
-      "index": 12,
+      "index": 13,
       "label": "Quelle tâche RH répétez-vous le plus souvent ?",
       "background": "ink"
     },
@@ -1788,7 +1788,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 9,
+      "index": 10,
       "label": "Classez vos tâches avant de choisir le premier cas",
       "background": "ink"
     },
@@ -1968,7 +1968,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 12,
+      "index": 13,
       "label": "Chiffrez le gain avant de vous engager",
       "background": "ink"
     },
@@ -2130,7 +2130,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 12,
+      "index": 13,
       "label": "Classez vos tâches avant de choisir le premier cas",
       "background": "paper"
     },
@@ -2358,7 +2358,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "integration-claude",
       "route": "/services/integration-claude",
       "index": 7,
-      "label": "Recevez le guide d'achat Claude pour PME (PDF, 14 pages)",
+      "label": "Recevez le guide d'achat de Claude (PDF, 14 pages)",
       "background": "paper-2"
     },
     {
@@ -2368,6 +2368,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude.json",
       "index": 15,
       "label": "Recevez la checklist des 90 jours pour déployer Claude (PDF, 5 pages)",
+      "background": "paper-2"
+    }
+  ],
+  "cta-inline": [
+    {
+      "collection": "comparatifs",
+      "file": "comparatifs/claude-duet-vs-chatgpt-dots.json",
+      "slug": "claude-duet-vs-chatgpt-dots",
+      "route": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
+      "index": 15,
+      "label": "#15",
       "background": "paper-2"
     }
   ],
@@ -2685,7 +2696,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 24,
+      "index": 25,
       "label": "Six cas où vous n'avez pas besoin de Waimia",
       "background": "paper"
     },
@@ -2703,7 +2714,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 11,
+      "index": 12,
       "label": "Qu'est-ce qui fait monter ou baisser la facture ?",
       "background": "paper"
     },
@@ -2919,7 +2930,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 7,
+      "index": 8,
       "label": "N'automatisez pas si",
       "background": "paper"
     },
@@ -3099,7 +3110,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 8,
+      "index": 9,
       "label": "Le GEO peut attendre si",
       "background": "paper"
     },
@@ -3868,7 +3879,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 6,
+      "index": 7,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -4075,7 +4086,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 7,
+      "index": 8,
       "label": "Ce que vous récupérez concrètement",
       "background": "paper-3"
     },
@@ -5593,6 +5604,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "cas-usages",
+      "file": "cas-usages/finance-comptabilite.json",
+      "slug": "finance-comptabilite",
+      "route": "/cas-usages/finance-comptabilite",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "cas-usages",
       "file": "cas-usages/generer-plus-de-leads.json",
       "slug": "generer-plus-de-leads",
       "route": "/cas-usages/generer-plus-de-leads",
@@ -5634,6 +5654,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/cas-usages/rh",
       "index": 8,
       "label": "#8",
+      "background": "paper"
+    },
+    {
+      "collection": "cas-usages",
+      "file": "cas-usages/rh.json",
+      "slug": "rh",
+      "route": "/cas-usages/rh",
+      "index": 9,
+      "label": "#9",
       "background": "paper-3"
     },
     {
@@ -5652,6 +5681,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/cas-usages/support-sav",
       "index": 5,
       "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "cas-usages",
+      "file": "cas-usages/support-sav.json",
+      "slug": "support-sav",
+      "route": "/cas-usages/support-sav",
+      "index": 6,
+      "label": "#6",
       "background": "paper-2"
     },
     {
@@ -5791,6 +5829,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "comparatifs",
+      "file": "comparatifs/chatgpt-claude-gemini-perplexity-pme.json",
+      "slug": "chatgpt-claude-gemini-perplexity-pme",
+      "route": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
+      "index": 11,
+      "label": "#11",
+      "background": "paper-2"
+    },
+    {
+      "collection": "comparatifs",
       "file": "comparatifs/claude-code-vs-codex-vs-vibe.json",
       "slug": "claude-code-vs-codex-vs-vibe",
       "route": "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
@@ -5902,8 +5949,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/claude-duet-vs-chatgpt-dots.json",
       "slug": "claude-duet-vs-chatgpt-dots",
       "route": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
-      "index": 16,
-      "label": "#16",
+      "index": 17,
+      "label": "#17",
       "background": "paper-2"
     },
     {
@@ -7650,7 +7697,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-pme",
       "index": 19,
       "label": "#19",
-      "background": "paper-3"
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -7659,6 +7706,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-pme",
       "index": 20,
       "label": "#20",
+      "background": "paper-3"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-pme.json",
+      "slug": "claude-pme",
+      "route": "/ressources/guides/claude-pme",
+      "index": 21,
+      "label": "#21",
       "background": "paper"
     },
     {
@@ -7666,8 +7722,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 22,
-      "label": "#22",
+      "index": 23,
+      "label": "#23",
       "background": "paper"
     },
     {
@@ -7902,6 +7958,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/cout-projet-ia-pme",
       "index": 8,
       "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/cout-projet-ia-pme.json",
+      "slug": "cout-projet-ia-pme",
+      "route": "/ressources/guides/cout-projet-ia-pme",
+      "index": 9,
+      "label": "#9",
       "background": "paper"
     },
     {
@@ -7909,8 +7974,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 10,
-      "label": "#10",
+      "index": 11,
+      "label": "#11",
       "background": "paper"
     },
     {
@@ -9313,8 +9378,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 9,
-      "label": "#9",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/automatisations.json",
+      "slug": "automatisations",
+      "route": "/services/automatisations",
+      "index": 10,
+      "label": "#10",
       "background": "paper-2"
     },
     {
@@ -9634,6 +9708,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/seo-geo-contenu/referencement-ia.json",
+      "slug": "referencement-ia",
+      "route": "/services/referencement-ia",
+      "index": 6,
+      "label": "#6",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/refonte-de-marque.json",
       "slug": "refonte-de-marque",
       "route": "/services/refonte-de-marque",
@@ -9748,6 +9831,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 7,
       "label": "#7",
       "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/site-web-ia/wordpress.json",
+      "slug": "wordpress",
+      "route": "/services/wordpress",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
     },
     {
       "collection": "formations",
@@ -10661,7 +10753,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 23,
+      "index": 24,
       "label": "Ce que chaque option demande, et ce qu'elle coûte",
       "background": "paper-2"
     },
@@ -10793,7 +10885,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 9,
+      "index": 10,
       "label": "Quel tableau remplir pour chiffrer votre projet ?",
       "background": "paper-2"
     },
@@ -11779,8 +11871,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 11,
-      "label": "#11",
+      "index": 12,
+      "label": "#12",
       "variant": "media"
     },
     {
@@ -11986,8 +12078,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 11,
-      "label": "#11",
+      "index": 12,
+      "label": "#12",
       "variant": "media"
     },
     {
@@ -12103,8 +12195,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/site-web-ia/wordpress.json",
       "slug": "wordpress",
       "route": "/services/wordpress",
-      "index": 11,
-      "label": "#11",
+      "index": 12,
+      "label": "#12",
       "variant": "media"
     },
     {
@@ -12186,7 +12278,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/finance-comptabilite.json",
       "slug": "finance-comptabilite",
       "route": "/cas-usages/finance-comptabilite",
-      "index": 12,
+      "index": 13,
       "label": "IA et comptabilité : vos questions",
       "background": "paper"
     },
@@ -12222,7 +12314,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/rh.json",
       "slug": "rh",
       "route": "/cas-usages/rh",
-      "index": 14,
+      "index": 15,
       "label": "IA et ressources humaines : vos questions",
       "background": "paper"
     },
@@ -12240,7 +12332,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 11,
+      "index": 12,
       "label": "Automatisation du service client : vos questions",
       "background": "paper"
     },
@@ -12402,7 +12494,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/chatgpt-claude-gemini-perplexity-pme.json",
       "slug": "chatgpt-claude-gemini-perplexity-pme",
       "route": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
-      "index": 13,
+      "index": 14,
       "label": "Quelle IA choisir : vos questions",
       "background": "paper"
     },
@@ -12429,7 +12521,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/claude-duet-vs-chatgpt-dots.json",
       "slug": "claude-duet-vs-chatgpt-dots",
       "route": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
-      "index": 18,
+      "index": 19,
       "label": "Claude Duet vs ChatGPT dots : vos questions",
       "background": "paper"
     },
@@ -12834,7 +12926,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 28,
+      "index": 29,
       "label": "Déployer Claude en PME : les questions des acheteurs",
       "background": "paper"
     },
@@ -12888,7 +12980,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 14,
+      "index": 15,
       "label": "Coût d'un projet IA : questions fréquentes",
       "background": "paper"
     },
@@ -13230,7 +13322,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 13,
+      "index": 14,
       "label": "Automatisation des processus : vos questions",
       "background": "paper-2"
     },
@@ -13446,7 +13538,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 12,
+      "index": 13,
       "label": "Agence GEO : vos questions",
       "background": "paper-2"
     },
@@ -13572,7 +13664,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/site-web-ia/wordpress.json",
       "slug": "wordpress",
       "route": "/services/wordpress",
-      "index": 12,
+      "index": 13,
       "label": "WordPress : vos questions",
       "background": "paper-2"
     },
@@ -14111,7 +14203,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/finance-comptabilite.json",
       "slug": "finance-comptabilite",
       "route": "/cas-usages/finance-comptabilite",
-      "index": 13,
+      "index": 14,
       "label": "Qui ressaisit encore, et combien de pièces par mois ?",
       "background": "ink"
     },
@@ -14147,7 +14239,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/rh.json",
       "slug": "rh",
       "route": "/cas-usages/rh",
-      "index": 15,
+      "index": 16,
       "label": "Que se passe-t-il entre la signature et le premier jour ?",
       "background": "ink"
     },
@@ -14165,7 +14257,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 12,
+      "index": 13,
       "label": "Quelles demandes reviennent chaque semaine ?",
       "background": "ink"
     },
@@ -14336,7 +14428,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/chatgpt-claude-gemini-perplexity-pme.json",
       "slug": "chatgpt-claude-gemini-perplexity-pme",
       "route": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
-      "index": 14,
+      "index": 15,
       "label": "L'outil compte moins que le cadre : tâches, données, test.",
       "background": "ink"
     },
@@ -14363,7 +14455,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/claude-duet-vs-chatgpt-dots.json",
       "slug": "claude-duet-vs-chatgpt-dots",
       "route": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
-      "index": 19,
+      "index": 20,
       "label": "L'agent compte moins que ce qu'il a le droit de faire.",
       "background": "ink"
     },
@@ -14768,7 +14860,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 29,
+      "index": 30,
       "label": "Vous savez par où commencer. Cadrons votre premier cas.",
       "background": "ink"
     },
@@ -14822,7 +14914,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 15,
+      "index": 16,
       "label": "Un coût complet chiffré sur un périmètre écrit, avant la première heure facturée. L'audit est gratuit.",
       "background": "ink"
     },
@@ -15164,7 +15256,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 14,
+      "index": 15,
       "label": "Quel process vous coûte le plus d'heures chaque semaine ?",
       "background": "ink"
     },
@@ -15380,7 +15472,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 13,
+      "index": 14,
       "label": "Que répondent les assistants IA quand on les interroge sur votre marché ?",
       "background": "ink"
     },
@@ -15506,7 +15598,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/site-web-ia/wordpress.json",
       "slug": "wordpress",
       "route": "/services/wordpress",
-      "index": 13,
+      "index": 14,
       "label": "Votre WordPress est-il à entretenir, à relier ou à refaire ?",
       "background": "ink"
     },
@@ -16768,7 +16860,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "hermes-agent",
       "route": "/ressources/guides/hermes-agent",
       "index": 0,
-      "label": "Hermes Agent : l'agent IA open source qui apprend",
+      "label": "Hermes Agent (Hermes IA) : l'agent open source qui apprend",
       "background": "paper"
     },
     {
@@ -17300,7 +17392,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/site-web-ia/wordpress.json",
       "slug": "wordpress",
       "route": "/services/wordpress",
-      "index": 8,
+      "index": 9,
       "label": "WordPress, ou une autre base",
       "background": "paper-3"
     },
@@ -17658,7 +17750,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/chatgpt-claude-gemini-perplexity-pme.json",
       "slug": "chatgpt-claude-gemini-perplexity-pme",
       "route": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
-      "index": 11,
+      "index": 12,
       "label": "Claude est dans votre sélection ? Recevez le guide d'achat avec trois budgets calculés",
       "background": "ink"
     },
@@ -17667,7 +17759,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/claude-duet-vs-chatgpt-dots.json",
       "slug": "claude-duet-vs-chatgpt-dots",
       "route": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
-      "index": 15,
+      "index": 16,
       "label": "Avant de laisser un agent agir en votre nom, écrivez la règle : recevez le modèle de charte IA en PDF",
       "background": "ink"
     },
@@ -17901,7 +17993,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 21,
+      "index": 22,
       "label": "Recevez le kit conformité et administration de Claude",
       "background": "ink"
     },
@@ -18083,7 +18175,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/finance-comptabilite.json",
       "slug": "finance-comptabilite",
       "route": "/cas-usages/finance-comptabilite",
-      "index": 8,
+      "index": 9,
       "label": "Études de cas du marché : comptabilité et finance",
       "variant": "full",
       "background": "paper-3"
@@ -18093,7 +18185,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/rh.json",
       "slug": "rh",
       "route": "/cas-usages/rh",
-      "index": 10,
+      "index": 11,
       "label": "Études de cas du marché : ressources humaines",
       "variant": "full",
       "background": "paper-3"
@@ -18103,7 +18195,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 7,
+      "index": 8,
       "label": "Études de cas du marché : service client",
       "variant": "digest",
       "background": "paper-3"
@@ -18259,7 +18351,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 6,
+      "index": 7,
       "label": "Un chantier GEO en six étapes",
       "background": "paper-3"
     },
@@ -18425,7 +18517,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 27,
+      "index": 28,
       "label": "Claude change chaque mois. Recevez seulement ce qui touche une PME.",
       "background": "ink"
     },
@@ -18771,7 +18863,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/automatisations.json",
       "slug": "automatisations",
       "route": "/services/automatisations",
-      "index": 10,
+      "index": 11,
       "label": "Combien coûte l'automatisation d'un processus",
       "background": "paper"
     },
@@ -18978,7 +19070,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu/referencement-ia.json",
       "slug": "referencement-ia",
       "route": "/services/referencement-ia",
-      "index": 10,
+      "index": 11,
       "label": "Deux packs pour rendre vos pages citables",
       "background": "paper"
     },
@@ -19113,7 +19205,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/site-web-ia/wordpress.json",
       "slug": "wordpress",
       "route": "/services/wordpress",
-      "index": 10,
+      "index": 11,
       "label": "Combien coûte un site WordPress",
       "background": "paper"
     },
@@ -19569,7 +19661,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 25,
+      "index": 26,
       "label": "Du premier rendez-vous à l'équipe autonome",
       "background": "paper-3"
     },
@@ -20480,7 +20572,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/finance-comptabilite.json",
       "slug": "finance-comptabilite",
       "route": "/cas-usages/finance-comptabilite",
-      "index": 11,
+      "index": 12,
       "label": "Pour chiffrer avant de décider",
       "background": "paper-2"
     },
@@ -20516,7 +20608,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/rh.json",
       "slug": "rh",
       "route": "/cas-usages/rh",
-      "index": 13,
+      "index": 14,
       "label": "Pour chiffrer avant de décider",
       "background": "paper-2"
     },
@@ -20534,7 +20626,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "cas-usages/support-sav.json",
       "slug": "support-sav",
       "route": "/cas-usages/support-sav",
-      "index": 10,
+      "index": 11,
       "label": "Pour chiffrer avant de décider",
       "background": "paper-2"
     },
@@ -20660,7 +20752,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/chatgpt-claude-gemini-perplexity-pme.json",
       "slug": "chatgpt-claude-gemini-perplexity-pme",
       "route": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
-      "index": 12,
+      "index": 13,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -20687,7 +20779,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "comparatifs/claude-duet-vs-chatgpt-dots.json",
       "slug": "claude-duet-vs-chatgpt-dots",
       "route": "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
-      "index": 17,
+      "index": 18,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -21092,7 +21184,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-pme.json",
       "slug": "claude-pme",
       "route": "/ressources/guides/claude-pme",
-      "index": 26,
+      "index": 27,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -21146,7 +21238,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/cout-projet-ia-pme.json",
       "slug": "cout-projet-ia-pme",
       "route": "/ressources/guides/cout-projet-ia-pme",
-      "index": 13,
+      "index": 14,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },

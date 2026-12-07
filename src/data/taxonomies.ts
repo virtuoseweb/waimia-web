@@ -97,7 +97,7 @@ export const SILOS = {
   conformite: {
     label: { fr: 'Conformité IA et RGPD', en: 'AI compliance and GDPR' },
     pillar: '/conformite-ia',
-    guide: '/ressources/guides/ai-act-pme-calendrier',
+    guide: '/blog/ai-act-pme-utilisatrice-ia',
     magnet: 'charte-ia-entreprise',
     question: { fr: "Vos usages de l'IA sont-ils en règle avec l'AI Act et le RGPD ?", en: 'Are your AI uses compliant with the AI Act and GDPR?' },
     call: { fr: "la conformité IA", en: "AI compliance" },

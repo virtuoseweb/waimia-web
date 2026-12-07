@@ -45,6 +45,10 @@
     {
       "q": "Faut-il une agence pour mettre en place l'automatisation du service client ?",
       "a": "Pas toujours. Si votre outil de tickets sait déjà répondre automatiquement et que vos demandes sont simples, commencez seul. Une agence ou un expert devient utile quand l'agent doit lire vos données (commandes, CRM, documentation) et escalader proprement vers une personne. Nous menons ces projets de bout en bout ; ce que nous livrons et le prix d'entrée sont détaillés sur la page de l'agent de service client."
+    },
+    {
+      "q": "L'IA peut-elle se tromper sur la garantie légale ?",
+      "a": "Oui, si vous ne lui donnez pas les règles. Pour un consommateur en France, la garantie légale de conformité dure deux ans à compter de la livraison, et un défaut apparu dans les 24 mois (12 pour l'occasion) est présumé exister à la livraison, selon Service-Public. Collez ces règles et vos conditions dans la consigne, et faites écrire « à vérifier » plutôt qu'une durée inventée."
     }
   ],
   "faq_en": [
@@ -75,6 +79,10 @@
     {
       "q": "Do you need an agency to automate customer service?",
       "a": "Not always. If your ticketing tool already offers automatic replies and your requests are simple, you can start on your own. An agency or an expert becomes useful when the agent must read your data (orders, CRM, documentation) and hand over cleanly to a person. Waimia runs these projects end to end: the chatbot agency page details what we deliver."
+    },
+    {
+      "q": "Can the AI get the legal guarantee wrong?",
+      "a": "Yes, if you do not give it the rules. For a consumer in France, the legal guarantee of conformity lasts two years from delivery, and a defect appearing within 24 months (12 for second-hand goods) is presumed to have existed at delivery, according to Service-Public. Paste these rules and your terms into the prompt, and have it write \"to check\" rather than an invented duration."
     }
   ],
   "sections": [
@@ -330,6 +338,14 @@
     },
     {
       "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Un assistant pour l'équipe SAV, avant tout agent face au client</h2>\n<p>Avant de confier des réponses à un agent, une équipe SAV gagne déjà du temps avec un assistant généraliste comme Claude, ChatGPT ou Mistral : il rédige des réponses types, résume un ticket avant qu'un collègue le reprenne, regroupe les motifs de contact du mois et écrit les articles de la base d'aide. Il ne connaît ni vos conditions ni le dossier du client. Il produit un brouillon, un agent le relit et l'envoie : le client parle toujours à une personne. Le <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">comparatif des offres d'équipe</a> donne prix et hébergement des trois.</p>\n<p>Deux conditions. Prenez une offre d'équipe, jamais un compte personnel gratuit, et retirez avant de coller le nom, les coordonnées, le numéro de commande et toute donnée de paiement. Une information de santé n'entre jamais : ce ticket se traite sans assistant.</p>\n<p>Le piège le plus courant tient à la garantie. Sans vos conditions, l'assistant répond avec des règles plausibles et fausses, par exemple une « garantie d'un an ». Pour un client consommateur en France, la garantie légale de conformité dure deux ans à compter de la livraison, pour un bien neuf comme d'occasion ; un défaut apparu dans les 24 mois (12 pour l'occasion) est présumé exister à la livraison, selon <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F11094?lang=en\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public</a>. Collez ces règles et vos conditions dans la consigne, avec l'ordre d'écrire « à vérifier » plutôt que d'inventer une durée. Vous vendez à des professionnels ? Ces règles ne s'appliquent pas : collez les clauses de vos contrats.</p>\n<p>Si vos conditions générales sont en retard sur la loi ou si aucune procédure n'est écrite, corrigez cela d'abord : l'assistant recopiera l'erreur dans chaque réponse. Dès qu'une réponse part sans relecture humaine, on quitte l'assistant pour l'agent, avec les garde-fous qui suivent.</p>",
+      "html_en": "<h2>An assistant for the support team, before any customer-facing agent</h2>\n<p>Before handing replies to an agent, a support team already saves time with a general-purpose assistant such as Claude, ChatGPT or Mistral: it drafts template replies, summarises a ticket before a colleague takes it over, groups the month's contact reasons and writes help-centre articles. It knows neither your terms nor the customer's file. It produces a draft, an agent reads it and sends it: the customer still talks to a person. The <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">team plans comparison</a> gives price and hosting for the three.</p>\n<p>Two conditions. Take a team plan, never a free personal account, and strip the name, contact details, order number and any payment data before pasting. Health information never goes in: that ticket is handled without an assistant.</p>\n<p>The most common trap is the guarantee. Without your terms, the assistant answers with plausible but wrong rules, for instance a \"one-year guarantee\". For a consumer in France, the legal guarantee of conformity lasts two years from delivery, for new and second-hand goods alike; a defect appearing within 24 months (12 for second-hand) is presumed to have existed at delivery, according to <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F11094?lang=en\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public</a>. Paste these rules and your terms into the prompt, with the instruction to write \"to check\" rather than invent a duration. Selling to businesses? These rules do not apply: paste your contract clauses instead.</p>\n<p>If your terms of sale lag behind the law or no procedure is written down, fix that first: the assistant will copy the error into every reply. As soon as a reply goes out without human review, you have left the assistant for the agent, with the safeguards below.</p>",
+      "figures": []
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
       "html_fr": "<h2>Les garde-fous que nous posons</h2>\n<p>Un agent IA lit votre demande, choisit parmi les actions qu'on lui ouvre et prépare la réponse. Notre guide <a href=\"/ressources/guides/agent-ia-definition\">agent IA : définition, coût et limites</a> détaille la différence avec un chatbot. Ce qui protège vos clients tient en quatre règles.</p>\n<h3>Validation humaine</h3>\n<p>L'agent ne décide pas à votre place. Sur un premier pilote, je ne laisse rien partir sans relecture : l'agent rédige, vous envoyez. Tout ce qui engage de l'argent ou ne s'annule pas (remboursement, annulation, modification après expédition) reste validé à la main, même quand le reste passe en envoi automatique.</p>\n<h3>Sources et traçabilité</h3>\n<p>L'agent répond à partir de vos données : la commande, le suivi, la procédure écrite. S'il ne trouve pas la source, il transmet au lieu d'inventer. Chaque réponse est journalisée avec les données consultées, de quoi retracer l'origine d'une erreur.</p>\n<h3>Données personnelles et RGPD</h3>\n<p>Nous listons les données envoyées au modèle et retirons le superflu. Vient ensuite la durée de conservation des échanges, l'inscription du traitement à votre registre et la lecture des conditions de l'éditeur du modèle. Notre démarche complète est sur la page <a href=\"/conformite-ia\">conformité IA</a>.</p>\n<h3>Transparence envers le client</h3>\n<p>Le règlement européen sur l'IA demande, à son <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">article 50</a>, que les personnes soient informées qu'elles interagissent avec un système d'IA, sauf quand c'est évident. Cette règle s'applique depuis le 2 août 2026. Annoncez-le dès le premier message, et laissez toujours un chemin vers une personne : c'est la leçon du cas Klarna, détaillé plus bas.</p>",
@@ -482,6 +498,12 @@
           "a_fr": "Pas toujours. Si votre outil de tickets sait déjà répondre automatiquement et que vos demandes sont simples, commencez seul. Une agence ou un expert devient utile quand l'agent doit lire vos données (commandes, CRM, documentation) et escalader proprement vers une personne. Nous menons ces projets de bout en bout ; ce que nous livrons et le prix d'entrée sont détaillés sur la page de l'agent de service client.",
           "q_en": "Do you need an agency to automate customer service?",
           "a_en": "Not always. If your ticketing tool already offers automatic replies and your requests are simple, you can start on your own. An agency or an expert becomes useful when the agent must read your data (orders, CRM, documentation) and hand over cleanly to a person. Waimia runs these projects end to end: the chatbot agency page details what we deliver."
+        },
+        {
+          "q_fr": "L'IA peut-elle se tromper sur la garantie légale ?",
+          "q_en": "Can the AI get the legal guarantee wrong?",
+          "a_fr": "Oui, si vous ne lui donnez pas les règles. Pour un consommateur en France, la garantie légale de conformité dure deux ans à compter de la livraison, et un défaut apparu dans les 24 mois (12 pour l'occasion) est présumé exister à la livraison, selon Service-Public. Collez ces règles et vos conditions dans la consigne, et faites écrire « à vérifier » plutôt qu'une durée inventée.",
+          "a_en": "Yes, if you do not give it the rules. For a consumer in France, the legal guarantee of conformity lasts two years from delivery, and a defect appearing within 24 months (12 for second-hand goods) is presumed to have existed at delivery, according to Service-Public. Paste these rules and your terms into the prompt, and have it write \"to check\" rather than an invented duration."
         }
       ]
     },
@@ -520,6 +542,11 @@
     {
       "name": "Règlement (UE) 2026/1744, modifications du règlement sur l'IA : l'article 50, paragraphe 1, reste inchangé (lu le 11 novembre 2026)",
       "url": "http://publications.europa.eu/resource/celex/32026R1744",
+      "type": "state"
+    },
+    {
+      "name": "Service-Public, Achat d'un produit : garantie légale de conformité (vérifié le 17 août 2026), lu le 30 octobre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F11094?lang=en",
       "type": "state"
     }
   ]

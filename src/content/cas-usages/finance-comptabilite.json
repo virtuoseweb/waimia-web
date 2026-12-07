@@ -37,6 +37,41 @@
       "url": "https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE76008",
       "type": "state",
       "publishedAt": "2010-10-05"
+    },
+    {
+      "name": "Direction générale des Finances publiques, À partir de quand suis-je concerné par la réforme de la facturation électronique ?, lu le 15 octobre 2026",
+      "url": "https://www.impots.gouv.fr/professionnel/questions/partir-de-quand-suis-je-concerne-par-la-reforme-de-la-facturation",
+      "type": "state"
+    },
+    {
+      "name": "Direction générale des Finances publiques, Je découvre la facturation électronique (formats, plateforme agréée, e-reporting), lu le 15 octobre 2026",
+      "url": "https://www.impots.gouv.fr/professionnel/je-decouvre-la-facturation-electronique",
+      "type": "state"
+    },
+    {
+      "name": "Anthropic, documentation développeurs : prise en charge des PDF (limites, coût en jetons), lue le 15 octobre 2026",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/pdf-support",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, tarification de l'API Claude (Haiku 5.5, Sonnet 5.5), lue le 15 octobre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, plugin Claude for Small Business (43 workflows, mode approbation, /close-month), lu le 15 octobre 2026",
+      "url": "https://claude.com/marketplace/plugins/small-business",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, documentation Claude for Excel (offres, limites, conservation des données), lue le 15 octobre 2026",
+      "url": "https://claude.com/docs/office-agents/excel",
+      "type": "enterprise"
+    },
+    {
+      "name": "Centre d'aide Claude, Does Anthropic act as a data processor or controller ?, lu le 15 octobre 2026",
+      "url": "https://support.claude.com/en/articles/9267385-does-anthropic-act-as-a-data-processor-or-controller",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -78,6 +113,14 @@
     {
       "q": "Par quelle tâche commencer ?",
       "a": "Par la collecte et la relance des pièces manquantes. C’est fréquent, les règles sont simples, une erreur se rattrape sans conséquence comptable, et tout le reste en dépend : aucune automatisation de la saisie ne tient sans les pièces."
+    },
+    {
+      "q": "Claude peut-il lire des factures fournisseurs ?",
+      "a": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu’à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d’image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande et faites approuver le paiement par une personne."
+    },
+    {
+      "q": "Combien coûte la lecture de 1 000 factures par l’API de Claude ?",
+      "a": "Une page de PDF consomme 1 500 à 3 000 jetons de texte d’après Anthropic. Mille factures d’une page font donc 1,5 à 3 millions de jetons en entrée : 0,15 à 0,30 $ sur Haiku 5.5 (0,10 $ le million) et 3 à 6 $ sur Sonnet 5.5 (2 $ le million), avant les jetons d’image et de sortie. Le vrai coût est celui de la validation."
     }
   ],
   "faq_en": [
@@ -116,6 +159,14 @@
     {
       "q": "Which task to start with?",
       "a": "With collecting and chasing missing documents. It is frequent, the rules are simple, an error is corrected with no accounting consequence, and it unlocks everything else: no entry automation works without the documents."
+    },
+    {
+      "q": "Can Claude read supplier invoices?",
+      "a": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, and have a person approve the payment."
+    },
+    {
+      "q": "How much does reading 1,000 invoices through Claude’s API cost?",
+      "a": "A PDF page uses 1,500 to 3,000 text tokens according to Anthropic. A thousand one-page invoices therefore represent 1.5 to 3 million input tokens: $0.15 to $0.30 on Haiku 5.5 ($0.10 per million) and $3 to $6 on Sonnet 5.5 ($2 per million), before image and output tokens. The real cost is the validation."
     }
   ],
   "sections": [
@@ -416,6 +467,13 @@
       "html_en": "<h2>Accounting firms: the framework set by the Order and by law</h2>\n<p>The French national council of chartered accountants (CNOEC) published a notice on generative AI in firms, with no publication date shown. Its position: use these tools while respecting regulation, including GDPR and professional secrecy. Read it for its principles more than for its list of tools.</p>\n<p>Its central precaution, in its words: 'Do not upload personal, sensitive and/or confidential data: no client emails, FEC (accounting entries file), DSN (payroll filing) files… that are not anonymised on sites you do not control'. It also asks to always check answers, since AI can be wrong or invent. Among possible uses, it lists analysing anonymous data.</p>\n<p>It offers a model usage charter in five points: responsible use (AI does not replace human decision), accuracy (answers checked and validated before being shared), bias, data security and confidentiality, monitoring. The notice reproduces this model; its downloadable version is in the private area of the Order's website. To set your own rules, our <a href=\"/ressources/outils/charte-ia-entreprise\">AI charter template</a> is a starting point.</p>\n<p>A chartered accountant's professional secrecy stems from article 21 of ordinance no. 45-2138 of 19 September 1945, which refers to article 226-13 of the criminal code. We only cite the reminder in a ministerial answer published in the National Assembly on 5 October 2010; the text in force should be read on Légifrance. Our reading: sending a client file's data to an AI service is data leaving the firm, to be decided before choosing the tool.</p>\n<p>On GDPR, the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">12-point checklist</a> and the <a href=\"/conformite-ia\">AI compliance</a> page cover legal basis, register, processors and retention.</p>\n<p>Sources, read on 16 October 2026: CNOEC, notice 'Comment utiliser ChatGPT ?' (<a href=\"https://www.experts-comptables.fr/sites/default/files/assets/files/COMMENT%20UTILISER%20CHATGPT%20-%20A4_p%C3%A0p.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">PDF</a>) and page '<a href=\"https://www.experts-comptables.fr/travaux-data-et-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Travaux Data et IA</a>'; National Assembly, <a href=\"https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE76008\" rel=\"noopener noreferrer\" target=\"_blank\">written question no. 76008</a>. This summary is neither legal nor ethics advice.</p>"
     },
     {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"claude-finance-pme\">Dans une PME : factures fournisseurs, clôture, trésorerie avec Claude</h2>\n<p>Hors cabinet, la finance d’une PME (comptabilité fournisseurs, clôture, trésorerie, relances) passe par les offres générales de Claude : le chat, Claude pour Excel, Cowork avec le plugin Claude for Small Business, ou l’API. Claude prépare, une personne valide. Il lit des factures, propose des imputations et des rapprochements, construit une prévision de trésorerie à 30, 60 et 90 jours, rédige une note de clôture. Il ne passe aucune écriture, ne dépose aucune déclaration et n’ordonne aucun paiement. Le plugin démarre en mode approbation : rien n’est envoyé, publié ni payé sans votre accord. Le cadre de déploiement est dans le <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a>.</p>\n<p><strong>La facture électronique change son rôle.</strong> Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA doit pouvoir recevoir des factures électroniques ; les grandes entreprises et les ETI doivent aussi en émettre. Pour les PME et les micro-entreprises, l’émission devient obligatoire le 1er septembre 2027, d’après impots.gouv.fr. Pendant un an, deux flux coexistent : sur les factures structurées (UBL, CII, Factur-X), Claude sert à contrôler (écart avec le bon de commande, doublon, imputation proposée d’après l’historique) ; sur les PDF encore reçus, l’extraction garde sa valeur. Claude n’est pas une plateforme agréée : choisissez la plateforme avant de brancher quoi que ce soit.</p>\n<p><strong>Lire des factures sans se tromper.</strong> Anthropic accepte les PDF standards jusqu’à 32 Mo par requête et 600 pages (100 pages quand la fenêtre de contexte est inférieure à 1 million de jetons), et prévient que la lecture d’image peut se tromper sur un scan de mauvaise qualité, pivoté ou très petit. La méthode : demander une sortie structurée, recalculer les totaux hors de Claude par un tableur ou du code, rapprocher du bon de commande, faire approuver l’imputation et le bon à payer par une personne, et tester d’abord sur un échantillon de vos vraies factures. Côté coût, une page de PDF consomme 1 500 à 3 000 jetons de texte selon Anthropic : mille factures d’une page font 1,5 à 3 millions de jetons en entrée, soit 0,15 à 0,30 $ sur Haiku 5.5 et 3 à 6 $ sur Sonnet 5.5, avant les jetons d’image et de sortie (calcul de Waimia sur les prix publics). Le coût qui compte reste celui de la validation. Quelques factures par semaine tiennent dans le chat ; un flux régulier demande un workflow, par exemple le <a href=\"/services/agent-traitement-documents\">traitement de documents</a>.</p>\n<p><strong>Données.</strong> Une facture adressée à une entreprise individuelle, un RIB ou une fiche de paie contiennent des données personnelles : le RGPD s’applique. Team et l’API relèvent des conditions commerciales d’Anthropic, qui n’utilise pas vos contenus pour entraîner ses modèles par défaut ; Free, Pro et Max relèvent des conditions grand public, dont la version européenne exclut l’usage commercial. Je n’y mettrais pas de factures clients. Voir <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>, et gardez la paie hors des essais.</p>",
+      "html_en": "<h2 id=\"claude-finance-pme\">In an SMB: supplier invoices, closing and cash with Claude</h2>\n<p>Outside an accounting firm, an SMB’s finance work (supplier accounts, closing, cash, reminders) goes through Claude’s general plans: chat, Claude for Excel, Cowork with the Claude for Small Business plugin, or the API. Claude prepares, a person approves. It reads invoices, proposes allocations and reconciliations, builds a 30, 60 and 90-day cash forecast and drafts a closing note. It posts no entry, files no return and orders no payment. The plugin starts in approval mode: nothing is sent, published or paid without your consent. The deployment framework is in the <a href=\"/ressources/guides/claude-pme\">guide to rolling out Claude in an SMB</a>.</p>\n<p><strong>E-invoicing changes its role.</strong> Since 1 September 2026, every VAT-liable company must be able to receive electronic invoices; large companies and mid-caps must also issue them. For SMBs and micro-enterprises, issuing becomes mandatory on 1 September 2027, according to impots.gouv.fr. For a year, two flows coexist: on structured invoices (UBL, CII, Factur-X), Claude checks (gap against the purchase order, duplicate, allocation proposed from history); on PDFs still received, extraction keeps its value. Claude is not an approved platform: choose the platform before plugging anything in.</p>\n<p><strong>Reading invoices without errors.</strong> Anthropic accepts standard PDFs up to 32 MB per request and 600 pages (100 pages when the context window is under 1 million tokens), and warns that image reading can go wrong on a poor-quality, rotated or very small scan. The method: ask for structured output, recompute totals outside Claude with a spreadsheet or code, match against the purchase order, have a person approve the allocation and the payment, and test first on a sample of your real invoices. On cost, a PDF page uses 1,500 to 3,000 text tokens according to Anthropic: a thousand one-page invoices make 1.5 to 3 million input tokens, i.e. $0.15 to $0.30 on Haiku 5.5 and $3 to $6 on Sonnet 5.5, before image and output tokens (Waimia’s calculation on public prices). The cost that matters remains validation. A few invoices a week fit in chat; a regular flow needs a workflow, for example <a href=\"/services/agent-traitement-documents\">document processing</a>.</p>\n<p><strong>Data.</strong> An invoice addressed to a sole proprietor, a bank detail or a payslip contains personal data: GDPR applies. Team and the API fall under Anthropic’s commercial terms, and Anthropic does not use your content to train its models by default; Free, Pro and Max fall under consumer terms, whose European version excludes commercial use. I would not put customer invoices there. See <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR in an SMB</a>, and keep payroll out of trials.</p>"
+    },
+    {
       "type": "branded-callout",
       "background": "paper",
       "bodyHtml": true,
@@ -425,8 +483,8 @@
       "h2_en": "No Waimia project on this function yet",
       "body1_fr": "Nos briques viennent d’autres fonctions : relier des outils, lire des documents, router une validation, tenir un tableau de bord. Voici ce que nous ferions chez vous.",
       "body1_en": "We have not delivered an accounting project to date, and we prefer to say so. What we can do rests on building blocks we master on other functions: linking tools, reading documents, routing an approval, maintaining a dashboard.",
-      "body2_fr": "<strong>1.</strong> Cartographier le flux et vérifier l’ouverture de votre logiciel comptable. <strong>2.</strong> Dire si un logiciel spécialisé suffit. <strong>3.</strong> Automatiser la collecte et les relances de pièces avec <a href=\"/services/automatisation-n8n\">n8n</a> ou <a href=\"/services/automatisation-make\">Make</a>. <strong>4.</strong> Relier la comptabilité à vos outils métier. <strong>5.</strong> Seulement ensuite, un <a href=\"/services/agents-ia\">agent IA</a> pour préparer les situations. Ce que Claude ajoute, tâche par tâche : le guide <a href=\"/ressources/guides/claude-finance-pme\">Claude pour la finance d’une PME</a>.",
-      "body2_en": "What we would do, in this order: <strong>1.</strong> map the flow and check how open your accounting software is; <strong>2.</strong> say whether a specialised tool is enough; <strong>3.</strong> automate document collection and reminders with <a href=\"/services/automatisation-n8n\">n8n</a> or <a href=\"/services/automatisation-make\">Make</a>; <strong>4.</strong> link accounting to your business tools; <strong>5.</strong> only then, an <a href=\"/services/agents-ia\">AI agent</a> to prepare statements. What Claude adds, task by task: the guide <a href=\"/ressources/guides/claude-finance-pme\">Claude for an SMB's finance function</a>. The figures below are not ours."
+      "body2_fr": "<strong>1.</strong> Cartographier le flux et vérifier l’ouverture de votre logiciel comptable. <strong>2.</strong> Dire si un logiciel spécialisé suffit. <strong>3.</strong> Automatiser la collecte et les relances de pièces avec <a href=\"/services/automatisation-n8n\">n8n</a> ou <a href=\"/services/automatisation-make\">Make</a>. <strong>4.</strong> Relier la comptabilité à vos outils métier. <strong>5.</strong> Seulement ensuite, un <a href=\"/services/agents-ia\">agent IA</a> pour préparer les situations. Ce que Claude ajoute, tâche par tâche : voir <a href=\"#claude-finance-pme\">Claude pour la finance d’une PME</a>, plus bas.",
+      "body2_en": "What we would do, in this order: <strong>1.</strong> map the flow and check how open your accounting software is; <strong>2.</strong> say whether a specialised tool is enough; <strong>3.</strong> automate document collection and reminders with <a href=\"/services/automatisation-n8n\">n8n</a> or <a href=\"/services/automatisation-make\">Make</a>; <strong>4.</strong> link accounting to your business tools; <strong>5.</strong> only then, an <a href=\"/services/agents-ia\">AI agent</a> to prepare statements. What Claude adds, task by task: see <a href=\"#claude-finance-pme\">Claude for an SMB's finance function</a>, below. The figures below are not ours."
     },
     {
       "type": "market-cases",
@@ -566,6 +624,18 @@
           "a_fr": "Par la collecte et la relance des pièces manquantes. C’est fréquent, les règles sont simples, une erreur se rattrape sans conséquence comptable, et tout le reste en dépend : aucune automatisation de la saisie ne tient sans les pièces.",
           "q_en": "Which task to start with?",
           "a_en": "With collecting and chasing missing documents. It is frequent, the rules are simple, an error is corrected with no accounting consequence, and it unlocks everything else: no entry automation works without the documents."
+        },
+        {
+          "q_fr": "Claude peut-il lire des factures fournisseurs ?",
+          "a_fr": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu’à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d’image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande et faites approuver le paiement par une personne.",
+          "q_en": "Can Claude read supplier invoices?",
+          "a_en": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, and have a person approve the payment."
+        },
+        {
+          "q_fr": "Combien coûte la lecture de 1 000 factures par l’API de Claude ?",
+          "a_fr": "Une page de PDF consomme 1 500 à 3 000 jetons de texte d’après Anthropic. Mille factures d’une page font donc 1,5 à 3 millions de jetons en entrée : 0,15 à 0,30 $ sur Haiku 5.5 (0,10 $ le million) et 3 à 6 $ sur Sonnet 5.5 (2 $ le million), avant les jetons d’image et de sortie. Le vrai coût est celui de la validation.",
+          "q_en": "How much does reading 1,000 invoices through Claude’s API cost?",
+          "a_en": "A PDF page uses 1,500 to 3,000 text tokens according to Anthropic. A thousand one-page invoices therefore represent 1.5 to 3 million input tokens: $0.15 to $0.30 on Haiku 5.5 ($0.10 per million) and $3 to $6 on Sonnet 5.5 ($2 per million), before image and output tokens. The real cost is the validation."
         }
       ]
     },

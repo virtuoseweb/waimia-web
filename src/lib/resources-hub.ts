@@ -65,7 +65,7 @@ let memo: Promise<ResourceItem[]> | undefined;
 
 async function build(): Promise<ResourceItem[]> {
   const [guides, comparatifs, outils, blog, maturite] = await Promise.all([
-    getCollection('guides'),
+    getLiveCollection('guides'),
     getLiveCollection('comparatifs'),
     getCollection('outils'),
     getLiveCollection('blog'),

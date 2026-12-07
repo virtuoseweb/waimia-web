@@ -1110,6 +1110,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
         "type": "comparison-duo",
         "label": "Exemple : la demande de devis reçue par formulaire",
         "background": "paper"
@@ -1131,7 +1136,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#10",
         "background": "paper-2"
       },
       {
@@ -1141,7 +1146,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#11",
+        "label": "#12",
         "variant": "media"
       },
       {
@@ -2095,7 +2100,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "cta-form-inline",
-        "label": "Recevez le guide d'achat Claude pour PME (PDF, 14 pages)",
+        "label": "Recevez le guide d'achat de Claude (PDF, 14 pages)",
         "background": "paper-2"
       },
       {
@@ -3061,6 +3066,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper"
+      },
+      {
         "type": "method-stepline",
         "label": "Un chantier GEO en six étapes",
         "background": "paper-3"
@@ -3087,7 +3097,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#11",
+        "label": "#12",
         "variant": "media"
       },
       {
@@ -3693,6 +3703,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
         "type": "hover-reveal-list",
         "label": "WordPress, ou une autre base",
         "background": "paper-3"
@@ -3709,7 +3724,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#11",
+        "label": "#12",
         "variant": "media"
       },
       {
@@ -4580,6 +4595,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-3"
       },
       {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
         "type": "branded-callout",
         "label": "Waimia n’a pas encore livré de projet de comptabilité",
         "background": "paper"
@@ -4829,6 +4849,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#8",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
         "background": "paper-3"
       },
       {
@@ -4956,6 +4981,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
         "background": "paper-2"
       },
       {
@@ -5227,6 +5257,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper-2"
+      },
+      {
         "type": "lead-capture-band",
         "label": "Claude est dans votre sélection ? Recevez le guide d'achat avec trois budgets calculés",
         "background": "ink"
@@ -5449,13 +5484,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "cta-inline",
+        "label": "#15",
+        "background": "paper-2"
+      },
+      {
         "type": "lead-capture-band",
         "label": "Avant de laisser un agent agir en votre nom, écrivez la règle : recevez le modèle de charte IA en PDF",
         "background": "ink"
       },
       {
         "type": "editorial-prose",
-        "label": "#16",
+        "label": "#17",
         "background": "paper-2"
       },
       {
@@ -9535,11 +9575,16 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#19",
-        "background": "paper-3"
+        "background": "paper"
       },
       {
         "type": "editorial-prose",
         "label": "#20",
+        "background": "paper-3"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#21",
         "background": "paper"
       },
       {
@@ -9549,7 +9594,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#22",
+        "label": "#23",
         "background": "paper"
       },
       {
@@ -10151,6 +10196,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#9",
         "background": "paper"
       },
       {
@@ -10160,7 +10210,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#10",
+        "label": "#11",
         "background": "paper"
       },
       {
@@ -10734,7 +10784,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Hermes Agent : l'agent IA open source qui apprend",
+        "label": "Hermes Agent (Hermes IA) : l'agent open source qui apprend",
         "background": "paper"
       },
       {

@@ -127,7 +127,7 @@ export const data: LeadMagnetPage = {
     '/ressources/guides/claude-pme',
     '/ressources/outils/charte-ia-entreprise',
     '/conformite-ia',
-    '/ressources/guides/ai-act-pme-calendrier',
+    '/blog/ai-act-pme-utilisatrice-ia',
     '/services/integration-claude',
   ],
   seoTitle_fr: 'Kit conformité Claude en entreprise (PDF gratuit)',
