@@ -336,7 +336,7 @@ Ordre de fusion tenu : #325, #326, #327, #328, #329, #331, #332, #333 ; #330 att
 
 ## État par tâche, une ligne par tâche (tiré de `24-tri-R2.tsv`, régénéré à chaque mise à jour)
 
-Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 184 livrées, 32 bloquées, 65 écartées.
+Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 188 livrées, 27 bloquées, 66 écartées.
 
 | Tâche | État | PR |
 |---|---|---|
@@ -351,7 +351,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | B1 | livrée | #327 |
 | B2 | livrée | #280 |
 | B3 | livrée | #273 |
-| B4 | bloquée | – |
+| B4 | livrée | #343 |
 | C1 | écartée | – |
 | C2 | écartée | – |
 | C3 | écartée | – |
@@ -407,8 +407,8 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | H2 | livrée | #344 |
 | H3 | livrée | #289 (f657fb44, en production le 7/12) |
 | I1 | livrée | #224 |
-| I2 | bloquée | – |
-| I3 | bloquée | – |
+| I2 | livrée | #349 |
+| I3 | bloquée | #349 |
 | J1 | livrée | #291 |
 | J2 | écartée | – |
 | J3 | écartée | – |
@@ -461,7 +461,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | O1 | livrée | #297 |
 | O2 | livrée | #226 |
 | O3 | bloquée | – |
-| O4 | bloquée | #328, #337 |
+| O4 | bloquée | #337, #347 |
 | O5 | livrée | #306 |
 | O6 | livrée | #310 |
 | O7 | livrée | #291 |
@@ -513,7 +513,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S22 | bloquée | – |
 | S23 | écartée | – |
 | S24 | écartée | – |
-| S25 | bloquée | – |
+| S25 | livrée | #349 |
 | S26 | livrée | #289 (f657fb44, en production le 7/12) |
 | S27 | livrée | #311 |
 | S28 | écartée | – |
@@ -593,7 +593,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | S102 | écartée | – |
 | S103 | écartée | – |
 | S104 | livrée | #291 |
-| S105 | bloquée | #208 |
+| S105 | écartée | – |
 | L4-01 | livrée | #253 |
 | L4-02 | livrée | #240 |
 | L4-03 | livrée | #241 |
@@ -605,7 +605,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | L4-09 | livrée | #340 |
 | L4-10 | livrée | #243 |
 | L4-11 | livrée | #245 |
-| L4-12 | bloquée | #245 |
+| L4-12 | livrée | #346 |
 | L4-13 | livrée | #259, #288 |
 | L4-14 | livrée | #258, #288 |
 | L4-15 | livrée | #244 |
