@@ -163,7 +163,7 @@ Pages écartées (raison) :
 
 ## Inventaire R2
 
-Une ligne par tâche dans l'un des états du goal : `24-tri-R2.tsv` (281 lignes). Décompte du 7/12 après #291 : 111 livrées, 93 bloquées avec leur dépendance ou leur question, 55 écartées avec leur source, 21 à faire, 1 en PR (P7, via #260). Le décompte du tri initial du 6/12 au soir (8 livrées, 75 à faire) est périmé. Ce fichier fait foi pour l'état ; ce registre garde les décisions et les preuves.
+Une ligne par tâche dans l'un des états du goal : `24-tri-R2.tsv` (281 lignes). Décompte du 7/12 au soir (après #293 à #296) : 118 livrées, 93 bloquées avec leur dépendance ou leur question, 55 écartées avec leur source, 14 à faire, 1 en PR (P7, via #260). Le décompte du tri initial du 6/12 au soir (8 livrées, 75 à faire) est périmé. Ce fichier fait foi pour l'état ; ce registre garde les décisions et les preuves.
 
 Les 227 tâches de R2 sont classées une par une dans `23-inventaire-R2.md` (254 lignes, C et E éclatées) : état, preuve lue, ordre §6. C'est la liste de travail du goal ; ce registre-ci garde les décisions et les PR.
 
