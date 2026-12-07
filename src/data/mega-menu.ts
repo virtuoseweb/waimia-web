@@ -1,15 +1,12 @@
 // FORK : nav spécifique Waimia (labels, routes, panneaux détail), à réécrire
 // pour un fork (cf FORK.md § Limites connues).
 //
-// Waimia · structure mega-menu V3 simplifiée (2026-05-17)
-// Ressources et Agence sont explicitement définies ici.
-// Les autres sections restent mappées depuis sitemap.ts pour conserver le contenu validé.
+// Waimia · menu principal à six entrées (7 décembre 2026), desktop et mobile.
 
 import type { Lang } from '../lib/i18n';
 import { AUDIT_PROMISE, AUDIT_BOOKING_LABEL } from './conversion';
 import {
   AUDIT_BOOKING_HREF,
-  MM_RESOURCES,
   type FeaturedCard as LegacyFeaturedCard,
 } from './sitemap';
 
@@ -232,511 +229,112 @@ function mapLegacyFeatured(featured: LegacyFeaturedCard, image?: string): MegaMe
 // Prise de rendez-vous : AUDIT_BOOKING_HREF (source unique : sitemap.ts). `/audit-ia-pme`
 // PRÉSENTE l'audit (liens « Audit IA PME ») ; les « Réserver un audit » mènent au contact.
 
-// ─── RESSOURCES · allégé (2026-10-06), recentré sur le hub (2026-10-26) : une colonne « Parcourir
-// par type » (guides, comparatifs, outils, articles et actualités) et une colonne « Passer à
-// l'action » (diagnostic, calculateur, guide pilier). Deux cartes illustrées de même niveau :
-// le hub /ressources (filtres et recherche) et le diagnostic. Le détail vit sur l'index unifié
-// /ressources, lié par « Tout voir ». Les hubs sont indexables dès 3 pages filles (hub-index.ts).
-const RESSOURCES: MegaMenuSection = {
-  parent: 'ressources',
-  label: MM_RESOURCES.label,
-  parentHref: MM_RESOURCES.href,
-  matchPrefixes: ['/ressources', '/blog'],
+// ─── Menu à six entrées (décision Simon du 7 décembre 2026, Q3) : les six offres sont les
+// entrées. Pas de hub /offres ni de septième entrée (D14). Chaque panneau reprend les liens,
+// libellés et blocs « featured » de l'ancien menu Solutions ; les sections sorties du premier
+// niveau (Cas d'usage, Ressources, Le studio, marketing digital) restent liées depuis le pied
+// de page (FOOTER_LEAN, sitemap.ts) et leurs hubs. Un lien vers la page parente n'est pas
+// répété en colonne : le pied du panneau porte déjà « Tout voir : <entrée> ».
+
+const AGENTS_IA: MegaMenuSection = {
+  parent: 'agents-ia',
+  label: { fr: 'Agents IA', en: 'AI agents' },
+  parentHref: '/services/agents-ia',
+  matchPrefixes: [
+    '/services/agent-support-client',
+    '/services/base-de-connaissance-ia',
+    '/services/agent-qualification-leads',
+    '/services/agent-traitement-documents',
+    '/services/agents-ia-open-source',
+    '/services/integration-hermes-agent',
+    '/services/integration-openclaw',
+  ],
   lead: {
-    fr: 'Guides, comparatifs et outils pour décider où l\'IA vaut le coup dans une PME.',
-    en: 'Guides, comparisons and tools to decide where AI is worth it in an SME.',
+    fr: 'Des agents branchés à vos outils, qui exécutent sous supervision.',
+    en: 'Agents connected to your tools, executing under supervision.',
   },
   columns: [
     {
-      kicker: { fr: 'PARCOURIR', en: 'BROWSE' },
-      title: { fr: 'Parcourir par type', en: 'Browse by type' },
+      kicker: { fr: 'DÉCLINAISONS', en: 'EDITIONS' },
+      title: { fr: 'Déclinaisons', en: 'Editions' },
       links: [
-        {
-          label: { fr: 'Guides', en: 'Guides' },
-          href: '/ressources/guides',
-          description: {
-            fr: 'Les guides pratiques, du cadrage au déploiement.',
-            en: 'Practical guides, from scoping to rollout.',
-          },
-        },
-        {
-          label: { fr: 'Comparatifs', en: 'Comparisons' },
-          href: '/ressources/comparatifs',
-          description: {
-            fr: 'Deux outils face à face, l\'arbitrage tranché.',
-            en: 'Two tools side by side, the call made plainly.',
-          },
-        },
-        {
-          label: { fr: 'Outils gratuits', en: 'Free tools' },
-          href: '/ressources/outils',
-          description: {
-            fr: 'Calculateurs, grilles et modèles, sans inscription.',
-            en: 'Calculators, grids and templates, no sign-up.',
-          },
-        },
-        {
-          label: { fr: 'Articles et actualités', en: 'Articles and news' },
-          href: '/blog',
-          description: {
-            fr: 'Notes de terrain et veille IA pour une PME.',
-            en: 'Field notes and AI news for an SME.',
-          },
-        },
+        { label: { fr: 'Agent support client', en: 'Customer support agent' }, href: '/services/agent-support-client' },
+        { label: { fr: 'Base de connaissance IA', en: 'AI knowledge base' }, href: '/services/base-de-connaissance-ia' },
+        { label: { fr: 'Agent de qualification de leads', en: 'Lead qualification agent' }, href: '/services/agent-qualification-leads' },
+        { label: { fr: 'Agent de traitement de documents', en: 'Document processing agent' }, href: '/services/agent-traitement-documents' },
       ],
-      // Carte au même niveau que celle du diagnostic : elle mène au hub (filtres et recherche).
-      card: {
-        title: { fr: 'Toutes les ressources', en: 'All resources' },
-        body: {
-          fr: 'Guides, comparatifs, outils et articles au même endroit, avec recherche et filtres.',
-          en: 'Guides, comparisons, tools and articles in one place, with search and filters.',
-        },
-        cta: { fr: 'Explorer les ressources →', en: 'Explore the resources →' },
-        href: '/ressources',
-        image: '/images/illustrations/ds/ressources-fichier-tiroirs-paper.webp',
-      },
     },
     {
-      kicker: { fr: 'PASSER À L\'ACTION', en: 'TAKE ACTION' },
-      title: { fr: 'Passer à l\'action', en: 'Take action' },
+      kicker: { fr: 'AGENTS IA OPEN SOURCE', en: 'OPEN SOURCE AI AGENTS' },
+      title: { fr: 'Agents IA open source', en: 'Open source AI agents' },
       links: [
-        {
-          label: { fr: 'Diagnostic de maturité IA', en: 'AI maturity diagnostic' },
-          href: '/ressources/diagnostics/maturite-ia',
-          description: {
-            fr: 'Dix questions, un niveau de 1 à 5.',
-            en: 'Ten questions, a level from 1 to 5.',
-          },
-        },
-        {
-          label: { fr: 'Calculateur ROI IA', en: 'AI ROI calculator' },
-          href: '/ressources/outils/calculateur-roi-ia',
-          description: {
-            fr: 'Le temps récupérable, chiffré en deux minutes.',
-            en: 'The recoverable time, priced in two minutes.',
-          },
-        },
-        {
-          label: { fr: 'Guide : déployer Claude en PME', en: 'Guide: deploying Claude in an SME' },
-          href: '/ressources/guides/claude-pme',
-          description: {
-            fr: 'Quel produit, quel coût, quel ordre de déploiement.',
-            en: 'Which product, what cost, which rollout order.',
-          },
-        },
+        { label: { fr: 'Agents IA open source', en: 'Open source AI agents' }, href: '/services/agents-ia-open-source' },
+        { label: { fr: 'Intégration Hermes Agent', en: 'Hermes Agent integration' }, href: '/services/integration-hermes-agent' },
+        { label: { fr: 'Intégration OpenClaw', en: 'OpenClaw integration' }, href: '/services/integration-openclaw' },
       ],
-      card: {
-        title: { fr: 'Diagnostic de maturité IA', en: 'AI maturity diagnostic' },
-        body: {
-          fr: 'Dix questions, un niveau de 1 à 5 et le point à traiter en premier.',
-          en: 'Ten questions, a level from 1 to 5 and the first point to fix.',
-        },
-        cta: { fr: 'Faire le diagnostic →', en: 'Take the diagnostic →' },
-        href: '/ressources/diagnostics/maturite-ia',
-        image: '/images/illustrations/ds/outil-diagnostic-maturite-ia-paper.webp',
-      },
     },
   ],
+  featured: {
+    kicker: { fr: 'PREMIÈRE ÉTAPE', en: 'FIRST STEP' },
+    label: { fr: 'Audit IA gratuit', en: 'Free AI audit' },
+    body: {
+      fr: AUDIT_PROMISE.general.short.fr,
+      en: AUDIT_PROMISE.general.short.en,
+    },
+    cta: { fr: 'En savoir plus sur l\'audit →', en: 'More about the audit →' },
+    href: '/audit-ia-pme',
+    image: '/images/besoins/besoin-operer.webp',
+  },
 };
 
-const SOLUTIONS: MegaMenuSection = {
-  parent: 'solutions',
-  label: { fr: 'Solutions', en: 'Solutions' },
-  parentHref: '/services',
-  matchPrefixes: ['/services', '/audit-ia-pme'],
-  lead: {
-    fr: 'Studio de développement IA et cabinet d\'automatisation des processus pour PME et ETI.',
-    en: 'AI development studio and process automation practice for SMEs.',
-  },
-  columns: [
-    {
-      kicker: { fr: 'CE QU\'ON FAIT', en: 'WHAT WE DO' },
-      title: { fr: 'Ce qu\'on fait', en: 'What we do' },
-      systems: [
-        {
-          label: { fr: 'Automatisation et agents IA', en: 'Automation and AI agents' },
-          key: 'ia',
-          href: '/services/systemes-operationnels-ia',
-          hubLabel: { fr: 'Voir l\'offre automatisation →', en: 'See the automation offer →' },
-          description: { fr: 'Supprimer la ressaisie, faire exécuter les tâches répétitives, brancher l\'IA à vos outils.', en: 'Remove re-keying, have repetitive tasks executed, connect AI to your tools.' },
-          links: [
-            {
-              label: { fr: 'Automatisation des processus', en: 'Process automation' },
-              href: '/services/automatisations',
-              description: { fr: 'Les workflows qui suppriment la ressaisie entre vos outils.', en: 'Workflows that remove re-keying between your tools.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'Agence n8n', en: 'n8n agency' }, href: '/services/automatisation-n8n' },
-                    { label: { fr: 'Agence Make', en: 'Make agency' }, href: '/services/automatisation-make' },
-                  ],
-                },
-              ],
-            },
-            {
-              label: { fr: 'Agents IA', en: 'AI agents' },
-              href: '/services/agents-ia',
-              description: { fr: 'Des agents branchés à vos outils, qui exécutent sous supervision.', en: 'Agents connected to your tools, executing under supervision.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'Agent support client', en: 'Customer support agent' }, href: '/services/agent-support-client' },
-                    { label: { fr: 'Base de connaissance IA', en: 'AI knowledge base' }, href: '/services/base-de-connaissance-ia' },
-                    { label: { fr: 'Agent de qualification de leads', en: 'Lead qualification agent' }, href: '/services/agent-qualification-leads' },
-                    { label: { fr: 'Agent de traitement de documents', en: 'Document processing agent' }, href: '/services/agent-traitement-documents' },
-                  ],
-                },
-              ],
-            },
-            {
-              label: { fr: 'Agents IA open source', en: 'Open source AI agents' },
-              href: '/services/agents-ia-open-source',
-              description: { fr: 'Hermes Agent ou OpenClaw, déployés, isolés et exploités pour votre entreprise.', en: 'Hermes Agent or OpenClaw, deployed, isolated and operated for your company.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'Intégration Hermes Agent', en: 'Hermes Agent integration' }, href: '/services/integration-hermes-agent' },
-                    { label: { fr: 'Intégration OpenClaw', en: 'OpenClaw integration' }, href: '/services/integration-openclaw' },
-                  ],
-                },
-              ],
-            },
-            {
-              label: { fr: 'Intégration Claude', en: 'Claude integration' },
-              href: '/services/integration-claude',
-              description: { fr: 'Claude, ChatGPT ou Mistral branchés à vos outils métier, en production.', en: 'Claude, ChatGPT or Mistral connected to your business tools, in production.' },
-              detail: [
-                {
-                  label: { fr: 'Autres modèles', en: 'Other models' },
-                  links: [
-                    { label: { fr: 'Intégration Mistral AI, angle européen', en: 'Mistral AI integration, European angle' }, href: '/services/integration-mistral-ai' },
-                    { label: { fr: 'Intégration ChatGPT et OpenAI', en: 'ChatGPT and OpenAI integration' }, href: '/services/integration-chatgpt-openai' },
-                  ],
-                },
-                {
-                  label: { fr: 'Pour décider', en: 'To decide' },
-                  links: [
-                    { label: { fr: 'Guide : déployer Claude en PME', en: 'Guide: deploying Claude in an SME' }, href: '/ressources/guides/claude-pme' },
-                    { label: { fr: 'Claude ou ChatGPT pour une PME', en: 'Claude or ChatGPT for an SME' }, href: '/ressources/comparatifs/claude-vs-chatgpt-pme' },
-                    { label: { fr: 'Formation Claude', en: 'Claude training' }, href: '/formations/claude' },
-                  ],
-                },
-              ],
-            },
-          ],
-          featured: {
-            kicker: { fr: 'PREMIÈRE ÉTAPE', en: 'FIRST STEP' },
-            label: { fr: 'Audit IA gratuit', en: 'Free AI audit' },
-            body: {
-              fr: AUDIT_PROMISE.general.short.fr,
-              en: AUDIT_PROMISE.general.short.en,
-            },
-            cta: { fr: 'En savoir plus sur l\'audit →', en: 'More about the audit →' },
-            href: '/audit-ia-pme',
-            image: '/images/besoins/besoin-operer.webp',
-          },
-        },
-        {
-          label: { fr: 'Applications métier', en: 'Business applications' },
-          key: 'apps',
-          href: '/services/applications-internes',
-          hubLabel: { fr: 'Voir les applications métier →', en: 'See business applications →' },
-          description: { fr: 'Développer l\'outil sur mesure que le tableur ou le logiciel du marché ne remplace plus.', en: 'Build the custom tool that the spreadsheet or off-the-shelf software no longer replaces.' },
-          links: [
-            {
-              label: { fr: 'Applications internes', en: 'Internal applications' },
-              href: '/services/applications-internes',
-              description: { fr: 'L\'application métier sur mesure, branchée à vos données. Vous gardez le code.', en: 'The custom business application, connected to your data. You keep the code.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'MVP SaaS', en: 'SaaS MVP' }, href: '/services/mvp-saas' },
-                    { label: { fr: 'Portail client', en: 'Client portal' }, href: '/services/portail-client' },
-                    { label: { fr: 'Back-office sur mesure', en: 'Custom back office' }, href: '/services/back-office-sur-mesure' },
-                  ],
-                },
-              ],
-            },
-            {
-              label: { fr: 'Données et reporting', en: 'Data and reporting' },
-              href: '/services/donnees-reporting',
-              description: { fr: 'Centraliser les données et automatiser le reporting de pilotage.', en: 'Centralise data and automate management reporting.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'Centralisation des données', en: 'Data centralisation' }, href: '/services/centralisation-donnees' },
-                  ],
-                },
-              ],
-            },
-          ],
-          featured: {
-            kicker: { fr: 'APPLICATION MÉTIER', en: 'BUSINESS APPLICATION' },
-            label: { fr: 'Développer ou acheter ?', en: 'Build or buy?' },
-            body: {
-              fr: 'Avant de développer, on vérifie qu\'un outil du marché ne fait pas déjà le travail. La grille de décision est publique.',
-              en: 'Before building, we check that an off-the-shelf tool does not already do the job. The decision grid is public.',
-            },
-            cta: { fr: 'Lire la grille de décision →', en: 'Read the decision grid →' },
-            href: '/blog/applications-internes-build-vs-buy-pme',
-            image: '/images/besoins/besoin-piloter.webp',
-          },
-        },
-        {
-          label: { fr: 'Conseil et formation', en: 'Advisory and training' },
-          key: 'conseil',
-          href: '/services/consultant-ia-claude',
-          hubLabel: { fr: 'Voir le conseil IA →', en: 'See AI advisory →' },
-          description: { fr: 'Savoir où l\'IA crée de la valeur avant d\'investir, puis rendre les équipes autonomes.', en: 'Know where AI creates value before investing, then make teams autonomous.' },
-          links: [
-            {
-              label: { fr: 'Audit IA PME', en: 'SME AI audit' },
-              href: '/audit-ia-pme',
-              description: AUDIT_PROMISE.general.tiny,
-              detail: [
-                {
-                  label: { fr: 'Préparer l\'audit', en: 'Prepare the audit' },
-                  links: [
-                    { label: { fr: 'Diagnostic maturité IA', en: 'AI maturity diagnostic' }, href: '/ressources/diagnostics/maturite-ia' },
-                    { label: { fr: 'Calculateur ROI IA', en: 'AI ROI calculator' }, href: '/ressources/outils/calculateur-roi-ia' },
-                  ],
-                },
-              ],
-            },
-            {
-              label: { fr: 'Consultant IA', en: 'AI consultant' },
-              href: '/services/consultant-ia-claude',
-              description: { fr: 'Feuille de route, gouvernance et montée en compétence des équipes.', en: 'Roadmap, governance and team upskilling.' },
-                          },
-            {
-              label: { fr: 'Conformité IA', en: 'AI compliance' },
-              href: '/conformite-ia',
-              description: { fr: 'AI Act, RGPD et charte d\'usage : ce qui s\'applique à une PME.', en: 'AI Act, GDPR and usage policy: what applies to an SME.' },
-            },
-            {
-              label: { fr: 'Formations', en: 'Training' },
-              href: '/formations',
-              description: { fr: 'IA et automatisation, pour que vos équipes reprennent la main.', en: 'AI and automation, so your teams take over.' },
-              detail: [
-                {
-                  label: { fr: 'IA et agents', en: 'AI and agents' },
-                  links: [
-                    { label: { fr: 'Formation Claude', en: 'Claude training' }, href: '/formations/claude' },
-                    { label: { fr: 'Formation Claude Code', en: 'Claude Code training' }, href: '/formations/claude-code' },
-                    { label: { fr: 'Formation ChatGPT', en: 'ChatGPT training' }, href: '/formations/chatgpt' },
-                  ],
-                },
-                {
-                  label: { fr: 'Automatisation', en: 'Automation' },
-                  links: [
-                    { label: { fr: 'Formation automatisation', en: 'Automation training' }, href: '/formations/automatisation' },
-                    { label: { fr: 'Formation n8n', en: 'n8n training' }, href: '/formations/n8n' },
-                    { label: { fr: 'Formation Make', en: 'Make training' }, href: '/formations/make' },
-                  ],
-                },
-              ],
-            },
-          ],
-          featured: {
-            kicker: { fr: 'MÉTHODE', en: 'METHOD' },
-            label: { fr: 'Audit, pilote, mesure, transfert', en: 'Audit, pilot, measure, handover' },
-            body: {
-              fr: 'Un ingénieur qui travaille avec vos équipes métier, du premier audit au transfert du code et des workflows.',
-              en: 'An engineer working with your business teams, from the first audit to the handover of code and workflows.',
-            },
-            cta: { fr: 'Voir la méthode →', en: 'See the method →' },
-            href: '/agence/methode',
-            image: '/images/besoins/besoin-operer.webp',
-          },
-        },
-        {
-          label: { fr: 'Outils commerciaux', en: 'Sales tooling' },
-          key: 'commercial',
-          href: '/services/systeme-commercial',
-          hubLabel: { fr: 'Voir les outils commerciaux →', en: 'See sales tooling →' },
-          description: { fr: 'Prospection outillée, CRM branché et relances automatiques : les mêmes briques d\'automatisation, appliquées au pipeline commercial.', en: 'Tool-driven prospecting, connected CRM and automatic follow-ups: the same automation building blocks, applied to the sales pipeline.' },
-          links: [
-            {
-              label: { fr: 'Prospection et CRM', en: 'Prospecting and CRM' },
-              href: '/services/systeme-commercial',
-              description: { fr: 'Prospection outillée, CRM branché et relances automatiques.', en: 'Tool-driven prospecting, connected CRM and automatic follow-ups.' },
-              detail: [
-                {
-                  label: { fr: 'Prospection automatisée', en: 'Automated prospecting' },
-                  links: [
-                    { label: { fr: 'Prospection automatisée, vue d\'ensemble', en: 'Automated prospecting, overview' }, href: '/services/prospection-automatisee' },
-                    { label: { fr: 'Prospection LinkedIn', en: 'LinkedIn prospecting' }, href: '/services/prospection-linkedin' },
-                    { label: { fr: 'Social selling avec l\'IA', en: 'Social selling with AI' }, href: '/services/social-selling-ia' },
-                    { label: { fr: 'Réseaux sociaux', en: 'Social media' }, href: '/services/automatisation-reseaux-sociaux' },
-                    { label: { fr: 'Cold email B2B', en: 'B2B cold email' }, href: '/services/cold-email-b2b' },
-                  ],
-                },
-                {
-                  label: { fr: 'CRM et suivi', en: 'CRM and follow-up' },
-                  links: [
-                    { label: { fr: 'CRM, scoring et routing', en: 'CRM, scoring and routing' }, href: '/services/crm-scoring-routing' },
-                  ],
-                },
-              ],
-            },
-          ],
-          featured: {
-            kicker: { fr: 'COMMERCIAL', en: 'SALES' },
-            label: { fr: 'Outils commerciaux', en: 'Sales tooling' },
-            body: {
-              fr: 'Prospection, scoring et affectation dans le CRM, relances déclenchées par le comportement.',
-              en: 'Prospecting, scoring and assignment in the CRM, follow-ups triggered by behaviour.',
-            },
-            cta: { fr: 'Voir les outils commerciaux →', en: 'See sales tooling →' },
-            href: '/services/systeme-commercial',
-            image: '/images/besoins/besoin-piloter.webp',
-          },
-        },
-        {
-          label: { fr: 'Marketing digital', en: 'Digital marketing' },
-          key: 'web',
-          href: '/services/systeme-acquisition',
-          hubLabel: { fr: 'Voir le marketing digital →', en: 'See digital marketing →' },
-          description: { fr: 'Le site, le référencement Google et IA, la publicité : la demande que vos automatisations traitent ensuite.', en: 'The website, Google and AI search, advertising: the demand your automations then process.' },
-          links: [
-            {
-              label: { fr: 'Site web', en: 'Website' },
-              href: '/services/site-web-ia',
-              description: { fr: 'Création et refonte, sur la plateforme adaptée à votre équipe.', en: 'Creation and redesign, on the platform that fits your team.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'Site sur mesure (Astro, CMS headless)', en: 'Custom website (Astro, headless CMS)' }, href: '/services/sur-mesure-headless' },
-                    { label: { fr: 'Agence Shopify', en: 'Shopify agency' }, href: '/services/shopify' },
-                    { label: { fr: 'Agence WordPress', en: 'WordPress agency' }, href: '/services/wordpress' },
-                    { label: { fr: 'Agence Webflow', en: 'Webflow agency' }, href: '/services/webflow' },
-                    { label: { fr: 'Agence Lovable', en: 'Lovable agency' }, href: '/services/lovable' },
-                  ],
-                },
-                {
-                  label: { fr: 'Aller plus loin', en: 'Going further' },
-                  links: [
-                    { label: { fr: 'Landing pages et tunnels', en: 'Landing pages and funnels' }, href: '/services/landing-pages-tunnels' },
-                    { label: { fr: 'Maintenance de site', en: 'Website maintenance' }, href: '/services/maintenance-growth' },
-                  ],
-                },
-              ],
-            },
-            {
-              label: { fr: 'SEO et GEO', en: 'SEO and GEO' },
-              href: '/services/seo-geo-contenu',
-              description: { fr: 'Être trouvé sur Google et cité par les moteurs IA.', en: 'Be found on Google and cited by AI engines.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'Audit SEO technique', en: 'Technical SEO audit' }, href: '/services/audit-seo-technique' },
-                    { label: { fr: 'GEO : être cité par les IA', en: 'GEO: get cited by AI' }, href: '/services/referencement-ia' },
-                    { label: { fr: 'Rédaction SEO et contenu', en: 'SEO writing and content' }, href: '/services/redaction-seo-contenu' },
-                    { label: { fr: 'SEO local', en: 'Local SEO' }, href: '/services/seo-local' },
-                  ],
-                },
-              ],
-            },
-            {
-              label: { fr: 'Publicité en ligne', en: 'Online advertising' },
-              href: '/services/publicite-en-ligne',
-              description: { fr: 'Google Ads et Meta Ads, pilotés sur le coût par demande.', en: 'Google Ads and Meta Ads, managed on cost per enquiry.' },
-              detail: [
-                {
-                  label: { fr: 'Déclinaisons', en: 'Editions' },
-                  links: [
-                    { label: { fr: 'Landing page Google Ads', en: 'Google Ads landing page' }, href: '/services/landing-page-google-ads' },
-                  ],
-                },
-              ],
-            },
-          ],
-          featured: {
-            kicker: { fr: 'MARKETING DIGITAL', en: 'DIGITAL MARKETING' },
-            label: { fr: 'Site, référencement et publicité', en: 'Website, search and advertising' },
-            body: {
-              fr: 'Le site, le référencement et la publicité amènent la demande que les automatisations traitent ensuite.',
-              en: 'The website, search and advertising bring the demand the automations then process.',
-            },
-            cta: { fr: 'Voir le marketing digital →', en: 'See digital marketing →' },
-            href: '/services/systeme-acquisition',
-            image: '/images/besoins/besoin-acquerir.webp',
-          },
-        },
-      ],
-      links: [],
-    },
-    // Col 2 · PANNEAU DYNAMIQUE jumeau du sélecteur (modules du domaine actif).
-    {
-      systemsPanel: true,
-      title: { fr: 'Modules', en: 'Modules' },
-      links: [],
-    },
-    // Col 3 · détail du module survolé (blocs `detail` portés par chaque module).
-    {
-      kicker: { fr: 'POUR ALLER PLUS LOIN', en: 'GO FURTHER' },
-      title: { fr: 'Pour aller plus loin', en: 'Go further' },
-      moduleDetail: true,
-      links: [],
-    },
+const AUTOMATISATION: MegaMenuSection = {
+  parent: 'automatisation',
+  label: { fr: 'Automatisation', en: 'Automation' },
+  parentHref: '/services/automatisations',
+  matchPrefixes: [
+    '/services/systemes-operationnels-ia',
+    '/services/automatisation-n8n',
+    '/services/automatisation-make',
+    '/services/systeme-commercial',
+    '/services/prospection-automatisee',
+    '/services/prospection-linkedin',
+    '/services/social-selling-ia',
+    '/services/automatisation-reseaux-sociaux',
+    '/services/cold-email-b2b',
+    '/services/crm-scoring-routing',
+    '/cas-usages',
   ],
-  };
-
-// ─── CAS D'USAGE · remplace « Nos formules » (refonte positionnement 2026-10). Deux entrées,
-// comme sur le hub /cas-usages : par problème à résoudre (les trois pages historiques) et par
-// fonction de l'entreprise (support, comptabilité, RH : vague 2, 2026-10-05). « Tarifs » vit
-// dans « Le studio ».
-const CAS_USAGES: MegaMenuSection = {
-  parent: 'cas-usages',
-  label: { fr: 'Cas d\'usage', en: 'Use cases' },
-  parentHref: '/cas-usages',
-  matchPrefixes: ['/cas-usages'],
   lead: {
-    fr: 'Partir du problème ou de la fonction, pas de la technologie.',
-    en: 'Start from the problem or the function, not the technology.',
+    fr: 'Supprimer la ressaisie, faire exécuter les tâches répétitives, brancher l\'IA à vos outils.',
+    en: 'Remove re-keying, have repetitive tasks executed, connect AI to your tools.',
   },
   columns: [
     {
-      kicker: { fr: 'PAR PROBLÈME', en: 'BY PROBLEM' },
-      title: { fr: 'Par problème', en: 'By problem' },
-      goal: { fr: 'Rendre du temps aux équipes', en: 'Give time back to teams' },
+      kicker: { fr: 'AUTOMATISATION DES PROCESSUS', en: 'PROCESS AUTOMATION' },
+      title: { fr: 'Automatisation des processus', en: 'Process automation' },
       links: [
-        { label: { fr: "Automatiser l'administratif", en: 'Automate admin work' }, href: '/cas-usages/standardiser-processus' },
-        { label: { fr: 'Centraliser données et reporting', en: 'Centralise data and reporting' }, href: '/cas-usages/centraliser-donnees' },
-        { label: { fr: 'Automatiser le suivi commercial', en: 'Automate sales follow-up' }, href: '/cas-usages/generer-plus-de-leads' },
+        { label: { fr: 'Automatisation IA pour PME', en: 'AI automation for SMEs' }, href: '/services/systemes-operationnels-ia' },
+        { label: { fr: 'Agence n8n', en: 'n8n agency' }, href: '/services/automatisation-n8n' },
+        { label: { fr: 'Agence Make', en: 'Make agency' }, href: '/services/automatisation-make' },
       ],
     },
     {
-      kicker: { fr: 'PAR FONCTION', en: 'BY FUNCTION' },
-      title: { fr: 'Par fonction', en: 'By function' },
-      goal: { fr: 'Voir ce qui se fait dans votre métier', en: 'See what is done in your function' },
+      kicker: { fr: 'OUTILS COMMERCIAUX', en: 'SALES TOOLING' },
+      title: { fr: 'Outils commerciaux', en: 'Sales tooling' },
       links: [
-        { label: { fr: 'Service client et SAV', en: 'Customer service and after-sales' }, href: '/cas-usages/support-sav' },
-        { label: { fr: 'Finance et comptabilité', en: 'Finance and accounting' }, href: '/cas-usages/finance-comptabilite' },
-        { label: { fr: 'Ressources humaines', en: 'Human resources' }, href: '/cas-usages/rh' },
-      ],
-    },
-    {
-      kicker: { fr: 'CHIFFRER', en: 'ESTIMATE' },
-      title: { fr: 'Chiffrer le gain', en: 'Estimate the gain' },
-      goal: { fr: 'Savoir si ça vaut le coup', en: 'Know if it is worth it' },
-      links: [
-        { label: { fr: 'Calculateur ROI IA', en: 'AI ROI calculator' }, href: '/ressources/outils/calculateur-roi-ia' },
-        { label: { fr: 'Grille des tâches à automatiser', en: 'Task automation grid' }, href: '/ressources/outils/grille-taches-a-automatiser' },
-        { label: { fr: 'Audit IA PME', en: 'SME AI audit' }, href: '/audit-ia-pme' },
+        { label: { fr: 'Outils commerciaux', en: 'Sales tooling' }, href: '/services/systeme-commercial' },
+        { label: { fr: 'Prospection automatisée, vue d\'ensemble', en: 'Automated prospecting, overview' }, href: '/services/prospection-automatisee' },
+        { label: { fr: 'Prospection LinkedIn', en: 'LinkedIn prospecting' }, href: '/services/prospection-linkedin' },
+        { label: { fr: 'Social selling avec l\'IA', en: 'Social selling with AI' }, href: '/services/social-selling-ia' },
+        { label: { fr: 'Réseaux sociaux', en: 'Social media' }, href: '/services/automatisation-reseaux-sociaux' },
+        { label: { fr: 'Cold email B2B', en: 'B2B cold email' }, href: '/services/cold-email-b2b' },
+        { label: { fr: 'CRM, scoring et routing', en: 'CRM, scoring and routing' }, href: '/services/crm-scoring-routing' },
       ],
     },
   ],
   featured: {
     kicker: { fr: 'VOTRE CAS', en: 'YOUR CASE' },
-    label: { fr: 'Votre problème n\'est pas dans la liste ?', en: 'Your problem is not listed?' },
+    label: { fr: 'Votre problème n\'est pas dans la liste ?', en: 'Your problem is not listed?' },
     body: {
       fr: AUDIT_PROMISE.general.short.fr,
       en: AUDIT_PROMISE.general.short.en,
@@ -746,135 +344,141 @@ const CAS_USAGES: MegaMenuSection = {
     image: '/images/editorial/image-style-12.webp',
     imageSize: [1456, 624],
   },
+  // Cas d'usage (ancienne entrée de premier niveau) : par problème puis par fonction, comme
+  // sur le hub /cas-usages, lui-même lié depuis le pied de page.
+  problemBand: {
+    label: { fr: 'Cas d\'usage', en: 'Use cases' },
+    links: [
+      { label: { fr: "Automatiser l'administratif", en: 'Automate admin work' }, href: '/cas-usages/standardiser-processus' },
+      { label: { fr: 'Centraliser données et reporting', en: 'Centralise data and reporting' }, href: '/cas-usages/centraliser-donnees' },
+      { label: { fr: 'Automatiser le suivi commercial', en: 'Automate sales follow-up' }, href: '/cas-usages/generer-plus-de-leads' },
+      { label: { fr: 'Service client et SAV', en: 'Customer service and after-sales' }, href: '/cas-usages/support-sav' },
+      { label: { fr: 'Finance et comptabilité', en: 'Finance and accounting' }, href: '/cas-usages/finance-comptabilite' },
+      { label: { fr: 'Ressources humaines', en: 'Human resources' }, href: '/cas-usages/rh' },
+    ],
+  },
 };
 
-// ─── RÉALISATIONS · ex « Cas clients » (libellé seul : les URL /cas-clients ne changent pas).
-// Mêmes deux rubriques que le hub : réalisations clients (deux colonnes, par nature du
-// travail) et projets internes (vague 2, 2026-10-05). Les /secteurs/* (noindex) sortent du menu.
-const CAS: MegaMenuSection = {
-  parent: 'cas',
-  label: { fr: 'Réalisations', en: 'Work' },
-  parentHref: '/cas-clients',
-  matchPrefixes: ['/cas-clients', '/secteurs'],
+const CLAUDE: MegaMenuSection = {
+  parent: 'claude',
+  label: { fr: 'Claude', en: 'Claude' },
+  parentHref: '/services/integration-claude',
+  matchPrefixes: [
+    '/services/integration-mistral-ai',
+    '/services/integration-chatgpt-openai',
+    '/services/consultant-ia-claude',
+  ],
   lead: {
-    fr: 'Des missions clients et des projets internes, documentés. Les chiffres cités viennent des fiches, jamais d\'une moyenne.',
-    en: 'Client engagements and internal projects, documented. The figures quoted come from the case pages, never from an average.',
+    fr: 'Claude, ChatGPT ou Mistral branchés à vos outils métier, en production.',
+    en: 'Claude, ChatGPT or Mistral connected to your business tools, in production.',
   },
   columns: [
     {
-      kicker: { fr: 'MISSIONS CLIENTS', en: 'CLIENT ENGAGEMENTS' },
-      title: { fr: 'Missions clients', en: 'Client engagements' },
+      kicker: { fr: 'AUTRES MODÈLES', en: 'OTHER MODELS' },
+      title: { fr: 'Autres modèles', en: 'Other models' },
       links: [
-        { label: { fr: 'Amploi', en: 'Amploi' }, href: '/cas-clients/amploi', description: { fr: 'RH · demandes routées automatiquement dans HubSpot.', en: 'HR · requests routed automatically into HubSpot.' } },
-        { label: { fr: 'Inbound Value', en: 'Inbound Value' }, href: '/cas-clients/inbound-value', description: { fr: 'Agence · serveur MCP de hub de preuve sociale.', en: 'Agency · MCP server for a social proof hub.' } },
-        { label: { fr: 'Les Carnets de Montpellier', en: 'Les Carnets de Montpellier' }, href: '/cas-clients/les-carnets-de-montpellier', description: { fr: 'Média local · abonnements, puis agent IA.', en: 'Local media · subscriptions, then an AI agent.' } },
+        { label: { fr: 'Intégration Mistral AI, angle européen', en: 'Mistral AI integration, European angle' }, href: '/services/integration-mistral-ai' },
+        { label: { fr: 'Intégration ChatGPT et OpenAI', en: 'ChatGPT and OpenAI integration' }, href: '/services/integration-chatgpt-openai' },
       ],
-      footer: {
-        label: { fr: 'Toutes les réalisations →', en: 'All work →' },
-        href: '/cas-clients',
-      },
     },
     {
-      kicker: { fr: 'PROJETS DU STUDIO', en: 'STUDIO PROJECTS' },
-      title: { fr: 'Projets du studio', en: 'Studio projects' },
+      kicker: { fr: 'POUR DÉCIDER', en: 'TO DECIDE' },
+      title: { fr: 'Pour décider', en: 'To decide' },
       links: [
-        { label: { fr: 'Waimia OS', en: 'Waimia OS' }, href: '/cas-clients/waimia-os', description: { fr: 'OS à agents IA multi-entreprises, en construction.', en: 'Multi-company agentic OS, under construction.' } },
-        { label: { fr: 'Prototypes internes', en: 'Internal prototypes' }, href: '/cas-clients/prototypes-internes', description: { fr: 'LegiCheck, agent d\'entretien, quiz.', en: 'LegiCheck, interview agent, quiz.' } },
+        { label: { fr: 'Consultant IA', en: 'AI consultant' }, href: '/services/consultant-ia-claude' },
+        { label: { fr: 'Guide : déployer Claude en PME', en: 'Guide: deploying Claude in an SME' }, href: '/ressources/guides/claude-pme' },
+        { label: { fr: 'Claude ou ChatGPT pour une PME', en: 'Claude or ChatGPT for an SME' }, href: '/ressources/comparatifs/claude-vs-chatgpt-pme' },
+        { label: { fr: 'Formation Claude', en: 'Claude training' }, href: '/formations/claude' },
+        { label: { fr: 'Formation Claude Code', en: 'Claude Code training' }, href: '/formations/claude-code' },
       ],
     },
   ],
   featured: {
-    kicker: { fr: 'CAS VEDETTE', en: 'FEATURED CASE' },
-    label: { fr: 'Amploi', en: 'Amploi' },
+    kicker: { fr: 'MÉTHODE', en: 'METHOD' },
+    label: { fr: 'Audit, pilote, mesure, transfert', en: 'Audit, pilot, measure, handover' },
     body: {
-      fr: 'Livré en 6 semaines : capture des demandes et routage automatique dans HubSpot, site structuré pour être cité par les moteurs IA.',
-      en: 'Delivered in 6 weeks: lead capture and automatic routing into HubSpot, site structured to be cited by AI engines.',
+      fr: 'Un ingénieur qui travaille avec vos équipes métier, du premier audit au transfert du code et des workflows.',
+      en: 'An engineer working with your business teams, from the first audit to the handover of code and workflows.',
     },
-    cta: { fr: 'Lire le cas Amploi →', en: 'Read the Amploi case →' },
-    href: '/cas-clients/amploi',
-    image: '/images/cas/cas-northbound.webp',
+    cta: { fr: 'Voir la méthode →', en: 'See the method →' },
+    href: '/agence/methode',
+    image: '/images/besoins/besoin-operer.webp',
   },
 };
 
-// ─── LE STUDIO · ex « L'Agence » (libellé seul : les URL /agence ne changent pas).
-// Reçoit « Tarifs » (ex-entrée « Nos formules » du premier niveau).
-const AGENCE: MegaMenuSection = {
-  parent: 'agence',
-  label: { fr: 'Le studio', en: 'The studio' },
-  parentHref: '/agence',
-  matchPrefixes: ['/agence', '/tarifs', '/manifesto', '/technologies', '/equipe', '/implantations', '/conformite-ia'],
+const SUR_MESURE: MegaMenuSection = {
+  parent: 'sur-mesure',
+  label: { fr: 'Sur mesure', en: 'Custom build' },
+  parentHref: '/services/applications-internes',
+  matchPrefixes: [
+    '/services/mvp-saas',
+    '/services/portail-client',
+    '/services/back-office-sur-mesure',
+    '/services/donnees-reporting',
+    '/services/centralisation-donnees',
+  ],
   lead: {
-    fr: 'Un studio solo basé à Bordeaux : un ingénieur qui travaille avec vos équipes métier.',
-    en: 'A solo studio based in Bordeaux: one engineer working with your business teams.',
+    fr: 'Développer l\'outil sur mesure que le tableur ou le logiciel du marché ne remplace plus.',
+    en: 'Build the custom tool that the spreadsheet or off-the-shelf software no longer replaces.',
   },
   columns: [
     {
-      kicker: { fr: 'LE STUDIO', en: 'THE STUDIO' },
-      title: { fr: 'Le studio', en: 'The studio' },
+      kicker: { fr: 'APPLICATIONS MÉTIER', en: 'BUSINESS APPLICATIONS' },
+      title: { fr: 'Applications métier', en: 'Business applications' },
       links: [
-        {
-          label: { fr: 'À propos', en: 'About' },
-          href: '/agence',
-        },
-        {
-          label: { fr: 'Simon Beros, fondateur', en: 'Simon Beros, founder' },
-          href: '/equipe/simon-beros',
-          description: {
-            fr: 'L\'ingénieur qui audite, construit et transfère.',
-            en: 'The engineer who audits, builds and hands over.',
-          },
-        },
-        {
-          label: { fr: 'Technologies', en: 'Technologies' },
-          href: '/technologies',
-          description: {
-            fr: 'Les outils et modèles que le studio utilise, et pourquoi.',
-            en: 'The tools and models the studio uses, and why.',
-          },
-        },
-        {
-          label: { fr: 'Implantations', en: 'Locations' },
-          href: '/implantations',
-          description: {
-            fr: 'Bordeaux, Montpellier, Lyon, Paris et à distance.',
-            en: 'Bordeaux, Montpellier, Lyon, Paris and remote.',
-          },
-        },
+        { label: { fr: 'MVP SaaS', en: 'SaaS MVP' }, href: '/services/mvp-saas' },
+        { label: { fr: 'Portail client', en: 'Client portal' }, href: '/services/portail-client' },
+        { label: { fr: 'Back-office sur mesure', en: 'Custom back office' }, href: '/services/back-office-sur-mesure' },
       ],
     },
     {
-      kicker: { fr: 'TRAVAILLER ENSEMBLE', en: 'WORKING TOGETHER' },
-      title: { fr: 'Travailler ensemble', en: 'Working together' },
+      kicker: { fr: 'DONNÉES ET REPORTING', en: 'DATA AND REPORTING' },
+      title: { fr: 'Données et reporting', en: 'Data and reporting' },
       links: [
-        {
-          label: { fr: 'Méthode', en: 'Method' },
-          href: '/agence/methode',
-          description: {
-            fr: 'Audit, pilote, mesure, transfert.',
-            en: 'Audit, pilot, measure, handover.',
-          },
-        },
-        {
-          label: { fr: 'Tarifs agence IA', en: 'AI agency pricing' },
-          href: '/tarifs',
-          description: {
-            fr: 'Audit gratuit, sprint, pilote, maintenance : les prix sont publiés.',
-            en: 'Free audit, sprint, pilot, maintenance: every price is published.',
-          },
-        },
-        {
-          label: { fr: 'Tarifs marketing digital', en: 'Digital marketing pricing' },
-          href: '/tarifs/marketing-digital',
-          description: {
-            fr: 'Site web, maintenance, SEO, publicité : prix fixes.',
-            en: 'Website, maintenance, SEO, advertising: fixed prices.',
-          },
-        },
+        { label: { fr: 'Données et reporting', en: 'Data and reporting' }, href: '/services/donnees-reporting' },
+        { label: { fr: 'Centralisation des données', en: 'Data centralisation' }, href: '/services/centralisation-donnees' },
       ],
-      footer: {
-        label: { fr: `${AUDIT_BOOKING_LABEL.fr} →`, en: `${AUDIT_BOOKING_LABEL.en} →` },
-        href: AUDIT_BOOKING_HREF,
-      },
+    },
+  ],
+  featured: {
+    kicker: { fr: 'APPLICATION MÉTIER', en: 'BUSINESS APPLICATION' },
+    label: { fr: 'Développer ou acheter ?', en: 'Build or buy?' },
+    body: {
+      fr: 'Avant de développer, on vérifie qu\'un outil du marché ne fait pas déjà le travail. La grille de décision est publique.',
+      en: 'Before building, we check that an off-the-shelf tool does not already do the job. The decision grid is public.',
+    },
+    cta: { fr: 'Lire la grille de décision →', en: 'Read the decision grid →' },
+    href: '/blog/applications-internes-build-vs-buy-pme',
+    image: '/images/besoins/besoin-piloter.webp',
+  },
+};
+
+const FORMATIONS: MegaMenuSection = {
+  parent: 'formations',
+  label: { fr: 'Formations', en: 'Training' },
+  parentHref: '/formations',
+  lead: {
+    fr: 'IA et automatisation, pour que vos équipes reprennent la main.',
+    en: 'AI and automation, so your teams take over.',
+  },
+  columns: [
+    {
+      kicker: { fr: 'IA ET AGENTS', en: 'AI AND AGENTS' },
+      title: { fr: 'IA et agents', en: 'AI and agents' },
+      links: [
+        { label: { fr: 'Formation Claude', en: 'Claude training' }, href: '/formations/claude' },
+        { label: { fr: 'Formation Claude Code', en: 'Claude Code training' }, href: '/formations/claude-code' },
+        { label: { fr: 'Formation ChatGPT', en: 'ChatGPT training' }, href: '/formations/chatgpt' },
+      ],
+    },
+    {
+      kicker: { fr: 'AUTOMATISATION', en: 'AUTOMATION' },
+      title: { fr: 'Automatisation', en: 'Automation' },
+      links: [
+        { label: { fr: 'Formation automatisation', en: 'Automation training' }, href: '/formations/automatisation' },
+        { label: { fr: 'Formation n8n', en: 'n8n training' }, href: '/formations/n8n' },
+        { label: { fr: 'Formation Make', en: 'Make training' }, href: '/formations/make' },
+      ],
     },
   ],
   featured: {
@@ -890,16 +494,62 @@ const AGENCE: MegaMenuSection = {
   },
 };
 
-// Premier niveau (refonte positionnement 2026-10) :
-// Solutions · Cas d'usage · Réalisations · Ressources · Le studio. Les formations vivent dans
-// Solutions › Conseil et formation (le hub /formations reste lié depuis ce module et le pied de page).
+// ─── CAS CLIENTS · ex « Réalisations » (libellé seul : les URL /cas-clients ne changent pas).
+// Mêmes deux rubriques que le hub : missions clients et projets du studio. Les /secteurs/*
+// (noindex) sortent du menu.
+const CAS: MegaMenuSection = {
+  parent: 'cas',
+  label: { fr: 'Cas clients', en: 'Client cases' },
+  parentHref: '/cas-clients',
+  matchPrefixes: ['/cas-clients', '/secteurs'],
+  lead: {
+    fr: 'Des missions clients et des projets internes, documentés. Les chiffres cités viennent des fiches, jamais d\'une moyenne.',
+    en: 'Client engagements and internal projects, documented. The figures quoted come from the case pages, never from an average.',
+  },
+  columns: [
+    {
+      kicker: { fr: 'MISSIONS CLIENTS', en: 'CLIENT ENGAGEMENTS' },
+      title: { fr: 'Missions clients', en: 'Client engagements' },
+      links: [
+        { label: { fr: 'Amploi', en: 'Amploi' }, href: '/cas-clients/amploi', description: { fr: 'RH · demandes routées automatiquement dans HubSpot.', en: 'HR · requests routed automatically into HubSpot.' } },
+        { label: { fr: 'Inbound Value', en: 'Inbound Value' }, href: '/cas-clients/inbound-value', description: { fr: 'Agence · serveur MCP de hub de preuve sociale.', en: 'Agency · MCP server for a social proof hub.' } },
+        { label: { fr: 'Les Carnets de Montpellier', en: 'Les Carnets de Montpellier' }, href: '/cas-clients/les-carnets-de-montpellier', description: { fr: 'Média local · abonnements, puis agent IA.', en: 'Local media · subscriptions, then an AI agent.' } },
+      ],
+    },
+    {
+      kicker: { fr: 'PROJETS DU STUDIO', en: 'STUDIO PROJECTS' },
+      title: { fr: 'Projets du studio', en: 'Studio projects' },
+      links: [
+        { label: { fr: 'Waimia OS', en: 'Waimia OS' }, href: '/cas-clients/waimia-os', description: { fr: 'OS à agents IA multi-entreprises, en construction.', en: 'Multi-company agentic OS, under construction.' } },
+        { label: { fr: 'Prototypes internes', en: 'Internal prototypes' }, href: '/cas-clients/prototypes-internes', description: { fr: 'LegiCheck, agent d\'entretien, quiz.', en: 'LegiCheck, interview agent, quiz.' } },
+      ],
+    },
+  ],
+  featured: {
+    kicker: { fr: 'CAS VEDETTE', en: 'FEATURED CASE' },
+    label: { fr: 'Amploi', en: 'Amploi' },
+    body: {
+      fr: 'Livré en 6 semaines : capture des demandes et routage automatique dans HubSpot, site structuré pour être cité par les moteurs IA.',
+      en: 'Delivered in 6 weeks: lead capture and automatic routing into HubSpot, site structured to be cited by AI engines.',
+    },
+    cta: { fr: 'Lire le cas Amploi →', en: 'Read the Amploi case →' },
+    href: '/cas-clients/amploi',
+    image: '/images/cas/cas-northbound.webp',
+  },
+};
+
+// Premier niveau (décision du 7 décembre 2026) :
+// Agents IA · Automatisation · Claude · Sur mesure · Formations · Cas clients, puis le bouton
+// d'audit rendu par Header.astro.
 export const MEGA_MENU: MegaMenuSection[] = [
-  SOLUTIONS,
-  CAS_USAGES,
+  AGENTS_IA,
+  AUTOMATISATION,
+  CLAUDE,
+  SUR_MESURE,
+  FORMATIONS,
   CAS,
-  RESSOURCES,
-  AGENCE,
 ];
+
 
 export function getMegaMenuSection(parent: string): MegaMenuSection | undefined {
   return MEGA_MENU.find((section) => section.parent === parent);
