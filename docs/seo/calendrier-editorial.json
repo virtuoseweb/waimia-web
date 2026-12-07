@@ -4719,6 +4719,27 @@
       "origine": "Veille du 2 décembre 2026 : annonce n8n du 1er décembre 2026 qui rend la page incomplète."
     },
     {
+      "id": "idee-guide-nod-n8n-agent-personnel",
+      "type": "guide",
+      "titreProvisoire": "Nod, l'agent personnel d'n8n : ce qu'une PME peut lui confier, et où sont les limites",
+      "requeteCible": "nod n8n",
+      "intention": "Comprendre ce qu'est Nod, ce qu'il fait seul, ce qu'il coûte, où vont les données, et s'il remplace un workflow n8n ou un agent comme Claude Cowork et ChatGPT dots.",
+      "urlCible": "/ressources/guides/nod-n8n",
+      "angle": "Guide de prise en main d'un agent autonome et proactif, écrit pour une PME : installation, connexion d'une instance n8n, tâches planifiées, plafond de dépense et confirmations, données et connexions qui restent sur le poste. Position Waimia : Nod est un agent personnel (un propriétaire par installation, il s'arrête quand l'ordinateur dort), pas une automatisation d'équipe ; ce qui doit tourner pour l'entreprise reste un workflow n8n journalisé. Tableau Nod / workflow n8n / Claude Cowork / ChatGPT dots sur les seules fonctions documentées. Statut de préversion de recherche dit en tête. Aucun essai inventé : décrire seulement ce qui a été réellement testé.",
+      "sourcesALire": [
+        "https://blog.n8n.io/meet-nod (annonce n8n Labs, 10 novembre 2026)",
+        "https://nod.n8n.io/docs",
+        "https://github.com/n8n-io/nod (licence, fournisseurs de modèles, service de connexion hébergé par n8n et données d'usage partagées par défaut)",
+        "src/content/blog/agents-ia-toujours-actifs-pme.json et /ressources/comparatifs/claude-duet-vs-chatgpt-dots (pages existantes à relier)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée à la collecte suivante ; impressions sur « nod n8n » et « n8n nod » ; clics vers /services/automatisation-n8n et /blog/n8n-c-est-quoi.",
+      "resultat": null,
+      "origine": "Demande de Simon du 2 décembre 2026 (dossier SEO/GEO, annexe M). Produit lancé le 10 novembre 2026 : volume non encore mesuré par Semrush ni Ahrefs, à relever avant rédaction. Silo automatisation (pilier /blog/n8n-c-est-quoi, service /services/automatisation-n8n) et grappe « agent toujours actif »."
+    },
+    {
       "id": "actu-2026-12-03-n8n-3-stable",
       "type": "article",
       "titreProvisoire": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
