@@ -1379,7 +1379,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 4,
+      "index": 6,
       "label": "Exemple type : le reporting mensuel d'une PME de services",
       "background": "paper"
     },
@@ -1520,15 +1520,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 6,
-      "label": "Exemple type : le rapport mensuel d'un prestataire à son client",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -1589,15 +1580,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 3,
       "label": "Externaliser à une agence de SDR, ou installer un système",
       "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 6,
-      "label": "Un tableau qui informe, ou un tableau qui décore",
-      "background": "paper"
     },
     {
       "collection": "services",
@@ -2193,7 +2175,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 9,
+      "index": 11,
       "label": "Chiffrez le gain avant de vous engager",
       "background": "paper"
     },
@@ -2230,15 +2212,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "prospection-linkedin",
       "route": "/services/prospection-linkedin",
       "index": 12,
-      "label": "Chiffrez le gain avant de vous engager",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 11,
       "label": "Chiffrez le gain avant de vous engager",
       "background": "paper"
     },
@@ -2285,15 +2258,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 9,
       "label": "Classez vos tâches avant de choisir le premier cas",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 11,
-      "label": "Chiffrez le gain avant de vous engager",
       "background": "paper"
     },
     {
@@ -3027,7 +2991,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 6,
+      "index": 8,
       "label": "Ne lancez pas ce chantier si",
       "background": "paper"
     },
@@ -3150,15 +3114,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 8,
-      "label": "Ne l'automatisez pas si",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -3201,15 +3156,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 8,
       "label": "Quand je déconseille le social selling assisté par IA",
       "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 8,
-      "label": "Ne commandez pas ce tableau si",
-      "background": "paper"
     },
     {
       "collection": "demonstrations",
@@ -3620,15 +3566,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 2,
-      "label": "Définition",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -3716,15 +3653,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 2,
       "label": "Définition",
       "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 2,
-      "label": "Définition",
-      "background": "paper"
     },
     {
       "collection": "services",
@@ -4012,7 +3940,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 5,
+      "index": 7,
       "label": "Ce qui vous reste à la fin",
       "background": "paper-3"
     },
@@ -4162,15 +4090,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 7,
-      "label": "Ce qui vous reste à la fin",
-      "background": "paper-3"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -4240,15 +4159,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 4,
       "label": "Ce que vous récupérez concrètement",
       "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 7,
-      "label": "Ce qui vous reste à la fin",
-      "background": "paper-3"
     },
     {
       "collection": "services",
@@ -9526,6 +9436,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/donnees-reporting.json",
+      "slug": "donnees-reporting",
+      "route": "/services/donnees-reporting",
+      "index": 4,
+      "label": "#4",
+      "background": "paper"
+    },
+    {
+      "collection": "services",
+      "file": "services/donnees-reporting.json",
+      "slug": "donnees-reporting",
+      "route": "/services/donnees-reporting",
+      "index": 5,
+      "label": "#5",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/branding/identite-de-marque.json",
       "slug": "identite-de-marque",
       "route": "/services/identite-de-marque",
@@ -9715,15 +9643,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 4,
-      "label": "#4",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -9801,15 +9720,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/sur-mesure-headless",
       "index": 3,
       "label": "#3",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 4,
-      "label": "#4",
       "background": "paper-2"
     },
     {
@@ -11941,8 +11851,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 8,
-      "label": "#8",
+      "index": 10,
+      "label": "#10",
       "variant": "media"
     },
     {
@@ -12091,15 +12001,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 10,
-      "label": "#10",
-      "variant": "media"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -12186,15 +12087,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 8,
       "label": "#8",
-      "variant": "media"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 10,
-      "label": "#10",
       "variant": "media"
     },
     {
@@ -13419,7 +13311,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 10,
+      "index": 12,
       "label": "Données et pilotage : vos questions",
       "background": "paper-2"
     },
@@ -13569,15 +13461,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 12,
-      "label": "Reporting automatisé : vos questions",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -13664,15 +13547,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 10,
       "label": "Automatisation IA : vos questions",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 12,
-      "label": "Tableau de bord de direction : vos questions",
       "background": "paper-2"
     },
     {
@@ -15371,7 +15245,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 11,
+      "index": 13,
       "label": "Combien de jours par mois passez-vous à compiler des chiffres ?",
       "background": "ink"
     },
@@ -15521,15 +15395,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 13,
-      "label": "Quel rapport refaites-vous à chaque période sans l'avoir choisi ?",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -15616,15 +15481,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 11,
       "label": "Quarante-cinq minutes pour savoir quoi automatiser.",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 13,
-      "label": "Quelle décision attend un chiffre que vous n'avez pas ?",
       "background": "ink"
     },
     {
@@ -16033,15 +15889,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 0,
-      "label": "Reporting automatisé : le rapport est prêt, vous le relisez, il part",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -16110,15 +15957,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 0,
       "label": "Agence d'automatisation IA pour PME",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 0,
-      "label": "Un tableau de bord de direction qui tient sur un écran",
       "background": "paper"
     },
     {
@@ -18436,29 +18274,11 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 5,
-      "label": "De la collecte à l'archive, en six étapes",
-      "background": "paper-3"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
       "index": 6,
       "label": "Un chantier de SEO local en six étapes",
-      "background": "paper-3"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 5,
-      "label": "De la décision à l'écran, en cinq étapes",
       "background": "paper-3"
     },
     {
@@ -18766,29 +18586,11 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 3,
-      "label": "Ce que coûte un reporting refait à chaque période.",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
       "index": 4,
       "label": "Pourquoi vos clients de proximité ne vous trouvent pas",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 3,
-      "label": "Comment un tableau de direction échoue.",
       "background": "ink"
     },
     {
@@ -19041,7 +18843,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/donnees-reporting.json",
       "slug": "donnees-reporting",
       "route": "/services/donnees-reporting",
-      "index": 7,
+      "index": 9,
       "label": "Prix : un sprint de cadrage, puis sur devis",
       "background": "paper"
     },
@@ -19191,15 +18993,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 9,
-      "label": "Prix d'un reporting automatisé",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -19295,15 +19088,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/systemes-operationnels-ia",
       "index": 7,
       "label": "Quatre socles pour câbler votre système",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
-      "index": 9,
-      "label": "Prix d'un tableau de bord de direction",
       "background": "paper"
     },
     {
@@ -20459,15 +20243,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/donnees-reporting/reporting-automatise.json",
-      "slug": "reporting-automatise",
-      "route": "/services/reporting-automatise",
-      "index": 1,
-      "label": "En bref",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
@@ -20552,15 +20327,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/systemes-operationnels-ia.json",
       "slug": "systemes-operationnels-ia",
       "route": "/services/systemes-operationnels-ia",
-      "index": 1,
-      "label": "En bref",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/donnees-reporting/tableau-de-bord-direction.json",
-      "slug": "tableau-de-bord-direction",
-      "route": "/services/tableau-de-bord-direction",
       "index": 1,
       "label": "En bref",
       "background": "paper"
