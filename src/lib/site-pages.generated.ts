@@ -4930,11 +4930,11 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/secteurs/industrie",
-    "title": "IA et site web pour les PME de l'industrie : rendre votre savoir-faire lisible et captable",
+    "route": "/secteurs/industrie-logistique",
+    "title": "IA et automatisation pour l'industrie et la logistique en PME",
     "group": "secteurs",
     "collection": "secteurs",
-    "file": "secteurs/industrie.json",
+    "file": "secteurs/industrie-logistique.json",
     "editable": false,
     "sections": []
   },
@@ -15907,7 +15907,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/secteurs/esn",
       "/secteurs/formation",
       "/secteurs/immobilier",
-      "/secteurs/industrie",
+      "/secteurs/industrie-logistique",
       "/secteurs/juridique",
       "/secteurs/liberal-independant",
       "/secteurs/rh-recrutement",
