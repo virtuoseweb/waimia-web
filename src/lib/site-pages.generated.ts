@@ -4911,7 +4911,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/isabelle-diaz-naturopathe",
-    "title": "Isabelle Diaz : site IA et contenu automatisé",
+    "title": "Isabelle Diaz, naturopathe : site administrable par chatbot, mission en cours",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/isabelle-diaz-naturopathe.json",
@@ -4929,7 +4929,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/prototypes-internes",
-    "title": "Prototypes internes : LegiCheck, entretien, quiz",
+    "title": "Prototypes internes : LegiCheck vérifie par règles, l'IA ne fait que résumer",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/prototypes-internes.json",
@@ -4947,7 +4947,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/virtuoseos",
-    "title": "VirtuoseOS : le premier OS à agents IA du studio",
+    "title": "VirtuoseOS : le premier OS à agents IA du studio, remplacé par Waimia OS",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/virtuoseos.json",
@@ -4956,7 +4956,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/waimia-os",
-    "title": "Waimia OS : un OS à agents IA multi-entreprises",
+    "title": "Waimia OS : un OS à agents IA sous mandat, en construction",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/waimia-os.json",
@@ -13674,6 +13674,14 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/ressources/templates-n8n",
+    "title": "Templates n8n",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog",
     "title": "Blog",
     "group": "blog",
@@ -15902,7 +15910,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/outils/guide-achat-claude-pme",
       "/ressources/outils/kit-conformite-claude-entreprise",
       "/ressources/outils/pack-skills-claude-pme",
-      "/ressources/outils/prix-llm-pme"
+      "/ressources/outils/prix-llm-pme",
+      "/ressources/templates-n8n"
     ]
   },
   {
