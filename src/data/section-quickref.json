@@ -14832,6 +14832,76 @@
     }
   },
   {
+    "type": "project-estimator",
+    "category": "marketing",
+    "categorySlug": "pricing-sections",
+    "subcategory": "Pricing Sections",
+    "status": "stable",
+    "description_fr": "Mini-configurateur : trois questions donnent une fourchette d’heures puis de prix, tirée de pricing.ts, avec CTA vers l’audit gratuit.",
+    "requiredProps": [
+      {
+        "name": "cta",
+        "type": "enum",
+        "constraint": "primary | secondary | ghost | accent"
+      },
+      {
+        "name": "h2_en",
+        "type": "string"
+      },
+      {
+        "name": "h2_fr",
+        "type": "string"
+      }
+    ],
+    "optionalProps": [
+      {
+        "name": "anchor_id",
+        "type": "string"
+      },
+      {
+        "name": "background",
+        "type": "enum",
+        "constraint": "paper | paper-2 | paper-3 | ink"
+      },
+      {
+        "name": "disclaimer_en",
+        "type": "string"
+      },
+      {
+        "name": "disclaimer_fr",
+        "type": "string"
+      },
+      {
+        "name": "kicker_en",
+        "type": "string"
+      },
+      {
+        "name": "kicker_fr",
+        "type": "string"
+      },
+      {
+        "name": "lede_en",
+        "type": "string"
+      },
+      {
+        "name": "lede_fr",
+        "type": "string"
+      }
+    ],
+    "hasDemo": true,
+    "demo": {
+      "type": "project-estimator",
+      "h2_fr": "Une fourchette en <i>trois questions</i>",
+      "h2_en": "A range in <i>three questions</i>",
+      "cta": {
+        "label_fr": "Réserver l’audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      }
+    }
+  },
+  {
     "type": "proof-bar",
     "category": "marketing",
     "categorySlug": "stats-sections",

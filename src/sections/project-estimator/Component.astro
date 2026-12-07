@@ -1,0 +1,246 @@
+---
+// Waimia · module `project-estimator` · Component.
+// Mini-configurateur « Estimer mon projet » du sur mesure. Trois questions (type d'outil, outils à
+// brancher, utilisateurs) donnent une fourchette d'heures, puis de prix = heures × taux horaire.
+// Questions, heures et prix : src/data/pricing.ts via src/lib/custom-estimate.ts. Aucun montant
+// dans ce fichier ni dans le contenu.
+// Rendu serveur lisible sans JavaScript : la fourchette PAR DÉFAUT est écrite et étiquetée comme
+// telle, les questions restent masquées (`hidden`). L'île (script ci-dessous) les révèle, recalcule
+// à chaque réponse avec le même code (custom-estimate.ts) et retire l'étiquette « par défaut ».
+// Tokens DS uniquement, 0 style= littéral. Fonds : paper / paper-2 / paper-3 / ink.
+import type { SectionByType } from '@waimia/ds-kernel';
+import Kicker from '../../components/ui/atoms/Kicker.astro';
+import Button from '../../components/ui/atoms/Button.astro';
+import { CUSTOM_ESTIMATE_QUESTIONS, formatEur, formatEurEn } from '../../data/pricing';
+import { customEstimate, defaultAnswers, formatHoursRange, formatPriceRange } from '../../lib/custom-estimate';
+
+interface Props {
+  data: SectionByType<'project-estimator'>;
+  lang: 'fr' | 'en';
+}
+
+const { data, lang } = Astro.props;
+const isFr = lang === 'fr';
+const bg = data.background ?? 'paper-2';
+const uid = `pe-${data.anchor_id ?? 'est'}`;
+
+const answers = defaultAnswers();
+const est = customEstimate(answers);
+
+const kicker = isFr ? data.kicker_fr : data.kicker_en;
+const h2 = isFr ? data.h2_fr : data.h2_en;
+const lede = isFr ? data.lede_fr : data.lede_en;
+const disclaimer =
+  (isFr ? data.disclaimer_fr : data.disclaimer_en) ??
+  (isFr ? 'Estimation indicative : le devis fait foi.' : 'Indicative estimate: the quote prevails.');
+
+const chosenLabels = CUSTOM_ESTIMATE_QUESTIONS.map((q) => {
+  const o = q.options.find((x) => x.id === answers[q.id])!;
+  return isFr ? o.label.fr : o.label.en;
+});
+
+const t = isFr
+  ? {
+      defaultTag: 'Fourchette par défaut',
+      liveTag: 'Votre estimation',
+      hours: 'Temps de projet estimé',
+      price: 'Prix de la réalisation',
+      rateLine: `Soit des heures de projet à ${formatEur(est.rate)} HT de l’heure.`,
+      sprintLine: `Pour commencer : sprint de cadrage à ${formatEur(est.sprint)} HT, déduit du projet signé sous 30 jours.`,
+      noJs: 'Activez JavaScript pour répondre aux trois questions et affiner cette fourchette.',
+      resultLabel: 'Résultat de l’estimation',
+    }
+  : {
+      defaultTag: 'Default range',
+      liveTag: 'Your estimate',
+      hours: 'Estimated project time',
+      price: 'Build price',
+      rateLine: `That is project hours at ${formatEurEn(est.rate)} excl. VAT an hour.`,
+      sprintLine: `To start: a scoping sprint at ${formatEurEn(est.sprint)} excl. VAT, deducted from the project if you sign within 30 days.`,
+      noJs: 'Turn on JavaScript to answer the three questions and refine this range.',
+      resultLabel: 'Estimate result',
+    };
+---
+
+<section
+  class="pe"
+  id={data.anchor_id}
+  data-estimator
+  data-lang={lang}
+  data-bg={bg}
+  aria-labelledby={`${uid}-h`}
+>
+  <div class="wrap-wide pe__in">
+    <div class="pe__head">
+      {kicker && <Kicker tone="accent">{kicker}</Kicker>}
+      <h2 class="pe__h2" id={`${uid}-h`} set:html={h2} />
+      {lede && <p class="pe__lede">{lede}</p>}
+    </div>
+
+    <form class="pe__form" data-estimator-form onsubmit="return false">
+      {CUSTOM_ESTIMATE_QUESTIONS.map((q) => (
+        <fieldset class="pe__q" data-q={q.id} hidden>
+          <legend class="pe__legend">{isFr ? q.label.fr : q.label.en}</legend>
+          <div class="pe__opts">
+            {q.options.map((o) => (
+              <label class="pe__opt">
+                <input
+                  type="radio"
+                  name={`${uid}-${q.id}`}
+                  value={o.id}
+                  checked={o.id === answers[q.id]}
+                />
+                <span>{isFr ? o.label.fr : o.label.en}</span>
+              </label>
+            ))}
+          </div>
+        </fieldset>
+      ))}
+    </form>
+
+    <div class="pe__result" role="group" aria-label={t.resultLabel}>
+      <p class="pe__tag" data-est-tag data-live-tag={t.liveTag}>{t.defaultTag}</p>
+      <p class="pe__chosen" data-est-chosen>{chosenLabels.join(' · ')}</p>
+      <dl class="pe__figs" aria-live="polite">
+        <div class="pe__fig">
+          <dt>{t.hours}</dt>
+          <dd data-est-hours>{formatHoursRange(est.hours, lang)}</dd>
+        </div>
+        <div class="pe__fig">
+          <dt>{t.price}</dt>
+          <dd data-est-price>{formatPriceRange(est.build, lang)}</dd>
+        </div>
+      </dl>
+      <p class="pe__note">{t.rateLine}</p>
+      <p class="pe__note">{t.sprintLine}</p>
+      <p class="pe__note pe__nojs" data-est-nojs>{t.noJs}</p>
+      <p class="pe__disclaimer">{disclaimer}</p>
+      <div class="pe__cta">
+        <Button href={data.cta.href} variant={data.cta.variant as any} size="md">
+          {isFr ? data.cta.label_fr : data.cta.label_en}
+        </Button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { CUSTOM_ESTIMATE_QUESTIONS } from '../../data/pricing';
+  import { customEstimate, formatHoursRange, formatPriceRange, type EstimateAnswers } from '../../lib/custom-estimate';
+
+  // Île légère : révèle les questions, recalcule à chaque réponse avec le code du serveur.
+  document.querySelectorAll<HTMLElement>('[data-estimator]').forEach((root) => {
+    const lang = root.dataset.lang === 'en' ? 'en' : 'fr';
+    const form = root.querySelector<HTMLFormElement>('[data-estimator-form]');
+    if (!form) return;
+    const hoursEl = root.querySelector<HTMLElement>('[data-est-hours]');
+    const priceEl = root.querySelector<HTMLElement>('[data-est-price]');
+    const chosenEl = root.querySelector<HTMLElement>('[data-est-chosen]');
+    const tagEl = root.querySelector<HTMLElement>('[data-est-tag]');
+    const noJsEl = root.querySelector<HTMLElement>('[data-est-nojs]');
+
+    const read = (): EstimateAnswers => {
+      const answers = {} as EstimateAnswers;
+      for (const q of CUSTOM_ESTIMATE_QUESTIONS) {
+        const checked = form.querySelector<HTMLInputElement>(`fieldset[data-q="${q.id}"] input:checked`);
+        answers[q.id] = checked ? checked.value : q.defaultId;
+      }
+      return answers;
+    };
+
+    const render = () => {
+      const answers = read();
+      const est = customEstimate(answers);
+      if (hoursEl) hoursEl.textContent = formatHoursRange(est.hours, lang);
+      if (priceEl) priceEl.textContent = formatPriceRange(est.build, lang);
+      if (chosenEl) {
+        chosenEl.textContent = CUSTOM_ESTIMATE_QUESTIONS.map((q) => {
+          const o = q.options.find((x) => x.id === answers[q.id])!;
+          return o.label[lang];
+        }).join(' · ');
+      }
+      if (tagEl?.dataset.liveTag) tagEl.textContent = tagEl.dataset.liveTag;
+    };
+
+    form.querySelectorAll('fieldset[hidden]').forEach((f) => f.removeAttribute('hidden'));
+    noJsEl?.setAttribute('hidden', '');
+    form.addEventListener('change', render);
+  });
+</script>
+
+<style>
+  .pe { padding: var(--section-base) 0; border-top: 1px solid var(--hairline-strong); scroll-margin-top: var(--header-height); }
+  .pe[data-bg='paper'] { background: var(--paper); }
+  .pe[data-bg='paper-2'] { background: var(--paper-2); }
+  .pe[data-bg='paper-3'] { background: var(--paper-3); }
+  .pe[data-bg='ink'] { background: var(--ink); color: var(--paper); border-top-color: var(--ink); }
+
+  .pe .pe__in {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-6);
+    align-items: start;
+  }
+  @media (min-width: 900px) {
+    .pe .pe__in { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: var(--space-10); }
+    .pe .pe__head { grid-column: 1 / -1; }
+  }
+  .pe .pe__head { max-width: 60ch; }
+  .pe .pe__h2 {
+    font-family: var(--font-sans);
+    font-size: calc(var(--text-h2) * 0.76);
+    line-height: 1.08;
+    letter-spacing: -0.024em;
+    font-weight: var(--fw-semibold);
+    color: inherit;
+    margin: var(--space-2) 0 var(--space-3);
+    padding: 0;
+    text-wrap: balance;
+  }
+  .pe .pe__h2::before { content: none; }
+  .pe .pe__h2 :global(i) { font-family: var(--font-display); font-weight: var(--fw-regular); color: var(--accent-text); }
+  .pe .pe__lede { font-size: var(--text-body); line-height: var(--leading-body); color: var(--muted); margin: 0; text-wrap: pretty; }
+  .pe[data-bg='ink'] .pe__lede { color: var(--muted-2); }
+
+  .pe .pe__form { display: grid; gap: var(--space-5); }
+  .pe .pe__q { border: 0; margin: 0; padding: 0; min-width: 0; }
+  .pe .pe__q[hidden] { display: none; }
+  .pe .pe__legend { font-family: var(--font-mono); font-size: var(--text-kicker); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: var(--space-2); }
+  .pe[data-bg='ink'] .pe__legend { color: var(--muted-2); }
+  .pe .pe__opts { display: grid; gap: var(--space-2); }
+  .pe .pe__opt {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    border: 1px solid var(--hairline-strong);
+    background: var(--paper);
+    color: var(--ink);
+    font-size: var(--text-body);
+    line-height: var(--leading-body);
+    cursor: pointer;
+  }
+  .pe .pe__opt:has(input:checked) { border-color: var(--accent); background: var(--paper-3); }
+  .pe .pe__opt:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .pe .pe__opt input { accent-color: var(--accent); margin: 0; }
+
+  .pe .pe__result {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-5);
+    border: 1px solid var(--hairline-strong);
+    background: var(--paper);
+    color: var(--ink);
+  }
+  .pe .pe__result p { margin: 0; }
+  .pe .pe__tag { font-family: var(--font-mono); font-size: var(--text-kicker); letter-spacing: var(--tracking-mono); text-transform: uppercase; color: var(--accent-text); }
+  .pe .pe__chosen { font-size: var(--text-small); line-height: var(--leading-body); color: var(--muted); }
+  .pe .pe__figs { display: grid; gap: var(--space-4); margin: 0; }
+  .pe .pe__fig { display: grid; gap: var(--space-1); }
+  .pe .pe__fig dt { font-size: var(--text-small); color: var(--muted); }
+  .pe .pe__fig dd { margin: 0; font-family: var(--font-display); font-size: var(--text-h3); line-height: var(--leading-h3); color: var(--ink); }
+  .pe .pe__note { font-size: var(--text-small); line-height: var(--leading-body); color: var(--ink); }
+  .pe .pe__nojs[hidden] { display: none; }
+  .pe .pe__disclaimer { font-size: var(--text-small); line-height: var(--leading-body); color: var(--muted); border-top: 1px solid var(--hairline); padding-top: var(--space-3); }
+  .pe .pe__cta { margin-top: var(--space-2); }
+</style>

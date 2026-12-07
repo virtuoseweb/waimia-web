@@ -381,6 +381,25 @@
       "footnote_en": "The scoping sprint (€{{prix.sprint.en}} excl. VAT) is deducted from the project if you sign within 30 days. No price per module, no subscription: later changes are billed at €{{prix.horaire}} excl. VAT an hour."
     },
     {
+      "type": "project-estimator",
+      "background": "paper-3",
+      "anchor_id": "estimer-mon-projet",
+      "kicker_fr": "§ Estimation à {{prix.horaire}} € de l'heure",
+      "kicker_en": "§ Estimate at €{{prix.horaire}} an hour",
+      "h2_fr": "Estimer mon projet : <i class=\"acc\">une fourchette</i> en trois questions",
+      "h2_en": "Estimate my project: <i class=\"acc\">a range</i> in three questions",
+      "lede_fr": "Choisissez le type d'outil, le nombre d'outils à brancher et le nombre d'utilisateurs. Vous obtenez un nombre d'heures de projet, et le prix qui en découle à {{prix.horaire}} € HT de l'heure.",
+      "lede_en": "Pick the type of tool, the number of tools to connect and the number of users. You get a number of project hours, and the price that follows at €{{prix.horaire}} excl. VAT an hour.",
+      "disclaimer_fr": "Estimation indicative : le devis fait foi.",
+      "disclaimer_en": "Indicative estimate: the quote prevails.",
+      "cta": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      }
+    },
+    {
       "type": "faq-accordion",
       "background": "paper-2",
       "kicker_fr": "§ Questions fréquentes",

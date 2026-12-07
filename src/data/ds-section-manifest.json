@@ -4657,7 +4657,8 @@
       "comparison-duo__item",
       "comparison-duo__item--with",
       "comparison-duo__item--without",
-      "comparison-duo__list"
+      "comparison-duo__list",
+      "css"
     ],
     "tokensUsed": [
       {
@@ -4689,6 +4690,10 @@
         "value": "#0C0B09"
       },
       {
+        "name": "--ink-2",
+        "value": "#1A1814"
+      },
+      {
         "name": "--leading-h3",
         "value": "1.1"
       },
@@ -4699,6 +4704,10 @@
       {
         "name": "--muted",
         "value": "#6B6560"
+      },
+      {
+        "name": "--muted-2",
+        "value": "#746C63"
       },
       {
         "name": "--paper",
@@ -4759,15 +4768,16 @@
     ],
     "tailwindUtils": [],
     "hardcodedLiterals": {
-      "count": 4,
+      "count": 5,
       "samples": [
         "0.14em",
         "1px",
+        "25%",
         "2px",
         "768px"
       ]
     },
-    "agentGuide": "Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 4 litteral(s) hardcode(s) (0.14em, 1px, 2px)."
+    "agentGuide": "Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 5 litteral(s) hardcode(s) (0.14em, 1px, 25%)."
   },
   {
     "id": "comparison-pricing-callout",
@@ -10929,7 +10939,7 @@
     ],
     "tailwindUtils": [],
     "hardcodedLiterals": {
-      "count": 17,
+      "count": 18,
       "samples": [
         "-0.015em",
         "0.5em",
@@ -10941,7 +10951,7 @@
         "1px"
       ]
     },
-    "agentGuide": "Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 17 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%)."
+    "agentGuide": "Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 18 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%)."
   },
   {
     "id": "engagement-ledger",
@@ -39118,6 +39128,249 @@
       ]
     },
     "agentGuide": "Couleur : --ink --paper. Dette : 1 litteral(s) hardcode(s) (768px)."
+  },
+  {
+    "id": "project-estimator",
+    "component": {
+      "name": "ProjectEstimator",
+      "path": "src/sections/project-estimator/Component.astro"
+    },
+    "usage": "library",
+    "consumers": [],
+    "category": "marketing",
+    "categorySlug": "pricing-sections",
+    "subcategory": "Pricing Sections",
+    "tags": [
+      "configurator",
+      "conversion",
+      "estimate",
+      "pricing",
+      "quote"
+    ],
+    "status": "stable",
+    "description_fr": "Mini-configurateur : trois questions donnent une fourchette d’heures puis de prix, tirée de pricing.ts, avec CTA vers l’audit gratuit.",
+    "description_en": "Mini configurator: three questions give an hours range, then a price range, read from pricing.ts, with a CTA to the free audit.",
+    "schemaFields": [
+      {
+        "name": "anchor_id",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "background",
+        "type": "enum",
+        "required": false,
+        "constraint": "paper | paper-2 | paper-3 | ink"
+      },
+      {
+        "name": "cta",
+        "type": "enum",
+        "required": true,
+        "constraint": "primary | secondary | ghost | accent"
+      },
+      {
+        "name": "disclaimer_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "disclaimer_fr",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "h2_en",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "h2_fr",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "kicker_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "kicker_fr",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "lede_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "lede_fr",
+        "type": "string",
+        "required": false
+      }
+    ],
+    "scopedClasses": [
+      "pe",
+      "pe__chosen",
+      "pe__cta",
+      "pe__disclaimer",
+      "pe__fig",
+      "pe__figs",
+      "pe__form",
+      "pe__h2",
+      "pe__head",
+      "pe__in",
+      "pe__lede",
+      "pe__legend",
+      "pe__nojs",
+      "pe__note",
+      "pe__opt",
+      "pe__opts",
+      "pe__q",
+      "pe__result",
+      "pe__tag"
+    ],
+    "tokensUsed": [
+      {
+        "name": "--accent",
+        "value": "#C94F2E"
+      },
+      {
+        "name": "--accent-text",
+        "value": "var(--accent-sur-clair)"
+      },
+      {
+        "name": "--font-display",
+        "value": "\"Instrument Serif\", \"Instrument Serif Fallback\", ui-serif, Georgia, serif"
+      },
+      {
+        "name": "--font-mono",
+        "value": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", ui-monospace, Menlo, monospace"
+      },
+      {
+        "name": "--font-sans",
+        "value": "\"Inter Tight\", \"Inter Tight Fallback\", ui-sans-serif, system-ui, sans-serif"
+      },
+      {
+        "name": "--fw-regular",
+        "value": "400"
+      },
+      {
+        "name": "--fw-semibold",
+        "value": "600"
+      },
+      {
+        "name": "--hairline",
+        "value": "rgba(var(--ink-rgb), 0.09)"
+      },
+      {
+        "name": "--hairline-strong",
+        "value": "rgba(var(--ink-rgb), 0.18)"
+      },
+      {
+        "name": "--header-height",
+        "value": "72px"
+      },
+      {
+        "name": "--ink",
+        "value": "#0C0B09"
+      },
+      {
+        "name": "--leading-body",
+        "value": "1.5"
+      },
+      {
+        "name": "--leading-h3",
+        "value": "1.1"
+      },
+      {
+        "name": "--muted",
+        "value": "#6B6560"
+      },
+      {
+        "name": "--muted-2",
+        "value": "#746C63"
+      },
+      {
+        "name": "--paper",
+        "value": "#F6F1E8"
+      },
+      {
+        "name": "--paper-2",
+        "value": "#EFE9DD"
+      },
+      {
+        "name": "--paper-3",
+        "value": "#E6E0D0"
+      },
+      {
+        "name": "--section-base",
+        "value": "var(--space-11)"
+      },
+      {
+        "name": "--space-1",
+        "value": "0.25rem"
+      },
+      {
+        "name": "--space-10",
+        "value": "clamp(calc(5rem * var(--fl-space-shrink)), calc((5rem * var(--fl-space-shrink)) + (5rem * (1 - var(--fl-space-shrink))) * (100vw - (var(--fl-min-vw) * 1px)) / ((var(--fl-max-vw) - var(--fl-min-vw)) * 1px)), 5rem)"
+      },
+      {
+        "name": "--space-2",
+        "value": "0.5rem"
+      },
+      {
+        "name": "--space-3",
+        "value": "0.75rem"
+      },
+      {
+        "name": "--space-4",
+        "value": "1rem"
+      },
+      {
+        "name": "--space-5",
+        "value": "1.5rem"
+      },
+      {
+        "name": "--space-6",
+        "value": "2rem"
+      },
+      {
+        "name": "--text-body",
+        "value": "clamp(15px, 1vw, 17px)"
+      },
+      {
+        "name": "--text-h2",
+        "value": "clamp(26px, 3.6vw, 52px)"
+      },
+      {
+        "name": "--text-h3",
+        "value": "clamp(19px, 1.8vw, 26px)"
+      },
+      {
+        "name": "--text-kicker",
+        "value": "11px"
+      },
+      {
+        "name": "--text-small",
+        "value": "13px"
+      },
+      {
+        "name": "--tracking-mono",
+        "value": "0.12em"
+      }
+    ],
+    "tailwindUtils": [],
+    "hardcodedLiterals": {
+      "count": 4,
+      "samples": [
+        "-0.024em",
+        "1px",
+        "2px",
+        "900px"
+      ]
+    },
+    "agentGuide": "Layout : `background`, `cta` (schema, 0 CSS). Espacement : --space-1 --space-10 --space-2. Couleur : --accent --accent-text --ink. Typographie : --font-display --font-mono. Dette : 4 litteral(s) hardcode(s) (-0.024em, 1px, 2px)."
   },
   {
     "id": "proof-bar",

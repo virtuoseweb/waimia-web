@@ -229,6 +229,7 @@ import { meta as publicationsPanelMeta } from '../sections/publications-panel/me
 import { meta as closingCtaBandMeta } from '../sections/closing-cta-band/meta';
 import { meta as offerRailMeta } from '../sections/offer-rail/meta';
 import { meta as marketCasesMeta } from '../sections/market-cases/meta';
+import { meta as projectEstimatorMeta } from '../sections/project-estimator/meta';
 
 export const SECTIONS: Record<SectionType, SectionDescriptor> = {
   'hero-form-inline': {
@@ -902,5 +903,8 @@ export const SECTIONS: Record<SectionType, SectionDescriptor> = {
   },
   'market-cases': {
     ...marketCasesMeta,
+  },
+  'project-estimator': {
+    ...projectEstimatorMeta,
   },
 };

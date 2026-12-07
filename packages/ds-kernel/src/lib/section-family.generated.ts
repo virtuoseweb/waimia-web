@@ -174,6 +174,7 @@ export const SECTION_FAMILY: Record<SectionType, string> = {
   'problems-grid': 'card-grid',
   'process-steps': 'process-steps',
   'product-reel': 'terminal-shell',
+  'project-estimator': 'form-panel',
   'proof-bar': 'band',
   'prose-aside': 'prose',
   'provenance-chip': 'band',
