@@ -143,13 +143,13 @@
 | `without_title_en` | string | oui |  |  |
 | `without_title_fr` | string | oui |  |  |
 
-**Tokens** : `--accent-rgb` `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--leading-h3` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-3` `--radius-sm` `--shadow-paper-lift` `--space-1` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-9` `--text-h3` `--text-small`
+**Tokens** : `--accent-rgb` `--accent-text` `--font-mono` `--font-sans` `--fw-medium` `--hairline` `--ink` `--ink-2` `--leading-h3` `--leading-relaxed` `--muted` `--muted-2` `--paper` `--paper-2` `--paper-3` `--radius-sm` `--shadow-paper-lift` `--space-1` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--space-9` `--text-h3` `--text-small`
 
-**Classes scoped** : .comparison-duo .comparison-duo__badge .comparison-duo__badge--with .comparison-duo__badge--without .comparison-duo__card .comparison-duo__card--with .comparison-duo__card-header .comparison-duo__card-title .comparison-duo__card-title--with .comparison-duo__glyph .comparison-duo__grid .comparison-duo__header .comparison-duo__item .comparison-duo__item--with .comparison-duo__item--without .comparison-duo__list
+**Classes scoped** : .comparison-duo .comparison-duo__badge .comparison-duo__badge--with .comparison-duo__badge--without .comparison-duo__card .comparison-duo__card--with .comparison-duo__card-header .comparison-duo__card-title .comparison-duo__card-title--with .comparison-duo__glyph .comparison-duo__grid .comparison-duo__header .comparison-duo__item .comparison-duo__item--with .comparison-duo__item--without .comparison-duo__list .css
 
-**Dette hardcode** : 4 valeur(s) — 0.14em, 1px, 2px, 768px
+**Dette hardcode** : 5 valeur(s) — 0.14em, 1px, 25%, 2px, 768px
 
-**Agent** : Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 4 litteral(s) hardcode(s) (0.14em, 1px, 2px).
+**Agent** : Layout : `background`, `contentAlign`, `density`, `layout`, `proportion` (schema, 0 CSS). Espacement : --space-1 --space-3 --space-4. Couleur : --accent-rgb --accent-text --ink. Typographie : --font-mono --font-sans. Dette : 5 litteral(s) hardcode(s) (0.14em, 1px, 25%).
 
 ---
 
@@ -4832,9 +4832,9 @@
 
 **Classes scoped** : .logo-marquee .logo-marquee__item .logo-marquee__kicker .logo-marquee__track .logo-marquee__viewport
 
-**Dette hardcode** : 8 valeur(s) — -50%, #6B6560, 100%, 132px, 32px, 40px, 8%, 92%
+**Dette hardcode** : 7 valeur(s) — -50%, 100%, 132px, 32px, 40px, 8%, 92%
 
-**Agent** : Layout : `background`, `speed` (schema, 0 CSS). Espacement : --space-4 --space-5 --space-7. Couleur : --ink --paper --paper-2. Dette : 8 litteral(s) hardcode(s) (-50%, #6B6560, 100%).
+**Agent** : Layout : `background`, `speed` (schema, 0 CSS). Espacement : --space-4 --space-5 --space-7. Couleur : --ink --paper --paper-2. Dette : 7 litteral(s) hardcode(s) (-50%, 100%, 132px).
 
 ---
 
@@ -6836,9 +6836,9 @@
 
 **Classes scoped** : .eep .eep--columns .eep--hero .eep--light .eep--media .eep-band .eep-band__cap .eep-band__img .eep-bio .eep-bio--sm .eep-cap .eep-cell .eep-cell--author .eep-cell--commit .eep-cell--cta .eep-cell--focus .eep-cell--hero .eep-cell--media .eep-cell--media-a .eep-cell--media-b .eep-cell--read .eep-cell--reperes .eep-cell--sectors .eep-cell--services .eep-celllabel .eep-celllabel--ink .eep-chip .eep-chips .eep-col .eep-col--accent .eep-colbody .eep-colhd .eep-colhd--accent .eep-collabel .eep-collabel--ink .eep-cols .eep-commit .eep-commit__detail .eep-commit__label .eep-commits .eep-creds .eep-creds__badge .eep-creds__item .eep-creds__label .eep-creds__list .eep-creds__scope .eep-creds__text .eep-cta .eep-cta__glyph .eep-cta__title .eep-exp .eep-exp__item .eep-focus__label .eep-focus__num .eep-grid .eep-hd .eep-hero__cap .eep-hero__img .eep-hero__kicker .eep-hero__line .eep-honesty .eep-hub .eep-hub__glyph .eep-hubs .eep-hubs--row .eep-img .eep-kicker .eep-kicker__dot .eep-lead .eep-link .eep-link__kicker .eep-link__label .eep-link--flat .eep-links .eep-meta .eep-mlabel .eep-mlist .eep-mrow .eep-myear .eep-name .eep-name--ink .eep-name--sm .eep-reveal .eep-reveal__img .eep-role .eep-role--ink .is-on .reveal-stagger .ts
 
-**Dette hardcode** : 17 valeur(s) — -0.015em, 0.5em, 100%, 12rem, 14rem, 16rem, 18rem, 1px
+**Dette hardcode** : 18 valeur(s) — -0.015em, 0.5em, 100%, 12rem, 14rem, 16rem, 18rem, 1px
 
-**Agent** : Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 17 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%).
+**Agent** : Layout : `background`, `silo`, `variant` (schema, 0 CSS). Espacement : --space-1 --space-2 --space-3. Couleur : --accent --accent-ink --accent-sur-clair. Typographie : --font-display --font-mono. Dette : 18 litteral(s) hardcode(s) (-0.015em, 0.5em, 100%).
 
 ---
 
@@ -6857,13 +6857,13 @@
 | `label_fr` | string | oui |  |  |
 | `variant` | enum | non |  | solid | outline |
 
-**Tokens** : `--accent` `--accent-text` `--dur-fast` `--ease` `--font-mono` `--hairline-strong` `--paper` `--paper-2` `--radius-pill` `--space-2` `--space-4` `--space-5` `--space-6` `--text-small` `--tracking-mono-tight`
+**Tokens** : `--accent-sur-clair` `--accent-text` `--dur-fast` `--ease` `--font-mono` `--hairline-strong` `--paper` `--paper-2` `--radius-pill` `--space-2` `--space-4` `--space-5` `--space-6` `--text-small` `--tracking-mono-tight`
 
 **Classes scoped** : .provenance-chip .provenance-chip__chip .provenance-chip__chip--outline .provenance-chip__chip--solid
 
 **Dette hardcode** : 1 valeur(s) — 1px
 
-**Agent** : Layout : `variant` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-5. Couleur : --accent --accent-text --paper. Typographie : --font-mono --text-small. Dette : 1 litteral(s) hardcode(s) (1px).
+**Agent** : Layout : `variant` (schema, 0 CSS). Espacement : --space-2 --space-4 --space-5. Couleur : --accent-sur-clair --accent-text --paper. Typographie : --font-mono --text-small. Dette : 1 litteral(s) hardcode(s) (1px).
 
 ---
 

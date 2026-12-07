@@ -74,7 +74,7 @@ const displayValue = value.replace(/ (?=[%€$])/g, '\u00a0');
     font-size: var(--text-small);
     text-transform: uppercase;
     letter-spacing: var(--tracking-mono, 0.12em);
-    color: var(--muted, #6B6560);
+    color: var(--muted);
     line-height: 1.3;
     max-width: 180px;
   }
@@ -87,7 +87,7 @@ const displayValue = value.replace(/ (?=[%€$])/g, '\u00a0');
   }
   .key-metric-delta-up::before    { content: '\2191 '; }
   .key-metric-delta-down::before  { content: '\2193 '; color: var(--accent, #C94F2E); }
-  .key-metric-delta-flat::before  { content: '\2192 '; color: var(--muted, #6B6560); }
+  .key-metric-delta-flat::before  { content: '\2192 '; color: var(--muted); }
   .key-metric-center { text-align: center; }
   .key-metric-center .key-metric-label { margin-inline: auto; }
   .key-metric-right { text-align: right; }
