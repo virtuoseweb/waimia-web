@@ -853,7 +853,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 528,
+    "count": 531,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -2084,8 +2084,11 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "media-block": {
-    "count": 1,
+    "count": 4,
     "pages": [
+      "/ressources/guides/chatgpt-business",
+      "/ressources/guides/claude-cowork",
+      "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-skills"
     ]
   },

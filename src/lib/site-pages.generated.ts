@@ -8484,10 +8484,9 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-table-block",
-        "label": "Siège Standard ou siège Premium : ce qui change",
-        "variant": "editorial",
-        "background": "paper-2"
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper"
       },
       {
         "type": "editorial-prose",
@@ -8495,8 +8494,9 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#5",
+        "type": "editorial-table-block",
+        "label": "Siège Standard ou siège Premium : ce qui change",
+        "variant": "editorial",
         "background": "paper-2"
       },
       {
@@ -8520,13 +8520,23 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper-2"
+      },
+      {
         "type": "process-steps",
         "label": "Ouvrir ChatGPT Business dans une PME, en six étapes",
         "background": "paper-3"
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#13",
         "background": "paper-2"
       },
       {
@@ -9088,6 +9098,16 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "media-block",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper-2"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Quatre repères avant de changer quoi que ce soit",
         "variant": "accent",
@@ -9101,12 +9121,12 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#6",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
-        "label": "#5",
+        "label": "#7",
         "background": "paper-2"
       },
       {
@@ -9122,7 +9142,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#10",
         "background": "paper"
       },
       {
@@ -9132,7 +9152,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#10",
+        "label": "#12",
         "background": "paper"
       },
       {
@@ -9147,7 +9167,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper-2"
       },
       {
@@ -9662,6 +9682,16 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper-2"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Offres entreprise : prix par siège et par mois",
         "variant": "accent",
@@ -9674,18 +9704,8 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#5",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#6",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
         "label": "#7",
-        "background": "paper-2"
+        "background": "paper"
       },
       {
         "type": "editorial-prose",
@@ -9695,6 +9715,16 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#9",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
         "background": "paper"
       },
       {
@@ -9704,7 +9734,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#13",
         "background": "paper"
       },
       {
@@ -9714,7 +9744,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper"
       },
       {
