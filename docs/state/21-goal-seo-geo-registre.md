@@ -336,7 +336,7 @@ Ordre de fusion tenu : #325, #326, #327, #328, #329, #331, #332, #333 ; #330 att
 
 ## État par tâche, une ligne par tâche (tiré de `24-tri-R2.tsv`, régénéré à chaque mise à jour)
 
-Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 196 livrées, 19 bloquées, 66 écartées.
+Ce tableau est généré depuis le TSV : la raison et la question de chaque ligne sont dans le TSV et dans R3. 281 tâches : 197 livrées, 18 bloquées, 66 écartées.
 
 | Tâche | État | PR |
 |---|---|---|
@@ -345,7 +345,7 @@ Ce tableau est généré depuis le TSV : la raison et la question de chaque lign
 | A3 | livrée | #326, #331 |
 | A4 | livrée | #341 |
 | A5 | écartée | – |
-| A6 | bloquée | – |
+| A6 | livrée | #355 |
 | A7 | écartée | – |
 | A8 | écartée | – |
 | B1 | livrée | #327 |
