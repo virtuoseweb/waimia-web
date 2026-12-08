@@ -3886,6 +3886,10 @@
     ],
     "tokensUsed": [
       {
+        "name": "--accent-sur-sombre",
+        "value": "#D96A47"
+      },
+      {
         "name": "--accent-text",
         "value": "var(--accent-sur-clair)"
       },
@@ -3988,7 +3992,7 @@
         "880px"
       ]
     },
-    "agentGuide": "Layout : `background`, `tone` (schema, 0 CSS). Espacement : --space-3 --space-4 --space-5. Couleur : --accent-text --ink --ink-rgb. Typographie : --font-display --font-mono. Dette : 4 litteral(s) hardcode(s) (10px, 1px, 44px)."
+    "agentGuide": "Layout : `background`, `tone` (schema, 0 CSS). Espacement : --space-3 --space-4 --space-5. Couleur : --accent-sur-sombre --accent-text --ink. Typographie : --font-display --font-mono. Dette : 4 litteral(s) hardcode(s) (10px, 1px, 44px)."
   },
   {
     "id": "coming-soon-pills",
@@ -33578,6 +33582,11 @@
         "constraint": "full | inset"
       },
       {
+        "name": "duration",
+        "type": "string",
+        "required": false
+      },
+      {
         "name": "height",
         "type": "number",
         "required": false
@@ -33589,9 +33598,29 @@
         "constraint": "image | svg | video | embed"
       },
       {
+        "name": "poster",
+        "type": "string",
+        "required": false
+      },
+      {
         "name": "src",
         "type": "string",
         "required": true
+      },
+      {
+        "name": "upload_date",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "video_title_en",
+        "type": "string",
+        "required": false
+      },
+      {
+        "name": "video_title_fr",
+        "type": "string",
+        "required": false
       },
       {
         "name": "width",

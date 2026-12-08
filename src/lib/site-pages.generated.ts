@@ -4435,6 +4435,136 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/lp/implementation-ia",
+    "title": "Implémentation IA en entreprise : le parcours et les prix",
+    "group": "landing",
+    "collection": "lp",
+    "file": "lp/implementation-ia.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Implémentation IA en entreprise : de l'audit gratuit à un système qui tourne",
+        "background": "paper"
+      },
+      {
+        "type": "pain-points",
+        "label": "Vous vous reconnaissez ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "L'implémentation de l'IA vous paraît floue et chère ? Additionnez d'abord ce que vous payez déjà.",
+        "background": "ink"
+      },
+      {
+        "type": "icon-trio",
+        "label": "Une IA qui travaille, pas une démo",
+        "background": "paper"
+      },
+      {
+        "type": "objection-handler",
+        "label": "Ce que vous nous demandez avant de vous engager",
+        "background": "paper-2"
+      },
+      {
+        "type": "feature-grid",
+        "label": "Sept modules, à combiner selon votre chantier",
+        "background": "paper"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Un parcours, deux prix",
+        "background": "paper-2"
+      },
+      {
+        "type": "method-timeline",
+        "label": "Quatre étapes, chacune décidée séparément",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Avant de réserver l'audit",
+        "background": "paper"
+      },
+      {
+        "type": "commitments-grid",
+        "label": "Ce que vous gardez, quoi qu'il arrive",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Quelle tâche votre équipe refait-elle chaque semaine ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/lp/logiciel-metier",
+    "title": "Logiciel métier sur mesure : votre process, pas un éditeur",
+    "group": "landing",
+    "collection": "lp",
+    "file": "lp/logiciel-metier.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Logiciel métier sur mesure : votre process, pas celui d'un éditeur",
+        "background": "paper"
+      },
+      {
+        "type": "pain-points",
+        "label": "Vous vous reconnaissez ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "Un logiciel métier sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
+        "type": "icon-trio",
+        "label": "Un seul outil, celui de votre métier",
+        "background": "paper"
+      },
+      {
+        "type": "objection-handler",
+        "label": "Le sur-mesure, ça vous paraît long et cher ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Trois façons de commencer, un seul taux horaire",
+        "background": "paper"
+      },
+      {
+        "type": "method-timeline",
+        "label": "De l'audit à la remise du code, étape par étape",
+        "background": "paper-2"
+      },
+      {
+        "type": "comparison-table",
+        "label": "Acheter un outil ou faire construire le vôtre",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Ce que vous demandez avant de signer",
+        "background": "paper"
+      },
+      {
+        "type": "commitments-grid",
+        "label": "Ce que vous gardez, quoi qu'il arrive",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Quel fichier fait tourner votre métier ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/lp/site-web-intelligent",
     "title": "Site web intelligent pour PME · un site qui fait avancer la vente",
     "group": "landing",
@@ -4805,11 +4935,11 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/secteurs/industrie",
-    "title": "IA et site web pour les PME de l'industrie : rendre votre savoir-faire lisible et captable",
+    "route": "/secteurs/industrie-logistique",
+    "title": "IA et automatisation pour l'industrie et la logistique en PME",
     "group": "secteurs",
     "collection": "secteurs",
-    "file": "secteurs/industrie.json",
+    "file": "secteurs/industrie-logistique.json",
     "editable": false,
     "sections": []
   },
@@ -7238,6 +7368,14 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/exemples-landing-pages",
+    "title": "Exemples landing pages",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/ressources/guides",
     "title": "Guides",
     "group": "ressources",
@@ -8351,10 +8489,9 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-table-block",
-        "label": "Siège Standard ou siège Premium : ce qui change",
-        "variant": "editorial",
-        "background": "paper-2"
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper"
       },
       {
         "type": "editorial-prose",
@@ -8362,8 +8499,9 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#5",
+        "type": "editorial-table-block",
+        "label": "Siège Standard ou siège Premium : ce qui change",
+        "variant": "editorial",
         "background": "paper-2"
       },
       {
@@ -8387,13 +8525,23 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper-2"
+      },
+      {
         "type": "process-steps",
         "label": "Ouvrir ChatGPT Business dans une PME, en six étapes",
         "background": "paper-3"
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#13",
         "background": "paper-2"
       },
       {
@@ -8955,6 +9103,16 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "media-block",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper-2"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Quatre repères avant de changer quoi que ce soit",
         "variant": "accent",
@@ -8968,12 +9126,12 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#6",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
-        "label": "#5",
+        "label": "#7",
         "background": "paper-2"
       },
       {
@@ -8989,7 +9147,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#10",
         "background": "paper"
       },
       {
@@ -8999,7 +9157,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#10",
+        "label": "#12",
         "background": "paper"
       },
       {
@@ -9014,7 +9172,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper-2"
       },
       {
@@ -9529,6 +9687,16 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper-2"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Offres entreprise : prix par siège et par mois",
         "variant": "accent",
@@ -9541,18 +9709,8 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#5",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#6",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
         "label": "#7",
-        "background": "paper-2"
+        "background": "paper"
       },
       {
         "type": "editorial-prose",
@@ -9562,6 +9720,16 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#9",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
         "background": "paper"
       },
       {
@@ -9571,7 +9739,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#13",
         "background": "paper"
       },
       {
@@ -9581,7 +9749,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper"
       },
       {
@@ -10509,13 +10677,23 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Ce que la documentation d'Anthropic fixe",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#6",
         "background": "paper"
       },
       {
@@ -10525,7 +10703,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#8",
         "background": "paper"
       },
       {
@@ -10536,12 +10714,12 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#10",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#11",
         "background": "paper-2"
       },
       {
@@ -10562,7 +10740,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper"
       },
       {
@@ -15761,6 +15939,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
     "label_fr": "Landing (/lp)",
     "routes": [
       "/lp/hub",
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
@@ -15780,7 +15960,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/secteurs/esn",
       "/secteurs/formation",
       "/secteurs/immobilier",
-      "/secteurs/industrie",
+      "/secteurs/industrie-logistique",
       "/secteurs/juridique",
       "/secteurs/liberal-independant",
       "/secteurs/rh-recrutement",
@@ -15854,6 +16034,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/diagnostics/maturite-ia",
       "/ressources/diagnostics/referent-ia",
       "/ressources/diagnostics/site-web-intelligent",
+      "/ressources/exemples-landing-pages",
       "/ressources/guides",
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/agent-ia-definition",

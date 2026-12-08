@@ -1107,7 +1107,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 5,
+      "index": 7,
       "label": "Exemple de SKILL.md : un en-tête de deux champs, puis une procédure en texte",
       "background": "paper-2"
     },
@@ -1118,6 +1118,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/prompt-engineering-pme",
       "index": 6,
       "label": "Un gabarit de consigne en cinq blocs, à adapter à chaque tâche",
+      "background": "paper-2"
+    }
+  ],
+  "commitments-grid": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 9,
+      "label": "Ce que vous gardez, quoi qu'il arrive",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 9,
+      "label": "Ce que vous gardez, quoi qu'il arrive",
       "background": "paper-2"
     }
   ],
@@ -1244,7 +1264,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 16,
+      "index": 18,
       "label": "Quand acheter et configurer Claude seul, quand se faire accompagner",
       "background": "paper-2"
     },
@@ -1271,7 +1291,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 14,
+      "index": 16,
       "label": "Quand le faire vous-même, quand le faire faire",
       "background": "paper-2"
     },
@@ -1719,6 +1739,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   ],
   "comparison-table": [
     {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 7,
+      "label": "Acheter un outil ou faire construire le vôtre",
+      "background": "paper-2"
+    },
+    {
       "collection": "comparatifs",
       "file": "comparatifs/claude-code-vs-codex-vs-vibe.json",
       "slug": "claude-code-vs-codex-vs-vibe",
@@ -1801,6 +1830,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     }
   ],
   "cost-already-paid": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 2,
+      "label": "L'implémentation de l'IA vous paraît floue et chère ? Additionnez d'abord ce que vous payez déjà.",
+      "background": "ink"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 2,
+      "label": "Un logiciel métier sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+      "background": "ink"
+    },
     {
       "collection": "services",
       "file": "services/agents-ia/agent-support-client.json",
@@ -2797,7 +2844,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 15,
+      "index": 17,
       "label": "La règle de choix, cas par cas",
       "background": "paper"
     },
@@ -2851,7 +2898,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 15,
+      "index": 17,
       "label": "Les cas où vous n'avez pas besoin de nous",
       "background": "paper"
     },
@@ -7288,15 +7335,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 5,
-      "label": "#5",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/chatgpt-business.json",
-      "slug": "chatgpt-business",
-      "route": "/ressources/guides/chatgpt-business",
       "index": 6,
       "label": "#6",
       "background": "paper"
@@ -7333,8 +7371,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
+      "index": 10,
+      "label": "#10",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
       "index": 11,
       "label": "#11",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
+      "index": 13,
+      "label": "#13",
       "background": "paper-2"
     },
     {
@@ -7594,17 +7650,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 4,
-      "label": "#4",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/claude-cowork.json",
-      "slug": "claude-cowork",
-      "route": "/ressources/guides/claude-cowork",
-      "index": 5,
-      "label": "#5",
+      "index": 3,
+      "label": "#3",
       "background": "paper-2"
     },
     {
@@ -7612,9 +7659,18 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 8,
-      "label": "#8",
+      "index": 6,
+      "label": "#6",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-cowork.json",
+      "slug": "claude-cowork",
+      "route": "/ressources/guides/claude-cowork",
+      "index": 7,
+      "label": "#7",
+      "background": "paper-2"
     },
     {
       "collection": "guides",
@@ -7630,8 +7686,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 13,
-      "label": "#13",
+      "index": 12,
+      "label": "#12",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-cowork.json",
+      "slug": "claude-cowork",
+      "route": "/ressources/guides/claude-cowork",
+      "index": 15,
+      "label": "#15",
       "background": "paper-2"
     },
     {
@@ -7846,18 +7911,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 5,
-      "label": "#5",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/claude-fonctionnalites-pme.json",
-      "slug": "claude-fonctionnalites-pme",
-      "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 6,
-      "label": "#6",
-      "background": "paper"
+      "index": 4,
+      "label": "#4",
+      "background": "paper-2"
     },
     {
       "collection": "guides",
@@ -7866,7 +7922,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 7,
       "label": "#7",
-      "background": "paper-2"
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -7884,6 +7940,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 9,
       "label": "#9",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-fonctionnalites-pme.json",
+      "slug": "claude-fonctionnalites-pme",
+      "route": "/ressources/guides/claude-fonctionnalites-pme",
+      "index": 10,
+      "label": "#10",
       "background": "paper"
     },
     {
@@ -7902,6 +7967,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-fonctionnalites-pme",
       "index": 13,
       "label": "#13",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-fonctionnalites-pme.json",
+      "slug": "claude-fonctionnalites-pme",
+      "route": "/ressources/guides/claude-fonctionnalites-pme",
+      "index": 15,
+      "label": "#15",
       "background": "paper"
     },
     {
@@ -8325,6 +8399,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-skills",
       "index": 8,
       "label": "#8",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-skills.json",
+      "slug": "claude-skills",
+      "route": "/ressources/guides/claude-skills",
+      "index": 10,
+      "label": "#10",
       "background": "paper-2"
     },
     {
@@ -8332,8 +8415,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 9,
-      "label": "#9",
+      "index": 11,
+      "label": "#11",
       "background": "paper-2"
     },
     {
@@ -8341,8 +8424,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 13,
-      "label": "#13",
+      "index": 15,
+      "label": "#15",
       "background": "paper"
     },
     {
@@ -11204,7 +11287,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 3,
+      "index": 5,
       "label": "Siège Standard ou siège Premium : ce qui change",
       "variant": "editorial",
       "background": "paper-2"
@@ -11341,7 +11424,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 3,
+      "index": 5,
       "label": "Claude Cowork avant et après la fusion",
       "variant": "editorial",
       "background": "paper-2"
@@ -11351,7 +11434,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 7,
+      "index": 9,
       "label": "Claude Cowork prix : inclus dans les offres payantes",
       "variant": "editorial",
       "background": "paper-2"
@@ -11440,7 +11523,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 4,
+      "index": 6,
       "label": "Prix de chaque offre Claude, ligne par ligne",
       "background": "paper-2"
     },
@@ -11449,7 +11532,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 12,
+      "index": 14,
       "label": "Fonctionnalités, administration et données : la matrice par offre",
       "background": "paper-3"
     },
@@ -11577,7 +11660,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 7,
+      "index": 9,
       "label": "Quatre surfaces, quatre façons d'installer et de partager",
       "variant": "editorial",
       "background": "paper"
@@ -11587,7 +11670,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 10,
+      "index": 12,
       "label": "Six exemples concrets, avec ce qu'il faut leur donner",
       "variant": "editorial",
       "background": "paper"
@@ -12517,7 +12600,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 6,
+      "index": 8,
       "label": "Claude Cowork en six étapes, de janvier à septembre 2026",
       "background": "paper"
     },
@@ -13391,6 +13474,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 8,
+      "label": "Avant de réserver l'audit",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 8,
+      "label": "Ce que vous demandez avant de signer",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
       "file": "lp/site-web-intelligent.json",
       "slug": "site-web-intelligent",
       "route": "/lp/site-web-intelligent",
@@ -13718,7 +13819,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 12,
+      "index": 14,
       "label": "Questions fréquentes sur ChatGPT Business",
       "background": "paper"
     },
@@ -13772,7 +13873,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 15,
+      "index": 17,
       "label": "Questions fréquentes sur Claude Cowork",
       "background": "paper-2"
     },
@@ -13826,7 +13927,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 20,
+      "index": 22,
       "label": "Prix et offres de Claude : questions fréquentes",
       "background": "paper"
     },
@@ -13907,7 +14008,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 19,
+      "index": 21,
       "label": "Skills Claude : les questions des dirigeants",
       "background": "paper"
     },
@@ -14851,6 +14952,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 5,
+      "label": "Sept modules, à combiner selon votre chantier",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
       "file": "lp/systeme-acquisition.json",
       "slug": "systeme-acquisition",
       "route": "/lp/systeme-acquisition",
@@ -15119,7 +15229,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 10,
+      "index": 12,
       "label": "Trois fonctionnalités qui changent le travail d'une PME",
       "background": "paper-2"
     },
@@ -15155,7 +15265,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 11,
+      "index": 13,
       "label": "Écrire, sécuriser, diffuser",
       "background": "paper-2"
     },
@@ -15438,6 +15548,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/lp/hub",
       "index": 4,
       "label": "Vous hésitez entre plusieurs systèmes ? On vous oriente en 45 minutes.",
+      "background": "ink"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 10,
+      "label": "Quelle tâche votre équipe refait-elle chaque semaine ?",
+      "background": "ink"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 10,
+      "label": "Quel fichier fait tourner votre métier ?",
       "background": "ink"
     },
     {
@@ -15769,7 +15897,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 13,
+      "index": 15,
       "label": "Des sièges qui servent, et une liste écrite de ce qui n'y entre pas.",
       "background": "ink"
     },
@@ -15823,7 +15951,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 17,
+      "index": 19,
       "label": "Savoir quelles tâches confier à Claude, et avec quels réglages.",
       "background": "ink"
     },
@@ -15877,7 +16005,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 21,
+      "index": 23,
       "label": "Savoir quelle offre Claude prendre, et pour combien de sièges, avant la première facture.",
       "background": "ink"
     },
@@ -15958,7 +16086,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 20,
+      "index": 22,
       "label": "Vos procédures en skills qui tournent, pour toute l'équipe",
       "background": "ink"
     },
@@ -17485,6 +17613,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "background": "paper"
     },
     {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 0,
+      "label": "Implémentation IA en entreprise : de l'audit gratuit à un système qui tourne",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 0,
+      "label": "Logiciel métier sur mesure : votre process, pas celui d'un éditeur",
+      "background": "paper"
+    },
+    {
       "collection": "comparatifs",
       "file": "comparatifs/chatgpt-claude-gemini-perplexity-pme.json",
       "slug": "chatgpt-claude-gemini-perplexity-pme",
@@ -18711,6 +18857,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "background": "paper-3"
     }
   ],
+  "icon-trio": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 3,
+      "label": "Une IA qui travaille, pas une démo",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 3,
+      "label": "Un seul outil, celui de votre métier",
+      "background": "paper"
+    }
+  ],
   "key-metric-grid": [
     {
       "collection": "guides",
@@ -18767,7 +18933,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 2,
+      "index": 4,
       "label": "Quatre repères avant de changer quoi que ce soit",
       "variant": "accent",
       "background": "paper"
@@ -18807,7 +18973,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 3,
+      "index": 5,
       "label": "Offres entreprise : prix par siège et par mois",
       "variant": "accent",
       "background": "paper"
@@ -18886,7 +19052,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 3,
+      "index": 5,
       "label": "Ce que la documentation d'Anthropic fixe",
       "background": "paper-2"
     },
@@ -19164,7 +19330,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 11,
+      "index": 13,
       "label": "Les réglages d'administration de Cowork, vérifiés un par un",
       "background": "ink"
     },
@@ -19209,7 +19375,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 14,
+      "index": 16,
       "label": "Le guide d'achat Claude pour PME : plan, coût, configuration",
       "background": "ink"
     },
@@ -19317,7 +19483,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 12,
+      "index": 14,
       "label": "Recevez le pack de 8 skills Claude pour PME",
       "background": "ink"
     },
@@ -19514,6 +19680,44 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "label": "Études de cas du marché : service client",
       "variant": "digest",
       "background": "paper-3"
+    }
+  ],
+  "media-block": [
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-cowork.json",
+      "slug": "claude-cowork",
+      "route": "/ressources/guides/claude-cowork",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-fonctionnalites-pme.json",
+      "slug": "claude-fonctionnalites-pme",
+      "route": "/ressources/guides/claude-fonctionnalites-pme",
+      "index": 3,
+      "label": "#3",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-skills.json",
+      "slug": "claude-skills",
+      "route": "/ressources/guides/claude-skills",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
     }
   ],
   "method-stepline": [
@@ -19736,6 +19940,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   ],
   "method-timeline": [
     {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 7,
+      "label": "Quatre étapes, chacune décidée séparément",
+      "background": "paper"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 6,
+      "label": "De l'audit à la remise du code, étape par étape",
+      "background": "paper-2"
+    },
+    {
       "collection": "services",
       "file": "services/template-service-ref.json",
       "slug": "template-service-ref",
@@ -19778,7 +20000,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 16,
+      "index": 18,
       "label": "La fusion n'est pas finie. Soyez prévenu quand elle touche votre offre.",
       "background": "paper-3"
     },
@@ -19805,7 +20027,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 19,
+      "index": 21,
       "label": "Les offres Claude changent vite. Soyez prévenu quand ça vous concerne.",
       "background": "ink"
     },
@@ -19850,7 +20072,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 18,
+      "index": 20,
       "label": "Les changements de Claude qui comptent pour une PME, une fois par mois",
       "background": "ink"
     },
@@ -19880,6 +20102,46 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 19,
       "label": "OpenClaw change chaque semaine. Soyez prévenu de ce qui compte.",
       "background": "paper-3"
+    }
+  ],
+  "objection-handler": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 4,
+      "label": "Ce que vous nous demandez avant de vous engager",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 4,
+      "label": "Le sur-mesure, ça vous paraît long et cher ?",
+      "background": "paper-2"
+    }
+  ],
+  "pain-points": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 1,
+      "label": "Vous vous reconnaissez ?",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 1,
+      "label": "Vous vous reconnaissez ?",
+      "background": "paper-2"
     }
   ],
   "pain-severity-list": [
@@ -20047,6 +20309,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     }
   ],
   "pricing-cards": [
+    {
+      "collection": "lp",
+      "file": "lp/implementation-ia.json",
+      "slug": "implementation-ia",
+      "route": "/lp/implementation-ia",
+      "index": 6,
+      "label": "Un parcours, deux prix",
+      "background": "paper-2"
+    },
+    {
+      "collection": "lp",
+      "file": "lp/logiciel-metier.json",
+      "slug": "logiciel-metier",
+      "route": "/lp/logiciel-metier",
+      "index": 5,
+      "label": "Trois façons de commencer, un seul taux horaire",
+      "background": "paper"
+    },
     {
       "collection": "lp",
       "file": "lp/site-web-intelligent.json",
@@ -20868,7 +21148,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 10,
+      "index": 12,
       "label": "Ouvrir ChatGPT Business dans une PME, en six étapes",
       "background": "paper-3"
     },
@@ -20922,7 +21202,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 12,
+      "index": 14,
       "label": "Démarrer, ou passer la fusion, en quatre étapes",
       "background": "paper"
     },
@@ -20967,7 +21247,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 17,
+      "index": 19,
       "label": "Comment Waimia déploie Claude dans une PME",
       "background": "paper-3"
     },
@@ -21057,7 +21337,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 16,
+      "index": 18,
       "label": "De la procédure orale au plugin qui tourne",
       "background": "paper-2"
     },
@@ -22600,7 +22880,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 14,
+      "index": 16,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
@@ -22663,7 +22943,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-fonctionnalites-pme.json",
       "slug": "claude-fonctionnalites-pme",
       "route": "/ressources/guides/claude-fonctionnalites-pme",
-      "index": 18,
+      "index": 20,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -22735,7 +23015,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 17,
+      "index": 19,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
@@ -23685,7 +23965,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 9,
+      "index": 11,
       "label": "Quelles tâches confier à Claude en PME, et lesquelles garder",
       "background": "paper-2"
     },
