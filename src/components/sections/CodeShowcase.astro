@@ -101,6 +101,8 @@ const intro = isFr ? data.intro_fr : data.intro_en;
     color: var(--accent-text);
   }
   .code-showcase__frame[data-tone='ink'] .code-showcase__file { color: rgba(var(--paper-rgb), 0.6); }
+  /* Cadre sombre dans une section claire : --accent-text n'y est pas remappé (3,14:1) ; accent pour fond sombre (AA). */
+  .code-showcase__frame[data-tone='ink'] .code-showcase__lang { color: var(--accent-sur-sombre); }
 
   .code-showcase__code { padding: var(--space-5) var(--space-4); overflow-x: auto; }
   .code-showcase__code pre { margin: 0; }

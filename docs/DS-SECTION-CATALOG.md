@@ -2922,9 +2922,14 @@
 | `caption_en` | string | non |  |  |
 | `caption_fr` | string | non |  |  |
 | `display` | enum | non |  | full | inset |
+| `duration` | string | non |  |  |
 | `height` | number | non |  |  |
 | `media_kind` | enum | oui |  | image | svg | video | embed |
+| `poster` | string | non |  |  |
 | `src` | string | oui |  |  |
+| `upload_date` | string | non |  |  |
+| `video_title_en` | string | non |  |  |
+| `video_title_fr` | string | non |  |  |
 | `width` | number | non |  |  |
 
 **Tokens** : `--hairline` `--ink` `--paper` `--paper-2` `--paper-3` `--section-base` `--space-4` `--wrap-prose`
@@ -6005,13 +6010,13 @@
 | `show_line_numbers` | boolean | non | true |  |
 | `tone` | enum | non | ink | ink | paper |
 
-**Tokens** : `--accent-text` `--font-display` `--font-mono` `--font-sans` `--hairline` `--hairline-strong` `--ink` `--ink-rgb` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-rgb` `--radius-card` `--radius-pill` `--section-base` `--space-3` `--space-4` `--space-5` `--space-7` `--space-9` `--text-small` `--tracking-mono`
+**Tokens** : `--accent-sur-sombre` `--accent-text` `--font-display` `--font-mono` `--font-sans` `--hairline` `--hairline-strong` `--ink` `--ink-rgb` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-rgb` `--radius-card` `--radius-pill` `--section-base` `--space-3` `--space-4` `--space-5` `--space-7` `--space-9` `--text-small` `--tracking-mono`
 
 **Classes scoped** : .acc .code-showcase .code-showcase__bar .code-showcase__cmt .code-showcase__code .code-showcase__dots .code-showcase__file .code-showcase__frame .code-showcase__grid .code-showcase__h2 .code-showcase__lang .code-showcase__line .code-showcase__ln .code-showcase__text
 
 **Dette hardcode** : 4 valeur(s) — 10px, 1px, 44px, 880px
 
-**Agent** : Layout : `background`, `tone` (schema, 0 CSS). Espacement : --space-3 --space-4 --space-5. Couleur : --accent-text --ink --ink-rgb. Typographie : --font-display --font-mono. Dette : 4 litteral(s) hardcode(s) (10px, 1px, 44px).
+**Agent** : Layout : `background`, `tone` (schema, 0 CSS). Espacement : --space-3 --space-4 --space-5. Couleur : --accent-sur-sombre --accent-text --ink. Typographie : --font-display --font-mono. Dette : 4 litteral(s) hardcode(s) (10px, 1px, 44px).
 
 ---
 
