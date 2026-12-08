@@ -1,0 +1,4 @@
+{
+  "$comment": "Exceptions à la règle P4 de src/integrations/sitemap-hygiene.mjs. Une actualité (billet blog type actualite) publiée il y a plus de 90 jours et sans aucune impression GSC sort du sitemap. Un chemin listé dans `paths` y reste quoi qu'il arrive (ex. actualité de référence que l'on veut voir réindexée). Format : chemins absolus sans barre finale, par exemple /blog/mon-actualite. Sans entrée, la règle s'applique à toutes les actualités.",
+  "paths": []
+}

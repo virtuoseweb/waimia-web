@@ -1,0 +1,537 @@
+{
+  "title_fr": "Formation agents IA · Waimia",
+  "seoTitle_fr": "Formation agents IA : cadrer, outiller, superviser",
+  "title_en": "AI agents training · Waimia",
+  "seoTitle_en": "AI agents training: scope, equip, supervise",
+  "description_fr": "Formation agents IA en intra : cadrer un agent, l'outiller (MCP, n8n, Agent SDK), le sécuriser, le superviser. Sur vos cas, via Akigora (Qualiopi).",
+  "description_en": "In-company AI agents training: scope an agent, equip it (MCP, n8n, Agent SDK), secure it, supervise it. On your cases, via Akigora (Qualiopi).",
+  "slug": "agents-ia",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "tags": [
+    "formation-agents-ia",
+    "formation-agent-ia",
+    "mcp",
+    "formation-intra-entreprise"
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Formation agents IA en entreprise"
+  },
+  "faq_fr": [
+    {
+      "q": "Qu'est-ce qu'un agent IA, et en quoi la formation diffère-t-elle d'une formation ChatGPT ou Claude ?",
+      "a": "Un agent reçoit une tâche, choisit lui-même ses étapes et appelle des outils pour la mener à bout. Une formation d'assistant apprend à bien demander ; celle-ci apprend à cadrer ce que l'agent a le droit de faire seul, à lui donner des outils, à le sécuriser et à le suivre."
+    },
+    {
+      "q": "Faut-il savoir coder pour suivre la formation agents IA ?",
+      "a": "Pas pour le parcours n8n, qui demande d'être à l'aise avec la logique d'un workflow. Le parcours code suppose Python ou TypeScript et un terminal. Le cadrage, la sécurité et la supervision sont communs aux deux."
+    },
+    {
+      "q": "Faut-il utiliser Claude pour suivre cette formation ?",
+      "a": "Non. Le parcours n8n branche le modèle de votre choix ; le parcours code s'appuie sur le Claude Agent SDK, d'Anthropic. Les principes de cadrage et de supervision valent pour les deux, et pour un autre fournisseur. Le choix se fait au cadrage."
+    },
+    {
+      "q": "Repart-on avec un agent en production ?",
+      "a": "Non, et c'est voulu. On repart avec un prototype sur un cas de l'entreprise, son cadrage écrit, un jeu de cas de test et la liste de ce qui manque avant la production. Mise en production, tests de charge et supervision relèvent d'une mission d'agents IA, pas d'une séance de formation."
+    },
+    {
+      "q": "Qu'est-ce que MCP, et pourquoi le traiter en formation ?",
+      "a": "MCP (Model Context Protocol) est un standard ouvert pour relier une application d'IA à des sources de données, des outils et des workflows. Il évite de réécrire un branchement pour chaque outil : on le voit en séance en reliant l'agent à l'un de vos outils."
+    },
+    {
+      "q": "Durée et prix de la formation agents IA ?",
+      "a": "Au choix, {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT ; le format se décide au cadrage selon le parcours et le cas à construire. {{prix.formation.note}}. Pas de session catalogue : un programme par entreprise."
+    },
+    {
+      "q": "La formation agents IA est-elle finançable ?",
+      "a": "Oui, selon votre OPCO : la formation est portée par Akigora, certifié Qualiopi. Nous regardons la prise en charge avec vous et Akigora au cadrage, avant tout engagement de votre part."
+    },
+    {
+      "q": "Quelle différence avec le niveau 3 de la formation Claude ?",
+      "a": "Le niveau 3 forme des développeurs à l'API et à Claude Code. La formation agents IA part de l'agent : son cadrage, ses outils, sa sécurité, son suivi, avec un parcours sans code. Une équipe technique peut enchaîner les deux."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What is an AI agent, and how does this training differ from a ChatGPT or Claude course?",
+      "a": "An agent receives a task, chooses its own steps and calls tools to carry it out. An assistant course teaches how to ask well; this one teaches how to scope what the agent may do alone, give it tools, secure it and follow it."
+    },
+    {
+      "q": "Do you need to code to follow the AI agents training?",
+      "a": "Not for the n8n path, which needs comfort with workflow logic. The code path assumes Python or TypeScript and a terminal. Scoping, security and supervision are common to both."
+    },
+    {
+      "q": "Do you have to use Claude for this training?",
+      "a": "No. The n8n path connects the model of your choice; the code path relies on Anthropic's Claude Agent SDK. The scoping and supervision principles hold for both, and for another vendor. The choice is made during scoping."
+    },
+    {
+      "q": "Do we leave with an agent in production?",
+      "a": "No, and that is deliberate. You leave with a prototype on one of your cases, its written scope, a set of test cases and the list of what is missing before production. Production rollout, load tests and supervision belong to an AI agents engagement, not a training session."
+    },
+    {
+      "q": "What is MCP, and why cover it in training?",
+      "a": "MCP (Model Context Protocol) is an open standard for connecting an AI application to data sources, tools and workflows. It avoids rewriting a connection for every tool: we see it in session by connecting the agent to one of your tools."
+    },
+    {
+      "q": "Duration and price of the AI agents training?",
+      "a": "Either {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT; the format is decided during scoping based on the path and the case to build. {{prix.formation.note.en}}. No catalogue session: one programme per company."
+    },
+    {
+      "q": "Can the AI agents training be funded?",
+      "a": "Yes, depending on your OPCO: the training is delivered via Akigora, Qualiopi-certified. We look at the funding with you and Akigora during scoping, before any commitment on your side."
+    },
+    {
+      "q": "How does it differ from level 3 of the Claude training?",
+      "a": "Level 3 trains developers on the API and Claude Code. The AI agents training starts from the agent: its scope, tools, security and monitoring, with a no-code path. A technical team can chain the two."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/brain-circuit-castelet-paper.webp",
+        "alt_fr": "Illustration : un castelet où une marionnette gesticule devant deux spectateurs ; à côté, une personne mesure une caisse à la règle",
+        "alt_en": "Illustration: a puppet booth where a puppet waves at two spectators; nearby, a person measures a crate with a ruler",
+        "side": "right"
+      },
+      "kicker_fr": "§ Formation",
+      "kicker_en": "§ Training",
+      "h1_fr": "Formation agents IA",
+      "h1_en": "AI agents training",
+      "lede_fr": "Un agent qui agit sans cadre fait des dégâts à la vitesse d'une machine. La formation agents IA apprend à vos équipes à décider ce qu'un agent a le droit de faire seul, à l'outiller, à le sécuriser et à le suivre. On construit un prototype sur l'un de vos cas, via Akigora, organisme certifié Qualiopi.",
+      "lede_en": "An agent that acts without a frame does damage at machine speed. The AI agents training teaches your teams to decide what an agent may do alone, equip it, secure it and follow it. We build a prototype on one of your cases, via Akigora, a Qualiopi-certified training organisation.",
+      "badges": [
+        {
+          "label_fr": "Intra-entreprise",
+          "label_en": "In-company"
+        },
+        {
+          "label_fr": "À distance ou sur site",
+          "label_en": "Remote or on site"
+        },
+        {
+          "label_fr": "Sur vos cas réels",
+          "label_en": "On your real cases"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Demander le programme et un devis",
+        "label_en": "Request the programme and a quote",
+        "href": "/contact?offer=formation-agents-ia&intent=formation",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir les deux parcours",
+        "label_en": "See the two paths",
+        "href": "#parcours",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "À qui s'adresse la formation agents IA ?",
+      "question_en": "Who is the AI agents training for?",
+      "term_fr": "Public",
+      "term_en": "Audience",
+      "answer_fr": "Aux responsables des opérations, chefs de projet digitaux, développeurs et responsables des systèmes d'information qui veulent confier des tâches entières à un agent sans perdre la main. Sans savoir coder, on suit le parcours n8n. Pour construire l'agent en Python ou en TypeScript, on suit le parcours code. Pour savoir si un agent est la bonne réponse, aucun prérequis : c'est le premier module.",
+      "answer_en": "Operations managers, digital project leads, developers and IT leads who want to hand whole tasks to an agent without losing control. Without coding, follow the n8n path. To build the agent in Python or TypeScript, follow the code path. To find out whether an agent is the right answer, no prerequisite: it is the first module."
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "anchor": "parcours",
+      "kicker_fr": "§ Deux parcours",
+      "kicker_en": "§ Two paths",
+      "heading_fr": "Sans code ou avec code : ce que chaque parcours couvre",
+      "heading_en": "No code or code: what each path covers",
+      "caption_fr": "Un parcours par session de {{prix.formation.f1.heures}} heures ; les deux, ou un parcours jusqu'au prototype testé, en {{prix.formation.f2.heures}} heures. Recommandation de Waimia, ajustée au cadrage.",
+      "caption_en": "One path per {{prix.formation.f1.heures}}-hour session; both, or one path through to a tested prototype, in {{prix.formation.f2.heures}} hours. Waimia's recommendation, adjusted at scoping.",
+      "columns_fr": [
+        "Ce qui change",
+        "Parcours n8n (sans code)",
+        "Parcours code (Claude Agent SDK)"
+      ],
+      "columns_en": [
+        "What changes",
+        "n8n path (no code)",
+        "Code path (Claude Agent SDK)"
+      ],
+      "rows_fr": [
+        [
+          "Outil",
+          "Le nœud AI Agent de n8n : un modèle de chat et au moins un outil, l'agent choisit lesquels appeler",
+          "Une bibliothèque Python ou TypeScript qui fournit la boucle d'agent, des outils intégrés, des permissions, des sessions et des hooks"
+        ],
+        [
+          "Pour qui",
+          "Profils à l'aise avec la logique d'un workflow : opérations, chefs de projet, administrateurs d'outils",
+          "Développeurs et profils techniques qui intègrent l'agent à leur propre application"
+        ],
+        [
+          "Vous repartez avec",
+          "Un workflow d'agent sur un cas réel, son cadrage écrit, ses cas de test et la liste de ce qui manque avant la production",
+          "Un prototype d'agent codé sur un cas réel, son cadrage écrit, ses cas de test et la liste de ce qui manque avant la production"
+        ],
+        [
+          "Quand le choisir",
+          "Quand vos outils sont déjà reliés par n8n, ou que l'équipe veut un agent qu'elle sait relire",
+          "Quand l'agent doit vivre dans votre produit ou que vous voulez maîtriser sa boucle"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Tool",
+          "n8n's AI Agent node: a chat model and at least one tool, the agent decides which to call",
+          "A Python or TypeScript library that provides the agent loop, built-in tools, permissions, sessions and hooks"
+        ],
+        [
+          "For whom",
+          "People comfortable with workflow logic: operations, project leads, tool administrators",
+          "Developers and technical profiles who embed the agent in their own application"
+        ],
+        [
+          "You leave with",
+          "An agent workflow on a real case, its written scope, its test cases and the list of what is missing before production",
+          "A coded agent prototype on a real case, its written scope, its test cases and the list of what is missing before production"
+        ],
+        [
+          "When to pick it",
+          "When your tools are already linked through n8n, or the team wants an agent it can read",
+          "When the agent must live inside your product or you want control of its loop"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper-2",
+      "kicker_fr": "§ Objectifs",
+      "kicker_en": "§ Objectives",
+      "heading_fr": "À l'issue, vos équipes savent",
+      "heading_en": "By the end, your teams can",
+      "items": [
+        {
+          "label_fr": "Dire si une tâche relève d'un workflow, d'un assistant ou d'un agent, et pourquoi.",
+          "label_en": "Say whether a task calls for a workflow, an assistant or an agent, and why."
+        },
+        {
+          "label_fr": "Écrire le cadrage d'un agent : périmètre, outils accessibles, actions soumises à une validation humaine.",
+          "label_en": "Write an agent's scope: perimeter, accessible tools, actions subject to human approval."
+        },
+        {
+          "label_fr": "Relier l'agent à un outil de l'entreprise, par un serveur MCP ou un outil de workflow.",
+          "label_en": "Connect the agent to a company tool, through an MCP server or a workflow tool."
+        },
+        {
+          "label_fr": "Limiter ses droits au strict nécessaire et repérer une consigne cachée dans un contenu qu'il lit.",
+          "label_en": "Limit its rights to what is strictly needed and spot an instruction hidden in content it reads."
+        },
+        {
+          "label_fr": "Bâtir un jeu de cas de test et mesurer l'agent avant et après chaque changement.",
+          "label_en": "Build a set of test cases and measure the agent before and after each change."
+        },
+        {
+          "label_fr": "Lister ce qui manque à un prototype avant de le mettre en production.",
+          "label_en": "List what a prototype still lacks before going to production."
+        }
+      ]
+    },
+    {
+      "type": "editorial-timeline",
+      "background": "paper-3",
+      "orientation": "vertical",
+      "numbered": true,
+      "eyebrow_fr": "§ Programme",
+      "eyebrow_en": "§ Programme",
+      "title_fr": "Le programme, module par module",
+      "title_en": "The programme, module by module",
+      "events": [
+        {
+          "num": "01",
+          "title_fr": "Agent, workflow ou assistant",
+          "title_en": "Agent, workflow or assistant",
+          "body_fr": "Un agent reçoit une tâche et décide lui-même de ses étapes et des outils à appeler. Un workflow suit des étapes fixes. On classe vos cas : beaucoup restent des workflows, et c'est une bonne nouvelle, parce qu'un workflow se teste plus facilement.",
+          "body_en": "An agent receives a task and decides its own steps and which tools to call. A workflow follows fixed steps. We sort your cases: many stay workflows, which is good news, because a workflow is easier to test."
+        },
+        {
+          "num": "02",
+          "title_fr": "Cadrer l'agent",
+          "title_en": "Scope the agent",
+          "body_fr": "Périmètre, outils accessibles, actions qui demandent une validation humaine, critère de réussite. Le cadrage s'écrit avant la première ligne de code ou le premier nœud, sur une page.",
+          "body_en": "Perimeter, accessible tools, actions that need human approval, success criterion. The scope is written before the first line of code or the first node, on one page."
+        },
+        {
+          "num": "03",
+          "title_fr": "Outiller l'agent",
+          "title_en": "Equip the agent",
+          "body_fr": "Selon la documentation du protocole, MCP est un standard ouvert pour relier une application d'IA à des données, des outils et des workflows. On relie l'agent à l'un de vos outils et l'on regarde ce que le serveur expose, donc ce que l'agent peut faire.",
+          "body_en": "According to the protocol's documentation, MCP is an open standard for connecting an AI application to data, tools and workflows. We connect the agent to one of your tools and look at what the server exposes, hence what the agent can do."
+        },
+        {
+          "num": "04",
+          "title_fr": "Construire le prototype",
+          "title_en": "Build the prototype",
+          "body_fr": "Parcours n8n : le nœud AI Agent, avec un modèle de chat et les outils choisis. Parcours code : le Claude Agent SDK, en Python ou en TypeScript, avec sa boucle d'agent, ses permissions et ses hooks. Chacun construit sur un cas de l'entreprise.",
+          "body_en": "n8n path: the AI Agent node, with a chat model and the chosen tools. Code path: the Claude Agent SDK, in Python or TypeScript, with its agent loop, permissions and hooks. Everyone builds on a company case."
+        },
+        {
+          "num": "05",
+          "title_fr": "Sécuriser l'agent",
+          "title_en": "Secure the agent",
+          "body_fr": "Droits minimaux, clés d'accès, et l'injection de prompt : un e-mail, une page web ou un document lu par l'agent peut contenir des instructions. L'OWASP classe ce risque en premier de sa liste pour les applications à modèle de langage. On fait attaquer le prototype par un document piégé.",
+          "body_en": "Minimal rights, access keys, and prompt injection: an email, web page or document the agent reads can carry instructions. OWASP ranks this risk first on its list for LLM applications. We attack the prototype with a booby-trapped document."
+        },
+        {
+          "num": "06",
+          "title_fr": "Superviser et mesurer",
+          "title_en": "Supervise and measure",
+          "body_fr": "Journal des actions, jeu de cas réels, critères écrits, coût d'exécution, et qui répond quand l'agent se trompe. On mesure avant et après chaque changement de consigne ou de modèle.",
+          "body_en": "Action log, set of real cases, written criteria, run cost, and who answers when the agent gets it wrong. We measure before and after each prompt or model change."
+        },
+        {
+          "num": "07",
+          "title_fr": "Atelier",
+          "title_en": "Workshop",
+          "body_fr": "Repartir avec un prototype qui sert. Chaque participant ou binôme construit sur un cas réel, le formateur disponible : on construit, on attaque, on corrige. Chacun part avec le cadrage, les cas de test et la liste de ce qui reste avant la production.",
+          "body_en": "Leave with a prototype that serves. Each participant or pair builds on a real case with the trainer on hand: build, attack, fix. Everyone leaves with the scope, the test cases and the list of what remains before production."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Une session de formation agents IA, du cadrage à l'atelier</h2>\n<p>Le cadrage fixe quatre choses : le cas à construire, le parcours (n8n ou code), le modèle utilisé et les accès que l'agent aura. Pour financer la formation, le circuit OPCO est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>. Les comptes, les clés et les droits sur vos outils se règlent avant la séance.</p>\n<p>Pour poser le vocabulaire avant de vous inscrire, lisez <a href=\"/ressources/guides/agent-ia-definition\">ce qu'est un agent IA</a> et <a href=\"/ressources/guides/rpa-ou-agent-ia\">le choix entre automatisation classique et agent</a>. Pour la conformité d'un agent qui parle à vos clients ou touche des données personnelles, voyez la <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">checklist RGPD des agents IA</a>.</p>",
+      "html_en": "<h2>An AI agents training session, from scoping to workshop</h2>\n<p>Scoping sets four things: the case to build, the path (n8n or code), the model used and the access the agent will have. To fund the training, the OPCO route is described in our guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training through an OPCO</a>. Accounts, keys and rights on your tools are sorted out before the session.</p>\n<p>To set the vocabulary before you enrol, read <a href=\"/ressources/guides/agent-ia-definition\">what an AI agent is</a> and <a href=\"/ressources/guides/rpa-ou-agent-ia\">the choice between classic automation and an agent</a>. For compliance of an agent that talks to your customers or touches personal data, see the <a href=\"/ressources/guides/rgpd-agents-ia-checklist\">GDPR checklist for AI agents</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Former ou confier : où passe la ligne</h2>\n<p>Si vous avez besoin d'un agent en production le mois prochain, ne passez pas par une formation : confiez-le à notre équipe d'<a href=\"/services/agents-ia\">agents IA</a>, puis formez les personnes qui le superviseront. La formation prend son sens quand la compétence doit rester chez vous. Pour l'assistant que vos équipes utilisent au quotidien, la <a href=\"/formations/claude\">formation Claude</a> et la <a href=\"/formations/chatgpt\">formation ChatGPT</a> viennent avant celle-ci, et la <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a> pose le cadre pour toute l'entreprise.</p>\n<p>Je ne promets pas que vos équipes sortent avec un agent fiable : on sort avec un cadrage, un prototype et la méthode pour savoir s'il tient. Le reste, c'est du suivi dans la durée.</p>",
+      "html_en": "<h2>Train or hand over: where the line sits</h2>\n<p>If you need an agent in production next month, do not go through a training: hand it to our <a href=\"/services/agents-ia\">AI agents</a> team, then train the people who will supervise it. Training makes sense when the skill must stay with you. For the assistant your teams use daily, the <a href=\"/formations/claude\">Claude training</a> and the <a href=\"/formations/chatgpt\">ChatGPT training</a> come before this one, and the <a href=\"/formations/ia-entreprise\">in-company AI training</a> sets the frame for the whole company.</p>\n<p>I do not promise that your teams leave with a reliable agent: you leave with a scope, a prototype and the method to know whether it holds. The rest is follow-up over time.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "anchor": "tarif",
+      "kicker_fr": "§ Fiche pratique",
+      "kicker_en": "§ Practical sheet",
+      "heading_fr": "Prérequis, format, durée et tarif",
+      "heading_en": "Prerequisites, format, duration and price",
+      "columns_fr": [
+        "Rubrique",
+        "Détail"
+      ],
+      "columns_en": [
+        "Item",
+        "Detail"
+      ],
+      "rows_fr": [
+        [
+          "Prérequis",
+          "Parcours n8n : être à l'aise avec la logique « si, alors » et une instance n8n accessible (on vous aide à la mettre en place au cadrage). Parcours code : Python ou TypeScript, un terminal et un accès à l'API du modèle retenu."
+        ],
+        [
+          "Format",
+          "Séances en intra-entreprise, à distance ou dans vos locaux, sur vos outils et un cas de votre entreprise. Les exercices avec des données sensibles sont écartés : on travaille sur des documents anonymisés."
+        ],
+        [
+          "Durée",
+          "{{prix.formation.f1.heures}} heures pour un parcours ; {{prix.formation.f2.heures}} heures pour les deux, ou pour un parcours jusqu'au prototype testé. Le cadrage tranche."
+        ],
+        [
+          "Tarif",
+          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}."
+        ],
+        [
+          "Formateur",
+          "Simon Beros, fondateur de Waimia. Il construit et met en production des agents IA pour des PME : la formation part de cette pratique."
+        ],
+        [
+          "Organisme",
+          "Akigora, organisme certifié Qualiopi"
+        ],
+        [
+          "Financement",
+          "Selon votre OPCO. On vérifie la prise en charge avec vous au cadrage."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Prerequisites",
+          "n8n path: comfort with \"if, then\" logic and an accessible n8n instance (we help you set one up during scoping). Code path: Python or TypeScript, a terminal and API access to the chosen model."
+        ],
+        [
+          "Format",
+          "In-company sessions, remote or at your premises, on your tools and one of your company's cases. Exercises with sensitive data are ruled out: we work on anonymised documents."
+        ],
+        [
+          "Duration",
+          "{{prix.formation.f1.heures}} hours for one path; {{prix.formation.f2.heures}} hours for both, or for one path through to a tested prototype. Scoping settles it."
+        ],
+        [
+          "Price",
+          "{{prix.formation.f1.heures}}-hour session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}}-hour session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}}."
+        ],
+        [
+          "Trainer",
+          "Simon Beros, founder of Waimia. He builds and runs AI agents in production for SMBs: the training starts from that practice."
+        ],
+        [
+          "Provider",
+          "Akigora, Qualiopi-certified training organisation"
+        ],
+        [
+          "Funding",
+          "Depending on your OPCO. We check the funding with you during scoping."
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-callout",
+      "background": "paper",
+      "variant": "note",
+      "body_fr": "Je déconseille de commencer par un agent. Si la tâche tient dans un workflow aux étapes connues, faites le workflow : il coûte moins cher à tester et ne surprend personne. Le premier module sert à le trancher cas par cas.",
+      "body_en": "I advise against starting with an agent. If the task fits a workflow with known steps, build the workflow: it is cheaper to test and surprises nobody. The first module settles it case by case."
+    },
+    {
+      "type": "cta-final",
+      "background": "ink",
+      "h2_fr": "Quel cas confier à un agent ?",
+      "h2_en": "Which case should go to an agent?",
+      "body_fr": "Le diagnostic de maturité IA tient en dix questions : un niveau de 1 à 5 et le point à traiter en premier, sans e-mail. Il aide à voir ce qu'il faut régler avant de confier une tâche à un agent.",
+      "body_en": "The AI maturity diagnostic takes ten questions: a level from 1 to 5 and the first point to address, no email required. It helps see what to settle before handing a task to an agent.",
+      "cta_primary": {
+        "label_fr": "Faire le diagnostic",
+        "label_en": "Take the diagnostic",
+        "href": "/ressources/diagnostics/maturite-ia",
+        "variant": "primary"
+      }
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Agents IA",
+          "title_en": "AI agents",
+          "lead_fr": "Confier la conception et la mise en production d'un agent à Waimia.",
+          "lead_en": "Hand the design and rollout of an agent over to Waimia.",
+          "href": "/services/agents-ia"
+        },
+        {
+          "kicker_fr": "Formation",
+          "kicker_en": "Training",
+          "title_fr": "Formation n8n",
+          "title_en": "n8n training",
+          "lead_fr": "Construire et maintenir des workflows, profils techniques.",
+          "lead_en": "Build and maintain workflows, technical profiles.",
+          "href": "/formations/n8n"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "MCP et Claude",
+          "title_en": "MCP and Claude",
+          "lead_fr": "Le protocole MCP expliqué aux dirigeants : trois risques, huit questions avant de brancher.",
+          "lead_en": "MCP explained to executives: three risks, eight questions before connecting.",
+          "href": "/ressources/guides/mcp-claude"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes",
+      "h2_en": "Frequently asked questions",
+      "items": [
+        {
+          "q_fr": "Qu'est-ce qu'un agent IA, et en quoi la formation diffère-t-elle d'une formation ChatGPT ou Claude ?",
+          "q_en": "What is an AI agent, and how does this training differ from a ChatGPT or Claude course?",
+          "a_fr": "Un agent reçoit une tâche, choisit lui-même ses étapes et appelle des outils pour la mener à bout. Une formation d'assistant apprend à bien demander ; celle-ci apprend à cadrer ce que l'agent a le droit de faire seul, à lui donner des outils, à le sécuriser et à le suivre.",
+          "a_en": "An agent receives a task, chooses its own steps and calls tools to carry it out. An assistant course teaches how to ask well; this one teaches how to scope what the agent may do alone, give it tools, secure it and follow it."
+        },
+        {
+          "q_fr": "Faut-il savoir coder pour suivre la formation agents IA ?",
+          "q_en": "Do you need to code to follow the AI agents training?",
+          "a_fr": "Pas pour le parcours n8n, qui demande d'être à l'aise avec la logique d'un workflow. Le parcours code suppose Python ou TypeScript et un terminal. Le cadrage, la sécurité et la supervision sont communs aux deux.",
+          "a_en": "Not for the n8n path, which needs comfort with workflow logic. The code path assumes Python or TypeScript and a terminal. Scoping, security and supervision are common to both."
+        },
+        {
+          "q_fr": "Faut-il utiliser Claude pour suivre cette formation ?",
+          "q_en": "Do you have to use Claude for this training?",
+          "a_fr": "Non. Le parcours n8n branche le modèle de votre choix ; le parcours code s'appuie sur le Claude Agent SDK, d'Anthropic. Les principes de cadrage et de supervision valent pour les deux, et pour un autre fournisseur. Le choix se fait au cadrage.",
+          "a_en": "No. The n8n path connects the model of your choice; the code path relies on Anthropic's Claude Agent SDK. The scoping and supervision principles hold for both, and for another vendor. The choice is made during scoping."
+        },
+        {
+          "q_fr": "Repart-on avec un agent en production ?",
+          "q_en": "Do we leave with an agent in production?",
+          "a_fr": "Non, et c'est voulu. On repart avec un prototype sur un cas de l'entreprise, son cadrage écrit, un jeu de cas de test et la liste de ce qui manque avant la production. Mise en production, tests de charge et supervision relèvent d'une mission d'agents IA, pas d'une séance de formation.",
+          "a_en": "No, and that is deliberate. You leave with a prototype on one of your cases, its written scope, a set of test cases and the list of what is missing before production. Production rollout, load tests and supervision belong to an AI agents engagement, not a training session."
+        },
+        {
+          "q_fr": "Qu'est-ce que MCP, et pourquoi le traiter en formation ?",
+          "q_en": "What is MCP, and why cover it in training?",
+          "a_fr": "MCP (Model Context Protocol) est un standard ouvert pour relier une application d'IA à des sources de données, des outils et des workflows. Il évite de réécrire un branchement pour chaque outil : on le voit en séance en reliant l'agent à l'un de vos outils.",
+          "a_en": "MCP (Model Context Protocol) is an open standard for connecting an AI application to data sources, tools and workflows. It avoids rewriting a connection for every tool: we see it in session by connecting the agent to one of your tools."
+        },
+        {
+          "q_fr": "Durée et prix de la formation agents IA ?",
+          "q_en": "Duration and price of the AI agents training?",
+          "a_fr": "Au choix, {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT ; le format se décide au cadrage selon le parcours et le cas à construire. {{prix.formation.note}}. Pas de session catalogue : un programme par entreprise.",
+          "a_en": "Either {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT; the format is decided during scoping based on the path and the case to build. {{prix.formation.note.en}}. No catalogue session: one programme per company."
+        },
+        {
+          "q_fr": "La formation agents IA est-elle finançable ?",
+          "q_en": "Can the AI agents training be funded?",
+          "a_fr": "Oui, selon votre OPCO : la formation est portée par Akigora, certifié Qualiopi. Nous regardons la prise en charge avec vous et Akigora au cadrage, avant tout engagement de votre part.",
+          "a_en": "Yes, depending on your OPCO: the training is delivered via Akigora, Qualiopi-certified. We look at the funding with you and Akigora during scoping, before any commitment on your side."
+        },
+        {
+          "q_fr": "Quelle différence avec le niveau 3 de la formation Claude ?",
+          "q_en": "How does it differ from level 3 of the Claude training?",
+          "a_fr": "Le niveau 3 forme des développeurs à l'API et à Claude Code. La formation agents IA part de l'agent : son cadrage, ses outils, sa sécurité, son suivi, avec un parcours sans code. Une équipe technique peut enchaîner les deux.",
+          "a_en": "Level 3 trains developers on the API and Claude Code. The AI agents training starts from the agent: its scope, tools, security and monitoring, with a no-code path. A technical team can chain the two."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Sources</h2><ul><li><a href=\"https://modelcontextprotocol.io/docs/getting-started/intro\" rel=\"noopener noreferrer\" target=\"_blank\">Model Context Protocol, documentation : présentation de MCP</a></li><li><a href=\"https://code.claude.com/docs/en/agent-sdk/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, documentation : vue d'ensemble du Claude Agent SDK</a></li><li><a href=\"https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/\" rel=\"noopener noreferrer\" target=\"_blank\">n8n, documentation : nœud AI Agent</a></li><li><a href=\"https://genai.owasp.org/llmrisk/llm01-prompt-injection/\" rel=\"noopener noreferrer\" target=\"_blank\">OWASP Gen AI Security Project : LLM01:2025 Prompt Injection</a></li></ul>",
+      "html_en": "<h2>Sources</h2><ul><li><a href=\"https://modelcontextprotocol.io/docs/getting-started/intro\" rel=\"noopener noreferrer\" target=\"_blank\">Model Context Protocol, documentation: introduction to MCP</a></li><li><a href=\"https://code.claude.com/docs/en/agent-sdk/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic, documentation: Claude Agent SDK overview</a></li><li><a href=\"https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/\" rel=\"noopener noreferrer\" target=\"_blank\">n8n, documentation: AI Agent node</a></li><li><a href=\"https://genai.owasp.org/llmrisk/llm01-prompt-injection/\" rel=\"noopener noreferrer\" target=\"_blank\">OWASP Gen AI Security Project: LLM01:2025 Prompt Injection</a></li></ul>"
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Formation",
+      "kicker_en": "§ Training",
+      "h2_fr": "Votre cas d'agent est le programme.",
+      "h2_en": "Your agent case is the programme.",
+      "subtitle_fr": "Un audit gratuit de 45 minutes cadre le cas, le parcours (n8n ou code) et les accès de l'agent ; nous vous disons ensuite si former est la bonne réponse, ou s'il vaut mieux confier la construction.",
+      "subtitle_en": "A free 45-minute audit frames the case, the path (n8n or code) and the agent's access; we then tell you whether training is the right answer, or whether you should hand the build over.",
+      "buttons": [
+        {
+          "label_fr": "Demander le programme et un devis",
+          "label_en": "Request the programme and a quote",
+          "href": "/contact?offer=formation-agents-ia&intent=formation",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

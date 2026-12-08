@@ -21,8 +21,9 @@
  *  10. offres        : toute offre chiffrée porte priceCurrency ; une offre sans prix n'est
  *                      admise que dans un catalogue (itemOffered) ;
  *  11. articles      : auteur Person relié (url + profil), dates, image, éditeur par @id ;
- *  12. interdits     : aucun Review, AggregateRating, Product, NewsArticle ni VideoObject
- *                      (pas d'avis vérifiable, pas de produit, pas d'actualité, pas de vidéo),
+ *  12. interdits     : aucun Review, AggregateRating, Product ni NewsArticle
+ *                      (pas d'avis vérifiable, pas de produit, pas d'actualité) ; un VideoObject
+ *                      seulement si la page rend la vidéo (<video src> = contentUrl, fichiers dans le build),
  *                      aucun SearchAction (pas de recherche interne).
  *
  * Usage : node scripts/check-jsonld.mjs [--report] [--json]
@@ -64,6 +65,8 @@ const REQUIRED = {
   ScholarlyArticle: ['name'],
   BreadcrumbList: ['itemListElement'],
   FAQPage: ['mainEntity'],
+  // Vidéo : champs requis par Google (name, thumbnailUrl, uploadDate) + description et contentUrl.
+  VideoObject: ['name', 'description', 'thumbnailUrl', 'uploadDate', 'contentUrl'],
   Person: ['name'],
   ProfilePage: ['mainEntity'],
   Course: ['name', 'description', 'provider'],
@@ -83,7 +86,7 @@ const BLOG_ARTICLE_TYPES = [...ARTICLE_TYPES, 'NewsArticle'];
 // recherche interne. NewsArticle : réservé aux billets /blog/ `type: "actualite"` (voir
 // NEWS_ALLOWED_PATH ; check-news.mjs garantit qu'aucun autre billet n'en émet). Les baliser serait une donnée structurée trompeuse.
 // WebApplication et SoftwareApplication : Google exige une note ou des avis, que le site n'a pas.
-const FORBIDDEN_TYPES = new Set(['Review', 'AggregateRating', 'Rating', 'Product', 'NewsArticle', 'VideoObject', 'SearchAction', 'WebApplication', 'SoftwareApplication']);
+const FORBIDDEN_TYPES = new Set(['Review', 'AggregateRating', 'Rating', 'Product', 'NewsArticle', 'SearchAction', 'WebApplication', 'SoftwareApplication']);
 /** Seules les pages /blog/<slug> peuvent émettre un NewsArticle. */
 const NEWS_ALLOWED_PATH = /^\/blog\/[^/]+$/;
 const FORBIDDEN_PROPS = new Set(['review', 'aggregateRating', 'reviewRating', 'video', 'potentialAction']);
@@ -128,7 +131,7 @@ const COVERAGE = [
 ];
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2}(:\d{2}(\.\d+)?)?(Z|[+-]\d{2}:\d{2})?)?$/;
-const URL_PROPS = new Set(['url', 'item', 'sameAs', 'logo', 'image', '@id', 'mainEntityOfPage']);
+const URL_PROPS = new Set(['url', 'item', 'sameAs', 'logo', 'image', '@id', 'mainEntityOfPage', 'contentUrl', 'thumbnailUrl']);
 
 const typesOf = (n) => (Array.isArray(n['@type']) ? n['@type'] : n['@type'] ? [n['@type']] : []);
 
@@ -212,7 +215,7 @@ function checkPage(page) {
             if (typeof u === 'string' && !/^https?:\/\//.test(u)) err('vocabulaire', `${where}.${k} n'est pas une URL absolue : ${u}`);
           }
         }
-        if (k === 'image' || k === 'logo') {
+        if (k === 'image' || k === 'logo' || k === 'contentUrl' || k === 'thumbnailUrl') {
           for (const u of [].concat(v)) {
             const url = typeof u === 'string' ? u : u && typeof u === 'object' ? u.url : null;
             if (typeof url !== 'string' || !url.startsWith(SITE_ORIGIN + '/') || url.startsWith(SITE_ORIGIN + '/api/')) continue;
@@ -297,6 +300,14 @@ function checkPage(page) {
       if (last && typeof last.item === 'string' && normalizePath(last.item.slice(SITE_ORIGIN.length)) !== page.pathname) {
         err("fil d'Ariane", `dernier ListItem pointe ${last.item}, pas la page ${page.pathname}`);
       }
+    }
+
+    // VideoObject honnête : la page affiche la vidéo balisée (balise <video> de même src).
+    if (bt.includes('VideoObject') && typeof block.contentUrl === 'string' && block.contentUrl.startsWith(SITE_ORIGIN + '/')) {
+      const src = block.contentUrl.slice(SITE_ORIGIN.length).split('?')[0];
+      const shown = new RegExp(`<video[^>]*\\ssrc="${src.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`).test(page.html);
+      if (!shown) err('honnêteté', `VideoObject : vidéo ${src} balisée mais non affichée dans la page`);
+      if (block.duration !== undefined && !/^PT(\d+H)?(\d+M)?(\d+S)?$/.test(block.duration)) err('vocabulaire', `VideoObject : duration n'est pas une durée ISO 8601 : ${block.duration}`);
     }
 
     if (bt.includes('FAQPage')) {

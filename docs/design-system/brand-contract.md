@@ -18,8 +18,8 @@ Source : `src/styles/tokens.css` (`:root` + bloc `@theme`). **14 slots couleur**
 | `--ink` | `#0C0B09` | texte/trait principal | `--color-ink` |
 | `--ink-2` | `#1A1814` | texte secondaire (lede) | `--color-ink-2` |
 | `--ink-3` | `#2B2620` | texte tertiaire | `--color-ink-3` |
-| `--muted` | `#6B6560` | texte atténué | `--color-muted` |
-| `--muted-2` | `#746C63` | atténué secondaire | `--color-muted-2` |
+| `--muted` | `#67615D` (S19, AA) | texte atténué | `--color-muted` |
+| `--muted-2` | `#686159` (S19, AA) | atténué secondaire | `--color-muted-2` |
 | `--accent` | `#C94F2E` | accent de marque | `--color-accent` |
 | `--accent-2` | `#A83D20` | accent foncé (hover) | `--color-accent-2` |
 | `--accent-ink` | `#F6F1E8` | **texte SUR fond accent** (slot distinct — peut ≠ paper selon la marque) | — |

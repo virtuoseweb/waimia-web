@@ -405,13 +405,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "ink"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûtent les mêmes questions, année après année",
+        "background": "paper-2"
+      },
+      {
         "type": "pricing-cards",
         "label": "Prix d'un chatbot de service client",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#15",
+        "label": "#16",
         "variant": "media"
       },
       {
@@ -785,6 +790,11 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
         "type": "proof-bar",
         "label": "En bref",
         "background": "paper"
@@ -796,7 +806,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#5",
         "background": "paper-2"
       },
       {
@@ -806,7 +816,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#7",
         "background": "paper-2"
       },
       {
@@ -826,7 +836,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "eeat-panel",
-        "label": "#10",
+        "label": "#11",
         "variant": "media"
       },
       {
@@ -1220,13 +1230,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûte la ressaisie, chaque année",
+        "background": "ink"
+      },
+      {
         "type": "pricing-cards",
         "label": "Combien coûte l'automatisation d'un processus",
         "background": "paper"
       },
       {
         "type": "eeat-panel",
-        "label": "#12",
+        "label": "#13",
         "variant": "media"
       },
       {
@@ -4415,6 +4430,136 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/lp/implementation-ia",
+    "title": "Implémentation IA en entreprise : le parcours et les prix",
+    "group": "landing",
+    "collection": "lp",
+    "file": "lp/implementation-ia.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Implémentation IA en entreprise : de l'audit gratuit à un système qui tourne",
+        "background": "paper"
+      },
+      {
+        "type": "pain-points",
+        "label": "Vous vous reconnaissez ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "L'implémentation de l'IA vous paraît floue et chère ? Additionnez d'abord ce que vous payez déjà.",
+        "background": "ink"
+      },
+      {
+        "type": "icon-trio",
+        "label": "Une IA qui travaille, pas une démo",
+        "background": "paper"
+      },
+      {
+        "type": "objection-handler",
+        "label": "Ce que vous nous demandez avant de vous engager",
+        "background": "paper-2"
+      },
+      {
+        "type": "feature-grid",
+        "label": "Sept modules, à combiner selon votre chantier",
+        "background": "paper"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Un parcours, deux prix",
+        "background": "paper-2"
+      },
+      {
+        "type": "method-timeline",
+        "label": "Quatre étapes, chacune décidée séparément",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Avant de réserver l'audit",
+        "background": "paper"
+      },
+      {
+        "type": "commitments-grid",
+        "label": "Ce que vous gardez, quoi qu'il arrive",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Quelle tâche votre équipe refait-elle chaque semaine ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/lp/logiciel-metier",
+    "title": "Logiciel métier sur mesure : votre process, pas un éditeur",
+    "group": "landing",
+    "collection": "lp",
+    "file": "lp/logiciel-metier.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Logiciel métier sur mesure : votre process, pas celui d'un éditeur",
+        "background": "paper"
+      },
+      {
+        "type": "pain-points",
+        "label": "Vous vous reconnaissez ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "Un logiciel métier sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
+        "type": "icon-trio",
+        "label": "Un seul outil, celui de votre métier",
+        "background": "paper"
+      },
+      {
+        "type": "objection-handler",
+        "label": "Le sur-mesure, ça vous paraît long et cher ?",
+        "background": "paper-2"
+      },
+      {
+        "type": "pricing-cards",
+        "label": "Trois façons de commencer, un seul taux horaire",
+        "background": "paper"
+      },
+      {
+        "type": "method-timeline",
+        "label": "De l'audit à la remise du code, étape par étape",
+        "background": "paper-2"
+      },
+      {
+        "type": "comparison-table",
+        "label": "Acheter un outil ou faire construire le vôtre",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Ce que vous demandez avant de signer",
+        "background": "paper"
+      },
+      {
+        "type": "commitments-grid",
+        "label": "Ce que vous gardez, quoi qu'il arrive",
+        "background": "paper-2"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Quel fichier fait tourner votre métier ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/lp/site-web-intelligent",
     "title": "Site web intelligent pour PME · un site qui fait avancer la vente",
     "group": "landing",
@@ -4785,11 +4930,11 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/secteurs/industrie",
-    "title": "IA et site web pour les PME de l'industrie : rendre votre savoir-faire lisible et captable",
+    "route": "/secteurs/industrie-logistique",
+    "title": "IA et automatisation pour l'industrie et la logistique en PME",
     "group": "secteurs",
     "collection": "secteurs",
-    "file": "secteurs/industrie.json",
+    "file": "secteurs/industrie-logistique.json",
     "editable": false,
     "sections": []
   },
@@ -4883,6 +5028,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/cas-clients/createca",
+    "title": "Createca : site d'organisme de formation et agent IA pour le mettre à jour",
+    "group": "cas-clients",
+    "collection": "cases",
+    "file": "cases/createca.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/cas-clients/desangles-peinture",
     "title": "Desangles Peinture : SEO local, de la page 6 à 1",
     "group": "cas-clients",
@@ -4902,7 +5056,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/isabelle-diaz-naturopathe",
-    "title": "Isabelle Diaz : site IA et contenu automatisé",
+    "title": "Isabelle Diaz, naturopathe : site administrable par chatbot, mission en cours",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/isabelle-diaz-naturopathe.json",
@@ -4920,7 +5074,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/prototypes-internes",
-    "title": "Prototypes internes : LegiCheck, entretien, quiz",
+    "title": "Prototypes internes : LegiCheck vérifie par règles, l'IA ne fait que résumer",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/prototypes-internes.json",
@@ -4938,7 +5092,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/virtuoseos",
-    "title": "VirtuoseOS : le premier OS à agents IA du studio",
+    "title": "VirtuoseOS : le premier OS à agents IA du studio, remplacé par Waimia OS",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/virtuoseos.json",
@@ -4947,7 +5101,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/cas-clients/waimia-os",
-    "title": "Waimia OS : un OS à agents IA multi-entreprises",
+    "title": "Waimia OS : un OS à agents IA sous mandat, en construction",
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/waimia-os.json",
@@ -6479,6 +6633,79 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
+    "title": "Logiciel BTP : gestion de chantier pour une PME ou un artisan · Waimia",
+    "group": "ressources",
+    "collection": "comparatifs",
+    "file": "comparatifs/logiciel-gestion-chantier-btp.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Logiciel BTP : lequel choisir pour la gestion de chantier ?",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#1",
+        "background": "paper-2"
+      },
+      {
+        "type": "decision-list",
+        "label": "Mon verdict, profil par profil",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Qui vise quoi, et ce que chaque éditeur affiche",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Devis, planning, mobile, situations, compta : ce que chaque logiciel décrit",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-callout",
+        "label": "#6",
+        "variant": "warn",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper-2"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Logiciel BTP : vos questions",
+        "background": "paper-2"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Un logiciel BTP qui ne colle pas à vos chantiers ?",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
     "title": "Lovable ou développement sur mesure : prix et reprise du code · Waimia",
     "group": "ressources",
@@ -7134,6 +7361,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "ink"
       }
     ]
+  },
+  {
+    "route": "/ressources/exemples-landing-pages",
+    "title": "Exemples landing pages",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
   },
   {
     "route": "/ressources/guides",
@@ -8432,7 +8667,7 @@ export const SITE_PAGES: SitePage[] = [
   },
   {
     "route": "/ressources/guides/choisir-agence-ia-pme",
-    "title": "Choisir une agence IA en PME : le guide honnête",
+    "title": "Agence IA en France : 10 critères pour choisir, et 8 agences comparées (2026)",
     "group": "ressources",
     "collection": "guides",
     "file": "guides/choisir-agence-ia-pme.json",
@@ -8440,7 +8675,7 @@ export const SITE_PAGES: SitePage[] = [
     "sections": [
       {
         "type": "hero-split-media",
-        "label": "Comment choisir une agence IA quand on dirige une PME",
+        "label": "Choisir une agence IA en France : 10 critères, 8 agences comparées",
         "background": "paper"
       },
       {
@@ -8475,7 +8710,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-table-block",
-        "label": "La grille de décision : huit critères, trois éliminatoires",
+        "label": "La grille de décision : dix critères, trois éliminatoires",
         "background": "paper-2"
       },
       {
@@ -8484,8 +8719,24 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-table-block",
+        "label": "Agence IA en France : huit agences comparées sur ce qu'elles publient",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#10",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#12",
         "background": "ink"
       },
       {
@@ -8495,7 +8746,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#11",
+        "label": "#14",
         "background": "paper"
       },
       {
@@ -8526,6 +8777,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "faq-accordion",
         "label": "Choisir une agence IA : vos questions",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#21",
         "background": "paper"
       },
       {
@@ -10386,13 +10642,23 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Ce que la documentation d'Anthropic fixe",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#6",
         "background": "paper"
       },
       {
@@ -10402,7 +10668,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#8",
         "background": "paper"
       },
       {
@@ -10413,12 +10679,12 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#10",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#11",
         "background": "paper-2"
       },
       {
@@ -10439,7 +10705,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper"
       },
       {
@@ -13571,6 +13837,14 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/ressources/templates-n8n",
+    "title": "Templates n8n",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog",
     "title": "Blog",
     "group": "blog",
@@ -15657,6 +15931,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
     "label_fr": "Landing (/lp)",
     "routes": [
       "/lp/hub",
+      "/lp/implementation-ia",
+      "/lp/logiciel-metier",
       "/lp/site-web-intelligent",
       "/lp/systeme-acquisition",
       "/lp/systeme-ia-marketing",
@@ -15676,7 +15952,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/secteurs/esn",
       "/secteurs/formation",
       "/secteurs/immobilier",
-      "/secteurs/industrie",
+      "/secteurs/industrie-logistique",
       "/secteurs/juridique",
       "/secteurs/liberal-independant",
       "/secteurs/rh-recrutement",
@@ -15693,6 +15969,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/cas-clients/amploi",
       "/cas-clients/balzeo",
       "/cas-clients/brow-x-professionnel",
+      "/cas-clients/createca",
       "/cas-clients/desangles-peinture",
       "/cas-clients/inbound-value",
       "/cas-clients/isabelle-diaz-naturopathe",
@@ -15737,6 +16014,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/comparatifs/formateur-ia-organisme-freelance-agence",
       "/ressources/comparatifs/geo-vs-seo",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
+      "/ressources/comparatifs/logiciel-gestion-chantier-btp",
       "/ressources/comparatifs/lovable-vs-developpement-sur-mesure",
       "/ressources/comparatifs/meilleurs-crm-pme",
       "/ressources/comparatifs/mistral-vs-claude-pme",
@@ -15748,6 +16026,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/diagnostics/maturite-ia",
       "/ressources/diagnostics/referent-ia",
       "/ressources/diagnostics/site-web-intelligent",
+      "/ressources/exemples-landing-pages",
       "/ressources/guides",
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/agent-ia-definition",
@@ -15824,7 +16103,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/outils/guide-achat-claude-pme",
       "/ressources/outils/kit-conformite-claude-entreprise",
       "/ressources/outils/pack-skills-claude-pme",
-      "/ressources/outils/prix-llm-pme"
+      "/ressources/outils/prix-llm-pme",
+      "/ressources/templates-n8n"
     ]
   },
   {

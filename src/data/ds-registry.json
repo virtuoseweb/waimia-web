@@ -212,19 +212,19 @@
     },
     {
       "name": "--font-display",
-      "value": "\"Instrument Serif\", ui-serif, Georgia, serif",
+      "value": "\"Instrument Serif\", \"Instrument Serif Fallback\", ui-serif, Georgia, serif",
       "group": "type",
       "comment": "Typography stacks"
     },
     {
       "name": "--font-mono",
-      "value": "\"JetBrains Mono\", ui-monospace, Menlo, monospace",
+      "value": "\"JetBrains Mono\", \"JetBrains Mono Fallback\", ui-monospace, Menlo, monospace",
       "group": "type",
       "comment": ""
     },
     {
       "name": "--font-sans",
-      "value": "\"Inter Tight\", ui-sans-serif, system-ui, sans-serif",
+      "value": "\"Inter Tight\", \"Inter Tight Fallback\", ui-sans-serif, system-ui, sans-serif",
       "group": "type",
       "comment": ""
     },
@@ -344,15 +344,15 @@
     },
     {
       "name": "--muted",
-      "value": "#6B6560",
+      "value": "#67615D",
       "group": "color",
-      "comment": "Muted / Secondary text"
+      "comment": "S19 (Q17) : AA ≥ 4,5 sur paper-3 (4,63)"
     },
     {
       "name": "--muted-2",
-      "value": "#746C63",
+      "value": "#686159",
       "group": "color",
-      "comment": ""
+      "comment": "S19 (Q17) : AA ≥ 4,5 sur paper-3 (4,63)"
     },
     {
       "name": "--paper",
@@ -760,7 +760,7 @@
   "tokenConsumers": [
     {
       "token": "--accent",
-      "count": 94,
+      "count": 102,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -817,6 +817,7 @@
         "src/components/sections/TunnelStepNav.astro",
         "src/components/sections/VersusCompetitors.astro",
         "src/components/sections/WelcomeSection.astro",
+        "src/components/seo/PageUpdated.astro",
         "src/components/svg/geometric/AuditMaturityTimeline.astro",
         "src/components/svg/geometric/MethodeProcessDiagram.astro",
         "src/components/svg/sumie/HeroSumie.astro",
@@ -842,15 +843,22 @@
         "src/components/ui/molecules/MastheadRow.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TechPillRow.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/ManifestoAccent.astro",
         "src/layouts/Base.astro",
         "src/pages/agence/methode.astro",
-        "src/pages/contact.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/provenance-chip/Component.astro",
         "src/sections/used-service-callout/Component.astro",
         "src/styles/global.css",
@@ -874,7 +882,7 @@
     },
     {
       "token": "--accent-rgb",
-      "count": 34,
+      "count": 35,
       "files": [
         "src/components/sections/ArchitectureDiagram.astro",
         "src/components/sections/ComparisonDuo.astro",
@@ -906,7 +914,8 @@
         "src/components/sections/WorkflowTable.astro",
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/TechPillRow.astro",
-        "src/pages/index.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
         "src/styles/global.css"
@@ -921,10 +930,10 @@
         "src/components/sections/PricingToggle.astro",
         "src/components/sections/WelcomeSection.astro",
         "src/components/ui/molecules/PricingTier.astro",
-        "src/pages/contact.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/animated.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/styles/global.css"
       ]
     },
@@ -947,7 +956,7 @@
     },
     {
       "token": "--accent-text",
-      "count": 195,
+      "count": 204,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/DropCap.astro",
@@ -1082,6 +1091,7 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/atoms/ChapterLabel.astro",
         "src/components/ui/atoms/Kicker.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
@@ -1098,38 +1108,46 @@
         "src/components/ui/molecules/RelatedByCluster.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TechPillRow.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/FooterMarquee.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
-        "src/pages/blog/index.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -1217,11 +1235,10 @@
     },
     {
       "token": "--complementary",
-      "count": 3,
+      "count": 2,
       "files": [
         "src/components/sections/OfferRail.astro",
-        "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/index.astro"
+        "src/sections/market-cases/Component.astro"
       ]
     },
     {
@@ -1254,7 +1271,7 @@
     },
     {
       "token": "--dur-fast",
-      "count": 52,
+      "count": 57,
       "files": [
         "src/components/editorial/EditorialTable.astro",
         "src/components/sections/AnnouncementBanner.astro",
@@ -1290,14 +1307,19 @@
         "src/components/ui/molecules/MastheadRow.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TechPillRow.astro",
         "src/components/ui/molecules/TerminalTable.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/pages/404.astro",
-        "src/pages/contact.astro",
-        "src/pages/ressources/_academy.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/keyword-strip/Component.astro",
         "src/sections/provenance-chip/Component.astro",
@@ -1400,7 +1422,7 @@
     },
     {
       "token": "--dur-trim",
-      "count": 44,
+      "count": 45,
       "files": [
         "src/components/footer/Footer.astro",
         "src/components/header/Header.astro",
@@ -1439,8 +1461,9 @@
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/TagPills.astro",
+        "src/components/ui/organisms/Hero.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
@@ -1450,7 +1473,7 @@
     },
     {
       "token": "--ease",
-      "count": 92,
+      "count": 96,
       "files": [
         "src/components/footer/Footer.astro",
         "src/components/header/Header.astro",
@@ -1519,17 +1542,21 @@
         "src/components/ui/molecules/NewsletterSignup.astro",
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/RelatedCards.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TechPillRow.astro",
         "src/components/ui/molecules/TerminalTable.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
-        "src/pages/contact.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/keyword-strip/Component.astro",
@@ -1587,7 +1614,7 @@
     },
     {
       "token": "--font-display",
-      "count": 91,
+      "count": 96,
       "files": [
         "src/components/editorial/Dingbat.astro",
         "src/components/editorial/DropCap.astro",
@@ -1671,20 +1698,25 @@
         "src/components/templates/EssayTemplate.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
         "src/components/ui/molecules/AuthorCard.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
         "src/components/ui/organisms/Hero.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--font-mono",
-      "count": 181,
+      "count": 183,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/DropCap.astro",
@@ -1831,30 +1863,32 @@
         "src/components/ui/molecules/RelatedByCluster.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/FooterMarquee.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -1871,7 +1905,7 @@
     },
     {
       "token": "--font-sans",
-      "count": 205,
+      "count": 216,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/PullQuote.astro",
@@ -2033,6 +2067,7 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/atoms/SectionTransition.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
         "src/components/ui/molecules/AuthorByline.astro",
@@ -2045,28 +2080,38 @@
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/RelatedCards.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/StatRow.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/Hero.astro",
         "src/components/ui/organisms/ManifestoAccent.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
         "src/pages/agence/methode.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -2082,7 +2127,7 @@
     },
     {
       "token": "--fw-medium",
-      "count": 141,
+      "count": 149,
       "files": [
         "src/components/editorial/EditorialTable.astro",
         "src/components/editorial/PullQuote.astro",
@@ -2202,20 +2247,28 @@
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/TechPillRow.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/ManifestoAccent.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/agence/methode.astro",
-        "src/pages/blog/index.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/_academy.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -2229,7 +2282,7 @@
     },
     {
       "token": "--fw-regular",
-      "count": 72,
+      "count": 81,
       "files": [
         "src/components/editorial/KeyMetric.astro",
         "src/components/editorial/Timeline.astro",
@@ -2297,19 +2350,27 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/prose-aside/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--fw-semibold",
-      "count": 92,
+      "count": 102,
       "files": [
-        "src/components/footer/Footer.astro",
         "src/components/sections/ArticleGrid.astro",
         "src/components/sections/AsymmetricServices.astro",
         "src/components/sections/AuthorByline.astro",
@@ -2380,22 +2441,33 @@
         "src/components/sections/VersusCompetitors.astro",
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WorkflowTable.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/EditorialCaseCard.astro",
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/StatRow.astro",
-        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
         "src/pages/agence/methode.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
+        "src/sections/eeat-panel/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
         "src/sections/publications-panel/Component.astro",
@@ -2413,6 +2485,7 @@
         "src/components/sections/CourseCatalogTable.astro",
         "src/components/sections/CtaFinal.astro",
         "src/components/sections/DefinitionExtract.astro",
+        "src/components/sections/EditorialProse.astro",
         "src/components/sections/EditorialTableBlock.astro",
         "src/components/sections/HeroAtlas.astro",
         "src/components/sections/HeroCentered.astro",
@@ -2434,12 +2507,11 @@
         "src/components/sections/TechCapabilitiesSpecs.astro",
         "src/components/sections/TechIntegrationFlow.astro",
         "src/components/sections/TechPositioningSplit.astro",
-        "src/components/sections/TechWhenDual.astro",
         "src/components/sections/TunnelStepNav.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/ui/atoms/SectionTransition.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/pages/index.astro",
         "src/sections/rich-text/Component.astro",
         "src/styles/global.css",
         "src/styles/grid.css",
@@ -2448,7 +2520,7 @@
     },
     {
       "token": "--hairline",
-      "count": 194,
+      "count": 193,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/EditorialTable.astro",
@@ -2606,29 +2678,28 @@
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/StatRow.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
         "src/components/ui/molecules/TerminalTable.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/components/ui/organisms/ToolWidget.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/[...slug].astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/keyword-strip/Component.astro",
@@ -2648,7 +2719,7 @@
     },
     {
       "token": "--hairline-strong",
-      "count": 68,
+      "count": 82,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -2688,6 +2759,7 @@
         "src/components/sections/TimelineHorizontal.astro",
         "src/components/sections/UseCaseIndex.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/Breadcrumb.astro",
         "src/components/ui/molecules/MastheadRow.astro",
         "src/components/ui/molecules/PricingTier.astro",
@@ -2696,18 +2768,31 @@
         "src/components/ui/molecules/StatRow.astro",
         "src/components/ui/molecules/TechPillRow.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/FooterMarquee.astro",
+        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/contact.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/provenance-chip/Component.astro",
         "src/sections/publications-panel/Component.astro",
@@ -2722,7 +2807,7 @@
     },
     {
       "token": "--header-height",
-      "count": 28,
+      "count": 36,
       "files": [
         "src/components/sections/HeroAsymmetricGrid.astro",
         "src/components/sections/HeroBaselineStats.astro",
@@ -2748,9 +2833,17 @@
         "src/components/sections/HeroTechSignature.astro",
         "src/components/sections/HeroThinMedia.astro",
         "src/components/sections/HeroTrizone.astro",
+        "src/components/sections/ListIndexSection.astro",
+        "src/components/sections/TrustLegalSection.astro",
         "src/components/ui/molecules/Breadcrumb.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/Hero.astro",
         "src/sections/hero-social-proof/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/styles/global.css"
       ]
     },
@@ -2774,7 +2867,7 @@
     },
     {
       "token": "--ink",
-      "count": 224,
+      "count": 238,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -2957,6 +3050,7 @@
         "src/components/svg/geometric/MethodeProcessDiagram.astro",
         "src/components/templates/AuthorPageTemplate.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/atoms/PartnerLogo.astro",
         "src/components/ui/atoms/TerminalCTA.astro",
         "src/components/ui/molecules/AuthorByline.astro",
@@ -2964,30 +3058,43 @@
         "src/components/ui/molecules/Breadcrumb.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
         "src/components/ui/molecules/PainPointInline.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/StatRow.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TerminalTable.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -3004,7 +3111,7 @@
     },
     {
       "token": "--ink-2",
-      "count": 82,
+      "count": 87,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/EditorialTable.astro",
@@ -3015,6 +3122,7 @@
         "src/components/sections/ArticleGrid.astro",
         "src/components/sections/AsymmetricServices.astro",
         "src/components/sections/ChallengesGrid.astro",
+        "src/components/sections/ComparisonDuo.astro",
         "src/components/sections/DefinitionExtract.astro",
         "src/components/sections/DirectAnswer.astro",
         "src/components/sections/EditorialDropcapProse.astro",
@@ -3055,6 +3163,7 @@
         "src/components/sections/UseCaseIndex.astro",
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WorkflowTable.astro",
+        "src/components/seo/PageUpdated.astro",
         "src/components/svg/sumie/MotifContent.astro",
         "src/components/svg/sumie/MotifDialogue.astro",
         "src/components/svg/sumie/MotifFlow.astro",
@@ -3072,15 +3181,18 @@
         "src/components/ui/molecules/TerminalMockup.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
         "src/sections/editorial-case-grid/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -3092,17 +3204,25 @@
     },
     {
       "token": "--ink-3",
-      "count": 4,
+      "count": 12,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
         "src/components/sections/ArticleGrid.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/styles/section-layouts.css"
       ]
     },
     {
       "token": "--ink-rgb",
-      "count": 27,
+      "count": 32,
       "files": [
         "src/components/editorial/Dingbat.astro",
         "src/components/editorial/EditorialTable.astro",
@@ -3126,7 +3246,12 @@
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
-        "src/pages/ressources/index.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
+        "src/sections/eeat-panel/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/site-showcase/Component.astro",
         "src/styles/global.css",
@@ -3135,7 +3260,7 @@
     },
     {
       "token": "--leading-body",
-      "count": 86,
+      "count": 97,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Timeline.astro",
@@ -3176,6 +3301,7 @@
         "src/components/sections/HeroMediaMedallion.astro",
         "src/components/sections/HeroNumeralCover.astro",
         "src/components/sections/HeroScopeMinimap.astro",
+        "src/components/sections/HeroSplitMedia.astro",
         "src/components/sections/HeroStackRhythm.astro",
         "src/components/sections/HeroSummaryRail.astro",
         "src/components/sections/HeroTechSignature.astro",
@@ -3207,14 +3333,24 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/RelatedCards.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
+        "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/pages/contact.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/sections/editorial-case-grid/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -3227,10 +3363,9 @@
     },
     {
       "token": "--leading-h1",
-      "count": 41,
+      "count": 38,
       "files": [
         "src/components/sections/EcosystemPartners.astro",
-        "src/components/sections/EditorialTableBlock.astro",
         "src/components/sections/HeroAsymmetricGrid.astro",
         "src/components/sections/HeroBaselineStats.astro",
         "src/components/sections/HeroCapabilityBand.astro",
@@ -3262,25 +3397,24 @@
         "src/components/sections/RoiBand.astro",
         "src/components/sections/TechCapabilitiesSpecs.astro",
         "src/components/sections/TechIntegrationFlow.astro",
-        "src/components/sections/TechWhenDual.astro",
         "src/components/sections/WelcomeSection.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
         "src/components/ui/organisms/BookSession.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/pages/contact.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--leading-h2",
-      "count": 27,
+      "count": 30,
       "files": [
         "src/components/sections/AsymmetricServices.astro",
         "src/components/sections/CaseCardGrid.astro",
         "src/components/sections/DefinitionExtract.astro",
         "src/components/sections/DirectAnswer.astro",
         "src/components/sections/EditorialProse.astro",
+        "src/components/sections/EditorialTableBlock.astro",
         "src/components/sections/EditorialTimeline.astro",
         "src/components/sections/FooterCtaBand.astro",
         "src/components/sections/HeroCentered.astro",
@@ -3293,21 +3427,23 @@
         "src/components/sections/StatementOrbit.astro",
         "src/components/sections/StatsBento.astro",
         "src/components/sections/SystemFlow.astro",
+        "src/components/sections/TechWhenDual.astro",
         "src/components/sections/TrustLegalSection.astro",
         "src/components/sections/VersusCompetitors.astro",
         "src/components/sections/WorkflowTable.astro",
-        "src/pages/index.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/rich-text/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--leading-h3",
-      "count": 44,
+      "count": 50,
       "files": [
         "src/components/header/Header.astro",
         "src/components/sections/ArchitectureDiagram.astro",
@@ -3349,15 +3485,21 @@
         "src/components/sections/TimelineHorizontal.astro",
         "src/components/sections/UseCaseIndex.astro",
         "src/components/sections/WelcomeSection.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/contact.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--leading-lede",
-      "count": 64,
+      "count": 69,
       "files": [
         "src/components/footer/Footer.astro",
         "src/components/sections/CaseCardGrid.astro",
@@ -3409,18 +3551,23 @@
         "src/components/ui/atoms/SectionTransition.astro",
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/TableOfContents.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
-        "src/pages/index.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/_academy.astro",
         "src/sections/diagnostic-stages/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro",
         "src/styles/global.css"
       ]
@@ -3444,7 +3591,7 @@
     },
     {
       "token": "--leading-relaxed",
-      "count": 42,
+      "count": 43,
       "files": [
         "src/components/sections/BentoGrid.astro",
         "src/components/sections/BrandedCallout.astro",
@@ -3485,14 +3632,15 @@
         "src/components/sections/TimelineBlock.astro",
         "src/components/ui/molecules/PainPointInline.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
-        "src/pages/index.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--muted",
-      "count": 191,
+      "count": 205,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -3635,7 +3783,9 @@
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
+        "src/components/seo/PageUpdated.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/atoms/ChapterLabel.astro",
         "src/components/ui/atoms/Kicker.astro",
         "src/components/ui/atoms/PartnerLogo.astro",
@@ -3651,30 +3801,42 @@
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TechPillRow.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/FooterMarquee.astro",
+        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -3689,17 +3851,20 @@
     },
     {
       "token": "--muted-2",
-      "count": 4,
+      "count": 7,
       "files": [
+        "src/components/sections/ComparisonDuo.astro",
         "src/components/sections/ComparisonTable.astro",
         "src/components/sections/HeroCentered.astro",
         "src/components/sections/OfferTierGrid.astro",
-        "src/components/ui/molecules/PainPointInline.astro"
+        "src/components/ui/molecules/PainPointInline.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/styles/global.css"
       ]
     },
     {
       "token": "--paper",
-      "count": 213,
+      "count": 223,
       "files": [
         "src/components/editorial/KeyMetric.astro",
         "src/components/editorial/Timeline.astro",
@@ -3870,6 +4035,7 @@
         "src/components/sections/VersusCompetitors.astro",
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WorkflowTable.astro",
+        "src/components/seo/PageUpdated.astro",
         "src/components/templates/AuthorPageTemplate.astro",
         "src/components/ui/atoms/CursorDot.astro",
         "src/components/ui/atoms/PillCTA.astro",
@@ -3878,28 +4044,37 @@
         "src/components/ui/molecules/EditorialWriteRow.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
         "src/components/ui/molecules/PricingTier.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/StatRow.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
         "src/components/ui/molecules/TerminalTable.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/ManifestoAccent.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -3918,7 +4093,7 @@
     },
     {
       "token": "--paper-2",
-      "count": 189,
+      "count": 201,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/EditorialTable.astro",
@@ -4075,6 +4250,7 @@
         "src/components/sections/WorkflowTable.astro",
         "src/components/svg/geometric/AuditMaturityTimeline.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/CalEmbed.astro",
         "src/components/ui/molecules/EditorialCaseCard.astro",
@@ -4082,19 +4258,30 @@
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
         "src/components/ui/molecules/TerminalTable.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -4113,7 +4300,7 @@
     },
     {
       "token": "--paper-3",
-      "count": 149,
+      "count": 154,
       "files": [
         "src/components/sections/AboutStorySplit.astro",
         "src/components/sections/AnnouncementBanner.astro",
@@ -4248,10 +4435,15 @@
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/ui/molecules/AuthorCard.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -4268,7 +4460,7 @@
     },
     {
       "token": "--paper-rgb",
-      "count": 141,
+      "count": 144,
       "files": [
         "src/components/editorial/KeyMetric.astro",
         "src/components/sections/AnnouncementBanner.astro",
@@ -4316,6 +4508,7 @@
         "src/components/sections/HeroNumeralCover.astro",
         "src/components/sections/HeroOfferDetail.astro",
         "src/components/sections/HeroSplit.astro",
+        "src/components/sections/HeroSplitMedia.astro",
         "src/components/sections/HeroTechSignature.astro",
         "src/components/sections/HeroTrizone.astro",
         "src/components/sections/HeroTunnelStep.astro",
@@ -4392,14 +4585,16 @@
         "src/components/ui/molecules/TerminalMockup.astro",
         "src/components/ui/organisms/BookSession.astro",
         "src/components/ui/organisms/ManifestoAccent.astro",
-        "src/pages/index.astro",
-        "src/pages/ressources/index.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -4450,7 +4645,7 @@
     },
     {
       "token": "--radius-full",
-      "count": 28,
+      "count": 30,
       "files": [
         "src/components/editorial/Timeline.astro",
         "src/components/sections/AuthorByline.astro",
@@ -4477,6 +4672,8 @@
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/TechPillRow.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/site-showcase/Component.astro",
         "src/styles/global.css"
@@ -4484,7 +4681,7 @@
     },
     {
       "token": "--radius-lg",
-      "count": 29,
+      "count": 27,
       "files": [
         "src/components/sections/ChallengesGrid.astro",
         "src/components/sections/EditorialProse.astro",
@@ -4507,8 +4704,6 @@
         "src/components/sections/WelcomeSection.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
-        "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/index.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/media-bento/Component.astro",
@@ -4544,8 +4739,8 @@
         "src/components/sections/SystemFlow.astro",
         "src/components/ui/atoms/TerminalCTA.astro",
         "src/components/ui/molecules/CalEmbed.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
-        "src/components/ui/organisms/ToolWidget.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -4554,7 +4749,7 @@
     },
     {
       "token": "--radius-pill",
-      "count": 28,
+      "count": 29,
       "files": [
         "src/components/header/Header.astro",
         "src/components/sections/AnnouncementBanner.astro",
@@ -4576,10 +4771,11 @@
         "src/components/sections/ResourceCardGrid.astro",
         "src/components/ui/atoms/PillCTA.astro",
         "src/components/ui/molecules/PricingTier.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TechPillRow.astro",
-        "src/pages/agence/cartographie.astro",
-        "src/pages/index.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
+        "src/pages/agence/[outil].astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
         "src/sections/provenance-chip/Component.astro",
@@ -4588,7 +4784,7 @@
     },
     {
       "token": "--radius-sm",
-      "count": 16,
+      "count": 24,
       "files": [
         "src/components/header/Header.astro",
         "src/components/sections/ComparisonDuo.astro",
@@ -4600,17 +4796,25 @@
         "src/components/sections/HeroSplit.astro",
         "src/components/templates/EssayTemplate.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/styles/global.css",
         "src/styles/section-layouts.css"
       ]
     },
     {
       "token": "--radius-xs",
-      "count": 24,
+      "count": 28,
       "files": [
         "src/components/sections/BentoGrid.astro",
         "src/components/sections/CaseCardGrid.astro",
@@ -4630,11 +4834,15 @@
         "src/components/sections/TunnelStepNav.astro",
         "src/components/ui/molecules/Breadcrumb.astro",
         "src/components/ui/molecules/MastheadRow.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
-        "src/pages/contact.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/styles/global.css"
       ]
     },
@@ -4659,6 +4867,7 @@
         "src/components/sections/EditorialTableBlock.astro",
         "src/components/sections/EditorialWriteFeed.astro",
         "src/components/sections/FeatureGrid.astro",
+        "src/components/sections/FooterCtaBand.astro",
         "src/components/sections/HeroAtlas.astro",
         "src/components/sections/HeroCentered.astro",
         "src/components/sections/HeroFormInline.astro",
@@ -4691,12 +4900,11 @@
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/UtilityTemplate.astro",
         "src/components/ui/organisms/BookSession.astro",
-        "src/pages/blog/index.astro",
-        "src/pages/index.astro",
         "src/pages/services/index.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/rich-text/Component.astro",
         "src/styles/global.css",
@@ -4706,9 +4914,8 @@
     },
     {
       "token": "--section-grand",
-      "count": 8,
+      "count": 7,
       "files": [
-        "src/components/sections/FooterCtaBand.astro",
         "src/components/sections/ManifestoBlock.astro",
         "src/components/sections/ManifestoStatement.astro",
         "src/components/sections/OperatingLayer.astro",
@@ -4749,7 +4956,7 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/ui/organisms/BookSession.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/styles/global.css",
@@ -4788,7 +4995,7 @@
     },
     {
       "token": "--shadow-card-rest",
-      "count": 10,
+      "count": 9,
       "files": [
         "src/components/sections/CaseSpotlight.astro",
         "src/components/sections/ChallengesGrid.astro",
@@ -4798,7 +5005,6 @@
         "src/components/sections/OfferRail.astro",
         "src/components/sections/TestimonialLogoMetric.astro",
         "src/components/sections/TestimonialWall.astro",
-        "src/pages/index.astro",
         "src/styles/section-layouts.css"
       ]
     },
@@ -4811,7 +5017,7 @@
     },
     {
       "token": "--shadow-lift",
-      "count": 14,
+      "count": 17,
       "files": [
         "src/components/sections/ArticleGrid.astro",
         "src/components/sections/CaseCardGrid.astro",
@@ -4823,6 +5029,9 @@
         "src/components/sections/ScrollGallery.astro",
         "src/components/sections/StackCards.astro",
         "src/components/ui/molecules/EditorialCaseCard.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro",
@@ -4839,7 +5048,7 @@
     },
     {
       "token": "--space-1",
-      "count": 66,
+      "count": 75,
       "files": [
         "src/components/editorial/EditorialTable.astro",
         "src/components/editorial/PullQuote.astro",
@@ -4889,20 +5098,29 @@
         "src/components/sections/TimelineHorizontal.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/pages/agence/cartographie.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
         "src/sections/site-showcase/Component.astro",
@@ -4911,7 +5129,7 @@
     },
     {
       "token": "--space-10",
-      "count": 66,
+      "count": 72,
       "files": [
         "src/components/editorial/Dingbat.astro",
         "src/components/footer/Footer.astro",
@@ -4968,15 +5186,21 @@
         "src/components/sections/TrustLegalSection.astro",
         "src/components/sections/WhyStalls.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/[...slug].astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro",
         "src/styles/global.css"
       ]
@@ -4996,9 +5220,9 @@
         "src/components/sections/StatementOrbit.astro",
         "src/components/sections/TimelineHorizontal.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
         "src/pages/agence/methode.astro",
-        "src/pages/contact.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro"
       ]
@@ -5040,8 +5264,8 @@
         "src/components/sections/TestimonialMetrics.astro",
         "src/components/sections/TestimonialSingleSpotlight.astro",
         "src/components/sections/WhyStalls.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/pages/agence/methode.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
@@ -5056,10 +5280,9 @@
     },
     {
       "token": "--space-13",
-      "count": 4,
+      "count": 3,
       "files": [
         "src/components/editorial/PullQuote.astro",
-        "src/components/sections/HeroCentered.astro",
         "src/components/sections/HeroOfferDetail.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro"
       ]
@@ -5079,7 +5302,7 @@
     },
     {
       "token": "--space-2",
-      "count": 130,
+      "count": 145,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/KeyMetric.astro",
@@ -5092,6 +5315,7 @@
         "src/components/sections/ComingSoonPills.astro",
         "src/components/sections/ComparisonTable.astro",
         "src/components/sections/CourseCatalogTable.astro",
+        "src/components/sections/CtaFormInline.astro",
         "src/components/sections/DefinitionExtract.astro",
         "src/components/sections/DiagnosticStages.astro",
         "src/components/sections/EditorialDingbatRule.astro",
@@ -5176,6 +5400,7 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/atoms/PillCTA.astro",
         "src/components/ui/atoms/TerminalCTA.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
@@ -5184,22 +5409,35 @@
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TechPillRow.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -5215,7 +5453,7 @@
     },
     {
       "token": "--space-3",
-      "count": 147,
+      "count": 161,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/EditorialTable.astro",
@@ -5251,6 +5489,7 @@
         "src/components/sections/EditorialProse.astro",
         "src/components/sections/EditorialTableBlock.astro",
         "src/components/sections/EditorialTimeline.astro",
+        "src/components/sections/FaqAccordion.astro",
         "src/components/sections/FeatureAccordion.astro",
         "src/components/sections/FeatureComparisonGrid.astro",
         "src/components/sections/FeatureGrid.astro",
@@ -5330,34 +5569,47 @@
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/MastheadRow.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
         "src/components/ui/molecules/PainPointInline.astro",
         "src/components/ui/molecules/PricingTier.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
         "src/sections/rich-text/Component.astro",
@@ -5368,7 +5620,7 @@
     },
     {
       "token": "--space-4",
-      "count": 168,
+      "count": 186,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -5505,6 +5757,7 @@
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/Breadcrumb.astro",
         "src/components/ui/molecules/EditorialCaseCard.astro",
@@ -5512,20 +5765,37 @@
         "src/components/ui/molecules/PainPointInline.astro",
         "src/components/ui/molecules/ProofBand.astro",
         "src/components/ui/molecules/RelatedByCluster.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TechPillRow.astro",
         "src/components/ui/molecules/TerminalTable.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/ContactForm.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
-        "src/pages/index.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -5542,7 +5812,7 @@
     },
     {
       "token": "--space-5",
-      "count": 173,
+      "count": 185,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -5675,6 +5945,7 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
         "src/components/ui/molecules/AuthorByline.astro",
         "src/components/ui/molecules/AuthorCard.astro",
@@ -5691,22 +5962,33 @@
         "src/components/ui/molecules/StatRow.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TagPills.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/ContactForm.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/FooterMarquee.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
-        "src/pages/blog/index.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -5721,7 +6003,7 @@
     },
     {
       "token": "--space-6",
-      "count": 165,
+      "count": 179,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -5844,7 +6126,9 @@
         "src/components/sections/TunnelStepNav.astro",
         "src/components/sections/UseCaseIndex.astro",
         "src/components/sections/WelcomeSection.astro",
+        "src/components/seo/PageUpdated.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/templates/UtilityTemplate.astro",
         "src/components/ui/atoms/SectionTransition.astro",
         "src/components/ui/molecules/AuthorByline.astro",
@@ -5854,26 +6138,38 @@
         "src/components/ui/molecules/MastheadRow.astro",
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/ProofBand.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/FooterMarquee.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
-        "src/pages/blog/index.astro",
         "src/pages/cas-clients/[...slug].astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -5892,7 +6188,7 @@
     },
     {
       "token": "--space-7",
-      "count": 111,
+      "count": 121,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/PullQuote.astro",
@@ -5981,6 +6277,7 @@
         "src/components/sections/UseCaseIndex.astro",
         "src/components/sections/WhyStalls.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/atoms/SectionTransition.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
         "src/components/ui/molecules/EditorialCaseCard.astro",
@@ -5988,18 +6285,27 @@
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/StatRow.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
-        "src/pages/blog/index.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/publications-panel/Component.astro",
         "src/sections/site-showcase/Component.astro",
@@ -6009,7 +6315,7 @@
     },
     {
       "token": "--space-8",
-      "count": 85,
+      "count": 100,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -6045,6 +6351,7 @@
         "src/components/sections/HowWeShip.astro",
         "src/components/sections/IntegrationsGrid.astro",
         "src/components/sections/JourneySteps.astro",
+        "src/components/sections/ListIndexSection.astro",
         "src/components/sections/ManifestoAct.astro",
         "src/components/sections/MethodStepline.astro",
         "src/components/sections/MethodTimeline.astro",
@@ -6073,20 +6380,34 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/RelatedByCluster.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/equipe/index.astro",
+        "src/pages/equipe/_index.astro",
         "src/pages/plan-du-site.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -6100,7 +6421,7 @@
     },
     {
       "token": "--space-9",
-      "count": 91,
+      "count": 98,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -6177,19 +6498,26 @@
         "src/components/ui/atoms/SectionTransition.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
         "src/components/ui/molecules/ProofBand.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/[...slug].astro",
-        "src/pages/contact.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/editorial-case-grid/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro",
         "src/styles/global.css",
         "src/styles/section-layouts.css"
@@ -6197,7 +6525,7 @@
     },
     {
       "token": "--spacing-block",
-      "count": 27,
+      "count": 25,
       "files": [
         "src/components/sections/ComparisonPricingCallout.astro",
         "src/components/sections/ComparisonTable.astro",
@@ -6218,8 +6546,6 @@
         "src/components/sections/TestimonialWall.astro",
         "src/components/sections/TimelineBlock.astro",
         "src/components/ui/organisms/ManifestoAccent.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/media-bento/Component.astro",
@@ -6230,7 +6556,7 @@
     },
     {
       "token": "--text-body",
-      "count": 95,
+      "count": 110,
       "files": [
         "src/components/header/Header.astro",
         "src/components/sections/AboutStorySplit.astro",
@@ -6238,6 +6564,7 @@
         "src/components/sections/BookingEmbed.astro",
         "src/components/sections/BrandedCallout.astro",
         "src/components/sections/CaseCardGrid.astro",
+        "src/components/sections/CaseFeaturedGrid.astro",
         "src/components/sections/ChallengesGrid.astro",
         "src/components/sections/ComparisonTable.astro",
         "src/components/sections/ContactForm.astro",
@@ -6267,6 +6594,7 @@
         "src/components/sections/HeroFormInline.astro",
         "src/components/sections/HeroGrid12.astro",
         "src/components/sections/HeroHubStats.astro",
+        "src/components/sections/HeroMastheadCard.astro",
         "src/components/sections/HeroMediaMedallion.astro",
         "src/components/sections/HeroNumeralCover.astro",
         "src/components/sections/HeroSplit.astro",
@@ -6308,21 +6636,34 @@
         "src/components/sections/UseCaseIndex.astro",
         "src/components/sections/VersusCompetitors.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AuthorByline.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/CalEmbed.astro",
         "src/components/ui/molecules/EditorialCaseCard.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
+        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
         "src/sections/site-showcase/Component.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro",
@@ -6360,12 +6701,12 @@
       "token": "--text-fine",
       "count": 1,
       "files": [
-        "src/components/sections/HeroSplitMedia.astro"
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro"
       ]
     },
     {
       "token": "--text-glyph",
-      "count": 10,
+      "count": 9,
       "files": [
         "src/components/editorial/Dingbat.astro",
         "src/components/sections/CaseCardGrid.astro",
@@ -6374,14 +6715,13 @@
         "src/components/sections/SystemFlow.astro",
         "src/components/sections/TechWhenDual.astro",
         "src/components/sections/TrustBadgesBand.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--text-h1",
-      "count": 82,
+      "count": 81,
       "files": [
         "src/components/editorial/DropCap.astro",
         "src/components/editorial/KeyMetric.astro",
@@ -6390,7 +6730,6 @@
         "src/components/sections/CaseFeaturedGrid.astro",
         "src/components/sections/CaseSpotlight.astro",
         "src/components/sections/CtaFinal.astro",
-        "src/components/sections/EditorialTableBlock.astro",
         "src/components/sections/FitColumnsSection.astro",
         "src/components/sections/FooterCtaBand.astro",
         "src/components/sections/HeroAsymmetricGrid.astro",
@@ -6442,18 +6781,18 @@
         "src/components/sections/TechCapabilitiesSpecs.astro",
         "src/components/sections/TechIntegrationFlow.astro",
         "src/components/sections/TechPositioningSplit.astro",
-        "src/components/sections/TechWhenDual.astro",
         "src/components/sections/TestimonialMetrics.astro",
         "src/components/sections/TrustLegalSection.astro",
         "src/components/sections/VersusCompetitors.astro",
         "src/components/sections/WelcomeSection.astro",
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
         "src/components/ui/molecules/EditorialCaseCard.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
         "src/components/ui/organisms/BookSession.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/closing-cta-band/Component.astro",
         "src/sections/curriculum-timeline/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
@@ -6469,7 +6808,7 @@
     },
     {
       "token": "--text-h2",
-      "count": 80,
+      "count": 87,
       "files": [
         "src/components/editorial/KeyMetric.astro",
         "src/components/editorial/PullQuote.astro",
@@ -6490,6 +6829,7 @@
         "src/components/sections/EcosystemPartners.astro",
         "src/components/sections/EditorialProse.astro",
         "src/components/sections/EditorialSplitGrid.astro",
+        "src/components/sections/EditorialTableBlock.astro",
         "src/components/sections/EditorialTimeline.astro",
         "src/components/sections/EditorialWriteFeed.astro",
         "src/components/sections/FeatureGrid.astro",
@@ -6519,6 +6859,7 @@
         "src/components/sections/SystemFlow.astro",
         "src/components/sections/TeamCardGrid.astro",
         "src/components/sections/TechStackBand.astro",
+        "src/components/sections/TechWhenDual.astro",
         "src/components/sections/TerminalMockupSection.astro",
         "src/components/sections/TerminalTableSection.astro",
         "src/components/sections/TestimonialLogoMetric.astro",
@@ -6532,17 +6873,22 @@
         "src/components/ui/molecules/AsymmetricServiceRow.astro",
         "src/components/ui/molecules/PricingTier.astro",
         "src/components/ui/molecules/ProofBand.astro",
-        "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
-        "src/pages/contact.astro",
-        "src/pages/index.astro",
         "src/pages/plan-du-site.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/pricing-tabs-showcase/Component.astro",
@@ -6555,7 +6901,7 @@
     },
     {
       "token": "--text-h3",
-      "count": 112,
+      "count": 123,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Timeline.astro",
@@ -6641,24 +6987,35 @@
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/molecules/AuthorCard.astro",
         "src/components/ui/molecules/EditorialWriteRow.astro",
         "src/components/ui/molecules/FitColumns.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
         "src/components/ui/molecules/RelatedCards.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/Stub.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/pages/404.astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/index.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/editorial-case-grid/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -6673,15 +7030,20 @@
     },
     {
       "token": "--text-kicker",
-      "count": 7,
+      "count": 12,
       "files": [
+        "src/components/sections/ComparisonTable.astro",
         "src/components/sections/EditorialProse.astro",
         "src/components/sections/OfferRail.astro",
         "src/components/sections/PhotoCluster.astro",
         "src/components/ui/atoms/Kicker.astro",
-        "src/pages/index.astro",
+        "src/components/ui/molecules/MastheadRow.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
+        "src/sections/eeat-panel/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/media-bento/Component.astro",
-        "src/sections/sticky-scroll-storytelling/Component.astro"
+        "src/sections/sticky-scroll-storytelling/Component.astro",
+        "src/styles/global.css"
       ]
     },
     {
@@ -6693,30 +7055,28 @@
     },
     {
       "token": "--text-micro",
-      "count": 9,
+      "count": 5,
       "files": [
         "src/components/header/Header.astro",
         "src/components/sections/HeroSplitMedia.astro",
-        "src/components/sections/OfferRail.astro",
         "src/components/sections/PhotoCluster.astro",
-        "src/components/ui/molecules/MastheadRow.astro",
-        "src/pages/index.astro",
-        "src/sections/eeat-panel/Component.astro",
         "src/sections/site-showcase/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--text-numeral",
-      "count": 2,
+      "count": 4,
       "files": [
         "src/components/sections/PainPoints.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro"
       ]
     },
     {
       "token": "--text-numeral-md",
-      "count": 11,
+      "count": 12,
       "files": [
         "src/components/sections/HeroAsymmetricGrid.astro",
         "src/components/sections/HeroBaselineStats.astro",
@@ -6726,23 +7086,25 @@
         "src/components/sections/HeroMediaMedallion.astro",
         "src/components/sections/HeroTechSignature.astro",
         "src/components/sections/HeroTrizone.astro",
-        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/ToolWidget.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro"
       ]
     },
     {
       "token": "--text-numeral-sm",
-      "count": 3,
+      "count": 4,
       "files": [
         "src/components/sections/HeroCardCover.astro",
         "src/components/sections/HeroStackRhythm.astro",
-        "src/components/sections/WorkflowTable.astro"
+        "src/components/sections/WorkflowTable.astro",
+        "src/components/ui/organisms/Hero.astro"
       ]
     },
     {
       "token": "--text-small",
-      "count": 198,
+      "count": 213,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/Dingbat.astro",
@@ -6883,7 +7245,9 @@
         "src/components/sections/WelcomeSection.astro",
         "src/components/sections/WhyStalls.astro",
         "src/components/sections/WorkflowTable.astro",
+        "src/components/seo/PageUpdated.astro",
         "src/components/templates/EssayTemplate.astro",
+        "src/components/templates/LeadMagnetLanding.astro",
         "src/components/ui/atoms/ChapterLabel.astro",
         "src/components/ui/atoms/PillCTA.astro",
         "src/components/ui/atoms/SectionTransition.astro",
@@ -6902,32 +7266,45 @@
         "src/components/ui/molecules/RelatedByCluster.astro",
         "src/components/ui/molecules/RelatedCards.astro",
         "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/molecules/TagPills.astro",
         "src/components/ui/molecules/TechPillRow.astro",
         "src/components/ui/molecules/TerminalMockup.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
         "src/components/ui/organisms/BookSession.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/form.css",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
         "src/components/ui/organisms/FooterMarquee.astro",
         "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/Stub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/pages/agence/methode.astro",
         "src/pages/cas-clients/index.astro",
-        "src/pages/contact.astro",
         "src/pages/plan-du-site.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
-        "src/pages/ressources/outils/index.astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/media-bento/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
@@ -6954,42 +7331,47 @@
     },
     {
       "token": "--text-title-lg",
-      "count": 3,
+      "count": 7,
       "files": [
         "src/components/sections/HoverRevealList.astro",
         "src/components/sections/OfferRail.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/Hero.astro",
+        "src/sections/engagement-ledger/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--tracking-body",
-      "count": 9,
+      "count": 11,
       "files": [
         "src/components/header/Header.astro",
         "src/components/sections/CaseSplit.astro",
         "src/components/sections/CtaFinal.astro",
         "src/components/sections/HeroOfferDetail.astro",
         "src/components/sections/HeroSplitMedia.astro",
+        "src/components/sections/OfferRail.astro",
         "src/components/sections/PainSeverityList.astro",
         "src/components/sections/ProblemStatement.astro",
         "src/components/ui/molecules/TechPillRow.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--tracking-caps",
-      "count": 5,
+      "count": 4,
       "files": [
         "src/components/header/Header.astro",
         "src/components/sections/DataTable.astro",
         "src/components/sections/OfferRail.astro",
-        "src/pages/index.astro",
         "src/styles/global.css"
       ]
     },
     {
       "token": "--tracking-display",
-      "count": 40,
+      "count": 42,
       "files": [
         "src/components/editorial/KeyMetric.astro",
         "src/components/sections/ArchitectureDiagram.astro",
@@ -7026,8 +7408,10 @@
         "src/components/sections/ProblemStatement.astro",
         "src/components/sections/ServicesGrid.astro",
         "src/components/sections/StatementOrbit.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
         "src/components/ui/organisms/Hero.astro",
-        "src/pages/index.astro",
+        "src/sections/engagement-ledger/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/numbered-layer-list/Component.astro",
         "src/sections/prose-aside/Component.astro",
         "src/styles/global.css"
@@ -7040,13 +7424,13 @@
         "src/components/sections/EditorialProse.astro",
         "src/components/sections/OfferRail.astro",
         "src/components/ui/atoms/Kicker.astro",
-        "src/pages/index.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/sections/sticky-scroll-storytelling/Component.astro"
       ]
     },
     {
       "token": "--tracking-mono",
-      "count": 82,
+      "count": 84,
       "files": [
         "src/components/editorial/Callout.astro",
         "src/components/editorial/EditorialTable.astro",
@@ -7118,13 +7502,15 @@
         "src/components/ui/molecules/ShareButtons.astro",
         "src/components/ui/molecules/TableOfContents.astro",
         "src/components/ui/organisms/CookiesBanner.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/components/ui/organisms/ToolWidget.astro",
-        "src/pages/agence/cartographie.astro",
+        "src/pages/agence/[outil].astro",
         "src/sections/bordered-pullquote/Component.astro",
         "src/sections/diagnostic-stages/Component.astro",
         "src/sections/eeat-panel/Component.astro",
         "src/sections/hero-social-proof/Component.astro",
         "src/sections/keyword-strip/Component.astro",
+        "src/sections/lead-capture-band/Component.astro",
         "src/sections/method-diagram-list/Component.astro",
         "src/sections/publications-panel/Component.astro",
         "src/sections/rich-text/Component.astro",
@@ -7134,7 +7520,7 @@
     },
     {
       "token": "--tracking-mono-tight",
-      "count": 48,
+      "count": 51,
       "files": [
         "src/components/footer/Footer.astro",
         "src/components/header/Header.astro",
@@ -7177,10 +7563,13 @@
         "src/components/ui/molecules/MastheadRow.astro",
         "src/components/ui/molecules/ShareButtons.astro",
         "src/components/ui/molecules/TagPills.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
         "src/pages/preview/[type].astro",
         "src/pages/preview/[type]/[preset].astro",
         "src/pages/preview/[type]/animated.astro",
         "src/sections/eeat-panel/Component.astro",
+        "src/sections/engagement-ledger/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/provenance-chip/Component.astro",
         "src/sections/site-showcase/Component.astro",
         "src/styles/global.css"
@@ -7214,9 +7603,10 @@
     },
     {
       "token": "--wrap-prose",
-      "count": 30,
+      "count": 29,
       "files": [
         "src/components/sections/ArchitectureDiagram.astro",
+        "src/components/sections/CaseFeaturedGrid.astro",
         "src/components/sections/DiagnosticStages.astro",
         "src/components/sections/DirectAnswer.astro",
         "src/components/sections/EcosystemPartners.astro",
@@ -7229,6 +7619,7 @@
         "src/components/sections/KeyMetricGrid.astro",
         "src/components/sections/MediaBlock.astro",
         "src/components/sections/OfferRail.astro",
+        "src/components/sections/PricingCards.astro",
         "src/components/sections/ProcessSteps.astro",
         "src/components/sections/QuoteSpotlight.astro",
         "src/components/sections/ServiceCatalogList.astro",
@@ -7237,9 +7628,6 @@
         "src/components/templates/EssayTemplate.astro",
         "src/components/ui/atoms/SectionTransition.astro",
         "src/components/ui/molecules/AuthorCard.astro",
-        "src/pages/index.astro",
-        "src/pages/ressources/_academy.astro",
-        "src/pages/ressources/index.astro",
         "src/sections/hero-manifesto/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
         "src/sections/rich-text/Component.astro",
@@ -7250,15 +7638,17 @@
     },
     {
       "token": "--wrap-read",
-      "count": 9,
+      "count": 11,
       "files": [
         "src/components/sections/DefinitionExtract.astro",
         "src/components/sections/FeatureGrid.astro",
         "src/components/sections/HeroAtlas.astro",
         "src/components/sections/OfferRail.astro",
         "src/components/sections/StatementOrbit.astro",
-        "src/pages/index.astro",
+        "src/components/ui/organisms/ResourcesHub.astro",
+        "src/sections/engagement-ledger/Component.astro",
         "src/sections/hover-reveal-words/Component.astro",
+        "src/sections/market-cases/Component.astro",
         "src/sections/site-showcase/Component.astro",
         "src/styles/section-layouts.css"
       ]
@@ -7307,6 +7697,12 @@
   ],
   "classes": [
     {
+      "name": "acc",
+      "file": "src/styles/global.css",
+      "tokensUsed": [],
+      "hover": false
+    },
+    {
       "name": "act-num",
       "file": "src/styles/global.css",
       "tokensUsed": [
@@ -7317,14 +7713,21 @@
       "hover": false
     },
     {
+      "name": "af-in",
+      "file": "src/styles/scroll-reveal.css",
+      "tokensUsed": [
+        "--ease-out"
+      ],
+      "hover": false
+    },
+    {
       "name": "arr",
       "file": "src/styles/global.css",
       "tokensUsed": [
         "--accent-text",
         "--dur-hover",
         "--font-mono",
-        "--text-body",
-        "--text-small"
+        "--text-body"
       ],
       "hover": false
     },
@@ -7742,19 +8145,35 @@
       "file": "src/styles/global.css",
       "tokensUsed": [
         "--accent",
+        "--accent-text",
         "--dur-hover",
         "--ease",
+        "--font-mono",
         "--fw-medium",
         "--ink",
         "--paper",
         "--radius-pill",
         "--shadow-cta-hover",
-        "--space-1",
         "--space-2",
+        "--space-3",
+        "--space-6",
         "--text-small",
-        "--tracking-body"
+        "--tracking-body",
+        "--tracking-mono-tight"
       ],
       "hover": true
+    },
+    {
+      "name": "cta-label-long",
+      "file": "src/styles/global.css",
+      "tokensUsed": [],
+      "hover": false
+    },
+    {
+      "name": "cta-label-short",
+      "file": "src/styles/global.css",
+      "tokensUsed": [],
+      "hover": false
     },
     {
       "name": "desc",
@@ -7947,6 +8366,62 @@
       "hover": true
     },
     {
+      "name": "editorial-prose__col",
+      "file": "src/styles/global.css",
+      "tokensUsed": [
+        "--font-mono",
+        "--fw-medium",
+        "--fw-regular",
+        "--fw-semibold",
+        "--hairline",
+        "--hairline-strong",
+        "--ink",
+        "--leading-relaxed",
+        "--muted",
+        "--paper",
+        "--paper-2",
+        "--paper-3",
+        "--paper-rgb",
+        "--radius-sm",
+        "--space-1",
+        "--space-2",
+        "--space-3",
+        "--space-4",
+        "--space-6",
+        "--text-body",
+        "--text-kicker",
+        "--text-small",
+        "--tracking-caps"
+      ],
+      "hover": false
+    },
+    {
+      "name": "essay-prose",
+      "file": "src/styles/global.css",
+      "tokensUsed": [
+        "--font-mono",
+        "--fw-medium",
+        "--fw-regular",
+        "--fw-semibold",
+        "--hairline",
+        "--hairline-strong",
+        "--ink",
+        "--leading-relaxed",
+        "--muted",
+        "--paper-2",
+        "--space-1",
+        "--space-2",
+        "--space-3",
+        "--space-4",
+        "--space-6",
+        "--text-body",
+        "--text-kicker",
+        "--text-small",
+        "--tracking-caps"
+      ],
+      "hover": false
+    },
+    {
       "name": "faq-accordion__arrow",
       "file": "src/styles/global.css",
       "tokensUsed": [
@@ -8104,7 +8579,11 @@
     {
       "name": "hdr-end",
       "file": "src/styles/global.css",
-      "tokensUsed": [],
+      "tokensUsed": [
+        "--space-2",
+        "--space-3",
+        "--space-6"
+      ],
       "hover": false
     },
     {
@@ -8396,6 +8875,25 @@
       "hover": true
     },
     {
+      "name": "m-card",
+      "file": "src/styles/global.css",
+      "tokensUsed": [
+        "--accent-text",
+        "--font-mono",
+        "--fw-medium",
+        "--hairline",
+        "--ink",
+        "--leading-relaxed",
+        "--muted",
+        "--paper-2",
+        "--space-2",
+        "--space-4",
+        "--text-small",
+        "--tracking-mono-tight"
+      ],
+      "hover": false
+    },
+    {
       "name": "m-sheet",
       "file": "src/styles/global.css",
       "tokensUsed": [
@@ -8443,6 +8941,7 @@
         "--space-1",
         "--space-2",
         "--space-3",
+        "--space-4",
         "--text-h3",
         "--text-micro",
         "--text-small",
@@ -8589,6 +9088,28 @@
       "hover": false
     },
     {
+      "name": "mega-card",
+      "file": "src/styles/global.css",
+      "tokensUsed": [
+        "--accent-text",
+        "--font-mono",
+        "--font-sans",
+        "--fw-medium",
+        "--hairline",
+        "--ink",
+        "--leading-body",
+        "--leading-relaxed",
+        "--muted",
+        "--paper-2",
+        "--space-2",
+        "--space-6",
+        "--text-body",
+        "--text-small",
+        "--tracking-mono-tight"
+      ],
+      "hover": true
+    },
+    {
       "name": "mega-col",
       "file": "src/styles/global.css",
       "tokensUsed": [
@@ -8596,6 +9117,7 @@
         "--leading-h3",
         "--space-2",
         "--space-3",
+        "--space-6",
         "--text-h3"
       ],
       "hover": false
@@ -8611,6 +9133,7 @@
         "--hairline-strong",
         "--ink",
         "--space-2",
+        "--space-6",
         "--text-small",
         "--tracking-mono-tight"
       ],
@@ -8654,7 +9177,6 @@
         "--leading-relaxed",
         "--muted",
         "--paper-2",
-        "--space-1",
         "--space-2",
         "--space-5",
         "--text-small",
@@ -8865,6 +9387,7 @@
         "--font-mono",
         "--font-sans",
         "--fw-medium",
+        "--fw-regular",
         "--fw-semibold",
         "--hairline",
         "--hairline-strong",
@@ -8873,12 +9396,14 @@
         "--leading-body",
         "--leading-h2",
         "--leading-h3",
+        "--leading-relaxed",
         "--muted",
         "--paper",
         "--paper-2",
         "--paper-3",
         "--paper-rgb",
         "--radius-sm",
+        "--space-1",
         "--space-2",
         "--space-3",
         "--space-4",
@@ -8889,7 +9414,9 @@
         "--text-body",
         "--text-h2",
         "--text-h3",
+        "--text-kicker",
         "--text-small",
+        "--tracking-caps",
         "--wrap-prose"
       ],
       "hover": false
@@ -9220,6 +9747,8 @@
       "name": "sec-paper-3",
       "file": "src/styles/global.css",
       "tokensUsed": [
+        "--ink-2",
+        "--muted-2",
         "--paper-3"
       ],
       "hover": false
@@ -9457,9 +9986,11 @@
         "--fw-medium",
         "--fw-regular",
         "--ink",
+        "--leading-body",
         "--leading-h2",
         "--leading-h3",
         "--space-4",
+        "--text-body",
         "--text-h2",
         "--text-title-lg"
       ],
@@ -9780,6 +10311,15 @@
   ],
   "duplicateClasses": [
     {
+      "signature": "animation:none",
+      "classes": [
+        "af-in",
+        "btn-spinner",
+        "marquee",
+        "track"
+      ]
+    },
+    {
       "signature": "color:var(--accent-text);font-family:var(--font-mono);font-size:var(--text-body);justify-self:end;opacity:0;transition:opacity var(--dur-hover), transform var(--dur-hover)",
       "classes": [
         "arr",
@@ -9791,13 +10331,6 @@
       "classes": [
         "arr",
         "case-row"
-      ]
-    },
-    {
-      "signature": "color:var(--accent-text);flex:none;font-size:var(--text-small)",
-      "classes": [
-        "arr",
-        "mega-link"
       ]
     },
     {
@@ -9821,6 +10354,20 @@
         "k",
         "mega-col-hd",
         "mega-featured"
+      ]
+    },
+    {
+      "signature": "color:var(--muted);font-size:var(--text-small);line-height:var(--leading-relaxed)",
+      "classes": [
+        "bd",
+        "m-card"
+      ]
+    },
+    {
+      "signature": "color:var(--muted);font-size:var(--text-small);line-height:var(--leading-relaxed);min-height:calc(var(--text-small) * var(--leading-relaxed) * 2)",
+      "classes": [
+        "bd",
+        "mega-card"
       ]
     },
     {
@@ -9941,14 +10488,6 @@
       ]
     },
     {
-      "signature": "animation:none",
-      "classes": [
-        "btn-spinner",
-        "marquee",
-        "track"
-      ]
-    },
-    {
       "signature": "box-shadow:0 12px 28px rgba(var(--ink-rgb), 0.10);transform:translateY(-1px)",
       "classes": [
         "btn",
@@ -10047,12 +10586,15 @@
       "classes": [
         "case-row",
         "client",
+        "cta",
         "dot",
         "featured",
         "hdr",
         "m-sheet-acc-col",
         "m-sheet-top",
+        "mega-card",
         "prose",
+        "ttl",
         "wm"
       ]
     },
@@ -10203,6 +10745,35 @@
       ]
     },
     {
+      "signature": "display:none",
+      "classes": [
+        "cta",
+        "cta-label-long",
+        "cta-label-short",
+        "editorial-prose__col",
+        "essay-prose",
+        "hdr",
+        "hdr-nav",
+        "is-open",
+        "m-sheet",
+        "mega",
+        "mega-scrim",
+        "page-pill-btn",
+        "page-pill-l",
+        "prose",
+        "reveal-curtain",
+        "scroll-morph__from"
+      ]
+    },
+    {
+      "signature": "display:inline",
+      "classes": [
+        "cta",
+        "cta-label-short",
+        "hdr"
+      ]
+    },
+    {
       "signature": "align-items:center;background:var(--ink);border-radius:var(--radius-pill);color:var(--paper);display:inline-flex;font-size:var(--text-small);font-weight:var(--fw-medium);gap:var(--space-2);letter-spacing:var(--tracking-body);padding:10px 18px;transition:background var(--dur-hover) var(--ease), transform var(--dur-hover) var(--ease), box-shadow var(--dur-hover) var(--ease)",
       "classes": [
         "cta",
@@ -10217,21 +10788,28 @@
       ]
     },
     {
-      "signature": "display:none",
+      "signature": "min-height:calc(var(--space-6) + var(--space-3));padding:var(--space-2) var(--space-3)",
       "classes": [
         "cta",
-        "hdr-end",
-        "hdr-nav",
-        "mega",
-        "mega-scrim",
-        "page-pill-btn",
-        "page-pill-l",
-        "reveal-curtain",
-        "scroll-morph__from"
+        "hdr-end"
       ]
     },
     {
-      "signature": "align-self:flex-start;margin-top:var(--space-1)",
+      "signature": "color:var(--accent-text);font-family:var(--font-mono);font-size:var(--text-small);letter-spacing:var(--tracking-mono-tight)",
+      "classes": [
+        "cta",
+        "m-card"
+      ]
+    },
+    {
+      "signature": "color:var(--ink);font-family:var(--font-mono);font-size:var(--text-small);letter-spacing:var(--tracking-mono-tight)",
+      "classes": [
+        "cta",
+        "mega-card"
+      ]
+    },
+    {
+      "signature": "align-self:flex-start;margin-top:auto",
       "classes": [
         "cta",
         "mega-featured"
@@ -10347,6 +10925,170 @@
       "classes": [
         "editorial-cell",
         "sec-paper"
+      ]
+    },
+    {
+      "signature": "border-top:1px solid var(--hairline-strong)",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "hline-strong",
+        "prose"
+      ]
+    },
+    {
+      "signature": "background:var(--paper-2);border-bottom:1px solid var(--hairline-strong);color:var(--ink);font-weight:var(--fw-semibold);white-space:nowrap",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "border-bottom-color:var(--hairline-strong)",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "border-bottom:1px solid var(--hairline-strong);padding:var(--space-4) 0",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "border-bottom:1px solid var(--hairline);padding:var(--space-3) var(--space-4);text-align:left;vertical-align:top",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "border-collapse:collapse;color:var(--ink);display:block;font-size:var(--text-small);line-height:var(--leading-relaxed);margin:var(--space-6) 0;max-width:100%;overflow-x:auto",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "border:0;padding:var(--space-1) 0",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "clip-path:inset(50%);height:1px;overflow:hidden;position:absolute;width:1px",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "color:var(--muted);content:attr(data-label);display:block;font-family:var(--font-mono);font-size:var(--text-kicker);font-weight:var(--fw-regular);letter-spacing:var(--tracking-caps);margin-bottom:var(--space-1);text-transform:uppercase",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "display:block;min-width:0",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "font-size:inherit;margin:0",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "font-size:var(--text-body);font-weight:var(--fw-semibold);padding-bottom:var(--space-2)",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "font-weight:var(--fw-medium)",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "min-width:11rem;padding:var(--space-3)",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "overflow-x:visible",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "white-space:normal",
+      "classes": [
+        "editorial-prose__col",
+        "essay-prose",
+        "prose"
+      ]
+    },
+    {
+      "signature": "background:rgba(var(--paper-rgb), 0.08);color:var(--paper)",
+      "classes": [
+        "editorial-prose__col",
+        "prose"
+      ]
+    },
+    {
+      "signature": "background:transparent;border:0;font-size:var(--text-small);padding:0",
+      "classes": [
+        "editorial-prose__col",
+        "prose"
+      ]
+    },
+    {
+      "signature": "background:var(--paper-3);border-radius:var(--radius-sm);border:1px solid var(--hairline);margin:0 0 var(--space-4);overflow-x:auto;padding:var(--space-4)",
+      "classes": [
+        "editorial-prose__col",
+        "prose"
+      ]
+    },
+    {
+      "signature": "border-bottom-color:rgba(var(--paper-rgb), 0.18)",
+      "classes": [
+        "editorial-prose__col",
+        "prose"
+      ]
+    },
+    {
+      "signature": "color:var(--paper)",
+      "classes": [
+        "editorial-prose__col",
+        "prose"
       ]
     },
     {
@@ -10471,14 +11213,24 @@
       ]
     },
     {
-      "signature": "aspect-ratio:5/4;background:var(--paper-2);border:1px solid var(--hairline);margin-top:var(--space-2);overflow:hidden;position:relative",
+      "signature": "aspect-ratio:7 / 3;background:var(--paper-2);border:1px solid var(--hairline);display:block;overflow:hidden;position:relative",
       "classes": [
         "img",
-        "mega-featured"
+        "m-card",
+        "mega-card"
       ]
     },
     {
       "signature": "height:100%;inset:0;object-fit:cover;position:absolute;width:100%",
+      "classes": [
+        "img",
+        "m-card",
+        "mega-card",
+        "mega-featured"
+      ]
+    },
+    {
+      "signature": "aspect-ratio:5/4;background:var(--paper-2);border:1px solid var(--hairline);margin-top:var(--space-2);overflow:hidden;position:relative",
       "classes": [
         "img",
         "mega-featured"
@@ -10774,7 +11526,9 @@
       "signature": "color:var(--ink);font-weight:var(--fw-medium)",
       "classes": [
         "lang-toggle",
-        "on"
+        "m-card",
+        "on",
+        "ttl"
       ]
     },
     {
@@ -10782,6 +11536,13 @@
       "classes": [
         "lang-toggle",
         "sep"
+      ]
+    },
+    {
+      "signature": "border-bottom:none;display:flex;flex-direction:column;gap:var(--space-2);margin-top:var(--space-4);padding:0",
+      "classes": [
+        "m-card",
+        "m-sheet-acc-col"
       ]
     },
     {
@@ -10852,6 +11613,36 @@
       "classes": [
         "mega-bottom",
         "mega-col-footer"
+      ]
+    },
+    {
+      "signature": "display:flex;flex-direction:column",
+      "classes": [
+        "mega-card",
+        "mega-col"
+      ]
+    },
+    {
+      "signature": "align-self:flex-start",
+      "classes": [
+        "mega-card",
+        "mega-col",
+        "mega-col-footer"
+      ]
+    },
+    {
+      "signature": "margin-bottom:var(--space-6)",
+      "classes": [
+        "mega-card",
+        "mega-col",
+        "mega-col-footer"
+      ]
+    },
+    {
+      "signature": "color:var(--ink);font-family:var(--font-sans);font-size:var(--text-body);font-weight:var(--fw-medium);letter-spacing:-0.008em;line-height:var(--leading-body)",
+      "classes": [
+        "mega-card",
+        "ttl"
       ]
     },
     {
@@ -11012,7 +11803,7 @@
   "scopedDuplicates": [
     {
       "signature": "background:var(--ink);color:var(--paper)",
-      "count": 116,
+      "count": 117,
       "files": [
         "src/components/sections/AboutStorySplit.astro",
         "src/components/sections/AnnouncementBanner.astro",
@@ -11129,12 +11920,13 @@
         "src/components/sections/TunnelStepNav.astro",
         "src/components/sections/UseCaseIndex.astro",
         "src/components/sections/VersusCompetitors.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
         "src/components/ui/organisms/CookiesBanner.astro"
       ]
     },
     {
       "signature": "display:flex;flex-direction:column",
-      "count": 25,
+      "count": 27,
       "files": [
         "src/components/sections/BentoGrid.astro",
         "src/components/sections/CaseCardGrid.astro",
@@ -11160,12 +11952,14 @@
         "src/components/sections/StatementOrbit.astro",
         "src/components/sections/StatsBento.astro",
         "src/components/ui/molecules/NewsletterSignup.astro",
-        "src/components/ui/organisms/Hero.astro"
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/Hero.astro",
+        "src/components/ui/organisms/ToolWidget.astro"
       ]
     },
     {
       "signature": "color:var(--accent-text);font-style:italic",
-      "count": 19,
+      "count": 18,
       "files": [
         "src/components/sections/BrandedCallout.astro",
         "src/components/sections/EcosystemPartners.astro",
@@ -11184,8 +11978,7 @@
         "src/components/sections/StatementOrbit.astro",
         "src/components/sections/TechStackBand.astro",
         "src/components/templates/EssayTemplate.astro",
-        "src/components/ui/organisms/BookSession.astro",
-        "src/components/ui/organisms/Hero.astro"
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -11236,6 +12029,27 @@
       ]
     },
     {
+      "signature": "display:flex;flex-wrap:wrap;gap:var(--space-3)",
+      "count": 15,
+      "files": [
+        "src/components/sections/HeroCapabilityBand.astro",
+        "src/components/sections/HeroCardCover.astro",
+        "src/components/sections/HeroEditorialKpi.astro",
+        "src/components/sections/HeroEditorialMasthead.astro",
+        "src/components/sections/HeroMastheadCard.astro",
+        "src/components/sections/HeroMediaMedallion.astro",
+        "src/components/sections/HeroNumeralCover.astro",
+        "src/components/sections/HeroScopeMinimap.astro",
+        "src/components/sections/HeroSplitMedia.astro",
+        "src/components/sections/HeroSummaryRail.astro",
+        "src/components/sections/HeroTechSignature.astro",
+        "src/components/sections/HeroThinMedia.astro",
+        "src/components/sections/HeroTrizone.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
+      ]
+    },
+    {
       "signature": "color:var(--accent-text);font-family:var(--font-display);font-weight:var(--fw-regular)",
       "count": 14,
       "files": [
@@ -11253,6 +12067,46 @@
         "src/components/sections/PainPoints.astro",
         "src/components/sections/TerminalMockupSection.astro",
         "src/components/sections/TerminalTableSection.astro"
+      ]
+    },
+    {
+      "signature": "gap:var(--space-7);grid-template-columns:1fr",
+      "count": 14,
+      "files": [
+        "src/components/sections/ArchitectureDiagram.astro",
+        "src/components/sections/CodeShowcase.astro",
+        "src/components/sections/CtaFormInline.astro",
+        "src/components/sections/DefinitionExtract.astro",
+        "src/components/sections/FeatureSplitMedia.astro",
+        "src/components/sections/FooterCtaBand.astro",
+        "src/components/sections/HeroAsymmetricGrid.astro",
+        "src/components/sections/HeroEditorialKpi.astro",
+        "src/components/sections/HeroEditorialMasthead.astro",
+        "src/components/sections/HeroScopeMinimap.astro",
+        "src/components/sections/PhotoCluster.astro",
+        "src/components/sections/TestimonialSingleSpotlight.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
+      ]
+    },
+    {
+      "signature": "list-style:none;margin:0;padding:0",
+      "count": 14,
+      "files": [
+        "src/components/sections/DecisionList.astro",
+        "src/components/sections/GuaranteeBlock.astro",
+        "src/components/sections/HeroAsymmetricGrid.astro",
+        "src/components/sections/HeroMediaMedallion.astro",
+        "src/components/sections/MethodTimeline.astro",
+        "src/components/sections/ObjectionHandler.astro",
+        "src/components/sections/PainSeverityList.astro",
+        "src/components/sections/ProcessSteps.astro",
+        "src/components/sections/TimelineBlock.astro",
+        "src/components/templates/EssayTemplate.astro",
+        "src/components/ui/molecules/FitColumns.astro",
+        "src/components/ui/molecules/TableOfContents.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro"
       ]
     },
     {
@@ -11275,25 +12129,6 @@
       ]
     },
     {
-      "signature": "display:flex;flex-wrap:wrap;gap:var(--space-3)",
-      "count": 13,
-      "files": [
-        "src/components/sections/HeroCapabilityBand.astro",
-        "src/components/sections/HeroCardCover.astro",
-        "src/components/sections/HeroEditorialKpi.astro",
-        "src/components/sections/HeroEditorialMasthead.astro",
-        "src/components/sections/HeroMastheadCard.astro",
-        "src/components/sections/HeroMediaMedallion.astro",
-        "src/components/sections/HeroNumeralCover.astro",
-        "src/components/sections/HeroScopeMinimap.astro",
-        "src/components/sections/HeroSplitMedia.astro",
-        "src/components/sections/HeroSummaryRail.astro",
-        "src/components/sections/HeroTechSignature.astro",
-        "src/components/sections/HeroThinMedia.astro",
-        "src/components/sections/HeroTrizone.astro"
-      ]
-    },
-    {
       "signature": "flex:1 1 auto;justify-content:center",
       "count": 13,
       "files": [
@@ -11313,6 +12148,25 @@
       ]
     },
     {
+      "signature": "gap:var(--space-6);grid-template-columns:1fr",
+      "count": 13,
+      "files": [
+        "src/components/sections/CtaNewsletterFooter.astro",
+        "src/components/sections/FeatureGrid.astro",
+        "src/components/sections/FeatureTabs.astro",
+        "src/components/sections/FeatureZigzag.astro",
+        "src/components/sections/HeroGrid12.astro",
+        "src/components/sections/HeroHubStats.astro",
+        "src/components/sections/HeroSummaryRail.astro",
+        "src/components/sections/ManifestoAct.astro",
+        "src/components/sections/PhotoCluster.astro",
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro"
+      ]
+    },
+    {
       "signature": "color:var(--accent-text);font-family:var(--font-display);font-style:italic;font-weight:var(--fw-regular);letter-spacing:var(--tracking-display)",
       "count": 12,
       "files": [
@@ -11328,6 +12182,24 @@
         "src/components/sections/HeroStackRhythm.astro",
         "src/components/sections/HeroTunnelStep.astro",
         "src/components/sections/ProblemStatement.astro"
+      ]
+    },
+    {
+      "signature": "display:block;height:100%;object-fit:cover;width:100%",
+      "count": 12,
+      "files": [
+        "src/components/sections/ArticleGrid.astro",
+        "src/components/sections/CaseSpotlight.astro",
+        "src/components/sections/FeatureSplitMedia.astro",
+        "src/components/sections/HeroCentered.astro",
+        "src/components/sections/HeroSplit.astro",
+        "src/components/sections/HorizontalShowcase.astro",
+        "src/components/sections/MediaSwapBand.astro",
+        "src/components/sections/ScrollGallery.astro",
+        "src/components/sections/TeamBioGrid.astro",
+        "src/components/sections/TestimonialSingleSpotlight.astro",
+        "src/components/sections/TestimonialWall.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -11364,59 +12236,6 @@
         "src/components/sections/MethodStepline.astro",
         "src/components/sections/PainSeverityList.astro",
         "src/components/sections/StatementOrbit.astro"
-      ]
-    },
-    {
-      "signature": "gap:var(--space-7);grid-template-columns:1fr",
-      "count": 12,
-      "files": [
-        "src/components/sections/ArchitectureDiagram.astro",
-        "src/components/sections/CodeShowcase.astro",
-        "src/components/sections/CtaFormInline.astro",
-        "src/components/sections/DefinitionExtract.astro",
-        "src/components/sections/FeatureSplitMedia.astro",
-        "src/components/sections/FooterCtaBand.astro",
-        "src/components/sections/HeroAsymmetricGrid.astro",
-        "src/components/sections/HeroEditorialKpi.astro",
-        "src/components/sections/HeroEditorialMasthead.astro",
-        "src/components/sections/HeroScopeMinimap.astro",
-        "src/components/sections/PhotoCluster.astro",
-        "src/components/sections/TestimonialSingleSpotlight.astro"
-      ]
-    },
-    {
-      "signature": "list-style:none;margin:0;padding:0",
-      "count": 12,
-      "files": [
-        "src/components/sections/DecisionList.astro",
-        "src/components/sections/GuaranteeBlock.astro",
-        "src/components/sections/HeroAsymmetricGrid.astro",
-        "src/components/sections/HeroMediaMedallion.astro",
-        "src/components/sections/MethodTimeline.astro",
-        "src/components/sections/ObjectionHandler.astro",
-        "src/components/sections/PainSeverityList.astro",
-        "src/components/sections/ProcessSteps.astro",
-        "src/components/sections/TimelineBlock.astro",
-        "src/components/templates/EssayTemplate.astro",
-        "src/components/ui/molecules/FitColumns.astro",
-        "src/components/ui/molecules/TableOfContents.astro"
-      ]
-    },
-    {
-      "signature": "display:block;height:100%;object-fit:cover;width:100%",
-      "count": 11,
-      "files": [
-        "src/components/sections/ArticleGrid.astro",
-        "src/components/sections/CaseSpotlight.astro",
-        "src/components/sections/FeatureSplitMedia.astro",
-        "src/components/sections/HeroCentered.astro",
-        "src/components/sections/HeroSplit.astro",
-        "src/components/sections/HorizontalShowcase.astro",
-        "src/components/sections/MediaSwapBand.astro",
-        "src/components/sections/ScrollGallery.astro",
-        "src/components/sections/TeamBioGrid.astro",
-        "src/components/sections/TestimonialSingleSpotlight.astro",
-        "src/components/sections/TestimonialWall.astro"
       ]
     },
     {
@@ -11498,21 +12317,6 @@
       ]
     },
     {
-      "signature": "gap:var(--space-6);grid-template-columns:1fr",
-      "count": 9,
-      "files": [
-        "src/components/sections/CtaNewsletterFooter.astro",
-        "src/components/sections/FeatureGrid.astro",
-        "src/components/sections/FeatureTabs.astro",
-        "src/components/sections/FeatureZigzag.astro",
-        "src/components/sections/HeroGrid12.astro",
-        "src/components/sections/HeroHubStats.astro",
-        "src/components/sections/HeroSummaryRail.astro",
-        "src/components/sections/ManifestoAct.astro",
-        "src/components/sections/PhotoCluster.astro"
-      ]
-    },
-    {
       "signature": "align-items:center;text-align:center",
       "count": 8,
       "files": [
@@ -11569,6 +12373,20 @@
       ]
     },
     {
+      "signature": "gap:var(--space-5);grid-template-columns:1fr",
+      "count": 8,
+      "files": [
+        "src/components/sections/HeroCardCover.astro",
+        "src/components/sections/HeroMastheadCard.astro",
+        "src/components/sections/HeroSplitMedia.astro",
+        "src/components/sections/HeroThinMedia.astro",
+        "src/components/ui/molecules/AuthorCard.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro"
+      ]
+    },
+    {
       "signature": "gap:var(--space-8);grid-template-columns:1fr",
       "count": 8,
       "files": [
@@ -11607,6 +12425,19 @@
         "src/components/sections/PainSeverityList.astro",
         "src/components/sections/StatementOrbit.astro",
         "src/components/sections/StatsBento.astro"
+      ]
+    },
+    {
+      "signature": "border:0;clip:rect(0,0,0,0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;white-space:nowrap;width:1px",
+      "count": 7,
+      "files": [
+        "src/components/footer/Footer.astro",
+        "src/components/sections/ArticleGrid.astro",
+        "src/components/sections/ContactForm.astro",
+        "src/components/sections/CtaFormInline.astro",
+        "src/components/sections/RelatedCardsBand.astro",
+        "src/components/ui/molecules/NewsletterSignup.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -11652,38 +12483,25 @@
       "signature": "display:flex;flex-direction:column;gap:var(--space-1)",
       "count": 7,
       "files": [
-        "src/components/header/Header.astro",
         "src/components/sections/HeroAtlas.astro",
         "src/components/sections/HeroHubStats.astro",
         "src/components/sections/HeroMastheadCard.astro",
         "src/components/sections/MediaSwapBand.astro",
         "src/components/sections/TestimonialBlock.astro",
-        "src/components/sections/TestimonialSingleSpotlight.astro"
+        "src/components/sections/TestimonialSingleSpotlight.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
       ]
     },
     {
-      "signature": "margin:0 auto;max-width:1240px;padding:0 var(--gut)",
-      "count": 7,
-      "files": [
-        "src/components/sections/CtaFinal.astro",
-        "src/components/sections/EditorialTableBlock.astro",
-        "src/components/sections/TeamCardGrid.astro",
-        "src/components/sections/TechCapabilitiesSpecs.astro",
-        "src/components/sections/TechIntegrationFlow.astro",
-        "src/components/sections/TechPositioningSplit.astro",
-        "src/components/sections/TechWhenDual.astro"
-      ]
-    },
-    {
-      "signature": "border:0;clip:rect(0,0,0,0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;white-space:nowrap;width:1px",
+      "signature": "color:var(--accent-text);text-decoration:underline;text-underline-offset:3px",
       "count": 6,
       "files": [
-        "src/components/footer/Footer.astro",
-        "src/components/sections/ArticleGrid.astro",
-        "src/components/sections/ContactForm.astro",
-        "src/components/sections/CtaFormInline.astro",
-        "src/components/sections/RelatedCardsBand.astro",
-        "src/components/ui/molecules/NewsletterSignup.astro"
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro"
       ]
     },
     {
@@ -11694,18 +12512,6 @@
         "src/components/sections/HeroCapabilityBand.astro",
         "src/components/sections/HeroHome.astro",
         "src/components/sections/HeroScopeMinimap.astro",
-        "src/components/sections/HeroTrizone.astro",
-        "src/components/ui/organisms/Hero.astro"
-      ]
-    },
-    {
-      "signature": "color:var(--ink);font-family:var(--font-sans);font-size:var(--text-small);line-height:var(--leading-lede);text-wrap:balance",
-      "count": 6,
-      "files": [
-        "src/components/sections/HeroCapabilityBand.astro",
-        "src/components/sections/HeroEditorialKpi.astro",
-        "src/components/sections/HeroHome.astro",
-        "src/components/sections/HeroTechSignature.astro",
         "src/components/sections/HeroTrizone.astro",
         "src/components/ui/organisms/Hero.astro"
       ]
@@ -11735,6 +12541,18 @@
       ]
     },
     {
+      "signature": "display:flex;flex-direction:column;gap:var(--space-3)",
+      "count": 6,
+      "files": [
+        "src/components/sections/ComparisonDuo.astro",
+        "src/components/sections/CtaNewsletterFooter.astro",
+        "src/components/sections/ScrollGallery.astro",
+        "src/components/sections/StackCards.astro",
+        "src/components/templates/EssayTemplate.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro"
+      ]
+    },
+    {
       "signature": "margin-inline-start:auto;text-align:end",
       "count": 6,
       "files": [
@@ -11744,6 +12562,30 @@
         "src/components/sections/MethodTimeline.astro",
         "src/components/sections/PricingCards.astro",
         "src/components/sections/SystemFlow.astro"
+      ]
+    },
+    {
+      "signature": "margin:0 auto;max-width:1240px;padding:0 var(--gut)",
+      "count": 6,
+      "files": [
+        "src/components/sections/CtaFinal.astro",
+        "src/components/sections/EditorialTableBlock.astro",
+        "src/components/sections/TeamCardGrid.astro",
+        "src/components/sections/TechCapabilitiesSpecs.astro",
+        "src/components/sections/TechIntegrationFlow.astro",
+        "src/components/sections/TechPositioningSplit.astro"
+      ]
+    },
+    {
+      "signature": "outline-offset:2px;outline:2px solid var(--accent-text)",
+      "count": 6,
+      "files": [
+        "src/components/templates/LeadMagnetLanding.astro",
+        "src/components/ui/molecules/SiloFilter.astro",
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -11780,6 +12622,17 @@
       ]
     },
     {
+      "signature": "color:var(--ink);font-family:var(--font-sans);font-size:var(--text-small);line-height:var(--leading-lede);text-wrap:balance",
+      "count": 5,
+      "files": [
+        "src/components/sections/HeroCapabilityBand.astro",
+        "src/components/sections/HeroEditorialKpi.astro",
+        "src/components/sections/HeroHome.astro",
+        "src/components/sections/HeroTechSignature.astro",
+        "src/components/sections/HeroTrizone.astro"
+      ]
+    },
+    {
       "signature": "color:var(--muted);font-family:var(--font-sans);font-size:var(--text-small);line-height:var(--leading-relaxed);margin:0",
       "count": 5,
       "files": [
@@ -11802,17 +12655,6 @@
       ]
     },
     {
-      "signature": "display:flex;flex-direction:column;gap:var(--space-3)",
-      "count": 5,
-      "files": [
-        "src/components/sections/ComparisonDuo.astro",
-        "src/components/sections/CtaNewsletterFooter.astro",
-        "src/components/sections/ScrollGallery.astro",
-        "src/components/sections/StackCards.astro",
-        "src/components/templates/EssayTemplate.astro"
-      ]
-    },
-    {
       "signature": "display:inline-block;margin-bottom:var(--space-3)",
       "count": 5,
       "files": [
@@ -11824,17 +12666,6 @@
       ]
     },
     {
-      "signature": "font-family:var(--font-sans);font-size:var(--text-h1);font-weight:var(--fw-medium);letter-spacing:-0.018em;line-height:var(--leading-h1);margin:var(--space-2) 0 0",
-      "count": 5,
-      "files": [
-        "src/components/sections/EditorialTableBlock.astro",
-        "src/components/sections/PainPoints.astro",
-        "src/components/sections/TechCapabilitiesSpecs.astro",
-        "src/components/sections/TechIntegrationFlow.astro",
-        "src/components/sections/TechWhenDual.astro"
-      ]
-    },
-    {
       "signature": "font-family:var(--font-sans);font-size:var(--text-h1);font-weight:var(--fw-semibold);letter-spacing:-0.015em;line-height:var(--leading-h1);margin:0 0 var(--space-5);max-width:16ch",
       "count": 5,
       "files": [
@@ -11843,17 +12674,6 @@
         "src/components/sections/HeroScopeMinimap.astro",
         "src/components/sections/HeroSummaryRail.astro",
         "src/components/sections/HeroTechSignature.astro"
-      ]
-    },
-    {
-      "signature": "gap:var(--space-5);grid-template-columns:1fr",
-      "count": 5,
-      "files": [
-        "src/components/sections/HeroCardCover.astro",
-        "src/components/sections/HeroMastheadCard.astro",
-        "src/components/sections/HeroSplitMedia.astro",
-        "src/components/sections/HeroThinMedia.astro",
-        "src/components/ui/molecules/AuthorCard.astro"
       ]
     },
     {
@@ -11968,6 +12788,16 @@
       ]
     },
     {
+      "signature": "color:var(--ink);font-weight:var(--fw-medium)",
+      "count": 4,
+      "files": [
+        "src/components/sections/HeroCentered.astro",
+        "src/components/sections/ListIndexSection.astro",
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
       "signature": "color:var(--ink);height:88px;opacity:0.18;pointer-events:none;position:absolute;right:calc(var(--gut) * 2);top:calc(var(--header-height) + var(--space-7));user-select:none;width:88px;z-index:0",
       "count": 4,
       "files": [
@@ -11998,6 +12828,16 @@
       ]
     },
     {
+      "signature": "color:var(--muted);font-family:var(--font-mono);font-size:var(--text-small);letter-spacing:var(--tracking-mono)",
+      "count": 4,
+      "files": [
+        "src/components/sections/CodeShowcase.astro",
+        "src/components/sections/ResourceCardGrid.astro",
+        "src/components/sections/TestimonialWall.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
+      ]
+    },
+    {
       "signature": "color:var(--muted);font-family:var(--font-sans);font-size:var(--text-small);line-height:var(--leading-body);margin:0;max-width:52ch",
       "count": 4,
       "files": [
@@ -12008,6 +12848,16 @@
       ]
     },
     {
+      "signature": "color:var(--muted);font-size:var(--text-small)",
+      "count": 4,
+      "files": [
+        "src/components/sections/TerminalMockupSection.astro",
+        "src/components/seo/PageUpdated.astro",
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro"
+      ]
+    },
+    {
       "signature": "color:var(--paper);opacity:0.22",
       "count": 4,
       "files": [
@@ -12015,6 +12865,16 @@
         "src/components/sections/HeroHubStats.astro",
         "src/components/sections/HeroScopeMinimap.astro",
         "src/components/sections/HeroThinMedia.astro"
+      ]
+    },
+    {
+      "signature": "display:block;height:auto;width:100%",
+      "count": 4,
+      "files": [
+        "src/components/sections/HeroOfferDetail.astro",
+        "src/components/sections/OfferRail.astro",
+        "src/components/sections/ServicesGrid.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro"
       ]
     },
     {
@@ -12087,6 +12947,15 @@
       ]
     },
     {
+      "signature": "align-items:center;display:grid;gap:var(--space-10);grid-template-columns:1.2fr 1fr",
+      "count": 3,
+      "files": [
+        "src/components/sections/CtaFormInline.astro",
+        "src/components/sections/NewsletterBand.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
+      ]
+    },
+    {
       "signature": "align-items:flex-start;flex-direction:column",
       "count": 3,
       "files": [
@@ -12123,15 +12992,6 @@
       ]
     },
     {
-      "signature": "border-bottom:0;padding-bottom:0",
-      "count": 3,
-      "files": [
-        "src/components/sections/HeroEditorialKpi.astro",
-        "src/components/sections/HeroOfferDetail.astro",
-        "src/components/ui/organisms/Hero.astro"
-      ]
-    },
-    {
       "signature": "border-bottom:1px solid var(--hairline);border-right:1px solid var(--hairline);display:flex;flex-direction:column;gap:var(--space-1);padding:var(--space-3) var(--space-3) var(--space-3) 0",
       "count": 3,
       "files": [
@@ -12141,12 +13001,30 @@
       ]
     },
     {
+      "signature": "border-bottom:1px solid var(--hairline);padding:calc(var(--header-height) + var(--space-8)) var(--space-6) var(--space-9)",
+      "count": 3,
+      "files": [
+        "src/components/sections/HeroCentered.astro",
+        "src/components/sections/HeroSplit.astro",
+        "src/components/sections/ListIndexSection.astro"
+      ]
+    },
+    {
       "signature": "border-color:var(--accent-text);transform:translateY(-3px)",
       "count": 3,
       "files": [
         "src/components/sections/PricingCards.astro",
         "src/components/sections/PricingToggle.astro",
         "src/components/ui/molecules/PricingTier.astro"
+      ]
+    },
+    {
+      "signature": "border-color:var(--ink);color:var(--ink)",
+      "count": 3,
+      "files": [
+        "src/components/sections/CourseCatalogTable.astro",
+        "src/components/ui/organisms/CookiesBanner.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -12213,15 +13091,6 @@
       ]
     },
     {
-      "signature": "color:var(--muted);font-family:var(--font-mono);font-size:var(--text-small);letter-spacing:var(--tracking-mono)",
-      "count": 3,
-      "files": [
-        "src/components/sections/CodeShowcase.astro",
-        "src/components/sections/ResourceCardGrid.astro",
-        "src/components/sections/TestimonialWall.astro"
-      ]
-    },
-    {
       "signature": "color:var(--muted);font-family:var(--font-sans);font-size:var(--text-body);line-height:var(--leading-relaxed);margin:0",
       "count": 3,
       "files": [
@@ -12231,12 +13100,12 @@
       ]
     },
     {
-      "signature": "display:block;height:auto;width:100%",
+      "signature": "color:var(--muted);font-size:var(--text-body);line-height:1.6;margin:0",
       "count": 3,
       "files": [
-        "src/components/sections/HeroOfferDetail.astro",
-        "src/components/sections/OfferRail.astro",
-        "src/components/sections/ServicesGrid.astro"
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
       ]
     },
     {
@@ -12246,6 +13115,24 @@
         "src/components/sections/FitColumnsSection.astro",
         "src/components/sections/ProblemStatement.astro",
         "src/components/sections/RelatedCardsBand.astro"
+      ]
+    },
+    {
+      "signature": "display:flex;flex-direction:column;gap:var(--space-1);min-width:0",
+      "count": 3,
+      "files": [
+        "src/components/sections/CaseCardGrid.astro",
+        "src/components/sections/TestimonialWall.astro",
+        "src/components/templates/EssayTemplate.astro"
+      ]
+    },
+    {
+      "signature": "display:flex;flex-direction:column;gap:var(--space-6)",
+      "count": 3,
+      "files": [
+        "src/components/sections/HeroEditorialMasthead.astro",
+        "src/components/sections/HeroMediaMedallion.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro"
       ]
     },
     {
@@ -12282,6 +13169,33 @@
         "src/components/sections/CtaFinal.astro",
         "src/components/sections/HeroMagazineCover.astro",
         "src/components/ui/organisms/BookSession.astro"
+      ]
+    },
+    {
+      "signature": "flex:1 1 100%;justify-content:center",
+      "count": 3,
+      "files": [
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
+      ]
+    },
+    {
+      "signature": "font-family:var(--font-sans);font-size:var(--text-h1);font-weight:var(--fw-medium);letter-spacing:-0.018em;line-height:var(--leading-h1);margin:var(--space-2) 0 0",
+      "count": 3,
+      "files": [
+        "src/components/sections/PainPoints.astro",
+        "src/components/sections/TechCapabilitiesSpecs.astro",
+        "src/components/sections/TechIntegrationFlow.astro"
+      ]
+    },
+    {
+      "signature": "font-family:var(--font-sans);font-size:var(--text-h2);font-weight:var(--fw-medium);letter-spacing:-0.018em;line-height:var(--leading-h2);margin:var(--space-2) 0 0",
+      "count": 3,
+      "files": [
+        "src/components/sections/EditorialTableBlock.astro",
+        "src/components/sections/TechWhenDual.astro",
+        "src/components/sections/WorkflowTable.astro"
       ]
     },
     {
@@ -12378,6 +13292,14 @@
       ]
     },
     {
+      "signature": "accent-color:var(--ink);flex-shrink:0;height:15px;margin:3px 0 0;width:15px",
+      "count": 2,
+      "files": [
+        "src/components/sections/CtaFormInline.astro",
+        "src/components/ui/organisms/conversion/LeadCapture.astro"
+      ]
+    },
+    {
       "signature": "align-items:baseline;border-bottom:1px solid var(--hairline);display:flex;flex-wrap:wrap;gap:var(--space-3);justify-content:space-between;margin-bottom:var(--space-6);padding-bottom:var(--space-4)",
       "count": 2,
       "files": [
@@ -12410,11 +13332,11 @@
       ]
     },
     {
-      "signature": "align-items:center;display:flex;position:relative",
+      "signature": "align-items:center;display:flex;flex-wrap:wrap;gap:var(--space-2)",
       "count": 2,
       "files": [
-        "src/components/sections/StepsHorizontal.astro",
-        "src/components/ui/organisms/ToolWidget.astro"
+        "src/components/ui/molecules/ShareButtons.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -12423,14 +13345,6 @@
       "files": [
         "src/components/sections/HeroMediaMedallion.astro",
         "src/components/sections/HeroSplitMedia.astro"
-      ]
-    },
-    {
-      "signature": "align-items:center;display:grid;gap:var(--space-10);grid-template-columns:1.2fr 1fr",
-      "count": 2,
-      "files": [
-        "src/components/sections/CtaFormInline.astro",
-        "src/components/sections/NewsletterBand.astro"
       ]
     },
     {
@@ -12471,6 +13385,14 @@
       "files": [
         "src/components/sections/MediaSwapBand.astro",
         "src/components/sections/ScrollGallery.astro"
+      ]
+    },
+    {
+      "signature": "align-items:start;display:grid;gap:var(--space-8);grid-template-columns:minmax(260px, 340px) minmax(0, 1fr)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
       ]
     },
     {
@@ -12538,6 +13460,14 @@
       ]
     },
     {
+      "signature": "background:transparent !important;border:0 !important;padding:0 !important",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
       "signature": "background:var(--accent-sur-clair);border-radius:var(--radius-pill);color:var(--paper);font-family:var(--font-mono);font-size:var(--text-small);left:var(--space-5);letter-spacing:0.14em;padding:var(--space-2) var(--space-3);position:absolute;text-transform:uppercase;top:-12px",
       "count": 2,
       "files": [
@@ -12578,6 +13508,14 @@
       ]
     },
     {
+      "signature": "background:var(--ink);border-color:var(--ink);color:var(--paper)",
+      "count": 2,
+      "files": [
+        "src/components/ui/molecules/SiloFilter.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
+      ]
+    },
+    {
       "signature": "background:var(--ink);color:var(--paper);padding-block:var(--section-base)",
       "count": 2,
       "files": [
@@ -12586,11 +13524,27 @@
       ]
     },
     {
+      "signature": "background:var(--ink);display:block;height:100%",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
+      ]
+    },
+    {
       "signature": "background:var(--paper-2);border-top-color:var(--accent-text);box-shadow:0 12px 36px rgba(var(--ink-rgb), 0.06);transform:translateY(-2px)",
       "count": 2,
       "files": [
         "src/components/sections/CaseFeaturedGrid.astro",
         "src/components/sections/SectorCardGrid.astro"
+      ]
+    },
+    {
+      "signature": "background:var(--paper-2);border-top:1px solid var(--hairline-strong);padding:var(--space-8) 0 var(--space-10)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
       ]
     },
     {
@@ -12618,6 +13572,14 @@
       ]
     },
     {
+      "signature": "background:var(--paper-3);display:block;height:8px",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
+      ]
+    },
+    {
       "signature": "background:var(--paper);border-radius:14px;border:1px solid var(--hairline-strong);display:flex;flex-direction:column;gap:var(--space-5);padding:var(--space-7) var(--space-6);position:relative;transition:border-color var(--dur-trim) var(--ease), transform var(--dur-hover) var(--ease)",
       "count": 2,
       "files": [
@@ -12642,14 +13604,6 @@
       ]
     },
     {
-      "signature": "border-block:1px solid var(--hairline);padding-block:var(--section-grand)",
-      "count": 2,
-      "files": [
-        "src/components/sections/FooterCtaBand.astro",
-        "src/components/sections/TestimonialSingleSpotlight.astro"
-      ]
-    },
-    {
       "signature": "border-bottom-color:rgba(var(--paper-rgb), .14);border-top-color:rgba(var(--paper-rgb), .14)",
       "count": 2,
       "files": [
@@ -12663,6 +13617,22 @@
       "files": [
         "src/components/sections/FeatureTabs.astro",
         "src/components/sections/OfferRail.astro"
+      ]
+    },
+    {
+      "signature": "border-bottom:0;padding-bottom:0",
+      "count": 2,
+      "files": [
+        "src/components/sections/HeroEditorialKpi.astro",
+        "src/components/sections/HeroOfferDetail.astro"
+      ]
+    },
+    {
+      "signature": "border-bottom:1px solid var(--hairline-strong);padding:var(--space-3) 0",
+      "count": 2,
+      "files": [
+        "src/components/templates/LeadMagnetLanding.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
       ]
     },
     {
@@ -12687,14 +13657,6 @@
       "files": [
         "src/components/sections/HeroEditorialKpi.astro",
         "src/components/sections/HeroTrizone.astro"
-      ]
-    },
-    {
-      "signature": "border-bottom:1px solid var(--hairline);padding:140px var(--space-6) var(--space-9)",
-      "count": 2,
-      "files": [
-        "src/components/sections/HeroSplit.astro",
-        "src/components/sections/ListIndexSection.astro"
       ]
     },
     {
@@ -12730,11 +13692,11 @@
       ]
     },
     {
-      "signature": "border-color:var(--ink);color:var(--ink)",
+      "signature": "border-color:var(--ink);outline:none",
       "count": 2,
       "files": [
-        "src/components/sections/CourseCatalogTable.astro",
-        "src/components/ui/organisms/CookiesBanner.astro"
+        "src/components/ui/molecules/NewsletterSignup.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -12794,6 +13756,14 @@
       ]
     },
     {
+      "signature": "border-top:1px solid var(--hairline-strong);display:flex;flex-direction:column;gap:var(--space-2);padding-top:var(--space-3)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
       "signature": "border-top:1px solid var(--hairline);display:flex;flex-direction:column;list-style:none;margin:0;padding:0",
       "count": 2,
       "files": [
@@ -12818,11 +13788,51 @@
       ]
     },
     {
+      "signature": "border-top:1px solid var(--ink);color:var(--muted);font-size:var(--text-small);line-height:1.55;margin:var(--space-5) 0 0;padding-top:var(--space-5)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
       "signature": "border-top:none;padding-top:0",
       "count": 2,
       "files": [
         "src/components/sections/ComparisonPricingCallout.astro",
         "src/components/sections/TrustLegalSection.astro"
+      ]
+    },
+    {
+      "signature": "border:0;clip:rect(0, 0, 0, 0);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;white-space:nowrap;width:1px",
+      "count": 2,
+      "files": [
+        "src/components/sections/CtaNewsletterFooter.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
+      ]
+    },
+    {
+      "signature": "clip-path:inset(50%);height:1px;overflow:hidden;position:absolute;white-space:nowrap;width:1px",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/audit/TaskMap.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
+      ]
+    },
+    {
+      "signature": "color:var(--accent-text);display:block;font-family:var(--font-mono);font-size:var(--text-small);letter-spacing:var(--tracking-mono);margin-bottom:var(--space-4);text-transform:uppercase",
+      "count": 2,
+      "files": [
+        "src/components/sections/HeroCentered.astro",
+        "src/components/ui/organisms/ToolWidget.astro"
+      ]
+    },
+    {
+      "signature": "color:var(--accent-text);display:block;font-size:var(--text-small);font-weight:var(--fw-medium);letter-spacing:0;margin-bottom:var(--space-1)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
       ]
     },
     {
@@ -12962,14 +13972,6 @@
       ]
     },
     {
-      "signature": "color:var(--ink-2);font-style:italic",
-      "count": 2,
-      "files": [
-        "src/components/sections/HeroHome.astro",
-        "src/components/ui/organisms/Hero.astro"
-      ]
-    },
-    {
       "signature": "color:var(--ink);font-family:var(--font-sans);font-size:var(--text-body);line-height:var(--leading-relaxed);margin:0",
       "count": 2,
       "files": [
@@ -13026,14 +14028,6 @@
       ]
     },
     {
-      "signature": "color:var(--ink);font-weight:var(--fw-medium)",
-      "count": 2,
-      "files": [
-        "src/components/sections/HeroCentered.astro",
-        "src/components/sections/ListIndexSection.astro"
-      ]
-    },
-    {
       "signature": "color:var(--ink);height:100%;object-fit:contain;position:relative;width:100%",
       "count": 2,
       "files": [
@@ -13050,6 +14044,14 @@
       ]
     },
     {
+      "signature": "color:var(--muted);content:'\\2192 '",
+      "count": 2,
+      "files": [
+        "src/components/editorial/KeyMetric.astro",
+        "src/components/sections/MetricShift.astro"
+      ]
+    },
+    {
       "signature": "color:var(--muted);display:flex;flex-wrap:wrap;font-family:var(--font-mono);font-size:var(--text-small);gap:var(--space-3);letter-spacing:0.1em;text-transform:uppercase",
       "count": 2,
       "files": [
@@ -13063,6 +14065,14 @@
       "files": [
         "src/components/sections/FaqAccordion.astro",
         "src/components/sections/FaqCtaAside.astro"
+      ]
+    },
+    {
+      "signature": "color:var(--muted);font-family:var(--font-mono)",
+      "count": 2,
+      "files": [
+        "src/components/ui/molecules/SiloFilter.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -13111,6 +14121,14 @@
       "files": [
         "src/components/sections/HeroBaselineStats.astro",
         "src/components/sections/HeroMediaMedallion.astro"
+      ]
+    },
+    {
+      "signature": "color:var(--muted);font-family:var(--font-mono);font-size:var(--text-small);letter-spacing:var(--tracking-mono-tight);margin:var(--space-3) 0 0",
+      "count": 2,
+      "files": [
+        "src/components/sections/NewsletterBand.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -13202,6 +14220,22 @@
       ]
     },
     {
+      "signature": "color:var(--muted);font-size:var(--text-small);line-height:var(--leading-body)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/ContactConversion.astro",
+        "src/components/ui/organisms/conversion/ResourceLinks.astro"
+      ]
+    },
+    {
+      "signature": "color:var(--muted);opacity:1",
+      "count": 2,
+      "files": [
+        "src/components/header/Header.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
+      ]
+    },
+    {
       "signature": "color:var(--muted);text-decoration:none",
       "count": 2,
       "files": [
@@ -13250,6 +14284,22 @@
       ]
     },
     {
+      "signature": "display:block;max-width:none;padding:0",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
+      "signature": "display:block;width:100%",
+      "count": 2,
+      "files": [
+        "src/components/editorial/EditorialTable.astro",
+        "src/components/sections/ComparisonTable.astro"
+      ]
+    },
+    {
       "signature": "display:flex;flex-direction:column;gap:10px",
       "count": 2,
       "files": [
@@ -13258,11 +14308,11 @@
       ]
     },
     {
-      "signature": "display:flex;flex-direction:column;gap:var(--space-1);min-width:0",
+      "signature": "display:flex;flex-direction:column;gap:var(--space-2);list-style:none;margin:0;padding:0",
       "count": 2,
       "files": [
-        "src/components/sections/CaseCardGrid.astro",
-        "src/components/sections/TestimonialWall.astro"
+        "src/components/sections/PersonaAttributesGrid.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
       ]
     },
     {
@@ -13282,11 +14332,11 @@
       ]
     },
     {
-      "signature": "display:flex;flex-direction:column;gap:var(--space-6)",
+      "signature": "display:flex;flex-direction:column;gap:var(--space-4);position:sticky;top:calc(var(--header-height) + var(--space-5))",
       "count": 2,
       "files": [
-        "src/components/sections/HeroEditorialMasthead.astro",
-        "src/components/sections/HeroMediaMedallion.astro"
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
       ]
     },
     {
@@ -13322,6 +14372,14 @@
       ]
     },
     {
+      "signature": "display:flex;flex-wrap:wrap;gap:var(--space-2)",
+      "count": 2,
+      "files": [
+        "src/components/ui/molecules/TechPillRow.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
+      ]
+    },
+    {
       "signature": "display:flex;flex-wrap:wrap;gap:var(--space-2);list-style:none;margin:0 0 var(--space-7);padding:0",
       "count": 2,
       "files": [
@@ -13335,6 +14393,14 @@
       "files": [
         "src/components/sections/CaseSpotlight.astro",
         "src/components/sections/DefinitionExtract.astro"
+      ]
+    },
+    {
+      "signature": "display:grid;gap:var(--space-2);grid-template-columns:repeat(2, minmax(0, 1fr))",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/ResourcesHub.astro"
       ]
     },
     {
@@ -13370,19 +14436,19 @@
       ]
     },
     {
-      "signature": "font-family:var(--font-display);font-size:var(--text-h1);font-weight:var(--fw-regular);letter-spacing:var(--tracking-display, -0.025em);line-height:var(--leading-h1, .96);margin:0 0 var(--space-5);max-width:980px",
-      "count": 2,
-      "files": [
-        "src/components/sections/HeroHome.astro",
-        "src/components/ui/organisms/Hero.astro"
-      ]
-    },
-    {
       "signature": "font-family:var(--font-mono);font-size:var(--text-small)",
       "count": 2,
       "files": [
         "src/components/sections/ComparisonTable.astro",
         "src/components/sections/CourseCatalogTable.astro"
+      ]
+    },
+    {
+      "signature": "font-family:var(--font-sans);font-size:calc(var(--text-h2) * 0.76);font-weight:var(--fw-semibold);letter-spacing:-0.024em;line-height:1.08;margin:0 0 var(--space-3)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro",
+        "src/components/ui/organisms/conversion/TaskPriorityGrid.astro"
       ]
     },
     {
@@ -13410,11 +14476,35 @@
       ]
     },
     {
+      "signature": "font-family:var(--font-sans);font-size:var(--text-h3);font-weight:var(--fw-semibold);letter-spacing:-0.012em;line-height:1.25;margin:0 0 var(--space-4)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
+      "signature": "font-family:var(--font-sans);font-size:var(--text-h3);font-weight:var(--fw-semibold);letter-spacing:-0.012em;margin:0",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
       "signature": "font-size:var(--text-body);line-height:1",
       "count": 2,
       "files": [
         "src/components/sections/FeatureTabs.astro",
         "src/components/sections/VersusCompetitors.astro"
+      ]
+    },
+    {
+      "signature": "font-size:var(--text-body);line-height:var(--leading-body)",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/audit/AuditHero.astro",
+        "src/components/ui/organisms/conversion/ToolIntro.astro"
       ]
     },
     {
@@ -13426,19 +14516,19 @@
       ]
     },
     {
+      "signature": "font-size:var(--text-small);margin:var(--space-4) 0 0",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/ContactConversion.astro"
+      ]
+    },
+    {
       "signature": "gap:var(--space-2);grid-template-columns:1fr",
       "count": 2,
       "files": [
         "src/components/sections/TimelineBlock.astro",
         "src/components/sections/WelcomeSection.astro"
-      ]
-    },
-    {
-      "signature": "gap:var(--space-4);grid-template-columns:90px 1fr",
-      "count": 2,
-      "files": [
-        "src/components/sections/HeroHome.astro",
-        "src/components/ui/organisms/Hero.astro"
       ]
     },
     {
@@ -13479,6 +14569,14 @@
       "files": [
         "src/components/sections/HeroNumeralCover.astro",
         "src/components/sections/HeroTechSignature.astro"
+      ]
+    },
+    {
+      "signature": "margin-bottom:var(--space-7);max-width:62ch",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/audit/AuditBody.astro",
+        "src/components/ui/organisms/conversion/MaturityDiagnostic.astro"
       ]
     },
     {
@@ -13530,6 +14628,14 @@
       ]
     },
     {
+      "signature": "margin:0;padding:0 0 0 1.1em",
+      "count": 2,
+      "files": [
+        "src/components/ui/organisms/conversion/CharterDocument.astro",
+        "src/components/ui/organisms/conversion/ChecklistDocument.astro"
+      ]
+    },
+    {
       "signature": "opacity:1;transform:translateY(0)",
       "count": 2,
       "files": [
@@ -13564,9 +14670,9 @@
   ],
   "stats": {
     "tokenCount": 126,
-    "classCount": 245,
-    "duplicateGroupCount": 153,
-    "scopedDuplicateGroupCount": 253,
+    "classCount": 253,
+    "duplicateGroupCount": 185,
+    "scopedDuplicateGroupCount": 288,
     "unusedTokens": [
       "--color-accent",
       "--color-accent-sur-clair",

@@ -261,7 +261,7 @@ function appliquerRegle(regle, chemin) {
 
 // ─── Lecture du build ────────────────────────────────────────────────────────
 
-function parcourirHtml(dir, acc = []) {
+export function parcourirHtml(dir, acc = []) {
   for (const nom of readdirSync(dir)) {
     const plein = join(dir, nom);
     const st = statSync(plein);
@@ -271,13 +271,13 @@ function parcourirHtml(dir, acc = []) {
   return acc;
 }
 
-function cheminDePage(dist, fichier) {
+export function cheminDePage(dist, fichier) {
   const rel = fichier.slice(dist.length + 1).replace(/\\/g, '/');
   const p = '/' + rel.replace(/(?:^|\/)index\.html$/, '').replace(/\.html$/, '');
   return p === '/' || p === '' ? '/' : p;
 }
 
-function lireSitemap(dist) {
+export function lireSitemap(dist) {
   const locs = new Set();
   let trouve = false;
   for (const nom of readdirSync(dist)) {

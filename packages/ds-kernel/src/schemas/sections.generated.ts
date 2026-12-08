@@ -30,6 +30,7 @@ import { schema as comparisonDuoSchema } from '../sections/comparison-duo/schema
 import { schema as comparisonPricingCalloutSchema } from '../sections/comparison-pricing-callout/schema';
 import { schema as comparisonTableSchema } from '../sections/comparison-table/schema';
 import { schema as contactFormSchema } from '../sections/contact-form/schema';
+import { schema as costAlreadyPaidSchema } from '../sections/cost-already-paid/schema';
 import { schema as courseCatalogTableSchema } from '../sections/course-catalog-table/schema';
 import { schema as ctaBandSchema } from '../sections/cta-band/schema';
 import { schema as ctaFinalSchema } from '../sections/cta-final/schema';
@@ -256,6 +257,7 @@ export {
   comparisonPricingCalloutSchema,
   comparisonTableSchema,
   contactFormSchema,
+  costAlreadyPaidSchema,
   courseCatalogTableSchema,
   ctaBandSchema,
   ctaFinalSchema,
@@ -483,6 +485,7 @@ export const sectionSchema = z.discriminatedUnion('type', [
   comparisonPricingCalloutSchema,
   comparisonTableSchema,
   contactFormSchema,
+  costAlreadyPaidSchema,
   courseCatalogTableSchema,
   ctaBandSchema,
   ctaFinalSchema,
