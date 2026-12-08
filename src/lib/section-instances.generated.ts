@@ -7335,15 +7335,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 5,
-      "label": "#5",
-      "background": "paper-2"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/chatgpt-business.json",
-      "slug": "chatgpt-business",
-      "route": "/ressources/guides/chatgpt-business",
       "index": 6,
       "label": "#6",
       "background": "paper"
@@ -7380,8 +7371,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
+      "index": 10,
+      "label": "#10",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
       "index": 11,
       "label": "#11",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
+      "index": 13,
+      "label": "#13",
       "background": "paper-2"
     },
     {
@@ -7641,17 +7650,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 4,
-      "label": "#4",
-      "background": "paper"
-    },
-    {
-      "collection": "guides",
-      "file": "guides/claude-cowork.json",
-      "slug": "claude-cowork",
-      "route": "/ressources/guides/claude-cowork",
-      "index": 5,
-      "label": "#5",
+      "index": 3,
+      "label": "#3",
       "background": "paper-2"
     },
     {
@@ -7659,9 +7659,18 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 8,
-      "label": "#8",
+      "index": 6,
+      "label": "#6",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-cowork.json",
+      "slug": "claude-cowork",
+      "route": "/ressources/guides/claude-cowork",
+      "index": 7,
+      "label": "#7",
+      "background": "paper-2"
     },
     {
       "collection": "guides",
@@ -7677,8 +7686,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 13,
-      "label": "#13",
+      "index": 12,
+      "label": "#12",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-cowork.json",
+      "slug": "claude-cowork",
+      "route": "/ressources/guides/claude-cowork",
+      "index": 15,
+      "label": "#15",
       "background": "paper-2"
     },
     {
@@ -11260,7 +11278,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 3,
+      "index": 5,
       "label": "Siège Standard ou siège Premium : ce qui change",
       "variant": "editorial",
       "background": "paper-2"
@@ -11397,7 +11415,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 3,
+      "index": 5,
       "label": "Claude Cowork avant et après la fusion",
       "variant": "editorial",
       "background": "paper-2"
@@ -11407,7 +11425,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 7,
+      "index": 9,
       "label": "Claude Cowork prix : inclus dans les offres payantes",
       "variant": "editorial",
       "background": "paper-2"
@@ -12573,7 +12591,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 6,
+      "index": 8,
       "label": "Claude Cowork en six étapes, de janvier à septembre 2026",
       "background": "paper"
     },
@@ -13792,7 +13810,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 12,
+      "index": 14,
       "label": "Questions fréquentes sur ChatGPT Business",
       "background": "paper"
     },
@@ -13846,7 +13864,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 15,
+      "index": 17,
       "label": "Questions fréquentes sur Claude Cowork",
       "background": "paper-2"
     },
@@ -15870,7 +15888,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 13,
+      "index": 15,
       "label": "Des sièges qui servent, et une liste écrite de ce qui n'y entre pas.",
       "background": "ink"
     },
@@ -15924,7 +15942,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 17,
+      "index": 19,
       "label": "Savoir quelles tâches confier à Claude, et avec quels réglages.",
       "background": "ink"
     },
@@ -18906,7 +18924,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 2,
+      "index": 4,
       "label": "Quatre repères avant de changer quoi que ce soit",
       "variant": "accent",
       "background": "paper"
@@ -19303,7 +19321,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 11,
+      "index": 13,
       "label": "Les réglages d'administration de Cowork, vérifiés un par un",
       "background": "ink"
     },
@@ -19658,6 +19676,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
   "media-block": [
     {
       "collection": "guides",
+      "file": "guides/chatgpt-business.json",
+      "slug": "chatgpt-business",
+      "route": "/ressources/guides/chatgpt-business",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-cowork.json",
+      "slug": "claude-cowork",
+      "route": "/ressources/guides/claude-cowork",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
@@ -19946,7 +19982,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 16,
+      "index": 18,
       "label": "La fusion n'est pas finie. Soyez prévenu quand elle touche votre offre.",
       "background": "paper-3"
     },
@@ -21094,7 +21130,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/chatgpt-business.json",
       "slug": "chatgpt-business",
       "route": "/ressources/guides/chatgpt-business",
-      "index": 10,
+      "index": 12,
       "label": "Ouvrir ChatGPT Business dans une PME, en six étapes",
       "background": "paper-3"
     },
@@ -21148,7 +21184,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 12,
+      "index": 14,
       "label": "Démarrer, ou passer la fusion, en quatre étapes",
       "background": "paper"
     },
@@ -22815,7 +22851,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 14,
+      "index": 16,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
@@ -23900,7 +23936,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-cowork.json",
       "slug": "claude-cowork",
       "route": "/ressources/guides/claude-cowork",
-      "index": 9,
+      "index": 11,
       "label": "Quelles tâches confier à Claude en PME, et lesquelles garder",
       "background": "paper-2"
     },
