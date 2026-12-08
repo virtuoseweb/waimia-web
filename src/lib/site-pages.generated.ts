@@ -14900,6 +14900,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/questions-editeur-logiciel-fonction-ia",
+    "title": "Votre éditeur SaaS ajoute de l'IA : les questions à lui poser avant de l'activer",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/questions-editeur-logiciel-fonction-ia.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/refonte-site-seo-sans-perdre-trafic",
     "title": "Refonte de site et SEO : ne pas perdre son trafic, la liste de contrôle et le suivi mesuré",
     "group": "blog",
@@ -16228,6 +16237,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/plugin-make-claude",
       "/blog/poc-ou-mvp-differences-pme",
       "/blog/questionnaire-securite-ia",
+      "/blog/questions-editeur-logiciel-fonction-ia",
       "/blog/refonte-site-seo-sans-perdre-trafic",
       "/blog/registre-maitrise-ia-article-4",
       "/blog/relance-factures-impayees-automatique-pme",

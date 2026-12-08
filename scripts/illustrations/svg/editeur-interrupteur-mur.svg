@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « contre un très grand mur d'armoire, un immense interrupteur
+       a été basculé sur marche sans qu'on le demande ; un petit employé grimpe à l'échelle
+       pour l'atteindre, son collègue lui tend une feuille de questions ». Le logiciel déjà
+       payé qui active l'IA par défaut, et le réglage à reprendre en main.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <ellipse cx="236" cy="104" rx="92" ry="14" fill="{{light}}"/>
+  <ellipse cx="286" cy="90" rx="46" ry="11" fill="{{light}}"/>
+
+  <!-- Sol -->
+  <rect y="500" width="1456" height="124" fill="{{ground}}"/>
+  <rect y="500" width="1456" height="4" fill="{{deep}}"/>
+
+  <!-- Le grand mur d'armoire (le logiciel) -->
+  <rect x="480" y="70" width="520" height="430" fill="{{soft}}"/>
+  <rect x="480" y="70" width="520" height="14" fill="{{shadow}}"/>
+  <rect x="510" y="110" width="140" height="10" fill="{{mid}}"/>
+  <rect x="510" y="136" width="100" height="10" fill="{{mid}}"/>
+  <rect x="850" y="430" width="120" height="10" fill="{{mid}}"/>
+  <rect x="890" y="456" width="80" height="10" fill="{{mid}}"/>
+
+  <!-- L'immense plaque d'interrupteur : la grande forme -->
+  <rect x="600" y="150" width="280" height="300" rx="22" fill="{{shape}}"/>
+  <rect x="696" y="196" width="88" height="208" rx="12" fill="{{shadow}}"/>
+  <!-- le levier, basculé vers le haut : allumé -->
+  <rect x="706" y="206" width="68" height="96" rx="10" fill="{{light}}"/>
+  <rect x="706" y="290" width="68" height="12" fill="{{pale}}"/>
+  <circle cx="640" cy="190" r="8" fill="{{deep}}"/>
+  <circle cx="840" cy="410" r="8" fill="{{deep}}"/>
+  <!-- un petit voyant allumé en haut de la plaque -->
+  <circle cx="740" cy="172" r="9" fill="{{light}}"/>
+
+  <!-- L'échelle appuyée contre le mur -->
+  <path d="M904 500 L846 300" stroke="{{subject}}" stroke-width="7"/>
+  <path d="M944 500 L886 300" stroke="{{subject}}" stroke-width="7"/>
+  <path d="M898 478 L938 478 M886 438 L926 438 M874 398 L914 398 M862 358 L902 358 M851 320 L891 320" stroke="{{subject}}" stroke-width="6"/>
+
+  <!-- L'employé sur l'échelle, bras tendu vers le levier -->
+  <use href="#man" transform="translate(898 398) scale(1.2)"/>
+  <path d="M890 312 L800 262" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="796" cy="260" r="6" fill="{{subject}}"/>
+
+  <!-- Le collègue au pied de l'échelle, une feuille de questions à la main -->
+  <use href="#man" transform="translate(1060 500) scale(1.55)"/>
+  <path d="M1048 390 L1018 372" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+  <rect x="990" y="342" width="30" height="40" fill="{{light}}" transform="rotate(-10 1005 362)"/>
+  <path d="M995 352 L1014 349 M996 360 L1015 357 M997 368 L1012 366" stroke="{{deep}}" stroke-width="2.5" transform="rotate(-10 1005 362)"/>
+
+  <!-- Au loin, une petite silhouette regarde le mur -->
+  <use href="#man" transform="translate(300 500) scale(0.85)"/>
+</svg>

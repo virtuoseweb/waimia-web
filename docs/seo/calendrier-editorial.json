@@ -4157,19 +4157,24 @@
     {
       "id": "idee-questions-editeur-saas-ajoute-ia",
       "type": "article",
-      "titreProvisoire": "Votre éditeur de logiciel ajoute de l'IA : les questions à lui poser avant d'accepter",
+      "titreProvisoire": "Votre éditeur SaaS ajoute de l'IA : les questions à lui poser avant de l'activer",
       "requeteCible": "questions fournisseur ia saas",
       "intention": "Savoir quoi demander quand un logiciel déjà utilisé active une fonction d'IA.",
       "urlCible": "/blog/questions-editeur-logiciel-fonction-ia",
-      "angle": "Hypothèse : côté acheteur, une PME reçoit des fonctions d'IA activées dans ses logiciels sans les avoir choisies ; les pages lues proposent des listes de 20 à 80 questions génériques, aucune ne trie ce qu'une PME de 30 personnes peut réellement obtenir d'un éditeur. À vérifier par la recherche.",
+      "angle": "Recherche du 8 décembre 2026 : les pages qui se classent (regimenta.com, meilleur-agent-ia.fr, anders-avocats.com, support.majors.finance, intelligence-privee.com) écrivent pour un achat neuf ; quel-logiciel-rgpd.fr traite le cas d'un logiciel RGPD seulement. Aucune ne montre les réglages par défaut des logiciels déjà payés. Apport : tableau HubSpot, Google Workspace, Microsoft 365, Notion (IA active par défaut, entraînement, qui coupe, piège), six questions avec l'endroit où l'éditeur publie déjà la réponse, entraînement HubSpot activé par défaut et non rétroactif, règle de la CNIL sur l'autorisation générale, procédure du lundi.",
       "sourcesALire": [
-        "https://werqly.com/fr/ressources/evaluer-fournisseur-ia",
-        "https://flatkey.ai/fr/blog/ai-api-vendor-risk-assessment"
+        "https://knowledge.hubspot.com/account-management/manage-your-ai-settings (lu le 8 décembre 2026)",
+        "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training (lu le 8 décembre 2026)",
+        "https://legal.hubspot.com/terms-of-service (lu le 8 décembre 2026)",
+        "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub (lu le 8 décembre 2026)",
+        "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (lu le 8 décembre 2026)",
+        "https://www.notion.com/help/notion-ai-security-practices (lu le 8 décembre 2026)",
+        "https://www.cnil.fr/fr/sous-traitants-la-reutilisation-de-donnees-confiees-par-un-responsable-de-traitement (lu le 8 décembre 2026)"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/questions-editeur-logiciel-fonction-ia, requête « questions fournisseur ia saas » : 0 impression au 8 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "resultat": null,
       "origine": "Recherche du 16 novembre 2026 pour /blog/ai-caiq-questionnaire-ia : aona.ai, flatkey.ai, werqly.com, drel.ai, glacis.io publient des questionnaires acheteur de 20 à 80 questions, aucun tri par taille d'entreprise ni par ce que l'éditeur publie déjà."
     },
