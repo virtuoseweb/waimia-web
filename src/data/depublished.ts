@@ -69,17 +69,19 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // Article publicitaire retiré sans redirection (9 impressions GSC, était en production) :
   // vers la page publicité, republiée à la fusion VirtuoseWeb (23 novembre 2026).
   '/blog/google-ads-vs-meta-ads-pme-2026': '/services/publicite-en-ligne',
-  // Secteurs hors cible, sans cas client propre.
-  '/secteurs/comptabilite': '/services',
-  '/secteurs/formation': '/services',
-  '/secteurs/services-b2b': '/services',
-  '/secteurs/therapeutes': '/services',
-  '/secteurs/liberal-independant': '/services',
+  // Secteurs : les cinq pages en 301 vers /services (comptabilité, formation, services B2B,
+  // thérapeutes, libéral) sont republiées le 7/12/2026 (D3, Q1 : toutes les pages secteurs
+  // réécrites, avec des études de cas du marché sourcées). Le hub /secteurs reste redirigé.
   // Hubs retirés (décision Simon 2026-10) : les trois pages secteur et la démonstration
   // restantes restent publiées sans page d'index (batiment et e-commerce indexables depuis
   // le 2026-10-05, startup-logiciel en noindex faute de cas éditeur réel). Pages statiques renommées
   // `_index.astro` (src/pages/secteurs, src/pages/demonstrations) pour sortir du routing.
   '/secteurs': '/services',
+  // Doublons orphelins relevés au chap. 06.3 du pack du 6/12 (A3) : servis en 404 depuis la refonte,
+  // présents dans le crawl de la carte thématique. Un seul saut vers la page canonique.
+  '/formations/formations': '/formations',
+  '/audits/audit-ia-pme': '/audit-ia-pme',
+  '/audits/conformite-ia': '/conformite-ia',
   '/demonstrations': '/services',
   // Fusion dans le guide ChatGPT dots (S46, 6 décembre 2026) : les deux billets se faisaient
   // concurrence avec le guide sur les mêmes requêtes (« chatgpt dots », « chatgpt dots france »,
@@ -104,6 +106,18 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // Chrome. Fichiers conservés (noindex), liens entrants repointés.
   '/blog/claude-max-ou-team-petite-equipe': '/ressources/guides/claude-fonctionnalites-pme',
   '/blog/claude-extension-chrome': '/ressources/guides/claude-in-chrome-entreprise',
+  // Fusions C11 et C12 du pack SEO (7 décembre 2026) : les billets « IA par métier » et ChatGPT Shopping
+  // concurrençaient les pages secteurs sur « ia btp » et « ia e-commerce ». Faits et sources versés dans
+  // /secteurs/batiment et /secteurs/e-commerce ; fichiers conservés, liens entrants repointés.
+  '/blog/ia-artisan-batiment': '/secteurs/batiment',
+  '/blog/ia-e-commercant': '/secteurs/e-commerce',
+  '/blog/chatgpt-shopping-e-commerce': '/secteurs/e-commerce',
+  // Fusion C13 du pack SEO (7 décembre 2026) : la page secteur « industrie » devient
+  // /secteurs/industrie-logistique (IA et automatisation, flux logistiques compris) et absorbe les billets
+  // « IA en PME industrielle » et « Claude for Manufacturing » ; fichiers de billets conservés, liens repointés.
+  '/secteurs/industrie': '/secteurs/industrie-logistique',
+  '/blog/ia-pme-industrielle': '/secteurs/industrie-logistique',
+  '/blog/claude-for-manufacturing-pme': '/secteurs/industrie-logistique',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */

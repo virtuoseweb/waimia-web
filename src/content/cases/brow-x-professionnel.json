@@ -31,6 +31,27 @@
   "impact_en": "An AI agent prepares the replies to after-sales requests tied to an order; a person validates each one before it is sent. The project is in progress: the volume of requests handled, the response time and the validation rate will be published once the client has recorded them.",
   "impactKicker_fr": "§ Où en est le projet",
   "impactKicker_en": "§ Where the project stands",
+  "showcase": {
+    "kicker_fr": "Le résultat, en ligne",
+    "kicker_en": "The result, live",
+    "h2_fr": "Le site <i>livré</i>",
+    "h2_en": "The <i>delivered</i> site",
+    "lede_fr": "Captures réelles du site en production, pas une maquette.",
+    "lede_en": "Real screenshots of the site in production, not a mockup.",
+    "url": "https://browxprofessionnel.com/",
+    "url_label_fr": "Visiter le site",
+    "url_label_en": "Visit the site",
+    "screens": [
+      {
+        "src": "/images/cases/brow-x-professionnel/home.webp",
+        "alt_fr": "Page d'accueil de la boutique Brow.X Professionnel.",
+        "alt_en": "Home page of the Brow.X Professionnel shop.",
+        "kind": "frame",
+        "caption_fr": "La boutique Shopify de Brow.X Professionnel, dont les demandes SAV alimentent l'agent.",
+        "caption_en": "The Brow.X Professionnel Shopify shop, whose after-sales requests feed the agent."
+      }
+    ]
+  },
   "author": "simon-beros",
   "featured": false,
   "contextStatement_fr": "Brow.X Professionnel, basé à Montpellier, vend en ligne des produits pour cils et sourcils destinés aux professionnels, sur une boutique Shopify. Pour répondre à une demande de service après-vente, il faut croiser le message reçu dans Gmail, la commande dans Shopify, le portail logistique et le suivi du transporteur. Waimia construit le système qui prépare cette réponse ; la décision reste à l'équipe.",

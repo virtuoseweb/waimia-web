@@ -231,4 +231,5 @@ export const SECTION_LOADERS: Record<SectionType, SectionLoader> = {
   'closing-cta-band': () => import('../sections/closing-cta-band/index.ts?astroPropagatedAssets'),
   'offer-rail': () => import('../sections/offer-rail/index.ts?astroPropagatedAssets'),
   'market-cases': () => import('../sections/market-cases/index.ts?astroPropagatedAssets'),
+  'cost-already-paid': () => import('../sections/cost-already-paid/index.ts?astroPropagatedAssets'),
 };

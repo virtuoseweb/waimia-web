@@ -1,12 +1,14 @@
 {
-  "title_fr": "VirtuoseOS : le premier OS à agents IA du studio",
-  "title_en": "VirtuoseOS: the studio’s first agentic OS",
-  "description_fr": "Projet interne antérieur à Waimia OS : tableau de bord Next.js sur SQLite, moteur d'automatisation, pont vers un agent de code. Estimé à environ 80 %.",
-  "description_en": "Internal project that came before Waimia OS: a Next.js dashboard on SQLite, an automation engine, a bridge to a coding agent. Estimated at about 80%.",
+  "title_fr": "VirtuoseOS : le premier OS à agents IA du studio, remplacé par Waimia OS",
+  "seoTitle_fr": "VirtuoseOS : prototype d'OS à agents IA, remplacé",
+  "title_en": "VirtuoseOS: the studio's first agentic OS, replaced by Waimia OS",
+  "seoTitle_en": "VirtuoseOS: agentic OS prototype, since replaced",
+  "description_fr": "Projet interne antérieur à Waimia OS : tableau de bord Next.js sur SQLite, moteur d'automatisation, pont vers un agent de code. Avancement estimé à 80 %.",
+  "description_en": "Internal project that came before Waimia OS: a Next.js dashboard on SQLite, an automation engine, a bridge to a coding agent. Progress estimated at 80%.",
   "slug": "virtuoseos",
   "kind": "interne",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-07",
   "provenance": "first-party",
   "category": "applications",
   "tags": [
@@ -26,27 +28,32 @@
     "Moteur d'automatisation",
     "Pont vers un agent de code"
   ],
-  "impact_fr": "Prototype remplacé par Waimia OS. Tableau de bord Next.js sur SQLite, moteur d'automatisation, pont vers un agent de code. Aucun chiffre d'impact n'est publié.",
-  "impact_en": "Prototype estimated at about 80% by its author, replaced by Waimia OS. A Next.js dashboard on SQLite, an automation engine, a bridge to a coding agent. No impact figure published to date.",
+  "impact_fr": "Prototype abandonné, remplacé par Waimia OS. Projet interne : aucun résultat client à présenter, aucun chiffre d'usage publié. Relevé du 7 décembre 2026 : 129 écrans, 146 tables, 493 gestionnaires de routes, un seul fournisseur externe réellement branché.",
+  "impact_en": "Prototype abandoned, replaced by Waimia OS. Internal project: no client result to show, no usage figure published. Count of 7 December 2026: 129 screens, 146 tables, 493 route handlers, a single external provider actually connected.",
   "impactKicker_fr": "§ Où en est le projet",
   "impactKicker_en": "§ Where the project stands",
   "author": "simon-beros",
   "featured": false,
-  "contextStatement_fr": "VirtuoseOS, ou VirtuoseWeb OS, est l'ancienne version : le premier système d'exploitation à agents IA construit par Simon Beros, remplacé depuis par Waimia OS. Un tableau de bord Next.js posé sur une base SQLite locale, relié à un agent de code, avec une ambition : rendre superflus des outils SaaS tiers pour l'entreprise qui l'utilise.",
-  "contextStatement_en": "VirtuoseOS, or VirtuoseWeb OS, is the first agentic operating system built by Simon Beros, before Waimia OS. A Next.js dashboard on a local SQLite database, with a bridge to a coding agent. The direction: make third-party SaaS tools unnecessary for the company using it. Its author estimates it at about 80%.",
+  "contextStatement_fr": "État : prototype abandonné, avancement estimé à environ 80 % par son auteur. Contexte : VirtuoseOS, ou VirtuoseWeb OS, est un projet interne, pas un cas client. C'est le premier système d'exploitation à agents IA construit par Simon Beros, remplacé depuis par Waimia OS : un tableau de bord Next.js posé sur une base SQLite locale, relié à un agent de code, avec une ambition, rendre superflus des outils SaaS tiers pour l'entreprise qui l'utilise.",
+  "contextStatement_en": "State: prototype abandoned, progress estimated at about 80% by its author. Context: VirtuoseOS, or VirtuoseWeb OS, is an internal project, not a client case. It is the first agentic operating system built by Simon Beros, since replaced by Waimia OS: a Next.js dashboard on a local SQLite database, with a bridge to a coding agent, and one ambition, to make third-party SaaS tools unnecessary for the company using it.",
   "contextStats": [
     {
-      "value": "125",
-      "label_fr": "Fichiers de page dans le tableau de bord",
-      "label_en": "Page files in the dashboard"
+      "value": "129",
+      "label_fr": "Écrans (fichiers page.tsx) du tableau de bord, relevé du 7 déc. 2026",
+      "label_en": "Dashboard screens (page.tsx files), count of 7 Dec 2026"
     },
     {
-      "value": "144",
-      "label_fr": "Tables dans le schéma SQLite",
-      "label_en": "Tables in the SQLite schema"
+      "value": "146",
+      "label_fr": "Tables dans le schéma SQLite (7 déc. 2026)",
+      "label_en": "Tables in the SQLite schema (7 Dec 2026)"
     },
     {
-      "value": "≈ 80 %",
+      "value": "493",
+      "label_fr": "Gestionnaires de routes (fichiers route.ts, 7 déc. 2026)",
+      "label_en": "Route handlers (route.ts files, 7 Dec 2026)"
+    },
+    {
+      "value": "≈ 80 %",
       "label_fr": "Avancement estimé par son auteur",
       "label_en": "Progress estimated by its author"
     }
@@ -94,8 +101,8 @@
       "num": "02",
       "label_fr": "Base locale",
       "label_en": "Local database",
-      "body_fr": "SQLite, pilotée par Drizzle ORM. Le schéma compte 144 tables.",
-      "body_en": "SQLite, driven by Drizzle ORM. The schema has 144 tables.",
+      "body_fr": "SQLite, pilotée par Drizzle ORM. Le schéma compte 146 tables au 7 décembre 2026.",
+      "body_en": "SQLite, driven by Drizzle ORM. The schema has 146 tables as of 7 December 2026.",
       "meta_fr": "Données",
       "meta_en": "Data"
     },
@@ -103,8 +110,8 @@
       "num": "03",
       "label_fr": "Moteur d'automatisation",
       "label_en": "Automation engine",
-      "body_fr": "Un moteur à primitives, avec groupes parallèles, reprises et points de contrôle, accompagné d'un planificateur et d'un ouvrier.",
-      "body_en": "A primitive-based engine, with parallel groups, retries and checkpoints, together with a scheduler and a worker.",
+      "body_fr": "Un moteur à dix-neuf primitives, avec groupes parallèles, reprises et points de contrôle (état des lieux du 4 avril 2026), accompagné d'un planificateur et d'un ouvrier.",
+      "body_en": "An engine with nineteen primitives, with parallel groups, retries and checkpoints (review of 4 April 2026), together with a scheduler and a worker.",
       "meta_fr": "Exécution",
       "meta_en": "Execution"
     },
@@ -113,7 +120,7 @@
       "label_fr": "Pont vers un agent de code",
       "label_en": "Bridge to a coding agent",
       "body_fr": "Le moteur IA de l'application est un agent de code en ligne de commande, relié par un pont. Un fournisseur d'API sert de solution de repli.",
-      "body_en": "The application’s AI engine is a command-line coding agent, connected through a bridge. An API provider is the fallback.",
+      "body_en": "The application's AI engine is a command-line coding agent, connected through a bridge. An API provider is the fallback.",
       "meta_fr": "IA",
       "meta_en": "AI"
     }
@@ -138,24 +145,24 @@
     {
       "title_fr": "Pas de rôles ni de permissions",
       "title_en": "No roles or permissions",
-      "body_fr": "L'état des lieux d'avril 2026 note l'absence de gestion des rôles et un cloisonnement entre entreprises seulement partiel.",
-      "body_en": "The April 2026 review notes the absence of role management and only partial separation between companies.",
+      "body_fr": "L'état des lieux du 4 avril 2026 note l'absence de tables d'utilisateurs, de rôles et de permissions, et un cloisonnement entre entreprises seulement partiel.",
+      "body_en": "The 4 April 2026 review notes the absence of user, role and permission tables, and only partial separation between companies.",
       "format_fr": "LIMITE",
       "format_en": "LIMIT"
     },
     {
       "title_fr": "Des moteurs non reliés",
       "title_en": "Unconnected runtimes",
-      "body_fr": "Le même document compte quatre moteurs d'exécution séparés, et un planificateur qui ne tournait pas en continu.",
-      "body_en": "The same document counts four separate runtimes, and a scheduler that was not running continuously.",
+      "body_fr": "Le même document compte quatre moteurs d'exécution séparés (automatisation, agent-runner, mission-executor, team-session) et un planificateur qui ne tournait pas en continu.",
+      "body_en": "The same document counts four separate runtimes (automation, agent-runner, mission-executor, team-session) and a scheduler that was not running continuously.",
       "format_fr": "LIMITE",
       "format_en": "LIMIT"
     },
     {
       "title_fr": "Un seul fournisseur branché",
       "title_en": "A single provider connected",
-      "body_fr": "L'inventaire fait pour Waimia OS en juillet 2026 relève un seul fournisseur externe réellement enregistré, malgré les écrans de réglage.",
-      "body_en": "The inventory made for Waimia OS in July 2026 finds a single external provider actually registered, despite the settings screens.",
+      "body_fr": "L'inventaire fait pour Waimia OS en juillet 2026 relève un seul fournisseur externe réellement enregistré, Google, malgré les écrans de réglage. Même constat le 7 décembre 2026.",
+      "body_en": "The inventory made for Waimia OS in July 2026 finds a single external provider actually registered, Google, despite the settings screens. Same finding on 7 December 2026.",
       "format_fr": "LIMITE",
       "format_en": "LIMIT"
     }
@@ -192,7 +199,11 @@
     },
     {
       "q": "Que restait-il à faire ?",
-      "a": "Les réponses en flux continu, le raccordement du moteur d'automatisation et le pont de messagerie."
+      "a": "Les réponses en flux continu, le raccordement du moteur d'automatisation et le pont de messagerie, selon Simon Beros, qui estime le projet à environ 80 %."
+    },
+    {
+      "q": "VirtuoseOS est-il un cas client ?",
+      "a": "Non, c'est un projet interne du studio, construit pour lui-même. Aucun chiffre d'usage n'est publié."
     }
   ],
   "faq_en": [
@@ -202,7 +213,11 @@
     },
     {
       "q": "What was left to do?",
-      "a": "According to Simon Beros, who estimates the project at about 80%: streamed responses, wiring up the automation engine and the messaging bridge."
+      "a": "Streamed responses, wiring up the automation engine and the messaging bridge, according to Simon Beros, who estimates the project at about 80%."
+    },
+    {
+      "q": "Is VirtuoseOS a client case?",
+      "a": "No, it is an internal studio project, built for itself. No usage figure is published."
     }
   ],
   "body_sections": [
@@ -210,8 +225,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Beaucoup d'écrans, peu de boucles fermées</h2>\n<p>VirtuoseOS est l'ancienne version : le prototype qui a précédé <a href=\"/cas-clients/waimia-os\">Waimia OS</a>, le produit actuel. Au 5 octobre 2026, son tableau de bord alignait 125 fichiers de page et 144 tables. La leçon que j'en tire, et que Waimia OS applique : beaucoup d'écrans ne font pas un produit quand peu de boucles sont fermées de bout en bout.</p>\n<h2>L'IA propose, la personne valide</h2>\n<p>Un agent de code, relié par un pont, génère et propose : contenus, pages, évaluation de prospects. En mode guidé, la personne valide ce qu'il propose. Elle peut aussi tout faire à la main, chaque fonction gardant son formulaire complet. Le mode autonome prévoit que l'agent exécute seul une tâche programmée.</p>\n<h2>Construit avec des agents</h2>\n<p>Le dépôt contient aussi une procédure d'orchestration : un agent décompose le travail en missions parallèles, confiées à des agents de code dans des copies de travail isolées, puis relit et intègre le résultat.</p>\n<h2>Où il s'est arrêté</h2>\n<p>J'estime le projet à environ 80 %. Restaient à faire : les réponses en flux continu, le raccordement du moteur d'automatisation et le pont de messagerie. Le projet n'est plus développé.</p>\n<h2>Ce que Waimia OS en a repris</h2>\n<p>Aucun code. Les modèles de données, les contrats et les mécanismes ont été transposés dans <a href=\"/cas-clients/waimia-os\">Waimia OS</a>.</p>",
-      "html_en": "<h2>What the AI does, what people do</h2>\n<ul>\n<li><strong>The AI</strong>, a coding agent connected through a bridge, generates and proposes: content, pages, lead scoring. Autonomous mode is designed for it to run a scheduled task on its own.</li>\n<li><strong>The person</strong> validates what the AI proposes in guided mode, and can do everything by hand: every feature keeps its full form.</li>\n</ul>\n<h2>Built with agents</h2>\n<p>The repository also contains an orchestration procedure: one agent breaks the work into parallel missions, handed to coding agents in isolated working copies, then reviews and integrates the result.</p>\n<h2>Progress</h2>\n<p>Simon Beros estimates the project at about 80%. Left to do: streamed responses, wiring up the automation engine and the messaging bridge. The project is no longer developed: <a href=\"/cas-clients/waimia-os\">Waimia OS</a> replaces it.</p>\n<h2>What Waimia OS took from it</h2>\n<p>No code. The data models, contracts and mechanisms were transposed. The lesson kept: many screens do not make a product when few loops are closed end to end.</p>\n<h2>What is measured</h2>\n<p>No impact figure published to date. The counts quoted (page files, tables) were taken in the repository on 5 October 2026; they are not results.</p>"
+      "html_fr": "<p>VirtuoseOS est un projet interne de Waimia, pas un cas client : l'ancienne version de notre système d'exploitation à agents IA, le prototype qui a précédé <a href=\"/cas-clients/waimia-os\">Waimia OS</a>. Je l'ai construit comme un tableau de bord complet pour une agence web, avec un agent de code comme moteur d'IA. Pour un outil de ce genre à votre mesure, voyez notre page <a href=\"/services/applications-internes\">logiciel sur mesure</a>.</p>\n<h2>Beaucoup d'écrans, peu de boucles fermées</h2>\n<p>Au 7 décembre 2026, le tableau de bord aligne 129 écrans, 146 tables et 493 gestionnaires de routes, mais un seul fournisseur externe réellement branché. L'état des lieux d'avril 2026 notait aussi quatre moteurs d'exécution séparés et un planificateur qui ne tournait pas en continu. La leçon que j'en tire, et que Waimia OS applique : beaucoup d'écrans ne font pas un produit quand peu de boucles sont fermées de bout en bout.</p>\n<h2>L'IA propose, la personne valide</h2>\n<p>Un agent de code, relié par un pont, génère et propose : contenus, pages, évaluation de prospects. En mode guidé, la personne valide ce qu'il propose. Elle peut aussi tout faire à la main, chaque fonction gardant son formulaire complet. Le mode autonome prévoit que l'agent exécute seul une tâche programmée.</p>\n<h2>Construit avec des agents</h2>\n<p>Le dépôt contient aussi une procédure d'orchestration : un agent décompose le travail en missions parallèles, confiées à des agents de code dans des copies de travail isolées, puis relit et intègre le résultat.</p>\n<h2>Où il s'est arrêté</h2>\n<p>J'estime le projet à environ 80 %. Restaient à faire : les réponses en flux continu, le raccordement du moteur d'automatisation et le pont de messagerie. Le projet n'est plus développé.</p>\n<h2>Ce que je referais autrement</h2>\n<p>Je fermerais une boucle de bout en bout avant d'ajouter un écran. VirtuoseOS a fait l'inverse : ses écrans de réglage pour Stripe, HubSpot et Zapier existaient alors que l'état des lieux d'avril 2026 les classait en coquilles, sans fonctionnement réel. Waimia OS a fait de cette règle sa promesse : ce qui est affiché est vrai, ce qui est annoncé est fait, ce qui manque est dit.</p>\n<h2>Ce que Waimia OS en a repris</h2>\n<p>Aucun code. Les modèles de données, les contrats et les mécanismes ont été transposés dans <a href=\"/cas-clients/waimia-os\">Waimia OS</a>.</p>",
+      "html_en": "<p>VirtuoseOS is an internal Waimia project, not a client case: the earlier version of our agentic operating system, the prototype that came before <a href=\"/cas-clients/waimia-os\">Waimia OS</a>. I built it as a complete dashboard for a web agency, with a coding agent as its AI engine. For a tool like this made to your measure, see our <a href=\"/services/applications-internes\">custom software</a> page.</p>\n<h2>Many screens, few closed loops</h2>\n<p>As of 7 December 2026, the dashboard has 129 screens, 146 tables and 493 route handlers, but a single external provider actually connected. The April 2026 review also noted four separate runtimes and a scheduler that was not running continuously. The lesson I draw from it, and that Waimia OS applies: many screens do not make a product when few loops are closed end to end.</p>\n<h2>The AI proposes, the person validates</h2>\n<p>A coding agent, connected through a bridge, generates and proposes: content, pages, lead scoring. In guided mode the person validates what it proposes. She can also do everything by hand, every feature keeping its full form. Autonomous mode is designed for the agent to run a scheduled task on its own.</p>\n<h2>Built with agents</h2>\n<p>The repository also contains an orchestration procedure: one agent breaks the work into parallel missions, handed to coding agents in isolated working copies, then reviews and integrates the result.</p>\n<h2>Where it stopped</h2>\n<p>I estimate the project at about 80%. Left to do: streamed responses, wiring up the automation engine and the messaging bridge. The project is no longer developed.</p>\n<h2>What I would do differently</h2>\n<p>I would close one loop end to end before adding a screen. VirtuoseOS did the opposite: its settings screens for Stripe, HubSpot and Zapier existed while the April 2026 review classed them as empty shells with no real function. Waimia OS made this rule its promise: what is shown is true, what is announced is done, what is missing is said.</p>\n<h2>What Waimia OS took from it</h2>\n<p>No code. The data models, contracts and mechanisms were transposed into <a href=\"/cas-clients/waimia-os\">Waimia OS</a>.</p>"
     }
   ]
 }

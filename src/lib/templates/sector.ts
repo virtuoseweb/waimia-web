@@ -87,8 +87,8 @@ const SECTOR_COPY: Record<string, {
   agence: {
     zigzagLede_fr: "Une agence vend sa façon de penser : on outille ce qui la montre, ce qui accélère la production et ce qui nourrit les briefs. Vos créatifs gardent la main sur le rendu.",
     zigzagLede_en: 'An agency sells how it thinks: we tool what shows it, what speeds up production and what feeds the briefs. Your creatives keep control of the output.',
-    ctaSubtitle_fr: "On regarde votre production et vos briefs en 45 minutes, et on vous dit quelles étapes répétitives peuvent sortir de vos journées.",
-    ctaSubtitle_en: 'We look at your production and briefs in 45 minutes, and tell you which repetitive steps can leave your days.',
+    ctaSubtitle_fr: "On regarde en 45 minutes un projet IA que vos clients vous demandent, et on vous dit ce que nous pouvons fabriquer pour vous en marque blanche.",
+    ctaSubtitle_en: 'We look in 45 minutes at an AI project your clients are asking you for, and tell you what we can build for you in white label.',
     workflowBodies_fr: [
       "Vos cas, votre méthode et vos démonstrations sur un site que l'équipe met à jour sans développeur. Un prospect voit ce que vous faites avant de vous appeler.",
       "Déclinaisons, adaptations de formats, premières versions : l'IA prépare à partir de votre charte et de vos exemples validés, vos créatifs reprennent et signent.",
@@ -121,8 +121,8 @@ const SECTOR_COPY: Record<string, {
   esn: {
     zigzagLede_fr: "Une ESN recrute et vend des compétences : on outille ce qui les prouve en ligne, puis l'usage de l'IA chez vos consultants, avec un cadre.",
     zigzagLede_en: 'An IT services firm hires and sells skills: we tool what proves them online, then AI use among your consultants, with a framework.',
-    ctaSubtitle_fr: "On regarde votre recrutement, vos preuves techniques et l'usage de l'IA chez vos consultants en 45 minutes, et on vous dit par où commencer.",
-    ctaSubtitle_en: "We look at your hiring, technical proof and your consultants' AI use in 45 minutes, and tell you where to start.",
+    ctaSubtitle_fr: "On suit une réponse à appel d'offres en 45 minutes, du dépôt au dossier envoyé, et on vous dit ce qu'un agent peut préparer et ce qui doit rester à une personne.",
+    ctaSubtitle_en: 'We follow a tender response in 45 minutes, from the notice to the file sent, and tell you what an agent can prepare and what must stay with a person.',
     workflowBodies_fr: [
       "Les projets, la stack et la façon de travailler racontés par vos équipes. Un candidat sait à quoi ressemblera sa mission avant le premier entretien.",
       "Des cas détaillés et des articles techniques écrits avec vos consultants, publiés sans passer par un développeur. Vos commerciaux ont une page à envoyer pour chaque compétence.",
@@ -136,22 +136,22 @@ const SECTOR_COPY: Record<string, {
       'An internal AI lead lists the repetitive tasks (minutes, staffing, reporting); agents take them on one by one, with approval.',
     ],
   },
-  industrie: {
-    zigzagLede_fr: "Un industriel vend des capacités et des délais tenus : on outille ce qui les montre aux acheteurs, ce qui capte leurs demandes et ce qui retrouve la bonne fiche technique.",
-    zigzagLede_en: 'A manufacturer sells capabilities and kept deadlines: we tool what shows them to buyers, captures their requests and finds the right technical sheet.',
-    ctaSubtitle_fr: "On regarde vos demandes de prix et votre documentation technique en 45 minutes, et on vous dit ce qui peut être chiffré ou retrouvé plus vite.",
-    ctaSubtitle_en: 'We look at your price requests and technical documentation in 45 minutes, and tell you what can be quoted or found faster.',
+  'industrie-logistique': {
+    zigzagLede_fr: "Un industriel vend des capacités et des délais tenus : on outille ce qui les montre aux acheteurs, ce qui capte leurs demandes, ce qui retrouve la bonne fiche technique et ce qui fait circuler les commandes jusqu'à l'expédition.",
+    zigzagLede_en: 'A manufacturer sells capabilities and kept deadlines: we tool what shows them to buyers, captures their requests, finds the right technical sheet and moves orders through to shipping.',
+    ctaSubtitle_fr: "On regarde vos demandes de prix, votre documentation technique et vos flux de commandes en 45 minutes, et on vous dit ce qui peut être chiffré, retrouvé ou automatisé plus vite.",
+    ctaSubtitle_en: 'We look at your price requests, technical documentation and order flows in 45 minutes, and tell you what can be quoted, found or automated faster.',
     workflowBodies_fr: [
       "Procédés, parc machine, tolérances et certifications présentés comme un acheteur les cherche. Il sait si vous pouvez faire la pièce avant d'envoyer son plan.",
       "Demandes de prix et appels d'offres arrivent dans une seule file, avec plan, quantités et échéance extraits. Le chargé d'affaires voit d'abord celles qui correspondent à vos capacités.",
       "Fiches techniques, gammes, procédures qualité : réunies et interrogeables en langage courant, avec la référence du document source à chaque réponse.",
-      "L'assistant relit une spécification, signale ce qui manque pour chiffrer et prépare le devis à partir de vos barèmes. Le reporting hebdomadaire se remplit depuis vos outils.",
+      "Une commande passe de l'ERP au stock, au transporteur et à la facture sans copier-coller. Si une étape échoue, une alerte part avant que le client ne s'en aperçoive ; le reporting hebdomadaire se remplit depuis les mêmes sources.",
     ],
     workflowBodies_en: [
       'Processes, machine park, tolerances and certifications presented the way a buyer looks for them. They know whether you can make the part before sending the drawing.',
       'Price requests and tenders land in a single queue, with drawing, quantities and deadline extracted. The account manager sees first the ones that match your capabilities.',
       'Technical sheets, routings, quality procedures: gathered and searchable in plain language, with the source document reference in every answer.',
-      'The assistant reads a specification, flags what is missing to quote and prepares the quote from your price scales. The weekly report fills itself from your tools.',
+      'An order moves from the ERP to stock, the carrier and the invoice with no copy-paste. If a step fails, an alert goes out before the customer notices; the weekly report fills itself from the same sources.',
     ],
   },
   batiment: {
@@ -189,8 +189,8 @@ const SECTOR_COPY: Record<string, {
   'liberal-independant': {
     zigzagLede_fr: 'On construit l\'autorité, pas la brochure : être trouvé sur vos requêtes métier, rassurer, ouvrir un contact simple. Un actif qui vous appartient, hors plateformes.',
     zigzagLede_en: 'We build authority, not a brochure: get found on your trade queries, reassure, open a simple contact. An asset you own, off-platform.',
-    ctaSubtitle_fr: 'On regarde votre visibilité et votre présence en ligne en 45 minutes, et on vous dit vite où vous perdez des contacts.',
-    ctaSubtitle_en: 'We look at your visibility and online presence in 45 minutes, and tell you quickly where you are losing contacts.',
+    ctaSubtitle_fr: 'On suit un de vos dossiers de l\'ouverture à la facture en 45 minutes, et on vous dit vite quelles tâches peuvent sortir de vos soirées.',
+    ctaSubtitle_en: 'We follow one of your files from opening to invoice in 45 minutes, and tell you quickly which tasks can leave your evenings.',
     workflowBodies_fr: [
       'Un site qui prouve votre expertise plutôt qu\'une fiche d\'annuaire interchangeable : votre angle, vos publications, vos références. Il travaille pendant vos rendez-vous.',
       'Être trouvé sur vos requêtes métier sur Google, et cité dans les réponses des moteurs IA où une part croissante de vos clients cherche désormais un nom.',
@@ -205,8 +205,8 @@ const SECTOR_COPY: Record<string, {
   therapeutes: {
     zigzagLede_fr: 'On travaille la confiance et le créneau, pas le décor : expliquer votre approche, rassurer, rendre la prise de rendez-vous évidente. Sans dépendre d\'une plateforme.',
     zigzagLede_en: 'We work trust and the booking slot, not the decor: explain your approach, reassure, make booking obvious. Without depending on a platform.',
-    ctaSubtitle_fr: 'On regarde votre visibilité locale et votre prise de rendez-vous en 45 minutes, et on vous dit vite ce qui freine les demandes.',
-    ctaSubtitle_en: 'We look at your local visibility and booking flow in 45 minutes, and tell you quickly what is holding requests back.',
+    ctaSubtitle_fr: 'En 45 minutes, on reprend les appels d\'une semaine type, on liste les données qu\'un assistant verrait et on vous dit ce qui peut s\'automatiser.',
+    ctaSubtitle_en: 'In 45 minutes, we go through the calls of a typical week, list the data an assistant would see and tell you what can be automated.',
     workflowBodies_fr: [
       'Votre approche expliquée sans jargon, votre cadre, vos avis : le nouveau patient hésitant est rassuré avant le premier échange, là où la décision se prend.',
       'Des créneaux visibles et réservables en quelques clics. Fini le téléphone qui sonne dans le vide et les allers-retours par mail qui découragent.',
@@ -313,7 +313,7 @@ const PROSE_ILLUSTRATIONS: Record<string, { src: string; alt_fr: string; alt_en:
   'e-commerce': { src: '/images/illustrations/ds/fruits-paper.webp', alt_fr: 'Illustration : etal de produits', alt_en: 'Illustration: a display of products' },
   esn: { src: '/images/illustrations/ds/computer-health-paper.webp', alt_fr: 'Illustration : poste informatique sain, services IT', alt_en: 'Illustration: a healthy workstation, IT services' },
   formation: { src: '/images/illustrations/ds/super-girl-paper.webp', alt_fr: 'Illustration : montee en competence', alt_en: 'Illustration: building up skills' },
-  industrie: { src: '/images/illustrations/ds/no-no-yes-paper.webp', alt_fr: 'Illustration : controle qualite, tri des options', alt_en: 'Illustration: quality control, sorting options' },
+  'industrie-logistique': { src: '/images/illustrations/ds/no-no-yes-paper.webp', alt_fr: 'Illustration : controle qualite, tri des options', alt_en: 'Illustration: quality control, sorting options' },
   'liberal-independant': { src: '/images/illustrations/ds/pretty-woman-paper.webp', alt_fr: 'Illustration : professionnelle independante', alt_en: 'Illustration: an independent professional' },
   'services-b2b': { src: '/images/illustrations/ds/band-showing-tv-paper.webp', alt_fr: 'Illustration : demonstration face a un public', alt_en: 'Illustration: a demonstration in front of an audience' },
 };

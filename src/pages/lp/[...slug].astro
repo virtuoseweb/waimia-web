@@ -11,6 +11,9 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import SectionsRenderer from '../../components/sections/SectionsRenderer.astro';
 import { buildService } from '../../lib/seo/schema-builder';
+import { resolveTemplate } from '@waimia/ds-kernel/templates';
+import type { SectionData } from '@waimia/ds-kernel';
+import { landingTemplate, landingContext } from '../../lib/templates/landing';
 
 export async function getStaticPaths() {
   const entries = await getCollection('lp');
@@ -35,6 +38,16 @@ if (!Array.isArray(data.sections) || data.sections.length === 0) {
   throw new Error(`lp/${entry.id} : frontmatter \`sections:\` requis (page LP composable, anti-orphelin)`);
 }
 
+// Gabarit landing (pack SEO/GEO 16.6, L1) : une LP qui porte `"gabarit": "landing"` passe par le
+// template 13 emplacements (src/lib/templates/landing.ts), qui vérifie l'ordre et bâtit la maintenance
+// depuis pricing.ts. Sans le champ, rendu `sections` historique, à l'identique.
+const renderSections: SectionData[] =
+  data.gabarit === 'landing'
+    ? resolveTemplate(landingTemplate, landingContext(data, lang, `lp/${entry.id}`)).flatMap((item) =>
+        item.kind === 'section' ? [item.section] : [],
+      )
+    : data.sections!;
+
 // JSON-LD métier · Service (GEO/AIO). Conservé (trivial) même en noindex : utile
 // si la page est partagée en direct. FAQPage émis par la section `faq-accordion`.
 const serviceLd = buildService({
@@ -49,5 +62,5 @@ const pageLd = [serviceLd];
 ---
 
 <Base title={title} description={description} jsonLd={pageLd} noindex={true}>
-  <SectionsRenderer sections={data.sections!} lang={lang} />
+  <SectionsRenderer sections={renderSections} lang={lang} />
 </Base>

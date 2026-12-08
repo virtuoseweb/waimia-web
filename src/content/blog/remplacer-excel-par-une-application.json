@@ -1,0 +1,157 @@
+{
+  "title_fr": "Remplacer Excel par une application : quand, comment, combien",
+  "title_en": "Replacing Excel with an application: when, how, how much",
+  "seoTitle_fr": "Remplacer Excel par une application sur mesure : quand",
+  "seoTitle_en": "Replace Excel with a custom application: when to do it",
+  "h1_fr": "Remplacer Excel par une application sur mesure : quand, comment, combien",
+  "description_fr": "Quand remplacer un classeur Excel par une application sur mesure : limites chiffrées par Microsoft, erreurs documentées, étapes et coût sur devis.",
+  "description_en": "When to replace an Excel workbook with a custom application: limits stated by Microsoft, documented errors, steps and cost on quote.",
+  "excerpt_fr": "Cinq signaux, trois voies et une méthode pour remplacer un classeur Excel par une application, avec les limites d’Excel chiffrées par Microsoft.",
+  "excerpt_en": "Five signs, three routes and a method to replace an Excel workbook with an application, with Excel’s limits stated by Microsoft.",
+  "publishedAt": "2026-12-07",
+  "updatedAt": "2026-12-07",
+  "editorialType": "Essay",
+  "type": "post",
+  "author": "simon-beros",
+  "category": "applications",
+  "tags": [
+    "remplacer-excel",
+    "application-sur-mesure",
+    "tableur",
+    "application-metier",
+    "outil-interne",
+    "pme"
+  ],
+  "readingTime": 5,
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/ecommerce-catalogue-a-jour-paper.webp",
+    "alt_fr": "Un homme range une boîte avec une perche sur un immense mur d’étagères",
+    "alt_en": "A man shelves a box with a pole on a huge wall of shelves",
+    "side": "right"
+  },
+  "sources": [
+    {
+      "name": "Microsoft, Spécifications et limites d’Excel (page lue le 7 décembre 2026)",
+      "url": "https://support.microsoft.com/fr-fr/office/sp%C3%A9cifications-et-limites-d-excel-1672b34d-7043-467e-8e27-269d656771c3",
+      "type": "enterprise"
+    },
+    {
+      "name": "Microsoft, Collaborer sur des classeurs Excel simultanément avec la co-édition (page lue le 7 décembre 2026)",
+      "url": "https://support.microsoft.com/fr-fr/office/collaborer-sur-des-classeurs-excel-en-m%C3%AAme-temps-avec-la-co-cr%C3%A9ation-7152aa8b-b791-414c-a3bb-3024e46fb104",
+      "type": "enterprise"
+    },
+    {
+      "name": "Raymond R. Panko, Audits of Operational Spreadsheets (page lue le 7 décembre 2026)",
+      "url": "https://panko.com/ssr/Audits.html",
+      "type": "research",
+      "author": "Raymond R. Panko"
+    },
+    {
+      "name": "BBC, Excel: Why using Microsoft’s tool caused Covid-19 results to be lost (5 octobre 2020)",
+      "url": "https://www.bbc.com/news/technology-54423988",
+      "type": "journal",
+      "publishedAt": "2020-10-05",
+      "author": "Leo Kelion"
+    }
+  ],
+  "relatedPosts": [
+    "application-metier-exemples-pme",
+    "applications-internes-build-vs-buy-pme",
+    "poc-ou-mvp-differences-pme"
+  ],
+  "lead_magnet": "calculateur-roi-ia",
+  "slug": "remplacer-excel-par-une-application",
+  "faq_fr": [
+    {
+      "q": "Peut-on utiliser Excel à plusieurs en même temps ?",
+      "a": "Oui, avec la co-édition : un abonnement Microsoft 365 et un fichier sur OneDrive ou SharePoint Online, selon Microsoft. Si deux personnes changent la même cellule, la dernière modification enregistrée l’emporte."
+    },
+    {
+      "q": "Combien de lignes Excel peut-il contenir ?",
+      "a": "1 048 576 lignes et 16 384 colonnes par feuille, selon Microsoft. L’ancien format XLS est limité à environ 65 000 lignes, d’après la BBC."
+    },
+    {
+      "q": "À partir de quand remplacer un tableur par une application ?",
+      "a": "Quand deux signaux se cumulent : saisie à plusieurs, données à cloisonner, ressaisie dans un autre outil, erreur de formule coûteuse, fichier compris par une seule personne. Avec un seul signal, améliorez d’abord le classeur."
+    },
+    {
+      "q": "Combien coûte le remplacement d’Excel par une application ?",
+      "a": "Sur devis. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et il est déduit du projet signé sous 30 jours. Le projet est ensuite chiffré en temps réalisé avec l’IA, à {{prix.horaire}} € HT de l’heure."
+    },
+    {
+      "q": "Peut-on garder Excel après la mise en place de l’application ?",
+      "a": "Oui, comme export pour calculer ou présenter des chiffres. Il ne doit plus servir de support de saisie : deux sources de vérité recréent le problème."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Can several people use Excel at the same time?",
+      "a": "Yes, with co-authoring: a Microsoft 365 subscription and a file on OneDrive or SharePoint Online, according to Microsoft. If two people change the same cell, the last change saved wins."
+    },
+    {
+      "q": "How many rows can Excel hold?",
+      "a": "1,048,576 rows and 16,384 columns per worksheet, according to Microsoft. The old XLS format is limited to about 65,000 rows, according to the BBC."
+    },
+    {
+      "q": "When should you replace a spreadsheet with an application?",
+      "a": "When two signs add up: several people typing, data to partition, retyping into another tool, a costly formula error, a file understood by one person. With a single sign, improve the workbook first."
+    },
+    {
+      "q": "How much does replacing Excel with an application cost?",
+      "a": "On quote. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours and is deducted from the project if you sign within 30 days. The project is then quoted in time delivered with AI, at €{{prix.horaire}} excl. VAT an hour."
+    },
+    {
+      "q": "Can you keep Excel once the application is in place?",
+      "a": "Yes, as an export for calculating or presenting figures. It must no longer be the entry medium: two sources of truth bring the problem back."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "remplacer-excel-par-une-application-la-réponse-courte",
+      "text": "Remplacer Excel par une application : la réponse courte"
+    },
+    {
+      "depth": 2,
+      "slug": "excel-nest-pas-faible-ses-limites-sont-écrites",
+      "text": "Excel n’est pas faible : ses limites sont écrites"
+    },
+    {
+      "depth": 2,
+      "slug": "les-erreurs-dun-tableur-ne-se-voient-pas",
+      "text": "Les erreurs d’un tableur ne se voient pas"
+    },
+    {
+      "depth": 2,
+      "slug": "cinq-signaux-quil-est-temps-de-remplacer-le-classeur",
+      "text": "Cinq signaux qu’il est temps de remplacer le classeur"
+    },
+    {
+      "depth": 2,
+      "slug": "trois-voies-de-la-moins-chère-à-la-plus-lourde",
+      "text": "Trois voies, de la moins chère à la plus lourde"
+    },
+    {
+      "depth": 2,
+      "slug": "remplacer-un-classeur-sans-casser-le-travail",
+      "text": "Remplacer un classeur sans casser le travail"
+    },
+    {
+      "depth": 2,
+      "slug": "combien-coûte-une-application-qui-remplace-un-classeur",
+      "text": "Combien coûte une application qui remplace un classeur ?"
+    },
+    {
+      "depth": 2,
+      "slug": "ne-remplacez-pas-excel-si",
+      "text": "Ne remplacez pas Excel si"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"remplacer-excel-par-une-application-la-réponse-courte\">Remplacer Excel par une application : la réponse courte</h2>\n<p>Remplacez un classeur Excel par une application sur mesure quand plusieurs personnes y saisissent, quand chacune ne doit pas tout voir, ou quand une erreur de formule coûte de l’argent. Gardez Excel pour calculer, explorer et simuler.</p>\n<p>Le classeur peut valider des saisies et protéger des cellules, mais rien n’empêche de copier le fichier. Une <a href=\"/services/applications-internes\">application métier sur mesure</a> tient la règle pour tout le monde : champs obligatoires, droits par rôle, journal des modifications.</p>\n<p>Notre guide <a href=\"/blog/application-metier-exemples-pme\">application métier : définition et exemples</a> montre ce que cela donne par service. Ici, les limites d’Excel sont chiffrées par Microsoft, ses erreurs par la recherche et la presse.</p>\n<h2 id=\"excel-nest-pas-faible-ses-limites-sont-écrites\">Excel n’est pas faible : ses limites sont écrites</h2>\n<p>Une feuille Excel contient au plus <a href=\"https://support.microsoft.com/fr-fr/office/sp%C3%A9cifications-et-limites-d-excel-1672b34d-7043-467e-8e27-269d656771c3\">1 048 576 lignes et 16 384 colonnes</a>, et les nombres y gardent 15 chiffres de précision, selon Microsoft. Pour la plupart des PME, ces plafonds ne posent aucun problème.</p>\n<p>Le vrai sujet est le travail à plusieurs. Excel se co-édite désormais. Microsoft précise que la fonction suppose un abonnement Microsoft 365 et un fichier stocké sur <a href=\"https://support.microsoft.com/fr-fr/office/collaborer-sur-des-classeurs-excel-en-m%C3%AAme-temps-avec-la-co-cr%C3%A9ation-7152aa8b-b791-414c-a3bb-3024e46fb104\">OneDrive ou SharePoint Online</a>.</p>\n<p>Quand deux personnes modifient la même cellule, la dernière modification enregistrée l’emporte, explique Microsoft. Son conseil : attribuer des zones ou des feuilles à chaque personne.</p>\n<p>Le conseil est bon pour trois collègues. À vingt, avec des prestataires, il devient une règle orale que personne ne tient.</p>\n<h2 id=\"les-erreurs-dun-tableur-ne-se-voient-pas\">Les erreurs d’un tableur ne se voient pas</h2>\n<p>Raymond Panko, chercheur à l’université d’Hawaï, a rassemblé les <a href=\"https://panko.com/ssr/Audits.html\">audits de tableurs réels</a>. Les cinq audits les plus rigoureux, publiés entre 1995 et 2000, ont examiné 55 tableurs et trouvé une erreur importante dans 91 % d’entre eux.</p>\n<p>Ces tableurs relevaient de la comptabilité, de l’aide à la décision et de la déclaration de taxes. N’en déduisez pas que 91 % de vos fichiers sont faux. Retenez l’autre résultat : dans des expériences, les relecteurs ne repéraient qu’environ 60 % des erreurs d’un tableur.</p>\n<p>Une erreur peut aussi venir du format. En octobre 2020, Public Health England a laissé de côté près de 16 000 cas de Covid-19, <a href=\"https://www.bbc.com/news/technology-54423988\">d’après la BBC</a> : le fichier utilisait l’ancien format XLS, limité à environ 65 000 lignes.</p>\n<p>Chaque résultat de test prenait plusieurs lignes, si bien qu’un modèle ne contenait qu’environ 1 400 cas. Au-delà, les cas étaient simplement laissés de côté.</p>\n<h2 id=\"cinq-signaux-quil-est-temps-de-remplacer-le-classeur\">Cinq signaux qu’il est temps de remplacer le classeur</h2>\n<ul>\n<li>Plusieurs personnes saisissent dans le même fichier, et des modifications se perdent.</li>\n<li>Chacun ne devrait voir qu’une partie des données.</li>\n<li>Une même information est ressaisie dans un autre outil : CRM, facturation, planning.</li>\n<li>Une erreur de formule a déjà faussé un devis, une paie ou un chiffre de direction.</li>\n<li>Une seule personne comprend le fichier.</li>\n</ul>\n<p>Deux signaux ou plus : l’application se discute. Un seul : améliorez d’abord le classeur.</p>\n<h2 id=\"trois-voies-de-la-moins-chère-à-la-plus-lourde\">Trois voies, de la moins chère à la plus lourde</h2>\n<ol>\n<li>Mieux tenir le classeur : un tableau structuré, des listes de validation, un seul fichier co-édité, une personne responsable. C’est la bonne première étape.</li>\n<li>Acheter un outil du marché : un CRM, un outil de facturation ou de suivi de projet couvre souvent le besoin. Pour le bâtiment, nous avons comparé <a href=\"/ressources/comparatifs/logiciel-gestion-chantier-btp\">six logiciels de gestion de chantier</a>. Notre article <a href=\"/blog/applications-internes-build-vs-buy-pme\">développer ou acheter son outil métier</a> donne la grille.</li>\n<li>Faire développer : quand le process vous distingue ou que le classeur est devenu la base de votre métier. Voyez le <a href=\"/services/back-office-sur-mesure\">back-office sur mesure</a>, le <a href=\"/services/portail-client\">portail client</a> ou, si le fichier tient lieu de CRM, l’<a href=\"/services/erp-crm-sur-mesure\">ERP et CRM sur mesure</a>.</li>\n</ol>\n<p>Notre page <a href=\"/services/developpement-sur-mesure\">développement de logiciel sur mesure</a> détaille la méthode.</p>\n<h2 id=\"remplacer-un-classeur-sans-casser-le-travail\">Remplacer un classeur sans casser le travail</h2>\n<ol>\n<li>Choisissez le classeur qui coûte le plus de temps, pas tous à la fois.</li>\n<li>Listez qui saisit quoi, qui lit quoi, et ce qui sort du fichier : exports, devis, factures.</li>\n<li>Dessinez les données : une table par sujet, comme les clients ou les commandes, et une clé qui identifie chaque ligne.</li>\n<li>Importez et nettoyez l’existant. Les doublons et les cellules vides se règlent à ce moment-là.</li>\n<li>Faites tourner les deux quelques jours, puis éteignez le classeur de saisie.</li>\n</ol>\n<p>Le classeur peut rester comme export, pour calculer. Il ne doit plus être le support de saisie : deux sources de vérité recréent le problème.</p>\n<p>Si votre facturation passe par un classeur, la panne viendra de la jointure avec l’outil de facturation. Traitez ce lien en premier : c’est lui qui ressaisit, et c’est lui qui se trompe.</p>\n<h2 id=\"combien-coûte-une-application-qui-remplace-un-classeur\">Combien coûte une application qui remplace un classeur ?</h2>\n<p>Sur devis, parce que le prix dépend du nombre d’écrans, des connexions et de la reprise de vos données. Nous calculons le temps de projet, réalisé avec l’IA : nos agents orchestrent le développement, à {{prix.horaire}} € HT de l’heure.</p>\n<p>Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures. Il fixe le périmètre de la première version et il est déduit du projet signé sous 30 jours. La grille complète est sur la page <a href=\"/tarifs\">tarifs</a>.</p>\n<h2 id=\"ne-remplacez-pas-excel-si\">Ne remplacez pas Excel si</h2>\n<ul>\n<li>Le classeur sert à une seule personne, pour calculer ou simuler.</li>\n<li>Le besoin change chaque mois : l’outil serait à refaire.</li>\n<li>Personne ne pourra tester l’application pendant le projet.</li>\n</ul>\n<p>Pour trancher sur votre cas, <a href=\"/contact?offer=audit-ia-pme&#x26;intent=audit\">réservez un audit IA gratuit</a> de 45 minutes. Apportez le classeur qui vous coûte le plus de temps : nous vous disons s’il faut le corriger, le remplacer ou le garder.</p>",
+      "html_en": "<h2 id=\"replacing-excel-with-an-application-the-short-answer\">Replacing Excel with an application: the short answer</h2>\n<p>Replace an Excel workbook with a custom application when several people type into it, when each of them should not see everything, or when a formula error costs money. Keep Excel for calculating, exploring and simulating.</p>\n<p>A workbook can validate entries and protect cells, but nothing stops anyone from copying the file. A <a href=\"/services/applications-internes\">custom business application</a> holds the rule for everyone: required fields, role-based rights, a log of changes.</p>\n<p>Our guide <a href=\"/blog/application-metier-exemples-pme\">business application: definition and examples</a> shows what this looks like by department. Here, Excel’s limits come from Microsoft, its errors from research and the press.</p>\n<h2 id=\"excel-is-not-weak-its-limits-are-written-down\">Excel is not weak: its limits are written down</h2>\n<p>An Excel worksheet holds at most <a href=\"https://support.microsoft.com/en-us/office/excel-specifications-and-limits-1672b34d-7043-467e-8e27-269d656771c3\">1,048,576 rows and 16,384 columns</a>, and numbers keep 15 digits of precision, according to Microsoft. For most small businesses, these ceilings are no problem.</p>\n<p>The real issue is working with several people. Excel can now be co-edited. Microsoft states that the feature requires a Microsoft 365 subscription and a file stored on <a href=\"https://support.microsoft.com/en-us/office/collaborate-on-excel-workbooks-at-the-same-time-with-co-authoring-7152aa8b-b791-414c-a3bb-3024e46fb104\">OneDrive or SharePoint Online</a>.</p>\n<p>When two people change the same cell, the last change saved wins, Microsoft explains. Its advice: assign areas or sheets to each person.</p>\n<p>The advice is good for three colleagues. With twenty, and contractors, it becomes an oral rule nobody keeps.</p>\n<h2 id=\"spreadsheet-errors-go-unseen\">Spreadsheet errors go unseen</h2>\n<p>Raymond Panko, a researcher at the University of Hawaii, gathered the <a href=\"https://panko.com/ssr/Audits.html\">audits of real spreadsheets</a>. The five most rigorous audits, published between 1995 and 2000, examined 55 spreadsheets and found an important error in 91% of them.</p>\n<p>Those spreadsheets covered accounting, decision support and tax returns. Do not conclude that 91% of your files are wrong. Keep the other result: in experiments, reviewers caught only about 60% of a spreadsheet’s errors.</p>\n<p>An error can also come from the file format. In October 2020, Public Health England left out nearly 16,000 Covid-19 cases, <a href=\"https://www.bbc.com/news/technology-54423988\">according to the BBC</a>: the file used the old XLS format, limited to about 65,000 rows.</p>\n<p>Each test result took several rows, so a template held only about 1,400 cases. Beyond that, cases were simply left out.</p>\n<h2 id=\"five-signs-it-is-time-to-replace-the-workbook\">Five signs it is time to replace the workbook</h2>\n<ul>\n<li>Several people type into the same file, and changes get lost.</li>\n<li>Each person should only see part of the data.</li>\n<li>The same information is retyped into another tool: CRM, invoicing, planning.</li>\n<li>A formula error has already skewed a quote, a payslip or a figure shown to management.</li>\n<li>Only one person understands the file.</li>\n</ul>\n<p>Two signs or more: the application is worth discussing. Only one: improve the workbook first.</p>\n<h2 id=\"three-routes-from-the-cheapest-to-the-heaviest\">Three routes, from the cheapest to the heaviest</h2>\n<ol>\n<li>Keep the workbook better: a structured table, validation lists, a single co-edited file, one person in charge. It is the right first step.</li>\n<li>Buy an off-the-shelf tool: a CRM, an invoicing tool or a project tracker often covers the need. For construction, we have compared <a href=\"/ressources/comparatifs/logiciel-gestion-chantier-btp\">six site-management packages</a>. Our article <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy your business tool</a> gives the grid.</li>\n<li>Have it built: when the process sets you apart or the workbook has become the base of your trade. See the <a href=\"/services/back-office-sur-mesure\">custom back office</a>, the <a href=\"/services/portail-client\">client portal</a> or, if the file stands in for a CRM, <a href=\"/services/erp-crm-sur-mesure\">custom ERP and CRM</a>.</li>\n</ol>\n<p>Our page <a href=\"/services/developpement-sur-mesure\">custom software development</a> details the method.</p>\n<h2 id=\"replacing-a-workbook-without-breaking-the-work\">Replacing a workbook without breaking the work</h2>\n<ol>\n<li>Pick the workbook that costs the most time, not all of them at once.</li>\n<li>List who types what, who reads what, and what leaves the file: exports, quotes, invoices.</li>\n<li>Draw the data: one table per subject, such as clients or orders, and a key that identifies each row.</li>\n<li>Import and clean what exists. Duplicates and empty cells are sorted out at that point.</li>\n<li>Run both for a few days, then switch off the entry workbook.</li>\n</ol>\n<p>The workbook can stay as an export, for calculating. It must no longer be the entry medium: two sources of truth bring the problem back.</p>\n<p>If your invoicing runs through a workbook, the failure will come from the join with the invoicing tool. Deal with that link first: it is the one that retypes, and the one that gets it wrong.</p>\n<h2 id=\"how-much-does-an-application-that-replaces-a-workbook-cost\">How much does an application that replaces a workbook cost?</h2>\n<p>On quote, because the price depends on the number of screens, the connections and the takeover of your data. We calculate project time, delivered with AI: our agents orchestrate the development, at €{{prix.horaire}} excl. VAT an hour.</p>\n<p>The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours. It fixes the scope of the first version and is deducted from the project if you sign within 30 days. The full grid is on the <a href=\"/tarifs\">pricing</a> page.</p>\n<h2 id=\"do-not-replace-excel-if\">Do not replace Excel if</h2>\n<ul>\n<li>The workbook serves a single person, for calculating or simulating.</li>\n<li>The need changes every month: the tool would have to be redone.</li>\n<li>Nobody will be able to test the application during the project.</li>\n</ul>\n<p>To settle your case, <a href=\"/contact?offer=audit-ia-pme&#x26;intent=audit\">book a free AI audit</a> of 45 minutes. Bring the workbook that costs you the most time: we tell you whether to fix it, replace it or keep it.</p>"
+    }
+  ]
+}

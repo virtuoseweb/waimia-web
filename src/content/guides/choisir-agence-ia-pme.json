@@ -1,13 +1,13 @@
 {
   "$schema": "../../schemas/generated/guides.page.schema.json",
-  "title_fr": "Choisir une agence IA en PME : le guide honnête",
-  "title_en": "Choosing an AI agency for an SMB: the honest guide",
-  "seoTitle_fr": "Comment choisir une agence IA : 8 critères pour une PME",
-  "description_fr": "Choisir une agence IA, un freelance ou un cabinet : critères, risques, tarifs publics et grille de huit critères. Quand Waimia n'est pas le bon choix.",
-  "description_en": "How to choose an AI agency, freelancer or consulting firm for an SMB: criteria, risks, public rates, decision grid, contract, and when Waimia is not the right choice.",
+  "title_fr": "Agence IA en France : 10 critères pour choisir, et 8 agences comparées (2026)",
+  "title_en": "AI agency in France: 10 criteria to choose, and 8 agencies compared (2026)",
+  "seoTitle_fr": "Agence IA : 10 critères pour choisir, 8 agences comparées",
+  "description_fr": "Choisir une agence IA en France : 10 critères, 8 agences comparées sur prix publics, outils, preuves et ville, Waimia compris. Mise à jour trimestrielle.",
+  "description_en": "Choosing an AI agency in France: 10 criteria and 8 agencies compared on public prices, tools, proof and city, Waimia included. Updated quarterly.",
   "slug": "choisir-agence-ia-pme",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-07",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -17,7 +17,9 @@
     "freelance-ia",
     "choisir-prestataire-ia",
     "propriete-systeme",
-    "cabinet-conseil-ia"
+    "cabinet-conseil-ia",
+    "agence-ia-france",
+    "comparatif-agences-ia"
   ],
   "sources": [
     {
@@ -59,6 +61,86 @@
       "name": "La Lettre du conseil : les taux journaliers moyens par cabinet (26 mai 2025, lu le 15 octobre 2026 ; copie archivée du 18 mai 2026, la page d'origine renvoie une erreur 404 le 6 décembre 2026)",
       "url": "https://web.archive.org/web/20260518004347/https://www.lalettreduconseil.com/article/les-taux-journaliers-moyens-par-cabinet/",
       "type": "journal"
+    },
+    {
+      "name": "Agregative Systems : accueil, prix, réalisations et mentions légales (lu le 7 décembre 2026)",
+      "url": "https://agregative-systems.fr/",
+      "type": "enterprise"
+    },
+    {
+      "name": "ClaudIn : accueil, page à propos et mentions légales (lu le 7 décembre 2026)",
+      "url": "https://www.claudin.tech/",
+      "type": "enterprise"
+    },
+    {
+      "name": "ClaudIn : page IA pour les PME, prix fixé après un échange (lu le 7 décembre 2026)",
+      "url": "https://www.claudin.tech/ia-pme",
+      "type": "enterprise"
+    },
+    {
+      "name": "COV 360 : page agence IA et n8n, prix de mise en place (lu le 7 décembre 2026)",
+      "url": "https://cov-360.com/service-ia-automatisation",
+      "type": "enterprise"
+    },
+    {
+      "name": "COV 360 : mentions légales, siège à Paris 8e (lu le 7 décembre 2026)",
+      "url": "https://cov-360.com/mentions-legales",
+      "type": "enterprise"
+    },
+    {
+      "name": "Foxpilot : accueil, offres et prix indicatifs (lu le 7 décembre 2026)",
+      "url": "https://foxpilot.io/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Foxpilot : page à propos, outils et référence nommée (lu le 7 décembre 2026)",
+      "url": "https://foxpilot.io/a-propos",
+      "type": "enterprise"
+    },
+    {
+      "name": "IA4OPS : accueil, ville et cas clients (lu le 7 décembre 2026)",
+      "url": "https://ia4ops.com/",
+      "type": "enterprise"
+    },
+    {
+      "name": "IA4OPS : FAQ, audit gratuit et prix de la journée de formation (lu le 7 décembre 2026)",
+      "url": "https://ia4ops.com/faq",
+      "type": "enterprise"
+    },
+    {
+      "name": "Linai : accueil, prix affichés, outils et réalisations (lu le 7 décembre 2026)",
+      "url": "https://linai.fr/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Linai : mentions légales, Toulouse (lu le 7 décembre 2026)",
+      "url": "https://linai.fr/mentions-legales",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mister IA : accueil, offres et références (lu le 7 décembre 2026)",
+      "url": "https://www.mister-ia.com/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mister IA : page des tarifs (lu le 7 décembre 2026)",
+      "url": "https://www.mister-ia.com/tarifs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mister IA : mentions légales, siège à Paris 8e (lu le 7 décembre 2026)",
+      "url": "https://www.mister-ia.com/mentions-legales",
+      "type": "enterprise"
+    },
+    {
+      "name": "Tandem : accueil FR, FAQ, outils et partenaires annoncés (lu le 7 décembre 2026)",
+      "url": "https://www.wearetandem.ai/fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Tandem : mentions légales, siège à Paris 8e (lu le 7 décembre 2026)",
+      "url": "https://www.wearetandem.ai/fr/mentions-legales",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -66,8 +148,16 @@
   },
   "faq_fr": [
     {
+      "q": "Qu'est-ce qu'une agence IA ?",
+      "a": "Une agence IA conçoit, branche et fait tourner des outils d'intelligence artificielle chez ses clients : audit des usages, automatisations, agents, intégration de Claude ou de ChatGPT, formation des équipes. Les agences comparées plus haut vendent chacune un mélange de trois achats possibles : une décision, un système qui tourne, une compétence. Savoir lequel vous achetez est la première question."
+    },
+    {
       "q": "Comment comparer les prix de plusieurs agences IA ?",
       "a": "Cela dépend du périmètre : un audit d'une demi-journée et un agent branché sur votre CRM n'ont pas le même prix, donc une moyenne ne dit rien. Comparez la structure plutôt que le total : nombre d'heures, livrables, plafond, coût de la suite. Chez Waimia : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis estimation en heures validée par vous et facturée {{prix.horaire}} € HT de l'heure, sans dégressivité. Les licences Claude sont une dépense séparée, détaillée dans le guide du coût d'une intégration Claude."
+    },
+    {
+      "q": "Quelles agences IA françaises publient leurs prix ?",
+      "a": "Sur les huit agences comparées, six affichent au moins un prix d'entrée : Agregative Systems, COV 360, Foxpilot, IA4OPS, Linai et Mister IA. ClaudIn et Tandem renvoient à un devis après un échange de 30 minutes. Les unités diffèrent (mois, journée, mission), donc les montants ne se comparent pas directement. Waimia publie les siens : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT de l'heure."
     },
     {
       "q": "Agence IA, freelance, cabinet de conseil ou éditeur : lequel choisir ?",
@@ -86,6 +176,10 @@
       "a": "C'est un signal, pas une preuve. Anthropic a lancé en mars 2026 un Claude Partner Network dont l'adhésion est gratuite, avec une certification « Claude Certified Architect, Foundations » et un annuaire de partenaires de services. Un logo ne remplace ni un livrable montrable ni un client à appeler. Demandez la certification de la personne qui fera le travail, pas seulement celle de l'entreprise. Pour la formation, Waimia passe par Akigora, organisme certifié Qualiopi."
     },
     {
+      "q": "Comment les huit agences comparées ont-elles été choisies ?",
+      "a": "Trois règles : une agence établie en France, ville affichée sur son site ou dans ses mentions légales, une offre d'intégration, d'automatisation ou d'agents IA pour PME, et un site qui détaille cette offre. Chaque donnée vient du site de l'agence, listé dans les sources. Aucune note, aucun classement. La liste n'est pas exhaustive : comparez au moins trois candidats, dont une agence que ce guide ne cite pas."
+    },
+    {
       "q": "Le prestataire peut-il travailler sur mon compte Claude ?",
       "a": "Il doit même le faire : l'organisation Claude, les connecteurs et les skills doivent vivre chez vous, avec un administrateur délégué que vous pouvez révoquer. À l'inverse, un compte ou un espace ouvert au nom du prestataire est un signal d'alerte. Gardez aussi les comptes personnels Free, Pro et Max hors du travail : les conditions grand public s'y appliquent, avec un réglage d'entraînement qui, activé, permet une conservation de données dé-identifiées jusqu'à cinq ans."
     },
@@ -100,8 +194,16 @@
   ],
   "faq_en": [
     {
+      "q": "What is an AI agency?",
+      "a": "An AI agency designs, connects and runs artificial intelligence tools for its clients: usage audit, automations, agents, Claude or ChatGPT integration, team training. The agencies compared above each sell a mix of three possible purchases: a decision, a system that runs, a skill. Knowing which one you are buying is the first question."
+    },
+    {
       "q": "How do you compare prices between AI agencies?",
       "a": "It depends on scope: a half-day audit and an agent wired to your CRM do not cost the same, so an average tells you nothing. Compare the structure rather than the total: number of hours, deliverables, cap, cost of what follows. At Waimia: a free 45-minute audit, a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then an estimate in hours that you approve, billed at €{{prix.horaire}} excl. VAT per hour, with no volume discount. Claude licences are a separate cost, detailed in the guide to what a Claude integration costs."
+    },
+    {
+      "q": "Which French AI agencies publish their prices?",
+      "a": "Of the eight agencies compared, six publish at least one entry price: Agregative Systems, COV 360, Foxpilot, IA4OPS, Linai and Mister IA. ClaudIn and Tandem point to a quote after a 30-minute conversation. Units differ (month, day, engagement), so the amounts are not directly comparable. Waimia publishes its own: a free 45-minute audit, a scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour."
     },
     {
       "q": "AI agency, freelancer, consulting firm or software vendor: which one to choose?",
@@ -120,6 +222,10 @@
       "a": "It is a signal, not proof. In March 2026 Anthropic launched a Claude Partner Network with free membership, a \"Claude Certified Architect, Foundations\" certification and a directory of service partners. A logo replaces neither a deliverable you can be shown nor a client you can call. Ask for the certification of the person who will do the work, not only the company's. For training, Waimia goes through Akigora, a Qualiopi-certified organisation."
     },
     {
+      "q": "How were the eight agencies compared chosen?",
+      "a": "Three rules: an agency established in France, city shown on its site or in its legal notices, an integration, automation or AI agent offer for SMBs, and a site that details that offer. Every data point comes from the agency's own site, listed in the sources. No scores, no ranking. The list is not exhaustive: compare at least three candidates, including one agency this guide does not mention."
+    },
+    {
       "q": "Can the supplier work on my Claude account?",
       "a": "It should: the Claude organisation, connectors and skills must live with you, with a delegated admin you can revoke. Conversely, an account or workspace opened in the supplier's name is a warning sign. Also keep personal Free, Pro and Max accounts out of work: consumer terms apply there, with a training setting that, when enabled, allows de-identified data to be kept for up to five years."
     },
@@ -136,24 +242,24 @@
     {
       "type": "hero-split-media",
       "background": "paper",
-      "kicker_fr": "§ Guide · Faire appel à une agence IA",
-      "kicker_en": "§ Guide · Hiring an AI agency",
-      "h1_fr": "Comment choisir une <i class=\"acc\">agence IA</i> quand on dirige une PME",
-      "h1_en": "Choosing an <i class=\"acc\">AI agency</i> when you run an SMB",
-      "lede_fr": "Pour choisir une agence IA, décidez d'abord ce que vous achetez : une décision, un système qui tourne ou une équipe capable. Une grille de huit critères, dont trois éliminatoires, départage ensuite agence, freelance, éditeur et équipe interne. Je dis aussi quand Waimia n'est pas le bon choix.",
-      "lede_en": "To choose an AI agency, first decide what you are buying: a decision, a system that runs, or a capable team. A grid of eight criteria, three of them knockout, then separates agency, freelancer, software vendor and in-house team. The guide also says when Waimia is not the right choice.",
+      "kicker_fr": "§ Guide · Agence IA en France",
+      "kicker_en": "§ Guide · AI agency in France",
+      "h1_fr": "Choisir une <i class=\"acc\">agence IA</i> en France : 10 critères, 8 agences comparées",
+      "h1_en": "Choosing an <i class=\"acc\">AI agency</i> in France: 10 criteria, 8 agencies compared",
+      "lede_fr": "Pour choisir une agence IA en France, comparez d'abord ce qu'elle publie : prix, outils, preuves, ville. Dix critères, dont trois éliminatoires, appliqués à huit agences françaises et à Waimia, sans note ni classement. Je dis aussi quand Waimia n'est pas le bon choix.",
+      "lede_en": "To choose an AI agency in France, compare what it publishes first: prices, tools, proof, city. Ten criteria, three of them knockout, applied to eight French agencies and to Waimia, with no scores and no ranking. The guide also says when Waimia is not the right choice.",
       "badges": [
         {
-          "label_fr": "Grille de décision en 8 critères",
-          "label_en": "Decision grid, 8 criteria"
+          "label_fr": "10 critères, dont 3 éliminatoires",
+          "label_en": "10 criteria, 3 of them knockout"
         },
         {
           "label_fr": "Contrat et propriété",
           "label_en": "Contract and ownership"
         },
         {
-          "label_fr": "Tarifs et conditions publics",
-          "label_en": "Checked on 5 October 2026"
+          "label_fr": "Prix publics, sans classement",
+          "label_en": "Public prices, no ranking"
         }
       ],
       "cta_primary": {
@@ -184,17 +290,17 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "7 décembre 2026"
     },
     {
       "type": "direct-answer",
       "background": "paper-2",
-      "question_fr": "Comment choisir une agence IA quand on est une PME ?",
-      "question_en": "How do you choose an AI agency when you run an SMB?",
+      "question_fr": "Comment choisir une agence IA en France ?",
+      "question_en": "How do you choose an AI agency in France?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Décidez d'abord ce que vous achetez : une décision, un système qui tourne ou une équipe capable de l'opérer. Puis notez chaque candidat sur huit critères, dont trois éliminatoires : propriété des accès, traitement des données, chiffrage en heures. Écartez celui qui ne vous déconseille rien, et gardez vos comptes à votre nom.",
-      "answer_en": "First decide what you are buying: a decision, a system that runs, or a team able to operate it. Then score each candidate on eight criteria, three of them knockout: ownership of access, data handling, hour-based pricing. Drop the one who never advises against anything, and keep your accounts in your own name."
+      "answer_fr": "Décidez d'abord ce que vous achetez : une décision, un système qui tourne ou une équipe capable de l'opérer. Puis posez dix critères à chaque candidat, dont trois éliminatoires : propriété des accès, traitement des données, chiffrage en heures. Sur les huit agences lues, six affichent au moins un prix. Écartez celui qui ne vous déconseille rien, et gardez vos comptes à votre nom.",
+      "answer_en": "First decide what you are buying: a decision, a system that runs, or a team able to operate it. Then put ten criteria to every candidate, three of them knockout: ownership of access, data handling, hour-based pricing. Of the eight agencies I read, six publish at least one price. Drop the one who never advises against anything, and keep your accounts in your own name."
     },
     {
       "type": "editorial-prose",
@@ -303,8 +409,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-3",
-      "html_fr": "<h2>Agence, freelance ou cabinet de conseil : lequel choisir ?</h2>\n<p>Les trois vendent du temps d'expert, mais pas le même livrable. Quatre critères les départagent : le prix, la continuité (que se passe-t-il quand la personne qui travaille n'est plus là), la responsabilité (qui répond d'un résultat) et le transfert de ce qui est livré (accès, documentation, code, règles).</p>\n<p>Le freelance convient à un besoin borné (un automatisme, un connecteur, un agent) et à un budget serré. Vous parlez à la personne qui livre, sans coefficient de structure, et le démarrage est rapide. En contrepartie, une seule personne : congés, maladie, départ, et pas de relecture croisée ; sa responsabilité tient à son assurance et à son contrat, à vérifier. Côté prix, le baromètre de tarifs de <a href=\"https://barometre.freeland.com/tjm/consultant-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Freeland</a> (données de juin 2026, échantillon indicatif selon Freeland) relève un tarif journalier affiché de 570 € de médiane pour un consultant IA freelance, avec une fourchette de 420 à 700 € sur 66 profils, et 650 € en Île-de-France. Les 10 % les plus chers dépassent 925 € : la même étiquette couvre un renfort ponctuel et un conseil de direction. C'est un tarif affiché sur un profil, pas le prix d'une mission.</p>\n<p>L'agence convient à un besoin qui traverse plusieurs outils et services : choisir l'offre, brancher des logiciels, écrire les règles, former une équipe. Elle apporte plusieurs compétences, une relecture croisée et une continuité si un membre s'absente. Ses risques : une facturation en heures sans plafond, une offre web rebaptisée « IA », et un interlocuteur commercial qui n'est pas celui qui fait le travail. Aucune grille publique de prix ne tient pour les agences IA : elle mélangerait un audit d'une demi-journée et un agent en production. Comparez le nombre d'heures, les livrables et le plafond.</p>\n<p>Le cabinet de conseil convient quand la question est une décision à défendre (stratégie IA, gouvernance, conduite du changement) ou quand un appel d'offres exige des références et un contrat-cadre. Vous gagnez une équipe, une méthode, la solidité contractuelle d'une grande structure. Le livrable reste souvent un document, la réalisation (connecteur, agent en production) étant sous-traitée ou hors périmètre, et l'équipe présentée en rendez-vous n'est pas toujours celle qui travaille. Les cabinets publient rarement leurs taux : dans <a href=\"https://web.archive.org/web/20260518004347/https://www.lalettreduconseil.com/article/les-taux-journaliers-moyens-par-cabinet/\" rel=\"noopener noreferrer\" target=\"_blank\">La Lettre du conseil</a>, dont l'estimation par cabinet est réservée à ses abonnés, un article de mai 2025 note que nombre d'organisations « se montrent réservées à l'idée de publier des données à ce sujet ». Demandez donc le taux par niveau (junior, confirmé, associé) et le nom de qui travaille.</p>\n<p>Waimia est une <a href=\"/implantations/bordeaux\">agence IA à Bordeaux</a> d'une seule personne : je suis seul à livrer. C'est le profil du freelance, avec ses avantages (un seul interlocuteur, des tarifs publics) et sa limite de continuité, que vous êtes en droit de me poser à moi aussi. C'est pour cela que la mission vise un référent formé chez vous, qui opère seul avant la fin, et que les accès restent à votre nom. Ce n'est ni un cabinet ni une agence de plusieurs personnes : un appel d'offres qui exige de nombreuses références ou un support contractuel permanent n'est pas le bon terrain (voir « Dans quels cas Waimia n'est-elle pas le bon choix ? » plus bas).</p>\n<p>Ce que je recommande selon la situation :</p>\n<ul>\n<li>Un automatisme ou un agent précis, un budget serré : un freelance, avec documentation, accès à votre nom et un remplaçant identifié.</li>\n<li>Plusieurs outils à relier, des règles à écrire, une équipe à former : une agence, ou un indépendant qui s'engage sur un transfert daté.</li>\n<li>Une décision à défendre devant un comité, ou un appel d'offres avec références et contrat-cadre : un cabinet de conseil.</li>\n<li>Un système à lancer puis à garder en main : la voie hybride, sous-traiter le départ et former un référent interne.</li>\n</ul>\n<p>Posez les mêmes trois demandes aux trois types de prestataire, par écrit : une documentation écrite, des accès sur vos comptes, le nom d'un remplaçant possible. La grille de huit critères plus bas vaut pour une agence, un freelance, un cabinet ou Waimia : elle permet de comparer sur un pied d'égalité.</p>",
-      "html_en": "<h2>AI agency, freelancer or consulting firm: which one to choose?</h2>\n<p>All three sell expert time, but not the same deliverable. Four criteria set them apart: price, continuity (what happens when the person doing the work is no longer there), accountability (who answers for a result) and the handover of what is delivered (access, documentation, code, rules).</p>\n<p><strong>The freelancer.</strong> Suits a bounded need (one automation, one connector, one agent) and a tight budget. Advantages: you talk to the person who delivers, with no overhead markup, and the start is quick. Risks: one person, so holidays, illness, departure and no cross-review; liability that rests on their insurance and contract, to be checked. On price, the <a href=\"https://barometre.freeland.com/tjm/consultant-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Freeland</a> rate barometer (data to June 2026, sample labelled indicative) shows a displayed daily rate of €570 median for a freelance AI consultant, with a range of €420 to €700 across 66 profiles, and €650 in Île-de-France. The top 10% exceed €925: the same label covers a one-off reinforcement and board-level advice. It is a rate displayed on a profile, not the price of an engagement.</p>\n<p><strong>The agency.</strong> Suits a need that spans several tools and teams: choosing the plan, connecting software, writing the rules, training a team. Advantages: several skills, cross-review, continuity if a member is away. Risks: hour-based billing with no cap, a web offer relabelled \"AI\", and a sales contact who is not the one doing the work. I found no public price grid for AI agencies, and it would be misleading: it would lump a half-day audit together with a production agent. Compare the number of hours, the deliverables and the cap.</p>\n<p><strong>The consulting firm.</strong> Suits a decision to defend (AI strategy, governance, change management) or a tender that requires references and a framework contract. Advantages: a team, a method, the contractual solidity of a large organisation. Risks: the deliverable often stays a document, with the build (connector, production agent) outsourced or out of scope; the team presented at the meeting is not always the one doing the work. Firms rarely publish their rates: in <a href=\"https://web.archive.org/web/20260518004347/https://www.lalettreduconseil.com/article/les-taux-journaliers-moyens-par-cabinet/\" rel=\"noopener noreferrer\" target=\"_blank\">La Lettre du conseil</a>, whose per-firm estimate is reserved for subscribers, a May 2025 article notes that many organisations \"are reluctant to publish data on this subject\" (our translation). So ask for the rate by level (junior, experienced, partner) and the name of who does the work.</p>\n<p><strong>Waimia is a one-person studio</strong>, based in <a href=\"/implantations/bordeaux\">Bordeaux</a>. That is the freelancer profile, with its advantages (a single contact, public prices) and its continuity limit: on this criterion, the same question applies to Waimia. That is why the engagement aims at a trained lead on your side who operates alone before the end, and why access stays in your name. It is neither a consulting firm nor a multi-person agency: a tender that requires many references or permanent contractual support is not the right ground (see \"In which cases is Waimia not the right choice?\" below).</p>\n<p><strong>A verdict per situation.</strong> These situations are built for the example. They are not clients.</p>\n<ul>\n<li>One specific automation or agent, a tight budget: a freelancer, with documentation, access in your name and an identified stand-in.</li>\n<li>Several tools to connect, rules to write, a team to train: an agency, or an independent who commits to a dated handover.</li>\n<li>A decision to defend before a committee, or a tender with references and a framework contract: a consulting firm.</li>\n<li>A system to launch and then hold yourself: the hybrid route, outsource the start and train an in-house lead.</li>\n</ul>\n<p>Put the same three requests to all three types of supplier, in writing: written documentation, access on your own accounts, the name of a possible stand-in. The eight-criteria grid below applies to an agency, a freelancer, a consulting firm or Waimia: it lets you compare on equal terms.</p>"
+      "html_fr": "<h2>Agence, freelance ou cabinet de conseil : lequel choisir ?</h2>\n<p>Les trois vendent du temps d'expert, mais pas le même livrable. Quatre critères les départagent : le prix, la continuité (que se passe-t-il quand la personne qui travaille n'est plus là), la responsabilité (qui répond d'un résultat) et le transfert de ce qui est livré (accès, documentation, code, règles).</p>\n<p>Le freelance convient à un besoin borné (un automatisme, un connecteur, un agent) et à un budget serré. Vous parlez à la personne qui livre, sans coefficient de structure, et le démarrage est rapide. En contrepartie, une seule personne : congés, maladie, départ, et pas de relecture croisée ; sa responsabilité tient à son assurance et à son contrat, à vérifier. Côté prix, le baromètre de tarifs de <a href=\"https://barometre.freeland.com/tjm/consultant-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Freeland</a> (données de juin 2026, échantillon indicatif selon Freeland) relève un tarif journalier affiché de 570 € de médiane pour un consultant IA freelance, avec une fourchette de 420 à 700 € sur 66 profils, et 650 € en Île-de-France. Les 10 % les plus chers dépassent 925 € : la même étiquette couvre un renfort ponctuel et un conseil de direction. C'est un tarif affiché sur un profil, pas le prix d'une mission.</p>\n<p>L'agence convient à un besoin qui traverse plusieurs outils et services : choisir l'offre, brancher des logiciels, écrire les règles, former une équipe. Elle apporte plusieurs compétences, une relecture croisée et une continuité si un membre s'absente. Ses risques : une facturation en heures sans plafond, une offre web rebaptisée « IA », et un interlocuteur commercial qui n'est pas celui qui fait le travail. Une grille unique de prix ne tient pas pour les agences IA : elle mélangerait un audit d'une demi-journée et un agent en production. Plusieurs agences affichent pourtant leur prix d'entrée, voir le tableau plus bas : comparez ce que couvre l'unité, le nombre d'heures, les livrables et le plafond.</p>\n<p>Le cabinet de conseil convient quand la question est une décision à défendre (stratégie IA, gouvernance, conduite du changement) ou quand un appel d'offres exige des références et un contrat-cadre. Vous gagnez une équipe, une méthode, la solidité contractuelle d'une grande structure. Le livrable reste souvent un document, la réalisation (connecteur, agent en production) étant sous-traitée ou hors périmètre, et l'équipe présentée en rendez-vous n'est pas toujours celle qui travaille. Les cabinets publient rarement leurs taux : dans <a href=\"https://web.archive.org/web/20260518004347/https://www.lalettreduconseil.com/article/les-taux-journaliers-moyens-par-cabinet/\" rel=\"noopener noreferrer\" target=\"_blank\">La Lettre du conseil</a>, dont l'estimation par cabinet est réservée à ses abonnés, un article de mai 2025 note que nombre d'organisations « se montrent réservées à l'idée de publier des données à ce sujet ». Demandez donc le taux par niveau (junior, confirmé, associé) et le nom de qui travaille. Quelques structures de conseil en IA affichent pourtant un prix d'entrée : le tableau plus bas en compte une.</p>\n<p>Waimia est une <a href=\"/implantations/bordeaux\">agence IA à Bordeaux</a> d'une seule personne : je suis seul à livrer. C'est le profil du freelance, avec ses avantages (un seul interlocuteur, des tarifs publics) et sa limite de continuité, que vous êtes en droit de me poser à moi aussi. C'est pour cela que la mission vise un référent formé chez vous, qui opère seul avant la fin, et que les accès restent à votre nom. Ce n'est ni un cabinet ni une agence de plusieurs personnes : un appel d'offres qui exige de nombreuses références ou un support contractuel permanent n'est pas le bon terrain (voir « Dans quels cas Waimia n'est-elle pas le bon choix ? » plus bas).</p>\n<p>Ce que je recommande selon la situation :</p>\n<ul>\n<li>Un automatisme ou un agent précis, un budget serré : un freelance, avec documentation, accès à votre nom et un remplaçant identifié.</li>\n<li>Plusieurs outils à relier, des règles à écrire, une équipe à former : une agence, ou un indépendant qui s'engage sur un transfert daté.</li>\n<li>Une décision à défendre devant un comité, ou un appel d'offres avec références et contrat-cadre : un cabinet de conseil.</li>\n<li>Un système à lancer puis à garder en main : la voie hybride, sous-traiter le départ et former un référent interne.</li>\n</ul>\n<p>Posez les mêmes trois demandes aux trois types de prestataire, par écrit : une documentation écrite, des accès sur vos comptes, le nom d'un remplaçant possible. La grille de dix critères plus bas vaut pour une agence, un freelance, un cabinet ou Waimia : elle permet de comparer sur un pied d'égalité.</p>",
+      "html_en": "<h2>AI agency, freelancer or consulting firm: which one to choose?</h2>\n<p>All three sell expert time, but not the same deliverable. Four criteria set them apart: price, continuity (what happens when the person doing the work is no longer there), accountability (who answers for a result) and the handover of what is delivered (access, documentation, code, rules).</p>\n<p><strong>The freelancer.</strong> Suits a bounded need (one automation, one connector, one agent) and a tight budget. Advantages: you talk to the person who delivers, with no overhead markup, and the start is quick. Risks: one person, so holidays, illness, departure and no cross-review; liability that rests on their insurance and contract, to be checked. On price, the <a href=\"https://barometre.freeland.com/tjm/consultant-ia\" rel=\"noopener noreferrer\" target=\"_blank\">Freeland</a> rate barometer (data to June 2026, sample labelled indicative) shows a displayed daily rate of €570 median for a freelance AI consultant, with a range of €420 to €700 across 66 profiles, and €650 in Île-de-France. The top 10% exceed €925: the same label covers a one-off reinforcement and board-level advice. It is a rate displayed on a profile, not the price of an engagement.</p>\n<p><strong>The agency.</strong> Suits a need that spans several tools and teams: choosing the plan, connecting software, writing the rules, training a team. Advantages: several skills, cross-review, continuity if a member is away. Risks: hour-based billing with no cap, a web offer relabelled \"AI\", and a sales contact who is not the one doing the work. A single price grid would be misleading for AI agencies: it would lump a half-day audit together with a production agent. Several agencies do publish an entry price, see the table below: compare what the unit covers, the number of hours, the deliverables and the cap.</p>\n<p><strong>The consulting firm.</strong> Suits a decision to defend (AI strategy, governance, change management) or a tender that requires references and a framework contract. Advantages: a team, a method, the contractual solidity of a large organisation. Risks: the deliverable often stays a document, with the build (connector, production agent) outsourced or out of scope; the team presented at the meeting is not always the one doing the work. Firms rarely publish their rates: in <a href=\"https://web.archive.org/web/20260518004347/https://www.lalettreduconseil.com/article/les-taux-journaliers-moyens-par-cabinet/\" rel=\"noopener noreferrer\" target=\"_blank\">La Lettre du conseil</a>, whose per-firm estimate is reserved for subscribers, a May 2025 article notes that many organisations \"are reluctant to publish data on this subject\" (our translation). So ask for the rate by level (junior, experienced, partner) and the name of who does the work. A few AI consulting firms do publish an entry price: the table below includes one.</p>\n<p><strong>Waimia is a one-person studio</strong>, based in <a href=\"/implantations/bordeaux\">Bordeaux</a>. That is the freelancer profile, with its advantages (a single contact, public prices) and its continuity limit: on this criterion, the same question applies to Waimia. That is why the engagement aims at a trained lead on your side who operates alone before the end, and why access stays in your name. It is neither a consulting firm nor a multi-person agency: a tender that requires many references or permanent contractual support is not the right ground (see \"In which cases is Waimia not the right choice?\" below).</p>\n<p><strong>A verdict per situation.</strong> These situations are built for the example. They are not clients.</p>\n<ul>\n<li>One specific automation or agent, a tight budget: a freelancer, with documentation, access in your name and an identified stand-in.</li>\n<li>Several tools to connect, rules to write, a team to train: an agency, or an independent who commits to a dated handover.</li>\n<li>A decision to defend before a committee, or a tender with references and a framework contract: a consulting firm.</li>\n<li>A system to launch and then hold yourself: the hybrid route, outsource the start and train an in-house lead.</li>\n</ul>\n<p>Put the same three requests to all three types of supplier, in writing: written documentation, access on your own accounts, the name of a possible stand-in. The ten-criteria grid below applies to an agency, a freelancer, a consulting firm or Waimia: it lets you compare on equal terms.</p>"
     },
     {
       "type": "editorial-prose",
@@ -325,10 +431,10 @@
       "background": "paper-2",
       "kicker_fr": "§ La grille",
       "kicker_en": "§ The grid",
-      "heading_fr": "La grille de décision : huit critères, trois éliminatoires",
-      "heading_en": "The decision grid: eight criteria, three of them knockout",
-      "caption_fr": "Notez chaque critère de 0 (réponse qui disqualifie) à 2 (bonne réponse). Un 0 sur l'un des trois critères éliminatoires écarte le candidat, quelle que soit sa note totale. C'est ma grille, valable pour Waimia comme pour un concurrent.",
-      "caption_en": "Score each criterion from 0 (disqualifying answer) to 2 (good answer). A 0 on any of the three knockout criteria drops the candidate, whatever the total. Waimia's grid, valid for Waimia as for a competitor.",
+      "heading_fr": "La grille de décision : dix critères, trois éliminatoires",
+      "heading_en": "The decision grid: ten criteria, three of them knockout",
+      "caption_fr": "Notez chaque critère de 0 (réponse qui disqualifie) à 2 (bonne réponse). Un 0 sur l'un des trois critères éliminatoires écarte le candidat, quelle que soit sa note totale. C'est ma grille, valable pour Waimia comme pour un concurrent. Les critères 1, 3, 9 et 10 se lisent d'abord sur le site de l'agence : le tableau suivant le fait pour huit d'entre elles.",
+      "caption_en": "Score each criterion from 0 (a disqualifying answer) to 2 (a good answer). A 0 on any of the three knockout criteria rules the candidate out, whatever the total. It is my grid, valid for Waimia as for a competitor. Criteria 1, 3, 9 and 10 can be read first on the agency's own site: the next table does it for eight of them.",
       "columns_fr": [
         "Critère",
         "La question à poser",
@@ -355,8 +461,8 @@
           "Un devis envoyé après un seul appel."
         ],
         [
-          "3. Neutralité d'outil",
-          "Dans quel cas me déconseilleriez-vous Claude ?",
+          "3. Outils annoncés et neutralité",
+          "Quels outils annoncez-vous (Claude, n8n, Make…), et dans quel cas me déconseilleriez-vous le vôtre ?",
           "Une réponse précise : donnée trop sensible, besoin hors périmètre, outil déjà payé qui suffit.",
           "« Claude répond à tout. » Qui ne déconseille rien vend un outil."
         ],
@@ -389,6 +495,18 @@
           "Que se passe-t-il s'ils s'arrêtent, ou si la personne qui travaille part ?",
           "Documentation à jour, accès partagés, un remplaçant identifié.",
           "Tout est dans la tête d'une personne."
+        ],
+        [
+          "9. Prix publiés",
+          "Où est publié votre prix d'entrée, et que couvre-t-il ?",
+          "Un prix ou une fourchette lisible, avec son unité (mois, journée, mission) et ce qui coûte en plus : licences, coûts d'IA.",
+          "Un prix annoncé avant toute question, ou des frais découverts après le devis."
+        ],
+        [
+          "10. Ville et interlocuteur",
+          "Où êtes-vous établis, qui répond au téléphone, qui fait le travail ?",
+          "Une ville et des mentions légales lisibles, un interlocuteur nommé, des déplacements ou la visio assumés.",
+          "Aucune mention légale, ou un commercial qui n'est pas celui qui livre."
         ]
       ],
       "rows_en": [
@@ -405,8 +523,8 @@
           "A quote sent after a single call."
         ],
         [
-          "3. Tool neutrality",
-          "In which case would you advise me against Claude?",
+          "3. Announced tools and neutrality",
+          "Which tools do you announce (Claude, n8n, Make…), and in which case would you advise me against yours?",
           "A precise answer: data too sensitive, need out of scope, a tool already paid for that is enough.",
           "\"Claude does everything.\" Whoever advises against nothing is selling a tool."
         ],
@@ -439,14 +557,193 @@
           "What happens if they stop, or the person doing the work leaves?",
           "Up-to-date documentation, shared access, an identified stand-in.",
           "Everything lives in one person's head."
+        ],
+        [
+          "9. Published prices",
+          "Where is your entry price published, and what does it cover?",
+          "A readable price or range, with its unit (month, day, engagement) and what costs extra: licences, AI usage.",
+          "A price named before any question, or fees discovered after the quote."
+        ],
+        [
+          "10. City and contact",
+          "Where are you based, who answers the phone, who does the work?",
+          "A city and legible legal notices, a named contact, travel or video calls stated plainly.",
+          "No legal notice, or a salesperson who is not the one who delivers."
         ]
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Comment utiliser la grille, et quoi penser des prix</h2>\n<p>Envoyez les mêmes huit questions par écrit à trois candidats, pas deux, pas cinq. Comparez les réponses côte à côte. À l'oral, un commercial entraîné gagne toujours ; par écrit, les esquives se voient. Demandez aussi le nom de la personne qui fera réellement le travail, et lisez ce qu'elle a déjà livré.</p>\n<p>Appelez une référence. Pas un logo sur une plaquette : un client que vous pouvez joindre, à qui vous demanderez ce qui a mal tourné et ce que le prestataire a fait ensuite. Un prestataire qui n'a personne à vous donner n'est pas forcément mauvais. C'est un risque, et c'est vous qui le payez.</p>\n<h3>Les prix : pourquoi je ne donne pas de moyenne</h3>\n<p>Une moyenne de marché pour « une mission d'agence IA » ne vaut rien : elle mélange un audit d'une demi-journée et un agent en production branché sur un CRM. Le chiffre qui compte est celui de votre périmètre : combien d'heures, pour quel livrable, avec quel plafond, et ce que coûte la suite. Le seul repère public est un taux journalier de freelance (voir plus haut), et un taux journalier n'est pas le prix d'une mission : il ne dit ni le nombre de jours, ni le livrable. Je me méfie du prestataire qui annonce un prix avant d'avoir posé une seule question.</p>\n<p>Chez Waimia, les tarifs sont publics. L'audit de 45 minutes est gratuit. Le sprint de cadrage est à prix fixe, {{prix.sprint}} € HT pour 10 heures. Au-delà, la mission est estimée en heures, validée par vous, puis facturée {{prix.horaire}} € HT de l'heure, sans dégressivité (détail sur la page <a href=\"/tarifs\">tarifs</a>). Un chiffrage complet, licences Claude comprises, figure dans le guide <a href=\"/ressources/guides/cout-integration-claude-pme\">coût d'une intégration Claude en PME</a>.</p>",
-      "html_en": "<h2>How to use the grid, and what to make of prices</h2>\n<p>Send the same eight questions in writing to three candidates, not two, not five. Compare the answers side by side. Face to face, a trained salesperson always wins; in writing, evasions show. Also ask for the name of the person who will actually do the work, and read what they have already delivered.</p>\n<p>Call a reference. Not a logo on a brochure: a client you can reach, whom you ask what went wrong and what the supplier did next. A supplier with nobody to give you is not necessarily bad. It is a risk, and you are the one paying for it.</p>\n<h3>Prices: why I give no average</h3>\n<p>A market average for \"an AI agency engagement\" is worthless: it lumps a half-day audit together with a production agent wired to a CRM. The number that matters is the one for your scope: how many hours, for which deliverable, with what cap, and what comes next. The only public benchmark I found is a freelancer's daily rate (see above), and a daily rate is not the price of an engagement: it says neither how many days nor which deliverable. I distrust any supplier who names a price before asking a single question.</p>\n<p>At Waimia, prices are public. The 45-minute audit is free. The scoping sprint is fixed price, €{{prix.sprint.en}} excl. VAT for 10 hours. Beyond that, the work is estimated in hours, approved by you, then billed at €{{prix.horaire}} excl. VAT per hour, with no volume discount (details on the <a href=\"/tarifs\">pricing</a> page). A full costing, Claude licences included, is in the guide <a href=\"/ressources/guides/cout-integration-claude-pme\">what a Claude integration costs an SMB</a>.</p>"
+      "html_fr": "<h2>Huit agences IA françaises, lues sur leur propre site</h2>\n<p>Pour savoir ce qu'une agence IA publie vraiment, j'ai lu le site de huit d'entre elles : l'accueil, puis la FAQ, les mentions légales et la page de tarifs quand elles existent. Je ne retiens que ce que l'agence écrit elle-même. « Non publié » veut dire que le site renvoie à un devis au lieu d'afficher un prix.</p>\n<p>Le choix suit trois règles : une agence établie en France, avec sa ville affichée sur son site ou dans ses mentions légales, une offre d'intégration, d'automatisation ou d'agents IA destinée aux PME, et un site qui détaille cette offre. Cela écarte des acteurs sérieux dont le site ne montre pas l'offre, et la liste est loin d'être exhaustive. Aucune note, aucun classement : l'ordre est alphabétique, Waimia en dernier, avec la même grille.</p>\n<p>Les colonnes reprennent ce que vous pouvez vérifier seul avant tout rendez-vous : la ville (critère 10), le prix (9), les outils annoncés (3) et les preuves publiées (1). Les six autres critères se posent par écrit.</p>",
+      "html_en": "<h2>Eight French AI agencies, read on their own sites</h2>\n<p>To see what an AI agency really publishes, I read the sites of eight of them: the home page, then the FAQ, legal notices and pricing page when they exist. I keep only what the agency writes itself. \"Not published\" means the site points to a quote instead of showing a price.</p>\n<p>The selection follows three rules: an agency established in France, with its city shown on its site or in its legal notices, an integration, automation or AI agent offer aimed at SMBs, and a site that details that offer. That leaves out serious players whose site does not show their offer, and the list is far from exhaustive. No scores, no ranking: the order is alphabetical, Waimia last, on the same grid.</p>\n<p>The columns reflect what you can check yourself before any meeting: city (criterion 10), price (9), announced tools (3) and published proof (1). The other six criteria are put to the agency in writing.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Le comparatif",
+      "kicker_en": "§ The comparison",
+      "heading_fr": "Agence IA en France : huit agences comparées sur ce qu'elles publient",
+      "heading_en": "AI agency in France: eight agencies compared on what they publish",
+      "caption_fr": "Relevé sur les sites des agences en décembre 2026, par ordre alphabétique, sans note. « Non publié » : le site renvoie à un devis. Les prix ne se comparent pas : leurs unités diffèrent.",
+      "caption_en": "Taken from the agencies' own sites in December 2026, in alphabetical order, with no scores. \"Not published\": the site points to a quote. Prices are not comparable: their units differ.",
+      "columns_fr": [
+        "Agence et ville",
+        "Prix publiés",
+        "Outils annoncés",
+        "Preuves publiées",
+        "Offre mise en avant"
+      ],
+      "columns_en": [
+        "Agency and city",
+        "Published prices",
+        "Announced tools",
+        "Published proof",
+        "Lead offer"
+      ],
+      "rows_fr": [
+        [
+          "Agregative Systems · Paris et Lyon",
+          "200 € HT par mois pour un logiciel sur mesure, 200 € HT par mois par automatisation ; diagnostic et formation dès 2 500 € HT.",
+          "Claude, ChatGPT, Copilot, Make, n8n, selon les usages.",
+          "Réalisations avec clients nommés et chiffres ; annonce 53 projets et 35 clients.",
+          "Logiciel sur mesure et automatisations en abonnement, livrés en 14 jours."
+        ],
+        [
+          "ClaudIn · Neuilly-sur-Seine et Paris",
+          "Non publié : prix fixé après un échange de 30 minutes.",
+          "Claude, Cowork. Se présente comme partenaire Select d'Anthropic.",
+          "Deux cas clients nommés, avec citations de clients.",
+          "Déploiement de Claude en PME, ETI et fonds, méthode en 90 jours."
+        ],
+        [
+          "COV 360 · Paris 8e",
+          "Mise en place d'un agent dès 2 000 €, premier mois de suivi inclus ; bilan gratuit de 30 à 45 minutes.",
+          "Claude pour le raisonnement, n8n pour l'exécution, hébergé chez COV 360 ou chez vous.",
+          "Cas clients nommés, dont deux agents en production détaillés.",
+          "Agence digitale (sites, SEO) avec un pôle agents IA et n8n."
+        ],
+        [
+          "Foxpilot · Montpellier",
+          "Automatisation simple de 500 à 1 500 € HT, jusqu'à 15 000 € HT en multi-process ; audit gratuit de 30 minutes.",
+          "Make, n8n, Copilot, ChatGPT ; Claude cité parmi les outils maîtrisés.",
+          "Une étude de cas nommée, publiée avec l'accord du client ; autres missions anonymisées.",
+          "Diagnostic, automatisation, formation, consultants IA en régie pour les DSI."
+        ],
+        [
+          "IA4OPS · Bordeaux",
+          "Audit initial gratuit de 30 minutes ; journée de formation à 1 500 € HT pour le groupe ; le reste sur devis.",
+          "Formations Claude, ChatGPT, Copilot ; n8n, Airtable et no-code pour les déploiements.",
+          "Cas clients nommés, avec chiffres ; avis clients affichés.",
+          "Audit, formation, agents IA et CRM sur mesure ; fondateur nommé."
+        ],
+        [
+          "Linai · Toulouse",
+          "Automatisation dès 400 €, agent IA dès 900 €, suivi dès 49 € par mois ; diagnostic gratuit. Prix valables jusqu'au 31 mars 2027, TVA non applicable.",
+          "n8n, Make, Zapier, OpenAI, Anthropic (Claude).",
+          "Deux réalisations chiffrées, clients non nommés.",
+          "Automatisations, agents IA et logiciel de gestion ; un seul interlocuteur."
+        ],
+        [
+          "Mister IA · Paris 8e",
+          "Formation dès 1 800 € HT la journée par groupe, audit dès 3 000 € HT par métier audité, coaching dirigeant dès 3 000 € HT.",
+          "ChatGPT, Claude, Copilot, Mistral ; vente et administration de licences.",
+          "Cas clients nommés ; 1 400 entreprises annoncées ; certifié Qualiopi.",
+          "Cabinet de conseil et organisme de formation : formation, audit, agents IA sur mesure."
+        ],
+        [
+          "Tandem · Paris 8e",
+          "Non publié : devis après un échange de 30 minutes.",
+          "Claude, ChatGPT, Gemini, Copilot, n8n, Dust. Se présente comme partenaire d'OpenAI, d'Anthropic, de n8n, de Microsoft Copilot et de Dust.",
+          "Cas clients publiés et témoignages nommés ; plus de 100 missions annoncées.",
+          "Formation, audit, agents et workflows n8n pour PME et ETI."
+        ],
+        [
+          "Waimia · Bordeaux",
+          "Audit de 45 minutes gratuit ; sprint de cadrage à {{prix.sprint}} € HT pour 10 heures ; puis {{prix.horaire}} € HT de l'heure sur devis validé.",
+          "Claude, n8n, Make.",
+          "Cas clients publiés sur le site.",
+          "Intégration de Claude, automatisations et agents ; une personne livre."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Agregative Systems · Paris and Lyon",
+          "€200 excl. VAT per month for custom software and €200 per automation; diagnostic and training from €2,500 excl. VAT.",
+          "Claude, ChatGPT, Copilot, Make, n8n, depending on use.",
+          "Projects with named clients and figures; announces 53 projects and 35 clients.",
+          "Custom software and automations on a monthly fee, delivered in 14 days."
+        ],
+        [
+          "ClaudIn · Neuilly-sur-Seine and Paris",
+          "Not published: price set after a 30-minute conversation.",
+          "Claude, Cowork. Presents itself as an Anthropic Select partner.",
+          "Two named client cases, with client quotes.",
+          "Claude deployment for SMBs, mid-caps and funds, a 90-day method."
+        ],
+        [
+          "COV 360 · Paris 8th",
+          "Agent set-up from €2,000, first month of support included; free review of 30 to 45 minutes.",
+          "Claude for reasoning, n8n for execution, hosted by COV 360 or by you.",
+          "Named client cases, including two agents in production described in detail.",
+          "Digital agency (websites, SEO) with an AI agent and n8n practice."
+        ],
+        [
+          "Foxpilot · Montpellier",
+          "A simple automation from €500 to €1,500 excl. VAT, up to €15,000 excl. VAT for multi-process work; free 30-minute audit.",
+          "Make, n8n, Copilot, ChatGPT; Claude listed among the tools it masters.",
+          "One named case study, published with the client's consent; other engagements anonymised.",
+          "Diagnostic, automation, training, AI consultants on a time-and-materials basis for IT departments."
+        ],
+        [
+          "IA4OPS · Bordeaux",
+          "Free initial 30-minute audit; training day at €1,500 excl. VAT for the group; the rest on quote.",
+          "Claude, ChatGPT, Copilot training; n8n, Airtable and no-code for deployments.",
+          "Named client cases, with figures; client reviews displayed.",
+          "Audit, training, AI agents and custom CRM; named founder."
+        ],
+        [
+          "Linai · Toulouse",
+          "Automation from €400, AI agent from €900, support from €49 a month; free diagnostic. Prices valid until 31 March 2027, VAT not applicable.",
+          "n8n, Make, Zapier, OpenAI, Anthropic (Claude).",
+          "Two projects with figures, clients not named.",
+          "Automations, AI agents and management software; a single contact."
+        ],
+        [
+          "Mister IA · Paris 8th",
+          "Training from €1,800 excl. VAT per day per group, audit from €3,000 excl. VAT per business function audited, executive coaching from €3,000 excl. VAT.",
+          "ChatGPT, Claude, Copilot, Mistral; sale and administration of licences.",
+          "Named client cases; 1,400 companies announced; Qualiopi certified.",
+          "Consulting firm and training body: training, audit, custom AI agents."
+        ],
+        [
+          "Tandem · Paris 8th",
+          "Not published: quote after a 30-minute conversation.",
+          "Claude, ChatGPT, Gemini, Copilot, n8n, Dust. Presents itself as a partner of OpenAI, Anthropic, n8n, Microsoft Copilot and Dust.",
+          "Published client cases and named testimonials; over 100 engagements announced.",
+          "Training, audit, agents and n8n workflows for SMBs and mid-caps."
+        ],
+        [
+          "Waimia · Bordeaux",
+          "Free 45-minute audit; scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours; then €{{prix.horaire}} excl. VAT per hour on an approved quote.",
+          "Claude, n8n, Make.",
+          "Client cases published on the site.",
+          "Claude integration, automations and agents; one person delivers."
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce que ces huit sites montrent, et ce qu'ils ne disent pas</h2>\n<p>Six agences sur huit affichent au moins un prix d'entrée. ClaudIn et Tandem renvoient à un devis après un premier échange de 30 minutes. Ces prix ne se comparent pas entre eux : l'un est un abonnement mensuel, l'autre une journée de formation, un troisième la mise en place d'un agent. Un prix publié dit comment l'agence facture, pas ce que votre projet coûtera. Je le lis comme un signe de transparence, jamais comme un signe de bon marché.</p>\n<p>Les huit citent Claude. Six citent n8n et trois annoncent Make parmi leurs outils. Les partenariats se lisent avec prudence : ClaudIn et Tandem se présentent comme partenaires d'Anthropic, Tandem aussi d'OpenAI, de n8n, de Microsoft Copilot et de Dust. Un logo de partenaire n'est pas un livrable. Sept agences sur huit montrent au moins un client nommé ; Linai présente deux réalisations sans nom. Un client nommé reste un argument, pas une preuve : appelez la référence.</p>\n<p>Côté ville, quatre agences sont à Paris ou à Neuilly-sur-Seine (ClaudIn, COV 360, Mister IA, Tandem), Agregative Systems partage Paris et Lyon, les trois autres sont à Bordeaux, Montpellier et Toulouse. Une agence proche de vous ne vaut pas mieux qu'une autre, mais elle change la façon dont se passent l'audit sur place et la formation.</p>\n<h3>Waimia sur la même grille</h3>\n<p>Waimia publie ses prix, nomme ses outils et affiche son siège à Bordeaux. Mes deux points faibles sont là où je vous demande de me poser la question : les preuves (des <a href=\"/cas-clients\">cas clients publiés</a> : lisez-les et demandez ce qui est mesuré) et la continuité (Waimia, c'est une seule personne, avec les parades décrites plus haut : un référent formé chez vous, des accès à votre nom, une documentation remise). Si l'un de ces deux critères pèse lourd chez vous, choisissez une autre agence du tableau, et appliquez-lui la même grille.</p>",
+      "html_en": "<h2>What these eight sites show, and what they leave out</h2>\n<p>Six agencies out of eight publish at least one entry price. ClaudIn and Tandem point to a quote after a first 30-minute conversation. Those prices are not comparable with each other: one is a monthly subscription, another a training day, a third the set-up of an agent. A published price tells you how the agency bills, not what your project will cost. I read it as a sign of transparency, never as a sign of a bargain.</p>\n<p>All eight mention Claude. Six mention n8n and three list Make among their tools. Partnerships deserve caution: ClaudIn and Tandem present themselves as Anthropic partners, Tandem also as a partner of OpenAI, n8n, Microsoft Copilot and Dust. A partner logo is not a deliverable. Seven agencies out of eight show at least one named client; Linai presents two projects without names. A named client is an argument, not proof: call the reference.</p>\n<p>On location, four agencies are in Paris or Neuilly-sur-Seine (ClaudIn, COV 360, Mister IA, Tandem), Agregative Systems shares Paris and Lyon, and the other three are in Bordeaux, Montpellier and Toulouse. An agency close to you is no better than another, but it changes how the on-site audit and the training go.</p>\n<h3>Waimia on the same grid</h3>\n<p>Waimia publishes its prices, names its tools and shows its headquarters in Bordeaux. My two weak points are where I ask you to put the question to me: proof (<a href=\"/cas-clients\">published client cases</a>: read them and ask what is measured) and continuity (Waimia is one person, with the safeguards described above: a trained lead on your side, access in your name, documentation handed over). If either criterion weighs heavily for you, choose another agency from the table, and apply the same grid to it.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Comment utiliser la grille, et quoi penser des prix</h2>\n<p>Envoyez les mêmes dix questions par écrit à trois candidats, pas deux, pas cinq. Comparez les réponses côte à côte. À l'oral, un commercial entraîné gagne toujours ; par écrit, les esquives se voient. Demandez aussi le nom de la personne qui fera réellement le travail, et lisez ce qu'elle a déjà livré.</p>\n<p>Appelez une référence. Pas un logo sur une plaquette : un client que vous pouvez joindre, à qui vous demanderez ce qui a mal tourné et ce que le prestataire a fait ensuite. Un prestataire qui n'a personne à vous donner n'est pas forcément mauvais. C'est un risque, et c'est vous qui le payez.</p>\n<h3>Les prix : pourquoi je ne donne pas de moyenne</h3>\n<p>Une moyenne de marché pour « une mission d'agence IA » ne vaut rien : elle mélange un audit d'une demi-journée et un agent en production branché sur un CRM. Le tableau plus haut le montre : les prix d'entrée publiés vont de 200 € HT par mois (une automatisation) à 3 000 € HT (un audit), et chaque agence compte à sa façon. Vous ne comparez pas des totaux, vous comparez ce que couvre l'unité. Le chiffre qui compte est celui de votre périmètre : combien d'heures, pour quel livrable, avec quel plafond, et ce que coûte la suite. L'autre repère public est un taux journalier de freelance (voir plus haut) : il ne dit ni le nombre de jours, ni le livrable. Je me méfie du prestataire qui annonce un prix avant d'avoir posé une seule question.</p>\n<p>Chez Waimia, les tarifs sont publics. L'audit de 45 minutes est gratuit. Le sprint de cadrage est à prix fixe, {{prix.sprint}} € HT pour 10 heures. Au-delà, la mission est estimée en heures, validée par vous, puis facturée {{prix.horaire}} € HT de l'heure, sans dégressivité (détail sur la page <a href=\"/tarifs\">tarifs</a>). Un chiffrage complet, licences Claude comprises, figure dans le guide <a href=\"/ressources/guides/cout-integration-claude-pme\">coût d'une intégration Claude en PME</a>.</p>",
+      "html_en": "<h2>How to use the grid, and what to make of prices</h2>\n<p>Send the same ten questions in writing to three candidates, not two, not five. Compare the answers side by side. Face to face, a trained salesperson always wins; in writing, evasions show. Also ask for the name of the person who will actually do the work, and read what they have already delivered.</p>\n<p>Call a reference. Not a logo on a brochure: a client you can reach, whom you ask what went wrong and what the supplier did next. A supplier with nobody to give you is not necessarily bad. It is a risk, and you are the one paying for it.</p>\n<h3>Prices: why I give no average</h3>\n<p>A market average for \"an AI agency engagement\" is worthless: it lumps a half-day audit together with a production agent wired to a CRM. The table above shows it: published entry prices run from €200 excl. VAT a month (one automation) to €3,000 excl. VAT (an audit), and each agency counts in its own way. You do not compare totals, you compare what the unit covers. The number that matters is the one for your scope: how many hours, for which deliverable, with what cap, and what comes next. The other public benchmark is a freelancer's daily rate (see above): it says neither how many days nor which deliverable. I distrust any supplier who names a price before asking a single question.</p>\n<p>At Waimia, prices are public. The 45-minute audit is free. The scoping sprint is fixed price, €{{prix.sprint.en}} excl. VAT for 10 hours. Beyond that, the work is estimated in hours, approved by you, then billed at €{{prix.horaire}} excl. VAT per hour, with no volume discount (details on the <a href=\"/tarifs\">pricing</a> page). A full costing, Claude licences included, is in the guide <a href=\"/ressources/guides/cout-integration-claude-pme\">what a Claude integration costs an SMB</a>.</p>"
     },
     {
       "type": "editorial-prose",
@@ -737,10 +1034,22 @@
       "h2_en": "Choosing an AI agency: your questions",
       "items": [
         {
+          "q_fr": "Qu'est-ce qu'une agence IA ?",
+          "a_fr": "Une agence IA conçoit, branche et fait tourner des outils d'intelligence artificielle chez ses clients : audit des usages, automatisations, agents, intégration de Claude ou de ChatGPT, formation des équipes. Les agences comparées plus haut vendent chacune un mélange de trois achats possibles : une décision, un système qui tourne, une compétence. Savoir lequel vous achetez est la première question.",
+          "q_en": "What is an AI agency?",
+          "a_en": "An AI agency designs, connects and runs artificial intelligence tools for its clients: usage audit, automations, agents, Claude or ChatGPT integration, team training. The agencies compared above each sell a mix of three possible purchases: a decision, a system that runs, a skill. Knowing which one you are buying is the first question."
+        },
+        {
           "q_fr": "Comment comparer les prix de plusieurs agences IA ?",
           "a_fr": "Cela dépend du périmètre : un audit d'une demi-journée et un agent branché sur votre CRM n'ont pas le même prix, donc une moyenne ne dit rien. Comparez la structure plutôt que le total : nombre d'heures, livrables, plafond, coût de la suite. Chez Waimia : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis estimation en heures validée par vous et facturée {{prix.horaire}} € HT de l'heure, sans dégressivité. Les licences Claude sont une dépense séparée, détaillée dans le guide du coût d'une intégration Claude.",
           "q_en": "How do you compare prices between AI agencies?",
           "a_en": "It depends on scope: a half-day audit and an agent wired to your CRM do not cost the same, so an average tells you nothing. Compare the structure rather than the total: number of hours, deliverables, cap, cost of what follows. At Waimia: a free 45-minute audit, a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then an estimate in hours that you approve, billed at €{{prix.horaire}} excl. VAT per hour, with no volume discount. Claude licences are a separate cost, detailed in the guide to what a Claude integration costs."
+        },
+        {
+          "q_fr": "Quelles agences IA françaises publient leurs prix ?",
+          "a_fr": "Sur les huit agences comparées, six affichent au moins un prix d'entrée : Agregative Systems, COV 360, Foxpilot, IA4OPS, Linai et Mister IA. ClaudIn et Tandem renvoient à un devis après un échange de 30 minutes. Les unités diffèrent (mois, journée, mission), donc les montants ne se comparent pas directement. Waimia publie les siens : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT de l'heure.",
+          "q_en": "Which French AI agencies publish their prices?",
+          "a_en": "Of the eight agencies compared, six publish at least one entry price: Agregative Systems, COV 360, Foxpilot, IA4OPS, Linai and Mister IA. ClaudIn and Tandem point to a quote after a 30-minute conversation. Units differ (month, day, engagement), so the amounts are not directly comparable. Waimia publishes its own: a free 45-minute audit, a scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour."
         },
         {
           "q_fr": "Agence IA, freelance, cabinet de conseil ou éditeur : lequel choisir ?",
@@ -767,6 +1076,12 @@
           "a_en": "It is a signal, not proof. In March 2026 Anthropic launched a Claude Partner Network with free membership, a \"Claude Certified Architect, Foundations\" certification and a directory of service partners. A logo replaces neither a deliverable you can be shown nor a client you can call. Ask for the certification of the person who will do the work, not only the company's. For training, Waimia goes through Akigora, a Qualiopi-certified organisation."
         },
         {
+          "q_fr": "Comment les huit agences comparées ont-elles été choisies ?",
+          "a_fr": "Trois règles : une agence établie en France, ville affichée sur son site ou dans ses mentions légales, une offre d'intégration, d'automatisation ou d'agents IA pour PME, et un site qui détaille cette offre. Chaque donnée vient du site de l'agence, listé dans les sources. Aucune note, aucun classement. La liste n'est pas exhaustive : comparez au moins trois candidats, dont une agence que ce guide ne cite pas.",
+          "q_en": "How were the eight agencies compared chosen?",
+          "a_en": "Three rules: an agency established in France, city shown on its site or in its legal notices, an integration, automation or AI agent offer for SMBs, and a site that details that offer. Every data point comes from the agency's own site, listed in the sources. No scores, no ranking. The list is not exhaustive: compare at least three candidates, including one agency this guide does not mention."
+        },
+        {
           "q_fr": "Le prestataire peut-il travailler sur mon compte Claude ?",
           "a_fr": "Il doit même le faire : l'organisation Claude, les connecteurs et les skills doivent vivre chez vous, avec un administrateur délégué que vous pouvez révoquer. À l'inverse, un compte ou un espace ouvert au nom du prestataire est un signal d'alerte. Gardez aussi les comptes personnels Free, Pro et Max hors du travail : les conditions grand public s'y appliquent, avec un réglage d'entraînement qui, activé, permet une conservation de données dé-identifiées jusqu'à cinq ans.",
           "q_en": "Can the supplier work on my Claude account?",
@@ -785,6 +1100,12 @@
           "a_en": "No generic deadline is given. The sprint is 10 hours of work; calendar time depends on your availability. For a pilot team, the integration page states usually 2 to 8 weeks (opening accounts, connecting tools, shared instructions, policy, training). At the end a lead is trained and access and documentation are handed to you: you continue alone, with Waimia or with another supplier."
         }
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<p>Les huit lignes du tableau s'appuient sur les sites des agences tels qu'ils étaient en décembre 2026. Je les mets à jour chaque trimestre : prochaine relecture en mars 2027. Une agence qui voit une ligne inexacte peut me l'écrire depuis la <a href=\"/contact\">page contact</a>, je la corrige.</p>",
+      "html_en": "<p>The eight rows of the table rely on the agencies' own sites as they stood in December 2026. I update them every quarter: next review in March 2027. An agency that spots an inaccurate line can write to me from the <a href=\"/contact\">contact page</a>, and I will correct it.</p>"
     },
     {
       "type": "footer-cta-band",

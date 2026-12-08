@@ -163,6 +163,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/automatisation-n8n': { label_fr: 'Agence n8n', label_en: 'n8n agency', kind: 'service', topics: ['automatisation'] },
   '/services/automatisation-make': { label_fr: 'Automatisation Make', label_en: 'Make automation', kind: 'service', topics: ['automatisation'] },
   '/ressources/comparatifs/n8n-vs-make': { label_fr: 'n8n ou Make : le comparatif', label_en: 'n8n vs Make', kind: 'comparatif', topics: ['automatisation'] },
+  '/ressources/templates-n8n': { label_fr: 'Templates n8n : dix workflows à importer', label_en: 'n8n templates: ten workflows to import', kind: 'guide', topics: ['automatisation'] },
   '/ressources/guides/n8n-prix': { label_fr: 'n8n : prix et coût complet', label_en: 'n8n: pricing and full cost', kind: 'guide', topics: ['automatisation'] },
   '/ressources/guides/rpa-ou-agent-ia': { label_fr: 'RPA, API ou agent IA : comment choisir', label_en: 'RPA, API or AI agent: how to choose', kind: 'guide', topics: ['automatisation', 'agents'] },
   '/blog/n8n-c-est-quoi': { label_fr: "n8n, c'est quoi", label_en: 'What is n8n', kind: 'article', topics: ['automatisation'] },
@@ -210,6 +211,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/integration-hermes-agent': { label_fr: 'Intégration Hermes Agent en entreprise', label_en: 'Hermes Agent integration for business', kind: 'service', topics: ['agents', 'automatisation'] },
   '/services/integration-openclaw': { label_fr: 'Intégration OpenClaw en entreprise', label_en: 'OpenClaw integration for business', kind: 'service', topics: ['agents', 'automatisation'] },
   '/services/agent-support-client': { label_fr: 'Agence chatbot et agent de service client', label_en: 'Chatbot and customer service agent', kind: 'service', topics: ['agents'] },
+  '/services/agent-vocal-ia': { label_fr: "Agent vocal IA pour PME", label_en: "AI voice agent for SMBs", kind: 'service', topics: ['agents'] },
   '/services/agent-qualification-leads': { label_fr: 'Agent IA de qualification de leads', label_en: 'AI lead qualification agent', kind: 'service', topics: ['agents', 'commercial'] },
   '/services/agent-traitement-documents': { label_fr: 'Agent IA de traitement de documents', label_en: 'AI document processing agent', kind: 'service', topics: ['agents', 'automatisation'] },
   '/cas-usages/support-sav': { label_fr: 'Automatiser le service client et le SAV', label_en: 'Automating customer service', kind: 'cas-usage', topics: ['agents', 'automatisation'] },
@@ -228,7 +230,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/gems-gemini-competences-workspace': { label_fr: 'Gems Gemini remplacés par les compétences sur Workspace', label_en: 'Gemini Gems replaced by skills on Workspace', kind: 'article', topics: ['claude', 'conformite'] },
   '/ressources/guides/gemini': { label_fr: 'Gemini de Google : le guide complet', label_en: "Google's Gemini: the complete guide", kind: 'guide', topics: ['claude'] },
   '/ressources/guides/claude-pme': { label_fr: 'Guide complet : déployer Claude en PME', label_en: 'Pillar guide: deploying Claude in an SMB', kind: 'guide', topics: ['claude', 'conseil'] },
-  '/ressources/guides/choisir-agence-ia-pme': { label_fr: 'Choisir une agence IA en PME', label_en: 'Choosing an AI agency for an SMB', kind: 'guide', topics: ['claude', 'conseil'] },
+  '/ressources/guides/choisir-agence-ia-pme': { label_fr: 'Agence IA en France : 10 critères et 8 agences comparées', label_en: 'AI agency in France: 10 criteria and 8 agencies compared', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/cout-integration-claude-pme': { label_fr: "Coût d'une intégration Claude en PME", label_en: 'Cost of a Claude integration for SMBs', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/financement-formation-ia-opco': { label_fr: 'Financer une formation IA avec un OPCO', label_en: 'Funding AI training through an OPCO', kind: 'guide', topics: ['formation', 'conformite', 'claude'] },
   '/ressources/guides/claude-rgpd-pme': { label_fr: 'Claude et RGPD en PME', label_en: 'Claude and GDPR for SMBs', kind: 'guide', topics: ['claude', 'conformite'] },
@@ -254,7 +256,6 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/mcp-claude': { label_fr: 'Guide MCP : brancher Claude à vos outils', label_en: 'MCP guide: connecting Claude to your tools', kind: 'guide', topics: ['claude', 'agents'] },
   '/ressources/guides/claude-en-panne': { label_fr: 'Claude en panne : vérifier, contourner', label_en: 'Claude down: check and work around', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/claude-fonctionnalites-pme': { label_fr: 'Guide : fonctionnalités, offres et prix de Claude', label_en: 'Guide: Claude features, plans and pricing', kind: 'guide', topics: ['claude', 'conseil'] },
-  '/blog/claude-for-manufacturing-pme': { label_fr: 'Claude for Manufacturing en PME industrielle', label_en: 'Claude for Manufacturing in an industrial SMB', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-projets-coordinateur-team': { label_fr: 'Nouveaux projets Claude sur Team : décider avant le 9 décembre', label_en: 'New Claude projects on Team: decide before 9 December', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-meetings-pme': { label_fr: 'Claude Meetings : réglages et information en PME', label_en: 'Claude Meetings: settings and notice for SMBs', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-sheets-whiteboards-data': { label_fr: 'Claude Sheets, Whiteboards et Data : ce qui change en PME', label_en: 'Claude Sheets, Whiteboards and Data: what changes for an SMB', kind: 'article', topics: ['claude', 'conseil'] },
@@ -290,7 +291,11 @@ const PAGES: Record<string, PageDef> = {
   '/services/mvp-saas': { label_fr: 'Développement de MVP SaaS', label_en: 'SaaS MVP development', kind: 'service', topics: ['applications'] },
   '/services/portail-client': { label_fr: 'Portail client sur mesure', label_en: 'Custom client portal', kind: 'service', topics: ['applications'] },
   '/services/back-office-sur-mesure': { label_fr: 'Back-office sur mesure', label_en: 'Custom back office', kind: 'service', topics: ['applications'] },
+  '/services/developpement-sur-mesure': { label_fr: "Développement de logiciel sur mesure", label_en: "Custom software development", kind: 'service', topics: ['applications'] },
+  '/services/erp-crm-sur-mesure': { label_fr: "ERP et CRM sur mesure", label_en: "Custom ERP and CRM", kind: 'service', topics: ['applications', 'commercial'] },
   '/blog/applications-internes-build-vs-buy-pme': { label_fr: 'Développer ou acheter son outil interne', label_en: 'Build or buy your internal tool', kind: 'article', topics: ['applications'] },
+  '/blog/remplacer-excel-par-une-application': { label_fr: "Remplacer Excel par une application", label_en: "Replacing Excel with an application", kind: 'article', topics: ['applications'] },
+  '/blog/combien-coute-logiciel-metier-sur-mesure': { label_fr: "Combien coûte un logiciel métier sur mesure", label_en: "How much custom business software costs", kind: 'article', topics: ['applications', 'conseil'] },
   '/ressources/comparatifs/lovable-vs-developpement-sur-mesure': { label_fr: 'Lovable ou développement sur mesure', label_en: 'Lovable or custom development', kind: 'comparatif', topics: ['applications'] },
   '/blog/poc-ou-mvp-differences-pme': { label_fr: 'POC ou MVP : quel test avant de financer', label_en: 'POC or MVP: which test before funding', kind: 'article', topics: ['applications', 'conseil'] },
   '/cas-clients/les-carnets-de-montpellier': { label_fr: 'Cas client : Les Carnets de Montpellier', label_en: 'Case: Les Carnets de Montpellier', kind: 'cas-client', topics: ['applications', 'agents'] },
@@ -306,6 +311,7 @@ const PAGES: Record<string, PageDef> = {
   // ── Commercial : prospection, CRM, suivi ──
   '/blog/cnil-email-professionnel-devine-prospection': { label_fr: "E-mail pro deviné : ce que la CNIL autorise", label_en: 'Guessed work emails: what the CNIL allows', kind: 'article', topics: ['commercial', 'conformite'] },
   '/services/systeme-commercial': { label_fr: 'Système commercial', label_en: 'Sales system', kind: 'service', topics: ['commercial'] },
+  '/services/ia-marketing': { label_fr: "IA marketing pour PME", label_en: "AI marketing for SMBs", kind: 'service', topics: ['acquisition'] },
   '/services/prospection-automatisee': { label_fr: 'Prospection automatisée', label_en: 'Automated prospecting', kind: 'service', topics: ['commercial'] },
   '/services/prospection-linkedin': { label_fr: 'Prospection LinkedIn B2B', label_en: 'B2B LinkedIn prospecting', kind: 'service', topics: ['commercial'] },
   '/services/social-selling-ia': { label_fr: "Social selling avec l'IA", label_en: 'Social selling with AI', kind: 'service', topics: ['commercial'] },
@@ -314,6 +320,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/crm-scoring-routing': { label_fr: 'Automatisation CRM', label_en: 'CRM automation', kind: 'service', topics: ['commercial', 'donnees'] },
   '/ressources/comparatifs/meilleurs-crm-pme': { label_fr: 'Meilleur CRM pour PME', label_en: 'Best CRM for SMBs', kind: 'comparatif', topics: ['commercial'] },
   '/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche': { label_fr: 'CRM sur mesure ou CRM du marché', label_en: 'Custom or off-the-shelf CRM', kind: 'comparatif', topics: ['commercial', 'applications'] },
+  '/ressources/comparatifs/logiciel-gestion-chantier-btp': { label_fr: 'Logiciel BTP\u00a0: gestion de chantier', label_en: 'Construction software: site management', kind: 'comparatif', topics: ['applications'] },
   '/services/sequences-de-suivi': { label_fr: 'Relance automatisée des devis et factures', label_en: 'Automated quote and invoice follow-ups', kind: 'service', topics: ['commercial'] },
   '/ressources/guides/devis-automatise': { label_fr: 'Guide : automatiser ses devis', label_en: 'Guide: automating your quotes', kind: 'guide', topics: ['commercial', 'automatisation'] },
   '/blog/cabler-son-crm-en-10-jours': { label_fr: 'Câbler son CRM en 10 jours', label_en: 'Wire your CRM in 10 days', kind: 'article', topics: ['commercial', 'donnees'] },
@@ -323,6 +330,8 @@ const PAGES: Record<string, PageDef> = {
   // ── Conseil, audit, conformité ──
   '/audit-ia-pme': { label_fr: "L'audit IA pour PME", label_en: 'AI audit for SMBs', kind: 'audit', topics: ['conseil'], emit: false },
   '/services/consultant-ia-claude': { label_fr: 'Consultant IA', label_en: 'AI consultant', kind: 'service', topics: ['conseil', 'claude'] },
+  '/services/licences-claude-team-enterprise': { label_fr: "Licences Claude Team et Enterprise", label_en: "Claude Team and Enterprise licences", kind: 'service', topics: ['claude', 'conformite'] },
+  '/services/implementation-ia-pme': { label_fr: "Implémentation IA en PME", label_en: "AI implementation for SMBs", kind: 'service', topics: ['conseil'] },
   '/conformite-ia': { label_fr: 'Conformité IA : RGPD et AI Act', label_en: 'AI compliance: GDPR and AI Act', kind: 'service', topics: ['conformite', 'conseil'] },
   '/ressources/guides/chatbot-transparence-article-50': { label_fr: "Chatbot et AI Act : l'obligation de transparence (article 50)", label_en: 'Chatbot and AI Act: the Article 50 transparency obligation', kind: 'guide', topics: ['conformite', 'agents'] },
   '/ressources/guides/rgpd-agents-ia-checklist': { label_fr: 'RGPD et agents IA : 12 points avant de déployer', label_en: 'GDPR and AI agents: 12 checks before you deploy', kind: 'guide', topics: ['conformite', 'agents'] },
@@ -350,6 +359,9 @@ const PAGES: Record<string, PageDef> = {
   '/formations/claude': { label_fr: 'Formation Claude', label_en: 'Claude training', kind: 'formation', topics: ['formation', 'claude'] },
   '/formations/claude-code': { label_fr: 'Formation Claude Code', label_en: 'Claude Code training', kind: 'formation', topics: ['formation', 'claude'] },
   '/formations/chatgpt': { label_fr: 'Formation ChatGPT', label_en: 'ChatGPT training', kind: 'formation', topics: ['formation', 'claude'] },
+  '/formations/ia-entreprise': { label_fr: 'Formation IA en entreprise', label_en: 'In-company AI training', kind: 'formation', topics: ['formation', 'conseil'] },
+  '/formations/agents-ia': { label_fr: 'Formation agents IA', label_en: 'AI agents training', kind: 'formation', topics: ['formation', 'agents'] },
+  '/formations/ia-hotellerie-restauration': { label_fr: "Formation IA pour l'hôtellerie et la restauration", label_en: 'AI training for hotels and restaurants', kind: 'formation', topics: ['formation', 'conseil'] },
   '/blog/formation-ia-cpf-qualiopi': { label_fr: 'Financer une formation IA : CPF, OPCO', label_en: 'Funding AI training: CPF, OPCO', kind: 'article', topics: ['formation', 'conseil'] },
   '/blog/formation-ia-finance-pme': { label_fr: 'Formation IA pour une équipe finance', label_en: 'AI training for finance teams', kind: 'article', topics: ['formation', 'donnees'] },
 
@@ -368,10 +380,10 @@ const PAGES: Record<string, PageDef> = {
   '/services/lovable': { label_fr: 'Agence Lovable', label_en: 'Lovable agency', kind: 'service', topics: ['web'] },
   '/services/sur-mesure-headless': { label_fr: 'Site sur mesure : Astro et CMS headless', label_en: 'Custom website: Astro and headless CMS', kind: 'service', topics: ['web'] },
   '/services/landing-pages-tunnels': { label_fr: 'Landing pages et tunnels', label_en: 'Landing pages and funnels', kind: 'service', topics: ['web'] },
+  '/ressources/exemples-landing-pages': { label_fr: 'Landing page exemple : six pages réelles analysées', label_en: 'Landing page examples: six real pages analysed', kind: 'guide', topics: ['web'] },
   '/secteurs/agence': { label_fr: 'Site web et IA pour les agences', label_en: 'Website and AI for agencies', kind: 'secteur', topics: ['web'], emit: false },
   '/secteurs/conseil': { label_fr: 'Site web et IA pour les cabinets de conseil', label_en: 'Website and AI for consulting firms', kind: 'secteur', topics: ['web'], emit: false },
   '/secteurs/esn': { label_fr: 'Site web et IA pour les ESN', label_en: 'Website and AI for IT services firms', kind: 'secteur', topics: ['web'], emit: false },
-  '/secteurs/industrie': { label_fr: 'Site web et IA pour les PME industrielles', label_en: 'Website and AI for industrial SMBs', kind: 'secteur', topics: ['web'], emit: false },
   '/ressources/guides/refonte-site-internet': { label_fr: 'Refonte de site internet : le guide', label_en: 'Website redesign: the guide', kind: 'guide', topics: ['web'] },
 
   // ── Acquisition (suite) ──
@@ -388,7 +400,6 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/mesurer-visibilite-ia-chatgpt': { label_fr: 'Mesurer sa visibilité dans ChatGPT : le protocole', label_en: 'Measuring your ChatGPT visibility: the protocol', kind: 'guide', topics: ['acquisition'] },
   '/blog/ai-mode-google-ai-overviews-pme': { label_fr: 'AI Mode et AI Overviews de Google : que faire en PME', label_en: 'Google AI Mode and AI Overviews: what a small business does', kind: 'article', topics: ['acquisition'] },
   '/blog/geo-local-recommande-par-les-ia': { label_fr: 'GEO local : être recommandé par les IA', label_en: 'Local GEO: getting recommended by AIs', kind: 'article', topics: ['acquisition'] },
-  '/blog/chatgpt-shopping-e-commerce': { label_fr: 'ChatGPT Shopping : que corriger dans sa boutique', label_en: 'ChatGPT Shopping: what to fix in your shop', kind: 'article', topics: ['acquisition', 'web'] },
   '/ressources/guides/audit-geo-pme': { label_fr: 'Audit GEO : ce qu\'il vérifie, comment le mener', label_en: 'GEO audit: what it checks, how to run it', kind: 'guide', topics: ['acquisition'] },
   '/blog/etre-cite-par-perplexity': { label_fr: 'Être cité par Perplexity', label_en: 'Getting cited by Perplexity', kind: 'article', topics: ['acquisition'] },
   '/blog/bloquer-entrainement-ia-robots-txt': { label_fr: "Bloquer l'entraînement des IA dans robots.txt", label_en: 'Opting out of AI training in robots.txt', kind: 'article', topics: ['acquisition', 'conformite'] },
@@ -410,13 +421,10 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/automatisation-comptable': { label_fr: 'Automatisation comptable : quoi déléguer, dans quel ordre', label_en: 'Accounting automation: what to delegate, and in what order', kind: 'guide', topics: ['automatisation'] },
   '/ressources/guides/automatisation-factures-fournisseurs-pme': { label_fr: 'Automatisation des factures fournisseurs : déléguer et contrôler', label_en: 'Supplier invoice automation: what to delegate and check', kind: 'guide', topics: ['agents', 'automatisation'] },
   '/blog/ia-reponse-appel-offres-pme': { label_fr: "IA et appel d'offres : ce que la PME prépare et garde", label_en: 'AI and tenders: what a small business prepares and keeps', kind: 'article', topics: ['agents', 'automatisation'] },
-  '/blog/ia-pme-industrielle': { label_fr: 'IA en PME industrielle : qualité, modes opératoires', label_en: 'AI for industrial SMBs: quality, maintenance', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-cabinet-conseil': { label_fr: 'IA en cabinet de conseil : propositions, synthèses, slides', label_en: 'AI for consulting firms: proposals, slides', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/ia-cabinet-comptable': { label_fr: 'IA en cabinet comptable : balance, pièces, bilan', label_en: 'AI for accounting firms: balance, documents', kind: 'article', topics: ['conseil', 'conformite'] },
-  '/blog/ia-artisan-batiment': { label_fr: 'IA pour artisan du bâtiment : devis, chantier, relances', label_en: 'AI for building trades: quotes, site reports', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/claude-cowork-windows': { label_fr: 'Claude Cowork sur Windows : installation et limites', label_en: 'Claude Cowork on Windows: installation and limits', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-max-pme': { label_fr: 'Claude Max en PME : pour qui, et quand Pro suffit', label_en: 'Claude Max for an SMB: who it is for', kind: 'article', topics: ['claude', 'conseil'] },
-  '/blog/ia-e-commercant': { label_fr: 'IA pour e-commerçant : fiches produits, avis, visuels', label_en: 'AI for online shops: product pages, reviews', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/ia-organisme-de-formation': { label_fr: 'IA en organisme de formation : programmes, quiz, AI Act', label_en: 'AI for training providers: programmes, quizzes', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-equipe-commerciale': { label_fr: 'IA pour équipe commerciale : RDV, prospection, CRM', label_en: 'AI for sales teams: meetings, prospecting, CRM', kind: 'article', topics: ['commercial', 'conseil'] },
   '/blog/ia-agence-communication': { label_fr: 'IA en agence de communication : briefs, visuels, AI Act', label_en: 'AI for agencies: briefs, visuals, AI Act', kind: 'article', topics: ['conseil', 'acquisition'] },
@@ -456,6 +464,7 @@ const PAGES: Record<string, PageDef> = {
   '/secteurs/batiment': { label_fr: 'Automatisation des devis dans le bâtiment', label_en: 'Quote automation in construction', kind: 'secteur', topics: ['commercial', 'acquisition'], emit: false },
   '/secteurs/e-commerce': { label_fr: "Automatisation d'une boutique en ligne", label_en: 'Online shop automation', kind: 'secteur', topics: ['automatisation', 'agents'], emit: false },
   '/secteurs/startup-logiciel': { label_fr: 'IA et développement pour les éditeurs de logiciel', label_en: 'AI and development for software vendors', kind: 'secteur', topics: ['commercial', 'agents'], emit: false },
+  '/secteurs/industrie-logistique': { label_fr: "IA et automatisation pour l'industrie et la logistique", label_en: 'AI and automation for industry and logistics', kind: 'secteur', topics: ['automatisation', 'agents'], emit: false },
 
   // ── Studio : qui, comment, où ──
   '/agence': { label_fr: 'Le studio', label_en: 'The studio', kind: 'studio', topics: ['studio'], emit: false },
@@ -863,7 +872,7 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
   ],
   [C + 'geo-vs-seo']: [
     { label_fr: 'Comprendre le GEO', label_en: 'Understanding GEO', hrefs: [B + 'seo-geo-etre-cite-par-les-ia-generatives', B + 'contenu-ia-seo-google-penalise', B + 'ai-mode-google-ai-overviews-pme', B + 'bloquer-entrainement-ia-robots-txt'] },
-    { label_fr: 'Appliquer', label_en: 'Applying it', hrefs: [B + 'apparaitre-dans-chatgpt-pme', B + 'etre-cite-par-perplexity', B + 'geo-local-recommande-par-les-ia', B + 'fiche-entreprise-chatgpt-business-hub', B + 'chatgpt-shopping-e-commerce'] },
+    { label_fr: 'Appliquer', label_en: 'Applying it', hrefs: [B + 'apparaitre-dans-chatgpt-pme', B + 'etre-cite-par-perplexity', B + 'geo-local-recommande-par-les-ia', B + 'fiche-entreprise-chatgpt-business-hub'] },
     { label_fr: 'Mesurer', label_en: 'Measuring', hrefs: [G + 'audit-geo-pme', G + 'mesurer-visibilite-ia-chatgpt'] },
   ],
   // ── S10 · Conformité, sécurité, gouvernance ──
@@ -1281,7 +1290,7 @@ export function sectorSlugFromLabel(sectorFr?: string): string | undefined {
     return 'therapeutes';
   if (s.includes('patrimoine') || s.includes('média') || s.includes('media') || s.includes('local'))
     return 'liberal-independant';
-  if (s.includes('industr')) return 'industrie';
+  if (s.includes('industr') || s.includes('logisti')) return 'industrie-logistique';
   if (s.includes('conseil')) return 'conseil';
   return undefined;
 }
@@ -1291,7 +1300,7 @@ const SECTEUR_TOPICS: Record<string, Topic[]> = {
   conseil: ['web', 'acquisition'],
   comptabilite: ['donnees', 'automatisation'],
   agence: ['web', 'acquisition'],
-  industrie: ['web', 'applications'],
+  'industrie-logistique': ['automatisation', 'agents'],
   formation: ['acquisition', 'automatisation'],
   esn: ['web', 'applications'],
   batiment: ['acquisition', 'commercial'],
@@ -1307,7 +1316,7 @@ const SECTEUR_CASE: Record<string, string> = {
   batiment: '/cas-clients/desangles-peinture',
   agence: '/cas-clients/amploi',
   conseil: '/cas-clients/amploi',
-  industrie: '/cas-clients/sprinkable-airess',
+  'industrie-logistique': '/cas-clients/sprinkable-airess',
   'e-commerce': '/cas-clients/balzeo',
   'liberal-independant': '/cas-clients/les-carnets-de-montpellier',
   'services-b2b': '/cas-clients/amploi',

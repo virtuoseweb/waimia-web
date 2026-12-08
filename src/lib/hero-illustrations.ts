@@ -94,7 +94,7 @@ const SECTEUR_BY_SLUG: Record<string, HeroIllustration> = {
   'e-commerce': build('money-in-the-pig', 'right'),
   esn: build('style-12', 'left'),
   formation: build('woman-and-people', 'right'),
-  industrie: build('style-8', 'left'),
+  'industrie-logistique': build('style-8', 'left'),
   'liberal-independant': build('man-and-woman-hi', 'left'),
   'services-b2b': build('woman-and-people', 'right'),
   'startup-logiciel': build('computer-health', 'right'),

@@ -378,6 +378,7 @@ node scripts/check-seo.mjs
 node scripts/check-hero-illustrations.mjs   # sans build
 node scripts/check-static-quality.mjs
 node scripts/check-internal-mesh.mjs        # rapport, ne bloque pas
+node scripts/check-entrants-contextuels.mjs   # Q6 : moins de 3 liens contextuels entrants = push refusé
 node scripts/check-silos.mjs                # silo de chaque contenu = premier thème au maillage
 
 # Gates de contenu et de catalogue
@@ -460,6 +461,7 @@ La ligne « À mesurer » doit être vérifiable par la session suivante sans in
 Court, en français, sans jargon inutile. Du mardi au dimanche, seuls les blocs 3, 4, 5 et 6 sont attendus (les chiffres et le verdict hebdomadaires sont ceux du lundi). Cinq blocs, dans cet ordre (six le premier lundi du mois : le bilan mensuel de la section 13 se place après le bloc 2) :
 
 1. **KPI** : clics, impressions, CTR, position sur 7 et 28 jours avec la variation ; nombre de pages indexées sur le total ; nombre d'URL notifiées à Google par l'Indexing API (`indexingApi.submitted`), présenté comme des notifications envoyées, pas comme des pages indexées ; date de la collecte lue (`generatedAt`) et verdict de fraîcheur. File Brave : le nombre d'URL que donne `node scripts/seo-routine/brave-queue.mjs --from-sitemap` au moment de la session, présenté comme « à soumettre par la tâche Brave », jamais comme soumis. Si une mesure manque, dis-le au lieu de l'omettre.
+   Le lundi, ajoute sous ces chiffres le **tableau de pilotage** de la section 13 (« Objectifs de pilotage ») : pour chaque ligne mesurable cette semaine, la valeur lue, l'objectif du palier en cours et l'écart. Les lignes qui ne se mesurent qu'une fois par mois (Ahrefs, citations IA) reprennent la valeur du dernier bilan mensuel avec sa date. Une ligne sans mesure s'écrit `non mesuré` avec la raison, jamais une estimation.
 2. **Ce qui a bougé** : les deux ou trois faits marquants (une requête qui entre dans les dix premiers, une page désindexée, un concurrent qui publie sur une requête suivie, une annonce qui touche une page), et le verdict des actions précédentes.
 3. **Ce qui a été déployé** : le lien du commit de contenu, la ou les créations et les révisions (une ligne chacune : l'entrée du calendrier, la donnée qui la motive, ce que la recherche en ligne a montré), l'état de la CI sur `main`, le contrôle de waimia.com après déploiement (URL en 200, marqueur du commit), un éventuel revert avec sa cause, et le lien vers le brouillon LinkedIn (`docs/seo/posts/AAAA-MM-JJ.md`), que Simon relit et publie lui-même s'il le veut.
 4. **État du calendrier** : ce qui a été livré cette semaine ; ce qui est prévu la semaine suivante ; les entrées ajoutées, avec la donnée qui les justifie ; les entrées abandonnées ou replanifiées, et pourquoi ; le nombre de semaines d'avance (`check-calendar.mjs`). Si aucune création n'a été livrée, la raison (section 4.4) vient ici, en première ligne.
@@ -567,6 +569,30 @@ La référence d'avant refonte couvre 92 jours et le bilan 28 : donne les deux c
    - dans le bilan, ne compare au relevé du mois précédent que les requêtes présentes dans les deux relevés : citations gagnées, perdues, nouveaux concurrents cités. Liste à part les requêtes entrées ou sorties du panier (les 5 de `strikingDistance` changent d'un mois à l'autre), sans les compter comme un gain ou une perte. Une source en abstention d'un côté ne se compare pas. Aucun chiffre estimé.
 5. Les liens entrants, une fois par mois, sans nouveau script. L'API Search Console (quatre services : Search Analytics, Sitemaps, Sites, URL Inspection, d'après https://developers.google.com/webmaster-tools/v1/api_reference_index, lu le 15 octobre 2026) n'expose ni le rapport « Liens » ni les « Actions manuelles » : la session ne les mesure pas et n'ouvre pas la console. Écris une ligne « Liens entrants » dans le bilan avec trois valeurs relevées par Simon dans Search Console (rapport Liens ; Sécurité et actions manuelles) : le nombre de domaines référents, les nouvelles ancres de spam (vente de backlinks, casino, adulte) et l'état des actions manuelles. Une valeur que Simon n'a pas fournie s'écrit `non relevé`, avec la raison, jamais estimée. Compare au relevé du mois précédent. Ne désavoue rien : `docs/seo/disavow-candidats-2026-10-13.txt` ne part à Google que sur une action manuelle constatée (`docs/audits/2026-10-13-strategie-seo-geo.md`, action 3), et cette décision revient à Simon.
 6. Les prix de Claude, une fois par mois (Q6, 7 décembre 2026). Relis `https://claude.com/pricing` et la page tarifs de l'API, compare au tableau du hub prix (`src/content/guides/claude-fonctionnalites-pme.json`), corrige ce qui a changé et date le tableau (« prix relevés le JJ/MM/AAAA »). Un prix qui change ajoute une ligne à la section « Historique des prix » du hub, avec l'ancien prix, le nouveau, la date et la source ; un mois sans changement ne change que la date de relevé. Aucun prix de mémoire : une page illisible s'écrit `non relevé` avec la raison.
+
+7. Le tableau mensuel GSC × Umami × leads, en annexe de l'entrée de journal du bilan. Une ligne par semaine du mois, à partir des fichiers déjà écrits, sans nouvelle collecte :
+   - GSC (`docs/seo/data/AAAA-Www/summary.json`) : clics et impressions sur 7 jours ;
+   - Umami (`docs/seo/data/umami/AAAA-MM-JJ.json`, lecture du dimanche) : visiteurs réels, visites, et les visiteurs des référents `google.com`, moteurs d'IA (`chatgpt.com`, `perplexity.ai`, `claude.ai`, `gemini.google.com`) et autres, lus dans `referrers` ;
+   - leads : le nombre d'événements `contact_submitted` lu dans `events`.
+
+   Limite à écrire telle quelle : la lecture Umami relève les événements et les référents séparément, sans les croiser. Les leads ne sont donc pas répartis par canal ; ne déduis jamais un canal de lead de la part de trafic d'un référent. Une semaine sans fichier Umami `ok` s'écrit `non lu` dans ses colonnes Umami.
+8. La revue des objectifs de pilotage (tableau ci-dessous) : valeur du mois contre le palier atteint, et, si un palier est manqué, la cause lue dans les données. Au bilan qui suit chaque palier (30, 60, 90 jours), réécris les objectifs restants dans ce tableau avec la date et la raison ; c'est la règle du pack : si à 60 jours les domaines référents réels sont sous 12, les objectifs de trafic sont divisés par 2.
+
+**Objectifs de pilotage** (pack SEO/GEO du 6 décembre 2026, chap. 13.2 ; base : 28 jours au 20 novembre 2026, GSC et Ahrefs). Ce sont des hypothèses de pilotage, pas des promesses. Paliers : 30 jours au 20 décembre 2026, 60 jours au 19 janvier 2027, 90 jours au 18 février 2027.
+
+| KPI | Base | 30 j | 60 j | 90 j | Où le lire |
+| --- | --- | --- | --- | --- | --- |
+| Clics organiques sur 28 jours | 65 | 120 | 250 | 500 | `performance.kpi.last28` |
+| Impressions sur 28 jours | 14 893 | 18 000 | 25 000 | 35 000 | `performance.kpi.last28` |
+| Position moyenne | 30,1 | 27 | 22 | 18 | `performance.kpi.last28` |
+| Requêtes en top 10 (au moins 10 impressions) | à mesurer (environ 15) | 25 | 45 | 70 | `performance.topQueries` (25 lignes au plus : écrire « au moins N » si la liste est pleine) |
+| Taux d'indexation du sitemap | 78,5 % (212 sur 270) | 85 % | 90 % | 95 % | `indexation.indexed` sur `indexation.sitemapUrlCount` |
+| Pages indexables sans impression | 119 | 90 | 60 | 40 | `performance.topPages` croisé avec le sitemap ; sinon `non mesuré` |
+| Domaines référents réels | environ 3 | 12 | 20 | 25 | Ahrefs, bilan mensuel (point 5) |
+| DR | 9 | 10 | 12 | 15 | Ahrefs, bilan mensuel |
+| Citations GEO | 0 mesuré | base | +3 | +8 | `citations-ia.json` (point 4) |
+| Leads organiques par mois | non mesuré | base | 3 | 8 | Umami `contact_submitted` (point 7), sans attribution de canal |
+| Demandes de devis formation par mois | non mesuré | 1 | 2 | 4 | non collecté par la routine : `non mesuré` tant qu'aucune source n'est écrite dans `docs/seo/data/` |
 
 Si une collecte du mois manque, dis laquelle et fais le bilan sur les semaines disponibles. Aucun chiffre estimé.
 

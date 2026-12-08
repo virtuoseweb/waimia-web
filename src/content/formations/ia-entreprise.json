@@ -1,0 +1,528 @@
+{
+  "title_fr": "Formation IA en entreprise · Waimia",
+  "seoTitle_fr": "Formation IA en entreprise : direction, équipes, référents",
+  "title_en": "AI training for companies · Waimia",
+  "seoTitle_en": "In-company AI training: leadership, teams, AI leads",
+  "description_fr": "Formation IA en entreprise, en intra : un parcours pour la direction, un pour les équipes, un pour le référent. Sur vos tâches, via Akigora (Qualiopi).",
+  "description_en": "In-company AI training: one path for leadership, one for teams, one for the AI lead. On your own tasks, via Akigora (Qualiopi).",
+  "slug": "ia-entreprise",
+  "publishedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "tags": [
+    "formation-ia-entreprise",
+    "formation-ia-pme",
+    "formation-intra-entreprise",
+    "maitrise-ia"
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Formation IA en entreprise"
+  },
+  "faq_fr": [
+    {
+      "q": "La formation IA est-elle obligatoire pour une entreprise ?",
+      "a": "Pas sous une forme imposée. L'article 4 du règlement européen sur l'IA demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA de leur personnel. La Commission précise qu'aucun niveau n'est à garantir pour chaque personne, que mesurer les connaissances n'est pas obligatoire et qu'aucune formation n'est imposée. Une formation est une façon de répondre, pas la seule."
+    },
+    {
+      "q": "Quel parcours choisir : direction, équipes ou référents ?",
+      "a": "La direction, si les règles et les priorités ne sont pas posées. Les équipes métier, si l'outil est déjà accessible et que personne ne sait quoi lui confier. Le référent, si une ou deux personnes doivent faire vivre l'usage après la session. On enchaîne deux parcours quand c'est utile : le cadrage le décide avec vous."
+    },
+    {
+      "q": "Faut-il choisir Claude ou ChatGPT avant de commencer ?",
+      "a": "Non. On forme sur l'assistant que votre entreprise utilise ou va utiliser, et le cadrage tranche si le choix n'est pas fait. Pour aller au fond d'un outil, la formation Claude et la formation ChatGPT suivent chacune trois niveaux."
+    },
+    {
+      "q": "Durée et prix de la formation IA en entreprise ?",
+      "a": "Au choix, {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT ; le format se décide au cadrage selon le parcours et le groupe. {{prix.formation.note}}. Pas de session catalogue : un programme par entreprise."
+    },
+    {
+      "q": "La formation IA est-elle finançable ?",
+      "a": "Oui, selon votre OPCO : la formation est portée par Akigora, certifié Qualiopi. Nous regardons la prise en charge avec vous et Akigora au cadrage, avant tout engagement de votre part."
+    },
+    {
+      "q": "La formation est-elle éligible au CPF ?",
+      "a": "Nous ne la présentons pas comme telle. Ce sont des sessions intra-entreprise dispensées via Akigora, organisme certifié Qualiopi, dont la voie de financement documentée est l'OPCO. Ce que le CPF finance vraiment est détaillé dans notre note sur la formation IA et le CPF."
+    },
+    {
+      "q": "Proposez-vous des sessions inter-entreprises ?",
+      "a": "Non. Toutes nos formations sont en intra-entreprise : un groupe, une entreprise, ses propres tâches. C'est ce qui permet de travailler sur vos documents plutôt que sur des exemples de catalogue."
+    },
+    {
+      "q": "Quelles données peut-on utiliser pendant la session ?",
+      "a": "On le décide au cadrage. Par défaut, nous travaillons sur des documents réels non sensibles ou anonymisés : ni données de santé, ni paie, ni clients nominatifs."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is AI training mandatory for a company?",
+      "a": "Not in a prescribed form. Article 4 of the EU AI Act asks companies that use AI to take measures to develop their staff's AI literacy. The Commission states that no level has to be guaranteed for each person, that measuring knowledge is not required and that no training is mandated. A course is one way to answer, not the only one."
+    },
+    {
+      "q": "Which path should we pick: leadership, teams or AI leads?",
+      "a": "Leadership if rules and priorities are not set. Business teams if the tool is already available and nobody knows what to hand it. The AI lead if one or two people must keep the practice alive after the session. We chain two paths when it helps: scoping settles it with you."
+    },
+    {
+      "q": "Do we have to choose Claude or ChatGPT first?",
+      "a": "No. We train on the assistant your company uses or is about to use, and scoping settles it if the choice is not made. To go deeper on one tool, the Claude training and the ChatGPT training each follow three levels."
+    },
+    {
+      "q": "Duration and price of the in-company AI training?",
+      "a": "Either {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT; the format is decided during scoping based on the path and the group. {{prix.formation.note.en}}. No catalogue session: one programme per company."
+    },
+    {
+      "q": "Can the AI training be funded?",
+      "a": "Yes, depending on your OPCO: the training is delivered via Akigora, Qualiopi-certified. We look at the funding with you and Akigora during scoping, before any commitment on your side."
+    },
+    {
+      "q": "Is the training eligible for CPF?",
+      "a": "We do not present it as such. These are in-company sessions delivered via Akigora, a Qualiopi-certified training organisation, whose documented funding route is the OPCO. What CPF really funds is detailed in our note on AI training and CPF."
+    },
+    {
+      "q": "Do you run sessions shared between companies?",
+      "a": "No. All our training is in-company: one group, one company, its own tasks. That is what lets us work on your documents rather than catalogue examples."
+    },
+    {
+      "q": "What data can we use during the session?",
+      "a": "We settle it during scoping. By default we work on real documents that are non-sensitive or anonymised: no health data, no payroll, no named customers."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/forward-deployed-engineer-passerelle-paper.webp",
+        "alt_fr": "Illustration : une silhouette avec sa caisse à outils traverse une passerelle entre une grande tour et un petit atelier",
+        "alt_en": "Illustration: a figure with a toolbox crosses a footbridge between a tall tower and a small workshop",
+        "side": "right"
+      },
+      "kicker_fr": "§ Formation",
+      "kicker_en": "§ Training",
+      "h1_fr": "Formation IA en entreprise",
+      "h1_en": "In-company AI training",
+      "lede_fr": "Donner accès à l'IA ne forme personne. Cette formation IA en entreprise apprend à la direction, aux équipes métier et à un référent à confier de vraies tâches à l'IA, à relire ce qu'elle produit et à savoir où elle n'a pas sa place. Elle se donne chez vous, sur vos documents, via Akigora, organisme certifié Qualiopi.",
+      "lede_en": "Giving people access to AI trains nobody. This in-company AI training teaches leadership, business teams and an AI lead to hand real tasks to AI, review what it produces and know where it does not belong. It runs at your company, on your own documents, via Akigora, a Qualiopi-certified training organisation.",
+      "badges": [
+        {
+          "label_fr": "Intra-entreprise",
+          "label_en": "In-company"
+        },
+        {
+          "label_fr": "À distance ou sur site",
+          "label_en": "Remote or on site"
+        },
+        {
+          "label_fr": "Sur vos cas réels",
+          "label_en": "On your real cases"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Demander le programme et un devis",
+        "label_en": "Request the programme and a quote",
+        "href": "/contact?offer=formation-ia-entreprise&intent=formation",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir les trois parcours",
+        "label_en": "See the three paths",
+        "href": "#parcours",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "À qui s'adresse la formation IA en entreprise ?",
+      "question_en": "Who is the in-company AI training for?",
+      "term_fr": "Public",
+      "term_en": "Audience",
+      "answer_fr": "À trois publics qui n'ont pas besoin de la même chose. La direction doit savoir ce que l'IA change dans l'entreprise, ce qu'elle expose et quelles règles poser. Les équipes métier doivent confier de vraies tâches à l'IA et relire le résultat. Un référent doit faire vivre les consignes et les règles d'usage quand nous sommes partis. Le cadrage choisit un parcours, ou en enchaîne deux.",
+      "answer_en": "Three audiences that do not need the same thing. Leadership must know what AI changes in the company, what it exposes and which rules to set. Business teams must hand real tasks to AI and review the result. An AI lead must keep prompts and usage rules alive once we are gone. Scoping picks one path, or chains two."
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "anchor": "parcours",
+      "kicker_fr": "§ Trois parcours",
+      "kicker_en": "§ Three paths",
+      "heading_fr": "Direction, équipes, référents : le parcours de chacun",
+      "heading_en": "Leadership, teams, AI leads: one path each",
+      "caption_fr": "Durées recommandées par Waimia, ajustées au cadrage selon vos tâches et le niveau du groupe.",
+      "caption_en": "Durations recommended by Waimia, adjusted at scoping to your tasks and the group's level.",
+      "columns_fr": [
+        "Parcours",
+        "Public",
+        "Vous repartez avec",
+        "Durée"
+      ],
+      "columns_en": [
+        "Path",
+        "Audience",
+        "You leave with",
+        "Duration"
+      ],
+      "rows_fr": [
+        [
+          "Direction",
+          "Dirigeants, comité de direction, responsables de service",
+          "Une liste des usages de l'IA dans l'entreprise, les règles posées (données, validation, responsabilité) et une décision : la tâche par laquelle commencer",
+          "{{prix.formation.f1.heures}} heures"
+        ],
+        [
+          "Équipes métier",
+          "Commerce, administratif, support, finance, RH : ceux qui feront la tâche",
+          "Une bibliothèque de consignes sur vos tâches, un projet configuré par participant, une fiche de règles d'usage",
+          "{{prix.formation.f1.heures}} heures"
+        ],
+        [
+          "Référents IA",
+          "Une ou deux personnes qui feront vivre l'usage après la session",
+          "La bibliothèque de consignes maintenue, un circuit de mise à jour, les règles d'usage et la trace des mesures prises",
+          "{{prix.formation.f2.heures}} heures, avec le parcours équipes"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Leadership",
+          "Executives, management committee, department heads",
+          "A list of AI uses in the company, the rules set (data, validation, accountability) and one decision: the task to start with",
+          "{{prix.formation.f1.heures}} hours"
+        ],
+        [
+          "Business teams",
+          "Sales, admin, support, finance, HR: the people who will do the task",
+          "A prompt library for your tasks, one configured project per participant, a usage rules sheet",
+          "{{prix.formation.f1.heures}} hours"
+        ],
+        [
+          "AI leads",
+          "One or two people who will keep the practice alive after the session",
+          "A maintained prompt library, an update routine, the usage rules and a record of the measures taken",
+          "{{prix.formation.f2.heures}} hours, together with the teams path"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper-2",
+      "kicker_fr": "§ Objectifs",
+      "kicker_en": "§ Objectives",
+      "heading_fr": "À l'issue, vos équipes savent",
+      "heading_en": "By the end, your teams can",
+      "items": [
+        {
+          "label_fr": "Dire ce qu'un modèle de langage fait bien et ce qu'il invente.",
+          "label_en": "Say what a language model does well and what it makes up."
+        },
+        {
+          "label_fr": "Rédiger une consigne qui donne un résultat utilisable, avec le contexte et le format voulus.",
+          "label_en": "Write a prompt that gives a usable result, with the context and format needed."
+        },
+        {
+          "label_fr": "Reconnaître une réponse fausse et la vérifier avant de s'en servir.",
+          "label_en": "Spot a wrong answer and check it before using it."
+        },
+        {
+          "label_fr": "Dire quelles données ne pas confier à un outil, et à quel outil confier les autres.",
+          "label_en": "Say which data not to hand to a tool, and which tool can take the rest."
+        },
+        {
+          "label_fr": "Choisir les trois premières tâches à confier à l'IA, avec la personne qui relit chacune.",
+          "label_en": "Choose the first three tasks to hand to AI, with the person who reviews each one."
+        },
+        {
+          "label_fr": "Appliquer des règles d'usage écrites et savoir qui les met à jour.",
+          "label_en": "Apply written usage rules and know who updates them."
+        }
+      ]
+    },
+    {
+      "type": "editorial-timeline",
+      "background": "paper-3",
+      "orientation": "vertical",
+      "numbered": true,
+      "eyebrow_fr": "§ Programme",
+      "eyebrow_en": "§ Programme",
+      "title_fr": "Le programme, module par module",
+      "title_en": "The programme, module by module",
+      "events": [
+        {
+          "num": "01",
+          "title_fr": "Ce que fait un modèle, et ce qu'il invente",
+          "title_en": "What a model does, and what it makes up",
+          "body_fr": "Forces, limites, réponses inventées. On pose une question dont vous connaissez la réponse, pour voir l'erreur arriver avant qu'elle ne coûte quelque chose.",
+          "body_en": "Strengths, limits, invented answers. We ask a question whose answer you know, to watch the error arrive before it costs anything."
+        },
+        {
+          "num": "02",
+          "title_fr": "Écrire une consigne",
+          "title_en": "Write a prompt",
+          "body_fr": "Contexte, exemple, format attendu. Chacun reprend une tâche de sa semaine et la refait trois fois en corrigeant sa consigne.",
+          "body_en": "Context, example, expected format. Everyone takes a task from their week and redoes it three times, fixing the prompt each time."
+        },
+        {
+          "num": "03",
+          "title_fr": "Vos documents et vos données",
+          "title_en": "Your documents and your data",
+          "body_fr": "Quels fichiers peuvent entrer dans l'outil, lesquels restent dehors. On lit ensemble les conditions de l'offre que vous avez souscrite, puis l'on classe vos documents en trois catégories.",
+          "body_en": "Which files can go into the tool, which stay out. We read the terms of the plan you subscribed to together, then sort your documents into three categories."
+        },
+        {
+          "num": "04",
+          "title_fr": "Vos tâches",
+          "title_en": "Your tasks",
+          "body_fr": "On liste les tâches de l'équipe, on en retient trois, on teste chacune sur un cas réel. Chaque test donne une décision : on confie, on confie avec relecture, ou on garde à la main.",
+          "body_en": "We list the team's tasks, keep three, and test each on a real case. Each test ends in a decision: hand it over, hand it over with review, or keep it manual."
+        },
+        {
+          "num": "05",
+          "title_fr": "Règles d'usage et cadre légal",
+          "title_en": "Usage rules and legal frame",
+          "body_fr": "Qui valide quoi, ce qui ne se délègue pas, RGPD, AI Act. On écrit les règles de l'équipe sur une page, et la liste datée des mesures prises pour l'article 4 du règlement européen.",
+          "body_en": "Who approves what, what cannot be delegated, GDPR, AI Act. We write the team's rules on one page, plus the dated list of measures taken for Article 4 of the EU regulation."
+        },
+        {
+          "num": "06",
+          "title_fr": "Faire vivre l'usage",
+          "title_en": "Keep the practice alive",
+          "body_fr": "Le référent repart avec la bibliothèque de consignes, la fiche de règles et un rythme de mise à jour. Sans lui, les consignes vieillissent et chacun refait la sienne dans son coin.",
+          "body_en": "The AI lead leaves with the prompt library, the rules sheet and an update rhythm. Without one, prompts age and everyone rewrites their own in a corner."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>La formation IA est-elle obligatoire pour une entreprise ?</h2>\n<p>Pas sous cette forme. L'article 4 du règlement européen sur l'IA demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA de leur personnel, en tenant compte de son niveau et du contexte d'usage. Selon la FAQ de la Commission, aucun niveau n'est à garantir pour chaque personne, mesurer les connaissances n'est pas obligatoire et aucune formation n'est imposée.</p>\n<p>Une formation reste la réponse la plus simple à défendre, parce qu'elle laisse une trace datée : qui a été formé, sur quoi, avec quelles règles. Notre note sur le <a href=\"/blog/registre-maitrise-ia-article-4\">registre de maîtrise de l'IA</a> montre quoi y consigner, et l'article sur les <a href=\"/blog/ai-act-pme-utilisatrice-ia\">obligations d'une PME qui utilise ChatGPT ou Claude</a> donne la grille complète.</p>",
+      "html_en": "<h2>Is AI training mandatory for a company?</h2>\n<p>Not in this form. Article 4 of the EU AI Act asks companies that use AI to take measures to develop their staff's AI literacy, taking into account their level and the context of use. According to the Commission's FAQ, no level has to be guaranteed for each person, measuring knowledge is not required and no training is mandated.</p>\n<p>A course is still the easiest answer to defend, because it leaves a dated record: who was trained, on what, under which rules. Our note on the <a href=\"/blog/registre-maitrise-ia-article-4\">AI literacy register</a> shows what to record, and the article on the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">obligations of an SMB that uses ChatGPT or Claude</a> gives the full grid.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Une session de formation IA, du cadrage à l'atelier</h2>\n<p>Le cadrage fixe trois choses : l'assistant utilisé (Claude, ChatGPT ou celui que vous avez déjà), les tâches de départ et les participants de chaque parcours. Pour financer la formation, le circuit OPCO est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>. Les comptes et les droits d'accès se règlent avant la séance : un accès qui manque coûte plus de temps que n'importe quel exercice.</p>\n<p>En séance, on alterne une démonstration sur l'une de vos tâches et un exercice individuel. À la fin de chaque module, chaque participant a refait quelque chose qui existe vraiment chez vous.</p>\n<p>Pour aller au fond d'un assistant, voyez la <a href=\"/formations/claude\">formation Claude</a> ou la <a href=\"/formations/chatgpt\">formation ChatGPT</a>. Pour confier des tâches entières à des agents, la <a href=\"/formations/agents-ia\">formation agents IA</a>. Pour relier vos outils entre eux, la <a href=\"/formations/automatisation\">formation automatisation</a>.</p>",
+      "html_en": "<h2>An AI training session, from scoping to workshop</h2>\n<p>Scoping sets three things: the assistant used (Claude, ChatGPT or the one you already have), the starting tasks and the participants of each path. To fund the training, the OPCO route is described in our guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training through an OPCO</a>. Accounts and access rights are sorted out before the session: a missing access costs more time than any exercise.</p>\n<p>In session, we alternate a demonstration on one of your tasks with an individual exercise. At the end of each module, every participant has redone something that really exists in your company.</p>\n<p>To go deeper on one assistant, see the <a href=\"/formations/claude\">Claude training</a> or the <a href=\"/formations/chatgpt\">ChatGPT training</a>. To hand whole tasks to agents, the <a href=\"/formations/agents-ia\">AI agents training</a>. To connect your tools to each other, the <a href=\"/formations/automatisation\">automation training</a>.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "anchor": "tarif",
+      "kicker_fr": "§ Fiche pratique",
+      "kicker_en": "§ Practical sheet",
+      "heading_fr": "Prérequis, format, durée et tarif",
+      "heading_en": "Prerequisites, format, duration and price",
+      "columns_fr": [
+        "Rubrique",
+        "Détail"
+      ],
+      "columns_en": [
+        "Item",
+        "Detail"
+      ],
+      "rows_fr": [
+        [
+          "Prérequis",
+          "Un accès à l'assistant d'IA par participant, ou la décision d'en choisir un au cadrage. Aucun prérequis technique."
+        ],
+        [
+          "Format",
+          "Séances en intra-entreprise, à distance ou dans vos locaux. Les exercices reprennent vos tâches, vos documents et les consignes que l'équipe écrit déjà."
+        ],
+        [
+          "Durée",
+          "{{prix.formation.f1.heures}} heures pour un parcours (direction ou équipes) ; {{prix.formation.f2.heures}} heures pour le parcours référents avec les équipes. Le cadrage tranche."
+        ],
+        [
+          "Tarif",
+          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}."
+        ],
+        [
+          "Formateur",
+          "Simon Beros, fondateur de Waimia. Il déploie des assistants et des agents IA chez des PME, et forme sur ce qu'il utilise en mission."
+        ],
+        [
+          "Organisme",
+          "Akigora, organisme certifié Qualiopi"
+        ],
+        [
+          "Financement",
+          "Selon votre OPCO. On vérifie la prise en charge avec vous au cadrage."
+        ]
+      ],
+      "rows_en": [
+        [
+          "Prerequisites",
+          "Access to the AI assistant for each participant, or the decision to choose one during scoping. No technical prerequisite."
+        ],
+        [
+          "Format",
+          "In-company sessions, remote or at your premises. Exercises reuse your tasks, your documents and the prompts the team already writes."
+        ],
+        [
+          "Duration",
+          "{{prix.formation.f1.heures}} hours for one path (leadership or teams); {{prix.formation.f2.heures}} hours for the AI lead path together with the teams. Scoping settles it."
+        ],
+        [
+          "Price",
+          "{{prix.formation.f1.heures}}-hour session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}}-hour session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}}."
+        ],
+        [
+          "Trainer",
+          "Simon Beros, founder of Waimia. He deploys AI assistants and agents at SMBs, and trains on what he uses on assignments."
+        ],
+        [
+          "Provider",
+          "Akigora, Qualiopi-certified training organisation"
+        ],
+        [
+          "Funding",
+          "Depending on your OPCO. We check the funding with you during scoping."
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-callout",
+      "background": "paper",
+      "variant": "note",
+      "body_fr": "Je déconseille une formation générale à une équipe qui n'a ni outil ni tâche en tête : commencez par l'audit gratuit de 45 minutes, nous vous dirons si former est la bonne réponse, ou si une automatisation règle le problème sans formation.",
+      "body_en": "I advise against a general training for a team that has neither a tool nor a task in mind: start with the free 45-minute audit, and we will tell you whether training is the right answer, or whether an automation solves it with no training at all."
+    },
+    {
+      "type": "cta-final",
+      "background": "ink",
+      "h2_fr": "Commencez par la liste des tâches",
+      "h2_en": "Start with the task list",
+      "body_fr": "La grille des tâches à automatiser les classe par heures gagnées par mois, en dix minutes et sans inscription. Elle sert aussi à choisir les trois premières tâches de la formation.",
+      "body_en": "The task automation grid ranks them by hours saved per month, in ten minutes and without signing up. It also helps pick the first three tasks of the training.",
+      "cta_primary": {
+        "label_fr": "Classer mes tâches",
+        "label_en": "Rank my tasks",
+        "href": "/ressources/outils/grille-taches-a-automatiser",
+        "variant": "primary"
+      }
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Go further",
+      "cards": [
+        {
+          "kicker_fr": "Formation",
+          "kicker_en": "Training",
+          "title_fr": "Formation Claude",
+          "title_en": "Claude training",
+          "lead_fr": "Trois niveaux, du premier usage au développement.",
+          "lead_en": "Three levels, from first use to development.",
+          "href": "/formations/claude"
+        },
+        {
+          "kicker_fr": "Formation",
+          "kicker_en": "Training",
+          "title_fr": "Formation ChatGPT",
+          "title_en": "ChatGPT training",
+          "lead_fr": "Les trois mêmes niveaux, sur ChatGPT et OpenAI Platform.",
+          "lead_en": "The same three levels, on ChatGPT and OpenAI Platform.",
+          "href": "/formations/chatgpt"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Financer une formation IA",
+          "title_en": "Funding AI training",
+          "lead_fr": "Le circuit OPCO, étape par étape, avec ses sources officielles.",
+          "lead_en": "The OPCO route, step by step, with its official sources.",
+          "href": "/ressources/guides/financement-formation-ia-opco"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes",
+      "h2_en": "Frequently asked questions",
+      "items": [
+        {
+          "q_fr": "La formation IA est-elle obligatoire pour une entreprise ?",
+          "q_en": "Is AI training mandatory for a company?",
+          "a_fr": "Pas sous une forme imposée. L'article 4 du règlement européen sur l'IA demande aux entreprises qui utilisent l'IA de prendre des mesures pour développer la maîtrise de l'IA de leur personnel. La Commission précise qu'aucun niveau n'est à garantir pour chaque personne, que mesurer les connaissances n'est pas obligatoire et qu'aucune formation n'est imposée. Une formation est une façon de répondre, pas la seule.",
+          "a_en": "Not in a prescribed form. Article 4 of the EU AI Act asks companies that use AI to take measures to develop their staff's AI literacy. The Commission states that no level has to be guaranteed for each person, that measuring knowledge is not required and that no training is mandated. A course is one way to answer, not the only one."
+        },
+        {
+          "q_fr": "Quel parcours choisir : direction, équipes ou référents ?",
+          "q_en": "Which path should we pick: leadership, teams or AI leads?",
+          "a_fr": "La direction, si les règles et les priorités ne sont pas posées. Les équipes métier, si l'outil est déjà accessible et que personne ne sait quoi lui confier. Le référent, si une ou deux personnes doivent faire vivre l'usage après la session. On enchaîne deux parcours quand c'est utile : le cadrage le décide avec vous.",
+          "a_en": "Leadership if rules and priorities are not set. Business teams if the tool is already available and nobody knows what to hand it. The AI lead if one or two people must keep the practice alive after the session. We chain two paths when it helps: scoping settles it with you."
+        },
+        {
+          "q_fr": "Faut-il choisir Claude ou ChatGPT avant de commencer ?",
+          "q_en": "Do we have to choose Claude or ChatGPT first?",
+          "a_fr": "Non. On forme sur l'assistant que votre entreprise utilise ou va utiliser, et le cadrage tranche si le choix n'est pas fait. Pour aller au fond d'un outil, la formation Claude et la formation ChatGPT suivent chacune trois niveaux.",
+          "a_en": "No. We train on the assistant your company uses or is about to use, and scoping settles it if the choice is not made. To go deeper on one tool, the Claude training and the ChatGPT training each follow three levels."
+        },
+        {
+          "q_fr": "Durée et prix de la formation IA en entreprise ?",
+          "q_en": "Duration and price of the in-company AI training?",
+          "a_fr": "Au choix, {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT ; le format se décide au cadrage selon le parcours et le groupe. {{prix.formation.note}}. Pas de session catalogue : un programme par entreprise.",
+          "a_en": "Either {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT; the format is decided during scoping based on the path and the group. {{prix.formation.note.en}}. No catalogue session: one programme per company."
+        },
+        {
+          "q_fr": "La formation IA est-elle finançable ?",
+          "q_en": "Can the AI training be funded?",
+          "a_fr": "Oui, selon votre OPCO : la formation est portée par Akigora, certifié Qualiopi. Nous regardons la prise en charge avec vous et Akigora au cadrage, avant tout engagement de votre part.",
+          "a_en": "Yes, depending on your OPCO: the training is delivered via Akigora, Qualiopi-certified. We look at the funding with you and Akigora during scoping, before any commitment on your side."
+        },
+        {
+          "q_fr": "La formation est-elle éligible au CPF ?",
+          "q_en": "Is the training eligible for CPF?",
+          "a_fr": "Nous ne la présentons pas comme telle. Ce sont des sessions intra-entreprise dispensées via Akigora, organisme certifié Qualiopi, dont la voie de financement documentée est l'OPCO. Ce que le CPF finance vraiment est détaillé dans notre note sur la formation IA et le CPF.",
+          "a_en": "We do not present it as such. These are in-company sessions delivered via Akigora, a Qualiopi-certified training organisation, whose documented funding route is the OPCO. What CPF really funds is detailed in our note on AI training and CPF."
+        },
+        {
+          "q_fr": "Proposez-vous des sessions inter-entreprises ?",
+          "q_en": "Do you run sessions shared between companies?",
+          "a_fr": "Non. Toutes nos formations sont en intra-entreprise : un groupe, une entreprise, ses propres tâches. C'est ce qui permet de travailler sur vos documents plutôt que sur des exemples de catalogue.",
+          "a_en": "No. All our training is in-company: one group, one company, its own tasks. That is what lets us work on your documents rather than catalogue examples."
+        },
+        {
+          "q_fr": "Quelles données peut-on utiliser pendant la session ?",
+          "q_en": "What data can we use during the session?",
+          "a_fr": "On le décide au cadrage. Par défaut, nous travaillons sur des documents réels non sensibles ou anonymisés : ni données de santé, ni paie, ni clients nominatifs.",
+          "a_en": "We settle it during scoping. By default we work on real documents that are non-sensitive or anonymised: no health data, no payroll, no named customers."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Sources</h2><ul><li><a href=\"https://digital-strategy.ec.europa.eu/fr/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">Commission européenne, alphabétisation à l'IA : questions et réponses (article 4 du règlement sur l'IA)</a></li></ul>",
+      "html_en": "<h2>Sources</h2><ul><li><a href=\"https://digital-strategy.ec.europa.eu/en/faqs/ai-literacy-questions-answers\" rel=\"noopener noreferrer\" target=\"_blank\">European Commission, AI literacy: questions and answers (Article 4 of the AI Act)</a></li></ul>"
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Formation",
+      "kicker_en": "§ Training",
+      "h2_fr": "Le parcours se choisit sur vos tâches.",
+      "h2_en": "The path is chosen on your tasks.",
+      "subtitle_fr": "Un audit gratuit de 45 minutes cadre l'assistant, les tâches de départ et le parcours de chaque public ; nous vous disons ensuite si former est la bonne réponse. Finançable selon votre OPCO : la formation passe par Akigora, certifié Qualiopi.",
+      "subtitle_en": "A free 45-minute audit frames the assistant, the starting tasks and each audience's path; we then tell you whether training is the right answer. Fundable depending on your OPCO: the training goes through Akigora, Qualiopi-certified.",
+      "buttons": [
+        {
+          "label_fr": "Demander le programme et un devis",
+          "label_en": "Request the programme and a quote",
+          "href": "/contact?offer=formation-ia-entreprise&intent=formation",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
