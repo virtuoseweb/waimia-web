@@ -17,4 +17,13 @@ export const schema = z.object({
   alt_en: z.string().optional(),
   width: z.number().optional(),
   height: z.number().optional(),
+  // Vidéo seulement : image d'affiche montrée avant lecture (chemin public, ex. /videos/x.jpg).
+  poster: z.string().optional(),
+  // Vidéo seulement : données du JSON-LD VideoObject, émis par la section qui AFFICHE la vidéo
+  // (porte scripts/check-jsonld.mjs). Sans video_title et upload_date, aucun balisage.
+  video_title_fr: z.string().optional(),
+  video_title_en: z.string().optional(),
+  upload_date: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+  // Durée ISO 8601 (ex. PT1M18S), mesurée sur le fichier.
+  duration: z.string().regex(/^PT(\d+H)?(\d+M)?(\d+S)?$/).optional(),
 });

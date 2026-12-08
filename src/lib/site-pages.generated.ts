@@ -4930,11 +4930,11 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
-    "route": "/secteurs/industrie",
-    "title": "IA et site web pour les PME de l'industrie : rendre votre savoir-faire lisible et captable",
+    "route": "/secteurs/industrie-logistique",
+    "title": "IA et automatisation pour l'industrie et la logistique en PME",
     "group": "secteurs",
     "collection": "secteurs",
-    "file": "secteurs/industrie.json",
+    "file": "secteurs/industrie-logistique.json",
     "editable": false,
     "sections": []
   },
@@ -7361,6 +7361,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "ink"
       }
     ]
+  },
+  {
+    "route": "/ressources/exemples-landing-pages",
+    "title": "Exemples landing pages",
+    "group": "ressources",
+    "collection": "bespoke",
+    "editable": false,
+    "sections": []
   },
   {
     "route": "/ressources/guides",
@@ -10634,13 +10642,23 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "media-block",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#4",
+        "background": "paper"
+      },
+      {
         "type": "key-metric-grid",
         "label": "Ce que la documentation d'Anthropic fixe",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#4",
+        "label": "#6",
         "background": "paper"
       },
       {
@@ -10650,7 +10668,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#6",
+        "label": "#8",
         "background": "paper"
       },
       {
@@ -10661,12 +10679,12 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#8",
+        "label": "#10",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#9",
+        "label": "#11",
         "background": "paper-2"
       },
       {
@@ -10687,7 +10705,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#15",
         "background": "paper"
       },
       {
@@ -15907,7 +15925,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/secteurs/esn",
       "/secteurs/formation",
       "/secteurs/immobilier",
-      "/secteurs/industrie",
+      "/secteurs/industrie-logistique",
       "/secteurs/juridique",
       "/secteurs/liberal-independant",
       "/secteurs/rh-recrutement",
@@ -15981,6 +15999,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/diagnostics/maturite-ia",
       "/ressources/diagnostics/referent-ia",
       "/ressources/diagnostics/site-web-intelligent",
+      "/ressources/exemples-landing-pages",
       "/ressources/guides",
       "/ressources/guides/accompagnement-ia-pme",
       "/ressources/guides/agent-ia-definition",

@@ -378,6 +378,7 @@ node scripts/check-seo.mjs
 node scripts/check-hero-illustrations.mjs   # sans build
 node scripts/check-static-quality.mjs
 node scripts/check-internal-mesh.mjs        # rapport, ne bloque pas
+node scripts/check-entrants-contextuels.mjs   # Q6 : moins de 3 liens contextuels entrants = push refusé
 node scripts/check-silos.mjs                # silo de chaque contenu = premier thème au maillage
 
 # Gates de contenu et de catalogue

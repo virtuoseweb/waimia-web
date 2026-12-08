@@ -853,7 +853,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 527,
+    "count": 528,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -2081,6 +2081,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     "count": 1,
     "pages": [
       "src/pages/en/index.astro"
+    ]
+  },
+  "media-block": {
+    "count": 1,
+    "pages": [
+      "/ressources/guides/claude-skills"
     ]
   },
   "method-diagram-list": {

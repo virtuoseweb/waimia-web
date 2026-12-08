@@ -136,22 +136,22 @@ const SECTOR_COPY: Record<string, {
       'An internal AI lead lists the repetitive tasks (minutes, staffing, reporting); agents take them on one by one, with approval.',
     ],
   },
-  industrie: {
-    zigzagLede_fr: "Un industriel vend des capacités et des délais tenus : on outille ce qui les montre aux acheteurs, ce qui capte leurs demandes et ce qui retrouve la bonne fiche technique.",
-    zigzagLede_en: 'A manufacturer sells capabilities and kept deadlines: we tool what shows them to buyers, captures their requests and finds the right technical sheet.',
-    ctaSubtitle_fr: "On regarde vos demandes de prix et votre documentation technique en 45 minutes, et on vous dit ce qui peut être chiffré ou retrouvé plus vite.",
-    ctaSubtitle_en: 'We look at your price requests and technical documentation in 45 minutes, and tell you what can be quoted or found faster.',
+  'industrie-logistique': {
+    zigzagLede_fr: "Un industriel vend des capacités et des délais tenus : on outille ce qui les montre aux acheteurs, ce qui capte leurs demandes, ce qui retrouve la bonne fiche technique et ce qui fait circuler les commandes jusqu'à l'expédition.",
+    zigzagLede_en: 'A manufacturer sells capabilities and kept deadlines: we tool what shows them to buyers, captures their requests, finds the right technical sheet and moves orders through to shipping.',
+    ctaSubtitle_fr: "On regarde vos demandes de prix, votre documentation technique et vos flux de commandes en 45 minutes, et on vous dit ce qui peut être chiffré, retrouvé ou automatisé plus vite.",
+    ctaSubtitle_en: 'We look at your price requests, technical documentation and order flows in 45 minutes, and tell you what can be quoted, found or automated faster.',
     workflowBodies_fr: [
       "Procédés, parc machine, tolérances et certifications présentés comme un acheteur les cherche. Il sait si vous pouvez faire la pièce avant d'envoyer son plan.",
       "Demandes de prix et appels d'offres arrivent dans une seule file, avec plan, quantités et échéance extraits. Le chargé d'affaires voit d'abord celles qui correspondent à vos capacités.",
       "Fiches techniques, gammes, procédures qualité : réunies et interrogeables en langage courant, avec la référence du document source à chaque réponse.",
-      "L'assistant relit une spécification, signale ce qui manque pour chiffrer et prépare le devis à partir de vos barèmes. Le reporting hebdomadaire se remplit depuis vos outils.",
+      "Une commande passe de l'ERP au stock, au transporteur et à la facture sans copier-coller. Si une étape échoue, une alerte part avant que le client ne s'en aperçoive ; le reporting hebdomadaire se remplit depuis les mêmes sources.",
     ],
     workflowBodies_en: [
       'Processes, machine park, tolerances and certifications presented the way a buyer looks for them. They know whether you can make the part before sending the drawing.',
       'Price requests and tenders land in a single queue, with drawing, quantities and deadline extracted. The account manager sees first the ones that match your capabilities.',
       'Technical sheets, routings, quality procedures: gathered and searchable in plain language, with the source document reference in every answer.',
-      'The assistant reads a specification, flags what is missing to quote and prepares the quote from your price scales. The weekly report fills itself from your tools.',
+      'An order moves from the ERP to stock, the carrier and the invoice with no copy-paste. If a step fails, an alert goes out before the customer notices; the weekly report fills itself from the same sources.',
     ],
   },
   batiment: {
@@ -313,7 +313,7 @@ const PROSE_ILLUSTRATIONS: Record<string, { src: string; alt_fr: string; alt_en:
   'e-commerce': { src: '/images/illustrations/ds/fruits-paper.webp', alt_fr: 'Illustration : etal de produits', alt_en: 'Illustration: a display of products' },
   esn: { src: '/images/illustrations/ds/computer-health-paper.webp', alt_fr: 'Illustration : poste informatique sain, services IT', alt_en: 'Illustration: a healthy workstation, IT services' },
   formation: { src: '/images/illustrations/ds/super-girl-paper.webp', alt_fr: 'Illustration : montee en competence', alt_en: 'Illustration: building up skills' },
-  industrie: { src: '/images/illustrations/ds/no-no-yes-paper.webp', alt_fr: 'Illustration : controle qualite, tri des options', alt_en: 'Illustration: quality control, sorting options' },
+  'industrie-logistique': { src: '/images/illustrations/ds/no-no-yes-paper.webp', alt_fr: 'Illustration : controle qualite, tri des options', alt_en: 'Illustration: quality control, sorting options' },
   'liberal-independant': { src: '/images/illustrations/ds/pretty-woman-paper.webp', alt_fr: 'Illustration : professionnelle independante', alt_en: 'Illustration: an independent professional' },
   'services-b2b': { src: '/images/illustrations/ds/band-showing-tv-paper.webp', alt_fr: 'Illustration : demonstration face a un public', alt_en: 'Illustration: a demonstration in front of an audience' },
 };

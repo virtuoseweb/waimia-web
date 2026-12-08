@@ -256,7 +256,6 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/mcp-claude': { label_fr: 'Guide MCP : brancher Claude à vos outils', label_en: 'MCP guide: connecting Claude to your tools', kind: 'guide', topics: ['claude', 'agents'] },
   '/ressources/guides/claude-en-panne': { label_fr: 'Claude en panne : vérifier, contourner', label_en: 'Claude down: check and work around', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/claude-fonctionnalites-pme': { label_fr: 'Guide : fonctionnalités, offres et prix de Claude', label_en: 'Guide: Claude features, plans and pricing', kind: 'guide', topics: ['claude', 'conseil'] },
-  '/blog/claude-for-manufacturing-pme': { label_fr: 'Claude for Manufacturing en PME industrielle', label_en: 'Claude for Manufacturing in an industrial SMB', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-projets-coordinateur-team': { label_fr: 'Nouveaux projets Claude sur Team : décider avant le 9 décembre', label_en: 'New Claude projects on Team: decide before 9 December', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-meetings-pme': { label_fr: 'Claude Meetings : réglages et information en PME', label_en: 'Claude Meetings: settings and notice for SMBs', kind: 'article', topics: ['claude', 'conformite'] },
   '/blog/claude-sheets-whiteboards-data': { label_fr: 'Claude Sheets, Whiteboards et Data : ce qui change en PME', label_en: 'Claude Sheets, Whiteboards and Data: what changes for an SMB', kind: 'article', topics: ['claude', 'conseil'] },
@@ -381,10 +380,10 @@ const PAGES: Record<string, PageDef> = {
   '/services/lovable': { label_fr: 'Agence Lovable', label_en: 'Lovable agency', kind: 'service', topics: ['web'] },
   '/services/sur-mesure-headless': { label_fr: 'Site sur mesure : Astro et CMS headless', label_en: 'Custom website: Astro and headless CMS', kind: 'service', topics: ['web'] },
   '/services/landing-pages-tunnels': { label_fr: 'Landing pages et tunnels', label_en: 'Landing pages and funnels', kind: 'service', topics: ['web'] },
+  '/ressources/exemples-landing-pages': { label_fr: 'Landing page exemple : six pages réelles analysées', label_en: 'Landing page examples: six real pages analysed', kind: 'guide', topics: ['web'] },
   '/secteurs/agence': { label_fr: 'Site web et IA pour les agences', label_en: 'Website and AI for agencies', kind: 'secteur', topics: ['web'], emit: false },
   '/secteurs/conseil': { label_fr: 'Site web et IA pour les cabinets de conseil', label_en: 'Website and AI for consulting firms', kind: 'secteur', topics: ['web'], emit: false },
   '/secteurs/esn': { label_fr: 'Site web et IA pour les ESN', label_en: 'Website and AI for IT services firms', kind: 'secteur', topics: ['web'], emit: false },
-  '/secteurs/industrie': { label_fr: 'Site web et IA pour les PME industrielles', label_en: 'Website and AI for industrial SMBs', kind: 'secteur', topics: ['web'], emit: false },
   '/ressources/guides/refonte-site-internet': { label_fr: 'Refonte de site internet : le guide', label_en: 'Website redesign: the guide', kind: 'guide', topics: ['web'] },
 
   // ── Acquisition (suite) ──
@@ -422,7 +421,6 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/automatisation-comptable': { label_fr: 'Automatisation comptable : quoi déléguer, dans quel ordre', label_en: 'Accounting automation: what to delegate, and in what order', kind: 'guide', topics: ['automatisation'] },
   '/ressources/guides/automatisation-factures-fournisseurs-pme': { label_fr: 'Automatisation des factures fournisseurs : déléguer et contrôler', label_en: 'Supplier invoice automation: what to delegate and check', kind: 'guide', topics: ['agents', 'automatisation'] },
   '/blog/ia-reponse-appel-offres-pme': { label_fr: "IA et appel d'offres : ce que la PME prépare et garde", label_en: 'AI and tenders: what a small business prepares and keeps', kind: 'article', topics: ['agents', 'automatisation'] },
-  '/blog/ia-pme-industrielle': { label_fr: 'IA en PME industrielle : qualité, modes opératoires', label_en: 'AI for industrial SMBs: quality, maintenance', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-cabinet-conseil': { label_fr: 'IA en cabinet de conseil : propositions, synthèses, slides', label_en: 'AI for consulting firms: proposals, slides', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/ia-cabinet-comptable': { label_fr: 'IA en cabinet comptable : balance, pièces, bilan', label_en: 'AI for accounting firms: balance, documents', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/claude-cowork-windows': { label_fr: 'Claude Cowork sur Windows : installation et limites', label_en: 'Claude Cowork on Windows: installation and limits', kind: 'article', topics: ['claude', 'conformite'] },
@@ -466,6 +464,7 @@ const PAGES: Record<string, PageDef> = {
   '/secteurs/batiment': { label_fr: 'Automatisation des devis dans le bâtiment', label_en: 'Quote automation in construction', kind: 'secteur', topics: ['commercial', 'acquisition'], emit: false },
   '/secteurs/e-commerce': { label_fr: "Automatisation d'une boutique en ligne", label_en: 'Online shop automation', kind: 'secteur', topics: ['automatisation', 'agents'], emit: false },
   '/secteurs/startup-logiciel': { label_fr: 'IA et développement pour les éditeurs de logiciel', label_en: 'AI and development for software vendors', kind: 'secteur', topics: ['commercial', 'agents'], emit: false },
+  '/secteurs/industrie-logistique': { label_fr: "IA et automatisation pour l'industrie et la logistique", label_en: 'AI and automation for industry and logistics', kind: 'secteur', topics: ['automatisation', 'agents'], emit: false },
 
   // ── Studio : qui, comment, où ──
   '/agence': { label_fr: 'Le studio', label_en: 'The studio', kind: 'studio', topics: ['studio'], emit: false },
@@ -1291,7 +1290,7 @@ export function sectorSlugFromLabel(sectorFr?: string): string | undefined {
     return 'therapeutes';
   if (s.includes('patrimoine') || s.includes('média') || s.includes('media') || s.includes('local'))
     return 'liberal-independant';
-  if (s.includes('industr')) return 'industrie';
+  if (s.includes('industr') || s.includes('logisti')) return 'industrie-logistique';
   if (s.includes('conseil')) return 'conseil';
   return undefined;
 }
@@ -1301,7 +1300,7 @@ const SECTEUR_TOPICS: Record<string, Topic[]> = {
   conseil: ['web', 'acquisition'],
   comptabilite: ['donnees', 'automatisation'],
   agence: ['web', 'acquisition'],
-  industrie: ['web', 'applications'],
+  'industrie-logistique': ['automatisation', 'agents'],
   formation: ['acquisition', 'automatisation'],
   esn: ['web', 'applications'],
   batiment: ['acquisition', 'commercial'],
@@ -1317,7 +1316,7 @@ const SECTEUR_CASE: Record<string, string> = {
   batiment: '/cas-clients/desangles-peinture',
   agence: '/cas-clients/amploi',
   conseil: '/cas-clients/amploi',
-  industrie: '/cas-clients/sprinkable-airess',
+  'industrie-logistique': '/cas-clients/sprinkable-airess',
   'e-commerce': '/cas-clients/balzeo',
   'liberal-independant': '/cas-clients/les-carnets-de-montpellier',
   'services-b2b': '/cas-clients/amploi',
