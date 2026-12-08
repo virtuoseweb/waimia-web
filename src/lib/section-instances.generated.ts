@@ -1107,7 +1107,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 5,
+      "index": 7,
       "label": "Exemple de SKILL.md : un en-tête de deux champs, puis une procédure en texte",
       "background": "paper-2"
     },
@@ -1291,7 +1291,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 14,
+      "index": 16,
       "label": "Quand le faire vous-même, quand le faire faire",
       "background": "paper-2"
     },
@@ -2898,7 +2898,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 15,
+      "index": 17,
       "label": "Les cas où vous n'avez pas besoin de nous",
       "background": "paper"
     },
@@ -8372,6 +8372,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/claude-skills",
       "index": 8,
       "label": "#8",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-skills.json",
+      "slug": "claude-skills",
+      "route": "/ressources/guides/claude-skills",
+      "index": 10,
+      "label": "#10",
       "background": "paper-2"
     },
     {
@@ -8379,8 +8388,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 9,
-      "label": "#9",
+      "index": 11,
+      "label": "#11",
       "background": "paper-2"
     },
     {
@@ -8388,8 +8397,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 13,
-      "label": "#13",
+      "index": 15,
+      "label": "#15",
       "background": "paper"
     },
     {
@@ -11624,7 +11633,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 7,
+      "index": 9,
       "label": "Quatre surfaces, quatre façons d'installer et de partager",
       "variant": "editorial",
       "background": "paper"
@@ -11634,7 +11643,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 10,
+      "index": 12,
       "label": "Six exemples concrets, avec ce qu'il faut leur donner",
       "variant": "editorial",
       "background": "paper"
@@ -13972,7 +13981,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 19,
+      "index": 21,
       "label": "Skills Claude : les questions des dirigeants",
       "background": "paper"
     },
@@ -15229,7 +15238,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 11,
+      "index": 13,
       "label": "Écrire, sécuriser, diffuser",
       "background": "paper-2"
     },
@@ -16050,7 +16059,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 20,
+      "index": 22,
       "label": "Vos procédures en skills qui tournent, pour toute l'équipe",
       "background": "ink"
     },
@@ -19016,7 +19025,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 3,
+      "index": 5,
       "label": "Ce que la documentation d'Anthropic fixe",
       "background": "paper-2"
     },
@@ -19447,7 +19456,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 12,
+      "index": 14,
       "label": "Recevez le pack de 8 skills Claude pour PME",
       "background": "ink"
     },
@@ -19644,6 +19653,17 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "label": "Études de cas du marché : service client",
       "variant": "digest",
       "background": "paper-3"
+    }
+  ],
+  "media-block": [
+    {
+      "collection": "guides",
+      "file": "guides/claude-skills.json",
+      "slug": "claude-skills",
+      "route": "/ressources/guides/claude-skills",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
     }
   ],
   "method-stepline": [
@@ -19998,7 +20018,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 18,
+      "index": 20,
       "label": "Les changements de Claude qui comptent pour une PME, une fois par mois",
       "background": "ink"
     },
@@ -21263,7 +21283,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 16,
+      "index": 18,
       "label": "De la procédure orale au plugin qui tourne",
       "background": "paper-2"
     },
@@ -22930,7 +22950,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-skills.json",
       "slug": "claude-skills",
       "route": "/ressources/guides/claude-skills",
-      "index": 17,
+      "index": 19,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
