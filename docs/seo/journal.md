@@ -52,7 +52,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Muse de Meta disponible en France (Blog du Modérateur, 7 décembre) : éditeur hors du périmètre couvert. Aucune page.
 - Aucun événement majeur non couvert ; aucune nouveauté Claude à reporter sous 48 h (S35).
 
-**Actions du jour** (commit de contenu : voir le commit « SEO 2026-12-08 » sur `main`) : une création.
+**Actions du jour** (commit de contenu https://github.com/virtuoseweb/waimia-web/commit/5db8f4ba2d1b72d9b464468702eab76b79dda26c) : une création.
 
 1. Création de `/blog/questions-editeur-logiciel-fonction-ia` (entrée `idee-questions-editeur-saas-ajoute-ia`, planifiée en 2026-W50, article, silo `conformite`).
    - Pourquoi : création planifiée de la semaine ; choisie avant les sujets CSE (entretiens annuels, transcription) parce que ses faits viennent tous de documentations d'éditeurs et de la CNIL lisibles aujourd'hui, sans décision de justice à relire.
