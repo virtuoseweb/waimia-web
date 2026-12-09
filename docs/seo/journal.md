@@ -39,7 +39,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 ### 2026-12-09 (session de production du mercredi, 2026-W50, collecte du 7 décembre 2026)
 
-**Données** : collecte du 7 décembre 2026 à 01:12 UTC, **pas fraîche** (`freshness.mjs` : « PAS FRAÎCHE · semaine 2026-W50 · generatedAt 2026-12-07T01:12:41.618Z · collecte vieille de 53.5 h (limite : 48 h) »). Runs du workflow (`gh api .../seo-routine.yml/runs`) : derniers runs `schedule` le 7 décembre à 01:12 et 13:39 UTC, `success` ; aucun run `schedule` depuis. Collecte relancée une fois (`POST .../workflows/seo-routine.yml/dispatches`, ref `main`, accepté), sans l'attendre. Flux et concurrents relancés en local en simulation (`run.mjs --dry-run --only=feeds,competitors` : « 2 étape(s) ok, 0 en erreur »), aucun flux en erreur, aucune nouvelle URL concurrente. Umami : `ok` (lecture du 6 décembre), aucune alerte.
+**Données** : collecte du 7 décembre 2026 à 01:12 UTC, **pas fraîche** (`freshness.mjs` : « PAS FRAÎCHE · semaine 2026-W50 · generatedAt 2026-12-07T01:12:41.618Z · collecte vieille de 53.5 h (limite : 48 h) »). Runs du workflow (`gh api .../seo-routine.yml/runs`) : derniers runs `schedule` le 7 décembre à 01:12 et 13:39 UTC, `success` ; aucun run `schedule` depuis. Collecte relancée une fois (`POST .../workflows/seo-routine.yml/dispatches`, ref `main`, accepté), sans l'attendre. Elle a abouti pendant la session (commit `9c12212d`, « collecte 2026-W50 ») : `freshness.mjs` répond ensuite « FRAÎCHE · generatedAt 2026-12-09T06:43:47.279Z » ; le travail du jour avait été décidé sur la collecte du 7 décembre, la lecture complète revient à la session du lundi. Flux et concurrents relancés en local en simulation (`run.mjs --dry-run --only=feeds,competitors` : « 2 étape(s) ok, 0 en erreur »), aucun flux en erreur, aucune nouvelle URL concurrente. Umami : `ok` (lecture du 6 décembre), aucune alerte.
 
 **PR ouvertes** : #344, #339, #330, #198 : aucune branche `feat/seo-*`, non intégrées (runbook 1).
 
@@ -51,7 +51,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Nano Banana 3 de Google (blog.google, lu par le sous-agent) : modèle d'image, sans mention de la France ni de prix ; aucune page du site n'en parle ni n'est rendue fausse. Aucune page.
 - Copilot Fusion (GitHub), Canva Cora, mise à jour anti-spam de Google de décembre 2026 : outillage développeur, outil de design, référencement ; hors silo ou sans page rendue fausse. Aucune page.
 
-**Actions du jour** (commit de contenu : voir le commit de suivi) : une création, une révision.
+**Actions du jour** (commit de contenu https://github.com/virtuoseweb/waimia-web/commit/f218e1c1e2f016505c3c28154ca4e67b404b4f83) : une création, une révision.
 
 1. Création de `/blog/transcription-reunions-ia-salaries` (entrée `idee-transcription-reunions-ia-salaries`, planifiée en 2026-W50, article, silo `conformite`).
    - Pourquoi : création planifiée de la semaine ; prise avant `idee-ia-entretiens-annuels-cse-rgpd` parce que l'arrêt du 7 octobre 2026 et les aides des éditeurs sont lisibles aujourd'hui à la source.
