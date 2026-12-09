@@ -14990,6 +14990,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/transcription-reunions-ia-salaries",
+    "title": "Transcrire les réunions avec l'IA : ce que l'employeur doit faire avant (salariés, CSE)",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/transcription-reunions-ia-salaries.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/trier-emails-entrant-claude-n8n",
     "title": "Trier ses e-mails entrants avec Claude et n8n",
     "group": "blog",
@@ -16247,6 +16256,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/securiser-openclaw-checklist",
       "/blog/seo-geo-etre-cite-par-les-ia-generatives",
       "/blog/tableau-de-bord-pme-quelles-donnees-suivre",
+      "/blog/transcription-reunions-ia-salaries",
       "/blog/trier-emails-entrant-claude-n8n",
       "/blog/veille-reglementaire-automatisee-pme",
       "/blog/webflow-vs-wordpress-vs-site-code-ia-2026",

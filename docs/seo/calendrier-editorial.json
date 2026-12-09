@@ -4469,19 +4469,23 @@
     {
       "id": "idee-transcription-reunions-ia-salaries",
       "type": "article",
-      "titreProvisoire": "Transcrire les réunions avec l'IA : ce que l'employeur doit faire avant (CSE, information des salariés)",
+      "titreProvisoire": "Transcrire les réunions avec l'IA : ce que l'employeur doit faire avant (salariés, CSE)",
       "requeteCible": "transcription réunion ia salariés",
       "intention": "Déployer un outil de transcription de réunions sans se mettre en faute vis-à-vis des salariés et du CSE.",
       "urlCible": "/blog/transcription-reunions-ia-salaries",
-      "angle": "CSE Guide range la transcription automatique des réunions parmi les outils d'IA qui touchent les élus ; Tissot a publié le 30 octobre 2026 sur l'enregistrement des réunions du CSE par l'employeur au regard du RGPD. Procédure côté employeur, avec Claude Meetings et les équivalents documentés lus le jour même.",
+      "angle": "Recherche du 9 décembre 2026 : les premiers résultats (leto.legal, village-justice.com, kohenavocats.com, cse-guide.fr, ceepia.com, tensoria.fr) traitent le droit (L1222-4, L2312-38, RGPD, AI Act, arrêt du 7 octobre 2026) sans dire ce que Teams, Google Meet et Zoom activent par défaut. La page ajoute le tableau des réglages par défaut documentés (prise de notes Gemini automatique en Business Standard et Plus depuis le 21 septembre 2026, politique Copilot qui impose une transcription, accord des participants désactivé, démarrage automatique Zoom sans hôte), la procédure du lundi et une note d'information à adapter.",
       "sourcesALire": [
-        "https://www.cse-guide.fr/blog/ia-cse/ (lu le 23 novembre 2026)",
-        "Éditions Tissot, L'enregistrement des réunions du CSE par l'employeur à l'épreuve du RGPD (30 octobre 2026), à lire"
+        "https://www.leto.legal/guides/ia-prise-de-notes-reunion-rgpd (lu le 9 décembre 2026)",
+        "https://www.village-justice.com/articles/enregistrement-des-reunions-transcription-que-change-arret-octobre-2026-pour,60071.html (lu le 9 décembre 2026)",
+        "https://tensoria.fr/blog/top-outils-transcription-reunion-ia (lu le 9 décembre 2026)",
+        "https://knowledge.workspace.google.com/admin/meet/upcoming-changes-to-automatic-note-taking (lu le 9 décembre 2026)",
+        "https://learn.microsoft.com/en-us/microsoftteams/settings-policies-reference (lu le 9 décembre 2026)",
+        "Cour de cassation, chambre sociale, 7 octobre 2026, n° 25-10.664 (lu le 9 décembre 2026)"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/transcription-reunions-ia-salaries, requête « transcription réunion ia salariés » : page indexée et premières impressions deux collectes après la mise en production (à juger à partir de 2026-W52).",
       "resultat": null,
       "origine": "Recherche du 23 novembre 2026 : deux pages lues (CSE Guide, liste d'actualités Tissot) citent la transcription des réunions ; aucune page de waimia.com ne traite l'obligation côté employeur."
     },
@@ -4987,6 +4991,25 @@
       "mesureAttendue": "/blog/ai-act-pme-utilisatrice-ia, requête « ai act pme » : position 16,3 et 48 impressions sur 28 jours au 7 décembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
       "resultat": null,
       "origine": "performance.strikingDistance de la collecte du 7 décembre 2026 : « ai act pme », position 16,3, 48 impressions (première ligne)."
+    },
+    {
+      "id": "idee-bot-prise-notes-client-reunion",
+      "type": "article",
+      "titreProvisoire": "Le robot de prise de notes d'un client s'invite dans votre réunion : que faire",
+      "requeteCible": "bot prise de notes réunion client rgpd",
+      "intention": "Savoir comment réagir quand l'outil de transcription d'un tiers (client, fournisseur) rejoint une réunion, et que dire à ses salariés.",
+      "urlCible": "/blog/bot-prise-notes-client-reunion",
+      "angle": "Hypothèse à vérifier par la SERP : les pages lues le 9 décembre 2026 traitent l'outil de l'employeur, pas celui d'un tiers qui s'invite. Réglages documentés pour refuser ou admettre un participant robot (Teams, Meet, Zoom), qui est responsable de traitement, phrase à dire en début de réunion. Aucune offre nouvelle.",
+      "sourcesALire": [
+        "Aides officielles Teams, Google Meet et Zoom sur les participants externes et les robots de prise de notes",
+        "Pages CNIL sur l'information des personnes"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Recherche du 9 décembre 2026 pour /blog/transcription-reunions-ia-salaries : la FAQ de leto.legal (réunion avec un client) et la relecture sceptique posent le cas du robot d'un tiers ; aucune page lue n'y répond ; Claude Meetings quitte un appel si un robot extérieur arrive (src/content/blog/claude-meetings-pme.json)."
     }
   ]
 }
