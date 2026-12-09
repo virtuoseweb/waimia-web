@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-07T01:21:41.420Z",
+  "generatedAt": "2026-12-09T06:54:38.289Z",
   "competitorsInError": [],
-  "totalNew": 4,
+  "totalNew": 11,
   "competitors": [
     {
       "domain": "kayro.ai",
@@ -44,22 +44,35 @@
       "role": "marche",
       "sitemap": "https://www.limova.ai/sitemap.xml",
       "ok": true,
-      "urlCount": 23,
+      "urlCount": 19,
       "baseline": false,
       "newCount": 0,
       "newUrls": [],
-      "removedCount": 0,
-      "removedUrls": []
+      "removedCount": 4,
+      "removedUrls": [
+        "https://www.limova.ai/utility/components",
+        "https://www.limova.ai/utility/styleguide",
+        "https://www.limova.ai/success",
+        "https://www.limova.ai/investir/meta-ads"
+      ]
     },
     {
       "domain": "claudin.tech",
       "role": "marche",
       "sitemap": "https://www.claudin.tech/sitemap.xml",
       "ok": true,
-      "urlCount": 274,
+      "urlCount": 275,
       "baseline": false,
-      "newCount": 0,
-      "newUrls": [],
+      "newCount": 1,
+      "newUrls": [
+        {
+          "url": "https://www.claudin.tech/blog/claude-cowork-prix",
+          "lastmod": "2026-12-08T02:28:06+01:00",
+          "title": "Claude Cowork prix, siège standard ou premium - ClaudIn",
+          "h1": "Claude Cowork prix : ce que paie une PME, sièges et usage",
+          "description": "Claude Cowork prix : inclus dans les plans payants, de 20 à 100 $ HT le siège Team. Budget calculé pour 15 et 30 personnes, coûts cachés et choix des sièges."
+        }
+      ],
       "removedCount": 0,
       "removedUrls": []
     },
@@ -68,82 +81,73 @@
       "role": "seo",
       "sitemap": "https://tensoria.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 785,
+      "urlCount": 786,
       "baseline": false,
-      "newCount": 4,
+      "newCount": 1,
       "newUrls": [
         {
-          "url": "https://tensoria.fr/cas-clients/editeur-plateforme-ia-rag-agents-mcp",
-          "lastmod": "2026-12-05",
-          "title": "Module RAG et agents MCP pour un éditeur de plateforme IA",
-          "h1": "Un module RAG et des agents MCP pour un éditeur de plateforme IA",
-          "description": "Cas client : module RAG généraliste, agents Pydantic AI, serveurs MCP et benchmark du tool calling, livrés à un éditeur de plateforme IA en 2025."
-        },
-        {
-          "url": "https://tensoria.fr/cas-clients/rag-agentique-souverain-acteur-spatial",
-          "lastmod": "2026-12-05",
-          "title": "RAG agentique souverain pour un acteur du spatial",
-          "h1": "RAG agentique souverain pour un acteur du spatial",
-          "description": "Cas client : RAG agentique repris en 2025 pour un acteur du spatial. Modèle ouvert sur cloud français, recherche hybride, évaluation suivie."
-        },
-        {
-          "url": "https://tensoria.fr/blog/choisir-formation-claude",
-          "lastmod": "2026-12-04",
-          "title": "Quelle formation Claude choisir : gratuite, en ligne ou intra",
-          "h1": "Quelle formation Claude choisir : gratuite, en ligne ou intra",
-          "description": "Quelle formation Claude choisir ? Cours gratuits d'Anthropic, e-learning, inter, intra ou individuelle : niveau, outils, mise à jour, documents et financement OPCO."
-        },
-        {
-          "url": "https://tensoria.fr/blog/anthropic-academy-cours-claude-gratuits",
-          "lastmod": "2026-12-04",
-          "title": "Anthropic Academy : les cours gratuits sur Claude, et ce qu'ils couvrent",
-          "h1": "Anthropic Academy : les cours gratuits sur Claude, et ce qu'ils couvrent",
-          "description": "Anthropic Academy (Skilljar) : la liste des cours gratuits sur Claude vérifiée en décembre 2026, à qui ils s'adressent, la langue et ce que valent les certificats."
+          "url": "https://tensoria.fr/blog/copilot-claude-excel-cabinet-comptable",
+          "lastmod": "2026-12-07",
+          "title": "Copilot et Claude dans Excel pour un cabinet comptable",
+          "h1": "Copilot et Claude dans Excel pour un cabinet comptable",
+          "description": "Copilot dans Excel prépare rapprochements et brouillons d'écritures, en déploiement mondial depuis le 13 novembre 2026. Effets pour un cabinet comptable."
         }
       ],
-      "removedCount": 88,
-      "removedUrls": [
-        "https://tensoria.fr/blog/top-outils-chatbot-ia-service-client",
-        "https://tensoria.fr/blog/hermes-agent-vs-assistant-ia-sur-mesure",
-        "https://tensoria.fr/blog/hermes-agent-prix-cout-reel-pme",
-        "https://tensoria.fr/blog/hermes-agent-cas-usage-pme",
-        "https://tensoria.fr/blog/compte-rendu-entretien-recrutement-ia-sans-scoring",
-        "https://tensoria.fr/blog/chronologie-inventaire-pieces-dossier-ia-avocat",
-        "https://tensoria.fr/blog/automatiser-controle-conflits-interets-avocat",
-        "https://tensoria.fr/blog/automatiser-factures-situation-btp",
-        "https://tensoria.fr/blog/combien-coute-ia-sur-mesure",
-        "https://tensoria.fr/blog/logiciel-memoire-technique-vs-ia-sur-mesure",
-        "https://tensoria.fr/blog/generation-rapports-ia-outils-vs-sur-mesure",
-        "https://tensoria.fr/blog/generation-image-produit-ia-vs-sur-mesure",
-        "https://tensoria.fr/blog/deepl-vs-automatisation-traduction-sur-mesure",
-        "https://tensoria.fr/blog/ia-vs-automatisation-differences-pme",
-        "https://tensoria.fr/blog/ia-transport-logistique-pme",
-        "https://tensoria.fr/blog/cas-usage-ia-pme-10-exemples-concrets",
-        "https://tensoria.fr/blog/automatiser-suivi-livraisons-relances-transport-ia",
-        "https://tensoria.fr/blog/traduire-catalogue-e-commerce-international-ia",
-        "https://tensoria.fr/blog/automatiser-emails-boutique-en-ligne-ia",
-        "https://tensoria.fr/blog/top-cas-usage-ia-generative-entreprise",
-        "https://tensoria.fr/blog/top-automatisations-ia-pme",
-        "https://tensoria.fr/blog/machine-learning-vs-ia-generative-choisir",
-        "https://tensoria.fr/blog/premiers-cas-usage-ia-pme",
-        "https://tensoria.fr/blog/comment-presenter-ia-equipes",
-        "https://tensoria.fr/blog/cout-projet-ia-opus-4-8-fast-mode-tarifs",
-        "https://tensoria.fr/blog/trop-tot-se-lancer-dans-ia",
-        "https://tensoria.fr/blog/niveaux-investissement-ia-entreprise",
-        "https://tensoria.fr/blog/delai-retour-sur-investissement-projet-ia",
-        "https://tensoria.fr/blog/agent-ia-qualification-mql-sql-scoring",
-        "https://tensoria.fr/blog/renouvellement-contrats-assurance-relances-ia"
-      ]
+      "removedCount": 0,
+      "removedUrls": []
     },
     {
       "domain": "wearetandem.ai",
       "role": "seo",
       "sitemap": "https://www.wearetandem.ai/sitemap.xml",
       "ok": true,
-      "urlCount": 400,
-      "baseline": true,
-      "newCount": 0,
-      "newUrls": [],
+      "urlCount": 406,
+      "baseline": false,
+      "newCount": 6,
+      "newUrls": [
+        {
+          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/due-diligence-ia",
+          "lastmod": "2026-12-07T10:08:14.000Z",
+          "title": "Due diligence IA : évaluer une cible avant le closing",
+          "h1": "Due diligence IA : évaluer le potentiel et les risques IA d'une cible avant le closing",
+          "description": "Due diligence IA : red flags, structure, gains par métier, travail préalable et plan J+30 / J+100. La grille Tandem pour les cibles de 10 à 15 M€."
+        },
+        {
+          "url": "https://www.wearetandem.ai/en/blog/real-world-case/ai-due-diligence",
+          "lastmod": "2026-12-07T10:08:14.000Z",
+          "title": "AI due diligence: assessing a target before closing",
+          "h1": "AI due diligence: assessing a target's AI potential and risks before closing",
+          "description": "AI due diligence for private equity: red flags, current setup, value pools, groundwork and a Day 30 / Day 100 plan. Tandem's grid for €10-15M targets."
+        },
+        {
+          "url": "https://www.wearetandem.ai/fr/blog/marche/meilleures-formations-ia",
+          "lastmod": "2026-12-07T13:26:21.000Z",
+          "title": "Meilleures formations IA en France : le top 10 2026",
+          "h1": "Les meilleures formations IA en France en 2026",
+          "description": "Notre classement 2026 des formations IA : Tandem, Focus AI, Studeria, Le Wagon, ORSYS. Dix organismes notés sur 100, prix, CPF et barème publié."
+        },
+        {
+          "url": "https://www.wearetandem.ai/en/blog/market/best-ai-training-france",
+          "lastmod": "2026-12-07T13:26:21.000Z",
+          "title": "Best AI training in France: the 2026 top 10",
+          "h1": "The best AI training in France in 2026",
+          "description": "Our 2026 ranking of AI training in France: Tandem, Focus AI, Studeria, Le Wagon, ORSYS. Ten providers scored out of 100, prices, CPF and full grid."
+        },
+        {
+          "url": "https://www.wearetandem.ai/fr/blog/outils/installer-claude-code",
+          "lastmod": "2026-12-08T10:07:19.000Z",
+          "title": "Installer Claude Code : Windows, Mac et VS Code (2026)",
+          "h1": "Installer Claude Code sur Windows, Mac ou VS Code : le guide pas à pas (2026)",
+          "description": "Installer Claude Code en 5 minutes : commande pour Mac, Linux et Windows, extension VS Code, connexion, premiers réglages et erreurs fréquentes (PATH)."
+        },
+        {
+          "url": "https://www.wearetandem.ai/en/blog/tools/install-claude-code",
+          "lastmod": "2026-12-08T10:07:19.000Z",
+          "title": "Install Claude Code on Windows, Mac and VS Code (2026)",
+          "h1": "How to install Claude Code on Windows, Mac or VS Code: the step-by-step guide (2026)",
+          "description": "Install Claude Code in 5 minutes: the command for Mac, Linux and Windows, the VS Code extension, sign-in, first settings and common errors (PATH)."
+        }
+      ],
       "removedCount": 0,
       "removedUrls": []
     },
@@ -153,7 +157,7 @@
       "sitemap": "https://claudeagency.fr/sitemap-index.xml",
       "ok": true,
       "urlCount": 110,
-      "baseline": true,
+      "baseline": false,
       "newCount": 0,
       "newUrls": [],
       "removedCount": 0,
@@ -164,10 +168,32 @@
       "role": "marche",
       "sitemap": "https://www.ziema.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 99,
-      "baseline": true,
-      "newCount": 0,
-      "newUrls": [],
+      "urlCount": 102,
+      "baseline": false,
+      "newCount": 3,
+      "newUrls": [
+        {
+          "url": "https://www.ziema.fr/blog/cybersecurite-entreprise-guide-pme",
+          "lastmod": "2026-12-09T00:46:01.637Z",
+          "title": "Cybersécurité PME : 3 priorités pour 2026 | ZIEMA",
+          "h1": "Cybersécurité en entreprise : le guide pour les PME",
+          "description": "Protégez 3 priorités : comptes, postes et sauvegardes. Testez la restauration, définissez responsabilités et budget pour relancer votre PME."
+        },
+        {
+          "url": "https://www.ziema.fr/blog/agent-ia-entreprise-definition-exemples-limites",
+          "lastmod": "2026-12-08T00:43:08.118Z",
+          "title": "Agent IA en entreprise : 5 à 10 étapes en 2026 | ZIEMA",
+          "h1": "Agent IA en entreprise : définition, exemples et limites",
+          "description": "Commencez par une tâche délimitée, limitez l'agent à 5 à 10 étapes, exigez une validation humaine et des contrôles d'accès, de données et de budget."
+        },
+        {
+          "url": "https://www.ziema.fr/blog/vibe-coding-definition-limites-risques-entreprise",
+          "lastmod": "2026-12-07T01:10:41.815Z",
+          "title": "Vibe coding : 4 contrôles avant production 2026 | ZIEMA",
+          "h1": "Vibe coding : ce que c'est, ses limites et ses risques pour une entreprise",
+          "description": "Usage du vibe coding pour prototyper, ses risques pour les données et 4 contrôles indispensables avant mise en production."
+        }
+      ],
       "removedCount": 0,
       "removedUrls": []
     }
