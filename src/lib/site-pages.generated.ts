@@ -15330,24 +15330,24 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "process-steps",
-        "label": "Comment on démarre",
+        "type": "editorial-prose",
+        "label": "#3",
         "background": "paper-2"
       },
       {
-        "type": "cta-final",
-        "label": "Où en est votre entreprise avec l'IA ?",
-        "background": "ink"
+        "type": "process-steps",
+        "label": "Comment on démarre",
+        "background": "paper"
       },
       {
         "type": "related-cards-band",
         "label": "Pour aller plus loin",
-        "background": "paper"
+        "background": "paper-2"
       },
       {
         "type": "faq-accordion",
         "label": "Questions fréquentes",
-        "background": "paper-2"
+        "background": "paper"
       },
       {
         "type": "footer-cta-band",

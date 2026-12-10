@@ -1917,15 +1917,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "implantations",
-      "file": "implantations/bordeaux.json",
-      "slug": "bordeaux",
-      "route": "/implantations/bordeaux",
-      "index": 4,
-      "label": "Où en est votre entreprise avec l'IA ?",
-      "background": "ink"
-    },
-    {
-      "collection": "implantations",
       "file": "implantations/dijon.json",
       "slug": "dijon",
       "route": "/implantations/dijon",
@@ -6087,6 +6078,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 2,
       "label": "#2",
       "background": "paper"
+    },
+    {
+      "collection": "implantations",
+      "file": "implantations/bordeaux.json",
+      "slug": "bordeaux",
+      "route": "/implantations/bordeaux",
+      "index": 3,
+      "label": "#3",
+      "background": "paper-2"
     },
     {
       "collection": "implantations",
@@ -13187,7 +13187,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/implantations/bordeaux",
       "index": 6,
       "label": "Questions fréquentes",
-      "background": "paper-2"
+      "background": "paper"
     },
     {
       "collection": "implantations",
@@ -20768,9 +20768,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "implantations/bordeaux.json",
       "slug": "bordeaux",
       "route": "/implantations/bordeaux",
-      "index": 3,
+      "index": 4,
       "label": "Comment on démarre",
-      "background": "paper-2"
+      "background": "paper"
     },
     {
       "collection": "comparatifs",
@@ -22230,7 +22230,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/implantations/bordeaux",
       "index": 5,
       "label": "Pour aller plus loin",
-      "background": "paper"
+      "background": "paper-2"
     },
     {
       "collection": "implantations",
