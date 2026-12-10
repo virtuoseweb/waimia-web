@@ -350,64 +350,19 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "definition-extract",
-        "label": "Définition",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-table",
-        "label": "Chatbot à règles ou agent conversationnel IA : lequel pour votre service client",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#6",
-        "background": "paper-2"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#7",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#8",
-        "background": "paper-2"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#9",
-        "background": "paper"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple : le SAV d'un distributeur B2B",
-        "background": "paper"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que l'agent fait, et ce qui vous reste à la fin",
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Je déconseille un chatbot de support si",
-        "background": "paper"
-      },
-      {
         "type": "case-card-grid",
-        "label": "Un cas en cours, et le projet interne qui pose les garde-fous",
+        "label": "Un cas en cours, sans chiffre publié, et le projet interne qui pose les garde-fous",
         "background": "ink"
       },
       {
-        "type": "cost-already-paid",
-        "label": "Ce que vous coûtent les mêmes questions, année après année",
-        "background": "paper-2"
+        "type": "editorial-timeline",
+        "label": "Comment se déroule la mise en place",
+        "background": "paper-3"
       },
       {
         "type": "pricing-cards",
@@ -415,13 +370,13 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "eeat-panel",
-        "label": "#16",
-        "variant": "media"
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûtent les mêmes questions, année après année",
+        "background": "paper-2"
       },
       {
-        "type": "cta-final",
-        "label": "Où en est votre entreprise avec l'IA ?",
+        "type": "logo-marquee",
+        "label": "Outils nommés : le modèle (Claude ou OpenAI), Gmail dans le cas Brow.X, HubSpot comme alternative. Ce ne sont pas des références clients.",
         "background": "paper"
       },
       {
@@ -430,7 +385,7 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "footer-cta-band",
+        "type": "cta-final",
         "label": "Combien de demandes identiques recevez-vous chaque semaine ?",
         "background": "ink"
       }
@@ -785,16 +740,6 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "pricing-cards",
-        "label": "Combien coûte une application métier sur mesure",
-        "background": "paper-2"
-      },
-      {
-        "type": "cost-already-paid",
-        "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
-        "background": "ink"
-      },
-      {
         "type": "proof-bar",
         "label": "En bref",
         "background": "paper"
@@ -805,39 +750,34 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#5",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-table",
-        "label": "Application métier ou logiciel du marché : comment décider",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#7",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple : le suivi d'interventions dans une entreprise de maintenance",
-        "background": "paper"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que nous livrons, et ce qui vous reste",
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Ne faites pas développer d'application si",
+        "type": "case-card-grid",
+        "label": "Deux livraisons sur mesure déjà publiées",
+        "background": "ink"
+      },
+      {
+        "type": "process-steps",
+        "label": "De l'audit à la première version : comment se passe un projet",
         "background": "paper"
       },
       {
-        "type": "eeat-panel",
-        "label": "#11",
-        "variant": "media"
+        "type": "pricing-cards",
+        "label": "Combien coûte une application métier sur mesure",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
+        "type": "testimonial-block",
+        "label": "Une boutique que son fondateur gère lui-même",
+        "background": "paper-3"
       },
       {
         "type": "faq-accordion",
@@ -1100,24 +1040,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "tech-when-dual",
-        "label": "Quand Make est le bon choix, et quand il ne l'est pas",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple type : l'ouverture d'un dossier après la signature d'un devis",
-        "background": "paper-3"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Développement Make : ce qui est livré",
+        "label": "Développement Make : ce que nous livrons",
         "background": "paper"
+      },
+      {
+        "type": "case-card-grid",
+        "label": "Le cas publié le plus proche : un abonnement qui tourne sans intervention",
+        "background": "ink"
       },
       {
         "type": "editorial-timeline",
@@ -1125,29 +1055,19 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Make n'est pas le bon choix si",
-        "background": "paper"
-      },
-      {
         "type": "pricing-cards",
         "label": "Prix d'une prestation Make",
         "background": "paper-2"
       },
       {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#11",
+        "type": "logo-marquee",
+        "label": "Plus de 3 000 applications annoncées par Make, dont ces outils que vos scénarios peuvent relier",
         "background": "paper"
       },
       {
-        "type": "cta-final",
-        "label": "Classez vos tâches avant de choisir le premier cas",
-        "background": "ink"
+        "type": "faq-accordion",
+        "label": "Agence Make : vos questions",
+        "background": "paper"
       },
       {
         "type": "related-cards-band",
@@ -1155,12 +1075,7 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "faq-accordion",
-        "label": "Questions fréquentes",
-        "background": "paper"
-      },
-      {
-        "type": "footer-cta-band",
+        "type": "cta-final",
         "label": "Commencez par la tâche qui vous coûte le plus d'heures.",
         "background": "ink"
       }
@@ -1285,25 +1200,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#3",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple type : les factures fournisseurs reçues par email",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-table-block",
-        "label": "Cinq workflows n8n qu'une PME demande souvent",
-        "variant": "editorial",
-        "background": "paper-2"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que nous livrons, et qui reste à votre nom",
         "background": "paper-3"
+      },
+      {
+        "type": "case-split",
+        "label": "Ce que l'Insee observe sur l'IA dans les entreprises françaises",
+        "background": "paper-2"
       },
       {
         "type": "process-steps",
@@ -1311,30 +1215,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "n8n n'est pas le bon choix si",
-        "background": "paper"
-      },
-      {
         "type": "pricing-cards",
         "label": "Prix d'une prestation n8n",
         "background": "paper"
       },
       {
-        "type": "editorial-table-block",
-        "label": "Cinq questions à poser à une agence n8n avant de signer",
-        "variant": "editorial",
-        "background": "paper"
-      },
-      {
-        "type": "eeat-panel",
-        "label": "#11",
-        "variant": "media"
-      },
-      {
-        "type": "cta-final",
-        "label": "Classez vos tâches avant de choisir le premier cas",
-        "background": "paper"
+        "type": "testimonial-block",
+        "label": "Un client dont l'abonnement fonctionne",
+        "background": "paper-3"
       },
       {
         "type": "faq-accordion",
@@ -1342,7 +1230,12 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "footer-cta-band",
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "cta-final",
         "label": "Un premier workflow n8n testé en quelques semaines, sur votre serveur.",
         "background": "ink"
       }
@@ -3271,33 +3164,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#3",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple : la page service d'une PME de maintenance",
-        "background": "paper"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que nous livrons, et ce qui vous reste",
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Ce n'est pas le bon investissement si",
-        "background": "paper"
-      },
-      {
         "type": "case-card-grid",
-        "label": "Trois projets de ce volet",
+        "label": "Le cas publié le plus proche : un artisan passé de la page 6 à la page 1 de Google en référencement local",
         "background": "ink"
       },
       {
-        "type": "editorial-prose",
-        "label": "#8",
+        "type": "editorial-timeline",
+        "label": "Notre méthode : de l'audit au suivi des demandes",
         "background": "paper-2"
       },
       {
@@ -3306,9 +3184,9 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
+        "type": "testimonial-block",
+        "label": "Un artisan que l'on trouve enfin sur Google",
+        "background": "paper-3"
       },
       {
         "type": "faq-accordion",
@@ -3316,7 +3194,12 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "footer-cta-band",
+        "type": "related-cards-band",
+        "label": "Les prestations de ce volet",
+        "background": "paper-2"
+      },
+      {
+        "type": "cta-final",
         "label": "Vos pages répondent-elles aux questions de vos clients ?",
         "background": "ink"
       }
@@ -5060,6 +4943,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "cas-clients",
     "collection": "cases",
     "file": "cases/isabelle-diaz-naturopathe.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/cas-clients/izakaya-marrakech",
+    "title": "Izakaya Marrakech : site de restaurant en trois langues",
+    "group": "cas-clients",
+    "collection": "cases",
+    "file": "cases/izakaya-marrakech.json",
     "editable": false,
     "sections": []
   },
@@ -7637,13 +7529,38 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#12",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#13",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#14",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
+        "background": "paper"
+      },
+      {
+        "type": "comparison-duo",
+        "label": "Exemple : le SAV d'un distributeur B2B",
+        "background": "paper"
+      },
+      {
         "type": "process-steps",
         "label": "Comment mettre en place un agent IA de service client, étape par étape ?",
         "background": "paper-3"
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#18",
         "background": "paper"
       },
       {
@@ -7933,6 +7850,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#14",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
         "background": "paper-2"
       },
       {
@@ -10060,13 +9982,34 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#15",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#16",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Formation Waimia, ressources gratuites ou session inter-entreprises : comment choisir",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#18",
+        "background": "paper"
+      },
+      {
         "type": "resource-card-grid",
         "label": "Un guide pour chaque porte que vous voudrez ouvrir",
         "background": "paper"
       },
       {
         "type": "lead-capture-band",
-        "label": "#16",
+        "label": "#20",
         "background": "paper-2"
       },
       {
@@ -11971,13 +11914,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#12",
+        "background": "paper-3"
+      },
+      {
         "type": "tech-when-dual",
         "label": "Installer n8n soi-même ou prendre n8n Cloud",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#14",
         "background": "paper"
       },
       {
@@ -12627,6 +12575,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#14",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
         "background": "paper"
       },
       {
@@ -12928,6 +12881,77 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "footer-cta-band",
         "label": "Des consignes écrites sur vos tâches, testées sur vos dossiers.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/ressources/guides/publicite-chatgpt",
+    "title": "Publicité dans ChatGPT en France : fonctionnement, prix et test pour une PME",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/publicite-chatgpt.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Publicité dans ChatGPT : fonctionnement, prix et test pour une PME",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les comptes ChatGPT qui voient une annonce",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Tester ChatGPT Ads sans se brûler, en cinq étapes",
+        "background": "paper-3"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur la publicité dans ChatGPT",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Être cité d'abord, payer ensuite : on regarde ce qui vaut le test.",
         "background": "ink"
       }
     ]
@@ -13737,13 +13761,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper-2"
+      },
+      {
         "type": "decision-list",
         "label": "Les pièges à connaître avant d'activer",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
-        "label": "#12",
+        "label": "#13",
         "background": "paper-2"
       },
       {
@@ -15372,24 +15401,24 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "process-steps",
-        "label": "Comment on démarre",
+        "type": "editorial-prose",
+        "label": "#3",
         "background": "paper-2"
       },
       {
-        "type": "cta-final",
-        "label": "Où en est votre entreprise avec l'IA ?",
-        "background": "ink"
+        "type": "process-steps",
+        "label": "Comment on démarre",
+        "background": "paper"
       },
       {
         "type": "related-cards-band",
         "label": "Pour aller plus loin",
-        "background": "paper"
+        "background": "paper-2"
       },
       {
         "type": "faq-accordion",
         "label": "Questions fréquentes",
-        "background": "paper-2"
+        "background": "paper"
       },
       {
         "type": "footer-cta-band",
@@ -16003,6 +16032,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/cas-clients/desangles-peinture",
       "/cas-clients/inbound-value",
       "/cas-clients/isabelle-diaz-naturopathe",
+      "/cas-clients/izakaya-marrakech",
       "/cas-clients/les-carnets-de-montpellier",
       "/cas-clients/prototypes-internes",
       "/cas-clients/sprinkable-airess",
@@ -16114,6 +16144,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",

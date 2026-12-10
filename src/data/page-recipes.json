@@ -182,8 +182,7 @@
         "maxConsecutiveText": 2,
         "distinctOpening": 5
       },
-      "pages": [],
-      "targets": [
+      "pages": [
         "src/content/services/automatisations/automatisation-n8n.json",
         "src/content/services/automatisation-make.json",
         "src/content/services/applications-internes.json",
@@ -191,6 +190,7 @@
         "src/content/services/agents-ia/agent-support-client.json",
         "src/content/formations/claude.json"
       ],
+      "targets": [],
       "targetsNote": "Pages de la tâche S16, refondues une par semaine. Chaque PR S16 déplace sa page de `targets` vers `pages`, où le contrôle devient bloquant.",
       "checksNote": "heroVisualKeys, textTypes, maxConsecutiveText et distinctOpening viennent de la tâche O2 (R2, chap. 20) : refus d'une page commerciale sans visuel dans le hero, de trois sections texte consécutives, et de deux pages G1 aux 5 mêmes sections d'ouverture."
     },
