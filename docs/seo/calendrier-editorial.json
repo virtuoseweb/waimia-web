@@ -4454,15 +4454,24 @@
       "requeteCible": "ia entretien annuel",
       "intention": "Savoir si l'on peut se servir d'un outil d'IA pour préparer ou exploiter les entretiens annuels, et à quelles conditions.",
       "urlCible": "/blog/ia-entretiens-annuels-cse-rgpd",
-      "angle": "Le TJ de Nanterre (29 janvier 2026) a imposé la consultation du CSE central parce que les données d'un logiciel d'IA servaient aux entretiens annuels. Croiser avec L2312-38 (contrôle de l'activité), le RGPD et l'AI Act (évaluation des salariés à haut risque). Aucune offre nouvelle.",
+      "angle": "Recherche du 10 décembre 2026 : ADP (30 novembre 2026) couvre déjà le droit (L1222-3, Cass. 15 octobre 2025, L2312-38, Nanterre, AIPD, annexe III, report au 2 décembre 2027) ; claudin.tech et tensoria.fr classent les usages RH de Claude sans détailler la campagne d'entretiens. Apport : huit usages de la campagne classés de libre à interdit avec la condition à tenir, ce que le salarié pourra lire (droit d'accès, CNIL), une consigne à copier pour les managers, une note d'information L1222-3 à adapter, la procédure du lundi et le cas sous 50 salariés. Aucune offre nouvelle.",
       "sourcesALire": [
-        "https://cms.law/fr/fra/legal-updates/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie (lu le 23 novembre 2026)",
-        "Code du travail, article L2312-38 (lu le 23 novembre 2026)"
+        "https://www.fr.adp.com/rhinfo/articles/2026/11/l-ia-evalue-vos-salariers-etes-vous-en-regle.aspx (lu le 10 décembre 2026)",
+        "https://cms.law/fr/fra/legal-updates/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie (lu le 10 décembre 2026)",
+        "https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs (lu le 10 décembre 2026)",
+        "https://www.editions-tissot.fr/guide/chatgpt-document-rh (lu le 10 décembre 2026)",
+        "https://www.welcometothejungle.com/fr/articles/marre-entretiens-annuels-chatgpt (lu le 10 décembre 2026)",
+        "https://www.legisocial.fr/actualites-sociales/8090-ia-entreprise-attention-terrain-juridique-sensible.html (lu le 10 décembre 2026)",
+        "https://factorial.fr/blog/reinventer-entretien-annuel-ia/ (lu le 10 décembre 2026)",
+        "https://www.cegid.com/fr/blog/evaluation-competences-agents-publics-entretien-annuel-ia/ (lu le 10 décembre 2026)",
+        "https://www.claudin.tech/blog/claude-rh-plugin-human-resources (concurrent, lu le 10 décembre 2026)",
+        "https://formation-claude-ia.fr/blog/ia-pour-les-rh/ (tensoria.fr, extrait lu le 10 décembre 2026)",
+        "Légifrance L1222-3, L2312-38, L2312-8, Cass. soc. 15 octobre 2025 n° 22-20.716 ; CNIL (liste AIPD, anonymisation) ; AI Act Service Desk (art. 5, 26, 113, annexe III) ; Commission européenne (AI Omnibus) : lus le 10 décembre 2026"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/ia-entretiens-annuels-cse-rgpd, requête « ia entretien annuel » : 0 impression au 10 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "resultat": null,
       "origine": "Recherche du 23 novembre 2026 pour idee-expertise-cse-projet-ia : décision de Nanterre du 29 janvier 2026 sur l'usage RH des données d'un outil d'IA, sujet absent de src/content."
     },
@@ -5010,6 +5019,44 @@
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 9 décembre 2026 pour /blog/transcription-reunions-ia-salaries : la FAQ de leto.legal (réunion avec un client) et la relecture sceptique posent le cas du robot d'un tiers ; aucune page lue n'y répond ; Claude Meetings quitte un appel si un robot extérieur arrive (src/content/blog/claude-meetings-pme.json)."
+    },
+    {
+      "type": "article",
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "resultat": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "id": "idee-claude-connecteur-microsoft-365-ecriture",
+      "titreProvisoire": "Connecteur Microsoft 365 de Claude : régler les outils d'écriture (mails, Teams, fichiers) avant qu'ils s'ouvrent",
+      "requeteCible": "claude connecteur microsoft 365",
+      "intention": "Savoir ce que Claude peut faire dans Outlook, Teams et SharePoint et comment le limiter.",
+      "urlCible": "/blog/claude-connecteur-microsoft-365",
+      "angle": "Hypothèse à vérifier par la SERP : depuis le 9 décembre 2026, les outils d'écriture bloqués par défaut passent en « Always ask » pour les organisations qui ont ajouté le connecteur avant le 9 novembre ; procédure de réglage outil par outil, restriction Entra, étiquettes Purview. Aucune offre nouvelle.",
+      "sourcesALire": [
+        "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector (lu le 10 décembre 2026)",
+        "https://claude.com/changelog (entrée du 9 décembre 2026, lue le 10 décembre 2026)"
+      ],
+      "origine": "Veille du 10 décembre 2026 : changelog de Claude du 9 décembre (outils d'écriture Microsoft 365 activés par défaut) ; aucune page publiée ne détaille ce réglage (grep de src/content)."
+    },
+    {
+      "type": "article",
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "resultat": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "id": "idee-ia-entretien-professionnel",
+      "titreProvisoire": "IA et entretien professionnel : ce qui change par rapport à l'entretien annuel",
+      "requeteCible": "ia entretien professionnel",
+      "intention": "Savoir si l'IA peut servir à préparer l'entretien professionnel obligatoire et l'état des lieux à six ans.",
+      "urlCible": "/blog/ia-entretien-professionnel",
+      "angle": "Hypothèse à vérifier par la SERP : la CNIL distingue entretien d'évaluation et entretien professionnel ; l'entretien professionnel est obligatoire et porte sur la formation et les perspectives. Usages possibles (préparation, synthèse des besoins de formation) et limites. Source primaire à lire : Code du travail, article L6315-1. Aucune offre nouvelle.",
+      "sourcesALire": [
+        "https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs (lu le 10 décembre 2026)",
+        "Code du travail, article L6315-1 (à lire)"
+      ],
+      "origine": "Recherche du 10 décembre 2026 pour idee-ia-entretiens-annuels-cse-rgpd : la CNIL met en garde contre la confusion entre les deux entretiens ; prefectures-regions.gouv.fr publie des consignes d'IA pour préparer l'entretien professionnel (titre relevé dans la SERP)."
     }
   ]
 }

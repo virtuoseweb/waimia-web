@@ -14675,6 +14675,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/ia-entretiens-annuels-cse-rgpd",
+    "title": "IA et entretien annuel : ce que le manager peut faire, ce que l'employeur doit faire avant",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/ia-entretiens-annuels-cse-rgpd.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/ia-equipe-commerciale",
     "title": "IA pour la prospection commerciale : préparer les rendez-vous, écrire dans les règles, tenir le CRM",
     "group": "blog",
@@ -16221,6 +16230,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/ia-cabinet-conseil",
       "/blog/ia-e-commercant",
       "/blog/ia-editeur-saas",
+      "/blog/ia-entretiens-annuels-cse-rgpd",
       "/blog/ia-equipe-commerciale",
       "/blog/ia-esn",
       "/blog/ia-organisme-de-formation",
