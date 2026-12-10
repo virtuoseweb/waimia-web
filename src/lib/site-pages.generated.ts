@@ -5064,6 +5064,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/cas-clients/izakaya-marrakech",
+    "title": "Izakaya Marrakech : site de restaurant en trois langues",
+    "group": "cas-clients",
+    "collection": "cases",
+    "file": "cases/izakaya-marrakech.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/cas-clients/les-carnets-de-montpellier",
     "title": "Les Carnets de Montpellier : 35+ abonnés payants en 3 mois",
     "group": "cas-clients",
@@ -16003,6 +16012,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/cas-clients/desangles-peinture",
       "/cas-clients/inbound-value",
       "/cas-clients/isabelle-diaz-naturopathe",
+      "/cas-clients/izakaya-marrakech",
       "/cas-clients/les-carnets-de-montpellier",
       "/cas-clients/prototypes-internes",
       "/cas-clients/sprinkable-airess",
