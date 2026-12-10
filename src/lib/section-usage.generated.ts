@@ -313,7 +313,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "cta-final": {
-    "count": 70,
+    "count": 69,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -321,7 +321,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/cas-usages/rh",
       "/cas-usages/standardiser-processus",
       "/cas-usages/support-sav",
-      "/implantations/bordeaux",
       "/implantations/dijon",
       "/implantations/lille",
       "/implantations/lyon",
@@ -853,7 +852,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 531,
+    "count": 532,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
