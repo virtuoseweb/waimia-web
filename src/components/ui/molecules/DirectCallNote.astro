@@ -1,0 +1,100 @@
+---
+/**
+ * Molecule · DirectCallNote · « qui vous parlera » au-dessus d'un bouton de prise de contact (S95).
+ *
+ * Photo ronde de Simon sur un disque paper-2 (le WebP est détouré, fond transparent), prénom,
+ * puis la phrase « Appel direct avec Simon, sans commercial ». Posée au-dessus des boutons
+ * d'audit (BookSession) et du bouton d'envoi du formulaire de /contact, et réutilisée par le
+ * champ `founder` des héros catalogués (hero-masthead-card, hero-split-media).
+ *
+ * Couleurs contextuelles, sans prop de ton : le prénom hérite de `color`, la phrase lit
+ * `var(--muted)`, que `.on-dark` et `[data-bg='ink']` remappent déjà sur fond ink.
+ * `display: inline-flex` : le parent décide de l'alignement (centré dans BookSession).
+ * `alt=""` par défaut : le prénom est écrit juste à côté, la photo n'apporte rien de plus.
+ */
+import { langFromPath } from '../../../lib/i18n';
+
+interface Props {
+  /** Chemin public de la photo (détourée, carrée). */
+  photo?: string;
+  /** Texte alternatif ; vide par défaut car le nom est écrit à côté. */
+  alt?: string;
+  /** Prénom ou nom affiché en premier. */
+  name?: string;
+  /** Phrase déjà localisée ; par défaut « Appel direct avec Simon, sans commercial ». */
+  line?: string;
+  /** md = 48 px (bandes CTA, formulaires), lg = 56 px (héros). */
+  size?: 'md' | 'lg';
+  loading?: 'lazy' | 'eager';
+}
+
+const lang = langFromPath(Astro.url.pathname);
+const {
+  photo = '/images/simon/simon-beros-avatar.webp',
+  alt = '',
+  name = 'Simon',
+  line = lang === 'fr'
+    ? 'Appel direct avec Simon, sans commercial'
+    : 'A direct call with Simon, no salesperson',
+  size = 'md',
+  loading = 'lazy',
+} = Astro.props as Props;
+const px = size === 'lg' ? 56 : 48;
+---
+<div class:list={['dcn', size === 'lg' && 'dcn--lg']}>
+  <span class="dcn__disc">
+    <img class="dcn__photo" src={photo} alt={alt} width={px} height={px} loading={loading} decoding="async" />
+  </span>
+  <p class="dcn__text">
+    <span class="dcn__name">{name}</span>
+    <span class="dcn__line">{line}</span>
+  </p>
+</div>
+
+<style>
+  .dcn {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3);
+    max-width: 100%;
+    text-align: left;
+  }
+  /* Disque paper-2 derrière le détourage ; filet contextuel pour le détacher du fond paper. */
+  .dcn__disc {
+    flex: none;
+    width: calc(var(--space-5) * 2);
+    height: calc(var(--space-5) * 2);
+    border-radius: var(--radius-full);
+    background: var(--paper-2);
+    box-shadow: 0 0 0 1px var(--hairline);
+    overflow: hidden;
+  }
+  .dcn--lg .dcn__disc {
+    width: calc(var(--space-6) + var(--space-5));
+    height: calc(var(--space-6) + var(--space-5));
+  }
+  .dcn__photo {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .dcn__text {
+    margin: 0;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    font-family: var(--font-sans);
+    font-size: var(--text-small);
+    line-height: var(--leading-lede);
+  }
+  .dcn__name {
+    color: inherit;
+    font-weight: var(--fw-semibold);
+  }
+  .dcn__line {
+    color: var(--muted);
+    font-weight: var(--fw-regular);
+  }
+</style>
