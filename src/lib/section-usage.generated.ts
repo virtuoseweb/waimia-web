@@ -122,7 +122,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "case-card-grid": {
-    "count": 47,
+    "count": 48,
     "pages": [
       "/audit-ia-pme",
       "/lp/hub",
@@ -160,6 +160,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/systeme-commercial",
       "/services/systemes-operationnels-ia",
       "/services/wordpress",
+      "src/content/formations/claude.json",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -212,7 +213,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-duo": {
-    "count": 63,
+    "count": 62,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -226,6 +227,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/lp/visibilite-google-ia",
       "/ressources/comparatifs/site-web-intelligent-vs-wordpress",
       "/ressources/guides/agent-ia-definition",
+      "/ressources/guides/agent-sav-architecture",
       "/ressources/guides/claude-code-entreprise",
       "/ressources/guides/claude-fonctionnalites-pme",
       "/ressources/guides/claude-ia",
@@ -236,7 +238,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/n8n-prix",
       "/ressources/guides/refonte-site-internet",
       "/services/agent-qualification-leads",
-      "/services/agent-support-client",
       "/services/agent-traitement-documents",
       "/services/agents-ia",
       "/services/agents-ia-open-source",
@@ -262,7 +263,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/shopify",
       "/services/site-web-ia",
@@ -280,7 +280,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-table": {
-    "count": 9,
+    "count": 8,
     "pages": [
       "/lp/logiciel-metier",
       "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
@@ -289,7 +289,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/claude-vs-chatgpt-pme",
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/site-web-intelligent-vs-wordpress",
-      "/services/agent-support-client",
       "/services/branding"
     ]
   },
@@ -312,7 +311,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "cta-final": {
-    "count": 69,
+    "count": 71,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -366,6 +365,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/integration-openclaw",
       "/services/prospection-automatisee",
       "/services/prospection-linkedin",
+      "/services/seo-geo-contenu",
       "/services/sequences-de-suivi",
       "/services/social-selling-ia",
       "/services/systeme-acquisition",
@@ -377,6 +377,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
       "src/content/formations/claude-code.json",
+      "src/content/formations/claude.json",
       "src/content/formations/ia-entreprise.json",
       "src/content/formations/ia-hotellerie-restauration.json",
       "src/content/formations/make.json",
@@ -386,15 +387,14 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "cta-form-inline": {
-    "count": 7,
+    "count": 6,
     "pages": [
       "/ressources/comparatifs/claude-platform-vs-openai-platform",
       "/ressources/comparatifs/claude-vs-chatgpt-pme",
       "/ressources/guides/choisir-agence-ia-pme",
       "/ressources/guides/combien-coute-un-agent-ia-pme",
       "/services/consultant-ia-claude",
-      "/services/integration-claude",
-      "src/content/formations/claude.json"
+      "/services/integration-claude"
     ]
   },
   "cta-inline": {
@@ -420,7 +420,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "decision-list": {
-    "count": 100,
+    "count": 95,
     "pages": [
       "/demonstrations/avant-apres",
       "/demonstrations/site-web-intelligent",
@@ -468,7 +468,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/second-cerveau-entreprise",
       "/ressources/guides/tutoriel-make-tri-emails-claude",
       "/services/agent-qualification-leads",
-      "/services/agent-support-client",
       "/services/agent-traitement-documents",
       "/services/agent-vocal-ia",
       "/services/agents-ia",
@@ -500,7 +499,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
       "/services/site-web-ia",
@@ -510,7 +508,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
       "src/content/formations/claude-code.json",
-      "src/content/formations/claude.json",
       "src/content/formations/ia-entreprise.json",
       "src/content/formations/ia-hotellerie-restauration.json",
       "src/content/formations/make.json",
@@ -518,11 +515,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "definition-extract": {
-    "count": 52,
+    "count": 51,
     "pages": [
       "/ressources/comparatifs/geo-vs-seo",
       "/services/agent-qualification-leads",
-      "/services/agent-support-client",
       "/services/agent-traitement-documents",
       "/services/agents-ia",
       "/services/agents-ia-open-source",
@@ -575,7 +571,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "deliverables-grid": {
-    "count": 61,
+    "count": 62,
     "pages": [
       "/audit-site-web-intelligent",
       "/conformite-ia",
@@ -633,6 +629,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
+      "src/content/formations/claude.json",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -800,7 +797,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-callout": {
-    "count": 33,
+    "count": 31,
     "pages": [
       "/conformite-ia",
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
@@ -826,7 +823,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/formations/agents-ia.json",
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
-      "src/content/formations/claude.json",
       "src/content/formations/ia-entreprise.json",
       "src/content/formations/ia-hotellerie-restauration.json",
       "src/content/formations/make.json",
@@ -948,7 +944,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/taches-a-automatiser-pme",
       "/ressources/guides/tutoriel-make-tri-emails-claude",
       "/services/agent-qualification-leads",
-      "/services/agent-support-client",
       "/services/agent-traitement-documents",
       "/services/agent-vocal-ia",
       "/services/agents-ia",
@@ -986,7 +981,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
       "/services/shopify",
@@ -1016,7 +1010,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 182,
+    "count": 180,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -1111,7 +1105,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
       "src/content/formations/claude-code.json",
-      "src/content/formations/claude.json",
       "src/content/formations/ia-entreprise.json",
       "src/content/formations/ia-hotellerie-restauration.json",
       "src/content/formations/make.json",
@@ -1124,8 +1117,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/conformite-ia",
       "/ressources/guides/claude-cowork",
       "/ressources/guides/hermes-agent",
+      "/services/agent-support-client",
       "/services/automatisation-make",
       "/services/base-de-connaissance-ia",
+      "/services/seo-geo-contenu",
       "src/content/formations/agents-ia.json",
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
@@ -1138,11 +1133,10 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "eeat-panel": {
-    "count": 55,
+    "count": 53,
     "pages": [
       "/audit-ia-pme",
       "/services/agent-qualification-leads",
-      "/services/agent-support-client",
       "/services/agent-traitement-documents",
       "/services/agent-vocal-ia",
       "/services/agents-ia",
@@ -1177,7 +1171,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
       "/services/shopify",
@@ -1425,7 +1418,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "feature-zigzag": {
-    "count": 25,
+    "count": 24,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/reduire-reporting",
@@ -1449,13 +1442,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/integration-claude",
       "/services/systemes-operationnels-ia",
       "src/content/demonstrations/integration-claude.json",
-      "src/content/formations/claude.json",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/sequences-de-suivi/relance-devis.json"
     ]
   },
   "footer-cta-band": {
-    "count": 185,
+    "count": 182,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1574,7 +1566,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/taches-a-automatiser-pme",
       "/ressources/guides/tutoriel-make-tri-emails-claude",
       "/services/agent-qualification-leads",
-      "/services/agent-support-client",
       "/services/agent-traitement-documents",
       "/services/agent-vocal-ia",
       "/services/agents-ia",
@@ -1613,7 +1604,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/redaction-seo-contenu",
       "/services/referencement-ia",
       "/services/refonte-de-marque",
-      "/services/seo-geo-contenu",
       "/services/seo-local",
       "/services/sequences-de-suivi",
       "/services/shopify",
@@ -1631,7 +1621,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
       "src/content/formations/claude-code.json",
-      "src/content/formations/claude.json",
       "src/content/formations/ia-entreprise.json",
       "src/content/formations/ia-hotellerie-restauration.json",
       "src/content/formations/index.json",
@@ -2055,8 +2044,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "logo-marquee": {
-    "count": 1,
+    "count": 2,
     "pages": [
+      "/services/agent-support-client",
       "/services/automatisation-make"
     ]
   },
@@ -2216,7 +2206,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "pricing-cards": {
-    "count": 67,
+    "count": 68,
     "pages": [
       "/lp/implementation-ia",
       "/lp/logiciel-metier",
@@ -2278,6 +2268,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
+      "src/content/formations/claude.json",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -2392,7 +2383,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "proof-bar": {
-    "count": 66,
+    "count": 67,
     "pages": [
       "/lp/hub",
       "/lp/site-web-intelligent",
@@ -2454,6 +2445,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/template-service-ref",
       "/services/webflow",
       "/services/wordpress",
+      "src/content/formations/claude.json",
       "src/content/services/crm-scoring-routing/integration-crm.json",
       "src/content/services/landing-pages-tunnels/landing-page-google-ads.json",
       "src/content/services/maintenance-growth.json",
@@ -2604,13 +2596,13 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/integration-hermes-agent",
       "/services/integration-openclaw",
       "/services/licences-claude-team-enterprise",
+      "/services/seo-geo-contenu",
       "/services/systemes-operationnels-ia",
       "src/content/demonstrations/integration-claude.json",
       "src/content/formations/agents-ia.json",
       "src/content/formations/automatisation.json",
       "src/content/formations/chatgpt.json",
       "src/content/formations/claude-code.json",
-      "src/content/formations/claude.json",
       "src/content/formations/ia-entreprise.json",
       "src/content/formations/ia-hotellerie-restauration.json",
       "src/content/formations/make.json",
@@ -2806,10 +2798,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "testimonial-block": {
-    "count": 2,
+    "count": 4,
     "pages": [
       "/services/applications-internes",
-      "/services/automatisation-n8n"
+      "/services/automatisation-n8n",
+      "/services/seo-geo-contenu",
+      "src/content/formations/claude.json"
     ]
   },
   "use-case-index": {

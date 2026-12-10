@@ -350,64 +350,19 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "definition-extract",
-        "label": "Définition",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-table",
-        "label": "Chatbot à règles ou agent conversationnel IA : lequel pour votre service client",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#6",
-        "background": "paper-2"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#7",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#8",
-        "background": "paper-2"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#9",
-        "background": "paper"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple : le SAV d'un distributeur B2B",
-        "background": "paper"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que l'agent fait, et ce qui vous reste à la fin",
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Je déconseille un chatbot de support si",
-        "background": "paper"
-      },
-      {
         "type": "case-card-grid",
-        "label": "Un cas en cours, et le projet interne qui pose les garde-fous",
+        "label": "Un cas en cours, sans chiffre publié, et le projet interne qui pose les garde-fous",
         "background": "ink"
       },
       {
-        "type": "cost-already-paid",
-        "label": "Ce que vous coûtent les mêmes questions, année après année",
-        "background": "paper-2"
+        "type": "editorial-timeline",
+        "label": "Comment se déroule la mise en place",
+        "background": "paper-3"
       },
       {
         "type": "pricing-cards",
@@ -415,13 +370,13 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "eeat-panel",
-        "label": "#16",
-        "variant": "media"
+        "type": "cost-already-paid",
+        "label": "Ce que vous coûtent les mêmes questions, année après année",
+        "background": "paper-2"
       },
       {
-        "type": "cta-final",
-        "label": "Où en est votre entreprise avec l'IA ?",
+        "type": "logo-marquee",
+        "label": "Outils nommés : le modèle (Claude ou OpenAI), Gmail dans le cas Brow.X, HubSpot comme alternative. Ce ne sont pas des références clients.",
         "background": "paper"
       },
       {
@@ -430,7 +385,7 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "footer-cta-band",
+        "type": "cta-final",
         "label": "Combien de demandes identiques recevez-vous chaque semaine ?",
         "background": "ink"
       }
@@ -3209,33 +3164,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#3",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple : la page service d'une PME de maintenance",
-        "background": "paper"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que nous livrons, et ce qui vous reste",
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Ce n'est pas le bon investissement si",
-        "background": "paper"
-      },
-      {
         "type": "case-card-grid",
-        "label": "Trois projets de ce volet",
+        "label": "Le cas publié le plus proche : un artisan passé de la page 6 à la page 1 de Google en référencement local",
         "background": "ink"
       },
       {
-        "type": "editorial-prose",
-        "label": "#8",
+        "type": "editorial-timeline",
+        "label": "Notre méthode : de l'audit au suivi des demandes",
         "background": "paper-2"
       },
       {
@@ -3244,9 +3184,9 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
+        "type": "testimonial-block",
+        "label": "Un artisan que l'on trouve enfin sur Google",
+        "background": "paper-3"
       },
       {
         "type": "faq-accordion",
@@ -3254,7 +3194,12 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "footer-cta-band",
+        "type": "related-cards-band",
+        "label": "Les prestations de ce volet",
+        "background": "paper-2"
+      },
+      {
+        "type": "cta-final",
         "label": "Vos pages répondent-elles aux questions de vos clients ?",
         "background": "ink"
       }
@@ -7584,13 +7529,38 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#12",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#13",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#14",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
+        "background": "paper"
+      },
+      {
+        "type": "comparison-duo",
+        "label": "Exemple : le SAV d'un distributeur B2B",
+        "background": "paper"
+      },
+      {
         "type": "process-steps",
         "label": "Comment mettre en place un agent IA de service client, étape par étape ?",
         "background": "paper-3"
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#18",
         "background": "paper"
       },
       {
@@ -7880,6 +7850,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#14",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
         "background": "paper-2"
       },
       {
@@ -10007,13 +9982,34 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#15",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#16",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Formation Waimia, ressources gratuites ou session inter-entreprises : comment choisir",
+        "variant": "editorial",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#18",
+        "background": "paper"
+      },
+      {
         "type": "resource-card-grid",
         "label": "Un guide pour chaque porte que vous voudrez ouvrir",
         "background": "paper"
       },
       {
         "type": "lead-capture-band",
-        "label": "#16",
+        "label": "#20",
         "background": "paper-2"
       },
       {
