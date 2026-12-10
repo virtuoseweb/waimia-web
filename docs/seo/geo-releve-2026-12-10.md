@@ -1,4 +1,4 @@
-# Relevé GEO du 10/12/2026 : aperçus IA de Google, ChatGPT, Perplexity
+# Relevé GEO du 10/12/2026 : aperçus IA de Google, Gemini, Claude, ChatGPT
 
 Premier relevé des citations IA. Le panel est celui de `docs/seo/geo-tracking.csv` (P01 à P20).
 Instrument : Chrome de Simon, piloté par Claude, le 10/12/2026 vers 22 h. Le relevé mensuel de la routine (`ROUTINE.md`, section 4) reste distinct et n'est pas remplacé.
@@ -8,8 +8,10 @@ Instrument : Chrome de Simon, piloté par Claude, le 10/12/2026 vers 22 h. Le re
 | Moteur | Requêtes lues | Waimia cité | Limite |
 | --- | ---: | ---: | --- |
 | Aperçus IA de Google | 20 sur 20 (aperçu présent sur les 20) | 2 : P04 et P17 | Google connecté au compte de Simon : légère personnalisation possible |
-| ChatGPT (recherche) | 5 sur 20 (P01 à P05) | 0 dans une liste recommandée ; 1 mention en marge (P01) | Compte de Simon avec mémoire : biais fort, voir § 3 |
-| Perplexity | 0 | Abstention | Connexion exigée avant toute réponse |
+| Gemini | 20 sur 20 | 0 | Compte de Simon, sans personnalisation visible dans les réponses |
+| Claude (recherche web) | 20 sur 20 | 0 | Session incognito (ni historique ni mémoire), mais le profil de Simon s'applique : plusieurs réponses lui sont adressées |
+| ChatGPT (recherche) | 6 (P01 à P05, P09) | 0 dans une liste recommandée ; 1 mention en marge (P01) | Mémoire du compte : chaque réponse est réorientée vers Waimia, relevé arrêté après P09 |
+| Perplexity | 0 | Abstention | Connexion exigée ; abandonné à la demande de Simon |
 
 ## 2. Aperçus IA de Google, requête par requête
 
@@ -42,22 +44,26 @@ L'URL waimia.com citée en P04 et P17 n'a pas été relevée. À noter au procha
 
 Domaines les plus cités sur les 19 aperçus thématiques (P01 à P19) : youtube.com (9), koino.fr (7), nocodefactory.fr, synapse-ia.fr, tensoria.fr et linkedin (3 chacun), waimia.com (2).
 
-## 3. ChatGPT : ce que le relevé vaut
+## 3. Assistants conversationnels
 
-ChatGPT a répondu en chat éphémère, recherche web activée. Ce chat lit toutefois la mémoire du compte de Simon. Dès P02, il reformule la question en analyse de concurrence « pour Waimia ». Les cinq relevés sont notés dans `geo-tracking.csv` avec cette réserve.
+**Gemini (20 requêtes).** Aucune citation. Sur les requêtes d'agence, Gemini nomme Nocode Factory, Koïno, Synapse IA, Galadrim, Lonestone et Antartica AI (P01), Hyperstack, Tandem, DevFlows et l'agence EOCHE (P03), GENIAL, IA4OPS, Mink et JUNR à Bordeaux (P05). Sur « Waimia avis » (P20), il n'a aucun avis vérifié et traite Waimia comme un site marchand inconnu.
 
-Waimia n'entre dans aucune des cinq listes recommandées, alors même que le modèle connaît l'agence. La seule mention utile vient d'une source tierce, en P01 : ChatGPT a trouvé Waimia dans la sélection d'agences IA pour PME publiée par Move On en novembre 2026.
+**Claude (20 requêtes).** Aucune citation. Les sources reprises sont surtout ethanolle.com, lafabriquedunet.fr, tensoria.fr, hackceleration.com et the-intelligence-academy.com. Sur « Waimia avis », la recherche web de Claude ne trouve rien : seulement des toponymes néo-zélandais.
 
-Mesure neutre à faire : ChatGPT sans compte, dans un navigateur sans session (navigateur intégré de l'application, par exemple). Elle n'a pas été faite ici.
+**ChatGPT.** Le chat éphémère lit la mémoire du compte de Simon. Dès P02, il reformule la question en analyse de concurrence « pour Waimia » ; en P09, la réponse s'intitule « opportunité commerciale pour Waimia ». Le relevé est arrêté là. Même en connaissant l'agence, ChatGPT ne la place dans aucune des listes recommandées. La seule mention utile vient d'une source tierce, en P01 : la sélection d'agences IA pour PME publiée par Move On en novembre 2026.
+
+Mesure neutre encore à faire pour ChatGPT : sans compte, dans un navigateur sans session.
+
+Les 20 discussions Gemini restent dans l'historique du compte Google de Simon ; celles de Claude et de ChatGPT, ouvertes en mode incognito ou éphémère, n'y sont pas.
 
 ## 4. Lecture et actions
 
 1. **Waimia est cité là où une page dédiée répond à la question** : P04 (intégration de Claude, 1er en organique) et P17 (AI Act pour une PME utilisatrice). Les aperçus IA reprennent les pages qui se classent déjà.
 2. **Sur les requêtes d'agence (P01 à P03, P05 à P07, P11, P18, P19), Waimia est absent.** Les aperçus citent des agences et surtout des comparatifs tiers : lafabriquedunet.fr, sortlist.fr, codito-ergo-sum.com, la sélection Move On. Entrer dans ces listes et annuaires sert à la fois le netlinking et le GEO. Cibles à ajouter au plan de `docs/seo/netlinking/` : La Fabrique du Net, Sortlist, les comparatifs « agence IA PME » cités en P01 et P02.
 3. **koino.fr est le concurrent le plus cité** (7 aperçus sur 19) : à étudier comme étalon de ce qui est repris.
-4. **La marque n'est pas reconnue.** Sur « Waimia avis », Google confond avec Waïmea et décrit un magasin de surf. Aucun avis Waimia n'est indexé. Il faut une fiche d'établissement Google et des avis clients publiés, plus une page /agence qui porte clairement l'entité (nom, siège, fondateur, sameAs).
+4. **La marque n'est pas reconnue.** Sur « Waimia avis », Google confond avec Waïmea et décrit un magasin de surf, Gemini ne connaît aucun avis et la recherche de Claude ne trouve rien. Aucun avis Waimia n'est indexé. Il faut une fiche d'établissement Google et des avis clients publiés, plus une page /agence qui porte clairement l'entité (nom, siège, fondateur, sameAs).
 5. **YouTube est la source la plus citée** (9 aperçus) : des vidéos courtes sur l'intégration de Claude ou sur n8n/Make pour PME seraient reprises.
 
 ## 5. Prochain relevé
 
-Mi-janvier 2027, mêmes 20 requêtes, avec en plus l'URL citée, ChatGPT sans compte et Perplexity si un accès sans connexion existe.
+Mi-janvier 2027, mêmes 20 requêtes sur Google, Gemini et Claude, avec en plus l'URL citée et ChatGPT sans compte.
