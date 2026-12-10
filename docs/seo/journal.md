@@ -50,7 +50,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Security Center et Explore : ajoutés au calendrier des sorties. CMEK, API de liste d'IP, outils asynchrones, permissions Managed Agents : outillage Enterprise ou développeur, aucune page rendue fausse. Aucune actualité séparée.
 - Vus dans les flux seulement : API Search Console et IA générative (Google, 9 décembre), Google AI Ultra dans les agents de code, nœud Snowflake de n8n, PANAME (CNIL, Inria, PEReN, ANSSI, 8 décembre) : hors silo ou sans page rendue fausse ; PANAME est un outil d'évaluation de modèles pour développeurs. Aucune page.
 
-**Actions du jour** (commit de contenu : COMMIT_URL) : une création, une révision.
+**Actions du jour** (commit de contenu : https://github.com/virtuoseweb/waimia-web/commit/c6d260f4a4bf78d0a97291be9146aa2ecb453235) : une création, une révision.
 
 1. Création de `/blog/ia-entretiens-annuels-cse-rgpd` (entrée `idee-ia-entretiens-annuels-cse-rgpd`, planifiée en 2026-W50, article, silo `conformite`).
    - Pourquoi : création planifiée de la semaine ; prise avant `idee-portail-achat-questionnaire-securite` parce que les campagnes d'entretiens annuels se préparent en décembre et que toutes les sources primaires étaient lisibles aujourd'hui.
