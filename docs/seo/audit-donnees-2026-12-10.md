@@ -113,4 +113,4 @@ La SERP de « application métier » s'ouvre sur un aperçu IA, suivi de domaine
 
 - **W51 (données jusqu'au 13/12)** : relire les pages modifiées le 6/12 (base-de-connaissance-ia, charte, grille-audit, formations/make).
 - **W52 (données jusqu'au 20/12)** : relire toutes les pages modifiées du 7 au 10/12, en comparant chaque ligne du § 3 à cette référence W50.
-- **Citations IA** : jamais mesurées jusqu'ici. Les mesurer dans Perplexity et ChatGPT sur les requêtes cibles avant de juger le GEO.
+- **Citations IA** : premier relevé fait le 10/12 dans `docs/seo/geo-releve-2026-12-10.md` (Waimia cité dans 2 aperçus IA de Google sur 20, absent des listes d'agences).
