@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 71,
+    "count": 72,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -87,6 +87,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/n8n-prix",
       "/ressources/guides/nod-n8n",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",
@@ -669,7 +670,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 123,
+    "count": 124,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -764,6 +765,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",
@@ -844,7 +846,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 530,
+    "count": 535,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -934,6 +936,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",
@@ -1010,7 +1013,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 180,
+    "count": 181,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -1084,6 +1087,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",
@@ -1197,7 +1201,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 188,
+    "count": 189,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1305,6 +1309,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",
@@ -1447,7 +1452,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 182,
+    "count": 183,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1556,6 +1561,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",
@@ -1754,7 +1760,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 145,
+    "count": 146,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1856,6 +1862,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",
@@ -2295,7 +2302,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 84,
+    "count": 85,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2355,6 +2362,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",

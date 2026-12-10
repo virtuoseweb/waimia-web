@@ -12886,6 +12886,77 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/publicite-chatgpt",
+    "title": "Publicité dans ChatGPT en France : fonctionnement, prix et test pour une PME",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/publicite-chatgpt.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "Publicité dans ChatGPT : fonctionnement, prix et test pour une PME",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Les comptes ChatGPT qui voient une annonce",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Tester ChatGPT Ads sans se brûler, en cinq étapes",
+        "background": "paper-3"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur la publicité dans ChatGPT",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Être cité d'abord, payer ensuite : on regarde ce qui vaut le test.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/quel-modele-claude-choisir",
     "title": "Quel modèle Claude choisir : Opus, Sonnet ou Haiku ?",
     "group": "ressources",
@@ -16073,6 +16144,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/nod-n8n",
       "/ressources/guides/openclaw",
       "/ressources/guides/prompt-engineering-pme",
+      "/ressources/guides/publicite-chatgpt",
       "/ressources/guides/quel-modele-claude-choisir",
       "/ressources/guides/refonte-logiciel-metier",
       "/ressources/guides/refonte-site-internet",

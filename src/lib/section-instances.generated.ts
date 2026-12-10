@@ -592,6 +592,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
@@ -5344,6 +5353,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 2,
+      "label": "#2",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
@@ -9420,6 +9438,51 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
@@ -11989,6 +12052,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 4,
+      "label": "Les comptes ChatGPT qui voient une annonce",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
@@ -14016,6 +14089,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 12,
       "label": "Prompt engineering en PME : questions fréquentes",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 10,
+      "label": "Questions fréquentes sur la publicité dans ChatGPT",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -16088,6 +16170,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 11,
+      "label": "Être cité d'abord, payer ensuite : on regarde ce qui vaut le test.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/quel-modele-claude-choisir.json",
       "slug": "quel-modele-claude-choisir",
       "route": "/ressources/guides/quel-modele-claude-choisir",
@@ -18056,6 +18147,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/prompt-engineering-pme",
       "index": 0,
       "label": "Prompt engineering en PME : une méthode de consignes en cinq éléments",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 0,
+      "label": "Publicité dans ChatGPT : fonctionnement, prix et test pour une PME",
       "background": "paper"
     },
     {
@@ -21239,6 +21339,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 9,
       "label": "Comment faire entrer la méthode dans l'équipe ?",
       "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/publicite-chatgpt.json",
+      "slug": "publicite-chatgpt",
+      "route": "/ressources/guides/publicite-chatgpt",
+      "index": 9,
+      "label": "Tester ChatGPT Ads sans se brûler, en cinq étapes",
+      "background": "paper-3"
     },
     {
       "collection": "guides",
