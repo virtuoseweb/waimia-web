@@ -31,9 +31,8 @@ export const demo: DemoData = {
     // Fondateur sous les CTA (champ optionnel `founder`, gabarit G1).
     founder: {
       photo: '/images/simon/simon-beros-avatar.webp',
-      // alt vide : le nom est écrit juste à côté de la photo.
-      alt_fr: '',
-      alt_en: '',
+      alt_fr: 'Photo de Simon Beros',
+      alt_en: 'Photo of Simon Beros',
       name: 'Simon Beros',
       line_fr: 'Fondateur, il réalise lui-même le projet',
       line_en: 'Founder, he builds the project himself',

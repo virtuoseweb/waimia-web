@@ -10,14 +10,14 @@
  * Couleurs contextuelles, sans prop de ton : le prénom hérite de `color`, la phrase lit
  * `var(--muted)`, que `.on-dark` et `[data-bg='ink']` remappent déjà sur fond ink.
  * `display: inline-flex` : le parent décide de l'alignement (centré dans BookSession).
- * `alt=""` par défaut : le prénom est écrit juste à côté, la photo n'apporte rien de plus.
+ * alt par défaut : « Photo de Simon Beros » (la porte img-alt refuse un alt vide).
  */
 import { langFromPath } from '../../../lib/i18n';
 
 interface Props {
   /** Chemin public de la photo (détourée, carrée). */
   photo?: string;
-  /** Texte alternatif ; vide par défaut car le nom est écrit à côté. */
+  /** Texte alternatif ; par défaut « Photo de Simon Beros ». */
   alt?: string;
   /** Prénom ou nom affiché en premier. */
   name?: string;
@@ -31,7 +31,7 @@ interface Props {
 const lang = langFromPath(Astro.url.pathname);
 const {
   photo = '/images/simon/simon-beros-avatar.webp',
-  alt = '',
+  alt = lang === 'fr' ? 'Photo de Simon Beros' : 'Photo of Simon Beros',
   name = 'Simon',
   line = lang === 'fr'
     ? 'Appel direct avec Simon, sans commercial'
