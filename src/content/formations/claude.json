@@ -6,7 +6,7 @@
   "description_en": "In-company Claude training, three levels: from the app to Claude Platform and Claude Code, on your projects. {{prix.formation.f1.heures}} or {{prix.formation.f2.heures}} hours, priced per session. Via Akigora.",
   "slug": "claude",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-10",
   "tags": [
     "formation-claude",
     "formation-claude-code",
@@ -23,44 +23,28 @@
       "a": "Niveau 1 si l'équipe découvre Claude ou l'utilise de temps en temps. Niveau 2 si elle s'en sert chaque semaine et veut le brancher à ses outils. Niveau 3 pour les développeurs qui construisent avec l'API ou Claude Code. L'audit gratuit vérifie le niveau de départ."
     },
     {
-      "q": "Pourquoi une formation Claude et pas une formation IA générale ?",
-      "a": "Parce qu'on forme sur l'outil que l'équipe va réellement utiliser, avec ses fonctions propres. Les principes (consigne, relecture, données) se transposent à d'autres assistants. Si votre entreprise utilise ChatGPT, la formation ChatGPT suit les trois mêmes niveaux."
+      "q": "Combien coûte la formation Claude et combien de temps dure-t-elle ?",
+      "a": "Deux formats : {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT. {{prix.formation.note}}. Pas de session catalogue à date fixe : le programme, niveaux compris, est construit pour votre entreprise."
     },
     {
-      "q": "La formation Claude Code s'adresse-t-elle à des non-développeurs ?",
-      "a": "Pas au niveau 3, qui suppose d'être à l'aise avec Git et un terminal. Pour apprendre à développer un projet avec l'IA sans être développeur, il existe un parcours tout public dans la formation Claude Code. Une équipe métier qui veut seulement se servir de Claude reste aux niveaux 1 et 2, où les tâches en plusieurs étapes se font dans l'application, sans ligne de commande."
-    },
-    {
-      "q": "Proposez-vous une formation agent IA ?",
-      "a": "Oui, au niveau 3. On écrit d'abord le cadrage de l'agent : périmètre, outils accessibles, actions soumises à une validation humaine. Puis on construit un prototype sur un cas de votre entreprise, avec Claude Platform ou avec Claude Code. Les niveaux 1 et 2 s'adressent aux utilisateurs : pas de développement, mais un usage encadré de Claude et de Cowork."
+      "q": "Peut-on faire financer la formation Claude ?",
+      "a": "Une prise en charge est possible selon votre situation, par exemple par l'opérateur de compétences dont dépend votre entreprise. Elle se vérifie au cadrage, avant tout engagement."
     },
     {
       "q": "Faut-il un abonnement payant à Claude pour suivre la formation ?",
       "a": "Pour le niveau 1, un compte suffit, mais travailler sur des documents de l'entreprise suppose une offre professionnelle : sur Free, Pro et Max s'appliquent les conditions grand public d'Anthropic. Pour le niveau 2, on conseille une organisation Team ou Enterprise : marketplaces privées de plugins, administration des connecteurs. Pour le parcours Claude Code du niveau 3, il faut au moins une offre Pro, ou un compte de développeur sur la plateforme : Claude Code n'est pas inclus dans l'offre gratuite."
     },
     {
-      "q": "La formation couvre-t-elle Claude Cowork ?",
-      "a": "Oui, au niveau 2 : confier une tâche complète à Claude, avec dossiers autorisés, mode d'autonomie, validations et tâches planifiées. L'intégration de Cowork à Claude se déploie offre par offre, donc on forme sur l'interface que vos équipes ont réellement le jour de la session, et on le cale au cadrage."
-    },
-    {
       "q": "Repart-on avec un agent IA en production ?",
       "a": "Non, et c'est voulu. Aux niveaux 1 et 2, le livrable est un cadrage écrit et des réglages réutilisables : projets, skills, règles d'usage. Au niveau 3, c'est un prototype sur un cas de l'entreprise. Une mise en production demande tests et supervision : c'est une mission d'agents IA, pas une séance de formation."
-    },
-    {
-      "q": "Au niveau 3, faut-il choisir entre la plateforme et Claude Code ?",
-      "a": "Dans le format de {{prix.formation.f1.heures}} heures, oui : on choisit un parcours. Dans le format de {{prix.formation.f2.heures}} heures, on peut suivre un parcours jusqu'au prototype, ou voir les deux plus rapidement. C'est une recommandation : le découpage se décide au cadrage, selon ce que l'équipe doit construire."
     },
     {
       "q": "Quelles données peut-on utiliser pendant la formation ?",
       "a": "On le décide au cadrage. Par défaut, aucun exercice avec des données de santé, de paie ou des clients nominatifs : on travaille sur des documents réels non sensibles ou anonymisés."
     },
     {
-      "q": "Combien coûte la formation Claude et combien de temps dure-t-elle ?",
-      "a": "Deux formats : {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT. {{prix.formation.note}}. Pas de session catalogue à date fixe : le programme, niveaux compris, est construit pour votre entreprise."
-    },
-    {
-      "q": "Peut-on faire financer la formation Claude ?",
-      "a": "Une prise en charge est possible selon votre situation, par exemple par l'opérateur de compétences dont dépend votre entreprise. Elle se vérifie au cadrage, avant tout engagement."
+      "q": "La formation Claude Code s'adresse-t-elle à des non-développeurs ?",
+      "a": "Pas au niveau 3, qui suppose d'être à l'aise avec Git et un terminal. Pour apprendre à développer un projet avec l'IA sans être développeur, il existe un parcours tout public dans la formation Claude Code. Une équipe métier qui veut seulement se servir de Claude reste aux niveaux 1 et 2, où les tâches en plusieurs étapes se font dans l'application, sans ligne de commande."
     }
   ],
   "faq_en": [
@@ -69,44 +53,28 @@
       "a": "Level 1 if the team is discovering Claude or uses it now and then. Level 2 if it uses it every week and wants to connect it to its tools. Level 3 for developers building with the API or Claude Code. The free audit checks the starting level."
     },
     {
-      "q": "Why Claude training rather than general AI training?",
-      "a": "Because we train on the tool the team will actually use, with its own features. The principles (instruction, review, data) carry over to other assistants. If your company uses ChatGPT, the ChatGPT training follows the same three levels."
+      "q": "How much does the Claude training cost and how long does it last?",
+      "a": "Two formats: {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT, or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT. {{prix.formation.note.en}}. No fixed-date catalogue session: the programme, levels included, is built for your company."
     },
     {
-      "q": "Is the Claude Code training for non-developers?",
-      "a": "Not at level 3, which assumes you are comfortable with Git and a terminal. The Claude Code training does offer a general track, with no developer background needed, on a real project. A business team stays at levels 1 and 2, where multi-step tasks run in the app, with no command line."
-    },
-    {
-      "q": "Do you offer AI agent training?",
-      "a": "Yes, at level 3. We first write the agent's scope: boundaries, accessible tools, actions that need human approval. Then we build a prototype on one of your company cases, with Claude Platform or with Claude Code. Levels 1 and 2 are for users: no development, but supervised use of Claude and Cowork."
+      "q": "Can the Claude training be funded?",
+      "a": "Funding may be possible depending on your situation, for example through the skills operator your company belongs to. It is checked at scoping, before any commitment."
     },
     {
       "q": "Do participants need a paid Claude plan for the training?",
       "a": "For level 1, an account is enough, but working on company documents calls for a business plan: Free, Pro and Max fall under Anthropic's consumer terms. For level 2, we recommend a Team or Enterprise organisation: private plugin marketplaces and admin control of connectors. For the Claude Code track of level 3, you need at least a Pro plan, or a developer account on the platform: Claude Code is not included in the free plan."
     },
     {
-      "q": "Does the training cover Claude Cowork?",
-      "a": "Yes, at level 2: handing a whole task to Claude, with trusted folders, autonomy mode, approvals and scheduled tasks. Cowork's integration into Claude is rolling out plan by plan, so we train on the interface your teams actually have on the day, and we lock that in at scoping."
-    },
-    {
       "q": "Do we leave with an AI agent in production?",
       "a": "No, and that is deliberate. At levels 1 and 2, the deliverable is a written scope and reusable settings: projects, skills, usage rules. At level 3, it is a prototype on a company case. Going to production needs testing and supervision: that is an AI agents engagement, not a training session."
-    },
-    {
-      "q": "At level 3, do we have to choose between the platform and Claude Code?",
-      "a": "In the {{prix.formation.f1.heures}}-hour format, yes: you pick one track. In the {{prix.formation.f2.heures}}-hour format, you can follow one track through to a prototype, or cover both more quickly. This is a recommendation: the split is decided during scoping, based on what the team needs to build."
     },
     {
       "q": "Which data can be used during the training?",
       "a": "We decide it during scoping. By default, no exercise uses health data, payroll data or named customers: we work on real documents that are not sensitive or are anonymised. On the Free, Pro and Max plans, Anthropic's consumer terms apply."
     },
     {
-      "q": "How much does the Claude training cost and how long does it last?",
-      "a": "Two formats: {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT, or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT. {{prix.formation.note.en}}. No fixed-date catalogue session: the programme, levels included, is built for your company."
-    },
-    {
-      "q": "Can the Claude training be funded?",
-      "a": "Funding may be possible depending on your situation, for example through the skills operator your company belongs to. It is checked at scoping, before any commitment."
+      "q": "Is the Claude Code training for non-developers?",
+      "a": "Not at level 3, which assumes you are comfortable with Git and a terminal. The Claude Code training does offer a general track, with no developer background needed, on a real project. A business team stays at levels 1 and 2, where multi-step tasks run in the app, with no command line."
     }
   ],
   "sections": [
@@ -117,8 +85,8 @@
       "kicker_en": "§ Training",
       "h1_fr": "Formation Claude et agents IA",
       "h1_en": "Claude and AI agents training",
-      "lede_fr": "Une licence que personne n'a apprise finit en correcteur d'e-mails. La formation Claude suit trois niveaux, du premier usage au développement : vos équipes confient de vraies tâches à Claude, le branchent à leurs outils et savent où s'arrêter, et les profils techniques construisent avec Claude Platform ou avec Claude Code.",
-      "lede_en": "Three levels, from first use to development. Your teams learn to hand real tasks to Claude, connect it to their tools and know where to stop. Technical profiles build with Claude Platform or Claude Code. A licence nobody was taught to use ends up as an email proofreader: that is the hidden cost of a rollout.",
+      "lede_fr": "Une licence que personne n'a apprise finit en correcteur d'e-mails. Trois niveaux, du premier usage au développement : vos équipes confient de vraies tâches à Claude et savent où s'arrêter.",
+      "lede_en": "A licence nobody was taught to use ends up as an email proofreader. Three levels, from first use to development: your teams hand real tasks to Claude and know where to stop.",
       "badges": [
         {
           "label_fr": "Finançable selon votre OPCO",
@@ -154,7 +122,47 @@
         "alt_fr": "Illustration : trois énormes blocs en escalier sur une plaine, une personne à chaque niveau, la dernière au sommet",
         "alt_en": "Illustration: three huge stepped blocks on a plain, one person on each level, the last one at the top",
         "side": "right"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon",
+        "line_fr": "Je forme sur ce que j'utilise en mission : je déploie Claude, ses skills et ses agents chez des PME.",
+        "line_en": "I train on what I use on engagements: I deploy Claude, its skills and its agents in SMEs."
       }
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ In short",
+      "metrics": [
+        {
+          "value": "3 niveaux",
+          "label_fr": "du premier usage de Claude au développement avec Claude Platform ou Claude Code",
+          "label_en": "from first use of Claude to development with Claude Platform or Claude Code",
+          "emphasis": false
+        },
+        {
+          "value": "{{prix.formation.f1}} € HT",
+          "label_fr": "session de {{prix.formation.f1.heures}} heures, prix par session et non par participant",
+          "label_en": "{{prix.formation.f1.heures}}-hour session, price per session and not per participant",
+          "emphasis": true
+        },
+        {
+          "value": "{{prix.formation.f2}} € HT",
+          "label_fr": "session de {{prix.formation.f2.heures}} heures : deux niveaux enchaînés, ou parcours complet du niveau 3",
+          "label_en": "{{prix.formation.f2.heures}}-hour session: two levels in sequence, or the full level 3 track",
+          "emphasis": false
+        },
+        {
+          "value": "Via Akigora",
+          "label_fr": "organisme certifié Qualiopi ; finançable selon votre OPCO",
+          "label_en": "Qualiopi-certified body; fundable depending on your OPCO",
+          "emphasis": false
+        }
+      ]
     },
     {
       "type": "direct-answer",
@@ -163,665 +171,227 @@
       "question_en": "Who is the Claude training for?",
       "term_fr": "Public",
       "term_en": "Audience",
-      "answer_fr": "Trois niveaux, trois publics. Le niveau 1 s'adresse aux équipes métier (direction, commerce, administratif, support) qui commencent avec Claude. Le niveau 2, aux utilisateurs réguliers et aux référents qui veulent le brancher aux outils de l'entreprise. Le niveau 3, aux profils techniques (développeurs, responsables des systèmes d'information) qui construisent des systèmes IA. Le cadrage décide du niveau, ou de l'enchaînement de deux.",
-      "answer_en": "Three levels, three audiences. Level 1 is for business teams (management, sales, back office, support) starting out with Claude. Level 2 is for regular users and champions who want to connect it to the company's tools. Level 3 is for technical profiles (developers, IT managers) who build AI systems. Scoping decides the level, or the sequence of two levels."
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "anchor": "niveaux",
-      "kicker_fr": "§ Trois niveaux",
-      "kicker_en": "§ Three levels",
-      "heading_fr": "Les trois niveaux de la formation Claude",
-      "heading_en": "The three levels of the Claude training",
-      "caption_fr": "Format conseillé : recommandation de Waimia, ajustée au cadrage",
-      "caption_en": "Suggested format: Waimia's recommendation, adjusted at scoping",
-      "columns_fr": [
-        "Niveau",
-        "Public",
-        "Prérequis",
-        "Vous repartez avec",
-        "Durée"
-      ],
-      "columns_en": [
-        "Level",
-        "Audience",
-        "Prerequisites",
-        "You leave with",
-        "Duration"
-      ],
-      "rows_fr": [
-        [
-          "Niveau 1 : utiliser Claude",
-          "Équipes métier qui débutent ou utilisent Claude de temps en temps",
-          "Un accès à Claude par participant. Aucun prérequis technique",
-          "Livrables : une bibliothèque de consignes pour vos tâches, un projet configuré par participant, une fiche de règles d'usage",
-          "{{prix.formation.f1.heures}} heures"
-        ],
-        [
-          "Niveau 2 : brancher Claude à vos outils",
-          "Utilisateurs réguliers, référents IA, responsables d'équipe",
-          "Le niveau 1 ou une pratique régulière. Les droits pour activer des connecteurs",
-          "Livrables : un projet d'équipe partagé, une compétence (skill) écrite pour une tâche récurrente, une tâche complète documentée, les règles d'usage de l'équipe",
-          "{{prix.formation.f1.heures}} heures si le niveau 1 est acquis ; {{prix.formation.f2.heures}} heures pour enchaîner les niveaux 1 et 2"
-        ],
-        [
-          "Niveau 3 : développer des systèmes IA",
-          "Développeurs, responsables des systèmes d'information, profils techniques",
-          "Savoir utiliser Git et un terminal. Python ou TypeScript pour le parcours plateforme. Un compte Claude Platform ou un accès à Claude Code",
-          "Livrables : un prototype fonctionnel sur un cas de l'entreprise, son cadrage écrit, un jeu de cas de test, la liste de ce qui reste avant la production",
-          "{{prix.formation.f2.heures}} heures pour un parcours complet avec prototype ; {{prix.formation.f1.heures}} heures pour une initiation à un seul parcours"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Level 1: using Claude",
-          "Business teams starting out or using Claude now and then",
-          "Claude access for each participant. No technical prerequisite",
-          "Deliverables: a library of instructions for your tasks, one configured project per participant, a usage-rules sheet",
-          "Suggested format: {{prix.formation.f1.heures}} hours"
-        ],
-        [
-          "Level 2: connecting Claude to your tools",
-          "Regular users, AI champions, team leads",
-          "Level 1 or regular practice. Rights to enable connectors",
-          "Deliverables: a shared team project, a written skill for a recurring task, one documented whole task, the team's usage rules",
-          "Suggested format: {{prix.formation.f1.heures}} hours if level 1 is in place; {{prix.formation.f2.heures}} hours to cover levels 1 and 2 in a row"
-        ],
-        [
-          "Level 3: building AI systems",
-          "Developers, IT managers, technical profiles",
-          "Knowing Git and a terminal. Python or TypeScript for the platform track. A Claude Platform account or access to Claude Code",
-          "Deliverables: a working prototype on a company case, its written scope, a set of test cases, the list of what remains before production",
-          "Suggested format: {{prix.formation.f2.heures}} hours for a full track with a prototype; {{prix.formation.f1.heures}} hours for an introduction to a single track"
-        ]
-      ],
-      "variant": "default"
-    },
-    {
-      "type": "feature-zigzag",
-      "background": "paper",
-      "kicker_fr": "§ Ce que chaque niveau change",
-      "kicker_en": "§ What each level changes",
-      "h2_fr": "Ce que l'équipe sait faire en sortant",
-      "h2_en": "What the team can do afterwards",
-      "lede_fr": "Pas de diplôme, pas de quiz : on juge une formation à ce que les participants font le lundi suivant.",
-      "lede_en": "No diploma, no quiz: a training course is judged by what participants do the following Monday.",
-      "rows": [
-        {
-          "kicker_fr": "Niveau 1",
-          "kicker_en": "Level 1",
-          "h3_fr": "Formuler une demande qui donne un résultat utilisable",
-          "h3_en": "Phrase a request that gives a usable result",
-          "body_fr": "La plupart des déceptions viennent de demandes floues. Les participants apprennent à fournir le contexte, un exemple de résultat et le format voulu, sur leurs propres tâches, puis à reconnaître une réponse inventée. Ils repartent avec une bibliothèque de consignes et un projet configuré chacun.",
-          "body_en": "Most disappointments come from vague requests. Participants learn to supply context, a sample result and the wanted format, on their own tasks, then to spot a made-up answer. They leave with a library of instructions and one configured project each.",
-          "link_label_fr": "Ce que Claude sait faire en 2026",
-          "link_label_en": "What Claude can do in 2026",
-          "link_href": "/ressources/guides/claude-fonctionnalites-pme",
-          "media_src": "/images/illustrations/ds/formation-claude-v2-semaphore-paper.webp",
-          "media_alt_fr": "Illustration : deux personnes éloignées sur deux buttes, l'une fait des signaux avec deux fanions, l'autre répond",
-          "media_alt_en": "Illustration: two distant people on two mounds, one signals with two flags, the other answers"
-        },
-        {
-          "kicker_fr": "Niveau 2",
-          "kicker_en": "Level 2",
-          "h3_fr": "Relier Claude aux outils et encoder une façon de faire",
-          "h3_en": "Connect Claude to tools and encode a way of working",
-          "body_fr": "Connecteurs, skills, plugins, tâches complètes : c'est là que Claude cesse d'être un simple chat. Chaque participant écrit un skill sur une tâche récurrente réelle, puis le référent apprend à le diffuser. Sur Team et Enterprise, le propriétaire de l'organisation peut le déployer pour tous ; le plugin livre skills et connecteurs ensemble à un groupe.",
-          "body_en": "Connectors, skills, plugins, full tasks: this is where Claude stops being a plain chat. Each participant writes a skill on a real recurring task. The lead then learns to roll it out. On Team and Enterprise, an owner can provision it for the whole organisation; a plugin targets a given group and ships skills and connectors together.",
-          "link_label_fr": "Le guide des skills Claude",
-          "link_label_en": "The Claude skills guide",
-          "link_href": "/ressources/guides/claude-skills",
-          "media_src": "/images/illustrations/ds/formation-claude-v2-metier-tisser-paper.webp",
-          "media_alt_fr": "Illustration : une personne au travail sur un grand métier à tisser, des fils venus de plusieurs bobines forment une étoffe",
-          "media_alt_en": "Illustration: a person working at a large loom, threads from several spools merge into one fabric"
-        },
-        {
-          "kicker_fr": "Niveau 3",
-          "kicker_en": "Level 3",
-          "h3_fr": "Construire un prototype et le mesurer avant de le croire",
-          "h3_en": "Build a prototype and measure it before trusting it",
-          "body_fr": "Les profils techniques construisent sur un cas de l'entreprise, avec l'API ou avec Claude Code, et écrivent le jeu de cas de test qui dira si le prototype tient. Un point traité en séance : dans le terminal et dans VS Code, Claude Code démarre par défaut en mode Auto sur les offres Pro, Max, Ultra et Team. Un modèle de contrôle y revoit les actions et bloque celles qu'il juge dangereuses, là où le mode manuel vous demande d'approuver les modifications et les commandes.",
-          "body_en": "Technical profiles build on a company case, with the API or Claude Code, and write the test set that will tell whether the prototype holds. One point covered in session: as of 5 October 2026, Claude Code starts in Auto mode by default in the terminal and in VS Code. A classifier blocks actions judged dangerous there, where the historical mode was read-only with approval prompts.",
-          "link_label_fr": "Claude Code en entreprise",
-          "link_label_en": "Claude Code in business",
-          "link_href": "/ressources/guides/claude-code-entreprise",
-          "media_src": "/images/illustrations/ds/formation-claude-v2-planeur-paper.webp",
-          "media_alt_fr": "Illustration : du haut d'une tour, une personne lance un planeur en papier ; au sol, une autre note où il atterrit",
-          "media_alt_en": "Illustration: from the top of a tower, a person launches a paper glider; on the ground, another notes where it lands"
-        }
-      ]
-    },
-    {
-      "type": "decision-list",
-      "background": "paper-3",
-      "anchor": "niveau-1",
-      "kicker_fr": "§ Niveau 1, objectifs",
-      "kicker_en": "§ Level 1, goals",
-      "heading_fr": "Niveau 1 : à l'issue, vous savez utiliser Claude",
-      "heading_en": "Level 1: by the end, you can use Claude",
-      "items": [
-        {
-          "label_fr": "Rédiger une consigne qui produit un résultat utilisable du premier coup.",
-          "label_en": "Write an instruction that yields a usable result first time."
-        },
-        {
-          "label_fr": "Organiser votre travail dans des projets, avec les bons documents de référence.",
-          "label_en": "Organise your work in projects, with the right reference documents."
-        },
-        {
-          "label_fr": "Faire produire et corriger un document, un tableau ou une synthèse à partir de vos fichiers.",
-          "label_en": "Have Claude produce and correct a document, a table or a summary from your files."
-        },
-        {
-          "label_fr": "Choisir entre une réponse directe et une recherche web selon la question, et lire les sources citées.",
-          "label_en": "Choose between a direct answer and a web search depending on the question, and read the cited sources."
-        },
-        {
-          "label_fr": "Reconnaître une réponse inventée et la vérifier avant de vous en servir.",
-          "label_en": "Recognise a made-up answer and check it before using it."
-        },
-        {
-          "label_fr": "Dire quelles données ne pas partager, et pourquoi.",
-          "label_en": "Say which data not to share, and why."
-        }
-      ]
-    },
-    {
-      "type": "editorial-timeline",
-      "background": "paper-3",
-      "orientation": "vertical",
-      "numbered": true,
-      "eyebrow_fr": "§ Niveau 1, programme",
-      "eyebrow_en": "§ Level 1, programme",
-      "title_fr": "Programme du niveau 1 : utiliser l'application Claude",
-      "title_en": "Level 1 programme: using the Claude app",
-      "events": [
-        {
-          "num": "01",
-          "title_fr": "Ce qu'un modèle fait bien, et mal",
-          "title_en": "What a model does well, and badly",
-          "body_fr": "Forces, limites, réponses inventées, données : les bases pour ne pas se faire piéger.",
-          "body_en": "Strengths, limits, made-up answers, data: the basics to avoid being caught out."
-        },
-        {
-          "num": "02",
-          "title_fr": "Écrire une consigne",
-          "title_en": "Writing an instruction",
-          "body_fr": "Contexte, exemple, format attendu, puis corriger en deux ou trois échanges. Chaque participant travaille sur une de ses tâches.",
-          "body_en": "Context, example, expected format, then correcting in two or three turns. Each participant works on one of their own tasks."
-        },
-        {
-          "num": "03",
-          "title_fr": "Projets et documents de référence",
-          "title_en": "Projects and reference documents",
-          "body_fr": "Un projet par sujet, avec ses consignes et ses fichiers, pour ne pas tout réexpliquer à chaque conversation.",
-          "body_en": "One project per topic, with its instructions and files, so you do not re-explain everything in each conversation."
-        },
-        {
-          "num": "04",
-          "title_fr": "Fichiers et artefacts",
-          "title_en": "Files and artifacts",
-          "body_fr": "Analyser un document ou un tableau, produire un livrable (note, tableau, présentation) et le reprendre. On s'appuie sur Claude Docs, Claude Slides et Claude Design.",
-          "body_en": "Analysing a document or a spreadsheet, producing a deliverable (memo, table, presentation) and revising it. The work relies on Claude Docs, Claude Slides and Claude Design, included in every plan, Free included."
-        },
-        {
-          "num": "05",
-          "title_fr": "Recherche web",
-          "title_en": "Web search",
-          "body_fr": "Quand s'en servir, comment lire les sources citées, ce qu'il reste à vérifier soi-même.",
-          "body_en": "When to use it, how to read the cited sources, what still needs checking yourself."
-        },
-        {
-          "num": "06",
-          "title_fr": "Règles d'usage",
-          "title_en": "Usage rules",
-          "body_fr": "Données interdites, relecture obligatoire, ce qui ne se délègue pas : une fiche d'une page pour l'équipe.",
-          "body_en": "Off-limits data, mandatory review, what is not delegated: a one-page sheet for the team."
-        }
-      ]
-    },
-    {
-      "type": "editorial-callout",
-      "background": "paper",
-      "variant": "quote",
-      "size": "md",
-      "body_fr": "Au niveau 1, on apprend à demander. Au niveau 2, on apprend à déléguer.",
-      "body_en": "Connectors, skills, plugins, full tasks: this is where Claude stops being a plain chat."
-    },
-    {
-      "type": "decision-list",
-      "background": "paper-2",
-      "anchor": "niveau-2",
-      "kicker_fr": "§ Niveau 2, objectifs",
-      "kicker_en": "§ Level 2, goals",
-      "heading_fr": "Niveau 2 : à l'issue, vous savez étendre Claude",
-      "heading_en": "Level 2: by the end, you can extend Claude",
-      "items": [
-        {
-          "label_fr": "Brancher Claude aux outils de l'entreprise par des connecteurs, et dire ce que chaque connecteur expose.",
-          "label_en": "Connect Claude to the company's tools through connectors, and say what each connector exposes."
-        },
-        {
-          "label_fr": "Écrire une compétence (skill) pour qu'une tâche récurrente soit refaite de la même façon.",
-          "label_en": "Write a skill so that a recurring task is done the same way each time."
-        },
-        {
-          "label_fr": "Installer un plugin et juger s'il est utile à l'équipe.",
-          "label_en": "Install a plugin and judge whether it is useful to the team."
-        },
-        {
-          "label_fr": "Confier une tâche en plusieurs étapes à Claude et relire le résultat avec méthode.",
-          "label_en": "Hand a multi-step task to Claude and review the result methodically."
-        },
-        {
-          "label_fr": "Planifier une tâche récurrente et contrôler ce qu'elle produit.",
-          "label_en": "Schedule a recurring task and check what it produces."
-        },
-        {
-          "label_fr": "Rédiger les règles d'usage de l'équipe, base de votre charte IA.",
-          "label_en": "Write the team's usage rules, the basis of your AI policy."
-        }
-      ]
-    },
-    {
-      "type": "editorial-timeline",
-      "background": "paper-2",
-      "orientation": "vertical",
-      "numbered": true,
-      "eyebrow_fr": "§ Niveau 2, programme",
-      "eyebrow_en": "§ Level 2, programme",
-      "title_fr": "Programme du niveau 2 : brancher Claude à vos outils et diffuser vos consignes",
-      "title_en": "Level 2 programme: connecting Claude to your tools and sharing your instructions",
-      "events": [
-        {
-          "num": "01",
-          "title_fr": "Connecteurs",
-          "title_en": "Connectors",
-          "body_fr": "Connecteurs prêts à l'emploi et connecteurs personnalisés : ce qu'ils permettent, ce qu'ils exposent, qui les active.",
-          "body_en": "Pre-built and custom connectors: what they enable, what they expose, who enables them."
-        },
-        {
-          "num": "02",
-          "title_fr": "Compétences (skills)",
-          "title_en": "Skills",
-          "body_fr": "Décrire une façon de faire une fois, pour que Claude la reprenne. Chaque participant écrit une compétence sur une tâche réelle.",
-          "body_en": "Describing a way of working once, so that Claude reuses it. Each participant writes a skill for a real task."
-        },
-        {
-          "num": "03",
-          "title_fr": "Plugins",
-          "title_en": "Plugins",
-          "body_fr": "Ce qu'un plugin regroupe (skills, connecteurs, sous-agents), comment en installer un depuis une marketplace, comment décider s'il a sa place dans l'équipe.",
-          "body_en": "What a plugin bundles (skills, connectors, sub-agents), how to install one from a marketplace, how to decide whether it belongs in the team."
-        },
-        {
-          "num": "04",
-          "title_fr": "Confier une tâche complète",
-          "title_en": "Handing over a whole task",
-          "body_fr": "Avec Cowork, on travaille les dossiers autorisés, le mode d'autonomie, les validations et les tâches planifiées, sur l'interface de vos équipes le jour de la session.",
-          "body_en": "With Cowork, we work on trusted folders, the autonomy mode, approvals and scheduled tasks, on the interface your teams have on the day."
-        },
-        {
-          "num": "05",
-          "title_fr": "Travailler à plusieurs",
-          "title_en": "Working as a team",
-          "body_fr": "Projets partagés, bibliothèque commune de consignes et de compétences, qui maintient quoi.",
-          "body_en": "Shared projects, a common library of instructions and skills, who maintains what."
-        },
-        {
-          "num": "06",
-          "title_fr": "Règles d'usage et charte",
-          "title_en": "Usage rules and policy",
-          "body_fr": "Données interdites, qui valide quoi, RGPD et AI Act : la base de votre charte IA.",
-          "body_en": "Off-limits data, who approves what, GDPR and AI Act: the basis of your AI policy."
-        }
-      ]
-    },
-    {
-      "type": "editorial-callout",
-      "background": "paper",
-      "variant": "quote",
-      "size": "md",
-      "body_fr": "Ce qui compte, c'est de garder un code que l'équipe comprend encore, pas de gagner du temps sur une démonstration.",
-      "body_en": "What matters is keeping code the team still understands, not saving time on a demo."
-    },
-    {
-      "type": "decision-list",
-      "background": "paper-3",
-      "anchor": "niveau-3",
-      "kicker_fr": "§ Niveau 3, objectifs",
-      "kicker_en": "§ Level 3, goals",
-      "heading_fr": "Niveau 3 : à l'issue, vous savez construire un système IA avec Claude",
-      "heading_en": "Level 3: by the end, you can build an AI system with Claude",
-      "items": [
-        {
-          "label_fr": "Écrire le cadrage d'un agent : périmètre, outils accessibles, actions soumises à une validation humaine.",
-          "label_en": "Write the scope of an agent: perimeter, accessible tools, actions that need human approval."
-        },
-        {
-          "label_fr": "Parcours plateforme : appeler l'API Messages et obtenir une réponse au format attendu par votre code.",
-          "label_en": "Platform track: call the Messages API and get a response in the format your code expects."
-        },
-        {
-          "label_fr": "Parcours plateforme : donner des outils au modèle (tool use) et gérer la boucle d'appels.",
-          "label_en": "Platform track: give the model tools (tool use) and handle the call loop."
-        },
-        {
-          "label_fr": "Parcours application et CLI : utiliser Claude Code sur un dépôt réel, lui donner le contexte du projet et relire ce qu'il modifie.",
-          "label_en": "App and CLI track: use Claude Code on a real repository, give it the project context and review what it changes."
-        },
-        {
-          "label_fr": "Parcours application et CLI : étendre Claude Code (compétences, hooks, serveurs MCP, sous-agents) et le lancer dans un script.",
-          "label_en": "App and CLI track: extend Claude Code (skills, hooks, MCP servers, subagents) and run it from a script."
-        },
-        {
-          "label_fr": "Construire un jeu de cas de test et mesurer la qualité avant et après un changement.",
-          "label_en": "Build a set of test cases and measure quality before and after a change."
-        },
-        {
-          "label_fr": "Lister ce qui manque à votre prototype avant une mise en production.",
-          "label_en": "List what your prototype still lacks before going to production."
-        }
-      ]
-    },
-    {
-      "type": "editorial-timeline",
-      "background": "paper-3",
-      "orientation": "vertical",
-      "numbered": true,
-      "eyebrow_fr": "§ Niveau 3, programme",
-      "eyebrow_en": "§ Level 3, programme",
-      "title_fr": "Programme du niveau 3 : deux parcours, un tronc commun",
-      "title_en": "Level 3 programme: two tracks, one common core",
-      "events": [
-        {
-          "num": "01",
-          "title_fr": "Cadrer un agent",
-          "title_en": "Scoping an agent",
-          "meta_fr": "Tronc commun",
-          "meta_en": "Common core",
-          "body_fr": "Périmètre, outils accessibles, validation humaine, critères de qualité. On écrit le cadrage du prototype avant de coder.",
-          "body_en": "Perimeter, accessible tools, human approval, quality criteria. We write the prototype's scope before coding."
-        },
-        {
-          "num": "02",
-          "title_fr": "Premiers appels à l'API",
-          "title_en": "First API calls",
-          "meta_fr": "Parcours plateforme",
-          "meta_en": "Platform track",
-          "body_fr": "API Messages, console développeur, clés, choix du modèle, coût d'un appel.",
-          "body_en": "Messages API, developer console, keys, model choice, cost of a call."
-        },
-        {
-          "num": "03",
-          "title_fr": "Outils et boucle d'agent",
-          "title_en": "Tools and the agent loop",
-          "meta_fr": "Parcours plateforme",
-          "meta_en": "Platform track",
-          "body_fr": "Définir un outil, traiter les appels d'outils, brancher un serveur MCP. Le modèle décide des étapes, votre code garde la main.",
-          "body_en": "Defining a tool, handling tool calls, connecting an MCP server. The model decides the steps, your code stays in control."
-        },
-        {
-          "num": "04",
-          "title_fr": "Claude Code sur votre dépôt",
-          "title_en": "Claude Code on your repository",
-          "meta_fr": "Parcours application et CLI",
-          "meta_en": "App and CLI track",
-          "body_fr": "Le contexte du projet (CLAUDE.md), le découpage d'une demande, les permissions, la relecture des modifications.",
-          "body_en": "Project context (CLAUDE.md), breaking down a request, permissions, reviewing changes."
-        },
-        {
-          "num": "05",
-          "title_fr": "Étendre et automatiser Claude Code",
-          "title_en": "Extending and automating Claude Code",
-          "meta_fr": "Parcours application et CLI",
-          "meta_en": "App and CLI track",
-          "body_fr": "Compétences, hooks, serveurs MCP, sous-agents. Lancer Claude Code sans interface dans un script ou en intégration continue.",
-          "body_en": "Skills, hooks, MCP servers, subagents. Running Claude Code without an interface in a script or in continuous integration."
-        },
-        {
-          "num": "06",
-          "title_fr": "Cadres d'exécution (harness)",
-          "title_en": "Harnesses",
-          "meta_fr": "Tronc commun",
-          "meta_en": "Common core",
-          "body_fr": "Ce qu'un cadre d'exécution prend en charge : boucle, outils, permissions, contexte. Agent SDK, Managed Agents, ou sa propre boucle : comment choisir.",
-          "body_en": "What a harness takes care of: loop, tools, permissions, context. Agent SDK, Managed Agents, or your own loop: how to choose."
-        },
-        {
-          "num": "07",
-          "title_fr": "Tester et mesurer",
-          "title_en": "Testing and measuring",
-          "meta_fr": "Tronc commun",
-          "meta_en": "Common core",
-          "body_fr": "Un jeu de cas réels, des critères écrits, une mesure avant et après chaque changement de consigne ou de modèle.",
-          "body_en": "A set of real cases, written criteria, a measurement before and after each change of instruction or model."
-        },
-        {
-          "num": "08",
-          "title_fr": "Avant la production",
-          "title_en": "Before production",
-          "meta_fr": "Tronc commun",
-          "meta_en": "Common core",
-          "body_fr": "Validation humaine, journalisation, coûts, RGPD et AI Act. Ce qui relève encore de la formation, et ce qui relève d'une mission.",
-          "body_en": "Human approval, logging, costs, GDPR and AI Act. What still belongs to training, and what belongs to an engagement."
-        }
-      ]
+      "answer_fr": "Trois niveaux, trois publics. Le niveau 1 : équipes métier qui commencent avec Claude. Le niveau 2 : utilisateurs réguliers et référents qui veulent le brancher à leurs outils. Le niveau 3 : profils techniques qui construisent des systèmes IA. Le cadrage décide du niveau, ou de l'enchaînement de deux.",
+      "answer_en": "Three levels, three audiences. Level 1: business teams starting out with Claude. Level 2: regular users and champions who want to connect it to their tools. Level 3: technical profiles who build AI systems. Scoping decides the level, or the sequence of two levels."
     },
     {
       "type": "editorial-prose",
-      "background": "paper-2",
-      "html_fr": "<h2>Formation Claude Code : pour les équipes techniques</h2>\n<p>Claude Code est l'outil d'Anthropic pour travailler avec Claude dans un dépôt de code : terminal, éditeur, application de bureau ou navigateur. Le parcours application et CLI du niveau 3 se fait sur votre propre code : donner le contexte du projet, découper une demande, relire les modifications, décider de ce qui passe en revue humaine. Pour le coût, la sécurité et le déploiement côté entreprise, voir le guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code en entreprise</a>. Et si vous voulez apprendre à développer un projet avec l'IA sans être développeur, la <a href=\"/formations/claude-code\">formation Claude Code</a> a son propre parcours tout public.</p>\n<h2>Formation Claude Platform : construire avec l'API</h2>\n<p>Le parcours plateforme vise les équipes qui appellent Claude depuis leur produit ou leurs automatisations. On y travaille l'API Messages, les outils donnés au modèle et la boucle qui les exécute, puis on compare deux façons de faire tourner un agent : écrire sa boucle, ou s'appuyer sur un cadre d'exécution (harness) qui la fournit.</p>\n<h2>Formation agent IA : savoir cadrer avant de construire</h2>\n<p>Un agent IA est un modèle à qui l'on donne des outils et une tâche, et qui décide lui-même des étapes. Le plus dur n'est pas le code : il faut décider ce qu'il a le droit de faire seul, ce qui demande une validation, et comment on mesure qu'il fait bien son travail. Le niveau 3 commence par ce cadrage, puis construit un prototype. Pour un parcours centré sur l'agent, avec une voie sans code, voyez la <a href=\"/formations/agents-ia\">formation agents IA</a>. Pour la mise en production, voir le service <a href=\"/services/agents-ia\">agents IA</a> ; pour le cadre de déploiement complet, le <a href=\"/ressources/guides/claude-pme\">guide Claude pour PME</a>.</p>\n<p>Pour automatiser des flux entre vos outils, voir la <a href=\"/formations/automatisation\">formation automatisation et IA</a>.</p>\n<p>Sources : <a href=\"https://claude.com/product/overview\" rel=\"noopener\">claude.com</a>, <a href=\"https://support.claude.com\" rel=\"noopener\">support.claude.com</a>, <a href=\"https://platform.claude.com/docs/en/intro\" rel=\"noopener\">platform.claude.com</a> et <a href=\"https://code.claude.com/docs/en/overview\" rel=\"noopener\">code.claude.com</a>, dont la page sur les <a href=\"https://code.claude.com/docs/en/permission-modes\" rel=\"noopener\">modes de permission</a>. Le programme est remis à jour au cadrage.</p>",
-      "html_en": "<h2>Claude Code training: for technical teams</h2>\n<p>Claude Code is Anthropic's tool for working with Claude in a code repository. It runs in the terminal, in the code editor, in the desktop app and in the browser. The app and CLI track of level 3 runs on your own code: giving the project context, breaking down a request, reviewing changes, deciding what goes to human review. What matters is keeping code the team still understands, not saving time on a demo. For cost, security and company-wide rollout, see the guide <a href=\"/ressources/guides/claude-code-entreprise\">Claude Code in business</a>.</p>\n<h2>Claude Platform training: building with the API</h2>\n<p>The platform track is for teams that call Claude from their product or their automations. It covers the Messages API, the tools you give the model and the loop that runs them. It also compares two ways of running an agent: writing your own loop, or relying on a harness that provides it.</p>\n<h2>AI agent training: scope before you build</h2>\n<p>An AI agent is a model given tools and a task, which decides the steps itself. The hard part is not the code. You have to decide what it may do alone, what needs approval, and how you measure that it does its job well. Level 3 starts with that scope, then builds a prototype. For a path centred on the agent, with a no-code track, see the <a href=\"/formations/agents-ia\">AI agents training</a>. For shipping to production, see our <a href=\"/services/agents-ia\">AI agents</a> service. For the full rollout framework, see the <a href=\"/ressources/guides/claude-pme\">Claude guide for SMBs</a>.</p>\n<p>Other topics: <a href=\"/formations/automatisation\">automation training</a> and AI.</p>\n<p>Sources re-read on 5 October 2026, in Anthropic's documentation: <a href=\"https://claude.com/product/overview\" rel=\"noopener\">claude.com</a>, <a href=\"https://support.claude.com\" rel=\"noopener\">support.claude.com</a>, <a href=\"https://platform.claude.com/docs/en/intro\" rel=\"noopener\">platform.claude.com</a> and <a href=\"https://code.claude.com/docs/en/overview\" rel=\"noopener\">code.claude.com</a>. These products change quickly: the programme is updated during scoping.</p>"
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
+      "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce qui a changé dans Claude, et ce que la formation en fait</h2>\n<p>Claude change vite. Une formation montée sur la version de janvier enseigne aujourd'hui des écrans qui n'existent plus. Trois changements entrent dans le programme : un seul Claude, des documents et des maquettes inclus partout, des skills déployables pour toute l'équipe.</p>\n<p>Depuis le 16 septembre 2026, le chat et Cowork fusionnent : Claude décide seul si une demande appelle une réponse rapide ou une tâche complète. Les équipes doivent donc savoir régler son autonomie et relire ce qu'il a fait. Le détail est dans la page <a href=\"/ressources/guides/claude-cowork\">Claude Cowork est désormais Claude</a>.</p>\n<p>Claude Docs, Claude Slides et <a href=\"/ressources/guides/claude-design\">Claude Design</a> sont inclus dans toutes les offres, Free comprise. Claude Design n'a pas de quota séparé : il consomme celui du plan. Pour une équipe commerciale ou marketing, c'est souvent le premier gain visible, parce qu'un deck ou une fiche d'une page se reprend directement dans Claude.</p>\n<p>Un skill écrit par une personne reste le sien par défaut. Sur Team et Enterprise, le propriétaire peut en déployer un pour toute l'organisation ; un <a href=\"/ressources/guides/claude-plugins-entreprise\">plugin</a> sert à cibler un groupe et à livrer skills et connecteurs ensemble. Le niveau 2 forme à ce circuit, de l'écriture à la diffusion.</p>\n<h2>Quand il vaut mieux une mission qu'une formation</h2>\n<p>La mise en production d'un agent, ses tests de charge et sa supervision : c'est une mission d'<a href=\"/services/agents-ia\">agents IA</a>. Le paramétrage complet de votre organisation Claude, des connecteurs et des droits : c'est une mission d'<a href=\"/services/integration-claude\">intégration de Claude</a>. La formation peut précéder ces missions ou les suivre ; elle ne les remplace pas. Pour former toute l'entreprise, direction, équipes et référent, sur l'assistant de votre choix, voyez la <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a>.</p>\n<p>Pour le financement, le guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA</a> décrit le circuit avec ses sources officielles.</p>",
-      "html_en": "<h2>What the training covers in October 2026</h2>\n<p>Claude changes fast. A course built on the January version now teaches screens that no longer exist. Three recent changes are built into the programme.</p>\n<p>First, one Claude. Since 16 September 2026, chat and Cowork are merging: Claude decides by itself whether a request calls for a quick answer or a full task. Teams must know how to set its autonomy and review what it did. Details in our page <a href=\"/ressources/guides/claude-cowork\">Claude Cowork is now Claude</a>.</p>\n<p>Next, documents, presentations and mock-ups. Claude Docs, Claude Slides and <a href=\"/ressources/guides/claude-design\">Claude Design</a> are included in every plan, Free included. Claude Design has no separate quota: it draws on your plan's limits. For a sales or marketing team, it is often the first visible gain, because a deck or one-pager can be reworked directly in Claude.</p>\n<p>Finally, skills and plugins for the team. A skill written by one person stays theirs by default. On Team and Enterprise, an owner can provision one for the whole organisation; a <a href=\"/ressources/guides/claude-plugins-entreprise\">plugin</a> targets a given group and ships skills and connectors together. Level 2 trains on that circuit, from writing to rollout.</p>\n<h2>What the training does not cover</h2>\n<p>Putting an agent into production, load testing and supervising it: that is an <a href=\"/services/agents-ia\">AI agents</a> engagement, not training. Fully configuring your Claude organisation, connectors and rights: that is a <a href=\"/services/integration-claude\">Claude integration</a> engagement. Training can come before or after these engagements; it does not replace them. To train the whole company, leadership, teams and an AI lead, on the assistant of your choice, see the <a href=\"/formations/ia-entreprise\">in-company AI training</a>.</p>\n<p>The funding circuit for AI training, with its dated official sources, is described in the guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training</a>.</p>"
+      "anchor": "niveaux",
+      "html_fr": "<h2>Les trois niveaux de la formation Claude</h2>\n<p>On choisit un niveau, ou deux enchaînés, selon le point de départ de l'équipe.</p>\n<h3 id=\"niveau-1\">Niveau 1 : utiliser Claude</h3><p>Rédiger une consigne, organiser le travail en projets, reconnaître une réponse inventée et savoir quelles données ne pas partager.</p>\n<p><a href=\"/ressources/guides/claude-ia#formation-claude-niveau-1\">Objectifs et programme du niveau 1</a></p>\n<h3 id=\"niveau-2\">Niveau 2 : brancher Claude à vos outils</h3><p>Relier Claude aux outils par des connecteurs, écrire un skill pour une tâche récurrente, confier une tâche complète, fixer les règles d'usage.</p>\n<p><a href=\"/ressources/guides/claude-ia#formation-claude-niveau-2\">Objectifs et programme du niveau 2</a></p>\n<h3 id=\"niveau-3\">Niveau 3 : développer des systèmes IA</h3><p>Cadrer un agent, construire un prototype avec l'API ou Claude Code, écrire des cas de test, lister ce qui manque avant la production.</p>\n<p><a href=\"/ressources/guides/claude-ia#formation-claude-niveau-3\">Objectifs et programme du niveau 3</a></p>",
+      "html_en": "<h2>The three levels of the Claude training</h2>\n<p>We pick one level, or two in sequence, depending on where the team starts.</p>\n<h3 id=\"niveau-1\">Level 1: use Claude</h3><p>Write a prompt, organise work in projects, spot an invented answer and know which data not to share.</p>\n<p><a href=\"/ressources/guides/claude-ia#formation-claude-niveau-1\">Objectives and programme of level 1</a></p>\n<h3 id=\"niveau-2\">Level 2: connect Claude to your tools</h3><p>Link Claude to tools through connectors, write a skill for a recurring task, hand over a complete task and set the usage rules.</p>\n<p><a href=\"/ressources/guides/claude-ia#formation-claude-niveau-2\">Objectives and programme of level 2</a></p>\n<h3 id=\"niveau-3\">Level 3: develop AI systems</h3><p>Scope an agent, build a prototype with the API or Claude Code, write a test set and list what is missing before production.</p>\n<p><a href=\"/ressources/guides/claude-ia#formation-claude-niveau-3\">Objectives and programme of level 3</a></p>"
     },
     {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "kicker_fr": "§ Les autres options",
-      "kicker_en": "§ The other options",
-      "heading_fr": "Formation Waimia, ressources gratuites ou session inter-entreprises : comment choisir",
-      "heading_en": "Waimia training, free resources or long course: how to choose",
-      "caption_fr": "Claude Academy est l'offre de formation gratuite d'Anthropic.",
-      "caption_en": "Waimia's reading as of 5 October 2026. Claude Academy is Anthropic's free training offer (Claude Code documentation, read on 5 October 2026).",
-      "columns_fr": [
-        "Option",
-        "Pour qui",
-        "Ce que vous obtenez",
-        "Limite"
-      ],
-      "columns_en": [
-        "Option",
-        "For whom",
-        "What you get",
-        "Limit"
-      ],
-      "rows_fr": [
-        [
-          "Claude Academy (Anthropic, gratuit)",
-          "Un développeur autonome qui veut les bases de Claude Code",
-          "Des modules officiels, dont Claude Code 101 et Claude Code in Action",
-          "Rien sur vos processus, vos données ni vos règles d'usage"
-        ],
-        [
-          "Session inter-entreprises à date fixe",
-          "Une personne seule qui veut se former sans attendre son équipe",
-          "Un programme commun à plusieurs entreprises, sur des cas d'exemple",
-          "Vos documents, vos outils et vos règles d'usage n'y figurent pas"
-        ],
-        [
-          "Formation Waimia intra-entreprise",
-          "Une équipe qui doit s'en servir lundi sur ses propres tâches",
-          "Consignes, projets, skills et règles écrits sur vos cas, référent formé",
-          "Pas de session catalogue : un programme par entreprise"
-        ],
-        [
-          "Pas de formation",
-          "Une équipe de deux ou trois personnes déjà à l'aise",
-          "La checklist des 90 jours et un référent qui avance seul",
-          "Les mauvaises habitudes s'installent vite et se corrigent lentement"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Claude Academy (Anthropic, free)",
-          "A self-directed developer who wants Claude Code basics",
-          "Official modules, including Claude Code 101 and Claude Code in Action",
-          "Nothing on your processes, data or usage rules"
-        ],
-        [
-          "Long multi-company course",
-          "A developer deeply changing their practice",
-          "Several days of supervised practice, often code-oriented",
-          "A poor fit for business teams; generic examples"
-        ],
-        [
-          "Waimia in-company training",
-          "A team that must use it on Monday for its own tasks",
-          "Instructions, projects, skills and rules written on your cases, trained lead",
-          "No catalogue session: one programme per company"
-        ],
-        [
-          "No training",
-          "A team of two or three already comfortable",
-          "The 90-day checklist and a lead who moves forward alone",
-          "Bad habits set in fast and are slow to fix"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "cta-form-inline",
-      "background": "paper-2",
-      "anchor": "checklist",
-      "kicker_fr": "§ Checklist · PDF gratuit",
-      "kicker_en": "§ Checklist · free PDF",
-      "h2_fr": "Recevez la checklist des 90 jours pour déployer Claude (PDF, 5 pages)",
-      "h2_en": "Get the 90-day checklist to roll out Claude (PDF, 5 pages)",
-      "body_fr": "Le plan qu'on suit après une formation : six prérequis à cocher avant de commencer, trois phases de 30 jours, douze semaines avec un livrable par semaine et les indicateurs à remplir pour savoir si l'équipe s'en sert vraiment. À imprimer et à confier au référent.",
-      "body_en": "The plan we follow after a training course: six prerequisites to tick before starting, three 30-day phases, twelve weeks with one deliverable a week and the indicators to fill in to know whether the team really uses it. Print it and hand it to the lead. The file arrives by email, as an attachment.",
-      "submit_label_fr": "Recevoir la checklist →",
-      "submit_label_en": "Get the checklist →",
-      "hint_fr": "Un seul envoi : le PDF. La lettre mensuelle seulement si vous cochez la case.",
-      "hint_en": "One email: the PDF. The monthly newsletter only if you tick the box.",
-      "lead_magnet": "checklist-90-jours-claude"
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "kicker_fr": "§ Fiche pratique",
-      "kicker_en": "§ Practical details",
-      "heading_fr": "Prérequis, format, durée et tarif",
-      "heading_en": "Prerequisites, format, duration and price",
-      "columns_fr": [
-        "Rubrique",
-        "Détail"
-      ],
-      "columns_en": [
-        "Item",
-        "Detail"
-      ],
-      "rows_fr": [
-        [
-          "Prérequis",
-          "Un compte Claude par participant, sur une offre professionnelle pour travailler sur des documents d'entreprise. Niveau 3 : Git et un terminal"
-        ],
-        [
-          "Format",
-          "Séances en intra-entreprise, à distance ou dans vos locaux. Les exercices reprennent vos projets Claude, vos documents et les consignes que l'équipe écrit déjà."
-        ],
-        [
-          "Durée",
-          "{{prix.formation.f1.heures}} heures pour un niveau ; {{prix.formation.f2.heures}} heures pour enchaîner deux niveaux ou suivre un parcours complet du niveau 3. Le découpage est arrêté au cadrage"
-        ],
-        [
-          "Tarif",
-          "Session de {{prix.formation.f1.heures}} heures : {{prix.formation.f1}} € HT {{prix.formation.base}}. Session de {{prix.formation.f2.heures}} heures : {{prix.formation.f2}} € HT {{prix.formation.base}}."
-        ],
-        [
-          "Formateur",
-          "Simon Beros, fondateur de Waimia. Il déploie Claude, ses skills et ses agents chez des PME, et forme sur ce qu'il utilise en mission."
-        ],
-        [
-          "Organisme",
-          "Akigora, organisme certifié Qualiopi"
-        ],
-        [
-          "Financement",
-          "Selon votre OPCO. On vérifie la prise en charge avec vous au cadrage"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Prerequisites",
-          "One Claude account per participant, on a business plan to work on company documents. Level 3: Git and a terminal"
-        ],
-        [
-          "Format",
-          "In-company sessions, remote or at your premises. Exercises reuse your Claude projects, your documents and the instructions the team already writes."
-        ],
-        [
-          "Duration",
-          "{{prix.formation.f1.heures}} hours for one level; {{prix.formation.f2.heures}} hours to chain two levels or follow a full level 3 track. The split is set during scoping"
-        ],
-        [
-          "Price",
-          "{{prix.formation.f1.heures}} hours session: {{prix.formation.f1.en}} € ex VAT {{prix.formation.base.en}}. {{prix.formation.f2.heures}} hours session: {{prix.formation.f2.en}} € ex VAT {{prix.formation.base.en}}."
-        ],
-        [
-          "Trainer",
-          "Simon Beros, founder of Waimia. He rolls out Claude, its skills and its agents at SMEs, and trains on what he uses on engagements."
-        ],
-        [
-          "Training organisation",
-          "Akigora, a Qualiopi-certified training organisation"
-        ],
-        [
-          "Funding",
-          "Depends on your OPCO. We check funding with you at scoping"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "related-cards-band",
-      "background": "paper-2",
-      "kicker_fr": "§ Pour aller plus loin",
-      "kicker_en": "§ Go further",
-      "cards": [
+      "type": "deliverables-grid",
+      "background": "paper-3",
+      "layout": "rows-divided",
+      "kicker_fr": "§ Ce que vous obtenez",
+      "kicker_en": "§ What you get",
+      "title_fr": "Ce que vous obtenez à chaque niveau",
+      "title_en": "What you get at each level",
+      "lead_fr": "Pas de diplôme, pas de quiz : on juge une formation à ce que les participants font le lundi suivant.",
+      "lead_en": "No diploma, no quiz: a training is judged by what participants do the following Monday.",
+      "items": [
         {
-          "kicker_fr": "Service",
-          "kicker_en": "Service",
-          "title_fr": "Claude en entreprise",
-          "title_en": "Claude in business",
-          "lead_fr": "Offre, connecteurs, skills, charte et référent formé.",
-          "lead_en": "Plan, connectors, skills, policy and trained lead.",
-          "href": "/services/integration-claude"
+          "title_fr": "Niveau 1 : utiliser Claude",
+          "title_en": "Level 1: use Claude",
+          "body_fr": "Une bibliothèque de consignes pour vos tâches, un projet configuré par participant, une fiche de règles d'usage.",
+          "body_en": "A prompt library for your tasks, one configured project per participant, a usage rules sheet.",
+          "format_fr": "ÉQUIPES MÉTIER",
+          "format_en": "BUSINESS TEAMS",
+          "duration_fr": "{{prix.formation.f1.heures}} heures",
+          "duration_en": "{{prix.formation.f1.heures}} hours"
         },
         {
-          "kicker_fr": "Guide",
-          "kicker_en": "Guide",
-          "title_fr": "Plugins Claude en entreprise",
-          "title_en": "Claude plugins in business",
-          "lead_fr": "Diffuser skills et connecteurs à toute une équipe.",
-          "lead_en": "Roll out skills and connectors to a whole team.",
-          "href": "/ressources/guides/claude-plugins-entreprise"
+          "title_fr": "Niveau 2 : brancher Claude à vos outils",
+          "title_en": "Level 2: connect Claude to your tools",
+          "body_fr": "Un projet d'équipe partagé, un skill écrit pour une tâche récurrente, une tâche complète documentée, les règles d'usage de l'équipe.",
+          "body_en": "A shared team project, a skill written for a recurring task, a documented complete task, the team's usage rules.",
+          "format_fr": "RÉFÉRENTS",
+          "format_en": "CHAMPIONS",
+          "duration_fr": "{{prix.formation.f1.heures}} heures si le niveau 1 est acquis, {{prix.formation.f2.heures}} heures pour enchaîner les niveaux 1 et 2",
+          "duration_en": "{{prix.formation.f1.heures}} hours if level 1 is in place, {{prix.formation.f2.heures}} hours to chain levels 1 and 2"
         },
         {
-          "kicker_fr": "Formation",
-          "kicker_en": "Training",
-          "title_fr": "Formation ChatGPT",
-          "title_en": "ChatGPT training",
-          "lead_fr": "Les trois mêmes niveaux, sur ChatGPT et OpenAI Platform.",
-          "lead_en": "The same three levels, on ChatGPT and OpenAI Platform.",
-          "href": "/formations/chatgpt"
+          "title_fr": "Niveau 3 : développer des systèmes IA",
+          "title_en": "Level 3: develop AI systems",
+          "body_fr": "Un prototype fonctionnel sur un cas de l'entreprise, son cadrage écrit, un jeu de cas de test, la liste de ce qui reste avant la production.",
+          "body_en": "A working prototype on a company case, its written scope, a test set, the list of what remains before production.",
+          "format_fr": "PROFILS TECHNIQUES",
+          "format_en": "TECHNICAL PROFILES",
+          "duration_fr": "{{prix.formation.f2.heures}} heures pour un parcours complet avec prototype, {{prix.formation.f1.heures}} heures pour une initiation à un seul parcours",
+          "duration_en": "{{prix.formation.f2.heures}} hours for a full track with prototype, {{prix.formation.f1.heures}} hours for an introduction to a single track"
+        }
+      ]
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "reveal_mode": "cursor",
+      "fig_num": "Fig. 02",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Work",
+      "spec_fr": "Cas publiés · skills pour agent Claude livrés · la fiche ne décrit pas de formation à Claude",
+      "spec_en": "Published cases · skills for a Claude agent delivered · the case page does not describe Claude training",
+      "h2_fr": "Des skills pour agent Claude déjà livrés : deux cas publiés",
+      "h2_en": "Skills for a Claude agent already delivered: two published cases",
+      "case_label_fr": "CAS",
+      "case_label_en": "CASE",
+      "sector_label_fr": "Secteur · Durée",
+      "sector_label_en": "Sector · Duration",
+      "impact_label_fr": "Ce que dit la fiche",
+      "impact_label_en": "What the case page says",
+      "cases": [
+        {
+          "ref": "cases/createca"
+        },
+        {
+          "ref": "cases/amploi"
+        }
+      ],
+      "all_label_fr": "Voir toutes les réalisations →",
+      "all_label_en": "See all work →",
+      "all_href": "/cas-clients"
+    },
+    {
+      "type": "editorial-timeline",
+      "background": "paper-2",
+      "orientation": "vertical",
+      "numbered": true,
+      "eyebrow_fr": "§ Méthode et délais",
+      "eyebrow_en": "§ Method and lead times",
+      "title_fr": "Du premier échange à la première séance",
+      "title_en": "From the first call to the first session",
+      "events": [
+        {
+          "num": "01",
+          "title_fr": "Audit gratuit",
+          "title_en": "Free audit",
+          "meta_fr": "45 minutes",
+          "meta_en": "45 minutes",
+          "body_fr": "On repère les tâches à confier à Claude et le niveau de départ de l'équipe, et on vous dit si une formation est utile.",
+          "body_en": "We spot the tasks to hand to Claude and the team's starting level, and tell you whether training is useful."
+        },
+        {
+          "num": "02",
+          "title_fr": "Cadrage",
+          "title_en": "Scoping",
+          "meta_fr": "Programme et devis",
+          "meta_en": "Programme and quote",
+          "body_fr": "Le niveau, ou l'enchaînement de deux, et le découpage des séances sont arrêtés. Le programme se monte sur vos tâches.",
+          "body_en": "The level, or the sequence of two, and how sessions are split are fixed. The programme is built on your tasks."
+        },
+        {
+          "num": "03",
+          "title_fr": "Financement",
+          "title_en": "Funding",
+          "meta_fr": "Avant tout engagement",
+          "meta_en": "Before any commitment",
+          "body_fr": "La formation passe par Akigora, certifié Qualiopi. On vérifie avec vous la prise en charge par votre OPCO.",
+          "body_en": "The training runs through Akigora, Qualiopi-certified. We check with you what your OPCO covers."
+        },
+        {
+          "num": "04",
+          "title_fr": "Séances en intra",
+          "title_en": "In-company sessions",
+          "meta_fr": "{{prix.formation.f1.heures}} ou {{prix.formation.f2.heures}} heures",
+          "meta_en": "{{prix.formation.f1.heures}} or {{prix.formation.f2.heures}} hours",
+          "body_fr": "À distance ou dans vos locaux, sur vos projets Claude, vos documents et les consignes que l'équipe écrit déjà.",
+          "body_en": "Remote or at your premises, on your Claude projects, your documents and the prompts the team already writes."
+        },
+        {
+          "num": "05",
+          "title_fr": "Après la formation",
+          "title_en": "After the training",
+          "meta_fr": "Référent formé",
+          "meta_en": "Trained champion",
+          "body_fr": "Consignes, projets, skills et règles d'usage restent écrits sur vos cas, et un référent est formé pour la suite.",
+          "body_en": "Prompts, projects, skills and usage rules stay written on your cases, and a champion is trained for what follows."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "kicker_fr": "§ Prix et format",
+      "kicker_en": "§ Price and format",
+      "h2_fr": "Prix de la formation Claude",
+      "h2_en": "Price of the Claude training",
+      "lede_fr": "{{prix.formation.note}}. Le découpage entre les niveaux est arrêté au cadrage.",
+      "lede_en": "{{prix.formation.note.en}}. How the levels are split is fixed at scoping.",
+      "tiers": [
+        {
+          "name_fr": "Session courte",
+          "name_en": "Short session",
+          "price": "{{prix.formation.f1}} €",
+          "period_fr": "{{prix.formation.f1.heures}} h · HT, {{prix.formation.base}}",
+          "period_en": "{{prix.formation.f1.heures}} h · ex VAT, {{prix.formation.base.en}}",
+          "features_fr": [
+            "Un niveau, ou une initiation à un seul parcours du niveau 3",
+            "Niveau 1 : un compte Claude par participant, aucun prérequis technique",
+            "Niveau 2 : le niveau 1 ou une pratique régulière, et les droits pour activer des connecteurs",
+            "En intra, à distance ou dans vos locaux, sur vos projets et vos documents"
+          ],
+          "features_en": [
+            "One level, or an introduction to a single level 3 track",
+            "Level 1: a Claude account per participant, no technical prerequisite",
+            "Level 2: level 1 or regular practice, and the rights to enable connectors",
+            "In-company, remote or at your premises, on your projects and documents"
+          ],
+          "cta": {
+            "label_fr": "Recevoir un programme et un devis →",
+            "label_en": "Request a programme and a quote →",
+            "href": "/contact?offer=formation-claude&intent=formation",
+            "variant": "ghost"
+          }
+        },
+        {
+          "name_fr": "Session longue",
+          "name_en": "Long session",
+          "price": "{{prix.formation.f2}} €",
+          "period_fr": "{{prix.formation.f2.heures}} h · HT, {{prix.formation.base}}",
+          "period_en": "{{prix.formation.f2.heures}} h · ex VAT, {{prix.formation.base.en}}",
+          "features_fr": [
+            "Deux niveaux enchaînés, ou un parcours complet du niveau 3 avec prototype",
+            "Niveau 3 : Git et un terminal, Python ou TypeScript pour la plateforme, un compte Claude Platform ou un accès à Claude Code",
+            "Formateur : Simon Beros, fondateur de Waimia, qui forme sur ce qu'il utilise en mission",
+            "Organisme : Akigora, certifié Qualiopi"
+          ],
+          "features_en": [
+            "Two levels in sequence, or a full level 3 track with prototype",
+            "Level 3: Git and a terminal, Python or TypeScript for the platform, a Claude Platform account or access to Claude Code",
+            "Trainer: Simon Beros, founder of Waimia, who trains on what he uses on engagements",
+            "Provider: Akigora, Qualiopi-certified"
+          ],
+          "cta": {
+            "label_fr": "Recevoir un programme et un devis →",
+            "label_en": "Request a programme and a quote →",
+            "href": "/contact?offer=formation-claude&intent=formation",
+            "variant": "primary"
+          },
+          "featured": true
+        }
+      ],
+      "footnote_fr": "Pas de session catalogue à date fixe : le programme, niveaux compris, est construit pour votre entreprise. Une prise en charge par votre OPCO se vérifie au cadrage.",
+      "footnote_en": "No fixed-date catalogue session: the programme, levels included, is built for your company. Funding by your OPCO is checked at scoping."
+    },
+    {
+      "type": "testimonial-block",
+      "background": "paper-3",
+      "layout": "rows",
+      "kicker_fr": "§ Cas client publié · formation de l'équipe à gérer son site, pas à Claude",
+      "kicker_en": "§ Published client case · team trained to run its site, not on Claude",
+      "h2_fr": "Une équipe formée pour gérer son site seule",
+      "h2_en": "A team trained to run its site on its own",
+      "testimonials": [
+        {
+          "quote_fr": "Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même. La migration vers WordPress a tout changé.",
+          "quote_en": "The site is finally fast, under 3 seconds, navigation is pleasant, and I manage everything myself. Migrating to WordPress changed everything.",
+          "author": "Fondateur de Balzeo",
+          "role_fr": "E-commerce écoresponsable",
+          "role_en": "Eco-friendly e-commerce",
+          "company": "Balzeo"
         }
       ]
     },
@@ -838,22 +408,16 @@
           "a_en": "Level 1 if the team is discovering Claude or uses it now and then. Level 2 if it uses it every week and wants to connect it to its tools. Level 3 for developers building with the API or Claude Code. The free audit checks the starting level."
         },
         {
-          "q_fr": "Pourquoi une formation Claude et pas une formation IA générale ?",
-          "q_en": "Why Claude training rather than general AI training?",
-          "a_fr": "Parce qu'on forme sur l'outil que l'équipe va réellement utiliser, avec ses fonctions propres. Les principes (consigne, relecture, données) se transposent à d'autres assistants. Si votre entreprise utilise ChatGPT, la formation ChatGPT suit les trois mêmes niveaux.",
-          "a_en": "Because we train on the tool the team will actually use, with its own features. The principles (instruction, review, data) carry over to other assistants. If your company uses ChatGPT, the ChatGPT training follows the same three levels."
+          "q_fr": "Combien coûte la formation Claude et combien de temps dure-t-elle ?",
+          "q_en": "How much does the Claude training cost and how long does it last?",
+          "a_fr": "Deux formats : {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT. {{prix.formation.note}}. Pas de session catalogue à date fixe : le programme, niveaux compris, est construit pour votre entreprise.",
+          "a_en": "Two formats: {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT, or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT. {{prix.formation.note.en}}. No fixed-date catalogue session: the programme, levels included, is built for your company."
         },
         {
-          "q_fr": "La formation Claude Code s'adresse-t-elle à des non-développeurs ?",
-          "q_en": "Is the Claude Code training for non-developers?",
-          "a_fr": "Pas au niveau 3, qui suppose d'être à l'aise avec Git et un terminal. Pour apprendre à développer un projet avec l'IA sans être développeur, il existe un parcours tout public dans la formation Claude Code. Une équipe métier qui veut seulement se servir de Claude reste aux niveaux 1 et 2, où les tâches en plusieurs étapes se font dans l'application, sans ligne de commande.",
-          "a_en": "Not at level 3, which assumes you are comfortable with Git and a terminal. The Claude Code training does offer a general track, with no developer background needed, on a real project. A business team stays at levels 1 and 2, where multi-step tasks run in the app, with no command line."
-        },
-        {
-          "q_fr": "Proposez-vous une formation agent IA ?",
-          "q_en": "Do you offer AI agent training?",
-          "a_fr": "Oui, au niveau 3. On écrit d'abord le cadrage de l'agent : périmètre, outils accessibles, actions soumises à une validation humaine. Puis on construit un prototype sur un cas de votre entreprise, avec Claude Platform ou avec Claude Code. Les niveaux 1 et 2 s'adressent aux utilisateurs : pas de développement, mais un usage encadré de Claude et de Cowork.",
-          "a_en": "Yes, at level 3. We first write the agent's scope: boundaries, accessible tools, actions that need human approval. Then we build a prototype on one of your company cases, with Claude Platform or with Claude Code. Levels 1 and 2 are for users: no development, but supervised use of Claude and Cowork."
+          "q_fr": "Peut-on faire financer la formation Claude ?",
+          "q_en": "Can the Claude training be funded?",
+          "a_fr": "Une prise en charge est possible selon votre situation, par exemple par l'opérateur de compétences dont dépend votre entreprise. Elle se vérifie au cadrage, avant tout engagement.",
+          "a_en": "Funding may be possible depending on your situation, for example through the skills operator your company belongs to. It is checked at scoping, before any commitment."
         },
         {
           "q_fr": "Faut-il un abonnement payant à Claude pour suivre la formation ?",
@@ -862,22 +426,10 @@
           "a_en": "For level 1, an account is enough, but working on company documents calls for a business plan: Free, Pro and Max fall under Anthropic's consumer terms. For level 2, we recommend a Team or Enterprise organisation: private plugin marketplaces and admin control of connectors. For the Claude Code track of level 3, you need at least a Pro plan, or a developer account on the platform: Claude Code is not included in the free plan."
         },
         {
-          "q_fr": "La formation couvre-t-elle Claude Cowork ?",
-          "q_en": "Does the training cover Claude Cowork?",
-          "a_fr": "Oui, au niveau 2 : confier une tâche complète à Claude, avec dossiers autorisés, mode d'autonomie, validations et tâches planifiées. L'intégration de Cowork à Claude se déploie offre par offre, donc on forme sur l'interface que vos équipes ont réellement le jour de la session, et on le cale au cadrage.",
-          "a_en": "Yes, at level 2: handing a whole task to Claude, with trusted folders, autonomy mode, approvals and scheduled tasks. Cowork's integration into Claude is rolling out plan by plan, so we train on the interface your teams actually have on the day, and we lock that in at scoping."
-        },
-        {
           "q_fr": "Repart-on avec un agent IA en production ?",
           "q_en": "Do we leave with an AI agent in production?",
           "a_fr": "Non, et c'est voulu. Aux niveaux 1 et 2, le livrable est un cadrage écrit et des réglages réutilisables : projets, skills, règles d'usage. Au niveau 3, c'est un prototype sur un cas de l'entreprise. Une mise en production demande tests et supervision : c'est une mission d'agents IA, pas une séance de formation.",
           "a_en": "No, and that is deliberate. At levels 1 and 2, the deliverable is a written scope and reusable settings: projects, skills, usage rules. At level 3, it is a prototype on a company case. Going to production needs testing and supervision: that is an AI agents engagement, not a training session."
-        },
-        {
-          "q_fr": "Au niveau 3, faut-il choisir entre la plateforme et Claude Code ?",
-          "q_en": "At level 3, do we have to choose between the platform and Claude Code?",
-          "a_fr": "Dans le format de {{prix.formation.f1.heures}} heures, oui : on choisit un parcours. Dans le format de {{prix.formation.f2.heures}} heures, on peut suivre un parcours jusqu'au prototype, ou voir les deux plus rapidement. C'est une recommandation : le découpage se décide au cadrage, selon ce que l'équipe doit construire.",
-          "a_en": "In the {{prix.formation.f1.heures}}-hour format, yes: you pick one track. In the {{prix.formation.f2.heures}}-hour format, you can follow one track through to a prototype, or cover both more quickly. This is a recommendation: the split is decided during scoping, based on what the team needs to build."
         },
         {
           "q_fr": "Quelles données peut-on utiliser pendant la formation ?",
@@ -886,43 +438,34 @@
           "a_en": "We decide it during scoping. By default, no exercise uses health data, payroll data or named customers: we work on real documents that are not sensitive or are anonymised. On the Free, Pro and Max plans, Anthropic's consumer terms apply."
         },
         {
-          "q_fr": "Combien coûte la formation Claude et combien de temps dure-t-elle ?",
-          "q_en": "How much does the Claude training cost and how long does it last?",
-          "a_fr": "Deux formats : {{prix.formation.f1.heures}} heures pour {{prix.formation.f1}} € HT, ou {{prix.formation.f2.heures}} heures pour {{prix.formation.f2}} € HT. {{prix.formation.note}}. Pas de session catalogue à date fixe : le programme, niveaux compris, est construit pour votre entreprise.",
-          "a_en": "Two formats: {{prix.formation.f1.heures}} hours at {{prix.formation.f1.en}} € ex VAT, or {{prix.formation.f2.heures}} hours at {{prix.formation.f2.en}} € ex VAT. {{prix.formation.note.en}}. No fixed-date catalogue session: the programme, levels included, is built for your company."
-        },
-        {
-          "q_fr": "Peut-on faire financer la formation Claude ?",
-          "q_en": "Can the Claude training be funded?",
-          "a_fr": "Une prise en charge est possible selon votre situation, par exemple par l'opérateur de compétences dont dépend votre entreprise. Elle se vérifie au cadrage, avant tout engagement.",
-          "a_en": "Funding may be possible depending on your situation, for example through the skills operator your company belongs to. It is checked at scoping, before any commitment."
+          "q_fr": "La formation Claude Code s'adresse-t-elle à des non-développeurs ?",
+          "q_en": "Is the Claude Code training for non-developers?",
+          "a_fr": "Pas au niveau 3, qui suppose d'être à l'aise avec Git et un terminal. Pour apprendre à développer un projet avec l'IA sans être développeur, il existe un parcours tout public dans la formation Claude Code. Une équipe métier qui veut seulement se servir de Claude reste aux niveaux 1 et 2, où les tâches en plusieurs étapes se font dans l'application, sans ligne de commande.",
+          "a_en": "Not at level 3, which assumes you are comfortable with Git and a terminal. The Claude Code training does offer a general track, with no developer background needed, on a real project. A business team stays at levels 1 and 2, where multi-step tasks run in the app, with no command line."
         }
       ]
     },
     {
-      "type": "footer-cta-band",
+      "type": "cta-final",
       "background": "ink",
-      "rounded": true,
-      "kicker_fr": "§ Formation",
-      "kicker_en": "§ Training",
       "h2_fr": "Le programme se monte sur vos tâches.",
       "h2_en": "The programme is built on your tasks.",
-      "subtitle_fr": "45 minutes, gratuites : on repère les tâches à confier à Claude, le niveau de départ de l'équipe, et on vous dit si une formation est utile. Finançable selon votre OPCO : la formation passe par Akigora, certifié Qualiopi, et on vérifie la prise en charge avec vous au cadrage.",
-      "subtitle_en": "45 minutes, free: we spot the tasks to hand to Claude and the team's starting level, and tell you whether training is useful. Fundable depending on your OPCO: the training goes through Akigora, Qualiopi-certified, and we check funding with you at scoping.",
-      "buttons": [
-        {
-          "label_fr": "Recevoir un programme sur mes tâches et un devis",
-          "label_en": "Request the programme and a quote",
-          "href": "/contact?offer=formation-claude&intent=formation",
-          "variant": "primary"
-        },
-        {
-          "label_fr": "Réserver l'audit gratuit",
-          "label_en": "Book the free audit",
-          "href": "/contact?offer=audit-ia-pme&intent=audit",
-          "variant": "ghost"
-        }
-      ]
+      "body_fr": "45 minutes gratuites : on repère les tâches à confier à Claude et le niveau de départ de l'équipe, puis on vous dit si une formation est utile.",
+      "body_en": "45 free minutes: we spot the tasks to hand to Claude and the team's starting level, then tell you whether training is useful.",
+      "reassurance_fr": "Finançable selon votre OPCO : la formation passe par Akigora, certifié Qualiopi.",
+      "reassurance_en": "Fundable depending on your OPCO: the training runs through Akigora, Qualiopi-certified.",
+      "cta_primary": {
+        "label_fr": "Recevoir un programme sur mes tâches et un devis",
+        "label_en": "Request a programme on my tasks and a quote",
+        "href": "/contact?offer=formation-claude&intent=formation",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "ghost"
+      }
     }
   ]
 }
