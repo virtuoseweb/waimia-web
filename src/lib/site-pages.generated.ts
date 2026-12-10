@@ -785,16 +785,6 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "pricing-cards",
-        "label": "Combien coûte une application métier sur mesure",
-        "background": "paper-2"
-      },
-      {
-        "type": "cost-already-paid",
-        "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
-        "background": "ink"
-      },
-      {
         "type": "proof-bar",
         "label": "En bref",
         "background": "paper"
@@ -805,39 +795,34 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#5",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-table",
-        "label": "Application métier ou logiciel du marché : comment décider",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#7",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple : le suivi d'interventions dans une entreprise de maintenance",
-        "background": "paper"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que nous livrons, et ce qui vous reste",
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Ne faites pas développer d'application si",
+        "type": "case-card-grid",
+        "label": "Deux livraisons sur mesure déjà publiées",
+        "background": "ink"
+      },
+      {
+        "type": "process-steps",
+        "label": "De l'audit à la première version : comment se passe un projet",
         "background": "paper"
       },
       {
-        "type": "eeat-panel",
-        "label": "#11",
-        "variant": "media"
+        "type": "pricing-cards",
+        "label": "Combien coûte une application métier sur mesure",
+        "background": "paper-2"
+      },
+      {
+        "type": "cost-already-paid",
+        "label": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
+        "background": "ink"
+      },
+      {
+        "type": "testimonial-block",
+        "label": "Une boutique que son fondateur gère lui-même",
+        "background": "paper-3"
       },
       {
         "type": "faq-accordion",
@@ -1100,24 +1085,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "tech-when-dual",
-        "label": "Quand Make est le bon choix, et quand il ne l'est pas",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#4",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple type : l'ouverture d'un dossier après la signature d'un devis",
-        "background": "paper-3"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Développement Make : ce qui est livré",
+        "label": "Développement Make : ce que nous livrons",
         "background": "paper"
+      },
+      {
+        "type": "case-card-grid",
+        "label": "Le cas publié le plus proche : un abonnement qui tourne sans intervention",
+        "background": "ink"
       },
       {
         "type": "editorial-timeline",
@@ -1125,29 +1100,19 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "Make n'est pas le bon choix si",
-        "background": "paper"
-      },
-      {
         "type": "pricing-cards",
         "label": "Prix d'une prestation Make",
         "background": "paper-2"
       },
       {
-        "type": "eeat-panel",
-        "label": "#10",
-        "variant": "media"
-      },
-      {
-        "type": "editorial-prose",
-        "label": "#11",
+        "type": "logo-marquee",
+        "label": "Plus de 3 000 applications annoncées par Make, dont ces outils que vos scénarios peuvent relier",
         "background": "paper"
       },
       {
-        "type": "cta-final",
-        "label": "Classez vos tâches avant de choisir le premier cas",
-        "background": "ink"
+        "type": "faq-accordion",
+        "label": "Agence Make : vos questions",
+        "background": "paper"
       },
       {
         "type": "related-cards-band",
@@ -1155,12 +1120,7 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "faq-accordion",
-        "label": "Questions fréquentes",
-        "background": "paper"
-      },
-      {
-        "type": "footer-cta-band",
+        "type": "cta-final",
         "label": "Commencez par la tâche qui vous coûte le plus d'heures.",
         "background": "ink"
       }
@@ -1285,25 +1245,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
-        "type": "editorial-prose",
-        "label": "#3",
-        "background": "paper-2"
-      },
-      {
-        "type": "comparison-duo",
-        "label": "Exemple type : les factures fournisseurs reçues par email",
-        "background": "paper"
-      },
-      {
-        "type": "editorial-table-block",
-        "label": "Cinq workflows n8n qu'une PME demande souvent",
-        "variant": "editorial",
-        "background": "paper-2"
-      },
-      {
         "type": "deliverables-grid",
-        "label": "Ce qui vous reste à la fin",
+        "label": "Ce que nous livrons, et qui reste à votre nom",
         "background": "paper-3"
+      },
+      {
+        "type": "case-split",
+        "label": "Ce que l'Insee observe sur l'IA dans les entreprises françaises",
+        "background": "paper-2"
       },
       {
         "type": "process-steps",
@@ -1311,30 +1260,14 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-3"
       },
       {
-        "type": "decision-list",
-        "label": "n8n n'est pas le bon choix si",
-        "background": "paper"
-      },
-      {
         "type": "pricing-cards",
         "label": "Prix d'une prestation n8n",
         "background": "paper"
       },
       {
-        "type": "editorial-table-block",
-        "label": "Cinq questions à poser à une agence n8n avant de signer",
-        "variant": "editorial",
-        "background": "paper"
-      },
-      {
-        "type": "eeat-panel",
-        "label": "#11",
-        "variant": "media"
-      },
-      {
-        "type": "cta-final",
-        "label": "Classez vos tâches avant de choisir le premier cas",
-        "background": "paper"
+        "type": "testimonial-block",
+        "label": "Un client dont l'abonnement fonctionne",
+        "background": "paper-3"
       },
       {
         "type": "faq-accordion",
@@ -1342,7 +1275,12 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
-        "type": "footer-cta-band",
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper"
+      },
+      {
+        "type": "cta-final",
         "label": "Un premier workflow n8n testé en quelques semaines, sur votre serveur.",
         "background": "ink"
       }
@@ -11971,13 +11909,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper"
       },
       {
+        "type": "editorial-prose",
+        "label": "#12",
+        "background": "paper-3"
+      },
+      {
         "type": "tech-when-dual",
         "label": "Installer n8n soi-même ou prendre n8n Cloud",
         "background": "paper-2"
       },
       {
         "type": "editorial-prose",
-        "label": "#13",
+        "label": "#14",
         "background": "paper"
       },
       {
@@ -12627,6 +12570,11 @@ export const SITE_PAGES: SitePage[] = [
       {
         "type": "editorial-prose",
         "label": "#14",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#15",
         "background": "paper"
       },
       {
@@ -13737,13 +13685,18 @@ export const SITE_PAGES: SitePage[] = [
         "background": "paper-2"
       },
       {
+        "type": "editorial-prose",
+        "label": "#11",
+        "background": "paper-2"
+      },
+      {
         "type": "decision-list",
         "label": "Les pièges à connaître avant d'activer",
         "background": "paper"
       },
       {
         "type": "editorial-prose",
-        "label": "#12",
+        "label": "#13",
         "background": "paper-2"
       },
       {
