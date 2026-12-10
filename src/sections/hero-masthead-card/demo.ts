@@ -28,4 +28,13 @@ export const demo: DemoData = {
       { num: '5 j', cap_fr: 'premier flux en prod', cap_en: 'first flow in production' },
       { num: '100 %', cap_fr: 'données chez vous', cap_en: 'data stays with you' },
     ],
+    // Fondateur sous les CTA (champ optionnel `founder`, gabarit G1).
+    founder: {
+      photo: '/images/simon/simon-beros-avatar.webp',
+      alt_fr: 'Photo de Simon Beros',
+      alt_en: 'Photo of Simon Beros',
+      name: 'Simon Beros',
+      line_fr: 'Fondateur, il réalise lui-même le projet',
+      line_en: 'Founder, he builds the project himself',
+    },
   };

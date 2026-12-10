@@ -22976,6 +22976,11 @@
         "required": false
       },
       {
+        "name": "founder",
+        "type": "unknown",
+        "required": false
+      },
+      {
         "name": "h1_en",
         "type": "string",
         "required": true
@@ -23036,6 +23041,7 @@
       "hmc__cta-sub",
       "hmc__ctas",
       "hmc__fig",
+      "hmc__founder",
       "hmc__grid",
       "hmc__kpi",
       "hmc__kpi-label",
@@ -26759,6 +26765,11 @@
         "required": false
       },
       {
+        "name": "founder",
+        "type": "unknown",
+        "required": false
+      },
+      {
         "name": "h1_en",
         "type": "string",
         "required": true
@@ -26830,6 +26841,7 @@
       "hsm-badges",
       "hsm-ctas",
       "hsm-def-kicker",
+      "hsm-founder",
       "hsm-grid",
       "hsm-illus",
       "hsm-illus-wrap",

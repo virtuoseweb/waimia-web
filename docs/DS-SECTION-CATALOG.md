@@ -3899,6 +3899,7 @@
 | `cta_secondary` | object | non |  |  |
 | `cta_sub_en` | string | non |  |  |
 | `cta_sub_fr` | string | non |  |  |
+| `founder` | unknown | non |  |  |
 | `h1_en` | string | oui |  |  |
 | `h1_fr` | string | oui |  |  |
 | `kicker_en` | string | non |  |  |
@@ -3912,7 +3913,7 @@
 
 **Tokens** : `--accent-rgb` `--accent-text` `--dur-hover` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-regular` `--fw-semibold` `--hairline` `--header-height` `--hero-chrome-above` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-lede` `--paper` `--paper-2` `--radius-lg` `--radius-pill` `--space-1` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-7` `--text-body` `--text-h1` `--text-lede` `--text-numeral-md` `--text-small` `--tracking-display` `--tracking-mono-tight` `--viewport-h`
 
-**Classes scoped** : .acc .btn .hmc .hmc__badge .hmc__badges .hmc__cta-sub .hmc__ctas .hmc__fig .hmc__grid .hmc__kpi .hmc__kpi-label .hmc__kpi-num .hmc__kpis .hmc__lede .hmc__main .hmc__media .hmc__media-svg .hmc__rail .hmc__title .signature-grid
+**Classes scoped** : .acc .btn .hmc .hmc__badge .hmc__badges .hmc__cta-sub .hmc__ctas .hmc__fig .hmc__founder .hmc__grid .hmc__kpi .hmc__kpi-label .hmc__kpi-num .hmc__kpis .hmc__lede .hmc__main .hmc__media .hmc__media-svg .hmc__rail .hmc__title .signature-grid
 
 **Dette hardcode** : 11 valeur(s) — -0.015em, -0.02em, 100%, 1px, 45%, 50%, 60%, 70%
 
@@ -4288,6 +4289,7 @@
 | `cta_secondary` | object | non |  |  |
 | `definition_kicker_en` | string | non |  |  |
 | `definition_kicker_fr` | string | non |  |  |
+| `founder` | unknown | non |  |  |
 | `h1_en` | string | oui |  |  |
 | `h1_fr` | string | oui |  |  |
 | `illustration` | unknown | non |  |  |
@@ -4303,7 +4305,7 @@
 
 **Tokens** : `--accent-rgb` `--accent-text` `--dur-hover` `--ease` `--font-display` `--font-mono` `--font-sans` `--fw-medium` `--fw-regular` `--fw-semibold` `--hairline` `--header-height` `--hero-chrome-above` `--ink` `--ink-2` `--leading-body` `--leading-h1` `--leading-lede` `--leading-relaxed` `--muted` `--paper` `--paper-2` `--paper-rgb` `--radius-lg` `--radius-pill` `--space-1` `--space-10` `--space-2` `--space-3` `--space-4` `--space-5` `--space-6` `--space-9` `--text-body` `--text-display` `--text-h1` `--text-h3` `--text-micro` `--text-small` `--tracking-body` `--tracking-display` `--tracking-mono-tight` `--viewport-h`
 
-**Classes scoped** : .acc .btn .hsm .hsm--illus .hsm--illus-left .hsm--illus-right .hsm-badge .hsm-badges .hsm-ctas .hsm-def-kicker .hsm-grid .hsm-illus .hsm-illus-wrap .hsm-kicker .hsm-lede .hsm-lede--solo .hsm-media .hsm-subtitle .hsm-text--illus .hsm-title .hsm-title--illus .masthead-bar .problem-statement__text .u-serif-accent
+**Classes scoped** : .acc .btn .hsm .hsm--illus .hsm--illus-left .hsm--illus-right .hsm-badge .hsm-badges .hsm-ctas .hsm-def-kicker .hsm-founder .hsm-grid .hsm-illus .hsm-illus-wrap .hsm-kicker .hsm-lede .hsm-lede--solo .hsm-media .hsm-subtitle .hsm-text--illus .hsm-title .hsm-title--illus .masthead-bar .problem-statement__text .u-serif-accent
 
 **Dette hardcode** : 17 valeur(s) — -0.015em, 0px, 100%, 1px, 2px, 38%, 45%, 50%
 
