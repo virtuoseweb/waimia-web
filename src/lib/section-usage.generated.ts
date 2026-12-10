@@ -122,7 +122,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "case-card-grid": {
-    "count": 45,
+    "count": 47,
     "pages": [
       "/audit-ia-pme",
       "/lp/hub",
@@ -134,7 +134,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agent-support-client",
       "/services/agent-traitement-documents",
       "/services/agents-ia",
+      "/services/applications-internes",
       "/services/audit-seo-technique",
+      "/services/automatisation-make",
       "/services/automatisation-reseaux-sociaux",
       "/services/automatisations",
       "/services/back-office-sur-mesure",
@@ -172,8 +174,9 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "case-split": {
-    "count": 5,
+    "count": 6,
     "pages": [
+      "/services/automatisation-n8n",
       "src/content/solutions/agent-marketing-commercial.mdx",
       "src/content/solutions/content-marketing-ia.mdx",
       "src/content/solutions/contenu-seo-geo-ia.mdx",
@@ -209,7 +212,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-duo": {
-    "count": 66,
+    "count": 63,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -237,10 +240,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agent-traitement-documents",
       "/services/agents-ia",
       "/services/agents-ia-open-source",
-      "/services/applications-internes",
       "/services/audit-seo-technique",
-      "/services/automatisation-make",
-      "/services/automatisation-n8n",
       "/services/automatisations",
       "/services/centralisation-donnees",
       "/services/charte-graphique-brand-book",
@@ -280,7 +280,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "comparison-table": {
-    "count": 10,
+    "count": 9,
     "pages": [
       "/lp/logiciel-metier",
       "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
@@ -290,7 +290,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/comparatifs/hermes-agent-vs-openclaw",
       "/ressources/comparatifs/site-web-intelligent-vs-wordpress",
       "/services/agent-support-client",
-      "/services/applications-internes",
       "/services/branding"
     ]
   },
@@ -421,7 +420,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "decision-list": {
-    "count": 103,
+    "count": 100,
     "pages": [
       "/demonstrations/avant-apres",
       "/demonstrations/site-web-intelligent",
@@ -474,10 +473,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agent-vocal-ia",
       "/services/agents-ia",
       "/services/agents-ia-open-source",
-      "/services/applications-internes",
       "/services/audit-seo-technique",
-      "/services/automatisation-make",
-      "/services/automatisation-n8n",
       "/services/automatisation-reseaux-sociaux",
       "/services/automatisations",
       "/services/back-office-sur-mesure",
@@ -852,7 +848,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 532,
+    "count": 530,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -957,10 +953,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agent-vocal-ia",
       "/services/agents-ia",
       "/services/agents-ia-open-source",
-      "/services/applications-internes",
       "/services/audit-seo-technique",
-      "/services/automatisation-make",
-      "/services/automatisation-n8n",
       "/services/automatisation-reseaux-sociaux",
       "/services/automatisations",
       "/services/back-office-sur-mesure",
@@ -1023,7 +1016,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 184,
+    "count": 182,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -1107,7 +1100,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/taches-a-automatiser-pme",
       "/ressources/guides/tutoriel-make-tri-emails-claude",
       "/services/agent-vocal-ia",
-      "/services/automatisation-n8n",
       "/services/base-de-connaissance-ia",
       "/services/consultant-ia-claude",
       "/services/integration-chatgpt-openai",
@@ -1146,7 +1138,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "eeat-panel": {
-    "count": 58,
+    "count": 55,
     "pages": [
       "/audit-ia-pme",
       "/services/agent-qualification-leads",
@@ -1155,10 +1147,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agent-vocal-ia",
       "/services/agents-ia",
       "/services/agents-ia-open-source",
-      "/services/applications-internes",
       "/services/audit-seo-technique",
-      "/services/automatisation-make",
-      "/services/automatisation-n8n",
       "/services/automatisation-reseaux-sociaux",
       "/services/automatisations",
       "/services/back-office-sur-mesure",
@@ -1466,7 +1455,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 187,
+    "count": 185,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1592,8 +1581,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agents-ia-open-source",
       "/services/applications-internes",
       "/services/audit-seo-technique",
-      "/services/automatisation-make",
-      "/services/automatisation-n8n",
       "/services/automatisation-reseaux-sociaux",
       "/services/automatisations",
       "/services/back-office-sur-mesure",
@@ -2067,6 +2054,12 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "src/pages/ressources/outils/grille-taches-a-automatiser.astro"
     ]
   },
+  "logo-marquee": {
+    "count": 1,
+    "pages": [
+      "/services/automatisation-make"
+    ]
+  },
   "market-cases": {
     "count": 4,
     "pages": [
@@ -2311,7 +2304,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 83,
+    "count": 84,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2380,6 +2373,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agent-vocal-ia",
       "/services/agents-ia",
       "/services/agents-ia-open-source",
+      "/services/applications-internes",
       "/services/automatisation-n8n",
       "/services/consultant-ia-claude",
       "/services/developpement-sur-mesure",
@@ -2491,7 +2485,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "related-cards-band": {
-    "count": 135,
+    "count": 136,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -2601,6 +2595,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/agents-ia",
       "/services/agents-ia-open-source",
       "/services/automatisation-make",
+      "/services/automatisation-n8n",
       "/services/base-de-connaissance-ia",
       "/services/consultant-ia-claude",
       "/services/ia-marketing",
@@ -2740,7 +2735,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "tech-when-dual": {
-    "count": 67,
+    "count": 66,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -2799,7 +2794,6 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/rgpd-agents-ia-checklist",
       "/ressources/guides/rpa-ou-agent-ia",
       "/ressources/guides/taches-a-automatiser-pme",
-      "/services/automatisation-make",
       "/services/base-de-connaissance-ia",
       "/services/integration-chatgpt-openai",
       "/services/integration-claude",
@@ -2809,6 +2803,13 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/services/sur-mesure-headless",
       "/services/webflow",
       "/services/wordpress"
+    ]
+  },
+  "testimonial-block": {
+    "count": 2,
+    "pages": [
+      "/services/applications-internes",
+      "/services/automatisation-n8n"
     ]
   },
   "use-case-index": {
