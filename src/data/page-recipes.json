@@ -182,11 +182,12 @@
         "maxConsecutiveText": 2,
         "distinctOpening": 5
       },
-      "pages": [],
-      "targets": [
+      "pages": [
         "src/content/services/automatisations/automatisation-n8n.json",
         "src/content/services/automatisation-make.json",
-        "src/content/services/applications-internes.json",
+        "src/content/services/applications-internes.json"
+      ],
+      "targets": [
         "src/content/services/seo-geo-contenu.json",
         "src/content/services/agents-ia/agent-support-client.json",
         "src/content/formations/claude.json"
