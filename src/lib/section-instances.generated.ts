@@ -808,8 +808,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 13,
-      "label": "Un cas en cours, et le projet interne qui pose les garde-fous",
+      "index": 4,
+      "label": "Un cas en cours, sans chiffre publié, et le projet interne qui pose les garde-fous",
       "background": "ink"
     },
     {
@@ -988,8 +988,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
-      "index": 7,
-      "label": "Trois projets de ce volet",
+      "index": 4,
+      "label": "Le cas publié le plus proche : un artisan passé de la page 6 à la page 1 de Google en référencement local",
       "background": "ink"
     },
     {
@@ -1062,6 +1062,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/wordpress",
       "index": 10,
       "label": "Deux sites WordPress livrés : une boutique migrée, un média payant",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/claude.json",
+      "slug": "claude",
+      "route": "src/content/formations/claude.json",
+      "index": 5,
+      "label": "Des skills pour agent Claude déjà livrés : deux cas publiés",
       "background": "ink"
     },
     {
@@ -1281,6 +1290,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/agent-sav-architecture.json",
+      "slug": "agent-sav-architecture",
+      "route": "/ressources/guides/agent-sav-architecture",
+      "index": 16,
+      "label": "Exemple : le SAV d'un distributeur B2B",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/claude-code-entreprise.json",
       "slug": "claude-code-entreprise",
       "route": "/ressources/guides/claude-code-entreprise",
@@ -1367,15 +1385,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/agent-qualification-leads",
       "index": 4,
       "label": "Exemple : les demandes du site d'une PME de services",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 10,
-      "label": "Exemple : le SAV d'un distributeur B2B",
       "background": "paper"
     },
     {
@@ -1605,15 +1614,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/seo-geo-contenu.json",
-      "slug": "seo-geo-contenu",
-      "route": "/services/seo-geo-contenu",
-      "index": 4,
-      "label": "Exemple : la page service d'une PME de maintenance",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
@@ -1805,15 +1805,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 5,
-      "label": "Chatbot à règles ou agent conversationnel IA : lequel pour votre service client",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/branding.json",
       "slug": "branding",
       "route": "/services/branding",
@@ -1846,7 +1837,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 14,
+      "index": 7,
       "label": "Ce que vous coûtent les mêmes questions, année après année",
       "background": "paper-2"
     },
@@ -2064,7 +2055,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/agent-sav-architecture.json",
       "slug": "agent-sav-architecture",
       "route": "/ressources/guides/agent-sav-architecture",
-      "index": 14,
+      "index": 19,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "ink"
     },
@@ -2073,7 +2064,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/audit-geo-pme.json",
       "slug": "audit-geo-pme",
       "route": "/ressources/guides/audit-geo-pme",
-      "index": 15,
+      "index": 16,
       "label": "Où en est votre entreprise avec l'IA ?",
       "background": "ink"
     },
@@ -2199,9 +2190,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 17,
-      "label": "Où en est votre entreprise avec l'IA ?",
-      "background": "paper"
+      "index": 10,
+      "label": "Combien de demandes identiques recevez-vous chaque semaine ?",
+      "background": "ink"
     },
     {
       "collection": "services",
@@ -2349,6 +2340,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/seo-geo-contenu.json",
+      "slug": "seo-geo-contenu",
+      "route": "/services/seo-geo-contenu",
+      "index": 10,
+      "label": "Vos pages répondent-elles aux questions de vos clients ?",
+      "background": "ink"
+    },
+    {
+      "collection": "services",
       "file": "services/sequences-de-suivi.json",
       "slug": "sequences-de-suivi",
       "route": "/services/sequences-de-suivi",
@@ -2426,6 +2426,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude-code.json",
       "index": 8,
       "label": "Où en est votre entreprise avec l'IA ?",
+      "background": "ink"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/claude.json",
+      "slug": "claude",
+      "route": "src/content/formations/claude.json",
+      "index": 10,
+      "label": "Le programme se monte sur vos tâches.",
       "background": "ink"
     },
     {
@@ -2518,15 +2527,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/integration-claude",
       "index": 7,
       "label": "Recevez le guide d'achat de Claude (PDF, 14 pages)",
-      "background": "paper-2"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 15,
-      "label": "Recevez la checklist des 90 jours pour déployer Claude (PDF, 5 pages)",
       "background": "paper-2"
     }
   ],
@@ -3023,15 +3023,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 12,
-      "label": "Je déconseille un chatbot de support si",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/agents-ia/agent-traitement-documents.json",
       "slug": "agent-traitement-documents",
       "route": "/services/agent-traitement-documents",
@@ -3320,15 +3311,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/seo-geo-contenu.json",
-      "slug": "seo-geo-contenu",
-      "route": "/services/seo-geo-contenu",
-      "index": 6,
-      "label": "Ce n'est pas le bon investissement si",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
@@ -3428,33 +3410,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 4,
-      "label": "Niveau 1 : à l'issue, vous savez utiliser Claude",
-      "background": "paper-3"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 7,
-      "label": "Niveau 2 : à l'issue, vous savez étendre Claude",
-      "background": "paper-2"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 10,
-      "label": "Niveau 3 : à l'issue, vous savez construire un système IA avec Claude",
-      "background": "paper-3"
-    },
-    {
-      "collection": "formations",
       "file": "formations/ia-entreprise.json",
       "slug": "ia-entreprise",
       "route": "src/content/formations/ia-entreprise.json",
@@ -3506,15 +3461,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "agent-qualification-leads",
       "route": "/services/agent-qualification-leads",
       "index": 2,
-      "label": "Définition",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 3,
       "label": "Définition",
       "background": "paper"
     },
@@ -4029,8 +3975,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 11,
-      "label": "Ce qui vous reste à la fin",
+      "index": 3,
+      "label": "Ce que l'agent fait, et ce qui vous reste à la fin",
       "background": "paper-3"
     },
     {
@@ -4371,8 +4317,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
-      "index": 5,
-      "label": "Ce qui vous reste à la fin",
+      "index": 3,
+      "label": "Ce que nous livrons, et ce qui vous reste",
       "background": "paper-3"
     },
     {
@@ -4463,6 +4409,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/wordpress",
       "index": 6,
       "label": "Ce que vous récupérez",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/claude.json",
+      "slug": "claude",
+      "route": "src/content/formations/claude.json",
+      "index": 4,
+      "label": "Ce que vous obtenez à chaque niveau",
       "background": "paper-3"
     },
     {
@@ -5626,8 +5581,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "formations/claude.json",
       "slug": "claude",
       "route": "src/content/formations/claude.json",
-      "index": 1,
-      "label": "#1",
+      "index": 2,
+      "label": "#2",
       "background": "paper-2"
     },
     {
@@ -5936,26 +5891,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 11,
       "label": "#11",
       "variant": "note",
-      "background": "paper"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 6,
-      "label": "#6",
-      "variant": "quote",
-      "background": "paper"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 9,
-      "label": "#9",
-      "variant": "quote",
       "background": "paper"
     },
     {
@@ -6860,8 +6795,44 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/agent-sav-architecture.json",
       "slug": "agent-sav-architecture",
       "route": "/ressources/guides/agent-sav-architecture",
+      "index": 12,
+      "label": "#12",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/agent-sav-architecture.json",
+      "slug": "agent-sav-architecture",
+      "route": "/ressources/guides/agent-sav-architecture",
       "index": 13,
       "label": "#13",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/agent-sav-architecture.json",
+      "slug": "agent-sav-architecture",
+      "route": "/ressources/guides/agent-sav-architecture",
+      "index": 14,
+      "label": "#14",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/agent-sav-architecture.json",
+      "slug": "agent-sav-architecture",
+      "route": "/ressources/guides/agent-sav-architecture",
+      "index": 15,
+      "label": "#15",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/agent-sav-architecture.json",
+      "slug": "agent-sav-architecture",
+      "route": "/ressources/guides/agent-sav-architecture",
+      "index": 18,
+      "label": "#18",
       "background": "paper"
     },
     {
@@ -7006,6 +6977,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/audit-geo-pme",
       "index": 14,
       "label": "#14",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/audit-geo-pme.json",
+      "slug": "audit-geo-pme",
+      "route": "/ressources/guides/audit-geo-pme",
+      "index": 15,
+      "label": "#15",
       "background": "paper-2"
     },
     {
@@ -8078,6 +8058,33 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 14,
       "label": "#14",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-ia.json",
+      "slug": "claude-ia",
+      "route": "/ressources/guides/claude-ia",
+      "index": 15,
+      "label": "#15",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-ia.json",
+      "slug": "claude-ia",
+      "route": "/ressources/guides/claude-ia",
+      "index": 16,
+      "label": "#16",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-ia.json",
+      "slug": "claude-ia",
+      "route": "/ressources/guides/claude-ia",
+      "index": 18,
+      "label": "#18",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -9818,51 +9825,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 4,
-      "label": "#4",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 6,
-      "label": "#6",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 7,
-      "label": "#7",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 8,
-      "label": "#8",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 9,
-      "label": "#9",
-      "background": "paper"
-    },
-    {
-      "collection": "services",
       "file": "services/agents-ia/agent-traitement-documents.json",
       "slug": "agent-traitement-documents",
       "route": "/services/agent-traitement-documents",
@@ -10421,24 +10383,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/seo-geo-contenu.json",
-      "slug": "seo-geo-contenu",
-      "route": "/services/seo-geo-contenu",
-      "index": 3,
-      "label": "#3",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
-      "file": "services/seo-geo-contenu.json",
-      "slug": "seo-geo-contenu",
-      "route": "/services/seo-geo-contenu",
-      "index": 8,
-      "label": "#8",
-      "background": "paper-2"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
@@ -10622,18 +10566,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "formations/claude.json",
       "slug": "claude",
       "route": "src/content/formations/claude.json",
-      "index": 12,
-      "label": "#12",
-      "background": "paper-2"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 13,
-      "label": "#13",
-      "background": "paper-2"
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
     },
     {
       "collection": "formations",
@@ -11519,6 +11454,16 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 4,
       "label": "Huit endroits où l'on croise Claude, du navigateur à Slack",
       "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/claude-ia.json",
+      "slug": "claude-ia",
+      "route": "/ressources/guides/claude-ia",
+      "index": 17,
+      "label": "Formation Waimia, ressources gratuites ou session inter-entreprises : comment choisir",
+      "variant": "editorial",
+      "background": "paper"
     },
     {
       "collection": "guides",
@@ -12414,36 +12359,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 2,
-      "label": "Les trois niveaux de la formation Claude",
-      "variant": "default",
-      "background": "paper"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 14,
-      "label": "Formation Waimia, ressources gratuites ou session inter-entreprises : comment choisir",
-      "variant": "editorial",
-      "background": "paper"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 16,
-      "label": "Prérequis, format, durée et tarif",
-      "variant": "editorial",
-      "background": "paper"
-    },
-    {
-      "collection": "formations",
       "file": "formations/ia-entreprise.json",
       "slug": "ia-entreprise",
       "route": "src/content/formations/ia-entreprise.json",
@@ -12543,6 +12458,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/agents-ia/agent-support-client.json",
+      "slug": "agent-support-client",
+      "route": "/services/agent-support-client",
+      "index": 5,
+      "label": "Comment se déroule la mise en place",
+      "background": "paper-3"
+    },
+    {
+      "collection": "services",
       "file": "services/automatisation-make.json",
       "slug": "automatisation-make",
       "route": "/services/automatisation-make",
@@ -12558,6 +12482,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 10,
       "label": "De la première question au déploiement",
       "background": "paper-3"
+    },
+    {
+      "collection": "services",
+      "file": "services/seo-geo-contenu.json",
+      "slug": "seo-geo-contenu",
+      "route": "/services/seo-geo-contenu",
+      "index": 5,
+      "label": "Notre méthode : de l'audit au suivi des demandes",
+      "background": "paper-2"
     },
     {
       "collection": "formations",
@@ -12618,27 +12551,9 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "formations/claude.json",
       "slug": "claude",
       "route": "src/content/formations/claude.json",
-      "index": 5,
-      "label": "Programme du niveau 1 : utiliser l'application Claude",
-      "background": "paper-3"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 8,
-      "label": "Programme du niveau 2 : brancher Claude à vos outils et diffuser vos consignes",
+      "index": 6,
+      "label": "Du premier échange à la première séance",
       "background": "paper-2"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 11,
-      "label": "Programme du niveau 3 : deux parcours, un tronc commun",
-      "background": "paper-3"
     },
     {
       "collection": "formations",
@@ -12694,15 +12609,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/agent-qualification-leads",
       "index": 9,
       "label": "#9",
-      "variant": "media"
-    },
-    {
-      "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 16,
-      "label": "#16",
       "variant": "media"
     },
     {
@@ -13007,15 +12913,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/branding/refonte-de-marque.json",
       "slug": "refonte-de-marque",
       "route": "/services/refonte-de-marque",
-      "index": 10,
-      "label": "#10",
-      "variant": "media"
-    },
-    {
-      "collection": "services",
-      "file": "services/seo-geo-contenu.json",
-      "slug": "seo-geo-contenu",
-      "route": "/services/seo-geo-contenu",
       "index": 10,
       "label": "#10",
       "variant": "media"
@@ -13639,7 +13536,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/agent-sav-architecture.json",
       "slug": "agent-sav-architecture",
       "route": "/ressources/guides/agent-sav-architecture",
-      "index": 16,
+      "index": 21,
       "label": "Agent IA de service client : questions fréquentes",
       "background": "paper"
     },
@@ -13666,7 +13563,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/audit-geo-pme.json",
       "slug": "audit-geo-pme",
       "route": "/ressources/guides/audit-geo-pme",
-      "index": 17,
+      "index": 18,
       "label": "Audit GEO : questions fréquentes",
       "background": "paper-2"
     },
@@ -13855,7 +13752,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-ia.json",
       "slug": "claude-ia",
       "route": "/ressources/guides/claude-ia",
-      "index": 17,
+      "index": 21,
       "label": "L'IA Claude : les questions qu'on se pose en l'ouvrant",
       "background": "paper"
     },
@@ -14215,7 +14112,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 18,
+      "index": 9,
       "label": "Chatbot et agent de service client : vos questions",
       "background": "paper-2"
     },
@@ -14584,7 +14481,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
-      "index": 11,
+      "index": 8,
       "label": "Agence SEO et référencement naturel : vos questions",
       "background": "paper-2"
     },
@@ -14746,7 +14643,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "formations/claude.json",
       "slug": "claude",
       "route": "src/content/formations/claude.json",
-      "index": 18,
+      "index": 9,
       "label": "Questions fréquentes",
       "background": "paper"
     },
@@ -15204,15 +15101,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/demonstrations/integration-claude.json",
       "index": 2,
       "label": "Le même process, deux mondes",
-      "background": "paper"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 3,
-      "label": "Ce que l'équipe sait faire en sortant",
       "background": "paper"
     },
     {
@@ -15717,7 +15605,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/agent-sav-architecture.json",
       "slug": "agent-sav-architecture",
       "route": "/ressources/guides/agent-sav-architecture",
-      "index": 17,
+      "index": 22,
       "label": "Savoir quelles demandes un agent peut traiter chez vous, avant d'en construire un. L'audit est gratuit.",
       "background": "ink"
     },
@@ -15744,7 +15632,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/audit-geo-pme.json",
       "slug": "audit-geo-pme",
       "route": "/ressources/guides/audit-geo-pme",
-      "index": 18,
+      "index": 19,
       "label": "Un relevé de départ avant de changer quoi que ce soit.",
       "background": "ink"
     },
@@ -15933,7 +15821,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-ia.json",
       "slug": "claude-ia",
       "route": "/ressources/guides/claude-ia",
-      "index": 18,
+      "index": 22,
       "label": "Vous savez ce que Claude fait. Reste à savoir ce qu'il ferait chez vous.",
       "background": "ink"
     },
@@ -16290,15 +16178,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/agents-ia/agent-support-client.json",
-      "slug": "agent-support-client",
-      "route": "/services/agent-support-client",
-      "index": 19,
-      "label": "Combien de demandes identiques recevez-vous chaque semaine ?",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
       "file": "services/agents-ia/agent-traitement-documents.json",
       "slug": "agent-traitement-documents",
       "route": "/services/agent-traitement-documents",
@@ -16641,15 +16520,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
-      "file": "services/seo-geo-contenu.json",
-      "slug": "seo-geo-contenu",
-      "route": "/services/seo-geo-contenu",
-      "index": 12,
-      "label": "Vos pages répondent-elles aux questions de vos clients ?",
-      "background": "ink"
-    },
-    {
-      "collection": "services",
       "file": "services/seo-geo-contenu/seo-local.json",
       "slug": "seo-local",
       "route": "/services/seo-local",
@@ -16799,15 +16669,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "src/content/formations/claude-code.json",
       "index": 12,
       "label": "Le programme se monte sur votre projet.",
-      "background": "ink"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 19,
-      "label": "Le programme se monte sur vos tâches.",
       "background": "ink"
     },
     {
@@ -19285,8 +19146,8 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-ia.json",
       "slug": "claude-ia",
       "route": "/ressources/guides/claude-ia",
-      "index": 16,
-      "label": "#16",
+      "index": 20,
+      "label": "#20",
       "background": "paper-2"
     },
     {
@@ -19534,6 +19395,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     }
   ],
   "logo-marquee": [
+    {
+      "collection": "services",
+      "file": "services/agents-ia/agent-support-client.json",
+      "slug": "agent-support-client",
+      "route": "/services/agent-support-client",
+      "index": 8,
+      "label": "Outils nommés : le modèle (Claude ou OpenAI), Gmail dans le cas Brow.X, HubSpot comme alternative. Ce ne sont pas des références clients.",
+      "background": "paper"
+    },
     {
       "collection": "services",
       "file": "services/automatisation-make.json",
@@ -20271,7 +20141,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/agents-ia/agent-support-client.json",
       "slug": "agent-support-client",
       "route": "/services/agent-support-client",
-      "index": 15,
+      "index": 6,
       "label": "Prix d'un chatbot de service client",
       "background": "paper"
     },
@@ -20631,7 +20501,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "services/seo-geo-contenu.json",
       "slug": "seo-geo-contenu",
       "route": "/services/seo-geo-contenu",
-      "index": 9,
+      "index": 6,
       "label": "Prix du référencement naturel",
       "background": "paper"
     },
@@ -20750,6 +20620,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/wordpress",
       "index": 11,
       "label": "Combien coûte un site WordPress",
+      "background": "paper"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/claude.json",
+      "slug": "claude",
+      "route": "src/content/formations/claude.json",
+      "index": 7,
+      "label": "Prix de la formation Claude",
       "background": "paper"
     },
     {
@@ -20997,7 +20876,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/agent-sav-architecture.json",
       "slug": "agent-sav-architecture",
       "route": "/ressources/guides/agent-sav-architecture",
-      "index": 12,
+      "index": 17,
       "label": "Comment mettre en place un agent IA de service client, étape par étape ?",
       "background": "paper-3"
     },
@@ -22129,6 +22008,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "background": "paper"
     },
     {
+      "collection": "formations",
+      "file": "formations/claude.json",
+      "slug": "claude",
+      "route": "src/content/formations/claude.json",
+      "index": 1,
+      "label": "En bref",
+      "background": "paper"
+    },
+    {
       "collection": "services",
       "file": "services/crm-scoring-routing/integration-crm.json",
       "slug": "integration-crm",
@@ -22637,7 +22525,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/agent-sav-architecture.json",
       "slug": "agent-sav-architecture",
       "route": "/ressources/guides/agent-sav-architecture",
-      "index": 15,
+      "index": 20,
       "label": "Pour aller plus loin",
       "background": "paper-2"
     },
@@ -22664,7 +22552,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/audit-geo-pme.json",
       "slug": "audit-geo-pme",
       "route": "/ressources/guides/audit-geo-pme",
-      "index": 16,
+      "index": 17,
       "label": "Pour aller plus loin",
       "background": "paper"
     },
@@ -23354,6 +23242,15 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "services",
+      "file": "services/seo-geo-contenu.json",
+      "slug": "seo-geo-contenu",
+      "route": "/services/seo-geo-contenu",
+      "index": 9,
+      "label": "Les prestations de ce volet",
+      "background": "paper-2"
+    },
+    {
+      "collection": "services",
       "file": "services/systemes-operationnels-ia.json",
       "slug": "systemes-operationnels-ia",
       "route": "/services/systemes-operationnels-ia",
@@ -23405,15 +23302,6 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "index": 9,
       "label": "Pour aller plus loin",
       "background": "paper"
-    },
-    {
-      "collection": "formations",
-      "file": "formations/claude.json",
-      "slug": "claude",
-      "route": "src/content/formations/claude.json",
-      "index": 17,
-      "label": "Pour aller plus loin",
-      "background": "paper-2"
     },
     {
       "collection": "formations",
@@ -23469,7 +23357,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "file": "guides/claude-ia.json",
       "slug": "claude-ia",
       "route": "/ressources/guides/claude-ia",
-      "index": 15,
+      "index": 19,
       "label": "Un guide pour chaque porte que vous voudrez ouvrir",
       "background": "paper"
     },
@@ -24239,6 +24127,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/services/automatisation-n8n",
       "index": 7,
       "label": "Un client dont l'abonnement fonctionne",
+      "background": "paper-3"
+    },
+    {
+      "collection": "services",
+      "file": "services/seo-geo-contenu.json",
+      "slug": "seo-geo-contenu",
+      "route": "/services/seo-geo-contenu",
+      "index": 7,
+      "label": "Un artisan que l'on trouve enfin sur Google",
+      "background": "paper-3"
+    },
+    {
+      "collection": "formations",
+      "file": "formations/claude.json",
+      "slug": "claude",
+      "route": "src/content/formations/claude.json",
+      "index": 8,
+      "label": "Une équipe formée pour gérer son site seule",
       "background": "paper-3"
     }
   ],
