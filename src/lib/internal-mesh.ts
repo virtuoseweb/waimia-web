@@ -403,6 +403,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/audit-geo-pme': { label_fr: 'Audit GEO : ce qu\'il vérifie, comment le mener', label_en: 'GEO audit: what it checks, how to run it', kind: 'guide', topics: ['acquisition'] },
   '/blog/etre-cite-par-perplexity': { label_fr: 'Être cité par Perplexity', label_en: 'Getting cited by Perplexity', kind: 'article', topics: ['acquisition'] },
   '/blog/bloquer-entrainement-ia-robots-txt': { label_fr: "Bloquer l'entraînement des IA dans robots.txt", label_en: 'Opting out of AI training in robots.txt', kind: 'article', topics: ['acquisition', 'conformite'] },
+  '/ressources/guides/publicite-chatgpt': { label_fr: 'Publicité dans ChatGPT : fonctionnement et test', label_en: 'Advertising in ChatGPT: how it works and testing it', kind: 'guide', topics: ['acquisition'] },
   '/blog/fiche-entreprise-chatgpt-business-hub': { label_fr: 'Fiche entreprise dans ChatGPT : Business Hub', label_en: 'Business profiles in ChatGPT: Business Hub', kind: 'article', topics: ['acquisition'] },
   '/blog/apparaitre-dans-chatgpt-pme': { label_fr: 'Apparaître dans ChatGPT : ce qu\'une PME contrôle', label_en: 'Appearing in ChatGPT: what an SMB controls', kind: 'article', topics: ['acquisition'] },
   '/ressources/guides/accompagnement-ia-pme': { label_fr: 'Accompagnement IA en PME : les formes et les critères', label_en: 'AI support for SMBs: formats and criteria', kind: 'guide', topics: ['conseil', 'formation'] },
@@ -872,6 +873,7 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
     { label_fr: 'Se faire citer par les IA', label_en: 'Getting cited by AI', hrefs: [B + 'apparaitre-dans-chatgpt-pme', B + 'etre-cite-par-perplexity', B + 'seo-geo-etre-cite-par-les-ia-generatives', B + 'ai-mode-google-ai-overviews-pme'] },
     { label_fr: 'Mesurer sa visibilité', label_en: 'Measuring visibility', hrefs: [G + 'audit-geo-pme', G + 'mesurer-visibilite-ia-chatgpt', C + 'geo-vs-seo'] },
     { label_fr: 'Visibilité locale', label_en: 'Local visibility', hrefs: [B + 'geo-local-recommande-par-les-ia', B + 'fiche-entreprise-chatgpt-business-hub'] },
+    { label_fr: 'Visibilité payante', label_en: 'Paid visibility', hrefs: [G + 'publicite-chatgpt'] },
   ],
   [C + 'geo-vs-seo']: [
     { label_fr: 'Comprendre le GEO', label_en: 'Understanding GEO', hrefs: [B + 'seo-geo-etre-cite-par-les-ia-generatives', B + 'contenu-ia-seo-google-penalise', B + 'ai-mode-google-ai-overviews-pme', B + 'bloquer-entrainement-ia-robots-txt'] },

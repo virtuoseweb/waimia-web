@@ -1,0 +1,427 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Publicité dans ChatGPT en France : fonctionnement, prix et test pour une PME",
+  "title_en": "Advertising in ChatGPT in France: how it works, costs and a test for an SMB",
+  "seoTitle_fr": "Publicité ChatGPT Ads en France : prix et test PME",
+  "seoTitle_en": "ChatGPT Ads in France: how it works, cost, SMB test",
+  "description_fr": "Publicité dans ChatGPT (ChatGPT Ads) d'après OpenAI : ouverte en France, qui voit les annonces, facturation, et quand la tester en PME.",
+  "description_en": "ChatGPT Ads per OpenAI: open in France, who sees the ads, how billing works, and when an SMB should test advertising in ChatGPT.",
+  "slug": "publicite-chatgpt",
+  "publishedAt": "2026-12-10T00:00:00.000Z",
+  "updatedAt": "2026-12-10",
+  "category": "acquisition",
+  "tags": [
+    "chatgpt-ads",
+    "publicite-chatgpt",
+    "openai",
+    "chatgpt",
+    "visibilite-ia",
+    "geo",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "OpenAI, centre d'aide, « Ads Manager availability by country », lu le 10 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001245-ads-manager-availability",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Ads in ChatGPT », lu le 10 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001047-ads-in-chatgpt",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « ChatGPT Ads FAQ for advertisers », lu le 10 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001220-frequently-asked-questions",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Creating campaigns for ChatGPT Ads », lu le 10 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001210-creating-campaigns-for-chatgpt-ads",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Billing and payment for ChatGPT Ads », lu le 10 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001216-billing-payment",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, « ChatGPT Ads expands across Europe » (18 août 2026, mise à jour du 31 août 2026), lu le 10 décembre 2026",
+      "url": "https://openai.com/index/chatgpt-ads-expands-across-europe/",
+      "type": "enterprise",
+      "publishedAt": "2026-08-18"
+    },
+    {
+      "name": "Google, aide Google Ads, « About ads in AI-powered experiences in Google Search », lu le 10 décembre 2026",
+      "url": "https://support.google.com/google-ads/answer/18826097?hl=en",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, « Ads in AI Mode expand to 10 new countries » (28 octobre 2026), lu le 10 décembre 2026",
+      "url": "https://blog.google/products/ads-commerce/ads-in-ai-mode-global/",
+      "type": "enterprise",
+      "publishedAt": "2026-10-28"
+    },
+    {
+      "name": "Google, aide Gemini, « Gemini Apps Privacy Hub » (mis à jour le 2 décembre 2026), lu le 10 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/13594961?hl=en",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Peut-on faire de la publicité dans ChatGPT en France ?",
+      "a": "Oui, en libre-service dans Ads Manager Beta, depuis le 31 août 2026, si l'entité qui annonce et paie est établie dans un pays de la liste d'OpenAI, dont la France. OpenAI présente le service comme une bêta : formats et livraison peuvent changer."
+    },
+    {
+      "q": "Qui voit les annonces dans ChatGPT ?",
+      "a": "Les utilisateurs des formules Free et Go, et les visiteurs non connectés. Plus, Pro, Business, Enterprise et Edu n'ont aucune annonce, ni les comptes identifiés comme mineurs, ni les conversations temporaires. Une personne en Free peut aussi choisir une option sans publicité, avec des limites réduites."
+    },
+    {
+      "q": "Combien coûte la publicité dans ChatGPT ?",
+      "a": "Vous payez à l'affichage (CPM) ou au clic (CPC), pas à la conversion. Le budget quotidien minimum est de 15 € ; le paiement se fait après diffusion, par carte. L'aide d'OpenAI sur les campagnes et la facturation ne cite aucun prix moyen au clic, et sa FAQ dit qu'il n'existe pas encore de repère de performance."
+    },
+    {
+      "q": "Les annonces changent-elles les réponses de ChatGPT ?",
+      "a": "Non, d'après OpenAI : les annonces tournent sur des systèmes séparés et les annonceurs ne peuvent ni orienter ni classer les réponses. Une annonce n'achète donc pas de citation. Pour être cité, il faut un contenu que les assistants savent lire et reprendre."
+    },
+    {
+      "q": "Y a-t-il de la publicité dans Gemini et dans Google AI Mode ?",
+      "a": "Pour AI Mode et les Aperçus IA, Google liste des annonces dans douze pays, en anglais, sans aucun pays de l'UE. Sur l'app Gemini, Google écrit que vos conversations ne servent pas, par défaut, à afficher des annonces, avec une exception annoncée."
+    },
+    {
+      "q": "Faut-il choisir la publicité ChatGPT ou le référencement IA ?",
+      "a": "Commencez par le référencement IA : il sert tous les assistants, y compris les comptes sans annonces. La publicité ChatGPT se teste ensuite, sur un budget que vous acceptez de perdre et une mesure posée avant la première dépense."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Can you advertise in ChatGPT in France?",
+      "a": "Yes, self-service in Ads Manager Beta since 31 August 2026, if the entity that advertises and pays is based in a country on OpenAI's list, which includes France. OpenAI presents the service as a beta: formats and delivery can change."
+    },
+    {
+      "q": "Who sees ads in ChatGPT?",
+      "a": "Users on the Free and Go plans, and logged-out visitors. Plus, Pro, Business, Enterprise and Edu have no ads, nor do accounts identified as minors or temporary chats. A Free user can also pick an ad-free option, with lower limits."
+    },
+    {
+      "q": "How much does advertising in ChatGPT cost?",
+      "a": "You pay per impression (CPM) or per click (CPC), not per conversion. The minimum daily budget is €15; payment comes after delivery, by card. OpenAI's help on campaigns and billing cites no average cost per click, and its FAQ says no performance benchmark exists yet."
+    },
+    {
+      "q": "Do ads change ChatGPT's answers?",
+      "a": "No, according to OpenAI: ads run on separate systems and advertisers cannot shape or rank the answers. An ad therefore does not buy a citation. To be cited, you need content that assistants can read and reuse."
+    },
+    {
+      "q": "Are there ads in Gemini and in Google AI Mode?",
+      "a": "For AI Mode and AI Overviews, Google lists ads in twelve countries, in English, with no EU country. On the Gemini app, Google writes that your chats are not used to show ads by default, with an announced exception."
+    },
+    {
+      "q": "Should you choose ChatGPT ads or AI search optimisation?",
+      "a": "Start with AI search optimisation: it serves every assistant, including accounts with no ads. ChatGPT ads come next, as a test on a budget you accept to lose, with measurement in place before the first spend."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide · Publicité dans ChatGPT",
+      "kicker_en": "§ Guide · Advertising in ChatGPT",
+      "h1_fr": "Publicité dans ChatGPT : <i class=\"acc\">fonctionnement, prix et test</i> pour une PME",
+      "h1_en": "Advertising in ChatGPT: <i class=\"acc\">how it works, costs and a test</i> for an SMB",
+      "lede_fr": "Depuis le 31 août 2026, OpenAI vend des annonces ChatGPT en libre-service en France. Comment elles marchent, qui les voit, ce qu'elles coûtent, et si une PME doit les tester.",
+      "lede_en": "Since 31 August 2026, OpenAI has sold ChatGPT ads for self-service in France. How they work, who sees them, what they cost, and whether an SMB should test them.",
+      "badges": [
+        {
+          "label_fr": "Mis à jour le 10 décembre 2026",
+          "label_en": "Updated on 10 December 2026"
+        },
+        {
+          "label_fr": "Règles d'après OpenAI et Google",
+          "label_en": "Rules from OpenAI and Google"
+        },
+        {
+          "label_fr": "Aucun chiffre de tiers",
+          "label_en": "No third-party figures"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir le référencement IA",
+        "label_en": "See AI search optimisation",
+        "href": "/services/referencement-ia",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/webflow-colleur-affiches-paper.webp",
+        "alt_fr": "Un colleur d'affiches pose de grandes feuilles sur un panneau, bloc après bloc, depuis une échelle.",
+        "alt_en": "A bill poster pastes large sheets onto a billboard, block by block, from a ladder.",
+        "side": "right"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "10 décembre 2026",
+      "updatedDate": "10 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper",
+      "question_fr": "Peut-on faire de la publicité dans ChatGPT en France ?",
+      "question_en": "Can you advertise in ChatGPT in France?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Oui. Depuis le 31 août 2026, OpenAI vend des annonces ChatGPT en libre-service en France, dans Ads Manager Beta. Elles s'affichent sous les réponses, aux utilisateurs des formules Free et Go et aux visiteurs non connectés. Vous payez à l'affichage ou au clic, dès 15 € par jour. OpenAI ne publie aucun repère de performance : c'est une bêta.",
+      "answer_en": "Yes. Since 31 August 2026, OpenAI has sold ChatGPT ads for self-service in France, in Ads Manager Beta. They appear below the answers, to users on the Free and Go plans and to logged-out visitors. You pay per impression or per click, from €15 a day. OpenAI publishes no performance benchmark: it is a beta."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"fonctionnement\">Comment les annonces de ChatGPT fonctionnent</h2>\n<p>Une annonce apparaît sous une réponse de ChatGPT, signalée et séparée d'elle. OpenAI teste aussi un format à plusieurs images pendant la génération d'image.</p>\n<p>OpenAI choisit l'annonce d'après la conversation en cours, la page de destination, le titre, le texte, les indices de contexte que vous fournissez et vos ciblages.</p>\n<p>Vous n'achetez pas la réponse. D'après OpenAI, les annonces ne changent pas ce que ChatGPT répond, et les annonceurs ne peuvent ni l'orienter ni la classer.</p>\n<p>Vous ne voyez jamais les conversations. OpenAI ne remet aux annonceurs que des chiffres agrégés, comme les vues et les clics.</p>\n<h3>Le ciblage et la mesure</h3>\n<ul>\n<li>La géographie va du pays aux régions, villes et codes postaux, là où ils existent.</li>\n<li>Un compte neuf peut d'abord ne diffuser que dans son pays d'origine.</li>\n<li>Les plateformes se choisissent : applications iOS et Android, web mobile, web ordinateur.</li>\n<li>La mesure passe par le pixel OpenAI, une API de conversions et des intégrations de mesure tierces.</li>\n</ul>\n<p>Toute annonce est relue avant diffusion. OpenAI parle d'une bêta : livraison, formats et outils peuvent changer, et la dépense peut fluctuer d'un jour à l'autre.</p>",
+      "html_en": "<h2 id=\"how-it-works\">How ChatGPT ads work</h2>\n<p>An ad appears below a ChatGPT answer, labelled and kept separate from it. OpenAI is also testing a multi-image format during image generation.</p>\n<p>OpenAI picks the ad from the current conversation, the landing page, the title, the copy, the context hints you provide and your targeting.</p>\n<p>You do not buy the answer. According to OpenAI, ads do not change what ChatGPT answers, and advertisers can neither shape nor rank it.</p>\n<p>You never see the conversations. OpenAI only gives advertisers aggregated figures, such as views and clicks.</p>\n<h3>Targeting and measurement</h3>\n<ul>\n<li>Geography goes from the country to regions, cities and postal codes, where they exist.</li>\n<li>A new account may at first deliver only in its home country.</li>\n<li>Platforms can be chosen: iOS and Android apps, mobile web, desktop web.</li>\n<li>Measurement goes through the OpenAI pixel, a conversions API and third-party measurement integrations.</li>\n</ul>\n<p>Every ad is reviewed before it runs. OpenAI calls it a beta: delivery, formats and tools can change, and spend can fluctuate from one day to the next.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Qui voit les annonces",
+      "kicker_en": "§ Who sees the ads",
+      "heading_fr": "Les comptes ChatGPT qui voient une annonce",
+      "heading_en": "The ChatGPT accounts that see an ad",
+      "caption_fr": "Source : aide d'OpenAI sur les annonces dans ChatGPT et annonce d'OpenAI du 18 août 2026. Les règles peuvent évoluer pendant la bêta.",
+      "caption_en": "Source: OpenAI's help on ads in ChatGPT and OpenAI's announcement of 18 August 2026. The rules can change during the beta.",
+      "columns_fr": [
+        "Compte",
+        "Annonces",
+        "Précision"
+      ],
+      "columns_en": [
+        "Account",
+        "Ads",
+        "Detail"
+      ],
+      "rows_fr": [
+        [
+          "ChatGPT Free",
+          "Oui",
+          "La personne peut passer à une option sans publicité, avec moins de messages et moins d'outils"
+        ],
+        [
+          "ChatGPT Go",
+          "Oui",
+          "Une option sans publicité existe pour Free ; pour Go, il faut repasser en Free ou prendre Plus ou Pro"
+        ],
+        [
+          "Visiteur non connecté",
+          "Oui",
+          "L'aide d'OpenAI mentionne des annonces dans l'expérience sans connexion"
+        ],
+        [
+          "ChatGPT Plus et Pro",
+          "Non",
+          "Formules présentées comme sans annonce"
+        ],
+        [
+          "ChatGPT Business, Enterprise et Edu",
+          "Non",
+          "Aucune annonce dans ces comptes"
+        ],
+        [
+          "Compte identifié comme mineur",
+          "Non",
+          "Fondé sur l'âge du compte et une prédiction d'âge"
+        ],
+        [
+          "Conversation temporaire",
+          "Non",
+          "Aucune annonce dans ces conversations"
+        ]
+      ],
+      "rows_en": [
+        [
+          "ChatGPT Free",
+          "Yes",
+          "The person can switch to an ad-free option, with fewer messages and fewer tools"
+        ],
+        [
+          "ChatGPT Go",
+          "Yes",
+          "An ad-free option exists for Free; for Go, you have to go back to Free or take Plus or Pro"
+        ],
+        [
+          "Logged-out visitor",
+          "Yes",
+          "OpenAI's help mentions ads in the logged-out experience"
+        ],
+        [
+          "ChatGPT Plus and Pro",
+          "No",
+          "Plans presented as ad-free"
+        ],
+        [
+          "ChatGPT Business, Enterprise and Edu",
+          "No",
+          "No ads in these accounts"
+        ],
+        [
+          "Account identified as a minor",
+          "No",
+          "Based on account age and age prediction"
+        ],
+        [
+          "Temporary chat",
+          "No",
+          "No ads in these conversations"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"audience\">Ce que cela change pour une PME française</h2>\n<p>Dans l'Espace économique européen et en Suisse, la personnalisation des annonces n'est pas disponible au départ, d'après OpenAI.</p>\n<p>L'annonce dépend donc de la conversation en cours, d'une localisation approximative et de la langue.</p>\n<p>OpenAI conseille d'éviter les audiences personnalisées (custom audiences) pour ces pays tant que la personnalisation y est fermée.</p>\n<p>Ma lecture : l'annonce touche quelqu'un qui pose une question, sur un compte gratuit ou Go.</p>\n<p>Un décideur qui cherche un logiciel depuis le compte Business de son entreprise ne voit rien.</p>\n<p>Pour un commerce, un service de proximité ou une offre grand public, l'audience existe.</p>\n<p>Pour une vente à des entreprises, elle est plus étroite que le nombre d'utilisateurs ne le laisse croire.</p>",
+      "html_en": "<h2 id=\"audience\">What this changes for a French SMB</h2>\n<p>In the European Economic Area and Switzerland, ad personalisation is not available at the start, according to OpenAI.</p>\n<p>The ad therefore depends on the current conversation, an approximate location and the language.</p>\n<p>OpenAI advises avoiding custom audiences for those countries while personalisation is closed there.</p>\n<p>My reading: the ad reaches someone asking a question, on a free or Go account.</p>\n<p>A decision-maker looking for software from their company's Business account sees nothing.</p>\n<p>For a shop, a local service or a consumer offer, the audience exists.</p>\n<p>For sales to businesses, it is narrower than the user count suggests.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"cout\">Ce que coûte une campagne, d'après OpenAI</h2>\n<p>Votre objectif de campagne fixe le mode de facturation. Il ne se change pas après la création.</p>\n<ul>\n<li>Vues (CPM) : vous payez pour 1 000 affichages.</li>\n<li>Clics (CPC) : vous payez chaque clic valide.</li>\n<li>Conversions : vous payez au clic valide (oCPC) ou à l'affichage (oCPM), jamais à la conversion.</li>\n</ul>\n<p>Le budget est un total de campagne ou un budget quotidien.</p>\n<p>Le quotidien est une moyenne sur sept jours : une journée peut coûter jusqu'au double, et la semaine ne dépasse pas sept fois ce budget.</p>\n<p>Pour un compte facturé en euros, le budget quotidien minimum est de 15 €.</p>\n<p>Trente jours à ce minimum représentent 450 € : c'est un calcul de Waimia, pas un prix annoncé par OpenAI.</p>\n<h3>Le paiement</h3>\n<ul>\n<li>Le paiement vient après la diffusion, par carte. La carte est débitée quand l'impayé atteint un seuil attribué au compte, ou à la fin du mois.</li>\n<li>Le seuil de départ est bas et monte avec l'historique de paiement. OpenAI cite 25 $ comme exemple.</li>\n<li>Le pays, la devise de facturation et le fuseau du compte ne se changent pas après la création.</li>\n<li>Un numéro de TVA se saisit dans Ads Manager, selon le pays de facturation. Une dépense déjà diffusée n'est en principe pas remboursable.</li>\n</ul>\n<p>Ce qu'OpenAI ne donne pas : ses pages d'aide sur les campagnes et la facturation ne citent aucun prix moyen au clic.</p>\n<p>Sa FAQ aux annonceurs dit qu'il n'existe pas encore de repères de performance.</p>\n<p>Un budget de test se fixe donc sur ce que vous acceptez de perdre, pas sur un coût au clic attendu.</p>",
+      "html_en": "<h2 id=\"cost\">What a campaign costs, according to OpenAI</h2>\n<p>Your campaign objective sets the billing mode. It cannot be changed after creation.</p>\n<ul>\n<li>Views (CPM): you pay per 1,000 impressions.</li>\n<li>Clicks (CPC): you pay for each valid click.</li>\n<li>Conversions: you pay per valid click (oCPC) or per impression (oCPM), never per conversion.</li>\n</ul>\n<p>The budget is either a campaign total or a daily budget.</p>\n<p>The daily one is an average over seven days: a single day can cost up to twice as much, and the week does not exceed seven times that budget.</p>\n<p>For an account billed in euros, the minimum daily budget is €15.</p>\n<p>Thirty days at that minimum come to €450: that is Waimia's calculation, not a price announced by OpenAI.</p>\n<h3>Payment</h3>\n<ul>\n<li>Payment comes after delivery, by card. The card is charged when unpaid spend reaches a threshold assigned to the account, or at month end.</li>\n<li>The starting threshold is low and rises with payment history. OpenAI gives $25 as an example.</li>\n<li>The account's country, billing currency and time zone cannot be changed after creation.</li>\n<li>A VAT number can be entered in Ads Manager, depending on the billing country. Spend that has already been delivered is generally not refundable.</li>\n</ul>\n<p>What OpenAI does not give: its help pages on campaigns and billing cite no average cost per click.</p>\n<p>Its advertiser FAQ says there are no performance benchmarks yet.</p>\n<p>A test budget is therefore set on what you accept to lose, not on an expected cost per click.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2 id=\"google\">Gemini et Google AI Mode : où en est Google</h2>\n<p>Google documente ses annonces dans la recherche : les Aperçus IA et AI Mode.</p>\n<p>Au-dessus ou en dessous d'un Aperçu IA, les annonces Google Ads s'affichent dans tous les pays et langues où existent les Aperçus IA, d'après l'aide Google Ads.</p>\n<p>Dans les réponses elles-mêmes, Aperçus IA et AI Mode, Google liste douze pays, tous en anglais, dont les États-Unis, le Canada et l'Inde.</p>\n<p>Aucun pays de l'UE n'y figure. Google précise que la liste peut ne pas être exhaustive.</p>\n<p>Le 28 octobre 2026, Google a ajouté dix pays pour AI Mode et annoncé le Royaume-Uni, le Brésil et le Mexique pour le quatrième trimestre.</p>\n<p>Ni l'aide Google Ads ni l'annonce du 28 octobre ne donnent de date pour le français.</p>\n<p>Une campagne Search, Shopping ou Performance Max existante est éligible d'office. Il n'y a ni budget séparé, ni ciblage, ni exclusion propres à ces espaces.</p>\n<p>Sur l'app Gemini, le centre de confidentialité de Google écrit que vos conversations ne servent pas, par défaut, à afficher des annonces.</p>\n<p>Google dit qu'il le précisera clairement si cela change.</p>\n<p>Il annonce déjà une exception à venir : relier ses conversations Gemini à AI Mode, avec Personal Intelligence, pourra les rendre utilisables pour les annonces.</p>\n<p>Ni l'aide Google Ads ni le centre de confidentialité de Gemini ne décrivent de format d'annonce dans l'app.</p>",
+      "html_en": "<h2 id=\"google\">Gemini and Google AI Mode: where Google stands</h2>\n<p>Google documents its ads in search: AI Overviews and AI Mode.</p>\n<p>Above or below an AI Overview, Google Ads ads show in every country and language where AI Overviews exist, according to Google Ads help.</p>\n<p>Inside the answers themselves, AI Overviews and AI Mode, Google lists twelve countries, all in English, including the United States, Canada and India.</p>\n<p>No EU country is on the list. Google states that the list may not be exhaustive.</p>\n<p>On 28 October 2026, Google added ten countries for AI Mode and announced the United Kingdom, Brazil and Mexico for the fourth quarter.</p>\n<p>Neither Google Ads help nor the 28 October announcement gives a date for French.</p>\n<p>An existing Search, Shopping or Performance Max campaign is eligible automatically. There is no separate budget, targeting or exclusion for these spaces.</p>\n<p>On the Gemini app, Google's privacy hub writes that your chats are not used to show ads by default.</p>\n<p>Google says it will state it clearly if that changes.</p>\n<p>It already announces an exception to come: linking your Gemini chats to AI Mode, with Personal Intelligence, could make them usable for ads.</p>\n<p>Neither Google Ads help nor the Gemini privacy hub describes an ad format in the app.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2 id=\"organique\">Annonce payée ou citation gagnée</h2>\n<p>Une annonce ChatGPT n'achète aucune place dans la réponse. Pour y être cité, il faut un contenu que les assistants peuvent lire et reprendre.</p>\n<p>C'est le travail du <a href=\"/services/referencement-ia\">référencement IA</a>. Le <a href=\"/ressources/guides/audit-geo-pme\">guide d'audit GEO</a> donne les contrôles à faire seul, et le <a href=\"/ressources/guides/mesurer-visibilite-ia-chatgpt\">guide de mesure</a> un relevé mensuel.</p>\n<p>Ma lecture : commencez par l'organique. Il coûte du temps, pas une dépense à chaque affichage.</p>\n<p>Il sert aussi tous les assistants, y compris les comptes Plus, Business et Enterprise qui n'ont aucune annonce.</p>\n<p>La publicité ChatGPT vient ensuite, en test. Ce qu'une annonce ne remplace pas est détaillé dans l'article <a href=\"/blog/apparaitre-dans-chatgpt-pme\">apparaître dans ChatGPT</a>.</p>\n<h2 id=\"quand-non\">Quand je ne testerais pas ChatGPT Ads</h2>\n<ul>\n<li>Vos clients cherchent depuis un compte Business ou Enterprise : ils ne voient aucune annonce.</li>\n<li>Votre site ne suit pas encore les demandes reçues : sans mesure, un clic ne dit rien.</li>\n<li>Vous ne pouvez pas y consacrer plusieurs semaines au minimum de 15 € par jour.</li>\n<li>Votre Google Ads sur la recherche n'est pas encore rentable : le canal qui capte des intentions d'achat passe avant. Voir la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.</li>\n</ul>\n<p>Waimia ne gère pas de campagnes ChatGPT Ads. On vous aide à décider si ce canal vaut le test, lors de l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_en": "<h2 id=\"organic\">Paid ad or earned citation</h2>\n<p>A ChatGPT ad buys no place in the answer. To be cited there, you need content that assistants can read and reuse.</p>\n<p>That is the work of <a href=\"/services/referencement-ia\">AI search optimisation</a>. The <a href=\"/ressources/guides/audit-geo-pme\">GEO audit guide</a> lists the checks you can run yourself, and the <a href=\"/ressources/guides/mesurer-visibilite-ia-chatgpt\">measurement guide</a> a monthly reading.</p>\n<p>My reading: start with organic. It costs time, not spend on every impression.</p>\n<p>It also serves every assistant, including the Plus, Business and Enterprise accounts that have no ads.</p>\n<p>ChatGPT ads come next, as a test. What an ad does not replace is covered in the article <a href=\"/blog/apparaitre-dans-chatgpt-pme\">appearing in ChatGPT</a>.</p>\n<h2 id=\"when-not\">When I would not test ChatGPT Ads</h2>\n<ul>\n<li>Your customers search from a Business or Enterprise account: they see no ads.</li>\n<li>Your site does not yet track the requests it receives: without measurement, a click tells you nothing.</li>\n<li>You cannot commit several weeks at the €15-a-day minimum.</li>\n<li>Your Google Ads on search is not yet profitable: the channel that captures buying intent comes first. See <a href=\"/services/publicite-en-ligne\">online advertising</a>.</li>\n</ul>\n<p>Waimia does not run ChatGPT Ads campaigns. We help you decide whether the channel is worth a test, during the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Méthode Waimia",
+      "kicker_en": "§ Waimia method",
+      "h2_fr": "Tester ChatGPT Ads sans se brûler, en cinq étapes",
+      "h2_en": "Testing ChatGPT Ads without getting burned, in five steps",
+      "intro_fr": "Pour décider si ce canal vaut le test : audit gratuit de 45 minutes en visio, sans engagement.",
+      "intro_en": "To decide whether this channel is worth a test: a free 45-minute video audit, with no commitment.",
+      "steps": [
+        {
+          "title_fr": "Vérifier l'éligibilité",
+          "title_en": "Check eligibility",
+          "body_fr": "L'entité qui annonce et paie doit être établie dans un pays de la liste d'OpenAI. La France y figure. Pays, devise et fuseau du compte ne changent plus.",
+          "body_en": "The entity that advertises and pays must be based in a country on OpenAI's list. France is on it. The account's country, currency and time zone cannot change."
+        },
+        {
+          "title_fr": "Poser la mesure d'abord",
+          "title_en": "Set up measurement first",
+          "body_fr": "Installez le pixel OpenAI ou l'API de conversions sur l'événement qui compte pour vous : demande de devis, appel, rendez-vous. Sans lui, vous ne lisez que des clics.",
+          "body_en": "Install the OpenAI pixel or the conversions API on the event that matters to you: quote request, call, appointment. Without it, you only read clicks."
+        },
+        {
+          "title_fr": "Fixer un budget perdable",
+          "title_en": "Set a budget you can lose",
+          "body_fr": "Partez d'un budget quotidien, que l'aide d'OpenAI conseille aux nouveaux comptes, au plus bas que vous acceptez de perdre. Le minimum est de 15 € par jour.",
+          "body_en": "Start with a daily budget, which OpenAI's help advises for new accounts, at the lowest level you accept to lose. The minimum is €15 a day."
+        },
+        {
+          "title_fr": "Une campagne, un objectif",
+          "title_en": "One campaign, one objective",
+          "body_fr": "Une seule campagne, un seul objectif, quelques annonces dans des groupes séparés. Évitez les audiences personnalisées pour l'Europe tant qu'OpenAI le conseille.",
+          "body_en": "One campaign, one objective, a few ads in separate groups. Avoid custom audiences for Europe while OpenAI advises against them."
+        },
+        {
+          "title_fr": "Juger sur vos propres chiffres",
+          "title_en": "Judge on your own figures",
+          "body_fr": "Comparez le coût par demande obtenue à celui de votre Google Ads. Aucun repère public n'existe, et la livraison fluctue en bêta : jugez sur plusieurs semaines.",
+          "body_en": "Compare the cost per request obtained with that of your Google Ads. No public benchmark exists, and delivery fluctuates in beta: judge over several weeks."
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes sur la publicité dans ChatGPT",
+      "h2_en": "ChatGPT advertising FAQ",
+      "items": [
+        {
+          "q_fr": "Peut-on faire de la publicité dans ChatGPT en France ?",
+          "q_en": "Can you advertise in ChatGPT in France?",
+          "a_fr": "Oui, en libre-service dans Ads Manager Beta, depuis le 31 août 2026, si l'entité qui annonce et paie est établie dans un pays de la liste d'OpenAI, dont la France. OpenAI présente le service comme une bêta : formats et livraison peuvent changer.",
+          "a_en": "Yes, self-service in Ads Manager Beta since 31 August 2026, if the entity that advertises and pays is based in a country on OpenAI's list, which includes France. OpenAI presents the service as a beta: formats and delivery can change."
+        },
+        {
+          "q_fr": "Qui voit les annonces dans ChatGPT ?",
+          "q_en": "Who sees ads in ChatGPT?",
+          "a_fr": "Les utilisateurs des formules Free et Go, et les visiteurs non connectés. Plus, Pro, Business, Enterprise et Edu n'ont aucune annonce, ni les comptes identifiés comme mineurs, ni les conversations temporaires. Une personne en Free peut aussi choisir une option sans publicité, avec des limites réduites.",
+          "a_en": "Users on the Free and Go plans, and logged-out visitors. Plus, Pro, Business, Enterprise and Edu have no ads, nor do accounts identified as minors or temporary chats. A Free user can also pick an ad-free option, with lower limits."
+        },
+        {
+          "q_fr": "Combien coûte la publicité dans ChatGPT ?",
+          "q_en": "How much does advertising in ChatGPT cost?",
+          "a_fr": "Vous payez à l'affichage (CPM) ou au clic (CPC), pas à la conversion. Le budget quotidien minimum est de 15 € ; le paiement se fait après diffusion, par carte. L'aide d'OpenAI sur les campagnes et la facturation ne cite aucun prix moyen au clic, et sa FAQ dit qu'il n'existe pas encore de repère de performance.",
+          "a_en": "You pay per impression (CPM) or per click (CPC), not per conversion. The minimum daily budget is €15; payment comes after delivery, by card. OpenAI's help on campaigns and billing cites no average cost per click, and its FAQ says no performance benchmark exists yet."
+        },
+        {
+          "q_fr": "Les annonces changent-elles les réponses de ChatGPT ?",
+          "q_en": "Do ads change ChatGPT's answers?",
+          "a_fr": "Non, d'après OpenAI : les annonces tournent sur des systèmes séparés et les annonceurs ne peuvent ni orienter ni classer les réponses. Une annonce n'achète donc pas de citation. Pour être cité, il faut un contenu que les assistants savent lire et reprendre.",
+          "a_en": "No, according to OpenAI: ads run on separate systems and advertisers cannot shape or rank the answers. An ad therefore does not buy a citation. To be cited, you need content that assistants can read and reuse."
+        },
+        {
+          "q_fr": "Y a-t-il de la publicité dans Gemini et dans Google AI Mode ?",
+          "q_en": "Are there ads in Gemini and in Google AI Mode?",
+          "a_fr": "Pour AI Mode et les Aperçus IA, Google liste des annonces dans douze pays, en anglais, sans aucun pays de l'UE. Sur l'app Gemini, Google écrit que vos conversations ne servent pas, par défaut, à afficher des annonces, avec une exception annoncée.",
+          "a_en": "For AI Mode and AI Overviews, Google lists ads in twelve countries, in English, with no EU country. On the Gemini app, Google writes that your chats are not used to show ads by default, with an announced exception."
+        },
+        {
+          "q_fr": "Faut-il choisir la publicité ChatGPT ou le référencement IA ?",
+          "q_en": "Should you choose ChatGPT ads or AI search optimisation?",
+          "a_fr": "Commencez par le référencement IA : il sert tous les assistants, y compris les comptes sans annonces. La publicité ChatGPT se teste ensuite, sur un budget que vous acceptez de perdre et une mesure posée avant la première dépense.",
+          "a_en": "Start with AI search optimisation: it serves every assistant, including accounts with no ads. ChatGPT ads come next, as a test on a budget you accept to lose, with measurement in place before the first spend."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ ChatGPT en PME",
+      "kicker_en": "§ ChatGPT for SMBs",
+      "h2_fr": "Être cité d'abord, payer ensuite : on regarde ce qui vaut le test.",
+      "h2_en": "Get cited first, pay next: we look at what is worth a test.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "Free 45-minute video audit. You leave with a written map and one or two ranked projects.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir le référencement IA",
+          "label_en": "See AI search optimisation",
+          "href": "/services/referencement-ia",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}
