@@ -150,3 +150,28 @@ Conséquences :
   Dans tous les autres cas, la section 5 s'applique.
 - **Revues à la main.** « À la main » veut dire vérifié contre les sources par un agent (le juge, un relecteur ou un worker), pas par Simon. Aucune vérification n'est renvoyée à Simon, sauf une décision qui lui appartient (montant, accord client, fait que seul lui connaît).
 
+## 11. Décision de Simon du 11/12/2026 (nuit) : la recette de chaque page
+
+Simon demande que la refonte et la restructuration suivent, pour chaque page, la même recette : les meilleures sections pour l'objectif et le type de recherche, trouvées par une recherche et testées sur le rendu ; le contenu amélioré avec les recommandations et réécritures Ahrefs et Semrush ; une réflexion GEO ; un maillage où les pages de notoriété font monter les pages commerciales.
+
+Chaque lot de page (P1 à P5) et chaque lot de refonte (V1 à V12) applique cette recette. Le juge vérifie qu'elle a été suivie, trace à l'appui.
+
+1. **Rôle de la page.** Chaque page a un rôle écrit au registre :
+   - **conversion** : rendez-vous, audit, contact ;
+   - **notoriété** : positions, impressions, clics, liens et citations par les IA, au profit de l'autorité du domaine.
+
+   Le rôle fixe l'objectif mesuré, le CTA et le sens du maillage.
+2. **Recherche des sections.** Pour le type de recherche visé (informationnelle, comparative, transactionnelle, locale), on regarde ce que montrent les pages déjà classées dans le top 10 (Exa et lecture des pages) et on choisit les sections qui y répondent le mieux. On part du catalogue, et l'amélioration d'une section existante passe avant la création d'une nouvelle (section 4). Toute nouvelle section passe par une tâche DS dédiée.
+3. **Design.** On propose une amélioration avec les skills `frontend-design` et `design:design-critique`, on la teste sur le build servi avec Playwright (captures à 1440 et 390×844, défilement pour le motion), puis le juge de style la note (section 9).
+4. **Contenu.**
+   - La requête principale apparaît dans le title, le H1 et les 100 premiers mots.
+   - Les requêtes secondaires et les réécritures Ahrefs et Semrush du pack sont posées là où elles répondent à une intention.
+   - Le champ lexical de la même famille est développé : synonymes, entités, questions.
+   - On vise la courte et la moyenne-longue traîne avec des tournures variées, sans bourrage. Le critère de densité : la requête et ses variantes sont présentes sans qu'aucune phrase ne sonne fabriquée (`check-ai-tells`, directive 04).
+5. **GEO.** Pour chaque page, on liste les questions qu'un internaute poserait à ChatGPT, Claude, Gemini ou Perplexity et dont la réponse devrait citer Waimia ou mener à un rendez-vous. La page y répond par des réponses directes, des faits datés et sourcés, et une FAQ de questions réelles. Ces questions alimentent le panel `docs/seo/geo-tracking.csv`, relevé avant et après.
+6. **Maillage.**
+   - Les ancres sont variées : requête exacte, variante, longue traîne, marque. Jamais deux fois la même ancre vers une même cible depuis une même page.
+   - Les pages de notoriété lient vers le pilier et les pages commerciales de leur silo, pour leur transmettre l'autorité.
+   - Les pages commerciales lient vers les preuves (cas clients, études).
+7. **Mesure.** Relevé GSC et GEO avant le changement, puis à J+28 (section 8). Les pages protégées suivent la section 10.
+
