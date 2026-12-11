@@ -5,6 +5,7 @@ Recueillies par questionnaire le 7/12/2026. Elles débloquent les 85 tâches blo
 - Q1 D3 : réécrire TOUS les secteurs ; sans preuve client, la page présente des « Études de cas du marché » (ex. « Études de cas du marché : comptabilité et finance »).
 - Q2 D25 : « agence GEO » portée par services/referencement-ia.
 - Q3 B1/B4 : menu à 6 entrées validé (Agents IA, Automatisation, Claude, Sur mesure, Formations, Cas clients), bouton Audit, « Offres » en variante légère.
+  - Mise à jour de Simon du 11/12/2026 (PR #377) : Formations devient « Modèles IA » (LLM, voix et audio, comparatifs ; IA image et IA vidéo quand leurs pages piliers existeront) et Cas clients entre dans « Ressources » (lire, outils, cas clients, tarifs, bande des études de cas du marché des pages secteurs). Toujours 6 entrées. Les formations restent en ligne, rangées sous Claude, Automatisation et Agents IA, et au pied de page.
 - Q4 D4 : pas de cadence fixe.
 - Q5 A4 : garder l'Indexing API ; en plus, sitemap XML propre déclaré dans GSC, <lastmod> mis à jour seulement lors de vraies modifications de contenu.
 - Q6 A6 : garde bloquante, moins de 3 liens contextuels entrants = publication refusée, routine comprise.

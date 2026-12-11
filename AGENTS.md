@@ -99,7 +99,7 @@ Preuve visuelle
 - `.reveal` : scroller et attendre la fin de l'animation avant de mesurer .
 - Balayage GF-1 : en plus des pages touchées, un passage débordement horizontal sur tout le build aux deux tailles ; le guide OPCO débordait de 872 px en production, hors de tout périmètre de vague.
 - Servir le build, jamais le dev : `node scripts/serve-dist.mjs --root dist/client` ; e2e contre ce build.
-- Bug visible seulement en prod : lire la donnée servie (HTML, env, `iframe.src` après hydratation) avant de toucher le code, puis reproduire avec les mêmes variables. `curl` sur waimia.com reçoit la page « Vercel Security Checkpoint » (200, sans H1) : un `grep -c` à 0 n'y prouve rien ; lire la prod dans Chrome (`fetch` avec `cache: 'no-store'`).
+- Bug visible seulement en prod : lire la donnée servie (HTML, env, `iframe.src` après hydratation) avant de toucher le code, puis reproduire avec les mêmes variables. Exemple du 11/12/2026 : seul le build Vercel (`VERCEL=1`) glissait Umami dans le `<noscript>`, que ClientRouter activait ensuite à la navigation. `curl` sur waimia.com reçoit la page « Vercel Security Checkpoint » (200, sans H1) : un `grep -c` à 0 n'y prouve rien ; lire la prod dans Chrome (`fetch` avec `cache: 'no-store'`).
 
 SEO et redirections
 
