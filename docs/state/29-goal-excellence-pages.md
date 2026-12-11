@@ -22,7 +22,7 @@ Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sa
 | Axe | Critère | Instrument |
 | --- | --- | --- |
 | SEO | Une requête cible par page, sans cannibalisation, présente dans le title (≤ 60), le H1 et les 100 premiers mots | `docs/seo/keywords.json`, `s90-measure.py` sur `dist/client` |
-| SEO | Description ≤ 160, canonical, hreflang FR/EN, sitemap cohérent | `check-head`, `check-seo`, `check-sitemap` |
+| SEO | Description ≤ 160, canonical, sitemap cohérent | `check-head`, `check-seo`, `check-sitemap` |
 | SEO | JSON-LD valide, sans doublon de type | `check-jsonld`, compte de `"@type"` dans le HTML |
 | SEO | Chaque recommandation Ahrefs et Semrush qui vise la page (pack Drive, `docs/seo/semrush/`) est appliquée, ou écartée avec sa raison sourcée | registre, ligne de la recommandation |
 | SEO | 3 sources de liens contextuels entrants au moins, et des liens sortants vers le pilier et le service du silo | `check-entrants-contextuels`, `check-tunnels`, `check-silos` |
@@ -36,7 +36,7 @@ Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sa
 | Design | Contraste AA, cibles tactiles, navigation au clavier | skill `design:accessibility-review` |
 | Contenu | Directive 04 : voix de Simon, aucune trace de fabrication, typographie française | `check-ai-tells`, `check-no-emdash` |
 | Contenu | Aucun fait, chiffre, client ou prix inventé ; chaque fait a sa source | relecture du juge contre les sources |
-| Contenu | FR et EN complets et équivalents | relecture du juge |
+| Contenu | Les champs `_en` du JSON restent cohérents avec le français (le site est servi en français seulement) | relecture du juge |
 | Marketing | Un CTA principal accordé à l'étape du funnel (découverte vers lead magnet, considération vers audit gratuit, décision vers tarifs ou contact) | relecture du juge, carte du funnel (section 4) |
 | Marketing | Preuve sur toute page commerciale : cas client réel ou étude de cas du marché sourcée | `src/content/cases/`, pages secteurs |
 | Marketing | Objection principale traitée, prix canoniques, aucun lien Cal payant | `check-pricing`, recherche `cal.com` |
@@ -72,7 +72,8 @@ Avant les modèles, le même juge note la stratégie elle-même jusqu'à 10/10 :
 
 ## 5. Règles
 
-- Pages déjà classées (top 10 GSC, par exemple `/services/integration-claude`, 1re sur P04) : title, H1 et requête conservés sauf preuve ; mesure GSC avant et après.
+- Pages protégées : toute page classée dans le top 10 pour une requête suivie, d'après GSC (requête par requête, pas la position moyenne de la page) ou le relevé GEO (par exemple `/services/integration-claude`, 1re en organique sur P04 le 10/12, alors que sa position moyenne GSC sur 28 jours est 21,9). Title, H1 et requête y sont conservés sauf preuve ; mesure GSC avant et après.
+- Site monolingue français (`astro.config.mjs`, `locales: ['fr']`) : aucun critère hreflang ni page anglaise à juger ; les champs `_en` restent tenus à jour pour une ouverture future.
 - Illustrations : skill `waimia-illustration`, moteur B (SVG) uniquement, jamais l'API Images d'OpenAI.
 - Skills par axe : `marketing:seo-audit`, `optimiser-une-page-seo`, `design:design-critique`, `design:accessibility-review`, `frontend-design`, `design:ux-copy`, `marketing:brand-review`, `prouver-une-page`, `ecrire-un-brief`, `integrer-un-lot`.
 - Une branche et une PR par lot ; 3 workers au plus ; un build à la fois ; deux écrivains, deux worktrees.
