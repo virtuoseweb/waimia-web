@@ -1,6 +1,6 @@
 # Registre d'excellence : inventaire de départ (étape 1 du goal)
 
-Date : 11/12/2026. Source du goal : `docs/state/29-goal-excellence-pages.md`. Ce registre est l'inventaire de départ ; il ne porte aucun jugement de qualité (le juge de la section 3 du goal le fera). Toutes les valeurs sont mesurées par le script de l'annexe A ; une valeur introuvable est écrite « inconnu » avec sa raison.
+Date : 11/12/2026. Source du goal : `docs/state/29-goal-excellence-pages.md`. Ce registre est l'inventaire de départ ; il ne porte aucun jugement de qualité (le juge de la section 3 du goal le fera). Toutes les valeurs sont mesurées par le script de l'annexe A, sauf quatre lignes de la section 4, écrites ou corrigées à la main le 11/12 après lecture du sitemap du build de `main`, et les comptes qu'elles changent (sections 2 et 3, en-tête de 4.10, introduction de la section 4, phrases de 5.2 et 5.8, commande B8 ; détail en section 6) ; une valeur introuvable est écrite « inconnu » avec sa raison.
 
 ## 1. Sources lues et méthode
 
@@ -43,13 +43,14 @@ La clé de chaque ligne est la route réellement servie. Le sitemap servi (GSC) 
 | Mesure | Valeur |
 | --- | --- |
 | Routes dans `site-pages.generated.ts` | 377 |
-| Lignes du registre (routes corrigées, fantômes et redirigées comprises) | 394 |
+| Lignes du registre (routes corrigées, fantômes et redirigées comprises) | 396 (394 produites par l'annexe A, 2 ajoutées à la main, section 6) |
 | Types de page (lignes du tableau 3, fantômes exclus) | 27 |
-| URL du sitemap servi (production, 11/12) | 335 (0 absentes du registre) |
-| Pages indexables : `oui` / `non` / `inconnu` | 335 / 57 / 2 |
+| URL du sitemap servi (production, 11/12, 06:53 UTC) | 335 (0 absentes du registre) |
+| URL du sitemap du build de `main` e806be08 (11/12, commande B8) | 339 (0 absentes des lignes `oui` du registre ; les 335 de la production, plus 4 pages publiées le 11/12) |
+| Pages indexables : `oui` / `non` / `inconnu` | 339 / 57 / 0 (annexe A : 335 / 57 / 2 ; les 2 `inconnu` et les 2 guides ajoutés sont dans le sitemap du build, section 6) |
 | Dont `non` parce que non servies (fantômes + 301) | 44 |
 | Pages en top 10 GSC (définition ci-dessus) | 20 (19 indexables) ; 108 pages ont une position moyenne ≤ 10 |
-| Pages indexables sans requête cible | 124 sur 335 |
+| Pages indexables sans requête cible | 124 sur 335 (liste de production, B4) ; 126 sur 339 (sitemap du build, B8) |
 | Requêtes de `keywords.json` ciblant plusieurs pages | 0 (exact) ; 3 groupes après normalisation ; 4 requêtes à cannibalisation observée dans GSC |
 | Types de section du catalogue / jamais utilisés (deux instruments) | 225 / 88 |
 | Pages à ordre de sections atypique | 6 |
@@ -69,12 +70,12 @@ Colonnes : **Modèle t-a-d** = modèle templates-as-data (`defineTemplate`) ré
 | cas client | 13 (13) | c:cases via p:cas-clients/[...slug].astro | oui : caseStudyTemplate (src/lib/templates/case-study.ts, resolveTemplate dans cas-clients/[...slug].astro) | G4 | modèle : masthead > hero > provenance > author-byline > context > problems-grid > method-timeline … | considération (preuve) | modèle : footer-cta-band, « Réserver mon audit gratuit » vers /contact?offer=audit-ia-pme&intent=audit + bouton vers /audit-ia-pme (case-study.ts, section `footer-cta`) | à juger |
 | cas d'usage | 8 (6) | c:cas-usages | non | HG | hero-split-media > direct-answer > editorial-table-block > editorial-prose > process-steps > comparison-duo > tech-when-dual … | considération | JSON de 8 pages sur 8 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (8) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (8) | à juger |
 | démonstration | 3 (0) | c:demonstrations | non | HG | n < 5 pages composables (3), pas de suite de référence | considération | JSON de 3 pages sur 3 : 1er cta_primary du hero vers /contact?offer=avant-apres&intent=demonstration (1); /contact?offer=integration-claude&intent=demonstration (1) · dernier bloc CTA vers /contact?offer=avant-apres&intent=demonstration (1); /contact?offer=integration-claude&intent=demonstration (1) | à juger |
-| guide | 66 (60) | c:guides via p:ressources/guides/[...slug].astro | non | G7 | hero-split-media > author-byline > direct-answer > editorial-prose > editorial-table-block > tech-when-dual > process-steps … | découverte puis considération | JSON de 66 pages sur 66 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (60); /audit-ia-pme (3) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (62); /audit-ia-pme (3) | à juger |
+| guide | 68 (62) | c:guides via p:ressources/guides/[...slug].astro | non | G7 | hero-split-media > author-byline > direct-answer > editorial-prose > editorial-table-block > tech-when-dual > process-steps … | découverte puis considération | JSON de 66 pages sur 66 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (60); /audit-ia-pme (3) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (62); /audit-ia-pme (3) | à juger |
 | comparatif | 17 (16) | c:comparatifs | non | G8 | hero-split-media > direct-answer > editorial-table-block > editorial-prose > editorial-callout > decision-list > related-cards-band … | considération | JSON de 17 pages sur 17 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (17) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (16); /contact?offer=formation-formations&intent=formation (1) | à juger |
 | outil / lead magnet | 11 (10) | c:outils + 9 p:ressources/outils/*.astro | partiel : EssayTemplate (composant) pour [...slug].astro, 9 pages .astro dédiées ; pas de defineTemplate | G5 | inconnu (page bespoke, sections non introspectées) | découverte (lead magnet) | inconnu (page bespoke, boutons non extraits) | à juger |
 | diagnostic | 4 (1) | c:diagnostics | non | HG | n < 5 pages composables (4), pas de suite de référence | considération | JSON de 4 pages sur 4 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (3) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (4) | à juger |
-| billet de blog | 115 (100) | c:blog (132 JSON) via p:blog/[...slug].astro | oui : essayTemplate (src/lib/templates/essay.ts, via buildEssayProps dans blog/[...slug].astro) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | modèle : cta-band final vers /contact?offer=audit-ia-pme&intent=audit (essay.ts, section `cta`) ; lead magnet en milieu selon `lead_magnet` et `cta_intent` | à juger |
-| actualité | 17 (16) | c:blog (champ type = actualite) | oui : essayTemplate (idem billet) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | idem billet de blog | à juger |
+| billet de blog | 115 (101) | c:blog (132 JSON) via p:blog/[...slug].astro | oui : essayTemplate (src/lib/templates/essay.ts, via buildEssayProps dans blog/[...slug].astro) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | modèle : cta-band final vers /contact?offer=audit-ia-pme&intent=audit (essay.ts, section `cta`) ; lead magnet en milieu selon `lead_magnet` et `cta_intent` | à juger |
+| actualité | 17 (17) | c:blog (champ type = actualite) | oui : essayTemplate (idem billet) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | idem billet de blog | à juger |
 | landing page (LP) | 7 (0) | c:lp via p:lp/[...slug].astro | oui : landingTemplate (src/lib/templates/landing.ts, resolveTemplate dans lp/[...slug].astro) | G3 | modèle : hero > logos > douleurs > cout > inverse > offres > methode … | décision | emplacement `formulaire` obligatoire (contact-form, cta-form-inline, cta-final ou footer-cta-band) selon le JSON | à juger |
 | tarifs | 2 (2) | p:tarifs.astro, p:tarifs/marketing-digital.astro | non | HG | inconnu (page bespoke, sections non introspectées) | décision | inconnu (page bespoke, boutons non extraits) | à juger |
 | contact | 1 (1) | p:contact.astro | non | HG | inconnu (page bespoke, sections non introspectées) | décision | inconnu (page bespoke, boutons non extraits) | à juger |
@@ -121,7 +122,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 
 ## 4. Pages
 
-394 lignes, une par route, triées par type puis par route. Colonnes : **Indexable** (voir 1.2) ; **Google** = état d'indexation du 11/12 (« hors liste » = URL absente du sitemap inspecté) ; **Sections** = longueur du tableau JSON ; **État** : `à juger` pour toutes ; les mentions ajoutées sont des faits mesurés (non servie, ordre atypique, top 10).
+396 lignes, une par route, triées par type puis par route (394 produites par l'annexe A, 2 ajoutées à la main, section 6). Colonnes : **Indexable** (voir 1.2) ; **Google** = état d'indexation du 11/12 (« hors liste » = URL absente du sitemap inspecté) ; **Sections** = longueur du tableau JSON ; **État** : `à juger` pour toutes ; les mentions ajoutées sont des faits mesurés (non servie, ordre atypique, top 10).
 
 ### 4.1 accueil (1)
 
@@ -278,7 +279,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/demonstrations/integration-claude` | c:demonstrations/integration-claude.json | non (non servie : 301 vers /services/integration-claude (astro.config.mjs:341)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger · écartable (non servie) |
 | `/demonstrations/site-web-intelligent` | c:demonstrations/site-web-intelligent.json | non (noindex dans la source (seo.noindex = true)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger |
 
-### 4.10 guide (66)
+### 4.10 guide (68)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -326,6 +327,8 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/ressources/guides/gemini` | c:guides/gemini.json | oui | indexée | « gemini entreprise » (500) | non · moy. 22,5 (27 impr.) | 17 | à juger |
 | `/ressources/guides/grok` | c:guides/grok.json | non (non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:93)) | hors liste | aucune | non · moy. 6,7 (3 impr.) | 19 | à juger · écartable (non servie) |
 | `/ressources/guides/hermes-agent` | c:guides/hermes-agent.json | oui | indexée | « hermes agent » (n.m.) +1 | non · moy. 8,0 (1 impr.) | 23 | à juger |
+| `/ressources/guides/ia-image-entreprise` | c:guides/ia-image-entreprise.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6) | hors liste | aucune | non · aucune impression (28 j) | 16 | à juger |
+| `/ressources/guides/ia-video-entreprise` | c:guides/ia-video-entreprise.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6) | hors liste | aucune | non · aucune impression (28 j) | 15 | à juger |
 | `/ressources/guides/installer-claude-code` | c:guides/installer-claude-code.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger |
 | `/ressources/guides/installer-n8n` | c:guides/installer-n8n.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 18 | à juger |
 | `/ressources/guides/llm-rag-dirigeant` | c:guides/llm-rag-dirigeant.json | oui | URL inconnue de Google | « llm » (27100) | non · aucune impression (28 j) | 16 | à juger |
@@ -498,7 +501,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/blog/plafond-depense-api-ia` | c:blog/plafond-depense-api-ia.json | oui | indexée | « plafond dépense api openai » (n.m.) | non · moy. 7,9 (11 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/poc-ou-mvp-differences-pme` | c:blog/poc-ou-mvp-differences-pme.json | oui | indexée | « poc mvp » (70) | non · moy. 8,3 (3 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/questionnaire-securite-ia` | c:blog/questionnaire-securite-ia.json | oui | indexée | « questionnaire de sécurité fournisseur ia » (n.m.) | oui (« répondre questionnaire sécurité client ia » p. 5,6, 16 impr.) · moy. 12,7 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue |
-| `/blog/questionnaire-securite-portail-achat` | c:blog/questionnaire-securite-portail-achat.json | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | hors liste | « questionnaire sécurité portail fournisseur » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
+| `/blog/questionnaire-securite-portail-achat` | c:blog/questionnaire-securite-portail-achat.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6 ; absente de la liste de production de 06:53) | hors liste | « questionnaire sécurité portail fournisseur » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/questions-editeur-logiciel-fonction-ia` | c:blog/questions-editeur-logiciel-fonction-ia.json | oui | détectée non indexée | « questions fournisseur ia saas » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/refonte-site-seo-sans-perdre-trafic` | c:blog/refonte-site-seo-sans-perdre-trafic.json | oui | détectée non indexée | « refonte seo » (880) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/registre-maitrise-ia-article-4` | c:blog/registre-maitrise-ia-article-4.json | oui | indexée | « registre maîtrise ia article 4 » (n.m.) | non · moy. 24,4 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
@@ -531,7 +534,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/blog/claude-sheets-whiteboards-data` | c:blog/claude-sheets-whiteboards-data.json | oui | indexée | « claude sheets » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/claude-ship-pme` | c:blog/claude-ship-pme.json | oui | indexée | « claude ship » (n.m.) | non · moy. 7,4 (7 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/fiche-entreprise-chatgpt-business-hub` | c:blog/fiche-entreprise-chatgpt-business-hub.json | oui | indexée | « fiche entreprise chatgpt » (n.m.) | non · moy. 34,9 (98 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/gemini-agent-minis-workspace-pme` | c:blog/gemini-agent-minis-workspace-pme.json | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | hors liste | « gemini agent minis workspace » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
+| `/blog/gemini-agent-minis-workspace-pme` | c:blog/gemini-agent-minis-workspace-pme.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6 ; absente de la liste de production de 06:53) | hors liste | « gemini agent minis workspace » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/gpt-6-2-astra-sol-pme` | c:blog/gpt-6-2-astra-sol-pme.json | oui | détectée non indexée | « gpt-6.2 » (n.m.) +1 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/hermes-agent-v0-22-modeles-locaux-connecteurs` | c:blog/hermes-agent-v0-22-modeles-locaux-connecteurs.json | oui | indexée | « hermes agent v0.22 » (n.m.) | non · moy. 4,0 (6 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
 | `/blog/n8n-3-stable-migration` | c:blog/n8n-3-stable-migration.json | oui | URL inconnue de Google | « n8n 3 » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
@@ -705,7 +708,7 @@ Requêtes les plus servies par plusieurs pages (impressions cumulées sur 28 jou
 
 ### 5.2 Pages indexables sans requête cible, et requêtes sans page
 
-**124 pages indexables sur 335** n'ont aucune requête cible dans `keywords.json` (`indexables_sans_kw` : indexable = `oui`, jointure sur la route servie ; commande B4). Répartition :
+**124 pages indexables sur 335** (liste de production ; 126 sur 339 sur le sitemap du build, les 2 guides ajoutés n'ayant pas de requête, B8) n'ont aucune requête cible dans `keywords.json` (`indexables_sans_kw` : indexable = `oui`, jointure sur la route servie ; commande B4). Répartition :
 
 | Type | Indexables | Sans requête cible |
 | --- | --- | --- |
@@ -764,12 +767,12 @@ Requêtes les plus servies par plusieurs pages (impressions cumulées sur 28 jou
 | `/blog/chatgpt-dots-europe-disponibilite` | non (non servie : 301 vers /ressources/guides/chatgpt-dots (src/data/depublished.ts:90) ; page absente de site-pages) | 1 : « chatgpt dots europe » |
 | `/blog/chatgpt-shopping-e-commerce` | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:114)) | 1 : « chatgpt shopping » |
 | `/blog/claude-for-manufacturing-pme` | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:120)) | 1 : « claude for manufacturing » |
-| `/blog/gemini-agent-minis-workspace-pme` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | 1 : « gemini agent minis workspace » |
+| `/blog/gemini-agent-minis-workspace-pme` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) ; servie dans le sitemap du build de `main` e806be08 (B8) | 1 : « gemini agent minis workspace » |
 | `/blog/ia-artisan-batiment` | non (non servie : 301 vers /secteurs/batiment (src/data/depublished.ts:112)) | 1 : « ia artisan bâtiment » |
 | `/blog/ia-e-commercant` | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:113)) | 1 : « ia e-commerçant » |
 | `/blog/ia-pme-industrielle` | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:119)) | 1 : « ia pme industrielle » |
 | `/blog/ia-sav-pme` | non (non servie : 301 vers /cas-usages/support-sav (src/data/depublished.ts:95)) | 1 : « ia sav pme » |
-| `/blog/questionnaire-securite-portail-achat` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | 1 : « questionnaire sécurité portail fournisseur » |
+| `/blog/questionnaire-securite-portail-achat` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) ; servie dans le sitemap du build de `main` e806be08 (B8) | 1 : « questionnaire sécurité portail fournisseur » |
 | `/blog/workflow-ia-exemples-pme` | non (non servie : 301 vers /services/automatisations (src/data/depublished.ts:97)) | 1 : « workflow ia » |
 | `/ressources/guides/ai-act-pme-calendrier` | non (non servie : 301 vers /blog/ai-act-pme-utilisatrice-ia (src/data/depublished.ts:101)) | 2 : « ai act » |
 | `/ressources/guides/claude-finance-pme` | non (non servie : 301 vers /cas-usages/finance-comptabilite (src/data/depublished.ts:96)) | 1 : « claude finance » |
@@ -905,15 +908,16 @@ Pages vues par GSC sur 28 jours et absentes du registre : 3 (`gsc_pages_unmatch
 
 - **Pas de version EN servie** : `astro.config.mjs:160` déclare un site monolingue FR (« le miroir /en n'existe pas : /en répond 404 ») et `src/pages/` n'a aucun dossier `en/`. Les JSON portent pourtant des champs `*_en`. Les critères « hreflang FR/EN » et « FR et EN complets » de la grille (section 2 du goal) n'ont donc pas de page EN à juger tant que cette décision n'est pas levée (commande B6).
 - **Pages noindex dans la source** : 31 (`seo.noindex = true`) : `/blog/automatisation-processus-metiers-pme`, `/blog/chatbot-rh-pme`, `/blog/chatgpt-shopping-e-commerce`, `/blog/claude-extension-chrome`, `/blog/claude-for-manufacturing-pme`, `/blog/claude-max-ou-team-petite-equipe`, `/blog/ia-artisan-batiment`, `/blog/ia-e-commercant`, `/blog/ia-pme-industrielle`, `/blog/ia-rh-pme`, `/blog/ia-sav-pme`, `/blog/landing-page-qui-convertit-methode-2026`, `/blog/webflow-vs-wordpress-vs-site-code-ia-2026`, `/blog/workflow-ia-exemples-pme`, `/demonstrations/site-web-intelligent`, `/lp/hub`, `/lp/implementation-ia`, `/lp/logiciel-metier`, `/lp/site-web-intelligent`, `/lp/systeme-acquisition`, `/lp/systeme-ia-marketing`, `/lp/visibilite-google-ia`, `/ressources/guides/ai-act-pme-calendrier`, `/ressources/guides/claude-finance-pme`, `/ressources/guides/claude-tpe`, `/ressources/guides/combien-coute-un-agent-ia-pme`, `/ressources/guides/deepseek`, `/ressources/guides/grok`, `/ressources/outils/score-maturite-ia`, `/secteurs/agence`, `/services/template-service-ref`.
-- **Pages hors sitemap sans raison trouvée** (`inconnu`) : 2 : `/blog/gemini-agent-minis-workspace-pme`, `/blog/questionnaire-securite-portail-achat` ; absentes de la liste de production du 11/12, raison non trouvée (règle P4 des actualités ou publication plus récente que la liste).
+- **Pages hors sitemap sans raison trouvée** (`inconnu`) : 2 selon l'annexe A : `/blog/gemini-agent-minis-workspace-pme`, `/blog/questionnaire-securite-portail-achat` ; absentes de la liste de production de 06:53. Raison trouvée ensuite : publication plus récente que la liste ; les deux sont dans le sitemap du build de `main` e806be08 (B8) et leur ligne de la section 4 est passée à `oui` à la main (section 6).
 - **Concentration des requêtes** : pages visées par le plus de requêtes : `/services/consultant-ia-claude` (14), `/` (13), `/services/systemes-operationnels-ia` (11), `/ressources/guides/claude-fonctionnalites-pme` (11), `/services/agents-ia` (10), `/services/agent-support-client` (9).
 - **Pages composables mesurées** : 188 lignes ont un tableau `sections` JSON (sections moyennes : 14,1) ; 200 pages sont rendues par modèle ou bespoke (nombre de sections inconnu).
 
 ## 6. Limites
 
-- `site-pages.generated.ts` n'est pas le sitemap servi : il a été corrigé en 1.1 par recoupement avec le sitemap de production. Le recompte sur le sitemap du build se fera au premier build du goal ; tout écart avec la liste GSC (335 URL, dont 4 apparues en première vue le 11/12) y sera relevé.
+- **Lignes écrites à la main le 11/12** (le script de l'annexe A ne les produit pas encore : il lit la liste de production de 06:53) : ajout de `/ressources/guides/ia-image-entreprise` et `/ressources/guides/ia-video-entreprise` (PR #382, JSON sans `noindex`, 16 et 15 sections) ; passage de `inconnu` à `oui` de `/blog/gemini-agent-minis-workspace-pme` et `/blog/questionnaire-securite-portail-achat`. Source : sitemap du build de `main` e806be08 (`.worktrees/audit-visuel/dist/client/sitemap-0.xml`, 339 URL, commande B8). Comptes changés à la main en conséquence : section 2 (lignes, sitemap du build, indexables, sans requête), section 3 (guide, billet de blog, actualité), en-tête de 4.10, introduction de la section 4, phrases de 5.2 et de 5.8, commande B8. Les tableaux dérivés de la section 5 (5.2 par type, 5.6, 5.7) restent ceux de l'annexe A, sur la liste de production.
+- `site-pages.generated.ts` n'est pas le sitemap servi : il a été corrigé en 1.1 par recoupement avec le sitemap de production. Recompté sur le sitemap du build de `main` e806be08 (B8) : 339 URL, les 335 de la liste GSC plus 4 pages publiées le 11/12, toutes au registre (première puce).
 - La liste GSC est la production à 06:53 UTC le 11/12/2026, pas le HEAD du worktree `goal-excellence` (à jour de `origin/main`) : une page fusionnée après la dernière mise en production peut manquer.
-- Indexable = présence dans le sitemap (le garde `sitemapHygiene` filtre noindex, redirection et canonical) ; aucun HTML bâti n'a été relu (pas de build autorisé ici). Les 2 pages « inconnu » restent à trancher au premier build.
+- Indexable = présence dans le sitemap (le garde `sitemapHygiene` filtre noindex, redirection et canonical) ; aucun HTML bâti n'a été relu ; seul le sitemap d'un build existant l'a été (B8). Les 2 pages « inconnu » de l'annexe A sont tranchées par lui (première puce) : il n'en reste aucune.
 - GSC : 28 jours, requêtes anonymisées absentes, positions moyennes sur impressions faibles. Une page « non » top 10 peut l'être sur une fenêtre plus longue. La fenêtre n'est pas celle du « 1re sur P04 » du goal.
 - Nombre de sections : compte du JSON ; la route injecte des sections (sources, tunnel, appel rapide), donc JSON différent du HTML. Pages par modèle (secteur, cas client, blog, LP) : conditions `when` des slots non évaluées, donc inconnu.
 - CTA : mesuré sur le JSON (premier `cta_primary`, dernier bloc CTA) ; pages bespoke non extraites. Étape de funnel : proposition de départ, validée à l'étape 2.
@@ -1907,6 +1911,8 @@ print(len(n))
 PY
 # B6. aucune route EN
 ls src/pages | grep -c '^en$'; grep -n "monolingue" astro.config.mjs
+# B8. sitemap du build de main e806be08 (worktree audit-visuel) : URL, URL hors lignes « oui » de la section 4, sans requête cible ; attendu 339 0 126
+python3 -c "import json,re;S={u.replace('https://waimia.com','').rstrip('/') or '/' for u in re.findall(r'<loc>([^<]+)</loc>',open('/Users/simonberos/waimia-web/.worktrees/audit-visuel/dist/client/sitemap-0.xml').read())};R=set(re.findall(r'^\| \x60([^\x60]+)\x60 \| [cp]:[^|]+ \| oui',open('docs/state/30-registre-excellence.md',encoding='utf-8').read(),re.M));t={(x['target'].rstrip('/') or '/') for x in json.load(open('docs/seo/keywords.json'))['keywords'] if x['target']};print(len(S),len(S-R),len(S-t))"
 # B7. contrôle du fichier : tiret cadratin (attendu 0)
 python3 -c "print(open('docs/state/30-registre-excellence.md',encoding='utf-8').read().count(chr(0x2014)))"
 ```
