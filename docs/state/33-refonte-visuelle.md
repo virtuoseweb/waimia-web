@@ -676,7 +676,7 @@ Arbitrages. Simon a délégué ces choix (« pour tout tu tranches et fais au mi
 
 ## Annexe A. Rejouer les captures, les mesures et le contrôle
 
-Prérequis : le build à juger servi en local (`node scripts/serve-dist.mjs --root dist/client`, sur le port 4399 ou avec `BASE=http://localhost:<port>`), un seul navigateur à la fois, commandes lancées depuis la racine d'un worktree où `@playwright/test` est installé (ou `PW_FROM=<worktree>/package.json`). Les sept scripts sont donnés en entier à l'annexe B ; la commande ci-dessous les extrait de ce fichier dans un dossier temporaire, hors du dépôt.
+Prérequis : le build à juger servi en local (`node scripts/serve-dist.mjs --root dist/client`, sur le port 4399 ou avec `BASE=http://localhost:<port>`), un seul navigateur à la fois, commandes lancées depuis la racine d'un worktree où `@playwright/test` est installé (ou `PW_FROM=<worktree>/package.json`). Les neuf scripts sont donnés en entier à l'annexe B ; la commande ci-dessous les extrait de ce fichier dans un dossier temporaire, hors du dépôt.
 
 ~~~sh
 T=$(mktemp -d)
@@ -1245,7 +1245,7 @@ console.log(`${Object.keys(A).length} mesures fusionnées dans ${out}`);
 
 ## Annexe C. Falsifications jouées le 11 décembre 2026
 
-Toutes jouées sur `final/mesures.json` et `final/cibles.json` avec les scripts extraits de ce fichier (commande de l'annexe A, `cmp` identique aux originaux pour les sept), build e806be08 servi en local. Codes de sortie relevés un par un (pas à travers un tube). Les mêmes falsifications jouées plus tôt sur `run3` (instrument d'avant la correction du recouvrement) donnaient les mêmes codes, avec 169 écarts au lieu de 165.
+Toutes jouées sur `final/mesures.json` et `final/cibles.json` avec les scripts extraits de ce fichier (commande de l'annexe A, `cmp` identique aux originaux pour les neuf, avec `captures-refonte/scripts/`), build e806be08 servi en local. Codes de sortie relevés un par un (pas à travers un tube). Les mêmes falsifications jouées plus tôt sur `run3` (instrument d'avant la correction du recouvrement) donnaient les mêmes codes, avec 169 écarts au lieu de 165.
 
 **1. Le contrôle complet sur le build actuel** : `verifie.mjs final/mesures.json --cibles final/cibles.json` : exit 1, « 80 mesure(s), 161 écart(s) ». Répartition : `hero` 61, `italique` 24, `photo` 22 (dont `accueil-d` à 8 821 px et `accueil-m` à 11 980 px, entrés par l'arbitrage Q1), `fonds` 15, `banniere` 10, `gouttiere` 10, `cta` 5, `hauteur` 5, `contraste` 4, `entete` 2, `focus` 2, `cibles` 1, `gf1` 0, `debord` 0.
 
