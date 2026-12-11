@@ -60,6 +60,10 @@ Avant les modèles, le même juge note la stratégie elle-même jusqu'à 10/10 :
 - chaque critère de la grille a un instrument qui peut échouer, prouvé par une falsification ;
 - rien n'y contredit une décision consignée de Simon (`R1-decisions.md`, `docs/state/25-` et `26-reponses-simon-*`).
 
+Ajout du 11/12/2026, sur demande de Simon (« y'a aussi les refontes visuelles, le juge doit aussi noter cette partie-là ») : la stratégie comprend le plan de refonte visuelle par type de page (`docs/state/33-refonte-visuelle.md`), fondé sur des captures du build de production servi à 1440 et 390×844. Le juge le note sur un huitième critère : les quatre critères Design de la section 2 ont une cible et un instrument par type ; les décisions D28, D31 et D32 sont tenues ; les tokens restent figés ; chaque diagnostic cite une capture ou une mesure ; illustrations en moteur B ; aucune contradiction avec l'ordre des sections ; un lot et une page témoin par type.
+
+Brief du juge figé le même jour (huit critères binaires, note = critères passés sur 8 ramenée à 10). Une mutation que les contrôles du document ne font pas rougir n'est un défaut que si elle vise une propriété que le document affirme contrôler ; le reste se vérifie à la main contre les sources.
+
 ## 4. Ordre
 
 0. Finir le lot en cours (guides IA image et IA vidéo, menu Modèles IA à 4 colonnes) jusqu'en production.
