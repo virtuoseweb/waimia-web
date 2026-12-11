@@ -131,7 +131,7 @@ Conséquences :
 - **La note Design** est la plus basse des sept. Chaque note sous 10 porte la correction concrète qui la ferait monter. 10/10 veut dire que le juge de style n'a plus rien à proposer.
 - **Le motion design** est dans l'esprit Apple quand la DA s'y prête : apparitions au défilement, transitions liées au scroll, parallaxe légère, effets de texte, toujours au service du contenu et jamais décoratifs en série. Il garde trois bornes, qui restent binaires :
   - `prefers-reduced-motion` respecté ;
-  - aucune régression de performance (CLS, LCP, `check-perf`) ;
+  - aucune régression de performance (CLS et LCP mesurés avant et après ; l'instrument est créé au lot V0 de 33-, `check-perf` n'existant pas au 11/12) ;
   - tokens figés.
   Une animation nouvelle passe par le système existant (`.reveal*`, `data-*`) ou par une tâche DS dédiée, jamais par du code orphelin dans une page.
 - **Le plan de refonte** (`33-refonte-visuelle.md`) porte, par type de page, une direction de style et de motion : quoi animer, comment, et pourquoi c'est juste pour ce type.

@@ -25,7 +25,7 @@ Ce plan ne modifie rien. Tout chiffre vient d'une mesure rejouable (annexes A à
 
 ### 0.3 Références
 
-- **Grille** : `29-goal-excellence-pages.md` section 2, axe Design, critères 10 (GF-1 à 1440 et 390), 11 (CTA au-dessus de la ligne de flottaison à 390), 12 (sections du catalogue, rythme, illustration) et 13 (contraste AA, cibles tactiles, clavier) ; section 6 : débordement horizontal nul sur tout le build.
+- **Grille** : `29-goal-excellence-pages.md` section 2, axe Design, critères 10 (GF-1 à 1440 et 390), 11 (CTA au-dessus de la ligne de flottaison à 390), 12 (sections du catalogue, rythme, illustration) et 13 (contraste AA, cibles tactiles, clavier) ; critère 21 de la grille de `32-` section 5 (« La page atteint la cible de la fiche de son type »), qui se juge avec les lots V, sur leurs pages témoins. Ces critères binaires sont un plancher : la note de l'axe Design vient du juge de style (`29-` section 9 : « Ils ne suffisent plus pour 10/10 », règle J de la section 4) ; section 6 : débordement horizontal nul sur tout le build.
 - **WCAG** : 1.4.3 (texte 4,5:1, grand texte 3:1), 1.4.11 (composants et graphismes 3:1), 2.4.7 (focus visible), 2.5.8 (cible de 24 px, niveau AA, WCAG 2.2). Le critère 2.5.5 de la mission (44 px) est de niveau AAA : il est visé pour les CTA et les boutons du hero (tous de 48 px de haut au moins dans la mesure), pas exigé des liens de navigation.
 - **Décisions de Simon** (R1, `docs/state/R1-decisions.md`, déposé dans le dépôt par d1f67b3b) : D16 (bibliothèque gardée, `R1-decisions.md:26`), D28 (test d'un accent bleu sur une page après S96 et S97, `R1-decisions.md:38`), D31 (photo et prénom de Simon près des boutons, `R1-decisions.md:41`), D32 (retrait de l'italique décoratif, des « § », du bandeau décoratif de l'accueil et des flèches de ligne, `R1-decisions.md:42`). S96 et S97 sont livrées (`21-goal-seo-geo-registre.md:20-21`, #211 et #212) : la condition de D28 est remplie. S95 (photo au-dessus des boutons d'audit) était bloquée faute de photo ; `/images/simon/simon-beros-avatar.webp` existe et sert déjà sur 7 contenus (section 1.4, G7).
 - **Règles du dépôt** : tokens figés (valeurs, calculs et transparences sur variables existantes permis) ; un nouveau type ou une variante passe par une tâche DS Studio ; italique = surligneur rare, 4 à 6 `<i>` par page ; couleur complémentaire seulement par `var(--complementary)` ; hero à un seul lede, bas des CTA à 844 px au plus à 390 × 844 (`AGENTS.md`, leçons actives).
@@ -150,7 +150,7 @@ Comptes tirés de `final/verdict.txt` (`verifie.mjs` sur la mesure finale avec `
 ### 1.5 Ce qui marche, à garder
 
 - **Alternance de l'accueil** : 9 blocs, 4 ink, aucun deux ink adjacents, plus long fond uni 1 975 px. C'est la grammaire de fonds à étendre (R2).
-- **Hero de la page audit** : l'aperçu de la cartographie livrée montre ce que le visiteur obtient ; modèle pour tout hero de décision.
+- **Hero de la page audit** : l'aperçu de la cartographie livrée montre ce que le visiteur obtient ; modèle pour tout hero qui vend un rendez-vous. La page audit est en considération, pas en décision (`32-` 1.1, choix « Page audit en considération » : « la page présente l'audit gratuit, l'action que la grille donne à cette étape »).
 - **Photo et prénom sous les boutons** : implantation Bordeaux (24 px du CTA à 1440) et les 6 étalons G1 (24 à 153 px) ; c'est D31 déjà construite, dans `HeroSplitMedia.astro` et `HeroMastheadCard.astro` (champ `founder`).
 - **Zigzag illustré de la démonstration** : 4 vignettes au moteur B qui alternent avec le texte ; modèle des sections « workflows » des secteurs et des cas d'usage.
 - **Climax ink de la LP** : le coût déjà payé sur fond sombre est le seul passage du site où un chiffre fait événement.
@@ -174,7 +174,81 @@ La marque tient déjà sa matière (affiche sérigraphiée des années 60, papie
 | R8 Cibles et gouttière | aucune cible sous 24 px sans l'espacement de 2.5.8 ; H1 à 16 px du bord à 390 sur toutes les pages | `cibles`, `gouttiere` (avec `--cibles`) |
 | R9 Longueur | budget de hauteur à 390 (section 1.3) ; la prose en trop part dans les guides du silo | `hauteur` |
 
-Ce que ce plan n'ajoute pas : aucun token, aucune police, aucun effet de mouvement nouveau. Les niveaux « sobre, expressive, signature » de `docs/directives/03-awwwards.md` se placent ainsi : sobre partout (R1 à R9), expressive au climax ink de chaque page commerciale, signature réservée au hero de l'accueil (typographie et H1 inchangés, seule la note de D31 s'y ajoute) et au titre qui passe sur l'illustration (gardé, borné à une ligne).
+Ce que ce plan n'ajoute pas : aucun token, aucune police ; le mouvement passe par le système existant ou par une tâche DS nommée (section 1.7), jamais par du code dans une page. Les niveaux « sobre, expressive, signature » de `docs/directives/03-awwwards.md` se placent ainsi : sobre partout (R1 à R9), expressive au climax ink de chaque page commerciale, signature réservée au hero de l'accueil (typographie et H1 inchangés, seule la note de D31 s'y ajoute) et au titre qui passe sur l'illustration (gardé, borné à une ligne).
+
+### 1.7 Style et motion : inventaire, grammaire et bornes
+
+Décision de Simon du 11/12/2026 au soir (`29-` section 9, « Décision de Simon du 11/12/2026 (soir) : le design se juge au goût d'un expert ») : l'axe Design se note au goût par un juge de style, sur sept dimensions (singularité, hiérarchie, composition et rythme, finition typographique, motion et micro-interactions, fidélité à la DA, efficacité vers le CTA) ; la note est la plus basse des sept. Les règles R1 à R9 restent le plancher binaire. Cette section dit ce qui existe, comment ce plan s'en sert, et ce qui reste à construire par tâche DS (section 3, DS16 à DS21).
+
+**Inventaire de l'existant** (relu dans le dépôt, build e806be08) :
+
+| Brique | Source | Ce qu'elle fait | Garde `prefers-reduced-motion` |
+| --- | --- | --- | --- |
+| Durées et courbes | `packages/ds-tokens/tokens.css:248-254` (`--dur-fast` 200 ms à `--dur-slow` 1 400 ms), `:50-52` (`--ease`, `--ease-out`, `--ease-spring`) | seule échelle de temps du site | sans objet |
+| Apparitions au défilement | `src/styles/scroll-reveal.css:7-24` (`.reveal` : opacité, 12 px, flou de 8 px, sur `--dur-slow`), `:26-55` (`.reveal-stagger`, 60 ms par enfant, 12 enfants), `:58-60` (`.reveal-fade`, `.reveal-slide`, `.reveal-snap`), `:68` (`.reveal-mask-up`), `:83` (`.reveal-zoom-in`), `:98` (`.reveal-blur-clip`), `:119` (`.reveal-curtain`), `:156` (`.reveal-split-letter`) ; `src/styles/global.css:1589-1707` (`.reveal-up`, `.scale-in`, `.blur-in`, `.clip-up`, `.hair-draw`) | classe posée dans le markup, `.is-visible` posée par `src/lib/animations/scroll-reveal.ts` (deux observateurs, seuils 0,08 et 0) | oui : `scroll-reveal.css:177`, observateur coupé `scroll-reveal.ts:105` |
+| Défilement lié | `scroll-reveal.ts` : `[data-par]` (parallaxe, une seule section l'emploie : `src/sections/eeat-panel/Component.astro:220`), `[data-rail]` (piste 0 à 1, `src/components/sections/DiagnosticStages.astro:70`) ; `scroll-reveal.css:324` (`.draw-on-scroll`, `animation-timeline: view()`, repli par observateur `:343`), `:248` (`.container-expand` et `[data-expand]`, `src/lib/animations/container-expand.ts`), `:285` (`.sticky-editorial`), `src/lib/animations/scroll-morph.ts` | tracés, rails et agrandissements pilotés par la position | oui, et coupé à 768 px et moins (`container-expand.ts`, `scroll-morph.ts:16`, rail) |
+| Effets de texte et de chiffres | `src/lib/animations/motion-signature.ts` (manifeste mot à mot de `--muted` à l'encre ; décompte de 900 ms des `.proof-bar__value`, `.metric-callout__value`, `.stat-block__value`), `src/lib/animations/split-letter.ts` (lettres, GSAP chargé à la demande) | lecture guidée, chiffres qui se posent | oui (`split-letter.ts:18`, `motion-signature.ts`) |
+| Micro-interactions | `.btn` (`src/styles/global.css:257-261`, fond, couleur, transform et ombre sur `--dur-hover`), liens de prose (`:377-402`, filet qui se remplit), `.lift` (`:1762-1767`), magnétisme `[data-mag]` (`src/layouts/Base.astro:400-418`, pointeur fin seulement, 9 composants dont `Button.astro`), état d'envoi (`btn-spinner-rotate`, `global.css:351`) | retour au geste | oui (magnétisme et spinner) |
+| Repères de lecture | `ProgressBar` (`src/layouts/Base.astro:263`), `CursorDot` (`:264`), `ScrollProgress` de l'accueil (`src/pages/index.astro:31`) | progression de lecture | à vérifier par B1 |
+| Navigation | `ClientRouter` (`src/layouts/Base.astro:23` et `:244`), `transition:name` sur le hero de l'accueil (`src/components/ui/organisms/Hero.astro:67` et `:75`), les cartes d'équipe (`src/components/sections/TeamCardGrid.astro:19`, par un champ `transition_id` qu'aucun contenu ne renseigne) et les cartes de `HeroCentered.astro:298` ; scripts relancés après échange (`Base.astro:286-294`, `astro:page-load` en `:418`) | continuité entre pages | à vérifier par B1 |
+
+**Ce que montre la mesure** (`motion.mjs`, annexe A.2, 28 types à 1440, défilement à la molette, puis la même page en mouvement réduit) : 269 éléments d'apparition sur les 28 pages, dont 234 (87 %) portent l'une des deux entrées génériques, `.reveal` (opacité, 12 px et flou de 8 px sur `--dur-slow`, 1,4 s) ou `.reveal-stagger` (le même geste à 8 px et 4 px de flou, 60 ms d'écart par enfant) ; 121 sections sur 285 (42 %) en portent au moins une. Les effets qui racontent servent peu : parallaxe sur 5 pages (une seule section, `eeat-panel`), rail sur 1 (le diagnostic), `data-expand` sur 0, décomptes sur 4, lecture guidée du manifeste sur 2, transitions de vue nommées sur 8 ; le magnétisme est sur les 28 (bouton de l'en-tête compris). En mouvement réduit, 0 élément masqué et aucune animation en cours sur les 28 pages : B1 tient déjà partout, hors transitions de vue, non mesurées (aucune navigation dans `motion.mjs`). Le CLS d'une passe dépasse 0,1 sur 4 pages en mode normal (blog, guide, service-pilier, sous-service) et sur 5 en mouvement réduit (accueil, actualite, comparatif, implantation, service-pilier), deux ensembles qui ne se recoupent que sur le pilier, sous une charge machine de 15 à 27 ; rejoué par `cls.mjs` (annexe A.2) sur l'accueil, le pilier, l'implantation et le comparatif, trois passes par mode, il vaut 0 dans les 24 passes. Ces pics d'une passe ne sont donc pas une dette mesurée, mais ils montrent pourquoi B2 se prend par mode, en médiane de trois passes. Diagnostic : le système tient ses bornes ; ce qui manque est le dosage. Quatre éléments animés sur cinq entrent de la même façon, ce qui est le geste par défaut d'une page générée, et les effets qui racontent restent cantonnés à quelques pages.
+
+| Clé | Éléments animés | Sections animées / total | `data-mag` | Décomptes | Défilement lié (`par`, `rail`, `expand`) | Transitions de vue nommées | CLS normal / réduit (une passe) | LCP normal / réduit (ms, une passe sous charge) | Masqués en mouvement réduit | Animations en cours en mouvement réduit |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| accueil | 18 | 6 / 8 | 4 | 0 | 2 | 2 | 0,000 / 0,170 | 5 096 / 10 928 | 0 | 0 |
+| service-pilier | 19 | 11 / 23 | 3 | 4 | 2 | 0 | 0,361 / 0,361 | 2 056 / 1 332 | 0 | 0 |
+| sous-service | 16 | 8 / 14 | 3 | 4 | 2 | 0 | 0,314 / 0,000 | 3 176 / 544 | 0 | 0 |
+| service-autonome | 12 | 7 / 16 | 2 | 4 | 2 | 0 | 0,000 / 0,000 | 1 532 / 2 148 | 0 | 0 |
+| secteur | 7 | 4 / 17 | 2 | 0 | 0 | 3 | 0,000 / 0,000 | 1 040 / 3 152 | 0 | 0 |
+| implantation | 4 | 3 / 10 | 2 | 0 | 0 | 0 | 0,000 / 0,399 | 2 108 / 1 536 | 0 | 0 |
+| cas-client | 19 | 9 / 17 | 2 | 3 | 0 | 3 | 0,000 / 0,000 | 2 604 / 1 208 | 0 | 0 |
+| cas-usage | 8 | 5 / 9 | 3 | 0 | 0 | 0 | 0,000 / 0,000 | 2 764 / 4 080 | 0 | 0 |
+| demonstration | 8 | 4 / 8 | 2 | 0 | 0 | 0 | 0,000 / 0,000 | 1 260 / 1 180 | 0 | 0 |
+| guide | 9 | 8 / 19 | 3 | 0 | 0 | 0 | 0,345 / 0,000 | 3 660 / 4 424 | 0 | 0 |
+| comparatif | 9 | 8 / 18 | 2 | 0 | 0 | 0 | 0,000 / 0,388 | 5 460 / 3 500 | 0 | 0 |
+| outil | 3 | 1 / 6 | 3 | 0 | 0 | 3 | 0,000 / 0,000 | 5 104 / 2 044 | 0 | 0 |
+| diagnostic | 11 | 4 / 9 | 2 | 0 | 1 | 0 | 0,000 / 0,000 | 5 660 / 2 904 | 0 | 0 |
+| blog | 3 | 1 / 4 | 3 | 0 | 0 | 3 | 0,219 / 0,000 | 5 112 / 2 484 | 0 | 0 |
+| actualite | 3 | 1 / 4 | 3 | 0 | 0 | 3 | 0,000 / 0,170 | 2 868 / 3 512 | 0 | 0 |
+| landing | 5 | 4 / 12 | 2 | 0 | 0 | 0 | 0,000 / 0,000 | 5 012 / 2 360 | 0 | 0 |
+| tarifs | 2 | 1 / 5 | 2 | 0 | 0 | 0 | 0,000 / 0,000 | 3 316 / 4 772 | 0 | 0 |
+| contact | 0 | 0 / 2 | 2 | 0 | 0 | 0 | 0,000 / 0,000 | 1 720 / 2 056 | 0 | 0 |
+| audit | 3 | 2 / 12 | 2 | 0 | 2 | 0 | 0,000 / 0,000 | 2 604 / 2 092 | 0 | 0 |
+| formation | 9 | 7 / 15 | 3 | 0 | 0 | 0 | 0,000 / 0,000 | 2 768 / 2 072 | 0 | 0 |
+| agence | 10 | 5 / 8 | 4 | 0 | 0 | 0 | 0,000 / 0,000 | 1 848 / 96 | 0 | 0 |
+| auteur | 54 | 8 / 10 | 3 | 0 | 0 | 3 | 0,000 / 0,000 | 76 / 64 | 0 | 0 |
+| legale | 2 | 0 / 1 | 3 | 0 | 0 | 0 | 0,000 / 0,000 | 72 / 56 | 0 | 0 |
+| hub | 25 | 7 / 9 | 3 | 0 | 0 | 1 | 0,000 / 0,000 | 60 / 1 260 | 0 | 0 |
+| hub-ressources | 5 | 3 / 9 | 4 | 0 | 0 | 0 | 0,019 / 0,019 | 824 / 528 | 0 | 0 |
+| remerciement | 0 | 0 / 1 | 2 | 0 | 0 | 0 | 0,000 / 0,000 | 400 / 600 | 0 | 0 |
+| utilitaire | 0 | 0 / 9 | 2 | 0 | 0 | 0 | 0,000 / 0,000 | 1 064 / 968 | 0 | 0 |
+| bespoke | 5 | 4 / 10 | 2 | 0 | 0 | 0 | 0,000 / 0,000 | 572 / 1 356 | 0 | 0 |
+
+CLS et LCP de cette table : une passe, sur le build servi en local, sans bridage, machine chargée ; ni base ni preuve (l'accueil donne 5 096 ms en mode normal et 10 928 ms en mouvement réduit, à quelques secondes d'écart). La base B2 se prend au lot V0 par `check-perf.mjs`, par mode, en médiane de trois passes.
+
+**Grammaire du motion** (« à la Apple » traduit dans la DA papier, terracotta, riso : retenue et précision, pas de surcharge) :
+
+| Règle | Énoncé |
+| --- | --- |
+| M1 Un moment par page | chaque page a un seul moment de mouvement qui porte le sens du type (fiche, puce « Style et motion ») ; le reste se pose sans bruit |
+| M2 Apparitions courtes | apparition sobre : opacité et 12 px sur `--dur-panel` (540 ms), sans flou sur le texte ; cascade réservée à une sélection de six au plus ; jamais sur la prose, les prix, les formulaires, le légal (DS16) |
+| M3 Défilement lié au service du récit | tracé d'un filet ou d'un flux (`draw-on-scroll`), rail de progression, lecture guidée d'un paragraphe : seulement quand le contenu est une suite (méthode, chronologie, flux, réponse directe) |
+| M4 Parallaxe légère | une seule couche, l'illustration riso du hero, déplacement borné par `data-par` ; titre fixe ; coupée à 768 px et moins et en mouvement réduit (DS19) |
+| M5 Effets de texte | le H1 garde son entrée `reveal-mask-up` existante ; la lecture guidée (manifeste) va à la réponse directe ; aucune lettre à lettre hors de l'accueil et des heroes qui l'ont déjà |
+| M6 Micro-interactions | réponse au geste en `--dur-fast` ou `--dur-trim` : bouton pressé, carte levée, résultat d'outil qui change ; magnétisme sur le CTA de tête et la clôture seulement (DS21) |
+| M7 Continuité | la carte d'un hub devient le hero de sa page par transition de vue (DS20) ; une page n'anime jamais son chrome |
+| M8 Ce qu'on n'anime pas | prix, montants, notes, mentions légales, champs de formulaire, tableaux, paragraphes, FAQ (ouverture au geste seulement), en-tête et pied |
+
+**Bornes binaires, par type** (`29-` section 9 : « `prefers-reduced-motion` respecté », « aucune régression de performance », « tokens figés ») :
+
+| Borne | Énoncé | Instrument |
+| --- | --- | --- |
+| B1 Mouvement réduit | en `reducedMotion: 'reduce'`, aucun élément animé masqué sans défilement et aucune animation en cours, transitions de vue comprises | `motion.mjs` (annexe A.2), à versionner au lot V0 et à brancher sur `verifie.mjs` (critère `motion`) |
+| B2 Performance | par mode (normal et réduit), en médiane de trois passes : CLS au chargement et après défilement au plus égal à celui d'avant le lot, et 0,1 au plus ; LCP local au plus 10 % au-dessus de celui d'avant, même élément LCP ; tout décalage relevé nomme son élément source (`cls.mjs`) | aucun instrument dans le dépôt : `check-perf`, que nomme `29-` section 9, n'existe pas (`grep -rl check-perf` hors `docs/` : 0 ; aucune étape de performance dans `.github/workflows/ci.yml`). Le lot V0 le crée (`scripts/check-perf.mjs`, observateurs `layout-shift` et `largest-contentful-paint` de `motion.mjs`) |
+| B3 Tokens figés | aucune durée, courbe, couleur ou distance littérale nouvelle ; les effets n'emploient que les variables existantes | `scripts/check-token-purity.mjs` (CI, « Gate pureté DS ») et `rg` sur le diff des fichiers touchés |
+
+Chaque fiche porte ces trois bornes ; une fiche ne les répète que quand le type a une exigence de plus (LP : LCP d'abord).
 
 ## 2. Fiches par type de page
 
@@ -213,17 +287,18 @@ Une fiche par ligne de la table 1.1 de `32-` (28 lignes, fichier non routé comp
 | 2.27 | autre (bespoke) | 2 | 3.14 | `/ressources/templates-n8n` | P3 | V11, `/ressources/templates-n8n` | - |
 | 2.28 | fichier non routé | 6 | 3.15 | aucune (non servi) | aucun | aucun : non servi, hors grille | rien à rendre |
 
-Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), **Mesures** (`final/mesures.json`, 1440 puis 390), **Diagnostic** (avec la capture), **Cible** (hiérarchie, fonds par rôle, densité, médias, CTA et preuve), **Catalogue** (section à améliorer ou variante DS Studio, par type existant), **Illustrations** (moteur B, `.claude/skills/waimia-illustration/SKILL.md` : SVG écrit puis rendu par `render-svg.mjs`, jamais l'API d'images), **Critères** (chacun avec son instrument). Les règles communes R1 à R9 de la section 1.6 s'appliquent à toutes les fiches ; une fiche ne les répète que quand le type les tient mal. Les critères nommés dans une fiche sont ceux que son lot V doit faire passer au vert en premier ; à la sortie du lot, la clé doit en plus tenir le contrôle complet, `verifie.mjs --types <clé> --cibles cibles.json` exit 0, qui couvre les quatre critères Design de `29-` section 2 pour ce type : 10 (`gf1`, `debord`), 11 (`cta`, `banniere`), 12 (`fonds`, `hero`, `hauteur`, avec `check-page-rhythm.mjs` et `check-hero-illustrations.mjs`) et 13 (`contraste`, `cibles`, `focus`), plus les règles propres à ce plan (`italique`, `photo`, `entete`, `gouttiere`). Les exclusions sont écrites dans le script, pas laissées au lot : `cta` ne s'applique ni à la légale ni à l'utilitaire (`SANS_CTA`), `photo` seulement aux types de `PHOTO` (R5, accueil compris depuis l'arbitrage Q1), et le budget de hauteur ne vise que les types de `BUDGET_M` (section 1.3).
+Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), **Mesures** (`final/mesures.json`, 1440 puis 390), **Diagnostic** (avec la capture), **Cible** (hiérarchie, fonds par rôle, densité, médias, CTA et preuve), **Catalogue** (section à améliorer ou variante DS Studio, par type existant), **Illustrations** (moteur B, `.claude/skills/waimia-illustration/SKILL.md` : SVG écrit puis rendu par `render-svg.mjs`, jamais l'API d'images), **Critères** (chacun avec son instrument). Les règles communes R1 à R9 de la section 1.6 s'appliquent à toutes les fiches ; une fiche ne les répète que quand le type les tient mal. Les critères nommés dans une fiche sont ceux que son lot V doit faire passer au vert en premier ; à la sortie du lot, la clé doit en plus tenir le contrôle complet, `verifie.mjs --types <clé> --cibles cibles.json` exit 0, qui couvre les quatre critères Design de `29-` section 2 pour ce type : 10 (`gf1`, `debord`), 11 (`cta`, `banniere`), 12 (`fonds`, `hero`, `hauteur`, avec `check-page-rhythm.mjs` et `check-hero-illustrations.mjs`) et 13 (`contraste`, `cibles`, `focus`), plus les règles propres à ce plan (`italique`, `photo`, `entete`, `gouttiere`). Le critère 21 (cible de la fiche entière, hiérarchie, fonds, photo, illustration, style et motion) se prononce à la sortie du lot V, jugé avec son lot L ; la note Design de la page est celle du juge de style (règle J). Les exclusions sont écrites dans le script, pas laissées au lot : `cta` ne s'applique ni à la légale ni à l'utilitaire (`SANS_CTA`), `photo` seulement aux types de `PHOTO` (R5, accueil compris depuis l'arbitrage Q1), et le budget de hauteur ne vise que les types de `BUDGET_M` (section 1.3).
 
 ### 2.1 Accueil
 
-- **Ordre** : 3.1 de `32-`, 9 rangs : l'ordre actuel de `src/pages/index.astro:72-99` (hero, `case-card-grid`, `offer-rail`, `sticky-scroll-storytelling`, `related-links`, `eeat-panel`, `faq-accordion`, BookSession) plus `direct-answer` au rang 2, seul ajout ; les organisms des rangs 1 et 9 passent au catalogue (`32-` 3.1 : « les organisms des rangs 1 et 9 passent au catalogue, à rôle égal ») : rang 1 `hero-home` à la place de l'organism Hero, « bascule sans changement visible, preuve GF-1 avant et après » (le veto « le hero home reste intouché », `docs/directives/01-typo-contraste.md:21`, tient) ; rang 9 `footer-cta-band` à la place de BookSession, sous condition (« tant qu'il manque, BookSession reste en place ») ; page protégée (« agence ia », « claude ia » 7,3) ; P1 ne touche que ce que la grille mesure. Après la bascule, seule la note de D31 s'ajoute sous les boutons, par le champ `founder` que DS2 donne à `hero-home` (arbitrage Q1, section 5).
+- **Ordre** : 3.1 de `32-`, 9 rangs : l'ordre actuel de `src/pages/index.astro:72-99` (hero, `case-card-grid`, `offer-rail`, `sticky-scroll-storytelling`, `related-links`, `eeat-panel`, `faq-accordion`, BookSession) plus `direct-answer` au rang 2, seul ajout ; rang 6 `related-links` : le bloc « À la une », 10 liens en 4 groupes (services et formations, cas clients, cas d'usage par métier, ressources ; `src/data/a-la-une.ts:16`, groupes en `:18`, `:45`, `:65` et `:81`) ; les organisms des rangs 1 et 9 passent au catalogue (`32-` 3.1 : « les organisms des rangs 1 et 9 passent au catalogue, à rôle égal ») : rang 1 `hero-home` à la place de l'organism Hero, « bascule sans changement visible, preuve GF-1 avant et après » (le veto « le hero home reste intouché », `docs/directives/01-typo-contraste.md:21`, tient) ; rang 9 `footer-cta-band` à la place de BookSession, sous condition (« tant qu'il manque, BookSession reste en place ») ; page protégée (« agence ia », « claude ia » 7,3) ; P1 ne touche que ce que la grille mesure. Après la bascule, seule la note de D31 s'ajoute sous les boutons, par le champ `founder` que DS2 donne à `hero-home` (arbitrage Q1, section 5).
 - **Mesures** : hauteur 11 428 / 14 859 px ; CTA du hero à 687 / 543 et 612 px (sous les 788 du bandeau) ; H1 79,2 / 34 px, 3 lignes ; 4 blocs ink en alternance (`hero-a` P, `sec` I, `he-sec` P, `sss` I, `related-links` P, `eep` I, `faq-accordion` P, `book-session` I, `marquee-footer` P) ; plus long fond uni 1 975 px à 1440 ; 4 titres en italique (h2 « réelles », « en production », « commencer », « automatiser », relevés dans `dist/client/index.html`) ; photo de Simon à 8 821 px du CTA à 1440 (bloc de réservation du bas), absente du premier écran.
 - **Diagnostic** (`run4/accueil-d-fold.png`, `accueil-m-fold.png`) : c'est la page la plus juste du site, alternance P/I régulière, CTA visibles. Trois restes : les quatre h2 en italique serif, contre D32 (les `<i>` sans classe `.acc` échappent à S96, `src/styles/global.css:120-127`) ; l'absence de la photo de D31 près des boutons du hero (capture `run4/accueil-d-fold.png` : rien sous les boutons) ; et, hors D32, le défilant `FooterMarquee` (`src/pages/index.astro:36` et `:100`), qui tourne 40 s en boucle (`mf-scroll 40s` mesuré) sans bouton de pause (WCAG 2.2.2 ; `prefers-reduced-motion` est un réglage du système, pas un moyen de pause offert par la page), porte `aria-hidden="true"`, aucun lien (0 mesuré) et une liste de mots-clés répétés. D32 n'est pas sa raison de retrait : S97 l'a appliquée en retirant la rangée « Accueil · FR · Édition française · Disponible » (`23da7ce2`).
 - **Cible** : hiérarchie et fonds gardés ; la réponse directe du rang 2 s'insère entre le hero (P) et les cas (I) sur `--paper-2`, en encadré, ce qui garde l'alternance sans deux ink adjacents (suite cible : P, P2, I, P, I, P, I, P, I). Italique des h2 retiré par la règle globale (section 3, DS1), couleur d'accent gardée. Rang 1, en deux temps. Au lot V1, bascule de l'organism `src/components/ui/organisms/Hero.astro` (rendu par `src/pages/index.astro:72`) vers la section cataloguée `hero-home` (module `src/sections/hero-home/`, markup dans `src/components/sections/HeroHome.astro`, « copie fidèle » de l'organism, `Component.astro:2-5` et `HeroHome.astro:3`), sans rien changer à l'écran. Au lot V2, DS2 ajoute à `hero-home` le champ `founder` (absent de `packages/ds-kernel/src/sections/hero-home/schema.ts` ; même forme que `hero-split-media`, `schema.ts:41`), rendu par `DirectCallNote` en taille `lg` sous la phrase de l'audit (`.hero-cta-sub`), et l'accueil le renseigne (Q1). Essai par injection sur le build servi (annexe A, essais v2) : note de 762 à 818 px à 1440 et de 707 à 763 px à 390, sous le haut du bandeau (833 et 788) ; photo à 75 et 95 px du bloc des boutons ; H1 (104 px) et premier bouton (630 / 487 px) immobiles (captures `v2/accueil-d-photo.png`, `v2/accueil-m-photo.png`). Rang 9 : `footer-cta-band` en `AUDIT`, fond `ink` (valeur par défaut de son schéma) pour garder la suite, avec la photo de D31 par un champ `founder` que DS2 lui ajoute (BookSession la porte aujourd'hui, `src/components/ui/organisms/BookSession.astro:47`) ; **condition** : tant que ce champ manque, BookSession reste en place, et la photo reste dans `book-session`. Défilant retiré (Q3) : la page finit sur la clôture ink (`book-session` mesuré ink, `footer-cta-band` ink par défaut) puis le pied (fond `--paper` de la page, `footer.ft` transparent), donc sans paire ink.
 - **Catalogue** : aucune section nouvelle ; `hero-home` et `footer-cta-band` existants, chacun avec un champ `founder` ajouté par DS2 ; `DirectCallNote` existant (`src/components/ui/molecules/DirectCallNote.astro`, taille `lg`) ; `FooterMarquee` retiré de `src/pages/index.astro` (import :36, rendu :100) au lot V1.
 - **Illustrations** : aucune.
-- **Critères** : bascule du rang 1 (lot V1) : preuve GF-1 avant et après sur le build servi, aux deux tailles : captures du premier écran identiques (comparaison pixel des captures `d` et `m`), H1 à 104 px et premier bouton à 630 / 487 px, `getComputedStyle` du H1 et des boutons (opacité 1, transform neutre) inchangés, 0 erreur console ; puis, au lot V2, `verifie.mjs --types accueil --criteres gf1,debord,cta,banniere,contraste,italique,cibles,photo` exit 0 (l'accueil est dans `PHOTO` : rouge aujourd'hui à 8 821 / 11 980 px, vert sur les distances de l'essai, annexe C point 3 quater) ; capture relue : H1 et premier bouton aux mêmes positions qu'avant, note sous les boutons et au-dessus du bandeau ; rang 9 : `footer-cta-band` posé seulement si `founder` existe dans son schéma, sinon BookSession constaté en place ; `rg -c FooterMarquee src/pages/index.astro` sans résultat.
+- **Style et motion** : singularité : le seul hero de signature du site (grille `signature-grid` et H1 en `reveal-mask-up`, `src/components/ui/organisms/Hero.astro:67` et `:75`), gardé tel quel sous le veto ; le récit de la méthode en `sticky-scroll-storytelling` (rang 5, média collant à 860 px et plus) est le moment de la page. Animer : rien de neuf dans le hero, dont les `.reveal` (`Hero.astro:95`, `:104`, `:113`, `:133`) gardent leur réglage actuel sous le veto (DS16 les exclut) ; le storytelling tel qu'il est ; les cartes de cas vers leur page par DS20 ; le bouton d'audit garde son magnétisme (`data-mag`, `src/components/ui/atoms/Button.astro`). Ne pas animer : la réponse directe, le rail des offres (aucune cascade), la FAQ, la clôture. Pourquoi : un visiteur qui compare des agences juge la retenue ; un seul récit au défilement dit « méthode », dix apparitions disent « gabarit ». Bornes B1, B2, B3 (section 1.7).
+- **Critères** : bascule du rang 1 (lot V1) : preuve GF-1 avant et après sur le build servi, aux deux tailles : captures du premier écran identiques (comparaison pixel des captures `d` et `m`), H1 à 104 px et premier bouton à 630 / 487 px, `getComputedStyle` du H1 et des boutons (opacité 1, transform neutre) inchangés, 0 erreur console ; les tâches globales de V1 laissent ce premier écran intact, vérifié dans la source : le H1 est déjà à `--text-h1` (`src/components/ui/organisms/Hero.astro:196`, DS3), son seul italique est `<i class="acc">`, déjà romain par S96 (DS1 vise les `<i>` sans classe), les deux boutons sont `primary` (fond `--ink`) et `ghost`, aucun n'est un bouton plein `--accent` (DS6), et DS16 du lot V12 exclut ce hero (section 3) ; puis, au lot V2, `verifie.mjs --types accueil --criteres gf1,debord,cta,banniere,contraste,italique,cibles,photo` exit 0 (l'accueil est dans `PHOTO` : rouge aujourd'hui à 8 821 / 11 980 px, vert sur les distances de l'essai, annexe C point 3 quater) ; capture relue : H1 et premier bouton aux mêmes positions qu'avant, note sous les boutons et au-dessus du bandeau ; rang 9 : `footer-cta-band` posé seulement si `founder` existe dans son schéma, sinon BookSession constaté en place ; `rg -c FooterMarquee src/pages/index.astro` sans résultat.
 
 ### 2.2 Service pilier
 
@@ -233,6 +308,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : la recette G1 étendue (lot L2 de `32-` ; `32-` 3.2 : « 9 à 11 sections ») : 9 à 11 sections, 1 200 à 1 800 mots (budget de la recette `service-g1`, `src/data/page-recipes.json:150-151`). Hiérarchie : hero avec photo (R5), chiffres, réponse en encadré P2, livrables P, sous-services en cartes P2, preuve 1 en ink (climax unique, `metric-shift` ou `case-split`), méthode P3, prix P, preuve 2 P2, FAQ P, clôture ink. La prose excédentaire part dans les guides du silo (32- 3.2, une seule source).
 - **Catalogue** : `editorial-prose` n'est plus un rang de la recette ; `related-cards-band` une seule fois (4 bis) ; `cta-final` retiré au profit de la seule clôture. Aucune variante nouvelle.
 - **Illustrations** : hero existant gardé (228 heros uniques, `check-hero-illustrations.mjs`) ; aucune autre.
+- **Style et motion** : singularité : le climax ink de la preuve chiffrée (`metric-shift` ou `case-split`), seul moment de la page, avec le décompte existant (`motion-signature.ts`, `.proof-bar__value` et suivants) ; l'illustration riso du hero en léger décalage au défilement (DS19). Animer : la réponse directe en lecture guidée (DS17), le filet de la méthode tracé pendant la lecture (DS18), le décompte du climax. Ne pas animer : les prix (un prix qui bouge se lit comme une promotion), les livrables (apparition sobre DS16, sans cascade), la FAQ. Pourquoi : l'acheteur lit une preuve puis une méthode ; le mouvement suit cet ordre et s'arrête là. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `check-page-rhythm.mjs` vert avec `agents-ia` dans la liste étendue (instrument du lot L2) ; `verifie.mjs --types service-pilier` exit 0, dont `hauteur` (390 ≤ 16 000), `photo` (≤ 160 px du CTA) et `fonds` (plus long fond uni ≤ 2 200 px à 1440, au moins 2 blocs ink non adjacents).
 
 ### 2.3 Sous-service
@@ -243,6 +319,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : recette G1. Photo sous les CTA par le champ `founder`, que `hero-masthead-card` porte déjà (`src/components/sections/HeroMastheadCard.astro`, comme `g1-n8n` dont la photo est à 145 px du CTA à 390).
 - **Catalogue** : aucun changement de type ; contenu à recomposer (lot P1).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : la carte du masthead (`hero-masthead-card`), qui distingue le sous-service de son pilier sans le copier ; une seule entrée de la carte à l'arrivée (`reveal-zoom-in` existant, `src/styles/scroll-reveal.css:83`), puis plus rien dans le hero. Animer : la preuve (décompte existant), la méthode (DS18). Ne pas animer : `comparison-duo`, `decision-list`, la FAQ. Pourquoi : la page est courte et décisionnelle ; deux moments suffisent. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `check-page-rhythm.mjs` vert ; `verifie.mjs --types sous-service` exit 0.
 
 ### 2.4 Service autonome
@@ -253,6 +330,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : H1 de 3 lignes au plus aux deux tailles : la requête dans le H1, la promesse dans le lede (un seul lede). H1 à `--text-h1` à 390 (34 px, section 3, DS3). Recouvrement d'une ligne au plus.
 - **Catalogue** : `hero-split-media` (DS3) ; contenu du H1 au lot P1, requête gardée (table 2.2 de `32-`).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : la démonstration du service (média ou preuve) placée avant la méthode, seul moment ink ; illustration du hero en DS19. Animer : réponse en lecture guidée (DS17), méthode tracée (DS18), décompte de la preuve. Ne pas animer : prix, FAQ, cartes de services liés (survol seulement, DS21). Pourquoi : même famille que le pilier, même grammaire, pour que le visiteur reconnaisse la marque d'une page à l'autre. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types service-autonome --criteres gf1,cta,banniere,hero` exit 0 (`hero` : H1 ≤ 3 lignes, recouvrement ≤ 1 ligne) ; `check-page-rhythm.mjs` vert.
 
 ### 2.5 Secteur
@@ -263,6 +341,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : CTA avant les puces dans `hero-sector` ; bas du CTA ≤ 760 px à 390 et ≤ 800 px à 1440 (R4). Fonds : hero P, réponse P2, douleurs P, workflows en zigzag P2, méthode P3, marché en ink (climax chiffré, `metric-callout-band`), cas P, offre P2, outils P3, réglementation en encadré P2 (variante L9e), FAQ P, maillage P2, confiance P3, clôture ink. Les 6 blocs de prose deviennent : réglementation (encadré), et le reste dans le guide du métier.
 - **Catalogue** : `hero-sector` (ordre interne CTA puis puces, champ `founder`, DS4 et DS2) ; `editorial-prose` variante encadrée (L9e de `32-`) ; contraste de la légende de source (DS6).
 - **Illustrations** : aucune nouvelle pour le hero ; une par workflow de `feature-zigzag` (3 à 4 vignettes 4:3, duotone, sur le modèle de la démonstration), dessinées au lot P2 pour les 15 secteurs, à raison d'une scène métier par vignette (pièce comptable qui passe d'une pile à un classeur, relance de client, rapprochement bancaire), relues à 300 px de large.
+- **Style et motion** : singularité : les vignettes de workflows du métier au moteur B (lot V6) ; leurs traits se tracent une fois pendant la lecture (DS18, `draw-on-scroll`), ce qui montre le flux du métier au lieu de le décrire. Animer : les vignettes, la réponse directe (DS17). Ne pas animer : la réglementation et ses sources, les badges de confiance, la FAQ. Pourquoi : un dirigeant de cabinet comptable veut voir son flux à lui ; le tracé est l'information, pas un décor. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types secteur` exit 0, dont `banniere`, `contraste`, `italique`, `fonds` (plus long fond uni ≤ 2 200 px à 1440) et `hauteur` (390 ≤ 18 000, budget provisoire : 14 rangs contre 10 pour un service, 15 286 × 14 ÷ 12 ≈ 17 800) ; ordre des sections relu dans le HTML buildé (`trust-badges-band` avant `footer-cta-band`).
 
 ### 2.6 Implantation
@@ -273,6 +352,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : un climax ink sur la preuve (rang 4, `case-card-grid` en ink) ; réponse directe en P2 ; « zone d'intervention » en `editorial-prose` (puis la section « Preuve locale » de L9d quand elle existe).
 - **Catalogue** : aucune variante ; L9d de `32-`.
 - **Illustrations** : aucune ; pas de monument de ville dessiné (rien de local inventé, `32-` 3.6).
+- **Style et motion** : singularité : la preuve locale et la réponse « à distance » écrite, sans monument dessiné ; la page vaut par sa sobriété. Animer : la réponse directe (DS17) et rien d'autre au défilement ; survol des cartes de cas (DS21). Ne pas animer : la zone d'intervention, la carte ou la liste des villes, aucune parallaxe (aucune illustration de ville). Pourquoi : une page locale qui en fait trop sonne comme une page de référencement ; la retenue la rend crédible. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types implantation,t-implantation` exit 0 (Toulouse comprise), dont `fonds` (2 blocs ink au moins).
 
 ### 2.7 Cas client
@@ -283,6 +363,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : H1 à `--text-h1` (79,2 / 34 px), recouvrement d'une ligne au plus. Climax : `metric-shift` (rang 12) en ink, chiffres en `--text-display` sur fond sombre (le seul endroit où la taille monumentale sert). Fonds : repère et hero P, réponse P2, provenance et auteur P, contexte et problèmes P2, méthode P3, livrables P, récit P, captures (`site-showcase`) P2, résultat ink, outils P3, service utilisé P2, FAQ P, cartes P2, clôture ink.
 - **Catalogue** : `hero-case-study` (taille du titre au token `--text-h1`, DS3 ; marges mobiles, DS8) ; `used-service-callout` ajouté par le modèle `case-study.ts` (L6).
 - **Illustrations** : nouveau hero au moteur B pour Amploi, panoramique 7:3, duotone : une fenêtre de navigateur ouverte sur un site, une jauge circulaire pleine à côté, une silhouette qui la regarde de dos (pas de col en V), sans lettre ni chiffre dessiné. Même règle pour les 13 cas clients au lot P2 : une scène tirée du `problem-statement` de chaque cas, jamais une photo de banque d'images.
+- **Style et motion** : singularité : l'image de la carte du hub devient le hero du cas par une transition de vue (DS20), et les chiffres avant et après (`metric-shift`) se décomptent une fois. Animer : la transition d'arrivée, le décompte, le filet de la chronologie du projet (DS18). Ne pas animer : le récit (prose), les citations, le service utilisé (survol seulement). Pourquoi : la continuité visuelle de la carte au cas dit « c'est ce projet-là » ; le chiffre qui se pose est la preuve. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types cas-client --cibles cibles.json` exit 0, dont `hero`, `fonds`, `italique` et `gouttiere` ; `check-hero-illustrations.mjs` vert (dessin unique) ; relecture de l'illustration réduite à 300 px.
 
 ### 2.8 Cas d'usage
@@ -293,6 +374,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : ordre 3.8 tel quel ; une seule clôture ink ; `feature-zigzag` en P2 avec 3 vignettes ; preuve en P avec carte de cas.
 - **Catalogue** : aucune variante.
 - **Illustrations** : 3 vignettes 4:3 par cas d'usage (8 pages, 24 vignettes au lot P2), même grammaire que la démonstration.
+- **Style et motion** : singularité : les workflows de la fonction en vignettes au moteur B (`feature-zigzag`), tracés pendant la lecture (DS18). Animer : vignettes, réponse directe (DS17), preuve (décompte). Ne pas animer : la liste des douleurs, la FAQ, le maillage. Pourquoi : la page explique un flux ; le tracé suit le flux. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types cas-usage,t-cas-usage` exit 0 ; `fonds` : aucun bloc ink avant la preuve.
 
 ### 2.9 Démonstration
@@ -300,9 +382,10 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Ordre** : 3.8 (4 rangs).
 - **Mesures** (`/demonstrations/site-web-intelligent`) : hauteur 8 903 / 9 992 px ; 1 bloc ink ; 2 italiques dont 1 h2 (« site qui travaille ») ; CTA à 679 / 538 et 604 px.
 - **Diagnostic** (`run4/demonstration-d-fold.png`) : le zigzag de 4 illustrations est le meilleur passage illustré du site. Le hero, en revanche, porte un dessin au trait générique qui ne montre pas ce que la démonstration montre.
-- **Cible** : le hero montre l'objet démontré (rang 1 de `32-` : « ce que montre la démonstration »). Les trois démonstrations restent hors index.
+- **Cible** : le hero montre l'objet démontré (rang 1 de `32-` 3.8 : « Ce que montre la démonstration »). Les trois démonstrations restent hors index.
 - **Catalogue** : `media-block` (rang 2) au lieu du seul zigzag si une vidéo ou des captures réelles existent ; sinon zigzag gardé.
 - **Illustrations** : un hero au moteur B par démonstration (3), 7:3, tritone autorisé (le bleu #75B0D7 est une couleur d'illustration, pas l'accent de D28).
+- **Style et motion** : singularité : la démonstration elle-même (`media-block`) ; elle démarre au geste du visiteur, jamais en lecture automatique. Animer : l'arrivée depuis la carte (DS20). Ne pas animer : tout le reste, aucune apparition au défilement (DS16, `calme`). Pourquoi : le contenu est déjà du mouvement ; en ajouter le concurrence. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types demonstration` exit 0 ; `check-hero-illustrations.mjs` vert.
 
 ### 2.10 Guide
@@ -313,6 +396,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : hero essay (titre, lede, auteur, date, `APPEL15`), sommaire cliquable (L9a), « En bref » (L9b), sources datées (L9c), lead magnet en ink à mi-page (rang 6, le seul ink avant la clôture).
 - **Catalogue** : L9a, L9b, L9c de `32-` ; `src/lib/quick-call.ts:48` lit le sujet de la page et non un sujet fixe (DS10).
 - **Illustrations** : hero existant gardé.
+- **Style et motion** : singularité : un long texte tenu par sa typographie (Instrument Serif en emphase, mono en repère) et par la barre de progression de lecture existante (`src/components/ui/atoms/ProgressBar.astro`, rendue par `src/layouts/Base.astro:263`) ; l'illustration du hero en DS19. Animer : la réponse directe en lecture guidée (DS17), le sommaire qui suit la section lue (L9a, sur action et au défilement, `--dur-fast`). Ne pas animer : les paragraphes, les tableaux, les sources, les encadrés (DS16 `calme` sur la prose). Pourquoi : on lit un guide ; tout ce qui bouge dans la colonne de lecture coûte de l'attention. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types guide,t-guide` exit 0 ; libellé du CTA de 15 minutes relu dans le HTML buildé de 3 guides de silos différents.
 
 ### 2.11 Comparatif
@@ -323,6 +407,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : H1 à 34 px à 390 (DS3), soit 4 lignes estimées au lieu de 6 ; CTA de tête unique (`APPEL15`) ; verdict (`direct-answer`) en P2 juste sous le hero, en encadré ; tableaux en P/P2 alternés gardés.
 - **Catalogue** : `hero-editorial-masthead` (jamais utilisé, 32- 3.17) à essayer sur le témoin L4 `n8n-vs-make` ; DS3.
 - **Illustrations** : aucune nouvelle.
+- **Style et motion** : singularité : le verdict en tête, posé en encadré, en lecture guidée (DS17). Animer : le verdict, la mise en avant de la colonne choisie au survol des lignes du tableau (DS21, sur action). Ne pas animer : le tableau au défilement, les scores (aucun décompte sur une note : elle doit se lire juste). Pourquoi : le comparatif sert à trancher ; le mouvement va au verdict. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types comparatif,t-comparatif` exit 0, dont `cta`, `banniere` et `hero`.
 
 ### 2.12 Outil
@@ -333,6 +418,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : `hero-lead-magnet` avec couverture de la ressource ou aperçu de pages (L9g), H1 au token `--text-h1`, formulaire (rang 6) en ink.
 - **Catalogue** : `hero-lead-magnet` + champ d'aperçu (L9g) ; `fit-columns` et `inclusions-list` (jamais utilisées, 32- 3.17).
 - **Illustrations** : une couverture par outil (11), format portrait 3:4 posé de biais sur le fond, duotone, titre en vrai texte HTML par-dessus (jamais de lettres dessinées).
+- **Style et motion** : singularité : l'outil lui-même (calculateur, grille) ; le mouvement répond aux saisies : le résultat change avec une transition de valeur courte (`--dur-fast`, DS21), jamais au défilement. Animer : le résultat, l'aperçu du PDF (L9g) à son arrivée. Ne pas animer : les champs, les libellés, les sections d'explication (DS16 `calme`). Pourquoi : un outil se juge à sa réponse ; un retour immédiat et discret est le seul mouvement utile. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types outil,t-outil --cibles cibles.json` exit 0, dont `hero` (taille du H1 au token), `fonds`, `focus` (anneau sur les champs, DS11) et `gouttiere` ; e2e du formulaire (lot L7a).
 
 ### 2.13 Diagnostic
@@ -343,6 +429,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : H1 au token ; bouton `APPEL15` visible au premier écran ; chaque réponse du questionnaire en cible de 44 px de haut (ligne entière cliquable).
 - **Catalogue** : `diagnostic-stages` (cibles), hero du diagnostic (DS9).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : le parcours par étapes (`DiagnosticStages`, piste `[data-rail]` existante, `src/components/sections/DiagnosticStages.astro:70`) ; le passage d'une question à la suivante se fait sur action. Animer : la progression du rail, la transition entre questions (`--dur-panel`). Ne pas animer : le texte du résultat, le formulaire d'envoi. Pourquoi : le visiteur doit sentir qu'il avance ; le rail le montre. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types diagnostic` exit 0, dont `cta` et `cibles` ; e2e du parcours complet au clavier (2.4.7).
 
 ### 2.14 Billet de blog
@@ -353,16 +440,18 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : titre hors de l'encre de l'image (dessin sous le titre ou à droite, aplat arrêté sous la dernière ligne) ; lead magnet (rang 4) en ink, seul bloc sombre avant la clôture ; réponse directe en encadré P2.
 - **Catalogue** : `hero-essay` (DS3, recouvrement) ; modèle `essay.ts` (L3).
 - **Illustrations** : 115 billets, heros uniques déjà vérifiés ; aucune nouvelle.
+- **Style et motion** : singularité : le dessin riso choisi pour chaque billet sous son titre (`hero-essay`), en très léger décalage au défilement (DS19), titre fixe. Animer : ce décalage et la barre de lecture existante. Ne pas animer : le corps, les citations, l'encart de clôture. Pourquoi : un billet se lit ; le seul geste visuel est son image. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types blog,t-blog --cibles cibles.json` exit 0, dont `hero` (recouvrement ≤ 1 ligne), `fonds` (au moins 1 bloc ink) et `gouttiere`.
 
 ### 2.15 Actualité
 
-- **Ordre** : 3.12.
+- **Ordre** : 3.12 ; clôture `cta-band` en `LEAD`, sauf les actualités Claude, closes par l'offre en ligne `/services/licences-claude-team-enterprise` (`32-` 3.12, rang 7 : « Actualités Claude : clôture par l'offre « déploiement Claude Team » (D30 de R1) »).
 - **Mesures** (`/blog/cepd-interet-legitime-ia-lignes-directrices`) : H1 sur 6 lignes à 390 ; 2 lignes sur l'encre de l'image à 1440 (« les lignes directrices finales du » et « CEPD changent pour une PME ») ; aucun bloc ink ; plus long fond uni 6 634 / 9 943 px.
 - **Diagnostic** (`run4/actualite-d-fold.png`) : même gabarit que le billet, mêmes défauts ; une actualité n'est pas distinguée d'un billet (aucune date mise en avant au premier écran).
 - **Cible** : celle du billet, plus la date de l'événement en surtitre mono (`masthead-bar`).
 - **Catalogue** : comme 2.14.
 - **Illustrations** : aucune nouvelle.
+- **Style et motion** : singularité : la date et la source mises en avant typographiquement (mono, repère daté), pas d'effet. Animer : rien au défilement, sauf la barre de lecture existante. Ne pas animer : tout le reste (DS16 `calme`). Pourquoi : une actualité vaut par sa fraîcheur et sa source ; le mouvement la ferait passer pour une page de marque. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types actualite` exit 0.
 
 ### 2.16 Landing page
@@ -370,30 +459,33 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Ordre** : 3.9, 13 emplacements (`LANDING_SLOTS`, `src/lib/templates/landing.ts:62-76`).
 - **Mesures** (`/lp/implementation-ia`) : hero `hero-split-media` sans illustration ni `media_src` : la colonne droite (`grid-template-columns: 1.05fr 0.95fr`, `HeroSplitMedia.astro:159`) reste vide ; H1 sur 4 lignes à 1440 et 5 à 390 ; CTA à 682 / 522 px ; 2 blocs ink ; 4 italiques ; pas de photo.
 - **Diagnostic** (`run4/landing-d-fold.png`) : la moitié droite du premier écran est blanche. Le climax ink du coût déjà payé est réussi. La route retire seulement la rangée de masthead (`src/pages/lp/[...slug].astro:6`) : le menu complet (6 entrées et leurs méga-menus), le bouton d'en-tête et le pied du site restent (1 `header.hdr`, 1 `footer.ft` dans le HTML servi), soit autant de sorties sur une page reçue par e-mail à froid.
-- **Cible** : `hero-landing` de 3.9 avec CTA vers le formulaire et la photo de Simon (décision : CONTACT, page de décision) ; repli de `hero-split-media` sans média sur une colonne (DS5) ; en-tête réduit au logo et au bouton d'audit, pied réduit aux liens légaux (arbitrage Q5, section 5 ; voie : DS15). Raison de conversion : la page est ouverte depuis un e-mail à froid et ne demande qu'une action, or son en-tête porte 6 menus déroulants (7 boutons et 2 liens) et son pied 29 liens, autant qu'une page de service (mesure de l'annexe A, essais v2 : 2 + 7 et 29 sur `/lp/implementation-ia` comme sur `/services/automatisation-make`).
+- **Cible** : `hero-landing` de 3.9 avec CTA vers le formulaire et la photo de Simon (décision : CONTACT, page de décision) ; formulaire de clôture aux deux mêmes champs (`32-` 3.9, rang 13 : « appliquée aux landings comme à `/contact` ») ; repli de `hero-split-media` sans média sur une colonne (DS5) ; en-tête réduit au logo et au bouton d'audit, pied réduit aux liens légaux (arbitrage Q5, section 5 ; voie : DS15). Raison de conversion : la page est ouverte depuis un e-mail à froid et ne demande qu'une action, or son en-tête porte 6 menus déroulants (7 boutons et 2 liens) et son pied 29 liens, autant qu'une page de service (mesure de l'annexe A, essais v2 : 2 + 7 et 29 sur `/lp/implementation-ia` comme sur `/services/automatisation-make`).
 - **Catalogue** : `hero-landing` n'a aucun champ média ni `founder` (`packages/ds-kernel/src/sections/hero-landing/schema.ts`) : variante DS2 ; DS5.
 - **Illustrations** : une par LP (7), 7:3, tirée du bénéfice du H1.
+- **Style et motion** : singularité : le coût déjà payé en climax ink (`cost-already-paid`, interactif par L9f) ; le chiffre se recalcule à la saisie (DS21) et se décompte une fois à l'entrée. Animer : ce climax, le bouton de tête (magnétisme existant). Ne pas animer : le hero (le LCP d'une page ouverte depuis un e-mail passe avant tout), aucune parallaxe, aucune transition de vue (chrome réduit, DS15). Pourquoi : une seule action attendue ; tout mouvement hors du coût et du bouton est une distraction. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types landing --criteres gf1,cta,banniere,photo,hero,italique` exit 0 ; capture relue : aucune colonne vide ; sur la LP, `header a[href], header button` réduits au logo et au bouton d'audit, et liens du pied réduits aux liens légaux ; sur `/tarifs` (page non LP du même lot), liens et boutons de l'en-tête et du pied comptés avant et après, inchangés, puisque `src/layouts/Base.astro` est commun à tout le site.
 
 ### 2.17 Tarifs
 
-- **Ordre** : 3.4, 8 rangs (`masthead-bar`, `engagement-ledger` qui porte le H1 et le CTA d'en-tête `AUDIT`, `direct-answer` à ajouter « juste sous le H1 », `pricing-cards`, `cost-already-paid` sous condition, `case-card-grid`, `faq-accordion`, `footer-cta-band`).
+- **Ordre** : 3.4, 8 rangs (`masthead-bar`, `engagement-ledger` qui porte le H1 et le CTA d'en-tête `AUDIT`, `direct-answer` à ajouter « juste sous le H1 », `pricing-cards`, `cost-already-paid` sous condition, `case-card-grid`, `faq-accordion`, `footer-cta-band` en `CONTACT`) ; un seul code par lien : CTA de tête `AUDIT`, clôture `CONTACT` (`32-` 1.1 : « Le CTA de tête est `AUDIT` », « le CTA principal, en clôture, est `CONTACT` »).
 - **Mesures** : H1 « Tarif agence IA : <i>automatisation et intégration</i> pour PME » en italique (`src/data/pages/tarifs.json`, section `engagement-ledger`) ; CTA à 753 et 1 014 px à 1440 ; 631 et 1 110 px à 390 : le second bouton hors écran ; 1 bloc ink ; plus long fond uni 2 738 / 4 369 px.
 - **Diagnostic** (`run4/tarifs-d-fold.png`) : premier écran sur une seule colonne, moitié droite vide : H1 de 3 lignes dont deux en italique serif, puis un lede de 5 lignes qui donne les cinq prix en prose (audit gratuit, sprint à 999 € HT, pilote dès 2 000 € HT, maintenance dès 99 € HT par mois, régie à 99 € HT de l'heure). Les prix se lisent mais ne se comparent pas : aucune carte de prix au premier écran, et le second bouton tombe à 1 014 px, sous la ligne de flottaison.
 - **Cible** : `engagement-ledger` en tête, porteur du H1 et du CTA d'en-tête `AUDIT` ; réponse directe avec la fourchette de prix juste sous le H1 (rang 3), au premier écran ; `pricing-cards` en P2 juste après la réponse ; coût déjà payé en ink seulement avec hypothèses sourcées ; photo près du CTA d'en-tête `AUDIT` (champ `founder` de `engagement-ledger`, DS2) ; clôture `CONTACT`.
 - **Catalogue** : `engagement-ledger` (italique du H1 par DS1, champ `founder` par DS2) ; L9f pour le coût interactif.
 - **Illustrations** : aucune (page de chiffres).
+- **Style et motion** : singularité : le registre des engagements (`engagement-ledger`) composé comme un document, en mono pour les repères et en sans pour les montants ; finition typographique plutôt que mouvement. Animer : le survol des cartes de prix (DS21, ombre et levée existantes `.lift`, `src/styles/global.css:1762-1767`), la mise en avant de la carte recommandée sans pulsation. Ne pas animer : les montants (jamais de décompte sur un prix), le registre, la FAQ. Pourquoi : un prix qui bouge se lit comme une offre promotionnelle ; ici la confiance vient de la fixité. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types tarifs` exit 0 ; `check-pricing` vert (prix à source unique).
 
 ### 2.18 Contact
 
-- **Ordre** : 3.4, organism ContactConversion (#rdv) puis ContactForm (#message), ordre réel gardé.
+- **Ordre** : 3.4, organism ContactConversion (#rdv) puis ContactForm (#message), ordre réel gardé ; CTA de tête `AUDIT` porté par le bloc #rdv, clôture `CONTACT` portée par le bloc #message (`32-` 1.1 : « bloc #rdv de `/contact` », « le CTA principal, en clôture, est `CONTACT` »).
 - **Mesures** : onglets « Réserver l'audit » et « Écrire un message » au premier écran à 390 (`switchBottom`), calendrier visible dès 400 px ; photo de Simon à 32 / 30 px ; H1 à 51,84 / 26 px ; à 390, les 4 premiers arrêts de tabulation après les onglets tombent dans l'iframe du calendrier sans indicateur visible.
 - **Diagnostic** (`run4/contact-m-fold.png`) : page juste dans sa structure. L'embed de calendrier impose ses gris froids (cases de jours grises sur fond blanc) hors de la palette crème.
-- **Cible** : H1 au token `--text-h1` ; embed Cal thémé aux couleurs du site si l'embed l'accepte (thème et couleur de marque de Cal, à vérifier dans la documentation de Cal avant toute configuration) ; sinon cadre `--paper` autour du calendrier.
+- **Cible** : H1 au token `--text-h1` ; embed Cal thémé aux couleurs du site si l'embed l'accepte (thème et couleur de marque de Cal, à vérifier dans la documentation de Cal avant toute configuration) ; sinon cadre `--paper` autour du calendrier. Bloc #message réduit aux deux champs de D31 (`32-` 3.4 : « e-mail professionnel obligatoire, entreprise facultative », sans message) : sur une rangée à 1440, empilés à 390, le bouton d'envoi dessous, aucun autre champ ni liste. L'onglet « Écrire un message » (`src/components/ui/organisms/conversion/ContactConversion.astro:33`) promet alors un champ qui n'existe plus : son libellé change avec le formulaire, dans le même lot que lui, pour dire ce qui suit l'envoi (être recontacté par Simon) ; ce plan n'en fixe pas le texte, et la ligne L7c de `32-` 6.2 ne le nomme pas (écart 11, section 5). **Dépendance** : la fiche dépend du lot L7c de `32-`, qui ramène aussi la validation serveur, laquelle exige aujourd'hui nom, message et téléphone (`src/pages/api/contact.ts:68-71`, ligne L7c de `32-` 6.2 : « elle est ramenée aux mêmes deux champs, sinon l'envoi échoue ») ; le formulaire à deux champs, sa validation et le libellé de l'onglet changent ensemble dans L7c, jamais un formulaire à deux champs devant une validation à quatre ; V9 en juge le rendu avec L7c (règle commune de la section 4).
 - **Catalogue** : organism `src/components/ui/organisms/conversion/ContactConversion.astro` (pas une section cataloguée).
 - **Illustrations** : aucune.
-- **Critères** : `verifie.mjs --types contact` exit 0 (le critère `cta` lit `switchBottom` ≤ 788 ; `focus` : l'iframe reçoit un cadre de focus visible, DS11) ; capture relue du calendrier.
+- **Style et motion** : singularité : deux portes claires (rendez-vous, puis e-mail pour être recontacté) ; le passage d'un onglet à l'autre est le seul mouvement, sur action (`--dur-panel`). Animer : l'onglet, l'état d'envoi du bouton (spinner existant `btn-spinner-rotate`, `src/styles/global.css:351`). Ne pas animer : les champs, la photo, les coordonnées. Pourquoi : un formulaire qui bouge inquiète ; le retour d'état rassure. Bornes B1, B2, B3 (section 1.7).
+- **Critères** : `verifie.mjs --types contact` exit 0 (le critère `cta` lit `switchBottom` ≤ 788 ; `focus` : l'iframe reçoit un cadre de focus visible, DS11) ; capture relue du calendrier ; capture du bloc #message aux deux tailles : deux champs, aucun champ de message, libellé de l'onglet accordé au formulaire ; e2e de L7c : envoi accepté avec l'e-mail seul.
 
 ### 2.19 Page audit
 
@@ -403,6 +495,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : `hero-split-media` à la place de l'organism AuditHero (`32-` 3.3, rang 1 : « Remplace l'organism AuditHero de `/audit-ia-pme` », qui « ne porte que des liens », donc sans exemption) ; promesse `AUDIT_PROMISE` mot pour mot ; photo et prénom par le champ `founder` (`packages/ds-kernel/src/sections/hero-split-media/schema.ts:41`, rendu sous les CTA) ; les quatre faits (durée, format, prix, public) en `badges` ; l'extrait de cartographie (TaskMap) qui fait la force du hero actuel, redessiné en SVG du moteur B dans `media_src` ; `fit-columns` (rang 5) en P2 ; déroulé des 45 minutes en P3.
 - **Catalogue** : `hero-split-media` existant, sans variante (`founder`, `badges` et `media_src` sont déjà dans son schéma) ; l'organism AuditHero (`src/pages/audit-ia-pme.astro:81`) sort de la page ; `fit-columns` (jamais utilisée).
 - **Illustrations** : une, au moteur B : l'extrait de cartographie (TaskMap) de l'audit, en SVG écrit puis rendu par `render-svg.mjs`, pour `media_src` ; relu contre le H1 (une ligne au plus sur son encre, critère `hero`) et à 390.
+- **Style et motion** : singularité : l'extrait de cartographie (TaskMap) au moteur B dans `media_src` se dessine une fois à l'arrivée (DS18 en mode chargement, ou `hair-draw` existant, `src/styles/global.css:1690`) : le visiteur voit se former ce qu'il recevra. Animer : ce tracé, le filet du déroulé des 45 minutes (DS18). Ne pas animer : les quatre faits (`badges`), `fit-columns`, la FAQ. Pourquoi : la page vend un livrable ; le montrer se construire est le geste juste. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types audit` exit 0, dont `photo` et `hero` ; `rg -c AuditHero src/pages/audit-ia-pme.astro` sans résultat ; capture du premier écran relue aux deux tailles : promesse, quatre badges, boutons et photo visibles au-dessus du bandeau.
 
 ### 2.20 Formation
@@ -413,6 +506,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : l'étalon `formations/claude`.
 - **Catalogue** : aucune variante ; `course-catalog-table` pour le hub `/formations` (rang 4 bis).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : le programme en chronologie (`method-timeline`), filet tracé pendant la lecture (DS18). Animer : le programme, la preuve (décompte). Ne pas animer : formats et prix sur devis, FAQ. Pourquoi : une formation se choisit sur son déroulé ; le tracé le rend lisible d'un coup d'œil. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `check-page-rhythm.mjs` vert avec la page dans la liste ; `verifie.mjs --types formation` exit 0.
 
 ### 2.21 Agence
@@ -423,6 +517,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : `hero-split-media` avec le portrait `simon-beros.webp` en média (le visage est le sujet) ; `about-story-split`, `team-bio-grid` (une seule personne réelle) ; italique retiré (DS1).
 - **Catalogue** : `about-story-split`, `team-bio-grid` (jamais utilisées, 32- 3.17).
 - **Illustrations** : aucune ; la photo est le média.
+- **Style et motion** : singularité : l'histoire (`about-story-split`) et l'équipe (`team-bio-grid`) ; la carte d'équipe s'ouvre sur la page de l'auteur par une transition de vue : l'arrivée porte déjà trois noms (section, H1 et portrait de `hero-author`, mesurés sur `/equipe/simon-beros`), mais `/agence` n'en porte aucun (0 mesuré, `motion.mjs`) ; DS20 pose le nom sur la carte, comme `src/components/sections/TeamCardGrid.astro:19` le permet par `transition_id`, qu'aucun contenu ne renseigne. Animer : cette transition, l'illustration de l'histoire en DS19. Ne pas animer : la méthode au-delà de son filet (DS18), les chiffres de l'agence (pas de décompte de vanité). Pourquoi : on vient voir des personnes ; la continuité de la carte au portrait le dit. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types agence --cibles cibles.json` exit 0, dont `italique`, `photo`, `fonds` (plus long fond uni 3 434 px aujourd'hui) et `gouttiere` (H1 à 48 px du bord à 390).
 
 ### 2.22 Auteur
@@ -433,6 +528,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : `APPEL15` au premier écran ; photo dans un cadre `--paper-2` à bord franc ; H1 au token.
 - **Catalogue** : `hero-author` (CTA, cadre de la photo, DS9).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : le portrait qui arrive de la carte d'équipe (noms déjà posés côté arrivée, source câblée par DS20, fiche 2.21) ; la liste des écrits signés en index typographique. Animer : l'arrivée du portrait. Ne pas animer : la liste, les publications (DS16 `calme`). Pourquoi : la page atteste une personne ; elle doit rester posée. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types auteur` exit 0, dont `cta` et `italique`.
 
 ### 2.23 Légale
@@ -443,6 +539,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : H1 au token, titres d'article à `--text-h3`, colonne `--wrap-prose`, sommaire des articles.
 - **Catalogue** : `trust-legal-section` (jamais utilisée, 32- 3.17).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : la lisibilité du texte légal (`trust-legal-section`), sommaire en mono. Animer : rien (DS16 `calme` sur toute la page). Ne pas animer : tout. Pourquoi : un texte légal qui apparaît en fondu donne l'impression d'être caché. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types legale --cibles cibles.json --criteres gf1,debord,contraste,italique,cibles,gouttiere` exit 0.
 
 ### 2.24 Hub / index
@@ -453,6 +550,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : `/ressources` suit 3.14 à la lettre : six cartes illustrées (`article-grid`), puis la liste complète en lignes compactes (`list-index-section`, titre, type, date, environ 72 px par ligne), filtrable, tout le HTML servi (aucune pagination, aucune ressource cachée aux moteurs). Estimation : 6 cartes × 525 + 207 lignes × 72 + reste de la page (7 760 px) ≈ 25 800 px à 390, soit 4,5 fois moins. `/services` : H1 au token, CTA au premier écran.
 - **Catalogue** : `src/components/` du hub (`ResourcesHub.astro`, 1 414 lignes, sans pagination ni mode liste) ; `list-index-section` existante ; DS3.
 - **Illustrations** : aucune nouvelle (les cartes portent déjà les heros tritone).
+- **Style et motion** : singularité : la sélection de six (`article-grid`) qui entre une fois en cascade courte (`reveal-stagger`, six enfants au plus, DS16), puis la liste complète en index typographique fixe (DS12). Animer : la sélection, les filtres sur action (`--dur-fast`), le passage de la carte à la page (DS20). Ne pas animer : la liste complète, les compteurs, l'introduction. Pourquoi : la cascade signale « voici la sélection », la liste fixe signale « voici tout ». Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types hub,hub-ressources` exit 0, dont `hauteur` (`hub-ressources` à 390 ≤ 26 000, dérivé ci-dessus) et `cta` ; nombre de liens vers les 207 ressources dans le HTML buildé inchangé (`grep -c` avant et après).
 
 ### 2.25 Remerciement
@@ -460,9 +558,10 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Ordre** : 3.15, 4 rangs : `welcome-section`, `case-card-grid`, `related-links`, clôture `cta-band` en `APPEL15` (jamais un second formulaire).
 - **Mesures** (`/bienvenue/contact`) : aucun CTA ; H1 « Demande <i>reçue</i>. » en italique ; en-tête sur le contenu à 390 (15 px, icône coupée) ; H1 à 48 px du bord à 390 ; hauteur 2 867 / 3 277 px.
 - **Diagnostic** (`run4/remerciement-m-fold.png`) : page de fin vide de suite, alors que 3.15 y place l'appel de 15 minutes.
-- **Cible** : `welcome-section` qui dit ce qui arrive maintenant et porte le bouton `APPEL15` (CTA de tête et principal : `32-` 1.1, ligne « remerciement (post-conversion) », CTA `APPEL15` ; rôle de la section : `32-` 3.17, ligne « `welcome-section` | remerciement | appel de 15 minutes »), puis cas clients ; la même offre en `cta-band` de clôture ; photo près du bouton (R5 ne l'impose pas : CTA `APPEL15`) ; en-tête qui ne coupe plus l'icône (DS7).
+- **Cible** : `welcome-section` qui dit ce qui arrive maintenant et porte le bouton `APPEL15` (CTA de tête et principal : `32-` 1.1, ligne « remerciement (post-conversion) », CTA `APPEL15` ; rôle de la section : `32-` 3.15, rang 1 « Confirmation », « Ce qui arrive maintenant (ressource envoyée, ou réponse sous 24 h ouvrées) », et 3.17, ligne « `welcome-section` | remerciement | confirmation » ; l'appel de 15 minutes est le CTA de la page, pas le rôle de la section), puis cas clients ; la même offre en `cta-band` de clôture ; photo près du bouton (R5 ne l'impose pas : CTA `APPEL15`) ; en-tête qui ne coupe plus l'icône (DS7).
 - **Catalogue** : `welcome-section` (jamais utilisée, 32- 3.17), DS9 ; décalage sous l'en-tête fixe (DS7).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : la confirmation, un seul geste : un filet terracotta qui se trace sous le titre (`hair-draw` existant, `src/styles/global.css:1690`). Animer : ce filet, une fois. Ne pas animer : les cas clients, les liens, la clôture. Pourquoi : la conversion est faite ; un geste bref dit « c'est reçu » sans en faire une fête. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types remerciement --cibles cibles.json` exit 0, dont `cta`, `entete`, `italique` et `gouttiere`.
 
 ### 2.26 Utilitaire
@@ -473,6 +572,7 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : inchangée, hormis l'en-tête (DS7).
 - **Catalogue** : aucun.
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : un index clair (plan du site), sans effet. Animer : rien (DS16 `calme`). Ne pas animer : tout. Pourquoi : page de service, lue en cherchant. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types utilitaire --criteres gf1,debord,entete` exit 0.
 
 ### 2.27 Autre (page bespoke)
@@ -483,11 +583,12 @@ Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), *
 - **Cible** : recouvrement d'une ligne au plus (DS3) ; les dix modèles en cartes P2 alternées ; lead magnet en ink.
 - **Catalogue** : DS3 ; contenu propre gardé (32- 3.14 rang 3).
 - **Illustrations** : aucune.
+- **Style et motion** : singularité : la galerie de modèles (templates n8n) ; chaque carte s'ouvre sur sa fiche par transition de vue (DS20), survol en levée (DS21). Animer : survol, transition. Ne pas animer : la liste au défilement, le contenu des fiches. Pourquoi : on parcourt une galerie ; le mouvement accompagne le geste de choisir. Bornes B1, B2, B3 (section 1.7).
 - **Critères** : `verifie.mjs --types bespoke` exit 0, dont `hero` et `fonds`.
 
 ### 2.28 Fichier non routé
 
-Préfixe `_`, ignoré par Astro, non servi (32- 1.1) : rien à rendre, aucun critère visuel. Contrôle : aucune route `_*` dans `dist/client` (`find dist/client -path '*/_*' -name index.html` vide).
+Préfixe `_`, ignoré par Astro, non servi (32- 1.1) : rien à rendre, aucun critère visuel. Contrôle : aucune route `_*` dans `dist/client` (`find dist/client -path '*/_*' -name index.html` vide). Style et motion : sans objet.
 
 ## 3. Ce qui manque au catalogue : tâches DS Studio et composants touchés
 
@@ -511,6 +612,13 @@ Chaque tâche suit la règle du dépôt : tâche dédiée, `src/sections/<type>/
 | DS14 Chrome du masthead | `src/components/ui/molecules/MastheadRow.astro:38-45` et `:67-69` (« FR / Édition française / Disponible ») | Retrait des trois cellules sur tout le site, fil d'Ariane gardé (arbitrage Q2, section 5). Raison propre, pas D32 (appliquée à l'accueil par S97, `23da7ce2`) : le site est monolingue (D27, `src/layouts/Base.astro:42` et `:217`), « Édition française » annonce une autre édition qui n'existe pas, « Disponible » est une valeur par défaut reliée à aucun agenda (`MastheadRow.astro:40`). Gain de hauteur nul à 390 : l'édition et le statut y sont déjà masqués (`:127-133`), la rangée y mesure 34 px pour le fil d'Ariane et « FR » (mesure de l'annexe A, essais v2, sur 4 pages) | toutes les pages à `masthead-bar` | capture 1440 relue ; `grep -c "Édition française" dist/client/**/index.html` à 0 |
 | DS15 Chrome réduit des LP | `src/layouts/Base.astro` (`<Header />` en :265, `<Footer />` en :271, aucune option de chrome dans `Props`), organisms de l'en-tête et du pied ; la route `src/pages/lp/[...slug].astro` | Nouvelle prop de `Base` (par exemple `chrome: 'complet' \| 'reduit'`, défaut `complet`) passée à l'en-tête (logo et bouton d'audit seulement) et au pied (liens légaux seulement) ; seule la route des LP la pose (arbitrage Q5, section 5) | LP (`/lp/*`) | liens de l'en-tête et du pied de la LP comptés avant et après ; page non LP du même lot (`/tarifs`) inchangée ; capture 390 et 1440 relue |
 
+| DS16 Dosage des apparitions | `src/styles/scroll-reveal.css:7-24` et `:26-55`, `src/lib/animations/scroll-reveal.ts`, `src/components/sections/SectionsRenderer.astro:68-76` | La règle de base `.reveal` reste telle quelle. Le dosage passe par un champ de section facultatif `motion`, sur le modèle du champ `expand` déjà en place (même enveloppe posée par `SectionsRenderer`, « Absent/false -> rendu identique a aujourd'hui ») : `motion: "sobre"` pose `data-motion="sobre"`, sous lequel `.reveal` passe sur `--dur-panel` (540 ms) sans flou sur le texte (le flou reste aux médias, `.reveal-blur-clip`) et `.reveal-stagger` s'arrête à six enfants ; `motion: "calme"` pose l'état final sur tous les descendants. Les modèles renseignent le champ par rôle de section ; la prose, les prix, les formulaires et le légal perdent leurs classes d'apparition (M2, M8). Le hero de l'accueil ne reçoit jamais ce champ : ses `.reveal` (`src/components/ui/organisms/Hero.astro:95`, `:104`, `:113`, `:133`, puis leurs copies dans `hero-home`) gardent durée et flou actuels, sous le veto « le hero home reste intouché » (`docs/directives/01-typo-contraste.md:21`) | tous ; témoin V12 | B1, B2, B3 ; nombre d'éléments animés et de sections animées de `motion.mjs` en baisse sur le témoin ; `transition-duration` et `filter` calculés de `.hero-lede` et `.hero-ctas` de l'accueil identiques avant et après ; juge de style |
+| DS17 Lecture guidée de la réponse | `direct-answer` (`src/sections/direct-answer/`), `src/lib/animations/motion-signature.ts` (sélecteur du manifeste) | Variante de `direct-answer` dont le texte passe de `--muted` à `--ink` mot à mot pendant la lecture, par le mécanisme du manifeste déjà écrit ; texte plein sans script et en mouvement réduit | services, secteur, implantation, cas d'usage, guide, comparatif | B1 ; texte plein dans le HTML servi ; contraste du texte final relu ; démo au catalogue |
+| DS18 Tracé des suites | `method-timeline`, `editorial-timeline` (`src/sections/`), SVG des vignettes et de la cartographie au moteur B | `draw-on-scroll` (`scroll-reveal.css:324`, repli `:343`) posé sur le filet des étapes et sur les traits des SVG de flux ; un tracé par section, une fois | services, formation, secteur, cas d'usage, cas client, page audit | B1 (tracé complet d'emblée en mouvement réduit, `scroll-reveal.css:392`) ; B2 ; capture au défilement |
+| DS19 Parallaxe d'illustration | `hero-split-media` en mode `illustration`, `hero-essay`, `about-story-split` | `data-par` (mécanisme de `scroll-reveal.ts`, déjà sur `eeat-panel`) sur le seul calque de l'illustration, amplitude de l'attribut existant ; titre fixe ; coupé à 768 px et moins | services, guide, billet, agence | B1, B2 ; critère `hero` tenu aux deux extrémités du déplacement (une ligne au plus sur l'encre) |
+| DS20 Transition de vue carte vers page | `case-card-grid`, `article-grid`, `related-cards-band`, `EditorialCaseCard.astro`, heroes de destination (`hero-case-study`, `hero-essay`, `hero-split-media`) | `transition:name` sur l'image et le titre de la carte et sur le média et le H1 de la page cible, comme `TeamCardGrid.astro:19` ; `ClientRouter` existant (`Base.astro:244`) | hubs, cas clients, ressources, galerie de modèles | B1 (aucune animation de transition en mouvement réduit, mesuré pendant la navigation) ; B2 ; noms uniques par page (aucun doublon de `transition:name` dans le HTML servi) |
+| DS21 Micro-interactions | `.btn` (`global.css:257-261`), `.lift` (`:1762-1767`), cartes cliquables du catalogue, résultats des outils | État pressé des boutons (`:active`, translation d'un pixel sur `--dur-fast`), `.lift` étendu aux cartes cliquables avec un état de focus identique au survol, résultat d'outil qui change sur `--dur-fast` ; `data-mag` gardé sur le CTA de tête et la clôture seulement | tous | B1, B3 ; focus visible (`verifie.mjs --criteres focus`) ; capture du survol et du focus d'une carte |
+
 Sections jamais utilisées que ce plan met en scène, toutes déjà posées par `32-` 3.17 (aucune création) : `fit-columns` (audit, outil), `inclusions-list` (outil), `about-story-split` et `team-bio-grid` (agence), `course-catalog-table` (hub des formations), `hero-editorial-masthead` (comparatif), `welcome-section` (remerciement), `trust-legal-section` (légale).
 
 ## 4. Lots
@@ -519,22 +627,25 @@ Chaque lot V est une branche et une PR, se rattache à un lot de `32-` section 6
 
 **Règle commune avec `32-` 6.2** : un lot de page est à 10/10 quand son lot L et son lot V sont fusionnés et jugés ensemble. V0 et V1 sont prérequis de L2 à L7e. Un lot V de page (V4 à V11) ne dépend d'aucun lot L : il dépend seulement des lots V de catalogue (V1, V2) et il est **jugé avec** son lot L (colonne « Jugé avec »), quel que soit l'ordre de leurs fusions. L3, L5 et L6 peuvent donc sortir avant V5, V6 et V7 sur leurs critères hors design ; le 10/10 de leurs témoins n'est prononcé qu'après la fusion de V5, V6 et V7 et un jugement commun. Les arêtes vont de V0 et V1 vers les lots L, jamais d'un lot L vers un lot V de page : aucun cycle.
 
+**Règle J, passe du juge de style** (`29-` section 9) : chaque lot V, V1 à V12, finit par la passe d'un agent `designer` Opus en contexte neuf, distinct du juge `reviewer` et qui ne lit pas ce plan, sur le build servi de ses pages témoins : captures du premier écran à 1440 et 390×844, suite de captures au défilement aux deux tailles et vidéo du parcours (`mesure.mjs --defilement`, lot V0). Il note de 0 à 10 les sept dimensions ; la note Design est la plus basse ; chaque note sous 10 porte la correction concrète qui la ferait monter ; le lot n'est à 10 que quand le juge n'a plus rien à proposer. Les bornes B1 à B3 et les critères de `verifie.mjs` restent le plancher binaire, jugé avant lui.
+
 | Lot | Dépend de | Jugé avec (32- 6.2) | Contenu | Page témoin | Preuve attendue |
 | --- | --- | --- | --- | --- | --- |
-| V0 | - | L0 (3) contrôle du CTA principal | `mesure.mjs` et `verifie.mjs` versionnés dans `scripts/` (annexes A et B), lancés sur le build servi en CI à côté de GF-1 | les 40 clés de la section 1.1 | falsification de l'annexe C rejouée en CI : exit 1 sur la mutation, exit 0 sur la page saine |
-| V1 | V0 | prérequis de L2 à L7e | DS1, DS3, DS4, DS6, DS7, DS8, DS11, DS14 (règles globales et heroes) ; accueil (fiche 2.1) : DS1, bascule de l'organism Hero vers `hero-home` sans changement visible (`32-` 3.1, rang 1) et retrait de `FooterMarquee` (Q3) | `/services/automatisation-make` (étalon G1), `/secteurs/comptabilite`, `/cas-clients/amploi`, `/` | `verifie.mjs --criteres gf1,debord,cta,banniere,hero,contraste,italique,entete,focus` exit 0 sur les quatre témoins ; accueil : preuve GF-1 avant et après la bascule (captures du premier écran identiques, H1 et boutons aux mêmes positions, styles calculés inchangés, 0 erreur console) ; balayage de débordement de tout le build aux deux tailles (`29-` section 6) |
-| V2 | V1 | L9 (même procédure DS Studio) | DS2, DS5, DS9, DS10, DS15 ; accueil : note de D31 par `founder` de `hero-home` (Q1) et, si `founder` de `footer-cta-band` est livré, clôture `footer-cta-band` à la place de BookSession | `/tarifs`, `/lp/implementation-ia`, `/bienvenue/contact`, `/` | `verifie.mjs --criteres photo,cta` exit 0 sur les quatre ; démo de chaque section modifiée au catalogue |
-| V3 | V1 (DS1 : D28 se teste après le retrait des italiques, `R1-decisions.md:38` ; DS11 : anneau de focus) | aucun lot L (décision D28) | Essai où le bleu prend le rôle d'accent (CTA, liens, emphase), sur la seule page témoin. **Teinte** : ardoise calculée depuis les variables, `color-mix(in srgb, var(--complementary) 60%, var(--ink))` = #185B68 (D28 dit « marine ou ardoise » ; `--complementary` seul fait 3,32 sur `--paper` et ne peut pas porter de texte, section 0.4). **Voie conforme** : aucun token créé ni modifié ; la route pose un attribut `data-essai-d28` sur `<html>` de cette seule page, et un bloc de `global.css` redéfinit sous `[data-essai-d28]` les valeurs de variables existantes par calcul sur d'autres variables (permis par `AGENTS.md`, « valeurs/calculs/transparences sur les variables existantes ») : `--accent` et `--accent-sur-clair` sur l'ardoise, `--accent-text` redéclaré aussi (il vaut `var(--accent-sur-clair)` calculé à la racine, `tokens.css:32` : sans redéclaration il resterait terracotta), `--accent-sur-sombre: var(--complementary)` ; CTA de tête en variante `accent` existante (`.btn-accent`, `global.css:286-289`). **Tension déclarée avec les tokens figés** : `--accent-rgb` (`tokens.css:40`) est un triplet littéral qu'aucun calcul ne dérive d'un `color-mix` ; le redéfinir écrirait une valeur nouvelle, donc l'essai le laisse : une ombre terracotta à 8 % reste (`PricingCards.astro:156`, seul consommateur visible sur la page, mesuré). Si l'accent bleu est adopté (Q4), le triplet, les valeurs en dur (`Dingbat`, `Timeline`, `KeyMetric`, `LiquidHero`) et l'illustration deviennent une tâche DS dédiée, pas une surcharge. **Mesuré par injection sur le build servi** (annexe A, essais v2) : éléments à couleur, fond, bordure, contour ou soulignement terracotta calculés : 168 à 1440 et 122 à 390 avant, 0 après ; ombres et dégradés : 138 avant, 1 après ; textes en couleur d'accent : 41 avant dont 5 sous 4,5 (les numéros « 01 » à « 05 » de la frise, 13 px, à 3,43 sur `--paper-3` : marqueurs `aria-hidden` que `mesure.mjs` écarte du critère `contraste`, annexe B ligne `const all`, d'où la page verte de l'annexe C), 33 après, aucun sous le seuil, le plus bas à 5,26 ; liens de prose (10 sur la page, `global.css:377-402` : filet `--accent` et couleur `--accent-text` au survol) : au survol, 1 sous 4,5 avant (4,02), 0 après, le plus bas à 5,26 ; CTA de tête en `.btn-accent` et survol du bouton primaire : blanc sur ardoise, 7,68 ; console sans erreur sur la page d'essai. Reste : l'illustration raster du hero garde son champ terracotta (capture `v2/make-d-apres-cta-accent.png`), second accent que la décision doit voir ; l'anneau de focus passe à 2,56 sur ink sans DS11, d'où la dépendance. **En ligne** : après la revue locale, la surcharge part en production sur cette seule page, pour une mesure Umami ; cette mise en ligne est couverte par D28 adoptée (« test d'un accent bleu sur une page », `R1-decisions.md:38`) ; Q4 ne tranche que la généralisation ; sans décision à la fin de la fenêtre « après », la page revient au terracotta par revert. | `/services/automatisation-make` | captures `d` et `m` avant et après ; contraste AA par la mesure de l'essai elle-même (annexe A.1), marqueurs `aria-hidden` compris : CTA pleins 4,5 au moins (7,68 mesuré), textes d'accent et liens de prose au survol 4,5 au moins (3 pour 24 px et plus) sur `--paper`, `--paper-2`, `--paper-3` et `--ink`, 0 écart ; anneau de focus relevé sur un lien d'une section ink et d'une section claire, 3:1 au moins (2,56 sous l'essai sans DS11 : critère rouge tant que DS11 n'est pas fusionné) ; Umami : taux de clics `cta_audit` + `cta_rdv` (classés par `ctaOf`, `src/layouts/Base.astro:343-352`) rapportés aux vues de la page, sur les 28 jours qui précèdent la mise en ligne de V3 (fenêtre ouverte après la fusion de V1, qui change le hero et les boutons de la page) contre les 28 jours qui la suivent ; aucun autre lot qui touche la page (L2, V4) ne fusionne pendant ces 56 jours, sinon les fenêtres se décalent ; dates exactes consignées dans R1 à la mise en ligne ; écart lu seulement si chaque fenêtre compte au moins 30 clics, sinon indicatif et la décision repose sur les captures ; décision finale de Simon (Q4) consignée dans R1 avant toute propagation |
-| V4 | V1, V2 | L2, puis P1 | Modèle service visuel (fiches 2.2, 2.3, 2.4, 2.20) : fonds par rôle, un climax ink, photo | `/services/automatisation-make` (témoin L2), puis `/services/agents-ia` | `verifie.mjs --types g1-make,service-pilier` exit 0, `check-page-rhythm.mjs` vert |
-| V5 | V1 | L3 et L4, puis P3, P4 | Heroes essay, guide et comparatif (fiches 2.10, 2.11, 2.14, 2.15) | `/blog/agent-ia-gratuit`, `/ressources/guides/agent-ia-definition`, `/ressources/comparatifs/n8n-vs-make`, `/blog/cepd-interet-legitime-ia-lignes-directrices` | `verifie.mjs --types t-blog,t-guide,t-comparatif,actualite` exit 0 |
-| V6 | V1, V2 | L5, puis P2 | Secteur (fiche 2.5), vignettes de workflows au moteur B | `/secteurs/comptabilite` | `verifie.mjs --types secteur` exit 0 ; vignettes relues à 300 px |
-| V7 | V1 | L6, puis P2 | Cas client (fiche 2.7), hero Amploi au moteur B | `/cas-clients/amploi` | `verifie.mjs --types cas-client` exit 0 ; `check-hero-illustrations.mjs` vert |
-| V8 | V1 | L7a, puis P3 | Outil et diagnostic (fiches 2.12, 2.13), couvertures au moteur B | `/ressources/outils/grille-taches-a-automatiser`, `/ressources/diagnostics/maturite-ia` | `verifie.mjs --types t-outil,diagnostic` exit 0 ; e2e des formulaires |
-| V9 | V2 | L7b et L7c, puis P1 | LP, tarifs, contact, page audit (fiches 2.16 à 2.19) | `/lp/implementation-ia`, `/tarifs`, `/contact`, `/audit-ia-pme` | `verifie.mjs --types landing,tarifs,contact,audit` exit 0 |
-| V10 | V1 | L7d, puis P2 | Implantation, cas d'usage, démonstration (fiches 2.6, 2.8, 2.9), vignettes au moteur B | `/implantations/toulouse`, `/cas-usages/support-sav`, `/demonstrations/site-web-intelligent` | `verifie.mjs --types t-implantation,t-cas-usage,demonstration` exit 0 |
-| V11 | V1, V2 | L7e, puis P5 | Hubs (DS12), agence, auteur, remerciement, légale, utilitaire (fiches 2.21 à 2.27) | `/ressources`, `/agence`, `/equipe/simon-beros` (témoins L7e), puis `/services`, `/bienvenue/contact`, `/cgv`, `/plan-du-site`, `/ressources/templates-n8n` | `verifie.mjs --types hub-ressources,hub,agence,auteur,remerciement,legale,utilitaire,bespoke` exit 0 |
+| V0 | - | L0 (3) contrôle du CTA principal | `mesure.mjs` et `verifie.mjs` versionnés dans `scripts/` (annexes A et B), lancés sur le build servi en CI à côté de GF-1 ; `motion.mjs` (annexe A.2) versionné et branché en critère `motion` (B1) ; `scripts/check-perf.mjs` créé (B2, CLS et LCP avant et après) ; `mesure.mjs --defilement` : suite de captures à 1440 et 390×844 tous les 600 px et vidéo Playwright du parcours, matière du juge de style | les 40 clés de la section 1.1 | falsification de l'annexe C rejouée en CI : exit 1 sur la mutation, exit 0 sur la page saine ; `motion.mjs` rougit sur une page mutée (une apparition sans garde de mouvement réduit injectée), `check-perf.mjs` rougit sur un décalage de mise en page injecté |
+| V1 | V0, #344 (fusion ou rebase avant de commencer : `gen:section-aggregate` réécrit des fichiers que #344 modifie ; `32-` 7 : « #344 → L2, L9a à L9g, P1, A-D11, et V1, V2 de 33- ») | prérequis de L2 à L7e | DS1, DS3, DS4, DS6, DS7, DS8, DS11, DS14 (règles globales et heroes) ; accueil (fiche 2.1) : DS1, bascule de l'organism Hero vers `hero-home` sans changement visible (`32-` 3.1, rang 1) et retrait de `FooterMarquee` (Q3) | `/services/automatisation-make` (étalon G1), `/secteurs/comptabilite`, `/cas-clients/amploi`, `/` | `verifie.mjs --criteres gf1,debord,cta,banniere,hero,contraste,italique,entete,focus` exit 0 sur les quatre témoins ; accueil : preuve GF-1 avant et après la bascule (captures du premier écran identiques, H1 et boutons aux mêmes positions, styles calculés inchangés, 0 erreur console) ; balayage de débordement de tout le build aux deux tailles (`29-` section 6) ; passe du juge de style (règle J) |
+| V2 | V1, #344 (fusion ou rebase avant de commencer : `gen:section-aggregate` réécrit des fichiers que #344 modifie ; `32-` 7 : « #344 → L2, L9a à L9g, P1, A-D11, et V1, V2 de 33- ») | L9 (même procédure DS Studio) | DS2, DS5, DS9, DS10, DS15 ; accueil : note de D31 par `founder` de `hero-home` (Q1) et, si `founder` de `footer-cta-band` est livré, clôture `footer-cta-band` à la place de BookSession | `/tarifs`, `/lp/implementation-ia`, `/bienvenue/contact`, `/` | `verifie.mjs --criteres photo,cta` exit 0 sur les quatre ; démo de chaque section modifiée au catalogue ; passe du juge de style (règle J) |
+| V3 | V1 (DS1 : D28 se teste après le retrait des italiques, `R1-decisions.md:38` ; DS11 : anneau de focus) | aucun lot L (décision D28) | Essai où le bleu prend le rôle d'accent (CTA, liens, emphase), sur la seule page témoin. **Teinte** : ardoise calculée depuis les variables, `color-mix(in srgb, var(--complementary) 60%, var(--ink))` = #185B68 (D28 dit « marine ou ardoise » ; `--complementary` seul fait 3,32 sur `--paper` et ne peut pas porter de texte, section 0.4). **Voie conforme** : aucun token créé ni modifié ; la route pose un attribut `data-essai-d28` sur `<html>` de cette seule page, et un bloc de `global.css` redéfinit sous `[data-essai-d28]` les valeurs de variables existantes par calcul sur d'autres variables (permis par `AGENTS.md`, « valeurs/calculs/transparences sur les variables existantes ») : `--accent` et `--accent-sur-clair` sur l'ardoise, `--accent-text` redéclaré aussi (il vaut `var(--accent-sur-clair)` calculé à la racine, `tokens.css:32` : sans redéclaration il resterait terracotta), `--accent-sur-sombre: var(--complementary)` ; CTA de tête en variante `accent` existante (`.btn-accent`, `global.css:286-289`). **Tension déclarée avec les tokens figés** : `--accent-rgb` (`tokens.css:40`) est un triplet littéral qu'aucun calcul ne dérive d'un `color-mix` ; le redéfinir écrirait une valeur nouvelle, donc l'essai le laisse : une ombre terracotta à 8 % reste (`PricingCards.astro:156`, seul consommateur visible sur la page, mesuré). Si l'accent bleu est adopté (Q4), le triplet, les valeurs en dur (`Dingbat`, `Timeline`, `KeyMetric`, `LiquidHero`) et l'illustration deviennent une tâche DS dédiée, pas une surcharge. **Mesuré par injection sur le build servi** (annexe A, essais v2) : éléments à couleur, fond, bordure, contour ou soulignement terracotta calculés : 168 à 1440 et 122 à 390 avant, 0 après ; ombres et dégradés : 138 avant, 1 après ; textes en couleur d'accent : 41 avant dont 5 sous 4,5 (les numéros « 01 » à « 05 » de la frise, 13 px, à 3,43 sur `--paper-3` : marqueurs `aria-hidden` que `mesure.mjs` écarte du critère `contraste`, annexe B ligne `const all`, d'où la page verte de l'annexe C), 33 après, aucun sous le seuil, le plus bas à 5,26 ; liens de prose (10 sur la page, `global.css:377-402` : filet `--accent` et couleur `--accent-text` au survol) : au survol, 1 sous 4,5 avant (4,02), 0 après, le plus bas à 5,26 ; CTA de tête en `.btn-accent` et survol du bouton primaire : blanc sur ardoise, 7,68 ; console sans erreur sur la page d'essai. Reste : l'illustration raster du hero garde son champ terracotta (capture `v2/make-d-apres-cta-accent.png`), second accent que la décision doit voir ; l'anneau de focus passe à 2,56 sur ink sans DS11, d'où la dépendance. **En ligne** : après la revue locale, la surcharge part en production sur cette seule page, pour une mesure Umami ; cette mise en ligne est couverte par D28 adoptée (« test d'un accent bleu sur une page », `R1-decisions.md:38`) ; Q4 ne tranche que la généralisation ; sans décision à la fin de la fenêtre « après », la page revient au terracotta par revert. | `/services/automatisation-make` | captures `d` et `m` avant et après ; contraste AA par la mesure de l'essai elle-même (annexe A.1), marqueurs `aria-hidden` compris : CTA pleins 4,5 au moins (7,68 mesuré), textes d'accent et liens de prose au survol 4,5 au moins (3 pour 24 px et plus) sur `--paper`, `--paper-2`, `--paper-3` et `--ink`, 0 écart ; anneau de focus relevé sur un lien d'une section ink et d'une section claire, 3:1 au moins (2,56 sous l'essai sans DS11 : critère rouge tant que DS11 n'est pas fusionné) ; Umami : taux de clics `cta_audit` + `cta_rdv` (classés par `ctaOf`, `src/layouts/Base.astro:343-352`) rapportés aux vues de la page, sur les 28 jours qui précèdent la mise en ligne de V3 (fenêtre ouverte après la fusion de V1, qui change le hero et les boutons de la page) contre les 28 jours qui la suivent ; aucun autre lot qui touche la page (L2, V4) ne fusionne pendant ces 56 jours, sinon les fenêtres se décalent ; dates exactes consignées dans R1 à la mise en ligne ; écart lu seulement si chaque fenêtre compte au moins 30 clics, sinon indicatif et la décision repose sur les captures ; décision finale de Simon (Q4) consignée dans R1 avant toute propagation ; passe du juge de style (règle J) |
+| V4 | V1, V2 | L2, puis P1 | Modèle service visuel (fiches 2.2, 2.3, 2.4, 2.20) : fonds par rôle, un climax ink, photo | `/services/automatisation-make` (témoin L2), puis `/services/agents-ia` | `verifie.mjs --types g1-make,service-pilier` exit 0, `check-page-rhythm.mjs` vert ; passe du juge de style (règle J) |
+| V5 | V1 | L3 et L4, puis P3, P4 | Heroes essay, guide et comparatif (fiches 2.10, 2.11, 2.14, 2.15) | `/blog/agent-ia-gratuit`, `/ressources/guides/agent-ia-definition`, `/ressources/comparatifs/n8n-vs-make`, `/blog/cepd-interet-legitime-ia-lignes-directrices` | `verifie.mjs --types t-blog,t-guide,t-comparatif,actualite` exit 0 ; passe du juge de style (règle J) |
+| V6 | V1, V2 | L5, puis P2 | Secteur (fiche 2.5), vignettes de workflows au moteur B | `/secteurs/comptabilite` | `verifie.mjs --types secteur` exit 0 ; vignettes relues à 300 px ; passe du juge de style (règle J) |
+| V7 | V1 | L6, puis P2 | Cas client (fiche 2.7), hero Amploi au moteur B | `/cas-clients/amploi` | `verifie.mjs --types cas-client` exit 0 ; `check-hero-illustrations.mjs` vert ; passe du juge de style (règle J) |
+| V8 | V1 | L7a, puis P3 | Outil et diagnostic (fiches 2.12, 2.13), couvertures au moteur B | `/ressources/outils/grille-taches-a-automatiser`, `/ressources/diagnostics/maturite-ia` | `verifie.mjs --types t-outil,diagnostic` exit 0 ; e2e des formulaires ; passe du juge de style (règle J) |
+| V9 | V2 | L7b et L7c, puis P1 | LP, tarifs, contact, page audit (fiches 2.16 à 2.19) ; rendu du bloc #message à deux champs et libellé de l'onglet du contact, livrés par L7c et jugés avec lui (écart 11) | `/lp/implementation-ia`, `/tarifs`, `/contact`, `/audit-ia-pme` | `verifie.mjs --types landing,tarifs,contact,audit` exit 0 ; passe du juge de style (règle J) |
+| V10 | V1 | L7d, puis P2 | Implantation, cas d'usage, démonstration (fiches 2.6, 2.8, 2.9), vignettes au moteur B | `/implantations/toulouse`, `/cas-usages/support-sav`, `/demonstrations/site-web-intelligent` | `verifie.mjs --types t-implantation,t-cas-usage,demonstration` exit 0 ; passe du juge de style (règle J) |
+| V11 | V1, V2 | L7e, puis P5 | Hubs (DS12), agence, auteur, remerciement, légale, utilitaire (fiches 2.21 à 2.27) | `/ressources`, `/agence`, `/equipe/simon-beros` (témoins L7e), puis `/services`, `/bienvenue/contact`, `/cgv`, `/plan-du-site`, `/ressources/templates-n8n` | `verifie.mjs --types hub-ressources,hub,agence,auteur,remerciement,legale,utilitaire,bespoke` exit 0 ; passe du juge de style (règle J) |
+| V12 | V0, V1 | aucun lot L ; propagé par V4 à V11 | Motion (section 1.7) : DS16 à DS21 au catalogue, puis la grammaire M1 à M8 sur le témoin ; chaque lot de page reprend ensuite la puce « Style et motion » de ses fiches | `/services/automatisation-make` (étalon G1 : réponse directe, méthode, climax chiffré, illustration), puis `/cas-clients` vers `/cas-clients/amploi` (DS20) | B1, B2, B3 sur le témoin ; `motion.mjs` avant et après ; passe du juge de style (règle J) à 10 sur la dimension motion et sans baisse sur les six autres |
 
-Ordre conseillé : V0, puis V1, puis V2 (en série et non en parallèle : `hero-sector` est touché par DS4 dans V1 et par DS2 dans V2, `WelcomeSection.astro` par DS7 et par DS9), puis V3 (essai D28, n'attend que V1), puis V4 à V11, chacun mené à côté de son lot L de `32-` et jugé avec lui, sans attendre que ce lot soit fusionné. Un seul build à la fois ; le parent rejoue `verifie.mjs` sur le build servi avant chaque merge (règle `09-delegate-then-verify`).
+Ordre conseillé : V0, puis V1, puis V2, tous deux après fusion ou rebase de #344 (en série et non en parallèle : `hero-sector` est touché par DS4 dans V1 et par DS2 dans V2, `WelcomeSection.astro` par DS7 et par DS9), puis V3 (essai D28, n'attend que V1) et V12 (motion, n'attend que V0 et V1), puis V4 à V11, chacun mené à côté de son lot L de `32-` et jugé avec lui, sans attendre que ce lot soit fusionné. Un seul build à la fois ; le parent rejoue `verifie.mjs` sur le build servi avant chaque merge (règle `09-delegate-then-verify`).
 
 ## 5. Écarts avec `32-` et les décisions, arbitrages
 
@@ -546,10 +657,11 @@ Ordre conseillé : V0, puis V1, puis V2 (en série et non en parallèle : `hero-
 4. **Libellé du CTA de 15 minutes** : « …sur Claude en entreprise » sur le guide Gemini (`src/lib/quick-call.ts:48`) ; `32-` 3.10 pose `APPEL15` sans parler du libellé : DS10.
 5. **`trust-badges-band` après la clôture** sur le secteur mesuré (séquence `footer-cta` I puis `trust-badges` P3) : déjà corrigé par `32-` 3.5 rang 13 ; ce plan ne fait que le mesurer.
 6. **S95 n'est plus bloquée** : la photo existe (`/images/simon/simon-beros-avatar.webp`, 7 contenus l'emploient) ; `21-goal-seo-geo-registre.md` la tient encore pour bloquée. DS2 la débloque sur la page audit.
-7. **Hub ressources** : `32-` 3.14 rang 5 demande la « liste complète filtrable ». Ce plan la garde complète et la rend compacte (DS12) ; il n'ajoute ni pagination ni « voir plus », qui cacheraient des liens.
+7. **Hub ressources** : `32-` 3.14 rang 5 demande une « Liste complète filtrable ». Ce plan la garde complète et la rend compacte (DS12) ; il n'ajoute ni pagination ni « voir plus », qui cacheraient des liens.
 8. **Agence** : `32-` 3.15 pose `hero-split-media` au rang 1 ; la page sert `hero-hub-stats`. Ce plan suit `32-` (fiche 2.21), H1 gardé.
 9. **Chrome de la LP** : `/lp/implementation-ia` garde le menu complet et le pied du site (capture `landing-d-fold.png` ; la route ne retire que la rangée de masthead, `src/pages/lp/[...slug].astro:6`). `32-` 3.9 ne dit rien du chrome d'une LP. Tranché en Q5 ci-dessous.
 10. **Hero de la page audit** : `32-` 3.3, rang 1 « Accroche », pose `hero-split-media` à la place de l'organism AuditHero, « qui ne porte que des liens » : aucune exemption. Écart refermé : la fiche 2.19 suit `32-` (photo par `founder`, quatre faits en `badges`, extrait TaskMap en SVG du moteur B dans `media_src`) et DS2 ne vise plus AuditHero.
+11. **Onglet « Écrire un message » du contact** : la ligne L7c de `32-` 6.2 ramène le formulaire de `/contact` « aux deux champs de D31, e-mail professionnel et entreprise » et la validation serveur avec lui (`src/pages/api/contact.ts:68-71`), sans nommer l'onglet qui l'annonce (`src/components/ui/organisms/conversion/ContactConversion.astro:33`). Sans message à écrire, ce libellé promet un champ absent. Ce plan le range avec le formulaire, dans L7c, et V9 le juge avec L7c (fiche 2.18) ; à l'auteur de `32-` d'ajouter `ContactConversion.astro` à la colonne « Fichiers » de L7c.
 
 Arbitrages. Simon a délégué ces choix (« pour tout tu tranches et fais au mieux », `docs/state/26-reponses-simon-2026-12-10.md:10`) ; Q1, Q2, Q3 et Q5 ne dépendent d'aucun élément extérieur et sont tranchés ici. Seule Q4 reste à Simon, parce qu'elle demande de voir l'essai.
 
@@ -567,7 +679,7 @@ Prérequis : le build à juger servi en local (`node scripts/serve-dist.mjs --ro
 
 ~~~sh
 T=$(mktemp -d)
-for f in pages mesure cibles verifie table stats fusion; do
+for f in pages mesure cibles verifie table stats fusion motion cls; do
   awk -v h='```js fichier='"$f"'.mjs' -v c='```' '$0==h{p=1;next} p&&$0==c{p=0} p' docs/state/33-refonte-visuelle.md > "$T/$f.mjs"
 done
 node "$T/mesure.mjs" "$T/run"                 # captures et mesures, 40 clés x 2 tailles (environ 45 min avec captures)
@@ -587,7 +699,7 @@ node "$T/fusion.mjs" "$T/run/mesures.json" "$T/run5/mesures.json" "$T/final/mesu
 
 Contrôle d'un critère sur une page : `node "$T/verifie.mjs" "$T/run/mesures.json" --cibles "$T/run/cibles.json" --types secteur --criteres banniere`. Codes : 0 tout tient, 1 au moins un écart (tous imprimés, « ÉCART clé [critère] message »), 2 mesures illisibles ou aucune page lue.
 
-Correspondance avec la grille de `29-` section 2 : critère 10 (GF-1) = `gf1` et `debord` ; critère 11 (CTA à 390) = `cta` et `banniere` ; critère 12 (sections, rythme, illustration) = `fonds`, `hero`, `hauteur`, plus `check-page-rhythm.mjs` et `check-hero-illustrations.mjs` du dépôt ; critère 13 (contraste, cibles, clavier) = `contraste`, `cibles`, `focus` ; règles propres à ce plan : `italique` (D32), `photo` (D31), `entete`, `gouttiere`.
+Correspondance avec la grille de `29-` section 2 : critère 10 (GF-1) = `gf1` et `debord` ; critère 11 (CTA à 390) = `cta` et `banniere` ; critère 12 (sections, rythme, illustration) = `fonds`, `hero`, `hauteur`, plus `check-page-rhythm.mjs` et `check-hero-illustrations.mjs` du dépôt ; critère 13 (contraste, cibles, clavier) = `contraste`, `cibles`, `focus` ; critère 21 de `32-` (cible de la fiche) = la fiche entière, jugée avec le lot V, puis la note Design par le juge de style (règle J) ; règles propres à ce plan : `italique` (D32), `photo` (D31), `entete`, `gouttiere`.
 
 ### A.1 Essais de la révision v2 (11/12/2026)
 
@@ -611,6 +723,97 @@ Les preuves des arbitrages Q1, Q2, Q3 et Q5 et de l'essai V3 viennent d'injectio
 - **Liens** : sur la même page, les 10 liens de prose (`a:not([class])`, `.prose a`, `.editorial-body a`, `.case-body a`) survolés un par un (`hover({ force: true })`, 700 ms pour laisser finir la transition de couleur), couleur et fond calculés relevés avant et après la surcharge. Une première passe à 260 ms sur `main a:visible` avait rendu 0 lien en couleur d'accent au survol : la transition n'était pas finie, faux zéro écarté.
 
 Résultats : section 5 (table des arbitrages) et lot V3. Console relevée sur l'accueil et sur la page d'essai D28 aux deux tailles : 0 erreur ; non relevée sur la LP et les pages de masthead, lues sans interaction.
+
+### A.2 Mesure du mouvement (révision motion, 11/12/2026)
+
+`motion.mjs` ouvre chacune des 28 clés de type à 1440 × 900, deux fois : en mouvement normal, avec défilement à la molette par pas de 600 px jusqu'au bas de la page puis 1,6 s d'attente ; en `reducedMotion: 'reduce'`, sans défilement. Il relève le CLS (`layout-shift` hors saisie, cumulé) et le LCP au chargement par `PerformanceObserver` posé avant tout script, le nombre d'éléments d'apparition (classes de `scroll-reveal.ts` et de `global.css`), les sections qui en portent, les attributs `data-mag`, `data-par`, `data-rail`, `data-expand`, les décomptes de `motion-signature.ts`, les éléments d'apparition encore masqués (opacité sous 0,99) et les animations en cours. Sortie : `v3/motion.json`. Lancement : `node "$T/motion.mjs"` depuis un worktree où `@playwright/test` est installé (`PW_FROM=<worktree>/package.json`), build servi sur le port 4399.
+
+Le pas de 600 px toutes les 40 ms sert au comptage, pas au contrôle des apparitions : il saute des `IntersectionObserver` (section 0.1) et laisse des éléments masqués en mode normal ; seul le compte en mouvement réduit, sans défilement, entre dans la table. `cls.mjs` rejoue une clé, trois passes par mode, et nomme l'élément source de chaque décalage (`entry.sources`) : `node "$T/cls.mjs" accueil 3`.
+
+```js fichier=motion.mjs
+// Inventaire du mouvement par type : reveals, effets data-*, View Transitions nommées, CLS et LCP au chargement, garde reduced-motion.
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+const { chromium } = createRequire(process.env.PW_FROM)('@playwright/test');
+import { PAGES } from './pages.mjs';
+const only = ['accueil','service-pilier','sous-service','service-autonome','secteur','implantation','cas-client','cas-usage','demonstration','guide','comparatif','outil','diagnostic','blog','actualite','landing','tarifs','contact','audit','formation','agence','auteur','legale','hub','hub-ressources','remerciement','utilitaire','bespoke'];
+const SEL = '.reveal,.reveal-stagger,.reveal-fade,.reveal-slide,.reveal-snap,.reveal-mask-up,.reveal-split-letter,.reveal-curtain,.reveal-zoom-in,.reveal-blur-clip,.reveal-up,.scale-in,.blur-in,.clip-up,.draw-on-scroll';
+const b = await chromium.launch({ channel: 'chrome', headless: true });
+const out = fs.existsSync('v3/motion.json') ? JSON.parse(fs.readFileSync('v3/motion.json', 'utf8')) : {};
+fs.mkdirSync('v3', { recursive: true });
+for (const k of only) {
+  if (out[k]) continue;
+  const r = {};
+  for (const reduce of [false, true]) {
+    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 }, locale: 'fr-FR', reducedMotion: reduce ? 'reduce' : 'no-preference' });
+    const p = await ctx.newPage();
+    await p.addInitScript(() => { window.__cls = 0; window.__lcp = 0; new PerformanceObserver((l) => { for (const e of l.getEntries()) if (!e.hadRecentInput) window.__cls += e.value; }).observe({ type: 'layout-shift', buffered: true }); new PerformanceObserver((l) => { const e = l.getEntries().pop(); if (e) window.__lcp = e.startTime; }).observe({ type: 'largest-contentful-paint', buffered: true }); });
+    await p.goto('http://localhost:4399' + PAGES[k], { waitUntil: 'load', timeout: 45000 });
+    await p.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+    await p.waitForTimeout(500);
+    const atLoad = await p.evaluate((SEL) => ({ cls: +window.__cls.toFixed(4), lcp: Math.round(window.__lcp), anims: document.getAnimations().filter(a => a.playState === 'running').length }), SEL);
+    // défilement à la molette, pas de 600 px
+    const H = await p.evaluate(() => document.documentElement.scrollHeight);
+    if (!reduce) for (let y = 0; y < H; y += 600) { await p.mouse.wheel(0, 600); await p.waitForTimeout(40); }
+    await p.waitForTimeout(reduce ? 300 : 1600);
+    const s = await p.evaluate((SEL) => {
+      const els = [...document.querySelectorAll(SEL)].filter(e => !e.closest('footer'));
+      const cls = {}; els.forEach(e => { const c = [...e.classList].find(x => /reveal|scale-in|blur-in|clip-up|draw-on/.test(x)); cls[c] = (cls[c] || 0) + 1; });
+      const sections = [...document.querySelectorAll('main > section, main > div > section, main section[class]')].filter(s => s.parentElement.closest('section') === null);
+      const secAnim = sections.filter(s => s.matches(SEL) || s.querySelector(SEL)).length;
+      const vtn = [...document.querySelectorAll('[data-astro-transition-scope]')].length;
+      const hidden = els.filter(e => +getComputedStyle(e).opacity < 0.99).length;
+      return { reveals: els.length, byClass: cls, sections: sections.length, sectionsAnimees: secAnim, mag: document.querySelectorAll('[data-mag]').length, par: document.querySelectorAll('[data-par]').length, rail: document.querySelectorAll('[data-rail]').length, expand: document.querySelectorAll('[data-expand]').length, countUp: document.querySelectorAll('.metric-callout__value, .stat-block__value, .proof-bar__value, .manifesto-act__stat-k').length, manifesto: document.querySelectorAll('.manifesto-stmt__text, .manifesto-act__text').length, vtNames: vtn, hiddenApresDefilement: hidden, runningAnims: document.getAnimations().filter(a => a.playState === 'running').length };
+    }, SEL);
+    r[reduce ? 'reduce' : 'normal'] = { ...atLoad, ...s };
+    await ctx.close();
+  }
+  out[k] = r;
+  fs.writeFileSync('v3/motion.json', JSON.stringify(out, null, 1));
+  console.log(k, Date.now());
+}
+await b.close();
+console.log('\nok');
+```
+
+```js fichier=cls.mjs
+// Décalages de mise en page au chargement, par mode, avec l'élément qui bouge (sources de layout-shift).
+// Usage : node cls.mjs <clé> [passes]  ; sortie JSON sur stdout.
+import { createRequire } from 'node:module';
+const { chromium } = createRequire(process.env.PW_FROM)('@playwright/test');
+import { PAGES } from './pages.mjs';
+const k = process.argv[2] || 'accueil';
+const passes = +(process.argv[3] || 3);
+const b = await chromium.launch({ channel: 'chrome', headless: true });
+const res = [];
+for (const reduce of [true, false]) {
+  for (let i = 0; i < passes; i++) {
+    const ctx = await b.newContext({ viewport: { width: 1440, height: 900 }, locale: 'fr-FR', reducedMotion: reduce ? 'reduce' : 'no-preference' });
+    const p = await ctx.newPage();
+    await p.addInitScript(() => {
+      window.__shifts = [];
+      new PerformanceObserver((l) => {
+        for (const e of l.getEntries()) {
+          if (e.hadRecentInput) continue;
+          window.__shifts.push({ t: Math.round(e.startTime), v: +e.value.toFixed(4), src: (e.sources || []).map((s) => {
+            const n = s.node; if (!n || !n.closest) return '?';
+            const sec = n.closest('section,header,footer,[class*=hero]');
+            return (n.tagName || '') + '.' + String(n.className || '').split(' ').slice(0, 2).join('.') + ' < ' + (sec ? sec.tagName + '.' + String(sec.className || '').split(' ')[0] : '-');
+          }) });
+        }
+      }).observe({ type: 'layout-shift', buffered: true });
+    });
+    await p.goto('http://localhost:4399' + PAGES[k], { waitUntil: 'load', timeout: 45000 });
+    await p.waitForLoadState('networkidle', { timeout: 8000 }).catch(() => {});
+    await p.waitForTimeout(1000);
+    const shifts = await p.evaluate(() => window.__shifts);
+    res.push({ mode: reduce ? 'reduce' : 'normal', pass: i + 1, cls: +shifts.reduce((a, s) => a + s.v, 0).toFixed(4), shifts });
+    await ctx.close();
+  }
+}
+await b.close();
+console.log(JSON.stringify(res, null, 1));
+```
 
 ## Annexe B. Les instruments en entier
 
