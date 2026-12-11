@@ -4,7 +4,7 @@ Demande de Simon du 11/12/2026 : améliorer chaque page et chaque modèle de pag
 
 Précision de Simon du 11/12/2026, pour chaque page et pour la stratégie : « itère jusqu'à ce que ça soit parfait ». Aucun plafond de passes : la boucle juge puis révision continue tant qu'un critère échoue et qu'une révision peut le faire passer.
 
-Statut : proposé le 11/12/2026, en attente de la réponse de Simon sur la règle des 3 semaines (fin de fichier).
+Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sauf les pages du top 10 GSC (réponse de Simon : « Oui, lève-la »).
 
 ## 1. Texte à fixer comme goal
 
@@ -88,6 +88,6 @@ Avant les modèles, le même juge note la stratégie elle-même jusqu'à 10/10 :
 | Débordement horizontal sur tout le build, aux deux tailles | à mesurer | 0 |
 | Nouvelles traces de texte IA | `check-ai-tells` | 0 |
 
-## 7. Question ouverte à Simon
+## 7. Décision de Simon du 11/12/2026
 
-La règle des 3 semaines entre deux changements de title, H1 ou description n'a été levée le 7/12 que pour S90, S60, S79 et D3, D5, D6, R5, S101. Ce goal réécrit toutes les pages : la lever pour tout le goal, sauf les pages du top 10 GSC ?
+La règle des 3 semaines entre deux changements de title, H1 ou description est levée pour tout le goal, sauf pour les pages du top 10 GSC, qui gardent title, H1 et requête sauf preuve mesurée (« Oui, lève-la »).
