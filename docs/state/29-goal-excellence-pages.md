@@ -1,0 +1,93 @@
+# Goal : chaque page et chaque modèle de page à 10/10 (décembre 2026)
+
+Demande de Simon du 11/12/2026 : améliorer chaque page et chaque modèle de page (funnel, contenu, design) avec les skills Anthropic, le skill `waimia-illustration` et le dossier Drive du pack, revoir les sections et leur ordre, ajouter celles qui manquent, améliorer les sections servies par la bibliothèque interne et le DS Studio, réécrire le contenu jusqu'à ce qu'un juge adversarial donne 10/10 en SEO, GEO, design, contenu et marketing, et faire tout ce qui manque au site, sauf backlinks, annuaires et avis (notoriété).
+
+Précision de Simon du 11/12/2026, pour chaque page et pour la stratégie : « itère jusqu'à ce que ça soit parfait ». Aucun plafond de passes : la boucle juge puis révision continue tant qu'un critère échoue et qu'une révision peut le faire passer.
+
+Statut : proposé le 11/12/2026, en attente de la réponse de Simon sur la règle des 3 semaines (fin de fichier).
+
+## 1. Texte à fixer comme goal
+
+> **Terminé quand** la stratégie (section 3 bis), chaque type de page (modèle), puis chaque page indexable du sitemap servi, est dans l'un de ces trois états, consigné dans `docs/state/30-registre-excellence.md` et dans le registre R3 du dossier Drive du pack (`1XvlqqYpapqe22vYcTzQC_uGHZW_zax8h`), avec une ligne par élément :
+> 1. **10/10** : le juge (section 3) a validé tous les critères de la grille (section 2) sur le build de production servi, chaque critère avec sa preuve citée ; la PR est fusionnée, la CI est verte et waimia.com est contrôlé après la fusion ;
+> 2. **bloquée** : seulement quand le critère qui échoue ne dépend plus d'une révision mais d'un élément extérieur (fait introuvable dans une source, décision de Simon, preuve client absente, accès manquant) ; la dépendance est nommée avec la question exacte à poser, et l'élément repart dans la boucle dès qu'elle est levée ;
+> 3. **écartée** : raison sourcée (page à fusionner avec redirection 301, `noindex` voulu, page interne, page légale hors grille marketing).
+>
+> Hors périmètre : backlinks, annuaires, avis clients et fiche d'établissement (notoriété). Les critères GEO ne portent donc que sur ce qui se voit dans la page.
+
+## 2. Grille du juge (figée avant le premier lot)
+
+10/10 sur un axe signifie que tous ses critères passent. Un critère est binaire et porte son instrument. La grille ne change qu'avec une décision consignée ici, datée.
+
+| Axe | Critère | Instrument |
+| --- | --- | --- |
+| SEO | Une requête cible par page, sans cannibalisation, présente dans le title (≤ 60), le H1 et les 100 premiers mots | `docs/seo/keywords.json`, `s90-measure.py` sur `dist/client` |
+| SEO | Description ≤ 160, canonical, hreflang FR/EN, sitemap cohérent | `check-head`, `check-seo`, `check-sitemap` |
+| SEO | JSON-LD valide, sans doublon de type | `check-jsonld`, compte de `"@type"` dans le HTML |
+| SEO | 3 sources de liens contextuels entrants au moins, et des liens sortants vers le pilier et le service du silo | `check-entrants-contextuels`, `check-tunnels`, `check-silos` |
+| GEO | Réponse directe en tête (définition ou réponse de 40 à 60 mots) | lecture du HTML servi |
+| GEO | Faits datés et sourcés dans l'encadré Sources, tableau ou liste quand le sujet compare | lecture du HTML servi |
+| GEO | Auteur signé, date de mise à jour, entité Waimia nommée (siège, fondateur) | HTML servi, JSON-LD |
+| GEO | FAQ de questions réelles, réponses autonomes | relevé des questions (GSC, aperçus IA, panel `geo-tracking.csv`) |
+| Design | GF-1 à 1440 px et à 390×844 : hiérarchie, équilibre, aucun débordement horizontal | capture et styles calculés (opacity, transform) |
+| Design | Bas des CTA du hero au-dessus de la ligne de flottaison à 390×844 | mesure `getBoundingClientRect` |
+| Design | Sections du catalogue seulement, rythme des fonds par rôle, illustration de hero propre au contenu | `check-page-rhythm`, `check-hero-illustrations`, `check:section-modules` |
+| Design | Contraste AA, cibles tactiles, navigation au clavier | skill `design:accessibility-review` |
+| Contenu | Directive 04 : voix de Simon, aucune trace de fabrication, typographie française | `check-ai-tells`, `check-no-emdash` |
+| Contenu | Aucun fait, chiffre, client ou prix inventé ; chaque fait a sa source | relecture du juge contre les sources |
+| Contenu | FR et EN complets et équivalents | relecture du juge |
+| Marketing | Un CTA principal accordé à l'étape du funnel (découverte vers lead magnet, considération vers audit gratuit, décision vers tarifs ou contact) | relecture du juge, carte du funnel (section 4) |
+| Marketing | Preuve sur toute page commerciale : cas client réel ou étude de cas du marché sourcée | `src/content/cases/`, pages secteurs |
+| Marketing | Objection principale traitée, prix canoniques, aucun lien Cal payant | `check-pricing`, recherche `cal.com` |
+| Marketing | Le formulaire ou le lead magnet de la page aboutit | e2e sur le build servi, test de livraison (faux Resend) |
+
+## 3. Le juge
+
+- Un `reviewer` Opus en contexte neuf, qui ne reçoit ni le brief ni le raisonnement de l'auteur. Il ne sait pas que la cible est 10.
+- Il juge le build de production servi (`node scripts/serve-dist.mjs --root dist/client`) : HTML, captures, mesures. Jamais le JSON source seul.
+- Il rend une ligne par critère : passe ou échoue, la preuve, la correction attendue. La note d'un axe est le nombre de critères passés ramené sur 10.
+- L'auteur ne se juge pas lui-même. On itère jusqu'à 10/10, sans plafond de passes. Chaque passe repart d'un juge neuf, pour qu'aucun juge ne s'habitue au texte qu'il a déjà lu.
+- Un élément passe en « bloquée » uniquement si deux passes de suite échouent sur le même critère pour une cause extérieure à la page (voir section 1, état 2). Un échec qu'une révision peut corriger n'est jamais une raison de s'arrêter.
+
+## 3 bis. La stratégie, jugée comme une page
+
+Avant les modèles, le même juge note la stratégie elle-même jusqu'à 10/10 : la carte du funnel, l'ordre canonique des sections par type de page, la répartition des requêtes entre les pages (sans cannibalisation), le maillage entre silos et la grille de la section 2. Critères :
+
+- chaque page a une place et une seule dans le funnel ;
+- chaque requête de `keywords.json` a une page cible, et une seule ;
+- chaque type de page a un ordre de sections justifié par le rôle de chaque section ;
+- chaque critère de la grille a un instrument qui peut échouer, prouvé par une falsification ;
+- rien n'y contredit une décision consignée de Simon (`R1-decisions.md`, `docs/state/25-` et `26-reponses-simon-*`).
+
+## 4. Ordre
+
+0. Finir le lot en cours (guides IA image et IA vidéo, menu Modèles IA à 4 colonnes) jusqu'en production.
+1. **Inventaire.** Recompter sur le sitemap servi : au 11/12, `site-pages.generated.ts` liste 377 routes (blog 133, ressources 104, services 55, secteurs 16, cas clients 14, implantations 11, cas d'usage 9, LP 7, etc.). Une ligne par type de page et par page dans le registre. Relire le pack Drive (P01 à P11, annexes A01 à A11, R1, R2) et reprendre les tâches de R2 encore ouvertes au lieu de les recréer.
+2. **Carte du funnel.** Chaque type de page reçoit son étape, son CTA principal et sa page suivante.
+3. **Audit du catalogue face aux besoins** (225 types de section) : pour chaque type de page, l'ordre canonique des sections par rôle (accroche, réponse, preuve, méthode, offre, objections, FAQ, CTA) et les sections qui manquent. Améliorer une section existante passe avant en créer une. Toute nouvelle section ou variante est une tâche dédiée : DS Studio, `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue. Les tokens restent figés.
+4. **Modèles canoniques** (templates-as-data, `src/lib/templates/`) : jugés sur une page témoin par type. Leur passage à 10/10 fait monter toutes les pages du type.
+5. **Pages une à une, par valeur** : d'abord celles qui convertissent (accueil, services, audit, tarifs, LP, contact), puis piliers, secteurs et implantations, puis guides, comparatifs et outils, enfin blog et actualités.
+6. **Ce qui manque au site**, hors notoriété : pages, outils, lead magnets, versions EN, performance, accessibilité, relevés du pack et des audits. Chaque manque devient une ligne du registre.
+
+## 5. Règles
+
+- Pages déjà classées (top 10 GSC, par exemple `/services/integration-claude`, 1re sur P04) : title, H1 et requête conservés sauf preuve ; mesure GSC avant et après.
+- Illustrations : skill `waimia-illustration`, moteur B (SVG) uniquement, jamais l'API Images d'OpenAI.
+- Skills par axe : `marketing:seo-audit`, `optimiser-une-page-seo`, `design:design-critique`, `design:accessibility-review`, `frontend-design`, `design:ux-copy`, `marketing:brand-review`, `prouver-une-page`, `ecrire-un-brief`, `integrer-un-lot`.
+- Une branche et une PR par lot ; 3 workers au plus ; un build à la fois ; deux écrivains, deux worktrees.
+- Aucun fait inventé : une page sans source est « bloquée », jamais remplie.
+- Production lue dans Chrome (`fetch`, `cache: 'no-store'`) après chaque fusion.
+
+## 6. Mesures de sortie
+
+| Mesure | Base | Cible |
+| --- | --- | --- |
+| Types de page à 10/10 | à mesurer à l'étape 1 | tous, hors bloqués et écartés justifiés |
+| Pages indexables à 10/10 | à mesurer à l'étape 1 | toutes, hors bloquées et écartées justifiées |
+| Pages sous 3 sources de liens entrants | référence de `check-entrants-contextuels` | 0 |
+| Débordement horizontal sur tout le build, aux deux tailles | à mesurer | 0 |
+| Nouvelles traces de texte IA | `check-ai-tells` | 0 |
+
+## 7. Question ouverte à Simon
+
+La règle des 3 semaines entre deux changements de title, H1 ou description n'a été levée le 7/12 que pour S90, S60, S79 et D3, D5, D6, R5, S101. Ce goal réécrit toutes les pages : la lever pour tout le goal, sauf les pages du top 10 GSC ?
