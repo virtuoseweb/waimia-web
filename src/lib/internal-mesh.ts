@@ -230,6 +230,8 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/mistral-ai': { label_fr: 'Mistral AI et Le Chat : le guide', label_en: 'Mistral AI and Le Chat: the guide', kind: 'guide', topics: ['claude', 'conformite'] },
   '/blog/gems-gemini-competences-workspace': { label_fr: 'Gems Gemini remplacés par les compétences sur Workspace', label_en: 'Gemini Gems replaced by skills on Workspace', kind: 'article', topics: ['claude', 'conformite'] },
   '/ressources/guides/gemini': { label_fr: 'Gemini de Google : le guide complet', label_en: "Google's Gemini: the complete guide", kind: 'guide', topics: ['claude'] },
+  '/ressources/guides/ia-image-entreprise': { label_fr: 'IA image en entreprise : le guide', label_en: 'Image AI at work: the guide', kind: 'guide', topics: ['claude', 'acquisition', 'conformite'] },
+  '/ressources/guides/ia-video-entreprise': { label_fr: 'IA vidéo en entreprise : le guide', label_en: 'Video AI at work: the guide', kind: 'guide', topics: ['claude', 'acquisition', 'conformite'] },
   '/ressources/guides/claude-pme': { label_fr: 'Guide complet : déployer Claude en PME', label_en: 'Pillar guide: deploying Claude in an SMB', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/choisir-agence-ia-pme': { label_fr: 'Agence IA en France : 10 critères et 8 agences comparées', label_en: 'AI agency in France: 10 criteria and 8 agencies compared', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/cout-integration-claude-pme': { label_fr: "Coût d'une intégration Claude en PME", label_en: 'Cost of a Claude integration for SMBs', kind: 'guide', topics: ['claude', 'conseil'] },

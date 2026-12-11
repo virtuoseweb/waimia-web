@@ -11763,6 +11763,183 @@ export const SITE_PAGES: SitePage[] = [
     ]
   },
   {
+    "route": "/ressources/guides/ia-image-entreprise",
+    "title": "IA image en entreprise : le guide complet pour une PME (2026)",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/ia-image-entreprise.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "IA image en entreprise : le guide pour une PME française",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Six générateurs d'images, et ce que chaque éditeur dit de vos droits et de vos données",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#8",
+        "background": "paper-2"
+      },
+      {
+        "type": "process-steps",
+        "label": "Mettre l'IA image en route dans l'équipe : quatre étapes, dans cet ordre",
+        "background": "paper-3"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "L'IA image pour votre entreprise : le bon choix, ou pas",
+        "background": "paper"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "Les images IA sont ouvertes à l'équipe : écrivez ce qu'on peut en faire, recevez le modèle en PDF",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Les services",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur l'IA image en entreprise",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Vos équipes génèrent peut-être déjà des images : faites le point en 45 minutes.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
+    "route": "/ressources/guides/ia-video-entreprise",
+    "title": "IA vidéo en entreprise : le guide pour une PME (2026)",
+    "group": "ressources",
+    "collection": "guides",
+    "file": "guides/ia-video-entreprise.json",
+    "editable": true,
+    "sections": [
+      {
+        "type": "hero-split-media",
+        "label": "IA vidéo en entreprise : générateurs et avatars pour une PME",
+        "background": "paper"
+      },
+      {
+        "type": "author-byline",
+        "label": "Simon Beros",
+        "background": "paper"
+      },
+      {
+        "type": "direct-answer",
+        "label": "#2",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#3",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-table-block",
+        "label": "Quatre éditeurs, trois familles : ce que leurs pages affichent",
+        "variant": "editorial",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#5",
+        "background": "paper"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#6",
+        "background": "paper-2"
+      },
+      {
+        "type": "editorial-prose",
+        "label": "#7",
+        "background": "paper"
+      },
+      {
+        "type": "process-steps",
+        "label": "Une première vidéo IA utile en quatre étapes",
+        "background": "paper-3"
+      },
+      {
+        "type": "tech-when-dual",
+        "label": "La vidéo IA pour votre entreprise : le bon choix, ou pas",
+        "background": "paper"
+      },
+      {
+        "type": "lead-capture-band",
+        "label": "Visages, voix, mentions : écrivez la règle avant la première vidéo, recevez le modèle en PDF",
+        "background": "ink"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Les services",
+        "background": "paper"
+      },
+      {
+        "type": "related-cards-band",
+        "label": "Pour aller plus loin",
+        "background": "paper-2"
+      },
+      {
+        "type": "faq-accordion",
+        "label": "Questions fréquentes sur la vidéo IA en entreprise",
+        "background": "paper"
+      },
+      {
+        "type": "footer-cta-band",
+        "label": "Une première vidéo IA utile, consentements en règle : faisons le point en 45 minutes.",
+        "background": "ink"
+      }
+    ]
+  },
+  {
     "route": "/ressources/guides/installer-claude-code",
     "title": "Comment installer Claude Code : macOS, Windows et Linux",
     "group": "ressources",
@@ -16150,6 +16327,8 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
