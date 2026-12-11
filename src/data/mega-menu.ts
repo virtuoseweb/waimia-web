@@ -249,6 +249,7 @@ const AGENTS_IA: MegaMenuSection = {
     '/services/agents-ia-open-source',
     '/services/integration-hermes-agent',
     '/services/integration-openclaw',
+    '/formations/agents-ia',
   ],
   lead: {
     fr: 'Des agents branchés à vos outils, qui exécutent sous supervision.',
@@ -264,6 +265,7 @@ const AGENTS_IA: MegaMenuSection = {
         { label: { fr: 'Agent de qualification de leads', en: 'Lead qualification agent' }, href: '/services/agent-qualification-leads' },
         { label: { fr: 'Agent de traitement de documents', en: 'Document processing agent' }, href: '/services/agent-traitement-documents' },
         { label: { fr: 'Agent vocal IA', en: 'AI voice agent' }, href: '/services/agent-vocal-ia' },
+        { label: { fr: 'Formation agents IA', en: 'AI agents training' }, href: '/formations/agents-ia' },
       ],
     },
     {
@@ -307,6 +309,9 @@ const AUTOMATISATION: MegaMenuSection = {
     '/services/cold-email-b2b',
     '/services/crm-scoring-routing',
     '/cas-usages',
+    '/formations/automatisation',
+    '/formations/n8n',
+    '/formations/make',
   ],
   lead: {
     fr: 'Supprimer la ressaisie, faire exécuter les tâches répétitives, brancher l\'IA à vos outils.',
@@ -321,6 +326,9 @@ const AUTOMATISATION: MegaMenuSection = {
         { label: { fr: 'Agence n8n', en: 'n8n agency' }, href: '/services/automatisation-n8n' },
         { label: { fr: 'Agence Make', en: 'Make agency' }, href: '/services/automatisation-make' },
         { label: { fr: 'Implémentation IA en PME', en: 'AI implementation for SMEs' }, href: '/services/implementation-ia-pme' },
+        { label: { fr: 'Formation automatisation', en: 'Automation training' }, href: '/formations/automatisation' },
+        { label: { fr: 'Formation n8n', en: 'n8n training' }, href: '/formations/n8n' },
+        { label: { fr: 'Formation Make', en: 'Make training' }, href: '/formations/make' },
       ],
     },
     {
@@ -370,14 +378,14 @@ const CLAUDE: MegaMenuSection = {
   label: { fr: 'Claude', en: 'Claude' },
   parentHref: '/services/integration-claude',
   matchPrefixes: [
-    '/services/integration-mistral-ai',
-    '/services/integration-chatgpt-openai',
     '/services/consultant-ia-claude',
     '/services/licences-claude-team-enterprise',
+    '/formations/claude',
+    '/formations/claude-code',
   ],
   lead: {
-    fr: 'Claude en premier choix, ChatGPT, Gemini ou Mistral quand ils conviennent mieux, branchés à vos outils métier.',
-    en: 'Claude as the first choice, ChatGPT, Gemini or Mistral when they fit better, connected to your business tools.',
+    fr: 'Claude branché à vos outils métier, de l\'audit au transfert.',
+    en: 'Claude connected to your business tools, from audit to handover.',
   },
   columns: [
     {
@@ -394,21 +402,10 @@ const CLAUDE: MegaMenuSection = {
       ],
     },
     {
-      kicker: { fr: 'MODÈLES À DÉCOUVRIR', en: 'MODELS TO EXPLORE' },
-      title: { fr: 'Les autres modèles', en: 'Other models' },
-      links: [
-        { label: { fr: 'Intégration ChatGPT et OpenAI', en: 'ChatGPT and OpenAI integration' }, href: '/services/integration-chatgpt-openai', description: { fr: 'GPT branché à vos outils, API ou Business', en: 'GPT wired to your tools, API or Business' } },
-        { label: { fr: 'ChatGPT Business : prix et réglages', en: 'ChatGPT Business: pricing and settings' }, href: '/ressources/guides/chatgpt-business', description: { fr: 'Prix par siège, réglages des données', en: 'Per-seat pricing, data settings' } },
-        { label: { fr: 'Gemini en entreprise', en: 'Gemini at work' }, href: '/ressources/guides/gemini', description: { fr: 'Dans Google Workspace : usages et limites', en: 'In Google Workspace: uses and limits' } },
-        { label: { fr: 'Intégration Mistral AI, angle européen', en: 'Mistral AI integration, European angle' }, href: '/services/integration-mistral-ai', description: { fr: 'L\'alternative française, en API ou en local', en: 'The French alternative, by API or on-premises' } },
-        { label: { fr: 'Mistral AI et Le Chat', en: 'Mistral AI and Le Chat' }, href: '/ressources/guides/mistral-ai', description: { fr: 'Le Chat, prix et données', en: 'Le Chat, pricing and data' } },
-      ],
-    },
-    {
-      kicker: { fr: 'COMPARER', en: 'COMPARE' },
+      kicker: { fr: 'CLAUDE', en: 'CLAUDE' },
       title: { fr: 'Pour choisir', en: 'To choose' },
       links: [
-        { label: { fr: 'Quelle IA pour une PME ?', en: 'Which AI for an SME?' }, href: '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme', description: { fr: 'ChatGPT, Claude, Gemini, Perplexity côte à côte', en: 'ChatGPT, Claude, Gemini, Perplexity side by side' } },
+        { label: { fr: 'Claude IA : le guide complet', en: 'Claude AI: the complete guide' }, href: '/ressources/guides/claude-ia', description: { fr: 'Modèles, offres, usages en entreprise', en: 'Models, plans, business uses' } },
         { label: { fr: 'Claude ou ChatGPT', en: 'Claude or ChatGPT' }, href: '/ressources/comparatifs/claude-vs-chatgpt-pme', description: { fr: 'Forces, prix et usages en PME', en: 'Strengths, pricing and SME uses' } },
         { label: { fr: 'Mistral ou Claude', en: 'Mistral or Claude' }, href: '/ressources/comparatifs/mistral-vs-claude-pme', description: { fr: 'Souveraineté, qualité, prix', en: 'Sovereignty, quality, pricing' } },
       ],
@@ -494,75 +491,110 @@ const SUR_MESURE: MegaMenuSection = {
   },
 };
 
-const FORMATIONS: MegaMenuSection = {
-  parent: 'formations',
-  label: { fr: 'Formations', en: 'Training' },
-  parentHref: '/formations',
+// ─── MODÈLES IA · remplace Formations (décision du 11 décembre 2026) : les formations sont
+// rangées sous leur sujet (Claude, Automatisation, Agents IA) et restent au pied de page.
+// Colonnes par type de modèle. Image et vidéo viendront avec leurs pages piliers.
+const MODELES_IA: MegaMenuSection = {
+  parent: 'modeles-ia',
+  label: { fr: 'Modèles IA', en: 'AI models' },
+  matchPrefixes: [
+    '/services/integration-chatgpt-openai',
+    '/services/integration-mistral-ai',
+  ],
   lead: {
-    fr: 'IA et automatisation, pour que vos équipes reprennent la main.',
-    en: 'AI and automation, so your teams take over.',
+    fr: 'Claude, ChatGPT, Gemini ou Mistral : le modèle qui convient à la tâche, branché à vos outils.',
+    en: 'Claude, ChatGPT, Gemini or Mistral: the model that fits the task, connected to your tools.',
   },
   columns: [
     {
-      kicker: { fr: 'IA ET AGENTS', en: 'AI AND AGENTS' },
-      title: { fr: 'IA et agents', en: 'AI and agents' },
+      kicker: { fr: 'LLM', en: 'LLM' },
+      title: { fr: 'Modèles de langage', en: 'Language models' },
       links: [
-        { label: { fr: 'Formation Claude', en: 'Claude training' }, href: '/formations/claude' },
-        { label: { fr: 'Formation Claude Code', en: 'Claude Code training' }, href: '/formations/claude-code' },
-        { label: { fr: 'Formation ChatGPT', en: 'ChatGPT training' }, href: '/formations/chatgpt' },
+        { label: { fr: 'Claude IA : le guide complet', en: 'Claude AI: the complete guide' }, href: '/ressources/guides/claude-ia', description: { fr: 'Anthropic : modèles, offres, usages', en: 'Anthropic: models, plans, uses' } },
+        { label: { fr: 'ChatGPT : le guide complet', en: 'ChatGPT: the complete guide' }, href: '/ressources/guides/chatgpt', description: { fr: 'OpenAI : offres, réglages, limites', en: 'OpenAI: plans, settings, limits' } },
+        { label: { fr: 'Intégration ChatGPT et OpenAI', en: 'ChatGPT and OpenAI integration' }, href: '/services/integration-chatgpt-openai', description: { fr: 'GPT branché à vos outils, API ou Business', en: 'GPT wired to your tools, API or Business' } },
+        { label: { fr: 'Gemini en entreprise', en: 'Gemini at work' }, href: '/ressources/guides/gemini', description: { fr: 'Dans Google Workspace : usages et limites', en: 'In Google Workspace: uses and limits' } },
+        { label: { fr: 'Mistral AI et Le Chat', en: 'Mistral AI and Le Chat' }, href: '/ressources/guides/mistral-ai', description: { fr: 'Le Chat, prix et données', en: 'Le Chat, pricing and data' } },
+        { label: { fr: 'Intégration Mistral AI, angle européen', en: 'Mistral AI integration, European angle' }, href: '/services/integration-mistral-ai', description: { fr: 'L\'alternative française, en API ou en local', en: 'The French alternative, by API or on-premises' } },
       ],
     },
     {
-      kicker: { fr: 'AUTOMATISATION', en: 'AUTOMATION' },
-      title: { fr: 'Automatisation', en: 'Automation' },
+      kicker: { fr: 'IA AUDIO', en: 'AUDIO AI' },
+      title: { fr: 'Voix et audio', en: 'Voice and audio' },
       links: [
-        { label: { fr: 'Formation automatisation', en: 'Automation training' }, href: '/formations/automatisation' },
-        { label: { fr: 'Formation n8n', en: 'n8n training' }, href: '/formations/n8n' },
-        { label: { fr: 'Formation Make', en: 'Make training' }, href: '/formations/make' },
+        { label: { fr: 'Agent vocal IA', en: 'AI voice agent' }, href: '/services/agent-vocal-ia', description: { fr: 'Répondre au téléphone, qualifier, transférer', en: 'Answer calls, qualify, hand over' } },
+        { label: { fr: 'Transcrire les réunions avec l\'IA', en: 'Transcribing meetings with AI' }, href: '/blog/transcription-reunions-ia-salaries', description: { fr: 'Ce que l\'employeur doit faire avant', en: 'What the employer must do first' } },
+        { label: { fr: 'Claude Meetings en PME', en: 'Claude Meetings in an SME' }, href: '/blog/claude-meetings-pme', description: { fr: 'Réglages et information à prévoir', en: 'Settings and notice to plan' } },
+      ],
+    },
+    {
+      kicker: { fr: 'COMPARER', en: 'COMPARE' },
+      title: { fr: 'Pour choisir', en: 'To choose' },
+      links: [
+        { label: { fr: 'Quelle IA pour une PME ?', en: 'Which AI for an SME?' }, href: '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme', description: { fr: 'ChatGPT, Claude, Gemini, Perplexity côte à côte', en: 'ChatGPT, Claude, Gemini, Perplexity side by side' } },
+        { label: { fr: 'Offres équipe : Claude, ChatGPT, Mistral', en: 'Team plans: Claude, ChatGPT, Mistral' }, href: '/blog/claude-chatgpt-mistral-offres-equipe', description: { fr: 'Prix par siège et données', en: 'Per-seat pricing and data' } },
+        { label: { fr: 'Prix des LLM : API comparées', en: 'LLM pricing: APIs compared' }, href: '/ressources/outils/prix-llm-pme', description: { fr: 'Claude, GPT, Gemini, Mistral', en: 'Claude, GPT, Gemini, Mistral' } },
+        { label: { fr: 'LLM et RAG pour un dirigeant', en: 'LLM and RAG for a business owner' }, href: '/ressources/guides/llm-rag-dirigeant', description: { fr: 'Les définitions utiles', en: 'The useful definitions' } },
       ],
     },
   ],
   featured: {
-    kicker: { fr: 'STUDIO SOLO', en: 'SOLO STUDIO' },
-    label: { fr: 'Bordeaux · à distance', en: 'Bordeaux · remote' },
+    kicker: { fr: 'PREMIÈRE ÉTAPE', en: 'FIRST STEP' },
+    label: { fr: 'Audit IA gratuit', en: 'Free AI audit' },
     body: {
-      fr: 'Un seul interlocuteur, celui qui fait le travail. Missions à Bordeaux, Montpellier, Lyon, Paris et à distance.',
-      en: 'A single contact, the one who does the work. Engagements in Bordeaux, Montpellier, Lyon, Paris and remotely.',
+      fr: AUDIT_PROMISE.general.short.fr,
+      en: AUDIT_PROMISE.general.short.en,
     },
-    cta: { fr: 'Découvrir le studio →', en: 'Discover the studio →' },
-    href: '/agence',
+    cta: { fr: 'En savoir plus sur l\'audit →', en: 'More about the audit →' },
+    href: '/audit-ia-pme',
     image: '/images/besoins/besoin-operer.webp',
   },
 };
 
-// ─── CAS CLIENTS · ex « Réalisations » (libellé seul : les URL /cas-clients ne changent pas).
-// Mêmes deux rubriques que le hub : missions clients et projets du studio. Les /secteurs/*
-// (noindex) sortent du menu.
-const CAS: MegaMenuSection = {
-  parent: 'cas',
-  label: { fr: 'Cas clients', en: 'Client cases' },
-  parentHref: '/cas-clients',
-  matchPrefixes: ['/cas-clients', '/secteurs'],
+// ─── RESSOURCES · remplace Cas clients (décision du 11 décembre 2026) : lire, mesurer, puis
+// les preuves (cas clients, tarifs) et, en bande, les études de cas du marché des pages secteurs.
+const RESSOURCES: MegaMenuSection = {
+  parent: 'ressources',
+  label: { fr: 'Ressources', en: 'Resources' },
+  parentHref: '/ressources',
+  matchPrefixes: ['/blog', '/actualites', '/cas-clients', '/secteurs', '/tarifs'],
   lead: {
-    fr: 'Des missions clients et des projets internes, documentés. Les chiffres cités viennent des fiches, jamais d\'une moyenne.',
-    en: 'Client engagements and internal projects, documented. The figures quoted come from the case pages, never from an average.',
+    fr: 'Guides, comparatifs et outils pour décider où l\'IA et l\'automatisation valent le coup dans une PME.',
+    en: 'Guides, comparisons and tools to decide where AI and automation are worth it in an SME.',
   },
   columns: [
     {
-      kicker: { fr: 'MISSIONS CLIENTS', en: 'CLIENT ENGAGEMENTS' },
-      title: { fr: 'Missions clients', en: 'Client engagements' },
+      kicker: { fr: 'LIRE', en: 'READ' },
+      title: { fr: 'Explorer', en: 'Explore' },
       links: [
-        { label: { fr: 'Amploi', en: 'Amploi' }, href: '/cas-clients/amploi', description: { fr: 'RH · demandes routées automatiquement dans HubSpot.', en: 'HR · requests routed automatically into HubSpot.' } },
-        { label: { fr: 'Inbound Value', en: 'Inbound Value' }, href: '/cas-clients/inbound-value', description: { fr: 'Agence · serveur MCP de hub de preuve sociale.', en: 'Agency · MCP server for a social proof hub.' } },
-        { label: { fr: 'Les Carnets de Montpellier', en: 'Les Carnets de Montpellier' }, href: '/cas-clients/les-carnets-de-montpellier', description: { fr: 'Média local · abonnements, puis agent IA.', en: 'Local media · subscriptions, then an AI agent.' } },
+        { label: { fr: 'Blog', en: 'Blog' }, href: '/blog', description: { fr: 'Notes de terrain sur l\'IA en PME', en: 'Field notes on AI in SMEs' } },
+        { label: { fr: 'Actualités', en: 'News' }, href: '/actualites', description: { fr: 'Nouveaux modèles et offres, ce qui change', en: 'New models and plans, what changes' } },
+        { label: { fr: 'Guides', en: 'Guides' }, href: '/ressources/guides', description: { fr: 'Déployer, choisir, cadrer', en: 'Deploy, choose, frame' } },
+        { label: { fr: 'Comparatifs', en: 'Comparisons' }, href: '/ressources/comparatifs', description: { fr: 'Outils et modèles côte à côte', en: 'Tools and models side by side' } },
+        { label: { fr: 'Templates n8n', en: 'n8n templates' }, href: '/ressources/templates-n8n', description: { fr: 'Workflows prêts à importer', en: 'Ready-to-import workflows' } },
       ],
     },
     {
-      kicker: { fr: 'PROJETS DU STUDIO', en: 'STUDIO PROJECTS' },
-      title: { fr: 'Projets du studio', en: 'Studio projects' },
+      kicker: { fr: 'MESURER', en: 'MEASURE' },
+      title: { fr: 'Outils et diagnostics', en: 'Tools and diagnostics' },
       links: [
-        { label: { fr: 'Waimia OS', en: 'Waimia OS' }, href: '/cas-clients/waimia-os', description: { fr: 'OS à agents IA multi-entreprises, en construction.', en: 'Multi-company agentic OS, under construction.' } },
-        { label: { fr: 'Prototypes internes', en: 'Internal prototypes' }, href: '/cas-clients/prototypes-internes', description: { fr: 'LegiCheck, agent d\'entretien, quiz.', en: 'LegiCheck, interview agent, quiz.' } },
+        { label: { fr: 'Calculateur ROI IA', en: 'AI ROI calculator' }, href: '/ressources/outils/calculateur-roi-ia', description: { fr: 'Temps récupérable et budget maximal', en: 'Recoverable time and maximum budget' } },
+        { label: { fr: 'Diagnostic maturité IA', en: 'AI maturity diagnostic' }, href: '/ressources/diagnostics/maturite-ia', description: { fr: 'Où en est votre entreprise', en: 'Where your company stands' } },
+        { label: { fr: 'Prix des LLM : API comparées', en: 'LLM pricing: APIs compared' }, href: '/ressources/outils/prix-llm-pme', description: { fr: 'Claude, GPT, Gemini, Mistral', en: 'Claude, GPT, Gemini, Mistral' } },
+        { label: { fr: 'Modèle de charte IA', en: 'AI charter template' }, href: '/ressources/outils/charte-ia-entreprise', description: { fr: 'PDF et Word, à adapter', en: 'PDF and Word, to adapt' } },
+        { label: { fr: 'Grille des tâches à automatiser', en: 'Task automation grid' }, href: '/ressources/outils/grille-taches-a-automatiser', description: { fr: 'Modèle à remplir', en: 'Template to fill in' } },
+        { label: { fr: 'Tous les outils', en: 'All tools' }, href: '/ressources/outils', description: { fr: 'Guides PDF, checklists, kits', en: 'PDF guides, checklists, kits' } },
+      ],
+    },
+    {
+      kicker: { fr: 'PREUVES', en: 'PROOF' },
+      title: { fr: 'Cas clients et tarifs', en: 'Client cases and pricing' },
+      links: [
+        { label: { fr: 'Tous les cas clients', en: 'All client cases' }, href: '/cas-clients', description: { fr: 'Missions clients et projets du studio', en: 'Client engagements and studio projects' } },
+        { label: { fr: 'Amploi', en: 'Amploi' }, href: '/cas-clients/amploi', description: { fr: 'RH · demandes routées automatiquement dans HubSpot.', en: 'HR · requests routed automatically into HubSpot.' } },
+        { label: { fr: 'Inbound Value', en: 'Inbound Value' }, href: '/cas-clients/inbound-value', description: { fr: 'Agence · serveur MCP de hub de preuve sociale.', en: 'Agency · MCP server for a social proof hub.' } },
+        { label: { fr: 'Les Carnets de Montpellier', en: 'Les Carnets de Montpellier' }, href: '/cas-clients/les-carnets-de-montpellier', description: { fr: 'Média local · abonnements, puis agent IA.', en: 'Local media · subscriptions, then an AI agent.' } },
+        { label: { fr: 'Tarifs', en: 'Pricing' }, href: '/tarifs', description: { fr: 'Audit gratuit, cadrage, puis au temps passé', en: 'Free audit, scoping, then time spent' } },
       ],
     },
   ],
@@ -577,18 +609,40 @@ const CAS: MegaMenuSection = {
     href: '/cas-clients/amploi',
     image: '/images/cas/cas-northbound.webp',
   },
+  // Pages secteurs : sans preuve client, chacune présente des « Études de cas du marché »
+  // sourcées (réponses de Simon du 7 décembre 2026, Q1 et Q31).
+  problemBand: {
+    label: { fr: 'Études de cas du marché', en: 'Market case studies' },
+    links: [
+      { label: { fr: 'Bâtiment', en: 'Construction' }, href: '/secteurs/batiment' },
+      { label: { fr: 'Comptabilité', en: 'Accounting' }, href: '/secteurs/comptabilite' },
+      { label: { fr: 'Conseil', en: 'Consulting' }, href: '/secteurs/conseil' },
+      { label: { fr: 'E-commerce', en: 'E-commerce' }, href: '/secteurs/e-commerce' },
+      { label: { fr: 'ESN', en: 'IT services' }, href: '/secteurs/esn' },
+      { label: { fr: 'Formation', en: 'Training' }, href: '/secteurs/formation' },
+      { label: { fr: 'Immobilier', en: 'Real estate' }, href: '/secteurs/immobilier' },
+      { label: { fr: 'Industrie', en: 'Industry' }, href: '/secteurs/industrie-logistique' },
+      { label: { fr: 'Avocats et notaires', en: 'Lawyers and notaries' }, href: '/secteurs/juridique' },
+      { label: { fr: 'Professions libérales', en: 'Independent professions' }, href: '/secteurs/liberal-independant' },
+      { label: { fr: 'Recrutement', en: 'Recruitment' }, href: '/secteurs/rh-recrutement' },
+      { label: { fr: 'Services B2B', en: 'B2B services' }, href: '/secteurs/services-b2b' },
+      { label: { fr: 'Éditeurs de logiciel', en: 'Software publishers' }, href: '/secteurs/startup-logiciel' },
+      { label: { fr: 'Thérapeutes', en: 'Therapists' }, href: '/secteurs/therapeutes' },
+    ],
+  },
 };
 
 // Premier niveau (décision du 7 décembre 2026) :
-// Agents IA · Automatisation · Claude · Sur mesure · Formations · Cas clients, puis le bouton
+// Agents IA · Automatisation · Claude · Sur mesure · Modèles IA · Ressources (le 11 décembre
+// 2026, Formations devient Modèles IA et Cas clients entre dans Ressources), puis le bouton
 // d'audit rendu par Header.astro.
 export const MEGA_MENU: MegaMenuSection[] = [
   AGENTS_IA,
   AUTOMATISATION,
   CLAUDE,
   SUR_MESURE,
-  FORMATIONS,
-  CAS,
+  MODELES_IA,
+  RESSOURCES,
 ];
 
 
