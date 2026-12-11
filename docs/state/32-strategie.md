@@ -1459,7 +1459,7 @@ Ordre actuel de `src/pages/index.astro:72-99` conservé, un emplacement ajouté 
 | 4 | Offre | `offer-rail` | Les offres, dont la carte « Intégration Claude » déjà en place. |
 | 5 | Méthode | `sticky-scroll-storytelling` | Comment on travaille, après l'offre et avant les objections. |
 | 6 | À la une | `related-links` | Le bloc « À la une » existant (« dix liens internes », `src/data/a-la-une.ts:5`) : 10 liens en 4 groupes (services et formations, cas clients, cas d'usage par métier, ressources), vers les pages commerciales et les ressources phares. |
-| 7 | Autorité | `eeat-panel` | Tableau de bord média : qui parle de Waimia et où. |
+| 7 | Autorité | `eeat-panel` | Qui intervient : le fondateur, ses repères, ses engagements et ses labels. |
 | 8 | Objections | `faq-accordion` | Questions d'achat, l'objection principale en premier (critère 19). |
 | 9 | Clôture | `footer-cta-band` | `AUDIT`, même CTA que le hero ; section du catalogue à la place de l'organism BookSession, qui ne porte que des liens (`src/components/ui/organisms/BookSession.astro:18`, critère 12, section 5). La photo de D31 qu'il porte (`src/components/ui/organisms/BookSession.astro:47`) passe par un champ `founder` de `footer-cta-band`, à ajouter avec la tâche DS2 de `33-refonte-visuelle.md` ; tant qu'il manque, BookSession reste en place. |
 
@@ -1674,7 +1674,7 @@ Exception : un comparatif en exception de la section 1.2 (étape considération)
 
 ### 3.12 Billet de blog et actualité
 
-Modèle `essay` (`src/lib/templates/essay.ts:160` et suivantes). Deux changements au lot L3 : un emplacement de réponse directe, et la clôture qui suit l'étape (lead magnet du silo en découverte, audit pour les billets en exception de la section 1.2).
+Modèle `essay` (`src/lib/templates/essay.ts:160` et suivantes). Deux changements au lot L3 : un emplacement de réponse directe, et la clôture qui suit l'étape (lead magnet du silo en découverte, appel de 15 minutes (`APPEL15`) pour les billets en exception de la section 1.2).
 
 Exception : un billet en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `APPEL15` au rang 7, à la place du `cta-band` ; le lead magnet du silo reste dans le corps, en second. Pages concernées : `/blog/combien-coute-logiciel-metier-sur-mesure`, `/blog/dust-vs-agent-sur-mesure`, `/blog/limova-avis-alternative`, `/blog/applications-internes-build-vs-buy-pme`, `/blog/remplacer-excel-par-une-application`.
 
@@ -1909,7 +1909,7 @@ Un critère est prouvé quand une mutation connue fait rougir son instrument. Si
 | 1 | SEO | Requête cible unique, dans un title de 60 caractères au plus (« Une requête cible par page », `29-goal-excellence-pages.md:24`), le H1 et les 100 premiers mots | sur le site : `scripts/check-requete-page.mjs`, à écrire au lot L0 ; sur ce fichier : relecture de 1.3, 2.2 et 2.6 contre `keywords.json`, le registre et GSC | requête doublée, cible redirigée, collision ; requête retirée du H1 ; title de 61 caractères | `check-requete-page.mjs` : non jouée (n'existe pas encore) ; relecture, non prouvé (étalonnage L0). Écart déclaré : `s90-measure.py` lit la colonne `final` de S45 (`tasks/goal-seo-scratch-0712/s90-measure.py`, hors suivi git, dans le dossier principal du dépôt), pas la table 2.2 ; sur 302 lignes de S45 avec une requête finale, 135 diffèrent de la requête principale de 1.3, dont 2 interdites par A-D15 (« agence no code marseille », « agence airtable bordeaux ») : mesure dans le bloc ci-dessous. Son verdict ne vaut donc pas pour le critère 1 tant que L0 n'a pas livré l'instrument qui lit 2.2 |
 | 2 | SEO | Description ≤ 160, canonical, sitemap | `check-head`, `check-seo`, `check-sitemap` | description de 161 caractères | jouée sur une copie du `dist/client` du build de `main` e806be08 (worktree `audit-visuel` ; ce n'est pas un build de la branche), clonée par `cp -c -R` dans un dossier temporaire avec les scripts et leurs imports ; l'original n'est pas touché (empreinte du fichier muté identique avant et après) ; recette, commandes et sorties dans le bloc des instruments ci-dessous : `node scripts/check-head.mjs` rend le code 0 sur 339 pages, puis le code 1 quand la description de `/ressources/guides/ia-image-entreprise` passe à 161 caractères (« 161 caractères (max 160) »), puis 0 une fois la page restaurée |
 | 3 | SEO | JSON-LD valide, sans doublon | `check-jsonld`, compte de `"@type"` | second FAQPage | jouée sur une copie du `dist/client` du build de `main` e806be08 (worktree `audit-visuel` ; ce n'est pas un build de la branche), clonée par `cp -c -R` dans un dossier temporaire avec les scripts et leurs imports ; l'original n'est pas touché (empreinte du fichier muté identique avant et après) ; recette, commandes et sorties dans le bloc des instruments ci-dessous : `node scripts/check-jsonld.mjs` rend le code 0 sur 339 pages, puis le code 1 quand le bloc FAQPage de `/ressources/guides/ia-image-entreprise` est doublé (« 2 blocs FAQPage sur la page (1 attendu) »), puis 0 une fois la page restaurée |
-| 4 | SEO | « Chaque recommandation Ahrefs et Semrush qui vise la page (pack Drive, `docs/seo/semrush/`) est appliquée, ou écartée avec sa raison sourcée » (`29-goal-excellence-pages.md:27`) | contrôle R (annexe B), registre 31- : chaque recommandation « à faire » (15) a sa ligne en 6.3 au libellé exact, au statut « écartée » ou à des lots qui existent en 6.2, et une ligne « écartée » porte une raison avec une source (Qn présente dans 25-, Dn de R1, `fichier:ligne` ou `NN-:ligne`) ; la justesse de la raison se juge à la main (table des promesses) | recommandation retirée du rattachement ; libellé changé ; raison vidée sur une ligne écartée ; question inexistante en raison ; ligne « bloquée » ; lot inexistant | jouées (F16, F88, F102, F103, F104, F105) ; témoins verts (T5, T6) |
+| 4 | SEO | « Chaque recommandation Ahrefs et Semrush qui vise la page (pack Drive, `docs/seo/semrush/`) est appliquée, ou écartée avec sa raison sourcée » (`29-goal-excellence-pages.md:27`) | contrôle R (annexe B), registre 31- : chaque recommandation « à faire » (15) a sa ligne en 6.3 au libellé exact, chaque recommandation « à vérifier » (20) a la sienne en 6.4 avec un statut final sourcé, au statut « écartée » ou à des lots qui existent en 6.2, et une ligne « écartée » porte une raison avec une source (Qn présente dans 25-, Dn de R1, `fichier:ligne` ou `NN-:ligne`) ; la justesse de la raison se juge à la main (table des promesses) | recommandation retirée du rattachement ; libellé changé ; raison vidée sur une ligne écartée ; question inexistante en raison ; ligne « bloquée » ; lot inexistant ; recommandation « à vérifier » sans ligne, laissée « à vérifier », écartée sans source ou à un lot inexistant en 6.4 | jouées (F16, F88, F102, F103, F104, F105, F116 à F119) ; témoins verts (T5, T6, T7) |
 | 5 | SEO | 3 sources entrantes, sortants vers pilier et service | `check-entrants-contextuels`, `check-tunnels`, `check-silos` ; table 4.3 | page à 2 sources | jouée sur `juger` (sortie ci-dessous) ; `check-silos` lancé ; `check-tunnels` non jouée |
 | 6 | GEO | Réponse directe de 40 à 60 mots | `check-page-rhythm` (`directAnswerWords`) pour les pages de la recette ; relecture ailleurs (piège de l'étalonnage) | réponse ramenée à 5 mots ; réponse directe absente | jouées sur `assessPage` (sortie ci-dessous : « réponse directe de 5 mots » et « bloc « reponse-directe » absent ») |
 | 7 | GEO | Faits datés et sourcés, tableau quand on compare | relecture ; variante « sources » à créer (section 3.16, lot L9c) | fait daté sans source | relecture, non prouvé (étalonnage L0) ; instrument outillé après L9c |
@@ -1927,10 +1927,10 @@ Un critère est prouvé quand une mutation connue fait rougir son instrument. Si
 | 19 | Marketing | Objection, prix canoniques, aucun Cal payant | objection : bloc `faq-accordion` présent (`assessPage` sur les pages de la recette) et objection principale en premier (relecture, piège de l'étalonnage) ; prix : `check-pricing` ; Cal : recherche `cal.com` sur le build | objection absente (FAQ retirée) ; prix modifié ; lien payant | objection : jouée sur `assessPage` (« bloc « faq » absent ») ; `check-pricing` lancé, mutation non jouée ; Cal : non jouée |
 | 20 | Marketing | Le formulaire ou le lead magnet aboutit | e2e sur le build servi, faux Resend | route d'API cassée | non jouée |
 | 21 | Design | « La page atteint la cible de la fiche de son type » dans `33-refonte-visuelle.md` (`29-goal-excellence-pages.md:37`) | captures du build servi à 1440 et 390×844, fiche du type dans 33-, `verifie.mjs` de 33- ; juge de style | photo absente sous le CTA d'une page dont la fiche la demande | jouée par 33-, pas par ce document : « photo de Simon à 8821 px du CTA », exit 1 sur l'accueil (`33-refonte-visuelle.md:1282`) ; le reste de la fiche : relecture sur captures |
-| 22 | SEO | « Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page » (`29-goal-excellence-pages.md:45`) | contrôle K (annexe B) : liste de 2.7 recalculée sur la base W50 ; sur le site, après chaque fusion : script (7) de L0 sur l'export de la semaine | page cannibalisée retirée de 2.7 ; page non cannibalisée ajoutée ; autre page ajoutée à une ligne ; compte de l'en-tête | K jouée (F92, F106, F107, F108) ; témoins verts (T1, T2) ; script : non jouée (n'existe pas encore) |
-| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : tranches, médianes et liste nominative de 2.8 recalculées sur la base W50 (règle de repli tant que la médiane vaut 0) ; sur le site, après chaque fusion : script (7) de L0 ; registre | page désignée retirée de 2.8 ; page non désignée ajoutée ; impressions modifiées ; compte d'une tranche modifié ; lot hors P1 à P5 | Z jouée (F93, F96, F97, F109, F110) ; témoins verts (T3, T4) ; script : non jouée (n'existe pas encore) |
+| 22 | SEO | « Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page » (`29-goal-excellence-pages.md:45`) | contrôle K (annexe B) : liste de 2.7 recalculée sur la base W50 ; sur le site, après chaque fusion : script (7) de L0 sur l'export de la semaine | page cannibalisée retirée de 2.7 ; page non cannibalisée ajoutée ; autre page ajoutée à une ligne ; compte de l'en-tête ; ligne doublée et contradictoire ; en-tête à deux comptes | K jouée (F92, F106, F107, F108, F111, F112, F113) ; témoins verts (T1, T2) ; script : non jouée (n'existe pas encore) |
+| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : tranches, médianes et liste nominative de 2.8 recalculées sur la base W50 (règle de repli tant que la médiane vaut 0) ; sur le site, après chaque fusion : script (7) de L0 ; registre | page désignée retirée de 2.8 ; page non désignée ajoutée ; impressions modifiées ; compte d'une tranche modifié ; lot hors P1 à P5 ; ligne doublée ; seconde phrase de tranche | Z jouée (F93, F96, F97, F109, F110, F114, F115) ; témoins verts (T3, T4) ; script : non jouée (n'existe pas encore) |
 
-Sorties des instruments du dépôt (lecture seule, 11/12/2026), commandes imprimées en entier. Ces sorties sont figées : la commande `has()` lit `s90-measure.py`, hors suivi git, dans le dossier principal du dépôt ; elle ne se rejoue pas sur un clone, et l'annexe B n'en dépend pas.
+Sorties des instruments du dépôt (lecture seule, 11/12/2026), commandes imprimées en entier. Ces sorties sont figées : la commande `has()` lit `s90-measure.py`, hors suivi git, dans le dossier principal du dépôt ; elle ne se rejoue pas sur un clone, et l'annexe B n'en dépend pas. Une seule retouche : dans la sortie de `check-no-emdash`, le tiret cadratin réel qui suit « PASS » est noté « [U+2014] », pour que ce fichier n'en contienne aucun.
 
 <!-- instruments:debut -->
 ```text
@@ -1941,7 +1941,7 @@ $ node scripts/check-pricing.mjs
 ✓ check-pricing : taux horaire 99 € HT, 2 formats de formation (10 h / 2000 €, 20 h / 4000 €) et prix d'entrée commercial 790 € HT à source unique (src/ , dist/ absent).
 (code de sortie 0)
 $ node scripts/check-no-emdash.mjs
-✅ PASS : 0 em-dash (U+2014) dans le contenu user-facing
+✅ PASS [U+2014] 0 em-dash (U+2014) dans le contenu user-facing
 (code de sortie 0)
 $ node scripts/check-ai-tells.mjs
 check-ai-tells : OK, 3 occurrences connues (référence 3).
@@ -2126,8 +2126,35 @@ Première colonne : libellé exact de `31-recos-ahrefs-semrush.md` (contrôle R)
 | K.2.3 « consultant seo geo paris » (1 900, KD 24) | L1, P1 | `/services/referencement-ia` | H2 consultant GEO |
 | K.9 S64 suivi de positions Semrush vivant | écartée | Semrush, GSC | Semrush non fourni (Q38) : GSC reste la source unique des positions |
 | K.10 exports Ahrefs manquants (Clusters, Traffic share, Search suggestions, Related terms, Overview) | écartée | Ahrefs | Ahrefs non fourni (Q38) : volumes « n.m. » gardés, priorité par les impressions GSC |
-| P05 M9 | écartée | Ahrefs | Ahrefs non fourni (Q38) : volume gardé à « n.m. » |
+| P05 M9 | écartée | Ahrefs | Ahrefs non fourni (Q38) : les attributions chatbot et ChatGPT de 2.2 et 2.3 reposent sur GSC seul |
 | P05 J6 | #339, puis P3 | `/ressources/comparatifs/*` | avis d'outils rédigés depuis la doc officielle, relus par Simon en PR (Q35, `25-reponses-simon-2026-12-07.md:41`) : PR #339 |
+### 6.4 Statut final des 20 recommandations « à vérifier »
+
+Recommandations « à vérifier » (`31-recos-ahrefs-semrush.md:20`) : vingt dans 31-. Chacune reçoit ici son statut final, déjà faite, à faire ou écartée (critère 4 de la grille) : faite avec sa preuve, à faire avec son lot, ou écartée avec sa source. Première colonne : libellé exact de 31- (contrôle R). Aucune n'est faite : chacune garde un écart mesuré par 31-.
+
+| Recommandation (31-) | Statut | Lot | Action, preuve ou raison |
+| --- | --- | --- | --- |
+| P05 « formation ia dirigeant » | à faire | P1 | « formation ia dirigeant » devient la requête principale de `/formations/ia-entreprise` (2.4), title et H1 au lot |
+| A01 « meilleure agence ia » | à faire | P3 | « meilleure agence ia » à écrire sur `/ressources/guides/choisir-agence-ia-pme` (2.2) |
+| A01 « automatisation des processus rh » | à faire | P2 | « automatisation des processus rh » en H2 de `/cas-usages/rh` (2.2) |
+| A01 / P05 « agent ia comptable » | à faire | P2 | « agent ia comptable » reciblée vers `/secteurs/comptabilite` (2.2), mots écrits au lot |
+| I.1 « agence n8n » | à faire | P1 | forme exacte « agence n8n » au title ou au H1 de `/services/automatisation-n8n` ; page protégée : exception de la section 0 (requêtes du top 10 gardées, mesure avant, retour arrière à J+28) |
+| I.2 « agence intelligence artificielle » (1 000, KD 52) | à faire | P1 | « agence intelligence artificielle » à écrire sur l'accueil (2.2) ; page protégée : exception de la section 0 |
+| I.2 « agence chatbot » (260, KD 8) | à faire | P1 | « agence chatbot » au title ou au H1 de `/services/agent-support-client` (2.2) |
+| I.5 / S30 faire indexer claude-gratuit | à faire | L12 | `/ressources/guides/claude-gratuit` est détectée non indexée au registre : règle de la routine, enrichir et mailler, sans resoumission (L12) |
+| K.2.2 grappe Make, Zapier, no-code | à faire | P1 | « agence automatisation make » en forme exacte sur `/services/automatisation-make` (2.2) |
+| K.2.3 « formation ia entreprise » (1 000) | à faire | P1 | « formation ia entreprise » sur le hub `/formations` (2.2) ; page protégée : exception de la section 0 |
+| K.2.3 Content Gap Ahrefs (claude prix 1 800, prix claude 1 100, claude tarif 900, claude team 500, claude max 600) | à faire | P3 | « claude prix », « prix claude » et « claude tarif » sur le hub des prix (2.2), en H2 et FAQ (6.3) |
+| K.3.1 n8n : « cloud privé », « Make ou Zapier », « données sensibles » (OPSC) | à faire | P1 | « cloud privé », « Make ou Zapier » et « données sensibles » dans le champ lexical de `/services/automatisation-n8n`, livrable de la recette de page (6.1) |
+| K.3.1 FAQ par grappe (ia entreprise, chatbot, chatgpt entreprise) | à faire | P3 | questions de longue traîne en H2 ou en FAQ des guides piliers : questions GEO et FAQ de la recette de page (6.1) |
+| K.3.2 « formation n8n » (800, KD 2) et « formation agent ia » (400, KD 2) | à faire | P1 | « formation n8n » sur `/formations/n8n` ; « formation agent ia » reciblée vers `/formations/agents-ia` (2.2) |
+| K.3.2 « meilleure agence ia » (400, KD 0) | à faire | P3 | même action que la ligne A01 « meilleure agence ia » |
+| K.10 Semrush SEO Writing Assistant | écartée | - | Semrush non fourni (Q38) : l'outil n'est pas accessible |
+| P04 §4.4 31 erreurs 5xx (Ahrefs) | à faire | L13 | moniteur de disponibilité sur `/api/healthcheck`, par un workflow planifié du dépôt, sans compte externe |
+| P04 §26.3 5 articles « contenu à optimiser » pour les IA (AI Search, Semrush) | à faire | P4 | réponse courte en tête de section et FAQ sur les cinq articles du rapport AI Search, identifiés au lot dans le pack ; questions GEO de la recette de page (6.1) |
+| P04 §26.3 132 pages « rapport texte/HTML faible » et 298 liens par page (Semrush) | à faire | L13 | liens par page et rapport texte/HTML mesurés sur le build servi ; méga-menu et pied de page allégés si la mesure le confirme |
+| P05 D17 application mobile | écartée | - | « si le service est vendu » (`R1-decisions.md:27`), condition de D17 de R1 ; aucune page d'application mobile dans `src/content/services` |
+
 ## 7. Dépendances de Simon
 
 Section purgée le 11/12 contre 25-, 26-, R1 et les pages servies (build de `main` e806be08, worktree `audit-visuel`) : tout ce que la délégation couvre est tranché dans le document ; ce qui dépend d'outils non fournis ou des liens externes est écarté ou bloqué (section 0, section 6.3). Il reste trois dépendances extérieures et une décision de Simon ; chacune bloque seulement ce qu'elle nomme. Retirée en v6 : le montant de l'offre D30, déjà publié (1.1). Revérifiées : aucune des quatre n'a sa réponse dans 25-, 26-, R1 ni sur une page servie, sauf la part des citations déjà publiées, retirée de la question.
@@ -2209,13 +2236,13 @@ Tous les autres contrôles du script (P1 à P6, Q1 à Q8, V, W, L, M, T, C, H, C
 
 | Contrôle | Ce qu'il vérifie | Ce qu'il ne vérifie pas |
 | --- | --- | --- |
-| R | Les lignes de table de `31-recos-ahrefs-semrush.md` dont la cinquième cellule vaut exactement « à faire » sont au nombre de 15, et la première cellule de chacune est, caractère pour caractère, la première cellule d'une ligne de 6.3. Pour chaque ligne de 6.3 : la deuxième cellule (Lot) vaut exactement « écartée », ou contient au moins un identifiant de lot `L<n>` ou `P<n>` (suffixe en lettre admis), et chacun de ces identifiants est la première cellule d'une ligne de 6.2. Une ligne « écartée » a une quatrième cellule (Action) qui contient au moins une lettre ou un chiffre et une source au motif `Q<n>`, `D<n> de R1`, `fichier:ligne` entre backticks ou `NN-:ligne` ; chaque `Q<n>` de cette cellule figure, en mot entier, dans `25-reponses-simon-2026-12-07.md`. | Les lignes de 6.3 en plus des 15 ; la troisième cellule (Page) ; que le lot nommé applique la recommandation ; que la question citée réponde à la recommandation, que la Dn existe dans R1, que la ligne citée porte la raison ; vérifié à la main, moyen : chaque raison relue contre sa source. |
-| K | La table 2.7 (lignes du bloc « ### 2.7 » qui commencent par une route entre backticks ; première cellule : la page ; routes entre backticks de la troisième cellule : les autres pages) égale, page par page et route par route, l'ensemble calculé : pour chaque ligne de 1.3 dont la sixième cellule (requête principale) n'est pas « - » et dont la route est servie au registre, les autres routes servies au registre qui ont au moins une impression sur cette requête, chaîne égale après retrait des guillemets, dans `byPageQuery` de `docs/seo/data/2026-W50/gsc-performance.json` (période `last28`). L'en-tête de 2.7 porte « (N pages) », N égal au nombre de pages calculées. | La requête principale de 1.3, prise telle qu'écrite ; les formes voisines (pluriel, ordre des mots) ; les impressions écrites entre parenthèses, la deuxième et la quatrième cellule (requête, traitement) ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 sur l'export de chaque semaine. |
-| Z | Depuis `byPage` du même export, regroupé par route : clics et impressions sommés, position moyenne pondérée par les impressions. Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : les pages d'au moins une impression dont la position, arrondie au dixième, est dans [début − 0,5 ; fin + 0,5[ ; médiane des CTR (moyenne des deux valeurs centrales pour un nombre pair) ; pages sous la médiane : CTR strictement inférieur, hors pages protégées calculées par le script selon la section 0. La phrase « tranche a à z : N pages, médiane M %, S pages sous la médiane hors pages protégées » de 2.8 porte N, M (en pour cent, arrondi à deux décimales) et S. Pages désignées : celles sous la médiane et, quand la médiane vaut 0 dans une tranche qui finit à 10 au plus, celles d'au moins 50 impressions sans clic hors pages protégées ; seules les routes servies au registre sont désignées. La table 2.8 a exactement ces pages ; sa deuxième et sa troisième cellule égalent, en chaîne, les impressions et les clics sommés ; sa quatrième cellule vaut exactement `P1` à `P5` et ce lot est la première cellule d'une ligne de 6.2 ; l'en-tête porte « (N pages) », N égal au nombre de pages désignées. | La cinquième cellule (moyen) ; que le lot réécrive vraiment title et description ; la liste des pages protégées, reprise du calcul de la section 0 sans la juger ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 et relevé GSC à J+28 de la fusion. |
+| R | Les lignes de table de `31-recos-ahrefs-semrush.md` dont la cinquième cellule vaut exactement « à faire » sont au nombre de 15, et la première cellule de chacune est, caractère pour caractère, la première cellule d'une ligne de 6.3. Pour chaque ligne de 6.3 : la deuxième cellule (Lot) vaut exactement « écartée », ou contient au moins un identifiant de lot `L<n>` ou `P<n>` (suffixe en lettre admis), et chacun de ces identifiants est la première cellule d'une ligne de 6.2. Une ligne « écartée » a une quatrième cellule (Action) qui contient au moins une lettre ou un chiffre et une source au motif `Q<n>`, `D<n> de R1`, `fichier:ligne` entre backticks ou `NN-:ligne` ; chaque `Q<n>` de cette cellule figure, en mot entier, dans `25-reponses-simon-2026-12-07.md`. Les lignes de 31- dont la cinquième cellule vaut exactement « à vérifier » (hors ligne d'en-tête « Outil ») sont au nombre de 20 ; chacune a, en 6.4, exactement une ligne dont la première cellule l'égale caractère pour caractère, et 6.4 n'a aucune autre ligne. Une ligne de 6.4 vaut « faite » ou « écartée » en deuxième cellule avec, en quatrième cellule, une source au même motif (chaque `Q<n>` présente dans 25-), ou « à faire » avec, en troisième cellule, au moins un lot `L<n>` ou `P<n>`, chacun présent en 6.2. | Les lignes de 6.3 en plus des 15 ; qu'une preuve « faite » prouve la chose ; que l'action de 6.4 réponde à la recommandation ; la troisième cellule (Page) ; que le lot nommé applique la recommandation ; que la question citée réponde à la recommandation, que la Dn existe dans R1, que la ligne citée porte la raison ; vérifié à la main, moyen : chaque raison relue contre sa source. |
+| K | La table 2.7 (lignes du bloc « ### 2.7 » qui commencent par une route entre backticks ; première cellule : la page ; routes entre backticks de la troisième cellule : les autres pages) n'écrit aucune page deux fois et égale, page par page et route par route, l'ensemble calculé : pour chaque ligne de 1.3 dont la sixième cellule (requête principale) n'est pas « - » et dont la route est servie au registre, les autres routes servies au registre qui ont au moins une impression sur cette requête, chaîne égale après retrait des guillemets, dans `byPageQuery` de `docs/seo/data/2026-W50/gsc-performance.json` (période `last28`). L'en-tête de 2.7 est une seule ligne et porte une seule mention « (N pages) », N égal au nombre de pages calculées. | La requête principale de 1.3, prise telle qu'écrite ; les formes voisines (pluriel, ordre des mots) ; les impressions écrites entre parenthèses, la deuxième et la quatrième cellule (requête, traitement) ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 sur l'export de chaque semaine. |
+| Z | Depuis `byPage` du même export, regroupé par route : clics et impressions sommés, position moyenne pondérée par les impressions. Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : les pages d'au moins une impression dont la position, arrondie au dixième, est dans [début − 0,5 ; fin + 0,5[ ; médiane des CTR (moyenne des deux valeurs centrales pour un nombre pair) ; pages sous la médiane : CTR strictement inférieur, hors pages protégées calculées par le script selon la section 0. Le bloc 2.8 contient exactement une fois « tranche a à z : » par tranche, et cette phrase « tranche a à z : N pages, médiane M %, S pages sous la médiane hors pages protégées » porte N, M (en pour cent, arrondi à deux décimales) et S. Pages désignées : celles sous la médiane et, quand la médiane vaut 0 dans une tranche qui finit à 10 au plus, celles d'au moins 50 impressions sans clic hors pages protégées ; seules les routes servies au registre sont désignées. La table 2.8 a exactement ces pages, chacune une seule fois ; sa deuxième et sa troisième cellule égalent, en chaîne, les impressions et les clics sommés ; sa quatrième cellule vaut exactement `P1` à `P5` et ce lot est la première cellule d'une ligne de 6.2 ; l'en-tête est une seule ligne et porte une seule mention « (N pages) », N égal au nombre de pages désignées. | La cinquième cellule (moyen) ; que le lot réécrive vraiment title et description ; la liste des pages protégées, reprise du calcul de la section 0 sans la juger ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 et relevé GSC à J+28 de la fusion. |
 
 Garantie de la grille (29-, section 2, 23 critères) : chaque critère garde un instrument qui peut échouer, ou une non-falsification déclarée avec son moyen. Par critère (section 5) : 1 `check-requete-page.mjs` (non jouée, lot L0) ; 2 `check-head` (mutation à 161 caractères jouée) ; 3 `check-jsonld` (FAQPage doublé, joué) ; 4 R ; 5 `juger` (joué) ; 6 `assessPage` (joué) ; 7 relecture piégée ; 8 `check-jsonld` (`author` retiré, joué) ; 9 relecture piégée ; 10 captures et styles calculés (non joué) ; 11 `getBoundingClientRect` (non joué) ; 12 `assessPage` (joué) ; 13 relecture piégée ; 14 `scanText` (joué) ; 15 et 16 relecture piégée ; 17 contrôle du CTA sur `dist/` (non jouée, lot L0) ; 18 relecture piégée ; 19 `assessPage` (joué), `check-pricing` et recherche `cal.com` (non joués) ; 20 e2e sur le build servi (non joué) ; 21 `verifie.mjs` de 33- (critère photo, exit 1 joué par 33-) et juge de style ; 22 K, script (7) de L0 (non joué) ; 23 Z, script (7) de L0 (non joué). En v7, les critères 1 et 17 ne citent plus les aides de l'annexe B qui les servaient (Q1 à Q8, P6, V, W ; P1 à P5) : leur instrument est celui du site, non joué jusqu'au lot L0, et la relecture de ce fichier en attendant.
 
-Mutations des juges 5, 6 et 7 et de la relecture 6 : jouées sur les versions précédentes de ce texte (une copie par mutation, commande ci-dessus). Celles qui visaient une aide ne mettent plus en cause une promesse du document. Celles qui visent R, K ou Z sont rejouées sur ce texte (v7, une copie par mutation dans un clone, contrôles seuls) : M3 (raison vidée) et M8 (lot `P42` en 6.3) du juge 5, m08 (question Q999) de la relecture 6, m5 (route ajoutée en 2.7), m8 (lot `P9` en 2.8) et m14 (en-tête de 2.7) du juge 6 rendent le code 1, chacune par R, K ou Z ; le texte inchangé rend le code 0. Les falsifications F88, F102, F105, F107, F108 et F110 les reprennent dans le script.
+Mutations des juges 5, 6 et 7 et de la relecture 6 : jouées sur les versions précédentes de ce texte (une copie par mutation, commande ci-dessus). Celles qui visaient une aide ne mettent plus en cause une promesse du document. Celles qui visent R, K ou Z sont rejouées sur ce texte (v7, une copie par mutation dans un clone, contrôles seuls) : M3 (raison vidée) et M8 (lot `P42` en 6.3) du juge 5, m08 (question Q999) de la relecture 6, m5 (route ajoutée en 2.7), m8 (lot `P9` en 2.8) et m14 (en-tête de 2.7) du juge 6 rendent le code 1, chacune par R, K ou Z ; le texte inchangé rend le code 0. Les falsifications F88, F102, F105, F107, F108 et F110 les reprennent dans le script. Les mutations K1, K1c, K2, Z1 et Z2 du juge 8 sont reprises en F112, F111, F113, F114 et F115 : chacune rougit par K ou Z lui-même, et non par le déplacement d'une ancre.
 
 <!-- controle:debut -->
 ```python
@@ -3106,7 +3133,18 @@ def R(doc):
     lt = lots(doc)
     statut = [f"{c[0][:40]} : statut {c[1]!r}" for c in t if c[1] != "écartée"
               and not (re.findall(r"\b([LP]\d+[a-z]?)\b", c[1]) and all(x in lt for x in re.findall(r"\b([LP]\d+[a-z]?)\b", c[1])))]
-    return [f for f in faire if f not in have] + raison + statut + ([] if len(faire) == 15 else [f"{len(faire)} recommandations au lieu de 15"])
+    # 6.4 : chaque recommandation « à vérifier » de 31- (20), une ligne au libellé exact, statut final sourcé
+    verif = [cellules(l)[0] for l in R31.splitlines() if l.startswith("| ") and len(cellules(l)) > 4 and cellules(l)[4] == "à vérifier" and cellules(l)[0] != "Outil"]
+    t4 = [cellules(l) for l in bloc(doc, "### 6.4 ").splitlines() if l.startswith("| ") and not l.startswith(("| Recommandation", "| ---"))]
+    n4 = collections.Counter(c[0] for c in t4)
+    e4 = [f"6.4 : {f[:40]} écrite {n4[f]} fois" for f in verif if n4[f] != 1] + [f"6.4 : {c[0][:40]} hors des « à vérifier » de 31-" for c in t4 if c[0] not in verif]
+    for c in t4:
+        lots4 = re.findall(r"\b([LP]\d+[a-z]?)\b", c[2])
+        sourcee = bool(SOURCE_RAISON.search(c[3])) and all(re.search(rf"\bQ{q}\b", R25) for q in re.findall(r"\bQ(\d+)\b", c[3]))
+        if not ((c[1] in ("faite", "écartée") and sourcee) or (c[1] == "à faire" and lots4 and all(x in lt for x in lots4))):
+            e4.append(f"6.4 : {c[0][:40]} : statut {c[1]!r} sans preuve, lot ou source")
+    e4 += [] if len(verif) == 20 else [f"{len(verif)} recommandations « à vérifier » au lieu de 20"]
+    return [f for f in faire if f not in have] + raison + statut + e4 + ([] if len(faire) == 15 else [f"{len(faire)} recommandations au lieu de 15"])
 def X(doc):
     b = corps(doc)
     titres = set(re.findall(r"^#{2,3} (\d+(?:\.\d+)?)[ .]", doc, re.M))
@@ -3142,14 +3180,20 @@ def cannibalisees(doc):
             if a:
                 out[p] = a
     return out
+def compte_entete(doc, num):
+    # en-tête « ### n.m … (N pages) » : une seule ligne, une seule mention « (N pages) »
+    h = [l for l in doc.splitlines() if l.startswith(f"### {num} ")]
+    c = re.findall(r"\((\d+) pages\)", h[0]) if len(h) == 1 else []
+    return int(c[0]) if len(c) == 1 else None
 def K(doc):
     b = bloc(doc, "### 2.7 ")
+    n27 = collections.Counter(tk(c[0]) for c in lignes(b))
     t = {tk(c[0]): {x for x in re.findall(r"`(/[^`]*)`", c[2])} for c in lignes(b)}
     att = cannibalisees(doc)
     e = [f"{p} cannibalisée, absente de 2.7" for p in sorted(set(att) - set(t))] + [f"{p} en 2.7, non cannibalisée" for p in sorted(set(t) - set(att))]
     e += [f"{p} : autres pages écrites {sorted(t[p])} ≠ {sorted(att[p])}" for p in sorted(set(t) & set(att)) if t[p] != att[p]]
-    m = re.search(r"### 2\.7 .*\((\d+) pages\)", doc)
-    if not m or int(m.group(1)) != len(att):
+    e += [f"{p} écrite {k} fois en 2.7" for p, k in sorted(n27.items()) if k > 1]
+    if compte_entete(doc, "2.7") != len(att):
         e.append(f"compte de l'en-tête 2.7 ({len(att)} mesurées)")
     return e
 TRANCHES = ((1, 3), (4, 10), (11, 20))
@@ -3174,9 +3218,13 @@ def Z(doc):
     vis = {}
     for (a, z), (n, med, sous, d) in tranches_ctr().items():
         vis.update(d)
+        if len(re.findall(rf"tranche {a} à {z} :", b)) != 1:
+            e.append(f"tranche {a} à {z} : {len(re.findall(rf'tranche {a} à {z} :', b))} phrases au lieu d'une")
         m = re.search(rf"tranche {a} à {z} : (\d+) pages, médiane ([\d,]+) %, (\d+) pages? sous la médiane hors pages protégées", b)
         if not m or int(m.group(1)) != n or abs(dec(m.group(2)) - round(med * 100, 2)) > 1e-9 or int(m.group(3)) != len(sous):
             e.append(f"tranche {a} à {z} : {n} pages, médiane {round(med * 100, 2)} %, {len(sous)} sous la médiane mesurées")
+    n28 = collections.Counter(tk(c[0]) for c in lignes(b))
+    e += [f"{p} écrite {k} fois en 2.8" for p, k in sorted(n28.items()) if k > 1]
     t = {tk(c[0]): c for c in lignes(b)}
     lt = lots(doc)
     e += [f"{u} désignée, absente de 2.8" for u in sorted(set(vis) - set(t))] + [f"{u} en 2.8, non désignée" for u in sorted(set(t) - set(vis))]
@@ -3186,8 +3234,7 @@ def Z(doc):
             e.append(f"{u} : {c[1]} impressions et {c[2]} clics écrits, {vis[u][1]} et {vis[u][0]} mesurés")
         if not re.fullmatch(r"P[1-5]", c[3]) or c[3] not in lt:
             e.append(f"{u} : lot {c[3]!r}")
-    m = re.search(r"### 2\.8 .*\((\d+) pages\)", doc)
-    if not m or int(m.group(1)) != len(vis):
+    if compte_entete(doc, "2.8") != len(vis):
         e.append(f"compte de l'en-tête 2.8 ({len(vis)} mesurées)")
     return e
 def O(doc):
@@ -3252,7 +3299,7 @@ CONTROLES = [("P1", "une ligne par route, statut du registre", P1), ("P2", "une 
              ("CY", "lots L et V : prérequis et paires", CY),
              ("G41", "4.1 égale à SILOS et MONEY_PAGE", S41), ("G43", "4.3 : sources aujourd'hui = référence", M43),
              ("A", "décisions de l'annexe A (A-D1 à A-D44)", A), ("S", "sections citées existantes", S), ("E", "aucun tiret cadratin", E),
-             ("R", "15 recommandations, raison sourcée", R), ("X", "renvois de sections et de lots, colonne Lot", X),
+             ("R", "15 + 20 recommandations, statut sourcé", R), ("X", "renvois de sections et de lots, colonne Lot", X),
              ("O", "organisms du chapitre 3 exemptés (critère 12)", O), ("SM", "sitemap d'audit-visuel = registre", SM),
              ("SMr", "repli src/content = registre", lambda d: SM(d, repli=True)),
              ("K", "2.7 : cannibalisation GSC W50 recalculée", K), ("Z", "2.8 : CTR par tranche et pages désignées W50", Z)]
@@ -3292,6 +3339,11 @@ def m_apres(titre, debut, nouvelle):
     def f(doc):
         l = ligne_de(doc, titre, lambda l: l.startswith(debut))
         return remplacer(doc, l, l + "\n" + nouvelle)
+    return f
+def m_avant(titre, debut, nouvelle):
+    def f(doc):
+        l = ligne_de(doc, titre, lambda l: l.startswith(debut))
+        return remplacer(doc, l, nouvelle + "\n" + l)
     return f
 def m_ajout_req(doc):
     l = ligne_de(doc, "### 2.2 ", lambda l: l.startswith("| `agence ia pme` |"))
@@ -3409,6 +3461,15 @@ FALSIFICATIONS = [
     ("F108", "compte de l'en-tête 2.7 modifié (12 → 11)", "K", lambda doc: remplacer(doc, "### 2.7 Cannibalisation GSC, base W50 (12 pages)", "### 2.7 Cannibalisation GSC, base W50 (11 pages)")),
     ("F109", "page non désignée ajoutée à 2.8", "Z", m_apres("### 2.8 ", "| `/ressources/comparatifs/mistral-vs-claude-pme` |", "| `/contact` | 10 | 0 | P1 | essai |")),
     ("F110", "lot hors P1 à P5 en 2.8 (L1)", "Z", m_cellule("### 2.8 ", "| `/ressources/comparatifs/mistral-vs-claude-pme` |", 3, "L1")),
+    ("F111", "ligne de 2.7 doublée avant la vraie (K1c, juge 8)", "K", m_avant("### 2.7 ", "| `/blog/n8n-c-est-quoi` |", "| `/blog/n8n-c-est-quoi` | « n8n c'est quoi » | `/contact`, `/agence` | inventé, lot P1 |")),
+    ("F112", "ligne /tarifs de 2.7 doublée avant (K1, juge 8)", "K", m_avant("### 2.7 ", "| `/tarifs` |", "| `/tarifs` | « tarif agence ia » | `/contact` (9 impressions), `/agence` (3 impressions) | inventé |")),
+    ("F113", "en-tête 2.7 à deux comptes (K2, juge 8)", "K", lambda doc: remplacer(doc, "### 2.7 Cannibalisation GSC, base W50 (12 pages)", "### 2.7 Cannibalisation GSC, base W50 (11 pages) (12 pages)")),
+    ("F114", "ligne de 2.8 doublée avant, chiffres faux (Z1, juge 8)", "Z", m_avant("### 2.8 ", "| `/blog/connecter-claude-wordpress-shopify-mcp` |", "| `/blog/connecter-claude-wordpress-shopify-mcp` | 999 | 7 | P4 | inventé |")),
+    ("F115", "seconde phrase de tranche en 2.8 (Z2, juge 8)", "Z", lambda doc: remplacer(doc, "Elle retient cinq pages ;", "Second relevé : tranche 1 à 3 : 99 pages, médiane 5 %, 7 pages sous la médiane hors pages protégées. Elle retient cinq pages ;")),
+    ("F116", "recommandation retirée de 6.4", "R", m_suppr("### 6.4 ", lambda l: l.startswith("| K.10 Semrush SEO Writing Assistant |"))),
+    ("F117", "statut « à vérifier » laissé en 6.4", "R", m_cellule("### 6.4 ", "| P04 §4.4 ", 1, "à vérifier")),
+    ("F118", "ligne écartée de 6.4 sans source", "R", m_cellule("### 6.4 ", "| K.10 Semrush SEO Writing Assistant |", 3, "outil non utilisé")),
+    ("F119", "lot inexistant en 6.4 (P9)", "R", m_cellule("### 6.4 ", "| P04 §4.4 ", 2, "P9")),
     ("F95", "critère de design (21) visé par un lot L", "CY", lambda doc: remplacer(doc, "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17 |", "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17, 21 |")),
 ]
 def permuter(titre, d1, d2):
@@ -3424,6 +3485,7 @@ TEMOINS = [
     ("T4", "deux lignes de 2.8 permutées", "Z", permuter("### 2.8 ", "| `/blog/connecter-claude-wordpress-shopify-mcp` |", "| `/ressources/comparatifs/mistral-vs-claude-pme` |")),
     ("T5", "source Q38 remplacée par sa ligne de 25-", "R", m_ligne("### 6.3 ", lambda l: l.startswith("| K.9 S64"), "(Q38)", "(`25-reponses-simon-2026-12-07.md:44`)")),
     ("T6", "second lot ajouté à une ligne de 6.3", "R", m_cellule("### 6.3 ", "| A01 « chatbot interne entreprise » |", 1, "L1, P1")),
+    ("T7", "deux lignes de 6.4 permutées", "R", permuter("### 6.4 ", "| P05 « formation ia dirigeant » |", "| P05 D17 application mobile |")),
 ]
 INSTRUMENTS = ("R", "K", "Z")
 if __name__ == "__main__":
@@ -3485,7 +3547,7 @@ Sorties du 11/12/2026 :
 <!-- sorties:debut -->
 ```text
 Instruments (critères 4, 22, 23) :
-R   15 recommandations, raison sourcée         OK
+R   15 + 20 recommandations, statut sourcé     OK
 K   2.7 : cannibalisation GSC W50 recalculée   OK
 Z   2.8 : CTR par tranche et pages désignées W50 OK
 F16 recommandation retirée du rattachement       → R        rougit : A01 / A08 K.3.2 « agent ia gratuit »
@@ -3503,13 +3565,23 @@ F107 autre page ajoutée à une ligne de 2.7        → K        rougit : /tarif
 F108 compte de l'en-tête 2.7 modifié (12 → 11)    → K        rougit : compte de l'en-tête 2.7 (12 mesurées)
 F109 page non désignée ajoutée à 2.8              → Z        rougit : /contact en 2.8, non désignée
 F110 lot hors P1 à P5 en 2.8 (L1)                 → Z        rougit : /ressources/comparatifs/mistral-vs-claude-pme : lot 'L1'
+F111 ligne de 2.7 doublée avant la vraie (K1c, juge 8) → K        rougit : /blog/n8n-c-est-quoi écrite 2 fois en 2.7
+F112 ligne /tarifs de 2.7 doublée avant (K1, juge 8) → K        rougit : /tarifs écrite 2 fois en 2.7
+F113 en-tête 2.7 à deux comptes (K2, juge 8)      → K        rougit : compte de l'en-tête 2.7 (12 mesurées)
+F114 ligne de 2.8 doublée avant, chiffres faux (Z1, juge 8) → Z        rougit : /blog/connecter-claude-wordpress-shopify-mcp écrite 2 fois en 2.8
+F115 seconde phrase de tranche en 2.8 (Z2, juge 8) → Z        rougit : tranche 1 à 3 : 2 phrases au lieu d'une
+F116 recommandation retirée de 6.4                → R        rougit : 6.4 : K.10 Semrush SEO Writing Assistant écrite 0 fois
+F117 statut « à vérifier » laissé en 6.4          → R        rougit : 6.4 : P04 §4.4 31 erreurs 5xx (Ahrefs) : statut 'à vérifier' sans 
+F118 ligne écartée de 6.4 sans source             → R        rougit : 6.4 : K.10 Semrush SEO Writing Assistant : statut 'écartée' sans p
+F119 lot inexistant en 6.4 (P9)                   → R        rougit : 6.4 : P04 §4.4 31 erreurs 5xx (Ahrefs) : statut 'à faire' sans pre
 T1  deux lignes de 2.7 permutées                 → K        reste vert
 T2  traitement d'une ligne de 2.7 réécrit        → K        reste vert
 T3  lot d'une page de 2.8 changé (P4 → P3)       → Z        reste vert
 T4  deux lignes de 2.8 permutées                 → Z        reste vert
 T5  source Q38 remplacée par sa ligne de 25-     → R        reste vert
 T6  second lot ajouté à une ligne de 6.3         → R        reste vert
-Instruments : 3/3 verts. Falsifications : 15/15 rougissent. Témoins : 6/6 restent verts.
+T7  deux lignes de 6.4 permutées                 → R        reste vert
+Instruments : 3/3 verts. Falsifications : 24/24 rougissent. Témoins : 7/7 restent verts.
 Aides de rédaction (aucune propriété affirmée par leur moyen) :
 P1  une ligne par route, statut du registre    OK
 P2  une étape parmi cinq                       OK
