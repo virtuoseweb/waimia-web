@@ -154,7 +154,7 @@ Conséquences :
 
 Simon demande que la refonte et la restructuration suivent, pour chaque page, la même recette : les meilleures sections pour l'objectif et le type de recherche, trouvées par une recherche et testées sur le rendu ; le contenu amélioré avec les recommandations et réécritures Ahrefs et Semrush ; une réflexion GEO ; un maillage où les pages de notoriété font monter les pages commerciales.
 
-Chaque lot de page (P1 à P5) et chaque lot de refonte (V1 à V12) applique cette recette. Le juge vérifie qu'elle a été suivie, trace à l'appui.
+Chaque lot de page (P1 à P5) et chaque lot de refonte qui change la structure des pages applique cette recette entière ; un lot de refonte qui ne change que les couleurs ou le motion (V3, V12 au sens de 33-) applique l'étape 3, et un lot sans rendu (V0) n'en applique aucune. Le juge vérifie qu'elle a été suivie, trace à l'appui.
 
 1. **Rôle de la page.** Chaque page a un rôle écrit au registre :
    - **conversion** : rendez-vous, audit, contact ;
