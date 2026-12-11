@@ -113,3 +113,26 @@ Conséquences, consignées ici comme le demande la section 2 :
 - Trois critères s'ajoutent à la grille : la cible visuelle de 33- atteinte par type, l'absence de cannibalisation mesurée dans GSC, et le title et la description écrits pour le clic.
 - Les résultats sont notés aussi : impressions, clics et position GSC de chaque page traitée, à J+28 de sa fusion, contre la base 2026-W50. Une page qui recule sur sa requête cible est rediagnostiquée et repart dans la boucle. Un recul n'autorise pas à toucher une page protégée sans preuve mesurée (section 5).
 
+## 9. Décision de Simon du 11/12/2026 (soir) : le design se juge au goût d'un expert
+
+« Ce n'est pas binaire, c'est du jugement, du goût à apprécier par un agent spécialisé dans le style visuel, pour quelque chose de visuel, moderne, efficace, travaillé, unique, comme l'aurait fait un expert UI/UX et web design, avec animations et effets de style, motion design à la Apple si la DA s'y prête, en trouvant le bon équilibre. »
+
+Conséquences :
+
+- **Deux étages pour l'axe Design.** Les critères Design binaires de la section 2 (débordement, CTA au-dessus de la ligne de flottaison, sections du catalogue, contraste AA, cible de 33-) restent un plancher. Ils ne suffisent plus pour 10/10 : la note de l'axe Design est celle d'un **juge de style**.
+- **Le juge de style** est un agent `designer` Opus en contexte neuf, distinct du juge `reviewer`, qui ne connaît pas la cible. Il regarde le build servi : captures à 1440 et 390×844, et parcours au défilement pour voir les animations (enregistrement ou suite de captures). Il note de 0 à 10 sept dimensions :
+  1. singularité : la page ne ressemble pas à un gabarit ;
+  2. hiérarchie et lisibilité ;
+  3. composition et rythme ;
+  4. finition typographique ;
+  5. motion design et micro-interactions : utiles, fluides, au bon dosage ;
+  6. fidélité à la DA Waimia (éditoriale, papier, terracotta, illustrations riso) ;
+  7. efficacité : le regard va au CTA.
+- **La note Design** est la plus basse des sept. Chaque note sous 10 porte la correction concrète qui la ferait monter. 10/10 veut dire que le juge de style n'a plus rien à proposer.
+- **Le motion design** est dans l'esprit Apple quand la DA s'y prête : apparitions au défilement, transitions liées au scroll, parallaxe légère, effets de texte, toujours au service du contenu et jamais décoratifs en série. Il garde trois bornes, qui restent binaires :
+  - `prefers-reduced-motion` respecté ;
+  - aucune régression de performance (CLS, LCP, `check-perf`) ;
+  - tokens figés.
+  Une animation nouvelle passe par le système existant (`.reveal*`, `data-*`) ou par une tâche DS dédiée, jamais par du code orphelin dans une page.
+- **Le plan de refonte** (`33-refonte-visuelle.md`) porte, par type de page, une direction de style et de motion : quoi animer, comment, et pourquoi c'est juste pour ce type.
+
