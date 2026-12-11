@@ -1,0 +1,1050 @@
+# 33. Refonte visuelle de waimia.com, type de page par type de page
+
+Plan écrit le 11 décembre 2026 sur le build `origin/main` e806be08 (merge #381), servi en local sur `http://localhost:4399`. Il habille l'ordre canonique des sections de `32-strategie.md` (section 3) sans le contredire ; chaque écart est signalé avec la ligne citée (section 5). Il ne remplace aucun lot de `32-` : ses lots V s'y rattachent (section 4).
+
+Ce plan ne modifie rien. Tout chiffre vient d'une mesure rejouable (annexes A à C) ; une affirmation sans mesure est marquée « non mesuré » avec le moyen de la mesurer.
+
+## 0. Conventions, sources et instruments
+
+### 0.1 Instruments
+
+- **Mesure** : `mesure.mjs` (annexe B), Playwright sur Chrome, une page à la fois, deux tailles : `d` = 1440 × 900 et `m` = 390 × 844, locale fr-FR, animations actives (pas de `reducedMotion`). Avant toute mesure, défilement à la molette (300 px toutes les 120 ms) jusqu'au bas de page, puis passage `scrollIntoView` sur chaque `.reveal` resté masqué, retour en haut, attente de 1,5 s. Un défilement par `scrollTo` rapide saute des `IntersectionObserver` : rejoué sur `/services/automatisation-make` (390), `/secteurs/comptabilite` (1440) et `/ressources/diagnostics/maturite-ia` (390), il laissait jusqu'à 5 reveal masqués là où la molette en laisse 0. Les chiffres de ce plan viennent de `final/mesures.json` : la passe complète `run4`, plus les seuls champs de recouvrement du H1 repris de la passe `run5` faite avec l'instrument corrigé (piège 0.2, `fusion.mjs`, annexe B).
+- **Contrôle** : `verifie.mjs` (annexe B) lit le `mesures.json` et sort 0 si tous les critères tiennent, 1 au premier écart (tous listés), 2 si le fichier est illisible.
+- **Contrôles du dépôt rejoués** (worktree `audit-visuel`, même commit) : `node scripts/check-page-rhythm.mjs` (exit 0, 6 pages G1, 0 écart) ; `node scripts/check-page-rhythm.mjs --report` (exit 0) ; `node scripts/check-hero-illustrations.mjs` (exit 0, « 228 contenus, 0 sans hero, 0 dessins partagés (sans baseline) »).
+- **Captures** : `run4/<clé>-<d|m>-fold.png` (premier écran) et `run4/<clé>-d-full-<i>.jpg` (tranches de 15 000 px), prises avant le test de tabulation : dans la passe `run3`, la tabulation passait avant la capture et laissait le méga-menu « Ressources » ouvert sur les premiers écrans à 1440 ; chaque diagnostic a été relu sur `run4`. Les dossiers de sortie sont éphémères ; l'annexe A donne la commande qui les reproduit. Chaque constat de ce plan porte son chiffre en ligne, pas seulement un nom de capture.
+
+### 0.2 Pièges de mesure déclarés
+
+- **Capture pleine page au-delà de 16 384 px** : Chromium recopie le haut de la page dans la suite de l'image. Les anciennes captures `*-d-full.jpg` du juge le montrent sur service pilier, secteur, guide, comparatif, hub ressources et utilitaire. Aucun diagnostic n'est tiré de la partie recopiée ; `mesure.mjs` découpe en tranches de 15 000 px.
+- **Bandeau cookies** : `#cookies-banner` est fixe en bas (`src/components/ui/organisms/CookiesBanner.astro:40-44`, `z-index: 80`). Son haut est à 788 px à 390 et à 833 px à 1440 tant que le visiteur n'a pas choisi (clé `waimia_cookies_consent`, `CookiesBanner.astro:113`). Un CTA dont le bas dépasse ce haut est caché au premier écran du premier visiteur, même s'il passe le seuil de 844 px de la règle du hero.
+- **Chevauchement voulu** : le titre qui passe sur l'illustration du hero est une signature (`src/components/sections/HeroSplitMedia.astro:289-316`, mode `multiply`). Le défaut mesuré n'est pas le chevauchement, c'est son ampleur : le nombre de lignes du H1 posées sur l'**encre** du média (`h1InkLines`).
+- **Boîte de l'image contre encre** : la première version de `mesure.mjs` comptait les lignes dont la boîte recoupait la boîte de l'élément `<img>`. Deux biais : (1) `hero-essay` et `hero-case-study` posent l'image en `object-fit: contain` et `multiply` dans une boîte de 44 % de large sur toute la hauteur du hero (`HeroCentered.astro:982-994` et `:1112-1125`), si bien que le fond clair du dessin, invisible à l'écran, comptait comme recouvrement ; (2) `range.getClientRects()` rend un fragment par changement de style, si bien qu'une ligne coupée par un `<i>` comptait deux fois (`/ressources/templates-n8n` et `/services/applications-internes` : 4 lignes comptées, 2 réelles). L'instrument corrigé regroupe les fragments par ligne et lit les pixels de l'image sous chaque ligne : une ligne compte si plus de 5 % des points échantillonnés s'écartent du fond de la page de plus de 40 en distance RVB. Un média dont les pixels ne se lisent pas (`svg`, `canvas`, `video`, image non décodée ou canevas contaminé) compte d'après sa boîte, jamais pour 0 (`h1InkUnread` dit combien de médias sont dans ce cas) : la première version de la correction les sautait et rendait un faux vert, falsifié à l'annexe C. Recoupé sur les captures `run4` : billet mesuré, guide, outil et formation à 0 (le titre finit sur le crème), secteur à 1, actualité et billet témoin à 2, cas client et comparatif à 3. Les deux mesures restent dans la table 1.1 (encre / boîte).
+- **Cibles tactiles** : `tinyTargets` compte les cibles de moins de 24 px de côté, hors liens en ligne d'un paragraphe. Il ne modélise pas l'exception d'espacement du critère 2.5.8 : ce sont des **candidats**, à confirmer par mesure d'espacement avant d'être déclarés en écart.
+- **`ctas`** : liens et boutons stylés de 36 px de haut au moins dans le bloc du H1. Sur `/contact`, la conversion de tête est faite d'onglets hors de ce bloc (`src/components/ui/organisms/conversion/ContactConversion.astro:33`) : `mesure.mjs` les lit à part (`switchBottom`).
+- **Focus** : `focusMissing` liste, parmi les 12 premiers arrêts de tabulation, ceux qui n'ont ni `outline` ni `box-shadow`. Il ne juge pas le contraste de l'anneau (1.4.11 de l'indicateur) : non mesuré, à relire sur capture clavier.
+
+### 0.3 Références
+
+- **Grille** : `29-goal-excellence-pages.md` section 2, axe Design, critères 10 (GF-1 à 1440 et 390), 11 (CTA au-dessus de la ligne de flottaison à 390), 12 (sections du catalogue, rythme, illustration) et 13 (contraste AA, cibles tactiles, clavier) ; section 6 : débordement horizontal nul sur tout le build.
+- **WCAG** : 1.4.3 (texte 4,5:1, grand texte 3:1), 1.4.11 (composants et graphismes 3:1), 2.4.7 (focus visible), 2.5.8 (cible de 24 px, niveau AA, WCAG 2.2). Le critère 2.5.5 de la mission (44 px) est de niveau AAA : il est visé pour les CTA et les boutons du hero (tous de 48 px de haut au moins dans la mesure), pas exigé des liens de navigation.
+- **Décisions de Simon** (R1, `docs/state/R1-decisions.md`, déposé dans le dépôt par d1f67b3b) : D16 (bibliothèque gardée, `R1-decisions.md:26`), D28 (test d'un accent bleu sur une page après S96 et S97, `R1-decisions.md:38`), D31 (photo et prénom de Simon près des boutons, `R1-decisions.md:41`), D32 (retrait de l'italique décoratif, des « § », du bandeau décoratif de l'accueil et des flèches de ligne, `R1-decisions.md:42`). S96 et S97 sont livrées (`21-goal-seo-geo-registre.md:20-21`, #211 et #212) : la condition de D28 est remplie. S95 (photo au-dessus des boutons d'audit) était bloquée faute de photo ; `/images/simon/simon-beros-avatar.webp` existe et sert déjà sur 7 contenus (section 1.4, G7).
+- **Règles du dépôt** : tokens figés (valeurs, calculs et transparences sur variables existantes permis) ; un nouveau type ou une variante passe par une tâche DS Studio ; italique = surligneur rare, 4 à 6 `<i>` par page ; couleur complémentaire seulement par `var(--complementary)` ; hero à un seul lede, bas des CTA à 844 px au plus à 390 × 844 (`AGENTS.md`, leçons actives).
+
+### 0.4 Tokens et contrastes utiles (calculés)
+
+Formule WCAG sur les valeurs de `packages/ds-tokens/tokens.css`.
+
+| Avant-plan | Fond | Rapport | Usage permis |
+| --- | --- | --- | --- |
+| `--muted` #67615D | `--paper` | 5,42 | texte courant |
+| `--muted` | `--paper-3` | 4,63 | texte courant |
+| `--muted` | `--ink` | 3,23 | grand texte seulement |
+| `--accent` #C94F2E | `--paper` | 4,02 | grand texte, forme |
+| `--paper` | `--accent` | 4,02 | grand texte seulement : bouton de 13 px en écart |
+| `--paper` | `--accent-sur-clair` #A83D20 | 5,57 | bouton, texte |
+| `--complementary` #2090A8 | `--paper` | 3,32 | forme, filet, ombre pleine (1.4.11) ; texte : non |
+| `--complementary` | `--paper-2` | 3,09 | forme seulement |
+| `--complementary` | `--paper-3` | 2,84 | aucun |
+| `--complementary` | `--ink` | 5,26 | texte permis sur fond sombre |
+| `--ink` | `--complementary` | 5,26 | texte sombre sur aplat bleu |
+| bleu d'illustration #75B0D7 | `--paper` | 2,09 | illustration seulement (pas un token, `waimia-illustration/SKILL.md`) |
+
+## 1. Constat global chiffré
+
+Mesure finale : `final/mesures.json`, 80 mesures (40 clés × 2 tailles) : les 28 types de la table 1.1 de `32-` qui se rendent (fichier non routé exclu, hub compté deux fois), 6 témoins de lots qui diffèrent de la page mesurée (clés `t-…`) et 6 étalons G1 (clés `g1-…`). Les clés `accueil`, `service-pilier`, `sous-service`, `service-autonome`, `audit`, `remerciement`, `utilitaire` et `g1-make` ont été remesurées après deux corrections de l'instrument (exclusion de l'aperçu au survol `.eep-reveal`, masqué par design, `src/sections/eeat-panel/Component.astro:1190-1215` ; exclusion des fonds décoratifs sans texte du calcul de recouvrement d'en-tête) ; sur ces clés, aucun autre champ n'a bougé. Entre la passe `run1` (même build, passe antérieure de la même session) et `run3`, 8 valeurs sur 884 comparées (13 champs sur les 68 mesures communes) diffèrent, toutes de 1 à 3 px sauf deux : hauteur du secteur à 390 (21 567 puis 21 363 px) et CTA de `g1-make` à 1440 (498 puis 644 px) ; `run4`, passe complète rejouée avec les captures avant la tabulation, ne diffère de `run3` que sur 27 champs sur 4 000, aucun chiffre cité (1 px sur des tailles de cibles du méga-menu, le libellé de la feuille la plus haute quand le recouvrement d'en-tête vaut 0, 3 iframes au lieu de 4 dans `focusMissing` du contact) ; `run5` (instrument corrigé, 20 clés) diffère de `run4` hors recouvrement sur 21 champs, dont le CTA du comparatif à 1440 (875 puis 864 px, toujours sous le bandeau) : la fusion ne reprend de `run5` que le recouvrement. Cibles WCAG 2.5.8 et gouttière : `final/cibles.json` (`cibles.mjs`, annexe B, passe sur le même build).
+
+### 1.1 Table chiffrée par clé
+
+Lecture : « Bas des CTA » = bas des boutons du bloc du H1 à 390 × 844 (bandeau cookies à partir de 788 px) ; « Lignes du H1 sur le média, encre / boîte » = lignes du H1 posées sur l'encre d'une image de plus de 20 000 px², puis lignes dont la boîte recoupe la boîte peinte de l'image, à 1440 (piège 0.2) ; « Plus long fond uni » = la plus longue suite de blocs consécutifs de même fond (`--paper`, `--paper-2`, `--paper-3`, `--ink`) à 1440. Séparateur de milliers : espace fine.
+
+Les séquences de fonds citées dans les fiches (`nom:P`, `:P2`, `:P3`, `:I`) nomment les blocs par leur classe du DOM, pas par leur type : `hsm` = `hero-split-media`, `hmc` = `hero-masthead-card`, `hero-detail` = `hero-sector`, `dx` = `definition-extract`, `sec` = `case-card-grid`, `sol-case` = `case-split`, `eep` = `eeat-panel`, `psl` = `pain-severity-list`, `mkt` = `market-cases`, `sshow` = `site-showcase`, `lcb` = `lead-capture-band`, `ed-table-block` = `editorial-table-block`, `manifesto-stmt` = `manifesto-statement`, `footer-cta` = `footer-cta-band`, `trust-badges` = `trust-badges-band` ; `hero-a`, `he-sec`, `sss`, `book-session` et `marquee-footer` sont des organisms de l'accueil (`src/pages/index.astro`), `hub-nl` l'encart newsletter de `ResourcesHub.astro`.
+
+| Clé | Page mesurée | Hauteur 1440 / 390 | Bas des CTA de tête à 390 | H1 1440 / 390 (lignes à 390) | Lignes du H1 sur le média, encre / boîte (1440) | Blocs ink | Plus long fond uni 1440 | Italique : éléments / titres | Textes sous AA (2 tailles) | Échecs 2.5.8 / candidats < 24 px (390) | Bord gauche du H1 (390) | Photo de Simon, écart au CTA (390) | En-tête sur le contenu (390) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| accueil | `/` | 11 428 / 14 859 | 543 / 612 | 79,2 / 34 px (3) | 0 / 0 | 4 | 1 975 | 4 / 4 | 0 | 0 / 31 | 16 px | 11980 px | 0 |
+| service-pilier | `/services/agents-ia` | 24 232 / 30 202 | 501 / 566 | 79,2 / 48 px (2) | 1 / 1 | 3 | 2 771 | 0 / 0 | 0 | 0 / 30 | 16 px | absente | 0 |
+| sous-service | `/services/agent-qualification-leads` | 15 002 / 16 662 | 490 / 556 | 79,2 / 34 px (2) | 0 / 0 | 3 | 2 563 | 0 / 0 | 0 | 0 / 30 | 16 px | absente | 0 |
+| service-autonome | `/services/agent-vocal-ia` | 15 256 / 16 818 | 640 / 705 | 79,2 / 48 px (6) | 2 / 2 | 2 | 1 900 | 0 / 0 | 0 | 0 / 29 | 16 px | absente | 0 |
+| secteur | `/secteurs/comptabilite` | 17 425 / 21 363 | 803 / 804 | 79,2 / 34 px (4) | 1 / 1 | 2 | 4 463 | 6 / 2 | 8 | 0 / 31 | 16 px | absente | 0 |
+| implantation | `/implantations/bordeaux` | 10 370 / 10 972 | 456 / 521 | 79,2 / 48 px (3) | 1 / 1 | 1 | 2 606 | 0 / 0 | 0 | 0 / 30 | 16 px | 78 px | 0 |
+| cas-client | `/cas-clients/amploi` | 13 527 / 16 017 | 586 | 115,2 / 48 px (5) | 3 / 3 | 1 | 8 349 | 6 / 2 | 0 | 0 / 35 | 48 px | absente | 0 |
+| cas-usage | `/cas-usages/centraliser-donnees` | 7 884 / 8 782 | 657 / 723 | 79,2 / 48 px (4) | 0 / 0 | 2 | 1 601 | 0 / 0 | 0 | 0 / 31 | 16 px | absente | 0 |
+| demonstration | `/demonstrations/site-web-intelligent` | 8 903 / 9 992 | 538 / 604 | 79,2 / 48 px (2) | 0 / 0 | 1 | 2 157 | 2 / 1 | 0 | 0 / 30 | 16 px | absente | 0 |
+| guide | `/ressources/guides/gemini` | 16 737 / 19 957 | 613 / 679 | 79,2 / 48 px (4) | 0 / 2 | 2 | 1 658 | 0 / 0 | 0 | 0 / 33 | 16 px | absente | 0 |
+| comparatif | `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | 16 722 / 21 278 | 784 / 850 | 79,2 / 48 px (6) | 3 / 3 | 2 | 1 431 | 1 / 0 | 0 | 0 / 32 | 16 px | absente | 0 |
+| outil | `/ressources/outils/calculateur-roi-ia` | 8 661 / 11 125 | 565 | 51,84 / 26 px (3) | 0 / 2 | 0 | 5 458 | 0 / 0 | 0 | 0 / 34 | 48 px | absente | 0 |
+| diagnostic | `/ressources/diagnostics/maturite-ia` | 10 777 / 14 135 | aucun | 51,84 / 26 px (3) | 0 / 0 | 1 | 3 856 | 5 / 0 | 0 | 0 / 70 | 16 px | absente | 0 |
+| blog | `/blog/acces-agent-ia-identifiants-pme` | 12 843 / 17 797 | 653 | 79,2 / 34 px (5) | 0 / 2 | 0 | 9 702 | 0 / 0 | 0 | 0 / 36 | 48 px | absente | 0 |
+| actualite | `/blog/cepd-interet-legitime-ia-lignes-directrices` | 9 671 / 13 635 | 686 | 79,2 / 34 px (6) | 2 / 2 | 0 | 6 634 | 0 / 0 | 0 | 0 / 36 | 48 px | absente | 0 |
+| landing | `/lp/implementation-ia` | 12 348 / 14 927 | 522 / 522 | 79,2 / 48 px (5) | 0 / 0 | 2 | 1 431 | 4 / 0 | 0 | 0 / 29 | 16 px | absente | 0 |
+| tarifs | `/tarifs` | 7 759 / 10 213 | 631 / 1110 | 79,2 / 34 px (3) | 0 / 0 | 1 | 2 738 | 2 / 2 | 0 | 0 / 35 | 16 px | absente | 0 |
+| contact | `/contact` | 3 737 / 5 385 | onglets 376 | 51,84 / 26 px (2) | 0 / 0 | 0 | 1 009 | 0 / 0 | 0 | 0 / 32 | 16 px | 30 px | 0 |
+| audit | `/audit-ia-pme` | 13 001 / 16 737 | 525 / 594 | 79,2 / 34 px (4) | 0 / 0 | 2 | 1 900 | 0 / 0 | 0 | 0 / 30 | 16 px | absente | 0 |
+| formation | `/formations/agents-ia` | 12 111 / 13 298 | 477 / 543 | 79,2 / 48 px (2) | 0 / 1 | 2 | 1 661 | 0 / 0 | 0 | 0 / 30 | 16 px | absente | 0 |
+| agence | `/agence` | 9 583 / 8 848 | 655 | 79,2 / 34 px (3) | 0 / 0 | 1 | 3 434 | 8 / 4 | 0 | 0 / 29 | 48 px | absente | 0 |
+| auteur | `/equipe/simon-beros` | 15 659 / 19 840 | aucun | 115,2 / 34 px (2) | 0 / 0 | 1 | 8 867 | 10 / 3 | 0 | 0 / 34 | 40 px | absente | 0 |
+| legale | `/cgv` | 11 473 / 12 740 | aucun | 115,2 / 48 px (2) | 0 / 0 | 0 | 9 779 | 1 / 1 | 0 | 1 / 46 | 48 px | absente | 0 |
+| hub | `/services` | 10 956 / 12 945 | 822 | 115,2 / 48 px (5) | 0 / 0 | 2 | 2 719 | 2 / 2 | 0 | 0 / 29 | 48 px | absente | 0 |
+| hub-ressources | `/ressources` | 48 595 / 116 370 | 567 | 115,2 / 48 px (2) | 0 / 0 | 2 | 42 229 | 4 / 3 | 0 | 0 / 28 | 16 px | absente | 0 |
+| remerciement | `/bienvenue/contact` | 2 867 / 3 277 | aucun | 79,2 / 34 px (1) | 0 / 0 | 0 | 1 290 | 4 / 1 | 0 | 0 / 29 | 48 px | absente | 15 |
+| utilitaire | `/plan-du-site` | 16 662 / 20 016 | aucun | 79,2 / 34 px (1) | 0 / 0 | 0 | 14 925 | 0 / 0 | 0 | 0 / 28 | 16 px | absente | 11 |
+| bespoke | `/ressources/templates-n8n` | 16 458 / 19 834 | 548 / 613 | 79,2 / 48 px (3) | 2 / 2 | 1 | 9 266 | 0 / 0 | 0 | 0 / 31 | 16 px | absente | 0 |
+| t-blog | `/blog/agent-ia-gratuit` | 9 676 / 13 319 | 686 | 79,2 / 34 px (6) | 2 / 2 | 0 | 6 597 | 1 / 0 | 0 | 0 / 34 | 48 px | absente | 0 |
+| t-guide | `/ressources/guides/agent-ia-definition` | 16 941 / 20 596 | 611 / 677 | 79,2 / 48 px (4) | 2 / 2 | 2 | 2 664 | 0 / 0 | 0 | 0 / 32 | 16 px | absente | 0 |
+| t-comparatif | `/ressources/comparatifs/n8n-vs-make` | 10 797 / 12 308 | 520 / 586 | 79,2 / 48 px (3) | 2 / 2 | 2 | 2 020 | 0 / 0 | 0 | 0 / 31 | 16 px | absente | 0 |
+| t-outil | `/ressources/outils/grille-taches-a-automatiser` | 7 850 / 11 007 | 424 / 486 | 51,84 / 26 px (2) | 0 / 0 | 2 | 1 858 | 0 / 0 | 0 | 0 / 32 | 16 px | absente | 0 |
+| t-implantation | `/implantations/toulouse` | 9 871 / 10 510 | 592 / 657 | 79,2 / 48 px (4) | 2 / 2 | 2 | 2 194 | 0 / 0 | 0 | 0 / 30 | 16 px | absente | 0 |
+| t-cas-usage | `/cas-usages/support-sav` | 13 892 / 15 864 | 655 / 721 | 79,2 / 48 px (4) | 2 / 2 | 2 | 1 992 | 1 / 0 | 0 | 0 / 31 | 16 px | absente | 0 |
+| g1-make | `/services/automatisation-make` | 11 229 / 12 218 | 478 / 544 | 79,2 / 48 px (3) | 1 / 1 | 2 | 1 325 | 0 / 0 | 0 | 0 / 30 | 16 px | 86 px | 0 |
+| g1-n8n | `/services/automatisation-n8n` | 10 935 / 12 287 | 481 / 546 | 79,2 / 34 px (3) | 0 / 0 | 1 | 1 821 | 1 / 1 | 4 | 0 / 29 | 16 px | 145 px | 0 |
+| g1-applications | `/services/applications-internes` | 12 091 / 13 912 | 526 / 592 | 79,2 / 48 px (4) | 2 / 2 | 3 | 2 161 | 0 / 0 | 0 | 0 / 31 | 16 px | 86 px | 0 |
+| g1-seo | `/services/seo-geo-contenu` | 12 507 / 15 286 | 515 / 580 | 79,2 / 34 px (4) | 0 / 0 | 2 | 2 126 | 0 / 0 | 0 | 0 / 30 | 16 px | 153 px | 0 |
+| g1-support | `/services/agent-support-client` | 12 173 / 14 936 | 460 / 525 | 79,2 / 34 px (3) | 0 / 0 | 2 | 1 573 | 0 / 0 | 0 | 0 / 31 | 16 px | 153 px | 0 |
+| g1-formation-claude | `/formations/claude` | 11 514 / 13 114 | 478 / 544 | 79,2 / 48 px (3) | 1 / 1 | 2 | 1 306 | 0 / 0 | 0 | 0 / 31 | 16 px | 78 px | 0 |
+
+### 1.2 Les trois chiffres de la mission, vérifiés et interprétés
+
+- **Service pilier, 24 232 px à 1440 et 30 202 px à 390** : confirmé (`/services/agents-ia`). Ce n'est pas un défaut de rendu mais de contenu : 21 sections et 4 761 mots (`check-page-rhythm.mjs --report`), contre 1 230 à 1 400 mots pour les étalons G1. Rapporté au plus haut étalon G1, la page fait 1,9 fois sa hauteur à 1440 (12 507 px, `g1-seo`) et 2,0 fois à 390 (15 286 px). Six blocs `editorial-prose`, dont quatre d'affilée juste après la définition, et la preuve n° 1 (`case-card-grid`) au 15e bloc sur 25. La correction relève du lot L2 de `32-` (recette G1 étendue), pas d'un réglage visuel.
+- **Hub ressources, 116 370 px à 390** : confirmé (`/ressources`, 48 595 px à 1440). La grille des ressources est un seul fond uni de 108 610 px à 390 : 207 cartes illustrées en une colonne, soit 525 px par carte (108 610 ÷ 207) et environ 138 écrans de défilement. `ResourcesHub.astro` (1 414 lignes) n'a ni pagination ni mode liste. La correction (DS12) garde toutes les ressources dans le HTML, comme le veut `32-` 3.14 rang 5.
+- **Secteur, CTA à 803 px sur 844 à 390** : confirmé (803 et 804 px, `/secteurs/comptabilite`). Le seuil de 844 px de la règle du hero passe, mais le bandeau cookies commence à 788 px : les deux boutons sont cachés au premier visiteur. À 1440 c'est pire : 865 et 866 px, sous le bandeau (833 px). La cause est l'ordre interne de `hero-sector` : surtitre, H1, lede, puces, puis seulement les boutons. La règle de 844 px ne suffit donc pas : ce plan mesure aussi le bas du CTA contre le haut du bandeau (critère `banniere`, R4).
+
+### 1.3 Budget de hauteur
+
+Hauteurs des 6 étalons G1 (`check-page-rhythm.mjs` exit 0, 0 écart), mesure finale :
+
+| Étalon | 1440 | 390 |
+| --- | --- | --- |
+| `/services/automatisation-make` | 11 229 | 12 218 |
+| `/services/automatisation-n8n` | 10 935 | 12 287 |
+| `/services/applications-internes` | 12 091 | 13 912 |
+| `/services/seo-geo-contenu` | 12 507 | 15 286 |
+| `/services/agent-support-client` | 12 173 | 14 936 |
+| `/formations/claude` | 11 514 | 13 114 |
+
+Budget des pages du modèle 3.2 (services et formations) : le plus haut étalon à 390, 15 286 px, arrondi au millier supérieur : **16 000 px à 390**. Secteur : son ordre a 14 rangs contre 10 (11 avec le rang 4 bis) pour un service ; 15 286 × 14 ÷ 12 ≈ 17 800, arrondi à **18 000 px**, budget provisoire à recaler sur le témoin L5 une fois conforme. Hub ressources : 6 cartes × 525 px + 207 lignes × 72 px + le reste de la page (116 370 − 108 610 = 7 760 px) ≈ 25 800 px, arrondi à **26 000 px**, à remesurer après DS12. Aucun budget n'est posé pour les guides, comparatifs et billets : leur longueur suit le sujet, leur rythme est tenu par R2 (au moins un bloc ink) et par les recettes G7 et G8.
+
+Hors budget aujourd'hui (critère `hauteur`) : service pilier 30 202, secteur 21 363, service autonome 16 818, sous-service 16 662, hub ressources 116 370.
+
+### 1.4 Constats transverses
+
+Comptes tirés de `final/verdict.txt` (`verifie.mjs` sur la mesure finale avec `--cibles`, exit 1, 165 écarts sur 80 mesures) et de `stats.mjs` (annexe B).
+
+- **G1. Trois tailles de H1 à chaque largeur.** 79,2, 115,2 et 51,84 px à 1440 ; 34, 48 et 26 px à 390 : `--text-h1`, `--text-display` et `--text-h2` servent tous trois de H1. 34 mesures sur 80 sont hors du token `--text-h1`. Sources : `HeroSplitMedia.astro:452` (passage à `--text-display` sous 768 px, d'où les H1 de 48 px), `hero-case-study`, `hero-hub-masthead`, `hero-author` et la page légale (`--text-display`), heroes de l'outil, du diagnostic et du contact (51,84 / 26 px).
+- **G2. Titres trop longs, posés sur l'image.** 22 mesures ont un H1 de plus de 3 lignes (jusqu'à 6 à 390 : service autonome, comparatif, actualité, billet témoin) ; à 1440, 11 clés ont plus d'une ligne du H1 posée sur l'encre du média, jusqu'à 3 (`/cas-clients/amploi`, `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme`). Le chevauchement est voulu (`HeroSplitMedia.astro:289-316`) ; c'est son ampleur qui casse la lecture. Compter la boîte de l'image au lieu de son encre en ajoutait 4 à tort (piège 0.2) : secteur, guide, outil et billet mesuré, dont le titre passe sur le fond clair ou teinté du dessin sans toucher le trait.
+- **G3. Bouton caché ou absent au premier écran.** Sous le bandeau cookies : secteur (865 / 803 px), comparatif (875 / 850 px), tarifs (second bouton à 1 014 / 1 110 px), hub `/services` (1 051 / 822 px). Sans bouton de tête alors que `32-` 1.1 en pose un : diagnostic (`APPEL15`), auteur (`APPEL15`), remerciement (`APPEL15`). Légale et utilitaire sont sans CTA par décision (`AUCUN`).
+- **G4. Fonds plats.** À 1440, 17 clés ont moins de deux blocs ink et 8 n'en ont aucun (calculateur ROI, deux billets, actualité, contact, légale, remerciement, utilitaire). 19 clés ont un fond uni de plus de 2 200 px, le pire sur des pages commerciales : cas client 8 349 px, secteur 4 463 px, agence 3 434 px. Deux blocs ink adjacents sur le hub ressources (`manifesto-stmt` puis `hub-nl`).
+- **G5. Italique dans les titres.** 12 types (24 mesures) : accueil, secteur, cas client, démonstration, tarifs, agence, auteur, légale, hub, hub ressources, remerciement et l'étalon `g1-n8n`. Cause : S96 ne neutralise que `i.acc, em.acc` (`src/styles/global.css:120-127`) ; un `<i>` sans classe dans un titre reste en italique serif. Exemples relevés dans le HTML buildé : H1 de `/tarifs` « automatisation et intégration », de `/agence` « Solo », de `/cgv` « Conditions », de `/bienvenue/contact` « reçue », de `/services` « automatiser, développer, conseiller » ; h2 de l'accueil « réelles », « en production », « commencer », « automatiser ».
+- **G6. Le visage de D31 n'est que sur 8 pages.** Photo à 160 px au plus du CTA : implantation Bordeaux (24 / 78 px), contact (32 / 30 px) et les 6 étalons G1 (24 à 153 px). Elle manque sur 10 types où R5 la place : service pilier, sous-service, service autonome, formation, secteur, page audit, LP, tarifs, agence, et l'implantation témoin Toulouse.
+- **G7. Le champ existe déjà.** `founder` est rempli dans 7 contenus (`rg -l '"founder"' src/content` : les 6 étalons G1 et `implantations/bordeaux.json`) et rendu par `HeroSplitMedia.astro` (lignes 39-43) et `HeroMastheadCard.astro` (ligne 51). Les heroes des autres types (`hero-sector`, `engagement-ledger`, `hero-landing`, `AuditHero.astro`, `welcome-section`) ne l'ont pas : DS2.
+- **G8. Longueur.** 5 types au-delà du budget de 1.3.
+- **G9. Deux gouttières mobiles.** Le H1 commence à 16 px du bord sur 30 clés et à 48 px sur 9 (cas client, outil calculateur, billets, actualité, agence, légale, hub `/services`, remerciement), 40 px sur l'auteur : la marge latérale change d'un type à l'autre à 390, et ces pages perdent 64 px de largeur de lecture (`cibles.mjs`, `h1Left`).
+- **G10. Contraste.** 2 types sous AA : secteur (« Formulation de la source », 13 px, `--muted` sur #DDD7C8, 4,26) et l'étalon `g1-n8n` (« Étude publique · Insee », 11 px, `--muted` sur `--ink`, 3,23 ; bouton « Lire l'étude de l'Insee → », 13 px, `--paper` sur `--accent`, 4,02). Un étalon de rythme n'est donc pas un étalon de contraste.
+- **G11. Clavier et cibles.** Focus sans indicateur à 390 sur les 5 champs du calculateur ROI et dans l'iframe du calendrier du contact (`focusMissing`). Cibles : entre 28 et 70 cibles de moins de 24 px par page (fil d'Ariane de 13 px de haut, liens de pied), toutes sauvées par l'espacement de 2.5.8 sauf une (lien d'article de `/cgv`, 294 × 20 px, collé au suivant).
+- **G12. Chrome de gabarit.** La rangée « FR / Édition française / Disponible » (`MastheadRow.astro:38-45`) est présente à 1440 sur 34 clés sur 40 ; S97 ne l'a retirée que de l'accueil. Les sur-titres mono en capitales et les flèches « → » des boutons restent partout ; D32 ne vise que les « flèches de ligne », retirées par S97 du méga-menu et des lignes d'offre.
+- **G13. En-tête fixe sur le contenu** : remerciement (15 px, l'icône est coupée) et plan du site (11 px, le surtitre « Navigation » passe sous l'en-tête) à 390.
+- **Sans écart** : 0 débordement horizontal (80 mesures), 0 erreur de console, 0 reveal resté masqué après défilement à la molette, 0 « § », H1 jamais à opacité nulle ni transformé.
+
+### 1.5 Ce qui marche, à garder
+
+- **Alternance de l'accueil** : 9 blocs, 4 ink, aucun deux ink adjacents, plus long fond uni 1 975 px. C'est la grammaire de fonds à étendre (R2).
+- **Hero de la page audit** : l'aperçu de la cartographie livrée montre ce que le visiteur obtient ; modèle pour tout hero de décision.
+- **Photo et prénom sous les boutons** : implantation Bordeaux (24 px du CTA à 1440) et les 6 étalons G1 (24 à 153 px) ; c'est D31 déjà construite, dans `HeroSplitMedia.astro` et `HeroMastheadCard.astro` (champ `founder`).
+- **Zigzag illustré de la démonstration** : 4 vignettes au moteur B qui alternent avec le texte ; modèle des sections « workflows » des secteurs et des cas d'usage.
+- **Climax ink de la LP** : le coût déjà payé sur fond sombre est le seul passage du site où un chiffre fait événement.
+- **Lecture en trois colonnes des billets** (sommaire, texte, aparté) à 1440.
+- **Illustrations de hero uniques** : 228 contenus, 0 sans hero, 0 dessin partagé (`check-hero-illustrations.mjs`, exit 0).
+- **Aucun débordement horizontal** sur les 40 clés aux deux tailles, aucune erreur de console.
+
+### 1.6 Direction visuelle : neuf règles communes
+
+La marque tient déjà sa matière (affiche sérigraphiée des années 60, papier crème, encre, terracotta, Instrument Serif en emphase, mono en repère). Ce qui manque n'est pas un style, c'est une grammaire appliquée pareil d'un type à l'autre : aujourd'hui chaque gabarit décide seul de sa taille de titre, de ses fonds et de sa place pour le bouton. Les neuf règles ci-dessous sont ce que les fiches appliquent ; chacune a son critère dans `verifie.mjs`.
+
+| Règle | Énoncé | Instrument (`verifie.mjs`) |
+| --- | --- | --- |
+| R1 Premier écran | H1, lede unique, CTA de tête, puis preuves ; le bouton n'est jamais la dernière chose du hero | `cta`, `banniere` |
+| R2 Fonds par rôle | hero et prose sur `--paper` ; réponse directe et preuve 2 sur `--paper-2` ; méthode et outils sur `--paper-3` ; un climax ink (la preuve chiffrée, le coût ou le lead magnet) et une clôture ink ; jamais deux ink adjacents ; aucun fond uni de plus de 2 200 px à 1440 sur une page commerciale (plus haut étalon G1 : 2 161 px) | `fonds` |
+| R3 Titres | H1 de page à `--text-h1` (79,2 px à 1440, 34 px à 390), 3 lignes au plus, une ligne au plus sur l'encre du média ; `--text-display` réservé aux chiffres d'un climax, jamais à un H1 | `hero` |
+| R4 Bandeau cookies | le bas du CTA de tête reste au-dessus du haut du bandeau (833 px à 1440, 788 px à 390) | `banniere` |
+| R5 Visage | photo et prénom de Simon à 160 px au plus du CTA de tête sur les pages dont le CTA de tête est `AUDIT` ou `CONTACT` et dont le hero vend (services, formation, secteur, implantation, audit, LP, tarifs, contact, agence) ; accueil selon Q1 | `photo` |
+| R6 Italique | aucun titre en italique ; 6 éléments en italique au plus dans le corps ; aucun « § » | `italique` |
+| R7 Contraste et focus | texte AA (1.4.3) sur son fond composé ; anneau de focus visible sur les 12 premiers arrêts de tabulation (2.4.7) | `contraste`, `focus` |
+| R8 Cibles et gouttière | aucune cible sous 24 px sans l'espacement de 2.5.8 ; H1 à 16 px du bord à 390 sur toutes les pages | `cibles`, `gouttiere` (avec `--cibles`) |
+| R9 Longueur | budget de hauteur à 390 (section 1.3) ; la prose en trop part dans les guides du silo | `hauteur` |
+
+Ce que ce plan n'ajoute pas : aucun token, aucune police, aucun effet de mouvement nouveau. Les niveaux « sobre, expressive, signature » de `docs/directives/03-awwwards.md` se placent ainsi : sobre partout (R1 à R9), expressive au climax ink de chaque page commerciale, signature réservée au hero de l'accueil (intouché) et au titre qui passe sur l'illustration (gardé, borné à une ligne).
+
+## 2. Fiches par type de page
+
+### 2.0 Index
+
+Une fiche par ligne de la table 1.1 de `32-` (28 lignes, fichier non routé compris). « Page mesurée » est celle des chiffres de la fiche ; quand elle diffère du témoin de lot de `32-` section 6.2, la raison est donnée et le témoin est mesuré lui aussi (clé `t-…`, section 1.1).
+
+| Fiche | Type (32- 1.1) | Routes | Ordre 32- | Page mesurée | Témoin 32- 6.2 | Lot V et page témoin (section 4) | Raison de l'écart |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 2.1 | accueil | 1 | 3.1 | `/` | P1 | V1, `/` | - |
+| 2.2 | service pilier | 12 | 3.2 | `/services/agents-ia` | L2 `/services/automatisation-make` | V4, `/services/automatisation-make` | `agents-ia` est le pire pilier mesuré (21 sections, 4 761 mots) ; le témoin L2 est un étalon G1 (clé `g1-make`) |
+| 2.3 | sous-service | 33 | 3.2 | `/services/agent-qualification-leads` | L2 | V4, `/services/agent-qualification-leads` | sous-service hors G1 (8 écarts de rythme) |
+| 2.4 | service autonome | 15 | 3.2 | `/services/agent-vocal-ia` | L2 | V4, `/services/agent-vocal-ia` | service autonome hors G1 (9 écarts) |
+| 2.5 | secteur | 15 | 3.5 | `/secteurs/comptabilite` | L5, même page | V6, `/secteurs/comptabilite` | - |
+| 2.6 | implantation | 10 | 3.6 | `/implantations/bordeaux` | L7d, `/implantations/toulouse` mesurée aussi | V10, `/implantations/toulouse` | Bordeaux porte déjà la photo (modèle D31) |
+| 2.7 | cas client | 13 | 3.7 | `/cas-clients/amploi` | L6, même page | V7, `/cas-clients/amploi` | - |
+| 2.8 | cas d'usage | 8 | 3.8 | `/cas-usages/centraliser-donnees` | L7d `/cas-usages/support-sav`, mesurée aussi | V10, `/cas-usages/support-sav` | page déjà capturée par le juge |
+| 2.9 | démonstration | 3 | 3.8 | `/demonstrations/site-web-intelligent` | L7d (contenu), aucun témoin nommé | V10, `/demonstrations/site-web-intelligent` | - |
+| 2.10 | guide | 66 | 3.10 | `/ressources/guides/gemini` | L4 `/ressources/guides/agent-ia-definition`, mesurée aussi | V5, `/ressources/guides/agent-ia-definition` | page déjà capturée par le juge |
+| 2.11 | comparatif | 17 | 3.11 | `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | L4 `/ressources/comparatifs/n8n-vs-make`, mesurée aussi | V5, `/ressources/comparatifs/n8n-vs-make` | comparatif protégé, H1 le plus long |
+| 2.12 | outil | 11 | 3.13 | `/ressources/outils/calculateur-roi-ia` | L7a `/ressources/outils/grille-taches-a-automatiser`, mesurée aussi | V8, `/ressources/outils/grille-taches-a-automatiser` | page déjà capturée par le juge |
+| 2.13 | diagnostic | 4 | 3.13 | `/ressources/diagnostics/maturite-ia` | L7a, même page | V8, `/ressources/diagnostics/maturite-ia` | - |
+| 2.14 | billet de blog | 115 | 3.12 | `/blog/acces-agent-ia-identifiants-pme` | L3 `/blog/agent-ia-gratuit`, mesurée aussi | V5, `/blog/agent-ia-gratuit` | page déjà capturée par le juge |
+| 2.15 | actualité | 17 | 3.12 | `/blog/cepd-interet-legitime-ia-lignes-directrices` | L3 | V5, `/blog/cepd-interet-legitime-ia-lignes-directrices` | - |
+| 2.16 | landing page | 7 | 3.9 | `/lp/implementation-ia` | L7b, « une LP témoin » | V9, `/lp/implementation-ia` | - |
+| 2.17 | tarifs | 2 | 3.4 | `/tarifs` | L7c, même page | V9, `/tarifs` | - |
+| 2.18 | contact | 1 | 3.4 | `/contact` | L7c, même page | V9, `/contact` | - |
+| 2.19 | page audit | 3 | 3.3 | `/audit-ia-pme` | L7c, même page | V9, `/audit-ia-pme` | - |
+| 2.20 | formation | 9 | 3.2 | `/formations/agents-ia` | L2 ; étalon G1 `/formations/claude` | V4, `/formations/agents-ia` | formation hors G1 |
+| 2.21 | agence | 4 | 3.15 | `/agence` | L7e, même page | V11, `/agence` | - |
+| 2.22 | auteur | 1 | 3.15 | `/equipe/simon-beros` | L7e, même page | V11, `/equipe/simon-beros` | - |
+| 2.23 | légale | 4 | 3.15 | `/cgv` | L7e (« légale »), P5 | V11, `/cgv` | - |
+| 2.24 | hub / index | 11 | 3.14 | `/services` et `/ressources` | L7e `/ressources` | V11, `/ressources` et `/services` | `/services` est le hub le plus visité des services ; les deux sont mesurés |
+| 2.25 | remerciement | 3 | 3.15 | `/bienvenue/contact` | L7e | V11, `/bienvenue/contact` | - |
+| 2.26 | utilitaire | 1 | 3.15 | `/plan-du-site` | aucun | V11, `/plan-du-site` | - |
+| 2.27 | autre (bespoke) | 2 | 3.14 | `/ressources/templates-n8n` | P3 | V11, `/ressources/templates-n8n` | - |
+| 2.28 | fichier non routé | 6 | 3.15 | aucune (non servi) | aucun | aucun : non servi, hors grille | rien à rendre |
+
+Chaque fiche suit le même format : **Ordre** (rappel de `32-`, non modifié), **Mesures** (`final/mesures.json`, 1440 puis 390), **Diagnostic** (avec la capture), **Cible** (hiérarchie, fonds par rôle, densité, médias, CTA et preuve), **Catalogue** (section à améliorer ou variante DS Studio, par type existant), **Illustrations** (moteur B, `.claude/skills/waimia-illustration/SKILL.md` : SVG écrit puis rendu par `render-svg.mjs`, jamais l'API d'images), **Critères** (chacun avec son instrument). Les règles communes R1 à R9 de la section 1.6 s'appliquent à toutes les fiches ; une fiche ne les répète que quand le type les tient mal. Les critères nommés dans une fiche sont ceux que son lot V doit faire passer au vert en premier ; à la sortie du lot, la clé doit en plus tenir le contrôle complet, `verifie.mjs --types <clé> --cibles cibles.json` exit 0, qui couvre les quatre critères Design de `29-` section 2 pour ce type : 10 (`gf1`, `debord`), 11 (`cta`, `banniere`), 12 (`fonds`, `hero`, `hauteur`, avec `check-page-rhythm.mjs` et `check-hero-illustrations.mjs`) et 13 (`contraste`, `cibles`, `focus`), plus les règles propres à ce plan (`italique`, `photo`, `entete`, `gouttiere`). Les exclusions sont écrites dans le script, pas laissées au lot : `cta` ne s'applique ni à la légale ni à l'utilitaire (`SANS_CTA`), `photo` seulement aux types de `PHOTO` (R5 ; l'accueil n'y entre qu'après Q1), et le budget de hauteur ne vise que les types de `BUDGET_M` (section 1.3).
+
+### 2.1 Accueil
+
+- **Ordre** : 3.1 (v3, d1f67b3b), 9 rangs : l'ordre actuel de `src/pages/index.astro:72-99` (hero, `case-card-grid`, `offer-rail`, `sticky-scroll-storytelling`, `related-links`, `eeat-panel`, `faq-accordion`, BookSession) plus `direct-answer` au rang 2, seul ajout ; page protégée (« agence ia », « claude ia » 7,3) ; P1 ne touche que ce que la grille mesure ; le hero de l'accueil est intouché (directive `docs/directives/01-typo-contraste.md`, veto de Simon sur `hero-home` dans `02-dark-variantes.md`).
+- **Mesures** : hauteur 11 428 / 14 859 px ; CTA du hero à 687 / 543 et 612 px (sous les 788 du bandeau) ; H1 79,2 / 34 px, 3 lignes ; 4 blocs ink en alternance (`hero-a` P, `sec` I, `he-sec` P, `sss` I, `related-links` P, `eep` I, `faq-accordion` P, `book-session` I, `marquee-footer` P) ; plus long fond uni 1 975 px à 1440 ; 4 titres en italique (h2 « réelles », « en production », « commencer », « automatiser », relevés dans `dist/client/index.html`) ; photo de Simon à 8 821 px du CTA à 1440 (bloc de réservation du bas), absente du premier écran.
+- **Diagnostic** (`run4/accueil-d-fold.png`, `accueil-m-fold.png`) : c'est la page la plus juste du site, alternance P/I régulière, CTA visibles. Trois restes contre D32 : les quatre h2 en italique serif (les `<i>` sans classe `.acc` échappent à S96, `src/styles/global.css:120-127`), le défilant `FooterMarquee` (`src/pages/index.astro:36` et `:100`) qui est un bandeau décoratif de l'accueil au sens de D32, et l'absence de la photo de D31 près des boutons du hero.
+- **Cible** : hiérarchie et fonds gardés ; la réponse directe du rang 2 s'insère entre le hero (P) et les cas (I) sur `--paper-2`, en encadré, ce qui garde l'alternance sans deux ink adjacents (suite cible : P, P2, I, P, I, P, I, P, I). Italique des h2 retiré par la règle globale (section 3, DS1), couleur d'accent gardée. Photo et prénom : le hero est sous veto, la photo ne peut donc être posée que par Simon (question en section 5) ; d'ici là, la photo reste dans `book-session`.
+- **Catalogue** : aucune section ; `FooterMarquee` retiré de `src/pages/index.astro` si Simon confirme que D32 le vise (section 5).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types accueil --criteres gf1,debord,cta,banniere,contraste,italique,cibles` exit 0 ; `photo` hors contrôle tant que Simon n'a pas tranché (section 5, Q1) ; capture du premier écran relue : H1 et CTA inchangés au pixel près (comparaison avant et après sur `accueil-d-fold.png`).
+
+### 2.2 Service pilier
+
+- **Ordre** : 3.2, 10 rangs (hero, `proof-bar`, réponse, `deliverables-grid`, 4 bis `related-cards-band`, preuve 1, méthode, `pricing-cards`, preuve 2, `faq-accordion`, clôture).
+- **Mesures** (`/services/agents-ia`) : hauteur 24 232 / 30 202 px, soit 1,9 fois le plus haut étalon G1 à 1440 (12 507) et 2,0 fois à 390 (15 286) ; 25 blocs dont 6 `editorial-prose`, 4 d'affilée en tête (P2, P3, P, P2) ; 3 blocs ink, dont `sec` et `eep` séparés par une seule section ; plus long fond uni 2 771 px ; 21 sections et 4 761 mots, paragraphe le plus long 401 mots, 12 écarts de rythme (`check-page-rhythm.mjs --report`) ; CTA à 676 / 501 et 566 px ; 1 ligne du H1 sur l'illustration à 1440 ; photo absente.
+- **Diagnostic** (`run4/service-pilier-d-fold.png`, tranches `service-pilier-d-full-0.jpg` et `-1.jpg`) : le premier écran tient (H1 de 2 lignes, CTA visibles). Tout le reste est un article : quatre blocs de prose d'affilée après la définition, deux `decision-list`, deux `related-cards-band`, deux clôtures (`cta-final` puis `footer-cta-band`). La page n'a pas de climax : la preuve (`case-card-grid`) arrive au 15e bloc sur 25, après le milieu.
+- **Cible** : la recette G1 étendue (lot L2 de `32-`) : 9 à 11 sections, 1 200 à 1 800 mots. Hiérarchie : hero avec photo (R5), chiffres, réponse en encadré P2, livrables P, sous-services en cartes P2, preuve 1 en ink (climax unique, `metric-shift` ou `case-split`), méthode P3, prix P, preuve 2 P2, FAQ P, clôture ink. La prose excédentaire part dans les guides du silo (32- 3.2, une seule source).
+- **Catalogue** : `editorial-prose` n'est plus un rang de la recette ; `related-cards-band` une seule fois (4 bis) ; `cta-final` retiré au profit de la seule clôture. Aucune variante nouvelle.
+- **Illustrations** : hero existant gardé (228 heros uniques, `check-hero-illustrations.mjs`) ; aucune autre.
+- **Critères** : `check-page-rhythm.mjs` vert avec `agents-ia` dans la liste étendue (instrument du lot L2) ; `verifie.mjs --types service-pilier` exit 0, dont `hauteur` (390 ≤ 16 000), `photo` (≤ 160 px du CTA) et `fonds` (plus long fond uni ≤ 2 200 px à 1440, au moins 2 blocs ink non adjacents).
+
+### 2.3 Sous-service
+
+- **Ordre** : 3.2.
+- **Mesures** (`/services/agent-qualification-leads`) : hauteur 15 002 / 16 662 px (au-dessus du budget de 16 000 à 390) ; 13 sections, 1 712 mots, 8 écarts de rythme ; hero `hero-masthead-card`, H1 34 px sur 2 lignes à 390 ; CTA à 685 / 490 et 556 px ; 3 blocs ink (`sec`, `eep`, `footer-cta`) dont deux clôtures (`cta-final` puis `footer-cta`) ; photo absente.
+- **Diagnostic** (`run4/sous-service-m-fold.png`) : premier écran sain. Le gabarit diffère de son pilier (`hero-masthead-card` contre `hero-split-media`), ce qui est voulu (air de famille, pas copie). Défauts de rythme : `comparison-duo` et `decision-list` entre réponse et livrables, prix après `eep`, double clôture.
+- **Cible** : recette G1. Photo sous les CTA par le champ `founder`, que `hero-masthead-card` porte déjà (`src/components/sections/HeroMastheadCard.astro`, comme `g1-n8n` dont la photo est à 145 px du CTA à 390).
+- **Catalogue** : aucun changement de type ; contenu à recomposer (lot P1).
+- **Illustrations** : aucune.
+- **Critères** : `check-page-rhythm.mjs` vert ; `verifie.mjs --types sous-service` exit 0.
+
+### 2.4 Service autonome
+
+- **Ordre** : 3.2.
+- **Mesures** (`/services/agent-vocal-ia`) : H1 de 82 caractères sur 5 lignes à 1440 et 6 lignes à 48 px à 390 ; 2 lignes du H1 sur l'illustration à 1440 ; CTA à 811 px à 1440 (22 px au-dessus du bandeau) et 640 / 705 px à 390 ; hauteur 15 256 / 16 818 px ; 2 blocs ink seulement ; 14 sections, 2 020 mots, 9 écarts.
+- **Diagnostic** (`run4/service-autonome-d-fold.png`) : le titre de cinq lignes traverse le motif de points de l'illustration ; la lecture se casse sur deux lignes, et le CTA tombe au ras du bandeau. Cause : le H1 porte la promesse entière (« un standard qui décroche, une personne qui garde la main »), qui est un lede. À 390, `HeroSplitMedia.astro:452` passe le titre à `--text-display` (48 px), d'où 6 lignes.
+- **Cible** : H1 de 3 lignes au plus aux deux tailles : la requête dans le H1, la promesse dans le lede (un seul lede). H1 à `--text-h1` à 390 (34 px, section 3, DS3). Recouvrement d'une ligne au plus.
+- **Catalogue** : `hero-split-media` (DS3) ; contenu du H1 au lot P1, requête gardée (table 2.2 de `32-`).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types service-autonome --criteres gf1,cta,banniere,hero` exit 0 (`hero` : H1 ≤ 3 lignes, recouvrement ≤ 1 ligne) ; `check-page-rhythm.mjs` vert.
+
+### 2.5 Secteur
+
+- **Ordre** : 3.5, 14 rangs ; deux changements de `32-` : réponse directe au rang 2, `trust-badges-band` avant la clôture (rang 13).
+- **Mesures** (`/secteurs/comptabilite`) : CTA du hero à 865 et 866 px à 1440, sous le bandeau (833) et hors du premier écran (900) ; à 390, CTA à 803 et 804 px, sous le bandeau (788) : le seuil de 844 passe, le bouton est pourtant caché au premier visiteur ; 1 ligne du H1 sur l'encre de l'image à 1440 (« d'expertise comptable », 2 dans sa boîte) ; hauteur 17 425 / 21 363 px ; 6 `editorial-prose` d'affilée sur le même fond, soit le plus long fond uni des pages commerciales (4 463 px à 1440, 6 012 à 390) ; 2 blocs ink ; `trust-badges` après `footer-cta` ; 6 éléments en italique dont 2 h2 (« cas », « quotidien ») ; 4 textes sous AA (« Formulation de la source », 13 px, #67615D sur #DDD7C8, 4,26) ; 31 cibles de moins de 24 px à 390 (dont le fil d'Ariane, 13 px de haut), toutes sauvées par l'espacement de 2.5.8 (0 échec).
+- **Diagnostic** (`run4/secteur-d-fold.png`, `secteur-m-fold.png`, tranche `secteur-d-full-0.jpg`) : le hero empile surtitre, H1, lede, puces, puis CTA : le bouton est la dernière chose du hero, sous la ligne de flottaison à 1440. La seconde moitié est un mur de prose uniforme. Le fil d'Ariane passe par « Services » au lieu de « Secteurs » (à vérifier dans `src/lib/templates/sector.ts`, lot L5).
+- **Cible** : CTA avant les puces dans `hero-sector` ; bas du CTA ≤ 760 px à 390 et ≤ 800 px à 1440 (R4). Fonds : hero P, réponse P2, douleurs P, workflows en zigzag P2, méthode P3, marché en ink (climax chiffré, `metric-callout-band`), cas P, offre P2, outils P3, réglementation en encadré P2 (variante L9e), FAQ P, maillage P2, confiance P3, clôture ink. Les 6 blocs de prose deviennent : réglementation (encadré), et le reste dans le guide du métier.
+- **Catalogue** : `hero-sector` (ordre interne CTA puis puces, champ `founder`, DS4 et DS2) ; `editorial-prose` variante encadrée (L9e de `32-`) ; contraste de la légende de source (DS6).
+- **Illustrations** : aucune nouvelle pour le hero ; une par workflow de `feature-zigzag` (3 à 4 vignettes 4:3, duotone, sur le modèle de la démonstration), dessinées au lot P2 pour les 15 secteurs, à raison d'une scène métier par vignette (pièce comptable qui passe d'une pile à un classeur, relance de client, rapprochement bancaire), relues à 300 px de large.
+- **Critères** : `verifie.mjs --types secteur` exit 0, dont `banniere`, `contraste`, `italique`, `fonds` (plus long fond uni ≤ 2 200 px à 1440) et `hauteur` (390 ≤ 18 000, budget provisoire : 14 rangs contre 10 pour un service, 15 286 × 14 ÷ 12 ≈ 17 800) ; ordre des sections relu dans le HTML buildé (`trust-badges-band` avant `footer-cta-band`).
+
+### 2.6 Implantation
+
+- **Ordre** : 3.6, 9 rangs.
+- **Mesures** (`/implantations/bordeaux`) : CTA à 631 / 456 et 521 px ; photo de Simon à 24 px du CTA à 1440 et 78 px à 390 ; 1 seul bloc ink (`footer-cta`) ; plus long fond uni 2 606 px ; hauteur 10 370 / 10 972 px ; 1 ligne du H1 sur l'image à 1440.
+- **Diagnostic** (`run4/implantation-d-fold.png`) : c'est le modèle de D31 sur le site (photo ronde, prénom, phrase, sous les boutons). La suite est plate : 3 `editorial-prose`, un seul ink, en clôture.
+- **Cible** : un climax ink sur la preuve (rang 4, `case-card-grid` en ink) ; réponse directe en P2 ; « zone d'intervention » en `editorial-prose` (puis la section « Preuve locale » de L9d quand elle existe).
+- **Catalogue** : aucune variante ; L9d de `32-`.
+- **Illustrations** : aucune ; pas de monument de ville dessiné (rien de local inventé, `32-` 3.6).
+- **Critères** : `verifie.mjs --types implantation,t-implantation` exit 0 (Toulouse comprise), dont `fonds` (2 blocs ink au moins).
+
+### 2.7 Cas client
+
+- **Ordre** : 3.7, 17 rangs ; ajouts de `32-` : `direct-answer` et `used-service-callout`.
+- **Mesures** (`/cas-clients/amploi`) : H1 à 115,2 px (`--text-display`) à 1440, 3 lignes, toutes trois sur l'encre de l'image (43 794 px² recouverts, le plus fort recouvrement mesuré avec le comparatif) ; à 390, 48 px sur 5 lignes ; 19 blocs : 15 sur `--paper`, 3 sur `--paper-2` ou `--paper-3`, 1 seul ink (`footer-cta`) : plus long fond uni 8 349 px à 1440 et 9 851 à 390 ; 6 italiques dont 2 h2 (« livré », « seules ») ; CTA à 699 / 586 px ; H1 à 48 px du bord à 390 (gouttière de 16 px ailleurs).
+- **Diagnostic** (`run4/cas-client-d-fold.png`, tranche `cas-client-d-full-0.jpg`) : la preuve la plus forte du site (Astro, PageSpeed 100) se lit comme un long article beige. Le hero montre une image raster hors sujet (une foule) sous un titre de 115 px dont les trois lignes la traversent : « 100/100 » s'écrit sur les visages, et le seul bouton arrive à 699 px, sous le titre. Les chiffres du résultat (`stat-block`) sont noyés au 11e bloc, sur le même fond que le reste.
+- **Cible** : H1 à `--text-h1` (79,2 / 34 px), recouvrement d'une ligne au plus. Climax : `metric-shift` (rang 12) en ink, chiffres en `--text-display` sur fond sombre (le seul endroit où la taille monumentale sert). Fonds : repère et hero P, réponse P2, provenance et auteur P, contexte et problèmes P2, méthode P3, livrables P, récit P, captures (`site-showcase`) P2, résultat ink, outils P3, service utilisé P2, FAQ P, cartes P2, clôture ink.
+- **Catalogue** : `hero-case-study` (taille du titre au token `--text-h1`, DS3 ; marges mobiles, DS8) ; `used-service-callout` ajouté par le modèle `case-study.ts` (L6).
+- **Illustrations** : nouveau hero au moteur B pour Amploi, panoramique 7:3, duotone : une fenêtre de navigateur ouverte sur un site, une jauge circulaire pleine à côté, une silhouette qui la regarde de dos (pas de col en V), sans lettre ni chiffre dessiné. Même règle pour les 13 cas clients au lot P2 : une scène tirée du `problem-statement` de chaque cas, jamais une photo de banque d'images.
+- **Critères** : `verifie.mjs --types cas-client --cibles cibles.json` exit 0, dont `hero`, `fonds`, `italique` et `gouttiere` ; `check-hero-illustrations.mjs` vert (dessin unique) ; relecture de l'illustration réduite à 300 px.
+
+### 2.8 Cas d'usage
+
+- **Ordre** : 3.8, 9 rangs (hors gabarit aujourd'hui).
+- **Mesures** (`/cas-usages/centraliser-donnees`) : séquence `hsm` P, `editorial-prose` P2, `comparison-duo` P, `author-byline` P, `cta-final` I, `related-cards-band` P2, `faq-accordion` P, `related-links` P3, `footer-cta` I : deux CTA ink séparés par trois sections, dont le premier à mi-page avant toute preuve ; hauteur 7 884 / 8 782 px ; CTA à 762 / 657 et 723 px ; photo absente.
+- **Diagnostic** (`run4/cas-usage-d-fold.png`) : page courte et propre, mais sans preuve ni solution montrée : le rang 4 (`feature-zigzag`) et le rang 5 (preuve) manquent ; `cta-final` arrive avant d'avoir donné une raison.
+- **Cible** : ordre 3.8 tel quel ; une seule clôture ink ; `feature-zigzag` en P2 avec 3 vignettes ; preuve en P avec carte de cas.
+- **Catalogue** : aucune variante.
+- **Illustrations** : 3 vignettes 4:3 par cas d'usage (8 pages, 24 vignettes au lot P2), même grammaire que la démonstration.
+- **Critères** : `verifie.mjs --types cas-usage,t-cas-usage` exit 0 ; `fonds` : aucun bloc ink avant la preuve.
+
+### 2.9 Démonstration
+
+- **Ordre** : 3.8 (4 rangs).
+- **Mesures** (`/demonstrations/site-web-intelligent`) : hauteur 8 903 / 9 992 px ; 1 bloc ink ; 2 italiques dont 1 h2 (« site qui travaille ») ; CTA à 679 / 538 et 604 px.
+- **Diagnostic** (`run4/demonstration-d-fold.png`) : le zigzag de 4 illustrations est le meilleur passage illustré du site. Le hero, en revanche, porte un dessin au trait générique qui ne montre pas ce que la démonstration montre.
+- **Cible** : le hero montre l'objet démontré (rang 1 de `32-` : « ce que montre la démonstration »). Les trois démonstrations restent hors index.
+- **Catalogue** : `media-block` (rang 2) au lieu du seul zigzag si une vidéo ou des captures réelles existent ; sinon zigzag gardé.
+- **Illustrations** : un hero au moteur B par démonstration (3), 7:3, tritone autorisé (le bleu #75B0D7 est une couleur d'illustration, pas l'accent de D28).
+- **Critères** : `verifie.mjs --types demonstration` exit 0 ; `check-hero-illustrations.mjs` vert.
+
+### 2.10 Guide
+
+- **Ordre** : 3.10 (v3), 12 rangs, hero `hero-essay` avec `APPEL15`, clôture `cta-band` en `LEAD` au rang 12 (`footer-cta-band` en `AUDIT` pour les trois guides en exception de la section 1.2).
+- **Mesures** (`/ressources/guides/gemini`) : H1 de 4 lignes à 48 px à 390 ; à 1440, 2 lignes du H1 dans la boîte de l'image, aucune sur son encre (« entreprise : » et « de l'IA de » finissent sur le fond teinté du dessin, un panneau beige au bord visible à 605 px, sans toucher le trait) ; CTA à 702 et 771 px à 1440, 613 / 679 à 390 ; hauteur 16 737 / 19 957 px ; 22 blocs, 2 ink (lead magnet et clôture). Libellé du CTA de 15 minutes : « …sur Claude en entreprise » sur un guide Gemini (`src/lib/quick-call.ts:48`).
+- **Diagnostic** (`run4/guide-d-fold.png`) : le hero est un hero de service (`hero-split-media`), pas le `hero-essay` de 3.10 ; le libellé de l'appel ne colle pas au sujet. Le corps alterne correctement prose et tableaux (P/P2) ; deux `related-cards-band` et un `cta-band` s'empilent avant la FAQ.
+- **Cible** : hero essay (titre, lede, auteur, date, `APPEL15`), sommaire cliquable (L9a), « En bref » (L9b), sources datées (L9c), lead magnet en ink à mi-page (rang 6, le seul ink avant la clôture).
+- **Catalogue** : L9a, L9b, L9c de `32-` ; `src/lib/quick-call.ts:48` lit le sujet de la page et non un sujet fixe (DS10).
+- **Illustrations** : hero existant gardé.
+- **Critères** : `verifie.mjs --types guide,t-guide` exit 0 ; libellé du CTA de 15 minutes relu dans le HTML buildé de 3 guides de silos différents.
+
+### 2.11 Comparatif
+
+- **Ordre** : 3.11 (v3), 11 rangs, `hero-editorial-masthead` ou `hero-essay`, clôture `cta-band` en `LEAD` au rang 11 (`footer-cta-band` en `AUDIT` pour les trois comparatifs en exception).
+- **Mesures** (`/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme`) : H1 de 81 caractères, 4 lignes à 1440 (3 sur l'encre de l'image) et 6 lignes à 48 px à 390 ; CTA à 806 et 875 px à 1440 (le second sous le bandeau et hors écran), 784 et 850 px à 390 (le second au-delà de 844) ; hauteur 16 722 / 21 278 px ; 5 `ed-table-block`.
+- **Diagnostic** (`run4/comparatif-m-fold.png`) : premier écran occupé par le titre ; le second bouton n'est pas visible. Page protégée (« quelle ia choisir en 2026 », 7,6) : H1 et title restent (32- 2.6), la correction passe par la taille.
+- **Cible** : H1 à 34 px à 390 (DS3), soit 4 lignes estimées au lieu de 6 ; CTA de tête unique (`APPEL15`) ; verdict (`direct-answer`) en P2 juste sous le hero, en encadré ; tableaux en P/P2 alternés gardés.
+- **Catalogue** : `hero-editorial-masthead` (jamais utilisé, 32- 3.17) à essayer sur le témoin L4 `n8n-vs-make` ; DS3.
+- **Illustrations** : aucune nouvelle.
+- **Critères** : `verifie.mjs --types comparatif,t-comparatif` exit 0, dont `cta`, `banniere` et `hero`.
+
+### 2.12 Outil
+
+- **Ordre** : 3.13 (v3), 9 rangs, `hero-lead-magnet` à rebrancher (L7a), clôture `cta-band` en `LEAD` (renvoi au formulaire du rang 6).
+- **Mesures** (`/ressources/outils/calculateur-roi-ia`) : hero `hero-essay`, H1 à 51,84 / 26 px (`--text-h2` employé en H1) ; aucun bloc ink ; plus long fond uni 5 458 / 7 326 px ; CTA à 554 / 565 px ; à 390, les 5 champs du calculateur reçoivent le focus clavier sans aucun indicateur (`focusMissing`, WCAG 2.4.7) ; H1 à 48 px du bord.
+- **Diagnostic** (`run4/outil-d-fold.png`) : l'illustration est réduite à une vignette coincée entre H1 et CTA ; la ressource ne se voit pas (pas de couverture ni d'aperçu). Le calculateur vit dans le même bloc que le hero (`essay`, 5 458 px de `--paper` au sens de la mesure) : sa bande teintée intérieure est la seule variation de fond avant la FAQ, et la page n'a aucun bloc ink.
+- **Cible** : `hero-lead-magnet` avec couverture de la ressource ou aperçu de pages (L9g), H1 au token `--text-h1`, formulaire (rang 6) en ink.
+- **Catalogue** : `hero-lead-magnet` + champ d'aperçu (L9g) ; `fit-columns` et `inclusions-list` (jamais utilisées, 32- 3.17).
+- **Illustrations** : une couverture par outil (11), format portrait 3:4 posé de biais sur le fond, duotone, titre en vrai texte HTML par-dessus (jamais de lettres dessinées).
+- **Critères** : `verifie.mjs --types outil,t-outil --cibles cibles.json` exit 0, dont `hero` (taille du H1 au token), `fonds`, `focus` (anneau sur les champs, DS11) et `gouttiere` ; e2e du formulaire (lot L7a).
+
+### 2.13 Diagnostic
+
+- **Ordre** : 3.13 (v3), 5 rangs (le hero d'appel est ajouté par la page, `src/pages/ressources/diagnostics/[...slug].astro:63`) ; clôture `footer-cta-band` en `LEAD` (résultat détaillé par e-mail), `/audit-ia-pme` en lien secondaire.
+- **Mesures** (`/ressources/diagnostics/maturite-ia`) : aucun CTA de tête détecté ; H1 à 51,84 / 26 px ; 70 cibles de moins de 24 px à 390 (les choix du questionnaire), toutes sauvées par l'espacement (0 échec 2.5.8) ; 5 italiques ; 1 bloc ink.
+- **Diagnostic** (`run4/diagnostic-m-fold.png`) : le H1 est plus petit que les titres de section ; l'appel de 15 minutes posé par `withQuickCallHero` n'est pas un bouton stylé dans le bloc du titre. Les réponses du questionnaire passent le niveau AA (24 px ou espacement) mais restent loin des 44 px de 2.5.5 : sur l'outil lui-même, c'est la cible AAA qu'il faut viser.
+- **Cible** : H1 au token ; bouton `APPEL15` visible au premier écran ; chaque réponse du questionnaire en cible de 44 px de haut (ligne entière cliquable).
+- **Catalogue** : `diagnostic-stages` (cibles), hero du diagnostic (DS9).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types diagnostic` exit 0, dont `cta` et `cibles` ; e2e du parcours complet au clavier (2.4.7).
+
+### 2.14 Billet de blog
+
+- **Ordre** : 3.12, 7 rangs, modèle `essay`.
+- **Mesures** (`/blog/acces-agent-ia-identifiants-pme`) : H1 sur 3 lignes à 1440, 2 dans la boîte de l'image et aucune sur son encre ; billet témoin `/blog/agent-ia-gratuit` : 2 lignes sur l'encre (« essayer, leurs limites réelles et », « le moment de passer au payant ») ; 5 lignes à 34 px à 390 ; aucun bloc ink ; plus long fond uni 9 702 / 14 053 px ; photo de l'auteur à 269 px du CTA à 1440 ; H1 à 48 px du bord à 390.
+- **Diagnostic** (`run4/blog-d-fold.png`, `run4/t-blog-d-fold.png`) : la lecture en trois colonnes (sommaire, texte, aparté) fonctionne. Le hero `hero-essay` pose l'illustration en `object-fit: contain` et `mix-blend-mode: multiply` dans une boîte de 44 % de large sur toute la hauteur du hero (`src/components/sections/HeroCentered.astro:982-994`) : le défaut dépend donc du dessin. Sur le billet mesuré, le dessin est une vignette à droite et le titre reste sur le crème ; sur le billet témoin, l'aplat terracotta remonte sous les deux dernières lignes du titre. Le gabarit ne garantit rien, chaque nouvelle illustration peut casser le titre.
+- **Cible** : titre hors de l'encre de l'image (dessin sous le titre ou à droite, aplat arrêté sous la dernière ligne) ; lead magnet (rang 4) en ink, seul bloc sombre avant la clôture ; réponse directe en encadré P2.
+- **Catalogue** : `hero-essay` (DS3, recouvrement) ; modèle `essay.ts` (L3).
+- **Illustrations** : 115 billets, heros uniques déjà vérifiés ; aucune nouvelle.
+- **Critères** : `verifie.mjs --types blog,t-blog --cibles cibles.json` exit 0, dont `hero` (recouvrement ≤ 1 ligne), `fonds` (au moins 1 bloc ink) et `gouttiere`.
+
+### 2.15 Actualité
+
+- **Ordre** : 3.12.
+- **Mesures** (`/blog/cepd-interet-legitime-ia-lignes-directrices`) : H1 sur 6 lignes à 390 ; 2 lignes sur l'encre de l'image à 1440 (« les lignes directrices finales du » et « CEPD changent pour une PME ») ; aucun bloc ink ; plus long fond uni 6 634 / 9 943 px.
+- **Diagnostic** (`run4/actualite-d-fold.png`) : même gabarit que le billet, mêmes défauts ; une actualité n'est pas distinguée d'un billet (aucune date mise en avant au premier écran).
+- **Cible** : celle du billet, plus la date de l'événement en surtitre mono (`masthead-bar`).
+- **Catalogue** : comme 2.14.
+- **Illustrations** : aucune nouvelle.
+- **Critères** : `verifie.mjs --types actualite` exit 0.
+
+### 2.16 Landing page
+
+- **Ordre** : 3.9, 13 emplacements (`LANDING_SLOTS`, `src/lib/templates/landing.ts:62-76`).
+- **Mesures** (`/lp/implementation-ia`) : hero `hero-split-media` sans illustration ni `media_src` : la colonne droite (`grid-template-columns: 1.05fr 0.95fr`, `HeroSplitMedia.astro:159`) reste vide ; H1 sur 4 lignes à 1440 et 5 à 390 ; CTA à 682 / 522 px ; 2 blocs ink ; 4 italiques ; pas de photo.
+- **Diagnostic** (`run4/landing-d-fold.png`) : la moitié droite du premier écran est blanche. Le climax ink du coût déjà payé est réussi. La route retire seulement la rangée de masthead (`src/pages/lp/[...slug].astro:6`) : le menu complet (6 entrées et leurs méga-menus), le bouton d'en-tête et le pied du site restent (1 `header.hdr`, 1 `footer.ft` dans le HTML servi), soit autant de sorties sur une page reçue par e-mail à froid.
+- **Cible** : `hero-landing` de 3.9 avec CTA vers le formulaire et la photo de Simon (décision : CONTACT, page de décision) ; repli de `hero-split-media` sans média sur une colonne (DS5) ; en-tête réduit au logo et au bouton d'audit, pied réduit aux mentions légales, si Simon le tranche (Q5 ; par défaut, menu et pied gardés).
+- **Catalogue** : `hero-landing` n'a aucun champ média ni `founder` (`packages/ds-kernel/src/sections/hero-landing/schema.ts`) : variante DS2 ; DS5.
+- **Illustrations** : une par LP (7), 7:3, tirée du bénéfice du H1.
+- **Critères** : `verifie.mjs --types landing --criteres gf1,cta,banniere,photo,hero,italique` exit 0 ; capture relue : aucune colonne vide.
+
+### 2.17 Tarifs
+
+- **Ordre** : 3.4 (`masthead-bar`, `direct-answer` à ajouter, `engagement-ledger`, `pricing-cards`, `cost-already-paid` sous condition, `case-card-grid`, `faq-accordion`, `footer-cta-band`).
+- **Mesures** : H1 « Tarif agence IA : <i>automatisation et intégration</i> pour PME » en italique (`src/data/pages/tarifs.json`, section `engagement-ledger`) ; CTA à 753 et 1 014 px à 1440 ; 631 et 1 110 px à 390 : le second bouton hors écran ; 1 bloc ink ; plus long fond uni 2 738 / 4 369 px.
+- **Diagnostic** (`run4/tarifs-d-fold.png`) : premier écran sur une seule colonne, moitié droite vide : H1 de 3 lignes dont deux en italique serif, puis un lede de 5 lignes qui donne les cinq prix en prose (audit gratuit, sprint à 999 € HT, pilote dès 2 000 € HT, maintenance dès 99 € HT par mois, régie à 99 € HT de l'heure). Les prix se lisent mais ne se comparent pas : aucune carte de prix au premier écran, et le second bouton tombe à 1 014 px, sous la ligne de flottaison.
+- **Cible** : réponse directe avec la fourchette de prix au premier écran (rang 2) ; `pricing-cards` en P2 juste après les engagements ; coût déjà payé en ink seulement avec hypothèses sourcées ; photo près du CTA CONTACT.
+- **Catalogue** : `engagement-ledger` (italique du H1 par DS1, champ `founder` par DS2) ; L9f pour le coût interactif.
+- **Illustrations** : aucune (page de chiffres).
+- **Critères** : `verifie.mjs --types tarifs` exit 0 ; `check-pricing` vert (prix à source unique).
+
+### 2.18 Contact
+
+- **Ordre** : 3.4, organism ContactConversion (#rdv) puis ContactForm (#message), ordre réel gardé.
+- **Mesures** : onglets « Réserver l'audit » et « Écrire un message » au premier écran à 390 (`switchBottom`), calendrier visible dès 400 px ; photo de Simon à 32 / 30 px ; H1 à 51,84 / 26 px ; à 390, les 4 premiers arrêts de tabulation après les onglets tombent dans l'iframe du calendrier sans indicateur visible.
+- **Diagnostic** (`run4/contact-m-fold.png`) : page juste dans sa structure. L'embed de calendrier impose ses gris froids (cases de jours grises sur fond blanc) hors de la palette crème.
+- **Cible** : H1 au token `--text-h1` ; embed Cal thémé aux couleurs du site si l'embed l'accepte (thème et couleur de marque de Cal, à vérifier dans la documentation de Cal avant toute configuration) ; sinon cadre `--paper` autour du calendrier.
+- **Catalogue** : organism `src/components/ui/organisms/conversion/ContactConversion.astro` (pas une section cataloguée).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types contact` exit 0 (le critère `cta` lit `switchBottom` ≤ 788 ; `focus` : l'iframe reçoit un cadre de focus visible, DS11) ; capture relue du calendrier.
+
+### 2.19 Page audit
+
+- **Ordre** : 3.3, 9 rangs.
+- **Mesures** (`/audit-ia-pme`) : CTA à 736 / 525 et 594 px ; 2 blocs ink ; photo absente ; hauteur 13 001 / 16 737 px.
+- **Diagnostic** (`run4/audit-d-fold.png`) : le hero montre un aperçu de la cartographie livrée : c'est le meilleur hero de conversion du site. La photo de D31 manque sur la page qui vend un rendez-vous avec Simon (S95 l'attendait).
+- **Cible** : photo et prénom sous les boutons (S95) ; `fit-columns` (rang 5) en P2 ; déroulé des 45 minutes en P3.
+- **Catalogue** : organism `src/components/ui/organisms/audit/AuditHero.astro` : champ `founder` (DS2) ; `fit-columns` (jamais utilisée).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types audit` exit 0, dont `photo`.
+
+### 2.20 Formation
+
+- **Ordre** : 3.2 (CTA `CONTACT`).
+- **Mesures** (`/formations/agents-ia`) : H1 sur 1 ligne à 1440 ; CTA à 610 et 680 / 477 et 543 px ; 2 blocs ink ; photo absente ; étalon G1 `/formations/claude` : photo à 94 / 78 px.
+- **Diagnostic** (`run4/formation-d-fold.png`) : premier écran sain ; écart à l'étalon : pas de `proof-bar` ni de photo, deux `ed-table-block` et deux `editorial-prose` au lieu de livrables et méthode.
+- **Cible** : l'étalon `formations/claude`.
+- **Catalogue** : aucune variante ; `course-catalog-table` pour le hub `/formations` (rang 4 bis).
+- **Illustrations** : aucune.
+- **Critères** : `check-page-rhythm.mjs` vert avec la page dans la liste ; `verifie.mjs --types formation` exit 0.
+
+### 2.21 Agence
+
+- **Ordre** : 3.15 (`hero-split-media`, `about-story-split`, `team-bio-grid`, `method-timeline`, `case-card-grid`, `footer-cta-band`) ; page protégée, title et H1 gardés.
+- **Mesures** : hero `hero-hub-stats` ; H1 « Un studio de développement IA. <i>Solo</i>, et assumé. » ; 8 italiques dont 4 titres ; 1 bloc ink ; hauteur 9 583 / 8 848 px.
+- **Diagnostic** (`run4/agence-d-fold.png`) : page institutionnelle sans visage alors qu'elle dit « Solo » : la personne n'apparaît pas au premier écran.
+- **Cible** : `hero-split-media` avec le portrait `simon-beros.webp` en média (le visage est le sujet) ; `about-story-split`, `team-bio-grid` (une seule personne réelle) ; italique retiré (DS1).
+- **Catalogue** : `about-story-split`, `team-bio-grid` (jamais utilisées, 32- 3.17).
+- **Illustrations** : aucune ; la photo est le média.
+- **Critères** : `verifie.mjs --types agence --cibles cibles.json` exit 0, dont `italique`, `photo`, `fonds` (plus long fond uni 3 434 px aujourd'hui) et `gouttiere` (H1 à 48 px du bord à 390).
+
+### 2.22 Auteur
+
+- **Ordre** : 3.15 (`hero-author`, `signed-writing-list`, `publications-panel`, `footer-cta-band` en `APPEL15`).
+- **Mesures** : aucun CTA de tête ; H1 à 115,2 px ; 10 italiques dont 3 titres ; 1 bloc ink ; hauteur 15 659 / 19 840 px ; plus long fond uni 8 867 / 12 491 px.
+- **Diagnostic** (`run4/auteur-d-fold.png`) : la photo détourée est coupée net en bas, sans cadre ; aucun moyen de parler à l'auteur avant la fin.
+- **Cible** : `APPEL15` au premier écran ; photo dans un cadre `--paper-2` à bord franc ; H1 au token.
+- **Catalogue** : `hero-author` (CTA, cadre de la photo, DS9).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types auteur` exit 0, dont `cta` et `italique`.
+
+### 2.23 Légale
+
+- **Ordre** : 3.15 (`trust-legal-section`, `editorial-prose`) ; hors grille marketing, CTA `AUCUN`.
+- **Mesures** (`/cgv`) : H1 « <i>Conditions</i> de vente. » à 115,2 px ; 1 échec 2.5.8 à 390 (lien d'article de 20 px de haut, collé au suivant) ; H1 à 48 px du bord ; aucun bloc ink ; plus long fond uni 9 779 px à 1440.
+- **Diagnostic** (`run4/legale-d-fold.png`) : titres d'article géants pour un texte de référence ; l'italique décorative contredit D32.
+- **Cible** : H1 au token, titres d'article à `--text-h3`, colonne `--wrap-prose`, sommaire des articles.
+- **Catalogue** : `trust-legal-section` (jamais utilisée, 32- 3.17).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types legale --cibles cibles.json --criteres gf1,debord,contraste,italique,cibles,gouttiere` exit 0.
+
+### 2.24 Hub / index
+
+- **Ordre** : 3.14 (v3 : `hero-hub-masthead`, `editorial-prose`, `article-grid` de six, `editorial-split-grid`, `list-index-section` « liste complète filtrable », `lead-capture-band`, `related-links`, clôture `cta-band` en `LEAD`) ; le hub `/formations` suit 3.2, pas 3.14.
+- **Mesures** : `/services` : CTA à 1 051 px à 1440 (hors écran), 822 px à 390 (sous le bandeau) ; H1 à 115,2 / 48 px, 5 lignes à 390 ; titre en italique. `/ressources` : 116 370 px à 390 et 48 595 à 1440 ; le plus long fond uni fait 108 610 px à 390 (la grille des 207 ressources) ; 4 italiques dont 3 titres.
+- **Diagnostic** (`run4/hub-d-fold.png`, `run4/hub-ressources-m-fold.png`) : `/services` présente un titre monumental sans bouton visible. `/ressources` affiche 207 cartes illustrées l'une sous l'autre à 390 (environ 525 px par carte : 108 610 ÷ 207) : 138 écrans de défilement.
+- **Cible** : `/ressources` suit 3.14 à la lettre : six cartes illustrées (`article-grid`), puis la liste complète en lignes compactes (`list-index-section`, titre, type, date, environ 72 px par ligne), filtrable, tout le HTML servi (aucune pagination, aucune ressource cachée aux moteurs). Estimation : 6 cartes × 525 + 207 lignes × 72 + reste de la page (7 760 px) ≈ 25 800 px à 390, soit 4,5 fois moins. `/services` : H1 au token, CTA au premier écran.
+- **Catalogue** : `src/components/` du hub (`ResourcesHub.astro`, 1 414 lignes, sans pagination ni mode liste) ; `list-index-section` existante ; DS3.
+- **Illustrations** : aucune nouvelle (les cartes portent déjà les heros tritone).
+- **Critères** : `verifie.mjs --types hub,hub-ressources` exit 0, dont `hauteur` (`hub-ressources` à 390 ≤ 26 000, dérivé ci-dessus) et `cta` ; nombre de liens vers les 207 ressources dans le HTML buildé inchangé (`grep -c` avant et après).
+
+### 2.25 Remerciement
+
+- **Ordre** : 3.15 (v3), 4 rangs : `welcome-section`, `case-card-grid`, `related-links`, clôture `cta-band` en `APPEL15` (jamais un second formulaire).
+- **Mesures** (`/bienvenue/contact`) : aucun CTA ; H1 « Demande <i>reçue</i>. » en italique ; en-tête sur le contenu à 390 (15 px, icône coupée) ; H1 à 48 px du bord à 390 ; hauteur 2 867 / 3 277 px.
+- **Diagnostic** (`run4/remerciement-m-fold.png`) : page de fin vide de suite, alors que 3.15 y place l'appel de 15 minutes.
+- **Cible** : `welcome-section` qui dit ce qui arrive maintenant et porte le bouton `APPEL15` (CTA de tête et principal, `32-strategie.md:68` ; rôle de la section, `32-strategie.md:1738`), puis cas clients ; la même offre en `cta-band` de clôture ; photo près du bouton (R5 ne l'impose pas : CTA `APPEL15`) ; en-tête qui ne coupe plus l'icône (DS7).
+- **Catalogue** : `welcome-section` (jamais utilisée, 32- 3.17), DS9 ; décalage sous l'en-tête fixe (DS7).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types remerciement --cibles cibles.json` exit 0, dont `cta`, `entete`, `italique` et `gouttiere`.
+
+### 2.26 Utilitaire
+
+- **Ordre** : 3.15, hors grille, `AUCUN`.
+- **Mesures** (`/plan-du-site`) : hauteur 16 662 / 20 016 px ; un seul fond ; en-tête sur le contenu à 390 (11 px : le surtitre « Navigation » passe sous l'en-tête, capture `utilitaire-m-fold.png`).
+- **Diagnostic** (`run4/utilitaire-d-fold.png`) : page utilitaire propre ; le compteur « 380 pages référencées » diffère des 394 routes du registre (44 non servies) : rien de visuel, à vérifier par le lot P5.
+- **Cible** : inchangée, hormis l'en-tête (DS7).
+- **Catalogue** : aucun.
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types utilitaire --criteres gf1,debord,entete` exit 0.
+
+### 2.27 Autre (page bespoke)
+
+- **Ordre** : 3.14 (v3 : `hero-split-media`, `direct-answer`, ressource, `lead-capture-band`, `used-service-callout`, `faq-accordion`, clôture `cta-band` en `LEAD`).
+- **Mesures** (`/ressources/templates-n8n`) : 2 lignes du H1 sur l'encre de l'image à 1440 (« dix » et « workflows à importer et à ») ; CTA à 729 / 548 et 613 px ; 1 bloc ink ; plus long fond uni 9 266 / 11 540 px.
+- **Diagnostic** (`run4/bespoke-d-fold.png`) : « dix workflows à importer et à adapter » passe en serif sur l'illustration et se perd dans les arcs blancs ; les dix modèles (la ressource) forment un long bloc uniforme.
+- **Cible** : recouvrement d'une ligne au plus (DS3) ; les dix modèles en cartes P2 alternées ; lead magnet en ink.
+- **Catalogue** : DS3 ; contenu propre gardé (32- 3.14 rang 3).
+- **Illustrations** : aucune.
+- **Critères** : `verifie.mjs --types bespoke` exit 0, dont `hero` et `fonds`.
+
+### 2.28 Fichier non routé
+
+Préfixe `_`, ignoré par Astro, non servi (32- 1.1) : rien à rendre, aucun critère visuel. Contrôle : aucune route `_*` dans `dist/client` (`find dist/client -path '*/_*' -name index.html` vide).
+
+## 3. Ce qui manque au catalogue : tâches DS Studio et composants touchés
+
+Chaque tâche suit la règle du dépôt : tâche dédiée, `src/sections/<type>/` (ou l'organism nommé quand le rendu n'est pas une section cataloguée), `gen:section-aggregate`, `check:section-modules`, démo au catalogue `/agence/design-system`, revue dans `/agence/ds-studio` ; tokens figés, valeurs et transparences sur variables existantes seulement. Aucune tâche ne crée de token. Les tâches L9a à L9g de `32-` restent telles quelles (section 3.16 de `32-`) et ne sont pas répétées ici.
+
+| Tâche | Composant source | Changement | Types de page servis | Preuve de sortie |
+| --- | --- | --- | --- | --- |
+| DS1 Italique des titres | `src/styles/global.css:120-127` | Étendre la règle S96 de `i.acc, em.acc` à tout `<i>` et `<em>` d'un `h1`, `h2` ou `h3` (romain, couleur d'accent gardée) ; l'italique reste permis dans le corps, 6 éléments au plus par page | tous ; 12 types ont un titre en italique (section 1.4, G5) | `verifie.mjs --criteres italique` exit 0 sur tout le jeu ; `rg -c` des `<i>` dans les JSON inchangé (aucun contenu touché) |
+| DS2 Champ `founder` | `hero-sector`, `engagement-ledger`, `hero-landing`, organism `src/components/ui/organisms/audit/AuditHero.astro`, `welcome-section` | Reprendre le champ de `HeroSplitMedia.astro` (lignes 39-43, rendu sous les CTA) : photo `/images/simon/simon-beros-avatar.webp`, prénom, une phrase ; schéma Zod, démo, propagation | secteur, tarifs, LP, page audit, remerciement | photo à 160 px au plus du CTA (`verifie.mjs --criteres photo`) ; capture 390 relue |
+| DS3 Titre du hero | `HeroSplitMedia.astro:452` (`--text-display` à 768 px et moins), `hero-case-study`, `hero-hub-masthead`, `hero-author`, `trust-legal-section` (`--text-display`), `hero-essay` des outils et organism du contact (`--text-h2` en H1) | H1 de page à `--text-h1` partout ; largeur du titre bornée, ou aplat de l'illustration arrêté sous le titre, pour qu'une ligne au plus passe sur l'encre du média ; `hero-essay` : le dessin choisi pour chaque billet est relu contre son titre | 34 mesures sur 80 hors token (G1), 11 clés à plus d'une ligne sur l'encre du média (G2) | `verifie.mjs --criteres hero` exit 0 |
+| DS4 CTA avant les puces, zone sûre | `hero-sector` (ordre interne), heroes dont le CTA dépasse | CTA juste sous le lede ; puces et preuves après ; le bas du CTA reste au-dessus de `calc(100svh - var(--cookie-banner-height))` | secteur, comparatif, hub `/services`, tarifs (2e bouton) | `verifie.mjs --criteres cta,banniere` exit 0 |
+| DS5 Repli sans média | `HeroSplitMedia.astro:159` | Sans `illustration` ni `media_src`, une seule colonne (texte sur `--wrap-tight`) au lieu de `1.05fr 0.95fr` | LP `/lp/implementation-ia` et toute instance sans média | capture 1440 relue : aucune colonne vide ; démo au catalogue avec et sans média |
+| DS6 Contrastes d'usage | `case-split` (`src/components/sections/CaseSplit.astro`, carte sombre de `g1-n8n`), légende de source du secteur, boutons pleins `--accent` | Texte atténué sur ink : `rgba(var(--paper-rgb), 0.7)` (8,6:1 calculé) au lieu de `--muted` (3,23) ; bouton plein en `--accent-sur-clair` (5,57) au lieu de `--accent` (4,02) ; légende sur `--paper-3` (4,63) | services, secteurs | `verifie.mjs --criteres contraste` exit 0 |
+| DS7 En-tête fixe | organism de l'en-tête et `WelcomeSection.astro`, page `/plan-du-site` | Le premier contenu commence sous la hauteur de l'en-tête (marge haute par la variable de hauteur d'en-tête existante) | remerciement, utilitaire | `verifie.mjs --criteres entete` exit 0 |
+| DS8 Marges latérales à 390 | `hero-case-study`, `EssayTemplate.astro`, `hero-hub-masthead`, `hero-hub-stats`, `WelcomeSection.astro` | Gouttière mobile unique (`--gut` du conteneur commun) | cas client, billet, actualité, hubs, agence, remerciement | bord gauche du H1 identique sur toutes les clés à 390 (section 1.4, G9) |
+| DS9 CTA de tête manquant | hero du diagnostic (`withQuickCallHero`, `src/lib/quick-call.ts`), `hero-author`, `welcome-section` | Bouton stylé `APPEL15` dans le bloc du H1 | diagnostic, auteur, remerciement | `verifie.mjs --criteres cta` exit 0 |
+| DS10 Libellé de l'appel de 15 minutes | `src/lib/quick-call.ts:48` | Le sujet vient de la page (`topic` du silo ou de la page), jamais d'une valeur par défaut d'un autre silo | guides, comparatifs, billets | libellé relu dans le HTML de 3 guides de silos différents |
+| DS11 Indicateur de focus | règle `:focus-visible` globale de `src/styles/global.css` | Anneau visible sur tout élément focusable : `outline` 2 px en `--ink` sur fond clair, `--paper` sous `[data-bg=ink]` (1.4.11 : 3:1 au moins) | tous | `verifie.mjs --criteres focus` exit 0 ; capture clavier de 3 pages |
+| DS12 Liste compacte des ressources | `src/components/ui/organisms/ResourcesHub.astro` (1 414 lignes) avec `list-index-section` | Six cartes illustrées puis la liste complète en lignes (titre, type, date), filtres gardés, tout le HTML servi | hub `/ressources` et ses vues filtrées | `verifie.mjs --types hub-ressources --criteres hauteur` exit 0 ; nombre de liens `/ressources/` du HTML buildé inchangé |
+| DS13 Essai D28 | aucune section : variables existantes, sur la seule page d'essai | Voir section 4, lot V3 | une page | captures avant et après remises à Simon |
+| DS14 Chrome du masthead | `src/components/ui/molecules/MastheadRow.astro:38-45` (« FR / Édition française / Disponible ») | Retrait sur tout le site, comme S97 l'a fait sur l'accueil (`23da7ce2`) : seulement si Simon confirme que D32 le vise (section 5, Q2) | toutes les pages à `masthead-bar` | capture 1440 relue ; `grep -c "Édition française" dist/client/**/index.html` à 0 |
+
+Sections jamais utilisées que ce plan met en scène, toutes déjà posées par `32-` 3.17 (aucune création) : `fit-columns` (audit, outil), `inclusions-list` (outil), `about-story-split` et `team-bio-grid` (agence), `course-catalog-table` (hub des formations), `hero-editorial-masthead` (comparatif), `welcome-section` (remerciement), `trust-legal-section` (légale).
+
+## 4. Lots
+
+Chaque lot V est une branche et une PR, se rattache à un lot de `32-` section 6.2, et finit par la preuve du lot sur le build servi (`node scripts/serve-dist.mjs --root dist/client`), un navigateur à la fois. Les lots V1, V2 et V3 touchent le catalogue et passent avant les lots de pages ; ils ne changent ni title ni H1 (pages protégées de `32-` 2.6 respectées).
+
+| Lot | Dépend de | Rattaché à (32- 6.2) | Contenu | Page témoin | Preuve attendue |
+| --- | --- | --- | --- | --- | --- |
+| V0 | - | L0 (3) contrôle du CTA principal | `mesure.mjs` et `verifie.mjs` versionnés dans `scripts/` (annexes A et B), lancés sur le build servi en CI à côté de GF-1 | les 40 clés de la section 1.1 | falsification de l'annexe C rejouée en CI : exit 1 sur la mutation, exit 0 sur la page saine |
+| V1 | V0 | prérequis de L2 à L7e | DS1, DS3, DS4, DS6, DS7, DS8, DS11 (règles globales et heroes) ; accueil (fiche 2.1) : seulement DS1 et, selon Q1 et Q3, la photo et le défilant | `/services/automatisation-make` (étalon G1), `/secteurs/comptabilite`, `/cas-clients/amploi`, `/` | `verifie.mjs --criteres gf1,debord,cta,banniere,hero,contraste,italique,entete,focus` exit 0 sur les quatre témoins ; balayage de débordement de tout le build aux deux tailles (`29-` section 6) |
+| V2 | V1 | L9 (même procédure DS Studio) | DS2, DS5, DS9, DS10 | `/tarifs`, `/lp/implementation-ia`, `/bienvenue/contact` | `verifie.mjs --criteres photo,cta` exit 0 sur les trois ; démo de chaque section modifiée au catalogue |
+| V3 | V1 | aucun (décision D28) | Essai de l'accent bleu sur `/services/automatisation-make`, en local seulement (aucune preview Vercel n'existe) : ombre pleine décalée de `var(--space-2)` en `var(--complementary)` sur le média du hero et sur la carte de prix mise en avant (rôle prévu par `tokens.css:35`), filet en `var(--complementary)` sur les chiffres de la preuve en ink, à l'épaisseur d'un filet déjà employé par la section (aucune valeur nouvelle) ; illustration du hero en duotone pour ne pas montrer deux bleus ; aucun texte bleu sur fond clair | `/services/automatisation-make` | captures `d` et `m` avant et après, contrastes de 0.4 relus (3,32 sur `--paper`, 5,26 sur `--ink`), deux usages au plus ; décision de Simon consignée dans R1 avant toute propagation |
+| V4 | V1, V2, L2 | L2 puis P1 | Modèle service visuel (fiches 2.2, 2.3, 2.4, 2.20) : fonds par rôle, un climax ink, photo | `/services/automatisation-make` (témoin L2), puis `/services/agents-ia` | `verifie.mjs --types g1-make,service-pilier` exit 0, `check-page-rhythm.mjs` vert |
+| V5 | V1, L3, L4 | L3, L4 puis P3, P4 | Heroes essay, guide et comparatif (fiches 2.10, 2.11, 2.14, 2.15) | `/blog/agent-ia-gratuit`, `/ressources/guides/agent-ia-definition`, `/ressources/comparatifs/n8n-vs-make`, `/blog/cepd-interet-legitime-ia-lignes-directrices` | `verifie.mjs --types t-blog,t-guide,t-comparatif,actualite` exit 0 |
+| V6 | V1, V2, L5 | L5 puis P2 | Secteur (fiche 2.5), vignettes de workflows au moteur B | `/secteurs/comptabilite` | `verifie.mjs --types secteur` exit 0 ; vignettes relues à 300 px |
+| V7 | V1, L6 | L6 puis P2 | Cas client (fiche 2.7), hero Amploi au moteur B | `/cas-clients/amploi` | `verifie.mjs --types cas-client` exit 0 ; `check-hero-illustrations.mjs` vert |
+| V8 | V1, L7a | L7a puis P3 | Outil et diagnostic (fiches 2.12, 2.13), couvertures au moteur B | `/ressources/outils/grille-taches-a-automatiser`, `/ressources/diagnostics/maturite-ia` | `verifie.mjs --types t-outil,diagnostic` exit 0 ; e2e des formulaires |
+| V9 | V2, L7b, L7c | L7b, L7c puis P1 | LP, tarifs, contact, page audit (fiches 2.16 à 2.19) | `/lp/implementation-ia`, `/tarifs`, `/contact`, `/audit-ia-pme` | `verifie.mjs --types landing,tarifs,contact,audit` exit 0 |
+| V10 | V1, L7d | L7d puis P2 | Implantation, cas d'usage, démonstration (fiches 2.6, 2.8, 2.9), vignettes au moteur B | `/implantations/toulouse`, `/cas-usages/support-sav`, `/demonstrations/site-web-intelligent` | `verifie.mjs --types t-implantation,t-cas-usage,demonstration` exit 0 |
+| V11 | V1, V2, L7e | L7e puis P5 | Hubs (DS12), agence, auteur, remerciement, légale, utilitaire (fiches 2.21 à 2.27) | `/ressources`, `/agence`, `/equipe/simon-beros` (témoins L7e), puis `/services`, `/bienvenue/contact`, `/cgv`, `/plan-du-site`, `/ressources/templates-n8n` | `verifie.mjs --types hub-ressources,hub,agence,auteur,remerciement,legale,utilitaire,bespoke` exit 0 |
+
+Ordre conseillé : V0, puis V1, puis V2 (en série et non en parallèle : `hero-sector` est touché par DS4 dans V1 et par DS2 dans V2, `WelcomeSection.astro` par DS7 et par DS9), puis V3 (décision de Simon, n'attend rien d'autre), puis V4 à V11 dans l'ordre des lots de `32-`. Un seul build à la fois ; le parent rejoue `verifie.mjs` sur le build servi avant chaque merge (règle `09-delegate-then-verify`).
+
+## 5. Écarts avec `32-` et les décisions, questions pour Simon
+
+Écarts constatés, chacun avec sa source :
+
+1. **`FooterMarquee` sur l'accueil** : `src/pages/index.astro:36` (import) et `:100` (rendu). D32 retire « le bandeau décoratif de l'accueil » ; S97 a retiré le bandeau « Accueil · FR · Édition française · Disponible » (`23da7ce2`) et gardé le défilant. Question Q3 ci-dessous.
+2. **Veto du hero de l'accueil et D31** : la photo « près des boutons » de D31 vise l'accueil (« audit de 45 min sur l'accueil et les services »), mais `hero-home` est sous veto (`docs/directives/02-dark-variantes.md`) et la directive 01 garde le hero intouché. Question Q1.
+3. **Fil d'Ariane du secteur sous « Services »** (capture `secteur-d-fold.png`) : `32-` 3.5 n'en parle pas ; à corriger dans `src/lib/templates/sector.ts` au lot L5.
+4. **Libellé du CTA de 15 minutes** : « …sur Claude en entreprise » sur le guide Gemini (`src/lib/quick-call.ts:48`) ; `32-` 3.10 pose `APPEL15` sans parler du libellé : DS10.
+5. **`trust-badges-band` après la clôture** sur le secteur mesuré (séquence `footer-cta` I puis `trust-badges` P3) : déjà corrigé par `32-` 3.5 rang 13 ; ce plan ne fait que le mesurer.
+6. **S95 n'est plus bloquée** : la photo existe (`/images/simon/simon-beros-avatar.webp`, 7 contenus l'emploient) ; `21-goal-seo-geo-registre.md` la tient encore pour bloquée. DS2 la débloque sur la page audit.
+7. **Hub ressources** : `32-` 3.14 rang 5 demande la « liste complète filtrable ». Ce plan la garde complète et la rend compacte (DS12) ; il n'ajoute ni pagination ni « voir plus », qui cacheraient des liens.
+8. **Agence** : `32-` 3.15 pose `hero-split-media` au rang 1 ; la page sert `hero-hub-stats`. Ce plan suit `32-` (fiche 2.21), H1 gardé.
+9. **Chrome de la LP** : `/lp/implementation-ia` garde le menu complet et le pied du site (capture `landing-d-fold.png` ; la route ne retire que la rangée de masthead, `src/pages/lp/[...slug].astro:6`). `32-` 3.9 ne dit rien du chrome d'une LP. Question Q5.
+
+Questions (chaque réponse ne bloque que ce qu'elle nomme) :
+
+| N° | Question exacte | Ce qui attend | Par défaut |
+| --- | --- | --- | --- |
+| Q1 | « La photo et le prénom de D31 vont-ils dans le hero de l'accueil, malgré le veto sur `hero-home`, ou restent-ils dans le bloc de réservation du bas ? » | critère `photo` de l'accueil | photo dans `book-session` seulement ; accueil hors de `PHOTO` dans `verifie.mjs` |
+| Q2 | « Le chrome « FR / Édition française / Disponible » de `MastheadRow.astro` est-il un bandeau décoratif au sens de D32, à retirer sur tout le site comme sur l'accueil ? » | DS14 | gardé |
+| Q3 | « Le défilant `FooterMarquee` de l'accueil est-il le bandeau décoratif que D32 retire ? » | écart 1 | gardé |
+| Q4 | « Après l'essai V3 sur `/services/automatisation-make`, l'accent bleu est-il adopté, refusé, ou adopté sur les seuls services ? » | propagation de D28 | refusé tant que Simon n'a pas vu les captures |
+| Q5 | « Les LP d'e-mail à froid gardent-elles le menu et le pied du site, ou un en-tête réduit au logo et au bouton d'audit ? » | écart 9, cible de la fiche 2.16 | menu et pied gardés |
+
+## Annexe A. Rejouer les captures, les mesures et le contrôle
+
+Prérequis : le build à juger servi en local (`node scripts/serve-dist.mjs --root dist/client`, sur le port 4399 ou avec `BASE=http://localhost:<port>`), un seul navigateur à la fois, commandes lancées depuis la racine d'un worktree où `@playwright/test` est installé (ou `PW_FROM=<worktree>/package.json`). Les sept scripts sont donnés en entier à l'annexe B ; la commande ci-dessous les extrait de ce fichier dans un dossier temporaire, hors du dépôt.
+
+~~~sh
+T=$(mktemp -d)
+for f in pages mesure cibles verifie table stats fusion; do
+  awk -v h='```js fichier='"$f"'.mjs' -v c='```' '$0==h{p=1;next} p&&$0==c{p=0} p' docs/state/33-refonte-visuelle.md > "$T/$f.mjs"
+done
+node "$T/mesure.mjs" "$T/run"                 # captures et mesures, 40 clés x 2 tailles (environ 45 min avec captures)
+node "$T/mesure.mjs" "$T/run" --no-shots      # mesures seules
+node "$T/cibles.mjs" "$T/run/cibles.json"     # WCAG 2.5.8 et gouttière à 390
+node "$T/verifie.mjs" "$T/run/mesures.json" --cibles "$T/run/cibles.json"; echo "exit $?"
+node "$T/table.mjs" "$T/run/mesures.json" "$T/run/cibles.json"   # table de la section 1.1
+node "$T/stats.mjs" "$T/run/mesures.json"                         # comptes de la section 1.4
+~~~
+
+Une passe complète de la version de l'annexe B donne directement `h1InkLines`. La mesure finale de ce plan a été assemblée autrement, pour ne pas refaire une passe de 45 minutes après la correction du recouvrement : `run4` (passe complète, `mesure.mjs` identique à l'annexe B sauf le bloc du recouvrement du H1, qui comptait la boîte de l'élément et chaque fragment de ligne), puis `run5` (version de l'annexe B sur les 20 clés dont la boîte recouverte n'était pas nulle), puis la fusion :
+
+~~~sh
+node "$T/mesure.mjs" "$T/run5" --no-shots --only service-pilier,service-autonome,secteur,implantation,cas-client,guide,comparatif,outil,blog,actualite,formation,bespoke,t-blog,t-guide,t-comparatif,t-implantation,t-cas-usage,g1-make,g1-applications,g1-formation-claude
+node "$T/fusion.mjs" "$T/run/mesures.json" "$T/run5/mesures.json" "$T/final/mesures.json"; echo "exit $?"   # 2 si une clé à boîte recouverte manque à la seconde passe
+~~~
+
+Contrôle d'un critère sur une page : `node "$T/verifie.mjs" "$T/run/mesures.json" --cibles "$T/run/cibles.json" --types secteur --criteres banniere`. Codes : 0 tout tient, 1 au moins un écart (tous imprimés, « ÉCART clé [critère] message »), 2 mesures illisibles ou aucune page lue.
+
+Correspondance avec la grille de `29-` section 2 : critère 10 (GF-1) = `gf1` et `debord` ; critère 11 (CTA à 390) = `cta` et `banniere` ; critère 12 (sections, rythme, illustration) = `fonds`, `hero`, `hauteur`, plus `check-page-rhythm.mjs` et `check-hero-illustrations.mjs` du dépôt ; critère 13 (contraste, cibles, clavier) = `contraste`, `cibles`, `focus` ; règles propres à ce plan : `italique` (D32), `photo` (D31), `entete`, `gouttiere`.
+
+## Annexe B. Les instruments en entier
+
+`pages.mjs` : Liste des pages mesurées.
+
+```js fichier=pages.mjs
+// Pages mesurées par le plan 33 : une par type (32- 1.1), témoins de lots (t-), étalons G1 (g1-).
+export const PAGES = {
+  accueil: '/', 'service-pilier': '/services/agents-ia', 'sous-service': '/services/agent-qualification-leads',
+  'service-autonome': '/services/agent-vocal-ia', secteur: '/secteurs/comptabilite', implantation: '/implantations/bordeaux',
+  'cas-client': '/cas-clients/amploi', 'cas-usage': '/cas-usages/centraliser-donnees', demonstration: '/demonstrations/site-web-intelligent',
+  guide: '/ressources/guides/gemini', comparatif: '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme',
+  outil: '/ressources/outils/calculateur-roi-ia', diagnostic: '/ressources/diagnostics/maturite-ia',
+  blog: '/blog/acces-agent-ia-identifiants-pme', actualite: '/blog/cepd-interet-legitime-ia-lignes-directrices',
+  landing: '/lp/implementation-ia', tarifs: '/tarifs', contact: '/contact', audit: '/audit-ia-pme',
+  formation: '/formations/agents-ia', agence: '/agence', auteur: '/equipe/simon-beros', legale: '/cgv',
+  hub: '/services', 'hub-ressources': '/ressources', remerciement: '/bienvenue/contact',
+  utilitaire: '/plan-du-site', bespoke: '/ressources/templates-n8n',
+  // Témoins des lots de 32- §6.2 (L3, L4, L7a, L7d), quand ils diffèrent de la page mesurée pour le type
+  't-blog': '/blog/agent-ia-gratuit', 't-guide': '/ressources/guides/agent-ia-definition',
+  't-comparatif': '/ressources/comparatifs/n8n-vs-make', 't-outil': '/ressources/outils/grille-taches-a-automatiser',
+  't-implantation': '/implantations/toulouse', 't-cas-usage': '/cas-usages/support-sav',
+  // Étalons G1 (check-page-rhythm vert) : budget de hauteur
+  'g1-make': '/services/automatisation-make', 'g1-n8n': '/services/automatisation-n8n',
+  'g1-applications': '/services/applications-internes', 'g1-seo': '/services/seo-geo-contenu',
+  'g1-support': '/services/agent-support-client', 'g1-formation-claude': '/formations/claude',
+};
+```
+
+`mesure.mjs` : Captures et mesures (Playwright, Chrome).
+
+```js fichier=mesure.mjs
+// Mesures du plan 33-refonte-visuelle.md sur le build servi (http://localhost:4399).
+// Usage : node mesure.mjs <dossierSortie> [--only type1,type2] [--mutate] [--mutate-encre] [--mutate-svg] [--no-shots]
+// Aucun fichier écrit dans le dépôt : tout sort dans <dossierSortie>.
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+// Playwright du dépôt : lancer depuis la racine d'un worktree où `@playwright/test` est installé (ou PW_FROM=<chemin>/package.json)
+const require = createRequire(process.env.PW_FROM ?? `${process.cwd()}/package.json`);
+const { chromium } = require('@playwright/test');
+
+const BASE = process.env.BASE ?? 'http://localhost:4399';
+const args = process.argv.slice(2);
+const out = args[0];
+const only = args.includes('--only') ? args[args.indexOf('--only') + 1].split(',') : null;
+const MUTATE = args.includes('--mutate');
+const MUTATE_SVG = args.includes('--mutate-svg'); // falsification du repli : un svg plein de 600 x 300 px sous le H1, pixels non lus
+const MUTATE_ENCRE = args.includes('--mutate-encre'); // falsification de h1InkLines : l'illustration de hero-essay agrandie sous tout le titre
+const SHOTS = !args.includes('--no-shots');
+fs.mkdirSync(out, { recursive: true });
+
+import { PAGES } from './pages.mjs';
+const SIZES = { d: { width: 1440, height: 900 }, m: { width: 390, height: 844 } };
+
+const browser = await chromium.launch({ channel: 'chrome', headless: true });
+const report = {};
+for (const [type, path] of Object.entries(PAGES)) {
+  if (only && !only.includes(type)) continue;
+  for (const [k, vp] of Object.entries(SIZES)) {
+    const page = await browser.newPage({ viewport: vp, locale: 'fr-FR' });
+    const errors = [];
+    page.on('pageerror', (e) => errors.push(String(e).slice(0, 160)));
+    page.on('console', (m) => { if (m.type() === 'error') errors.push('console: ' + m.text().slice(0, 160)); });
+    const res = await page.goto(BASE + path, { waitUntil: 'networkidle' }).catch(() => null);
+    if (MUTATE) {
+      await page.addStyleTag({ content: 'h1{opacity:0 !important}' });
+      await page.evaluate(() => { const d = document.createElement('div'); d.style.cssText = 'width:2000px;height:2000px'; document.querySelector('main')?.appendChild(d); });
+    }
+    if (MUTATE_SVG) await page.evaluate(() => { const h1 = document.querySelector('h1'); const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); s.setAttribute('viewBox', '0 0 600 300'); s.style.cssText = 'display:block;width:600px;height:300px;margin-bottom:-300px;position:relative;z-index:0'; s.innerHTML = '<rect width="600" height="300" fill="#c94f2e"/>'; h1.style.position = 'relative'; h1.style.zIndex = '1'; h1.parentElement.insertBefore(s, h1); });
+    if (MUTATE_ENCRE) await page.addStyleTag({ content: '.hero-essay__illus{left:0 !important;right:0 !important;width:100% !important;object-fit:cover !important}' });
+    // Déclencher les .reveal puis attendre la fin (--dur-reveal 1100 ms)
+    // Exclus du compte des reveal : .eep-reveal et .eep-reveal__img (aperçu qui suit le curseur, masqué par design, eeat-panel/Component.astro:1190-1215)
+    // Défilement molette réel (300 px / 120 ms) : un scrollTo rapide saute des IntersectionObserver (mesuré : 0 masqué en molette, jusqu'à 5 en scrollTo)
+    { const H = await page.evaluate(() => document.body.scrollHeight); for (let y = 0; y < H; y += 300) { await page.mouse.wheel(0, 300); await page.waitForTimeout(120); } }
+    await page.waitForTimeout(800);
+    await page.evaluate(async () => { for (const e of document.querySelectorAll('[class*="reveal"]')) { if (+getComputedStyle(e).opacity < 0.99) { e.scrollIntoView({ block: 'center' }); await new Promise((r) => setTimeout(r, 200)); } } window.scrollTo(0, 0); });
+    await page.waitForTimeout(1500);
+    const m = await page.evaluate(() => {
+      const main = document.querySelector('main') ?? document.body;
+      const vis = (el) => { const cs = getComputedStyle(el); const r = el.getBoundingClientRect(); return cs.display !== 'none' && cs.visibility !== 'hidden' && +cs.opacity > 0.01 && r.width > 0 && r.height > 0; };
+      const rgb = (s) => { const m = s.match(/rgba?\(([^)]+)\)/); if (!m) return null; const p = m[1].split(/[ ,/]+/).filter(Boolean).map(Number); return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 }; };
+      const lum = (c) => { const f = (v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }; return 0.2126 * f(c.r) + 0.7152 * f(c.g) + 0.0722 * f(c.b); };
+      const ratio = (a, b) => { const l1 = lum(a), l2 = lum(b); return (Math.max(l1, l2) + 0.05) / (Math.min(l1, l2) + 0.05); };
+      const blend = (fg, bg) => ({ r: fg.r * fg.a + bg.r * (1 - fg.a), g: fg.g * fg.a + bg.g * (1 - fg.a), b: fg.b * fg.a + bg.b * (1 - fg.a), a: 1 });
+      const bgOf = (el) => { // fond opaque le plus proche ; null si une image de fond s'interpose
+        const stack = [];
+        for (let e = el; e; e = e.parentElement) { const cs = getComputedStyle(e); if (cs.backgroundImage && cs.backgroundImage !== 'none' && !cs.backgroundImage.startsWith('linear-gradient(rgba(0, 0, 0, 0)')) return null; const c = rgb(cs.backgroundColor); if (c && c.a > 0) { stack.push(c); if (c.a >= 0.99) break; } }
+        let base = { r: 255, g: 255, b: 255, a: 1 };
+        for (let i = stack.length - 1; i >= 0; i--) base = blend(stack[i], base);
+        return base;
+      };
+      const hex = (c) => '#' + [c.r, c.g, c.b].map((v) => Math.round(v).toString(16).padStart(2, '0')).join('');
+      const h1 = document.querySelector('h1');
+      const h1cs = h1 ? getComputedStyle(h1) : null;
+      const hero = h1 ? (h1.closest('[data-section-type], section, header.hero, main > *') ?? h1.parentElement) : null;
+      const heroRect = hero?.getBoundingClientRect();
+      // CTA du hero : liens et boutons visibles du bloc du H1, hauteur ≥ 36, stylés en bouton
+      const ctas = hero ? [...hero.querySelectorAll('a, button')].filter((a) => { if (!vis(a)) return false; const r = a.getBoundingClientRect(); const cs = getComputedStyle(a); const styled = /btn|cta|button/i.test(a.className) || (rgb(cs.backgroundColor)?.a ?? 0) > 0 || parseFloat(cs.borderTopWidth) > 0; return r.height >= 36 && styled && !a.closest('nav, [aria-label*="Fil"], .breadcrumb, .bc'); }) : [];
+      const ctaInfo = ctas.slice(0, 3).map((a) => { const r = a.getBoundingClientRect(); const cs = getComputedStyle(a); return { text: a.textContent.trim().replace(/\s+/g, ' ').slice(0, 70), bottom: Math.round(r.bottom), top: Math.round(r.top), h: Math.round(r.height), w: Math.round(r.width), opacity: cs.opacity, transform: cs.transform }; });
+      const banner = document.getElementById('cookies-banner');
+      const bannerTop = banner && vis(banner) ? Math.round(banner.getBoundingClientRect().top) : null;
+      // Recouvrement du H1 par le média du hero
+      let h1Overlap = 0, h1OverlapLines = 0;
+      if (h1 && hero) {
+        const range = document.createRange(); range.selectNodeContents(h1);
+        const lines = [...range.getClientRects()].filter((r) => r.width > 4);
+        // Boîte peinte : pour une image en object-fit contain ou scale-down, la boîte de contenu, pas celle de l'élément
+        const painted = (x) => { const r = x.getBoundingClientRect(); const cs = getComputedStyle(x); if (x.tagName !== 'IMG' || !/contain|scale-down/.test(cs.objectFit) || !x.naturalWidth) return r; const k = Math.min(r.width / x.naturalWidth, r.height / x.naturalHeight, cs.objectFit === 'scale-down' ? 1 : Infinity); const w = x.naturalWidth * k, h = x.naturalHeight * k; const [px, py] = cs.objectPosition.split(' ').map((v) => (v.endsWith('%') ? parseFloat(v) / 100 : null)); const left = r.left + (r.width - w) * (px ?? 0.5), top = r.top + (r.height - h) * (py ?? 0.5); return { left, top, right: left + w, bottom: top + h, width: w, height: h }; };
+        const medias = [...hero.querySelectorAll('img, svg, picture, canvas, video')].filter((x) => vis(x) && !h1.contains(x)).map(painted).filter((r) => r.width * r.height > 20000);
+        // Une ligne = les fragments de même sommet (un <i> coupe une ligne en plusieurs boîtes)
+        const hitTops = [];
+        for (const l of lines) { let hit = 0; for (const md of medias) { const w = Math.min(l.right, md.right) - Math.max(l.left, md.left); const h = Math.min(l.bottom, md.bottom) - Math.max(l.top, md.top); if (w > 0 && h > 0) hit += w * h; } if (hit > 0) hitTops.push(l.top); h1Overlap += hit; }
+        const tol = parseFloat(getComputedStyle(h1).fontSize) / 2; h1OverlapLines = hitTops.sort((p, q) => p - q).filter((t, i, a) => i === 0 || t - a[i - 1] > tol).length;
+      }
+      // En-tête fixe qui recouvre le haut du contenu
+      const header = document.querySelector('body > header, header.site-header, header');
+      const hdrBottom = header ? header.getBoundingClientRect().bottom : 0;
+      const leaves = hero ? [...hero.querySelectorAll('*')].filter((e) => vis(e) && ((e.children.length === 0 && e.textContent.trim()) || /^(svg|img)$/i.test(e.tagName)) && !e.closest('svg *')) : [];
+      const firstTop = leaves.length ? Math.min(...leaves.map((e) => e.getBoundingClientRect().top)) : 9999;
+      const headerOverlap = Math.max(0, Math.round(hdrBottom - firstTop - (hero && hero.contains(header) ? 9999 : 0)));
+      const firstLeaf = leaves.find((e) => e.getBoundingClientRect().top === firstTop);
+      const headerLeaf = firstLeaf ? `${firstLeaf.tagName.toLowerCase()}.${String(firstLeaf.className?.baseVal ?? firstLeaf.className).split(' ')[0]} « ${firstLeaf.textContent.trim().slice(0, 30)} »` : null;
+      // Sections et fonds
+      const kidsOf = (e) => [...e.children].filter((c) => c.getBoundingClientRect().height > 40 && getComputedStyle(c).position !== 'fixed');
+      const expand = (list) => { const total = list.reduce((a, c) => a + c.getBoundingClientRect().height, 0); const outl = []; for (const c of list) { const k = kidsOf(c); if (!c.hasAttribute('data-section-type') && k.length >= 2 && c.getBoundingClientRect().height > 0.6 * total && list.length <= 3) outl.push(...expand(k)); else outl.push(c); } return outl; };
+      let blocks = expand(kidsOf(main));
+      const seq = blocks.filter((b) => b.getBoundingClientRect().height > 40).map((b) => {
+        const c = bgOf(b) ?? { r: 0, g: 0, b: 0, a: 1 }; const L = lum(c);
+        const name = L < 0.05 ? 'I' : hex(c) === '#f6f1e8' ? 'P' : hex(c) === '#efe9dd' ? 'P2' : hex(c) === '#e6e0d0' ? 'P3' : hex(c);
+        return { type: b.getAttribute('data-section-type') ?? b.getAttribute('data-section') ?? (b.className || b.tagName).toString().split(' ')[0], bg: name, h: Math.round(b.getBoundingClientRect().height) };
+      });
+      let longestRun = 0, run = 0, prev = null, inkCount = 0;
+      for (const s of seq) { if (s.bg === 'I') inkCount++; run = s.bg === prev ? run + s.h : s.h; prev = s.bg; longestRun = Math.max(longestRun, run); }
+      // Italique, serif, « § », flèches
+      const all = [...main.querySelectorAll('*')].filter((e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.textContent.trim()) && vis(e) && !e.closest('[aria-hidden="true"]'));
+      const italicEls = all.filter((e) => getComputedStyle(e).fontStyle === 'italic');
+      const italicHeadings = italicEls.filter((e) => e.closest('h1,h2,h3')).length;
+      const iTags = main.querySelectorAll('i, em').length;
+      const serifHeadings = [...main.querySelectorAll('h2, h3')].filter((h) => vis(h) && /Instrument Serif/.test(getComputedStyle(h).fontFamily)).length;
+      const sansHeadings = [...main.querySelectorAll('h2, h3')].filter((h) => vis(h) && !/Instrument Serif/.test(getComputedStyle(h).fontFamily)).length;
+      const txt = main.innerText;
+      const sect = (txt.match(/§/g) || []).length;
+      const arrowLinks = [...main.querySelectorAll('a, button')].filter((a) => vis(a) && /[→↗↘➝]/.test(a.textContent)).length;
+      const marquee = document.querySelectorAll('.marquee-footer, [class*="marquee"]').length;
+      const mastheadChrome = /ÉDITION FRANÇAISE|Édition française/i.test(document.body.innerText);
+      // Contraste AA (texte direct, fond calculé ; fond sous image = indéterminé)
+      const fails = []; let undetermined = 0, checked = 0;
+      for (const e of all) {
+        const cs = getComputedStyle(e); const fg = rgb(cs.color); if (!fg) continue; const bg = bgOf(e); if (!bg) { undetermined++; continue; }
+        checked++; const c = fg.a < 1 ? blend(fg, bg) : fg; const r = ratio(c, bg); const size = parseFloat(cs.fontSize); const bold = +cs.fontWeight >= 700;
+        const large = size >= 24 || (size >= 18.66 && bold); const need = large ? 3 : 4.5;
+        if (r < need) fails.push({ t: e.textContent.trim().slice(0, 40), fg: hex(c), bg: hex(bg), r: +r.toFixed(2), size });
+      }
+      // Débordement dans les cadres (overflow auto/hidden/scroll)
+      const frames = [...document.querySelectorAll('main *')].filter((e) => { const cs = getComputedStyle(e); return /auto|scroll|hidden/.test(cs.overflowX) && e.scrollWidth > e.clientWidth + 2 && e.clientWidth > 0 && vis(e); });
+      const frameInfo = frames.slice(0, 4).map((e) => ({ el: e.tagName.toLowerCase() + '.' + String(e.className).split(' ')[0], over: e.scrollWidth - e.clientWidth, ox: getComputedStyle(e).overflowX }));
+      const scrollFrames = frames.filter((e) => /auto|scroll/.test(getComputedStyle(e).overflowX)).length;
+      // Cibles tactiles (hors liens en ligne dans un paragraphe)
+      const smallTargets = [...document.querySelectorAll('main a, main button, main summary, main input, main select, header a, header button')].filter((a) => { if (!vis(a)) return false; const cs = getComputedStyle(a); if (cs.display === 'inline' && a.closest('p, li, td, figcaption')) return false; const r = a.getBoundingClientRect(); return r.height < 44 || r.width < 44; });
+      const tiny = smallTargets.filter((a) => { const r = a.getBoundingClientRect(); return r.height < 24 || r.width < 24; }).length;
+      const smallInfo = smallTargets.slice(0, 4).map((a) => { const r = a.getBoundingClientRect(); return `${a.tagName.toLowerCase()} « ${a.textContent.trim().slice(0, 24)} » ${Math.round(r.width)}x${Math.round(r.height)}`; });
+      // Photo de Simon (D31)
+      const photo = [...document.querySelectorAll('main img')].find((i) => /images\/simon\//.test(i.currentSrc || i.src) && vis(i));
+      let photoToCta = null;
+      if (photo && ctas[0]) { const p = photo.getBoundingClientRect(), c = ctas[0].getBoundingClientRect(); photoToCta = Math.round(Math.max(0, Math.max(p.top - c.bottom, c.top - p.bottom))); }
+      const reveal = [...document.querySelectorAll('.reveal, [class*="reveal"]')].filter((e) => !e.closest('footer') && !e.classList.contains('is-visible') && !/\beep-reveal/.test(String(e.className)));
+      const hidden = reveal.filter((e) => +getComputedStyle(e).opacity < 0.99).length;
+      return {
+        h1: h1?.textContent.trim().replace(/\s+/g, ' ').slice(0, 90), h1Size: h1cs?.fontSize, h1Family: h1cs?.fontFamily.split(',')[0], h1Opacity: h1cs?.opacity, h1Transform: h1cs?.transform,
+        h1Lines: h1 ? Math.round(h1.getBoundingClientRect().height / parseFloat(h1cs.lineHeight || h1cs.fontSize)) : null,
+        heroType: hero?.getAttribute('data-section-type') ?? (hero?.className || '').toString().split(' ')[0], heroBottom: heroRect ? Math.round(heroRect.bottom) : null,
+        ctas: ctaInfo, bannerTop, h1Overlap: Math.round(h1Overlap), h1OverlapLines, headerOverlap, headerLeaf, switchBottom: (() => { const sw = [...document.querySelectorAll('main [data-switch]')].filter(vis); return sw.length ? Math.round(Math.max(...sw.map((e) => e.getBoundingClientRect().bottom))) : null; })(),
+        height: document.documentElement.scrollHeight, scrollW: document.documentElement.scrollWidth, vw: window.innerWidth,
+        sections: seq.length, seq: seq.map((s) => `${s.type}:${s.bg}`).join(' '), inkCount, longestRun,
+        italicEls: italicEls.length, italicHeadings, iTags, serifHeadings, sansHeadings, sect, arrowLinks, marquee, mastheadChrome,
+        contrastChecked: checked, contrastFails: fails.length, contrastWorst: fails.sort((a, b) => a.r - b.r).slice(0, 4), contrastUndetermined: undetermined,
+        frames: frames.length, scrollFrames, frameInfo, smallTargets: smallTargets.length, tinyTargets: tiny, smallInfo,
+        photo: !!photo, photoToCta, revealTotal: reveal.length, revealHidden: hidden, revealHiddenCls: reveal.filter((e) => +getComputedStyle(e).opacity < 0.99).slice(0, 3).map((e) => String(e.className).slice(0, 60)),
+      };
+    });
+    report[`${type}-${k}`] = { path, status: res?.status(), errors, ...m };
+    // Lignes du H1 posées sur l'encre du média : pixels de l'image sous chaque ligne qui s'écartent du fond de la page (distance RVB > 40) sur plus de 5 % de l'aire recouverte. Le fond crème d'un dessin en multiply ne compte pas.
+    // Média dont les pixels ne se lisent pas (svg, canvas, video, image non décodée ou canevas contaminé) : ses lignes comptent d'après sa boîte, jamais 0 par défaut ; h1InkUnread dit combien.
+    Object.assign(report[`${type}-${k}`], await page.evaluate(async () => {
+      const h1 = document.querySelector('h1'); if (!h1) return { h1InkLines: null, h1InkUnread: 0 };
+      const hero = h1.closest('[data-section-type], section, header.hero, main > *') ?? h1.parentElement;
+      const range = document.createRange(); range.selectNodeContents(h1);
+      const lines = [...range.getClientRects()].filter((r) => r.width > 4);
+      const bgOf = (el) => { for (let e = el; e; e = e.parentElement) { const c = getComputedStyle(e).backgroundColor.match(/[\d.]+/g)?.map(Number); if (c && (c.length < 4 || c[3] > 0.5)) return c; } return [255, 255, 255]; };
+      const bg = bgOf(h1);
+      const tops = []; let unread = 0;
+      const byBox = (r) => { let hit = false; for (const l of lines) { if (Math.min(l.right, r.right) - Math.max(l.left, r.left) > 0 && Math.min(l.bottom, r.bottom) - Math.max(l.top, r.top) > 0) { tops.push(l.top); hit = true; } } if (hit) unread++; };
+      for (const img of hero.querySelectorAll('img, svg, canvas, video')) {
+        if (img.parentElement?.closest('svg') || h1.contains(img)) continue;
+        const cs = getComputedStyle(img); const r = img.getBoundingClientRect();
+        if (cs.display === 'none' || cs.visibility === 'hidden' || +cs.opacity < 0.01 || r.width * r.height < 20000) continue;
+        if (img.tagName !== 'IMG') { byBox(r); continue; }
+        if (!img.complete) await img.decode().catch(() => {});
+        const nw = img.naturalWidth, nh = img.naturalHeight; if (!nw) { byBox(r); continue; }
+        const fit = cs.objectFit; let k, w, h;
+        if (fit === 'cover') { k = Math.max(r.width / nw, r.height / nh); } else if (/contain|scale-down/.test(fit)) { k = Math.min(r.width / nw, r.height / nh, fit === 'scale-down' ? 1 : Infinity); } else { k = null; }
+        w = k ? nw * k : r.width; h = k ? nh * k : r.height;
+        const [px, py] = cs.objectPosition.split(' ').map((v) => (v.endsWith('%') ? parseFloat(v) / 100 : 0.5));
+        const ox = r.left + (r.width - w) * px, oy = r.top + (r.height - h) * py;
+        const cv = document.createElement('canvas'); cv.width = nw; cv.height = nh; const cx = cv.getContext('2d');
+        let px8; try { cx.drawImage(img, 0, 0); px8 = cx.getImageData(0, 0, nw, nh).data; } catch { byBox({ left: Math.max(ox, r.left), top: Math.max(oy, r.top), right: Math.min(ox + w, r.right), bottom: Math.min(oy + h, r.bottom) }); continue; }
+        for (const l of lines) {
+          const x0 = Math.max(l.left, r.left, ox), x1 = Math.min(l.right, r.right, ox + w), y0 = Math.max(l.top, r.top, oy), y1 = Math.min(l.bottom, r.bottom, oy + h);
+          if (x1 - x0 < 2 || y1 - y0 < 2) continue;
+          let n = 0, ink = 0;
+          for (let y = y0; y < y1; y += 4) for (let x = x0; x < x1; x += 4) { const i = (Math.min(nh - 1, Math.floor((y - oy) / h * nh)) * nw + Math.min(nw - 1, Math.floor((x - ox) / w * nw))) * 4; n++; if (px8[i + 3] > 128 && Math.hypot(px8[i] - bg[0], px8[i + 1] - bg[1], px8[i + 2] - bg[2]) > 40) ink++; }
+          if (n && ink / n > 0.05) tops.push(l.top);
+        }
+      }
+      const tol = parseFloat(getComputedStyle(h1).fontSize) / 2;
+      return { h1InkLines: tops.sort((p, q) => p - q).filter((t, i, a) => i === 0 || t - a[i - 1] > tol).length, h1InkUnread: unread };
+    }));
+    if (SHOTS) {
+      await page.screenshot({ path: `${out}/${type}-${k}-fold.png` });
+      if (k === 'd') {
+        const H = m.height; const parts = Math.ceil(H / 15000);
+        for (let i = 0; i < parts; i++) {
+          await page.screenshot({ path: `${out}/${type}-d-full-${i}.jpg`, type: 'jpeg', quality: 45, fullPage: true, clip: { x: 0, y: i * 15000, width: 1440, height: Math.min(15000, H - i * 15000) } });
+        }
+      }
+    }
+    // WCAG 2.4.7, après les captures (la tabulation ouvre le méga-menu et laisserait un anneau sur la capture) : les 12 premiers arrêts de tabulation ont-ils un indicateur de focus visible (outline ou box-shadow) ?
+    const focus = [];
+    await page.evaluate(() => { window.scrollTo(0, 0); document.activeElement?.blur(); });
+    for (let i = 0; i < 12; i++) {
+      await page.keyboard.press('Tab');
+      focus.push(await page.evaluate(() => { const e = document.activeElement; if (!e || e === document.body) return null; const cs = getComputedStyle(e); const ring = (cs.outlineStyle !== 'none' && parseFloat(cs.outlineWidth) > 0) || (cs.boxShadow && cs.boxShadow !== 'none'); return ring ? null : `${e.tagName.toLowerCase()} « ${e.textContent.trim().slice(0, 24)} »`; }));
+    }
+    const focusMissing = focus.filter(Boolean);
+    report[`${type}-${k}`].focusMissing = focusMissing;
+    await page.close();
+  }
+}
+fs.writeFileSync(`${out}/mesures.json`, JSON.stringify(report, null, 2));
+await browser.close();
+console.log('ok', Object.keys(report).length);
+```
+
+`cibles.mjs` : WCAG 2.5.8 avec exception d'espacement, gouttière à 390.
+
+```js fichier=cibles.mjs
+// WCAG 2.5.8 (AA, WCAG 2.2) à 390 × 844 : cible < 24 px qui échoue aussi l'exception d'espacement
+// (cercle de 24 px centré sur la cible qui touche une autre cible ou le cercle d'une autre petite cible),
+// hors liens en ligne d'un texte. Relève aussi le bord gauche du H1 (gouttière, DS8).
+// Usage : node cibles.mjs <sortie.json> [--only t1,t2]
+import { createRequire } from 'node:module';
+import fs from 'node:fs';
+// Playwright du dépôt : lancer depuis la racine d'un worktree où `@playwright/test` est installé (ou PW_FROM=<chemin>/package.json)
+const require = createRequire(process.env.PW_FROM ?? `${process.cwd()}/package.json`);
+const { chromium } = require('@playwright/test');
+const { PAGES } = await import('./pages.mjs');
+const a = process.argv.slice(2);
+const only = a.includes('--only') ? a[a.indexOf('--only') + 1].split(',') : null;
+const b = await chromium.launch({ channel: 'chrome', headless: true });
+const page = await b.newPage({ viewport: { width: 390, height: 844 }, locale: 'fr-FR' });
+const out = {};
+for (const [t, p] of Object.entries(PAGES)) {
+  if (only && !only.includes(t)) continue;
+  await page.goto((process.env.BASE ?? 'http://localhost:4399') + p, { waitUntil: 'networkidle' });
+  out[t + '-m'] = await page.evaluate(() => {
+    const vis = (e) => { const cs = getComputedStyle(e); const r = e.getBoundingClientRect(); return cs.display !== 'none' && cs.visibility !== 'hidden' && r.width > 0 && r.height > 0 && !e.closest('[aria-hidden="true"], [hidden], [inert]'); };
+    const all = [...document.querySelectorAll('a[href], button, input:not([type=hidden]), select, textarea, summary, [role="button"], [role="tab"]')].filter(vis)
+      .filter((e) => !(getComputedStyle(e).display === 'inline' && e.closest('p, li, td, figcaption, blockquote')));
+    const R = all.map((e) => { const r = e.getBoundingClientRect(); return { e, l: r.left, t: r.top + scrollY, r: r.right, b: r.bottom + scrollY, cx: (r.left + r.right) / 2, cy: (r.top + r.bottom) / 2 + scrollY, small: r.width < 24 || r.height < 24 }; });
+    const hitRect = (c, o) => { const x = Math.max(o.l, Math.min(c.cx, o.r)), y = Math.max(o.t, Math.min(c.cy, o.b)); return (x - c.cx) ** 2 + (y - c.cy) ** 2 < 144; };
+    const fails = R.filter((c) => c.small && R.some((o) => o !== c && !o.e.contains(c.e) && !c.e.contains(o.e) && (hitRect(c, o) || (o.small && (o.cx - c.cx) ** 2 + (o.cy - c.cy) ** 2 < 576))));
+    const h1 = document.querySelector('h1');
+    return { fail2588: fails.length, failInfo: fails.slice(0, 4).map((c) => `${c.e.tagName.toLowerCase()} « ${c.e.textContent.trim().slice(0, 24)} » ${Math.round(c.r - c.l)}x${Math.round(c.b - c.t)}`), candidats: R.filter((c) => c.small).length, h1Left: h1 ? Math.round(h1.getBoundingClientRect().left) : null };
+  });
+}
+await b.close();
+fs.writeFileSync(a[0], JSON.stringify(out, null, 1));
+console.log('ok', Object.keys(out).length);
+```
+
+`verifie.mjs` : Contrôle des critères, codes 0, 1, 2.
+
+```js fichier=verifie.mjs
+// Contrôle des critères du plan 33 sur un mesures.json produit par mesure.mjs.
+// Usage : node verifie.mjs <mesures.json> [--cibles cibles.json] [--types t1,t2] [--criteres gf1,debord,cta,banniere,hero,fonds,contraste,italique,entete,cibles,gouttiere,focus,photo,hauteur]
+// Sans --cibles, le critère « cibles » lit les candidats < 24 px de mesure.mjs (sans exception d'espacement) ; avec, l'échec 2.5.8 de cibles.mjs.
+// Sortie : 0 si tout passe, 1 au moindre écart (tous imprimés), 2 si fichier illisible ou vide.
+import fs from 'node:fs';
+const a = process.argv.slice(2);
+let data;
+try { data = JSON.parse(fs.readFileSync(a[0], 'utf8')); } catch { console.error('mesures illisibles'); process.exit(2); }
+const pick = (f) => (a.includes(f) ? a[a.indexOf(f) + 1].split(',') : null);
+const types = pick('--types');
+const cib = a.includes('--cibles') ? JSON.parse(fs.readFileSync(a[a.indexOf('--cibles') + 1], 'utf8')) : null;
+// DS8 : gouttière mobile commune (bord gauche du H1 à 390), celle des étalons G1
+const GOUTTIERE = 16;
+const crit = pick('--criteres') ?? ['gf1', 'debord', 'cta', 'banniere', 'hero', 'fonds', 'contraste', 'italique', 'entete', 'cibles', 'gouttiere', 'focus', 'photo', 'hauteur'];
+// 32- 1.1 : CTA de tête AUCUN
+const SANS_CTA = new Set(['legale', 'utilitaire']);
+// Conversion de tête hors du bloc du H1 : onglets de ContactConversion.astro:33 (switchBottom)
+const CTA_ONGLETS = new Set(['contact']);
+// R5 (section 1.6) : photo et prénom de Simon près du CTA de tête AUDIT ou CONTACT d'un hero commercial (D31, S95).
+// L'accueil en est exclu tant que Simon n'a pas levé le veto sur hero-home (section 5, Q1).
+const PHOTO = new Set(['service-pilier', 'sous-service', 'service-autonome', 'formation', 'secteur', 'implantation', 't-implantation', 'audit', 'landing', 'tarifs', 'contact', 'agence']);
+// R2 (section 1.6) : pages commerciales (considération et décision) et pages de lecture
+const COMMERCIAL = new Set(['accueil', 'service-pilier', 'sous-service', 'service-autonome', 'formation', 'secteur', 'implantation', 't-implantation', 'cas-client', 'cas-usage', 't-cas-usage', 'demonstration', 'landing', 'audit', 'agence']);
+const LECTURE = new Set(['guide', 't-guide', 'comparatif', 't-comparatif', 'blog', 't-blog', 'actualite', 'outil', 't-outil', 'bespoke', 'hub-ressources']);
+// Budgets de hauteur à 390 (section 1.3) : max des 6 étalons G1 = 15 286 -> 16 000 ; secteur 15 286 x 14/12 -> 18 000 ; hub ressources dérivé en 2.24
+const BUDGET_M = { 'service-pilier': 16000, 'sous-service': 16000, 'service-autonome': 16000, formation: 16000, secteur: 18000, 'hub-ressources': 26000 };
+// R3 : H1 de page au token --text-h1 = clamp(34px, 5.5vw, 80px) -> 79.2 px à 1440, 34 px à 390
+const H1 = { d: 79.2, m: 34 };
+const neutral = (t) => !t || t === 'none' || t === 'matrix(1, 0, 0, 1, 0, 0)';
+const fails = [];
+let n = 0;
+for (const [key, m] of Object.entries(data)) {
+  const [type, size] = [key.slice(0, key.lastIndexOf('-')), key.slice(key.lastIndexOf('-') + 1)];
+  if (types && !types.includes(type)) continue;
+  n++;
+  const f = (c, msg) => { if (crit.includes(c)) fails.push(`${key} [${c}] ${msg}`); };
+  if (m.status !== 200) f('gf1', `statut ${m.status}`);
+  if (m.h1Opacity === '0' || !neutral(m.h1Transform)) f('gf1', `H1 opacity ${m.h1Opacity} transform ${m.h1Transform}`);
+  for (const c of m.ctas ?? []) if (c.opacity === '0') f('gf1', `CTA invisible « ${c.text} »`);
+  if (m.revealHidden > 0) f('gf1', `${m.revealHidden} .reveal restés masqués (${(m.revealHiddenCls ?? []).join(' ; ')})`);
+  if ((m.errors ?? []).length) f('gf1', `${m.errors.length} erreur(s) console : ${m.errors[0]}`);
+  if (m.scrollW > m.vw) f('debord', `débordement horizontal ${m.scrollW - m.vw} px`);
+  // Bas du CTA de tête : seuil du viewport à 390 (844), haut du bandeau cookies aux deux tailles
+  const bottoms = CTA_ONGLETS.has(type) ? (m.switchBottom ? [{ text: 'onglets', bottom: m.switchBottom }] : []) : (m.ctas ?? []);
+  if (!SANS_CTA.has(type)) {
+    if (size === 'm' && !bottoms.length) f('cta', 'aucun CTA de tête');
+    if (size === 'm') for (const c of bottoms) if (c.bottom > 844) f('cta', `bas du CTA « ${c.text} » à ${c.bottom} > 844`);
+    if (m.bannerTop) for (const c of bottoms) if (c.bottom > m.bannerTop) f('banniere', `CTA « ${c.text} » (bas ${c.bottom}) sous le bandeau cookies (haut ${m.bannerTop})`);
+  }
+  // R3 : taille du H1 au token, 3 lignes au plus, 1 ligne recouverte au plus
+  if (m.h1Size && Math.abs(parseFloat(m.h1Size) - H1[size]) > 0.5) f('hero', `H1 à ${m.h1Size}, token --text-h1 = ${H1[size]} px`);
+  if (m.h1Lines > 3) f('hero', `H1 sur ${m.h1Lines} lignes`);
+  // Lignes posées sur l'encre du média (h1InkLines, où un média aux pixels illisibles compte par sa boîte) ; repli sur h1OverlapLines pour une mesure antérieure sans ce champ
+  { const n = m.h1InkLines ?? m.h1OverlapLines; if (n > 1) f('hero', `${n} lignes du H1 sur l'encre d'un média`); }
+  // R2 : fonds par rôle (mesurés à 1440)
+  if (size === 'd' && COMMERCIAL.has(type)) {
+    if (m.longestRun > 2200) f('fonds', `plus long fond uni ${m.longestRun} px > 2 200`);
+    if (m.inkCount < 2) f('fonds', `${m.inkCount} bloc(s) ink, 2 attendus (climax et clôture)`);
+  }
+  if (size === 'd' && LECTURE.has(type) && m.inkCount < 1) f('fonds', 'aucun bloc ink (lead magnet attendu en ink)');
+  if (size === 'd' && /:I [^ ]+:I\b/.test(m.seq ?? '')) f('fonds', 'deux blocs ink adjacents');
+  if (m.contrastFails > 0) f('contraste', `${m.contrastFails} texte(s) sous AA, pire ${JSON.stringify(m.contrastWorst?.[0])}`);
+  if (m.italicHeadings > 0 || m.italicEls > 6) f('italique', `${m.italicEls} élément(s) en italique dont ${m.italicHeadings} dans un titre`);
+  if (m.sect > 0) f('italique', `${m.sect} « § » visibles`);
+  if (m.headerOverlap > 0) f('entete', `en-tête sur le contenu : ${m.headerOverlap} px (${m.headerLeaf})`);
+  const c = cib?.[key];
+  if (c) { if (c.fail2588 > 0) f('cibles', `${c.fail2588} cible(s) < 24 px sans l'espacement de 2.5.8 : ${c.failInfo.join(' ; ')}`); if (c.h1Left !== null && c.h1Left !== GOUTTIERE) f('gouttiere', `H1 à ${c.h1Left} px du bord, gouttière ${GOUTTIERE}`); }
+  else if (size === 'm' && m.tinyTargets > 0) f('cibles', `${m.tinyTargets} candidat(s) < 24 px ; premières cibles < 44 px : ${(m.smallInfo ?? []).slice(0, 4).join(" ; ")}`);
+  if ((m.focusMissing ?? []).length) f('focus', `${m.focusMissing.length} arrêt(s) de tabulation sans indicateur : ${m.focusMissing[0]}`);
+  if (PHOTO.has(type) && (!m.photo || (m.photoToCta ?? 999) > 160)) f('photo', `photo de Simon ${m.photo ? `à ${m.photoToCta} px du CTA` : 'absente'}`);
+  if (size === 'm' && BUDGET_M[type] && m.height > BUDGET_M[type]) f('hauteur', `hauteur ${m.height} > budget ${BUDGET_M[type]}`);
+}
+if (!n) { console.error('aucune page lue'); process.exit(2); }
+for (const l of fails) console.log('ÉCART ' + l);
+console.log(`${n} mesure(s), ${fails.length} écart(s)`);
+process.exit(fails.length ? 1 : 0);
+```
+
+`table.mjs` : Table de la section 1.1.
+
+```js fichier=table.mjs
+import fs from 'node:fs';
+const d = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const cib = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
+const types = [...new Set(Object.keys(d).map((k) => k.slice(0, k.lastIndexOf('-'))))];
+const nb = (n) => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+console.log('| Clé | Page mesurée | Hauteur 1440 / 390 | Bas des CTA de tête à 390 | H1 1440 / 390 (lignes à 390) | Lignes du H1 sur le média, encre / boîte (1440) | Blocs ink | Plus long fond uni 1440 | Italique : éléments / titres | Textes sous AA (2 tailles) | Échecs 2.5.8 / candidats < 24 px (390) | Bord gauche du H1 (390) | Photo de Simon, écart au CTA (390) | En-tête sur le contenu (390) |');
+console.log('| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |');
+for (const t of types) {
+  const D = d[t + '-d'], M = d[t + '-m'], C = cib[t + '-m'] ?? {}; if (!D || !M) continue;
+  const cta = t === 'contact' ? `onglets ${M.switchBottom}` : (M.ctas ?? []).map((c) => c.bottom).join(' / ') || 'aucun';
+  console.log(`| ${t} | \`${D.path}\` | ${nb(D.height)} / ${nb(M.height)} | ${cta} | ${String(parseFloat(D.h1Size)).replace('.', ',')} / ${String(parseFloat(M.h1Size)).replace('.', ',')} px (${M.h1Lines}) | ${D.h1InkLines ?? 'nd'} / ${D.h1OverlapLines} | ${D.inkCount} | ${nb(D.longestRun)} | ${D.italicEls} / ${D.italicHeadings} | ${D.contrastFails + M.contrastFails} | ${C.fail2588} / ${C.candidats} | ${C.h1Left} px | ${M.photo ? M.photoToCta + ' px' : 'absente'} | ${M.headerOverlap} |`);
+}
+```
+
+`stats.mjs` : Comptes de la section 1.4.
+
+```js fichier=stats.mjs
+import fs from 'node:fs';
+const d = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
+const E = Object.entries(d);
+const keys = (f) => E.filter(([k, m]) => f(k, m)).map(([k]) => k);
+const show = (lbl, arr) => console.log(lbl, arr.length, arr.join(' '));
+show('H1 hors token', keys((k, m) => Math.abs(parseFloat(m.h1Size) - (k.endsWith('-d') ? 79.2 : 34)) > 0.5));
+show('H1 tailles d', [...new Set(E.filter(([k]) => k.endsWith('-d')).map(([, m]) => m.h1Size))]);
+show('H1 tailles m', [...new Set(E.filter(([k]) => k.endsWith('-m')).map(([, m]) => m.h1Size))]);
+show('H1 > 3 lignes', keys((k, m) => m.h1Lines > 3));
+show('recouvrement > 1 ligne (encre)', keys((k, m) => (m.h1InkLines ?? m.h1OverlapLines) > 1));
+show('recouvrement > 1 ligne (boîte)', keys((k, m) => m.h1OverlapLines > 1));
+show('titre italique', keys((k, m) => m.italicHeadings > 0));
+show('CTA sous bandeau', keys((k, m) => (m.ctas ?? []).some((c) => m.bannerTop && c.bottom > m.bannerTop)));
+show('aucun CTA', keys((k, m) => !(m.ctas ?? []).length));
+show('contraste', keys((k, m) => m.contrastFails > 0));
+show('tiny m', keys((k, m) => k.endsWith('-m') && m.tinyTargets > 0));
+show('focus manquant', keys((k, m) => (m.focusMissing ?? []).length));
+show('reveal masqués', keys((k, m) => m.revealHidden > 0));
+show('entete', keys((k, m) => m.headerOverlap > 0));
+show('debord', keys((k, m) => m.scrollW > m.vw));
+show('erreurs', keys((k, m) => (m.errors ?? []).length));
+show('ink<2 d', keys((k, m) => k.endsWith('-d') && m.inkCount < 2));
+show('run>2200 d', keys((k, m) => k.endsWith('-d') && m.longestRun > 2200));
+show('photo', keys((k, m) => m.photo));
+show('mastheadChrome d', keys((k, m) => k.endsWith('-d') && m.mastheadChrome));
+for (const k of ['accueil-d', 'g1-make-d', 'remerciement-m', 'utilitaire-m', 'contact-m']) console.log(k, 'headerLeaf', d[k]?.headerLeaf, d[k]?.headerOverlap, 'switch', d[k]?.switchBottom, 'focus', JSON.stringify(d[k]?.focusMissing));
+```
+
+`fusion.mjs` : Assemble la mesure finale (annexe A).
+
+```js fichier=fusion.mjs
+// Usage : node fusion.mjs <passe complète.json> <passe recouvrement.json> <sortie.json>
+// Prend toute la passe complète, puis les seuls champs de recouvrement du H1 (h1Overlap, h1OverlapLines, h1InkLines, h1InkUnread)
+// de la passe faite avec l'instrument corrigé. Une clé absente de la seconde passe avait une boîte recouverte nulle :
+// l'encre est contenue dans la boîte peinte, elle-même contenue dans la boîte, donc h1InkLines = 0.
+import fs from 'node:fs';
+const [a, b, out] = process.argv.slice(2);
+const A = JSON.parse(fs.readFileSync(a, 'utf8')), B = JSON.parse(fs.readFileSync(b, 'utf8'));
+for (const [k, m] of Object.entries(A)) {
+  if (B[k]) { for (const f of ['h1Overlap', 'h1OverlapLines', 'h1InkLines', 'h1InkUnread']) m[f] = B[k][f]; }
+  else if (m.h1OverlapLines === 0) { m.h1InkLines = 0; m.h1InkUnread = 0; }
+  else { console.error(`clé ${k} : boîte recouverte non nulle et absente de la passe corrigée`); process.exit(2); }
+}
+fs.writeFileSync(out, JSON.stringify(A, null, 1));
+console.log(`${Object.keys(A).length} mesures fusionnées dans ${out}`);
+```
+
+## Annexe C. Falsifications jouées le 11 décembre 2026
+
+Toutes jouées sur `final/mesures.json` et `final/cibles.json` avec les scripts extraits de ce fichier (commande de l'annexe A, `cmp` identique aux originaux pour les sept), build e806be08 servi en local. Codes de sortie relevés un par un (pas à travers un tube). Les mêmes falsifications jouées plus tôt sur `run3` (instrument d'avant la correction du recouvrement) donnaient les mêmes codes, avec 169 écarts au lieu de 165.
+
+**1. Le contrôle complet sur le build actuel** : `verifie.mjs final/mesures.json --cibles final/cibles.json` : exit 1, « 80 mesure(s), 165 écart(s) ». Répartition : `hero` 67, `italique` 24, `photo` 20, `fonds` 15, `banniere` 10, `gouttiere` 10, `cta` 5, `hauteur` 5, `contraste` 4, `entete` 2, `focus` 2, `cibles` 1, `gf1` 0, `debord` 0.
+
+**2. Mutation sur une page saine (critères `gf1` et `debord`).**
+
+| Étape | Commande | Exit | Sortie |
+| --- | --- | --- | --- |
+| page saine | `verifie.mjs final/mesures.json --types g1-make --criteres gf1,debord` | 0 | « 2 mesure(s), 0 écart(s) » |
+| mesure mutée | `mesure.mjs mut --only g1-make --mutate --no-shots` (injecte `h1{opacity:0 !important}` et un bloc de 2 000 × 2 000 px dans `main`) | 0 | « ok 2 » |
+| contrôle de la mutation | `verifie.mjs mut/mesures.json --types g1-make --criteres gf1,debord` | 1 | « g1-make-d [gf1] H1 opacity 0 », « g1-make-d [debord] débordement horizontal 560 px », « g1-make-m [gf1] H1 opacity 0 », « g1-make-m [debord] débordement horizontal 1610 px » : les écarts imprimés sont ceux injectés (2 000 − 1 440 = 560, 2 000 − 390 = 1 610) |
+| fichier absent | `verifie.mjs /nonexistant.json` | 2 | « mesures illisibles » |
+
+**3. Chaque autre critère, dans les deux sens** (`--types <page> --criteres <critère>`, avec `--cibles final/cibles.json`) : une page rouge du build actuel, une page verte.
+
+| Critère | Page rouge | Exit | Écart imprimé | Page verte | Exit |
+| --- | --- | --- | --- | --- | --- |
+| `cta` | remerciement | 1 | « aucun CTA de tête » | g1-make | 0 |
+| `banniere` | secteur | 1 | CTA « Réserver l'audit gratuit → » (bas 865) sous le bandeau (haut 833) | g1-make | 0 |
+| `hero` | comparatif | 1 | « H1 sur 4 lignes », « 3 lignes du H1 sur l'encre d'un média » | sous-service | 0 |
+| `fonds` | cas-client | 1 | « plus long fond uni 8349 px > 2 200 » | accueil | 0 |
+| `contraste` | secteur | 1 | « Formulation de la source », #67615D sur #DDD7C8, 4,26 | g1-make | 0 |
+| `italique` | tarifs | 1 | « 2 élément(s) en italique dont 2 dans un titre » | g1-make | 0 |
+| `entete` | remerciement | 1 | « en-tête sur le contenu : 15 px (svg) » | g1-make | 0 |
+| `cibles` | legale | 1 | « 1 cible(s) < 24 px sans l'espacement de 2.5.8 : a « 06 Article 6. Retard de » 294x20 » | g1-make | 0 |
+| `gouttiere` | blog | 1 | « H1 à 48 px du bord, gouttière 16 » | g1-make | 0 |
+| `focus` | outil | 1 | « 5 arrêt(s) de tabulation sans indicateur : input » | g1-make | 0 |
+| `photo` | audit | 1 | « photo de Simon absente » | implantation | 0 |
+| `hauteur` | service-pilier | 1 | « hauteur 30202 > budget 16000 » | formation | 0 |
+
+**3 bis. La mesure d'encre, dans les deux sens, sur une même page.** `/blog/acces-agent-ia-identifiants-pme` à 1440 : 2 lignes dans la boîte de l'image, 0 sur l'encre ; `verifie.mjs final/mesures.json --types blog --criteres hero` n'imprime aucun écart d'encre (ses écarts viennent du H1 de 5 lignes à 390). Mutation : `mesure.mjs mut-encre --only blog --mutate-encre` (exit 0, « ok 2 ») agrandit l'illustration sous tout le titre (`.hero-essay__illus` en pleine largeur et `object-fit: cover`) ; `verifie.mjs mut-encre/mesures.json --types blog --criteres hero` : exit 1, « blog-d [hero] 2 lignes du H1 sur l'encre d'un média ». Capture `mut-encre/blog-d-fold.png` relue : les lignes « IA : identifiants, droits et ce » et « qu'il ne doit jamais toucher » passent sur le vase, la première ne fait qu'en effleurer le col (sous le seuil de 5 %).
+
+**3 ter. Le repli des médias illisibles, avant et après sa correction.** Mutation `--mutate-svg` : un `<svg>` plein de 600 × 300 px glissé sous le H1 de `/services/agent-qualification-leads` (critère `hero` vert sur le build). Instrument d'avant la correction (svg sauté) : `mesure.mjs mut-svg-avant --only sous-service --mutate-svg` exit 0, encre 0 et boîte 2 aux deux tailles, `verifie.mjs mut-svg-avant/mesures.json --types sous-service --criteres hero` exit 0, « 0 écart(s) » : le faux vert. Instrument de l'annexe B : `mesure.mjs mut-svg-apres --only sous-service --mutate-svg` exit 0, encre 2 et `h1InkUnread` 1 aux deux tailles, `verifie.mjs` exit 1, « sous-service-d [hero] 2 lignes du H1 sur l'encre d'un média » et la même ligne à 390. Sur le build réel, `h1InkUnread` vaut 0 pour les 40 mesures de `run5` : aucun média de hero n'échappe à la lecture des pixels.
+
+**4. Instrument contre lui-même.** Cinq défauts de l'instrument trouvés en jouant les rouges ou en relisant les captures, corrigés dans `mesure.mjs` avant la mesure finale et rejoués : (a) défilement par `scrollTo` rapide, jusqu'à 6 reveal « masqués » par page, 0 à la molette sur les trois pages rejouées ; (b) aperçu au survol `.eep-reveal` compté comme reveal ; (c) grille décorative du hero de l'accueil (`div.signature-grid`, sans texte) comptée sous l'en-tête (79 px, 0 après correction) ; (d) recouvrement du H1 compté sur la boîte de l'image et par fragment de ligne (piège 0.2) : 15 clés à plus d'une ligne, 11 sur l'encre ; la première version de la correction sautait les médias illisibles (3 ter) ; (e) captures `run3` prises après la tabulation, menu ouvert : test de focus déplacé après les captures (`run4`). Le critère `cibles` sans `--cibles` compte des candidats sans l'exception d'espacement : 38 mesures sur 40 à 390 en auraient été rouges, contre 1 avec `cibles.mjs`.
+
+**Non joué** : contraste de l'anneau de focus (1.4.11 de l'indicateur) et ordre de tabulation (2.4.3) ; à jouer par une capture clavier de chaque témoin (`page.keyboard.press('Tab')` puis `page.screenshot`) et une relecture. Lecteur d'écran : non joué (VoiceOver sur un témoin par lot, à la main). Zoom à 200 % : non joué (`page.setViewportSize({ width: 720, height: 450 })` sur les témoins, critère `debord`). Seuils de la mesure d'encre (5 % des points, distance RVB de 40) : réglés sur les captures `run4` de 20 clés, pas sur un modèle perceptif ; un dessin très pâle sous un titre peut passer sous le seuil et rester gênant : la relecture de la capture reste dans les critères des fiches.
