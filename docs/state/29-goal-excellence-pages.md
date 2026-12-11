@@ -43,7 +43,7 @@ Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sa
 | Marketing | Objection principale traitée, prix canoniques, aucun lien Cal payant | `check-pricing`, recherche `cal.com` |
 | Marketing | Le formulaire ou le lead magnet de la page aboutit | e2e sur le build servi, test de livraison (faux Resend) |
 | SEO | Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page, sauf écart écrit au registre avec sa raison (ajout du 11/12/2026, section 8) | export GSC requête × page de la semaine (`docs/seo/data/<semaine>/`) |
-| SEO | Title et description écrits pour le clic : une page qui a des impressions et un CTR sous la médiane du site dans sa tranche de position (1 à 3, 4 à 10, 11 à 20) reçoit un title et une description réécrits, hors pages protégées (ajout du 11/12/2026, section 8) | export GSC de la semaine, registre |
+| SEO | Title et description écrits pour le clic : une page qui a des impressions et un CTR sous la médiane du site dans sa tranche de position (1 à 3, 4 à 10, 11 à 20) reçoit un title et une description réécrits, hors pages protégées ; tant que cette médiane vaut 0 (73 clics sur 28 jours en W50), la règle vise les pages en position moyenne 1 à 10 qui ont au moins 50 impressions sur 28 jours et aucun clic (seuil de 50 fixé par Claude sous la délégation du 10/12, révisable) (ajout du 11/12/2026, section 8) | export GSC de la semaine, registre |
 
 ## 3. Le juge
 
