@@ -1,6 +1,6 @@
 # Stratégie du goal 10/10 : funnel, requêtes, sections, maillage, lots (11/12/2026)
 
-Section 3 bis du goal (« La stratégie, jugée comme une page », `docs/state/29-goal-excellence-pages.md:56`). Source unique, pour le goal, de l'étape de chaque page, de sa requête cible, de l'ordre des sections par type, du maillage et de l'ordre des lots. Entrées : registre `30-registre-excellence.md` (396 lignes, 27 types et les fichiers non routés), recommandations `31-recos-ahrefs-semrush.md`, `docs/seo/keywords.json` (437 requêtes au 11/12), GSC sur 28 jours (`docs/seo/data/2026-W50/gsc-performance.json`), décisions de Simon (annexe A). Les tables des sections 1 et 2 sont produites depuis ces fichiers ; le contrôle de l'annexe B relit le texte de ce fichier et refait une partie des calculs. Ce que chaque contrôle vérifie, et ce qui reste vérifié à la main avec son moyen, est écrit dans la table des promesses de l'annexe B ; une phrase qui nomme un contrôle ne lui prête rien de plus. Les raisons écrites en prose sont relues, pas recalculées.
+Section 3 bis du goal (« La stratégie, jugée comme une page », `docs/state/29-goal-excellence-pages.md:56`). Source unique, pour le goal, de l'étape de chaque page, de sa requête cible, de l'ordre des sections par type, du maillage et de l'ordre des lots. Entrées : registre `30-registre-excellence.md` (396 lignes, 27 types et les fichiers non routés), recommandations `31-recos-ahrefs-semrush.md`, `docs/seo/keywords.json` (437 requêtes au 11/12), GSC sur 28 jours (`docs/seo/data/2026-W50/gsc-performance.json`), décisions de Simon (annexe A). Les tables des sections 1 et 2 sont produites depuis ces fichiers ; le script de l'annexe B relit le texte de ce fichier et refait une partie des calculs. Trois de ses contrôles, R, K et Z, sont les instruments des critères 4, 22 et 23 de la grille (section 5) ; ce qu'ils vérifient est écrit d'après le code dans la table des promesses de l'annexe B. Les autres sont des aides de rédaction : le document n'affirme vérifier aucune propriété par leur moyen. Les raisons écrites en prose sont relues, pas recalculées.
 
 Statut : proposée au juge le 11/12/2026. Rien n'est encore appliqué au site : chaque changement passe par un lot de la section 6.
 
@@ -15,21 +15,23 @@ Statut : proposée au juge le 11/12/2026. Rien n'est encore appliqué au site : 
 - `LEAD:<clé>` : lead magnet nommé, clé de `LEAD_MAGNETS` (`src/data/conversion.ts:100`). Par défaut, celui du silo de la page (`magnet` de `SILOS`, `src/data/taxonomies.ts`) ; le champ `lead_magnet` du JSON prime quand il existe.
 - `TARIFS` : `/tarifs`. `CONTACT` : formulaire de `/contact` (avec `offer` quand la page vend une offre précise). `AUCUN` : pas d'appel à l'action marchand.
 
-**CTA principal** : celui de la clôture de page, jugé par le critère 17 de la grille. Il suit l'étape : découverte → `LEAD`, considération → `AUDIT`, décision → `CONTACT` ou `TARIFS` (« Un CTA principal accordé à l'étape du funnel », `29-goal-excellence-pages.md:41`). Pour les deux étapes que la grille ne nomme pas : après-vente/confiance → `AUDIT` (page qui rassure avant l'achat) ou `APPEL15` (après une conversion, ou page d'une personne), jamais un second formulaire ni `AUCUN` ; hors funnel → `AUCUN`. L'étape et le CTA de chaque page de 1.3 se déduisent de 1.1 par son type, sauf exception de 1.2 (contrôle F1, sur le type écrit en 1.3) ; la clôture de chaque ordre du chapitre 3 porte le CTA principal du type (contrôle F3, sur l'ensemble des clôtures de l'ordre). **CTA de tête** : celui du hero. Sur les guides, comparatifs, diagnostics et billets, le hero porte `APPEL15` (tâche S94, `src/lib/quick-call.ts:6`, `src/components/templates/EssayTemplate.astro:117`) ; le CTA principal reste le lead magnet.
+**CTA principal** : celui de la clôture de page, jugé par le critère 17 de la grille. Il suit l'étape : découverte → `LEAD`, considération → `AUDIT`, décision → `CONTACT` ou `TARIFS` (« Un CTA principal accordé à l'étape du funnel », `29-goal-excellence-pages.md:41`). Pour les deux étapes que la grille ne nomme pas : après-vente/confiance → `AUDIT` (page qui rassure avant l'achat) ou `APPEL15` (après une conversion, ou page d'une personne), jamais un second formulaire ni `AUCUN` ; hors funnel → `AUCUN`. L'étape et le CTA de chaque page de 1.3 se déduisent de 1.1 par son type, sauf exception de 1.2 ; la clôture de chaque ordre du chapitre 3 porte le CTA principal du type. Exception propre aux contenus : les guides, comparatifs et billets en considération (exceptions de 1.2) ferment sur `APPEL15`, D31 de R1 plaçant l'appel de 15 minutes sur les contenus ; les pages commerciales en considération gardent `AUDIT`. **CTA de tête** : celui du hero. Sur les guides, comparatifs, diagnostics et billets, le hero porte `APPEL15` (tâche S94, `src/lib/quick-call.ts:6`, `src/components/templates/EssayTemplate.astro:117`) ; le CTA principal reste le lead magnet.
 
-**Page protégée** : page servie classée dans le top 10 de GSC (position moyenne ≤ 10 sur 28 jours, couple page et requête par couple) pour une requête suivie, c'est-à-dire présente dans `keywords.json`, quelle que soit sa cible et sans seuil d'impressions (« toute page classée dans le top 10 pour une requête suivie », `29-goal-excellence-pages.md:82`) ; plus, par prudence, toute page du top 10 sur une requête non suivie avec au moins 10 impressions (registre 5.7 ; ce seuil vient de l'indicateur « Requêtes en top 10 (au moins 10 impressions) » de `docs/seo/ROUTINE.md:588`, pas de la règle du goal, et ne sert qu'à protéger plus) ; plus `/services/integration-claude` (1re sur P04, « Pages protégées », `29-goal-excellence-pages.md:82`) ; plus l'héritière de toute 301 de `src/data/depublished.ts` dont l'URL d'origine a encore un couple qui protégerait une page selon ces deux règles (contrôle H : aujourd'hui `/ressources/guides/claude-in-chrome-entreprise`, héritière de `/blog/claude-extension-chrome`). La même définition sert à la section 0, à la table 2.6 et aux contrôles Q5 à Q8 et H. Sa requête principale dans `keywords.json` (priorité la plus haute, puis volume) et sa requête du top 10, si `keywords.json` la lui donne, ne changent pas de page ; ses title et H1 restent, sauf preuve mesurée (« Title, H1 et requête y sont conservés sauf preuve », `29-goal-excellence-pages.md:82`). Une requête secondaire peut partir vers une page plus juste si la page protégée n'y est pas dans le top 10 (liste en 2.6). Une requête suivie que GSC classe dans le top 10 sur sa cible de `keywords.json` y reste (contrôle Q7) ; si elle protège une autre page, celle-ci garde title et H1 sans prendre la requête (exceptions de 2.6, contrôle Q8).
+**Page protégée** : page servie classée dans le top 10 de GSC (position moyenne ≤ 10 sur 28 jours, couple page et requête par couple) pour une requête suivie, c'est-à-dire présente dans `keywords.json`, quelle que soit sa cible et sans seuil d'impressions (« toute page classée dans le top 10 pour une requête suivie », `29-goal-excellence-pages.md:82`) ; plus, par prudence, toute page du top 10 sur une requête non suivie avec au moins 10 impressions (registre 5.7 ; ce seuil vient de l'indicateur « Requêtes en top 10 (au moins 10 impressions) » de `docs/seo/ROUTINE.md:588`, pas de la règle du goal, et ne sert qu'à protéger plus) ; plus `/services/integration-claude` (1re sur P04, « Pages protégées », `29-goal-excellence-pages.md:82`) ; plus l'héritière de toute 301 de `src/data/depublished.ts` dont l'URL d'origine a encore un couple qui protégerait une page selon ces deux règles (aujourd'hui `/ressources/guides/claude-in-chrome-entreprise`, héritière de `/blog/claude-extension-chrome`). La même définition sert à la section 0 et à la table 2.6. Sa requête principale dans `keywords.json` (priorité la plus haute, puis volume) et sa requête du top 10, si `keywords.json` la lui donne, ne changent pas de page ; ses title et H1 restent, sauf preuve mesurée (« Title, H1 et requête y sont conservés sauf preuve », `29-goal-excellence-pages.md:82`). Exception : « améliore si tu penses que c'est utile, sans risque » (`29-goal-excellence-pages.md:141`), décision de Simon de la nuit du 11/12 ; title, H1 ou description d'une page protégée changent quand c'est utile et sans risque, à trois conditions : chaque requête du top 10 GSC présente dans le title et le H1 y reste, mot pour mot, on ajoute sans retirer ; le changement passe par un lot nommé, avec une mesure GSC requête par requête avant ; au relevé J+28, si une requête du top 10 recule de plus de 3 positions, on revient en arrière (« recule de plus de 3 positions », `29-goal-excellence-pages.md:148`). Une requête secondaire peut partir vers une page plus juste si la page protégée n'y est pas dans le top 10 (liste en 2.6). Une requête suivie que GSC classe dans le top 10 sur sa cible de `keywords.json` y reste ; si elle protège une autre page, celle-ci garde title et H1 sans prendre la requête (exceptions de 2.6).
 
-**Requête principale d'une page** (colonne de 1.3, contrôle P6) : la requête que `keywords.json` donne à la page, de priorité la plus haute puis de volume le plus fort ; à défaut, la proposition de la section 2.4. Exception des implantations : « agence ia [ville] », même quand `keywords.json` donne une priorité plus haute à une autre requête (cas de Toulouse, section 2.3), parce que le H1 et le motif des treize villes sont communs.
+**Requête principale d'une page** (colonne de 1.3) : la requête que `keywords.json` donne à la page, de priorité la plus haute puis de volume le plus fort ; à défaut, la proposition de la section 2.4. Exception des implantations : « agence ia [ville] », même quand `keywords.json` donne une priorité plus haute à une autre requête (cas de Toulouse, section 2.3), parce que le H1 et le motif des dix villes sont communs. Page protégée dont cette requête manque au title ou au H1 servis : la requête y est ajoutée dans un lot nommé, selon l'exception des pages protégées ci-dessus ; title et H1 proposés sous la table 2.6.
 
 **Conversion (D31 de R1, adoptée le 3/12)** : audit de 45 minutes sur l'accueil et les services, appel de 15 minutes sur les contenus ; formulaire à deux champs (e-mail professionnel obligatoire, entreprise facultative), sans blocage des adresses personnelles, déjà en place pour la capture (`src/components/ui/organisms/conversion/LeadCapture.astro:8-10`) ; photo et prénom de Simon près des boutons, en place sur 8 pages et étendue par DS2 et V2 (`33-refonte-visuelle.md`, constat G6 ; S95, #362, « appel direct près des boutons de rendez-vous », `26-reponses-simon-2026-12-10.md:17`) ; relance à J+3 rédigée et soumise en PR (« relance J+3 rédigée par moi, soumise en PR », Q16, `25-reponses-simon-2026-12-07.md:22`) : c'est la PR #330, ouverte, à relire par Simon ; sa fusion est un prérequis du lot L7a, rien n'est reconstruit ici. Les formulaires de `/contact` et des landings sont tranchés en 3.4 et 3.9.
 
-**Délégation** : « pour tout tu tranches et fais au mieux » (`26-reponses-simon-2026-12-10.md:10`). Les choix de conversion, de formulaire, d'indexation et d'ordre de sections sont tranchés dans ce document ; la section 7 ne garde que ce qui dépend de l'extérieur (montant d'un prix, accord ou texte d'un client, relecture d'une PR, geste dans un compte). Les backlinks, annuaires et avis sont hors périmètre (« backlinks, annuaires, avis clients et fiche d'établissement », `29-goal-excellence-pages.md:16`). Ahrefs et Semrush ne sont pas fournis (« Ahrefs, Semrush : non fournis », Q38, `25-reponses-simon-2026-12-07.md:44`) : ce qui en dépend est écarté ou marqué bloqué, jamais redemandé.
+**Délégation** : « pour tout tu tranches et fais au mieux » (`26-reponses-simon-2026-12-10.md:10`). Les choix de conversion, de formulaire, d'indexation et d'ordre de sections sont tranchés dans ce document ; la section 7 ne garde que ce qui dépend de l'extérieur (montant d'un prix, accord ou texte d'un client, relecture d'une PR, geste dans un compte). « À la main », dans ce document, veut dire par un agent (juge, relecteur, worker), jamais par Simon : « je veux tout te déléguer » (`29-goal-excellence-pages.md:141`) ; la relecture des PR reste à Simon (section 7). Les backlinks, annuaires et avis sont hors périmètre (« backlinks, annuaires, avis clients et fiche d'établissement », `29-goal-excellence-pages.md:16`). Ahrefs et Semrush ne sont pas fournis (« Ahrefs, Semrush : non fournis », Q38, `25-reponses-simon-2026-12-07.md:44`) : ce qui en dépend est écarté avec cette raison, jamais redemandé.
 
-**Lead magnet d'une page** (contrôle F2) : le champ `lead_magnet` du JSON s'il existe ; sinon, pour un outil dont le slug est une clé de `LEAD_MAGNETS`, l'outil lui-même ; sinon le `magnet` du silo (`SILOS`, `src/data/taxonomies.ts:27`), le silo étant le champ `category` du JSON ou, à défaut, le premier thème de la page dans `src/lib/internal-mesh.ts` ; un hub sans silo prend `diagnostic-maturite-ia`, la ressource transversale.
+**Rôle d'une page** (colonne de 1.3) : « Chaque page a un rôle écrit au registre » (`29-goal-excellence-pages.md:159`) ; il fixe l'objectif mesuré, le CTA et le sens du maillage. Règle, appliquée ligne par ligne à 1.3 : **conversion** quand le CTA principal est `AUDIT`, `CONTACT`, `TARIFS` ou `APPEL15` (objectif mesuré : rendez-vous, audit, contact), et pour un outil ou un diagnostic servi en découverte, parce que la page est elle-même la capture (le contact laissé pour le lead magnet) ; **notoriété** pour les autres pages servies en découverte, guides, comparatifs, billets, actualités, hubs et pages bespoke (objectif mesuré : positions, impressions, clics, liens et citations par les IA) ; « - » pour une page hors funnel, sans objectif mesuré. Une page de découverte n'est donc pas d'office de notoriété, et les onze contenus en considération de 1.2, qui ferment sur l'appel de 15 minutes, sont de conversion. Le registre porte le même rôle (colonne État). Aucun contrôle de l'annexe B ne le recalcule : jugé par le juge.
+
+**Lead magnet d'une page** : le champ `lead_magnet` du JSON s'il existe ; sinon, pour un outil dont le slug est une clé de `LEAD_MAGNETS`, l'outil lui-même ; sinon le `magnet` du silo (`SILOS`, `src/data/taxonomies.ts:27`), le silo étant le champ `category` du JSON ou, à défaut, le premier thème de la page dans `src/lib/internal-mesh.ts` ; un hub sans silo prend `diagnostic-maturite-ia`, la ressource transversale.
 
 **Mesure des visites** : Umami est la source de vérité des visites (D34 de R1) ; GSC reste la source des positions et des impressions.
 
-**Normalisation stricte** (contrôle de cannibalisation) : minuscules, accents retirés, « intelligence artificielle » → « ia », « ou » → « vs », mots vides et le mot « ia » retirés, mots triés. Deux requêtes de même forme qui visent deux pages différentes sont une collision ; seules celles de la section 2.5 sont admises, chacune avec sa raison.
+**Normalisation stricte** (collisions de 2.5) : minuscules, accents retirés, « intelligence artificielle » → « ia », « ou » → « vs », mots vides et le mot « ia » retirés, mots triés. Deux requêtes de même forme qui visent deux pages différentes sont une collision ; seules celles de la section 2.5 sont admises, chacune avec sa raison.
 
 **Positions** : positions moyennes GSC sur 28 jours, par couple page et requête ; « 8 » se lit « position moyenne 8 », jamais « 8e ». **Volumes** : `keywords.json` ou `31-` (Semrush ou Ahrefs, France). « n.m. » = non mesuré : Ahrefs et Semrush ne sont pas fournis à l'agent (Q38) ; un volume manquant ne bloque pas l'attribution ; il reste « n.m. » et n'est jamais redemandé (section 0, Délégation).
 
@@ -83,21 +85,21 @@ Choix qui demandent une raison :
 
 ### 1.2 Exceptions par page
 
-Une exception change l'étape d'une page dont l'intention diffère de celle de son type (18 pages). Les contenus en considération ferment sur l'audit selon la grille fixée par Simon (« considération vers audit gratuit », `29-goal-excellence-pages.md:41`), plus récente que D31 de R1 (« appel de 15 min sur les contenus », adoptée le 3/12) ; l'appel de 15 minutes reste dans leur hero (`APPEL15`, section 0), seule la clôture change.
+Une exception change l'étape d'une page dont l'intention diffère de celle de son type (18 pages). Les onze contenus en considération (guides, comparatifs, billets) ferment sur `APPEL15` : D31 de R1 place l'« appel de 15 min sur les contenus », règle propre aux contenus qui prime sur la règle par étape (section 0) ; les pages commerciales en considération gardent `AUDIT`.
 
 | Page | Étape | CTA principal | Raison |
 | --- | --- | --- | --- |
-| `/ressources/guides/choisir-agence-ia-pme` | considération | AUDIT | « comment choisir une agence ia » : comparer des prestataires. |
-| `/ressources/guides/cout-projet-ia-pme` | considération | AUDIT | « combien coûte un projet ia » : chiffrer un achat. |
-| `/ressources/guides/accompagnement-ia-pme` | considération | AUDIT | « accompagnement ia » : chercher un prestataire ; guide du silo conseil. |
-| `/ressources/comparatifs/formateur-ia-organisme-freelance-agence` | considération | AUDIT | Compare des modes de réalisation, dont l'agence. |
-| `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche` | considération | AUDIT | Sur mesure contre marché : choix d'un mode de réalisation. |
-| `/ressources/comparatifs/lovable-vs-developpement-sur-mesure` | considération | AUDIT | Outil contre développement sur mesure. |
-| `/blog/combien-coute-logiciel-metier-sur-mesure` | considération | AUDIT | Chiffrer un achat sur mesure. |
-| `/blog/dust-vs-agent-sur-mesure` | considération | AUDIT | Outil du marché contre agent sur mesure. |
-| `/blog/limova-avis-alternative` | considération | AUDIT | Avis sur un outil et alternative sur mesure. |
-| `/blog/applications-internes-build-vs-buy-pme` | considération | AUDIT | Développer ou acheter. |
-| `/blog/remplacer-excel-par-une-application` | considération | AUDIT | Quand, comment, combien : chiffrer un remplacement sur mesure. |
+| `/ressources/guides/choisir-agence-ia-pme` | considération | APPEL15 | « comment choisir une agence ia » : comparer des prestataires. |
+| `/ressources/guides/cout-projet-ia-pme` | considération | APPEL15 | « combien coûte un projet ia » : chiffrer un achat. |
+| `/ressources/guides/accompagnement-ia-pme` | considération | APPEL15 | « accompagnement ia » : chercher un prestataire ; guide du silo conseil. |
+| `/ressources/comparatifs/formateur-ia-organisme-freelance-agence` | considération | APPEL15 | Compare des modes de réalisation, dont l'agence. |
+| `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche` | considération | APPEL15 | Sur mesure contre marché : choix d'un mode de réalisation. |
+| `/ressources/comparatifs/lovable-vs-developpement-sur-mesure` | considération | APPEL15 | Outil contre développement sur mesure. |
+| `/blog/combien-coute-logiciel-metier-sur-mesure` | considération | APPEL15 | Chiffrer un achat sur mesure. |
+| `/blog/dust-vs-agent-sur-mesure` | considération | APPEL15 | Outil du marché contre agent sur mesure. |
+| `/blog/limova-avis-alternative` | considération | APPEL15 | Avis sur un outil et alternative sur mesure. |
+| `/blog/applications-internes-build-vs-buy-pme` | considération | APPEL15 | Développer ou acheter. |
+| `/blog/remplacer-excel-par-une-application` | considération | APPEL15 | Quand, comment, combien : chiffrer un remplacement sur mesure. |
 | `/services` | considération | AUDIT | Catalogue des services : comparer les offres. |
 | `/cas-clients` | considération | AUDIT | Liste des preuves. |
 | `/cas-usages` | considération | AUDIT | Solutions par problème métier. |
@@ -108,408 +110,408 @@ Une exception change l'étape d'une page dont l'intention diffère de celle de s
 
 ### 1.3 Place de chaque page (396 lignes)
 
-Une ligne par route du registre. « Requête principale » : celle de la section 2.2 (requête d'origine d'abord, puis priorité et volume). Les routes non servies sont hors funnel, avec leur redirection.
+Une ligne par route du registre. « Rôle » : règle de la section 0. « Requête principale » : celle de la section 2.2 (requête d'origine d'abord, puis priorité et volume). Les routes non servies sont hors funnel, avec leur redirection.
 
 <details><summary>Table complète</summary>
 
-| Route | Type | Indexable | Étape | CTA principal | Requête principale | Note |
-| --- | --- | --- | --- | --- | --- | --- |
-| `/` | accueil | oui | considération | AUDIT | « agence ia » |  |
-| `/services/agents-ia` | service pilier (avec sous-services) | oui | considération | AUDIT | « agent ia entreprise » |  |
-| `/services/applications-internes` | service pilier (avec sous-services) | oui | considération | AUDIT | « application métier sur mesure » |  |
-| `/services/automatisations` | service pilier (avec sous-services) | oui | considération | AUDIT | « automatisation des processus » |  |
-| `/services/branding` | service pilier (avec sous-services) | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:330) |
-| `/services/crm-scoring-routing` | service pilier (avec sous-services) | oui | considération | AUDIT | « automatisation crm » |  |
-| `/services/donnees-reporting` | service pilier (avec sous-services) | oui | considération | AUDIT | « agence data ia » |  |
-| `/services/integration-claude` | service pilier (avec sous-services) | oui | considération | AUDIT | « claude entreprise » |  |
-| `/services/landing-pages-tunnels` | service pilier (avec sous-services) | oui | considération | AUDIT | « création landing page » |  |
-| `/services/prospection-automatisee` | service pilier (avec sous-services) | oui | considération | AUDIT | « prospection automatisée » |  |
-| `/services/seo-geo-contenu` | service pilier (avec sous-services) | oui | considération | AUDIT | « agence seo pme » |  |
-| `/services/sequences-de-suivi` | service pilier (avec sous-services) | oui | considération | AUDIT | « relance automatique devis » |  |
-| `/services/site-web-ia` | service pilier (avec sous-services) | oui | considération | AUDIT | « création site internet pme » |  |
-| `/services/agent-qualification-leads` | sous-service | oui | considération | AUDIT | « agent ia qualification leads » |  |
-| `/services/agent-support-client` | sous-service | oui | considération | AUDIT | « agence chatbot » |  |
-| `/services/agent-traitement-documents` | sous-service | oui | considération | AUDIT | « agent ia de traitement de documents » |  |
-| `/services/agents-ia-open-source` | sous-service | oui | considération | AUDIT | « agence agent ia open source » |  |
-| `/services/audit-seo-technique` | sous-service | oui | considération | AUDIT | « agence audit seo » |  |
-| `/services/automatisation-n8n` | sous-service | oui | considération | AUDIT | « agence n8n » |  |
-| `/services/automatisation-reseaux-sociaux` | sous-service | oui | considération | AUDIT | « automatisation réseaux sociaux » |  |
-| `/services/back-office-sur-mesure` | sous-service | oui | considération | AUDIT | « back office sur mesure » |  |
-| `/services/centralisation-donnees` | sous-service | oui | considération | AUDIT | « centralisation des données » |  |
-| `/services/charte-graphique-brand-book` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:334) |
-| `/services/cold-email-b2b` | sous-service | oui | considération | AUDIT | « cold email b2b » |  |
-| `/services/identite-de-marque` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:331) |
-| `/services/integration-chatgpt-openai` | sous-service | oui | considération | AUDIT | « chatgpt entreprise » |  |
-| `/services/integration-crm` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/crm-scoring-routing (astro.config.mjs:329) |
-| `/services/integration-hermes-agent` | sous-service | oui | considération | AUDIT | « hermes agent entreprise » |  |
-| `/services/integration-mistral-ai` | sous-service | oui | considération | AUDIT | « agence intégration mistral ai » |  |
-| `/services/integration-openclaw` | sous-service | oui | considération | AUDIT | « openclaw entreprise » |  |
-| `/services/landing-page-google-ads` | sous-service | oui | considération | AUDIT | « landing page google ads » |  |
-| `/services/lovable` | sous-service | oui | considération | AUDIT | « agence lovable » |  |
-| `/services/mvp-saas` | sous-service | oui | considération | AUDIT | « développement saas sur mesure » |  |
-| `/services/naming-et-positionnement` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:333) |
-| `/services/portail-client` | sous-service | oui | considération | AUDIT | « portail client sur mesure » |  |
-| `/services/prospection-linkedin` | sous-service | oui | considération | AUDIT | « prospection linkedin » |  |
-| `/services/redaction-seo-contenu` | sous-service | oui | considération | AUDIT | « agence rédaction seo » |  |
-| `/services/referencement-ia` | sous-service | oui | considération | AUDIT | « agence geo » |  |
-| `/services/refonte-de-marque` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:332) |
-| `/services/relance-devis` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/sequences-de-suivi (astro.config.mjs:335) |
-| `/services/seo-local` | sous-service | oui | considération | AUDIT | « agence seo local » |  |
-| `/services/shopify` | sous-service | oui | considération | AUDIT | « agence shopify » |  |
-| `/services/social-selling-ia` | sous-service | oui | considération | AUDIT | « social selling ia » |  |
-| `/services/sur-mesure-headless` | sous-service | oui | considération | AUDIT | « développement web sur mesure » |  |
-| `/services/webflow` | sous-service | oui | considération | AUDIT | « agence webflow » |  |
-| `/services/wordpress` | sous-service | oui | considération | AUDIT | « agence wordpress » |  |
-| `/services/agent-vocal-ia` | service autonome (sans sous-service) | oui | considération | AUDIT | « agent vocal ia » |  |
-| `/services/automatisation-make` | service autonome (sans sous-service) | oui | considération | AUDIT | « automatisation make » |  |
-| `/services/base-de-connaissance-ia` | service autonome (sans sous-service) | oui | considération | AUDIT | « chatbot interne entreprise » |  |
-| `/services/consultant-ia-claude` | service autonome (sans sous-service) | oui | considération | AUDIT | « consultant ia » |  |
-| `/services/developpement-sur-mesure` | service autonome (sans sous-service) | oui | considération | AUDIT | « développement logiciel sur mesure » |  |
-| `/services/erp-crm-sur-mesure` | service autonome (sans sous-service) | oui | considération | AUDIT | « erp sur mesure » |  |
-| `/services/ia-marketing` | service autonome (sans sous-service) | oui | considération | AUDIT | « agence ia marketing » |  |
-| `/services/implementation-ia-pme` | service autonome (sans sous-service) | oui | considération | AUDIT | « implémentation ia pme » |  |
-| `/services/licences-claude-team-enterprise` | service autonome (sans sous-service) | oui | considération | AUDIT | « claude enterprise » |  |
-| `/services/maintenance-growth` | service autonome (sans sous-service) | oui | considération | AUDIT | « maintenance site internet » |  |
-| `/services/publicite-en-ligne` | service autonome (sans sous-service) | oui | considération | AUDIT | « agence meta ads » |  |
-| `/services/systeme-acquisition` | service autonome (sans sous-service) | oui | considération | AUDIT | « acquisition client b2b » |  |
-| `/services/systeme-commercial` | service autonome (sans sous-service) | oui | considération | AUDIT | « développement commercial b2b » |  |
-| `/services/systemes-operationnels-ia` | service autonome (sans sous-service) | oui | considération | AUDIT | « agence automatisation » |  |
-| `/services/template-service-ref` | service autonome (sans sous-service) | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services (astro.config.mjs:262) |
-| `/secteurs/agence` | secteur | noindex | décision | CONTACT | - | exception : Partenariat marque blanche, noindex voulu (Q12). |
-| `/secteurs/batiment` | secteur | oui | considération | AUDIT | « ia btp » |  |
-| `/secteurs/comptabilite` | secteur | oui | considération | AUDIT | « ia expert comptable » |  |
-| `/secteurs/conseil` | secteur | oui | considération | AUDIT | « agent ia cabinet de conseil » |  |
-| `/secteurs/e-commerce` | secteur | oui | considération | AUDIT | « ia e-commerce » |  |
-| `/secteurs/esn` | secteur | oui | considération | AUDIT | « agent ia esn » |  |
-| `/secteurs/formation` | secteur | oui | considération | AUDIT | « agent ia organisme de formation » |  |
-| `/secteurs/immobilier` | secteur | oui | considération | AUDIT | « ia immobilier » |  |
-| `/secteurs/industrie-logistique` | secteur | oui | considération | AUDIT | « ia industrie » |  |
-| `/secteurs/juridique` | secteur | oui | considération | AUDIT | « avocat ia » |  |
-| `/secteurs/liberal-independant` | secteur | oui | considération | AUDIT | « ia profession libérale » |  |
-| `/secteurs/rh-recrutement` | secteur | oui | considération | AUDIT | « ia recrutement » |  |
-| `/secteurs/services-b2b` | secteur | oui | considération | AUDIT | « agent ia services b2b » |  |
-| `/secteurs/startup-logiciel` | secteur | oui | considération | AUDIT | « intégrer l'ia dans son saas » |  |
-| `/secteurs/therapeutes` | secteur | oui | considération | AUDIT | - |  |
-| `/implantations/bordeaux` | implantation | oui | considération | AUDIT | « agence ia bordeaux » |  |
-| `/implantations/dijon` | implantation | oui | considération | AUDIT | « agence ia dijon » |  |
-| `/implantations/lille` | implantation | oui | considération | AUDIT | « agence ia lille » |  |
-| `/implantations/lyon` | implantation | oui | considération | AUDIT | « agence ia lyon » |  |
-| `/implantations/marseille` | implantation | oui | considération | AUDIT | « agence ia marseille » |  |
-| `/implantations/montpellier` | implantation | oui | considération | AUDIT | « agence ia montpellier » |  |
-| `/implantations/nantes` | implantation | oui | considération | AUDIT | « agence ia nantes » |  |
-| `/implantations/paris` | implantation | oui | considération | AUDIT | « agence ia paris » |  |
-| `/implantations/strasbourg` | implantation | oui | considération | AUDIT | « agence ia strasbourg » |  |
-| `/implantations/toulouse` | implantation | oui | considération | AUDIT | « agence ia toulouse » |  |
-| `/cas-clients/amploi` | cas client | oui | considération | AUDIT | « amploi » |  |
-| `/cas-clients/balzeo` | cas client | oui | considération | AUDIT | « balzeo » |  |
-| `/cas-clients/brow-x-professionnel` | cas client | oui | considération | AUDIT | « brow.x » |  |
-| `/cas-clients/createca` | cas client | oui | considération | AUDIT | « createca » |  |
-| `/cas-clients/desangles-peinture` | cas client | oui | considération | AUDIT | « desangles peinture » |  |
-| `/cas-clients/inbound-value` | cas client | oui | considération | AUDIT | « inbound value » |  |
-| `/cas-clients/isabelle-diaz-naturopathe` | cas client | oui | considération | AUDIT | « isabelle diaz » |  |
-| `/cas-clients/izakaya-marrakech` | cas client | oui | considération | AUDIT | « izakaya marrakech » |  |
-| `/cas-clients/les-carnets-de-montpellier` | cas client | oui | considération | AUDIT | « carnets de montpellier » |  |
-| `/cas-clients/prototypes-internes` | cas client | oui | considération | AUDIT | - |  |
-| `/cas-clients/sprinkable-airess` | cas client | oui | considération | AUDIT | « sprinkable » |  |
-| `/cas-clients/virtuoseos` | cas client | oui | considération | AUDIT | « virtuoseos » |  |
-| `/cas-clients/waimia-os` | cas client | oui | considération | AUDIT | « waimia os » |  |
-| `/cas-usages/centraliser-donnees` | cas d'usage | oui | considération | AUDIT | « centraliser ses données » |  |
-| `/cas-usages/finance-comptabilite` | cas d'usage | oui | considération | AUDIT | « automatisation comptable » |  |
-| `/cas-usages/generer-plus-de-leads` | cas d'usage | oui | considération | AUDIT | « suivi des leads » |  |
-| `/cas-usages/reduire-reporting` | cas d'usage | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/centraliser-donnees (src/data/depublished.ts:61) |
-| `/cas-usages/reduire-temps-cms` | cas d'usage | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:59) |
-| `/cas-usages/rh` | cas d'usage | oui | considération | AUDIT | « chatbot rh » |  |
-| `/cas-usages/standardiser-processus` | cas d'usage | oui | considération | AUDIT | « standardiser les opérations » |  |
-| `/cas-usages/support-sav` | cas d'usage | oui | considération | AUDIT | « automatisation service client » |  |
-| `/demonstrations/avant-apres` | démonstration | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:57) |
-| `/demonstrations/integration-claude` | démonstration | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/integration-claude (astro.config.mjs:341) |
-| `/demonstrations/site-web-intelligent` | démonstration | noindex | considération | AUDIT | - |  |
-| `/ressources/guides/accompagnement-ia-pme` | guide | oui | considération | AUDIT | « accompagnement ia » | exception : « accompagnement ia » : chercher un prestataire ; guide du silo conseil. |
-| `/ressources/guides/agent-ia-definition` | guide | oui | découverte | LEAD:calculateur-roi-ia | « agent ia » |  |
-| `/ressources/guides/agent-sav-architecture` | guide | oui | découverte | LEAD:calculateur-roi-ia | « architecture agent ia sav » |  |
-| `/ressources/guides/ai-act-pme-calendrier` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /blog/ai-act-pme-utilisatrice-ia (src/data/depublished.ts:101) |
-| `/ressources/guides/aides-financement-projet-ia` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « financement ia pme » |  |
-| `/ressources/guides/audit-geo-pme` | guide | oui | découverte | LEAD:grille-audit-site-internet | « audit geo » |  |
-| `/ressources/guides/automatisation-comptable` | guide | oui | hors funnel | AUCUN | - | exception : Fusion en 301 dans `/cas-usages/finance-comptabilite` (section 2.3). |
-| `/ressources/guides/automatisation-factures-fournisseurs-pme` | guide | oui | découverte | LEAD:calculateur-roi-ia | « automatisation factures fournisseurs » |  |
-| `/ressources/guides/cahier-des-charges-site-internet` | guide | oui | découverte | LEAD:grille-audit-site-internet | « cahier des charges site internet » |  |
-| `/ressources/guides/chatbot-transparence-article-50` | guide | oui | découverte | LEAD:charte-ia-entreprise | « chatbot et ai act » |  |
-| `/ressources/guides/chatgpt` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « fonctionnement de chatgpt » |  |
-| `/ressources/guides/chatgpt-business` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « chatgpt business » |  |
-| `/ressources/guides/chatgpt-dots` | guide | oui | découverte | LEAD:calculateur-roi-ia | « chatgpt dots » |  |
-| `/ressources/guides/choisir-agence-ia-pme` | guide | oui | considération | AUDIT | « choisir agence ia pme » | exception : « comment choisir une agence ia » : comparer des prestataires. |
-| `/ressources/guides/claude-api` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude api » |  |
-| `/ressources/guides/claude-code-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude code entreprise » |  |
-| `/ressources/guides/claude-code-mods` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « mods claude code » |  |
-| `/ressources/guides/claude-cowork` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude cowork » |  |
-| `/ressources/guides/claude-design` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude design » |  |
-| `/ressources/guides/claude-desktop` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude desktop » |  |
-| `/ressources/guides/claude-duet` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude duet » |  |
-| `/ressources/guides/claude-en-panne` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude en panne » |  |
-| `/ressources/guides/claude-finance-pme` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/finance-comptabilite (src/data/depublished.ts:96) |
-| `/ressources/guides/claude-fonctionnalites-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude prix » |  |
-| `/ressources/guides/claude-for-small-business` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude for small business » |  |
-| `/ressources/guides/claude-gratuit` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude gratuit » |  |
-| `/ressources/guides/claude-ia` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude ia » |  |
-| `/ressources/guides/claude-in-chrome-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude extension » |  |
-| `/ressources/guides/claude-managed-agents` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude agent » |  |
-| `/ressources/guides/claude-plugins-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude plugins » |  |
-| `/ressources/guides/claude-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « déployer claude pme » |  |
-| `/ressources/guides/claude-rgpd-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude rgpd » |  |
-| `/ressources/guides/claude-skills` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude skills » |  |
-| `/ressources/guides/claude-tpe` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:100) |
-| `/ressources/guides/combien-coute-un-agent-ia-pme` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/cout-projet-ia-pme (src/data/depublished.ts:99) |
-| `/ressources/guides/cout-integration-claude-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « prix intégration claude » |  |
-| `/ressources/guides/cout-projet-ia-pme` | guide | oui | considération | AUDIT | « combien coûte un agent ia » | exception : « combien coûte un projet ia » : chiffrer un achat. |
-| `/ressources/guides/deepseek` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:94) |
-| `/ressources/guides/devis-automatise` | guide | oui | découverte | LEAD:calculateur-roi-ia | « devis automatisé » |  |
-| `/ressources/guides/exports-erp-assistant-ia` | guide | oui | découverte | LEAD:calculateur-roi-ia | « export erp ia » |  |
-| `/ressources/guides/financement-formation-ia-opco` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « financement formation ia opco » |  |
-| `/ressources/guides/gemini` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « gemini entreprise » |  |
-| `/ressources/guides/grok` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:93) |
-| `/ressources/guides/hermes-agent` | guide | oui | découverte | LEAD:calculateur-roi-ia | « hermes agent » |  |
-| `/ressources/guides/ia-image-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « ia image entreprise » | publiée le 11/12 (PR #382), au sitemap du build de `main` e806be08 ; ligne du registre écrite à la main (registre, section 6) |
-| `/ressources/guides/ia-video-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « ia vidéo entreprise » | publiée le 11/12 (PR #382), au sitemap du build de `main` e806be08 ; ligne du registre écrite à la main (registre, section 6) |
-| `/ressources/guides/installer-claude-code` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « installer claude code » |  |
-| `/ressources/guides/installer-n8n` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « hostinger n8n » |  |
-| `/ressources/guides/llm-rag-dirigeant` | guide | oui | découverte | LEAD:calculateur-roi-ia | « llm » |  |
-| `/ressources/guides/mcp-claude` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « mcp claude » |  |
-| `/ressources/guides/mesurer-visibilite-ia-chatgpt` | guide | oui | découverte | LEAD:grille-audit-site-internet | « surveiller visibilité ia chatgpt » |  |
-| `/ressources/guides/mistral-ai` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « le chat mistral » |  |
-| `/ressources/guides/mode-agent-chatgpt-agents-claude` | guide | oui | découverte | LEAD:calculateur-roi-ia | « mode agent chatgpt » |  |
-| `/ressources/guides/n8n-auto-heberge-rgpd` | guide | oui | découverte | LEAD:charte-ia-entreprise | « n8n self hosted » |  |
-| `/ressources/guides/n8n-prix` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n prix » |  |
-| `/ressources/guides/nod-n8n` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « nod n8n » |  |
-| `/ressources/guides/openclaw` | guide | oui | découverte | LEAD:calculateur-roi-ia | « openclaw » |  |
-| `/ressources/guides/prompt-engineering-pme` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « prompt optimizer » |  |
-| `/ressources/guides/publicite-chatgpt` | guide | oui | découverte | LEAD:grille-audit-site-internet | « publicité chatgpt » |  |
-| `/ressources/guides/quel-modele-claude-choisir` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude opus » |  |
-| `/ressources/guides/refonte-logiciel-metier` | guide | oui | découverte | LEAD:calculateur-roi-ia | « refonte logiciel » |  |
-| `/ressources/guides/refonte-site-internet` | guide | oui | découverte | LEAD:grille-audit-site-internet | « refonte site internet » |  |
-| `/ressources/guides/rgpd-agents-ia-checklist` | guide | oui | découverte | LEAD:charte-ia-entreprise | « rgpd et agents ia » |  |
-| `/ressources/guides/roi-automatisation` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « calcul du roi d'une automatisation » |  |
-| `/ressources/guides/rpa-ou-agent-ia` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « rpa ou agent ia » |  |
-| `/ressources/guides/second-cerveau-entreprise` | guide | oui | découverte | LEAD:calculateur-roi-ia | « second cerveau en entreprise » |  |
-| `/ressources/guides/taches-a-automatiser-pme` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « automatisation des tâches » |  |
-| `/ressources/guides/tutoriel-make-tri-emails-claude` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « tutoriel make » |  |
-| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « quelle ia choisir en 2026 » |  |
-| `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude code vs codex » |  |
-| `/ressources/comparatifs/claude-code-vs-cursor` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude code vs cursor » |  |
-| `/ressources/comparatifs/claude-duet-vs-chatgpt-dots` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « claude duet vs chatgpt dots » |  |
-| `/ressources/comparatifs/claude-platform-vs-openai-platform` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude platform » |  |
-| `/ressources/comparatifs/claude-vs-chatgpt-pme` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude vs chatgpt » |  |
-| `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche` | comparatif | oui | considération | AUDIT | « crm sur mesure » | exception : Sur mesure contre marché : choix d'un mode de réalisation. |
-| `/ressources/comparatifs/formateur-ia-organisme-freelance-agence` | comparatif | oui | considération | AUDIT | « formateur ia » | exception : Compare des modes de réalisation, dont l'agence. |
-| `/ressources/comparatifs/geo-vs-seo` | comparatif | oui | découverte | LEAD:grille-audit-site-internet | « geo vs seo » |  |
-| `/ressources/comparatifs/hermes-agent-vs-openclaw` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « hermes agent vs openclaw » |  |
-| `/ressources/comparatifs/logiciel-gestion-chantier-btp` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « logiciel btp » |  |
-| `/ressources/comparatifs/lovable-vs-developpement-sur-mesure` | comparatif | oui | considération | AUDIT | « price lovable » | exception : Outil contre développement sur mesure. |
-| `/ressources/comparatifs/meilleurs-crm-pme` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « meilleur crm pme » |  |
-| `/ressources/comparatifs/mistral-vs-claude-pme` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « mistral vs claude » |  |
-| `/ressources/comparatifs/n8n-vs-make` | comparatif | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n vs make » |  |
-| `/ressources/comparatifs/n8n-vs-make-vs-zapier` | comparatif | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n vs make vs zapier » |  |
-| `/ressources/comparatifs/site-web-intelligent-vs-wordpress` | comparatif | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:58) |
-| `/ressources/outils/calculateur-roi-ia` | outil / lead magnet | oui | découverte | LEAD:calculateur-roi-ia | « roi ia » |  |
-| `/ressources/outils/calendrier-sorties-claude` | outil / lead magnet | oui | découverte | LEAD:guide-achat-claude-pme | « calendrier sorties claude » |  |
-| `/ressources/outils/charte-ia-entreprise` | outil / lead magnet | oui | découverte | LEAD:charte-ia-entreprise | « charte ia entreprise » |  |
-| `/ressources/outils/checklist-90-jours-claude` | outil / lead magnet | oui | découverte | LEAD:checklist-90-jours-claude | « checklist claude en 90 jours » |  |
-| `/ressources/outils/grille-audit-site-internet` | outil / lead magnet | oui | découverte | LEAD:grille-audit-site-internet | « grille audit site web » |  |
-| `/ressources/outils/grille-taches-a-automatiser` | outil / lead magnet | oui | découverte | LEAD:grille-taches-a-automatiser | « grille des tâches à automatiser » |  |
-| `/ressources/outils/guide-achat-claude-pme` | outil / lead magnet | oui | découverte | LEAD:guide-achat-claude-pme | « guide d'achat claude 2026 » |  |
-| `/ressources/outils/kit-conformite-claude-entreprise` | outil / lead magnet | oui | découverte | LEAD:kit-conformite-claude-entreprise | « kit conformité claude en entreprise » |  |
-| `/ressources/outils/pack-skills-claude-pme` | outil / lead magnet | oui | découverte | LEAD:pack-skills-claude-pme | « pack de 8 skills claude » |  |
-| `/ressources/outils/prix-llm-pme` | outil / lead magnet | oui | découverte | LEAD:guide-achat-claude-pme | « prix llm » |  |
-| `/ressources/outils/score-maturite-ia` | outil / lead magnet | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/diagnostics/maturite-ia (astro.config.mjs:344) |
-| `/ressources/diagnostics/claude-pme` | diagnostic | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:52) |
-| `/ressources/diagnostics/maturite-ia` | diagnostic | oui | découverte | LEAD:diagnostic-maturite-ia | « diagnostic ia » |  |
-| `/ressources/diagnostics/referent-ia` | diagnostic | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:53) |
-| `/ressources/diagnostics/site-web-intelligent` | diagnostic | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:54) |
-| `/blog/acces-agent-ia-identifiants-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « agent ia accès identifiants entreprise » |  |
-| `/blog/agent-de-code-ci-github-actions` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude code github » |  |
-| `/blog/agent-ia-24-7-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « agent ia 24/7 pour pme » |  |
-| `/blog/agent-ia-entreprise-exemples` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « exemples agent ia entreprise » |  |
-| `/blog/agent-ia-gratuit` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « agent ia gratuit » |  |
-| `/blog/agent-ia-toujours-actif-missions-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « agent ia toujours actif exemples » |  |
-| `/blog/agent-ia-vs-automatisation-classique-2026` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « ia vs automatisation » |  |
-| `/blog/agents-ia-toujours-actifs-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « agent ia open source entreprise » |  |
-| `/blog/ai-act-article-50-images-publicitaires` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « image publicitaire ia obligation de signaler » |  |
-| `/blog/ai-act-pme-utilisatrice-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ai act obligations entreprise » |  |
-| `/blog/ai-caiq-questionnaire-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ai-caiq » |  |
-| `/blog/ai-mode-google-ai-overviews-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « ai mode » |  |
-| `/blog/analyser-avis-clients-ia-rgpd` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « analyser avis clients ia » |  |
-| `/blog/apparaitre-dans-chatgpt-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « apparaître sur chatgpt » |  |
-| `/blog/application-metier-exemples-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « application métier » |  |
-| `/blog/applications-internes-build-vs-buy-pme` | billet de blog | oui | considération | AUDIT | « développer ou acheter un outil métier » | exception : Développer ou acheter. |
-| `/blog/architecte-ia-role-pme` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « architecte ia » |  |
-| `/blog/audit-site-internet-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « audit site internet » |  |
-| `/blog/automatisation-processus-metiers-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/automatisations (src/data/depublished.ts:98) |
-| `/blog/automatiser-relance-devis-n8n` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « automatiser relance devis n8n » |  |
-| `/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « automatiser les relances b2b sans commercial » |  |
-| `/blog/automatiser-veille-claude-n8n` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « automatiser sa veille avec n8n » |  |
-| `/blog/avis-n8n-vs-zapier-2026` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n vs zapier » |  |
-| `/blog/bloquer-entrainement-ia-robots-txt` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « bloquer entraînement ia robots.txt » |  |
-| `/blog/cabler-son-crm-en-10-jours` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « configurer son crm en 10 jours » |  |
-| `/blog/cahier-des-charges-refonte-site` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « cahier des charges refonte site internet » |  |
-| `/blog/chatbot-rh-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:103) |
-| `/blog/chatgpt-dots-regles-personnalisees-approbations` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « chatgpt dots règles » |  |
-| `/blog/chatgpt-pro-ou-business-petite-equipe` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « chatgpt pro ou business » |  |
-| `/blog/chatgpt-shopping-e-commerce` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:114) |
-| `/blog/claude-chatgpt-mistral-offres-equipe` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude team vs chatgpt business » |  |
-| `/blog/claude-code-skills` | billet de blog | oui | découverte | LEAD:pack-skills-claude-pme | « claude code skills » |  |
-| `/blog/claude-cowork-vs-claude-code` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude cowork vs claude code » |  |
-| `/blog/claude-cowork-windows` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude cowork windows » |  |
-| `/blog/claude-duet-france-acces-rgpd` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude duet france » |  |
-| `/blog/claude-duet-ou-claude-cowork` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude duet cowork » |  |
-| `/blog/claude-extension-chrome` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-in-chrome-entreprise (src/data/depublished.ts:108) |
-| `/blog/claude-for-manufacturing-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:120) |
-| `/blog/claude-max-ou-team-petite-equipe` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-fonctionnalites-pme (src/data/depublished.ts:107) |
-| `/blog/claude-max-pme` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude max » |  |
-| `/blog/claude-microsoft-copilot-pme` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude copilot » |  |
-| `/blog/claude-pro-vs-team` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude pro vs team » |  |
-| `/blog/cles-api-automatisation-securite-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « clé api claude » |  |
-| `/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « cloud souverain français » |  |
-| `/blog/cnil-email-professionnel-devine-prospection` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « reconstitution adresse email professionnelle cnil » |  |
-| `/blog/combien-coute-logiciel-metier-sur-mesure` | billet de blog | oui | considération | AUDIT | « combien coûte un logiciel métier sur mesure » | exception : Chiffrer un achat sur mesure. |
-| `/blog/comptes-ia-personnels-depart-salarie` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « départ salarié compte ia personnel » |  |
-| `/blog/connecter-claude-wordpress-shopify-mcp` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude et wordpress » |  |
-| `/blog/consultation-cse-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « consultation cse ia » |  |
-| `/blog/contenu-ia-seo-google-penalise` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « google contenu ia » |  |
-| `/blog/cout-agent-ia-toujours-actif` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « coût agent ia toujours actif » |  |
-| `/blog/creer-agent-ia-claude` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « agent ia claude » |  |
-| `/blog/dossier-competences-ia-esn` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « dossier de compétences ia » |  |
-| `/blog/dust-vs-agent-sur-mesure` | billet de blog | oui | considération | AUDIT | « dust vs agent sur mesure » | exception : Outil du marché contre agent sur mesure. |
-| `/blog/etre-cite-par-perplexity` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « comment être référencé sur perplexity » |  |
-| `/blog/expertise-cse-projet-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « expertise cse nouvelles technologies ia » |  |
-| `/blog/facture-electronique-reception-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « facture électronique réception PME » |  |
-| `/blog/faux-avis-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « faux avis ia » |  |
-| `/blog/formation-ia-cpf-qualiopi` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « formation ia cpf » |  |
-| `/blog/formation-ia-finance-pme` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « formation ia finance » |  |
-| `/blog/formation-ia-generative-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « formation ia générative pme » |  |
-| `/blog/formation-ia-marketing-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « formation ia marketing » |  |
-| `/blog/formation-ia-rh-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « formation ia rh » |  |
-| `/blog/forward-deployed-engineer` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « forward deployed engineer » |  |
-| `/blog/fusionner-chatgpt-personnel-business` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « migrer compte chatgpt personnel vers business » |  |
-| `/blog/gems-gemini-competences-workspace` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « gems gemini compétences » |  |
-| `/blog/geo-local-recommande-par-les-ia` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « geo local » |  |
-| `/blog/gpt-actions-personnalisees-mcp` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « actions personnalisées gpt plugin » |  |
-| `/blog/ia-agence-communication` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ia pour agences de communication » |  |
-| `/blog/ia-artisan-batiment` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/batiment (src/data/depublished.ts:112) |
-| `/blog/ia-auto-hebergee-open-webui-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « open webui » |  |
-| `/blog/ia-cabinet-comptable` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia cabinet comptable » |  |
-| `/blog/ia-cabinet-conseil` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia cabinet de conseil » |  |
-| `/blog/ia-e-commercant` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:113) |
-| `/blog/ia-editeur-saas` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « ia éditeur saas » |  |
-| `/blog/ia-entretiens-annuels-cse-rgpd` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ia entretien annuel » |  |
-| `/blog/ia-equipe-commerciale` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « ia équipe commerciale » |  |
-| `/blog/ia-esn` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia pour esn » |  |
-| `/blog/ia-organisme-de-formation` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia organisme de formation » |  |
-| `/blog/ia-pme-guide-complet-2026` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « guide intelligence artificielle pme » |  |
-| `/blog/ia-pme-industrielle` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:119) |
-| `/blog/ia-pour-powerpoint-entreprise` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « ia pour powerpoint » |  |
-| `/blog/ia-reponse-appel-offres-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « ia réponse appel d'offres » |  |
-| `/blog/ia-rh-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:102) |
-| `/blog/ia-sav-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/support-sav (src/data/depublished.ts:95) |
-| `/blog/ia-zendesk-intercom-vs-assistant` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « ia zendesk ou chatgpt service client » |  |
-| `/blog/installer-hermes-agent-premier-agent` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « installer hermes agent » |  |
-| `/blog/landing-page-qui-convertit-methode-2026` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/landing-pages-tunnels (src/data/depublished.ts:67) |
-| `/blog/limova-avis-alternative` | billet de blog | oui | considération | AUDIT | « limova avis » | exception : Avis sur un outil et alternative sur mesure. |
-| `/blog/logiciel-seo-ia-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « logiciel seo ia pour pme » |  |
-| `/blog/make-gestion-erreurs-ia` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « make gestion des erreurs » |  |
-| `/blog/meilleure-ia-pour-coder` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « meilleure ia pour coder » |  |
-| `/blog/mods-claude-code-securite-pme` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « mods claude code sécurité » |  |
-| `/blog/n8n-c-est-quoi` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n c'est quoi » |  |
-| `/blog/openclaw-2-0-migration-changements` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « openclaw 2.0 » |  |
-| `/blog/plafond-depense-api-ia` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « plafond dépense api openai » |  |
-| `/blog/poc-ou-mvp-differences-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « poc mvp » |  |
-| `/blog/questionnaire-securite-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « questionnaire de sécurité fournisseur ia » |  |
-| `/blog/questionnaire-securite-portail-achat` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « questionnaire sécurité portail fournisseur » |  |
-| `/blog/questions-editeur-logiciel-fonction-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « questions fournisseur ia saas » |  |
-| `/blog/refonte-site-seo-sans-perdre-trafic` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « refonte seo » |  |
-| `/blog/registre-maitrise-ia-article-4` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « registre maîtrise ia article 4 » |  |
-| `/blog/relance-factures-impayees-automatique-pme` | billet de blog | oui | découverte | LEAD:pack-skills-claude-pme | « relance factures impayées automatique » |  |
-| `/blog/remplacer-excel-par-une-application` | billet de blog | oui | considération | AUDIT | « remplacer excel par une application » | exception : Quand, comment, combien : chiffrer un remplacement sur mesure. |
-| `/blog/risques-claude-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « risques claude pme » |  |
-| `/blog/saisie-automatique-factures-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « automatisation de la saisie comptable » |  |
-| `/blog/securiser-openclaw-checklist` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « sécuriser openclaw » |  |
-| `/blog/seo-geo-etre-cite-par-les-ia-generatives` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « generative engine optimization » |  |
-| `/blog/tableau-de-bord-pme-quelles-donnees-suivre` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « tableau de bord pme » |  |
-| `/blog/transcription-reunions-ia-salaries` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « transcription réunion ia salariés » |  |
-| `/blog/trier-emails-entrant-claude-n8n` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « trier emails claude n8n » |  |
-| `/blog/veille-reglementaire-automatisee-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « veille réglementaire automatisée » |  |
-| `/blog/webflow-vs-wordpress-vs-site-code-ia-2026` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:68) |
-| `/blog/workflow-erreur-n8n-ia` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n error workflow » |  |
-| `/blog/workflow-ia-exemples-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/automatisations (src/data/depublished.ts:97) |
-| `/blog/cepd-interet-legitime-ia-lignes-directrices` | actualité | oui | découverte | LEAD:charte-ia-entreprise | « intérêt légitime ia rgpd » |  |
-| `/blog/claude-artefacts-applications-bureau` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude artefact application mac windows » |  |
-| `/blog/claude-design-standalone-fermeture-14-decembre-2026` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude design fermeture » |  |
-| `/blog/claude-duet-lancement-21-octobre-2026` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « anthropic duet » |  |
-| `/blog/claude-fable-5-2-mythos-5-2` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude mythos » |  |
-| `/blog/claude-managed-agents-amazon-bedrock` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude managed agents bedrock » |  |
-| `/blog/claude-meetings-pme` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude meetings » |  |
-| `/blog/claude-projets-coordinateur-team` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « nouveaux projets claude team » |  |
-| `/blog/claude-sheets-whiteboards-data` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude sheets » |  |
-| `/blog/claude-ship-pme` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude ship » |  |
-| `/blog/fiche-entreprise-chatgpt-business-hub` | actualité | oui | découverte | LEAD:grille-audit-site-internet | « fiche entreprise chatgpt » |  |
-| `/blog/gemini-agent-minis-workspace-pme` | actualité | oui | découverte | LEAD:calculateur-roi-ia | « gemini agent minis workspace » |  |
-| `/blog/gpt-6-2-astra-sol-pme` | actualité | oui | découverte | LEAD:diagnostic-maturite-ia | « gpt-6.2 » |  |
-| `/blog/hermes-agent-v0-22-modeles-locaux-connecteurs` | actualité | oui | découverte | LEAD:calculateur-roi-ia | « hermes agent v0.22 » |  |
-| `/blog/n8n-3-stable-migration` | actualité | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n 3 » |  |
-| `/blog/n8n-self-healing-workflows` | actualité | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n self-healing » |  |
-| `/blog/plugin-make-claude` | actualité | oui | découverte | LEAD:grille-taches-a-automatiser | « plugin make claude » |  |
-| `/lp/hub` | landing page (LP) | noindex | décision | CONTACT | - |  |
-| `/lp/implementation-ia` | landing page (LP) | noindex | décision | CONTACT | - |  |
-| `/lp/logiciel-metier` | landing page (LP) | noindex | décision | CONTACT | - |  |
-| `/lp/site-web-intelligent` | landing page (LP) | noindex | décision | CONTACT | - |  |
-| `/lp/systeme-acquisition` | landing page (LP) | noindex | décision | CONTACT | - |  |
-| `/lp/systeme-ia-marketing` | landing page (LP) | noindex | décision | CONTACT | - |  |
-| `/lp/visibilite-google-ia` | landing page (LP) | noindex | décision | CONTACT | - |  |
-| `/tarifs` | tarifs | oui | décision | CONTACT | « tarif agence ia » |  |
-| `/tarifs/marketing-digital` | tarifs | oui | décision | CONTACT | « tarif agence de communication digitale » |  |
-| `/contact` | contact | oui | décision | CONTACT | - |  |
-| `/audit-ia-pme` | page audit | oui | considération | AUDIT | « audit ia » |  |
-| `/audit-site-web-intelligent` | page audit | non servie | hors funnel | AUCUN | - | non servie : 301 vers /audit-ia-pme (src/data/depublished.ts:50) |
-| `/conformite-ia` | page audit | oui | considération | AUDIT | « conformité ia » |  |
-| `/formations/agents-ia` | formation | oui | décision | CONTACT | « formation agent ia » |  |
-| `/formations/automatisation` | formation | oui | décision | CONTACT | « formation automatisation » |  |
-| `/formations/chatgpt` | formation | oui | décision | CONTACT | « formation chatgpt » |  |
-| `/formations/claude` | formation | oui | décision | CONTACT | « formation claude » |  |
-| `/formations/claude-code` | formation | oui | décision | CONTACT | « formation claude code » |  |
-| `/formations/ia-entreprise` | formation | oui | décision | CONTACT | « formation ia dirigeant » |  |
-| `/formations/ia-hotellerie-restauration` | formation | oui | décision | CONTACT | « formation ia hôtellerie restauration » |  |
-| `/formations/make` | formation | oui | décision | CONTACT | « formation make » |  |
-| `/formations/n8n` | formation | oui | décision | CONTACT | « formation n8n » |  |
-| `/agence` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | - |  |
-| `/agence/methode` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | - |  |
-| `/manifesto` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | - |  |
-| `/technologies` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | « stack ia pour pme » |  |
-| `/equipe/simon-beros` | auteur (équipe) | oui | après-vente/confiance | APPEL15 | « simon beros » |  |
-| `/cgv` | légale / transparence | oui | hors funnel | AUCUN | - |  |
-| `/mentions-legales` | légale / transparence | oui | hors funnel | AUCUN | - |  |
-| `/politique-confidentialite` | légale / transparence | oui | hors funnel | AUCUN | - |  |
-| `/sources-methodologie` | légale / transparence | oui | hors funnel | AUCUN | - |  |
-| `/actualites` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | « claude actualité » |  |
-| `/blog` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  |
-| `/cas-clients` | hub / index | oui | considération | AUDIT | « réalisations ia » | exception : Liste des preuves. |
-| `/cas-usages` | hub / index | oui | considération | AUDIT | « cas d'usage ia en pme » | exception : Solutions par problème métier. |
-| `/formations` | hub / index | oui | décision | CONTACT | « formation ia » | exception : Hub des formations : acheter une formation sur devis (Q28). |
-| `/implantations` | hub / index | oui | considération | AUDIT | - | exception : Choisir une agence locale. |
-| `/ressources` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  |
-| `/ressources/comparatifs` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  |
-| `/ressources/guides` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  |
-| `/ressources/outils` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  |
-| `/services` | hub / index | oui | considération | AUDIT | « prestataire ia » | exception : Catalogue des services : comparer les offres. |
-| `/bienvenue/contact` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  |
-| `/bienvenue/livre-blanc` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  |
-| `/bienvenue/newsletter` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  |
-| `/plan-du-site` | utilitaire (plan du site) | hors sitemap | hors funnel | AUCUN | - |  |
-| `/ressources/exemples-landing-pages` | autre (page bespoke) | oui | découverte | LEAD:grille-audit-site-internet | « exemples landing pages » |  |
-| `/ressources/templates-n8n` | autre (page bespoke) | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n templates » |  |
-| `/_audit-site-web-intelligent` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro |
-| `/_expertise-claude` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro |
-| `/demonstrations/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro |
-| `/equipe/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro |
-| `/ressources/diagnostics/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro |
-| `/secteurs/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro |
+| Route | Type | Indexable | Étape | CTA principal | Requête principale | Note | Rôle |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/` | accueil | oui | considération | AUDIT | « agence ia » |  | conversion |
+| `/services/agents-ia` | service pilier (avec sous-services) | oui | considération | AUDIT | « agent ia entreprise » |  | conversion |
+| `/services/applications-internes` | service pilier (avec sous-services) | oui | considération | AUDIT | « application métier sur mesure » |  | conversion |
+| `/services/automatisations` | service pilier (avec sous-services) | oui | considération | AUDIT | « automatisation des processus » |  | conversion |
+| `/services/branding` | service pilier (avec sous-services) | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:330) | - |
+| `/services/crm-scoring-routing` | service pilier (avec sous-services) | oui | considération | AUDIT | « automatisation crm » |  | conversion |
+| `/services/donnees-reporting` | service pilier (avec sous-services) | oui | considération | AUDIT | « agence data ia » |  | conversion |
+| `/services/integration-claude` | service pilier (avec sous-services) | oui | considération | AUDIT | « claude entreprise » |  | conversion |
+| `/services/landing-pages-tunnels` | service pilier (avec sous-services) | oui | considération | AUDIT | « création landing page » |  | conversion |
+| `/services/prospection-automatisee` | service pilier (avec sous-services) | oui | considération | AUDIT | « prospection automatisée » |  | conversion |
+| `/services/seo-geo-contenu` | service pilier (avec sous-services) | oui | considération | AUDIT | « agence seo pme » |  | conversion |
+| `/services/sequences-de-suivi` | service pilier (avec sous-services) | oui | considération | AUDIT | « relance automatique devis » |  | conversion |
+| `/services/site-web-ia` | service pilier (avec sous-services) | oui | considération | AUDIT | « création site internet pme » |  | conversion |
+| `/services/agent-qualification-leads` | sous-service | oui | considération | AUDIT | « agent ia qualification leads » |  | conversion |
+| `/services/agent-support-client` | sous-service | oui | considération | AUDIT | « agence chatbot » |  | conversion |
+| `/services/agent-traitement-documents` | sous-service | oui | considération | AUDIT | « agent ia de traitement de documents » |  | conversion |
+| `/services/agents-ia-open-source` | sous-service | oui | considération | AUDIT | « agence agent ia open source » |  | conversion |
+| `/services/audit-seo-technique` | sous-service | oui | considération | AUDIT | « agence audit seo » |  | conversion |
+| `/services/automatisation-n8n` | sous-service | oui | considération | AUDIT | « agence n8n » |  | conversion |
+| `/services/automatisation-reseaux-sociaux` | sous-service | oui | considération | AUDIT | « automatisation réseaux sociaux » |  | conversion |
+| `/services/back-office-sur-mesure` | sous-service | oui | considération | AUDIT | « back office sur mesure » |  | conversion |
+| `/services/centralisation-donnees` | sous-service | oui | considération | AUDIT | « centralisation des données » |  | conversion |
+| `/services/charte-graphique-brand-book` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:334) | - |
+| `/services/cold-email-b2b` | sous-service | oui | considération | AUDIT | « cold email b2b » |  | conversion |
+| `/services/identite-de-marque` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:331) | - |
+| `/services/integration-chatgpt-openai` | sous-service | oui | considération | AUDIT | « chatgpt entreprise » |  | conversion |
+| `/services/integration-crm` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/crm-scoring-routing (astro.config.mjs:329) | - |
+| `/services/integration-hermes-agent` | sous-service | oui | considération | AUDIT | « hermes agent entreprise » |  | conversion |
+| `/services/integration-mistral-ai` | sous-service | oui | considération | AUDIT | « agence intégration mistral ai » |  | conversion |
+| `/services/integration-openclaw` | sous-service | oui | considération | AUDIT | « openclaw entreprise » |  | conversion |
+| `/services/landing-page-google-ads` | sous-service | oui | considération | AUDIT | « landing page google ads » |  | conversion |
+| `/services/lovable` | sous-service | oui | considération | AUDIT | « agence lovable » |  | conversion |
+| `/services/mvp-saas` | sous-service | oui | considération | AUDIT | « développement saas sur mesure » |  | conversion |
+| `/services/naming-et-positionnement` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:333) | - |
+| `/services/portail-client` | sous-service | oui | considération | AUDIT | « portail client sur mesure » |  | conversion |
+| `/services/prospection-linkedin` | sous-service | oui | considération | AUDIT | « prospection linkedin » |  | conversion |
+| `/services/redaction-seo-contenu` | sous-service | oui | considération | AUDIT | « agence rédaction seo » |  | conversion |
+| `/services/referencement-ia` | sous-service | oui | considération | AUDIT | « agence geo » |  | conversion |
+| `/services/refonte-de-marque` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (astro.config.mjs:332) | - |
+| `/services/relance-devis` | sous-service | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/sequences-de-suivi (astro.config.mjs:335) | - |
+| `/services/seo-local` | sous-service | oui | considération | AUDIT | « agence seo local » |  | conversion |
+| `/services/shopify` | sous-service | oui | considération | AUDIT | « agence shopify » |  | conversion |
+| `/services/social-selling-ia` | sous-service | oui | considération | AUDIT | « social selling ia » |  | conversion |
+| `/services/sur-mesure-headless` | sous-service | oui | considération | AUDIT | « développement web sur mesure » |  | conversion |
+| `/services/webflow` | sous-service | oui | considération | AUDIT | « agence webflow » |  | conversion |
+| `/services/wordpress` | sous-service | oui | considération | AUDIT | « agence wordpress » |  | conversion |
+| `/services/agent-vocal-ia` | service autonome (sans sous-service) | oui | considération | AUDIT | « agent vocal ia » |  | conversion |
+| `/services/automatisation-make` | service autonome (sans sous-service) | oui | considération | AUDIT | « automatisation make » |  | conversion |
+| `/services/base-de-connaissance-ia` | service autonome (sans sous-service) | oui | considération | AUDIT | « chatbot interne entreprise » |  | conversion |
+| `/services/consultant-ia-claude` | service autonome (sans sous-service) | oui | considération | AUDIT | « consultant ia » |  | conversion |
+| `/services/developpement-sur-mesure` | service autonome (sans sous-service) | oui | considération | AUDIT | « développement logiciel sur mesure » |  | conversion |
+| `/services/erp-crm-sur-mesure` | service autonome (sans sous-service) | oui | considération | AUDIT | « erp sur mesure » |  | conversion |
+| `/services/ia-marketing` | service autonome (sans sous-service) | oui | considération | AUDIT | « agence ia marketing » |  | conversion |
+| `/services/implementation-ia-pme` | service autonome (sans sous-service) | oui | considération | AUDIT | « implémentation ia pme » |  | conversion |
+| `/services/licences-claude-team-enterprise` | service autonome (sans sous-service) | oui | considération | AUDIT | « claude enterprise » |  | conversion |
+| `/services/maintenance-growth` | service autonome (sans sous-service) | oui | considération | AUDIT | « maintenance site internet » |  | conversion |
+| `/services/publicite-en-ligne` | service autonome (sans sous-service) | oui | considération | AUDIT | « agence meta ads » |  | conversion |
+| `/services/systeme-acquisition` | service autonome (sans sous-service) | oui | considération | AUDIT | « acquisition client b2b » |  | conversion |
+| `/services/systeme-commercial` | service autonome (sans sous-service) | oui | considération | AUDIT | « développement commercial b2b » |  | conversion |
+| `/services/systemes-operationnels-ia` | service autonome (sans sous-service) | oui | considération | AUDIT | « agence automatisation » |  | conversion |
+| `/services/template-service-ref` | service autonome (sans sous-service) | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services (astro.config.mjs:262) | - |
+| `/secteurs/agence` | secteur | noindex | décision | CONTACT | - | exception : Partenariat marque blanche, noindex voulu (Q12). | conversion |
+| `/secteurs/batiment` | secteur | oui | considération | AUDIT | « ia btp » |  | conversion |
+| `/secteurs/comptabilite` | secteur | oui | considération | AUDIT | « ia expert comptable » |  | conversion |
+| `/secteurs/conseil` | secteur | oui | considération | AUDIT | « agent ia cabinet de conseil » |  | conversion |
+| `/secteurs/e-commerce` | secteur | oui | considération | AUDIT | « ia e-commerce » |  | conversion |
+| `/secteurs/esn` | secteur | oui | considération | AUDIT | « agent ia esn » |  | conversion |
+| `/secteurs/formation` | secteur | oui | considération | AUDIT | « agent ia organisme de formation » |  | conversion |
+| `/secteurs/immobilier` | secteur | oui | considération | AUDIT | « ia immobilier » |  | conversion |
+| `/secteurs/industrie-logistique` | secteur | oui | considération | AUDIT | « ia industrie » |  | conversion |
+| `/secteurs/juridique` | secteur | oui | considération | AUDIT | « avocat ia » |  | conversion |
+| `/secteurs/liberal-independant` | secteur | oui | considération | AUDIT | « ia profession libérale » |  | conversion |
+| `/secteurs/rh-recrutement` | secteur | oui | considération | AUDIT | « ia recrutement » |  | conversion |
+| `/secteurs/services-b2b` | secteur | oui | considération | AUDIT | « agent ia services b2b » |  | conversion |
+| `/secteurs/startup-logiciel` | secteur | oui | considération | AUDIT | « intégrer l'ia dans son saas » |  | conversion |
+| `/secteurs/therapeutes` | secteur | oui | considération | AUDIT | - |  | conversion |
+| `/implantations/bordeaux` | implantation | oui | considération | AUDIT | « agence ia bordeaux » |  | conversion |
+| `/implantations/dijon` | implantation | oui | considération | AUDIT | « agence ia dijon » |  | conversion |
+| `/implantations/lille` | implantation | oui | considération | AUDIT | « agence ia lille » |  | conversion |
+| `/implantations/lyon` | implantation | oui | considération | AUDIT | « agence ia lyon » |  | conversion |
+| `/implantations/marseille` | implantation | oui | considération | AUDIT | « agence ia marseille » |  | conversion |
+| `/implantations/montpellier` | implantation | oui | considération | AUDIT | « agence ia montpellier » |  | conversion |
+| `/implantations/nantes` | implantation | oui | considération | AUDIT | « agence ia nantes » |  | conversion |
+| `/implantations/paris` | implantation | oui | considération | AUDIT | « agence ia paris » |  | conversion |
+| `/implantations/strasbourg` | implantation | oui | considération | AUDIT | « agence ia strasbourg » |  | conversion |
+| `/implantations/toulouse` | implantation | oui | considération | AUDIT | « agence ia toulouse » |  | conversion |
+| `/cas-clients/amploi` | cas client | oui | considération | AUDIT | « amploi » |  | conversion |
+| `/cas-clients/balzeo` | cas client | oui | considération | AUDIT | « balzeo » |  | conversion |
+| `/cas-clients/brow-x-professionnel` | cas client | oui | considération | AUDIT | « brow.x » |  | conversion |
+| `/cas-clients/createca` | cas client | oui | considération | AUDIT | « createca » |  | conversion |
+| `/cas-clients/desangles-peinture` | cas client | oui | considération | AUDIT | « desangles peinture » |  | conversion |
+| `/cas-clients/inbound-value` | cas client | oui | considération | AUDIT | « inbound value » |  | conversion |
+| `/cas-clients/isabelle-diaz-naturopathe` | cas client | oui | considération | AUDIT | « isabelle diaz » |  | conversion |
+| `/cas-clients/izakaya-marrakech` | cas client | oui | considération | AUDIT | « izakaya marrakech » |  | conversion |
+| `/cas-clients/les-carnets-de-montpellier` | cas client | oui | considération | AUDIT | « carnets de montpellier » |  | conversion |
+| `/cas-clients/prototypes-internes` | cas client | oui | considération | AUDIT | - |  | conversion |
+| `/cas-clients/sprinkable-airess` | cas client | oui | considération | AUDIT | « sprinkable » |  | conversion |
+| `/cas-clients/virtuoseos` | cas client | oui | considération | AUDIT | « virtuoseos » |  | conversion |
+| `/cas-clients/waimia-os` | cas client | oui | considération | AUDIT | « waimia os » |  | conversion |
+| `/cas-usages/centraliser-donnees` | cas d'usage | oui | considération | AUDIT | « centraliser ses données » |  | conversion |
+| `/cas-usages/finance-comptabilite` | cas d'usage | oui | considération | AUDIT | « automatisation comptable » |  | conversion |
+| `/cas-usages/generer-plus-de-leads` | cas d'usage | oui | considération | AUDIT | « suivi des leads » |  | conversion |
+| `/cas-usages/reduire-reporting` | cas d'usage | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/centraliser-donnees (src/data/depublished.ts:61) | - |
+| `/cas-usages/reduire-temps-cms` | cas d'usage | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:59) | - |
+| `/cas-usages/rh` | cas d'usage | oui | considération | AUDIT | « chatbot rh » |  | conversion |
+| `/cas-usages/standardiser-processus` | cas d'usage | oui | considération | AUDIT | « standardiser les opérations » |  | conversion |
+| `/cas-usages/support-sav` | cas d'usage | oui | considération | AUDIT | « automatisation service client » |  | conversion |
+| `/demonstrations/avant-apres` | démonstration | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:57) | - |
+| `/demonstrations/integration-claude` | démonstration | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/integration-claude (astro.config.mjs:341) | - |
+| `/demonstrations/site-web-intelligent` | démonstration | noindex | considération | AUDIT | - |  | conversion |
+| `/ressources/guides/accompagnement-ia-pme` | guide | oui | considération | APPEL15 | « accompagnement ia » | exception : « accompagnement ia » : chercher un prestataire ; guide du silo conseil. | conversion |
+| `/ressources/guides/agent-ia-definition` | guide | oui | découverte | LEAD:calculateur-roi-ia | « agent ia » |  | notoriété |
+| `/ressources/guides/agent-sav-architecture` | guide | oui | découverte | LEAD:calculateur-roi-ia | « architecture agent ia sav » |  | notoriété |
+| `/ressources/guides/ai-act-pme-calendrier` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /blog/ai-act-pme-utilisatrice-ia (src/data/depublished.ts:101) | - |
+| `/ressources/guides/aides-financement-projet-ia` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « financement ia pme » |  | notoriété |
+| `/ressources/guides/audit-geo-pme` | guide | oui | découverte | LEAD:grille-audit-site-internet | « audit geo » |  | notoriété |
+| `/ressources/guides/automatisation-comptable` | guide | oui | hors funnel | AUCUN | - | exception : Fusion en 301 dans `/cas-usages/finance-comptabilite` (section 2.3). | - |
+| `/ressources/guides/automatisation-factures-fournisseurs-pme` | guide | oui | découverte | LEAD:calculateur-roi-ia | « automatisation factures fournisseurs » |  | notoriété |
+| `/ressources/guides/cahier-des-charges-site-internet` | guide | oui | découverte | LEAD:grille-audit-site-internet | « cahier des charges site internet » |  | notoriété |
+| `/ressources/guides/chatbot-transparence-article-50` | guide | oui | découverte | LEAD:charte-ia-entreprise | « chatbot et ai act » |  | notoriété |
+| `/ressources/guides/chatgpt` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « fonctionnement de chatgpt » |  | notoriété |
+| `/ressources/guides/chatgpt-business` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « chatgpt business » |  | notoriété |
+| `/ressources/guides/chatgpt-dots` | guide | oui | découverte | LEAD:calculateur-roi-ia | « chatgpt dots » |  | notoriété |
+| `/ressources/guides/choisir-agence-ia-pme` | guide | oui | considération | APPEL15 | « choisir agence ia pme » | exception : « comment choisir une agence ia » : comparer des prestataires. | conversion |
+| `/ressources/guides/claude-api` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude api » |  | notoriété |
+| `/ressources/guides/claude-code-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude code entreprise » |  | notoriété |
+| `/ressources/guides/claude-code-mods` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « mods claude code » |  | notoriété |
+| `/ressources/guides/claude-cowork` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude cowork » |  | notoriété |
+| `/ressources/guides/claude-design` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude design » |  | notoriété |
+| `/ressources/guides/claude-desktop` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude desktop » |  | notoriété |
+| `/ressources/guides/claude-duet` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude duet » |  | notoriété |
+| `/ressources/guides/claude-en-panne` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude en panne » |  | notoriété |
+| `/ressources/guides/claude-finance-pme` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/finance-comptabilite (src/data/depublished.ts:96) | - |
+| `/ressources/guides/claude-fonctionnalites-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude prix » |  | notoriété |
+| `/ressources/guides/claude-for-small-business` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude for small business » |  | notoriété |
+| `/ressources/guides/claude-gratuit` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude gratuit » |  | notoriété |
+| `/ressources/guides/claude-ia` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude ia » |  | notoriété |
+| `/ressources/guides/claude-in-chrome-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude extension » |  | notoriété |
+| `/ressources/guides/claude-managed-agents` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude agent » |  | notoriété |
+| `/ressources/guides/claude-plugins-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude plugins » |  | notoriété |
+| `/ressources/guides/claude-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « déployer claude pme » |  | notoriété |
+| `/ressources/guides/claude-rgpd-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude rgpd » |  | notoriété |
+| `/ressources/guides/claude-skills` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude skills » |  | notoriété |
+| `/ressources/guides/claude-tpe` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:100) | - |
+| `/ressources/guides/combien-coute-un-agent-ia-pme` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/cout-projet-ia-pme (src/data/depublished.ts:99) | - |
+| `/ressources/guides/cout-integration-claude-pme` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « prix intégration claude » |  | notoriété |
+| `/ressources/guides/cout-projet-ia-pme` | guide | oui | considération | APPEL15 | « combien coûte un agent ia » | exception : « combien coûte un projet ia » : chiffrer un achat. | conversion |
+| `/ressources/guides/deepseek` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:94) | - |
+| `/ressources/guides/devis-automatise` | guide | oui | découverte | LEAD:calculateur-roi-ia | « devis automatisé » |  | notoriété |
+| `/ressources/guides/exports-erp-assistant-ia` | guide | oui | découverte | LEAD:calculateur-roi-ia | « export erp ia » |  | notoriété |
+| `/ressources/guides/financement-formation-ia-opco` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « financement formation ia opco » |  | notoriété |
+| `/ressources/guides/gemini` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « gemini entreprise » |  | notoriété |
+| `/ressources/guides/grok` | guide | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:93) | - |
+| `/ressources/guides/hermes-agent` | guide | oui | découverte | LEAD:calculateur-roi-ia | « hermes agent » |  | notoriété |
+| `/ressources/guides/ia-image-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « ia image entreprise » | publiée le 11/12 (PR #382), au sitemap du build de `main` e806be08 ; ligne du registre écrite à la main (registre, section 6) | notoriété |
+| `/ressources/guides/ia-video-entreprise` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « ia vidéo entreprise » | publiée le 11/12 (PR #382), au sitemap du build de `main` e806be08 ; ligne du registre écrite à la main (registre, section 6) | notoriété |
+| `/ressources/guides/installer-claude-code` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « installer claude code » |  | notoriété |
+| `/ressources/guides/installer-n8n` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « hostinger n8n » |  | notoriété |
+| `/ressources/guides/llm-rag-dirigeant` | guide | oui | découverte | LEAD:calculateur-roi-ia | « llm » |  | notoriété |
+| `/ressources/guides/mcp-claude` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « mcp claude » |  | notoriété |
+| `/ressources/guides/mesurer-visibilite-ia-chatgpt` | guide | oui | découverte | LEAD:grille-audit-site-internet | « surveiller visibilité ia chatgpt » |  | notoriété |
+| `/ressources/guides/mistral-ai` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « le chat mistral » |  | notoriété |
+| `/ressources/guides/mode-agent-chatgpt-agents-claude` | guide | oui | découverte | LEAD:calculateur-roi-ia | « mode agent chatgpt » |  | notoriété |
+| `/ressources/guides/n8n-auto-heberge-rgpd` | guide | oui | découverte | LEAD:charte-ia-entreprise | « n8n self hosted » |  | notoriété |
+| `/ressources/guides/n8n-prix` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n prix » |  | notoriété |
+| `/ressources/guides/nod-n8n` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « nod n8n » |  | notoriété |
+| `/ressources/guides/openclaw` | guide | oui | découverte | LEAD:calculateur-roi-ia | « openclaw » |  | notoriété |
+| `/ressources/guides/prompt-engineering-pme` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « prompt optimizer » |  | notoriété |
+| `/ressources/guides/publicite-chatgpt` | guide | oui | découverte | LEAD:grille-audit-site-internet | « publicité chatgpt » |  | notoriété |
+| `/ressources/guides/quel-modele-claude-choisir` | guide | oui | découverte | LEAD:guide-achat-claude-pme | « claude opus » |  | notoriété |
+| `/ressources/guides/refonte-logiciel-metier` | guide | oui | découverte | LEAD:calculateur-roi-ia | « refonte logiciel » |  | notoriété |
+| `/ressources/guides/refonte-site-internet` | guide | oui | découverte | LEAD:grille-audit-site-internet | « refonte site internet » |  | notoriété |
+| `/ressources/guides/rgpd-agents-ia-checklist` | guide | oui | découverte | LEAD:charte-ia-entreprise | « rgpd et agents ia » |  | notoriété |
+| `/ressources/guides/roi-automatisation` | guide | oui | découverte | LEAD:diagnostic-maturite-ia | « calcul du roi d'une automatisation » |  | notoriété |
+| `/ressources/guides/rpa-ou-agent-ia` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « rpa ou agent ia » |  | notoriété |
+| `/ressources/guides/second-cerveau-entreprise` | guide | oui | découverte | LEAD:calculateur-roi-ia | « second cerveau en entreprise » |  | notoriété |
+| `/ressources/guides/taches-a-automatiser-pme` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « automatisation des tâches » |  | notoriété |
+| `/ressources/guides/tutoriel-make-tri-emails-claude` | guide | oui | découverte | LEAD:grille-taches-a-automatiser | « tutoriel make » |  | notoriété |
+| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « quelle ia choisir en 2026 » |  | notoriété |
+| `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude code vs codex » |  | notoriété |
+| `/ressources/comparatifs/claude-code-vs-cursor` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude code vs cursor » |  | notoriété |
+| `/ressources/comparatifs/claude-duet-vs-chatgpt-dots` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « claude duet vs chatgpt dots » |  | notoriété |
+| `/ressources/comparatifs/claude-platform-vs-openai-platform` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude platform » |  | notoriété |
+| `/ressources/comparatifs/claude-vs-chatgpt-pme` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « claude vs chatgpt » |  | notoriété |
+| `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche` | comparatif | oui | considération | APPEL15 | « crm sur mesure » | exception : Sur mesure contre marché : choix d'un mode de réalisation. | conversion |
+| `/ressources/comparatifs/formateur-ia-organisme-freelance-agence` | comparatif | oui | considération | APPEL15 | « formateur ia » | exception : Compare des modes de réalisation, dont l'agence. | conversion |
+| `/ressources/comparatifs/geo-vs-seo` | comparatif | oui | découverte | LEAD:grille-audit-site-internet | « geo vs seo » |  | notoriété |
+| `/ressources/comparatifs/hermes-agent-vs-openclaw` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « hermes agent vs openclaw » |  | notoriété |
+| `/ressources/comparatifs/logiciel-gestion-chantier-btp` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « logiciel btp » |  | notoriété |
+| `/ressources/comparatifs/lovable-vs-developpement-sur-mesure` | comparatif | oui | considération | APPEL15 | « price lovable » | exception : Outil contre développement sur mesure. | conversion |
+| `/ressources/comparatifs/meilleurs-crm-pme` | comparatif | oui | découverte | LEAD:calculateur-roi-ia | « meilleur crm pme » |  | notoriété |
+| `/ressources/comparatifs/mistral-vs-claude-pme` | comparatif | oui | découverte | LEAD:guide-achat-claude-pme | « mistral vs claude » |  | notoriété |
+| `/ressources/comparatifs/n8n-vs-make` | comparatif | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n vs make » |  | notoriété |
+| `/ressources/comparatifs/n8n-vs-make-vs-zapier` | comparatif | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n vs make vs zapier » |  | notoriété |
+| `/ressources/comparatifs/site-web-intelligent-vs-wordpress` | comparatif | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:58) | - |
+| `/ressources/outils/calculateur-roi-ia` | outil / lead magnet | oui | découverte | LEAD:calculateur-roi-ia | « roi ia » |  | conversion |
+| `/ressources/outils/calendrier-sorties-claude` | outil / lead magnet | oui | découverte | LEAD:guide-achat-claude-pme | « calendrier sorties claude » |  | conversion |
+| `/ressources/outils/charte-ia-entreprise` | outil / lead magnet | oui | découverte | LEAD:charte-ia-entreprise | « charte ia entreprise » |  | conversion |
+| `/ressources/outils/checklist-90-jours-claude` | outil / lead magnet | oui | découverte | LEAD:checklist-90-jours-claude | « checklist claude en 90 jours » |  | conversion |
+| `/ressources/outils/grille-audit-site-internet` | outil / lead magnet | oui | découverte | LEAD:grille-audit-site-internet | « grille audit site web » |  | conversion |
+| `/ressources/outils/grille-taches-a-automatiser` | outil / lead magnet | oui | découverte | LEAD:grille-taches-a-automatiser | « grille des tâches à automatiser » |  | conversion |
+| `/ressources/outils/guide-achat-claude-pme` | outil / lead magnet | oui | découverte | LEAD:guide-achat-claude-pme | « guide d'achat claude 2026 » |  | conversion |
+| `/ressources/outils/kit-conformite-claude-entreprise` | outil / lead magnet | oui | découverte | LEAD:kit-conformite-claude-entreprise | « kit conformité claude en entreprise » |  | conversion |
+| `/ressources/outils/pack-skills-claude-pme` | outil / lead magnet | oui | découverte | LEAD:pack-skills-claude-pme | « pack de 8 skills claude » |  | conversion |
+| `/ressources/outils/prix-llm-pme` | outil / lead magnet | oui | découverte | LEAD:guide-achat-claude-pme | « prix llm » |  | conversion |
+| `/ressources/outils/score-maturite-ia` | outil / lead magnet | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/diagnostics/maturite-ia (astro.config.mjs:344) | - |
+| `/ressources/diagnostics/claude-pme` | diagnostic | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:52) | - |
+| `/ressources/diagnostics/maturite-ia` | diagnostic | oui | découverte | LEAD:diagnostic-maturite-ia | « diagnostic ia » |  | conversion |
+| `/ressources/diagnostics/referent-ia` | diagnostic | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:53) | - |
+| `/ressources/diagnostics/site-web-intelligent` | diagnostic | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:54) | - |
+| `/blog/acces-agent-ia-identifiants-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « agent ia accès identifiants entreprise » |  | notoriété |
+| `/blog/agent-de-code-ci-github-actions` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude code github » |  | notoriété |
+| `/blog/agent-ia-24-7-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « agent ia 24/7 pour pme » |  | notoriété |
+| `/blog/agent-ia-entreprise-exemples` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « exemples agent ia entreprise » |  | notoriété |
+| `/blog/agent-ia-gratuit` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « agent ia gratuit » |  | notoriété |
+| `/blog/agent-ia-toujours-actif-missions-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « agent ia toujours actif exemples » |  | notoriété |
+| `/blog/agent-ia-vs-automatisation-classique-2026` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « ia vs automatisation » |  | notoriété |
+| `/blog/agents-ia-toujours-actifs-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « agent ia open source entreprise » |  | notoriété |
+| `/blog/ai-act-article-50-images-publicitaires` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « image publicitaire ia obligation de signaler » |  | notoriété |
+| `/blog/ai-act-pme-utilisatrice-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ai act obligations entreprise » |  | notoriété |
+| `/blog/ai-caiq-questionnaire-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ai-caiq » |  | notoriété |
+| `/blog/ai-mode-google-ai-overviews-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « ai mode » |  | notoriété |
+| `/blog/analyser-avis-clients-ia-rgpd` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « analyser avis clients ia » |  | notoriété |
+| `/blog/apparaitre-dans-chatgpt-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « apparaître sur chatgpt » |  | notoriété |
+| `/blog/application-metier-exemples-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « application métier » |  | notoriété |
+| `/blog/applications-internes-build-vs-buy-pme` | billet de blog | oui | considération | APPEL15 | « développer ou acheter un outil métier » | exception : Développer ou acheter. | conversion |
+| `/blog/architecte-ia-role-pme` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « architecte ia » |  | notoriété |
+| `/blog/audit-site-internet-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « audit site internet » |  | notoriété |
+| `/blog/automatisation-processus-metiers-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/automatisations (src/data/depublished.ts:98) | - |
+| `/blog/automatiser-relance-devis-n8n` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « automatiser relance devis n8n » |  | notoriété |
+| `/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « automatiser les relances b2b sans commercial » |  | notoriété |
+| `/blog/automatiser-veille-claude-n8n` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « automatiser sa veille avec n8n » |  | notoriété |
+| `/blog/avis-n8n-vs-zapier-2026` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n vs zapier » |  | notoriété |
+| `/blog/bloquer-entrainement-ia-robots-txt` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « bloquer entraînement ia robots.txt » |  | notoriété |
+| `/blog/cabler-son-crm-en-10-jours` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « configurer son crm en 10 jours » |  | notoriété |
+| `/blog/cahier-des-charges-refonte-site` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « cahier des charges refonte site internet » |  | notoriété |
+| `/blog/chatbot-rh-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:103) | - |
+| `/blog/chatgpt-dots-regles-personnalisees-approbations` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « chatgpt dots règles » |  | notoriété |
+| `/blog/chatgpt-pro-ou-business-petite-equipe` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « chatgpt pro ou business » |  | notoriété |
+| `/blog/chatgpt-shopping-e-commerce` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:114) | - |
+| `/blog/claude-chatgpt-mistral-offres-equipe` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude team vs chatgpt business » |  | notoriété |
+| `/blog/claude-code-skills` | billet de blog | oui | découverte | LEAD:pack-skills-claude-pme | « claude code skills » |  | notoriété |
+| `/blog/claude-cowork-vs-claude-code` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude cowork vs claude code » |  | notoriété |
+| `/blog/claude-cowork-windows` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude cowork windows » |  | notoriété |
+| `/blog/claude-duet-france-acces-rgpd` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude duet france » |  | notoriété |
+| `/blog/claude-duet-ou-claude-cowork` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude duet cowork » |  | notoriété |
+| `/blog/claude-extension-chrome` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-in-chrome-entreprise (src/data/depublished.ts:108) | - |
+| `/blog/claude-for-manufacturing-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:120) | - |
+| `/blog/claude-max-ou-team-petite-equipe` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /ressources/guides/claude-fonctionnalites-pme (src/data/depublished.ts:107) | - |
+| `/blog/claude-max-pme` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude max » |  | notoriété |
+| `/blog/claude-microsoft-copilot-pme` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude copilot » |  | notoriété |
+| `/blog/claude-pro-vs-team` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « claude pro vs team » |  | notoriété |
+| `/blog/cles-api-automatisation-securite-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « clé api claude » |  | notoriété |
+| `/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « cloud souverain français » |  | notoriété |
+| `/blog/cnil-email-professionnel-devine-prospection` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « reconstitution adresse email professionnelle cnil » |  | notoriété |
+| `/blog/combien-coute-logiciel-metier-sur-mesure` | billet de blog | oui | considération | APPEL15 | « combien coûte un logiciel métier sur mesure » | exception : Chiffrer un achat sur mesure. | conversion |
+| `/blog/comptes-ia-personnels-depart-salarie` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « départ salarié compte ia personnel » |  | notoriété |
+| `/blog/connecter-claude-wordpress-shopify-mcp` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « claude et wordpress » |  | notoriété |
+| `/blog/consultation-cse-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « consultation cse ia » |  | notoriété |
+| `/blog/contenu-ia-seo-google-penalise` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « google contenu ia » |  | notoriété |
+| `/blog/cout-agent-ia-toujours-actif` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « coût agent ia toujours actif » |  | notoriété |
+| `/blog/creer-agent-ia-claude` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « agent ia claude » |  | notoriété |
+| `/blog/dossier-competences-ia-esn` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « dossier de compétences ia » |  | notoriété |
+| `/blog/dust-vs-agent-sur-mesure` | billet de blog | oui | considération | APPEL15 | « dust vs agent sur mesure » | exception : Outil du marché contre agent sur mesure. | conversion |
+| `/blog/etre-cite-par-perplexity` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « comment être référencé sur perplexity » |  | notoriété |
+| `/blog/expertise-cse-projet-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « expertise cse nouvelles technologies ia » |  | notoriété |
+| `/blog/facture-electronique-reception-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « facture électronique réception PME » |  | notoriété |
+| `/blog/faux-avis-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « faux avis ia » |  | notoriété |
+| `/blog/formation-ia-cpf-qualiopi` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « formation ia cpf » |  | notoriété |
+| `/blog/formation-ia-finance-pme` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « formation ia finance » |  | notoriété |
+| `/blog/formation-ia-generative-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « formation ia générative pme » |  | notoriété |
+| `/blog/formation-ia-marketing-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « formation ia marketing » |  | notoriété |
+| `/blog/formation-ia-rh-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « formation ia rh » |  | notoriété |
+| `/blog/forward-deployed-engineer` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « forward deployed engineer » |  | notoriété |
+| `/blog/fusionner-chatgpt-personnel-business` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « migrer compte chatgpt personnel vers business » |  | notoriété |
+| `/blog/gems-gemini-competences-workspace` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « gems gemini compétences » |  | notoriété |
+| `/blog/geo-local-recommande-par-les-ia` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « geo local » |  | notoriété |
+| `/blog/gpt-actions-personnalisees-mcp` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « actions personnalisées gpt plugin » |  | notoriété |
+| `/blog/ia-agence-communication` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ia pour agences de communication » |  | notoriété |
+| `/blog/ia-artisan-batiment` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/batiment (src/data/depublished.ts:112) | - |
+| `/blog/ia-auto-hebergee-open-webui-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « open webui » |  | notoriété |
+| `/blog/ia-cabinet-comptable` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia cabinet comptable » |  | notoriété |
+| `/blog/ia-cabinet-conseil` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia cabinet de conseil » |  | notoriété |
+| `/blog/ia-e-commercant` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:113) | - |
+| `/blog/ia-editeur-saas` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « ia éditeur saas » |  | notoriété |
+| `/blog/ia-entretiens-annuels-cse-rgpd` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « ia entretien annuel » |  | notoriété |
+| `/blog/ia-equipe-commerciale` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « ia équipe commerciale » |  | notoriété |
+| `/blog/ia-esn` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia pour esn » |  | notoriété |
+| `/blog/ia-organisme-de-formation` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « ia organisme de formation » |  | notoriété |
+| `/blog/ia-pme-guide-complet-2026` | billet de blog | oui | découverte | LEAD:diagnostic-maturite-ia | « guide intelligence artificielle pme » |  | notoriété |
+| `/blog/ia-pme-industrielle` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:119) | - |
+| `/blog/ia-pour-powerpoint-entreprise` | billet de blog | oui | découverte | LEAD:kit-conformite-claude-entreprise | « ia pour powerpoint » |  | notoriété |
+| `/blog/ia-reponse-appel-offres-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « ia réponse appel d'offres » |  | notoriété |
+| `/blog/ia-rh-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:102) | - |
+| `/blog/ia-sav-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /cas-usages/support-sav (src/data/depublished.ts:95) | - |
+| `/blog/ia-zendesk-intercom-vs-assistant` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « ia zendesk ou chatgpt service client » |  | notoriété |
+| `/blog/installer-hermes-agent-premier-agent` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « installer hermes agent » |  | notoriété |
+| `/blog/landing-page-qui-convertit-methode-2026` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/landing-pages-tunnels (src/data/depublished.ts:67) | - |
+| `/blog/limova-avis-alternative` | billet de blog | oui | considération | APPEL15 | « limova avis » | exception : Avis sur un outil et alternative sur mesure. | conversion |
+| `/blog/logiciel-seo-ia-pme` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « logiciel seo ia pour pme » |  | notoriété |
+| `/blog/make-gestion-erreurs-ia` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « make gestion des erreurs » |  | notoriété |
+| `/blog/meilleure-ia-pour-coder` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « meilleure ia pour coder » |  | notoriété |
+| `/blog/mods-claude-code-securite-pme` | billet de blog | oui | découverte | LEAD:guide-achat-claude-pme | « mods claude code sécurité » |  | notoriété |
+| `/blog/n8n-c-est-quoi` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n c'est quoi » |  | notoriété |
+| `/blog/openclaw-2-0-migration-changements` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « openclaw 2.0 » |  | notoriété |
+| `/blog/plafond-depense-api-ia` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « plafond dépense api openai » |  | notoriété |
+| `/blog/poc-ou-mvp-differences-pme` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « poc mvp » |  | notoriété |
+| `/blog/questionnaire-securite-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « questionnaire de sécurité fournisseur ia » |  | notoriété |
+| `/blog/questionnaire-securite-portail-achat` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « questionnaire sécurité portail fournisseur » |  | notoriété |
+| `/blog/questions-editeur-logiciel-fonction-ia` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « questions fournisseur ia saas » |  | notoriété |
+| `/blog/refonte-site-seo-sans-perdre-trafic` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « refonte seo » |  | notoriété |
+| `/blog/registre-maitrise-ia-article-4` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « registre maîtrise ia article 4 » |  | notoriété |
+| `/blog/relance-factures-impayees-automatique-pme` | billet de blog | oui | découverte | LEAD:pack-skills-claude-pme | « relance factures impayées automatique » |  | notoriété |
+| `/blog/remplacer-excel-par-une-application` | billet de blog | oui | considération | APPEL15 | « remplacer excel par une application » | exception : Quand, comment, combien : chiffrer un remplacement sur mesure. | conversion |
+| `/blog/risques-claude-pme` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « risques claude pme » |  | notoriété |
+| `/blog/saisie-automatique-factures-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « automatisation de la saisie comptable » |  | notoriété |
+| `/blog/securiser-openclaw-checklist` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « sécuriser openclaw » |  | notoriété |
+| `/blog/seo-geo-etre-cite-par-les-ia-generatives` | billet de blog | oui | découverte | LEAD:grille-audit-site-internet | « generative engine optimization » |  | notoriété |
+| `/blog/tableau-de-bord-pme-quelles-donnees-suivre` | billet de blog | oui | découverte | LEAD:calculateur-roi-ia | « tableau de bord pme » |  | notoriété |
+| `/blog/transcription-reunions-ia-salaries` | billet de blog | oui | découverte | LEAD:charte-ia-entreprise | « transcription réunion ia salariés » |  | notoriété |
+| `/blog/trier-emails-entrant-claude-n8n` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « trier emails claude n8n » |  | notoriété |
+| `/blog/veille-reglementaire-automatisee-pme` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « veille réglementaire automatisée » |  | notoriété |
+| `/blog/webflow-vs-wordpress-vs-site-code-ia-2026` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:68) | - |
+| `/blog/workflow-erreur-n8n-ia` | billet de blog | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n error workflow » |  | notoriété |
+| `/blog/workflow-ia-exemples-pme` | billet de blog | non servie | hors funnel | AUCUN | - | non servie : 301 vers /services/automatisations (src/data/depublished.ts:97) | - |
+| `/blog/cepd-interet-legitime-ia-lignes-directrices` | actualité | oui | découverte | LEAD:charte-ia-entreprise | « intérêt légitime ia rgpd » |  | notoriété |
+| `/blog/claude-artefacts-applications-bureau` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude artefact application mac windows » |  | notoriété |
+| `/blog/claude-design-standalone-fermeture-14-decembre-2026` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude design fermeture » |  | notoriété |
+| `/blog/claude-duet-lancement-21-octobre-2026` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « anthropic duet » |  | notoriété |
+| `/blog/claude-fable-5-2-mythos-5-2` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude mythos » |  | notoriété |
+| `/blog/claude-managed-agents-amazon-bedrock` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude managed agents bedrock » |  | notoriété |
+| `/blog/claude-meetings-pme` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude meetings » |  | notoriété |
+| `/blog/claude-projets-coordinateur-team` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « nouveaux projets claude team » |  | notoriété |
+| `/blog/claude-sheets-whiteboards-data` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude sheets » |  | notoriété |
+| `/blog/claude-ship-pme` | actualité | oui | découverte | LEAD:guide-achat-claude-pme | « claude ship » |  | notoriété |
+| `/blog/fiche-entreprise-chatgpt-business-hub` | actualité | oui | découverte | LEAD:grille-audit-site-internet | « fiche entreprise chatgpt » |  | notoriété |
+| `/blog/gemini-agent-minis-workspace-pme` | actualité | oui | découverte | LEAD:calculateur-roi-ia | « gemini agent minis workspace » |  | notoriété |
+| `/blog/gpt-6-2-astra-sol-pme` | actualité | oui | découverte | LEAD:diagnostic-maturite-ia | « gpt-6.2 » |  | notoriété |
+| `/blog/hermes-agent-v0-22-modeles-locaux-connecteurs` | actualité | oui | découverte | LEAD:calculateur-roi-ia | « hermes agent v0.22 » |  | notoriété |
+| `/blog/n8n-3-stable-migration` | actualité | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n 3 » |  | notoriété |
+| `/blog/n8n-self-healing-workflows` | actualité | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n self-healing » |  | notoriété |
+| `/blog/plugin-make-claude` | actualité | oui | découverte | LEAD:grille-taches-a-automatiser | « plugin make claude » |  | notoriété |
+| `/lp/hub` | landing page (LP) | noindex | décision | CONTACT | - |  | conversion |
+| `/lp/implementation-ia` | landing page (LP) | noindex | décision | CONTACT | - |  | conversion |
+| `/lp/logiciel-metier` | landing page (LP) | noindex | décision | CONTACT | - |  | conversion |
+| `/lp/site-web-intelligent` | landing page (LP) | noindex | décision | CONTACT | - |  | conversion |
+| `/lp/systeme-acquisition` | landing page (LP) | noindex | décision | CONTACT | - |  | conversion |
+| `/lp/systeme-ia-marketing` | landing page (LP) | noindex | décision | CONTACT | - |  | conversion |
+| `/lp/visibilite-google-ia` | landing page (LP) | noindex | décision | CONTACT | - |  | conversion |
+| `/tarifs` | tarifs | oui | décision | CONTACT | « tarif agence ia » |  | conversion |
+| `/tarifs/marketing-digital` | tarifs | oui | décision | CONTACT | « tarif agence de communication digitale » |  | conversion |
+| `/contact` | contact | oui | décision | CONTACT | - |  | conversion |
+| `/audit-ia-pme` | page audit | oui | considération | AUDIT | « audit ia » |  | conversion |
+| `/audit-site-web-intelligent` | page audit | non servie | hors funnel | AUCUN | - | non servie : 301 vers /audit-ia-pme (src/data/depublished.ts:50) | - |
+| `/conformite-ia` | page audit | oui | considération | AUDIT | « conformité ia » |  | conversion |
+| `/formations/agents-ia` | formation | oui | décision | CONTACT | « formation agent ia » |  | conversion |
+| `/formations/automatisation` | formation | oui | décision | CONTACT | « formation automatisation » |  | conversion |
+| `/formations/chatgpt` | formation | oui | décision | CONTACT | « formation chatgpt » |  | conversion |
+| `/formations/claude` | formation | oui | décision | CONTACT | « formation claude » |  | conversion |
+| `/formations/claude-code` | formation | oui | décision | CONTACT | « formation claude code » |  | conversion |
+| `/formations/ia-entreprise` | formation | oui | décision | CONTACT | « formation ia dirigeant » |  | conversion |
+| `/formations/ia-hotellerie-restauration` | formation | oui | décision | CONTACT | « formation ia hôtellerie restauration » |  | conversion |
+| `/formations/make` | formation | oui | décision | CONTACT | « formation make » |  | conversion |
+| `/formations/n8n` | formation | oui | décision | CONTACT | « formation n8n » |  | conversion |
+| `/agence` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | - |  | conversion |
+| `/agence/methode` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | - |  | conversion |
+| `/manifesto` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | - |  | conversion |
+| `/technologies` | agence / institutionnelle | oui | après-vente/confiance | AUDIT | « stack ia pour pme » |  | conversion |
+| `/equipe/simon-beros` | auteur (équipe) | oui | après-vente/confiance | APPEL15 | « simon beros » |  | conversion |
+| `/cgv` | légale / transparence | oui | hors funnel | AUCUN | - |  | - |
+| `/mentions-legales` | légale / transparence | oui | hors funnel | AUCUN | - |  | - |
+| `/politique-confidentialite` | légale / transparence | oui | hors funnel | AUCUN | - |  | - |
+| `/sources-methodologie` | légale / transparence | oui | hors funnel | AUCUN | - |  | - |
+| `/actualites` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | « claude actualité » |  | notoriété |
+| `/blog` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  | notoriété |
+| `/cas-clients` | hub / index | oui | considération | AUDIT | « réalisations ia » | exception : Liste des preuves. | conversion |
+| `/cas-usages` | hub / index | oui | considération | AUDIT | « cas d'usage ia en pme » | exception : Solutions par problème métier. | conversion |
+| `/formations` | hub / index | oui | décision | CONTACT | « formation ia » | exception : Hub des formations : acheter une formation sur devis (Q28). | conversion |
+| `/implantations` | hub / index | oui | considération | AUDIT | - | exception : Choisir une agence locale. | conversion |
+| `/ressources` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  | notoriété |
+| `/ressources/comparatifs` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  | notoriété |
+| `/ressources/guides` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  | notoriété |
+| `/ressources/outils` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  | notoriété |
+| `/services` | hub / index | oui | considération | AUDIT | « prestataire ia » | exception : Catalogue des services : comparer les offres. | conversion |
+| `/bienvenue/contact` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  | conversion |
+| `/bienvenue/livre-blanc` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  | conversion |
+| `/bienvenue/newsletter` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  | conversion |
+| `/plan-du-site` | utilitaire (plan du site) | hors sitemap | hors funnel | AUCUN | - |  | - |
+| `/ressources/exemples-landing-pages` | autre (page bespoke) | oui | découverte | LEAD:grille-audit-site-internet | « exemples landing pages » |  | notoriété |
+| `/ressources/templates-n8n` | autre (page bespoke) | oui | découverte | LEAD:grille-taches-a-automatiser | « n8n templates » |  | notoriété |
+| `/_audit-site-web-intelligent` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro | - |
+| `/_expertise-claude` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro | - |
+| `/demonstrations/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro | - |
+| `/equipe/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro | - |
+| `/ressources/diagnostics/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro | - |
+| `/secteurs/_index` | fichier non routé (préfixe _) | non servie | hors funnel | AUCUN | - | non servie : fichier ignoré par Astro | - |
 
 </details>
 ## 2. Requêtes
@@ -1019,7 +1021,7 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | `quels éditeurs proposent des agents ia pour rédiger et valider des communications client réglementées avec supervision humaine ?` | n.m. | `/services/agents-ia` | ajouter | - | top 10 GSC de la page protégée (position moyenne 5,5, 11 impressions, `gsc-performance.json` 2026-W50) ; à écrire au lot P1 (mots absents de la page) |
 | `formation ia certifiante` | 700 | `/blog/formation-ia-cpf-qualiopi` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1), qui visait `/formations/ia-entreprise` ; rien ne fonde « certifiante » pour cette page : les formations Waimia passent par Akigora, organisme certifié Qualiopi, et ne mènent à aucune certification RS ou RNCP ; le billet explique la différence et oriente vers une formation certifiante ailleurs quand c'est le besoin |
 | `claude code pricing` | 3 500 | `/ressources/guides/claude-code-entreprise` | ajouter | - | « claude code pricing », 31-:122 (section prix faite sur ce guide) ; la cible du pack, `/blog/claude-code-prix`, n'existe pas (« Aucun article claude-code-prix », `23-inventaire-R2.md:72`) |
-| `codex vs claude code` | 1 100 | `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1), qui visait `claude-code-vs-cursor` ; même requête que « claude code vs codex » après normalisation stricte, déjà portée par le comparatif dédié (contrôle Q3) |
+| `codex vs claude code` | 1 100 | `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1), qui visait `claude-code-vs-cursor` ; même requête que « claude code vs codex » après normalisation stricte, déjà portée par le comparatif dédié |
 | `ia recrutement` | 350 | `/secteurs/rh-recrutement` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1) |
 | `ia logistique` | 200 | `/secteurs/industrie-logistique` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1) |
 | `relance automatique devis` | n.m. | `/services/sequences-de-suivi` | ajouter | - | page sans requête : S45 |
@@ -1130,12 +1132,12 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 
 - « application métier sur mesure » : reste sur `/services/applications-internes` ; le billet `application-metier-exemples-pme` (position moyenne 25,5, 491 impressions ; service à 51,1) retire « sur mesure » de son title et de son H1 et lie le service avec cette ancre (lot P4). Mesure GSC avant le lot (W50 : billet 25,5, service 51,1) puis 28 jours après : si le service n'a pas gagné de position sur la requête et que le billet a perdu ses impressions, le title du billet est rétabli (revert du lot).
 - « claude pme » : reste sur le guide `claude-pme` (page protégée) ; les autres pages vues la lient avec cette ancre, sans la placer en title ni en H1.
-- « risques claude pme » : reste sur `/blog/risques-claude-pme` (page protégée, 7,4 sur cette requête) ; `/blog/mods-claude-code-securite-pme` y est à 9,5 avec 2 impressions : ce couple le rend protégé (requête suivie, section 0) ; il garde title et H1, lie la cible et ne prend pas la requête (contrôles Q7 et Q8, exception de 2.6).
+- « risques claude pme » : reste sur `/blog/risques-claude-pme` (page protégée, 7,4 sur cette requête) ; `/blog/mods-claude-code-securite-pme` y est à 9,5 avec 2 impressions : ce couple le rend protégé (requête suivie, section 0) ; il garde title et H1, lie la cible et ne prend pas la requête (exception de 2.6).
 - « claude team » : reste sur le hub `/ressources/guides/claude-fonctionnalites-pme` (D24 de R1, hub « Prix de Claude »). GSC la montre sur le billet `/blog/claude-pro-vs-team` (12, 10 impressions) et sur `claude-max-ou-team-petite-equipe` (10,3, 3 impressions), aucune des deux dans le top 10 ; cette dernière n'est plus servie (301 vers le hub, `src/data/depublished.ts:107`). Le billet garde « claude pro vs team » et ses trois variantes du top 10 (page protégée) et lie le hub avec l'ancre « claude team ». Mesure avant et après au lot P3.
 - « claude pro » (3 600) : reste sur le hub (D24). GSC : aucune impression sur 28 jours, sur aucune page. Pour « claude pro », `31-:121` note que la requête figure dans le title du billet : ce title vise « claude pro vs team », requête du top 10 de la page, et ne prend pas « claude pro » seule.
-- Toulouse (`/implantations/toulouse`) : « agence spécialisée en automatisation make à toulouse » (90, priorité 2 dans `keywords.json`) devient secondaire ; la requête principale est « agence ia toulouse » (210, position moyenne 59,2, 223 impressions, contre 24,4 et 59 impressions pour la requête make, GSC W50), conforme au H1 commun des implantations. La page parle déjà de Make : la requête reste dans le corps. D29 de R1 (adoptée) : Toulouse, Marseille et Lille restent au sitemap parce que l'intervention à distance depuis Bordeaux est réelle et dite dans leur JSON (« à distance » 16, 10 et 11 fois : compte exact, sensible à la casse, dans les champs français du JSON ; contrôle A-D35) ; sans cette phrase, la page sort du sitemap.
-- « audit geo ia » (90) reste sur `/services/referencement-ia`, sa cible dans `keywords.json`, qui porte déjà une section « audit GEO ». Recommandation P05 M5, faite (« Section « audit GEO » dans la page référencement IA », `31-recos-ahrefs-semrush.md:193`). « audit geo » (320) reste sur le guide `/ressources/guides/audit-geo-pme`, sa cible dans `keywords.json`. Les deux requêtes ont la même forme après normalisation stricte, mais pas la même intention : collision admise en 2.5 (clé `audit geo`). GSC W50 n'a aucune impression sur l'une ni sur l'autre : aucune donnée ne fonde un reciblage. D25 de R1 (« referencement-ia porte le GEO ») est tenue : toute requête « geo » qui vise un service vise celui-ci (contrôle A-D32).
-- Secteurs et décision 5 du 14/10 (« Pages créées les 12 et 13 octobre sans requête suivie », `docs/seo/journal.md:2983`) : la règle visait des pages sans requête ; chaque secteur indexable en a une désormais (2.2), sauf thérapeutes, réécrite au lot P2 sans requête cible (2.4). La règle reste, reportée : un secteur sans impression dans GSC 28 jours après son passage à 10/10 au lot P2 passe en `seo.noindex` ; le contrôle A-D41 vérifie seulement que le lot P2 porte cette règle.
+- Toulouse (`/implantations/toulouse`) : « agence spécialisée en automatisation make à toulouse » (90, priorité 2 dans `keywords.json`) devient secondaire ; la requête principale est « agence ia toulouse » (210, position moyenne 59,2, 223 impressions, contre 24,4 et 59 impressions pour la requête make, GSC W50), conforme au H1 commun des implantations. La page parle déjà de Make : la requête reste dans le corps. D29 de R1 (adoptée) : Toulouse, Marseille et Lille restent au sitemap parce que l'intervention à distance depuis Bordeaux est réelle et dite dans leur JSON (« à distance » 16, 10 et 11 fois : compte exact, sensible à la casse, dans les champs français du JSON) ; sans cette phrase, la page sort du sitemap.
+- « audit geo ia » (90) reste sur `/services/referencement-ia`, sa cible dans `keywords.json`, qui porte déjà une section « audit GEO ». Recommandation P05 M5, faite (« Section « audit GEO » dans la page référencement IA », `31-recos-ahrefs-semrush.md:193`). « audit geo » (320) reste sur le guide `/ressources/guides/audit-geo-pme`, sa cible dans `keywords.json`. Les deux requêtes ont la même forme après normalisation stricte, mais pas la même intention : collision admise en 2.5 (clé `audit geo`). GSC W50 n'a aucune impression sur l'une ni sur l'autre : aucune donnée ne fonde un reciblage. D25 de R1 (« referencement-ia porte le GEO ») est tenue : toute requête « geo » qui vise un service vise celui-ci.
+- Secteurs et décision 5 du 14/10 (« Pages créées les 12 et 13 octobre sans requête suivie », `docs/seo/journal.md:2983`) : la règle visait des pages sans requête ; chaque secteur indexable en a une désormais (2.2), sauf thérapeutes, réécrite au lot P2 sans requête cible (2.4). La règle reste, reportée : un secteur sans impression dans GSC 28 jours après son passage à 10/10 au lot P2 passe en `seo.noindex`.
 - Tarifs : « prix agence automatisation ia » (30) va à `/tarifs`, qui porte les prix de l'automatisation ; `/tarifs/marketing-digital` prend « tarif agence de communication digitale », sa requête secondaire dans S45 (`docs/seo/table-requetes-par-page.csv:224`).
 
 **27 requêtes classées sur une autre page que leur cible** (`docs/seo/data/latest.json`, `visible` et `onTarget = false`). La page classée est lue dans `gsc-performance.json` (`last28.byPageQuery`, page la plus vue pour la requête) :
@@ -1172,9 +1174,11 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 
 **Fusion** : `/ressources/guides/automatisation-comptable` (H1 « Automatisation comptable : quoi déléguer, dans quel ordre », mis à jour le 6/12) fusionne dans `/cas-usages/finance-comptabilite`, cible de « automatisation comptable » (300) et « automatisation comptabilité » (170) dans `keywords.json`. Les deux pages sont « détectées, non indexées » et sans impression sur 28 jours (registre, lignes de ces routes) : la fusion ne coûte aucun trafic. Le contenu « quoi déléguer, dans quel ordre » devient une section du cas d'usage ; la 301 est ajoutée dans `src/data/depublished.ts` et prouvée dans `.vercel/output/config.json` (lot L5). Le cas d'usage retire « IA expert-comptable » de son H1, requête partie vers `/secteurs/comptabilite`.
 
+**Pages protégées sans leur requête principale au title ou au H1** : quatre pages, title et H1 proposés sous la table 2.6, lots P2 à P4 ; chaque lot mesure GSC requête par requête avant le changement et revient en arrière au relevé J+28 si une requête du top 10 recule de plus de 3 positions (exception des pages protégées, section 0).
+
 ### 2.4 Pages indexables sans requête (126)
 
-Proposition pour chaque page de la liste du registre 5.2, plus les deux guides publiés le 11/12 (`ia-image-entreprise`, `ia-video-entreprise`, registre section 6), sans requête dans `keywords.json`. Sources : S45 (`docs/seo/table-requetes-par-page.csv`), carte S65 (`docs/seo/carte-thematique-waimia.csv`), motifs M3 « agence ia [ville] » et M4 « agent ia [métier] » (31-, P05), ou, à défaut, le H1 de la page. Les propositions tirées du H1 (28 lignes, contrôle C) sont hors des sources du pack : elles sont adoptées par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`), sans volume (Ahrefs et Semrush non fournis, Q38) ; leur maintien se juge sur GSC 28 jours après le lot de la page. Le pack en attente (`docs/state/25-keywords-en-attente.json`) a été relu : ses 12 requêtes ont une page servie et entrent dans la table 2.2 ; deux changent de cible : « claude code pricing » (la page prévue n'existe pas) et « codex vs claude code » (comparatif dédié existant). « aucune » : page sans requête, raison donnée.
+Proposition pour chaque page de la liste du registre 5.2, plus les deux guides publiés le 11/12 (`ia-image-entreprise`, `ia-video-entreprise`, registre section 6), sans requête dans `keywords.json`. Sources : S45 (`docs/seo/table-requetes-par-page.csv`), carte S65 (`docs/seo/carte-thematique-waimia.csv`), motifs M3 « agence ia [ville] » et M4 « agent ia [métier] » (31-, P05), ou, à défaut, le H1 de la page. Les propositions tirées du H1 (28 lignes) sont hors des sources du pack : elles sont adoptées par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`), sans volume (Ahrefs et Semrush non fournis, Q38) ; leur maintien se juge sur GSC 28 jours après le lot de la page. Le pack en attente (`docs/state/25-keywords-en-attente.json`) a été relu : ses 12 requêtes ont une page servie et entrent dans la table 2.2 ; deux changent de cible : « claude code pricing » (la page prévue n'existe pas) et « codex vs claude code » (comparatif dédié existant). « aucune » : page sans requête, raison donnée.
 
 | Page | Proposition | Volume | Source ou raison |
 | --- | --- | --- | --- |
@@ -1307,9 +1311,9 @@ Proposition pour chaque page de la liste du registre 5.2, plus les deux guides p
 
 ### 2.5 Collisions admises après normalisation stricte
 
-Toute autre collision fait échouer le contrôle Q3.
+Toute autre collision est un défaut à corriger dans un lot.
 
-- clé `cabinet conseil` : L'ordre des mots porte l'intention : « cabinet (de) conseil ia » cherche un prestataire (money page du silo conseil), « ia cabinet de conseil » cherche l'IA pour son cabinet (billet indexé, satellite de `/secteurs/conseil`). Mesure au lot P2 : si GSC montre encore le billet sur les requêtes prestataire, il fusionne dans `/secteurs/conseil`.
+- clé `cabinet conseil` : L'ordre des mots porte l'intention : « cabinet (de) conseil ia » cherche un prestataire (money page du silo conseil), « ia cabinet de conseil » cherche l'IA pour son cabinet (billet indexé `/blog/ia-cabinet-conseil`, satellite de `/secteurs/conseil`). Mesure W50 : le billet sort sur les requêtes prestataire (« cabinet conseil ia », position moyenne 32, 22 impressions ; « cabinet de conseil ia », 30,9, 17 impressions), sans clic. Décision : le billet reste, sans 301 : il a du trafic d'impressions sur 28 jours, et sa fusion dans `/secteurs/conseil` ne servirait pas ces requêtes, qui visent la money page `/services/consultant-ia-claude` ; il garde « ia cabinet de conseil » et lie la money page de son silo (critère 5). Le relevé J+28 de chaque fusion du lot P2 suit le couple (6.1) ; une fusion ne se rouvre que sur une mesure nouvelle.
 - clé `agent claude` : « agent ia claude » = créer un agent avec Claude (tutoriel) ; « claude agent » = l'offre d'Anthropic. Deux objets différents.
 - clé `agence referencement` : Le mot « ia », retiré par la normalisation, est le discriminant voulu : `seo-geo-contenu` et `referencement-ia` sont deux pages différenciées (14/10).
 - clé `audit geo` : « audit geo ia » cherche un prestataire qui fait l'audit (service `/services/referencement-ia`, section « audit GEO » déjà en place) ; « audit geo » cherche la méthode (guide `/ressources/guides/audit-geo-pme`). Méthode contre prestataire, comme `agence referencement` ; le guide lie le service avec l'ancre « audit GEO ».
@@ -1322,29 +1326,38 @@ Toute autre collision fait échouer le contrôle Q3.
 | `/agence` | aucune | « waimia » | 2,3 | marque : title et H1 gardés ; « waimia » cible l'accueil |
 | `/agence/methode` | aucune | « waimia » | 1,7 | marque : title et H1 gardés ; « waimia » cible l'accueil |
 | `/blog/claude-pro-vs-team` | « claude pro vs team » | « claude pro vs team » | 8,8 | requête du top 10 gardée sur la page |
-| `/blog/questionnaire-securite-ia` | « questionnaire de sécurité fournisseur ia » | « répondre questionnaire sécurité client ia » | 5,6 | requête du top 10 gardée sur la page |
+| `/blog/questionnaire-securite-ia` | « questionnaire de sécurité fournisseur ia » | « répondre questionnaire sécurité client ia » | 5,6 | requête du top 10 gardée sur la page ; requête principale ajoutée au title et au H1 au lot P4 (ci-dessous) |
 | `/blog/risques-claude-pme` | « risques claude pme » | « dangers claude pme » | 3,0 | requête du top 10 gardée sur la page |
 | `/cas-clients/sprinkable-airess` | « sprinkable » | « sprinkable » | 9,6 | requête du top 10 gardée sur la page |
-| `/cas-usages/standardiser-processus` | « standardiser les opérations » | « standardiser les opérations » | 9,1 | requête du top 10 gardée sur la page |
+| `/cas-usages/standardiser-processus` | « standardiser les opérations » | « standardiser les opérations » | 9,1 | requête du top 10 gardée sur la page ; requête principale ajoutée au title et au H1 au lot P2 (ci-dessous) |
 | `/formations` | « formation ia » | « waimia » | 1,6 | marque : title et H1 gardés ; « waimia » cible l'accueil |
 | `/implantations/bordeaux` | « agence ia bordeaux » | « waimia » | 2,5 | marque : title et H1 gardés ; « waimia » cible l'accueil |
 | `/implantations/marseille` | « agence ia marseille » | « automatisation vocale par ia pour les entreprises marseille fr fr » | 8,7 | requête du top 10 gardée sur la page |
 | `/implantations/strasbourg` | « agence ia strasbourg » | « agence llm strasbourg » | 3,3 | requête du top 10 gardée sur la page |
-| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | « quelle ia choisir en 2026 » | « profound couvre-t-il suffisamment de plateformes d'ia comme chatgpt, perplexity, gemini et claude ? » | 7,6 | requête du top 10 gardée sur la page |
+| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | « quelle ia choisir en 2026 » | « profound couvre-t-il suffisamment de plateformes d'ia comme chatgpt, perplexity, gemini et claude ? » | 7,6 | requête du top 10 gardée sur la page ; requête principale ajoutée au title au lot P3 (elle est dans le H1 ; ci-dessous) |
 | `/ressources/comparatifs/claude-duet-vs-chatgpt-dots` | « claude duet vs chatgpt dots » | « claude duet vs dots » | 8,1 | requête du top 10 gardée sur la page |
 | `/ressources/guides/automatisation-factures-fournisseurs-pme` | « automatisation factures fournisseurs » | « quelle solution utiliser pour automatiser le traitement des factures fournisseurs dans une eti de 500 personnes ? » | 6,7 | requête du top 10 gardée sur la page |
 | `/ressources/guides/claude-pme` | « déployer claude pme » | « diagnostic claude pme » | 9,0 | requête du top 10 gardée sur la page |
 | `/services` | « prestataire ia » | « waimia » | 1,7 | marque : title et H1 gardés ; « waimia » cible l'accueil |
 | `/services/agents-ia` | « agent ia entreprise » | « quels éditeurs proposent des agents ia pour rédiger et valider des communications client réglementées avec supervision humaine ? » | 5,5 | requête du top 10 gardée sur la page |
 | `/services/integration-claude` | « claude entreprise » | - | - | 1re sur P04 le 10/12 ; title, H1 et requête gardés |
-| `/ressources/guides/claude-in-chrome-entreprise` | « claude extension » | « claude extension » (URL d'origine `/blog/claude-extension-chrome`, en 301 vers cette page, `src/data/depublished.ts:108`) | 7,1 | héritière d'une 301 : les couples du top 10 de l'URL d'origine (22 couples à 10 impressions au moins) passent à cette page ; title et H1 gardés ; le contrôle H vérifie que cette héritière est en 2.6 |
+| `/ressources/guides/claude-in-chrome-entreprise` | « claude extension » | « claude extension » (URL d'origine `/blog/claude-extension-chrome`, en 301 vers cette page, `src/data/depublished.ts:108`) | 7,1 | héritière d'une 301 : les couples du top 10 de l'URL d'origine (22 couples à 10 impressions au moins) passent à cette page ; title et H1 gardés |
 | `/services/systemes-operationnels-ia` | « agence automatisation » | « waimia » | 1,8 | marque : title et H1 gardés ; « waimia » cible l'accueil |
-| `/blog/mods-claude-code-securite-pme` | « mods claude code sécurité » | « risques claude pme » | 9,5 | requête suivie, ciblée sur `/blog/risques-claude-pme` : elle y reste ; la page garde title et H1 |
+| `/blog/mods-claude-code-securite-pme` | « mods claude code sécurité » | « risques claude pme » | 9,5 | requête suivie, ciblée sur `/blog/risques-claude-pme` : elle y reste ; la page garde title et H1 ; requête principale ajoutée au title et au H1 au lot P4, « risques claude pme » y restant (ci-dessous) |
 | `/ressources/comparatifs/claude-vs-chatgpt-pme` | « claude vs chatgpt » | « chatgpt vs claude » | 7,0 | requête du top 10 gardée sur la page ; « claude team vs chatgpt business » (8,0) reste à `/blog/claude-chatgpt-mistral-offres-equipe` |
 | `/ressources/guides/claude-cowork` | « claude cowork » | « claude ai cowork » | 7,0 | requête du top 10 gardée sur la page |
 | `/services/automatisation-n8n` | « agence n8n » | « n8n prix » | 8,0 | requête suivie, ciblée sur le guide `/ressources/guides/n8n-prix` (prix du logiciel, section 2.3) : elle y reste ; la page garde title et H1 |
 
-Couples du top 10 qui ne vont pas à leur page (contrôle Q8 ; tous les autres couples qui protègent une page, requête suivie ou au moins 10 impressions, sont en 2.2 sur leur page, ou sur l'héritière quand l'URL classée est redirigée en 301) :
+Pages protégées dont la requête principale manque au title ou au H1 servis (build de `main` e806be08 ; présence : chaque mot plein de la requête, pluriel admis, « ou » lu « vs » selon la normalisation de la section 0) : quatre. `/blog/claude-pro-vs-team` et `/ressources/comparatifs/claude-vs-chatgpt-pme` écrivent « ou » dans leur H1 et gardent leur requête par cette lecture ; leur H1 reste : sur le billet, « claude pro ou team » est elle-même une requête du top 10 (8,1, 7 impressions), qu'un « vs » retirerait. Chacune reçoit sa requête selon l'exception des pages protégées (section 0) : les requêtes du top 10 déjà présentes au title et au H1 y restent mot pour mot, rien n'est retiré, le lot nommé fait la mesure GSC requête par requête avant le changement et revient en arrière au relevé J+28 si une requête du top 10 recule de plus de 3 positions. Title de 60 caractères au plus, sans suffixe de marque. Aucune des quatre n'est en écart.
+
+| Lot | Page | Title proposé (caractères) | H1 proposé | Requêtes du top 10 gardées |
+| --- | --- | --- | --- | --- |
+| P2 | `/cas-usages/standardiser-processus` | « Standardiser les opérations : procédés administratifs en PME » (60) | « Standardiser les opérations : écrire les procédés administratifs, puis automatiser » | aucune n'est au title ni au H1 servis |
+| P3 | `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | « Quelle IA choisir en 2026 ? ChatGPT, Claude, Gemini en PME » (58) | inchangé : « ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 pour une PME ? » | aucune n'est au title ni au H1 servis ; « Perplexity » quitte le title faute de place (63 caractères avec les quatre noms) et reste dans le H1, comme les trois autres noms d'une requête du top 10 qui les cite |
+| P4 | `/blog/questionnaire-securite-ia` | « Questionnaire de sécurité fournisseur : répondre avec l'IA » (58) | « Questionnaire de sécurité client ou fournisseur : y répondre avec l'IA sans rien inventer » | « questionnaire sécurité ia » au title et au H1 ; « répondre questionnaire sécurité client ia » au H1 |
+| P4 | `/blog/mods-claude-code-securite-pme` | « Mods Claude Code : sécurité, risques et politique en PME » (56) | « Mods Claude Code en entreprise : sécurité, risques pour une PME et la politique à poser » | « risques claude pme » au title et au H1 |
+
+Couples du top 10 qui ne vont pas à leur page (tous les autres couples qui protègent une page, requête suivie ou au moins 10 impressions, sont en 2.2 sur leur page, ou sur l'héritière quand l'URL classée est redirigée en 301) :
 
 - exception top 10 `waimia` : requête de marque, cible l'accueil ; une exception vaut pour la requête sur toutes ses pages : elle couvre sept couples du top 10 à au moins 10 impressions, l'accueil et six pages protégées qui gardent title et H1.
 - exception top 10 `claude.ai/chrome` : adresse de la page d'Anthropic tapée dans la recherche : requête de navigation vers claude.ai (URL d'origine `/blog/claude-extension-chrome`, position moyenne 9,5, 34 impressions).
@@ -1356,7 +1369,7 @@ Couples du top 10 qui ne vont pas à leur page (contrôle Q8 ; tous les autres c
 - exception top 10 `claude team vs chatgpt business` : requête suivie, ciblée sur `/blog/claude-chatgpt-mistral-offres-equipe` ; `/ressources/comparatifs/claude-vs-chatgpt-pme` (position moyenne 8, 1 impression) est protégée par « chatgpt vs claude » et ne la prend pas.
 - exception top 10 `n8n prix` : requête suivie du guide `/ressources/guides/n8n-prix` (prix du logiciel, section 2.3) ; `/services/automatisation-n8n` (position moyenne 8, 1 impression) est protégée sans la prendre.
 
-Requêtes secondaires qui quittent une page protégée (la page protégée n'est dans le top 10 sur aucune d'elles ; contrôle Q6) :
+Requêtes secondaires qui quittent une page protégée (la page protégée n'est dans le top 10 sur aucune d'elles ) :
 
 | Requête | Page protégée d'origine | Nouvelle cible | Position de la page d'origine |
 | --- | --- | --- | --- |
@@ -1369,7 +1382,7 @@ Requêtes secondaires qui quittent une page protégée (la page protégée n'est
 | `entreprise claude` | `/ressources/guides/claude-pme` | `/services/integration-claude` | absente de GSC |
 | `ia en entreprise` | `/services/systemes-operationnels-ia` | `/` | absente de GSC |
 
-Couples du top 10 sur une requête suivie et sous le seuil de 10 impressions : chacun protège sa page (« toute page classée dans le top 10 pour une requête suivie », `29-goal-excellence-pages.md:82`) ; la requête reste à sa cible de `keywords.json` (contrôles Q7 et Q8) :
+Couples du top 10 sur une requête suivie et sous le seuil de 10 impressions : chacun protège sa page (« toute page classée dans le top 10 pour une requête suivie », `29-goal-excellence-pages.md:82`) ; la requête reste à sa cible de `keywords.json` :
 
 - `/blog/claude-pro-vs-team` : « claude pro vs team », 7, 1 impression(s)
 - `/blog/claude-pro-vs-team` : « claude pro vs team », 9, 2 impression(s)
@@ -1414,7 +1427,7 @@ Base W50 : tranche 1 à 3 : 14 pages, médiane 0 %, 0 page sous la médiane hors
 
 ## 3. Ordre canonique des sections par type
 
-Règle commune : la requête principale dans le H1 et les 100 premiers mots, une réponse directe en tête, une preuve avant le milieu des pages commerciales, le CTA principal en tête (sauf exception notée) et en clôture. « Améliorer une section existante passe avant en créer une » (`29-goal-excellence-pages.md:75`). Les types de la colonne « Type de section » existent tous dans `src/sections/` (contrôle S) ; un besoin sans type est une tâche DS Studio (section 3.16). Les témoignages restent hors des ordres tant qu'aucune citation exacte n'est fournie (S98, section 7).
+Règle commune : la requête principale dans le H1 et les 100 premiers mots, une réponse directe en tête, une preuve avant le milieu des pages commerciales, le CTA principal en tête (sauf exception notée) et en clôture. « Améliorer une section existante passe avant en créer une » (`29-goal-excellence-pages.md:75`). Les types de la colonne « Type de section » existent tous dans `src/sections/` ; un besoin sans type est une tâche DS Studio (section 3.16). Les témoignages restent hors des ordres tant qu'aucune citation exacte n'est fournie (S98, section 7).
 
 | Type de page | Ordre |
 | --- | --- |
@@ -1538,9 +1551,9 @@ Exception : `/secteurs/agence` (partenariat en marque blanche, noindex voulu, é
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
 | 1 | Accroche | `hero-split-media` | H1 « agence IA [ville] » (motif M3) ; requête principale « agence ia [ville] », Toulouse comprise : la requête Make y reste secondaire, dans le corps (section 2.3). |
-| 2 | Réponse | `direct-answer` | Qui intervient, où, comment, en 40 à 60 mots ; siège à Bordeaux (« Bordeaux, à uniformiser sur tout le site », `docs/seo/journal.md:2984`). Pour Toulouse, Marseille et Lille, la réponse dit que l'intervention se fait à distance depuis Bordeaux, en visio ; un déplacement pour un atelier ou une formation est chiffré dans le devis (déjà écrit dans `src/content/implantations/toulouse.json`, possible selon `lille.json` et `marseille.json`) : D29 de R1 garde ces pages à cette condition, sinon elles sortent du sitemap ; le contrôle A-D35 lit dans cette ligne D29 et la clause de la réponse, et recompte les occurrences des trois JSON. |
+| 2 | Réponse | `direct-answer` | Qui intervient, où, comment, en 40 à 60 mots ; siège à Bordeaux (« Bordeaux, à uniformiser sur tout le site », `docs/seo/journal.md:2984`). Pour Toulouse, Marseille et Lille, la réponse dit que l'intervention se fait à distance depuis Bordeaux, en visio ; un déplacement pour un atelier ou une formation est chiffré dans le devis (déjà écrit dans `src/content/implantations/toulouse.json`, possible selon `lille.json` et `marseille.json`) : D29 de R1 garde ces pages à cette condition, sinon elles sortent du sitemap. |
 | 3 | Offre | `deliverables-grid` | Services disponibles sur place ou à distance. |
-| 4 | Preuve | `case-card-grid` ou `market-cases` | Cas de la région s'il existe, sinon cas réel le plus proche du besoin. Toulouse, Lyon et Paris : « études du marché local sourcées, sans faux client local » (Q33, `25-reponses-simon-2026-12-07.md:39`), au lot P2 (contrôle A-D39). |
+| 4 | Preuve | `case-card-grid` ou `market-cases` | Cas de la région s'il existe, sinon cas réel le plus proche du besoin. Toulouse, Lyon et Paris : « études du marché local sourcées, sans faux client local » (Q33, `25-reponses-simon-2026-12-07.md:39`), au lot P2. |
 | 5 | Zone | `editorial-prose` | Zone d'intervention, sans preuve locale inventée (besoin de section en 3.16). |
 | 6 | Prix | `pricing-cards` | Prix canoniques. |
 | 7 | Objections | `faq-accordion` | Déplacements, visio, délais de réponse non promis. |
@@ -1614,7 +1627,7 @@ Ordre des 13 emplacements du chap. 16.6, déjà codé dans `LANDING_SLOTS` (`src
 | 10 | Comparatif | `comparison-table` | Logiciel du marché, agence classique, Waimia. |
 | 11 | Objections | `faq-accordion` | Six questions d'objection. |
 | 12 | Engagements | `commitments-grid` | Code au client, hébergement sur ses comptes ; sans garantie. |
-| 13 | Formulaire (clôture) | `contact-form` | `CONTACT`. Champs : e-mail professionnel, entreprise. Ce sont les deux champs de D31 de R1 (e-mail professionnel obligatoire, entreprise facultative), appliquée aux landings comme à `/contact` (3.4). Aucun choix fermé : « Pas de formulaire à choix fermés pour l'emplacement 13 » (`26-reponses-simon-2026-12-10.md:14`). Le contrôle A-D8 lit la liste des champs. |
+| 13 | Formulaire (clôture) | `contact-form` | `CONTACT`. Champs : e-mail professionnel, entreprise. Ce sont les deux champs de D31 de R1 (e-mail professionnel obligatoire, entreprise facultative), appliquée aux landings comme à `/contact` (3.4). Aucun choix fermé : « Pas de formulaire à choix fermés pour l'emplacement 13 » (`26-reponses-simon-2026-12-10.md:14`). |
 
 En-tête des LP : « en-tête réduit au logo » (`33-refonte-visuelle.md:675`, arbitrage Q5 de 33-) ; un seul bouton, vers l'ancre `#formulaire` du formulaire de clôture (emplacement `formulaire`, rang 13, `src/lib/templates/landing.ts:75`), donc le CTA de tête `CONTACT` de 1.1, sans bouton d'audit ; pied réduit aux liens légaux (DS15 de 33-).
 
@@ -1622,7 +1635,7 @@ En-tête des LP : « en-tête réduit au logo » (`33-refonte-visuelle.md:675`, 
 
 Recette G7 de `page-recipes.json`, avec le lead magnet comme seul formulaire.
 
-Exception : un guide en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `AUDIT` au rang 12, à la place du `cta-band` ; le lead magnet du rang 6 reste, en second. Pages concernées : `/ressources/guides/choisir-agence-ia-pme`, `/ressources/guides/cout-projet-ia-pme`, `/ressources/guides/accompagnement-ia-pme`.
+Exception : un guide en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `APPEL15` au rang 12, à la place du `cta-band` ; le lead magnet du rang 6 reste, en second. Pages concernées : `/ressources/guides/choisir-agence-ia-pme`, `/ressources/guides/cout-projet-ia-pme`, `/ressources/guides/accompagnement-ia-pme`.
 
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
@@ -1643,7 +1656,7 @@ Exception : un guide en exception de la section 1.2 (étape considération) clô
 
 Recette G8, avec un verdict en tête.
 
-Exception : un comparatif en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `AUDIT` au rang 11, à la place du `cta-band` ; le lead magnet du rang 7 reste, en second. Pages concernées : `/ressources/comparatifs/formateur-ia-organisme-freelance-agence`, `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche`, `/ressources/comparatifs/lovable-vs-developpement-sur-mesure`.
+Exception : un comparatif en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `APPEL15` au rang 11, à la place du `cta-band` ; le lead magnet du rang 7 reste, en second. Pages concernées : `/ressources/comparatifs/formateur-ia-organisme-freelance-agence`, `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche`, `/ressources/comparatifs/lovable-vs-developpement-sur-mesure`.
 
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
@@ -1663,7 +1676,7 @@ Exception : un comparatif en exception de la section 1.2 (étape considération)
 
 Modèle `essay` (`src/lib/templates/essay.ts:160` et suivantes). Deux changements au lot L3 : un emplacement de réponse directe, et la clôture qui suit l'étape (lead magnet du silo en découverte, audit pour les billets en exception de la section 1.2).
 
-Exception : un billet en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `AUDIT` au rang 7, à la place du `cta-band` ; le lead magnet du silo reste dans le corps, en second. Pages concernées : `/blog/combien-coute-logiciel-metier-sur-mesure`, `/blog/dust-vs-agent-sur-mesure`, `/blog/limova-avis-alternative`, `/blog/applications-internes-build-vs-buy-pme`, `/blog/remplacer-excel-par-une-application`.
+Exception : un billet en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `APPEL15` au rang 7, à la place du `cta-band` ; le lead magnet du silo reste dans le corps, en second. Pages concernées : `/blog/combien-coute-logiciel-metier-sur-mesure`, `/blog/dust-vs-agent-sur-mesure`, `/blog/limova-avis-alternative`, `/blog/applications-internes-build-vs-buy-pme`, `/blog/remplacer-excel-par-une-application`.
 
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
@@ -1673,7 +1686,7 @@ Exception : un billet en exception de la section 1.2 (étape considération) cl�
 | 4 | Lead magnet | `lead-capture-band` ou `cta-final` | CTA principal (`resolveEssayLead`, `src/lib/templates/essay.ts:110`). |
 | 5 | Maillage | `related-links` | Grappe du silo. |
 | 6 | Objections | `faq-accordion` | Questions réelles. |
-| 7 | Clôture | `cta-band` | `LEAD` du silo ; billets en exception (1.2) : `AUDIT`. Actualités Claude : clôture par l'offre « déploiement Claude Team » (D30 de R1), en ligne sur `/services/licences-claude-team-enterprise` avec son prix publié (1.1). |
+| 7 | Clôture | `cta-band` | `LEAD` du silo ; billets en exception (1.2) : `APPEL15`. Actualités Claude : clôture par l'offre « déploiement Claude Team » (D30 de R1), en ligne sur `/services/licences-claude-team-enterprise` avec son prix publié (1.1). |
 
 ### 3.13 Outil et diagnostic
 
@@ -1779,7 +1792,7 @@ Chaque besoin devient une tâche dédiée : DS Studio, `src/sections/<type>/`, `
 
 ### 3.17 Sections jamais utilisées que les ordres posent
 
-Sur les 88 types jamais utilisés sur 225 (`30-registre-excellence.md:55` ; liste au registre 5.4, « about-story-split », `30-registre-excellence.md:801`), les ordres du chapitre 3 (hors 3.16) en posent neuf, comptés par le contrôle T sur tous les types cités de 3.1 à 3.15 ; les autres restent au catalogue sans emploi prévu. `booking-embed` n'y est plus : la page contact garde son organism (section 3.4).
+Sur les 88 types jamais utilisés sur 225 (`30-registre-excellence.md:55` ; liste au registre 5.4, « about-story-split », `30-registre-excellence.md:801`), les ordres du chapitre 3 (hors 3.16) en posent neuf, comptés sur tous les types cités de 3.1 à 3.15 ; les autres restent au catalogue sans emploi prévu. `booking-embed` n'y est plus : la page contact garde son organism (section 3.4).
 
 | Section | Type de page | Rôle |
 | --- | --- | --- |
@@ -1816,7 +1829,7 @@ Source : `SILOS` (`src/data/taxonomies.ts`) et `MONEY_PAGE` (`src/lib/internal-m
 
 ### 4.2 Règles de liens par type
 
-Entrants : sources contextuelles (liens dans le texte, hors menu et pied de page), 3 au moins (`MIN_INBOUND`, `src/lib/internal-mesh.ts:43`), 6 pour les pages renforcées (`REINFORCED_INBOUND`, `:50`) ; liste `REINFORCED_PAGES` (`:51`), 13 pages. Sortants : le guide, l'article, le comparatif et le diagnostic lient la money page de leur silo (`LINKS_TO_MONEY_PAGE`, `:80`).
+Entrants : sources contextuelles (liens dans le texte, hors menu et pied de page), 3 au moins (`MIN_INBOUND`, `src/lib/internal-mesh.ts:43`), 6 pour les pages renforcées (`REINFORCED_INBOUND`, `:50`) ; liste `REINFORCED_PAGES` (`:51`), 13 pages. Sortants : le guide, l'article, le comparatif et le diagnostic lient la money page de leur silo (`LINKS_TO_MONEY_PAGE`, `:80`). Sens du maillage, par rôle (section 0) : « Les pages de notoriété lient vers le pilier et les pages commerciales de leur silo » (`29-goal-excellence-pages.md:174`) ; une page de conversion lie ses preuves (cas clients, études). La garde du code ne couvre que le lien vers la money page ; le lien vers le pilier et les autres pages commerciales du silo n'a pas d'instrument : jugé par le juge.
 
 | Type | Sources entrantes attendues | Liens sortants obligatoires |
 | --- | --- | --- |
@@ -1826,7 +1839,7 @@ Entrants : sources contextuelles (liens dans le texte, hors menu et pied de page
 | implantation | `/agence`, `/implantations/bordeaux` (siège), cas client de la région | services, `/contact` |
 | cas client | service utilisé, secteur, cas d'usage | service utilisé, `/tarifs` |
 | cas d'usage | services du silo, secteurs | money page du silo, cas client |
-| guide, comparatif, billet, actualité, diagnostic | pages du même silo, guide pilier | money page du silo, guide du silo, lead magnet du silo |
+| guide, comparatif, billet, actualité, diagnostic | pages du même silo, guide pilier | pilier du silo, money page du silo et ses autres pages commerciales citées, guide du silo, lead magnet du silo |
 | outil | guides et billets du silo (bande de lead magnet) | money page du silo |
 | hub | piliers de silo | contenus listés |
 | LP | aucune exigée (noindex, hors garde) | formulaire seulement |
@@ -1836,7 +1849,7 @@ Entrants : sources contextuelles (liens dans le texte, hors menu et pied de page
 
 ### 4.3 Pages sous le seuil (47)
 
-Référence de la garde : `scripts/data/entrants-contextuels-reference.json` (seuil 3). Cible de sortie : 0 page (« Pages sous 3 sources de liens entrants », `29-goal-excellence-pages.md:96`). Chaque page reçoit trois sources nommées, toutes indexables au registre (contrôle M), ce qui la porte à trois sources au moins même si aucune des sources d'aujourd'hui ne restait : pilier et page de service du silo, puis une page sœur du même sujet ; hubs, pages légales et institutionnelles reçoivent des pages qui les citent déjà dans leur texte. Les implantations reçoivent `/agence`, `/agence/methode` et `/implantations/bordeaux` (siège). Chaque lien est contextuel (une phrase qui le justifie), jamais une liste ajoutée en pied de section. Lot L8.
+Référence de la garde : `scripts/data/entrants-contextuels-reference.json` (seuil 3). Cible de sortie : 0 page (« Pages sous 3 sources de liens entrants », `29-goal-excellence-pages.md:96`). Chaque page reçoit trois sources nommées, toutes indexables au registre, ce qui la porte à trois sources au moins même si aucune des sources d'aujourd'hui ne restait : pilier et page de service du silo, puis une page sœur du même sujet ; hubs, pages légales et institutionnelles reçoivent des pages qui les citent déjà dans leur texte. Les implantations reçoivent `/agence`, `/agence/methode` et `/implantations/bordeaux` (siège). Chaque lien est contextuel (une phrase qui le justifie), jamais une liste ajoutée en pied de section. Lot L8.
 
 | Page | Sources aujourd'hui | Silo | Sources à ajouter |
 | --- | --- | --- | --- |
@@ -1893,29 +1906,29 @@ Un critère est prouvé quand une mutation connue fait rougir son instrument. Si
 
 | N° | Axe | Critère | Instrument | Mutation qui doit le faire rougir | Falsification |
 | --- | --- | --- | --- | --- | --- |
-| 1 | SEO | Requête cible unique, dans un title de 60 caractères au plus (« Une requête cible par page », `29-goal-excellence-pages.md:24`), le H1 et les 100 premiers mots | contrôles Q1 à Q8, P6, V et W (annexe B) sur ce fichier ; sur le site : `scripts/check-requete-page.mjs`, à écrire au lot L0 | requête doublée, cible redirigée, collision ; requête retirée du H1 ; title de 61 caractères | Q, P6, V, W : jouées (F5 à F11, F19 à F24) ; `check-requete-page.mjs` : non jouée (n'existe pas encore). Écart déclaré : `s90-measure.py` lit la colonne `final` de S45 (`tasks/goal-seo-scratch-0712/s90-measure.py`, hors suivi git, dans le dossier principal du dépôt), pas la table 2.2 ; sur 302 lignes de S45 avec une requête finale, 135 diffèrent de la requête principale de 1.3, dont 2 interdites par A-D15 (« agence no code marseille », « agence airtable bordeaux ») : mesure dans le bloc ci-dessous. Son verdict ne vaut donc pas pour le critère 1 tant que L0 n'a pas livré l'instrument qui lit 2.2 |
+| 1 | SEO | Requête cible unique, dans un title de 60 caractères au plus (« Une requête cible par page », `29-goal-excellence-pages.md:24`), le H1 et les 100 premiers mots | sur le site : `scripts/check-requete-page.mjs`, à écrire au lot L0 ; sur ce fichier : relecture de 1.3, 2.2 et 2.6 contre `keywords.json`, le registre et GSC | requête doublée, cible redirigée, collision ; requête retirée du H1 ; title de 61 caractères | `check-requete-page.mjs` : non jouée (n'existe pas encore) ; relecture, non prouvé (étalonnage L0). Écart déclaré : `s90-measure.py` lit la colonne `final` de S45 (`tasks/goal-seo-scratch-0712/s90-measure.py`, hors suivi git, dans le dossier principal du dépôt), pas la table 2.2 ; sur 302 lignes de S45 avec une requête finale, 135 diffèrent de la requête principale de 1.3, dont 2 interdites par A-D15 (« agence no code marseille », « agence airtable bordeaux ») : mesure dans le bloc ci-dessous. Son verdict ne vaut donc pas pour le critère 1 tant que L0 n'a pas livré l'instrument qui lit 2.2 |
 | 2 | SEO | Description ≤ 160, canonical, sitemap | `check-head`, `check-seo`, `check-sitemap` | description de 161 caractères | jouée sur une copie du `dist/client` du build de `main` e806be08 (worktree `audit-visuel` ; ce n'est pas un build de la branche), clonée par `cp -c -R` dans un dossier temporaire avec les scripts et leurs imports ; l'original n'est pas touché (empreinte du fichier muté identique avant et après) ; recette, commandes et sorties dans le bloc des instruments ci-dessous : `node scripts/check-head.mjs` rend le code 0 sur 339 pages, puis le code 1 quand la description de `/ressources/guides/ia-image-entreprise` passe à 161 caractères (« 161 caractères (max 160) »), puis 0 une fois la page restaurée |
 | 3 | SEO | JSON-LD valide, sans doublon | `check-jsonld`, compte de `"@type"` | second FAQPage | jouée sur une copie du `dist/client` du build de `main` e806be08 (worktree `audit-visuel` ; ce n'est pas un build de la branche), clonée par `cp -c -R` dans un dossier temporaire avec les scripts et leurs imports ; l'original n'est pas touché (empreinte du fichier muté identique avant et après) ; recette, commandes et sorties dans le bloc des instruments ci-dessous : `node scripts/check-jsonld.mjs` rend le code 0 sur 339 pages, puis le code 1 quand le bloc FAQPage de `/ressources/guides/ia-image-entreprise` est doublé (« 2 blocs FAQPage sur la page (1 attendu) »), puis 0 une fois la page restaurée |
-| 4 | SEO | « Chaque recommandation Ahrefs et Semrush qui vise la page (pack Drive, `docs/seo/semrush/`) est appliquée, ou écartée avec sa raison sourcée » (`29-goal-excellence-pages.md:27`) | contrôles R et X (annexe B), registre 31- : chaque recommandation « à faire » a sa ligne en 6.3, au statut lot ou « écartée », et une ligne « écartée » porte une raison non vide avec une source (Qn présente dans 25-, Dn de R1, `fichier:ligne` ou `NN-:ligne`) ; la justesse de la raison est vérifiée à la main (table des promesses) | recommandation retirée du rattachement ; raison vidée sur une ligne écartée ; question inexistante en raison ; ligne « bloquée » | jouées (F16, F88, F102, F103) |
-| 5 | SEO | 3 sources entrantes, sortants vers pilier et service | `check-entrants-contextuels`, `check-tunnels`, `check-silos` ; contrôle M (annexe B) sur la table 4.3 | page à 2 sources ; source retirée de 4.3 | jouée sur `juger` (sortie ci-dessous) et M (F27) ; `check-silos` lancé ; `check-tunnels` non jouée |
+| 4 | SEO | « Chaque recommandation Ahrefs et Semrush qui vise la page (pack Drive, `docs/seo/semrush/`) est appliquée, ou écartée avec sa raison sourcée » (`29-goal-excellence-pages.md:27`) | contrôle R (annexe B), registre 31- : chaque recommandation « à faire » (15) a sa ligne en 6.3 au libellé exact, au statut « écartée » ou à des lots qui existent en 6.2, et une ligne « écartée » porte une raison avec une source (Qn présente dans 25-, Dn de R1, `fichier:ligne` ou `NN-:ligne`) ; la justesse de la raison se juge à la main (table des promesses) | recommandation retirée du rattachement ; libellé changé ; raison vidée sur une ligne écartée ; question inexistante en raison ; ligne « bloquée » ; lot inexistant | jouées (F16, F88, F102, F103, F104, F105) ; témoins verts (T5, T6) |
+| 5 | SEO | 3 sources entrantes, sortants vers pilier et service | `check-entrants-contextuels`, `check-tunnels`, `check-silos` ; table 4.3 | page à 2 sources | jouée sur `juger` (sortie ci-dessous) ; `check-silos` lancé ; `check-tunnels` non jouée |
 | 6 | GEO | Réponse directe de 40 à 60 mots | `check-page-rhythm` (`directAnswerWords`) pour les pages de la recette ; relecture ailleurs (piège de l'étalonnage) | réponse ramenée à 5 mots ; réponse directe absente | jouées sur `assessPage` (sortie ci-dessous : « réponse directe de 5 mots » et « bloc « reponse-directe » absent ») |
 | 7 | GEO | Faits datés et sourcés, tableau quand on compare | relecture ; variante « sources » à créer (section 3.16, lot L9c) | fait daté sans source | relecture, non prouvé (étalonnage L0) ; instrument outillé après L9c |
 | 8 | GEO | Auteur, date, entité | HTML servi, JSON-LD (`check-jsonld`) | auteur retiré | jouée sur la même copie du `dist/client` de `main` e806be08 que les lignes 2 et 3 (recette et sorties dans le bloc des instruments ci-dessous) : `node scripts/check-jsonld.mjs` rend le code 1 quand `author` est retiré de l'Article de `/ressources/guides/ia-image-entreprise` (« propriété « author » manquante »), puis 0 une fois la page restaurée ; la date et l'entité restent en relecture |
 | 9 | GEO | FAQ de questions réelles | relevé GSC, aperçus IA, `geo-tracking.csv` | question inventée | relecture, non prouvé (étalonnage L0) |
 | 10 | Design | GF-1 à 1440 et 390×844 | captures, styles calculés | élément à `opacity: 0`, débordement | non jouée (pas de navigateur dans ce lot) |
 | 11 | Design | CTA du hero au-dessus de la ligne de flottaison | `getBoundingClientRect` à 390×844 | hero allongé | non jouée |
-| 12 | Design | Sections du catalogue, rythme, illustration propre. Exemptions, réservées aux organisms qui portent un comportement : organism ContactConversion (calendrier de réservation `SITE.cal` de `/contact`), organism ContactForm (formulaire de `/contact`). Tout autre organism des tables du chapitre 3 passe au catalogue : Hero et BookSession de l'accueil (3.1), AuditHero de la page audit (3.3) ; contrôle O | `check-page-rhythm`, `check-hero-illustrations`, `check:section-modules` | FAQ retirée | jouée sur `assessPage` (sortie ci-dessous) ; autres non jouées |
+| 12 | Design | Sections du catalogue, rythme, illustration propre. Exemptions, réservées aux organisms qui portent un comportement : organism ContactConversion (calendrier de réservation `SITE.cal` de `/contact`), organism ContactForm (formulaire de `/contact`). Tout autre organism des tables du chapitre 3 passe au catalogue : Hero et BookSession de l'accueil (3.1), AuditHero de la page audit (3.3) | `check-page-rhythm`, `check-hero-illustrations`, `check:section-modules` | FAQ retirée | jouée sur `assessPage` (sortie ci-dessous) ; autres non jouées |
 | 13 | Design | Contraste AA, cibles tactiles, clavier | skill `design:accessibility-review` | texte à contraste insuffisant | relecture, non prouvé (étalonnage L0) |
-| 14 | Contenu | Directive 04, typographie | `check-ai-tells`, `check-no-emdash` ; contrôle E (annexe B) | tic d'écriture ; tiret cadratin | `scanText` jouée ; E jouée (F14) ; `check-no-emdash` lancé |
+| 14 | Contenu | Directive 04, typographie | `check-ai-tells`, `check-no-emdash` | tic d'écriture ; tiret cadratin | `scanText` jouée ; `check-no-emdash` lancé, mutation non jouée |
 | 15 | Contenu | Aucun fait inventé | relecture contre les sources | chiffre inventé | relecture, non prouvé (étalonnage L0) |
 | 16 | Contenu | Champs `_en` cohérents | relecture | `_en` divergent | relecture, non prouvé (étalonnage L0) |
-| 17 | Marketing | CTA principal accordé à l'étape | carte (section 1), contrôles P1 à P5 ; contrôle du CTA sur `dist/` au lot L0 | CTA `AUDIT` sur une page de découverte ; étape hors des cinq | P : jouée (F1 à F4, F98) ; sur `dist/` : non jouée |
+| 17 | Marketing | CTA principal accordé à l'étape | contrôle du CTA sur `dist/`, à écrire au lot L0 ; sur ce fichier : relecture de 1.3 contre 1.1 et 1.2 | CTA `AUDIT` sur une page de découverte ; étape hors des cinq | sur `dist/` : non jouée (n'existe pas encore) ; relecture, non prouvé (étalonnage L0) |
 | 18 | Marketing | Preuve sur toute page commerciale | `src/content/cases/`, pages secteurs | page commerciale sans preuve | relecture, non prouvé (étalonnage L0) |
-| 19 | Marketing | Objection, prix canoniques, aucun Cal payant | objection : bloc `faq-accordion` présent (`assessPage` sur les pages de la recette) et objection principale en premier (relecture, piège de l'étalonnage) ; prix : `check-pricing`, contrôle A-D11 (montants écrits `N €`, liste dérivée de `src/data/pricing.ts`) ; Cal : recherche `cal.com`, contrôle A-D10 | objection absente (FAQ retirée) ; prix modifié ; lien payant | objection : jouée sur `assessPage` (« bloc « faq » absent ») ; A-D11 jouée (F18) ; `check-pricing` lancé, mutation non jouée |
+| 19 | Marketing | Objection, prix canoniques, aucun Cal payant | objection : bloc `faq-accordion` présent (`assessPage` sur les pages de la recette) et objection principale en premier (relecture, piège de l'étalonnage) ; prix : `check-pricing` ; Cal : recherche `cal.com` sur le build | objection absente (FAQ retirée) ; prix modifié ; lien payant | objection : jouée sur `assessPage` (« bloc « faq » absent ») ; `check-pricing` lancé, mutation non jouée ; Cal : non jouée |
 | 20 | Marketing | Le formulaire ou le lead magnet aboutit | e2e sur le build servi, faux Resend | route d'API cassée | non jouée |
 | 21 | Design | « La page atteint la cible de la fiche de son type » dans `33-refonte-visuelle.md` (`29-goal-excellence-pages.md:37`) | captures du build servi à 1440 et 390×844, fiche du type dans 33-, `verifie.mjs` de 33- ; juge de style | photo absente sous le CTA d'une page dont la fiche la demande | jouée par 33-, pas par ce document : « photo de Simon à 8821 px du CTA », exit 1 sur l'accueil (`33-refonte-visuelle.md:1282`) ; le reste de la fiche : relecture sur captures |
-| 22 | SEO | « Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page » (`29-goal-excellence-pages.md:45`) | contrôle K (annexe B) : liste de 2.7 recalculée sur la base W50 ; sur le site, après chaque fusion : script (7) de L0 sur l'export de la semaine | page cannibalisée retirée de 2.7 | K jouée (F92) ; script : non jouée (n'existe pas encore) |
-| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : tranches, médianes et liste nominative de 2.8 recalculées sur la base W50 (règle de repli tant que la médiane vaut 0) ; sur le site, après chaque fusion : script (7) de L0 ; registre | page désignée retirée de 2.8 ; impressions modifiées ; compte d'une tranche modifié | Z jouée (F93, F96, F97) ; script : non jouée (n'existe pas encore) |
+| 22 | SEO | « Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page » (`29-goal-excellence-pages.md:45`) | contrôle K (annexe B) : liste de 2.7 recalculée sur la base W50 ; sur le site, après chaque fusion : script (7) de L0 sur l'export de la semaine | page cannibalisée retirée de 2.7 ; page non cannibalisée ajoutée ; autre page ajoutée à une ligne ; compte de l'en-tête | K jouée (F92, F106, F107, F108) ; témoins verts (T1, T2) ; script : non jouée (n'existe pas encore) |
+| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : tranches, médianes et liste nominative de 2.8 recalculées sur la base W50 (règle de repli tant que la médiane vaut 0) ; sur le site, après chaque fusion : script (7) de L0 ; registre | page désignée retirée de 2.8 ; page non désignée ajoutée ; impressions modifiées ; compte d'une tranche modifié ; lot hors P1 à P5 | Z jouée (F93, F96, F97, F109, F110) ; témoins verts (T3, T4) ; script : non jouée (n'existe pas encore) |
 
 Sorties des instruments du dépôt (lecture seule, 11/12/2026), commandes imprimées en entier. Ces sorties sont figées : la commande `has()` lit `s90-measure.py`, hors suivi git, dans le dossier principal du dépôt ; elle ne se rejoue pas sur un clone, et l'annexe B n'en dépend pas.
 
@@ -2027,7 +2040,7 @@ $ shasum $AV/dist/client/$F
 
 Modèles d'abord, puis pages par valeur (« Modèles canoniques », « Pages une à une, par valeur », `29-goal-excellence-pages.md:76-77`). Une branche et une PR par lot, trois workers au plus, un build à la fois. Chaque lot finit par le juge sur le build servi ; un lot ne commence que si ses entrées existent. Les lots de pages appliquent la table 2.2 page par page ; une page protégée garde title, H1 et requête. Chaque lot finit par sa consignation : une ligne par élément (10/10, bloqué ou écarté) dans `docs/state/30-registre-excellence.md` et dans le registre R3 du Drive (« consigné dans `docs/state/30-registre-excellence.md` et dans le registre R3 », `29-goal-excellence-pages.md:11`). Trois PR ouvertes attendent la relecture de Simon et ne sont pas fusionnées par nous : #330 (relance J+3), #339 (avis d'outils J6, `entrants-contextuels-reference.json`, `src/lib/internal-mesh.ts`, `agent-ia-gratuit`, `n8n-vs-make`, et trois billets nouveaux : `dust-avis-prix`, `make-avis-prix`, `microsoft-365-copilot-avis-prix`), #344 (estimateur, `pricing.ts`, `developpement-sur-mesure.json`, et des fichiers que réécrit `gen:section-aggregate` : `section-*.generated.ts`, `sections.generated.ts`, `section-order.json`). Tout lot qui lance `gen:section-aggregate` dépend donc de #344 : L9a à L9g ici, V1 et V2 de `33-refonte-visuelle.md` (report dans 33-). Un lot qui touche leurs fichiers attend leur fusion, ou se rebase dessus avant de commencer (colonne « Dépend de »).
 
-Règle des lots de page : « un lot de page est à 10/10 quand son lot L et son lot V sont fusionnés et jugés ensemble ». V0 (instruments) et V1 (règles globales et heroes) de `docs/state/33-refonte-visuelle.md` sont prérequis de L2 à L7e. Chaque lot L de page sort sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; les critères 10 à 13 et 21 se jugent avec son lot V, qui ne dépend d'aucun lot L : aucun cycle (dépendances des lots V lues à la main dans la section 4 de 33- ; le contrôle CY ne cherche pas de cycle). Chaque fusion d'un lot de pages ouvre un relevé GSC à J+28 contre la base W50 : impressions, clics et position de chaque page touchée, cannibalisation (2.7) et CTR par tranche (2.8) ; une page qui recule sur sa requête cible repart dans la boucle (« Les résultats sont notés aussi », `29-goal-excellence-pages.md:114`). Les lots P dépendent des lots V de leurs modèles. Paires (colonne « Jugé avec » de la section 4 de 33-, en révision ; cette table fait foi pour 32-) :
+Règle des lots de page : « un lot de page est à 10/10 quand son lot L et son lot V sont fusionnés et jugés ensemble ». V0 (instruments) et V1 (règles globales et heroes) de `docs/state/33-refonte-visuelle.md` sont prérequis de L2 à L7e. Chaque lot L de page sort sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; les critères 10 à 13 et 21 se jugent avec son lot V, qui ne dépend d'aucun lot L : aucun cycle (dépendances des lots V lues à la main dans la section 4 de 33-). Chaque fusion d'un lot de pages ouvre un relevé GSC à J+28 contre la base W50 : impressions, clics et position de chaque page touchée, cannibalisation (2.7) et CTR par tranche (2.8) ; une page qui recule sur sa requête cible repart dans la boucle (« Les résultats sont notés aussi », `29-goal-excellence-pages.md:114`). Les lots P dépendent des lots V de leurs modèles. Paires (colonne « Jugé avec » de la section 4 de 33-, en révision ; cette table fait foi pour 32-) :
 
 | Lot L | Lot V jugé avec |
 | --- | --- |
@@ -2042,7 +2055,20 @@ Règle des lots de page : « un lot de page est à 10/10 quand son lot L et son 
 | L7d | V10 |
 | L7e | V11 |
 
-Gel de l'essai D28 de V3 : aucun lot qui touche `/services/automatisation-make` ne fusionne « pendant ces 56 jours » (`33-refonte-visuelle.md:638`). Il vise L2, dont c'est le témoin, P1, qui réécrit les pages de service, et tout lot commun (L8, L9a à L9g, L10) dont le diff change le rendu de cette page, vérifié à la main sur le diff avant fusion. P1 dépend de L2 : il attend donc lui aussi la fin de la fenêtre, ce qui retarde les pages qui convertissent d'au moins la durée de l'essai.
+Sortie de chaque lot de 6.2, en plus de sa colonne « Preuve de sortie » : CI verte sur la PR, fusion, puis contrôle de waimia.com (marqueur du commit, parcours touché), la production lue dans Chrome par `fetch` avec `cache: 'no-store'` (« Production lue dans Chrome », `29-goal-excellence-pages.md:88`) ; un lot n'est consigné à 10/10 qu'après ce contrôle (« la CI est verte et waimia.com est contrôlé après la fusion », `29-goal-excellence-pages.md:12`).
+
+**Recette de page** : « applique cette recette entière » (`29-goal-excellence-pages.md:157`) ; chaque lot P1 à P5 l'applique à chacune de ses pages, avec les lots V qui changent la structure des pages ; V3 et V12, qui ne changent que couleurs ou motion, n'en appliquent que l'étape du design, et V0 aucune. Pour les lots V, la forme est celle de 33- : « Règle R, recette du lot » (`33-refonte-visuelle.md:631`). Livrables par page, remis au juge avec le lot :
+
+- le rôle de la page (1.3), qui fixe l'objectif mesuré, le CTA et le sens du maillage ;
+- une fiche de recherche des sections : requête et type de recherche (informationnelle, comparative, transactionnelle, locale), pages du top 10 lues avec Exa (URL), sections relevées, sections retenues avec leur raison, section existante améliorée ou tâche DS ;
+- le champ lexical et les variantes de traîne : synonymes, entités, questions, courte et moyenne-longue traîne, requêtes secondaires et réécritures Ahrefs et Semrush du pack posées là où elles répondent à une intention ;
+- les questions GEO de la page (ChatGPT, Claude, Gemini, Perplexity), ajoutées au panel `docs/seo/geo-tracking.csv`, avec la réponse directe et la FAQ qui y répondent ;
+- un plan d'ancres variées (requête exacte, variante, longue traîne, marque ; jamais deux fois la même ancre vers une même cible depuis une même page), dans le sens de 4.2 ;
+- le relevé avant : GSC requête par requête et GEO sur le panel, pris avant la fusion, puis repris à J+28 ; une page protégée suit en plus l'exception de la section 0.
+
+Densité : pas de seuil chiffré ; la requête et ses variantes sont présentes sans qu'aucune phrase ne sonne fabriquée, ce que jugent `check-ai-tells` (directive 04) et le juge (« sans bourrage », `29-goal-excellence-pages.md:170`). Aucun contrôle de l'annexe B ne vérifie la recette : jugé par le juge, sur les livrables (« trace à l'appui », `29-goal-excellence-pages.md:157`).
+
+Fenêtre de l'essai D28 de V3, page d'essai `/blog/claude-pro-vs-team`, V3 après P4 : un lot qui touche ce billet pendant la fenêtre de V3 attend sa fin ; « touche » : change les captures pleine page ou le texte de `main` relevés à l'ouverture de la fenêtre et rejoués avant chaque fusion, lot commun compris (« un lot qui les change, hors la mise en ligne de l'essai lui-même, attend la fin de la fenêtre », `33-refonte-visuelle.md:638`). Le billet est protégé (2.6) : l'essai ne change que des couleurs, ni son title, ni son H1, ni sa requête ; les mots de P4 sur ce billet (« claude teams plan ») fusionnent avant l'ouverture de la fenêtre. Aucune page de conversion n'est concernée : L2 et P1 ne dépendent pas de V3.
 
 Revue à J+30 de R2 (tâche I3) : non reprise ici. Elle est inscrite au bilan mensuel de la routine, où elle « se fera au bilan qui suit chaque palier » (`24-tri-R2.tsv:70`) ; les relevés J+28 ci-dessus l'alimentent sans la doubler.
 
@@ -2052,7 +2078,7 @@ Revue à J+30 de R2 (tâche I3) : non reprise ici. Elle est inscrite au bilan me
 | --- | --- | --- | --- | --- | --- | --- |
 | L0 | - | Instruments et recettes. (1) `scripts/check-requete-page.mjs` : lit la table 2.2 de ce fichier (puis `keywords.json` après L1) et vérifie, page par page sur `dist/client`, title de 60 caractères au plus, requête dans le title, le H1 et les 100 premiers mots (normalisation et pluriels de `has()` de s90) ; falsification sur une copie de `dist/` : H1 privé de la requête, title de 61 caractères. (2) `s90-measure.py` versionné dans `scripts/` (aujourd'hui sous `tasks/`, ignoré par git, `.gitignore:67`), relu sur 2.2 au lieu de la colonne `final` de S45 ; d'ici là, l'écart de la section 5 est déclaré. (3) Contrôle du CTA principal sur `dist/` d'après 1.3. (4) Notes de `LANDING_SLOTS` et G3 conformes aux décisions. (5) `market-cases` au bloc preuve n° 1 de `service-g1`. (6) Falsifications non jouées ; étalonnage du juge sur une page piégée. (7) `scripts/gsc-cannibalisation-ctr.mjs` : relit l'export GSC de la semaine (`byPageQuery`, `byPage`) et rend la liste de 2.7 (cannibalisation) et celle de 2.8 (CTR sous la médiane par tranche ou, tant qu'une médiane vaut 0, pages des tranches 1 à 10 avec au moins 50 impressions et aucun clic, hors pages protégées), pour les relevés à J+28 ; falsification sur une copie de l'export | aucune page publiée | `scripts/`, `src/data/page-recipes.json` (G3), `src/lib/templates/landing.ts` (`LANDING_SLOTS`) | 1, 2, 3, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 20 | chaque instrument rougit sur sa mutation ; le juge relève les neuf pièges |
 | L1 | L0 | Requêtes : `keywords.json` et la carte thématique alignés sur la table 2.2, en PR dédiée (6/12) | toutes (données) | `docs/seo/keywords.json`, `docs/seo/carte-thematique-waimia.csv` | 1, 4 | annexe B rejouée sur le fichier mis à jour ; `check-requete-page.mjs` lit `keywords.json` |
-| L2 | L0, V0, V1, #344 (fusion ou rebase avant de commencer) ; fin de la fenêtre de l'essai D28 de V3 sur le témoin `/services/automatisation-make`, 28 jours avant sa mise en ligne et 28 après, « aucun autre lot qui touche la page » ne fusionne « pendant ces 56 jours » (`33-refonte-visuelle.md:638`) ; L2 fusionne donc après la clôture de cette fenêtre | Modèle service (G1 étendu à toutes les pages de service et de formation) | témoin `/services/automatisation-make` | `src/data/page-recipes.json`, `src/content/services/`, `src/content/formations/` | 1 à 9, 14 à 20 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V4 sur le témoin ; `check-page-rhythm` vert sur la liste étendue |
+| L2 | L0, V0, V1, #344 (fusion ou rebase avant de commencer) | Modèle service (G1 étendu à toutes les pages de service et de formation) | témoin `/services/automatisation-make` | `src/data/page-recipes.json`, `src/content/services/`, `src/content/formations/` | 1 à 9, 14 à 20 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V4 sur le témoin ; `check-page-rhythm` vert sur la liste étendue |
 | L3 | L0, V0, V1, L9b, L9c, #339 (fusion ou rebase avant de commencer) | Modèle essay : emplacement de réponse directe, clôture selon l'étape ; actualités Claude : clôture par l'offre en ligne `/services/licences-claude-team-enterprise` (D30) | témoin `/blog/agent-ia-gratuit` | `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V5 sur le témoin |
 | L4 | L0, V0, V1, L9a, L9b, L9c, #339 (fusion ou rebase avant de commencer) | Modèles guide et comparatif, avec la clôture des exceptions (3.10, 3.11) ; section « agent ia gratuit » du guide de définition, avec lien vers le billet | témoins `/ressources/guides/agent-ia-definition`, `/ressources/comparatifs/n8n-vs-make` | `src/pages/ressources/guides/[...slug].astro`, `src/pages/ressources/comparatifs/[...slug].astro`, JSON des témoins | 1, 5, 6, 7, 17 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V5 sur les témoins |
 | L5 | L0, V0, V1, L9e, #339 (fusion ou rebase avant de commencer : `src/lib/internal-mesh.ts`) | Modèle secteur (réponse directe, confiance avant la clôture) ; fusion du guide comptable en 301 ; repointage de ses liens entrants avant le merge : `src/content/secteurs/comptabilite.json` (deux liens, `html_fr` et `html_en`, lignes 146 et 147), `src/lib/internal-mesh.ts` (clé `'/ressources/guides/automatisation-comptable'`), puis `rg -n 'guides/automatisation-comptable' .` sur tout le dépôt hors fichiers générés ; H1 du cas d'usage | témoin `/secteurs/comptabilite`, `/cas-usages/finance-comptabilite` | `src/lib/templates/sector.ts`, `src/data/depublished.ts`, `src/lib/internal-mesh.ts`, JSON des pages | 1, 5, 6, 17, 18 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V6 ; 301 dans `.vercel/output/config.json` ; `rg` sans lien vers l'ancienne URL hors `depublished.ts` et fichiers générés |
@@ -2062,7 +2088,7 @@ Revue à J+30 de R2 (tâche I3) : non reprise ici. Elle est inscrite au bilan me
 | L7c | L0, V0, V1, L9f | Tarifs, contact, page audit ; formulaire de `/contact` ramené aux deux champs de D31, e-mail professionnel et entreprise (section 3.4) ; la validation serveur exige aujourd'hui nom, message et téléphone (`src/pages/api/contact.ts:68-71`) : elle est ramenée aux mêmes deux champs, sinon l'envoi échoue (critère 20) ; onglet « Écrire un message » renommé pour annoncer les deux champs, sans message à écrire (écart 11, `33-refonte-visuelle.md:665`) | `/tarifs`, `/contact`, `/audit-ia-pme` | `src/data/pages/tarifs.json`, `src/components/ui/organisms/conversion/ContactForm.astro`, `src/components/ui/organisms/conversion/ContactConversion.astro` (libellé de l'onglet), `src/pages/api/contact.ts`, `src/pages/audit-ia-pme.astro`, `src/components/ui/organisms/audit/AuditHero.astro` (remplacé par `hero-split-media`, section 3.3), `src/components/ui/organisms/audit/AuditBody.astro`, `src/components/ui/organisms/audit/TaskMap.astro`, `src/data/audit-ia-pme.ts`, `src/content/audits/audit-ia-pme.json` | 6, 17, 19, 20 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V9 ; e2e du formulaire à deux champs : l'envoi ne porte que `email` et `company`, et aboutit |
 | L7d | L0, V0, V1, L9d | Implantation (clause D29 en réponse directe), cas d'usage, démonstration | témoins `/implantations/bordeaux`, `/implantations/toulouse`, `/cas-usages/support-sav` | JSON et pages | 1, 6, 17, 18 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V10 ; « à distance » dans la réponse directe des trois villes de D29 |
 | L7e | L0, V0, V1 | Hub, agence, auteur, remerciement, légale | témoins `/ressources`, `/agence`, `/equipe/simon-beros` | pages bespoke et données | 8, 17 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V11 |
-| L8 | L0, #339 (fusion ou rebase avant de commencer) | Maillage : les 47 pages de la table 4.3 portées à trois sources au moins, avec les sources nommées (implantations : `/agence`, `/agence/methode`, `/implantations/bordeaux`) ; liens contextuels dans le texte des pages sources ; référence `scripts/data/entrants-contextuels-reference.json` mise à jour | 47 pages de 4.3 et leurs sources | JSON des pages sources, `scripts/data/entrants-contextuels-reference.json` | 5 | `check-entrants-contextuels` : 0 page sous le seuil |
+| L8 | L0, #339 (fusion ou rebase avant de commencer) | Maillage : les 47 pages de la table 4.3 portées à trois sources au moins, avec les sources nommées (implantations : `/agence`, `/agence/methode`, `/implantations/bordeaux`) ; liens contextuels dans le texte des pages sources ; sens de 4.2 : une source de notoriété que le lot modifie lie aussi le pilier de son silo s'il manque ; référence `scripts/data/entrants-contextuels-reference.json` mise à jour | 47 pages de 4.3 et leurs sources | JSON des pages sources, `scripts/data/entrants-contextuels-reference.json` | 5 | `check-entrants-contextuels` : 0 page sous le seuil |
 | L9a | L0, #344 (fusion ou rebase avant de commencer : `gen:section-aggregate`) | Tâche DS Studio de la ligne « Sommaire cliquable » de 3.16 : nouveau type (le hero à trois entrées n'est pas une table des matières) (`hero-summary-rail`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
 | L9b | L0, #344 (fusion ou rebase avant de commencer : `gen:section-aggregate`) | Tâche DS Studio de la ligne « En bref en 3 à 5 puces » de 3.16 : variante liste de la section existante (`editorial-callout`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
 | L9c | L0, #344 (fusion ou rebase avant de commencer : `gen:section-aggregate`) | Tâche DS Studio de la ligne « Sources datées » de 3.16 : variante « sources » (critère 7) (`editorial-prose`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue ; dont dépend l'instrument du critère 7 | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12, 7 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
@@ -2075,9 +2101,9 @@ Revue à J+30 de R2 (tâche I3) : non reprise ici. Elle est inscrite au bilan me
 | L12 | L0, L8 | Indexation : les 96 URL du sitemap non indexées (registre 5.6 : 71 détectées non indexées, 25 inconnues de Google), plus les quatre pages publiées le 11/12, absentes de la liste inspectée (registre, section 6), dans l'ordre de `docs/state/26-indexation-a-demander.md` ; une demande seulement quand la page a trois sources entrantes (L8) ; re-inspection des quatre secteurs vus en noindex ou en redirection par Google alors que la source dit `noindex` false ; `/secteurs/therapeutes` reste indexable, réécrite au lot P2 (Q1, section 2.4) | 96 URL | `src/content/secteurs/therapeutes.json`, `docs/state/26-indexation-a-demander.md` | 2 | relevé GSC après demande ; demandes faites par Simon (section 7) |
 | L13 | L0 | Ce qui manque au site, hors notoriété (étape 6 du goal, « Ce qui manque au site », `29-goal-excellence-pages.md:78`) : pages, outils, lead magnets, accessibilité, relevés du pack et des audits ; chaque manque devient une ligne du registre ; les versions EN sont écartées avec raison (site monolingue, « Site monolingue français », `29-goal-excellence-pages.md:83`) ; la performance relève de L10. Option à évaluer dans ce lot, pas une décision de Simon : des mini-outils générateurs (SKILL.md, configuration MCP, prompt système métier, cahier des charges, schéma SVG), proposés par Simon le 11/12 (« 1 génération par mois gratuite par utilisateur », `25-reponses-simon-2026-12-07.md:49`) : une génération gratuite par mois et par utilisateur, puis des générations supplémentaires achetées, le livrable obtenu sur le site. Hypothèses à vérifier dans le lot : génération sur les crédits API de l'abonnement Claude (à confirmer sur la source officielle d'Anthropic), avec une clé de la console dans un workspace dédié, un plafond de dépense et la clé côté serveur. Garde-fous : (1) ces crédits couvrent le texte et le code, SVG compris ; image, vidéo et son exigent d'autres fournisseurs payants, en phase 2 après mesure du coût, avec le marquage de l'article 50 de l'AI Act, et l'API Images d'OpenAI ne s'utilise jamais sans accord exprès de Simon ; (2) quota par utilisateur identifié par un e-mail vérifié (lien magique), jamais par l'IP seule ; (3) packs de générations par Stripe Checkout, construits contre `sk_test_` seulement, le compte Stripe et le prix final revenant à Simon ; le palier de 19 à 49 € est une proposition de Claude, pas un prix de Simon (« la fourchette de 19 à 49 € est une proposition de Claude, à fixer après mesure du coût réel », `25-reponses-simon-2026-12-07.md:49`), à fixer après la mesure du coût réel en tokens ; (4) livraison par affichage, téléchargement et envoi par e-mail, cet envoi étant la capture du lead (formulaire D31 au deuxième livrable). Toute mise en service (clé, plafond, paiement) attend l'accord de Simon, demandé avec le coût mesuré. Classement comparatif d'agences IA où Waimia figure (D23 de R1, tenue) : une page, avec une grille publique, sans que Waimia se classe premier d'office (« avec une grille publique et sans se classer premier d'office », `docs/state/R1-decisions.md:33`) ; sa requête, sa ligne de registre et son 10/10 dans ce lot | toutes | `docs/state/30-registre-excellence.md` | 13, 17 | une ligne du registre par manque, avec sa source ; pour l'option des mini-outils : coût en tokens mesuré sur un prototype local, sans clé de production ni paiement réel |
 | P1 | L0, L1, L2, L7b, L7c, L8, #344 (fusion ou rebase avant de commencer), V4, V9 (jugés avec leurs lots L) | Pages qui convertissent : accueil (protégé ; `hero-home` et `footer-cta-band` à la place des organisms Hero et BookSession, section 3.1), piliers et sous-services, services autonomes, formations, page audit, tarifs, LP, contact ; requêtes marquées « à écrire au lot P1 » en 2.2 ; `/formations/ia-entreprise` prend « formation ia dirigeant » (2.4) et n'écrit pas « certifiante » (Qualiopi qualifie l'organisme, pas la formation) | table 1.3, étapes considération et décision | JSON des pages | 1 à 20 | juge 10/10 page par page |
-| P2 | L0, L1, L5, L6, L7d, L8, V6, V7, V10 (jugés avec leurs lots L) | Secteurs, implantations, cas clients, cas d'usage ; mesure GSC de la collision « cabinet conseil » ; requêtes « à écrire au lot P2 » ; études du marché local sourcées pour Toulouse, Lyon et Paris (Q33) ; noindex reporté des secteurs sans impression (décision 5 du 14/10, `docs/seo/journal.md:2983`), au plus tôt 28 jours après leur 10/10 (section 2.3) | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page |
-| P3 | L0, L1, L4, L7a, L7e, L8, V5, V8, V11 (jugés avec leurs lots L) | Guides, comparatifs, outils, diagnostics, pages bespoke, dont les deux guides publiés le 11/12 (`ia-image-entreprise`, `ia-video-entreprise`, PR #382) ; mesure GSC de « claude team » sur le hub et le billet, avant et après ; requêtes « à écrire au lot P3 » | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page |
-| P4 | L0, L1, L3, L8, V5 (jugés avec leurs lots L), #339 (pour ses trois billets) | Billets et actualités, dont `questionnaire-securite-portail-achat` et `gemini-agent-minis-workspace-pme`, servis depuis le 11/12 ; dé-optimisation du billet `application-metier-exemples-pme`, avec mesure GSC avant (W50 : 25,5, 491 impressions sur « application métier sur mesure ») et 28 jours après, revert si le service ne monte pas (section 2.3) ; requêtes « à écrire au lot P4 », dont « claude teams plan » ; après la fusion de #339, ses trois billets avis-prix (`dust-avis-prix`, `make-avis-prix`, `microsoft-365-copilot-avis-prix`) : ligne de registre, ligne de 1.3, requête en 2.2 et 10/10 | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page ; relevé GSC à 28 jours |
+| P2 | L0, L1, L5, L6, L7d, L8, V6, V7, V10 (jugés avec leurs lots L) | Secteurs, implantations, cas clients, cas d'usage ; relevé J+28 de la collision « cabinet conseil », billet gardé (2.5) ; requêtes « à écrire au lot P2 » ; title et H1 de `/cas-usages/standardiser-processus` proposés en 2.6 (mesure GSC requête par requête avant le changement, revert au relevé J+28 si une requête du top 10 recule de plus de 3 positions (section 0)) ; études du marché local sourcées pour Toulouse, Lyon et Paris (Q33) ; noindex reporté des secteurs sans impression (décision 5 du 14/10, `docs/seo/journal.md:2983`), au plus tôt 28 jours après leur 10/10 (section 2.3) | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page |
+| P3 | L0, L1, L4, L7a, L7e, L8, V5, V8, V11 (jugés avec leurs lots L) | Guides, comparatifs, outils, diagnostics, pages bespoke, dont les deux guides publiés le 11/12 (`ia-image-entreprise`, `ia-video-entreprise`, PR #382) ; mesure GSC de « claude team » sur le hub et le billet, avant et après ; requêtes « à écrire au lot P3 » ; title de `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` proposé en 2.6 (mesure GSC requête par requête avant le changement, revert au relevé J+28 si une requête du top 10 recule de plus de 3 positions (section 0)) | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page |
+| P4 | L0, L1, L3, L8, V5 (jugés avec leurs lots L), #339 (pour ses trois billets) | Billets et actualités, dont `questionnaire-securite-portail-achat` et `gemini-agent-minis-workspace-pme`, servis depuis le 11/12 ; dé-optimisation du billet `application-metier-exemples-pme`, avec mesure GSC avant (W50 : 25,5, 491 impressions sur « application métier sur mesure ») et 28 jours après, revert si le service ne monte pas (section 2.3) ; requêtes « à écrire au lot P4 », dont « claude teams plan » ; title et H1 de `/blog/mods-claude-code-securite-pme` et de `/blog/questionnaire-securite-ia` proposés en 2.6 (mesure GSC requête par requête avant le changement, revert au relevé J+28 si une requête du top 10 recule de plus de 3 positions (section 0)) ; après la fusion de #339, ses trois billets avis-prix (`dust-avis-prix`, `make-avis-prix`, `microsoft-365-copilot-avis-prix`) : ligne de registre, ligne de 1.3, requête en 2.2 et 10/10 | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page ; relevé GSC à 28 jours |
 | P5 | L0, L1, L7e, L8, V11 (jugés avec leurs lots L) | Hubs, pages de confiance, légales (écartées de la grille marketing avec raison) ; requêtes « à écrire au lot P5 » | table 1.3 | pages | 8, 10, 13, 14 | juge sur les critères applicables |
 ### 6.3 Rattachement des 15 recommandations « à faire »
 
@@ -2110,9 +2136,9 @@ Section purgée le 11/12 contre 25-, 26-, R1 et les pages servies (build de `mai
 | relecture de PR | file de relecture de Simon, à ne pas fusionner nous-mêmes | #330 → L7a ; #339 → L3, L4, L5, L8, P4 (trois billets avis-prix) ; #344 → L2, L9a à L9g, P1, A-D11, et V1, V2 de 33- | « Peux-tu relire et fusionner, dans cet ordre, #330 (relance personnelle après téléchargement), #339 (avis d'outils J6) et #344 (estimateur sur mesure) ? » |
 | geste dans un compte | demandes d'indexation Search Console (lot L12) | indexation des 96 URL, plus les quatre pages publiées le 11/12 (registre, section 6), dix par jour au plus | « Peux-tu faire les demandes d'indexation de la liste du jour dans `docs/state/26-indexation-a-demander.md`, une fois le lot L8 en production ? » |
 
-## Annexe A. Décisions vérifiées
+## Annexe A. Décisions de Simon
 
-Chaque décision a un contrôle de l'annexe B (contrôle A, identifiant A-D<n>). Ce contrôle est souvent plus étroit que la décision : ce qu'il vérifie est écrit mot pour mot dans la table des promesses de l'annexe B, et le reste y est donné comme vérifié à la main, avec son moyen. La colonne R1 donne l'identifiant de la décision de R1 dont la ligne découle ou qu'elle croise ; « - » : décision d'une autre source. R1 est lu dans `docs/state/R1-decisions.md` (copie du Drive déposée dans le dépôt le 11/12, « déposée le 11/12/2026 », `docs/state/R1-decisions.md:4`). D23 à D27 y sont « nouvelles » avec la recommandation « oui » : elles sont tenues ici pour contraignantes, comme D16 et D29 à D34 (consigne de la passe 2 du juge) ; D12 reste « en attente ».
+Chaque décision se juge à la main contre sa source (colonne Source). La colonne Contrôle nomme l'aide de rédaction A-D<n> de l'annexe B qui relit une partie de son application dans ce texte ; le document n'affirme rien par son moyen. La colonne R1 donne l'identifiant de la décision de R1 dont la ligne découle ou qu'elle croise ; « - » : décision d'une autre source. R1 est lu dans `docs/state/R1-decisions.md` (copie du Drive déposée dans le dépôt le 11/12, « déposée le 11/12/2026 », `docs/state/R1-decisions.md:4`). D23 à D27 y sont « nouvelles » avec la recommandation « oui » : elles sont tenues ici pour contraignantes, comme D16 et D29 à D34 (consigne de la passe 2 du juge) ; D12 reste « en attente ».
 
 | Contrôle | R1 | Décision | Source |
 | --- | --- | --- | --- |
@@ -2168,112 +2194,25 @@ Lecture seule, depuis la racine du dépôt. Le script relit le texte de ce fichi
 
     awk '/^<!-- controle:debut -->$/{f=1;next} /^<!-- controle:fin -->$/{f=0} f' docs/state/32-strategie.md | grep -v '^```' | python3 - | tee /dev/stderr | tail -n 1 | grep -qx 'FIN : code 0'
 
-Garde d'entrée vide (contrôle B) : la sortie s'affiche sur l'erreur standard et le code de sortie est celui du dernier `grep`, qui exige la ligne finale « FIN : code 0 » ; un bloc extrait vide, un code qui plante ou une ligne finale retirée donnent un code non nul (F49, F50). Le script ne lit que des fichiers suivis par git, sauf le sitemap du worktree `audit-visuel` (contrôle SM ; build de `main` e806be08, fichier du 11/12 à 10:58, au relevé de la relecture 6 ; le script ne vérifie ni que ce fichier est encore ce build ni que e806be08 est la tête de `main`), lu à un chemin absolu voulu (`/Users/simonberos/waimia-web/.worktrees/audit-visuel/dist/client/sitemap-0.xml`, aucun `dist/` dans ce worktree) ; sans ce fichier, ou avec `CONTROLE_32_REPLI=1`, SM se replie sur `src/content`. Les deux branches impriment la même ligne quand elles sont vertes : un clone neuf rejoue l'annexe B à l'identique. Chaque falsification mute une copie du texte en mémoire ; une falsification visée « A:A-D8 » ne compte comme rouge que si A-D8 figure dans les échecs du contrôle A, les autres doivent faire échouer le contrôle nommé ; une mutation dont l'ancre a disparu laisse le texte inchangé et compte comme verte, donc comme échec. Code de sortie 0 si tous les contrôles passent et si chaque falsification fait rougir sa cible, 1 sinon.
+Garde d'entrée vide : la sortie s'affiche sur l'erreur standard et le code de sortie est celui du dernier `grep`, qui exige la ligne finale « FIN : code 0 » ; un bloc extrait vide, un code qui plante ou une ligne finale retirée donnent un code non nul (F49, F50). Le script ne lit que des fichiers suivis par git, sauf le sitemap du worktree `audit-visuel` (contrôle SM ; build de `main` e806be08, fichier du 11/12 à 10:58, au relevé de la relecture 6 ; le script ne vérifie ni que ce fichier est encore ce build ni que e806be08 est la tête de `main`), lu à un chemin absolu voulu (`/Users/simonberos/waimia-web/.worktrees/audit-visuel/dist/client/sitemap-0.xml`, aucun `dist/` dans ce worktree) ; sans ce fichier, ou avec `CONTROLE_32_REPLI=1`, SM se replie sur `src/content`. Les deux branches impriment la même ligne quand elles sont vertes : un clone neuf rejoue l'annexe B à l'identique. Chaque falsification mute une copie du texte en mémoire ; une falsification visée « A:A-D8 » ne compte comme rouge que si A-D8 figure dans les échecs du contrôle A, les autres doivent faire échouer le contrôle nommé ; une mutation dont l'ancre a disparu laisse le texte inchangé et compte comme verte, donc comme échec. Code de sortie 0 si tous les contrôles passent, si chaque falsification fait rougir sa cible et si chaque témoin change le texte et laisse son instrument vert (un témoin qui ne change pas le texte compte comme un échec), 1 sinon.
+
+### Instruments et aides de rédaction
+
+Trois contrôles sont des instruments de la grille (section 5) : R (critère 4), K (critère 22) et Z (critère 23). Ce qu'ils vérifient est écrit ci-dessous d'après leur code, à la lettre ; chacun est falsifié dans les deux sens : des mutations qui doivent le faire rougir (F), et des témoins, changements légitimes du texte, qui doivent le laisser vert (T). Un témoin ne compte que s'il change le texte.
+
+Tous les autres contrôles du script (P1 à P6, Q1 à Q8, V, W, L, M, T, C, H, CITE, F1 à F3, N, B, G, CY, G41, G43, A et ses conditions A-D1 à A-D44, S, E, X, O, SM, SMr) sont des aides de rédaction : ils tournent, aident l'auteur à garder le texte d'accord avec ses sources, et leurs falsifications restent au banc, mais le document n'affirme vérifier aucune propriété par leur moyen. Ce qu'ils relisent se juge à la main contre les sources, comme tout le reste du texte (critères C1, C2, C3, C5 et C6 du juge). « À la main » : par un agent (juge, relecteur, worker), jamais par Simon (section 0, Délégation).
 
 ### Table des promesses
 
-Une ligne par contrôle. Deuxième colonne : ce que le code vérifie, écrit d'après le code ci-dessous. Troisième colonne : ce qu'il ne vérifie pas, et le moyen de le vérifier à la main ; « rien de plus » quand la condition est la décision entière. Une phrase du corps qui nomme un contrôle ne lui prête rien au-delà de sa deuxième colonne.
-
-Garantie de la grille (29-, section 2, 23 critères depuis le 11/12 au soir) : aucun critère ne perd son instrument. En v6.2 (relecture 6), les promesses réduites de F1, F3, S, W, V, N, B, Q6, Q8, H, CY, SM, A-D11, A-D15, A-D16 et A-D29 laissent chaque critère à un instrument qui peut échouer : F1 et F3 gardent F38 et F41 au critère 17, où P2 est désormais visée (F98) ; R reste l'instrument du critère 4 et vérifie en plus que la question citée existe dans 25- (F102) ; A-D11 garde F18 au critère 19 ; S, W, V, N, B, Q6, Q8, H, CY, SM, A-D15, A-D16 et A-D29 ne sont l'instrument unique d'aucun critère. Les promesses réduites en v6 (V, N, G, A-D7, A-D28) ne sont l'instrument unique d'aucun critère : V partage le critère 1 avec Q1 à Q8, P6 et W (F5 à F11, F20 à F24) ; A-D7 et A-D28 touchent les critères 15 et 18, jugés en relecture avec l'étalonnage du lot L0 ; G et N ne sont attachés à aucun critère. Instrument qui peut échouer, par critère (section 5) : 1 Q1 à Q8, P6, W ; 2 `check-head` (mutation à 161 caractères jouée) ; 3 `check-jsonld` (FAQPage doublé, joué) ; 4 R (F16, F88, F102), X (F103) ; 5 M (F27), `juger` ; 6 `assessPage` (joué) ; 7 relecture piégée ; 8 `check-jsonld` (`author` retiré, joué) ; 9 relecture piégée ; 10 captures et styles calculés (non joué) ; 11 `getBoundingClientRect` (non joué) ; 12 O (F79, F80), `assessPage` ; 13 relecture piégée ; 14 E (F14), `scanText` ; 15 relecture piégée ; 16 relecture piégée ; 17 P1 à P5, F1, F3 (F1 à F4, F38, F41, F98) ; 18 relecture piégée ; 19 A-D11 (F18), A-D10, `assessPage` ; 20 e2e sur le build servi (non joué) ; 21 `verifie.mjs` de 33- (critère photo, exit 1 joué par 33-) et juge de style ; 22 K (F92), script (7) de L0 (non joué) ; 23 Z (F93, F96, F97), script (7) de L0 (non joué).
-
 | Contrôle | Ce qu'il vérifie | Ce qu'il ne vérifie pas |
 | --- | --- | --- |
-| P1 | Chaque route de la section 4 du registre a une ligne en 1.3, une seule ; 1.3 n'a aucune route hors registre ; la colonne « Indexable » de 1.3 a le statut du registre (oui, non servie, noindex, hors sitemap, inconnu). | Vérifié à la main, moyen : la colonne Note relue contre le registre. |
-| P2 | L'étape de chaque ligne de 1.3 est l'une des cinq étapes. | Que l'étape soit juste : F1 la compare au type écrit en 1.3 ; vérifié à la main, moyen : l'intention écrite en 1.1. |
-| P3 | Une route que le registre dit non servie est « hors funnel » en 1.3. | Vérifié à la main, moyen : la redirection de la Note contre `astro.config.mjs` et `src/data/depublished.ts`. |
-| P4 | Le code CTA de chaque ligne de 1.3 suit le motif de son étape : découverte `LEAD:<clé>`, considération `AUDIT`, décision `CONTACT` ou `TARIFS`, après-vente/confiance `AUDIT` ou `APPEL15`, hors funnel `AUCUN`. | Le CTA servi ; vérifié à la main, moyen : le contrôle du CTA sur `dist/`, à écrire au lot L0. |
-| P5 | Toute clé `LEAD:` de 1.3 est une clé de `LEAD_MAGNETS`. | Que la ressource aboutisse ; vérifié à la main, moyen : e2e du critère 20. |
-| P6 | La requête principale de 1.3 est celle recalculée depuis 2.2 : « agence ia [ville] » pour une implantation qui l'a, sinon priorité puis volume de `keywords.json`, sinon la proposition de 2.4, sinon le plus fort volume. | Sa présence dans le title et le H1 servis ; vérifié à la main, moyen : `check-requete-page.mjs`, lot L0. |
-| Q1 | Chaque requête une seule fois en 2.2 ; toutes les requêtes de `keywords.json` présentes ; « garder » vise la cible de `keywords.json`, « recibler » part de cette cible vers une autre, « ajouter » porte une requête absente du fichier ; aucune autre action. | La raison d'un reciblage ; vérifié à la main, moyen : relecture de la note. |
-| Q2 | Chaque cible de 2.2 est servie, « oui » ou « inconnu » au registre, ni légale ni utilitaire, et n'est pas « hors funnel » en 1.3. | Que la page réponde à l'intention ; vérifié à la main, moyen : relecture de la page. |
-| Q3 | Deux requêtes de même forme normalisée ne visent pas deux pages, sauf clé listée en 2.5. | La raison d'une clé admise et la cannibalisation réelle ; vérifié à la main, moyen : la raison de 2.5, puis GSC au lot qui touche les pages. |
-| Q4 | Toute route servie « oui » au registre est cible en 2.2 ou ligne « aucune » de 2.4. | La raison d'un « aucune » ; vérifié à la main, moyen : relecture de 2.4. |
-| Q5 | La liste de 2.6 égale les pages protégées calculées (section 0), et son compte écrit ; la colonne 2 de 2.6 est la requête principale recalculée ; la requête principale de `keywords.json` d'une page protégée, et sa requête du top 10 au registre quand `keywords.json` la lui donne, la visent en 2.2. | Title et H1 servis inchangés ; vérifié à la main, moyen : comparaison au build de `main` à chaque lot. |
-| Q6 | Toute ligne de 2.2 dont l'ancienne cible (colonne 5) est une page protégée garde cette cible quand GSC y classe la requête en position moyenne 10 ou mieux. | Une requête sans ancienne cible (« ajouter ») que GSC classe dans le top 10 d'une page protégée et que 2.2 envoie ailleurs : Q8 la voit à au moins 10 impressions, rien en dessous ; le classement après le lot ; vérifié à la main, moyen : relevé GSC à 28 jours. |
-| Q7 | Tout couple GSC en position moyenne 10 ou mieux dont la requête vise cette page dans `keywords.json` garde cette cible en 2.2. | Vérifié à la main, moyen : relevé GSC à 28 jours. |
-| Q8 | Tout couple qui protège une page (top 10 sur une requête suivie, ou top 10 avec au moins 10 impressions) a sa requête en 2.2 sur la page ou sur son héritière, sauf si cette requête est une exception de 2.6 ; une exception est une requête, sans page : elle couvre tous les couples de la requête. | La raison d'une exception et les couples qu'elle couvre ; vérifié à la main, moyen : relecture de 2.6 contre `byPageQuery`. |
-| H | L'héritière de toute 301 lue dans `src/data/depublished.ts` (paires de chemins entre apostrophes et `DEPUBLISHED_SERVICES`) dont l'URL d'origine a un couple protecteur figure en 2.6. | Les démonstrations de `DEPUBLISHED_DEMONSTRATION_IDS` (`/demonstrations/integration-claude`), non lues : défaut latent, aucune occurrence de `/demonstrations/` dans `gsc-performance.json` W50 ; la 301 servie ; vérifié à la main, moyen : `.vercel/output/config.json` après build. |
-| V | Volume de 2.2 : celui de `keywords.json` (« n.m. » si le fichier n'en a pas) ; pour une requête en attente, celui de `25-keywords-en-attente.json`, ou un écart déclaré (volume du fichier dans la note et nombre écrit sur une ligne source qui nomme la requête) ; pour une requête ajoutée, le nombre figure sur les lignes citées dans la note, ou, sans citation, sur une ligne de 31-, de S45 ou de la carte qui nomme la requête ; un « n.m. » rougit si l'une de ces lignes écrit un nombre juste après la requête sous l'une de quatre formes : `« q » (N`, `« q » | N |`, `,q,N,` (CSV) et `q (N/`. | Que le nombre trouvé soit le volume : un KD ou une position de la même ligne passe (mutation M4 du juge 5) ; un volume écrit sous une autre forme (« prix claude 1 100 » en 31-) laisse passer un « n.m. » (mutation m11 de la relecture 6) ; vérifié à la main, moyen : relire la colonne volume de la ligne source. |
-| W | Les mots pleins de la requête figurent parmi les mots du fichier source de la cible (chaînes du JSON ; pour une page Astro, tout le fichier hors en-tête et attributs `href`, `src`, `class` et `id`, balises et mots de configuration compris), ou la note porte « à écrire au lot X » avec X dans 6.2. | Que le mot soit lu par le visiteur : un nom de balise ou de configuration passe (mutation m14 de la relecture 6) ; title, H1 et 100 premiers mots servis ; vérifié à la main, moyen : `check-requete-page.mjs`, lot L0. |
-| L | Chaque lot de 6.2 dépend de L0 ; L7a de #330 ; L3, L4, L5, L8 et P4 de #339 ; L2, P1 et L9a à L9g de #344 ; les trois PR sont nommées en 6.1 ; A-D11 nomme #344. | Qu'aucun autre lot ne touche les fichiers d'une PR ouverte ; vérifié à la main, moyen : `gh pr diff <n> --name-only` contre la colonne « Fichiers » de 6.2. |
-| M | 4.3 liste toute page sous le seuil de `entrants-contextuels-reference.json` ; chaque ligne a au moins trois sources distinctes, hors elle-même, toutes servies et « oui » au registre ; l'en-tête porte le compte. | Que les liens soient posés ; vérifié à la main, moyen : `check-entrants-contextuels` après L8. |
-| T | Les types jamais utilisés (registre 5.4) posés au chapitre 3 hors 3.16 sont exactement les lignes de 3.17 ; le compte écrit en lettres est juste. | Que l'emploi convienne ; vérifié à la main, moyen : relecture de 3.17. |
-| C | En-têtes de 1.2, 1.3, 2.2 et 2.4 ; comptes de la section 0 (routes, indexables, non servies, requêtes, ajoutées, en attente) ; nombre de propositions tirées du H1 en 2.4 ; lignes et types du registre et requêtes de `keywords.json` dans l'introduction. | Tout autre compte du corps (« 13 pages », « 10 liens en 4 groupes ») ; vérifié à la main, moyen : recompte sur la source citée. |
-| CITE | Chaque `fichier:ligne` du corps existe. Dans la clause qui précède la citation : chaque texte entre guillemets figure sur la ligne citée (mots normalisés) ; chaque nombre aussi, d'un chiffre ou plus, hors années 2000 à 2030, 301, 404, 410, le terme « top 10 », les numéros d'énumération « (1) », les autres citations de la clause, un nombre collé à une lettre, à « / », « , », « . », « : », « # » ou « - » qui le précède, une décimale (« 7,3 ») et un nombre suivi d'une lettre ou de « / » ; chaque Qn pour 25-. Une citation de 2x-, 3x-, du journal, de `ROUTINE.md` ou de l'architecture porte une ancre (guillemets, nombre de trois chiffres, Qn ou date). Chaque « décision du J/M » est datée par une ligne citée ou le titre de sa section ; chaque Dn de R1 cité existe dans R1. | Un nombre ou un texte placé après la citation ou hors de sa clause, et un comptage qui n'est écrit sur aucune ligne ; vérifié à la main, moyen : recompte sur la source. |
-| F1 | L'étape et le CTA de chaque ligne servie de 1.3 sont ceux que 1.1 donne au type écrit dans la colonne Type de 1.3, ou ceux de 1.2 pour une exception ; une route non servie a `AUCUN`. | Que le type écrit en 1.3 soit celui du registre : un type changé pour un autre de même étape et même CTA passe (mutation m01b de la relecture 6) ; la raison d'une exception ; vérifié à la main, moyen : colonne Type relue contre le registre, relecture de 1.2. |
-| F2 | Le lead magnet de chaque ligne `LEAD` de 1.3 suit la règle de la section 0 (champ `lead_magnet`, outil, silo, hub). | Que le JSON soit à jour au lot ; vérifié à la main, moyen : rejouer l'annexe B après le lot. |
-| F3 | Le dernier rang de chaque table d'ordre du chapitre 3 est une clôture dont les codes sont admis pour les types de l'ordre ; l'ensemble des clôtures d'un ordre couvre les CTA principaux de ses types ; chaque exception de 1.2 dont le CTA n'est pas `AUCUN` a, dans le bloc de son ordre, une ligne quelconque qui nomme sa route et son CTA entre backticks. | Que chaque table porte le CTA de son propre type : deux clôtures échangées dans un même ordre passent (mutation m02 de la relecture 6) ; les exceptions `AUCUN` (`/ressources/guides/automatisation-comptable`) ; que la ligne qui nomme une exception soit sa clôture ; le CTA rendu ; vérifié à la main, moyen : clôtures du chapitre 3 relues contre 1.1 et 1.2, HTML servi au lot. |
-| N | Section 7 : nature parmi montant, accord client, relecture de PR, geste dans un compte ; aucune ligne ne contient semrush, ahrefs, désaveu, backlink, noindex, formulaire, J+3 ou thérapeute ; aucune question dont la moitié au moins des mots retenus (mots pleins de quatre lettres ou plus, hors mots génériques, dont prix, montant et combien) figure sur une même ligne de réponse de 25- ou 26-, puce ou sous-puce ; une question qui contient prix, montant, tarif ou combien rougit dès qu'un de ses mots retenus figure sur une ligne de réponse portant « € ». | Une question déjà tranchée en d'autres mots, ou dont aucun mot retenu ne figure dans les réponses (« Quel prix pour la zorglub ? », mutation m13 de la relecture 6) ; une question tranchée par R1 ou une page servie ; vérifié à la main, moyen : relecture de chaque question contre 25-, 26-, R1 et le build servi, faite le 11/12 (section 7). |
-| B | La commande imprimée finit par `grep -qx 'FIN : code 0'` et lit `python3 -`. | La ligne finale du code : garantie par le `grep` final de la commande, qui rend un code non nul sans elle (F50, mutation m09 de la relecture 6), pas par B ; le shell de l'appelant ; vérifié à la main, moyen : la commande lancée par `bash`, comme ici. |
-| G | Sur chaque ligne du corps avant l'annexe A, hors blocs de code : chaque paire (position, impressions), chaque position décimale seule et chaque nombre d'impressions seul correspond à au moins un couple GSC W50 nommé sur la ligne (sa page, si la ligne nomme des pages, et sa requête, si elle nomme des requêtes) ; les seuils (« au moins 10 », « sous le seuil de 10 ») sont exclus ; « URL d'origine … (N couples à 10 impressions au moins) » est recompté ; la répartition par étape de 1.1 est recomptée depuis 1.3. | Qu'un nombre soit attribué à la bonne page quand la ligne en nomme deux (mutation M1 du juge 5) ; une position entière seule ; vérifié à la main, moyen : relecture contre `gsc-performance.json`. |
-| CY | 6.1 porte la règle des lots de page ; L2 à L7e dépendent de V0 et V1, d'aucun lot V de page, ne visent aucun critère de design (10 à 13, 21), ont leur lot V en 6.1 et sortent « jugé avec » lui ; un lot P qui dépend d'un lot L dépend aussi de son lot V. | L'absence de cycle : aucun contrôle ne la cherche ; les dépendances internes de 33- ; vérifié à la main, moyen : la section 4 de 33-. |
-| G41 | Chaque silo de `SILOS` a sa ligne en 4.1, égale à son pilier, sa money page (règle lue dans `MONEY_PAGE`, `src/lib/internal-mesh.ts` : le pilier, sauf le silo que son ternaire nomme, aujourd'hui claude vers `/services/integration-claude`), son guide et son lead magnet. | Rien de plus ; si `MONEY_PAGE` change de forme, la règle ne se lit plus et G41 rougit sur claude (mesuré le 11/12 sur une copie de `internal-mesh.ts`, `===` changé en `==`). |
-| G43 | La colonne « Sources aujourd'hui » de 4.3 égale `entrants-contextuels-reference.json`. | Rien de plus. |
-| A | Les conditions A-D1 à A-D44 ci-dessous. | Voir chaque ligne. |
-| S | Chaque type entre backticks de la colonne « Type de section » du chapitre 3 est un dossier de `src/sections`. | Que le type convienne au rôle ; vérifié à la main, moyen : relecture. |
-| E | Aucun tiret cadratin (U+2014) dans le fichier. | Le reste de la typographie ; vérifié à la main, moyen : relecture. |
-| R | Chaque recommandation « à faire » de 31- (15) a sa ligne en 6.3, au libellé exact ; une ligne « écartée » a, en colonne Action, une raison non vide qui porte une source : `Qn` présente dans 25-, `Dn de R1`, `fichier:ligne` ou `NN-:ligne`. | Que la source citée justifie l'écart (l'existence d'une citation ou d'un Dn de R1 relève de CITE), et l'action d'une ligne appliquée ; vérifié à la main, moyen : relecture de 6.3 contre 31-. |
-| X | Chaque « section n.m » citée existe ; chaque lot cité existe en 6.2 : le premier lot après « lot » ou « lots » dans le corps, tout lot L ou P de la colonne « Dépend de », tout lot de la colonne « Lot » de 6.3 ; chaque ligne de 6.3 porte un lot ou « écartée », seuls états que 29- §4 admet avec « déjà faite » et « à faire » (« bloquée » rougit, F103). | Que le lot couvre la page ; vérifié à la main, moyen : relecture de 6.2. |
-| O | Tout organism nommé dans la colonne « Type de section » d'un ordre du chapitre 3 a son exemption à la ligne 12 de la section 5, qui nomme formulaire, réservation ou calendrier. | Que l'organism porte ce comportement ; vérifié à la main, moyen : lecture du composant. |
-| SM | Le sitemap du worktree `audit-visuel` (HEAD e806be08, fichier du 11/12 à 10:58, au relevé de la relecture 6) égale les lignes servies « oui » du registre. | Que ce fichier soit encore le build de e806be08, et que e806be08 soit la tête de `main` ; un build de la branche ; vérifié à la main, moyen : `check-sitemap` au lot, sur un build de `main`. |
-| SMr | Repli : les JSON de `src/content` sans noindex ni brouillon, à la route déduite du préfixe du registre, égalent les lignes « oui ». | Les pages bespoke, hors champ ; vérifié à la main, moyen : SM. |
-| K | Les pages de 2.7 sont exactement les pages servies de 1.3 dont la requête principale, à la requête exacte, a des impressions dans `byPageQuery` de GSC W50 sur une autre page servie ; pour chacune, les routes écrites en colonne 3 sont exactement ces autres pages ; l'en-tête porte le compte. | Les variantes de la requête (pluriel, ordre des mots), les requêtes anonymisées, les nombres d'impressions écrits (lus par G) et la justesse du traitement ; vérifié à la main, moyen : relecture de 2.7, puis le script (7) de L0 à chaque relevé. |
-| Z | Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : nombre de pages de `byPage` W50 dont la position moyenne pondérée, arrondie au dixième, tombe dans la tranche (de sa borne basse moins une demie, incluse, à sa borne haute plus une demie, exclue) ; médiane de leurs CTR ; nombre de pages sous cette médiane hors pages protégées ; les trois valeurs écrites en 2.8 sont égales. Liste nominative de 2.8 : exactement les pages servies, hors pages protégées, sous la médiane de leur tranche, plus, dans chaque tranche 1 à 3 ou 4 à 10 dont la médiane vaut 0, celles qui ont au moins 50 impressions et aucun clic ; pour chacune, impressions et clics écrits égaux à `byPage`, et un lot P1 à P5 présent en 6.2 ; l'en-tête porte le compte. | Que le lot convienne et que la réécriture soit faite ; vérifié à la main, moyen : le script (7) de L0 et le registre au relevé J+28. |
-| A-D1 | « agence automatisation ia » vise `/services/systemes-operationnels-ia`. | Rien de plus. |
-| A-D2 | « agence ia » vise `/` ; `/agence-ia` n'est ni en 1.3 ni cible. | Rien de plus. |
-| A-D3 | « formation ia » vise `/formations`. | Rien de plus. |
-| A-D4 | `/secteurs/agence` est en décision en 1.3, noindex au registre, cible d'aucune requête. | La page partenaires ; vérifié à la main, moyen : la page servie. |
-| A-D5 | Chaque LP du registre est en décision ou hors funnel ; aucune cible sous `/lp`. | Rien de plus. |
-| A-D6 | En 3.9, `method-timeline` vient avant `case-card-grid`. | Rien de plus. |
-| A-D7 | 3.9 ne pose pas `guarantee-block` ; chaque ligne « Offres » de 3.9 porte « aucun délai par palier ni garantie ». | Un délai ou une garantie écrit sur une autre ligne de 3.9 (mutation M6 du juge 5), ou dans le HTML d'une LP ; vérifié à la main, moyen : `rg -n -i 'délai\|garanti'` sur la section 3.9, puis sur la LP témoin au lot L7b. |
-| A-D8 | En 3.9, une seule ligne « Formulaire », de type `contact-form`, dont les champs sont inclus dans e-mail professionnel et entreprise et comprennent l'e-mail, avec « Aucun choix fermé ». | Les champs de `/contact` (3.4) et du HTML servi ; vérifié à la main, moyen : e2e du lot L7c. |
-| A-D9 | En 3.1, au plus une ligne nomme Anthropic, Claude, Opus, Sonnet, Haiku, Cowork, Team, Max ou Enterprise, avec « déjà en place » et sans ces noms dans ses trois premières colonnes. | L'accueil servi ; vérifié à la main, moyen : lecture de la page. |
-| A-D10 | `cal.com/simonberos` n'est pas dans le corps ; le compte gratuit est dans `src/site.config.ts`. | Les liens servis ; vérifié à la main, moyen : recherche `cal.com` dans `dist/`. |
-| A-D11 | Tout montant écrit `N €` (chiffres puis « € ») dans le corps hors L13 est un prix de `src/data/pricing.ts` ; dans L13, seuls 19 et 49, avec « Option à évaluer dans ce lot, pas une décision de Simon », « proposition de Claude » et la citation de 25-:49. | Un montant écrit autrement (« 1 234 euros », EUR, k€, « € 1234 » : mutation m05 de la relecture 6) ; les prix servis ; vérifié à la main, moyen : `rg -n -i 'euro\|EUR\|k€'` sur le corps, puis `check-pricing`. |
-| A-D12 | Chaque ligne qui nomme S57 dit « jamais envoy » ou « hors périmètre » ; la section 7 ne nomme pas le désaveu. | Rien de plus. |
-| A-D13 | « publicité chatgpt » vise le guide `publicite-chatgpt`. | L'absence de nouvelle offre ; vérifié à la main, moyen : relecture. |
-| A-D14 | `/services/seo-geo-contenu` et `/services/referencement-ia` sont cibles. | Leur différenciation ; vérifié à la main, moyen : relecture des deux pages. |
-| A-D15 | Aucune requête ajoutée ne contient la chaîne « no code » ni « airtable ». | Les graphies « no-code » et « nocode » ; les offres ; vérifié à la main, moyen : `rg -n -i 'no.?code'` sur 2.2, relecture. |
-| A-D16 | Aucune requête ajoutée dont la forme normalisée (sans accents, mots triés) commence par « systeme », ni dont le texte commence par « système ». | Le pluriel sans accent et une requête où « système » n'est pas le premier mot trié (« systeme crm pme », « systemes de gestion pme ») ; vérifié à la main, moyen : `rg -n -i 'syst[eè]me'` sur 2.2. |
-| A-D17 | Le corps écrit « siège à Bordeaux » et pas « basé à Montpellier ». | Le site servi ; vérifié à la main, moyen : recherche dans `dist/`. |
-| A-D18 | Toute formation servie est en décision avec `CONTACT`. | L'absence de prix ou de date inventés ; vérifié à la main, moyen : relecture. |
-| A-D19 | `/contact?offer=audit-ia-pme&intent=audit` est dans le corps et dans `src/data/conversion.ts`. | Rien de plus. |
-| A-D20 | `/ressources/templates-n8n` est cible. | Rien de plus. |
-| A-D21 | « agence ia marketing » et « ia marketing » visent `/services/ia-marketing`. | Rien de plus. |
-| A-D22 | Les hubs `/ressources/outils`, `/ressources/comparatifs` et `/ressources/guides` sont « aucune » en 2.4 et cibles d'aucune requête. | Rien de plus. |
-| A-D23 | `market-cases` est dans l'ordre 3.5. | « Sans preuve client » ; vérifié à la main, moyen : relecture des secteurs. |
-| A-D24 | « claude enterprise » vise `/services/licences-claude-team-enterprise`. | Configuration seulement ; vérifié à la main, moyen : relecture de la page. |
-| A-D25 | « agent vocal ia » vise `/services/agent-vocal-ia`. | Le devis ; vérifié à la main, moyen : relecture. |
-| A-D26 | Le comparatif BTP est cible. | Les sources publiques ; vérifié à la main, moyen : relecture. |
-| A-D27 | L0 nomme `src/lib/templates/landing.ts` et `src/data/page-recipes.json`. | Rien de plus. |
-| A-D28 | Aucun type commençant par `testimonial` dans les tables du chapitre 3. | Un témoignage porté par un autre type (`pull-quote-block`, `quote-spotlight`, `bordered-pullquote` : mutation M5 du juge 5) ; vérifié à la main, moyen : `rg -n -i 'quote\|témoign'` sur le chapitre 3. |
-| A-D29 | `/secteurs/therapeutes` n'est cible d'aucune requête ; sa ligne de 2.4 est « aucune » et nomme D12, Q1 et « réécrite au lot P2 » ; le corps n'écrit pas la chaîne exacte « `therapeutes` passe en `seo.noindex` ». | Une autre formulation du passage en noindex (mutation m12 de la relecture 6) ; vérifié à la main, moyen : `rg -n 'therapeutes.*noindex'` sur le corps. |
-| A-D30 | 3.17 écrit « restent au catalogue ». | Rien de plus. |
-| A-D31 | « claude team » et « claude pro » visent le hub `claude-fonctionnalites-pme` ; « claude teams plan » vise `/blog/claude-pro-vs-team` ; `claude-max-ou-team-petite-equipe` n'est pas servie. | Rien de plus. |
-| A-D32 | Toute requête qui contient le mot « geo » et vise un service vise `/services/referencement-ia`. | Rien de plus. |
-| A-D33 | Aucune cible vers `reporting-automatise` ni `tableau-de-bord-direction`. | Rien de plus. |
-| A-D34 | « hreflang » n'est ni en section 5 ni en section 6. | Rien de plus. |
-| A-D35 | La ligne Réponse de 3.6 nomme D29 et « à distance » ; les comptes de « à distance » écrits égalent ceux des JSON de Toulouse, Marseille et Lille. | La réponse directe servie ; vérifié à la main, moyen : lecture au lot L7d. |
-| A-D36 | La ligne actualité de 1.1 nomme « (D30 de R1) » et `/services/licences-claude-team-enterprise` ; 3.12 nomme D30 et cette route ; aucune ligne de table de la section 7 ne nomme D30. | La clôture servie ; vérifié à la main, moyen : HTML d'une actualité Claude au lot L3. |
-| A-D37 | `LeadCapture.astro` nomme D31 ; 3.16 n'écrit pas « trois champs » ; la section 0 nomme D31. | Les champs servis ; vérifié à la main, moyen : e2e. |
-| A-D38 | La section 0 nomme Umami. | Rien de plus. |
-| A-D39 | La ligne Preuve de 3.6 nomme Toulouse, Lyon, Paris et Q33 ; P2 nomme Q33. | L'absence de faux client local ; vérifié à la main, moyen : relecture. |
-| A-D40 | L7a dépend de #330 ; aucune colonne de la ligne L7c de 6.2 ni la section 7 n'écrit « J+3 ». | Rien de plus. |
-| A-D41 | P2 nomme « décision 5 du 14/10 ». | L'application à 28 jours ; vérifié à la main, moyen : relevé GSC. |
-| A-D42 | N est vert. | Voir N. |
-| A-D43 | La section 7 ne nomme ni Semrush ni Ahrefs. | Rien de plus. |
-| A-D44 | L13 nomme « D23 de R1 », « grille publique » et « premier d'office ». | La page livrée ; vérifié à la main, moyen : juge du lot L13. |
+| R | Les lignes de table de `31-recos-ahrefs-semrush.md` dont la cinquième cellule vaut exactement « à faire » sont au nombre de 15, et la première cellule de chacune est, caractère pour caractère, la première cellule d'une ligne de 6.3. Pour chaque ligne de 6.3 : la deuxième cellule (Lot) vaut exactement « écartée », ou contient au moins un identifiant de lot `L<n>` ou `P<n>` (suffixe en lettre admis), et chacun de ces identifiants est la première cellule d'une ligne de 6.2. Une ligne « écartée » a une quatrième cellule (Action) qui contient au moins une lettre ou un chiffre et une source au motif `Q<n>`, `D<n> de R1`, `fichier:ligne` entre backticks ou `NN-:ligne` ; chaque `Q<n>` de cette cellule figure, en mot entier, dans `25-reponses-simon-2026-12-07.md`. | Les lignes de 6.3 en plus des 15 ; la troisième cellule (Page) ; que le lot nommé applique la recommandation ; que la question citée réponde à la recommandation, que la Dn existe dans R1, que la ligne citée porte la raison ; vérifié à la main, moyen : chaque raison relue contre sa source. |
+| K | La table 2.7 (lignes du bloc « ### 2.7 » qui commencent par une route entre backticks ; première cellule : la page ; routes entre backticks de la troisième cellule : les autres pages) égale, page par page et route par route, l'ensemble calculé : pour chaque ligne de 1.3 dont la sixième cellule (requête principale) n'est pas « - » et dont la route est servie au registre, les autres routes servies au registre qui ont au moins une impression sur cette requête, chaîne égale après retrait des guillemets, dans `byPageQuery` de `docs/seo/data/2026-W50/gsc-performance.json` (période `last28`). L'en-tête de 2.7 porte « (N pages) », N égal au nombre de pages calculées. | La requête principale de 1.3, prise telle qu'écrite ; les formes voisines (pluriel, ordre des mots) ; les impressions écrites entre parenthèses, la deuxième et la quatrième cellule (requête, traitement) ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 sur l'export de chaque semaine. |
+| Z | Depuis `byPage` du même export, regroupé par route : clics et impressions sommés, position moyenne pondérée par les impressions. Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : les pages d'au moins une impression dont la position, arrondie au dixième, est dans [début − 0,5 ; fin + 0,5[ ; médiane des CTR (moyenne des deux valeurs centrales pour un nombre pair) ; pages sous la médiane : CTR strictement inférieur, hors pages protégées calculées par le script selon la section 0. La phrase « tranche a à z : N pages, médiane M %, S pages sous la médiane hors pages protégées » de 2.8 porte N, M (en pour cent, arrondi à deux décimales) et S. Pages désignées : celles sous la médiane et, quand la médiane vaut 0 dans une tranche qui finit à 10 au plus, celles d'au moins 50 impressions sans clic hors pages protégées ; seules les routes servies au registre sont désignées. La table 2.8 a exactement ces pages ; sa deuxième et sa troisième cellule égalent, en chaîne, les impressions et les clics sommés ; sa quatrième cellule vaut exactement `P1` à `P5` et ce lot est la première cellule d'une ligne de 6.2 ; l'en-tête porte « (N pages) », N égal au nombre de pages désignées. | La cinquième cellule (moyen) ; que le lot réécrive vraiment title et description ; la liste des pages protégées, reprise du calcul de la section 0 sans la juger ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 et relevé GSC à J+28 de la fusion. |
 
-Mutations M1 à M8 du juge 5, rejouées le 11/12 sur ce texte (une copie par mutation, commande ci-dessus) : M3 (raison « - » sur une ligne écartée), M7 (88 devenu 87) et M8 (lot `P42` en 6.3) rougissent, par R, CITE et X ; F88, F90 et F89 les rejouent ici. M2 (question du tarif de la formation Make) rougit depuis la v6.2 par N, qui lit les sous-puces : la réponse est à 25-:8. M1, M4, M5 et M6 restent vertes : la promesse qu'elles visaient est réduite dans cette table (G, V, A-D28, A-D7), et la propriété est vérifiée à la main avec le moyen nommé. M0 (texte inchangé) rend le code 0.
+Garantie de la grille (29-, section 2, 23 critères) : chaque critère garde un instrument qui peut échouer, ou une non-falsification déclarée avec son moyen. Par critère (section 5) : 1 `check-requete-page.mjs` (non jouée, lot L0) ; 2 `check-head` (mutation à 161 caractères jouée) ; 3 `check-jsonld` (FAQPage doublé, joué) ; 4 R ; 5 `juger` (joué) ; 6 `assessPage` (joué) ; 7 relecture piégée ; 8 `check-jsonld` (`author` retiré, joué) ; 9 relecture piégée ; 10 captures et styles calculés (non joué) ; 11 `getBoundingClientRect` (non joué) ; 12 `assessPage` (joué) ; 13 relecture piégée ; 14 `scanText` (joué) ; 15 et 16 relecture piégée ; 17 contrôle du CTA sur `dist/` (non jouée, lot L0) ; 18 relecture piégée ; 19 `assessPage` (joué), `check-pricing` et recherche `cal.com` (non joués) ; 20 e2e sur le build servi (non joué) ; 21 `verifie.mjs` de 33- (critère photo, exit 1 joué par 33-) et juge de style ; 22 K, script (7) de L0 (non joué) ; 23 Z, script (7) de L0 (non joué). En v7, les critères 1 et 17 ne citent plus les aides de l'annexe B qui les servaient (Q1 à Q8, P6, V, W ; P1 à P5) : leur instrument est celui du site, non joué jusqu'au lot L0, et la relecture de ce fichier en attendant.
 
-Mutations m01 à m14 de la relecture 6, rejouées le 11/12 sur ce texte, une copie par mutation dans un clone du dépôt (commande ci-dessus) :
-- rougissent : m04b (« J+3 » dans la colonne Pages de L7c, par A-D40 ; la m04 de la relecture ne mutait rien, son ancre tombant sur la ligne L7c de la table des paires de 6.1), m07 (lot P42 dans le corps, par X), m08 (raison « Q999 », par R) et m10 (question OmniaKey, tranchée par la sous-puce 25-:49, par N et A-D42) ; F100, F99, F102 et F101 les rejouent ici. Sur le texte d'avant la v6.2, ces quatre copies rendent le code 0 : la correction du code fait le rouge ;
-- m09 (ligne finale retirée) rend le code 1 par le `grep` final, B restant vert : la promesse de B est réduite ;
-- m14 rend le code 1 par l'ancre de F83, que la ligne ajoutée déplace, W restant vert : la promesse de W est réduite ;
-- m01 rend le code 1 par G (répartition par étape), F1 restant vert ; m01b, m02, m03, m05, m06, m11, m12 et m13 restent vertes : les promesses de F1, F3, A-D9 (phrase du corps), A-D11, S (phrase du corps), V, A-D29 et N sont réduites dans cette table et le corps, et la propriété est vérifiée à la main avec le moyen nommé.
-m00 (texte inchangé) rend le code 0.
-
-Mutations m1 à m20 du juge 6, rejouées le 11/12 sur ce texte (v6.3, même banc) : les vingt rendent le code 1 ; dix-neuf par le contrôle visé (C, F1, CY, K, M, CITE, Z, T, G, Q4, V, A-D2, A-D12, A-D17, A-D34), et m12, qui fausse le compte des pages protégées de la section 0, par Q5, qui lit ce compte (C ne le lit pas, table des promesses).
+Mutations des juges 5, 6 et 7 et de la relecture 6 : jouées sur les versions précédentes de ce texte (une copie par mutation, commande ci-dessus). Celles qui visaient une aide ne mettent plus en cause une promesse du document. Celles qui visent R, K ou Z sont rejouées sur ce texte (v7, une copie par mutation dans un clone, contrôles seuls) : M3 (raison vidée) et M8 (lot `P42` en 6.3) du juge 5, m08 (question Q999) de la relecture 6, m5 (route ajoutée en 2.7), m8 (lot `P9` en 2.8) et m14 (en-tête de 2.7) du juge 6 rendent le code 1, chacune par R, K ou Z ; le texte inchangé rend le code 0. Les falsifications F88, F102, F105, F107, F108 et F110 les reprennent dans le script.
 
 <!-- controle:debut -->
 ```python
@@ -2299,7 +2238,7 @@ GSC = json.load(open("docs/seo/data/2026-W50/gsc-performance.json"))["periods"][
 LM = set(re.findall(r"^  '([a-z0-9-]+)': \{", CONV.split("export const LEAD_MAGNETS")[1].split("} as const")[0], re.M))
 SECTIONS = set(os.listdir("src/sections"))
 ETAPES = ("découverte", "considération", "décision", "après-vente/confiance", "hors funnel")
-CTA_OK = {"découverte": r"LEAD:[a-z0-9-]+", "considération": r"AUDIT", "décision": r"CONTACT|TARIFS",
+CTA_OK = {"découverte": r"LEAD:[a-z0-9-]+", "considération": r"AUDIT|APPEL15", "décision": r"CONTACT|TARIFS",
           "après-vente/confiance": r"AUDIT|APPEL15", "hors funnel": r"AUCUN"}
 CODES = r"\b(AUDIT|APPEL15|CONTACT|TARIFS|LEAD|AUCUN)\b"
 KWQ = {x["query"]: x for x in KW}
@@ -2681,7 +2620,7 @@ def C(doc):
     for m in re.finditer(r"(\d+) (?:lignes|propositions)[^.\n]{0,40}?H1|H1 \((\d+) lignes", corps(doc)):
         if int(m.group(1) or m.group(2)) != len(h1):
             e.append(f"« {m.group(0)} » : {len(h1)} propositions tirées du H1 mesurées")
-    if not re.search(r"\((\d+) lignes, contrôle C\)", bloc(doc, "### 2.4 ")):
+    if not re.search(r"\((\d+) lignes\)", bloc(doc, "### 2.4 ")):
         e.append("compte des propositions H1 absent de 2.4")
     n12 = lignes(bloc(doc, "### 1.2 "))
     if f"({len(n12)} pages)" not in bloc(doc, "### 1.2 "):
@@ -2753,7 +2692,7 @@ def A(doc):
        and "réécrite au lot P2" in th[0][3] and "therapeutes` passe en `seo.noindex" not in doc.split("\n## Annexe B")[0])
     ok("A-D30", "restent au catalogue" in bloc(doc, "### 3.17 "))
     ok("A-D31", c("claude team") == c("claude pro") == HUB_CLAUDE and c("claude teams plan") == "/blog/claude-pro-vs-team"
-       and not REGR.get("/ressources/guides/claude-max-ou-team-petite-equipe", {"servie": False})["servie"])
+       and not REGR["/blog/claude-max-ou-team-petite-equipe"]["servie"])
     ok("A-D32", all(t == "/services/referencement-ia" for q, ts in cibles(doc).items() if "geo" in nmots(q).split() for t in ts if t.startswith("/services/")))
     ok("A-D33", not vis & {"/services/reporting-automatise", "/services/tableau-de-bord-direction"})
     ok("A-D34", "hreflang" not in chapitre(doc, "## 5. ") and "hreflang" not in chapitre(doc, "## 6. "))
@@ -3160,7 +3099,11 @@ def R(doc):
     # ligne « écartée » (29- §4 : déjà faite, à faire ou écartée) : raison non vide (colonne Action) et sourcée (Qn présente dans 25-, Dn de R1 ou citation fichier:ligne)
     raison = [f"{c[0][:40]} : {c[1]} sans raison sourcée" for c in t if c[1] == "écartée"
               and not (re.sub(r"[\W_]+", "", c[3]) and SOURCE_RAISON.search(c[3]) and all(re.search(rf"\bQ{q}\b", R25) for q in re.findall(r"\bQ(\d+)\b", c[3])))]
-    return [f for f in faire if f not in have] + raison + ([] if len(faire) == 15 else [f"{len(faire)} recommandations au lieu de 15"])
+    # colonne Lot : « écartée », ou au moins un lot L<n> ou P<n>, chacun présent en 6.2 (« bloquée » rougit, 29- §4)
+    lt = lots(doc)
+    statut = [f"{c[0][:40]} : statut {c[1]!r}" for c in t if c[1] != "écartée"
+              and not (re.findall(r"\b([LP]\d+[a-z]?)\b", c[1]) and all(x in lt for x in re.findall(r"\b([LP]\d+[a-z]?)\b", c[1])))]
+    return [f for f in faire if f not in have] + raison + statut + ([] if len(faire) == 15 else [f"{len(faire)} recommandations au lieu de 15"])
 def X(doc):
     b = corps(doc)
     titres = set(re.findall(r"^#{2,3} (\d+(?:\.\d+)?)[ .]", doc, re.M))
@@ -3342,6 +3285,11 @@ def m_suppr(titre, pred):
         l = ligne_de(doc, titre, pred)
         return remplacer(doc, l + "\n", "")
     return f
+def m_apres(titre, debut, nouvelle):
+    def f(doc):
+        l = ligne_de(doc, titre, lambda l: l.startswith(debut))
+        return remplacer(doc, l, l + "\n" + nouvelle)
+    return f
 def m_ajout_req(doc):
     l = ligne_de(doc, "### 2.2 ", lambda l: l.startswith("| `agence ia pme` |"))
     return remplacer(doc, l, l + "\n| `pme agence ia` | n.m. | `/services` | ajouter | - | essai |")
@@ -3396,7 +3344,7 @@ FALSIFICATIONS = [
     ("F45", "requête du top 10 de l'URL redirigée retirée", "Q8", m_suppr("### 2.2 ", lambda l: l.startswith("| `extension claude chrome` |"))),
     ("F46", "lot L4 sans la PR #339", "L", m_cellule("### 6.2 ", "| L4 |", 1, "L0, L9a, L9b, L9c")),
     ("F47", "section Claude ajoutée à l'accueil", "A:A-D9", lambda doc: remplacer(doc, "| 3 | Preuve | `case-card-grid` | Cas clients avec accord", "| 2 bis | Claude | `feature-zigzag` | À ajouter : une section Claude. |\n| 3 | Preuve | `case-card-grid` | Cas clients avec accord")),
-    ("F48", "compte H1 faux dans 2.4", "C", lambda doc: remplacer(doc, "(28 lignes, contrôle C)", "(23 lignes, contrôle C)")),
+    ("F48", "compte H1 faux dans 2.4", "C", lambda doc: remplacer(doc, "(28 lignes)", "(23 lignes)")),
     ("F49", "marqueur de début renommé : bloc extrait vide", "RUN", lambda doc: remplacer(doc, "\n<!-- controle:debut -->\n", "\n<!-- controle:début -->\n")),
     ("F50", "ligne finale du code retirée", "RUN", lambda doc: remplacer(doc, '    print(f"FIN : code {code}")\n', "")),
     ("F54", "« price lovable » sans lot : mots seulement dans faq_en", "W", lambda doc: remplacer(doc, " ; à écrire au lot P3 (mots absents de la page) : prix de Lovable", " : prix de Lovable")),
@@ -3408,7 +3356,7 @@ FALSIFICATIONS = [
     ("F60", "compte par étape de 1.1 modifié (203 → 193)", "G", lambda doc: remplacer(doc, "indexables : découverte 203", "indexables : découverte 193")),
     ("F61", "lead magnet de 4.1 modifié (claude)", "G41", lambda doc: remplacer(doc, "| `/services/integration-claude` | `/ressources/guides/claude-ia` | `guide-achat-claude-pme` |", "| `/services/integration-claude` | `/ressources/guides/claude-ia` | `charte-ia-entreprise` |")),
     ("F62", "compte de sources de 4.3 modifié (/agence 0 → 3)", "G43", lambda doc: remplacer(doc, "| `/agence` | 0 | - |", "| `/agence` | 3 | - |")),
-    ("F63", "code retiré de la clause d'exception de 3.10", "F3", lambda doc: remplacer(doc, "clôt par `footer-cta-band` avec `AUDIT` au rang 12", "clôt par `footer-cta-band` au rang 12")),
+    ("F63", "code retiré de la clause d'exception de 3.10", "F3", lambda doc: remplacer(doc, "clôt par `footer-cta-band` avec `APPEL15` au rang 12", "clôt par `footer-cta-band` au rang 12")),
     ("F64", "L5 sans V1", "CY", lambda doc: remplacer(doc, "| L5 | L0, V0, V1, L9e, #339", "| L5 | L0, V0, L9e, #339")),
     ("F65", "L3 jugé sur le design (critère 12) avant V5", "CY", lambda doc: remplacer(doc, "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17 |", "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 12, 17 |")),
     ("F66", "P2 sans le lot V de L6", "CY", lambda doc: remplacer(doc, "V6, V7, V10 (jugés avec leurs lots L)", "V6, V10 (jugés avec leurs lots L)")),
@@ -3450,9 +3398,31 @@ FALSIFICATIONS = [
     ("F100", "« J+3 » dans la colonne Pages de L7c", "A:A-D40", m_ligne("### 6.2 ", lambda l: l.startswith("| L7c |"), "`/audit-ia-pme` |", "`/audit-ia-pme` (relance J+3) |")),
     ("F101", "question de la section 7 tranchée par une sous-puce de 25- (OmniaKey)", "N", lambda doc: remplacer(doc, "| geste dans un compte |", "| accord client | x | y | « Peut-on revendre un accès brut aux LLM, sur le modèle d'OmniaKey ? » |\n| geste dans un compte |")),
     ("F102", "raison sourcée par une question absente de 25- (Q999)", "R", m_cellule("### 6.3 ", "| P05 M9 |", 3, "Ahrefs non fourni (Q999)")),
-    ("F103", "ligne de 6.3 en « bloquée »", "X", m_cellule("### 6.3 ", "| P05 M9 |", 1, "bloquée")),
+    ("F103", "ligne de 6.3 en « bloquée »", "R", m_cellule("### 6.3 ", "| P05 M9 |", 1, "bloquée")),
+    ("F104", "libellé de 6.3 changé d'un caractère", "R", m_cellule("### 6.3 ", "| A03 « n8n templates » |", 0, "A03 « n8n template »")),
+    ("F105", "lot inexistant en 6.3 (P9)", "R", m_cellule("### 6.3 ", "| A01 « chatbot interne entreprise » |", 1, "P9")),
+    ("F106", "page non cannibalisée ajoutée à 2.7", "K", m_apres("### 2.7 ", "| `/tarifs` |", "| `/contact` | « contact » | `/agence` (1 impression) | essai |")),
+    ("F107", "autre page ajoutée à une ligne de 2.7", "K", m_ligne("### 2.7 ", lambda l: l.startswith("| `/tarifs` |"), "`/tarifs/marketing-digital` (2 impressions)", "`/tarifs/marketing-digital` (2 impressions), `/contact` (1 impression)")),
+    ("F108", "compte de l'en-tête 2.7 modifié (12 → 11)", "K", lambda doc: remplacer(doc, "### 2.7 Cannibalisation GSC, base W50 (12 pages)", "### 2.7 Cannibalisation GSC, base W50 (11 pages)")),
+    ("F109", "page non désignée ajoutée à 2.8", "Z", m_apres("### 2.8 ", "| `/ressources/comparatifs/mistral-vs-claude-pme` |", "| `/contact` | 10 | 0 | P1 | essai |")),
+    ("F110", "lot hors P1 à P5 en 2.8 (L1)", "Z", m_cellule("### 2.8 ", "| `/ressources/comparatifs/mistral-vs-claude-pme` |", 3, "L1")),
     ("F95", "critère de design (21) visé par un lot L", "CY", lambda doc: remplacer(doc, "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17 |", "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17, 21 |")),
 ]
+def permuter(titre, d1, d2):
+    def f(doc):
+        a, b = ligne_de(doc, titre, lambda l: l.startswith(d1)), ligne_de(doc, titre, lambda l: l.startswith(d2))
+        return doc.replace(a, "\0").replace(b, a).replace("\0", b)
+    return f
+# témoins : changements légitimes du texte, qui doivent laisser l'instrument vert (et changer le texte)
+TEMOINS = [
+    ("T1", "deux lignes de 2.7 permutées", "K", permuter("### 2.7 ", "| `/` |", "| `/tarifs` |")),
+    ("T2", "traitement d'une ligne de 2.7 réécrit", "K", m_cellule("### 2.7 ", "| `/tarifs` |", 3, "lien vers `/tarifs` depuis la page tarifaire du marketing, lot P1")),
+    ("T3", "lot d'une page de 2.8 changé (P4 → P3)", "Z", m_cellule("### 2.8 ", "| `/blog/connecter-claude-wordpress-shopify-mcp` |", 3, "P3")),
+    ("T4", "deux lignes de 2.8 permutées", "Z", permuter("### 2.8 ", "| `/blog/connecter-claude-wordpress-shopify-mcp` |", "| `/ressources/comparatifs/mistral-vs-claude-pme` |")),
+    ("T5", "source Q38 remplacée par sa ligne de 25-", "R", m_ligne("### 6.3 ", lambda l: l.startswith("| K.9 S64"), "(Q38)", "(`25-reponses-simon-2026-12-07.md:44`)")),
+    ("T6", "second lot ajouté à une ligne de 6.3", "R", m_cellule("### 6.3 ", "| A01 « chatbot interne entreprise » |", 1, "L1, P1")),
+]
+INSTRUMENTS = ("R", "K", "Z")
 if __name__ == "__main__":
     echecs = 0
     fn = dict((i, f) for i, _, f in CONTROLES)
@@ -3462,23 +3432,46 @@ if __name__ == "__main__":
     fn["SMb"] = lambda d: SM(d, oui=OUI - {"/ressources/guides/ia-image-entreprise"}, repli=True)
     fn["SMc"] = lambda d: SM(d, oui=OUI | {"/demonstrations/site-web-intelligent"}, repli=True)
     enfant = os.environ.get("CONTROLE_32_ENFANT") == "1"
-    for i, lib, f in CONTROLES:
-        e = f(DOC)
-        echecs += bool(e)
-        print(f"{i:3} {lib:42} {'OK' if not e else 'ÉCHEC'}{'' if not e else ' : ' + '; '.join(map(str, e[:5]))}")
-    rouges = 0
-    for i, lib, vise, mut in ([] if enfant else FALSIFICATIONS):
-        ctrl, _, ident = vise.partition(":")
+    def controles(instr):
+        n = 0
+        for i, lib, f in CONTROLES:
+            if (i in INSTRUMENTS) == instr:
+                e = f(DOC)
+                n += bool(e)
+                print(f"{i:3} {lib:42} {'OK' if not e else 'ÉCHEC'}{'' if not e else ' : ' + '; '.join(map(str, e[:5]))}")
+        return n
+    def falsifier(instr):
+        r = n = 0
+        for i, lib, vise, mut in ([] if enfant else FALSIFICATIONS):
+            ctrl, _, ident = vise.partition(":")
+            if (ctrl in INSTRUMENTS) != instr:
+                continue
+            d2 = mut(DOC)
+            e = fn[ctrl](d2) if d2 != DOC else []
+            rouge = (ident in e) if ident else bool(e)
+            r += rouge; n += 1
+            print(f"{i:3} {lib:44} → {vise:8} {'rougit' if rouge else 'RESTE VERT'}{(' : ' + str(ident or e[0])[:66]) if rouge else ''}")
+        return r, n
+    print("Instruments (critères 4, 22, 23) :")
+    ei = controles(True)
+    ri, fi = falsifier(True)
+    vt = 0
+    for i, lib, ctrl, mut in ([] if enfant else TEMOINS):
         d2 = mut(DOC)
-        e = fn[ctrl](d2) if d2 != DOC else []
-        rouge = (ident in e) if ident else bool(e)
-        rouges += rouge
-        print(f"{i:3} {lib:44} → {vise:8} {'rougit' if rouge else 'RESTE VERT'}{(' : ' + str(ident or e[0])[:66]) if rouge else ''}")
-    nf = 0 if enfant else len(FALSIFICATIONS)
-    print(f"Contrôles : {len(CONTROLES) - echecs}/{len(CONTROLES)} verts. Falsifications : {rouges}/{nf} rougissent.")
+        e = fn[ctrl](d2) if d2 != DOC else ["texte inchangé"]
+        vt += not e
+        print(f"{i:3} {lib:44} → {ctrl:8} {'reste vert' if not e else 'ROUGIT : ' + str(e[0])[:66]}")
+    nt = 0 if enfant else len(TEMOINS)
+    ni = sum(i in INSTRUMENTS for i, _, _ in CONTROLES)
+    print(f"Instruments : {ni - ei}/{ni} verts. Falsifications : {ri}/{fi} rougissent. Témoins : {vt}/{nt} restent verts.")
+    print("Aides de rédaction (aucune propriété affirmée par leur moyen) :")
+    ea = controles(False)
+    ra, fa = falsifier(False)
+    print(f"Aides : {len(CONTROLES) - ni - ea}/{len(CONTROLES) - ni} vertes. Falsifications : {ra}/{fa} rougissent.")
+    echecs, rouges, nf = ei + ea, ri + ra, fi + fa
     print("À corriger au lot L0 (sources contraires aux décisions du 10/12) : landing.ts cite « garantie » "
           f"{len(re.findall(r'[Gg]arantie', LANDING))} fois et « choix fermés » {LANDING.count('choix fermés')} fois.")
-    code = 0 if echecs == 0 and rouges == nf else 1
+    code = 0 if echecs == 0 and rouges == nf and vt == nt else 1
     print(f"FIN : code {code}")
     sys.exit(code)
 ```
@@ -3488,6 +3481,33 @@ Sorties du 11/12/2026 :
 
 <!-- sorties:debut -->
 ```text
+Instruments (critères 4, 22, 23) :
+R   15 recommandations, raison sourcée         OK
+K   2.7 : cannibalisation GSC W50 recalculée   OK
+Z   2.8 : CTR par tranche et pages désignées W50 OK
+F16 recommandation retirée du rattachement       → R        rougit : A01 / A08 K.3.2 « agent ia gratuit »
+F88 raison vidée sur une ligne écartée de 6.3    → R        rougit : P05 M9 : écartée sans raison sourcée
+F92 page cannibalisée retirée de 2.7             → K        rougit : /tarifs cannibalisée, absente de 2.7
+F93 compte de la tranche 4 à 10 modifié          → Z        rougit : tranche 4 à 10 : 100 pages, médiane 0.0 %, 0 sous la médiane mesur
+F96 page désignée retirée de 2.8                 → Z        rougit : /ressources/comparatifs/mistral-vs-claude-pme désignée, absente de
+F97 impressions d'une page désignée modifiées (65 → 56) → Z        rougit : /blog/connecter-claude-wordpress-shopify-mcp : 56 impressions et 0
+F102 raison sourcée par une question absente de 25- (Q999) → R        rougit : P05 M9 : écartée sans raison sourcée
+F103 ligne de 6.3 en « bloquée »                  → R        rougit : P05 M9 : statut 'bloquée'
+F104 libellé de 6.3 changé d'un caractère         → R        rougit : A03 « n8n templates »
+F105 lot inexistant en 6.3 (P9)                   → R        rougit : A01 « chatbot interne entreprise » : statut 'P9'
+F106 page non cannibalisée ajoutée à 2.7          → K        rougit : /contact en 2.7, non cannibalisée
+F107 autre page ajoutée à une ligne de 2.7        → K        rougit : /tarifs : autres pages écrites ['/contact', '/tarifs/marketing-dig
+F108 compte de l'en-tête 2.7 modifié (12 → 11)    → K        rougit : compte de l'en-tête 2.7 (12 mesurées)
+F109 page non désignée ajoutée à 2.8              → Z        rougit : /contact en 2.8, non désignée
+F110 lot hors P1 à P5 en 2.8 (L1)                 → Z        rougit : /ressources/comparatifs/mistral-vs-claude-pme : lot 'L1'
+T1  deux lignes de 2.7 permutées                 → K        reste vert
+T2  traitement d'une ligne de 2.7 réécrit        → K        reste vert
+T3  lot d'une page de 2.8 changé (P4 → P3)       → Z        reste vert
+T4  deux lignes de 2.8 permutées                 → Z        reste vert
+T5  source Q38 remplacée par sa ligne de 25-     → R        reste vert
+T6  second lot ajouté à une ligne de 6.3         → R        reste vert
+Instruments : 3/3 verts. Falsifications : 15/15 rougissent. Témoins : 6/6 restent verts.
+Aides de rédaction (aucune propriété affirmée par leur moyen) :
 P1  une ligne par route, statut du registre    OK
 P2  une étape parmi cinq                       OK
 P3  non servie = hors funnel                   OK
@@ -3522,13 +3542,10 @@ G43 4.3 : sources aujourd'hui = référence      OK
 A   décisions de l'annexe A (A-D1 à A-D44)     OK
 S   sections citées existantes                 OK
 E   aucun tiret cadratin                       OK
-R   15 recommandations, raison sourcée         OK
 X   renvois de sections et de lots, colonne Lot OK
 O   organisms du chapitre 3 exemptés (critère 12) OK
 SM  sitemap d'audit-visuel = registre          OK
 SMr repli src/content = registre               OK
-K   2.7 : cannibalisation GSC W50 recalculée   OK
-Z   2.8 : CTR par tranche et pages désignées W50 OK
 F1  route doublée dans 1.3                       → P1       rougit : / en double
 F2  route non servie mise en découverte          → P3       rougit : /services/branding non servie hors du « hors funnel »
 F3  page de découverte avec CTA AUDIT            → P4       rougit : /ressources/guides/agent-ia-definition : AUDIT contraire à découve
@@ -3544,7 +3561,6 @@ F12 « agence automatisation ia » reciblée        → A:A-D1   rougit : A-D1
 F13 garantie ajoutée aux offres de la LP         → A:A-D7   rougit : A-D7
 F14 tiret cadratin ajouté                        → E        rougit : tiret cadratin
 F15 type de section inexistant                   → S        rougit : hero-inexistant
-F16 recommandation retirée du rattachement       → R        rougit : A01 / A08 K.3.2 « agent ia gratuit »
 F17 renvoi vers une section absente              → X        rougit : section 2.9 absente
 F18 prix inventé dans le texte                   → A:A-D11  rougit : A-D11
 F19 volume faux : « agence ia » à 99 999         → V        rougit : « agence ia » : 99 999 au lieu de 2400 (keywords.json)
@@ -3562,9 +3578,9 @@ F30 requête ajoutée aux thérapeutes              → A:A-D29  rougit : A-D29
 F31 D30 retirée de la ligne actualité            → A:A-D36  rougit : A-D36
 F32 « agence ia toulouse » envoyée à Lille       → W        rougit : « agence ia toulouse » : mots absents de /implantations/lille, san
 F33 volume ajouté faux : anthropic academy 2 500 → V        rougit : « anthropic academy » : volume 2 500 absent des lignes citées ['31
-F34 citation de la mauvaise ligne (25-:39 → :40) → CITE     rougit : l.1543 : « études du marché local sourcées, sans fa » absent de 25
+F34 citation de la mauvaise ligne (25-:39 → :40) → CITE     rougit : l.1556 : « études du marché local sourcées, sans fa » absent de 25
 F35 volume attribué à une ligne qui ne le porte pas → V        rougit : « prix claude » : volume 1 100 absent des lignes citées ['31-:92']
-F36 décision datée sans source qui la contient   → CITE     rougit : l.38 : « décision du 29/02 » sans ligne citée (ou titre de sa sect
+F36 décision datée sans source qui la contient   → CITE     rougit : l.40 : « décision du 29/02 » sans ligne citée (ou titre de sa sect
 F37 ID de R1 inexistant                          → CITE     rougit : D77 de R1 absente de R1
 F38 étape de 1.3 contraire au type               → F1       rougit : /secteurs/batiment : découverte, LEAD:calculateur-roi-ia au lieu d
 F39 lead magnet d'un autre silo                  → F2       rougit : /ressources/guides/claude-ia : LEAD:charte-ia-entreprise au lieu d
@@ -3581,24 +3597,24 @@ F49 marqueur de début renommé : bloc extrait vide → RUN      rougit : comman
 F50 ligne finale du code retirée                 → RUN      rougit : commande : code 1
 F54 « price lovable » sans lot : mots seulement dans faq_en → W        rougit : « price lovable » : mots absents de /ressources/comparatifs/lovabl
 F55 question tranchée par Q1 ajoutée en section 7 → N        rougit : section 7 : « Faut-il réécrire tous les secteurs ? » déjà tranchée
-F56 position de 2.6 modifiée (« claude ia » 7,3 → 4,3) → G        rougit : l.1321 : position 4,3 sans couple GSC nommé sur la ligne
-F57 position de 2.3 modifiée (25,5 → 15,5)       → G        rougit : l.1146 : (15,5, 491) sans couple GSC nommé sur la ligne
-F58 position en prose modifiée (Toulouse 59,2 → 19,2) → G        rougit : l.1136 : (19,2, 223) sans couple GSC nommé sur la ligne
-F59 impressions modifiées en 2.2 (20 → 21)       → G        rougit : l.783 : (9,1, 21) sans couple GSC nommé sur la ligne
+F56 position de 2.6 modifiée (« claude ia » 7,3 → 4,3) → G        rougit : l.1325 : position 4,3 sans couple GSC nommé sur la ligne
+F57 position de 2.3 modifiée (25,5 → 15,5)       → G        rougit : l.1148 : (15,5, 491) sans couple GSC nommé sur la ligne
+F58 position en prose modifiée (Toulouse 59,2 → 19,2) → G        rougit : l.1138 : (19,2, 223) sans couple GSC nommé sur la ligne
+F59 impressions modifiées en 2.2 (20 → 21)       → G        rougit : l.785 : (9,1, 21) sans couple GSC nommé sur la ligne
 F60 compte par étape de 1.1 modifié (203 → 193)  → G        rougit : 1.1 : répartition indexables écrite {'découverte': 193, 'considéra
 F61 lead magnet de 4.1 modifié (claude)          → G41      rougit : 4.1 : claude écrit ['/ressources/guides/claude-ia', '/services/int
 F62 compte de sources de 4.3 modifié (/agence 0 → 3) → G43      rougit : 4.3 : /agence écrit 3 sources ≠ référence 0
-F63 code retiré de la clause d'exception de 3.10 → F3       rougit : /ressources/guides/choisir-agence-ia-pme : exception AUDIT sans cl
+F63 code retiré de la clause d'exception de 3.10 → F3       rougit : /ressources/guides/choisir-agence-ia-pme : exception APPEL15 sans 
 F64 L5 sans V1                                   → CY       rougit : L5 ne dépend pas de V1
 F65 L3 jugé sur le design (critère 12) avant V5  → CY       rougit : L3 vise un critère de design (1, 6, 7, 12, 17)
 F66 P2 sans le lot V de L6                       → CY       rougit : P2 dépend de L6 sans V7
 F67 prix inventé dans l'option des mini-outils   → A:A-D11  rougit : A-D11
-F68 position sur une ligne sans page : ancre de page retirée (Toulouse) → G        rougit : l.1136 : (58,2, 223) sans couple GSC nommé sur la ligne
+F68 position sur une ligne sans page : ancre de page retirée (Toulouse) → G        rougit : l.1138 : (58,2, 223) sans couple GSC nommé sur la ligne
 F69 compte de l'en-tête 1.3 modifié              → C        rougit : en-tête 1.3 : 396 lignes
 F70 compte de types de l'introduction modifié    → C        rougit : introduction : registre de 396 lignes et 27 types
-F51 décision du 6/12 citée sur la ligne voisine  → CITE     rougit : l.534 : « décision du 6/12 » sans ligne citée (ou titre de sa sect
-F52 renvoi ancré décalé d'une ligne (26-:10 → :9) → CITE     rougit : l.1177 : « tu tranches et fais au mieux » absent de 26-reponses-si
-F53 ancre retirée d'un renvoi à 29-              → CITE     rougit : l.2074 : 29-goal-excellence-pages.md:97 sans ancre (extrait entre 
+F51 décision du 6/12 citée sur la ligne voisine  → CITE     rougit : l.536 : « décision du 6/12 » sans ligne citée (ou titre de sa sect
+F52 renvoi ancré décalé d'une ligne (26-:10 → :9) → CITE     rougit : l.1181 : « tu tranches et fais au mieux » absent de 26-reponses-si
+F53 ancre retirée d'un renvoi à 29-              → CITE     rougit : l.2100 : 29-goal-excellence-pages.md:97 sans ancre (extrait entre 
 F71 guide servi retiré des « oui » du registre (en mémoire) → SMa      rougit : /ressources/guides/ia-image-entreprise servie, absente des lignes 
 F72 même retrait, repli src/content forcé        → SMb      rougit : /ressources/guides/ia-image-entreprise servie, absente des lignes 
 F73 page noindex de la source marquée « oui » (repli) → SMc      rougit : /demonstrations/site-web-intelligent « oui » au registre, non serv
@@ -3616,23 +3632,16 @@ F84 fourchette des mini-outils présentée comme retenue → A:A-D11  rougit : A
 F85 page protégée par requête suivie retirée de 2.6 → Q5       rougit : table 2.6 : ['/ressources/guides/claude-cowork']
 F87 statut d'indexation de 1.3 contraire au registre → P1       rougit : /blog/questionnaire-securite-portail-achat : « inconnu » en 1.3, r
 F86 exception du couple « n8n prix » retirée     → Q8       rougit : « n8n prix » (/services/automatisation-n8n, 8.0, 1 impr.) absente 
-F88 raison vidée sur une ligne écartée de 6.3    → R        rougit : P05 M9 : écartée sans raison sourcée
 F89 lot inexistant dans la colonne Lot de 6.3    → X        rougit : lot P42 absent
-F90 nombre de deux chiffres faux sur sa ligne citée (88 → 87) → CITE     rougit : l.1782 : 87 absent de 30-registre-excellence.md:55
+F90 nombre de deux chiffres faux sur sa ligne citée (88 → 87) → CITE     rougit : l.1795 : 87 absent de 30-registre-excellence.md:55
 F91 D23 retirée du lot L13                       → A:A-D44  rougit : A-D44
-F92 page cannibalisée retirée de 2.7             → K        rougit : /tarifs cannibalisée, absente de 2.7
-F93 compte de la tranche 4 à 10 modifié          → Z        rougit : tranche 4 à 10 : 100 pages, médiane 0.0 %, 0 sous la médiane mesur
-F94 nombre suivi d'une virgule faux sur sa ligne citée (70 → 71) → CITE     rougit : l.990 : 71 absent de 31-:77
-F96 page désignée retirée de 2.8                 → Z        rougit : /ressources/comparatifs/mistral-vs-claude-pme désignée, absente de
-F97 impressions d'une page désignée modifiées (65 → 56) → Z        rougit : /blog/connecter-claude-wordpress-shopify-mcp : 56 impressions et 0
+F94 nombre suivi d'une virgule faux sur sa ligne citée (70 → 71) → CITE     rougit : l.992 : 71 absent de 31-:77
 F98 étape hors des cinq en 1.3                   → P2       rougit : /secteurs/batiment : étape 'réflexion'
 F99 lot inexistant cité dans le corps (P42)      → X        rougit : lot P42 absent
 F100 « J+3 » dans la colonne Pages de L7c         → A:A-D40  rougit : A-D40
 F101 question de la section 7 tranchée par une sous-puce de 25- (OmniaKey) → N        rougit : section 7 : « Peut-on revendre un accès brut aux LLM, sur le mod »
-F102 raison sourcée par une question absente de 25- (Q999) → R        rougit : P05 M9 : écartée sans raison sourcée
-F103 ligne de 6.3 en « bloquée »                  → X        rougit : 6.3 : P05 M9 sans lot ni statut
 F95 critère de design (21) visé par un lot L     → CY       rougit : L3 vise un critère de design (1, 6, 7, 17, 21)
-Contrôles : 41/41 verts. Falsifications : 103/103 rougissent.
+Aides : 38/38 vertes. Falsifications : 95/95 rougissent.
 À corriger au lot L0 (sources contraires aux décisions du 10/12) : landing.ts cite « garantie » 2 fois et « choix fermés » 1 fois.
 FIN : code 0
 ```
