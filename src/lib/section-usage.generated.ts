@@ -23,7 +23,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "author-byline": {
-    "count": 72,
+    "count": 74,
     "pages": [
       "/cas-usages/centraliser-donnees",
       "/cas-usages/finance-comptabilite",
@@ -76,6 +76,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -670,7 +672,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "direct-answer": {
-    "count": 124,
+    "count": 126,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -753,6 +755,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -846,7 +850,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-prose": {
-    "count": 535,
+    "count": 544,
     "pages": [
       "/audit-ia-pme",
       "/cas-usages/centraliser-donnees",
@@ -924,6 +928,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -1013,7 +1019,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "editorial-table-block": {
-    "count": 181,
+    "count": 183,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -1075,6 +1081,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -1201,7 +1209,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "faq-accordion": {
-    "count": 189,
+    "count": 191,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1297,6 +1305,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -1452,7 +1462,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "footer-cta-band": {
-    "count": 183,
+    "count": 185,
     "pages": [
       "/audit-ia-pme",
       "/audit-site-web-intelligent",
@@ -1549,6 +1559,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -1760,7 +1772,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "hero-split-media": {
-    "count": 146,
+    "count": 148,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -1850,6 +1862,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -1994,7 +2008,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "lead-capture-band": {
-    "count": 55,
+    "count": 57,
     "pages": [
       "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme",
       "/ressources/comparatifs/claude-duet-vs-chatgpt-dots",
@@ -2030,6 +2044,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/mcp-claude",
       "/ressources/guides/mistral-ai",
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
@@ -2302,7 +2318,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "process-steps": {
-    "count": 85,
+    "count": 87,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/finance-comptabilite",
@@ -2355,6 +2371,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/financement-formation-ia-opco",
       "/ressources/guides/gemini",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/mesurer-visibilite-ia-chatgpt",
       "/ressources/guides/mistral-ai",
       "/ressources/guides/mode-agent-chatgpt-agents-claude",
@@ -2485,7 +2503,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "related-cards-band": {
-    "count": 136,
+    "count": 140,
     "pages": [
       "/audit-site-web-intelligent",
       "/cas-usages/centraliser-donnees",
@@ -2570,6 +2588,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-claude-code",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
@@ -2735,7 +2755,7 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
     ]
   },
   "tech-when-dual": {
-    "count": 66,
+    "count": 68,
     "pages": [
       "/cas-usages/finance-comptabilite",
       "/cas-usages/rh",
@@ -2780,6 +2800,8 @@ export const REAL_SECTION_USAGE: Record<string, SectionUsageStat> = {
       "/ressources/guides/gemini",
       "/ressources/guides/grok",
       "/ressources/guides/hermes-agent",
+      "/ressources/guides/ia-image-entreprise",
+      "/ressources/guides/ia-video-entreprise",
       "/ressources/guides/installer-n8n",
       "/ressources/guides/llm-rag-dirigeant",
       "/ressources/guides/mcp-claude",

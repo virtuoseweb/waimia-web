@@ -493,7 +493,7 @@ const SUR_MESURE: MegaMenuSection = {
 
 // ─── MODÈLES IA · remplace Formations (décision du 11 décembre 2026) : les formations sont
 // rangées sous leur sujet (Claude, Automatisation, Agents IA) et restent au pied de page.
-// Colonnes par type de modèle. Image et vidéo viendront avec leurs pages piliers.
+// Colonnes par modalité (décision de Simon du 11 décembre 2026) : LLM, image, vidéo, audio.
 const MODELES_IA: MegaMenuSection = {
   parent: 'modeles-ia',
   label: { fr: 'Modèles IA', en: 'AI models' },
@@ -502,8 +502,8 @@ const MODELES_IA: MegaMenuSection = {
     '/services/integration-mistral-ai',
   ],
   lead: {
-    fr: 'Claude, ChatGPT, Gemini ou Mistral : le modèle qui convient à la tâche, branché à vos outils.',
-    en: 'Claude, ChatGPT, Gemini or Mistral: the model that fits the task, connected to your tools.',
+    fr: 'Texte, image, vidéo ou voix : le modèle qui convient à la tâche, branché à vos outils.',
+    en: 'Text, image, video or voice: the model that fits the task, connected to your tools.',
   },
   columns: [
     {
@@ -519,22 +519,30 @@ const MODELES_IA: MegaMenuSection = {
       ],
     },
     {
+      kicker: { fr: 'IA IMAGE', en: 'IMAGE AI' },
+      title: { fr: 'Images', en: 'Images' },
+      links: [
+        { label: { fr: 'IA image en entreprise', en: 'Image AI at work' }, href: '/ressources/guides/ia-image-entreprise', description: { fr: 'Outils, prix, droits et marquage', en: 'Tools, pricing, rights and labelling' } },
+        { label: { fr: 'IA marketing', en: 'AI marketing' }, href: '/services/ia-marketing', description: { fr: 'Contenus et visuels, avec relecture', en: 'Content and visuals, with review' } },
+        { label: { fr: 'Image publicitaire IA : quelle mention', en: 'AI ad images: which label' }, href: '/blog/ai-act-article-50-images-publicitaires', description: { fr: 'L\'article 50 de l\'AI Act', en: 'Article 50 of the AI Act' } },
+      ],
+    },
+    {
+      kicker: { fr: 'IA VIDÉO', en: 'VIDEO AI' },
+      title: { fr: 'Vidéo', en: 'Video' },
+      links: [
+        { label: { fr: 'IA vidéo en entreprise', en: 'Video AI at work' }, href: '/ressources/guides/ia-video-entreprise', description: { fr: 'Génération, avatars, consentement', en: 'Generation, avatars, consent' } },
+        { label: { fr: 'Publicité en ligne', en: 'Online advertising' }, href: '/services/publicite-en-ligne', description: { fr: 'Google Ads et Meta Ads, au ROI', en: 'Google Ads and Meta Ads, ROI-driven' } },
+        { label: { fr: 'Formation IA marketing', en: 'AI marketing training' }, href: '/blog/formation-ia-marketing-pme', description: { fr: 'Le programme à exiger', en: 'The curriculum to demand' } },
+      ],
+    },
+    {
       kicker: { fr: 'IA AUDIO', en: 'AUDIO AI' },
       title: { fr: 'Voix et audio', en: 'Voice and audio' },
       links: [
         { label: { fr: 'Agent vocal IA', en: 'AI voice agent' }, href: '/services/agent-vocal-ia', description: { fr: 'Répondre au téléphone, qualifier, transférer', en: 'Answer calls, qualify, hand over' } },
         { label: { fr: 'Transcrire les réunions avec l\'IA', en: 'Transcribing meetings with AI' }, href: '/blog/transcription-reunions-ia-salaries', description: { fr: 'Ce que l\'employeur doit faire avant', en: 'What the employer must do first' } },
         { label: { fr: 'Claude Meetings en PME', en: 'Claude Meetings in an SME' }, href: '/blog/claude-meetings-pme', description: { fr: 'Réglages et information à prévoir', en: 'Settings and notice to plan' } },
-      ],
-    },
-    {
-      kicker: { fr: 'COMPARER', en: 'COMPARE' },
-      title: { fr: 'Pour choisir', en: 'To choose' },
-      links: [
-        { label: { fr: 'Quelle IA pour une PME ?', en: 'Which AI for an SME?' }, href: '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme', description: { fr: 'ChatGPT, Claude, Gemini, Perplexity côte à côte', en: 'ChatGPT, Claude, Gemini, Perplexity side by side' } },
-        { label: { fr: 'Offres équipe : Claude, ChatGPT, Mistral', en: 'Team plans: Claude, ChatGPT, Mistral' }, href: '/blog/claude-chatgpt-mistral-offres-equipe', description: { fr: 'Prix par siège et données', en: 'Per-seat pricing and data' } },
-        { label: { fr: 'Prix des LLM : API comparées', en: 'LLM pricing: APIs compared' }, href: '/ressources/outils/prix-llm-pme', description: { fr: 'Claude, GPT, Gemini, Mistral', en: 'Claude, GPT, Gemini, Mistral' } },
-        { label: { fr: 'LLM et RAG pour un dirigeant', en: 'LLM and RAG for a business owner' }, href: '/ressources/guides/llm-rag-dirigeant', description: { fr: 'Les définitions utiles', en: 'The useful definitions' } },
       ],
     },
   ],

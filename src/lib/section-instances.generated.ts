@@ -493,6 +493,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 1,
+      "label": "Simon Beros",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -5245,6 +5263,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 2,
+      "label": "#2",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -8889,6 +8925,87 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 8,
+      "label": "#8",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 3,
+      "label": "#3",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 5,
+      "label": "#5",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 6,
+      "label": "#6",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 7,
+      "label": "#7",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -11845,6 +11962,26 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 4,
+      "label": "Six générateurs d'images, et ce que chaque éditeur dit de vos droits et de vos données",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 4,
+      "label": "Quatre éditeurs, trois familles : ce que leurs pages affichent",
+      "variant": "editorial",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -13984,6 +14121,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 14,
+      "label": "Questions fréquentes sur l'IA image en entreprise",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 13,
+      "label": "Questions fréquentes sur la vidéo IA en entreprise",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -16062,6 +16217,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 15,
+      "label": "Vos équipes génèrent peut-être déjà des images : faites le point en 45 minutes.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 14,
+      "label": "Une première vidéo IA utile, consentements en règle : faisons le point en 45 minutes.",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -18043,6 +18216,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 0,
+      "label": "IA image en entreprise : le guide pour une PME française",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 0,
+      "label": "IA vidéo en entreprise : générateurs et avatars pour une PME",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -19383,6 +19574,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 12,
       "label": "Avant de choisir un moteur d'agent : écrivez les règles. Recevez le modèle de charte IA en PDF",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 11,
+      "label": "Les images IA sont ouvertes à l'équipe : écrivez ce qu'on peut en faire, recevez le modèle en PDF",
+      "background": "ink"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 10,
+      "label": "Visages, voix, mentions : écrivez la règle avant la première vidéo, recevez le modèle en PDF",
       "background": "ink"
     },
     {
@@ -21279,6 +21488,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 9,
+      "label": "Mettre l'IA image en route dans l'équipe : quatre étapes, dans cet ordre",
+      "background": "paper-3"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 8,
+      "label": "Une première vidéo IA utile en quatre étapes",
+      "background": "paper-3"
+    },
+    {
+      "collection": "guides",
       "file": "guides/mesurer-visibilite-ia-chatgpt.json",
       "slug": "mesurer-visibilite-ia-chatgpt",
       "route": "/ressources/guides/mesurer-visibilite-ia-chatgpt",
@@ -23018,6 +23245,42 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
     },
     {
       "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 12,
+      "label": "Les services",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 13,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 11,
+      "label": "Les services",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 12,
+      "label": "Pour aller plus loin",
+      "background": "paper-2"
+    },
+    {
+      "collection": "guides",
       "file": "guides/installer-claude-code.json",
       "slug": "installer-claude-code",
       "route": "/ressources/guides/installer-claude-code",
@@ -24009,6 +24272,24 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "route": "/ressources/guides/hermes-agent",
       "index": 13,
       "label": "Hermes en PME : à confier, à ne pas confier",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-image-entreprise.json",
+      "slug": "ia-image-entreprise",
+      "route": "/ressources/guides/ia-image-entreprise",
+      "index": 10,
+      "label": "L'IA image pour votre entreprise : le bon choix, ou pas",
+      "background": "paper"
+    },
+    {
+      "collection": "guides",
+      "file": "guides/ia-video-entreprise.json",
+      "slug": "ia-video-entreprise",
+      "route": "/ressources/guides/ia-video-entreprise",
+      "index": 9,
+      "label": "La vidéo IA pour votre entreprise : le bon choix, ou pas",
       "background": "paper"
     },
     {
