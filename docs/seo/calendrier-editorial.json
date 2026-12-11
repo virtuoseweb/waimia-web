@@ -3647,7 +3647,7 @@
     {
       "type": "article",
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
       "resultat": null,
       "id": "idee-portail-achat-questionnaire-securite",
@@ -3655,12 +3655,21 @@
       "requeteCible": "questionnaire sécurité portail fournisseur",
       "intention": "Savoir comment répondre quand le questionnaire du client vit dans un portail d'achat.",
       "urlCible": "/blog/questionnaire-securite-portail-achat",
-      "angle": "Hypothèse à vérifier par la SERP : aucune des pages lues le 7 novembre 2026 ne traite le cas du portail ; méthode d export, de bibliothèque de réponses et de recollage, sans accès d'un agent au portail.",
+      "angle": "Recherche du 11 décembre 2026 : les premiers résultats (orbiqhq.com, secureframe.com, leto.legal, ayinedjimi-consultants.fr, mitratech.com) restent génériques et vendent leur outil ; tensoria.fr cite les portails (Ariba, EcoVadis, Coupa) sans méthode ; ayinedjimi-consultants.fr présente à tort le ReCyF de l'ANSSI comme le questionnaire fournisseur standard. Apport : ce que SAP Ariba, Coupa Sourcing, Coupa Risk Assess et CyberVadis permettent vraiment (export, import, pièces jointes, pièges documentés), méthode en sept étapes hors du portail, consigne qui respecte le format du portail (valeurs permises, limites, barre verticale), refus argumenté d'un agent dans le portail, correction sur le ReCyF. Aucune offre nouvelle.",
       "sourcesALire": [
-        "Premiers résultats de « questionnaire sécurité portail fournisseur »",
-        "Documentation publique des portails cités par les clients"
+        "https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf (lu le 11 décembre 2026)",
+        "https://help.sap.com/doc/7a3fa99980684edebfea9d6cdfe16b71/2608/en-US/EventManagement.pdf (lu le 11 décembre 2026)",
+        "https://compass.coupa.com/en-us/products/product-documentation/supplier-resources/for-suppliers/coupa-supplier-portal/set-up-the-csp/sourcing/participate-in-a-sourcing-event (lu le 11 décembre 2026)",
+        "https://www.jlpsuppliers.com/content/dam/jlpsup/pdfs/A%20Supplier%E2%80%99s%20Guide%20to%20Completing%20a%20Risk%20Assessment%20Questionnaire%20in%20Coupa.pdf (lu le 11 décembre 2026)",
+        "https://help.cybervadis.com/en/articles/15304479-what-does-the-assessment-process-look-like (lu le 11 décembre 2026)",
+        "https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/directives-nis-nis2-et-dispositif-saiv/directive-nis-2/ (lu le 11 décembre 2026)",
+        "https://ayinedjimi-consultants.fr/articles/repondre-questionnaire-fournisseur-cyber-nis2-guide (lu le 11 décembre 2026)",
+        "https://www.orbiqhq.com/fr/glossaire/questionnaire-securite (lu le 11 décembre 2026)",
+        "https://www.leto.legal/guides/6-astuces-pour-repondre-questionnaires-de-securite (lu le 11 décembre 2026)",
+        "https://secureframe.com/fr-fr/blog/security-questionnaire (lu le 11 décembre 2026)",
+        "https://tensoria.fr/blog/repondre-questionnaires-clients-securite-ia (concurrent) (lu le 11 décembre 2026)"
       ],
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/questionnaire-securite-portail-achat, requête « questionnaire sécurité portail fournisseur » : 0 impression au 11 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "origine": "Recherche du 7 novembre 2026 pour /blog/questionnaire-securite-ia : la question « peut-on remplir directement un portail acheteur ? » revient, aucune page lue n'y répond ; relevé par le relecteur sceptique."
     },
     {
@@ -5057,6 +5066,64 @@
         "Code du travail, article L6315-1 (à lire)"
       ],
       "origine": "Recherche du 10 décembre 2026 pour idee-ia-entretiens-annuels-cse-rgpd : la CNIL met en garde contre la confusion entre les deux entretiens ; prefectures-regions.gouv.fr publie des consignes d'IA pour préparer l'entretien professionnel (titre relevé dans la SERP)."
+    },
+    {
+      "id": "actu-2026-12-11-gemini-agent-minis",
+      "type": "article",
+      "titreProvisoire": "Gemini agent et minis dans Google Workspace : ce qu'une PME doit décider avant d'activer",
+      "requeteCible": "gemini agent minis workspace",
+      "intention": "Savoir ce que Google a lancé dans Workspace le 9 décembre 2026 et quels réglages décider avant de l'ouvrir.",
+      "urlCible": "/blog/gemini-agent-minis-workspace-pme",
+      "angle": "Actualité (runbook 4.0) : les articles français lus le 11 décembre 2026 (Numerama, LeMagIT, Blog du Modérateur, Frandroid, Clubic) restent au niveau de l'annonce. Apport : ce que l'aide administrateur de la bêta dit et que l'annonce tait (régions de données, Vault, DLP, désactivation, agents non restaurables), classé selon Business Standard et Business Plus, mini d'équipe traité comme une identité à gouverner, procédure du lundi pour l'administrateur ou l'infogérant.",
+      "sourcesALire": [
+        "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace (lu le 11 décembre 2026)",
+        "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ (lu le 11 décembre 2026)",
+        "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent (lu le 11 décembre 2026)",
+        "https://knowledge.workspace.google.com/p/gemini-agent-beta (lu le 11 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/gemini-agent-minis-workspace-pme, requête « gemini agent minis workspace » : 0 impression au 11 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
+      "resultat": null,
+      "origine": "Veille du 11 décembre 2026 : flux Blog du Modérateur et Journal du Net (9 et 10 décembre), annonce primaire de Google du 9 décembre 2026 ; aucun contenu du site sur Gemini agent ni les minis (grep de src/content)."
+    },
+    {
+      "id": "w50-revision-claude-duet-disponibilite",
+      "type": "révision",
+      "titreProvisoire": "Révision : Claude Duet sort de l'aperçu de recherche, sans la France",
+      "requeteCible": "claude duet france",
+      "intention": "Savoir si Claude Duet est disponible en France et sur Team.",
+      "urlCible": "/blog/claude-duet-france-acces-rgpd",
+      "angle": "Runbook 4.1 règle 4 et 4.0 point 5 : l'annonce d'Anthropic du 10 décembre 2026 rend fausses les mentions « aperçu de recherche », « liste d'attente », « États-Unis d'abord » et « Team exclu » sur sept pages (France et RGPD, guide Duet, Duet ou Cowork, coût d'un agent toujours actif, guide IA PME 2026, service agents IA, calendrier des sorties). Disponibilité dans plus de 150 pays sauf EEE, Royaume-Uni et Suisse ; Team inclus ; Enterprise en bêta privée.",
+      "sourcesALire": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted (lu le 11 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : la mention « sauf dans l'Espace économique européen » servie en production sur /blog/claude-duet-france-acces-rgpd.",
+      "resultat": null,
+      "origine": "Annonce d'Anthropic du 10 décembre 2026 (claude.com/blog), relevée par la veille du 11 décembre 2026."
+    },
+    {
+      "id": "idee-page-securite-publique-pme",
+      "type": "article",
+      "titreProvisoire": "Page sécurité publique d'une PME : ce qu'on peut y mettre pour recevoir moins de questionnaires",
+      "requeteCible": "trust center pme",
+      "intention": "Savoir si publier ses mesures de sécurité évite une partie des questionnaires clients, et quoi publier sans s'exposer.",
+      "urlCible": "/blog/page-securite-publique-pme",
+      "angle": "Hypothèse à vérifier par la SERP : les pages qui en parlent (orbiqhq.com) vendent un outil de trust center ; aucune ne dit ce qu'une PME sans certification peut publier, ni ce qu'il ne faut pas publier.",
+      "sourcesALire": [
+        "Premiers résultats de « trust center pme » et « page sécurité fournisseur »",
+        "https://www.orbiqhq.com/fr/glossaire/questionnaire-securite (lu le 11 décembre 2026)"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Recherche du 11 décembre 2026 pour /blog/questionnaire-securite-portail-achat : orbiqhq.com présente les trust centers comme le moyen de réduire les questionnaires entrants ; question sans réponse pour une PME."
     }
   ]
 }

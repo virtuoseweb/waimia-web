@@ -9413,7 +9413,7 @@ export const SITE_PAGES: SitePage[] = [
       },
       {
         "type": "footer-cta-band",
-        "label": "Un agent qui travaille pour vous, sans attendre une liste d'attente.",
+        "label": "Un agent qui travaille pour vous, sans attendre l'ouverture de Duet en France.",
         "background": "ink"
       }
     ]
@@ -14596,6 +14596,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/gemini-agent-minis-workspace-pme",
+    "title": "Gemini agent et minis dans Google Workspace : ce qu'une PME doit décider avant d'activer",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/gemini-agent-minis-workspace-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/gems-gemini-competences-workspace",
     "title": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
     "group": "blog",
@@ -14934,6 +14943,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/questionnaire-securite-ia.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/questionnaire-securite-portail-achat",
+    "title": "Questionnaire de sécurité dans un portail fournisseur : préparer ses réponses hors du portail",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/questionnaire-securite-portail-achat.json",
     "editable": false,
     "sections": []
   },
@@ -16249,6 +16267,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/formation-ia-rh-pme",
       "/blog/forward-deployed-engineer",
       "/blog/fusionner-chatgpt-personnel-business",
+      "/blog/gemini-agent-minis-workspace-pme",
       "/blog/gems-gemini-competences-workspace",
       "/blog/geo-local-recommande-par-les-ia",
       "/blog/gpt-6-2-astra-sol-pme",
@@ -16287,6 +16306,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/plugin-make-claude",
       "/blog/poc-ou-mvp-differences-pme",
       "/blog/questionnaire-securite-ia",
+      "/blog/questionnaire-securite-portail-achat",
       "/blog/questions-editeur-logiciel-fonction-ia",
       "/blog/refonte-site-seo-sans-perdre-trafic",
       "/blog/registre-maitrise-ia-article-4",

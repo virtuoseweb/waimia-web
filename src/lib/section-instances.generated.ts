@@ -15850,7 +15850,7 @@ export const SECTION_INSTANCES: Record<string, SectionInstance[]> = {
       "slug": "claude-duet",
       "route": "/ressources/guides/claude-duet",
       "index": 21,
-      "label": "Un agent qui travaille pour vous, sans attendre une liste d'attente.",
+      "label": "Un agent qui travaille pour vous, sans attendre l'ouverture de Duet en France.",
       "background": "ink"
     },
     {
