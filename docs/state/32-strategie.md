@@ -1380,7 +1380,7 @@ Couples du top 10 sur une requête suivie et sous le seuil de 10 impressions : c
 - `/ressources/guides/claude-cowork` : « claude ai cowork », 7, 1 impression(s)
 - `/services/automatisation-n8n` : « n8n prix », 8, 1 impression(s)
 
-### 2.7 Cannibalisation GSC et CTR par tranche, base W50 (12 pages)
+### 2.7 Cannibalisation GSC, base W50 (12 pages)
 
 Base de deux des critères ajoutés le 11/12 au soir (« Trois critères s'ajoutent à la grille », `29-goal-excellence-pages.md:113`), numérotés 22 et 23 en section 5, mesurée sur l'export `docs/seo/data/2026-W50/gsc-performance.json`, 28 jours du 11/11 au 8/12, qui a la dimension requête × page (`byPageQuery` : page, requête, clics, impressions, CTR, position). Limite : les lignes requête × page ne portent que 74 % des impressions de la période (13 216 sur 17 748, requêtes anonymisées par Google) ; une cannibalisation sur une requête anonymisée n'est pas visible.
 
@@ -1401,7 +1401,16 @@ Cannibalisation : page servie dont la requête principale (1.3) reçoit des impr
 | `/blog/risques-claude-pme` | « risques claude pme » | `/blog/ai-act-pme-utilisatrice-ia` (2 impressions), `/blog/mods-claude-code-securite-pme` (2 impressions), `/ressources/comparatifs/claude-vs-chatgpt-pme` (1 impression), `/ressources/guides/claude-pme` (6 impressions) | `mods-claude-code-securite-pme` : exception top 10 de 2.6 ; les trois autres lient le billet avec cette ancre sans la placer en title ni en H1, lots P3 et P4 |
 | `/tarifs` | « tarif agence ia » | `/tarifs/marketing-digital` (2 impressions) | `/tarifs/marketing-digital` prend « tarif agence de communication digitale » (2.3) et lie `/tarifs`, lot P1 |
 
-CTR par tranche (contrôle Z) : pages de `byPage` regroupées par route, position moyenne pondérée par les impressions et arrondie au dixième, médiane des CTR des pages de la tranche ; pages protégées hors liste (« hors pages protégées », `29-goal-excellence-pages.md:46`). Base W50 : tranche 1 à 3 : 14 pages, médiane 0 %, 0 page sous la médiane hors pages protégées ; tranche 4 à 10 : 100 pages, médiane 0 %, 0 page sous la médiane hors pages protégées ; tranche 11 à 20 : 32 pages, médiane 0 %, 0 page sous la médiane hors pages protégées. Avec 73 clics sur 28 jours (total de la période), plus de la moitié des pages de chaque tranche n'a aucun clic : la médiane vaut 0 et aucune page n'est en dessous. Le critère 23 ne désigne donc aucune page à la base ; il est recalculé à chaque relevé J+28 et s'appliquera dès qu'une médiane deviendra positive. La décision de Simon n'est pas réinterprétée ici : un autre seuil (pages sans clic avec beaucoup d'impressions) demanderait une décision consignée en 29-.
+### 2.8 Title et description pour le clic, base W50 (2 pages)
+
+Règle de repli de la grille (« tant que cette médiane vaut 0 », `29-goal-excellence-pages.md:46`), critère 23 de la section 5 : une page servie, hors pages protégées, dont le CTR est sous la médiane de sa tranche de position reçoit un title et une description réécrits ; tant que la médiane d'une tranche vaut 0, la règle vise, dans les tranches 1 à 3 et 4 à 10, les pages qui ont au moins 50 impressions sur 28 jours et aucun clic. Mesure (contrôle Z) : pages de `byPage` regroupées par route, position moyenne pondérée par les impressions et arrondie au dixième, médiane des CTR des pages de la tranche.
+
+Base W50 : tranche 1 à 3 : 14 pages, médiane 0 %, 0 page sous la médiane hors pages protégées ; tranche 4 à 10 : 100 pages, médiane 0 %, 0 page sous la médiane hors pages protégées ; tranche 11 à 20 : 32 pages, médiane 0 %, 0 page sous la médiane hors pages protégées. Avec 73 clics sur 28 jours (total de la période), la médiane vaut 0 dans les trois tranches : la règle de repli s'applique aux tranches 1 à 3 et 4 à 10. Elle retient cinq pages ; trois sont protégées et gardent title et description (`/agence`, `/services`, `/implantations/strasbourg`, section 2.6). Restent deux pages, chacune rattachée à son lot. Aucune n'a de ligne dans `byPageQuery` : leurs impressions viennent de requêtes anonymisées, la réécriture vise donc leur requête principale de 1.3.
+
+| Page | Impressions W50 (`byPage`) | Clics | Lot | Moyen |
+| --- | --- | --- | --- | --- |
+| `/blog/connecter-claude-wordpress-shopify-mcp` | 65 | 0 | P4 | title et description réécrits pour le clic sur « claude et wordpress » (requête principale, 1.3), promesse concrète du billet en tête de la description ; relevé GSC à J+28 de la fusion |
+| `/ressources/comparatifs/mistral-vs-claude-pme` | 61 | 0 | P3 | title et description réécrits pour le clic sur « mistral vs claude » (requête principale, 1.3), verdict du comparatif dans la description ; relevé GSC à J+28 de la fusion |
 
 ## 3. Ordre canonique des sections par type
 
@@ -1904,7 +1913,7 @@ Un critère est prouvé quand une mutation connue fait rougir son instrument. Si
 | 20 | Marketing | Le formulaire ou le lead magnet aboutit | e2e sur le build servi, faux Resend | route d'API cassée | non jouée |
 | 21 | Design | « La page atteint la cible de la fiche de son type » dans `33-refonte-visuelle.md` (`29-goal-excellence-pages.md:37`) | captures du build servi à 1440 et 390×844, fiche du type dans 33-, `verifie.mjs` de 33- ; juge de style | photo absente sous le CTA d'une page dont la fiche la demande | jouée par 33-, pas par ce document : « photo de Simon à 8821 px du CTA », exit 1 sur l'accueil (`33-refonte-visuelle.md:1078`) ; le reste de la fiche : relecture sur captures |
 | 22 | SEO | « Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page » (`29-goal-excellence-pages.md:45`) | contrôle K (annexe B) : liste de 2.7 recalculée sur la base W50 ; sur le site, après chaque fusion : script (7) de L0 sur l'export de la semaine | page cannibalisée retirée de 2.7 | K jouée (F92) ; script : non jouée (n'existe pas encore) |
-| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : pages, médiane et pages sous la médiane par tranche, recalculées sur la base W50 ; registre | compte d'une tranche modifié | Z jouée (F93) ; à la base, la médiane est nulle dans les trois tranches (2.7) : le critère ne désigne aucune page |
+| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : tranches, médianes et liste nominative de 2.8 recalculées sur la base W50 (règle de repli tant que la médiane vaut 0) ; sur le site, après chaque fusion : script (7) de L0 ; registre | page désignée retirée de 2.8 ; impressions modifiées ; compte d'une tranche modifié | Z jouée (F93, F96, F97) ; script : non jouée (n'existe pas encore) |
 
 Sorties des instruments du dépôt (lecture seule, 11/12/2026), commandes imprimées en entier. Ces sorties sont figées : la commande `has()` lit `s90-measure.py`, hors suivi git, dans le dossier principal du dépôt ; elle ne se rejoue pas sur un clone, et l'annexe B n'en dépend pas.
 
@@ -2016,7 +2025,7 @@ $ shasum $AV/dist/client/$F
 
 Modèles d'abord, puis pages par valeur (« Modèles canoniques », « Pages une à une, par valeur », `29-goal-excellence-pages.md:76-77`). Une branche et une PR par lot, trois workers au plus, un build à la fois. Chaque lot finit par le juge sur le build servi ; un lot ne commence que si ses entrées existent. Les lots de pages appliquent la table 2.2 page par page ; une page protégée garde title, H1 et requête. Chaque lot finit par sa consignation : une ligne par élément (10/10, bloqué ou écarté) dans `docs/state/30-registre-excellence.md` et dans le registre R3 du Drive (« consigné dans `docs/state/30-registre-excellence.md` et dans le registre R3 », `29-goal-excellence-pages.md:11`). Trois PR ouvertes attendent la relecture de Simon et ne sont pas fusionnées par nous : #330 (relance J+3), #339 (avis d'outils J6, `entrants-contextuels-reference.json`, `src/lib/internal-mesh.ts`, `agent-ia-gratuit`, `n8n-vs-make`, et trois billets nouveaux : `dust-avis-prix`, `make-avis-prix`, `microsoft-365-copilot-avis-prix`), #344 (estimateur, `pricing.ts`, `developpement-sur-mesure.json`, et des fichiers que réécrit `gen:section-aggregate` : `section-*.generated.ts`, `sections.generated.ts`, `section-order.json`). Tout lot qui lance `gen:section-aggregate` dépend donc de #344 : L9a à L9g ici, V1 et V2 de `33-refonte-visuelle.md` (report dans 33-). Un lot qui touche leurs fichiers attend leur fusion, ou se rebase dessus avant de commencer (colonne « Dépend de »).
 
-Règle des lots de page : « un lot de page est à 10/10 quand son lot L et son lot V sont fusionnés et jugés ensemble ». V0 (instruments) et V1 (règles globales et heroes) de `docs/state/33-refonte-visuelle.md` sont prérequis de L2 à L7e. Chaque lot L de page sort sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; les critères 10 à 13 et 21 se jugent avec son lot V, qui ne dépend d'aucun lot L : aucun cycle. Chaque fusion d'un lot de pages ouvre un relevé GSC à J+28 contre la base W50 : impressions, clics et position de chaque page touchée, cannibalisation et CTR par tranche (2.7) ; une page qui recule sur sa requête cible repart dans la boucle (« Les résultats sont notés aussi », `29-goal-excellence-pages.md:114`). Les lots P dépendent des lots V de leurs modèles. Paires (colonne « Jugé avec » de la section 4 de 33-, en révision ; cette table fait foi pour 32-) :
+Règle des lots de page : « un lot de page est à 10/10 quand son lot L et son lot V sont fusionnés et jugés ensemble ». V0 (instruments) et V1 (règles globales et heroes) de `docs/state/33-refonte-visuelle.md` sont prérequis de L2 à L7e. Chaque lot L de page sort sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; les critères 10 à 13 et 21 se jugent avec son lot V, qui ne dépend d'aucun lot L : aucun cycle. Chaque fusion d'un lot de pages ouvre un relevé GSC à J+28 contre la base W50 : impressions, clics et position de chaque page touchée, cannibalisation (2.7) et CTR par tranche (2.8) ; une page qui recule sur sa requête cible repart dans la boucle (« Les résultats sont notés aussi », `29-goal-excellence-pages.md:114`). Les lots P dépendent des lots V de leurs modèles. Paires (colonne « Jugé avec » de la section 4 de 33-, en révision ; cette table fait foi pour 32-) :
 
 | Lot L | Lot V jugé avec |
 | --- | --- |
@@ -2035,7 +2044,7 @@ Règle des lots de page : « un lot de page est à 10/10 quand son lot L et son 
 
 | Lot | Dépend de | Contenu | Pages | Fichiers | Critères visés | Preuve de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
-| L0 | - | Instruments et recettes. (1) `scripts/check-requete-page.mjs` : lit la table 2.2 de ce fichier (puis `keywords.json` après L1) et vérifie, page par page sur `dist/client`, title de 60 caractères au plus, requête dans le title, le H1 et les 100 premiers mots (normalisation et pluriels de `has()` de s90) ; falsification sur une copie de `dist/` : H1 privé de la requête, title de 61 caractères. (2) `s90-measure.py` versionné dans `scripts/` (aujourd'hui sous `tasks/`, ignoré par git, `.gitignore:67`), relu sur 2.2 au lieu de la colonne `final` de S45 ; d'ici là, l'écart de la section 5 est déclaré. (3) Contrôle du CTA principal sur `dist/` d'après 1.3. (4) Notes de `LANDING_SLOTS` et G3 conformes aux décisions. (5) `market-cases` au bloc preuve n° 1 de `service-g1`. (6) Falsifications non jouées ; étalonnage du juge sur une page piégée. (7) `scripts/gsc-cannibalisation-ctr.mjs` : relit l'export GSC de la semaine (`byPageQuery`, `byPage`) et rend les deux listes de 2.7 (cannibalisation, CTR sous la médiane par tranche), pour les relevés à J+28 ; falsification sur une copie de l'export | aucune page publiée | `scripts/`, `src/data/page-recipes.json` (G3), `src/lib/templates/landing.ts` (`LANDING_SLOTS`) | 1, 2, 3, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 20 | chaque instrument rougit sur sa mutation ; le juge relève les neuf pièges |
+| L0 | - | Instruments et recettes. (1) `scripts/check-requete-page.mjs` : lit la table 2.2 de ce fichier (puis `keywords.json` après L1) et vérifie, page par page sur `dist/client`, title de 60 caractères au plus, requête dans le title, le H1 et les 100 premiers mots (normalisation et pluriels de `has()` de s90) ; falsification sur une copie de `dist/` : H1 privé de la requête, title de 61 caractères. (2) `s90-measure.py` versionné dans `scripts/` (aujourd'hui sous `tasks/`, ignoré par git, `.gitignore:67`), relu sur 2.2 au lieu de la colonne `final` de S45 ; d'ici là, l'écart de la section 5 est déclaré. (3) Contrôle du CTA principal sur `dist/` d'après 1.3. (4) Notes de `LANDING_SLOTS` et G3 conformes aux décisions. (5) `market-cases` au bloc preuve n° 1 de `service-g1`. (6) Falsifications non jouées ; étalonnage du juge sur une page piégée. (7) `scripts/gsc-cannibalisation-ctr.mjs` : relit l'export GSC de la semaine (`byPageQuery`, `byPage`) et rend la liste de 2.7 (cannibalisation) et celle de 2.8 (CTR sous la médiane par tranche ou, tant qu'une médiane vaut 0, pages des tranches 1 à 10 avec au moins 50 impressions et aucun clic, hors pages protégées), pour les relevés à J+28 ; falsification sur une copie de l'export | aucune page publiée | `scripts/`, `src/data/page-recipes.json` (G3), `src/lib/templates/landing.ts` (`LANDING_SLOTS`) | 1, 2, 3, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 20 | chaque instrument rougit sur sa mutation ; le juge relève les neuf pièges |
 | L1 | L0 | Requêtes : `keywords.json` et la carte thématique alignés sur la table 2.2, en PR dédiée (6/12) | toutes (données) | `docs/seo/keywords.json`, `docs/seo/carte-thematique-waimia.csv` | 1, 4 | annexe B rejouée sur le fichier mis à jour ; `check-requete-page.mjs` lit `keywords.json` |
 | L2 | L0, V0, V1, #344 (fusion ou rebase avant de commencer) | Modèle service (G1 étendu à toutes les pages de service et de formation) | témoin `/services/automatisation-make` | `src/data/page-recipes.json`, `src/content/services/`, `src/content/formations/` | 1 à 9, 14 à 20 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V4 sur le témoin ; `check-page-rhythm` vert sur la liste étendue |
 | L3 | L0, V0, V1, L9b, L9c, #339 (fusion ou rebase avant de commencer) | Modèle essay : emplacement de réponse directe, clôture selon l'étape ; actualités Claude : clôture par l'offre en ligne `/services/licences-claude-team-enterprise` (D30) | témoin `/blog/agent-ia-gratuit` | `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17 | juge sur les critères hors design (1 à 9, 14 à 20, 22, 23) ; 10/10 complet jugé avec V5 sur le témoin |
@@ -2159,7 +2168,7 @@ Garde d'entrée vide (contrôle B) : la sortie s'affiche sur l'erreur standard e
 
 Une ligne par contrôle. Deuxième colonne : ce que le code vérifie, écrit d'après le code ci-dessous. Troisième colonne : ce qu'il ne vérifie pas, et le moyen de le vérifier à la main ; « rien de plus » quand la condition est la décision entière. Une phrase du corps qui nomme un contrôle ne lui prête rien au-delà de sa deuxième colonne.
 
-Garantie de la grille (29-, section 2, 23 critères depuis le 11/12 au soir) : aucun critère ne perd son instrument. Les promesses réduites en v6 (V, N, G, A-D7, A-D28) ne sont l'instrument unique d'aucun critère : V partage le critère 1 avec Q1 à Q8, P6 et W (F5 à F11, F20 à F24) ; A-D7 et A-D28 touchent les critères 15 et 18, jugés en relecture avec l'étalonnage du lot L0 ; G et N ne sont attachés à aucun critère. Instrument qui peut échouer, par critère (section 5) : 1 Q1 à Q8, P6, W ; 2 `check-head` (mutation à 161 caractères jouée) ; 3 `check-jsonld` (FAQPage doublé, joué) ; 4 R (F16, F88) ; 5 M (F27), `juger` ; 6 `assessPage` (joué) ; 7 relecture piégée ; 8 `check-jsonld` (`author` retiré, joué) ; 9 relecture piégée ; 10 captures et styles calculés (non joué) ; 11 `getBoundingClientRect` (non joué) ; 12 O (F79, F80), `assessPage` ; 13 relecture piégée ; 14 E (F14), `scanText` ; 15 relecture piégée ; 16 relecture piégée ; 17 P1 à P5, F1, F3 (F1 à F4, F38, F41) ; 18 relecture piégée ; 19 A-D11 (F18), A-D10, `assessPage` ; 20 e2e sur le build servi (non joué) ; 21 `verifie.mjs` de 33- (critère photo, exit 1 joué par 33-) et juge de style ; 22 K (F92), script (7) de L0 (non joué) ; 23 Z (F93), script (7) de L0 (non joué).
+Garantie de la grille (29-, section 2, 23 critères depuis le 11/12 au soir) : aucun critère ne perd son instrument. Les promesses réduites en v6 (V, N, G, A-D7, A-D28) ne sont l'instrument unique d'aucun critère : V partage le critère 1 avec Q1 à Q8, P6 et W (F5 à F11, F20 à F24) ; A-D7 et A-D28 touchent les critères 15 et 18, jugés en relecture avec l'étalonnage du lot L0 ; G et N ne sont attachés à aucun critère. Instrument qui peut échouer, par critère (section 5) : 1 Q1 à Q8, P6, W ; 2 `check-head` (mutation à 161 caractères jouée) ; 3 `check-jsonld` (FAQPage doublé, joué) ; 4 R (F16, F88) ; 5 M (F27), `juger` ; 6 `assessPage` (joué) ; 7 relecture piégée ; 8 `check-jsonld` (`author` retiré, joué) ; 9 relecture piégée ; 10 captures et styles calculés (non joué) ; 11 `getBoundingClientRect` (non joué) ; 12 O (F79, F80), `assessPage` ; 13 relecture piégée ; 14 E (F14), `scanText` ; 15 relecture piégée ; 16 relecture piégée ; 17 P1 à P5, F1, F3 (F1 à F4, F38, F41) ; 18 relecture piégée ; 19 A-D11 (F18), A-D10, `assessPage` ; 20 e2e sur le build servi (non joué) ; 21 `verifie.mjs` de 33- (critère photo, exit 1 joué par 33-) et juge de style ; 22 K (F92), script (7) de L0 (non joué) ; 23 Z (F93, F96, F97), script (7) de L0 (non joué).
 
 | Contrôle | Ce qu'il vérifie | Ce qu'il ne vérifie pas |
 | --- | --- | --- |
@@ -2203,7 +2212,7 @@ Garantie de la grille (29-, section 2, 23 critères depuis le 11/12 au soir) : a
 | SM | Le sitemap du build de `main` (worktree `audit-visuel`) égale les lignes servies « oui » du registre. | Un build de la branche ; vérifié à la main, moyen : `check-sitemap` au lot. |
 | SMr | Repli : les JSON de `src/content` sans noindex ni brouillon, à la route déduite du préfixe du registre, égalent les lignes « oui ». | Les pages bespoke, hors champ ; vérifié à la main, moyen : SM. |
 | K | Les pages de 2.7 sont exactement les pages servies de 1.3 dont la requête principale, à la requête exacte, a des impressions dans `byPageQuery` de GSC W50 sur une autre page servie ; pour chacune, les routes écrites en colonne 3 sont exactement ces autres pages ; l'en-tête porte le compte. | Les variantes de la requête (pluriel, ordre des mots), les requêtes anonymisées, les nombres d'impressions écrits (lus par G) et la justesse du traitement ; vérifié à la main, moyen : relecture de 2.7, puis le script (7) de L0 à chaque relevé. |
-| Z | Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : nombre de pages de `byPage` W50 dont la position moyenne pondérée, arrondie au dixième, tombe dans la tranche ; médiane de leurs CTR ; nombre de pages sous cette médiane hors pages protégées ; les trois valeurs écrites en 2.7 sont égales. | La liste nominative (vide à la base) et la réécriture des titles ; vérifié à la main, moyen : le script (7) de L0 et le registre au relevé J+28. |
+| Z | Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : nombre de pages de `byPage` W50 dont la position moyenne pondérée, arrondie au dixième, tombe dans la tranche ; médiane de leurs CTR ; nombre de pages sous cette médiane hors pages protégées ; les trois valeurs écrites en 2.8 sont égales. Liste nominative de 2.8 : exactement les pages servies, hors pages protégées, sous la médiane de leur tranche, plus, dans chaque tranche 1 à 3 ou 4 à 10 dont la médiane vaut 0, celles qui ont au moins 50 impressions et aucun clic ; pour chacune, impressions et clics écrits égaux à `byPage`, et un lot P1 à P5 présent en 6.2 ; l'en-tête porte le compte. | Que le lot convienne et que la réécriture soit faite ; vérifié à la main, moyen : le script (7) de L0 et le registre au relevé J+28. |
 | A-D1 | « agence automatisation ia » vise `/services/systemes-operationnels-ia`. | Rien de plus. |
 | A-D2 | « agence ia » vise `/` ; `/agence-ia` n'est ni en 1.3 ni cible. | Rien de plus. |
 | A-D3 | « formation ia » vise `/formations`. | Rien de plus. |
@@ -3190,17 +3199,36 @@ def tranches_ctr():
         k = bp[pg(r["page"])]; n = k[1] + r["impressions"]
         k[2] = (k[2] * k[1] + r["position"] * r["impressions"]) / n if n else 0; k[0] += r["clicks"]; k[1] = n
     pp, out = set(protegees()), {}
+    srv = lambda u: u in REGR and REGR[u]["servie"]
     for a, z in TRANCHES:
-        L = [(u, c / i) for u, (c, i, p) in bp.items() if i > 0 and a - 0.5 <= round(p, 1) < z + 0.5]
-        med = sorted(x[1] for x in L)[len(L) // 2] if len(L) % 2 else sum(sorted(x[1] for x in L)[len(L) // 2 - 1:len(L) // 2 + 1]) / 2
-        out[(a, z)] = (len(L), med, sorted(u for u, c in L if c < med and u not in pp))
+        L = [(u, c / i, c, i) for u, (c, i, p) in bp.items() if i > 0 and a - 0.5 <= round(p, 1) < z + 0.5]
+        v = sorted(x[1] for x in L)
+        med = v[len(v) // 2] if len(v) % 2 else sum(v[len(v) // 2 - 1:len(v) // 2 + 1]) / 2
+        sous = sorted(u for u, ctr, c, i in L if ctr < med and u not in pp)
+        # règle de repli de 29-:46 : médiane nulle dans une tranche de 1 à 10 : au moins 50 impressions, aucun clic
+        repli = sorted(u for u, ctr, c, i in L if med == 0 and z <= 10 and i >= 50 and c == 0 and u not in pp)
+        out[(a, z)] = (len(L), med, sous, {u: bp[u] for u in sous + repli if srv(u)})
     return out
 def Z(doc):
-    b, e = bloc(doc, "### 2.7 "), []
-    for (a, z), (n, med, sous) in tranches_ctr().items():
+    b, e = bloc(doc, "### 2.8 "), []
+    vis = {}
+    for (a, z), (n, med, sous, d) in tranches_ctr().items():
+        vis.update(d)
         m = re.search(rf"tranche {a} à {z} : (\d+) pages, médiane ([\d,]+) %, (\d+) pages? sous la médiane hors pages protégées", b)
         if not m or int(m.group(1)) != n or abs(dec(m.group(2)) - round(med * 100, 2)) > 1e-9 or int(m.group(3)) != len(sous):
             e.append(f"tranche {a} à {z} : {n} pages, médiane {round(med * 100, 2)} %, {len(sous)} sous la médiane mesurées")
+    t = {tk(c[0]): c for c in lignes(b)}
+    lt = lots(doc)
+    e += [f"{u} désignée, absente de 2.8" for u in sorted(set(vis) - set(t))] + [f"{u} en 2.8, non désignée" for u in sorted(set(t) - set(vis))]
+    for u in sorted(set(t) & set(vis)):
+        c = t[u]
+        if c[1] != str(vis[u][1]) or c[2] != str(vis[u][0]):
+            e.append(f"{u} : {c[1]} impressions et {c[2]} clics écrits, {vis[u][1]} et {vis[u][0]} mesurés")
+        if not re.fullmatch(r"P[1-5]", c[3]) or c[3] not in lt:
+            e.append(f"{u} : lot {c[3]!r}")
+    m = re.search(r"### 2\.8 .*\((\d+) pages\)", doc)
+    if not m or int(m.group(1)) != len(vis):
+        e.append(f"compte de l'en-tête 2.8 ({len(vis)} mesurées)")
     return e
 def O(doc):
     # critère 12 : tout organism de la colonne « Type de section » du chapitre 3 a son exemption (ligne 12 de la section 5)
@@ -3267,7 +3295,7 @@ CONTROLES = [("P1", "une ligne par route, statut du registre", P1), ("P2", "une 
              ("R", "15 recommandations, raison sourcée", R), ("X", "renvois de sections et de lots, colonne Lot", X),
              ("O", "organisms du chapitre 3 exemptés (critère 12)", O), ("SM", "sitemap servi = registre", SM),
              ("SMr", "repli src/content = registre", lambda d: SM(d, repli=True)),
-             ("K", "2.7 : cannibalisation GSC W50 recalculée", K), ("Z", "2.7 : CTR par tranche W50 recalculé", Z)]
+             ("K", "2.7 : cannibalisation GSC W50 recalculée", K), ("Z", "2.8 : CTR par tranche et pages désignées W50", Z)]
 def ligne_de(doc, titre, pred):
     for l in bloc(doc, titre).splitlines():
         if pred(l):
@@ -3401,6 +3429,8 @@ FALSIFICATIONS = [
     ("F92", "page cannibalisée retirée de 2.7", "K", m_suppr("### 2.7 ", lambda l: l.startswith("| `/tarifs` |"))),
     ("F93", "compte de la tranche 4 à 10 modifié", "Z", lambda doc: remplacer(doc, "tranche 4 à 10 : 100 pages", "tranche 4 à 10 : 90 pages")),
     ("F94", "nombre suivi d'une virgule faux sur sa ligne citée (70 → 71)", "CITE", m_req("claude teams plan", "son volume 70, 31-:77", "son volume 71, 31-:77")),
+    ("F96", "page désignée retirée de 2.8", "Z", m_suppr("### 2.8 ", lambda l: l.startswith("| `/ressources/comparatifs/mistral-vs-claude-pme` |"))),
+    ("F97", "impressions d'une page désignée modifiées (65 → 56)", "Z", m_cellule("### 2.8 ", "| `/blog/connecter-claude-wordpress-shopify-mcp` |", 1, "56")),
     ("F95", "critère de design (21) visé par un lot L", "CY", lambda doc: remplacer(doc, "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17 |", "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17, 21 |")),
 ]
 if __name__ == "__main__":
@@ -3478,7 +3508,7 @@ O   organisms du chapitre 3 exemptés (critère 12) OK
 SM  sitemap servi = registre                   OK
 SMr repli src/content = registre               OK
 K   2.7 : cannibalisation GSC W50 recalculée   OK
-Z   2.7 : CTR par tranche W50 recalculé        OK
+Z   2.8 : CTR par tranche et pages désignées W50 OK
 F1  route doublée dans 1.3                       → P1       rougit : / en double
 F2  route non servie mise en découverte          → P3       rougit : /services/branding non servie hors du « hors funnel »
 F3  page de découverte avec CTA AUDIT            → P4       rougit : /ressources/guides/agent-ia-definition : AUDIT contraire à découve
@@ -3512,7 +3542,7 @@ F30 requête ajoutée aux thérapeutes              → A:A-D29  rougit : A-D29
 F31 D30 retirée de la ligne actualité            → A:A-D36  rougit : A-D36
 F32 « agence ia toulouse » envoyée à Lille       → W        rougit : « agence ia toulouse » : mots absents de /implantations/lille, san
 F33 volume ajouté faux : anthropic academy 2 500 → V        rougit : « anthropic academy » : volume 2 500 absent des lignes citées ['31
-F34 citation de la mauvaise ligne (25-:39 → :40) → CITE     rougit : l.1534 : « études du marché local sourcées, sans fa » absent de 25
+F34 citation de la mauvaise ligne (25-:39 → :40) → CITE     rougit : l.1543 : « études du marché local sourcées, sans fa » absent de 25
 F35 volume attribué à une ligne qui ne le porte pas → V        rougit : « prix claude » : volume 1 100 absent des lignes citées ['31-:92']
 F36 décision datée sans source qui la contient   → CITE     rougit : l.38 : « décision du 29/02 » sans ligne citée (ou titre de sa sect
 F37 ID de R1 inexistant                          → CITE     rougit : D77 de R1 absente de R1
@@ -3548,7 +3578,7 @@ F69 compte de l'en-tête 1.3 modifié              → C        rougit : en-têt
 F70 compte de types de l'introduction modifié    → C        rougit : introduction : registre de 396 lignes et 27 types
 F51 décision du 6/12 citée sur la ligne voisine  → CITE     rougit : l.534 : « décision du 6/12 » sans ligne citée (ou titre de sa sect
 F52 renvoi ancré décalé d'une ligne (26-:10 → :9) → CITE     rougit : l.1177 : « tu tranches et fais au mieux » absent de 26-reponses-si
-F53 ancre retirée d'un renvoi à 29-              → CITE     rougit : l.2059 : 29-goal-excellence-pages.md:97 sans ancre (extrait entre 
+F53 ancre retirée d'un renvoi à 29-              → CITE     rougit : l.2068 : 29-goal-excellence-pages.md:97 sans ancre (extrait entre 
 F71 guide servi retiré des « oui » du registre (en mémoire) → SMa      rougit : /ressources/guides/ia-image-entreprise servie, absente des lignes 
 F72 même retrait, repli src/content forcé        → SMb      rougit : /ressources/guides/ia-image-entreprise servie, absente des lignes 
 F73 page noindex de la source marquée « oui » (repli) → SMc      rougit : /demonstrations/site-web-intelligent « oui » au registre, non serv
@@ -3568,13 +3598,15 @@ F87 statut d'indexation de 1.3 contraire au registre → P1       rougit : /blog
 F86 exception du couple « n8n prix » retirée     → Q8       rougit : « n8n prix » (/services/automatisation-n8n, 8.0, 1 impr.) absente 
 F88 raison vidée sur une ligne bloquée de 6.3    → R        rougit : P05 M9 : bloquée sans raison sourcée
 F89 lot inexistant dans la colonne Lot de 6.3    → X        rougit : lot P42 absent
-F90 nombre de deux chiffres faux sur sa ligne citée (88 → 87) → CITE     rougit : l.1771 : 87 absent de 30-registre-excellence.md:55
+F90 nombre de deux chiffres faux sur sa ligne citée (88 → 87) → CITE     rougit : l.1780 : 87 absent de 30-registre-excellence.md:55
 F91 D23 retirée du lot L13                       → A:A-D44  rougit : A-D44
 F92 page cannibalisée retirée de 2.7             → K        rougit : /tarifs cannibalisée, absente de 2.7
 F93 compte de la tranche 4 à 10 modifié          → Z        rougit : tranche 4 à 10 : 100 pages, médiane 0.0 %, 0 sous la médiane mesur
 F94 nombre suivi d'une virgule faux sur sa ligne citée (70 → 71) → CITE     rougit : l.990 : 71 absent de 31-:77
+F96 page désignée retirée de 2.8                 → Z        rougit : /ressources/comparatifs/mistral-vs-claude-pme désignée, absente de
+F97 impressions d'une page désignée modifiées (65 → 56) → Z        rougit : /blog/connecter-claude-wordpress-shopify-mcp : 56 impressions et 0
 F95 critère de design (21) visé par un lot L     → CY       rougit : L3 vise un critère de design (1, 6, 7, 17, 21)
-Contrôles : 41/41 verts. Falsifications : 95/95 rougissent.
+Contrôles : 41/41 verts. Falsifications : 97/97 rougissent.
 À corriger au lot L0 (sources contraires aux décisions du 10/12) : landing.ts cite « garantie » 2 fois et « choix fermés » 1 fois.
 FIN : code 0
 ```
