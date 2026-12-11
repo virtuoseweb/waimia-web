@@ -136,3 +136,17 @@ Conséquences :
   Une animation nouvelle passe par le système existant (`.reveal*`, `data-*`) ou par une tâche DS dédiée, jamais par du code orphelin dans une page.
 - **Le plan de refonte** (`33-refonte-visuelle.md`) porte, par type de page, une direction de style et de motion : quoi animer, comment, et pourquoi c'est juste pour ce type.
 
+## 10. Décision de Simon du 11/12/2026 (nuit) : pages protégées et délégation des revues
+
+Sur les pages protégées dont la requête principale manque au title ou au H1 : « améliore si tu penses que c'est utile, sans risque ». Et sur les vérifications à la main : « je veux tout te déléguer ».
+
+Conséquences :
+
+- **Pages protégées.** Un changement de title, de H1 ou de description est permis quand il est utile et sans risque. Sans risque veut dire trois choses :
+  - la formulation de chaque requête du top 10 GSC reste dans le title et le H1, on ajoute sans retirer ;
+  - le changement passe par un lot nommé, avec mesure GSC requête par requête avant le changement ;
+  - au relevé J+28, si une requête du top 10 recule de plus de 3 positions, on revient en arrière.
+
+  Dans tous les autres cas, la section 5 s'applique.
+- **Revues à la main.** « À la main » veut dire vérifié contre les sources par un agent (le juge, un relecteur ou un worker), pas par Simon. Aucune vérification n'est renvoyée à Simon, sauf une décision qui lui appartient (montant, accord client, fait que seul lui connaît).
+
