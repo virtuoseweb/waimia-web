@@ -1,6 +1,6 @@
 # Stratégie du goal 10/10 : funnel, requêtes, sections, maillage, lots (11/12/2026)
 
-Section 3 bis du goal (`docs/state/29-goal-excellence-pages.md:53`). Source unique, pour le goal, de l'étape de chaque page, de sa requête cible, de l'ordre des sections par type, du maillage et de l'ordre des lots. Entrées : registre `30-registre-excellence.md` (394 lignes, 27 types et les fichiers non routés), recommandations `31-recos-ahrefs-semrush.md`, `docs/seo/keywords.json` (437 requêtes au 11/12), GSC sur 28 jours (`docs/seo/data/2026-W50/gsc-performance.json`), décisions de Simon (annexe A). Les tables des sections 1 et 2 sont produites depuis ces fichiers ; le contrôle de l'annexe B relit le texte de ce fichier et rougit au premier écart.
+Section 3 bis du goal (« La stratégie, jugée comme une page », `docs/state/29-goal-excellence-pages.md:53`). Source unique, pour le goal, de l'étape de chaque page, de sa requête cible, de l'ordre des sections par type, du maillage et de l'ordre des lots. Entrées : registre `30-registre-excellence.md` (394 lignes, 27 types et les fichiers non routés), recommandations `31-recos-ahrefs-semrush.md`, `docs/seo/keywords.json` (437 requêtes au 11/12), GSC sur 28 jours (`docs/seo/data/2026-W50/gsc-performance.json`), décisions de Simon (annexe A). Les tables des sections 1 et 2 sont produites depuis ces fichiers ; le contrôle de l'annexe B relit le texte de ce fichier et rougit au premier écart.
 
 Statut : proposée au juge le 11/12/2026. Rien n'est encore appliqué au site : chaque changement passe par un lot de la section 6.
 
@@ -10,18 +10,22 @@ Statut : proposée au juge le 11/12/2026. Rien n'est encore appliqué au site : 
 
 **Codes de CTA** :
 
-- `AUDIT` : réserver l'audit gratuit de 45 minutes. Lien `AUDIT_BOOKING_HREF` = `/contact?offer=audit-ia-pme&intent=audit` (`src/data/conversion.ts:13`), présentation sur `/audit-ia-pme` (`:14`), promesse `AUDIT_PROMISE` (`:22` et suivantes), décisions du 4/10 et du 15/10 (`:4`, `:15`).
+- `AUDIT` : réserver l'audit gratuit de 45 minutes. Lien `AUDIT_BOOKING_HREF` = `/contact?offer=audit-ia-pme&intent=audit` (`src/data/conversion.ts:13`), présentation sur `/audit-ia-pme` (`src/data/conversion.ts:14`), promesse `AUDIT_PROMISE` (`src/data/conversion.ts:22` et suivantes), décisions du 4/10 et du 15/10 (`src/data/conversion.ts:4`, `src/data/conversion.ts:15`).
 - `APPEL15` : appel de 15 minutes gratuit, `QUICK_CALL_HREF` (`src/lib/quick-call.ts:21`), compte et événement de `src/site.config.ts:65-67`. Les événements payants du compte principal ne sont jamais cités (`src/site.config.ts:62-63`).
 - `LEAD:<clé>` : lead magnet nommé, clé de `LEAD_MAGNETS` (`src/data/conversion.ts:100`). Par défaut, celui du silo de la page (`magnet` de `SILOS`, `src/data/taxonomies.ts`) ; le champ `lead_magnet` du JSON prime quand il existe.
 - `TARIFS` : `/tarifs`. `CONTACT` : formulaire de `/contact` (avec `offer` quand la page vend une offre précise). `AUCUN` : pas d'appel à l'action marchand.
 
-**CTA principal** : celui de la clôture de page, jugé par le critère 17 de la grille. Il suit l'étape : découverte → `LEAD`, considération → `AUDIT`, décision → `CONTACT` ou `TARIFS` (`29-goal-excellence-pages.md:40`). Pour les deux étapes que la grille ne nomme pas : après-vente/confiance → `AUDIT` (page qui rassure avant l'achat) ou `APPEL15` (après une conversion, ou page d'une personne), jamais un second formulaire ; hors funnel → `AUCUN`. **CTA de tête** : celui du hero. Sur les guides, comparatifs, diagnostics et billets, le hero porte `APPEL15` (tâche S94, `src/lib/quick-call.ts:6`, `src/components/templates/EssayTemplate.astro:117`) ; le CTA principal reste le lead magnet.
+**CTA principal** : celui de la clôture de page, jugé par le critère 17 de la grille. Il suit l'étape : découverte → `LEAD`, considération → `AUDIT`, décision → `CONTACT` ou `TARIFS` (« Un CTA principal accordé à l'étape du funnel », `29-goal-excellence-pages.md:40`). Pour les deux étapes que la grille ne nomme pas : après-vente/confiance → `AUDIT` (page qui rassure avant l'achat) ou `APPEL15` (après une conversion, ou page d'une personne), jamais un second formulaire ni `AUCUN` ; hors funnel → `AUCUN`. L'étape et le CTA de chaque page de 1.3 se déduisent de 1.1 par son type, sauf exception de 1.2 (contrôle F1) ; la clôture de chaque ordre du chapitre 3 porte le CTA principal du type (contrôle F3). **CTA de tête** : celui du hero. Sur les guides, comparatifs, diagnostics et billets, le hero porte `APPEL15` (tâche S94, `src/lib/quick-call.ts:6`, `src/components/templates/EssayTemplate.astro:117`) ; le CTA principal reste le lead magnet.
 
-**Page protégée** : page du top 10 GSC (position ≤ 10 et au moins 10 impressions sur un couple page et requête, seuil de `docs/seo/ROUTINE.md:588`, registre 5.7), plus `/services/integration-claude` (1re sur P04, `29-goal-excellence-pages.md:75`). Sa requête principale dans `keywords.json` (priorité la plus haute, puis volume) et sa requête du top 10, si `keywords.json` la lui donne, ne changent pas de page ; ses title et H1 restent, sauf preuve mesurée (`29-goal-excellence-pages.md:95`). Une requête secondaire peut partir vers une page plus juste si la page protégée n'y est pas dans le top 10 (liste en 2.6). Les couples du top 10 sous le seuil d'impressions sont aussi gardés (contrôle Q7).
+**Page protégée** : page du top 10 GSC (position ≤ 10 et au moins 10 impressions sur un couple page et requête, seuil « au moins 10 impressions » de `docs/seo/ROUTINE.md:588`, registre 5.7), plus `/services/integration-claude` (1re sur P04, « Pages protégées », `29-goal-excellence-pages.md:79`), plus l'héritière de toute 301 de `src/data/depublished.ts` dont l'URL d'origine a encore des couples du top 10 dans GSC (contrôle H : aujourd'hui `/ressources/guides/claude-in-chrome-entreprise`, héritière de `/blog/claude-extension-chrome`). Sa requête principale dans `keywords.json` (priorité la plus haute, puis volume) et sa requête du top 10, si `keywords.json` la lui donne, ne changent pas de page ; ses title et H1 restent, sauf preuve mesurée (« Title, H1 et requête y sont conservés sauf preuve », `29-goal-excellence-pages.md:79`). Une requête secondaire peut partir vers une page plus juste si la page protégée n'y est pas dans le top 10 (liste en 2.6). Les couples du top 10 sous le seuil d'impressions sont aussi gardés (contrôle Q7).
 
 **Requête principale d'une page** (colonne de 1.3, contrôle P6) : la requête que `keywords.json` donne à la page, de priorité la plus haute puis de volume le plus fort ; à défaut, la proposition de la section 2.4. Exception des implantations : « agence ia [ville] », même quand `keywords.json` donne une priorité plus haute à une autre requête (cas de Toulouse, section 2.3), parce que le H1 et le motif des treize villes sont communs.
 
-**Conversion (D31 de R1, adoptée le 3/12)** : audit de 45 minutes sur l'accueil et les services, appel de 15 minutes sur les contenus ; formulaire de capture à deux champs (e-mail professionnel obligatoire, entreprise facultative), sans blocage des adresses personnelles, déjà en place dans `src/components/ui/organisms/conversion/LeadCapture.astro:8-10` ; photo et prénom de Simon près des boutons, déjà en place (S95, #362, `26-reponses-simon-2026-12-10.md:17`) ; relance à J+3 annoncée puis automatisée, absente du site aujourd'hui (`rg -n "J\+3" src` vide) et contredite par `/agence` (« on ne relance pas », `src/pages/agence/index.astro:175`) : lot L7c, question en section 7. Le formulaire de `/contact` et celui des landings sont traités en 3.4 et 3.9.
+**Conversion (D31 de R1, adoptée le 3/12)** : audit de 45 minutes sur l'accueil et les services, appel de 15 minutes sur les contenus ; formulaire à deux champs (e-mail professionnel obligatoire, entreprise facultative), sans blocage des adresses personnelles, déjà en place pour la capture (`src/components/ui/organisms/conversion/LeadCapture.astro:8-10`) ; photo et prénom de Simon près des boutons, déjà en place (S95, #362, « appel direct près des boutons de rendez-vous », `26-reponses-simon-2026-12-10.md:17`) ; relance à J+3 rédigée et soumise en PR (« relance J+3 rédigée par moi, soumise en PR », Q16, `25-reponses-simon-2026-12-07.md:22`) : c'est la PR #330, ouverte, à relire par Simon ; sa fusion est un prérequis du lot L7a, rien n'est reconstruit ici. Les formulaires de `/contact` et des landings sont tranchés en 3.4 et 3.9.
+
+**Délégation** : « pour tout tu tranches et fais au mieux » (`26-reponses-simon-2026-12-10.md:10`). Les choix de conversion, de formulaire, d'indexation et d'ordre de sections sont tranchés dans ce document ; la section 7 ne garde que ce qui dépend de l'extérieur (montant d'un prix, accord ou texte d'un client, relecture d'une PR, geste dans un compte). Les backlinks, annuaires et avis sont hors périmètre (« backlinks, annuaires, avis clients et fiche d'établissement », `29-goal-excellence-pages.md:16`). Ahrefs et Semrush ne sont pas fournis (« Ahrefs, Semrush : non fournis », Q38, `25-reponses-simon-2026-12-07.md:44`) : ce qui en dépend est écarté ou marqué bloqué, jamais redemandé.
+
+**Lead magnet d'une page** (contrôle F2) : le champ `lead_magnet` du JSON s'il existe ; sinon, pour un outil dont le slug est une clé de `LEAD_MAGNETS`, l'outil lui-même ; sinon le `magnet` du silo (`SILOS`, `src/data/taxonomies.ts:27`), le silo étant le champ `category` du JSON ou, à défaut, le premier thème de la page dans `src/lib/internal-mesh.ts` ; un hub sans silo prend `diagnostic-maturite-ia`, la ressource transversale.
 
 **Mesure des visites** : Umami est la source de vérité des visites (D34 de R1) ; GSC reste la source des positions et des impressions.
 
@@ -29,7 +33,7 @@ Statut : proposée au juge le 11/12/2026. Rien n'est encore appliqué au site : 
 
 **Positions** : positions moyennes GSC sur 28 jours, par couple page et requête ; « 8 » se lit « position moyenne 8 », jamais « 8e ». **Volumes** : `keywords.json` ou `31-` (Semrush ou Ahrefs, France). « n.m. » = non mesuré : Ahrefs et Semrush ne sont pas fournis à l'agent (Q38) ; un volume manquant ne bloque pas l'attribution, il est demandé en section 7.
 
-**Comptes** : 394 routes au registre, dont 335 indexables et 44 non servies ; 568 requêtes attribuées (437 de `keywords.json`, 131 ajoutées, dont 12 en attente de page dans `docs/state/25-keywords-en-attente.json`) ; 20 pages protégées.
+**Comptes** : 394 routes au registre, dont 335 indexables et 44 non servies ; 584 requêtes attribuées (437 de `keywords.json`, 147 ajoutées, dont 12 en attente de page dans `docs/state/25-keywords-en-attente.json`) ; 21 pages protégées.
 
 ## 1. Carte du funnel
 
@@ -51,7 +55,7 @@ Statut : proposée au juge le 11/12/2026. Rien n'est encore appliqué au site : 
 | outil / lead magnet | découverte | LEAD | LEAD | « charte ia entreprise », « grille audit site web » : obtenir une ressource gratuite. | `/bienvenue/<slug>`, money page du silo | 3.13 |
 | diagnostic | découverte | LEAD | APPEL15 | « diagnostic ia » : se situer avant d'agir ; l'outil est la ressource. | `/audit-ia-pme` | 3.13 |
 | billet de blog | découverte | LEAD | APPEL15 | Question précise ou nouveauté d'outil : lecture informative. | guide du silo, money page du silo | 3.12 |
-| actualité | découverte | LEAD ; actualités Claude : offre courte « déploiement Claude Team » (D30 de R1) dès que son prix est publié, LEAD d'ici là (`21-goal-seo-geo-registre.md:31`) | APPEL15 | Nouveauté d'outil datée : lecture informative. | guide du silo, money page du silo | 3.12 |
+| actualité | découverte | LEAD ; actualités Claude : offre courte « déploiement Claude Team » (D30 de R1), lead magnet tant que son montant n'est pas publié (D30 « prix Claude Team publié », `21-goal-seo-geo-registre.md:31`) | APPEL15 | Nouveauté d'outil datée : lecture informative. | guide du silo, money page du silo | 3.12 |
 | landing page (LP) | décision | CONTACT | CONTACT | Trafic de campagne déjà qualifié ; page noindex (`src/pages/lp/[...slug].astro:64`). | `/bienvenue/contact` | 3.9 |
 | tarifs | décision | CONTACT | CONTACT | « tarif agence ia » : le visiteur chiffre avant de s'engager. | `/contact` | 3.4 |
 | contact | décision | CONTACT | CONTACT | Navigation ou marque : le visiteur veut écrire ou réserver. | `/bienvenue/contact` | 3.4 |
@@ -78,7 +82,7 @@ Choix qui demandent une raison :
 
 ### 1.2 Exceptions par page
 
-Une exception change l'étape d'une page dont l'intention diffère de celle de son type (20 pages).
+Une exception change l'étape d'une page dont l'intention diffère de celle de son type (19 pages).
 
 | Page | Étape | CTA principal | Raison |
 | --- | --- | --- | --- |
@@ -100,7 +104,6 @@ Une exception change l'étape d'une page dont l'intention diffère de celle de s
 | `/implantations` | considération | AUDIT | Choisir une agence locale. |
 | `/formations` | décision | CONTACT | Hub des formations : acheter une formation sur devis (Q28). |
 | `/secteurs/agence` | décision | CONTACT | Partenariat marque blanche, noindex voulu (Q12). |
-| `/bienvenue/contact` | après-vente/confiance | AUCUN | La demande est faite : la page confirme et renvoie vers les cas clients. |
 | `/ressources/guides/automatisation-comptable` | hors funnel | AUCUN | Fusion en 301 dans `/cas-usages/finance-comptabilite` (section 2.3). |
 
 ### 1.3 Place de chaque page (394 lignes)
@@ -493,7 +496,7 @@ Une ligne par route du registre. « Requête principale » : celle de la section
 | `/ressources/guides` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  |
 | `/ressources/outils` | hub / index | oui | découverte | LEAD:diagnostic-maturite-ia | - |  |
 | `/services` | hub / index | oui | considération | AUDIT | « prestataire ia » | exception : Catalogue des services : comparer les offres. |
-| `/bienvenue/contact` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | AUCUN | - | exception : La demande est faite : la page confirme et renvoie vers les cas clients. |
+| `/bienvenue/contact` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  |
 | `/bienvenue/livre-blanc` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  |
 | `/bienvenue/newsletter` | remerciement (post-conversion) | hors sitemap | après-vente/confiance | APPEL15 | - |  |
 | `/plan-du-site` | utilitaire (plan du site) | hors sitemap | hors funnel | AUCUN | - |  |
@@ -513,11 +516,11 @@ Une ligne par route du registre. « Requête principale » : celle de la section
 
 1. Une requête vise une page et une seule ; une page indexable porte au moins une requête, ou « aucune » avec sa raison (section 2.4).
 2. La cible est une page servie et indexable (registre : « oui » ou « inconnu »), jamais la source d'une redirection.
-3. Les recommandations Ahrefs et Semrush priment sur l'intuition du juge pour le choix de la cible (`29-goal-excellence-pages.md:66`) ; quand une tâche R2 livrée plus tard a créé une page dédiée, la page dédiée l'emporte et la recommandation devient une section qui la lie (« agent ia gratuit »).
+3. Les recommandations Ahrefs et Semrush priment sur l'intuition du juge pour le choix de la cible (« Elle prime sur l'intuition du juge », `29-goal-excellence-pages.md:70`) ; quand une tâche R2 livrée plus tard a créé une page dédiée, la page dédiée l'emporte et la recommandation devient une section qui la lie (« agent ia gratuit »).
 4. Les pages protégées gardent leur requête (section 0, section 2.6).
-5. `keywords.json` est réaligné sur cette table dans une PR dédiée (lot L1, décision du 6/12), avec la carte `docs/seo/carte-thematique-waimia.csv`, périmée par endroits (pilier `automatisations` pour « agence automatisation ia », secteurs notés noindex).
+5. `keywords.json` est réaligné sur cette table dans une PR dédiée (lot L1, décision du 6/12, `21-goal-seo-geo-registre.md:88`), avec la carte `docs/seo/carte-thematique-waimia.csv`, périmée par endroits (pilier `automatisations` pour « agence automatisation ia », secteurs notés noindex).
 
-### 2.2 Table requête → page cible (568 lignes)
+### 2.2 Table requête → page cible (584 lignes)
 
 Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchangée malgré un signal contraire, raison donnée), « recibler », « ajouter ». Volume : `keywords.json` ou `31-` ; « n.m. » = non mesuré.
 
@@ -526,7 +529,7 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | Requête | Volume | Cible | Action | Ancienne cible | Raison et source |
 | --- | --- | --- | --- | --- | --- |
 | `agence automatisation` | 720 | `/services/systemes-operationnels-ia` | garder | - | - |
-| `agence automatisation ia` | 480 | `/services/systemes-operationnels-ia` | garder (arbitré) | - | décision du 6/12 (annexe M) : reste sur `systemes-operationnels-ia` ; seule `/implantations/toulouse` apparaît (64, 4 impressions) |
+| `agence automatisation ia` | 480 | `/services/systemes-operationnels-ia` | garder (arbitré) | - | décision du 6/12 (annexe M, `21-goal-seo-geo-registre.md:79`) : reste sur `systemes-operationnels-ia` ; seule `/implantations/toulouse` apparaît (64, 4 impressions) |
 | `automatisation ia` | 1 000 | `/services/automatisations` | garder | - | - |
 | `automatisation des processus` | 1 300 | `/services/automatisations` | garder | - | - |
 | `automatisation des processus métiers` | 590 | `/services/automatisations` | recibler | `/blog/automatisation-processus-metiers-pme` | ancienne cible redirigée en 301 (`src/data/depublished.ts:98`) : la destination porte la requête |
@@ -537,7 +540,7 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | `développement logiciel sur mesure` | 1 300 | `/services/developpement-sur-mesure` | recibler | `/services/applications-internes` | page créée pour cette famille (R2 E2, `24-tri-R2.tsv`) |
 | `agence n8n` | 320 | `/services/automatisation-n8n` | garder | - | - |
 | `automatisation n8n` | 210 | `/services/automatisation-n8n` | garder | - | - |
-| `n8n prix` | 170 | `/ressources/guides/n8n-prix` | garder (arbitré) | - | prix du logiciel : intention d'information, le guide reste la cible ; seule `/services/automatisation-n8n` apparaît (8, 1 impression, sous le seuil de 10 de `docs/seo/ROUTINE.md:588`) et lie le guide |
+| `n8n prix` | 170 | `/ressources/guides/n8n-prix` | garder (arbitré) | - | prix du logiciel : intention d'information, le guide reste la cible ; seule `/services/automatisation-n8n` apparaît (8, 1 impression, sous le seuil « au moins 10 impressions » de `docs/seo/ROUTINE.md:588`) et lie le guide |
 | `n8n vs make` | 590 | `/ressources/comparatifs/n8n-vs-make` | garder | - | - |
 | `n8n vs zapier` | 390 | `/blog/avis-n8n-vs-zapier-2026` | garder | - | - |
 | `automatisation make` | 480 | `/services/automatisation-make` | garder | - | - |
@@ -672,7 +675,7 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | `agence automatisation n8n` | 320 | `/services/automatisation-n8n` | garder | - | - |
 | `n8n c'est quoi` | 590 | `/blog/n8n-c-est-quoi` | garder (arbitré) | - | page de définition dédiée ; seule `/services/automatisation-n8n` apparaît (44, 1 impression) |
 | `c'est quoi n8n` | 70 | `/blog/n8n-c-est-quoi` | garder | - | - |
-| `ia recrutement bordeaux` | 140 | `/secteurs/rh-recrutement` | recibler | - | requête sans cible (registre 5.2) : page du métier ; la page doit dire, en une phrase vraie, que Waimia est basée à Bordeaux (`docs/seo/journal.md:2984`) ; à écrire au lot P2 (mots absents de la page) |
+| `ia recrutement bordeaux` | 140 | `/secteurs/rh-recrutement` | recibler | - | requête sans cible (registre 5.2) : page du métier ; la page doit dire, en une phrase vraie, que Waimia est basée à Bordeaux (« Bordeaux, à uniformiser sur tout le site », `docs/seo/journal.md:2984`) ; à écrire au lot P2 (mots absents de la page) |
 | `audit geo ia` | 90 | `/ressources/guides/audit-geo-pme` | recibler | `/services/referencement-ia` | même requête que « audit geo » après normalisation stricte ; guide du silo acquisition |
 | `agence geo` | 2 900 | `/services/referencement-ia` | garder | - | - |
 | `geo seo` | 1 900 | `/ressources/comparatifs/geo-vs-seo` | garder | - | - |
@@ -767,6 +770,22 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | `agence spécialisée en automatisation make à toulouse` | 90 | `/implantations/toulouse` | garder | - | - |
 | `claude extension` | 1 000 | `/ressources/guides/claude-in-chrome-entreprise` | garder (arbitré) | - | GSC classe l'ancienne URL, redirigée en 301 vers la cible (`src/data/depublished.ts:108`) |
 | `claude extension chrome` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | garder (arbitré) | - | comme « claude extension » |
+| `extension claude chrome` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 9,2, 162 impressions (`gsc-performance.json` 2026-W50) |
+| `claude chrome extension` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 7,2, 148 impressions (`gsc-performance.json` 2026-W50) |
+| `extension chrome claude` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,9, 103 impressions (`gsc-performance.json` 2026-W50) |
+| `extension claude` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,4, 94 impressions (`gsc-performance.json` 2026-W50) |
+| `claude chrome` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,5, 35 impressions (`gsc-performance.json` 2026-W50) |
+| `claude in chrome extension` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,5, 32 impressions (`gsc-performance.json` 2026-W50) |
+| `chrome extension claude` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,0, 22 impressions (`gsc-performance.json` 2026-W50) |
+| `extensions claude` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,5, 22 impressions (`gsc-performance.json` 2026-W50) |
+| `claude for chrome` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 9,1, 20 impressions (`gsc-performance.json` 2026-W50) |
+| `claude extension for chrome` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,0, 18 impressions (`gsc-performance.json` 2026-W50) |
+| `claude ai extension` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 9,0, 17 impressions (`gsc-performance.json` 2026-W50) |
+| `claude in chrome` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 9,3, 16 impressions (`gsc-performance.json` 2026-W50) |
+| `chrome claude` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 7,4, 15 impressions (`gsc-performance.json` 2026-W50) |
+| `chrome claude extension` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,1, 13 impressions (`gsc-performance.json` 2026-W50) |
+| `extension claude in chrome` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 8,9, 11 impressions (`gsc-performance.json` 2026-W50) |
+| `claude google extension` | n.m. | `/ressources/guides/claude-in-chrome-entreprise` | ajouter | - | top 10 GSC de l'URL d'origine `/blog/claude-extension-chrome`, redirigée en 301 vers cette page (`src/data/depublished.ts:108`) ; position moyenne 7,5, 10 impressions (`gsc-performance.json` 2026-W50) |
 | `ia pme industrielle` | n.m. | `/secteurs/industrie-logistique` | recibler | `/blog/ia-pme-industrielle` | cible redirigée en 301 (`src/data/depublished.ts:119`) |
 | `ia cabinet de conseil` | n.m. | `/blog/ia-cabinet-conseil` | garder | - | - |
 | `ia cabinet comptable` | n.m. | `/blog/ia-cabinet-comptable` | garder | - | - |
@@ -962,19 +981,19 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | `ia entretien annuel` | n.m. | `/blog/ia-entretiens-annuels-cse-rgpd` | garder | - | - |
 | `questionnaire sécurité portail fournisseur` | n.m. | `/blog/questionnaire-securite-portail-achat` | garder | - | - |
 | `gemini agent minis workspace` | n.m. | `/blog/gemini-agent-minis-workspace-pme` | garder | - | - |
-| `agent ia gratuit` | 800 | `/blog/agent-ia-gratuit` | ajouter | - | 31-:59 proposait une section du guide de définition ; R2 L4-10 a créé depuis le billet dédié, requête en title, H1 et 1er paragraphe (`24-tri-R2.tsv:265`). Le guide garde une section courte qui lie le billet |
-| `n8n templates` | 450 | `/ressources/templates-n8n` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` ; 31-:61 ; page publiée et indexée (Q19) |
-| `hostinger n8n` | 600 | `/ressources/guides/installer-n8n` | ajouter | - | 31-:62 ; `n8n-auto-heberge-rgpd` cite l'hébergeur et lie le guide ; à écrire au lot P3 (mots absents de la page) |
+| `agent ia gratuit` | 800 | `/blog/agent-ia-gratuit` | ajouter | - | « agent ia gratuit », 31-:59 proposait une section du guide de définition ; R2 L4-10 a créé depuis le billet dédié, requête en title, H1 et 1er paragraphe (« blog/agent-ia-gratuit », `24-tri-R2.tsv:265`). Le guide garde une section courte qui lie le billet |
+| `n8n templates` | 450 | `/ressources/templates-n8n` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` ; « n8n templates », 31-:61 ; page publiée et indexée (Q19) |
+| `hostinger n8n` | 600 | `/ressources/guides/installer-n8n` | ajouter | - | « hostinger n8n », 31-:62 ; `n8n-auto-heberge-rgpd` cite l'hébergeur et lie le guide ; à écrire au lot P3 (mots absents de la page) |
 | `installer n8n` | n.m. | `/ressources/guides/installer-n8n` | ajouter | - | H1 du guide (31-, K.3.1) |
-| `claude teams plan` | 70 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | 31-:77 visait le billet Pro vs Team ; D24 de R1 met les offres au hub, qui prend la requête ; le billet la cite et lie le hub |
-| `claude ia français` | 4 400 | `/ressources/guides/claude-gratuit` | ajouter | - | 31-:91 (S30) |
-| `pricing claude` | 4 400 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | 31-:92 (S30) |
-| `claude pricing` | 5 400 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | 31-:92 (S30) |
-| `prix claude` | 1 100 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | 31-:92 |
-| `claude tarif` | 900 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | 31-:92 |
-| `claude price` | n.m. | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | 31-:92 |
-| `anthropic academy` | 2 400 | `/formations/claude` | ajouter | - | 31-:124 ; à écrire au lot P1 (mots absents de la page) |
-| `consultant seo geo paris` | 1 900 | `/services/referencement-ia` | ajouter | - | 31-:128 (route servie de `services/seo-geo-contenu/referencement-ia.json`) ; à écrire au lot P1 (mots absents de la page) |
+| `claude teams plan` | 70 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | « claude teams plan », 31-:77 visait le billet Pro vs Team ; D24 de R1 met les offres au hub, qui prend la requête ; le billet la cite et lie le hub |
+| `claude ia français` | 4 400 | `/ressources/guides/claude-gratuit` | ajouter | - | « Claude gratuit en français », 31-:91 (S30) |
+| `pricing claude` | 4 400 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | « pricing claude », 31-:92 (S30) |
+| `claude pricing` | 5 400 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | « claude pricing », 31-:92 (S30) |
+| `prix claude` | 1 100 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | « prix claude 1 100 », 31-:39, 31-:131 |
+| `claude tarif` | 900 | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | « claude tarif 900 », 31-:39, 31-:131 |
+| `claude price` | n.m. | `/ressources/guides/claude-fonctionnalites-pme` | ajouter | - | « claude price », 31-:92 |
+| `anthropic academy` | 2 400 | `/formations/claude` | ajouter | - | « anthropic academy », 31-:124 ; à écrire au lot P1 (mots absents de la page) |
+| `consultant seo geo paris` | 1 900 | `/services/referencement-ia` | ajouter | - | « consultant seo geo paris », 31-:128 (route servie de `services/seo-geo-contenu/referencement-ia.json`) ; à écrire au lot P1 (mots absents de la page) |
 | `claude desktop` | 12 100 | `/ressources/guides/claude-desktop` | ajouter | - | 9 400 dans le pack du 6/12, `docs/state/25-keywords-en-attente.json` ; 31-, K.2.3 |
 | `claude en panne` | n.m. | `/ressources/guides/claude-en-panne` | ajouter | - | 31-, I.3 (S7) |
 | `formation ia dirigeant` | 100 | `/formations/ia-entreprise` | ajouter | - | 31-, P05 |
@@ -997,7 +1016,7 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | `diagnostic claude pme` | n.m. | `/ressources/guides/claude-pme` | ajouter | - | top 10 GSC de la page protégée (position moyenne 9,0, 18 impressions, `gsc-performance.json` 2026-W50) |
 | `quels éditeurs proposent des agents ia pour rédiger et valider des communications client réglementées avec supervision humaine ?` | n.m. | `/services/agents-ia` | ajouter | - | top 10 GSC de la page protégée (position moyenne 5,5, 11 impressions, `gsc-performance.json` 2026-W50) ; à écrire au lot P1 (mots absents de la page) |
 | `formation ia certifiante` | 700 | `/formations/ia-entreprise` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1) ; à écrire au lot P1 (mots absents de la page) |
-| `claude code pricing` | 3 500 | `/ressources/guides/claude-code-entreprise` | ajouter | - | 31-:122 (section prix faite sur ce guide) ; la cible du pack, `/blog/claude-code-prix`, n'existe pas (`23-inventaire-R2.md:72`) |
+| `claude code pricing` | 3 500 | `/ressources/guides/claude-code-entreprise` | ajouter | - | « claude code pricing », 31-:122 (section prix faite sur ce guide) ; la cible du pack, `/blog/claude-code-prix`, n'existe pas (« Aucun article claude-code-prix », `23-inventaire-R2.md:72`) |
 | `codex vs claude code` | 1 100 | `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1), qui visait `claude-code-vs-cursor` ; même requête que « claude code vs codex » après normalisation stricte, déjà portée par le comparatif dédié (contrôle Q3) |
 | `ia recrutement` | 350 | `/secteurs/rh-recrutement` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1) |
 | `ia logistique` | 200 | `/secteurs/industrie-logistique` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1) |
@@ -1048,7 +1067,7 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 | `claude api` | 6 600 | `/ressources/guides/claude-api` | ajouter | - | page sans requête : pack du 6/12, `docs/state/25-keywords-en-attente.json` (I1) |
 | `installer claude code` | n.m. | `/ressources/guides/installer-claude-code` | ajouter | - | page sans requête : H1 |
 | `le chat mistral` | n.m. | `/ressources/guides/mistral-ai` | ajouter | - | page sans requête : S45 |
-| `publicité chatgpt` | n.m. | `/ressources/guides/publicite-chatgpt` | ajouter | - | page sans requête : H1 ; guide décidé le 10/12 (`26-reponses-simon-2026-12-10.md:27`) |
+| `publicité chatgpt` | n.m. | `/ressources/guides/publicite-chatgpt` | ajouter | - | page sans requête : H1 ; guide décidé le 10/12 (« Un guide informatif sourcé chez OpenAI et Google », `26-reponses-simon-2026-12-10.md:27`) |
 | `rgpd et agents ia` | n.m. | `/ressources/guides/rgpd-agents-ia-checklist` | ajouter | - | page sans requête : S45 |
 | `calcul du roi d'une automatisation` | n.m. | `/ressources/guides/roi-automatisation` | ajouter | - | page sans requête : S45 |
 | `rpa ou agent ia` | n.m. | `/ressources/guides/rpa-ou-agent-ia` | ajouter | - | page sans requête : S45 |
@@ -1109,17 +1128,19 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 - « claude pme » : reste sur le guide `claude-pme` (page protégée) ; les autres pages vues la lient avec cette ancre, sans la placer en title ni en H1.
 - « risques claude pme » : reste sur `/blog/risques-claude-pme` (page protégée, 7,4 sur cette requête) ; `/blog/mods-claude-code-securite-pme` y est à 9,5 avec 2 impressions : il garde son title, lie la cible et ne prend pas la requête (contrôle Q7).
 - « claude team » : reste sur le hub `/ressources/guides/claude-fonctionnalites-pme` (D24 de R1, hub « Prix de Claude »). GSC la montre sur le billet Pro vs Team (12, 10 impressions) et sur `claude-max-ou-team-petite-equipe` (10,3, 3 impressions), aucune des deux dans le top 10 ; cette dernière n'est plus servie (301 vers le hub, `src/data/depublished.ts:107`). Le billet garde « claude pro vs team » et ses trois variantes du top 10 (page protégée) et lie le hub avec l'ancre « claude team ». Mesure avant et après au lot P3.
-- « claude pro » (3 600) : reste sur le hub (D24). GSC : aucune impression sur 28 jours, sur aucune page. `31-:121` note que « claude pro » figure dans le title du billet : ce title vise « claude pro vs team », requête du top 10 de la page, et ne prend pas « claude pro » seule.
+- « claude pro » (3 600) : reste sur le hub (D24). GSC : aucune impression sur 28 jours, sur aucune page. Pour « claude pro », `31-:121` note que la requête figure dans le title du billet : ce title vise « claude pro vs team », requête du top 10 de la page, et ne prend pas « claude pro » seule.
 - Toulouse : « agence spécialisée en automatisation make à toulouse » (90, priorité 2 dans `keywords.json`) devient secondaire ; la requête principale est « agence ia toulouse » (210, position moyenne 59,2, 223 impressions, contre 24,4 et 59 impressions pour la requête make, GSC W50), conforme au H1 commun des implantations. La page parle déjà de Make : la requête reste dans le corps. D29 de R1 (adoptée) : Toulouse, Marseille et Lille restent au sitemap parce que l'intervention à distance depuis Bordeaux est réelle et dite dans leur JSON (« à distance » 16, 10 et 11 fois, contrôle A-D35) ; sans cette phrase, la page sort du sitemap.
+- « audit geo ia » (90) et « audit geo » (320) : même forme après normalisation stricte (contrôle Q3), donc même page ; `keywords.json` donne « audit geo » au guide `/ressources/guides/audit-geo-pme`. D25 de R1 (« referencement-ia porte le GEO ») vise la requête prestataire « agence geo », qui reste sur `/services/referencement-ia` (contrôle A-D32) ; « audit geo » cherche une méthode, le guide la garde et lie le service avec l'ancre « audit GEO ».
+- Secteurs et décision 5 du 14/10 (« Pages créées les 12 et 13 octobre sans requête suivie », `docs/seo/journal.md:2983`) : la règle visait des pages sans requête ; chaque secteur indexable en a une désormais (2.2), sauf thérapeutes, écartée. La règle reste, reportée : un secteur sans impression dans GSC 28 jours après son passage à 10/10 au lot P2 passe en `seo.noindex` (contrôle A-D41).
 - Tarifs : « prix agence automatisation ia » (30) va à `/tarifs`, qui porte les prix de l'automatisation ; `/tarifs/marketing-digital` prend « tarif agence de communication digitale », sa requête secondaire dans S45 (`docs/seo/table-requetes-par-page.csv:224`).
 
 **27 requêtes classées sur une autre page que leur cible** (`docs/seo/data/latest.json`, `visible` et `onTarget = false`). La page classée est lue dans `gsc-performance.json` (`last28.byPageQuery`, page la plus vue pour la requête) :
 
 | Requête | Cible de keywords.json | Page classée (position moyenne, impressions) | Décision | Cible retenue |
 | --- | --- | --- | --- | --- |
-| `agence automatisation ia` | `/services/systemes-operationnels-ia` | `/implantations/toulouse` (64, 4) | garder : décision du 6/12 (annexe M) : reste sur `systemes-operationnels-ia` ; seule `/implantations/toulouse` apparaît (64, 4 impressions) | `/services/systemes-operationnels-ia` |
+| `agence automatisation ia` | `/services/systemes-operationnels-ia` | `/implantations/toulouse` (64, 4) | garder : décision du 6/12 (annexe M, `21-goal-seo-geo-registre.md:79`) : reste sur `systemes-operationnels-ia` ; seule `/implantations/toulouse` apparaît (64, 4 impressions) | `/services/systemes-operationnels-ia` |
 | `application métier sur mesure` | `/services/applications-internes` | `/blog/application-metier-exemples-pme` (25,5, 491) | garder : intention d'achat : page de service ; le billet classé avant (25,5 contre 51,1) retire « sur mesure » de son title et de son H1 et lie le service avec cette ancre | `/services/applications-internes` |
-| `n8n prix` | `/ressources/guides/n8n-prix` | `/services/automatisation-n8n` (8, 1) | garder : prix du logiciel : intention d'information, le guide reste la cible ; seule `/services/automatisation-n8n` apparaît (8, 1 impression, sous le seuil de 10 de `docs/seo/ROUTINE.md:588`) et lie le guide | `/ressources/guides/n8n-prix` |
+| `n8n prix` | `/ressources/guides/n8n-prix` | `/services/automatisation-n8n` (8, 1) | garder : prix du logiciel : intention d'information, le guide reste la cible ; seule `/services/automatisation-n8n` apparaît (8, 1 impression, sous le seuil « au moins 10 impressions » de `docs/seo/ROUTINE.md:588`) et lie le guide | `/ressources/guides/n8n-prix` |
 | `cabinet conseil ia` | `/services/consultant-ia-claude` | `/blog/ia-cabinet-conseil` (32, 22) | garder : prestataire recherché : money page du silo conseil ; seul le billet `ia-cabinet-conseil` apparaît (32) ; collision admise « cabinet conseil » (2.5) | `/services/consultant-ia-claude` |
 | `skills claude code` | `/ressources/guides/claude-skills` | `/blog/claude-code-skills` (61, 1) | recibler : même requête que « claude code skills » à l'ordre près (registre 5.1) ; GSC classe déjà le billet (position moyenne 61) | `/blog/claude-code-skills` |
 | `claude skill` | `/ressources/guides/claude-skills` | `/blog/claude-code-skills` (22, 1) | garder : intention générale (les Skills de Claude) : guide ; seul le billet apparaît (22, 1 impression) et garde « claude code skills » | `/ressources/guides/claude-skills` |
@@ -1149,7 +1170,7 @@ Actions : « garder » (cible inchangée), « garder (arbitré) » (cible inchan
 
 ### 2.4 Pages indexables sans requête (124)
 
-Proposition pour chaque page de la liste du registre 5.2. Sources : S45 (`docs/seo/table-requetes-par-page.csv`), carte S65 (`docs/seo/carte-thematique-waimia.csv`), motifs M3 « agence ia [ville] » et M4 « agent ia [métier] » (31-, P05), ou, à défaut, le H1 de la page. « H1 » (23 lignes) est hors des sources prévues pour le goal (`keywords.json`, annexes du pack) : ces requêtes restent des propositions à valider par un volume (section 7) avant le lot L1. Le pack en attente (`docs/state/25-keywords-en-attente.json`) a été relu : ses 12 requêtes ont une page servie et entrent dans la table 2.2 ; deux changent de cible : « claude code pricing » (la page prévue n'existe pas) et « codex vs claude code » (comparatif dédié existant). « aucune » : page sans requête, raison donnée.
+Proposition pour chaque page de la liste du registre 5.2. Sources : S45 (`docs/seo/table-requetes-par-page.csv`), carte S65 (`docs/seo/carte-thematique-waimia.csv`), motifs M3 « agence ia [ville] » et M4 « agent ia [métier] » (31-, P05), ou, à défaut, le H1 de la page. Les propositions tirées du H1 (26 lignes, contrôle C) sont hors des sources du pack : elles sont adoptées par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`), sans volume (Ahrefs et Semrush non fournis, Q38) ; leur maintien se juge sur GSC 28 jours après le lot de la page. Le pack en attente (`docs/state/25-keywords-en-attente.json`) a été relu : ses 12 requêtes ont une page servie et entrent dans la table 2.2 ; deux changent de cible : « claude code pricing » (la page prévue n'existe pas) et « codex vs claude code » (comparatif dédié existant). « aucune » : page sans requête, raison donnée.
 
 | Page | Proposition | Volume | Source ou raison |
 | --- | --- | --- | --- |
@@ -1183,7 +1204,7 @@ Proposition pour chaque page de la liste du registre 5.2. Sources : S45 (`docs/s
 | `/secteurs/rh-recrutement` | `ia recrutement` | 350 | pack du 6/12 (`docs/state/25-keywords-en-attente.json`, I1) ; « ia recrutement bordeaux » (140, sans cible au registre 5.2) reste secondaire |
 | `/secteurs/services-b2b` | `agent ia services b2b` | n.m. | motif M4 ; H1 |
 | `/secteurs/startup-logiciel` | `intégrer l'ia dans son saas` | n.m. | S45 ; « ia éditeur saas » reste au billet |
-| `/secteurs/therapeutes` | aucune | - | D12 de R1 (en attente) : recommandation « ne pas en faire un axe SEO » appliquée par défaut ; noindex ou non : question en section 7 |
+| `/secteurs/therapeutes` | aucune | - | écartée par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`) ; D12 de R1, en attente, recommande de ne pas faire de la santé un axe SEO ; `seo.noindex` au lot L12 ; Google la voit déjà en redirection (registre 5.6) |
 | `/implantations/marseille` | `agence ia marseille` | 80 | carte S65, motif M3 ; « agence no code marseille » (S45) écartée : pas d'offre no code (14/10) |
 | `/cas-clients/amploi` | `amploi` | n.m. | S45 (nom du client) |
 | `/cas-clients/balzeo` | `balzeo` | n.m. | S45 (nom du client) |
@@ -1211,9 +1232,9 @@ Proposition pour chaque page de la liste du registre 5.2. Sources : S45 (`docs/s
 | `/ressources/guides/claude-en-panne` | `claude en panne` | n.m. | ajouter (section 2.2) : 31-, I.3 (S7) |
 | `/ressources/guides/cout-projet-ia-pme` | `combien coûte un agent ia` | n.m. | recibler (section 2.2) : cible redirigée en 301 (`src/data/depublished.ts:99`) |
 | `/ressources/guides/installer-claude-code` | `installer claude code` | n.m. | H1 |
-| `/ressources/guides/installer-n8n` | `hostinger n8n` | 600 | ajouter (section 2.2) : 31-:62 ; `n8n-auto-heberge-rgpd` cite l'hébergeur et lie le guide |
+| `/ressources/guides/installer-n8n` | `hostinger n8n` | 600 | ajouter (section 2.2) : « hostinger n8n », 31-:62 ; `n8n-auto-heberge-rgpd` cite l'hébergeur et lie le guide |
 | `/ressources/guides/mistral-ai` | `le chat mistral` | n.m. | S45 |
-| `/ressources/guides/publicite-chatgpt` | `publicité chatgpt` | n.m. | H1 ; guide décidé le 10/12 (`26-reponses-simon-2026-12-10.md:27`) |
+| `/ressources/guides/publicite-chatgpt` | `publicité chatgpt` | n.m. | H1 ; guide décidé le 10/12 (« Un guide informatif sourcé chez OpenAI et Google », `26-reponses-simon-2026-12-10.md:27`) |
 | `/ressources/guides/rgpd-agents-ia-checklist` | `rgpd et agents ia` | n.m. | S45 |
 | `/ressources/guides/roi-automatisation` | `calcul du roi d'une automatisation` | n.m. | S45 |
 | `/ressources/guides/rpa-ou-agent-ia` | `rpa ou agent ia` | n.m. | S45 |
@@ -1232,7 +1253,7 @@ Proposition pour chaque page de la liste du registre 5.2. Sources : S45 (`docs/s
 | `/ressources/outils/prix-llm-pme` | `prix llm` | n.m. | H1 |
 | `/blog/agent-ia-24-7-pme` | `agent ia 24/7 pour pme` | 260 | recibler (section 2.2) : page dédiée de même intitulé ; GSC la classe à la place de la cible (position moyenne 44,5) |
 | `/blog/agent-ia-entreprise-exemples` | `exemples agent ia entreprise` | n.m. | H1 ; « agent ia en entreprise » (S45) écartée : même requête que « agent ia entreprise » |
-| `/blog/agent-ia-gratuit` | `agent ia gratuit` | 800 | ajouter (section 2.2) : 31-:59 proposait une section du guide de définition ; R2 L4-10 a créé depuis le billet dédié, requête en title, H1 et 1er paragraphe (`24-tri-R2.tsv:265`). Le guide garde une section courte qui lie le billet |
+| `/blog/agent-ia-gratuit` | `agent ia gratuit` | 800 | ajouter (section 2.2) : « agent ia gratuit », 31-:59 proposait une section du guide de définition ; R2 L4-10 a créé depuis le billet dédié, requête en title, H1 et 1er paragraphe (« blog/agent-ia-gratuit », `24-tri-R2.tsv:265`). Le guide garde une section courte qui lie le billet |
 | `/blog/agent-ia-vs-automatisation-classique-2026` | `ia vs automatisation` | 30 | S45 |
 | `/blog/applications-internes-build-vs-buy-pme` | `développer ou acheter un outil métier` | n.m. | S45 |
 | `/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil` | `automatiser les relances b2b sans commercial` | n.m. | S45 |
@@ -1276,7 +1297,7 @@ Proposition pour chaque page de la liste du registre 5.2. Sources : S45 (`docs/s
 | `/ressources/guides` | aucune | - | aucune : vue filtrée (`src/pages/ressources/index.astro:2`) |
 | `/ressources/outils` | aucune | - | aucune : vue filtrée (`src/pages/ressources/index.astro:2`) |
 | `/ressources/exemples-landing-pages` | `exemples landing pages` | n.m. | H1 |
-| `/ressources/templates-n8n` | `n8n templates` | 450 | ajouter (section 2.2) : 31-:61 ; page publiée et indexée (Q19) |
+| `/ressources/templates-n8n` | `n8n templates` | 450 | ajouter (section 2.2) : « n8n templates », 31-:61 ; page publiée et indexée (Q19) |
 
 ### 2.5 Collisions admises après normalisation stricte
 
@@ -1309,11 +1330,16 @@ Toute autre collision fait échouer le contrôle Q3.
 | `/services` | « prestataire ia » | « waimia » | 1,7 | marque : title et H1 gardés ; « waimia » cible l'accueil |
 | `/services/agents-ia` | « agent ia entreprise » | « quels éditeurs proposent des agents ia pour rédiger et valider des communications client réglementées avec supervision humaine ? » | 5,5 | requête du top 10 gardée sur la page |
 | `/services/integration-claude` | « claude entreprise » | - | - | 1re sur P04 le 10/12 ; title, H1 et requête gardés |
+| `/ressources/guides/claude-in-chrome-entreprise` | « claude extension » | « claude extension » (URL d'origine `/blog/claude-extension-chrome`, en 301 vers cette page, `src/data/depublished.ts:108`) | 7,1 | héritière d'une 301 : les couples du top 10 de l'URL d'origine (22 au moins à 10 impressions) passent à cette page ; title et H1 gardés (contrôle H) |
 | `/services/systemes-operationnels-ia` | « agence automatisation » | « waimia » | 1,8 | marque : title et H1 gardés ; « waimia » cible l'accueil |
 
-Couples du top 10 qui ne vont pas à leur page (contrôle Q8 ; tous les autres couples du top 10, au moins 10 impressions, sont en 2.2 sur leur page) :
+Couples du top 10 qui ne vont pas à leur page (contrôle Q8 ; tous les autres couples du top 10 à 10 impressions au moins sont en 2.2 sur leur page, ou sur l'héritière quand l'URL classée est redirigée en 301) :
 
 - exception top 10 `waimia` : requête de marque, cible l'accueil ; les six pages protégées où elle est dans le top 10 gardent title et H1.
+- exception top 10 `claude.ai/chrome` : adresse de la page d'Anthropic tapée dans la recherche : requête de navigation vers claude.ai (URL d'origine `/blog/claude-extension-chrome`, position moyenne 9,5, 34 impressions).
+- exception top 10 `claude-chrome web store` : navigation vers la fiche du Chrome Web Store (URL d'origine `/blog/claude-extension-chrome`, position moyenne 7,8, 16 impressions).
+- exception top 10 `claude extention` : faute de frappe de « claude extension », déjà sur la page ; on ne l'écrit pas (URL d'origine `/blog/claude-extension-chrome`, position moyenne 6,5, 14 impressions).
+- exception top 10 `claudeai/chrome` : même adresse sans point : navigation vers claude.ai (URL d'origine `/blog/claude-extension-chrome`, position moyenne 8,1, 14 impressions).
 - exception top 10 `claude ia` : guide pilier du silo Claude ; l'accueil (7,3) n'est pas dé-optimisé, mais Claude reste discret à l'accueil (décision du 10/12, `26-reponses-simon-2026-12-10.md:16`).
 
 Requêtes secondaires qui quittent une page protégée (la page protégée n'est dans le top 10 sur aucune d'elles ; contrôle Q6) :
@@ -1342,7 +1368,7 @@ Couples du top 10 sous le seuil de 10 impressions, gardés eux aussi quand `keyw
 
 ## 3. Ordre canonique des sections par type
 
-Règle commune : la requête principale dans le H1 et les 100 premiers mots, une réponse directe en tête, une preuve avant le milieu des pages commerciales, le CTA principal en tête (sauf exception notée) et en clôture. Améliorer une section existante passe avant en créer une (`29-goal-excellence-pages.md:68`). Les types cités existent tous dans `src/sections/` (contrôle S) ; un besoin sans type est une tâche DS Studio (section 3.16). Les témoignages restent hors des ordres tant qu'aucune citation exacte n'est fournie (S98, section 7).
+Règle commune : la requête principale dans le H1 et les 100 premiers mots, une réponse directe en tête, une preuve avant le milieu des pages commerciales, le CTA principal en tête (sauf exception notée) et en clôture. « Améliorer une section existante passe avant en créer une » (`29-goal-excellence-pages.md:72`). Les types cités existent tous dans `src/sections/` (contrôle S) ; un besoin sans type est une tâche DS Studio (section 3.16). Les témoignages restent hors des ordres tant qu'aucune citation exacte n'est fournie (S98, section 7).
 
 | Type de page | Ordre |
 | --- | --- |
@@ -1359,12 +1385,24 @@ Règle commune : la requête principale dans le H1 et les 100 premiers mots, une
 | comparatif | 3.11 |
 | billet de blog, actualité | 3.12 |
 | outil / lead magnet, diagnostic | 3.13 |
-| hub / index, autre (page bespoke) | 3.14 |
+| hub / index (sauf `/formations`, ordre 3.2), autre (page bespoke) | 3.14 |
 | agence, auteur, remerciement, légale, utilitaire, fichier non routé | 3.15 |
 
 ### 3.1 Accueil
 
-Ordre actuel conservé (`src/pages/index.astro`). Page protégée (« claude ia », 7,3) et décision du 10/12 : aucune section ajoutée pour Claude, la place actuelle suffit (`26-reponses-simon-2026-12-10.md:16`). Le lot P1 ne touche que ce que la grille mesure (réponse directe, preuves, CTA) ; title et H1 restent.
+Ordre actuel de `src/pages/index.astro:72-99` conservé, un emplacement ajouté (rang 2). Page protégée (« claude ia », 7,3) : title et H1 restent. Décision du 10/12 : « pas de nouvelle section ni de nouvelle page à l'accueil » pour Claude (`26-reponses-simon-2026-12-10.md:16`) ; la réponse directe du rang 2 parle de Waimia, pas de Claude (contrôle A-D9).
+
+| Rang | Rôle | Type de section | Justification par le rôle |
+| --- | --- | --- | --- |
+| 1 | Accroche | organism Hero | H1 « agence ia » ; CTA `AUDIT` vers `AUDIT_BOOKING_HREF` (`src/components/ui/organisms/Hero.astro:25`) : le visiteur compare des agences, l'audit est l'action de l'étape. |
+| 2 | Réponse | `direct-answer` | À ajouter au lot P1 : ce que fait Waimia, pour qui, en 40 à 60 mots (critère 6) ; le seul ajout de l'ordre. |
+| 3 | Preuve | `case-card-grid` | Cas clients avec accord (Q32) avant le milieu : une agence se juge d'abord sur ce qu'elle a livré. |
+| 4 | Offre | `offer-rail` | Les offres, dont la carte « Intégration Claude » déjà en place. |
+| 5 | Méthode | `sticky-scroll-storytelling` | Comment on travaille, après l'offre et avant les objections. |
+| 6 | À la une | `related-links` | Les deux entrées « À la une » existantes, vers les contenus du moment. |
+| 7 | Autorité | `eeat-panel` | Tableau de bord média : qui parle de Waimia et où. |
+| 8 | Objections | `faq-accordion` | Questions d'achat, l'objection principale en premier (critère 19). |
+| 9 | Clôture | organism BookSession | `AUDIT` (`src/components/ui/organisms/BookSession.astro:18`), même CTA que le hero. |
 
 ### 3.2 Service et formation
 
@@ -1382,7 +1420,9 @@ Recette `service-g1` de `src/data/page-recipes.json`, appliquée par `scripts/ch
 | 7 | Prix | `pricing-cards` | Prix canoniques à source unique (`check-pricing`) ; formation : formats de la source, sur devis (Q28). |
 | 8 | Preuve 2 | `logo-wall` ou `media-block` | Seconde preuve d'un autre type que la première (règle de la recette). |
 | 9 | Objections | `faq-accordion` | 5 à 7 questions, l'objection principale en premier (critère 19). |
-| 10 | Clôture | `footer-cta-band` ou `cta-final` | Même CTA que le hero. |
+| 10 | Clôture | `footer-cta-band` ou `cta-final` | Même CTA que le hero : `AUDIT` pour les services, `CONTACT` pour les formations et le hub `/formations`. |
+
+Formations : `CONTACT` est tranché par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`). D31 de R1 place l'audit de 45 minutes « sur l'accueil et les services », pas sur les formations. Celles-ci sont vendues sur devis (Q28, `25-reponses-simon-2026-12-07.md:34`) : le bouton mène au formulaire de `/contact` avec `offer`. Le hub `/formations` (type hub au registre) suit cet ordre avec le catalogue du rang 4 bis, et non l'ordre 3.14.
 
 ### 3.3 Page audit
 
@@ -1398,7 +1438,7 @@ Recette `service-g1` de `src/data/page-recipes.json`, appliquée par `scripts/ch
 | 6 | Déroulé | `method-timeline` | Les 45 minutes, étape par étape. |
 | 7 | Preuve | `case-card-grid` | Cas clients réels. |
 | 8 | Objections | `faq-accordion` | Gratuit, sans engagement, ce qui suit. |
-| 9 | Clôture | `footer-cta-band` | Bouton vers `AUDIT_BOOKING_HREF`. |
+| 9 | Clôture | `footer-cta-band` | `CONTACT` : bouton vers `AUDIT_BOOKING_HREF` (formulaire de `/contact`) ; `/conformite-ia`, en exception (1.2) : `AUDIT`. |
 
 ### 3.4 Tarifs et contact
 
@@ -1410,7 +1450,7 @@ Tarifs (`src/data/pages/tarifs.json`, aujourd'hui `masthead-bar`, `engagement-le
 | 2 | Réponse | `direct-answer` | À ajouter : combien coûte un projet, en 40 à 60 mots. |
 | 3 | Engagements | `engagement-ledger` | Ce qui est inclus et ce qui ne l'est pas, avant les prix. |
 | 4 | Prix | `pricing-cards` | Prix canoniques (`check-pricing`). |
-| 5 | Coût actuel | `cost-already-paid` | Seulement avec des hypothèses écrites et sourcées ; sinon omis (`26-reponses-simon-2026-12-10.md:15`). |
+| 5 | Coût actuel | `cost-already-paid` | Seulement avec des hypothèses écrites et sourcées ; sinon omis (« rien d'inventé », `26-reponses-simon-2026-12-10.md:15`). |
 | 6 | Preuve | `case-card-grid` | Cas clients réels. |
 | 7 | Objections | `faq-accordion` | Questions de prix et de paiement. |
 | 8 | Clôture | `footer-cta-band` | `CONTACT`. |
@@ -1419,10 +1459,10 @@ Contact (`src/pages/contact.astro:31`, page bespoke rendue par l'organism Contac
 
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
-| 1 | Rendez-vous | organism ContactConversion, bloc #rdv | Audit gratuit de 45 minutes, calendrier `SITE.cal` (`ContactConversion.astro:5`, `:39-58`) : l'action que D31 place sur les pages de décision. |
-| 2 | Message | organism ContactForm, bloc #message | Formulaire réel (`ContactForm.astro`) : trois listes à choix fermés, `subject`, `besoin`, `budget` (`:41`, `:50`, `:60`) ; nom, e-mail et téléphone obligatoires (`:70`, `:76`, `:82`) ; entreprise et fonction facultatives (`:89`, `:94`) ; brief obligatoire (`:99`). |
+| 1 | Rendez-vous | organism ContactConversion, bloc #rdv | Audit gratuit de 45 minutes, calendrier `SITE.cal` (`src/components/ui/organisms/conversion/ContactConversion.astro:5`, `:39-58`) : l'action que D31 place sur les pages de décision. |
+| 2 | Message (clôture) | organism ContactForm, bloc #message | `CONTACT`. Champs : e-mail professionnel, entreprise, message (voir l'arbitrage ci-dessous). |
 
-Arbitrage D31 : sa lettre vise le formulaire de capture (« formulaire à 2 champs », R1), que `LeadCapture.astro:8-10` applique déjà ; elle ne nomme pas le formulaire de demande de `/contact`, qui qualifie un projet. Le lot P1 garde donc ce formulaire, sauf deux changements qui suivent l'esprit de D31 sans retirer d'information utile : téléphone facultatif (D31 ne demande que l'e-mail) et aucune adresse personnelle refusée. Retirer aussi les trois listes reste une décision de Simon (question en section 7). La décision « pas de formulaire à choix fermés » (`26-reponses-simon-2026-12-10.md:14`) vise l'emplacement 13 des landings seulement (section 3.9).
+Arbitrage D31, tranché par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`). Le formulaire réel (`src/components/ui/organisms/conversion/ContactForm.astro:41`) a trois listes à choix fermés (`subject`, `besoin`, `budget`, `src/components/ui/organisms/conversion/ContactForm.astro:50`, `src/components/ui/organisms/conversion/ContactForm.astro:60`) et rend obligatoires le nom, l'e-mail et le téléphone (`src/components/ui/organisms/conversion/ContactForm.astro:70`, `src/components/ui/organisms/conversion/ContactForm.astro:76`, `src/components/ui/organisms/conversion/ContactForm.astro:82`). D31 fixe deux champs pour la conversion : e-mail professionnel obligatoire, entreprise facultative. Le bloc #message garde en plus un champ message, parce qu'il est l'objet du bloc (« Une autre demande ? Écrivez. », `src/components/ui/organisms/conversion/ContactConversion.astro:66`). Listes, nom, téléphone et fonction sont retirés au lot L7c ; aucune adresse personnelle n'est refusée.
 
 ### 3.5 Secteur
 
@@ -1450,9 +1490,9 @@ Modèle `sector` (`src/lib/templates/sector.ts:347` et suivantes). Le modèle pl
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
 | 1 | Accroche | `hero-split-media` | H1 « agence IA [ville] » (motif M3) ; requête principale « agence ia [ville] », Toulouse comprise : la requête Make y reste secondaire, dans le corps (section 2.3). |
-| 2 | Réponse | `direct-answer` | Qui intervient, où, comment, en 40 à 60 mots ; siège à Bordeaux (`docs/seo/journal.md:2984`). Pour Toulouse, Marseille et Lille, la réponse dit que l'intervention se fait à distance depuis Bordeaux, en visio ; un déplacement pour un atelier ou une formation est chiffré dans le devis (déjà écrit dans `src/content/implantations/toulouse.json`, possible selon `lille.json` et `marseille.json`) : D29 de R1 garde ces pages à cette condition, sinon elles sortent du sitemap (contrôle A-D35). |
+| 2 | Réponse | `direct-answer` | Qui intervient, où, comment, en 40 à 60 mots ; siège à Bordeaux (« Bordeaux, à uniformiser sur tout le site », `docs/seo/journal.md:2984`). Pour Toulouse, Marseille et Lille, la réponse dit que l'intervention se fait à distance depuis Bordeaux, en visio ; un déplacement pour un atelier ou une formation est chiffré dans le devis (déjà écrit dans `src/content/implantations/toulouse.json`, possible selon `lille.json` et `marseille.json`) : D29 de R1 garde ces pages à cette condition, sinon elles sortent du sitemap (contrôle A-D35). |
 | 3 | Offre | `deliverables-grid` | Services disponibles sur place ou à distance. |
-| 4 | Preuve | `case-card-grid` ou `market-cases` | Cas de la région s'il existe, sinon cas réel le plus proche du besoin. |
+| 4 | Preuve | `case-card-grid` ou `market-cases` | Cas de la région s'il existe, sinon cas réel le plus proche du besoin. Toulouse, Lyon et Paris : « études du marché local sourcées, sans faux client local » (Q33, `25-reponses-simon-2026-12-07.md:39`), au lot P2 (contrôle A-D39). |
 | 5 | Zone | `editorial-prose` | Zone d'intervention, sans preuve locale inventée (besoin de section en 3.16). |
 | 6 | Prix | `pricing-cards` | Prix canoniques. |
 | 7 | Objections | `faq-accordion` | Déplacements, visio, délais de réponse non promis. |
@@ -1526,13 +1566,13 @@ Ordre des 13 emplacements du chap. 16.6, déjà codé dans `LANDING_SLOTS` (`src
 | 10 | Comparatif | `comparison-table` | Logiciel du marché, agence classique, Waimia. |
 | 11 | Objections | `faq-accordion` | Six questions d'objection. |
 | 12 | Engagements | `commitments-grid` | Code au client, hébergement sur ses comptes ; sans garantie. |
-| 13 | Formulaire | `contact-form` | Champs : nom, e-mail, message. Aucun choix fermé (`26-reponses-simon-2026-12-10.md:14`, emplacement 13). Face à D31 (deux champs, e-mail seul obligatoire), question en section 7 ; le contrôle A-D8 lit cette liste de champs. |
+| 13 | Formulaire (clôture) | `contact-form` | `CONTACT`. Champs : e-mail professionnel, entreprise, message. Les deux premiers viennent de D31 de R1, appliquée aux landings par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`) ; le message est facultatif. Aucun choix fermé : « Pas de formulaire à choix fermés pour l'emplacement 13 » (`26-reponses-simon-2026-12-10.md:14`). Le contrôle A-D8 lit cette liste. |
 
 ### 3.10 Guide
 
 Recette G7 de `page-recipes.json`, avec le lead magnet comme seul formulaire.
 
-Exception : un guide en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `AUDIT` après le rang 11 ; le lead magnet du rang 6 reste, en second. Pages concernées : `choisir-agence-ia-pme`, `cout-projet-ia-pme`, `accompagnement-ia-pme`.
+Exception : un guide en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `AUDIT` au rang 12, à la place du `cta-band` ; le lead magnet du rang 6 reste, en second. Pages concernées : `choisir-agence-ia-pme`, `cout-projet-ia-pme`, `accompagnement-ia-pme`.
 
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
@@ -1547,12 +1587,13 @@ Exception : un guide en exception de la section 1.2 (étape considération) clô
 | 9 | Objections | `faq-accordion` | Questions réelles (GSC, aperçus IA). |
 | 10 | Auteur | `author-byline` | Signature, date de mise à jour (critère 8). |
 | 11 | Maillage | `related-links` | Guide pilier et pages sœurs du silo. |
+| 12 | Clôture | `cta-band` | `LEAD` : le lead magnet du silo, rappelé en une ligne après la lecture. |
 
 ### 3.11 Comparatif
 
 Recette G8, avec un verdict en tête.
 
-Exception : un comparatif en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `AUDIT` après le rang 10 ; le lead magnet du rang 7 reste, en second. Pages concernées : `formateur-ia-organisme-freelance-agence`, `crm-sur-mesure-vs-crm-du-marche`, `lovable-vs-developpement-sur-mesure`.
+Exception : un comparatif en exception de la section 1.2 (étape considération) clôt par `footer-cta-band` avec `AUDIT` au rang 11, à la place du `cta-band` ; le lead magnet du rang 7 reste, en second. Pages concernées : `formateur-ia-organisme-freelance-agence`, `crm-sur-mesure-vs-crm-du-marche`, `lovable-vs-developpement-sur-mesure`.
 
 | Rang | Rôle | Type de section | Justification par le rôle |
 | --- | --- | --- | --- |
@@ -1566,6 +1607,7 @@ Exception : un comparatif en exception de la section 1.2 (étape considération)
 | 8 | Service | `used-service-callout` | Money page du silo. |
 | 9 | Objections | `faq-accordion` | Questions réelles. |
 | 10 | Auteur | `author-byline` | Signature, date. |
+| 11 | Clôture | `cta-band` | `LEAD` : le lead magnet du silo, après le verdict lu. |
 
 ### 3.12 Billet de blog et actualité
 
@@ -1579,7 +1621,7 @@ Modèle `essay` (`src/lib/templates/essay.ts:160` et suivantes). Deux changement
 | 4 | Lead magnet | `lead-capture-band` ou `cta-final` | CTA principal (`resolveEssayLead`, `src/lib/templates/essay.ts:110`). |
 | 5 | Maillage | `related-links` | Grappe du silo. |
 | 6 | Objections | `faq-accordion` | Questions réelles. |
-| 7 | Clôture | `cta-band` | Suit l'étape de la page (section 1.3). Actualités Claude : offre courte « déploiement Claude Team » à prix publié (D30 de R1) ; tant que le prix n'est pas publié (`21-goal-seo-geo-registre.md:31`, question en section 7), lead magnet du silo. |
+| 7 | Clôture | `cta-band` | `LEAD` du silo ; billets en exception (1.2) : `AUDIT`. Actualités Claude : offre courte « déploiement Claude Team » à prix publié (D30 de R1) ; tant que le prix n'est pas publié (« prix Claude Team publié », `21-goal-seo-geo-registre.md:31`, question en section 7), lead magnet du silo. |
 
 ### 3.13 Outil et diagnostic
 
@@ -1595,6 +1637,7 @@ Outil (recette G5) ; la section de hero dédiée est un usage fantôme du regist
 | 6 | Formulaire | `lead-capture-band` | CTA principal. |
 | 7 | Suite | `editorial-callout` | La séquence qui suit, annoncée honnêtement. |
 | 8 | Objections | `faq-accordion` | Questions réelles. |
+| 9 | Clôture | `cta-band` | `LEAD` : renvoi au formulaire du rang 6. |
 
 Diagnostic (`src/content/diagnostics/maturite-ia.json`, ordre actuel gardé) :
 
@@ -1604,7 +1647,7 @@ Diagnostic (`src/content/diagnostics/maturite-ia.json`, ordre actuel gardé) :
 | 2 | Outil | `diagnostic-stages` | Le diagnostic lui-même, CTA principal. |
 | 3 | Lecture | `feature-zigzag` | Que faire selon le résultat. |
 | 4 | Objections | `faq-accordion` | Questions réelles. |
-| 5 | Clôture | `footer-cta-band` | Vers `/audit-ia-pme`, page suivante. |
+| 5 | Clôture | `footer-cta-band` | `LEAD` : recevoir le résultat détaillé par e-mail (le diagnostic lui-même, aligné sur 1.1) ; `/audit-ia-pme` reste la page suivante, en lien secondaire. |
 
 ### 3.14 Hub et pages bespoke
 
@@ -1619,6 +1662,7 @@ Hub (recette G9 ; les hubs de ressources sont des vues filtrées, `src/pages/res
 | 5 | Liste | `list-index-section` | Liste complète filtrable. |
 | 6 | Lead magnet | `lead-capture-band` | CTA principal. |
 | 7 | Maillage | `related-links` | Piliers. |
+| 8 | Clôture | `cta-band` | `LEAD` : lead magnet par défaut du hub (section 0). |
 
 Pages bespoke de ressource (`/ressources/templates-n8n`, `/ressources/exemples-landing-pages`) :
 
@@ -1630,6 +1674,7 @@ Pages bespoke de ressource (`/ressources/templates-n8n`, `/ressources/exemples-l
 | 4 | Lead magnet | `lead-capture-band` | CTA principal. |
 | 5 | Service | `used-service-callout` | Money page du silo. |
 | 6 | Objections | `faq-accordion` | Questions réelles. |
+| 7 | Clôture | `cta-band` | `LEAD` du silo de la page. |
 
 ### 3.15 Confiance et hors funnel
 
@@ -1653,7 +1698,16 @@ Auteur :
 | 3 | Publications | `publications-panel` | Interventions. |
 | 4 | Clôture | `footer-cta-band` | `APPEL15`. |
 
-Remerciement : `welcome-section` (avec l'appel de 15 minutes, `APPEL15`), puis `case-card-grid`, puis `related-links`. Légale : `trust-legal-section`, puis `editorial-prose`. Utilitaire et fichier non routé : aucun ordre (hors grille marketing).
+Remerciement (`/bienvenue/<slug>`, `/bienvenue/contact`) :
+
+| Rang | Rôle | Type de section | Justification par le rôle |
+| --- | --- | --- | --- |
+| 1 | Confirmation | `welcome-section` | Ce qui arrive maintenant (ressource envoyée, ou réponse sous 24 h ouvrées). |
+| 2 | Preuve | `case-card-grid` | Cas clients, pendant que l'intérêt est là. |
+| 3 | Maillage | `related-links` | Guide du silo. |
+| 4 | Clôture | `cta-band` | `APPEL15` : parler 15 minutes sans attendre, jamais un second formulaire. |
+
+Légale : `trust-legal-section`, puis `editorial-prose`. Utilitaire et fichier non routé : aucun ordre (hors grille marketing).
 
 ### 3.16 Rôles non couverts (tâches DS Studio)
 
@@ -1671,7 +1725,7 @@ Chaque besoin devient une tâche dédiée : DS Studio, `src/sections/<type>/`, `
 
 ### 3.17 Sections jamais utilisées que les ordres posent
 
-Sur les 88 types jamais utilisés (registre 5.4, `30-registre-excellence.md:798`), les ordres du chapitre 3 (hors 3.16) en posent huit, comptés par le contrôle T sur tous les types cités de 3.1 à 3.15 ; les autres restent au catalogue sans emploi prévu. `booking-embed` n'y est plus : la page contact garde son organism (section 3.4).
+Sur les 88 types jamais utilisés (registre 5.4, « about-story-split », `30-registre-excellence.md:798`), les ordres du chapitre 3 (hors 3.16) en posent huit, comptés par le contrôle T sur tous les types cités de 3.1 à 3.15 ; les autres restent au catalogue sans emploi prévu. `booking-embed` n'y est plus : la page contact garde son organism (section 3.4).
 
 | Section | Type de page | Rôle |
 | --- | --- | --- |
@@ -1727,7 +1781,7 @@ Entrants : sources contextuelles (liens dans le texte, hors menu et pied de page
 
 ### 4.3 Pages sous le seuil (47)
 
-Référence de la garde : `scripts/data/entrants-contextuels-reference.json` (seuil 3). Cible de sortie : 0 page (`29-goal-excellence-pages.md:89`). Chaque page reçoit trois sources nommées, toutes indexables au registre (contrôle M), ce qui la porte à trois sources au moins même si aucune des sources d'aujourd'hui ne restait : pilier et page de service du silo, puis une page sœur du même sujet ; hubs, pages légales et institutionnelles reçoivent des pages qui les citent déjà dans leur texte. Les implantations reçoivent `/agence`, `/agence/methode` et `/implantations/bordeaux` (siège). Chaque lien est contextuel (une phrase qui le justifie), jamais une liste ajoutée en pied de section. Lot L8.
+Référence de la garde : `scripts/data/entrants-contextuels-reference.json` (seuil 3). Cible de sortie : 0 page (« Pages sous 3 sources de liens entrants », `29-goal-excellence-pages.md:93`). Chaque page reçoit trois sources nommées, toutes indexables au registre (contrôle M), ce qui la porte à trois sources au moins même si aucune des sources d'aujourd'hui ne restait : pilier et page de service du silo, puis une page sœur du même sujet ; hubs, pages légales et institutionnelles reçoivent des pages qui les citent déjà dans leur texte. Les implantations reçoivent `/agence`, `/agence/methode` et `/implantations/bordeaux` (siège). Chaque lien est contextuel (une phrase qui le justifie), jamais une liste ajoutée en pied de section. Lot L8.
 
 | Page | Sources aujourd'hui | Silo | Sources à ajouter |
 | --- | --- | --- | --- |
@@ -1780,16 +1834,16 @@ Référence de la garde : `scripts/data/entrants-contextuels-reference.json` (se
 | `/technologies` | 1 | - | `/services/automatisations`, `/services/agents-ia`, `/services/integration-claude` |
 ## 5. Grille du juge : instruments et falsifications
 
-Un critère est prouvé quand une mutation connue fait rougir son instrument. « jouée » : mutation exécutée, sortie ci-dessous ou en annexe B. « non jouée » : mutation écrite, pas encore exécutée ; elle l'est au lot L0 sur un build servi. « relecture » : instrument humain, étalonné au lot L0 sur une page piégée de sept pièges que le juge doit tous relever : un fait daté sans source (critère 7), une question de FAQ inventée (9), un texte à contraste insuffisant (13), un chiffre inventé (15), un champ `_en` divergent (16), une page commerciale sans preuve (18), un lien Cal payant (19). Tant que l'étalonnage n'est pas joué, ces critères sont non prouvés.
+Un critère est prouvé quand une mutation connue fait rougir son instrument. « jouée » : mutation exécutée, sortie ci-dessous ou en annexe B. « non jouée » : mutation écrite, pas encore exécutée ; elle l'est au lot L0 sur un build servi. « relecture » : instrument humain, étalonné au lot L0 sur une page piégée de neuf pièges que le juge doit tous relever : une réponse directe absente (critère 6), une objection absente (19), un fait daté sans source (critère 7), une question de FAQ inventée (9), un texte à contraste insuffisant (13), un chiffre inventé (15), un champ `_en` divergent (16), une page commerciale sans preuve (18), un lien Cal payant (19). Tant que l'étalonnage n'est pas joué, ces critères sont non prouvés.
 
 | N° | Axe | Critère | Instrument | Mutation qui doit le faire rougir | Falsification |
 | --- | --- | --- | --- | --- | --- |
-| 1 | SEO | Requête cible unique, dans un title de 60 caractères au plus (`29-goal-excellence-pages.md:24`), le H1 et les 100 premiers mots | contrôles Q1 à Q8, P6, V et W (annexe B) sur ce fichier ; sur le site : `scripts/check-requete-page.mjs`, à écrire au lot L0 | requête doublée, cible redirigée, collision ; requête retirée du H1 ; title de 61 caractères | Q, P6, V, W : jouées (F5 à F11, F19 à F24) ; `check-requete-page.mjs` : non jouée (n'existe pas encore). Écart déclaré : `s90-measure.py` lit la colonne `final` de S45 (`tasks/goal-seo-scratch-0712/s90-measure.py:14-15`), pas la table 2.2 ; sur 302 lignes de S45 avec une requête finale, 135 diffèrent de la requête principale de 1.3, dont 2 interdites par A-D15 (« agence no code marseille », « agence airtable bordeaux ») : mesure dans le bloc ci-dessous. Son verdict ne vaut donc pas pour le critère 1 tant que L0 n'a pas livré l'instrument qui lit 2.2 |
+| 1 | SEO | Requête cible unique, dans un title de 60 caractères au plus (« Une requête cible par page », `29-goal-excellence-pages.md:24`), le H1 et les 100 premiers mots | contrôles Q1 à Q8, P6, V et W (annexe B) sur ce fichier ; sur le site : `scripts/check-requete-page.mjs`, à écrire au lot L0 | requête doublée, cible redirigée, collision ; requête retirée du H1 ; title de 61 caractères | Q, P6, V, W : jouées (F5 à F11, F19 à F24) ; `check-requete-page.mjs` : non jouée (n'existe pas encore). Écart déclaré : `s90-measure.py` lit la colonne `final` de S45 (`tasks/goal-seo-scratch-0712/s90-measure.py:14-15`), pas la table 2.2 ; sur 302 lignes de S45 avec une requête finale, 135 diffèrent de la requête principale de 1.3, dont 2 interdites par A-D15 (« agence no code marseille », « agence airtable bordeaux ») : mesure dans le bloc ci-dessous. Son verdict ne vaut donc pas pour le critère 1 tant que L0 n'a pas livré l'instrument qui lit 2.2 |
 | 2 | SEO | Description ≤ 160, canonical, sitemap | `check-head`, `check-seo`, `check-sitemap` | description de 161 caractères | non jouée (pas de `dist/`) |
 | 3 | SEO | JSON-LD valide, sans doublon | `check-jsonld`, compte de `"@type"` | second FAQPage | non jouée (pas de `dist/`) |
 | 4 | SEO | Recommandations appliquées ou écartées | contrôle R (annexe B), registre 31- | recommandation retirée du rattachement | jouée (F16) |
 | 5 | SEO | 3 sources entrantes, sortants vers pilier et service | `check-entrants-contextuels`, `check-tunnels`, `check-silos` ; contrôle M (annexe B) sur la table 4.3 | page à 2 sources ; source retirée de 4.3 | jouée sur `juger` (sortie ci-dessous) et M (F27) ; `check-silos` lancé ; `check-tunnels` non jouée |
-| 6 | GEO | Réponse directe de 40 à 60 mots | `check-page-rhythm` (`directAnswerWords`) pour les pages de la recette ; relecture ailleurs | réponse ramenée à 5 mots | jouée sur `assessPage` (sortie ci-dessous) |
+| 6 | GEO | Réponse directe de 40 à 60 mots | `check-page-rhythm` (`directAnswerWords`) pour les pages de la recette ; relecture ailleurs (piège de l'étalonnage) | réponse ramenée à 5 mots ; réponse directe absente | jouées sur `assessPage` (sortie ci-dessous : « réponse directe de 5 mots » et « bloc « reponse-directe » absent ») |
 | 7 | GEO | Faits datés et sourcés, tableau quand on compare | relecture ; variante « sources » à créer (section 3.16, lot L9c) | fait daté sans source | relecture, non prouvé (étalonnage L0) ; instrument outillé après L9c |
 | 8 | GEO | Auteur, date, entité | HTML servi, JSON-LD | auteur retiré | non jouée (pas de `dist/`) |
 | 9 | GEO | FAQ de questions réelles | relevé GSC, aperçus IA, `geo-tracking.csv` | question inventée | relecture, non prouvé (étalonnage L0) |
@@ -1802,7 +1856,7 @@ Un critère est prouvé quand une mutation connue fait rougir son instrument. «
 | 16 | Contenu | Champs `_en` cohérents | relecture | `_en` divergent | relecture, non prouvé (étalonnage L0) |
 | 17 | Marketing | CTA principal accordé à l'étape | carte (section 1), contrôles P1 à P5 ; contrôle du CTA sur `dist/` au lot L0 | CTA `AUDIT` sur une page de découverte | P : jouée (F1 à F4) ; sur `dist/` : non jouée |
 | 18 | Marketing | Preuve sur toute page commerciale | `src/content/cases/`, pages secteurs | page commerciale sans preuve | relecture, non prouvé (étalonnage L0) |
-| 19 | Marketing | Objection, prix canoniques, aucun Cal payant | `check-pricing`, recherche `cal.com` ; contrôles A-D10, A-D11 (liste des prix dérivée de `src/data/pricing.ts`) | prix modifié ; lien payant | A-D11 jouée (F18) ; `check-pricing` lancé, mutation non jouée |
+| 19 | Marketing | Objection, prix canoniques, aucun Cal payant | objection : bloc `faq-accordion` présent (`assessPage` sur les pages de la recette) et objection principale en premier (relecture, piège de l'étalonnage) ; prix : `check-pricing`, contrôle A-D11 (liste dérivée de `src/data/pricing.ts`) ; Cal : recherche `cal.com`, contrôle A-D10 | objection absente (FAQ retirée) ; prix modifié ; lien payant | objection : jouée sur `assessPage` (« bloc « faq » absent ») ; A-D11 jouée (F18) ; `check-pricing` lancé, mutation non jouée |
 | 20 | Marketing | Le formulaire ou le lead magnet aboutit | e2e sur le build servi, faux Resend | route d'API cassée | non jouée |
 
 Sorties des instruments du dépôt (lecture seule, 11/12/2026), commandes imprimées en entier :
@@ -1810,7 +1864,7 @@ Sorties des instruments du dépôt (lecture seule, 11/12/2026), commandes imprim
 <!-- instruments:debut -->
 ```text
 $ node scripts/check-silos.mjs
-check-silos · OK · 12 silos = 12 thèmes du maillage · 323 contenus vérifiés.
+check-silos · OK · 12 silos = 12 thèmes du maillage · 325 contenus vérifiés.
 (code de sortie 0)
 $ node scripts/check-pricing.mjs
 ✓ check-pricing : taux horaire 99 € HT, 2 formats de formation (10 h / 2000 €, 20 h / 4000 €) et prix d'entrée commercial 790 € HT à source unique (src/ , dist/ absent).
@@ -1834,6 +1888,8 @@ const sansFaq = { ...page, sections: page.sections.filter(s => s.type !== 'faq-a
 console.log('assessPage, FAQ retirée :', JSON.stringify(assessPage(sansFaq, recipe).problems));
 const courte = { ...page, sections: page.sections.map(s => ['direct-answer','definition-extract'].includes(s.type) ? { ...s, answer_fr: 'Make relie vos outils simplement.', statement_fr: 'Make relie vos outils simplement.' } : s) };
 console.log('assessPage, réponse directe de 5 mots :', JSON.stringify(assessPage(courte, recipe).problems));
+const sansReponse = { ...page, sections: page.sections.filter(s => !['direct-answer','definition-extract'].includes(s.type)) };
+console.log('assessPage, réponse directe retirée :', JSON.stringify(assessPage(sansReponse, recipe).problems));
 const { scanText } = await import('./scripts/check-ai-tells.mjs');
 console.log('scanText, phrase piégée :', JSON.stringify(scanText('En résumé, ce guide est un véritable levier.')), '| phrase neutre :', JSON.stringify(scanText('Le guide liste les étapes.')));
 "
@@ -1841,6 +1897,7 @@ juger, 2 sources : [["/a",2]] | 3 sources : 0 échec
 assessPage, automatisation-make telle quelle : 0 problème
 assessPage, FAQ retirée : ["812 mots (attendu 1200 à 1800)","bloc « faq » absent (faq-accordion)"]
 assessPage, réponse directe de 5 mots : ["1183 mots (attendu 1200 à 1800)","réponse directe de 5 mots (attendu 40 à 60)"]
+assessPage, réponse directe retirée : ["1165 mots (attendu 1200 à 1800)","bloc « reponse-directe » absent (direct-answer, definition-extract)"]
 check-ai-tells : OK, 3 occurrences connues (référence 3).
 scanText, phrase piégée : {"tic-ia":1} | phrase neutre : {}
 (code de sortie 0)
@@ -1878,25 +1935,25 @@ print(len(f), 'lignes S45 avec final ;', len(ecart), 'dont final différent de l
 
 ### 6.1 Principes
 
-Modèles d'abord, puis pages par valeur (`29-goal-excellence-pages.md:69-70`). Une branche et une PR par lot, trois workers au plus, un build à la fois. Chaque lot finit par le juge sur le build servi ; un lot ne commence que si ses entrées existent. Les lots de pages appliquent la table 2.2 page par page ; une page protégée garde title, H1 et requête.
+Modèles d'abord, puis pages par valeur (« Modèles canoniques », « Pages une à une, par valeur », `29-goal-excellence-pages.md:73-74`). Une branche et une PR par lot, trois workers au plus, un build à la fois. Chaque lot finit par le juge sur le build servi ; un lot ne commence que si ses entrées existent. Les lots de pages appliquent la table 2.2 page par page ; une page protégée garde title, H1 et requête. Chaque lot finit par sa consignation : une ligne par élément (10/10, bloqué ou écarté) dans `docs/state/30-registre-excellence.md` et dans le registre R3 du Drive (« consigné dans `docs/state/30-registre-excellence.md` et dans le registre R3 », `29-goal-excellence-pages.md:11`). Trois PR ouvertes attendent la relecture de Simon et ne sont pas fusionnées par nous : #330 (relance J+3), #339 (avis d'outils J6, `entrants-contextuels-reference.json`, `agent-ia-gratuit`, `n8n-vs-make`), #344 (estimateur, `pricing.ts`, `developpement-sur-mesure.json`). Un lot qui touche leurs fichiers attend leur fusion, ou se rebase dessus avant de commencer (colonne « Dépend de »).
 
 ### 6.2 Lots
 
 | Lot | Dépend de | Contenu | Pages | Fichiers | Critères visés | Preuve de sortie |
 | --- | --- | --- | --- | --- | --- | --- |
-| L0 | - | Instruments et recettes. (1) `scripts/check-requete-page.mjs` : lit la table 2.2 de ce fichier (puis `keywords.json` après L1) et vérifie, page par page sur `dist/client`, title de 60 caractères au plus, requête dans le title, le H1 et les 100 premiers mots (normalisation et pluriels de `has()` de s90) ; falsification sur une copie de `dist/` : H1 privé de la requête, title de 61 caractères. (2) `s90-measure.py` versionné dans `scripts/` (aujourd'hui sous `tasks/`, ignoré par git, `.gitignore:67`), relu sur 2.2 au lieu de la colonne `final` de S45 ; d'ici là, l'écart de la section 5 est déclaré. (3) Contrôle du CTA principal sur `dist/` d'après 1.3. (4) Notes de `LANDING_SLOTS` et G3 conformes aux décisions. (5) `market-cases` au bloc preuve n° 1 de `service-g1`. (6) Falsifications non jouées ; étalonnage du juge sur une page piégée | aucune page publiée | `scripts/`, `src/data/page-recipes.json` (G3), `src/lib/templates/landing.ts` (`LANDING_SLOTS`) | 1, 2, 3, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 20 | chaque instrument rougit sur sa mutation ; le juge relève les sept pièges |
+| L0 | - | Instruments et recettes. (1) `scripts/check-requete-page.mjs` : lit la table 2.2 de ce fichier (puis `keywords.json` après L1) et vérifie, page par page sur `dist/client`, title de 60 caractères au plus, requête dans le title, le H1 et les 100 premiers mots (normalisation et pluriels de `has()` de s90) ; falsification sur une copie de `dist/` : H1 privé de la requête, title de 61 caractères. (2) `s90-measure.py` versionné dans `scripts/` (aujourd'hui sous `tasks/`, ignoré par git, `.gitignore:67`), relu sur 2.2 au lieu de la colonne `final` de S45 ; d'ici là, l'écart de la section 5 est déclaré. (3) Contrôle du CTA principal sur `dist/` d'après 1.3. (4) Notes de `LANDING_SLOTS` et G3 conformes aux décisions. (5) `market-cases` au bloc preuve n° 1 de `service-g1`. (6) Falsifications non jouées ; étalonnage du juge sur une page piégée | aucune page publiée | `scripts/`, `src/data/page-recipes.json` (G3), `src/lib/templates/landing.ts` (`LANDING_SLOTS`) | 1, 2, 3, 7, 8, 9, 10, 11, 13, 15, 16, 17, 18, 20 | chaque instrument rougit sur sa mutation ; le juge relève les neuf pièges |
 | L1 | L0 | Requêtes : `keywords.json` et la carte thématique alignés sur la table 2.2, en PR dédiée (6/12) | toutes (données) | `docs/seo/keywords.json`, `docs/seo/carte-thematique-waimia.csv` | 1, 4 | annexe B rejouée sur le fichier mis à jour ; `check-requete-page.mjs` lit `keywords.json` |
-| L2 | L0 | Modèle service (G1 étendu à toutes les pages de service et de formation) | témoin `/services/automatisation-make` | `src/data/page-recipes.json`, `src/content/services/`, `src/content/formations/` | 1 à 20 | juge 10/10 sur le témoin ; `check-page-rhythm` vert sur la liste étendue |
-| L3 | L0, L9b, L9c | Modèle essay : emplacement de réponse directe, clôture selon l'étape ; actualités Claude : clôture D30 dès que le prix est publié | témoin `/blog/agent-ia-gratuit` | `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 12, 17 | juge 10/10 sur le témoin |
-| L4 | L0, L9a, L9b, L9c | Modèles guide et comparatif, avec la clôture des exceptions (3.10, 3.11) ; section « agent ia gratuit » du guide de définition, avec lien vers le billet | témoins `/ressources/guides/agent-ia-definition`, `/ressources/comparatifs/n8n-vs-make` | `src/pages/ressources/guides/[...slug].astro`, `src/pages/ressources/comparatifs/[...slug].astro`, JSON des témoins | 1, 5, 6, 7, 12, 17 | juge 10/10 sur les témoins |
+| L2 | L0, #344 (fusion ou rebase avant de commencer) | Modèle service (G1 étendu à toutes les pages de service et de formation) | témoin `/services/automatisation-make` | `src/data/page-recipes.json`, `src/content/services/`, `src/content/formations/` | 1 à 20 | juge 10/10 sur le témoin ; `check-page-rhythm` vert sur la liste étendue |
+| L3 | L0, L9b, L9c, #339 (fusion ou rebase avant de commencer) | Modèle essay : emplacement de réponse directe, clôture selon l'étape ; actualités Claude : clôture D30 dès que le prix est publié | témoin `/blog/agent-ia-gratuit` | `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 12, 17 | juge 10/10 sur le témoin |
+| L4 | L0, L9a, L9b, L9c, #339 (fusion ou rebase avant de commencer) | Modèles guide et comparatif, avec la clôture des exceptions (3.10, 3.11) ; section « agent ia gratuit » du guide de définition, avec lien vers le billet | témoins `/ressources/guides/agent-ia-definition`, `/ressources/comparatifs/n8n-vs-make` | `src/pages/ressources/guides/[...slug].astro`, `src/pages/ressources/comparatifs/[...slug].astro`, JSON des témoins | 1, 5, 6, 7, 12, 17 | juge 10/10 sur les témoins |
 | L5 | L0, L9e | Modèle secteur (réponse directe, confiance avant la clôture) ; fusion du guide comptable en 301 ; repointage de ses liens entrants avant le merge : `src/content/secteurs/comptabilite.json` (deux liens, `html_fr` et `html_en`, lignes 146 et 147), `src/lib/internal-mesh.ts:423`, puis `rg -n 'guides/automatisation-comptable' .` sur tout le dépôt hors fichiers générés ; H1 du cas d'usage | témoin `/secteurs/comptabilite`, `/cas-usages/finance-comptabilite` | `src/lib/templates/sector.ts`, `src/data/depublished.ts`, `src/lib/internal-mesh.ts`, JSON des pages | 1, 5, 6, 12, 17, 18 | juge 10/10 ; 301 dans `.vercel/output/config.json` ; `rg` sans lien vers l'ancienne URL hors `depublished.ts` et fichiers générés |
 | L6 | L0 | Modèle cas client (réponse directe, service utilisé) | témoin `/cas-clients/amploi` | `src/lib/templates/case-study.ts` | 6, 17, 18 | juge 10/10 sur le témoin |
-| L7a | L0, L9g | Outil et diagnostic ; rebrancher la section de hero dédiée | témoins `/ressources/outils/grille-taches-a-automatiser`, `/ressources/diagnostics/maturite-ia` | pages et JSON des outils | 12, 17, 20 | juge 10/10 ; e2e du formulaire |
-| L7b | L0, L9f | Landing pages (ordre 16.6, décisions du 10/12) | une LP témoin | `src/content/lp/` | 12, 17, 20 | juge 10/10 ; ni délai ni garantie dans le HTML |
-| L7c | L0, L9f | Tarifs, contact, page audit ; formulaire de `/contact` : téléphone facultatif, aucune adresse personnelle refusée (section 3.4) ; relance à J+3 de D31 annoncée sous les formulaires puis envoyée par Resend, après la réponse de Simon (section 7) | `/tarifs`, `/contact`, `/audit-ia-pme` | `src/data/pages/tarifs.json`, `src/components/ui/organisms/conversion/ContactForm.astro` | 6, 17, 19, 20 | juge 10/10 ; e2e du formulaire sans téléphone |
+| L7a | L0, L9g, #330 (fusionnée avant de commencer) | Outil et diagnostic ; rebrancher la section de hero dédiée ; la relance J+3 vient de la PR #330, pas de ce lot | témoins `/ressources/outils/grille-taches-a-automatiser`, `/ressources/diagnostics/maturite-ia` | pages et JSON des outils | 12, 17, 20 | juge 10/10 ; e2e du formulaire |
+| L7b | L0, L9f | Landing pages (ordre 16.6, décisions du 10/12, `26-reponses-simon-2026-12-10.md:14`) | une LP témoin | `src/content/lp/` | 12, 17, 20 | juge 10/10 ; ni délai ni garantie dans le HTML |
+| L7c | L0, L9f | Tarifs, contact, page audit ; formulaire de `/contact` ramené à e-mail professionnel, entreprise et message (D31, section 3.4) | `/tarifs`, `/contact`, `/audit-ia-pme` | `src/data/pages/tarifs.json`, `src/components/ui/organisms/conversion/ContactForm.astro` | 6, 17, 19, 20 | juge 10/10 ; e2e du formulaire à trois champs |
 | L7d | L0, L9d | Implantation (clause D29 en réponse directe), cas d'usage, démonstration | témoins `/implantations/bordeaux`, `/implantations/toulouse`, `/cas-usages/support-sav` | JSON et pages | 1, 6, 17, 18 | juge 10/10 ; « à distance » dans la réponse directe des trois villes de D29 |
 | L7e | L0 | Hub, agence, auteur, remerciement, légale | témoins `/ressources`, `/agence`, `/equipe/simon-beros` | pages bespoke et données | 8, 12, 17 | juge 10/10 |
-| L8 | L0 | Maillage : les 47 pages de la table 4.3 portées à trois sources au moins, avec les sources nommées (implantations : `/agence`, `/agence/methode`, `/implantations/bordeaux`) ; liens contextuels dans le texte des pages sources ; référence `scripts/data/entrants-contextuels-reference.json` mise à jour | 47 pages de 4.3 et leurs sources | JSON des pages sources, `scripts/data/entrants-contextuels-reference.json` | 5 | `check-entrants-contextuels` : 0 page sous le seuil |
+| L8 | L0, #339 (fusion ou rebase avant de commencer) | Maillage : les 47 pages de la table 4.3 portées à trois sources au moins, avec les sources nommées (implantations : `/agence`, `/agence/methode`, `/implantations/bordeaux`) ; liens contextuels dans le texte des pages sources ; référence `scripts/data/entrants-contextuels-reference.json` mise à jour | 47 pages de 4.3 et leurs sources | JSON des pages sources, `scripts/data/entrants-contextuels-reference.json` | 5 | `check-entrants-contextuels` : 0 page sous le seuil |
 | L9a | L0 | Tâche DS Studio de la ligne « Sommaire cliquable » de 3.16 : nouveau type (le hero à trois entrées n'est pas une table des matières) (`hero-summary-rail`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
 | L9b | L0 | Tâche DS Studio de la ligne « En bref en 3 à 5 puces » de 3.16 : variante liste de la section existante (`editorial-callout`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
 | L9c | L0 | Tâche DS Studio de la ligne « Sources datées » de 3.16 : variante « sources » (critère 7) (`editorial-prose`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue ; dont dépend l'instrument du critère 7 | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12, 7 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
@@ -1904,12 +1961,14 @@ Modèles d'abord, puis pages par valeur (`29-goal-excellence-pages.md:69-70`). U
 | L9e | L0 | Tâche DS Studio de la ligne « Réglementation du métier » de 3.16 : variante encadrée (`editorial-prose`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
 | L9f | L0 | Tâche DS Studio de la ligne « Coût interactif » de 3.16 : variante interactive (chap. 16.10) (`cost-already-paid`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
 | L9g | L0 | Tâche DS Studio de la ligne « Aperçu du PDF » de 3.16 : champ d'aperçu de pages (`hero-lead-magnet`), `src/sections/<type>/`, `gen:section-aggregate`, `check:section-modules`, propagation au catalogue | catalogue, puis les témoins qui l'emploient | `src/sections/` | 12 | `check:section-modules` vert ; démo au catalogue ; DS Studio |
-| P1 | L0, L1, L2, L7b, L7c, L8 | Pages qui convertissent : accueil (protégé), piliers et sous-services, services autonomes, formations, page audit, tarifs, LP, contact ; requêtes marquées « à écrire au lot P1 » en 2.2 | table 1.3, étapes considération et décision | JSON des pages | 1 à 20 | juge 10/10 page par page |
-| P2 | L0, L1, L5, L6, L7d, L8 | Secteurs, implantations, cas clients, cas d'usage ; mesure GSC de la collision « cabinet conseil » ; requêtes « à écrire au lot P2 » | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page |
+| L10 | L0 | Performance (« performance », `29-goal-excellence-pages.md:75`) : Lighthouse mobile et LCP sur le build servi pour un témoin par type, correctifs dans les modèles | témoins des lots L2 à L7e | composants et modèles concernés | 10, 11, 12 | rapport par témoin, mesure avant et après, sans régression GF-1 |
+| L11 | L0 | Balayage de débordement horizontal sur tout le build aux deux tailles (« Débordement horizontal sur tout le build, aux deux tailles », `29-goal-excellence-pages.md:94`) : 1440 et 390×844, chaque page du sitemap servi | toutes | correctifs dans les composants sources | 10 | 0 page en débordement, liste rejouable jointe |
+| L12 | L0, L8 | Indexation : les 96 URL du sitemap non indexées (registre 5.6 : 71 détectées non indexées, 25 inconnues de Google), dans l'ordre de `docs/state/26-indexation-a-demander.md` ; une demande seulement quand la page a trois sources entrantes (L8) ; re-inspection des quatre secteurs vus en noindex ou en redirection par Google alors que la source dit `noindex` false ; `/secteurs/therapeutes` passe en `seo.noindex` (2.4) | 96 URL | `src/content/secteurs/therapeutes.json`, `docs/state/26-indexation-a-demander.md` | 2 | relevé GSC après demande ; demandes faites par Simon (section 7) |
+| P1 | L0, L1, L2, L7b, L7c, L8, #344 (fusion ou rebase avant de commencer) | Pages qui convertissent : accueil (protégé), piliers et sous-services, services autonomes, formations, page audit, tarifs, LP, contact ; requêtes marquées « à écrire au lot P1 » en 2.2 | table 1.3, étapes considération et décision | JSON des pages | 1 à 20 | juge 10/10 page par page |
+| P2 | L0, L1, L5, L6, L7d, L8 | Secteurs, implantations, cas clients, cas d'usage ; mesure GSC de la collision « cabinet conseil » ; requêtes « à écrire au lot P2 » ; études du marché local sourcées pour Toulouse, Lyon et Paris (Q33) ; noindex reporté des secteurs sans impression 28 jours après leur 10/10 (décision 5 du 14/10, `docs/seo/journal.md:2983`, section 2.3) | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page |
 | P3 | L0, L1, L4, L7a, L7e, L8 | Guides, comparatifs, outils, diagnostics, pages bespoke ; mesure GSC de « claude team » sur le hub et le billet, avant et après ; requêtes « à écrire au lot P3 » | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page |
 | P4 | L0, L1, L3, L8 | Billets et actualités ; dé-optimisation du billet `application-metier-exemples-pme`, avec mesure GSC avant (W50 : 25,5, 491 impressions) et 28 jours après, revert si le service ne monte pas (section 2.3) ; requêtes « à écrire au lot P4 » | table 1.3 | JSON des pages | 1 à 20 | juge 10/10 page par page ; relevé GSC à 28 jours |
 | P5 | L0, L1, L7e, L8 | Hubs, pages de confiance, légales (écartées de la grille marketing avec raison) ; requêtes « à écrire au lot P5 » | table 1.3 | pages | 8, 10, 13, 14 | juge sur les critères applicables |
-
 ### 6.3 Rattachement des 15 recommandations « à faire »
 
 Première colonne : libellé exact de `31-recos-ahrefs-semrush.md` (contrôle R).
@@ -1923,34 +1982,24 @@ Première colonne : libellé exact de `31-recos-ahrefs-semrush.md` (contrôle R)
 | I.1 « claude teams plan » (position 38) | L1, P3, P4 | `/ressources/guides/claude-fonctionnalites-pme`, `/blog/claude-pro-vs-team` | requête au hub « Prix de Claude » (D24 de R1) ; le billet la cite dans sa FAQ et lie le hub ; title et H1 du billet gardés (page protégée) |
 | I.5 / S30 title et H1 « Claude gratuit en français » | L1, P3 | `/ressources/guides/claude-gratuit` | title, H1, section « Claude en français », tableau des offres |
 | I.5 / S30 page prix « pricing claude » | L1, P3 | `/ressources/guides/claude-fonctionnalites-pme` | H2 et FAQ du hub des prix |
-| I.6 S33 suivi mensuel visibilité IA Semrush | section 7 | Semrush | dépendance de Simon (compte Semrush) |
-| K.0 point 7 / K.5.4 Backlink Audit | section 7 | `docs/seo/disavow-waimia.txt` | S57 : fichier préparé, jamais envoyé (`26-reponses-simon-2026-12-10.md:18`) ; 44 domaines non toxiques à retirer du fichier (`31-:109`) |
+| I.6 S33 suivi mensuel visibilité IA Semrush | écartée | Semrush | Semrush non fourni (Q38, `25-reponses-simon-2026-12-07.md:44`) : le relevé GEO reste sur le panel `geo-tracking.csv` |
+| K.0 point 7 / K.5.4 Backlink Audit | écartée | `docs/seo/disavow-waimia.txt` | backlinks hors périmètre (« Hors périmètre », `29-goal-excellence-pages.md:16`) ; S57 : fichier préparé, jamais envoyé (« jamais envoyé sans un des trois signaux », `26-reponses-simon-2026-12-10.md:18`) |
 | K.2.3 « anthropic academy » (2 400, KD 26) | L1, P1 | `/formations/claude` | bloc « Anthropic Academy ou formation accompagnée ? » |
 | K.2.3 « consultant seo geo paris » (1 900, KD 24) | L1, P1 | `/services/referencement-ia` | H2 consultant GEO |
-| K.9 S64 suivi de positions Semrush vivant | section 7 | Semrush, GSC | dépendance de Simon ; GSC reste la source en attendant |
-| K.10 exports Ahrefs manquants (Clusters, Traffic share, Search suggestions, Related terms, Overview) | section 7 | Ahrefs | dépendance de Simon (session Ahrefs) |
-| P05 M9 | section 7 | Ahrefs | dépendance de Simon (session Ahrefs) |
-| P05 J6 | section 7, puis lot P3 | `/ressources/comparatifs/*` | dépendance de Simon : ce qui a été branché chez un client |
-
+| K.9 S64 suivi de positions Semrush vivant | écartée | Semrush, GSC | Semrush non fourni (Q38) : GSC reste la source unique des positions |
+| K.10 exports Ahrefs manquants (Clusters, Traffic share, Search suggestions, Related terms, Overview) | bloquée | Ahrefs | Ahrefs non fourni (Q38) : volumes « n.m. » gardés, priorité par les impressions GSC |
+| P05 M9 | bloquée | Ahrefs | Ahrefs non fourni (Q38) |
+| P05 J6 | #339, puis P3 | `/ressources/comparatifs/*` | avis d'outils rédigés depuis la doc officielle, relus par Simon en PR (Q35, `25-reponses-simon-2026-12-07.md:41`) : PR #339 |
 ## 7. Dépendances de Simon
 
-Chaque ligne bloque seulement ce qu'elle nomme ; les autres lots avancent. Une ligne avec « Par défaut » dit ce que la stratégie applique tant que Simon n'a pas répondu.
+Section purgée le 11/12 contre 25-, 26- et R1 (contrôle D7) : tout ce que la délégation couvre est tranché dans le document ; ce qui dépend d'outils non fournis ou des liens externes est écarté ou bloqué (section 0, section 6.3). Il reste quatre dépendances extérieures ; chacune bloque seulement ce qu'elle nomme.
 
-| Dépendance | Ce qui est bloqué | Question exacte |
-| --- | --- | --- |
-| D30 de R1, prix de l'offre courte (`21-goal-seo-geo-registre.md:31`) | clôture des actualités Claude par l'offre « déploiement Claude Team » (1.1, 3.12, lot L3) | « Publie-t-on le prix de l'offre courte « déploiement Claude Team » sur le site, et lequel ? » Par défaut : lead magnet du silo. |
-| D31 de R1 et formulaire de `/contact` | retrait des listes `subject`, `besoin`, `budget` et du nom (section 3.4, lot L7c) | « Le formulaire de /contact passe-t-il aussi à deux champs (e-mail professionnel, entreprise facultative), ou garde-t-il ses listes pour qualifier le projet ? » Par défaut : gardé, téléphone facultatif. |
-| D31 de R1 et formulaire des landings | champs de l'emplacement 13 (section 3.9, lot L7b) | « Les landings gardent-elles nom, e-mail et message (décision du 10/12), ou passent-elles aux deux champs de D31 ? » Par défaut : nom, e-mail, message. |
-| D31 de R1, relance à J+3 | annonce et envoi automatique de la relance (lot L7c) | « La relance à J+3 remplace-t-elle la phrase « on ne relance pas » de /agence (`src/pages/agence/index.astro:175`), et part-elle de l'adresse `SITE.email` ? » Par défaut : rien n'est envoyé ni annoncé avant la réponse. |
-| D12 de R1, thérapeutes | indexation de `/secteurs/therapeutes`, sans requête (section 2.4) | « La page thérapeutes passe-t-elle en noindex, puisque la santé n'est pas un axe SEO (D12), ou reste-t-elle indexée sans requête ? » Par défaut : indexée, sans requête. |
-| Citations clients (S98, Q32) | témoignages, preuve n° 2 sous forme de citation (A-D28) | Les dix accords sont donnés (`25-reponses-simon-2026-12-07.md:45` : Balzeo, Amploi, Les Carnets de Montpellier, Inbound Value, Brow.X, airess.net, sprinkable.com, Createca, Izakaya Marrakech, Desangles Peinture). « Pour chacun, quel texte exact puis-je citer, et sous quel nom et quelle fonction ? » |
-| S57 désaveu (31-:109), fichier jamais envoyé sans un des trois signaux K.5.4 | nettoyage du fichier de désaveu | « Peux-tu exporter de Semrush la liste des 44 domaines non toxiques à retirer du fichier de désaveu ? Le fichier reste préparé et jamais envoyé sans signal. » |
-| S33 suivi AI Search (31-:95) | relevé mensuel de visibilité IA | « Peux-tu exporter chaque mois l'AI Search de Semrush pour waimia.com et les cinq concurrents, ou le relevé reste-t-il sur le panel `geo-tracking.csv` ? » |
-| S64 suivi de positions (31-:164) | Position Tracking Semrush | « Recrées-tu le Position Tracking chaque semaine, ou GSC reste-t-il la source unique ? » |
-| K.10 et M9 exports Ahrefs (31-:165, :197) | volumes « n.m. » des requêtes ajoutées, exports ziema.fr et chatbot | « Peux-tu relancer une session Ahrefs pour les exports Clusters, Traffic share, Search suggestions, Related terms, Overview, puis ceux de ziema.fr et de chatbot ? » |
-| J6 fiches outils (31-:201) | avis rédigés des comparatifs | « Lesquels de ces outils as-tu branchés chez un client, et chez qui puis-je le dire ? » |
-| Volumes non mesurés (Q38) | priorité entre pages au sein d'un lot P ; validation des 26 propositions tirées du H1 (section 2.4, compte du contrôle C) | « Peux-tu exporter les volumes Semrush des requêtes notées n.m. dans la table 2.2 ? » |
-| R1 hors dépôt | relecture des décisions D12, D16, D24 à D27, D29 à D31 et D34 par le contrôle A sans copie | « Peux-tu déposer R1 dans `docs/state/` ? Elles sont lues ici dans la copie fournie au juge le 11/12. » |
+| Nature | Dépendance | Ce qui est bloqué | Question exacte |
+| --- | --- | --- | --- |
+| montant | D30 de R1 (offre « à prix publié », adoptée le 03/12) ; « prix Claude Team publié » bloqué (`21-goal-seo-geo-registre.md:31`) | clôture des actualités Claude par l'offre courte (1.1, 3.12, lot L3) ; lead magnet d'ici là | « Quel est le montant de l'offre courte « déploiement Claude Team » ? » |
+| accord client | citations (S98, Q32) | témoignages, preuve n° 2 sous forme de citation (A-D28) | Les dix accords sont donnés (« Relance accords clients », `25-reponses-simon-2026-12-07.md:46` : Balzeo, Amploi, Les Carnets de Montpellier, Inbound Value, Brow.X, airess.net, sprinkable.com, Createca, Izakaya Marrakech, Desangles Peinture). « Pour chacun, quel texte exact puis-je citer, et sous quel nom et quelle fonction ? » |
+| relecture de PR | file de relecture de Simon, à ne pas fusionner nous-mêmes | #330 → L7a ; #339 → L3, L4, L8 ; #344 → L2, P1, A-D11 | « Peux-tu relire et fusionner, dans cet ordre, #330 (relance personnelle après téléchargement), #339 (avis d'outils J6) et #344 (estimateur sur mesure) ? » |
+| geste dans un compte | demandes d'indexation Search Console (lot L12) | indexation des 96 URL, dix par jour au plus | « Peux-tu faire les demandes d'indexation de la liste du jour dans `docs/state/26-indexation-a-demander.md`, une fois le lot L8 en production ? » |
 
 ## Annexe A. Décisions vérifiées
 
@@ -1959,56 +2008,61 @@ Chaque décision a un contrôle de l'annexe B (contrôle A, identifiant A-D<n>) 
 | Contrôle | R1 | Décision | Source |
 | --- | --- | --- | --- |
 | A-D1 | - | « agence automatisation ia » reste sur `/services/systemes-operationnels-ia` | décision du 6/12, annexe M : `docs/state/20-goal-seo-geo-conversion.md:4`, `docs/state/21-goal-seo-geo-registre.md:79` |
-| A-D2 | - | Pas de page `/agence-ia` : l'accueil porte « agence ia » | Q10, `25-reponses-simon-2026-12-07.md:15` |
-| A-D3 | - | « formation ia » reste sur `/formations` | Q8, `25-reponses-simon-2026-12-07.md:13` |
-| A-D4 | D13 (une page partenaires) | `/secteurs/agence` noindex, page partenaires | Q12, `25-reponses-simon-2026-12-07.md:17` |
+| A-D2 | - | Pas de page `/agence-ia` : l'accueil porte « agence ia » | Q10, `25-reponses-simon-2026-12-07.md:16` |
+| A-D3 | - | « formation ia » reste sur `/formations` | Q8, `25-reponses-simon-2026-12-07.md:14` |
+| A-D4 | D13 (une page partenaires) | `/secteurs/agence` noindex, page partenaires | Q12, `25-reponses-simon-2026-12-07.md:18` |
 | A-D5 | - | LP noindex, sans requête | `src/pages/lp/[...slug].astro:7`, `:64` |
-| A-D6 | - | LP : cas client après la méthode | `26-reponses-simon-2026-12-10.md:14` |
-| A-D7 | D9 (délais affichés, en attente) | LP : aucun délai par palier ni garantie | `26-reponses-simon-2026-12-10.md:14` |
-| A-D8 | D31 | LP : champs de l'emplacement 13 inclus dans nom, e-mail, message, sans choix fermés | `26-reponses-simon-2026-12-10.md:14` ; face à D31, question en section 7 |
-| A-D9 | - | Accueil : pas de nouvelle section pour Claude | `26-reponses-simon-2026-12-10.md:16` |
+| A-D6 | - | LP : cas client après la méthode | « cas client après la méthode », `26-reponses-simon-2026-12-10.md:14` |
+| A-D7 | D9 (délais affichés, en attente) | LP : aucun délai par palier ni garantie | « Aucun délai par palier ni garantie », `26-reponses-simon-2026-12-10.md:14` |
+| A-D8 | D31 | LP : champs de l'emplacement 13 inclus dans e-mail professionnel, entreprise, message ; aucun choix fermé | D31 appliquée par délégation (« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`) ; « Pas de formulaire à choix fermés pour l'emplacement 13 » (`26-reponses-simon-2026-12-10.md:14`) |
+| A-D9 | - | Accueil : aucune section ajoutée ne porte sur Claude (« pas de nouvelle section ni de nouvelle page à l'accueil ») | « Claude, mis légèrement en avant », `26-reponses-simon-2026-12-10.md:16` |
 | A-D10 | D31 (appel de 15 minutes) | Aucun lien Cal payant ; appel de 15 minutes gratuit | `src/site.config.ts:62-67` |
-| A-D11 | D9 (sprint de 999 €) | Prix cités seulement s'ils figurent dans la source unique des prix | `src/data/pricing.ts` (`:28`, `:109`, `:112`, `:235`, `:288`), `scripts/check-pricing.mjs` |
-| A-D12 | - | Désaveu jamais envoyé sans signal | `26-reponses-simon-2026-12-10.md:18` |
-| A-D13 | - | Guide `publicite-chatgpt`, pas de nouvelle offre | `26-reponses-simon-2026-12-10.md:27` |
+| A-D11 | D9 (sprint de 999 €) | Prix cités seulement s'ils figurent dans la source unique des prix ; rejoué après fusion ou rebase de #344, qui modifie `pricing.ts` | `src/data/pricing.ts:28`, `src/data/pricing.ts:109`, `src/data/pricing.ts:112`, `src/data/pricing.ts:235`, `src/data/pricing.ts:288`, `scripts/check-pricing.mjs` |
+| A-D12 | - | Backlinks et désaveu hors périmètre ; fichier jamais envoyé sans signal | « Hors périmètre », `29-goal-excellence-pages.md:16` ; « jamais envoyé sans un des trois signaux », `26-reponses-simon-2026-12-10.md:18` |
+| A-D13 | - | Guide `publicite-chatgpt`, pas de nouvelle offre | « Un guide informatif sourcé chez OpenAI et Google », `26-reponses-simon-2026-12-10.md:27` |
 | A-D14 | D2 (seo-geo-contenu reste), D25 | `seo-geo-contenu` et `referencement-ia` différenciées | décision du 14/10 : `docs/seo/journal.md:2982` |
 | A-D15 | - | Pas d'offre no code ni Airtable tant qu'aucune mission n'est documentée | décision du 14/10 : `docs/seo/journal.md:2985` |
-| A-D16 | - | Aucune requête « système X » | positionnement V8 : `docs/strategy/10-architecture-finale-v7.md:68`, `:136` |
+| A-D16 | - | Aucune requête « système X » | positionnement V8 : « Données verrouillées », `docs/strategy/10-architecture-finale-v7.md:68` ; « site web intelligent », `docs/strategy/10-architecture-finale-v7.md:136` |
 | A-D17 | - | Siège à Bordeaux | décision du 14/10 : `docs/seo/journal.md:2984`, `src/site.config.ts:37` ; la définition GEO de `docs/strategy/10-architecture-finale-v7.md:45` (Montpellier comme base) est antérieure et périmée sur ce point |
-| A-D18 | - | Formations sur devis | Q28, `25-reponses-simon-2026-12-07.md:33` |
+| A-D18 | - | Formations sur devis | Q28, `25-reponses-simon-2026-12-07.md:34` |
 | A-D19 | D31 (audit de 45 minutes) | Réservation de l'audit sur `/contact`, présentation sur `/audit-ia-pme` | `src/data/conversion.ts:4`, `:13-14` |
-| A-D20 | - | Templates n8n publiés et indexés | Q19, `25-reponses-simon-2026-12-07.md:24` |
-| A-D21 | - | Pilier `/services/ia-marketing` | Q22, `25-reponses-simon-2026-12-07.md:27` |
+| A-D20 | - | Templates n8n publiés et indexés | Q19, `25-reponses-simon-2026-12-07.md:25` |
+| A-D21 | - | Pilier `/services/ia-marketing` | Q22, `25-reponses-simon-2026-12-07.md:28` |
 | A-D22 | - | Hubs de ressources ramenés à des vues filtrées | `src/pages/ressources/index.astro:2`, `src/pages/ressources/comparatifs/index.astro:2` |
-| A-D23 | D3 (secteurs, en attente) | Secteurs en études de cas du marché sans preuve client | Q1, `25-reponses-simon-2026-12-07.md:5` ; Q34, `:39` |
-| A-D24 | J4 (revente des licences, en attente) | Licences Claude : configuration seulement | Q20, `25-reponses-simon-2026-12-07.md:25` |
-| A-D25 | - | Agents vocaux : page sur devis | Q21, `25-reponses-simon-2026-12-07.md:26` |
-| A-D26 | - | Comparatif BTP sur sources publiques | Q36, `25-reponses-simon-2026-12-07.md:41` |
+| A-D23 | D3 (secteurs, en attente) | Secteurs en études de cas du marché sans preuve client | Q1, `25-reponses-simon-2026-12-07.md:5` ; Q34, `25-reponses-simon-2026-12-07.md:40` |
+| A-D24 | J4 (revente des licences, en attente) | Licences Claude : configuration seulement | Q20, `25-reponses-simon-2026-12-07.md:26` |
+| A-D25 | - | Agents vocaux : page sur devis | Q21, `25-reponses-simon-2026-12-07.md:27` |
+| A-D26 | - | Comparatif BTP sur sources publiques | Q36, `25-reponses-simon-2026-12-07.md:42` |
 | A-D27 | - | Les corrections de `landing.ts` et de G3 sont planifiées au lot L0 | conséquence de A-D6 à A-D8 |
-| A-D28 | - | Aucun témoignage dans les ordres tant que le texte des citations manque (dix accords donnés) | Q32, `25-reponses-simon-2026-12-07.md:37`, `:45` |
-| A-D29 | D12 (en attente) | Thérapeutes et santé : recommandation « pas un axe SEO » appliquée par défaut ; `/secteurs/therapeutes` sans requête | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) |
+| A-D28 | - | Aucun témoignage dans les ordres tant que le texte des citations manque (dix accords donnés) | Q32 (`25-reponses-simon-2026-12-07.md:38`) ; accords (« Relance accords clients », `25-reponses-simon-2026-12-07.md:46`) |
+| A-D29 | D12 (en attente) | Thérapeutes et santé : recommandation « pas un axe SEO » tranchée par délégation ; `/secteurs/therapeutes` sans requête, noindex au lot L12 | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) |
 | A-D30 | D16 | Catalogue gardé en entier : les types non posés restent au catalogue (3.17) | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) |
 | A-D31 | D24 | Hub « Prix de Claude » : « claude team », « claude pro », « claude teams plan » sur `claude-fonctionnalites-pme` ; `claude-max-ou-team-petite-equipe` fusionnée (non servie) | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) ; `src/data/depublished.ts:107` |
 | A-D32 | D25 | Toute requête « geo » visant une page de service va à `/services/referencement-ia` | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) |
 | A-D33 | D26 | Aucune requête vers `reporting-automatise` ni `tableau-de-bord-direction`, fusionnées dans `donnees-reporting` | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) |
 | A-D34 | D27 | Aucun critère ni lot sur les hreflang (site monolingue) | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) |
 | A-D35 | D29 | Toulouse, Marseille, Lille : intervention à distance dite, sinon hors sitemap | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) ; JSON des trois villes |
-| A-D36 | D30 | Offre courte « déploiement Claude Team » en clôture des actualités Claude, lead magnet tant que le prix manque | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) ; `21-goal-seo-geo-registre.md:31` |
+| A-D36 | D30 | Offre courte « déploiement Claude Team » en clôture des actualités Claude, lead magnet tant que le montant manque | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) ; « prix Claude Team publié », `21-goal-seo-geo-registre.md:31` |
 | A-D37 | D31 | Formulaire de capture à deux champs (en place) ; plus de « formulaire à trois champs » en 3.16 | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) ; `src/components/ui/organisms/conversion/LeadCapture.astro:8-10` |
 | A-D38 | D34 | Umami, source de vérité des visites | R1 (`R1-decisions.md`, copie du Drive au 3/12, hors dépôt) |
-| Q5, Q7, Q8 | - | Pages du top 10 : title, H1 et requêtes du top 10 gardés | `29-goal-excellence-pages.md:75`, `:95` |
+| A-D39 | - | Toulouse, Lyon, Paris : études du marché local sourcées, sans faux client local | Q33, `25-reponses-simon-2026-12-07.md:39` |
+| A-D40 | - | Relance J+3 : PR #330, prérequis de L7a, non reconstruite | Q16, `25-reponses-simon-2026-12-07.md:22` |
+| A-D41 | - | Secteurs sans impression 28 jours après leur 10/10 : `seo.noindex` | décision 5 du 14/10 : `docs/seo/journal.md:2983` |
+| A-D42 | - | Section 7 limitée à l'extérieur réel ; rien de délégué n'y est redemandé | « tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10` |
+| A-D43 | - | Rien n'est redemandé d'Ahrefs ni de Semrush | Q38, `25-reponses-simon-2026-12-07.md:44` |
+| Q5, Q7, Q8, H | - | Pages du top 10 : title, H1 et requêtes du top 10 gardés | « Title, H1 et requête y sont conservés sauf preuve » (`29-goal-excellence-pages.md:79`) |
 
 ## Annexe B. Contrôles rejouables
 
 Lecture seule, depuis la racine du dépôt. Le script relit le texte de ce fichier (tables 1.1, 1.3, 2.2, 2.4, 2.5, 2.6, 4.3, chapitre 3, sections 6.2, 6.3 et 7) et refait les calculs depuis le registre, `keywords.json`, `docs/state/25-keywords-en-attente.json`, GSC, `src/data/pricing.ts`, `scripts/data/entrants-contextuels-reference.json` et les JSON sources des pages. Il ne réutilise aucune donnée du générateur. Commande :
 
-    awk '/^<!-- controle:debut -->$/{f=1;next} /^<!-- controle:fin -->$/{f=0} f' docs/state/32-strategie.md | grep -v '^```' | python3 -
+    awk '/^<!-- controle:debut -->$/{f=1;next} /^<!-- controle:fin -->$/{f=0} f' docs/state/32-strategie.md | grep -v '^```' | python3 - | tee /dev/stderr | tail -n 1 | grep -qx 'FIN : code 0'
 
-Une falsification visée « A:A-D8 » ne compte comme rouge que si l'identifiant A-D8 figure dans les échecs du contrôle A ; les autres doivent faire échouer le contrôle nommé. Code de sortie 0 si tous les contrôles passent et si chaque falsification fait rougir sa cible, 1 sinon.
+Garde d'entrée vide (contrôle B) : la sortie s'affiche sur l'erreur standard et le code de sortie est celui du dernier `grep`, qui exige la ligne finale « FIN : code 0 ». Un bloc extrait vide (marqueur renommé), un code qui plante ou une ligne finale retirée donnent donc un code non nul ; F49 et F50 le rejouent sur un texte muté. Vérificateur de citations (contrôle CITE) : chaque `fichier:ligne` du corps existe ; chaque texte entre guillemets, chaque nombre et chaque numéro de question de la clause qui précède la citation figure sur la ligne citée ; chaque « décision du J/M » est datée par une ligne citée sur la même ligne du document, ou par le titre de sa section ; toute citation d'un fichier de décision ou de goal (`docs/state/2x-` et `3x-`, `docs/seo/journal.md`, `docs/seo/ROUTINE.md`, `docs/strategy/10-architecture-finale-v7.md`) porte une ancre dans sa clause (extrait entre guillemets, nombre, numéro de question ou date), sans quoi un renvoi décalé d'une ligne passerait (F52, F53) ; les citations de code (`src/`, `scripts/`) restent vérifiées sur leur existence et leurs ancres quand elles en ont ; chaque « Dn de R1 » et chaque décision R1 de l'annexe A existe dans R1, lu à `docs/state/R1-decisions.md` ou, à défaut, à la copie du juge hors dépôt (sans R1, le contrôle échoue). Cohérence du funnel : F1 recalcule l'étape et le CTA de chaque ligne de 1.3 depuis 1.1 et 1.2 ; F2 recalcule le lead magnet (règle de la section 0) ; F3 exige que le dernier rang de chaque ordre du chapitre 3 soit une clôture portant un CTA admis pour les types de l'ordre, et que les clôtures couvrent le CTA principal de chacun. Section 7 (contrôle N) : quatre natures admises (montant, accord client, relecture de PR, geste dans un compte), aucun sujet délégué ou hors périmètre. Une falsification visée « A:A-D8 » ne compte comme rouge que si l'identifiant A-D8 figure dans les échecs du contrôle A ; les autres doivent faire échouer le contrôle nommé. Code de sortie 0 si tous les contrôles passent et si chaque falsification fait rougir sa cible, 1 sinon.
 
 <!-- controle:debut -->
 ```python
-import collections, json, os, re, sys, unicodedata, html as H
+import collections, json, os, re, subprocess, sys, unicodedata, html as H
 DOC = open("docs/state/32-strategie.md", encoding="utf-8").read()
 REG = open("docs/state/30-registre-excellence.md", encoding="utf-8").read()
 KW = json.load(open("docs/seo/keywords.json"))["keywords"]
@@ -2022,12 +2076,17 @@ PRICING = open("src/data/pricing.ts", encoding="utf-8").read()
 LANDING = open("src/lib/templates/landing.ts", encoding="utf-8").read()
 LEADCAP = open("src/components/ui/organisms/conversion/LeadCapture.astro", encoding="utf-8").read()
 REF = json.load(open("scripts/data/entrants-contextuels-reference.json"))
+DEPUB = open("src/data/depublished.ts", encoding="utf-8").read()
+TAXO = open("src/data/taxonomies.ts", encoding="utf-8").read()
+MESH = open("src/lib/internal-mesh.ts", encoding="utf-8").read()
+R25 = open("docs/state/25-reponses-simon-2026-12-07.md", encoding="utf-8").read()
 GSC = json.load(open("docs/seo/data/2026-W50/gsc-performance.json"))["periods"]["last28"]["byPageQuery"]
 LM = set(re.findall(r"^  '([a-z0-9-]+)': \{", CONV.split("export const LEAD_MAGNETS")[1].split("} as const")[0], re.M))
 SECTIONS = set(os.listdir("src/sections"))
 ETAPES = ("découverte", "considération", "décision", "après-vente/confiance", "hors funnel")
 CTA_OK = {"découverte": r"LEAD:[a-z0-9-]+", "considération": r"AUDIT", "décision": r"CONTACT|TARIFS",
-          "après-vente/confiance": r"AUDIT|APPEL15|AUCUN", "hors funnel": r"AUCUN"}
+          "après-vente/confiance": r"AUDIT|APPEL15", "hors funnel": r"AUCUN"}
+CODES = r"\b(AUDIT|APPEL15|CONTACT|TARIFS|LEAD|AUCUN)\b"
 KWQ = {x["query"]: x for x in KW}
 HUB_CLAUDE = "/ressources/guides/claude-fonctionnalites-pme"
 NOMBRES = {"six": 6, "sept": 7, "huit": 8, "neuf": 9, "dix": 10}
@@ -2155,8 +2214,21 @@ def ordre(doc, titre, debut=None):
             if l.strip():
                 break
     return out
+REDIR = dict(re.findall(r"'(/[^']+)':\s*'(/[^']+)'", DEPUB))
+for _a, _b in re.findall(r"^  '?([a-z0-9-]+)'?: '([a-z0-9-]+)',", DEPUB.split("DEPUBLISHED_SERVICES")[1].split("};")[0], re.M):
+    REDIR["/services/" + _a] = "/services/" + _b
+def heritiere(u):
+    vus = set()
+    while u in REDIR and u not in vus:
+        vus.add(u); u = REDIR[u]
+    return u
+def heritieres():
+    return {heritiere(u) for (u, q), (i, p) in COUPLES.items() if u in REDIR and i >= 10 and p <= 10}
 def protegees():
-    return sorted({p for p, v in REGR.items() if v["servie"] and v["top"].startswith("oui")} | {"/services/integration-claude"})
+    return sorted({p for p, v in REGR.items() if v["servie"] and v["top"].startswith("oui")} | {"/services/integration-claude"} | heritieres())
+def table26(doc):
+    b = bloc(doc, "### 2.6 ")
+    return [tk(r[0]) for r in lignes(b[:b.index("Couples du top 10 qui")])]
 def principale(p):
     L = [x for x in KW if x["target"] == p]
     return sorted(L, key=lambda x: (x.get("priority") or 9, -(x.get("volume") or 0)))[0]["query"] if L else None
@@ -2217,14 +2289,17 @@ def Q4(doc):
     return [f"{p} sans requête ni « aucune »" for p, v in REGR.items() if v["servie"] and v["ix"].startswith("oui") and p not in vis and p not in a]
 def Q5(doc):
     e, pp = [], protegees()
-    if len(pp) != 20:
-        e.append(f"{len(pp)} pages protégées au lieu de 20")
+    if sorted(table26(doc)) != pp:
+        e.append(f"table 2.6 : {sorted(set(pp) ^ set(table26(doc)))}")
+    m = re.search(r"; (\d+) pages protégées\.", doc)
+    if not m or int(m.group(1)) != len(pp):
+        e.append(f"compte écrit des pages protégées ({len(pp)} mesurées)")
     for p in pp:
         q = principale(p)
         if q and cible(doc, q) != p:
             e.append(f"{p} : sa requête principale « {q} » vise {cible(doc, q)}")
         m = re.match(r"oui \(«\s*(.+?)\s*»", REGR[p]["top"])
-        if not m and p != "/services/integration-claude":
+        if not m and p != "/services/integration-claude" and p not in heritieres():
             e.append(f"{p} : requête du top 10 illisible")
         if m and m.group(1) in KWQ and KWQ[m.group(1)]["target"] == p and cible(doc, m.group(1)) != p:
             e.append(f"{p} : requête du top 10 « {m.group(1)} » déplacée")
@@ -2249,9 +2324,14 @@ def Q8(doc):
     exc = set(re.findall(r"^- exception top 10 `([^`]+)`", bloc(doc, "### 2.6 "), re.M))
     pp, e = set(protegees()), []
     for (u, q), (i, p) in sorted(COUPLES.items()):
-        if u in pp and i >= 10 and p <= 10 and q not in exc and cible(doc, q) != u:
-            e.append(f"« {q} » ({u}, {p:.1f}, {i} impr.) absente de 2.2 sur sa page")
+        h = heritiere(u)
+        if h in pp and i >= 10 and p <= 10 and q not in exc and cible(doc, q) != h:
+            e.append(f"« {q} » ({u}, {p:.1f}, {i} impr.) absente de 2.2 sur {h}")
     return e
+def H_(doc):
+    # toute 301 dont l'URL d'origine garde des couples du top 10 : l'héritière est protégée (2.6)
+    t = table26(doc)
+    return [f"{h} héritière d'une 301 du top 10, absente de 2.6" for h in sorted(heritieres()) if h not in t]
 SOURCES_VOL = R31.splitlines() + S45.splitlines() + CARTE.splitlines()
 def nombres(t):
     vus = set()
@@ -2275,8 +2355,14 @@ def V(doc):
             a = ATT[q].get("volume")
             if entier(v) != a and not (a in nombres(r[5]) and volume_source(q, v)):
                 e.append(f"« {q} » : {v} au lieu de {a} (en attente, écart non déclaré)")
-        elif v != "n.m." and not volume_source(q, v):
-            e.append(f"« {q} » : volume {v} sur aucune ligne source qui nomme la requête")
+        elif v != "n.m.":
+            cites = [(f, a, b) for (_, f, a, b, _, _) in citations("| " + r[5] + " |") if f]
+            if cites:
+                ok = any(entier(v) in nombres(" ".join(lignes_de(trouver(f))[a - 1:b])) for f, a, b in cites if trouver(f))
+                if not ok:
+                    e.append(f"« {q} » : volume {v} absent des lignes citées {[f'{f}:{a}' for f, a, _ in cites]}")
+            elif not volume_source(q, v):
+                e.append(f"« {q} » : volume {v} sur aucune ligne source qui nomme la requête")
     return e
 def W(doc):
     lt, e = set(lots(doc)), []
@@ -2284,12 +2370,20 @@ def W(doc):
         q, t = tk(r[0]), tk(r[2])
         if t not in REGR or mots_presents(q, t):
             continue
-        m = re.search(r"à écrire au lot (L\d[a-z]?|P\d)\b", r[5])
+        m = re.search(r"à écrire au lot (L\d+[a-z]?|P\d)\b", r[5])
         if not m or m.group(1) not in lt:
             e.append(f"« {q} » : mots absents de {t}, sans « à écrire au lot X »")
     return e
+PR_OUVERTES = {"#330": ["L7a"], "#339": ["L3", "L4", "L8"], "#344": ["L2", "P1"]}  # fichiers touchés : section 6.1
 def L(doc):
-    return [f"{k} ne dépend pas de L0" for k, c in lots(doc).items() if k != "L0" and "L0" not in re.findall(r"[LP]\d[a-z]?", c[1])]
+    lt = lots(doc)
+    e = [f"{k} ne dépend pas de L0" for k, c in lt.items() if k != "L0" and "L0" not in re.findall(r"[LP]\d+[a-z]?", c[1])]
+    e += [f"{k} ne dépend pas de {pr}" for pr, ks in PR_OUVERTES.items() for k in ks if k in lt and pr not in lt[k][1]]
+    e += [f"{pr} absente de 6.1" for pr in PR_OUVERTES if pr not in bloc(doc, "### 6.1 ")]
+    a11 = [l for l in chapitre(doc, "## Annexe A").splitlines() if l.startswith("| A-D11 |")]
+    if not a11 or "#344" not in a11[0]:
+        e.append("A-D11 sans dépendance à #344")
+    return e
 def M(doc):
     sous = {p for p, n in REF["pages"].items() if n < REF["seuil"]}
     t = lignes(bloc(doc, "### 4.3 "))
@@ -2323,8 +2417,14 @@ def C(doc):
     if f"### 2.4 Pages indexables sans requête ({len(n24)})" not in doc:
         e.append("en-tête 2.4")
     h1 = [r for r in n24 if not r[1].startswith("aucune") and re.search(r"(?<![\w«])H1(?![\w])", r[3])]
-    if f"validation des {len(h1)} propositions tirées du H1" not in bloc(doc, "## 7. "):
-        e.append(f"section 7 : {len(h1)} propositions tirées du H1")
+    for m in re.finditer(r"(\d+) (?:lignes|propositions)[^.\n]{0,40}?H1|H1 \((\d+) lignes", corps(doc)):
+        if int(m.group(1) or m.group(2)) != len(h1):
+            e.append(f"« {m.group(0)} » : {len(h1)} propositions tirées du H1 mesurées")
+    if not re.search(r"\((\d+) lignes, contrôle C\)", bloc(doc, "### 2.4 ")):
+        e.append("compte des propositions H1 absent de 2.4")
+    n12 = lignes(bloc(doc, "### 1.2 "))
+    if f"({len(n12)} pages)" not in bloc(doc, "### 1.2 "):
+        e.append(f"en-tête 1.2 : {len(n12)} exceptions")
     return e
 def prix_canoniques():
     p = {int(x) for x in re.findall(r"_EUR\s*=\s*(\d+)", PRICING)} | {int(x) for x in re.findall(r"\bprice:\s*(\d+)", PRICING)}
@@ -2349,15 +2449,16 @@ def A(doc):
     ok("A-D6", typ("method-timeline") and typ("case-card-grid") and typ("method-timeline")[0] < typ("case-card-grid")[0])
     off = [r for r in lp if r[1] == "Offres"]
     ok("A-D7", not typ("guarantee-block") and off and all("aucun délai par palier ni garantie" in r[3] for r in off))
-    form = [r for r in lp if r[1] == "Formulaire"]
+    form = [r for r in lp if r[1].startswith("Formulaire")]
     champs = re.search(r"Champs : ([^.]+)\.", form[0][3]) if len(form) == 1 else None
     liste = {x.strip() for x in re.split(r",| et ", champs.group(1))} if champs else {"?"}
-    ok("A-D8", len(form) == 1 and form[0][2] == ["contact-form"] and liste <= {"nom", "e-mail", "message"} and "Aucun choix fermé" in form[0][3])
-    ok("A-D9", not [l for l in bloc(doc, "### 3.1 ").splitlines() if l.startswith("|")])
+    ok("A-D8", len(form) == 1 and form[0][2] == ["contact-form"] and liste <= {"e-mail professionnel", "entreprise", "message"} and "e-mail professionnel" in liste and "Aucun choix fermé" in form[0][3])
+    t31 = ordre(doc, "### 3.1 ")
+    ok("A-D9", t31 and not [r for r in t31 if "claude" in (r[1] + " ".join(r[2])).lower() or ("ajouter" in r[3].lower() and "claude" in r[3].lower())])
     ok("A-D10", "cal.com/simonberos" not in b and "simon-beros-eg1hc4" in SITECFG)
     montants = {entier(m) for m in re.findall(r"(\d[\d   ]*)\s?€", b)}
     ok("A-D11", montants <= prix_canoniques())
-    ok("A-D12", all("jamais envoy" in l for l in b.splitlines() if "S57" in l))
+    ok("A-D12", all("jamais envoy" in l or "hors périmètre" in l for l in b.splitlines() if "S57" in l) and "désaveu" not in chapitre(doc, "## 7. ").lower())
     ok("A-D13", c("publicité chatgpt") == "/ressources/guides/publicite-chatgpt")
     ok("A-D14", "/services/seo-geo-contenu" in vis and "/services/referencement-ia" in vis)
     ok("A-D15", not [q for q in ajout if "no code" in q or "airtable" in q])
@@ -2386,10 +2487,221 @@ def A(doc):
     villes = all("à distance" in open(f"src/content/implantations/{v}.json", encoding="utf-8").read() for v in ("toulouse", "marseille", "lille"))
     ok("A-D35", r36 and "D29" in r36[0][3] and "à distance" in r36[0][3] and villes)
     act = [l for l in bloc(doc, "### 1.1 ").splitlines() if l.startswith("| actualité |")]
-    ok("A-D36", act and "D30" in act[0] and "D30" in bloc(doc, "### 3.12 ") and "D30" in chapitre(doc, "## 7. "))
+    ok("A-D36", act and "(D30 de R1)" in act[0] and "D30" in bloc(doc, "### 3.12 ") and "D30" in chapitre(doc, "## 7. "))
     ok("A-D37", "D31" in LEADCAP and "trois champs" not in bloc(doc, "### 3.16 ") and "D31" in chapitre(doc, "## 0. "))
     ok("A-D38", "Umami" in chapitre(doc, "## 0. "))
+    r36b = [r for r in ordre(doc, "### 3.6 ") if r[1] == "Preuve"]
+    ok("A-D39", r36b and all(v in r36b[0][3] for v in ("Toulouse", "Lyon", "Paris", "Q33")) and "Q33" in lt.get("P2", [""] * 3)[2])
+    ok("A-D40", "#330" in lt.get("L7a", [""] * 2)[1] and "J+3" not in lt.get("L7c", [""] * 3)[2] and "J+3" not in chapitre(doc, "## 7. "))
+    ok("A-D41", "décision 5 du 14/10" in lt.get("P2", [""] * 3)[2])
+    ok("A-D42", N(doc) == [])
+    ok("A-D43", not re.search(r"(?i)semrush|ahrefs", chapitre(doc, "## 7. ")))
     return [i for i, v in res if not v]
+# --- Classe A : vérificateur de citations
+_c = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], capture_output=True, text=True).stdout.strip()
+RACINES = [os.getcwd()] + ([os.path.dirname(_c)] if _c else [])
+R1_CHEMINS = ["docs/state/R1-decisions.md",
+              "/private/tmp/claude-501/-Users-simonberos-waimia-web/5a527c91-c31e-409b-a9f5-d80bd831a808/scratchpad/juge/R1-decisions.md"]
+R1 = next((open(p, encoding="utf-8").read() for p in R1_CHEMINS if os.path.exists(p)), "")
+MOIS = {1: "janvier", 2: "février", 3: "mars", 4: "avril", 5: "mai", 6: "juin", 7: "juillet", 8: "août",
+        9: "septembre", 10: "octobre", 11: "novembre", 12: "décembre"}
+def trouver(nom):
+    if re.fullmatch(r"\d\d-", nom):
+        c = sorted(f for f in os.listdir("docs/state") if f.startswith(nom))
+        return "docs/state/" + c[0] if len(c) == 1 else None
+    for r in RACINES:
+        for base in ("", "docs/state/", "docs/seo/"):
+            if os.path.isfile(os.path.join(r, base + nom)):
+                return os.path.join(r, base + nom)
+    if "/" not in nom:
+        hits = [os.path.join(d, f) for d, _, fs in os.walk("src") for f in fs if f == nom]
+        return hits[0] if len(hits) == 1 else None
+    return None
+_LIG = {}
+def lignes_de(f):
+    if f not in _LIG:
+        _LIG[f] = open(f, encoding="utf-8", errors="replace").read().splitlines()
+    return _LIG[f]
+CIT = re.compile(r"`([^`\s]*?):(\d+)(?:-(\d+))?`|(?<![`\w/])(\d\d-):(\d+)(?:-(\d+))?")
+def citations(doc):
+    """(ligne du document, fichier, début, fin, position, texte de la ligne) ; « :N » seul reprend le fichier précédent de la ligne"""
+    out = []
+    for n, l in enumerate(doc.split("\n## Annexe B")[0].splitlines(), 1):
+        dernier = None
+        for m in CIT.finditer(l):
+            nom = m.group(1) if m.group(1) is not None else m.group(4)
+            a = int(m.group(2) or m.group(5)); b = int(m.group(3) or m.group(6) or a)
+            if nom == "":
+                nom = dernier
+            else:
+                dernier = nom
+            out.append((n, nom, a, b, m.start(), l))
+    return out
+def clause(l, pos):
+    debut = max([l.rfind(s, 0, pos) for s in (" ; ", "| ", ". ", " : ", "), ")] + [0])
+    return l[debut:pos]
+PORTEE = re.compile(r"(^|/)(2\d|3\d)-|journal\.md$|ROUTINE\.md$|10-architecture")
+def CITE(doc):
+    e = []
+    for n, nom, a, b, pos, l in citations(doc):
+        if nom is None:
+            e.append(f"l.{n} : « :{a} » sans fichier"); continue
+        f = trouver(nom)
+        if not f:
+            e.append(f"l.{n} : {nom} introuvable"); continue
+        L = lignes_de(f)
+        if not (1 <= a <= b <= len(L)):
+            e.append(f"l.{n} : {nom}:{a} hors du fichier ({len(L)} lignes)"); continue
+        cible_ = " ".join(L[a - 1:b])
+        cn, cnum, cl = nmots(cible_), nombres(cible_), clause(l, pos)
+        if PORTEE.search(nom) and not (re.search(r"«\s*[^»]+?\s*»", cl) or re.search(r"\d{3,}|\d{1,3}[\u202f\u00a0 ]\d{3}", cl)
+                                       or re.search(r"\bQ\d+\b", cl) or re.search(r"décisions? (?:\d+ )?du \d{1,2}/\d{1,2}", l)):
+            e.append(f"l.{n} : {nom}:{a} sans ancre (extrait entre guillemets, nombre, question ou date)")
+        for q in re.findall(r"«\s*([^»]+?)\s*»", cl):
+            if nmots(q) and nmots(q) not in cn:
+                e.append(f"l.{n} : « {q[:40]} » absent de {nom}:{a}")
+        for x in re.findall(r"(?<![\w/,.:#-])\d{1,3}(?:[   ]\d{3})+(?![\w/])|(?<![\w/,.:#-])\d{3,}(?![\w/,])", cl):
+            v = entier(x)
+            if v not in cnum and not 2000 <= v <= 2030 and v not in (301, 404, 410):
+                e.append(f"l.{n} : {x} absent de {nom}:{a}")
+        if "25-reponses" in f:
+            for qid in re.findall(r"\bQ(\d+)\b", cl):
+                if not re.search(rf"\bQ{qid}\b", cible_):
+                    e.append(f"l.{n} : Q{qid} absent de {nom}:{a}")
+    corps_ = doc.split("\n## Annexe B")[0]
+    for n, l in enumerate(corps_.splitlines(), 1):
+        for m in re.finditer(r"décisions? (?:\d+ )?du (\d{1,2})/(\d{1,2})", l):
+            j, mo = int(m.group(1)), int(m.group(2))
+            formes = (f"{j}/{mo}", f"{j:02d}/{mo:02d}", f"{j} {MOIS[mo]}", f"{j:02d} {MOIS[mo]}", f"2026-{mo:02d}-{j:02d}")
+            zones = []
+            for (k, nom, a, b, *_r) in citations(corps_):
+                f = trouver(nom) if k == n and nom else None
+                if f and 1 <= a <= b <= len(lignes_de(f)):
+                    L = lignes_de(f)
+                    titre = next((L[i] for i in range(a - 1, -1, -1) if L[i].startswith("#")), "")
+                    zones.append(" ".join(L[a - 1:b]) + " " + titre + " " + os.path.basename(f))
+            if not any(re.search(rf"(?<![\d/]){re.escape(x)}(?![\d/])", z) for z in zones for x in formes):
+                e.append(f"l.{n} : « {m.group(0)} » sans ligne citée (ou titre de sa section) qui la date")
+    if not R1:
+        e.append("R1 introuvable : déposer docs/state/R1-decisions.md")
+    ids = set(re.findall(r"\bD(\d+) de R1", corps_))
+    for l in chapitre(doc, "## Annexe A").splitlines():
+        if l.startswith("| A-D"):
+            ids |= set(re.findall(r"\bD(\d+)\b", cellules(l)[1]))
+    e += [f"D{i} de R1 absente de R1" for i in sorted(ids, key=int) if R1 and f"| D{i} |" not in R1]
+    return e
+# --- Classe C : cohérence du funnel
+def carte11(doc):
+    out = {}
+    for c in lignes(bloc(doc, "### 1.1 "), "| "):
+        if len(c) >= 7 and c[1] in ETAPES:
+            out[c[0]] = (c[1], re.match(r"[A-Z0-9]+", c[2]).group(0), c[6])
+    return out
+def exceptions12(doc):
+    return {tk(c[0]): (c[1], c[2]) for c in lignes(bloc(doc, "### 1.2 "))}
+SILOS_MAG = dict(re.findall(r"^  ([a-z-]+): \{\n(?:.*\n)*?    magnet: '([a-z0-9-]+)'", TAXO, re.M))
+MESH_SILO = {r: t for r, t in re.findall(r"^  '(/[^']*)': \{[^\n]*topics: \['([a-z-]+)'", MESH, re.M)}
+def magnet_attendu(route):
+    v = REGR[route]
+    for part in v["src"].split(" + "):
+        part = part.strip()
+        if part.startswith("c:") and os.path.exists("src/content/" + part[2:]):
+            d = json.load(open("src/content/" + part[2:]))
+            if isinstance(d, dict):
+                if d.get("lead_magnet"):
+                    return d["lead_magnet"]
+                slug = route.rsplit("/", 1)[1]
+                if v["type"].startswith("outil") and slug in LM:
+                    return slug
+                silo = d.get("category") or MESH_SILO.get(route)
+                return SILOS_MAG.get(silo) if silo else ("diagnostic-maturite-ia" if v["type"].startswith("hub") else None)
+    slug = route.rsplit("/", 1)[1]
+    if v["type"].startswith("outil") and slug in LM:
+        return slug
+    silo = MESH_SILO.get(route)
+    return SILOS_MAG.get(silo) if silo else ("diagnostic-maturite-ia" if v["type"].startswith("hub") else None)
+def F1(doc):
+    c11, x12, e = carte11(doc), exceptions12(doc), []
+    for r in pages(doc):
+        p = tk(r[0])
+        if p not in REGR or not REGR[p]["servie"]:
+            if r[4] != "AUCUN":
+                e.append(f"{p} non servie : {r[4]} au lieu de AUCUN")
+            continue
+        att = x12.get(p) or (c11[r[1]][:2] if r[1] in c11 else None)
+        if not att:
+            e.append(f"{p} : type {r[1]} absent de 1.1"); continue
+        if (r[3], r[4].split(":")[0]) != att:
+            e.append(f"{p} : {r[3]}, {r[4]} au lieu de {att[0]}, {att[1]}")
+    return e
+def F2(doc):
+    e = []
+    for r in pages(doc):
+        if r[4].startswith("LEAD"):
+            att = magnet_attendu(tk(r[0]))
+            if r[4] != f"LEAD:{att}":
+                e.append(f"{tk(r[0])} : {r[4]} au lieu de LEAD:{att}")
+    return e
+def tables_ordre(doc, titre):
+    out, cur = [], None
+    for l in bloc(doc, titre).splitlines():
+        if l.startswith("| Rang |"):
+            cur = []; out.append(cur)
+        elif cur is not None and re.match(r"^\| \d", l):
+            cur.append(cellules(l))
+        elif cur is not None and not l.startswith("|"):
+            cur = None
+    return out
+def F3(doc):
+    c11, x12, e = carte11(doc), exceptions12(doc), []
+    par = collections.defaultdict(lambda: [set(), set()])
+    for t, (et, cta, o) in c11.items():
+        par[o][0].add(cta); par[o][1].add(cta)
+    for p, (et, cta) in x12.items():
+        if p in REGR and REGR[p]["type"] in c11:
+            par[c11[REGR[p]["type"]][2]][1].add(cta)
+    for o, (requis, admis) in sorted(par.items()):
+        tabs = tables_ordre(doc, f"### {o} ")
+        if not tabs:
+            e.append(f"{o} : aucun ordre"); continue
+        vus = set()
+        for t in tabs:
+            der = t[-1]
+            codes = set(re.findall(CODES, der[3]))
+            if "clôture" not in der[1].lower():
+                e.append(f"{o} : dernier rang « {der[1]} » n'est pas une clôture")
+            if not codes or not codes <= admis:
+                e.append(f"{o} : clôture {sorted(codes)} hors de {sorted(admis)}")
+            vus |= codes
+        if not (requis - {"AUCUN"}) <= vus:
+            e.append(f"{o} : clôtures {sorted(vus)} sans {sorted(requis - vus - {'AUCUN'})}")
+    return e
+# --- Classe D : section 7 purgée
+NATURES = {"montant", "accord client", "relecture de PR", "geste dans un compte"}
+def N(doc):
+    e = []
+    for l in chapitre(doc, "## 7. ").splitlines():
+        if l.startswith("| ") and not l.startswith("| Nature") and not l.startswith("| ---"):
+            c = cellules(l)
+            if c[0] not in NATURES:
+                e.append(f"section 7 : nature « {c[0]} »")
+            if re.search(r"(?i)semrush|ahrefs|désaveu|backlink|noindex|formulaire|J\+3|thérapeute", l):
+                e.append(f"section 7 : « {c[1][:40]} » relève de la délégation ou du hors périmètre")
+    return e
+# --- Classe B : garde d'entrée vide (falsifiée en rejouant la commande sur un texte muté)
+def commande(doc):
+    m = re.search(r"^    (awk .+)$", bloc(doc, "## Annexe B"), re.M)
+    return m.group(1) if m else None
+def B(doc):
+    c = commande(doc)
+    e = [] if c and c.rstrip().endswith("grep -qx 'FIN : code 0'") and "python3 -" in c else ["commande sans garde de ligne finale"]
+    if "print(f\"FIN : code {code}\")" not in doc:
+        e.append("ligne finale « FIN : code » absente du code")
+    return e
+def rejouer(doc):
+    c = commande(DOC).replace("docs/state/32-strategie.md", "-")
+    r = subprocess.run(["bash", "-c", c], input=doc, capture_output=True, text=True, env={**os.environ, "CONTROLE_32_ENFANT": "1"})
+    return r.returncode
 def S(doc):
     e = []
     for l in chapitre(doc, "## 3. ").splitlines():
@@ -2408,9 +2720,9 @@ def X(doc):
     refs = set(re.findall(r"\bsections? (\d+(?:\.\d+)?)\b", b)) | {r[-1] for r in lignes(bloc(doc, "### 1.1 "), "| ") if re.fullmatch(r"\d+\.\d+", r[-1])}
     refs |= {r[1] for r in lignes(chapitre(doc, "## 3. "), "| ") if re.fullmatch(r"3\.\d+", r[1])}
     lt = set(lots(doc))
-    cites = set(re.findall(r"\blots? ((?:L\d[a-z]?)|(?:P\d))\b", b))
+    cites = set(re.findall(r"\blots? ((?:L\d+[a-z]?)|(?:P\d))\b", b))
     for c in lots(doc).values():
-        cites |= set(re.findall(r"\b([LP]\d[a-z]?)\b", c[1]))
+        cites |= set(re.findall(r"\b([LP]\d+[a-z]?)\b", c[1]))
     return [f"section {r} absente" for r in sorted(refs - titres)] + [f"lot {x} absent" for x in sorted(cites - lt)]
 CONTROLES = [("P1", "une ligne par route du registre", P1), ("P2", "une étape parmi cinq", P2), ("P3", "non servie = hors funnel", P3),
              ("P4", "CTA principal accordé à l'étape", P4), ("P5", "lead magnet existant", P5), ("P6", "requête principale de 1.3 recalculée", P6),
@@ -2420,7 +2732,11 @@ CONTROLES = [("P1", "une ligne par route du registre", P1), ("P2", "une étape p
              ("Q8", "top 10 GSC des protégées en 2.2", Q8), ("V", "volumes égaux à leur source", V),
              ("W", "mots pleins sur la cible, ou lot nommé", W), ("L", "chaque lot dépend de L0", L),
              ("M", "4.3 : trois sources indexables", M), ("T", "3.17 = types jamais utilisés posés", T), ("C", "comptes écrits = comptes", C),
-             ("A", "décisions de l'annexe A (A-D1 à A-D38)", A), ("S", "sections citées existantes", S), ("E", "aucun tiret cadratin", E),
+             ("H", "héritière d'une 301 du top 10 protégée", H_), ("CITE", "citations : fichier, ligne, texte, date, ID", CITE),
+             ("F1", "étape et CTA de 1.3 déduits de 1.1 et 1.2", F1), ("F2", "lead magnet = celui du silo", F2),
+             ("F3", "clôture de chaque ordre = CTA du type", F3), ("N", "section 7 : extérieur réel seulement", N),
+             ("B", "garde d'entrée vide dans la commande", B),
+             ("A", "décisions de l'annexe A (A-D1 à A-D43)", A), ("S", "sections citées existantes", S), ("E", "aucun tiret cadratin", E),
              ("R", "15 recommandations rattachées", R), ("X", "renvois de sections et de lots", X)]
 def ligne_de(doc, titre, pred):
     for l in bloc(doc, titre).splitlines():
@@ -2482,7 +2798,7 @@ FALSIFICATIONS = [
     ("F19", "volume faux : « agence ia » à 99 999", "V", m_cellule("### 2.2 ", "| `agence ia` |", 1, "99 999")),
     ("F20", "requête envoyée vers /mentions-legales", "Q2", m_cellule("### 2.2 ", "| `agence ia france` |", 2, "`/mentions-legales`")),
     ("F21", "requête principale inventée dans 1.3", "P6", m_cellule("### 1.3 ", "| `/tarifs` |", 5, "« agence tarif imaginaire »")),
-    ("F22", "LP : nom, téléphone, budget, phrase gardée", "A:A-D8", m_ligne("### 3.9 ", lambda l: l.startswith("| 13 | Formulaire |"), "Champs : nom, e-mail, message.", "Champs : nom, téléphone, budget.")),
+    ("F22", "LP : nom, téléphone, budget, phrase gardée", "A:A-D8", m_ligne("### 3.9 ", lambda l: l.startswith("| 13 | Formulaire"), "Champs : e-mail professionnel, entreprise, message.", "Champs : nom, téléphone, budget.")),
     ("F23", "marque « à écrire » retirée", "W", m_ligne("### 2.2 ", lambda l: l.startswith("| `automatisation vocale par ia"), " ; à écrire au lot P2 (mots absents de la page)", "")),
     ("F24", "couple du top 10 retiré de 2.2", "Q8", m_suppr("### 2.2 ", lambda l: l.startswith("| `agence llm strasbourg` |"))),
     ("F25", "lot sans dépendance à L0", "L", m_cellule("### 6.2 ", "| L2 |", 1, "-")),
@@ -2494,26 +2810,51 @@ FALSIFICATIONS = [
     ("F31", "D30 retirée de la ligne actualité", "A:A-D36", m_ligne("### 1.1 ", lambda l: l.startswith("| actualité |"), "(D30 de R1)", "")),
     ("F32", "« agence ia toulouse » envoyée à Lille", "W", m_req("agence ia toulouse", "| `/implantations/toulouse` |", "| `/implantations/lille` |")),
     ("F33", "volume ajouté faux : anthropic academy 2 500", "V", m_cellule("### 2.2 ", "| `anthropic academy` |", 1, "2\u202f500")),
+    ("F34", "citation de la mauvaise ligne (25-:39 → :40)", "CITE", lambda doc: remplacer(doc, "(Q33, `25-reponses-simon-2026-12-07.md:39`), au lot P2", "(Q33, `25-reponses-simon-2026-12-07.md:40`), au lot P2")),
+    ("F35", "volume attribué à une ligne qui ne le porte pas", "V", m_req("prix claude", "31-:39, 31-:131", "31-:92")),
+    ("F36", "décision datée sans source qui la contient", "CITE", lambda doc: remplacer(doc, "\n## 1. Carte du funnel", "\nRègle : décision du 29/02 (`docs/seo/journal.md:2983`).\n\n## 1. Carte du funnel")),
+    ("F37", "ID de R1 inexistant", "CITE", lambda doc: remplacer(doc, "\n## 1. Carte du funnel", "\nVoir D77 de R1.\n\n## 1. Carte du funnel")),
+    ("F38", "étape de 1.3 contraire au type", "F1", m_ligne("### 1.3 ", lambda l: l.startswith("| `/secteurs/batiment` |"), "| considération | AUDIT |", "| découverte | LEAD:calculateur-roi-ia |")),
+    ("F39", "lead magnet d'un autre silo", "F2", m_ligne("### 1.3 ", lambda l: l.startswith("| `/ressources/guides/claude-ia` |"), "LEAD:guide-achat-claude-pme", "LEAD:charte-ia-entreprise")),
+    ("F40", "clôture du guide retirée", "F3", m_suppr("### 3.10 ", lambda l: l.startswith("| 12 | Clôture |"))),
+    ("F41", "clôture du secteur vers LEAD", "F3", m_ligne("### 3.5 ", lambda l: l.startswith("| 14 | Clôture |"), "`AUDIT`", "`LEAD`")),
+    ("F42", "remerciement en AUCUN", "P4", m_ligne("### 1.3 ", lambda l: l.startswith("| `/bienvenue/contact` |"), "| APPEL15 |", "| AUCUN |")),
+    ("F43", "question Semrush ajoutée en section 7", "N", lambda doc: remplacer(doc, "| montant | D30 de R1", "| accès | export Semrush | volumes | « Peux-tu exporter Semrush ? » |\n| montant | D30 de R1")),
+    ("F44", "héritière d'une 301 retirée de 2.6", "H", m_suppr("### 2.6 ", lambda l: l.startswith("| `/ressources/guides/claude-in-chrome-entreprise` |"))),
+    ("F45", "requête du top 10 de l'URL redirigée retirée", "Q8", m_suppr("### 2.2 ", lambda l: l.startswith("| `extension claude chrome` |"))),
+    ("F46", "lot L4 sans la PR #339", "L", m_cellule("### 6.2 ", "| L4 |", 1, "L0, L9a, L9b, L9c")),
+    ("F47", "section Claude ajoutée à l'accueil", "A:A-D9", lambda doc: remplacer(doc, "| 3 | Preuve | `case-card-grid` | Cas clients avec accord", "| 2 bis | Claude | `feature-zigzag` | À ajouter : une section Claude. |\n| 3 | Preuve | `case-card-grid` | Cas clients avec accord")),
+    ("F48", "compte H1 faux dans 2.4", "C", lambda doc: remplacer(doc, "(26 lignes, contrôle C)", "(23 lignes, contrôle C)")),
+    ("F49", "marqueur de début renommé : bloc extrait vide", "RUN", lambda doc: remplacer(doc, "\n<!-- controle:debut -->\n", "\n<!-- controle:début -->\n")),
+    ("F50", "ligne finale du code retirée", "RUN", lambda doc: remplacer(doc, '    print(f"FIN : code {code}")\n', "")),
+    ("F51", "décision du 6/12 citée sur la ligne voisine", "CITE", lambda doc: remplacer(doc, "(annexe M, `21-goal-seo-geo-registre.md:79`) :", "(annexe M, `21-goal-seo-geo-registre.md:78`) :")),
+    ("F52", "renvoi ancré décalé d'une ligne (26-:10 → :9)", "CITE", lambda doc: remplacer(doc, "(« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`)", "(« tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:9`)")),
+    ("F53", "ancre retirée d'un renvoi à 29-", "CITE", lambda doc: remplacer(doc, "(« Débordement horizontal sur tout le build, aux deux tailles », `29-goal-excellence-pages.md:94`)", "(`29-goal-excellence-pages.md:94`)")),
 ]
 if __name__ == "__main__":
     echecs = 0
     fn = dict((i, f) for i, _, f in CONTROLES)
+    fn["RUN"] = lambda d: [f"commande : code {rejouer(d)}"] if rejouer(d) != 0 else []
+    enfant = os.environ.get("CONTROLE_32_ENFANT") == "1"
     for i, lib, f in CONTROLES:
         e = f(DOC)
         echecs += bool(e)
         print(f"{i:3} {lib:42} {'OK' if not e else 'ÉCHEC'}{'' if not e else ' : ' + '; '.join(map(str, e[:5]))}")
     rouges = 0
-    for i, lib, vise, mut in FALSIFICATIONS:
+    for i, lib, vise, mut in ([] if enfant else FALSIFICATIONS):
         ctrl, _, ident = vise.partition(":")
         d2 = mut(DOC)
         e = fn[ctrl](d2) if d2 != DOC else []
         rouge = (ident in e) if ident else bool(e)
         rouges += rouge
         print(f"{i:3} {lib:44} → {vise:8} {'rougit' if rouge else 'RESTE VERT'}{(' : ' + str(ident or e[0])[:66]) if rouge else ''}")
-    print(f"Contrôles : {len(CONTROLES) - echecs}/{len(CONTROLES)} verts. Falsifications : {rouges}/{len(FALSIFICATIONS)} rougissent.")
+    nf = 0 if enfant else len(FALSIFICATIONS)
+    print(f"Contrôles : {len(CONTROLES) - echecs}/{len(CONTROLES)} verts. Falsifications : {rouges}/{nf} rougissent.")
     print("À corriger au lot L0 (sources contraires aux décisions du 10/12) : landing.ts cite « garantie » "
           f"{len(re.findall(r'[Gg]arantie', LANDING))} fois et « choix fermés » {LANDING.count('choix fermés')} fois.")
-    sys.exit(0 if echecs == 0 and rouges == len(FALSIFICATIONS) else 1)
+    code = 0 if echecs == 0 and rouges == nf else 1
+    print(f"FIN : code {code}")
+    sys.exit(code)
 ```
 <!-- controle:fin -->
 
@@ -2541,7 +2882,14 @@ L   chaque lot dépend de L0                    OK
 M   4.3 : trois sources indexables             OK
 T   3.17 = types jamais utilisés posés         OK
 C   comptes écrits = comptes                   OK
-A   décisions de l'annexe A (A-D1 à A-D38)     OK
+H   héritière d'une 301 du top 10 protégée     OK
+CITE citations : fichier, ligne, texte, date, ID OK
+F1  étape et CTA de 1.3 déduits de 1.1 et 1.2  OK
+F2  lead magnet = celui du silo                OK
+F3  clôture de chaque ordre = CTA du type      OK
+N   section 7 : extérieur réel seulement       OK
+B   garde d'entrée vide dans la commande       OK
+A   décisions de l'annexe A (A-D1 à A-D43)     OK
 S   sections citées existantes                 OK
 E   aucun tiret cadratin                       OK
 R   15 recommandations rattachées              OK
@@ -2578,9 +2926,29 @@ F29 clause D29 retirée de 3.6                    → A:A-D35  rougit : A-D35
 F30 requête ajoutée aux thérapeutes              → A:A-D29  rougit : A-D29
 F31 D30 retirée de la ligne actualité            → A:A-D36  rougit : A-D36
 F32 « agence ia toulouse » envoyée à Lille       → W        rougit : « agence ia toulouse » : mots absents de /implantations/lille, san
-F33 volume ajouté faux : anthropic academy 2 500 → V        rougit : « anthropic academy » : volume 2 500 sur aucune ligne source qui n
-Contrôles : 25/25 verts. Falsifications : 33/33 rougissent.
+F33 volume ajouté faux : anthropic academy 2 500 → V        rougit : « anthropic academy » : volume 2 500 absent des lignes citées ['31
+F34 citation de la mauvaise ligne (25-:39 → :40) → CITE     rougit : l.1495 : « études du marché local sourcées, sans fa » absent de 25
+F35 volume attribué à une ligne qui ne le porte pas → V        rougit : « prix claude » : volume 1 100 absent des lignes citées ['31-:92']
+F36 décision datée sans source qui la contient   → CITE     rougit : l.38 : « décision du 29/02 » sans ligne citée (ou titre de sa sect
+F37 ID de R1 inexistant                          → CITE     rougit : D77 de R1 absente de R1
+F38 étape de 1.3 contraire au type               → F1       rougit : /secteurs/batiment : découverte, LEAD:calculateur-roi-ia au lieu d
+F39 lead magnet d'un autre silo                  → F2       rougit : /ressources/guides/claude-ia : LEAD:charte-ia-entreprise au lieu d
+F40 clôture du guide retirée                     → F3       rougit : 3.10 : dernier rang « Maillage » n'est pas une clôture
+F41 clôture du secteur vers LEAD                 → F3       rougit : 3.5 : clôture ['LEAD'] hors de ['AUDIT', 'CONTACT']
+F42 remerciement en AUCUN                        → P4       rougit : /bienvenue/contact : AUCUN contraire à après-vente/confiance
+F43 question Semrush ajoutée en section 7        → N        rougit : section 7 : nature « accès »
+F44 héritière d'une 301 retirée de 2.6           → H        rougit : /ressources/guides/claude-in-chrome-entreprise héritière d'une 301
+F45 requête du top 10 de l'URL redirigée retirée → Q8       rougit : « extension claude chrome » (/blog/claude-extension-chrome, 9.2, 1
+F46 lot L4 sans la PR #339                       → L        rougit : L4 ne dépend pas de #339
+F47 section Claude ajoutée à l'accueil           → A:A-D9   rougit : A-D9
+F48 compte H1 faux dans 2.4                      → C        rougit : « H1 (23 lignes » : 26 propositions tirées du H1 mesurées
+F49 marqueur de début renommé : bloc extrait vide → RUN      rougit : commande : code 1
+F50 ligne finale du code retirée                 → RUN      rougit : commande : code 1
+F51 décision du 6/12 citée sur la ligne voisine  → CITE     rougit : l.532 : « décision du 6/12 » sans ligne citée (ou titre de sa sect
+F52 renvoi ancré décalé d'une ligne (26-:10 → :9) → CITE     rougit : l.1173 : « tu tranches et fais au mieux » absent de 26-reponses-si
+F53 ancre retirée d'un renvoi à 29-              → CITE     rougit : l.1965 : 29-goal-excellence-pages.md:94 sans ancre (extrait entre 
+Contrôles : 32/32 verts. Falsifications : 53/53 rougissent.
 À corriger au lot L0 (sources contraires aux décisions du 10/12) : landing.ts cite « garantie » 2 fois et « choix fermés » 1 fois.
-(code de sortie 0)
+FIN : code 0
 ```
 <!-- sorties:fin -->
