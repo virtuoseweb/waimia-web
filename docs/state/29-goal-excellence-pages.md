@@ -34,6 +34,7 @@ Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sa
 | Design | Bas des CTA du hero au-dessus de la ligne de flottaison à 390×844 | mesure `getBoundingClientRect` |
 | Design | Sections du catalogue seulement, rythme des fonds par rôle, illustration de hero propre au contenu | `check-page-rhythm`, `check-hero-illustrations`, `check:section-modules` |
 | Design | Contraste AA, cibles tactiles, navigation au clavier | skill `design:accessibility-review` |
+| Design | La page atteint la cible de la fiche de son type dans `docs/state/33-refonte-visuelle.md` (hiérarchie, rythme des fonds, photo, illustration), jugée sur les captures du build servi à 1440 et 390×844 (ajout du 11/12/2026, section 8) | captures, fiche du type dans 33-, skills `design:design-critique` et `frontend-design` |
 | Contenu | Directive 04 : voix de Simon, aucune trace de fabrication, typographie française | `check-ai-tells`, `check-no-emdash` |
 | Contenu | Aucun fait, chiffre, client ou prix inventé ; chaque fait a sa source | relecture du juge contre les sources |
 | Contenu | Les champs `_en` du JSON restent cohérents avec le français (le site est servi en français seulement) | relecture du juge |
@@ -41,6 +42,8 @@ Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sa
 | Marketing | Preuve sur toute page commerciale : cas client réel ou étude de cas du marché sourcée | `src/content/cases/`, pages secteurs |
 | Marketing | Objection principale traitée, prix canoniques, aucun lien Cal payant | `check-pricing`, recherche `cal.com` |
 | Marketing | Le formulaire ou le lead magnet de la page aboutit | e2e sur le build servi, test de livraison (faux Resend) |
+| SEO | Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page, sauf écart écrit au registre avec sa raison (ajout du 11/12/2026, section 8) | export GSC requête × page de la semaine (`docs/seo/data/<semaine>/`) |
+| SEO | Title et description écrits pour le clic : une page qui a des impressions et un CTR sous la médiane du site dans sa tranche de position (1 à 3, 4 à 10, 11 à 20) reçoit un title et une description réécrits, hors pages protégées (ajout du 11/12/2026, section 8) | export GSC de la semaine, registre |
 
 ## 3. Le juge
 
@@ -93,7 +96,20 @@ Brief du juge figé le même jour (huit critères binaires, note = critères pas
 | Pages sous 3 sources de liens entrants | référence de `check-entrants-contextuels` | 0 |
 | Débordement horizontal sur tout le build, aux deux tailles | à mesurer | 0 |
 | Nouvelles traces de texte IA | `check-ai-tells` | 0 |
+| Impressions, clics et position GSC des pages traitées | export GSC 2026-W50 (28 jours) | en hausse à J+28 de chaque fusion ; une page qui recule sur sa requête cible repart dans la boucle |
+| Pages en cannibalisation dans GSC (deux pages ou plus avec impressions sur une même requête cible) | à mesurer à l'étape 1 | 0, hors écarts écrits au registre |
 
 ## 7. Décision de Simon du 11/12/2026
 
 La règle des 3 semaines entre deux changements de title, H1 ou description est levée pour tout le goal, sauf pour les pages du top 10 GSC, qui gardent title, H1 et requête sauf preuve mesurée (« Oui, lève-la »).
+
+## 8. Décision de Simon du 11/12/2026 (soir)
+
+« On doit aussi noter ensuite les résultats jusqu'à ce que ce soit parfait, même en termes de design, après la refonte, ou itérer sur les refontes et améliorations design jusqu'à ce que ce soit parfait, avec le bon contenu, les bons mots-clés et le bon maillage pour chaque page du site, sans cannibalisation, avec tout ce qui peut être utile pour gagner position, impressions et clics. »
+
+Conséquences, consignées ici comme le demande la section 2 :
+
+- La boucle ne s'arrête pas au plan. Après chaque lot de refonte, chaque page touchée est rejugée sur le build servi, design compris (captures à 1440 et 390×844), par un juge neuf, sur les cinq axes de la grille, jusqu'à 10/10. Une page à 10/10 dont le rendu régresse à un lot suivant repart dans la boucle.
+- Trois critères s'ajoutent à la grille : la cible visuelle de 33- atteinte par type, l'absence de cannibalisation mesurée dans GSC, et le title et la description écrits pour le clic.
+- Les résultats sont notés aussi : impressions, clics et position GSC de chaque page traitée, à J+28 de sa fusion, contre la base 2026-W50. Une page qui recule sur sa requête cible est rediagnostiquée et repart dans la boucle. Un recul n'autorise pas à toucher une page protégée sans preuve mesurée (section 5).
+
