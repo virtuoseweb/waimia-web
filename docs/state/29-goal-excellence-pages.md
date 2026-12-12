@@ -193,3 +193,17 @@ Méthode retenue, en deux temps :
 2. **Mise en production par le catalogue.** Le site se rend depuis `src/sections/` : une proposition retenue devient des sections ou variantes nouvelles, ou améliorées, passées par le DS Studio, jamais du markup orphelin dans une page. La liberté vaut pour la conception, pas pour un raccourci dans le code.
 
 Les propositions ne changent aucun modèle livré : elles peuvent précéder le 10/10 de la stratégie (section 3 bis), qui reste requis avant la mise en production des modèles.
+
+## 13. Décision de Simon du 12/12/2026 : l'outillage de design du site est retiré, le design se fait en artefact
+
+Simon : « avec cette méthode de travail le travail est meilleur on voit donc que le problème s'est se système de DA et de library dans le site on a essayé de construire un outil aujourdhui on constate que sa créer de la date donc on doit supprimer cette partie et passer par les artéfacts pour confimer/itérer sur les design. Plutot que de changer a chaque fois les versions créer de nouvelle page des autres versions pour chaque modèle »
+
+Ce que la décision change :
+
+- **Conception.** Chaque modèle de page se conçoit, se confirme et s'itère dans un artefact Claude Design (méthode du premier temps de la section 12). Le second temps de la section 12, « mise en production par le catalogue […] passées par le DS Studio », est abrogé.
+- **Versions.** Une version publiée d'un modèle ne se remplace jamais : chaque nouvelle version est une nouvelle page du canevas (`<modèle>-v2`, `-v3`), les précédentes restent consultables pour comparer.
+- **Outillage retiré.** La surface d'outillage de design du site est supprimée : DS Studio, catalogue `/agence/design-system`, builder, atelier, routes de prévisualisation, serveur MCP du catalogue, et les scripts `gen:*` et `check:*` qui ne servent qu'à eux. Le périmètre exact est fixé par le graphe d'imports, pas par les noms de dossiers (carte dans le lot de suppression).
+- **Rendu conservé.** Les pages en ligne sont rendues par `src/sections/`, `SectionsRenderer` et le moteur de templates de `packages/ds-kernel` : ils restent tant qu'une page les utilise. Un modèle validé en artefact est porté en code comme composant de page de son type ; les sections qui ne servent plus à aucune page sont retirées au fil de ces portages. Les tokens de couleur et de typographie restent la source de l'identité Waimia.
+- **Garde-fous maintenus.** Contenu réel seulement, title et H1 des pages protégées inchangés, preuve sur le build de production servi, juge de style (section 9) sur chaque modèle porté.
+
+La règle « une section qui existe dans `src/sections/` ou une tâche DS nommée » (critère C3 du juge) et le passage par le DS Studio (critère C8) se lisent désormais : « un composant de page porté depuis une maquette validée, ou le lot qui le portera ».

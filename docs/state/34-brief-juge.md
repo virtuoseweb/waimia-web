@@ -1,6 +1,6 @@
 # 34 · Brief figé du juge de la stratégie
 
-Brief figé le 11/12/2026 (`29-goal-excellence-pages.md`, section 3 bis), versionné ici après la perte du dossier de travail éphémère qui le portait. Il ne change qu'avec une décision consignée en 29-. Chaque passe le reçoit tel quel, avec un numéro de passe et une graine d'échantillonnage.
+Brief figé le 11/12/2026 (`29-goal-excellence-pages.md`, section 3 bis), versionné ici après la perte du dossier de travail éphémère qui le portait. Il ne change qu'avec une décision consignée en 29- (C3 et C8 alignés le 12/12/2026 sur 29- §13). Chaque passe le reçoit tel quel, avec un numéro de passe et une graine d'échantillonnage.
 
 ---
 
@@ -20,12 +20,12 @@ Sources contre lesquelles le juger :
 Critères binaires (passe / échoue) :
 - C1. Chaque page a une place et une seule dans le funnel ; le CTA principal de chaque étape est cohérent avec l'étape et avec les décisions de conversion de Simon.
 - C2. Chaque requête de keywords.json a une page cible et une seule ; pas de cannibalisation non justifiée ; reciblages fondés sur les données (GSC, registre) ; pages protégées (top 10 GSC requête par requête) gardées ; la cible parle de la requête ou le lot qui l'écrira est nommé.
-- C3. Chaque type de page a un ordre de sections justifié par le rôle de chaque section, avec des sections qui existent dans `src/sections/` (ou une tâche DS nommée).
+- C3. Chaque type de page a un ordre de sections justifié par le rôle de chaque section, avec, pour chaque section, un composant qui existe dans `src/sections/` ou une maquette en artefact validée et le lot qui la portera en code (29- §13).
 - C4. Chaque critère de la grille du goal (section 2 de 29-) a un instrument qui peut échouer, prouvé par une falsification jouée ou honnêtement déclarée non jouée avec le moyen de la jouer.
 - C5. Rien ne contredit une décision consignée de Simon (R1, 25-, 26-, sections 7 à 9 de 29-).
 - C6. Aucun fait, chiffre, prix ou client inventé : chaque affirmation chiffrée est traçable à une source du dépôt.
 - C7. Le plan de lots est exécutable : ordre, dépendances, chaque recommandation Ahrefs/Semrush « à faire » rattachée ou écartée avec raison, aucun manque du goal sans lot.
-- C8. Refonte visuelle (33-) : les critères Design de la section 2 de 29- ont chacun, par type de page, une cible et un instrument ; D28, D31 et D32 de R1 sont respectées ; tokens DS figés (aucune nouvelle variable) ; chaque diagnostic cite une capture ou une mesure vérifiable ; illustrations en moteur B seulement ; aucune contradiction avec la section 3 de 32- ; chaque type a son lot avec page témoin ; chaque type a une direction de style et de motion (singularité, quoi animer et pourquoi, ce qu'on n'anime pas) appuyée sur le système existant ou une tâche DS nommée, avec les bornes `prefers-reduced-motion`, CLS/LCP et tokens figés, et chaque lot V prévoit la passe du juge de style (29- §9).
+- C8. Refonte visuelle (33-) : les critères Design de la section 2 de 29- ont chacun, par type de page, une cible et un instrument ; D28, D31 et D32 de R1 sont respectées ; tokens DS figés (aucune nouvelle variable) ; chaque diagnostic cite une capture ou une mesure vérifiable ; illustrations en moteur B seulement ; aucune contradiction avec la section 3 de 32- ; chaque type a son lot avec page témoin ; chaque type a une direction de style et de motion (singularité, quoi animer et pourquoi, ce qu'on n'anime pas) appuyée sur le système existant ou sur une maquette en artefact (29- §13), avec les bornes `prefers-reduced-motion`, CLS/LCP et tokens figés, et chaque lot V prévoit la passe du juge de style (29- §9).
 
 Règle figée sur les mutations (11/12/2026) : une mutation de ton invention que l'annexe B ne fait pas rougir n'est un défaut QUE si elle vise une propriété que le document affirme vérifier par un contrôle. Pour tout le reste, vérifie à la main contre les sources ; un écart avéré est un défaut, une absence de contrôle n'en est pas un.
 
