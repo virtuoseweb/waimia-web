@@ -4615,19 +4615,27 @@
     {
       "id": "idee-claude-code-gitlab-ci",
       "type": "article",
-      "titreProvisoire": "Claude Code dans GitLab CI/CD : la même revue, sans GitHub",
+      "titreProvisoire": "Claude Code dans GitLab CI/CD : la même revue qu'avec GitHub, clés et droits sous contrôle",
       "requeteCible": "claude code gitlab",
       "intention": "Installer un agent de code dans une chaîne GitLab, en gardant les secrets et les droits sous contrôle.",
       "urlCible": "/blog/claude-code-gitlab-ci",
-      "angle": "À confirmer par la SERP le jour de la rédaction : la documentation de Claude Code indique que /install-github-app s'arrête sur un dépôt gitlab.com et renvoie à une page « Claude Code GitLab CI/CD » ; reprendre la procédure de /blog/agent-de-code-ci-github-actions côté GitLab (variables masquées, runners, merge requests) sans la recopier.",
+      "angle": "Angle confirmé par la SERP du 12 décembre 2026 : les premiers résultats sont la page d'Anthropic (job en mode écriture acceptEdits), les billets de GitLab et des comparatifs Duo contre Claude Code pour grands comptes ; aucun tutoriel français de revue en lecture seule, aucune page chez les concurrents suivis. Apport : job de revue en lecture seule (--tools, plafonds, artefact), piège de la variable protégée absente des pipelines de merge request, CI_JOB_TOKEN qui ne peut pas commenter, jeton de projet Reporter (Premium), tableau GitHub Actions contre GitLab CI, agent Claude de GitLab Duo et ses limites, « ne le faites pas si ». Avancée de 2026-W51 : plus aucune création planifiée en 2026-W50.",
       "sourcesALire": [
-        "https://code.claude.com/docs/fr/gitlab-ci-cd",
-        "Premiers résultats de « claude code gitlab »"
+        "https://code.claude.com/docs/fr/gitlab-ci-cd (lu le 12 décembre 2026)",
+        "https://code.claude.com/docs/en/github-actions (lu le 12 décembre 2026)",
+        "https://code.claude.com/docs/en/cli-reference (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/ci/variables/ (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/ci/pipelines/merge_request_pipelines/ (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/ci/jobs/ci_job_token/ (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/user/project/settings/project_access_tokens (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/user/duo_agent_platform/agents/external/ (lu le 12 décembre 2026)",
+        "https://about.gitlab.com/fr-fr/blog/claude-code-and-gitlab/ (lu le 12 décembre 2026)",
+        "https://www.augmentcode.com/tools/gitlab-duo-vs-claude-code (lu le 12 décembre 2026)"
       ],
-      "semainePrevue": "2026-W51",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/ab1289b29449224b08d81bc9566bee26b0095e58",
+      "mesureAttendue": "/blog/claude-code-gitlab-ci, requête « claude code gitlab » : 0 impression au 12 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "resultat": null,
       "origine": "Recherche du 30 novembre 2026 pour /blog/agent-de-code-ci-github-actions : https://code.claude.com/docs/fr/github-actions (lu ce jour) renvoie les dépôts GitLab vers une procédure distincte ; aucune page de src/content ne traite GitLab. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -5124,6 +5132,66 @@
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 11 décembre 2026 pour /blog/questionnaire-securite-portail-achat : orbiqhq.com présente les trust centers comme le moyen de réduire les questionnaires entrants ; question sans réponse pour une PME."
+    },
+    {
+      "id": "actu-2026-12-12-gpt-6-3-astra",
+      "type": "article",
+      "titreProvisoire": "GPT-6.3 Astra, sorti le 11 décembre 2026 : ce qui change pour une PME",
+      "requeteCible": "gpt-6.3 astra",
+      "intention": "Savoir ce que GPT-6.3 Astra change pour une intégration API et pour une équipe sur ChatGPT Business.",
+      "urlCible": "/blog/gpt-6-3-astra-pme",
+      "angle": "Actualité (runbook 4.0) : les articles lus le 12 décembre 2026 (Le Figaro avec AFP, maccus.fr, Frandroid, DataCamp, Reuters via Boursorama) couvrent prix, usage triplé, mode persistant, audio et vidéo, tableau de benchmarks. Apport : les trois cas qui font échouer la migration (mode Pro, Ultrafast dans Responses et dans Agents), le risque d'une sortie qui change de forme dans n8n ou Make, deux garde-fous du mode persistant avec exemple chiffré, enregistrements et données, lecture du tableau par coût par tâche avec les deux mesures où Fable 5.2 garde l'avantage.",
+      "sourcesALire": [
+        "https://openai.com/index/introducing-gpt-6-3-astra (lu le 12 décembre 2026)",
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra (lu le 12 décembre 2026)",
+        "https://developers.openai.com/api/docs/guides/latest-model (lu le 12 décembre 2026)",
+        "https://developers.openai.com/api/docs/changelog (lu le 12 décembre 2026)",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (lu le 12 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/ab1289b29449224b08d81bc9566bee26b0095e58",
+      "mesureAttendue": "/blog/gpt-6-3-astra-pme, requête « gpt-6.3 astra » : 0 impression au 12 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
+      "resultat": null,
+      "origine": "Veille du 12 décembre 2026 : flux OpenAI News (11 décembre, 19:00 UTC), Simon Willison et Hacker News ; annonce primaire d'OpenAI du 11 décembre 2026 ; aucun contenu du site sur GPT-6.3 (grep de src/content)."
+    },
+    {
+      "id": "w50-revision-gpt-6-3-astra-pages",
+      "type": "révision",
+      "titreProvisoire": "Révision : GPT-6.3 Astra remplace GPT-6.2 Astra dans les pages prix et ChatGPT",
+      "requeteCible": "prix llm",
+      "intention": "Avoir le nom du modèle phare d'OpenAI à jour dans les pages de prix et de ChatGPT Business.",
+      "urlCible": "/ressources/outils/prix-llm-pme",
+      "angle": "Runbook 4.1 règle 4 : la sortie de GPT-6.3 Astra (11 décembre 2026, même prix) rend incomplètes quatre pages qui nomment GPT-6.2 Astra comme modèle phare : outil prix des LLM, comparatif Claude Platform contre OpenAI Platform, guide ChatGPT Business, actualité GPT-6.2. Mention du successeur et lien vers l'actualité, sans toucher aux chiffres non relus.",
+      "sourcesALire": [
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra (lu le 12 décembre 2026)",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (lu le 12 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/ab1289b29449224b08d81bc9566bee26b0095e58",
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « GPT-6.3 Astra » servi en production sur /ressources/outils/prix-llm-pme et /ressources/guides/chatgpt-business.",
+      "resultat": null,
+      "origine": "Annonce d'OpenAI du 11 décembre 2026, relevée par la veille du 12 décembre 2026."
+    },
+    {
+      "id": "idee-cnil-decisions-automatisees-pme",
+      "type": "article",
+      "titreProvisoire": "Décision automatisée par une IA dans une PME : quand l'article 22 du RGPD s'applique",
+      "requeteCible": "décision automatisée rgpd ia",
+      "intention": "Savoir si un tri de candidatures, un scoring de leads ou un refus de crédit fait par une IA relève des règles sur les décisions automatisées.",
+      "urlCible": "/blog/decision-automatisee-rgpd-ia-pme",
+      "angle": "Hypothèse à vérifier par la SERP : la CNIL a publié le 11 décembre 2026 une page pour savoir si les règles relatives aux décisions automatisées s'appliquent ; apport possible : appliquer sa grille aux automatisations courantes d'une PME (scoring de leads, tri de CV, relance de paiement) avec un « ne le faites pas sans » par cas.",
+      "sourcesALire": [
+        "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+        "Premiers résultats de la requête cible"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête cible, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Flux CNIL du 11 décembre 2026 (« Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s'appliquent ? »), relevé par la veille du 12 décembre 2026 ; lien direct avec le silo conformité et les automatisations de scoring. Volume non mesuré : à demander à Simon (Semrush)."
     }
   ]
 }

@@ -60,7 +60,7 @@ src/
 ├── content/          Content collections (MDX + Zod) : blog, cases, glossary, personas, …
 ├── content.config.ts Schémas Zod des collections de contenu
 ├── schemas/          Schémas des sections du Design System (sections.ts)
-├── lib/              Logique partagée : section-registry, section-demos, emails, seo, animations
+├── lib/              Logique partagée : chargeurs de sections, emails, seo, animations
 ├── layouts/          Layouts de page
 ├── data/             Données structurées partagées
 ├── actions/          Astro Actions
@@ -69,16 +69,16 @@ src/
 └── styles/           Tokens CSS + styles globaux (Tailwind 4, @theme)
 ```
 
-### Design System — bibliothèque de sections (DS figé)
+### Design System : sections composables (DS figé)
 
-Catalogue de sections composables. Chaque **type de section** est synchronisé sur **4 touchpoints** (sinon le build casse) :
+Chaque **type de section** est un module `src/sections/<type>/` (`Component.astro` + `index.ts`),
+son schéma Zod vit dans `packages/ds-kernel/src/sections/<type>/schema.ts`. `npm run gen:section-aggregate`
+régénère l'union Zod et les chargeurs du rendu ; `check:section-modules` et `check:section-aggregate`
+gardent la forme.
 
-1. Schéma — `src/schemas/sections.ts` (`z.object` + `discriminatedUnion` + union `SectionType`)
-2. Démos — `src/lib/section-demos.ts` (données bilingues fr/en)
-3. Registry — `src/lib/section-registry.ts` (import + entrée `SECTIONS`)
-4. Composant — `src/components/sections/*.astro`
-
-Le DS est **figé** : on catalogue / compose l'existant, **zéro nouveau token CSS**, pas de modification des templates ou pages live sans tâche dédiée. Pages de catalogue : `/agence/design-system`, `/preview/[type]`, `/components/[type]`, `/categories/[slug]`.
+Le DS est **figé** : on compose l'existant, **zéro nouveau token CSS**, pas de modification des templates ou
+pages live sans tâche dédiée. L'outillage de design (atelier, catalogue, previews, démos) a été retiré le
+12/12/2026 : le design se fait en artefact.
 
 ## Intégrations
 

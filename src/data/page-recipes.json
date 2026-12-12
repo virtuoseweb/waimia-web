@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "purpose": "Recettes d'archetypes de page composable Waimia. Chaque recette = sequence ordonnee de section.type a poser dans le frontmatter MDX `sections:` (ou inline .astro pour les hubs sans collection). Source : pages composables REELLES du repo (cf `derivedFrom`), pas inventee. Lookup props exactes par type -> src/data/section-quickref.json. Gate de validite -> build (throw si sections vide) + check:touchpoints + check-internal-links.",
+    "purpose": "Recettes d'archetypes de page composable Waimia. Chaque recette = sequence ordonnee de section.type a poser dans le frontmatter MDX `sections:` (ou inline .astro pour les hubs sans collection). Source : pages composables REELLES du repo (cf `derivedFrom`), pas inventee. Gate de validite -> build (throw si sections vide) + check-internal-links.",
     "collectionsComposable": [
       "services",
       "cases",

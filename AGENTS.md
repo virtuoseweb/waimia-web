@@ -20,11 +20,11 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 - Design en artefact (décision de Simon du 12/12/2026, `docs/state/29-goal-excellence-pages.md` §13) :
   chaque modèle de page se conçoit et s'itère dans un artefact Claude Design ; une version
   publiée ne se remplace jamais, chaque itération est une nouvelle page du canevas (`-v2`, `-v3`).
-  L'outillage DS du site (DS Studio, catalogue, builder, atelier, prévisualisations) est en
-  cours de retrait : ne plus l'étendre. Tokens de couleur et de typographie figés ;
+  L'outillage DS du site (DS Studio, catalogue, builder, atelier, prévisualisations) est retiré
+  (PR #384 et #385) : ne pas le recréer. Tokens de couleur et de typographie figés ;
   aucun changement de page/template live hors lot dédié.
-- Source catalogue : `src/sections/<type>/` (`schema.ts`, `demo.ts`, `meta.ts`,
-  `Component.astro`, `index.ts`). Régénérer via `gen:section-aggregate` (REPLACE),
+- Source d'une section : `src/sections/<type>/` (`Component.astro`, `index.ts`), schéma dans
+  `packages/ds-kernel/src/sections/<type>/schema.ts`. Régénérer via `gen:section-aggregate` (REPLACE),
   vérifier `check:section-modules`. Ne pas éditer les agrégats/god-files générés ni
   prendre les composants legacy pour la source. Détail : `docs/audits/02-section-colocation-38.md`.
 - Apparence : éditer le composant source (section, organism, header/footer), jamais
