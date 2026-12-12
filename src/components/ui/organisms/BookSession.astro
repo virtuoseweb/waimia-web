@@ -10,6 +10,7 @@
 import { AUDIT_BOOKING_HREF, AUDIT_PAGE_HREF, AUDIT_PROMISE, AUDIT_BOOKING_LABEL } from '../../../data/conversion';
 import ChapterLabel from '../atoms/ChapterLabel.astro';
 import Button from '../atoms/Button.astro';
+import DirectCallNote from '../molecules/DirectCallNote.astro';
 import { langFromPath, localizeHref } from '../../../lib/i18n';
 
 const lang = langFromPath(Astro.url.pathname);
@@ -41,6 +42,11 @@ const auditPromise = AUDIT_PROMISE.general.tiny[lang === 'fr' ? 'fr' : 'en'];
         : "A video call with the engineer who will do the work. We go through your processes task by task, with no commitment. If nothing is worth it, we tell you, and we don't follow up."}
     </p>
 
+    {/* S95 : qui sera au bout de l'appel, juste avant le bouton. */}
+    <div class="book-direct">
+      <DirectCallNote />
+    </div>
+
     <div class="book-ctas reveal-snap">
       <Button href={ctaHref} variant="primary" size="lg" mag={0.22}>
         {lang === 'fr' ? `${AUDIT_BOOKING_LABEL.fr} →` : `${AUDIT_BOOKING_LABEL.en} →`}
@@ -71,6 +77,8 @@ const auditPromise = AUDIT_PROMISE.general.tiny[lang === 'fr' ? 'fr' : 'en'];
   /* H2 climax = masse → Instrument Sans medium ; <i> reste relevé serif italic accent */
   .book-h2{font-family:var(--font-sans);font-style:normal;font-size:var(--text-h1);line-height:var(--leading-h1);letter-spacing:-0.015em;margin:20px 0 20px;text-wrap:balance;font-weight:var(--fw-medium)}
   .book-lede{font-size:var(--text-h3);color:var(--muted);max-width:620px;margin:0 auto var(--space-7);font-family:var(--font-sans);line-height:1.45}
+  /* Bloc propre : la molécule est inline-flex, centrée par le text-align de .book-inner. */
+  .book-direct{margin:0 0 var(--space-5)}
   .book-ctas{display:inline-flex;gap:var(--space-3);flex-wrap:wrap;justify-content:center}
 
   .book-sub a{color:var(--paper);text-decoration:underline;text-decoration-color:var(--hairline);text-underline-offset:.25em}

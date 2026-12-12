@@ -26,4 +26,13 @@ export const demo: DemoData = {
     media_src: '/images/line-art/dispositif-flow.svg',
     media_alt_fr: "Schéma du dispositif : outils dispersés reliés par un nœud d'orchestration IA vers un résultat mesuré.",
     media_alt_en: 'Diagram of the setup: scattered tools linked by an AI orchestration node toward a measured outcome.',
+    // Fondateur sous les CTA (champ optionnel `founder`, gabarit G1).
+    founder: {
+      photo: '/images/simon/simon-beros-avatar.webp',
+      alt_fr: 'Photo de Simon Beros',
+      alt_en: 'Photo of Simon Beros',
+      name: 'Simon',
+      line_fr: 'Appel direct avec Simon, sans commercial',
+      line_en: 'A direct call with Simon, no salesperson',
+    },
   };

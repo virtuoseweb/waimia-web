@@ -4,7 +4,7 @@
 
 import { z } from 'zod';
 import { sectionBaseSchema } from '../_shared/base';
-import { ctaSchema, heroIllustrationSchema } from '../_shared/subschemas';
+import { ctaSchema, heroIllustrationSchema, heroFounderSchema } from '../_shared/subschemas';
 
 export const schema = z.object({
   type: z.literal('hero-split-media'),
@@ -37,4 +37,6 @@ export const schema = z.object({
   // de la grille split media/texte. Preserve tout le contenu (kicker/titre/lede/badges/CTA).
   // Optionnel → rendu split-media inchange sans ce champ.
   illustration: heroIllustrationSchema.optional(),
+  // Fondateur (photo ronde + nom + phrase) sous les CTA. Optionnel → rendu inchange.
+  founder: heroFounderSchema.optional(),
 });

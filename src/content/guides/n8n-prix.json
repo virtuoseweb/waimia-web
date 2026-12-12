@@ -7,7 +7,7 @@
   "description_en": "n8n prices read on 6 October 2026: Starter €20, Pro €50, Business €667, free edition. Full cost, worked examples and the limits of each plan.",
   "slug": "n8n-prix",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "n8n",
@@ -635,6 +635,13 @@
           "meta_en": "Billed separately"
         }
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"questions-agence-n8n\">Cinq questions à poser à une agence n8n avant de signer</h2><p>Cette grille vaut pour Waimia comme pour un concurrent. Une mauvaise réponse à une seule question suffit à creuser.</p><table><thead><tr><th>Question</th><th>Bonne réponse</th><th>Signal d'alerte</th></tr></thead><tbody><tr><td>À qui appartiennent l'instance et les identifiants ?</td><td>À vous : instance, comptes et clés d'API créés chez vous, workflows exportables en JSON</td><td>Instance ou clés au nom du prestataire</td></tr><tr><td>Qui répare quand un workflow s'arrête, et à quel prix ?</td><td>Un journal d'exécutions, des alertes, un responsable nommé et un tarif d'intervention écrit</td><td>« Ça n'arrive pas »</td></tr><tr><td>Cloud ou auto-hébergé, et pourquoi ?</td><td>Une raison liée à vos données et à la personne qui appliquera les mises à jour</td><td>Un choix imposé sans propriétaire des mises à jour</td></tr><tr><td>Que livre le premier forfait ?</td><td>Un workflow testé et un temps estimé pour la suite, avec un prix fixe</td><td>Un abonnement annuel sans périmètre</td></tr><tr><td>Que se passe-t-il si vous partez ?</td><td>Un référent formé, une fiche par workflow, un autre prestataire peut reprendre</td><td>Une documentation qui n'existe que chez le prestataire</td></tr></tbody></table><p>Ce que Waimia livre, et à quels prix, est détaillé sur la page <a href=\"/services/automatisation-n8n\">agence d'automatisation n8n</a>.</p>",
+      "html_en": "<h2 id=\"questions-agence-n8n\">Five questions to ask an n8n agency before signing</h2><p>This checklist is valid for Waimia as for a competitor. One bad answer is enough to dig deeper.</p><table><thead><tr><th>Question</th><th>Good answer</th><th>Warning sign</th></tr></thead><tbody><tr><td>Who owns the instance and the credentials?</td><td>You: instance, accounts and API keys created on your side, workflows exportable as JSON</td><td>Instance or keys in the provider's name</td></tr><tr><td>Who fixes it when a workflow stops, and at what price?</td><td>A run log, alerts, a named owner and a written intervention rate</td><td>\"That does not happen\"</td></tr><tr><td>Cloud or self-hosted, and why?</td><td>A reason tied to your data and to who will apply the updates</td><td>A choice imposed with nobody owning the updates</td></tr><tr><td>What does the first package deliver?</td><td>A tested workflow and an estimated time for what follows, at a fixed price</td><td>An annual subscription with no scope</td></tr><tr><td>What happens if you leave?</td><td>A trained owner, one sheet per workflow, another provider can take over</td><td>Documentation that exists only at the provider</td></tr></tbody></table><p>What Waimia delivers, and at what price, is detailed on the <a href=\"/services/automatisation-n8n\">n8n automation agency</a> page.</p>"
     },
     {
       "type": "editorial-prose",

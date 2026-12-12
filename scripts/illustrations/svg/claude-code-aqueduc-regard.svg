@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un long aqueduc traverse la plaine ; à mi-chemin, une petite cabine
+       de contrôle percée d'une fenêtre où une silhouette lit une feuille ; en bas, une autre
+       silhouette tient la seule vanne ». Une revue de code dans la chaîne GitLab : on lit au
+       passage, une seule personne ouvre ou ferme. -->
+  <defs>
+    <g id="man"><circle cx="1" cy="-90" r="7.5"/><path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z"/><rect x="-11.5" y="-44" width="9.5" height="42"/><rect x="2" y="-44" width="9.5" height="42"/><rect x="-12" y="-3" width="11" height="3" rx="1.5"/><rect x="2" y="-3" width="13" height="3" rx="1.5"/></g>
+  </defs>
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <circle cx="1180" cy="150" r="70" fill="{{light}}"/>
+  <rect y="500" width="1456" height="124" fill="{{ground}}"/>
+  <rect y="500" width="1456" height="4" fill="{{deep}}"/>
+  <!-- L'aqueduc : tablier et arches -->
+  <rect x="0" y="250" width="1456" height="56" fill="{{shape}}"/>
+  <rect x="0" y="250" width="1456" height="10" fill="{{soft}}"/>
+  <rect x="0" y="306" width="1456" height="194" fill="{{shape}}"/>
+  <g fill="{{field}}">
+    <path d="M10 500 V390 A50 50 0 0 1 110 390 V500 Z"/>
+    <path d="M150 500 V390 A50 50 0 0 1 250 390 V500 Z"/>
+    <path d="M290 500 V390 A50 50 0 0 1 390 390 V500 Z"/>
+    <path d="M430 500 V390 A50 50 0 0 1 530 390 V500 Z"/>
+    <path d="M570 500 V390 A50 50 0 0 1 670 390 V500 Z"/>
+    <path d="M850 500 V390 A50 50 0 0 1 950 390 V500 Z"/>
+    <path d="M990 500 V390 A50 50 0 0 1 1090 390 V500 Z"/>
+    <path d="M1130 500 V390 A50 50 0 0 1 1230 390 V500 Z"/>
+    <path d="M1270 500 V390 A50 50 0 0 1 1370 390 V500 Z"/>
+    <path d="M1410 500 V390 A50 50 0 0 1 1510 390 V500 Z"/>
+  </g>
+  <!-- La cabine de contrôle au milieu -->
+  <rect x="660" y="150" width="140" height="350" fill="{{deep}}"/>
+  <path d="M650 150 L730 100 L810 150 Z" fill="{{deep}}"/>
+  <rect x="686" y="180" width="88" height="70" fill="{{light}}"/>
+  <use href="#man" transform="translate(722 250) scale(0.72)" fill="{{subject}}"/>
+  <rect x="728" y="196" width="22" height="28" fill="{{pale}}"/>
+  <!-- La vanne, en bas, tenue par une seule silhouette -->
+  <circle cx="730" cy="420" r="30" fill="none" stroke="{{detail}}" stroke-width="8"/>
+  <path d="M700 420 H760 M730 390 V450" stroke="{{detail}}" stroke-width="6"/>
+  <use href="#man" transform="translate(850 500) scale(-1.2 1.2)" fill="{{subject}}"/>
+  <path d="M840 420 L768 420" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+  <!-- Au loin, deux silhouettes qui attendent -->
+  <use href="#man" transform="translate(1040 500) scale(0.55)" fill="{{deep}}"/>
+  <use href="#man" transform="translate(1068 500) scale(0.55)" fill="{{deep}}"/>
+</svg>
