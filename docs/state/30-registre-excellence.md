@@ -1,6 +1,6 @@
 # Registre d'excellence : inventaire de départ (étape 1 du goal)
 
-Date : 11/12/2026. Source du goal : `docs/state/29-goal-excellence-pages.md`. Ce registre est l'inventaire de départ ; il ne porte aucun jugement de qualité (le juge de la section 3 du goal le fera). Toutes les valeurs sont mesurées par le script de l'annexe A ; une valeur introuvable est écrite « inconnu » avec sa raison.
+Date : 11/12/2026. Source du goal : `docs/state/29-goal-excellence-pages.md`. Ce registre est l'inventaire de départ ; il ne porte aucun jugement de qualité (le juge de la section 3 du goal le fera). Toutes les valeurs sont mesurées par le script de l'annexe A, sauf quatre lignes de la section 4, écrites ou corrigées à la main le 11/12 après lecture du sitemap du build de `main`, et les comptes qu'elles changent (sections 2 et 3, en-tête de 4.10, introduction de la section 4, phrases de 5.2 et 5.8, commande B8 ; détail en section 6) ; une valeur introuvable est écrite « inconnu » avec sa raison.
 
 ## 1. Sources lues et méthode
 
@@ -43,13 +43,14 @@ La clé de chaque ligne est la route réellement servie. Le sitemap servi (GSC) 
 | Mesure | Valeur |
 | --- | --- |
 | Routes dans `site-pages.generated.ts` | 377 |
-| Lignes du registre (routes corrigées, fantômes et redirigées comprises) | 394 |
+| Lignes du registre (routes corrigées, fantômes et redirigées comprises) | 396 (394 produites par l'annexe A, 2 ajoutées à la main, section 6) |
 | Types de page (lignes du tableau 3, fantômes exclus) | 27 |
-| URL du sitemap servi (production, 11/12) | 335 (0 absentes du registre) |
-| Pages indexables : `oui` / `non` / `inconnu` | 335 / 57 / 2 |
+| URL du sitemap servi (production, 11/12, 06:53 UTC) | 335 (0 absentes du registre) |
+| URL du sitemap du build de `main` e806be08 (11/12, commande B8) | 339 (0 absentes des lignes `oui` du registre ; les 335 de la production, plus 4 pages publiées le 11/12) |
+| Pages indexables : `oui` / `non` / `inconnu` | 339 / 57 / 0 (annexe A : 335 / 57 / 2 ; les 2 `inconnu` et les 2 guides ajoutés sont dans le sitemap du build, section 6) |
 | Dont `non` parce que non servies (fantômes + 301) | 44 |
 | Pages en top 10 GSC (définition ci-dessus) | 20 (19 indexables) ; 108 pages ont une position moyenne ≤ 10 |
-| Pages indexables sans requête cible | 124 sur 335 |
+| Pages indexables sans requête cible | 124 sur 335 (liste de production, B4) ; 126 sur 339 (sitemap du build, B8) |
 | Requêtes de `keywords.json` ciblant plusieurs pages | 0 (exact) ; 3 groupes après normalisation ; 4 requêtes à cannibalisation observée dans GSC |
 | Types de section du catalogue / jamais utilisés (deux instruments) | 225 / 88 |
 | Pages à ordre de sections atypique | 6 |
@@ -69,12 +70,12 @@ Colonnes : **Modèle t-a-d** = modèle templates-as-data (`defineTemplate`) ré
 | cas client | 13 (13) | c:cases via p:cas-clients/[...slug].astro | oui : caseStudyTemplate (src/lib/templates/case-study.ts, resolveTemplate dans cas-clients/[...slug].astro) | G4 | modèle : masthead > hero > provenance > author-byline > context > problems-grid > method-timeline … | considération (preuve) | modèle : footer-cta-band, « Réserver mon audit gratuit » vers /contact?offer=audit-ia-pme&intent=audit + bouton vers /audit-ia-pme (case-study.ts, section `footer-cta`) | à juger |
 | cas d'usage | 8 (6) | c:cas-usages | non | HG | hero-split-media > direct-answer > editorial-table-block > editorial-prose > process-steps > comparison-duo > tech-when-dual … | considération | JSON de 8 pages sur 8 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (8) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (8) | à juger |
 | démonstration | 3 (0) | c:demonstrations | non | HG | n < 5 pages composables (3), pas de suite de référence | considération | JSON de 3 pages sur 3 : 1er cta_primary du hero vers /contact?offer=avant-apres&intent=demonstration (1); /contact?offer=integration-claude&intent=demonstration (1) · dernier bloc CTA vers /contact?offer=avant-apres&intent=demonstration (1); /contact?offer=integration-claude&intent=demonstration (1) | à juger |
-| guide | 66 (60) | c:guides via p:ressources/guides/[...slug].astro | non | G7 | hero-split-media > author-byline > direct-answer > editorial-prose > editorial-table-block > tech-when-dual > process-steps … | découverte puis considération | JSON de 66 pages sur 66 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (60); /audit-ia-pme (3) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (62); /audit-ia-pme (3) | à juger |
+| guide | 68 (62) | c:guides via p:ressources/guides/[...slug].astro | non | G7 | hero-split-media > author-byline > direct-answer > editorial-prose > editorial-table-block > tech-when-dual > process-steps … | découverte puis considération | JSON de 66 pages sur 66 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (60); /audit-ia-pme (3) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (62); /audit-ia-pme (3) | à juger |
 | comparatif | 17 (16) | c:comparatifs | non | G8 | hero-split-media > direct-answer > editorial-table-block > editorial-prose > editorial-callout > decision-list > related-cards-band … | considération | JSON de 17 pages sur 17 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (17) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (16); /contact?offer=formation-formations&intent=formation (1) | à juger |
 | outil / lead magnet | 11 (10) | c:outils + 9 p:ressources/outils/*.astro | partiel : EssayTemplate (composant) pour [...slug].astro, 9 pages .astro dédiées ; pas de defineTemplate | G5 | inconnu (page bespoke, sections non introspectées) | découverte (lead magnet) | inconnu (page bespoke, boutons non extraits) | à juger |
 | diagnostic | 4 (1) | c:diagnostics | non | HG | n < 5 pages composables (4), pas de suite de référence | considération | JSON de 4 pages sur 4 : 1er cta_primary du hero vers /contact?offer=audit-ia-pme&intent=audit (3) · dernier bloc CTA vers /contact?offer=audit-ia-pme&intent=audit (4) | à juger |
-| billet de blog | 115 (100) | c:blog (132 JSON) via p:blog/[...slug].astro | oui : essayTemplate (src/lib/templates/essay.ts, via buildEssayProps dans blog/[...slug].astro) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | modèle : cta-band final vers /contact?offer=audit-ia-pme&intent=audit (essay.ts, section `cta`) ; lead magnet en milieu selon `lead_magnet` et `cta_intent` | à juger |
-| actualité | 17 (16) | c:blog (champ type = actualite) | oui : essayTemplate (idem billet) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | idem billet de blog | à juger |
+| billet de blog | 115 (101) | c:blog (132 JSON) via p:blog/[...slug].astro | oui : essayTemplate (src/lib/templates/essay.ts, via buildEssayProps dans blog/[...slug].astro) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | modèle : cta-band final vers /contact?offer=audit-ia-pme&intent=audit (essay.ts, section `cta`) ; lead magnet en milieu selon `lead_magnet` et `cta_intent` | à juger |
+| actualité | 17 (17) | c:blog (champ type = actualite) | oui : essayTemplate (idem billet) | G6 | modèle : hero > body > lead > related-cluster > footer > faq > cta … | découverte | idem billet de blog | à juger |
 | landing page (LP) | 7 (0) | c:lp via p:lp/[...slug].astro | oui : landingTemplate (src/lib/templates/landing.ts, resolveTemplate dans lp/[...slug].astro) | G3 | modèle : hero > logos > douleurs > cout > inverse > offres > methode … | décision | emplacement `formulaire` obligatoire (contact-form, cta-form-inline, cta-final ou footer-cta-band) selon le JSON | à juger |
 | tarifs | 2 (2) | p:tarifs.astro, p:tarifs/marketing-digital.astro | non | HG | inconnu (page bespoke, sections non introspectées) | décision | inconnu (page bespoke, boutons non extraits) | à juger |
 | contact | 1 (1) | p:contact.astro | non | HG | inconnu (page bespoke, sections non introspectées) | décision | inconnu (page bespoke, boutons non extraits) | à juger |
@@ -121,541 +122,545 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 
 ## 4. Pages
 
-394 lignes, une par route, triées par type puis par route. Colonnes : **Indexable** (voir 1.2) ; **Google** = état d'indexation du 11/12 (« hors liste » = URL absente du sitemap inspecté) ; **Sections** = longueur du tableau JSON ; **État** : `à juger` pour toutes ; les mentions ajoutées sont des faits mesurés (non servie, ordre atypique, top 10).
+396 lignes, une par route, triées par type puis par route (394 produites par l'annexe A, 2 ajoutées à la main, section 6). Colonnes : **Indexable** (voir 1.2) ; **Google** = état d'indexation du 11/12 (« hors liste » = URL absente du sitemap inspecté) ; **Sections** = longueur du tableau JSON ; **État** : `à juger` pour toutes ; les mentions ajoutées sont des faits mesurés (non servie, ordre atypique, top 10). Le rôle (conversion, notoriété, ou « - » hors funnel) est celui de la table 1.3 de `32-strategie.md`, selon sa règle (29- section 11) ; c'est une décision, pas une mesure.
 
 ### 4.1 accueil (1)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/` | p:index.astro | oui | indexée | « agence ia » (2400) +12 | oui (« claude ia » p. 7,3, 36 impr.) · moy. 4,7 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue |
+| `/` | p:index.astro | oui | indexée | « agence ia » (2400) +12 | oui (« claude ia » p. 7,3, 36 impr.) · moy. 4,7 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
 
 ### 4.2 service pilier (avec sous-services) (12)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/services/agents-ia` | c:services/agents-ia.json | oui | indexée | « agent ia entreprise » (110) +9 | oui (« quels éditeurs proposent des agents ia pour rédiger et valider des communications client réglementées avec supervision humaine ? » p. 5,5, 11 impr.) · moy. 53,6 | 21 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/services/applications-internes` | c:services/applications-internes.json | oui | indexée | « application métier sur mesure » (880) +4 | non · moy. 53,1 (174 impr.) | 11 | à juger |
-| `/services/automatisations` | c:services/automatisations.json | oui | détectée non indexée | « automatisation des processus » (1300) +1 | non · aucune impression (28 j) | 17 | à juger |
-| `/services/branding` | c:services/branding.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:330)) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · écartable (non servie) |
-| `/services/crm-scoring-routing` | c:services/crm-scoring-routing.json | oui | indexée | « automatisation crm » (390) +1 | non · moy. 17,5 (4 impr.) | 13 | à juger |
-| `/services/donnees-reporting` | c:services/donnees-reporting.json | oui | indexée | « agence data ia » (90) | non · moy. 47,8 (8 impr.) | 14 | à juger |
-| `/services/integration-claude` | c:services/integration-claude.json | oui | indexée | « claude entreprise » (590) +1 | non · moy. 21,9 (95 impr.) | 19 | à juger |
-| `/services/landing-pages-tunnels` | c:services/landing-pages-tunnels.json | oui | indexée | « création landing page » (150) | non · moy. 6,6 (5 impr.) | 11 | à juger |
-| `/services/prospection-automatisee` | c:services/prospection-automatisee.json | oui | indexée | « prospection automatisée » (260) +2 | non · moy. 20,3 (12 impr.) | 12 | à juger |
-| `/services/seo-geo-contenu` | c:services/seo-geo-contenu.json | oui | indexée | « agence seo pme » (150) +4 | non · moy. 34,9 (840 impr.) | 11 | à juger · ordre atypique |
-| `/services/sequences-de-suivi` | c:services/sequences-de-suivi.json | oui | indexée | aucune | non · aucune impression (28 j) | 14 | à juger |
-| `/services/site-web-ia` | c:services/site-web-ia.json | oui | indexée | « création site internet pme » (300) | non · moy. 19,4 (16 impr.) | 14 | à juger |
+| `/services/agents-ia` | c:services/agents-ia.json | oui | indexée | « agent ia entreprise » (110) +9 | oui (« quels éditeurs proposent des agents ia pour rédiger et valider des communications client réglementées avec supervision humaine ? » p. 5,5, 11 impr.) · moy. 53,6 | 21 | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/services/applications-internes` | c:services/applications-internes.json | oui | indexée | « application métier sur mesure » (880) +4 | non · moy. 53,1 (174 impr.) | 11 | à juger · rôle : conversion |
+| `/services/automatisations` | c:services/automatisations.json | oui | détectée non indexée | « automatisation des processus » (1300) +1 | non · aucune impression (28 j) | 17 | à juger · rôle : conversion |
+| `/services/branding` | c:services/branding.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:330)) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · écartable (non servie) · rôle : - |
+| `/services/crm-scoring-routing` | c:services/crm-scoring-routing.json | oui | indexée | « automatisation crm » (390) +1 | non · moy. 17,5 (4 impr.) | 13 | à juger · rôle : conversion |
+| `/services/donnees-reporting` | c:services/donnees-reporting.json | oui | indexée | « agence data ia » (90) | non · moy. 47,8 (8 impr.) | 14 | à juger · rôle : conversion |
+| `/services/integration-claude` | c:services/integration-claude.json | oui | indexée | « claude entreprise » (590) +1 | non · moy. 21,9 (95 impr.) | 19 | à juger · rôle : conversion |
+| `/services/landing-pages-tunnels` | c:services/landing-pages-tunnels.json | oui | indexée | « création landing page » (150) | non · moy. 6,6 (5 impr.) | 11 | à juger · rôle : conversion |
+| `/services/prospection-automatisee` | c:services/prospection-automatisee.json | oui | indexée | « prospection automatisée » (260) +2 | non · moy. 20,3 (12 impr.) | 12 | à juger · rôle : conversion |
+| `/services/seo-geo-contenu` | c:services/seo-geo-contenu.json | oui | indexée | « agence seo pme » (150) +4 | non · moy. 34,9 (840 impr.) | 11 | à juger · ordre atypique · rôle : conversion |
+| `/services/sequences-de-suivi` | c:services/sequences-de-suivi.json | oui | indexée | aucune | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/services/site-web-ia` | c:services/site-web-ia.json | oui | indexée | « création site internet pme » (300) | non · moy. 19,4 (16 impr.) | 14 | à juger · rôle : conversion |
 
 ### 4.3 sous-service (33)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/services/agent-qualification-leads` | c:services/agents-ia/agent-qualification-leads.json | oui | indexée | aucune | non · moy. 9,0 (1 impr.) | 13 | à juger |
-| `/services/agent-support-client` | c:services/agents-ia/agent-support-client.json | oui | indexée | « agence chatbot » (320) +8 | non · moy. 50,0 (322 impr.) | 11 | à juger |
-| `/services/agent-traitement-documents` | c:services/agents-ia/agent-traitement-documents.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/services/agents-ia-open-source` | c:services/agents-ia/agents-ia-open-source.json | oui | indexée | « agence agent ia open source » (n.m.) +2 | non · moy. 35,2 (19 impr.) | 16 | à juger |
-| `/services/audit-seo-technique` | c:services/seo-geo-contenu/audit-seo-technique.json | oui | indexée | « agence audit seo » (1600) +4 | non · aucune impression (28 j) | 14 | à juger |
-| `/services/automatisation-n8n` | c:services/automatisations/automatisation-n8n.json | oui | indexée | « agence n8n » (320) +4 | non · moy. 34,7 (292 impr.) | 11 | à juger · ordre atypique |
-| `/services/automatisation-reseaux-sociaux` | c:services/prospection-automatisee/automatisation-reseaux-sociaux.json | oui | indexée | aucune | non · moy. 10,0 (1 impr.) | 15 | à juger |
-| `/services/back-office-sur-mesure` | c:services/applications-internes/back-office-sur-mesure.json | oui | indexée | aucune | non · moy. 21,0 (1 impr.) | 13 | à juger |
-| `/services/centralisation-donnees` | c:services/donnees-reporting/centralisation-donnees.json | oui | URL inconnue de Google | « centralisation des données » (150) | non · aucune impression (28 j) | 15 | à juger |
-| `/services/charte-graphique-brand-book` | c:services/branding/charte-graphique-brand-book.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:334)) | hors liste | aucune | non · aucune impression (28 j) | 12 | à juger · écartable (non servie) |
-| `/services/cold-email-b2b` | c:services/prospection-automatisee/cold-email-b2b.json | oui | indexée | aucune | non · moy. 7,5 (6 impr.) | 15 | à juger |
-| `/services/identite-de-marque` | c:services/branding/identite-de-marque.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:331)) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · écartable (non servie) |
-| `/services/integration-chatgpt-openai` | c:services/integration-claude/integration-chatgpt-openai.json | oui | détectée non indexée | « chatgpt entreprise » (480) | non · aucune impression (28 j) | 14 | à juger |
-| `/services/integration-crm` | c:services/crm-scoring-routing/integration-crm.json | non (non servie : 301 vers /services/crm-scoring-routing (astro.config.mjs:329)) | hors liste | aucune | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) |
-| `/services/integration-hermes-agent` | c:services/agents-ia/agents-ia-open-source/integration-hermes-agent.json | oui | indexée | « hermes agent entreprise » (n.m.) +1 | non · moy. 21,7 (88 impr.) | 15 | à juger |
-| `/services/integration-mistral-ai` | c:services/integration-claude/integration-mistral-ai.json | oui | indexée | aucune | non · moy. 6,2 (13 impr.) | 14 | à juger |
-| `/services/integration-openclaw` | c:services/agents-ia/agents-ia-open-source/integration-openclaw.json | oui | indexée | « openclaw entreprise » (n.m.) +1 | non · moy. 13,9 (36 impr.) | 15 | à juger |
-| `/services/landing-page-google-ads` | c:services/landing-pages-tunnels/landing-page-google-ads.json | oui | indexée | « landing page google ads » (150) | non · moy. 9,3 (3 impr.) | 14 | à juger |
-| `/services/lovable` | c:services/site-web-ia/lovable.json | oui | indexée | aucune | non · moy. 1,0 (1 impr.) | 13 | à juger |
-| `/services/mvp-saas` | c:services/applications-internes/mvp-saas.json | oui | indexée | « développement saas sur mesure » (600) | non · moy. 13,1 (22 impr.) | 13 | à juger |
-| `/services/naming-et-positionnement` | c:services/branding/naming-et-positionnement.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:333)) | hors liste | aucune | non · moy. 5,0 (1 impr.) | 13 | à juger · écartable (non servie) |
-| `/services/portail-client` | c:services/applications-internes/portail-client.json | oui | indexée | aucune | non · moy. 5,0 (2 impr.) | 13 | à juger |
-| `/services/prospection-linkedin` | c:services/prospection-automatisee/prospection-linkedin.json | oui | indexée | aucune | non · moy. 2,5 (2 impr.) | 15 | à juger |
-| `/services/redaction-seo-contenu` | c:services/seo-geo-contenu/redaction-seo-contenu.json | oui | indexée | « agence rédaction seo » (720) +1 | non · aucune impression (28 j) | 13 | à juger |
-| `/services/referencement-ia` | c:services/seo-geo-contenu/referencement-ia.json | oui | indexée | « agence geo » (2900) +4 | non · moy. 44,5 (12 impr.) | 15 | à juger |
-| `/services/refonte-de-marque` | c:services/branding/refonte-de-marque.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:332)) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · écartable (non servie) |
-| `/services/relance-devis` | c:services/sequences-de-suivi/relance-devis.json | non (non servie : 301 vers /services/sequences-de-suivi (astro.config.mjs:335)) | hors liste | aucune | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) |
-| `/services/seo-local` | c:services/seo-geo-contenu/seo-local.json | oui | indexée | « agence seo local » (1900) | non · moy. 3,5 (2 impr.) | 14 | à juger |
-| `/services/shopify` | c:services/site-web-ia/shopify.json | oui | indexée | aucune | non · moy. 18,6 (24 impr.) | 14 | à juger |
-| `/services/social-selling-ia` | c:services/prospection-automatisee/social-selling-ia.json | oui | indexée | aucune | non · aucune impression (28 j) | 15 | à juger |
-| `/services/sur-mesure-headless` | c:services/site-web-ia/sur-mesure.json | oui | indexée | « développement web sur mesure » (1600) +4 | non · aucune impression (28 j) | 13 | à juger |
-| `/services/webflow` | c:services/site-web-ia/webflow.json | oui | indexée | « agence webflow » (1900) | non · moy. 48,5 (10 impr.) | 12 | à juger |
-| `/services/wordpress` | c:services/site-web-ia/wordpress.json | oui | indexée | « agence wordpress » (5400) | non · aucune impression (28 j) | 15 | à juger |
+| `/services/agent-qualification-leads` | c:services/agents-ia/agent-qualification-leads.json | oui | indexée | aucune | non · moy. 9,0 (1 impr.) | 13 | à juger · rôle : conversion |
+| `/services/agent-support-client` | c:services/agents-ia/agent-support-client.json | oui | indexée | « agence chatbot » (320) +8 | non · moy. 50,0 (322 impr.) | 11 | à juger · rôle : conversion |
+| `/services/agent-traitement-documents` | c:services/agents-ia/agent-traitement-documents.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/services/agents-ia-open-source` | c:services/agents-ia/agents-ia-open-source.json | oui | indexée | « agence agent ia open source » (n.m.) +2 | non · moy. 35,2 (19 impr.) | 16 | à juger · rôle : conversion |
+| `/services/audit-seo-technique` | c:services/seo-geo-contenu/audit-seo-technique.json | oui | indexée | « agence audit seo » (1600) +4 | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/services/automatisation-n8n` | c:services/automatisations/automatisation-n8n.json | oui | indexée | « agence n8n » (320) +4 | non · moy. 34,7 (292 impr.) | 11 | à juger · ordre atypique · rôle : conversion |
+| `/services/automatisation-reseaux-sociaux` | c:services/prospection-automatisee/automatisation-reseaux-sociaux.json | oui | indexée | aucune | non · moy. 10,0 (1 impr.) | 15 | à juger · rôle : conversion |
+| `/services/back-office-sur-mesure` | c:services/applications-internes/back-office-sur-mesure.json | oui | indexée | aucune | non · moy. 21,0 (1 impr.) | 13 | à juger · rôle : conversion |
+| `/services/centralisation-donnees` | c:services/donnees-reporting/centralisation-donnees.json | oui | URL inconnue de Google | « centralisation des données » (150) | non · aucune impression (28 j) | 15 | à juger · rôle : conversion |
+| `/services/charte-graphique-brand-book` | c:services/branding/charte-graphique-brand-book.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:334)) | hors liste | aucune | non · aucune impression (28 j) | 12 | à juger · écartable (non servie) · rôle : - |
+| `/services/cold-email-b2b` | c:services/prospection-automatisee/cold-email-b2b.json | oui | indexée | aucune | non · moy. 7,5 (6 impr.) | 15 | à juger · rôle : conversion |
+| `/services/identite-de-marque` | c:services/branding/identite-de-marque.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:331)) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · écartable (non servie) · rôle : - |
+| `/services/integration-chatgpt-openai` | c:services/integration-claude/integration-chatgpt-openai.json | oui | détectée non indexée | « chatgpt entreprise » (480) | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/services/integration-crm` | c:services/crm-scoring-routing/integration-crm.json | non (non servie : 301 vers /services/crm-scoring-routing (astro.config.mjs:329)) | hors liste | aucune | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) · rôle : - |
+| `/services/integration-hermes-agent` | c:services/agents-ia/agents-ia-open-source/integration-hermes-agent.json | oui | indexée | « hermes agent entreprise » (n.m.) +1 | non · moy. 21,7 (88 impr.) | 15 | à juger · rôle : conversion |
+| `/services/integration-mistral-ai` | c:services/integration-claude/integration-mistral-ai.json | oui | indexée | aucune | non · moy. 6,2 (13 impr.) | 14 | à juger · rôle : conversion |
+| `/services/integration-openclaw` | c:services/agents-ia/agents-ia-open-source/integration-openclaw.json | oui | indexée | « openclaw entreprise » (n.m.) +1 | non · moy. 13,9 (36 impr.) | 15 | à juger · rôle : conversion |
+| `/services/landing-page-google-ads` | c:services/landing-pages-tunnels/landing-page-google-ads.json | oui | indexée | « landing page google ads » (150) | non · moy. 9,3 (3 impr.) | 14 | à juger · rôle : conversion |
+| `/services/lovable` | c:services/site-web-ia/lovable.json | oui | indexée | aucune | non · moy. 1,0 (1 impr.) | 13 | à juger · rôle : conversion |
+| `/services/mvp-saas` | c:services/applications-internes/mvp-saas.json | oui | indexée | « développement saas sur mesure » (600) | non · moy. 13,1 (22 impr.) | 13 | à juger · rôle : conversion |
+| `/services/naming-et-positionnement` | c:services/branding/naming-et-positionnement.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:333)) | hors liste | aucune | non · moy. 5,0 (1 impr.) | 13 | à juger · écartable (non servie) · rôle : - |
+| `/services/portail-client` | c:services/applications-internes/portail-client.json | oui | indexée | aucune | non · moy. 5,0 (2 impr.) | 13 | à juger · rôle : conversion |
+| `/services/prospection-linkedin` | c:services/prospection-automatisee/prospection-linkedin.json | oui | indexée | aucune | non · moy. 2,5 (2 impr.) | 15 | à juger · rôle : conversion |
+| `/services/redaction-seo-contenu` | c:services/seo-geo-contenu/redaction-seo-contenu.json | oui | indexée | « agence rédaction seo » (720) +1 | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/services/referencement-ia` | c:services/seo-geo-contenu/referencement-ia.json | oui | indexée | « agence geo » (2900) +4 | non · moy. 44,5 (12 impr.) | 15 | à juger · rôle : conversion |
+| `/services/refonte-de-marque` | c:services/branding/refonte-de-marque.json | non (non servie : 301 vers /services/site-web-ia (astro.config.mjs:332)) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · écartable (non servie) · rôle : - |
+| `/services/relance-devis` | c:services/sequences-de-suivi/relance-devis.json | non (non servie : 301 vers /services/sequences-de-suivi (astro.config.mjs:335)) | hors liste | aucune | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) · rôle : - |
+| `/services/seo-local` | c:services/seo-geo-contenu/seo-local.json | oui | indexée | « agence seo local » (1900) | non · moy. 3,5 (2 impr.) | 14 | à juger · rôle : conversion |
+| `/services/shopify` | c:services/site-web-ia/shopify.json | oui | indexée | aucune | non · moy. 18,6 (24 impr.) | 14 | à juger · rôle : conversion |
+| `/services/social-selling-ia` | c:services/prospection-automatisee/social-selling-ia.json | oui | indexée | aucune | non · aucune impression (28 j) | 15 | à juger · rôle : conversion |
+| `/services/sur-mesure-headless` | c:services/site-web-ia/sur-mesure.json | oui | indexée | « développement web sur mesure » (1600) +4 | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/services/webflow` | c:services/site-web-ia/webflow.json | oui | indexée | « agence webflow » (1900) | non · moy. 48,5 (10 impr.) | 12 | à juger · rôle : conversion |
+| `/services/wordpress` | c:services/site-web-ia/wordpress.json | oui | indexée | « agence wordpress » (5400) | non · aucune impression (28 j) | 15 | à juger · rôle : conversion |
 
 ### 4.4 service autonome (sans sous-service) (15)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/services/agent-vocal-ia` | c:services/agent-vocal-ia.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger |
-| `/services/automatisation-make` | c:services/automatisation-make.json | oui | indexée | « automatisation make » (480) +2 | non · moy. 36,5 (366 impr.) | 11 | à juger |
-| `/services/base-de-connaissance-ia` | c:services/base-de-connaissance-ia.json | oui | indexée | « chatbot interne entreprise » (200) | non · moy. 32,9 (188 impr.) | 16 | à juger |
-| `/services/consultant-ia-claude` | c:services/consultant-ia-claude.json | oui | indexée | « consultant ia » (720) +13 | non · moy. 41,5 (219 impr.) | 18 | à juger |
-| `/services/developpement-sur-mesure` | c:services/developpement-sur-mesure.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 11 | à juger |
-| `/services/erp-crm-sur-mesure` | c:services/erp-crm-sur-mesure.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 11 | à juger |
-| `/services/ia-marketing` | c:services/ia-marketing.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/services/implementation-ia-pme` | c:services/implementation-ia-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/services/licences-claude-team-enterprise` | c:services/licences-claude-team-enterprise.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/services/maintenance-growth` | c:services/maintenance-growth.json | oui | indexée | « maintenance site internet » (1300) | non · moy. 20,8 (5 impr.) | 16 | à juger |
-| `/services/publicite-en-ligne` | c:services/publicite-en-ligne.json | oui | indexée | « agence meta ads » (720) | non · aucune impression (28 j) | 14 | à juger |
-| `/services/systeme-acquisition` | c:services/systeme-acquisition.json | oui | indexée | aucune | non · aucune impression (28 j) | 10 | à juger |
-| `/services/systeme-commercial` | c:services/systeme-commercial.json | oui | indexée | aucune | non · moy. 3,5 (2 impr.) | 13 | à juger |
-| `/services/systemes-operationnels-ia` | c:services/systemes-operationnels-ia.json | oui | indexée | « agence automatisation » (720) +10 | oui (« waimia » p. 1,8, 17 impr. ; requête de marque) · moy. 22,3 | 12 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/services/template-service-ref` | c:services/template-service-ref.json | non (non servie : 301 vers /services (astro.config.mjs:262)) | hors liste | aucune | non · aucune impression (28 j) | 14 | à juger · écartable (non servie) |
+| `/services/agent-vocal-ia` | c:services/agent-vocal-ia.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/services/automatisation-make` | c:services/automatisation-make.json | oui | indexée | « automatisation make » (480) +2 | non · moy. 36,5 (366 impr.) | 11 | à juger · rôle : conversion |
+| `/services/base-de-connaissance-ia` | c:services/base-de-connaissance-ia.json | oui | indexée | « chatbot interne entreprise » (200) | non · moy. 32,9 (188 impr.) | 16 | à juger · rôle : conversion |
+| `/services/consultant-ia-claude` | c:services/consultant-ia-claude.json | oui | indexée | « consultant ia » (720) +13 | non · moy. 41,5 (219 impr.) | 18 | à juger · rôle : conversion |
+| `/services/developpement-sur-mesure` | c:services/developpement-sur-mesure.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 11 | à juger · rôle : conversion |
+| `/services/erp-crm-sur-mesure` | c:services/erp-crm-sur-mesure.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 11 | à juger · rôle : conversion |
+| `/services/ia-marketing` | c:services/ia-marketing.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/services/implementation-ia-pme` | c:services/implementation-ia-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/services/licences-claude-team-enterprise` | c:services/licences-claude-team-enterprise.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/services/maintenance-growth` | c:services/maintenance-growth.json | oui | indexée | « maintenance site internet » (1300) | non · moy. 20,8 (5 impr.) | 16 | à juger · rôle : conversion |
+| `/services/publicite-en-ligne` | c:services/publicite-en-ligne.json | oui | indexée | « agence meta ads » (720) | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/services/systeme-acquisition` | c:services/systeme-acquisition.json | oui | indexée | aucune | non · aucune impression (28 j) | 10 | à juger · rôle : conversion |
+| `/services/systeme-commercial` | c:services/systeme-commercial.json | oui | indexée | aucune | non · moy. 3,5 (2 impr.) | 13 | à juger · rôle : conversion |
+| `/services/systemes-operationnels-ia` | c:services/systemes-operationnels-ia.json | oui | indexée | « agence automatisation » (720) +10 | oui (« waimia » p. 1,8, 17 impr. ; requête de marque) · moy. 22,3 | 12 | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/services/template-service-ref` | c:services/template-service-ref.json | non (non servie : 301 vers /services (astro.config.mjs:262)) | hors liste | aucune | non · aucune impression (28 j) | 14 | à juger · écartable (non servie) · rôle : - |
 
 ### 4.5 secteur (15)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/secteurs/agence` | c:secteurs/agence.json | non (noindex dans la source (seo.noindex = true)) | hors liste | aucune | non · moy. 58,6 (14 impr.) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/batiment` | c:secteurs/batiment.json | oui | indexée | « ia btp » (200) | non · moy. 41,6 (23 impr.) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/comptabilite` | c:secteurs/comptabilite.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/conseil` | c:secteurs/conseil.json | oui | exclue (noindex) | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/e-commerce` | c:secteurs/e-commerce.json | oui | indexée | « ia e-commerce » (260) | non · moy. 62,4 (7 impr.) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/esn` | c:secteurs/esn.json | oui | exclue (noindex) | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/formation` | c:secteurs/formation.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/immobilier` | c:secteurs/immobilier.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/industrie-logistique` | c:secteurs/industrie-logistique.json | oui | détectée non indexée | « ia industrie » (260) | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/juridique` | c:secteurs/juridique.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/liberal-independant` | c:secteurs/liberal-independant.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/rh-recrutement` | c:secteurs/rh-recrutement.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/services-b2b` | c:secteurs/services-b2b.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/startup-logiciel` | c:secteurs/startup-logiciel.json | oui | exclue (noindex) | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
-| `/secteurs/therapeutes` | c:secteurs/therapeutes.json | oui | redirection | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger |
+| `/secteurs/agence` | c:secteurs/agence.json | non (noindex dans la source (seo.noindex = true)) | hors liste | aucune | non · moy. 58,6 (14 impr.) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/batiment` | c:secteurs/batiment.json | oui | indexée | « ia btp » (200) | non · moy. 41,6 (23 impr.) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/comptabilite` | c:secteurs/comptabilite.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/conseil` | c:secteurs/conseil.json | oui | exclue (noindex) | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/e-commerce` | c:secteurs/e-commerce.json | oui | indexée | « ia e-commerce » (260) | non · moy. 62,4 (7 impr.) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/esn` | c:secteurs/esn.json | oui | exclue (noindex) | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/formation` | c:secteurs/formation.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/immobilier` | c:secteurs/immobilier.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/industrie-logistique` | c:secteurs/industrie-logistique.json | oui | détectée non indexée | « ia industrie » (260) | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/juridique` | c:secteurs/juridique.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/liberal-independant` | c:secteurs/liberal-independant.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/rh-recrutement` | c:secteurs/rh-recrutement.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/services-b2b` | c:secteurs/services-b2b.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/startup-logiciel` | c:secteurs/startup-logiciel.json | oui | exclue (noindex) | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/secteurs/therapeutes` | c:secteurs/therapeutes.json | oui | redirection | aucune | non · aucune impression (28 j) | inconnu (modèle sector, slots conditionnels non évalués) | à juger · rôle : conversion |
 
 ### 4.6 implantation (10)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/implantations/bordeaux` | c:implantations/bordeaux.json | oui | indexée | « agence ia bordeaux » (70) +2 | oui (« waimia » p. 2,5, 24 impr. ; requête de marque) · moy. 23,5 | 8 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/implantations/dijon` | c:implantations/dijon.json | oui | indexée | « agence ia dijon » (150) | non · moy. 33,8 (14 impr.) | 8 | à juger |
-| `/implantations/lille` | c:implantations/lille.json | oui | indexée | « agence ia lille » (250) | non · moy. 49,1 (266 impr.) | 8 | à juger |
-| `/implantations/lyon` | c:implantations/lyon.json | oui | indexée | « agence ia lyon » (480) +2 | non · moy. 60,8 (400 impr.) | 8 | à juger |
-| `/implantations/marseille` | c:implantations/marseille.json | oui | indexée | aucune | oui (« automatisation vocale par ia pour les entreprises marseille fr fr » p. 8,7, 19 impr.) · moy. 36,5 | 8 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/implantations/montpellier` | c:implantations/montpellier.json | oui | indexée | « agence ia montpellier » (30) | non · moy. 27,4 (217 impr.) | 9 | à juger |
-| `/implantations/nantes` | c:implantations/nantes.json | oui | indexée | « agence ia nantes » (300) | non · moy. 74,5 (22 impr.) | 8 | à juger |
-| `/implantations/paris` | c:implantations/paris.json | oui | indexée | « agence ia paris » (210) | non · moy. 52,7 (99 impr.) | 8 | à juger |
-| `/implantations/strasbourg` | c:implantations/strasbourg.json | oui | indexée | « agence ia strasbourg » (300) | oui (« agence llm strasbourg » p. 3,3, 68 impr.) · moy. 3,3 | 8 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/implantations/toulouse` | c:implantations/toulouse.json | oui | indexée | « agence spécialisée en automatisation make à toulouse » (90) +1 | non · moy. 43,8 (783 impr.) | 8 | à juger |
+| `/implantations/bordeaux` | c:implantations/bordeaux.json | oui | indexée | « agence ia bordeaux » (70) +2 | oui (« waimia » p. 2,5, 24 impr. ; requête de marque) · moy. 23,5 | 8 | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/implantations/dijon` | c:implantations/dijon.json | oui | indexée | « agence ia dijon » (150) | non · moy. 33,8 (14 impr.) | 8 | à juger · rôle : conversion |
+| `/implantations/lille` | c:implantations/lille.json | oui | indexée | « agence ia lille » (250) | non · moy. 49,1 (266 impr.) | 8 | à juger · rôle : conversion |
+| `/implantations/lyon` | c:implantations/lyon.json | oui | indexée | « agence ia lyon » (480) +2 | non · moy. 60,8 (400 impr.) | 8 | à juger · rôle : conversion |
+| `/implantations/marseille` | c:implantations/marseille.json | oui | indexée | aucune | oui (« automatisation vocale par ia pour les entreprises marseille fr fr » p. 8,7, 19 impr.) · moy. 36,5 | 8 | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/implantations/montpellier` | c:implantations/montpellier.json | oui | indexée | « agence ia montpellier » (30) | non · moy. 27,4 (217 impr.) | 9 | à juger · rôle : conversion |
+| `/implantations/nantes` | c:implantations/nantes.json | oui | indexée | « agence ia nantes » (300) | non · moy. 74,5 (22 impr.) | 8 | à juger · rôle : conversion |
+| `/implantations/paris` | c:implantations/paris.json | oui | indexée | « agence ia paris » (210) | non · moy. 52,7 (99 impr.) | 8 | à juger · rôle : conversion |
+| `/implantations/strasbourg` | c:implantations/strasbourg.json | oui | indexée | « agence ia strasbourg » (300) | oui (« agence llm strasbourg » p. 3,3, 68 impr.) · moy. 3,3 | 8 | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/implantations/toulouse` | c:implantations/toulouse.json | oui | indexée | « agence spécialisée en automatisation make à toulouse » (90) +1 | non · moy. 43,8 (783 impr.) | 8 | à juger · rôle : conversion |
 
 ### 4.7 cas client (13)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/cas-clients/amploi` | c:cases/amploi.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/balzeo` | c:cases/balzeo.json | oui | indexée | aucune | non · moy. 7,8 (4 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/brow-x-professionnel` | c:cases/brow-x-professionnel.json | oui | indexée | aucune | non · moy. 8,0 (3 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/createca` | c:cases/createca.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/desangles-peinture` | c:cases/desangles-peinture.json | oui | indexée | aucune | non · moy. 12,2 (13 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/inbound-value` | c:cases/inbound-value.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/isabelle-diaz-naturopathe` | c:cases/isabelle-diaz-naturopathe.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/izakaya-marrakech` | c:cases/izakaya-marrakech.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/les-carnets-de-montpellier` | c:cases/les-carnets-de-montpellier.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/prototypes-internes` | c:cases/prototypes-internes.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/sprinkable-airess` | c:cases/sprinkable-airess.json | oui | indexée | aucune | oui (« sprinkable » p. 9,6, 28 impr.) · moy. 14,3 | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue |
-| `/cas-clients/virtuoseos` | c:cases/virtuoseos.json | oui | indexée | aucune | non · moy. 6,0 (1 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
-| `/cas-clients/waimia-os` | c:cases/waimia-os.json | oui | indexée | aucune | non · moy. 3,0 (2 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger |
+| `/cas-clients/amploi` | c:cases/amploi.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/balzeo` | c:cases/balzeo.json | oui | indexée | aucune | non · moy. 7,8 (4 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/brow-x-professionnel` | c:cases/brow-x-professionnel.json | oui | indexée | aucune | non · moy. 8,0 (3 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/createca` | c:cases/createca.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/desangles-peinture` | c:cases/desangles-peinture.json | oui | indexée | aucune | non · moy. 12,2 (13 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/inbound-value` | c:cases/inbound-value.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/isabelle-diaz-naturopathe` | c:cases/isabelle-diaz-naturopathe.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/izakaya-marrakech` | c:cases/izakaya-marrakech.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/les-carnets-de-montpellier` | c:cases/les-carnets-de-montpellier.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/prototypes-internes` | c:cases/prototypes-internes.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/sprinkable-airess` | c:cases/sprinkable-airess.json | oui | indexée | aucune | oui (« sprinkable » p. 9,6, 28 impr.) · moy. 14,3 | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/cas-clients/virtuoseos` | c:cases/virtuoseos.json | oui | indexée | aucune | non · moy. 6,0 (1 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/cas-clients/waimia-os` | c:cases/waimia-os.json | oui | indexée | aucune | non · moy. 3,0 (2 impr.) | inconnu (modèle case-study, slots conditionnels non évalués) | à juger · rôle : conversion |
 
 ### 4.8 cas d'usage (8)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/cas-usages/centraliser-donnees` | c:cas-usages/centraliser-donnees.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 8 | à juger |
-| `/cas-usages/finance-comptabilite` | c:cas-usages/finance-comptabilite.json | oui | détectée non indexée | « ia expert comptable » (210) +3 | non · aucune impression (28 j) | 15 | à juger |
-| `/cas-usages/generer-plus-de-leads` | c:cas-usages/generer-plus-de-leads.json | oui | indexée | aucune | non · moy. 49,2 (39 impr.) | 8 | à juger |
-| `/cas-usages/reduire-reporting` | c:cas-usages/reduire-reporting.json | non (non servie : 301 vers /cas-usages/centraliser-donnees (src/data/depublished.ts:61)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) |
-| `/cas-usages/reduire-temps-cms` | c:cas-usages/reduire-temps-cms.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:59)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) |
-| `/cas-usages/rh` | c:cas-usages/rh.json | oui | indexée | « chatbot rh » (320) +5 | non · moy. 69,5 (48 impr.) | 17 | à juger |
-| `/cas-usages/standardiser-processus` | c:cas-usages/standardiser-processus.json | oui | indexée | aucune | oui (« standardiser les opérations » p. 9,1, 14 impr.) · moy. 34,8 | 8 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/cas-usages/support-sav` | c:cas-usages/support-sav.json | oui | indexée | « automatisation service client » (260) +2 | non · moy. 38,1 (40 impr.) | 14 | à juger |
+| `/cas-usages/centraliser-donnees` | c:cas-usages/centraliser-donnees.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 8 | à juger · rôle : conversion |
+| `/cas-usages/finance-comptabilite` | c:cas-usages/finance-comptabilite.json | oui | détectée non indexée | « ia expert comptable » (210) +3 | non · aucune impression (28 j) | 15 | à juger · rôle : conversion |
+| `/cas-usages/generer-plus-de-leads` | c:cas-usages/generer-plus-de-leads.json | oui | indexée | aucune | non · moy. 49,2 (39 impr.) | 8 | à juger · rôle : conversion |
+| `/cas-usages/reduire-reporting` | c:cas-usages/reduire-reporting.json | non (non servie : 301 vers /cas-usages/centraliser-donnees (src/data/depublished.ts:61)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) · rôle : - |
+| `/cas-usages/reduire-temps-cms` | c:cas-usages/reduire-temps-cms.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:59)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) · rôle : - |
+| `/cas-usages/rh` | c:cas-usages/rh.json | oui | indexée | « chatbot rh » (320) +5 | non · moy. 69,5 (48 impr.) | 17 | à juger · rôle : conversion |
+| `/cas-usages/standardiser-processus` | c:cas-usages/standardiser-processus.json | oui | indexée | aucune | oui (« standardiser les opérations » p. 9,1, 14 impr.) · moy. 34,8 | 8 | à juger · top 10 : règle des 3 semaines maintenue · requête principale à ajouter au title et au H1 au lot P2, sans retirer les requêtes du top 10 (29- §10 ; 32- 2.6) · rôle : conversion |
+| `/cas-usages/support-sav` | c:cas-usages/support-sav.json | oui | indexée | « automatisation service client » (260) +2 | non · moy. 38,1 (40 impr.) | 14 | à juger · rôle : conversion |
 
 ### 4.9 démonstration (3)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/demonstrations/avant-apres` | c:demonstrations/avant-apres.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:57)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger · écartable (non servie) |
-| `/demonstrations/integration-claude` | c:demonstrations/integration-claude.json | non (non servie : 301 vers /services/integration-claude (astro.config.mjs:341)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger · écartable (non servie) |
-| `/demonstrations/site-web-intelligent` | c:demonstrations/site-web-intelligent.json | non (noindex dans la source (seo.noindex = true)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger |
+| `/demonstrations/avant-apres` | c:demonstrations/avant-apres.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:57)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger · écartable (non servie) · rôle : - |
+| `/demonstrations/integration-claude` | c:demonstrations/integration-claude.json | non (non servie : 301 vers /services/integration-claude (astro.config.mjs:341)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger · écartable (non servie) · rôle : - |
+| `/demonstrations/site-web-intelligent` | c:demonstrations/site-web-intelligent.json | non (noindex dans la source (seo.noindex = true)) | hors liste | aucune | non · aucune impression (28 j) | 8 | à juger · rôle : conversion |
 
-### 4.10 guide (66)
+### 4.10 guide (68)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/ressources/guides/accompagnement-ia-pme` | c:guides/accompagnement-ia-pme.json | oui | indexée | « accompagnement ia » (170) | non · moy. 32,4 (15 impr.) | 15 | à juger |
-| `/ressources/guides/agent-ia-definition` | c:guides/agent-ia-definition.json | oui | indexée | « agent ia » (6600) +2 | non · aucune impression (28 j) | 18 | à juger |
-| `/ressources/guides/agent-sav-architecture` | c:guides/agent-sav-architecture.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 23 | à juger |
-| `/ressources/guides/ai-act-pme-calendrier` | c:guides/ai-act-pme-calendrier.json | non (non servie : 301 vers /blog/ai-act-pme-utilisatrice-ia (src/data/depublished.ts:101)) | hors liste | « ai act » (3600) +1 | non · moy. 8,0 (1 impr.) | 16 | à juger · écartable (non servie) |
-| `/ressources/guides/aides-financement-projet-ia` | c:guides/aides-financement-projet-ia.json | oui | indexée | aucune | non · moy. 21,7 (3 impr.) | 16 | à juger |
-| `/ressources/guides/audit-geo-pme` | c:guides/audit-geo-pme.json | oui | indexée | « audit geo » (320) | non · aucune impression (28 j) | 20 | à juger |
-| `/ressources/guides/automatisation-comptable` | c:guides/automatisation-comptable.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 11 | à juger |
-| `/ressources/guides/automatisation-factures-fournisseurs-pme` | c:guides/automatisation-factures-fournisseurs-pme.json | oui | indexée | « automatisation factures fournisseurs » (n.m.) | oui (« quelle solution utiliser pour automatiser le traitement des factures fournisseurs dans une eti de 500 personnes ? » p. 6,7, 16 impr.) · moy. 30,3 | 24 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/ressources/guides/cahier-des-charges-site-internet` | c:guides/cahier-des-charges-site-internet.json | oui | détectée non indexée | « cahier des charges site internet » (1000) +2 | non · aucune impression (28 j) | 21 | à juger |
-| `/ressources/guides/chatbot-transparence-article-50` | c:guides/chatbot-transparence-article-50.json | oui | indexée | aucune | non · aucune impression (28 j) | 15 | à juger |
-| `/ressources/guides/chatgpt` | c:guides/chatgpt.json | oui | indexée | aucune | non · moy. 37,8 (8 impr.) | 18 | à juger |
-| `/ressources/guides/chatgpt-business` | c:guides/chatgpt-business.json | oui | détectée non indexée | « chatgpt business » (n.m.) | non · aucune impression (28 j) | 16 | à juger |
-| `/ressources/guides/chatgpt-dots` | c:guides/chatgpt-dots.json | oui | indexée | « chatgpt dots » (n.m.) +2 | non · moy. 10,1 (31 impr.) | 22 | à juger |
-| `/ressources/guides/choisir-agence-ia-pme` | c:guides/choisir-agence-ia-pme.json | oui | indexée | « choisir agence ia pme » (n.m.) +2 | non · aucune impression (28 j) | 23 | à juger |
-| `/ressources/guides/claude-api` | c:guides/claude-api.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 16 | à juger |
-| `/ressources/guides/claude-code-entreprise` | c:guides/claude-code-entreprise.json | oui | indexée | « claude code entreprise » (n.m.) +5 | non · moy. 8,9 (16 impr.) | 18 | à juger |
-| `/ressources/guides/claude-code-mods` | c:guides/claude-code-mods.json | oui | URL inconnue de Google | « mods claude code » (n.m.) +1 | non · aucune impression (28 j) | 14 | à juger |
-| `/ressources/guides/claude-cowork` | c:guides/claude-cowork.json | oui | indexée | « claude cowork » (18100) +3 | non · moy. 22,2 (90 impr.) | 20 | à juger |
-| `/ressources/guides/claude-design` | c:guides/claude-design.json | oui | indexée | « claude design » (n.m.) +4 | non · moy. 8,4 (5 impr.) | 18 | à juger |
-| `/ressources/guides/claude-desktop` | c:guides/claude-desktop.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/ressources/guides/claude-duet` | c:guides/claude-duet.json | oui | détectée non indexée | « claude duet » (n.m.) +1 | non · aucune impression (28 j) | 22 | à juger |
-| `/ressources/guides/claude-en-panne` | c:guides/claude-en-panne.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 12 | à juger |
-| `/ressources/guides/claude-finance-pme` | c:guides/claude-finance-pme.json | non (non servie : 301 vers /cas-usages/finance-comptabilite (src/data/depublished.ts:96)) | hors liste | « claude finance » (210) | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) |
-| `/ressources/guides/claude-fonctionnalites-pme` | c:guides/claude-fonctionnalites-pme.json | oui | indexée | « claude prix » (1300) +10 | non · moy. 44,0 (19 impr.) | 24 | à juger |
-| `/ressources/guides/claude-for-small-business` | c:guides/claude-for-small-business.json | oui | indexée | « claude for small business » (170) +1 | non · moy. 4,3 (4 impr.) | 19 | à juger |
-| `/ressources/guides/claude-gratuit` | c:guides/claude-gratuit.json | oui | détectée non indexée | « claude gratuit » (2900) +1 | non · aucune impression (28 j) | 14 | à juger |
-| `/ressources/guides/claude-ia` | c:guides/claude-ia.json | oui | indexée | « claude ia » (344000) | non · moy. 11,5 (15 impr.) | 23 | à juger |
-| `/ressources/guides/claude-in-chrome-entreprise` | c:guides/claude-in-chrome-entreprise.json | oui | indexée | « claude extension » (1000) +1 | non · moy. 5,9 (14 impr.) | 17 | à juger |
-| `/ressources/guides/claude-managed-agents` | c:guides/claude-managed-agents.json | oui | indexée | « claude agent » (1100) +1 | non · moy. 18,8 (26 impr.) | 17 | à juger |
-| `/ressources/guides/claude-plugins-entreprise` | c:guides/claude-plugins-entreprise.json | oui | indexée | « claude plugins » (n.m.) +4 | non · moy. 4,3 (20 impr.) | 18 | à juger |
-| `/ressources/guides/claude-pme` | c:guides/claude-pme.json | oui | indexée | « déployer claude pme » (n.m.) +3 | oui (« diagnostic claude pme » p. 9,0, 18 impr.) · moy. 31,8 | 31 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/ressources/guides/claude-rgpd-pme` | c:guides/claude-rgpd-pme.json | oui | indexée | « claude rgpd » (n.m.) | non · moy. 6,8 (5 impr.) | 19 | à juger |
-| `/ressources/guides/claude-skills` | c:guides/claude-skills.json | oui | indexée | « claude skills » (3600) +6 | non · moy. 8,0 (58 impr.) | 23 | à juger |
-| `/ressources/guides/claude-tpe` | c:guides/claude-tpe.json | non (non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:100)) | hors liste | aucune | non · moy. 66,0 (1 impr.) | 16 | à juger · écartable (non servie) |
-| `/ressources/guides/combien-coute-un-agent-ia-pme` | c:guides/combien-coute-un-agent-ia-pme.json | non (non servie : 301 vers /ressources/guides/cout-projet-ia-pme (src/data/depublished.ts:99)) | hors liste | « combien coûte un agent ia » (n.m.) | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) |
-| `/ressources/guides/cout-integration-claude-pme` | c:guides/cout-integration-claude-pme.json | oui | indexée | « prix intégration claude » (n.m.) +1 | non · moy. 15,9 (8 impr.) | 18 | à juger |
-| `/ressources/guides/cout-projet-ia-pme` | c:guides/cout-projet-ia-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 17 | à juger |
-| `/ressources/guides/deepseek` | c:guides/deepseek.json | non (non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:94)) | hors liste | aucune | non · moy. 4,0 (1 impr.) | 15 | à juger · écartable (non servie) |
-| `/ressources/guides/devis-automatise` | c:guides/devis-automatise.json | oui | indexée | « devis automatisé » (320) | non · moy. 26,7 (172 impr.) | 15 | à juger |
-| `/ressources/guides/exports-erp-assistant-ia` | c:guides/exports-erp-assistant-ia.json | oui | URL inconnue de Google | « export erp ia » (n.m.) | non · aucune impression (28 j) | 11 | à juger |
-| `/ressources/guides/financement-formation-ia-opco` | c:guides/financement-formation-ia-opco.json | oui | indexée | « financement formation ia opco » (n.m.) | non · aucune impression (28 j) | 15 | à juger |
-| `/ressources/guides/gemini` | c:guides/gemini.json | oui | indexée | « gemini entreprise » (500) | non · moy. 22,5 (27 impr.) | 17 | à juger |
-| `/ressources/guides/grok` | c:guides/grok.json | non (non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:93)) | hors liste | aucune | non · moy. 6,7 (3 impr.) | 19 | à juger · écartable (non servie) |
-| `/ressources/guides/hermes-agent` | c:guides/hermes-agent.json | oui | indexée | « hermes agent » (n.m.) +1 | non · moy. 8,0 (1 impr.) | 23 | à juger |
-| `/ressources/guides/installer-claude-code` | c:guides/installer-claude-code.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger |
-| `/ressources/guides/installer-n8n` | c:guides/installer-n8n.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 18 | à juger |
-| `/ressources/guides/llm-rag-dirigeant` | c:guides/llm-rag-dirigeant.json | oui | URL inconnue de Google | « llm » (27100) | non · aucune impression (28 j) | 16 | à juger |
-| `/ressources/guides/mcp-claude` | c:guides/mcp-claude.json | oui | indexée | « mcp claude » (600) +1 | non · aucune impression (28 j) | 15 | à juger |
-| `/ressources/guides/mesurer-visibilite-ia-chatgpt` | c:guides/mesurer-visibilite-ia-chatgpt.json | oui | indexée | « surveiller visibilité ia chatgpt » (480) | non · moy. 36,0 (9 impr.) | 15 | à juger |
-| `/ressources/guides/mistral-ai` | c:guides/mistral-ai.json | oui | indexée | aucune | non · moy. 31,0 (83 impr.) | 17 | à juger |
-| `/ressources/guides/mode-agent-chatgpt-agents-claude` | c:guides/mode-agent-chatgpt-agents-claude.json | oui | URL inconnue de Google | « mode agent chatgpt » (300) +2 | non · aucune impression (28 j) | 17 | à juger |
-| `/ressources/guides/n8n-auto-heberge-rgpd` | c:guides/n8n-auto-heberge-rgpd.json | oui | indexée | « n8n self hosted » (250) | non · moy. 4,0 (1 impr.) | 14 | à juger |
-| `/ressources/guides/n8n-prix` | c:guides/n8n-prix.json | oui | indexée | « n8n prix » (170) +1 | non · moy. 5,0 (2 impr.) | 19 | à juger |
-| `/ressources/guides/nod-n8n` | c:guides/nod-n8n.json | oui | détectée non indexée | « nod n8n » (n.m.) | non · aucune impression (28 j) | 15 | à juger |
-| `/ressources/guides/openclaw` | c:guides/openclaw.json | oui | indexée | « openclaw » (n.m.) +1 | non · aucune impression (28 j) | 21 | à juger |
-| `/ressources/guides/prompt-engineering-pme` | c:guides/prompt-engineering-pme.json | oui | détectée non indexée | « prompt optimizer » (320) | non · aucune impression (28 j) | 14 | à juger |
-| `/ressources/guides/publicite-chatgpt` | c:guides/publicite-chatgpt.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 12 | à juger |
-| `/ressources/guides/quel-modele-claude-choisir` | c:guides/quel-modele-claude-choisir.json | oui | URL inconnue de Google | « claude opus » (1800) | non · aucune impression (28 j) | 19 | à juger |
-| `/ressources/guides/refonte-logiciel-metier` | c:guides/refonte-logiciel-metier.json | oui | détectée non indexée | « refonte logiciel » (480) | non · aucune impression (28 j) | 15 | à juger |
-| `/ressources/guides/refonte-site-internet` | c:guides/refonte-site-internet.json | oui | indexée | « refonte site internet » (3600) +5 | non · moy. 5,0 (1 impr.) | 21 | à juger |
-| `/ressources/guides/rgpd-agents-ia-checklist` | c:guides/rgpd-agents-ia-checklist.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 15 | à juger |
-| `/ressources/guides/roi-automatisation` | c:guides/roi-automatisation.json | oui | indexée | aucune | non · moy. 3,0 (1 impr.) | 14 | à juger |
-| `/ressources/guides/rpa-ou-agent-ia` | c:guides/rpa-ou-agent-ia.json | oui | indexée | aucune | non · aucune impression (28 j) | 14 | à juger |
-| `/ressources/guides/second-cerveau-entreprise` | c:guides/second-cerveau-entreprise.json | oui | indexée | aucune | non · moy. 5,6 (17 impr.) | 16 | à juger |
-| `/ressources/guides/taches-a-automatiser-pme` | c:guides/taches-a-automatiser-pme.json | oui | indexée | « automatisation des tâches » (250) | non · aucune impression (28 j) | 15 | à juger |
-| `/ressources/guides/tutoriel-make-tri-emails-claude` | c:guides/tutoriel-make-tri-emails-claude.json | oui | indexée | aucune | non · moy. 3,0 (2 impr.) | 18 | à juger |
+| `/ressources/guides/accompagnement-ia-pme` | c:guides/accompagnement-ia-pme.json | oui | indexée | « accompagnement ia » (170) | non · moy. 32,4 (15 impr.) | 15 | à juger · rôle : conversion |
+| `/ressources/guides/agent-ia-definition` | c:guides/agent-ia-definition.json | oui | indexée | « agent ia » (6600) +2 | non · aucune impression (28 j) | 18 | à juger · rôle : notoriété |
+| `/ressources/guides/agent-sav-architecture` | c:guides/agent-sav-architecture.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 23 | à juger · rôle : notoriété |
+| `/ressources/guides/ai-act-pme-calendrier` | c:guides/ai-act-pme-calendrier.json | non (non servie : 301 vers /blog/ai-act-pme-utilisatrice-ia (src/data/depublished.ts:101)) | hors liste | « ai act » (3600) +1 | non · moy. 8,0 (1 impr.) | 16 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/guides/aides-financement-projet-ia` | c:guides/aides-financement-projet-ia.json | oui | indexée | aucune | non · moy. 21,7 (3 impr.) | 16 | à juger · rôle : notoriété |
+| `/ressources/guides/audit-geo-pme` | c:guides/audit-geo-pme.json | oui | indexée | « audit geo » (320) | non · aucune impression (28 j) | 20 | à juger · rôle : notoriété |
+| `/ressources/guides/automatisation-comptable` | c:guides/automatisation-comptable.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 11 | à juger · rôle : - |
+| `/ressources/guides/automatisation-factures-fournisseurs-pme` | c:guides/automatisation-factures-fournisseurs-pme.json | oui | indexée | « automatisation factures fournisseurs » (n.m.) | oui (« quelle solution utiliser pour automatiser le traitement des factures fournisseurs dans une eti de 500 personnes ? » p. 6,7, 16 impr.) · moy. 30,3 | 24 | à juger · top 10 : règle des 3 semaines maintenue · rôle : notoriété |
+| `/ressources/guides/cahier-des-charges-site-internet` | c:guides/cahier-des-charges-site-internet.json | oui | détectée non indexée | « cahier des charges site internet » (1000) +2 | non · aucune impression (28 j) | 21 | à juger · rôle : notoriété |
+| `/ressources/guides/chatbot-transparence-article-50` | c:guides/chatbot-transparence-article-50.json | oui | indexée | aucune | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/chatgpt` | c:guides/chatgpt.json | oui | indexée | aucune | non · moy. 37,8 (8 impr.) | 18 | à juger · rôle : notoriété |
+| `/ressources/guides/chatgpt-business` | c:guides/chatgpt-business.json | oui | détectée non indexée | « chatgpt business » (n.m.) | non · aucune impression (28 j) | 16 | à juger · rôle : notoriété |
+| `/ressources/guides/chatgpt-dots` | c:guides/chatgpt-dots.json | oui | indexée | « chatgpt dots » (n.m.) +2 | non · moy. 10,1 (31 impr.) | 22 | à juger · rôle : notoriété |
+| `/ressources/guides/choisir-agence-ia-pme` | c:guides/choisir-agence-ia-pme.json | oui | indexée | « choisir agence ia pme » (n.m.) +2 | non · aucune impression (28 j) | 23 | à juger · rôle : conversion |
+| `/ressources/guides/claude-api` | c:guides/claude-api.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 16 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-code-entreprise` | c:guides/claude-code-entreprise.json | oui | indexée | « claude code entreprise » (n.m.) +5 | non · moy. 8,9 (16 impr.) | 18 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-code-mods` | c:guides/claude-code-mods.json | oui | URL inconnue de Google | « mods claude code » (n.m.) +1 | non · aucune impression (28 j) | 14 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-cowork` | c:guides/claude-cowork.json | oui | indexée | « claude cowork » (18100) +3 | non · moy. 22,2 (90 impr.) | 20 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-design` | c:guides/claude-design.json | oui | indexée | « claude design » (n.m.) +4 | non · moy. 8,4 (5 impr.) | 18 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-desktop` | c:guides/claude-desktop.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-duet` | c:guides/claude-duet.json | oui | détectée non indexée | « claude duet » (n.m.) +1 | non · aucune impression (28 j) | 22 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-en-panne` | c:guides/claude-en-panne.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 12 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-finance-pme` | c:guides/claude-finance-pme.json | non (non servie : 301 vers /cas-usages/finance-comptabilite (src/data/depublished.ts:96)) | hors liste | « claude finance » (210) | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/guides/claude-fonctionnalites-pme` | c:guides/claude-fonctionnalites-pme.json | oui | indexée | « claude prix » (1300) +10 | non · moy. 44,0 (19 impr.) | 24 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-for-small-business` | c:guides/claude-for-small-business.json | oui | indexée | « claude for small business » (170) +1 | non · moy. 4,3 (4 impr.) | 19 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-gratuit` | c:guides/claude-gratuit.json | oui | détectée non indexée | « claude gratuit » (2900) +1 | non · aucune impression (28 j) | 14 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-ia` | c:guides/claude-ia.json | oui | indexée | « claude ia » (344000) | non · moy. 11,5 (15 impr.) | 23 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-in-chrome-entreprise` | c:guides/claude-in-chrome-entreprise.json | oui | indexée | « claude extension » (1000) +1 | non · moy. 5,9 (14 impr.) | 17 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-managed-agents` | c:guides/claude-managed-agents.json | oui | indexée | « claude agent » (1100) +1 | non · moy. 18,8 (26 impr.) | 17 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-plugins-entreprise` | c:guides/claude-plugins-entreprise.json | oui | indexée | « claude plugins » (n.m.) +4 | non · moy. 4,3 (20 impr.) | 18 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-pme` | c:guides/claude-pme.json | oui | indexée | « déployer claude pme » (n.m.) +3 | oui (« diagnostic claude pme » p. 9,0, 18 impr.) · moy. 31,8 | 31 | à juger · top 10 : règle des 3 semaines maintenue · rôle : notoriété |
+| `/ressources/guides/claude-rgpd-pme` | c:guides/claude-rgpd-pme.json | oui | indexée | « claude rgpd » (n.m.) | non · moy. 6,8 (5 impr.) | 19 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-skills` | c:guides/claude-skills.json | oui | indexée | « claude skills » (3600) +6 | non · moy. 8,0 (58 impr.) | 23 | à juger · rôle : notoriété |
+| `/ressources/guides/claude-tpe` | c:guides/claude-tpe.json | non (non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:100)) | hors liste | aucune | non · moy. 66,0 (1 impr.) | 16 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/guides/combien-coute-un-agent-ia-pme` | c:guides/combien-coute-un-agent-ia-pme.json | non (non servie : 301 vers /ressources/guides/cout-projet-ia-pme (src/data/depublished.ts:99)) | hors liste | « combien coûte un agent ia » (n.m.) | non · aucune impression (28 j) | 16 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/guides/cout-integration-claude-pme` | c:guides/cout-integration-claude-pme.json | oui | indexée | « prix intégration claude » (n.m.) +1 | non · moy. 15,9 (8 impr.) | 18 | à juger · rôle : notoriété |
+| `/ressources/guides/cout-projet-ia-pme` | c:guides/cout-projet-ia-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 17 | à juger · rôle : conversion |
+| `/ressources/guides/deepseek` | c:guides/deepseek.json | non (non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:94)) | hors liste | aucune | non · moy. 4,0 (1 impr.) | 15 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/guides/devis-automatise` | c:guides/devis-automatise.json | oui | indexée | « devis automatisé » (320) | non · moy. 26,7 (172 impr.) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/exports-erp-assistant-ia` | c:guides/exports-erp-assistant-ia.json | oui | URL inconnue de Google | « export erp ia » (n.m.) | non · aucune impression (28 j) | 11 | à juger · rôle : notoriété |
+| `/ressources/guides/financement-formation-ia-opco` | c:guides/financement-formation-ia-opco.json | oui | indexée | « financement formation ia opco » (n.m.) | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/gemini` | c:guides/gemini.json | oui | indexée | « gemini entreprise » (500) | non · moy. 22,5 (27 impr.) | 17 | à juger · rôle : notoriété |
+| `/ressources/guides/grok` | c:guides/grok.json | non (non servie : 301 vers /ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme (src/data/depublished.ts:93)) | hors liste | aucune | non · moy. 6,7 (3 impr.) | 19 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/guides/hermes-agent` | c:guides/hermes-agent.json | oui | indexée | « hermes agent » (n.m.) +1 | non · moy. 8,0 (1 impr.) | 23 | à juger · rôle : notoriété |
+| `/ressources/guides/ia-image-entreprise` | c:guides/ia-image-entreprise.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6) | hors liste | aucune | non · aucune impression (28 j) | 16 | à juger · rôle : notoriété |
+| `/ressources/guides/ia-video-entreprise` | c:guides/ia-video-entreprise.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6) | hors liste | aucune | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/installer-claude-code` | c:guides/installer-claude-code.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger · rôle : notoriété |
+| `/ressources/guides/installer-n8n` | c:guides/installer-n8n.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 18 | à juger · rôle : notoriété |
+| `/ressources/guides/llm-rag-dirigeant` | c:guides/llm-rag-dirigeant.json | oui | URL inconnue de Google | « llm » (27100) | non · aucune impression (28 j) | 16 | à juger · rôle : notoriété |
+| `/ressources/guides/mcp-claude` | c:guides/mcp-claude.json | oui | indexée | « mcp claude » (600) +1 | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/mesurer-visibilite-ia-chatgpt` | c:guides/mesurer-visibilite-ia-chatgpt.json | oui | indexée | « surveiller visibilité ia chatgpt » (480) | non · moy. 36,0 (9 impr.) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/mistral-ai` | c:guides/mistral-ai.json | oui | indexée | aucune | non · moy. 31,0 (83 impr.) | 17 | à juger · rôle : notoriété |
+| `/ressources/guides/mode-agent-chatgpt-agents-claude` | c:guides/mode-agent-chatgpt-agents-claude.json | oui | URL inconnue de Google | « mode agent chatgpt » (300) +2 | non · aucune impression (28 j) | 17 | à juger · rôle : notoriété |
+| `/ressources/guides/n8n-auto-heberge-rgpd` | c:guides/n8n-auto-heberge-rgpd.json | oui | indexée | « n8n self hosted » (250) | non · moy. 4,0 (1 impr.) | 14 | à juger · rôle : notoriété |
+| `/ressources/guides/n8n-prix` | c:guides/n8n-prix.json | oui | indexée | « n8n prix » (170) +1 | non · moy. 5,0 (2 impr.) | 19 | à juger · rôle : notoriété |
+| `/ressources/guides/nod-n8n` | c:guides/nod-n8n.json | oui | détectée non indexée | « nod n8n » (n.m.) | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/openclaw` | c:guides/openclaw.json | oui | indexée | « openclaw » (n.m.) +1 | non · aucune impression (28 j) | 21 | à juger · rôle : notoriété |
+| `/ressources/guides/prompt-engineering-pme` | c:guides/prompt-engineering-pme.json | oui | détectée non indexée | « prompt optimizer » (320) | non · aucune impression (28 j) | 14 | à juger · rôle : notoriété |
+| `/ressources/guides/publicite-chatgpt` | c:guides/publicite-chatgpt.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 12 | à juger · rôle : notoriété |
+| `/ressources/guides/quel-modele-claude-choisir` | c:guides/quel-modele-claude-choisir.json | oui | URL inconnue de Google | « claude opus » (1800) | non · aucune impression (28 j) | 19 | à juger · rôle : notoriété |
+| `/ressources/guides/refonte-logiciel-metier` | c:guides/refonte-logiciel-metier.json | oui | détectée non indexée | « refonte logiciel » (480) | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/refonte-site-internet` | c:guides/refonte-site-internet.json | oui | indexée | « refonte site internet » (3600) +5 | non · moy. 5,0 (1 impr.) | 21 | à juger · rôle : notoriété |
+| `/ressources/guides/rgpd-agents-ia-checklist` | c:guides/rgpd-agents-ia-checklist.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/roi-automatisation` | c:guides/roi-automatisation.json | oui | indexée | aucune | non · moy. 3,0 (1 impr.) | 14 | à juger · rôle : notoriété |
+| `/ressources/guides/rpa-ou-agent-ia` | c:guides/rpa-ou-agent-ia.json | oui | indexée | aucune | non · aucune impression (28 j) | 14 | à juger · rôle : notoriété |
+| `/ressources/guides/second-cerveau-entreprise` | c:guides/second-cerveau-entreprise.json | oui | indexée | aucune | non · moy. 5,6 (17 impr.) | 16 | à juger · rôle : notoriété |
+| `/ressources/guides/taches-a-automatiser-pme` | c:guides/taches-a-automatiser-pme.json | oui | indexée | « automatisation des tâches » (250) | non · aucune impression (28 j) | 15 | à juger · rôle : notoriété |
+| `/ressources/guides/tutoriel-make-tri-emails-claude` | c:guides/tutoriel-make-tri-emails-claude.json | oui | indexée | aucune | non · moy. 3,0 (2 impr.) | 18 | à juger · rôle : notoriété |
 
 ### 4.11 comparatif (17)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | c:comparatifs/chatgpt-claude-gemini-perplexity-pme.json | oui | indexée | « quelle ia choisir en 2026 » (110) | oui (« profound couvre-t-il suffisamment de plateformes d'ia comme chatgpt, perplexity, gemini et claude ? » p. 7,6, 13 impr.) · moy. 7,6 | 16 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | c:comparatifs/claude-code-vs-codex-vs-vibe.json | oui | détectée non indexée | « claude code vs codex » (n.m.) | non · aucune impression (28 j) | 11 | à juger |
-| `/ressources/comparatifs/claude-code-vs-cursor` | c:comparatifs/claude-code-vs-cursor.json | oui | indexée | « claude code vs cursor » (590) | non · aucune impression (28 j) | 8 | à juger |
-| `/ressources/comparatifs/claude-duet-vs-chatgpt-dots` | c:comparatifs/claude-duet-vs-chatgpt-dots.json | oui | indexée | « claude duet vs chatgpt dots » (n.m.) | oui (« claude duet vs dots » p. 8,1, 19 impr.) · moy. 7,2 | 21 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/ressources/comparatifs/claude-platform-vs-openai-platform` | c:comparatifs/claude-platform-vs-openai-platform.json | oui | indexée | « claude platform » (600) | non · moy. 4,8 (12 impr.) | 14 | à juger |
-| `/ressources/comparatifs/claude-vs-chatgpt-pme` | c:comparatifs/claude-vs-chatgpt-pme.json | oui | indexée | « claude vs chatgpt » (1600) +2 | non · moy. 15,0 (285 impr.) | 19 | à juger |
-| `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche` | c:comparatifs/crm-sur-mesure-vs-crm-du-marche.json | oui | indexée | « crm sur mesure » (1000) | non · aucune impression (28 j) | 13 | à juger |
-| `/ressources/comparatifs/formateur-ia-organisme-freelance-agence` | c:comparatifs/formateur-ia-organisme-freelance-agence.json | oui | indexée | aucune | non · aucune impression (28 j) | 12 | à juger |
-| `/ressources/comparatifs/geo-vs-seo` | c:comparatifs/geo-vs-seo.json | oui | détectée non indexée | « geo vs seo » (800) +1 | non · aucune impression (28 j) | 9 | à juger |
-| `/ressources/comparatifs/hermes-agent-vs-openclaw` | c:comparatifs/hermes-agent-vs-openclaw.json | oui | indexée | « hermes agent vs openclaw » (n.m.) | non · moy. 10,3 (4 impr.) | 19 | à juger |
-| `/ressources/comparatifs/logiciel-gestion-chantier-btp` | c:comparatifs/logiciel-gestion-chantier-btp.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 12 | à juger |
-| `/ressources/comparatifs/lovable-vs-developpement-sur-mesure` | c:comparatifs/lovable-vs-developpement-sur-mesure.json | oui | indexée | « price lovable » (390) | non · moy. 7,0 (4 impr.) | 12 | à juger |
-| `/ressources/comparatifs/meilleurs-crm-pme` | c:comparatifs/meilleurs-crm-pme.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 12 | à juger |
-| `/ressources/comparatifs/mistral-vs-claude-pme` | c:comparatifs/mistral-vs-claude-pme.json | oui | indexée | « mistral vs claude » (350) | non · moy. 7,8 (61 impr.) | 16 | à juger |
-| `/ressources/comparatifs/n8n-vs-make` | c:comparatifs/n8n-vs-make.json | oui | URL inconnue de Google | « n8n vs make » (590) | non · aucune impression (28 j) | 10 | à juger |
-| `/ressources/comparatifs/n8n-vs-make-vs-zapier` | c:comparatifs/n8n-vs-make-vs-zapier.json | oui | détectée non indexée | « n8n vs make vs zapier » (n.m.) | non · aucune impression (28 j) | 12 | à juger |
-| `/ressources/comparatifs/site-web-intelligent-vs-wordpress` | c:comparatifs/site-web-intelligent-vs-wordpress.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:58)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) |
+| `/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme` | c:comparatifs/chatgpt-claude-gemini-perplexity-pme.json | oui | indexée | « quelle ia choisir en 2026 » (110) | oui (« profound couvre-t-il suffisamment de plateformes d'ia comme chatgpt, perplexity, gemini et claude ? » p. 7,6, 13 impr.) · moy. 7,6 | 16 | à juger · top 10 : règle des 3 semaines maintenue · requête principale à ajouter au title et H1 raccourci au lot L4, sans retirer les requêtes du top 10 (29- §10 ; 32- 2.6) · rôle : notoriété |
+| `/ressources/comparatifs/claude-code-vs-codex-vs-vibe` | c:comparatifs/claude-code-vs-codex-vs-vibe.json | oui | détectée non indexée | « claude code vs codex » (n.m.) | non · aucune impression (28 j) | 11 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/claude-code-vs-cursor` | c:comparatifs/claude-code-vs-cursor.json | oui | indexée | « claude code vs cursor » (590) | non · aucune impression (28 j) | 8 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/claude-duet-vs-chatgpt-dots` | c:comparatifs/claude-duet-vs-chatgpt-dots.json | oui | indexée | « claude duet vs chatgpt dots » (n.m.) | oui (« claude duet vs dots » p. 8,1, 19 impr.) · moy. 7,2 | 21 | à juger · top 10 : règle des 3 semaines maintenue · rôle : notoriété |
+| `/ressources/comparatifs/claude-platform-vs-openai-platform` | c:comparatifs/claude-platform-vs-openai-platform.json | oui | indexée | « claude platform » (600) | non · moy. 4,8 (12 impr.) | 14 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/claude-vs-chatgpt-pme` | c:comparatifs/claude-vs-chatgpt-pme.json | oui | indexée | « claude vs chatgpt » (1600) +2 | non · moy. 15,0 (285 impr.) | 19 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche` | c:comparatifs/crm-sur-mesure-vs-crm-du-marche.json | oui | indexée | « crm sur mesure » (1000) | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/ressources/comparatifs/formateur-ia-organisme-freelance-agence` | c:comparatifs/formateur-ia-organisme-freelance-agence.json | oui | indexée | aucune | non · aucune impression (28 j) | 12 | à juger · rôle : conversion |
+| `/ressources/comparatifs/geo-vs-seo` | c:comparatifs/geo-vs-seo.json | oui | détectée non indexée | « geo vs seo » (800) +1 | non · aucune impression (28 j) | 9 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/hermes-agent-vs-openclaw` | c:comparatifs/hermes-agent-vs-openclaw.json | oui | indexée | « hermes agent vs openclaw » (n.m.) | non · moy. 10,3 (4 impr.) | 19 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/logiciel-gestion-chantier-btp` | c:comparatifs/logiciel-gestion-chantier-btp.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 12 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/lovable-vs-developpement-sur-mesure` | c:comparatifs/lovable-vs-developpement-sur-mesure.json | oui | indexée | « price lovable » (390) | non · moy. 7,0 (4 impr.) | 12 | à juger · rôle : conversion |
+| `/ressources/comparatifs/meilleurs-crm-pme` | c:comparatifs/meilleurs-crm-pme.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | 12 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/mistral-vs-claude-pme` | c:comparatifs/mistral-vs-claude-pme.json | oui | indexée | « mistral vs claude » (350) | non · moy. 7,8 (61 impr.) | 16 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/n8n-vs-make` | c:comparatifs/n8n-vs-make.json | oui | URL inconnue de Google | « n8n vs make » (590) | non · aucune impression (28 j) | 10 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/n8n-vs-make-vs-zapier` | c:comparatifs/n8n-vs-make-vs-zapier.json | oui | détectée non indexée | « n8n vs make vs zapier » (n.m.) | non · aucune impression (28 j) | 12 | à juger · rôle : notoriété |
+| `/ressources/comparatifs/site-web-intelligent-vs-wordpress` | c:comparatifs/site-web-intelligent-vs-wordpress.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:58)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) · rôle : - |
 
 ### 4.12 outil / lead magnet (11)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/ressources/outils/calculateur-roi-ia` | c:outils/calculateur-roi-ia.json | oui | indexée | « roi ia » (30) | non · moy. 19,5 (59 impr.) | inconnu (modèle) | à juger |
-| `/ressources/outils/calendrier-sorties-claude` | c:outils/calendrier-sorties-claude.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger |
-| `/ressources/outils/charte-ia-entreprise` | p:ressources/outils/charte-ia-entreprise.astro + c:outils/charte-ia-entreprise.json | oui | indexée | « charte ia entreprise » (90) +1 | non · moy. 26,9 (116 impr.) | inconnu (modèle) | à juger |
-| `/ressources/outils/checklist-90-jours-claude` | p:ressources/outils/checklist-90-jours-claude.astro + c:outils/checklist-90-jours-claude.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger |
-| `/ressources/outils/grille-audit-site-internet` | p:ressources/outils/grille-audit-site-internet.astro + c:outils/grille-audit-site-internet.json | oui | indexée | aucune | non · moy. 13,0 (79 impr.) | inconnu (modèle) | à juger |
-| `/ressources/outils/grille-taches-a-automatiser` | p:ressources/outils/grille-taches-a-automatiser.astro + c:outils/grille-taches-a-automatiser.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger |
-| `/ressources/outils/guide-achat-claude-pme` | p:ressources/outils/guide-achat-claude-pme.astro + c:outils/guide-achat-claude-pme.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger |
-| `/ressources/outils/kit-conformite-claude-entreprise` | p:ressources/outils/kit-conformite-claude-entreprise.astro + c:outils/kit-conformite-claude-entreprise.json | oui | indexée | aucune | non · moy. 6,0 (2 impr.) | inconnu (modèle) | à juger |
-| `/ressources/outils/pack-skills-claude-pme` | p:ressources/outils/pack-skills-claude-pme.astro + c:outils/pack-skills-claude-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger |
-| `/ressources/outils/prix-llm-pme` | c:outils/prix-llm-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger |
-| `/ressources/outils/score-maturite-ia` | c:outils/score-maturite-ia.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (astro.config.mjs:344)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · écartable (non servie) |
+| `/ressources/outils/calculateur-roi-ia` | c:outils/calculateur-roi-ia.json | oui | indexée | « roi ia » (30) | non · moy. 19,5 (59 impr.) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/calendrier-sorties-claude` | c:outils/calendrier-sorties-claude.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/charte-ia-entreprise` | p:ressources/outils/charte-ia-entreprise.astro + c:outils/charte-ia-entreprise.json | oui | indexée | « charte ia entreprise » (90) +1 | non · moy. 26,9 (116 impr.) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/checklist-90-jours-claude` | p:ressources/outils/checklist-90-jours-claude.astro + c:outils/checklist-90-jours-claude.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/grille-audit-site-internet` | p:ressources/outils/grille-audit-site-internet.astro + c:outils/grille-audit-site-internet.json | oui | indexée | aucune | non · moy. 13,0 (79 impr.) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/grille-taches-a-automatiser` | p:ressources/outils/grille-taches-a-automatiser.astro + c:outils/grille-taches-a-automatiser.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/guide-achat-claude-pme` | p:ressources/outils/guide-achat-claude-pme.astro + c:outils/guide-achat-claude-pme.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/kit-conformite-claude-entreprise` | p:ressources/outils/kit-conformite-claude-entreprise.astro + c:outils/kit-conformite-claude-entreprise.json | oui | indexée | aucune | non · moy. 6,0 (2 impr.) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/pack-skills-claude-pme` | p:ressources/outils/pack-skills-claude-pme.astro + c:outils/pack-skills-claude-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/prix-llm-pme` | c:outils/prix-llm-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · rôle : conversion |
+| `/ressources/outils/score-maturite-ia` | c:outils/score-maturite-ia.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (astro.config.mjs:344)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (modèle) | à juger · écartable (non servie) · rôle : - |
 
 ### 4.13 diagnostic (4)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/ressources/diagnostics/claude-pme` | c:diagnostics/claude-pme.json | non (non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:52)) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · écartable (non servie) |
-| `/ressources/diagnostics/maturite-ia` | c:diagnostics/maturite-ia.json | oui | détectée non indexée | « diagnostic ia » (210) | non · aucune impression (28 j) | 5 | à juger |
-| `/ressources/diagnostics/referent-ia` | c:diagnostics/referent-ia.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:53)) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · écartable (non servie) |
-| `/ressources/diagnostics/site-web-intelligent` | c:diagnostics/site-web-intelligent.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:54)) | hors liste | aucune | non · aucune impression (28 j) | 10 | à juger · écartable (non servie) |
+| `/ressources/diagnostics/claude-pme` | c:diagnostics/claude-pme.json | non (non servie : 301 vers /ressources/guides/claude-pme (src/data/depublished.ts:52)) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/diagnostics/maturite-ia` | c:diagnostics/maturite-ia.json | oui | détectée non indexée | « diagnostic ia » (210) | non · aucune impression (28 j) | 5 | à juger · rôle : conversion |
+| `/ressources/diagnostics/referent-ia` | c:diagnostics/referent-ia.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:53)) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · écartable (non servie) · rôle : - |
+| `/ressources/diagnostics/site-web-intelligent` | c:diagnostics/site-web-intelligent.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:54)) | hors liste | aucune | non · aucune impression (28 j) | 10 | à juger · écartable (non servie) · rôle : - |
 
-### 4.14 billet de blog (115)
-
-| Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| `/blog/acces-agent-ia-identifiants-pme` | c:blog/acces-agent-ia-identifiants-pme.json | oui | indexée | « agent ia accès identifiants entreprise » (n.m.) | non · moy. 9,6 (9 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/agent-de-code-ci-github-actions` | c:blog/agent-de-code-ci-github-actions.json | oui | détectée non indexée | « claude code github » (880) +1 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/agent-ia-24-7-pme` | c:blog/agent-ia-24-7-pme.json | oui | indexée | aucune | non · moy. 27,2 (9 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/agent-ia-entreprise-exemples` | c:blog/agent-ia-entreprise-exemples.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/agent-ia-gratuit` | c:blog/agent-ia-gratuit.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/agent-ia-toujours-actif-missions-pme` | c:blog/agent-ia-toujours-actif-missions-pme.json | oui | indexée | « agent ia toujours actif exemples » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/agent-ia-vs-automatisation-classique-2026` | c:blog/agent-ia-vs-automatisation-classique-2026.json | oui | indexée | aucune | non · moy. 15,2 (49 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/agents-ia-toujours-actifs-pme` | c:blog/agents-ia-toujours-actifs-pme.json | oui | indexée | « agent ia open source entreprise » (n.m.) +1 | non · moy. 6,1 (7 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ai-act-article-50-images-publicitaires` | c:blog/ai-act-article-50-images-publicitaires.json | oui | indexée | « image publicitaire ia obligation de signaler » (n.m.) | non · moy. 6,4 (30 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ai-act-pme-utilisatrice-ia` | c:blog/ai-act-pme-utilisatrice-ia.json | oui | indexée | « ai act obligations entreprise » (n.m.) | non · moy. 15,9 (231 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ai-caiq-questionnaire-ia` | c:blog/ai-caiq-questionnaire-ia.json | oui | indexée | « ai-caiq » (n.m.) | non · moy. 8,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ai-mode-google-ai-overviews-pme` | c:blog/ai-mode-google-ai-overviews-pme.json | oui | indexée | « ai mode » (6600) | non · moy. 8,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/analyser-avis-clients-ia-rgpd` | c:blog/analyser-avis-clients-ia-rgpd.json | oui | indexée | « analyser avis clients ia » (n.m.) | non · moy. 8,6 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/apparaitre-dans-chatgpt-pme` | c:blog/apparaitre-dans-chatgpt-pme.json | oui | indexée | « apparaître sur chatgpt » (210) +1 | non · moy. 10,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/application-metier-exemples-pme` | c:blog/application-metier-exemples-pme.json | oui | indexée | « application métier » (1300) +1 | non · moy. 29,1 (2884 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/applications-internes-build-vs-buy-pme` | c:blog/applications-internes-build-vs-buy-pme.json | oui | indexée | aucune | non · moy. 15,6 (17 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/architecte-ia-role-pme` | c:blog/architecte-ia-role-pme.json | oui | indexée | « architecte ia » (110) | non · moy. 2,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/audit-site-internet-pme` | c:blog/audit-site-internet-pme.json | oui | indexée | « audit site internet » (1300) | non · moy. 2,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/automatisation-processus-metiers-pme` | c:blog/automatisation-processus-metiers-pme.json | non (non servie : 301 vers /services/automatisations (src/data/depublished.ts:98)) | hors liste | « automatisation des processus métiers » (590) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/automatiser-relance-devis-n8n` | c:blog/automatiser-relance-devis-n8n.json | oui | indexée | « automatiser relance devis n8n » (n.m.) | non · moy. 3,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil` | c:blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil.json | oui | indexée | aucune | non · moy. 4,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/automatiser-veille-claude-n8n` | c:blog/automatiser-veille-claude-n8n.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/avis-n8n-vs-zapier-2026` | c:blog/avis-n8n-vs-zapier-2026.json | oui | indexée | « n8n vs zapier » (390) | non · moy. 8,9 (21 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/bloquer-entrainement-ia-robots-txt` | c:blog/bloquer-entrainement-ia-robots-txt.json | oui | indexée | « bloquer entraînement ia robots.txt » (n.m.) | non · moy. 4,3 (4 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/cabler-son-crm-en-10-jours` | c:blog/cabler-son-crm-en-10-jours.json | oui | indexée | aucune | non · moy. 10,4 (10 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/cahier-des-charges-refonte-site` | c:blog/cahier-des-charges-refonte-site.json | oui | indexée | « cahier des charges refonte site internet » (320) | non · moy. 3,7 (3 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/chatbot-rh-pme` | c:blog/chatbot-rh-pme.json | non (non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:103)) | hors liste | aucune | non · moy. 8,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/chatgpt-dots-regles-personnalisees-approbations` | c:blog/chatgpt-dots-regles-personnalisees-approbations.json | oui | indexée | « chatgpt dots règles » (n.m.) | non · moy. 6,9 (48 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/chatgpt-pro-ou-business-petite-equipe` | c:blog/chatgpt-pro-ou-business-petite-equipe.json | oui | indexée | « chatgpt pro ou business » (n.m.) +3 | non · moy. 6,6 (48 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/chatgpt-shopping-e-commerce` | c:blog/chatgpt-shopping-e-commerce.json | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:114)) | hors liste | « chatgpt shopping » (260) | non · moy. 22,9 (37 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/claude-chatgpt-mistral-offres-equipe` | c:blog/claude-chatgpt-mistral-offres-equipe.json | oui | indexée | « claude team vs chatgpt business » (n.m.) | non · moy. 6,1 (9 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-code-skills` | c:blog/claude-code-skills.json | oui | indexée | « claude code skills » (1000) +1 | non · moy. 10,5 (132 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-cowork-vs-claude-code` | c:blog/claude-cowork-vs-claude-code.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-cowork-windows` | c:blog/claude-cowork-windows.json | oui | indexée | « claude cowork windows » (590) | non · moy. 8,5 (13 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-duet-france-acces-rgpd` | c:blog/claude-duet-france-acces-rgpd.json | oui | indexée | « claude duet france » (n.m.) +1 | non · moy. 8,4 (31 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-duet-ou-claude-cowork` | c:blog/claude-duet-ou-claude-cowork.json | oui | indexée | « claude duet cowork » (n.m.) | non · moy. 8,1 (27 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-extension-chrome` | c:blog/claude-extension-chrome.json | non (non servie : 301 vers /ressources/guides/claude-in-chrome-entreprise (src/data/depublished.ts:108)) | hors liste | aucune | oui (« claude extension » p. 7,1, 316 impr.) · moy. 8,6 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · top 10 : règle des 3 semaines maintenue |
-| `/blog/claude-for-manufacturing-pme` | c:blog/claude-for-manufacturing-pme.json | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:120)) | hors liste | « claude for manufacturing » (n.m.) | non · moy. 7,5 (21 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/claude-max-ou-team-petite-equipe` | c:blog/claude-max-ou-team-petite-equipe.json | non (non servie : 301 vers /ressources/guides/claude-fonctionnalites-pme (src/data/depublished.ts:107)) | hors liste | aucune | non · moy. 6,9 (57 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/claude-max-pme` | c:blog/claude-max-pme.json | oui | indexée | « claude max » (1600) | non · moy. 12,3 (160 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-microsoft-copilot-pme` | c:blog/claude-microsoft-copilot-pme.json | oui | indexée | « claude copilot » (140) +1 | non · moy. 9,4 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-pro-vs-team` | c:blog/claude-pro-vs-team.json | oui | indexée | « claude pro vs team » (n.m.) | oui (« claude pro vs team » p. 8,8, 27 impr.) · moy. 7,0 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue |
-| `/blog/cles-api-automatisation-securite-pme` | c:blog/cles-api-automatisation-securite-pme.json | oui | indexée | « clé api claude » (250) +1 | non · moy. 4,3 (3 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia` | c:blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/cnil-email-professionnel-devine-prospection` | c:blog/cnil-email-professionnel-devine-prospection.json | oui | indexée | « reconstitution adresse email professionnelle cnil » (n.m.) | non · moy. 17,4 (7 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/combien-coute-logiciel-metier-sur-mesure` | c:blog/combien-coute-logiciel-metier-sur-mesure.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/comptes-ia-personnels-depart-salarie` | c:blog/comptes-ia-personnels-depart-salarie.json | oui | indexée | « départ salarié compte ia personnel » (n.m.) | non · moy. 7,2 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/connecter-claude-wordpress-shopify-mcp` | c:blog/connecter-claude-wordpress-shopify-mcp.json | oui | indexée | « claude et wordpress » (170) +1 | non · moy. 8,1 (65 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/consultation-cse-ia` | c:blog/consultation-cse-ia.json | oui | indexée | « consultation cse ia » (n.m.) | non · moy. 8,5 (13 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/contenu-ia-seo-google-penalise` | c:blog/contenu-ia-seo-google-penalise.json | oui | indexée | « google contenu ia » (90) +1 | non · moy. 17,4 (39 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/cout-agent-ia-toujours-actif` | c:blog/cout-agent-ia-toujours-actif.json | oui | indexée | « coût agent ia toujours actif » (n.m.) | non · moy. 7,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/creer-agent-ia-claude` | c:blog/creer-agent-ia-claude.json | oui | indexée | « agent ia claude » (210) | non · moy. 6,7 (188 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/dossier-competences-ia-esn` | c:blog/dossier-competences-ia-esn.json | oui | indexée | « dossier de compétences ia » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/dust-vs-agent-sur-mesure` | c:blog/dust-vs-agent-sur-mesure.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/etre-cite-par-perplexity` | c:blog/etre-cite-par-perplexity.json | oui | indexée | « comment être référencé sur perplexity » (170) | non · moy. 75,6 (19 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/expertise-cse-projet-ia` | c:blog/expertise-cse-projet-ia.json | oui | indexée | « expertise cse nouvelles technologies ia » (n.m.) | non · moy. 6,6 (17 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/facture-electronique-reception-pme` | c:blog/facture-electronique-reception-pme.json | oui | indexée | « facture électronique réception PME » (n.m.) | non · moy. 10,0 (6 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/faux-avis-ia` | c:blog/faux-avis-ia.json | oui | indexée | « faux avis ia » (n.m.) | non · moy. 11,0 (11 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/formation-ia-cpf-qualiopi` | c:blog/formation-ia-cpf-qualiopi.json | oui | indexée | « formation ia cpf » (1600) +1 | non · moy. 83,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/formation-ia-finance-pme` | c:blog/formation-ia-finance-pme.json | oui | indexée | « formation ia finance » (320) | non · moy. 57,3 (10 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/formation-ia-generative-pme` | c:blog/formation-ia-generative-pme.json | oui | indexée | « formation ia générative pme » (n.m.) +1 | non · moy. 23,4 (19 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/formation-ia-marketing-pme` | c:blog/formation-ia-marketing-pme.json | oui | indexée | « formation ia marketing » (480) | non · moy. 7,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/formation-ia-rh-pme` | c:blog/formation-ia-rh-pme.json | oui | indexée | « formation ia rh » (390) | non · moy. 7,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/forward-deployed-engineer` | c:blog/forward-deployed-engineer.json | oui | indexée | « forward deployed engineer » (390) | non · moy. 28,2 (11 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/fusionner-chatgpt-personnel-business` | c:blog/fusionner-chatgpt-personnel-business.json | oui | détectée non indexée | « migrer compte chatgpt personnel vers business » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/gems-gemini-competences-workspace` | c:blog/gems-gemini-competences-workspace.json | oui | détectée non indexée | « gems gemini compétences » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/geo-local-recommande-par-les-ia` | c:blog/geo-local-recommande-par-les-ia.json | oui | indexée | « geo local » (210) | non · moy. 6,6 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/gpt-actions-personnalisees-mcp` | c:blog/gpt-actions-personnalisees-mcp.json | oui | détectée non indexée | « actions personnalisées gpt plugin » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-agence-communication` | c:blog/ia-agence-communication.json | oui | indexée | « ia pour agences de communication » (n.m.) | non · moy. 10,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-artisan-batiment` | c:blog/ia-artisan-batiment.json | non (non servie : 301 vers /secteurs/batiment (src/data/depublished.ts:112)) | hors liste | « ia artisan bâtiment » (n.m.) | non · moy. 2,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/ia-auto-hebergee-open-webui-pme` | c:blog/ia-auto-hebergee-open-webui-pme.json | oui | indexée | aucune | non · moy. 8,2 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-cabinet-comptable` | c:blog/ia-cabinet-comptable.json | oui | indexée | « ia cabinet comptable » (n.m.) | non · moy. 8,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-cabinet-conseil` | c:blog/ia-cabinet-conseil.json | oui | indexée | « ia cabinet de conseil » (n.m.) | non · moy. 26,4 (65 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-e-commercant` | c:blog/ia-e-commercant.json | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:113)) | hors liste | « ia e-commerçant » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/ia-editeur-saas` | c:blog/ia-editeur-saas.json | oui | indexée | « ia éditeur saas » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-entretiens-annuels-cse-rgpd` | c:blog/ia-entretiens-annuels-cse-rgpd.json | oui | détectée non indexée | « ia entretien annuel » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-equipe-commerciale` | c:blog/ia-equipe-commerciale.json | oui | indexée | « ia équipe commerciale » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-esn` | c:blog/ia-esn.json | oui | indexée | « ia pour esn » (n.m.) | non · moy. 7,6 (8 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-organisme-de-formation` | c:blog/ia-organisme-de-formation.json | oui | indexée | « ia organisme de formation » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-pme-guide-complet-2026` | c:blog/ia-pme-guide-complet-2026.json | oui | indexée | aucune | non · moy. 14,6 (95 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-pme-industrielle` | c:blog/ia-pme-industrielle.json | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:119)) | hors liste | « ia pme industrielle » (n.m.) | non · moy. 17,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/ia-pour-powerpoint-entreprise` | c:blog/ia-pour-powerpoint-entreprise.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-reponse-appel-offres-pme` | c:blog/ia-reponse-appel-offres-pme.json | oui | indexée | « ia réponse appel d'offres » (n.m.) | non · moy. 5,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/ia-rh-pme` | c:blog/ia-rh-pme.json | non (non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:102)) | hors liste | aucune | non · moy. 9,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/ia-sav-pme` | c:blog/ia-sav-pme.json | non (non servie : 301 vers /cas-usages/support-sav (src/data/depublished.ts:95)) | hors liste | « ia sav pme » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/ia-zendesk-intercom-vs-assistant` | c:blog/ia-zendesk-intercom-vs-assistant.json | oui | URL inconnue de Google | « ia zendesk ou chatgpt service client » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/installer-hermes-agent-premier-agent` | c:blog/installer-hermes-agent-premier-agent.json | oui | indexée | « installer hermes agent » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/landing-page-qui-convertit-methode-2026` | c:blog/landing-page-qui-convertit-methode-2026.json | non (non servie : 301 vers /services/landing-pages-tunnels (src/data/depublished.ts:67)) | hors liste | aucune | non · moy. 11,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/limova-avis-alternative` | c:blog/limova-avis-alternative.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/logiciel-seo-ia-pme` | c:blog/logiciel-seo-ia-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/make-gestion-erreurs-ia` | c:blog/make-gestion-erreurs-ia.json | oui | détectée non indexée | « make gestion des erreurs » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/meilleure-ia-pour-coder` | c:blog/meilleure-ia-pour-coder.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/mods-claude-code-securite-pme` | c:blog/mods-claude-code-securite-pme.json | oui | indexée | « mods claude code sécurité » (n.m.) | non · moy. 9,3 (4 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/n8n-c-est-quoi` | c:blog/n8n-c-est-quoi.json | oui | indexée | « n8n c'est quoi » (590) +2 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/openclaw-2-0-migration-changements` | c:blog/openclaw-2-0-migration-changements.json | oui | indexée | « openclaw 2.0 » (n.m.) +2 | non · moy. 3,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/plafond-depense-api-ia` | c:blog/plafond-depense-api-ia.json | oui | indexée | « plafond dépense api openai » (n.m.) | non · moy. 7,9 (11 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/poc-ou-mvp-differences-pme` | c:blog/poc-ou-mvp-differences-pme.json | oui | indexée | « poc mvp » (70) | non · moy. 8,3 (3 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/questionnaire-securite-ia` | c:blog/questionnaire-securite-ia.json | oui | indexée | « questionnaire de sécurité fournisseur ia » (n.m.) | oui (« répondre questionnaire sécurité client ia » p. 5,6, 16 impr.) · moy. 12,7 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue |
-| `/blog/questionnaire-securite-portail-achat` | c:blog/questionnaire-securite-portail-achat.json | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | hors liste | « questionnaire sécurité portail fournisseur » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/questions-editeur-logiciel-fonction-ia` | c:blog/questions-editeur-logiciel-fonction-ia.json | oui | détectée non indexée | « questions fournisseur ia saas » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/refonte-site-seo-sans-perdre-trafic` | c:blog/refonte-site-seo-sans-perdre-trafic.json | oui | détectée non indexée | « refonte seo » (880) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/registre-maitrise-ia-article-4` | c:blog/registre-maitrise-ia-article-4.json | oui | indexée | « registre maîtrise ia article 4 » (n.m.) | non · moy. 24,4 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/relance-factures-impayees-automatique-pme` | c:blog/relance-factures-impayees-automatique-pme.json | oui | indexée | « relance factures impayées automatique » (n.m.) | non · moy. 8,8 (4 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/remplacer-excel-par-une-application` | c:blog/remplacer-excel-par-une-application.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/risques-claude-pme` | c:blog/risques-claude-pme.json | oui | indexée | « risques claude pme » (n.m.) | oui (« dangers claude pme » p. 3,0, 10 impr.) · moy. 20,4 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue |
-| `/blog/saisie-automatique-factures-pme` | c:blog/saisie-automatique-factures-pme.json | oui | indexée | « automatisation de la saisie comptable » (150) +1 | non · moy. 29,4 (58 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/securiser-openclaw-checklist` | c:blog/securiser-openclaw-checklist.json | oui | indexée | « sécuriser openclaw » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/seo-geo-etre-cite-par-les-ia-generatives` | c:blog/seo-geo-etre-cite-par-les-ia-generatives.json | oui | indexée | « generative engine optimization » (1300) | non · moy. 26,1 (60 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/tableau-de-bord-pme-quelles-donnees-suivre` | c:blog/tableau-de-bord-pme-quelles-donnees-suivre.json | oui | indexée | aucune | non · moy. 26,1 (67 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/transcription-reunions-ia-salaries` | c:blog/transcription-reunions-ia-salaries.json | oui | détectée non indexée | « transcription réunion ia salariés » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/trier-emails-entrant-claude-n8n` | c:blog/trier-emails-entrant-claude-n8n.json | oui | indexée | « trier emails claude n8n » (n.m.) | non · moy. 10,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/veille-reglementaire-automatisee-pme` | c:blog/veille-reglementaire-automatisee-pme.json | oui | indexée | « veille réglementaire automatisée » (n.m.) | non · moy. 7,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/webflow-vs-wordpress-vs-site-code-ia-2026` | c:blog/webflow-vs-wordpress-vs-site-code-ia-2026.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:68)) | hors liste | aucune | non · moy. 7,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-| `/blog/workflow-erreur-n8n-ia` | c:blog/workflow-erreur-n8n-ia.json | oui | détectée non indexée | « n8n error workflow » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/workflow-ia-exemples-pme` | c:blog/workflow-ia-exemples-pme.json | non (non servie : 301 vers /services/automatisations (src/data/depublished.ts:97)) | hors liste | « workflow ia » (210) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) |
-
-### 4.15 actualité (17)
+### 4.14 billet de blog (116)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/blog/cepd-interet-legitime-ia-lignes-directrices` | c:blog/cepd-interet-legitime-ia-lignes-directrices.json | oui | indexée | « intérêt légitime ia rgpd » (n.m.) | non · moy. 6,1 (12 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-artefacts-applications-bureau` | c:blog/claude-artefacts-applications-bureau.json | oui | indexée | « claude artefact application mac windows » (n.m.) | non · moy. 17,4 (17 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-design-standalone-fermeture-14-decembre-2026` | c:blog/claude-design-standalone-fermeture-14-decembre-2026.json | oui | indexée | aucune | non · moy. 4,6 (28 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-duet-lancement-21-octobre-2026` | c:blog/claude-duet-lancement-21-octobre-2026.json | oui | indexée | « anthropic duet » (n.m.) | non · moy. 5,8 (13 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-fable-5-2-mythos-5-2` | c:blog/claude-fable-5-2-mythos-5-2.json | oui | indexée | « claude mythos » (6700) | non · moy. 11,4 (34 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-managed-agents-amazon-bedrock` | c:blog/claude-managed-agents-amazon-bedrock.json | oui | détectée non indexée | « claude managed agents bedrock » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-meetings-pme` | c:blog/claude-meetings-pme.json | oui | indexée | « claude meetings » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-projets-coordinateur-team` | c:blog/claude-projets-coordinateur-team.json | oui | détectée non indexée | « nouveaux projets claude team » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-sheets-whiteboards-data` | c:blog/claude-sheets-whiteboards-data.json | oui | indexée | « claude sheets » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/claude-ship-pme` | c:blog/claude-ship-pme.json | oui | indexée | « claude ship » (n.m.) | non · moy. 7,4 (7 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/fiche-entreprise-chatgpt-business-hub` | c:blog/fiche-entreprise-chatgpt-business-hub.json | oui | indexée | « fiche entreprise chatgpt » (n.m.) | non · moy. 34,9 (98 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/gemini-agent-minis-workspace-pme` | c:blog/gemini-agent-minis-workspace-pme.json | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | hors liste | « gemini agent minis workspace » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/gpt-6-2-astra-sol-pme` | c:blog/gpt-6-2-astra-sol-pme.json | oui | détectée non indexée | « gpt-6.2 » (n.m.) +1 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/hermes-agent-v0-22-modeles-locaux-connecteurs` | c:blog/hermes-agent-v0-22-modeles-locaux-connecteurs.json | oui | indexée | « hermes agent v0.22 » (n.m.) | non · moy. 4,0 (6 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/n8n-3-stable-migration` | c:blog/n8n-3-stable-migration.json | oui | URL inconnue de Google | « n8n 3 » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/n8n-self-healing-workflows` | c:blog/n8n-self-healing-workflows.json | oui | URL inconnue de Google | « n8n self-healing » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
-| `/blog/plugin-make-claude` | c:blog/plugin-make-claude.json | oui | URL inconnue de Google | « plugin make claude » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger |
+| `/blog/acces-agent-ia-identifiants-pme` | c:blog/acces-agent-ia-identifiants-pme.json | oui | indexée | « agent ia accès identifiants entreprise » (n.m.) | non · moy. 9,6 (9 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/agent-de-code-ci-github-actions` | c:blog/agent-de-code-ci-github-actions.json | oui | détectée non indexée | « claude code github » (880) +1 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/agent-ia-24-7-pme` | c:blog/agent-ia-24-7-pme.json | oui | indexée | aucune | non · moy. 27,2 (9 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/agent-ia-entreprise-exemples` | c:blog/agent-ia-entreprise-exemples.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/agent-ia-gratuit` | c:blog/agent-ia-gratuit.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/agent-ia-toujours-actif-missions-pme` | c:blog/agent-ia-toujours-actif-missions-pme.json | oui | indexée | « agent ia toujours actif exemples » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/agent-ia-vs-automatisation-classique-2026` | c:blog/agent-ia-vs-automatisation-classique-2026.json | oui | indexée | aucune | non · moy. 15,2 (49 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/agents-ia-toujours-actifs-pme` | c:blog/agents-ia-toujours-actifs-pme.json | oui | indexée | « agent ia open source entreprise » (n.m.) +1 | non · moy. 6,1 (7 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ai-act-article-50-images-publicitaires` | c:blog/ai-act-article-50-images-publicitaires.json | oui | indexée | « image publicitaire ia obligation de signaler » (n.m.) | non · moy. 6,4 (30 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ai-act-pme-utilisatrice-ia` | c:blog/ai-act-pme-utilisatrice-ia.json | oui | indexée | « ai act obligations entreprise » (n.m.) | non · moy. 15,9 (231 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ai-caiq-questionnaire-ia` | c:blog/ai-caiq-questionnaire-ia.json | oui | indexée | « ai-caiq » (n.m.) | non · moy. 8,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ai-mode-google-ai-overviews-pme` | c:blog/ai-mode-google-ai-overviews-pme.json | oui | indexée | « ai mode » (6600) | non · moy. 8,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/analyser-avis-clients-ia-rgpd` | c:blog/analyser-avis-clients-ia-rgpd.json | oui | indexée | « analyser avis clients ia » (n.m.) | non · moy. 8,6 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/apparaitre-dans-chatgpt-pme` | c:blog/apparaitre-dans-chatgpt-pme.json | oui | indexée | « apparaître sur chatgpt » (210) +1 | non · moy. 10,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/application-metier-exemples-pme` | c:blog/application-metier-exemples-pme.json | oui | indexée | « application métier » (1300) +1 | non · moy. 29,1 (2884 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/applications-internes-build-vs-buy-pme` | c:blog/applications-internes-build-vs-buy-pme.json | oui | indexée | aucune | non · moy. 15,6 (17 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/architecte-ia-role-pme` | c:blog/architecte-ia-role-pme.json | oui | indexée | « architecte ia » (110) | non · moy. 2,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/audit-site-internet-pme` | c:blog/audit-site-internet-pme.json | oui | indexée | « audit site internet » (1300) | non · moy. 2,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/automatisation-processus-metiers-pme` | c:blog/automatisation-processus-metiers-pme.json | non (non servie : 301 vers /services/automatisations (src/data/depublished.ts:98)) | hors liste | « automatisation des processus métiers » (590) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/automatiser-relance-devis-n8n` | c:blog/automatiser-relance-devis-n8n.json | oui | indexée | « automatiser relance devis n8n » (n.m.) | non · moy. 3,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil` | c:blog/automatiser-relances-b2b-sans-sdr-guide-cabinet-conseil.json | oui | indexée | aucune | non · moy. 4,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/automatiser-veille-claude-n8n` | c:blog/automatiser-veille-claude-n8n.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/avis-n8n-vs-zapier-2026` | c:blog/avis-n8n-vs-zapier-2026.json | oui | indexée | « n8n vs zapier » (390) | non · moy. 8,9 (21 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/bloquer-entrainement-ia-robots-txt` | c:blog/bloquer-entrainement-ia-robots-txt.json | oui | indexée | « bloquer entraînement ia robots.txt » (n.m.) | non · moy. 4,3 (4 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/cabler-son-crm-en-10-jours` | c:blog/cabler-son-crm-en-10-jours.json | oui | indexée | aucune | non · moy. 10,4 (10 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/cahier-des-charges-refonte-site` | c:blog/cahier-des-charges-refonte-site.json | oui | indexée | « cahier des charges refonte site internet » (320) | non · moy. 3,7 (3 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/chatbot-rh-pme` | c:blog/chatbot-rh-pme.json | non (non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:103)) | hors liste | aucune | non · moy. 8,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/chatgpt-dots-regles-personnalisees-approbations` | c:blog/chatgpt-dots-regles-personnalisees-approbations.json | oui | indexée | « chatgpt dots règles » (n.m.) | non · moy. 6,9 (48 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/chatgpt-pro-ou-business-petite-equipe` | c:blog/chatgpt-pro-ou-business-petite-equipe.json | oui | indexée | « chatgpt pro ou business » (n.m.) +3 | non · moy. 6,6 (48 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/chatgpt-shopping-e-commerce` | c:blog/chatgpt-shopping-e-commerce.json | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:114)) | hors liste | « chatgpt shopping » (260) | non · moy. 22,9 (37 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/claude-chatgpt-mistral-offres-equipe` | c:blog/claude-chatgpt-mistral-offres-equipe.json | oui | indexée | « claude team vs chatgpt business » (n.m.) | non · moy. 6,1 (9 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-code-gitlab-ci` | c:blog/claude-code-gitlab-ci.json | oui (JSON publié le 12/12 par la routine SEO, commit ab1289b2, sans `noindex` ; ligne écrite à la main le 12/12, sans build) | hors liste | « claude code gitlab » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-code-skills` | c:blog/claude-code-skills.json | oui | indexée | « claude code skills » (1000) +1 | non · moy. 10,5 (132 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-cowork-vs-claude-code` | c:blog/claude-cowork-vs-claude-code.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-cowork-windows` | c:blog/claude-cowork-windows.json | oui | indexée | « claude cowork windows » (590) | non · moy. 8,5 (13 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-duet-france-acces-rgpd` | c:blog/claude-duet-france-acces-rgpd.json | oui | indexée | « claude duet france » (n.m.) +1 | non · moy. 8,4 (31 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-duet-ou-claude-cowork` | c:blog/claude-duet-ou-claude-cowork.json | oui | indexée | « claude duet cowork » (n.m.) | non · moy. 8,1 (27 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-extension-chrome` | c:blog/claude-extension-chrome.json | non (non servie : 301 vers /ressources/guides/claude-in-chrome-entreprise (src/data/depublished.ts:108)) | hors liste | aucune | oui (« claude extension » p. 7,1, 316 impr.) · moy. 8,6 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · top 10 : règle des 3 semaines maintenue · rôle : - |
+| `/blog/claude-for-manufacturing-pme` | c:blog/claude-for-manufacturing-pme.json | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:120)) | hors liste | « claude for manufacturing » (n.m.) | non · moy. 7,5 (21 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/claude-max-ou-team-petite-equipe` | c:blog/claude-max-ou-team-petite-equipe.json | non (non servie : 301 vers /ressources/guides/claude-fonctionnalites-pme (src/data/depublished.ts:107)) | hors liste | aucune | non · moy. 6,9 (57 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/claude-max-pme` | c:blog/claude-max-pme.json | oui | indexée | « claude max » (1600) | non · moy. 12,3 (160 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-microsoft-copilot-pme` | c:blog/claude-microsoft-copilot-pme.json | oui | indexée | « claude copilot » (140) +1 | non · moy. 9,4 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-pro-vs-team` | c:blog/claude-pro-vs-team.json | oui | indexée | « claude pro vs team » (n.m.) | oui (« claude pro vs team » p. 8,8, 27 impr.) · moy. 7,0 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue · rôle : notoriété |
+| `/blog/cles-api-automatisation-securite-pme` | c:blog/cles-api-automatisation-securite-pme.json | oui | indexée | « clé api claude » (250) +1 | non · moy. 4,3 (3 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia` | c:blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/cnil-email-professionnel-devine-prospection` | c:blog/cnil-email-professionnel-devine-prospection.json | oui | indexée | « reconstitution adresse email professionnelle cnil » (n.m.) | non · moy. 17,4 (7 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/combien-coute-logiciel-metier-sur-mesure` | c:blog/combien-coute-logiciel-metier-sur-mesure.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/comptes-ia-personnels-depart-salarie` | c:blog/comptes-ia-personnels-depart-salarie.json | oui | indexée | « départ salarié compte ia personnel » (n.m.) | non · moy. 7,2 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/connecter-claude-wordpress-shopify-mcp` | c:blog/connecter-claude-wordpress-shopify-mcp.json | oui | indexée | « claude et wordpress » (170) +1 | non · moy. 8,1 (65 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/consultation-cse-ia` | c:blog/consultation-cse-ia.json | oui | indexée | « consultation cse ia » (n.m.) | non · moy. 8,5 (13 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/contenu-ia-seo-google-penalise` | c:blog/contenu-ia-seo-google-penalise.json | oui | indexée | « google contenu ia » (90) +1 | non · moy. 17,4 (39 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/cout-agent-ia-toujours-actif` | c:blog/cout-agent-ia-toujours-actif.json | oui | indexée | « coût agent ia toujours actif » (n.m.) | non · moy. 7,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/creer-agent-ia-claude` | c:blog/creer-agent-ia-claude.json | oui | indexée | « agent ia claude » (210) | non · moy. 6,7 (188 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/dossier-competences-ia-esn` | c:blog/dossier-competences-ia-esn.json | oui | indexée | « dossier de compétences ia » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/dust-vs-agent-sur-mesure` | c:blog/dust-vs-agent-sur-mesure.json | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/etre-cite-par-perplexity` | c:blog/etre-cite-par-perplexity.json | oui | indexée | « comment être référencé sur perplexity » (170) | non · moy. 75,6 (19 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/expertise-cse-projet-ia` | c:blog/expertise-cse-projet-ia.json | oui | indexée | « expertise cse nouvelles technologies ia » (n.m.) | non · moy. 6,6 (17 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/facture-electronique-reception-pme` | c:blog/facture-electronique-reception-pme.json | oui | indexée | « facture électronique réception PME » (n.m.) | non · moy. 10,0 (6 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/faux-avis-ia` | c:blog/faux-avis-ia.json | oui | indexée | « faux avis ia » (n.m.) | non · moy. 11,0 (11 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/formation-ia-cpf-qualiopi` | c:blog/formation-ia-cpf-qualiopi.json | oui | indexée | « formation ia cpf » (1600) +1 | non · moy. 83,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/formation-ia-finance-pme` | c:blog/formation-ia-finance-pme.json | oui | indexée | « formation ia finance » (320) | non · moy. 57,3 (10 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/formation-ia-generative-pme` | c:blog/formation-ia-generative-pme.json | oui | indexée | « formation ia générative pme » (n.m.) +1 | non · moy. 23,4 (19 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/formation-ia-marketing-pme` | c:blog/formation-ia-marketing-pme.json | oui | indexée | « formation ia marketing » (480) | non · moy. 7,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/formation-ia-rh-pme` | c:blog/formation-ia-rh-pme.json | oui | indexée | « formation ia rh » (390) | non · moy. 7,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/forward-deployed-engineer` | c:blog/forward-deployed-engineer.json | oui | indexée | « forward deployed engineer » (390) | non · moy. 28,2 (11 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/fusionner-chatgpt-personnel-business` | c:blog/fusionner-chatgpt-personnel-business.json | oui | détectée non indexée | « migrer compte chatgpt personnel vers business » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/gems-gemini-competences-workspace` | c:blog/gems-gemini-competences-workspace.json | oui | détectée non indexée | « gems gemini compétences » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/geo-local-recommande-par-les-ia` | c:blog/geo-local-recommande-par-les-ia.json | oui | indexée | « geo local » (210) | non · moy. 6,6 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/gpt-actions-personnalisees-mcp` | c:blog/gpt-actions-personnalisees-mcp.json | oui | détectée non indexée | « actions personnalisées gpt plugin » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-agence-communication` | c:blog/ia-agence-communication.json | oui | indexée | « ia pour agences de communication » (n.m.) | non · moy. 10,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-artisan-batiment` | c:blog/ia-artisan-batiment.json | non (non servie : 301 vers /secteurs/batiment (src/data/depublished.ts:112)) | hors liste | « ia artisan bâtiment » (n.m.) | non · moy. 2,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/ia-auto-hebergee-open-webui-pme` | c:blog/ia-auto-hebergee-open-webui-pme.json | oui | indexée | aucune | non · moy. 8,2 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-cabinet-comptable` | c:blog/ia-cabinet-comptable.json | oui | indexée | « ia cabinet comptable » (n.m.) | non · moy. 8,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-cabinet-conseil` | c:blog/ia-cabinet-conseil.json | oui | indexée | « ia cabinet de conseil » (n.m.) | non · moy. 26,4 (65 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-e-commercant` | c:blog/ia-e-commercant.json | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:113)) | hors liste | « ia e-commerçant » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/ia-editeur-saas` | c:blog/ia-editeur-saas.json | oui | indexée | « ia éditeur saas » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-entretiens-annuels-cse-rgpd` | c:blog/ia-entretiens-annuels-cse-rgpd.json | oui | détectée non indexée | « ia entretien annuel » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-equipe-commerciale` | c:blog/ia-equipe-commerciale.json | oui | indexée | « ia équipe commerciale » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-esn` | c:blog/ia-esn.json | oui | indexée | « ia pour esn » (n.m.) | non · moy. 7,6 (8 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-organisme-de-formation` | c:blog/ia-organisme-de-formation.json | oui | indexée | « ia organisme de formation » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-pme-guide-complet-2026` | c:blog/ia-pme-guide-complet-2026.json | oui | indexée | aucune | non · moy. 14,6 (95 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-pme-industrielle` | c:blog/ia-pme-industrielle.json | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:119)) | hors liste | « ia pme industrielle » (n.m.) | non · moy. 17,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/ia-pour-powerpoint-entreprise` | c:blog/ia-pour-powerpoint-entreprise.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-reponse-appel-offres-pme` | c:blog/ia-reponse-appel-offres-pme.json | oui | indexée | « ia réponse appel d'offres » (n.m.) | non · moy. 5,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/ia-rh-pme` | c:blog/ia-rh-pme.json | non (non servie : 301 vers /cas-usages/rh (src/data/depublished.ts:102)) | hors liste | aucune | non · moy. 9,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/ia-sav-pme` | c:blog/ia-sav-pme.json | non (non servie : 301 vers /cas-usages/support-sav (src/data/depublished.ts:95)) | hors liste | « ia sav pme » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/ia-zendesk-intercom-vs-assistant` | c:blog/ia-zendesk-intercom-vs-assistant.json | oui | URL inconnue de Google | « ia zendesk ou chatgpt service client » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/installer-hermes-agent-premier-agent` | c:blog/installer-hermes-agent-premier-agent.json | oui | indexée | « installer hermes agent » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/landing-page-qui-convertit-methode-2026` | c:blog/landing-page-qui-convertit-methode-2026.json | non (non servie : 301 vers /services/landing-pages-tunnels (src/data/depublished.ts:67)) | hors liste | aucune | non · moy. 11,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/limova-avis-alternative` | c:blog/limova-avis-alternative.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/logiciel-seo-ia-pme` | c:blog/logiciel-seo-ia-pme.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/make-gestion-erreurs-ia` | c:blog/make-gestion-erreurs-ia.json | oui | détectée non indexée | « make gestion des erreurs » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/meilleure-ia-pour-coder` | c:blog/meilleure-ia-pour-coder.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/mods-claude-code-securite-pme` | c:blog/mods-claude-code-securite-pme.json | oui | indexée | « mods claude code sécurité » (n.m.) | non · moy. 9,3 (4 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · requête principale à ajouter au title et au H1 au lot P4, sans retirer les requêtes du top 10 (29- §10 ; 32- 2.6) · rôle : notoriété |
+| `/blog/n8n-c-est-quoi` | c:blog/n8n-c-est-quoi.json | oui | indexée | « n8n c'est quoi » (590) +2 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/openclaw-2-0-migration-changements` | c:blog/openclaw-2-0-migration-changements.json | oui | indexée | « openclaw 2.0 » (n.m.) +2 | non · moy. 3,5 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/plafond-depense-api-ia` | c:blog/plafond-depense-api-ia.json | oui | indexée | « plafond dépense api openai » (n.m.) | non · moy. 7,9 (11 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/poc-ou-mvp-differences-pme` | c:blog/poc-ou-mvp-differences-pme.json | oui | indexée | « poc mvp » (70) | non · moy. 8,3 (3 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/questionnaire-securite-ia` | c:blog/questionnaire-securite-ia.json | oui | indexée | « questionnaire de sécurité fournisseur ia » (n.m.) | oui (« répondre questionnaire sécurité client ia » p. 5,6, 16 impr.) · moy. 12,7 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue · requête principale à ajouter au title et au H1 au lot P4, sans retirer les requêtes du top 10 (29- §10 ; 32- 2.6) · rôle : notoriété |
+| `/blog/questionnaire-securite-portail-achat` | c:blog/questionnaire-securite-portail-achat.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6 ; absente de la liste de production de 06:53) | hors liste | « questionnaire sécurité portail fournisseur » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/questions-editeur-logiciel-fonction-ia` | c:blog/questions-editeur-logiciel-fonction-ia.json | oui | détectée non indexée | « questions fournisseur ia saas » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/refonte-site-seo-sans-perdre-trafic` | c:blog/refonte-site-seo-sans-perdre-trafic.json | oui | détectée non indexée | « refonte seo » (880) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/registre-maitrise-ia-article-4` | c:blog/registre-maitrise-ia-article-4.json | oui | indexée | « registre maîtrise ia article 4 » (n.m.) | non · moy. 24,4 (5 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/relance-factures-impayees-automatique-pme` | c:blog/relance-factures-impayees-automatique-pme.json | oui | indexée | « relance factures impayées automatique » (n.m.) | non · moy. 8,8 (4 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/remplacer-excel-par-une-application` | c:blog/remplacer-excel-par-une-application.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/risques-claude-pme` | c:blog/risques-claude-pme.json | oui | indexée | « risques claude pme » (n.m.) | oui (« dangers claude pme » p. 3,0, 10 impr.) · moy. 20,4 | inconnu (modèle essay, slots conditionnels non évalués) | à juger · top 10 : règle des 3 semaines maintenue · rôle : notoriété |
+| `/blog/saisie-automatique-factures-pme` | c:blog/saisie-automatique-factures-pme.json | oui | indexée | « automatisation de la saisie comptable » (150) +1 | non · moy. 29,4 (58 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/securiser-openclaw-checklist` | c:blog/securiser-openclaw-checklist.json | oui | indexée | « sécuriser openclaw » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/seo-geo-etre-cite-par-les-ia-generatives` | c:blog/seo-geo-etre-cite-par-les-ia-generatives.json | oui | indexée | « generative engine optimization » (1300) | non · moy. 26,1 (60 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/tableau-de-bord-pme-quelles-donnees-suivre` | c:blog/tableau-de-bord-pme-quelles-donnees-suivre.json | oui | indexée | aucune | non · moy. 26,1 (67 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/transcription-reunions-ia-salaries` | c:blog/transcription-reunions-ia-salaries.json | oui | détectée non indexée | « transcription réunion ia salariés » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/trier-emails-entrant-claude-n8n` | c:blog/trier-emails-entrant-claude-n8n.json | oui | indexée | « trier emails claude n8n » (n.m.) | non · moy. 10,0 (1 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/veille-reglementaire-automatisee-pme` | c:blog/veille-reglementaire-automatisee-pme.json | oui | indexée | « veille réglementaire automatisée » (n.m.) | non · moy. 7,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/webflow-vs-wordpress-vs-site-code-ia-2026` | c:blog/webflow-vs-wordpress-vs-site-code-ia-2026.json | non (non servie : 301 vers /services/site-web-ia (src/data/depublished.ts:68)) | hors liste | aucune | non · moy. 7,0 (2 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+| `/blog/workflow-erreur-n8n-ia` | c:blog/workflow-erreur-n8n-ia.json | oui | détectée non indexée | « n8n error workflow » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/workflow-ia-exemples-pme` | c:blog/workflow-ia-exemples-pme.json | non (non servie : 301 vers /services/automatisations (src/data/depublished.ts:97)) | hors liste | « workflow ia » (210) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
+
+### 4.15 actualité (18)
+
+| Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `/blog/cepd-interet-legitime-ia-lignes-directrices` | c:blog/cepd-interet-legitime-ia-lignes-directrices.json | oui | indexée | « intérêt légitime ia rgpd » (n.m.) | non · moy. 6,1 (12 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-artefacts-applications-bureau` | c:blog/claude-artefacts-applications-bureau.json | oui | indexée | « claude artefact application mac windows » (n.m.) | non · moy. 17,4 (17 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-design-standalone-fermeture-14-decembre-2026` | c:blog/claude-design-standalone-fermeture-14-decembre-2026.json | oui | indexée | aucune | non · moy. 4,6 (28 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-duet-lancement-21-octobre-2026` | c:blog/claude-duet-lancement-21-octobre-2026.json | oui | indexée | « anthropic duet » (n.m.) | non · moy. 5,8 (13 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-fable-5-2-mythos-5-2` | c:blog/claude-fable-5-2-mythos-5-2.json | oui | indexée | « claude mythos » (6700) | non · moy. 11,4 (34 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-managed-agents-amazon-bedrock` | c:blog/claude-managed-agents-amazon-bedrock.json | oui | détectée non indexée | « claude managed agents bedrock » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-meetings-pme` | c:blog/claude-meetings-pme.json | oui | indexée | « claude meetings » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-projets-coordinateur-team` | c:blog/claude-projets-coordinateur-team.json | oui | détectée non indexée | « nouveaux projets claude team » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-sheets-whiteboards-data` | c:blog/claude-sheets-whiteboards-data.json | oui | indexée | « claude sheets » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/claude-ship-pme` | c:blog/claude-ship-pme.json | oui | indexée | « claude ship » (n.m.) | non · moy. 7,4 (7 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : conversion |
+| `/blog/fiche-entreprise-chatgpt-business-hub` | c:blog/fiche-entreprise-chatgpt-business-hub.json | oui | indexée | « fiche entreprise chatgpt » (n.m.) | non · moy. 34,9 (98 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/gemini-agent-minis-workspace-pme` | c:blog/gemini-agent-minis-workspace-pme.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6 ; absente de la liste de production de 06:53) | hors liste | « gemini agent minis workspace » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/gpt-6-2-astra-sol-pme` | c:blog/gpt-6-2-astra-sol-pme.json | oui | détectée non indexée | « gpt-6.2 » (n.m.) +1 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/gpt-6-3-astra-pme` | c:blog/gpt-6-3-astra-pme.json | oui (JSON publié le 12/12 par la routine SEO, commit ab1289b2, sans `noindex` ; ligne écrite à la main le 12/12, sans build) | hors liste | « gpt-6.3 astra » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/hermes-agent-v0-22-modeles-locaux-connecteurs` | c:blog/hermes-agent-v0-22-modeles-locaux-connecteurs.json | oui | indexée | « hermes agent v0.22 » (n.m.) | non · moy. 4,0 (6 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/n8n-3-stable-migration` | c:blog/n8n-3-stable-migration.json | oui | URL inconnue de Google | « n8n 3 » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/n8n-self-healing-workflows` | c:blog/n8n-self-healing-workflows.json | oui | URL inconnue de Google | « n8n self-healing » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/plugin-make-claude` | c:blog/plugin-make-claude.json | oui | URL inconnue de Google | « plugin make claude » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 
 ### 4.16 landing page (LP) (7)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/lp/hub` | c:lp/hub.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 5 | à juger · ordre atypique |
-| `/lp/implementation-ia` | c:lp/implementation-ia.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · ordre atypique |
-| `/lp/logiciel-metier` | c:lp/logiciel-metier.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · ordre atypique |
-| `/lp/site-web-intelligent` | c:lp/site-web-intelligent.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 12 | à juger |
-| `/lp/systeme-acquisition` | c:lp/systeme-acquisition.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/lp/systeme-ia-marketing` | c:lp/systeme-ia-marketing.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/lp/visibilite-google-ia` | c:lp/visibilite-google-ia.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 12 | à juger |
+| `/lp/hub` | c:lp/hub.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 5 | à juger · ordre atypique · rôle : conversion |
+| `/lp/implementation-ia` | c:lp/implementation-ia.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · ordre atypique · rôle : conversion |
+| `/lp/logiciel-metier` | c:lp/logiciel-metier.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · ordre atypique · rôle : conversion |
+| `/lp/site-web-intelligent` | c:lp/site-web-intelligent.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 12 | à juger · rôle : conversion |
+| `/lp/systeme-acquisition` | c:lp/systeme-acquisition.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/lp/systeme-ia-marketing` | c:lp/systeme-ia-marketing.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/lp/visibilite-google-ia` | c:lp/visibilite-google-ia.json | non (noindex dans la source (seo.noindex = true) ; robots.txt et filtre sitemap /lp/) | hors liste | aucune | non · aucune impression (28 j) | 12 | à juger · rôle : conversion |
 
 ### 4.17 tarifs (2)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/tarifs` | p:tarifs.astro | oui | indexée | aucune | non · moy. 11,3 (26 impr.) | inconnu (bespoke) | à juger |
-| `/tarifs/marketing-digital` | p:tarifs/marketing-digital.astro | oui | indexée | aucune | non · moy. 20,7 (21 impr.) | inconnu (bespoke) | à juger |
+| `/tarifs` | p:tarifs.astro | oui | indexée | aucune | non · moy. 11,3 (26 impr.) | inconnu (bespoke) | à juger · rôle : conversion |
+| `/tarifs/marketing-digital` | p:tarifs/marketing-digital.astro | oui | indexée | aucune | non · moy. 20,7 (21 impr.) | inconnu (bespoke) | à juger · rôle : conversion |
 
 ### 4.18 contact (1)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/contact` | p:contact.astro | oui | indexée | aucune | non · moy. 4,4 (24 impr.) | inconnu (bespoke) | à juger |
+| `/contact` | p:contact.astro | oui | indexée | aucune | non · moy. 4,4 (24 impr.) | inconnu (bespoke) | à juger · rôle : conversion |
 
 ### 4.19 page audit (3)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/audit-ia-pme` | c:audits/audit-ia-pme.json | oui | indexée | « audit ia » (480) +2 | non · moy. 32,3 (51 impr.) | 5 | à juger |
-| `/audit-site-web-intelligent` | c:audits/audit-site-web-intelligent.json | non (non servie : 301 vers /audit-ia-pme (src/data/depublished.ts:50)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) |
-| `/conformite-ia` | c:audits/conformite-ia.json | oui | indexée | « conformité ia » (90) +2 | non · moy. 50,6 (61 impr.) | 10 | à juger |
+| `/audit-ia-pme` | c:audits/audit-ia-pme.json | oui | indexée | « audit ia » (480) +2 | non · moy. 32,3 (51 impr.) | 5 | à juger · rôle : conversion |
+| `/audit-site-web-intelligent` | c:audits/audit-site-web-intelligent.json | non (non servie : 301 vers /audit-ia-pme (src/data/depublished.ts:50)) | hors liste | aucune | non · aucune impression (28 j) | 9 | à juger · écartable (non servie) · rôle : - |
+| `/conformite-ia` | c:audits/conformite-ia.json | oui | indexée | « conformité ia » (90) +2 | non · moy. 50,6 (61 impr.) | 10 | à juger · rôle : conversion |
 
 ### 4.20 formation (9)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/formations/agents-ia` | c:formations/agents-ia.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger |
-| `/formations/automatisation` | c:formations/automatisation.json | oui | détectée non indexée | « formation automatisation » (480) +1 | non · aucune impression (28 j) | 14 | à juger |
-| `/formations/chatgpt` | c:formations/chatgpt.json | oui | indexée | « formation chatgpt » (2400) +4 | non · moy. 26,0 (1 impr.) | 16 | à juger |
-| `/formations/claude` | c:formations/claude.json | oui | indexée | « formation claude » (210) +3 | non · moy. 41,2 (151 impr.) | 11 | à juger · ordre atypique |
-| `/formations/claude-code` | c:formations/claude-code.json | oui | URL inconnue de Google | « formation claude code » (260) | non · aucune impression (28 j) | 13 | à juger |
-| `/formations/ia-entreprise` | c:formations/ia-entreprise.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger |
-| `/formations/ia-hotellerie-restauration` | c:formations/ia-hotellerie-restauration.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger |
-| `/formations/make` | c:formations/make.json | oui | indexée | « formation make » (720) | non · moy. 43,9 (206 impr.) | 14 | à juger |
-| `/formations/n8n` | c:formations/n8n.json | oui | indexée | « formation n8n » (1000) | non · moy. 30,9 (17 impr.) | 14 | à juger |
+| `/formations/agents-ia` | c:formations/agents-ia.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/formations/automatisation` | c:formations/automatisation.json | oui | détectée non indexée | « formation automatisation » (480) +1 | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/formations/chatgpt` | c:formations/chatgpt.json | oui | indexée | « formation chatgpt » (2400) +4 | non · moy. 26,0 (1 impr.) | 16 | à juger · rôle : conversion |
+| `/formations/claude` | c:formations/claude.json | oui | indexée | « formation claude » (210) +3 | non · moy. 41,2 (151 impr.) | 11 | à juger · ordre atypique · rôle : conversion |
+| `/formations/claude-code` | c:formations/claude-code.json | oui | URL inconnue de Google | « formation claude code » (260) | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/formations/ia-entreprise` | c:formations/ia-entreprise.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 14 | à juger · rôle : conversion |
+| `/formations/ia-hotellerie-restauration` | c:formations/ia-hotellerie-restauration.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | 13 | à juger · rôle : conversion |
+| `/formations/make` | c:formations/make.json | oui | indexée | « formation make » (720) | non · moy. 43,9 (206 impr.) | 14 | à juger · rôle : conversion |
+| `/formations/n8n` | c:formations/n8n.json | oui | indexée | « formation n8n » (1000) | non · moy. 30,9 (17 impr.) | 14 | à juger · rôle : conversion |
 
 ### 4.21 agence / institutionnelle (4)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/agence` | p:agence/index.astro | oui | indexée | aucune | oui (« waimia » p. 2,3, 29 impr. ; requête de marque) · moy. 3,0 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue |
-| `/agence/methode` | p:agence/methode.astro | oui | indexée | aucune | oui (« waimia » p. 1,7, 19 impr. ; requête de marque) · moy. 2,4 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue |
-| `/manifesto` | p:manifesto.astro | oui | indexée | aucune | non · moy. 1,0 (2 impr.) | inconnu (bespoke) | à juger |
-| `/technologies` | p:technologies.astro | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
+| `/agence` | p:agence/index.astro | oui | indexée | aucune | oui (« waimia » p. 2,3, 29 impr. ; requête de marque) · moy. 3,0 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/agence/methode` | p:agence/methode.astro | oui | indexée | aucune | oui (« waimia » p. 1,7, 19 impr. ; requête de marque) · moy. 2,4 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/manifesto` | p:manifesto.astro | oui | indexée | aucune | non · moy. 1,0 (2 impr.) | inconnu (bespoke) | à juger · rôle : conversion |
+| `/technologies` | p:technologies.astro | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : conversion |
 
 ### 4.22 auteur (équipe) (1)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/equipe/simon-beros` | c:authors/simon-beros.json | oui | indexée | aucune | non · moy. 3,0 (1 impr.) | inconnu (modèle) | à juger |
+| `/equipe/simon-beros` | c:authors/simon-beros.json | oui | indexée | aucune | non · moy. 3,0 (1 impr.) | inconnu (modèle) | à juger · rôle : conversion |
 
 ### 4.23 légale / transparence (4)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/cgv` | p:cgv.astro + c:legal/cgv.json | oui | indexée | aucune | non · moy. 3,8 (5 impr.) | inconnu (bespoke) | à juger |
-| `/mentions-legales` | p:mentions-legales.astro + c:legal/mentions-legales.json | oui | indexée | aucune | non · moy. 6,4 (9 impr.) | inconnu (bespoke) | à juger |
-| `/politique-confidentialite` | p:politique-confidentialite.astro + c:legal/politique-confidentialite.json | oui | indexée | aucune | non · moy. 6,0 (2 impr.) | inconnu (bespoke) | à juger |
-| `/sources-methodologie` | p:sources-methodologie.astro + c:legal/sources-methodologie.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
+| `/cgv` | p:cgv.astro + c:legal/cgv.json | oui | indexée | aucune | non · moy. 3,8 (5 impr.) | inconnu (bespoke) | à juger · rôle : - |
+| `/mentions-legales` | p:mentions-legales.astro + c:legal/mentions-legales.json | oui | indexée | aucune | non · moy. 6,4 (9 impr.) | inconnu (bespoke) | à juger · rôle : - |
+| `/politique-confidentialite` | p:politique-confidentialite.astro + c:legal/politique-confidentialite.json | oui | indexée | aucune | non · moy. 6,0 (2 impr.) | inconnu (bespoke) | à juger · rôle : - |
+| `/sources-methodologie` | p:sources-methodologie.astro + c:legal/sources-methodologie.json | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : - |
 
 ### 4.24 hub / index (11)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/actualites` | p:actualites/index.astro | oui | indexée | aucune | non · moy. 8,8 (12 impr.) | inconnu (bespoke) | à juger |
-| `/blog` | p:blog/index.astro | oui | indexée | aucune | non · moy. 24,2 (37 impr.) | inconnu (bespoke) | à juger |
-| `/cas-clients` | p:cas-clients/index.astro | oui | indexée | aucune | non · moy. 23,4 (5 impr.) | inconnu (bespoke) | à juger |
-| `/cas-usages` | p:cas-usages/index.astro | oui | indexée | aucune | non · moy. 12,5 (16 impr.) | inconnu (bespoke) | à juger |
-| `/formations` | c:formations/index.json | oui | indexée | « formation ia » (9900) +4 | oui (« waimia » p. 1,6, 12 impr. ; requête de marque) · moy. 30,1 | 7 | à juger · top 10 : règle des 3 semaines maintenue |
-| `/implantations` | p:implantations/index.astro | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
-| `/ressources` | p:ressources/index.astro | oui | indexée | aucune | non · moy. 17,8 (147 impr.) | inconnu (bespoke) | à juger |
-| `/ressources/comparatifs` | p:ressources/comparatifs/index.astro | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
-| `/ressources/guides` | p:ressources/guides/index.astro | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
-| `/ressources/outils` | p:ressources/outils/index.astro | oui | indexée | aucune | non · moy. 23,6 (10 impr.) | inconnu (bespoke) | à juger |
-| `/services` | p:services/index.astro | oui | indexée | « prestataire ia » (90) | oui (« waimia » p. 1,7, 25 impr. ; requête de marque) · moy. 5,4 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue |
+| `/actualites` | p:actualites/index.astro | oui | indexée | aucune | non · moy. 8,8 (12 impr.) | inconnu (bespoke) | à juger · rôle : notoriété |
+| `/blog` | p:blog/index.astro | oui | indexée | aucune | non · moy. 24,2 (37 impr.) | inconnu (bespoke) | à juger · rôle : notoriété |
+| `/cas-clients` | p:cas-clients/index.astro | oui | indexée | aucune | non · moy. 23,4 (5 impr.) | inconnu (bespoke) | à juger · rôle : conversion |
+| `/cas-usages` | p:cas-usages/index.astro | oui | indexée | aucune | non · moy. 12,5 (16 impr.) | inconnu (bespoke) | à juger · rôle : conversion |
+| `/formations` | c:formations/index.json | oui | indexée | « formation ia » (9900) +4 | oui (« waimia » p. 1,6, 12 impr. ; requête de marque) · moy. 30,1 | 7 | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
+| `/implantations` | p:implantations/index.astro | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : conversion |
+| `/ressources` | p:ressources/index.astro | oui | indexée | aucune | non · moy. 17,8 (147 impr.) | inconnu (bespoke) | à juger · rôle : notoriété |
+| `/ressources/comparatifs` | p:ressources/comparatifs/index.astro | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : notoriété |
+| `/ressources/guides` | p:ressources/guides/index.astro | oui | indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : notoriété |
+| `/ressources/outils` | p:ressources/outils/index.astro | oui | indexée | aucune | non · moy. 23,6 (10 impr.) | inconnu (bespoke) | à juger · rôle : notoriété |
+| `/services` | p:services/index.astro | oui | indexée | « prestataire ia » (90) | oui (« waimia » p. 1,7, 25 impr. ; requête de marque) · moy. 5,4 | inconnu (bespoke) | à juger · top 10 : règle des 3 semaines maintenue · rôle : conversion |
 
 ### 4.25 remerciement (post-conversion) (3)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/bienvenue/contact` | p:bienvenue/contact.astro | non (exclue du sitemap par le filtre d'astro.config.mjs (/lp/, /bienvenue/)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
-| `/bienvenue/livre-blanc` | p:bienvenue/livre-blanc.astro | non (exclue du sitemap par le filtre d'astro.config.mjs (/lp/, /bienvenue/)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
-| `/bienvenue/newsletter` | p:bienvenue/newsletter.astro | non (exclue du sitemap par le filtre d'astro.config.mjs (/lp/, /bienvenue/)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
+| `/bienvenue/contact` | p:bienvenue/contact.astro | non (exclue du sitemap par le filtre d'astro.config.mjs (/lp/, /bienvenue/)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : conversion |
+| `/bienvenue/livre-blanc` | p:bienvenue/livre-blanc.astro | non (exclue du sitemap par le filtre d'astro.config.mjs (/lp/, /bienvenue/)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : conversion |
+| `/bienvenue/newsletter` | p:bienvenue/newsletter.astro | non (exclue du sitemap par le filtre d'astro.config.mjs (/lp/, /bienvenue/)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : conversion |
 
 ### 4.26 utilitaire (plan du site) (1)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/plan-du-site` | p:plan-du-site.astro | non (listée dans NOINDEX_SITEMAP_PATHS) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
+| `/plan-du-site` | p:plan-du-site.astro | non (listée dans NOINDEX_SITEMAP_PATHS) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : - |
 
 ### 4.27 autre (page bespoke) (2)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/ressources/exemples-landing-pages` | p:ressources/exemples-landing-pages.astro | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
-| `/ressources/templates-n8n` | p:ressources/templates-n8n.astro | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger |
+| `/ressources/exemples-landing-pages` | p:ressources/exemples-landing-pages.astro | oui | URL inconnue de Google | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : notoriété |
+| `/ressources/templates-n8n` | p:ressources/templates-n8n.astro | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · rôle : notoriété |
 
 ### 4.28 fichier non routé (préfixe _) (6)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `/_audit-site-web-intelligent` | p:_audit-site-web-intelligent.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:_audit-site-web-intelligent.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) |
-| `/_expertise-claude` | p:_expertise-claude.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:_expertise-claude.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) |
-| `/demonstrations/_index` | p:demonstrations/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:demonstrations/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) |
-| `/equipe/_index` | p:equipe/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:equipe/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) |
-| `/ressources/diagnostics/_index` | p:ressources/diagnostics/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:ressources/diagnostics/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) |
-| `/secteurs/_index` | p:secteurs/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:secteurs/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) |
+| `/_audit-site-web-intelligent` | p:_audit-site-web-intelligent.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:_audit-site-web-intelligent.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) · rôle : - |
+| `/_expertise-claude` | p:_expertise-claude.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:_expertise-claude.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) · rôle : - |
+| `/demonstrations/_index` | p:demonstrations/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:demonstrations/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) · rôle : - |
+| `/equipe/_index` | p:equipe/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:equipe/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) · rôle : - |
+| `/ressources/diagnostics/_index` | p:ressources/diagnostics/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:ressources/diagnostics/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) · rôle : - |
+| `/secteurs/_index` | p:secteurs/_index.astro | non (non servie : fichier préfixé _ ignoré par Astro (p:secteurs/_index.astro)) | hors liste | aucune | non · aucune impression (28 j) | inconnu (bespoke) | à juger · écartable (non servie) · rôle : - |
 
 ## 5. Constats chiffrés (section 3 bis du goal)
 
@@ -705,7 +710,7 @@ Requêtes les plus servies par plusieurs pages (impressions cumulées sur 28 jou
 
 ### 5.2 Pages indexables sans requête cible, et requêtes sans page
 
-**124 pages indexables sur 335** n'ont aucune requête cible dans `keywords.json` (`indexables_sans_kw` : indexable = `oui`, jointure sur la route servie ; commande B4). Répartition :
+**124 pages indexables sur 335** (liste de production ; 126 sur 339 sur le sitemap du build, les 2 guides ajoutés n'ayant pas de requête, B8) n'ont aucune requête cible dans `keywords.json` (`indexables_sans_kw` : indexable = `oui`, jointure sur la route servie ; commande B4). Répartition :
 
 | Type | Indexables | Sans requête cible |
 | --- | --- | --- |
@@ -764,12 +769,12 @@ Requêtes les plus servies par plusieurs pages (impressions cumulées sur 28 jou
 | `/blog/chatgpt-dots-europe-disponibilite` | non (non servie : 301 vers /ressources/guides/chatgpt-dots (src/data/depublished.ts:90) ; page absente de site-pages) | 1 : « chatgpt dots europe » |
 | `/blog/chatgpt-shopping-e-commerce` | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:114)) | 1 : « chatgpt shopping » |
 | `/blog/claude-for-manufacturing-pme` | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:120)) | 1 : « claude for manufacturing » |
-| `/blog/gemini-agent-minis-workspace-pme` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | 1 : « gemini agent minis workspace » |
+| `/blog/gemini-agent-minis-workspace-pme` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) ; servie dans le sitemap du build de `main` e806be08 (B8) | 1 : « gemini agent minis workspace » |
 | `/blog/ia-artisan-batiment` | non (non servie : 301 vers /secteurs/batiment (src/data/depublished.ts:112)) | 1 : « ia artisan bâtiment » |
 | `/blog/ia-e-commercant` | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:113)) | 1 : « ia e-commerçant » |
 | `/blog/ia-pme-industrielle` | non (non servie : 301 vers /secteurs/industrie-logistique (src/data/depublished.ts:119)) | 1 : « ia pme industrielle » |
 | `/blog/ia-sav-pme` | non (non servie : 301 vers /cas-usages/support-sav (src/data/depublished.ts:95)) | 1 : « ia sav pme » |
-| `/blog/questionnaire-securite-portail-achat` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) | 1 : « questionnaire sécurité portail fournisseur » |
+| `/blog/questionnaire-securite-portail-achat` | inconnu (absente du sitemap GSC du 11/12, aucun noindex ni redirection trouvé à la source) ; servie dans le sitemap du build de `main` e806be08 (B8) | 1 : « questionnaire sécurité portail fournisseur » |
 | `/blog/workflow-ia-exemples-pme` | non (non servie : 301 vers /services/automatisations (src/data/depublished.ts:97)) | 1 : « workflow ia » |
 | `/ressources/guides/ai-act-pme-calendrier` | non (non servie : 301 vers /blog/ai-act-pme-utilisatrice-ia (src/data/depublished.ts:101)) | 2 : « ai act » |
 | `/ressources/guides/claude-finance-pme` | non (non servie : 301 vers /cas-usages/finance-comptabilite (src/data/depublished.ts:96)) | 1 : « claude finance » |
@@ -905,15 +910,16 @@ Pages vues par GSC sur 28 jours et absentes du registre : 3 (`gsc_pages_unmatch
 
 - **Pas de version EN servie** : `astro.config.mjs:160` déclare un site monolingue FR (« le miroir /en n'existe pas : /en répond 404 ») et `src/pages/` n'a aucun dossier `en/`. Les JSON portent pourtant des champs `*_en`. Les critères « hreflang FR/EN » et « FR et EN complets » de la grille (section 2 du goal) n'ont donc pas de page EN à juger tant que cette décision n'est pas levée (commande B6).
 - **Pages noindex dans la source** : 31 (`seo.noindex = true`) : `/blog/automatisation-processus-metiers-pme`, `/blog/chatbot-rh-pme`, `/blog/chatgpt-shopping-e-commerce`, `/blog/claude-extension-chrome`, `/blog/claude-for-manufacturing-pme`, `/blog/claude-max-ou-team-petite-equipe`, `/blog/ia-artisan-batiment`, `/blog/ia-e-commercant`, `/blog/ia-pme-industrielle`, `/blog/ia-rh-pme`, `/blog/ia-sav-pme`, `/blog/landing-page-qui-convertit-methode-2026`, `/blog/webflow-vs-wordpress-vs-site-code-ia-2026`, `/blog/workflow-ia-exemples-pme`, `/demonstrations/site-web-intelligent`, `/lp/hub`, `/lp/implementation-ia`, `/lp/logiciel-metier`, `/lp/site-web-intelligent`, `/lp/systeme-acquisition`, `/lp/systeme-ia-marketing`, `/lp/visibilite-google-ia`, `/ressources/guides/ai-act-pme-calendrier`, `/ressources/guides/claude-finance-pme`, `/ressources/guides/claude-tpe`, `/ressources/guides/combien-coute-un-agent-ia-pme`, `/ressources/guides/deepseek`, `/ressources/guides/grok`, `/ressources/outils/score-maturite-ia`, `/secteurs/agence`, `/services/template-service-ref`.
-- **Pages hors sitemap sans raison trouvée** (`inconnu`) : 2 : `/blog/gemini-agent-minis-workspace-pme`, `/blog/questionnaire-securite-portail-achat` ; absentes de la liste de production du 11/12, raison non trouvée (règle P4 des actualités ou publication plus récente que la liste).
+- **Pages hors sitemap sans raison trouvée** (`inconnu`) : 2 selon l'annexe A : `/blog/gemini-agent-minis-workspace-pme`, `/blog/questionnaire-securite-portail-achat` ; absentes de la liste de production de 06:53. Raison trouvée ensuite : publication plus récente que la liste ; les deux sont dans le sitemap du build de `main` e806be08 (B8) et leur ligne de la section 4 est passée à `oui` à la main (section 6).
 - **Concentration des requêtes** : pages visées par le plus de requêtes : `/services/consultant-ia-claude` (14), `/` (13), `/services/systemes-operationnels-ia` (11), `/ressources/guides/claude-fonctionnalites-pme` (11), `/services/agents-ia` (10), `/services/agent-support-client` (9).
 - **Pages composables mesurées** : 188 lignes ont un tableau `sections` JSON (sections moyennes : 14,1) ; 200 pages sont rendues par modèle ou bespoke (nombre de sections inconnu).
 
 ## 6. Limites
 
-- `site-pages.generated.ts` n'est pas le sitemap servi : il a été corrigé en 1.1 par recoupement avec le sitemap de production. Le recompte sur le sitemap du build se fera au premier build du goal ; tout écart avec la liste GSC (335 URL, dont 4 apparues en première vue le 11/12) y sera relevé.
+- **Lignes écrites à la main le 11/12** (le script de l'annexe A ne les produit pas encore : il lit la liste de production de 06:53) : ajout de `/ressources/guides/ia-image-entreprise` et `/ressources/guides/ia-video-entreprise` (PR #382, JSON sans `noindex`, 16 et 15 sections) ; passage de `inconnu` à `oui` de `/blog/gemini-agent-minis-workspace-pme` et `/blog/questionnaire-securite-portail-achat`. Source : sitemap du build de `main` e806be08 (`.worktrees/audit-visuel/dist/client/sitemap-0.xml`, 339 URL, commande B8). Comptes changés à la main en conséquence : section 2 (lignes, sitemap du build, indexables, sans requête), section 3 (guide, billet de blog, actualité), en-tête de 4.10, introduction de la section 4, phrases de 5.2 et de 5.8, commande B8. Les tableaux dérivés de la section 5 (5.2 par type, 5.6, 5.7) restent ceux de l'annexe A, sur la liste de production.
+- `site-pages.generated.ts` n'est pas le sitemap servi : il a été corrigé en 1.1 par recoupement avec le sitemap de production. Recompté sur le sitemap du build de `main` e806be08 (B8) : 339 URL, les 335 de la liste GSC plus 4 pages publiées le 11/12, toutes au registre (première puce).
 - La liste GSC est la production à 06:53 UTC le 11/12/2026, pas le HEAD du worktree `goal-excellence` (à jour de `origin/main`) : une page fusionnée après la dernière mise en production peut manquer.
-- Indexable = présence dans le sitemap (le garde `sitemapHygiene` filtre noindex, redirection et canonical) ; aucun HTML bâti n'a été relu (pas de build autorisé ici). Les 2 pages « inconnu » restent à trancher au premier build.
+- Indexable = présence dans le sitemap (le garde `sitemapHygiene` filtre noindex, redirection et canonical) ; aucun HTML bâti n'a été relu ; seul le sitemap d'un build existant l'a été (B8). Les 2 pages « inconnu » de l'annexe A sont tranchées par lui (première puce) : il n'en reste aucune.
 - GSC : 28 jours, requêtes anonymisées absentes, positions moyennes sur impressions faibles. Une page « non » top 10 peut l'être sur une fenêtre plus longue. La fenêtre n'est pas celle du « 1re sur P04 » du goal.
 - Nombre de sections : compte du JSON ; la route injecte des sections (sources, tunnel, appel rapide), donc JSON différent du HTML. Pages par modèle (secteur, cas client, blog, LP) : conditions `when` des slots non évaluées, donc inconnu.
 - CTA : mesuré sur le JSON (premier `cta_primary`, dernier bloc CTA) ; pages bespoke non extraites. Étape de funnel : proposition de départ, validée à l'étape 2.
@@ -1907,6 +1913,8 @@ print(len(n))
 PY
 # B6. aucune route EN
 ls src/pages | grep -c '^en$'; grep -n "monolingue" astro.config.mjs
+# B8. sitemap du build de main e806be08 (worktree audit-visuel) : URL, URL hors lignes « oui » de la section 4, sans requête cible ; attendu 339 0 126
+python3 -c "import json,re;S={u.replace('https://waimia.com','').rstrip('/') or '/' for u in re.findall(r'<loc>([^<]+)</loc>',open('/Users/simonberos/waimia-web/.worktrees/audit-visuel/dist/client/sitemap-0.xml').read())};R=set(re.findall(r'^\| \x60([^\x60]+)\x60 \| [cp]:[^|]+ \| oui',open('docs/state/30-registre-excellence.md',encoding='utf-8').read(),re.M));t={(x['target'].rstrip('/') or '/') for x in json.load(open('docs/seo/keywords.json'))['keywords'] if x['target']};print(len(S),len(S-R),len(S-t))"
 # B7. contrôle du fichier : tiret cadratin (attendu 0)
 python3 -c "print(open('docs/state/30-registre-excellence.md',encoding='utf-8').read().count(chr(0x2014)))"
 ```
