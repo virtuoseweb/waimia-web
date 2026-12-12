@@ -1,6 +1,6 @@
 ---
 // Route · /blog/<slug> · article éditorial · « template-as-data » (décision nuit 0018).
-// Le CONTENU vit dans les données (JSON `body_sections[0].html_fr` pré-rendu + `headings`),
+// Le CONTENU vit dans les données (JSON `body_sections[*].html_fr` pré-rendu + `headings`),
 // la DÉFINITION du template dans `src/lib/templates/essay.ts` (séquence + mappings). La route
 // se limite à : charger le JSON, dériver le contexte cross-entry, appeler `buildEssayProps`,
 // rendre `EssayTemplate` (bespoke, PARTAGÉ avec /ressources/outils, inchangé). Le corps FR
@@ -68,7 +68,8 @@ const d = entry.data;
 const lang = 'fr' as const;
 
 // Corps FR pré-rendu (template-as-data) : le markdown MDX legacy est devenu une donnée.
-const bodyHtml = d.body_sections?.[0]?.html_fr ?? '';
+// Toutes les sections editorial-prose, dans l'ordre (un billet peut en porter plusieurs).
+const bodyHtml = (d.body_sections ?? []).map((s) => s.html_fr ?? '').join('\n');
 const headings = d.headings ?? [];
 
 // Actualité : date ET heure (Paris) ; billet évergreen : date seule.
