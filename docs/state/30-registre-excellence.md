@@ -399,7 +399,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/ressources/diagnostics/referent-ia` | c:diagnostics/referent-ia.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:53)) | hors liste | aucune | non · aucune impression (28 j) | 11 | à juger · écartable (non servie) · rôle : - |
 | `/ressources/diagnostics/site-web-intelligent` | c:diagnostics/site-web-intelligent.json | non (non servie : 301 vers /ressources/diagnostics/maturite-ia (src/data/depublished.ts:54)) | hors liste | aucune | non · aucune impression (28 j) | 10 | à juger · écartable (non servie) · rôle : - |
 
-### 4.14 billet de blog (115)
+### 4.14 billet de blog (116)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -434,6 +434,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/blog/chatgpt-pro-ou-business-petite-equipe` | c:blog/chatgpt-pro-ou-business-petite-equipe.json | oui | indexée | « chatgpt pro ou business » (n.m.) +3 | non · moy. 6,6 (48 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/chatgpt-shopping-e-commerce` | c:blog/chatgpt-shopping-e-commerce.json | non (non servie : 301 vers /secteurs/e-commerce (src/data/depublished.ts:114)) | hors liste | « chatgpt shopping » (260) | non · moy. 22,9 (37 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
 | `/blog/claude-chatgpt-mistral-offres-equipe` | c:blog/claude-chatgpt-mistral-offres-equipe.json | oui | indexée | « claude team vs chatgpt business » (n.m.) | non · moy. 6,1 (9 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/claude-code-gitlab-ci` | c:blog/claude-code-gitlab-ci.json | oui (JSON publié le 12/12 par la routine SEO, commit ab1289b2, sans `noindex` ; ligne écrite à la main le 12/12, sans build) | hors liste | « claude code gitlab » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/claude-code-skills` | c:blog/claude-code-skills.json | oui | indexée | « claude code skills » (1000) +1 | non · moy. 10,5 (132 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/claude-cowork-vs-claude-code` | c:blog/claude-cowork-vs-claude-code.json | oui | détectée non indexée | aucune | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/claude-cowork-windows` | c:blog/claude-cowork-windows.json | oui | indexée | « claude cowork windows » (590) | non · moy. 8,5 (13 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
@@ -519,7 +520,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/blog/workflow-erreur-n8n-ia` | c:blog/workflow-erreur-n8n-ia.json | oui | détectée non indexée | « n8n error workflow » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/workflow-ia-exemples-pme` | c:blog/workflow-ia-exemples-pme.json | non (non servie : 301 vers /services/automatisations (src/data/depublished.ts:97)) | hors liste | « workflow ia » (210) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · écartable (non servie) · rôle : - |
 
-### 4.15 actualité (17)
+### 4.15 actualité (18)
 
 | Route | Fichier source | Indexable | Google | Requête cible | Top 10 GSC | Sections | État |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -536,6 +537,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 | `/blog/fiche-entreprise-chatgpt-business-hub` | c:blog/fiche-entreprise-chatgpt-business-hub.json | oui | indexée | « fiche entreprise chatgpt » (n.m.) | non · moy. 34,9 (98 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/gemini-agent-minis-workspace-pme` | c:blog/gemini-agent-minis-workspace-pme.json | oui (sitemap du build de `main` e806be08, 11/12, commande B8 ; ligne écrite à la main, section 6 ; absente de la liste de production de 06:53) | hors liste | « gemini agent minis workspace » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/gpt-6-2-astra-sol-pme` | c:blog/gpt-6-2-astra-sol-pme.json | oui | détectée non indexée | « gpt-6.2 » (n.m.) +1 | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
+| `/blog/gpt-6-3-astra-pme` | c:blog/gpt-6-3-astra-pme.json | oui (JSON publié le 12/12 par la routine SEO, commit ab1289b2, sans `noindex` ; ligne écrite à la main le 12/12, sans build) | hors liste | « gpt-6.3 astra » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/hermes-agent-v0-22-modeles-locaux-connecteurs` | c:blog/hermes-agent-v0-22-modeles-locaux-connecteurs.json | oui | indexée | « hermes agent v0.22 » (n.m.) | non · moy. 4,0 (6 impr.) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/n8n-3-stable-migration` | c:blog/n8n-3-stable-migration.json | oui | URL inconnue de Google | « n8n 3 » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
 | `/blog/n8n-self-healing-workflows` | c:blog/n8n-self-healing-workflows.json | oui | URL inconnue de Google | « n8n self-healing » (n.m.) | non · aucune impression (28 j) | inconnu (modèle essay, slots conditionnels non évalués) | à juger · rôle : notoriété |
