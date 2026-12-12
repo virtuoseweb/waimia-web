@@ -38,7 +38,7 @@ Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sa
 | Contenu | Directive 04 : voix de Simon, aucune trace de fabrication, typographie française | `check-ai-tells`, `check-no-emdash` |
 | Contenu | Aucun fait, chiffre, client ou prix inventé ; chaque fait a sa source | relecture du juge contre les sources |
 | Contenu | Les champs `_en` du JSON restent cohérents avec le français (le site est servi en français seulement) | relecture du juge |
-| Marketing | Un CTA principal accordé à l'étape du funnel (découverte vers lead magnet, considération vers audit gratuit, décision vers tarifs ou contact) | relecture du juge, carte du funnel (section 4) |
+| Marketing | Un CTA principal accordé à l'étape du funnel (découverte vers lead magnet, considération vers audit gratuit, sauf les contenus, qui gardent l'appel de 15 min de D31 (R1, 03/12), décision vers tarifs ou contact) | relecture du juge, carte du funnel (section 4) |
 | Marketing | Preuve sur toute page commerciale : cas client réel ou étude de cas du marché sourcée | `src/content/cases/`, pages secteurs |
 | Marketing | Objection principale traitée, prix canoniques, aucun lien Cal payant | `check-pricing`, recherche `cal.com` |
 | Marketing | Le formulaire ou le lead magnet de la page aboutit | e2e sur le build servi, test de livraison (faux Resend) |
