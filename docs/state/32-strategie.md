@@ -1006,7 +1006,7 @@ Recouvrement de title ou de H1 sans impression : quand le title ou le H1 servi d
 | `claude en panne` | n.m. | `/ressources/guides/claude-en-panne` | ajouter | - | 31-, I.3 (S7) |
 | `formation ia dirigeant` | 100 | `/formations/ia-entreprise` | ajouter | - | 31-, P05 ; requête principale de la page (2.4) |
 | `ia marketing` | 450 | `/services/ia-marketing` | ajouter | - | pack du 6/12, `docs/state/25-keywords-en-attente.json` (K8) ; 31-, P05 K1 ; Q22 |
-| `agent vocal ia` | n.m. | `/services/agent-vocal-ia` | ajouter | - | 31-, K.3.1 ; Q21 |
+| `agent vocal ia` | n.m. | `/services/agent-vocal-ia` | ajouter | - | sous-grappe « agent vocal » de K.3.1 (`31-recos-ahrefs-semrush.md:133`), requête exacte prise de la route `/services/agent-vocal-ia` ; Q21 |
 | `combien coûte un projet ia` | n.m. | `/ressources/guides/cout-projet-ia-pme` | ajouter | - | S45 (`docs/seo/table-requetes-par-page.csv`) |
 | `waimia` | n.m. | `/` | ajouter | - | requête de marque : GSC la montre sur 12 pages en 28 jours (registre 5.1) |
 | `wimea` | 260 | `/` | ajouter | - | 31-, I.1 (S32) ; à écrire au lot P1 (mots absents de la page) |
@@ -1199,7 +1199,7 @@ Proposition pour chaque page de la liste du registre 5.2, plus les deux guides p
 | `/services/prospection-linkedin` | `prospection linkedin` | n.m. | S45 |
 | `/services/shopify` | `agence shopify` | n.m. | S45 |
 | `/services/social-selling-ia` | `social selling ia` | n.m. | carte S65 |
-| `/services/agent-vocal-ia` | `agent vocal ia` | n.m. | ajouter (section 2.2) : 31-, K.3.1 ; Q21 |
+| `/services/agent-vocal-ia` | `agent vocal ia` | n.m. | ajouter (section 2.2) : sous-grappe « agent vocal » de K.3.1 (`31-recos-ahrefs-semrush.md:133`), requête exacte prise de la route ; Q21 |
 | `/services/developpement-sur-mesure` | `développement logiciel sur mesure` | 1 300 | recibler (section 2.2) : page créée pour cette famille (R2 E2, `24-tri-R2.tsv`) ; « logiciel sur mesure » (1 000) et « développement sur-mesure » (700) en secondaires |
 | `/services/erp-crm-sur-mesure` | `erp sur mesure` | 350 | R2 E5 ; « crm sur mesure » reste au comparatif (31-, I.2) |
 | `/services/ia-marketing` | `agence ia marketing` | 110 | recibler (section 2.2) : pilier IA marketing (Q22) ; GSC la classe sur `/secteurs/agence`, noindex (64,6) |
@@ -1924,16 +1924,16 @@ Un critère est prouvé quand une mutation connue fait rougir son instrument. Si
 | 1 | SEO | Requête cible unique, dans un title de 60 caractères au plus (« Une requête cible par page », `29-goal-excellence-pages.md:24`), le H1 et les 100 premiers mots | sur le site : `scripts/check-requete-page.mjs`, à écrire au lot L0 ; sur ce fichier : relecture de 1.3, 2.2 et 2.6 contre `keywords.json`, le registre et GSC | requête doublée, cible redirigée, collision ; requête retirée du H1 ; title de 61 caractères | `check-requete-page.mjs` : non jouée (n'existe pas encore) ; relecture, non prouvé (étalonnage L0). Écart déclaré : `s90-measure.py` lit la colonne `final` de S45 (`tasks/goal-seo-scratch-0712/s90-measure.py`, hors suivi git, dans le dossier principal du dépôt), pas la table 2.2 ; sur 302 lignes de S45 avec une requête finale, 135 diffèrent de la requête principale de 1.3, dont 2 interdites par A-D15 (« agence no code marseille », « agence airtable bordeaux ») : mesure dans le bloc ci-dessous. Son verdict ne vaut donc pas pour le critère 1 tant que L0 n'a pas livré l'instrument qui lit 2.2 |
 | 2 | SEO | Description ≤ 160, canonical, sitemap | `check-head`, `check-seo`, `check-sitemap` | description de 161 caractères | jouée sur une copie du `dist/client` du build de `main` e806be08 (worktree `audit-visuel` ; ce n'est pas un build de la branche), clonée par `cp -c -R` dans un dossier temporaire avec les scripts et leurs imports ; l'original n'est pas touché (empreinte du fichier muté identique avant et après) ; recette, commandes et sorties dans le bloc des instruments ci-dessous : `node scripts/check-head.mjs` rend le code 0 sur 339 pages, puis le code 1 quand la description de `/ressources/guides/ia-image-entreprise` passe à 161 caractères (« 161 caractères (max 160) »), puis 0 une fois la page restaurée |
 | 3 | SEO | JSON-LD valide, sans doublon | `check-jsonld`, compte de `"@type"` | second FAQPage | jouée sur une copie du `dist/client` du build de `main` e806be08 (worktree `audit-visuel` ; ce n'est pas un build de la branche), clonée par `cp -c -R` dans un dossier temporaire avec les scripts et leurs imports ; l'original n'est pas touché (empreinte du fichier muté identique avant et après) ; recette, commandes et sorties dans le bloc des instruments ci-dessous : `node scripts/check-jsonld.mjs` rend le code 0 sur 339 pages, puis le code 1 quand le bloc FAQPage de `/ressources/guides/ia-image-entreprise` est doublé (« 2 blocs FAQPage sur la page (1 attendu) »), puis 0 une fois la page restaurée |
-| 4 | SEO | « Chaque recommandation Ahrefs et Semrush qui vise la page (pack Drive, `docs/seo/semrush/`) est appliquée, ou écartée avec sa raison sourcée » (`29-goal-excellence-pages.md:27`) | contrôle R (annexe B), registre 31- : chaque recommandation « à faire » (15) a sa ligne en 6.3 au libellé exact, chaque recommandation « à vérifier » (20) a la sienne en 6.4 avec un statut final sourcé, au statut « écartée » ou à des lots qui existent en 6.2, et une ligne « écartée » porte une raison avec une source (Qn présente dans 25-, Dn de R1, `fichier:ligne` ou `NN-:ligne`) ; la justesse de la raison se juge à la main (table des promesses) | recommandation retirée du rattachement ; libellé changé ; raison vidée sur une ligne écartée ; question inexistante en raison ; ligne « bloquée » ; lot inexistant ; recommandation « à vérifier » sans ligne, laissée « à vérifier », écartée sans source ou à un lot inexistant en 6.4 ; lot caché dans 6.2 (commentaire, bloc de code) ; balise HTML dans une cellule ; ligne de 31- ou de 25- cachée, statut de 31- dans une balise | jouées (F16, F88, F102, F103, F104, F105, F116 à F120, F125, F127 à F130, F133, F134, F136, F138, F140, F141, F143, F148, F150 à F152) ; témoins verts (T5, T6, T7, T9, T11) |
+| 4 | SEO | « Chaque recommandation Ahrefs et Semrush qui vise la page (pack Drive, `docs/seo/semrush/`) est appliquée, ou écartée avec sa raison sourcée » (`29-goal-excellence-pages.md:27`) | contrôle R (annexe B), registre 31- : chaque recommandation « à faire » (15) a sa ligne en 6.3 au libellé exact, chaque recommandation « à vérifier » (20) a la sienne en 6.4 avec un statut final sourcé, au statut « écartée » ou à des lots qui existent en 6.2, et une ligne « écartée » porte une raison avec une source (Qn présente dans 25-, Dn de R1, `fichier:ligne` ou `NN-:ligne`) ; la justesse de la raison se juge à la main (table des promesses) | recommandation retirée du rattachement ; libellé changé ; raison vidée sur une ligne écartée ; question inexistante en raison ; ligne « bloquée » ; lot inexistant ; recommandation « à vérifier » sans ligne, laissée « à vérifier », écartée sans source ou à un lot inexistant en 6.4 ; lot caché dans 6.2 (commentaire, bloc de code) ; balise HTML dans une cellule ; ligne de 31- ou de 25- cachée, statut de 31- dans une balise ; ligne de 31- que GFM met dans la table sans barre en tête ; nœud refusé dans une cellule lue (html, lien titré, `linkReference`, `image`, `imageReference`) ; analyseur GFM introuvable | jouées (F16, F88, F102, F103, F104, F105, F116 à F120, F125, F127 à F130, F133, F134, F136, F138, F140, F141, F143, F148, F150 à F152, F159, F160, F162 à F166, F172, F174) ; témoins verts (T5, T6, T7, T9, T11, T13) |
 | 5 | SEO | 3 sources entrantes, sortants vers pilier et service | `check-entrants-contextuels`, `check-tunnels`, `check-silos` ; table 4.3 | page à 2 sources | jouée sur `juger` (sortie ci-dessous) ; `check-silos` lancé ; `check-tunnels` non jouée |
 | 6 | GEO | Réponse directe de 40 à 60 mots | `check-page-rhythm` (`directAnswerWords`) pour les pages de la recette ; relecture ailleurs (piège de l'étalonnage) | réponse ramenée à 5 mots ; réponse directe absente | jouées sur `assessPage` (sortie ci-dessous : « réponse directe de 5 mots » et « bloc « reponse-directe » absent ») |
 | 7 | GEO | Faits datés et sourcés, tableau quand on compare | relecture ; variante « sources » à créer (section 3.16, lot L9c) | fait daté sans source | relecture, non prouvé (étalonnage L0) ; instrument outillé après L9c |
 | 8 | GEO | Auteur, date, entité | HTML servi, JSON-LD (`check-jsonld`) | auteur retiré | jouée sur la même copie du `dist/client` de `main` e806be08 que les lignes 2 et 3 (recette et sorties dans le bloc des instruments ci-dessous) : `node scripts/check-jsonld.mjs` rend le code 1 quand `author` est retiré de l'Article de `/ressources/guides/ia-image-entreprise` (« propriété « author » manquante »), puis 0 une fois la page restaurée ; la date et l'entité restent en relecture |
 | 9 | GEO | FAQ de questions réelles | relevé GSC, aperçus IA, `geo-tracking.csv` | question inventée | relecture, non prouvé (étalonnage L0) |
-| 10 | Design | GF-1 à 1440 et 390×844 | captures, styles calculés | élément à `opacity: 0`, débordement | non jouée (pas de navigateur dans ce lot) |
-| 11 | Design | CTA du hero au-dessus de la ligne de flottaison | `getBoundingClientRect` à 390×844 | hero allongé | non jouée |
+| 10 | Design | GF-1 à 1440 et 390×844 | captures, styles calculés | élément à `opacity: 0`, débordement | jouée par la refonte visuelle (annexe C : mutation `gf1` et `debord` sur g1-make, exit 1, « débordement horizontal 560 px », `33-refonte-visuelle.md:1258`) |
+| 11 | Design | CTA du hero au-dessus de la ligne de flottaison | `getBoundingClientRect` à 390×844 | hero allongé | jouée par la refonte visuelle (annexe C : critère `cta`, exit 1 sur la page de remerciement, « aucun CTA de tête », `33-refonte-visuelle.md:1265` ; critère `banniere`, exit 1 sur la page secteur, CTA sous le bandeau, bas 865 et haut 833, `33-refonte-visuelle.md:1266`) |
 | 12 | Design | Sections du catalogue, rythme, illustration propre. Exemptions, réservées aux organisms qui portent un comportement : organism ContactConversion (calendrier de réservation `SITE.cal` de `/contact`), organism ContactForm (formulaire de `/contact`). Tout autre organism des tables du chapitre 3 passe au catalogue : Hero et BookSession de l'accueil (3.1), AuditHero de la page audit (3.3) | `check-page-rhythm`, `check-hero-illustrations`, `check:section-modules` | FAQ retirée | jouée sur `assessPage` (sortie ci-dessous) ; autres non jouées |
-| 13 | Design | Contraste AA, cibles tactiles, clavier | skill `design:accessibility-review` | texte à contraste insuffisant | relecture, non prouvé (étalonnage L0) |
+| 13 | Design | Contraste AA, cibles tactiles, clavier | skill `design:accessibility-review` | texte à contraste insuffisant | contraste et cibles joués par la refonte visuelle (annexe C : critère `contraste`, exit 1 sur la page secteur, « Formulation de la source », `33-refonte-visuelle.md:1269` ; critère `cibles`, exit 1 sur la page légale, « sans l'espacement de 2.5.8 », `33-refonte-visuelle.md:1272`) ; clavier : relecture, non prouvé (étalonnage L0) |
 | 14 | Contenu | Directive 04, typographie | `check-ai-tells`, `check-no-emdash` | tic d'écriture ; tiret cadratin | `scanText` jouée ; `check-no-emdash` lancé, mutation non jouée |
 | 15 | Contenu | Aucun fait inventé | relecture contre les sources | chiffre inventé | relecture, non prouvé (étalonnage L0) |
 | 16 | Contenu | Champs `_en` cohérents | relecture | `_en` divergent | relecture, non prouvé (étalonnage L0) |
@@ -1942,8 +1942,8 @@ Un critère est prouvé quand une mutation connue fait rougir son instrument. Si
 | 19 | Marketing | Objection, prix canoniques, aucun Cal payant | objection : bloc `faq-accordion` présent (`assessPage` sur les pages de la recette) et objection principale en premier (relecture, piège de l'étalonnage) ; prix : `check-pricing` ; Cal : recherche `cal.com` sur le build | objection absente (FAQ retirée) ; prix modifié ; lien payant | objection : jouée sur `assessPage` (« bloc « faq » absent ») ; `check-pricing` lancé, mutation non jouée ; Cal : non jouée |
 | 20 | Marketing | Le formulaire ou le lead magnet aboutit | e2e sur le build servi, faux Resend | route d'API cassée | non jouée |
 | 21 | Design | « La page atteint la cible de la fiche de son type » dans `33-refonte-visuelle.md` (`29-goal-excellence-pages.md:37`) | captures du build servi à 1440 et 390×844, fiche du type dans 33-, `verifie.mjs` de 33- ; juge de style | photo absente sous le CTA d'une page dont la fiche la demande | jouée par 33-, pas par ce document : « photo de Simon à 8821 px du CTA », exit 1 sur l'accueil (`33-refonte-visuelle.md:1282`) ; le reste de la fiche : relecture sur captures |
-| 22 | SEO | « Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page » (`29-goal-excellence-pages.md:45`) | contrôle K (annexe B) : liste de 2.7 recalculée sur la base W50 ; sur le site, après chaque fusion : script (7) de L0 sur l'export de la semaine | page cannibalisée retirée de 2.7 ; page non cannibalisée ajoutée ; autre page ajoutée à une ligne ; compte de l'en-tête ; ligne doublée et contradictoire ; en-tête à deux comptes ; ligne sans barre en tête, indentée, détachée ou sans backticks ; table cachée ou copie visible faussée ; ligne de 1.3 cachée, sans backticks ou balisée ; `</details>` collé au titre suivant ; page du registre cachée ; autre page dans une balise | K jouée (F92, F106, F107, F108, F111, F112, F113, F121, F122, F124, F126, F131, F137, F144, F146, F147, F149, F153, F155) ; témoins verts (T1, T2, T8, T10, T12) ; script : non jouée (n'existe pas encore) |
-| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : tranches, médianes et liste nominative de 2.8 recalculées sur la base W50 (règle de repli tant que la médiane vaut 0) ; sur le site, après chaque fusion : script (7) de L0 ; registre | page désignée retirée de 2.8 ; page non désignée ajoutée ; impressions modifiées ; compte d'une tranche modifié ; lot hors P1 à P5 ; ligne doublée ; seconde phrase de tranche ; ligne sans barre en tête ; table cachée ou copie visible faussée ; ligne de 6.2 cachée ou sans barre en tête ; lot de 2.8 dans une balise ; cellule du registre balisée | Z jouée (F93, F96, F97, F109, F110, F114, F115, F123, F132, F135, F139, F142, F145, F154, F156) ; témoins verts (T3, T4) ; script : non jouée (n'existe pas encore) |
+| 22 | SEO | « Aucune autre page du site ne reçoit d'impressions GSC sur la requête cible de la page » (`29-goal-excellence-pages.md:45`) | contrôle K (annexe B) : liste de 2.7 recalculée sur la base W50 ; sur le site, après chaque fusion : script (7) de L0 sur l'export de la semaine | page cannibalisée retirée de 2.7 ; page non cannibalisée ajoutée ; autre page ajoutée à une ligne ; compte de l'en-tête ; ligne doublée et contradictoire ; en-tête à deux comptes ; ligne sans barre en tête, indentée, détachée ou sans backticks ; table cachée ou copie visible faussée ; ligne de 1.3 cachée, sans backticks ou balisée ; `</details>` collé au titre suivant ; page du registre cachée ; autre page dans une balise ; route en code à espaces ; nœud `delete` ou lien titré dans une cellule lue ; seconde table sous le titre ; analyseur GFM introuvable | K jouée (F92, F106, F107, F108, F111, F112, F113, F121, F122, F124, F126, F131, F137, F144, F146, F147, F149, F153, F155, F161, F167, F168, F170, F175) ; témoins verts (T1, T2, T8, T10, T12) ; script : non jouée (n'existe pas encore) |
+| 23 | SEO | « Title et description écrits pour le clic » (`29-goal-excellence-pages.md:46`) | contrôle Z (annexe B) : tranches, médianes et liste nominative de 2.8 recalculées sur la base W50 (règle de repli tant que la médiane vaut 0) ; sur le site, après chaque fusion : script (7) de L0 ; registre | page désignée retirée de 2.8 ; page non désignée ajoutée ; impressions modifiées ; compte d'une tranche modifié ; lot hors P1 à P5 ; ligne doublée ; seconde phrase de tranche ; ligne sans barre en tête ; table cachée ou copie visible faussée ; ligne de 6.2 cachée ou sans barre en tête ; lot de 2.8 dans une balise ; cellule du registre balisée ; phrases de tranche dans un titre de lien ou une balise ; note de bas de page dans une cellule ; second titre 6.2 ; cellule du registre dans un lien titré ; seconde phrase de tranche à majuscule ; analyseur GFM introuvable | Z jouée (F93, F96, F97, F109, F110, F114, F115, F123, F132, F135, F139, F142, F145, F154, F156, F157, F158, F169, F171, F173, F176, F177) ; témoins verts (T3, T4) ; script : non jouée (n'existe pas encore) |
 
 Sorties des instruments du dépôt (lecture seule, 11/12/2026), commandes imprimées en entier. Ces sorties sont figées : la commande `has()` lit `s90-measure.py`, hors suivi git, dans le dossier principal du dépôt ; elle ne se rejoue pas sur un clone, et l'annexe B n'en dépend pas. Une seule retouche : dans la sortie de `check-no-emdash`, le tiret cadratin réel qui suit « PASS » est noté « [U+2014] », pour que ce fichier n'en contienne aucun.
 
@@ -2249,19 +2249,21 @@ Tous les autres contrôles du script (P1 à P6, Q1 à Q8, V, W, L, M, T, C, H, C
 
 ### Table des promesses
 
-Rendu des blocs lus par R (6.2, 6.3, 6.4), K (1.3, 2.7) et Z (2.8, 6.2), vérifié par chacun avant la forme : le corps du document compte une seule ligne de titre qui commence par le numéro du bloc, au libellé canonique (« ### 1.3 Place de chaque page (N lignes) », « ### 2.7 Cannibalisation GSC, base W50 (N pages) », « ### 2.8 Title et description pour le clic, base W50 (N pages) », « ### 6.2 Lots », « ### 6.3 Rattachement des 15 recommandations « à faire » », « ### 6.4 Statut final des 20 recommandations « à vérifier » ») ; ce titre est rendu, et le bloc qu'il ouvre est le même dans le texte brut et dans le texte rendu (en 1.3, les deux lignes `<details><summary>Table complète</summary>` et `</details>`, et elles seules, sont lues comme des lignes vides, ici comme dans la forme), émulé en Python au sens de CommonMark (lignes de commentaire HTML, de bloc HTML de type 1 à 7, de bloc de code clôturé ou indenté retirées) ; aucun titre setext ne porte le numéro. Limite de l'émulation : un bloc HTML de type 7 ou un code indenté est supposé commencer dès que la ligne précédente n'est pas du texte de paragraphe, ce qui peut faire rougir à tort, jamais verdir à tort ; listes et citations ne sont pas émulées, et la forme ci-dessous y suffit dans les blocs (une ligne de liste ou de citation qui porte une barre verticale échoue). En redondance, `lots()` (6.2, lue par R, Z et des aides) et `pages()` (1.3, lue par K et des aides) prennent leur bloc dans le texte rendu ; la garde reste la règle de rendu, qui fait échouer l'instrument avant toute lecture, si bien qu'aucune falsification n'exerce cette lecture seule. Forme des tables lues par R (6.2, 6.3, 6.4), K (1.3, 2.7) et Z (2.8, 6.2), vérifiée par chacun sur ses blocs : la table est une seule suite de lignes contiguës qui commencent toutes par une barre verticale en première colonne suivie d'une espace, précédée d'une ligne vide et suivie d'une ligne vide ou de la fin du bloc ; sa première ligne est l'en-tête, dont la première cellule vaut « Route » (1.3), « Page » (2.7, 2.8), « Lot » (6.2) ou « Recommandation (31-) » (6.3, 6.4) ; sa deuxième ligne est une ligne de séparation, et elle seule ; chaque ligne a autant de cellules que l'en-tête ; aucune autre ligne du bloc ne contient de barre verticale ; aucune ligne du bloc ne porte de barre échappée par une contre-oblique, d'entité HTML de barre, de commentaire HTML, de balise de table HTML ni de clôture de bloc de code, et aucune ne commence par une balise ; en 1.3, 2.7 et 2.8, chaque ligne de données commence par une route entre backticks ; aucune ligne de la table ne porte de balise HTML hors du code entre backticks (« < » suivi d'une lettre, de « / », « ! » ou « ? ») : une balise inline, `<span hidden>` par exemple, cache au rendu ce que l'instrument lit (« balise HTML dans une cellule »). Conséquence, en GFM : toute ligne que le rendu met dans la table d'un de ces blocs est une ligne que l'instrument lit, et toute ligne qu'il lit est rendue dans cette table ; une ligne indentée, une ligne de continuation sans barre en tête, une ligne détachée par une ligne vide, une ligne cachée dans un commentaire ou une route sans backticks fait échouer l'instrument (« ligne hors de la forme de tableau »).
+Lecture de R, K et Z sur l'arbre GFM. Chaque instrument lit ce fichier (corps, avant l'annexe B), `31-recos-ahrefs-semrush.md`, `25-reponses-simon-2026-12-07.md` et la section 4 de `30-registre-excellence.md` sur l'arbre que produit le vrai analyseur GFM, celui du juge : `mdast-util-from-markdown` 2.0.3 avec `micromark-extension-gfm` 3.0.0 et `mdast-util-gfm` 3.1.0, sous `/Users/simonberos/waimia-web/node_modules/.pnpm/`, appelés par un sous-processus `node` qui sort l'arbre en JSON. Si l'analyseur est introuvable ou que le sous-processus échoue, l'instrument échoue (« analyseur GFM introuvable ou en échec », F174 à F176 ; la commande entière, lancée avec un `PATH` sans `node`, rend le code 1) ; il ne relit jamais le Markdown ligne à ligne. Une table lue est le seul nœud `table` de sa section, à la racine de l'arbre ; la section suit l'unique nœud `heading` dont le texte commence par son numéro, au libellé canonique ci-dessous, et va jusqu'au titre suivant de même niveau ou plus haut ; la première cellule de l'en-tête est fixée, et les lignes lues sont celles de l'arbre. Une cellule lue ne contient que des nœuds `text`, `inlineCode`, `emphasis`, `strong` et `link` sans titre ; tout autre nœud (`html`, lien titré, `linkReference`, `image`, `imageReference`, `delete`, `footnoteReference` et les autres) fait échouer l'instrument (« nœud … dans une cellule lue »). Le texte d'une cellule est son texte rendu : valeurs des nœuds `text`, et des `inlineCode` remis entre backticks ; une route est la valeur d'un `inlineCode`, après `strip()`. Cellules lues : en 1.3, la route et la requête principale ; en 2.7, la page et les autres pages ; en 2.8, les quatre premières ; en 6.2, le lot ; en 6.3, la recommandation, le lot et l'action ; en 6.4, les quatre ; en 31-, la recommandation et le statut, sur toutes les lignes de données de toutes ses tables ; en 30-, la route, la source, l'indexation et le top 10. 25- est lu dans le texte rendu de tout son arbre (recherche des `Q<n>`). Les phrases de tranche de 2.8 sont lues dans le texte rendu des nœuds `paragraph` de sa section, qui refusent les mêmes nœuds (« nœud … dans un paragraphe »). L'émulation ligne à ligne des deux paragraphes suivants reste en redondance : elle peut faire échouer l'instrument, jamais le remplacer.
 
-Sources hors de ce fichier, vérifiées par l'instrument qui les lit avant toute lecture : `31-recos-ahrefs-semrush.md` et `25-reponses-simon-2026-12-07.md` (R), la section 4 de `30-registre-excellence.md`, registre des pages servies (K et Z). Le texte de chacune est égal à son rendu émulé (« texte hors du rendu »), et les cellules lues n'ont aucune balise HTML hors code (« balise HTML dans une cellule ») : en 31-, la première et la cinquième ; en 30-, la première, la deuxième, la troisième et la sixième. La sixième cellule de la ligne K.2.3 de 31- porte `<ville>`, balise au sens de GFM, que R ne lit pas. Données lues telles quelles, sans rendu : l'export GSC W50 (`docs/seo/data/2026-W50/gsc-performance.json`, K et Z), `docs/seo/keywords.json` et `src/data/depublished.ts` (pages protégées et héritières de Z) ; R, K et Z n'en jugent pas les valeurs.
+Redondance, émulation du rendu des blocs lus par R (6.2, 6.3, 6.4), K (1.3, 2.7) et Z (2.8, 6.2), vérifiée par chacun avant la forme : le corps du document compte une seule ligne de titre qui commence par le numéro du bloc, au libellé canonique (« ### 1.3 Place de chaque page (N lignes) », « ### 2.7 Cannibalisation GSC, base W50 (N pages) », « ### 2.8 Title et description pour le clic, base W50 (N pages) », « ### 6.2 Lots », « ### 6.3 Rattachement des 15 recommandations « à faire » », « ### 6.4 Statut final des 20 recommandations « à vérifier » ») ; ce titre est rendu, et le bloc qu'il ouvre est le même dans le texte brut et dans le texte rendu (en 1.3, les deux lignes `<details><summary>Table complète</summary>` et `</details>`, et elles seules, sont lues comme des lignes vides, ici comme dans la forme), émulé en Python au sens de CommonMark (lignes de commentaire HTML, de bloc HTML de type 1 à 7, de bloc de code clôturé ou indenté retirées) ; aucun titre setext ne porte le numéro. Limite de l'émulation : un bloc HTML de type 7 ou un code indenté est supposé commencer dès que la ligne précédente n'est pas du texte de paragraphe, ce qui peut faire rougir à tort, jamais verdir à tort ; listes et citations ne sont pas émulées, et la forme ci-dessous y suffit dans les blocs (une ligne de liste ou de citation qui porte une barre verticale échoue). `lots()` (6.2) et `pages()` (1.3), lues par des aides seulement, prennent leur bloc dans le texte rendu émulé ; R, K et Z ne les appellent plus. Redondance aussi, forme des tables lues par R (6.2, 6.3, 6.4), K (1.3, 2.7) et Z (2.8, 6.2), vérifiée par chacun sur ses blocs : la table est une seule suite de lignes contiguës qui commencent toutes par une barre verticale en première colonne suivie d'une espace, précédée d'une ligne vide et suivie d'une ligne vide ou de la fin du bloc ; sa première ligne est l'en-tête, dont la première cellule vaut « Route » (1.3), « Page » (2.7, 2.8), « Lot » (6.2) ou « Recommandation (31-) » (6.3, 6.4) ; sa deuxième ligne est une ligne de séparation, et elle seule ; chaque ligne a autant de cellules que l'en-tête ; aucune autre ligne du bloc ne contient de barre verticale ; aucune ligne du bloc ne porte de barre échappée par une contre-oblique, d'entité HTML de barre, de commentaire HTML, de balise de table HTML ni de clôture de bloc de code, et aucune ne commence par une balise ; en 1.3, 2.7 et 2.8, chaque ligne de données commence par une route entre backticks ; aucune ligne de la table ne porte de balise HTML hors du code entre backticks (« < » suivi d'une lettre, de « / », « ! » ou « ? ») : une balise inline, `<span hidden>` par exemple, cache au rendu ce que l'instrument lit (« balise HTML dans une cellule »). Conséquence, en GFM : toute ligne que le rendu met dans la table d'un de ces blocs est une ligne que l'instrument lit, et toute ligne qu'il lit est rendue dans cette table ; une ligne indentée, une ligne de continuation sans barre en tête, une ligne détachée par une ligne vide, une ligne cachée dans un commentaire ou une route sans backticks fait échouer l'instrument (« ligne hors de la forme de tableau »).
+
+Sources hors de ce fichier, lues sur leur arbre GFM (ci-dessus) et vérifiées en redondance par l'instrument qui les lit : `31-recos-ahrefs-semrush.md` et `25-reponses-simon-2026-12-07.md` (R), la section 4 de `30-registre-excellence.md`, registre des pages servies (K et Z), reconstruit depuis l'arbre et égal, au relevé du 12/12, au registre que lisent les aides. Le texte de chacune est égal à son rendu émulé (« texte hors du rendu »), et les cellules lues n'ont aucune balise HTML hors code (« balise HTML dans une cellule ») : en 31-, la première et la cinquième ; en 30-, la première, la deuxième, la troisième et la sixième. La sixième cellule de la ligne K.2.3 de 31- porte `<ville>`, balise au sens de GFM, que R ne lit pas. Données lues telles quelles, sans rendu : l'export GSC W50 (`docs/seo/data/2026-W50/gsc-performance.json`, K et Z), `docs/seo/keywords.json` et `src/data/depublished.ts` (pages protégées et héritières de Z) ; R, K et Z n'en jugent pas les valeurs.
 
 | Contrôle | Ce qu'il vérifie | Ce qu'il ne vérifie pas |
 | --- | --- | --- |
-| R | Le rendu et la forme des tables 6.2, 6.3 et 6.4, le rendu de 31- et de 25- et les cellules qu'il en lit (ci-dessus) ; lignes de 6.3 et de 6.4 lues par position, toutes sauf l'en-tête et la séparation. Les lignes de table de `31-recos-ahrefs-semrush.md` dont la cinquième cellule vaut exactement « à faire » sont au nombre de 15, et la première cellule de chacune est, caractère pour caractère, la première cellule d'une ligne de 6.3. Pour chaque ligne de 6.3 : la deuxième cellule (Lot) vaut exactement « écartée », ou contient au moins un identifiant de lot `L<n>` ou `P<n>` (suffixe en lettre admis), et chacun de ces identifiants est la première cellule d'une ligne de 6.2. Une ligne « écartée » a une quatrième cellule (Action) qui contient au moins une lettre ou un chiffre et une source au motif `Q<n>`, `D<n> de R1`, `fichier:ligne` entre backticks ou `NN-:ligne` ; chaque `Q<n>` de cette cellule figure, en mot entier, dans `25-reponses-simon-2026-12-07.md`. Les lignes de 31- dont la cinquième cellule vaut exactement « à vérifier » (hors ligne d'en-tête « Outil ») sont au nombre de 20 ; chacune a, en 6.4, exactement une ligne dont la première cellule l'égale caractère pour caractère, et 6.4 n'a aucune autre ligne. Une ligne de 6.4 vaut « faite » ou « écartée » en deuxième cellule avec, en quatrième cellule, une source au même motif (chaque `Q<n>` présente dans 25-), ou « à faire » avec, en troisième cellule, au moins un lot `L<n>` ou `P<n>`, chacun présent en 6.2. | Les lignes de 6.3 en plus des 15 ; qu'une preuve « faite » prouve la chose ; que l'action de 6.4 réponde à la recommandation ; la troisième cellule (Page) ; que le lot nommé applique la recommandation ; que la question citée réponde à la recommandation, que la Dn existe dans R1, que la ligne citée porte la raison ; vérifié à la main, moyen : chaque raison relue contre sa source. |
-| K | Le rendu et la forme des tables 1.3 et 2.7, le rendu de la section 4 de 30- et les cellules qu'il en lit (ci-dessus). La table 2.7 (chaque ligne de données commence par une route entre backticks ; première cellule : la page ; routes entre backticks de la troisième cellule : les autres pages) n'écrit aucune page deux fois et égale, page par page et route par route, l'ensemble calculé : pour chaque ligne de 1.3 dont la sixième cellule (requête principale) n'est pas « - » et dont la route est servie au registre, les autres routes servies au registre qui ont au moins une impression sur cette requête, chaîne égale après retrait des guillemets, dans `byPageQuery` de `docs/seo/data/2026-W50/gsc-performance.json` (période `last28`). L'en-tête de 2.7 est une seule ligne et porte une seule mention « (N pages) », N égal au nombre de pages calculées. | La requête principale de 1.3, prise telle qu'écrite ; les requêtes de 2.2 qui ne sont la requête principale d'aucune page, recouvrements de 2.2 compris : K ne les suit pas ; les formes voisines (pluriel, ordre des mots) ; les impressions écrites entre parenthèses, la deuxième et la quatrième cellule (requête, traitement) ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 sur l'export de chaque semaine. |
-| Z | Depuis `byPage` du même export, regroupé par route : clics et impressions sommés, position moyenne pondérée par les impressions. Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : les pages d'au moins une impression dont la position, arrondie au dixième, est dans [début − 0,5 ; fin + 0,5[ ; médiane des CTR (moyenne des deux valeurs centrales pour un nombre pair) ; pages sous la médiane : CTR strictement inférieur, hors pages protégées calculées par le script selon la section 0. Le bloc 2.8 contient exactement une fois « tranche a à z : » par tranche, et cette phrase « tranche a à z : N pages, médiane M %, S pages sous la médiane hors pages protégées » porte N, M (en pour cent, arrondi à deux décimales) et S. Pages désignées : celles sous la médiane et, quand la médiane vaut 0 dans une tranche qui finit à 10 au plus, celles d'au moins 50 impressions sans clic hors pages protégées ; seules les routes servies au registre sont désignées. Le rendu et la forme des tables 2.8 et 6.2, le rendu de la section 4 de 30- et les cellules qu'il en lit (ci-dessus) ; la table 2.8 a exactement ces pages, chacune une seule fois ; sa deuxième et sa troisième cellule égalent, en chaîne, les impressions et les clics sommés ; sa quatrième cellule vaut exactement `P1` à `P5` et ce lot est la première cellule d'une ligne de 6.2 ; l'en-tête est une seule ligne et porte une seule mention « (N pages) », N égal au nombre de pages désignées. | La cinquième cellule (moyen) ; que le lot réécrive vraiment title et description ; la liste des pages protégées, reprise du calcul de la section 0 sans la juger ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 et relevé GSC à J+28 de la fusion. |
+| R | Lecture sur l'arbre GFM (ci-dessus) de 6.2, 6.3, 6.4, 31- et 25-, avec en redondance le rendu émulé et la forme ; lignes de 6.3 et de 6.4 : celles de l'arbre, toutes sauf l'en-tête. Les lignes de données des tables de l'arbre de `31-recos-ahrefs-semrush.md` dont la cinquième cellule vaut exactement « à faire » sont au nombre de 15, et la première cellule de chacune est, caractère pour caractère, la première cellule d'une ligne de 6.3. Pour chaque ligne de 6.3 : la deuxième cellule (Lot) vaut exactement « écartée », ou contient au moins un identifiant de lot `L<n>` ou `P<n>` (suffixe en lettre admis), et chacun de ces identifiants est la première cellule d'une ligne de 6.2. Une ligne « écartée » a une quatrième cellule (Action) qui contient au moins une lettre ou un chiffre et une source au motif `Q<n>`, `D<n> de R1`, `fichier:ligne` entre backticks ou `NN-:ligne` ; chaque `Q<n>` de cette cellule figure, en mot entier, dans `25-reponses-simon-2026-12-07.md`. Les lignes de 31- dont la cinquième cellule vaut exactement « à vérifier » (hors ligne d'en-tête « Outil ») sont au nombre de 20 ; chacune a, en 6.4, exactement une ligne dont la première cellule l'égale caractère pour caractère, et 6.4 n'a aucune autre ligne. Une ligne de 6.4 vaut « faite » ou « écartée » en deuxième cellule avec, en quatrième cellule, une source au même motif (chaque `Q<n>` présente dans 25-), ou « à faire » avec, en troisième cellule, au moins un lot `L<n>` ou `P<n>`, chacun présent en 6.2. | Les lignes de 6.3 en plus des 15 ; qu'une preuve « faite » prouve la chose ; que l'action de 6.4 réponde à la recommandation ; la troisième cellule (Page) ; que le lot nommé applique la recommandation ; que la question citée réponde à la recommandation, que la Dn existe dans R1, que la ligne citée porte la raison ; vérifié à la main, moyen : chaque raison relue contre sa source. |
+| K | Lecture sur l'arbre GFM (ci-dessus) de 1.3, 2.7 et de la section 4 de 30-, avec en redondance le rendu émulé et la forme. La table 2.7 (première cellule : la page, valeur de son code inline ; codes inline de la troisième cellule qui commencent par « / » : les autres pages) n'écrit aucune page deux fois et égale, page par page et route par route, l'ensemble calculé : pour chaque ligne de 1.3 dont la sixième cellule (requête principale) n'est pas « - » et dont la route est servie au registre, les autres routes servies au registre qui ont au moins une impression sur cette requête, chaîne égale après retrait des guillemets, dans `byPageQuery` de `docs/seo/data/2026-W50/gsc-performance.json` (période `last28`). L'en-tête de 2.7 est une seule ligne et porte une seule mention « (N pages) », N égal au nombre de pages calculées. | La requête principale de 1.3, prise telle qu'écrite ; les requêtes de 2.2 qui ne sont la requête principale d'aucune page, recouvrements de 2.2 compris : K ne les suit pas ; les formes voisines (pluriel, ordre des mots) ; les impressions écrites entre parenthèses, la deuxième et la quatrième cellule (requête, traitement) ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 sur l'export de chaque semaine. |
+| Z | Depuis `byPage` du même export, regroupé par route : clics et impressions sommés, position moyenne pondérée par les impressions. Pour chaque tranche (1 à 3, 4 à 10, 11 à 20) : les pages d'au moins une impression dont la position, arrondie au dixième, est dans [début − 0,5 ; fin + 0,5[ ; médiane des CTR (moyenne des deux valeurs centrales pour un nombre pair) ; pages sous la médiane : CTR strictement inférieur, hors pages protégées calculées par le script selon la section 0. Le texte rendu des paragraphes de la section 2.8 contient exactement une fois « tranche a à z : » par tranche, sans égard à la casse, et cette phrase « tranche a à z : N pages, médiane M %, S pages sous la médiane hors pages protégées » porte N, M (en pour cent, arrondi à deux décimales) et S. Pages désignées : celles sous la médiane et, quand la médiane vaut 0 dans une tranche qui finit à 10 au plus, celles d'au moins 50 impressions sans clic hors pages protégées ; seules les routes servies au registre sont désignées. Lecture sur l'arbre GFM (ci-dessus) de 2.8, 6.2 et de la section 4 de 30-, avec en redondance le rendu émulé et la forme ; la table 2.8 a exactement ces pages, chacune une seule fois ; sa deuxième et sa troisième cellule égalent, en chaîne, les impressions et les clics sommés ; sa quatrième cellule vaut exactement `P1` à `P5` et ce lot est la première cellule d'une ligne de 6.2 ; l'en-tête est une seule ligne et porte une seule mention « (N pages) », N égal au nombre de pages désignées. | La cinquième cellule (moyen) ; que le lot réécrive vraiment title et description ; la liste des pages protégées, reprise du calcul de la section 0 sans la juger ; les semaines après W50 ; vérifié à la main, moyen : script (7) de L0 et relevé GSC à J+28 de la fusion. |
 
-Garantie de la grille (29-, section 2, 23 critères) : chaque critère garde un instrument qui peut échouer, ou une non-falsification déclarée avec son moyen. Par critère (section 5) : 1 `check-requete-page.mjs` (non jouée, lot L0) ; 2 `check-head` (mutation à 161 caractères jouée) ; 3 `check-jsonld` (FAQPage doublé, joué) ; 4 R ; 5 `juger` (joué) ; 6 `assessPage` (joué) ; 7 relecture piégée ; 8 `check-jsonld` (`author` retiré, joué) ; 9 relecture piégée ; 10 captures et styles calculés (non joué) ; 11 `getBoundingClientRect` (non joué) ; 12 `assessPage` (joué) ; 13 relecture piégée ; 14 `scanText` (joué) ; 15 et 16 relecture piégée ; 17 contrôle du CTA sur `dist/` (non jouée, lot L0) ; 18 relecture piégée ; 19 `assessPage` (joué), `check-pricing` et recherche `cal.com` (non joués) ; 20 e2e sur le build servi (non joué) ; 21 `verifie.mjs` de 33- (critère photo, exit 1 joué par 33-) et juge de style ; 22 K, script (7) de L0 (non joué) ; 23 Z, script (7) de L0 (non joué). En v7, les critères 1 et 17 ne citent plus les aides de l'annexe B qui les servaient (Q1 à Q8, P6, V, W ; P1 à P5) : leur instrument est celui du site, non joué jusqu'au lot L0, et la relecture de ce fichier en attendant.
+Garantie de la grille (29-, section 2, 23 critères) : chaque critère garde un instrument qui peut échouer, ou une non-falsification déclarée avec son moyen. Par critère (section 5) : 1 `check-requete-page.mjs` (non jouée, lot L0) ; 2 `check-head` (mutation à 161 caractères jouée) ; 3 `check-jsonld` (FAQPage doublé, joué) ; 4 R ; 5 `juger` (joué) ; 6 `assessPage` (joué) ; 7 relecture piégée ; 8 `check-jsonld` (`author` retiré, joué) ; 9 relecture piégée ; 10 `verifie.mjs` de 33- (`gf1` et `debord`, exit 1 joué par 33-, annexe C) ; 11 `verifie.mjs` de 33- (`cta` et `banniere`, joués par 33-, annexe C) ; 12 `assessPage` (joué) ; 13 `verifie.mjs` de 33- (`contraste` et `cibles`, joués par 33-, annexe C), relecture piégée pour le clavier ; 14 `scanText` (joué) ; 15 et 16 relecture piégée ; 17 contrôle du CTA sur `dist/` (non jouée, lot L0) ; 18 relecture piégée ; 19 `assessPage` (joué), `check-pricing` et recherche `cal.com` (non joués) ; 20 e2e sur le build servi (non joué) ; 21 `verifie.mjs` de 33- (critère photo, exit 1 joué par 33-) et juge de style ; 22 K, script (7) de L0 (non joué) ; 23 Z, script (7) de L0 (non joué). En v7, les critères 1 et 17 ne citent plus les aides de l'annexe B qui les servaient (Q1 à Q8, P6, V, W ; P1 à P5) : leur instrument est celui du site, non joué jusqu'au lot L0, et la relecture de ce fichier en attendant.
 
-Mutations des juges 5, 6 et 7 et de la relecture 6 : jouées sur les versions précédentes de ce texte (une copie par mutation, commande ci-dessus). Celles qui visaient une aide ne mettent plus en cause une promesse du document. Celles qui visent R, K ou Z sont rejouées sur ce texte (v7, une copie par mutation dans un clone, contrôles seuls) : M3 (raison vidée) et M8 (lot `P42` en 6.3) du juge 5, m08 (question Q999) de la relecture 6, m5 (route ajoutée en 2.7), m8 (lot `P9` en 2.8) et m14 (en-tête de 2.7) du juge 6 rendent le code 1, chacune par R, K ou Z ; le texte inchangé rend le code 0. Les falsifications F88, F102, F105, F107, F108 et F110 les reprennent dans le script. Les mutations K1, K1c, K2, Z1 et Z2 du juge 8 sont reprises en F112, F111, F113, F114 et F115 : chacune rougit par K ou Z lui-même, et non par le déplacement d'une ancre. Les mutations m1, m3b, m4b et m5 du juge 9 (lignes sans barre en tête ou indentées, valides en GFM, que R, K et Z ne lisaient pas) sont reprises en F120 à F123, et trois autres formes en F124 à F126 (ligne détachée par une ligne vide, ligne dans un commentaire HTML, route sans backticks) : chacune rougit par la règle de forme de son instrument, message nommé (F125 par la règle de rendu, vérifiée avant la forme depuis la v7.4) ; les témoins T8 (phrase ajoutée après la table) et T9 (ligne de séparation alignée) restent verts. Rejouées aussi par la commande entière, une copie de ce texte (v7.3) par mutation dans un clone, m1, m3b, m4b et m5 rendent le code 1, chacune par son seul instrument (R, K, K, Z). Contre-épreuve par un autre instrument, l'analyseur GFM installé dans `node_modules` du dépôt principal (`mdast-util-gfm-table` 2.0.0, même bibliothèque que le juge 9) : sur ce texte, les tables 2.7, 2.8, 6.3 et 6.4 rendent 12, 2, 15 et 20 lignes, autant que R, K et Z en lisent ; sur chaque mutant, une ligne de plus est rendue que lue, et c'est elle que la règle de forme refuse. Deux autres formes, valides en GFM et que R sautait (une ligne « | Recommandation » ou une ligne de séparation au milieu de 6.4), sont reprises en F127 et F128 : R lit désormais 6.3 et 6.4 par position, toutes les lignes sauf l'en-tête et la séparation, et la règle de forme refuse une seconde ligne de séparation ; elle fixe aussi la première cellule de l'en-tête, pour qu'une ligne de données ne passe pas en tête sans être lue (F129). Le juge 10 a caché des tables entières hors du bloc lu (copie conforme dans un commentaire avant la vraie, table dans `<pre>`, sections entières dans un commentaire) : ses mutations M1, M2, M3, M4 et M6 sont reprises en F130 à F134, et cinq autres façons de cacher un titre ou une table en F135 à F139 (bloc de code indenté, `<details>` collé au titre, titre setext sur une copie visible, balise ouverte non fermée, bloc de code clôturé) ; chacune rougit par la règle de rendu de son instrument (« titre ou table hors du rendu »), et le témoin T10 (commentaire fermé avant le titre de 2.7) reste vert. Le script `muter.py` du juge 10, appliqué à ce texte (v7.4), puis la commande entière dans un clone par mutation : M1, M2, M3, M4 et M6 rendent le code 1, chacune par son seul instrument (R, K, Z, R, R). Contre-épreuve par l'analyseur GFM (`mdast-util-from-markdown` 2.0.3, `micromark-extension-gfm` 3.0.0, comme le juge) : sur ce texte, un seul titre rendu par numéro et des tables de 12, 2, 15 et 20 lignes ; chacune de F130 à F139 change ce qui est rendu (titre « 2.7. », table faussée, absente ou passée sous un autre titre), et T10 ne change rien au rendu. Le juge 11 a caché un lot dans 6.2, que R et Z lisaient en texte brut : A, ligne P7 dans un commentaire à la fin de 6.2, citée en 6.3 ; D, la même dans un bloc de code clôturé ; B, ligne P3 déplacée de la table dans un commentaire ; puis E, lot de 6.3 dans une balise `<span hidden>`. Elles sont reprises en F140, F141, F142 et F143. Depuis la v7.5, 6.2 (R, Z) et 1.3 (K) suivent la règle de rendu et la règle de forme, aucune cellule des tables lues ne porte de balise HTML (F144 à F148, F155, F156), et les sources 31-, 25- et 30- §4 sont vérifiées par l'instrument qui les lit (F150 à F154, chacune sur une copie de la source en mémoire). Le `</details>` de 1.3 avalait le titre « ## 2. Requêtes », et celui de 2.2 le titre « ### 2.3 » : chacun est désormais suivi d'une ligne vide (F149 recolle le premier). Les témoins T11 (deux lignes de 6.2 permutées) et T12 (code à chevrons entre backticks dans une note de 1.3) restent verts. Le script `muter.py` du juge 11, appliqué à ce texte (v7.5), puis la commande entière dans le clone, une mutation à la fois : A, B et D rendent le code 1 par R et Z (« 6.2 : titre ou table hors du rendu »), E par R seul (« 6.3 : balise HTML dans une cellule »). Sa mutation C (impressions de `/blog/formation-ia-generative-pme` sur « formation ia générative ») visait une promesse de 2.2, réécrite : K ne suit que la requête principale de 1.3. Contre-épreuve par l'analyseur GFM : sur ce texte, les 44 titres de niveau 2 et 3 sont rendus, et les tables 1.3, 6.2, 2.7, 2.8, 6.3 et 6.4 rendent 396, 29, 12, 2, 15 et 20 lignes, autant que les instruments en lisent.
+Mutations des juges 5, 6 et 7 et de la relecture 6 : jouées sur les versions précédentes de ce texte (une copie par mutation, commande ci-dessus). Celles qui visaient une aide ne mettent plus en cause une promesse du document. Celles qui visent R, K ou Z sont rejouées sur ce texte (v7, une copie par mutation dans un clone, contrôles seuls) : M3 (raison vidée) et M8 (lot `P42` en 6.3) du juge 5, m08 (question Q999) de la relecture 6, m5 (route ajoutée en 2.7), m8 (lot `P9` en 2.8) et m14 (en-tête de 2.7) du juge 6 rendent le code 1, chacune par R, K ou Z ; le texte inchangé rend le code 0. Les falsifications F88, F102, F105, F107, F108 et F110 les reprennent dans le script. Les mutations K1, K1c, K2, Z1 et Z2 du juge 8 sont reprises en F112, F111, F113, F114 et F115 : chacune rougit par K ou Z lui-même, et non par le déplacement d'une ancre. Les mutations m1, m3b, m4b et m5 du juge 9 (lignes sans barre en tête ou indentées, valides en GFM, que R, K et Z ne lisaient pas) sont reprises en F120 à F123, et trois autres formes en F124 à F126 (ligne détachée par une ligne vide, ligne dans un commentaire HTML, route sans backticks) : chacune rougit par la règle de forme de son instrument, message nommé (F125 par la règle de rendu, vérifiée avant la forme depuis la v7.4) ; les témoins T8 (phrase ajoutée après la table) et T9 (ligne de séparation alignée) restent verts. Rejouées aussi par la commande entière, une copie de ce texte (v7.3) par mutation dans un clone, m1, m3b, m4b et m5 rendent le code 1, chacune par son seul instrument (R, K, K, Z). Contre-épreuve par un autre instrument, l'analyseur GFM installé dans `node_modules` du dépôt principal (`mdast-util-gfm-table` 2.0.0, même bibliothèque que le juge 9) : sur ce texte, les tables 2.7, 2.8, 6.3 et 6.4 rendent 12, 2, 15 et 20 lignes, autant que R, K et Z en lisent ; sur chaque mutant, une ligne de plus est rendue que lue, et c'est elle que la règle de forme refuse. Deux autres formes, valides en GFM et que R sautait (une ligne « | Recommandation » ou une ligne de séparation au milieu de 6.4), sont reprises en F127 et F128 : R lit désormais 6.3 et 6.4 par position, toutes les lignes sauf l'en-tête et la séparation, et la règle de forme refuse une seconde ligne de séparation ; elle fixe aussi la première cellule de l'en-tête, pour qu'une ligne de données ne passe pas en tête sans être lue (F129). Le juge 10 a caché des tables entières hors du bloc lu (copie conforme dans un commentaire avant la vraie, table dans `<pre>`, sections entières dans un commentaire) : ses mutations M1, M2, M3, M4 et M6 sont reprises en F130 à F134, et cinq autres façons de cacher un titre ou une table en F135 à F139 (bloc de code indenté, `<details>` collé au titre, titre setext sur une copie visible, balise ouverte non fermée, bloc de code clôturé) ; chacune rougit par la règle de rendu de son instrument (« titre ou table hors du rendu »), et le témoin T10 (commentaire fermé avant le titre de 2.7) reste vert. Le script `muter.py` du juge 10, appliqué à ce texte (v7.4), puis la commande entière dans un clone par mutation : M1, M2, M3, M4 et M6 rendent le code 1, chacune par son seul instrument (R, K, Z, R, R). Contre-épreuve par l'analyseur GFM (`mdast-util-from-markdown` 2.0.3, `micromark-extension-gfm` 3.0.0, comme le juge) : sur ce texte, un seul titre rendu par numéro et des tables de 12, 2, 15 et 20 lignes ; chacune de F130 à F139 change ce qui est rendu (titre « 2.7. », table faussée, absente ou passée sous un autre titre), et T10 ne change rien au rendu. Le juge 11 a caché un lot dans 6.2, que R et Z lisaient en texte brut : A, ligne P7 dans un commentaire à la fin de 6.2, citée en 6.3 ; D, la même dans un bloc de code clôturé ; B, ligne P3 déplacée de la table dans un commentaire ; puis E, lot de 6.3 dans une balise `<span hidden>`. Elles sont reprises en F140, F141, F142 et F143. Depuis la v7.5, 6.2 (R, Z) et 1.3 (K) suivent la règle de rendu et la règle de forme, aucune cellule des tables lues ne porte de balise HTML (F144 à F148, F155, F156), et les sources 31-, 25- et 30- §4 sont vérifiées par l'instrument qui les lit (F150 à F154, chacune sur une copie de la source en mémoire). Le `</details>` de 1.3 avalait le titre « ## 2. Requêtes », et celui de 2.2 le titre « ### 2.3 » : chacun est désormais suivi d'une ligne vide (F149 recolle le premier). Les témoins T11 (deux lignes de 6.2 permutées) et T12 (code à chevrons entre backticks dans une note de 1.3) restent verts. Le script `muter.py` du juge 11, appliqué à ce texte (v7.5), puis la commande entière dans le clone, une mutation à la fois : A, B et D rendent le code 1 par R et Z (« 6.2 : titre ou table hors du rendu »), E par R seul (« 6.3 : balise HTML dans une cellule »). Sa mutation C (impressions de `/blog/formation-ia-generative-pme` sur « formation ia générative ») visait une promesse de 2.2, réécrite : K ne suit que la requête principale de 1.3. Contre-épreuve par l'analyseur GFM : sur ce texte, les 44 titres de niveau 2 et 3 sont rendus, et les tables 1.3, 6.2, 2.7, 2.8, 6.3 et 6.4 rendent 396, 29, 12, 2, 15 et 20 lignes, autant que les instruments en lisent. Le juge 12 a contourné l'émulation ligne à ligne, que R, K et Z lisaient encore : J12-1 et J12-2, phrases de tranche de 2.8 cachées dans le titre d'un lien ou dans un `<span hidden>`, chiffres faux visibles ; J12-3 et J12-4, seizième « à faire » ajouté à 31- sur une ligne sans barre en tête ou en « |P05 », que GFM met dans la table ; J12-5, page ajoutée en 2.7 par un code à espaces ; J12-6, source d'une raison de 6.3 cachée dans le titre d'un lien. Depuis la v7.6, R, K et Z lisent l'arbre GFM du vrai analyseur (table des promesses, premier paragraphe) : les six mutations sont reprises en F157 à F162, une falsification par nœud refusé en F163 à F169, F172 et F173, une seconde table et un second titre en F170 et F171, l'analyseur introuvable en F174 à F176 (et la commande entière, lancée avec un `PATH` sans `node`, rend le code 1) ; le témoin T13 (source en lien sans titre) reste vert. La mutation M5 du juge 10 (seconde phrase « Tranche 1 à 3 » à majuscule, contradictoire) ne rougissait que par une aide : Z compte désormais les phrases de tranche sans égard à la casse (F177). Contre-épreuve sur ce texte (v7.6), la commande entière dans le clone, une mutation à la fois : M1 à M6 du juge 10, A, B, D et E du juge 11 et J12-1 à J12-6 du juge 12 rendent le code 1, chacune par un instrument (M1 et M6 par R et Z, M2 par K, M3 et M5 par Z, M4 par R ; A, B et D par R et Z, E par R ; J12-1 et J12-2 par Z, J12-3, J12-4 et J12-6 par R, J12-5 par K) ; le texte inchangé rend le code 0. La mutation C du juge 11 (impressions sur une requête qui n'est la requête principale d'aucune page) reste hors des instruments, comme le dit 2.2. En branchant l'arbre, un témoin sain a rougi une fois : `node` décodait l'entrée morceau par morceau, et un caractère coupé entre deux morceaux du tube devenait « � » selon le découpage (rejoué sur le même texte : 4, 2 puis 0 caractères de remplacement). L'entrée est désormais décodée en une fois (0, 0, 0), et un caractère de remplacement absent de l'entrée fait échouer l'instrument.
 
 <!-- controle:debut -->
 ```python
@@ -2437,10 +2439,10 @@ def arme(q, i, p):
     return p <= 10 and (q in KWQ or i >= 10)
 def heritieres():
     return {heritiere(u) for (u, q), (i, p) in COUPLES.items() if u in REDIR and arme(q, i, p)}
-def suivies():
-    return {u for (u, q), (i, p) in COUPLES.items() if u in REGR and REGR[u]["servie"] and p <= 10 and q in KWQ}
-def protegees():
-    return sorted({p for p, v in REGR.items() if v["servie"] and v["top"].startswith("oui")} | suivies() | {"/services/integration-claude"} | heritieres())
+def suivies(reg=REGR):
+    return {u for (u, q), (i, p) in COUPLES.items() if u in reg and reg[u]["servie"] and p <= 10 and q in KWQ}
+def protegees(reg=REGR):
+    return sorted({p for p, v in reg.items() if v["servie"] and v["top"].startswith("oui")} | suivies(reg) | {"/services/integration-claude"} | heritieres())
 def table26(doc):
     b = bloc(doc, "### 2.6 ")
     return [tk(r[0]) for r in lignes(b[:b.index("Couples du top 10 qui")])]
@@ -3159,22 +3161,31 @@ SOURCE_RAISON = re.compile(r"\bQ\d+\b|\bD\d+ de R1\b|`[^`\s]+:\d+(?:-\d+)?`|\b\d
 def R(doc, src=None):
     src = src or SOURCES
     cache = rendu_ok(doc, "6.2") + rendu_ok(doc, "6.3") + rendu_ok(doc, "6.4") + source_ok(src, ("31-", "25-"))
-    if cache:
-        return cache
-    r31, r25 = src["31-"][0], src["25-"][0]
-    faire = [cellules(l)[0] for l in r31.splitlines() if l.startswith("| ") and len(cellules(l)) > 4 and cellules(l)[4] == "à faire"]
-    t = donnees(bloc(doc, "### 6.3 "))
+    forme = forme_table(bloc(doc, "### 6.2 "), "6.2", entete="Lot") + forme_table(bloc(doc, "### 6.3 "), "6.3", entete="Recommandation (31-)") + forme_table(bloc(doc, "### 6.4 "), "6.4", entete="Recommandation (31-)")
+    t, t31, t25 = arbres(doc, src, ("31-", "25-"))
+    if t is None or t31 is None or t25 is None:
+        return cache + forme + [GFM_ECHEC]
+    g62, e62, _ = table_gfm(t, "6.2", "Lot", (0,))
+    g63, e63, _ = table_gfm(t, "6.3", "Recommandation (31-)", (0, 1, 3))
+    g64, e64, _ = table_gfm(t, "6.4", "Recommandation (31-)", (0, 1, 2, 3))
+    l31, e31 = lignes_sources(t31, "31-", (0, 4))
+    if cache or e62 or e63 or e64 or e31:
+        return cache + forme + e62 + e63 + e64 + e31
+    r25 = texte(t25)
+    chaines = lambda g: [[x["t"] for x in l] for l in g]
+    faire = [c[0] for c in chaines(l31) if len(c) > 4 and c[4] == "à faire"]
+    t = chaines(g63)
     have = {c[0] for c in t}
     # ligne « écartée » (29- §4 : déjà faite, à faire ou écartée) : raison non vide (colonne Action) et sourcée (Qn présente dans 25-, Dn de R1 ou citation fichier:ligne)
     raison = [f"{c[0][:40]} : {c[1]} sans raison sourcée" for c in t if c[1] == "écartée"
               and not (re.sub(r"[\W_]+", "", c[3]) and SOURCE_RAISON.search(c[3]) and all(re.search(rf"\bQ{q}\b", r25) for q in re.findall(r"\bQ(\d+)\b", c[3])))]
     # colonne Lot : « écartée », ou au moins un lot L<n> ou P<n>, chacun présent en 6.2 (« bloquée » rougit, 29- §4)
-    lt = lots(doc)
+    lt = {c[0] for c in chaines(g62)}
     statut = [f"{c[0][:40]} : statut {c[1]!r}" for c in t if c[1] != "écartée"
               and not (re.findall(r"\b([LP]\d+[a-z]?)\b", c[1]) and all(x in lt for x in re.findall(r"\b([LP]\d+[a-z]?)\b", c[1])))]
     # 6.4 : chaque recommandation « à vérifier » de 31- (20), une ligne au libellé exact, statut final sourcé
-    verif = [cellules(l)[0] for l in r31.splitlines() if l.startswith("| ") and len(cellules(l)) > 4 and cellules(l)[4] == "à vérifier" and cellules(l)[0] != "Outil"]
-    t4 = donnees(bloc(doc, "### 6.4 "))
+    verif = [c[0] for c in chaines(l31) if len(c) > 4 and c[4] == "à vérifier" and c[0] != "Outil"]
+    t4 = chaines(g64)
     n4 = collections.Counter(c[0] for c in t4)
     e4 = [f"6.4 : {f[:40]} écrite {n4[f]} fois" for f in verif if n4[f] != 1] + [f"6.4 : {c[0][:40]} hors des « à vérifier » de 31-" for c in t4 if c[0] not in verif]
     for c in t4:
@@ -3183,7 +3194,6 @@ def R(doc, src=None):
         if not ((c[1] in ("faite", "écartée") and sourcee) or (c[1] == "à faire" and lots4 and all(x in lt for x in lots4))):
             e4.append(f"6.4 : {c[0][:40]} : statut {c[1]!r} sans preuve, lot ou source")
     e4 += [] if len(verif) == 20 else [f"{len(verif)} recommandations « à vérifier » au lieu de 20"]
-    forme = forme_table(bloc(doc, "### 6.2 "), "6.2", entete="Lot") + forme_table(bloc(doc, "### 6.3 "), "6.3", entete="Recommandation (31-)") + forme_table(bloc(doc, "### 6.4 "), "6.4", entete="Recommandation (31-)")
     return forme + [f for f in faire if f not in have] + raison + statut + e4 + ([] if len(faire) == 15 else [f"{len(faire)} recommandations au lieu de 15"])
 def X(doc):
     b = corps(doc)
@@ -3206,16 +3216,16 @@ def X(doc):
     return [f"section {r} absente" for r in sorted(refs - titres)] + [f"lot {x} absent" for x in sorted(cites - lt)] + sans
 # --- Critères 22 et 23 de la section 5 (29-, section 8) : base GSC W50 de la section 2.7
 GPQ = json.load(open("docs/seo/data/2026-W50/gsc-performance.json"))["periods"]["last28"]
-def cannibalisees(doc):
-    # page servie de 1.3 dont la requête principale reçoit des impressions sur une autre page servie (byPageQuery, requête exacte)
+def cannibalisees(t13, reg):
+    # page servie de 1.3 (lignes de l'arbre GFM) dont la requête principale reçoit des impressions sur une autre page servie (byPageQuery, requête exacte)
     qp = collections.defaultdict(collections.Counter)
     for r in GPQ["byPageQuery"]:
         qp[r["query"]][pg(r["page"])] += r["impressions"]
-    srv = lambda u: u in REGR and REGR[u]["servie"]
+    srv = lambda u: u in reg and reg[u]["servie"]
     out = {}
-    for r in pages(doc):
-        p, q = tk(r[0]), r[5].strip("« »")
-        if r[5] != "-" and srv(p):
+    for r in t13:
+        p, q = route(r[0]), r[5]["t"].strip("« »")
+        if r[5]["t"] != "-" and srv(p):
             a = {u for u, i in qp.get(q, {}).items() if u != p and i > 0 and srv(u)}
             if a:
                 out[p] = a
@@ -3318,29 +3328,146 @@ def source_ok(src, noms):
         if not all(sans_balise(c[k]) for l in x.splitlines() if l.startswith("| ") for c in [cellules(l)] for k in col if k < len(c)):
             e.append(f"{n} : {BALISE}")
     return e
+# --- Lecture de R, K et Z sur l'arbre GFM du vrai analyseur (mdast-util-from-markdown 2.0.3, micromark-extension-gfm 3.0.0, mdast-util-gfm 3.1.0,
+# node_modules du dépôt principal), par un sous-processus node qui sort l'arbre en JSON. Analyseur introuvable ou en échec : l'instrument échoue,
+# il ne relit jamais le Markdown ligne à ligne. L'entrée est lue en octets puis décodée en une fois : décodée morceau par morceau, un caractère
+# coupé entre deux morceaux du tube devenait « � » selon le découpage, et K a rougi une fois sur un témoin sain. L'émulation ligne à ligne (rendu_ok, forme_table, source_ok) reste en redondance : elle peut faire échouer, jamais remplacer.
+GFM_RACINE = "/Users/simonberos/waimia-web/node_modules/.pnpm"
+GFM_JS = """
+const R = process.argv[1];
+const {fromMarkdown} = await import(R + "/mdast-util-from-markdown@2.0.3/node_modules/mdast-util-from-markdown/index.js");
+const {gfm} = await import(R + "/micromark-extension-gfm@3.0.0/node_modules/micromark-extension-gfm/index.js");
+const {gfmFromMarkdown} = await import(R + "/mdast-util-gfm@3.1.0/node_modules/mdast-util-gfm/index.js");
+const morceaux = [];
+for await (const c of process.stdin) morceaux.push(c);
+const src = Buffer.concat(morceaux).toString("utf8");
+const t = fromMarkdown(src, {extensions: [gfm()], mdastExtensions: [gfmFromMarkdown()]});
+const net = n => { const o = {type: n.type}; for (const k of ["value", "depth", "title", "url"]) if (n[k] !== undefined && n[k] !== null) o[k] = n[k]; if (n.children) o.children = n.children.map(net); return o; };
+process.stdout.write(JSON.stringify(net(t)));
+"""
+GFM_ECHEC = "analyseur GFM introuvable ou en échec"
+@functools.lru_cache(maxsize=8)
+def arbre(txt, racine=GFM_RACINE):
+    try:
+        r = subprocess.run(["node", "--input-type=module", "-e", GFM_JS, racine], input=txt, capture_output=True, text=True, timeout=300)
+        # caractère de remplacement absent de l'entrée et présent dans l'arbre : décodage fautif, l'instrument échoue
+        return json.loads(r.stdout) if r.returncode == 0 and ("\ufffd" in txt or "\ufffd" not in r.stdout) else None
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
+PERMIS = ("text", "inlineCode", "emphasis", "strong", "link")
+def noeuds(n):
+    yield n
+    for c in n.get("children", []):
+        yield from noeuds(c)
+def texte(n):
+    # texte rendu : valeurs des nœuds text, code inline entre backticks (valeur sans espaces de bord), html et attributs exclus
+    if n["type"] == "text":
+        return n["value"]
+    if n["type"] == "inlineCode":
+        return "`" + n["value"].strip() + "`"
+    return "".join(texte(c) for c in n.get("children", []))
+def refuses(n):
+    # nœuds refusés sous n : tout type hors text, inlineCode, emphasis, strong, link ; un link qui porte un titre
+    return {("link titré" if c["type"] == "link" else c["type"]) for c in list(noeuds(n))[1:] if c["type"] not in PERMIS or (c["type"] == "link" and c.get("title"))}
+VIDE = {"t": "", "codes": [], "refus": set()}
+def cellule(n):
+    return {"t": texte(n).strip(), "codes": [c["value"].strip() for c in noeuds(n) if c["type"] == "inlineCode"], "refus": refuses(n)}
+def route(c):
+    # route d'une cellule : valeur du premier code inline, après strip()
+    return c["codes"][0] if c["codes"] else c["t"]
+def section_gfm(t, num):
+    # titre au numéro : un seul dans tout l'arbre, à la racine, au libellé canonique ; section : nœuds de la racine jusqu'au titre suivant de même niveau ou plus haut
+    hs = [n for n in noeuds(t) if n["type"] == "heading" and re.match(rf"{re.escape(num)}(?![0-9])", texte(n).strip())]
+    k = [i for i, n in enumerate(t["children"]) if any(n is h for h in hs)]
+    if len(hs) != 1 or len(k) != 1 or not re.fullmatch(TITRES[num], "#" * hs[0]["depth"] + " " + texte(hs[0])):
+        return None
+    out = []
+    for n in t["children"][k[0] + 1:]:
+        if n["type"] == "heading" and n["depth"] <= hs[0]["depth"]:
+            break
+        out.append(n)
+    return hs[0], out
+def table_gfm(t, num, entete, lues):
+    # (lignes de données, erreurs, titre) : une seule table dans la section, à sa racine ; en-tête fixé ; cellules lues sans nœud refusé
+    s = section_gfm(t, num)
+    if s is None:
+        return [], [f"{num} : titre absent, multiple ou hors libellé dans l'arbre GFM"], ""
+    tabs = [n for x in s[1] for n in noeuds(x) if n["type"] == "table"]
+    if len(tabs) != 1 or not any(tabs[0] is x for x in s[1]):
+        return [], [f"{num} : {len(tabs)} tables dans l'arbre GFM au lieu d'une"], texte(s[0])
+    rangs = [[cellule(c) for c in r["children"]] for r in tabs[0]["children"]]
+    e = [] if rangs and rangs[0] and rangs[0][0]["t"] == entete else [f"{num} : en-tête de l'arbre GFM"]
+    lignes = [l + [VIDE] * (len(rangs[0]) - len(l)) for l in rangs[1:]]
+    e += [f"{num} : nœud {r} dans une cellule lue" for r in sorted({r for l in lignes for k in lues if k < len(l) for r in l[k]["refus"]})]
+    return lignes, e, texte(s[0])
+def lignes_sources(t, nom, lues):
+    # toutes les lignes de données de toutes les tables de l'arbre d'une source, en-tête de chaque table exclu
+    out, refus = [], set()
+    for tb in (n for n in noeuds(t) if n["type"] == "table"):
+        w = len(tb["children"][0]["children"])
+        for r in tb["children"][1:]:
+            l = [cellule(c) for c in r["children"]]
+            l += [VIDE] * (w - len(l))
+            out.append(l)
+            refus |= {x for k in lues if k < len(l) for x in l[k]["refus"]}
+    return out, [f"{nom} : nœud {x} dans une cellule lue" for x in sorted(refus)]
+def registre_gfm(t):
+    # section 4 du registre lue sur l'arbre : titres « 4.n Type (N) », lignes dont la première cellule commence par un code inline
+    k = t["children"]
+    i = [j for j, n in enumerate(k) if n["type"] == "heading" and n["depth"] == 2 and texte(n).startswith("4. Pages")]
+    if len(i) != 1:
+        return {}, ["30- §4 : titre absent ou multiple dans l'arbre GFM"]
+    out, typ, refus = {}, None, set()
+    for n in k[i[0] + 1:]:
+        if n["type"] == "heading" and n["depth"] <= 2:
+            break
+        if n["type"] == "heading":
+            m = re.match(r"4\.\d+ (.+) \(\d+\)$", texte(n))
+            typ = m.group(1) if m else typ
+            continue
+        for tb in (x for x in noeuds(n) if x["type"] == "table"):
+            for r in tb["children"][1:]:
+                if not r["children"] or not r["children"][0].get("children") or r["children"][0]["children"][0]["type"] != "inlineCode":
+                    continue
+                c = [cellule(x) for x in r["children"]]
+                c += [VIDE] * (6 - len(c))
+                refus |= {x for j in (0, 1, 2, 5) for x in c[j]["refus"]}
+                out[route(c[0])] = {"type": typ, "src": c[1]["t"], "ix": c[2]["t"], "top": c[5]["t"],
+                                    "servie": not c[2]["t"].startswith("non (non servie") and not typ.startswith("fichier non routé")}
+    return out, [f"30- §4 : nœud {x} dans une cellule lue" for x in sorted(refus)]
+def arbres(doc, src, noms):
+    g = src.get("gfm", GFM_RACINE)
+    return [arbre(corps(doc), g)] + [arbre(src[n][0], g) for n in noms]
 def K(doc, src=None):
-    cache = rendu_ok(doc, "2.7") + rendu_ok(doc, "1.3", DETAILS) + source_ok(src or SOURCES, ("30- §4",))
-    if cache:
-        return cache
-    b = bloc(doc, "### 2.7 ")
-    n27 = collections.Counter(tk(c[0]) for c in lignes(b))
-    t = {tk(c[0]): {x for x in re.findall(r"`(/[^`]*)`", c[2])} for c in lignes(b)}
-    att = cannibalisees(doc)
-    e = [f"{p} cannibalisée, absente de 2.7" for p in sorted(set(att) - set(t))] + [f"{p} en 2.7, non cannibalisée" for p in sorted(set(t) - set(att))]
-    e += [f"{p} : autres pages écrites {sorted(t[p])} ≠ {sorted(att[p])}" for p in sorted(set(t) & set(att)) if t[p] != att[p]]
+    src = src or SOURCES
+    cache = rendu_ok(doc, "2.7") + rendu_ok(doc, "1.3", DETAILS) + source_ok(src, ("30- §4",))
+    forme = forme_table(bloc(doc, "### 2.7 "), "2.7", route=True) + forme_table(bloc(doc, "### 1.3 "), "1.3", route=True, entete="Route", permis=DETAILS)
+    t, t30 = arbres(doc, src, ("30- §4",))
+    if t is None or t30 is None:
+        return cache + forme + [GFM_ECHEC]
+    g27, e27, h27 = table_gfm(t, "2.7", "Page", (0, 2))
+    g13, e13, _ = table_gfm(t, "1.3", "Route", (0, 5))
+    reg, e30 = registre_gfm(t30)
+    if cache or e27 or e13 or e30:
+        return cache + forme + e27 + e13 + e30
+    n27 = collections.Counter(route(c[0]) for c in g27)
+    tt = {route(c[0]): {x for x in c[2]["codes"] if x.startswith("/")} for c in g27}
+    att = cannibalisees(g13, reg)
+    e = [f"{p} cannibalisée, absente de 2.7" for p in sorted(set(att) - set(tt))] + [f"{p} en 2.7, non cannibalisée" for p in sorted(set(tt) - set(att))]
+    e += [f"{p} : autres pages écrites {sorted(tt[p])} ≠ {sorted(att[p])}" for p in sorted(set(tt) & set(att)) if tt[p] != att[p]]
     e += [f"{p} écrite {k} fois en 2.7" for p, k in sorted(n27.items()) if k > 1]
-    e = forme_table(b, "2.7", route=True) + forme_table(bloc(doc, "### 1.3 "), "1.3", route=True, entete="Route", permis=DETAILS) + e
-    if compte_entete(doc, "2.7") != len(att):
+    e = forme + e
+    if re.findall(r"\((\d+) pages\)", h27) != [str(len(att))]:
         e.append(f"compte de l'en-tête 2.7 ({len(att)} mesurées)")
     return e
 TRANCHES = ((1, 3), (4, 10), (11, 20))
-def tranches_ctr():
+def tranches_ctr(reg=REGR):
     bp = collections.defaultdict(lambda: [0, 0, 0.0])
     for r in GPQ["byPage"]:
         k = bp[pg(r["page"])]; n = k[1] + r["impressions"]
         k[2] = (k[2] * k[1] + r["position"] * r["impressions"]) / n if n else 0; k[0] += r["clicks"]; k[1] = n
-    pp, out = set(protegees()), {}
-    srv = lambda u: u in REGR and REGR[u]["servie"]
+    pp, out = set(protegees(reg)), {}
+    srv = lambda u: u in reg and reg[u]["servie"]
     for a, z in TRANCHES:
         L = [(u, c / i, c, i) for u, (c, i, p) in bp.items() if i > 0 and a - 0.5 <= round(p, 1) < z + 0.5]
         v = sorted(x[1] for x in L)
@@ -3351,31 +3478,43 @@ def tranches_ctr():
         out[(a, z)] = (len(L), med, sous, {u: bp[u] for u in sous + repli if srv(u)})
     return out
 def Z(doc, src=None):
-    cache = rendu_ok(doc, "2.8") + rendu_ok(doc, "6.2") + source_ok(src or SOURCES, ("30- §4",))
-    if cache:
-        return cache
-    b, e = bloc(doc, "### 2.8 "), []
+    src = src or SOURCES
+    cache = rendu_ok(doc, "2.8") + rendu_ok(doc, "6.2") + source_ok(src, ("30- §4",))
+    forme = forme_table(bloc(doc, "### 2.8 "), "2.8", route=True) + forme_table(bloc(doc, "### 6.2 "), "6.2", entete="Lot")
+    t, t30 = arbres(doc, src, ("30- §4",))
+    if t is None or t30 is None:
+        return cache + forme + [GFM_ECHEC]
+    g28, e28, h28 = table_gfm(t, "2.8", "Page", (0, 1, 2, 3))
+    g62, e62, _ = table_gfm(t, "6.2", "Lot", (0,))
+    reg, e30 = registre_gfm(t30)
+    # phrases de tranche : texte rendu des paragraphes de la section 2.8, sans nœud refusé
+    par = [n for x in (section_gfm(t, "2.8") or (None, []))[1] for n in noeuds(x) if n["type"] == "paragraph"]
+    ep = [f"2.8 : nœud {r} dans un paragraphe" for r in sorted({r for n in par for r in refuses(n)})]
+    if cache or e28 or e62 or e30 or ep:
+        return cache + forme + e28 + e62 + e30 + ep
+    b, e = "\n".join(texte(n) for n in par), []
     vis = {}
-    for (a, z), (n, med, sous, d) in tranches_ctr().items():
+    for (a, z), (n, med, sous, d) in tranches_ctr(reg).items():
         vis.update(d)
-        if len(re.findall(rf"tranche {a} à {z} :", b)) != 1:
-            e.append(f"tranche {a} à {z} : {len(re.findall(rf'tranche {a} à {z} :', b))} phrases au lieu d'une")
+        # phrases comptées sans égard à la casse : une seconde phrase « Tranche … » visible compte (juge 10, M5)
+        if len(re.findall(rf"tranche {a} à {z} :", b, re.I)) != 1:
+            e.append(f"tranche {a} à {z} : {len(re.findall(rf'tranche {a} à {z} :', b, re.I))} phrases au lieu d'une")
         m = re.search(rf"tranche {a} à {z} : (\d+) pages, médiane ([\d,]+) %, (\d+) pages? sous la médiane hors pages protégées", b)
         if not m or int(m.group(1)) != n or abs(dec(m.group(2)) - round(med * 100, 2)) > 1e-9 or int(m.group(3)) != len(sous):
             e.append(f"tranche {a} à {z} : {n} pages, médiane {round(med * 100, 2)} %, {len(sous)} sous la médiane mesurées")
-    e = forme_table(b, "2.8", route=True) + forme_table(bloc(doc, "### 6.2 "), "6.2", entete="Lot") + e
-    n28 = collections.Counter(tk(c[0]) for c in lignes(b))
+    e = forme + e
+    n28 = collections.Counter(route(c[0]) for c in g28)
     e += [f"{p} écrite {k} fois en 2.8" for p, k in sorted(n28.items()) if k > 1]
-    t = {tk(c[0]): c for c in lignes(b)}
-    lt = lots(doc)
-    e += [f"{u} désignée, absente de 2.8" for u in sorted(set(vis) - set(t))] + [f"{u} en 2.8, non désignée" for u in sorted(set(t) - set(vis))]
-    for u in sorted(set(t) & set(vis)):
-        c = t[u]
+    tt = {route(c[0]): [x["t"] for x in c] for c in g28}
+    lt = {c[0]["t"] for c in g62}
+    e += [f"{u} désignée, absente de 2.8" for u in sorted(set(vis) - set(tt))] + [f"{u} en 2.8, non désignée" for u in sorted(set(tt) - set(vis))]
+    for u in sorted(set(tt) & set(vis)):
+        c = tt[u]
         if c[1] != str(vis[u][1]) or c[2] != str(vis[u][0]):
             e.append(f"{u} : {c[1]} impressions et {c[2]} clics écrits, {vis[u][1]} et {vis[u][0]} mesurés")
         if not re.fullmatch(r"P[1-5]", c[3]) or c[3] not in lt:
             e.append(f"{u} : lot {c[3]!r}")
-    if compte_entete(doc, "2.8") != len(vis):
+    if re.findall(r"\((\d+) pages\)", h28) != [str(len(vis))]:
         e.append(f"compte de l'en-tête 2.8 ({len(vis)} mesurées)")
     return e
 def O(doc):
@@ -3533,6 +3672,20 @@ def baliser(x, debut, k):
 def m_source(nom, f):
     # copie de la source mutée en mémoire, passée à l'instrument ; le texte de ce fichier ne change pas
     return lambda doc: (doc, {**SOURCES, nom: (f(SOURCES[nom][0]), SOURCES[nom][1])})
+PHR_28 = "Base W50 : tranche 1 à 3 : 14 pages, médiane 0 %, 0 page sous la médiane hors pages protégées ; tranche 4 à 10 : 100 pages, médiane 0 %, 0 page sous la médiane hors pages protégées ; tranche 11 à 20 : 32 pages, médiane 0 %, 0 page sous la médiane hors pages protégées."
+FAUX_28 = "Tranche 1 à 3 : 9 pages, médiane 4 %, 3 pages sous la médiane ; Tranche 4 à 10 : 61 pages, médiane 2 %, 7 pages sous la médiane ; Tranche 11 à 20 : 20 pages, médiane 1 %, 4 pages sous la médiane."
+def m_j12_31(debut):
+    # juge 12, J12-3 et J12-4 : 16e « à faire » en 31-, ligne sans barre en tête ou « |P05 » collé, que GFM met dans la table
+    return m_source("31-", lambda x: x.replace("\n\n## Limites de lecture", "\n## Limites de lecture", 1).replace("| P05 J7 |", debut + "P05 J99 fantôme | Ahrefs | Recommandation ajoutée | /x | à faire | non rattachée | J99 |\n| P05 J7 |", 1))
+def m_j12_6(doc):
+    # juge 12, J12-6 : source de la raison d'une ligne écartée de 6.3 cachée dans le titre d'un lien
+    l = ligne_de(doc, "### 6.3 ", lambda l: l.startswith("| ") and len(cellules(l)) > 3 and cellules(l)[1] == "écartée")
+    c = cellules(l); c[3] = '[raison](#r "Q38")'
+    return remplacer(doc, l, "| " + " | ".join(c) + " |")
+def m_def(m, definition):
+    # mutation, puis définition (de lien ou de note) posée avant la section 7
+    return lambda doc: remplacer(m(doc), "\n\n## 7. Dépendances", "\n\n" + definition + "\n\n## 7. Dépendances")
+SANS_GFM = "/analyseur/introuvable"
 FALSIFICATIONS = [
     ("F1", "route doublée dans 1.3", "P1", m_dup("### 1.3 ")),
     ("F2", "route non servie mise en découverte", "P3", m_ligne("### 1.3 ", lambda l: "| non servie | hors funnel |" in l, "| hors funnel |", "| découverte |")),
@@ -3688,6 +3841,27 @@ FALSIFICATIONS = [
     ("F154", "30- §4 (copie) : indexation dans une balise", "Z:30- §4 : balise HTML dans une cellule", m_source("30- §4", lambda x: baliser(x, "| `/tarifs` |", 2))),
     ("F155", "route sans backticks ajoutée en 1.3", "K:1.3 : ligne hors de la forme de tableau", m_apres("### 1.3 ", "| `/tarifs` |", "| /contact | décision | oui | décision | CONTACT | « tarif agence ia » |  | conversion |")),
     ("F156", "ligne de 6.2 sans barre en tête", "Z:6.2 : ligne hors de la forme de tableau", m_apres("### 6.2 ", "| P5 |", "P9 | L0 | lot inventé | - | - | 1 | - |")),
+    ("F157", "juge 12, J12-1 : phrases de tranche dans un titre de lien, chiffres faux visibles", "Z:2.8 : nœud link titré dans un paragraphe", lambda doc: remplacer(doc, PHR_28, '[Base W50](#z "' + PHR_28[len("Base W50 : "):-1] + '") : ' + FAUX_28)),
+    ("F158", "juge 12, J12-2 : phrases de tranche dans <span hidden>", "Z:2.8 : nœud html dans un paragraphe", lambda doc: remplacer(doc, PHR_28, "Base W50<span hidden> : " + PHR_28[len("Base W50 : "):-1] + "</span> : " + FAUX_28)),
+    ("F159", "juge 12, J12-3 : 31- (copie), « à faire » sans barre en tête", "R:16 recommandations au lieu de 15", m_j12_31("")),
+    ("F160", "juge 12, J12-4 : 31- (copie), « |P05 » collé", "R:16 recommandations au lieu de 15", m_j12_31("|")),
+    ("F161", "juge 12, J12-5 : code à espaces « ` /contact ` » en 2.7", "K:/ : autres pages écrites ['/contact', '/services/agents-ia'] ≠ ['/services/agents-ia']", m_ligne("### 2.7 ", lambda l: l.startswith("| `/` |"), "`/services/agents-ia` (1 impression) |", "`/services/agents-ia` (1 impression), ` /contact ` |")),
+    ("F162", "juge 12, J12-6 : source de 6.3 dans un titre de lien", "R:6.3 : nœud link titré dans une cellule lue", m_j12_6),
+    ("F163", "nœud html (<span hidden>) dans une cellule de 6.3", "R:6.3 : nœud html dans une cellule lue", m_ligne("### 6.3 ", lambda l: l.startswith("| A01 « chatbot interne entreprise » |"), "| P1 |", "| <span hidden>P1</span> |")),
+    ("F164", "nœud linkReference titré par sa définition en 6.4", "R:6.4 : nœud linkReference dans une cellule lue", m_def(m_cellule("### 6.4 ", "| K.10 Semrush SEO Writing Assistant |", 3, "[raison][r]"), '[r]: #q "Q38"')),
+    ("F165", "nœud image en 6.4", "R:6.4 : nœud image dans une cellule lue", m_cellule("### 6.4 ", "| K.10 Semrush SEO Writing Assistant |", 3, "![Q38](#q)")),
+    ("F166", "nœud imageReference en 6.2", "R:6.2 : nœud imageReference dans une cellule lue", m_def(m_ligne("### 6.2 ", lambda l: l.startswith("| P5 |"), "| P5 |", "| P5 ![P7][i] |"), "[i]: #i")),
+    ("F167", "nœud delete en 2.7", "K:2.7 : nœud delete dans une cellule lue", m_ligne("### 2.7 ", lambda l: l.startswith("| `/tarifs` |"), "`/tarifs/marketing-digital`", "~~`/contact`~~ `/tarifs/marketing-digital`")),
+    ("F168", "lien titré dans la requête principale de 1.3", "K:1.3 : nœud link titré dans une cellule lue", m_ligne("### 1.3 ", lambda l: l.startswith("| `/tarifs` |"), "| « tarif agence ia » |", '| [« tarif agence ia »](#t "agence ia") |')),
+    ("F169", "nœud footnoteReference en 2.8", "Z:2.8 : nœud footnoteReference dans une cellule lue", m_def(m_ligne("### 2.8 ", lambda l: l.startswith("| `/blog/connecter-claude-wordpress-shopify-mcp` |"), "| P4 |", "| P4[^n] |"), "[^n]: P9")),
+    ("F170", "seconde table 2.7 dans une citation", "K:2.7 : 2 tables dans l'arbre GFM au lieu d'une", lambda doc: remplacer(doc, "\n### 2.8 ", "\n> | Page | Requête | Autres pages | Traitement |\n> | --- | --- | --- | --- |\n> | `/contact` | - | `/tarifs` | inventé |\n\n### 2.8 ")),
+    ("F171", "second titre 6.2 dans une citation", "Z:6.2 : titre absent, multiple ou hors libellé dans l'arbre GFM", lambda doc: remplacer(doc, "\n### 6.3 ", "\n> ### 6.2 Lots\n\n### 6.3 ")),
+    ("F172", "31- (copie) : statut dans un lien titré", "R:31- : nœud link titré dans une cellule lue", m_source("31-", lambda x: x.replace("| à faire |", '| [à faire](#x "à vérifier") |', 1))),
+    ("F173", "30- §4 (copie) : indexation dans un lien titré", "Z:30- §4 : nœud link titré dans une cellule lue", m_source("30- §4", lambda x: x.replace("| `/tarifs` | p:tarifs.astro | oui |", '| `/tarifs` | p:tarifs.astro | [oui](#x "non") |', 1))),
+    ("F177", "juge 10, M5 : seconde phrase de tranche, majuscule en tête", "Z:tranche 1 à 3 : 2 phrases au lieu d'une", lambda doc: remplacer(doc, "Restent deux pages, chacune rattachée à son lot.", "Restent deux pages, chacune rattachée à son lot. Tranche 1 à 3 : 40 pages, médiane 12,5 %, 9 pages sous la médiane hors pages protégées.")),
+    ("F174", "analyseur GFM introuvable (R)", "R:analyseur GFM introuvable ou en échec", lambda doc: (doc, {**SOURCES, "gfm": SANS_GFM})),
+    ("F175", "analyseur GFM introuvable (K)", "K:analyseur GFM introuvable ou en échec", lambda doc: (doc, {**SOURCES, "gfm": SANS_GFM})),
+    ("F176", "analyseur GFM introuvable (Z)", "Z:analyseur GFM introuvable ou en échec", lambda doc: (doc, {**SOURCES, "gfm": SANS_GFM})),
     ("F129", "en-tête de 6.4 remplacé par une ligne de données", "R:6.4 : ligne hors de la forme de tableau", m_ligne("### 6.4 ", lambda l: l.startswith("| Recommandation (31-) |"), "| Recommandation (31-) | Statut | Lot | Action, preuve ou raison |", "| K.10 Semrush SEO Writing Assistant | à faire | P99 | contradiction |")),
     ("F95", "critère de design (21) visé par un lot L", "CY", lambda doc: remplacer(doc, "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17 |", "| `src/lib/templates/essay.ts`, `src/components/templates/EssayTemplate.astro` | 1, 6, 7, 17, 21 |")),
 ]
@@ -3709,6 +3883,7 @@ TEMOINS = [
     ("T10", "commentaire HTML fermé avant le titre de 2.7", "K", m_envelopper("\n### 2.7 ", "\n### 2.8 ", "\n<!-- note de relecture -->\n", "")),
     ("T11", "deux lignes de 6.2 permutées", "R", permuter("### 6.2 ", "| L10 |", "| L11 |")),
     ("T12", "code à chevrons entre backticks dans une note de 1.3", "K", m_cellule("### 1.3 ", "| `/tarifs` |", 6, "gabarit `src/pages/<route>.astro`")),
+    ("T13", "source de 6.3 en lien sans titre", "R", m_ligne("### 6.3 ", (lambda l: l.startswith("| ") and len(cellules(l)) > 3 and cellules(l)[1] == "écartée"), "(Q38", "([Q38](#q38)")),
     ("T9", "ligne de séparation de 6.4 alignée", "R", lambda doc: doc[:doc.index("| --- | --- | --- | --- |", doc.index("\n### 6.4 "))] + "| :--- | --- | --- | ---: |" + doc[doc.index("| --- | --- | --- | --- |", doc.index("\n### 6.4 ")) + len("| --- | --- | --- | --- |"):]),
 ]
 INSTRUMENTS = ("R", "K", "Z")
@@ -3836,6 +4011,27 @@ F153 30- §4 (copie) : ligne de page en commentaire → K:30- §4 : texte hors d
 F154 30- §4 (copie) : indexation dans une balise  → Z:30- §4 : balise HTML dans une cellule rougit : 30- §4 : balise HTML dans une cellule
 F155 route sans backticks ajoutée en 1.3          → K:1.3 : ligne hors de la forme de tableau rougit : 1.3 : ligne hors de la forme de tableau
 F156 ligne de 6.2 sans barre en tête              → Z:6.2 : ligne hors de la forme de tableau rougit : 6.2 : ligne hors de la forme de tableau
+F157 juge 12, J12-1 : phrases de tranche dans un titre de lien, chiffres faux visibles → Z:2.8 : nœud link titré dans un paragraphe rougit : 2.8 : nœud link titré dans un paragraphe
+F158 juge 12, J12-2 : phrases de tranche dans <span hidden> → Z:2.8 : nœud html dans un paragraphe rougit : 2.8 : nœud html dans un paragraphe
+F159 juge 12, J12-3 : 31- (copie), « à faire » sans barre en tête → R:16 recommandations au lieu de 15 rougit : 16 recommandations au lieu de 15
+F160 juge 12, J12-4 : 31- (copie), « |P05 » collé → R:16 recommandations au lieu de 15 rougit : 16 recommandations au lieu de 15
+F161 juge 12, J12-5 : code à espaces « ` /contact ` » en 2.7 → K:/ : autres pages écrites ['/contact', '/services/agents-ia'] ≠ ['/services/agents-ia'] rougit : / : autres pages écrites ['/contact', '/services/agents-ia'] ≠ ['/
+F162 juge 12, J12-6 : source de 6.3 dans un titre de lien → R:6.3 : nœud link titré dans une cellule lue rougit : 6.3 : nœud link titré dans une cellule lue
+F163 nœud html (<span hidden>) dans une cellule de 6.3 → R:6.3 : nœud html dans une cellule lue rougit : 6.3 : nœud html dans une cellule lue
+F164 nœud linkReference titré par sa définition en 6.4 → R:6.4 : nœud linkReference dans une cellule lue rougit : 6.4 : nœud linkReference dans une cellule lue
+F165 nœud image en 6.4                            → R:6.4 : nœud image dans une cellule lue rougit : 6.4 : nœud image dans une cellule lue
+F166 nœud imageReference en 6.2                   → R:6.2 : nœud imageReference dans une cellule lue rougit : 6.2 : nœud imageReference dans une cellule lue
+F167 nœud delete en 2.7                           → K:2.7 : nœud delete dans une cellule lue rougit : 2.7 : nœud delete dans une cellule lue
+F168 lien titré dans la requête principale de 1.3 → K:1.3 : nœud link titré dans une cellule lue rougit : 1.3 : nœud link titré dans une cellule lue
+F169 nœud footnoteReference en 2.8                → Z:2.8 : nœud footnoteReference dans une cellule lue rougit : 2.8 : nœud footnoteReference dans une cellule lue
+F170 seconde table 2.7 dans une citation          → K:2.7 : 2 tables dans l'arbre GFM au lieu d'une rougit : 2.7 : 2 tables dans l'arbre GFM au lieu d'une
+F171 second titre 6.2 dans une citation           → Z:6.2 : titre absent, multiple ou hors libellé dans l'arbre GFM rougit : 6.2 : titre absent, multiple ou hors libellé dans l'arbre GFM
+F172 31- (copie) : statut dans un lien titré      → R:31- : nœud link titré dans une cellule lue rougit : 31- : nœud link titré dans une cellule lue
+F173 30- §4 (copie) : indexation dans un lien titré → Z:30- §4 : nœud link titré dans une cellule lue rougit : 30- §4 : nœud link titré dans une cellule lue
+F177 juge 10, M5 : seconde phrase de tranche, majuscule en tête → Z:tranche 1 à 3 : 2 phrases au lieu d'une rougit : tranche 1 à 3 : 2 phrases au lieu d'une
+F174 analyseur GFM introuvable (R)                → R:analyseur GFM introuvable ou en échec rougit : analyseur GFM introuvable ou en échec
+F175 analyseur GFM introuvable (K)                → K:analyseur GFM introuvable ou en échec rougit : analyseur GFM introuvable ou en échec
+F176 analyseur GFM introuvable (Z)                → Z:analyseur GFM introuvable ou en échec rougit : analyseur GFM introuvable ou en échec
 F129 en-tête de 6.4 remplacé par une ligne de données → R:6.4 : ligne hors de la forme de tableau rougit : 6.4 : ligne hors de la forme de tableau
 T1  deux lignes de 2.7 permutées                 → K        reste vert
 T2  traitement d'une ligne de 2.7 réécrit        → K        reste vert
@@ -3848,8 +4044,9 @@ T8  phrase ajoutée après la table 2.7            → K        reste vert
 T10 commentaire HTML fermé avant le titre de 2.7 → K        reste vert
 T11 deux lignes de 6.2 permutées                 → R        reste vert
 T12 code à chevrons entre backticks dans une note de 1.3 → K        reste vert
+T13 source de 6.3 en lien sans titre             → R        reste vert
 T9  ligne de séparation de 6.4 alignée           → R        reste vert
-Instruments : 3/3 verts. Falsifications : 61/61 rougissent. Témoins : 12/12 restent verts.
+Instruments : 3/3 verts. Falsifications : 82/82 rougissent. Témoins : 13/13 restent verts.
 Aides de rédaction (aucune propriété affirmée par leur moyen) :
 P1  une ligne par route, statut du registre    OK
 P2  une étape parmi cinq                       OK
