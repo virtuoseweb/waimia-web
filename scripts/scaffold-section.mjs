@@ -23,7 +23,6 @@
  * Chaine de generation (apres ecriture, hors --dry-run) :
  *   1. node scripts/gen-section-aggregate.mjs   (FATAL) -> union + registry + demos .generated
  *   2. npx tsx scripts/derive-section-slots.mjs (best-effort : depend de tsx via npx)
- *   3. node scripts/gen-section-usage.mjs       (FATAL) -> usage reel .generated
  *
  * Contraintes : 0 dependance npm, deterministe, 0 U+2014 (rule 58), 0 token DS nouveau
  * (le squelette CONSOMME des tokens existants : --space-4, --text-small, --muted, --paper*, --ink).
@@ -388,13 +387,12 @@ function main() {
   }
   for (const f of created) log(`  + ${f}`);
 
-  // 7. Generateurs (aggregate FATAL, derive best-effort, usage FATAL)
+  // 7. Generateurs (aggregate FATAL, derive best-effort)
   log('generateurs :');
   const generators = [];
   try {
     generators.push(runGen(log, 'gen-section-aggregate', 'node', ['scripts/gen-section-aggregate.mjs'], true));
     generators.push(runGen(log, 'derive-section-slots', 'npx', ['tsx', 'scripts/derive-section-slots.mjs'], false));
-    generators.push(runGen(log, 'gen-section-usage', 'node', ['scripts/gen-section-usage.mjs'], true));
   } catch (e) {
     return emit(json, { ok: false, error: e.message, type, created, generators }, 1, e.message);
   }

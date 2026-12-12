@@ -34,6 +34,19 @@ export const heroIllustrationSchema = z.object({
   side: z.enum(['left', 'right']).default('right'),
 });
 
+// Fondateur sous les CTA d'un hero (gabarit G1 : « photo de Simon avec une phrase »).
+// Partage par hero-masthead-card et hero-split-media. Optionnel cote type → rendu
+// strictement identique sans ce champ. `photo` = chemin public d'une photo carree
+// detouree (ex. /images/simon/simon-beros-avatar.webp), rendue en rond de 56 px.
+export const heroFounderSchema = z.object({
+  photo: z.string(),
+  alt_fr: z.string(),
+  alt_en: z.string(),
+  name: z.string(),
+  line_fr: z.string(),
+  line_en: z.string(),
+});
+
 export const metricSchema = z.object({
   value: z.string(),
   label_fr: z.string(),

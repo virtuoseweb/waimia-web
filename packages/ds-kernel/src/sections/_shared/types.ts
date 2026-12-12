@@ -2,7 +2,7 @@
 //
 // `SectionMeta` = `SectionDescriptor` (cf src/lib/section-registry.ts) SANS le runtime
 // `component` (chaque module porte son propre `Component.astro`) ni `usage` (touchpoint 5,
-// dérivé de SECTIONS dans library-manifest). Le `meta.ts` de chaque module exporte un objet
+// retiré avec le manifeste de bibliothèque). Le `meta.ts` de chaque module exporte un objet
 // de ce type ; le codegen recompose `SectionDescriptor` en réattachant `component`.
 //
 // FEUILLE PURE : n'importe QUE des TYPES. `section-facets` est une feuille pure (0 import).

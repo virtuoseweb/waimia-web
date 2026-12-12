@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · IA vidéo en entreprise : la nuit, un homme à côté d'un vieux projecteur regarde son double géant apparaître sur un grand écran. -->
+  <defs><g id="man"><circle cx="0" cy="-92" r="8" fill="{{subject}}"/><path d="M-9 -82 Q0 -86 9 -82 L11 -46 L-11 -46 Z" fill="{{subject}}"/><path d="M-11 -47 L11 -47 L9 -26 L-9 -26 Z" fill="{{subject}}"/><rect x="-8" y="-27" width="6" height="27" fill="{{subject}}"/><rect x="2" y="-27" width="6" height="27" fill="{{subject}}"/></g></defs>
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <rect y="520" width="1456" height="104" fill="{{ground}}"/>
+  <rect y="516" width="1456" height="6" fill="{{mid}}"/>
+  <!-- faisceau -->
+  <path d="M446 366 L880 96 L880 446 Z" fill="{{deep}}"/>
+  <!-- écran sur deux poteaux -->
+  <rect x="902" y="440" width="10" height="80" fill="{{detail}}"/>
+  <rect x="1268" y="440" width="10" height="80" fill="{{detail}}"/>
+  <rect x="880" y="96" width="420" height="350" fill="{{shape}}"/>
+  <rect x="880" y="88" width="420" height="10" fill="{{detail}}"/>
+  <!-- le double, à l'écran -->
+  <use href="#man" transform="translate(1090 446) scale(3.4)"/>
+  <!-- projecteur sur trépied -->
+  <path d="M396 410 L360 516 L370 516 L402 414 Z" fill="{{detail}}"/>
+  <path d="M404 410 L440 516 L430 516 L398 414 Z" fill="{{detail}}"/>
+  <rect x="396" y="404" width="8" height="112" fill="{{detail}}"/>
+  <rect x="352" y="350" width="90" height="56" rx="6" fill="{{detail}}"/>
+  <circle cx="374" cy="334" r="24" fill="{{detail}}"/><circle cx="374" cy="334" r="8" fill="{{field}}"/>
+  <circle cx="424" cy="330" r="20" fill="{{detail}}"/><circle cx="424" cy="330" r="7" fill="{{field}}"/>
+  <rect x="440" y="362" width="12" height="20" fill="{{light}}"/>
+  <!-- l'homme, à côté -->
+  <use href="#man" transform="translate(300 520) scale(1.6)"/>
+</svg>

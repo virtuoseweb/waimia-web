@@ -27,8 +27,8 @@
 [data-layout='split-2-1']      { --sec-grid: 2fr 1fr; }
 
 /* ── P1 · vocabulaire de layout étendu (Vague 0, strat 03-library-strategy §12.2-B) ──
-   Prérequis à la production de presets en masse : sans ces ids le gate check-presets
-   refuse toute diversité de grille au-delà des 9 d'origine. Même idiome exact que
+   Prérequis à la production de presets en masse : sans ces ids le gate de presets (retiré)
+   refusait toute diversité de grille au-delà des 9 d'origine. Même idiome exact que
    ci-dessus (le composant lit `grid-template-columns: var(--sec-grid, <défaut famille>)`)
    → GÉNÉRIQUE et non-breaking : une section qui ne consomme pas --sec-grid ignore la
    règle ; celle qui la lit prend la nouvelle fraction. Fractions STRUCTURELLES (0 token

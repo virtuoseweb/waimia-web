@@ -68,7 +68,7 @@ test('production : doc, suivi, outillage, workflows, tests et fichiers racine se
 });
 
 test('production : un fichier que le build lit (scripts, public, private, JSON racine, Markdown imbriqué), on déploie', () => {
-  for (const f of ['scripts/gen-site-pages.mjs', 'public/images/a.webp', 'private/telechargements/a.pdf',
+  for (const f of ['scripts/gen-section-aggregate.mjs', 'public/images/a.webp', 'private/telechargements/a.pdf',
     'package.json', 'vercel.json', 'src/content/dashboard-seo/a.md', 'astro.config.mjs']) {
     const r = run(sandbox(files('docs/a.md', f)), { VERCEL_ENV: 'production', VERCEL_GIT_COMMIT_REF: 'main' });
     assert.equal(r.code, 1, f);

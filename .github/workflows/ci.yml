@@ -55,11 +55,6 @@ jobs:
       - name: Typecheck (astro check)
         run: pnpm exec astro check
 
-      # Gate codegen : drift entre les touchpoints du catalogue (schema/demos/registry/composants/manifest).
-      # exit 1 si désynchronisé → empêche une PR de casser la source unique de la bibliothèque.
-      - name: Drift-guard catalogue (touchpoints)
-        run: node scripts/check-touchpoints.mjs
-
       # Gate qualité GF-1 structurel sur le dist/ bâti (pages indexées only) : heading-order,
       # liens internes redirect-aware, img alt, html lang. exit 1 sur régression ; les dettes
       # connues (gated produit/légal) sont listées non-bloquantes via ALLOWLIST documentée.
@@ -232,7 +227,8 @@ jobs:
     # Épinglé : `ubuntu-latest` est passé sur Ubuntu 26.04, que Playwright 1.60 ne gère pas
     # (« does not support chromium on ubuntu26.04-x64 »). Revenir à latest quand Playwright le gère.
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    # 40 min : le balayage GF-1 parcourt toutes les pages du sitemap (~280) depuis le 12/12/2026.
+    timeout-minutes: 40
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -276,15 +272,16 @@ jobs:
           kill $SERVE_PID 2>/dev/null || true
           exit $STATUS
 
-      # GF-1 visuel des types du catalogue (/preview/<type>) contre le build complet servi. Il
-      # tournait sur la preview Vercel (gf1-vercel-sweep.yml) ; depuis le 6 novembre 2026, Vercel
+      # GF-1 visuel des pages publiques du build servi (URL lues dans dist/client/sitemap-*.xml).
+      # Il visait les /preview/<type> du catalogue, retirés avec l'outillage de design (12/12/2026).
+      # Il tournait sur la preview Vercel (gf1-vercel-sweep.yml) ; depuis le 6 novembre 2026, Vercel
       # ne construit plus de preview par PR (économie de builds) : il tourne donc ici.
-      - name: GF-1 · balayage visuel du catalogue (build servi)
+      - name: GF-1 · balayage visuel des pages publiques (build servi)
         run: |
           node scripts/serve-dist.mjs --port 4331 --root dist/client &
           SERVE_PID=$!
           for i in $(seq 1 30); do curl -sf http://localhost:4331/ >/dev/null 2>&1 && break; sleep 1; done
-          node scripts/gf1-cloud-sweep.mjs --base http://localhost:4331 --dist-preview dist/client/preview --out gf1-artifacts
+          node scripts/gf1-cloud-sweep.mjs --base http://localhost:4331 --dist dist/client --out gf1-artifacts
           STATUS=$?
           kill $SERVE_PID 2>/dev/null || true
           exit $STATUS

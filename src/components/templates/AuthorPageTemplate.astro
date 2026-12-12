@@ -449,7 +449,20 @@ const ctaData = {
   <div class="author-page">
     {/* Masthead → archétype HeroSplit, preset hero-author (sections/) */}
     <HeroSplit data={heroData} lang={lang} transitionId={pageTransitionId}>
-      <PortraitSimon slot="portrait" size="lg" variant="default" />
+      {author.photo ? (
+        <img
+          slot="portrait"
+          class="author-photo"
+          src={author.photo}
+          alt={(lang === 'fr' ? author.photoAlt_fr : author.photoAlt_en ?? author.photoAlt_fr) ?? displayName}
+          width="500"
+          height="500"
+          loading="eager"
+          decoding="async"
+        />
+      ) : (
+        <PortraitSimon slot="portrait" size="lg" variant="default" />
+      )}
     </HeroSplit>
 
     {expertiseData && <KeywordStrip data={expertiseData} lang={lang} />}
@@ -486,5 +499,15 @@ const ctaData = {
   .author-page {
     background: var(--paper);
     color: var(--ink);
+  }
+  /* Photo réelle de l'auteur quand la fiche en porte une (sinon portrait au trait). */
+  .author-photo {
+    position: relative;
+    display: block;
+    width: min(100%, 280px);
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: var(--radius-md, 8px);
   }
 </style>

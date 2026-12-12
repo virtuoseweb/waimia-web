@@ -153,8 +153,8 @@ export function listFacetCounts(): Record<FacetKind, FacetCount[]> {
 
 // ───────────── Sections liées (Wave preview/détail · helpers purs, build-time) ─────────────
 //
-// Couche data consommée par la fiche détail `/library/[type]` ET le manifest MCP tier 2
-// (mcp-manifest.ts → SectionDetail.related). Source de vérité unique = le registry → 0 drift.
+// Couche data consommée autrefois par la fiche détail `/library/[type]` et le manifeste MCP,
+// retirés le 12/12/2026. Source de vérité unique = le registry → 0 drift.
 // Tout est dérivé de listSections()/getSectionMeta()/listCategories() (0 nouvelle dépendance).
 
 /** Une section similaire avec son score de proximité (déterministe, SSG). */
