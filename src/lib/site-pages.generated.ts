@@ -14386,6 +14386,15 @@ export const SITE_PAGES: SitePage[] = [
     "sections": []
   },
   {
+    "route": "/blog/claude-code-gitlab-ci",
+    "title": "Claude Code dans GitLab CI/CD : la même revue, sans GitHub",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/claude-code-gitlab-ci.json",
+    "editable": false,
+    "sections": []
+  },
+  {
     "route": "/blog/claude-code-skills",
     "title": "Skill Claude Code : créer et partager une compétence en équipe",
     "group": "blog",
@@ -14805,6 +14814,15 @@ export const SITE_PAGES: SitePage[] = [
     "group": "blog",
     "collection": "blog",
     "file": "blog/gpt-6-2-astra-sol-pme.json",
+    "editable": false,
+    "sections": []
+  },
+  {
+    "route": "/blog/gpt-6-3-astra-pme",
+    "title": "GPT-6.3 Astra, sorti le 11 décembre 2026 : ce qui change pour une PME",
+    "group": "blog",
+    "collection": "blog",
+    "file": "blog/gpt-6-3-astra-pme.json",
     "editable": false,
     "sections": []
   },
@@ -16403,6 +16421,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/chatgpt-shopping-e-commerce",
       "/blog/claude-artefacts-applications-bureau",
       "/blog/claude-chatgpt-mistral-offres-equipe",
+      "/blog/claude-code-gitlab-ci",
       "/blog/claude-code-skills",
       "/blog/claude-cowork-vs-claude-code",
       "/blog/claude-cowork-windows",
@@ -16450,6 +16469,7 @@ export const SITE_GROUPS: Array<{ id: string; label_fr: string; routes: string[]
       "/blog/gems-gemini-competences-workspace",
       "/blog/geo-local-recommande-par-les-ia",
       "/blog/gpt-6-2-astra-sol-pme",
+      "/blog/gpt-6-3-astra-pme",
       "/blog/gpt-actions-personnalisees-mcp",
       "/blog/hermes-agent-v0-22-modeles-locaux-connecteurs",
       "/blog/ia-agence-communication",
