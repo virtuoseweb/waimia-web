@@ -42,6 +42,15 @@ interface Props {
   auditUrl: string;
   /** Variante rapport (outils gratuits) : remplace le récapitulatif. */
   report?: ReportEmail;
+  /** Lien signé de refus de la relance J+3 (absent : aucune relance planifiée, aucune mention). */
+  refusUrl?: string;
+}
+
+function refusLine(refusUrl: string | undefined, lang: "fr" | "en"): string {
+  if (!refusUrl) return "";
+  return lang === "en"
+    ? `<p style="${mutedStyle}">Simon will write to you in 3 days, with a single question. If you prefer not to receive it: <a href="${escapeUrl(refusUrl)}" style="${accentLinkStyle}">decline in one click</a>.</p>`
+    : `<p style="${mutedStyle}">Simon vous écrira dans 3 jours, une seule question. Vous préférez ne pas la recevoir : <a href="${escapeUrl(refusUrl)}" style="${accentLinkStyle}">refuser en un clic</a>.</p>`;
 }
 
 /**
@@ -61,7 +70,7 @@ export interface ReportEmail {
   bookingUrl: string;
 }
 
-function ReportDelivery(report: ReportEmail, pageUrl: string): string {
+function ReportDelivery(report: ReportEmail, pageUrl: string, refusUrl?: string): string {
   const metrics = report.metrics
     .map(
       (m, i) =>
@@ -86,7 +95,8 @@ function ReportDelivery(report: ReportEmail, pageUrl: string): string {
     `<p style="margin:24px 0 28px;"><a href="${escapeUrl(report.bookingUrl)}" style="${buttonLinkStyle}">Réserver l'audit IA</a></p>` +
     `<p style="${pStyle}margin:0 0 2px;">Bien à vous,</p>` +
     `<p style="${pStyle}">L'équipe Waimia</p>` +
-    `<p style="${mutedStyle}margin-top:24px;">Vous recevez ce message parce que vous l'avez demandé sur <a href="${escapeUrl(pageUrl)}" style="color:${MUTED};text-decoration:underline;">waimia.com</a>. Sans inscription à la lettre mensuelle, c'est le seul que vous recevrez. Une question : <a href="mailto:${SITE.email}" style="${accentLinkStyle}">${SITE.email}</a></p>`;
+    refusLine(refusUrl, "fr") +
+    `<p style="${mutedStyle}margin-top:24px;">Vous recevez ce message parce que vous l'avez demandé sur <a href="${escapeUrl(pageUrl)}" style="color:${MUTED};text-decoration:underline;">waimia.com</a>. ${refusUrl ? "Sans inscription à la lettre mensuelle, seul l'e-mail de Simon annoncé ci-dessus peut suivre." : "Sans inscription à la lettre mensuelle, c'est le seul que vous recevrez."} Une question : <a href="mailto:${SITE.email}" style="${accentLinkStyle}">${SITE.email}</a></p>`;
   return wrapEmail(content, report.preview);
 }
 
@@ -98,8 +108,9 @@ export default function LeadMagnetDelivery({
   summary = [],
   auditUrl,
   report,
+  refusUrl,
 }: Props): string {
-  if (report) return ReportDelivery(report, pageUrl);
+  if (report) return ReportDelivery(report, pageUrl, refusUrl);
   const titleSafe = escapeHtml(title);
 
   const summaryBlock =
@@ -161,7 +172,8 @@ export default function LeadMagnetDelivery({
     summaryBlock +
     `<p style="${pStyle}">${en ? "The online page stays available:" : "La page en ligne reste accessible :"} <a href="${escapeUrl(pageUrl)}" style="${accentLinkStyle}">${escapeHtml(pageUrl)}</a></p>` +
     `<p style="${pStyle}">${en ? `To go from this to a first project, the AI audit lasts 45 minutes by video and is free: <a href="${escapeUrl(auditUrl)}" style="${accentLinkStyle}">pick a slot</a>.` : `Pour passer de ces éléments à un premier chantier, l'audit IA dure 45 minutes en visio et il est gratuit : <a href="${escapeUrl(auditUrl)}" style="${accentLinkStyle}">choisir un créneau</a>.`}</p>` +
-    `<p style="${mutedStyle}">${en ? `You receive this message because you asked for it. Unless you also ticked the monthly newsletter, it is the only one you will receive. A question: <a href="mailto:${SITE.email}" style="${accentLinkStyle}">${SITE.email}</a>` : `Vous recevez ce message parce que vous l'avez demandé. Sans inscription à la lettre mensuelle de votre part, c'est le seul que vous recevrez. Une question : <a href="mailto:${SITE.email}" style="${accentLinkStyle}">${SITE.email}</a>`}</p>`;
+    refusLine(refusUrl, lang) +
+    `<p style="${mutedStyle}">${en ? `You receive this message because you asked for it. ${refusUrl ? "Unless you also ticked the monthly newsletter, only Simon's email announced above can follow." : "Unless you also ticked the monthly newsletter, it is the only one you will receive."} A question: <a href="mailto:${SITE.email}" style="${accentLinkStyle}">${SITE.email}</a>` : `Vous recevez ce message parce que vous l'avez demandé. ${refusUrl ? "Sans inscription à la lettre mensuelle de votre part, seul l'e-mail de Simon annoncé ci-dessus peut suivre." : "Sans inscription à la lettre mensuelle de votre part, c'est le seul que vous recevrez."} Une question : <a href="mailto:${SITE.email}" style="${accentLinkStyle}">${SITE.email}</a>`}</p>`;
 
   return wrapEmail(content, en ? `${title} · your file` : `${title} · la version à garder`, pageUrl);
 }
