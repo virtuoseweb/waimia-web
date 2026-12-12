@@ -211,3 +211,20 @@ La règle « une section qui existe dans `src/sections/` ou une tâche DS nommé
 Même jour, après la première série de maquettes, Simon : « Je pense que cela manque de dimensions (calques) pour créer un design un peu plus complexe sur les modèles et de mise en valeur avec plus d'image déjà créer qu'on a dans la bdd avec l'ensemble des images généré par le skill waimia illustration ou de nouvelle image que tu peux faire en svg en utilisant le skill ou sans l'utiliser si tu veux faire des trucs encore plus merveilleux pour éviter que sa face trop amat de bloc, et texte dans les modèles mais sinon les nouvelles bases sont beaucoup mieux que les anciennes. Evite l'IA slop en créant des choses originales comme un web designer créatif avec beaucoup d'expérience on fait de l'éditorial-tech/swiss donc s'est bien la DA actuel mais tu respectes un peu trop les archétypes de ses styles on doit aussi apporter créativité et être plus narratif avec une expérience premium mais toujours aussi efficace dans la compréhension du message et des textes (tout au service de la retention lecture, du click et de la conversion) avec un bounce rate visé inférieur à 20% »
 
 Ce qui en découle pour chaque modèle (version suivante, nouvelle page du canevas) : profondeur par calques (images et formes qui chevauchent les sections, plans superposés, découpes), images de la bibliothèque `public/images/illustrations/ds/` ou SVG nouveaux dans la palette d'illustration, un récit qui guide la lecture de section en section, une DA éditoriale-tech suisse tenue mais pas appliquée comme un gabarit. Les nouvelles bases restent le point de départ. Cible de comportement : taux de rebond sous 20 %, mesuré après mise en production (GA4 ou Umami, 28 jours), avec la rétention de lecture et le clic sur le CTA principal.
+
+### Maquettes validées au 12/12/2026
+
+Décision d'orchestration du 12/12, prise sous la délégation de Simon (« pour tout tu tranches et fais au mieux », `26-reponses-simon-2026-12-10.md:10`, et délégation du 12/12 relayée par l'orchestrateur) : la maquette validée d'un modèle est la dernière version publiée sur son canevas. Une version suivante, publiée comme nouvelle page du même canevas, devient la maquette validée dès sa publication, et cette liste change dans le même geste. `33-refonte-visuelle.md` rattache chaque type de page à sa maquette validée et au lot V qui la porte (index 2.0).
+
+| Canevas | Lien | Maquettes validées |
+| --- | --- | --- |
+| Billet | https://claude.ai/artifact/FLCfAXSbafq3Sb6HJPzYsN | billet-v3 |
+| Guide | https://claude.ai/artifact/KMVSKFRYBwaRe76hHzR5Yq | guide-v3 |
+| Implantation | https://claude.ai/artifact/VXu1d3X4mz9NWzgjerqnPq | implantation-v4 |
+| Services | https://claude.ai/artifact/5NRjJ8P4K9EQ3s7VM8mwKT | services-v4, tarifs-v4 |
+| Conversion | https://claude.ai/artifact/SPENVUi2hP731vzUmRY3wR | accueil-v4, audit-v4, landing-v4, contact-v4, remerciement-v4 |
+| Preuves | https://claude.ai/artifact/4uTFBaZRJ6j6ibUpdjtzkT | secteur-v5, démonstration-v3, cas-usage-v3, cas-client-v3 |
+| Ressources | https://claude.ai/artifact/PYknVcVwfzCYL36f6W7KEm | outil-v4, diagnostic-v4, comparatif-v4, hub-v4, actualité-v3 |
+| Marque | https://claude.ai/artifact/WKva1oXw6T57RZRL19k4uq | agence-v3, auteur-v4, formation-v4 |
+
+tarifs-v4 est la page « Tarifs v4 (correctifs mobiles, CTA de la page) » du canevas Services, page témoin `/tarifs` ; `/tarifs/marketing-digital` n'a pas encore de maquette, et l'inventaire en cours (35-) dira s'il lui faut un modèle propre. Aucune maquette validée au 12/12 pour les types légale, utilitaire et autre (page bespoke), en cours dans la vague 2 (canevas Marque et Ressources) ; le fichier non routé n'en demande pas. Le lot V de ces types publie d'abord sa maquette sur un canevas (nouvelle page), puis la porte.
