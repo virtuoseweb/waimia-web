@@ -175,3 +175,21 @@ Chaque lot de page (P1 à P5) et chaque lot de refonte qui change la structure d
    - Les pages commerciales lient vers les preuves (cas clients, études).
 7. **Mesure.** Relevé GSC et GEO avant le changement, puis à J+28 (section 8). Les pages protégées suivent la section 10.
 
+
+## 12. Demande de Simon du 12/12/2026 : chaque composant de la bibliothèque et le top 10 par requête
+
+Simon : « Il faut bien refondre/améliorer/revoir le design de chaque modèle de page / chaque composant dans la library / et revoir le contenu pour intégrer toute les modifications recommandé par ahref et semrush et ce que montre la data pour avoir de meilleur position individuelle sur chaque requète pour chaque page donc plus d'impression et de click en essayant d'atteindre le top 10 sur l'ensemble des requètes ».
+
+Ce qui était déjà couvert : les modèles de page (lots L et V, `33-`), le contenu et les recommandations Ahrefs et Semrush (`31-`, lots P), la cible de chaque requête (`32-` 2.2). Ce que la demande ajoute :
+
+- **Bibliothèque.** Les composants sont revus comme conséquence des refontes de page, pas un par un sur leur fiche : on crée ou on améliore les sections dont la nouvelle composition a besoin, on retire celles qui ne servent plus.
+- **Top 10 par requête.** L'objectif se lit requête par requête, couple page et requête de `keywords.json` : base GSC 2026-W50, relevé à J+28 de chaque lot ; une requête hors du top 10 rouvre sa page dans la boucle (recette de la section 11). Les requêtes à forte difficulté peuvent rester hors du top 10 sans liens externes, que le goal exclut (notoriété) : l'écart est mesuré et écrit, pas caché.
+
+Même jour, Simon : « est ce que le plus simple s'est pas une nouvelle proposition avec le contenu de la page dans un nouveau artéfacts avec le skill /frontend-design:frontend-design et l'utilisation de claude design pour se déconnecter de la library qui à l'air d'empècher la créativité des agents et de les cantonner a des cases alors qu'ils devraient revoir entièrement les secitons de chaque modèle les retrier et les réordonner en ajoutant supprimant certaine section et certaine partie ou il y a beaucoup de texte devrait être stylysé pour donner envie aux visiteurs de parcourir l'information. »
+
+Méthode retenue, en deux temps :
+
+1. **Exploration libre, en artefact.** Pour chaque modèle de page, une proposition faite avec le skill `frontend-design` dans un artefact de type Design, sans la contrainte du catalogue : sections triées, réordonnées, ajoutées ou supprimées, blocs de texte longs mis en forme pour donner envie de lire (étapes, chiffres mis en avant, comparatifs, onglets, citations extraites). La palette, les polices et le style d'illustration du site restent, pour que la proposition reste Waimia. Contenu réel de la page témoin seulement, aucun fait inventé ; le title et le H1 d'une page protégée ne bougent pas. Chaque proposition passe `design:design-critique` avant d'être montrée à Simon.
+2. **Mise en production par le catalogue.** Le site se rend depuis `src/sections/` : une proposition retenue devient des sections ou variantes nouvelles, ou améliorées, passées par le DS Studio, jamais du markup orphelin dans une page. La liberté vaut pour la conception, pas pour un raccourci dans le code.
+
+Les propositions ne changent aucun modèle livré : elles peuvent précéder le 10/10 de la stratégie (section 3 bis), qui reste requis avant la mise en production des modèles.
