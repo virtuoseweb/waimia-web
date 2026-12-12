@@ -17,7 +17,7 @@
  *
  * Méthode : analyse STATIQUE (lecture texte + regex tolérante), JAMAIS d'`import()`.
  * Les modules importent `astro:content` (module virtuel Astro non résoluble hors build)
- * et un `.astro` (non chargeable par Node), exactement comme check-touchpoints.mjs.
+ * et un `.astro` (non chargeable par Node).
  *
  * Sortie :
  *   - rapport par module : OK / liste des manques.

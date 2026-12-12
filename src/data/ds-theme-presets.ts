@@ -48,7 +48,7 @@ export interface StyleThemeSwatch {
   ink?: string;
 }
 
-/** Thème normalisé exposé aux écrans (structurellement compatible avec atelier-ui `StyleTheme`). */
+/** Thème normalisé exposé aux écrans (forme héritée de l'ancien `StyleTheme` de l'atelier). */
 export interface StyleThemeData {
   /** Id stable (slug) : sert de clé de sélection et de data-testid. */
   id: string;
