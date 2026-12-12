@@ -16,6 +16,7 @@
     "lint": "echo \"waimia-web: lint TBD (ajouter eslint quand stabilisé)\"",
     "format": "prettier --write \"src/**/*.{astro,ts,tsx,js,jsx,md,json}\"",
     "test:e2e": "playwright test",
+    "test:estimate": "npx tsx --test scripts/tests/custom-estimate.test.mjs",
     "test:e2e:ui": "playwright test --ui",
     "test:e2e:prod": "PLAYWRIGHT_BASE_URL=https://waimia.com playwright test",
     "prospect:score": "node scripts/prospecting/score-icp-bant.mjs",

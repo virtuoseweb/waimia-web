@@ -459,3 +459,88 @@ export function engagementOffer(id: string): EngagementOffer {
   if (!found) throw new Error(`offre du parcours inconnue : ${id}`);
   return found;
 }
+
+// ─── Sur mesure : estimation en heures (Q24, Q26, Q27 du 2026-12-07) · SOURCE UNIQUE ─────
+// Le sur mesure se vend sur devis, sans prix par module (Q26). Le mode de calcul qu'on peut
+// énoncer (Q24) : temps de projet réalisé avec l'IA, orchestration du développement par nos
+// agents, facturé au taux horaire. Une fourchette de prix n'est donc JAMAIS un montant saisi :
+//
+//   fourchette de prix = fourchette d'heures × HOURLY_RATE_EUR   (99 € HT de l'heure)
+//
+// Le sprint de cadrage (SCOPING_SPRINT_EUR, 999 € HT, 10 h) reste la porte d'entrée à prix
+// fixe ; il est déduit du projet signé sous 30 jours (Q25). Il ne s'ajoute donc pas à la
+// fourchette de réalisation : il est affiché à côté (voir src/lib/custom-estimate.ts).
+//
+// Les heures sont la SEULE donnée propre à cette grille. Ce sont des propositions soumises à
+// la relecture de Simon en PR (Q27) : un ordre de grandeur par réponse, additionné sur les trois
+// questions. Repère : le plancher du type « outil interne » (20 h) retombe sur le « dès 2 000 € »
+// du pilote (PILOT_FLOOR_EUR ÷ HOURLY_RATE_EUR). Aucun montant n'est écrit ici : tout vient
+// des heures et des deux prix ci-dessus. Gate : `node scripts/check-pricing.mjs`.
+
+export type EstimateQuestionId = 'type' | 'integrations' | 'volume';
+
+export interface EstimateOption {
+  /** Identifiant stable de la réponse (kebab-case). */
+  id: string;
+  label: { fr: string; en: string };
+  /** Heures de projet attribuées à cette réponse (bornes basse et haute, entières). */
+  hours: { min: number; max: number };
+}
+
+export interface EstimateQuestion {
+  id: EstimateQuestionId;
+  label: { fr: string; en: string };
+  /** Réponse retenue pour la fourchette par défaut (rendu serveur, sans JavaScript). */
+  defaultId: string;
+  options: readonly EstimateOption[];
+}
+
+export const CUSTOM_ESTIMATE_QUESTIONS: readonly EstimateQuestion[] = [
+  {
+    id: 'type',
+    label: { fr: 'Quel type d’outil ?', en: 'What kind of tool?' },
+    defaultId: 'outil-interne',
+    options: [
+      {
+        id: 'outil-interne',
+        label: { fr: 'Outil interne (suivi, formulaires, tableau de bord)', en: 'Internal tool (tracking, forms, dashboard)' },
+        hours: { min: 20, max: 40 },
+      },
+      {
+        id: 'portail',
+        label: { fr: 'Portail client ou extranet', en: 'Client portal or extranet' },
+        hours: { min: 40, max: 80 },
+      },
+      {
+        id: 'back-office',
+        label: { fr: 'Back-office, CRM ou ERP', en: 'Back office, CRM or ERP' },
+        hours: { min: 60, max: 120 },
+      },
+      {
+        id: 'mvp-saas',
+        label: { fr: 'MVP SaaS', en: 'SaaS MVP' },
+        hours: { min: 80, max: 160 },
+      },
+    ],
+  },
+  {
+    id: 'integrations',
+    label: { fr: 'Combien d’outils à brancher ?', en: 'How many tools to connect?' },
+    defaultId: 'un-deux',
+    options: [
+      { id: 'aucun', label: { fr: 'Aucun', en: 'None' }, hours: { min: 0, max: 0 } },
+      { id: 'un-deux', label: { fr: '1 à 2', en: '1 to 2' }, hours: { min: 8, max: 20 } },
+      { id: 'trois-plus', label: { fr: '3 ou plus', en: '3 or more' }, hours: { min: 20, max: 50 } },
+    ],
+  },
+  {
+    id: 'volume',
+    label: { fr: 'Combien d’utilisateurs ?', en: 'How many users?' },
+    defaultId: 'jusqu-a-10',
+    options: [
+      { id: 'jusqu-a-10', label: { fr: 'Jusqu’à 10', en: 'Up to 10' }, hours: { min: 0, max: 0 } },
+      { id: '11-a-50', label: { fr: '11 à 50', en: '11 to 50' }, hours: { min: 4, max: 12 } },
+      { id: 'plus-de-50', label: { fr: 'Plus de 50', en: 'More than 50' }, hours: { min: 12, max: 30 } },
+    ],
+  },
+];
