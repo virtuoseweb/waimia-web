@@ -2,6 +2,13 @@
 
 > Source de vérité unique du **format module co-localisé** `src/sections/<type>/` et de son gate.
 > Daté 2026-06-28. Blueprint d'exécution complet (découpe T1..T5, risques) : `tasks/wave-38-colocation-spec.md`.
+>
+> **Mise à jour du 12/12/2026 (retrait de l'outillage de design, lot 2)** : un module ne compte plus que
+> `Component.astro` et `index.ts` (`export default { id, schema, Component }`) côté app, et `schema.ts` dans
+> `packages/ds-kernel/src/sections/<type>/`. `demo.ts`, `meta.ts`, les registres (`section-registry`,
+> `section-demos`, `section-components`, `section-family`) et 59 types sans usage public ont été retirés.
+> `gen:section-aggregate` n'écrit plus que `sections.generated.ts` et `section-loaders.generated.ts` ;
+> `check:section-modules` refuse un `demo.ts` ou un `meta.ts`. Le reste de ce document est historique.
 
 ## Pourquoi
 

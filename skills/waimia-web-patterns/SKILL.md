@@ -1,6 +1,6 @@
 ---
 name: waimia-web-patterns
-description: Patterns de code et conventions extraits de l'historique git de waimia-web (catalogue de sections composables, gates DS, commits avec preuve GF-1). A charger avant toute contribution au repo.
+description: Patterns de code et conventions extraits de l'historique git de waimia-web (sections composables, gates DS, commits avec preuve GF-1). A charger avant toute contribution au repo.
 version: 1.0.0
 source: local-git-analysis
 analyzed_commits: 200
@@ -23,40 +23,37 @@ type(scope): description en francais
 - **Preuve dans le corps du commit** : 202 mentions GF-1/Playwright/screenshot/getComputedStyle sur 200 commits. Un commit qui revendique un rendu ou un fix cite sa preuve empirique (commande + resultat observe), pas une assertion.
 - 1 scope = 1 commit ; jamais d'add global de tout le repo (stager fichier par fichier).
 
-## Architecture : catalogue de sections composables
+## Architecture : sections composables
 
-Le coeur du repo est un catalogue de sections. Chaque type de section est co-localise :
+Chaque type de section est co-localise :
 
 ```
 src/sections/<type>/
 ├── Component.astro   # rendu, API { data, lang }
-├── demo.ts           # donnees de demo pour /preview/<type>
-├── meta.ts           # metadonnees catalogue
-└── index.ts          # export
+└── index.ts          # export { id, schema, Component }
 packages/ds-kernel/src/sections/<type>/schema.ts   # contrat Zod
 ```
 
-Fichiers **GENERES, ne jamais editer a la main** (regeneres par `npm run gen:*`, le prebuild lance `gen-section-aggregate` + `gen-section-usage`) :
-- `packages/ds-kernel/src/schemas/sections.generated.ts`
-- `packages/ds-kernel/src/lib/section-family.generated.ts`
-- `src/lib/section-registry.generated.ts` et `src/lib/section-demos.generated.ts`
-- `src/data/ds-section-manifest.json`, `src/data/section-quickref.json`
+Demos, metadonnees de catalogue, previews et atelier ont ete retires le 12/12/2026
+(decision de Simon : le design se fait en artefact).
+
+Fichiers **GENERES, ne jamais editer a la main** (regeneres par `npm run gen:section-aggregate`, lance aussi en prebuild) :
+- `packages/ds-kernel/src/schemas/sections.generated.ts` (union Zod)
+- `src/lib/section-loaders.generated.ts` (chargeurs du rendu)
 
 Pages 100 % composables : un JSON de sections rendu par `SectionsRenderer` :
 - `src/data/pages/*.json` (pages statiques type /tarifs)
-- `src/content/services/*.json` (collection services)
-- `src/data/page-variants/<page>/{a,b,c}.json` et `src/data/swi-variants/*.json` (variantes preview `/preview-v/...`)
+- `src/content/<collection>/*.json` (services, lp, cas-usages, audits, diagnostics...)
 
 Anti-orphelin : une page sans tableau `sections` non vide leve une erreur de build volontaire.
 
-## Workflow : ajouter un type de section (sequence observee dans les commits)
+## Workflow : ajouter un type de section
 
-1. Creer `packages/ds-kernel/src/sections/<type>/schema.ts` (Zod).
-2. Creer `src/sections/<type>/{Component.astro, demo.ts, meta.ts, index.ts}`.
+1. Concevoir le rendu en artefact, puis creer `packages/ds-kernel/src/sections/<type>/schema.ts` (Zod).
+2. Creer `src/sections/<type>/{Component.astro, index.ts}` (modele : un module voisin).
 3. Ajouter le type dans `scripts/section-order.json`.
-4. Regenerer les agregats (`npm run gen:section-aggregate`, ou le build les regenere en prebuild).
-5. Mettre a jour `docs/DS-SECTION-CATALOG.md`.
-6. Verifier la preview `/preview/<type>` (Playwright : bloc visible, opacity 1, transform none, 0 erreur console).
+4. Regenerer (`npm run gen:section-aggregate`), puis `npm run check:section-modules` et `check:section-aggregate`.
+5. Le poser dans un JSON de contenu et prouver la page sur le build servi (Playwright : bloc visible, opacity 1, transform none, 0 erreur console).
 
 ## Gates qualite (30 scripts gen/check dans scripts/)
 
@@ -65,7 +62,7 @@ Avant de considerer un changement fini :
 - `check:token-purity` : **jamais de valeur en dur** (couleur, espacement, taille) dans un composant catalogue, tout pointe `var(--token)`.
 - `check:no-emdash` : aucun tiret cadratin U+2014 dans le contenu.
 - `check:hover-reflow` : les hovers ne changent pas la geometrie (translate, pas de border/size).
-- `check:section-rhythm`, `check:internal-links`, `check:touchpoints`, `check:semantic`, `check:board`...
+- `check:section-rhythm`, `check:internal-links`, `check:semantic`, `check:board`...
 - `astro check` : dette baseline en cours de resorption, ne pas confondre avec le build.
 
 ## Direction artistique (directive typo 2026-06-11, docs/41)
