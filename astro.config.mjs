@@ -9,7 +9,6 @@ import tailwindcss from '@tailwindcss/vite';
 import vercel from '@astrojs/vercel';
 import robots from './src/integrations/robots.mjs';
 import llmsMdPages from './src/integrations/llms-md-pages';
-import dsSaveDev from './src/integrations/ds-save-dev.mjs';
 import sitemapHygiene from './src/integrations/sitemap-hygiene.mjs';
 import seoPostbuild from './src/integrations/seo-postbuild.mjs';
 import { sectionCssChunks } from './src/integrations/section-css-chunks.mjs';
@@ -28,14 +27,12 @@ import {
 import { lastmodFor } from './src/lib/seo/lastmod.mjs';
 import { SITE_IDENTITY } from './src/lib/seo/page-schema.ts';
 import { LLMS_SUMMARY, llmsDetails } from './src/lib/seo/llms-summary.ts';
-// Apps-as-plugins (fiche 0027 D3) : registre des apps internes extraites en packages.
-// Chaque app enabled+extraite expose une AstroIntegration qui injecte sa route.
-import { enabledAppIntegrations, APPS } from './src/apps.config.ts';
+// Apps-as-plugins (fiche 0027 D3) : seule app interne restante, le tableau de bord SEO.
+import { enabledAppIntegrations } from './src/apps.config.ts';
 
-// Refonte C 2026-10 · surfaces INTERNES (catalogue DS /preview, atelier /library, dashboard
-// SEO, cartographie) : générées partout SAUF dans le build de production Vercel. Elles
-// représentaient ~4 300 des ~4 400 pages HTML du build et exposaient en prod des outils
-// de travail (dont l'endpoint serverless /api/ds/chat). Cf src/lib/seo/internal-tools.mjs.
+// Refonte C 2026-10 · surface INTERNE (tableau de bord SEO) : générée partout SAUF dans le
+// build de production Vercel. L'outillage de design (catalogue /preview, atelier /library,
+// cartographie, /api/ds/*) est retiré du site le 12/12/2026. Cf src/lib/seo/internal-tools.mjs.
 const INTERNAL_TOOLS = internalToolsEnabled();
 
 // Ressources VERROUILLÉES (lead magnets) : PDF/ZIP hors `public/` (donc jamais servis),
@@ -88,31 +85,6 @@ const AI_USER_AGENTS = [
   'cohere-ai',
   'Bytespider',
 ];
-
-// Apps-as-plugins (E1) · redirections dont la DESTINATION est une route /library/*
-// (servie par l'app extraite « atelier »). Astro leve InvalidRedirectDestination si la
-// cible n'existe pas → ces 301 ne sont valides QUE lorsque l'atelier est monte. On les
-// conditionne donc au flag APPS.atelier.enabled : atelier off → les routes /library/*
-// ET ces redirections disparaissent ensemble (le reste du site public reste intact).
-/** @type {Record<string, string>} */
-const atelierRedirects = APPS.atelier?.enabled && INTERNAL_TOOLS
-  ? {
-      // Cutover atelier DS → /library/* (decision docs/design-system/03 §11.2).
-      '/agence/design-system': '/library',
-      '/agence/ds-studio': '/library/studio',
-      '/agence/hero-lab': '/library/hero-lab',
-      // Fiche detail catalogue → page canonique /library/[type] (vague #60).
-      '/components/[type]': '/library/[type]',
-      '/categories/[category]': '/library/[category]',
-      // Wave #34 · nettoyage taxonomie degeneree du catalogue DS.
-      '/library/call-to-action-sections': '/library/cta-sections',
-      '/library/trust-proof': '/library/trust-sections',
-      '/library/family/eeat': '/library/family/prose',
-      '/library/family/manifesto': '/library/family/prose',
-      '/library/family/pain': '/library/family/prose',
-      '/library/family/flow': '/library/family/process-steps',
-    }
-  : {};
 
 // Waimia · Astro 6 config · Static-first + API routes SSR via Vercel Functions
 // - output: 'static' : 100 % SSG par défaut, fichiers CDN immuables (T1.1 activé 2026-05-17)
@@ -232,17 +204,6 @@ export default defineConfig({
     // 2 redirects migrated-* spécifiques ci-dessus (re-ciblés /blog, cf note F1).
     '/ressources/blog': '/blog',
     '/ressources/blog/[...slug]': '/blog/[...slug]',
-    // 2026-06-16 · Cutover atelier DS → /library/* (décision docs/design-system/03 §11.2,
-    // sign-off Simon 2026-06-15). Le catalogue/Studio/Hero Lab vivent désormais sous
-    // /library/* (public mais non référencé : footer + noindex + redirects). Les pages
-    // /agence/{design-system,ds-studio,hero-lab}.astro sont supprimées → ces 301 préservent
-    // les URLs internes/indexées. Cibles existantes (pas de 301-vers-404). Avec l'adapter
-    // static Vercel, Astro émet une 301 (GET) dans .vercel/output/config.json (doc Astro
-    // « redirects » : status 301 par défaut, supporté en static adapter).
-    // Apps-as-plugins (E1) · les 301 vers /library/* (cutover atelier + fiche detail
-    // /components|/categories + taxonomie #34) sont conditionnees au flag atelier :
-    // voir `atelierRedirects` en tete de fichier. Spread ici pour garder leur position.
-    ...atelierRedirects,
     // V7-FOLD 2026-06-22 · refonte Phase 1 : la page service /tunnel-conversion-intelligent
     // (prod-live, indexée) est renommée /landing-page-scoring et absorbe le scoring.
     // 301 obligatoire pour préserver le ranking de l'ancienne URL.
@@ -276,11 +237,6 @@ export default defineConfig({
     '/services/site-web-intelligent/wordpress': '/services/wordpress',
     '/services/site-web-intelligent/webflow': '/services/webflow',
     '/services/site-web-intelligent/sur-mesure': '/services/sur-mesure-headless',
-    // Wave #34 2026-06-28 · nettoyage taxonomie dégénérée du catalogue DS.
-    // Catégories dé-dupliquées (slug singleton fusionné dans son équivalent) et
-    // familles singleton repliées sur leur cible même-archétype. 301 pour préserver
-    // les URLs /library/* internes/indexées (noindex). Cibles existantes (pas de 301-vers-404).
-    // (E1) Ces 301 taxonomie /library/* → voir `atelierRedirects` (conditionnees au flag atelier).
     // Refonte v7 2026-06-29 · suppression du hub /offres (3-piliers / pyramide).
     // L'architecture v7 = 2 offres sous /services. audit-maturite-ia migré en page
     // top-level /audit-maturite-ia ; growth-system-ia supprimé (301 → /services).
@@ -416,15 +372,8 @@ export default defineConfig({
       summary: LLMS_SUMMARY,
       details: llmsDetails(),
     }),
-    // DEV-ONLY : persistance git-based du DS Studio (bouton "Enregistrer").
-    // Le hook astro:server:setup n'est actif que sous `astro dev` -> 0 impact
-    // sur le static build (aucune fonction serverless en prod). Cf le fichier.
-    dsSaveDev(),
-    // Apps-as-plugins : les integrations des apps internes activees (registre
-    // src/apps.config.ts) injectent leur route (ex. /dashboard-seo). Basculer
-    // `enabled: false` sur une app la retire d'ici → route 404.
-    // Refonte C 2026-10 · jamais montées dans le build de production (INTERNAL_TOOLS) :
-    // /dashboard-seo, /library/* et l'endpoint /api/ds/chat n'existent plus sur waimia.com.
+    // Apps-as-plugins : le tableau de bord SEO (src/apps.config.ts) injecte /dashboard-seo.
+    // Refonte C 2026-10 · jamais monté dans le build de production (INTERNAL_TOOLS).
     ...(INTERNAL_TOOLS ? enabledAppIntegrations : []),
   ],
   // Cast `as any` parce que tailwindcss/vite et Astro embarquent leur propre
@@ -453,14 +402,8 @@ export default defineConfig({
     // repo parent, HORS racine worktree) → Vite `@fs` renvoie 403 sur le client
     // React et les îles n'hydratent pas sous `astro dev`. On autorise la remontée
     // jusqu'au parent. Sans effet sur le build statique (le bundling résout déjà tout).
-    // DEV-ONLY · les brouillons ecrits par l'integration ds-save-dev (builder #39) ne doivent
-    // PAS declencher de HMR/full-reload : sinon l'ile du builder se remonte et le canvas en cours
-    // est perdu a chaque « Enregistrer » / « Enregistrer comme version » (exigence B8 : sauver
-    // « sans reload complet »). On exclut donc ces fichiers de donnees du watcher Vite. Aucun impact
-    // build (le watch ne concerne que le dev) ; ces fichiers ne sont lus qu'a la demande par l'API dev.
     server: {
       fs: { allow: ['.', '..', '../..'] },
-      watch: { ignored: ['**/src/data/saved-sections.json', '**/src/data/page-variants/**'] },
     },
     ssr: {
       noExternal: ['resend', '@react-email/components', '@react-email/render'],

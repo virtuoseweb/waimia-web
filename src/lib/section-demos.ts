@@ -12,8 +12,8 @@ export type { DemoData } from './section-demos-types';
 import type { DemoData } from './section-demos-types';
 
 import { SECTION_DEMOS as GENERATED_SECTION_DEMOS } from './section-demos.generated';
-// DEV-ONLY : store des démos éditées localement (P4.4-h E2). Piloté par GET/PUT/DELETE
-// /api/ds/demo-override (integration src/integrations/ds-save-dev.mjs, dev-only). Référencé
+// DEV-ONLY : store des démos éditées localement (P4.4-h E2), écrit autrefois par le DS Studio
+// (retiré le 12/12/2026). Référencé
 // UNIQUEMENT dans la branche `import.meta.env.DEV` ci-dessous : au build de prod DEV -> `false`,
 // le bloc est éliminé par le DCE et cet import est retiré -> aucune fuite dans le HTML.
 import DEMO_OVERRIDES_STORE from '../data/demo-overrides.json';

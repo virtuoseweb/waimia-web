@@ -35,9 +35,8 @@ const EXTENSIONS = new Set(['.astro', '.ts', '.tsx', '.js', '.jsx']);
  *   action="/api/<slug>"   action='/api/<slug>'   action=`/api/<slug>`
  *   fetch('/api/<slug>'    fetch("/api/<slug>"    fetch(`/api/<slug>`
  * Le slug est exactement [a-z0-9-]+ suivi d'une quote/backtick ou d'un ? (query string).
- * Les chemins avec sous-segments (/api/ds/save, /api/ds/preset) ne matchent PAS car /
- * n'est pas dans le character class de terminaison - comportement voulu (DEV-ONLY, cf.
- * ds-studio.js + src/integrations/ds-save-dev.mjs).
+ * Les chemins avec sous-segments (/api/a/b) ne matchent PAS car / n'est pas dans le
+ * character class de terminaison.
  */
 const FORM_ENDPOINT_RE = /(?:action=|fetch\()\s*['"`]\/api\/([a-z0-9-]+)['"`?]/gi;
 
