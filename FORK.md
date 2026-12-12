@@ -86,28 +86,19 @@ les lit (`src/lib/resend.ts`, `src/lib/mailerlite.ts`, `astro.config.mjs`) :
 | `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` | Optionnel, rate-limiting forms ; fallback in-memory gracieux si absentes | `src/actions/_shared.ts` |
 | `ISR_BYPASS_TOKEN` | Optionnel, bypass cache ISR sur preview Vercel | `astro.config.mjs` (`adapter: vercel({ isr: { bypassToken } })`) |
 
-## Étape 4 : apps internes, `src/apps.config.ts`
+## Étape 4 : app interne, `src/apps.config.ts`
 
-Les outils internes (dashboard SEO, DS Studio, builder de pages) sont déclarés comme des
-« apps-as-plugins » dans un registre unique, activables/désactivables sans toucher au reste du
-code (`src/apps.config.ts:16-19` documente la convention).
+Une seule app interne subsiste : le tableau de bord SEO (`packages/apps-seo-dashboard/`, route
+`/dashboard-seo`). `src/apps.config.ts` exporte `enabledAppIntegrations`, que `astro.config.mjs`
+monte seulement hors build de production (garde `INTERNAL_TOOLS`, `src/lib/seo/internal-tools.mjs`).
+L'outillage de design (atelier, builder, catalogue, DS Studio) a été retiré le 12/12/2026 :
+le design se fait en artefact, puis s'intègre dans les sections du dépôt.
 
-- **Activer/désactiver une app existante** : bascule son champ `enabled` dans `APPS`, rien
-  d'autre à éditer. `enabled: true` + `integration` présente donne une route injectée (200) ;
-  `enabled: false` retire la route (404).
-- **Ajouter une nouvelle app** (recette déjà rodée pour `seoDashboard`, `src/apps.config.ts:20-27`) :
-  1. Créer `packages/apps-<nom>/` (modèle : `packages/apps-seo-dashboard/`) avec un
-     `package.json` + une page entrypoint `.astro` + les composants (imports vers l'app hôte
-     en chemin relatif `../../../src/...`).
-  2. Écrire `integration.mjs` qui appelle `injectRoute({ pattern, entrypoint: new URL('./src/<Page>.astro', import.meta.url), prerender: true })` (mécanisme officiel Astro).
-  3. Dans `src/apps.config.ts` : importer l'intégration et ajouter une entrée
-     `{ enabled: true, integration: monApp() }` dans `APPS`.
-  4. Rien d'autre : `astro.config.mjs` récolte automatiquement via `enabledAppIntegrations`
-     (`astro.config.mjs` importe `enabledAppIntegrations` depuis `apps.config.ts`).
-
-Deux apps (`dsStudio`, `builder`) sont déclarées en **façade** (`facade: true`, pas
-d'`integration`) : elles existent et sont actives, mais leur code n'a pas encore été extrait en
-package, elles sont servies par leurs fichiers actuels sous `src/pages/library/*`.
+- **Retirer le tableau de bord SEO** : vider le tableau `enabledAppIntegrations`.
+- **Ajouter une app interne** : créer `packages/apps-<nom>/` sur le modèle de
+  `packages/apps-seo-dashboard/` (une `integration.mjs` qui appelle
+  `injectRoute({ pattern, entrypoint: new URL('./src/<Page>.astro', import.meta.url), prerender: true })`),
+  puis l'ajouter à `enabledAppIntegrations`.
 
 ## Étape 5 : contenu
 
@@ -118,13 +109,11 @@ définies dans `src/content.config.ts`. **0 fichier `.mdx`** : la doctrine du re
 « template-as-data », chaque page est un JSON de contenu résolu par un template déclaratif
 (`src/lib/templates/{case-study,sector,essay}.ts` + moteur `packages/ds-kernel/src/templates/`).
 
-Pour un fork, deux façons de fabriquer du contenu :
-1. **Éditer/dupliquer un JSON** existant dans `src/content/<collection>/` en suivant son schéma
-   (`src/content.config.ts`). C'est la voie la plus rapide pour remplacer un cas client, un
-   article ou une page secteur.
-2. **Composer une page visuellement** via le builder (`/library/builder`, app façade décrite
-   à l'étape 4) qui assemble des sections du catalogue DS et enregistre le résultat en JSON
-   (`src/data/page-variants/<slug>.json` en dev).
+Pour un fork, on fabrique du contenu en **éditant ou dupliquant un JSON** existant dans
+`src/content/<collection>/` en suivant son schéma (`src/content.config.ts`). C'est la voie la
+plus rapide pour remplacer un cas client, un article ou une page secteur. Les types de section
+disponibles sont les dossiers de `src/sections/` (schéma dans
+`packages/ds-kernel/src/sections/<type>/schema.ts`).
 
 Le contenu existant (textes, cas, avis) appartient à Waimia, voir « Limites connues » ci-dessous.
 
