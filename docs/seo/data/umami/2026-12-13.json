@@ -1,0 +1,48 @@
+{
+  "readAt": "2026-12-13T21:14:00+01:00",
+  "status": "ok",
+  "source": "Umami Cloud, tableau de bord lu dans Chrome",
+  "websiteId": "28ad2e51-a08d-4a77-88b0-5820e08b267a",
+  "segment": { "id": "93171031-bd3f-4824-811b-c058daba6290", "name": "Visiteurs réels (hors Singapour et Chine)", "applied": true },
+  "period": "7 derniers jours",
+  "kpi": { "visitors": 85, "visits": 86, "views": 106, "bounceRatePct": 94, "visitDurationSeconds": 4 },
+  "topPages": [
+    { "path": "/", "visitors": 30 },
+    { "path": "/contact", "visitors": 4 },
+    { "path": "/services/donnees-reporting", "visitors": 2 },
+    { "path": "/services/site-web-ia", "visitors": 2 },
+    { "path": "/library/family/split-media", "visitors": 2 },
+    { "path": "/ressources/guides/grok", "visitors": 2 },
+    { "path": "/services/crm-scoring-routing", "visitors": 2 },
+    { "path": "/services/sequences-de-suivi", "visitors": 2 },
+    { "path": "/services/automatisation-n8n", "visitors": 2 },
+    { "path": "/blog/ia-pme-guide-complet-2026", "visitors": 1 }
+  ],
+  "referrers": [
+    { "referrer": "google.com", "visitors": 8 },
+    { "referrer": "bing.com", "visitors": 1 },
+    { "referrer": "chatgpt.com", "visitors": 1 },
+    { "referrer": "facebook.com", "visitors": 1 }
+  ],
+  "countries": [
+    { "country": "United States", "visitors": 48 },
+    { "country": "France", "visitors": 16 },
+    { "country": "Hong Kong SAR China", "visitors": 5 },
+    { "country": "Brazil", "visitors": 3 },
+    { "country": "Japan", "visitors": 2 },
+    { "country": "Germany", "visitors": 2 },
+    { "country": "United Kingdom", "visitors": 2 },
+    { "country": "Morocco", "visitors": 1 },
+    { "country": "United Arab Emirates", "visitors": 1 },
+    { "country": "Algeria", "visitors": 1 }
+  ],
+  "events": {
+    "total": 7,
+    "unique": 2,
+    "rows": [
+      { "name": "cta_audit", "count": 6 },
+      { "name": "lecture_50", "count": 1 }
+    ]
+  },
+  "note": "Page Événements : 3 visiteurs, 3 visites. Aucun contact_submitted. Les référents relevés sont les 4 affichés par défaut (bouton « More » non ouvert). États-Unis : 48 visiteurs sur 85 (59 %), pic vendredi (40 visiteurs) avec un taux de rebond de 94 % et 4 s de visite : trafic probablement automatisé hors Singapour et Chine, à surveiller par la session du lundi."
+}
