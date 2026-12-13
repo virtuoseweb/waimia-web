@@ -2900,22 +2900,22 @@
     {
       "id": "idee-ia-metier-services-b2b",
       "type": "article",
-      "titreProvisoire": "Claude, ChatGPT ou Mistral pour entreprises de services B2B : quel outil pour quelle tâche",
-      "requeteCible": "ia pour entreprises de services B2B",
+      "titreProvisoire": "IA pour entreprise de propreté : appels d'offres, contrôle qualité, consignes et reprise du personnel",
+      "requeteCible": "ia entreprise de nettoyage",
       "intention": "Choisir l'outil d'IA le plus adapté à chaque tâche du métier, avec des consignes à copier.",
-      "urlCible": "/blog/ia-par-metier-services-b2b",
-      "angle": "Une tâche réelle du métier, trois outils comparés sur les fonctions que chaque éditeur documente (à lire le jour de la rédaction), consigne prête à coller, limites et données à ne pas saisir. Aucun résultat de test inventé : seuls les essais réellement faits sont décrits. Satellite de la page /secteurs/services-b2b. Attention (27 octobre 2026) : la page /secteurs/services-b2b est dépubliée (src/data/depublished.ts, redirigée vers /services) : choisir un autre point d'ancrage avant rédaction.",
+      "urlCible": "/blog/ia-entreprise-de-proprete",
+      "angle": "Recentré le 13 décembre 2026 : « services B2B » recouvrait des métiers déjà traités par la série (conseil, ESN, agence) et la page /secteurs/services-b2b elle-même (republiée le 7 décembre 2026). La propreté est un métier de services B2B sans billet de la série, avec trois règles qui lui sont propres et absentes des premiers résultats : dossier de reprise du personnel (article 7 de la CCN IDCC 3043) hors de tout assistant, FDS fournies en français par le fournisseur, point 4 b) de l'annexe III de l'AI Act pour le planning et les remplacements. Cinq consignes (cahier des charges, chiffrage sans cadence inventée, mémoire technique, rapport qualité, consignes de site), deux lignes d'outils propres au métier (hébergement, entraînement).",
       "sourcesALire": [
-        "src/content/secteurs/services-b2b.json",
-        "Pages officielles Anthropic, OpenAI et Mistral AI (fonctions, offres, données), lues le jour de la rédaction",
-        "Billets de la concurrence FR et US récents sur l'usage par métier, lus en entier"
+        "SERP « ia entreprise de nettoyage », « IA entreprise de propreté devis appel d'offres », « entreprise de nettoyage intelligence artificielle planning » (13 décembre 2026)",
+        "https://blog.hubspot.fr/marketing/outils-aeo-agences-nettoyage ; https://nordflux.de/fr/prestations/automatisierung-gebaeudereinigung ; https://justcall.io/fr/blog/receptionnistes-ia-nettoyage.html ; https://kolonell.com/fr/blog/logiciel-gestion-entreprise-nettoyage-lille-planning-qualite-2026 ; https://clotilde.ai/agents-ia-nettoyage ; https://www.cleanboard.fr/logiciel-nettoyage-assistant-ia ; https://cleanplus.app/ (lus le 13 décembre 2026)",
+        "Sources primaires : monde-proprete.com (infographie IA), code.travail.gouv.fr (IDCC 3043), Légifrance (article 7.3 et avenant n° 12), INRS ED 6483, Ineris REACH FAQ, annexe III de l'AI Act, AI Act Service Desk, règlement (UE) 2026/1744, pages Anthropic, OpenAI et Mistral (13 décembre 2026)"
       ],
-      "semainePrevue": "2026-W51",
-      "statut": "planifié",
+      "semainePrevue": "2026-W50",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée à la collecte suivante ; impressions sur la requête cible ; clics vers /secteurs/services-b2b et l'audit gratuit.",
+      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur « ia entreprise de nettoyage » ou « ia entreprise de propreté ».",
       "resultat": null,
-      "origine": "Décision de Simon du 26 octobre 2026 (cadence de 14 créations par semaine, surtout « IA par métier »). Satellite de /secteurs/services-b2b (page existante). Volume de la requête non mesuré : à demander à Simon dans Semrush avant la rédaction."
+      "origine": "Décision de Simon du 26 octobre 2026 (cadence de 14 créations par semaine, surtout « IA par métier »). Satellite de /secteurs/services-b2b (page existante). Volume de la requête non mesuré : à demander à Simon dans Semrush avant la rédaction. Recentrage sur la propreté le 13 décembre 2026 (recherche en ligne de la session : aucun concurrent suivi sur le sujet, premiers résultats tenus par des éditeurs de logiciels)."
     },
     {
       "id": "idee-ia-metier-rh",
@@ -5192,6 +5192,44 @@
       "mesureAttendue": "Page indexée et premières impressions sur la requête cible, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Flux CNIL du 11 décembre 2026 (« Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s'appliquent ? »), relevé par la veille du 12 décembre 2026 ; lien direct avec le silo conformité et les automatisations de scoring. Volume non mesuré : à demander à Simon (Semrush)."
+    },
+    {
+      "id": "idee-ia-metier-immobilier",
+      "type": "article",
+      "titreProvisoire": "IA pour agence immobilière et gestionnaire de biens : annonces, mandats, état des lieux",
+      "requeteCible": "ia agence immobilière",
+      "intention": "Choisir les tâches du métier à confier à un assistant IA, avec des consignes à copier et les règles propres au métier.",
+      "urlCible": "/blog/ia-agence-immobiliere",
+      "angle": "Satellite de /secteurs/immobilier. Angle à confirmer par la recherche : règles propres au métier (loi Hoguet, données des locataires, annonces et retouches de photos), absentes des billets de la série.",
+      "sourcesALire": [
+        "Pages officielles Anthropic, OpenAI et Mistral AI, lues le jour de la rédaction",
+        "Premiers résultats de la requête, lus en entier"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
+      "resultat": null,
+      "origine": "Série « IA par métier » : /secteurs/immobilier republiée le 7 décembre 2026 (src/data/depublished.ts), sans billet de la série au 13 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
+    },
+    {
+      "id": "idee-ia-metier-juridique",
+      "type": "article",
+      "titreProvisoire": "IA pour cabinet d'avocats ou étude notariale : recherches, actes, secret professionnel",
+      "requeteCible": "ia cabinet d'avocats",
+      "intention": "Choisir les tâches du métier à confier à un assistant IA, avec des consignes à copier et les règles propres au métier.",
+      "urlCible": "/blog/ia-cabinet-avocats",
+      "angle": "Satellite de /secteurs/juridique. Angle à confirmer par la recherche : secret professionnel, règles de la profession sur l'IA, ce qui ne sort pas du cabinet.",
+      "sourcesALire": [
+        "Pages officielles Anthropic, OpenAI et Mistral AI, lues le jour de la rédaction",
+        "Premiers résultats de la requête, lus en entier"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
+      "resultat": null,
+      "origine": "Série « IA par métier » : /secteurs/juridique republiée le 7 décembre 2026, sans billet de la série au 13 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
     }
   ]
 }

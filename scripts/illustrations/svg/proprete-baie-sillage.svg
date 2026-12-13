@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « dans un grand plateau de bureaux vide au petit matin, devant une immense
+       baie vitrée, un agent pousse une large frange qui laisse derrière elle un sillage clair sur le sol
+       sombre ; plus loin, une silhouette tient une planchette de contrôle ». Le travail de terrain
+       reste humain ; l'IA ne sert qu'à l'écrit autour (consignes, rapport, dossier). -->
+  <defs>
+    <g id="man"><circle cx="1" cy="-90" r="7.5"/><path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z"/><rect x="-11.5" y="-44" width="9.5" height="42"/><rect x="2" y="-44" width="9.5" height="42"/><rect x="-12" y="-3" width="11" height="3" rx="1.5"/><rect x="2" y="-3" width="13" height="3" rx="1.5"/></g>
+    <g id="pusher"><circle cx="10" cy="-86" r="7.5"/><path d="M-6 -78 Q6 -82 16 -74 L10 -40 L-10 -42 Z"/><path d="M-8 -42 L-22 -2 L-14 -2 L-2 -36 Z"/><path d="M4 -42 L14 -2 L22 -2 L12 -40 Z"/><path d="M12 -72 L40 -56 L38 -50 L10 -64 Z"/></g>
+  </defs>
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <!-- La baie vitrée : grande forme, montants verticaux -->
+  <rect x="300" y="70" width="856" height="380" fill="{{shape}}"/>
+  <rect x="300" y="70" width="856" height="10" fill="{{deep}}"/>
+  <rect x="510" y="70" width="10" height="380" fill="{{deep}}"/>
+  <rect x="724" y="70" width="10" height="380" fill="{{deep}}"/>
+  <rect x="938" y="70" width="10" height="380" fill="{{deep}}"/>
+  <rect x="300" y="300" width="856" height="6" fill="{{deep}}"/>
+  <!-- Sol -->
+  <rect y="450" width="1456" height="174" fill="{{soft}}"/>
+  <rect y="450" width="1456" height="4" fill="{{deep}}"/>
+  <!-- Le sillage clair laissé derrière l'agent, de la gauche jusqu'à lui -->
+  <path d="M0 528 L0 590 L930 590 L930 560 Z" fill="{{light}}"/>
+  <!-- L'agent qui pousse vers la droite -->
+  <use href="#pusher" transform="translate(820 592) scale(1.55)" fill="{{subject}}"/>
+  <!-- La frange : manche et large tête posée au sol, devant lui -->
+  <path d="M880 510 L938 580" stroke="{{subject}}" stroke-width="6" stroke-linecap="round"/>
+  <rect x="912" y="578" width="54" height="12" rx="3" fill="{{detail}}"/>
+  <!-- Plus loin, la silhouette au contrôle avec sa planchette -->
+  <use href="#man" transform="translate(1290 520) scale(0.85)" fill="{{shadow}}"/>
+  <rect x="1274" y="456" width="15" height="20" fill="{{light}}"/>
+</svg>

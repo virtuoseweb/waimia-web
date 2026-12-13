@@ -434,6 +434,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-equipe-commerciale': { label_fr: 'IA pour équipe commerciale : RDV, prospection, CRM', label_en: 'AI for sales teams: meetings, prospecting, CRM', kind: 'article', topics: ['commercial', 'conseil'] },
   '/blog/ia-agence-communication': { label_fr: 'IA en agence de communication : briefs, visuels, AI Act', label_en: 'AI for agencies: briefs, visuals, AI Act', kind: 'article', topics: ['conseil', 'acquisition'] },
   '/blog/ia-editeur-saas': { label_fr: 'IA pour éditeur SaaS : agents de code, support, sécurité', label_en: 'AI for SaaS vendors: coding agents, support', kind: 'article', topics: ['claude', 'applications'] },
+  '/blog/ia-entreprise-de-proprete': { label_fr: "IA pour entreprise de propreté : appels d'offres, qualité, reprise", label_en: 'AI for cleaning companies: tenders, quality, takeover', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-esn': { label_fr: "IA pour ESN : appels d'offres, dossiers, staffing", label_en: 'AI for IT services firms: tenders, staffing', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/claude-chatgpt-mistral-offres-equipe': { label_fr: 'Claude Team, ChatGPT Business ou Mistral Vibe Team : comparatif', label_en: 'Claude Team, ChatGPT Business or Mistral Vibe Team compared', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-pro-vs-team': { label_fr: 'Claude Pro ou Team : lequel choisir', label_en: 'Claude Pro vs Team: which to choose', kind: 'article', topics: ['claude', 'conseil'] },
