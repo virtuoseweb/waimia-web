@@ -7,7 +7,7 @@
   "description_en": "Claude Code for business: surfaces, 10 features, cost ($13 per active day per Anthropic), security, training and when to outsource the rollout.",
   "slug": "claude-code-entreprise",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-14T00:00:00.000Z",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -20,6 +20,11 @@
     "securite-ia"
   ],
   "sources": [
+    {
+      "name": "Anthropic, journal des modifications de Claude (« Dispatch in Claude Cowork is now retired », 11 décembre 2026), lu le 14 décembre 2026",
+      "url": "https://claude.com/changelog",
+      "type": "enterprise"
+    },
     {
       "name": "Anthropic · Claude Code overview",
       "url": "https://code.claude.com/docs/en/overview",
@@ -326,7 +331,7 @@
         ],
         [
           "Remote Control et travail à distance",
-          "Remote Control, Dispatch, l'option --teleport et @Claude dans Slack servent à suivre ou relancer une session sans être devant le poste qui l'exécute.",
+          "Remote Control, l'option --teleport et @Claude dans Slack servent à suivre ou relancer une session sans être devant le poste qui l'exécute. Dispatch, dans Claude Cowork, est retiré depuis le 11 décembre 2026.",
           "La personne qui suit le travail n'est pas devant la machine qui le fait."
         ]
       ],
@@ -378,7 +383,7 @@
         ],
         [
           "Remote Control and remote work",
-          "Remote Control, Dispatch, the --teleport option and @Claude in Slack let you follow or restart a session without sitting at the machine running it.",
+          "Remote Control, the --teleport option and @Claude in Slack let you follow or restart a session without sitting at the machine running it. Dispatch in Claude Cowork has been retired since 11 December 2026.",
           "The person following the work is not at the machine doing it."
         ]
       ],
