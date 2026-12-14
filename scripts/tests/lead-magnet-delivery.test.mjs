@@ -265,7 +265,8 @@ test('registre réel : le PDF de la checklist expédié est lisible et envoyé t
   const att = received.find((x) => x.body.to?.[0] === 'visiteur@example.com').body.attachments[0];
   assert.deepEqual(Buffer.from(att.content, 'base64'), readFileSync(real));
   // les slugs du cluster sont enregistrés avec les bons noms de fichiers
-  for (const slug of ['checklist-90-jours-claude', 'charte-ia-entreprise', 'guide-achat-claude-pme', 'grille-audit-site-internet', 'pack-skills-claude-pme', 'kit-conformite-claude-entreprise']) {
+  for (const slug of ['checklist-90-jours-claude', 'charte-ia-entreprise', 'guide-achat-claude-pme', 'grille-audit-site-internet', 'pack-skills-claude-pme', 'kit-conformite-claude-entreprise',
+    'grille-cadrage-agent-ia', 'modele-cahier-des-charges-application-metier', 'checklist-systeme-commercial-automatise', 'modele-tableau-de-bord-pme', 'plan-montee-en-competence-ia-equipe', 'grille-audit-visibilite-ia-geo']) {
     assert.ok(LEAD_MAGNETS[slug]?.attachments?.length, slug);
   }
   assert.deepEqual(LEAD_MAGNETS['pack-skills-claude-pme'].attachments.map((a) => a.filename), ['pack-skills-claude-pme.pdf', 'pack-skills-claude-pme.zip']);

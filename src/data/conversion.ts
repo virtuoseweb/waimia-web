@@ -69,6 +69,12 @@ export const GUIDE_ACHAT_CLAUDE_HREF = '/ressources/outils/guide-achat-claude-pm
 export const GRILLE_AUDIT_SITE_HREF = '/ressources/outils/grille-audit-site-internet';
 export const PACK_SKILLS_CLAUDE_HREF = '/ressources/outils/pack-skills-claude-pme';
 export const KIT_CONFORMITE_CLAUDE_HREF = '/ressources/outils/kit-conformite-claude-entreprise';
+export const GRILLE_CADRAGE_AGENT_HREF = '/ressources/outils/grille-cadrage-agent-ia';
+export const MODELE_CDC_APPLICATION_HREF = '/ressources/outils/modele-cahier-des-charges-application-metier';
+export const CHECKLIST_COMMERCIAL_HREF = '/ressources/outils/checklist-systeme-commercial-automatise';
+export const MODELE_TABLEAU_BORD_HREF = '/ressources/outils/modele-tableau-de-bord-pme';
+export const PLAN_COMPETENCE_IA_HREF = '/ressources/outils/plan-montee-en-competence-ia-equipe';
+export const GRILLE_VISIBILITE_IA_HREF = '/ressources/outils/grille-audit-visibilite-ia-geo';
 
 /** Objets de demande proposés dans le formulaire de contact (`subject`). */
 export const CONTACT_SUBJECTS = [
@@ -151,6 +157,48 @@ export const LEAD_MAGNETS = {
     path: KIT_CONFORMITE_CLAUDE_HREF,
     attachments: [
       { file: 'private/telechargements/kit-conformite-claude-entreprise.pdf', filename: 'kit-conformite-claude-entreprise.pdf' },
+    ],
+  },
+  "grille-cadrage-agent-ia": {
+    title: "Grille de cadrage d'un premier agent IA",
+    path: GRILLE_CADRAGE_AGENT_HREF,
+    attachments: [
+      { file: 'private/telechargements/grille-cadrage-agent-ia.pdf', filename: 'grille-cadrage-agent-ia.pdf' },
+    ],
+  },
+  "modele-cahier-des-charges-application-metier": {
+    title: "Modèle de cahier des charges d'une application métier",
+    path: MODELE_CDC_APPLICATION_HREF,
+    attachments: [
+      { file: 'private/telechargements/modele-cahier-des-charges-application-metier.pdf', filename: 'modele-cahier-des-charges-application-metier.pdf' },
+    ],
+  },
+  "checklist-systeme-commercial-automatise": {
+    title: "Checklist d'un système commercial automatisé",
+    path: CHECKLIST_COMMERCIAL_HREF,
+    attachments: [
+      { file: 'private/telechargements/checklist-systeme-commercial-automatise.pdf', filename: 'checklist-systeme-commercial-automatise.pdf' },
+    ],
+  },
+  "modele-tableau-de-bord-pme": {
+    title: "Modèle de tableau de bord PME",
+    path: MODELE_TABLEAU_BORD_HREF,
+    attachments: [
+      { file: 'private/telechargements/modele-tableau-de-bord-pme.pdf', filename: 'modele-tableau-de-bord-pme.pdf' },
+    ],
+  },
+  "plan-montee-en-competence-ia-equipe": {
+    title: "Plan de montée en compétence IA d'une équipe",
+    path: PLAN_COMPETENCE_IA_HREF,
+    attachments: [
+      { file: 'private/telechargements/plan-montee-en-competence-ia-equipe.pdf', filename: 'plan-montee-en-competence-ia-equipe.pdf' },
+    ],
+  },
+  "grille-audit-visibilite-ia-geo": {
+    title: "Grille d'audit de visibilité dans les moteurs IA",
+    path: GRILLE_VISIBILITE_IA_HREF,
+    attachments: [
+      { file: 'private/telechargements/grille-audit-visibilite-ia-geo.pdf', filename: 'grille-audit-visibilite-ia-geo.pdf' },
     ],
   },
 } as const satisfies Record<string, LeadMagnetEntry>;
@@ -534,6 +582,180 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
       ],
       submit: 'Get the kit',
       cover: { kicker: 'PDF kit · A4', title: 'Claude compliance and administration', meta: 'Settings, GDPR, register · 11 pages' },
+    },
+  },
+  "grille-cadrage-agent-ia": {
+    mode: 'required',
+    fr: {
+      kicker: "PDF · 9 pages · envoyé par e-mail",
+      h2: "Recevez la grille de cadrage d'un premier agent IA dans votre boîte mail",
+      body: "Vous le recevez par e-mail, en PDF.",
+      benefits: [
+        "Cinq blocs : le cas, les données, les droits, les garde-fous, la mesure",
+        "Le test qui distingue un agent d'une automatisation",
+        "Un tableau des droits, de la lecture seule à l'action autonome",
+        "Une règle de décision et un exemple illustratif",
+      ],
+      submit: "Recevoir la grille",
+      cover: { kicker: "Grille PDF · A4", title: "Grille de cadrage d'un premier agent IA", meta: "Cinq blocs · prêt ou pas · 9 pages" },
+    },
+    en: {
+      kicker: "PDF · 9 pages · sent by email",
+      h2: "Get the first-AI-agent scoping grid in your inbox",
+      body: "You receive it by email, as a PDF.",
+      benefits: [
+        "Five blocks: use case, data, permissions, guardrails, measurement",
+        "The test that tells an agent from an automation",
+        "A permissions table, from read-only to autonomous",
+        "A decision rule and an illustrative example",
+      ],
+      submit: "Get the grid",
+      cover: { kicker: "PDF grid · A4", title: "First AI agent scoping grid", meta: "Five blocks · ready or not · 9 pages" },
+    },
+  },
+  "modele-cahier-des-charges-application-metier": {
+    mode: 'required',
+    fr: {
+      kicker: "PDF · 8 pages · envoyé par e-mail",
+      h2: "Recevez le modèle de cahier des charges d'une application métier dans votre boîte mail",
+      body: "Vous le recevez par e-mail, en PDF.",
+      benefits: [
+        "Dix rubriques à remplir avec les futurs utilisateurs",
+        "Le test pour acheter ou faire développer",
+        "Les exigences de propriété et de réversibilité",
+        "Neuf questions à poser au prestataire ou à l'éditeur",
+      ],
+      submit: "Recevoir le modèle",
+      cover: { kicker: "Modèle PDF · A4", title: "Cahier des charges d'une application métier", meta: "Dix rubriques · à remplir · 8 pages" },
+    },
+    en: {
+      kicker: "PDF · 8 pages · sent by email",
+      h2: "Get the business app specification template in your inbox",
+      body: "You receive it by email, as a PDF.",
+      benefits: [
+        "Ten sections to fill in with the future users",
+        "The buy-or-build test",
+        "Ownership and reversibility requirements",
+        "Nine questions for the vendor or the publisher",
+      ],
+      submit: "Get the template",
+      cover: { kicker: "PDF template · A4", title: "Business app specification", meta: "Ten sections · to fill in · 8 pages" },
+    },
+  },
+  "checklist-systeme-commercial-automatise": {
+    mode: 'required',
+    fr: {
+      kicker: "PDF · 9 pages · envoyé par e-mail",
+      h2: "Recevez la checklist d'un système commercial automatisé dans votre boîte mail",
+      body: "Vous le recevez par e-mail, en PDF.",
+      benefits: [
+        "Cinq maillons : demandes, CRM, relances, devis, mesure",
+        "Pour chaque point, la vérification et le signal d'alerte",
+        "Les mentions obligatoires d'un devis, selon Service-Public",
+        "Une règle pour décider par où commencer",
+      ],
+      submit: "Recevoir la checklist",
+      cover: { kicker: "Checklist PDF · A4", title: "Système commercial automatisé", meta: "Cinq maillons · à vérifier · 9 pages" },
+    },
+    en: {
+      kicker: "PDF · 9 pages · sent by email",
+      h2: "Get the automated sales system checklist in your inbox",
+      body: "You receive it by email, as a PDF.",
+      benefits: [
+        "Five links: requests, CRM, follow-ups, quotes, measurement",
+        "For each point, the check and the warning sign",
+        "Mandatory quote mentions, per Service-Public",
+        "A rule for deciding where to start",
+      ],
+      submit: "Get the checklist",
+      cover: { kicker: "PDF checklist · A4", title: "Automated sales system", meta: "Five links · to check · 9 pages" },
+    },
+  },
+  "modele-tableau-de-bord-pme": {
+    mode: 'required',
+    fr: {
+      kicker: "PDF · 7 pages · envoyé par e-mail",
+      h2: "Recevez le modèle de tableau de bord PME dans votre boîte mail",
+      body: "Vous le recevez par e-mail, en PDF.",
+      benefits: [
+        "La fiche d'un indicateur en huit lignes",
+        "Sept indicateurs de départ, avec formule, source et décision",
+        "Les définitions communes à trancher par écrit",
+        "Un calendrier de lecture et le passage du papier à l'écran",
+      ],
+      submit: "Recevoir le modèle",
+      cover: { kicker: "Modèle PDF · A4", title: "Tableau de bord PME", meta: "Sept indicateurs · fiches à remplir · 7 pages" },
+    },
+    en: {
+      kicker: "PDF · 7 pages · sent by email",
+      h2: "Get the SMB dashboard template in your inbox",
+      body: "You receive it by email, as a PDF.",
+      benefits: [
+        "The indicator sheet in eight lines",
+        "Seven starter indicators, with formula, source and decision",
+        "Shared definitions to settle in writing",
+        "A reading calendar and the move from paper to screen",
+      ],
+      submit: "Get the template",
+      cover: { kicker: "PDF template · A4", title: "SMB dashboard", meta: "Seven indicators · sheets to fill in · 7 pages" },
+    },
+  },
+  "plan-montee-en-competence-ia-equipe": {
+    mode: 'required',
+    fr: {
+      kicker: "PDF · 9 pages · envoyé par e-mail",
+      h2: "Recevez le plan de montée en compétence IA d'une équipe dans votre boîte mail",
+      body: "Vous le recevez par e-mail, en PDF.",
+      benefits: [
+        "Un inventaire des tâches et quatre niveaux cibles par rôle",
+        "Un parcours en cinq temps et six questions pour choisir un organisme",
+        "Les sept étapes du dossier OPCO, avec Qualiopi et les délais",
+        "Les relevés à 30, 60 et 90 jours",
+      ],
+      submit: "Recevoir le plan",
+      cover: { kicker: "Plan PDF · A4", title: "Montée en compétence IA d'une équipe", meta: "Sept chapitres · à remplir · 9 pages" },
+    },
+    en: {
+      kicker: "PDF · 9 pages · sent by email",
+      h2: "Get the team AI upskilling plan in your inbox",
+      body: "You receive it by email, as a PDF.",
+      benefits: [
+        "A task inventory and four target levels per role",
+        "A five-step path and six questions to choose a provider",
+        "The seven OPCO file steps, with Qualiopi and deadlines",
+        "Readings at 30, 60 and 90 days",
+      ],
+      submit: "Get the plan",
+      cover: { kicker: "PDF plan · A4", title: "Team AI upskilling", meta: "Seven chapters · to fill in · 9 pages" },
+    },
+  },
+  "grille-audit-visibilite-ia-geo": {
+    mode: 'required',
+    fr: {
+      kicker: "PDF · 8 pages · envoyé par e-mail",
+      h2: "Recevez la grille d'audit de visibilité dans les moteurs IA dans votre boîte mail",
+      body: "Vous le recevez par e-mail, en PDF.",
+      benefits: [
+        "Trois blocs : accès des robots, contenu, réponses des assistants",
+        "Ce que dit chaque éditeur de ses robots, et six contrôles",
+        "Une feuille de relevé pour dix questions et quatre assistants",
+        "Un tableau pour lire les écarts et décider",
+      ],
+      submit: "Recevoir la grille",
+      cover: { kicker: "Grille PDF · A4", title: "Visibilité dans les moteurs IA", meta: "Trois blocs · sans outil payant · 8 pages" },
+    },
+    en: {
+      kicker: "PDF · 8 pages · sent by email",
+      h2: "Get the AI search visibility audit grid in your inbox",
+      body: "You receive it by email, as a PDF.",
+      benefits: [
+        "Three blocks: crawler access, content, assistant answers",
+        "What each publisher says about its crawlers, and six checks",
+        "A reading sheet for ten questions and four assistants",
+        "A table to read the gaps and decide",
+      ],
+      submit: "Get the grid",
+      cover: { kicker: "PDF grid · A4", title: "AI search visibility", meta: "Three blocks · no paid tool · 8 pages" },
     },
   },
 };

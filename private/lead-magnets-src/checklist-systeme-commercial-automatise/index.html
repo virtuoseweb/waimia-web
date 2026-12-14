@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Checklist d'un système commercial automatisé · Waimia</title>
+<style>
+  @font-face { font-family: "Instrument Serif"; src: url("../../../public/fonts/instrument-serif-regular.woff2") format("woff2"); font-style: normal; }
+  @font-face { font-family: "Instrument Serif"; src: url("../../../public/fonts/instrument-serif-italic.woff2") format("woff2"); font-style: italic; }
+  @font-face { font-family: "Inter Tight"; src: url("../../../public/fonts/inter-tight-regular.woff2") format("woff2"); font-style: normal; font-weight: 100 900; }
+  @font-face { font-family: "Inter Tight"; src: url("../../../public/fonts/inter-tight-italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; }
+  @font-face { font-family: "JetBrains Mono"; src: url("../../../public/fonts/jetbrains-mono-regular.woff2") format("woff2"); }
+
+
+  :root {
+    --paper: #F6F1E8; --paper-2: #EFE9DD; --paper-3: #E6E0D0;
+    --ink: #0C0B09; --ink-2: #1A1814; --muted: #6B6560;
+    --accent: #C94F2E; --accent-sur-clair: #A83D20;
+    --rule: rgba(12, 11, 9, 0.14);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Inter Tight", system-ui, sans-serif; font-size: 10pt; line-height: 1.48; color: var(--ink); background: #fff; hyphens: auto; }
+  h1, h2, h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; line-height: 1.1; margin: 0; hyphens: none; }
+  h1 { font-size: 42pt; letter-spacing: -0.01em; }
+  h2 { font-size: 24pt; margin-bottom: 8pt; break-after: avoid; }
+  h3 { font-size: 14pt; margin: 12pt 0 4pt; break-after: avoid; }
+  h1 i, h2 i { color: var(--accent); }
+  p { margin: 0 0 6.5pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 15pt; }
+  li { margin-bottom: 2.5pt; }
+  strong { font-weight: 600; }
+  .mono { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; }
+  .kicker { font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.8pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-sur-clair); margin-bottom: 5pt; }
+  .page { break-before: page; }
+  .lede { font-size: 11pt; color: var(--ink-2); }
+  .muted { color: var(--muted); }
+  .small { font-size: 8.6pt; }
+  figure { margin: 6pt 0 10pt; }
+  figure img { width: 100%; display: block; border-radius: 3pt; }
+  figure.slim { width: 74%; margin: 4pt auto 0; }
+  th, td:first-child, h1, h2, h3 { hyphens: manual; }
+  .box { background: var(--paper); border-left: 3pt solid var(--accent); padding: 7pt 10pt; margin: 7pt 0 9pt; break-inside: avoid; }
+  .box p:last-child, .box ul:last-child, .box ol:last-child { margin-bottom: 0; }
+  .warn { background: var(--paper-2); border-left-color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; margin: 5pt 0 9pt; font-size: 8.8pt; line-height: 1.38; }
+  tr { break-inside: avoid; }
+  th { text-align: left; font-weight: 600; background: var(--paper-2); }
+  th, td { padding: 4.5pt 6pt; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; }
+  .keep { break-inside: avoid; }
+
+  /* Formules */
+  .calc { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; line-height: 1.6; background: var(--ink); color: var(--paper); padding: 8pt 11pt; border-radius: 4pt; margin: 5pt 0 8pt; break-inside: avoid; }
+  .calc b { color: #D96A47; font-weight: 400; }
+  .scenario { border-top: 2px solid var(--ink); padding-top: 7pt; margin-top: 12pt; break-inside: avoid; }
+  .scenario h3 { margin-top: 0; }
+  .tag { display: inline-block; font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.2pt; letter-spacing: 0.06em; text-transform: uppercase; background: var(--paper-2); padding: 1.5pt 5pt; border-radius: 2pt; margin-right: 4pt; }
+
+  /* Listes numérotées et cases */
+  .steps { list-style: none; padding: 0; counter-reset: s; }
+  .steps > li { counter-increment: s; position: relative; padding: 5pt 0 5pt 26pt; border-bottom: 1px solid var(--rule); break-inside: avoid; margin: 0; }
+  .steps > li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 5pt; font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; color: var(--accent-sur-clair); }
+  .check { list-style: none; padding-left: 0; }
+  .check li { padding-left: 14pt; position: relative; break-inside: avoid; }
+  .check li::before { content: "\2610"; position: absolute; left: 0; color: var(--accent); }
+  .pitfall { break-inside: avoid; padding: 5pt 0 5pt 0; border-bottom: 1px solid var(--rule); }
+  .pitfall b { display: block; font-weight: 600; }
+
+  /* Couverture */
+  .cover { height: 258mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .brand { font-family: "JetBrains Mono", Menlo, monospace; font-size: 9pt; letter-spacing: 0.1em; text-transform: uppercase; }
+  .cover .sub { font-size: 13pt; color: var(--ink-2); max-width: 150mm; margin-top: 12pt; }
+  .cover .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10pt; font-size: 9pt; border-top: 1px solid var(--ink); padding-top: 8pt; }
+  .cover .meta b { display: block; font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-sur-clair); font-weight: 400; }
+  .toc { list-style: none; padding: 0; margin-top: 8pt; }
+  .toc li { display: flex; justify-content: space-between; gap: 10pt; border-bottom: 1px dotted var(--rule); padding: 5pt 0; font-size: 10.6pt; margin: 0; }
+  .toc li span:last-child { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.6pt; color: var(--muted); }
+  .end { background: var(--ink); color: var(--paper); padding: 14pt 16pt; border-radius: 4pt; break-inside: avoid; }
+  .end h2 { color: var(--paper); }
+  .end a { color: #D96A47; }
+  .end, .end p { hyphens: manual; }
+  a { color: var(--accent-sur-clair); text-decoration: none; }
+
+  td.fill { height: 24pt; border-bottom: 1px solid #A39B8C; }
+  .fillbox { border: 1px solid var(--ink); min-height: 40pt; padding: 4pt 6pt; margin: 4pt 0 8pt; break-inside: avoid; }
+  .fillbox b { font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.4pt; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-sur-clair); font-weight: 400; display: block; }
+
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div><div class="brand">Waimia · Checklist commerciale · Décembre 2026</div></div>
+  <div>
+    <div class="kicker">Pour dirigeants et responsables de PME</div>
+    <h1>Checklist d'un <i>système commercial</i> automatisé</h1>
+    <p class="sub">Cinq maillons à passer en revue avant d'automatiser&nbsp;: l'arrivée des demandes, le CRM, les relances, le devis, la mesure. Pour chacun, la vérification et le signal d'alerte.</p>
+  </div>
+  <div class="meta">
+    <div><b>Pour qui</b>Dirigeants et responsables de PME, de 10 à 250 personnes</div>
+    <div><b>Durée</b>À remplir en une séance de travail, avec les personnes concernées</div>
+    <div><b>Auteur</b>Simon Beros, Waimia, studio IA pour PME · waimia.com</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="kicker">Sommaire</div>
+  <h2>Ce que contient ce document</h2>
+  <ol class="toc"><li><span>1. Comment utiliser la checklist</span><span>p. 2</span></li><li><span>2. Maillon 1&nbsp;: l'arrivée des demandes</span><span>p. 3</span></li><li><span>3. Maillon 2&nbsp;: le CRM</span><span>p. 4</span></li><li><span>4. Maillon 3&nbsp;: les relances</span><span>p. 5</span></li><li><span>5. Maillon 4&nbsp;: le devis</span><span>p. 6</span></li><li><span>6. Maillon 5&nbsp;: la mesure</span><span>p. 7</span></li><li><span>7. Noter la chaîne</span><span>p. 8</span></li></ol>
+
+  <div class="kicker" style="margin-top:14pt">Chapitre 1</div>
+  <h2>Comment utiliser la checklist</h2>
+  <p class="lede">Un système commercial automatisé ne crée pas de clients. Il empêche de perdre ceux qui ont déjà écrit&nbsp;: la demande restée sans réponse, la relance oubliée, le devis refait trois fois.</p>
+  <p>Cette checklist passe en revue les cinq maillons d'une chaîne commerciale&nbsp;: l'arrivée des demandes, le CRM, les relances, le devis, la mesure. Pour chacun&nbsp;: ce qui doit être vrai avant d'automatiser, et le signal qui dit que quelque chose se perd. Automatiser un maillon bancal ne le répare pas&nbsp;: il se trompe plus vite.</p>
+  <ol>
+    <li><strong>Passez les cinq maillons dans l'ordre,</strong> avec la personne qui traite les demandes tous les jours.</li>
+    <li><strong>Cochez une case seulement si vous l'avez vérifié sur un cas réel,</strong> pas parce que «&nbsp;c'est ce qui est prévu&nbsp;».</li>
+    <li><strong>Notez chaque maillon</strong> avec la règle du chapitre 7.</li>
+    <li><strong>Automatisez dans l'ordre&nbsp;:</strong> d'abord ce qui est propre, ensuite ce qui est bancal une fois réparé.</li>
+  </ol>
+  <div class="box warn">
+    <p><strong>Deux étiquettes dans les tableaux.</strong></p>
+    <ul>
+      <li><span class="tag">Source</span> le point s'appuie sur une documentation publique, citée en fin de document.</li>
+      <li><span class="tag">Pratique</span> le point est la pratique de Waimia, non mesurée. Aucune source lue ne chiffre le gain d'une relance automatique&nbsp;: cette checklist n'en promet aucun.</li>
+    </ul>
+  </div>
+  <h3>Ce que cette checklist ne fait pas</h3>
+  <ul>
+    <li>Elle ne choisit pas votre CRM. Les mêmes questions servent à comparer des outils.</li>
+    <li>Elle ne remplace pas la vérification juridique de vos messages de prospection&nbsp;: faites-la valider par votre conseil.</li>
+  </ul>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 2</div>
+  <h2>Maillon 1&nbsp;: l'arrivée des demandes</h2>
+  <p class="lede">Une demande qui arrive à trois endroits se perd à un des trois.</p>
+  <table>
+    <thead><tr><th style="width:34%">Point à contrôler</th><th style="width:33%">Comment le vérifier</th><th style="width:33%">Signal d'alerte</th></tr></thead>
+    <tbody>
+      <tr><td>☐ Chaque canal d'arrivée est listé (formulaire, e-mail, téléphone, réseaux, salons) <span class="tag">Pratique</span></td><td>Faites la liste avec l'équipe, puis cherchez où atterrit chacun.</td><td>Un canal arrive dans une boîte personnelle.</td></tr>
+      <tr><td>☐ Tout converge vers un seul endroit, le CRM ou à défaut un tableau partagé <span class="tag">Pratique</span></td><td>Envoyez une demande de test par chaque canal. Retrouvez-la au même endroit.</td><td>Vous la retrouvez par hasard, ou pas du tout.</td></tr>
+      <tr><td>☐ Une demande reçoit un accusé de réception immédiat <span class="tag">Pratique</span></td><td>Envoyez une demande de test et notez ce que reçoit l'expéditeur.</td><td>Silence jusqu'à ce qu'une personne s'en occupe.</td></tr>
+      <tr><td>☐ Chaque demande a un responsable nommé <span class="tag">Pratique</span></td><td>Ouvrez les cinq dernières demandes&nbsp;: le nom est-il écrit&nbsp;?</td><td>«&nbsp;C'est celui qui est là&nbsp;»&nbsp;: personne ne se sent responsable.</td></tr>
+      <tr><td>☐ Un délai de réponse cible est écrit, et il est mesuré <span class="tag">Pratique</span></td><td>Date de la demande, date de la première réponse utile.</td><td>Personne ne sait dire le délai moyen d'hier.</td></tr>
+    </tbody>
+  </table>
+  <div class="fillbox"><b>Mon délai de réponse cible, et la personne qui répond hors de la présence du commercial habituel</b></div>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 3</div>
+  <h2>Maillon 2&nbsp;: le CRM</h2>
+  <p class="lede">Un CRM mal tenu fait pire qu'un tableur&nbsp;: il donne l'illusion que tout est suivi.</p>
+  <table>
+    <thead><tr><th style="width:34%">Point à contrôler</th><th style="width:33%">Comment le vérifier</th><th style="width:33%">Signal d'alerte</th></tr></thead>
+    <tbody>
+      <tr><td>☐ Les étapes du pipeline sont écrites, avec une sortie claire pour chacune <span class="tag">Pratique</span></td><td>Demandez à deux commerciaux de définir «&nbsp;proposition envoyée&nbsp;». Comparez.</td><td>Deux définitions différentes.</td></tr>
+      <tr><td>☐ Chaque fiche porte une prochaine action et une date <span class="tag">Pratique</span></td><td>Triez les fiches ouvertes par date de prochaine action.</td><td>Des fiches sans date, ou des dates dépassées de plusieurs semaines.</td></tr>
+      <tr><td>☐ Les champs obligatoires sont peu nombreux et remplis <span class="tag">Pratique</span></td><td>Comptez les champs vides sur dix fiches récentes.</td><td>Plus de la moitié des champs restent vides&nbsp;: on en demande trop.</td></tr>
+      <tr><td>☐ «&nbsp;Client&nbsp;» veut dire la même chose dans le CRM, la facturation et le tableur <span class="tag">Pratique</span></td><td>Prenez un client&nbsp;: le trouve-t-on avec le même nom et la même référence partout&nbsp;?</td><td>Un client dans une base, pas dans l'autre.</td></tr>
+      <tr><td>☐ Les doublons sont traités <span class="tag">Pratique</span></td><td>Cherchez un de vos clients importants par son nom.</td><td>Deux fiches ou plus, avec des historiques différents.</td></tr>
+      <tr><td>☐ Une personne tient le CRM à jour, et une autre la remplace <span class="tag">Pratique</span></td><td>Qui nettoie, qui ajoute un champ, qui change une étape&nbsp;?</td><td>Tout le monde modifie, personne n'est responsable.</td></tr>
+    </tbody>
+  </table>
+  <div class="box">
+    <p><strong>Le pipeline est le seul chiffre tourné vers l'avenir.</strong> Il dit ce qui arrive, pas ce qui est arrivé, et il est le plus négligé quand le CRM est mal tenu. Il suppose des étapes claires et un CRM que l'équipe met à jour sans y être forcée. <span class="tag">Pratique</span></p>
+  </div>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 4</div>
+  <h2>Maillon 3&nbsp;: les relances</h2>
+  <p class="lede">La relance automatique évite les oublis. Elle devient une gêne dès qu'elle envoie un message au mauvais moment.</p>
+  <table>
+    <thead><tr><th style="width:34%">Point à contrôler</th><th style="width:33%">Comment le vérifier</th><th style="width:33%">Signal d'alerte</th></tr></thead>
+    <tbody>
+      <tr><td>☐ Les moments de relance sont listés&nbsp;: après un devis, après un rendez-vous, après un silence <span class="tag">Pratique</span></td><td>Pour chaque étape du pipeline, écrivez&nbsp;: relance oui ou non, après combien de jours.</td><td>La relance dépend de la mémoire de chacun.</td></tr>
+      <tr><td>☐ Une relance s'arrête dès que le client répond, par n'importe quel canal <span class="tag">Pratique</span></td><td>Répondez à un message de test par téléphone, puis notez si la relance part encore.</td><td>La relance part alors que le client a répondu par téléphone.</td></tr>
+      <tr><td>☐ Le nombre de relances est plafonné <span class="tag">Pratique</span></td><td>Une relance qui n'a pas de fin devient du harcèlement.</td><td>Aucune règle d'arrêt écrite.</td></tr>
+      <tr><td>☐ Le message est écrit, relu, et adapté à l'étape <span class="tag">Pratique</span></td><td>Lisez-le comme le client&nbsp;: dit-il quelque chose de précis sur son dossier&nbsp;?</td><td>Un texte identique pour tous, qui pourrait venir de n'importe qui.</td></tr>
+      <tr><td>☐ Un statut change en un clic quand la situation change <span class="tag">Pratique</span></td><td>Demandez à un commercial de passer un devis en «&nbsp;refusé&nbsp;» devant vous.</td><td>Il faut ouvrir trois écrans&nbsp;: il ne le fera pas.</td></tr>
+      <tr><td>☐ Vous avez vérifié ce que la loi autorise pour vos messages de prospection <span class="tag">Pratique</span></td><td>Faites valider le texte, la cible et l'opposition possible par votre conseil.</td><td>Personne n'a jamais regardé la question.</td></tr>
+    </tbody>
+  </table>
+  <h3>Tableau des relances</h3>
+  <table>
+    <thead><tr><th style="width:26%">Moment</th><th style="width:16%">Après</th><th style="width:36%">Contenu en une phrase</th><th style="width:22%">S'arrête si</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 5</div>
+  <h2>Maillon 4&nbsp;: le devis</h2>
+  <p class="lede">Le devis est le point où l'IA aide, et celui où elle ne doit pas décider.</p>
+  <p>Un modèle d'IA n'est utile qu'à un seul endroit de la chaîne&nbsp;: quand la demande arrive en texte libre et qu'un formulaire ne suffit pas. Il lit l'e-mail ou le cahier des charges et en tire des lignes structurées&nbsp;: prestations, quantités, contraintes, questions à poser. Le reste est du calcul, et un calcul ne se confie pas à un modèle de langage. <span class="tag">Pratique</span></p>
+  <table>
+    <thead><tr><th style="width:34%">Point à contrôler</th><th style="width:33%">Comment le vérifier</th><th style="width:33%">Signal d'alerte</th></tr></thead>
+    <tbody>
+      <tr><td>☐ Le prix vient du catalogue et des règles, jamais du modèle <span class="tag">Pratique</span></td><td>Changez un prix dans le catalogue&nbsp;: le devis suivant le reprend-il&nbsp;?</td><td>Le même poste a deux prix selon qui prépare le devis.</td></tr>
+      <tr><td>☐ L'envoi est fait par une personne <span class="tag">Source</span></td><td>Le devis est une offre de contrat qui engage le professionnel dès que le client l'a accepté (Service-Public).</td><td>Un devis part sans relecture.</td></tr>
+      <tr><td>☐ Une information manquante déclenche une question au client, pas une supposition <span class="tag">Pratique</span></td><td>Soumettez une demande volontairement incomplète.</td><td>Le brouillon comble le trou avec une hypothèse.</td></tr>
+      <tr><td>☐ Les mentions obligatoires de votre activité sont dans le modèle <span class="tag">Source</span></td><td>Voir l'encadré ci-dessous.</td><td>Un devis part sans la date, la validité ou le total TTC.</td></tr>
+      <tr><td>☐ Le catalogue a un seul responsable, qui le modifie à date fixe <span class="tag">Pratique</span></td><td>Qui a changé le dernier prix, et quand&nbsp;?</td><td>Un prix modifié dans un devis mais pas dans le catalogue revient au devis suivant.</td></tr>
+    </tbody>
+  </table>
+  <div class="box warn">
+    <p><strong>Neuf activités ont un devis obligatoire,</strong> avec des mentions imposées, d'après la fiche officielle de Service-Public&nbsp;: travaux et dépannage du bâtiment et de l'équipement de la maison, déménagement, location de voiture, optique, audioprothèse, services à la personne, aides à la perte d'autonomie, chirurgie esthétique et prestations funéraires. Pour les travaux du bâtiment, le devis porte notamment la date, les coordonnées de l'entreprise, le nom du client, le lieu d'intervention, la nature exacte des travaux, un décompte ligne par ligne, le taux horaire de main-d'œuvre TTC, le total HT et TTC avec la TVA, la durée de validité. Ces mentions s'écrivent une fois dans le modèle&nbsp;; chaque devis les porte ensuite sans oubli. Vérifiez la fiche de votre activité avant de les figer. <span class="tag">Source</span></p>
+  </div>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 6</div>
+  <h2>Maillon 5&nbsp;: la mesure</h2>
+  <p class="lede">Deux chiffres suffisent pour démarrer&nbsp;: le délai de réponse et le temps passé par devis. Relevez-les avant d'automatiser.</p>
+  <table>
+    <thead><tr><th style="width:26%">Mesure</th><th style="width:34%">Comment la relever</th><th style="width:20%">Avant</th><th style="width:20%">Après un mois</th></tr></thead>
+    <tbody>
+      <tr><td>Délai de réponse à une demande</td><td>Date de la demande, date de la première réponse utile.</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>Temps par devis</td><td>Chronométrez dix devis réels&nbsp;: lecture, chiffrage, mise en forme, saisie du client.</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>Délai d'envoi du devis</td><td>Date de la demande, date d'envoi du devis.</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>Devis restés sans suite ni relance</td><td>Devis ouverts sans prochaine action datée.</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>Devis signés sur devis envoyés</td><td>Sur une période fixe, même méthode avant et après.</td><td class="fill"></td><td class="fill"></td></tr>
+    </tbody>
+  </table>
+  <div class="box">
+    <p><strong>Exemple illustratif, tiré du guide Waimia sur le devis automatisé.</strong> Trente devis par mois, quarante minutes chacun, soit vingt heures par mois. Si le devis arrive en brouillon et demande huit minutes de relecture, le poste tombe à quatre heures&nbsp;: seize heures d'écart. Ces chiffres sont des hypothèses&nbsp;: remplacez-les par vos relevés d'une semaine réelle avant de décider.</p>
+  </div>
+  <p>Le calculateur ROI et le guide «&nbsp;mesurer le ROI d'une automatisation&nbsp;» de waimia.com donnent la méthode pour convertir ces relevés en heures et en euros. Le calcul du temps gagné ne dit rien du délai de réponse&nbsp;: mesurez les deux.</p>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 7</div>
+  <h2>Noter la chaîne et décider par où commencer</h2>
+  <table>
+    <thead><tr><th style="width:36%">Maillon</th><th style="width:16%">Solide</th><th style="width:24%">À réparer</th><th style="width:24%">Absent</th></tr></thead>
+    <tbody>
+      <tr><td>1 · Arrivée des demandes</td><td>☐</td><td>☐</td><td>☐</td></tr>
+      <tr><td>2 · CRM</td><td>☐</td><td>☐</td><td>☐</td></tr>
+      <tr><td>3 · Relances</td><td>☐</td><td>☐</td><td>☐</td></tr>
+      <tr><td>4 · Devis</td><td>☐</td><td>☐</td><td>☐</td></tr>
+      <tr><td>5 · Mesure</td><td>☐</td><td>☐</td><td>☐</td></tr>
+    </tbody>
+  </table>
+  <ol class="steps">
+    <li><strong>Réparez avant d'automatiser.</strong> Un maillon «&nbsp;absent&nbsp;» ou «&nbsp;à réparer&nbsp;» en amont rend inutile l'automatisation en aval&nbsp;: relancer des demandes mal enregistrées ne rattrape rien.</li>
+    <li><strong>Commencez par la tâche la plus répétitive,</strong> pas la plus impressionnante. En général, l'accusé de réception et la relance de devis.</li>
+    <li><strong>Gardez une personne dans la boucle</strong> sur tout ce qui part chez un client, tant que le système n'a pas tourné sur des cas réels que vous avez relus.</li>
+    <li><strong>Relevez les deux chiffres du chapitre 6 avant, puis un mois après.</strong> Si rien ne bouge, c'est le maillon, pas l'outil, qu'il faut regarder.</li>
+  </ol>
+  <div class="box warn">
+    <p><strong>Ne le faites pas si</strong> votre problème n'est pas la perte de demandes mais le manque de demandes. Un système commercial automatisé traite ce qui arrive&nbsp;: il n'en fait pas arriver davantage. <span class="tag">Pratique</span></p>
+  </div>
+
+</section>
+
+<section class="page">
+
+  <h3>Sources</h3>
+  <ul class="small">
+    <li>Entreprendre.Service-Public.gouv.fr, fiche «&nbsp;Devis&nbsp;» (F31144)&nbsp;: devis obligatoire pour neuf activités, mentions imposées, valeur d'offre de contrat.</li>
+    <li>Guide Waimia «&nbsp;Devis automatisé&nbsp;»&nbsp;: exemple illustratif du chapitre 6, hypothèses de l'auteur.</li>
+  </ul>
+  <p class="small muted">Les lignes marquées «&nbsp;Pratique&nbsp;» et la règle de notation sont la lecture de Waimia, non mesurée. Ce document ne constitue pas un avis juridique.</p>
+
+  <div class="end" style="margin-top:16pt">
+    <div class="kicker" style="color:#D96A47">Waimia · studio IA pour PME</div>
+    <h2>Savoir où votre chaîne commerciale perd des demandes.</h2>
+    <p>L'audit de 45 minutes est gratuit et sans engagement. On passe cette checklist ensemble sur votre circuit réel, en visio. Vous repartez avec un ou deux chantiers classés. Si rien ne vaut le coup, on vous le dit.</p>
+    <p><strong>Réserver l'audit gratuit&nbsp;:</strong> <a href="https://waimia.com/audit-ia-pme">waimia.com/audit-ia-pme</a></p>
+  </div>
+</section>
+</body>
+</html>
