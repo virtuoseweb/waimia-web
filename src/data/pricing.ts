@@ -471,11 +471,13 @@ export function engagementOffer(id: string): EngagementOffer {
 // fixe ; il est déduit du projet signé sous 30 jours (Q25). Il ne s'ajoute donc pas à la
 // fourchette de réalisation : il est affiché à côté (voir src/lib/custom-estimate.ts).
 //
-// Les heures sont la SEULE donnée propre à cette grille. Ce sont des propositions soumises à
-// la relecture de Simon en PR (Q27) : un ordre de grandeur par réponse, additionné sur les trois
-// questions. Repère : le plancher du type « outil interne » (20 h) retombe sur le « dès 2 000 € »
-// du pilote (PILOT_FLOOR_EUR ÷ HOURLY_RATE_EUR). Aucun montant n'est écrit ici : tout vient
-// des heures et des deux prix ci-dessus. Gate : `node scripts/check-pricing.mjs`.
+// Les heures sont la SEULE donnée propre à cette grille : des estimations internes, un ordre de
+// grandeur par réponse, additionné sur les trois questions. Deux planchers s'appliquent au prix
+// affiché (src/lib/custom-estimate.ts) : jamais sous PILOT_FLOOR_EUR (le « dès 2 000 € » du
+// pilote, qui dépasse les 20 h × 99 € du type « outil interne » sans outil branché), et un MVP
+// SaaS jamais sous WEB_PRICING_EUR.app.mvp (une seule grille pour le MVP). Au-dessus de ces
+// planchers, le prix reste heures × HOURLY_RATE_EUR. Aucun montant n'est écrit ici : tout vient
+// des heures et des constantes ci-dessus. Gate : `node scripts/check-pricing.mjs`.
 
 export type EstimateQuestionId = 'type' | 'integrations' | 'volume';
 

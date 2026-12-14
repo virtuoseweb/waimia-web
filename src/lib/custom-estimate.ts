@@ -1,12 +1,14 @@
 // Calcul de l'estimation « Estimer mon projet » du sur mesure.
 // Source des heures et des prix : src/data/pricing.ts (CUSTOM_ESTIMATE_QUESTIONS, HOURLY_RATE_EUR,
-// SCOPING_SPRINT_EUR). Aucun montant ici : prix = heures × taux horaire. Fonction pure, utilisée
+// SCOPING_SPRINT_EUR). Aucun montant ici : prix = heures × taux horaire, avec deux planchers lus dans pricing.ts (pilote, MVP). Fonction pure, utilisée
 // par le rendu serveur (fourchette par défaut) et par l'île du navigateur (même code des deux côtés).
 
 import {
   CUSTOM_ESTIMATE_QUESTIONS,
   HOURLY_RATE_EUR,
+  PILOT_FLOOR_EUR,
   SCOPING_SPRINT_EUR,
+  WEB_PRICING_EUR,
   formatEur,
   formatEurEn,
   type EstimateQuestionId,
@@ -33,15 +35,19 @@ export function defaultAnswers(): EstimateAnswers {
 export function customEstimate(answers: EstimateAnswers): CustomEstimate {
   let min = 0;
   let max = 0;
+  let isMvp = false;
   for (const q of CUSTOM_ESTIMATE_QUESTIONS) {
     const option = q.options.find((o) => o.id === answers[q.id]);
     if (!option) throw new Error(`réponse inconnue pour « ${q.id} » : ${String(answers[q.id])}`);
+    if (q.id === 'type' && option.id === 'mvp-saas') isMvp = true;
     min += option.hours.min;
     max += option.hours.max;
   }
+  // Plancher du pilote ; un MVP SaaS ne descend pas sous la grille unique du MVP.
+  const floor = isMvp ? Math.max(PILOT_FLOOR_EUR, WEB_PRICING_EUR.app.mvp) : PILOT_FLOOR_EUR;
   return {
     hours: { min, max },
-    build: { min: min * HOURLY_RATE_EUR, max: max * HOURLY_RATE_EUR },
+    build: { min: Math.max(min * HOURLY_RATE_EUR, floor), max: Math.max(max * HOURLY_RATE_EUR, floor) },
     sprint: SCOPING_SPRINT_EUR,
     rate: HOURLY_RATE_EUR,
   };
