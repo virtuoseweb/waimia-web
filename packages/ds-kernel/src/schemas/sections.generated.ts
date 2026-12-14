@@ -127,6 +127,7 @@ import { schema as pricingTabsShowcaseSchema } from '../sections/pricing-tabs-sh
 import { schema as problemStatementSchema } from '../sections/problem-statement/schema';
 import { schema as problemsGridSchema } from '../sections/problems-grid/schema';
 import { schema as processStepsSchema } from '../sections/process-steps/schema';
+import { schema as projectEstimatorSchema } from '../sections/project-estimator/schema';
 import { schema as proofBarSchema } from '../sections/proof-bar/schema';
 import { schema as proseAsideSchema } from '../sections/prose-aside/schema';
 import { schema as provenanceChipSchema } from '../sections/provenance-chip/schema';
@@ -295,6 +296,7 @@ export {
   problemStatementSchema,
   problemsGridSchema,
   processStepsSchema,
+  projectEstimatorSchema,
   proofBarSchema,
   proseAsideSchema,
   provenanceChipSchema,
@@ -464,6 +466,7 @@ export const sectionSchema = z.discriminatedUnion('type', [
   problemStatementSchema,
   problemsGridSchema,
   processStepsSchema,
+  projectEstimatorSchema,
   proofBarSchema,
   proseAsideSchema,
   provenanceChipSchema,
