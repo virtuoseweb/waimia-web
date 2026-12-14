@@ -1,43 +1,43 @@
 {
   "week": "2026-W51",
-  "generatedAt": "2026-12-14T06:44:21.925Z",
+  "generatedAt": "2026-12-14T08:35:56.160Z",
   "dataDir": "docs/seo/data/2026-W51/",
   "steps": {
     "gsc-performance": {
       "status": "ok",
-      "durationMs": 1521
+      "durationMs": 2313
     },
     "gsc-index": {
       "status": "ok",
-      "durationMs": 550667
+      "durationMs": 535347
     },
     "gsc-news": {
       "status": "ok",
-      "durationMs": 1330
+      "durationMs": 2474
     },
     "gsc-sitemap": {
       "status": "ok",
-      "durationMs": 311
+      "durationMs": 351
     },
     "indexnow": {
       "status": "ok",
-      "durationMs": 415
+      "durationMs": 212
     },
     "indexing-api": {
       "status": "ok",
-      "durationMs": 14604
+      "durationMs": 5074
     },
     "brave-queue": {
       "status": "ok",
-      "durationMs": 275
+      "durationMs": 307
     },
     "feeds": {
       "status": "ok",
-      "durationMs": 3690
+      "durationMs": 12334
     },
     "competitors": {
       "status": "ok",
-      "durationMs": 12161
+      "durationMs": 9170
     }
   },
   "gscConfigured": true,
@@ -1296,7 +1296,7 @@
     }
   },
   "keywords": {
-    "tracked": 440,
+    "tracked": 441,
     "withoutTarget": [
       "ia recrutement bordeaux",
       "développement sur-mesure"
@@ -8826,38 +8826,45 @@
         "rankedPage": null,
         "onTarget": null,
         "cannibalisation": null
+      },
+      {
+        "query": "chatgpt navigateur cloud",
+        "cluster": "agents",
+        "priority": 2,
+        "volume": null,
+        "difficulty": null,
+        "target": "/ressources/guides/chatgpt-navigateur-cloud-entreprise",
+        "visible": false,
+        "position": null,
+        "previousPosition": null,
+        "positionDelta": null,
+        "impressions": 0,
+        "clicks": 0,
+        "rankedPage": null,
+        "onTarget": null,
+        "cannibalisation": null
       }
     ]
   },
   "indexation": {
-    "sitemapUrlCount": 342,
-    "inspected": 342,
+    "sitemapUrlCount": 343,
+    "inspected": 343,
     "indexed": 238,
-    "notIndexedCount": 104,
+    "notIndexedCount": 105,
     "truncated": false,
     "byCoverageState": {
-      "Google ne reconnaît pas cette URL": 40,
-      "Détectée, actuellement non indexée": 61,
-      "Envoyée et indexée": 238,
-      "Exclue par la balise \"noindex\"": 3
+      "Google ne reconnaît pas cette URL": 39,
+      "Détectée, actuellement non indexée": 63,
+      "Exclue par la balise \"noindex\"": 3,
+      "Envoyée et indexée": 238
     },
     "changes": {
       "hasPrevious": true,
-      "previousRun": "2026-12-11",
-      "newlyIndexed": [
-        "https://waimia.com/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia",
-        "https://waimia.com/secteurs/rh-recrutement",
-        "https://waimia.com/secteurs/therapeutes"
-      ],
+      "previousRun": "2026-12-14",
+      "newlyIndexed": [],
       "newlyNotIndexed": [],
       "firstSeen": [
-        "https://waimia.com/blog/claude-code-gitlab-ci",
-        "https://waimia.com/blog/gemini-agent-minis-workspace-pme",
-        "https://waimia.com/blog/gpt-6-3-astra-pme",
-        "https://waimia.com/blog/ia-entreprise-de-proprete",
-        "https://waimia.com/blog/questionnaire-securite-portail-achat",
-        "https://waimia.com/ressources/guides/ia-image-entreprise",
-        "https://waimia.com/ressources/guides/ia-video-entreprise"
+        "https://waimia.com/ressources/guides/chatgpt-navigateur-cloud-entreprise"
       ]
     },
     "canonicalMismatches": [],
@@ -8878,7 +8885,7 @@
       },
       {
         "path": "/cas-clients/isabelle-diaz-naturopathe",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
         "weeksNotIndexed": 10
@@ -8906,21 +8913,21 @@
       },
       {
         "path": "/cas-usages/finance-comptabilite",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-05",
         "weeksNotIndexed": 10
       },
       {
         "path": "/formations/automatisation",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
         "weeksNotIndexed": 10
       },
       {
         "path": "/implantations",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
         "weeksNotIndexed": 10
@@ -8962,21 +8969,21 @@
       },
       {
         "path": "/services/automatisations",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-04",
         "weeksNotIndexed": 10
       },
       {
         "path": "/ressources/comparatifs/n8n-vs-make-vs-zapier",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-11",
         "weeksNotIndexed": 9
       },
       {
         "path": "/ressources/outils/pack-skills-claude-pme",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-06",
         "weeksNotIndexed": 9
@@ -9011,14 +9018,14 @@
       },
       {
         "path": "/ressources/guides/claude-gratuit",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
       },
       {
         "path": "/ressources/guides/cout-projet-ia-pme",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
@@ -9039,21 +9046,21 @@
       },
       {
         "path": "/ressources/guides/quel-modele-claude-choisir",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
       },
       {
         "path": "/ressources/guides/refonte-logiciel-metier",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
       },
       {
         "path": "/ressources/guides/rgpd-agents-ia-checklist",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
@@ -9081,21 +9088,21 @@
       },
       {
         "path": "/services/agent-traitement-documents",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
       },
       {
         "path": "/services/centralisation-donnees",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
       },
       {
         "path": "/services/integration-chatgpt-openai",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-10-16",
         "weeksNotIndexed": 8
@@ -9109,21 +9116,21 @@
       },
       {
         "path": "/blog/refonte-site-seo-sans-perdre-trafic",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-11-11",
-        "weeksNotIndexed": 4
-      },
-      {
-        "path": "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
         "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-11-11",
         "weeksNotIndexed": 4
       },
       {
-        "path": "/blog/fusionner-chatgpt-personnel-business",
+        "path": "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
         "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-11-11",
+        "weeksNotIndexed": 4
+      },
+      {
+        "path": "/blog/fusionner-chatgpt-personnel-business",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-11-23",
         "weeksNotIndexed": 3
@@ -9144,7 +9151,7 @@
       },
       {
         "path": "/blog/workflow-erreur-n8n-ia",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-11-21",
         "weeksNotIndexed": 3
@@ -9186,49 +9193,49 @@
       },
       {
         "path": "/blog/agent-de-code-ci-github-actions",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-02",
         "weeksNotIndexed": 1
       },
       {
         "path": "/blog/agent-ia-gratuit",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
       },
       {
         "path": "/blog/automatiser-veille-claude-n8n",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
       },
       {
         "path": "/blog/claude-cowork-vs-claude-code",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
       },
       {
         "path": "/blog/claude-managed-agents-amazon-bedrock",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-05",
         "weeksNotIndexed": 1
       },
       {
         "path": "/blog/claude-projets-coordinateur-team",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-02",
         "weeksNotIndexed": 1
       },
       {
         "path": "/blog/dust-vs-agent-sur-mesure",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
@@ -9249,7 +9256,7 @@
       },
       {
         "path": "/blog/limova-avis-alternative",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
@@ -9284,28 +9291,28 @@
       },
       {
         "path": "/ressources/guides/automatisation-comptable",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
       },
       {
         "path": "/ressources/guides/claude-api",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
       },
       {
         "path": "/ressources/guides/claude-desktop",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
       },
       {
         "path": "/ressources/guides/installer-claude-code",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-07",
         "weeksNotIndexed": 1
@@ -9375,7 +9382,7 @@
       },
       {
         "path": "/blog/ia-entretiens-annuels-cse-rgpd",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-11",
         "weeksNotIndexed": 0
@@ -9389,7 +9396,7 @@
       },
       {
         "path": "/blog/questions-editeur-logiciel-fonction-ia",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
@@ -9424,7 +9431,7 @@
       },
       {
         "path": "/formations/agents-ia",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
@@ -9438,14 +9445,14 @@
       },
       {
         "path": "/formations/ia-hotellerie-restauration",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
       },
       {
         "path": "/ressources/comparatifs/logiciel-gestion-chantier-btp",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
@@ -9459,9 +9466,16 @@
       },
       {
         "path": "/ressources/exemples-landing-pages",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
+        "weeksNotIndexed": 0
+      },
+      {
+        "path": "/ressources/guides/chatgpt-navigateur-cloud-entreprise",
+        "coverageState": "Google ne reconnaît pas cette URL",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-12-14",
         "weeksNotIndexed": 0
       },
       {
@@ -9487,7 +9501,7 @@
       },
       {
         "path": "/ressources/guides/nod-n8n",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
@@ -9501,14 +9515,14 @@
       },
       {
         "path": "/ressources/templates-n8n",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
       },
       {
         "path": "/secteurs/comptabilite",
-        "coverageState": "Détectée, actuellement non indexée",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
@@ -9522,21 +9536,21 @@
       },
       {
         "path": "/secteurs/immobilier",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
       },
       {
         "path": "/secteurs/industrie-logistique",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
       },
       {
         "path": "/secteurs/juridique",
-        "coverageState": "Google ne reconnaît pas cette URL",
+        "coverageState": "Détectée, actuellement non indexée",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
@@ -9550,21 +9564,21 @@
       },
       {
         "path": "/services/agent-vocal-ia",
-        "coverageState": "Détectée, actuellement non indexée",
-        "lastCrawlTime": null,
-        "notIndexedSince": "2026-12-09",
-        "weeksNotIndexed": 0
-      },
-      {
-        "path": "/services/developpement-sur-mesure",
         "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
       },
       {
-        "path": "/services/erp-crm-sur-mesure",
+        "path": "/services/developpement-sur-mesure",
         "coverageState": "Détectée, actuellement non indexée",
+        "lastCrawlTime": null,
+        "notIndexedSince": "2026-12-09",
+        "weeksNotIndexed": 0
+      },
+      {
+        "path": "/services/erp-crm-sur-mesure",
+        "coverageState": "Google ne reconnaît pas cette URL",
         "lastCrawlTime": null,
         "notIndexedSince": "2026-12-09",
         "weeksNotIndexed": 0
@@ -9643,8 +9657,8 @@
   "sitemap": {
     "submitted": true,
     "submitError": null,
-    "lastSubmitted": "2026-12-14T06:53:35.485Z",
-    "lastDownloaded": "2026-12-11T06:53:25.177Z",
+    "lastSubmitted": "2026-12-14T08:44:56.350Z",
+    "lastDownloaded": "2026-12-14T06:53:36.823Z",
     "isPending": true,
     "isSitemapsIndex": true,
     "errors": 0,
@@ -9661,53 +9675,37 @@
     "sent": 0,
     "added": 0,
     "modified": 0,
-    "lastSubmission": "2026-12-13T07:00:25.847Z",
+    "lastSubmission": "2026-12-14T07:13:54.546Z",
     "note": null
   },
   "indexingApi": {
     "status": "soumis",
     "mode": "nouvelles et modifiées",
-    "submitted": 25,
+    "submitted": 9,
     "wouldSubmit": null,
-    "added": 7,
-    "modified": 18,
-    "unchanged": 317,
-    "prioritizedNotIndexed": 13,
+    "added": 1,
+    "modified": 8,
+    "unchanged": 334,
+    "prioritizedNotIndexed": 2,
     "deferred": 0,
     "errors": 0,
     "firstError": null,
     "quota": {
-      "date": "2026-12-13",
-      "used": 25,
+      "date": "2026-12-14",
+      "used": 9,
       "cap": 200
     },
-    "lastSubmission": "2026-12-14T06:53:50.772Z",
+    "lastSubmission": "2026-12-14T08:45:01.929Z",
     "submittedPaths": [
-      "/blog/claude-code-gitlab-ci",
-      "/blog/gemini-agent-minis-workspace-pme",
-      "/blog/gpt-6-3-astra-pme",
-      "/blog/ia-entreprise-de-proprete",
-      "/blog/questionnaire-securite-portail-achat",
-      "/ressources/guides/ia-image-entreprise",
-      "/ressources/guides/ia-video-entreprise",
-      "/blog/gpt-6-2-astra-sol-pme",
-      "/ressources/comparatifs",
-      "/ressources/guides/chatgpt-business",
-      "/ressources/guides/claude-duet",
+      "/ressources/guides/chatgpt-navigateur-cloud-entreprise",
       "/ressources/outils/calendrier-sorties-claude",
-      "/ressources/outils/prix-llm-pme",
-      "/actualites",
       "/blog",
-      "/blog/claude-duet-france-acces-rgpd",
-      "/blog/claude-duet-ou-claude-cowork",
-      "/blog/cout-agent-ia-toujours-actif",
-      "/blog/ia-pme-guide-complet-2026",
+      "/blog/ai-mode-google-ai-overviews-pme",
       "/ressources",
-      "/ressources/comparatifs/claude-platform-vs-openai-platform",
       "/ressources/guides",
-      "/ressources/outils",
-      "/services",
-      "/services/agents-ia"
+      "/ressources/guides/claude-code-entreprise",
+      "/ressources/guides/mesurer-visibilite-ia-chatgpt",
+      "/ressources/outils"
     ],
     "note": null
   },
@@ -9737,10 +9735,14 @@
       "https://waimia.com/ressources/outils/calendrier-sorties-claude",
       "https://waimia.com/ressources/outils/prix-llm-pme",
       "https://waimia.com/services",
-      "https://waimia.com/services/agents-ia"
+      "https://waimia.com/services/agents-ia",
+      "https://waimia.com/ressources/guides/chatgpt-navigateur-cloud-entreprise",
+      "https://waimia.com/blog/ai-mode-google-ai-overviews-pme",
+      "https://waimia.com/ressources/guides/claude-code-entreprise",
+      "https://waimia.com/ressources/guides/mesurer-visibilite-ia-chatgpt"
     ],
-    "count": 25,
-    "note": "25 URL à soumettre une par une sur https://search.brave.com/submit-url (URL nouvelles ou modifiées), par la tâche planifiée « Soumission Brave hebdomadaire Waimia ». Ce script ne soumet rien."
+    "count": 29,
+    "note": "29 URL à soumettre une par une sur https://search.brave.com/submit-url (URL nouvelles ou modifiées), par la tâche planifiée « Soumission Brave hebdomadaire Waimia ». Ce script ne soumet rien."
   },
   "feeds": {
     "entryCount": 142,
@@ -9752,6 +9754,38 @@
     },
     "feedsInError": [],
     "entries": [
+      {
+        "title": "OpenAI accuse un retard de 42 % sur ses objectifs de ventes aux entreprises",
+        "link": "https://www.lemondeinformatique.fr/donnees-ia/openai-accuse-un-retard-de-42-sur-ses-objectifs-de-ventes-aux-entreprises",
+        "date": "2026-12-14",
+        "source": "Le Monde Informatique · Intelligence artificielle",
+        "theme": "automatisation-agents",
+        "summary": "OpenAI peine à tenir ses objectifs commerciaux, particulièrement sur le marché des entreprises. Selon des données financières internes révélées par le Wall…"
+      },
+      {
+        "title": "Réseau, transmission, IA : comment « Générations EFAP » prépare ses étudiants au marché de l’emploi",
+        "link": "https://www.blogdumoderateur.com/reseau-transmission-ia-comment-generations-efap-prepare-etudiants-marche-emploi/",
+        "date": "2026-12-14",
+        "source": "Blog du Modérateur",
+        "theme": "automatisation-agents",
+        "summary": "Sylvie Chenivesse et Sarah Laurent, respectivement directrices de l'EFAP Lyon et de l'EFAP Paris, nous présentent cette nouvelle approche, qui aide les élèves…"
+      },
+      {
+        "title": "Bill Gates réitère son soutien à OpenAI et Anthropic pour encadrer la puissance de l’IA",
+        "link": "https://www.lemondeinformatique.fr/donnees-ia/bill-gates-reitere-son-soutien-a-openai-et-anthropic-pour-encadrer-la-puissance-de-l-ia",
+        "date": "2026-12-14",
+        "source": "Le Monde Informatique · Intelligence artificielle",
+        "theme": "automatisation-agents",
+        "summary": "Le cofondateur de Microsoft renouvelle son soutien aux propositions des dirigeants d’OpenAI et d’Anthropic visant à encadrer le développement des modèles…"
+      },
+      {
+        "title": "5 formations pour devenir social media manager",
+        "link": "https://www.blogdumoderateur.com/selection-formation-social-media-manager-330/",
+        "date": "2026-12-14",
+        "source": "Blog du Modérateur",
+        "theme": "automatisation-agents",
+        "summary": "Une sélection de formations pour apprendre les techniques du social media management et maîtriser les réseaux sociaux à l'ère de l'IA."
+      },
       {
         "title": "Le Data Act peut s'appliquer aux abonnements d'IA générative des entreprises",
         "link": "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/",
@@ -10417,7 +10451,7 @@
         "summary": "La Commission nationale de l'informatique et des libertés s’est réunie le jeudi 10 décembre 2026 à 9&nbsp;h&nbsp;30 avec l’ordre du jour suivant&nbsp;:"
       },
       {
-        "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+        "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFiP)",
         "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
         "date": "2026-12-10",
         "source": "CNIL · Actualités",
@@ -10449,14 +10483,6 @@
         "summary": "Cyberattaques, intrusions, vols de données, rachats stratégiques… Les menaces liées à la sécurité économique des entreprises se multiplient et peuvent revêtir…"
       },
       {
-        "title": "DeepSeek vise une valorisation de 250 Md$ pour son introduction en Bourse",
-        "link": "https://www.lemondeinformatique.fr/donnees-ia/deepseek-vise-une-valorisation-de-250-md-pour-son-introduction-en-bourse",
-        "date": "2026-12-10",
-        "source": "Le Monde Informatique · Intelligence artificielle",
-        "theme": "automatisation-agents",
-        "summary": "La start-up chinoise spécialisée dans l'IA envisagerait une introduction à la Bourse de Shanghai avec une valorisation proche de 250 Md$. Selon Reuters,…"
-      },
-      {
         "title": "Google Workspace accueille les minis, des agents IA pour les tâches répétitives",
         "link": "https://www.blogdumoderateur.com/google-workspace-minis-agents-ia/",
         "date": "2026-12-10",
@@ -10481,14 +10507,6 @@
         "summary": "Tableaux de bord, calculateurs, outils de suivi : les artefacts créés dans Claude peuvent désormais circuler d'une équipe à l'autre grâce au nouvel onglet…"
       },
       {
-        "title": "ChatGPT et Codex : OpenAI annonce une baisse de 27 % de la consommation électrique par requête",
-        "link": "https://www.lemondeinformatique.fr/donnees-ia/chatgpt-et-codex-openai-annonce-une-baisse-de-27-de-la-consommation-electrique-par-requete",
-        "date": "2026-12-10",
-        "source": "Le Monde Informatique · Intelligence artificielle",
-        "theme": "automatisation-agents",
-        "summary": "Selon une étude publiée le 9 décembre 2026 par OpenAI, la consommation électrique moyenne d'une requête adressée à ChatGPT ou Codex a diminué de 27 % entre…"
-      },
-      {
         "title": "En 2027, distribuer des licences IA ne suffira plus pour se prétendre AI-First",
         "link": "https://www.journaldunet.com/intelligence-artificielle/1560085-en-2027-distribuer-des-licences-ia-ne-suffira-plus-pour-se-pretendre-ai-first/",
         "date": "2026-12-10",
@@ -10511,14 +10529,6 @@
         "source": "OpenAI News",
         "theme": "editeurs",
         "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures."
-      },
-      {
-        "title": "IA : les modèles ouverts vont-ils battre OpenAI et Anthropic ?",
-        "link": "https://www.blogdumoderateur.com/ia-modeles-ouverts-battre-openai-anthropic/",
-        "date": "2026-12-10",
-        "source": "Blog du Modérateur",
-        "theme": "automatisation-agents",
-        "summary": "En un an, les modèles d'IA ouverts, que chacun peut télécharger, sont devenus majoritaires en volume chez les développeurs. Mais l'argent, la mise en…"
       },
       {
         "title": "The 16 best AI video generators in 2026",
@@ -10705,14 +10715,6 @@
         "summary": "Ce qu'il faut retenir : Le nombre de mots n'est pas un critère de classement pour Google, qui affirme n'avoir aucune longueur de page idéale, y compris pour…"
       },
       {
-        "title": "Google dévoile les recherches les plus populaires de 2026 en France",
-        "link": "https://www.blogdumoderateur.com/google-recherches-populaires-2026-france/",
-        "date": "2026-12-09",
-        "source": "Blog du Modérateur",
-        "theme": "automatisation-agents",
-        "summary": "Actualités, personnalités, films, jeux vidéo, IA : Google dévoile les sujets qui ont connu la plus forte hausse d'intérêt en France en 2026."
-      },
-      {
         "title": "403 et désindexation : John Mueller pointe le piège du blocage involontaire de Googlebot",
         "link": "https://www.abondance.com/20261209-3153388-403-et-desindexation-john-mueller-pointe-le-piege-du-blocage-involontaire-de-googlebot.html",
         "date": "2026-12-09",
@@ -10891,7 +10893,7 @@
     ]
   },
   "competitors": {
-    "totalNew": 20,
+    "totalNew": 0,
     "competitorsInError": [],
     "rows": [
       {
@@ -10935,190 +10937,45 @@
         "role": "marche",
         "urlCount": 217,
         "baseline": false,
-        "newCount": 1,
+        "newCount": 0,
         "removedCount": 0,
-        "newUrls": [
-          {
-            "url": "https://www.claudin.tech/blog/claude-comptabilite-skills",
-            "lastmod": "2026-12-11T10:32:14+01:00",
-            "title": "Claude pour la comptabilité, de la clôture au FEC - ClaudIn",
-            "h1": "Claude pour la comptabilité, de la clôture mensuelle au FEC",
-            "description": "Claude pour la comptabilité : les 6 skills de clôture d'Anthropic, ce qu'il faut adapter au PCG et au FEC, et un modèle de skill pour les charges à payer."
-          }
-        ]
+        "newUrls": []
       },
       {
         "domain": "tensoria.fr",
         "role": "seo",
         "urlCount": 797,
         "baseline": false,
-        "newCount": 9,
+        "newCount": 0,
         "removedCount": 0,
-        "newUrls": [
-          {
-            "url": "https://tensoria.fr/formations-ia/llm",
-            "lastmod": "2026-12-11",
-            "title": "Formation LLM : modèles de langage en 3 niveaux | Tensoria",
-            "h1": "Formation LLM : les modèles de langage en trois niveaux",
-            "description": "Formation LLM en 3 niveaux : introduction (1 jour), évaluer et adapter (2 jours), entraîner et servir (4 jours). Finançable OPCO selon éligibilité."
-          },
-          {
-            "url": "https://tensoria.fr/blog/rapport-expertise-ia-chatgpt-logiciel-sur-mesure",
-            "lastmod": "2026-12-14",
-            "title": "Rapport d'expertise : ChatGPT, logiciel ou outil sur mesure ?",
-            "h1": "Rapport d'expertise : ChatGPT, logiciel ou outil sur mesure ?",
-            "description": "Rapport d'expertise : Claude ou ChatGPT, logiciel du marché ou outil sur mesure ? Ce que chaque option fait, ses limites et quand elle suffit."
-          },
-          {
-            "url": "https://tensoria.fr/blog/ameliorer-rag-mesurer-recherche-questions-synthetiques",
-            "lastmod": "2026-12-14",
-            "title": "Améliorer un RAG : mesurer d'abord la recherche | Tensoria",
-            "h1": "Améliorer un RAG : mesurer d'abord la recherche",
-            "description": "Améliorer un RAG en mesurant la recherche seule : questions synthétiques, recall@k et MRR. Exemple Python exécuté, lecture des résultats, limites."
-          },
-          {
-            "url": "https://tensoria.fr/blog/techniques-rag-2026-ce-qui-ameliore-reponses",
-            "lastmod": "2026-12-13",
-            "title": "Techniques de RAG en 2026 : ce qui améliore les réponses",
-            "h1": "Techniques de RAG en 2026 : ce qui améliore les réponses",
-            "description": "Techniques de RAG en 2026 classées par utilité en production : mesure, recherche hybride, reranking, contextual retrieval, ColPali, HyDE. Coûts et limites."
-          },
-          {
-            "url": "https://tensoria.fr/blog/rapport-redige-ia-gain-de-temps-mesures",
-            "lastmod": "2026-12-13",
-            "title": "Rapport rédigé par IA : gagne-t-on vraiment du temps ?",
-            "h1": "Rapport rédigé par IA : gagne-t-on vraiment du temps ?",
-            "description": "Un essai contrôlé n'a mesuré aucun gain de temps sur des rapports de police rédigés avec l'IA. Sur un rapport d'expertise, il a été divisé. Pourquoi ?"
-          },
-          {
-            "url": "https://tensoria.fr/blog/evaluer-agent-ia-analyse-erreurs-juges",
-            "lastmod": "2026-12-12",
-            "title": "Évaluer un agent IA : analyse d'erreurs, juges et tests",
-            "h1": "Évaluer un agent IA : analyse d'erreurs, juges et tests",
-            "description": "Évaluer un agent IA : lire les traces, noter en réussi ou raté, tester outils et trajectoire, valider un juge LLM. Méthode, jeu de test et code Python."
-          },
-          {
-            "url": "https://tensoria.fr/blog/shopify-agent-ia-fiches-produit-publication",
-            "lastmod": "2026-12-11",
-            "title": "Shopify : un agent IA qui prépare vos fiches produit",
-            "h1": "Shopify : un agent IA qui prépare vos fiches produit",
-            "description": "Brancher un agent IA sur Shopify via l'API Admin : fiches rédigées selon vos règles, brouillons, relecture et publication par lots. Limites et risques."
-          },
-          {
-            "url": "https://tensoria.fr/blog/rechercher-historique-emails-outlook-ia-rag",
-            "lastmod": "2026-12-11",
-            "title": "Retrouver une info dans ses emails Outlook avec l'IA",
-            "h1": "Retrouver une info dans ses emails Outlook avec l'IA",
-            "description": "Retrouver une info dans ses emails Outlook avec l'IA : Copilot, Claude ou un RAG sur mesure. Microsoft Graph, droits d'accès, RGPD et choix selon le cas."
-          },
-          {
-            "url": "https://tensoria.fr/blog/rapprocher-listes-excel-ia-matching-semantique",
-            "lastmod": "2026-12-10",
-            "title": "Rapprocher deux listes Excel par le sens avec l'IA",
-            "h1": "Rapprocher deux listes Excel par le sens avec l'IA",
-            "description": "Rapprocher deux listes Excel aux libellés différents : limites de RECHERCHEV, matching sémantique par embeddings, code Python et circuit de validation."
-          }
-        ]
+        "newUrls": []
       },
       {
         "domain": "wearetandem.ai",
         "role": "seo",
         "urlCount": 418,
         "baseline": false,
-        "newCount": 6,
+        "newCount": 0,
         "removedCount": 0,
-        "newUrls": [
-          {
-            "url": "https://www.wearetandem.ai/fr/blog/outils/copilot-365-guide",
-            "lastmod": "2026-12-11T10:11:50.000Z",
-            "title": "Copilot 365 : guide Word, Excel, Outlook, Teams (2026)",
-            "h1": "Copilot 365 : ce qu'il fait vraiment dans Word, Excel, Outlook et Teams (guide 2026)",
-            "description": "Copilot 365 expliqué : Copilot Chat gratuit ou licence, ce qu'il fait dans Outlook, Teams, Word, Excel et PowerPoint, prix 2026 et limites. Retour Tandem."
-          },
-          {
-            "url": "https://www.wearetandem.ai/en/blog/tools/microsoft-365-copilot-guide",
-            "lastmod": "2026-12-11T10:11:50.000Z",
-            "title": "Microsoft 365 Copilot guide: Word, Excel, Outlook, Teams",
-            "h1": "Microsoft 365 Copilot: what it really does in Word, Excel, Outlook and Teams (2026 guide)",
-            "description": "Microsoft 365 Copilot explained: free Copilot Chat or licence, what it does in Outlook, Teams, Word, Excel and PowerPoint, 2026 pricing and limits."
-          },
-          {
-            "url": "https://www.wearetandem.ai/fr/blog/outils/creer-application-ia-claude",
-            "lastmod": "2026-12-11T15:09:16.000Z",
-            "title": "Créer une application avec l’IA : 4 étapes avec Claude",
-            "h1": "Créer une application avec l’IA : de l’artifact Claude à la mise en production",
-            "description": "De l’artifact Claude à l’appli en production sur GitHub, Supabase et Vercel : 4 étapes pour créer une application avec l’IA, sans être développeur."
-          },
-          {
-            "url": "https://www.wearetandem.ai/en/blog/tools/build-app-with-ai-claude",
-            "lastmod": "2026-12-11T15:09:16.000Z",
-            "title": "Build an app with AI: 4 steps with Claude",
-            "h1": "Building an app with AI: from a Claude artifact to production",
-            "description": "From a Claude artifact to an app in production on GitHub, Supabase and Vercel: 4 steps to build an app with AI, even if you are not a developer."
-          },
-          {
-            "url": "https://www.wearetandem.ai/fr/blog/outils/skills-claude-github",
-            "lastmod": "2026-12-11T15:31:41.000Z",
-            "title": "Skills Claude : 10 repos GitHub à copier (2026)",
-            "h1": "Skills Claude : 10 repos GitHub à copier, avec un exemple pour chacun",
-            "description": "Dix repos GitHub de skills Claude, avec pour chacun un exemple concret à tester, l'installation et la limite à connaître. Puis comment écrire les vôtres."
-          },
-          {
-            "url": "https://www.wearetandem.ai/en/blog/tools/claude-skills-github",
-            "lastmod": "2026-12-11T15:31:41.000Z",
-            "title": "Claude skills: 10 GitHub repos to copy (2026)",
-            "h1": "Claude skills: 10 GitHub repos worth copying, with an example for each",
-            "description": "Ten GitHub repos of Claude skills, each with a concrete example to try, the install command and the limit to know. Then how to write your own."
-          }
-        ]
+        "newUrls": []
       },
       {
         "domain": "claudeagency.fr",
         "role": "seo",
         "urlCount": 112,
         "baseline": false,
-        "newCount": 2,
+        "newCount": 0,
         "removedCount": 0,
-        "newUrls": [
-          {
-            "url": "https://claudeagency.fr/blog/claude-fable-5-2/",
-            "lastmod": "2026-12-13T00:00:00.000Z",
-            "title": "Claude Fable 5.2 : prix, nouveautés et accès (sorti le 9 novembre)",
-            "h1": "Claude Fable 5.2 : prix, nouveautés et accès (sorti le 9 novembre)",
-            "description": "Claude Fable 5.2 coûte 8 $ et 40 $ par million de jetons, moins que la 5.1. Ce qui change, le mode rapide, l"
-          },
-          {
-            "url": "https://claudeagency.fr/blog/modeles-claude/",
-            "lastmod": "2026-12-13T00:00:00.000Z",
-            "title": "Modèles Claude : versions, prix et nouveautés en 2026",
-            "h1": "Modèles Claude : versions, prix et nouveautés en 2026",
-            "description": "Fable, Opus, Sonnet, Haiku : les modèles Claude en service, leur prix par million de jetons, leur contexte, et les nouveautés datées une par une."
-          }
-        ]
+        "newUrls": []
       },
       {
         "domain": "ziema.fr",
         "role": "marche",
         "urlCount": 105,
         "baseline": false,
-        "newCount": 2,
+        "newCount": 0,
         "removedCount": 0,
-        "newUrls": [
-          {
-            "url": "https://www.ziema.fr/blog/dmarc-proteger-adresse-mail-entreprise-usurpation",
-            "lastmod": "2026-12-14T00:52:29.395Z",
-            "title": "DMARC : protéger vos e-mails d'entreprise en 2026 | ZIEMA",
-            "h1": "DMARC : protéger l'adresse mail de votre entreprise contre l'usurpation",
-            "description": "DMARC limite l’usurpation de votre domaine : inventaire des expéditeurs, tests SPF/DKIM, rapports, puis passage progressif à rejet."
-          },
-          {
-            "url": "https://www.ziema.fr/blog/logiciel-sur-mesure-definition-avantages-quand-developper",
-            "lastmod": "2026-12-12T19:43:00.911Z",
-            "title": "Logiciel sur mesure : coût, critères et 2026 | ZIEMA",
-            "h1": "Logiciel sur mesure : définition, avantages et quand en faire développer un",
-            "description": "Comparez standard, paramétrage, automatisation et sur mesure, puis évaluez coûts, gains et conditions pour choisir la bonne solution."
-          }
-        ]
+        "newUrls": []
       }
     ]
   }
