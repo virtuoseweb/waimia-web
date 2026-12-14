@@ -1,6 +1,6 @@
 # 34 · Brief figé du juge de la stratégie
 
-Brief figé le 11/12/2026 (`29-goal-excellence-pages.md`, section 3 bis), versionné ici après la perte du dossier de travail éphémère qui le portait. Il ne change qu'avec une décision consignée en 29- (C3 et C8 alignés le 12/12/2026 sur 29- §13). Chaque passe le reçoit tel quel, avec un numéro de passe et une graine d'échantillonnage.
+Brief figé le 11/12/2026 (`29-goal-excellence-pages.md`, section 3 bis), versionné ici après la perte du dossier de travail éphémère qui le portait. Il ne change qu'avec une décision consignée en 29- (C3 et C8 alignés le 12/12/2026 sur 29- §13 ; C2 aligné le 14/12/2026 sur 29- §15). Chaque passe le reçoit tel quel, avec un numéro de passe et une graine d'échantillonnage.
 
 ---
 
@@ -19,7 +19,7 @@ Sources contre lesquelles le juger :
 
 Critères binaires (passe / échoue) :
 - C1. Chaque page a une place et une seule dans le funnel ; le CTA principal de chaque étape est cohérent avec l'étape et avec les décisions de conversion de Simon.
-- C2. Chaque requête de keywords.json a une page cible et une seule ; pas de cannibalisation non justifiée ; reciblages fondés sur les données (GSC, registre) ; pages protégées (top 10 GSC requête par requête) gardées ; la cible parle de la requête ou le lot qui l'écrira est nommé.
+- C2. Chaque requête de keywords.json a une page cible et une seule ; pas de cannibalisation non justifiée ; reciblages fondés sur les données (GSC, registre) ; pages du top 10 GSC : title, H1 ou requête changés seulement avec relevé GSC avant, relevé à J+28 et revert si une requête baisse (29- §15, décision de Simon du 14/12/2026) ; la cible parle de la requête ou le lot qui l'écrira est nommé.
 - C3. Chaque type de page a un ordre de sections justifié par le rôle de chaque section, avec, pour chaque section, un composant qui existe dans `src/sections/` ou une maquette en artefact validée et le lot qui la portera en code (29- §13).
 - C4. Chaque critère de la grille du goal (section 2 de 29-) a un instrument qui peut échouer, prouvé par une falsification jouée ou honnêtement déclarée non jouée avec le moyen de la jouer.
 - C5. Rien ne contredit une décision consignée de Simon (R1, 25-, 26-, sections 7 à 9 de 29-).

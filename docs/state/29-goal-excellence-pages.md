@@ -4,7 +4,7 @@ Demande de Simon du 11/12/2026 : améliorer chaque page et chaque modèle de pag
 
 Précision de Simon du 11/12/2026, pour chaque page et pour la stratégie : « itère jusqu'à ce que ça soit parfait ». Aucun plafond de passes : la boucle juge puis révision continue tant qu'un critère échoue et qu'une révision peut le faire passer.
 
-Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sauf les pages du top 10 GSC (réponse de Simon : « Oui, lève-la »).
+Statut : fixé le 11/12/2026. Règle des 3 semaines levée pour tout le goal, sauf les pages du top 10 GSC (réponse de Simon : « Oui, lève-la ») ; levée aussi pour ces pages le 14/12/2026 (§15).
 
 ## 1. Texte à fixer comme goal
 
@@ -79,7 +79,7 @@ Brief du juge figé le même jour (huit critères binaires, note = critères pas
 
 ## 5. Règles
 
-- Pages protégées : toute page classée dans le top 10 pour une requête suivie, d'après GSC (requête par requête, pas la position moyenne de la page) ou le relevé GEO (par exemple `/services/integration-claude`, 1re en organique sur P04 le 10/12, alors que sa position moyenne GSC sur 28 jours est 21,9). Title, H1 et requête y sont conservés sauf preuve ; mesure GSC avant et après.
+- Pages protégées : toute page classée dans le top 10 pour une requête suivie, d'après GSC (requête par requête, pas la position moyenne de la page) ou le relevé GEO (par exemple `/services/integration-claude`, 1re en organique sur P04 le 10/12, alors que sa position moyenne GSC sur 28 jours est 21,9). Depuis la décision du 14/12/2026 (§15), leur title, leur H1 et leur requête peuvent changer : relevé GSC requête par requête avant, relevé à J+28, retour arrière si une requête baisse.
 - Site monolingue français (`astro.config.mjs`, `locales: ['fr']`) : aucun critère hreflang ni page anglaise à juger ; les champs `_en` restent tenus à jour pour une ouverture future.
 - Illustrations : skill `waimia-illustration`, moteur B (SVG) uniquement, jamais l'API Images d'OpenAI.
 - Skills par axe : `marketing:seo-audit`, `optimiser-une-page-seo`, `design:design-critique`, `design:accessibility-review`, `frontend-design`, `design:ux-copy`, `marketing:brand-review`, `prouver-une-page`, `ecrire-un-brief`, `integrer-un-lot`.
@@ -101,7 +101,7 @@ Brief du juge figé le même jour (huit critères binaires, note = critères pas
 
 ## 7. Décision de Simon du 11/12/2026
 
-La règle des 3 semaines entre deux changements de title, H1 ou description est levée pour tout le goal, sauf pour les pages du top 10 GSC, qui gardent title, H1 et requête sauf preuve mesurée (« Oui, lève-la »).
+La règle des 3 semaines entre deux changements de title, H1 ou description est levée pour tout le goal (« Oui, lève-la »), y compris pour les pages du top 10 GSC depuis la décision du 14/12/2026 (§15) : relevé GSC avant, relevé à J+28, retour arrière si une requête baisse.
 
 ## 8. Décision de Simon du 11/12/2026 (soir)
 
@@ -143,11 +143,11 @@ Sur les pages protégées dont la requête principale manque au title ou au H1 :
 Conséquences :
 
 - **Pages protégées.** Un changement de title, de H1 ou de description est permis quand il est utile et sans risque. Sans risque veut dire trois choses :
-  - la formulation de chaque requête du top 10 GSC reste dans le title et le H1, on ajoute sans retirer ;
+  - la formulation de chaque requête du top 10 GSC reste dans le title et le H1, on ajoute sans retirer (condition levée le 14/12/2026, §15) ;
   - le changement passe par un lot nommé, avec mesure GSC requête par requête avant le changement ;
   - au relevé J+28, si une requête du top 10 recule de plus de 3 positions, on revient en arrière.
 
-  Dans tous les autres cas, la section 5 s'applique.
+  Cette section est remplacée par le §15 (14/12/2026) : plus de gel, la mesure seule demeure.
 - **Revues à la main.** « À la main » veut dire vérifié contre les sources par un agent (le juge, un relecteur ou un worker), pas par Simon. Aucune vérification n'est renvoyée à Simon, sauf une décision qui lui appartient (montant, accord client, fait que seul lui connaît).
 
 ## 11. Décision de Simon du 11/12/2026 (nuit) : la recette de chaque page
@@ -173,7 +173,7 @@ Chaque lot de page (P1 à P5) et chaque lot de refonte qui change la structure d
    - Les ancres sont variées : requête exacte, variante, longue traîne, marque. Jamais deux fois la même ancre vers une même cible depuis une même page.
    - Les pages de notoriété lient vers le pilier et les pages commerciales de leur silo, pour leur transmettre l'autorité.
    - Les pages commerciales lient vers les preuves (cas clients, études).
-7. **Mesure.** Relevé GSC et GEO avant le changement, puis à J+28 (section 8). Les pages protégées suivent la section 10.
+7. **Mesure.** Relevé GSC et GEO avant le changement, puis à J+28 (section 8). Les pages du top 10 suivent la même mesure (§15).
 
 
 ## 12. Demande de Simon du 12/12/2026 : chaque composant de la bibliothèque et le top 10 par requête
@@ -189,7 +189,7 @@ Même jour, Simon : « est ce que le plus simple s'est pas une nouvelle proposit
 
 Méthode retenue, en deux temps :
 
-1. **Exploration libre, en artefact.** Pour chaque modèle de page, une proposition faite avec le skill `frontend-design` dans un artefact de type Design, sans la contrainte du catalogue : sections triées, réordonnées, ajoutées ou supprimées, blocs de texte longs mis en forme pour donner envie de lire (étapes, chiffres mis en avant, comparatifs, onglets, citations extraites). La palette, les polices et le style d'illustration du site restent, pour que la proposition reste Waimia. Contenu réel de la page témoin seulement, aucun fait inventé ; le title et le H1 d'une page protégée ne bougent pas. Chaque proposition passe `design:design-critique` avant d'être montrée à Simon.
+1. **Exploration libre, en artefact.** Pour chaque modèle de page, une proposition faite avec le skill `frontend-design` dans un artefact de type Design, sans la contrainte du catalogue : sections triées, réordonnées, ajoutées ou supprimées, blocs de texte longs mis en forme pour donner envie de lire (étapes, chiffres mis en avant, comparatifs, onglets, citations extraites). La palette, les polices et le style d'illustration du site restent, pour que la proposition reste Waimia. Contenu réel de la page témoin seulement, aucun fait inventé ; le title et le H1 d'une page du top 10 peuvent changer depuis le 14/12/2026 (§15). Chaque proposition passe `design:design-critique` avant d'être montrée à Simon.
 2. **Mise en production par le catalogue.** Le site se rend depuis `src/sections/` : une proposition retenue devient des sections ou variantes nouvelles, ou améliorées, passées par le DS Studio, jamais du markup orphelin dans une page. La liberté vaut pour la conception, pas pour un raccourci dans le code.
 
 Les propositions ne changent aucun modèle livré : elles peuvent précéder le 10/10 de la stratégie (section 3 bis), qui reste requis avant la mise en production des modèles.
@@ -204,7 +204,7 @@ Ce que la décision change :
 - **Versions.** Une version publiée d'un modèle ne se remplace jamais : chaque nouvelle version est une nouvelle page du canevas (`<modèle>-v2`, `-v3`), les précédentes restent consultables pour comparer.
 - **Outillage retiré.** La surface d'outillage de design du site est supprimée : DS Studio, catalogue `/agence/design-system`, builder, atelier, routes de prévisualisation, serveur MCP du catalogue, et les scripts `gen:*` et `check:*` qui ne servent qu'à eux. Le périmètre exact est fixé par le graphe d'imports, pas par les noms de dossiers (carte dans le lot de suppression).
 - **Rendu conservé.** Les pages en ligne sont rendues par `src/sections/`, `SectionsRenderer` et le moteur de templates de `packages/ds-kernel` : ils restent tant qu'une page les utilise. Un modèle validé en artefact est porté en code comme composant de page de son type ; les sections qui ne servent plus à aucune page sont retirées au fil de ces portages. Les tokens de couleur et de typographie restent la source de l'identité Waimia.
-- **Garde-fous maintenus.** Contenu réel seulement, title et H1 des pages protégées inchangés, preuve sur le build de production servi, juge de style (section 9) sur chaque modèle porté.
+- **Garde-fous maintenus.** Contenu réel seulement, preuve sur le build de production servi, juge de style (section 9) sur chaque modèle porté.
 
 La règle « une section qui existe dans `src/sections/` ou une tâche DS nommée » (critère C3 du juge) et le passage par le DS Studio (critère C8) se lisent désormais : « un composant de page porté depuis une maquette validée, ou le lot qui le portera ».
 
@@ -218,16 +218,16 @@ Décision d'orchestration du 12/12, prise sous la délégation de Simon (« pour
 
 | Canevas | Lien | Maquettes validées |
 | --- | --- | --- |
-| Billet | https://claude.ai/artifact/FLCfAXSbafq3Sb6HJPzYsN | billet-v3 |
-| Guide | https://claude.ai/artifact/KMVSKFRYBwaRe76hHzR5Yq | guide-v3 |
-| Implantation | https://claude.ai/artifact/VXu1d3X4mz9NWzgjerqnPq | implantation-v4 |
-| Services | https://claude.ai/artifact/5NRjJ8P4K9EQ3s7VM8mwKT | services-v4, tarifs-v4 |
-| Conversion | https://claude.ai/artifact/SPENVUi2hP731vzUmRY3wR | accueil-v4, audit-v4, landing-v4, contact-v4, remerciement-v4 |
-| Preuves | https://claude.ai/artifact/4uTFBaZRJ6j6ibUpdjtzkT | secteur-v5, démonstration-v3, cas-usage-v3, cas-client-v3 |
-| Ressources | https://claude.ai/artifact/PYknVcVwfzCYL36f6W7KEm | outil-v4, diagnostic-v4, comparatif-v4, hub-v4, actualité-v3 |
-| Marque | https://claude.ai/artifact/WKva1oXw6T57RZRL19k4uq | agence-v3, auteur-v4, formation-v4 |
+| Billet | https://claude.ai/artifact/FLCfAXSbafq3Sb6HJPzYsN | billet-v11 |
+| Guide | https://claude.ai/artifact/KMVSKFRYBwaRe76hHzR5Yq | guide-v6 |
+| Implantation | https://claude.ai/artifact/VXu1d3X4mz9NWzgjerqnPq | implantation-v5 |
+| Services | https://claude.ai/artifact/5NRjJ8P4K9EQ3s7VM8mwKT | hub-services-v8, service-pilier-v10, sous-service-v6, service-autonome-v6, tarifs-v9 |
+| Conversion | https://claude.ai/artifact/SPENVUi2hP731vzUmRY3wR | accueil-v5, audit-v7, landing-v5, contact-v6, remerciement-v7 |
+| Preuves | https://claude.ai/artifact/4uTFBaZRJ6j6ibUpdjtzkT | secteur-v5, demonstration-v5, cas-usage-v5, cas-client-v4, index-cas-clients-v5, index-cas-usages-v4, index-implantations-v3, index-secteurs-v4 |
+| Ressources | https://claude.ai/artifact/PYknVcVwfzCYL36f6W7KEm | outil-v5, diagnostic-v7, comparatif-v6, hub-ressources-v6, actualite-v5, index-blog-v2, index-actualites-v2, index-guides-v2, index-comparatifs-v2, index-outils-v2, templates-n8n-v2, exemples-landing-pages-v2, modeles-ia-v3 |
+| Marque | https://claude.ai/artifact/WKva1oXw6T57RZRL19k4uq | agence-v4, auteur-v5, formation-v5, index-formations-v3, methode-v3, manifeste-v3, technologies-v3, sources-methodologie-v3, plan-du-site-v3, legal-v3, 404-v3, navigation-globale-v4 |
 
-tarifs-v4 est la page « Tarifs v4 (correctifs mobiles, CTA de la page) » du canevas Services, page témoin `/tarifs` ; `/tarifs/marketing-digital` n'a pas encore de maquette, et l'inventaire en cours (35-) dira s'il lui faut un modèle propre. Aucune maquette validée au 12/12 pour les types légale, utilitaire et autre (page bespoke), en cours dans la vague 2 (canevas Marque et Ressources) ; le fichier non routé n'en demande pas. Le lot V de ces types publie d'abord sa maquette sur un canevas (nouvelle page), puis la porte.
+Liste mise à jour le 14/12/2026 (même geste que la publication, comme le veut la règle ci-dessus) : chaque ligne donne la dernière version publiée de chaque modèle de l'index des prototypes ; une version est « VF » quand le juge de l'index l'a notée 10 sur cette version, « VF en cours » sinon (registre complet, notes et routes en `35-modeles-prototypes.md` §7). La page 404 (`404-v3`, VF en cours) n'est pas dans la liste : son identifiant commence par un chiffre, hors de la forme que lit le contrôle MQ de l'annexe B de `32-`. `tarifs-v9` est la page « Tarifs » du canevas Services, page témoin `/tarifs` ; `/tarifs/marketing-digital` n'a pas de maquette et l'inventaire (35-) dit s'il lui faut un modèle propre. Les types légale, utilitaire et autre (page bespoke), sans maquette au 12/12, ont maintenant chacun une page de canevas (`legal-v3`, `sources-methodologie-v3`, `plan-du-site-v3`, `templates-n8n-v2`), toutes VF en cours.
 
 ## 14. Décisions de Simon des 12 et 13/12/2026 : index des prototypes, barre de qualité, navigation
 
@@ -237,3 +237,14 @@ tarifs-v4 est la page « Tarifs v4 (correctifs mobiles, CTA de la page) » du ca
 - Navigation globale, tranchée par l'arbitrage SEO/GEO autorisé par Simon (« s'il juge qu'on devrait pas avoir de mega menu on en fait pas ») : méga-menu supprimé, menu simple de 8 liens (Agents IA, Automatisation, Claude, Sur mesure, Site internet, Formations, Ressources, Modèles IA) et bouton Audit, une seule liste pour ordinateur et téléphone, 45 liens de gabarit par page contre 249. Prototype : canevas Marque, `navigation-globale-v4`.
 - « je veux garder modèle IA » puis « il peut y avoir une page dédié oui » : le refus du hub du 10/12 (26- « Menu, modèles et visibilité ») est levé. Page `/modeles-ia` (Article, texte suivi, une section par modalité), prototype `modeles-ia-v2` du canevas Ressources ; volumes de « modèles ia » à relever dans Semrush avant rédaction.
 - Prérequis avant la mise en ligne du menu : bande des secteurs dans le corps de `/ressources`, 3 liens contextuels vers `standardiser-processus`, 7 liens contextuels vers les pages en position 8 à 20 qui perdent leur lien de menu (`claude-vs-chatgpt-pme`, `mvp-saas`, `integration-openclaw`, `calculateur-roi-ia`) ; contrôle GSC 28 jours après la bascule, repli : méga-menu allégé (105 liens).
+
+## 15. Demande de Simon du 14/12/2026 : refonte complète, versions finales, contenu et tunnels
+
+- Demande de Simon, reportée telle quelle : « met en place toute les corrections prépare les VF dis moi quand la travail est finis/complet refonte complète et amélioration SEO/GEO avec le drive est entièrement fait et la strat a jour sans le gel avec tous le contenu qui doit être publié puis préparer les skills ensuite pour livrer un article dans chaque sillo/cluster qui propose le bon lead magnet et créer les meilleurs tunnel de prêt pour que le contenu soit ensuite en automatique et que le travail soit bouclé sans amélioration possible ».
+- Gel levé (14/12, décision de Simon relayée par l'orchestrateur) : les pages du top 10 GSC, dites « protégées », ne sont plus gelées. Leur title, leur H1 et leur requête peuvent changer, par le lot nommé qui écrit la page, avec un relevé GSC requête par requête avant le changement, un relevé à J+28 et un retour arrière si une requête baisse. La règle des 3 semaines est levée pour elles aussi (ligne de statut, §7, §10) ; la condition « la formulation de chaque requête du top 10 GSC reste dans le title et le H1, on ajoute sans retirer » du §10 est levée ; la fenêtre de 56 jours de l'essai D28 (`R1-decisions.md:38`) et l'attente des autres lots avant cet essai sont levées : l'essai se pose sur la page d'essai dès que son lot est fusionné, avec la même mesure avant et à J+28. Ce qui demeure : le relevé avant, le relevé à J+28, le retour arrière, la preuve sur le build servi.
+- Pull requests (14/12) : #330 (relance J+3), #339 (billets et comparatifs) et #344 (agrégats de sections) sont fusionnées par l'orchestrateur après preuve ; Simon les relit ensuite. Aucun lot n'attend plus une relecture de Simon avant de commencer ; un lot attend la fusion de la PR qu'il cite.
+- Versions finales (14/12) : chaque modèle de l'index des prototypes a une VF, la dernière version notée 10 par le juge de l'index ; sans note de 10 elle est « VF en cours ». Registre : 46 modèles, 30 VF, 16 VF en cours (`35-modeles-prototypes.md` §7). Le plan de refonte visuelle (`33-refonte-visuelle.md`, lots V0 à V12) et les lots L9a à L9g de `32-strategie.md` deviennent des lots de portage : une VF par lot ou par famille de modèles, une PR par lot, la VF pour spécification, une page témoin, `gen:section-aggregate` et `check:section-modules` (`package.json:27`, `package.json:47`) comme gardes. Une VF en cours se porte quand le juge la note 10 ; le lot ne la porte pas avant.
+- Contenu et tunnels (14/12) : un article par silo et par cluster, avec le bon lead magnet et le tunnel de capture, de livraison et de relance, est écrit en `32-strategie.md` §8 (22 articles, lead magnets, écarts). Les skills qui livrent ces articles sont appelés par la routine SEO existante (`docs/seo/ROUTINE.md`) : aucune seconde tâche planifiée, décision de Simon du 14/12 relayée par l'orchestrateur.
+- Ce que cette décision remplace (14/12) : le §10 (gel des pages protégées, condition de présence du top 10 dans le title et le H1), la règle de `32-strategie.md` section 0 sur les pages protégées, la fenêtre de 56 jours de D28 et l'attente de V3 dans `33-refonte-visuelle.md`, la clause « fusion ou rebase avant de commencer » des lots qui dépendaient de #330, #339 et #344, et la critique C2 du brief du juge (`34-brief-juge.md:22`, « pages protégées (top 10 GSC requête par requête) gardées »), à réécrire en « pages du top 10 mesurées avant et à J+28, retour arrière si une requête baisse » : ce fichier est hors du périmètre de cette passe et reste à amender par l'orchestrateur.
+- Non tranché par Simon, lu par l'orchestration (14/12) : le seuil d'une baisse. Lecture retenue : plus de 3 positions de moins sur 28 jours à J+28 que sur le relevé avant, seuil que le §10 avait posé le 11/12 ; en deçà, le lot rediagnostique sans revert automatique. Simon peut le changer sans toucher au reste.
+- Lu, non promis (14/12) : « sans amélioration possible » se lit comme condition de sortie, la note 10 du juge sur chaque critère et chaque modèle, pas comme garantie d'un classement.
