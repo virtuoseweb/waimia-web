@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un très grand nuage flotte au-dessus d'une plaine ; sous lui pendent,
+       au bout de longs fils, des clés d'hôtel ; au sol, un petit employé tend une longue perche
+       pour décrocher l'une d'elles, un second s'éloigne sans se retourner ».
+       Les sessions du navigateur cloud restent accrochées tant que quelqu'un ne les décroche pas.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <g id="key">
+      <circle cx="0" cy="0" r="13" fill="{{light}}"/>
+      <circle cx="0" cy="0" r="5" fill="{{deep}}"/>
+      <rect x="-3.5" y="11" width="7" height="44" fill="{{light}}"/>
+      <rect x="3" y="38" width="11" height="6" fill="{{light}}"/>
+      <rect x="3" y="48" width="8" height="6" fill="{{light}}"/>
+      <rect x="-12" y="58" width="24" height="16" rx="3" fill="{{detail}}"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <!-- Sol -->
+  <rect y="508" width="1456" height="116" fill="{{ground}}"/>
+  <rect y="508" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="566" width="1456" height="58" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- Le très grand nuage : la grande forme -->
+  <g fill="{{shape}}">
+    <ellipse cx="740" cy="170" rx="330" ry="78"/>
+    <circle cx="560" cy="130" r="92"/>
+    <circle cx="700" cy="92" r="112"/>
+    <circle cx="860" cy="112" r="96"/>
+    <circle cx="975" cy="150" r="70"/>
+    <rect x="430" y="170" width="620" height="70" rx="35"/>
+  </g>
+  <rect x="440" y="236" width="600" height="8" fill="{{deep}}" opacity="0.25"/>
+
+  <!-- Les fils et les clés accrochées sous le nuage -->
+  <g stroke="{{deep}}" stroke-width="3">
+    <line x1="520" y1="240" x2="520" y2="270"/>
+    <line x1="590" y1="240" x2="590" y2="300"/>
+    <line x1="660" y1="240" x2="660" y2="282"/>
+    <line x1="730" y1="240" x2="730" y2="318"/>
+    <line x1="800" y1="240" x2="800" y2="276"/>
+    <line x1="870" y1="240" x2="870" y2="296"/>
+    <line x1="940" y1="240" x2="940" y2="266"/>
+  </g>
+  <use href="#key" transform="translate(520 283)"/>
+  <use href="#key" transform="translate(590 313)"/>
+  <use href="#key" transform="translate(660 295)"/>
+  <use href="#key" transform="translate(730 331)"/>
+  <use href="#key" transform="translate(800 289)"/>
+  <use href="#key" transform="translate(870 309)"/>
+  <use href="#key" transform="translate(940 279)"/>
+
+  <!-- Le petit employé qui tend une longue perche vers une clé -->
+  <use href="#man" transform="translate(470 508) scale(1.6)"/>
+  <path d="M484 386 L508 352" stroke="{{subject}}" stroke-width="8" stroke-linecap="round"/>
+  <line x1="500" y1="366" x2="716" y2="402" stroke="{{subject}}" stroke-width="6" stroke-linecap="round"/>
+  <path d="M716 402 L730 392 L728 410 Z" fill="{{subject}}"/>
+
+  <!-- Le second employé qui s'éloigne -->
+  <use href="#man" transform="translate(1210 508) scale(1.05)"/>
+  <rect x="1222" y="458" width="20" height="14" fill="{{subject}}"/>
+</svg>

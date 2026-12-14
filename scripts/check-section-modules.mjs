@@ -6,11 +6,12 @@
  * `src/sections/<type>/` (un dossier par type). Ce gate vérifie que CHAQUE module
  * découvert respecte le contrat de forme attendu par scripts/gen-section-aggregate.mjs :
  *
- *   1. Les 5 fichiers requis existent :
- *        schema.ts · demo.ts · meta.ts · Component.astro · index.ts
- *   2. Le `index.ts` ré-expose un `export default` qui référence AU MOINS les 4 clés
- *      de facette : schema, demo, meta, Component (forme constatée sur les 3 pilotes :
- *        export default { id, schema, demo, meta, Component }).
+ *   1. Les 3 fichiers requis existent :
+ *        Component.astro · index.ts (côté app) · schema.ts (côté @waimia/ds-kernel)
+ *   2. Le `index.ts` ré-expose un `export default` qui référence AU MOINS les clés
+ *      schema et Component (forme : export default { id, schema, Component }).
+ *   3. Aucun `demo.ts` ni `meta.ts` : démos et métadonnées de catalogue ont été retirées
+ *      le 12/12/2026 (décision de Simon : le design se fait en artefact).
  *
  * `_shared` (feuilles pures partagées : base.ts / subschemas.ts / types.ts) est EXCLU :
  * ce n'est pas un module de section. (Liste alignée sur gen-section-aggregate.mjs.)
@@ -36,22 +37,24 @@ import { fileURLToPath } from 'node:url';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const MODULES_DIR = join(ROOT, 'src/sections');
 // #40 T3 etape 2 : le schema.ts co-localise a ete deplace dans le package @waimia/ds-kernel
-// (packages/ds-kernel/src/sections/<id>/schema.ts). Il reste REQUIS, mais cote kernel ; les 4
-// autres facettes (demo/meta/Component/index) restent cote app dans src/sections/<id>/.
+// (packages/ds-kernel/src/sections/<id>/schema.ts). Il reste REQUIS, mais cote kernel ;
+// Component.astro et index.ts restent cote app dans src/sections/<id>/.
 const KERNEL_MODULES_DIR = join(ROOT, 'packages/ds-kernel/src/sections');
 
 // Dossiers ignorés : feuilles partagées, pas des modules de section.
 // (Même liste que IGNORED_DIRS dans gen-section-aggregate.mjs.)
 const IGNORED_DIRS = new Set(['_shared']);
 
-// Les 4 fichiers requis cote APP par module (schema.ts est verifie cote kernel, cf ci-dessus).
-const REQUIRED_FILES = ['demo.ts', 'meta.ts', 'Component.astro', 'index.ts'];
-// Le 5e fichier requis, cote kernel.
+// Les fichiers requis cote APP par module (schema.ts est verifie cote kernel, cf ci-dessus).
+const REQUIRED_FILES = ['Component.astro', 'index.ts'];
+// Fichiers retirés : leur retour signale une réintroduction de l'outillage de catalogue.
+const FORBIDDEN_FILES = ['demo.ts', 'meta.ts'];
+// Le 3e fichier requis, cote kernel.
 const KERNEL_REQUIRED_FILE = 'schema.ts';
 
 // Les clés de facette que le default export du module doit référencer (au minimum).
 // `id` et un éventuel `consumers` sont tolérés mais non exigés.
-const REQUIRED_INDEX_KEYS = ['schema', 'demo', 'meta', 'Component'];
+const REQUIRED_INDEX_KEYS = ['schema', 'Component'];
 
 // ── Découverte des modules ────────────────────────────────────────────────────
 // Un module = un sous-dossier de src/sections/ (hors _shared).
@@ -69,7 +72,7 @@ function discoverModules() {
 // ── Analyse du default export de index.ts (regex tolérante) ───────────────────
 // On isole le bloc `export default { ... }` par scan d'accolades équilibré, puis on
 // vérifie la présence de chaque clé requise. On accepte `key,` (shorthand) comme
-// `key: value` (idiome des 3 pilotes : { id, schema, demo, meta, Component }).
+// `key: value` (idiome : { id, schema, Component }).
 function matchBrace(src, openIdx) {
   let depth = 0;
   for (let i = openIdx; i < src.length; i++) {
@@ -125,6 +128,7 @@ function checkModule(mod) {
   }
 
   for (const f of missingFiles) issues.push(`fichier requis manquant : ${f}`);
+  for (const f of FORBIDDEN_FILES) if (present.has(f)) issues.push(`fichier retiré présent : ${f}`);
   if (!kernelSchemaPresent)
     issues.push(`fichier requis manquant : ${KERNEL_REQUIRED_FILE} (cote @waimia/ds-kernel)`);
 
@@ -152,7 +156,7 @@ function main() {
 
   console.log('━━━ check-section-modules : gate de complétude des modules co-localisés (Wave #38) ━━━');
   console.log(`Modules scannés (hors _shared) : ${modules.length}`);
-  console.log(`Contrat : 5 fichiers requis + default export { ${REQUIRED_INDEX_KEYS.join(', ')} }\n`);
+  console.log(`Contrat : 3 fichiers requis + default export { ${REQUIRED_INDEX_KEYS.join(', ')} }\n`);
 
   if (modules.length === 0) {
     // État T1 (aucun module encore migré) : pas un échec, juste un no-op informatif.

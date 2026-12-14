@@ -20,8 +20,8 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 - Tokens DS figés, catalogue actif : valeurs/calculs/transparences sur les variables
   existantes permis. Nouveau type ou variante : tâche dédiée, DS Studio, propagation
   au catalogue ; aucun changement de page/template live hors tâche dédiée.
-- Source catalogue : `src/sections/<type>/` (`schema.ts`, `demo.ts`, `meta.ts`,
-  `Component.astro`, `index.ts`). Régénérer via `gen:section-aggregate` (REPLACE),
+- Source d'une section : `src/sections/<type>/` (`Component.astro`, `index.ts`), schéma dans
+  `packages/ds-kernel/src/sections/<type>/schema.ts`. Régénérer via `gen:section-aggregate` (REPLACE),
   vérifier `check:section-modules`. Ne pas éditer les agrégats/god-files générés ni
   prendre les composants legacy pour la source. Détail : `docs/audits/02-section-colocation-38.md`.
 - Apparence : éditer le composant source (section, organism, header/footer), jamais

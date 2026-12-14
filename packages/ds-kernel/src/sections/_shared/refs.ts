@@ -32,8 +32,7 @@ export type RefSource = (typeof REF_SOURCES)[number];
 
 /**
  * Forme du pointeur de référence : objet STRICT à clé unique `ref` = `'<source>/<id>'`.
- * C'est exactement cette forme que la détection runtime (`isRef`) et la dérivation de
- * slots (`derive-section-slots.mjs`) shape-matchent.
+ * C'est exactement cette forme que la détection runtime (`isRef`) shape-matche.
  */
 export const refSchema = z
   .object({ ref: z.string().regex(/^[a-z-]+\/[a-z0-9-]+$/) })
@@ -75,8 +74,7 @@ export function parseRef(value: { ref: string }): { source: string; id: string }
 /**
  * SOURCE DE VÉRITÉ UNIQUE des champs référençables.
  * Format d'une entrée : `'<sectionType>.<field>': '<source>'` (ex. `'logo-marquee.logos': 'logos'`).
- * Lue à la fois par le résolveur app (`src/lib/resolve-section-refs.ts`) et par
- * `derive-section-slots.mjs` (stampe `slot.refSource`) → aucune table dupliquée côté builder.
+ * Lue par le résolveur app (`src/lib/resolve-section-refs.ts`).
  * À PEUPLER par les phases suivantes (migration de sections) — VIDE en Phase 0 (fondation inerte).
  */
 export const REF_TARGETS: Record<string, RefSource> = {

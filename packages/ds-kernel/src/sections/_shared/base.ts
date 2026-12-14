@@ -171,8 +171,8 @@ export const sectionBaseSchema = z.object({
 
   /* ─── Mixin de variation unique — les 6 couches (Pilier 2, système de production) ───
    * TOUS optionnels → 0 régression : sans valeur, le composant rend exactement comme
-   * aujourd'hui. La LISTE des valeurs réellement supportées par un type vit dans
-   * `capabilities` (section-archetypes.ts / registry), pas dans des enums divergents.
+   * aujourd'hui. La LISTE des valeurs réellement supportées par un type se lit dans son
+   * composant de rendu, pas dans des enums divergents.
    * Le moteur CSS (section-layouts.css) lit les data-attrs correspondants. */
 
   // Couches 1-3 : layout + axes de grille / split.
@@ -202,7 +202,7 @@ export const sectionBaseSchema = z.object({
    * Tous `.optional()`, défaut = rendu actuel. Le moteur lit le data-attr correspondant
    * (mapping : nom de prop → data-attr kebab-case, ex. justifyContent→data-justify-content,
    * cellBg→data-cell-bg, hover→data-hover, textFlow→data-text-flow). La LISTE des valeurs
-   * réellement câblées par un type vit dans `capabilities` (section-archetypes.ts), pas ici.
+   * réellement câblées par un type se lit dans son composant de rendu, pas ici.
    * NOTE — overrides PAR ITEM (justifySelf/alignSelf/order/colSpan/rowSpan + items[].bg/tone)
    * = ajoutés dans CHAQUE schéma de type lors de la MIGRATION, pas dans ce mixin de base.
    * Le moteur CSS les supporte déjà. */
