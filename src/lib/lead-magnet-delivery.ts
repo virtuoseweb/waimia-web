@@ -297,7 +297,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
       });
       if (!planned.skipped && planned.id) {
         relanceId = planned.id;
-        refus = refusUrl(planned.id);
+        refus = refusUrl(planned.id, lang);
       }
     } catch (err) {
       console.error("[lead-magnet] relance J+3 non planifiée", err);

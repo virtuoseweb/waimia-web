@@ -493,10 +493,11 @@ test('alerte [Suspect] : champs échappés, objet sans caractère de contrôle, 
 const SECRET = 'secret-de-test-relance-0123456789';
 const { verifyRelanceSignature, signRelanceId } = await import(srcUrl('lib/relance.ts'));
 const refusRoute = await import(srcUrl('pages/api/relance/refus.ts'));
-const refusGet = (qs) => refusRoute.GET({ url: new URL(`https://waimia.com/api/relance/refus?${qs}`) });
+// La route est servie par `ALL` (bogue @astrojs/vercel@10) : tout passe par l'aiguillage sur la méthode.
+const refusGet = (qs) => refusRoute.ALL({ request: new Request(`https://waimia.com/api/relance/refus?${qs}`), url: new URL(`https://waimia.com/api/relance/refus?${qs}`) });
 const refusReq = (qs) => {
   const body = new URLSearchParams(qs);
-  return refusRoute.POST({ request: new Request('https://waimia.com/api/relance/refus', { method: 'POST', body, headers: { 'content-type': 'application/x-www-form-urlencoded' } }) });
+  return refusRoute.ALL({ request: new Request('https://waimia.com/api/relance/refus', { method: 'POST', body, headers: { 'content-type': 'application/x-www-form-urlencoded' } }) });
 };
 const planned = () => received.filter((x) => x.url === '/emails' && x.body.scheduled_at);
 
@@ -589,4 +590,66 @@ test('endpoint de refus : signature fausse ou absente refusée sans appel Resend
 
   delete process.env.RELANCE_SECRET;
   assert.equal((await refusReq(`id=fake-id&sig=${'a'.repeat(64)}`)).status, 400, 'sans secret : tout est refusé');
+});
+
+test('route de refus : seule `ALL` est exportée, GET et POST servis, OPTIONS 204, autre méthode 405 avec Allow', async () => {
+  assert.equal(typeof refusRoute.ALL, 'function');
+  assert.equal(refusRoute.GET, undefined, 'GET nommé exclu du bundle Vercel');
+  assert.equal(refusRoute.POST, undefined, 'POST nommé exclu du bundle Vercel');
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  const q = `id=fake-id&sig=${signRelanceId('fake-id')}`;
+  assert.equal((await refusGet(q)).status, 200, 'GET servi');
+  assert.equal((await refusReq(q)).status, 200, 'POST servi');
+  const call = (method) => refusRoute.ALL({ request: new Request('https://waimia.com/api/relance/refus?' + q, { method }), url: new URL('https://waimia.com/api/relance/refus?' + q) });
+  const opt = await call('OPTIONS');
+  assert.equal(opt.status, 204);
+  for (const m of ['PUT', 'DELETE', 'PATCH']) {
+    const r = await call(m);
+    assert.equal(r.status, 405, m);
+    assert.equal(r.headers.get('allow'), 'GET, POST, OPTIONS');
+  }
+  delete process.env.RELANCE_SECRET;
+});
+
+test('page de refus : « Rien d’autre » retiré, lettre mensuelle indépendante, version EN selon lang', async () => {
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  const sig = signRelanceId('fake-id');
+  const fr = await (await refusReq(`id=fake-id&sig=${sig}`)).text();
+  assert.ok(!fr.includes('Rien d'), 'plus de « Rien d’autre ne vous sera envoyé »');
+  assert.ok(fr.includes('La lettre mensuelle, si vous l&#39;avez demandée') || fr.includes("La lettre mensuelle, si vous l'avez demandée, reste indépendante."));
+  const en = await refusReq(`id=fake-id&sig=${sig}&lang=en`);
+  const enHtml = await en.text();
+  assert.match(enHtml, /<html lang="en">/);
+  assert.match(enHtml, /monthly newsletter, if you asked for it, is independent/);
+  const enGet = await (await refusGet(`id=fake-id&sig=${sig}&lang=en`)).text();
+  assert.match(enGet, /name="lang" value="en"/, 'la langue survit au bouton de confirmation');
+  // Le lien de refus porte lang=en seulement pour une demande en anglais.
+  reset();
+  process.env.RELANCE_SECRET = SECRET;
+  await processLeadMagnet({ ...good, lang: 'en' }, deps);
+  const del = received.find((x) => x.body.to?.[0] === 'visiteur@example.com' && !x.body.scheduled_at);
+  assert.match(del.body.html, /sig=[0-9a-f]{64}(&amp;|&)lang=en/);
+  delete process.env.RELANCE_SECRET;
+});
+
+test('page de ressource : la promesse de relance J+3 n’est affichée que si la relance est active (même fonction que l’envoi)', async () => {
+  const { afterSubmitLead, relanceEnabled } = await import(srcUrl('lib/relance.ts'));
+  process.env.RELANCE_SECRET = SECRET;
+  assert.equal(relanceEnabled(), true);
+  for (const lang of ['fr', 'en']) {
+    assert.match(afterSubmitLead(lang), lang === 'fr' ? /trois jours plus tard/ : /three days later/, `actif ${lang} : promesse présente`);
+  }
+  delete process.env.RELANCE_SECRET;
+  assert.equal(relanceEnabled(), false);
+  for (const lang of ['fr', 'en']) {
+    const t = afterSubmitLead(lang);
+    assert.doesNotMatch(t, /trois jours|three days|refuser cet e-mail|decline that email/, `inactif ${lang} : aucune promesse`);
+    assert.match(t, lang === 'fr' ? /lettre mensuelle/ : /monthly newsletter/, 'la mention de la lettre reste');
+  }
+  // Câblage : le gabarit n'a plus de texte de relance en dur et passe par la fonction.
+  const tpl = readFileSync(join(ROOT, 'src/components/templates/LeadMagnetLanding.astro'), 'utf8');
+  assert.ok(!/trois jours plus tard|three days later/.test(tpl), 'plus de promesse en dur dans le gabarit');
+  assert.ok(tpl.includes("afterSubmitLead('fr')") && tpl.includes("afterSubmitLead('en')"));
 });

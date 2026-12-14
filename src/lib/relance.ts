@@ -29,9 +29,33 @@ export function verifyRelanceSignature(id: string, sig: string): boolean {
   return timingSafeEqual(Buffer.from(expected), Buffer.from(sig));
 }
 
-/** Lien de refus signé, ou null si le secret manque. */
-export function refusUrl(id: string): string | null {
+/**
+ * Lien de refus signé, ou null si le secret manque. La langue (affichage seul, hors signature)
+ * n'est portée que pour l'anglais ; le français reste le défaut.
+ */
+export function refusUrl(id: string, lang: "fr" | "en" = "fr"): string | null {
   const sig = signRelanceId(id);
   if (!sig) return null;
-  return `${SITE.url}/api/relance/refus?id=${encodeURIComponent(id)}&sig=${sig}`;
+  return `${SITE.url}/api/relance/refus?id=${encodeURIComponent(id)}&sig=${sig}${lang === "en" ? "&lang=en" : ""}`;
+}
+
+/**
+ * Début du paragraphe « Ce qui se passe après l'envoi » des pages de ressource. La phrase sur la
+ * relance J+3 n'y figure que si la relance est réellement active (même source que l'envoi :
+ * `relanceEnabled()`, donc le secret lu au build comme à l'exécution). Sinon, aucune promesse.
+ */
+export function afterSubmitLead(lang: "fr" | "en" = "fr"): string {
+  const on = relanceEnabled();
+  if (lang === "en") {
+    return (
+      (on
+        ? "Simon writes to you once, three days later, with a single question: the link to decline that email in one click is in the delivery message. Nothing else follows unless you tick the monthly newsletter box"
+        : "No other email follows unless you tick the monthly newsletter box") + " (one send a month, unsubscribe in one click)."
+    );
+  }
+  return (
+    (on
+      ? "Simon vous écrit une seule fois, trois jours plus tard, avec une question : le lien pour refuser cet e-mail en un clic figure dans le message de livraison. Rien d'autre ne suit, sauf si vous cochez la case de la lettre mensuelle"
+      : "Aucun autre e-mail ne suit, sauf si vous cochez la case de la lettre mensuelle") + " (un envoi par mois, désinscription en un clic)."
+  );
 }
