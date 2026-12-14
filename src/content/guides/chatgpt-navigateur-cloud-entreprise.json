@@ -1,0 +1,642 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Navigateur cloud de ChatGPT en entreprise : réglages, sessions, ce qu'il garde",
+  "title_en": "ChatGPT cloud browser for business: settings, sessions, what it keeps",
+  "seoTitle_fr": "Navigateur cloud ChatGPT : réglages et sessions en équipe",
+  "seoTitle_en": "ChatGPT cloud browser: settings and sessions for teams",
+  "description_fr": "Navigateur cloud de ChatGPT Work : ce qu'il peut faire selon l'offre, les réglages d'administration, les sessions qui restent ouvertes et comment les fermer.",
+  "description_en": "ChatGPT Work cloud browser: what it can do by plan, admin settings, sessions that stay signed in and how to close them.",
+  "slug": "chatgpt-navigateur-cloud-entreprise",
+  "publishedAt": "2026-12-14",
+  "updatedAt": "2026-12-14",
+  "category": "agents",
+  "tags": [
+    "chatgpt",
+    "chatgpt-work",
+    "navigateur",
+    "agents",
+    "securite",
+    "autorisations",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "OpenAI, centre d'aide, « Utiliser le navigateur cloud dans ChatGPT » (disponibilité, connexion sécurisée, autorisations de sites, confirmations, cookies et sessions), lu le 14 décembre 2026",
+      "url": "https://help.openai.com/fr-fr/articles/20001280-using-cloud-browser-in-chatgpt",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Using cloud browser in ChatGPT » (version anglaise : connexion avec 1Password, prise de contrôle, sites qui bloquent), lu le 14 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « Présentation de ChatGPT Work » (navigateur cloud, connexion impossible sur Enterprise et Edu, activation par l'administrateur, captures et relecture de session), lu le 14 décembre 2026",
+      "url": "https://learn.chatgpt.com/fr-FR/docs/enterprise/chatgpt-work-overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « ChatGPT Work cloud security » (chemin du réglage Use a browser, gestionnaire de mots de passe, tableau de conservation des données), lu le 14 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « ChatGPT Work admin FAQ » (SCIM et groupes absents de ChatGPT Business, rôles, journaux de conformité), lu le 14 décembre 2026",
+      "url": "https://learn.chatgpt.com/docs/enterprise/work-admin-faq",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Managing dots in ChatGPT workspaces » (réglages Cloud browser use, Cloud network access, Cloud computer use, Use password manager), lu le 14 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, ChatGPT Learn, « Navigateur » (navigateur intégré de l'application de bureau, extension de navigateur, autorisations de l'agent), lu le 14 décembre 2026",
+      "url": "https://learn.chatgpt.com/fr-FR/docs/browser",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « Gérer l'utilisation du navigateur et de l'ordinateur dans votre espace de travail Enterprise » (règles par site du navigateur intégré et de l'extension Chrome), lu le 14 décembre 2026",
+      "url": "https://help.openai.com/fr-fr/articles/20001510-manage-browser-and-computer-use-in-your-enterprise-workspace",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Qu'est-ce que le navigateur cloud de ChatGPT ?",
+      "a": "Le navigateur cloud de ChatGPT est un navigateur qu'OpenAI fait tourner sur un ordinateur distinct, dans son propre cloud, pour les tâches de ChatGPT Work. Il lit des pages, clique, remplit des formulaires et continue après la fermeture de votre ordinateur. Il ne reprend ni vos onglets, ni vos mots de passe enregistrés, ni vos sessions locales."
+    },
+    {
+      "q": "Le navigateur cloud de ChatGPT est-il disponible sur ChatGPT Business ?",
+      "a": "Oui : OpenAI le réserve aux offres payantes, hors Free et Go, dans les régions prises en charge, avec un déploiement progressif. La connexion à un compte sur un site n'est documentée que pour Plus et Pro ; elle est exclue sur Enterprise et Edu, et les pages d'OpenAI ne tranchent pas pour Business. Testez-la dans votre espace avant d'écrire une règle."
+    },
+    {
+      "q": "ChatGPT voit-il mes mots de passe quand le navigateur cloud se connecte à un site ?",
+      "a": "Non, selon OpenAI : les identifiants saisis dans le formulaire de connexion sécurisé partent directement au navigateur distant, le modèle ne les voit pas et ChatGPT ne les conserve pas. En revanche, la session ouverte reste active pour les tâches suivantes jusqu'à son expiration. C'est cette session qu'il faut encadrer."
+    },
+    {
+      "q": "Comment déconnecter le navigateur cloud d'un site ?",
+      "a": "Dans ChatGPT, ouvrez Paramètres, puis Navigateur cloud, puis Données de navigation, et effacez les cookies d'un site ou de tous les sites. Effacer les données d'un site vous déconnecte de ce site ; la tâche suivante demandera une nouvelle connexion. Supprimer une conversation ne suffit pas : ce sont deux opérations distinctes."
+    },
+    {
+      "q": "Un administrateur peut-il couper le navigateur cloud pour toute l'entreprise ?",
+      "a": "Sur un espace Business ou Enterprise, oui : le réglage Use a browser (ou Cloud browser use selon la page d'OpenAI) se trouve dans la console d'administration, sous les capacités des ordinateurs cloud. Il vaut aussi pour les dots et les automatisations d'équipe. Il ne s'applique pas aux comptes Plus ou Pro personnels de vos salariés."
+    },
+    {
+      "q": "Le navigateur cloud est-il le même que le navigateur de l'application de bureau ChatGPT ?",
+      "a": "Non. Le navigateur intégré de l'application de bureau tourne sur votre ordinateur, avec son propre profil ; l'extension pilote un onglet de votre Chrome ou Edge ; le navigateur cloud tourne chez OpenAI. Les règles de sites du navigateur de bureau ne deviennent pas des restrictions du navigateur cloud, selon OpenAI."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What is the ChatGPT cloud browser?",
+      "a": "The ChatGPT cloud browser is a browser that OpenAI runs on a separate computer in its own cloud for ChatGPT Work tasks. It reads pages, clicks, fills in forms and keeps going after you close your computer. It does not reuse your tabs, saved passwords or local sessions."
+    },
+    {
+      "q": "Is the ChatGPT cloud browser available on ChatGPT Business?",
+      "a": "Yes: OpenAI offers it on paid plans, excluding Free and Go, in supported regions, with a gradual rollout. Signing in to a website is only documented for Plus and Pro; it is excluded on Enterprise and Edu, and OpenAI's pages do not settle it for Business. Test it in your workspace before writing a rule."
+    },
+    {
+      "q": "Does ChatGPT see my passwords when the cloud browser signs in?",
+      "a": "No, according to OpenAI: credentials typed into the secure sign-in form go straight to the remote browser, the model does not see them and ChatGPT does not store them. The signed-in session, however, stays active for later tasks until it expires. That session is what you need to govern."
+    },
+    {
+      "q": "How do you sign the cloud browser out of a website?",
+      "a": "In ChatGPT, open Settings, then Cloud browser, then Browser data, and clear cookies for one site or all sites. Clearing a site's data signs you out of it; the next task will ask you to sign in again. Deleting a conversation is not enough: they are separate operations."
+    },
+    {
+      "q": "Can an administrator switch the cloud browser off for the whole company?",
+      "a": "On a Business or Enterprise workspace, yes: the Use a browser setting (Cloud browser use on some OpenAI pages) sits in the admin console, under cloud computer capabilities. It also governs dots and team automations. It does not reach your employees' personal Plus or Pro accounts."
+    },
+    {
+      "q": "Is the cloud browser the same as the ChatGPT desktop app browser?",
+      "a": "No. The desktop app's built-in browser runs on your computer with its own profile; the extension drives a tab in your Chrome or Edge; the cloud browser runs at OpenAI. Desktop browser site rules do not become cloud browser restrictions, according to OpenAI."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Guide",
+      "kicker_en": "§ Guide",
+      "h1_fr": "Navigateur <i class=\"acc\">cloud</i> de ChatGPT en entreprise : réglages, sessions, ce qu'il garde",
+      "h1_en": "ChatGPT <i class=\"acc\">cloud</i> browser for business: settings, sessions, what it keeps",
+      "lede_fr": "Le navigateur cloud de ChatGPT Work navigue et remplit des formulaires depuis un ordinateur d'OpenAI. Il ne voit pas vos mots de passe, mais il garde les sessions ouvertes d'une tâche à l'autre. Voici les réglages à faire, offre par offre, et le test à mener sur Business.",
+      "lede_en": "The ChatGPT Work cloud browser browses and fills in forms from an OpenAI computer. It does not see your passwords, but it keeps signed-in sessions from one task to the next. What to set, plan by plan, before opening it to the team.",
+      "badges": [
+        {
+          "label_fr": "Business : test de connexion en 5 étapes",
+          "label_en": "Business: 5-step sign-in test"
+        },
+        {
+          "label_fr": "Business, Enterprise, Plus et Pro",
+          "label_en": "Business, Enterprise, Plus and Pro"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir ChatGPT Business et ses réglages",
+        "label_en": "See ChatGPT Business and its settings",
+        "href": "/ressources/guides/chatgpt-business",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/chatgpt-navigateur-nuage-paper.webp",
+        "alt_fr": "Sous un grand nuage bleu pendent des clés ; un petit employé en décroche une avec une longue perche",
+        "alt_en": "Keys hang below a large blue cloud; a small clerk unhooks one with a long pole",
+        "side": "right"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "14 décembre 2026",
+      "updatedDate": "14 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Comment encadrer le navigateur cloud de ChatGPT dans une équipe ?",
+      "question_en": "How do you govern the ChatGPT cloud browser in a team?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Le navigateur cloud de ChatGPT est l'outil de ChatGPT Work qui ouvre des sites, clique et remplit des formulaires depuis un ordinateur d'OpenAI. Sur Business ou Enterprise, décidez d'abord dans la console d'administration si le réglage Use a browser est ouvert, et à qui. Laissez ensuite chaque utilisateur sur « Toujours demander », interdisez « Toujours autoriser », et réservez la connexion à des comptes de site à faible portée : la session ouverte reste active chez OpenAI jusqu'à son expiration ou jusqu'à ce que quelqu'un efface ses cookies.",
+      "answer_en": "The ChatGPT cloud browser is the ChatGPT Work tool that opens websites, clicks and fills in forms from an OpenAI computer. On Business or Enterprise, first decide in the admin console whether the Use a browser setting is on, and for whom. Then keep each user on \"Always ask\", forbid \"Always allow\", and keep website sign-in for low-reach accounts: the signed-in session stays active at OpenAI until it expires or someone clears its cookies."
+    },
+    {
+      "type": "key-metric-grid",
+      "background": "paper",
+      "variant": "accent",
+      "columns": 4,
+      "eyebrow_fr": "§ Les repères",
+      "eyebrow_en": "§ Key facts",
+      "title_fr": "Quels faits retenir avant de l'ouvrir à l'équipe ?",
+      "title_en": "Which facts should you keep in mind before opening it to the team?",
+      "metrics": [
+        {
+          "value": "Hors Free et Go",
+          "label_fr": "Offres où le navigateur cloud est disponible, dans les régions prises en charge et selon l'avancement du déploiement (OpenAI)",
+          "label_en": "Plans where the cloud browser is available, in supported regions and depending on rollout (OpenAI)"
+        },
+        {
+          "value": "3 modes",
+          "label_fr": "d'accès aux sites : Toujours demander (par défaut), Approuver automatiquement, Toujours autoriser, qu'OpenAI déconseille",
+          "label_en": "of website access: Always ask (default), Auto approve, Always allow, which OpenAI advises against"
+        },
+        {
+          "value": "Jusqu'à expiration",
+          "label_fr": "Durée de vie d'une session ouverte sur un site : elle sert aux tâches suivantes tant qu'elle n'expire pas ou que ses cookies ne sont pas effacés",
+          "label_en": "Lifetime of a signed-in website session: it serves later tasks until it expires or its cookies are cleared"
+        },
+        {
+          "value": "30 jours",
+          "label_fr": "de disponibilité des enregistrements du Compliance Logs Platform sur Enterprise et Edu ; ils ne couvrent pas chaque interaction du navigateur",
+          "label_en": "of availability for Compliance Logs Platform records on Enterprise and Edu; they do not cover every browser interaction"
+        }
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Selon l'offre",
+      "kicker_en": "§ By plan",
+      "heading_fr": "Que peut faire le navigateur cloud, offre par offre ?",
+      "heading_en": "What can the cloud browser do, plan by plan?",
+      "caption_fr": "Sources : aide d'OpenAI sur le navigateur cloud, présentation de ChatGPT Work et FAQ d'administration de ChatGPT Learn. Sur Business, aucune de ces pages ne promet ni n'exclut la connexion aux sites : le test décrit plus bas tranche en cinq minutes.",
+      "caption_en": "Sources: OpenAI's cloud browser help article, the ChatGPT Work overview and the ChatGPT Learn admin FAQ. The Business row states what these pages say and what they leave out: website sign-in is neither promised nor excluded there.",
+      "columns_fr": [
+        "Offre",
+        "Navigateur cloud",
+        "Connexion à un compte sur un site",
+        "Qui le règle"
+      ],
+      "columns_en": [
+        "Plan",
+        "Cloud browser",
+        "Signing in to a website account",
+        "Who controls it"
+      ],
+      "rows_fr": [
+        [
+          "Free, Go",
+          "Non disponible",
+          "Non",
+          "Sans objet"
+        ],
+        [
+          "Plus, Pro (comptes personnels)",
+          "Disponible dans Work, déploiement progressif",
+          "Oui, par le formulaire sécurisé ; identifiants de 1Password possibles quand l'option existe",
+          "L'utilisateur seul, dans Paramètres > Navigateur cloud. Aucun administrateur de l'entreprise n'y a accès"
+        ],
+        [
+          "Business",
+          "Disponible, sous réserve du réglage de l'espace de travail",
+          "Non documentée dans les pages d'OpenAI : à tester dans votre espace",
+          "Les administrateurs, au niveau de l'espace. Pas de SCIM ni de groupes synchronisés sur cette offre"
+        ],
+        [
+          "Enterprise, Edu",
+          "Disponible quand un administrateur active le navigateur cloud en plus de l'accès à Work",
+          "Non : OpenAI indique qu'elle n'est pas possible sur ces espaces",
+          "Les administrateurs, par rôle ; ils peuvent retirer « Toujours autoriser » à tout l'espace"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Free, Go",
+          "Not available",
+          "No",
+          "Not applicable"
+        ],
+        [
+          "Plus, Pro (personal accounts)",
+          "Available in Work, gradual rollout",
+          "Yes, through the secure form; 1Password logins where offered",
+          "The user alone, in Settings > Cloud browser. No company administrator can reach it"
+        ],
+        [
+          "Business",
+          "Available, subject to the workspace setting",
+          "Not documented in OpenAI's pages: test it in your workspace",
+          "Administrators, at workspace level. No SCIM or synced groups on this plan"
+        ],
+        [
+          "Enterprise, Edu",
+          "Available once an administrator enables the cloud browser on top of Work access",
+          "No: OpenAI states it is not possible on these workspaces",
+          "Administrators, by role; they can remove \"Always allow\" for the whole workspace"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Navigateur cloud, navigateur intégré, extension : lequel règle-t-on où ?</h2>\n<p>OpenAI propose aujourd'hui trois façons de faire naviguer ChatGPT, et elles ne partagent pas leurs réglages. Le <strong>navigateur cloud</strong> tourne sur un ordinateur d'OpenAI et sert aux tâches de ChatGPT Work lancées sur le web ou le mobile (<a href=\"https://help.openai.com/fr-fr/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>). Le <strong>navigateur intégré</strong> vit dans l'application de bureau ChatGPT, sur le poste de l'utilisateur, avec son propre profil. L'<strong>extension</strong> pilote un onglet déjà ouvert de Chrome, Edge, Brave, Opera ou Vivaldi, avec le profil habituel (<a href=\"https://learn.chatgpt.com/fr-FR/docs/browser\" rel=\"noopener noreferrer\" target=\"_blank\">page Navigateur de ChatGPT Learn</a>).</p>\n<p>OpenAI le précise dans la <a href=\"https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security\" rel=\"noopener noreferrer\" target=\"_blank\">page de sécurité de Work Cloud</a> : les règles de sites du navigateur de bureau ne deviennent pas des restrictions du navigateur cloud. Si votre administrateur a bloqué un site dans les politiques du navigateur intégré, ce blocage ne suit pas la tâche quand elle part dans le cloud. Les deux se règlent séparément.</p>\n<p>Le navigateur cloud ne reprend rien du poste : ni onglets, ni historique, ni mots de passe enregistrés, ni extensions, ni sessions déjà ouvertes. Il garde ses propres cookies et ses propres sessions. Vous n'avez pas à le choisir : ChatGPT décide quand l'utiliser, et préfère une application connectée quand elle sait faire la tâche directement.</p>",
+      "html_en": "<h2>Cloud browser, built-in browser, extension: three tools, three sets of settings</h2>\n<p>OpenAI now offers three ways for ChatGPT to browse, and they do not share settings. The <strong>cloud browser</strong> runs on an OpenAI computer and serves ChatGPT Work tasks started on web or mobile (<a href=\"https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI help</a>). The <strong>built-in browser</strong> lives in the ChatGPT desktop app, on the user's computer, with its own profile. The <strong>extension</strong> drives an already open tab in Chrome, Edge, Brave, Opera or Vivaldi, with the usual profile (<a href=\"https://learn.chatgpt.com/docs/browser\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Learn browser page</a>).</p>\n<p>The practical consequence is spelled out in the <a href=\"https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security\" rel=\"noopener noreferrer\" target=\"_blank\">Work Cloud security page</a>: desktop browser site rules do not become cloud browser restrictions. A site your administrator blocked for the built-in browser is not blocked when the task moves to the cloud. The two are set separately.</p>\n<p>The cloud browser takes nothing from the computer: no tabs, history, saved passwords, extensions or existing sessions. It keeps its own cookies and sessions. You do not pick it: ChatGPT decides when to use it, and prefers a connected app when that app can do the task directly.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Quels réglages d'administration ouvrir, et dans quel ordre ?</h2>\n<p>Sur Business et Enterprise, le navigateur cloud dépend d'un réglage de la console d'administration que la <a href=\"https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security\" rel=\"noopener noreferrer\" target=\"_blank\">page de sécurité de Work Cloud</a> place sous Admin Console > Permissions > Workspace default > Workspace capabilities > Let agents use cloud computers > Use a browser. L'<a href=\"https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces\" rel=\"noopener noreferrer\" target=\"_blank\">aide sur les dots</a> nomme le même interrupteur Cloud browser use, dans Cloud computer capabilities : les libellés bougent d'une page à l'autre, cherchez le groupe des ordinateurs cloud. Quatre réglages y vivent côte à côte :</p>\n<ul>\n<li><strong>Navigateur</strong> (Use a browser ou Cloud browser use) : la tâche peut ouvrir des sites et agir dessus.</li>\n<li><strong>Accès réseau</strong> (Allow network access ou Cloud network access) : le code et les commandes lancés par la tâche peuvent joindre Internet. C'est un autre interrupteur : couper l'un ne coupe pas l'autre.</li>\n<li><strong>Utilisation de l'ordinateur cloud</strong> : la tâche peut manipuler le bureau et les applications de la machine cloud.</li>\n<li><strong>Gestionnaire de mots de passe</strong> (Use password manager) : placé à part, il décide si les membres peuvent remplir les connexions depuis un gestionnaire, dans le navigateur cloud comme dans le navigateur intégré.</li>\n</ul>\n<p>Ces réglages valent aussi pour les dots et les automatisations d'équipe, et OpenAI précise qu'ils s'appliquent aux dots même quand Work est coupé. Ouvrir le navigateur pour Work l'ouvre donc pour les autres agents de l'espace.</p>\n<p>Ordre conseillé pour une PME qui découvre l'outil : navigateur ouvert à un petit groupe pilote, accès réseau fermé tant qu'aucune tâche de code ne le demande, utilisation de l'ordinateur cloud fermée, gestionnaire de mots de passe fermé tant que la règle sur les connexions n'est pas écrite. Sur Enterprise, les rôles se cumulent : pour retirer le navigateur à un groupe, vérifiez chaque rôle que portent ses membres. Sur Business, OpenAI indique que le SCIM et les groupes synchronisés ne sont pas inclus (<a href=\"https://learn.chatgpt.com/docs/enterprise/work-admin-faq\" rel=\"noopener noreferrer\" target=\"_blank\">FAQ d'administration de Work</a>) : les départs et les changements de poste se gèrent à la main dans la console.</p>\n<h3>Sur Business : vérifier la connexion aux sites en cinq minutes</h3>\n<ol>\n<li>Choisissez un site public qui demande un compte et n'ouvre rien de sensible (un compte de test sur un outil gratuit, par exemple).</li>\n<li>Dans Work, demandez une tâche qui oblige à se connecter à ce site.</li>\n<li>Si ChatGPT affiche le formulaire de connexion sécurisé, la connexion est ouverte sur votre espace ; s'il s'arrête sans formulaire ou vous demande d'agir vous-même, elle ne l'est pas.</li>\n<li>Dans Paramètres > Navigateur cloud > Données de navigation, effacez ensuite les cookies du site.</li>\n<li>Écrivez la règle d'usage d'après ce résultat, et refaites le test à chaque note de version d'OpenAI qui touche Work.</li>\n</ol>\n<h3>Ce que ça coûte</h3>\n<p>Les pages d'OpenAI ne donnent pas de tarif propre au navigateur cloud. C'est un outil de ChatGPT Work, et Work partage ses tarifs, ses crédits et ses limites d'usage avec Codex (<a href=\"https://learn.chatgpt.com/docs/enterprise/work-admin-faq\" rel=\"noopener noreferrer\" target=\"_blank\">FAQ d'administration de Work</a>). Le prix des sièges Business et ce qu'ils incluent sont dans notre <a href=\"/ressources/guides/chatgpt-business\">guide ChatGPT Business</a>.</p>",
+      "html_en": "<h2>Which admin settings should you open, and in which order?</h2>\n<p>On Business and Enterprise, the cloud browser depends on an admin console setting that the <a href=\"https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security\" rel=\"noopener noreferrer\" target=\"_blank\">Work Cloud security page</a> places under Admin Console > Permissions > Workspace default > Workspace capabilities > Let agents use cloud computers > Use a browser. The <a href=\"https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces\" rel=\"noopener noreferrer\" target=\"_blank\">dots help article</a> calls the same switch Cloud browser use, under Cloud computer capabilities: labels change from one page to another, look for the cloud computer group. Four settings sit side by side:</p>\n<ul>\n<li><strong>Browser</strong> (Use a browser or Cloud browser use): the task can open websites and act on them.</li>\n<li><strong>Network access</strong> (Allow network access or Cloud network access): code and commands run by the task can reach the internet. It is a separate switch: turning one off does not turn off the other.</li>\n<li><strong>Cloud computer use</strong>: the task can operate the desktop and apps of the cloud machine.</li>\n<li><strong>Password manager</strong> (Use password manager): kept apart, it decides whether members can fill sign-ins from a manager, in the cloud browser and in the built-in browser.</li>\n</ul>\n<p>These settings also govern dots and team automations, and OpenAI states they apply to dots even when Work is off. Opening the browser for Work opens it for the workspace's other agents.</p>\n<p>Suggested order for an SMB discovering the tool: browser open to a small pilot group, network access closed until a code task needs it, cloud computer use closed, password manager closed until the sign-in rule is written. On Enterprise, roles add up: to remove the browser from a group, check every role its members hold. On Business, OpenAI states that SCIM and synced groups are not included (<a href=\"https://learn.chatgpt.com/docs/enterprise/work-admin-faq\" rel=\"noopener noreferrer\" target=\"_blank\">Work admin FAQ</a>): leavers and role changes are handled by hand in the console.</p>\n<h3>On Business: check website sign-in in five minutes</h3>\n<ol>\n<li>Pick a public site that requires an account and opens nothing sensitive (a test account on a free tool, for instance).</li>\n<li>In Work, ask for a task that requires signing in to that site.</li>\n<li>If ChatGPT shows the secure sign-in form, sign-in is open on your workspace; if it stops without a form or asks you to act yourself, it is not.</li>\n<li>Then clear the site's cookies in Settings > Cloud browser > Browser data.</li>\n<li>Write the usage rule from that result, and repeat the test at each OpenAI release note that touches Work.</li>\n</ol>\n<h3>What it costs</h3>\n<p>OpenAI's pages give no separate price for the cloud browser. It is a ChatGPT Work tool, and Work shares pricing, credits and usage limits with Codex (<a href=\"https://learn.chatgpt.com/docs/enterprise/work-admin-faq\" rel=\"noopener noreferrer\" target=\"_blank\">Work admin FAQ</a>). Business seat prices and what they include are in our <a href=\"/ressources/guides/chatgpt-business\">ChatGPT Business guide</a>.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ Les sites",
+      "kicker_en": "§ Websites",
+      "heading_fr": "Toujours demander, Approuver automatiquement, Toujours autoriser : lequel choisir ?",
+      "heading_en": "Always ask, Auto approve, Always allow: which one?",
+      "caption_fr": "Source : aide d'OpenAI sur le navigateur cloud (Paramètres > Navigateur cloud). Un choix site par site (autoriser ou bloquer) l'emporte sur le mode par défaut.",
+      "caption_en": "Source: OpenAI's cloud browser help article (Settings > Cloud browser). A per-site choice (allow or block) overrides the default mode. The right-hand column is our recommendation.",
+      "columns_fr": [
+        "Mode",
+        "Ce que dit OpenAI",
+        "Quand l'utiliser"
+      ],
+      "columns_en": [
+        "Mode",
+        "What OpenAI says",
+        "When to use it"
+      ],
+      "rows_fr": [
+        [
+          "Toujours demander",
+          "Réglage par défaut : l'utilisateur examine chaque demande d'accès à un nouveau site",
+          "Le pilote, et tout compte qui ouvre des données clients, RH ou financières"
+        ],
+        [
+          "Approuver automatiquement",
+          "ChatGPT examine l'adresse et ne s'arrête que si elle semble présenter un risque",
+          "Une tâche répétée sur une courte liste de sites publics déjà connus, après quelques semaines sans surprise"
+        ],
+        [
+          "Toujours autoriser",
+          "Accès à tous les sites sans examen ; OpenAI écrit que cette option n'est pas recommandée",
+          "Jamais dans une équipe. Sur Enterprise, l'administrateur peut la retirer à tout l'espace"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Always ask",
+          "Default setting: the user reviews every request to access a new website",
+          "The pilot, and any account that opens customer, HR or financial data"
+        ],
+        [
+          "Auto approve",
+          "ChatGPT reviews the address and only pauses if it seems unsafe",
+          "A repeated task on a short list of known public sites, after a few weeks without surprises"
+        ],
+        [
+          "Always allow",
+          "Access to every website without review; OpenAI writes that this option is not recommended",
+          "Never in a team. On Enterprise, the administrator can remove it for the whole workspace"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>La session reste chez OpenAI : ce que le formulaire sécurisé protège, et ce qu'il ne protège pas</h2>\n<p>Quand une tâche atteint une page de connexion, ChatGPT s'arrête et ouvre un formulaire de connexion sécurisé. Selon l'<a href=\"https://help.openai.com/fr-fr/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'OpenAI</a>, un modèle de vérification contrôle d'abord la demande et l'endroit où les identifiants seront saisis, pour détecter l'hameçonnage ; les identifiants partent ensuite directement au navigateur distant, le modèle ne les voit pas et ChatGPT ne les conserve pas.</p>\n<p>La même page ajoute qu'une fois connecté, ChatGPT reprend la tâche avec la session ouverte, et que cette authentification reste valide pour les tâches suivantes jusqu'à son expiration. OpenAI ne garde pas le mot de passe, mais la session reste ouverte chez lui, et chaque nouvelle tâche agit avec les droits du compte connecté. Si ce compte peut exporter des fiches clients ou modifier les coordonnées bancaires d'un fournisseur, la tâche suivante le peut aussi.</p>\n<p>Trois conséquences, par ordre de priorité :</p>\n<ol>\n<li><strong>Le compte du site décide de la portée, pas ChatGPT.</strong> Autoriser un site ne vaut pas approbation de toutes les actions : OpenAI demande une confirmation avant ce qu'il juge lourd de conséquences (paiement, réservation, engagement). Lire et copier des données n'entre pas dans cette catégorie. Connectez le navigateur cloud avec un compte en lecture seule ou à droits réduits quand le site le permet.</li>\n<li><strong>Une session se ferme à la main.</strong> Paramètres > Navigateur cloud > Données de navigation, puis Cookies : on efface un site ou tous. Effacer les données d'un site déconnecte ChatGPT de ce site. Supprimer la conversation, terminer la tâche ou déconnecter une application sont d'autres opérations, qui ne ferment pas la session (<a href=\"https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security\" rel=\"noopener noreferrer\" target=\"_blank\">tableau de conservation de Work Cloud</a>).</li>\n<li><strong>Le départ d'un salarié se prépare côté site.</strong> Seul le titulaire du compte ChatGPT peut effacer ses cookies. Si la personne a utilisé un compte Plus ou Pro personnel, ses sessions partent avec elle et aucune console de votre entreprise ne les atteint. Au départ, fermez donc les sessions dans l'outil lui-même (liste des sessions actives, déconnexion de tous les appareils, changement du mot de passe) en plus de la désactivation du compte ChatGPT.</li>\n</ol>\n<p>Sur Enterprise et Edu, la question ne se pose pas pour Work : OpenAI indique que la connexion à un compte sur un site n'y est pas possible depuis le navigateur cloud (<a href=\"https://learn.chatgpt.com/fr-FR/docs/enterprise/chatgpt-work-overview\" rel=\"noopener noreferrer\" target=\"_blank\">présentation de ChatGPT Work</a>). Ce verrou a un effet de bord : un salarié qui veut un agent connecté à son CRM a une raison de passer par son compte personnel. Dites dans votre règle d'usage que les données de l'entreprise ne vont que dans l'espace de l'entreprise ; notre <a href=\"/ressources/outils/charte-ia-entreprise\">modèle de charte IA</a> contient cette clause.</p>",
+      "html_en": "<h2>The session stays at OpenAI: what the secure form protects, and what it does not</h2>\n<p>When a task reaches a sign-in page, ChatGPT pauses and opens a secure sign-in form. According to <a href=\"https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's help</a>, a review model first checks the request and where the credentials will be entered, to catch phishing; credentials then go straight to the remote browser, the model does not see them and ChatGPT does not store them.</p>\n<p>The sentence that matters for a company comes next on the same page: once signed in, ChatGPT resumes the task with the signed-in session, and that authentication persists for later tasks until it expires. The password is not kept; the session is. A valid session cookie carries roughly the same rights as the password while it lives: if the account can export customer records or change a supplier's bank details, the next task can too.</p>\n<p>Three consequences, by priority:</p>\n<ol>\n<li><strong>The website account sets the reach, not ChatGPT.</strong> Allowing a site does not approve every action: OpenAI asks for confirmation before what it deems consequential (payment, booking, commitment). Reading and copying data is not in that category. Sign the cloud browser in with a read-only or reduced-rights account when the site allows it.</li>\n<li><strong>A session is closed by hand.</strong> Settings > Cloud browser > Browser data, then Cookies: clear one site or all. Clearing a site's data signs ChatGPT out of it. Deleting the conversation, ending the task or disconnecting an app are other operations, which do not close the session (<a href=\"https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security\" rel=\"noopener noreferrer\" target=\"_blank\">Work Cloud retention table</a>).</li>\n<li><strong>An employee's departure is prepared on the website side.</strong> Only the ChatGPT account holder can clear its cookies. If the person used a personal Plus or Pro account, the sessions leave with them and no console of yours reaches them. At departure, close the sessions in the tool itself (active session list, sign out of all devices, password change) on top of disabling the ChatGPT account.</li>\n</ol>\n<p>On Enterprise and Edu, the question does not arise for Work: OpenAI states that signing in to a website account is not possible from the cloud browser there (<a href=\"https://learn.chatgpt.com/docs/enterprise/chatgpt-work-overview\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT Work overview</a>). That lock has a side effect: an employee who wants an agent signed in to the CRM has a reason to use a personal account. Say in your usage rule that company data only goes into the company workspace; our <a href=\"/ressources/outils/charte-ia-entreprise\">AI policy template</a> has that clause.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ Ce qu'il garde",
+      "kicker_en": "§ What it keeps",
+      "heading_fr": "Ce qui reste après une tâche, et comment l'effacer",
+      "heading_en": "What remains after a task, and how to remove it",
+      "caption_fr": "Source : tableau de conservation de la page de sécurité de Work Cloud (ChatGPT Learn). OpenAI précise que ces opérations sont distinctes : aucune n'efface toutes les copies.",
+      "caption_en": "Source: retention table of the Work Cloud security page (ChatGPT Learn). OpenAI states these operations are separate: none removes every copy.",
+      "columns_fr": [
+        "Donnée",
+        "Règle de conservation selon OpenAI",
+        "Geste pour l'effacer"
+      ],
+      "columns_en": [
+        "Data",
+        "Retention rule according to OpenAI",
+        "Action to remove it"
+      ],
+      "rows_fr": [
+        [
+          "Cookies et sessions du navigateur cloud",
+          "Séparés des données du navigateur local ; aucune durée publiée, la session vit jusqu'à son expiration",
+          "L'utilisateur efface les cookies d'un site ou de tous, dans les paramètres du navigateur cloud"
+        ],
+        [
+          "Conversation Work",
+          "Suit la conservation de l'espace ; une conversation supprimée part en suppression définitive sous 30 jours, avec des exceptions de sécurité et légales",
+          "Supprimer la conversation"
+        ],
+        [
+          "État d'exécution et instantanés",
+          "Cycle de vie distinct des conversations : terminer une tâche ou supprimer une conversation ne purge pas immédiatement tout",
+          "Aucun geste direct décrit ; la conservation de l'espace s'applique aux instantanés éligibles"
+        ],
+        [
+          "Fichiers enregistrés dans la Bibliothèque",
+          "Restent après la suppression de la conversation",
+          "Les retirer de la Bibliothèque"
+        ],
+        [
+          "Journaux de conformité (Enterprise, Edu)",
+          "Disponibles 30 jours ; ils n'établissent pas un historique complet de chaque interaction du navigateur",
+          "Les copies exportées suivent la règle du système qui les reçoit"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Cloud browser cookies and sessions",
+          "Separate from local browser data; no published duration, the session lives until it expires",
+          "The user clears cookies for one site or all, in the cloud browser settings"
+        ],
+        [
+          "Work conversation",
+          "Follows workspace retention; a deleted conversation is scheduled for permanent deletion within 30 days, with security and legal exceptions",
+          "Delete the conversation"
+        ],
+        [
+          "Execution state and snapshots",
+          "Lifecycle separate from conversations: ending a task or deleting a chat does not immediately purge everything",
+          "No direct action described; workspace retention applies to eligible snapshots"
+        ],
+        [
+          "Files saved to Library",
+          "Remain after the conversation is deleted",
+          "Remove them from Library"
+        ],
+        [
+          "Compliance logs (Enterprise, Edu)",
+          "Available for 30 days; they do not establish a complete history of every browser interaction",
+          "Exported copies follow the receiving system's rule"
+        ]
+      ]
+    },
+    {
+      "type": "editorial-callout",
+      "background": "paper-2",
+      "variant": "quote",
+      "size": "md",
+      "body_fr": "L'utilisateur peut revoir les captures et la session de navigation dans sa conversation. OpenAI précise que cela ne garantit ni leur export par l'API de conformité, ni un historique complet visible par l'administrateur. Si un client vous demande qui a consulté quoi, la réponse doit venir des journaux de l'outil consulté.",
+      "body_en": "The user can replay screenshots and the browsing session in their conversation. OpenAI states this guarantees neither export through the Compliance API nor a complete history visible to the administrator. If a customer asks who viewed what, the answer has to come from the logs of the tool that was viewed."
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper",
+      "kicker_fr": "§ Périmètre",
+      "kicker_en": "§ Scope",
+      "title_fr": "Que confier au navigateur cloud, et que garder hors de lui ?",
+      "title_en": "What should you hand to the cloud browser, and what should stay out of it?",
+      "aside_fr": "OpenAI conseille de préférer une application connectée ou un plugin quand ils savent faire la tâche. Le navigateur cloud sert aux sites qui n'ont ni connecteur ni export.",
+      "aside_en": "OpenAI advises preferring a connected app or plugin when they can do the task. The cloud browser is for websites that have neither connector nor export.",
+      "use_title_fr": "À confier",
+      "use_title_en": "To hand over",
+      "use_items_fr": [
+        "Relever des informations publiques sur plusieurs sites (tarifs, conditions, fiches produits) vers un tableau que vous relisez",
+        "Remplir un formulaire public répétitif, avec une confirmation avant l'envoi",
+        "Lire un portail fournisseur avec un compte en lecture seule, pour un stock, un avoir ou un suivi de commande",
+        "Vérifier qu'une page de votre propre site s'affiche et répond comme prévu"
+      ],
+      "use_items_en": [
+        "Collecting public information across several sites (prices, terms, product sheets) into a spreadsheet you review",
+        "Filling in a repetitive public form, with confirmation before sending",
+        "Reading a supplier portal with a read-only account, for stock, a credit note or order tracking",
+        "Checking that a page on your own website displays and works as intended"
+      ],
+      "avoid_title_fr": "À garder hors du navigateur cloud",
+      "avoid_title_en": "To keep out of the cloud browser",
+      "avoid_items_fr": [
+        "La banque, les paiements et tout compte qui peut modifier un IBAN",
+        "Les comptes d'administration d'un outil (droits, utilisateurs, facturation)",
+        "Les dossiers du personnel, de santé ou de paie",
+        "Tout outil interne déjà relié à ChatGPT par un connecteur : passez par le connecteur, ses droits se règlent"
+      ],
+      "avoid_items_en": [
+        "Banking, payments and any account that can change bank details",
+        "Admin accounts of a tool (rights, users, billing)",
+        "Personnel, health or payroll records",
+        "Any internal tool already linked to ChatGPT by a connector: use the connector, its rights can be set"
+      ]
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Le pilote",
+      "kicker_en": "§ The pilot",
+      "h2_fr": "Comment ouvrir le navigateur cloud à une équipe en quatre temps ?",
+      "h2_en": "How do you open the cloud browser to a team in four stages?",
+      "intro_fr": "Un pilote court, sur ChatGPT Business ou Enterprise, avec un point de décision à la fin de chaque étape. Comptez un mois avant d'ouvrir plus largement.",
+      "intro_en": "The sequence we suggest to an SMB on ChatGPT Business or Enterprise. Settings come from OpenAI's pages; the order and thresholds are ours.",
+      "steps": [
+        {
+          "title_fr": "Avant : écrire la règle",
+          "title_en": "Before: write the rule",
+          "body_fr": "Une page : les sites autorisés, les comptes qu'on peut connecter (lecture seule de préférence), l'interdiction de « Toujours autoriser », qui efface les sessions et quand.",
+          "body_en": "One page: allowed sites, accounts that may be signed in (read-only preferably), the ban on \"Always allow\", who clears sessions and when.",
+          "meta_fr": "Décision : on pilote ?",
+          "meta_en": "Decision: do we pilot?"
+        },
+        {
+          "title_fr": "Semaine 1 : deux ou trois personnes",
+          "title_en": "Week 1: two or three people",
+          "body_fr": "Navigateur ouvert à ce groupe seulement, accès réseau et ordinateur cloud fermés, mode « Toujours demander ». Chaque tâche est relue avec ses captures.",
+          "body_en": "Browser open to that group only, network access and cloud computer closed, \"Always ask\" mode. Each task is reviewed with its screenshots.",
+          "meta_fr": "Décision : les sites sont-ils les bons ?",
+          "meta_en": "Decision: are the sites right?"
+        },
+        {
+          "title_fr": "Semaines 2 à 4 : mesurer",
+          "title_en": "Weeks 2 to 4: measure",
+          "body_fr": "Noter les tâches réussies, celles où un site a bloqué l'agent, et le temps de relecture. Un site qui bloque le navigateur cloud se traite dans votre navigateur, pas en contournant.",
+          "body_en": "Record successful tasks, those where a site blocked the agent, and review time. A site that blocks the cloud browser is handled in your own browser, not by working around it.",
+          "meta_fr": "Décision : on élargit ?",
+          "meta_en": "Decision: do we widen?"
+        },
+        {
+          "title_fr": "Ensuite : élargir et auditer",
+          "title_en": "Then: widen and audit",
+          "body_fr": "Ouvrir à d'autres rôles, ajouter la fermeture des sessions à la procédure de départ, relire les réglages à chaque note de version d'OpenAI qui touche Work.",
+          "body_en": "Open to other roles, add session closing to the leaver procedure, review the settings at each OpenAI release note that touches Work.",
+          "meta_fr": "Revue tous les trimestres",
+          "meta_en": "Quarterly review"
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ne l'ouvrez pas si…</h2>\n<ul>\n<li>vos équipes n'ont pas encore de règle sur les comptes personnels : le navigateur cloud d'un compte Plus échappe à toute console d'entreprise ;</li>\n<li>vos outils sensibles n'offrent ni comptes en lecture seule ni liste des sessions actives : vous ne pourrez ni limiter ni fermer ce que l'agent ouvre ;</li>\n<li>un client vous impose de tracer chaque consultation de ses données : les journaux de conformité d'OpenAI ne couvrent pas chaque interaction du navigateur ;</li>\n<li>la tâche visée a déjà un connecteur ou une API : un <a href=\"/services/agents-ia\">agent IA relié par connecteur</a> se règle plus finement qu'une session de navigateur.</li>\n</ul>\n<p>Pour comprendre ce qui sépare un agent qui navigue d'un agent relié aux outils par leurs API, lisez notre <a href=\"/ressources/guides/agent-ia-definition\">définition de l'agent IA</a>. Pour la question plus large des accès, notre article sur les <a href=\"/blog/acces-agent-ia-identifiants-pme\">identifiants et droits à donner à un agent IA</a> compare connecteur, session de navigateur et clé d'API. L'équivalent chez Anthropic se règle autrement : voir <a href=\"/ressources/guides/claude-in-chrome-entreprise\">Claude in Chrome en entreprise</a>, qui tourne dans votre propre Chrome et non chez l'éditeur. Et pour situer le navigateur dans ChatGPT Work, le guide sur le <a href=\"/ressources/guides/mode-agent-chatgpt-agents-claude\">mode agent de ChatGPT et les agents Claude</a>.</p>\n<p>Si vous voulez qu'on regarde vos outils avec vous et qu'on dise lesquels peuvent passer par le navigateur cloud, par un connecteur ou par rien du tout, c'est l'objet de l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_en": "<h2>Do not open it if…</h2>\n<ul>\n<li>your teams have no rule yet on personal accounts: the cloud browser of a Plus account escapes every company console;</li>\n<li>your sensitive tools offer neither read-only accounts nor an active session list: you will be able neither to limit nor to close what the agent opens;</li>\n<li>a customer requires you to log every access to their data: OpenAI's compliance logs do not cover every browser interaction;</li>\n<li>the target task already has a connector or an API: an <a href=\"/services/agents-ia\">AI agent linked by connector</a> is governed more finely than a browser session.</li>\n</ul>\n<p>To see what separates an agent that browses from an agent linked to tools through their APIs, read our <a href=\"/ressources/guides/agent-ia-definition\">AI agent definition</a>. For the wider access question, our article on the <a href=\"/blog/acces-agent-ia-identifiants-pme\">credentials and rights to give an AI agent</a> compares connector, browser session and API key. Anthropic's equivalent is governed differently: see <a href=\"/ressources/guides/claude-in-chrome-entreprise\">Claude in Chrome for business</a>, which runs in your own Chrome rather than at the vendor. And to place the browser within ChatGPT Work, the guide on <a href=\"/ressources/guides/mode-agent-chatgpt-agents-claude\">ChatGPT agent mode and Claude agents</a>.</p>\n<p>If you want us to look at your tools with you and say which can go through the cloud browser, a connector or nothing at all, that is what the <a href=\"/audit-ia-pme\">free AI audit</a> is for.</p>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "charte-ia-entreprise",
+      "background": "ink",
+      "anchor_id": "recevoir-charte-navigateur-cloud",
+      "kicker_fr": "§ Charte IA · modèle gratuit",
+      "kicker_en": "§ AI policy · free template",
+      "h2_fr": "Avant d'ouvrir le navigateur cloud : recevez le modèle de charte IA pour vos équipes",
+      "h2_en": "Before opening the cloud browser: get the AI policy template for your teams"
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Further reading",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "ChatGPT Business : prix, sièges et réglages",
+          "title_en": "ChatGPT Business: price, seats and settings",
+          "lead_fr": "Les réglages de l'espace de travail, les données et le choix des modèles dans Work.",
+          "lead_en": "Workspace settings, data and model choice in Work.",
+          "href": "/ressources/guides/chatgpt-business"
+        },
+        {
+          "kicker_fr": "Article",
+          "kicker_en": "Article",
+          "title_fr": "Donner accès à un agent IA : identifiants et droits",
+          "title_en": "Giving an AI agent access: credentials and rights",
+          "lead_fr": "Connecteur, session de navigateur, clé d'API : la procédure avant d'ouvrir le premier accès.",
+          "lead_en": "Connector, browser session, API key: the procedure before opening the first access.",
+          "href": "/blog/acces-agent-ia-identifiants-pme"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Claude in Chrome en entreprise",
+          "title_en": "Claude in Chrome for business",
+          "lead_fr": "L'agent de navigation d'Anthropic : installation, listes de sites, pilote.",
+          "lead_en": "Anthropic's browsing agent: installation, site lists, pilot.",
+          "href": "/ressources/guides/claude-in-chrome-entreprise"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Navigateur cloud de ChatGPT : questions fréquentes",
+      "h2_en": "ChatGPT cloud browser: frequently asked questions",
+      "items": [
+        {
+          "q_fr": "Qu'est-ce que le navigateur cloud de ChatGPT ?",
+          "a_fr": "Le navigateur cloud de ChatGPT est un navigateur qu'OpenAI fait tourner sur un ordinateur distinct, dans son propre cloud, pour les tâches de ChatGPT Work. Il lit des pages, clique, remplit des formulaires et continue après la fermeture de votre ordinateur. Il ne reprend ni vos onglets, ni vos mots de passe enregistrés, ni vos sessions locales.",
+          "q_en": "What is the ChatGPT cloud browser?",
+          "a_en": "The ChatGPT cloud browser is a browser that OpenAI runs on a separate computer in its own cloud for ChatGPT Work tasks. It reads pages, clicks, fills in forms and keeps going after you close your computer. It does not reuse your tabs, saved passwords or local sessions."
+        },
+        {
+          "q_fr": "Le navigateur cloud de ChatGPT est-il disponible sur ChatGPT Business ?",
+          "a_fr": "Oui : OpenAI le réserve aux offres payantes, hors Free et Go, dans les régions prises en charge, avec un déploiement progressif. La connexion à un compte sur un site n'est documentée que pour Plus et Pro ; elle est exclue sur Enterprise et Edu, et les pages d'OpenAI ne tranchent pas pour Business. Testez-la dans votre espace avant d'écrire une règle.",
+          "q_en": "Is the ChatGPT cloud browser available on ChatGPT Business?",
+          "a_en": "Yes: OpenAI offers it on paid plans, excluding Free and Go, in supported regions, with a gradual rollout. Signing in to a website is only documented for Plus and Pro; it is excluded on Enterprise and Edu, and OpenAI's pages do not settle it for Business. Test it in your workspace before writing a rule."
+        },
+        {
+          "q_fr": "ChatGPT voit-il mes mots de passe quand le navigateur cloud se connecte à un site ?",
+          "a_fr": "Non, selon OpenAI : les identifiants saisis dans le formulaire de connexion sécurisé partent directement au navigateur distant, le modèle ne les voit pas et ChatGPT ne les conserve pas. En revanche, la session ouverte reste active pour les tâches suivantes jusqu'à son expiration. C'est cette session qu'il faut encadrer.",
+          "q_en": "Does ChatGPT see my passwords when the cloud browser signs in?",
+          "a_en": "No, according to OpenAI: credentials typed into the secure sign-in form go straight to the remote browser, the model does not see them and ChatGPT does not store them. The signed-in session, however, stays active for later tasks until it expires. That session is what you need to govern."
+        },
+        {
+          "q_fr": "Comment déconnecter le navigateur cloud d'un site ?",
+          "a_fr": "Dans ChatGPT, ouvrez Paramètres, puis Navigateur cloud, puis Données de navigation, et effacez les cookies d'un site ou de tous les sites. Effacer les données d'un site vous déconnecte de ce site ; la tâche suivante demandera une nouvelle connexion. Supprimer une conversation ne suffit pas : ce sont deux opérations distinctes.",
+          "q_en": "How do you sign the cloud browser out of a website?",
+          "a_en": "In ChatGPT, open Settings, then Cloud browser, then Browser data, and clear cookies for one site or all sites. Clearing a site's data signs you out of it; the next task will ask you to sign in again. Deleting a conversation is not enough: they are separate operations."
+        },
+        {
+          "q_fr": "Un administrateur peut-il couper le navigateur cloud pour toute l'entreprise ?",
+          "a_fr": "Sur un espace Business ou Enterprise, oui : le réglage Use a browser (ou Cloud browser use selon la page d'OpenAI) se trouve dans la console d'administration, sous les capacités des ordinateurs cloud. Il vaut aussi pour les dots et les automatisations d'équipe. Il ne s'applique pas aux comptes Plus ou Pro personnels de vos salariés.",
+          "q_en": "Can an administrator switch the cloud browser off for the whole company?",
+          "a_en": "On a Business or Enterprise workspace, yes: the Use a browser setting (Cloud browser use on some OpenAI pages) sits in the admin console, under cloud computer capabilities. It also governs dots and team automations. It does not reach your employees' personal Plus or Pro accounts."
+        },
+        {
+          "q_fr": "Le navigateur cloud est-il le même que le navigateur de l'application de bureau ChatGPT ?",
+          "a_fr": "Non. Le navigateur intégré de l'application de bureau tourne sur votre ordinateur, avec son propre profil ; l'extension pilote un onglet de votre Chrome ou Edge ; le navigateur cloud tourne chez OpenAI. Les règles de sites du navigateur de bureau ne deviennent pas des restrictions du navigateur cloud, selon OpenAI.",
+          "q_en": "Is the cloud browser the same as the ChatGPT desktop app browser?",
+          "a_en": "No. The desktop app's built-in browser runs on your computer with its own profile; the extension drives a tab in your Chrome or Edge; the cloud browser runs at OpenAI. Desktop browser site rules do not become cloud browser restrictions, according to OpenAI."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ Agents IA en PME",
+      "kicker_en": "§ AI agents for SMBs",
+      "h2_fr": "Un portail à faire lire par ChatGPT ? En 45 minutes, on vous dit si c'est le navigateur cloud, un connecteur ou rien du tout.",
+      "h2_en": "A portal you want ChatGPT to read? In 45 minutes we tell you whether it is the cloud browser, a connector or nothing at all.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "Free 45-minute video audit. You leave with a written map and one or two ranked projects.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir les agents IA sur mesure",
+          "label_en": "See custom AI agents",
+          "href": "/services/agents-ia",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

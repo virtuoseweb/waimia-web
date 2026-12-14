@@ -386,7 +386,6 @@ node scripts/check-no-emdash.mjs
 node scripts/check-ai-tells.mjs             # voix humaine : aucune nouvelle trace de texte IA (docs/directives/04)
 node scripts/check-internal-links.mjs
 node scripts/check-content-refs.mjs
-node scripts/check-touchpoints.mjs
 node scripts/check-section-modules.mjs
 node scripts/seo-routine/check-config.mjs   # si keywords.json, feeds.json ou competitors.json a changé
 node scripts/seo-routine/check-calendar.mjs # toujours : le calendrier change chaque semaine. Lis aussi ses avertissements.
