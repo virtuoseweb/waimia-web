@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · « Grille de cadrage d'un premier agent IA » : un petit chariot roule sur des rails entre deux butoirs ; une barrière à l'extrémité, un homme tient le levier d'aiguillage. Subject = le chariot.
+       Hero (multiply sur paper) : fond crème, aucun aplat ne touche les bords. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{shadow}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{shadow}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+    </g>
+    <g id="woman">
+      <circle cx="0" cy="-90" r="7" fill="{{shadow}}"/>
+      <circle cx="-5" cy="-96" r="5" fill="{{shadow}}"/>
+      <path d="M-8 -81 Q0 -85 8 -81 L9 -52 L-9 -52 Z" fill="{{shadow}}"/>
+      <path d="M-10 -53 L10 -53 L8 -24 L-8 -24 Z" fill="{{shadow}}"/>
+      <rect x="-6" y="-25" width="4" height="23" fill="{{shadow}}"/>
+      <rect x="2" y="-25" width="4" height="23" fill="{{shadow}}"/>
+    </g>
+  </defs>
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <ellipse cx="860" cy="506" rx="400" ry="20" fill="{{ground}}"/>
+  <path d="M520 470 L1200 470 M500 492 L1220 492" stroke="{{deep}}" stroke-width="8" stroke-linecap="round"/>
+  <g fill="{{deep}}"><rect x="540" y="466" width="14" height="34"/><rect x="588" y="466" width="14" height="34"/><rect x="636" y="466" width="14" height="34"/><rect x="684" y="466" width="14" height="34"/><rect x="732" y="466" width="14" height="34"/><rect x="780" y="466" width="14" height="34"/><rect x="828" y="466" width="14" height="34"/><rect x="876" y="466" width="14" height="34"/><rect x="924" y="466" width="14" height="34"/><rect x="972" y="466" width="14" height="34"/><rect x="1020" y="466" width="14" height="34"/><rect x="1068" y="466" width="14" height="34"/><rect x="1116" y="466" width="14" height="34"/><rect x="1164" y="466" width="14" height="34"/></g>
+  <!-- Chariot -->
+  <rect x="740" y="380" width="170" height="78" rx="10" fill="{{subject}}"/>
+  <rect x="760" y="352" width="80" height="34" rx="8" fill="{{subject}}"/>
+  <rect x="772" y="396" width="36" height="26" fill="{{light}}"/><rect x="824" y="396" width="36" height="26" fill="{{light}}"/>
+  <circle cx="776" cy="466" r="20" fill="{{shadow}}"/><circle cx="878" cy="466" r="20" fill="{{shadow}}"/>
+  <circle cx="776" cy="466" r="7" fill="{{light}}"/><circle cx="878" cy="466" r="7" fill="{{light}}"/>
+  <!-- Butoir et barrière en bout de voie -->
+  <rect x="1130" y="300" width="14" height="196" fill="{{shadow}}"/>
+  <path d="M1137 330 L1010 300" stroke="{{shadow}}" stroke-width="12" stroke-linecap="round"/>
+  <path d="M1086 322 L1070 318 M1052 311 L1036 307" stroke="{{light}}" stroke-width="12"/>
+  <rect x="1180" y="440" width="34" height="56" fill="{{detail}}"/>
+  <!-- Levier d'aiguillage et homme -->
+  <rect x="610" y="440" width="46" height="56" fill="{{shadow}}"/>
+  <path d="M633 444 L674 330" stroke="{{shadow}}" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="676" cy="324" r="14" fill="{{detail}}"/>
+  <use href="#man" transform="translate(570 500) scale(2.1)"/>
+  <path d="M586 424 L650 392" stroke="{{shadow}}" stroke-width="9" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Modèle de cahier des charges d'une application métier · Waimia</title>
+<style>
+  @font-face { font-family: "Instrument Serif"; src: url("../../../public/fonts/instrument-serif-regular.woff2") format("woff2"); font-style: normal; }
+  @font-face { font-family: "Instrument Serif"; src: url("../../../public/fonts/instrument-serif-italic.woff2") format("woff2"); font-style: italic; }
+  @font-face { font-family: "Inter Tight"; src: url("../../../public/fonts/inter-tight-regular.woff2") format("woff2"); font-style: normal; font-weight: 100 900; }
+  @font-face { font-family: "Inter Tight"; src: url("../../../public/fonts/inter-tight-italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; }
+  @font-face { font-family: "JetBrains Mono"; src: url("../../../public/fonts/jetbrains-mono-regular.woff2") format("woff2"); }
+
+
+  :root {
+    --paper: #F6F1E8; --paper-2: #EFE9DD; --paper-3: #E6E0D0;
+    --ink: #0C0B09; --ink-2: #1A1814; --muted: #6B6560;
+    --accent: #C94F2E; --accent-sur-clair: #A83D20;
+    --rule: rgba(12, 11, 9, 0.14);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Inter Tight", system-ui, sans-serif; font-size: 10pt; line-height: 1.48; color: var(--ink); background: #fff; hyphens: auto; }
+  h1, h2, h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; line-height: 1.1; margin: 0; hyphens: none; }
+  h1 { font-size: 42pt; letter-spacing: -0.01em; }
+  h2 { font-size: 24pt; margin-bottom: 8pt; break-after: avoid; }
+  h3 { font-size: 14pt; margin: 12pt 0 4pt; break-after: avoid; }
+  h1 i, h2 i { color: var(--accent); }
+  p { margin: 0 0 6.5pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 15pt; }
+  li { margin-bottom: 2.5pt; }
+  strong { font-weight: 600; }
+  .mono { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; }
+  .kicker { font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.8pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-sur-clair); margin-bottom: 5pt; }
+  .page { break-before: page; }
+  .lede { font-size: 11pt; color: var(--ink-2); }
+  .muted { color: var(--muted); }
+  .small { font-size: 8.6pt; }
+  figure { margin: 6pt 0 10pt; }
+  figure img { width: 100%; display: block; border-radius: 3pt; }
+  figure.slim { width: 74%; margin: 4pt auto 0; }
+  th, td:first-child, h1, h2, h3 { hyphens: manual; }
+  .box { background: var(--paper); border-left: 3pt solid var(--accent); padding: 7pt 10pt; margin: 7pt 0 9pt; break-inside: avoid; }
+  .box p:last-child, .box ul:last-child, .box ol:last-child { margin-bottom: 0; }
+  .warn { background: var(--paper-2); border-left-color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; margin: 5pt 0 9pt; font-size: 8.8pt; line-height: 1.38; }
+  tr { break-inside: avoid; }
+  th { text-align: left; font-weight: 600; background: var(--paper-2); }
+  th, td { padding: 4.5pt 6pt; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; }
+  .keep { break-inside: avoid; }
+
+  /* Formules */
+  .calc { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; line-height: 1.6; background: var(--ink); color: var(--paper); padding: 8pt 11pt; border-radius: 4pt; margin: 5pt 0 8pt; break-inside: avoid; }
+  .calc b { color: #D96A47; font-weight: 400; }
+  .scenario { border-top: 2px solid var(--ink); padding-top: 7pt; margin-top: 12pt; break-inside: avoid; }
+  .scenario h3 { margin-top: 0; }
+  .tag { display: inline-block; font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.2pt; letter-spacing: 0.06em; text-transform: uppercase; background: var(--paper-2); padding: 1.5pt 5pt; border-radius: 2pt; margin-right: 4pt; }
+
+  /* Listes numérotées et cases */
+  .steps { list-style: none; padding: 0; counter-reset: s; }
+  .steps > li { counter-increment: s; position: relative; padding: 5pt 0 5pt 26pt; border-bottom: 1px solid var(--rule); break-inside: avoid; margin: 0; }
+  .steps > li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 5pt; font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; color: var(--accent-sur-clair); }
+  .check { list-style: none; padding-left: 0; }
+  .check li { padding-left: 14pt; position: relative; break-inside: avoid; }
+  .check li::before { content: "\2610"; position: absolute; left: 0; color: var(--accent); }
+  .pitfall { break-inside: avoid; padding: 5pt 0 5pt 0; border-bottom: 1px solid var(--rule); }
+  .pitfall b { display: block; font-weight: 600; }
+
+  /* Couverture */
+  .cover { height: 258mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .brand { font-family: "JetBrains Mono", Menlo, monospace; font-size: 9pt; letter-spacing: 0.1em; text-transform: uppercase; }
+  .cover .sub { font-size: 13pt; color: var(--ink-2); max-width: 150mm; margin-top: 12pt; }
+  .cover .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10pt; font-size: 9pt; border-top: 1px solid var(--ink); padding-top: 8pt; }
+  .cover .meta b { display: block; font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-sur-clair); font-weight: 400; }
+  .toc { list-style: none; padding: 0; margin-top: 8pt; }
+  .toc li { display: flex; justify-content: space-between; gap: 10pt; border-bottom: 1px dotted var(--rule); padding: 5pt 0; font-size: 10.6pt; margin: 0; }
+  .toc li span:last-child { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.6pt; color: var(--muted); }
+  .end { background: var(--ink); color: var(--paper); padding: 14pt 16pt; border-radius: 4pt; break-inside: avoid; }
+  .end h2 { color: var(--paper); }
+  .end a { color: #D96A47; }
+  .end, .end p { hyphens: manual; }
+  a { color: var(--accent-sur-clair); text-decoration: none; }
+
+  td.fill { height: 24pt; border-bottom: 1px solid #A39B8C; }
+  .fillbox { border: 1px solid var(--ink); min-height: 40pt; padding: 4pt 6pt; margin: 4pt 0 8pt; break-inside: avoid; }
+  .fillbox b { font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.4pt; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-sur-clair); font-weight: 400; display: block; }
+
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div><div class="brand">Waimia · Modèle de cahier des charges · Décembre 2026</div></div>
+  <div>
+    <div class="kicker">Pour dirigeants et responsables de PME</div>
+    <h1>Modèle de cahier des charges d'une <i>application métier</i></h1>
+    <p class="sub">Dix rubriques à remplir avec les utilisateurs&nbsp;: les objets du métier, les règles, les droits, les intégrations, la reprise des données, la recette. Plus les questions à poser au prestataire.</p>
+  </div>
+  <div class="meta">
+    <div><b>Pour qui</b>Dirigeants et responsables de PME, de 10 à 250 personnes</div>
+    <div><b>Durée</b>À remplir en une séance de travail, avec les personnes concernées</div>
+    <div><b>Auteur</b>Simon Beros, Waimia, studio IA pour PME · waimia.com</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="kicker">Sommaire</div>
+  <h2>Ce que contient ce document</h2>
+  <ol class="toc"><li><span>1. Comment utiliser ce modèle</span><span>p. 2</span></li><li><span>2. Acheter ou faire développer</span><span>p. 3</span></li><li><span>3. Contexte, objets, règles</span><span>p. 4</span></li><li><span>4. Utilisateurs, parcours, intégrations</span><span>p. 5</span></li><li><span>5. Reprise, sécurité, propriété, recette</span><span>p. 6</span></li><li><span>6. Pilotage et questions au prestataire</span><span>p. 7</span></li></ol>
+
+  <div class="kicker" style="margin-top:14pt">Chapitre 1</div>
+  <h2>Comment utiliser ce modèle</h2>
+  <p class="lede">Une application métier se rate sur le papier, avant la première ligne de code&nbsp;: parce que personne n'a écrit les règles de l'activité, ou parce que le tableur d'origine contenait des usages que personne ne connaissait.</p>
+  <p>Ce modèle est un cahier des charges à remplir, rubrique par rubrique, pour une application interne&nbsp;: suivi de chantiers, planning d'interventions, prise de commande, suivi de contrats. Il sert à deux choses. Vous donner un document à confier à un prestataire, ou à un outil du marché que vous voulez évaluer. Et vous faire écrire ce que vous n'avez encore jamais écrit.</p>
+  <ol>
+    <li><strong>Commencez par le test du chapitre 2&nbsp;:</strong> acheter ou faire développer. Si la réponse est «&nbsp;acheter&nbsp;», le même document sert à comparer des logiciels.</li>
+    <li><strong>Remplissez les rubriques 1 à 10 avec ceux qui utiliseront l'application.</strong> Les règles métier viennent d'eux, pas de la direction.</li>
+    <li><strong>Joignez des pièces réelles&nbsp;:</strong> le tableur actuel, trois documents types, trois cas qui ont mal tourné.</li>
+    <li><strong>Exigez une maquette validée avant tout développement.</strong> Une maquette coûte moins cher qu'un écran à refaire.</li>
+  </ol>
+  <div class="box warn">
+    <p><strong>Deux étiquettes dans le document.</strong></p>
+    <ul>
+      <li><span class="tag">Source</span> le point s'appuie sur une documentation publique, citée en fin de document.</li>
+      <li><span class="tag">Pratique</span> le point est la pratique de Waimia, non mesurée.</li>
+    </ul>
+  </div>
+  <h3>Ce que ce modèle ne fait pas</h3>
+  <ul>
+    <li>Il ne chiffre pas le projet&nbsp;: aucun prix de marché n'y figure, et un cahier des charges sans besoin précis ne se chiffre pas honnêtement.</li>
+    <li>Il ne choisit pas la technologie. Il décrit le besoin, pas la solution.</li>
+  </ul>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 2</div>
+  <h2>Acheter ou faire développer&nbsp;: le test</h2>
+  <p class="lede">Ma règle&nbsp;: achetez par défaut. Faites développer quand l'achat ne tient pas.</p>
+  <p>Une application métier est un logiciel qui gère le cœur de l'activité&nbsp;: il connaît les objets de votre métier (un devis, un chantier, une intervention, un ordre de fabrication) et applique vos règles (barème, circuit de validation, délai). Pour savoir si un de vos outils en est une, posez deux questions. Manipule-t-il les objets de votre activité, et pas seulement des fichiers ou des contacts&nbsp;? Applique-t-il une règle à vous, par exemple «&nbsp;pas de facture de chantier avant la réception des travaux&nbsp;»&nbsp;? Deux oui&nbsp;: c'est une application métier. <span class="tag">Pratique</span></p>
+  <table>
+    <thead><tr><th style="width:44%">Faites développer si…</th><th style="width:28%">Votre cas</th><th style="width:28%">Remarque</th></tr></thead>
+    <tbody>
+      <tr><td>☐ Le process est propre à votre métier, aucun logiciel du marché ne le porte tel quel.</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>☐ L'outil doit se brancher à vos autres logiciels (facturation, CRM, comptabilité, messagerie).</td><td class="fill"></td><td class="fill"></td></tr>
+      <tr><td>☐ Le contournement (exports, ressaisies, tableur à côté) coûte plus que la construction.</td><td class="fill"></td><td class="fill"></td></tr>
+    </tbody>
+  </table>
+  <p>Si aucune case n'est cochée, regardez d'abord un logiciel du marché ou une plateforme sans code, comme Power Apps. Si une ou deux le sont, faites chiffrer les deux options sur le même cahier des charges. <span class="tag">Pratique</span></p>
+  <div class="box">
+    <p><strong>Le tableur qui fait office de planning</strong> tient lieu d'application sans en avoir les garde-fous&nbsp;: pas de droits par personne, pas de contrôle de saisie, pas d'historique fiable. C'est souvent le premier candidat au remplacement. <span class="tag">Pratique</span></p>
+  </div>
+  <p class="small muted">Dans l'usage, «&nbsp;application métier&nbsp;», «&nbsp;logiciel métier&nbsp;» et «&nbsp;applicatif métier&nbsp;» désignent la même chose. Certains éditeurs réservent «&nbsp;logiciel métier&nbsp;» au produit vendu à toute une profession&nbsp;: la nuance n'est pas fixée.</p>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 3</div>
+  <h2>Rubriques 1 à 3&nbsp;: contexte, objets, règles</h2>
+  <h3>1. Contexte et objectif</h3>
+  <div class="fillbox"><b>Ce que l'on fait aujourd'hui, avec quels outils, et ce qui ne va plus (cas concrets)</b></div>
+  <div class="fillbox"><b>Ce que l'application doit permettre en une phrase. Comment saurez-vous qu'elle a réussi&nbsp;?</b></div>
+  <h3>2. Les objets de votre métier</h3>
+  <p>Un objet est une chose que vous suivez&nbsp;: un chantier, un client, une intervention, un devis. Pour chacun, listez ce que vous devez en savoir.</p>
+  <table>
+    <thead><tr><th style="width:20%">Objet</th><th style="width:36%">Informations à conserver</th><th style="width:22%">États possibles</th><th style="width:22%">Qui le crée&nbsp;?</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+  <h3>3. Les règles métier</h3>
+  <p>C'est la rubrique la plus précieuse et la plus oubliée. Une règle s'écrit comme une phrase testable&nbsp;: «&nbsp;pas de facture de chantier avant la réception des travaux&nbsp;». Récupérez-les auprès de ceux qui font le travail, pas dans les manuels.</p>
+  <table>
+    <thead><tr><th style="width:50%">Règle</th><th style="width:25%">Exception connue</th><th style="width:25%">Qui peut déroger&nbsp;?</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 4</div>
+  <h2>Rubriques 4 à 6&nbsp;: utilisateurs, parcours, intégrations</h2>
+  <h3>4. Utilisateurs et droits</h3>
+  <table>
+    <thead><tr><th style="width:24%">Profil</th><th style="width:12%">Nombre</th><th style="width:34%">Ce qu'il fait dans l'application</th><th style="width:30%">Ce qu'il ne doit pas voir ni modifier</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+  <h3>5. Parcours et écrans essentiels</h3>
+  <p>Décrivez trois parcours de bout en bout, du déclencheur au résultat&nbsp;: «&nbsp;le technicien clôt une intervention et la facture se prépare&nbsp;». Ne dessinez pas d'écran&nbsp;: dites ce que la personne veut faire et ce qui l'en empêche aujourd'hui.</p>
+  <div class="fillbox"><b>Parcours 1</b></div>
+  <div class="fillbox"><b>Parcours 2</b></div>
+  <div class="fillbox"><b>Parcours 3</b></div>
+  <h3>6. Intégrations</h3>
+  <table>
+    <thead><tr><th style="width:28%">Logiciel à relier</th><th style="width:26%">Ce qui circule</th><th style="width:20%">Sens</th><th style="width:26%">Accès (API, export, rien)</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 5</div>
+  <h2>Rubriques 7 à 10&nbsp;: reprise, sécurité, propriété, recette</h2>
+  <h3>7. Reprise des données existantes</h3>
+  <div class="fillbox"><b>Où sont les données aujourd'hui (tableurs, logiciels, papier), qui les tient à jour, dans quel état</b></div>
+  <ul class="check">
+    <li>Les doublons et les champs libres du tableur sont repérés avant la reprise, pas après.</li>
+    <li>Une personne valide l'import sur un échantillon de cas réels.</li>
+    <li>L'ancien outil reste consultable en lecture jusqu'à validation complète.</li>
+  </ul>
+  <h3>8. Sécurité et données personnelles</h3>
+  <ul class="check">
+    <li>Les données personnelles de l'application sont listées (clients, salariés, sous-traitants) et la base légale est écrite.</li>
+    <li>Les droits sont donnés par profil, pas par habitude. Un départ de l'entreprise coupe l'accès le jour même.</li>
+    <li>L'hébergement est connu&nbsp;: où sont les données, chez qui, avec quel contrat de sous-traitance.</li>
+    <li>Les sauvegardes sont décrites, et une restauration a été testée une fois.</li>
+  </ul>
+  <h3>9. Propriété et réversibilité</h3>
+  <p>Ce que vous ne mettez pas par écrit se négocie mal en cas de désaccord. Trois exigences simples, non négociables dans ma pratique&nbsp;: <span class="tag">Pratique</span></p>
+  <ul class="check">
+    <li>Les données et les clés d'accès sont à votre nom, chez un hébergeur que vous contrôlez.</li>
+    <li>Le code source et la documentation vous sont remis, ou, pour un outil du marché, vous pouvez exporter toutes vos données dans un format ouvert.</li>
+    <li>Le prestataire qui disparaît ne doit rien emporter&nbsp;: un tiers doit pouvoir reprendre la maintenance.</li>
+  </ul>
+  <h3>10. Recette&nbsp;: quand l'application est-elle acceptée&nbsp;?</h3>
+  <p>Écrivez des critères que l'on peut vérifier. Chaque règle métier de la rubrique 3 devient un cas de test, avec un résultat attendu.</p>
+  <table>
+    <thead><tr><th style="width:44%">Cas de test (règle ou parcours)</th><th style="width:36%">Résultat attendu</th><th style="width:20%">Validé par</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 6</div>
+  <h2>Pilotage, questions au prestataire, pièces à joindre</h2>
+  <h3>Le déroulé à exiger</h3>
+  <ol class="steps">
+    <li><strong>Cadrage écrit</strong> à partir de ce document, relu par les utilisateurs.</li>
+    <li><strong>Maquette validée avant développement.</strong> Les utilisateurs la parcourent sur leurs trois parcours.</li>
+    <li><strong>Livraison par étapes,</strong> chaque étape recettée sur les cas de test de la rubrique 10.</li>
+    <li><strong>Reprise des données</strong> testée sur un échantillon, puis sur le total.</li>
+    <li><strong>Mise en service accompagnée,</strong> avec un référent interne désigné. Une application sans référent s'éteint.</li>
+  </ol>
+  <h3>Neuf questions à poser à un prestataire ou à un éditeur</h3>
+  <ul class="check">
+    <li>Qui détient le code, les données et l'hébergement à la fin du contrat&nbsp;?</li>
+    <li>Puis-je exporter toutes mes données, dans quel format, à quelle condition&nbsp;?</li>
+    <li>Que se passe-t-il si vous arrêtez votre activité&nbsp;?</li>
+    <li>Comment se règle un désaccord sur la recette&nbsp;?</li>
+    <li>Qui tient les règles métier à jour quand elles changent&nbsp;?</li>
+    <li>Quelles intégrations sont comprises, lesquelles sont en option&nbsp;?</li>
+    <li>Comment sont gérées les licences&nbsp;: par utilisateur, par module, par volume&nbsp;?</li>
+    <li>Où sont les données, chez quel sous-traitant, et avec quel contrat&nbsp;?</li>
+    <li>Pouvez-vous me montrer un cas semblable au mien, et en parler avec son client&nbsp;?</li>
+  </ul>
+  <p class="small muted">Pour Power Apps, la documentation de Microsoft décrit la plateforme et ses licences&nbsp;: lisez-la à la date de votre décision, ces conditions évoluent.</p>
+  <h3>Pièces à joindre au cahier des charges</h3>
+  <ul>
+    <li>Le tableur ou l'outil actuel, tel qu'il est utilisé, avec des données réelles anonymisées.</li>
+    <li>Trois documents types&nbsp;: devis, bon d'intervention, facture, selon votre activité.</li>
+    <li>Trois cas qui ont mal tourné, avec ce qui s'est passé.</li>
+    <li>La liste des logiciels à relier et les accès existants.</li>
+  </ul>
+
+</section>
+
+<section class="page">
+
+  <h3>Sources</h3>
+  <ul class="small">
+    <li>Académie de Nancy-Metz, «&nbsp;Les applications métiers&nbsp;: Prestashop et Odoo&nbsp;» (8 mai 2024)&nbsp;; Appvizer, «&nbsp;Le Top 3 des plateformes aPaaS pour créer son application métier&nbsp;» (21 mai 2019)&nbsp;; Lonestone, «&nbsp;Application métier&nbsp;: définition, exemples et cas d'usage&nbsp;» (15 septembre 2025). Ces pages ont quelques années&nbsp;: les offres citées ont pu changer, pas la définition.</li>
+    <li>Microsoft Learn, «&nbsp;Qu'est-ce que Power Apps&nbsp;?&nbsp;» (3 décembre 2026) et FAQ sur les licences Power Platform (2 décembre 2026).</li>
+  </ul>
+  <p class="small muted">La règle «&nbsp;acheter par défaut&nbsp;», le test du chapitre 2 et les exigences de réversibilité sont la lecture de Waimia, non mesurée.</p>
+
+  <div class="end" style="margin-top:16pt">
+    <div class="kicker" style="color:#D96A47">Waimia · studio IA pour PME</div>
+    <h2>Passer de votre tableur à un cahier des charges.</h2>
+    <p>L'audit de 45 minutes est gratuit et sans engagement. On regarde le circuit que votre outil actuel ne tient plus, et on vous dit s'il faut le corriger, prendre un outil du marché ou développer sur mesure. Si rien ne vaut le coup, on vous le dit.</p>
+    <p><strong>Réserver l'audit gratuit&nbsp;:</strong> <a href="https://waimia.com/audit-ia-pme">waimia.com/audit-ia-pme</a></p>
+  </div>
+</section>
+</body>
+</html>
