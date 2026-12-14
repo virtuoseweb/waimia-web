@@ -7,7 +7,7 @@
   "description_en": "Custom business application agency for SMBs, wired to your tools. Scoping sprint €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days.",
   "slug": "applications-internes",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
   "category": "applications",
   "tags": [
     "application-metier-interne",
@@ -24,8 +24,8 @@
   },
   "faq_fr": [
     {
-      "q": "Combien coûte une application métier sur mesure ?",
-      "a": "Le prix n'est pas posé à l'avance : il suit le temps de projet. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. Il fixe le périmètre, le délai et le temps estimé de la réalisation, qui se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure."
+      "q": "Combien coûte une application métier sur mesure, et par où commencer ?",
+      "a": "Le prix n'est pas posé à l'avance : il suit le temps de projet. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. Il fixe le périmètre, le délai et le temps estimé de la réalisation, qui se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure. On commence par le sprint de cadrage."
     },
     {
       "q": "Développement logiciel sur mesure : combien de temps ?",
@@ -33,27 +33,19 @@
     },
     {
       "q": "Application métier ou logiciel du marché : comment choisir ?",
-      "a": "Achetez un logiciel du marché quand votre process est standard. Faites développer quand vous contournez l'outil tous les jours, quand vous payez une majorité de fonctions que personne n'utilise, ou quand votre process est précisément ce qui vous distingue."
+      "a": "Achetez un logiciel du marché quand votre process est standard. Faites développer quand vous contournez l'outil tous les jours, quand vous payez une majorité de fonctions que personne n'utilise, ou quand votre process est précisément ce qui vous distingue. Pour comparer le coût, mettez les deux sur 36 mois : côté sur mesure, le sprint de cadrage, le temps de réalisation à {{prix.horaire}} € HT de l'heure et l'hébergement sur vos comptes ; côté marché, l'abonnement plus le temps perdu à contourner l'outil."
     },
     {
       "q": "À qui appartient le code de l'application ?",
       "a": "Le code vous appartient : il vit dans un dépôt à votre nom, avec l'hébergement et la base de données sur vos comptes. La documentation suffit à un autre développeur pour reprendre l'application sans nous."
     },
     {
-      "q": "Peut-on développer un CRM sur mesure ?",
-      "a": "Oui, quand votre cycle de vente ne rentre dans aucun CRM standard. Le plus souvent, configurer et automatiser un CRM existant coûte moins cher : c'est le sujet de notre offre d'automatisation CRM."
-    },
-    {
       "q": "Application métier et RGPD : qu'est-ce qui est prévu ?",
       "a": "Droits d'accès par rôle, historique des modifications, sauvegardes, hébergement de votre choix. Nous livrons aussi le schéma des données personnelles traitées, prêt pour votre registre."
     },
     {
-      "q": "Logiciel sur mesure : quel coût sur trois ans, comparé à un logiciel du marché ?",
-      "a": "Mettez les deux sur 36 mois. Côté sur mesure : le sprint de cadrage ({{prix.sprint}} € HT, déduit du projet signé sous 30 jours), puis le temps de réalisation à {{prix.horaire}} € HT de l'heure, avec l'hébergement sur vos comptes. Côté logiciel du marché : l'abonnement de l'éditeur, selon sa formule, plus le temps perdu à contourner l'outil. Le sur-mesure ne gagne que si ce contournement coûte cher ou si le process vous distingue."
-    },
-    {
-      "q": "Application métier sur mesure : par où commencer, et pour quel budget ?",
-      "a": "Par le sprint de cadrage : {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. Il fixe le périmètre de la première version, donc le délai, et livre un premier workflow prototypé et testé. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, comme les évolutions suivantes."
+      "q": "Peut-on développer un CRM sur mesure ?",
+      "a": "Oui, quand votre cycle de vente ne rentre dans aucun CRM standard. Le plus souvent, configurer et automatiser un CRM existant coûte moins cher : c'est le sujet de notre offre d'automatisation CRM."
     },
     {
       "q": "Application métier ou logiciel métier sur mesure : y a-t-il une différence ?",
@@ -62,8 +54,8 @@
   ],
   "faq_en": [
     {
-      "q": "How much does a custom business application cost?",
-      "a": "The price is not set in advance: it follows the project time. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. It fixes the scope, the timeline and the estimated build time, which is then quoted at €{{prix.horaire}} per hour excl. VAT."
+      "q": "How much does a custom business application cost, and where to start?",
+      "a": "The price is not set in advance: it follows the project time. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. It fixes the scope, the timeline and the estimated build time, which is then quoted at €{{prix.horaire}} per hour excl. VAT. We start with the scoping sprint."
     },
     {
       "q": "Custom software development: how long does it take?",
@@ -71,31 +63,23 @@
     },
     {
       "q": "Business application or off-the-shelf software: how to choose?",
-      "a": "Buy off-the-shelf software if your process is standard. Build if you work around the tool every day, pay for a majority of unused features, or the process is a specificity that sets you apart."
+      "a": "Buy off-the-shelf software if your process is standard. Build if you work around the tool every day, pay for a majority of unused features, or the process is a specificity that sets you apart. To compare costs, put both over 36 months: custom means the scoping sprint, the build time at €{{prix.horaire}} excl. VAT an hour and hosting on your accounts; off-the-shelf means the subscription plus the time lost working around the tool."
     },
     {
       "q": "Who owns the application code?",
       "a": "You do. The code is in a repository in your name, hosting and database are on your accounts. The documentation lets another developer take the application over."
     },
     {
-      "q": "Can you build a custom CRM?",
-      "a": "Yes, when your sales cycle fits no standard CRM. In most cases it is cheaper to configure and automate an existing CRM: see the CRM automation page."
-    },
-    {
       "q": "Business application and GDPR: what is planned?",
       "a": "Role-based access rights, a change history, backups and hosting of your choice. We provide the schema of personal data processed for your register."
     },
     {
-      "q": "Custom software: what does it cost over three years, compared with off-the-shelf software?",
-      "a": "Put both over 36 months. Custom: the scoping sprint (€{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days), then the build time at €{{prix.horaire}} excl. VAT an hour, with hosting staying on your accounts. Off-the-shelf: the vendor's subscription, on its plan, plus the time spent working around the tool. Custom only wins if the workaround is costly or the process sets you apart."
-    },
-    {
-      "q": "Custom business application: where to start, and on what budget?",
-      "a": "With the scoping sprint: €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. It sets the scope of the first version, hence the timeline, and delivers a first workflow prototyped and tested. The build is then quoted at €{{prix.horaire}} excl. VAT an hour, like later changes."
+      "q": "Can you build a custom CRM?",
+      "a": "Yes, when your sales cycle fits no standard CRM. In most cases it is cheaper to configure and automate an existing CRM: see the CRM automation page."
     },
     {
       "q": "Business application or custom business software: is there a difference?",
-      "a": "In practice, no: both mean software designed for one company's process, as opposed to standard software sold to everyone. \"Application\" stresses the tool your teams open every day, \"software\" the whole: data, permissions, connections. This page describes what Waimia builds under either name."
+      "a": "In practice, no: both mean software designed for one company's process, as opposed to standard software sold to everyone. \"Application\" stresses the tool your teams open every day, \"software\" the whole: data, permissions, connections. Waimia builds the same thing under either name."
     }
   ],
   "sections": [
@@ -112,16 +96,12 @@
       "kicker_en": "§ Custom business application",
       "h1_fr": "Agence de logiciel métier : application <i class=\"acc\">sur mesure</i>",
       "h1_en": "Business application and <i class=\"acc\">bespoke</i> software",
-      "lede_fr": "Waimia est une agence de logiciel métier : nous construisons une application métier sur mesure pour un seul process (suivi de chantiers, portail client), branchée à vos données, code source remis. Le sprint de cadrage coûte {{prix.sprint}} € HT, déduit du projet signé sous 30 jours.",
-      "lede_en": "Waimia builds custom business applications for SMBs and mid-size companies: software for a single process (site tracking, client portal), wired to your data, source code handed over. The scoping sprint costs €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days.",
+      "lede_fr": "Agence de logiciel métier, nous construisons une application sur mesure pour un seul process. Sprint de cadrage à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours.",
+      "lede_en": "A custom business software agency, we build a bespoke application for a single process. Scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days.",
       "badges": [
         {
           "label_fr": "Un process, un outil",
           "label_en": "One process, one tool"
-        },
-        {
-          "label_fr": "Accès par rôle",
-          "label_en": "Role-based access"
         },
         {
           "label_fr": "Branché à vos données",
@@ -143,7 +123,235 @@
         "label_en": "How the audit works",
         "href": "/audit-ia-pme#site-web-logiciel",
         "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon",
+        "line_fr": "Je ne recommande le sur-mesure que lorsque le process est spécifique et qu'il compte pour votre activité.",
+        "line_en": "I only recommend custom software when the process is specific and matters to your business."
       }
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ In short",
+      "metrics": [
+        {
+          "value": "{{prix.sprint}} € HT",
+          "label_fr": "le sprint de cadrage, à prix fixe, déduit du projet signé sous 30 jours",
+          "label_en": "the scoping sprint, fixed price, deducted from the project if you sign within 30 days",
+          "emphasis": true
+        },
+        {
+          "value": "Fixé au cadrage",
+          "label_fr": "le délai de la réalisation : il s'écrit à la fin du sprint, avant votre signature",
+          "label_en": "the timeline for the build: it is written down at the end of the sprint, before you sign",
+          "emphasis": false
+        },
+        {
+          "value": "Votre hébergement",
+          "label_fr": "l'application tourne sur vos comptes",
+          "label_en": "the application runs on your accounts",
+          "emphasis": false
+        },
+        {
+          "value": "À vous",
+          "label_fr": "code source, base de données, documentation",
+          "label_en": "source code, database, documentation",
+          "emphasis": false
+        }
+      ],
+      "link_label_fr": "Application métier : définition, exemples et comment décider",
+      "link_label_en": "Business application: definition, examples and how to decide",
+      "link_href": "/blog/application-metier-exemples-pme#decider-logiciel-ou-sur-mesure"
+    },
+    {
+      "type": "definition-extract",
+      "background": "paper",
+      "kicker_fr": "§ Définition",
+      "kicker_en": "§ Definition",
+      "statement_fr": "Une <i class=\"acc\">application métier sur mesure</i> est un logiciel taillé pour une entreprise précise, à l'inverse d'un logiciel standard vendu à tous. Elle reprend vos étapes, vos rôles et votre vocabulaire, range les données dans une base structurée et se branche à vos autres outils par API.",
+      "statement_en": "A <i class=\"acc\">custom business application</i> is software designed for how one specific company works, as opposed to standard software sold to everyone. It follows your steps, roles and vocabulary, stores data in a structured database and connects to your other tools through APIs.",
+      "pills": [
+        {
+          "label_fr": "Sur mesure",
+          "label_en": "Custom"
+        },
+        {
+          "label_fr": "Base de données structurée",
+          "label_en": "Structured database"
+        },
+        {
+          "label_fr": "Droits par rôle",
+          "label_en": "Role-based rights"
+        },
+        {
+          "label_fr": "Historique des modifications",
+          "label_en": "Change history"
+        }
+      ],
+      "specs": [
+        {
+          "label_fr": "Application web",
+          "label_en": "Web application"
+        },
+        {
+          "label_fr": "API vers CRM et facturation",
+          "label_en": "APIs to CRM and invoicing"
+        },
+        {
+          "label_fr": "Sauvegardes",
+          "label_en": "Backups"
+        },
+        {
+          "label_fr": "Fonctions IA si utiles",
+          "label_en": "AI features where useful"
+        }
+      ]
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper-3",
+      "kicker_fr": "§ Ce que nous livrons",
+      "kicker_en": "§ What we deliver",
+      "title_fr": "Ce que nous livrons, et ce qui vous reste",
+      "title_en": "What we deliver, and what stays with you",
+      "lead_fr": "L'application vous appartient, et un autre développeur peut la reprendre.",
+      "lead_en": "You own the application. Another developer can take it over.",
+      "items": [
+        {
+          "title_fr": "Une application web",
+          "title_en": "A web application",
+          "body_fr": "Accessible depuis un navigateur, avec des écrans conçus pour vos étapes réelles : saisir, valider, suivre, exporter.",
+          "body_en": "Accessible from a browser, with screens designed for your actual steps: enter, validate, track, export.",
+          "format_fr": "APPLICATION",
+          "format_en": "APPLICATION"
+        },
+        {
+          "title_fr": "Accès par rôle et historique",
+          "title_en": "Role-based access and history",
+          "body_fr": "Droits d'accès par rôle, modifications horodatées et attribuées, sauvegardes.",
+          "body_en": "Role-based access rights, timestamped and attributed changes, backups.",
+          "format_fr": "DROITS",
+          "format_en": "RIGHTS"
+        },
+        {
+          "title_fr": "Vos données reprises",
+          "title_en": "Your data taken over",
+          "body_fr": "Les données de vos fichiers existants sont reprises, et nettoyées au passage.",
+          "body_en": "The data in your existing files is taken over and cleaned on the way.",
+          "format_fr": "DONNÉES",
+          "format_en": "DATA"
+        },
+        {
+          "title_fr": "Le code source",
+          "title_en": "The source code",
+          "body_fr": "Dans un dépôt à votre nom, avec l'historique complet.",
+          "body_en": "In a repository in your name, with the full history.",
+          "format_fr": "CODE",
+          "format_en": "CODE"
+        },
+        {
+          "title_fr": "La base et l'hébergement",
+          "title_en": "The database and hosting",
+          "body_fr": "Sur vos comptes : vous réglez l'hébergeur directement, sans intermédiaire.",
+          "body_en": "On your accounts: you pay the host directly, with no middleman.",
+          "format_fr": "INFRA",
+          "format_en": "INFRA"
+        },
+        {
+          "title_fr": "La documentation",
+          "title_en": "The documentation",
+          "body_fr": "Guide utilisateur, schéma des données et procédure de mise à jour.",
+          "body_en": "User guide, data schema and update procedure.",
+          "format_fr": "DOC",
+          "format_en": "DOC"
+        }
+      ]
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "reveal_mode": "cursor",
+      "fig_num": "Fig. 02",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Work",
+      "spec_fr": "Réalisations · cas clients publiés",
+      "spec_en": "Work · published client cases",
+      "h2_fr": "Deux livraisons sur mesure déjà publiées",
+      "h2_en": "Two custom deliveries already published",
+      "case_label_fr": "CAS",
+      "case_label_en": "CASE",
+      "sector_label_fr": "Secteur · Durée",
+      "sector_label_en": "Sector · Duration",
+      "impact_label_fr": "Ce que dit la fiche",
+      "impact_label_en": "What the case page says",
+      "cases": [
+        {
+          "ref": "cases/les-carnets-de-montpellier"
+        },
+        {
+          "ref": "cases/amploi"
+        }
+      ],
+      "all_label_fr": "Voir toutes les réalisations →",
+      "all_label_en": "See all work →",
+      "all_href": "/cas-clients"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "§ Méthode et délais",
+      "kicker_en": "§ Method and lead times",
+      "h2_fr": "De l'audit à la première version : comment se passe un projet",
+      "h2_en": "From the audit to the first version: how a project runs",
+      "intro_fr": "Le délai de la réalisation s'écrit à la fin du sprint de cadrage, avant que vous signiez.",
+      "intro_en": "The timeline for the build is written down at the end of the scoping sprint, before you sign.",
+      "steps": [
+        {
+          "title_fr": "Audit gratuit",
+          "title_en": "Free audit",
+          "meta_fr": "45 minutes, en visio",
+          "meta_en": "45 minutes, on a call",
+          "body_fr": "On regarde le circuit que votre outil actuel ne tient plus. Vous repartez avec un ou deux chantiers classés et un avis net : faire, attendre ou ne pas faire.",
+          "body_en": "We look at the process your current tool no longer handles. You leave with one or two ranked projects and a clear opinion: do it, wait, or don't."
+        },
+        {
+          "title_fr": "Sprint de cadrage",
+          "title_en": "Scoping sprint",
+          "meta_fr": "10 h · {{prix.sprint}} € HT, prix fixe",
+          "meta_en": "10 h · €{{prix.sprint.en}} excl. VAT, fixed price",
+          "body_fr": "Le périmètre de la première version est écrit, écran par écran, et le délai de la réalisation fixé. Un premier workflow est prototypé et testé.",
+          "body_en": "The scope of the first version is written down, screen by screen, and the timeline for the build is set. A first workflow is prototyped and tested."
+        },
+        {
+          "title_fr": "Première version",
+          "title_en": "First version",
+          "meta_fr": "Délai fixé au sprint",
+          "meta_en": "Timeline set at the sprint",
+          "body_fr": "Une version utilisable sur un périmètre volontairement étroit : l'écran qui fait le plus défaut. Les utilisateurs participent dès les maquettes.",
+          "body_en": "A usable version on a deliberately narrow scope: the screen you miss the most. Users take part from the mockups."
+        },
+        {
+          "title_fr": "Écrans suivants",
+          "title_en": "Next screens",
+          "meta_fr": "Par ordre d'utilité constatée",
+          "meta_en": "In order of observed usefulness",
+          "body_fr": "Chaque ajout est estimé en heures, puis validé avant d'être construit, à {{prix.horaire}} € HT de l'heure.",
+          "body_en": "Each addition is estimated in hours, then approved before it is built, at €{{prix.horaire}} excl. VAT an hour."
+        },
+        {
+          "title_fr": "Remise",
+          "title_en": "Handover",
+          "meta_fr": "À la livraison",
+          "meta_en": "On delivery",
+          "body_fr": "Code, base de données et documentation vous sont remis : un autre développeur peut reprendre l'application sans nous.",
+          "body_en": "Code, database and documentation are handed over to you: another developer can take the application over without us."
+        }
+      ]
     },
     {
       "type": "pricing-cards",
@@ -152,14 +360,14 @@
       "kicker_en": "§ The path and its prices",
       "h2_fr": "Combien coûte une application métier sur mesure",
       "h2_en": "How much does a custom business application cost",
-      "lede_fr": "Un parcours, deux prix. L'audit est gratuit et le sprint de cadrage est à prix fixe. La réalisation se chiffre sur devis : le prix suit le temps de projet, estimé avec vous et validé avant que nous commencions, et le délai se fixe au sprint.",
-      "lede_en": "One path, two prices. The audit is free and the scoping sprint is fixed-price. The build is quoted: the price follows the project time, estimated with you and approved before we start, and the timeline is set at the sprint.",
+      "lede_fr": "Un parcours, deux prix. L'audit est gratuit, le sprint de cadrage à prix fixe. La réalisation se chiffre sur devis, au temps de projet estimé avec vous.",
+      "lede_en": "One path, two prices. The audit is free and the scoping sprint is fixed-price. The build is quoted, on the project time estimated with you.",
       "tiers": [
         {
           "name_fr": "Audit IA",
           "name_en": "AI audit",
           "price": "Gratuit",
-          "period_fr": "45 min · visio",
+          "period_fr": "45 min · visio",
           "period_en": "45 min · video call",
           "features_fr": [
             "45 minutes en visio, gratuit et sans engagement",
@@ -244,8 +452,8 @@
       "kicker_en": "§ What you already rent",
       "h2_fr": "Un logiciel sur mesure vous paraît cher ? Additionnez d'abord ce que vous louez.",
       "h2_en": "Does custom software sound expensive? First add up what you rent.",
-      "lede_fr": "Les abonnements logiciels se paient chaque mois et ne vous laissent rien. Les heures passées à recopier d'un outil à l'autre non plus. Mettez vos chiffres : le calcul court sur cinq ans.",
-      "lede_en": "Software subscriptions are paid every month and leave you nothing. Neither do the hours spent retyping from one tool to another. Enter your figures: the calculation runs over five years.",
+      "lede_fr": "Les abonnements se paient chaque mois et ne vous laissent rien. Les heures de ressaisie non plus. Mettez vos chiffres : le calcul court sur cinq ans.",
+      "lede_en": "Subscriptions are paid every month and leave you nothing. So do the hours of retyping. Enter your figures: the calculation runs over five years.",
       "inputs": [
         {
           "key": "abonnements",
@@ -330,303 +538,27 @@
         }
       ],
       "horizon_years": 5,
-      "offer_fr": "En face, la construction se paie une fois : un sprint de cadrage à {{prix.sprint}} € HT, puis la réalisation sur devis, à {{prix.horaire}} € HT de l'heure. Le code, la base de données et la documentation vous sont remis.",
+      "offer_fr": "En face, la construction se paie une fois : un sprint de cadrage à {{prix.sprint}} € HT, puis la réalisation sur devis, à {{prix.horaire}} € HT de l'heure. Le code, la base de données et la documentation vous sont remis.",
       "offer_en": "Opposite, the build is paid once: a scoping sprint at €{{prix.sprint.en}} excl. VAT, then the build on quote, at €{{prix.horaire}} excl. VAT per hour of work. The code, the database and the documentation are handed over to you."
     },
     {
-      "type": "proof-bar",
-      "background": "paper",
-      "kicker_fr": "§ En bref",
-      "kicker_en": "§ In short",
-      "metrics": [
-        {
-          "value": "{{prix.sprint}} € HT",
-          "label_fr": "le sprint de cadrage, à prix fixe, déduit du projet signé sous 30 jours",
-          "label_en": "the scoping sprint, fixed price, deducted from the project if you sign within 30 days",
-          "emphasis": true
-        },
-        {
-          "value": "Fixé au cadrage",
-          "label_fr": "le délai de la réalisation : il s'écrit à la fin du sprint, avant votre signature",
-          "label_en": "the timeline for the build: it is written down at the end of the sprint, before you sign",
-          "emphasis": false
-        },
-        {
-          "value": "Votre hébergement",
-          "label_fr": "l'application tourne sur vos comptes",
-          "label_en": "the application runs on your accounts",
-          "emphasis": false
-        },
-        {
-          "value": "À vous",
-          "label_fr": "code source, base de données, documentation",
-          "label_en": "source code, database, documentation",
-          "emphasis": false
-        }
-      ]
-    },
-    {
-      "type": "definition-extract",
-      "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
-      "statement_fr": "Une <i class=\"acc\">application métier sur mesure</i> est un logiciel taillé pour une entreprise précise, à l'inverse d'un logiciel standard vendu à tous. Elle reprend vos étapes, vos rôles et votre vocabulaire, range les données dans une base structurée et se branche à vos autres outils par API.",
-      "statement_en": "A <i class=\"acc\">custom business application</i> is software designed for how one specific company works, as opposed to standard software sold to everyone. It follows your steps, roles and vocabulary, stores data in a structured database and connects to your other tools through APIs.",
-      "pills": [
-        {
-          "label_fr": "Sur mesure",
-          "label_en": "Custom"
-        },
-        {
-          "label_fr": "Base de données structurée",
-          "label_en": "Structured database"
-        },
-        {
-          "label_fr": "Droits par rôle",
-          "label_en": "Role-based rights"
-        },
-        {
-          "label_fr": "Historique des modifications",
-          "label_en": "Change history"
-        }
-      ],
-      "specs": [
-        {
-          "label_fr": "Application web",
-          "label_en": "Web application"
-        },
-        {
-          "label_fr": "API vers CRM et facturation",
-          "label_en": "APIs to CRM and invoicing"
-        },
-        {
-          "label_fr": "Sauvegardes",
-          "label_en": "Backups"
-        },
-        {
-          "label_fr": "Fonctions IA si utiles",
-          "label_en": "AI features where useful"
-        }
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "figures": [
-        {
-          "src": "/images/illustrations/ds/applications-internes-v3-feuille-tiree-paper.webp",
-          "alt_fr": "Illustration : quatre personnes tirent les bords d'une même grande feuille, qui se déchire au milieu",
-          "alt_en": "Illustration: four people pull the edges of the same large sheet, which tears down the middle",
-          "side": "right"
-        }
-      ],
-      "html_fr": "<h2>Quand un tableur ne suffit plus</h2>\n<p>Les signes sont toujours les mêmes. Plusieurs personnes modifient le fichier en même temps et écrasent le travail des autres. Trois versions circulent, toutes « à jour ». Une formule cassée fausse les totaux sans que personne le voie. Et le fichier contient des données que tout le monde ne devrait pas lire. À ce stade, le tableur joue le rôle d'un logiciel sans en avoir les garde-fous : droits d'accès, historique, contrôles de saisie.</p>\n<p>Si votre problème est plutôt un logiciel métier ancien que vous hésitez à garder, à réécrire ou à remplacer, lisez notre <a href=\"/ressources/guides/refonte-logiciel-metier\">guide de la refonte d'un logiciel métier</a>.</p>\n<h2>Développement logiciel sur mesure : ce que nous construisons</h2>\n<p>Une application web, accessible depuis un navigateur, avec des écrans conçus pour vos étapes réelles : saisir, valider, suivre, exporter. Les formes les plus courantes sont le portail client, le back-office de commandes ou d'interventions, le suivi de dossiers et le <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">CRM sur mesure</a>, quand votre cycle de vente ne rentre dans aucun outil standard. Nous reprenons les données de vos fichiers existants et les nettoyons au passage. Côté sur-mesure, le <a href=\"/cas-clients/amploi\">cas client Amploi</a> montre une livraison en six semaines : un site marketing éditable en glisser-déposer, dont les demandes arrivent dans HubSpot.</p>\n<p>Nous développons avec l'assistance de modèles d'IA, ce qui raccourcit la construction. Le cadrage, lui, ne se comprime pas : décider ce que l'outil doit faire reste un travail humain, mené avec la personne qui fait le métier.</p>\n<h2>Les déclinaisons</h2>\n<p>Trois formes reviennent le plus souvent. Le <a href=\"/services/mvp-saas\">développement de MVP SaaS</a> pour un produit vendu à un marché, avec inscription et paiement. Le <a href=\"/services/portail-client\">portail client sur mesure</a>, où vos clients suivent leurs dossiers et leurs documents. Le <a href=\"/services/back-office-sur-mesure\">back-office sur mesure</a>, qui remplace tableurs et ressaisies dans votre équipe. Pour un projet plus large que l'outil interne, voyez le <a href=\"/services/developpement-sur-mesure\">développement sur mesure</a> ; pour un cœur de gestion, l'<a href=\"/services/erp-crm-sur-mesure\">ERP et CRM sur mesure</a>. Si c'est le pilotage qui manque, passez par le <a href=\"/services/donnees-reporting\">tableau de bord automatisé</a>. Et si vous hésitez sur ce qu'il faut tester d'abord, <a href=\"/blog/poc-ou-mvp-differences-pme\">POC ou MVP</a> compare ce que chacun teste, coûte et prend de temps.</p>\n<h2>Développer ou acheter</h2>\n<p>Si un logiciel du marché couvre votre besoin sans contournement, achetez-le : ce sera moins cher. Je ne recommande le sur-mesure que lorsque le process est spécifique et qu'il compte pour votre activité. La méthode de décision est détaillée dans <a href=\"/blog/applications-internes-build-vs-buy-pme\">développer ou acheter une application interne</a>, et, pour un CRM, le <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">comparatif CRM sur mesure ou CRM du marché</a> chiffre les deux sur trois ans. Et s'il s'agit seulement de faire circuler des données entre deux outils existants, une <a href=\"/services/automatisations\">automatisation</a> suffit.</p>\n<h2>Combien de temps</h2>\n<p>Nous livrons une première version utilisable sur un périmètre volontairement étroit, fixé au sprint de cadrage : l'écran qui fait le plus défaut. Les écrans suivants s'ajoutent ensuite, par ordre d'utilité constatée.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Le périmètre qui enfle : nous le fixons par écrit avant de commencer, et chaque ajout est estimé en heures puis validé avant d'être construit. L'outil que personne n'adopte : les utilisateurs participent dès les maquettes. La dépendance au prestataire : code, base et documentation vous sont remis, et un autre développeur peut reprendre. Les projets <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a> (abonnements et espace membre) et <a href=\"/cas-clients/balzeo\">Balzeo</a> (boutique migrée) montrent ce principe de remise.</p>\n<p>Pour la définition générale d'une application métier (achetée ou développée), avec des exemples par service, lisez <a href=\"/blog/application-metier-exemples-pme\">application métier : définition et exemples</a>. Pour savoir si votre besoin relève d'une application, d'une automatisation ou d'un logiciel existant, commencez par l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a>. Le parcours complet, de l'audit à la maintenance, est détaillé dans <a href=\"/services/implementation-ia-pme\">implémentation IA en PME</a>.</p>",
-      "html_en": "<h2>When a spreadsheet is no longer enough</h2>\n<p>The signs are always the same: several people edit the file at once and overwrite each other, there are three \"current\" versions, a broken formula skews totals unnoticed, and the file holds data not everyone should read. At that point the spreadsheet acts as software without its safeguards: access rights, history, input checks.</p>\n<h2>Custom software development: what we build exactly</h2>\n<p>A web application, used from a browser, with screens designed for your real steps: enter, approve, track, export. The most common forms are the client portal, the order or job back-office, case tracking, and the <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">custom CRM</a> when your sales cycle fits no standard tool. Data is taken over from your existing files and cleaned along the way. On the custom side, the <a href=\"/cas-clients/amploi\">Amploi case study</a> shows a six-week delivery: a marketing site editable by drag and drop, whose requests land in HubSpot.</p>\n<p>We build with the help of AI models, which shortens construction time. Scoping does not compress: deciding what the tool must do remains human work, done with the person who does the job.</p>\n<h2>The variants</h2>\n<p>Three forms come up most often. <a href=\"/services/mvp-saas\">SaaS MVP development</a> for a product sold to a market, with sign-up and payment. The <a href=\"/services/portail-client\">bespoke client portal</a> so your customers follow their cases and documents. The <a href=\"/services/back-office-sur-mesure\">bespoke back office</a> to replace spreadsheets and retyping in your team. For a project wider than an internal tool, see <a href=\"/services/developpement-sur-mesure\">custom development</a>; for a management core, <a href=\"/services/erp-crm-sur-mesure\">custom ERP and CRM</a>. If what is missing is steering, that is a matter for the <a href=\"/services/donnees-reporting\">automated dashboard</a>.</p>\n<h2>Build or buy</h2>\n<p>If off-the-shelf software covers your need without workarounds, buy it: it will be cheaper. Custom is justified when the process is specific and valuable to you. The decision method is detailed in <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy an internal application</a>, and for a CRM the <a href=\"/ressources/comparatifs/crm-sur-mesure-vs-crm-du-marche\">custom CRM or off-the-shelf CRM comparison</a> prices both over three years. And when you only need data to flow between two existing tools, an <a href=\"/services/automatisations\">automation</a> is enough.</p>\n<h2>How long</h2>\n<p>A first usable version is delivered on a deliberately narrow scope, set at the scoping sprint: the screen most sorely missing. Further screens are added afterwards, in order of observed usefulness.</p>\n<h2>What can go wrong</h2>\n<p>Scope creep: we fix it in writing before starting, and every addition is sized in hours and approved before it is built. A tool nobody adopts: users are involved from the mock-ups. Dependence on the provider: code, database and documentation are handed over, and another developer can take over. The <a href=\"/cas-clients/les-carnets-de-montpellier\">Les Carnets de Montpellier</a> (subscriptions and member area) and <a href=\"/cas-clients/balzeo\">Balzeo</a> (migrated shop) projects show this handover principle.</p>\n<p>For the general definition of a business application (bought or built) and examples by department, see <a href=\"/blog/application-metier-exemples-pme\">business application: definition and examples</a>. To find out whether your need calls for an application, an automation or existing software, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>. The full path, from audit to maintenance, is described in <a href=\"/services/implementation-ia-pme\">AI implementation for SMBs</a>.</p>"
-    },
-    {
-      "type": "comparison-table",
-      "background": "paper",
-      "h2_fr": "Application métier ou logiciel du marché : comment décider",
-      "h2_en": "Business application or off-the-shelf software: how to decide",
-      "column_headers_fr": [
-        "Votre situation",
-        "Logiciel du marché",
-        "Application métier sur mesure"
-      ],
-      "column_headers_en": [
-        "Your situation",
-        "Off-the-shelf software",
-        "Custom business application"
-      ],
-      "rows": [
-        {
-          "feature_fr": "Le process",
-          "feature_en": "The process",
-          "values": [
-            "Standard, le même que dans votre secteur",
-            "Spécifique, il vous distingue"
-          ]
-        },
-        {
-          "feature_fr": "Le quotidien",
-          "feature_en": "Day to day",
-          "values": [
-            "L'outil fait le travail sans contournement",
-            "Vous le contournez tous les jours : tableur en parallèle, ressaisies"
-          ]
-        },
-        {
-          "feature_fr": "Les fonctions",
-          "feature_en": "Features",
-          "values": [
-            "Vous utilisez la majorité de ce que vous payez",
-            "Vous payez une majorité de fonctions inutilisées"
-          ]
-        },
-        {
-          "feature_fr": "La stabilité du process",
-          "feature_en": "Process stability",
-          "values": [
-            "Il bouge encore : attendez avant de figer un outil",
-            "Il est stabilisé et écrit"
-          ]
-        },
-        {
-          "feature_fr": "Le code et les données",
-          "feature_en": "Code and data",
-          "values": [
-            "Chez l'éditeur, selon son contrat",
-            "Chez vous : code, base et documentation remis"
-          ]
-        },
-        {
-          "feature_fr": "Le coût",
-          "feature_en": "Cost",
-          "values": [
-            "Abonnement ou licence fixé par l'éditeur",
-            "Construction, puis évolutions à l'heure"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Trois questions pour trancher</h2>\n<p>Comptez d'abord combien de fois par semaine vous contournez l'outil actuel : tableur en parallèle, ressaisie, export à la main. Vérifiez ensuite que le process est stabilisé et qu'il vous distingue. Identifiez enfin qui utilisera l'outil, et s'il peut consacrer du temps au cadrage et aux tests. Si vos réponses sont « rarement », « non » et « personne », restez sur le logiciel du marché. Avec un contournement quotidien sur un process qui fait votre différence, le sur-mesure se discute.</p>\n<p>Quand le contournement vient des tableurs et des ressaisies de votre équipe, c'est le terrain du <a href=\"/services/back-office-sur-mesure\">back-office sur mesure</a>. Quand ce sont vos clients qui demandent où en est leur dossier, c'est celui du <a href=\"/services/portail-client\">portail client sur mesure</a>.</p>\n<h2>Comparer le coût sur trois ans</h2>\n<p>Un abonnement se lit en mensualités, une application en investissement : pour comparer, posez les deux sur 36 mois. Côté logiciel du marché : l'abonnement, selon la formule de l'éditeur (par utilisateur ou forfaitaire), plus le temps passé à contourner l'outil. Côté sur mesure : la construction (le sprint de cadrage à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours, puis le temps de réalisation à {{prix.horaire}} € HT de l'heure), les évolutions au même taux et l'hébergement sur vos comptes. Les prix que le marché affiche, avec leurs sources, sont dans l'article <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">combien coûte un logiciel métier sur mesure en 2026</a>. La méthode et les huit postes de coût sont dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme\">combien coûte un projet IA en PME</a>.</p>",
-      "html_en": "<h2>Three questions to decide</h2>\n<p>How many times a week do you work around the current tool: a parallel spreadsheet, retyping, a manual export? Is the process stable, and does it set you apart? Who will use the tool, and can they give time to scoping and testing? Answers of \"rarely\", \"no\" and \"nobody\": stay with off-the-shelf software. A daily workaround on a process that makes your difference: custom software is worth discussing.</p>\n<p>When the workaround comes from your team's spreadsheets and retyping, that is the ground of the <a href=\"/services/back-office-sur-mesure\">custom back office</a>. When your clients are the ones asking where their file stands, it is the ground of the <a href=\"/services/portail-client\">custom client portal</a>.</p>\n<h2>Comparing the cost over three years</h2>\n<p>A subscription reads in monthly payments, an application as an investment: to compare, put both over 36 months. Off-the-shelf side: the subscription, on the vendor's plan (per user or flat), plus the time spent working around the tool. Custom side: the build (the scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days, then the build time at €{{prix.horaire}} excl. VAT an hour), changes at the same rate and hosting on your accounts. The prices the market publishes, with their sources, are in the article <a href=\"/blog/combien-coute-logiciel-metier-sur-mesure\">how much does custom business software cost in 2026</a>. The method and the eight cost items are in the guide <a href=\"/ressources/guides/cout-projet-ia-pme\">how much does an AI project cost an SMB</a>.</p>"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple : le suivi d'interventions dans une entreprise de maintenance",
-      "h2_en": "Typical example: job tracking at a maintenance company",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Un tableur, des photos par messagerie",
-      "without_title_en": "A spreadsheet, photos by chat",
-      "without_items": [
-        {
-          "text_fr": "Le planning vit dans un tableur que seule l'assistante ose modifier.",
-          "text_en": "The schedule lives in a spreadsheet only the assistant dares edit."
-        },
-        {
-          "text_fr": "Les techniciens envoient photos et comptes rendus par messagerie.",
-          "text_en": "Technicians send photos and reports by chat."
-        },
-        {
-          "text_fr": "L'assistante recopie le compte rendu pour préparer la facture.",
-          "text_en": "The assistant retypes the report to prepare the invoice."
-        },
-        {
-          "text_fr": "Le client appelle pour savoir si l'intervention a eu lieu.",
-          "text_en": "The client calls to ask whether the job was done."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Une application, trois rôles",
-      "with_title_en": "One application, three roles",
-      "with_items": [
-        {
-          "text_fr": "Le planificateur affecte l'intervention depuis un écran de planning.",
-          "text_en": "The planner assigns the job from a scheduling screen."
-        },
-        {
-          "text_fr": "Le technicien dépose son compte rendu et ses photos depuis son téléphone.",
-          "text_en": "The technician enters the report and photos from his phone."
-        },
-        {
-          "text_fr": "Le compte rendu validé prépare la ligne de facturation.",
-          "text_en": "The approved report prepares the invoice line."
-        },
-        {
-          "text_fr": "Le client consulte l'état de ses interventions dans un portail.",
-          "text_en": "The client checks job status in a portal."
-        },
-        {
-          "text_fr": "Chaque modification est horodatée et attribuée.",
-          "text_en": "Every change is timestamped and attributed."
-        }
-      ]
-    },
-    {
-      "type": "deliverables-grid",
+      "type": "testimonial-block",
       "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
-      "lead_fr": "L'application vous appartient, et un autre développeur peut la reprendre.",
-      "lead_en": "You own the application. Another developer can take it over.",
-      "items": [
+      "layout": "rows",
+      "kicker_fr": "§ Cas client publié",
+      "kicker_en": "§ Published client case",
+      "h2_fr": "Une boutique que son fondateur gère lui-même",
+      "h2_en": "A shop its founder runs himself",
+      "testimonials": [
         {
-          "title_fr": "Le code source",
-          "title_en": "The source code",
-          "body_fr": "Dans un dépôt à votre nom, avec l'historique complet.",
-          "body_en": "In a repository in your name, with the full history.",
-          "format_fr": "CODE",
-          "format_en": "CODE"
-        },
-        {
-          "title_fr": "La base de données",
-          "title_en": "The database",
-          "body_fr": "Hébergée sur votre compte, sauvegardée, exportable.",
-          "body_en": "Hosted on your account, backed up, exportable.",
-          "format_fr": "DONNÉES",
-          "format_en": "DONNÉES"
-        },
-        {
-          "title_fr": "L'hébergement",
-          "title_en": "The hosting",
-          "body_fr": "Souscrit à votre nom : vous réglez l'hébergeur directement, sans intermédiaire.",
-          "body_en": "Subscribed in your name: you pay the host directly, with no middleman.",
-          "format_fr": "INFRA",
-          "format_en": "INFRA"
-        },
-        {
-          "title_fr": "La documentation",
-          "title_en": "The documentation",
-          "body_fr": "Guide utilisateur, schéma des données et procédure de mise à jour.",
-          "body_en": "User guide, data schema and update procedure.",
-          "format_fr": "DOC",
-          "format_en": "DOC"
+          "quote_fr": "Le site est enfin rapide, en dessous de 3 secondes, la navigation est agréable et je gère tout moi-même. La migration vers WordPress a tout changé.",
+          "quote_en": "The site is finally fast, under 3 seconds, navigation is pleasant, and I manage everything myself. Migrating to WordPress changed everything.",
+          "author": "Fondateur de Balzeo",
+          "role_fr": "E-commerce écoresponsable",
+          "role_en": "Eco-friendly e-commerce",
+          "company": "Balzeo"
         }
       ]
-    },
-    {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "Ne faites pas développer d'application si",
-      "heading_en": "Do not commission an application if",
-      "items": [
-        {
-          "label_fr": "Un logiciel du marché fait le travail sans contournement.",
-          "label_en": "Off-the-shelf software does the job without workarounds."
-        },
-        {
-          "label_fr": "Le process bouge encore : vous construiriez un outil à refaire dans six mois.",
-          "label_en": "The process is not stable: you would build a tool to redo in six months."
-        },
-        {
-          "label_fr": "Moins de trois personnes l'utiliseront, quelques fois par mois.",
-          "label_en": "Fewer than three people will use it, a few times a month."
-        },
-        {
-          "label_fr": "Personne chez vous ne peut dégager du temps pour le cadrage et les tests.",
-          "label_en": "Nobody in-house can give time to scoping and testing."
-        }
-      ]
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "apps"
     },
     {
       "type": "faq-accordion",
@@ -637,10 +569,10 @@
       "h2_en": "Custom business application: your questions",
       "items": [
         {
-          "q_fr": "Combien coûte une application métier sur mesure ?",
-          "a_fr": "Le prix n'est pas posé à l'avance : il suit le temps de projet. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. Il fixe le périmètre, le délai et le temps estimé de la réalisation, qui se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure.",
-          "q_en": "How much does a custom business application cost?",
-          "a_en": "The price is not set in advance: it follows the project time. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. It fixes the scope, the timeline and the estimated build time, which is then quoted at €{{prix.horaire}} per hour excl. VAT."
+          "q_fr": "Combien coûte une application métier sur mesure, et par où commencer ?",
+          "a_fr": "Le prix n'est pas posé à l'avance : il suit le temps de projet. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. Il fixe le périmètre, le délai et le temps estimé de la réalisation, qui se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure. On commence par le sprint de cadrage.",
+          "q_en": "How much does a custom business application cost, and where to start?",
+          "a_en": "The price is not set in advance: it follows the project time. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. It fixes the scope, the timeline and the estimated build time, which is then quoted at €{{prix.horaire}} per hour excl. VAT. We start with the scoping sprint."
         },
         {
           "q_fr": "Développement logiciel sur mesure : combien de temps ?",
@@ -650,9 +582,9 @@
         },
         {
           "q_fr": "Application métier ou logiciel du marché : comment choisir ?",
-          "a_fr": "Achetez un logiciel du marché quand votre process est standard. Faites développer quand vous contournez l'outil tous les jours, quand vous payez une majorité de fonctions que personne n'utilise, ou quand votre process est précisément ce qui vous distingue.",
+          "a_fr": "Achetez un logiciel du marché quand votre process est standard. Faites développer quand vous contournez l'outil tous les jours, quand vous payez une majorité de fonctions que personne n'utilise, ou quand votre process est précisément ce qui vous distingue. Pour comparer le coût, mettez les deux sur 36 mois : côté sur mesure, le sprint de cadrage, le temps de réalisation à {{prix.horaire}} € HT de l'heure et l'hébergement sur vos comptes ; côté marché, l'abonnement plus le temps perdu à contourner l'outil.",
           "q_en": "Business application or off-the-shelf software: how to choose?",
-          "a_en": "Buy off-the-shelf software if your process is standard. Build if you work around the tool every day, pay for a majority of unused features, or the process is a specificity that sets you apart."
+          "a_en": "Buy off-the-shelf software if your process is standard. Build if you work around the tool every day, pay for a majority of unused features, or the process is a specificity that sets you apart. To compare costs, put both over 36 months: custom means the scoping sprint, the build time at €{{prix.horaire}} excl. VAT an hour and hosting on your accounts; off-the-shelf means the subscription plus the time lost working around the tool."
         },
         {
           "q_fr": "À qui appartient le code de l'application ?",
@@ -661,34 +593,22 @@
           "a_en": "You do. The code is in a repository in your name, hosting and database are on your accounts. The documentation lets another developer take the application over."
         },
         {
-          "q_fr": "Peut-on développer un CRM sur mesure ?",
-          "a_fr": "Oui, quand votre cycle de vente ne rentre dans aucun CRM standard. Le plus souvent, configurer et automatiser un CRM existant coûte moins cher : c'est le sujet de notre offre d'automatisation CRM.",
-          "q_en": "Can you build a custom CRM?",
-          "a_en": "Yes, when your sales cycle fits no standard CRM. In most cases it is cheaper to configure and automate an existing CRM: see the CRM automation page."
-        },
-        {
           "q_fr": "Application métier et RGPD : qu'est-ce qui est prévu ?",
           "a_fr": "Droits d'accès par rôle, historique des modifications, sauvegardes, hébergement de votre choix. Nous livrons aussi le schéma des données personnelles traitées, prêt pour votre registre.",
           "q_en": "Business application and GDPR: what is planned?",
           "a_en": "Role-based access rights, a change history, backups and hosting of your choice. We provide the schema of personal data processed for your register."
         },
         {
-          "q_fr": "Logiciel sur mesure : quel coût sur trois ans, comparé à un logiciel du marché ?",
-          "a_fr": "Mettez les deux sur 36 mois. Côté sur mesure : le sprint de cadrage ({{prix.sprint}} € HT, déduit du projet signé sous 30 jours), puis le temps de réalisation à {{prix.horaire}} € HT de l'heure, avec l'hébergement sur vos comptes. Côté logiciel du marché : l'abonnement de l'éditeur, selon sa formule, plus le temps perdu à contourner l'outil. Le sur-mesure ne gagne que si ce contournement coûte cher ou si le process vous distingue.",
-          "q_en": "Custom software: what does it cost over three years, compared with off-the-shelf software?",
-          "a_en": "Put both over 36 months. Custom: the scoping sprint (€{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days), then the build time at €{{prix.horaire}} excl. VAT an hour, with hosting staying on your accounts. Off-the-shelf: the vendor's subscription, on its plan, plus the time spent working around the tool. Custom only wins if the workaround is costly or the process sets you apart."
-        },
-        {
-          "q_fr": "Application métier sur mesure : par où commencer, et pour quel budget ?",
-          "a_fr": "Par le sprint de cadrage : {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. Il fixe le périmètre de la première version, donc le délai, et livre un premier workflow prototypé et testé. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, comme les évolutions suivantes.",
-          "q_en": "Custom business application: where to start, and on what budget?",
-          "a_en": "With the scoping sprint: €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. It sets the scope of the first version, hence the timeline, and delivers a first workflow prototyped and tested. The build is then quoted at €{{prix.horaire}} excl. VAT an hour, like later changes."
+          "q_fr": "Peut-on développer un CRM sur mesure ?",
+          "a_fr": "Oui, quand votre cycle de vente ne rentre dans aucun CRM standard. Le plus souvent, configurer et automatiser un CRM existant coûte moins cher : c'est le sujet de notre offre d'automatisation CRM.",
+          "q_en": "Can you build a custom CRM?",
+          "a_en": "Yes, when your sales cycle fits no standard CRM. In most cases it is cheaper to configure and automate an existing CRM: see the CRM automation page."
         },
         {
           "q_fr": "Application métier ou logiciel métier sur mesure : y a-t-il une différence ?",
           "a_fr": "Dans l'usage, non : les deux mots désignent un logiciel taillé pour le process d'une entreprise précise, à l'inverse d'un logiciel standard vendu à tous. « Application » met l'accent sur l'outil que vos équipes ouvrent chaque jour, « logiciel » sur l'ensemble : données, droits, connexions. Nous construisons la même chose sous les deux noms.",
           "q_en": "Business application or custom business software: is there a difference?",
-          "a_en": "In practice, no: both mean software designed for one company's process, as opposed to standard software sold to everyone. \"Application\" stresses the tool your teams open every day, \"software\" the whole: data, permissions, connections. This page describes what Waimia builds under either name."
+          "a_en": "In practice, no: both mean software designed for one company's process, as opposed to standard software sold to everyone. \"Application\" stresses the tool your teams open every day, \"software\" the whole: data, permissions, connections. Waimia builds the same thing under either name."
         }
       ]
     },
@@ -703,8 +623,8 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Quel tableur fait office de logiciel chez vous ?",
       "h2_en": "Which spreadsheet acts as software in your company?",
-      "subtitle_fr": "Quarante-cinq minutes pour regarder le process et trancher : application, automatisation, ou logiciel qui existe déjà.",
-      "subtitle_en": "In 45 minutes, we look at the process and tell you whether you need an application, an automation or software that already exists.",
+      "subtitle_fr": "Quarante-cinq minutes, gratuit, sans engagement, pour regarder le process et trancher : application, automatisation, ou logiciel qui existe déjà.",
+      "subtitle_en": "Forty-five minutes, free, no commitment, to look at the process and decide: application, automation, or software that already exists.",
       "buttons": [
         {
           "label_fr": "Réserver mon audit gratuit →",

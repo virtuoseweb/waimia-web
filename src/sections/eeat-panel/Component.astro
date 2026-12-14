@@ -1268,9 +1268,17 @@ const hasReveal = variant !== 'columns' && revealLinks.some((l) => l.media);
       };
 
       links.forEach((el) => {
-        el.addEventListener('pointerenter', () => {
+        el.addEventListener('pointerenter', (e) => {
           const idx = Number(el.dataset.idx);
-          if (!Number.isNaN(idx)) setActive(idx);
+          if (Number.isNaN(idx)) return;
+          // Placer le cadre AVANT de l'afficher : sans pointermove (lien arrivé sous un
+          // curseur immobile au défilement, ou réduction des animations), il restait en
+          // (0,0), par-dessus l'en-tête.
+          px = (e as PointerEvent).clientX;
+          py = (e as PointerEvent).clientY;
+          if (frame) cancelAnimationFrame(frame);
+          place();
+          setActive(idx);
         });
       });
 

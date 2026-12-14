@@ -4,7 +4,7 @@
 
 import { z } from 'zod';
 import { sectionBaseSchema } from '../_shared/base';
-import { ctaSchema } from '../_shared/subschemas';
+import { ctaSchema, heroFounderSchema } from '../_shared/subschemas';
 
 export const schema = z.object({
   type: z.literal('hero-masthead-card'),
@@ -31,4 +31,6 @@ export const schema = z.object({
     .array(z.object({ num: z.string(), cap_fr: z.string(), cap_en: z.string() }))
     .max(2)
     .optional(),
+  // Fondateur (photo ronde + nom + phrase) sous les CTA. Optionnel → rendu inchange.
+  founder: heroFounderSchema.optional(),
 });

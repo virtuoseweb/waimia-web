@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un immense pavillon de gramophone penche au-dessus d'une
+       petite table de réunion ; quatre employés assis ne le regardent pas, une longue bande
+       de papier sort du pied du pavillon et se déroule sur le sol ; une cinquième silhouette,
+       debout à l'écart, lève la main ». L'outil de transcription qui écoute la réunion,
+       et la question à poser avant qu'il tourne. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <!-- silhouette assise, de profil -->
+    <g id="sit">
+      <circle cx="0" cy="-66" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -69 Q0 -77 7.5 -69 L7 -66 Q0 -71 -7 -66 Z" fill="{{subject}}"/>
+      <path d="M-10 -56 Q0 -60 10 -56 L11 -22 L-11 -22 Z" fill="{{subject}}"/>
+      <rect x="-11" y="-24" width="30" height="9" fill="{{subject}}"/>
+      <rect x="12" y="-22" width="8" height="22" fill="{{subject}}"/>
+      <rect x="-14" y="-22" width="4" height="22" fill="{{deep}}"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <ellipse cx="1196" cy="110" rx="96" ry="14" fill="{{light}}"/>
+  <ellipse cx="1150" cy="96" rx="44" ry="11" fill="{{light}}"/>
+
+  <!-- Sol -->
+  <rect y="500" width="1456" height="124" fill="{{ground}}"/>
+  <rect y="500" width="1456" height="4" fill="{{deep}}"/>
+
+  <!-- Pied et col du gramophone -->
+  <rect x="452" y="300" width="22" height="200" fill="{{shadow}}"/>
+  <rect x="420" y="486" width="86" height="16" rx="4" fill="{{shadow}}"/>
+  <path d="M463 310 Q470 250 540 222" stroke="{{shadow}}" stroke-width="26" fill="none" stroke-linecap="round"/>
+
+  <!-- L'immense pavillon : la grande forme, tourné vers la table -->
+  <path d="M520 236 L880 46 Q966 210 924 384 Z" fill="{{shape}}"/>
+  <path d="M880 46 Q966 210 924 384 Q892 220 880 46 Z" fill="{{shadow}}" opacity="0.35"/>
+  <path d="M560 222 L890 100 M580 236 L910 206 M570 250 L916 310" stroke="{{soft}}" stroke-width="4" opacity="0.6"/>
+
+  <!-- La table de réunion -->
+  <rect x="800" y="430" width="300" height="14" fill="{{deep}}"/>
+  <rect x="820" y="444" width="10" height="56" fill="{{deep}}"/>
+  <rect x="1070" y="444" width="10" height="56" fill="{{deep}}"/>
+  <rect x="880" y="418" width="34" height="12" fill="{{light}}"/>
+  <rect x="980" y="420" width="26" height="10" fill="{{light}}"/>
+
+  <!-- Quatre employés assis, absorbés par la réunion -->
+  <use href="#sit" transform="translate(800 500) scale(1.25)"/>
+  <use href="#sit" transform="translate(876 500) scale(1.25)"/>
+  <use href="#sit" transform="translate(1100 500) scale(-1.25 1.25)"/>
+  <use href="#sit" transform="translate(1024 500) scale(-1.25 1.25)"/>
+
+  <!-- La bande de papier qui sort du pied et se déroule sur le sol -->
+  <path d="M440 500 Q380 520 320 512 Q250 504 190 528 Q140 548 70 540" stroke="{{light}}" stroke-width="22" fill="none"/>
+  <path d="M430 494 Q376 514 318 506" stroke="{{pale}}" stroke-width="3" fill="none"/>
+  <path d="M300 516 L332 512 M250 520 L280 515 M190 534 L222 524 M120 546 L150 540" stroke="{{deep}}" stroke-width="3"/>
+
+  <!-- À l'écart, une silhouette debout lève la main -->
+  <use href="#man" transform="translate(1268 500) scale(1.5)"/>
+  <path d="M1282 382 L1300 330" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="1301" cy="326" r="6" fill="{{subject}}"/>
+</svg>

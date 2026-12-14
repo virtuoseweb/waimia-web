@@ -386,10 +386,10 @@
         "docs/seo/data/<semaine>/gsc-performance.json (premières requêtes de la page)"
       ],
       "semainePrevue": "2026-W47",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 102,
       "mesureAttendue": "Page publiée début octobre 2026, absente de la collecte du 4 octobre 2026. Attendu : page indexée et impressions sur « automatisation rh ». À juger deux collectes après la mise en production.",
-      "resultat": null,
+      "resultat": "gagné : 0 puis 71 impressions sur 28 jours, position 65,5 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "docs/seo/journal.md, entrée 2026-W41, « Non retenu cette semaine » : la page existe désormais et peut porter la requête ; keywords.json la vise."
     },
     {
@@ -1458,10 +1458,10 @@
         "scratchpad v11/gaps.md, analyse des exports Semrush du dossier « waimia seo » (4 au 9 octobre 2026)"
       ],
       "semainePrevue": "2026-W47",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 101,
       "mesureAttendue": "Page indexée et premières impressions sur la requête cible, à lire deux collectes après la mise en production. Aucune mesure de départ : requête sans page waimia.",
-      "resultat": "Publié le 16 octobre 2026 (vague 12), avant la semaine prévue. Effet à lire dans gsc-performance.json quatre semaines après.",
+      "resultat": "gagné : 0 puis 52 impressions sur 28 jours, position 26,7 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "scratchpad v11/gaps.md, analyse des exports Semrush du dossier « waimia seo » (4 au 9 octobre 2026)"
     },
     {
@@ -1617,10 +1617,10 @@
         "src/content/guides/mesurer-visibilite-ia-chatgpt.json et src/content/blog/seo-geo-etre-cite-par-les-ia-generatives.json (sections à ne pas répéter)"
       ],
       "semainePrevue": "2026-W47",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 102,
       "mesureAttendue": "Page indexée et premières impressions sur la requête cible, à lire deux collectes après la mise en production. Aucune mesure de départ : requête sans page waimia. Demandes : alertes de lead dont la page d'arrivée est cette page (provenance mesurée, décision 2 du 14 octobre 2026).",
-      "resultat": null,
+      "resultat": "gagné : 0 puis 44 impressions sur 28 jours, position 75,2 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "Semrush France, noiise.com-organic.Positions-fr-20261008-2026-10-09T14_40_50Z.xlsx, ligne 7877 : « comment être référencé sur perplexity », volume 170, KD 6, position 22 de noiise.com (/ressources/geo/guide-visibilite-perplexity-ia/). Variantes lignes 2270 (« référencement perplexity ai », 140, KD 8) et 1497 (« comment etre visible dans perplexity », 90, KD 15)."
     },
     {
@@ -2187,10 +2187,10 @@
         "Pages d'Anthropic citées dans le billet (lues le 7 novembre 2026)"
       ],
       "semainePrevue": "2026-W45",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": 163,
       "mesureAttendue": "Page indexée et impressions sur « risques claude pme » ou « dangers claude pme » classées sur le billet, deux collectes après la mise en production.",
-      "resultat": null,
+      "resultat": "gagné : 0 puis 51 impressions sur 28 jours, position 20,7 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "docs/seo/data/2026-W42/gsc-performance.json (28 jours au 15 octobre 2026) : « dangers claude pme » 13 impressions sur /ressources/guides/claude-pme (position 40,2) et 11 sur le comparatif Claude vs ChatGPT (38,1) ; « risques claude pme » position 14,7 sur le guide et 63,6 sur le comparatif : intention répartie sur deux pages qui ne la portent pas."
     },
     {
@@ -2900,22 +2900,22 @@
     {
       "id": "idee-ia-metier-services-b2b",
       "type": "article",
-      "titreProvisoire": "Claude, ChatGPT ou Mistral pour entreprises de services B2B : quel outil pour quelle tâche",
-      "requeteCible": "ia pour entreprises de services B2B",
+      "titreProvisoire": "IA pour entreprise de propreté : appels d'offres, contrôle qualité, consignes et reprise du personnel",
+      "requeteCible": "ia entreprise de nettoyage",
       "intention": "Choisir l'outil d'IA le plus adapté à chaque tâche du métier, avec des consignes à copier.",
-      "urlCible": "/blog/ia-par-metier-services-b2b",
-      "angle": "Une tâche réelle du métier, trois outils comparés sur les fonctions que chaque éditeur documente (à lire le jour de la rédaction), consigne prête à coller, limites et données à ne pas saisir. Aucun résultat de test inventé : seuls les essais réellement faits sont décrits. Satellite de la page /secteurs/services-b2b. Attention (27 octobre 2026) : la page /secteurs/services-b2b est dépubliée (src/data/depublished.ts, redirigée vers /services) : choisir un autre point d'ancrage avant rédaction.",
+      "urlCible": "/blog/ia-entreprise-de-proprete",
+      "angle": "Recentré le 13 décembre 2026 : « services B2B » recouvrait des métiers déjà traités par la série (conseil, ESN, agence) et la page /secteurs/services-b2b elle-même (republiée le 7 décembre 2026). La propreté est un métier de services B2B sans billet de la série, avec trois règles qui lui sont propres et absentes des premiers résultats : dossier de reprise du personnel (article 7 de la CCN IDCC 3043) hors de tout assistant, FDS fournies en français par le fournisseur, point 4 b) de l'annexe III de l'AI Act pour le planning et les remplacements. Cinq consignes (cahier des charges, chiffrage sans cadence inventée, mémoire technique, rapport qualité, consignes de site), deux lignes d'outils propres au métier (hébergement, entraînement).",
       "sourcesALire": [
-        "src/content/secteurs/services-b2b.json",
-        "Pages officielles Anthropic, OpenAI et Mistral AI (fonctions, offres, données), lues le jour de la rédaction",
-        "Billets de la concurrence FR et US récents sur l'usage par métier, lus en entier"
+        "SERP « ia entreprise de nettoyage », « IA entreprise de propreté devis appel d'offres », « entreprise de nettoyage intelligence artificielle planning » (13 décembre 2026)",
+        "https://blog.hubspot.fr/marketing/outils-aeo-agences-nettoyage ; https://nordflux.de/fr/prestations/automatisierung-gebaeudereinigung ; https://justcall.io/fr/blog/receptionnistes-ia-nettoyage.html ; https://kolonell.com/fr/blog/logiciel-gestion-entreprise-nettoyage-lille-planning-qualite-2026 ; https://clotilde.ai/agents-ia-nettoyage ; https://www.cleanboard.fr/logiciel-nettoyage-assistant-ia ; https://cleanplus.app/ (lus le 13 décembre 2026)",
+        "Sources primaires : monde-proprete.com (infographie IA), code.travail.gouv.fr (IDCC 3043), Légifrance (article 7.3 et avenant n° 12), INRS ED 6483, Ineris REACH FAQ, annexe III de l'AI Act, AI Act Service Desk, règlement (UE) 2026/1744, pages Anthropic, OpenAI et Mistral (13 décembre 2026)"
       ],
-      "semainePrevue": "2026-W51",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée à la collecte suivante ; impressions sur la requête cible ; clics vers /secteurs/services-b2b et l'audit gratuit.",
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/6d4bcf50010ff19239db3b051e69be8ad47e670e",
+      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur « ia entreprise de nettoyage » ou « ia entreprise de propreté ».",
       "resultat": null,
-      "origine": "Décision de Simon du 26 octobre 2026 (cadence de 14 créations par semaine, surtout « IA par métier »). Satellite de /secteurs/services-b2b (page existante). Volume de la requête non mesuré : à demander à Simon dans Semrush avant la rédaction."
+      "origine": "Décision de Simon du 26 octobre 2026 (cadence de 14 créations par semaine, surtout « IA par métier »). Satellite de /secteurs/services-b2b (page existante). Volume de la requête non mesuré : à demander à Simon dans Semrush avant la rédaction. Recentrage sur la propreté le 13 décembre 2026 (recherche en ligne de la session : aucun concurrent suivi sur le sujet, premiers résultats tenus par des éditeurs de logiciels)."
     },
     {
       "id": "idee-ia-metier-rh",
@@ -3465,15 +3465,18 @@
       "requeteCible": "chatgpt navigateur cloud",
       "intention": "Savoir comment régler et encadrer le navigateur cloud de ChatGPT Work dans une équipe.",
       "urlCible": "/ressources/guides/chatgpt-navigateur-cloud-entreprise",
-      "angle": "Pendant du guide Claude in Chrome en entreprise. Hypothèse à vérifier par la SERP. Apporté : réglages d'accès aux sites, sessions qui persistent, confirmations, effacement des données, réglages d'espace de travail, d'après l'aide d'OpenAI du jour.",
+      "angle": "Recherche du 14 décembre 2026 : la SERP française est tenue par l'aide et la documentation d'OpenAI (help.openai.com, learn.chatgpt.com) ; un seul article français (zefcomputers.com, 27 août 2026), périmé (Enterprise et Edu exclus du navigateur, alors que seule la connexion aux sites l'est) ; les analyses complètes sont en anglais (jazz.security, wavect.io, theweightedaverage.com). Apporté : tableau offre par offre (navigateur, connexion aux sites, qui règle), les trois navigateurs de ChatGPT et leurs réglages séparés, ordre des quatre interrupteurs d'administration, la session qui reste chez OpenAI et le départ d'un salarié, tableau de ce qui reste après une tâche, pilote en quatre temps, « ne l'ouvrez pas si ».",
       "sourcesALire": [
-        "https://help.openai.com/en/articles/20001280-using-cloud-browser-in-chatgpt (lu le 4 novembre 2026)",
-        "Pages d'administration de ChatGPT Business et Enterprise, version du jour",
-        "Premiers résultats de la requête cible"
+        "https://help.openai.com/fr-fr/articles/20001280-using-cloud-browser-in-chatgpt (lu le 14 décembre 2026)",
+        "https://learn.chatgpt.com/fr-FR/docs/enterprise/chatgpt-work-overview (lu le 14 décembre 2026)",
+        "https://learn.chatgpt.com/docs/enterprise/chatgpt-work-cloud-security (lu le 14 décembre 2026)",
+        "https://learn.chatgpt.com/docs/enterprise/work-admin-faq (lu le 14 décembre 2026)",
+        "https://help.openai.com/en/articles/20001554-managing-dots-in-chatgpt-workspaces (lu le 14 décembre 2026)",
+        "https://zefcomputers.com/chatgpt-work-connexion-sites-session-pme/ ; https://jazz.security/dlp-explained/dlp-basics/is-chatgpt-cloud-browser-safe-for-company-data/ ; https://wavect.io/blog/chatgpt-cloud-browser-secure-login/ ; https://theweightedaverage.com/posts/2026-08-28-chatgpt-work-persistent-sessions/ (lus le 14 décembre 2026)"
       ],
       "semainePrevue": "2026-W51",
-      "statut": "planifié",
-      "pr": null,
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/0b7f6d90b1514b2430a1be1cca3630b6158a948d",
       "mesureAttendue": "Page indexée et premières impressions sur la requête cible, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Aide OpenAI « Using cloud browser in ChatGPT », mise à jour fin octobre 2026, lue le 4 novembre 2026 : sessions qui persistent jusqu'à expiration, trois réglages d'accès aux sites. Le site a un guide Claude in Chrome en entreprise mais rien sur l'équivalent d'OpenAI."
@@ -3647,20 +3650,29 @@
     {
       "type": "article",
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
-      "pr": null,
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/4750de343df89a66dcd0524dd17bb6f0dbaf5648",
       "resultat": null,
       "id": "idee-portail-achat-questionnaire-securite",
       "titreProvisoire": "Questionnaire de sécurité dans un portail d'achat : préparer ses réponses hors du portail",
       "requeteCible": "questionnaire sécurité portail fournisseur",
       "intention": "Savoir comment répondre quand le questionnaire du client vit dans un portail d'achat.",
       "urlCible": "/blog/questionnaire-securite-portail-achat",
-      "angle": "Hypothèse à vérifier par la SERP : aucune des pages lues le 7 novembre 2026 ne traite le cas du portail ; méthode d export, de bibliothèque de réponses et de recollage, sans accès d'un agent au portail.",
+      "angle": "Recherche du 11 décembre 2026 : les premiers résultats (orbiqhq.com, secureframe.com, leto.legal, ayinedjimi-consultants.fr, mitratech.com) restent génériques et vendent leur outil ; tensoria.fr cite les portails (Ariba, EcoVadis, Coupa) sans méthode ; ayinedjimi-consultants.fr présente à tort le ReCyF de l'ANSSI comme le questionnaire fournisseur standard. Apport : ce que SAP Ariba, Coupa Sourcing, Coupa Risk Assess et CyberVadis permettent vraiment (export, import, pièces jointes, pièges documentés), méthode en sept étapes hors du portail, consigne qui respecte le format du portail (valeurs permises, limites, barre verticale), refus argumenté d'un agent dans le portail, correction sur le ReCyF. Aucune offre nouvelle.",
       "sourcesALire": [
-        "Premiers résultats de « questionnaire sécurité portail fournisseur »",
-        "Documentation publique des portails cités par les clients"
+        "https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf (lu le 11 décembre 2026)",
+        "https://help.sap.com/doc/7a3fa99980684edebfea9d6cdfe16b71/2608/en-US/EventManagement.pdf (lu le 11 décembre 2026)",
+        "https://compass.coupa.com/en-us/products/product-documentation/supplier-resources/for-suppliers/coupa-supplier-portal/set-up-the-csp/sourcing/participate-in-a-sourcing-event (lu le 11 décembre 2026)",
+        "https://www.jlpsuppliers.com/content/dam/jlpsup/pdfs/A%20Supplier%E2%80%99s%20Guide%20to%20Completing%20a%20Risk%20Assessment%20Questionnaire%20in%20Coupa.pdf (lu le 11 décembre 2026)",
+        "https://help.cybervadis.com/en/articles/15304479-what-does-the-assessment-process-look-like (lu le 11 décembre 2026)",
+        "https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/directives-nis-nis2-et-dispositif-saiv/directive-nis-2/ (lu le 11 décembre 2026)",
+        "https://ayinedjimi-consultants.fr/articles/repondre-questionnaire-fournisseur-cyber-nis2-guide (lu le 11 décembre 2026)",
+        "https://www.orbiqhq.com/fr/glossaire/questionnaire-securite (lu le 11 décembre 2026)",
+        "https://www.leto.legal/guides/6-astuces-pour-repondre-questionnaires-de-securite (lu le 11 décembre 2026)",
+        "https://secureframe.com/fr-fr/blog/security-questionnaire (lu le 11 décembre 2026)",
+        "https://tensoria.fr/blog/repondre-questionnaires-clients-securite-ia (concurrent) (lu le 11 décembre 2026)"
       ],
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/questionnaire-securite-portail-achat, requête « questionnaire sécurité portail fournisseur » : 0 impression au 11 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "origine": "Recherche du 7 novembre 2026 pour /blog/questionnaire-securite-ia : la question « peut-on remplir directement un portail acheteur ? » revient, aucune page lue n'y répond ; relevé par le relecteur sceptique."
     },
     {
@@ -3760,10 +3772,10 @@
         "Premiers résultats de « claude pme », « guide claude pme », « diagnostic claude pme »"
       ],
       "semainePrevue": "2026-W49",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/7c6c3f02a0620a1261e88319ecfad97e7c26e4cf",
       "mesureAttendue": "/ressources/guides/claude-pme : « claude pme » position 14,8 (16 impressions), « utiliser claude pme » position 18,5 (23), « bonnes pratiques claude pme » position 10,6 (10) sur 28 jours à la collecte du 30 novembre 2026. Attendu : « utiliser claude pme » et « claude pme » sous 10. À juger à partir de 2026-W51.",
-      "resultat": null,
+      "resultat": "perdu : 282 puis 240 impressions sur 28 jours, position 28,1 puis 34,1 ; « claude pme » 15,8 (24) puis 17,5 (13), « utiliser claude pme » 21 (27) puis 21 (13), « bonnes pratiques claude pme » 19,7 (17) puis 13,8 (12) (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée. Premier « perdu » : à revoir si la collecte suivante confirme.",
       "origine": "docs/seo/data/latest.json, collecte du 8 novembre 2026, performance.strikingDistance."
     },
     {
@@ -4148,28 +4160,33 @@
         "Premiers résultats de « base de connaissance ia entreprise »"
       ],
       "semainePrevue": "2026-W49",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/7c6c3f02a0620a1261e88319ecfad97e7c26e4cf",
       "mesureAttendue": "/services/base-de-connaissance-ia : « base de connaissance ia entreprise » position 22,6 (55 impressions), « assistant ia pour base de connaissance entreprise » position 16,2 (50) sur 28 jours à la collecte du 30 novembre 2026. Attendu : les deux sous 10. À juger à partir de 2026-W51.",
-      "resultat": null,
+      "resultat": "perdu : 270 puis 137 impressions sur 28 jours, position 22,2 puis 39,2 ; « base de connaissance ia entreprise » 15,8 (50) puis 45,4 (20), « assistant ia pour base de connaissance entreprise » 15,7 (43) puis 21,8 (10) (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée. Premier « perdu » : à revoir si la collecte suivante confirme.",
       "origine": "docs/seo/data/latest.json, collecte du 15 novembre 2026, performance.strikingDistance (troisième, cinquième et onzième lignes)."
     },
     {
       "id": "idee-questions-editeur-saas-ajoute-ia",
       "type": "article",
-      "titreProvisoire": "Votre éditeur de logiciel ajoute de l'IA : les questions à lui poser avant d'accepter",
+      "titreProvisoire": "Votre éditeur SaaS ajoute de l'IA : les questions à lui poser avant de l'activer",
       "requeteCible": "questions fournisseur ia saas",
       "intention": "Savoir quoi demander quand un logiciel déjà utilisé active une fonction d'IA.",
       "urlCible": "/blog/questions-editeur-logiciel-fonction-ia",
-      "angle": "Hypothèse : côté acheteur, une PME reçoit des fonctions d'IA activées dans ses logiciels sans les avoir choisies ; les pages lues proposent des listes de 20 à 80 questions génériques, aucune ne trie ce qu'une PME de 30 personnes peut réellement obtenir d'un éditeur. À vérifier par la recherche.",
+      "angle": "Recherche du 8 décembre 2026 : les pages qui se classent (regimenta.com, meilleur-agent-ia.fr, anders-avocats.com, support.majors.finance, intelligence-privee.com) écrivent pour un achat neuf ; quel-logiciel-rgpd.fr traite le cas d'un logiciel RGPD seulement. Aucune ne montre les réglages par défaut des logiciels déjà payés. Apport : tableau HubSpot, Google Workspace, Microsoft 365, Notion (IA active par défaut, entraînement, qui coupe, piège), six questions avec l'endroit où l'éditeur publie déjà la réponse, entraînement HubSpot activé par défaut et non rétroactif, règle de la CNIL sur l'autorisation générale, procédure du lundi.",
       "sourcesALire": [
-        "https://werqly.com/fr/ressources/evaluer-fournisseur-ia",
-        "https://flatkey.ai/fr/blog/ai-api-vendor-risk-assessment"
+        "https://knowledge.hubspot.com/account-management/manage-your-ai-settings (lu le 8 décembre 2026)",
+        "https://knowledge.hubspot.com/account-management/hubspot-ai-mode-training (lu le 8 décembre 2026)",
+        "https://legal.hubspot.com/terms-of-service (lu le 8 décembre 2026)",
+        "https://knowledge.workspace.google.com/admin/generative-ai/generative-ai-in-google-workspace-privacy-hub (lu le 8 décembre 2026)",
+        "https://learn.microsoft.com/en-us/copilot/plan/enterprise-data-protection (lu le 8 décembre 2026)",
+        "https://www.notion.com/help/notion-ai-security-practices (lu le 8 décembre 2026)",
+        "https://www.cnil.fr/fr/sous-traitants-la-reutilisation-de-donnees-confiees-par-un-responsable-de-traitement (lu le 8 décembre 2026)"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions, deux collectes après la mise en production.",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/5db8f4ba2d1b72d9b464468702eab76b79dda26c",
+      "mesureAttendue": "/blog/questions-editeur-logiciel-fonction-ia, requête « questions fournisseur ia saas » : 0 impression au 8 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "resultat": null,
       "origine": "Recherche du 16 novembre 2026 pour /blog/ai-caiq-questionnaire-ia : aona.ai, flatkey.ai, werqly.com, drel.ai, glacis.io publient des questionnaires acheteur de 20 à 80 questions, aucun tri par taille d'entreprise ni par ce que l'éditeur publie déjà."
     },
@@ -4449,34 +4466,47 @@
       "requeteCible": "ia entretien annuel",
       "intention": "Savoir si l'on peut se servir d'un outil d'IA pour préparer ou exploiter les entretiens annuels, et à quelles conditions.",
       "urlCible": "/blog/ia-entretiens-annuels-cse-rgpd",
-      "angle": "Le TJ de Nanterre (29 janvier 2026) a imposé la consultation du CSE central parce que les données d'un logiciel d'IA servaient aux entretiens annuels. Croiser avec L2312-38 (contrôle de l'activité), le RGPD et l'AI Act (évaluation des salariés à haut risque). Aucune offre nouvelle.",
+      "angle": "Recherche du 10 décembre 2026 : ADP (30 novembre 2026) couvre déjà le droit (L1222-3, Cass. 15 octobre 2025, L2312-38, Nanterre, AIPD, annexe III, report au 2 décembre 2027) ; claudin.tech et tensoria.fr classent les usages RH de Claude sans détailler la campagne d'entretiens. Apport : huit usages de la campagne classés de libre à interdit avec la condition à tenir, ce que le salarié pourra lire (droit d'accès, CNIL), une consigne à copier pour les managers, une note d'information L1222-3 à adapter, la procédure du lundi et le cas sous 50 salariés. Aucune offre nouvelle.",
       "sourcesALire": [
-        "https://cms.law/fr/fra/legal-updates/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie (lu le 23 novembre 2026)",
-        "Code du travail, article L2312-38 (lu le 23 novembre 2026)"
+        "https://www.fr.adp.com/rhinfo/articles/2026/11/l-ia-evalue-vos-salariers-etes-vous-en-regle.aspx (lu le 10 décembre 2026)",
+        "https://cms.law/fr/fra/legal-updates/deploiement-de-l-ia-quand-les-effets-comptent-plus-que-la-technologie (lu le 10 décembre 2026)",
+        "https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs (lu le 10 décembre 2026)",
+        "https://www.editions-tissot.fr/guide/chatgpt-document-rh (lu le 10 décembre 2026)",
+        "https://www.welcometothejungle.com/fr/articles/marre-entretiens-annuels-chatgpt (lu le 10 décembre 2026)",
+        "https://www.legisocial.fr/actualites-sociales/8090-ia-entreprise-attention-terrain-juridique-sensible.html (lu le 10 décembre 2026)",
+        "https://factorial.fr/blog/reinventer-entretien-annuel-ia/ (lu le 10 décembre 2026)",
+        "https://www.cegid.com/fr/blog/evaluation-competences-agents-publics-entretien-annuel-ia/ (lu le 10 décembre 2026)",
+        "https://www.claudin.tech/blog/claude-rh-plugin-human-resources (concurrent, lu le 10 décembre 2026)",
+        "https://formation-claude-ia.fr/blog/ia-pour-les-rh/ (tensoria.fr, extrait lu le 10 décembre 2026)",
+        "Légifrance L1222-3, L2312-38, L2312-8, Cass. soc. 15 octobre 2025 n° 22-20.716 ; CNIL (liste AIPD, anonymisation) ; AI Act Service Desk (art. 5, 26, 113, annexe III) ; Commission européenne (AI Omnibus) : lus le 10 décembre 2026"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/c6d260f4a4bf78d0a97291be9146aa2ecb453235",
+      "mesureAttendue": "/blog/ia-entretiens-annuels-cse-rgpd, requête « ia entretien annuel » : 0 impression au 10 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "resultat": null,
       "origine": "Recherche du 23 novembre 2026 pour idee-expertise-cse-projet-ia : décision de Nanterre du 29 janvier 2026 sur l'usage RH des données d'un outil d'IA, sujet absent de src/content."
     },
     {
       "id": "idee-transcription-reunions-ia-salaries",
       "type": "article",
-      "titreProvisoire": "Transcrire les réunions avec l'IA : ce que l'employeur doit faire avant (CSE, information des salariés)",
+      "titreProvisoire": "Transcrire les réunions avec l'IA : ce que l'employeur doit faire avant (salariés, CSE)",
       "requeteCible": "transcription réunion ia salariés",
       "intention": "Déployer un outil de transcription de réunions sans se mettre en faute vis-à-vis des salariés et du CSE.",
       "urlCible": "/blog/transcription-reunions-ia-salaries",
-      "angle": "CSE Guide range la transcription automatique des réunions parmi les outils d'IA qui touchent les élus ; Tissot a publié le 30 octobre 2026 sur l'enregistrement des réunions du CSE par l'employeur au regard du RGPD. Procédure côté employeur, avec Claude Meetings et les équivalents documentés lus le jour même.",
+      "angle": "Recherche du 9 décembre 2026 : les premiers résultats (leto.legal, village-justice.com, kohenavocats.com, cse-guide.fr, ceepia.com, tensoria.fr) traitent le droit (L1222-4, L2312-38, RGPD, AI Act, arrêt du 7 octobre 2026) sans dire ce que Teams, Google Meet et Zoom activent par défaut. La page ajoute le tableau des réglages par défaut documentés (prise de notes Gemini automatique en Business Standard et Plus depuis le 21 septembre 2026, politique Copilot qui impose une transcription, accord des participants désactivé, démarrage automatique Zoom sans hôte), la procédure du lundi et une note d'information à adapter.",
       "sourcesALire": [
-        "https://www.cse-guide.fr/blog/ia-cse/ (lu le 23 novembre 2026)",
-        "Éditions Tissot, L'enregistrement des réunions du CSE par l'employeur à l'épreuve du RGPD (30 octobre 2026), à lire"
+        "https://www.leto.legal/guides/ia-prise-de-notes-reunion-rgpd (lu le 9 décembre 2026)",
+        "https://www.village-justice.com/articles/enregistrement-des-reunions-transcription-que-change-arret-octobre-2026-pour,60071.html (lu le 9 décembre 2026)",
+        "https://tensoria.fr/blog/top-outils-transcription-reunion-ia (lu le 9 décembre 2026)",
+        "https://knowledge.workspace.google.com/admin/meet/upcoming-changes-to-automatic-note-taking (lu le 9 décembre 2026)",
+        "https://learn.microsoft.com/en-us/microsoftteams/settings-policies-reference (lu le 9 décembre 2026)",
+        "Cour de cassation, chambre sociale, 7 octobre 2026, n° 25-10.664 (lu le 9 décembre 2026)"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/f218e1c1e2f016505c3c28154ca4e67b404b4f83",
+      "mesureAttendue": "/blog/transcription-reunions-ia-salaries, requête « transcription réunion ia salariés » : page indexée et premières impressions deux collectes après la mise en production (à juger à partir de 2026-W52).",
       "resultat": null,
       "origine": "Recherche du 23 novembre 2026 : deux pages lues (CSE Guide, liste d'actualités Tissot) citent la transcription des réunions ; aucune page de waimia.com ne traite l'obligation côté employeur."
     },
@@ -4516,10 +4546,10 @@
         "https://platform.claude.com/docs/en/release-notes/overview (lu le 24 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/c306fe8739ef31d64dc7ce88c8017cccf77949e6",
       "mesureAttendue": "Impressions de /blog/risques-claude-pme sur 28 jours à la collecte du 30 novembre 2026 (valeur de départ) ; pas de baisse attendue à 2026-W50.",
-      "resultat": null,
+      "resultat": "gagné (aucune baisse) : /blog/risques-claude-pme, 0 puis 51 impressions sur 28 jours, position 20,7 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "Notes de version de la Claude Platform du 23 novembre 2026 et billet claude.com du même jour, lus pendant la veille du 24 novembre 2026."
     },
     {
@@ -4536,10 +4566,10 @@
         "https://support.claude.com/en/articles/16994751-artifacts-admin-guide-for-team-and-enterprise-plans (lu le 25 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/04a592ee84e854e7049ae15dfc8b6b2fea7b1b4e",
       "mesureAttendue": "Page indexée deux collectes après la mise en production ; premières impressions sur « claude artefact application ». À juger à partir de 2026-W50.",
-      "resultat": null,
+      "resultat": "gagné : 0 puis 41 impressions sur 28 jours, position 18,7 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "Veille du 25 novembre 2026 : claude.com/blog (« Turn artifacts into Mac and Windows apps », 24 novembre 2026), fonctionnalité nouvelle d'Anthropic, absente de src/content."
     },
     {
@@ -4588,19 +4618,27 @@
     {
       "id": "idee-claude-code-gitlab-ci",
       "type": "article",
-      "titreProvisoire": "Claude Code dans GitLab CI/CD : la même revue, sans GitHub",
+      "titreProvisoire": "Claude Code dans GitLab CI/CD : la même revue qu'avec GitHub, clés et droits sous contrôle",
       "requeteCible": "claude code gitlab",
       "intention": "Installer un agent de code dans une chaîne GitLab, en gardant les secrets et les droits sous contrôle.",
       "urlCible": "/blog/claude-code-gitlab-ci",
-      "angle": "À confirmer par la SERP le jour de la rédaction : la documentation de Claude Code indique que /install-github-app s'arrête sur un dépôt gitlab.com et renvoie à une page « Claude Code GitLab CI/CD » ; reprendre la procédure de /blog/agent-de-code-ci-github-actions côté GitLab (variables masquées, runners, merge requests) sans la recopier.",
+      "angle": "Angle confirmé par la SERP du 12 décembre 2026 : les premiers résultats sont la page d'Anthropic (job en mode écriture acceptEdits), les billets de GitLab et des comparatifs Duo contre Claude Code pour grands comptes ; aucun tutoriel français de revue en lecture seule, aucune page chez les concurrents suivis. Apport : job de revue en lecture seule (--tools, plafonds, artefact), piège de la variable protégée absente des pipelines de merge request, CI_JOB_TOKEN qui ne peut pas commenter, jeton de projet Reporter (Premium), tableau GitHub Actions contre GitLab CI, agent Claude de GitLab Duo et ses limites, « ne le faites pas si ». Avancée de 2026-W51 : plus aucune création planifiée en 2026-W50.",
       "sourcesALire": [
-        "https://code.claude.com/docs/fr/gitlab-ci-cd",
-        "Premiers résultats de « claude code gitlab »"
+        "https://code.claude.com/docs/fr/gitlab-ci-cd (lu le 12 décembre 2026)",
+        "https://code.claude.com/docs/en/github-actions (lu le 12 décembre 2026)",
+        "https://code.claude.com/docs/en/cli-reference (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/ci/variables/ (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/ci/pipelines/merge_request_pipelines/ (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/ci/jobs/ci_job_token/ (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/user/project/settings/project_access_tokens (lu le 12 décembre 2026)",
+        "https://docs.gitlab.com/user/duo_agent_platform/agents/external/ (lu le 12 décembre 2026)",
+        "https://about.gitlab.com/fr-fr/blog/claude-code-and-gitlab/ (lu le 12 décembre 2026)",
+        "https://www.augmentcode.com/tools/gitlab-duo-vs-claude-code (lu le 12 décembre 2026)"
       ],
-      "semainePrevue": "2026-W51",
-      "statut": "planifié",
-      "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/ab1289b29449224b08d81bc9566bee26b0095e58",
+      "mesureAttendue": "/blog/claude-code-gitlab-ci, requête « claude code gitlab » : 0 impression au 12 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
       "resultat": null,
       "origine": "Recherche du 30 novembre 2026 pour /blog/agent-de-code-ci-github-actions : https://code.claude.com/docs/fr/github-actions (lu ce jour) renvoie les dépôts GitLab vers une procédure distincte ; aucune page de src/content ne traite GitLab. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -4616,7 +4654,7 @@
         "Premiers résultats de « le chat mistral »",
         "Pages officielles de Mistral AI sur Le Chat, lues le jour de la révision"
       ],
-      "semainePrevue": "2026-W51",
+      "semainePrevue": "2026-W52",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "/ressources/guides/mistral-ai, requête « le chat mistral » : position 11,2 et 23 impressions sur 28 jours à la collecte du 30 novembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
@@ -4663,10 +4701,10 @@
         "https://support.claude.com/en/articles/18342806 (lu le 1er décembre 2026)"
       ],
       "semainePrevue": "2026-W49",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/59bfe4c9d71d0e5ad46658569a754b29429804fc",
       "mesureAttendue": "/ressources/guides/claude-cowork : page à jour sur l'offre Team au 1er décembre 2026 (correction factuelle). Attendu : impressions sur 28 jours stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
-      "resultat": null,
+      "resultat": "gagné : 86 puis 103 impressions sur 28 jours (attendu : stables ou en hausse), position 14,7 puis 24 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "Veille du 1er décembre 2026 : support.claude.com/en/articles/18342806 (expérience unifiée sur Team) et 18672918 (nouveaux projets), qui rendent fausse la ligne « Team : fusion en bêta »."
     },
     {
@@ -4790,10 +4828,10 @@
         "https://lorisgautier.fr/blog/chatgpt-dots (lu le 3 décembre 2026)"
       ],
       "semainePrevue": "2026-W49",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/93727dc733bb74cbb464eccc3b86232f8d8e0873",
       "mesureAttendue": "/blog/chatgpt-dots-europe-disponibilite, requête « chatgpt dots france » : impressions sur 28 jours à relever à la collecte du 6 décembre 2026. Attendu : hausse des impressions à deux collectes. À juger à partir de 2026-W51.",
-      "resultat": null,
+      "resultat": "perdu : 203 puis 120 impressions sur 28 jours (attendu : hausse), position 6,7 puis 7,2 ; « chatgpt dots france » sans impression sur la période (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée. Premier « perdu ».",
       "origine": "Veille du 3 décembre 2026 : flux « OpenAI News », « Bringing dots to more people in ChatGPT » (2 décembre 2026), et Blog du Modérateur (2 décembre 2026)."
     },
     {
@@ -4882,10 +4920,10 @@
         "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt (lu le 5 décembre 2026)"
       ],
       "semainePrevue": "2026-W49",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/f69591a255efb8946a45fef79701a33647f7ce77",
       "mesureAttendue": "/ressources/guides/chatgpt-dots : impressions sur 28 jours à relever à la collecte du 6 décembre 2026. Attendu : stables ou en hausse à deux collectes. À juger à partir de 2026-W51.",
-      "resultat": null,
+      "resultat": "stable : 39 puis 32 impressions sur 28 jours (attendu : stables ou en hausse), position 8,7 puis 10,1 (collecte du 14 décembre 2026, 28 jours au 11 décembre contre les 28 précédents). Indexée.",
       "origine": "Demande de Simon du 5 décembre 2026 ; annonce OpenAI du 2 décembre 2026 et page « Meet dots » lues le 5 décembre 2026."
     },
     {
@@ -4982,6 +5020,314 @@
       "mesureAttendue": "/blog/ai-act-pme-utilisatrice-ia, requête « ai act pme » : position 16,3 et 48 impressions sur 28 jours au 7 décembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
       "resultat": null,
       "origine": "performance.strikingDistance de la collecte du 7 décembre 2026 : « ai act pme », position 16,3, 48 impressions (première ligne)."
+    },
+    {
+      "id": "idee-bot-prise-notes-client-reunion",
+      "type": "article",
+      "titreProvisoire": "Le robot de prise de notes d'un client s'invite dans votre réunion : que faire",
+      "requeteCible": "bot prise de notes réunion client rgpd",
+      "intention": "Savoir comment réagir quand l'outil de transcription d'un tiers (client, fournisseur) rejoint une réunion, et que dire à ses salariés.",
+      "urlCible": "/blog/bot-prise-notes-client-reunion",
+      "angle": "Hypothèse à vérifier par la SERP : les pages lues le 9 décembre 2026 traitent l'outil de l'employeur, pas celui d'un tiers qui s'invite. Réglages documentés pour refuser ou admettre un participant robot (Teams, Meet, Zoom), qui est responsable de traitement, phrase à dire en début de réunion. Aucune offre nouvelle.",
+      "sourcesALire": [
+        "Aides officielles Teams, Google Meet et Zoom sur les participants externes et les robots de prise de notes",
+        "Pages CNIL sur l'information des personnes"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Recherche du 9 décembre 2026 pour /blog/transcription-reunions-ia-salaries : la FAQ de leto.legal (réunion avec un client) et la relecture sceptique posent le cas du robot d'un tiers ; aucune page lue n'y répond ; Claude Meetings quitte un appel si un robot extérieur arrive (src/content/blog/claude-meetings-pme.json)."
+    },
+    {
+      "type": "article",
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "resultat": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "id": "idee-claude-connecteur-microsoft-365-ecriture",
+      "titreProvisoire": "Connecteur Microsoft 365 de Claude : régler les outils d'écriture (mails, Teams, fichiers) avant qu'ils s'ouvrent",
+      "requeteCible": "claude connecteur microsoft 365",
+      "intention": "Savoir ce que Claude peut faire dans Outlook, Teams et SharePoint et comment le limiter.",
+      "urlCible": "/blog/claude-connecteur-microsoft-365",
+      "angle": "Hypothèse à vérifier par la SERP : depuis le 9 décembre 2026, les outils d'écriture bloqués par défaut passent en « Always ask » pour les organisations qui ont ajouté le connecteur avant le 9 novembre ; procédure de réglage outil par outil, restriction Entra, étiquettes Purview. Aucune offre nouvelle.",
+      "sourcesALire": [
+        "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector (lu le 10 décembre 2026)",
+        "https://claude.com/changelog (entrée du 9 décembre 2026, lue le 10 décembre 2026)"
+      ],
+      "origine": "Veille du 10 décembre 2026 : changelog de Claude du 9 décembre (outils d'écriture Microsoft 365 activés par défaut) ; aucune page publiée ne détaille ce réglage (grep de src/content)."
+    },
+    {
+      "type": "article",
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "resultat": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "id": "idee-ia-entretien-professionnel",
+      "titreProvisoire": "IA et entretien professionnel : ce qui change par rapport à l'entretien annuel",
+      "requeteCible": "ia entretien professionnel",
+      "intention": "Savoir si l'IA peut servir à préparer l'entretien professionnel obligatoire et l'état des lieux à six ans.",
+      "urlCible": "/blog/ia-entretien-professionnel",
+      "angle": "Hypothèse à vérifier par la SERP : la CNIL distingue entretien d'évaluation et entretien professionnel ; l'entretien professionnel est obligatoire et porte sur la formation et les perspectives. Usages possibles (préparation, synthèse des besoins de formation) et limites. Source primaire à lire : Code du travail, article L6315-1. Aucune offre nouvelle.",
+      "sourcesALire": [
+        "https://www.cnil.fr/fr/levaluation-annuelle-des-salaries-droits-et-obligations-des-employeurs (lu le 10 décembre 2026)",
+        "Code du travail, article L6315-1 (à lire)"
+      ],
+      "origine": "Recherche du 10 décembre 2026 pour idee-ia-entretiens-annuels-cse-rgpd : la CNIL met en garde contre la confusion entre les deux entretiens ; prefectures-regions.gouv.fr publie des consignes d'IA pour préparer l'entretien professionnel (titre relevé dans la SERP)."
+    },
+    {
+      "id": "actu-2026-12-11-gemini-agent-minis",
+      "type": "article",
+      "titreProvisoire": "Gemini agent et minis dans Google Workspace : ce qu'une PME doit décider avant d'activer",
+      "requeteCible": "gemini agent minis workspace",
+      "intention": "Savoir ce que Google a lancé dans Workspace le 9 décembre 2026 et quels réglages décider avant de l'ouvrir.",
+      "urlCible": "/blog/gemini-agent-minis-workspace-pme",
+      "angle": "Actualité (runbook 4.0) : les articles français lus le 11 décembre 2026 (Numerama, LeMagIT, Blog du Modérateur, Frandroid, Clubic) restent au niveau de l'annonce. Apport : ce que l'aide administrateur de la bêta dit et que l'annonce tait (régions de données, Vault, DLP, désactivation, agents non restaurables), classé selon Business Standard et Business Plus, mini d'équipe traité comme une identité à gouverner, procédure du lundi pour l'administrateur ou l'infogérant.",
+      "sourcesALire": [
+        "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace (lu le 11 décembre 2026)",
+        "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/ (lu le 11 décembre 2026)",
+        "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent (lu le 11 décembre 2026)",
+        "https://knowledge.workspace.google.com/p/gemini-agent-beta (lu le 11 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/4750de343df89a66dcd0524dd17bb6f0dbaf5648",
+      "mesureAttendue": "/blog/gemini-agent-minis-workspace-pme, requête « gemini agent minis workspace » : 0 impression au 11 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
+      "resultat": null,
+      "origine": "Veille du 11 décembre 2026 : flux Blog du Modérateur et Journal du Net (9 et 10 décembre), annonce primaire de Google du 9 décembre 2026 ; aucun contenu du site sur Gemini agent ni les minis (grep de src/content)."
+    },
+    {
+      "id": "w50-revision-claude-duet-disponibilite",
+      "type": "révision",
+      "titreProvisoire": "Révision : Claude Duet sort de l'aperçu de recherche, sans la France",
+      "requeteCible": "claude duet france",
+      "intention": "Savoir si Claude Duet est disponible en France et sur Team.",
+      "urlCible": "/blog/claude-duet-france-acces-rgpd",
+      "angle": "Runbook 4.1 règle 4 et 4.0 point 5 : l'annonce d'Anthropic du 10 décembre 2026 rend fausses les mentions « aperçu de recherche », « liste d'attente », « États-Unis d'abord » et « Team exclu » sur sept pages (France et RGPD, guide Duet, Duet ou Cowork, coût d'un agent toujours actif, guide IA PME 2026, service agents IA, calendrier des sorties). Disponibilité dans plus de 150 pays sauf EEE, Royaume-Uni et Suisse ; Team inclus ; Enterprise en bêta privée.",
+      "sourcesALire": [
+        "https://claude.com/resources/articles/claude-duet-waitlist-lifted (lu le 11 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/4750de343df89a66dcd0524dd17bb6f0dbaf5648",
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : la mention « sauf dans l'Espace économique européen » servie en production sur /blog/claude-duet-france-acces-rgpd.",
+      "resultat": null,
+      "origine": "Annonce d'Anthropic du 10 décembre 2026 (claude.com/blog), relevée par la veille du 11 décembre 2026."
+    },
+    {
+      "id": "idee-page-securite-publique-pme",
+      "type": "article",
+      "titreProvisoire": "Page sécurité publique d'une PME : ce qu'on peut y mettre pour recevoir moins de questionnaires",
+      "requeteCible": "trust center pme",
+      "intention": "Savoir si publier ses mesures de sécurité évite une partie des questionnaires clients, et quoi publier sans s'exposer.",
+      "urlCible": "/blog/page-securite-publique-pme",
+      "angle": "Hypothèse à vérifier par la SERP : les pages qui en parlent (orbiqhq.com) vendent un outil de trust center ; aucune ne dit ce qu'une PME sans certification peut publier, ni ce qu'il ne faut pas publier.",
+      "sourcesALire": [
+        "Premiers résultats de « trust center pme » et « page sécurité fournisseur »",
+        "https://www.orbiqhq.com/fr/glossaire/questionnaire-securite (lu le 11 décembre 2026)"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Recherche du 11 décembre 2026 pour /blog/questionnaire-securite-portail-achat : orbiqhq.com présente les trust centers comme le moyen de réduire les questionnaires entrants ; question sans réponse pour une PME."
+    },
+    {
+      "id": "actu-2026-12-12-gpt-6-3-astra",
+      "type": "article",
+      "titreProvisoire": "GPT-6.3 Astra, sorti le 11 décembre 2026 : ce qui change pour une PME",
+      "requeteCible": "gpt-6.3 astra",
+      "intention": "Savoir ce que GPT-6.3 Astra change pour une intégration API et pour une équipe sur ChatGPT Business.",
+      "urlCible": "/blog/gpt-6-3-astra-pme",
+      "angle": "Actualité (runbook 4.0) : les articles lus le 12 décembre 2026 (Le Figaro avec AFP, maccus.fr, Frandroid, DataCamp, Reuters via Boursorama) couvrent prix, usage triplé, mode persistant, audio et vidéo, tableau de benchmarks. Apport : les trois cas qui font échouer la migration (mode Pro, Ultrafast dans Responses et dans Agents), le risque d'une sortie qui change de forme dans n8n ou Make, deux garde-fous du mode persistant avec exemple chiffré, enregistrements et données, lecture du tableau par coût par tâche avec les deux mesures où Fable 5.2 garde l'avantage.",
+      "sourcesALire": [
+        "https://openai.com/index/introducing-gpt-6-3-astra (lu le 12 décembre 2026)",
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra (lu le 12 décembre 2026)",
+        "https://developers.openai.com/api/docs/guides/latest-model (lu le 12 décembre 2026)",
+        "https://developers.openai.com/api/docs/changelog (lu le 12 décembre 2026)",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (lu le 12 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/ab1289b29449224b08d81bc9566bee26b0095e58",
+      "mesureAttendue": "/blog/gpt-6-3-astra-pme, requête « gpt-6.3 astra » : 0 impression au 12 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en production. À juger à partir de 2026-W52.",
+      "resultat": null,
+      "origine": "Veille du 12 décembre 2026 : flux OpenAI News (11 décembre, 19:00 UTC), Simon Willison et Hacker News ; annonce primaire d'OpenAI du 11 décembre 2026 ; aucun contenu du site sur GPT-6.3 (grep de src/content)."
+    },
+    {
+      "id": "w50-revision-gpt-6-3-astra-pages",
+      "type": "révision",
+      "titreProvisoire": "Révision : GPT-6.3 Astra remplace GPT-6.2 Astra dans les pages prix et ChatGPT",
+      "requeteCible": "prix llm",
+      "intention": "Avoir le nom du modèle phare d'OpenAI à jour dans les pages de prix et de ChatGPT Business.",
+      "urlCible": "/ressources/outils/prix-llm-pme",
+      "angle": "Runbook 4.1 règle 4 : la sortie de GPT-6.3 Astra (11 décembre 2026, même prix) rend incomplètes quatre pages qui nomment GPT-6.2 Astra comme modèle phare : outil prix des LLM, comparatif Claude Platform contre OpenAI Platform, guide ChatGPT Business, actualité GPT-6.2. Mention du successeur et lien vers l'actualité, sans toucher aux chiffres non relus.",
+      "sourcesALire": [
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra (lu le 12 décembre 2026)",
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes (lu le 12 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W50",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/ab1289b29449224b08d81bc9566bee26b0095e58",
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « GPT-6.3 Astra » servi en production sur /ressources/outils/prix-llm-pme et /ressources/guides/chatgpt-business.",
+      "resultat": null,
+      "origine": "Annonce d'OpenAI du 11 décembre 2026, relevée par la veille du 12 décembre 2026."
+    },
+    {
+      "id": "idee-cnil-decisions-automatisees-pme",
+      "type": "article",
+      "titreProvisoire": "Décision automatisée par une IA dans une PME : quand l'article 22 du RGPD s'applique",
+      "requeteCible": "décision automatisée rgpd ia",
+      "intention": "Savoir si un tri de candidatures, un scoring de leads ou un refus de crédit fait par une IA relève des règles sur les décisions automatisées.",
+      "urlCible": "/blog/decision-automatisee-rgpd-ia-pme",
+      "angle": "Hypothèse à vérifier par la SERP : la CNIL a publié le 11 décembre 2026 une page pour savoir si les règles relatives aux décisions automatisées s'appliquent ; apport possible : appliquer sa grille aux automatisations courantes d'une PME (scoring de leads, tri de CV, relance de paiement) avec un « ne le faites pas sans » par cas.",
+      "sourcesALire": [
+        "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+        "Premiers résultats de la requête cible"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête cible, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Flux CNIL du 11 décembre 2026 (« Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s'appliquent ? »), relevé par la veille du 12 décembre 2026 ; lien direct avec le silo conformité et les automatisations de scoring. Volume non mesuré : à demander à Simon (Semrush)."
+    },
+    {
+      "id": "idee-ia-metier-immobilier",
+      "type": "article",
+      "titreProvisoire": "IA pour agence immobilière et gestionnaire de biens : annonces, mandats, état des lieux",
+      "requeteCible": "ia agence immobilière",
+      "intention": "Choisir les tâches du métier à confier à un assistant IA, avec des consignes à copier et les règles propres au métier.",
+      "urlCible": "/blog/ia-agence-immobiliere",
+      "angle": "Satellite de /secteurs/immobilier. Angle à confirmer par la recherche : règles propres au métier (loi Hoguet, données des locataires, annonces et retouches de photos), absentes des billets de la série.",
+      "sourcesALire": [
+        "Pages officielles Anthropic, OpenAI et Mistral AI, lues le jour de la rédaction",
+        "Premiers résultats de la requête, lus en entier"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
+      "resultat": null,
+      "origine": "Série « IA par métier » : /secteurs/immobilier republiée le 7 décembre 2026 (src/data/depublished.ts), sans billet de la série au 13 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
+    },
+    {
+      "id": "idee-ia-metier-juridique",
+      "type": "article",
+      "titreProvisoire": "IA pour cabinet d'avocats ou étude notariale : recherches, actes, secret professionnel",
+      "requeteCible": "ia cabinet d'avocats",
+      "intention": "Choisir les tâches du métier à confier à un assistant IA, avec des consignes à copier et les règles propres au métier.",
+      "urlCible": "/blog/ia-cabinet-avocats",
+      "angle": "Satellite de /secteurs/juridique. Angle à confirmer par la recherche : secret professionnel, règles de la profession sur l'IA, ce qui ne sort pas du cabinet.",
+      "sourcesALire": [
+        "Pages officielles Anthropic, OpenAI et Mistral AI, lues le jour de la rédaction",
+        "Premiers résultats de la requête, lus en entier"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
+      "resultat": null,
+      "origine": "Série « IA par métier » : /secteurs/juridique republiée le 7 décembre 2026, sans billet de la série au 13 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
+    },
+    {
+      "id": "w51-revision-dispatch-retire",
+      "type": "révision",
+      "titreProvisoire": "Dispatch retiré de Claude Cowork : guide Claude Code en entreprise et calendrier des sorties",
+      "requeteCible": "claude code entreprise",
+      "intention": "Savoir quels moyens de suivre une session Claude Code à distance existent encore.",
+      "urlCible": "/ressources/guides/claude-code-entreprise",
+      "angle": "Règle 4.1-4 et S35 (nouveauté Claude, pages de fond sous 48 h) : le journal des modifications de Claude annonce le 11 décembre 2026 le retrait de Dispatch ; le guide le citait encore parmi les moyens actifs. Corrigé dans le guide (FR et EN) ; ligne du 11 décembre ajoutée à /ressources/outils/calendrier-sorties-claude. Délai de 48 h dépassé de 24 h : la veille des 12 et 13 décembre n'avait pas relevé l'entrée.",
+      "sourcesALire": [
+        "https://claude.com/changelog (lu le 14 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "publié",
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « Dispatch » n'apparaît plus comme moyen actif sur /ressources/guides/claude-code-entreprise en production.",
+      "origine": "claude.com/changelog, entrée du 11 décembre 2026 « Dispatch in Claude Cowork is now retired », relevée par la veille du 14 décembre 2026.",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/0b7f6d90b1514b2430a1be1cca3630b6158a948d",
+      "resultat": null
+    },
+    {
+      "id": "w51-revision-clics-ia-search-console",
+      "type": "révision",
+      "titreProvisoire": "Clics des Aperçus IA et du Mode IA dans la Search Console et son API",
+      "requeteCible": "mesurer visibilité ia",
+      "intention": "Savoir mesurer la visibilité de son site dans ChatGPT et les moteurs IA.",
+      "urlCible": "/ressources/guides/mesurer-visibilite-ia-chatgpt",
+      "angle": "Règle 4.1-4 : le guide écrivait que les clics des Aperçus IA et du Mode IA n'avaient pas de source distincte ; Google les donne dans la Search Console depuis le 1er décembre 2026 et dans l'API (scope=generativeAi) depuis le 9 décembre. Même correction sur /blog/ai-mode-google-ai-overviews-pme (« le rapport ne donne pas de clics »).",
+      "sourcesALire": [
+        "https://developers.google.com/search/blog/2026/12/search-generative-ai-insights (lu le 14 décembre 2026)",
+        "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms (lu le 14 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "publié",
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « scope » et « generativeAi » servis en production sur les deux pages.",
+      "origine": "Veille du 14 décembre 2026 : Search Engine Journal (11 décembre 2026) rapporte l'arrivée des clics IA dans GA4 et l'API Search Console ; sources primaires Google lues.",
+      "pr": "https://github.com/virtuoseweb/waimia-web/commit/0b7f6d90b1514b2430a1be1cca3630b6158a948d",
+      "resultat": null
+    },
+    {
+      "id": "w51-revision-business-hub-ouverture",
+      "type": "révision",
+      "titreProvisoire": "Fiche entreprise ChatGPT : ouverture à plus de catégories et nouvelles méthodes de vérification",
+      "requeteCible": "fiche entreprise chatgpt",
+      "intention": "Savoir revendiquer et tenir sa fiche ChatGPT Business Hub.",
+      "urlCible": "/blog/fiche-entreprise-chatgpt-business-hub",
+      "angle": "Règle 4.1-4 : Search Engine Roundtable (10 et 11 décembre 2026) rapporte l'ouverture de Business Hub à plus de catégories, dont les services, et de nouvelles méthodes de vérification (DNS TXT, balise meta, fichier HTML, Cloudflare). À confirmer dans l'aide d'OpenAI avant toute correction.",
+      "sourcesALire": [
+        "Aide OpenAI sur ChatGPT Business Hub, version du jour",
+        "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html (signal, non primaire)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "planifié",
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : les méthodes de vérification de l'aide d'OpenAI servies en production.",
+      "origine": "Veille du 14 décembre 2026 : seroundtable.com, 10 et 11 décembre 2026.",
+      "pr": null,
+      "resultat": null
+    },
+    {
+      "id": "idee-data-act-changement-fournisseur-ia",
+      "type": "article",
+      "titreProvisoire": "Data Act : changer de fournisseur d'IA sans frais à partir du 12 janvier 2027 ?",
+      "requeteCible": "data act frais de changement fournisseur",
+      "intention": "Savoir si le Data Act permet de quitter un abonnement d'IA générative sans frais et ce qu'il faut demander au fournisseur.",
+      "urlCible": "/blog/data-act-changement-fournisseur-ia",
+      "angle": "Hypothèse à vérifier au règlement (UE) 2023/2854, articles 23 à 31 (frais de changement supprimés au 12 janvier 2027), et aux conditions de Mistral AI, OpenAI et Anthropic. ActuIA note lui-même que rien n'établit que les abonnements d'IA relèvent du texte : la page ne s'écrit que si la lecture du règlement permet une réponse nette.",
+      "sourcesALire": [
+        "EUR-Lex, règlement (UE) 2023/2854",
+        "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/ (signal du 14 décembre 2026)",
+        "Conditions commerciales de Mistral AI, OpenAI et Anthropic"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "planifié",
+      "mesureAttendue": "Page indexée et premières impressions sur la requête cible, deux collectes après la mise en production.",
+      "origine": "Veille du 14 décembre 2026 : ActuIA (14 décembre 2026) sur le Data Act et les abonnements d'IA générative ; « Data Act » absent de src/content (rg).",
+      "pr": null,
+      "resultat": null
+    },
+    {
+      "id": "w52-fusion-n8n-vs-make-zapier",
+      "type": "fusion",
+      "titreProvisoire": "Fusionner « n8n vs Make vs Zapier » dans « n8n vs Make »",
+      "requeteCible": "n8n vs make",
+      "intention": "Choisir entre n8n, Make et Zapier pour une PME.",
+      "urlCible": "/ressources/comparatifs/n8n-vs-make-vs-zapier",
+      "angle": "Règles 4.1-3 et 4.3 : les deux comparatifs traitent le même choix, aucun n'est indexé (n8n-vs-make « détectée » depuis le 4 octobre 2026, 10 collectes ; n8n-vs-make-vs-zapier depuis le 11 octobre), aucun n'a d'impression sur 28 jours au 11 décembre. n8n-vs-make reçoit 11 liens internes contre 2 et porte un mot-clé suivi : il reste ; la colonne Zapier et ce que l'autre page a de mieux y passent, puis 301.",
+      "sourcesALire": [
+        "Pages de prix et documentation de n8n, Make et Zapier, version du jour",
+        "Premiers résultats de « n8n vs make » et « n8n vs make vs zapier »"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "planifié",
+      "mesureAttendue": "/ressources/comparatifs/n8n-vs-make : non indexée, 0 impression sur 28 jours à la collecte du 14 décembre 2026. Attendu : page indexée deux collectes après la fusion.",
+      "origine": "docs/seo/data/latest.json, collecte du 14 décembre 2026 : indexation.notIndexed (weeksNotIndexed 10 et 9) et gsc-performance.json (aucune impression).",
+      "pr": null,
+      "resultat": null
     }
   ]
 }

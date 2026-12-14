@@ -509,31 +509,6 @@ test("Static · /404 (via slug invalide) rend headline + 3 paths + retour home",
   expect(paths).toBe(3);
 });
 
-/* Static · /agence/design-system · showcase atomes/molécules */
-test("Static · /agence/design-system rend showcase atoms + molecules + tokens", async ({
-  page,
-}) => {
-  const resp = await page.goto("/agence/design-system");
-  expect(resp?.status()).toBe(200);
-  await waitNoBoot(page);
-  const html = await page.content();
-  // Atoms
-  expect(html).toContain("Kicker");
-  expect(html).toContain("Button");
-  expect(html).toContain("PillCTA");
-  expect(html).toContain("TerminalCTA");
-  // Molecules
-  expect(html).toContain("StatRow");
-  expect(html).toContain("TechPillRow");
-  expect(html).toContain("RelatedCards");
-  // Templates mention
-  expect(html).toContain("HubTemplate");
-  expect(html).toContain("TrustLegalTemplate");
-  // Color tokens
-  expect(html).toContain("--accent");
-  expect(html).toContain("#C94F2E");
-});
-
 /* SEO · meta description sur 8 nouvelles pages */
 test("SEO · meta description + canonical sur 8 nouvelles pages", async ({
   page,
@@ -577,7 +552,6 @@ test("Templates étendus · pas de liens 'click here' / 'cliquez ici' sur 10 pag
     "/agence/careers",
     "/ressources/blog",
     "/404",
-    "/agence/design-system",
   ];
   for (const route of routes) {
     await page.goto(route);

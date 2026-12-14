@@ -1,6 +1,6 @@
 name: GF-1 · Vercel preview visual sweep
 
-# Gate GF-1 (preuve visuelle empirique) sur les 57 /preview/<type> de la bibliothèque,
+# Gate GF-1 (preuve visuelle empirique) sur les pages publiques du sitemap du build,
 # exécuté contre la PREVIEW VERCEL déployée — ce que la VM cloud claude.ai/code ne peut
 # PAS faire (egress proxy bloque *.vercel.app : « Host not in allowlist »). Le runner CI a
 # le réseau ouvert. Cf docs/21-GF1-CLOUD-SWEEP.md.
@@ -87,7 +87,7 @@ jobs:
         if: steps.preflight.outputs.run == 'true'
         run: pnpm exec playwright install --with-deps chromium
 
-      - name: Build (pour énumérer les 57 types depuis dist/client/preview)
+      - name: Build (pour énumérer les pages publiques depuis dist/client/sitemap-*.xml)
         if: steps.preflight.outputs.run == 'true'
         run: pnpm build
 
@@ -107,12 +107,12 @@ jobs:
         run: |
           node scripts/gf1-cloud-sweep.mjs \
             --base "${{ steps.url.outputs.url }}" \
-            --dist-preview dist/client/preview \
+            --dist dist/client \
             --out gf1-artifacts \
             --header "x-vercel-protection-bypass: $BYPASS" \
             --header "x-vercel-set-bypass-cookie: true"
 
-      # Upload uniquement en cas d'échec : sur un run PASS (majorité des cas), les 223
+      # Upload uniquement en cas d'échec : sur un run PASS (majorité des cas), les
       # screenshots (~4 Mo) n'ont aucune valeur de debug. Évite d'épuiser le quota de
       # stockage Actions du compte (cf incident 2026-07-21, artefacts PASS accumulés).
       - name: Upload screenshots + summary (si échec)

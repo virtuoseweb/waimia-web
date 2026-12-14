@@ -10,6 +10,7 @@
 import type { SectionByType } from '@waimia/ds-kernel';
 import Button from '../ui/atoms/Button.astro';
 import Kicker from '../ui/atoms/Kicker.astro';
+import DirectCallNote from '../ui/molecules/DirectCallNote.astro';
 
 interface Props {
   data: SectionByType<'hero-split-media'>;
@@ -35,6 +36,15 @@ const illusSide = illustration?.side ?? 'right';
 // Lede seul (ni question `definition_kicker`, ni `subtitle`) : il porte tout l'appui du
 // titre, donc il passe en registre de lecture (cf .hsm-lede--solo).
 const soloLede = !definitionKicker && !subtitle;
+// Fondateur (gabarit G1) : photo ronde + nom + phrase sous les CTA, dans les deux mises en
+// page. Absent → rien de rendu.
+const founder = data.founder;
+const founderProps = founder && {
+  photo: founder.photo,
+  alt: isFr ? founder.alt_fr : founder.alt_en,
+  name: founder.name,
+  line: isFr ? founder.line_fr : founder.line_en,
+};
 ---
 <section class:list={['hsm', illustration && `hsm--illus hsm--illus-${illusSide}`]} data-bg={data.background === 'ink' ? 'ink' : undefined}>
   {illustration ? (
@@ -64,6 +74,12 @@ const soloLede = !definitionKicker && !subtitle;
           )}
         </div>
 
+        {founderProps && (
+          <div class="hsm-founder">
+            <DirectCallNote {...founderProps} size="lg" loading="eager" />
+          </div>
+        )}
+
         {badges.length > 0 && (
           <ul class="hsm-badges" aria-label={isFr ? 'Capacités' : 'Capabilities'}>
             {badges.map((b) => <li class="hsm-badge">{isFr ? b.label_fr : b.label_en}</li>)}
@@ -92,6 +108,12 @@ const soloLede = !definitionKicker && !subtitle;
             </Button>
           )}
         </div>
+
+        {founderProps && (
+          <div class="hsm-founder">
+            <DirectCallNote {...founderProps} size="lg" loading="eager" />
+          </div>
+        )}
 
         {badges.length > 0 && (
           <ul class="hsm-badges" aria-label={isFr ? 'Capacités' : 'Capabilities'}>
@@ -229,6 +251,8 @@ const soloLede = !definitionKicker && !subtitle;
     .hsm-badge:hover { border-color: var(--accent-text); color: var(--accent-text); }
 
     .hsm-ctas { display: flex; gap: var(--space-3); flex-wrap: wrap; }
+    /* Fondateur : sous les CTA (l'action d'abord), avant les badges. */
+    .hsm-founder { margin: var(--space-5) 0 0; }
 
     /* Carte média · line-art currentColor (inversion gratuite ink/paper) */
     .hsm-media {
@@ -300,6 +324,7 @@ const soloLede = !definitionKicker && !subtitle;
     .hsm--illus .hsm-def-kicker,
     .hsm--illus .hsm-lede,
     .hsm--illus .hsm-badges,
+    .hsm--illus .hsm-founder,
     .hsm--illus .hsm-ctas { max-width: clamp(300px, 38%, 460px); }
     .hsm--illus .hsm-kicker { position: relative; z-index: 2; }
 
@@ -355,6 +380,7 @@ const soloLede = !definitionKicker && !subtitle;
     .hsm--illus-left .hsm-def-kicker,
     .hsm--illus-left .hsm-lede,
     .hsm--illus-left .hsm-badges,
+    .hsm--illus-left .hsm-founder,
     .hsm--illus-left .hsm-ctas { margin-left: auto; }
     .hsm--illus-left :global(.hsm-kicker) { max-width: min(66%, 760px); }
     .hsm-illus {
@@ -397,6 +423,7 @@ const soloLede = !definitionKicker && !subtitle;
       .hsm--illus .hsm-def-kicker,
       .hsm--illus .hsm-lede,
       .hsm--illus .hsm-badges,
+      .hsm--illus .hsm-founder,
       .hsm--illus .hsm-ctas { max-width: none; }
       .hsm--illus-left :global(.hsm-kicker),
       .hsm--illus-left .hsm-title--illus,
@@ -404,6 +431,7 @@ const soloLede = !definitionKicker && !subtitle;
       .hsm--illus-left .hsm-def-kicker,
       .hsm--illus-left .hsm-lede,
       .hsm--illus-left .hsm-badges,
+      .hsm--illus-left .hsm-founder,
       .hsm--illus-left .hsm-ctas { margin-left: 0; }
       .hsm--illus-left :global(.hsm-kicker) { max-width: none; }
     }
@@ -433,6 +461,7 @@ const soloLede = !definitionKicker && !subtitle;
       .hsm-badge { font-size: var(--text-micro); padding: var(--space-1) var(--space-3); }
       .hsm-ctas { gap: var(--space-2); }
       .hsm-ctas :global(.btn) { flex: 1 1 auto; justify-content: center; }
+      .hsm-founder { margin-top: var(--space-3); }
       /* Média : ordre naturel (sous le texte), bandeau court décoratif. */
       .hsm-media { aspect-ratio: 16 / 9; }
     }

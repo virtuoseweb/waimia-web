@@ -1,0 +1,738 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "IA image en entreprise : le guide complet pour une PME (2026)",
+  "title_en": "AI images for business: the complete guide for an SMB (2026)",
+  "seoTitle_fr": "IA image en entreprise : outils, droits, données (2026)",
+  "seoTitle_en": "AI images for business: tools, rights, data (2026)",
+  "description_fr": "Générateurs d'images IA pour une PME : six outils comparés (prix, droits d'usage, données), droit d'auteur, AI Act article 50 et mise en route.",
+  "description_en": "AI image generators for an SMB: six tools compared (price, usage rights, data), copyright, AI Act Article 50 and a four-step rollout.",
+  "callPromise_fr": "15 min avec Simon pour savoir quels visuels confier à l'IA",
+  "callPromise_en": "15 min with Simon to find out which visuals to hand to AI",
+  "slug": "ia-image-entreprise",
+  "publishedAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "category": "claude",
+  "tags": [
+    "ia-image",
+    "generateur-image-ia",
+    "midjourney",
+    "adobe-firefly",
+    "ai-act",
+    "droit-d-auteur",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "Commission européenne, AI Act Service Desk, article 50 (texte consolidé au 27 juillet 2026), lu le 11 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, questions et réponses sur les obligations de transparence de l'article 50 (date d'application, hypertrucages, marquage), lu le 11 décembre 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, AI Act Service Desk, article 99 (sanctions), lu le 11 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99",
+      "type": "state"
+    },
+    {
+      "name": "Ministère de la Culture, CSPLA, « Publication du rapport de mission sur le statut des productions de l'intelligence artificielle » (16 juillet 2026), lu le 11 décembre 2026",
+      "url": "https://www.culture.gouv.fr/nous-connaitre/organisation-du-ministere/conseil-superieur-de-la-propriete-litteraire-et-artistique-cspla/travaux-et-publications-du-cspla/missions-du-cspla/publication-du-rapport-de-mission-sur-le-statut-des-productions-de-l-intelligence-artificielle",
+      "type": "state",
+      "publishedAt": "2026-07-16"
+    },
+    {
+      "name": "CSPLA, Rapport de mission relatif au statut des productions de l'intelligence artificielle (présenté en séance plénière le 9 juillet 2026, PDF), lu le 11 décembre 2026",
+      "url": "https://www.culture.gouv.fr/mc/content/download/395162/file/CSPLA_Statut_des_productions_IA_juillet_2026-9%20(4).pdf?inLanguage=fre-FR&version=2",
+      "type": "state",
+      "publishedAt": "2026-07-16"
+    },
+    {
+      "name": "CNIL, « Demander le retrait de votre image en ligne » (droit à l'image et article 9 du Code civil), lu le 11 décembre 2026",
+      "url": "https://www.cnil.fr/fr/demander-le-retrait-de-votre-image-en-ligne",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, « Puis-je refuser que ma photographie figure dans l'annuaire du personnel ? », lu le 11 décembre 2026",
+      "url": "https://www.cnil.fr/fr/cnil-direct/question/puis-je-refuser-que-ma-photographie-figure-dans-lannuaire-du-personnel",
+      "type": "state"
+    },
+    {
+      "name": "OpenAI, Help Center, « Images in ChatGPT » (ChatGPT Images 2.6, offres), lu le 11 décembre 2026",
+      "url": "https://help.openai.com/en/articles/11084440-images-in-chatgpt",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, API, « Image generation » (GPT-Image-2.6 Sunburst et Flare, tarifs), lu le 11 décembre 2026",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, API, tarifs (GPT-Image-2.6, 30 $ par million de jetons de sortie image), lu le 11 décembre 2026",
+      "url": "https://developers.openai.com/api/docs/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, Help Center, « Provenance signals in content processed by OpenAI tools », lu le 11 décembre 2026",
+      "url": "https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, conditions d'utilisation pour l'Europe (mises à jour le 16 janvier 2026), lu le 11 décembre 2026",
+      "url": "https://openai.com/policies/eu-terms-of-use/",
+      "type": "enterprise",
+      "publishedAt": "2026-01-16"
+    },
+    {
+      "name": "OpenAI, Services Agreement (contrat des offres Business et de l'API), lu le 11 décembre 2026",
+      "url": "https://openai.com/policies/services-agreement/",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, Help Center, « How your data is used to improve model performance », lu le 11 décembre 2026",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, « Introducing Nano Banana 3 » (8 décembre 2026), lu le 11 décembre 2026",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "name": "Google AI Studio, modèle Gemini Nano Banana 3 (tarifs de l'API, données du niveau payant), lu le 11 décembre 2026",
+      "url": "https://aistudio.google.com/docs/models/gemini-nano-banana-3",
+      "type": "enterprise"
+    },
+    {
+      "name": "Gemini, abonnements en France (gratuit, Google AI Plus, Pro, Ultra), lu le 11 décembre 2026",
+      "url": "https://gemini.google/subscriptions/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, conditions d'utilisation (version française, section « Votre contenu »), lu le 11 décembre 2026",
+      "url": "https://policies.google.com/terms?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Gemini Apps Help, Gemini Apps Privacy Hub, lu le 11 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/13594961",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Workspace Help, Generative AI in Google Workspace Privacy Hub, lu le 11 décembre 2026",
+      "url": "https://support.google.com/a/answer/15706919",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google Cloud, services d'IA générative couverts par l'indemnisation (dernière modification le 7 décembre 2026), lu le 11 décembre 2026",
+      "url": "https://cloud.google.com/terms/generative-ai-indemnified-services",
+      "type": "enterprise",
+      "publishedAt": "2026-12-07"
+    },
+    {
+      "name": "Midjourney, Terms of Service (version du 27 mai 2026), lu le 11 décembre 2026",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service",
+      "type": "enterprise",
+      "publishedAt": "2026-05-27"
+    },
+    {
+      "name": "Midjourney, abonnements et tarifs, lu le 11 décembre 2026",
+      "url": "https://www.midjourney.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Midjourney, Comparing Midjourney Plans (prix mensuels et annuels, seuil de chiffre d'affaires), lu le 11 décembre 2026",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "type": "enterprise"
+    },
+    {
+      "name": "Midjourney, Version (V9 par défaut depuis le 9 décembre 2026), lu le 11 décembre 2026",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version",
+      "type": "enterprise",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "name": "Midjourney, AB2013 Documentation (données d'entraînement, mise à jour du 20 janvier 2026), lu le 11 décembre 2026",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/42829949256205-AB2013-Documentation",
+      "type": "enterprise",
+      "publishedAt": "2026-01-20"
+    },
+    {
+      "name": "Midjourney, Data Deletion and Privacy FAQ (mise à jour du 3 septembre 2026), lu le 11 décembre 2026",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/32084462534541-Data-Deletion-and-Privacy-FAQ",
+      "type": "enterprise",
+      "publishedAt": "2026-09-03"
+    },
+    {
+      "name": "Adobe, Firefly, comparaison des formules (prix en dollars), lu le 11 décembre 2026",
+      "url": "https://www.adobe.com/products/firefly/plans.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Adobe, Firefly pour les entreprises (sécurité commerciale, indemnisation, entraînement), lu le 11 décembre 2026",
+      "url": "https://business.adobe.com/products/firefly-business/firefly-ai-approach.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, tarifs de Vibe (ancien Le Chat), lu le 11 décembre 2026",
+      "url": "https://mistral.ai/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation, outil de génération d'images (fournisseur tiers), lu le 11 décembre 2026",
+      "url": "https://docs.mistral.ai/studio/agents/agent-tools/image-generation",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, conditions d'utilisation des consommateurs de l'Espace économique européen, lu le 11 décembre 2026",
+      "url": "https://legal.mistral.ai/terms/eu-consumers-terms-of-service",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, conditions commerciales (usages interdits), lu le 11 décembre 2026",
+      "url": "https://legal.mistral.ai/terms/commercial-terms-of-service",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, Help Center, « Do you use my user data to train your Artificial Intelligence models? », lu le 11 décembre 2026",
+      "url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
+      "type": "enterprise"
+    },
+    {
+      "name": "Black Forest Labs, tarifs de l'API FLUX (FLUX 3.1 Image Fast et Quality), lu le 11 décembre 2026",
+      "url": "https://bfl.ai/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Black Forest Labs, Help Center, « Can I use the API for a commercial application? », lu le 11 décembre 2026",
+      "url": "https://help.bfl.ai/articles/4375863104-can-i-use-the-api-for-a-commercial-application",
+      "type": "enterprise"
+    },
+    {
+      "name": "Black Forest Labs, Privacy Policy (utilisation des entrées et des sorties pour l'entraînement), lu le 11 décembre 2026",
+      "url": "https://bfl.ai/legal/privacy-policy",
+      "type": "enterprise"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Peut-on utiliser une image IA à des fins commerciales ?",
+      "a": "Oui, à deux conditions. L'éditeur doit l'autoriser, et l'image ne doit rien reprendre qui appartienne à quelqu'un d'autre. OpenAI, Mistral et Midjourney écrivent que vous possédez les sorties, Google dit qu'il ne revendique pas la propriété de ce que vous générez, et Black Forest Labs inclut les droits commerciaux dans son API. Midjourney impose un abonnement Pro ou Mega aux entreprises de plus d'un million de dollars de chiffre d'affaires. Cette autorisation vient d'un contrat, et elle ne vous protège pas d'une accusation de contrefaçon si l'image reproduit un logo, un personnage ou le style reconnaissable d'un artiste."
+    },
+    {
+      "q": "Faut-il signaler qu'une image est générée par IA ?",
+      "a": "Pas toujours. Depuis le 2 août 2026, l'article 50 de l'AI Act oblige l'entreprise qui diffuse une image à signaler un hypertrucage, c'est-à-dire une image qui ressemble à des personnes, objets, lieux ou événements existants et qui paraîtrait faussement authentique. Une illustration stylisée que personne ne prendra pour une photo n'est pas visée. Le filigrane de l'éditeur ne suffit pas, la mention doit être visible, au plus tard à la première exposition. Dans le doute, je mentionne."
+    },
+    {
+      "q": "Qui est propriétaire d'une image générée par IA ?",
+      "a": "Il faut séparer le contrat et le droit d'auteur. Côté contrat, OpenAI, Mistral et Midjourney écrivent que vous possédez les sorties, dans la mesure permise par la loi. Côté droit d'auteur, tout dépend de l'apport humain : d'après le rapport remis au CSPLA en juillet 2026, une image générée sans intervention humaine significative reste étrangère au droit d'auteur et tombe dans le domaine public, alors qu'une création où l'humain dirige, sélectionne et retouche peut être protégée si elle est originale. Ce rapport est un avis remis au ministre, pas une loi."
+    },
+    {
+      "q": "Peut-on générer une image à partir de la photo d'un client ou d'un salarié ?",
+      "a": "Seulement avec son accord, de préférence écrit, et un accord qui couvre aussi ce traitement. La CNIL rappelle que le droit à l'image relève de l'article 9 du Code civil et qu'un employeur doit obtenir l'autorisation d'un salarié avant d'utiliser sa photo. Évitez en plus le compte personnel : sur ChatGPT Free, Plus et Pro, vos contenus peuvent servir à entraîner les modèles tant que vous n'avez pas désactivé l'option."
+    },
+    {
+      "q": "L'éditeur utilise-t-il mes images et mes prompts pour entraîner son modèle ?",
+      "a": "Cela dépend du compte, pas seulement de l'outil. Sur ChatGPT, oui en Free, Plus et Pro sauf désactivation, non par défaut en Business, Enterprise, Edu et par l'API. Sur Gemini, selon vos réglages avec un compte personnel, et pas hors de votre domaine sans permission avec Workspace. Chez Mistral Vibe, oui par défaut en individuel, non par défaut en Enterprise. Chez Black Forest Labs, oui, sauf opposition par e-mail. Chez Adobe, non pour le contenu des abonnés. Midjourney écrit que ses données d'entraînement incluent des données fournies par ses utilisateurs."
+    },
+    {
+      "q": "Quel générateur d'images choisir pour une PME ?",
+      "a": "Je commence par l'outil déjà sous contrat chez vous. Avec ChatGPT Business ou Google Workspace, la génération d'images est déjà là, avec un cadre de données écrit. Adobe Firefly se justifie si vos équipes vivent dans Photoshop, et l'indemnisation en cas de litige ne s'obtient que sur les offres entreprise. Midjourney se choisit pour son rendu, avec le mode privé réservé à Pro et Mega (dès 60 $ par mois). Une API (FLUX, GPT-Image, Nano Banana) n'a de sens que si vous intégrez la génération à un outil à vous."
+    },
+    {
+      "q": "Combien coûte une image générée par IA ?",
+      "a": "Dans une application, rien par image : vous payez un abonnement avec un plafond d'usage. Par l'API, le prix se compte à l'image : 0,015 $ (Fast) ou 0,03 $ (Quality) en 1K avec FLUX 3.1 chez Black Forest Labs, 0,0336 $ en 1K avec Nano Banana 3. OpenAI facture 30 $ par million de jetons de sortie image, ce qui donne un coût qui varie avec la taille et la qualité. Le vrai coût, c'est le temps de relecture et de retouche."
+    },
+    {
+      "q": "Comment savoir si une image a été générée par IA ?",
+      "a": "Google dit que chaque image de Nano Banana 3 porte un filigrane SynthID invisible et des Content Credentials C2PA, vérifiables dans l'application Gemini, dans la recherche Google ou avec SynthID Detector. OpenAI ajoute Content Credentials et SynthID aux images de ChatGPT et de l'API, avec un contrôle sur openai.com/verify. Ces signaux ne sont pas infaillibles : une capture d'écran ou une conversion de fichier peut effacer les métadonnées, et un recadrage ou une compression forts peuvent rendre un filigrane indétectable."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Can you use an AI image for commercial purposes?",
+      "a": "Yes, on two conditions. The provider must allow it, and the image must not reuse anything that belongs to someone else. OpenAI, Mistral and Midjourney write that you own the outputs, Google says it does not claim ownership of what you generate, and Black Forest Labs includes commercial rights in its API. Midjourney requires a Pro or Mega subscription from companies with more than one million dollars in annual revenue. That permission comes from a contract, and it does not protect you from an infringement claim if the image reproduces a logo, a character or an artist's recognisable style."
+    },
+    {
+      "q": "Do you have to say an image is AI-generated?",
+      "a": "Not always. Since 2 August 2026, Article 50 of the AI Act requires the company that publishes an image to disclose a deep fake, meaning an image that resembles existing people, objects, places or events and would falsely appear authentic. A stylised illustration nobody will take for a photo is not covered. The provider's watermark is not enough, the disclosure must be visible, at the latest at first exposure. When in doubt, I add the label."
+    },
+    {
+      "q": "Who owns an AI-generated image?",
+      "a": "Contract and copyright have to be kept apart. By contract, OpenAI, Mistral and Midjourney write that you own the outputs, to the extent permitted by law. For copyright, everything depends on the human input: according to the report submitted to the CSPLA in July 2026, an image generated without significant human intervention stays outside copyright and falls into the public domain, whereas a creation where a person directs, selects and retouches can be protected if it is original. That report is an opinion given to the minister, not a law."
+    },
+    {
+      "q": "Can you generate an image from a client's or an employee's photo?",
+      "a": "Only with their consent, preferably in writing, and consent that also covers this processing. The CNIL reminds that the right to one's image rests on Article 9 of the Civil Code and that an employer must get an employee's authorisation before using their photo. Also avoid personal accounts: on ChatGPT Free, Plus and Pro, your content can be used to train the models unless you have switched the option off."
+    },
+    {
+      "q": "Does the provider use my images and prompts to train its model?",
+      "a": "It depends on the account, not only on the tool. On ChatGPT, yes in Free, Plus and Pro unless you opt out, not by default in Business, Enterprise, Edu and through the API. On Gemini, according to your settings with a personal account, and not outside your domain without permission with Workspace. At Mistral Vibe, yes by default for individuals, not by default on Enterprise. At Black Forest Labs, yes, unless you object by email. At Adobe, no for subscribers' content. Midjourney writes that its training data includes data provided by its users."
+    },
+    {
+      "q": "Which image generator should an SMB choose?",
+      "a": "I start with the tool you already have under contract. With ChatGPT Business or Google Workspace, image generation is already there, with a written data framework. Adobe Firefly makes sense if your teams live in Photoshop, and indemnification in a dispute is only available on enterprise plans. Midjourney is chosen for its look, with private mode reserved for Pro and Mega (from $60 a month). An API (FLUX, GPT-Image, Nano Banana) only makes sense if you build generation into a tool of your own."
+    },
+    {
+      "q": "How much does an AI-generated image cost?",
+      "a": "In an app, nothing per image: you pay a subscription with a usage cap. Through an API, the price is per image: $0.015 (Fast) or $0.03 (Quality) at 1K with FLUX 3.1 from Black Forest Labs, $0.0336 at 1K with Nano Banana 3. OpenAI charges $30 per million image output tokens, so the cost varies with size and quality. The real cost is the time spent reviewing and retouching."
+    },
+    {
+      "q": "How can you tell whether an image was AI-generated?",
+      "a": "Google says every Nano Banana 3 image carries an invisible SynthID watermark and C2PA Content Credentials, which can be checked in the Gemini app, in Google Search or with SynthID Detector. OpenAI adds Content Credentials and SynthID to images from ChatGPT and the API, with a check at openai.com/verify. These signals are not foolproof: a screenshot or a file conversion can erase the metadata, and heavy cropping or compression can make a watermark undetectable."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/ia-image-chevalet-paper.webp",
+        "alt_fr": "Un petit homme tend un pinceau vers un chevalet géant dont la toile est déjà peinte ; au loin, un chevalet vide",
+        "alt_en": "A small man reaches a brush toward a giant easel whose canvas is already painted; an empty easel stands far off",
+        "side": "right"
+      },
+      "kicker_fr": "§ Guide · IA image",
+      "kicker_en": "§ Guide · Image AI",
+      "h1_fr": "IA image en entreprise : <i class=\"acc\">le guide pour une PME</i> française",
+      "h1_en": "AI images for business: <i class=\"acc\">the guide for a French SMB</i>",
+      "lede_fr": "Un générateur d'images IA fabrique un visuel à partir d'une phrase. Pour une PME, la question n'est pas de savoir lequel est le plus beau, mais ce que vous avez le droit d'en faire, ce que vous devez signaler et ce que vous lui confiez.",
+      "lede_en": "An AI image generator makes a visual from a sentence. For an SMB, the question is not which one looks best, but what you may do with it, what you must disclose and what you hand over to it.",
+      "badges": [
+        {
+          "label_fr": "Mis à jour le 11 décembre 2026",
+          "label_en": "Updated on 11 December 2026"
+        },
+        {
+          "label_fr": "Six outils comparés",
+          "label_en": "Six tools compared"
+        },
+        {
+          "label_fr": "Droits, AI Act, données",
+          "label_en": "Rights, AI Act, data"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Recevoir la charte IA en PDF",
+        "label_en": "Get the AI policy template",
+        "href": "#charte-ia-image",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "11 décembre 2026",
+      "updatedDate": "11 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Un générateur d'images IA, c'est quoi ?",
+      "question_en": "What is an AI image generator?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "Un générateur d'images IA produit ou retouche une image à partir d'un texte, d'une photo de départ ou des deux. Une PME s'en sert surtout pour des visuels de réseaux sociaux, des déclinaisons publicitaires, des maquettes, des illustrations d'articles et des photos produit retouchées. Le choix de l'outil compte moins que trois règles : les droits, le signalement, les données.",
+      "answer_en": "An AI image generator produces or retouches an image from a text, a starting photo or both. An SMB mostly uses it for social media visuals, ad variations, mock-ups, article illustrations and retouched product photos. The choice of tool matters less than three rules: rights, disclosure, data."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce qu'une PME fait vraiment d'un générateur d'images</h2><ul><li>Pour les réseaux sociaux, un fond, une scène ou une illustration qui accompagne un texte, jamais le portrait de votre équipe.</li><li>Pour la publicité, le même visuel décliné en plusieurs formats et plusieurs fonds, avec un humain qui garde la charte. C'est le terrain de notre <a href=\"/services/publicite-en-ligne\">travail sur les campagnes</a>.</li><li>Les maquettes et planches d'ambiance, avant de payer un photographe ou un graphiste, pour trancher une direction. Pour l'identité elle-même, voyez notre <a href=\"/services/branding\">service de branding</a>.</li><li>Les illustrations d'articles et de présentations.</li><li>Les photos produit retouchées, avec fond détouré, décor remplacé ou lumière corrigée. C'est l'usage le plus utile, et le plus risqué, parce que l'image prétend montrer un produit réel.</li></ul><p>Je déconseille le faux visage (un client, un salarié ou un « expert » qui n'existe pas), qui peut constituer un hypertrucage au sens de l'AI Act, et l'image censée prouver quelque chose (un chantier, un résultat, un avis), qui ruine votre crédibilité le jour où quelqu'un vérifie.</p><p>Les noms de modèles changent vite. Google a présenté Nano Banana 3 le 8 décembre 2026, et Midjourney a fait de V9 son modèle par défaut le 9 décembre. Je ne signerais pas un abonnement annuel pour un nom de version. Le critère durable est le contrat qui encadre vos images et vos données. L'IA image s'intègre à l'ensemble de <a href=\"/services/ia-marketing\">votre marketing</a> ; l'outil seul n'y suffit pas.</p>",
+      "html_en": "<h2>What an SMB really does with an image generator</h2><ul><li>For social media, a background, a scene or an illustration that goes with a text, never a portrait of your team.</li><li>For advertising, the same visual adapted to several formats and backgrounds, with a human who keeps the brand rules. That is the ground of our <a href=\"/services/publicite-en-ligne\">campaign work</a>.</li><li>Mock-ups and mood boards, before paying a photographer or a designer, to settle a direction. For the identity itself, see our <a href=\"/services/branding\">branding service</a>.</li><li>Illustrations for articles and presentations.</li><li>Retouched product photos, with a cut-out background, a replaced setting or corrected light. It is the most useful use and the riskiest, because the image claims to show a real product.</li></ul><p>I advise against the fake face (a client, an employee or an \"expert\" who does not exist), which can amount to a deep fake under the AI Act, and against the image meant to prove something (a worksite, a result, a review), which ruins your credibility the day someone checks.</p><p>Model names change fast. Google introduced Nano Banana 3 on 8 December 2026, and Midjourney made V9 its default model on 9 December. I would not sign an annual subscription for a version name: the lasting criterion is the contract that governs your images and your data. Image AI belongs inside <a href=\"/services/ia-marketing\">your wider marketing</a>; the tool alone is not enough.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Outils",
+      "kicker_en": "§ Tools",
+      "heading_fr": "Six générateurs d'images, et ce que chaque éditeur dit de vos droits et de vos données",
+      "heading_en": "Six image generators, and what each provider says about your rights and your data",
+      "caption_fr": "Source : pages officielles de chaque éditeur (liste dans Sources), modèles et prix de décembre 2026. Prix catalogue, hors remises de lancement ; en dollars quand l'éditeur n'affiche pas d'euros. Les éditeurs modifient ces pages souvent : relisez-les avant d'acheter.",
+      "caption_en": "Source: each provider's official pages (list under Sources), models and prices as of December 2026. List prices, launch discounts excluded; in dollars when the provider shows no euros. Providers change these pages often: reread them before buying.",
+      "columns_fr": [
+        "Outil et modèle",
+        "Accès",
+        "Ce qu'il fait bien",
+        "Prix affiché",
+        "Droits et données, selon l'éditeur"
+      ],
+      "columns_en": [
+        "Tool and model",
+        "Access",
+        "What it does well",
+        "Listed price",
+        "Rights and data, according to the provider"
+      ],
+      "rows_fr": [
+        [
+          "ChatGPT Images 2.6 (OpenAI) ; GPT-Image-2.6 Sunburst et Flare dans l'API",
+          "Application ChatGPT, toutes les offres, dans les pays pris en charge ; API (vérification de l'organisation possible)",
+          "Texte dans l'image, fond transparent, retouches qui gardent les détails d'une version à l'autre. Flare pour itérer vite, Sunburst pour le détail",
+          "Inclus dans chaque offre ChatGPT, avec des plafonds selon l'offre ; API : 30 $ par million de jetons de sortie image",
+          "Vous possédez les sorties, dans la mesure permise par la loi. Free, Plus et Pro : contenus utilisables pour l'entraînement sauf désactivation. Business, Enterprise, Edu et API : pas d'entraînement par défaut"
+        ],
+        [
+          "Nano Banana 3 (Google), présenté le 8 décembre 2026",
+          "Application Gemini, recherche Google, Gemini Notebook ; Docs, Slides et Drive sur certaines offres Workspace Business et Enterprise ; API payante",
+          "Modifier un objet sans toucher au reste de la scène, fond transparent, personnages cohérents, retouches qui tiennent sur plusieurs tours",
+          "Gratuit avec un compte Google ; Google AI Plus 4,99 € et Pro 21,99 € par mois ; API : 0,0336 $ par image en 1K, niveau payant seulement",
+          "Google ne revendique pas la propriété de ce que vous générez. Compte personnel : historique utilisable pour l'entraînement selon vos réglages, relecture humaine possible. Workspace : pas d'entraînement hors de votre domaine sans permission"
+        ],
+        [
+          "Midjourney V9, modèle par défaut depuis le 9 décembre 2026",
+          "Site midjourney.com et Discord, sur abonnement",
+          "Rendu esthétique, scènes d'ambiance, texte mieux rendu en V9, agrandissement 4K",
+          "De 10 à 120 $ par mois (de 8 à 96 $ en annuel). Pro ou Mega obligatoires au-delà d'un million de dollars de chiffre d'affaires",
+          "Vous possédez vos images, dans la mesure permise par la loi ; Midjourney garde une licence perpétuelle. Créations publiques par défaut, mode privé sur Pro et Mega. Données d'entraînement : celles de ses utilisateurs incluses. Serveurs aux États-Unis"
+        ],
+        [
+          "Adobe Firefly (modèles Firefly et modèles partenaires)",
+          "Site Firefly, Photoshop et Adobe Express ; partenaires dont GPT Image, Nano Banana et FLUX",
+          "Retouche et remplissage génératif dans Photoshop, déclinaisons, modèles entraînés sur des contenus sous licence",
+          "Standard 9,99 $, Pro 19,99 $, Pro Plus 49,99 $ par mois (page américaine)",
+          "Sorties des modèles Firefly utilisables commercialement ; pour les modèles partenaires, c'est à vous d'en juger. Pas d'entraînement sur le contenu des abonnés. Indemnisation sur contrat entreprise. Content Credentials ajoutés"
+        ],
+        [
+          "Mistral Vibe, ancien Le Chat",
+          "Application et site web, offre gratuite comprise",
+          "Génération et retouche d'images dans la conversation, avec le reste de l'assistant",
+          "Image basique en gratuit ; Pro 14,99 $ par mois ; Team 24,99 $ par utilisateur et par mois",
+          "Vous possédez les sorties (conditions européennes). Les images viennent d'un fournisseur tiers qui ajoute son marquage. Individuel : entraînement par défaut, désactivable. Enterprise : désactivé par défaut"
+        ],
+        [
+          "FLUX 3.1 Image (Black Forest Labs), par l'API",
+          "API et Playground, paiement à l'usage, sans abonnement",
+          "Intégrer la génération à vos propres outils. Quality pour la typographie et le détail, Fast pour le volume",
+          "Dès 0,015 $ (Fast) et 0,03 $ (Quality) par image en 1K, prix catalogue",
+          "Droits commerciaux inclus pour les images générées par l'API. Entrées et sorties utilisées pour l'entraînement, avec opposition par e-mail"
+        ]
+      ],
+      "rows_en": [
+        [
+          "ChatGPT Images 2.6 (OpenAI); GPT-Image-2.6 Sunburst and Flare in the API",
+          "ChatGPT app, all plans, in supported countries; API (organisation verification may be needed)",
+          "Text in the image, transparent background, edits that keep details from one version to the next. Flare to iterate fast, Sunburst for detail",
+          "Included in every ChatGPT plan, with caps depending on the plan; API: $30 per million image output tokens",
+          "You own the outputs, to the extent permitted by law. Free, Plus and Pro: content may be used for training unless you opt out. Business, Enterprise, Edu and API: no training by default"
+        ],
+        [
+          "Nano Banana 3 (Google), introduced on 8 December 2026",
+          "Gemini app, Google Search, Gemini Notebook; Docs, Slides and Drive on some Workspace Business and Enterprise plans; paid API",
+          "Edit one object without touching the rest of the scene, transparent background, consistent characters, edits that hold over several turns",
+          "Free with a Google account; Google AI Plus €4.99 and Pro €21.99 a month; API: $0.0336 per 1K image, paid tier only",
+          "Google does not claim ownership of what you generate. Personal account: history may be used for training depending on your settings, human review possible. Workspace: no training outside your domain without permission"
+        ],
+        [
+          "Midjourney V9, default model since 9 December 2026",
+          "midjourney.com and Discord, by subscription",
+          "Aesthetic rendering, mood scenes, better text rendering in V9, 4K upscaling",
+          "$10 to $120 a month ($8 to $96 billed yearly). Pro or Mega required above one million dollars in revenue",
+          "You own your images, to the extent permitted by law; Midjourney keeps a perpetual licence. Creations public by default, private mode on Pro and Mega. Training data includes its users' data. Servers in the United States"
+        ],
+        [
+          "Adobe Firefly (Firefly models and partner models)",
+          "Firefly site, Photoshop and Adobe Express; partners including GPT Image, Nano Banana and FLUX",
+          "Retouching and generative fill in Photoshop, variations, models trained on licensed content",
+          "Standard $9.99, Pro $19.99, Pro Plus $49.99 a month (US page)",
+          "Outputs of Firefly models can be used commercially; for partner models, the judgement is yours. No training on subscribers' content. Indemnification on enterprise contract. Content Credentials added"
+        ],
+        [
+          "Mistral Vibe, formerly Le Chat",
+          "App and website, free tier included",
+          "Image generation and editing inside the conversation, alongside the rest of the assistant",
+          "Basic images on free; Pro $14.99 a month; Team $24.99 per user a month",
+          "You own the outputs (European terms). Images come from a third-party provider that adds its own marking. Individual: training by default, can be switched off. Enterprise: off by default"
+        ],
+        [
+          "FLUX 3.1 Image (Black Forest Labs), through the API",
+          "API and Playground, pay as you go, no subscription",
+          "Build generation into your own tools. Quality for typography and detail, Fast for volume",
+          "From $0.015 (Fast) and $0.03 (Quality) per 1K image, list price",
+          "Commercial rights included for images generated through the API. Inputs and outputs used for training, with opt-out by email"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Ce que le tableau ne dit pas</h2><p>Le même outil porte deux contrats selon le compte. Chez OpenAI, la page sur <a href=\"https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance\" rel=\"noopener noreferrer\" target=\"_blank\">l'amélioration des modèles</a> sépare les offres individuelles (Free, Plus, Pro), dont le contenu peut servir à l'entraînement, des offres Business, Enterprise, Edu et de l'API, où ce n'est pas le cas par défaut. Chez Google, le <a href=\"https://support.google.com/a/answer/15706919\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité de Workspace</a> promet que vos contenus ne servent pas à l'entraînement hors de votre domaine sans permission, alors que le <a href=\"https://support.google.com/gemini/answer/13594961\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité de l'application Gemini</a> dit que l'historique peut entraîner les modèles selon vos réglages, avec des relecteurs humains.</p><p>Un collaborateur qui génère ses visuels sur son compte personnel sort du cadre que vous avez payé. Les guides <a href=\"/ressources/guides/chatgpt\">ChatGPT</a>, <a href=\"/ressources/guides/gemini\">Gemini</a> et <a href=\"/ressources/guides/mistral-ai\">Mistral AI</a> détaillent ces réglages.</p><p>Chez Adobe, la sécurité commerciale s'arrête là où le modèle change. La <a href=\"https://business.adobe.com/products/firefly-business/firefly-ai-approach.html\" rel=\"noopener noreferrer\" target=\"_blank\">page entreprise de Firefly</a> présente les modèles Firefly comme « sûrs » pour un usage commercial, entraînés sur des contenus sous licence ou du domaine public. Or Firefly donne aussi accès à des modèles partenaires (GPT Image, Nano Banana, FLUX), et la <a href=\"https://www.adobe.com/products/firefly/plans.html\" rel=\"noopener noreferrer\" target=\"_blank\">page des formules</a> précise que vous devez juger vous-même si leur contenu convient à votre projet. L'indemnisation en cas de litige de propriété intellectuelle suppose un contrat entreprise.</p><p>Google n'a pas nommé Nano Banana dans sa liste d'indemnisation. La <a href=\"https://cloud.google.com/terms/generative-ai-indemnified-services\" rel=\"noopener noreferrer\" target=\"_blank\">liste des services couverts par l'indemnisation</a> de Google Cloud, modifiée le 7 décembre 2026, nomme Gemini dans Workspace, Gemini pour les entreprises et l'API de la plateforme Gemini pour certains modèles, sans mentionner Nano Banana. Si un litige d'image vous inquiète, demandez à Google un écrit sur ce modèle avant de bâtir une campagne dessus.</p><p>Midjourney publie vos créations par défaut. Le mode privé n'existe que sur Pro et Mega, et les <a href=\"https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service\" rel=\"noopener noreferrer\" target=\"_blank\">conditions</a> exigent l'un de ces deux forfaits dès un million de dollars de chiffre d'affaires annuel. Midjourney garde aussi une licence perpétuelle sur vos entrées et vos images. Je ne l'utiliserais pas sur des visuels non publiés.</p>",
+      "html_en": "<h2>What the table does not say</h2><p>The same tool carries two contracts depending on the account. At OpenAI, the page on <a href=\"https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance\" rel=\"noopener noreferrer\" target=\"_blank\">improving the models</a> separates individual plans (Free, Plus, Pro), whose content can be used for training, from Business, Enterprise, Edu and the API, where it is not the default. At Google, the <a href=\"https://support.google.com/a/answer/15706919\" rel=\"noopener noreferrer\" target=\"_blank\">Workspace privacy hub</a> promises that your content is not used for training outside your domain without permission, whereas the <a href=\"https://support.google.com/gemini/answer/13594961\" rel=\"noopener noreferrer\" target=\"_blank\">Gemini app privacy hub</a> says history can train the models depending on your settings, with human reviewers.</p><p>An employee who generates visuals on a personal account steps outside the frame you paid for. The <a href=\"/ressources/guides/chatgpt\">ChatGPT</a>, <a href=\"/ressources/guides/gemini\">Gemini</a> and <a href=\"/ressources/guides/mistral-ai\">Mistral AI</a> guides detail these settings.</p><p>At Adobe, commercial safety stops where the model changes. The <a href=\"https://business.adobe.com/products/firefly-business/firefly-ai-approach.html\" rel=\"noopener noreferrer\" target=\"_blank\">Firefly business page</a> presents Firefly models as safe for commercial use, trained on licensed or public-domain content. But Firefly also gives access to partner models (GPT Image, Nano Banana, FLUX), and the <a href=\"https://www.adobe.com/products/firefly/plans.html\" rel=\"noopener noreferrer\" target=\"_blank\">plans page</a> states that you must judge for yourself whether their output suits your project. Indemnification in an intellectual property dispute requires an enterprise contract.</p><p>Google has not named Nano Banana in its indemnification list. Google Cloud's <a href=\"https://cloud.google.com/terms/generative-ai-indemnified-services\" rel=\"noopener noreferrer\" target=\"_blank\">list of services covered by indemnification</a>, last modified on 7 December 2026, names Gemini in Workspace, Gemini for business and the Gemini platform API for certain models, without mentioning Nano Banana. If an image dispute worries you, ask Google for a written answer on that model before building a campaign on it.</p><p>Midjourney publishes your creations by default. Private mode exists only on Pro and Mega, and the <a href=\"https://docs.midjourney.com/hc/en-us/articles/32083055291277-Terms-of-Service\" rel=\"noopener noreferrer\" target=\"_blank\">terms</a> require one of those two plans from one million dollars of annual revenue. Midjourney also keeps a perpetual licence over your inputs and your images. I would not use it on unpublished visuals.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Droits : « vous possédez l'image » ne veut pas dire « l'image est protégée »</h2><p>Le contrat et le droit d'auteur ne répondent pas à la même question. Le contrat dit ce que l'éditeur vous accorde sur ce qui sort de l'outil. OpenAI, Mistral et Midjourney écrivent que vous possédez les sorties, Google qu'il ne revendique pas leur propriété, Adobe que les sorties de ses modèles Firefly s'emploient commercialement. Ce sont des clauses entre vous et l'éditeur. Elles n'engagent aucun tiers, et les <a href=\"https://openai.com/policies/eu-terms-of-use/\" rel=\"noopener noreferrer\" target=\"_blank\">conditions d'utilisation d'OpenAI pour l'Europe</a> en marquent les limites. La cession vaut « dans la mesure permise par la loi », et d'autres utilisateurs peuvent obtenir une image similaire à la vôtre.</p><p>Le droit d'auteur répond à une autre question. Si un concurrent copie votre visuel, avez-vous un droit à faire valoir ? En France, la question a été traitée dans le <a href=\"https://www.culture.gouv.fr/nous-connaitre/organisation-du-ministere/conseil-superieur-de-la-propriete-litteraire-et-artistique-cspla/travaux-et-publications-du-cspla/missions-du-cspla/publication-du-rapport-de-mission-sur-le-statut-des-productions-de-l-intelligence-artificielle\" rel=\"noopener noreferrer\" target=\"_blank\">rapport remis au Conseil supérieur de la propriété littéraire et artistique</a> (CSPLA), publié par le ministère de la Culture le 16 juillet 2026. C'est un avis au ministre, pas une loi, et le <a href=\"https://www.culture.gouv.fr/mc/content/download/395162/file/CSPLA_Statut_des_productions_IA_juillet_2026-9%20(4).pdf?inLanguage=fre-FR&version=2\" rel=\"noopener noreferrer\" target=\"_blank\">rapport</a> précise qu'il n'engage que ses auteurs. Il retient que le droit d'auteur exige un auteur humain et une forme originale, sans seuil spécial pour l'IA, et distingue deux cas.</p><ul><li>Dans la création hybride, l'humain garde un rôle actif et sa direction créative se voit dans l'image finale (conception et paramétrage, itération pendant la génération, sélection et retouche après). Elle peut être protégée si elle franchit le seuil d'originalité.</li><li>Une production synthétique, générée sans intervention humaine significative, reste étrangère au droit d'auteur et relève du domaine public.</li></ul><p>Le rapport range parmi les signes d'une simple délégation à la machine les instructions génériques, les relances sans inflexion créative et l'adoption du résultat brut. Il ajoute que l'originalité ne se présume jamais, en citant l'arrêt de la Cour de cassation du 9 avril 2026 (Evema contre Someva), et que la preuve s'appuie sur le dossier de création, les versions intermédiaires, les métadonnées et le journal des prompts.</p><p>Pour une PME, je ne bâtirais pas une marque sur une image brute d'un seul prompt, publiée telle quelle. Le logo, la mascotte et le personnage récurrent se dessinent ou se reprennent à la main, et vous gardez les versions et les prompts. Pour un actif qui compte, un avocat en propriété intellectuelle valide, et cela ne remplace pas son avis.</p><h3>Contrefaçon : logos, personnages, noms d'artistes</h3><p>Le même rapport décrit l'autre sens du risque. Une image générée est contrefaisante quand elle reproduit de façon reconnaissable les éléments originaux d'une œuvre existante. Ni la bonne foi ni l'ignorance ne protègent, et l'utilisateur qui saisit le prompt et exploite l'image accomplit lui-même les actes de reproduction, si bien que la responsabilité ne reste pas chez l'éditeur.</p><p>Le style, lui, se découpe en deux. Un procédé ou un courant restent libres, mais l'identité expressive d'un auteur incarnée dans un personnage ou un univers reconnaissable peut être protégée (le rapport cite Ghibli, Mario et la Batmobile). Les <a href=\"https://legal.mistral.ai/terms/commercial-terms-of-service\" rel=\"noopener noreferrer\" target=\"_blank\">conditions commerciales de Mistral</a> vont dans le même sens, puisqu'elles interdisent de générer des sorties semblables ou « dans le style » de contenus couverts par des droits de tiers. J'interdis aux équipes tout nom d'artiste vivant, de marque ou de personnage dans un prompt, et j'exige un contrôle humain de chaque visuel avant publication.</p><h3>Droit à l'image des personnes</h3><p>La CNIL range le « droit à l'image » sous l'article 9 du Code civil (« Chacun a droit au respect de sa vie privée »), distinct du RGPD (<a href=\"https://www.cnil.fr/fr/demander-le-retrait-de-votre-image-en-ligne\" rel=\"noopener noreferrer\" target=\"_blank\">page de la CNIL</a>). Elle rappelle aussi qu'un employeur doit obtenir l'autorisation d'un salarié pour utiliser sa photo, exprimée sans ambiguïté et de préférence par écrit, avec l'étendue de l'usage (<a href=\"https://www.cnil.fr/fr/cnil-direct/question/puis-je-refuser-que-ma-photographie-figure-dans-lannuaire-du-personnel\" rel=\"noopener noreferrer\" target=\"_blank\">réponse de la CNIL</a>).</p><p>Transformer la photo d'un salarié ou d'un client en variante (autre tenue, autre décor) reste une utilisation de son image, et l'autorisation doit le couvrir. Le rapport du CSPLA classe d'ailleurs l'atteinte à la personne représentée dans les droits de la personnalité, à part de la protection de l'image générée.</p>",
+      "html_en": "<h2>Rights: \"you own the image\" does not mean \"the image is protected\"</h2><p>The contract and copyright do not answer the same question. The contract says what the provider grants you over what comes out of the tool. OpenAI, Mistral and Midjourney write that you own the outputs, Google that it does not claim ownership, Adobe that outputs of its Firefly models can be used commercially. Those are clauses between you and the provider. They bind no third party, and <a href=\"https://openai.com/policies/eu-terms-of-use/\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's European terms of use</a> mark their limits: the assignment holds \"to the extent permitted by applicable law\", and other users may get an image similar to yours.</p><p>Copyright answers another question: if a competitor copies your visual, do you have a right to enforce? In France, the question was addressed in the <a href=\"https://www.culture.gouv.fr/nous-connaitre/organisation-du-ministere/conseil-superieur-de-la-propriete-litteraire-et-artistique-cspla/travaux-et-publications-du-cspla/missions-du-cspla/publication-du-rapport-de-mission-sur-le-statut-des-productions-de-l-intelligence-artificielle\" rel=\"noopener noreferrer\" target=\"_blank\">report submitted to the Conseil supérieur de la propriété littéraire et artistique</a> (CSPLA), published by the Ministry of Culture on 16 July 2026. It is an opinion to the minister, not a law, and the <a href=\"https://www.culture.gouv.fr/mc/content/download/395162/file/CSPLA_Statut_des_productions_IA_juillet_2026-9%20(4).pdf?inLanguage=fre-FR&version=2\" rel=\"noopener noreferrer\" target=\"_blank\">report</a> states that it binds only its authors. It holds that copyright requires a human author and an original form, with no special threshold for AI, and separates two cases.</p><ul><li>In a hybrid creation, the person keeps an active role and their creative direction shows in the final image (design and settings, iteration during generation, selection and retouching afterwards). It can be protected if it crosses the originality threshold.</li><li>A synthetic production, generated without significant human intervention, stays outside copyright and belongs to the public domain.</li></ul><p>The report lists generic instructions, follow-ups without creative inflection and adoption of the raw result among the signs of mere delegation to the machine. It adds that originality is never presumed, citing the Court of Cassation judgment of 9 April 2026 (Evema v Someva), and that proof relies on the creation file, intermediate versions, metadata and the prompt log.</p><p>For an SMB, I would not build a brand on a raw image from a single prompt, published as is. The logo, the mascot and the recurring character are drawn or reworked by hand, and you keep the versions and the prompts. For an asset that matters, an intellectual property lawyer signs off, and that does not replace their advice.</p><h3>Infringement: logos, characters, artist names</h3><p>The same report describes the other side of the risk. A generated image infringes when it recognisably reproduces the original elements of an existing work. Neither good faith nor ignorance protects, and the user who enters the prompt and uses the image performs the acts of reproduction themselves, so liability does not stay with the provider.</p><p>Style splits in two. A technique or a movement stays free, but an author's expressive identity embodied in a recognisable character or universe can be protected (the report cites Ghibli, Mario and the Batmobile). <a href=\"https://legal.mistral.ai/terms/commercial-terms-of-service\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral's commercial terms</a> point the same way: they forbid generating outputs similar to or \"in the style of\" content covered by third-party rights. I forbid teams any living artist's name, brand or character in a prompt, and I require a human check of every visual before publication.</p><h3>Personal image rights</h3><p>The CNIL places the \"right to one's image\" under Article 9 of the Civil Code (\"Everyone has the right to respect for their private life\"), distinct from the GDPR (<a href=\"https://www.cnil.fr/fr/demander-le-retrait-de-votre-image-en-ligne\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL page</a>). It also reminds that an employer must get an employee's authorisation to use their photo, expressed unambiguously and preferably in writing, with the scope of use (<a href=\"https://www.cnil.fr/fr/cnil-direct/question/puis-je-refuser-que-ma-photographie-figure-dans-lannuaire-du-personnel\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL answer</a>).</p><p>Turning an employee's or a client's photo into a variant (another outfit, another setting) remains a use of their image: the authorisation must cover it. The CSPLA report also files harm to the person depicted under personality rights, apart from the protection of the generated image.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>AI Act, article 50 : qui doit marquer, qui doit signaler, depuis quand</h2><p>Selon la <a href=\"https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act\" rel=\"noopener noreferrer\" target=\"_blank\">FAQ de la Commission européenne</a>, l'article 50 s'applique depuis le 2 août 2026, avec une obligation pour chaque acteur.</p><ul><li>Le fournisseur de l'outil (OpenAI, Google, Midjourney, Adobe, Mistral) doit marquer les images dans un format lisible par machine, pour qu'on les détecte comme générées (article 50, paragraphe 2). Un délai ne valait que pour les systèmes déjà sur le marché avant le 2 août 2026, et seulement pour ce marquage, et il a pris fin le 2 décembre 2026. Les contenus générés avant le 2 août n'ont pas à être étiquetés après coup.</li><li>Vous, qui diffusez l'image, devez signaler un hypertrucage (paragraphe 4). La définition vise une image qui ressemble à des personnes, objets, lieux, entités ou événements existants et qui paraîtrait faussement authentique , selon trois critères cumulatifs de la Commission (la ressemblance, l'existence du modèle, la fausse apparence d'authenticité).</li></ul><p>La Commission écrit que le déployeur ne peut pas se contenter du marquage embarqué par l'éditeur, et que la mention doit être perceptible sans outil technique, au plus tard à la première exposition. Pour une œuvre manifestement artistique, créative ou fictionnelle, la mention se limite à une forme qui ne gêne pas l'affichage.</p><p>Une illustration stylisée que personne ne prendra pour une photo n'entre pas dans la définition. Une photo produit au décor généré, un faux client ou un chantier qui n'a pas existé peuvent y entrer. Notre billet sur les <a href=\"/blog/ai-act-article-50-images-publicitaires\">images publicitaires et l'article 50</a> détaille les cas, et le guide sur la <a href=\"/ressources/guides/chatbot-transparence-article-50\">transparence des chatbots</a> couvre l'autre obligation de l'article, celle d'annoncer qu'on parle à une IA.</p><p>Le manquement à l'article 50 expose à une amende administrative pouvant aller jusqu'à 15 000 000 € ou 3 % du chiffre d'affaires mondial (<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99\" rel=\"noopener noreferrer\" target=\"_blank\">article 99</a>). Pour une PME, c'est le plus bas des deux montants qui s'applique. Je ne m'en rassurerais pas, car le coût réel est une publicité retirée et une confiance entamée.</p><h3>C2PA et SynthID : ce que les éditeurs disent, et ce que ça ne remplace pas</h3><p>Google écrit que chaque image de <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\" rel=\"noopener noreferrer\" target=\"_blank\">Nano Banana 3</a> porte un filigrane SynthID invisible et des Content Credentials C2PA. OpenAI indique que les images de ChatGPT et de l'API portent Content Credentials et SynthID, avec un contrôle sur openai.com/verify, mais la <a href=\"https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools\" rel=\"noopener noreferrer\" target=\"_blank\">page sur les signaux de provenance</a> prévient qu'une capture d'écran ou une conversion de fichier peut effacer les Content Credentials, et qu'un recadrage ou une compression fortes peuvent rendre un filigrane indétectable.</p><p>Adobe dit appliquer automatiquement des Content Credentials à certains exports Firefly. Chez Mistral, les images viennent d'un fournisseur tiers qui ajoute son propre marquage. Ces marques servent à la détection ; elles ne vous dispensent pas de la mention visible, et OpenAI demande de ne pas retirer volontairement ces métadonnées. Conservez le fichier d'origine.</p>",
+      "html_en": "<h2>AI Act, Article 50: who must mark, who must disclose, since when</h2><p>According to the <a href=\"https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act\" rel=\"noopener noreferrer\" target=\"_blank\">European Commission FAQ</a>, Article 50 has applied since 2 August 2026, with one obligation for each player.</p><ul><li>The tool provider (OpenAI, Google, Midjourney, Adobe, Mistral) must mark images in a machine-readable format so they can be detected as generated (Article 50, paragraph 2). A delay only covered systems already on the market before 2 August 2026, and only this marking: it ended on 2 December 2026. Content generated before 2 August does not have to be labelled after the fact.</li><li>You, who publish the image, must disclose a deep fake (paragraph 4). The definition covers an image that resembles existing people, objects, places, entities or events and would falsely appear authentic, under three cumulative criteria from the Commission (resemblance, an existing model, a false appearance of authenticity).</li></ul><p>The Commission writes that the deployer cannot simply rely on the provider's embedded marking, and that the disclosure must be perceivable without any technical tool, at the latest at first exposure. For an evidently artistic, creative or fictional work, the disclosure is limited to a form that does not hamper the display.</p><p>A stylised illustration nobody will take for a photo falls outside the definition. A product photo with a generated setting, a fake client or a worksite that never existed can fall inside it. Our post on <a href=\"/blog/ai-act-article-50-images-publicitaires\">advertising images and Article 50</a> details the cases, and the guide on <a href=\"/ressources/guides/chatbot-transparence-article-50\">chatbot transparency</a> covers the article's other obligation, telling people they are talking to an AI.</p><p>A breach of Article 50 exposes you to an administrative fine of up to EUR 15,000,000 or 3% of worldwide turnover (<a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-99\" rel=\"noopener noreferrer\" target=\"_blank\">Article 99</a>). For an SMB, the lower of the two amounts applies. I would not take comfort in that, because the real cost is a withdrawn ad and dented trust.</p><h3>C2PA and SynthID: what providers say, and what it does not replace</h3><p>Google writes that every <a href=\"https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/\" rel=\"noopener noreferrer\" target=\"_blank\">Nano Banana 3</a> image carries an invisible SynthID watermark and C2PA Content Credentials. OpenAI states that images from ChatGPT and the API carry Content Credentials and SynthID, with a check at openai.com/verify, but its <a href=\"https://help.openai.com/en/articles/8912793-provenance-signals-in-content-processed-by-openai-tools\" rel=\"noopener noreferrer\" target=\"_blank\">provenance signals page</a> warns that a screenshot or a file conversion can erase Content Credentials, and that heavy cropping or compression can make a watermark undetectable.</p><p>Adobe says it automatically applies Content Credentials to some Firefly exports. At Mistral, images come from a third-party provider that adds its own marking. These marks serve detection; they do not exempt you from the visible disclosure, and OpenAI asks that you do not deliberately remove this metadata. Keep the original file.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>Ce que vous pouvez envoyer à un générateur d'images, et ce qui reste chez vous</h2><p>Une image envoyée à un générateur n'est pas une pièce jointe, c'est une donnée remise à un tiers.</p><ul><li>Les photos de clients et de salariés ne vont jamais sur un compte personnel, et sur un compte professionnel seulement avec l'accord de la personne, qui couvre ce traitement (voir plus haut). Un visage est une donnée personnelle ; le RGPD s'applique en plus du droit à l'image.</li><li>Les visuels non publiés (emballages, catalogue à venir, maquettes, plans) ne vont que sur une offre où l'éditeur écrit qu'il n'entraîne pas ses modèles sur vos données, c'est-à-dire ChatGPT Business, Enterprise, Edu ou l'API, Gemini sous Workspace, Mistral Vibe Enterprise ou Adobe Firefly. Pas sur Midjourney, dont les créations sont publiques par défaut, ni sur l'offre gratuite d'un outil grand public.</li><li>Les visuels déjà publics (votre logo, vos produits en ligne) présentent un risque faible, mais la règle sur le compte reste la même.</li></ul><p>Le bouton d'avis est un piège qu'on oublie. Chez OpenAI, un pouce levé ou baissé sur une réponse permet d'utiliser toute la conversation associée pour entraîner les modèles, même si vous avez désactivé l'option. Mistral écrit la même chose de son bouton d'avis. Dites à l'équipe de ne pas s'en servir sur des contenus sensibles. Et si un outil stocke ses données aux États-Unis, comme Midjourney (<a href=\"https://docs.midjourney.com/hc/en-us/articles/32084462534541-Data-Deletion-and-Privacy-FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">FAQ de Midjourney</a>), cela se note dans votre registre des traitements.</p>",
+      "html_en": "<h2>What you can send to an image generator, and what stays with you</h2><p>An image sent to a generator is not an attachment, it is data handed to a third party.</p><ul><li>Photos of clients and employees never go on a personal account, and on a business account only with the person's consent, which covers this processing (see above). A face is personal data; the GDPR applies on top of image rights.</li><li>Unpublished visuals (packaging, upcoming catalogue, mock-ups, plans) go only on a plan where the provider writes that it does not train its models on your data, meaning ChatGPT Business, Enterprise, Edu or the API, Gemini under Workspace, Mistral Vibe Enterprise or Adobe Firefly. Not on Midjourney, whose creations are public by default, nor on the free tier of a consumer tool.</li><li>Visuals already public (your logo, your products online) carry a low risk, but the account rule stays the same.</li></ul><p>The feedback button is a trap people forget. At OpenAI, a thumbs up or down on an answer lets the whole associated conversation be used to train the models, even if you switched the option off. Mistral writes the same about its feedback button. Tell the team not to use it on sensitive content. And if a tool stores its data in the United States, as Midjourney does (<a href=\"https://docs.midjourney.com/hc/en-us/articles/32084462534541-Data-Deletion-and-Privacy-FAQ\" rel=\"noopener noreferrer\" target=\"_blank\">Midjourney FAQ</a>), note it in your record of processing.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Mise en route",
+      "kicker_en": "§ Rollout",
+      "h2_fr": "Mettre l'IA image en route dans l'équipe : quatre étapes, dans cet ordre",
+      "h2_en": "Rolling image AI out to the team: four steps, in this order",
+      "intro_fr": "Pour savoir quels usages ouvrir en premier, l'audit gratuit de 45 minutes classe vos chantiers.",
+      "intro_en": "To know which uses to open first, the free 45-minute audit ranks your projects.",
+      "steps": [
+        {
+          "title_fr": "Choisir un outil, sous un compte professionnel",
+          "title_en": "Pick one tool, under a business account",
+          "body_fr": "Un seul outil pour commencer, celui dont vous avez déjà le contrat (ChatGPT Business, Google Workspace, Adobe). Coupez l'usage des comptes personnels pour le travail. Une équipe qui génère ses visuels sur cinq comptes gratuits n'a ni contrat, ni historique, ni réglage de données.",
+          "body_en": "One tool to start with, the one whose contract you already have (ChatGPT Business, Google Workspace, Adobe). Stop personal accounts being used for work. A team generating visuals on five free accounts has no contract, no history, no data settings."
+        },
+        {
+          "title_fr": "Écrire la règle d'usage",
+          "title_en": "Write the usage rule",
+          "body_fr": "Une page suffit. Pas de visage réel sans accord écrit, pas de nom d'artiste, de marque ni de personnage dans un prompt, pas de visuel non publié sur un compte sans engagement d'entraînement, et le nom de la personne qui valide avant publication. Notre modèle de charte donne la trame.",
+          "body_en": "One page is enough. No real face without written consent, no artist, brand or character name in a prompt, no unpublished visual on an account without a no-training commitment, and the name of the person who signs off before publication. Our policy template gives the frame."
+        },
+        {
+          "title_fr": "Prévoir le signalement et la traçabilité",
+          "title_en": "Plan the disclosure and the traceability",
+          "body_fr": "Fixez la mention à apposer sur les images qui peuvent passer pour des photos, et qui la pose. Gardez le fichier d'origine avec ses métadonnées, les versions intermédiaires et les prompts : le rapport du CSPLA les cite comme preuves de votre apport.",
+          "body_en": "Set the label to put on images that could pass for photos, and who adds it. Keep the original file with its metadata, the intermediate versions and the prompts: the CSPLA report cites them as proof of your input."
+        },
+        {
+          "title_fr": "Tester un usage, mesurer, puis élargir",
+          "title_en": "Test one use, measure, then widen",
+          "body_fr": "Prenez un usage qui se répète, comme les déclinaisons d'un visuel pour les réseaux. Mesurez pendant deux semaines le temps gagné et le temps de retouche, avec relecture humaine avant chaque publication. Ouvrez un deuxième usage seulement si le premier tient.",
+          "body_en": "Take a repeating use, such as variations of a social visual. Measure for two weeks the time saved and the retouching time, with human review before every publication. Open a second use only if the first holds."
+        }
+      ]
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper",
+      "kicker_fr": "§ Pour une entreprise",
+      "kicker_en": "§ For a company",
+      "title_fr": "L'IA image pour votre entreprise : le bon choix, ou pas",
+      "title_en": "Image AI for your company: the right choice, or not",
+      "aside_fr": "Mon avis, pas celui des éditeurs. Il vaut pour une PME de 10 à 250 personnes.",
+      "aside_en": "My view, not the providers'. It applies to an SMB of 10 to 250 people.",
+      "use_title_fr": "À choisir si",
+      "use_title_en": "Choose it if",
+      "use_items_fr": [
+        "Vous déclinez les mêmes visuels en plusieurs formats pour les réseaux et la publicité",
+        "Vous voulez des maquettes et des planches d'ambiance avant de payer un photographe ou un graphiste",
+        "Vos illustrations d'articles et de présentations n'ont pas besoin d'être des photos",
+        "Vous avez un compte professionnel, une règle écrite et une personne qui valide avant publication"
+      ],
+      "use_items_en": [
+        "You repeat the same visuals in several formats for social media and advertising",
+        "You want mock-ups and mood boards before paying a photographer or a designer",
+        "Your article and presentation illustrations do not need to be photos",
+        "You have a business account, a written rule and a person who signs off before publication"
+      ],
+      "avoid_title_fr": "À éviter si",
+      "avoid_title_en": "Avoid it if",
+      "avoid_items_fr": [
+        "Il s'agit de portraits de clients, de salariés ou d'« experts » qui n'existent pas",
+        "Le logo, la mascotte ou un personnage récurrent doit devenir un actif de votre marque, sans travail humain sur l'image",
+        "L'image doit prouver quelque chose : un chantier, un résultat, un avis",
+        "Vos collaborateurs utilisent leur compte personnel et envoient des visuels non publiés",
+        "Un prompt vise le style d'un artiste vivant, une marque ou un personnage"
+      ],
+      "avoid_items_en": [
+        "The images are portraits of clients, employees or \"experts\" who do not exist",
+        "The logo, mascot or a recurring character is meant to become an asset of your brand, with no human work on the image",
+        "The image must prove something: a worksite, a result, a review",
+        "Your staff use personal accounts and send unpublished visuals",
+        "A prompt targets a living artist's style, a brand or a character"
+      ]
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "charte-ia-entreprise",
+      "background": "ink",
+      "anchor_id": "charte-ia-image",
+      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
+      "kicker_en": "§ AI policy · free PDF template",
+      "h2_fr": "Les images IA sont ouvertes à l'équipe : écrivez ce qu'on peut en faire, recevez le modèle en PDF",
+      "h2_en": "Image AI is open to the team: write down what it may be used for, get the template as a PDF",
+      "body_fr": "Un modèle de charte en neuf articles : outils autorisés, données interdites, relecture humaine. Vous le recevez par e-mail, prêt à recevoir vos règles sur les visages, les marques et la mention IA.",
+      "body_en": "A nine-article policy template: approved tools, banned data, human review. You get it by email, ready for your rules on faces, brands and the AI label."
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Les services",
+      "kicker_en": "§ Services",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Votre marketing mené avec l'IA",
+          "title_en": "Your marketing run with AI",
+          "lead_fr": "Contenus, visuels et relances menés avec des agents IA, mesurés et relus par un humain.",
+          "lead_en": "Content, visuals and follow-ups run with AI agents, measured and reviewed by a human.",
+          "href": "/services/ia-marketing"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Campagnes Google et Meta",
+          "title_en": "Google and Meta campaigns",
+          "lead_fr": "Vos visuels déclinés par format, testés en campagne, avec la mention qui convient.",
+          "lead_en": "Your visuals adapted by format, tested in campaigns, with the right label.",
+          "href": "/services/publicite-en-ligne"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Identité de marque",
+          "title_en": "Brand identity",
+          "lead_fr": "Le logo et la charte qui restent le travail d'une main humaine, livrés en fichiers à vous.",
+          "lead_en": "The logo and brand rules that stay the work of a human hand, delivered as files you own.",
+          "href": "/services/branding"
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Further reading",
+      "cards": [
+        {
+          "kicker_fr": "Billet",
+          "kicker_en": "Post",
+          "title_fr": "Image publicitaire IA : faut-il la signaler ?",
+          "title_en": "AI ad image: do you have to label it?",
+          "lead_fr": "Fond détouré, décor généré, faux client : les cas, avec la grille de l'ARPP.",
+          "lead_en": "Cut-out background, generated setting, fake client: the cases, with the ARPP grid.",
+          "href": "/blog/ai-act-article-50-images-publicitaires"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Vidéo générée par IA en entreprise",
+          "title_en": "AI-generated video for business",
+          "lead_fr": "Génération, avatars et consentement : la même grille, appliquée à l'image animée.",
+          "lead_en": "Generation, avatars and consent: the same grid, applied to moving images.",
+          "href": "/ressources/guides/ia-video-entreprise"
+        },
+        {
+          "kicker_fr": "Comparatif",
+          "kicker_en": "Comparison",
+          "title_fr": "Quel assistant IA choisir pour une PME",
+          "title_en": "Which AI assistant to choose for an SMB",
+          "lead_fr": "ChatGPT, Claude, Gemini et Perplexity côte à côte : prix d'équipe, limites, données.",
+          "lead_en": "ChatGPT, Claude, Gemini and Perplexity side by side: team prices, limits, data.",
+          "href": "/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes sur l'IA image en entreprise",
+      "h2_en": "Image AI for business FAQ",
+      "items": [
+        {
+          "q_fr": "Peut-on utiliser une image IA à des fins commerciales ?",
+          "a_fr": "Oui, à deux conditions. L'éditeur doit l'autoriser, et l'image ne doit rien reprendre qui appartienne à quelqu'un d'autre. OpenAI, Mistral et Midjourney écrivent que vous possédez les sorties, Google dit qu'il ne revendique pas la propriété de ce que vous générez, et Black Forest Labs inclut les droits commerciaux dans son API. Midjourney impose un abonnement Pro ou Mega aux entreprises de plus d'un million de dollars de chiffre d'affaires. Cette autorisation vient d'un contrat, et elle ne vous protège pas d'une accusation de contrefaçon si l'image reproduit un logo, un personnage ou le style reconnaissable d'un artiste.",
+          "q_en": "Can you use an AI image for commercial purposes?",
+          "a_en": "Yes, on two conditions. The provider must allow it, and the image must not reuse anything that belongs to someone else. OpenAI, Mistral and Midjourney write that you own the outputs, Google says it does not claim ownership of what you generate, and Black Forest Labs includes commercial rights in its API. Midjourney requires a Pro or Mega subscription from companies with more than one million dollars in annual revenue. That permission comes from a contract, and it does not protect you from an infringement claim if the image reproduces a logo, a character or an artist's recognisable style."
+        },
+        {
+          "q_fr": "Faut-il signaler qu'une image est générée par IA ?",
+          "a_fr": "Pas toujours. Depuis le 2 août 2026, l'article 50 de l'AI Act oblige l'entreprise qui diffuse une image à signaler un hypertrucage, c'est-à-dire une image qui ressemble à des personnes, objets, lieux ou événements existants et qui paraîtrait faussement authentique. Une illustration stylisée que personne ne prendra pour une photo n'est pas visée. Le filigrane de l'éditeur ne suffit pas, la mention doit être visible, au plus tard à la première exposition. Dans le doute, je mentionne.",
+          "q_en": "Do you have to say an image is AI-generated?",
+          "a_en": "Not always. Since 2 August 2026, Article 50 of the AI Act requires the company that publishes an image to disclose a deep fake, meaning an image that resembles existing people, objects, places or events and would falsely appear authentic. A stylised illustration nobody will take for a photo is not covered. The provider's watermark is not enough, the disclosure must be visible, at the latest at first exposure. When in doubt, I add the label."
+        },
+        {
+          "q_fr": "Qui est propriétaire d'une image générée par IA ?",
+          "a_fr": "Il faut séparer le contrat et le droit d'auteur. Côté contrat, OpenAI, Mistral et Midjourney écrivent que vous possédez les sorties, dans la mesure permise par la loi. Côté droit d'auteur, tout dépend de l'apport humain : d'après le rapport remis au CSPLA en juillet 2026, une image générée sans intervention humaine significative reste étrangère au droit d'auteur et tombe dans le domaine public, alors qu'une création où l'humain dirige, sélectionne et retouche peut être protégée si elle est originale. Ce rapport est un avis remis au ministre, pas une loi.",
+          "q_en": "Who owns an AI-generated image?",
+          "a_en": "Contract and copyright have to be kept apart. By contract, OpenAI, Mistral and Midjourney write that you own the outputs, to the extent permitted by law. For copyright, everything depends on the human input: according to the report submitted to the CSPLA in July 2026, an image generated without significant human intervention stays outside copyright and falls into the public domain, whereas a creation where a person directs, selects and retouches can be protected if it is original. That report is an opinion given to the minister, not a law."
+        },
+        {
+          "q_fr": "Peut-on générer une image à partir de la photo d'un client ou d'un salarié ?",
+          "a_fr": "Seulement avec son accord, de préférence écrit, et un accord qui couvre aussi ce traitement. La CNIL rappelle que le droit à l'image relève de l'article 9 du Code civil et qu'un employeur doit obtenir l'autorisation d'un salarié avant d'utiliser sa photo. Évitez en plus le compte personnel : sur ChatGPT Free, Plus et Pro, vos contenus peuvent servir à entraîner les modèles tant que vous n'avez pas désactivé l'option.",
+          "q_en": "Can you generate an image from a client's or an employee's photo?",
+          "a_en": "Only with their consent, preferably in writing, and consent that also covers this processing. The CNIL reminds that the right to one's image rests on Article 9 of the Civil Code and that an employer must get an employee's authorisation before using their photo. Also avoid personal accounts: on ChatGPT Free, Plus and Pro, your content can be used to train the models unless you have switched the option off."
+        },
+        {
+          "q_fr": "L'éditeur utilise-t-il mes images et mes prompts pour entraîner son modèle ?",
+          "a_fr": "Cela dépend du compte, pas seulement de l'outil. Sur ChatGPT, oui en Free, Plus et Pro sauf désactivation, non par défaut en Business, Enterprise, Edu et par l'API. Sur Gemini, selon vos réglages avec un compte personnel, et pas hors de votre domaine sans permission avec Workspace. Chez Mistral Vibe, oui par défaut en individuel, non par défaut en Enterprise. Chez Black Forest Labs, oui, sauf opposition par e-mail. Chez Adobe, non pour le contenu des abonnés. Midjourney écrit que ses données d'entraînement incluent des données fournies par ses utilisateurs.",
+          "q_en": "Does the provider use my images and prompts to train its model?",
+          "a_en": "It depends on the account, not only on the tool. On ChatGPT, yes in Free, Plus and Pro unless you opt out, not by default in Business, Enterprise, Edu and through the API. On Gemini, according to your settings with a personal account, and not outside your domain without permission with Workspace. At Mistral Vibe, yes by default for individuals, not by default on Enterprise. At Black Forest Labs, yes, unless you object by email. At Adobe, no for subscribers' content. Midjourney writes that its training data includes data provided by its users."
+        },
+        {
+          "q_fr": "Quel générateur d'images choisir pour une PME ?",
+          "a_fr": "Je commence par l'outil déjà sous contrat chez vous. Avec ChatGPT Business ou Google Workspace, la génération d'images est déjà là, avec un cadre de données écrit. Adobe Firefly se justifie si vos équipes vivent dans Photoshop, et l'indemnisation en cas de litige ne s'obtient que sur les offres entreprise. Midjourney se choisit pour son rendu, avec le mode privé réservé à Pro et Mega (dès 60 $ par mois). Une API (FLUX, GPT-Image, Nano Banana) n'a de sens que si vous intégrez la génération à un outil à vous.",
+          "q_en": "Which image generator should an SMB choose?",
+          "a_en": "I start with the tool you already have under contract. With ChatGPT Business or Google Workspace, image generation is already there, with a written data framework. Adobe Firefly makes sense if your teams live in Photoshop, and indemnification in a dispute is only available on enterprise plans. Midjourney is chosen for its look, with private mode reserved for Pro and Mega (from $60 a month). An API (FLUX, GPT-Image, Nano Banana) only makes sense if you build generation into a tool of your own."
+        },
+        {
+          "q_fr": "Combien coûte une image générée par IA ?",
+          "a_fr": "Dans une application, rien par image : vous payez un abonnement avec un plafond d'usage. Par l'API, le prix se compte à l'image : 0,015 $ (Fast) ou 0,03 $ (Quality) en 1K avec FLUX 3.1 chez Black Forest Labs, 0,0336 $ en 1K avec Nano Banana 3. OpenAI facture 30 $ par million de jetons de sortie image, ce qui donne un coût qui varie avec la taille et la qualité. Le vrai coût, c'est le temps de relecture et de retouche.",
+          "q_en": "How much does an AI-generated image cost?",
+          "a_en": "In an app, nothing per image: you pay a subscription with a usage cap. Through an API, the price is per image: $0.015 (Fast) or $0.03 (Quality) at 1K with FLUX 3.1 from Black Forest Labs, $0.0336 at 1K with Nano Banana 3. OpenAI charges $30 per million image output tokens, so the cost varies with size and quality. The real cost is the time spent reviewing and retouching."
+        },
+        {
+          "q_fr": "Comment savoir si une image a été générée par IA ?",
+          "a_fr": "Google dit que chaque image de Nano Banana 3 porte un filigrane SynthID invisible et des Content Credentials C2PA, vérifiables dans l'application Gemini, dans la recherche Google ou avec SynthID Detector. OpenAI ajoute Content Credentials et SynthID aux images de ChatGPT et de l'API, avec un contrôle sur openai.com/verify. Ces signaux ne sont pas infaillibles : une capture d'écran ou une conversion de fichier peut effacer les métadonnées, et un recadrage ou une compression forts peuvent rendre un filigrane indétectable.",
+          "q_en": "How can you tell whether an image was AI-generated?",
+          "a_en": "Google says every Nano Banana 3 image carries an invisible SynthID watermark and C2PA Content Credentials, which can be checked in the Gemini app, in Google Search or with SynthID Detector. OpenAI adds Content Credentials and SynthID to images from ChatGPT and the API, with a check at openai.com/verify. These signals are not foolproof: a screenshot or a file conversion can erase the metadata, and heavy cropping or compression can make a watermark undetectable."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ IA en PME",
+      "kicker_en": "§ AI for SMBs",
+      "h2_fr": "Vos équipes génèrent peut-être déjà des images : faites le point en 45 minutes.",
+      "h2_en": "Your teams may already be generating images: take stock in 45 minutes.",
+      "subtitle_fr": "Audit gratuit en visio, sans engagement : une cartographie écrite de vos usages de l'IA et un ou deux chantiers classés.",
+      "subtitle_en": "Free video audit, no commitment: a written map of your AI uses and one or two ranked projects.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir le service IA marketing",
+          "label_en": "See the AI marketing service",
+          "href": "/services/ia-marketing",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

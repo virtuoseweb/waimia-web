@@ -1,0 +1,742 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "IA vidéo en entreprise : le guide pour une PME (2026)",
+  "title_en": "AI video for business: the guide for an SMB (2026)",
+  "seoTitle_fr": "IA vidéo en entreprise : outils, avatars, AI Act, coût",
+  "seoTitle_en": "AI video for business: tools, avatars, AI Act, cost",
+  "description_fr": "Générateurs de vidéo et avatars IA pour une PME : outils comparés, consentement d'un salarié, article 50 de l'AI Act, coût réel en crédits, marche à suivre.",
+  "description_en": "AI video generators and avatars for an SMB: tools compared, employee consent, AI Act article 50, real cost in credits, and how to produce a first video.",
+  "callPromise_fr": "15 min avec Simon pour savoir quelles vidéos confier à l'IA",
+  "callPromise_en": "15 min with Simon to find out which videos to hand to AI",
+  "slug": "ia-video-entreprise",
+  "publishedAt": "2026-12-11T00:00:00.000Z",
+  "updatedAt": "2026-12-11T00:00:00.000Z",
+  "category": "claude",
+  "tags": [
+    "ia-video",
+    "generation-video",
+    "avatar-ia",
+    "synthesia",
+    "heygen",
+    "runway",
+    "gemini-omni",
+    "ai-act",
+    "article-50",
+    "droit-a-l-image",
+    "guide-pme"
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "sources": [
+    {
+      "name": "Google, aide de Gemini, « Generate videos with Gemini Apps » (Gemini Omni 1.2 Flash, durées, avatars hors EEE), lu le 11 décembre 2026",
+      "url": "https://support.google.com/gemini/answer/16126339",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Flow, modèles et fonctions pris en charge (Omni Flash 1.2, Veo 3.1 Lite, durées), lu le 11 décembre 2026",
+      "url": "https://support.google.com/flow/answer/16352836",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Flow, crédits (coût par seconde, report, abonnements), lu le 11 décembre 2026",
+      "url": "https://support.google.com/flow/answer/16526234",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Flow, prise en main (Workspace, SynthID, remboursement des échecs, propriété), lu le 11 décembre 2026",
+      "url": "https://support.google.com/flow/answer/16353333",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Flow, pays et restrictions (avatars et propos dans une vidéo importée), lu le 11 décembre 2026",
+      "url": "https://support.google.com/flow/answer/16353544",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Flow, créer et utiliser son avatar (indisponible dans l'EEE), lu le 11 décembre 2026",
+      "url": "https://support.google.com/flow/answer/17102997",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Docs, clips vidéo générés par IA dans Vids (3 à 15 s, 720p et 1080p), lu le 11 décembre 2026",
+      "url": "https://support.google.com/docs/answer/16143507",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Docs, disponibilité de Gemini dans Vids (limites mensuelles par édition), lu le 11 décembre 2026",
+      "url": "https://support.google.com/docs/answer/15609411",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Docs, avatars IA dans Vids (présentateurs prédéfinis, 60 s, français), lu le 11 décembre 2026",
+      "url": "https://support.google.com/docs/answer/16334946",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Docs, avatar personnel dans Vids (indisponible dans l'EEE), lu le 11 décembre 2026",
+      "url": "https://support.google.com/docs/answer/16970930",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide d'administration Workspace, outils Google Labs dont Flow (service additionnel, entraînement), lu le 11 décembre 2026",
+      "url": "https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/access-google-labs-tools-in-google-workspace",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, abonnements Google AI en France (prix en euros, crédits Flow), lu le 11 décembre 2026",
+      "url": "https://gemini.google/fr/subscriptions/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, Gemini Omni remplace Veo dans l'application Gemini, SynthID, lu le 11 décembre 2026",
+      "url": "https://gemini.google/overview/video-generation/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, Generative AI Prohibited Use Policy, lu le 11 décembre 2026",
+      "url": "https://policies.google.com/terms/generative-ai/use-policy",
+      "type": "enterprise"
+    },
+    {
+      "name": "Runway, tarifs (crédits, plans, modèles), lu le 11 décembre 2026",
+      "url": "https://runway.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Runway, aide, Creating with Gen-4.5 (durées, résolution, 12 crédits par seconde), lu le 11 décembre 2026",
+      "url": "https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5",
+      "type": "enterprise"
+    },
+    {
+      "name": "Runway, conditions d'utilisation (23 octobre 2026), lu le 11 décembre 2026",
+      "url": "https://runway.com/terms-ofuse",
+      "type": "enterprise",
+      "publishedAt": "2026-10-23"
+    },
+    {
+      "name": "Runway, politique d'usage (6 mars 2026), lu le 11 décembre 2026",
+      "url": "https://runway.com/safety/usage-policy",
+      "type": "enterprise",
+      "publishedAt": "2026-03-06"
+    },
+    {
+      "name": "Runway, sécurité, signaux de provenance C2PA, lu le 11 décembre 2026",
+      "url": "https://runway.com/safety",
+      "type": "enterprise"
+    },
+    {
+      "name": "Synthesia, tarifs (crédits, plans, avatars), lu le 11 décembre 2026",
+      "url": "https://www.synthesia.io/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Synthesia, aide, télécharger sa vidéo Studio (MP4 en 1080p), lu le 11 décembre 2026",
+      "url": "https://help.synthesia.io/en/articles/9317524-how-do-i-download-my-synthesia-studio-video",
+      "type": "enterprise"
+    },
+    {
+      "name": "Synthesia, aide, créer une vidéo avec Syren (durée selon l'offre), lu le 11 décembre 2026",
+      "url": "https://help.synthesia.io/en/articles/17441336-how-do-i-create-a-video-with-syren",
+      "type": "enterprise"
+    },
+    {
+      "name": "Synthesia, politique d'usage acceptable (19 novembre 2026), lu le 11 décembre 2026",
+      "url": "https://www.synthesia.io/legal/acceptable-use-policy",
+      "type": "enterprise",
+      "publishedAt": "2026-11-19"
+    },
+    {
+      "name": "Synthesia, conditions de service clients (20 juillet 2026), lu le 11 décembre 2026",
+      "url": "https://www.synthesia.io/legal/customer-terms-of-service",
+      "type": "enterprise",
+      "publishedAt": "2026-07-20"
+    },
+    {
+      "name": "Synthesia, aide, créer son avatar personnel à partir d'une vidéo (consentement, voix), lu le 11 décembre 2026",
+      "url": "https://help.synthesia.io/en/articles/9453224-how-do-i-create-my-personal-avatar-from-a-video",
+      "type": "enterprise"
+    },
+    {
+      "name": "Synthesia, aide, modération des avatars photo (15 juillet 2026), lu le 11 décembre 2026",
+      "url": "https://help.synthesia.io/en/articles/13846500-photo-avatars-content-moderation",
+      "type": "enterprise",
+      "publishedAt": "2026-07-15"
+    },
+    {
+      "name": "Synthesia, documentation, avatars personnels et demandes d'avatar (Enterprise), lu le 11 décembre 2026",
+      "url": "https://docs.synthesia.io/docs/personal-avatars",
+      "type": "enterprise"
+    },
+    {
+      "name": "Synthesia, aide, ce que l'article 50 de l'AI Act change pour vos vidéos (20 octobre 2026), lu le 11 décembre 2026",
+      "url": "https://help.synthesia.io/en/articles/16046624-what-does-the-eu-ai-act-article-50-mean-for-my-synthesia-videos",
+      "type": "enterprise",
+      "publishedAt": "2026-10-20"
+    },
+    {
+      "name": "Synthesia, détecteur de vidéos IA, C2PA et TrustMark (9 décembre 2026), lu le 11 décembre 2026",
+      "url": "https://www.synthesia.io/post/synthesia-free-ai-video-detector",
+      "type": "enterprise",
+      "publishedAt": "2026-12-09"
+    },
+    {
+      "name": "HeyGen, tarifs (plans, durée maximale, export), lu le 11 décembre 2026",
+      "url": "https://www.heygen.com/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "HeyGen, conditions d'utilisation (mises à jour le 16 octobre 2026), lu le 11 décembre 2026",
+      "url": "https://www.heygen.com/terms",
+      "type": "enterprise",
+      "publishedAt": "2026-10-16"
+    },
+    {
+      "name": "HeyGen, conditions supplémentaires pour la voix, lu le 11 décembre 2026",
+      "url": "https://www.heygen.com/voice-terms",
+      "type": "enterprise"
+    },
+    {
+      "name": "HeyGen, aide, enregistrer sa vidéo de consentement, lu le 11 décembre 2026",
+      "url": "https://help.heygen.com/en/articles/12092609",
+      "type": "enterprise"
+    },
+    {
+      "name": "HeyGen, aide, conformité à l'AI Act (marquage et rôle du déployeur), lu le 11 décembre 2026",
+      "url": "https://help.heygen.com/en/articles/11395771-heygen-s-compliance-with-the-eu-ai-act",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, centre d'aide, « What to know about the Sora discontinuation », lu le 11 décembre 2026",
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation",
+      "type": "enterprise"
+    },
+    {
+      "name": "Commission européenne, AI Act Service Desk, article 50 (texte consolidé), lu le 11 décembre 2026",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, questions et réponses sur l'article 50 de l'AI Act (24 juillet 2026), lu le 11 décembre 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+      "type": "state",
+      "publishedAt": "2026-07-24"
+    },
+    {
+      "name": "Commission européenne, code de bonnes pratiques sur la transparence des contenus générés par IA, lu le 11 décembre 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+      "type": "state"
+    },
+    {
+      "name": "Commission européenne, icônes de l'UE pour étiqueter les contenus générés par IA, lu le 11 décembre 2026",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content",
+      "type": "state"
+    },
+    {
+      "name": "CNIL, « Hypertrucage (deepfake) : comment se protéger et signaler les contenus illicites » (3 février 2026), lu le 11 décembre 2026",
+      "url": "https://www.cnil.fr/fr/hypertrucage-deepfake",
+      "type": "state",
+      "publishedAt": "2026-02-03"
+    },
+    {
+      "name": "CNIL, LINC, « Les droits de la voix (1/2) » (13 mai 2019), lu le 11 décembre 2026",
+      "url": "https://linc.cnil.fr/les-droits-de-la-voix-12-quelle-ecoute-pour-nos-systemes",
+      "type": "state",
+      "publishedAt": "2019-05-13"
+    },
+    {
+      "name": "CNIL, question-réponse sur la photographie d'un salarié dans l'annuaire du personnel, lu le 11 décembre 2026",
+      "url": "https://www.cnil.fr/fr/cnil-direct/question/puis-je-refuser-que-ma-photographie-figure-dans-lannuaire-du-personnel",
+      "type": "state"
+    },
+    {
+      "name": "Service-Public.fr, « Droit à l'image et respect de la vie privée » (vérifié le 6 mai 2022), lu le 11 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F32103",
+      "type": "state"
+    },
+    {
+      "name": "Service-Public.fr, « Photo de groupe sur le site internet de l'entreprise : l'image d'un salarié est-elle protégée ? » (16 mars 2022), lu le 11 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A15557",
+      "type": "state",
+      "publishedAt": "2022-03-16"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Peut-on utiliser une vidéo IA dans une publicité ?",
+      "a": "Oui avec la plupart des offres payantes : Runway écrit qu'il ne restreint pas l'usage commercial des sorties, Google qu'il ne revendique pas la propriété du contenu généré, HeyGen autorise l'usage commercial sur ses offres payantes. Trois réserves. L'offre gratuite de HeyGen exclut l'usage commercial. Un avatar du catalogue Synthesia dans une publicité payante sur les réseaux demande l'accord écrit de Synthesia. Et une personne réaliste générée doit porter une mention à l'écran au titre de l'article 50 de l'AI Act. Les règles de la plateforme où vous payez la diffusion s'ajoutent."
+    },
+    {
+      "q": "Faut-il signaler qu'une vidéo est générée par IA ?",
+      "a": "Oui quand elle contient un hypertrucage : un contenu qui ressemble à des personnes, des lieux ou des événements existants et qui paraîtrait à tort authentique. Depuis le 2 août 2026, l'article 50 de l'AI Act demande à celui qui publie de le signaler, et le filigrane de l'outil ne le dispense pas, selon la Commission. Une animation stylisée que personne ne prendra pour une prise de vue réelle n'entre pas dans cette définition. Devant un visuel réaliste qui laisse hésiter, je mets la mention."
+    },
+    {
+      "q": "Peut-on créer l'avatar d'un salarié ou du dirigeant ?",
+      "a": "Oui, avec son accord écrit et précis (support, finalités, durée), recueilli avant l'enregistrement. Les éditeurs le vérifient : Synthesia et HeyGen exigent une vidéo de consentement enregistrée par la personne elle-même, et Synthesia refuse qu'un avatar photo soit créé pour autrui, même avec sa permission. Prévoyez le droit de retrait et ce que devient l'avatar si la personne quitte l'entreprise."
+    },
+    {
+      "q": "La voix clonée d'un salarié est-elle une donnée biométrique ?",
+      "a": "La CNIL décrit la voix comme une donnée personnelle à géométrie variable, qui devient biométrique quand le traitement sert à reconnaître un locuteur. Pour un clone qui lit un script, je traite la voix comme l'image : accord écrit, finalités, retrait, et un juriste pour la qualification. Les éditeurs demandent de toute façon un consentement distinct, que Synthesia nomme biométrique."
+    },
+    {
+      "q": "Peut-on encore utiliser Sora ?",
+      "a": "Non. OpenAI a arrêté l'application et le site de Sora le 26 avril 2026 et l'API le 24 septembre 2026, d'après son centre d'aide. Un devis ou un tutoriel qui s'appuie encore sur Sora est à refaire avec l'un des outils du tableau."
+    },
+    {
+      "q": "Combien coûte une vidéo IA de 30 secondes ?",
+      "a": "Cela dépend des essais plus que du tarif affiché. Avec Runway, 30 secondes de Gen-4.5 coûtent 360 crédits sans un seul raté, soit plus de la moitié des 625 crédits mensuels de l'offre Standard. Avec Google, 30 secondes en 720p, en clips de 10 secondes, coûtent 90 crédits sur les 1 000 mensuels de Google AI Pro. Un avatar se compte en minutes de vidéo : l'offre Starter de Synthesia annonce jusqu'à 12 minutes de vidéo Studio par mois, en plus de la franchise gratuite de 10 minutes."
+    },
+    {
+      "q": "Le filigrane de l'outil me dispense-t-il de la mention à l'écran ?",
+      "a": "Non. La Commission écrit que le déployeur ne peut pas se reposer sur le marquage lisible par machine intégré par le fournisseur. SynthID, C2PA et les filigranes invisibles servent à détecter une vidéo. La mention claire, visible au plus tard à la première exposition, reste à votre charge."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Can you use an AI video in an ad?",
+      "a": "Yes, with most paid plans: Runway writes that it does not restrict commercial use of outputs, Google that it does not claim ownership of generated content, and HeyGen allows commercial use on its paid plans. Three caveats. HeyGen's free plan excludes commercial use. A Synthesia catalogue avatar in paid social advertising needs Synthesia's written consent. And a realistic generated person must carry an on-screen label under article 50 of the AI Act. The rules of the platform where you pay for distribution come on top."
+    },
+    {
+      "q": "Do you have to say a video is AI-generated?",
+      "a": "Yes when it contains a deepfake: content that resembles existing people, places or events and would falsely appear authentic. Since 2 August 2026, article 50 of the AI Act requires whoever publishes it to disclose it, and the tool's watermark does not release you, according to the Commission. A stylised animation nobody would take for real footage falls outside that definition. Faced with a realistic visual that leaves room for doubt, I add the label."
+    },
+    {
+      "q": "Can you create an avatar of an employee or the boss?",
+      "a": "Yes, with their written and specific agreement (medium, purposes, duration), obtained before recording. The vendors check it: Synthesia and HeyGen require a consent video recorded by the person themselves, and Synthesia refuses to create a photo avatar for someone else, even with their permission. Plan for the right to withdraw and for what happens to the avatar if the person leaves the company."
+    },
+    {
+      "q": "Is an employee's cloned voice biometric data?",
+      "a": "The CNIL describes the voice as personal data of variable geometry, which becomes biometric when the processing is used to recognise a speaker. For a clone that reads a script, I treat the voice like the image: written agreement, purposes, withdrawal, and a lawyer for the qualification. The vendors ask for a separate consent anyway, which Synthesia calls biometric."
+    },
+    {
+      "q": "Can you still use Sora?",
+      "a": "No. OpenAI discontinued the Sora app and website on 26 April 2026 and the API on 24 September 2026, according to its help center. A quote or tutorial that still relies on Sora should be redone with one of the tools in the table."
+    },
+    {
+      "q": "How much does a 30-second AI video cost?",
+      "a": "It depends on retakes more than on the listed price. With Runway, 30 seconds of Gen-4.5 cost 360 credits with no failed attempt, more than half of the 625 monthly credits of the Standard plan. With Google, 30 seconds at 720p, in 10-second clips, cost 90 credits out of the 1,000 monthly credits of Google AI Pro. An avatar is counted in minutes of video: Synthesia's Starter plan lists up to 12 minutes of Studio video a month, on top of the free allowance of 10 minutes."
+    },
+    {
+      "q": "Does the tool's watermark release me from the on-screen label?",
+      "a": "No. The Commission writes that the deployer cannot simply rely on the machine-readable marking embedded by the provider. SynthID, C2PA and invisible watermarks serve to detect a video. The clear label, visible at the latest at first exposure, remains your responsibility."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/ia-video-projecteur-paper.webp",
+        "alt_fr": "La nuit, un homme près d'un vieux projecteur regarde son double géant apparaître sur un grand écran",
+        "alt_en": "At night, a man beside an old projector watches his giant double appear on a big screen",
+        "side": "right"
+      },
+      "kicker_fr": "§ Guide · IA vidéo",
+      "kicker_en": "§ Guide · AI video",
+      "h1_fr": "IA vidéo en entreprise : <i class=\"acc\">générateurs et avatars</i> pour une PME",
+      "h1_en": "AI video for business: <i class=\"acc\">generators and avatars</i> for an SMB",
+      "lede_fr": "Générer des plans, faire parler un avatar, doubler une vidéo : les trois usages d'une PME, avec les prix affichés, le consentement à recueillir et la mention exigée par l'AI Act.",
+      "lede_en": "Generating shots, making an avatar speak, dubbing a video: the three uses for an SMB, with listed prices, the consent to collect and the label the AI Act requires.",
+      "badges": [
+        {
+          "label_fr": "Mis à jour le 11 décembre 2026",
+          "label_en": "Updated on 11 December 2026"
+        },
+        {
+          "label_fr": "Google, Runway, Synthesia, HeyGen",
+          "label_en": "Google, Runway, Synthesia, HeyGen"
+        },
+        {
+          "label_fr": "Consentement et article 50",
+          "label_en": "Consent and article 50"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Book the free audit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Recevoir la charte IA en PDF",
+        "label_en": "Get the AI policy template",
+        "href": "#charte-ia-video",
+        "variant": "ghost"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
+      "role_en": "Founder of Waimia · AI and automation engineer",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "11 décembre 2026",
+      "updatedDate": "11 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Que peut faire une PME avec la vidéo IA ?",
+      "question_en": "What can an SMB do with AI video?",
+      "term_fr": "Réponse courte",
+      "term_en": "Short answer",
+      "answer_fr": "La vidéo IA se range en trois familles : la génération de plans à partir d'un texte ou d'une image, les avatars qui présentent un script, et le montage, le sous-titrage et le doublage assistés. Une PME en tire surtout des plans courts pour la publicité, des vidéos de formation et des versions traduites. Elle garde la charge du consentement et de la mention « généré par IA ».",
+      "answer_en": "AI video falls into three families: shot generation from text or an image, avatars that present a script, and assisted editing, subtitling and dubbing. An SMB mostly gets short shots for advertising, training videos and translated versions. It keeps responsibility for consent and for the \"AI-generated\" label."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Trois familles d'outils, et ce qu'une PME en fait vraiment</h2><p>Les éditeurs vendent tous « la vidéo par IA ». Trois métiers différents se cachent sous ce mot, et ils ne s'achètent pas ensemble.</p><ul><li>La génération de plans. On décrit une scène ou on fournit une image, le modèle rend un clip de quelques secondes. Chez Google, Gemini Omni remplace Veo dans l'application Gemini, d'après <a href=\"https://gemini.google/overview/video-generation/\" rel=\"noopener noreferrer\" target=\"_blank\">la présentation de Gemini</a> ; Runway propose Gen-4.5. L'usage réaliste est une ambiance pour une publicité, un plan d'ouverture, un fond animé pour un réseau social. Pas un spot de trente secondes d'une seule traite.</li><li>Les avatars et les présentateurs synthétiques. On écrit un script, un avatar le dit à l'écran. Synthesia et HeyGen sont les deux éditeurs spécialisés de ce panorama, et Google Vids propose des présentateurs prédéfinis dans les éditions Workspace. Ils servent à la formation, à l'accueil d'un nouvel arrivant, à la démonstration d'un produit.</li><li>Le montage, le sous-titrage et le doublage assistés. On part d'une vidéo réelle, l'IA la traduit, la double ou l'assemble. Synthesia vend du doublage, HeyGen de la traduction en plus de 175 langues, et Google Vids ajoute à ses clips une voix off générée, d'après leurs pages de tarifs et d'aide.</li></ul><p>Sora n'est pas dans le tableau plus bas : OpenAI a arrêté l'application le 26 avril 2026 et l'API le 24 septembre 2026, selon <a href=\"https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation\" rel=\"noopener noreferrer\" target=\"_blank\">son centre d'aide</a>. Un devis qui s'appuie encore sur Sora est à refaire.</p><p>Je conseille de commencer par l'avatar de formation ou par la version traduite d'une vidéo qui existe déjà. Le résultat est plus prévisible, le coût se compte en minutes, et vous relisez le script avant de dépenser le moindre crédit. La génération de plans oblige à recommencer ; elle convient quand vous savez déjà quelle image vous voulez. Pour intégrer ces outils à votre production de contenu, voir notre service <a href=\"/services/ia-marketing\">IA marketing</a>.</p>",
+      "html_en": "<h2>Three families of tools, and what an SMB really does with them</h2><p>Vendors all sell \"AI video\". Three different trades hide under that word, and they are not bought together.</p><ul><li>Shot generation. You describe a scene or supply an image, and the model returns a clip a few seconds long. At Google, Gemini Omni replaces Veo in the Gemini app, according to <a href=\"https://gemini.google/overview/video-generation/\" rel=\"noopener noreferrer\" target=\"_blank\">the Gemini overview</a>; Runway offers Gen-4.5. The realistic use is a mood for an ad, an opening shot, an animated background for social media. Not a thirty-second spot in one go.</li><li>Avatars and synthetic presenters. You write a script, an avatar says it on screen. Synthesia and HeyGen are the two specialist vendors in this overview, and Google Vids offers preset presenters in Workspace editions. They serve training, onboarding a new hire, demonstrating a product.</li><li>Assisted editing, subtitling and dubbing. You start from real footage, and the AI translates it, dubs it or assembles it. Synthesia sells dubbing, HeyGen translation into more than 175 languages, and Google Vids adds a generated voice-over to its clips, according to their pricing and help pages.</li></ul><p>Sora is not in the table below: OpenAI discontinued the app on 26 April 2026 and the API on 24 September 2026, according to <a href=\"https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation\" rel=\"noopener noreferrer\" target=\"_blank\">its help center</a>. A quote that still relies on Sora should be redone.</p><p>I advise starting with the training avatar or with the translated version of a video that already exists. The result is more predictable, the cost is counted in minutes, and you review the script before spending a single credit. Shot generation forces retakes; it suits cases where you already know which image you want. To fit these tools into your content production, see our <a href=\"/services/ia-marketing\">AI marketing</a> service.</p>"
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper-2",
+      "kicker_fr": "§ Outils",
+      "kicker_en": "§ Tools",
+      "heading_fr": "Quatre éditeurs, trois familles : ce que leurs pages affichent",
+      "heading_en": "Four vendors, three families: what their pages list",
+      "caption_fr": "Source : pages officielles des éditeurs (aides, tarifs, conditions). Prix mensuels hors promotion de lancement ; Google en euros d'après sa page pour la France, les autres en dollars tels qu'affichés. Les éditeurs modifient souvent ces pages : relisez-les avant d'acheter.",
+      "caption_en": "Source: the vendors' official pages (help, pricing, terms). Monthly prices excluding launch promotions; Google in euros from its page for France, the others in dollars as listed. Vendors change these pages often: reread them before buying.",
+      "columns_fr": [
+        "Outil",
+        "Famille",
+        "Ce qu'il fait bien",
+        "Durée et résolution max affichées",
+        "Prix affiché",
+        "Usage commercial et consentement"
+      ],
+      "columns_en": [
+        "Tool",
+        "Family",
+        "What it does well",
+        "Max length and resolution listed",
+        "Listed price",
+        "Commercial use and consent"
+      ],
+      "rows_fr": [
+        [
+          "Google, Gemini Omni (application Gemini, Flow, Vids)",
+          "Génération de plans",
+          "Vidéo à partir d'un texte, d'images ou d'une vidéo, avec son natif et montage par conversation. Vids insère les clips dans un montage et propose des présentateurs prédéfinis qui parlent français (60 s au plus)",
+          "Gemini : 3 à 10 s (15 s avec Ultra). Flow et Vids : 3 à 15 s ; Veo 3.1 Lite dans Flow : 4 à 8 s, 720p. Vids : 720p ou 1080p ; 4K en upscaling pour Ultra",
+          "Gratuit : 50 crédits par jour dans Flow. Google AI Plus 4,99 €, Pro 21,99 €, Ultra dès 99,99 € par mois. Flow inclus dans Workspace Business",
+          "Google ne revendique pas la propriété du contenu généré ; ses conditions s'appliquent. SynthID invisible sur les sorties. Flow est un service additionnel dont les interactions peuvent servir à entraîner les modèles. Avatar de vous-même (visage et voix) indisponible dans l'EEE"
+        ],
+        [
+          "Runway, Gen-4.5",
+          "Génération de plans",
+          "Texte ou image vers vidéo, avec d'autres modèles dans l'abonnement, dont Kling 4.0",
+          "Gen-4.5 : 2 à 10 s, 720p",
+          "Gratuit : 125 crédits une fois. Standard 15 $ par mois (12 $ en annuel), Pro 35 $ (28 $), Max 95 $ (76 $)",
+          "Les conditions ne restreignent pas l'usage commercial des sorties, mais autorisent Runway à les utiliser pour entraîner ses modèles. Aucune image, vidéo ou voix d'une personne sans sa permission"
+        ],
+        [
+          "Synthesia",
+          "Avatars",
+          "Vidéo de formation, d'accueil ou de démonstration à partir d'un script, doublage, avatar personnel de vous-même",
+          "Export MP4 en 1080p. Vidéos Syren jusqu'à 60 minutes en offre payante, 3 minutes en offre gratuite",
+          "Gratuit : 10 minutes de vidéo Studio par mois, filigrane. Starter 19 $ par mois (14 $ en annuel), Pro 89 $ (59 $ en annuel)",
+          "Avatar personnel : vidéo de consentement enregistrée en direct par la personne elle-même, qui ne peut être remplacée. Le client répond des consentements. Avatar du catalogue en publicité payante sur les réseaux : accord écrit de Synthesia"
+        ],
+        [
+          "HeyGen",
+          "Avatars et traduction",
+          "Avatar avec votre voix, traduction en 175+ langues, vidéos générées avec HeyGen Video 1",
+          "Gratuit : 1 min. Creator et Pro : 30 min. Business : 60 min. Export 1080p (Creator), 4K (Pro)",
+          "Gratuit : 3 vidéos par mois, filigrane. Creator 29 $ par mois (24 $ en annuel), Pro 49 $, Business 149 $ plus 20 $ par siège",
+          "Offre gratuite : usage personnel, non commercial. Offres payantes : sorties à vous, usage commercial permis, mais licence d'amélioration des modèles sur vos contenus. Voix : permission écrite et vérifiable de la personne"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Google, Gemini Omni (Gemini app, Flow, Vids)",
+          "Shot generation",
+          "Video from text, images or a video, with native sound and conversational editing. Vids inserts the clips into an edit and offers preset presenters that speak French (60 s at most)",
+          "Gemini: 3 to 10 s (15 s with Ultra). Flow and Vids: 3 to 15 s; Veo 3.1 Lite in Flow: 4 to 8 s, 720p. Vids: 720p or 1080p; 4K by upscaling for Ultra",
+          "Free: 50 credits a day in Flow. Google AI Plus €4.99, Pro €21.99, Ultra from €99.99 a month. Flow included in Workspace Business",
+          "Google does not claim ownership of generated content; its terms apply. Invisible SynthID on outputs. Flow is an additional service whose interactions may be used to train models. Avatar of yourself (face and voice) unavailable in the EEA"
+        ],
+        [
+          "Runway, Gen-4.5",
+          "Shot generation",
+          "Text or image to video, with other models in the subscription, including Kling 4.0",
+          "Gen-4.5: 2 to 10 s, 720p",
+          "Free: 125 credits once. Standard $15 a month ($12 yearly), Pro $35 ($28), Max $95 ($76)",
+          "The terms do not restrict commercial use of outputs, but allow Runway to use them to train its models. No image, video or voice of a person without their permission"
+        ],
+        [
+          "Synthesia",
+          "Avatars",
+          "Training, onboarding or demo video from a script, dubbing, a personal avatar of yourself",
+          "MP4 export in 1080p. Syren videos up to 60 minutes on paid plans, 3 minutes on the free plan",
+          "Free: 10 minutes of Studio video a month, watermark. Starter $19 a month ($14 yearly), Pro $89 ($59 yearly)",
+          "Personal avatar: consent video recorded live by the person themselves, which nobody can stand in for. The customer answers for consents. Catalogue avatar in paid social advertising: Synthesia's written consent"
+        ],
+        [
+          "HeyGen",
+          "Avatars and translation",
+          "Avatar with your voice, translation into 175+ languages, videos generated with HeyGen Video 1",
+          "Free: 1 min. Creator and Pro: 30 min. Business: 60 min. Export 1080p (Creator), 4K (Pro)",
+          "Free: 3 videos a month, watermark. Creator $29 a month ($24 yearly), Pro $49, Business $149 plus $20 per seat",
+          "Free plan: personal, non-commercial use. Paid plans: outputs are yours, commercial use allowed, but a licence to improve its models on your content. Voice: the person's written, verifiable permission"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Combien coûte une vidéo : les crédits, les secondes et les essais ratés</h2><p>Aucun de ces outils ne vend une vidéo. Ils vendent des crédits, que chaque génération dépense à la seconde. Chez Runway, Gen-4.5 coûte 12 crédits par seconde, et la <a href=\"https://runway.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de tarifs</a> compte 52 secondes pour les 625 crédits mensuels de l'offre Standard, soit dix clips de 5 secondes. Chez Google, d'après l'<a href=\"https://support.google.com/flow/answer/16526234\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Flow</a>, un clip Omni en 720p coûte 3 crédits par seconde jusqu'à 10 secondes, le double au-delà. Les 1 000 crédits mensuels de Google AI Pro font donc une trentaine de clips de 10 secondes, à 30 crédits chacun (mon calcul). Les crédits mensuels de Google ne se reportent pas, ceux de Runway non plus, sauf en offre Max où un mois de crédits inutilisés se reporte.</p><p>Le piège est l'essai raté. Si un plan sur quatre est utilisable, hypothèse que je prends pour l'exemple, les dix clips de Runway ramènent à deux ou trois plans exploitables dans le mois. Google rembourse en moins d'une heure une génération qui échoue ou qu'arrête un filtre de sécurité ; un rendu techniquement réussi mais inutilisable se paie. Le budget se calcule en nombre de plans, multiplié par le nombre d'essais, multiplié par la durée.</p><p>Les avatars se facturent à la minute de vidéo. D'après sa <a href=\"https://www.synthesia.io/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de tarifs</a>, l'offre Starter de Synthesia ajoute jusqu'à 12 minutes de vidéo Studio par mois à la franchise gratuite de 10 minutes. HeyGen compte aussi en crédits, dont la dépense varie avec le modèle et la durée. Une PME déjà sous Google Workspace dispose d'une porte d'essai de plus : Flow est inclus dans les éditions Business avec 50 crédits par jour, mais c'est un service additionnel aux conditions propres, dont les interactions peuvent servir à entraîner les modèles, d'après l'<a href=\"https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/access-google-labs-tools-in-google-workspace\" rel=\"noopener noreferrer\" target=\"_blank\">aide d'administration de Google</a> : n'y mettez aucune donnée confidentielle. Vids autorise 200 secondes de clips IA et 10 présentateurs générés par mois en Business Starter, 500 secondes et 25 présentateurs en Business Standard et Plus, selon l'<a href=\"https://support.google.com/docs/answer/15609411\" rel=\"noopener noreferrer\" target=\"_blank\">aide de Vids</a>.</p><p>Pour une campagne payante, l'abonnement n'est qu'une ligne du budget : la relecture, le montage et la mention à l'écran demandent du temps, et notre service <a href=\"/services/publicite-en-ligne\">publicité en ligne</a> les compte avec le reste. Pour chiffrer ces usages sur votre cas, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> classe vos chantiers en 45 minutes.</p>",
+      "html_en": "<h2>What a video really costs: credits, seconds and failed attempts</h2><p>None of these tools sells a video. They sell credits, which every generation spends by the second. At Runway, Gen-4.5 costs 12 credits a second, and the <a href=\"https://runway.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">pricing page</a> counts 52 seconds for the 625 monthly credits of the Standard plan, that is ten 5-second clips. At Google, according to the <a href=\"https://support.google.com/flow/answer/16526234\" rel=\"noopener noreferrer\" target=\"_blank\">Flow help</a>, an Omni clip at 720p costs 3 credits a second up to 10 seconds, double beyond. The 1,000 monthly credits of Google AI Pro therefore make about thirty 10-second clips, at 30 credits each (my calculation). Google's monthly credits do not roll over, and neither do Runway's, except on the Max plan where one month of unused credits carries over.</p><p>The trap is the failed attempt. If one shot in four is usable, an assumption I take as an example, Runway's ten clips come down to two or three usable shots in the month. Google refunds within an hour a generation that fails or is stopped by a safety filter; a render that technically succeeds but is unusable is paid for. The budget is the number of shots, times the number of attempts, times the duration.</p><p>Avatars are billed per minute of video. According to its <a href=\"https://www.synthesia.io/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">pricing page</a>, Synthesia's Starter plan adds up to 12 minutes of Studio video a month to the free allowance of 10 minutes. HeyGen also counts in credits, whose spend varies with the model and the duration. An SMB already on Google Workspace has one more trial door: Flow is included in Business editions with 50 credits a day, but it is an additional service with its own terms, whose interactions may be used to train models, according to <a href=\"https://knowledge.workspace.google.com/admin/generative-ai/workspace-with-gemini/access-google-labs-tools-in-google-workspace\" rel=\"noopener noreferrer\" target=\"_blank\">Google's admin help</a>: put no confidential data in it. Vids allows 200 seconds of AI clips and 10 generated presenters a month on Business Starter, 500 seconds and 25 presenters on Business Standard and Plus, according to the <a href=\"https://support.google.com/docs/answer/15609411\" rel=\"noopener noreferrer\" target=\"_blank\">Vids help</a>.</p><p>For a paid campaign, the subscription is only one line of the budget: review, editing and the on-screen label take time, and our <a href=\"/services/publicite-en-ligne\">online advertising</a> service counts them with the rest. To size these uses for your case, the <a href=\"/audit-ia-pme\">free AI audit</a> ranks your projects in 45 minutes.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "html_fr": "<h2>L'avatar d'un salarié ou du dirigeant : les accords à signer avant de filmer</h2><p>Un avatar reproduit un visage, et souvent une voix. Les deux appartiennent à la personne. Selon <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F32103\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public.fr</a>, utiliser l'image d'une personne reconnaissable, photo ou vidéo, exige son accord écrit. Cet accord doit être précis : quel support, quel objectif, quelle durée. Un nouvel usage appelle un nouvel accord. La CNIL applique la même logique à la photographie d'un salarié dans un annuaire : l'employeur doit avoir son autorisation, exprimée très clairement, et la <a href=\"https://www.cnil.fr/fr/cnil-direct/question/puis-je-refuser-que-ma-photographie-figure-dans-lannuaire-du-personnel\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL recommande l'écrit</a> pour garder une preuve et fixer l'étendue de l'accord.</p><p>La voix suit une logique voisine. Dans son article sur <a href=\"https://linc.cnil.fr/les-droits-de-la-voix-12-quelle-ecoute-pour-nos-systemes\" rel=\"noopener noreferrer\" target=\"_blank\">les droits de la voix</a>, la CNIL cite un jugement du tribunal de grande instance de Paris de 1982 : « la voix est un attribut de la personnalité, une sorte d'image sonore ». Elle la décrit comme une donnée personnelle « à géométrie variable », qui devient biométrique, donc sensible, quand le traitement sert à reconnaître un locuteur. Pour un clone qui lit un script, je traite la voix comme l'image : accord écrit d'abord, qualification tranchée avec votre juriste. Les éditeurs prennent les devants. Synthesia fait cocher un consentement biométrique avant de créer l'avatar, HeyGen demande d'obtenir tout consentement distinct requis pour le traitement de données personnelles ou biométriques.</p><p>Ce que les éditeurs exigent recoupe le droit. Synthesia demande une vidéo de consentement enregistrée en direct par la personne elle-même, et <a href=\"https://help.synthesia.io/en/articles/13846500-photo-avatars-content-moderation\" rel=\"noopener noreferrer\" target=\"_blank\">refuse qu'on crée un avatar photo pour autrui</a>, même avec sa permission. Son offre Enterprise ouvre des demandes d'avatar : on envoie à un dirigeant ou à un client un lien, valable sept jours, et c'est lui qui enregistre. HeyGen exige aussi une vidéo de consentement de la personne ; pour une voix, ses <a href=\"https://www.heygen.com/voice-terms\" rel=\"noopener noreferrer\" target=\"_blank\">conditions</a> demandent une permission écrite ou enregistrée, qui précise l'utilisateur, les finalités, les usages commerciaux, les langues et la durée, et précisent qu'employer la personne ou posséder l'enregistrement n'autorise pas à la cloner. Google ne propose pas l'avatar de soi-même (visage et voix) dans l'EEE, en Suisse ni au Royaume-Uni, que ce soit dans Flow, Gemini ou Vids ; ses présentateurs prédéfinis de Vids, eux, sont générés et ne représentent pas de personnes réelles. Flow refuse de modifier ou de générer ce que dit une personne dans une vidéo importée. Runway interdit d'utiliser l'image, la vidéo ou la voix d'une personne sans sa permission.</p><h3>Ce que je fais signer</h3><p>Un document par avatar, distinct du contrat de travail, qui nomme le support (vidéos de formation internes, site, publicité), la durée, les langues, les finalités et le droit de retrait. Dans une relation de subordination, un « oui » demandé par l'employeur se discute : je ne le lie à rien, ni prime ni évaluation, et je prévois par écrit ce que deviennent l'avatar et les vidéos au départ de la personne. <a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A15557\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public.fr</a> rapporte un arrêt de la Cour de cassation du 19 janvier 2022 : chacun peut s'opposer à la publication de son image, et le non-respect de ce droit donne lieu à des dommages et intérêts, sans que la victime ait à prouver un préjudice.</p><p>L'avatar ne doit rien dire que la personne n'ait relu. D'après la <a href=\"https://www.cnil.fr/fr/hypertrucage-deepfake\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, un montage réalisé avec l'image d'une personne sans son consentement peut être puni d'un an d'emprisonnement et de 15 000 € d'amende (article 226-8 du code pénal). Le risque d'une PME vient surtout d'un script retouché par un collègue et diffusé sans relecture. Le même raisonnement sur les salariés et leur voix vaut pour la transcription de réunions, traitée dans notre billet sur <a href=\"/blog/transcription-reunions-ia-salaries\">la transcription des réunions par l'IA</a>. Si c'est une voix qui doit répondre en direct plutôt que lire un script, c'est un autre chantier : l'<a href=\"/services/agent-vocal-ia\">agent vocal IA</a>.</p>",
+      "html_en": "<h2>An employee's or the boss's avatar: the agreements to sign before filming</h2><p>An avatar reproduces a face, and often a voice. Both belong to the person. According to <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F32103\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public.fr</a>, using the image of a recognisable person, photo or video, requires their written agreement. That agreement must be specific: which medium, which purpose, which duration. A new use calls for a new agreement. The CNIL applies the same logic to an employee's photograph in a directory: the employer must have their authorisation, expressed very clearly, and the <a href=\"https://www.cnil.fr/fr/cnil-direct/question/puis-je-refuser-que-ma-photographie-figure-dans-lannuaire-du-personnel\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL recommends putting it in writing</a> to keep proof and set the extent of the agreement.</p><p>The voice follows a similar logic. In its article on <a href=\"https://linc.cnil.fr/les-droits-de-la-voix-12-quelle-ecoute-pour-nos-systemes\" rel=\"noopener noreferrer\" target=\"_blank\">voice rights</a>, the CNIL quotes a 1982 ruling of the Paris tribunal de grande instance: \"the voice is an attribute of personality, a sort of sound image\". It describes it as personal data \"of variable geometry\", which becomes biometric, hence sensitive, when the processing is used to recognise a speaker. For a clone that reads a script, I treat the voice like the image: written agreement first, qualification settled with your lawyer. The vendors get ahead of it. Synthesia has you tick a biometric consent before creating the avatar, and HeyGen asks you to obtain any separate consent required for the processing of personal or biometric data.</p><p>What the vendors require overlaps with the law. Synthesia asks for a consent video recorded live by the person themselves, and <a href=\"https://help.synthesia.io/en/articles/13846500-photo-avatars-content-moderation\" rel=\"noopener noreferrer\" target=\"_blank\">refuses to create a photo avatar for someone else</a>, even with their permission. Its Enterprise plan opens avatar requests: you send an executive or a client a link, valid for seven days, and they record it themselves. HeyGen also requires a consent video from the person; for a voice, its <a href=\"https://www.heygen.com/voice-terms\" rel=\"noopener noreferrer\" target=\"_blank\">terms</a> ask for a written or recorded permission that specifies the user, the purposes, the commercial uses, the languages and the duration, and state that employing the person or owning the recording does not authorise cloning them. Google does not offer an avatar of yourself (face and voice) in the EEA, Switzerland or the UK, whether in Flow, Gemini or Vids; its preset Vids presenters, for their part, are generated and do not depict real people. Flow refuses to edit or generate what a person says in an uploaded video. Runway forbids using a person's image, video or voice without their permission.</p><h3>What I have signed</h3><p>One document per avatar, separate from the employment contract, naming the medium (internal training videos, website, advertising), the duration, the languages, the purposes and the right to withdraw. In a relationship of subordination, a \"yes\" requested by the employer is open to question: I tie it to nothing, no bonus and no appraisal, and I set out in writing what happens to the avatar and the videos when the person leaves. <a href=\"https://www.service-public.gouv.fr/particuliers/actualites/A15557\" rel=\"noopener noreferrer\" target=\"_blank\">Service-Public.fr</a> reports a Court of Cassation ruling of 19 January 2022: everyone may object to the publication of their image, and breaching that right gives rise to damages, without the victim having to prove harm.</p><p>The avatar must say nothing the person has not reviewed. According to the <a href=\"https://www.cnil.fr/fr/hypertrucage-deepfake\" rel=\"noopener noreferrer\" target=\"_blank\">CNIL</a>, an edit made with a person's image without their consent can be punished by one year in prison and a €15,000 fine (article 226-8 of the Criminal Code). The risk for an SMB mostly comes from a script reworded by a colleague and published without review. The same reasoning on employees and their voice applies to meeting transcription, covered in our post on <a href=\"/blog/transcription-reunions-ia-salaries\">meeting transcription with AI</a>. If a voice must answer live rather than read a script, that is another project: the <a href=\"/services/agent-vocal-ia\">AI voice agent</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "html_fr": "<h2>Article 50 de l'AI Act : ce que l'outil marque, ce que vous devez afficher</h2><p>L'article 50 s'applique depuis le 2 août 2026, selon la <a href=\"https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act\" rel=\"noopener noreferrer\" target=\"_blank\">FAQ de la Commission</a>. Le seul délai prévu, jusqu'au 2 décembre 2026, ne visait que le marquage technique par les fournisseurs de systèmes déjà sur le marché : il est échu. Le <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">texte</a> répartit deux devoirs.</p><ul><li>Le fournisseur de l'outil (paragraphe 2) marque les sorties audio, image, vidéo ou texte dans un format lisible par une machine, pour qu'elles soient détectables comme générées ou manipulées.</li><li>Le déployeur (paragraphe 4), c'est-à-dire vous quand vous publiez la vidéo, signale qu'un hypertrucage a été généré ou manipulé. La Commission définit l'hypertrucage comme un contenu qui ressemble à des personnes, objets, lieux, entités ou événements existants et qui paraîtrait à tort authentique ou véridique.</li></ul><p>Quand le contenu fait partie d'une œuvre manifestement artistique, créative, satirique ou fictive, l'obligation se limite à signaler l'existence du contenu généré d'une manière appropriée, qui ne gêne pas l'affichage ou la jouissance de l'œuvre. À mon avis, une vidéo de formation ou une publicité n'entre pas dans cette exception. Le cas des visuels publicitaires est détaillé dans notre billet sur <a href=\"/blog/ai-act-article-50-images-publicitaires\">l'article 50 et les images publicitaires</a>, et celui des agents conversationnels dans notre guide sur <a href=\"/ressources/guides/chatbot-transparence-article-50\">la transparence de l'article 50 pour un chatbot</a>.</p><p>Le filigrane de l'outil ne vous dispense de rien. La Commission écrit que le déployeur ne peut pas se reposer sur le marquage lisible par machine intégré par le fournisseur. La mention doit être claire et distincte au plus tard à la première exposition. La Commission propose des <a href=\"https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content\" rel=\"noopener noreferrer\" target=\"_blank\">icônes européennes</a> d'usage facultatif, qui n'établissent pas à elles seules la conformité. Le <a href=\"https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content\" rel=\"noopener noreferrer\" target=\"_blank\">code de bonnes pratiques</a> sur la transparence des contenus générés par IA, publié le 10 juin 2026, est volontaire. Les amendes peuvent atteindre 15 millions d'euros ou 3 % du chiffre d'affaires mondial, avec une proportionnalité possible pour les PME.</p><h3>Ce que marquent les outils du tableau</h3><p>Les éditeurs disent tous marquer leurs sorties, chacun à sa façon. Google intègre SynthID, un filigrane invisible, dans les vidéos de Flow et de Vids et dans celles de l'application Gemini, qui sait aussi vérifier un fichier importé. Synthesia ajoute des signaux C2PA aux vidéos et, pour celles téléchargées depuis le 1er décembre 2026, un filigrane invisible TrustMark ; elle précise que retoucher une vidéo ou la republier ailleurs peut effacer les métadonnées. Runway dit intégrer des <a href=\"https://runway.com/safety\" rel=\"noopener noreferrer\" target=\"_blank\">métadonnées C2PA</a>, et HeyGen annonce un filigrane invisible, des métadonnées de provenance et un outil de vérification. Aucun de ces signaux n'apparaît à l'écran.</p><p>Synthesia écrit qu'un présentateur réaliste peut relever des règles de mention même si personne n'existe derrière, et propose une étiquette « généré par IA » à ajouter dans l'éditeur. Je mets une mention à l'écran, en français, dès les premières secondes de toute vidéo où une personne ou une scène réalistes pourraient passer pour réelles (« Présentateur généré par IA »), je la reprends dans la description, et je garde la même formule dans tous les modèles de vidéo.</p>",
+      "html_en": "<h2>AI Act article 50: what the tool marks, what you must display</h2><p>Article 50 has applied since 2 August 2026, according to the <a href=\"https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act\" rel=\"noopener noreferrer\" target=\"_blank\">Commission's FAQ</a>. The only grace period, until 2 December 2026, covered only technical marking by providers of systems already on the market: it has expired. The <a href=\"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50\" rel=\"noopener noreferrer\" target=\"_blank\">text</a> splits two duties.</p><ul><li>The tool's provider (paragraph 2) marks audio, image, video or text outputs in a machine-readable format, so that they are detectable as generated or manipulated.</li><li>The deployer (paragraph 4), meaning you when you publish the video, discloses that a deepfake has been generated or manipulated. The Commission defines a deepfake as content that resembles existing persons, objects, places, entities or events and would falsely appear authentic or truthful.</li></ul><p>When the content forms part of an evidently artistic, creative, satirical or fictional work, the obligation is limited to disclosing the existence of the generated content in an appropriate manner that does not hamper the display or enjoyment of the work. In my view, a training video or an ad does not fall under that exception. The case of advertising visuals is detailed in our post on <a href=\"/blog/ai-act-article-50-images-publicitaires\">article 50 and advertising images</a>, and that of conversational agents in our guide on <a href=\"/ressources/guides/chatbot-transparence-article-50\">article 50 transparency for a chatbot</a>.</p><p>The tool's watermark releases you from nothing. The Commission writes that the deployer cannot simply rely on the machine-readable marking embedded by the provider. The label must be clear and distinguishable at the latest at first exposure. The Commission offers <a href=\"https://digital-strategy.ec.europa.eu/en/policies/eu-icons-labelling-ai-generated-content\" rel=\"noopener noreferrer\" target=\"_blank\">EU icons</a> for optional use, which do not by themselves establish compliance. The <a href=\"https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content\" rel=\"noopener noreferrer\" target=\"_blank\">code of practice</a> on the transparency of AI-generated content, published on 10 June 2026, is voluntary. Fines can reach 15 million euros or 3% of worldwide turnover, with proportionality possible for SMEs.</p><h3>What the tools in the table mark</h3><p>The vendors all say they mark their outputs, each in its own way. Google builds SynthID, an invisible watermark, into Flow and Vids videos and those of the Gemini app, which can also verify an uploaded file. Synthesia adds C2PA signals to videos and, for those downloaded since 1 December 2026, an invisible TrustMark watermark; it states that editing a video or reposting it elsewhere can strip the metadata. Runway says it embeds <a href=\"https://runway.com/safety\" rel=\"noopener noreferrer\" target=\"_blank\">C2PA metadata</a>, and HeyGen announces an invisible watermark, provenance metadata and a verification tool. None of these signals appears on screen.</p><p>Synthesia writes that a realistic presenter can fall under the labelling rules even if nobody exists behind it, and offers an \"AI generated\" label to add in the editor. I put a label on screen, in French, in the first seconds of any video where a realistic person or scene could pass for real (\"Presenter generated by AI\"), I repeat it in the description, and I keep the same wording in every video template.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-3",
+      "kicker_fr": "§ Mise en route",
+      "kicker_en": "§ Getting started",
+      "h2_fr": "Une première vidéo IA utile en quatre étapes",
+      "h2_en": "A first useful AI video in four steps",
+      "intro_fr": "Le même ordre vaut pour un avatar de formation et pour un plan publicitaire : le script avant l'outil, les accords avant l'enregistrement, la mention avant la diffusion.",
+      "intro_en": "The same order applies to a training avatar and to an advertising shot: script before tool, agreements before recording, label before publishing.",
+      "steps": [
+        {
+          "title_fr": "Écrire le script et fixer les plans",
+          "title_en": "Write the script and set the shots",
+          "body_fr": "Une idée par scène, un texte court. Listez les plans à générer avec leur durée, sans dépasser 10 secondes pour commencer. Un assistant comme ChatGPT ou Gemini aide à tailler le texte ; vous gardez la relecture des faits, des prix et des promesses. Nos guides <a href=\"/ressources/guides/chatgpt\">ChatGPT</a> et <a href=\"/ressources/guides/gemini\">Gemini</a> disent ce que chaque offre contient.",
+          "body_en": "One idea per scene, a short text. List the shots to generate with their duration, staying under 10 seconds to begin with. An assistant such as ChatGPT or Gemini helps trim the text; you keep the review of facts, prices and promises. Our <a href=\"/ressources/guides/chatgpt\">ChatGPT</a> and <a href=\"/ressources/guides/gemini\">Gemini</a> guides say what each plan contains."
+        },
+        {
+          "title_fr": "Choisir la famille d'outil",
+          "title_en": "Choose the tool family",
+          "body_fr": "Un présentateur qui dit un texte : un avatar (Synthesia, HeyGen). Une ambiance ou un produit en mouvement : la génération de plans (Google, Runway). Une vidéo qui existe et doit parler une autre langue : le doublage ou la traduction. Testez avec les offres gratuites avant de payer : 50 crédits par jour dans Flow, 125 crédits une fois chez Runway, 10 minutes de vidéo Studio chez Synthesia, 3 vidéos par mois chez HeyGen.",
+          "body_en": "A presenter saying a text: an avatar (Synthesia, HeyGen). A mood or a product in motion: shot generation (Google, Runway). A video that exists and must speak another language: dubbing or translation. Test with the free plans before paying: 50 credits a day in Flow, 125 credits once at Runway, 10 minutes of Studio video at Synthesia, 3 videos a month at HeyGen."
+        },
+        {
+          "title_fr": "Relire et recueillir les consentements",
+          "title_en": "Review and collect consents",
+          "body_fr": "Un visage ou une voix réels : l'accord écrit est signé avant tout enregistrement (support, finalités, durée, retrait). Personne ne retouche le script sans que la personne l'ait relu. Musique, logos et images fournis : vérifiez que vous en avez les droits, les éditeurs vous en rendent responsable.",
+          "body_en": "A real face or voice: the written agreement is signed before any recording (medium, purposes, duration, withdrawal). Nobody edits the script without the person reviewing it. Music, logos and supplied images: check you hold the rights, the vendors hold you responsible."
+        },
+        {
+          "title_fr": "Marquer et diffuser",
+          "title_en": "Label and publish",
+          "body_fr": "Ajoutez la mention à l'écran dès les premières secondes, gardez le fichier d'origine avec ses métadonnées, et conservez un dossier par vidéo : script, outil et offre, date, consentements. Avant une publicité payante, relisez les règles de la plateforme ; un avatar du catalogue Synthesia y demande l'accord écrit de l'éditeur.",
+          "body_en": "Add the on-screen label from the first seconds, keep the original file with its metadata, and keep one file per video: script, tool and plan, date, consents. Before a paid ad, reread the platform's rules; a Synthesia catalogue avatar needs the vendor's written consent there."
+        }
+      ]
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper",
+      "kicker_fr": "§ Pour une entreprise",
+      "kicker_en": "§ For a company",
+      "title_fr": "La vidéo IA pour votre entreprise : le bon choix, ou pas",
+      "title_en": "AI video for your company: the right choice, or not",
+      "aside_fr": "Mon avis, pas celui des éditeurs. Il vaut pour une PME de 10 à 250 personnes.",
+      "aside_en": "My view, not the vendors'. It applies to an SMB of 10 to 250 people.",
+      "use_title_fr": "À choisir si",
+      "use_title_en": "Choose it if",
+      "use_items_fr": [
+        "Vous avez des vidéos de formation, d'accueil ou de démonstration à produire en plusieurs langues ou à mettre à jour souvent",
+        "Vous cherchez des plans courts d'ambiance pour un réseau social ou une publicité, et vous savez les décrire",
+        "Vous avez un script validé, quelqu'un qui relit, et un dossier de consentements",
+        "Vous publiez surtout en interne ou sur vos propres canaux, où la mention à l'écran se règle une fois pour toutes"
+      ],
+      "use_items_en": [
+        "You have training, onboarding or demo videos to produce in several languages or to update often",
+        "You want short mood shots for social media or an ad, and you know how to describe them",
+        "You have a validated script, someone who reviews, and a file of consents",
+        "You publish mostly internally or on your own channels, where the on-screen label is settled once and for all"
+      ],
+      "avoid_title_fr": "À éviter si",
+      "avoid_title_en": "Avoid it if",
+      "avoid_items_fr": [
+        "Le dirigeant ou un salarié n'a pas signé d'accord écrit pour son visage et sa voix",
+        "Vous comptez sur le filigrane de l'outil pour tenir lieu de mention à l'écran",
+        "Vous voulez remplacer le témoignage d'un client réel par une personne générée",
+        "Vous attendez un spot de 30 secondes en une seule génération : les plans durent 10 à 15 secondes et se paient à chaque essai",
+        "Vous utilisez l'offre gratuite d'un outil d'avatar pour un contenu commercial : HeyGen la limite à un usage personnel, Synthesia y appose son filigrane"
+      ],
+      "avoid_items_en": [
+        "The boss or an employee has not signed a written agreement for their face and voice",
+        "You count on the tool's watermark to stand in for an on-screen label",
+        "You want to replace a real customer's testimonial with a generated person",
+        "You expect a 30-second spot in a single generation: shots last 10 to 15 seconds and are paid for at every attempt",
+        "You use an avatar tool's free plan for commercial content: HeyGen limits it to personal use, Synthesia puts its watermark on it"
+      ]
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "charte-ia-entreprise",
+      "background": "ink",
+      "anchor_id": "charte-ia-video",
+      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
+      "kicker_en": "§ AI policy · free PDF template",
+      "h2_fr": "Visages, voix, mentions : écrivez la règle avant la première vidéo, recevez le modèle en PDF",
+      "h2_en": "Faces, voices, labels: write the rule before the first video, get the template as a PDF",
+      "body_fr": "Un modèle de charte en neuf articles : outils autorisés, données interdites, relecture humaine. Vous le recevez par e-mail, à compléter avec vos règles de consentement et de mention.",
+      "body_en": "A nine-article policy template: approved tools, banned data, human review. You get it by email, ready to complete with your consent and labelling rules."
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Les services",
+      "kicker_en": "§ Services",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "IA marketing pour PME",
+          "title_en": "AI marketing for SMBs",
+          "lead_fr": "Contenus, visuels et vidéos produits avec l'IA, relus avant publication.",
+          "lead_en": "Content, visuals and videos produced with AI, reviewed before publication.",
+          "href": "/services/ia-marketing"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Publicité Google Ads et Meta Ads",
+          "title_en": "Google Ads and Meta Ads advertising",
+          "lead_fr": "Des campagnes payantes avec des visuels testés, des mentions en règle et un suivi au ROI.",
+          "lead_en": "Paid campaigns with tested visuals, labels in order and ROI tracking.",
+          "href": "/services/publicite-en-ligne"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Agent vocal IA",
+          "title_en": "AI voice agent",
+          "lead_fr": "Une voix qui décroche et répond depuis vos sources, avec passage à une personne.",
+          "lead_en": "A voice that picks up and answers from your sources, handing over to a person.",
+          "href": "/services/agent-vocal-ia"
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Further reading",
+      "cards": [
+        {
+          "kicker_fr": "Billet",
+          "kicker_en": "Post",
+          "title_fr": "Signaler une image publicitaire générée par IA",
+          "title_en": "Labelling an AI-generated advertising image",
+          "lead_fr": "Quels visuels signaler selon l'article 50, cas de PME à l'appui.",
+          "lead_en": "Which visuals to label under article 50, with SMB cases.",
+          "href": "/blog/ai-act-article-50-images-publicitaires"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Transparence de l'article 50 pour un agent conversationnel",
+          "title_en": "Article 50 transparency for a conversational agent",
+          "lead_fr": "Qui doit dire qu'un chatbot est une IA, et comment le faire.",
+          "lead_en": "Who must say a chatbot is an AI, and how to do it.",
+          "href": "/ressources/guides/chatbot-transparence-article-50"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "IA image en entreprise",
+          "title_en": "AI images for business",
+          "lead_fr": "Le même travail pour les images : outils, droits, mentions.",
+          "lead_en": "The image counterpart: tools, rights, labels.",
+          "href": "/ressources/guides/ia-image-entreprise"
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Questions fréquentes sur la vidéo IA en entreprise",
+      "h2_en": "AI video for business FAQ",
+      "items": [
+        {
+          "q_fr": "Peut-on utiliser une vidéo IA dans une publicité ?",
+          "a_fr": "Oui avec la plupart des offres payantes : Runway écrit qu'il ne restreint pas l'usage commercial des sorties, Google qu'il ne revendique pas la propriété du contenu généré, HeyGen autorise l'usage commercial sur ses offres payantes. Trois réserves. L'offre gratuite de HeyGen exclut l'usage commercial. Un avatar du catalogue Synthesia dans une publicité payante sur les réseaux demande l'accord écrit de Synthesia. Et une personne réaliste générée doit porter une mention à l'écran au titre de l'article 50 de l'AI Act. Les règles de la plateforme où vous payez la diffusion s'ajoutent.",
+          "q_en": "Can you use an AI video in an ad?",
+          "a_en": "Yes, with most paid plans: Runway writes that it does not restrict commercial use of outputs, Google that it does not claim ownership of generated content, and HeyGen allows commercial use on its paid plans. Three caveats. HeyGen's free plan excludes commercial use. A Synthesia catalogue avatar in paid social advertising needs Synthesia's written consent. And a realistic generated person must carry an on-screen label under article 50 of the AI Act. The rules of the platform where you pay for distribution come on top."
+        },
+        {
+          "q_fr": "Faut-il signaler qu'une vidéo est générée par IA ?",
+          "a_fr": "Oui quand elle contient un hypertrucage : un contenu qui ressemble à des personnes, des lieux ou des événements existants et qui paraîtrait à tort authentique. Depuis le 2 août 2026, l'article 50 de l'AI Act demande à celui qui publie de le signaler, et le filigrane de l'outil ne le dispense pas, selon la Commission. Une animation stylisée que personne ne prendra pour une prise de vue réelle n'entre pas dans cette définition. Devant un visuel réaliste qui laisse hésiter, je mets la mention.",
+          "q_en": "Do you have to say a video is AI-generated?",
+          "a_en": "Yes when it contains a deepfake: content that resembles existing people, places or events and would falsely appear authentic. Since 2 August 2026, article 50 of the AI Act requires whoever publishes it to disclose it, and the tool's watermark does not release you, according to the Commission. A stylised animation nobody would take for real footage falls outside that definition. Faced with a realistic visual that leaves room for doubt, I add the label."
+        },
+        {
+          "q_fr": "Peut-on créer l'avatar d'un salarié ou du dirigeant ?",
+          "a_fr": "Oui, avec son accord écrit et précis (support, finalités, durée), recueilli avant l'enregistrement. Les éditeurs le vérifient : Synthesia et HeyGen exigent une vidéo de consentement enregistrée par la personne elle-même, et Synthesia refuse qu'un avatar photo soit créé pour autrui, même avec sa permission. Prévoyez le droit de retrait et ce que devient l'avatar si la personne quitte l'entreprise.",
+          "q_en": "Can you create an avatar of an employee or the boss?",
+          "a_en": "Yes, with their written and specific agreement (medium, purposes, duration), obtained before recording. The vendors check it: Synthesia and HeyGen require a consent video recorded by the person themselves, and Synthesia refuses to create a photo avatar for someone else, even with their permission. Plan for the right to withdraw and for what happens to the avatar if the person leaves the company."
+        },
+        {
+          "q_fr": "La voix clonée d'un salarié est-elle une donnée biométrique ?",
+          "a_fr": "La CNIL décrit la voix comme une donnée personnelle à géométrie variable, qui devient biométrique quand le traitement sert à reconnaître un locuteur. Pour un clone qui lit un script, je traite la voix comme l'image : accord écrit, finalités, retrait, et un juriste pour la qualification. Les éditeurs demandent de toute façon un consentement distinct, que Synthesia nomme biométrique.",
+          "q_en": "Is an employee's cloned voice biometric data?",
+          "a_en": "The CNIL describes the voice as personal data of variable geometry, which becomes biometric when the processing is used to recognise a speaker. For a clone that reads a script, I treat the voice like the image: written agreement, purposes, withdrawal, and a lawyer for the qualification. The vendors ask for a separate consent anyway, which Synthesia calls biometric."
+        },
+        {
+          "q_fr": "Peut-on encore utiliser Sora ?",
+          "a_fr": "Non. OpenAI a arrêté l'application et le site de Sora le 26 avril 2026 et l'API le 24 septembre 2026, d'après son centre d'aide. Un devis ou un tutoriel qui s'appuie encore sur Sora est à refaire avec l'un des outils du tableau.",
+          "q_en": "Can you still use Sora?",
+          "a_en": "No. OpenAI discontinued the Sora app and website on 26 April 2026 and the API on 24 September 2026, according to its help center. A quote or tutorial that still relies on Sora should be redone with one of the tools in the table."
+        },
+        {
+          "q_fr": "Combien coûte une vidéo IA de 30 secondes ?",
+          "a_fr": "Cela dépend des essais plus que du tarif affiché. Avec Runway, 30 secondes de Gen-4.5 coûtent 360 crédits sans un seul raté, soit plus de la moitié des 625 crédits mensuels de l'offre Standard. Avec Google, 30 secondes en 720p, en clips de 10 secondes, coûtent 90 crédits sur les 1 000 mensuels de Google AI Pro. Un avatar se compte en minutes de vidéo : l'offre Starter de Synthesia annonce jusqu'à 12 minutes de vidéo Studio par mois, en plus de la franchise gratuite de 10 minutes.",
+          "q_en": "How much does a 30-second AI video cost?",
+          "a_en": "It depends on retakes more than on the listed price. With Runway, 30 seconds of Gen-4.5 cost 360 credits with no failed attempt, more than half of the 625 monthly credits of the Standard plan. With Google, 30 seconds at 720p, in 10-second clips, cost 90 credits out of the 1,000 monthly credits of Google AI Pro. An avatar is counted in minutes of video: Synthesia's Starter plan lists up to 12 minutes of Studio video a month, on top of the free allowance of 10 minutes."
+        },
+        {
+          "q_fr": "Le filigrane de l'outil me dispense-t-il de la mention à l'écran ?",
+          "a_fr": "Non. La Commission écrit que le déployeur ne peut pas se reposer sur le marquage lisible par machine intégré par le fournisseur. SynthID, C2PA et les filigranes invisibles servent à détecter une vidéo. La mention claire, visible au plus tard à la première exposition, reste à votre charge.",
+          "q_en": "Does the tool's watermark release me from the on-screen label?",
+          "a_en": "No. The Commission writes that the deployer cannot simply rely on the machine-readable marking embedded by the provider. SynthID, C2PA and invisible watermarks serve to detect a video. The clear label, visible at the latest at first exposure, remains your responsibility."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "§ IA en PME",
+      "kicker_en": "§ AI for SMBs",
+      "h2_fr": "Une première vidéo IA utile, consentements en règle : faisons le point en 45 minutes.",
+      "h2_en": "A first useful AI video, consents in order: take stock in 45 minutes.",
+      "subtitle_fr": "Audit gratuit en visio, sans engagement : une cartographie écrite de vos usages de l'IA et un ou deux chantiers classés.",
+      "subtitle_en": "Free video audit, no commitment: a written map of your AI uses and one or two ranked projects.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Book the free audit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir le service IA marketing",
+          "label_en": "See the AI marketing service",
+          "href": "/services/ia-marketing",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

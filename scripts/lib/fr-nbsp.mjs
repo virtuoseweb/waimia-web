@@ -253,7 +253,7 @@ function scanSources(src, sources) {
 
 // ---------------------------------------------------------------- Parcours
 
-// Fichiers générés (corriger leur source, puis régénérer : gen:section-manifest, gen:section-quickref).
+// Fichiers générés (corriger leur source, puis régénérer).
 const SKIP_FILE = /\.generated\.|\.(test|spec)\.|\.d\.ts$|^(section-quickref|ds-section-manifest)\.json$/;
 
 function walk(dir, exts, files = []) {

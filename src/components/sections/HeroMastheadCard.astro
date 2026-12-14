@@ -12,6 +12,7 @@
 import type { SectionByType } from '@waimia/ds-kernel';
 import Kicker from '../ui/atoms/Kicker.astro';
 import Button from '../ui/atoms/Button.astro';
+import DirectCallNote from '../ui/molecules/DirectCallNote.astro';
 
 // Line-art DS inliné au build via ?raw : le SVG vit dans le DOM →
 // `stroke="currentColor"` suit le `color` du conteneur (clair sur la carte ink).
@@ -46,6 +47,8 @@ const mediaAlt = isFr ? data.media_alt_fr : (data.media_alt_en ?? data.media_alt
 const ctaSub = data.cta_sub_fr ? (isFr ? data.cta_sub_fr : (data.cta_sub_en ?? data.cta_sub_fr)) : undefined;
 const ctaPrimary = data.cta_primary;
 const ctaSecondary = data.cta_secondary;
+// Fondateur (gabarit G1) : photo ronde + nom + phrase sous les CTA. Absent → rien de rendu.
+const founder = data.founder;
 
 // Média SVG inliné au build pour que `currentColor` des traits hérite du `color`
 // du conteneur (clair sur la carte ink). Un SVG en <img> est isolé : son
@@ -75,6 +78,18 @@ const svgInline = isSvgMedia ? inlineLineArt(data.media_src) : undefined;
           )}
         </div>
         {ctaSub && <p class="hmc__cta-sub" set:html={ctaSub} />}
+        {founder && (
+          <div class="hmc__founder">
+            <DirectCallNote
+              photo={founder.photo}
+              alt={isFr ? founder.alt_fr : founder.alt_en}
+              name={founder.name}
+              line={isFr ? founder.line_fr : founder.line_en}
+              size="lg"
+              loading="eager"
+            />
+          </div>
+        )}
 
         {/* Badges APRÈS l'action : le CTA reste dans le premier écran mobile. */}
         {badges.length > 0 && (
@@ -191,6 +206,8 @@ const svgInline = isSvgMedia ? inlineLineArt(data.media_src) : undefined;
       color: var(--ink-2);
     }
     .hmc[data-bg='ink'] .hmc__cta-sub { color: var(--paper-2); }
+    /* Fondateur : après l'action (CTA puis cta-sub), avant les badges. */
+    .hmc__founder { margin: var(--space-5) 0 0; }
     .hmc__cta-sub :global(i) { font-style: italic; color: var(--accent-text); }
 
     /* Rail droit léger : carte média ink réduite (aspect 4/5) + 2 micro-KPI */
@@ -277,6 +294,7 @@ const svgInline = isSvgMedia ? inlineLineArt(data.media_src) : undefined;
       .hmc__title { margin-bottom: var(--space-4); }
       .hmc__lede { font-size: var(--text-body); margin-bottom: var(--space-5); }
       .hmc__badges { margin-top: var(--space-5); }
+      .hmc__founder { margin-top: var(--space-4); }
       .hmc__ctas { gap: var(--space-2); }
       .hmc__ctas :global(.btn) { flex: 1 1 auto; justify-content: center; }
     }

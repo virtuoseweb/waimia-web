@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « devant un immense guichet bleu fermé par une grille, une petite
+       silhouette trie des fiches sur une table posée à l'écart, avant d'aller les glisser par la
+       fente ». Le questionnaire de sécurité préparé hors du portail, puis soumis d'un seul geste.
+       Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man"><circle cx="1" cy="-90" r="7.5"/><path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z"/><rect x="-11.5" y="-44" width="9.5" height="42"/><rect x="2" y="-44" width="9.5" height="42"/><rect x="-12" y="-3" width="11" height="3" rx="1.5"/><rect x="2" y="-3" width="13" height="3" rx="1.5"/></g>
+  </defs>
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <ellipse cx="1180" cy="110" rx="120" ry="14" fill="{{light}}"/>
+  <ellipse cx="1230" cy="95" rx="55" ry="11" fill="{{light}}"/>
+
+  <!-- Sol -->
+  <rect y="500" width="1456" height="124" fill="{{ground}}"/>
+  <rect y="500" width="1456" height="4" fill="{{deep}}"/>
+
+  <!-- Le guichet : la grande forme -->
+  <rect x="300" y="90" width="460" height="410" fill="{{shape}}"/>
+  <rect x="300" y="90" width="460" height="26" fill="{{shadow}}" opacity="0.35"/>
+  <rect x="270" y="70" width="520" height="30" fill="{{deep}}"/>
+  <!-- Guichet vitré fermé par une grille -->
+  <rect x="380" y="170" width="300" height="190" fill="{{deep}}"/>
+  <g fill="{{shape}}">
+    <rect x="404" y="170" width="10" height="190"/><rect x="444" y="170" width="10" height="190"/>
+    <rect x="484" y="170" width="10" height="190"/><rect x="524" y="170" width="10" height="190"/>
+    <rect x="564" y="170" width="10" height="190"/><rect x="604" y="170" width="10" height="190"/>
+    <rect x="644" y="170" width="10" height="190"/>
+  </g>
+  <!-- Tablette et fente -->
+  <rect x="360" y="360" width="340" height="22" fill="{{deep}}"/>
+  <rect x="470" y="392" width="120" height="10" fill="{{shadow}}"/>
+
+  <!-- La table de travail, à l'écart -->
+  <rect x="930" y="420" width="300" height="12" fill="{{deep}}"/>
+  <rect x="950" y="432" width="10" height="68" fill="{{deep}}"/>
+  <rect x="1200" y="432" width="10" height="68" fill="{{deep}}"/>
+  <!-- Fiches en piles -->
+  <rect x="960" y="404" width="56" height="16" fill="{{light}}"/>
+  <rect x="964" y="398" width="56" height="6" fill="{{pale}}"/>
+  <rect x="1040" y="408" width="56" height="12" fill="{{light}}"/>
+  <rect x="1120" y="400" width="56" height="20" fill="{{light}}"/>
+  <rect x="1124" y="392" width="56" height="8" fill="{{pale}}"/>
+  <path d="M970 410 L1006 410 M1050 414 L1086 414 M1130 408 L1166 408" stroke="{{deep}}" stroke-width="2"/>
+
+  <!-- La silhouette qui trie, une fiche à la main -->
+  <use href="#man" transform="translate(1100 500) scale(1.25)" fill="{{subject}}"/>
+  <path d="M1088 410 L1070 392" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+  <rect x="1050" y="374" width="30" height="20" fill="{{detail}}" transform="rotate(-12 1065 384)"/>
+
+  <!-- Une seconde silhouette, plus loin, attend au guichet -->
+  <use href="#man" transform="translate(530 500) scale(0.9)" fill="{{subject}}"/>
+
+  <!-- Chemin de fiches entre la table et le guichet -->
+  <rect x="760" y="486" width="18" height="6" fill="{{light}}"/>
+  <rect x="820" y="490" width="18" height="6" fill="{{light}}"/>
+  <rect x="880" y="486" width="18" height="6" fill="{{light}}"/>
+</svg>

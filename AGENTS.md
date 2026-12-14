@@ -20,8 +20,8 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 - Tokens DS figés, catalogue actif : valeurs/calculs/transparences sur les variables
   existantes permis. Nouveau type ou variante : tâche dédiée, DS Studio, propagation
   au catalogue ; aucun changement de page/template live hors tâche dédiée.
-- Source catalogue : `src/sections/<type>/` (`schema.ts`, `demo.ts`, `meta.ts`,
-  `Component.astro`, `index.ts`). Régénérer via `gen:section-aggregate` (REPLACE),
+- Source d'une section : `src/sections/<type>/` (`Component.astro`, `index.ts`), schéma dans
+  `packages/ds-kernel/src/sections/<type>/schema.ts`. Régénérer via `gen:section-aggregate` (REPLACE),
   vérifier `check:section-modules`. Ne pas éditer les agrégats/god-files générés ni
   prendre les composants legacy pour la source. Détail : `docs/audits/02-section-colocation-38.md`.
 - Apparence : éditer le composant source (section, organism, header/footer), jamais
@@ -99,7 +99,7 @@ Preuve visuelle
 - `.reveal` : scroller et attendre la fin de l'animation avant de mesurer .
 - Balayage GF-1 : en plus des pages touchées, un passage débordement horizontal sur tout le build aux deux tailles ; le guide OPCO débordait de 872 px en production, hors de tout périmètre de vague.
 - Servir le build, jamais le dev : `node scripts/serve-dist.mjs --root dist/client` ; e2e contre ce build.
-- Bug visible seulement en prod : lire la donnée servie (HTML, env, `iframe.src` après hydratation) avant de toucher le code, puis reproduire avec les mêmes variables. `curl` sur waimia.com reçoit la page « Vercel Security Checkpoint » (200, sans H1) : un `grep -c` à 0 n'y prouve rien ; lire la prod dans Chrome (`fetch` avec `cache: 'no-store'`).
+- Bug visible seulement en prod : lire la donnée servie (HTML, env, `iframe.src` après hydratation) avant de toucher le code, puis reproduire avec les mêmes variables. Exemple du 11/12/2026 : seul le build Vercel (`VERCEL=1`) glissait Umami dans le `<noscript>`, que ClientRouter activait ensuite à la navigation. `curl` sur waimia.com reçoit la page « Vercel Security Checkpoint » (200, sans H1) : un `grep -c` à 0 n'y prouve rien ; lire la prod dans Chrome (`fetch` avec `cache: 'no-store'`).
 
 SEO et redirections
 

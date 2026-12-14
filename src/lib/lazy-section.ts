@@ -12,7 +12,7 @@
 // Le commentaire `astro-head-inject` en PREMIÈRE ligne est requis : il marque ce module et
 // ses importeurs (SectionsRenderer, layouts, pages) « in-tree », pour que leurs sections
 // soient instanciées avant le rendu du <head>. API interne d'Astro (6.4) : à revérifier
-// lors d'une montée de version (preuve : `_astro/section-registry.*.css` absent du build
+// lors d'une montée de version (preuve : aucune feuille commune aux sections dans `_astro/`
 // et styles de section présents dans le <head> des pages).
 import {
   createComponent,

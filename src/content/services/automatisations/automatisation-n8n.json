@@ -7,7 +7,7 @@
   "description_en": "n8n agency for SMBs: scoping sprint €{{prix.sprint.en}} excl. VAT with a tested workflow, production from €{{prix.pilote.en}} excl. VAT. Lead times and example flows.",
   "slug": "automatisation-n8n",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-10T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "automatisation-n8n",
@@ -32,6 +32,11 @@
       "name": "Make, page tarifs, lue le 4 octobre 2026",
       "url": "https://www.make.com/en/pricing",
       "type": "enterprise"
+    },
+    {
+      "name": "Insee, Insee Première n° 2120, Les TIC dans les entreprises en 2025 (21 juillet 2026), lu le 2 novembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9025878",
+      "type": "state"
     }
   ],
   "faq_fr": [
@@ -40,74 +45,58 @@
       "a": "Deux postes. L'outil : la version auto-hébergée est disponible sur GitHub, et les offres hébergées par n8n démarrent à 20 € par mois en facturation annuelle (selon la page tarifs de n8n). La prestation Waimia : {{prix.sprint}} € HT pour un sprint de cadrage de 10 heures avec un premier workflow testé, mise en production dès {{prix.pilote}} € HT avec le pilote, puis {{prix.horaire}} € HT de l'heure."
     },
     {
+      "q": "Combien de temps pour mettre en place un workflow n8n ?",
+      "a": "Un premier workflow testé demande les 10 heures du sprint de cadrage, réparties sur 2 à 6 semaines selon vos accès. La mise en production relève du pilote. L'auto-hébergement ajoute quelques jours, et le reste dépend de vos accès et de la disponibilité de la personne qui connaît le process."
+    },
+    {
       "q": "n8n vs Make : lequel choisir ?",
       "a": "n8n quand la logique se ramifie, que les volumes montent ou que les données doivent rester sur votre serveur. Make quand il s'agit de relier quelques applications SaaS avec un éditeur visuel et sans hébergement à gérer. Make facture en crédits, n8n en exécutions de workflow (selon les pages tarifs des deux éditeurs)."
     },
     {
-      "q": "n8n est-il conforme au RGPD ?",
-      "a": "n8n est un outil : la conformité dépend de l'usage. Auto-hébergé, les données restent sur votre infrastructure. Hébergé par n8n, elles sont stockées dans l'Union européenne, à Francfort (selon la page tarifs de n8n). Restent à documenter les données envoyées à une étape IA et les accès au journal."
+      "q": "n8n est-il conforme au RGPD, et peut-on l'héberger chez soi ?",
+      "a": "n8n est un outil : la conformité dépend de l'usage. Auto-hébergé, les données restent sur votre infrastructure : nous installons n8n sur un serveur à votre nom, avec nom de domaine, certificat, sauvegardes et procédure de mise à jour. Hébergé par n8n, elles sont stockées à Francfort, dans l'Union européenne (selon la page tarifs de n8n). Restent à documenter les données envoyées à une étape IA et les accès au journal."
     },
     {
-      "q": "Peut-on héberger n8n sur son propre serveur ?",
-      "a": "Oui. Nous installons n8n sur un serveur à votre nom, avec nom de domaine, certificat, sauvegardes et procédure de mise à jour. Il faut ensuite quelqu'un pour appliquer ces mises à jour : votre équipe, ou Waimia en régie."
-    },
-    {
-      "q": "Avez-vous un exemple de workflow n8n pour une PME ?",
-      "a": "Oui : les factures fournisseurs reçues par email, lues par une étape IA, classées et pré-saisies pour validation par la comptable. Autres workflows fréquents : création de devis depuis un formulaire, synchronisation CRM et facturation, relances automatiques, rapport hebdomadaire."
-    },
-    {
-      "q": "Formez-vous nos équipes à n8n ?",
-      "a": "Oui. Chaque mission inclut la prise en main par un référent. Pour former une équipe entière à n8n, les formations sont dispensées via Akigora, organisme certifié Qualiopi, avec une prise en charge possible selon votre situation."
+      "q": "Qui corrige un workflow n8n en cas de panne ?",
+      "a": "Votre référent une fois la passation faite, ou Waimia en intervention. Le journal d'exécutions et les alertes livrés avec le pilote signalent la panne. La correction se facture {{prix.horaire}} € HT de l'heure avec le suivi à {{prix.maintenance.p1}} € HT par mois, ou se prend sur les heures incluses dans les paliers supérieurs de la maintenance (détail sur la page tarifs)."
     },
     {
       "q": "Agence n8n, expert n8n ou freelance n8n : que choisir ?",
       "a": "Un freelance n8n prend souvent un chantier précis et le livre seul. Une agence n8n ajoute le cadrage, l'installation, la supervision et la formation d'un référent. Waimia est un studio dirigé par un ingénieur : celui qui cadre votre automatisation n8n est aussi celui qui la construit et qui l'explique à votre équipe. Vous avez un seul interlocuteur, avec les accès et la documentation à vous dès le départ."
     },
     {
-      "q": "Combien de temps pour mettre en place un workflow n8n ?",
-      "a": "Un premier workflow testé demande les 10 heures du sprint de cadrage, réparties sur 2 à 6 semaines selon vos accès. La mise en production relève du pilote. L'auto-hébergement ajoute quelques jours, et le reste dépend de vos accès et de la disponibilité de la personne qui connaît le process."
-    },
-    {
-      "q": "Qui corrige un workflow n8n en cas de panne ?",
-      "a": "Votre référent une fois la passation faite, ou Waimia en intervention. Le journal d'exécutions et les alertes livrés avec le pilote signalent la panne. La correction se facture {{prix.horaire}} € HT de l'heure avec le suivi à {{prix.maintenance.p1}} € HT par mois, ou se prend sur les heures incluses dans les paliers supérieurs de la maintenance (détail sur la page tarifs)."
+      "q": "Formez-vous nos équipes à n8n ?",
+      "a": "Oui. Chaque mission inclut la prise en main par un référent. Pour former une équipe entière à n8n, les formations sont dispensées via Akigora, organisme certifié Qualiopi, avec une prise en charge possible selon votre situation."
     }
   ],
   "faq_en": [
     {
       "q": "How much does n8n cost for an SMB?",
-      "a": "Two items. The tool: the self-hosted version is available on GitHub, and plans hosted by n8n start at €20 per month billed annually (n8n pricing page, checked on 4 October 2026). The Waimia engagement: €{{prix.sprint.en}} excl. VAT for a 10-hour scoping sprint with a first tested workflow, production from €{{prix.pilote.en}} excl. VAT with the pilot, then €{{prix.horaire}} per hour excl. VAT."
-    },
-    {
-      "q": "n8n vs Make: which one to choose?",
-      "a": "n8n when the logic branches out, volumes grow or data must stay on your server. Make when you need to connect a few SaaS apps with a visual editor and no hosting to manage. Make bills in credits, n8n in workflow executions (both vendors' pricing pages, checked on 4 October 2026)."
-    },
-    {
-      "q": "Is n8n GDPR compliant?",
-      "a": "n8n is a tool: compliance depends on use. Self-hosted, the data stays on your infrastructure. Hosted by n8n, it is stored in the EU, in Frankfurt (n8n pricing page, checked on 4 October 2026). What remains to document: data sent to an AI step and access to the log."
-    },
-    {
-      "q": "Can a company host n8n on its own server?",
-      "a": "Yes. We install n8n on a server in your name, with domain name, certificate, backups and an update procedure. Someone then has to apply those updates: your team, or Waimia on a time-and-materials basis."
-    },
-    {
-      "q": "Do you have an example of an n8n workflow for an SMB?",
-      "a": "Yes: supplier invoices received by email, read by an AI step, filed and pre-entered for approval by the accountant. Other common workflows: quote creation from a form, CRM and invoicing sync, automatic follow-ups, weekly report."
-    },
-    {
-      "q": "Do you train our teams on n8n?",
-      "a": "Yes. Every engagement includes a handover to an owner. To train a whole team on n8n, training is delivered via Akigora, a Qualiopi-certified body; funding may be available depending on your situation."
-    },
-    {
-      "q": "n8n agency, n8n expert or n8n freelancer: which one?",
-      "a": "A freelancer often takes one defined job and delivers it alone. An n8n agency adds scoping, hosting, supervision and the training of an owner. Waimia is a studio run by an engineer: the person who scopes your n8n automation also builds it and explains it to your team. You have one contact, with access and documentation yours from day one."
+      "a": "Two items. The tool: the self-hosted version is available on GitHub, and plans hosted by n8n start at €20 per month billed annually (according to n8n's pricing page). The Waimia engagement: €{{prix.sprint.en}} excl. VAT for a 10-hour scoping sprint with a first tested workflow, production from €{{prix.pilote.en}} excl. VAT with the pilot, then €{{prix.horaire}} per hour excl. VAT."
     },
     {
       "q": "How long does it take to set up an n8n workflow?",
-      "a": "A first prototyped and tested n8n workflow takes the 10 hours of the scoping sprint, at €{{prix.sprint.en}} excl. VAT, spread over 2 to 6 weeks depending on your access. Production is the pilot, from €{{prix.pilote.en}} excl. VAT. Self-hosting adds a few days, and the rest depends on your access and on the availability of the person who knows the process."
+      "a": "A first tested workflow takes the 10 hours of the scoping sprint, spread over 2 to 6 weeks depending on your access. Production is the pilot. Self-hosting adds a few days, and the rest depends on your access and on the availability of the person who knows the process."
+    },
+    {
+      "q": "n8n vs Make: which one to choose?",
+      "a": "n8n when the logic branches out, volumes grow or data must stay on your server. Make when you need to connect a few SaaS apps with a visual editor and no hosting to manage. Make bills in credits, n8n in workflow executions (according to both vendors' pricing pages)."
+    },
+    {
+      "q": "Is n8n GDPR compliant, and can it be hosted on your own server?",
+      "a": "n8n is a tool: compliance depends on use. Self-hosted, the data stays on your infrastructure: we install n8n on a server in your name, with domain name, certificate, backups and an update procedure. Hosted by n8n, it is stored in Frankfurt, in the European Union (according to n8n's pricing page). What remains to document: data sent to an AI step and access to the log."
     },
     {
       "q": "Who fixes an n8n workflow when it breaks?",
-      "a": "A workflow stops when a credential expires, an API changes its response format or a volume exceeds a limit. The run log and alerts delivered with the pilot flag it. The fix is an intervention: €{{prix.horaire}} excl. VAT an hour with the monitoring tier at €{{prix.maintenance.p1}} excl. VAT per month, or drawn from the hours included in the higher maintenance tiers (details on the pricing page). Once the handover is done, your owner can handle it too."
+      "a": "Your owner once the handover is done, or Waimia on call. The run log and the alerts delivered with the pilot flag the breakdown. The fix is billed at €{{prix.horaire}} excl. VAT an hour with the monitoring at €{{prix.maintenance.p1}} excl. VAT per month, or taken from the hours included in the higher maintenance tiers (details on the pricing page)."
+    },
+    {
+      "q": "n8n agency, n8n expert or n8n freelancer: which to choose?",
+      "a": "An n8n freelancer often takes one specific job and delivers it alone. An n8n agency adds scoping, installation, supervision and the training of an owner. Waimia is a studio run by an engineer: the person who scopes your n8n automation also builds it and explains it to your team. You have a single point of contact, with the access and the documentation yours from day one."
+    },
+    {
+      "q": "Do you train our teams on n8n?",
+      "a": "Yes. Every engagement includes a handover to an owner. To train a whole team on n8n, the training courses are delivered through Akigora, a Qualiopi-certified body, with possible funding depending on your situation."
     }
   ],
   "sections": [
@@ -118,20 +107,16 @@
       "kicker_en": "§ n8n agency",
       "h1_fr": "Agence d'automatisation <i class=\"acc\">n8n</i> pour PME",
       "h1_en": "<i class=\"acc\">n8n</i> agency for SMEs",
-      "lede_fr": "Notre agence d'automatisation n8n conçoit, installe et supervise des workflows pour les PME et ETI, sur votre serveur ou votre compte n8n Cloud. Le sprint de cadrage livre un premier workflow testé. Le pilote, l'offre qui met ce workflow en production, ajoute le journal d'exécutions, les alertes et un référent formé chez vous.",
-      "lede_en": "Waimia is an n8n agency: a studio that designs, hosts and supervises workflows for SMBs and mid-size companies. The scoping sprint delivers a first tested workflow; the pilot puts it into production, with its run log, alerts and a trained owner on your side.",
+      "lede_fr": "Notre agence d'automatisation n8n conçoit, installe et supervise vos workflows, sur votre serveur ou votre compte n8n Cloud. Le sprint de cadrage livre un premier workflow testé.",
+      "lede_en": "Our n8n automation agency designs, installs and supervises your workflows, on your server or your n8n Cloud account. The scoping sprint delivers a first tested workflow.",
       "badges": [
-        {
-          "label_fr": "Workflows n8n",
-          "label_en": "n8n workflows"
-        },
         {
           "label_fr": "Auto-hébergé ou cloud UE",
           "label_en": "Self-hosted or EU cloud"
         },
         {
           "label_fr": "Journal et alertes",
-          "label_en": "Log and alerts"
+          "label_en": "Run log and alerts"
         },
         {
           "label_fr": "Référent formé",
@@ -154,7 +139,15 @@
       },
       "media_src": "/images/line-art/dispositif-flow.svg",
       "media_alt_fr": "Schéma d'un workflow n8n : un évènement déclenche une chaîne d'actions branchée à vos outils, exécutée sans intervention manuelle et supervisée de bout en bout.",
-      "media_alt_en": "Diagram of an n8n workflow: an event triggers a chain of actions wired to your tools, run without manual intervention and supervised end to end."
+      "media_alt_en": "Diagram of an n8n workflow: an event triggers a chain of actions wired to your tools, run without manual intervention and supervised end to end.",
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon",
+        "line_fr": "Je cadre, je construis et j'explique chaque workflow à votre équipe : vous gardez un seul interlocuteur.",
+        "line_en": "I scope, build and explain every workflow to your team: you keep a single point of contact."
+      }
     },
     {
       "type": "proof-bar",
@@ -199,162 +192,12 @@
       "answer_en": "It turns a repetitive task into an n8n workflow: a trigger, steps wired to your software through APIs, conditions and, where needed, an AI step. n8n counts one execution per workflow run, whatever the number of steps, and its self-hosted version installs on your own server, where your sensitive data stays, except what you send to an AI step."
     },
     {
-      "type": "editorial-prose",
-      "background": "paper-2",
-      "maxWidth": "prose",
-      "html_fr": "<h2>Pourquoi n8n</h2>\n<p>Avant l'outil, il y a la tâche : notre guide pour <a href=\"/ressources/guides/taches-a-automatiser-pme\">choisir les tâches à automatiser</a> passe en premier. Si n8n vous est encore inconnu, <a href=\"/blog/n8n-c-est-quoi\">n8n, c'est quoi</a> l'explique en cinq minutes. Deux caractéristiques de la plateforme n8n comptent pour une PME. La facturation d'abord : selon la <a href=\"https://n8n.io/pricing/\" rel=\"noopener\" target=\"_blank\">page tarifs de n8n</a>, une exécution correspond à un lancement complet du workflow, quel que soit le nombre d'étapes ou le volume de données traité. Un workflow à vingt étapes ne coûte pas plus qu'un workflow à trois. L'hébergement ensuite : la version auto-hébergée est disponible sur GitHub, et chez n8n les données sont stockées dans l'Union européenne, sur des serveurs situés à Francfort, avec des offres hébergées à partir de 20 € par mois en facturation annuelle. Le détail des offres, des limites et du coût complet est dans notre guide <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a>.</p>\n<h2>Agence n8n : ce que nous faisons, dans l'ordre</h2>\n<p>Nous installons n8n sur votre serveur ou configurons votre compte n8n Cloud, assurons la conception des workflows, les branchons à vos logiciels et testons les cas d'erreur avant la mise en production. Quand une étape doit lire un texte libre (classer un e-mail, extraire les lignes d'une facture), nous y branchons un modèle Claude ou OpenAI. Une décision plus ouverte relève d'un <a href=\"/services/agents-ia\">agent IA</a>.</p>\n<p>Avec un moteur d'agent ouvert installé sur votre serveur, comme Hermes Agent ou OpenClaw, la répartition reste la même : n8n orchestre (déclencheurs, accès à vos logiciels, journal d'exécutions), l'agent juge les cas qui ne s'écrivent pas en règles, et tout ce qui engage l'entreprise repasse par une validation humaine. Voir les <a href=\"/services/agents-ia-open-source\">agents IA open source</a>.</p>\n<p>n8n n'est pas toujours le bon choix. Notre page <a href=\"/services/automatisations\">automatisation des processus</a> explique comment nous tranchons entre n8n et Make, le comparatif <a href=\"/ressources/comparatifs/n8n-vs-make\">n8n vs Make</a> pose les critères côte à côte, et l'article <a href=\"/blog/avis-n8n-vs-zapier-2026\">n8n vs Zapier</a> détaille l'autre alternative. Si Make est déjà en place chez vous, voyez la page <a href=\"/services/automatisation-make\">agence Make</a>. Si le process demande un écran de saisie, des droits d'accès ou une base de données, il vous faut une <a href=\"/services/applications-internes\">application interne</a>, pas un workflow.</p>\n<h2>Combien de temps, et à quel prix</h2>\n<p>Le sprint de cadrage livre le workflow testé ; le délai exact dépend de vos accès. Sa mise en production relève du pilote, puis la maintenance prend le relais. L'installation auto-hébergée ajoute quelques jours : serveur, nom de domaine, sauvegardes, mises à jour. Le reste du délai dépend de vos accès et du temps que la personne qui connaît le process peut y consacrer. Les montants et ce qu'ils couvrent figurent dans la grille plus bas et sur la page <a href=\"/tarifs\">tarifs</a>.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Un workflow s'arrête : un identifiant expire, une API change le format de sa réponse, un volume dépasse une limite. D'où le journal d'exécutions et les alertes livrés avec le pilote. La correction est une intervention, facturée à l'heure avec le suivi mensuel, ou prise sur les heures incluses dans les paliers supérieurs de la maintenance (détail sur la page <a href=\"/tarifs\">tarifs</a>).</p>\n<p>Le risque principal est organisationnel. Auto-hébergé, n8n demande quelqu'un pour appliquer les mises à jour et surveiller les sauvegardes : votre équipe, ou Waimia en régie. Sans propriétaire, une instance devient une collection de workflows que personne n'ose toucher. Mon conseil : si personne ne veut porter l'instance, prenez n8n Cloud. Nous formons de toute façon un référent, et toute une équipe si vous le souhaitez : <a href=\"/formations/n8n\">formation n8n</a>, ou <a href=\"/formations/make\">formation Make</a> si vous travaillez sur Make.</p>\n<p>Pour savoir ce que n8n change chez vous, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>. La <a href=\"/ressources/outils/grille-taches-a-automatiser\">grille des tâches à automatiser</a> prépare le rendez-vous, et le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur de ROI</a> chiffre le gain ensuite. Le cas d'usage <a href=\"/cas-usages/centraliser-donnees\">centraliser ses données</a> donne un point de départ.</p>",
-      "html_en": "<h2>Why n8n, and what we checked</h2>\n<p>Two traits of the n8n platform matter for an SMB. Billing: according to the <a href=\"https://n8n.io/pricing/\" rel=\"noopener\" target=\"_blank\">n8n pricing page</a>, an execution is a single run of the entire workflow, whatever the number of steps or the volume of data processed. A twenty-step workflow costs no more than a three-step one. Hosting: a self-hosted version is available on GitHub, and for plans hosted by n8n the data is stored in the EU, on servers located in Frankfurt. Hosted plans start at €20 per month billed annually. Checked on 4 October 2026.</p>\n<h2>n8n automation agency: what we do exactly</h2>\n<p>We install n8n on your server or set up your n8n Cloud account, design the workflows, wire them to your software and test the error cases before going live. When a step requires reading free text (classifying an email, extracting invoice lines), we plug in a Claude or OpenAI model. For a more open decision, we move to an <a href=\"/services/agents-ia\">AI agent</a>.</p>\n<p>With an open agent engine installed on your server, such as Hermes Agent or OpenClaw, the split stays the same: n8n orchestrates (triggers, access to your software, execution log), the agent judges the cases that cannot be written as rules, and anything that commits the company goes back through human approval. See <a href=\"/services/agents-ia-open-source\">open source AI agents</a>.</p>\n<p>n8n is not always the right choice. The <a href=\"/services/automatisations\">process automation</a> page explains how we decide between n8n and Make, and the article <a href=\"/blog/avis-n8n-vs-zapier-2026\">n8n vs Zapier</a> details the criteria. If the process needs a data-entry screen, access rights or a database, you need an <a href=\"/services/applications-internes\">internal application</a>, not a workflow.</p>\n<h2>How long, and at what price</h2>\n<p>A first prototyped and tested n8n workflow usually takes 2 to 6 weeks: that is the content of the scoping sprint, at €{{prix.sprint.en}} excl. VAT. Putting it into production is the pilot, from €{{prix.pilote.en}} excl. VAT; maintenance then starts at €{{prix.maintenance.p1}} excl. VAT per month. Self-hosting adds a few days: server, domain name, backups, updates. The rest depends on your access and on the time the person who knows the process can give. Amounts and what they cover are on the <a href=\"/tarifs\">pricing</a> page.</p>\n<h2>What can go wrong</h2>\n<p>A workflow can also stop: a credential expires, an API changes its response format, a volume exceeds a limit. Hence the run log and alerts delivered with the pilot. The fix is an intervention: billed at €{{prix.horaire}} excl. VAT an hour with the monitoring tier at €{{prix.maintenance.p1}} excl. VAT per month, or drawn from the hours included in the higher maintenance tiers (details on the <a href=\"/tarifs\">pricing</a> page).</p>\n<p>The main risk with n8n is organisational. Self-hosted, someone must apply updates and watch the backups: your team, or Waimia on a time-and-materials basis. Without an owner, n8n becomes a pile of workflows nobody dares touch. So we train an owner, and can train a whole team. For your team to take over its workflows: <a href=\"/formations/n8n\">n8n training</a>, or <a href=\"/formations/make\">Make training</a> if you work on Make.</p>\n<p>To see what n8n changes on a given process, start from the use case <a href=\"/cas-usages/centraliser-donnees\">centralising your data</a> or book the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
-    },
-    {
-      "type": "comparison-duo",
-      "background": "paper",
-      "kicker_fr": "§ Exemple type",
-      "kicker_en": "§ Typical example · not a client case",
-      "h2_fr": "Exemple type : les factures fournisseurs reçues par email",
-      "h2_en": "Typical example: supplier invoices received by email",
-      "without_label_fr": "Avant",
-      "without_label_en": "Before",
-      "without_title_fr": "Une comptable, quarante PDF",
-      "without_title_en": "One accountant, forty PDFs",
-      "without_items": [
-        {
-          "text_fr": "Les factures arrivent en pièce jointe sur une boîte partagée.",
-          "text_en": "Invoices arrive as attachments in a shared mailbox."
-        },
-        {
-          "text_fr": "Chaque PDF est ouvert, lu, puis ressaisi dans le logiciel comptable.",
-          "text_en": "Each PDF is opened, read, then retyped into the accounting software."
-        },
-        {
-          "text_fr": "Le fichier est renommé et rangé à la main.",
-          "text_en": "The file is renamed and filed by hand."
-        },
-        {
-          "text_fr": "Les factures à valider sont transférées par email au responsable.",
-          "text_en": "Invoices to approve are forwarded by email to the manager."
-        }
-      ],
-      "with_label_fr": "Après",
-      "with_label_en": "After",
-      "with_title_fr": "Un workflow n8n sur votre serveur",
-      "with_title_en": "One n8n workflow on your server",
-      "with_items": [
-        {
-          "text_fr": "n8n relève la boîte et récupère chaque pièce jointe.",
-          "text_en": "n8n polls the mailbox and fetches each attachment."
-        },
-        {
-          "text_fr": "Une étape IA extrait fournisseur, montant, date et numéro.",
-          "text_en": "An AI step extracts supplier, amount, date and number."
-        },
-        {
-          "text_fr": "Le PDF est renommé et classé dans le bon dossier.",
-          "text_en": "The PDF is renamed and filed in the right folder."
-        },
-        {
-          "text_fr": "Une ligne pré-remplie est créée, en attente de validation par la comptable.",
-          "text_en": "A pre-filled entry is created, awaiting the accountant's approval."
-        },
-        {
-          "text_fr": "Une facture illisible est mise de côté et signalée, jamais devinée.",
-          "text_en": "An unreadable invoice is set aside and flagged, never guessed."
-        }
-      ]
-    },
-    {
-      "type": "editorial-table-block",
-      "background": "paper-2",
-      "kicker_fr": "§ Exemples de flux",
-      "kicker_en": "§ Example flows · illustrative scenarios",
-      "heading_fr": "Cinq workflows n8n qu'une PME demande souvent",
-      "heading_en": "Five n8n workflows an SMB often asks for",
-      "caption_fr": "Cinq scénarios fréquents. Le temps gagné dépend de votre volume ; il se mesure pendant le pilote.",
-      "caption_en": "Illustrative scenarios, not client cases: no figure is claimed. Time saved depends on your volume; it is measured during the pilot.",
-      "columns_fr": [
-        "Workflow",
-        "Déclencheur",
-        "Ce que n8n fait",
-        "Ce qui reste humain"
-      ],
-      "columns_en": [
-        "Workflow",
-        "Trigger",
-        "What n8n does",
-        "What stays human"
-      ],
-      "rows_fr": [
-        [
-          "Devis depuis un formulaire",
-          "Un prospect remplit le formulaire du site",
-          "Crée le contact dans le CRM, prépare un brouillon de devis, envoie l'accusé de réception",
-          "Le commercial relit et envoie le devis"
-        ],
-        [
-          "Relance de facture impayée",
-          "Une échéance dépasse sa date dans l'outil de facturation",
-          "Envoie le rappel selon le calendrier fixé avec vous et note la relance dans le dossier",
-          "Une personne décide d'une relance ferme ou d'un appel"
-        ],
-        [
-          "Synchronisation CRM et facturation",
-          "Une affaire passe à « gagnée » dans le CRM",
-          "Crée le client et la facture dans l'outil de facturation",
-          "Un écart entre les deux outils déclenche une alerte, pas une correction automatique"
-        ],
-        [
-          "Rapport hebdomadaire",
-          "Chaque lundi matin, par planification",
-          "Lit les chiffres dans vos outils, les met en forme et les envoie par e-mail",
-          "Vous choisissez les indicateurs ; n8n ne les interprète pas"
-        ],
-        [
-          "Tri de la boîte de support",
-          "Un nouveau message arrive",
-          "Classe le message avec une étape IA, pose l'étiquette et l'affecte",
-          "Les messages ambigus sont renvoyés à une personne"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Quote from a form",
-          "A prospect fills in the website form",
-          "Creates the contact in the CRM, prepares a draft quote, sends the acknowledgement",
-          "The salesperson reviews and sends the quote"
-        ],
-        [
-          "Overdue invoice reminder",
-          "A due date passes in the invoicing tool",
-          "Sends the reminder on the schedule set with you and logs it in the record",
-          "A person decides on a firm reminder or a call"
-        ],
-        [
-          "CRM and invoicing sync",
-          "A deal moves to \"won\" in the CRM",
-          "Creates the customer and the invoice in the invoicing tool",
-          "A mismatch between the two tools raises an alert, not an automatic fix"
-        ],
-        [
-          "Weekly report",
-          "Every Monday morning, on a schedule",
-          "Reads the figures in your tools, formats them and emails them",
-          "You choose the indicators; n8n does not interpret them"
-        ],
-        [
-          "Support inbox triage",
-          "A new message arrives",
-          "Classifies the message with an AI step, applies the label and assigns it",
-          "Ambiguous messages go back to a person"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
       "type": "deliverables-grid",
       "background": "paper-3",
-      "kicker_fr": "§ Ce que vous gardez",
-      "kicker_en": "§ What you keep",
-      "title_fr": "Ce qui vous reste à la fin",
-      "title_en": "What you keep at the end",
+      "kicker_fr": "§ Ce que nous livrons",
+      "kicker_en": "§ What we deliver",
+      "title_fr": "Ce que nous livrons, et qui reste à votre nom",
+      "title_en": "What we deliver, and what stays in your name",
       "lead_fr": "Sur les projets livrés, l'instance et les workflows sont à votre nom. Un autre prestataire peut les reprendre.",
       "lead_en": "On every delivered project, the instance and the workflows are in your name. Another provider can take them over.",
       "items": [
@@ -375,6 +218,14 @@
           "format_en": "WORKFLOWS"
         },
         {
+          "title_fr": "Le journal et les alertes",
+          "title_en": "The run log and alerts",
+          "body_fr": "Chaque exécution est consignée. Quand un workflow s'arrête, une alerte vous prévient.",
+          "body_en": "Every run is logged. When a workflow stops, an alert warns you.",
+          "format_fr": "SUPERVISION",
+          "format_en": "MONITORING"
+        },
+        {
           "title_fr": "Les accès",
           "title_en": "The access",
           "body_fr": "Identifiants et clés d'API créés sur vos comptes, jamais sur ceux de Waimia.",
@@ -393,10 +244,40 @@
       ]
     },
     {
+      "type": "case-split",
+      "background": "paper-2",
+      "kicker_fr": "Étude publique · Insee",
+      "kicker_en": "Public study · Insee",
+      "title_fr": "Ce que l'Insee observe sur l'IA dans les <i>entreprises françaises</i>",
+      "title_en": "What Insee observes about AI in <i>French companies</i>",
+      "body_fr": "Source : Insee, Insee Première n° 2120 (juillet 2026). L'étude situe le terrain ; elle ne mesure ni n8n ni aucun workflow.",
+      "body_en": "Source: Insee, Insee Première no. 2120 (July 2026). The study sets the scene; it measures neither n8n nor any workflow.",
+      "results": [
+        {
+          "value": "18 %",
+          "label_fr": "des entreprises de 10 salariés ou plus utilisent au moins une IA en 2025",
+          "label_en": "of companies with 10 or more employees used at least one AI technology in 2025"
+        },
+        {
+          "value": "15 %",
+          "label_fr": "des entreprises de 10 à 49 salariés",
+          "label_en": "of companies with 10 to 49 employees"
+        },
+        {
+          "value": "38 %",
+          "label_fr": "organisation des processus d'administration : deuxième finalité déclarée (part des effectifs salariés)",
+          "label_en": "organising administrative processes: the second most declared purpose (share of employees)"
+        }
+      ],
+      "cta_href": "https://www.insee.fr/fr/statistiques/9025878",
+      "cta_label_fr": "Lire l'étude de l'Insee →",
+      "cta_label_en": "Read the Insee study →"
+    },
+    {
       "type": "process-steps",
       "background": "paper-3",
-      "kicker_fr": "§ Déroulé",
-      "kicker_en": "§ How it runs",
+      "kicker_fr": "§ Méthode et délais",
+      "kicker_en": "§ Method and lead times",
       "h2_fr": "Comment se passe une mission n8n, du premier appel à la maintenance",
       "h2_en": "How an n8n engagement runs, from the first call to maintenance",
       "intro_fr": "Délais indicatifs : ils dépendent surtout de vos accès et du temps que la personne qui connaît le process peut y consacrer.",
@@ -405,7 +286,7 @@
         {
           "title_fr": "Audit gratuit",
           "title_en": "Free audit",
-          "meta_fr": "En visio",
+          "meta_fr": "45 minutes, en visio",
           "meta_en": "45 minutes, on a call",
           "body_fr": "On regarde vos process, on vérifie que vos logiciels ont une API et on vous dit si n8n est le bon outil, ou non.",
           "body_en": "We look at your processes, check that your software has an API and tell you whether n8n is the right tool, or not."
@@ -413,23 +294,23 @@
         {
           "title_fr": "Sprint de cadrage",
           "title_en": "Scoping sprint",
-          "meta_fr": "À prix fixe",
-          "meta_en": "10 h, €{{prix.sprint.en}} excl. VAT",
+          "meta_fr": "10 h · {{prix.sprint}} € HT",
+          "meta_en": "10 h · €{{prix.sprint.en}} excl. VAT",
           "body_fr": "Nous cadrons la tâche prioritaire, choisissons l'hébergement (votre serveur ou n8n Cloud) et prototypons le workflow, testé jusque dans ses cas d'erreur.",
           "body_en": "Scoping of the priority task, hosting choice (your server or n8n Cloud) and a first workflow prototyped and tested, with its error cases."
         },
         {
           "title_fr": "Premier workflow testé",
           "title_en": "First tested workflow",
-          "meta_fr": "Selon vos accès",
-          "meta_en": "Usually 2 to 6 weeks",
+          "meta_fr": "2 à 6 semaines selon vos accès",
+          "meta_en": "Usually 2 to 6 weeks, depending on your access",
           "body_fr": "À l'issue, vous voyez le workflow tourner sur des données de test et vous décidez de le mettre en production ou non.",
           "body_en": "The lead time depends on your access. At the end, you see the workflow run on test data and decide whether to put it into production."
         },
         {
           "title_fr": "Pilote en production",
           "title_en": "Pilot in production",
-          "meta_fr": "Mise en production",
+          "meta_fr": "Dès {{prix.pilote}} € HT",
           "meta_en": "From €{{prix.pilote.en}} excl. VAT",
           "body_fr": "Le workflow retenu passe en production, branché à vos logiciels, avec journal d'exécutions, alertes et validation humaine. Un référent est formé chez vous.",
           "body_en": "The chosen workflow goes into production, wired to your software, with a run log, alerts and human validation. An owner is trained on your side."
@@ -437,56 +318,28 @@
         {
           "title_fr": "Maintenance",
           "title_en": "Maintenance",
-          "meta_fr": "Suivi mensuel",
+          "meta_fr": "Dès {{prix.maintenance.p1}} € HT par mois",
           "meta_en": "From €{{prix.maintenance.p1}} excl. VAT per month",
           "body_fr": "Suivi et interventions en cas de panne ou d'évolution, sans engagement de durée.",
-          "body_en": "Monthly monitoring and interventions, with no minimum term. Interventions outside the plan are billed at €{{prix.horaire}} excl. VAT an hour."
-        }
-      ]
-    },
-    {
-      "type": "decision-list",
-      "background": "paper",
-      "kicker_fr": "§ Quand ne pas le faire",
-      "kicker_en": "§ When not to do it",
-      "heading_fr": "n8n n'est pas le bon choix si",
-      "heading_en": "n8n is not the right choice if",
-      "items": [
-        {
-          "label_fr": "Vous avez deux applications SaaS à relier et aucune contrainte d'hébergement : un scénario Make ou Zapier suffira.",
-          "label_en": "You have two SaaS apps to connect and no hosting constraint: a Make or Zapier scenario will do."
-        },
-        {
-          "label_fr": "Personne, chez vous ou chez un prestataire, ne suivra les mises à jour d'une instance auto-hébergée.",
-          "label_en": "Nobody, in-house or at a provider, will follow the updates of a self-hosted instance."
-        },
-        {
-          "label_fr": "Le process demande une interface de saisie pour vos équipes : il faut une application métier, pas un workflow.",
-          "label_en": "The process needs a data-entry interface for your teams: you need a business application, not a workflow."
-        },
-        {
-          "label_fr": "La tâche n'est pas stabilisée : un workflow fige des règles qui doivent exister.",
-          "label_en": "The task is not stable: a workflow freezes rules that must already exist."
+          "body_en": "Monitoring and interventions for a breakdown or a change, with no minimum term."
         }
       ]
     },
     {
       "type": "pricing-cards",
       "background": "paper",
-      "layout": "grid-asym",
-      "colRatio": "2-3",
-      "kicker_fr": "§ Deux façons d'engager",
-      "kicker_en": "§ Two ways to engage",
+      "kicker_fr": "§ Trois façons d'engager",
+      "kicker_en": "§ Three ways to engage",
       "h2_fr": "Prix d'une prestation n8n",
       "h2_en": "Price of an n8n engagement",
-      "lede_fr": "Nous démarrons chaque projet n8n par un sprint de cadrage à prix fixe : la tâche prioritaire cadrée et son workflow n8n testé. Le pilote met ensuite en production le workflow retenu ; la suite se cale sur devis, en sprints en régie. Vous gardez vos workflows n8n, vos accès et la documentation.",
-      "lede_en": "We start every n8n project with a fixed-price scoping sprint: scoping of the priority task and a first n8n workflow prototyped and tested. Production is the pilot, from €{{prix.pilote.en}} excl. VAT; what follows is quoted, in sprints within the time and materials frame. You keep your n8n workflows, your access and the documentation.",
+      "lede_fr": "Le sprint est à prix fixe. Pour l'outil, la version auto-hébergée de n8n est disponible sur GitHub ; les offres hébergées démarrent à 20 € par mois.",
+      "lede_en": "The sprint is fixed-price. As for the tool, the self-hosted version of n8n is available on GitHub; hosted plans start at €20 per month.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
+          "period_fr": "10 h · HT",
           "period_en": "10 h · ex VAT",
           "features_fr": [
             "Cadrage de la tâche prioritaire à automatiser",
@@ -509,8 +362,8 @@
           "featured": true
         },
         {
-          "name_fr": "Pilote, puis suite",
-          "name_en": "Pilot, then next steps",
+          "name_fr": "Pilote en production",
+          "name_en": "Production pilot",
           "price": "{{prix.pilote}} €",
           "period_fr": "à partir de · HT",
           "period_en": "from · ex VAT",
@@ -518,7 +371,7 @@
             "Le workflow retenu mis en production, branché à vos logiciels",
             "Journal d'exécutions, alertes et validation humaine",
             "Heures gagnées mesurées sur vos données, avec un référent formé chez vous",
-            "Suite en sprints facturés en régie ; vous gardez workflows, accès et documentation"
+            "Suite en sprints facturés en régie ; vous gardez workflows, accès et documentation"
           ],
           "features_en": [
             "The chosen workflow put into production, wired to your software",
@@ -532,104 +385,54 @@
             "href": "/contact?offer=automatisation-n8n&intent=suite",
             "variant": "ghost"
           }
+        },
+        {
+          "name_fr": "Maintenance",
+          "name_en": "Maintenance",
+          "price": "{{prix.maintenance.p1}} €",
+          "period_fr": "par mois, dès · HT",
+          "period_en": "per month, from · ex VAT",
+          "features_fr": [
+            "Suivi mensuel de vos workflows",
+            "Interventions en cas de panne ou d'évolution",
+            "Heures incluses dans les paliers supérieurs",
+            "Sans engagement de durée"
+          ],
+          "features_en": [
+            "Monthly monitoring of your workflows",
+            "Interventions for a breakdown or a change",
+            "Hours included in the higher tiers",
+            "No minimum term"
+          ],
+          "cta": {
+            "label_fr": "Voir la maintenance →",
+            "label_en": "See maintenance →",
+            "href": "/tarifs",
+            "variant": "ghost"
+          }
         }
       ],
-      "footnote_fr": "La suite est facturée en régie à {{prix.horaire}} € de l'heure, non dégressif. Maintenance dès {{prix.maintenance.p1}} € HT par mois, sans engagement de durée. Sans abonnement ni captivité : à la fin, vos workflows n8n, vos accès et la documentation sont à vous.",
-      "footnote_en": "The pilot starts from €{{prix.pilote.en}} excl. VAT; what follows is billed on a time-and-materials basis at {{prix.horaire}} € an hour, non-degressive. Maintenance from €{{prix.maintenance.p1}} excl. VAT per month, with no minimum term. No subscription, no lock-in: at the end, your n8n workflows, your access and the documentation are yours."
+      "footnote_fr": "L'outil reste à votre nom et à votre charge (prix selon la page tarifs de n8n). La suite est facturée en régie à {{prix.horaire}} € de l'heure, non dégressif. Sans abonnement ni captivité : à la fin, vos workflows n8n, vos accès et la documentation sont à vous.",
+      "footnote_en": "The tool stays in your name and at your expense (price according to n8n's pricing page). What follows is billed on a time-and-materials basis at €{{prix.horaire}} an hour, non-degressive. No subscription, no lock-in: at the end, your n8n workflows, your access and the documentation are yours."
     },
     {
-      "type": "editorial-table-block",
-      "background": "paper",
-      "kicker_fr": "§ Choisir",
-      "kicker_en": "§ Choosing",
-      "heading_fr": "Cinq questions à poser à une agence n8n avant de signer",
-      "heading_en": "Five questions to ask an n8n agency before signing",
-      "caption_fr": "Grille valable pour Waimia comme pour un concurrent. Une mauvaise réponse à une seule question suffit à creuser.",
-      "caption_en": "Checklist valid for Waimia as for a competitor. One bad answer is enough to dig deeper.",
-      "columns_fr": [
-        "Question",
-        "Bonne réponse",
-        "Signal d'alerte"
-      ],
-      "columns_en": [
-        "Question",
-        "Good answer",
-        "Warning sign"
-      ],
-      "rows_fr": [
-        [
-          "À qui appartiennent l'instance et les identifiants ?",
-          "À vous : instance, comptes et clés d'API créés chez vous, workflows exportables en JSON",
-          "Instance ou clés au nom du prestataire"
-        ],
-        [
-          "Qui répare quand un workflow s'arrête, et à quel prix ?",
-          "Un journal d'exécutions, des alertes, un responsable nommé et un tarif d'intervention écrit",
-          "« Ça n'arrive pas »"
-        ],
-        [
-          "Cloud ou auto-hébergé, et pourquoi ?",
-          "Une raison liée à vos données et à la personne qui appliquera les mises à jour",
-          "Un choix imposé sans propriétaire des mises à jour"
-        ],
-        [
-          "Que livre le premier forfait ?",
-          "Un workflow testé et un temps estimé pour la suite, avec un prix fixe",
-          "Un abonnement annuel sans périmètre"
-        ],
-        [
-          "Que se passe-t-il si vous partez ?",
-          "Un référent formé, une fiche par workflow, un autre prestataire peut reprendre",
-          "Une documentation qui n'existe que chez le prestataire"
-        ]
-      ],
-      "rows_en": [
-        [
-          "Who owns the instance and the credentials?",
-          "You: instance, accounts and API keys created on your side, workflows exportable as JSON",
-          "Instance or keys in the provider's name"
-        ],
-        [
-          "Who fixes it when a workflow stops, and at what price?",
-          "A run log, alerts, a named owner and a written intervention rate",
-          "\"That does not happen\""
-        ],
-        [
-          "Cloud or self-hosted, and why?",
-          "A reason tied to your data and to who will apply the updates",
-          "A choice imposed with nobody owning the updates"
-        ],
-        [
-          "What does the first package deliver?",
-          "A tested workflow and an estimated time for what follows, at a fixed price",
-          "An annual subscription with no scope"
-        ],
-        [
-          "What happens if you leave?",
-          "A trained owner, one sheet per workflow, another provider can take over",
-          "Documentation that exists only at the provider"
-        ]
-      ],
-      "variant": "editorial"
-    },
-    {
-      "type": "eeat-panel",
-      "variant": "media",
-      "silo": "ops"
-    },
-    {
-      "type": "cta-final",
-      "background": "paper",
-      "h2_fr": "Classez vos tâches avant de choisir le premier cas",
-      "h2_en": "Classez vos tâches avant de choisir le premier cas",
-      "body_fr": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "body_en": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "cta_primary": {
-        "label_fr": "Classer mes tâches",
-        "label_en": "Classer mes tâches",
-        "href": "/ressources/outils/grille-taches-a-automatiser",
-        "variant": "primary"
-      }
+      "type": "testimonial-block",
+      "background": "paper-3",
+      "layout": "rows",
+      "kicker_fr": "§ Cas client publié · la fiche ne nomme pas n8n",
+      "kicker_en": "§ Published client case · the case page does not name n8n",
+      "h2_fr": "Un client dont l'abonnement fonctionne",
+      "h2_en": "A client whose subscription works",
+      "testimonials": [
+        {
+          "quote_fr": "Je vis enfin de ma passion. Le site est élégant, l'abonnement fonctionne, et j'ai une vraie communauté qui échange avec moi chaque semaine.",
+          "quote_en": "I finally make a living from my passion. The site is elegant, the subscription works, and I have a real community that talks with me every week.",
+          "author": "Fabrice Bertrand",
+          "role_fr": "Historien, Les Carnets de Montpellier",
+          "role_en": "Historian, Les Carnets de Montpellier",
+          "company": "Les Carnets de Montpellier"
+        }
+      ]
     },
     {
       "type": "faq-accordion",
@@ -643,85 +446,102 @@
           "q_fr": "Combien coûte n8n pour une PME ?",
           "a_fr": "Deux postes. L'outil : la version auto-hébergée est disponible sur GitHub, et les offres hébergées par n8n démarrent à 20 € par mois en facturation annuelle (selon la page tarifs de n8n). La prestation Waimia : {{prix.sprint}} € HT pour un sprint de cadrage de 10 heures avec un premier workflow testé, mise en production dès {{prix.pilote}} € HT avec le pilote, puis {{prix.horaire}} € HT de l'heure.",
           "q_en": "How much does n8n cost for an SMB?",
-          "a_en": "Two items. The tool: the self-hosted version is available on GitHub, and plans hosted by n8n start at €20 per month billed annually (n8n pricing page, checked on 4 October 2026). The Waimia engagement: €{{prix.sprint.en}} excl. VAT for a 10-hour scoping sprint with a first tested workflow, production from €{{prix.pilote.en}} excl. VAT with the pilot, then €{{prix.horaire}} per hour excl. VAT."
-        },
-        {
-          "q_fr": "n8n vs Make : lequel choisir ?",
-          "a_fr": "n8n quand la logique se ramifie, que les volumes montent ou que les données doivent rester sur votre serveur. Make quand il s'agit de relier quelques applications SaaS avec un éditeur visuel et sans hébergement à gérer. Make facture en crédits, n8n en exécutions de workflow (selon les pages tarifs des deux éditeurs).",
-          "q_en": "n8n vs Make: which one to choose?",
-          "a_en": "n8n when the logic branches out, volumes grow or data must stay on your server. Make when you need to connect a few SaaS apps with a visual editor and no hosting to manage. Make bills in credits, n8n in workflow executions (both vendors' pricing pages, checked on 4 October 2026)."
-        },
-        {
-          "q_fr": "n8n est-il conforme au RGPD ?",
-          "a_fr": "n8n est un outil : la conformité dépend de l'usage. Auto-hébergé, les données restent sur votre infrastructure. Hébergé par n8n, elles sont stockées dans l'Union européenne, à Francfort (selon la page tarifs de n8n). Restent à documenter les données envoyées à une étape IA et les accès au journal.",
-          "q_en": "Is n8n GDPR compliant?",
-          "a_en": "n8n is a tool: compliance depends on use. Self-hosted, the data stays on your infrastructure. Hosted by n8n, it is stored in the EU, in Frankfurt (n8n pricing page, checked on 4 October 2026). What remains to document: data sent to an AI step and access to the log."
-        },
-        {
-          "q_fr": "Peut-on héberger n8n sur son propre serveur ?",
-          "a_fr": "Oui. Nous installons n8n sur un serveur à votre nom, avec nom de domaine, certificat, sauvegardes et procédure de mise à jour. Il faut ensuite quelqu'un pour appliquer ces mises à jour : votre équipe, ou Waimia en régie.",
-          "q_en": "Can a company host n8n on its own server?",
-          "a_en": "Yes. We install n8n on a server in your name, with domain name, certificate, backups and an update procedure. Someone then has to apply those updates: your team, or Waimia on a time-and-materials basis."
-        },
-        {
-          "q_fr": "Avez-vous un exemple de workflow n8n pour une PME ?",
-          "a_fr": "Oui : les factures fournisseurs reçues par email, lues par une étape IA, classées et pré-saisies pour validation par la comptable. Autres workflows fréquents : création de devis depuis un formulaire, synchronisation CRM et facturation, relances automatiques, rapport hebdomadaire.",
-          "q_en": "Do you have an example of an n8n workflow for an SMB?",
-          "a_en": "Yes: supplier invoices received by email, read by an AI step, filed and pre-entered for approval by the accountant. Other common workflows: quote creation from a form, CRM and invoicing sync, automatic follow-ups, weekly report."
-        },
-        {
-          "q_fr": "Formez-vous nos équipes à n8n ?",
-          "a_fr": "Oui. Chaque mission inclut la prise en main par un référent. Pour former une équipe entière à n8n, les formations sont dispensées via Akigora, organisme certifié Qualiopi, avec une prise en charge possible selon votre situation.",
-          "q_en": "Do you train our teams on n8n?",
-          "a_en": "Yes. Every engagement includes a handover to an owner. To train a whole team on n8n, training is delivered via Akigora, a Qualiopi-certified body; funding may be available depending on your situation."
-        },
-        {
-          "q_fr": "Agence n8n, expert n8n ou freelance n8n : que choisir ?",
-          "a_fr": "Un freelance n8n prend souvent un chantier précis et le livre seul. Une agence n8n ajoute le cadrage, l'installation, la supervision et la formation d'un référent. Waimia est un studio dirigé par un ingénieur : celui qui cadre votre automatisation n8n est aussi celui qui la construit et qui l'explique à votre équipe. Vous avez un seul interlocuteur, avec les accès et la documentation à vous dès le départ.",
-          "q_en": "n8n agency, n8n expert or n8n freelancer: which one?",
-          "a_en": "A freelancer often takes one defined job and delivers it alone. An n8n agency adds scoping, hosting, supervision and the training of an owner. Waimia is a studio run by an engineer: the person who scopes your n8n automation also builds it and explains it to your team. You have one contact, with access and documentation yours from day one."
+          "a_en": "Two items. The tool: the self-hosted version is available on GitHub, and plans hosted by n8n start at €20 per month billed annually (according to n8n's pricing page). The Waimia engagement: €{{prix.sprint.en}} excl. VAT for a 10-hour scoping sprint with a first tested workflow, production from €{{prix.pilote.en}} excl. VAT with the pilot, then €{{prix.horaire}} per hour excl. VAT."
         },
         {
           "q_fr": "Combien de temps pour mettre en place un workflow n8n ?",
           "a_fr": "Un premier workflow testé demande les 10 heures du sprint de cadrage, réparties sur 2 à 6 semaines selon vos accès. La mise en production relève du pilote. L'auto-hébergement ajoute quelques jours, et le reste dépend de vos accès et de la disponibilité de la personne qui connaît le process.",
           "q_en": "How long does it take to set up an n8n workflow?",
-          "a_en": "A first prototyped and tested n8n workflow takes the 10 hours of the scoping sprint, at €{{prix.sprint.en}} excl. VAT, spread over 2 to 6 weeks depending on your access. Production is the pilot, from €{{prix.pilote.en}} excl. VAT. Self-hosting adds a few days, and the rest depends on your access and on the availability of the person who knows the process."
+          "a_en": "A first tested workflow takes the 10 hours of the scoping sprint, spread over 2 to 6 weeks depending on your access. Production is the pilot. Self-hosting adds a few days, and the rest depends on your access and on the availability of the person who knows the process."
+        },
+        {
+          "q_fr": "n8n vs Make : lequel choisir ?",
+          "a_fr": "n8n quand la logique se ramifie, que les volumes montent ou que les données doivent rester sur votre serveur. Make quand il s'agit de relier quelques applications SaaS avec un éditeur visuel et sans hébergement à gérer. Make facture en crédits, n8n en exécutions de workflow (selon les pages tarifs des deux éditeurs).",
+          "q_en": "n8n vs Make: which one to choose?",
+          "a_en": "n8n when the logic branches out, volumes grow or data must stay on your server. Make when you need to connect a few SaaS apps with a visual editor and no hosting to manage. Make bills in credits, n8n in workflow executions (according to both vendors' pricing pages)."
+        },
+        {
+          "q_fr": "n8n est-il conforme au RGPD, et peut-on l'héberger chez soi ?",
+          "a_fr": "n8n est un outil : la conformité dépend de l'usage. Auto-hébergé, les données restent sur votre infrastructure : nous installons n8n sur un serveur à votre nom, avec nom de domaine, certificat, sauvegardes et procédure de mise à jour. Hébergé par n8n, elles sont stockées à Francfort, dans l'Union européenne (selon la page tarifs de n8n). Restent à documenter les données envoyées à une étape IA et les accès au journal.",
+          "q_en": "Is n8n GDPR compliant, and can it be hosted on your own server?",
+          "a_en": "n8n is a tool: compliance depends on use. Self-hosted, the data stays on your infrastructure: we install n8n on a server in your name, with domain name, certificate, backups and an update procedure. Hosted by n8n, it is stored in Frankfurt, in the European Union (according to n8n's pricing page). What remains to document: data sent to an AI step and access to the log."
         },
         {
           "q_fr": "Qui corrige un workflow n8n en cas de panne ?",
           "a_fr": "Votre référent une fois la passation faite, ou Waimia en intervention. Le journal d'exécutions et les alertes livrés avec le pilote signalent la panne. La correction se facture {{prix.horaire}} € HT de l'heure avec le suivi à {{prix.maintenance.p1}} € HT par mois, ou se prend sur les heures incluses dans les paliers supérieurs de la maintenance (détail sur la page tarifs).",
           "q_en": "Who fixes an n8n workflow when it breaks?",
-          "a_en": "A workflow stops when a credential expires, an API changes its response format or a volume exceeds a limit. The run log and alerts delivered with the pilot flag it. The fix is an intervention: €{{prix.horaire}} excl. VAT an hour with the monitoring tier at €{{prix.maintenance.p1}} excl. VAT per month, or drawn from the hours included in the higher maintenance tiers (details on the pricing page). Once the handover is done, your owner can handle it too."
+          "a_en": "Your owner once the handover is done, or Waimia on call. The run log and the alerts delivered with the pilot flag the breakdown. The fix is billed at €{{prix.horaire}} excl. VAT an hour with the monitoring at €{{prix.maintenance.p1}} excl. VAT per month, or taken from the hours included in the higher maintenance tiers (details on the pricing page)."
+        },
+        {
+          "q_fr": "Agence n8n, expert n8n ou freelance n8n : que choisir ?",
+          "a_fr": "Un freelance n8n prend souvent un chantier précis et le livre seul. Une agence n8n ajoute le cadrage, l'installation, la supervision et la formation d'un référent. Waimia est un studio dirigé par un ingénieur : celui qui cadre votre automatisation n8n est aussi celui qui la construit et qui l'explique à votre équipe. Vous avez un seul interlocuteur, avec les accès et la documentation à vous dès le départ.",
+          "q_en": "n8n agency, n8n expert or n8n freelancer: which to choose?",
+          "a_en": "An n8n freelancer often takes one specific job and delivers it alone. An n8n agency adds scoping, installation, supervision and the training of an owner. Waimia is a studio run by an engineer: the person who scopes your n8n automation also builds it and explains it to your team. You have a single point of contact, with the access and the documentation yours from day one."
+        },
+        {
+          "q_fr": "Formez-vous nos équipes à n8n ?",
+          "a_fr": "Oui. Chaque mission inclut la prise en main par un référent. Pour former une équipe entière à n8n, les formations sont dispensées via Akigora, organisme certifié Qualiopi, avec une prise en charge possible selon votre situation.",
+          "q_en": "Do you train our teams on n8n?",
+          "a_en": "Yes. Every engagement includes a handover to an owner. To train a whole team on n8n, the training courses are delivered through Akigora, a Qualiopi-certified body, with possible funding depending on your situation."
         }
       ]
     },
     {
-      "type": "footer-cta-band",
-      "background": "ink",
-      "layout": "stacked",
-      "contentAlign": "center",
-      "actionsAlign": "center",
-      "rounded": true,
-      "kicker_fr": "§ Audit IA gratuit",
-      "kicker_en": "§ Free AI audit",
-      "h2_fr": "Un premier workflow n8n testé en quelques semaines, sur votre serveur.",
-      "h2_en": "A first n8n workflow tested within weeks, on your server.",
-      "subtitle_fr": "Pendant l'audit gratuit, nous regardons vos process, vérifions que vos logiciels ont une API et vous disons si n8n est le bon outil, ou non.",
-      "subtitle_en": "During the free 45-minute audit, we look at your processes, check that your software has an API and tell you whether n8n is the right tool, or not.",
-      "buttons": [
+      "type": "related-cards-band",
+      "background": "paper",
+      "kicker_fr": "§ Pour aller plus loin",
+      "kicker_en": "§ Further reading",
+      "cards": [
         {
-          "label_fr": "Réserver l'audit gratuit →",
-          "label_en": "Book the free audit →",
-          "href": "/contact?offer=audit-ia-pme&intent=audit",
-          "variant": "primary"
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Le guide n8n pour PME : prix, coût complet et questions à poser",
+          "title_en": "The n8n guide for SMEs: price, full cost and questions to ask",
+          "lead_fr": "Ce que n8n facture, les postes de coût et les cinq questions à poser à une agence avant de signer.",
+          "lead_en": "What n8n bills for, the cost items and the five questions to ask an agency before signing.",
+          "href": "/ressources/guides/n8n-prix#questions-agence-n8n"
         },
         {
-          "label_fr": "Automatisation des processus",
-          "label_en": "Process automation",
-          "href": "/services/automatisations",
-          "variant": "ghost"
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Installer n8n, puis choisir ses premiers workflows",
+          "title_en": "Installing n8n, then choosing your first workflows",
+          "lead_fr": "Docker, mises à jour, cinq workflows courants en PME et les cas où n8n n'est pas le bon choix.",
+          "lead_en": "Docker, updates, five common SME workflows and the cases where n8n is not the right choice.",
+          "href": "/ressources/guides/installer-n8n#workflows-n8n-courants"
+        },
+        {
+          "kicker_fr": "Comparatif",
+          "kicker_en": "Comparison",
+          "title_fr": "n8n vs Make : lequel choisir",
+          "title_en": "n8n vs Make: which to choose",
+          "lead_fr": "Un tableau de critères et un verdict par situation.",
+          "lead_en": "A table of criteria and a verdict per situation.",
+          "href": "/ressources/comparatifs/n8n-vs-make"
         }
       ]
+    },
+    {
+      "type": "cta-final",
+      "background": "ink",
+      "h2_fr": "Un premier workflow n8n testé en quelques semaines, sur votre serveur.",
+      "h2_en": "A first n8n workflow tested within weeks, on your server.",
+      "body_fr": "Nous regardons vos process, vérifions que vos logiciels ont une API et vous disons si n8n est le bon outil, ou non.",
+      "body_en": "We look at your processes, check that your software has an API and tell you whether n8n is the right tool, or not.",
+      "reassurance_fr": "45 minutes en visio, sans engagement, cartographie écrite à la sortie.",
+      "reassurance_en": "45 minutes by video call, no commitment, a written task map at the end.",
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Automatisation des processus",
+        "label_en": "Process automation",
+        "href": "/services/automatisations",
+        "variant": "ghost"
+      }
     }
   ]
 }

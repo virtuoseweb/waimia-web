@@ -1,0 +1,88 @@
+# Exclusions du désaveu waimia.com, une ligne par domaine : domaine | groupe | raison | présent dans l'export 42 (oui/non)
+# Données : export Semrush Backlink Audit du 01/12/2026 (42-smr-refdomains-waimia.csv, 1 702 domaines).
+# 11 exclusions présentes dans l'export (donc retirées de disavow-waimia.txt) ;
+# 72 exclusions préventives, absentes de l'export : elles protègent la liste si l'export est rejoué.
+# La liste des 44 non toxiques du Backlink Audit n'est pas exportée nominativement : Simon relit cette liste avant tout envoi.
+desangles-peinture.com | Client (src/content/cases) | domaine d'un client de la page cas (src/content/cases/desangles-peinture.json) | oui
+cal.com | K.5.4 non toxique nommé | un des 3 domaines non toxiques nommés par le Backlink Audit (K.5.4) | oui
+francenum.gouv.fr | K.5.4 non toxique nommé | un des 3 domaines non toxiques nommés par le Backlink Audit (K.5.4) | oui
+oupi.com | K.5.4 non toxique nommé | un des 3 domaines non toxiques nommés par le Backlink Audit (K.5.4) | oui
+adresse-ip.fr | Lecture manuelle : site réel | site réel et actif (titre lu le 10/12/2026) ; le lien source est absent de l'export Semrush des backlinks, donc non jugé : à relire par Simon avant tout envoi | oui
+aiautomationdb.com | Lecture manuelle : site réel | site réel et actif (titre lu le 10/12/2026) ; le lien source est absent de l'export Semrush des backlinks, donc non jugé : à relire par Simon avant tout envoi | oui
+heralded.ai | Lecture manuelle : site réel | site réel et actif (titre lu le 10/12/2026) ; le lien source est absent de l'export Semrush des backlinks, donc non jugé : à relire par Simon avant tout envoi | oui
+ideajury.io | Lecture manuelle : site réel | site réel et actif (titre lu le 10/12/2026) ; le lien source est absent de l'export Semrush des backlinks, donc non jugé : à relire par Simon avant tout envoi | oui
+karib2i.com | Lecture manuelle : site réel | site réel et actif (titre lu le 10/12/2026) ; le lien source est absent de l'export Semrush des backlinks, donc non jugé : à relire par Simon avant tout envoi | oui
+propul.group | Lecture manuelle : site réel | site réel et actif (titre lu le 10/12/2026) ; le lien source est absent de l'export Semrush des backlinks, donc non jugé : à relire par Simon avant tout envoi | oui
+virtuoseweb.fr | Propre domaine | domaine de Waimia / VirtuoseWeb, liens de Simon (28 liens, site de l'agence) | oui
+airess.net | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+amploi.fr | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+balzeo.com | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+browxprofessionnel.com | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+createca.free.fr | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+inboundvalue.com | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+lescarnetsdemontpellier.fr | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+sprinkable.com | Client (src/content/cases) | domaine d'un client ou projet des cas (src/content/cases) | non
+facebook.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+github.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+github.io | Grande plateforme | grande plateforme : ne jamais désavouer | non
+google.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+instagram.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+linkedin.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+medium.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+notion.so | Grande plateforme | grande plateforme : ne jamais désavouer | non
+openai.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+pinterest.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+quora.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+reddit.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+twitter.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+vercel.app | Grande plateforme | grande plateforme : ne jamais désavouer | non
+vercel.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+wikipedia.org | Grande plateforme | grande plateforme : ne jamais désavouer | non
+x.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+youtube.com | Grande plateforme | grande plateforme : ne jamais désavouer | non
+actu.fr | K.5.3 Bordeaux et French Tech | prospect de lien éditorial K.5.3 | non
+ccibusiness.fr | K.5.3 Bordeaux et French Tech | prospect de lien éditorial K.5.3 | non
+credit-agricole.com | K.5.3 Bordeaux et French Tech | prospect de lien éditorial K.5.3 | non
+frenchtechbordeaux.com | K.5.3 Bordeaux et French Tech | prospect de lien éditorial K.5.3 | non
+info.gouv.fr | K.5.3 Bordeaux et French Tech | prospect de lien éditorial K.5.3 | non
+abondance.com | K.5.3 SEO/GEO francophone | prospect de lien éditorial K.5.3 | non
+commentcamarche.net | K.5.3 SEO/GEO francophone | prospect de lien éditorial K.5.3 | non
+leptidigital.fr | K.5.3 SEO/GEO francophone | prospect de lien éditorial K.5.3 | non
+semrush.com | K.5.3 SEO/GEO francophone | prospect de lien éditorial K.5.3 | non
+airagent.fr | K.5.3 annuaires B2B qualifiés | prospect de lien éditorial K.5.3 | non
+crunchbase.com | K.5.3 annuaires B2B qualifiés | prospect de lien éditorial K.5.3 | non
+gowork.fr | K.5.3 annuaires B2B qualifiés | prospect de lien éditorial K.5.3 | non
+pitchbook.com | K.5.3 annuaires B2B qualifiés | prospect de lien éditorial K.5.3 | non
+sortlist.fr | K.5.3 annuaires B2B qualifiés | prospect de lien éditorial K.5.3 | non
+theorg.com | K.5.3 annuaires B2B qualifiés | prospect de lien éditorial K.5.3 | non
+welcometothejungle.com | K.5.3 annuaires B2B qualifiés | prospect de lien éditorial K.5.3 | non
+ac-besancon.fr | K.5.3 formation et institutions | prospect de lien éditorial K.5.3 | non
+numeum.fr | K.5.3 formation et institutions | prospect de lien éditorial K.5.3 | non
+openclassrooms.com | K.5.3 formation et institutions | prospect de lien éditorial K.5.3 | non
+the-intelligence-academy.com | K.5.3 formation et institutions | prospect de lien éditorial K.5.3 | non
+blogdumoderateur.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+briefia.fr | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+decisionia.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+frenchweb.fr | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+futura-sciences.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+hackceleration.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+journaldugeek.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+lafabriquedunet.be | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+lafabriquedunet.fr | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+lemondeinformatique.fr | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+lespepitestech.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+maddyness.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+numerama.com | K.5.3 médias tech et startups | prospect de lien éditorial K.5.3 | non
+beehiiv.com | K.5.3 newsletters | prospect de lien éditorial K.5.3 | non
+substack.com | K.5.3 newsletters | prospect de lien éditorial K.5.3 | non
+ausha.co | K.5.3 podcasts | prospect de lien éditorial K.5.3 | non
+gdiy.fr | K.5.3 podcasts | prospect de lien éditorial K.5.3 | non
+podcast.fr | K.5.3 podcasts | prospect de lien éditorial K.5.3 | non
+podscan.fm | K.5.3 podcasts | prospect de lien éditorial K.5.3 | non
+anthropic.com | K.5.3 écosystème Claude | prospect de lien éditorial K.5.3 | non
+claude.com | K.5.3 écosystème Claude | prospect de lien éditorial K.5.3 | non
+impli.fr | Liste OPSC (suite de K.5.4) | domaine proposé par les idées de liens OPSC (K.5.4) | non
+juwa.co | Liste OPSC (suite de K.5.4) | domaine proposé par les idées de liens OPSC (K.5.4) | non
+koino.fr | Liste OPSC (suite de K.5.4) | domaine proposé par les idées de liens OPSC (K.5.4) | non
+onyri-strategy.com | Liste OPSC (suite de K.5.4) | domaine proposé par les idées de liens OPSC (K.5.4) | non
+sparkier.io | Liste OPSC (suite de K.5.4) | domaine proposé par les idées de liens OPSC (K.5.4) | non

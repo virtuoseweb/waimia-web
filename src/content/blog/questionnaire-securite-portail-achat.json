@@ -1,0 +1,227 @@
+{
+  "title_fr": "Questionnaire de sécurité dans un portail fournisseur : préparer ses réponses hors du portail",
+  "title_en": "Security questionnaires in a supplier portal: prepare your answers outside the portal",
+  "seoTitle_fr": "Questionnaire sécurité portail fournisseur : la méthode",
+  "seoTitle_en": "Security questionnaire in a supplier portal: method",
+  "h1_fr": "Questionnaire de sécurité dans un portail fournisseur : préparer ses réponses hors du portail",
+  "h1_en": "Security questionnaires in a supplier portal: prepare your answers outside the portal",
+  "description_fr": "Ariba, Coupa, CyberVadis : exporter le questionnaire de sécurité du client, préparer les réponses avec l'IA hors du portail, puis les recoller sans perte.",
+  "description_en": "Ariba, Coupa, CyberVadis: export the customer's security questionnaire, prepare answers with AI outside the portal, then put them back without losses.",
+  "excerpt_fr": "Ce que SAP Ariba, Coupa et CyberVadis permettent vraiment (export, import, pièces jointes), la méthode en sept étapes, la consigne à ajouter pour respecter le format du portail, et pourquoi ne pas y lâcher un agent IA.",
+  "excerpt_en": "What SAP Ariba, Coupa and CyberVadis actually allow (export, import, attachments), the seven-step method, the prompt to add to respect the portal's format, and why not to let an AI agent loose in it.",
+  "publishedAt": "2026-12-11",
+  "updatedAt": "2026-12-11",
+  "editorialType": "Tutorial",
+  "type": "post",
+  "author": "simon-beros",
+  "category": "conformite",
+  "tags": [
+    "cybersecurite",
+    "questionnaire-securite",
+    "nis2",
+    "fournisseurs",
+    "achats"
+  ],
+  "readingTime": 8,
+  "lead_magnet": "charte-ia-entreprise",
+  "relatedPosts": [
+    "questionnaire-securite-ia",
+    "ai-caiq-questionnaire-ia",
+    "acces-agent-ia-identifiants-pme"
+  ],
+  "slug": "questionnaire-securite-portail-achat",
+  "sources": [
+    {
+      "name": "SAP, « Participating in Sourcing Events » (SAP Ariba Sourcing for suppliers, version 2511), lu le 11 décembre 2026",
+      "url": "https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf",
+      "type": "enterprise"
+    },
+    {
+      "name": "SAP, « Event Management Guide » (version 2608), lu le 11 décembre 2026",
+      "url": "https://help.sap.com/doc/7a3fa99980684edebfea9d6cdfe16b71/2608/en-US/EventManagement.pdf",
+      "type": "enterprise"
+    },
+    {
+      "name": "Coupa, « Participate in a Sourcing Event », lu le 11 décembre 2026",
+      "url": "https://compass.coupa.com/en-us/products/product-documentation/supplier-resources/for-suppliers/coupa-supplier-portal/set-up-the-csp/sourcing/participate-in-a-sourcing-event",
+      "type": "enterprise"
+    },
+    {
+      "name": "Coupa, « Information requests », lu le 11 décembre 2026",
+      "url": "https://docs.coupa.com/en/supplier-documentation/coupa-for-suppliers/the-coupa-supplier-portal-or-csp/features-and-processes-in-the-coupa-supplier-portal/information-requests",
+      "type": "enterprise"
+    },
+    {
+      "name": "John Lewis, « A Supplier's Guide to Completing a Risk Assessment Questionnaire in Coupa », lu le 11 décembre 2026",
+      "url": "https://www.jlpsuppliers.com/content/dam/jlpsup/pdfs/A%20Supplier%E2%80%99s%20Guide%20to%20Completing%20a%20Risk%20Assessment%20Questionnaire%20in%20Coupa.pdf",
+      "type": "enterprise"
+    },
+    {
+      "name": "Singapore University of Social Sciences, guide fournisseur Coupa Supplier Portal, lu le 11 décembre 2026",
+      "url": "https://www.suss.edu.sg/docs/default-source/dept_f-b-p/procurement/suss-coupa-supplier-portal-(csp)-guidef612ae9403564b068206a6d44dab1562.pdf?sfvrsn=5344e5f0_2",
+      "type": "university"
+    },
+    {
+      "name": "Ingka (IKEA), « How to reply to Questionnaires in SAP Ariba », lu le 11 décembre 2026",
+      "url": "https://assets.site.ingka.com/ingka-old/wp-content/uploads/2025/11/How-to-reply-to-Questionnaires-in-SAP-Ariba-as-an-Ingka-Supplier.pdf",
+      "type": "enterprise"
+    },
+    {
+      "name": "CyberVadis, « What does the assessment process look like? », lu le 11 décembre 2026",
+      "url": "https://help.cybervadis.com/en/articles/15304479-what-does-the-assessment-process-look-like",
+      "type": "enterprise"
+    },
+    {
+      "name": "CyberVadis, « Tips before you start: how to prepare for the assessment », lu le 11 décembre 2026",
+      "url": "https://help.cybervadis.com/en/articles/15328057-tips-before-you-start-how-to-prepare-for-the-assessment",
+      "type": "enterprise"
+    },
+    {
+      "name": "CyberVadis, « Your scorecard is published: what happens now? », lu le 11 décembre 2026",
+      "url": "https://help.cybervadis.com/en/articles/15483140-your-scorecard-is-published-what-happens-now",
+      "type": "enterprise"
+    },
+    {
+      "name": "ANSSI, page « La directive NIS 2 », lu le 11 décembre 2026",
+      "url": "https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/directives-nis-nis2-et-dispositif-saiv/directive-nis-2/",
+      "type": "state"
+    },
+    {
+      "name": "ANSSI, Guide d'hygiène informatique, lu le 11 décembre 2026",
+      "url": "https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique",
+      "type": "state"
+    },
+    {
+      "name": "Ayi Nedjimi Consultants, « Comment répondre au questionnaire cybersécurité fournisseur », lu le 11 décembre 2026",
+      "url": "https://ayinedjimi-consultants.fr/articles/repondre-questionnaire-fournisseur-cyber-nis2-guide",
+      "type": "enterprise"
+    },
+    {
+      "name": "ANSSI, Référentiel Cyber France (ReCyF), version 2.5 du 17 mars 2026, lu le 11 décembre 2026",
+      "url": "https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf",
+      "type": "state"
+    }
+  ],
+  "faq_fr": [
+    {
+      "q": "Peut-on remplir un questionnaire SAP Ariba dans Excel ?",
+      "a": "Oui, quand le questionnaire fait partie d'un événement Ariba : le bouton « Download Content » exporte les questions dans un fichier Excel, et « Excel Import » recharge les réponses. Selon SAP, les valeurs importées écrasent ce qui était déjà enregistré, et seules les questions visibles sont exportées : réexportez après le premier import pour voir les questions conditionnelles."
+    },
+    {
+      "q": "Les pièces jointes passent-elles par l'import Excel ?",
+      "a": "Non. SAP précise que l'import n'est pas prévu pour ajouter des pièces jointes, et les guides Coupa demandent de les déposer dans Coupa, pas dans Excel. Notez dans votre fichier de travail quel document va sous quelle question, et déposez-les à la main après l'import."
+    },
+    {
+      "q": "Que répondre quand on n'a pas la mesure demandée ?",
+      "a": "Répondez « non », ou « partiel », avec la date à laquelle la mesure sera en place si elle est décidée. Un « oui » sur une mesure en projet devient un engagement que l'acheteur peut vérifier. Un « non » daté se discute ; un « oui » faux se découvre à l'audit."
+    },
+    {
+      "q": "Le ReCyF de l'ANSSI est-il le questionnaire que mon client va m'envoyer ?",
+      "a": "Non. Le ReCyF est le référentiel de l'ANSSI qui liste les mesures recommandées aux entités essentielles et importantes pour atteindre les objectifs de sécurité de NIS 2. Votre client enverra son propre questionnaire ; lire l'objectif 3 du ReCyF, « Maîtrise de l'écosystème », vous aide seulement à comprendre ce qu'il cherche à prouver."
+    },
+    {
+      "q": "Combien de temps prévoir pour une évaluation CyberVadis ?",
+      "a": "Selon l'aide de CyberVadis, la saisie doit être soumise dans les 20 jours suivant l'ouverture de l'accès, sauf échéance convenue avec le client, et prend deux à trois jours quand les documents sont prêts. La vérification par les analystes dure ensuite trois à six semaines."
+    },
+    {
+      "q": "Qui doit répondre dans l'entreprise ?",
+      "a": "Une personne tient le fichier et soumet, mais chaque domaine est validé par celui qui le connaît : l'informatique pour les accès et les sauvegardes, la direction pour les engagements contractuels, le détenteur du certificat pour les certifications. Coupa Risk Assess et CyberVadis permettent d'inviter ou de déléguer à des collègues."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Can a SAP Ariba questionnaire be filled in Excel?",
+      "a": "Yes, when the questionnaire is part of an Ariba event: the \"Download Content\" button exports the questions to an Excel file, and \"Excel Import\" loads the answers back. According to SAP, imported values overwrite what was already saved, and only visible questions are exported: export again after the first import to see conditional questions."
+    },
+    {
+      "q": "Do attachments go through the Excel import?",
+      "a": "No. SAP states that the import is not intended for adding attachments, and Coupa guides ask for them to be uploaded in Coupa, not in Excel. Note in your working file which document goes under which question, and upload them by hand after the import."
+    },
+    {
+      "q": "What should you answer when you do not have the requested measure?",
+      "a": "Answer \"no\", or \"partial\", with the date the measure will be in place if it has been decided. A \"yes\" on a planned measure becomes a commitment the buyer can check. A dated \"no\" can be discussed; a false \"yes\" comes out at audit."
+    },
+    {
+      "q": "Is ANSSI's ReCyF the questionnaire my customer will send?",
+      "a": "No. ReCyF is ANSSI's framework listing the measures recommended to essential and important entities to meet NIS 2 security objectives. Your customer will send its own questionnaire; reading ReCyF objective 3, control of the ecosystem, only helps you understand what it needs to prove."
+    },
+    {
+      "q": "How long should a CyberVadis assessment take?",
+      "a": "According to CyberVadis's help centre, the questionnaire must be submitted within 20 days of access opening, unless a deadline was agreed with the customer, and takes two to three days when documents are ready. Analyst verification then takes three to six weeks."
+    },
+    {
+      "q": "Who should answer in the company?",
+      "a": "One person owns the file and submits, but each domain is approved by whoever knows it: IT for access and backups, management for contractual commitments, the certificate holder for certifications. Coupa Risk Assess and CyberVadis let you invite or delegate to colleagues."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "en-bref",
+      "text": "En bref"
+    },
+    {
+      "depth": 2,
+      "slug": "definitions",
+      "text": "Portail fournisseur, réponse hors ligne, bibliothèque de réponses"
+    },
+    {
+      "depth": 2,
+      "slug": "ce-que-permettent-les-portails",
+      "text": "Ce que les portails permettent vraiment"
+    },
+    {
+      "depth": 2,
+      "slug": "pourquoi-hors-du-portail",
+      "text": "Pourquoi je fais préparer les réponses hors du portail"
+    },
+    {
+      "depth": 2,
+      "slug": "methode",
+      "text": "La méthode en sept étapes"
+    },
+    {
+      "depth": 2,
+      "slug": "consigne",
+      "text": "La consigne à ajouter pour un questionnaire de portail"
+    },
+    {
+      "depth": 2,
+      "slug": "agent-dans-le-portail",
+      "text": "Faut-il confier le portail à un agent IA ?"
+    },
+    {
+      "depth": 2,
+      "slug": "cybervadis",
+      "text": "CyberVadis : des analystes vérifient vos preuves"
+    },
+    {
+      "depth": 2,
+      "slug": "recyf",
+      "text": "Le ReCyF de l'ANSSI n'est pas un questionnaire fournisseur"
+    },
+    {
+      "depth": 2,
+      "slug": "ne-le-faites-pas",
+      "text": "Ne le faites pas si"
+    },
+    {
+      "depth": 2,
+      "slug": "usages-ia",
+      "text": "Si le client vous interroge aussi sur vos usages de l'IA"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"en-bref\">En bref</h2>\n<p>Quand le questionnaire de sécurité d'un client arrive dans un portail fournisseur (SAP Ariba, Coupa, CyberVadis), ne répondez pas directement dans le portail. Sortez les questions dans un fichier de travail, préparez et faites valider les réponses hors ligne, avec l'IA si vous voulez, puis recollez-les en une seule fois et déposez les pièces jointes à la main. Le portail sert à soumettre, pas à rédiger.</p>\n<p>Coupa coupe les sessions inactives et perd une réponse non enregistrée. Chez Ariba, un fichier importé écrase ce qui avait été saisi à l'écran. Et les bonnes réponses viennent de plusieurs personnes (l'informatique, la direction, celui qui détient le certificat), alors que le compte du portail est au nom d'une seule. Gardez une règle en tête du début à la fin : un « oui » sur un chiffrement ou un test d'intrusion qui n'existe pas devient un engagement de votre entreprise. La consigne générale pour répondre avec Claude ou ChatGPT est dans <a href=\"/blog/questionnaire-securite-ia\">notre article sur le questionnaire de sécurité client</a> ; elle vaut aussi pour un portail.</p>\n\n<h2 id=\"definitions\">Portail fournisseur, réponse hors ligne, bibliothèque de réponses</h2>\n<p>Un <strong>portail fournisseur</strong> est l'application de l'acheteur dans laquelle ses fournisseurs créent un compte pour recevoir ses demandes : appels d'offres, fiches de référencement, questionnaires de risque. Le compte et les règles appartiennent au client, pas à vous.</p>\n<p>Une <strong>réponse hors ligne</strong> est une réponse préparée dans un tableur exporté du portail, puis réimportée. SAP la prévoit explicitement : « You can export (download) and import event data to and from a Microsoft Excel spreadsheet. You can use this feature to create offline responses and bids » (<a href=\"https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf\">guide SAP Ariba Sourcing pour les fournisseurs</a>).</p>\n<p>Une <strong>bibliothèque de réponses</strong> est le fichier où vous gardez chaque réponse validée, avec sa source, sa date et la personne qui l'a validée, pour la reprendre au client suivant. Si le même client vous interroge aussi sur vos usages de l'IA, le cadre est dans <a href=\"/blog/ai-act-pme-utilisatrice-ia\">notre guide de l'AI Act pour une PME utilisatrice</a>.</p>\n\n<h2 id=\"ce-que-permettent-les-portails\">Ce que les portails permettent vraiment</h2>\n<table><caption>Questionnaires dans les portails fournisseurs : export, import et pièges documentés</caption><thead><tr><th scope=\"col\">Portail</th><th scope=\"col\">Sortir les questions</th><th scope=\"col\">Recoller les réponses</th><th scope=\"col\">Pièces jointes</th><th scope=\"col\">Piège documenté</th></tr></thead><tbody>\n<tr><td><a href=\"https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf\">SAP Ariba Sourcing</a> (événements, questionnaires)</td><td>Bouton « Download Content » : un fichier Excel, une feuille par section</td><td>Bouton « Excel Import »</td><td>Pas par l'import : à déposer question par question</td><td>Les valeurs importées « overwrite and delete » ce qui était déjà enregistré ; seules les questions visibles sont exportées</td></tr>\n<tr><td><a href=\"https://compass.coupa.com/en-us/products/product-documentation/supplier-resources/for-suppliers/coupa-supplier-portal/set-up-the-csp/sourcing/participate-in-a-sourcing-event\">Coupa Sourcing</a> (événement avec questionnaires)</td><td>« Edit response » puis « Export to Excel » ; les questionnaires sont dans le deuxième onglet</td><td>« Import from Excel », avec un fichier au nom identique à l'original</td><td>Dans Coupa, pas dans Excel ; fichiers .zip refusés</td><td>Une réponse non enregistrée est perdue en changeant de section</td></tr>\n<tr><td><a href=\"https://www.jlpsuppliers.com/content/dam/jlpsup/pdfs/A%20Supplier%E2%80%99s%20Guide%20to%20Completing%20a%20Risk%20Assessment%20Questionnaire%20in%20Coupa.pdf\">Coupa Risk Assess</a> (évaluation de risque fournisseur)</td><td>Boutons « Export » et « Import » présents</td><td>Selon le client : John Lewis, par exemple, demande de ne pas les utiliser</td><td>Par le commentaire de chaque question</td><td>Déconnexion après inactivité ; la soumission demande d'accepter que les informations sont exactes</td></tr>\n<tr><td><a href=\"https://help.cybervadis.com/en/articles/15304479-what-does-the-assessment-process-look-like\">CyberVadis</a> (évaluation vérifiée par analyste)</td><td>Questionnaire personnalisé selon vos réponses de qualification, rempli en ligne</td><td>Saisie en ligne, enregistrement automatique</td><td>Une preuve attendue pour chaque réponse</td><td>Le questionnaire de qualification est verrouillé une fois soumis</td></tr>\n</tbody></table>\n<p>Chaque acheteur configure son portail : ce que vous voyez peut différer, et les consignes de votre client passent avant tout le reste.</p>\n\n<h2 id=\"pourquoi-hors-du-portail\">Pourquoi je fais préparer les réponses hors du portail</h2>\n<p>Le portail est un mauvais atelier. Le guide de John Lewis prévient que Coupa « will time you out » et recommande d'enregistrer souvent. Le compte est nominatif, alors que les réponses sur les sauvegardes, les accès ou l'assurance cyber viennent de personnes différentes. Et chez Ariba, une question qui dépend d'une autre n'apparaît qu'une fois la première remplie : SAP écrit que « more content may become visible after you import your updated spreadsheet back into the event ».</p>\n<p>Le fichier de travail circule entre les bonnes personnes et garde la trace de qui a validé quoi. Il alimente ensuite votre bibliothèque. C'est aussi le seul endroit où l'IA peut vous aider sans que vous lui ouvriez le compte du client.</p>\n\n<h2 id=\"methode\">La méthode en sept étapes</h2>\n<p>Une remarque avant de commencer. Si vous n'avez aucune politique écrite (sauvegardes, accès, mots de passe, gestion des incidents), l'IA ne remplira rien d'utile : elle écrira « à confirmer » presque partout. Le vrai travail est alors d'écrire ces quelques pages, courtes et vraies, à partir de ce que vous faites déjà ; le <a href=\"https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique\">guide d'hygiène informatique de l'ANSSI</a> sert de liste de contrôle. Ce temps-là ne se perd pas : il sert à tous les clients suivants.</p>\n<ol>\n<li>Faites l'inventaire avant d'écrire. Date limite, nombre de sections, questions à choix imposés, questions qui demandent une pièce jointe, consignes du client sur l'import. Chez CyberVadis, l'aide indique un délai de 20 jours après l'ouverture de l'accès, sauf échéance convenue avec le client.</li>\n<li>Sortez les questions. Ariba : « Download Content ». Coupa Sourcing : « Export to Excel ». Sans export, copiez chaque section dans votre fichier, avec le libellé exact et la liste des valeurs proposées.</li>\n<li>Montez le fichier de travail. Une ligne par question, avec ces colonnes : identifiant du portail, question, valeurs permises, limite de caractères, réponse proposée, document source, statut (« validé », « à confirmer », « non »), propriétaire, pièce jointe à déposer.</li>\n<li>Faites pré-remplir à partir de vos documents, dans un projet Claude Team ou Enterprise, ou ChatGPT Business (prix comparés dans <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">notre tableau des offres d'équipe</a>), avec vos politiques et vos anciens questionnaires validés, et la consigne plus bas. L'assistant ne voit que le fichier, jamais le portail.</li>\n<li>Faites valider par domaine. Le responsable informatique pour les accès et les sauvegardes, la direction pour les délais de notification et les engagements contractuels, celui qui détient le certificat pour les certifications.</li>\n<li>Recollez en une fois. Importez le fichier avant de saisir quoi que ce soit à l'écran, puisque l'import écrase. Réexportez ensuite chez Ariba pour faire apparaître les questions conditionnelles, traitez-les, réimportez. Déposez enfin les pièces jointes une à une, en relisant le commentaire qui les accompagne.</li>\n<li>Gardez ce que vous avez soumis. Un export ou une impression de la réponse envoyée, daté, rangé avec le questionnaire d'origine. Les réponses validées entrent dans la bibliothèque, avec le nom du client et la date.</li>\n</ol>\n<p>Quand la réponse honnête est « non », écrivez-le, avec la date à laquelle la mesure sera en place si elle est décidée. Un « non » daté se discute avec l'acheteur ; un « oui » faux se découvre à l'audit.</p>\n\n<h2 id=\"consigne\">La consigne à ajouter pour un questionnaire de portail</h2>\n<p>Elle complète la consigne générale de <a href=\"/blog/questionnaire-securite-ia\">notre article sur le questionnaire de sécurité</a>, qui oblige l'assistant à citer sa source et à écrire « à confirmer » quand il ne trouve rien. Ce qui s'ajoute, c'est le respect du format du portail, sinon l'import échoue ou, pire, passe avec des valeurs fausses.</p>\n<blockquote><p>Le fichier joint est exporté du portail de notre client. Ne modifie ni l'ordre des lignes, ni les colonnes d'identifiant, ni les libellés des questions. Pour chaque question, réponds uniquement avec une des valeurs de la colonne « valeurs permises » quand elle est remplie, écrite exactement comme dans la liste. Respecte la limite de caractères de la colonne « limite ». Quand plusieurs valeurs sont autorisées, sépare-les par une barre verticale. Si la réponse demande un document, écris le nom du document dans « pièce jointe à déposer » et ne résume pas son contenu dans la réponse. Si aucun de nos documents ne permet de répondre, écris « à confirmer » et laisse la valeur vide.</p></blockquote>\n<p>La barre verticale est le séparateur que SAP demande pour les questions à valeurs multiples dans un fichier d'import Ariba. Vérifiez dans le portail de votre client ce qu'il attend, et adaptez la consigne.</p>\n\n<h2 id=\"agent-dans-le-portail\">Faut-il confier le portail à un agent IA ?</h2>\n<p>Non. Un agent qui navigue dans le portail à votre place doit utiliser votre session, donc vos identifiants, sur une application qui appartient à votre client. Et la soumission vaut déclaration : chez Coupa Risk Assess, le fournisseur doit accepter que les informations fournies sont exactes avant d'envoyer. Je ne laisse pas un agent cliquer sur ce bouton-là.</p>\n<p>Le gain serait d'ailleurs faible : le temps passe à trouver la bonne réponse et à la faire valider, beaucoup plus qu'à la saisir. L'IA y aide hors du portail, sans compte partagé. Si l'idée d'un agent avec accès revient chez vous, les règles que j'applique sont dans <a href=\"/blog/acces-agent-ia-identifiants-pme\">notre article sur les accès et identifiants d'un agent IA</a>.</p>\n\n<h2 id=\"cybervadis\">CyberVadis : des analystes vérifient vos preuves</h2>\n<p>CyberVadis fonctionne autrement que les portails d'achat. Des analystes vérifient vos réponses et vos preuves, puis publient une fiche de score que vous pouvez partager avec d'autres clients. Selon son <a href=\"https://help.cybervadis.com/en/articles/15328057-tips-before-you-start-how-to-prepare-for-the-assessment\">aide aux fournisseurs</a>, chaque réponse demande une preuve, il faut compter deux à trois jours de saisie quand les documents sont prêts, puis trois à six semaines de vérification.</p>\n<p>Le questionnaire de qualification décide des questions suivantes et ne se modifie plus après soumission : remplissez-le avec votre informatique, pas seul. Et l'aide indique qu'un abonnement actif est nécessaire pour accéder à la fiche de score et la partager (<a href=\"https://help.cybervadis.com/en/articles/15483140-your-scorecard-is-published-what-happens-now\">après la publication de la fiche</a>) : demandez à votre client qui le paie avant de commencer.</p>\n\n<h2 id=\"recyf\">Le ReCyF de l'ANSSI n'est pas un questionnaire fournisseur</h2>\n<p>Le guide d'<a href=\"https://ayinedjimi-consultants.fr/articles/repondre-questionnaire-fournisseur-cyber-nis2-guide\">Ayi Nedjimi Consultants</a> présente le Référentiel Cyber France (ReCyF) comme le questionnaire standard que les entités essentielles envoient à leurs fournisseurs. L'ANSSI le décrit autrement : un référentiel, diffusé comme document de travail, qui liste les mesures recommandées pour atteindre les objectifs de sécurité que NIS 2 fixe aux entités essentielles et importantes elles-mêmes (<a href=\"https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/directives-nis-nis2-et-dispositif-saiv/directive-nis-2/\">page NIS 2 de l'ANSSI</a>, <a href=\"https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf\">ReCyF v2.5</a>). Son objectif 3, « Maîtrise de l'écosystème », explique pourquoi votre client vous interroge ; ses mesures vous disent quels documents préparer. Le questionnaire, lui, viendra du client, dans son portail.</p>\n\n<h2 id=\"ne-le-faites-pas\">Ne le faites pas si</h2>\n<p>Ne passez pas par l'export et l'import si votre client l'interdit dans ses instructions. Ne recollez pas un fichier sur une réponse déjà commencée à l'écran sans l'avoir exportée d'abord, vous perdriez ce qui y était. Et ne confiez pas le questionnaire à l'IA tant que vous n'avez aucun document écrit : écrivez d'abord vos politiques, même courtes.</p>\n\n<h2 id=\"usages-ia\">Si le client vous interroge aussi sur vos usages de l'IA</h2>\n<p>De plus en plus de questionnaires ajoutent une section sur l'IA. Celui de la Cloud Security Alliance consacré aux systèmes d'IA est décrit dans <a href=\"/blog/ai-caiq-questionnaire-ia\">notre article sur l'AI-CAIQ</a>, et vos règles internes peuvent partir de <a href=\"/ressources/outils/charte-ia-entreprise\">notre modèle gratuit de charte d'usage de l'IA</a>. Quand ce sont les documents sources qui manquent, <a href=\"/conformite-ia\">notre accompagnement conformité IA et RGPD</a> les écrit avec vous ; l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> commence par l'inventaire de ce que vous avez déjà.</p>",
+      "html_en": "<h2 id=\"en-bref\">In short</h2>\n<p>When a customer's security questionnaire arrives in a supplier portal (SAP Ariba, Coupa, CyberVadis), do not answer directly in the portal. Take the questions out into a working file, prepare and approve the answers offline, with AI if you like, then paste them back in one go and upload attachments by hand. The portal is for submitting, not for writing.</p>\n<p>Coupa ends inactive sessions and loses an unsaved answer. In Ariba, an imported file overwrites what had been typed on screen. And the right answers come from several people (IT, management, whoever holds the certificate), while the portal account is in one person's name. Keep one rule in mind throughout: a \"yes\" on encryption or a penetration test that does not exist becomes a commitment of your company. The general prompt for answering with Claude or ChatGPT is in <a href=\"/blog/questionnaire-securite-ia\">our article on customer security questionnaires</a>; it also applies to a portal.</p>\n\n<h2 id=\"definitions\">Supplier portal, offline response, answer library</h2>\n<p>A <strong>supplier portal</strong> is the buyer's application in which suppliers create an account to receive its requests: tenders, onboarding forms, risk questionnaires. The account and the rules belong to the customer, not to you.</p>\n<p>An <strong>offline response</strong> is an answer prepared in a spreadsheet exported from the portal, then imported back. SAP provides for it explicitly: \"You can export (download) and import event data to and from a Microsoft Excel spreadsheet. You can use this feature to create offline responses and bids\" (<a href=\"https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf\">SAP Ariba Sourcing guide for suppliers</a>).</p>\n<p>An <strong>answer library</strong> is the file where you keep every approved answer, with its source, its date and the person who approved it, to reuse it for the next customer. If the same customer also asks about your AI use, the framework is in <a href=\"/blog/ai-act-pme-utilisatrice-ia\">our AI Act guide for SMBs that use AI</a>.</p>\n\n<h2 id=\"ce-que-permettent-les-portails\">What portals actually allow</h2>\n<table><caption>Questionnaires in supplier portals: export, import and documented traps</caption><thead><tr><th scope=\"col\">Portal</th><th scope=\"col\">Getting the questions out</th><th scope=\"col\">Putting answers back</th><th scope=\"col\">Attachments</th><th scope=\"col\">Documented trap</th></tr></thead><tbody>\n<tr><td><a href=\"https://help.sap.com/doc/6788e52005c34f85bb5862bfe9b04b6f/2511/en-US/EventParticipation_1.pdf\">SAP Ariba Sourcing</a> (events, questionnaires)</td><td>\"Download Content\" button: an Excel file, one sheet per section</td><td>\"Excel Import\" button</td><td>Not through the import: upload question by question</td><td>Imported values \"overwrite and delete\" what was already saved; only visible questions are exported</td></tr>\n<tr><td><a href=\"https://compass.coupa.com/en-us/products/product-documentation/supplier-resources/for-suppliers/coupa-supplier-portal/set-up-the-csp/sourcing/participate-in-a-sourcing-event\">Coupa Sourcing</a> (event with questionnaires)</td><td>\"Edit response\" then \"Export to Excel\"; questionnaires are in the second tab</td><td>\"Import from Excel\", with a file named exactly like the original</td><td>In Coupa, not in Excel; .zip files refused</td><td>An unsaved answer is lost when switching sections</td></tr>\n<tr><td><a href=\"https://www.jlpsuppliers.com/content/dam/jlpsup/pdfs/A%20Supplier%E2%80%99s%20Guide%20to%20Completing%20a%20Risk%20Assessment%20Questionnaire%20in%20Coupa.pdf\">Coupa Risk Assess</a> (supplier risk evaluation)</td><td>\"Export\" and \"Import\" buttons present</td><td>Depends on the customer: John Lewis, for example, asks you not to use them</td><td>Through each question's comment</td><td>Time-out after inactivity; submitting requires accepting that the information is accurate</td></tr>\n<tr><td><a href=\"https://help.cybervadis.com/en/articles/15304479-what-does-the-assessment-process-look-like\">CyberVadis</a> (analyst-verified assessment)</td><td>Questionnaire tailored to your qualification answers, filled in online</td><td>Online entry, autosave</td><td>Evidence expected for every answer</td><td>The qualification questionnaire is locked once submitted</td></tr>\n</tbody></table>\n<p>Every buyer configures its own portal: what you see may differ, and your customer's instructions come first.</p>\n\n<h2 id=\"pourquoi-hors-du-portail\">Why I have answers prepared outside the portal</h2>\n<p>A portal is a poor workshop. John Lewis's guide warns that Coupa \"will time you out\" and recommends saving often. The account is personal, while answers on backups, access or cyber insurance come from different people. And in Ariba, a question that depends on another only appears once the first is filled in: SAP writes that \"more content may become visible after you import your updated spreadsheet back into the event\".</p>\n<p>The working file moves between the right people and records who approved what. It then feeds your library. It is also the only place where AI can help without you opening the customer's account to it.</p>\n\n<h2 id=\"methode\">The method in seven steps</h2>\n<p>One remark before starting. If you have no written policy (backups, access, passwords, incident handling), AI will fill in nothing useful: it will write \"to confirm\" almost everywhere. The real work is then to write those few pages, short and true, from what you already do; <a href=\"https://messervices.cyber.gouv.fr/guides/guide-dhygiene-informatique\">ANSSI's IT hygiene guide</a> works as a checklist. That time is not wasted: it serves every following customer.</p>\n<ol>\n<li>Take stock before writing. Deadline, number of sections, fixed-choice questions, questions that require an attachment, the customer's instructions on importing. At CyberVadis, the help centre gives 20 days after access opens, unless a deadline was agreed with the customer.</li>\n<li>Get the questions out. Ariba: \"Download Content\". Coupa Sourcing: \"Export to Excel\". Without an export, copy each section into your file, with the exact wording and the list of allowed values.</li>\n<li>Build the working file. One row per question, with these columns: portal identifier, question, allowed values, character limit, proposed answer, source document, status (\"approved\", \"to confirm\", \"no\"), owner, attachment to upload.</li>\n<li>Have it pre-filled from your documents, in a Claude Team or Enterprise project, or ChatGPT Business (prices compared in <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">our team plans table</a>), with your policies and your previously approved questionnaires, and the prompt below. The assistant only sees the file, never the portal.</li>\n<li>Have it approved by domain. The IT lead for access and backups, management for incident notification times and contractual commitments, whoever holds the certificate for certifications.</li>\n<li>Paste back in one go. Import the file before typing anything on screen, since the import overwrites. In Ariba, export again afterwards to reveal conditional questions, answer them, import again. Finally upload attachments one by one, rereading the comment that goes with each.</li>\n<li>Keep what you submitted. An export or printout of the submitted response, dated, filed with the original questionnaire. Approved answers go into the library, with the customer's name and the date.</li>\n</ol>\n<p>When the honest answer is \"no\", write it, with the date the measure will be in place if it has been decided. A dated \"no\" can be discussed with the buyer; a false \"yes\" comes out at audit.</p>\n\n<h2 id=\"consigne\">The prompt to add for a portal questionnaire</h2>\n<p>It complements the general prompt in <a href=\"/blog/questionnaire-securite-ia\">our article on security questionnaires</a>, which makes the assistant cite its source and write \"to confirm\" when it finds nothing. What it adds is respect for the portal's format; otherwise the import fails or, worse, goes through with wrong values.</p>\n<blockquote><p>The attached file was exported from our customer's portal. Do not change the order of rows, the identifier columns or the question wording. For each question, answer only with one of the values in the \"allowed values\" column when it is filled in, written exactly as in the list. Respect the character limit in the \"limit\" column. When several values are allowed, separate them with a vertical bar. If the answer requires a document, write the document's name in \"attachment to upload\" and do not summarise its content in the answer. If none of our documents allows an answer, write \"to confirm\" and leave the value empty.</p></blockquote>\n<p>The vertical bar is the separator SAP requires for multi-value questions in an Ariba import file. Check what your customer's portal expects, and adapt the prompt.</p>\n\n<h2 id=\"agent-dans-le-portail\">Should an AI agent operate the portal?</h2>\n<p>No. An agent browsing the portal for you has to use your session, so your credentials, on an application that belongs to your customer. And submitting is a declaration: in Coupa Risk Assess, the supplier must accept that the information provided is accurate before sending. I do not let an agent click that button.</p>\n<p>The gain would be small anyway: time goes into finding the right answer and getting it approved, far more than into typing it. AI helps with that outside the portal, without a shared account. If the idea of an agent with access comes back in your company, the rules I apply are in <a href=\"/blog/acces-agent-ia-identifiants-pme\">our article on an AI agent's access and credentials</a>.</p>\n\n<h2 id=\"cybervadis\">CyberVadis: analysts check your evidence</h2>\n<p>CyberVadis works differently from purchasing portals. Analysts check your answers and your evidence, then publish a scorecard you can share with other customers. According to its <a href=\"https://help.cybervadis.com/en/articles/15328057-tips-before-you-start-how-to-prepare-for-the-assessment\">supplier help centre</a>, every answer needs evidence, entry takes two to three days when the documents are ready, then three to six weeks of verification.</p>\n<p>The qualification questionnaire decides which questions follow and cannot be changed after submission: fill it in with your IT people, not alone. And the help centre states that an active subscription is needed to access and share the scorecard (<a href=\"https://help.cybervadis.com/en/articles/15483140-your-scorecard-is-published-what-happens-now\">after the scorecard is published</a>): ask your customer who pays for it before you start.</p>\n\n<h2 id=\"recyf\">ANSSI's ReCyF is not a supplier questionnaire</h2>\n<p>The guide by <a href=\"https://ayinedjimi-consultants.fr/articles/repondre-questionnaire-fournisseur-cyber-nis2-guide\">Ayi Nedjimi Consultants</a> presents the Référentiel Cyber France (ReCyF) as the standard questionnaire essential entities send their suppliers. ANSSI describes it differently: a framework, published as a working document, listing the measures recommended to meet the security objectives NIS 2 sets for essential and important entities themselves (<a href=\"https://cyber.gouv.fr/reglementation/cybersecurite-systemes-dinformation/directives-nis-nis2-et-dispositif-saiv/directive-nis-2/\">ANSSI's NIS 2 page</a>, <a href=\"https://messervices.cyber.gouv.fr/documents-ressources/20260317_NIS_V2_ReCyF_v2.5.pdf\">ReCyF v2.5</a>). Its objective 3, \"Maîtrise de l'écosystème\" (control of the ecosystem), explains why your customer questions you; its measures tell you which documents to prepare. The questionnaire itself will come from the customer, in its portal.</p>\n\n<h2 id=\"ne-le-faites-pas\">Don't do it if</h2>\n<p>Do not use export and import if your customer forbids it in its instructions. Do not import a file over a response already started on screen without exporting it first, or you will lose what was there. And do not hand the questionnaire to AI while you have no written document: write your policies first, even short ones.</p>\n\n<h2 id=\"usages-ia\">If the customer also asks about your AI use</h2>\n<p>More and more questionnaires add a section on AI. The Cloud Security Alliance questionnaire on AI systems is described in <a href=\"/blog/ai-caiq-questionnaire-ia\">our article on AI-CAIQ</a>, and your internal rules can start from <a href=\"/ressources/outils/charte-ia-entreprise\">our free AI usage policy template</a>. When the source documents are what is missing, <a href=\"/conformite-ia\">our AI and GDPR compliance support</a> writes them with you; the <a href=\"/audit-ia-pme\">free AI audit</a> starts with an inventory of what you already have.</p>"
+    }
+  ],
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/questionnaire-securite-guichet-paper.webp",
+    "alt_fr": "Devant un grand guichet bleu grillagé, une personne trie des fiches sur une table à l'écart",
+    "alt_en": "In front of a large grilled blue counter, a person sorts cards on a table set apart",
+    "side": "right"
+  }
+}

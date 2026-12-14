@@ -3,7 +3,7 @@ export const prerender = true;
 
 // Page SSG · /conformite-ia · route EXPLICITE · rendu 100 % composable (miroir de audit-ia-pme.astro).
 // Source = entrée unique getEntry('audits','conformite-ia') (la collection `audits` porte les pages
-// composables de premier niveau servies sous `/<id>`, cf scripts/gen-site-pages.mjs).
+// composables de premier niveau servies sous `/<id>`).
 // JSON sans `sections:` = build throw (anti-orphelin).
 
 import { getEntry } from 'astro:content';

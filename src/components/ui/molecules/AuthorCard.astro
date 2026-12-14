@@ -1,6 +1,6 @@
 ---
 /**
- * AuthorCard · carte auteur — photo + nom + role + bio courte + social links
+ * AuthorCard · carte auteur : photo, nom, rôle, bio courte, liens
  *
  * Usage :
  *   <AuthorCard authorSlug="simon-beros" variant="full" />
@@ -52,11 +52,6 @@ const initials = author
   <aside class="acard-full">
     <div class="acard-full-main">
       <div class="acard-full-header">
-        {author.data.photo && (
-          <a href={`/equipe/${author.id}`} class="acard-full-photo-link">
-            <img src={author.data.photo} alt={author.data.photoAlt_fr ?? author.data.title_fr} class="acard-full-photo" loading="lazy" decoding="async" width="80" height="80" />
-          </a>
-        )}
         <div>
           <div class="acard-full-kicker">Écrit par</div>
           <a href={`/equipe/${author.id}`} class="acard-full-name">{author.data.title_fr}</a>
@@ -71,10 +66,16 @@ const initials = author
         <a href={`/equipe/${author.id}`} class="acard-full-cta">Voir le profil →</a>
       </div>
     </div>
-    <div class="acard-full-sig" aria-hidden="true">
-      <div class="signature-grid"></div>
-      {initials && <span class="acard-full-mono">{initials}</span>}
-    </div>
+    {author.data.photo ? (
+      <a href={`/equipe/${author.id}`} class="acard-full-sig acard-full-sig--photo" tabindex="-1" aria-hidden="true">
+        <img src={author.data.photo} alt="" class="acard-full-portrait" loading="lazy" decoding="async" width="300" height="300" />
+      </a>
+    ) : (
+      <div class="acard-full-sig" aria-hidden="true">
+        <div class="signature-grid"></div>
+        {initials && <span class="acard-full-mono">{initials}</span>}
+      </div>
+    )}
   </aside>
 )}
 
@@ -135,10 +136,12 @@ const initials = author
     color: rgba(var(--ink-rgb), .12);
   }
   .acard-full-header { display: flex; gap: var(--space-5); align-items: center; margin-bottom: var(--space-5); }
-  .acard-full-photo {
-    width: 80px;
-    height: 80px;
-    border-radius: var(--radius-full);
+  /* Avec photo, le panneau de droite porte le portrait (plus de monogramme ni d'avatar
+     à gauche : la photo et un panneau vide côte à côte se lisaient comme une image manquante). */
+  .acard-full-sig--photo { align-self: center; aspect-ratio: 1 / 1; min-height: 0; }
+  .acard-full-portrait {
+    width: 100%;
+    height: 100%;
     object-fit: cover;
   }
   .acard-full-kicker {
@@ -194,5 +197,6 @@ const initials = author
   @media (max-width: 700px) {
     .acard-full { grid-template-columns: 1fr; gap: var(--space-5); }
     .acard-full-sig { order: -1; min-height: 96px; }
+    .acard-full-sig--photo { width: 96px; min-height: 0; justify-self: start; border-radius: var(--radius-full); }
   }
 </style>

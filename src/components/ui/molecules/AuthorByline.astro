@@ -60,7 +60,7 @@ const updatedLabel = lang === 'fr' ? 'Mis à jour le' : 'Updated';
       <a href={`/equipe/${author.id}`} class="byline-name">{author.data.title_fr}</a>
       <div class="byline-info">
         {published && dateFormatted && <span><time datetime={iso(published)}>{dateFormatted}</time></span>}
-        {showUpdated && modified && <><span aria-hidden> · </span><span>{updatedLabel} <time datetime={iso(modified)}>{fmt(modified)}</time></span></>}
+        {showUpdated && modified && <><span aria-hidden> · </span><span>{`${updatedLabel} `}<time datetime={iso(modified)}>{fmt(modified)}</time></span></>}
         {dateFormatted && readingTime && <span aria-hidden> · </span>}
         {readingTime && <span>{readingTime}</span>}
       </div>
@@ -71,7 +71,7 @@ const updatedLabel = lang === 'fr' ? 'Mis à jour le' : 'Updated';
 {!author && (dateFormatted || readingTime) && (
   <div class="byline byline-anon">
     {published && dateFormatted && <span><time datetime={iso(published)}>{dateFormatted}</time></span>}
-    {showUpdated && modified && <><span aria-hidden> · </span><span>{updatedLabel} <time datetime={iso(modified)}>{fmt(modified)}</time></span></>}
+    {showUpdated && modified && <><span aria-hidden> · </span><span>{`${updatedLabel} `}<time datetime={iso(modified)}>{fmt(modified)}</time></span></>}
     {dateFormatted && readingTime && <span aria-hidden> · </span>}
     {readingTime && <span>{readingTime}</span>}
   </div>
@@ -87,7 +87,12 @@ const updatedLabel = lang === 'fr' ? 'Mis à jour le' : 'Updated';
     font-size: var(--text-small);
     color: var(--muted);
   }
-  .byline-photo-link { line-height: 0; }
+  .byline-photo-link {
+    flex-shrink: 0;
+    line-height: 0;
+  }
+  /* Le soulignement des liens de prose (.essay-prose a) ne doit pas passer sous l'avatar. */
+  .byline .byline-photo-link { background-image: none; }
   .byline-photo {
     width: 36px;
     height: 36px;

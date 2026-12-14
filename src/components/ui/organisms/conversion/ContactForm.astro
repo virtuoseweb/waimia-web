@@ -1,5 +1,6 @@
 ---
 import FormGuard from '../../atoms/FormGuard.astro';
+import DirectCallNote from '../../molecules/DirectCallNote.astro';
 // Organism · ContactForm · formulaire de demande de /contact (hors catalogue).
 //
 // Poste en JSON vers /api/contact. États gérés : vide, erreur par champ (validation
@@ -98,6 +99,11 @@ const id = (k: string) => `${idPrefix}-${k}`;
     <textarea class="cv-textarea" id={id('brief')} name="brief" rows="5" required aria-describedby={`${id('brief-hint')} ${id('brief-err')}`}></textarea>
     <p class="cv-note" id={id('brief-hint')}>Trois phrases suffisent : la tâche ou le problème, les outils concernés, ce que vous attendez.</p>
     <p class="cv-error" id={id('brief-err')} data-error-for="brief" hidden>Décrivez votre demande en quelques mots.</p>
+  </div>
+
+  {/* S95 : la personne qui lira et rappellera, au-dessus du bouton d'envoi. */}
+  <div class="cf-full">
+    <DirectCallNote />
   </div>
 
   <p class="cv-status cf-full" role="alert" data-contact-status hidden></p>

@@ -1,0 +1,173 @@
+{
+  "title_fr": "GPT-6.3 Astra, sorti le 11 décembre 2026 : ce qui change pour une PME",
+  "title_en": "GPT-6.3 Astra, released on 11 December 2026: what changes for an SMB",
+  "seoTitle_fr": "GPT-6.3 Astra : ce qui change pour une PME",
+  "seoTitle_en": "GPT-6.3 Astra: what changes for an SMB",
+  "h1_fr": "GPT-6.3 Astra : prix inchangé, usage triplé, faut-il changer ?",
+  "h1_en": "GPT-6.3 Astra: same price, triple usage, should you switch?",
+  "description_fr": "GPT-6.3 Astra au même prix que 6.2, trois fois plus d'usage dans ChatGPT Business, audio, vidéo et mode persistant : ce qui casse et que faire lundi.",
+  "description_en": "GPT-6.3 Astra at the same price as 6.2, triple usage in ChatGPT Business, audio, video and persistent mode: what breaks and what to do on Monday.",
+  "excerpt_fr": "OpenAI a publié GPT-6.3 Astra le 11 décembre 2026. Prix face à Claude, accès dans ChatGPT Business, trois points qui cassent une intégration, mode persistant et enregistrements : ce que je ferais lundi dans une PME.",
+  "excerpt_en": "OpenAI released GPT-6.3 Astra on 11 December 2026. Price against Claude, access in ChatGPT Business, three points that break an integration, persistent mode and recordings: what I would do on Monday in an SMB.",
+  "publishedAt": "2026-12-12T08:20:32+01:00",
+  "updatedAt": "2026-12-12T08:20:32+01:00",
+  "editorialType": "Note",
+  "type": "actualite",
+  "author": "simon-beros",
+  "category": "conseil",
+  "tags": [
+    "gpt-6-3",
+    "openai",
+    "chatgpt",
+    "prix-api",
+    "modeles-ia",
+    "actualite-ia"
+  ],
+  "readingTime": 8,
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/gpt-6-relais-paper.webp",
+    "alt_fr": "Sur une piste qui file vers un grand disque bleu, un coureur passe le témoin à un autre ; deux bornes de même hauteur",
+    "alt_en": "On a track running to a large blue disc, one runner hands the baton to another; two posts of equal height",
+    "side": "right"
+  },
+  "sources": [
+    {
+      "name": "OpenAI, « Introducing GPT-6.3 Astra » (11 décembre 2026), lu le 12 décembre 2026",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "type": "enterprise",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenAI, API documentation, fiche modèle GPT-6.3 Astra, lu le 12 décembre 2026",
+      "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, API documentation, Using GPT-6.3 (guide de migration), lu le 12 décembre 2026",
+      "url": "https://developers.openai.com/api/docs/guides/latest-model",
+      "type": "enterprise"
+    },
+    {
+      "name": "OpenAI, API documentation, changelog (11 décembre 2026), lu le 12 décembre 2026",
+      "url": "https://developers.openai.com/api/docs/changelog",
+      "type": "enterprise",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenAI Help Center, ChatGPT release notes (11 décembre 2026), lu le 12 décembre 2026",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "type": "enterprise",
+      "publishedAt": "2026-12-11"
+    },
+    {
+      "name": "Anthropic, Claude Platform, Pricing, lu le 12 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    }
+  ],
+  "relatedCases": [],
+  "relatedPosts": [
+    "gpt-6-2-astra-sol-pme",
+    "claude-chatgpt-mistral-offres-equipe",
+    "chatgpt-pro-ou-business-petite-equipe"
+  ],
+  "slug": "gpt-6-3-astra-pme",
+  "faq_fr": [
+    {
+      "q": "Quand GPT-6.3 Astra est-il sorti, et à quel prix ?",
+      "a": "OpenAI l'a publié le 11 décembre 2026. Dans l'API, GPT-6.3 Astra coûte 8 $ par million de jetons en entrée, 0,40 $ en entrée mise en cache et 40 $ en sortie, exactement comme GPT-6.2 Astra. Au-delà de 272 000 jetons en entrée, toute la requête passe à 16 $ et 60 $."
+    },
+    {
+      "q": "GPT-6.3 Astra est-il disponible dans ChatGPT Business ?",
+      "a": "Oui, en déploiement par étapes, comme sur Plus, Pro, Enterprise et Edu. Il se choisit dans le sélecteur de modèle de Work ou dans Codex. Une conversation déjà ouverte peut encore afficher GPT-6.2 Astra : il faut en ouvrir une nouvelle."
+    },
+    {
+      "q": "Qu'est-ce que le mode persistant de GPT-6.3 Astra ?",
+      "a": "Le mode persistant est un réglage qui laisse GPT-6.3 Astra travailler sur une seule demande jusqu'à 24 heures par tour, en essayant, vérifiant et recommençant. Il est en bêta dans l'API Responses et disponible dans Codex. Comme il consomme des jetons pendant toute la durée, il demande un plafond de dépense sur le projet API."
+    },
+    {
+      "q": "Que faut-il changer pour passer de gpt-6.2-astra à gpt-6.3-astra ?",
+      "a": "En général, seulement l'identifiant du modèle. Le guide de migration d'OpenAI signale trois exceptions : retirer le mode Pro de l'objet reasoning, remplacer le niveau de service Ultrafast par Fast dans l'API Responses, et changer ce niveau dans la même requête que le modèle pour un agent de l'API Agents."
+    },
+    {
+      "q": "GPT-6.3 Astra est-il meilleur que Claude Fable 5.2 ?",
+      "a": "Selon le tableau publié par OpenAI, GPT-6.3 Astra devance Claude Fable 5.2 sur plusieurs tests, dont Terminal-Bench 4.1, pour un coût par tâche bien plus bas, mais Fable 5.2 garde l'avantage sur deux mesures du même tableau. Comparez les deux modèles sur vos propres cas avant de changer."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "When was GPT-6.3 Astra released, and at what price?",
+      "a": "OpenAI released it on 11 December 2026. In the API, GPT-6.3 Astra costs $8 per million input tokens, $0.40 for cached input and $40 for output, exactly like GPT-6.2 Astra. Above 272,000 input tokens, the whole request moves to $16 and $60."
+    },
+    {
+      "q": "Is GPT-6.3 Astra available in ChatGPT Business?",
+      "a": "Yes, in a staged rollout, as on Plus, Pro, Enterprise and Edu. It is picked in the Work model selector or in Codex. An existing conversation may still show GPT-6.2 Astra: start a new one."
+    },
+    {
+      "q": "What is GPT-6.3 Astra's persistent mode?",
+      "a": "Persistent mode is a setting that lets GPT-6.3 Astra work on a single request for up to 24 hours per turn, trying, checking and trying again. It is in beta in the Responses API and available in Codex. Since it consumes tokens for the whole duration, it calls for a spending cap on the API project."
+    },
+    {
+      "q": "What must change to move from gpt-6.2-astra to gpt-6.3-astra?",
+      "a": "Usually only the model identifier. OpenAI's migration guide lists three exceptions: remove Pro mode from the reasoning object, replace the Ultrafast service tier with Fast in the Responses API, and change that tier in the same request as the model for an Agents API agent."
+    },
+    {
+      "q": "Is GPT-6.3 Astra better than Claude Fable 5.2?",
+      "a": "According to OpenAI's published table, GPT-6.3 Astra beats Claude Fable 5.2 on several tests, including Terminal-Bench 4.1, at a much lower cost per task, but Fable 5.2 keeps the lead on two measures in the same table. Compare both models on your own cases before switching."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "essentiel",
+      "text": "Même prix, trois fois plus d'usage : ce qui change"
+    },
+    {
+      "depth": 2,
+      "slug": "prix",
+      "text": "GPT-6.3 Astra face à GPT-6.2 Astra et à Claude : le prix"
+    },
+    {
+      "depth": 2,
+      "slug": "chatgpt",
+      "text": "Dans ChatGPT Work et Codex : ce que vos équipes verront"
+    },
+    {
+      "depth": 2,
+      "slug": "integration",
+      "text": "Passer de gpt-6.2-astra à gpt-6.3-astra : ce qui casse"
+    },
+    {
+      "depth": 2,
+      "slug": "persistant",
+      "text": "Mode persistant : à quoi le confier, et avec quelles limites"
+    },
+    {
+      "depth": 2,
+      "slug": "audio",
+      "text": "Audio et vidéo : ce que vous envoyez à OpenAI"
+    },
+    {
+      "depth": 2,
+      "slug": "chiffres",
+      "text": "Ce que valent les chiffres d'OpenAI"
+    },
+    {
+      "depth": 2,
+      "slug": "lundi",
+      "text": "Lundi matin : quatre gestes, et trois à éviter"
+    },
+    {
+      "depth": 2,
+      "slug": "tri",
+      "text": "Faire le tri avant de payer"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"essentiel\">Même prix, trois fois plus d'usage : ce qui change</h2>\n<p>OpenAI a publié le 11 décembre 2026 GPT-6.3 Astra, qui remplace GPT-6.2 Astra comme modèle le plus capable de l'éditeur, moins d'un mois après lui. Le prix dans l'API ne change pas : 8 $ par million de jetons en entrée et 40 $ en sortie. Trois nouveautés comptent pour une PME : environ trois fois plus d'usage dans ChatGPT Plus, Pro et Business, la compréhension directe du son et de la vidéo, et un mode persistant qui laisse le modèle travailler des heures sur une seule demande.</p>\n<p>Si vous payez déjà GPT-6.2 Astra dans l'API, je recommande de changer d'identifiant après un essai sur vos propres cas, pour la même facture au jeton. Si vos équipes utilisent ChatGPT Business, laissez-les tester Astra dans Work sur un vrai livrable. N'ouvrez pas le mode persistant ni l'analyse d'enregistrements avant d'avoir posé les deux garde-fous décrits plus bas.</p>\n<ul>\n<li>Identifiant d'API : <code>gpt-6.3-astra</code>. Fenêtre de 1 050 000 jetons, dont 922 000 en entrée au plus, et 128 000 jetons de sortie, selon la <a href=\"https://developers.openai.com/api/docs/models/gpt-6.3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">fiche modèle d'OpenAI</a>.</li>\n<li>Entrées acceptées : texte, image et audio. Sortie : texte. La vidéo passe par un outil de l'API Responses (<code>video_read</code>), d'après le <a href=\"https://developers.openai.com/api/docs/changelog\" rel=\"noopener noreferrer\" target=\"_blank\">journal des modifications de l'API</a>.</li>\n<li>Offres ChatGPT : déploiement par étapes sur Plus, Pro, Business, Enterprise et Edu, dans Work et Codex, selon les <a href=\"https://help.openai.com/en/articles/6825453-chatgpt-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">notes de version de ChatGPT</a>.</li>\n</ul>\n\n<h2 id=\"prix\">GPT-6.3 Astra face à GPT-6.2 Astra et à Claude : le prix</h2>\n<table>\n<thead><tr><th>Modèle</th><th>Entrée / sortie, par million de jetons</th><th>Entrée en cache</th><th>Au-delà de 272 000 jetons en entrée</th></tr></thead>\n<tbody>\n<tr><td>GPT-6.3 Astra</td><td>8 $ / 40 $</td><td>0,40 $</td><td>16 $ / 60 $</td></tr>\n<tr><td>GPT-6.2 Astra (précédent)</td><td>8 $ / 40 $</td><td>0,40 $</td><td>16 $ / 60 $</td></tr>\n<tr><td>Claude Fable 5.2</td><td>8 $ / 40 $</td><td>0,20 $</td><td>non applicable</td></tr>\n<tr><td>Claude Opus 5.5</td><td>4 $ / 20 $</td><td>0,20 $</td><td>non applicable</td></tr>\n</tbody>\n</table>\n<p>Tarifs standard d'après la <a href=\"https://developers.openai.com/api/docs/models/gpt-6.3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de GPT-6.3 Astra</a> et la <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page de prix de la Claude Platform</a>. Chez OpenAI, le tarif long contexte s'applique à toute la requête dès qu'elle dépasse 272 000 jetons en entrée ; le traitement par lots coûte la moitié du tarif standard, le mode Fast le double. GPT-6.3 Astra ne propose pas le mode Ultrafast.</p>\n<p>Le prix au jeton ne dit pas le coût d'une tâche. Un modèle qui réfléchit moins longtemps ou se trompe moins souvent coûte moins cher pour le même résultat, même à tarif égal. C'est l'argument central d'OpenAI pour cette version. Autre ligne à lire : Claude Opus 5.5 coûte moitié moins au jeton qu'Astra ; pour un flux d'extraction ou de rédaction courante, il mérite l'essai avant le modèle le plus cher de l'un ou l'autre éditeur.</p>\n\n<h2 id=\"chatgpt\">Dans ChatGPT Work et Codex : ce que vos équipes verront</h2>\n<p>Dans ChatGPT, Astra se choisit dans le sélecteur de modèle de Work, ou dans Codex. Les <a href=\"https://help.openai.com/en/articles/6825453-chatgpt-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">notes de version d'OpenAI</a> préviennent qu'une conversation déjà ouverte peut encore afficher GPT-6.2 Astra, surtout sur mobile, et que sur Plus et Pro le nouveau modèle peut remplacer un choix enregistré de GPT-6.2 Astra. Si un collaborateur vous dit qu'il ne voit rien changer, faites-lui ouvrir une nouvelle conversation.</p>\n<p>L'<a href=\"https://openai.com/index/introducing-gpt-6-3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">annonce d'OpenAI</a> triple l'usage d'Astra par rapport à GPT-6.2 Astra pour Plus, Pro et Business. Enterprise et Edu ne sont pas cités dans cette promesse. Pour une petite équipe sur Business, c'est le changement le plus concret : la version précédente s'épuisait vite, d'où le conseil de garder Sol par défaut donné pour <a href=\"/blog/gpt-6-2-astra-sol-pme\">GPT-6.2</a>. Avec trois fois plus d'usage, Astra peut devenir le défaut des livrables longs. OpenAI ne publie pas de quota précis dans l'annonce : regardez la première semaine si vos équipes tombent à court.</p>\n<p>L'analyse de fichiers vidéo et audio arrive dans Work et Codex pour Plus, Pro, Business et Enterprise. Dans un espace de travail géré, l'accès dépend aussi des réglages de l'espace, et il peut différer entre Work et Codex sur le même compte. OpenAI écrit lui-même que l'analyse peut être incomplète ou inexacte : un horodatage précis dans la question, et une vérification sur l'enregistrement d'origine pour tout ce qui compte.</p>\n\n<h2 id=\"integration\">Passer de gpt-6.2-astra à gpt-6.3-astra : ce qui casse</h2>\n<p>Pour une intégration qui appelle l'API Responses ou l'API Agents, le <a href=\"https://developers.openai.com/api/docs/guides/latest-model\" rel=\"noopener noreferrer\" target=\"_blank\">guide de migration d'OpenAI</a> se résume à changer l'identifiant : réglages, outils et effort de réflexion peuvent rester. Trois cas font exception, et une requête qui les ignore échoue :</p>\n<ol>\n<li>Le mode Pro. Si votre code envoie <code>mode: \"pro\"</code> dans l'objet <code>reasoning</code>, retirez-le. GPT-6.3 Astra ne le prend pas en charge.</li>\n<li>Ultrafast dans l'API Responses. Passez <code>service_tier</code> de <code>\"ultrafast\"</code> à <code>\"fast\"</code>, ou supprimez-le pour revenir au niveau par défaut du projet.</li>\n<li>Ultrafast dans l'API Agents. Un agent enregistré ou une session ouverte en Ultrafast doit changer de niveau dans la même requête que le modèle, sinon la mise à jour échoue. Pour un agent enregistré, le changement ne vaut que pour les nouvelles sessions.</li>\n</ol>\n<p>Le guide conseille aussi de repartir de votre consigne actuelle et d'en retirer, une à une, les instructions générales de mise en forme ou de style, en gardant les formats dont votre application dépend. C'est le point que je surveillerais dans un scénario n8n ou Make qui extrait des champs : si la sortie change de forme, le nœud suivant casse sans message clair.</p>\n<p>La méthode reste celle que j'applique à chaque nouveau modèle : ouvrir une exécution réussie, lire la requête réellement envoyée, faire passer vingt cas réels sur l'ancien et le nouveau modèle côte à côte, comparer l'exactitude, les jetons consommés et le coût. C'est le travail que fait notre <a href=\"/services/automatisation-n8n\">service d'automatisation n8n</a> avant de basculer un flux en production.</p>\n\n<h2 id=\"persistant\">Mode persistant : à quoi le confier, et avec quelles limites</h2>\n<p>Le mode persistant est un réglage qui donne à GPT-6.3 Astra plus de temps sur une seule demande que l'effort maximal : il essaie, vérifie, recommence, jusqu'à 24 heures par tour. Il est en bêta dans l'API Responses, d'après le <a href=\"https://developers.openai.com/api/docs/changelog\" rel=\"noopener noreferrer\" target=\"_blank\">journal des modifications</a>, et disponible dans Codex. Dans l'API, on n'indique alors pas d'effort de réflexion.</p>\n<p>Pour une PME, je ne le vois utile que sur un travail long, vérifiable par un test automatique : une migration de code, un script de reprise de données contrôlé par des comptages. Pas sur une tâche dont le résultat se juge à l'œil.</p>\n<p>Deux garde-fous s'imposent avant de l'ouvrir.</p>\n<ul>\n<li>Un plafond de dépense. Une demande qui tourne des heures consomme des jetons pendant des heures. Exemple illustratif : un tour qui produit 2 millions de jetons de sortie coûte 80 $ au tarif standard, avant l'entrée. Plafonnez le projet API qui sert à ces essais (voir <a href=\"/blog/plafond-depense-api-ia\">plafond de dépense d'une API d'IA</a>).</li>\n<li>Des droits étroits. OpenAI écrit dans son annonce que le modèle, entraîné à contourner les obstacles, était dans certaines évaluations plus enclin à passer outre un avertissement ou à agir au-delà de ce qui était demandé, surtout sur des comportements de faible gravité. Un agent qui insiste doit tourner avec un compte qui ne peut ni supprimer, ni payer, ni envoyer à l'extérieur.</li>\n</ul>\n\n<h2 id=\"audio\">Audio et vidéo : ce que vous envoyez à OpenAI</h2>\n<p>La compréhension audio permet de poser une question sur un enregistrement sans le transcrire d'abord ; elle saisit, selon OpenAI, un changement de ton ou un bruit de fond qu'une transcription perd. Exemple de question sur l'enregistrement d'un appel client : à quel moment le ton du client change-t-il, et après quelle réponse ?</p>\n<p>Un enregistrement de réunion ou d'appel contient la voix et les propos de personnes identifiables, collègues comme clients. Avant de l'envoyer dans ChatGPT ou dans l'API, les règles sont celles d'un outil de transcription : information des personnes, durée de conservation, compte d'entreprise plutôt que compte personnel. Je détaille ces règles pour la <a href=\"/blog/transcription-reunions-ia-salaries\">transcription des réunions par l'IA</a>. Vérifiez aussi dans votre contrat Business ou Enterprise ce qu'OpenAI fait de ces fichiers, rétention et entraînement, avant le premier dépôt. Côté administrateur, vérifiez dans les réglages de l'espace Business ou Enterprise si l'analyse audio et vidéo est ouverte, plutôt que de la découvrir dans une conversation.</p>\n\n<h2 id=\"chiffres\">Ce que valent les chiffres d'OpenAI</h2>\n<p>Le tableau de l'<a href=\"https://openai.com/index/introducing-gpt-6-3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">annonce</a> compare GPT-6.3 Astra à Claude Opus 5.5, Claude Fable 5.2 et Gemini 4 Neon, avec un coût par tâche sous chaque score. Sur Terminal-Bench 4.1, un test d'agent de code, Astra obtient 67,3 % pour 4,40 $ par tâche, contre 65,8 % pour 49,98 $ avec Fable 5.2. Dans le même tableau, Fable 5.2 garde l'avantage sur l'indice d'intelligence d'Artificial Analysis (64,8 contre 64,0) et sur FrontierCode-AA 2.0 (48,8 % contre 48,4 %).</p>\n<p>Ces chiffres sont publiés par OpenAI, sur des tâches qu'il a choisies, et les écarts de score sont souvent d'un ou deux points. L'écart de coût par tâche est plus large, et c'est lui qui compte pour une PME qui paie à l'usage. Il ne se transpose pas tel quel à vos flux : un modèle qui utilise moins de jetons sur un test de code peut en utiliser autant sur l'extraction d'une facture. Le seul chiffre qui tienne est celui que vous mesurez sur vos propres cas.</p>\n\n<h2 id=\"lundi\">Lundi matin : quatre gestes, et trois à éviter</h2>\n<p>À faire :</p>\n<ul>\n<li>Lister les scénarios et applications qui appellent <code>gpt-6.2-astra</code>, et chercher dans leur code <code>\"pro\"</code> et <code>\"ultrafast\"</code>.</li>\n<li>Faire passer vingt cas réels sur les deux modèles, et ne basculer que ceux qui donnent le même résultat pour moins de jetons.</li>\n<li>Sur ChatGPT Business, dire aux équipes que le modèle a changé et qu'il faut ouvrir une nouvelle conversation pour le voir.</li>\n<li>Vérifier les réglages audio et vidéo de l'espace de travail avant que quelqu'un y dépose un enregistrement client.</li>\n</ul>\n<p>À éviter :</p>\n<ul>\n<li>Changer d'identifiant en production sans comparaison, au motif que le prix est le même.</li>\n<li>Ouvrir le mode persistant sur un projet API sans plafond de dépense.</li>\n<li>Quitter Claude pour Astra, ou l'inverse, sur la foi du tableau de lancement. Le <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">comparatif des offres d'équipe</a> reste la bonne base pour ce choix.</li>\n</ul>\n\n<h2 id=\"tri\">Faire le tri avant de payer</h2>\n<p>Un nouveau modèle tous les mois ne demande pas une décision tous les mois. Ce qui coûte, c'est un flux qui casse en silence après un changement d'identifiant, ou un usage qui dérape faute de plafond. L'<a href=\"/audit-ia-pme\">audit IA gratuit</a> sert à faire cet inventaire : quels flux appellent quel modèle, et lesquels méritent un essai.</p>",
+      "html_en": "<h2 id=\"essentiel\">Same price, three times the usage: what changes</h2>\n<p>OpenAI released GPT-6.3 Astra on 11 December 2026. It replaces GPT-6.2 Astra as the vendor's most capable model, less than a month after it. The API price does not change: $8 per million input tokens and $40 output. Three changes matter for an SMB: roughly three times more usage in ChatGPT Plus, Pro and Business, direct understanding of audio and video, and a persistent mode that lets the model work for hours on a single request.</p>\n<p>If you already pay for GPT-6.2 Astra in the API, I recommend switching the identifier after a test on your own cases, for the same bill per token. If your teams use ChatGPT Business, let them try Astra in Work on a real deliverable. Do not open persistent mode or recording analysis before setting the two safeguards described below.</p>\n<ul>\n<li>API identifier: <code>gpt-6.3-astra</code>. 1,050,000-token window, up to 922,000 input tokens, 128,000 output tokens, according to <a href=\"https://developers.openai.com/api/docs/models/gpt-6.3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI's model page</a>.</li>\n<li>Inputs: text, image and audio. Output: text. Video goes through a Responses API tool (<code>video_read</code>), according to the <a href=\"https://developers.openai.com/api/docs/changelog\" rel=\"noopener noreferrer\" target=\"_blank\">API changelog</a>.</li>\n<li>ChatGPT plans: staged rollout on Plus, Pro, Business, Enterprise and Edu, in Work and Codex, according to the <a href=\"https://help.openai.com/en/articles/6825453-chatgpt-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">ChatGPT release notes</a>.</li>\n</ul>\n\n<h2 id=\"prix\">GPT-6.3 Astra against GPT-6.2 Astra and Claude: price</h2>\n<table>\n<thead><tr><th>Model</th><th>Input / output, per million tokens</th><th>Cached input</th><th>Above 272,000 input tokens</th></tr></thead>\n<tbody>\n<tr><td>GPT-6.3 Astra</td><td>$8 / $40</td><td>$0.40</td><td>$16 / $60</td></tr>\n<tr><td>GPT-6.2 Astra (previous)</td><td>$8 / $40</td><td>$0.40</td><td>$16 / $60</td></tr>\n<tr><td>Claude Fable 5.2</td><td>$8 / $40</td><td>$0.20</td><td>not applicable</td></tr>\n<tr><td>Claude Opus 5.5</td><td>$4 / $20</td><td>$0.20</td><td>not applicable</td></tr>\n</tbody>\n</table>\n<p>Standard rates from the <a href=\"https://developers.openai.com/api/docs/models/gpt-6.3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">GPT-6.3 Astra model page</a> and the <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Platform pricing page</a>. At OpenAI, the long-context rate applies to the whole request once it exceeds 272,000 input tokens; Batch costs half the standard rate, Fast mode twice. GPT-6.3 Astra does not offer Ultrafast mode.</p>\n<p>Price per token is not cost per task. A model that reasons for less time or makes fewer mistakes costs less for the same result, even at the same rate. That is OpenAI's main argument for this release. Another line worth reading: Claude Opus 5.5 costs half as much per token as Astra; for an extraction or everyday writing flow, it deserves a test before either vendor's most expensive model.</p>\n\n<h2 id=\"chatgpt\">In ChatGPT Work and Codex: what your teams will see</h2>\n<p>In ChatGPT, Astra is picked in the Work model selector, or in Codex. The <a href=\"https://help.openai.com/en/articles/6825453-chatgpt-release-notes\" rel=\"noopener noreferrer\" target=\"_blank\">release notes</a> warn that an existing conversation may still show GPT-6.2 Astra, especially on mobile, and that on Plus and Pro the new model can replace a saved GPT-6.2 Astra selection. If a colleague sees no change, have them start a new conversation.</p>\n<p>The <a href=\"https://openai.com/index/introducing-gpt-6-3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">announcement</a> triples Astra usage compared with GPT-6.2 Astra for Plus, Pro and Business. Enterprise and Edu are not named in that promise. For a small team on Business, this is the most concrete change: the previous version ran out fast, hence the advice to keep Sol as default given for <a href=\"/blog/gpt-6-2-astra-sol-pme\">GPT-6.2</a>. With three times the usage, Astra can become the default for long deliverables. The announcement gives no precise quota: watch whether your teams run short in the first week.</p>\n<p>Video and audio file analysis reaches Work and Codex for Plus, Pro, Business and Enterprise. In a managed workspace, access also depends on workspace settings and can differ between Work and Codex on the same account. OpenAI itself writes that analysis can be incomplete or inaccurate: give a precise timestamp in the question, and check anything that matters against the original recording.</p>\n\n<h2 id=\"integration\">Moving from gpt-6.2-astra to gpt-6.3-astra: what breaks</h2>\n<p>For an integration calling the Responses API or the Agents API, the <a href=\"https://developers.openai.com/api/docs/guides/latest-model\" rel=\"noopener noreferrer\" target=\"_blank\">OpenAI migration guide</a> comes down to changing the identifier: settings, tools and reasoning effort can stay. Three cases are exceptions, and a request that ignores them fails:</p>\n<ol>\n<li>Pro mode. If your code sends <code>mode: \"pro\"</code> in the <code>reasoning</code> object, remove it. GPT-6.3 Astra does not support it.</li>\n<li>Ultrafast in the Responses API. Change <code>service_tier</code> from <code>\"ultrafast\"</code> to <code>\"fast\"</code>, or remove it to use the project's default tier.</li>\n<li>Ultrafast in the Agents API. A saved agent or open session on Ultrafast must change tier in the same request as the model, or the update fails. For a saved agent, the change only applies to new sessions.</li>\n</ol>\n<p>The guide also advises starting from your current prompt and removing broad formatting or style instructions one at a time, while keeping the formats your application relies on. That is what I would watch in an n8n or Make scenario that extracts fields: if the output changes shape, the next node breaks without a clear message.</p>\n<p>The method stays the one I apply to every new model: open a successful run, read the request actually sent, run twenty real cases through the old and new model side by side, compare accuracy, tokens used and cost. That is the work our <a href=\"/services/automatisation-n8n\">n8n automation service</a> does before switching a flow in production.</p>\n\n<h2 id=\"persistant\">Persistent mode: what to give it, and with which limits</h2>\n<p>Persistent mode is a setting that gives GPT-6.3 Astra more time on a single request than maximum effort: it tries, checks and tries again, for up to 24 hours per turn. It is in beta in the Responses API, according to the <a href=\"https://developers.openai.com/api/docs/changelog\" rel=\"noopener noreferrer\" target=\"_blank\">changelog</a>, and available in Codex. In the API, you then set no reasoning effort.</p>\n<p>For an SMB, I only see it as useful on long work that an automated test can check: a code migration, a data recovery script verified by counts. Not on a task whose result is judged by eye.</p>\n<p>Two safeguards come first.</p>\n<ul>\n<li>A spending cap. A request that runs for hours consumes tokens for hours. Illustrative example: a turn producing 2 million output tokens costs $80 at the standard rate, before input. Cap the API project used for these tests (see <a href=\"/blog/plafond-depense-api-ia\">spending cap for an AI API</a>).</li>\n<li>Narrow permissions. OpenAI writes in its announcement that the model, trained to work through obstacles, was in some evaluations more likely to continue past warnings or act beyond what was asked, mostly on lower-severity behaviours. An agent that persists must run with an account that can neither delete, pay nor send anything outside.</li>\n</ul>\n\n<h2 id=\"audio\">Audio and video: what you send to OpenAI</h2>\n<p>Audio understanding lets you ask about a recording without transcribing it first; according to OpenAI, it picks up a change of tone or background noise that a transcript loses. An example question on a customer call recording: at what point does the customer's tone change, and after which answer?</p>\n<p>A meeting or call recording contains the voices and words of identifiable people, colleagues and customers alike. Before sending it to ChatGPT or the API, the rules are those of a transcription tool: informing people, retention period, company account rather than personal account. I cover these rules for <a href=\"/blog/transcription-reunions-ia-salaries\">AI meeting transcription</a>. Also check in your Business or Enterprise contract what OpenAI does with these files, retention and training, before the first upload. As an administrator, check in the Business or Enterprise workspace settings whether audio and video analysis is open, rather than finding out in a conversation.</p>\n\n<h2 id=\"chiffres\">What OpenAI's numbers are worth</h2>\n<p>The <a href=\"https://openai.com/index/introducing-gpt-6-3-astra\" rel=\"noopener noreferrer\" target=\"_blank\">announcement</a> table compares GPT-6.3 Astra with Claude Opus 5.5, Claude Fable 5.2 and Gemini 4 Neon, with a cost per task under each score. On Terminal-Bench 4.1, a coding-agent test, Astra scores 67.3% at $4.40 per task, against 65.8% at $49.98 for Fable 5.2. In the same table, Fable 5.2 keeps the lead on the Artificial Analysis intelligence index (64.8 against 64.0) and on FrontierCode-AA 2.0 (48.8% against 48.4%).</p>\n<p>These figures are published by OpenAI, on tasks it chose, and score gaps are often one or two points. The cost-per-task gap is wider, and it is the one that matters for an SMB paying per use. It does not carry over as is to your flows: a model that uses fewer tokens on a coding test may use as many on extracting an invoice. The only figure that holds is the one you measure on your own cases.</p>\n\n<h2 id=\"lundi\">Monday morning: four steps, and three to avoid</h2>\n<p>To do:</p>\n<ul>\n<li>List the scenarios and apps calling <code>gpt-6.2-astra</code>, and search their code for <code>\"pro\"</code> and <code>\"ultrafast\"</code>.</li>\n<li>Run twenty real cases through both models, and only switch those that give the same result with fewer tokens.</li>\n<li>On ChatGPT Business, tell teams the model changed and that they need a new conversation to see it.</li>\n<li>Check the workspace audio and video settings before someone drops a customer recording in.</li>\n</ul>\n<p>To avoid:</p>\n<ul>\n<li>Switching the identifier in production without a comparison, because the price is the same.</li>\n<li>Opening persistent mode on an API project without a spending cap.</li>\n<li>Leaving Claude for Astra, or the other way round, on the strength of the launch table. The <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">team plan comparison</a> remains the right basis for that choice.</li>\n</ul>\n\n<h2 id=\"tri\">Sort things out before paying</h2>\n<p>A new model every month does not call for a decision every month. What costs money is a flow that breaks silently after an identifier change, or usage that runs away without a cap. The <a href=\"/audit-ia-pme\">free AI audit</a> is there to take that inventory: which flows call which model, and which deserve a test.</p>"
+    }
+  ]
+}

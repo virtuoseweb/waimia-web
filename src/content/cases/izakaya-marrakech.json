@@ -1,0 +1,317 @@
+{
+  "title_fr": "Izakaya Marrakech : site de restaurant en trois langues",
+  "title_en": "Izakaya Marrakech: a restaurant site in three languages",
+  "seoTitle_fr": "Izakaya Marrakech : site de restaurant en trois langues",
+  "seoTitle_en": "Izakaya Marrakech: restaurant site in three languages",
+  "description_fr": "Izakaya, restaurant à Marrakech (Guéliz) : site Astro en français, anglais et arabe, carte lisible par les moteurs. Version de présentation, mission en cours.",
+  "description_en": "Izakaya, a Marrakech restaurant (Guéliz): an Astro site in French, English and Arabic, with a menu search engines can read. Presentation version, in progress.",
+  "slug": "izakaya-marrakech",
+  "kind": "client",
+  "publishedAt": "2026-12-10",
+  "updatedAt": "2026-12-10",
+  "provenance": "first-party",
+  "category": "web",
+  "tags": [
+    "astro",
+    "site-web",
+    "restaurant",
+    "multilingue",
+    "donnees-structurees"
+  ],
+  "sources": [
+    {
+      "name": "Izakaya Marrakech, site public (version française)",
+      "url": "https://izakaya-marrakech.vercel.app/fr/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Izakaya Marrakech, site public (version anglaise)",
+      "url": "https://izakaya-marrakech.vercel.app/en/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Izakaya Marrakech, site public (version arabe)",
+      "url": "https://izakaya-marrakech.vercel.app/ar/",
+      "type": "enterprise"
+    }
+  ],
+  "client": "Izakaya Marrakech",
+  "sector_fr": "Restauration",
+  "sector_en": "Restaurants",
+  "duration": "En cours",
+  "stack": [
+    "Astro",
+    "Tailwind CSS",
+    "Vercel",
+    "Trois langues (français, anglais, arabe de droite à gauche)",
+    "Données structurées schema.org (Restaurant, Menu, FAQPage)",
+    "Carte Google chargée à la demande"
+  ],
+  "impact_fr": "Mission en cours : le site est en ligne en version de présentation, sur une adresse vercel.app. Lighthouse, sur la page française en mobile, le 10 décembre 2026 : performance 99 sur 100, accessibilité 97 sur 100, bonnes pratiques 100, SEO 100. Les textes clairs sur fond rouge n'atteignent pas le contraste demandé. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés.",
+  "impact_en": "Engagement in progress: the site is live as a presentation version, on a vercel.app address. Lighthouse, on the French page in mobile mode, on 10 December 2026: performance 99 out of 100, accessibility 97 out of 100, best practices 100, SEO 100. Light text on a red background does not reach the contrast required. Traffic, bookings and revenue are not measured.",
+  "metrics": [
+    {
+      "value": "99/100",
+      "label_fr": "Performance sur mobile, page française, Lighthouse, 10 décembre 2026",
+      "label_en": "Mobile performance, French page, Lighthouse, 10 December 2026"
+    },
+    {
+      "value": "97/100",
+      "label_fr": "Accessibilité, page française, Lighthouse, 10 décembre 2026",
+      "label_en": "Accessibility, French page, Lighthouse, 10 December 2026"
+    }
+  ],
+  "illustration": {
+    "src": "/images/illustrations/ds/geo-local-recommande-par-les-ia-rue-halo-paper.webp",
+    "alt_fr": "Une rue de boutiques devant un soleil bas, une seule a un store bleu, trois passants marchent vers elle",
+    "alt_en": "A street of shops in front of a low sun, only one has a blue awning, three passers-by walk towards it",
+    "side": "right"
+  },
+  "showcase": {
+    "kicker_fr": "Le site, en ligne",
+    "kicker_en": "The site, live",
+    "h2_fr": "Le site en <i>version de présentation</i>",
+    "h2_en": "The site as a <i>presentation version</i>",
+    "lede_fr": "Captures réelles du site en ligne sur une adresse vercel.app, pas une maquette. Le numéro de téléphone affiché est fictif.",
+    "lede_en": "Real screenshots of the site online at a vercel.app address, not a mockup. The phone number shown is fictitious.",
+    "url": "https://izakaya-marrakech.vercel.app/fr/",
+    "url_label_fr": "Visiter le site",
+    "url_label_en": "Visit the site",
+    "screens": [
+      {
+        "src": "/images/cases/izakaya-marrakech/home.webp",
+        "alt_fr": "Page d'accueil d'Izakaya Marrakech, version française, avec les boutons « Voir la carte » et « Réserver une table ».",
+        "alt_en": "Home page of Izakaya Marrakech, French version, with the buttons “Voir la carte” and “Réserver une table”.",
+        "kind": "frame",
+        "caption_fr": "L'accueil en français : le quartier, la promesse du restaurant, un accès direct à la carte et à la demande de table.",
+        "caption_en": "The home page in French: the neighbourhood, the restaurant's promise, direct access to the menu and to the table request."
+      },
+      {
+        "src": "/images/cases/izakaya-marrakech/arabe.webp",
+        "alt_fr": "Page d'accueil d'Izakaya Marrakech, version arabe, mise en page inversée de droite à gauche.",
+        "alt_en": "Home page of Izakaya Marrakech, Arabic version, with the layout mirrored right to left.",
+        "kind": "frame",
+        "caption_fr": "La même page en arabe : le sens de lecture est inversé, le menu et les boutons passent à droite.",
+        "caption_en": "The same page in Arabic: the reading direction is reversed, the menu and buttons move to the right."
+      },
+      {
+        "src": "/images/cases/izakaya-marrakech/mobile.webp",
+        "alt_fr": "Deux captures de la page d'accueil sur un écran de téléphone de 390 par 844 pixels, en français à gauche et en arabe à droite.",
+        "alt_en": "Two captures of the home page on a 390 by 844 pixel phone screen, in French on the left and in Arabic on the right.",
+        "kind": "frame",
+        "caption_fr": "Sur téléphone (390 × 844 pixels), en français puis en arabe : les boutons restent dans le premier écran.",
+        "caption_en": "On a phone (390 × 844 pixels), in French then in Arabic: the buttons stay within the first screen."
+      }
+    ]
+  },
+  "author": "simon-beros",
+  "featured": false,
+  "contextStatement_fr": "État : mission en cours, site en ligne en version de présentation sur une adresse vercel.app. Le numéro de téléphone et le nom de domaine définitifs ne sont pas encore branchés. Contexte : Olivier Nacimiento, chef cuisinier, a une izakaya à Marrakech, dans le quartier de Guéliz. Son site tient en trois langues, avec la carte, une demande de table et l'accès. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés.",
+  "contextStatement_en": "State: engagement in progress, the site is live as a presentation version at a vercel.app address. The final phone number and domain name are not yet connected. Context: Olivier Nacimiento, a chef, has an izakaya in Marrakech, in the Guéliz district. His site comes in three languages, with the menu, a table request and directions. Traffic, bookings and revenue are not measured.",
+  "contextStats": [
+    {
+      "value": "3",
+      "label_fr": "Langues : français, anglais et arabe, ce dernier de droite à gauche",
+      "label_en": "Languages: French, English and Arabic, the latter right to left"
+    },
+    {
+      "value": "27",
+      "label_fr": "Plats décrits en données structurées, en 6 rubriques",
+      "label_en": "Dishes described in structured data, in 6 sections"
+    },
+    {
+      "value": "99/100",
+      "label_fr": "Performance mobile, page française, Lighthouse, 10 décembre 2026",
+      "label_en": "Mobile performance, French page, Lighthouse, 10 December 2026"
+    },
+    {
+      "value": "97/100",
+      "label_fr": "Accessibilité, page française, Lighthouse, 10 décembre 2026",
+      "label_en": "Accessibility, French page, Lighthouse, 10 December 2026"
+    }
+  ],
+  "bottlenecksHeading_fr": "Ce qu'un site de restaurant à Marrakech doit tenir.",
+  "bottlenecksHeading_en": "What a restaurant site in Marrakech has to handle.",
+  "bottlenecks": [
+    {
+      "num": "01",
+      "kicker_fr": "§ Langues",
+      "kicker_en": "§ Languages",
+      "title_fr": "Trois langues, dont une qui se lit de droite à gauche",
+      "title_en": "Three languages, one of which reads right to left",
+      "body_fr": "Le site existe en français, en anglais et en arabe. La version arabe est servie de droite à gauche : la mise en page se retourne, pas seulement le texte. Chaque version désigne les deux autres aux moteurs de recherche.",
+      "body_en": "The site exists in French, English and Arabic. The Arabic version is served right to left: the layout flips, not only the text. Each version points search engines to the other two."
+    },
+    {
+      "num": "02",
+      "kicker_fr": "§ Carte",
+      "kicker_en": "§ Menu",
+      "title_fr": "Une carte que les moteurs peuvent lire",
+      "title_en": "A menu search engines can read",
+      "body_fr": "Les 27 plats, répartis en 6 rubriques avec leur prix, sont décrits en données structurées, comme l'adresse, les horaires et six questions fréquentes. Un moteur de recherche lit la carte sans avoir à la deviner.",
+      "body_en": "The 27 dishes, split into 6 sections with their price, are described in structured data, like the address, the opening hours and six frequently asked questions. A search engine reads the menu without having to guess it."
+    },
+    {
+      "num": "03",
+      "kicker_fr": "§ Accès",
+      "kicker_en": "§ Directions",
+      "title_fr": "Une carte Google qui ne se charge pas toute seule",
+      "title_en": "A Google map that does not load by itself",
+      "body_fr": "La carte n'apparaît que si le visiteur la demande, et le site l'écrit : rien n'est envoyé à Google avant le clic. À l'ouverture de la page, aucune carte tierce n'est chargée.",
+      "body_en": "The map appears only when the visitor asks for it, and the site says so: nothing is sent to Google before the click. When the page opens, no third-party map is loaded."
+    }
+  ],
+  "approachHeading_fr": "Ce qui est en ligne, ce qui reste à brancher.",
+  "approachHeading_en": "What is live, what is still to be connected.",
+  "phases": [
+    {
+      "num": "01",
+      "label_fr": "Un site en trois langues",
+      "label_en": "A site in three languages",
+      "body_fr": "Versions française, anglaise et arabe, avec un sélecteur de langue en haut de page. Les balises hreflang (fr-MA, en, ar-MA, x-default) relient les trois versions.",
+      "body_en": "French, English and Arabic versions, with a language switcher at the top of the page. The hreflang tags (fr-MA, en, ar-MA, x-default) link the three versions.",
+      "meta_fr": "En ligne",
+      "meta_en": "Live"
+    },
+    {
+      "num": "02",
+      "label_fr": "La carte, les horaires, l'accès",
+      "label_en": "The menu, the hours, directions",
+      "body_fr": "La carte en 6 rubriques et 27 plats avec leur prix en dirhams, les horaires de la semaine, l'adresse et un lien vers Google Maps.",
+      "body_en": "The menu in 6 sections and 27 dishes with their price in dirhams, the opening hours for the week, the address and a link to Google Maps.",
+      "meta_fr": "En ligne",
+      "meta_en": "Live"
+    },
+    {
+      "num": "03",
+      "label_fr": "Données structurées",
+      "label_en": "Structured data",
+      "body_fr": "Restaurant, Menu, FAQPage (six questions), horaires d'ouverture et adresse postale, dans le code de chaque version.",
+      "body_en": "Restaurant, Menu, FAQPage (six questions), opening hours and postal address, in the code of each version.",
+      "meta_fr": "En ligne",
+      "meta_en": "Live"
+    },
+    {
+      "num": "04",
+      "label_fr": "Une demande de table par formulaire",
+      "label_en": "A table request by form",
+      "body_fr": "Le formulaire demande le nom, le téléphone, l'e-mail, la date, l'heure et le nombre de convives, et annonce une confirmation par téléphone. Le numéro affiché est fictif : cette confirmation n'est pas encore en service.",
+      "body_en": "The form asks for the name, phone, e-mail, date, time and number of guests, and announces a confirmation by phone. The number shown is fictitious: that confirmation is not yet in service.",
+      "meta_fr": "Présentation",
+      "meta_en": "Presentation"
+    },
+    {
+      "num": "05",
+      "label_fr": "Numéro et nom de domaine définitifs",
+      "label_en": "Final number and domain name",
+      "body_fr": "Le site vit sur une adresse vercel.app. Le domaine izakaya-marrakech.ma, utilisé pour l'adresse e-mail affichée, ne répondait pas le 10 décembre 2026.",
+      "body_en": "The site lives at a vercel.app address. The domain izakaya-marrakech.ma, used for the e-mail address shown, did not resolve on 10 December 2026.",
+      "meta_fr": "À brancher",
+      "meta_en": "To connect"
+    }
+  ],
+  "deliverablesKicker_fr": "§ Ce qui est en place",
+  "deliverablesKicker_en": "§ What is in place",
+  "deliverablesHeading_fr": "Un site, une carte lisible, un formulaire.",
+  "deliverablesHeading_en": "A site, a readable menu, a form.",
+  "deliverableCards": [
+    {
+      "title_fr": "Site Astro en trois langues",
+      "title_en": "Astro site in three languages",
+      "body_fr": "Français, anglais et arabe, sous /fr/, /en/ et /ar/. La version arabe se lit de droite à gauche.",
+      "body_en": "French, English and Arabic, under /fr/, /en/ and /ar/. The Arabic version reads right to left.",
+      "format_fr": "VOLET SITE",
+      "format_en": "SITE STRAND"
+    },
+    {
+      "title_fr": "La carte du restaurant",
+      "title_en": "The restaurant's menu",
+      "body_fr": "Six rubriques, vingt-sept plats avec leur prix en dirhams, les mentions utiles aux végétariens et les plats signature.",
+      "body_en": "Six sections, twenty-seven dishes with their price in dirhams, the notes useful to vegetarians and the signature dishes.",
+      "format_fr": "VOLET SITE",
+      "format_en": "SITE STRAND"
+    },
+    {
+      "title_fr": "Un formulaire de demande de table",
+      "title_en": "A table request form",
+      "body_fr": "Nom, téléphone, e-mail, date, heure, convives et un champ libre. Le texte annonce une confirmation par téléphone.",
+      "body_en": "Name, phone, e-mail, date, time, guests and a free field. The text announces a confirmation by phone.",
+      "format_fr": "VOLET SITE",
+      "format_en": "SITE STRAND"
+    },
+    {
+      "title_fr": "Horaires, adresse et carte à la demande",
+      "title_en": "Hours, address and map on request",
+      "body_fr": "Les horaires de la semaine, l'adresse et un bouton qui charge la carte Google seulement après le clic.",
+      "body_en": "The week's opening hours, the address and a button that loads the Google map only after the click.",
+      "format_fr": "VOLET SITE",
+      "format_en": "SITE STRAND"
+    },
+    {
+      "title_fr": "Données structurées pour les moteurs",
+      "title_en": "Structured data for search engines",
+      "body_fr": "Restaurant, Menu (6 sections, 27 plats avec offre), FAQPage (6 questions), horaires et adresse postale.",
+      "body_en": "Restaurant, Menu (6 sections, 27 dishes with an offer), FAQPage (6 questions), opening hours and postal address.",
+      "format_fr": "VOLET RÉFÉRENCEMENT",
+      "format_en": "SEO STRAND"
+    }
+  ],
+  "impactKicker_fr": "§ Où en est la mission",
+  "impactKicker_en": "§ Where the engagement stands",
+  "resultsHeading_fr": "Ce que Lighthouse a mesuré le 10 décembre 2026.",
+  "resultsHeading_en": "What Lighthouse measured on 10 December 2026.",
+  "stackLead_fr": "Astro et Tailwind CSS servis par Vercel, trois versions de langue, des données structurées schema.org et une carte Google chargée à la demande. Le branchement définitif du numéro, de l'adresse e-mail et du nom de domaine reste à faire.",
+  "stackLead_en": "Astro and Tailwind CSS served by Vercel, three language versions, schema.org structured data and a Google map loaded on request. Connecting the final number, e-mail address and domain name is still to do.",
+  "ctaHeading_fr": "Votre site parle-t-il <i>la langue de vos clients</i> ?",
+  "ctaHeading_en": "Does your site speak <i>your customers' language</i>?",
+  "ctaSubtitle_fr": "L'audit gratuit de 45 minutes sert à regarder votre site actuel, les langues qu'il parle, les informations pratiques qu'il donne et ce qui peut être simplifié.",
+  "ctaSubtitle_en": "The free 45-minute audit looks at your current site, the languages it speaks, the practical information it gives and what can be simplified.",
+  "card": {
+    "order": 10,
+    "sector_fr": "Restauration",
+    "sector_en": "Restaurants",
+    "title_fr": "Izakaya Marrakech",
+    "title_en": "Izakaya Marrakech",
+    "headline_fr": "Un site de restaurant en français, anglais et arabe, avec une carte que les moteurs peuvent lire.",
+    "headline_en": "A restaurant site in French, English and Arabic, with a menu search engines can read.",
+    "duration_fr": "En cours",
+    "duration_en": "In progress"
+  },
+  "faq_fr": [
+    {
+      "q": "Le site d'Izakaya est-il en ligne définitivement ?",
+      "a": "Pas encore. Il est en ligne en version de présentation, sur une adresse vercel.app. Le numéro de téléphone affiché est fictif et le nom de domaine izakaya-marrakech.ma ne répondait pas le 10 décembre 2026. Le numéro et le domaine définitifs ne sont pas branchés."
+    },
+    {
+      "q": "En quelles langues le site est-il disponible ?",
+      "a": "En français, en anglais et en arabe. La version arabe est servie de droite à gauche, avec une mise en page inversée. Chaque version déclare les deux autres aux moteurs de recherche."
+    },
+    {
+      "q": "Y a-t-il des chiffres de fréquentation ou de réservations ?",
+      "a": "Non. Les seules mesures reprises ici sont celles de Lighthouse du 10 décembre 2026, sur la page française en mobile : performance 99 sur 100, accessibilité 97 sur 100. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is Izakaya's site live for good?",
+      "a": "Not yet. It is online as a presentation version, at a vercel.app address. The phone number shown is fictitious and the domain name izakaya-marrakech.ma did not resolve on 10 December 2026. The final number and domain are not connected."
+    },
+    {
+      "q": "In which languages is the site available?",
+      "a": "In French, English and Arabic. The Arabic version is served right to left, with a mirrored layout. Each version declares the other two to search engines."
+    },
+    {
+      "q": "Are there traffic or booking figures?",
+      "a": "No. The only measurements used here are Lighthouse's of 10 December 2026, on the French page in mobile mode: performance 99 out of 100, accessibility 97 out of 100. Traffic, bookings and revenue are not measured."
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "html_fr": "<h2>Un site de restaurant, en trois langues</h2>\n<p>Olivier Nacimiento, chef cuisinier, a une izakaya à Marrakech, dans le quartier de Guéliz. Son site (<a href=\"https://izakaya-marrakech.vercel.app/fr/\" rel=\"noopener\">izakaya-marrakech.vercel.app</a>) présente la carte, la maison, la salle et l'accès, et propose une demande de table. Il existe en français, en anglais et en arabe. Pour un site de PME bâti de la même façon, voyez notre page <a href=\"/services/site-web-ia\">création de site</a>.</p>\n<h2>Une version de présentation, pas encore le site définitif</h2>\n<p>Le site est en ligne sur une adresse vercel.app. Le numéro affiché (+212 5 24 00 00 00) est fictif, et le domaine izakaya-marrakech.ma, qui sert à l'adresse e-mail affichée, ne répondait pas le 10 décembre 2026. Tant que ces deux éléments ne sont pas branchés, la confirmation par téléphone que le formulaire annonce n'existe pas encore. Je préfère l'écrire ici plutôt que de laisser croire à un site en production.</p>\n<h2>L'arabe se lit de droite à gauche</h2>\n<p>La version arabe n'est pas une traduction posée dans la mise en page française. Elle est servie de droite à gauche : le menu, les boutons et l'image passent de l'autre côté. Les trois versions se déclarent entre elles (fr-MA, en, ar-MA, plus une version par défaut), pour que chacune soit proposée au bon lecteur.</p>\n<h2>Une carte lisible par les moteurs</h2>\n<p>Les plats ne sont pas seulement affichés : les 27 plats, répartis en 6 rubriques avec leur prix, sont aussi décrits en données structurées, avec l'adresse, les horaires et six questions fréquentes. C'est ce qui permet à un moteur de recherche de lire la carte sans la deviner. Le référencement d'un restaurant se joue d'abord là, avant le contenu : voyez notre page <a href=\"/services/seo-geo-contenu\">SEO et GEO</a>.</p>\n<h2>Ce qui n'est pas mesuré</h2>\n<p>Lighthouse a été lancé une fois, en local, sur la page française en mobile, le 10 décembre 2026 : performance 99 sur 100, accessibilité 97 sur 100, bonnes pratiques 100, SEO 100. Les points manquants en accessibilité viennent du contraste de textes clairs sur fond rouge, dont le bouton « Réserver ». Les versions anglaise et arabe n'ont pas été mesurées. Fréquentation, réservations et chiffre d'affaires ne sont pas mesurés non plus, et aucune citation du client n'est publiée.</p>",
+      "html_en": "<h2>A restaurant site, in three languages</h2>\n<p>Olivier Nacimiento, a chef, has an izakaya in Marrakech, in the Guéliz district. His site (<a href=\"https://izakaya-marrakech.vercel.app/fr/\" rel=\"noopener\">izakaya-marrakech.vercel.app</a>) presents the menu, the house, the dining room and directions, and offers a table request. It exists in French, English and Arabic. For an SME site built the same way, see our <a href=\"/services/site-web-ia\">website creation</a> page.</p>\n<h2>A presentation version, not yet the final site</h2>\n<p>The site is online at a vercel.app address. The number shown (+212 5 24 00 00 00) is fictitious, and the domain izakaya-marrakech.ma, used for the e-mail address shown, did not resolve on 10 December 2026. Until both are connected, the phone confirmation the form announces does not exist yet. I would rather say so here than let anyone think the site is in production.</p>\n<h2>Arabic reads right to left</h2>\n<p>The Arabic version is not a translation dropped into the French layout. It is served right to left: the menu, the buttons and the image move to the other side. The three versions declare each other (fr-MA, en, ar-MA, plus a default), so that each is offered to the right reader.</p>\n<h2>A menu search engines can read</h2>\n<p>The dishes are not only displayed: the 27 dishes, split into 6 sections with their price, are also described in structured data, together with the address, the opening hours and six frequently asked questions. That is what lets a search engine read the menu without guessing it. A restaurant's search visibility starts there, before the content: see our <a href=\"/services/seo-geo-contenu\">SEO and GEO</a> page.</p>\n<h2>What is not measured</h2>\n<p>Lighthouse was run once, locally, on the French page in mobile mode, on 10 December 2026: performance 99 out of 100, accessibility 97 out of 100, best practices 100, SEO 100. The missing accessibility points come from the contrast of light text on a red background, including the “Réserver” button. The English and Arabic versions were not measured. Traffic, bookings and revenue are not measured either, and no client quote is published.</p>"
+    }
+  ]
+}

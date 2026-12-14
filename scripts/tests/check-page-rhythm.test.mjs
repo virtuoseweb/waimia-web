@@ -44,8 +44,19 @@ test('rythme : une page au gabarit G1 est conforme', () => {
   assert.ok(metrics.words >= 1200 && metrics.words <= 1800, `mots : ${metrics.words}`);
 });
 
-test('rythme : automatisation-n8n actuelle échoue pour les motifs attendus', () => {
+test('rythme : automatisation-n8n, passée au gabarit G1, reste conforme', () => {
   const page = JSON.parse(readFileSync(new URL('src/content/services/automatisations/automatisation-n8n.json', ROOT), 'utf8'));
+  assert.deepEqual(assessPage(page, recipe).problems, []);
+});
+
+test('rythme : une page hors gabarit échoue pour les motifs attendus', () => {
+  const page = g1Page();
+  // Ancienne forme : 15 sections, sans preuve chiffrée ni témoignage, FAQ courte, paragraphe long.
+  page.sections = page.sections.filter((s) => !['metric-shift', 'testimonial-block'].includes(s.type));
+  page.sections.find((s) => s.type === 'deliverables-grid').items[0].body_fr = words(40);
+  const faq = page.sections.find((s) => s.type === 'faq-accordion');
+  faq.items = faq.items.slice(0, 2);
+  while (page.sections.length < 15) page.sections.splice(3, 0, { type: 'editorial-prose', h2_fr: 'Prose', html_fr: `<p>${words(20)}</p>` });
   const p = assessPage(page, recipe).problems.join('\n');
   assert.match(p, /15 sections \(attendu 9 à 11\)/);
   assert.match(p, /paragraphe de \d+ mots/);

@@ -144,16 +144,15 @@ function extractSectionTypeEnum(fullSchema) {
 
 // Forme LÉGÈRE de `sections` : enveloppe de page uniquement. On NE réinjecte PAS les
 // ~199 schémas de section (cela ferait ~1.5 Mo par fichier × 6 = bloat). Le contrat
-// DÉTAILLÉ par type de section est servi ailleurs, volontairement hors de ce schéma :
-//   - le serveur MCP catalogue (#41 : catalogue_get_section / ds_tokens)
-//   - src/lib/section-slots.generated.json (contrat de slots par type)
+// DÉTAILLÉ par type de section vit dans son schema Zod
+// (packages/ds-kernel/src/sections/<type>/schema.ts), volontairement hors de ce schéma.
 // Ici on ne contraint que `type` (enum des noms valides) et on laisse passer le reste
 // (`additionalProperties: true`) pour ne pas dupliquer le contrat de chaque section.
 function lightSectionsSchema(typeEnum) {
   return {
     type: 'array',
     description:
-      'Sections composables. Le contrat detaille par type est servi par le serveur MCP catalogue (#41) et section-slots.generated.json, hors de ce schema d enveloppe.',
+      'Sections composables. Le contrat detaille par type vit dans packages/ds-kernel/src/sections/<type>/schema.ts, hors de ce schema d enveloppe.',
     items: {
       type: 'object',
       required: ['type'],

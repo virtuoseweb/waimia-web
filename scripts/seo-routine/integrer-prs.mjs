@@ -20,12 +20,7 @@ import { pathToFileURL } from 'node:url';
 
 export const CALENDRIER = 'docs/seo/calendrier-editorial.json';
 export const JOURNAL = 'docs/seo/journal.md';
-const GENERATEURS = [
-  'scripts/gen-section-aggregate.mjs',
-  'scripts/gen-section-usage.mjs',
-  'scripts/gen-section-instances.mjs',
-  'scripts/gen-site-pages.mjs',
-];
+const GENERATEURS = ['scripts/gen-section-aggregate.mjs'];
 
 // Ordre de check-calendar.mjs (STATUTS) : une entrée ne recule jamais dans cet ordre.
 const RANG_STATUT = ['idée', 'planifié', 'en cours', 'publié', 'mesuré', 'abandonné'];
