@@ -5328,6 +5328,49 @@
       "origine": "docs/seo/data/latest.json, collecte du 14 décembre 2026 : indexation.notIndexed (weeksNotIndexed 10 et 9) et gsc-performance.json (aucune impression).",
       "pr": null,
       "resultat": null
+    },
+    {
+      "id": "w51-actu-claude-enterprise-auto-routeur",
+      "type": "article",
+      "titreProvisoire": "Claude Enterprise Auto : le routeur de modèles, à régler avant de l'activer",
+      "requeteCible": "claude enterprise auto",
+      "intention": "Savoir ce que le routeur Auto change pour une organisation Claude Enterprise et s'il faut l'activer.",
+      "urlCible": "/blog/claude-enterprise-auto-routeur-modeles",
+      "angle": "Actualité (runbook 4.0) : les articles français du 14 décembre (briefia.fr, davidlacour.com, unite.ai/fr, ia-actualites.com) résument l'annonce ; aucun ne relie le routeur à la facturation Enterprise à l'usage (tarif API), aucun ne donne de procédure de pilote ni de cas où ne pas l'activer ; ClaudIn et Tensoria couvrent le choix de modèle mais pas Auto. Apporté : qui est concerné (Enterprise seulement, exclusions), tableau des trois modèles avec prix et rôle, exemple illustratif chiffré, limites de modèle levées, 28 jours de conservation des demandes de routage, procédure en six étapes, « ne l'activez pas si ».",
+      "sourcesALire": [
+        "https://claude.com/resources/articles/auto-model-router (lu le 15 décembre 2026)",
+        "https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta et /fr/articles/18415222-routeur-de-modele-dans-claude-unifie-beta (lus le 15 décembre 2026)",
+        "https://platform.claude.com/docs/en/about-claude/pricing ; https://claude.com/pricing (lus le 15 décembre 2026)",
+        "https://www.briefia.fr/article/anthropic-lance-auto-pour-choisir-le-modele-dans-claude-enterprise ; https://davidlacour.com/actualites-ia/098705da-915e-4e86-90c8-2792b8aa2b53/claude-enterprise-auto-routeur-modeles-beta-acces-couts-conservation ; https://www.unite.ai/fr/anthropic-launches-auto-model-router-in-beta-for-claude-enterprise/ ; https://ia-actualites.com/claude-auto-router-danthropic-lia-qui-choisit-le-modele-parfait-pour-chaque-conversation ; https://thenextweb.com/news/anthropic-auto-model-router-claude-enterprise (lus le 15 décembre 2026)",
+        "https://www.claudin.tech/blog/claude-opus-sonnet-quel-modele ; https://www.claudin.tech/blog/couts-ia-claude-enterprise-controle ; https://www.claudin.tech/blog/claude-team-vs-enterprise ; https://tensoria.fr/guide/claude-entreprise (concurrents, lus le 15 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur « claude enterprise auto » ou « claude auto router », deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 15 décembre 2026 : claude.com/blog, « Introducing a model router for Claude Enterprise » (14 décembre 2026) ; aucune page du site ne mentionnait le routeur (rg « model router|routeur de mod » dans src/content : 0)."
+    },
+    {
+      "id": "w51-revision-claude-auto-widgets-duet",
+      "type": "révision",
+      "titreProvisoire": "Hub prix Claude et guide du choix de modèle : Auto, widgets, Duet sorti de l'aperçu",
+      "requeteCible": "prix claude",
+      "intention": "Connaître les offres et fonctions de Claude à jour.",
+      "urlCible": "/ressources/guides/claude-fonctionnalites-pme",
+      "angle": "Règle 4.1-4 et S35 (nouveauté Claude, pages de fond sous 48 h) : Auto (Enterprise, 14 décembre) et widgets (Pro, Max, Ultra, 14 décembre) ajoutés au hub ; paragraphe Duet du hub et de /ressources/guides/quel-modele-claude-choisir corrigé (liste d'attente aux États-Unis, alors que Duet est ouvert depuis le 10 décembre à Pro, Max, Ultra et Team hors EEE ; Enterprise en bêta privée) ; délai S35 dépassé pour Duet (annonce du 10 décembre).",
+      "sourcesALire": [
+        "https://claude.com/resources/articles/auto-model-router (lu le 15 décembre 2026)",
+        "https://claude.com/resources/articles/make-widgets ; https://claude.com/changelog/home-screen-widgets-from-claude (lus le 15 décembre 2026)",
+        "https://claude.com/blog (annonce Duet du 10 décembre 2026, lue le 15 décembre 2026)",
+        "https://claude.com/pricing (lu le 15 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « Auto » et « widget » servis en production sur le hub ; plus de « liste d'attente » pour Duet sur le hub et sur /ressources/guides/quel-modele-claude-choisir.",
+      "resultat": null,
+      "origine": "Veille du 15 décembre 2026 : claude.com/blog (entrées des 10 et 14 décembre 2026)."
     }
   ]
 }
