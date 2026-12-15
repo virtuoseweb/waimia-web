@@ -17,9 +17,12 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 
 ## Design et contenu
 
-- Tokens DS figés, catalogue actif : valeurs/calculs/transparences sur les variables
-  existantes permis. Nouveau type ou variante : tâche dédiée, DS Studio, propagation
-  au catalogue ; aucun changement de page/template live hors tâche dédiée.
+- Design en artefact (décision de Simon du 12/12/2026, `docs/state/29-goal-excellence-pages.md` §13) :
+  chaque modèle de page se conçoit et s'itère dans un artefact Claude Design ; une version
+  publiée ne se remplace jamais, chaque itération est une nouvelle page du canevas (`-v2`, `-v3`).
+  L'outillage DS du site (DS Studio, catalogue, builder, atelier, prévisualisations) est retiré
+  (PR #384 et #385) : ne pas le recréer. Tokens de couleur et de typographie figés ;
+  aucun changement de page/template live hors lot dédié.
 - Source d'une section : `src/sections/<type>/` (`Component.astro`, `index.ts`), schéma dans
   `packages/ds-kernel/src/sections/<type>/schema.ts`. Régénérer via `gen:section-aggregate` (REPLACE),
   vérifier `check:section-modules`. Ne pas éditer les agrégats/god-files générés ni
@@ -34,8 +37,7 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
   `html_en`). Pas de retour au MDX ; Markdown `dashboard-seo` = exception POC.
   Source : `docs/audits/01-template-registry-migration.md`.
 - Contenu réutilisé : source partagée par ID/slug, override d'instance possible ;
-  aucune copie de valeur entre pages. Studio : `/agence/ds-studio`, catalogue :
-  `/agence/design-system`. La restriction du catalogue Amploi ne s'applique pas ici.
+  aucune copie de valeur entre pages. La restriction du catalogue Amploi ne s'applique pas ici.
 
 ## Vérifier et livrer, y compris sans configuration globale
 
@@ -65,7 +67,7 @@ Distinct du produit Waimia OS. Ne pas modifier l'agrégateur `waimia-v2`.
 
 Le rôle fixe modèle et effort (socle Claude ou Codex).
 - `checker` : build, `astro check`, `check:*`, board ; `editor` : régénérations et patchs décidés.
-- `coder` : section, template, adaptateur ; `designer` : rendu, DS Studio, variantes dark,
+- `coder` : section, template, adaptateur ; `designer` : maquettes en artefact, rendu, variantes dark,
   preuve GF-1 visuelle ; `reviewer` avant merge vers `main`.
 - `analyst` : contenu JSON, SEO/GEO, rédaction, audit écrit ; `explorer` : cartographie du catalogue.
 - Workflows `.claude/workflows/` : 3 workers lourds (build, navigateur) simultanés au plus.
