@@ -83,7 +83,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Gemini Decision 2 : article de fond planifié en 2026-W52 plutôt qu'une actualité du jour (API de développeur, documentation à lire avant d'écrire). Pour défaire : avancer l'entrée.
 - Signal Business Hub du 16 décembre versé à la révision déjà planifiée, pas de nouvelle entrée.
 
-**CI et production** : voir le commit de suivi.
+**CI et production** : `origin/main` n'avait pas avancé : push direct sur `main` de `d2407d06` (contenu, https://github.com/virtuoseweb/waimia-web/commit/d2407d063d2c954819bac6c50bd7f28a80f4c167). Run CI 49739271772 sur `d2407d06` : `success` (Build, SEO build de production, E2E sur build servi). waimia.com après déploiement (Playwright, `fetch` sans cache) : `/blog/chatgpt-skydive-mac-entreprise` 200 avec le H1 attendu (page qui n'existe que dans ce lot, servie comme marqueur) · `/` 200 · `.md` de l'actualité 200 · illustration `chatgpt-skydive-parachute-paper.webp` 200 · `/llms.txt` 200 et contient l'actualité · `/ressources/guides/claude-plugins-entreprise` 200 avec « sorti de la bêta le 15 décembre » · `/ressources/guides/chatgpt-dots`, `/ressources/guides/chatgpt-navigateur-cloud-entreprise` et `/blog/chatgpt-pro-ou-business-petite-equipe` 200 avec le lien vers l'actualité. Aucune redirection ajoutée. Aucun revert.
 
 ### 2026-12-15 (session de production du mardi, 2026-W51, collecte du 14 décembre 2026)
 
