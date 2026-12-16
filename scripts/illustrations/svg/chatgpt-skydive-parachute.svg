@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un immense écran posé sur la plaine ; une grande flèche de
+       curseur descend du ciel sous un parachute et va se poser sur l'écran ; au pied de
+       l'écran, deux employés lèvent les yeux, l'un tend la main comme pour la reprendre ».
+       Skydive pilote le Mac sous les yeux de son utilisateur. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <!-- L'immense écran : la grande forme -->
+  <rect x="640" y="150" width="620" height="330" fill="{{shadow}}"/>
+  <rect x="660" y="168" width="580" height="292" fill="{{shape}}"/>
+  <rect x="660" y="168" width="580" height="26" fill="{{deep}}" opacity="0.25"/>
+  <rect x="700" y="232" width="210" height="150" fill="{{pale}}" opacity="0.35"/>
+  <rect x="940" y="232" width="250" height="40" fill="{{pale}}" opacity="0.35"/>
+  <rect x="940" y="290" width="250" height="40" fill="{{pale}}" opacity="0.35"/>
+  <rect x="940" y="348" width="160" height="34" fill="{{pale}}" opacity="0.35"/>
+  <!-- Pied -->
+  <rect x="925" y="480" width="50" height="34" fill="{{shadow}}"/>
+  <rect x="860" y="508" width="180" height="10" fill="{{shadow}}"/>
+
+  <!-- Sol -->
+  <rect y="512" width="1456" height="112" fill="{{ground}}"/>
+  <rect y="512" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="570" width="1456" height="54" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- Le parachute et sa flèche de curseur, qui descend vers l'écran -->
+  <path d="M330 150 Q450 40 570 150 Q540 138 510 150 Q480 138 450 150 Q420 138 390 150 Q360 138 330 150 Z" fill="{{detail}}"/>
+  <path d="M390 150 Q420 70 450 52 Q480 70 510 150" fill="none" stroke="{{deep}}" stroke-width="3" opacity="0.4"/>
+  <line x1="332" y1="150" x2="440" y2="262" stroke="{{subject}}" stroke-width="2.5"/>
+  <line x1="450" y1="150" x2="448" y2="258" stroke="{{subject}}" stroke-width="2.5"/>
+  <line x1="568" y1="150" x2="460" y2="262" stroke="{{subject}}" stroke-width="2.5"/>
+  <path d="M440 254 L440 360 L466 334 L484 376 L500 368 L482 328 L518 326 Z" fill="{{light}}" stroke="{{subject}}" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Trajectoire pointillée vers l'écran -->
+  <path d="M520 380 Q600 420 690 400" fill="none" stroke="{{deep}}" stroke-width="4" stroke-dasharray="10 12" opacity="0.45"/>
+
+  <!-- Employé qui tend la main vers le curseur -->
+  <use href="#man" transform="translate(560 512) scale(1.25)"/>
+  <path d="M572 412 L600 372" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Employé qui regarde, un peu en retrait -->
+  <use href="#man" transform="translate(470 512) scale(1.05)"/>
+</svg>

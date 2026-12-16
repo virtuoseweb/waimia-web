@@ -5281,7 +5281,8 @@
       "angle": "Règle 4.1-4 : Search Engine Roundtable (10 et 11 décembre 2026) rapporte l'ouverture de Business Hub à plus de catégories, dont les services, et de nouvelles méthodes de vérification (DNS TXT, balise meta, fichier HTML, Cloudflare). À confirmer dans l'aide d'OpenAI avant toute correction.",
       "sourcesALire": [
         "Aide OpenAI sur ChatGPT Business Hub, version du jour",
-        "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html (signal, non primaire)"
+        "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html (signal, non primaire)",
+        "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/ (signal du 16 décembre 2026, non primaire : le guide de Business Hub dirait que des agents peuvent publier automatiquement)"
       ],
       "semainePrevue": "2026-W51",
       "statut": "planifié",
@@ -5371,6 +5372,65 @@
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « Auto » et « widget » servis en production sur le hub ; plus de « liste d'attente » pour Duet sur le hub et sur /ressources/guides/quel-modele-claude-choisir.",
       "resultat": null,
       "origine": "Veille du 15 décembre 2026 : claude.com/blog (entrées des 10 et 14 décembre 2026)."
+    },
+    {
+      "id": "w51-actu-chatgpt-skydive",
+      "type": "article",
+      "titreProvisoire": "ChatGPT Skydive en PME : à qui donner le siège Premium",
+      "requeteCible": "chatgpt skydive",
+      "intention": "Savoir si une PME française peut utiliser Skydive, ce qu'il coûte et comment le cadrer.",
+      "urlCible": "/blog/chatgpt-skydive-mac-entreprise",
+      "angle": "Actualité (runbook 4.0), annonce du 14 décembre non relevée par la veille du 15. La SERP française (tensoria.fr, entreprisma.fr, actualitecloud.com, lemondeinformatique.fr, blogdumoderateur.com) couvre accès, quota et risque écran ; Tensoria donne un prix « relayé par la presse » sans source OpenAI. Manquent : le siège comme seul levier documenté et son surcoût chiffré, le plafond de rechargement et la limite par membre, le refus d'enregistrement d'écran par profil MDM (Apple), la différence Skydive, dots, navigateur cloud, un test en cinq étapes et « ne l'ouvrez pas si ».",
+      "sourcesALire": [
+        "https://openai.com/fr-FR/index/meet-skydive/ ; https://openai.com/index/meet-skydive (lus le 16 décembre 2026)",
+        "https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac ; https://learn.chatgpt.com/docs/features/skydive (lus le 16 décembre 2026)",
+        "https://help.openai.com/en/articles/8792536-managing-billing-and-seats-in-chatgpt-business ; https://help.openai.com/en/articles/8542216-managing-members-seat-types-and-roles-in-chatgpt-business ; https://help.openai.com/en/articles/20001155-managing-credits-and-spend-controls-in-chatgpt-business ; https://openai.com/fr-FR/business/pricing/ (lus le 16 décembre 2026)",
+        "https://support.apple.com/guide/deployment/privacy-preferences-policy-control-payload-dep38df53c2a/web ; https://github.com/apple/device-management/blob/release/mdm/profiles/com.apple.TCC.configuration-profile-policy.yaml (lus le 16 décembre 2026)",
+        "https://tensoria.fr/blog/chatgpt-skydive-entreprise (concurrent) ; https://entreprisma.fr/actualites/openai/article/ia-automatisation/skydive-chatgpt-france ; https://actualitecloud.com/openai-skydive-chatgpt-mac-entreprises-business-premium/ ; https://www.lemondeinformatique.fr/donnees-ia/avec-skydive-openai-accelere-le-controle-vocal-des-ordinateurs ; https://www.blogdumoderateur.com/openai-lance-skydive/ ; https://iphonesoft.fr/2026/12/14/chatgpt-skydive-controler-mac-voix ; https://www.beri.net/article/openai-skydive-chatgpt-mac-computer-use-business-premium-5-hours-week-shared-codex-allowance-screen-recording-accessibility-no-admin-controls-documented-it-checklist ; https://jazz.security/dlp-explained/dlp-basics/chatgpt-skydive-on-work-macs-company-data/ (lus le 16 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur « chatgpt skydive » ou « skydive openai », deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 16 décembre 2026 : flux OpenAI News (« Meet Skydive », 14 décembre 2026), Blog du Modérateur et Le Monde Informatique (15 décembre) ; rg « Skydive » dans src/content : 0."
+    },
+    {
+      "id": "w51-revision-salesforce-claude-ga",
+      "type": "révision",
+      "titreProvisoire": "Plugins Claude : Salesforce in Claude sorti de la bêta",
+      "requeteCible": "plugins claude entreprise",
+      "intention": "Connaître les plugins Claude disponibles pour une entreprise.",
+      "urlCible": "/ressources/guides/claude-plugins-entreprise",
+      "angle": "Règle 4.1-4 et S35 (nouveauté Claude sous 48 h) : le guide disait « Salesforce in Claude » en bêta ; disponible sur Team et Enterprise depuis le 15 décembre 2026, avec des skills marketing, Revenue Cloud et B2B Commerce, et les prérequis Salesforce (édition Enterprise ou supérieure, Flex Credits).",
+      "sourcesALire": [
+        "https://claude.com/changelog/salesforce-in-claude-is-generally-available ; https://claude.com/resources/articles/salesforce-in-claude ; https://support.claude.com/en/articles/16952184-set-up-salesforce-in-claude-for-your-organization (lus le 16 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « sorti de la bêta le 15 décembre 2026 » servi en production sur le guide.",
+      "resultat": null,
+      "origine": "Veille du 16 décembre 2026 : claude.com/changelog et claude.com/blog (15 décembre 2026)."
+    },
+    {
+      "id": "idee-gemini-decision-2-classification",
+      "type": "article",
+      "titreProvisoire": "Gemini Decision 2 : classer et trier dans vos automatisations sans modèle génératif",
+      "requeteCible": "gemini decision 2",
+      "intention": "Savoir si un modèle de décision peut remplacer un appel LLM génératif pour trier des leads, des tickets ou des documents dans n8n ou Make.",
+      "urlCible": "/blog/gemini-decision-2-automatisation",
+      "angle": "Hypothèse : aucun contenu français ne relie le modèle de décision (questions oui/non, choix, barème, 0,10 $ par million de jetons d'entrée, aucun jeton de sortie facturé) aux usages d'automatisation d'une PME (tri de leads, routage de tickets, contrôle de contrats). À confirmer en lisant la documentation de l'API Decisions et ses conditions (données, région) avant d'écrire.",
+      "sourcesALire": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ (lu le 16 décembre 2026)",
+        "Documentation de l'API Gemini Decisions (Google AI Studio) et conditions de Gemini for business, à lire"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur « gemini decision », deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 16 décembre 2026 : Google, « Gemini Decision 2: A frontier decision model » (15 décembre 2026), en une de Hacker News ; rg « Gemini Decision|Decisions API » dans src/content : 0."
     }
   ]
 }
