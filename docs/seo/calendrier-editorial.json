@@ -4841,7 +4841,7 @@
       "requeteCible": "bloquer application tierce google workspace ia",
       "intention": "Savoir quels outils d'IA ont accès à la messagerie de l'entreprise et comment le limiter sans tout interdire.",
       "urlCible": "/blog/agents-ia-messagerie-salaries-controle",
-      "angle": "À confirmer par la SERP : procédure pas à pas côté Google Workspace (API controls) et Microsoft Entra (consentement des utilisateurs), avec les agents personnels (dots, Claude) comme cas d'usage, et la règle à écrire dans la charte.",
+      "angle": "À confirmer par la SERP : procédure pas à pas côté Google Workspace (API controls) et Microsoft Entra (consentement des utilisateurs), avec les agents personnels (dots, Claude) comme cas d'usage, et la règle à écrire dans la charte. Mise à jour du 17 décembre 2026 : le volet Google Workspace (API controls, règles d'approbation des agents externes) est couvert par /blog/google-workspace-agents-ia-mcp ; l'entrée garde Microsoft Entra et la règle de charte, avec un lien vers ce billet.",
       "sourcesALire": [
         "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data (lu le 3 décembre 2026)",
         "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent (lu le 3 décembre 2026)"
@@ -5431,6 +5431,46 @@
       "mesureAttendue": "Page indexée et premières impressions sur « gemini decision », deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Veille du 16 décembre 2026 : Google, « Gemini Decision 2: A frontier decision model » (15 décembre 2026), en une de Hacker News ; rg « Gemini Decision|Decisions API » dans src/content : 0."
+    },
+    {
+      "id": "w51-article-google-workspace-agents-mcp",
+      "type": "article",
+      "titreProvisoire": "Agents IA sur Gmail et Drive : la règle de Google du 1er février 2027 pour les PME",
+      "requeteCible": "google workspace agents ia mcp",
+      "intention": "Savoir si les outils d'IA branchés sur Gmail et Drive (Claude, n8n, Make, Zapier, prestataire) sont touchés par l'avenant de Google, qui doit agir et quoi régler avant février 2027.",
+      "urlCible": "/blog/google-workspace-agents-ia-mcp",
+      "angle": "Événement majeur non couvert (runbook 4.0, obligation qui touche les PME). La SERP française (actu.ai, maccus.fr, apidog.com/fr, abondance.com, omarmaftouh.com, neoteo.com, leproia.com, nestinox.fr) explique le texte, la règle des 30 jours et les quotas, côté développeur ou SEO. Manquent : un tableau par montage de PME (connecteurs natifs de Claude, connecteur personnalisé, n8n auto-hébergé, n8n Cloud, Make, Zapier, prestataire) avec qui agit ; l'exception d'usage interne appliquée à n8n auto-hébergé ; les règles d'approbation par défaut de la console et leur limite pour les workflows sans surveillance ; le niveau Scaled déconseillé par précaution, chiffré ; quatre questions au prestataire.",
+      "sourcesALire": [
+        "https://workspace.google.com/terms/ai-tools/ ; https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html ; https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace (lus le 17 décembre 2026)",
+        "https://developers.google.com/workspace/guides/quota-usage-tiers ; https://developers.google.com/workspace/guides/quota-pricing ; https://developers.google.com/workspace/guides/quota-dashboard ; https://developers.google.com/workspace/guides/configure-mcp-servers (lus le 17 décembre 2026)",
+        "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data ; https://knowledge.workspace.google.com/admin/reports/agent-log-events ; https://developers.google.com/workspace/guides/mcp-elicitation (lus le 17 décembre 2026)",
+        "https://support.claude.com/en/articles/10166901-use-google-workspace-connectors ; https://docs.n8n.io/integrations/builtin/credentials/google/oauth-single-service (lus le 17 décembre 2026)",
+        "https://www.abondance.com/20261216-3170196-google-memoire-limitee-30-jours-encadrement.html ; https://ppc.land/google-forces-outside-ai-agents-onto-its-workspace-servers-from-february-1/ ; https://www.actu.ai/google-workspace-agents-ia-mcp-obligatoire-fevrier-2027-gmail-drive-80188.html ; https://maccus.fr/google-workspace-mcp-agents-ia/ ; https://apidog.com/fr/blog/google-workspace-api-terms-ai-agents/ ; https://www.omarmaftouh.com/blog/google-workspace-agents-ia-mcp-obligatoire-memoire-30-jours ; https://www.neoteo.com/fr/google-exigera-mcp-des-agents-ia-externes-de-workspace-en-2027 ; https://leproia.com/mcp-google-workspace/ ; https://nestinox.fr/google-regles-agents-ia/ ; https://tokenstrom.com/posts/google-forces-ai-agents-through-its-gmail-gate-what-the-new-rule-reall/ (lus le 17 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur « google workspace agents ia » ou « workspace ai tools addendum », deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 17 décembre 2026 : Abondance (16 décembre, « Mémoire limitée à 30 jours ») et Android Authority, PPC Land (16 décembre) sur l'avenant de Google du 24 novembre 2026 ; rg « Addendum|serveurs MCP de Google » dans src/content : 0."
+    },
+    {
+      "id": "w51-revision-mcp-tunnels-enterprise",
+      "type": "révision",
+      "titreProvisoire": "Guide MCP : tunnels MCP disponibles dans Claude Enterprise",
+      "requeteCible": "mcp claude",
+      "intention": "Comprendre MCP et ce qu'il permet de brancher sur Claude.",
+      "urlCible": "/ressources/guides/mcp-claude",
+      "angle": "Règle 4.1-4 et S35 (nouveauté Claude sous 48 h) : le guide donnait les tunnels MCP en aperçu de recherche sans distinction ; depuis le 16 décembre 2026 ils sont disponibles dans Claude Enterprise (claude.ai), et restent en aperçu de recherche sur Claude Platform. Ajout d'un renvoi vers la règle de Google sur les agents IA (Gmail, Drive).",
+      "sourcesALire": [
+        "https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/overview ; https://claude.com/changelog (lus le 17 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « disponibles dans Claude Enterprise depuis le 16 décembre 2026 » servi en production sur le guide.",
+      "resultat": null,
+      "origine": "Veille du 17 décembre 2026 : claude.com/changelog, « MCP tunnels are now generally available on Claude Enterprise » (16 décembre 2026)."
     }
   ]
 }

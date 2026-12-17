@@ -177,6 +177,7 @@ const PAGES: Record<string, PageDef> = {
   '/cas-usages/finance-comptabilite': { label_fr: 'IA et automatisation de la comptabilité', label_en: 'AI and accounting automation', kind: 'cas-usage', topics: ['automatisation', 'donnees'] },
   '/cas-usages/rh': { label_fr: 'IA et automatisation des ressources humaines', label_en: 'AI and HR automation', kind: 'cas-usage', topics: ['automatisation', 'conformite'] },
   '/ressources/guides/taches-a-automatiser-pme': { label_fr: "Guide : quelles tâches automatiser d'abord", label_en: 'Guide: which tasks to automate first', kind: 'guide', topics: ['automatisation', 'conseil'] },
+  '/blog/google-workspace-agents-ia-mcp': { label_fr: 'Agents IA sur Gmail et Drive : la règle Google de 2027', label_en: 'AI agents on Gmail and Drive: Google\'s 2027 rule', kind: 'article', topics: ['agents', 'conformite'] },
   '/blog/chatgpt-skydive-mac-entreprise': { label_fr: 'ChatGPT Skydive en PME : accès, prix, contrôle', label_en: 'ChatGPT Skydive for SMBs: access, cost, control', kind: 'article', topics: ['agents', 'conformite'] },
   '/ressources/guides/chatgpt-navigateur-cloud-entreprise': { label_fr: 'Navigateur cloud de ChatGPT en entreprise', label_en: 'ChatGPT cloud browser for business', kind: 'guide', topics: ['agents', 'conformite'] },
   '/blog/agent-ia-gratuit': { label_fr: 'Agent IA gratuit : cinq outils pour essayer', label_en: 'Free AI agent: five tools to try', kind: 'article', topics: ['agents'] },
