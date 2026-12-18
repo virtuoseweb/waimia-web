@@ -4649,7 +4649,7 @@
       "requeteCible": "le chat mistral",
       "intention": "Savoir ce qu'est Le Chat de Mistral et s'il convient à une PME.",
       "urlCible": "/ressources/guides/mistral-ai",
-      "angle": "Règle 4.1-1 : requête en position 11,2. Angle à décider après lecture des premiers résultats et des pages de Mistral AI du jour.",
+      "angle": "Règle 4.1-1 : requête en position 11,2. Angle à décider après lecture des premiers résultats et des pages de Mistral AI du jour. Le 18 décembre 2026, la page a reçu la seule mise à jour de fait sur Mistral 5 (tableau des modèles, données en préversion) ; la révision sur la requête reste à faire.",
       "sourcesALire": [
         "Premiers résultats de « le chat mistral »",
         "Pages officielles de Mistral AI sur Le Chat, lues le jour de la révision"
@@ -5471,6 +5471,45 @@
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « disponibles dans Claude Enterprise depuis le 16 décembre 2026 » servi en production sur le guide.",
       "resultat": null,
       "origine": "Veille du 17 décembre 2026 : claude.com/changelog, « MCP tunnels are now generally available on Claude Enterprise » (16 décembre 2026)."
+    },
+    {
+      "id": "w51-actu-mistral-5-nano-flash",
+      "type": "article",
+      "titreProvisoire": "Mistral 5 Nano et Flash : prix, licence, et pourquoi ne pas leur confier vos données clients",
+      "requeteCible": "mistral 5",
+      "intention": "Savoir si une PME peut utiliser Mistral 5 maintenant, à quel prix et avec quelles données.",
+      "urlCible": "/blog/mistral-5-nano-flash-pme",
+      "angle": "Les pages françaises lues le 18 décembre 2026 donnent prix, tailles et licence ; aucune ne dit que les conditions commerciales de Mistral (article 4.3) excluent les modèles Preview du refus de l'entraînement et de la rétention zéro. Apport : tableau préversion contre disponibilité générale, économie chiffrée, cinq gestes pour qui utilise déjà Mistral.",
+      "sourcesALire": [
+        "https://mistral.ai/news/mistral-5/ (lu le 18 décembre 2026)",
+        "https://legal.mistral.ai/terms/commercial-terms-of-service/ (lu le 18 décembre 2026)",
+        "https://docs.mistral.ai/inference/model-lifecycle (lu le 18 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/mistral-5-nano-flash-pme, requête « mistral 5 » : 0 impression au 18 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 18 décembre 2026 : flux Mistral AI News du 17 décembre (« Mistral 5. Nano and Flash ») ; grep « Mistral 5 » dans src/ : 0."
+    },
+    {
+      "id": "w51-revision-claude-sheets-ga",
+      "type": "révision",
+      "titreProvisoire": "Claude Sheets, Whiteboards et Data : sortie de bêta",
+      "requeteCible": "claude sheets",
+      "intention": "Savoir ce que Claude Sheets et Whiteboards permettent et quels réglages vérifier.",
+      "urlCible": "/blog/claude-sheets-whiteboards-data",
+      "angle": "Règle 4.1-4 et S35 : sortie de bêta le 17 décembre 2026, offre gratuite comprise ; limites changées (tableaux croisés, 1 million de cellules, onglets alimentés par un connecteur) ; activation par défaut sur Enterprise le 6 janvier 2027. Hub prix, Max ou Team et calendrier des sorties alignés.",
+      "sourcesALire": [
+        "https://claude.com/changelog/claude-sheets-is-generally-available (lu le 18 décembre 2026)",
+        "https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets (lu le 18 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « sortis de bêta le 17 décembre 2026 » servi en production.",
+      "resultat": null,
+      "origine": "Veille du 18 décembre 2026 : changelog de Claude du 17 décembre ; la page disait Sheets et Whiteboards en bêta et réservés aux offres payantes."
     }
   ]
 }

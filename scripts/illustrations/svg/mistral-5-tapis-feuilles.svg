@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un long tapis roulant emporte des feuilles vers deux grands cubes,
+       un petit et un grand, percés d'une fente ; à gauche, un employé garde une feuille en main
+       au lieu de la poser ». Mistral 5 Nano et Flash en préversion : ce qui entre sert à
+       l'entraînement. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <g id="feuille">
+      <path d="M0 0 L46 0 L38 -15 L-8 -15 Z" fill="{{light}}"/>
+      <path d="M2 -5 L36 -5 M-1 -10 L33 -10" stroke="{{mid}}" stroke-width="1.8" opacity="0.7"/>
+    </g>
+  </defs>
+
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <!-- Sol -->
+  <rect y="520" width="1456" height="104" fill="{{ground}}"/>
+  <rect y="520" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="576" width="1456" height="48" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- Grand cube, au fond à droite -->
+  <path d="M980 150 L1040 100 L1390 100 L1330 150 Z" fill="{{pale}}"/>
+  <path d="M1330 150 L1390 100 L1390 470 L1330 520 Z" fill="{{shadow}}"/>
+  <rect x="980" y="150" width="350" height="370" fill="{{shape}}"/>
+  <rect x="980" y="150" width="350" height="18" fill="{{light}}" opacity="0.25"/>
+
+  <!-- Petit cube, devant -->
+  <path d="M760 310 L796 280 L976 280 L940 310 Z" fill="{{pale}}"/>
+  <path d="M940 310 L976 280 L976 490 L940 520 Z" fill="{{shadow}}"/>
+  <rect x="760" y="310" width="180" height="210" fill="{{shape}}"/>
+  <rect x="760" y="310" width="180" height="12" fill="{{light}}" opacity="0.25"/>
+
+  <!-- Fentes -->
+  <rect x="760" y="392" width="70" height="38" fill="{{shadow}}"/>
+  <rect x="1010" y="236" width="290" height="26" fill="{{shadow}}"/>
+  <path d="M1060 236 L1100 190 L1140 200 L1112 236 Z" fill="{{light}}"/>
+  <path d="M1180 236 L1196 180 L1238 186 L1226 236 Z" fill="{{light}}"/>
+
+  <!-- Tapis roulant -->
+  <rect x="300" y="428" width="520" height="16" rx="8" fill="{{shadow}}"/>
+  <rect x="300" y="424" width="520" height="6" rx="3" fill="{{deep}}"/>
+  <rect x="352" y="444" width="10" height="76" fill="{{shadow}}"/>
+  <rect x="540" y="444" width="10" height="76" fill="{{shadow}}"/>
+  <rect x="706" y="444" width="10" height="76" fill="{{shadow}}"/>
+  <use href="#feuille" transform="translate(372 424)"/>
+  <use href="#feuille" transform="translate(472 424)"/>
+  <use href="#feuille" transform="translate(572 424)"/>
+  <use href="#feuille" transform="translate(672 424)"/>
+  <use href="#feuille" transform="translate(748 424)"/>
+
+  <!-- L'employé qui garde sa feuille -->
+  <use href="#man" transform="translate(226 520) scale(1.75)"/>
+  <path d="M240 392 L272 412 L262 360" fill="none" stroke="{{subject}}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M244 290 L300 282 L308 350 L252 358 Z" fill="{{light}}"/>
+  <path d="M255 304 L292 299 M257 317 L294 312 M259 330 L288 326" stroke="{{mid}}" stroke-width="3.5"/>
+</svg>
