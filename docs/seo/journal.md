@@ -85,7 +85,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Recommandation signée « pas de données clients dans Mistral 5 tant qu'il est en préversion ». Pour défaire : dépublier dans `src/data/depublished.ts`.
 - Trois pages Mistral corrigées sans entrée propre au calendrier, la révision du guide restant planifiée. Pour défaire : `git revert` sur ces fichiers.
 
-**CI et production** : voir le commit de suivi.
+**CI et production** : `origin/main` n'avait pas avancé : push direct sur `main` de `0eba3ff4` (contenu, https://github.com/virtuoseweb/waimia-web/commit/0eba3ff48395ad795bb6957c4a8d3e2183ea1ed5). Run CI 50245565809 sur `0eba3ff4` : `success` (Build, SEO build de production, E2E sur build servi) ; IndexNow de déploiement 50245718455 : `success`. waimia.com après déploiement (Playwright, `fetch` sans cache) : `/blog/mistral-5-nano-flash-pme` 200 avec le H1 attendu (page qui n'existe que dans ce lot, servie comme marqueur) · `/` 200 · `.md` de l'actualité 200 · illustration `mistral-5-tapis-feuilles-paper.webp` 200 · `/llms.txt` 200 et contient l'actualité · `/blog/claude-sheets-whiteboards-data` 200 avec « sortis de bêta le 17 décembre 2026 » · guide Mistral, comparatif Mistral ou Claude et article sur l'auto-hébergement 200 avec le lien vers l'actualité · `/ressources/outils/prix-llm-pme` 200 avec « Mistral 5 Nano » · hub prix et calendrier des sorties 200 avec leurs corrections. Aucune redirection ajoutée. Aucun revert.
 
 ### 2026-12-17 (session de production du jeudi, 2026-W51, collecte du 14 décembre 2026)
 
