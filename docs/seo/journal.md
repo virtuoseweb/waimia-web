@@ -70,7 +70,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 **Gates (runbook 7, build `WAIMIA_INTERNAL_TOOLS=0`)** : build « Complete! » · check-head, check-jsonld, check-sitemap (351 pages), check-redirects (113 anciennes URL), check-public-surface --prod, check-seo, check-static-quality, check-internal-mesh : exit 0 · check-hero-illustrations « OK » · check-entrants-contextuels « OK, 351 pages indexables, 42 en dette référencée » · check-silos « OK · 337 contenus » · check-tunnels « 218/218 » · check-news « OK · 22 actualité(s) » · check-no-emdash « PASS » · check-ai-tells « OK, 3 occurrences connues (référence 3) » · check-internal-links « OK » · check-content-refs « PASS » · check-section-modules « ✓ » · check-pricing « ✓ » · check-config « OK : 446 mots-clés » · check-calendar « OK : 265 entrées, 2 semaine(s) d'avance », un avertissement attendu (page créée en cours) · astro check « 0 errors ».
 
-**GF-1** (build servi, Playwright) : les huit pages touchées et l'accueil à 1440 et 390 px : 200, H1 opacité 1, débordement 0, 0 erreur console ; `NewsArticle` sur l'actualité. Première capture : le H1 chevauchait l'illustration à 1440 px (défaut de gabarit déjà signalé) ; H1 raccourci, build et gates rejoués. Balayage de débordement sur tout le build non fait.
+**GF-1** (build servi, Playwright) : les huit pages touchées et l'accueil à 1440 et 390 px : 200, H1 opacité 1, débordement 0, 0 erreur console ; `NewsArticle` sur l'actualité. Première capture : le H1 chevauchait l'illustration à 1440 px (défaut de gabarit déjà signalé) ; H1 raccourci, build et gates rejoués ; il reste un chevauchement de deux lettres (« nt ») à 1440 px, dû au gabarit. Balayage de débordement sur tout le build non fait.
 
 **Calendrier** : livrées `w51-actu-gemini-helium` et `w51-revision-acces-agents-codes-verification`. Restent en 2026-W51 : `w51-revision-ai-act-pme-utilisatrice` et `w51-revision-business-hub-ouverture`, à livrer dimanche ou à replanifier lundi. Aucune entrée abandonnée. Stock : 10 idées, 11 planifiées.
 
@@ -80,7 +80,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Actualité placée au silo `automatisation` : l'apport est la lecture des factures. Pour défaire : `category` du JSON et premier thème dans `internal-mesh.ts`.
 - Conseil signé de couper les codes de vérification de Claude sur les comptes sensibles. Pour défaire : retirer le paragraphe de `acces-agent-ia-identifiants-pme`.
 
-**CI et production** : à compléter au commit de suivi.
+**CI et production** : push direct sur `main` de `1658558d` (contenu, https://github.com/virtuoseweb/waimia-web/commit/1658558dda41756c9fe26c02d678b4c11ffb675f). Run CI 50458653005 : `success` (Build, SEO build de production, E2E sur build servi) ; IndexNow de déploiement 50458761493 : `success`. waimia.com après déploiement (Playwright, `fetch` sans cache) : `/blog/gemini-helium-pme` 200 avec le H1 attendu (marqueur du lot) · `/` 200 · les sept autres pages touchées et le `.md` de l'actualité 200 avec leur marqueur, `/llms.txt` et illustration 200. Aucune redirection ajoutée. Aucun revert.
 
 ### 2026-12-18 (session de production du vendredi, 2026-W51, collecte du 17 décembre 2026)
 
