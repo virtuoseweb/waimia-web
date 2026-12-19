@@ -5510,6 +5510,45 @@
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « sortis de bêta le 17 décembre 2026 » servi en production.",
       "resultat": null,
       "origine": "Veille du 18 décembre 2026 : changelog de Claude du 17 décembre ; la page disait Sheets et Whiteboards en bêta et réservés aux offres payantes."
+    },
+    {
+      "id": "w51-actu-gemini-helium",
+      "type": "article",
+      "titreProvisoire": "Gemini Helium : prix, PDF et factures, ce qu'il faut régler avant de changer de modèle",
+      "requeteCible": "gemini helium",
+      "intention": "Savoir ce que Gemini Helium change pour une PME qui utilise Gemini dans Workspace ou dans une automatisation.",
+      "urlCible": "/blog/gemini-helium-pme",
+      "angle": "Les pages françaises lues le 19 décembre 2026 donnent prix et scores ; aucune ne dit que Helium ne reçoit plus par défaut le texte des PDF. Apport : effet sur les factures, coût chiffré sur 500 factures, tableau « qui doit agir », trois dates de Google, test d'une demi-journée.",
+      "sourcesALire": [
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ (lu le 19 décembre 2026)",
+        "https://aistudio.google.com/docs/whats-new-gemini-helium (lu le 19 décembre 2026)",
+        "https://aistudio.google.com/docs/document-processing (lu le 19 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/gemini-helium-pme, requête « gemini helium » : 0 impression au 19 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 19 décembre 2026 : annonce de Google du 18 décembre (blog.google, Le Monde Informatique, Hacker News) ; grep « helium » dans src/content : 0."
+    },
+    {
+      "id": "w51-revision-acces-agents-codes-verification",
+      "type": "révision",
+      "titreProvisoire": "Accès des agents IA : codes de vérification et formulaire sécurisé de Claude",
+      "requeteCible": "donner accès agent ia identifiants",
+      "intention": "Savoir ce qu'un agent Claude peut faire d'un second facteur.",
+      "urlCible": "/blog/acces-agent-ia-identifiants-pme",
+      "angle": "Règle 4.1-4 et S35 : Claude retrouve un code de vérification sur Team depuis le 18 décembre 2026, activé par défaut sur Enterprise le 19 janvier 2027.",
+      "sourcesALire": [
+        "https://claude.com/changelog/claude-finds-verification-codes (lu le 19 décembre 2026)",
+        "https://claude.com/changelog/secure-form-pins-and-api-keys (lu le 19 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « 19 janvier 2027 » servi en production.",
+      "resultat": null,
+      "origine": "Veille du 19 décembre 2026 : changelog Claude du 18 décembre 2026."
     }
   ]
 }

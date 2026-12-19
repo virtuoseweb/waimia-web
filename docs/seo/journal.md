@@ -37,6 +37,51 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 ## Entrées
 
+### 2026-12-19 (session de production du samedi, 2026-W51, collecte du 17 décembre 2026)
+
+**Données** : `freshness.mjs` : « FRAÎCHE · semaine 2026-W51 · generatedAt 2026-12-17T06:44:02.998Z · collecte complète de 48 h (limite : 48 h) », à la limite. Umami : `ok`, lu le 13 décembre 2026 : pas d'alerte. PR ouvertes : #387, #386, #198, aucune branche `feat/seo-*` : rien à intégrer. Aucun commit « SEO 2026-12-19 » avant la session. Flux et concurrents relancés en simulation locale (2 étapes `ok`).
+
+**Brave** : file du jour (avant le push) : 47 URL, à soumettre par la tâche Brave : 40 par exécution, 7 à reprendre.
+
+**Veille (runbook 4.0)** : pages sans flux lues le 19 décembre 2026 : https://claude.com/changelog (qui remplace les notes de version de l'aide), https://developers.openai.com/api/docs/changelog. **Non lues** : https://www.anthropic.com/news, https://claude.com/blog, notes de version de la plateforme Claude, https://deploy.co/fr-FR/news, https://www.ode.com/blog (WebFetch demande une autorisation que personne ne pouvait donner). X non lu.
+- **Gemini Helium** (Google, 18 décembre) : nouveau modèle d'un éditeur couvert, grep « helium » dans `src/content` : 0 : **actualité publiée**, guide Gemini et prix des LLM corrigés.
+- **Claude, codes de vérification sur Team et formulaire sécurisé** (changelog, 18 décembre) : `/blog/acces-agent-ia-identifiants-pme` **révisé**. Connexions enregistrées du navigateur : offres Pro, Max et Ultra aux États-Unis seulement : pas de décision pour une PME française.
+- **Claude, mode auto au 16 février 2027** (changelog, 18 décembre) : calendrier des sorties et guide Claude Code en entreprise mis à jour.
+- Dictée « quick write » et traduction en direct de Claude (17 décembre, bêta) : aucune page rendue fausse ; non traité.
+- GPT-Live-1.2 (OpenAI, 18 décembre) : modèle vocal par défaut de ChatGPT ; aucune page du site ne le cite : non traité.
+- Gemini for business ouvert aux offres Workspace Business (Google, 16 décembre, activation par un administrateur) : lu, recoupe `/blog/gemini-agent-minis-workspace-pme` : à vérifier lors d'une prochaine session.
+- Gemini Titanium, Muse Video 2, core update de décembre terminée, Claude Conjectures : hors silo ou sans décision PME.
+
+**Actions du jour**
+1. Création de `/blog/gemini-helium-pme` (actualité, entrée `w51-actu-gemini-helium`, silo `automatisation`).
+   - Pourquoi : runbook 4.0, événement majeur non couvert.
+   - Recherche en ligne (19 décembre 2026, WebSearch) : « Gemini Helium prix modèle Google entreprise français Hydrogen différence » ; « Gemini Helium PME automatisation n8n changer de modèle avis » ; « Gemini Helium PDF facture extraction texte image… » ; requêtes sur la documentation, les arrêts de modèles et les conditions. Lus : https://www.datacamp.com/fr/blog/gemini-helium ; https://www.lemondeinformatique.fr/donnees-ia/google-lance-gemini-helium-un-modele-taille-pour-les-architectures-multi-agents ; https://kulturegeek.fr/news-366420/gemini-helium-google-lance-ia-remplace-hydrogen ; https://www.briefia.fr/article/gemini-helium-prend-la-suite-de-hydrogen-chez-google ; https://www.linformatique.org/google-lance-gemini-helium-modele-ia-rapide-econome/ ; https://mihata.jp/en/column/gemini-helium ; https://waveo.io/insights/gemini-helium-vs-hydrogen-teardown/ ; https://www.beri.net/article/gemini-helium-launch-1-50-7-50-same-price-as-hydrogen-artificial-analysis-55-vs-50-prompt-injection-1-3-percent-default-gemini-agent-model-migration-checklist ; https://aihubmix.com/blog/gemini-helium-vs-gemini-4-hydrogen-is-it-worth-switching ; https://www.toolcolumn.com/learn/what-is-gemini-helium. Illisibles : meteoraweb.com (écran de chargement), pasqualepillitteri.it (erreur). Aucun concurrent de `competitors.json` dans les résultats sur Helium. Les pages françaises lues couvrent prix, scores et disponibilité ; aucune ne parle du texte des PDF, que seules des pages en anglais signalent. Manquait partout : l'effet chiffré sur un volume de factures et un tableau « qui doit agir ».
+   - Sources primaires (lues le 19 décembre 2026) : annonce de Google ; https://aistudio.google.com/docs/whats-new-gemini-helium ; https://aistudio.google.com/docs/document-processing ; https://aistudio.google.com/docs/pricing ; https://aistudio.google.com/docs/caching ; https://aistudio.google.com/docs/deprecations?hl=ja ; https://ai.google.dev/gemini-api/terms ; https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html ; documentation n8n des deux nœuds Gemini. Source reprise sans relecture : Anthropic, PDF support (lue le 5 novembre 2026).
+   - Réserves : pages lues par un outil qui en rend un résumé. Le changelog de l'API Gemini n'était servi que dans une copie d'octobre. Google ne dit pas si le changement du cache du 12 janvier vise Helium : la page le signale. Aucun essai de Helium ; jetons de consigne, de texte, de réponse et de réflexion de l'exemple : hypothèses étiquetées.
+   - À mesurer : `/blog/gemini-helium-pme`, requête « gemini helium » : 0 impression au 19 décembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2026-W53.
+2. Révision `/blog/acces-agent-ia-identifiants-pme` (entrée `w51-revision-acces-agents-codes-verification`, règle 4.1-4 et S35). Sources : https://claude.com/changelog/claude-finds-verification-codes ; https://claude.com/changelog/secure-form-pins-and-api-keys. Contrôle : « 19 janvier 2027 » servi en production.
+3. Mises à jour de fait : `/ressources/guides/gemini`, `/ressources/outils/prix-llm-pme` (ligne et simulateur), `/ressources/outils/calendrier-sorties-claude` (18 décembre, 19 janvier, 16 février), `/ressources/guides/claude-code-entreprise` (https://claude.com/changelog/auto-mode-changes-february-16).
+
+**Maillage entrant (Q6)** : lien vers l'actualité dans le guide Gemini, le prix des LLM, `/blog/saisie-automatique-factures-pme` et le guide des factures fournisseurs (ces deux derniers sans changer leur `updatedAt`).
+
+**Relecture sceptique (sous-agent)** : verdict « oui » (image seule par défaut, texte payant, réflexion aux deux tiers du coût, cache, prix de Gemini 3.8 Flash) ; arrêt de lecture au tableau de coûts. Corrigé : total ajouté, jeton défini, qui fait le test et critère d'échec, température, phrases creuses retirées, « rien ne presse » à la place d'une échéance floue. Non corrigé : absence de prix d'accompagnement (renvoi à l'audit gratuit) ; première personne (charte 04) ; taux d'erreur sur les IBAN (aucune mesure). Les remarques « sans source » visaient un texte relu sans ses liens. Les révisions (points 2 et 3) n'ont pas été relues par un sous-agent.
+
+**Illustration** : `gemini-helium-ballon` (moteur B, distribution `forme-bleue`, ΔE 1,8 et 2,4, couverture 98 % et 97 %), enregistrée avec `--no-fallback`.
+
+**Gates (runbook 7, build `WAIMIA_INTERNAL_TOOLS=0`)** : build « Complete! » · check-head, check-jsonld, check-sitemap (351 pages), check-redirects (113 anciennes URL), check-public-surface --prod, check-seo, check-static-quality, check-internal-mesh : exit 0 · check-hero-illustrations « OK » · check-entrants-contextuels « OK, 351 pages indexables, 42 en dette référencée » · check-silos « OK · 337 contenus » · check-tunnels « 218/218 » · check-news « OK · 22 actualité(s) » · check-no-emdash « PASS » · check-ai-tells « OK, 3 occurrences connues (référence 3) » · check-internal-links « OK » · check-content-refs « PASS » · check-section-modules « ✓ » · check-pricing « ✓ » · check-config « OK : 446 mots-clés » · check-calendar « OK : 265 entrées, 2 semaine(s) d'avance », un avertissement attendu (page créée en cours) · astro check « 0 errors ».
+
+**GF-1** (build servi, Playwright) : les huit pages touchées et l'accueil à 1440 et 390 px : 200, H1 opacité 1, débordement 0, 0 erreur console ; `NewsArticle` sur l'actualité. Première capture : le H1 chevauchait l'illustration à 1440 px (défaut de gabarit déjà signalé) ; H1 raccourci, build et gates rejoués. Balayage de débordement sur tout le build non fait.
+
+**Calendrier** : livrées `w51-actu-gemini-helium` et `w51-revision-acces-agents-codes-verification`. Restent en 2026-W51 : `w51-revision-ai-act-pme-utilisatrice` et `w51-revision-business-hub-ouverture`, à livrer dimanche ou à replanifier lundi. Aucune entrée abandonnée. Stock : 10 idées, 11 planifiées.
+
+**Brouillon LinkedIn** : `docs/seo/posts/2026-12-19.md` (à relire et à publier par Simon).
+
+**Décisions prises seul**
+- Actualité placée au silo `automatisation` : l'apport est la lecture des factures. Pour défaire : `category` du JSON et premier thème dans `internal-mesh.ts`.
+- Conseil signé de couper les codes de vérification de Claude sur les comptes sensibles. Pour défaire : retirer le paragraphe de `acces-agent-ia-identifiants-pme`.
+
+**CI et production** : à compléter au commit de suivi.
+
 ### 2026-12-18 (session de production du vendredi, 2026-W51, collecte du 17 décembre 2026)
 
 **Données** : `freshness.mjs` : « FRAÎCHE · semaine 2026-W51 · generatedAt 2026-12-17T06:44:02.998Z · collecte complète de 24 h (limite : 48 h) ». Umami (`docs/seo/data/umami/latest.json`) : `ok`, lu le 13 décembre 2026 : pas d'alerte. PR ouvertes : #387, #386, #198, aucune branche `feat/seo-*` : rien à intégrer. Aucun commit « SEO 2026-12-18 » sur `origin/main` avant la session. Flux et concurrents relancés en simulation locale pour la veille des 72 heures (2 étapes `ok`).

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un grand ballon emporte une facture encadrée ; les lignes de texte
+       s'en détachent en ruban, qu'un employé retient au sol ». Gemini Helium : l'image de la
+       page part, le texte reste si on le demande. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <rect y="530" width="1456" height="94" fill="{{ground}}"/>
+  <rect y="530" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="582" width="1456" height="42" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- Ballon -->
+  <path d="M1010 24 C1120 24 1176 96 1166 170 C1156 236 1080 276 1030 296 L990 296 C940 276 864 236 854 170 C844 96 900 24 1010 24 Z" fill="{{shape}}"/>
+  <path d="M1010 24 C1120 24 1176 96 1166 170 C1156 236 1080 276 1030 296 L1014 296 C1060 260 1100 200 1096 140 C1092 84 1060 40 1010 24 Z" fill="{{shadow}}" opacity="0.22"/>
+  <path d="M900 120 C908 88 934 66 964 60" fill="none" stroke="{{light}}" stroke-width="10" stroke-linecap="round" opacity="0.7"/>
+  <path d="M994 294 L1026 294 L1034 312 L986 312 Z" fill="{{shadow}}"/>
+
+  <!-- Suspentes et page encadrée -->
+  <path d="M1010 312 L946 346 M1010 312 L1074 346" stroke="{{shadow}}" stroke-width="4" fill="none"/>
+  <g transform="rotate(-4 1010 420)">
+    <rect x="930" y="342" width="160" height="164" fill="{{shadow}}"/>
+    <rect x="942" y="354" width="136" height="140" fill="{{light}}"/>
+    <rect x="956" y="368" width="44" height="12" fill="{{deep}}"/>
+    <rect x="956" y="394" width="108" height="6" fill="{{soft}}"/>
+    <rect x="956" y="410" width="108" height="6" fill="{{soft}}"/>
+    <rect x="956" y="426" width="108" height="6" fill="{{soft}}"/>
+    <rect x="1020" y="462" width="44" height="14" fill="{{deep}}"/>
+  </g>
+
+  <!-- Ruban de lignes, de la page à la main de l'employé -->
+  <path d="M936 440 C860 400 820 500 740 450 C690 420 660 380 604 396" fill="none" stroke="{{light}}" stroke-width="40"/>
+  <path d="M936 428 C860 388 820 488 740 438 C690 408 660 368 604 384" fill="none" stroke="{{deep}}" stroke-width="5" stroke-dasharray="44 12 70 12 26 12"/>
+  <path d="M936 440 C860 400 820 500 740 450 C690 420 660 380 604 396" fill="none" stroke="{{deep}}" stroke-width="5" stroke-dasharray="80 12 30 12 52 12"/>
+  <path d="M936 452 C860 412 820 512 740 462 C690 432 660 392 604 408" fill="none" stroke="{{deep}}" stroke-width="5" stroke-dasharray="26 12 60 12 90 12"/>
+
+  <!-- L'employé -->
+  <use href="#man" transform="translate(540 530) scale(1.9)"/>
+  <path d="M556 386 L588 404 L610 396" fill="none" stroke="{{subject}}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

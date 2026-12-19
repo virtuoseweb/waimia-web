@@ -178,6 +178,7 @@ const PAGES: Record<string, PageDef> = {
   '/cas-usages/rh': { label_fr: 'IA et automatisation des ressources humaines', label_en: 'AI and HR automation', kind: 'cas-usage', topics: ['automatisation', 'conformite'] },
   '/ressources/guides/taches-a-automatiser-pme': { label_fr: "Guide : quelles tâches automatiser d'abord", label_en: 'Guide: which tasks to automate first', kind: 'guide', topics: ['automatisation', 'conseil'] },
   '/blog/mistral-5-nano-flash-pme': { label_fr: 'Mistral 5 Nano et Flash : prix, licence, données', label_en: 'Mistral 5 Nano and Flash: price, licence, data', kind: 'article', topics: ['conformite', 'claude'] },
+  '/blog/gemini-helium-pme': { label_fr: 'Gemini Helium : prix, PDF et factures', label_en: 'Gemini Helium: price, PDFs and invoices', kind: 'article', topics: ['automatisation', 'claude'] },
   '/blog/google-workspace-agents-ia-mcp': { label_fr: 'Agents IA sur Gmail et Drive : la règle Google de 2027', label_en: 'AI agents on Gmail and Drive: Google\'s 2027 rule', kind: 'article', topics: ['agents', 'conformite'] },
   '/blog/chatgpt-skydive-mac-entreprise': { label_fr: 'ChatGPT Skydive en PME : accès, prix, contrôle', label_en: 'ChatGPT Skydive for SMBs: access, cost, control', kind: 'article', topics: ['agents', 'conformite'] },
   '/ressources/guides/chatgpt-navigateur-cloud-entreprise': { label_fr: 'Navigateur cloud de ChatGPT en entreprise', label_en: 'ChatGPT cloud browser for business', kind: 'guide', topics: ['agents', 'conformite'] },
