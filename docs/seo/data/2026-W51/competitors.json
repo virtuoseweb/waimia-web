@@ -1,7 +1,12 @@
 {
-  "generatedAt": "2026-12-20T06:54:45.348Z",
-  "competitorsInError": [],
-  "totalNew": 15,
+  "generatedAt": "2026-12-20T22:34:31.412Z",
+  "competitorsInError": [
+    {
+      "domain": "subti.ai",
+      "error": "HTTP 503 sur https://subti.ai/sitemap.xml"
+    }
+  ],
+  "totalNew": 10,
   "competitors": [
     {
       "domain": "kayro.ai",
@@ -31,13 +36,8 @@
       "domain": "subti.ai",
       "role": "marche",
       "sitemap": "https://subti.ai/sitemap.xml",
-      "ok": true,
-      "urlCount": 14,
-      "baseline": false,
-      "newCount": 0,
-      "newUrls": [],
-      "removedCount": 0,
-      "removedUrls": []
+      "ok": false,
+      "error": "HTTP 503 sur https://subti.ai/sitemap.xml"
     },
     {
       "domain": "limova.ai",
@@ -58,84 +58,89 @@
       "ok": true,
       "urlCount": 199,
       "baseline": false,
-      "newCount": 3,
-      "newUrls": [
-        {
-          "url": "https://www.claudin.tech/a-propos/francois-des-beauvais",
-          "lastmod": "2026-12-15T10:00:00+01:00",
-          "title": "François des Beauvais, cofondateur, stratégie - ClaudIn",
-          "h1": "François des Beauvais",
-          "description": "François des Beauvais, cofondateur de ClaudIn (stratégie et transformation), ancien consultant de McKinsey, certifié Claude Certified Architect : son parcours."
-        },
-        {
-          "url": "https://www.claudin.tech/a-propos/henri-eloy",
-          "lastmod": "2026-12-15T10:00:00+01:00",
-          "title": "Henri Eloy, cofondateur produit et technique - ClaudIn",
-          "h1": "Henri Eloy",
-          "description": "Henri Eloy, cofondateur de ClaudIn (produit et technique), ingénieur CentraleSupélec passé par Deloitte, certifié Claude Certified Architect : ses articles."
-        },
-        {
-          "url": "https://www.claudin.tech/blog/claude-sharepoint-connecteur",
-          "lastmod": "2026-12-18T14:33:45+01:00",
-          "title": "Claude SharePoint voit-il tous vos sites ? - ClaudIn",
-          "h1": "Claude SharePoint sans exposer vos partages trop larges",
-          "description": "Claude SharePoint : le connecteur Microsoft 365 cherche dans tout le tenant avec les droits du salarié. Ce qu'un DSI d'ETI peut borner avant d'ouvrir l'accès."
-        }
-      ],
-      "removedCount": 21,
-      "removedUrls": [
-        "https://www.claudin.tech/blog/page/8",
-        "https://www.claudin.tech/blog/categorie/actualite/page/4",
-        "https://www.claudin.tech/blog/claude-consulting-prestataire",
-        "https://www.claudin.tech/blog/barclays-claude-tri-emails-entreprise",
-        "https://www.claudin.tech/blog/claude-sonnet-5-5-cout-entreprise",
-        "https://www.claudin.tech/blog/claude-commerce-agents-controle-depense",
-        "https://www.claudin.tech/blog/claude-frontier-safeguards-donnees-entreprise",
-        "https://www.claudin.tech/blog/claude-sonnet-5-hausse-prix-annulee",
-        "https://www.claudin.tech/blog/claude-cowork-compliance-api-audit",
-        "https://www.claudin.tech/blog/claude-tag-ia-proactive-slack",
-        "https://www.claudin.tech/blog/conversations-claude-google-entreprise",
-        "https://www.claudin.tech/blog/claude-cowork-record-a-skill",
-        "https://www.claudin.tech/blog/claude-reflect-mesurer-usage-ia",
-        "https://www.claudin.tech/blog/claude-microsoft-365-write-tools",
-        "https://www.claudin.tech/blog/claude-cowork-mobile-web-entreprise",
-        "https://www.claudin.tech/blog/cada-souverainete-cloud-ia-europe",
-        "https://www.claudin.tech/blog/stanford-ai-index-2026-adoption-maturite",
-        "https://www.claudin.tech/blog/claude-code-routines-automatisation-entreprise",
-        "https://www.claudin.tech/blog/ia-agentique-paradoxe-productivite",
-        "https://www.claudin.tech/blog/anthropic-pentagone-confiance-ia-entreprise",
-        "https://www.claudin.tech/blog/distillation-ia-deepseek-securite-donnees"
-      ]
+      "newCount": 0,
+      "newUrls": [],
+      "removedCount": 0,
+      "removedUrls": []
     },
     {
       "domain": "tensoria.fr",
       "role": "seo",
       "sitemap": "https://tensoria.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 811,
+      "urlCount": 821,
       "baseline": false,
-      "newCount": 3,
+      "newCount": 10,
       "newUrls": [
         {
-          "url": "https://tensoria.fr/blog/tester-application-llm-promptfoo-deepeval-langsmith",
+          "url": "https://tensoria.fr/formations-ia/mise-en-place-chatgpt-entreprise",
           "lastmod": "2026-12-20",
-          "title": "Tester une application LLM : Promptfoo, DeepEval, LangSmith",
-          "h1": "Tester une application LLM : Promptfoo, DeepEval, LangSmith",
-          "description": "Tester une application LLM à chaque changement avec Promptfoo, DeepEval, LangSmith ou Phoenix. Niveaux de test, choix par situation, exemple exécuté, CI."
+          "title": "Mise en place de ChatGPT Business en entreprise | Tensoria",
+          "h1": "Mise en place de ChatGPT Business dans votre entreprise",
+          "description": "Tensoria configure ChatGPT Business ou Enterprise dans votre entreprise : espace de travail, rôles, accès, connecteurs, réglages des données, charte et prise en main."
         },
         {
-          "url": "https://tensoria.fr/blog/unsloth-fine-tuning-llm-un-gpu",
-          "lastmod": "2026-12-19",
-          "title": "Unsloth : fine-tuner un LLM sur un seul GPU | Tensoria",
-          "h1": "Unsloth : fine-tuner un LLM sur un seul GPU",
-          "description": "Unsloth pour fine-tuner un LLM en QLoRA sur un seul GPU ou sur Colab. Besoins en mémoire, code commenté, export GGUF et vLLM, limites de l'outil."
+          "url": "https://tensoria.fr/formations-ia/chatgpt-individuelle",
+          "lastmod": "2026-12-20",
+          "title": "Formation ChatGPT individuelle, sur votre poste | Tensoria",
+          "h1": "Formation ChatGPT individuelle, sur votre poste et vos fichiers",
+          "description": "Formation ChatGPT individuelle : une ou deux personnes du même métier, une demi-journée à deux jours, sur les tâches et les fichiers du poste. Sur place ou à distance."
         },
         {
-          "url": "https://tensoria.fr/blog/rlhf-dpo-grpo-aligner-llm",
+          "url": "https://tensoria.fr/formations-ia/mise-en-place-mistral-entreprise",
+          "lastmod": "2026-12-20",
+          "title": "Mise en place de Mistral Vibe en entreprise, IA souveraine",
+          "h1": "Mise en place de Mistral Vibe en entreprise",
+          "description": "Tensoria configure Mistral Vibe pour vos équipes : comptes, hébergement, connecteurs, agents, réglages sur les données et charte d'usage. Sur devis."
+        },
+        {
+          "url": "https://tensoria.fr/formations-ia/choisir-outil-ia",
+          "lastmod": "2026-12-20",
+          "title": "Formation IA : choisir l'outil adapté à vos métiers",
+          "h1": "Choisir l'outil d'IA de votre équipe, puis la former",
+          "description": "Formation IA : choisir l"
+        },
+        {
+          "url": "https://tensoria.fr/formations-ia/quel-outil-ia",
+          "lastmod": "2026-12-20",
+          "title": "Quelle IA choisir pour votre équipe ? Questionnaire en 6 questions",
+          "h1": "Quelle IA choisir pour votre équipe ?",
+          "description": "Six questions sur votre suite bureautique, vos licences, vos données et vos tâches : l"
+        },
+        {
+          "url": "https://tensoria.fr/guide/ia-souveraine",
+          "lastmod": "2026-12-20",
+          "title": "IA souveraine en entreprise : 6 niveaux, de ChatGPT à chez vous",
+          "h1": "IA souveraine en entreprise : 6 niveaux, de ChatGPT à chez vous",
+          "description": "IA souveraine en entreprise : six niveaux, de Claude et ChatGPT à un modèle chez vous. Coûts relevés, Cloud Act, fonctions perdues, écart de qualité."
+        },
+        {
+          "url": "https://tensoria.fr/blog/ia-souveraine-fonctionnalites-claude-chatgpt",
+          "lastmod": "2026-12-20",
+          "title": "IA souveraine : retrouver les fonctions de Claude et ChatGPT",
+          "h1": "IA souveraine : retrouver les fonctions de Claude et ChatGPT",
+          "description": "Une IA souveraine ne reprend pas les fonctions des applications Claude et ChatGPT. Ce qui manque, ce qu'il faut construire, et quand le faire."
+        },
+        {
+          "url": "https://tensoria.fr/blog/chatgpt-ou-copilot-entreprise",
+          "lastmod": "2026-12-20",
+          "title": "ChatGPT ou Copilot en entreprise : choisir selon vos outils",
+          "h1": "ChatGPT ou Copilot en entreprise : choisir selon vos outils",
+          "description": "ChatGPT ou Copilot pour une équipe sous Microsoft 365 ? Comparatif par usage (Excel, Outlook, Teams, rédaction, données) et cas où garder les deux."
+        },
+        {
+          "url": "https://tensoria.fr/blog/anonymiser-contrat-nda-avant-chatgpt-claude",
+          "lastmod": "2026-12-20",
+          "title": "Anonymiser un contrat ou un NDA avant ChatGPT ou Claude",
+          "h1": "Anonymiser un contrat ou un NDA avant ChatGPT ou Claude",
+          "description": "Anonymiser un contrat ou un NDA avant ChatGPT ou Claude : ce qu'il faut masquer, ce que le fichier cache, la méthode dans Word, ses limites et l'outil local."
+        },
+        {
+          "url": "https://tensoria.fr/blog/claude-restriction-recherche-ia-pme",
           "lastmod": "2026-12-18",
-          "title": "RLHF, DPO, GRPO : comment on aligne un modèle de langage",
-          "h1": "RLHF, DPO, GRPO : comment on aligne un modèle de langage",
-          "description": "RLHF, DPO (Direct Preference Optimization) et GRPO expliqués : ce que chaque étape change, les données, le code TRL et quand l'alignement vaut son coût."
+          "title": "Claude bloque la recherche sur l'entraînement des LLM : ce qui change pour une PME",
+          "h1": "Claude bloque la recherche sur l'entraînement des LLM : ce qui change pour une PME",
+          "description": "Anthropic bloquera sur son prochain Opus le travail sur le pré-entraînement des LLM. Ce qui est visé, ce qui ne l'est pas, et ce que ça change pour une PME."
         }
       ],
       "removedCount": 0,
@@ -148,65 +153,8 @@
       "ok": true,
       "urlCount": 432,
       "baseline": false,
-      "newCount": 8,
-      "newUrls": [
-        {
-          "url": "https://www.wearetandem.ai/fr/blog/outils/claude-dashboards-motion",
-          "lastmod": "2026-12-18T15:11:00.000Z",
-          "title": "Claude Dashboards et Motion : reporting et vidéos animées",
-          "h1": "Claude Dashboards et Claude Motion : vos tableaux de bord et vidéos animées sans designer",
-          "description": "Claude Dashboards (devenu Claude Data) et Claude Motion testés : un dashboard auditable en 1 prompt, des animations de 30 s à votre charte, prompts inclus."
-        },
-        {
-          "url": "https://www.wearetandem.ai/en/blog/tools/claude-dashboards-motion-guide",
-          "lastmod": "2026-12-18T15:11:00.000Z",
-          "title": "Claude Dashboards and Motion: live reporting and animations",
-          "h1": "Claude Dashboards and Claude Motion: live dashboards and animated videos without a designer",
-          "description": "Claude Dashboards (now Claude Data) and Claude Motion tested: an auditable dashboard from 1 prompt, 30-second on-brand animations, prompts included."
-        },
-        {
-          "url": "https://www.wearetandem.ai/fr/blog/outils/creer-3d-ia-claude",
-          "lastmod": "2026-12-18T15:09:43.000Z",
-          "title": "Créer de la 3D avec l’IA : 6 cas d’usage testés",
-          "h1": "Créer de la 3D avec l’IA : 6 démos concrètes avec Claude Fable 5.2",
-          "description": "Créer de la 3D avec l’IA : 6 maquettes faites avec Claude (jumeau numérique, configurateur, pompe), environ 4 à 8 $ la version. Méthode, prompts et limites."
-        },
-        {
-          "url": "https://www.wearetandem.ai/en/blog/tools/create-3d-ai-claude",
-          "lastmod": "2026-12-18T15:09:43.000Z",
-          "title": "Create 3D with AI: 6 use cases tested with Claude",
-          "h1": "Creating 3D with AI: 6 hands-on demos with Claude Fable 5.2",
-          "description": "Create 3D with AI: 6 mock-ups built with Claude (digital twin, product configurator, pump), about $4 to $8 per version. Method, prompts and limits."
-        },
-        {
-          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/ia-reseau-franchise-agences",
-          "lastmod": "2026-12-18T10:08:35.000Z",
-          "title": "IA et franchise : cas d'usage pour réseaux et agences",
-          "h1": "IA et réseau de franchise : les cas d'usage qui se répètent d'un site à l'autre",
-          "description": "IA dans un réseau de franchise : cinq cas d'usage qui se répètent d'un site à l'autre, exemples Guy Hoquet et Mistertemp', déploiement en quatre temps."
-        },
-        {
-          "url": "https://www.wearetandem.ai/en/blog/real-world-case/ai-for-franchises",
-          "lastmod": "2026-12-18T10:08:35.000Z",
-          "title": "AI for franchises: use cases for networks and branches",
-          "h1": "AI for franchises: the use cases that repeat from one site to the next",
-          "description": "AI for franchise networks: five use cases that repeat across sites, Guy Hoquet and Mistertemp' examples, and a four-step rollout from head office."
-        },
-        {
-          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/plan-creation-valeur-ia-lbo",
-          "lastmod": "2026-12-17T10:08:46.000Z",
-          "title": "IA et LBO : le plan de création de valeur des 100 jours",
-          "h1": "L'IA dans le plan de création de valeur : les 100 premiers jours après un LBO",
-          "description": "Intégrer l'IA au plan de création de valeur après un LBO : J0 à J30 cadrer, J60 livrer, J100 remonter des chiffres au fonds. Méthode et retour terrain Tandem."
-        },
-        {
-          "url": "https://www.wearetandem.ai/en/blog/real-world-case/ai-100-day-plan-private-equity",
-          "lastmod": "2026-12-17T10:08:46.000Z",
-          "title": "AI 100-day plan for private equity after an LBO",
-          "h1": "AI in the value creation plan: the first 100 days after an LBO",
-          "description": "Building AI into the 100-day plan after an LBO: scope by day 30, ship by day 60, report figures to the fund at day 100. Method and Tandem field experience."
-        }
-      ],
+      "newCount": 0,
+      "newUrls": [],
       "removedCount": 0,
       "removedUrls": []
     },
@@ -229,16 +177,8 @@
       "ok": true,
       "urlCount": 108,
       "baseline": false,
-      "newCount": 1,
-      "newUrls": [
-        {
-          "url": "https://www.ziema.fr/blog/application-metier-definition-exemples-concrets-secteur",
-          "lastmod": "2026-12-18T00:33:29.703Z",
-          "title": "Application métier : 4 secteurs clés en 2026 | ZIEMA",
-          "h1": "Application métier : définition et exemples concrets par secteur",
-          "description": "Une application métier centralise les règles et données d’un travail précis. Exemples en industrie, BTP, commerce et services, avec critères de choix."
-        }
-      ],
+      "newCount": 0,
+      "newUrls": [],
       "removedCount": 0,
       "removedUrls": []
     }
