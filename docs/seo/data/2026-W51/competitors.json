@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T06:53:36.038Z",
+  "generatedAt": "2026-12-20T06:54:45.348Z",
   "competitorsInError": [],
-  "totalNew": 22,
+  "totalNew": 15,
   "competitors": [
     {
       "domain": "kayro.ai",
@@ -56,95 +56,86 @@
       "role": "marche",
       "sitemap": "https://www.claudin.tech/sitemap.xml",
       "ok": true,
-      "urlCount": 217,
+      "urlCount": 199,
       "baseline": false,
-      "newCount": 0,
-      "newUrls": [],
-      "removedCount": 0,
-      "removedUrls": []
+      "newCount": 3,
+      "newUrls": [
+        {
+          "url": "https://www.claudin.tech/a-propos/francois-des-beauvais",
+          "lastmod": "2026-12-15T10:00:00+01:00",
+          "title": "François des Beauvais, cofondateur, stratégie - ClaudIn",
+          "h1": "François des Beauvais",
+          "description": "François des Beauvais, cofondateur de ClaudIn (stratégie et transformation), ancien consultant de McKinsey, certifié Claude Certified Architect : son parcours."
+        },
+        {
+          "url": "https://www.claudin.tech/a-propos/henri-eloy",
+          "lastmod": "2026-12-15T10:00:00+01:00",
+          "title": "Henri Eloy, cofondateur produit et technique - ClaudIn",
+          "h1": "Henri Eloy",
+          "description": "Henri Eloy, cofondateur de ClaudIn (produit et technique), ingénieur CentraleSupélec passé par Deloitte, certifié Claude Certified Architect : ses articles."
+        },
+        {
+          "url": "https://www.claudin.tech/blog/claude-sharepoint-connecteur",
+          "lastmod": "2026-12-18T14:33:45+01:00",
+          "title": "Claude SharePoint voit-il tous vos sites ? - ClaudIn",
+          "h1": "Claude SharePoint sans exposer vos partages trop larges",
+          "description": "Claude SharePoint : le connecteur Microsoft 365 cherche dans tout le tenant avec les droits du salarié. Ce qu'un DSI d'ETI peut borner avant d'ouvrir l'accès."
+        }
+      ],
+      "removedCount": 21,
+      "removedUrls": [
+        "https://www.claudin.tech/blog/page/8",
+        "https://www.claudin.tech/blog/categorie/actualite/page/4",
+        "https://www.claudin.tech/blog/claude-consulting-prestataire",
+        "https://www.claudin.tech/blog/barclays-claude-tri-emails-entreprise",
+        "https://www.claudin.tech/blog/claude-sonnet-5-5-cout-entreprise",
+        "https://www.claudin.tech/blog/claude-commerce-agents-controle-depense",
+        "https://www.claudin.tech/blog/claude-frontier-safeguards-donnees-entreprise",
+        "https://www.claudin.tech/blog/claude-sonnet-5-hausse-prix-annulee",
+        "https://www.claudin.tech/blog/claude-cowork-compliance-api-audit",
+        "https://www.claudin.tech/blog/claude-tag-ia-proactive-slack",
+        "https://www.claudin.tech/blog/conversations-claude-google-entreprise",
+        "https://www.claudin.tech/blog/claude-cowork-record-a-skill",
+        "https://www.claudin.tech/blog/claude-reflect-mesurer-usage-ia",
+        "https://www.claudin.tech/blog/claude-microsoft-365-write-tools",
+        "https://www.claudin.tech/blog/claude-cowork-mobile-web-entreprise",
+        "https://www.claudin.tech/blog/cada-souverainete-cloud-ia-europe",
+        "https://www.claudin.tech/blog/stanford-ai-index-2026-adoption-maturite",
+        "https://www.claudin.tech/blog/claude-code-routines-automatisation-entreprise",
+        "https://www.claudin.tech/blog/ia-agentique-paradoxe-productivite",
+        "https://www.claudin.tech/blog/anthropic-pentagone-confiance-ia-entreprise",
+        "https://www.claudin.tech/blog/distillation-ia-deepseek-securite-donnees"
+      ]
     },
     {
       "domain": "tensoria.fr",
       "role": "seo",
       "sitemap": "https://tensoria.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 808,
+      "urlCount": 811,
       "baseline": false,
-      "newCount": 11,
+      "newCount": 3,
       "newUrls": [
         {
-          "url": "https://tensoria.fr/formations-ia/github-copilot",
-          "lastmod": "2026-12-15",
-          "title": "Formation GitHub Copilot pour développeurs (1 jour)",
-          "h1": "Formation GitHub Copilot : une journée avec votre équipe de développement",
-          "description": "Formation GitHub Copilot pour développeurs : mode agent, agent cloud, revue de code et réglages d"
+          "url": "https://tensoria.fr/blog/tester-application-llm-promptfoo-deepeval-langsmith",
+          "lastmod": "2026-12-20",
+          "title": "Tester une application LLM : Promptfoo, DeepEval, LangSmith",
+          "h1": "Tester une application LLM : Promptfoo, DeepEval, LangSmith",
+          "description": "Tester une application LLM à chaque changement avec Promptfoo, DeepEval, LangSmith ou Phoenix. Niveaux de test, choix par situation, exemple exécuté, CI."
         },
         {
-          "url": "https://tensoria.fr/blog/preparer-rdv-commercial-claude-crm",
-          "lastmod": "2026-12-17",
-          "title": "Préparer un rendez-vous client avec Claude : CRM et compte rendu",
-          "h1": "Préparer un rendez-vous client avec Claude : CRM et compte rendu",
-          "description": "Préparer un rendez-vous client avec Claude : historique CRM, mails, fiche de préparation, compte rendu et mise à jour du CRM, avec prompts prêts à copier."
+          "url": "https://tensoria.fr/blog/unsloth-fine-tuning-llm-un-gpu",
+          "lastmod": "2026-12-19",
+          "title": "Unsloth : fine-tuner un LLM sur un seul GPU | Tensoria",
+          "h1": "Unsloth : fine-tuner un LLM sur un seul GPU",
+          "description": "Unsloth pour fine-tuner un LLM en QLoRA sur un seul GPU ou sur Colab. Besoins en mémoire, code commenté, export GGUF et vLLM, limites de l'outil."
         },
         {
-          "url": "https://tensoria.fr/blog/bm25-recherche-hybride-rag",
-          "lastmod": "2026-12-17",
-          "title": "BM25 et recherche hybride : les mots-clés comptent encore",
-          "h1": "BM25 et recherche hybride : les mots-clés comptent encore",
-          "description": "BM25 et recherche hybride pour un RAG, pourquoi les vecteurs ratent les références, formule, fusion RRF, reranker, avec un code Python exécuté."
-        },
-        {
-          "url": "https://tensoria.fr/blog/llamandement-dgfip-resumer-amendements-modele-ouvert",
-          "lastmod": "2026-12-16",
-          "title": "LLaMandement : comment Bercy résume les amendements par IA",
-          "h1": "LLaMandement : comment Bercy résume les amendements par IA",
-          "description": "LLaMandement, modèle ouvert de la DGFiP pour résumer les amendements : méthode LoRA, notes face aux rédacteurs, limites et leçons pour l'entreprise."
-        },
-        {
-          "url": "https://tensoria.fr/blog/comparer-devis-fournisseurs-claude",
-          "lastmod": "2026-12-16",
-          "title": "Comparer des devis fournisseurs avec Claude : méthode pas à pas",
-          "h1": "Comparer des devis fournisseurs avec Claude : méthode pas à pas",
-          "description": "Comparer des devis fournisseurs avec Claude : extraction avec page source, unités alignées, totaux recalculés, tableau Excel et prompts prêts à copier."
-        },
-        {
-          "url": "https://tensoria.fr/blog/cache-kv-fenetre-contexte-cout-llm",
-          "lastmod": "2026-12-16",
-          "title": "Cache KV et fenêtre de contexte : pourquoi le contexte coûte",
-          "h1": "Cache KV et fenêtre de contexte : pourquoi le contexte coûte",
-          "description": "Cache KV et fenêtre de contexte : calcul de la mémoire sur Qwen et Mistral, prefix caching vLLM, prompt caching Anthropic et OpenAI, règles de prompt."
-        },
-        {
-          "url": "https://tensoria.fr/blog/rediger-rapport-word-claude-copilot",
-          "lastmod": "2026-12-15",
-          "title": "Rédiger un rapport dans Word avec Claude ou Copilot",
-          "h1": "Rédiger un rapport dans Word avec Claude ou Copilot",
-          "description": "Claude ou Copilot dans Word pour un rapport métier : ce que l'abonnement couvre sur votre trame, ce qui manque, et quand passer à un outil dédié."
-        },
-        {
-          "url": "https://tensoria.fr/blog/llm-juge-construire-valider-evaluation",
-          "lastmod": "2026-12-15",
-          "title": "LLM juge : le construire et vérifier qu'il juge juste",
-          "h1": "LLM juge : le construire et vérifier qu'il juge juste",
-          "description": "Construire un LLM juge (LLM-as-a-judge) : un critère, verdict binaire, sortie validée, puis mesure de l'accord avec des étiquettes humaines. Code Python."
-        },
-        {
-          "url": "https://tensoria.fr/blog/gpt-6-3-astra-entreprise",
-          "lastmod": "2026-12-15",
-          "title": "GPT-6.3 Astra : la vidéo écrite en code et ce que ça change",
-          "h1": "GPT-6.3 Astra : la vidéo écrite en code et ce que ça change",
-          "description": "GPT-6.3 Astra produit des vidéos en écrivant du code et lit l'audio et la vidéo. Prix identique à la 6.2 : ce qui sert en PME, ce qu'il faut tester."
-        },
-        {
-          "url": "https://tensoria.fr/blog/claude-for-manufacturing-achats-industrie",
-          "lastmod": "2026-12-15",
-          "title": "Claude for Manufacturing : plugin achats et production",
-          "h1": "Claude for Manufacturing : plugin achats et production",
-          "description": "Claude for Manufacturing : plugin Claude pour l'industrie (17 skills, 4 connecteurs). Demande de prix fournisseur, devis, qualité, limites et ERP français."
-        },
-        {
-          "url": "https://tensoria.fr/blog/chatgpt-skydive-entreprise",
-          "lastmod": "2026-12-15"
+          "url": "https://tensoria.fr/blog/rlhf-dpo-grpo-aligner-llm",
+          "lastmod": "2026-12-18",
+          "title": "RLHF, DPO, GRPO : comment on aligne un modèle de langage",
+          "h1": "RLHF, DPO, GRPO : comment on aligne un modèle de langage",
+          "description": "RLHF, DPO (Direct Preference Optimization) et GRPO expliqués : ce que chaque étape change, les données, le code TRL et quand l'alignement vaut son coût."
         }
       ],
       "removedCount": 0,
@@ -155,72 +146,69 @@
       "role": "seo",
       "sitemap": "https://www.wearetandem.ai/sitemap.xml",
       "ok": true,
-      "urlCount": 424,
+      "urlCount": 432,
       "baseline": false,
       "newCount": 8,
       "newUrls": [
         {
-          "url": "https://www.wearetandem.ai/fr/services/formation-codex",
-          "lastmod": null,
-          "title": "Formation Codex : vos outils métier sans coder | Tandem",
-          "h1": "Formation Codex : vos outils métier, sans écrire de code",
-          "description": "Formation Codex pour les équipes métier et les développeurs : apprenez à faire construire vos outils par l'agent d'OpenAI. Individuel 990 € HT, en équipe dès 2 500 € HT."
+          "url": "https://www.wearetandem.ai/fr/blog/outils/claude-dashboards-motion",
+          "lastmod": "2026-12-18T15:11:00.000Z",
+          "title": "Claude Dashboards et Motion : reporting et vidéos animées",
+          "h1": "Claude Dashboards et Claude Motion : vos tableaux de bord et vidéos animées sans designer",
+          "description": "Claude Dashboards (devenu Claude Data) et Claude Motion testés : un dashboard auditable en 1 prompt, des animations de 30 s à votre charte, prompts inclus."
         },
         {
-          "url": "https://www.wearetandem.ai/en/services/formation-codex",
-          "lastmod": null,
-          "title": "Codex Training: build business tools without coding | Tandem",
-          "h1": "Codex training: your business tools, without writing code",
-          "description": "Codex training for business teams and developers: learn to have OpenAI's agent build your tools. One-to-one €990 excl. VAT, teams from €2,500 excl. VAT."
+          "url": "https://www.wearetandem.ai/en/blog/tools/claude-dashboards-motion-guide",
+          "lastmod": "2026-12-18T15:11:00.000Z",
+          "title": "Claude Dashboards and Motion: live reporting and animations",
+          "h1": "Claude Dashboards and Claude Motion: live dashboards and animated videos without a designer",
+          "description": "Claude Dashboards (now Claude Data) and Claude Motion tested: an auditable dashboard from 1 prompt, 30-second on-brand animations, prompts included."
         },
         {
-          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/automatiser-traitement-factures-ia",
-          "lastmod": "2026-12-16T14:55:45.000Z",
-          "title": "Automatiser le traitement des factures avec l'IA",
-          "h1": "Automatiser le traitement des factures avec l'IA : de la boîte mail à la comptabilité",
-          "description": "Automatiser le traitement des factures avec l'IA : six étapes de la boîte mail à la compta, coût réel, facture électronique et relances clients. Retour Tandem."
+          "url": "https://www.wearetandem.ai/fr/blog/outils/creer-3d-ia-claude",
+          "lastmod": "2026-12-18T15:09:43.000Z",
+          "title": "Créer de la 3D avec l’IA : 6 cas d’usage testés",
+          "h1": "Créer de la 3D avec l’IA : 6 démos concrètes avec Claude Fable 5.2",
+          "description": "Créer de la 3D avec l’IA : 6 maquettes faites avec Claude (jumeau numérique, configurateur, pompe), environ 4 à 8 $ la version. Méthode, prompts et limites."
         },
         {
-          "url": "https://www.wearetandem.ai/en/blog/real-world-case/automate-invoice-processing-ai",
-          "lastmod": "2026-12-16T14:55:45.000Z",
-          "title": "Automate invoice processing with AI: the 6 steps",
-          "h1": "Automating invoice processing with AI: from inbox to accounting",
-          "description": "Automate invoice processing with AI: six steps from inbox to accounting, real cost, French e-invoicing and customer reminders. Tandem's field experience."
+          "url": "https://www.wearetandem.ai/en/blog/tools/create-3d-ai-claude",
+          "lastmod": "2026-12-18T15:09:43.000Z",
+          "title": "Create 3D with AI: 6 use cases tested with Claude",
+          "h1": "Creating 3D with AI: 6 hands-on demos with Claude Fable 5.2",
+          "description": "Create 3D with AI: 6 mock-ups built with Claude (digital twin, product configurator, pump), about $4 to $8 per version. Method, prompts and limits."
         },
         {
-          "url": "https://www.wearetandem.ai/fr/blog/outils/creer-agent-ia-guide",
-          "lastmod": "2026-12-16T14:55:48.000Z",
-          "title": "Créer un agent IA : 3 méthodes, gratuit ou sur mesure",
-          "h1": "Créer un agent IA en 2026 : 3 méthodes, du gratuit sans code au sur-mesure",
-          "description": "Créer un agent IA en 2026 : gratuit avec Claude, ChatGPT ou Gemini, avec n8n, ou sur mesure. Coûts, cadrage en 5 décisions et retour de Tandem chez Doctolib."
+          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/ia-reseau-franchise-agences",
+          "lastmod": "2026-12-18T10:08:35.000Z",
+          "title": "IA et franchise : cas d'usage pour réseaux et agences",
+          "h1": "IA et réseau de franchise : les cas d'usage qui se répètent d'un site à l'autre",
+          "description": "IA dans un réseau de franchise : cinq cas d'usage qui se répètent d'un site à l'autre, exemples Guy Hoquet et Mistertemp', déploiement en quatre temps."
         },
         {
-          "url": "https://www.wearetandem.ai/en/blog/tools/build-ai-agent-guide",
-          "lastmod": "2026-12-16T14:55:48.000Z",
-          "title": "How to build an AI agent: 3 methods, free to custom",
-          "h1": "How to build an AI agent in 2026: 3 methods, from free no-code to custom",
-          "description": "Build an AI agent in 2026: free with Claude, ChatGPT or Gemini, with n8n, or custom. Costs, five scoping decisions and Tandem's experience at Doctolib."
+          "url": "https://www.wearetandem.ai/en/blog/real-world-case/ai-for-franchises",
+          "lastmod": "2026-12-18T10:08:35.000Z",
+          "title": "AI for franchises: use cases for networks and branches",
+          "h1": "AI for franchises: the use cases that repeat from one site to the next",
+          "description": "AI for franchise networks: five use cases that repeat across sites, Guy Hoquet and Mistertemp' examples, and a four-step rollout from head office."
         },
         {
-          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/ia-relations-investisseurs-lp",
-          "lastmod": "2026-12-14T14:38:47.000Z",
-          "title": "IA relations investisseurs : DDQ, side letters, reporting LP",
-          "h1": "IA et relations investisseurs : DDQ, side letters et reporting LP",
-          "description": "IA et relations investisseurs d'un fonds : DDQ rédigés depuis les réponses validées, side letters suivies, reporting LP au modèle ILPA. Retour terrain Tandem."
+          "url": "https://www.wearetandem.ai/fr/blog/cas-concret/plan-creation-valeur-ia-lbo",
+          "lastmod": "2026-12-17T10:08:46.000Z",
+          "title": "IA et LBO : le plan de création de valeur des 100 jours",
+          "h1": "L'IA dans le plan de création de valeur : les 100 premiers jours après un LBO",
+          "description": "Intégrer l'IA au plan de création de valeur après un LBO : J0 à J30 cadrer, J60 livrer, J100 remonter des chiffres au fonds. Méthode et retour terrain Tandem."
         },
         {
-          "url": "https://www.wearetandem.ai/en/blog/real-world-case/ai-investor-relations-private-equity",
-          "lastmod": "2026-12-14T14:38:47.000Z",
-          "title": "AI investor relations: DDQs, side letters, LP reporting",
-          "h1": "AI for investor relations: DDQs, side letters and LP reporting",
-          "description": "AI for a fund's investor relations: DDQs drafted from approved answers, side letters tracked, LP reporting on the ILPA template. Tandem's field experience."
+          "url": "https://www.wearetandem.ai/en/blog/real-world-case/ai-100-day-plan-private-equity",
+          "lastmod": "2026-12-17T10:08:46.000Z",
+          "title": "AI 100-day plan for private equity after an LBO",
+          "h1": "AI in the value creation plan: the first 100 days after an LBO",
+          "description": "Building AI into the 100-day plan after an LBO: scope by day 30, ship by day 60, report figures to the fund at day 100. Method and Tandem field experience."
         }
       ],
-      "removedCount": 2,
-      "removedUrls": [
-        "https://www.wearetandem.ai/fr/services/audit/acculturation-ia-entreprise",
-        "https://www.wearetandem.ai/en/services/audit/ai-literacy-employees-where-to-start"
-      ]
+      "removedCount": 0,
+      "removedUrls": []
     },
     {
       "domain": "claudeagency.fr",
@@ -229,16 +217,8 @@
       "ok": true,
       "urlCount": 113,
       "baseline": false,
-      "newCount": 1,
-      "newUrls": [
-        {
-          "url": "https://claudeagency.fr/evaluation-claude-code-professional/",
-          "lastmod": "2026-12-16T15:10:30.000Z",
-          "title": "Test Claude Partners Certified · Professional | Claude Agency",
-          "h1": "Le test Professional : le niveau au-dessus.",
-          "description": "Le test avancé de Claude Partners : API, agents, MCP, choix du modèle, vérification des sorties, sécurité. 20 questions, 90 secondes chacune, 80/100 pour le badge Professional."
-        }
-      ],
+      "newCount": 0,
+      "newUrls": [],
       "removedCount": 0,
       "removedUrls": []
     },
@@ -247,23 +227,16 @@
       "role": "marche",
       "sitemap": "https://www.ziema.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 107,
+      "urlCount": 108,
       "baseline": false,
-      "newCount": 2,
+      "newCount": 1,
       "newUrls": [
         {
-          "url": "https://www.ziema.fr/blog/audit-cybersecurite-que-verifie-deroulement",
-          "lastmod": "2026-12-16T00:38:22.331Z",
-          "title": "Audit cybersécurité : 7 étapes clés en 2026 | ZIEMA",
-          "h1": "Audit de cybersécurité : ce qu'il vérifie et comment il se déroule",
-          "description": "Comprenez ce qu’un audit de cybersécurité vérifie, comment il se déroule et comment classer les corrections selon leur risque."
-        },
-        {
-          "url": "https://www.ziema.fr/blog/fraude-au-president-proteger-pme-faux-ordres-virement",
-          "lastmod": "2026-12-15T00:35:36.704Z",
-          "title": "Fraude au président : 5 vérifications 2026 | ZIEMA",
-          "h1": "Fraude au président : protéger votre PME des faux ordres de virement",
-          "description": "Avant tout virement inhabituel, appliquez 5 vérifications, un contre-appel et une double validation pour limiter les faux ordres de virement."
+          "url": "https://www.ziema.fr/blog/application-metier-definition-exemples-concrets-secteur",
+          "lastmod": "2026-12-18T00:33:29.703Z",
+          "title": "Application métier : 4 secteurs clés en 2026 | ZIEMA",
+          "h1": "Application métier : définition et exemples concrets par secteur",
+          "description": "Une application métier centralise les règles et données d’un travail précis. Exemples en industrie, BTP, commerce et services, avec critères de choix."
         }
       ],
       "removedCount": 0,
