@@ -80,6 +80,8 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Avis signé : mensuel la première année, attendre le 12 janvier pour quitter Mistral. Pour défaire : retirer ces phrases du JSON.
 - Business Hub non corrigé faute de source primaire à jour.
 
+**CI et production** : push direct sur `main` de `d93079f6` (contenu, https://github.com/virtuoseweb/waimia-web/commit/d93079f687d1da573903c313bc97b8adaed4be18), rebasé sur la collecte du jour (`docs/seo/data/` seulement). Run CI 50595048315 : `success` (Build, SEO build de production, E2E sur build servi) ; IndexNow de déploiement 50595139502 : `success`. waimia.com après déploiement (Playwright, `fetch` sans cache) : `/blog/data-act-changement-fournisseur-ia` 200 avec le H1 attendu (marqueur du lot) · `/` 200 · les six autres pages touchées 200 avec leur marqueur · `.md` de la création, `/llms.txt` et illustration 200. Aucune redirection ajoutée. Aucun revert.
+
 ### 2026-12-19 (session de production du samedi, 2026-W51, collecte du 17 décembre 2026)
 
 **Données** : `freshness.mjs` : « FRAÎCHE · semaine 2026-W51 · generatedAt 2026-12-17T06:44:02.998Z · collecte complète de 48 h (limite : 48 h) », à la limite. Umami : `ok`, lu le 13 décembre 2026 : pas d'alerte. PR ouvertes : #387, #386, #198, aucune branche `feat/seo-*` : rien à intégrer. Aucun commit « SEO 2026-12-19 » avant la session. Flux et concurrents relancés en simulation locale (2 étapes `ok`).
