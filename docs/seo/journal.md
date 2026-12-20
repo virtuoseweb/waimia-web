@@ -37,6 +37,49 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 
 ## Entrées
 
+### 2026-12-20 (session de production du dimanche, 2026-W51, collecte du 20 décembre 2026)
+
+**Données** : à l'ouverture, `freshness.mjs` répondait « PAS FRAÎCHE · generatedAt 2026-12-17T06:44:02.998Z · collecte vieille de 72 h (limite : 48 h) ». Collecte relancée une fois par l'API GitHub : run `workflow_dispatch` du 20 décembre à 06:44 UTC, `success`, `generatedAt` 2026-12-20T06:45:05Z, neuf étapes `ok`, 250 pages indexées sur 351. Flux et concurrents aussi relancés en simulation locale (2 étapes `ok`, aucune URL nouvelle chez les concurrents). Umami : `ok`, lu le 13 décembre 2026 : pas d'alerte. PR ouvertes : #387, #386, #198, aucune branche `feat/seo-*`.
+
+**Brave** : file du jour (avant le push) : 50 URL, à soumettre par la tâche Brave : 40 par exécution, 10 à reprendre.
+
+**Veille (runbook 4.0)** : lus le 20 décembre 2026 : https://www.anthropic.com/news, https://claude.com/changelog, https://claude.com/changelog/also-shipped-december-14-2026, https://developers.openai.com/api/docs/changelog. **Non lus** : https://claude.com/blog, notes de version de la plateforme Claude, https://deploy.co/fr-FR/news, https://www.ode.com/blog (WebFetch demande une autorisation que personne ne pouvait donner) ; notes de version de ChatGPT (erreur du site). X non lu.
+- Aucun événement majeur non couvert depuis le 19 décembre : pas d'actualité.
+- Claude : fichiers échangés avec les connecteurs et skills des serveurs MCP en disponibilité générale (18 décembre), récapitulatif de la semaine (19 décembre, surtout Claude Code) : aucune page trouvée fausse par `rg` ; non traité.
+- OpenAI : fermeture de l'API de fine-tuning en libre-service (15 décembre) : pas de décision pour une PME qui n'affine pas de modèle.
+
+**Actions du jour**
+1. Création de `/blog/data-act-changement-fournisseur-ia` (entrée `idee-data-act-changement-fournisseur-ia`, avancée de 2026-W52 : l'échéance est le 12 janvier 2027 ; silo `conformite`).
+   - Recherche en ligne (20 décembre 2026, WebSearch) : « data act frais de changement de fournisseur 12 janvier 2027 SaaS IA générative » ; « abonnement ChatGPT Claude entreprise résilier engagement annuel Data Act… » ; clauses Mistral, OpenAI, Anthropic ; omnibus numérique ; DDADUE ; concurrents. Lus : https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/ ; https://blog.ovhcloud.com/fr/posts/data-act-cloud-switching-fees/ ; https://www.matteoda-propriete-intellectuelle.fr/data-act-changer-logiciel-saas-sans-frais ; https://forge-agency.fr/blog/data-act-12-janvier-2027-frais-sortie-cloud-saas-pme-guide-pratique ; https://www.mirabile-avocat.com/blog/data-act-contrat-saas ; https://www.seedext.com/articles/data-act-outil-ia-reunion-2027 ; https://courtage-magazine.fr/abonnement-ia-de-cabinet-ce-que-le-data-act-change-pour-en-sortir-sans-frais/ ; https://kohenavocats.fr/2026/12/05/data-act-fournisseur-cloud-saas-frais-sortie-changement-donnees/ ; https://www.lacour-avocat.fr/negocier-contrat-cloud/ ; https://wz-it.com/en/blog/data-act-switching-charges-2027/ ; https://www.gtlaw.com/en/insights/2026/7/eu-digital-omnibus-package-proposes-amendments-to-data-act ; https://www.dlapiper.com/en-at/insights/publications/2025/07/understanding-switching-termination-rights-under-the-data-act. Concurrents : tensoria.fr a deux pages voisines (réversibilité, propriété du code), aucune sur le Data Act dans les résultats ; non lues en entier. Couvert partout : calendrier, préavis, pénalités. Manquait : le seuil annuel ou mensuel, l'attente du 12 janvier chez Mistral, le contenu réel des exports.
+   - Sources primaires (lues le 20 décembre 2026) : articles 2, 23, 25, 29 et 31 du règlement (UE) 2023/2854 ; page et foire aux questions de la Commission ; CNIL ; lignes directrices de l'Arcep de juillet 2026 ; conditions de Mistral AI, d'OpenAI et d'Anthropic ; aides d'Anthropic et de Mistral sur l'export ; tarifs de Claude.
+   - Réserves : **EUR-Lex n'a pas pu être lu** (limite de l'outil, deux essais) ; le texte du règlement vient de la reprise de Springlex, la foire aux questions de celle de Headless Law, et les sources le disent. Rien d'officiel n'établit que les abonnements d'IA relèvent du texte : la page le présente comme une lecture. Aide d'OpenAI illisible ce jour : la ligne sur l'export garde la lecture du 10 novembre. Les pages sont lues par un outil qui en rend un résumé.
+   - À mesurer : requête « data act frais de changement fournisseur » : 0 impression au 20 décembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2026-W53.
+2. Révision `/blog/ai-act-pme-utilisatrice-ia` (entrée `w51-revision-ai-act-pme-utilisatrice`, règle 4.1-1).
+   - Recherche en ligne : « ai act pme » ; lus le 20 décembre 2026 : https://tensoria.fr/blog/ai-act-conformite-pme-guide-2026 (concurrent) ; https://www.the-intelligence-academy.com/blog/ai-act-pme-obligations-conformite-2026 ; https://hayot-expertise.fr/blog/ai-act-eu-2026-obligations-entreprises-pme ; https://www.donneespersonnelles.fr/ai-act-pme ; https://artificialintelligenceact.eu/fr/small-businesses-guide-to-the-ai-act/. Question récurrente absente de la page : « une PME est-elle exemptée ? ».
+   - Changé : title, H1 et description ; réponse en tête ; section sur les allègements PME (articles 62 et 99, plafond calculé en exemple illustratif) ; question de FAQ ; échéance du 2 décembre 2026 passée « en application ». Version anglaise : texte de vérification retiré du corps. Sources : articles 62, 99 et 113 de l'AI Act Service Desk.
+   - À mesurer : « ai act pme » : position 11,7 et 40 impressions sur 28 jours au 20 décembre 2026 (16,3 et 48 au 7 décembre, donc déjà en hausse avant la révision). Attendu : position sous 10. À juger à partir de 2026-W53.
+3. Correction de fait : délai du 2 décembre 2026 mis au passé dans `/ressources/guides/chatbot-transparence-article-50`.
+
+**Maillage entrant (Q6)** : lien contextuel dans `/blog/claude-chatgpt-mistral-offres-equipe`, `/blog/comptes-ia-personnels-depart-salarie`, `/blog/cloud-souverain-francais-scaleway-ovhcloud-outscale-ia` et `/ressources/guides/mistral-ai`, sans changer leur `updatedAt`.
+
+**Relecture sceptique (sous-agent, création seule)** : verdict « oui, probablement » (contrats comparés, attente du 12 janvier, trous de l'export). Corrigé : transition de 30 jours ajoutée au calcul de Mistral (mi-avril), sept mois au plus, effacement d'OpenAI relevé, adresse de Mistral donnée, engagement qui reste dû, contrat déjà signé, phrases creuses. Non corrigé : coût d'une migration en jours (aucune source). La révision n'a pas été relue par un sous-agent.
+
+**Illustration** : `data-act-porte-calendrier` (moteur B, distribution `forme-bleue`, ΔE 1,7 et 1,6, couverture 97 % et 99 %), enregistrée avec `--no-fallback`.
+
+**Gates (runbook 7, build `WAIMIA_INTERNAL_TOOLS=0`)** : build « Complete! » · check-head, check-jsonld, check-sitemap, check-redirects, check-public-surface --prod, check-seo, check-static-quality, check-internal-mesh : exit 0 · check-hero-illustrations « OK » · check-entrants-contextuels « OK, 352 pages indexables, 42 en dette référencée » · check-silos « OK · 338 contenus » · check-tunnels « 219/219 » · check-news « OK · 22 actualité(s) » · check-no-emdash « PASS » · check-ai-tells « OK, 3 occurrences connues (référence 3) » · check-internal-links « OK » · check-content-refs « PASS » · check-section-modules « ✓ » · check-pricing « ✓ » · check-config « OK : 447 mots-clés » · check-calendar « OK : 266 entrées, 2 semaine(s) d'avance », un avertissement attendu (page créée en cours) · astro check « 0 errors ».
+- `check-pricing` était rouge au premier passage : il prenait le tarif horaire de Mistral (180 €) pour celui de Waimia. Phrase tournée autrement (« 180 € pour chaque heure passée »), fait inchangé, script non modifié, build et gates rejoués.
+
+**GF-1** (build servi, Playwright) : la création, les pages modifiées et l'accueil à 1440 et 390 px : 200, H1 opacité 1, débordement 0, 0 erreur console ; `Article`, `BreadcrumbList`, `FAQPage` sur la création. H1 raccourci après une première capture où il chevauchait l'illustration. Balayage de débordement sur tout le build non fait.
+
+**Calendrier** : livrées `idee-data-act-changement-fournisseur-ia` et `w51-revision-ai-act-pme-utilisatrice`. Replanifiée en 2026-W52 : `w51-revision-business-hub-ouverture` (la copie de l'aide d'OpenAI servie à la session ne liste pas les nouvelles méthodes de vérification que relevantaudience.com dit y avoir lues le 12 décembre). Ajoutée : `idee-exporter-conversations-chatgpt-business`. Stock : 11 idées, 9 planifiées.
+
+**Brouillon LinkedIn** : `docs/seo/posts/2026-12-20.md` (à relire et à publier par Simon).
+
+**Décisions prises seul**
+- Création du Data Act avancée d'une semaine, pour sortir avant le 12 janvier. Pour défaire : dépublier dans `src/data/depublished.ts`.
+- Avis signé : mensuel la première année, attendre le 12 janvier pour quitter Mistral. Pour défaire : retirer ces phrases du JSON.
+- Business Hub non corrigé faute de source primaire à jour.
+
 ### 2026-12-19 (session de production du samedi, 2026-W51, collecte du 17 décembre 2026)
 
 **Données** : `freshness.mjs` : « FRAÎCHE · semaine 2026-W51 · generatedAt 2026-12-17T06:44:02.998Z · collecte complète de 48 h (limite : 48 h) », à la limite. Umami : `ok`, lu le 13 décembre 2026 : pas d'alerte. PR ouvertes : #387, #386, #198, aucune branche `feat/seo-*` : rien à intégrer. Aucun commit « SEO 2026-12-19 » avant la session. Flux et concurrents relancés en simulation locale (2 étapes `ok`).

@@ -5009,15 +5009,15 @@
       "requeteCible": "ai act pme",
       "intention": "Savoir ce que l'AI Act impose à une PME qui utilise des outils d'IA.",
       "urlCible": "/blog/ai-act-pme-utilisatrice-ia",
-      "angle": "Règle 4.1-1 : position 16,3 sur « ai act pme ». À vérifier par la SERP : dates du règlement omnibus IA 2026/1744 (haut risque Annexe III au 2 décembre 2027) et obligations de formation, relues à la source primaire.",
+      "angle": "Règle 4.1-1 : position 16,3 sur « ai act pme ». À vérifier par la SERP : dates du règlement omnibus IA 2026/1744 (haut risque Annexe III au 2 décembre 2027) et obligations de formation, relues à la source primaire. Le 20 décembre 2026 : les pages classées titrent « AI Act PME » et répondent à « une PME est-elle exemptée ? », que la page ne traitait pas. Title et H1 alignés, réponse en tête, section sur les allègements PME (articles 62 et 99), échéance du 2 décembre 2026 passée « en application ».",
       "sourcesALire": [
         "https://digital-strategy.ec.europa.eu/fr/news/ai-omnibus-enters-force",
         "Premiers résultats de « ai act pme »"
       ],
       "semainePrevue": "2026-W51",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "/blog/ai-act-pme-utilisatrice-ia, requête « ai act pme » : position 16,3 et 48 impressions sur 28 jours au 7 décembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/ai-act-pme-utilisatrice-ia, requête « ai act pme » : position 11,7 et 40 impressions sur 28 jours à la collecte du 20 décembre 2026 (16,3 et 48 au 7 décembre). Attendu : position sous 10. À juger deux collectes après la mise en production.",
       "resultat": null,
       "origine": "performance.strikingDistance de la collecte du 7 décembre 2026 : « ai act pme », position 16,3, 48 impressions (première ligne)."
     },
@@ -5278,13 +5278,13 @@
       "requeteCible": "fiche entreprise chatgpt",
       "intention": "Savoir revendiquer et tenir sa fiche ChatGPT Business Hub.",
       "urlCible": "/blog/fiche-entreprise-chatgpt-business-hub",
-      "angle": "Règle 4.1-4 : Search Engine Roundtable (10 et 11 décembre 2026) rapporte l'ouverture de Business Hub à plus de catégories, dont les services, et de nouvelles méthodes de vérification (DNS TXT, balise meta, fichier HTML, Cloudflare). À confirmer dans l'aide d'OpenAI avant toute correction.",
+      "angle": "Règle 4.1-4 : Search Engine Roundtable (10 et 11 décembre 2026) rapporte l'ouverture de Business Hub à plus de catégories, dont les services, et de nouvelles méthodes de vérification (DNS TXT, balise meta, fichier HTML, Cloudflare). À confirmer dans l'aide d'OpenAI avant toute correction. Replanifié le 20 décembre 2026 : la copie de l'aide d'OpenAI servie à la session ne liste encore que téléphone, e-mail, TXT et Shopify ; relevantaudience.com dit avoir lu balise meta, fichier HTML et Cloudflare dans l'aide le 12 décembre. Ne corriger qu'avec la version courante de l'aide.",
       "sourcesALire": [
         "Aide OpenAI sur ChatGPT Business Hub, version du jour",
         "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html (signal, non primaire)",
         "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/ (signal du 16 décembre 2026, non primaire : le guide de Business Hub dirait que des agents peuvent publier automatiquement)"
       ],
-      "semainePrevue": "2026-W51",
+      "semainePrevue": "2026-W52",
       "statut": "planifié",
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : les méthodes de vérification de l'aide d'OpenAI servies en production.",
       "origine": "Veille du 14 décembre 2026 : seroundtable.com, 10 et 11 décembre 2026.",
@@ -5294,19 +5294,21 @@
     {
       "id": "idee-data-act-changement-fournisseur-ia",
       "type": "article",
-      "titreProvisoire": "Data Act : changer de fournisseur d'IA sans frais à partir du 12 janvier 2027 ?",
+      "titreProvisoire": "Data Act : pouvez-vous quitter votre abonnement IA sans frais au 12 janvier 2027 ?",
       "requeteCible": "data act frais de changement fournisseur",
       "intention": "Savoir si le Data Act permet de quitter un abonnement d'IA générative sans frais et ce qu'il faut demander au fournisseur.",
       "urlCible": "/blog/data-act-changement-fournisseur-ia",
-      "angle": "Hypothèse à vérifier au règlement (UE) 2023/2854, articles 23 à 31 (frais de changement supprimés au 12 janvier 2027), et aux conditions de Mistral AI, OpenAI et Anthropic. ActuIA note lui-même que rien n'établit que les abonnements d'IA relèvent du texte : la page ne s'écrit que si la lecture du règlement permet une réponse nette.",
+      "angle": "Confirmé par la lecture du 20 décembre 2026 : les pages françaises expliquent le règlement ou relèvent que rien n'établit son application à l'IA ; aucune ne dit quand un abonné annuel gagne ou perd, ni ce que contiennent vraiment les exports. Apport : clauses de Mistral, OpenAI et Anthropic côte à côte, seuil annuel ou mensuel (dixième mois), attente du 12 janvier chez Mistral, message à envoyer, exception du sur-mesure (article 31).",
       "sourcesALire": [
-        "EUR-Lex, règlement (UE) 2023/2854",
-        "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/ (signal du 14 décembre 2026)",
-        "Conditions commerciales de Mistral AI, OpenAI et Anthropic"
+        "https://www.springlex.eu/fr/packages/data-act/data-act-regulation/article-29/ (lu le 20 décembre 2026)",
+        "https://legal.mistral.ai/terms/additional-terms/ (lu le 20 décembre 2026)",
+        "https://openai.com/policies/services-agreement/ (lu le 20 décembre 2026)",
+        "https://www.anthropic.com/legal/commercial-terms?facet2=pdf (lu le 20 décembre 2026)",
+        "https://www.actuia.com/actualite/le-data-act-peut-sappliquer-aux-abonnements-dia-generative-des-entreprises/ (lu le 20 décembre 2026)"
       ],
-      "semainePrevue": "2026-W52",
-      "statut": "planifié",
-      "mesureAttendue": "Page indexée et premières impressions sur la requête cible, deux collectes après la mise en production.",
+      "semainePrevue": "2026-W51",
+      "statut": "en cours",
+      "mesureAttendue": "/blog/data-act-changement-fournisseur-ia, requête « data act frais de changement fournisseur » : 0 impression au 20 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
       "origine": "Veille du 14 décembre 2026 : ActuIA (14 décembre 2026) sur le Data Act et les abonnements d'IA générative ; « Data Act » absent de src/content (rg).",
       "pr": null,
       "resultat": null
@@ -5549,6 +5551,26 @@
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : « 19 janvier 2027 » servi en production.",
       "resultat": null,
       "origine": "Veille du 19 décembre 2026 : changelog Claude du 18 décembre 2026."
+    },
+    {
+      "id": "idee-exporter-conversations-chatgpt-business",
+      "type": "article",
+      "titreProvisoire": "Exporter les conversations de ChatGPT Business, Claude Team et Vibe : qui peut, quoi, et ce qui manque",
+      "requeteCible": "exporter conversations chatgpt business",
+      "intention": "Récupérer l'historique d'un espace d'équipe avant de changer d'outil ou de fermer un compte.",
+      "urlCible": "/blog/exporter-conversations-chatgpt-business",
+      "angle": "Hypothèse : procédure pas à pas par outil, contenu réel du ZIP et copie manuelle des consignes. OpenAI se contredit entre sa page sur les données (export par l'administrateur) et son aide : à trancher à la source avant d'écrire.",
+      "sourcesALire": [
+        "https://openai.com/enterprise-privacy/",
+        "https://support.claude.com/en/articles/13346720-export-your-organization-s-data",
+        "https://help.mistral.ai/en/articles/347623-how-do-i-export-my-data-from-vibe"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Recherche du 20 décembre 2026 : plusieurs fils du forum OpenAI demandent l'export d'un espace ChatGPT Team ou Business (community.openai.com, 620984, 612857, 1090657) ; volume non mesuré."
     }
   ]
 }
