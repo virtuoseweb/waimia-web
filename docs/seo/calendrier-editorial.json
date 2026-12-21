@@ -3586,10 +3586,10 @@
         "https://cms.law/fr/fra/legal-updates/copilot-365-n-est-pas-un-projet-important-rendant-necessaire-la-consultation-du-cse (lu le 23 novembre 2026)"
       ],
       "semainePrevue": "2026-W48",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/153293fd7b40b315095c12fdfcd470e043cce835",
       "mesureAttendue": "/blog/expertise-cse-projet-ia, requête « expertise cse nouvelles technologies ia » : page neuve, aucune impression au 23 novembre 2026. Attendu : page indexée et premières impressions. À juger à partir de 2026-W50.",
-      "resultat": null,
+      "resultat": "gagné : /blog/expertise-cse-projet-ia, 0 puis 34 impressions sur 28 jours, position 9,8 (collecte du 20 décembre 2026, 28 jours contre les 28 précédents). Indexée.",
       "origine": "Relecture sceptique du 6 novembre 2026 de /blog/consultation-cse-ia : le coût et le déroulé de l'expertise ne sont chiffrés par aucune des pages lues ce jour (Tissot, CMS, CFDT, Lefebvre Dalloz, Kohen). Volume non mesuré : à demander à Simon (Semrush)."
     },
     {
@@ -4654,7 +4654,7 @@
         "Premiers résultats de « le chat mistral »",
         "Pages officielles de Mistral AI sur Le Chat, lues le jour de la révision"
       ],
-      "semainePrevue": "2026-W52",
+      "semainePrevue": "2026-W53",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "/ressources/guides/mistral-ai, requête « le chat mistral » : position 11,2 et 23 impressions sur 28 jours à la collecte du 30 novembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
@@ -4956,8 +4956,8 @@
         "Aide de Zapier sur la relance automatique et la gestion des erreurs (à lire)",
         "https://docs.mistral.ai/resources/error-glossary (lu le 6 décembre 2026)"
       ],
-      "semainePrevue": null,
-      "statut": "idée",
+      "semainePrevue": "2027-W01",
+      "statut": "planifié",
       "pr": null,
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
@@ -4995,8 +4995,8 @@
         "https://tensoria.fr/blog/anthropic-academy-cours-claude-gratuits (concurrent, nouvelle page de la collecte du 7 décembre 2026)",
         "Catalogue officiel d'Anthropic Academy, à lire"
       ],
-      "semainePrevue": null,
-      "statut": "idée",
+      "semainePrevue": "2027-W01",
+      "statut": "planifié",
       "pr": null,
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
@@ -5111,10 +5111,10 @@
         "https://claude.com/resources/articles/claude-duet-waitlist-lifted (lu le 11 décembre 2026)"
       ],
       "semainePrevue": "2026-W50",
-      "statut": "publié",
+      "statut": "mesuré",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/4750de343df89a66dcd0524dd17bb6f0dbaf5648",
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : la mention « sauf dans l'Espace économique européen » servie en production sur /blog/claude-duet-france-acces-rgpd.",
-      "resultat": null,
+      "resultat": "stable : /blog/claude-duet-france-acces-rgpd, 32 puis 40 impressions sur 28 jours, position 8,1 puis 8,5 (collecte du 20 décembre 2026). Indexée.",
       "origine": "Annonce d'Anthropic du 10 décembre 2026 (claude.com/blog), relevée par la veille du 11 décembre 2026."
     },
     {
@@ -5199,19 +5199,26 @@
     {
       "id": "idee-ia-metier-immobilier",
       "type": "article",
-      "titreProvisoire": "IA pour agence immobilière et gestionnaire de biens : annonces, mandats, état des lieux",
+      "titreProvisoire": "IA pour agence immobilière : annonces, mentions, dossiers locataires et photos",
       "requeteCible": "ia agence immobilière",
       "intention": "Choisir les tâches du métier à confier à un assistant IA, avec des consignes à copier et les règles propres au métier.",
       "urlCible": "/blog/ia-agence-immobiliere",
-      "angle": "Satellite de /secteurs/immobilier. Angle à confirmer par la recherche : règles propres au métier (loi Hoguet, données des locataires, annonces et retouches de photos), absentes des billets de la série.",
+      "angle": "Recherche du 21 décembre 2026 : les premiers résultats (impli.fr, clickup.com, resources.rework.com, pretto.fr, innowise.com, tensoria.fr) sont des listes d'outils sans loi Hoguet, sans mentions de l'arrêté du 10 janvier 2017, sans règle sur le dossier locataire. Angle propre au métier : contrôle des mentions d'annonce en consigne, photos modifiées par IA (article 50 de l'AI Act, réponse ministérielle du 14 juillet 2026), dossier du candidat locataire hors de l'assistant (décret 2015-1437, référentiel CNIL).",
       "sourcesALire": [
-        "Pages officielles Anthropic, OpenAI et Mistral AI, lues le jour de la rédaction",
-        "Premiers résultats de la requête, lus en entier"
+        "https://www.impli.fr/comparatif/ia-immobilier",
+        "https://clickup.com/fr-FR/blog/496887/outils-dia-pour-les-agents-immobiliers",
+        "https://resources.rework.com/fr/tools/ai-tools/best-ai-tools-for-real-estate-2026",
+        "https://www.pretto.fr/actualites/immobilier-digital/5-applications-ia-incontournables/",
+        "https://innowise.com/fr/blog/ai-in-real-estate/",
+        "https://tensoria.fr/blog/top-outils-ia-agence-immobiliere",
+        "https://www.economie.gouv.fr/dgccrf/Publications/Vie-pratique/Fiches-pratiques/Agent-immobilier",
+        "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13930",
+        "https://cnil.fr/fr/location-dun-bien-immobilier-quels-justificatifs"
       ],
       "semainePrevue": "2026-W52",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
-      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
+      "mesureAttendue": "/blog/ia-agence-immobiliere, requête « ia agence immobilière » : page neuve, 0 impression au 21 décembre 2026. Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2027-W01.",
       "resultat": null,
       "origine": "Série « IA par métier » : /secteurs/immobilier republiée le 7 décembre 2026 (src/data/depublished.ts), sans billet de la série au 13 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
     },
@@ -5284,7 +5291,7 @@
         "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html (signal, non primaire)",
         "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/ (signal du 16 décembre 2026, non primaire : le guide de Business Hub dirait que des agents peuvent publier automatiquement)"
       ],
-      "semainePrevue": "2026-W52",
+      "semainePrevue": "2026-W53",
       "statut": "planifié",
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : les méthodes de vérification de l'aide d'OpenAI servies en production.",
       "origine": "Veille du 14 décembre 2026 : seroundtable.com, 10 et 11 décembre 2026.",
@@ -5320,14 +5327,14 @@
       "requeteCible": "n8n vs make",
       "intention": "Choisir entre n8n, Make et Zapier pour une PME.",
       "urlCible": "/ressources/comparatifs/n8n-vs-make-vs-zapier",
-      "angle": "Règles 4.1-3 et 4.3 : les deux comparatifs traitent le même choix, aucun n'est indexé (n8n-vs-make « détectée » depuis le 4 octobre 2026, 10 collectes ; n8n-vs-make-vs-zapier depuis le 11 octobre), aucun n'a d'impression sur 28 jours au 11 décembre. n8n-vs-make reçoit 11 liens internes contre 2 et porte un mot-clé suivi : il reste ; la colonne Zapier et ce que l'autre page a de mieux y passent, puis 301.",
+      "angle": "Règles 4.1-3 et 4.3 : les deux comparatifs traitent le même choix, aucun n'est indexé (n8n-vs-make « détectée » depuis le 4 octobre 2026, 10 collectes ; n8n-vs-make-vs-zapier depuis le 11 octobre), aucun n'a d'impression sur 28 jours au 11 décembre. n8n-vs-make reçoit 11 liens internes contre 2 et porte un mot-clé suivi : il reste ; la colonne Zapier et ce que l'autre page a de mieux y passent, puis 301. Exécuté le 21 décembre 2026 : colonne Zapier (prix et définition de la tâche relus sur zapier.com/pricing, hébergement sur zapier.com/legal/data-privacy), section hébergement et calcul Zapier, verdict et FAQ versés dans n8n-vs-make ; 301 dans src/data/depublished.ts, fichier conservé en noindex, 9 pages repointées. SERP lue : tech-insider.org, tensoria.fr (deux pages), impli.fr, the-intelligence-academy.com : prix périmés (n8n Starter à 24 €, Zapier à 20 $), aucune ne dit que Zapier n'offre pas de stockage limité à l'UE.",
       "sourcesALire": [
         "Pages de prix et documentation de n8n, Make et Zapier, version du jour",
         "Premiers résultats de « n8n vs make » et « n8n vs make vs zapier »"
       ],
       "semainePrevue": "2026-W52",
-      "statut": "planifié",
-      "mesureAttendue": "/ressources/comparatifs/n8n-vs-make : non indexée, 0 impression sur 28 jours à la collecte du 14 décembre 2026. Attendu : page indexée deux collectes après la fusion.",
+      "statut": "en cours",
+      "mesureAttendue": "/ressources/comparatifs/n8n-vs-make : non indexée (« détectée »), 0 impression sur 28 jours au 20 décembre 2026. Attendu : page indexée deux collectes après la fusion ; /ressources/comparatifs/n8n-vs-make-vs-zapier en 301. À juger à partir de 2027-W01.",
       "origine": "docs/seo/data/latest.json, collecte du 14 décembre 2026 : indexation.notIndexed (weeksNotIndexed 10 et 9) et gsc-performance.json (aucune impression).",
       "pr": null,
       "resultat": null
@@ -5571,6 +5578,100 @@
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 20 décembre 2026 : plusieurs fils du forum OpenAI demandent l'export d'un espace ChatGPT Team ou Business (community.openai.com, 620984, 612857, 1090657) ; volume non mesuré."
+    },
+    {
+      "id": "w52-correction-guide-claude-pme",
+      "type": "révision",
+      "titreProvisoire": "Corriger le guide Claude PME après deux verdicts « perdu »",
+      "requeteCible": "claude pme",
+      "intention": "Déployer Claude dans une PME : offres, réglages, usages.",
+      "urlCible": "/ressources/guides/claude-pme",
+      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats de « claude pme », comparer à la révision du 6 décembre (w48-revision-guide-claude-pme), puis corriger ou défaire.",
+      "sourcesALire": [
+        "Premiers résultats de « claude pme », lus le jour de la révision",
+        "git log de src/content/guides/claude-pme.json"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "« claude pme » : position 20,3 au 20 décembre 2026 (15,8 au 23 novembre). Attendu : position sous 16. À juger deux collectes après la correction.",
+      "resultat": null,
+      "origine": "docs/seo/data/2026-W51/gsc-performance.json (collecte du 20 décembre 2026) : 233 puis 285 impressions, position 24,7 puis 38,2 ; premier « perdu » le 14 décembre. Ajouté le 21 décembre 2026."
+    },
+    {
+      "id": "w52-correction-base-de-connaissance-ia",
+      "type": "révision",
+      "titreProvisoire": "Corriger la page base de connaissance IA après deux verdicts « perdu »",
+      "requeteCible": "base de connaissance ia entreprise",
+      "intention": "Mettre en place une base de connaissance interrogeable par IA.",
+      "urlCible": "/services/base-de-connaissance-ia",
+      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats, comparer à la révision w49-revision-base-de-connaissance-ia, puis corriger ou défaire cette révision.",
+      "sourcesALire": [
+        "Premiers résultats de « base de connaissance ia entreprise », lus le jour de la révision",
+        "git log de src/content/services/base-de-connaissance-ia.json"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Page : 98 impressions sur 28 jours, position 45,4 au 20 décembre 2026. Attendu : position sous 25. À juger deux collectes après la correction.",
+      "resultat": null,
+      "origine": "docs/seo/data/2026-W51/gsc-performance.json (collecte du 20 décembre 2026) : 273 puis 98 impressions, position 21,6 puis 45,4 ; premier « perdu » le 14 décembre. Ajouté le 21 décembre 2026."
+    },
+    {
+      "id": "w53-revision-application-metier-cannibalisation",
+      "type": "révision",
+      "titreProvisoire": "Départager l'article et la page service sur « application métier sur mesure »",
+      "requeteCible": "application métier sur mesure",
+      "intention": "Trouver un prestataire pour une application métier sur mesure.",
+      "urlCible": "/services/applications-internes",
+      "angle": "Règle 5 du runbook : le billet /blog/application-metier-exemples-pme est classé à la place de la page cible ; clarifier title et H1 des deux pages et le lien de l'une vers l'autre.",
+      "sourcesALire": [
+        "Premiers résultats de « application métier sur mesure »"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "« application métier sur mesure » : position 18,4, 250 impressions sur 28 jours, page classée /blog/application-metier-exemples-pme au 20 décembre 2026. Attendu : page cible classée.",
+      "resultat": null,
+      "origine": "docs/seo/data/latest.json (20 décembre 2026) : performance.strikingDistance et keywords.rows (onTarget false, cannibalisation). Ajouté le 21 décembre 2026."
+    },
+    {
+      "id": "idee-anonymiser-document-avant-ia",
+      "type": "article",
+      "titreProvisoire": "Anonymiser un contrat ou un dossier avant de le donner à ChatGPT ou Claude",
+      "requeteCible": "anonymiser document avant chatgpt",
+      "intention": "Savoir quoi retirer d'un document avant de le coller dans un assistant IA.",
+      "urlCible": "/blog/anonymiser-document-avant-ia",
+      "angle": "Hypothèse : procédure pas à pas par type de document, avec la différence entre pseudonymisation et anonymisation selon la CNIL ; à confirmer par la recherche.",
+      "sourcesALire": [
+        "https://tensoria.fr/blog/anonymiser-contrat-nda-avant-chatgpt-claude",
+        "Pages CNIL sur l'anonymisation"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions deux collectes après la mise en ligne.",
+      "resultat": null,
+      "origine": "docs/seo/data/latest.json (collecte du 20 décembre 2026) : competitors.rows[].newUrls, tensoria.fr/blog/anonymiser-contrat-nda-avant-chatgpt-claude. Ajouté le 21 décembre 2026."
+    },
+    {
+      "id": "idee-ia-metier-therapeutes",
+      "type": "article",
+      "titreProvisoire": "IA pour thérapeutes et praticiens : secrétariat, comptes rendus, données de santé",
+      "requeteCible": "ia thérapeute",
+      "intention": "Choisir ce qu'un praticien peut confier à un assistant IA sans exposer de données de santé.",
+      "urlCible": "/blog/ia-therapeute-cabinet",
+      "angle": "Série « IA par métier », satellite de /secteurs/therapeutes. Angle à confirmer : hébergement des données de santé, ce qui reste hors de l'outil ; aucune recommandation médicale.",
+      "sourcesALire": [
+        "Pages officielles Anthropic, OpenAI et Mistral AI, lues le jour de la rédaction",
+        "Premiers résultats de la requête, lus en entier"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
+      "resultat": null,
+      "origine": "Série « IA par métier » : /secteurs/therapeutes publiée sans billet de la série au 21 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
     }
   ]
 }
