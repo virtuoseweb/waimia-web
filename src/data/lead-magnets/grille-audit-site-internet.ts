@@ -75,7 +75,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'Que devient mon adresse e-mail ?',
-      a: "Elle sert à vous envoyer le PDF. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic.",
+      a: "Elle sert à vous envoyer le PDF. Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic.",
     },
   ],
   faq_en: [
@@ -93,7 +93,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'What happens to my email address?',
-      a: 'It is used to send you the PDF. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click.',
+      a: 'It is used to send you the PDF. Any other email is announced under the form, with a way to decline it. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click.',
     },
   ],
   relatedPages: [

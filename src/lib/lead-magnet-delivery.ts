@@ -31,7 +31,7 @@ import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { z } from "zod";
 import { sendEmail, cancelEmail, EMAIL_INTERNAL_TO, emitEvent } from "./resend";
-import { RELANCE_DELAY_MS, refusUrl, relanceEnabled } from "./relance";
+import { isPersonalMailbox, RELANCE_DELAY_MS, refusUrl, relanceEnabled } from "./relance";
 import RelanceJ3, { relanceHeaders, relanceSubject } from "./emails/RelanceJ3";
 import { upsertSubscriber } from "./mailerlite";
 import { hasTiming, isBotSubmission } from "./honeypot";
@@ -88,6 +88,9 @@ const SummaryLineSchema = z.object({
 const optionalText = <T extends z.ZodTypeAny>(inner: T) =>
   z.preprocess((v) => (typeof v === "string" && v.trim() === "" ? undefined : v), inner.optional());
 
+/** Case à cocher : booléen (JSON des scripts) ou « on » (formulaire envoyé sans JavaScript). */
+const CheckboxSchema = z.union([z.boolean(), z.literal("on"), z.literal("true")]).optional();
+
 export const LeadMagnetSchema = z.object({
   email: z.string().email().max(200),
   slug: z.string().min(1).max(100),
@@ -108,7 +111,9 @@ export const LeadMagnetSchema = z.object({
   /** Ligne courte pour l'alerte interne (ex. « Niveau 2 · 11/30 »). */
   headline: z.string().max(160).optional(),
   /** Case cochée par la personne : inscription à la lettre mensuelle (jamais par défaut). */
-  newsletter: z.union([z.boolean(), z.literal("on"), z.literal("true")]).optional(),
+  newsletter: CheckboxSchema,
+  /** Case de refus de la relance J+3 (rendue seulement si elle est active, jamais cochée d'avance). */
+  no_followup: CheckboxSchema,
   lang: z.enum(["fr", "en"]).optional().default("fr"),
   /** Champ piège (honeypot) : vide pour un humain. Lu par isBotSubmission. */
   website: z.string().optional(),
@@ -207,6 +212,13 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
   const { email, lang, slug, firstName, lastName, phone, company, role, summary, headline, source } = parsed.data;
   const fullName = [firstName, lastName].filter(Boolean).join(" ") || undefined;
   const optIn = Boolean(parsed.data.newsletter);
+  // Pourquoi la relance J+3 ne suivra pas cette demande (dit dans l'alerte interne) : la personne l'a
+  // refusée, ou son adresse est une messagerie personnelle, où il faudrait son accord préalable.
+  const noFollowup = parsed.data.no_followup
+    ? "Relance refusée au formulaire"
+    : relanceEnabled() && isPersonalMailbox(email)
+      ? "aucune relance, messagerie personnelle"
+      : null;
   const magnets = deps.magnets ?? (LEAD_MAGNETS as Readonly<Record<string, LeadMagnetEntry>>);
   if (!Object.prototype.hasOwnProperty.call(magnets, slug)) {
     return { status: 400, body: { ok: false, code: "unknown_resource", error: msg("invalid_request", lang) } };
@@ -279,10 +291,11 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
     : `${magnet.title} · la version à garder`;
 
   // 3 ter. Relance J+3 : planifiée AVANT l'e-mail de livraison, car le lien de refus porte son id.
-  // Sans secret, ou si la planification échoue : ni relance ni lien (jamais de faux succès).
+  // Refusée au formulaire, adresse personnelle, sans secret, ou si la planification échoue : ni
+  // relance ni lien (jamais de faux succès).
   let relanceId: string | null = null;
   let refus: string | null = null;
-  if (relanceEnabled()) {
+  if (relanceEnabled() && !noFollowup) {
     try {
       const planned = await sendEmail({
         to: email,
@@ -383,6 +396,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
           details: [
             { label: "Ressource", value: magnet.title },
             { label: "Lettre mensuelle", value: optIn ? "inscription demandée" : "non (ne pas ajouter à une liste)" },
+            ...(noFollowup ? [{ label: "Suivi", value: noFollowup }] : []),
             ...(digest || isToolSlug ? [] : [...(headline ? [{ label: "Résultat", value: headline }] : []), ...(summary ?? [])]),
             ...leadSourceRows(source, deps.page),
           ],
