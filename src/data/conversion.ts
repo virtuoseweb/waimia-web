@@ -305,7 +305,8 @@ export function auditCtaBand(
  * texte ; tout champ écrit dans la section le remplace (override d'instance).
  * Règle : `benefits` ne liste QUE ce que l'e-mail apporte réellement (src/lib/lead-magnet-delivery.ts :
  * fichier en pièce jointe pour les ressources verrouillées ; pour les outils, récapitulatif de ce
- * qui a été saisi et calculé, lien de retour vers la page, prochaine étape audit ; un seul e-mail).
+ * qui a été saisi et calculé, lien de retour vers la page, prochaine étape audit). Ne jamais y écrire
+ * « un seul e-mail » : la relance J+3 peut suivre et ces textes ignorent son état (src/lib/relance.ts).
  * Comptes de pages mesurés sur les PDF de private/telechargements/ le 6 octobre 2026.
  */
 export interface LeadCaptureCopyLang {
@@ -419,8 +420,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
       benefits: [
         'Le modèle complet en neuf articles, mis en page pour être imprimé et signé',
         "Les notes d'adaptation pour l'ajuster à votre entreprise",
-        "Les champs que vous avez personnalisés sur la page, repris dans l'e-mail",
-        'Un seul e-mail, sans inscription à une liste',
+        'Envoyé par e-mail, sans inscription à une liste',
       ],
       submit: 'Recevoir le PDF',
       cover: { kicker: 'Modèle PDF · A4', title: 'Charte IA pour PME', meta: '9 articles · 5 pages' },
@@ -432,8 +432,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
       benefits: [
         'The full template in nine articles, laid out to print and sign',
         'Adaptation notes to fit it to your company',
-        'The fields you customised on the page, repeated in the email',
-        'A single email, no mailing list',
+        'Sent by email, no mailing list',
       ],
       submit: 'Get the PDF',
       cover: { kicker: 'PDF template · A4', title: 'AI policy for SMBs', meta: '9 articles · 5 pages' },
@@ -536,7 +535,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
         'Huit skills en ZIP : devis, compte rendu, relance de facture, fiche de poste, veille et trois autres',
         "Le mode d'emploi PDF de 11 pages : installer, adapter, tester",
         'Les erreurs fréquentes et les règles de sécurité',
-        'Un seul e-mail, sans inscription à une liste',
+        'Envoyé par e-mail, sans inscription à une liste',
       ],
       submit: 'Recevoir le pack',
       cover: { kicker: 'ZIP + PDF', title: 'Pack de 8 skills Claude pour PME', meta: "8 skills · mode d'emploi de 11 pages" },
@@ -549,7 +548,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
         'Eight skills in a ZIP: quotes, meeting notes, invoice reminders, job descriptions, monitoring and three more',
         'The 11-page PDF guide: install, adapt, test',
         'Common mistakes and security rules',
-        'A single email, no mailing list',
+        'Sent by email, no mailing list',
       ],
       submit: 'Get the pack',
       cover: { kicker: 'ZIP + PDF', title: '8 Claude skills for SMBs', meta: '8 skills · 11-page guide' },

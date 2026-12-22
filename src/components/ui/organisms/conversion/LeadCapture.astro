@@ -11,6 +11,9 @@ import FormGuard from '../../atoms/FormGuard.astro';
 // « Entreprise » facultatif. Aucun blocage des adresses personnelles. FormGuard et `_t` restent :
 // l'API classe une demande sans `_t` en [Suspect].
 //
+// Relance J+3 active (`relanceEnabled()`) : une case, décochée, permet de la refuser dès le
+// formulaire (`no_followup`), et la mention légale y renvoie. Sans relance, la case n'est pas rendue.
+//
 // `bare` : formulaire seul (ni cadre, ni titre, ni description), bouton primaire et mention
 // RGPD courte. Utilisé par la section catalogue `lead-capture-band`, qui porte le titre, la
 // liste de ce que l'e-mail apporte et l'aperçu ; `describedBy` pointe vers son accroche.
@@ -27,6 +30,7 @@ import FormGuard from '../../atoms/FormGuard.astro';
 import './form.css';
 import type { LeadMagnetSlug } from '../../../../data/conversion';
 import { SITE } from '../../../../site.config';
+import { leadLegalMention, NO_FOLLOWUP_LABEL, relanceEnabled } from '../../../../lib/relance';
 
 interface Props {
   slug: LeadMagnetSlug;
@@ -62,6 +66,7 @@ const {
 } = Astro.props as Props;
 const fid = `lc-${slug}`;
 const descId = bare ? describedBy : `${fid}-desc`;
+const relance = relanceEnabled();
 ---
 <div id={anchorId} class:list={[band && 'lc-band']}><div class:list={[band && 'wrap-wide']}>
 <div class:list={['lc', bare && 'lc--bare']} data-lead-capture data-slug={slug} data-required={required ? '1' : undefined} hidden={initiallyHidden}>
@@ -89,11 +94,16 @@ const descId = bare ? describedBy : `${fid}-desc`;
     <label class="lc-optin">
       <input type="checkbox" name="newsletter" />
       <span>Recevoir aussi la lettre mensuelle de Waimia (un envoi par mois, désinscription en un clic).</span>
-    </label>
+    </label>{relance && (
+      <label class="lc-optin">
+        <input type="checkbox" name="no_followup" />
+        <span>{NO_FOLLOWUP_LABEL.fr}</span>
+      </label>
+    )}
     {bare ? (
-      <p class="cv-note lc-legal">Sans cette case : un seul e-mail, aucune liste. Responsable : Waimia (VirtuoseWeb). <a href="/politique-confidentialite">Confidentialité</a>.</p>
+      <p class="cv-note lc-legal">{leadLegalMention('fr', 'short')} Responsable : Waimia (VirtuoseWeb). <a href="/politique-confidentialite">Confidentialité</a>.</p>
     ) : (
-      <p class="cv-note lc-legal">{required ? "Le fichier vous est envoyé en pièce jointe, par e-mail. " : ''}Sans cette case, vous recevez un seul e-mail et votre adresse n'est ajoutée à aucune liste. Responsable du traitement : Waimia (VirtuoseWeb), pour vous envoyer ce que vous demandez. <a href="/politique-confidentialite">Confidentialité</a>.</p>
+      <p class="cv-note lc-legal">{required ? "Le fichier vous est envoyé en pièce jointe, par e-mail. " : ''}{leadLegalMention('fr', 'long')} Responsable du traitement : Waimia (VirtuoseWeb), pour vous envoyer ce que vous demandez. <a href="/politique-confidentialite">Confidentialité</a>.</p>
     )}
   </form>
   <p class="cv-status" data-kind="success" data-lead-success tabindex="-1" hidden></p>
@@ -193,6 +203,7 @@ const descId = bare ? describedBy : `${fid}-desc`;
             summary: detail.summary.slice(0, 40),
             headline: detail.headline || undefined,
             newsletter: form.elements.newsletter.checked,
+            no_followup: form.elements.no_followup && form.elements.no_followup.checked ? true : undefined,
             website: form.elements.website.value,
             _t: form.elements._t ? form.elements._t.value : '',
             lang: 'fr',

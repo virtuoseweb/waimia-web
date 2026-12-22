@@ -1,7 +1,8 @@
 // Email · LeadMagnetDelivery · POST /api/lead-magnet
 // « Version à garder » d'une ressource consultée sur le site : lien vers la page,
 // fichier(s) EN PIÈCE JOINTE s'il y en a (jamais de lien public : ressources verrouillées), et récapitulatif des résultats saisis à l'écran
-// (diagnostic, calculateur, grille). Aucune promesse de séquence : un seul e-mail.
+// (diagnostic, calculateur, grille). La relance J+3 n'y est annoncée, avec son lien de refus, que si
+// elle est planifiée (`refusUrl`) ; aucune autre suite n'est promise.
 import {
   wrapEmail,
   escapeHtml,
