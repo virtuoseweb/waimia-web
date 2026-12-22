@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un long mur percé de trois portes de tailles très différentes :
+       une petite, une moyenne, une immense arche ; devant, un employé pousse une enveloppe
+       vers la petite porte, un autre tire une grande caisse vers l'arche, un troisième,
+       au loin, attend avec une boîte moyenne ». Le routeur Auto envoie chaque demande
+       vers le modèle à sa taille. Rôles remplacés par render-svg.mjs. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M-2.5 -80 L0 -72 L2.5 -80 Z" fill="{{light}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{subject}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <!-- Fond -->
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <!-- Le long mur : la grande forme -->
+  <rect x="150" y="150" width="1156" height="360" fill="{{shape}}"/>
+  <rect x="150" y="150" width="1156" height="14" fill="{{deep}}" opacity="0.3"/>
+  <rect x="150" y="164" width="1156" height="6" fill="{{pale}}" opacity="0.25"/>
+
+  <!-- Petite porte -->
+  <path d="M318 510 L318 452 Q340 430 362 452 L362 510 Z" fill="{{shadow}}"/>
+  <!-- Porte moyenne -->
+  <path d="M560 510 L560 372 Q620 312 680 372 L680 510 Z" fill="{{shadow}}"/>
+  <!-- Immense arche -->
+  <path d="M880 510 L880 280 Q1040 170 1200 280 L1200 510 Z" fill="{{shadow}}"/>
+  <path d="M900 510 L900 290 Q1040 196 1180 290 L1180 510 Z" fill="{{deep}}"/>
+
+  <!-- Sol -->
+  <rect y="508" width="1456" height="116" fill="{{ground}}"/>
+  <rect y="508" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+  <rect y="566" width="1456" height="58" fill="{{soft}}" opacity="0.3"/>
+
+  <!-- Employé qui pousse une enveloppe vers la petite porte -->
+  <use href="#man" transform="translate(250 508) scale(1.15)"/>
+  <rect x="268" y="440" width="34" height="22" fill="{{light}}"/>
+  <path d="M268 440 L285 454 L302 440" stroke="{{deep}}" stroke-width="2" fill="none"/>
+  <path d="M262 426 L272 446" stroke="{{subject}}" stroke-width="7" stroke-linecap="round"/>
+
+  <!-- Employé au loin, une boîte moyenne sous le bras -->
+  <use href="#man" transform="translate(470 508) scale(0.85)"/>
+  <rect x="479" y="452" width="26" height="22" fill="{{detail}}"/>
+
+  <!-- Employé qui tire une grande caisse vers l'arche -->
+  <rect x="700" y="404" width="120" height="104" fill="{{detail}}"/>
+  <rect x="700" y="404" width="120" height="10" fill="{{deep}}" opacity="0.3"/>
+  <line x1="700" y1="456" x2="820" y2="456" stroke="{{deep}}" stroke-width="3" opacity="0.4"/>
+  <use href="#man" transform="translate(860 508) scale(1.25)"/>
+  <line x1="820" y1="440" x2="850" y2="412" stroke="{{subject}}" stroke-width="5" stroke-linecap="round"/>
+</svg>

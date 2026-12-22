@@ -1,0 +1,160 @@
+{
+  "title_fr": "Claude Opus 5.6 et Sonnet 5.6, sortis le 21 décembre 2026 : ce qui change pour une PME",
+  "title_en": "Claude Opus 5.6 and Sonnet 5.6, released on 21 December 2026: what changes for an SMB",
+  "seoTitle_fr": "Claude Opus 5.6 et Sonnet 5.6 : ce qui change en PME",
+  "seoTitle_en": "Claude Opus 5.6 and Sonnet 5.6: what changes for an SMB",
+  "h1_fr": "Claude Opus et Sonnet 5.6 : ce qui casse",
+  "h1_en": "Claude Opus and Sonnet 5.6: what breaks",
+  "description_fr": "Opus 5.6 et Sonnet 5.6 au même prix que 5.5, Sonnet gratuit par défaut : ce qui casse dans n8n, Make ou l'API, et l'échéance Enterprise du 5 janvier.",
+  "description_en": "Opus 5.6 and Sonnet 5.6 at 5.5 prices, Sonnet free by default: what breaks in n8n, Make or the API, and the Enterprise deadline of 5 January.",
+  "excerpt_fr": "Anthropic a publié Claude Opus 5.6 et Sonnet 5.6 le 21 décembre 2026. Prix, accès par offre, ce qui casse dans une automatisation existante et ce que je vérifierais avant de basculer dans une PME.",
+  "excerpt_en": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026. Prices, access by plan, what breaks in an existing automation, and what I would check before switching in an SMB.",
+  "publishedAt": "2026-12-22T08:04:03+01:00",
+  "updatedAt": "2026-12-22T08:04:03+01:00",
+  "editorialType": "Note",
+  "type": "actualite",
+  "author": "simon-beros",
+  "category": "claude",
+  "tags": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6",
+    "anthropic",
+    "modeles-claude",
+    "actualite-ia",
+    "claude",
+    "prix-api"
+  ],
+  "readingTime": 7,
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/claude-opus-aiguillage-paper.webp",
+    "alt_fr": "Un aiguilleur tient le levier : la voie se sépare vers un ancien portique en retrait et un grand portique bleu neuf",
+    "alt_en": "A switchman holds the lever: the track splits toward an old gate set back and a large new blue gate",
+    "side": "right"
+  },
+  "sources": [
+    {
+      "name": "Anthropic, « Introducing Claude Opus 5.6 and Claude Sonnet 5.6 » (21 décembre 2026), lu le 22 décembre 2026",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "type": "enterprise",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "name": "Anthropic, journal des nouveautés de Claude, « Claude Opus 5.6 and Claude Sonnet 5.6 » (21 décembre 2026), lu le 22 décembre 2026",
+      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "type": "enterprise",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "name": "Anthropic, Claude Platform, notes de version (21 décembre 2026), lues le 22 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "type": "enterprise",
+      "publishedAt": "2026-12-21"
+    },
+    {
+      "name": "Anthropic, Claude Platform, nouveautés de Claude Opus 5.6, lues le 22 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Platform, vue d'ensemble des modèles, lue le 22 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/models/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, Claude Platform, tarification de l'API, lue le 22 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    }
+  ],
+  "relatedCases": [],
+  "relatedPosts": [
+    "claude-fable-5-2-mythos-5-2",
+    "trier-emails-entrant-claude-n8n",
+    "claude-enterprise-auto-routeur-modeles"
+  ],
+  "slug": "claude-opus-5-6-sonnet-5-6",
+  "faq_fr": [
+    {
+      "q": "Quand Claude Opus 5.6 et Sonnet 5.6 sont-ils sortis, et à quel prix ?",
+      "a": "Anthropic les a publiés le 21 décembre 2026. Opus 5.6 coûte 4 $ par million de jetons en entrée et 20 $ en sortie, Sonnet 5.6 coûte 2 $ et 10 $ : les mêmes prix qu'Opus 5.5 et Sonnet 5.5. Le mode rapide d'Opus 5.6 coûte 8 $ et 40 $ et n'existe pour l'instant que sur Google Cloud."
+    },
+    {
+      "q": "Sonnet 5.6 est-il gratuit ?",
+      "a": "Dans l'application Claude, oui : Sonnet 5.6 est le modèle par défaut de l'offre gratuite depuis le 21 décembre 2026. Opus 5.6 demande une offre payante. Par l'API, Sonnet 5.6 se paie au volume, 2 $ par million de jetons en entrée et 10 $ en sortie."
+    },
+    {
+      "q": "Mon workflow n8n ou Make qui utilise Sonnet 5.5 va-t-il casser ?",
+      "a": "Pas tant que vous gardez l'identifiant claude-sonnet-5-5. Il peut casser au changement : sur les modèles postérieurs à 5.5, une sortie structurée peut s'arrêter avec le motif schema_enforcement_failed, la réflexion ne se coupe plus sur Sonnet 5.6 et l'effort par défaut passe à medium. Ajoutez une branche sur le motif d'arrêt avant de changer de modèle."
+    },
+    {
+      "q": "Que se passe-t-il le 5 janvier pour Claude Enterprise ?",
+      "a": "En Enterprise, Opus 5.6 et Sonnet 5.6 sont désactivés par défaut. Le 5 janvier, l'accès et les modèles par défaut se mettent à jour d'après les réglages actuels de l'organisation, sauf si un propriétaire refuse la mise à jour avant cette date, d'après le journal des nouveautés de Claude."
+    },
+    {
+      "q": "Pourquoi Claude m'a-t-il répondu avec un autre modèle ?",
+      "a": "Opus 5.6 et Sonnet 5.6 renvoient certaines demandes vers un modèle plus ancien : la biologie vers Opus 5 ou Sonnet 5.5, la cryptographie et les mathématiques avancées vers les versions 5.5, la recherche sur le pré-entraînement des modèles (Opus 5.6 seulement) vers Opus 5.5. Anthropic reconnaît que ces garde-fous peuvent bloquer un travail légitime."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "When were Claude Opus 5.6 and Sonnet 5.6 released, and at what price?",
+      "a": "Anthropic released them on 21 December 2026. Opus 5.6 costs 4 dollars per million input tokens and 20 dollars per million output tokens, Sonnet 5.6 costs 2 and 10 dollars: the same prices as Opus 5.5 and Sonnet 5.5. Opus 5.6 fast mode costs 8 and 40 dollars and for now only exists on Google Cloud."
+    },
+    {
+      "q": "Is Sonnet 5.6 free?",
+      "a": "In the Claude app, yes: Sonnet 5.6 has been the free plan's default model since 21 December 2026. Opus 5.6 needs a paid plan. Through the API, Sonnet 5.6 is paid by volume, 2 dollars per million input tokens and 10 dollars per million output tokens."
+    },
+    {
+      "q": "Will my n8n or Make workflow that uses Sonnet 5.5 break?",
+      "a": "Not as long as you keep the claude-sonnet-5-5 identifier. It can break when you switch: on models later than 5.5, a structured output can stop with the schema_enforcement_failed reason, thinking can no longer be turned off on Sonnet 5.6, and the default effort becomes medium. Add a branch on the stop reason before changing models."
+    },
+    {
+      "q": "What happens on 5 January for Claude Enterprise?",
+      "a": "On Enterprise, Opus 5.6 and Sonnet 5.6 are off by default. On 5 January, access and default models update based on the organisation's current settings, unless an owner opts out before that date, according to Claude's changelog."
+    },
+    {
+      "q": "Why did Claude answer with another model?",
+      "a": "Opus 5.6 and Sonnet 5.6 send some requests to an older model: biology to Opus 5 or Sonnet 5.5, cryptography and advanced mathematics to the 5.5 versions, research on model pretraining (Opus 5.6 only) to Opus 5.5. Anthropic acknowledges these safeguards can block valid work."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "essentiel",
+      "text": "Ce qu'Anthropic a sorti le 21 décembre 2026"
+    },
+    {
+      "depth": 2,
+      "slug": "abonnes",
+      "text": "Dans Claude : Free, Pro, Team et Enterprise"
+    },
+    {
+      "depth": 2,
+      "slug": "integration",
+      "text": "Dans une automatisation n8n, Make ou API : ce qui casse"
+    },
+    {
+      "depth": 2,
+      "slug": "redirections",
+      "text": "Les demandes renvoyées vers l'ancien modèle"
+    },
+    {
+      "depth": 2,
+      "slug": "quel-modele",
+      "text": "Opus 5.6 ou Sonnet 5.6 : lequel pour quoi"
+    },
+    {
+      "depth": 2,
+      "slug": "lundi",
+      "text": "Avant de basculer : cinq gestes, et trois à éviter"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"essentiel\">Ce qu'Anthropic a sorti le 21 décembre 2026</h2>\n<p>Anthropic a publié le 21 décembre 2026 Claude Opus 5.6 et Claude Sonnet 5.6. Les prix ne bougent pas : 4 $ par million de jetons en entrée et 20 $ en sortie pour Opus 5.6, 2 $ et 10 $ pour Sonnet 5.6, comme leurs prédécesseurs 5.5. Sonnet 5.6 devient le modèle par défaut de l'offre gratuite de Claude, et les deux modèles sont ouverts sur toutes les offres payantes, selon <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">l'annonce d'Anthropic</a>.</p>\n<p>Claude Opus 5.6 est le modèle le plus capable de la gamme courante après Fable 5.2 : Anthropic le destine au code et au travail d'agent de longue durée, et annonce des progrès en vision (graphiques denses, documents, plans). Claude Sonnet 5.6 est le modèle intermédiaire, pensé pour le travail en volume et les tâches bien cadrées. Pour une PME, retenez d'abord ceci : si vos automatisations appellent Claude, ne changez pas l'identifiant de modèle tant que personne n'a ajouté le contrôle décrit plus bas, car du code écrit pour les versions 5.5 peut casser. Et en Enterprise, une échéance tombe le 5 janvier.</p>\n<table><thead><tr><th>Modèle</th><th>Identifiant API</th><th>Entrée (par million de jetons)</th><th>Sortie</th><th>Contexte</th></tr></thead><tbody>\n<tr><td>Claude Fable 5.2</td><td>claude-fable-5-2</td><td>8 $</td><td>40 $</td><td>1 million de jetons</td></tr>\n<tr><td>Claude Opus 5.6</td><td>claude-opus-5-6</td><td>4 $</td><td>20 $</td><td>1 million de jetons</td></tr>\n<tr><td>Claude Sonnet 5.6</td><td>claude-sonnet-5-6</td><td>2 $</td><td>10 $</td><td>1 million de jetons</td></tr>\n<tr><td>Claude Haiku 5.5</td><td>claude-haiku-5-5</td><td>0,10 $ (0,50 $ au-delà de 100 000 jetons par requête)</td><td>0,50 $ (2,50 $ au-delà)</td><td>1 million de jetons</td></tr>\n</tbody></table>\n<p>Tarifs et fenêtres de contexte d'après <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">la grille de l'API</a> et <a href=\"https://platform.claude.com/docs/en/models/overview\" rel=\"noopener noreferrer\" target=\"_blank\">la vue d'ensemble des modèles</a>. Le mode rapide d'Opus 5.6, jusqu'à 2,5 fois plus rapide selon <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, coûte 8 $ et 40 $ ; il n'existe pour l'instant que sur Google Cloud. Pour situer ces modèles dans l'ensemble de l'offre, partez de <a href=\"/ressources/guides/claude-ia\">notre guide de Claude en entreprise</a>.</p>\n<h2 id=\"abonnes\">Dans Claude : Free, Pro, Team et Enterprise</h2>\n<p>Selon <a href=\"https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">le journal des nouveautés de Claude</a>, les deux modèles arrivent dans les applications et dans Claude Code sur les offres payantes, et Sonnet 5.6 seul sur l'offre gratuite. Rien à faire pour un compte Pro, Max ou Team : le sélecteur de modèle les propose déjà.</p>\n<p>En Enterprise, ils sont désactivés par défaut. Un propriétaire de l'organisation les active dans Organization settings, rubrique Models. Le 5 janvier, l'accès et les modèles par défaut d'Enterprise se mettent à jour d'après les réglages actuels, sauf si un propriétaire refuse avant. Si votre DSI a figé une liste de modèles validés, elle doit trancher avant cette date.</p>\n<p>Anthropic relève aussi les limites d'usage, jusqu'à deux fois, du 21 décembre au 3 janvier à 16 h, heure du Pacifique, soit le 4 janvier à 1 h à Paris, sur Pro, Max, Ultra, Team et les sièges d'Enterprise. L'API et l'offre gratuite n'en profitent pas. Les prix des offres eux-mêmes sont dans <a href=\"/ressources/guides/claude-fonctionnalites-pme\">notre hub des prix de Claude</a>.</p>\n<h2 id=\"integration\">Dans une automatisation n8n, Make ou API : ce qui casse</h2>\n<p><a href=\"https://platform.claude.com/docs/en/release-notes/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Les notes de version de la plateforme</a> listent ce qui change quand un workflow passe de claude-sonnet-5-5 à claude-sonnet-5-6, ou d'Opus 5.5 à Opus 5.6.</p>\n<ul>\n<li><strong>Le JSON n'est plus garanti.</strong> Sur les modèles postérieurs à 5.5, une réponse en sorties structurées ou en appel d'outil strict peut s'arrêter avec un nouveau motif, <code>schema_enforcement_failed</code> : la sortie n'a jamais respecté votre schéma. Sur Amazon Bedrock, la requête renvoie une erreur. Un scénario Make ou un workflow n8n qui lit le JSON sans vérifier le motif d'arrêt plantera sur l'étape suivante, ou, selon la façon dont il est monté, peut écrire un champ vide dans votre CRM.</li>\n<li><strong>La réflexion est toujours active sur Sonnet 5.6.</strong> Une requête qui tente de la couper renvoie une erreur. L'effort par défaut est medium : si vos réglages comptaient sur le high par défaut de Sonnet 5.5, testez plusieurs niveaux et fixez-en un.</li>\n<li><strong>Modifier un échange passé échoue.</strong> Du code qui réécrit le prompt système, les outils ou des messages antérieurs d'une conversation peut recevoir une erreur 400.</li>\n<li><strong>Les résumés de réflexion n'arrivent plus en continu.</strong> Ils tombent après la réflexion ; pendant ce temps, l'API envoie un événement vide environ chaque seconde. Un client avec un délai d'inactivité doit le remettre à zéro à chaque événement.</li>\n<li><strong>Opus 5.6 exige 30 jours de conservation des données</strong>, sauf pour une organisation éligible à la rétention zéro. Une requête qui ne respecte pas cette exigence reçoit une erreur 400 sur l'API, d'après <a href=\"https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">la page des nouveautés d'Opus 5.6</a>. Opus 5.5 n'avait pas cette contrainte. La rétention zéro est un régime, réservé aux organisations éligibles, dans lequel Anthropic ne conserve pas les requêtes et les réponses ; si votre registre RGPD mentionne cette rétention, mettez-le à jour avant de passer à Opus 5.6.</li>\n</ul>\n<p>Avant de changer l'identifiant dans un nœud, ajoutez une branche sur le motif d'arrêt : <code>schema_enforcement_failed</code> part vers une nouvelle tentative, puis vers une file de vérification humaine. C'est la même discipline que dans <a href=\"/blog/trier-emails-entrant-claude-n8n\">notre tri des e-mails entrants avec Claude et n8n</a> : on ne laisse jamais une sortie de modèle écrire dans un outil métier sans contrôle. Si vos intégrations ont été montées par un prestataire qui n'est plus là, c'est le moment de les faire relire ; c'est précisément ce que couvre <a href=\"/services/integration-claude\">notre intégration de Claude dans vos outils</a>.</p>\n<h2 id=\"redirections\">Les demandes renvoyées vers l'ancien modèle</h2>\n<p>Anthropic accompagne ces modèles de garde-fous qui renvoient certaines demandes vers un modèle plus ancien. Sur Opus 5.6, une demande bloquée en biologie part vers Opus 5 ; en cryptographie et en mathématiques avancées, vers Opus 5.5 ; la recherche sur le pré-entraînement des grands modèles de langage, vers Opus 5.5 aussi. Sur Sonnet 5.6, la biologie et la cryptographie partent vers Sonnet 5.5, et Sonnet reçoit ces garde-fous pour la première fois. Les images à caractère sexuel sont bloquées sans renvoi.</p>\n<p>Anthropic écrit elle-même que ces garde-fous sont prudents et peuvent bloquer un travail légitime. Pour la plupart des PME, cela ne change rien au quotidien : un devis, une synthèse de réunion ou un tri de tickets ne déclenche aucun de ces filtres. Si votre activité touche la biologie, la chimie, la sécurité informatique ou la cryptographie, testez vos cas réels avant de basculer, et gardez en tête qu'une réponse peut venir d'un autre modèle que celui choisi.</p>\n<h2 id=\"quel-modele\">Opus 5.6 ou Sonnet 5.6 : lequel pour quoi</h2>\n<p>Pour les automatisations en volume, tri, extraction, rédaction de premier jet, je pars de Sonnet 5.6, et Haiku 5.5 garde l'avantage du prix quand la tâche est simple. Opus 5.6 se justifie sur les tâches longues, les documents denses et les graphiques à lire, où Anthropic annonce ses progrès en vision. Sur AutomationBench 1.5, <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic donne</a> 63,0 % à Opus 5.6 et 50,0 % à Sonnet 5.6 : ce sont des mesures de l'éditeur, sur des tâches qu'il a choisies. Le détail des critères de choix est dans <a href=\"/ressources/guides/quel-modele-claude-choisir\">notre guide pour choisir un modèle Claude</a>, et la place de Fable 5.2 au-dessus dans <a href=\"/blog/claude-fable-5-2-mythos-5-2\">notre billet sur Fable 5.2 et Mythos 5.2</a>.</p>\n<h2 id=\"lundi\">Avant de basculer : cinq gestes, et trois à éviter</h2>\n<ol>\n<li>Faites la liste de vos workflows qui appellent Claude, avec l'identifiant de modèle de chacun. Un identifiant figé ne bouge pas tout seul, et la vue d'ensemble des modèles n'annonce aucune date de retrait pour Opus 5.5 ni Sonnet 5.5 : rien ne presse tant que vous n'y touchez pas.</li>\n<li>Repérez ceux qui lisent du JSON ou des appels d'outils stricts, et ajoutez la branche <code>schema_enforcement_failed</code> avant tout changement de modèle.</li>\n<li>Passez vingt cas réels de votre historique sur Sonnet 5.6 ou Opus 5.6, effort fixé explicitement, et comparez avec la sortie actuelle avant de basculer la production.</li>\n<li>En Enterprise, décidez avant le 5 janvier si l'organisation adopte les nouveaux modèles par défaut ou refuse la mise à jour.</li>\n<li>Si vous appelez Opus via un compte en rétention zéro, vérifiez votre éligibilité avant la bascule : sans elle, l'API répond par une erreur 400.</li>\n</ol>\n<p>À éviter : basculer tous les workflows le même jour ; lire les scores d'Anthropic comme vos résultats ; lancer pendant les fêtes un gros traitement taillé sur les limites doublées, que vous ne pourrez plus tenir après le 4 janvier.</p>",
+      "html_en": "<h2 id=\"essentiel\">What Anthropic released on 21 December 2026</h2>\n<p>On 21 December 2026 Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6. Prices do not move: 4 dollars per million input tokens and 20 dollars per million output tokens for Opus 5.6, 2 and 10 dollars for Sonnet 5.6, as for their 5.5 predecessors. Sonnet 5.6 becomes the default model of Claude's free plan, and both models are open on every paid plan, according to <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's announcement</a>.</p>\n<p>Claude Opus 5.6 is the most capable model of the current range after Fable 5.2: Anthropic aims it at coding and long-running agent work, and reports gains in vision (dense charts, documents, plans). Claude Sonnet 5.6 is the middle model, built for high-volume, well-scoped work. For an SMB, remember this first: if your automations call Claude, do not change the model identifier until someone has added the check described below, because code written for the 5.5 models can break. And on Enterprise, a deadline falls on 5 January.</p>\n<table><thead><tr><th>Model</th><th>API identifier</th><th>Input (per million tokens)</th><th>Output</th><th>Context</th></tr></thead><tbody>\n<tr><td>Claude Fable 5.2</td><td>claude-fable-5-2</td><td>$8</td><td>$40</td><td>1 million tokens</td></tr>\n<tr><td>Claude Opus 5.6</td><td>claude-opus-5-6</td><td>$4</td><td>$20</td><td>1 million tokens</td></tr>\n<tr><td>Claude Sonnet 5.6</td><td>claude-sonnet-5-6</td><td>$2</td><td>$10</td><td>1 million tokens</td></tr>\n<tr><td>Claude Haiku 5.5</td><td>claude-haiku-5-5</td><td>$0.10 ($0.50 above 100,000 tokens per request)</td><td>$0.50 ($2.50 above)</td><td>1 million tokens</td></tr>\n</tbody></table>\n<p>Prices and context windows from <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">the API price list</a> and <a href=\"https://platform.claude.com/docs/en/models/overview\" rel=\"noopener noreferrer\" target=\"_blank\">the models overview</a>. Opus 5.6 fast mode, up to 2.5 times faster according to <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>, costs 8 and 40 dollars; for now it only exists on Google Cloud. To place these models in the whole offer, start from <a href=\"/ressources/guides/claude-ia\">our guide to Claude at work</a>.</p>\n<h2 id=\"abonnes\">In Claude: Free, Pro, Team and Enterprise</h2>\n<p>According to <a href=\"https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Claude's changelog</a>, both models reach the apps and Claude Code on paid plans, and Sonnet 5.6 alone reaches the free plan. Nothing to do on a Pro, Max or Team account: the model picker already offers them.</p>\n<p>On Enterprise they are off by default. An organisation owner turns them on in Organization settings, under Models. On 5 January, Enterprise access and default models update based on current settings, unless an owner opts out first. If your IT team froze a list of approved models, it has to decide before that date.</p>\n<p>Anthropic also raises usage limits, up to twice, from 21 December to 3 January at 4 pm Pacific time, which is 4 January at 1 am in Paris, on Pro, Max, Ultra, Team and Enterprise seats. The API and the free plan are left out. Plan prices themselves are in <a href=\"/ressources/guides/claude-fonctionnalites-pme\">our Claude pricing hub</a>.</p>\n<h2 id=\"integration\">In an n8n, Make or API automation: what breaks</h2>\n<p><a href=\"https://platform.claude.com/docs/en/release-notes/overview\" rel=\"noopener noreferrer\" target=\"_blank\">The platform release notes</a> list what changes when a workflow moves from claude-sonnet-5-5 to claude-sonnet-5-6, or from Opus 5.5 to Opus 5.6.</p>\n<ul>\n<li><strong>JSON is no longer guaranteed.</strong> On models later than 5.5, a response with structured outputs or a strict tool call can stop with a new reason, <code>schema_enforcement_failed</code>: the output never matched your schema. On Amazon Bedrock the request returns an error. A Make scenario or n8n workflow that reads the JSON without checking the stop reason will fail at the next step or, depending on how it is built, may write an empty field into your CRM.</li>\n<li><strong>Thinking is always on in Sonnet 5.6.</strong> A request that tries to turn it off returns an error. The default effort is medium: if your settings relied on Sonnet 5.5's high default, test several levels and set one.</li>\n<li><strong>Editing a past exchange fails.</strong> Code that rewrites a conversation's system prompt, tools or earlier messages can get a 400 error.</li>\n<li><strong>Thinking summaries no longer stream.</strong> They arrive after the reasoning; meanwhile the API sends an empty event about once a second. A client with an idle timeout must reset it on every event.</li>\n<li><strong>Opus 5.6 requires 30-day data retention</strong>, unless the organisation is eligible for zero retention. A request that does not meet this requirement gets a 400 error on the API, according to <a href=\"https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">the Opus 5.6 what's new page</a>. Opus 5.5 had no such constraint. Zero retention is an arrangement, reserved for eligible organisations, under which Anthropic does not keep prompts and responses; if your GDPR record mentions it, update it before moving to Opus 5.6.</li>\n</ul>\n<p>Before changing the identifier in a node, add a branch on the stop reason: <code>schema_enforcement_failed</code> goes to a retry, then to a human review queue. It is the same discipline as in <a href=\"/blog/trier-emails-entrant-claude-n8n\">our inbound email triage with Claude and n8n</a>: a model output never writes into a business tool unchecked. If your integrations were built by a provider who is gone, now is the time to have them reviewed; that is exactly what <a href=\"/services/integration-claude\">our Claude integration into your tools</a> covers.</p>\n<h2 id=\"redirections\">Requests sent back to the older model</h2>\n<p>Anthropic ships these models with safeguards that send some requests to an older model. On Opus 5.6, a blocked biology request goes to Opus 5; cryptography and advanced mathematics go to Opus 5.5; research on pretraining large language models goes to Opus 5.5 too. On Sonnet 5.6, biology and cryptography go to Sonnet 5.5, and Sonnet gets these safeguards for the first time. Sexual images are blocked with no redirect.</p>\n<p>Anthropic itself writes that these safeguards are conservative and may block valid work. For most SMBs nothing changes day to day: a quote, a meeting summary or ticket triage trips none of these filters. If your business touches biology, chemistry, IT security or cryptography, test your real cases before switching, and keep in mind that an answer may come from another model than the one you picked.</p>\n<h2 id=\"quel-modele\">Opus 5.6 or Sonnet 5.6: which one for what</h2>\n<p>For high-volume automations, triage, extraction, first drafts, I start from Sonnet 5.6, and Haiku 5.5 keeps the price edge when the task is simple. Opus 5.6 earns its place on long tasks, dense documents and charts to read, where Anthropic reports its vision gains. On AutomationBench 1.5, <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic gives</a> Opus 5.6 63.0% and Sonnet 5.6 50.0%: these are the vendor's measures, on tasks it chose. The selection criteria are in <a href=\"/ressources/guides/quel-modele-claude-choisir\">our guide to choosing a Claude model</a>, and where Fable 5.2 sits above in <a href=\"/blog/claude-fable-5-2-mythos-5-2\">our post on Fable 5.2 and Mythos 5.2</a>.</p>\n<h2 id=\"lundi\">Before switching: five moves, and three to avoid</h2>\n<ol>\n<li>List the workflows that call Claude, with each one's model identifier. A pinned identifier does not move on its own, and the models overview gives no retirement date for Opus 5.5 or Sonnet 5.5: nothing is urgent as long as you leave it.</li>\n<li>Spot those that read JSON or strict tool calls, and add the <code>schema_enforcement_failed</code> branch before any model change.</li>\n<li>Run twenty real cases from your history on Sonnet 5.6 or Opus 5.6, with effort set explicitly, and compare with the current output before switching production.</li>\n<li>On Enterprise, decide before 5 January whether the organisation adopts the new default models or opts out of the update.</li>\n<li>If you call Opus from a zero-retention account, check your eligibility before switching: without it, the API answers with a 400 error.</li>\n</ol>\n<p>To avoid: switching every workflow on the same day; reading Anthropic's scores as your results; launching over the holidays a heavy job sized on the doubled limits, which you will not be able to sustain after 4 January.</p>"
+    }
+  ],
+  "lead_magnet": "guide-achat-claude-pme"
+}

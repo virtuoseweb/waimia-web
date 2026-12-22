@@ -8,7 +8,7 @@
   "description_en": "Mistral AI and Le Chat (now Vibe) guide: models, plans and prices, data hosted in the EU, GDPR settings and first uses for an SMB.",
   "slug": "mistral-ai",
   "publishedAt": "2026-11-11T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-18",
   "category": "claude",
   "tags": [
     "mistral-ai",
@@ -116,6 +116,18 @@
       "name": "Mistral AI, addendum de traitement des données, lu le 11 novembre 2026",
       "url": "https://legal.mistral.ai/terms/data-processing-addendum",
       "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, « Mistral 5. Nano and Flash » (17 décembre 2026), lu le 18 décembre 2026",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "name": "Mistral AI, conditions commerciales, article 4.3 (modèles Labs et Preview), lues le 18 décembre 2026",
+      "url": "https://legal.mistral.ai/terms/commercial-terms-of-service/",
+      "type": "enterprise",
+      "publishedAt": "2026-09-25"
     }
   ],
   "faq_fr": [
@@ -289,6 +301,13 @@
           "Disponible depuis le 5 novembre 2026"
         ],
         [
+          "Mistral 5 Nano et Mistral 5 Flash",
+          "Gros volumes à bas coût (Nano), agents et code (Flash) ; texte et images, 1 million de tokens de contexte",
+          "Licence MIT modifiée, propre à Mistral",
+          "Nano : 0,105 $ / 0,30 $ ; Flash : 0,21 $ / 0,60 $",
+          "Préversion publique depuis le 17 décembre 2026, sans refus possible de l'entraînement"
+        ],
+        [
           "Mistral Small 4",
           "Instruction, raisonnement et code réunis dans un seul modèle",
           "Apache 2.0",
@@ -345,6 +364,13 @@
           "Mistral Ecosystem Open Weight License",
           "$0.7 / $2.1",
           "Generally available since 5 November 2026"
+        ],
+        [
+          "Mistral 5 Nano and Mistral 5 Flash",
+          "High volumes at low cost (Nano), agents and code (Flash); text and images, 1 million tokens of context",
+          "Modified MIT licence, specific to Mistral",
+          "Nano: $0.105 / $0.30; Flash: $0.21 / $0.60",
+          "Public preview since 17 December 2026, with no opt-out from training"
         ],
         [
           "Mistral Small 4",
@@ -481,7 +507,7 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<p>Pour mettre ces prix à côté de ceux de ChatGPT Business et de Claude Team, notre <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">comparatif Claude Team, ChatGPT Business et Mistral Vibe Team</a> a la grille complète, crédits d'API compris.</p>",
+      "html_fr": "<p>Pour mettre ces prix à côté de ceux de ChatGPT Business et de Claude Team, notre <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">comparatif Claude Team, ChatGPT Business et Mistral Vibe Team</a> a la grille complète, crédits d'API compris. Pour quitter Mistral AI, attendez si vous le pouvez le 12 janvier 2027 : ses <a href=\"/blog/data-act-changement-fournisseur-ia\">frais de changement de fournisseur</a> visent les demandes faites avant cette date.</p>",
       "html_en": "<p>To set these prices beside ChatGPT Business and Claude Team, our <a href=\"/blog/claude-chatgpt-mistral-offres-equipe\">Claude Team, ChatGPT Business and Mistral Vibe Team comparison</a> has the full grid, API credits included.</p>"
     },
     {
@@ -537,8 +563,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2 id=\"poids-ouverts\">Poids ouverts : ce que la licence vous laisse faire</h2><p>« Poids ouverts » veut dire que vous pouvez télécharger le modèle ; la licence dit ce que vous en faites ensuite. Dans la <a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">liste de Mistral AI</a>, Mistral Small 4 et les Ministral 3 sont sous Apache 2.0, Mistral Large 4 sous une « Mistral Ecosystem Open Weight License » dont je ne vous résume pas les termes : lisez-la avant d'en faire un produit. La page de tarifs prévient d'ailleurs que certains déploiements commerciaux de modèles ouverts demandent une licence de Mistral AI. Une licence par modèle, donc, pas une règle valable pour toute la gamme.</p><p>Il y a ensuite la machine. Large 4 compte plus de mille milliards de paramètres : le faire tourner chez vous demande un serveur de datacenter, pas un poste de travail. Les Ministral 3 sont la voie réaliste d'un premier essai ; la <a href=\"/blog/ia-auto-hebergee-open-webui-pme\">bonne idée ou non d'héberger son IA en PME</a> détaille les prérequis. L'offre Enterprise de Vibe, elle, s'installe sur site, en cloud privé ou sur Mistral Cloud, avec réglage fin possible par Mistral Forge. C'est un projet d'intégration, que nous cadrons dans notre <a href=\"/services/integration-mistral-ai\">service d'intégration Mistral AI</a>.</p>",
-      "html_en": "<h2 id=\"poids-ouverts\">Open weights: what the licence lets you do</h2><p>\"Open weights\" means you can download the model; the licence says what you do with it afterwards. In <a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI's list</a>, Mistral Small 4 and the Ministral 3 family are under Apache 2.0, Mistral Large 4 under a \"Mistral Ecosystem Open Weight License\" whose terms I will not summarise for you: read it before building a product on it. The pricing page also warns that some commercial deployments of open models require a licence from Mistral AI. One licence per model, then, not a rule valid for the whole range.</p><p>Then there is the machine. Large 4 has more than a trillion parameters: running it in-house takes a datacentre server, not a workstation. The Ministral 3 family is the realistic route for a first trial; our <a href=\"/blog/ia-auto-hebergee-open-webui-pme\">article on whether self-hosting your AI is a good idea for an SMB</a> details the prerequisites. The Vibe Enterprise plan installs on-premises, in a private cloud or on Mistral Cloud, with fine-tuning possible through Mistral Forge. That is an integration project, which we scope in our <a href=\"/services/integration-mistral-ai\">Mistral AI integration service</a>.</p>"
+      "html_fr": "<h2 id=\"poids-ouverts\">Poids ouverts : ce que la licence vous laisse faire</h2><p>« Poids ouverts » veut dire que vous pouvez télécharger le modèle ; la licence dit ce que vous en faites ensuite. Dans la <a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">liste de Mistral AI</a>, Mistral Small 4 et les Ministral 3 sont sous Apache 2.0, Mistral Large 4 sous une « Mistral Ecosystem Open Weight License » dont je ne vous résume pas les termes : lisez-la avant d'en faire un produit. La page de tarifs prévient d'ailleurs que certains déploiements commerciaux de modèles ouverts demandent une licence de Mistral AI. Une licence par modèle, donc, pas une règle valable pour toute la gamme.</p><p>Mistral 5 Nano et Flash, sortis en préversion le 17 décembre 2026, ajoutent une question de données : par l'API, Mistral peut entraîner ses modèles sur ce que vous leur envoyez, même si vous avez refusé l'entraînement ailleurs. Notre article sur <a href=\"/blog/mistral-5-nano-flash-pme\">Mistral 5 en PME : prix, licence et données</a> dit quoi tester et quoi garder sur un autre modèle.</p><p>Il y a ensuite la machine. Large 4 compte plus de mille milliards de paramètres : le faire tourner chez vous demande un serveur de datacenter, pas un poste de travail. Les Ministral 3 sont la voie réaliste d'un premier essai ; la <a href=\"/blog/ia-auto-hebergee-open-webui-pme\">bonne idée ou non d'héberger son IA en PME</a> détaille les prérequis. L'offre Enterprise de Vibe, elle, s'installe sur site, en cloud privé ou sur Mistral Cloud, avec réglage fin possible par Mistral Forge. C'est un projet d'intégration, que nous cadrons dans notre <a href=\"/services/integration-mistral-ai\">service d'intégration Mistral AI</a>.</p>",
+      "html_en": "<h2 id=\"poids-ouverts\">Open weights: what the licence lets you do</h2><p>\"Open weights\" means you can download the model; the licence says what you do with it afterwards. In <a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI's list</a>, Mistral Small 4 and the Ministral 3 family are under Apache 2.0, Mistral Large 4 under a \"Mistral Ecosystem Open Weight License\" whose terms I will not summarise for you: read it before building a product on it. The pricing page also warns that some commercial deployments of open models require a licence from Mistral AI. One licence per model, then, not a rule valid for the whole range.</p><p>Mistral 5 Nano and Flash, released in preview on 17 December 2026, add a data question: through the API, Mistral can train its models on what you send them, even if you opted out of training elsewhere. Our article on <a href=\"/blog/mistral-5-nano-flash-pme\">Mistral 5 for SMBs: price, licence and data</a> says what to test and what to keep on another model.</p><p>Then there is the machine. Large 4 has more than a trillion parameters: running it in-house takes a datacentre server, not a workstation. The Ministral 3 family is the realistic route for a first trial; our <a href=\"/blog/ia-auto-hebergee-open-webui-pme\">article on whether self-hosting your AI is a good idea for an SMB</a> details the prerequisites. The Vibe Enterprise plan installs on-premises, in a private cloud or on Mistral Cloud, with fine-tuning possible through Mistral Forge. That is an integration project, which we scope in our <a href=\"/services/integration-mistral-ai\">Mistral AI integration service</a>.</p>"
     },
     {
       "type": "editorial-prose",

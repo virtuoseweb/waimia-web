@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « une grande maison à pignon et, devant elle, un chevalet qui porte
+       son portrait ; un agent immobilier, feuille en main, compare les deux ». IA en agence
+       immobilière : l'annonce et la photo doivent dire le bien tel qu'il est. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M2 -80 L6 -72 L8 -80 Z" fill="{{light}}"/>
+      <path d="M-12 -44 L0 -44 L-10 -2 L-20 -2 Z" fill="{{subject}}"/>
+      <path d="M-1 -44 L12 -44 L18 -2 L8 -2 Z" fill="{{subject}}"/>
+      <rect x="-21" y="-3" width="14" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="8" y="-3" width="14" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+  </defs>
+
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <circle cx="250" cy="150" r="70" fill="{{light}}" opacity="0.55"/>
+  <rect y="520" width="1456" height="104" fill="{{ground}}"/>
+  <rect y="520" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+
+  <!-- Grande maison -->
+  <path d="M860 250 L1080 70 L1300 250 Z" fill="{{shadow}}"/>
+  <rect x="880" y="250" width="400" height="270" fill="{{shape}}"/>
+  <path d="M840 262 L1080 58 L1320 262 L1300 262 L1080 82 L860 262 Z" fill="{{deep}}"/>
+  <rect x="1180" y="110" width="44" height="90" fill="{{deep}}"/>
+  <rect x="930" y="300" width="80" height="96" fill="{{light}}"/>
+  <rect x="967" y="300" width="6" height="96" fill="{{shape}}"/>
+  <rect x="1150" y="300" width="80" height="96" fill="{{light}}"/>
+  <rect x="1187" y="300" width="6" height="96" fill="{{shape}}"/>
+  <rect x="1046" y="390" width="68" height="130" fill="{{shadow}}"/>
+  <circle cx="1102" cy="458" r="5" fill="{{light}}"/>
+  <path d="M1046 520 L1114 520 L1150 624 L1010 624 Z" fill="{{light}}" opacity="0.45"/>
+  <circle cx="1060" cy="190" r="22" fill="{{light}}"/>
+
+  <!-- Chevalet et portrait de la maison -->
+  <path d="M470 210 L436 520" stroke="{{shadow}}" stroke-width="9" stroke-linecap="round"/>
+  <path d="M590 210 L624 520" stroke="{{shadow}}" stroke-width="9" stroke-linecap="round"/>
+  <path d="M530 200 L548 520" stroke="{{shadow}}" stroke-width="7" stroke-linecap="round"/>
+  <rect x="396" y="190" width="268" height="200" fill="{{deep}}"/>
+  <rect x="410" y="204" width="240" height="172" fill="{{pale}}"/>
+  <path d="M460 300 L530 240 L600 300 Z" fill="{{mid}}"/>
+  <rect x="468" y="300" width="124" height="70" fill="{{soft}}"/>
+  <rect x="482" y="314" width="24" height="26" fill="{{light}}"/>
+  <rect x="556" y="314" width="24" height="26" fill="{{light}}"/>
+  <rect x="520" y="336" width="20" height="34" fill="{{mid}}"/>
+  <rect x="404" y="384" width="252" height="10" fill="{{shadow}}"/>
+
+  <!-- Agent qui compare, feuille en main -->
+  <use href="#man" transform="translate(744 520) scale(2.05)"/>
+  <path d="M752 365 L782 344" stroke="{{subject}}" stroke-width="12" stroke-linecap="round"/>
+  <path d="M770 318 L812 312 L818 362 L776 368 Z" fill="{{light}}"/>
+  <path d="M780 330 L806 327 M782 342 L808 339 M784 354 L804 352" stroke="{{mid}}" stroke-width="3"/>
+</svg>
