@@ -4649,12 +4649,12 @@
       "requeteCible": "le chat mistral",
       "intention": "Savoir ce qu'est Le Chat de Mistral et s'il convient à une PME.",
       "urlCible": "/ressources/guides/mistral-ai",
-      "angle": "Règle 4.1-1 : requête en position 11,2. Angle à décider après lecture des premiers résultats et des pages de Mistral AI du jour. Le 18 décembre 2026, la page a reçu la seule mise à jour de fait sur Mistral 5 (tableau des modèles, données en préversion) ; la révision sur la requête reste à faire.",
+      "angle": "Règle 4.1-1 : requête en position 11,2. Angle à décider après lecture des premiers résultats et des pages de Mistral AI du jour. Le 18 décembre 2026, la page a reçu la seule mise à jour de fait sur Mistral 5 (tableau des modèles, données en préversion) ; la révision sur la requête reste à faire. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit).",
       "sourcesALire": [
         "Premiers résultats de « le chat mistral »",
         "Pages officielles de Mistral AI sur Le Chat, lues le jour de la révision"
       ],
-      "semainePrevue": "2026-W53",
+      "semainePrevue": "2027-W01",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "/ressources/guides/mistral-ai, requête « le chat mistral » : position 11,2 et 23 impressions sur 28 jours à la collecte du 30 novembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
@@ -5285,13 +5285,13 @@
       "requeteCible": "fiche entreprise chatgpt",
       "intention": "Savoir revendiquer et tenir sa fiche ChatGPT Business Hub.",
       "urlCible": "/blog/fiche-entreprise-chatgpt-business-hub",
-      "angle": "Règle 4.1-4 : Search Engine Roundtable (10 et 11 décembre 2026) rapporte l'ouverture de Business Hub à plus de catégories, dont les services, et de nouvelles méthodes de vérification (DNS TXT, balise meta, fichier HTML, Cloudflare). À confirmer dans l'aide d'OpenAI avant toute correction. Replanifié le 20 décembre 2026 : la copie de l'aide d'OpenAI servie à la session ne liste encore que téléphone, e-mail, TXT et Shopify ; relevantaudience.com dit avoir lu balise meta, fichier HTML et Cloudflare dans l'aide le 12 décembre. Ne corriger qu'avec la version courante de l'aide.",
+      "angle": "Règle 4.1-4 : Search Engine Roundtable (10 et 11 décembre 2026) rapporte l'ouverture de Business Hub à plus de catégories, dont les services, et de nouvelles méthodes de vérification (DNS TXT, balise meta, fichier HTML, Cloudflare). À confirmer dans l'aide d'OpenAI avant toute correction. Replanifié le 20 décembre 2026 : la copie de l'aide d'OpenAI servie à la session ne liste encore que téléphone, e-mail, TXT et Shopify ; relevantaudience.com dit avoir lu balise meta, fichier HTML et Cloudflare dans l'aide le 12 décembre. Ne corriger qu'avec la version courante de l'aide. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit).",
       "sourcesALire": [
         "Aide OpenAI sur ChatGPT Business Hub, version du jour",
         "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html (signal, non primaire)",
         "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/ (signal du 16 décembre 2026, non primaire : le guide de Business Hub dirait que des agents peuvent publier automatiquement)"
       ],
-      "semainePrevue": "2026-W53",
+      "semainePrevue": "2027-W01",
       "statut": "planifié",
       "mesureAttendue": "Mise à jour de fait : aucune position attendue. Contrôle : les méthodes de vérification de l'aide d'OpenAI servies en production.",
       "origine": "Veille du 14 décembre 2026 : seroundtable.com, 10 et 11 décembre 2026.",
@@ -5586,12 +5586,12 @@
       "requeteCible": "claude pme",
       "intention": "Déployer Claude dans une PME : offres, réglages, usages.",
       "urlCible": "/ressources/guides/claude-pme",
-      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats de « claude pme », comparer à la révision du 6 décembre (w48-revision-guide-claude-pme), puis corriger ou défaire.",
+      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats de « claude pme », comparer à la révision du 6 décembre (w48-revision-guide-claude-pme), puis corriger ou défaire. Replanifiée le 22 décembre 2026 en 2026-W53 : règle 4.1-4 (pages Claude rendues fausses par Opus 5.6 et Sonnet 5.6) passée devant, plafond de 3 révisions par semaine ; la collecte du 27 décembre donnera une troisième mesure avant correction.",
       "sourcesALire": [
         "Premiers résultats de « claude pme », lus le jour de la révision",
         "git log de src/content/guides/claude-pme.json"
       ],
-      "semainePrevue": "2026-W52",
+      "semainePrevue": "2026-W53",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "« claude pme » : position 20,3 au 20 décembre 2026 (15,8 au 23 novembre). Attendu : position sous 16. À juger deux collectes après la correction.",
@@ -5605,12 +5605,12 @@
       "requeteCible": "base de connaissance ia entreprise",
       "intention": "Mettre en place une base de connaissance interrogeable par IA.",
       "urlCible": "/services/base-de-connaissance-ia",
-      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats, comparer à la révision w49-revision-base-de-connaissance-ia, puis corriger ou défaire cette révision.",
+      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats, comparer à la révision w49-revision-base-de-connaissance-ia, puis corriger ou défaire cette révision. Replanifiée le 22 décembre 2026 en 2026-W53 : règle 4.1-4 (pages Claude rendues fausses par Opus 5.6 et Sonnet 5.6) passée devant, plafond de 3 révisions par semaine ; la collecte du 27 décembre donnera une troisième mesure avant correction.",
       "sourcesALire": [
         "Premiers résultats de « base de connaissance ia entreprise », lus le jour de la révision",
         "git log de src/content/services/base-de-connaissance-ia.json"
       ],
-      "semainePrevue": "2026-W52",
+      "semainePrevue": "2026-W53",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "Page : 98 impressions sur 28 jours, position 45,4 au 20 décembre 2026. Attendu : position sous 25. À juger deux collectes après la correction.",
@@ -5624,11 +5624,11 @@
       "requeteCible": "application métier sur mesure",
       "intention": "Trouver un prestataire pour une application métier sur mesure.",
       "urlCible": "/services/applications-internes",
-      "angle": "Règle 5 du runbook : le billet /blog/application-metier-exemples-pme est classé à la place de la page cible ; clarifier title et H1 des deux pages et le lien de l'une vers l'autre.",
+      "angle": "Règle 5 du runbook : le billet /blog/application-metier-exemples-pme est classé à la place de la page cible ; clarifier title et H1 des deux pages et le lien de l'une vers l'autre. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit).",
       "sourcesALire": [
         "Premiers résultats de « application métier sur mesure »"
       ],
-      "semainePrevue": "2026-W53",
+      "semainePrevue": "2027-W01",
       "statut": "planifié",
       "pr": null,
       "mesureAttendue": "« application métier sur mesure » : position 18,4, 250 impressions sur 28 jours, page classée /blog/application-metier-exemples-pme au 20 décembre 2026. Attendu : page cible classée.",
@@ -5672,6 +5672,105 @@
       "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
       "resultat": null,
       "origine": "Série « IA par métier » : /secteurs/therapeutes publiée sans billet de la série au 21 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
+    },
+    {
+      "id": "w52-actu-claude-opus-5-6-sonnet-5-6",
+      "type": "article",
+      "titreProvisoire": "Claude Opus 5.6 et Sonnet 5.6 : ce qui change pour une PME",
+      "requeteCible": "claude opus 5.6",
+      "intention": "Savoir ce que les nouveaux modèles changent pour une PME qui utilise Claude dans l'application ou dans une automatisation, et quoi vérifier avant de basculer.",
+      "urlCible": "/blog/claude-opus-5-6-sonnet-5-6",
+      "angle": "Les pages françaises lues le 22 décembre 2026 (lokan.fr, clubic.com) et siliconangle.com couvrent prix, accès, limites doublées, garde-fous et scores ; aucune ne parle du motif d'arrêt schema_enforcement_failed, de la conservation de 30 jours obligatoire pour Opus 5.6 ni de l'échéance Enterprise du 5 janvier. Apport : ce qui casse dans n8n, Make ou l'API, et la procédure avant bascule.",
+      "sourcesALire": [
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (lu le 22 décembre 2026)",
+        "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6 (lu le 22 décembre 2026)",
+        "https://platform.claude.com/docs/en/release-notes/overview (lu le 22 décembre 2026)",
+        "https://platform.claude.com/docs/en/models/opus-5-6/whats-new-opus-5-6 (lu le 22 décembre 2026)",
+        "https://platform.claude.com/docs/en/models/overview (lu le 22 décembre 2026)",
+        "https://platform.claude.com/docs/en/about-claude/pricing (lu le 22 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "/blog/claude-opus-5-6-sonnet-5-6, requête « claude opus 5.6 » : 0 impression au 22 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 22 décembre 2026 : annonce Anthropic du 21 décembre 2026, en une de Hacker News (« Opus 5.6 and Sonnet 5.6 », flux du 21 décembre) ; rg « Opus 5.6|Sonnet 5.6 » dans src/content : 0."
+    },
+    {
+      "id": "w52-revision-hub-prix-modeles-5-6",
+      "type": "révision",
+      "titreProvisoire": "Hub prix de Claude : tableau de l'API passé aux modèles 5.6",
+      "requeteCible": "prix claude",
+      "intention": "Connaître le prix de Claude et de son API.",
+      "urlCible": "/ressources/guides/claude-fonctionnalites-pme",
+      "angle": "Runbook 4.0, point 5 (nouveauté Claude, page de fond sous 48 h) : le tableau de l'API nommait Opus 5.5 et Sonnet 5.5 ; mêmes prix pour les 5.6, relevés sur la grille de l'API le 22 décembre 2026, lien vers l'actualité. Prix inchangés : aucune ligne d'historique des prix.",
+      "sourcesALire": [
+        "https://platform.claude.com/docs/en/about-claude/pricing (lu le 22 décembre 2026)"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "en cours",
+      "pr": null,
+      "mesureAttendue": "Tableau de l'API à jour (Opus 5.6, Sonnet 5.6) ; pas de mesure de position attendue pour une correction factuelle.",
+      "resultat": null,
+      "origine": "Annonce Anthropic du 21 décembre 2026 ; rg « Sonnet 5.5 » dans src/content/guides/claude-fonctionnalites-pme.json : 10 occurrences au 22 décembre 2026."
+    },
+    {
+      "id": "w52-revision-quel-modele-claude-5-6",
+      "type": "révision",
+      "titreProvisoire": "Quel modèle Claude choisir : passage à Opus 5.6 et Sonnet 5.6",
+      "requeteCible": "claude opus",
+      "intention": "Choisir entre les modèles Claude pour une PME.",
+      "urlCible": "/ressources/guides/quel-modele-claude-choisir",
+      "angle": "Runbook 4.0, point 5 et 4.1, règle 4 : 124 mentions d'Opus 5.5 et Sonnet 5.5 rendues datées par la sortie des 5.6 le 21 décembre 2026. Réviser tableaux, verdicts et FAQ à la source primaire ; garder 5.5 là où le fait reste vrai (routeur Auto, identifiants figés). Un lien vers l'actualité est posé depuis le 22 décembre.",
+      "sourcesALire": [
+        "https://platform.claude.com/docs/en/models/overview",
+        "https://platform.claude.com/docs/en/about-claude/pricing",
+        "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "https://claude.com/pricing"
+      ],
+      "semainePrevue": "2026-W52",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "/ressources/guides/quel-modele-claude-choisir, requête « claude opus » : valeur à relever dans la collecte du 27 décembre 2026. Attendu : position stable ou meilleure deux collectes après la révision.",
+      "resultat": null,
+      "origine": "Veille du 22 décembre 2026 (annonce Anthropic du 21 décembre) ; rg « Opus 5.5|Sonnet 5.5 » : 124 occurrences dans la page au 22 décembre 2026. Ajouté le 22 décembre 2026."
+    },
+    {
+      "id": "w53-revision-claude-gratuit-sonnet-5-6",
+      "type": "révision",
+      "titreProvisoire": "Claude gratuit : Sonnet 5.6 devient le modèle par défaut",
+      "requeteCible": "claude gratuit",
+      "intention": "Savoir ce que permet l'offre gratuite de Claude.",
+      "urlCible": "/ressources/guides/claude-gratuit",
+      "angle": "Runbook 4.0, point 5 : la page nomme Sonnet 5.5 (4 occurrences) ; depuis le 21 décembre 2026, Sonnet 5.6 est le modèle par défaut de l'offre gratuite (journal des nouveautés de Claude). Correction factuelle et relecture de la page tarifs.",
+      "sourcesALire": [
+        "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "https://claude.com/pricing"
+      ],
+      "semainePrevue": "2026-W53",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Mentions du modèle de l'offre gratuite à jour ; position de « claude gratuit » relevée dans la collecte du 27 décembre 2026, stable ou meilleure deux collectes après.",
+      "resultat": null,
+      "origine": "Veille du 22 décembre 2026 ; rg « Sonnet 5.5 » dans src/content/guides/claude-gratuit.json : 4 occurrences. Hors délai de 48 h : plafond de 3 révisions de la semaine 2026-W52 atteint (fusion du 21, hub prix du 22, quel-modele planifié). Ajouté le 22 décembre 2026."
+    },
+    {
+      "id": "idee-claude-quick-write-dictee",
+      "type": "article",
+      "titreProvisoire": "Quick Write : la dictée de Claude dans toutes les applications, ce qu'une PME peut en faire",
+      "requeteCible": "claude dictée vocale",
+      "intention": "Savoir si la dictée de Claude peut remplacer un outil de dictée en entreprise, et ce qu'elle fait des données.",
+      "urlCible": "/blog/claude-quick-write-dictee",
+      "angle": "Hypothèse : lire la page d'Anthropic et l'aide (offres concernées, systèmes, langues, données) et dire quand elle remplace un outil existant et quand non. À confirmer par la recherche en ligne.",
+      "sourcesALire": [
+        "https://claude.com/fr/resources/articles/talk-instead-of-type"
+      ],
+      "semainePrevue": null,
+      "statut": "idée",
+      "pr": null,
+      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "resultat": null,
+      "origine": "Veille du 22 décembre 2026 : Blog du Modérateur (21 décembre), iphonesoft.fr (18 décembre) et Le Monde Informatique sur la dictée de Claude dans les applications ; rg « Quick Write » dans src/content : 0. Volume non mesuré : à demander à Simon (Semrush)."
     }
   ]
 }
