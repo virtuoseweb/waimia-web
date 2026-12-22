@@ -128,7 +128,7 @@ Chaque ligne : le cas, la décision, la justification sourcée. Le test de scis
 | guide pilier contre guide satellite | `guide`, deux états | L'ordre de 32-§3.10 est unique. Le pilier de silo (`claude-ia`) et les 7 autres guides du silo (32-§4.1, l.1827) ajoutent sommaire cliquable (L9a), « quand faire appel à un prestataire » vers G1 et lead magnet au milieu et en fin (pack:2833). Mesuré : 1 902 à 8 169 mots sur 62 guides servis, donc la longueur seule ne scinde pas. |
 | secteurs avec ou sans offre | `secteur`, deux états | 8 secteurs portent `offer_sections`, dont 7 avec `methodSteps` (`industrie-logistique` n'a pas `methodSteps`) : bâtiment, comptabilité, e-commerce, immobilier, industrie-logistique, juridique, RH-recrutement, startup-logiciel ; 7 n'ont ni l'un ni l'autre (agence, conseil, ESN, formation, libéral-indépendant, services B2B, thérapeutes) ; l'emplacement `offer` est conditionnel (`src/lib/templates/sector.ts`) et le rang 8 de 32-§3.5 admet `pricing-cards` ou `diagnostic-stages`. |
 | billets : essai, tutoriel, avis, note | `billet`, états | `editorialType` mesuré sur 134 JSON : Essay 45, Tutorial 33, Review 24, Note 32 (dont 18 actualités). Un seul modèle `essay` (`src/lib/templates/essay.ts`), un seul CTA par étape (32-§1.3). |
-| actualités Claude (9) contre les autres (9) | `actualite`, clôture variable | 9 `OFFRE_D30` et 9 `LEAD` (32-§1.3, d'après le champ `claude` du JSON) ; exception de 32-§3.12 (l.1682). |
+| actualités Claude (9 au 12/12, 11 au 22/12) contre les autres (9 au 12/12, 12 au 22/12) | `actualite`, clôture variable | 9 `OFFRE_D30` et 9 `LEAD` au 12/12 ; 11 et 12 au 22/12 (32-§1.3, d'après le champ `claude` du JSON) ; exception de 32-§3.12 (l.1682). |
 | cas clients (5), internes (3), sans genre (5) | `cas-client`, deux états | champ `kind` : 5 `client`, 3 `interne` (`prototypes-internes`, `virtuoseos`, `waimia-os`), 5 sans valeur ; même modèle `case-study`, même CTA `AUDIT`. |
 | implantations : siège, à distance, marché local | `implantation`, trois états | Trois séquences de sections, 8 pages sur 10 identiques (30-§3.1) ; la réponse directe change (32-§3.6, l.1556). |
 | trois démonstrations | `demonstration` | JSON identiques en séquence (8 sections), CTA `AUDIT`. |
@@ -166,7 +166,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - **Billets et guides** : toutes les `body_sections` d'un billet sont rendues (#383, `0d68b492`) : le prototype admet plusieurs blocs de prose avec leurs ancres.
 - **Gabarit G1 appliqué** à `seo-geo-contenu`, `agent-support-client`, `formations/claude` et `n8n` (#364, #368) : ce sont les étalons de mesure de service-pilier, service-autonome et formation.
 - **Outillage de design retiré** (#384 `5736109b`, #385 `cc95cea0`) : une maquette validée se porte en composant de page, les sections inutilisées sont retirées au fil des portages (29-§13, l.204).
-- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici.
+- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici. L'annexe A reste celle du 12/12 : le registre de 30- compte 417 routes au 22/12 (les trois billets `*-avis-prix` de la PR #339, six pages d'outil de la PR #387, trois billets et cinq actualités publiés par la routine du 15 au 22/12), et le contrôle 1 de l'annexe B donne « ENSEMBLES DIFFERENTS » depuis le 14/12 ; seule la route `/ressources/comparatifs/n8n-vs-make-vs-zapier` change d'état, redirigée en 301 vers `/ressources/comparatifs/n8n-vs-make` le 21/12 (`src/data/depublished.ts:124`). Les six pages d'outil prennent le modèle `outil-document` ; les billets, `billet` ; les actualités, `actualite`.
 
 ### 4.1 `accueil`
 
@@ -369,7 +369,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.25 `actualite`
 
 - Modèle du billet plus la date de l'événement en surtitre mono (`masthead-bar`) (33-§2.15, l.452).
-- Actualités Claude (9) : clôture `cta-band` `OFFRE_D30` vers `/services/licences-claude-team-enterprise` avec son prix publié ; le lead magnet reste dans le corps, en second (32-§3.12). Autres (9) : `LEAD`.
+- Actualités Claude (9 au 12/12, 11 au 22/12) : clôture `cta-band` `OFFRE_D30` vers `/services/licences-claude-team-enterprise` avec son prix publié ; le lead magnet reste dans le corps, en second (32-§3.12). Autres (9) : `LEAD`.
 - Offre de l'annexe N : appel de 15 min, puis demi-journée de mise en place et de formation (pack:8138, D30) ; « finançable par votre OPCO » (S104).
 - Série assumée : publication sous 24 à 48 h, déclinaison en comparatif et en coût par taille d'équipe (pack:8084, N.4 A1).
 - Lots : L3, V5, P4.
@@ -774,7 +774,7 @@ Une ligne par route du registre 30-§4, triée par modèle puis par route. « T
 | 208 | `/ressources/comparatifs/meilleurs-crm-pme` | comparatif | `comparatif` | servie |
 | 209 | `/ressources/comparatifs/mistral-vs-claude-pme` | comparatif | `comparatif` | servie |
 | 210 | `/ressources/comparatifs/n8n-vs-make` | comparatif | `comparatif` | servie |
-| 211 | `/ressources/comparatifs/n8n-vs-make-vs-zapier` | comparatif | `comparatif` | servie |
+| 211 | `/ressources/comparatifs/n8n-vs-make-vs-zapier` | comparatif | `comparatif` | servie au 12/12 ; 301 vers `/ressources/comparatifs/n8n-vs-make` depuis le 21/12 |
 | 212 | `/blog/acces-agent-ia-identifiants-pme` | billet de blog | `billet` | servie |
 | 213 | `/blog/agent-de-code-ci-github-actions` | billet de blog | `billet` | servie |
 | 214 | `/blog/agent-ia-24-7-pme` | billet de blog | `billet` | servie |

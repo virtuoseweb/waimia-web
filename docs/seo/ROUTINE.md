@@ -199,7 +199,7 @@ Une révision passe la même recherche en ligne qu'une création (5.1) : on ne s
 
 ### 4.2 Créer : l'entrée du calendrier
 
-**Article de silo (demande de Simon du 14/12/2026).** En plus de l'entrée de la semaine, chaque session livre l'article suivant du plan par silo avec le skill `livrer-article-silo` (`.claude/skills/livrer-article-silo/SKILL.md`). Ce skill choisit la ligne dans la table 8.2 de `docs/state/32-strategie.md` (rang, puis rotation des silos), puis pose le silo, le lead magnet du silo et le maillage vers le pilier et le guide. La garde `node scripts/check-lead-magnet-silo.mjs` le vérifie. Une ligne déjà livrée ou abandonnée ne se reprend pas. Quand la table est épuisée, la session revient au seul calendrier et le note dans le journal.
+**Article de silo (demande de Simon du 14/12/2026).** En plus de l'entrée de la semaine, chaque session livre l'article suivant du plan par silo avec le skill `livrer-article-silo` (`.claude/skills/livrer-article-silo/SKILL.md`). Ce skill choisit la ligne dans la table 8.2 de `docs/state/32-strategie.md` (rang, puis rotation des silos), puis pose le silo, le lead magnet du silo et le maillage vers le pilier et le guide. La garde `node scripts/check-lead-magnet-silo.mjs` vérifie que la clé du lead magnet existe et que le champ est présent ; l'égalité avec la clé du silo se compare à la main avant le push. Une ligne déjà livrée ou abandonnée ne se reprend pas. Quand la table est épuisée, la session revient au seul calendrier et le note dans le journal.
 
 La création de la semaine est l'entrée du calendrier dont `semainePrevue` est ta semaine. Le calendrier ne t'engage pas sur l'angle : celui qu'il porte est une hypothèse, que ta recherche en ligne (5.1) confirme, corrige ou invalide.
 

@@ -26,7 +26,7 @@ Suis 4.2 et 5 de la routine en entier : recherche en ligne, apport propre, sourc
 Le tunnel est le même pour tous les silos (32- §8.4). Ce skill garantit chacune de ses pièces :
 
 - `category` : la clé du silo de la ligne (`SILOS`, `src/data/taxonomies.ts`).
-- `lead_magnet` : la clé de la ligne. Elle doit être une clé de `LEAD_MAGNETS` (`src/data/conversion.ts`) et le lead magnet du silo. La garde `node scripts/check-lead-magnet-silo.mjs` le vérifie.
+- `lead_magnet` : la clé de la ligne. Elle doit être une clé de `LEAD_MAGNETS` (`src/data/conversion.ts`) et le lead magnet du silo. La garde `node scripts/check-lead-magnet-silo.mjs` vérifie que la clé existe et que le champ est présent ; l'égalité avec `SILOS[category].leadMagnet` se compare à la main avant le push.
 - Maillage : un lien contextuel dans le texte vers le pilier de la ligne et un vers son guide (colonne « Pilier et guide à mailler »), avec des ancres variées (32- §6.1). Ensuite, un lien entrant depuis le pilier ou le guide si la page en a moins de trois (`node scripts/check-entrants-contextuels.mjs`).
 - Annonce de la ressource dans le corps, là où elle répond au problème de l'article, pas seulement dans le bandeau de fin.
 - CTA d'étape d'un contenu éditorial : l'appel gratuit de 15 minutes (`cal.com/simon-beros-eg1hc4/15min`), jamais `simonberos/30min`, `rdv1h` ni `15min` (payants).
