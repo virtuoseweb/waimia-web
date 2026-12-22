@@ -4,26 +4,33 @@
  *  - le vrai code de src/lib/resend.ts, src/lib/lead-magnet-delivery.ts et src/lib/honeypot.ts
  *    est exécuté sous node (crochet de chargement : `import.meta.env` -> process.env, imports
  *    TypeScript sans extension) ;
- *  - faux PDF créé dans un dossier temporaire (jamais dans private/).
+ *  - faux PDF créé dans un dossier temporaire (jamais dans private/) ;
+ *  - les deux formulaires .astro sont rendus tels quels et envoyés par leur propre script (jsdom).
  * Lancer : node --test scripts/tests/lead-magnet-delivery.test.mjs
  */
 import { test, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import http from 'node:http';
+import { createRequire, registerHooks } from 'node:module';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { dirname, join, resolve } from 'node:path';
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync, readFileSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, existsSync, readFileSync, readdirSync, realpathSync } from 'node:fs';
 import { tmpdir } from 'node:os';
+import { PDFDocument } from 'pdf-lib';
+import { DIAG } from './fixtures/lead-tools.mjs';
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 
 // Crochet de chargement partagé : extensions .ts, import.meta.env, JSON (cf _src-hooks.mjs).
 import './_src-hooks.mjs';
 
+// Aucune inscription réelle à la lettre : la clé est lue au chargement de src/lib/mailerlite.ts.
+delete process.env.MAILERLITE_API_KEY;
+
 const srcUrl = (p) => pathToFileURL(join(ROOT, 'src', p)).href;
 const { processLeadMagnet } = await import(srcUrl('lib/lead-magnet-delivery.ts'));
 const { sendEmail } = await import(srcUrl('lib/resend.ts'));
-const { LEAD_MAGNETS } = await import(srcUrl('data/conversion.ts'));
+const { LEAD_MAGNETS, LEAD_CAPTURE_COPY, TOOL_ENTRY_COPY } = await import(srcUrl('data/conversion.ts'));
 
 /** Faux Resend. */
 let server;
@@ -501,6 +508,7 @@ const refusReq = (qs) => {
   return refusRoute.ALL({ request: new Request('https://waimia.com/api/relance/refus', { method: 'POST', body, headers: { 'content-type': 'application/x-www-form-urlencoded' } }) });
 };
 const planned = () => received.filter((x) => x.url === '/emails' && x.body.scheduled_at);
+const auVisiteur = (email = good.email) => received.filter((x) => x.url === '/emails' && x.body.to?.[0] === email);
 
 test('relance J+3 : planifiée à +3 jours après succès, lien de refus signé et vérifiable dans l’e-mail de livraison', async () => {
   reset();
@@ -640,17 +648,411 @@ test('page de ressource : la promesse de relance J+3 n’est affichée que si la
   process.env.RELANCE_SECRET = SECRET;
   assert.equal(relanceEnabled(), true);
   for (const lang of ['fr', 'en']) {
-    assert.match(afterSubmitLead(lang), lang === 'fr' ? /trois jours plus tard/ : /three days later/, `actif ${lang} : promesse présente`);
+    assert.match(afterSubmitLead(lang), lang === 'fr'
+      ? /trois jours plus tard, .*sauf si vous cochez la case de refus du formulaire\u00a0; un lien dans l'e-mail de livraison permet aussi de refuser\. /
+      : /three days later, .*unless you tick the opt-out box in the form; a link in the delivery email also lets you decline\. /, `actif ${lang} : promesse et refus présents`);
   }
   delete process.env.RELANCE_SECRET;
   assert.equal(relanceEnabled(), false);
   for (const lang of ['fr', 'en']) {
     const t = afterSubmitLead(lang);
-    assert.doesNotMatch(t, /trois jours|three days|refuser cet e-mail|decline that email/, `inactif ${lang} : aucune promesse`);
+    assert.doesNotMatch(t, /trois jours|three days|refus|opt-out|decline/, `inactif ${lang} : aucune promesse`);
     assert.match(t, lang === 'fr' ? /lettre mensuelle/ : /monthly newsletter/, 'la mention de la lettre reste');
   }
   // Câblage : le gabarit n'a plus de texte de relance en dur et passe par la fonction.
   const tpl = readFileSync(join(ROOT, 'src/components/templates/LeadMagnetLanding.astro'), 'utf8');
   assert.ok(!/trois jours plus tard|three days later/.test(tpl), 'plus de promesse en dur dans le gabarit');
   assert.ok(tpl.includes("afterSubmitLead('fr')") && tpl.includes("afterSubmitLead('en')"));
+});
+
+// ───── Nombre d'e-mails promis : jamais « un seul e-mail » quand la relance J+3 peut suivre ─────
+const { leadLegalMention } = await import(srcUrl('lib/relance.ts'));
+
+/** Formules qui comptent les e-mails ou excluent toute suite. « Un envoi par mois » (la lettre) n'en est pas une. */
+const COMPTE = [
+  /\bun seul (?:e-?mail|mail|courriel|envoi|message)\b/i,
+  /\b(?:e-?mail|courriel|envoi|message) unique\b/i,
+  /\bseul (?:e-?mail|message) que vous\b/i,
+  /\baucun autre (?:e-?mail|envoi|message)\b/i,
+  /\brien d'autre ne (?:suit|part|vous)\b/i,
+  /\baucune série d'e-?mails\b|\bn'ouvre pas de séquence\b/i,
+  /\b(?:single|one-off|only) (?:e-?mail|message)\b/i,
+  /\bone e-?mail\b(?! (?:a|per|every) )/i,
+  /\bno other (?:e-?mail|message)\b|\bnothing else follows\b|\bno e-?mail sequence\b/i,
+];
+const plat = (t) => t.replace(/&nbsp;|[\u00a0\u202f]/g, ' ').replace(/\u2019/g, "'");
+/** Première formule trouvée dans le texte, balises gardées puis retirées ; null s'il n'y en a pas. */
+const compteEnvois = (t) => {
+  for (const s of [plat(t), plat(t.replace(/<[^>]+>/g, ''))]) {
+    for (const re of COMPTE) {
+      const m = s.match(re);
+      if (m) return m[0];
+    }
+  }
+  return null;
+};
+const json = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'));
+/** Sections de contenu qui posent un formulaire de ressource, avec leur fichier. Les billets portent aussi
+ * `lead_magnet`, à la racine : leur prose parle d'autre chose, seules les sections comptent. */
+const sectionsDeRessource = () => {
+  const trouvees = [];
+  const visiter = (source, o) => {
+    if (!o || typeof o !== 'object') return;
+    if (o.lead_magnet && ['lead-capture-band', 'cta-form-inline'].includes(o.type)) trouvees.push([source, o]);
+    else for (const x of Object.values(o)) visiter(source, x);
+  };
+  for (const f of readdirSync(join(ROOT, 'src/content'), { recursive: true })) if (f.endsWith('.json')) visiter(`src/content/${f}`, json(`src/content/${f}`));
+  const n = (type) => trouvees.filter(([, o]) => o.type === type).length;
+  assert.ok(n('lead-capture-band') >= 30 && n('cta-form-inline') >= 3, `découverte des sections cassée : ${n('lead-capture-band')} bandes, ${n('cta-form-inline')} bandes courtes`);
+  return trouvees;
+};
+/** Tous les textes d'un objet de contenu. */
+const chaines = (v) => (typeof v === 'string' ? [v] : v && typeof v === 'object' ? Object.values(v).flatMap(chaines) : []);
+
+test('mention légale du formulaire : elle annonce le nombre d’e-mails réellement envoyés, relance active ou non', async () => {
+  const inactif = {
+    fr: { short: 'Sans cette case\u00a0: un seul e-mail, aucune liste.', long: "Sans cette case, vous recevez un seul e-mail et votre adresse n'est ajoutée à aucune liste." },
+    en: { short: 'Unless you tick this box: a single email, no mailing list.', long: 'Unless you tick this box, you receive a single email and your address is not added to any list.' },
+  };
+  const actif = {
+    fr: {
+      short: /^Simon vous écrit une fois, trois jours plus tard, sauf refus ici ou dans l'e-mail\. Aucune liste sans votre accord\.$/,
+      long: /^Simon vous écrit une fois, trois jours plus tard, sauf si vous cochez la case de refus\u00a0; un lien dans l'e-mail de livraison .* aucune liste sans votre accord\.$/,
+    },
+    en: {
+      short: /^Simon writes to you once, three days later, unless you decline here or in the email\. No list without your consent\.$/,
+      long: /^Simon writes to you once, three days later, unless you tick the opt-out box; a link in the delivery email .* any list without your consent\.$/,
+    },
+  };
+  for (const lang of ['fr', 'en']) {
+    // La relance ne dépend pas de la case de la lettre : même compte, cochée ou non.
+    for (const newsletter of [false, true]) {
+      reset();
+      assert.equal((await processLeadMagnet({ ...good, lang, newsletter }, deps)).status, 200);
+      assert.equal(auVisiteur().length, 1, `inactive ${lang} : un seul e-mail part`);
+      for (const size of ['short', 'long']) assert.equal(leadLegalMention(lang, size), inactif[lang][size]);
+
+      reset();
+      process.env.RELANCE_SECRET = SECRET;
+      assert.equal((await processLeadMagnet({ ...good, lang, newsletter }, deps)).status, 200);
+      assert.equal(auVisiteur().length, 2, `active ${lang} : livraison et relance`);
+      for (const size of ['short', 'long']) {
+        const t = leadLegalMention(lang, size);
+        assert.match(t, actif[lang][size], `active ${lang} ${size}`);
+        if (size === 'short') assert.ok(t.length <= 120, `active ${lang} courte : ${t.length} caractères`);
+        assert.equal(compteEnvois(t), null, `active ${lang} ${size} : ne promet plus un seul e-mail`);
+      }
+    }
+  }
+  delete process.env.RELANCE_SECRET;
+  // Câblage : les deux gabarits de mention passent par la fonction, les deux pages d'outil par afterSubmitLead().
+  const src = (p) => readFileSync(join(ROOT, 'src', p), 'utf8');
+  const lc = src('components/ui/organisms/conversion/LeadCapture.astro');
+  assert.ok(lc.includes("{leadLegalMention('fr', 'short')} Responsable") && lc.includes("{leadLegalMention('fr', 'long')} Responsable"));
+  for (const page of ['charte-ia-entreprise', 'grille-taches-a-automatiser']) {
+    assert.ok(src(`pages/ressources/outils/${page}.astro`).includes('<p>" + afterSubmitLead() + " '), page);
+  }
+});
+
+test('garde : aucun texte fixe lié à une ressource ne compte les e-mails (il ignore l’état de la relance)', async () => {
+  // Témoins : ce que la garde doit voir, et ce qu'elle doit laisser passer.
+  for (const t of [
+    'Un seul e-mail, sans inscription à une liste', 'Un seul envoi\u00a0: le PDF.', 'Un envoi unique, sans inscription à la lettre', 'Il déclenche un seul message.',
+    'Rien d’autre ne suit, sauf si vous cochez la case', 'Aucun autre e-mail ne suit', 'Aucune série d’e-mails', 'Un <b>seul</b> e-mail',
+    'A single email, no mailing list', 'One email: the PDF.', 'A one-off email, no newsletter sign-up', 'It triggers a single message.', 'No other email follows', 'No email sequence',
+  ]) assert.ok(compteEnvois(t), `la garde ne voit pas : ${t}`);
+  for (const t of [
+    'Envoyé par e-mail, sans inscription à une liste', 'Le PDF par e-mail. La lettre mensuelle seulement si vous cochez la case.', 'un envoi par mois, désinscription en un clic',
+    'Sent by email, no mailing list', 'The PDF is sent by email only, as an attachment.', 'one email a month, unsubscribe in one click',
+  ]) assert.equal(compteEnvois(t), null, `la garde accuse à tort : ${t}`);
+
+  const lu = [];
+  const ajouter = (source, v) => lu.push(...chaines(v).map((t) => [source, t]));
+
+  // 1. Sections de contenu qui posent un formulaire de ressource.
+  for (const [source, section] of sectionsDeRessource()) ajouter(source, section);
+
+  // 2. Textes partagés et pages de ressource (valeurs, pas le source : les commentaires peuvent nommer la phrase).
+  ajouter('src/data/conversion.ts', [LEAD_CAPTURE_COPY, TOOL_ENTRY_COPY]);
+  const donnees = readdirSync(join(ROOT, 'src/data/lead-magnets')).filter((f) => f !== 'types.ts');
+  for (const f of donnees) {
+    const { data } = await import(srcUrl(`data/lead-magnets/${f}`));
+    assert.ok(data, `src/data/lead-magnets/${f} : export data absent`);
+    ajouter(`src/data/lead-magnets/${f}`, data);
+  }
+  const fiches = Object.keys(LEAD_MAGNETS).map((s) => `src/content/outils/${s}.json`).filter((p) => existsSync(join(ROOT, p)));
+  assert.ok(donnees.length >= 8 && fiches.length >= 10, `découverte des ressources cassée : ${donnees.length} données, ${fiches.length} fiches`);
+  for (const p of [...fiches, 'src/content/outils/score-maturite-ia.json', 'src/content/diagnostics/maturite-ia.json', 'src/content/legal/bienvenue-livre-blanc.json']) ajouter(p, json(p));
+
+  // 3. Gabarits et pages qui posent le formulaire, lus en texte.
+  const poseurs = readdirSync(join(ROOT, 'src'), { recursive: true }).filter((f) => f.endsWith('.astro')).map((f) => [`src/${f}`, readFileSync(join(ROOT, 'src', f), 'utf8')])
+    .filter(([, t]) => /LeadCapture|LeadMagnetLanding|lead_magnet|\/api\/lead-magnet/.test(t));
+  for (const attendu of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'components/templates/LeadMagnetLanding', 'pages/ressources/outils/charte-ia-entreprise', 'pages/ressources/outils/grille-taches-a-automatiser']) {
+    assert.ok(poseurs.some(([f]) => f === `src/${attendu}.astro`), `découverte des gabarits cassée : ${attendu}`);
+  }
+  lu.push(...poseurs);
+
+  const fautes = [...new Set(lu.flatMap(([source, t]) => (compteEnvois(t) ? [`${source} : « ${compteEnvois(t)} »`] : [])))];
+  assert.deepEqual(fautes, [], 'Écrire une phrase vraie avec et sans relance (« Envoyé par e-mail, sans inscription à une liste »), ou passer par src/lib/relance.ts');
+});
+
+// ───── Refus de la relance dès le formulaire (`no_followup`) ─────
+// Les vrais composants .astro sont compilés puis rendus sans build : le secret est lu à chaque rendu. Leur
+// script tourne ensuite dans jsdom (dépendance de @4hse/astro-llms-txt), où `fetch` appelle la vraie route.
+const { NO_FOLLOWUP_LABEL, isPersonalMailbox } = await import(srcUrl('lib/relance.ts'));
+const { ALL: routeLeadMagnet } = await import(srcUrl('pages/api/lead-magnet.ts'));
+const { experimental_AstroContainer } = await import('astro/container');
+const depuis = (paquet) => createRequire(realpathSync(join(ROOT, 'node_modules', paquet, 'package.json')));
+const { transform } = depuis('astro')('@astrojs/compiler');
+const { JSDOM } = depuis('@4hse/astro-llms-txt')('jsdom');
+const compiles = new Map();
+for (const p of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'components/ui/atoms/FormGuard', 'components/ui/atoms/Kicker']) {
+  const filename = join(ROOT, 'src', `${p}.astro`);
+  const { code } = await transform(readFileSync(filename, 'utf8'), { filename, compact: true, internalURL: 'astro/compiler-runtime', resolvePath: async (s) => s });
+  compiles.set(pathToFileURL(filename).href, code);
+}
+registerHooks({
+  load(url, context, nextLoad) {
+    if (url.endsWith('.css')) return { format: 'module', source: '', shortCircuit: true };
+    return compiles.has(url) ? { format: 'module-typescript', source: compiles.get(url), shortCircuit: true } : nextLoad(url, context);
+  },
+});
+const { default: LeadCapture } = await import(srcUrl('components/ui/organisms/conversion/LeadCapture.astro'));
+const { default: CtaFormInline } = await import(srcUrl('components/sections/CtaFormInline.astro'));
+const conteneur = await experimental_AstroContainer.create();
+
+const ressource = 'charte-ia-entreprise';
+const bandeCourte = (lang, lead_magnet) => ({ lang, data: { type: 'cta-form-inline', background: 'paper', h2_fr: 'Titre', h2_en: 'Title', submit_label_fr: 'Recevoir', submit_label_en: 'Get it', lead_magnet } });
+const FORMULAIRES = [
+  { nom: 'LeadCapture court', de: LeadCapture, props: { slug: ressource, required: true, bare: true }, lang: 'fr', taille: 'short' },
+  { nom: 'LeadCapture long', de: LeadCapture, props: { slug: ressource, required: true }, lang: 'fr', taille: 'long' },
+  { nom: 'CtaFormInline fr', de: CtaFormInline, props: bandeCourte('fr', ressource), lang: 'fr', taille: 'short' },
+  { nom: 'CtaFormInline en', de: CtaFormInline, props: bandeCourte('en', ressource), lang: 'en', taille: 'short' },
+];
+/** Rend un formulaire comme le ferait le build, relance active ou non. */
+const rendre = ({ de, props }, relance) => {
+  reset();
+  if (relance) process.env.RELANCE_SECRET = SECRET;
+  return conteneur.renderToString(de, { props });
+};
+const sansScript = (html) => html.replace(/<script[^]*?<\/script>/g, '');
+
+test('case de refus : rendue, décochée, seulement si la relance est active et la section liée à une ressource', async () => {
+  const lire = (html) => new JSDOM(sansScript(html)).window.document;
+  const legale = (doc) => doc.querySelector('.lc-legal, .cta-form__legal').textContent;
+  for (const f of FORMULAIRES) {
+    const inactif = lire(await rendre(f, false));
+    const mentionInactive = leadLegalMention(f.lang, f.taille);
+    assert.equal(inactif.querySelectorAll('[name="no_followup"]').length, 0, `${f.nom}, relance inactive : pas de case`);
+    assert.equal(legale(inactif).includes(mentionInactive), f.de === LeadCapture, `${f.nom}, relance inactive : ligne légale inchangée`);
+
+    const actif = lire(await rendre(f, true));
+    const mention = leadLegalMention(f.lang, f.taille);
+    const cases = actif.querySelectorAll('form input[type="checkbox"][name="no_followup"]');
+    assert.equal(cases.length, 1, `${f.nom}, relance active : une case`);
+    assert.equal(cases[0].checked, false, `${f.nom} : jamais cochée d'avance`);
+    const ligne = cases[0].closest('label');
+    assert.equal(ligne.textContent.trim(), NO_FOLLOWUP_LABEL[f.lang]);
+    assert.equal(ligne.className, actif.querySelector('[name="newsletter"]').closest('label').className, `${f.nom} : même style que la case de la lettre`);
+    assert.ok(mention !== mentionInactive && legale(actif).includes(`${mention} `), `${f.nom} : la mention annonce la relance`);
+
+    // La case et la mention mises à part, la relance ne change rien au formulaire.
+    ligne.remove();
+    const reste = (doc, m) => doc.body.innerHTML.replace(`${m.replaceAll('\u00a0', '&nbsp;')} `, '');
+    assert.equal(reste(actif, mention), reste(inactif, mentionInactive), f.nom);
+  }
+  const lettre = { de: CtaFormInline, props: bandeCourte('fr') };
+  const html = await rendre(lettre, false);
+  assert.ok(html.includes('action="/api/newsletter"') && !sansScript(html).includes('no_followup'));
+  assert.equal(await rendre(lettre, true), html, 'section sans ressource : rien ne change, la lettre ne déclenche aucune relance');
+});
+
+let ip = 0;
+const appeler = (corps, type) =>
+  routeLeadMagnet({ request: new Request('https://waimia.com/api/lead-magnet', { method: 'POST', body: corps, headers: { 'content-type': type, 'x-forwarded-for': `10.1.0.${++ip}` } }) });
+const ANNONCE = /relance\/refus|dans 3 jours|in 3 days|e-mail de Simon|Simon's email/;
+/** Ce qui est parti : un e-mail au visiteur, deux si la relance suit, et une alerte qui dit pourquoi elle ne suit pas. */
+const verifierEnvois = (nom, { relance, refus = false, personnelle = false, email = good.email }) => {
+  const visiteur = auVisiteur(email);
+  assert.equal(visiteur.length, relance ? 2 : 1, `${nom} : e-mails au visiteur`);
+  assert.equal(planned().length, relance ? 1 : 0, `${nom} : relance planifiée`);
+  const livraison = visiteur.find((x) => !x.body.scheduled_at).body.html;
+  assert.equal(ANNONCE.test(livraison), relance, `${nom} : la livraison annonce la relance si elle suit, avec son lien de refus`);
+  const alertes = received.filter((x) => !visiteur.includes(x));
+  assert.equal(alertes.length, 1, `${nom} : une alerte interne`);
+  assert.doesNotMatch(alertes[0].body.html, ANNONCE, nom);
+  assert.equal(alertes[0].body.html.includes('Relance refusée au formulaire'), refus, `${nom} : le refus dans l'alerte interne`);
+  assert.equal(alertes[0].body.html.includes('aucune relance, messagerie personnelle'), personnelle, `${nom} : la messagerie personnelle dans l'alerte interne`);
+};
+
+test('formulaire envoyé par son script : deux e-mails au visiteur si la relance suit, un seul si elle est refusée ou inactive', { timeout: 30_000 }, async () => {
+  for (const f of FORMULAIRES) {
+    for (const [relanceActive, refus] of [[false, false], [true, false], [true, true]]) {
+      const nom = `${f.nom}, relance ${relanceActive ? 'active' : 'inactive'}, case ${refus ? 'cochée' : 'non cochée'}`;
+      const html = await rendre(f, relanceActive);
+      let recue;
+      const reponse = new Promise((ok) => (recue = ok));
+      const { document } = new JSDOM(html, {
+        url: 'https://waimia.com/',
+        runScripts: 'dangerously',
+        beforeParse(fenetre) {
+          fenetre.fetch = async (url, { body, headers }) => {
+            assert.equal(url, '/api/lead-magnet');
+            const r = await appeler(body, headers['Content-Type']);
+            recue(r.clone());
+            return r;
+          };
+        },
+      }).window;
+      document.querySelector('[name="email"]').value = good.email;
+      document.querySelector('[name="_t"]').value = T(); // page ouverte depuis une minute
+      if (refus) document.querySelector('[name="no_followup"]').closest('label').click();
+      document.querySelector('[type="submit"]').click();
+      const r = await reponse;
+      assert.equal(r.status, 200, nom);
+      assert.equal((await r.json()).relance, relanceActive && !refus, nom);
+      verifierEnvois(nom, { relance: relanceActive && !refus, refus });
+    }
+  }
+});
+
+test('formulaire envoyé sans JavaScript : le refus arrive aussi, dans l’alerte [Suspect] comme dans une demande normale', async () => {
+  const formulaire = 'application/x-www-form-urlencoded';
+  for (const f of FORMULAIRES) {
+    const { FormData, document } = new JSDOM(await rendre(f, true)).window; // aucun script exécuté
+    document.querySelector('[name="email"]').value = good.email;
+    document.querySelector('[name="no_followup"]').checked = true;
+    const champs = Object.fromEntries(new FormData(document.querySelector('form')));
+    // `_t` n'est posé que par un script : la demande est mise de côté pour l'équipe, refus compris.
+    assert.equal((await appeler(new URLSearchParams(champs), formulaire)).status, 200);
+    assert.equal(received.length, 1, f.nom);
+    assert.match(received[0].body.subject, /^\[Suspect\]/);
+    assert.notEqual(received[0].body.to[0], good.email);
+    assert.ok(received[0].body.html.includes('Relance refusée au formulaire'), `${f.nom} : l'équipe lit le refus`);
+
+    // Horodatée, la même demande (case à « on ») est livrée sans relance.
+    received = [];
+    const r = await appeler(new URLSearchParams({ slug: ressource, ...champs, _t: T() }), formulaire);
+    assert.equal(r.status, 200, f.nom);
+    verifierEnvois(`${f.nom} sans JavaScript`, { relance: false, refus: true });
+  }
+});
+
+test('`no_followup` : facultatif, booléen ou « on », refusé sinon ; vaut aussi pour un outil et sans relance active', async () => {
+  const envoyer = async (corps, d = deps, relanceActive = true) => {
+    reset();
+    if (relanceActive) process.env.RELANCE_SECRET = SECRET;
+    return processLeadMagnet({ ...good, ...corps }, d);
+  };
+  for (const [no_followup, refus] of [[undefined, false], [false, false], [true, true], ['true', true], ['on', true]]) {
+    assert.equal((await envoyer({ no_followup })).body.relance, !refus);
+    verifierEnvois(`no_followup=${no_followup}`, { relance: !refus, refus });
+  }
+  for (const refus of [false, true]) {
+    const r = await envoyer({ slug: 'diagnostic-maturite-ia', result: DIAG.moyen, no_followup: refus }, {});
+    assert.equal(r.status, 200);
+    verifierEnvois(`diagnostic, refus ${refus}`, { relance: !refus, refus });
+  }
+  await envoyer({ no_followup: true }, deps, false);
+  verifierEnvois('champ envoyé alors que la relance est inactive', { relance: false, refus: true });
+  const invalide = await envoyer({ no_followup: 'peut-être' });
+  assert.equal(invalide.status, 400);
+  assert.equal(invalide.body.code, 'invalid_request');
+  assert.equal(received.length, 0, 'valeur inconnue : rien ne part');
+});
+
+test('relance J+3 : jamais vers une messagerie personnelle, reconnue à son domaine exact', async () => {
+  const personnels =
+    'gmail.com googlemail.com outlook.com outlook.fr hotmail.com hotmail.fr hotmail.co.uk live.com live.fr msn.com yahoo.com yahoo.fr yahoo.com.br ymail.com icloud.com me.com mac.com ' +
+    'orange.fr wanadoo.fr free.fr sfr.fr neuf.fr cegetel.net numericable.fr bbox.fr laposte.net aol.com aol.fr gmx.com gmx.fr proton.me protonmail.com pm.me';
+  for (const d of personnels.split(' ')) assert.equal(isPersonalMailbox(`claire@${d}`), true, d);
+  for (const d of ['exemple.fr', 'gmail.com.exemple.fr', 'mon-orange.fr', 'outlook.com.exemple.fr', 'mon-outlook.fr', 'live.exemple.fr']) assert.equal(isPersonalMailbox(`claire@${d}`), false, d);
+  assert.equal(isPersonalMailbox('gmail.com@exemple.fr'), false, 'seul le domaine compte');
+  assert.equal(isPersonalMailbox('Claire@GMail.COM'), true, 'casse ignorée');
+  assert.equal(isPersonalMailbox(' claire@gmail.com '), true, 'espaces ignorés');
+
+  // Par la vraie route : même effet que la case de refus, avec son propre motif dans l'alerte interne.
+  const personnelle = { relance: false, personnelle: true };
+  for (const [email, corps, attendu, relanceActive = true] of [
+    ['claire@gmail.com', {}, personnelle],
+    ['Claire@Hotmail.CO.UK', {}, personnelle],
+    ['claire@orange.fr', { slug: 'diagnostic-maturite-ia', result: DIAG.moyen }, personnelle],
+    ['claire@gmail.com', { no_followup: true }, { relance: false, refus: true }],
+    ['claire@gmail.com', {}, { relance: false }, false],
+    ['claire@exemple.fr', {}, { relance: true }],
+    ['claire@gmail.com.exemple.fr', {}, { relance: true }],
+    ['claire@mon-orange.fr', {}, { relance: true }],
+  ]) {
+    const nom = `${email} ${JSON.stringify(Object.keys(corps))}, relance ${relanceActive ? 'active' : 'inactive'}`;
+    reset();
+    if (relanceActive) process.env.RELANCE_SECRET = SECRET;
+    const r = await appeler(JSON.stringify({ slug: ressource, email, _t: T(), ...corps }), 'application/json');
+    assert.equal(r.status, 200, nom);
+    assert.equal((await r.json()).relance, attendu.relance, nom);
+    verifierEnvois(nom, { ...attendu, email });
+  }
+});
+
+test('information : le pied de la relance mène à la politique de confidentialité, qui la décrit ; la FAQ des ressources dit où elle est annoncée', async () => {
+  for (const lang of ['fr', 'en']) {
+    reset();
+    process.env.RELANCE_SECRET = SECRET;
+    await processLeadMagnet({ ...good, lang }, deps);
+    assert.match(planned()[0].body.html, lang === 'fr'
+      ? /<a href="https:\/\/waimia\.com\/politique-confidentialite"[^>]*>Politique de confidentialité<\/a>/
+      : /<a href="https:\/\/waimia\.com\/politique-confidentialite"[^>]*>Privacy policy<\/a>/);
+  }
+  const { sectionsHtml } = json('src/content/legal/politique-confidentialite.json');
+  const section = (id) => plat(sectionsHtml.match(new RegExp(`<section id="${id}">[^]*?</section>`))[0]);
+  assert.match(section('finalites'), /<li>Vous écrire une fois, trois jours après l'envoi d'une ressource, lorsque cette relance est annoncée sous le formulaire ; une case permet de la refuser\. Elle ne part jamais vers une messagerie personnelle courante \(Gmail, Outlook, Yahoo, iCloud, Orange, Free, SFR, La Poste\)\.<\/li>/);
+  assert.match(section('bases-legales'), /<li>Intérêt légitime \([^)]*relance unique entre professionnels annoncée sous le formulaire\)\.<\/li>/);
+  let reponses = 0;
+  for (const f of readdirSync(join(ROOT, 'src/data/lead-magnets')).filter((n) => n !== 'types.ts')) {
+    const { data } = await import(srcUrl(`data/lead-magnets/${f}`));
+    for (const { q, a } of [...data.faq_fr, ...data.faq_en]) {
+      if (!/^(?:Que devient mon adresse e-mail|What happens to my email address)/.test(q)) continue;
+      reponses++;
+      assert.match(a, /Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser\.|Any other email is announced under the form, with a way to decline it\./, `${f} : ${q}`);
+    }
+  }
+  assert.ok(reponses >= 10, `FAQ sur l'adresse introuvable : ${reponses} réponses`);
+});
+
+// ───── Une section décrit la ressource qu'elle envoie ─────
+const NOMBRES = ['deux two', 'trois three', 'quatre four', 'cinq five', 'six', 'sept seven', 'huit eight', 'neuf nine', 'dix ten', 'onze eleven', 'douze twelve', 'treize thirteen', 'quatorze fourteen', 'quinze fifteen'];
+const PAGES = new RegExp(`(?<![\\w-])(\\d+|${NOMBRES.join(' ').replaceAll(' ', '|')})[ -]pages?\\b`, 'gi');
+const nombre = (m) => Number(m) || NOMBRES.findIndex((n) => n.split(' ').includes(m.toLowerCase())) + 2;
+/** Nombres de pages annoncés par un texte (« 14 pages », « cinq pages »). « D'une page » parle d'un document du fichier. */
+const pagesAnnoncees = (t) => [...plat(t).matchAll(PAGES)].map((m) => nombre(m[1]));
+
+test('garde : une section annonce le nombre de pages du PDF joint, et son titre ne sert qu’à une ressource', async () => {
+  // Deux règles sûres, qui voient chacune le kit de conformité promis à la place du guide d'achat (décembre
+  // 2026). Le reste d'un texte (chapitres, tableaux) ne se vérifie qu'à la lecture du PDF.
+  assert.deepEqual(['Un PDF de 11\u00a0pages', 'An 11-page PDF', 'Cinq pages qui disent', 'PDF · 14 pages · envoyé'].flatMap(pagesAnnoncees), [11, 11, 5, 14]);
+  assert.deepEqual(["un modèle de politique d'usage d'une page", 'a one-page policy', 'la grille en une page', 'Tout le contenu de la page'].flatMap(pagesAnnoncees), []);
+
+  const pages = {};
+  for (const [slug, { attachments = [] }] of Object.entries(LEAD_MAGNETS)) {
+    const pdf = attachments.find((a) => a.file.endsWith('.pdf'));
+    if (pdf) pages[slug] = (await PDFDocument.load(readFileSync(join(ROOT, pdf.file)))).getPageCount();
+  }
+  const textes = [
+    ...sectionsDeRessource().map(([source, o]) => [source, o.lead_magnet, o, [o.h2_fr, o.h2_en]]),
+    ...Object.entries(LEAD_CAPTURE_COPY).map(([slug, o]) => ['LEAD_CAPTURE_COPY (src/data/conversion.ts)', slug, o, [o.fr.h2, o.en.h2]]),
+  ];
+  const fautes = [];
+  const titres = new Map();
+  let comptees = 0;
+  for (const [source, slug, o, h2] of textes) {
+    for (const n of chaines(o).flatMap(pagesAnnoncees)) {
+      comptees++;
+      if (n !== pages[slug]) fautes.push(`${source} : ${n} pages annoncées, ${slug} en a ${pages[slug] ?? 0}`);
+    }
+    for (const titre of h2.filter(Boolean)) {
+      if ((titres.get(titre) ?? slug) !== slug) fautes.push(`${source} : « ${titre} » sert déjà à ${titres.get(titre)}`);
+      titres.set(titre, slug);
+    }
+  }
+  assert.ok(comptees >= 40 && titres.size >= 60, `garde devenue creuse : ${comptees} nombres de pages, ${titres.size} titres`);
+  assert.deepEqual(fautes, [], 'Le texte de la section doit décrire la ressource de son `lead_magnet`');
 });

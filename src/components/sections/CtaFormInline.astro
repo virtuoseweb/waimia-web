@@ -6,6 +6,7 @@ import FormGuard from '../ui/atoms/FormGuard.astro';
 import type { SectionByType } from '@waimia/ds-kernel';
 import Kicker from '../ui/atoms/Kicker.astro';
 import { SITE } from '../../site.config';
+import { leadLegalMention, NO_FOLLOWUP_LABEL, relanceEnabled } from '../../lib/relance';
 
 interface Props {
   data: SectionByType<'cta-form-inline'>;
@@ -24,6 +25,8 @@ const hint = isFr ? data.hint_fr : data.hint_en;
 // Deux champs (décision D31, 3 décembre 2026) : e-mail professionnel obligatoire, entreprise facultative.
 const leadMagnet = data.lead_magnet;
 const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/newsletter');
+// Relance J+3 : elle ne suit que l'envoi d'une ressource. La case de refus et la mention aussi.
+const relance = Boolean(leadMagnet) && relanceEnabled();
 ---
 
 <section class="cta-form sec-cta-band" data-bg={data.background} data-nl-lang={lang} data-contact={SITE.email}>
@@ -61,10 +64,15 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
           <input type="checkbox" name="newsletter" />
           <span>{isFr ? 'Recevoir aussi la lettre (un envoi par mois, désinscription en un clic)' : 'Also get the newsletter (one email a month, unsubscribe in one click)'}</span>
         </label>
+      )}{relance && (
+        <label class="cta-form__optin">
+          <input type="checkbox" name="no_followup" />
+          <span>{NO_FOLLOWUP_LABEL[lang]}</span>
+        </label>
       )}
       {leadMagnet && (
         <p class="cta-form__legal">
-          {isFr ? 'Responsable : Waimia (VirtuoseWeb). ' : 'Controller: Waimia (VirtuoseWeb). '}
+          {(relance ? `${leadLegalMention(lang, 'short')} ` : '') + (isFr ? 'Responsable : Waimia (VirtuoseWeb). ' : 'Controller: Waimia (VirtuoseWeb). ')}
           <a href="/politique-confidentialite">{isFr ? 'Confidentialité' : 'Privacy'}</a>.
         </p>
       )}
@@ -228,6 +236,8 @@ const action = leadMagnet ? '/api/lead-magnet' : (data.form_action ?? '/api/news
         if (company && company.value.trim()) payload.company = company.value.trim();
         var optin = form.querySelector('input[name="newsletter"]');
         if (optin && optin.checked) payload.newsletter = true;
+        var refus = form.querySelector('input[name="no_followup"]');
+        if (refus && refus.checked) payload.no_followup = true;
       }
       var contact = section && section.dataset.contact;
       try {

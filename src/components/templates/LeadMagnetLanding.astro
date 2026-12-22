@@ -47,7 +47,7 @@ const faq = pick(data.faq_fr, data.faq_en);
 const inside = pick(data.inside_fr, data.inside_en);
 const forWho = pick(data.forWho_fr, data.forWho_en);
 const body = pick(data.body_fr, data.body_en);
-// Séquence annoncée = ce que fait POST /api/lead-magnet : un seul e-mail, avec les pièces jointes de LEAD_MAGNETS.
+// Séquence annoncée = ce que fait POST /api/lead-magnet : l'e-mail et les pièces jointes de LEAD_MAGNETS, puis la relance J+3 si elle est active (afterSubmitLead).
 const files = ((magnet as LeadMagnetEntry).attachments ?? []).map((a) => a.filename);
 const strip = (h: string) => h.replace(/<[^>]+>/g, '');
 

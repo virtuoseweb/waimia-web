@@ -32,7 +32,8 @@ export async function sendSuspectAlert(form: string, rawPayload: unknown, now: n
     .map(([k, v]) => {
       const value = typeof v === "string" ? v : JSON.stringify(v);
       const shown = value.length > MAX_VALUE ? `${value.slice(0, MAX_VALUE)}…` : value;
-      return `<tr><td style="padding:4px 12px 4px 0;color:#6b6b6b;vertical-align:top">${escapeHtml(k)}</td><td style="padding:4px 0;white-space:pre-wrap">${escapeHtml(shown)}</td></tr>`;
+      const label = k === "no_followup" ? "Relance refusée au formulaire" : k;
+      return `<tr><td style="padding:4px 12px 4px 0;color:#6b6b6b;vertical-align:top">${escapeHtml(label)}</td><td style="padding:4px 0;white-space:pre-wrap">${escapeHtml(shown)}</td></tr>`;
     })
     .join("");
   const html = `<div style="font-family:Arial,sans-serif;font-size:14px;line-height:1.5;color:#1d1d1b">

@@ -29,7 +29,7 @@ export const data: LeadMagnetPage = {
   ],
   inside_fr: [
     { title: 'La grille Claude en une page', desc: "Les cinq offres, les deux types de siège Team, l'usage relatif, les conditions et ce qui compte pour une PME." },
-    { title: 'Matrice de décision par profil', desc: 'Huit situations, de dirigeant seul à 40 personnes avec exigences de données : offre recommandée, raison et piège à éviter.' },
+    { title: 'Matrice de décision par profil', desc: "Huit situations, du dirigeant seul à l'entreprise de 20 personnes ou plus : offre recommandée, raison et piège à éviter." },
     { title: 'Estimer le coût : méthode et formules', desc: "Les formules Team et Enterprise, le classement des utilisateurs en trois groupes, l'usage au-delà du quota et la mise en place." },
     { title: 'Trois budgets illustratifs : 5, 15 et 40 personnes', desc: "Calculs détaillés, mensuel contre annuel, seuil d'équilibre Team contre Enterprise, et les limites de chaque calcul." },
     { title: "Les pièges d'achat", desc: "Douze erreurs fréquentes, des comptes Pro personnels aux plafonds de crédits oubliés, et ce qu'elles coûtent." },
@@ -40,7 +40,7 @@ export const data: LeadMagnetPage = {
   ],
   inside_en: [
     { title: 'The Claude price list on one page', desc: 'The five plans, the two Team seat types, relative usage, terms and what matters for an SMB. Dollar prices as of 5 October 2026.' },
-    { title: 'Decision matrix by profile', desc: 'Eight situations, from a solo owner to 40 people with data requirements: recommended plan, reason and trap to avoid.' },
+    { title: 'Decision matrix by profile', desc: 'Eight situations, from a solo owner to a company of 20 people or more: recommended plan, reason and trap to avoid.' },
     { title: 'Estimating cost: method and formulas', desc: 'The Team and Enterprise formulas, sorting users into three groups, usage beyond the quota and setup.' },
     { title: 'Three illustrative budgets: 5, 15 and 40 people', desc: 'Detailed calculations, monthly versus annual, Team versus Enterprise break-even, limits of each calculation.' },
     { title: 'Buying traps', desc: 'Twelve common mistakes, from personal Pro accounts to forgotten credit caps, and what they cost.' },
@@ -84,7 +84,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'Que devient mon adresse e-mail ?',
-      a: "Elle sert à vous envoyer le PDF. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic.",
+      a: "Elle sert à vous envoyer le PDF. Tout autre envoi est annoncé sous le formulaire, avec le moyen de le refuser. Vous ne recevez la lettre Waimia que si vous cochez la case prévue à cet effet. Désinscription en un clic.",
     },
     {
       q: "À partir de combien de personnes Team coûte-t-il plus que Enterprise ?",
@@ -110,7 +110,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'What happens to my email address?',
-      a: 'It is used to send you the PDF. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click.',
+      a: 'It is used to send you the PDF. Any other email is announced under the form, with a way to decline it. You only receive the Waimia letter if you tick the box for it. Unsubscribe in one click.',
     },
     {
       q: "From how many people does Team cost more than Enterprise?",
