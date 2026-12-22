@@ -6,7 +6,7 @@ Date : 11/12/2026. Source du goal : `docs/state/29-goal-excellence-pages.md`. 
 
 | Source | Usage | Limite |
 | --- | --- | --- |
-| `src/lib/site-pages.generated.ts` | 377 routes, fichier source, sections des pages composables | Ce n'est pas le sitemap servi. Quatre défauts mesurés, corrigés ici (section 1.1). |
+| `src/lib/site-pages.generated.ts` | 377 routes au 11/12, fichier source, sections des pages composables | Ce n'est pas le sitemap servi. Quatre défauts mesurés, corrigés ici (section 1.1). |
 | `src/lib/section-usage.generated.ts` | usage réel des types de section | Contient des chemins qui n'existent plus (section 5.5). |
 | `src/content/**/*.json`, `src/pages/**` | titres, `seo.noindex`, ordre des `sections`, type du billet de blog | `body_sections` des billets : une seule section `editorial-prose`, sans ordre à mesurer. |
 | `src/lib/templates/*.ts`, `packages/ds-kernel/src/templates/` | modèles templates-as-data (séquences de slots) | Les conditions `when` des slots ne sont pas évaluées : nombre de sections inconnu pour les pages rendues par modèle. |
@@ -22,7 +22,7 @@ Le pack Drive du goal (P01 à P11, annexes, R1, R2) n'est pas relu ici : hors d
 
 La clé de chaque ligne est la route réellement servie. Le sitemap servi (GSC) a servi d'arbitre.
 
-1. **30 sous-services imbriqués** : le générateur compose la route avec le chemin du fichier (`/services/agents-ia/agent-support-client`), alors que Astro utilise le champ `slug` comme identifiant et sert `/services/agent-support-client` (les 26 routes plates concernées présentes dans le sitemap GSC). Le commentaire du générateur (`scripts/gen-site-pages.mjs:20-27`) décrit l'inverse.
+1. **30 sous-services imbriqués au 11/12** : le générateur compose la route avec le chemin du fichier (`/services/agents-ia/agent-support-client`), alors que Astro utilise le champ `slug` comme identifiant et sert `/services/agent-support-client` (les 26 routes plates concernées présentes dans le sitemap GSC). Le commentaire du générateur (`scripts/gen-site-pages.mjs:20-27`, fichier supprimé par la PR #384 le 12/12 ; ligne citée telle qu'au 11/12) décrit l'inverse.
 2. **6 routes fantômes** : fichiers `src/pages/**/_*.astro` (préfixe `_` ignoré par Astro), absents du sitemap : `/_audit-site-web-intelligent`, `/_expertise-claude`, `/demonstrations/_index`, `/equipe/_index`, `/ressources/diagnostics/_index`, `/secteurs/_index`.
 3. **17 routes absentes de site-pages** ajoutées depuis `src/content/` (dont 4 non servies, 301) : `/formations`, `/formations/agents-ia`, `/formations/automatisation`, `/formations/chatgpt`, `/formations/claude`, `/formations/claude-code`, `/formations/ia-entreprise`, `/formations/ia-hotellerie-restauration`, `/formations/make`, `/formations/n8n`, `/ressources/outils/score-maturite-ia`, `/services/integration-crm`, `/services/landing-page-google-ads`, `/services/maintenance-growth`, `/services/publicite-en-ligne`, `/services/relance-devis`, `/services/template-service-ref`.
 4. **Routes redirigées en 301** listées comme des pages : 38 lignes (sources : `src/data/depublished.ts` et `astro.config.mjs`, ligne citée dans chaque cellule). Elles gardent leur ligne avec la raison.
@@ -43,12 +43,12 @@ La clé de chaque ligne est la route réellement servie. Le sitemap servi (GSC) 
 | Mesure | Valeur |
 | --- | --- |
 | Routes dans `site-pages.generated.ts` | 377 |
-| Lignes du registre (routes corrigées, fantômes et redirigées comprises) | 396 (394 produites par l'annexe A, 2 ajoutées à la main, section 6) |
+| Lignes du registre (routes corrigées, fantômes et redirigées comprises) | 396 au 11/12 (394 produites par l'annexe A, 2 ajoutées à la main, section 6) ; 417 au 22/12/2026, commit `7eace139` (23 lignes ajoutées à la main depuis, section 6) |
 | Types de page (lignes du tableau 3, fantômes exclus) | 27 |
 | URL du sitemap servi (production, 11/12, 06:53 UTC) | 335 (0 absentes du registre) |
 | URL du sitemap du build de `main` e806be08 (11/12, commande B8) | 339 (0 absentes des lignes `oui` du registre ; les 335 de la production, plus 4 pages publiées le 11/12) |
 | Pages indexables : `oui` / `non` / `inconnu` | 339 / 57 / 0 (annexe A : 335 / 57 / 2 ; les 2 `inconnu` et les 2 guides ajoutés sont dans le sitemap du build, section 6) |
-| Dont `non` parce que non servies (fantômes + 301) | 44 |
+| Dont `non` parce que non servies (fantômes + 301) | 44 au 11/12 ; 45 au 22/12/2026, commit `7eace139` (`32-strategie.md`, section 0) |
 | Pages en top 10 GSC (définition ci-dessus) | 20 (19 indexables) ; 108 pages ont une position moyenne ≤ 10 |
 | Pages indexables sans requête cible | 124 sur 335 (liste de production, B4) ; 126 sur 339 (sitemap du build, B8) |
 | Requêtes de `keywords.json` ciblant plusieurs pages | 0 (exact) ; 3 groupes après normalisation ; 4 requêtes à cannibalisation observée dans GSC |
@@ -122,7 +122,7 @@ Types composables de moins de 5 pages (pas de suite de référence ; suites dis
 
 ## 4. Pages
 
-396 lignes, une par route, triées par type puis par route (394 produites par l'annexe A, 2 ajoutées à la main, section 6). Colonnes : **Indexable** (voir 1.2) ; **Google** = état d'indexation du 11/12 (« hors liste » = URL absente du sitemap inspecté) ; **Sections** = longueur du tableau JSON ; **État** : `à juger` pour toutes ; les mentions ajoutées sont des faits mesurés (non servie, ordre atypique, top 10). Le rôle (conversion, notoriété, ou « - » hors funnel) est celui de la table 1.3 de `32-strategie.md`, selon sa règle (29- section 11) ; c'est une décision, pas une mesure.
+417 lignes au 22/12/2026, commit `7eace139` (396 le 11/12), une par route, triées par type puis par route (394 produites par l'annexe A, 23 ajoutées à la main, section 6). Colonnes : **Indexable** (voir 1.2) ; **Google** = état d'indexation du 11/12 (« hors liste » = URL absente du sitemap inspecté) ; **Sections** = longueur du tableau JSON ; **État** : `à juger` pour toutes ; les mentions ajoutées sont des faits mesurés (non servie, ordre atypique, top 10). Le rôle (conversion, notoriété, ou « - » hors funnel) est celui de la table 1.3 de `32-strategie.md`, selon sa règle (29- section 11) ; c'est une décision, pas une mesure.
 
 ### 4.1 accueil (1)
 
@@ -810,7 +810,7 @@ Requêtes les plus servies par plusieurs pages (impressions cumulées sur 28 jou
 
 ### 5.4 Sections du catalogue jamais utilisées
 
-Catalogue : 225 dossiers dans `src/sections/`. Deux instruments de genres différents :
+Catalogue au 11/12 : 225 dossiers dans `src/sections/` (167 au 22/12/2026, commit `7eace139` : 59 types retirés par la PR #385, `project-estimator` ajouté). Deux instruments de genres différents :
 
 1. `REAL_SECTION_USAGE` (usage dérivé des JSON de contenu et des consommateurs déclarés) : **109 types ont `count > 0`**, 116 sont à zéro ou absents (`usage_pos`).
 2. Recherche du motif strict `type: 'x'` / `"type": "x"` dans le code consommateur (contenu, modèles, données de pages, routes, gabarits ; hors définitions du catalogue, manifestes, registres, recettes et fichiers générés) : 28 types absents du premier instrument y apparaissent (modèles `sector.ts`, `case-study.ts`, `landing.ts`, pages bespoke et données `*-sections.ts`).
@@ -927,7 +927,7 @@ Pages vues par GSC sur 28 jours et absentes du registre : 3 (`gsc_pages_unmatch
 
 ### 5.8 Autres faits utiles à la stratégie
 
-- **Pas de version EN servie** : `astro.config.mjs:160` déclare un site monolingue FR (« le miroir /en n'existe pas : /en répond 404 ») et `src/pages/` n'a aucun dossier `en/`. Les JSON portent pourtant des champs `*_en`. Les critères « hreflang FR/EN » et « FR et EN complets » de la grille (section 2 du goal) n'ont donc pas de page EN à juger tant que cette décision n'est pas levée (commande B6).
+- **Pas de version EN servie** : `astro.config.mjs:132` déclare un site monolingue FR (« le miroir /en n'existe pas : /en répond 404 ») et `src/pages/` n'a aucun dossier `en/`. Les JSON portent pourtant des champs `*_en`. Les critères « hreflang FR/EN » et « FR et EN complets » de la grille (section 2 du goal) n'ont donc pas de page EN à juger tant que cette décision n'est pas levée (commande B6).
 - **Pages noindex dans la source** : 31 (`seo.noindex = true`) : `/blog/automatisation-processus-metiers-pme`, `/blog/chatbot-rh-pme`, `/blog/chatgpt-shopping-e-commerce`, `/blog/claude-extension-chrome`, `/blog/claude-for-manufacturing-pme`, `/blog/claude-max-ou-team-petite-equipe`, `/blog/ia-artisan-batiment`, `/blog/ia-e-commercant`, `/blog/ia-pme-industrielle`, `/blog/ia-rh-pme`, `/blog/ia-sav-pme`, `/blog/landing-page-qui-convertit-methode-2026`, `/blog/webflow-vs-wordpress-vs-site-code-ia-2026`, `/blog/workflow-ia-exemples-pme`, `/demonstrations/site-web-intelligent`, `/lp/hub`, `/lp/implementation-ia`, `/lp/logiciel-metier`, `/lp/site-web-intelligent`, `/lp/systeme-acquisition`, `/lp/systeme-ia-marketing`, `/lp/visibilite-google-ia`, `/ressources/guides/ai-act-pme-calendrier`, `/ressources/guides/claude-finance-pme`, `/ressources/guides/claude-tpe`, `/ressources/guides/combien-coute-un-agent-ia-pme`, `/ressources/guides/deepseek`, `/ressources/guides/grok`, `/ressources/outils/score-maturite-ia`, `/secteurs/agence`, `/services/template-service-ref`.
 - **Pages hors sitemap sans raison trouvée** (`inconnu`) : 2 selon l'annexe A : `/blog/gemini-agent-minis-workspace-pme`, `/blog/questionnaire-securite-portail-achat` ; absentes de la liste de production de 06:53. Raison trouvée ensuite : publication plus récente que la liste ; les deux sont dans le sitemap du build de `main` e806be08 (B8) et leur ligne de la section 4 est passée à `oui` à la main (section 6).
 - **Concentration des requêtes** : pages visées par le plus de requêtes : `/services/consultant-ia-claude` (14), `/` (13), `/services/systemes-operationnels-ia` (11), `/ressources/guides/claude-fonctionnalites-pme` (11), `/services/agents-ia` (10), `/services/agent-support-client` (9).
