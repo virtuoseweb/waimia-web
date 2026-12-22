@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · « Modèle de cahier des charges d'une application métier » : une grande commode à tiroirs dont deux sont tirés, un plan roulé appuyé contre elle ; un homme déploie le plan et vérifie. Subject = la commode.
+       Hero (multiply sur paper) : fond crème, aucun aplat ne touche les bords. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{shadow}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{shadow}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+    </g>
+    <g id="woman">
+      <circle cx="0" cy="-90" r="7" fill="{{shadow}}"/>
+      <circle cx="-5" cy="-96" r="5" fill="{{shadow}}"/>
+      <path d="M-8 -81 Q0 -85 8 -81 L9 -52 L-9 -52 Z" fill="{{shadow}}"/>
+      <path d="M-10 -53 L10 -53 L8 -24 L-8 -24 Z" fill="{{shadow}}"/>
+      <rect x="-6" y="-25" width="4" height="23" fill="{{shadow}}"/>
+      <rect x="2" y="-25" width="4" height="23" fill="{{shadow}}"/>
+    </g>
+  </defs>
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <ellipse cx="880" cy="508" rx="420" ry="20" fill="{{ground}}"/>
+  <rect x="740" y="190" width="388" height="290" fill="{{subject}}"/>
+  <rect x="728" y="178" width="412" height="20" fill="{{deep}}"/>
+  <rect x="760" y="210" width="106" height="56" fill="{{shape}}"/><rect x="798" y="232" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="878" y="210" width="106" height="56" fill="{{shape}}"/><rect x="916" y="232" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="996" y="210" width="106" height="56" fill="{{shape}}"/><rect x="1034" y="232" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="760" y="276" width="106" height="56" fill="{{shape}}"/><rect x="798" y="298" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="878" y="276" width="106" height="56" fill="{{shape}}"/><rect x="916" y="298" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="996" y="276" width="106" height="56" fill="{{shape}}"/><rect x="1034" y="298" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="760" y="342" width="106" height="56" fill="{{shape}}"/><rect x="798" y="364" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="878" y="342" width="106" height="56" fill="{{shape}}"/><rect x="916" y="364" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="996" y="342" width="106" height="56" fill="{{shape}}"/><rect x="1034" y="364" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="760" y="408" width="106" height="56" fill="{{shape}}"/><rect x="798" y="430" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="878" y="408" width="106" height="56" fill="{{shape}}"/><rect x="916" y="430" width="30" height="8" rx="4" fill="{{deep}}"/><rect x="996" y="408" width="106" height="56" fill="{{shape}}"/><rect x="1034" y="430" width="30" height="8" rx="4" fill="{{deep}}"/>
+  <rect x="768" y="264" width="106" height="56" fill="{{detail}}" transform="translate(-34 8)"/>
+  <rect x="1000" y="396" width="106" height="56" fill="{{detail}}" transform="translate(34 14)"/>
+  <rect x="760" y="480" width="22" height="26" fill="{{deep}}"/><rect x="1086" y="480" width="22" height="26" fill="{{deep}}"/>
+  <!-- Plan roulé -->
+  <path d="M1230 480 L1210 250 L1264 246 L1280 480 Z" fill="{{pale}}" stroke="{{shadow}}" stroke-width="5"/>
+  <ellipse cx="1237" cy="248" rx="27" ry="9" fill="{{light}}" stroke="{{shadow}}" stroke-width="5"/>
+  <g stroke="{{deep}}" stroke-width="2"><path d="M1216 300 L1272 296 M1220 350 L1275 346 M1224 400 L1277 396 M1228 450 L1279 446"/></g>
+  <!-- Homme et feuille -->
+  <use href="#man" transform="translate(600 500) scale(2.1)"/>
+  <path d="M624 400 L690 368 L716 420 L650 450 Z" fill="{{light}}" stroke="{{shadow}}" stroke-width="4"/>
+  <path d="M660 392 L690 380 M666 410 L696 398" stroke="{{deep}}" stroke-width="3"/>
+</svg>

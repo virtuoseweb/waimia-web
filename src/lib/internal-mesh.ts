@@ -289,6 +289,12 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/outils/pack-skills-claude-pme': { label_fr: 'Pack de 8 skills Claude pour PME', label_en: 'Pack of 8 Claude skills for SMBs', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/claude-plugins-entreprise': { label_fr: 'Guide des plugins Claude en entreprise', label_en: 'Claude plugins for business guide', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/outils/kit-conformite-claude-entreprise': { label_fr: 'Kit conformité Claude en entreprise', label_en: 'Claude compliance kit for business', kind: 'guide', topics: ['claude', 'conformite'] },
+  '/ressources/outils/grille-cadrage-agent-ia': { label_fr: "Grille de cadrage d'un premier agent IA (PDF)", label_en: "Scoping grid for a first AI agent (PDF)", kind: 'guide', topics: ['agents', 'conseil'] },
+  '/ressources/outils/modele-cahier-des-charges-application-metier': { label_fr: "Modèle de cahier des charges d'une application métier (PDF)", label_en: "Business app specification template (PDF)", kind: 'guide', topics: ['applications', 'conseil'] },
+  '/ressources/outils/checklist-systeme-commercial-automatise': { label_fr: "Checklist d'un système commercial automatisé (PDF)", label_en: "Automated sales system checklist (PDF)", kind: 'guide', topics: ['commercial', 'conseil'] },
+  '/ressources/outils/modele-tableau-de-bord-pme': { label_fr: "Modèle de tableau de bord PME (PDF)", label_en: "SMB dashboard template (PDF)", kind: 'guide', topics: ['donnees', 'conseil'] },
+  '/ressources/outils/plan-montee-en-competence-ia-equipe': { label_fr: "Plan de montée en compétence IA d'une équipe (PDF)", label_en: "AI upskilling plan for a team (PDF)", kind: 'guide', topics: ['formation', 'conseil'] },
+  '/ressources/outils/grille-audit-visibilite-ia-geo': { label_fr: "Grille d'audit de visibilité dans les moteurs IA (PDF)", label_en: "AI search visibility audit grid (PDF)", kind: 'guide', topics: ['acquisition', 'web'] },
   '/ressources/guides/claude-code-entreprise': { label_fr: 'Guide Claude Code en entreprise', label_en: 'Claude Code for business guide', kind: 'guide', topics: ['claude', 'applications', 'formation'] },
   '/ressources/guides/claude-design': { label_fr: 'Claude Design en PME : usages et limites', label_en: 'Claude Design for SMBs: uses and limits', kind: 'guide', topics: ['claude', 'applications'] },
   '/cas-clients/inbound-value': { label_fr: 'Cas client : Inbound Value', label_en: 'Case: Inbound Value', kind: 'cas-client', topics: ['agents', 'claude'] },
@@ -1203,7 +1209,7 @@ type TunnelSection = { type: string; background?: string };
  * Tunnel de silo d'un GUIDE ou d'un COMPARATIF (route `ressources/guides|comparatifs`) : renvoie
  * les sections avec, juste avant la première section de fin,
  *   · un appel vers la page de service du silo (`cta-band`), SEULEMENT si aucune section ne la lie ;
- *   · la ressource gratuite du silo (`SILOS[silo].magnet`, via resolveEssayLead), SEULEMENT si la
+ *   · la ressource gratuite du silo (`SILOS[silo].leadMagnet`, via resolveEssayLead), SEULEMENT si la
  *     page n'a ni `lead-capture-band` ni `cta-final` pointant vers /ressources/outils|diagnostics.
  * Silo inconnu, page déjà complète ou page de service absente : sections rendues telles quelles.
  * Le guide pilier et l'audit viennent du maillage (meshForPath) et de la bande de fin.
@@ -1236,7 +1242,7 @@ export function injectTunnel<T extends TunnelSection>(sections: T[], silo: strin
     } as TunnelSection);
   }
   if (!hasResource) {
-    const lead = resolveEssayLead(SILOS[topic].magnet, `${self} (tunnel du silo ${silo})`);
+    const lead = resolveEssayLead(SILOS[topic].leadMagnet, `${self} (tunnel du silo ${silo})`);
     added.push({ ...lead, background: flip(), ...(lead.type === 'lead-capture-band' ? { variant: 'band' as const } : {}) } as TunnelSection);
   }
   return added.length === 0 ? sections : [...sections.slice(0, at), ...(added as T[]), ...sections.slice(at)];

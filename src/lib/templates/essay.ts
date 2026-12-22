@@ -138,10 +138,10 @@ export function resolveEssayLead(slug: string, articleId: string): EssayLeadSect
 
 /**
  * Ressource gratuite d'un article : `lead_magnet` déclaré (prioritaire), sinon celle de son
- * silo (`SILOS[category].magnet`). Tout article porte donc une ressource en fin de corps.
+ * silo (`SILOS[category].leadMagnet`). Tout article porte donc une ressource en fin de corps.
  */
 export function essayLeadSlug(data: Pick<EssayData, 'lead_magnet' | 'category'>): string | undefined {
-  return data.lead_magnet ?? (data.category && data.category in SILOS ? SILOS[data.category as Silo].magnet : undefined);
+  return data.lead_magnet ?? (data.category && data.category in SILOS ? SILOS[data.category as Silo].leadMagnet : undefined);
 }
 
 /** Kicker éditorial « § Blog · <libellé du silo> ». */
