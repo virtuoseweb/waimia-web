@@ -118,6 +118,10 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   '/secteurs/industrie': '/secteurs/industrie-logistique',
   '/blog/ia-pme-industrielle': '/secteurs/industrie-logistique',
   '/blog/claude-for-manufacturing-pme': '/secteurs/industrie-logistique',
+  // Fusion W52 (21 décembre 2026, règles 4.1-3 et 4.3 du runbook SEO) : les deux comparatifs visaient le même
+  // choix, aucun n'était exploré par Google (« détectée » depuis octobre) ; colonne Zapier, hébergement et
+  // verdict versés dans n8n-vs-make, qui recevait 11 liens internes contre 2. Fichier conservé (noindex).
+  '/ressources/comparatifs/n8n-vs-make-vs-zapier': '/ressources/comparatifs/n8n-vs-make',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */

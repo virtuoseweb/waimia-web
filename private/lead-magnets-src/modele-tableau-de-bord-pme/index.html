@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Modèle de tableau de bord PME · Waimia</title>
+<style>
+  @font-face { font-family: "Instrument Serif"; src: url("../../../public/fonts/instrument-serif-regular.woff2") format("woff2"); font-style: normal; }
+  @font-face { font-family: "Instrument Serif"; src: url("../../../public/fonts/instrument-serif-italic.woff2") format("woff2"); font-style: italic; }
+  @font-face { font-family: "Inter Tight"; src: url("../../../public/fonts/inter-tight-regular.woff2") format("woff2"); font-style: normal; font-weight: 100 900; }
+  @font-face { font-family: "Inter Tight"; src: url("../../../public/fonts/inter-tight-italic.woff2") format("woff2"); font-style: italic; font-weight: 100 900; }
+  @font-face { font-family: "JetBrains Mono"; src: url("../../../public/fonts/jetbrains-mono-regular.woff2") format("woff2"); }
+
+
+  :root {
+    --paper: #F6F1E8; --paper-2: #EFE9DD; --paper-3: #E6E0D0;
+    --ink: #0C0B09; --ink-2: #1A1814; --muted: #6B6560;
+    --accent: #C94F2E; --accent-sur-clair: #A83D20;
+    --rule: rgba(12, 11, 9, 0.14);
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  body { margin: 0; font-family: "Inter Tight", system-ui, sans-serif; font-size: 10pt; line-height: 1.48; color: var(--ink); background: #fff; hyphens: auto; }
+  h1, h2, h3 { font-family: "Instrument Serif", Georgia, serif; font-weight: 400; line-height: 1.1; margin: 0; hyphens: none; }
+  h1 { font-size: 42pt; letter-spacing: -0.01em; }
+  h2 { font-size: 24pt; margin-bottom: 8pt; break-after: avoid; }
+  h3 { font-size: 14pt; margin: 12pt 0 4pt; break-after: avoid; }
+  h1 i, h2 i { color: var(--accent); }
+  p { margin: 0 0 6.5pt; }
+  ul, ol { margin: 0 0 8pt; padding-left: 15pt; }
+  li { margin-bottom: 2.5pt; }
+  strong { font-weight: 600; }
+  .mono { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; }
+  .kicker { font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.8pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-sur-clair); margin-bottom: 5pt; }
+  .page { break-before: page; }
+  .lede { font-size: 11pt; color: var(--ink-2); }
+  .muted { color: var(--muted); }
+  .small { font-size: 8.6pt; }
+  figure { margin: 6pt 0 10pt; }
+  figure img { width: 100%; display: block; border-radius: 3pt; }
+  figure.slim { width: 74%; margin: 4pt auto 0; }
+  th, td:first-child, h1, h2, h3 { hyphens: manual; }
+  .box { background: var(--paper); border-left: 3pt solid var(--accent); padding: 7pt 10pt; margin: 7pt 0 9pt; break-inside: avoid; }
+  .box p:last-child, .box ul:last-child, .box ol:last-child { margin-bottom: 0; }
+  .warn { background: var(--paper-2); border-left-color: var(--ink); }
+  table { width: 100%; border-collapse: collapse; margin: 5pt 0 9pt; font-size: 8.8pt; line-height: 1.38; }
+  tr { break-inside: avoid; }
+  th { text-align: left; font-weight: 600; background: var(--paper-2); }
+  th, td { padding: 4.5pt 6pt; border-bottom: 1px solid var(--rule); vertical-align: top; }
+  td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14pt; }
+  .keep { break-inside: avoid; }
+
+  /* Formules */
+  .calc { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; line-height: 1.6; background: var(--ink); color: var(--paper); padding: 8pt 11pt; border-radius: 4pt; margin: 5pt 0 8pt; break-inside: avoid; }
+  .calc b { color: #D96A47; font-weight: 400; }
+  .scenario { border-top: 2px solid var(--ink); padding-top: 7pt; margin-top: 12pt; break-inside: avoid; }
+  .scenario h3 { margin-top: 0; }
+  .tag { display: inline-block; font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.2pt; letter-spacing: 0.06em; text-transform: uppercase; background: var(--paper-2); padding: 1.5pt 5pt; border-radius: 2pt; margin-right: 4pt; }
+
+  /* Listes numérotées et cases */
+  .steps { list-style: none; padding: 0; counter-reset: s; }
+  .steps > li { counter-increment: s; position: relative; padding: 5pt 0 5pt 26pt; border-bottom: 1px solid var(--rule); break-inside: avoid; margin: 0; }
+  .steps > li::before { content: counter(s, decimal-leading-zero); position: absolute; left: 0; top: 5pt; font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.4pt; color: var(--accent-sur-clair); }
+  .check { list-style: none; padding-left: 0; }
+  .check li { padding-left: 14pt; position: relative; break-inside: avoid; }
+  .check li::before { content: "\2610"; position: absolute; left: 0; color: var(--accent); }
+  .pitfall { break-inside: avoid; padding: 5pt 0 5pt 0; border-bottom: 1px solid var(--rule); }
+  .pitfall b { display: block; font-weight: 600; }
+
+  /* Couverture */
+  .cover { height: 258mm; display: flex; flex-direction: column; justify-content: space-between; }
+  .cover .brand { font-family: "JetBrains Mono", Menlo, monospace; font-size: 9pt; letter-spacing: 0.1em; text-transform: uppercase; }
+  .cover .sub { font-size: 13pt; color: var(--ink-2); max-width: 150mm; margin-top: 12pt; }
+  .cover .meta { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10pt; font-size: 9pt; border-top: 1px solid var(--ink); padding-top: 8pt; }
+  .cover .meta b { display: block; font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.5pt; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-sur-clair); font-weight: 400; }
+  .toc { list-style: none; padding: 0; margin-top: 8pt; }
+  .toc li { display: flex; justify-content: space-between; gap: 10pt; border-bottom: 1px dotted var(--rule); padding: 5pt 0; font-size: 10.6pt; margin: 0; }
+  .toc li span:last-child { font-family: "JetBrains Mono", Menlo, monospace; font-size: 8.6pt; color: var(--muted); }
+  .end { background: var(--ink); color: var(--paper); padding: 14pt 16pt; border-radius: 4pt; break-inside: avoid; }
+  .end h2 { color: var(--paper); }
+  .end a { color: #D96A47; }
+  .end, .end p { hyphens: manual; }
+  a { color: var(--accent-sur-clair); text-decoration: none; }
+
+  td.fill { height: 24pt; border-bottom: 1px solid #A39B8C; }
+  .fillbox { border: 1px solid var(--ink); min-height: 40pt; padding: 4pt 6pt; margin: 4pt 0 8pt; break-inside: avoid; }
+  .fillbox b { font-family: "JetBrains Mono", Menlo, monospace; font-size: 7.4pt; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent-sur-clair); font-weight: 400; display: block; }
+
+</style>
+</head>
+<body>
+
+<section class="cover">
+  <div><div class="brand">Waimia · Modèle de tableau de bord · Décembre 2026</div></div>
+  <div>
+    <div class="kicker">Pour dirigeants et responsables de PME</div>
+    <h1>Modèle de <i>tableau de bord</i> pour PME</h1>
+    <p class="sub">Une fiche par indicateur, sept indicateurs de départ avec leur formule, leur source et leur fréquence, les définitions communes et un calendrier de lecture.</p>
+  </div>
+  <div class="meta">
+    <div><b>Pour qui</b>Dirigeants et responsables de PME, de 10 à 250 personnes</div>
+    <div><b>Durée</b>À remplir en une séance de travail, avec les personnes concernées</div>
+    <div><b>Auteur</b>Simon Beros, Waimia, studio IA pour PME · waimia.com</div>
+  </div>
+</section>
+
+<section class="page">
+  <div class="kicker">Sommaire</div>
+  <h2>Ce que contient ce document</h2>
+  <ol class="toc"><li><span>1. Comment utiliser ce modèle</span><span>p. 2</span></li><li><span>2. La fiche d'un indicateur</span><span>p. 3</span></li><li><span>3. Les sept indicateurs de départ</span><span>p. 4</span></li><li><span>4. Les définitions communes</span><span>p. 5</span></li><li><span>5. Rythme, responsables et premier écran</span><span>p. 6</span></li></ol>
+
+  <div class="kicker" style="margin-top:14pt">Chapitre 1</div>
+  <h2>Comment utiliser ce modèle</h2>
+  <p class="lede">Il manque rarement des données dans une PME. Elles vivent dans des outils qui ne les comptent pas de la même façon, et la réunion de direction tourne à l'enquête sur le bon chiffre.</p>
+  <p>Un tableau de bord de PME est un jeu restreint d'indicateurs, regardés à rythme fixe, dont chacun a une formule écrite, une source désignée, un responsable et une décision attachée. Ce modèle est ce jeu, à remplir sur papier, avant de brancher quoi que ce soit&nbsp;: une fiche par indicateur, sept indicateurs de départ, un calendrier de lecture.</p>
+  <ol>
+    <li><strong>Remplissez d'abord une seule fiche,</strong> celle de l'indicateur qui vous coûte le plus de réunions.</li>
+    <li><strong>Écrivez les définitions communes</strong> (chapitre 4)&nbsp;: ce qu'est un client, une vente, un devis gagné.</li>
+    <li><strong>Choisissez sept indicateurs au plus</strong> dans le chapitre 3, et retirez ceux qui ne changent aucune décision.</li>
+    <li><strong>Fixez le rythme de lecture</strong> et la personne qui présente chaque chiffre (chapitre 5).</li>
+    <li><strong>Seulement ensuite,</strong> regardez l'outil&nbsp;: tableur, outil de visualisation ou écran sur mesure.</li>
+  </ol>
+  <div class="box warn">
+    <p><strong>Deux étiquettes dans le document.</strong></p>
+    <ul>
+      <li><span class="tag">Source</span> le point s'appuie sur une documentation publique, citée en fin de document.</li>
+      <li><span class="tag">Pratique</span> le point est la pratique de Waimia, non mesurée. Les formules sont des définitions de travail à adapter à votre comptabilité&nbsp;: faites-les valider par votre expert-comptable.</li>
+    </ul>
+  </div>
+  <h3>Ce que ce modèle ne fait pas</h3>
+  <ul>
+    <li>Il ne réconcilie pas vos sources&nbsp;: relier la facturation, le CRM et la comptabilité est un autre chantier. Ici, on décide ce qu'on mesure.</li>
+    <li>Il ne donne aucune valeur de référence de marché&nbsp;: vos seuils viennent de vos propres relevés.</li>
+  </ul>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 2</div>
+  <h2>La fiche d'un indicateur</h2>
+  <p class="lede">Un indicateur sans fiche est un chiffre que chacun lit à sa façon. La fiche tient en huit lignes. Remplissez-en une, puis recopiez le gabarit pour les autres.</p>
+  <table>
+    <thead><tr><th style="width:26%">Ligne</th><th style="width:34%">Ce qu'il faut écrire</th><th style="width:40%">Votre fiche</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Nom</strong></td><td>Un nom que toute l'équipe comprend.</td><td class="fill"></td></tr>
+      <tr><td><strong>Décision éclairée</strong></td><td>Ce qu'on fait si le chiffre monte, s'il baisse. Sans décision, l'indicateur sort de l'écran.</td><td class="fill"></td></tr>
+      <tr><td><strong>Formule</strong></td><td>Numérateur, dénominateur, période, unité. Écrite, pas sous-entendue.</td><td class="fill"></td></tr>
+      <tr><td><strong>Source</strong></td><td>Un seul outil de référence, avec le nom du rapport ou de l'export.</td><td class="fill"></td></tr>
+      <tr><td><strong>Rythme</strong></td><td>Chaque semaine, chaque mois, chaque trimestre. Un seul.</td><td class="fill"></td></tr>
+      <tr><td><strong>Responsable</strong></td><td>La personne qui présente le chiffre et répond à «&nbsp;d'où vient-il&nbsp;?&nbsp;».</td><td class="fill"></td></tr>
+      <tr><td><strong>Seuil d'alerte</strong></td><td>La valeur qui déclenche une discussion, fixée à partir de vos relevés.</td><td class="fill"></td></tr>
+      <tr><td><strong>Limite connue</strong></td><td>Ce que le chiffre ne dit pas&nbsp;: retard de saisie, exclusions, cas particuliers.</td><td class="fill"></td></tr>
+    </tbody>
+  </table>
+  <div class="box">
+    <p><strong>La règle d'élagage.</strong> Ce qui ne change aucune décision sort de l'écran&nbsp;: audience, abonnés, impressions. Un chiffre d'activité ne vaut que couplé à un chiffre de résultat. <span class="tag">Pratique</span></p>
+  </div>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 3</div>
+  <h2>Les sept indicateurs de départ</h2>
+  <p class="lede">Un tableau de bord utile tient sur un écran&nbsp;: sept chiffres regardés chaque semaine, qui changent une décision. Ce sont les sept que je mettrais en premier dans n'importe quelle PME. Écrivez la formule de chacun avant de chercher l'outil&nbsp;: c'est elle qui rend deux sources comparables.</p>
+  <table>
+    <thead><tr><th style="width:18%">Indicateur</th><th style="width:38%">Formule à écrire</th><th style="width:16%">Où il vit</th><th style="width:28%">Décision qu'il éclaire</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Pipeline commercial</strong></td><td>Montant des opportunités ouvertes, pondéré par la probabilité de signature de leur étape.</td><td>CRM</td><td>Faut-il prospecter davantage ce mois-ci&nbsp;?</td></tr>
+      <tr><td><strong>Coût d'acquisition client</strong></td><td>Dépenses d'acquisition de la période (publicité, temps commercial, outils), divisées par les nouveaux clients de la période.</td><td>Pub, CRM, compta</td><td>Quel canal garder, lequel couper&nbsp;?</td></tr>
+      <tr><td><strong>Marge par offre</strong></td><td>Chiffre d'affaires de l'offre moins ses coûts directs, divisé par son chiffre d'affaires.</td><td>Facturation, compta</td><td>Quelle offre pousser, laquelle réviser&nbsp;?</td></tr>
+      <tr><td><strong>Trésorerie prévisionnelle</strong></td><td>Trésorerie actuelle, plus les encaissements attendus, moins les décaissements prévus, à 30, 60 et 90 jours.</td><td>Compta, facturation</td><td>Peut-on investir ou embaucher&nbsp;?</td></tr>
+      <tr><td><strong>Délai de paiement moyen</strong></td><td>Moyenne des jours entre la date de facture et la date d'encaissement, sur les factures réglées.</td><td>Facturation</td><td>Faut-il relancer plus tôt, revoir les conditions&nbsp;?</td></tr>
+      <tr><td><strong>Taux de rétention</strong></td><td>Clients présents au début et à la fin de la période, divisés par les clients présents au début.</td><td>CRM, facturation</td><td>Faut-il investir dans le suivi des clients existants&nbsp;?</td></tr>
+      <tr><td><strong>Taux de conversion</strong></td><td>Clients signés divisés par les prospects qualifiés de la période.</td><td>CRM, site, formulaires</td><td>Où se perdent les prospects&nbsp;?</td></tr>
+    </tbody>
+  </table>
+  <p class="small muted">Ces formules sont des définitions de travail de Waimia, non mesurées sur votre activité. Adaptez-les à votre plan comptable, et fixez les périodes avec votre expert-comptable. <span class="tag">Pratique</span></p>
+  <p>Le pipeline est le seul indicateur tourné vers l'avenir de cette liste, et le plus négligé quand le CRM est mal tenu. Si votre CRM n'est pas fiable, remettez-le en état avant de bâtir un écran dessus.</p>
+  <div class="box warn">
+    <p><strong>Ne le faites pas si</strong> vous avez sept indicateurs mais aucun responsable. Un indicateur que personne ne défend reste un chiffre sur un écran. Nommez les responsables d'abord.</p>
+  </div>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 4</div>
+  <h2>Les définitions communes</h2>
+  <p class="lede">Faute de définition commune, «&nbsp;un client&nbsp;» ne veut pas dire la même chose dans le CRM, la facturation et le tableur.</p>
+  <p>Avant d'ajouter un graphique, tranchez ces définitions par écrit, avec les personnes qui saisissent. Une définition vaut pour toute l'entreprise, et elle se date quand elle change.</p>
+  <table>
+    <thead><tr><th style="width:24%">Terme</th><th style="width:44%">Question à trancher</th><th style="width:32%">Votre définition</th></tr></thead>
+    <tbody>
+      <tr><td><strong>Client</strong></td><td>Dès la première commande, dès la première facture, ou dès la première facture payée&nbsp;? Un client qui n'a pas commandé depuis longtemps en est-il encore un&nbsp;?</td><td class="fill"></td></tr>
+      <tr><td><strong>Prospect qualifié</strong></td><td>À partir de quel critère&nbsp;: un budget, un besoin daté, un interlocuteur décideur&nbsp;?</td><td class="fill"></td></tr>
+      <tr><td><strong>Vente</strong></td><td>À la signature du devis, à la commande, à la facturation ou à l'encaissement&nbsp;?</td><td class="fill"></td></tr>
+      <tr><td><strong>Période</strong></td><td>Mois civil, semaine ISO, trimestre fiscal&nbsp;? Les mêmes pour tous les indicateurs&nbsp;?</td><td class="fill"></td></tr>
+      <tr><td><strong>Offre</strong></td><td>Comment rattache-t-on une facture à une offre quand elle en mélange plusieurs&nbsp;?</td><td class="fill"></td></tr>
+    </tbody>
+  </table>
+  <h3>Cartographie des sources</h3>
+  <p>Le chiffre d'affaires sort de la facturation, le pipeline du CRM, la dépense publicitaire de Google et Meta, le trafic de Google Analytics 4, les coûts d'un export comptable. Listez vos sources, et pour chacune, qui la tient à jour.</p>
+  <table>
+    <thead><tr><th style="width:26%">Source (outil)</th><th style="width:30%">Ce qu'elle contient</th><th style="width:22%">Qui la tient</th><th style="width:22%">Export possible&nbsp;?</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+
+</section>
+
+<section class="page">
+
+  <div class="kicker">Chapitre 5</div>
+  <h2>Rythme, responsables et premier écran</h2>
+  <h3>Le calendrier de lecture</h3>
+  <table>
+    <thead><tr><th style="width:24%">Indicateur</th><th style="width:16%">Rythme</th><th style="width:24%">Qui le présente</th><th style="width:36%">Moment et lieu de la lecture</th></tr></thead>
+    <tbody><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr><tr><td class="fill"></td><td class="fill"></td><td class="fill"></td><td class="fill"></td></tr></tbody>
+  </table>
+  <div class="box">
+    <p><strong>Le rythme suit la décision, pas la disponibilité des données.</strong> Un chiffre qu'on ne peut pas faire bouger en une semaine n'a pas besoin d'être lu chaque semaine. Un chiffre qui se dégrade sans qu'on le voie, comme les encaissements, se lit plus souvent. <span class="tag">Pratique</span></p>
+  </div>
+  <h3>Du papier à l'écran</h3>
+  <ol class="steps">
+    <li><strong>Un tableur partagé suffit au début.</strong> Remplissez les sept chiffres à la main pendant quelques semaines&nbsp;: vous découvrirez quelles définitions ne tiennent pas.</li>
+    <li><strong>Branchez ensuite les sources</strong> une à une, en commençant par celle dont l'export est le plus propre. Comparez le chiffre automatique au chiffre saisi à la main.</li>
+    <li><strong>Gardez un chiffre de contrôle</strong>&nbsp;: un total que vous connaissez par ailleurs, qui doit toujours tomber juste.</li>
+    <li><strong>Ajoutez une explication par l'IA en dernier,</strong> une fois les chiffres fiables&nbsp;: un texte qui résume l'écart de la semaine, relu par le responsable de l'indicateur. Un résumé sur des chiffres faux est pire qu'un graphique muet.</li>
+  </ol>
+  <div class="fillbox"><b>Mon premier indicateur, ma source, la date de ma première lecture</b></div>
+
+</section>
+
+<section class="page">
+
+  <h3>Sources</h3>
+  <ul class="small">
+    <li>Guide Waimia «&nbsp;Tableau de bord de PME&nbsp;: quelles données suivre&nbsp;»&nbsp;: les sept indicateurs et la règle d'une formule, d'une source, d'un rythme et d'une décision par indicateur. Documentation Google Analytics 4 pour la mesure d'audience du site.</li>
+  </ul>
+  <p class="small muted">Les formules, les définitions et la règle d'élagage sont la lecture de Waimia, non mesurée sur votre activité. Aucune valeur de référence de marché n'est donnée.</p>
+
+  <div class="end" style="margin-top:16pt">
+    <div class="kicker" style="color:#D96A47">Waimia · studio IA pour PME</div>
+    <h2>Mettre vos chiffres d'accord avant de les afficher.</h2>
+    <p>L'audit de 45 minutes est gratuit et sans engagement. On remplit ensemble la fiche de votre premier indicateur, et on vous dit quelles sources relier en priorité. Si rien ne vaut le coup, on vous le dit.</p>
+    <p><strong>Réserver l'audit gratuit&nbsp;:</strong> <a href="https://waimia.com/audit-ia-pme">waimia.com/audit-ia-pme</a></p>
+  </div>
+</section>
+</body>
+</html>

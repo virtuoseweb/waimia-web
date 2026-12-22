@@ -6,7 +6,7 @@
   "description_en": "Claude plugins for business: skills, MCP connectors, official marketplaces, Team and Enterprise rollout, security and custom private plugins.",
   "slug": "claude-plugins-entreprise",
   "publishedAt": "2026-10-05",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-16T00:00:00.000Z",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -66,6 +66,16 @@
     {
       "name": "Anthropic, notes de version Claude",
       "url": "https://support.claude.com/en/articles/12138966-release-notes",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, « Salesforce in Claude is now generally available » (15 décembre 2026), lu le 16 décembre 2026",
+      "url": "https://claude.com/changelog/salesforce-in-claude-is-generally-available",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, aide Claude : « Set up Salesforce in Claude for your organization », lu le 16 décembre 2026",
+      "url": "https://support.claude.com/en/articles/16952184-set-up-salesforce-in-claude-for-your-organization",
       "type": "enterprise"
     }
   ],
@@ -351,8 +361,8 @@
           "kicker_en": "Source 01",
           "h3_fr": "Les quatre marketplaces d'Anthropic",
           "h3_en": "Anthropic's four marketplaces",
-          "body_fr": "Anthropic publie Knowledge Work, ajoutée par défaut, puis Financial Services, Legal et Life Sciences. Selon son aide, elles couvrent les ventes, la finance, le juridique, le marketing, les RH, l'ingénierie, le design, les opérations et la data. Ce sont des points de départ génériques : ils connaissent le métier, pas votre entreprise. Depuis le 15 septembre 2026, Anthropic propose aussi en bêta « Salesforce in Claude », un plugin qui amène comptes, opportunités et pipeline dans Claude avec 37 skills de vente prêts à l'emploi.",
-          "body_en": "Anthropic publishes Knowledge Work, added by default, then Financial Services, Legal and Life Sciences. Functions covered, per its help pages: sales, finance, legal, marketing, HR, engineering, design, operations and data. They are generic starting points: they know the trade, not your company. Since 15 September 2026, Anthropic has also offered 'Salesforce in Claude' in beta, a plugin that brings accounts, opportunities and pipeline into Claude with 37 ready-made sales skills.",
+          "body_fr": "Anthropic publie Knowledge Work, ajoutée par défaut, puis Financial Services, Legal et Life Sciences. Selon son aide, elles couvrent les ventes, la finance, le juridique, le marketing, les RH, l'ingénierie, le design, les opérations et la data. Ce sont des points de départ génériques : ils connaissent le métier, pas votre entreprise. Anthropic propose aussi « Salesforce in Claude », sorti de la bêta le 15 décembre 2026 pour les offres Team et Enterprise : un plugin construit par Salesforce qui amène comptes, opportunités et pipeline dans Claude, avec 37 skills de vente et, depuis cette date, des skills marketing, Revenue Cloud et B2B Commerce. Selon l'aide d'Anthropic, il demande côté Salesforce l'édition Enterprise ou supérieure avec des Flex Credits, et chaque salarié n'y voit que ce que ses droits Salesforce lui ouvrent.",
+          "body_en": "Anthropic publishes Knowledge Work, added by default, then Financial Services, Legal and Life Sciences. Functions covered, per its help pages: sales, finance, legal, marketing, HR, engineering, design, operations and data. They are generic starting points: they know the trade, not your company. Anthropic also offers 'Salesforce in Claude', out of beta since 15 December 2026 on Team and Enterprise plans: a plugin built by Salesforce that brings accounts, opportunities and pipeline into Claude, with 37 sales skills and, since that date, marketing, Revenue Cloud and B2B Commerce skills. Per Anthropic's help, it requires Salesforce Enterprise Edition or higher with Flex Credits, and each employee only sees what their Salesforce permissions allow.",
           "points": [
             {
               "label_fr": "Knowledge Work : présente par défaut",

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · « Grille d'audit de visibilité dans les moteurs IA » : une longue-vue sur son trépied pointée vers une petite maison lointaine, au sommet d'une colline ; un homme regarde dans l'oculaire. Subject = la longue-vue.
+       Hero (multiply sur paper) : fond crème, aucun aplat ne touche les bords. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{shadow}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{shadow}}"/>
+      <rect x="-11.5" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="2" y="-44" width="9.5" height="42" fill="{{shadow}}"/>
+      <rect x="-13" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+      <rect x="1.5" y="-3" width="11.5" height="3" rx="1.5" fill="{{shadow}}"/>
+    </g>
+    <g id="woman">
+      <circle cx="0" cy="-90" r="7" fill="{{shadow}}"/>
+      <circle cx="-5" cy="-96" r="5" fill="{{shadow}}"/>
+      <path d="M-8 -81 Q0 -85 8 -81 L9 -52 L-9 -52 Z" fill="{{shadow}}"/>
+      <path d="M-10 -53 L10 -53 L8 -24 L-8 -24 Z" fill="{{shadow}}"/>
+      <rect x="-6" y="-25" width="4" height="23" fill="{{shadow}}"/>
+      <rect x="2" y="-25" width="4" height="23" fill="{{shadow}}"/>
+    </g>
+  </defs>
+  <rect width="1456" height="624" fill="{{field}}"/>
+
+  <ellipse cx="840" cy="510" rx="420" ry="20" fill="{{ground}}"/>
+  <path d="M900 510 Q1080 360 1260 510 Z" fill="{{shape}}"/>
+  <g transform="translate(0 12)"><rect x="1124" y="388" width="62" height="40" fill="{{deep}}"/><path d="M1116 390 L1155 360 L1194 390 Z" fill="{{shadow}}"/>
+  <rect x="1146" y="404" width="16" height="24" fill="{{light}}"/><rect x="1166" y="398" width="12" height="12" fill="{{light}}"/></g>
+  <!-- Trépied -->
+  <path d="M770 360 L700 506 M770 360 L830 506 M770 360 L760 506" stroke="{{deep}}" stroke-width="10" stroke-linecap="round"/>
+  <!-- Tube -->
+  <path d="M690 336 L1000 262 L1010 304 L700 378 Z" fill="{{subject}}"/>
+  <path d="M960 270 L1040 251 L1048 287 L970 306 Z" fill="{{deep}}"/>
+  <rect x="672" y="332" width="30" height="50" rx="6" fill="{{shadow}}" transform="rotate(-13 687 357)"/>
+  <circle cx="1048" cy="270" r="18" fill="{{light}}"/>
+  <use href="#man" transform="translate(600 506) scale(2.1)"/>
+</svg>

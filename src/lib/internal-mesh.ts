@@ -162,7 +162,7 @@ const PAGES: Record<string, PageDef> = {
   '/services/automatisations': { label_fr: 'Automatisation des processus', label_en: 'Process automation', kind: 'service', topics: ['automatisation'] },
   '/services/automatisation-n8n': { label_fr: 'Agence n8n', label_en: 'n8n agency', kind: 'service', topics: ['automatisation'] },
   '/services/automatisation-make': { label_fr: 'Automatisation Make', label_en: 'Make automation', kind: 'service', topics: ['automatisation'] },
-  '/ressources/comparatifs/n8n-vs-make': { label_fr: 'n8n ou Make : le comparatif', label_en: 'n8n vs Make', kind: 'comparatif', topics: ['automatisation'] },
+  '/ressources/comparatifs/n8n-vs-make': { label_fr: 'n8n, Make ou Zapier : le comparatif', label_en: 'n8n vs Make vs Zapier', kind: 'comparatif', topics: ['automatisation'] },
   '/ressources/templates-n8n': { label_fr: 'Templates n8n : dix workflows à importer', label_en: 'n8n templates: ten workflows to import', kind: 'guide', topics: ['automatisation'] },
   '/ressources/guides/n8n-prix': { label_fr: 'n8n : prix et coût complet', label_en: 'n8n: pricing and full cost', kind: 'guide', topics: ['automatisation'] },
   '/ressources/guides/rpa-ou-agent-ia': { label_fr: 'RPA, API ou agent IA : comment choisir', label_en: 'RPA, API or AI agent: how to choose', kind: 'guide', topics: ['automatisation', 'agents'] },
@@ -177,6 +177,11 @@ const PAGES: Record<string, PageDef> = {
   '/cas-usages/finance-comptabilite': { label_fr: 'IA et automatisation de la comptabilité', label_en: 'AI and accounting automation', kind: 'cas-usage', topics: ['automatisation', 'donnees'] },
   '/cas-usages/rh': { label_fr: 'IA et automatisation des ressources humaines', label_en: 'AI and HR automation', kind: 'cas-usage', topics: ['automatisation', 'conformite'] },
   '/ressources/guides/taches-a-automatiser-pme': { label_fr: "Guide : quelles tâches automatiser d'abord", label_en: 'Guide: which tasks to automate first', kind: 'guide', topics: ['automatisation', 'conseil'] },
+  '/blog/data-act-changement-fournisseur-ia': { label_fr: 'Data Act : quitter un abonnement IA en 2027', label_en: 'Data Act: leaving an AI subscription in 2027', kind: 'article', topics: ['conformite', 'claude'] },
+  '/blog/mistral-5-nano-flash-pme': { label_fr: 'Mistral 5 Nano et Flash : prix, licence, données', label_en: 'Mistral 5 Nano and Flash: price, licence, data', kind: 'article', topics: ['conformite', 'claude'] },
+  '/blog/gemini-helium-pme': { label_fr: 'Gemini Helium : prix, PDF et factures', label_en: 'Gemini Helium: price, PDFs and invoices', kind: 'article', topics: ['automatisation', 'claude'] },
+  '/blog/google-workspace-agents-ia-mcp': { label_fr: 'Agents IA sur Gmail et Drive : la règle Google de 2027', label_en: 'AI agents on Gmail and Drive: Google\'s 2027 rule', kind: 'article', topics: ['agents', 'conformite'] },
+  '/blog/chatgpt-skydive-mac-entreprise': { label_fr: 'ChatGPT Skydive en PME : accès, prix, contrôle', label_en: 'ChatGPT Skydive for SMBs: access, cost, control', kind: 'article', topics: ['agents', 'conformite'] },
   '/ressources/guides/chatgpt-navigateur-cloud-entreprise': { label_fr: 'Navigateur cloud de ChatGPT en entreprise', label_en: 'ChatGPT cloud browser for business', kind: 'guide', topics: ['agents', 'conformite'] },
   '/blog/agent-ia-gratuit': { label_fr: 'Agent IA gratuit : cinq outils pour essayer', label_en: 'Free AI agent: five tools to try', kind: 'article', topics: ['agents'] },
   '/blog/agent-ia-vs-automatisation-classique-2026': { label_fr: 'Agent IA ou automatisation : choisir étape par étape', label_en: 'AI agent or automation: choosing step by step', kind: 'article', topics: ['agents', 'automatisation'] },
@@ -195,6 +200,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/comparatifs/hermes-agent-vs-openclaw': { label_fr: 'Hermes Agent ou OpenClaw', label_en: 'Hermes Agent or OpenClaw', kind: 'comparatif', topics: ['agents', 'automatisation'] },
   '/blog/agents-ia-toujours-actifs-pme': { label_fr: 'Agent IA toujours actif : propriétaire ou open source', label_en: 'Always-on AI agents: proprietary or open source', kind: 'article', topics: ['agents', 'claude'] },
   '/blog/gemini-agent-minis-workspace-pme': { label_fr: 'Gemini agent et minis dans Workspace : décider avant d\'activer', label_en: 'Gemini agent and minis in Workspace: decide before enabling', kind: 'article', topics: ['agents', 'conformite'] },
+  '/blog/claude-enterprise-auto-routeur-modeles': { label_fr: 'Claude Enterprise Auto : le routeur de modèles', label_en: 'Claude Enterprise Auto: the model router', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-design-standalone-fermeture-14-decembre-2026': { label_fr: "Claude Design : le site autonome ferme le 14 décembre 2026", label_en: "Claude Design: the standalone site closes on 14 December 2026", kind: 'article', topics: ['claude'] },
   '/blog/claude-duet-lancement-21-octobre-2026': { label_fr: "Claude Duet est lancé : ce qu'Anthropic a annoncé", label_en: "Claude Duet is launched: what Anthropic announced", kind: 'article', topics: ['claude', 'agents'] },
   '/blog/claude-duet-ou-claude-cowork': { label_fr: "Claude Duet ou Claude Cowork : la différence", label_en: "Claude Duet or Claude Cowork: the difference", kind: 'article', topics: ['claude', 'agents'] },
@@ -243,7 +249,6 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/guides/aides-financement-projet-ia': { label_fr: "Aides et financements d'un projet IA", label_en: 'Funding an AI project', kind: 'guide', topics: ['conseil', 'formation'] },
   '/ressources/guides/agent-sav-architecture': { label_fr: "Agent IA de service client : architecture et mesure", label_en: 'AI customer service agent: architecture and measurement', kind: 'guide', topics: ['agents', 'automatisation'] },
   '/blog/ia-zendesk-intercom-vs-assistant': { label_fr: 'IA de Zendesk ou Intercom, ou ChatGPT et Claude branchés', label_en: 'Zendesk or Intercom AI, or ChatGPT and Claude connected', kind: 'article', topics: ['agents', 'claude'] },
-  '/ressources/comparatifs/n8n-vs-make-vs-zapier': { label_fr: 'n8n, Make ou Zapier : le comparatif', label_en: 'n8n vs Make vs Zapier', kind: 'comparatif', topics: ['automatisation'] },
   '/blog/automatiser-relance-devis-n8n': { label_fr: 'Automatiser la relance de devis avec n8n', label_en: 'Automate quote follow-ups with n8n', kind: 'article', topics: ['automatisation', 'commercial'] },
   '/blog/veille-reglementaire-automatisee-pme': { label_fr: 'Veille réglementaire automatisée : flux, tri, décision', label_en: 'Automated regulatory monitoring: feeds, sorting, decision', kind: 'article', topics: ['automatisation', 'conformite'] },
   '/blog/trier-emails-entrant-claude-n8n': { label_fr: 'Trier ses e-mails avec Claude et n8n', label_en: 'Sort emails with Claude and n8n', kind: 'article', topics: ['automatisation', 'claude', 'agents'] },
@@ -270,6 +275,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/claude-code-gitlab-ci': { label_fr: 'Claude Code dans GitLab CI/CD : revue de code, clés et droits', label_en: 'Claude Code in GitLab CI/CD: code review, keys and permissions', kind: 'article', topics: ['claude', 'applications'] },
   '/blog/agent-de-code-ci-github-actions': { label_fr: 'Claude Code ou Codex dans GitHub Actions : agent de code en CI', label_en: 'Claude Code or Codex in GitHub Actions: a coding agent in CI', kind: 'article', topics: ['claude', 'applications'] },
   '/blog/claude-ship-pme': { label_fr: 'Claude Ship : laisser Claude approuver vos pull requests ?', label_en: 'Claude Ship: letting Claude approve your pull requests?', kind: 'article', topics: ['claude', 'applications'] },
+  '/blog/claude-opus-5-6-sonnet-5-6': { label_fr: 'Claude Opus 5.6 et Sonnet 5.6 : ce qui change en PME', label_en: 'Claude Opus 5.6 and Sonnet 5.6: what changes for an SMB', kind: 'article', topics: ['claude', 'automatisation'] },
   '/blog/claude-fable-5-2-mythos-5-2': { label_fr: 'Claude Fable 5.2 et Mythos 5.2 : ce qui change en PME', label_en: 'Claude Fable 5.2 and Mythos 5.2: what changes for an SMB', kind: 'article', topics: ['claude', 'conseil'] },
   '/ressources/guides/quel-modele-claude-choisir': { label_fr: 'Quel modèle Claude choisir : Opus, Sonnet ou Haiku', label_en: 'Which Claude model to choose: Opus, Sonnet or Haiku', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/claude-managed-agents': { label_fr: 'Claude Managed Agents : prix, limites et données', label_en: 'Claude Managed Agents: pricing, limits and data', kind: 'guide', topics: ['claude', 'agents'] },
@@ -283,6 +289,12 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/outils/pack-skills-claude-pme': { label_fr: 'Pack de 8 skills Claude pour PME', label_en: 'Pack of 8 Claude skills for SMBs', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/guides/claude-plugins-entreprise': { label_fr: 'Guide des plugins Claude en entreprise', label_en: 'Claude plugins for business guide', kind: 'guide', topics: ['claude', 'conseil'] },
   '/ressources/outils/kit-conformite-claude-entreprise': { label_fr: 'Kit conformité Claude en entreprise', label_en: 'Claude compliance kit for business', kind: 'guide', topics: ['claude', 'conformite'] },
+  '/ressources/outils/grille-cadrage-agent-ia': { label_fr: "Grille de cadrage d'un premier agent IA (PDF)", label_en: "Scoping grid for a first AI agent (PDF)", kind: 'guide', topics: ['agents', 'conseil'] },
+  '/ressources/outils/modele-cahier-des-charges-application-metier': { label_fr: "Modèle de cahier des charges d'une application métier (PDF)", label_en: "Business app specification template (PDF)", kind: 'guide', topics: ['applications', 'conseil'] },
+  '/ressources/outils/checklist-systeme-commercial-automatise': { label_fr: "Checklist d'un système commercial automatisé (PDF)", label_en: "Automated sales system checklist (PDF)", kind: 'guide', topics: ['commercial', 'conseil'] },
+  '/ressources/outils/modele-tableau-de-bord-pme': { label_fr: "Modèle de tableau de bord PME (PDF)", label_en: "SMB dashboard template (PDF)", kind: 'guide', topics: ['donnees', 'conseil'] },
+  '/ressources/outils/plan-montee-en-competence-ia-equipe': { label_fr: "Plan de montée en compétence IA d'une équipe (PDF)", label_en: "AI upskilling plan for a team (PDF)", kind: 'guide', topics: ['formation', 'conseil'] },
+  '/ressources/outils/grille-audit-visibilite-ia-geo': { label_fr: "Grille d'audit de visibilité dans les moteurs IA (PDF)", label_en: "AI search visibility audit grid (PDF)", kind: 'guide', topics: ['acquisition', 'web'] },
   '/ressources/guides/claude-code-entreprise': { label_fr: 'Guide Claude Code en entreprise', label_en: 'Claude Code for business guide', kind: 'guide', topics: ['claude', 'applications', 'formation'] },
   '/ressources/guides/claude-design': { label_fr: 'Claude Design en PME : usages et limites', label_en: 'Claude Design for SMBs: uses and limits', kind: 'guide', topics: ['claude', 'applications'] },
   '/cas-clients/inbound-value': { label_fr: 'Cas client : Inbound Value', label_en: 'Case: Inbound Value', kind: 'cas-client', topics: ['agents', 'claude'] },
@@ -440,6 +452,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-editeur-saas': { label_fr: 'IA pour éditeur SaaS : agents de code, support, sécurité', label_en: 'AI for SaaS vendors: coding agents, support', kind: 'article', topics: ['claude', 'applications'] },
   '/blog/ia-entreprise-de-proprete': { label_fr: "IA pour entreprise de propreté : appels d'offres, qualité, reprise", label_en: 'AI for cleaning companies: tenders, quality, takeover', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-esn': { label_fr: "IA pour ESN : appels d'offres, dossiers, staffing", label_en: 'AI for IT services firms: tenders, staffing', kind: 'article', topics: ['conseil', 'conformite'] },
+  '/blog/ia-agence-immobiliere': { label_fr: 'IA en agence immobilière : annonces, photos, locataires', label_en: 'AI for real estate agencies: listings, photos, tenants', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/claude-chatgpt-mistral-offres-equipe': { label_fr: 'Claude Team, ChatGPT Business ou Mistral Vibe Team : comparatif', label_en: 'Claude Team, ChatGPT Business or Mistral Vibe Team compared', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/claude-pro-vs-team': { label_fr: 'Claude Pro ou Team : lequel choisir', label_en: 'Claude Pro vs Team: which to choose', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/chatgpt-pro-ou-business-petite-equipe': { label_fr: 'ChatGPT Pro ou Business : coût pour 3 à 10 personnes', label_en: 'ChatGPT Pro or Business: cost for 3 to 10 people', kind: 'article', topics: ['conseil', 'claude'] },
@@ -1196,7 +1209,7 @@ type TunnelSection = { type: string; background?: string };
  * Tunnel de silo d'un GUIDE ou d'un COMPARATIF (route `ressources/guides|comparatifs`) : renvoie
  * les sections avec, juste avant la première section de fin,
  *   · un appel vers la page de service du silo (`cta-band`), SEULEMENT si aucune section ne la lie ;
- *   · la ressource gratuite du silo (`SILOS[silo].magnet`, via resolveEssayLead), SEULEMENT si la
+ *   · la ressource gratuite du silo (`SILOS[silo].leadMagnet`, via resolveEssayLead), SEULEMENT si la
  *     page n'a ni `lead-capture-band` ni `cta-final` pointant vers /ressources/outils|diagnostics.
  * Silo inconnu, page déjà complète ou page de service absente : sections rendues telles quelles.
  * Le guide pilier et l'audit viennent du maillage (meshForPath) et de la bande de fin.
@@ -1229,7 +1242,7 @@ export function injectTunnel<T extends TunnelSection>(sections: T[], silo: strin
     } as TunnelSection);
   }
   if (!hasResource) {
-    const lead = resolveEssayLead(SILOS[topic].magnet, `${self} (tunnel du silo ${silo})`);
+    const lead = resolveEssayLead(SILOS[topic].leadMagnet, `${self} (tunnel du silo ${silo})`);
     added.push({ ...lead, background: flip(), ...(lead.type === 'lead-capture-band' ? { variant: 'band' as const } : {}) } as TunnelSection);
   }
   return added.length === 0 ? sections : [...sections.slice(0, at), ...(added as T[]), ...sections.slice(at)];

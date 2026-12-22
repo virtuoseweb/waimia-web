@@ -1,7 +1,12 @@
 {
-  "generatedAt": "2026-12-14T08:45:23.741Z",
-  "competitorsInError": [],
-  "totalNew": 0,
+  "generatedAt": "2026-12-20T22:34:31.412Z",
+  "competitorsInError": [
+    {
+      "domain": "subti.ai",
+      "error": "HTTP 503 sur https://subti.ai/sitemap.xml"
+    }
+  ],
+  "totalNew": 10,
   "competitors": [
     {
       "domain": "kayro.ai",
@@ -31,13 +36,8 @@
       "domain": "subti.ai",
       "role": "marche",
       "sitemap": "https://subti.ai/sitemap.xml",
-      "ok": true,
-      "urlCount": 14,
-      "baseline": false,
-      "newCount": 0,
-      "newUrls": [],
-      "removedCount": 0,
-      "removedUrls": []
+      "ok": false,
+      "error": "HTTP 503 sur https://subti.ai/sitemap.xml"
     },
     {
       "domain": "limova.ai",
@@ -56,7 +56,7 @@
       "role": "marche",
       "sitemap": "https://www.claudin.tech/sitemap.xml",
       "ok": true,
-      "urlCount": 217,
+      "urlCount": 199,
       "baseline": false,
       "newCount": 0,
       "newUrls": [],
@@ -68,10 +68,81 @@
       "role": "seo",
       "sitemap": "https://tensoria.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 797,
+      "urlCount": 821,
       "baseline": false,
-      "newCount": 0,
-      "newUrls": [],
+      "newCount": 10,
+      "newUrls": [
+        {
+          "url": "https://tensoria.fr/formations-ia/mise-en-place-chatgpt-entreprise",
+          "lastmod": "2026-12-20",
+          "title": "Mise en place de ChatGPT Business en entreprise | Tensoria",
+          "h1": "Mise en place de ChatGPT Business dans votre entreprise",
+          "description": "Tensoria configure ChatGPT Business ou Enterprise dans votre entreprise : espace de travail, rôles, accès, connecteurs, réglages des données, charte et prise en main."
+        },
+        {
+          "url": "https://tensoria.fr/formations-ia/chatgpt-individuelle",
+          "lastmod": "2026-12-20",
+          "title": "Formation ChatGPT individuelle, sur votre poste | Tensoria",
+          "h1": "Formation ChatGPT individuelle, sur votre poste et vos fichiers",
+          "description": "Formation ChatGPT individuelle : une ou deux personnes du même métier, une demi-journée à deux jours, sur les tâches et les fichiers du poste. Sur place ou à distance."
+        },
+        {
+          "url": "https://tensoria.fr/formations-ia/mise-en-place-mistral-entreprise",
+          "lastmod": "2026-12-20",
+          "title": "Mise en place de Mistral Vibe en entreprise, IA souveraine",
+          "h1": "Mise en place de Mistral Vibe en entreprise",
+          "description": "Tensoria configure Mistral Vibe pour vos équipes : comptes, hébergement, connecteurs, agents, réglages sur les données et charte d'usage. Sur devis."
+        },
+        {
+          "url": "https://tensoria.fr/formations-ia/choisir-outil-ia",
+          "lastmod": "2026-12-20",
+          "title": "Formation IA : choisir l'outil adapté à vos métiers",
+          "h1": "Choisir l'outil d'IA de votre équipe, puis la former",
+          "description": "Formation IA : choisir l"
+        },
+        {
+          "url": "https://tensoria.fr/formations-ia/quel-outil-ia",
+          "lastmod": "2026-12-20",
+          "title": "Quelle IA choisir pour votre équipe ? Questionnaire en 6 questions",
+          "h1": "Quelle IA choisir pour votre équipe ?",
+          "description": "Six questions sur votre suite bureautique, vos licences, vos données et vos tâches : l"
+        },
+        {
+          "url": "https://tensoria.fr/guide/ia-souveraine",
+          "lastmod": "2026-12-20",
+          "title": "IA souveraine en entreprise : 6 niveaux, de ChatGPT à chez vous",
+          "h1": "IA souveraine en entreprise : 6 niveaux, de ChatGPT à chez vous",
+          "description": "IA souveraine en entreprise : six niveaux, de Claude et ChatGPT à un modèle chez vous. Coûts relevés, Cloud Act, fonctions perdues, écart de qualité."
+        },
+        {
+          "url": "https://tensoria.fr/blog/ia-souveraine-fonctionnalites-claude-chatgpt",
+          "lastmod": "2026-12-20",
+          "title": "IA souveraine : retrouver les fonctions de Claude et ChatGPT",
+          "h1": "IA souveraine : retrouver les fonctions de Claude et ChatGPT",
+          "description": "Une IA souveraine ne reprend pas les fonctions des applications Claude et ChatGPT. Ce qui manque, ce qu'il faut construire, et quand le faire."
+        },
+        {
+          "url": "https://tensoria.fr/blog/chatgpt-ou-copilot-entreprise",
+          "lastmod": "2026-12-20",
+          "title": "ChatGPT ou Copilot en entreprise : choisir selon vos outils",
+          "h1": "ChatGPT ou Copilot en entreprise : choisir selon vos outils",
+          "description": "ChatGPT ou Copilot pour une équipe sous Microsoft 365 ? Comparatif par usage (Excel, Outlook, Teams, rédaction, données) et cas où garder les deux."
+        },
+        {
+          "url": "https://tensoria.fr/blog/anonymiser-contrat-nda-avant-chatgpt-claude",
+          "lastmod": "2026-12-20",
+          "title": "Anonymiser un contrat ou un NDA avant ChatGPT ou Claude",
+          "h1": "Anonymiser un contrat ou un NDA avant ChatGPT ou Claude",
+          "description": "Anonymiser un contrat ou un NDA avant ChatGPT ou Claude : ce qu'il faut masquer, ce que le fichier cache, la méthode dans Word, ses limites et l'outil local."
+        },
+        {
+          "url": "https://tensoria.fr/blog/claude-restriction-recherche-ia-pme",
+          "lastmod": "2026-12-18",
+          "title": "Claude bloque la recherche sur l'entraînement des LLM : ce qui change pour une PME",
+          "h1": "Claude bloque la recherche sur l'entraînement des LLM : ce qui change pour une PME",
+          "description": "Anthropic bloquera sur son prochain Opus le travail sur le pré-entraînement des LLM. Ce qui est visé, ce qui ne l'est pas, et ce que ça change pour une PME."
+        }
+      ],
       "removedCount": 0,
       "removedUrls": []
     },
@@ -80,7 +151,7 @@
       "role": "seo",
       "sitemap": "https://www.wearetandem.ai/sitemap.xml",
       "ok": true,
-      "urlCount": 418,
+      "urlCount": 432,
       "baseline": false,
       "newCount": 0,
       "newUrls": [],
@@ -92,7 +163,7 @@
       "role": "seo",
       "sitemap": "https://claudeagency.fr/sitemap-index.xml",
       "ok": true,
-      "urlCount": 112,
+      "urlCount": 113,
       "baseline": false,
       "newCount": 0,
       "newUrls": [],
@@ -104,7 +175,7 @@
       "role": "marche",
       "sitemap": "https://www.ziema.fr/sitemap.xml",
       "ok": true,
-      "urlCount": 105,
+      "urlCount": 108,
       "baseline": false,
       "newCount": 0,
       "newUrls": [],

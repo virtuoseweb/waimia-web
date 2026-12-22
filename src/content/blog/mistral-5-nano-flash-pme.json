@@ -1,0 +1,201 @@
+{
+  "title_fr": "Mistral 5 Nano et Flash : prix, licence, et pourquoi ne pas leur confier vos données clients",
+  "title_en": "Mistral 5 Nano and Flash: price, licence, and why not to give them your client data",
+  "seoTitle_fr": "Mistral 5 Nano et Flash : prix, licence et données",
+  "seoTitle_en": "Mistral 5 Nano and Flash: price, licence and data",
+  "h1_fr": "Mistral 5 Nano et Flash : pas de données clients en préversion",
+  "h1_en": "Mistral 5 Nano and Flash: no client data in the preview",
+  "description_fr": "Mistral 5 Nano et Flash sortent en préversion : prix de l'API, licence, et la clause qui laisse Mistral entraîner ses modèles sur vos échanges.",
+  "description_en": "Mistral 5 Nano and Flash arrive in preview: API prices, licence, and the clause that lets Mistral train its models on what you send.",
+  "excerpt_fr": "Mistral AI a sorti Mistral 5 Nano et Flash le 17 décembre 2026, en préversion. Ils sont bon marché et à poids ouverts, mais refuser l'entraînement sur vos données n'y est pas possible : ce qu'une PME peut tester, et ce qu'elle garde ailleurs.",
+  "excerpt_en": "Mistral AI released Mistral 5 Nano and Flash on 17 December 2026, in preview. They are cheap and open-weight, but you cannot opt out of training on your data: what an SMB can test, and what it keeps elsewhere.",
+  "publishedAt": "2026-12-18T08:05:00+01:00",
+  "updatedAt": "2026-12-18T08:05:00+01:00",
+  "editorialType": "Note",
+  "type": "actualite",
+  "author": "simon-beros",
+  "category": "conformite",
+  "tags": [
+    "mistral-ai",
+    "mistral-5",
+    "rgpd",
+    "donnees",
+    "actualite-ia",
+    "modeles-ia"
+  ],
+  "readingTime": 7,
+  "heroIllustration": {
+    "src": "/images/illustrations/ds/mistral-5-tapis-feuilles-paper.webp",
+    "alt_fr": "Un tapis roulant emporte des feuilles vers deux grands cubes bleus, un petit et un grand ; un employé en retient une",
+    "alt_en": "A conveyor carries sheets towards two large blue cubes, one small, one big; a clerk holds one back",
+    "side": "right"
+  },
+  "sources": [
+    {
+      "name": "Mistral AI, « Mistral 5. Nano and Flash » (17 décembre 2026), lu le 18 décembre 2026",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "type": "enterprise",
+      "publishedAt": "2026-12-17"
+    },
+    {
+      "name": "Mistral AI, conditions commerciales (en vigueur au 25 septembre 2026), articles 4.2 et 4.3, lues le 18 décembre 2026",
+      "url": "https://legal.mistral.ai/terms/commercial-terms-of-service/",
+      "type": "enterprise",
+      "publishedAt": "2026-09-25"
+    },
+    {
+      "name": "Mistral AI, documentation : politique de cycle de vie des modèles, lue le 18 décembre 2026",
+      "url": "https://docs.mistral.ai/inference/model-lifecycle",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation : Mistral 5 Nano, lu le 18 décembre 2026",
+      "url": "https://docs.mistral.ai/models/mistral-5-nano",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation : Mistral 5 Flash, lu le 18 décembre 2026",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation : liste des modèles et dates de retrait, lue le 18 décembre 2026",
+      "url": "https://docs.mistral.ai/models",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, documentation : tarifs de l'API, lus le 18 décembre 2026",
+      "url": "https://docs.mistral.ai/inference/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, API d'inférence : régions, rétention zéro sur demande, lue le 18 décembre 2026",
+      "url": "https://mistral.ai/cloud/inference/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Mistral AI, centre d'aide : refuser l'entraînement, lu le 18 décembre 2026",
+      "url": "https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training",
+      "type": "enterprise"
+    },
+    {
+      "name": "Licence « Mistral 5 Ecosystem Open-Weight License » (Hugging Face), lue le 18 décembre 2026",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/LICENSE.md",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, tarifs de l'API Claude, lus le 18 décembre 2026",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "n8n, documentation : nœud Mistral Cloud Chat Model, lue le 18 décembre 2026",
+      "url": "https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatmistralcloud",
+      "type": "enterprise"
+    }
+  ],
+  "relatedCases": [],
+  "relatedPosts": [
+    "claude-chatgpt-mistral-offres-equipe",
+    "ia-auto-hebergee-open-webui-pme",
+    "google-workspace-agents-ia-mcp"
+  ],
+  "slug": "mistral-5-nano-flash-pme",
+  "faq_fr": [
+    {
+      "q": "Qu'est-ce que Mistral 5 ?",
+      "a": "Mistral 5 est une famille de modèles d'IA à poids ouverts de Mistral AI. Les deux premiers, Mistral 5 Nano et Mistral 5 Flash, sont sortis en préversion publique le 17 décembre 2026. Ils lisent du texte et des images et acceptent jusqu'à 1 million de jetons de contexte."
+    },
+    {
+      "q": "Combien coûtent Mistral 5 Nano et Flash ?",
+      "a": "Par million de jetons, Mistral 5 Nano coûte 0,105 $ en entrée et 0,30 $ en sortie, Mistral 5 Flash 0,21 $ et 0,60 $. À titre de comparaison, Mistral Large 4 est à 0,70 $ et 2,10 $."
+    },
+    {
+      "q": "Mistral utilise-t-il les données envoyées à Mistral 5 pour l'entraînement ?",
+      "a": "Ses conditions commerciales l'y autorisent tant que les modèles sont en préversion. L'article 4.3 précise que le refus réglé dans le compte, rétention zéro comprise, ne s'applique pas aux modèles Labs ou Preview. N'y envoyez pas de données clients, RH ou comptables."
+    },
+    {
+      "q": "Mistral 5 est-il gratuit pour une entreprise ?",
+      "a": "Les poids se téléchargent et s'utilisent sans contrat si votre groupe reste sous 1 milliard de dollars de chiffre d'affaires sur douze mois et si vous n'ouvrez pas à des tiers un accès au modèle. Il reste à payer la machine. L'API, elle, se paie au volume."
+    },
+    {
+      "q": "Peut-on faire tourner Mistral 5 sur un serveur de PME ?",
+      "a": "Nano tient sur une seule carte NVIDIA de génération Hopper, selon Mistral : c'est une carte de centre de données, pas celle d'un poste de travail. Flash, avec 422 milliards de paramètres, demande bien plus. Pour un premier essai chez soi, les petits modèles Ministral 3 restent plus réalistes."
+    },
+    {
+      "q": "Faut-il remplacer Mistral Large 4 par Mistral 5 Flash ?",
+      "a": "Pas en production pour le moment. Flash est moins cher, mais c'est une préversion : Mistral peut la modifier sans prévenir et la retirer avec un mois de préavis, contre six mois pour un modèle en disponibilité générale. Testez-la sur des cas fictifs et gardez Large 4 pour le travail réel."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "What is Mistral 5?",
+      "a": "Mistral 5 is a family of open-weight AI models from Mistral AI. The first two, Mistral 5 Nano and Mistral 5 Flash, were released as public previews on 17 December 2026. They read text and images and accept up to 1 million tokens of context."
+    },
+    {
+      "q": "How much do Mistral 5 Nano and Flash cost?",
+      "a": "Per million tokens, Mistral 5 Nano costs $0.105 for input and $0.30 for output, Mistral 5 Flash $0.21 and $0.60. For comparison, Mistral Large 4 is $0.70 and $2.10."
+    },
+    {
+      "q": "Does Mistral train on data sent to Mistral 5?",
+      "a": "Its commercial terms allow it while the models are in preview. Section 4.3 states that the opt-out set in the account, zero data retention included, does not apply to Labs or Preview models. Do not send client, HR or accounting data to them."
+    },
+    {
+      "q": "Is Mistral 5 free for a company?",
+      "a": "The weights can be downloaded and used without a contract if your group stays under 1 billion dollars in revenue over twelve months and you do not give third parties access to the model. You still pay for the machine. The API is billed by volume."
+    },
+    {
+      "q": "Can Mistral 5 run on an SMB server?",
+      "a": "Nano fits on a single NVIDIA Hopper-generation card, according to Mistral: a data-centre card, not a workstation one. Flash, with 422 billion parameters, needs far more. For a first in-house trial, the small Ministral 3 models remain more realistic."
+    },
+    {
+      "q": "Should you replace Mistral Large 4 with Mistral 5 Flash?",
+      "a": "Not in production for now. Flash is cheaper, but it is a preview: Mistral can change it without notice and retire it with one month's notice, against six months for a generally available model. Test it on fictional cases and keep Large 4 for real work."
+    }
+  ],
+  "headings": [
+    {
+      "depth": 2,
+      "slug": "essentiel",
+      "text": "Mistral 5 est sorti en préversion : testez-le, mais sans données clients"
+    },
+    {
+      "depth": 2,
+      "slug": "donnees",
+      "text": "Ce que vous acceptez en appelant un modèle Preview"
+    },
+    {
+      "depth": 2,
+      "slug": "prix",
+      "text": "Combien vous économiseriez, et pourquoi ça ne suffit pas"
+    },
+    {
+      "depth": 2,
+      "slug": "modeles",
+      "text": "Nano ou Flash : deux tailles, deux usages"
+    },
+    {
+      "depth": 2,
+      "slug": "licence",
+      "text": "Télécharger Mistral 5 pour garder vos données : licence et matériel"
+    },
+    {
+      "depth": 2,
+      "slug": "lundi",
+      "text": "Lundi matin : cinq gestes si vous utilisez déjà Mistral"
+    },
+    {
+      "depth": 2,
+      "slug": "eviter",
+      "text": "N'appelez pas Mistral 5 par l'API pour l'instant si"
+    }
+  ],
+  "body_sections": [
+    {
+      "type": "editorial-prose",
+      "html_fr": "<h2 id=\"essentiel\">Mistral 5 est sorti en préversion : testez-le, mais sans données clients</h2>\n<p>Mistral AI a publié le 17 décembre 2026 deux modèles à poids ouverts, Mistral 5 Nano et Mistral 5 Flash, en préversion publique. Par l'API, ils coûtent 0,105 $ et 0,21 $ par million de jetons en entrée, contre 0,70 $ pour Mistral Large 4. Une PME peut les essayer dès maintenant, à une condition : ne rien leur envoyer de confidentiel. <a href=\"https://legal.mistral.ai/terms/commercial-terms-of-service/\" rel=\"noopener noreferrer\" target=\"_blank\">Les conditions commerciales de Mistral</a> l'autorisent à entraîner ses modèles sur ce que vous envoyez à un modèle Preview, même si vous avez refusé l'entraînement pour le reste de votre compte.</p>\n<p>Je garderais donc les automatisations en production sur un modèle en disponibilité générale, comme Mistral Large 4 ou Mistral Small 4, et je rouvrirais le sujet quand Mistral 5 atteindra ce stade. Si vous découvrez l'éditeur, commencez par notre <a href=\"/ressources/guides/mistral-ai\">guide de Mistral AI et de son assistant Vibe</a>.</p>\n\n<h2 id=\"donnees\">Ce que vous acceptez en appelant un modèle Preview</h2>\n<p>Une préversion publique (« Public Preview ») est, chez Mistral, l'étape qui précède la disponibilité générale d'un modèle. La documentation la décrit comme presque finale, ce qui rassure à tort. L'article 4.3 des conditions commerciales, en vigueur depuis le 25 septembre 2026, donne la consigne : « If you do not want your data or outputs used for training, do not use Labs or Preview Models. » Si vous ne voulez pas que vos données servent à l'entraînement, n'utilisez pas ces modèles.</p>\n<p>Le même article précise que l'opposition réglée ailleurs dans le compte ne s'applique pas ici, rétention zéro comprise. Et la licence d'entraînement que prévoit l'article 4.2 est perpétuelle et irrévocable. Décidez donc avant le premier appel, pas après.</p>\n<table>\n<thead><tr><th>Ce qui change pour vous</th><th>Modèle Preview (Mistral 5 Nano et Flash)</th><th>Modèle en disponibilité générale (Large 4, Small 4)</th></tr></thead>\n<tbody>\n<tr><td>Refuser l'entraînement sur vos données</td><td>Impossible</td><td>Possible, dans le panneau d'administration, rubrique Privacy</td></tr>\n<tr><td>Rétention zéro (ZDR)</td><td>Non prise en charge</td><td>Sur demande, soumise à l'accord de Mistral</td></tr>\n<tr><td>Modification du modèle sans prévenir</td><td>Oui</td><td>Non, si vous appelez la version exacte</td></tr>\n<tr><td>Préavis avant retrait</td><td>Un mois</td><td>Six mois</td></tr>\n<tr><td>Passage au stade suivant</td><td>Non garanti</td><td>Sans objet</td></tr>\n</tbody>\n</table>\n<p>Ces règles viennent de <a href=\"https://docs.mistral.ai/inference/model-lifecycle\" rel=\"noopener noreferrer\" target=\"_blank\">la politique de cycle de vie des modèles</a> et de <a href=\"https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training\" rel=\"noopener noreferrer\" target=\"_blank\">l'aide de Mistral sur le refus de l'entraînement</a>. Un dirigeant qui a décoché la case Privacy il y a six mois est couvert pour Large 4. Il ne l'est plus le jour où quelqu'un choisit Mistral 5 Flash dans la liste.</p>\n<p>Reste Vibe, l'assistant de Mistral, où <a href=\"https://mistral.ai/news/mistral-5/\" rel=\"noopener noreferrer\" target=\"_blank\">l'annonce de Mistral</a> ouvre les deux modèles aux abonnés payants. L'article 4.3 cite AI Studio et pas Vibe. Posez la question par écrit à Mistral avant de laisser l'équipe y coller un contrat, et restez sur un autre modèle en attendant la réponse. La logique est la même que pour <a href=\"/blog/ai-act-pme-utilisatrice-ia\">les obligations de l'AI Act côté entreprise utilisatrice</a> : c'est vous qui répondez de ce que vos salariés envoient à l'outil.</p>\n\n<h2 id=\"prix\">Combien vous économiseriez, et pourquoi ça ne suffit pas</h2>\n<p>Exemple illustratif : une automatisation qui lit 3 000 e-mails ou documents par mois, une centaine par jour, avec 4 000 jetons lus (quelques pages) et 800 jetons écrits à chaque fois. Cela fait 12 millions de jetons en entrée et 2,4 millions en sortie, aux tarifs affichés par <a href=\"https://docs.mistral.ai/inference/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral</a> et <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>.</p>\n<table>\n<thead><tr><th>Modèle</th><th>Stade</th><th>Prix par million de jetons (entrée / sortie)</th><th>Coût par mois</th></tr></thead>\n<tbody>\n<tr><td>Mistral 5 Nano</td><td>Préversion</td><td>0,105 $ / 0,30 $</td><td>1,98 $</td></tr>\n<tr><td>Claude Haiku 5.5</td><td>Disponibilité générale</td><td>0,10 $ / 0,50 $</td><td>2,40 $</td></tr>\n<tr><td>Mistral Small 4</td><td>Disponibilité générale</td><td>0,15 $ / 0,60 $</td><td>3,24 $</td></tr>\n<tr><td>Mistral 5 Flash</td><td>Préversion</td><td>0,21 $ / 0,60 $</td><td>3,96 $</td></tr>\n<tr><td>Mistral Large 4</td><td>Disponibilité générale</td><td>0,70 $ / 2,10 $</td><td>13,44 $</td></tr>\n</tbody>\n</table>\n<p>Passer de Large 4 à Flash ferait gagner 9,48 $ par mois dans cet exemple. Passer à Small 4, déjà en disponibilité générale, ferait gagner 10,20 $ sans toucher à vos données. Aucune PME ne devrait céder ses échanges clients à ce tarif. Les jetons ne se comptent pas de la même façon chez chaque éditeur : prenez ces montants comme des ordres de grandeur, et refaites le calcul avec vos volumes dans notre <a href=\"/ressources/outils/prix-llm-pme\">simulateur de prix des LLM</a>.</p>\n\n<h2 id=\"modeles\">Nano ou Flash : deux tailles, deux usages</h2>\n<p>Les deux modèles lisent du texte et des images et acceptent jusqu'à 1 million de jetons de contexte. Un jeton est un morceau de mot : 1 million de jetons, c'est l'ordre de grandeur de plusieurs gros dossiers dans une seule demande. Mistral n'a pas annoncé de date de disponibilité générale.</p>\n<table>\n<thead><tr><th>Critère</th><th>Mistral 5 Nano</th><th>Mistral 5 Flash</th></tr></thead>\n<tbody>\n<tr><td>Usage annoncé par Mistral</td><td>Gros volumes, réponses rapides, coût serré</td><td>Agents et code</td></tr>\n<tr><td>Nom dans l'API</td><td><code>mistral-5-nano</code></td><td><code>mistral-5-flash</code></td></tr>\n<tr><td>Taille en paramètres (total / utilisés pour chaque jeton)</td><td>95 milliards / 7 milliards</td><td>422 milliards / 24 milliards</td></tr>\n<tr><td>Réponse maximale</td><td>256 000 jetons</td><td>256 000 jetons</td></tr>\n<tr><td>Prix par million de jetons (entrée / sortie)</td><td>0,105 $ / 0,30 $</td><td>0,21 $ / 0,60 $</td></tr>\n</tbody>\n</table>\n<p>Sur le niveau, <a href=\"https://mistral.ai/news/mistral-5/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral avance</a> que Flash résout 77 % des 200 tâches de code de son test interne, contre 60 % pour Mistral Large 4. C'est le test de l'éditeur, sur du code. Il ne dit rien de vos devis, de vos comptes rendus ni de votre boîte de réception.</p>\n\n<h2 id=\"licence\">Télécharger Mistral 5 pour garder vos données : licence et matériel</h2>\n<p>« Poids ouverts » signifie que le modèle se télécharge et tourne sur un serveur que vous choisissez. Dans ce cas, rien ne part chez Mistral, et la clause d'entraînement ne vous concerne plus.</p>\n<p><a href=\"https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/LICENSE.md\" rel=\"noopener noreferrer\" target=\"_blank\">La licence de Mistral 5</a> est une licence MIT modifiée. Elle impose un contrat commercial séparé dans deux cas : votre groupe dépasse 1 milliard de dollars de chiffre d'affaires sur douze mois, ou vous ouvrez à des tiers, payant ou non, un accès au modèle lui-même. Une PME qui s'en sert en interne n'entre dans aucun des deux. Un éditeur de logiciel qui l'enferme dans une fonction précise de son produit non plus, en principe, car la licence prévoit ce cas. Faites relire ce point avant de vendre.</p>\n<p>C'est la machine qui arrête la plupart des PME. Mistral indique que Nano tient sur une seule carte NVIDIA de la génération Hopper, une carte de centre de données. Flash est plus de quatre fois plus gros. Avant de louer quoi que ce soit, lisez <a href=\"/blog/ia-auto-hebergee-open-webui-pme\">ce que coûte vraiment une IA hébergée chez soi</a>, loyer du serveur et temps d'exploitation compris. Pour un premier essai, les petits Ministral 3, dès 3 milliards de paramètres, demandent une machine bien plus modeste.</p>\n\n<h2 id=\"lundi\">Lundi matin : cinq gestes si vous utilisez déjà Mistral</h2>\n<ol>\n<li>Cherchez <code>mistral-5-</code> dans vos scénarios n8n ou Make et dans vos scripts. Dans n8n, <a href=\"https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatmistralcloud\" rel=\"noopener noreferrer\" target=\"_blank\">le nœud Mistral</a> charge la liste des modèles de votre compte : un modèle Preview peut y être choisi en deux clics.</li>\n<li>Repérez les noms qui finissent par <code>-latest</code>. <a href=\"https://docs.mistral.ai/inference/model-lifecycle\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral prévient</a> que ces alias peuvent changer de comportement et de prix sans prévenir. Remplacez-les par une version exacte.</li>\n<li>Si vous appelez encore <code>mistral-large-2512</code> ou <code>mistral-medium-3-5</code>, planifiez la migration : <a href=\"https://docs.mistral.ai/models\" rel=\"noopener noreferrer\" target=\"_blank\">leur retrait est fixé au 30 avril 2027</a>. Mistral conseille Large 4 ; essayez aussi Small 4, quatre fois moins cher, avant de trancher. Pas Mistral 5 tant qu'il est en préversion.</li>\n<li>Ajoutez une ligne à votre <a href=\"/ressources/outils/charte-ia-entreprise\">charte IA</a> : aucun modèle Preview, Labs ou bêta avec des données de clients, de salariés ou de comptabilité.</li>\n<li>Préparez vingt cas fictifs qui ressemblent aux vôtres, et faites-les passer dans votre modèle actuel et dans Nano. Demandez à la personne qui fait ce travail aujourd'hui de noter chaque réponse : utilisable telle quelle, à corriger, fausse. Gardez le résultat, il servira le jour où Mistral 5 sera en disponibilité générale.</li>\n</ol>\n<p>Si des données personnelles sont déjà parties vers un modèle Preview, notez lesquelles, depuis quand et par quel outil, coupez l'appel, puis voyez avec votre délégué à la protection des données ou votre conseil. Notre page <a href=\"/conformite-ia\">conformité IA et RGPD</a> explique comment nous remettons ce genre d'inventaire à plat.</p>\n\n<p>Les trois premiers gestes reviennent à la personne qui gère vos automatisations, ou à votre prestataire. Demandez-lui la liste des modèles appelés, par écrit.</p>\n\n<h2 id=\"eviter\">N'appelez pas Mistral 5 par l'API pour l'instant si</h2>\n<ul>\n<li>L'automatisation lit des e-mails, des CV, des factures ou des dossiers clients.</li>\n<li>Vous avez promis par contrat à un client que ses données n'entraînent aucun modèle.</li>\n<li>Personne chez vous ne surveille les changements de version : le préavis de retrait n'est que d'un mois.</li>\n<li>Votre seul motif est le prix : refaites d'abord le calcul avec vos volumes, et comparez avec Small 4.</li>\n</ul>\n<p>Si personne ne sait vous dire quel modèle reçoit quoi, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> sert à l'établir.</p>\n",
+      "html_en": "<h2 id=\"essentiel\">Mistral 5 is out in preview: test it, but without client data</h2>\n<p>On 17 December 2026 Mistral AI released two open-weight models, Mistral 5 Nano and Mistral 5 Flash, as public previews. Through the API they cost $0.105 and $0.21 per million input tokens, against $0.70 for Mistral Large 4. An SMB can try them now, on one condition: send them nothing confidential. <a href=\"https://legal.mistral.ai/terms/commercial-terms-of-service/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral's commercial terms</a> allow it to train its models on what you send to a Preview model, even if you refused training for the rest of your account.</p>\n<p>I would therefore keep production automations on a generally available model, such as Mistral Large 4 or Mistral Small 4, and reopen the question when Mistral 5 reaches that stage. If you are new to the vendor, start with our <a href=\"/ressources/guides/mistral-ai\">guide to Mistral AI and its Vibe assistant</a>.</p>\n\n<h2 id=\"donnees\">What you accept when you call a Preview model</h2>\n<p>At Mistral, a Public Preview is the stage before a model becomes generally available. The documentation calls it near-final, which is falsely reassuring. Section 4.3 of the commercial terms, effective 25 September 2026, gives the instruction: \"If you do not want your data or outputs used for training, do not use Labs or Preview Models.\"</p>\n<p>The same section states that the opt-out you set elsewhere in the account does not apply here, zero data retention included. And the training licence in section 4.2 is perpetual and irrevocable. So decide before the first call, not after.</p>\n<table>\n<thead><tr><th>What changes for you</th><th>Preview model (Mistral 5 Nano and Flash)</th><th>Generally available model (Large 4, Small 4)</th></tr></thead>\n<tbody>\n<tr><td>Refusing training on your data</td><td>Not possible</td><td>Possible, in the admin panel, under Privacy</td></tr>\n<tr><td>Zero data retention (ZDR)</td><td>Not supported</td><td>On request, subject to Mistral's approval</td></tr>\n<tr><td>Model changed without notice</td><td>Yes</td><td>No, if you call the exact version</td></tr>\n<tr><td>Notice before retirement</td><td>One month</td><td>Six months</td></tr>\n<tr><td>Move to the next stage</td><td>Not guaranteed</td><td>Not applicable</td></tr>\n</tbody>\n</table>\n<p>These rules come from <a href=\"https://docs.mistral.ai/inference/model-lifecycle\" rel=\"noopener noreferrer\" target=\"_blank\">the model lifecycle policy</a> and from <a href=\"https://help.mistral.ai/en/articles/455207-can-i-opt-out-of-my-input-or-output-data-being-used-for-training\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral's help page on opting out of training</a>. An owner who unticked the Privacy box six months ago is covered for Large 4. Not any more on the day someone picks Mistral 5 Flash from the list.</p>\n<p>That leaves Vibe, Mistral's assistant, where <a href=\"https://mistral.ai/news/mistral-5/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral's announcement</a> opens both models to paying subscribers. Section 4.3 names AI Studio and not Vibe. Put the question to Mistral in writing before letting the team paste a contract there, and stay on another model until you have the answer. The logic is the same as for <a href=\"/blog/ai-act-pme-utilisatrice-ia\">the AI Act duties of a company that uses AI</a>: you answer for what your employees send to the tool.</p>\n\n<h2 id=\"prix\">How much you would save, and why that is not enough</h2>\n<p>Illustrative example: an automation that reads 3,000 emails or documents a month, about a hundred a day, with 4,000 tokens read (a few pages) and 800 written each time. That makes 12 million input tokens and 2.4 million output tokens, at the rates published by <a href=\"https://docs.mistral.ai/inference/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral</a> and <a href=\"https://platform.claude.com/docs/en/about-claude/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic</a>.</p>\n<table>\n<thead><tr><th>Model</th><th>Stage</th><th>Price per million tokens (input / output)</th><th>Cost per month</th></tr></thead>\n<tbody>\n<tr><td>Mistral 5 Nano</td><td>Preview</td><td>$0.105 / $0.30</td><td>$1.98</td></tr>\n<tr><td>Claude Haiku 5.5</td><td>Generally available</td><td>$0.10 / $0.50</td><td>$2.40</td></tr>\n<tr><td>Mistral Small 4</td><td>Generally available</td><td>$0.15 / $0.60</td><td>$3.24</td></tr>\n<tr><td>Mistral 5 Flash</td><td>Preview</td><td>$0.21 / $0.60</td><td>$3.96</td></tr>\n<tr><td>Mistral Large 4</td><td>Generally available</td><td>$0.70 / $2.10</td><td>$13.44</td></tr>\n</tbody>\n</table>\n<p>Moving from Large 4 to Flash would save $9.48 a month in this example. Moving to Small 4, already generally available, would save $10.20 without touching your data. No SMB should hand over its client exchanges for that price. Vendors do not count tokens the same way: read these amounts as orders of magnitude, and redo the sum with your volumes in our <a href=\"/ressources/outils/prix-llm-pme\">LLM price simulator</a>.</p>\n\n<h2 id=\"modeles\">Nano or Flash: two sizes, two uses</h2>\n<p>Both models read text and images and accept up to 1 million tokens of context. A token is a piece of a word: 1 million tokens is roughly several thick files in a single request. Mistral has announced no general availability date.</p>\n<table>\n<thead><tr><th>Criterion</th><th>Mistral 5 Nano</th><th>Mistral 5 Flash</th></tr></thead>\n<tbody>\n<tr><td>Use announced by Mistral</td><td>High volumes, fast answers, tight cost</td><td>Agents and code</td></tr>\n<tr><td>API name</td><td><code>mistral-5-nano</code></td><td><code>mistral-5-flash</code></td></tr>\n<tr><td>Size in parameters (total / used for each token)</td><td>95 billion / 7 billion</td><td>422 billion / 24 billion</td></tr>\n<tr><td>Maximum answer</td><td>256,000 tokens</td><td>256,000 tokens</td></tr>\n<tr><td>Price per million tokens (input / output)</td><td>$0.105 / $0.30</td><td>$0.21 / $0.60</td></tr>\n</tbody>\n</table>\n<p>On quality, <a href=\"https://mistral.ai/news/mistral-5/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral says</a> Flash solves 77% of the 200 coding tasks in its internal test, against 60% for Mistral Large 4. That is the vendor's test, on code. It says nothing about your quotes, your meeting notes or your inbox.</p>\n\n<h2 id=\"licence\">Downloading Mistral 5 to keep your data: licence and hardware</h2>\n<p>\"Open weights\" means the model can be downloaded and run on a server you choose. In that case nothing goes to Mistral, and the training clause no longer concerns you.</p>\n<p><a href=\"https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview/raw/main/LICENSE.md\" rel=\"noopener noreferrer\" target=\"_blank\">The Mistral 5 licence</a> is a modified MIT licence. It requires a separate commercial contract in two cases: your group exceeds 1 billion dollars in revenue over twelve months, or you give third parties access to the model itself, paid or not. An SMB using it in-house falls under neither. Nor, in principle, does a software vendor that embeds it in one specific feature, because the licence provides for that case. Have that point reviewed before you sell.</p>\n<p>The machine is what stops most SMBs. Mistral says Nano fits on a single NVIDIA card of the Hopper generation, a data-centre card. Flash is more than four times larger. Before renting anything, read <a href=\"/blog/ia-auto-hebergee-open-webui-pme\">what self-hosted AI really costs</a>, server rent and running time included. For a first trial, the small Ministral 3 models, from 3 billion parameters, need a far more modest machine.</p>\n\n<h2 id=\"lundi\">Monday morning: five moves if you already use Mistral</h2>\n<ol>\n<li>Search for <code>mistral-5-</code> in your n8n or Make scenarios and in your scripts. In n8n, <a href=\"https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatmistralcloud\" rel=\"noopener noreferrer\" target=\"_blank\">the Mistral node</a> loads the list of models available to your account: a Preview model can be picked there in two clicks.</li>\n<li>Spot the names ending in <code>-latest</code>. <a href=\"https://docs.mistral.ai/inference/model-lifecycle\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral warns</a> that these aliases may change behaviour and price silently. Replace them with an exact version.</li>\n<li>If you still call <code>mistral-large-2512</code> or <code>mistral-medium-3-5</code>, plan the migration: <a href=\"https://docs.mistral.ai/models\" rel=\"noopener noreferrer\" target=\"_blank\">their retirement is set for 30 April 2027</a>. Mistral suggests Large 4; also try Small 4, four times cheaper, before deciding. Not Mistral 5 while it is in preview.</li>\n<li>Add a line to your <a href=\"/ressources/outils/charte-ia-entreprise\">AI policy</a>: no Preview, Labs or beta model with client, employee or accounting data.</li>\n<li>Prepare twenty fictional cases that look like yours, and run them through your current model and through Nano. Ask the person who does this work today to mark each answer: usable as is, needs fixing, wrong. Keep the result, it will be useful the day Mistral 5 becomes generally available.</li>\n</ol>\n<p>If personal data has already gone to a Preview model, write down which data, since when and through which tool, stop the calls, then talk to your data protection officer or your adviser. Our <a href=\"/conformite-ia\">AI compliance and GDPR</a> page explains how we sort out this kind of inventory.</p>\n\n<p>The first three moves belong to whoever runs your automations, or to your provider. Ask them for the list of models called, in writing.</p>\n\n<h2 id=\"eviter\">Do not call Mistral 5 through the API for now if</h2>\n<ul>\n<li>The automation reads emails, CVs, invoices or client files.</li>\n<li>You promised a client by contract that their data trains no model.</li>\n<li>Nobody in your company watches version changes: the retirement notice is only one month.</li>\n<li>Price is your only reason: redo the sum with your own volumes first, and compare with Small 4.</li>\n</ul>\n<p>If nobody can tell you which model receives what, the <a href=\"/audit-ia-pme\">free AI audit</a> is there to establish it.</p>\n"
+    }
+  ],
+  "lead_magnet": "charte-ia-entreprise"
+}
