@@ -6,7 +6,7 @@
   "description_en": "In-company Claude training, three levels: from the app to Claude Platform and Claude Code, on your projects. {{prix.formation.f1.heures}} or {{prix.formation.f2.heures}} hours, priced per session. Via Akigora.",
   "slug": "claude",
   "publishedAt": "2026-10-04T00:00:00.000Z",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-23",
   "tags": [
     "formation-claude",
     "formation-claude-code",
@@ -32,7 +32,7 @@
     },
     {
       "q": "Faut-il un abonnement payant à Claude pour suivre la formation ?",
-      "a": "Pour le niveau 1, un compte suffit, mais travailler sur des documents de l'entreprise suppose une offre professionnelle : sur Free, Pro et Max s'appliquent les conditions grand public d'Anthropic. Pour le niveau 2, on conseille une organisation Team ou Enterprise : marketplaces privées de plugins, administration des connecteurs. Pour le parcours Claude Code du niveau 3, il faut au moins une offre Pro, ou un compte de développeur sur la plateforme : Claude Code n'est pas inclus dans l'offre gratuite."
+      "a": "Oui. En Europe, les conditions de Free, Pro et Max excluent l'usage professionnel : une entreprise prend Team ou Enterprise, dès le niveau 1. Au niveau 2, ces offres apportent aussi les marketplaces privées de plugins et l'administration des connecteurs. Pour le parcours Claude Code du niveau 3, un siège Team ou un compte de développeur sur la plateforme convient : Claude Code n'est pas inclus dans l'offre gratuite."
     },
     {
       "q": "Repart-on avec un agent IA en production ?",
@@ -62,7 +62,7 @@
     },
     {
       "q": "Do participants need a paid Claude plan for the training?",
-      "a": "For level 1, an account is enough, but working on company documents calls for a business plan: Free, Pro and Max fall under Anthropic's consumer terms. For level 2, we recommend a Team or Enterprise organisation: private plugin marketplaces and admin control of connectors. For the Claude Code track of level 3, you need at least a Pro plan, or a developer account on the platform: Claude Code is not included in the free plan."
+      "a": "Yes. In Europe, the terms of Free, Pro and Max exclude business use: a company takes Team or Enterprise, from level 1. At level 2, these plans also bring private plugin marketplaces and admin control of connectors. For the Claude Code track of level 3, a Team seat or a developer account on the platform works: Claude Code is not included in the free plan."
     },
     {
       "q": "Do we leave with an AI agent in production?",
@@ -329,13 +329,13 @@
           "period_en": "{{prix.formation.f1.heures}} h · ex VAT, {{prix.formation.base.en}}",
           "features_fr": [
             "Un niveau, ou une initiation à un seul parcours du niveau 3",
-            "Niveau 1 : un compte Claude par participant, aucun prérequis technique",
+            "Niveau 1 : un siège Claude Team ou Enterprise par participant, aucun prérequis technique",
             "Niveau 2 : le niveau 1 ou une pratique régulière, et les droits pour activer des connecteurs",
             "En intra, à distance ou dans vos locaux, sur vos projets et vos documents"
           ],
           "features_en": [
             "One level, or an introduction to a single level 3 track",
-            "Level 1: a Claude account per participant, no technical prerequisite",
+            "Level 1: a Claude Team or Enterprise seat per participant, no technical prerequisite",
             "Level 2: level 1 or regular practice, and the rights to enable connectors",
             "In-company, remote or at your premises, on your projects and documents"
           ],
@@ -422,8 +422,8 @@
         {
           "q_fr": "Faut-il un abonnement payant à Claude pour suivre la formation ?",
           "q_en": "Do participants need a paid Claude plan for the training?",
-          "a_fr": "Pour le niveau 1, un compte suffit, mais travailler sur des documents de l'entreprise suppose une offre professionnelle : sur Free, Pro et Max s'appliquent les conditions grand public d'Anthropic. Pour le niveau 2, on conseille une organisation Team ou Enterprise : marketplaces privées de plugins, administration des connecteurs. Pour le parcours Claude Code du niveau 3, il faut au moins une offre Pro, ou un compte de développeur sur la plateforme : Claude Code n'est pas inclus dans l'offre gratuite.",
-          "a_en": "For level 1, an account is enough, but working on company documents calls for a business plan: Free, Pro and Max fall under Anthropic's consumer terms. For level 2, we recommend a Team or Enterprise organisation: private plugin marketplaces and admin control of connectors. For the Claude Code track of level 3, you need at least a Pro plan, or a developer account on the platform: Claude Code is not included in the free plan."
+          "a_fr": "Oui. En Europe, les conditions de Free, Pro et Max excluent l'usage professionnel : une entreprise prend Team ou Enterprise, dès le niveau 1. Au niveau 2, ces offres apportent aussi les marketplaces privées de plugins et l'administration des connecteurs. Pour le parcours Claude Code du niveau 3, un siège Team ou un compte de développeur sur la plateforme convient : Claude Code n'est pas inclus dans l'offre gratuite.",
+          "a_en": "Yes. In Europe, the terms of Free, Pro and Max exclude business use: a company takes Team or Enterprise, from level 1. At level 2, these plans also bring private plugin marketplaces and admin control of connectors. For the Claude Code track of level 3, a Team seat or a developer account on the platform works: Claude Code is not included in the free plan."
         },
         {
           "q_fr": "Repart-on avec un agent IA en production ?",

@@ -7,7 +7,7 @@
   "description_en": "Customer service chatbot and AI agent: it answers from your knowledge base, creates the ticket, hands over to a human. From €{{prix.sprint.en}} excl. VAT. Free audit.",
   "slug": "agent-support-client",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-23",
   "category": "agents",
   "tags": [
     "agent-support-client",
@@ -41,7 +41,7 @@
     },
     {
       "q": "Combien de temps pour automatiser un service client ?",
-      "a": "Quelques semaines pour un premier lot de questions récurrentes. Votre documentation fixe la durée : si les réponses sont déjà écrites, c'est rapide ; s'il faut les rédiger, c'est là que le temps passe."
+      "a": "Le délai est écrit dans votre devis, pour un premier lot de questions récurrentes. Votre documentation en décide : si les réponses sont déjà écrites, c'est plus court ; s'il faut les rédiger, c'est là que le temps passe."
     },
     {
       "q": "Agence chatbot ou logiciel de chatbot : que choisir pour son service client ?",
@@ -71,7 +71,7 @@
     },
     {
       "q": "How long does it take to automate customer service?",
-      "a": "A few weeks for a first batch of recurring questions. It depends on the state of your documentation: if answers are already written, it is quick; if they need writing, that is most of the work."
+      "a": "The timeline is written in your quote, for a first batch of recurring questions. It depends on the state of your documentation: if answers are already written, it is shorter; if they need writing, that is most of the work."
     },
     {
       "q": "Chatbot agency or chatbot software: which to pick for customer service?",
@@ -149,9 +149,9 @@
           "emphasis": true
         },
         {
-          "value": "Quelques semaines",
-          "label_fr": "du cadrage à un premier agent testé sur vos vraies demandes",
-          "label_en": "first support agent in production",
+          "value": "Délai au devis",
+          "label_fr": "pour un premier agent testé sur vos vraies demandes",
+          "label_en": "for a first support agent, written in your quote",
           "emphasis": false
         },
         {
@@ -300,8 +300,8 @@
           "num": "03",
           "title_fr": "Premier agent testé",
           "title_en": "First agent tested",
-          "meta_fr": "Quelques semaines",
-          "meta_en": "A few weeks",
+          "meta_fr": "Délai au devis",
+          "meta_en": "Timeline in your quote",
           "body_fr": "L'agent est branché à vos outils via MCP et testé sur vos vraies questions, avant toute mise en ligne.",
           "body_en": "The agent is wired to your tools through MCP and tested on your real questions before anything goes live."
         },
@@ -515,8 +515,8 @@
         {
           "q_fr": "Combien de temps pour automatiser un service client ?",
           "q_en": "How long does it take to automate customer service?",
-          "a_fr": "Quelques semaines pour un premier lot de questions récurrentes. Votre documentation fixe la durée : si les réponses sont déjà écrites, c'est rapide ; s'il faut les rédiger, c'est là que le temps passe.",
-          "a_en": "A few weeks for a first batch of recurring questions. It depends on the state of your documentation: if answers are already written, it is quick; if they need writing, that is most of the work."
+          "a_fr": "Le délai est écrit dans votre devis, pour un premier lot de questions récurrentes. Votre documentation en décide : si les réponses sont déjà écrites, c'est plus court ; s'il faut les rédiger, c'est là que le temps passe.",
+          "a_en": "The timeline is written in your quote, for a first batch of recurring questions. It depends on the state of your documentation: if answers are already written, it is shorter; if they need writing, that is most of the work."
         },
         {
           "q_fr": "Agence chatbot ou logiciel de chatbot : que choisir pour son service client ?",

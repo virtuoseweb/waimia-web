@@ -419,7 +419,7 @@
       "avoid_title_fr": "À ne pas confier sans cadre",
       "avoid_title_en": "Do not hand over without a frame",
       "avoid_items_fr": [
-        "Tout paiement, toute signature, toute suppression : validation à chaque fois, jamais d'accord global",
+        "Tout paiement et toute signature : vous les faites vous-même. Une suppression : votre accord à chaque fois, jamais d'accord global",
         "La boîte du dirigeant ou le compte bancaire principal, dès le premier jour",
         "Les données de santé, de paie ou disciplinaires des salariés",
         "Un client mécontent ou un litige : l'agent prépare, une personne répond",
@@ -427,7 +427,7 @@
         "Un processus d'équipe qui doit tourner à l'identique chaque jour : c'est un workflow, pas un agent"
       ],
       "avoid_items_en": [
-        "Any payment, signature or deletion: approval every time, never blanket consent",
+        "Any payment or signature: you do it yourself. A deletion: your approval every time, never blanket consent",
         "Access to the owner's mailbox or the main bank account from day one",
         "Staff health, payroll or disciplinary data",
         "Exchanges with an unhappy customer or a dispute: the agent prepares, a person replies",
@@ -547,8 +547,8 @@
         {
           "title_fr": "Une validation à chaque action engageante",
           "title_en": "Approval on every binding action",
-          "body_fr": "Chaque envoi, paiement, signature ou suppression passe par une personne, à chaque fois. Duet est conçu pour demander avant une action importante, mais une tâche planifiée ne demande pas toujours : écrivez-le dans votre règle interne, qui vaudra pour les autres agents.",
-          "body_en": "Every send, payment, signature or deletion is approved by a person, every time. Duet is designed to ask before an important action, but a scheduled task does not always do so: write it into your internal rule too."
+          "body_fr": "Vous payez et signez vous-même ; chaque envoi et chaque suppression attend votre accord. Duet est conçu pour demander avant une action importante, mais une tâche planifiée ne demande pas toujours : écrivez-le dans votre règle interne, qui vaudra pour les autres agents.",
+          "body_en": "You pay and sign yourself; every send and every deletion waits for your approval. Duet is designed to ask before an important action, but a scheduled task does not always do so: write it into your internal rule too."
         },
         {
           "title_fr": "Un journal et un bilan à 30 jours",
@@ -713,8 +713,8 @@
       "h2_en": "Will Duet come to France? Hear about it when that changes.",
       "body_fr": "Une lettre courte quand un changement compte vraiment pour une PME : ouverture d'un agent en Europe, arrivée sur l'offre Enterprise, nouvelles règles de données.",
       "body_en": "A short letter when a change really matters for an SMB: an agent opening in Europe, arrival on the Enterprise plan, new data rules.",
-      "hint_fr": "Désinscription en un clic.",
-      "hint_en": "Unsubscribe in one click."
+      "hint_fr": "Une fois par mois au plus. Désinscription en un clic.",
+      "hint_en": "Once a month at most. Unsubscribe in one click."
     },
     {
       "type": "footer-cta-band",

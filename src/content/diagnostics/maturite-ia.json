@@ -39,7 +39,7 @@
     },
     {
       "q": "Que valent des réponses déclaratives ?",
-      "a": "Ce qu'elles valent : un repère. Le diagnostic ne vérifie rien, il reflète la façon dont vous décrivez votre entreprise. Les erreurs vont presque toujours dans le même sens : utiliser ChatGPT tous les jours donne l'impression d'être avancé alors qu'aucun cas n'est en production. Répondez pour la situation réelle."
+      "a": "Ce qu'elles valent : un repère. Le diagnostic ne vérifie rien, il reflète la façon dont vous décrivez votre entreprise. Un piège : utiliser ChatGPT tous les jours donne l'impression d'être avancé alors qu'aucun cas n'est en production. Répondez pour la situation réelle."
     },
     {
       "q": "Quelle différence avec un audit IA ?",
@@ -65,7 +65,7 @@
     },
     {
       "q": "How reliable are self-reported answers?",
-      "a": "They are a reference point. The diagnostic verifies nothing; it reflects how you describe your company. Errors almost always go the same way: using ChatGPT daily feels advanced while nothing is in production. Answer for the real situation."
+      "a": "They are a reference point. The diagnostic verifies nothing; it reflects how you describe your company. One trap: using ChatGPT daily feels advanced while nothing is in production. Answer for the real situation."
     },
     {
       "q": "What is the difference with an AI audit?",
@@ -84,8 +84,8 @@
       "question_en": "How do you assess your company's AI maturity?",
       "term_fr": "Maturité IA",
       "term_en": "AI maturity",
-      "answer_fr": "On évalue la maturité IA en situant l'entreprise sur une échelle de cinq niveaux, de l'exploration à la transformation, à partir de cinq dimensions : les données, les process, les compétences des équipes, la gouvernance et le pilotage par la direction. Elle ne se mesure pas au nombre d'outils installés. Une seule dimension faible suffit à faire échouer un projet : le diagnostic ci-dessus les note séparément et désigne celle à traiter en premier.",
-      "answer_en": "You assess AI maturity by placing the company on a five-level scale, from exploration to transformation, based on five dimensions: data quality, process clarity, team skill, governance and leadership vision. Maturity isn't measured by the number of tools installed but by the strength of these foundations. A single weak axis is enough to make a project fail, which is why the diagnostic looks at them together rather than in isolation."
+      "answer_fr": "On évalue la maturité IA en situant l'entreprise sur une échelle de cinq niveaux, de l'exploration à la transformation, à partir de cinq dimensions : les données, les process, les compétences des équipes, la gouvernance et le pilotage par la direction. Elle ne se mesure pas au nombre d'outils installés. Une seule dimension faible peut faire échouer un projet : le diagnostic ci-dessus les note séparément et désigne celle à traiter en premier.",
+      "answer_en": "You assess AI maturity by placing the company on a five-level scale, from exploration to transformation, based on five dimensions: data quality, process clarity, team skill, governance and leadership vision. Maturity isn't measured by the number of tools installed but by the strength of these foundations. A single weak axis can make a project fail, which is why the diagnostic looks at them together rather than in isolation."
     },
     {
       "type": "diagnostic-stages",
@@ -147,8 +147,8 @@
       "kicker_en": "The 5 dimensions",
       "h2_fr": "Ce que mesurent les dix questions",
       "h2_en": "What the ten questions measure",
-      "lede_fr": "Deux questions par dimension. Une dimension faible suffit à bloquer un projet, c'est pourquoi le résultat les affiche séparément au lieu de les fondre dans une moyenne.",
-      "lede_en": "Two questions per dimension. One weak dimension is enough to block a project, which is why the result shows them separately rather than as an average.",
+      "lede_fr": "Deux questions par dimension. Une dimension faible peut bloquer un projet, c'est pourquoi le résultat les affiche séparément au lieu de les fondre dans une moyenne.",
+      "lede_en": "Two questions per dimension. One weak dimension can block a project, which is why the result shows them separately rather than as an average.",
       "rows": [
         {
           "kicker_fr": "Dimension 01",
@@ -291,8 +291,8 @@
         {
           "q_fr": "Que valent des réponses déclaratives ?",
           "q_en": "How reliable are self-reported answers?",
-          "a_fr": "Ce qu'elles valent : un repère. Le diagnostic ne vérifie rien, il reflète la façon dont vous décrivez votre entreprise. Les erreurs vont presque toujours dans le même sens : utiliser ChatGPT tous les jours donne l'impression d'être avancé alors qu'aucun cas n'est en production. Répondez pour la situation réelle.",
-          "a_en": "They are a reference point. The diagnostic verifies nothing; it reflects how you describe your company. Errors almost always go the same way: using ChatGPT daily feels advanced while nothing is in production. Answer for the real situation."
+          "a_fr": "Ce qu'elles valent : un repère. Le diagnostic ne vérifie rien, il reflète la façon dont vous décrivez votre entreprise. Un piège : utiliser ChatGPT tous les jours donne l'impression d'être avancé alors qu'aucun cas n'est en production. Répondez pour la situation réelle.",
+          "a_en": "They are a reference point. The diagnostic verifies nothing; it reflects how you describe your company. One trap: using ChatGPT daily feels advanced while nothing is in production. Answer for the real situation."
         },
         {
           "q_fr": "Quelle différence avec un audit IA ?",

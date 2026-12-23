@@ -86,8 +86,8 @@ export function manifestoSections(lang: Lang) {
     label_en: 'The reckoning',
     sub_fr: 'Acte I',
     sub_en: 'Act I',
-    text_fr: "Les abonnements s'empilent, les prototypes impressionnent en réunion, et les équipes continuent de ressaisir les mêmes données d'un outil à l'autre. Le goulot n'est presque jamais le modèle. Ce sont les données, les règles, et l'humain qui sait quand débrancher.",
-    text_en: "AI is everywhere and nowhere. Subscriptions pile up, prototypes impress in meetings, and teams keep re-keying the same data from one tool to the next. The bottleneck is almost never the model. It's the data, the rules, and the human who knows when to unplug.",
+    text_fr: "Les abonnements s'empilent, les prototypes impressionnent en réunion, et les équipes continuent de ressaisir les mêmes données d'un outil à l'autre. Le modèle ne suffit pas. Il faut des données, des règles, et un humain qui sait quand débrancher.",
+    text_en: "AI is everywhere and nowhere. Subscriptions pile up, prototypes impress in meetings, and teams keep re-keying the same data from one tool to the next. The model is not enough. You need data, rules, and a human who knows when to unplug.",
     tone: 'ink',
     stats: [
       { k: '45 min', label_fr: 'd’audit gratuit pour classer un ou deux chantiers.', label_en: 'of free audit to rank one or two projects.' },
