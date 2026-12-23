@@ -12,7 +12,7 @@ import { hasTiming, isBotSubmission } from "../../lib/honeypot";
 import { sendSuspectAlert } from "../../lib/suspect-alert";
 import { isValidPhone } from "../../lib/phone";
 import { SITE } from "../../site.config";
-import { BesoinSchema, BudgetSchema, libelleBesoin, libelleBudget } from "../../data/contact-choices";
+import { BesoinSchema, BudgetSchema, LettreSchema, libelleBesoin, libelleBudget } from "../../data/contact-choices";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, leadSourceRows, refererPath } from "../../lib/lead-source";
 
 export const prerender = false;
@@ -76,6 +76,8 @@ const ContactSchema = z.object({
   /** Besoin et budget : choix fermés facultatifs (src/data/contact-choices.ts), hors liste = ignoré. */
   besoin: BesoinSchema,
   budget: BudgetSchema,
+  /** Case facultative : recevoir aussi la lettre. */
+  newsletter: LettreSchema,
   /** Paramètres d'URL d'origine (?offer=…&intent=…), slugs uniquement. */
   offer: z.string().regex(/^[a-z0-9-]{1,60}$/).optional().or(z.literal("")),
   intent: z.string().regex(/^[a-z0-9-]{1,40}$/).optional().or(z.literal("")),
@@ -130,7 +132,8 @@ export const ALL: APIRoute = async ({ request }) => {
       { status: 400, headers: CORS_HEADERS },
     );
   }
-  const { email, lang, name, brief, phone, company, role, website, subject, besoin, budget, offer, intent, source } = parsed.data;
+  const { email, lang, name, brief, phone, company, role, website, subject, besoin, budget, newsletter, offer, intent, source } = parsed.data;
+  const optIn = Boolean(newsletter);
   const page = refererPath(request);
   const details = [
     ...(subject ? [{ label: "Objet", value: subject }] : []),
@@ -140,6 +143,7 @@ export const ALL: APIRoute = async ({ request }) => {
     ...(intent ? [{ label: "Intention (URL)", value: intent }] : []),
     ...(name ? [{ label: "Nom", value: name }] : []),
     { label: "Téléphone", value: phone, emphasis: true },
+    { label: "Lettre mensuelle", value: optIn ? "inscription demandée" : "non (ne pas ajouter à une liste)" },
     ...leadSourceRows(source, page),
   ];
   // Honeypot : un bot a rempli le champ caché → faux succès silencieux
@@ -175,7 +179,6 @@ export const ALL: APIRoute = async ({ request }) => {
           leadCanalTag(source),
         ],
       }),
-      emitEvent("contact_submitted", { email, firstName, ...leadAttribution(source) }),
     ]);
     // Pas de clé d'envoi : la demande n'a atteint personne. On le dit, pas de faux succès.
     if (internal.skipped) {
@@ -185,15 +188,25 @@ export const ALL: APIRoute = async ({ request }) => {
         { status: 503, headers: CORS_HEADERS },
       );
     }
-    await upsertSubscriber({
-      email,
-      name: firstName,
-      fields: {
-        ...(company ? { company } : {}),
-        ...(role ? { role } : {}),
-      },
-      groups: ["117973699968108238"],
-    });
+    // Audience et lettre : UNIQUEMENT si la case a été cochée. La demande est déjà partie : un échec
+    // ici se lit dans le journal, il ne la fait jamais passer pour perdue.
+    if (optIn) {
+      await Promise.all([
+        emitEvent("contact_submitted", { email, firstName, ...leadAttribution(source) }).catch((err) =>
+          console.error("[api/contact] audience non mise à jour", err),
+        ),
+        upsertSubscriber({
+          email,
+          name: firstName,
+          fields: {
+            ...(company ? { company } : {}),
+            ...(role ? { role } : {}),
+          },
+          // Groupe MailerLite « newsletter » (le même que /api/newsletter) : le consentement porte sur la lettre.
+          groups: ["114701253078942792"],
+        }),
+      ]);
+    }
     const maskedEmail = email.replace(/(?<=.{3}).(?=.*@)/g, "*");
     console.log(JSON.stringify({ ts: new Date().toISOString(), action: "contact_submitted", ...leadSourceLog(source, page), ip, email: maskedEmail }));
     return Response.json({ ok: true, redirect: "/bienvenue/contact" }, { status: 200, headers: CORS_HEADERS });

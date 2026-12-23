@@ -1,17 +1,17 @@
 /**
  * API · POST /api/devis
- * Devis configurateur (offre flagship) → récap client + alerte interne.
+ * Devis configurateur (offre flagship) → récap client + alerte interne. Aucune inscription : la route
+ * ne porte pas de case, personne n'entre donc dans une liste ni dans une audience.
  */
 import type { APIRoute } from "astro";
-import { sendEmail, EMAIL_INTERNAL_TO, emitEvent } from "../../lib/resend";
-import { upsertSubscriber } from "../../lib/mailerlite";
+import { sendEmail, EMAIL_INTERNAL_TO } from "../../lib/resend";
 import DevisRecap from "../../lib/emails/DevisRecap";
 import InternalLeadAlert, { internalLeadSubject } from "../../lib/emails/InternalLeadAlert";
 import { z } from "zod";
 import { hasTiming, isBotSubmission } from "../../lib/honeypot";
 import { sendSuspectAlert } from "../../lib/suspect-alert";
 import { SITE } from "../../site.config";
-import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, leadSourceRows, refererPath } from "../../lib/lead-source";
+import { LeadSourceSchema, leadCanalTag, leadSourceLog, leadSourceRows, refererPath } from "../../lib/lead-source";
 
 export const prerender = false;
 
@@ -170,9 +170,7 @@ export const ALL: APIRoute = async ({ request }) => {
           leadCanalTag(source),
         ],
       }),
-      emitEvent("contact_submitted", { email, firstName, reference, slug, ...leadAttribution(source) }),
     ]);
-    await upsertSubscriber({ email, groups: ["114701210983859842"] });
     const maskedEmail = email.replace(/(?<=.{3}).(?=.*@)/g, "*");
     console.log(JSON.stringify({ ts: new Date().toISOString(), action: "devis_submitted", ...leadSourceLog(source, page), ip, email: maskedEmail }));
     return Response.json({ ok: true, reference, redirect: "/bienvenue/devis" }, { status: 200, headers: CORS_HEADERS });

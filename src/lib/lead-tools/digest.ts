@@ -44,13 +44,16 @@ export interface LeadToolDigest {
 }
 
 /**
- * Diagnostic : y a-t-il réellement une dimension en retrait ? Non quand toutes les dimensions ont
- * le même score (le « minimum » n'est alors qu'un ex æquo tranché par l'ordre), et a fortiori au
- * maximum (30 sur 30 : `maximal`). Aucun point faible ni « blocage » ne doit alors être affirmé.
+ * Diagnostic : y a-t-il réellement une dimension en retrait (`named`, avec sa réponse la plus basse) ?
+ * Non quand toutes les dimensions ont le même score (`even` : le « minimum » n'est alors qu'un ex æquo
+ * tranché par l'ordre), a fortiori au maximum (30 sur 30 : `maximal`), ni quand aucune n'est un point
+ * faible (`weak` null). Aucun point faible ni « blocage » ne doit alors être affirmé.
  */
-function diagSpread(res: DiagnosticResult): { even: boolean; maximal: boolean } {
+function diagSpread(res: DiagnosticResult) {
   const even = res.dims.every((d) => d.score === res.dims[0].score);
-  return { even, maximal: even && res.weak.score >= res.weak.max };
+  const weak = even ? null : res.weak;
+  const named = weak && { ...weak, lowest: weak.questions.slice().sort((a, b) => a.value - b.value)[0] };
+  return { even, maximal: res.total === res.max, named };
 }
 
 /**
@@ -69,30 +72,31 @@ function budgetShort(plafond: number, coutMensuel: number): string {
 export function digestLeadTool(res: LeadToolResult, opts: { hasPdf?: boolean } = {}): LeadToolDigest {
   const hasPdf = opts.hasPdf !== false;
   if (res.tool === 'diagnostic-maturite-ia') {
-    const lowest = res.weak.questions.slice().sort((a, b) => a.value - b.value)[0];
-    const { even, maximal } = diagSpread(res);
+    const { even, maximal, named } = diagSpread(res);
     const nDims = res.dims.length;
     return {
       toolLabel: LEAD_TOOL_LABEL[res.tool],
       visitorSubject: `Votre rapport de maturité IA · niveau ${res.level.level} sur 5`,
       preview: `Niveau ${res.level.level} sur 5, ${res.level.name}. ${hasPdf ? 'Votre rapport complet est en pièce jointe.' : 'Votre résultat est détaillé dans cet e-mail.'}`,
       headline: `Niveau ${res.level.level} sur 5 (${res.level.name}) · ${res.total}/${res.max} · ${
-        maximal ? 'niveau maximal, aucune dimension en retrait' : even ? 'aucune dimension en retrait' : `point faible : ${res.weak.name}`
+        maximal ? 'niveau maximal, aucune dimension en retrait' : even ? 'aucune dimension en retrait' : named ? `point faible : ${named.name}` : 'aucun point faible'
       }`,
       metrics: [
         { label: 'Niveau', value: `${res.level.level} sur 5 · ${res.level.name}`, accent: true },
         { label: 'Score', value: `${res.total} sur ${res.max}` },
         even
           ? { label: 'Dimensions', value: maximal ? 'Toutes au maximum' : 'Toutes au même niveau' }
-          : { label: 'À traiter en premier', value: res.weak.name },
+          : named
+            ? { label: 'À traiter en premier', value: named.name }
+            : { label: 'Point faible', value: 'Aucun' },
       ],
       sections: [
         {
           title: 'Scores par dimension',
           rows: res.dims.map((d) => ({
-            label: !even && d.key === res.weak.key ? `${d.name} (la plus faible)` : d.name,
+            label: d.key === named?.key ? `${d.name} (la plus faible)` : d.name,
             value: `${d.score} sur ${d.max}`,
-            emphasis: !even && d.key === res.weak.key,
+            emphasis: d.key === named?.key,
           })),
         },
         ...res.dims.map((d) => ({
@@ -100,19 +104,21 @@ export function digestLeadTool(res: LeadToolResult, opts: { hasPdf?: boolean } =
           rows: d.questions.map((q) => ({ label: `${q.n}. ${q.text}`, value: `${q.answer} (${q.value}/3)`, emphasis: q.value <= 1 })),
         })),
       ],
-      angle: even
+      angle: !named
         ? [
             maximal
               ? `Niveau ${res.level.level} (${res.level.name}), ${res.total} sur ${res.max} : aucune dimension en retrait, les ${nDims} sont au maximum.`
-              : `Niveau ${res.level.level} (${res.level.name}), ${res.total} sur ${res.max} : aucune dimension en retrait, les ${nDims} sont au même niveau (${res.weak.score} sur ${res.weak.max}).`,
-            maximal
+              : even
+                ? `Niveau ${res.level.level} (${res.level.name}), ${res.total} sur ${res.max} : aucune dimension en retrait, les ${nDims} sont au même niveau (${res.dims[0].score} sur ${res.dims[0].max}).`
+                : `Niveau ${res.level.level} (${res.level.name}), ${res.total} sur ${res.max}. ${res.order}`,
+            res.level.noAudit
               ? `Niveau ${res.level.level} : parler d'industrialisation et de gouvernance, pas d'un blocage.`
               : `Partir du premier chantier visé par la personne plutôt que d'une dimension à corriger.`,
             `Le rapport lui suggère : « ${res.level.next} »`,
           ]
         : [
-            `Niveau ${res.level.level} (${res.level.name}), ${res.total} sur ${res.max} : la dimension la plus faible est ${res.weak.name} (${res.weak.score} sur ${res.weak.max}).`,
-            `Ouvrir par la question « ${lowest.text} » : réponse « ${lowest.answer} ».`,
+            `Niveau ${res.level.level} (${res.level.name}), ${res.total} sur ${res.max} : la dimension la plus faible est ${named.name} (${named.score} sur ${named.max}).`,
+            `Ouvrir par la question « ${named.lowest.text} » : réponse « ${named.lowest.answer} ».`,
             `Le rapport lui suggère : « ${res.level.next} »`,
           ],
       pages: 4,
@@ -187,18 +193,19 @@ export function gmailComposeUrl(to: string, subject: string, paragraphs: string[
 /** Brouillon de réponse au visiteur (paragraphes), repris par le lien Gmail de l'alerte. */
 export function replyDraft(res: LeadToolResult): { subject: string; paragraphs: string[] } {
   if (res.tool === 'diagnostic-maturite-ia') {
-    const lowest = res.weak.questions.slice().sort((a, b) => a.value - b.value)[0];
-    const { even, maximal } = diagSpread(res);
-    if (even) {
+    const { even, maximal, named } = diagSpread(res);
+    if (!named) {
       return {
         subject: `Votre diagnostic de maturité IA (niveau ${res.level.level} sur 5)`,
         paragraphs: [
           'Bonjour,',
-          `Merci d'avoir fait le diagnostic de maturité IA sur waimia.com. Votre résultat : niveau ${res.level.level} sur 5 (${res.level.name}), avec ${maximal ? 'toutes les dimensions au maximum' : 'des dimensions toutes au même niveau'}.`,
-          maximal
+          `Merci d'avoir fait le diagnostic de maturité IA sur waimia.com. Votre résultat : niveau ${res.level.level} sur 5 (${res.level.name}), ${maximal ? 'avec toutes les dimensions au maximum' : even ? 'avec des dimensions toutes au même niveau' : 'sans point faible'}.`,
+          res.level.noAudit
             ? `À ce niveau, la question est moins de démarrer que d'industrialiser et de gouverner. Où en êtes-vous sur ces deux points ?`
-            : `Aucune dimension ne ressort en retrait : le plus utile est de partir de ce que vous voulez réaliser en premier. Quel est le premier chantier que vous avez en tête ?`,
-          `Si c'est utile, on peut en parler 45 minutes en visio, gratuitement : ${AUDIT_RDV_URL}`,
+            : `${even ? 'Aucune dimension ne ressort en retrait' : 'Rien ne bloque'} : le plus utile est de partir de ce que vous voulez réaliser en premier. Quel est le premier chantier que vous avez en tête ?`,
+          res.level.noAudit
+            ? 'Si vous avez un sujet précis en tête, décrivez-le en répondant à cet e-mail.'
+            : `Si c'est utile, on peut en parler 45 minutes en visio, gratuitement : ${AUDIT_RDV_URL}`,
           'Bien à vous,\nWaimia',
         ],
       };
@@ -207,8 +214,8 @@ export function replyDraft(res: LeadToolResult): { subject: string; paragraphs: 
       subject: `Votre diagnostic de maturité IA (niveau ${res.level.level} sur 5)`,
       paragraphs: [
         'Bonjour,',
-        `Merci d'avoir fait le diagnostic de maturité IA sur waimia.com. Votre résultat : niveau ${res.level.level} sur 5 (${res.level.name}), avec ${res.weak.name} comme point à traiter en premier.`,
-        `Une question pour aller plus loin : sur « ${lowest.text} », vous avez répondu « ${lowest.answer} ». Qu'est-ce qui bloque aujourd'hui de ce côté ?`,
+        `Merci d'avoir fait le diagnostic de maturité IA sur waimia.com. Votre résultat : niveau ${res.level.level} sur 5 (${res.level.name}), avec ${named.name} comme point à traiter en premier.`,
+        `Une question pour aller plus loin : sur « ${named.lowest.text} », vous avez répondu « ${named.lowest.answer} ». Qu'est-ce qui bloque aujourd'hui de ce côté ?`,
         `Si c'est utile, on peut en parler 45 minutes en visio, gratuitement : ${AUDIT_RDV_URL}`,
         'Bien à vous,\nWaimia',
       ],

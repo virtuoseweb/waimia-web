@@ -20,6 +20,7 @@ import {
   SOFT,
 } from "./_layout";
 import { SITE } from "../../site.config";
+import { CONTACT_NEXT } from "../../data/diagnostic-maturite-ia";
 
 const SERIF = "'Instrument Serif', Georgia, 'Times New Roman', serif";
 
@@ -37,6 +38,8 @@ interface Props {
   attachments?: { filename: string; sizeBytes: number }[];
   /** Langue de l'e-mail */
   lang?: "fr" | "en";
+  /** Précision propre à la ressource (LEAD_MAGNETS[slug].note) */
+  note?: string;
   /** Résultats saisis ou calculés à l'écran, recopiés tels quels */
   summary?: SummaryLine[];
   /** URL de prise de rendez-vous pour l'audit */
@@ -69,6 +72,8 @@ export interface ReportEmail {
   pdf: { filename: string; sizeBytes: number; pages: number } | null;
   /** URL de prise de rendez-vous (absolue, ancrée #rdv). */
   bookingUrl: string;
+  /** Formulaire de contact, à la place du rendez-vous : niveau du diagnostic qui dit de se passer d'audit. */
+  contactUrl?: string;
 }
 
 function ReportDelivery(report: ReportEmail, pageUrl: string, refusUrl?: string): string {
@@ -85,6 +90,13 @@ function ReportDelivery(report: ReportEmail, pageUrl: string, refusUrl?: string)
   const pdfBlock = report.pdf
     ? `<p style="${pStyle}">Le rapport complet est joint à cet e-mail : <strong>${escapeHtml(report.pdf.filename)}</strong> <span style="color:${MUTED};">(PDF, ${report.pdf.pages} pages, environ ${sizeKo} Ko)</span>. Il reprend le détail de vos réponses, la lecture du résultat et la prochaine étape.</p>`
     : `<p style="${pStyle}">Le rapport PDF n'a pas pu être joint cette fois. Votre résultat est ci-dessus ; nous vous envoyons le rapport complet à la main dans la journée.</p>`;
+  const next = report.contactUrl
+    ? { text: `${CONTACT_NEXT.title} ${CONTACT_NEXT.body}`, url: report.contactUrl, button: CONTACT_NEXT.button }
+    : {
+        text: "Pour passer de ce résultat à un premier chantier, l'audit IA dure 45 minutes en visio. Il est gratuit et se termine par une cartographie écrite.",
+        url: report.bookingUrl,
+        button: "Réserver l'audit IA",
+      };
   const content =
     `<p style="${eyebrowStyle}">${escapeHtml(report.toolLabel)}</p>` +
     `<h1 style="${h1Style}">Votre rapport est prêt</h1>` +
@@ -92,8 +104,8 @@ function ReportDelivery(report: ReportEmail, pageUrl: string, refusUrl?: string)
     `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">${metrics}</table>` +
     `</div>` +
     pdfBlock +
-    `<p style="${pStyle}">Pour passer de ce résultat à un premier chantier, l'audit IA dure 45 minutes en visio. Il est gratuit et se termine par une cartographie écrite.</p>` +
-    `<p style="margin:24px 0 28px;"><a href="${escapeUrl(report.bookingUrl)}" style="${buttonLinkStyle}">Réserver l'audit IA</a></p>` +
+    `<p style="${pStyle}">${next.text}</p>` +
+    `<p style="margin:24px 0 28px;"><a href="${escapeUrl(next.url)}" style="${buttonLinkStyle}">${next.button}</a></p>` +
     `<p style="${pStyle}margin:0 0 2px;">Bien à vous,</p>` +
     `<p style="${pStyle}">L'équipe Waimia</p>` +
     refusLine(refusUrl, "fr") +
@@ -106,6 +118,7 @@ export default function LeadMagnetDelivery({
   pageUrl,
   attachments = [],
   lang = "fr",
+  note,
   summary = [],
   auditUrl,
   report,
@@ -171,6 +184,7 @@ export default function LeadMagnetDelivery({
     `<p style="${pStyle}">${intro}${introDetail}</p>` +
     fileBlock +
     summaryBlock +
+    (note ? `<p style="${pStyle}">${escapeHtml(note)}</p>` : "") +
     `<p style="${pStyle}">${en ? "The online page stays available:" : "La page en ligne reste accessible :"} <a href="${escapeUrl(pageUrl)}" style="${accentLinkStyle}">${escapeHtml(pageUrl)}</a></p>` +
     `<p style="${pStyle}">${en ? `To go from this to a first project, the AI audit lasts 45 minutes by video and is free: <a href="${escapeUrl(auditUrl)}" style="${accentLinkStyle}">pick a slot</a>.` : `Pour passer de ces éléments à un premier chantier, l'audit IA dure 45 minutes en visio et il est gratuit : <a href="${escapeUrl(auditUrl)}" style="${accentLinkStyle}">choisir un créneau</a>.`}</p>` +
     refusLine(refusUrl, lang) +

@@ -4,6 +4,7 @@ import FormGuard from '../ui/atoms/FormGuard.astro';
 // Action vers /api/contact (le champ message est envoyé comme `brief`, contrat de l'API). Bilingue.
 import type { SectionByType } from '@waimia/ds-kernel';
 import Kicker from '../ui/atoms/Kicker.astro';
+import { LETTRE_LABEL } from '../../data/contact-choices';
 
 interface Props {
   data: SectionByType<'contact-form'>;
@@ -63,6 +64,10 @@ const details = data.details ?? [];
         <label for="cf-message">{messageLabel}</label>
         <textarea id="cf-message" name="brief" rows="4" required class="contact-form__textarea" aria-describedby="cf-error"></textarea>
       </div>
+      <label class="contact-form__optin">
+        <input type="checkbox" name="newsletter" />
+        <span>{LETTRE_LABEL[lang]}</span>
+      </label>
       <p id="cf-error" class="contact-form__error" aria-live="assertive" hidden data-cf-error></p>
       <button type="submit" class="contact-form__btn" data-mag="0.15">{submit}</button>
       {hint && <p class="contact-form__hint u-hint-mono">{hint}</p>}
@@ -149,6 +154,9 @@ const details = data.details ?? [];
   .contact-form__input:focus-visible,
   .contact-form__textarea:focus-visible { border-color: var(--ink); outline: 2px solid var(--ink); outline-offset: 2px; }
   .contact-form__input--error { border-color: var(--accent-text); }
+  .contact-form__optin { display: flex; align-items: flex-start; gap: var(--space-2); font-size: var(--text-small); line-height: var(--leading-body); color: var(--ink); cursor: pointer; }
+  .contact-form__optin input { margin: 0; width: 24px; height: 24px; flex-shrink: 0; accent-color: var(--ink); }
+  .contact-form__optin input:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
   .contact-form__error {
     font-family: var(--font-mono);
     font-size: var(--text-small);
@@ -186,7 +194,7 @@ const details = data.details ?? [];
     background: var(--ink);
     --hairline: rgba(var(--paper-rgb), 0.16);
   }
-  .contact-form[data-bg='ink'] :is(h2, .contact-form__body, .contact-form__detail dd, .contact-form__detail dd a) { color: var(--paper); }
+  .contact-form[data-bg='ink'] :is(h2, .contact-form__body, .contact-form__detail dd, .contact-form__detail dd a, .contact-form__optin) { color: var(--paper); }
   .contact-form[data-bg='ink'] .contact-form__form { background: rgba(var(--paper-rgb), 0.04); }
   .contact-form[data-bg='ink'] .contact-form__input,
   .contact-form[data-bg='ink'] .contact-form__textarea { background: rgba(var(--paper-rgb), 0.06); color: var(--paper); }
@@ -214,6 +222,7 @@ const details = data.details ?? [];
     var phone = form.querySelector('input[name="phone"]');
     var brief = form.querySelector('textarea[name="brief"]');
     var honeypot = form.querySelector('input[name="website"]');
+    var optin = form.querySelector('input[name="newsletter"]');
     var errorEl = form.querySelector('[data-cf-error]');
     var btn = form.querySelector('.contact-form__btn');
     function showError(msg, field) {
@@ -242,6 +251,7 @@ const details = data.details ?? [];
       if (!briefVal) { showError(lang === 'fr' ? 'Écrivez un message.' : 'Write a message.', brief); if (brief) brief.focus(); return; }
       if (btn) btn.disabled = true;
       var payload = { name: nameVal, email: emailVal, phone: phoneVal, brief: briefVal, lang: lang, website: honeypot ? honeypot.value : '', _t: (form.querySelector('input[name="_t"]') || {}).value || '', source: window.wmLeadSource ? window.wmLeadSource() : undefined };
+      if (optin && optin.checked) payload.newsletter = true;
       try {
         var res = await fetch(form.getAttribute('action') || '/api/contact', {
           method: 'POST',

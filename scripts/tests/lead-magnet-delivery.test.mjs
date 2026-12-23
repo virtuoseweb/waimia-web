@@ -386,6 +386,15 @@ test('newsletter sans clé Resend : 503 honnête (plus de faux succès)', async 
   process.env.RESEND_API_KEY = 'test_key_factice';
 });
 
+test('newsletter sans clé MailerLite : 503 honnête, aucun e-mail de bienvenue', async () => {
+  reset();
+  const { ALL } = await import(srcUrl('pages/api/newsletter.ts'));
+  const res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com' }) });
+  assert.equal(res.status, 503);
+  assert.equal((await res.json()).code, 'newsletter_not_configured');
+  assert.equal(received.length, 0);
+});
+
 test('slug d’outil sans result : 400 invalid_result, rien envoyé, même avec headline et summary clients', async () => {
   reset();
   const toolMagnets = { ...magnets, 'calculateur-roi-ia': { title: 'Estimation', path: '/ressources/outils/calculateur-roi-ia' } };
@@ -806,7 +815,7 @@ const depuis = (paquet) => createRequire(realpathSync(join(ROOT, 'node_modules',
 const { transform } = depuis('astro')('@astrojs/compiler');
 const { JSDOM } = depuis('@4hse/astro-llms-txt')('jsdom');
 const compiles = new Map();
-for (const p of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'components/ui/atoms/FormGuard', 'components/ui/atoms/Kicker']) {
+for (const p of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'sections/lead-capture-band/Component', 'components/ui/atoms/FormGuard', 'components/ui/atoms/Kicker']) {
   const filename = join(ROOT, 'src', `${p}.astro`);
   const { code } = await transform(readFileSync(filename, 'utf8'), { filename, compact: true, internalURL: 'astro/compiler-runtime', resolvePath: async (s) => s });
   compiles.set(pathToFileURL(filename).href, code);
@@ -819,6 +828,7 @@ registerHooks({
 });
 const { default: LeadCapture } = await import(srcUrl('components/ui/organisms/conversion/LeadCapture.astro'));
 const { default: CtaFormInline } = await import(srcUrl('components/sections/CtaFormInline.astro'));
+const { default: LeadCaptureBand } = await import(srcUrl('sections/lead-capture-band/Component.astro'));
 const conteneur = await experimental_AstroContainer.create();
 
 const ressource = 'charte-ia-entreprise';
@@ -1055,4 +1065,49 @@ test('garde : une section annonce le nombre de pages du PDF joint, et son titre 
   }
   assert.ok(comptees >= 40 && titres.size >= 60, `garde devenue creuse : ${comptees} nombres de pages, ${titres.size} titres`);
   assert.deepEqual(fautes, [], 'Le texte de la section doit décrire la ressource de son `lead_magnet`');
+});
+
+// ───── La charte : le PDF envoyé est vierge, la version à faire signer est le fichier Word ─────
+/** Phrase qui dit la charte à signer sans dire qu'elle se complète d'abord ; null s'il n'y en a pas. « Signer
+ * avec un prestataire » et « sign-up » parlent d'autre chose. */
+const SIGNER = /\bsign(?:er|ez|ed|ing)?(?![\w-]| avec\b| with\b)/i;
+const vierge = (t) => plat(t.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')).split(/(?<=[.!?])\s+/).find((p) => SIGNER.test(p) && !/compléter|complete|adapt/i.test(p)) ?? null;
+
+test('charte : le PDF n’est jamais dit prêt à signer ; la page et l’e-mail nomment la version Word à compléter', async () => {
+  for (const t of ['Recevez la charte en PDF, prête à faire signer', 'Le modèle complet en neuf articles, mis en page pour être imprimé et signé', 'A template each user can sign']) assert.ok(vierge(t), `la garde ne voit pas : ${t}`);
+  for (const t of ["Vos règles d'usage, à adapter et à faire signer.", 'Avant de signer avec qui que ce soit', 'Sent by email, no newsletter sign-up']) assert.equal(vierge(t), null, `la garde accuse à tort : ${t}`);
+
+  // 1. Textes : la copie partagée, les sections qui posent le formulaire de la charte, les cartes vers sa page.
+  const lu = [['src/data/conversion.ts', LEAD_CAPTURE_COPY[ressource]], ...sectionsDeRessource().filter(([, o]) => o.lead_magnet === ressource)];
+  const sections = lu.length - 1;
+  for (const f of readdirSync(join(ROOT, 'src/content'), { recursive: true }).filter((f) => f.endsWith('.json'))) {
+    JSON.parse(readFileSync(join(ROOT, 'src/content', f), 'utf8'), (_, o) => (o?.href === LEAD_MAGNETS[ressource].path && lu.push([`src/content/${f}`, o]), o));
+  }
+  assert.ok(sections >= 20 && lu.length >= sections + 6, `découverte cassée : ${sections} sections, ${lu.length} textes`);
+  const page = readFileSync(join(ROOT, `src/pages${LEAD_MAGNETS[ressource].path}.astro`), 'utf8');
+  lu.push([`src/pages${LEAD_MAGNETS[ressource].path}.astro`, page]);
+  assert.deepEqual(lu.flatMap(([source, o]) => chaines(o).filter(vierge).map((t) => `${source} : ${t}`)), []);
+
+  // 2. La bande telle qu'elle est servie (formulaire et mention légale compris), puis l'e-mail de la vraie route.
+  const MOT = { fr: /à compléter puis à faire signer est le fichier Word/, en: /to complete and then have signed is the Word file/ };
+  const lire = (html) => new JSDOM(sansScript(html).replace(/<style[^]*?<\/style>/g, '')).window.document.body.textContent.replace(/\s+/g, ' ');
+  assert.match(page, MOT.fr, 'page du modèle');
+  for (const lang of ['fr', 'en']) {
+    const bande = lire(await rendre({ de: LeadCaptureBand, props: { lang, data: { type: 'lead-capture-band', lead_magnet: ressource } } }, true));
+    assert.equal(vierge(bande), null, `bande ${lang}`);
+    assert.match(bande, MOT[lang], `bande ${lang}`);
+    for (const summary of [undefined, [{ label: 'Entreprise', value: 'Atelier Durand' }]]) {
+      reset();
+      const r = await appeler(JSON.stringify({ ...good, slug: ressource, lang, summary }), 'application/json');
+      assert.equal(r.status, 200);
+      const email = lire(auVisiteur()[0].body.html);
+      assert.equal(vierge(email), null, `e-mail ${lang}`);
+      assert.match(email, MOT[lang], `e-mail ${lang}, champs personnalisés : ${Boolean(summary)}`);
+      assert.ok(email.includes(LEAD_MAGNETS[ressource].path), `e-mail ${lang} : lien vers la page du modèle`);
+    }
+  }
+  // Une ressource sans version Word ne dit rien de tel.
+  reset();
+  await processLeadMagnet(good, deps);
+  assert.doesNotMatch(auVisiteur()[0].body.html, /Word/);
 });
