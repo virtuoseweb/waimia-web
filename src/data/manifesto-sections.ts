@@ -143,10 +143,10 @@ export function manifestoSections(lang: Lang) {
     kicker_html_fr: '<span style="color:var(--accent-text)">III.</span> Sous le capot',
     kicker_html_en: '<span style="color:var(--accent-text)">III.</span> Under the hood',
     texture: 'signature-grid',
-    h2_fr: 'Notre outil <i class="accent">interne</i>.<br />Le cadre de travail du studio.',
-    h2_en: 'Waimia <i class="accent">OS</i>.<br />The studio’s working framework.',
-    subtitle_fr: 'Il enregistre chaque action des agents et les coordonne, et sert de base de travail aux missions. Ce qui est construit pour vous reste chez vous.',
-    subtitle_en: 'The studio’s internal tool: it records every agent action and coordinates the agents. It serves as the working base for engagements. What is built for you stays with you.',
+    h2_fr: 'Notre outil <i class="accent">interne</i>.<br />En construction.',
+    h2_en: 'Waimia <i class="accent">OS</i>.<br />Under construction.',
+    subtitle_fr: 'Il enregistre chaque action des agents et les coordonne. Nous le construisons d’abord pour nous, avec les principes que nous suivons en mission. Ce qui est construit pour vous reste chez vous.',
+    subtitle_en: 'The studio’s internal tool: it records every agent action and coordinates the agents. We are building it for ourselves first, on the principles we follow in engagements. What is built for you stays with you.',
     buttons: [
       {
         label_fr: 'Voir la méthode →',

@@ -7,7 +7,7 @@
   "description_en": "WordPress agency for SMBs: build, redesign, WooCommerce with Stripe, forms connected to the CRM. From €{{prix.web.solo.site.en}} excl. VAT, maintenance optional.",
   "slug": "wordpress",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "web",
   "tags": [
     "wordpress",
@@ -52,7 +52,7 @@
     },
     {
       "q": "Combien de temps et combien ça coûte ?",
-      "a": "Nous fixons le délai à l'appel de cadrage de 30 minutes, une fois le périmètre connu. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT, site de 6 à 12 pages pour une TPE à {{prix.web.tpe.site}} € HT, site corporate ou refonte d'environ 20 pages pour une PME à {{prix.web.pme.site}} € HT. Boutique WooCommerce avec Stripe : {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille (jusqu'à 50, 200 ou 500 produits). L'hébergement et le nom de domaine sont à votre nom."
+      "a": "Nous fixons le délai à l'audit gratuit de 45 minutes en visio, une fois le périmètre connu. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT, site de 6 à 12 pages pour une TPE à {{prix.web.tpe.site}} € HT, site corporate ou refonte d'environ 20 pages pour une PME à {{prix.web.pme.site}} € HT. Boutique WooCommerce avec Stripe : {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille (jusqu'à 50, 200 ou 500 produits). L'hébergement et le nom de domaine sont à votre nom."
     }
   ],
   "faq_en": [
@@ -82,7 +82,7 @@
     },
     {
       "q": "How long and how much?",
-      "a": "The timeline is set during the 30-minute scoping call, once the scope is known. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT, 6-to-12-page site for a small business at €{{prix.web.tpe.site.en}}, corporate site or redesign of about 20 pages for an SME at €{{prix.web.pme.site.en}}. WooCommerce shop with Stripe: €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size (up to 50, 200 or 500 products). Hosting and domain are in your name."
+      "a": "The timeline is set during the free 45-minute audit by video call, once the scope is known. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT, 6-to-12-page site for a small business at €{{prix.web.tpe.site.en}}, corporate site or redesign of about 20 pages for an SME at €{{prix.web.pme.site.en}}. WooCommerce shop with Stripe: €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size (up to 50, 200 or 500 products). Hosting and domain are in your name."
     }
   ],
   "sections": [
@@ -145,8 +145,8 @@
         },
         {
           "value": "3 modes",
-          "label_fr": "classique, WooCommerce ou headless, choisi au cadrage",
-          "label_en": "classic, WooCommerce or headless, chosen at scoping",
+          "label_fr": "classique, WooCommerce ou headless, choisi à l'audit",
+          "label_en": "classic, WooCommerce or headless, chosen at the audit",
           "emphasis": false
         },
         {
@@ -502,8 +502,8 @@
       "kicker_en": "§ The grid",
       "h2_fr": "Combien coûte un site WordPress",
       "h2_en": "How much a WordPress site costs",
-      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, puis maintenance en abonnement. Le mode (WordPress classique ou WooCommerce avec Stripe) se choisit à l'appel de cadrage de 30 minutes, sans devis.",
-      "lede_en": "Setup at a fixed price by the size of your business, then maintenance by subscription. The mode (classic WordPress or WooCommerce with Stripe) is chosen during the 30-minute scoping call, with no quote.",
+      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, puis maintenance en abonnement. Le mode (WordPress classique ou WooCommerce avec Stripe) se choisit à l'audit gratuit de 45 minutes en visio, sans devis.",
+      "lede_en": "Setup at a fixed price by the size of your business, then maintenance by subscription. The mode (classic WordPress or WooCommerce with Stripe) is chosen during the free 45-minute audit by video call, with no quote.",
       "tiers": [
         {
           "name_fr": "Solopreneur et micro-entreprise",
@@ -524,8 +524,8 @@
             "WooCommerce shop up to 50 products, payment and shipping configured: €{{prix.web.solo.boutique.en}} excl. VAT"
           ],
           "cta": {
-            "label_fr": "Cadrer mon site →",
-            "label_en": "Scope my site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=wordpress&intent=solo",
             "variant": "ghost"
           }
@@ -575,8 +575,8 @@
             "WooCommerce shop up to 500 products, two integrations: €{{prix.web.pme.boutique.en}} excl. VAT"
           ],
           "cta": {
-            "label_fr": "Cadrer un site PME →",
-            "label_en": "Scope an SME site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=wordpress&intent=pme",
             "variant": "ghost"
           }
@@ -661,9 +661,9 @@
         },
         {
           "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Nous fixons le délai à l'appel de cadrage de 30 minutes, une fois le périmètre connu. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT, site de 6 à 12 pages pour une TPE à {{prix.web.tpe.site}} € HT, site corporate ou refonte d'environ 20 pages pour une PME à {{prix.web.pme.site}} € HT. Boutique WooCommerce avec Stripe : {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille (jusqu'à 50, 200 ou 500 produits). L'hébergement et le nom de domaine sont à votre nom.",
+          "a_fr": "Nous fixons le délai à l'audit gratuit de 45 minutes en visio, une fois le périmètre connu. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT, site de 6 à 12 pages pour une TPE à {{prix.web.tpe.site}} € HT, site corporate ou refonte d'environ 20 pages pour une PME à {{prix.web.pme.site}} € HT. Boutique WooCommerce avec Stripe : {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille (jusqu'à 50, 200 ou 500 produits). L'hébergement et le nom de domaine sont à votre nom.",
           "q_en": "How long and how much?",
-          "a_en": "The timeline is set during the 30-minute scoping call, once the scope is known. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT, 6-to-12-page site for a small business at €{{prix.web.tpe.site.en}}, corporate site or redesign of about 20 pages for an SME at €{{prix.web.pme.site.en}}. WooCommerce shop with Stripe: €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size (up to 50, 200 or 500 products). Hosting and domain are in your name."
+          "a_en": "The timeline is set during the free 45-minute audit by video call, once the scope is known. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT, 6-to-12-page site for a small business at €{{prix.web.tpe.site.en}}, corporate site or redesign of about 20 pages for an SME at €{{prix.web.pme.site.en}}. WooCommerce shop with Stripe: €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size (up to 50, 200 or 500 products). Hosting and domain are in your name."
         }
       ]
     },
@@ -688,8 +688,8 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Cadrer un site WordPress →",
-          "label_en": "Scope a WordPress site →",
+          "label_fr": "Parler de mon site WordPress →",
+          "label_en": "Talk about my WordPress site →",
           "href": "/contact?offer=wordpress&intent=cadrage",
           "variant": "ghost"
         }

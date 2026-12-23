@@ -6,11 +6,10 @@ export const prerender = true;
 // Pattern identique à /mentions-legales (page de confiance statique, FR monolingue
 // en prod via le court-circuit hasBilingualMirror ; contenu bilingue inline via <Bi>).
 //
-// Raison d'être : cette page est liée depuis 2 templates live (chips de provenance) :
-//  - CaseStudyTemplate.astro : chip « Cas client · Waimia » / « Analyse · sources tierces »
-//  - SecteurHubTemplate.astro : chip « données marché » (famille B)
-// Elle définit les 2 familles de preuve et recense les données tierces réellement
-// citées sur le site. Source de vérité du contenu : docs/strategy/03 §5 et §6.
+// Raison d'être : cette page est liée depuis l'étiquette de provenance des fiches de cas
+// (`src/lib/templates/case-study.ts` : « Projet réalisé », « Projet en cours » ou
+// « Projet interne · Waimia ») et depuis /services/maintenance-growth (ancre `#source-afnic`).
+// Elle dit ce que chaque étiquette veut dire et recense cinq données de marché.
 //
 // Template-as-data (V5, 2026-07-19) : contenu en JSON (src/content/legal/sources-methodologie.json).
 // Sections pré-rendues (headlineHtml/ledeHtml/sectionsHtml) capturées depuis le rendu réel,

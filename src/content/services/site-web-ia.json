@@ -7,7 +7,7 @@
   "description_en": "Web agency for SMBs: website creation and redesign on Webflow, WordPress, Shopify or bespoke, at a fixed price by company size. From €{{prix.web.solo.site.en}} excl. VAT.",
   "slug": "site-web-ia",
   "publishedAt": "2026-06-13T00:00:00.000Z",
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "web",
   "tags": [
     "site-web-intelligent",
@@ -46,11 +46,11 @@
     },
     {
       "q": "Combien de temps pour créer un site ?",
-      "a": "Le délai suit le périmètre, que nous fixons à l'appel de cadrage de 30 minutes. Ce qui le fait varier, ce sont surtout vos contenus : textes, photos, références. Plus ils arrivent tôt, plus le site sort tôt."
+      "a": "Le délai suit le périmètre, que nous fixons à l'audit gratuit de 45 minutes en visio. Ce qui le fait varier, ce sont surtout vos contenus : textes, photos, références. Plus ils arrivent tôt, plus le site sort tôt."
     },
     {
       "q": "WordPress, Webflow, Shopify ou site codé : que choisir ?",
-      "a": "WordPress si votre équipe le connaît et publie souvent. Webflow si le design passe avant et que vous avez peu d'intégrations. Shopify si la vente en ligne est le cœur de l'activité. Un site codé si la performance, les intégrations et la maîtrise du code comptent le plus. Je tranche au cadrage, selon la personne qui fera vivre le site."
+      "a": "WordPress si votre équipe le connaît et publie souvent. Webflow si le design passe avant et que vous avez peu d'intégrations. Shopify si la vente en ligne est le cœur de l'activité. Un site codé si la performance, les intégrations et la maîtrise du code comptent le plus. Je tranche à l'audit, selon la personne qui fera vivre le site."
     },
     {
       "q": "Le site est-il conforme au RGPD ?",
@@ -72,11 +72,11 @@
     },
     {
       "q": "How long does it take to create a site?",
-      "a": "Depending on scope, set during the 30-minute scoping call. What moves the timeline is mostly your content: copy, photos, references."
+      "a": "Depending on scope, set during the free 45-minute audit by video call. What moves the timeline is mostly your content: copy, photos, references."
     },
     {
       "q": "WordPress, Webflow, Shopify or a coded site: which to choose?",
-      "a": "WordPress if your team knows it and publishes often. Webflow if design comes first and you have few integrations. Shopify if online sales are the core of the business. A coded site if performance, integrations and code control matter most. We decide at scoping, based on who will run the site."
+      "a": "WordPress if your team knows it and publishes often. Webflow if design comes first and you have few integrations. Shopify if online sales are the core of the business. A coded site if performance, integrations and code control matter most. We decide at the audit, based on who will run the site."
     },
     {
       "q": "Is the site GDPR compliant?",
@@ -142,9 +142,9 @@
           "emphasis": true
         },
         {
-          "value": "Fixé au cadrage",
-          "label_fr": "le délai suit le périmètre, fixé à l'appel de cadrage de 30 minutes",
-          "label_en": "the timeline follows the scope, set during the 30-minute scoping call",
+          "value": "Fixé à l'audit",
+          "label_fr": "le délai suit le périmètre, fixé à l'audit gratuit de 45 minutes en visio",
+          "label_en": "the timeline follows the scope, set during the free 45-minute audit by video call",
           "emphasis": false
         },
         {
@@ -361,8 +361,8 @@
       "kicker_en": "§ The grid",
       "h2_fr": "Combien coûte un site internet, selon votre taille",
       "h2_en": "What a website costs, by the size of your business",
-      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, sans devis : un appel de cadrage de 30 minutes sert à choisir la bonne grille. Plateformes : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.",
-      "lede_en": "Setup at a fixed price by the size of your business, with no quote: a 30-minute scoping call is enough to pick the right grid. Platforms: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.",
+      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir la bonne grille. Plateformes : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.",
+      "lede_en": "Setup at a fixed price by the size of your business, with no quote: the free 45-minute audit by video call is enough to pick the right grid. Platforms: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.",
       "tiers": [
         {
           "name_fr": "Solopreneur et micro-entreprise",
@@ -383,8 +383,8 @@
             "Shop up to 50 products, payment and shipping configured: €{{prix.web.solo.boutique.en}} ex VAT"
           ],
           "cta": {
-            "label_fr": "Cadrer mon site →",
-            "label_en": "Scope my site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=site-web-ia&intent=solo",
             "variant": "ghost"
           }
@@ -438,8 +438,8 @@
             "Shop up to 500 products, two integrations: €{{prix.web.pme.boutique.en}} ex VAT"
           ],
           "cta": {
-            "label_fr": "Cadrer un site PME →",
-            "label_en": "Scope an SME site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=site-web-ia&intent=pme",
             "variant": "ghost"
           }
@@ -606,15 +606,15 @@
         },
         {
           "q_fr": "Combien de temps pour créer un site ?",
-          "a_fr": "Le délai suit le périmètre, que nous fixons à l'appel de cadrage de 30 minutes. Ce qui le fait varier, ce sont surtout vos contenus : textes, photos, références. Plus ils arrivent tôt, plus le site sort tôt.",
+          "a_fr": "Le délai suit le périmètre, que nous fixons à l'audit gratuit de 45 minutes en visio. Ce qui le fait varier, ce sont surtout vos contenus : textes, photos, références. Plus ils arrivent tôt, plus le site sort tôt.",
           "q_en": "How long does it take to create a site?",
-          "a_en": "Depending on scope, set during the 30-minute scoping call. What moves the timeline is mostly your content: copy, photos, references."
+          "a_en": "Depending on scope, set during the free 45-minute audit by video call. What moves the timeline is mostly your content: copy, photos, references."
         },
         {
           "q_fr": "WordPress, Webflow, Shopify ou site codé : que choisir ?",
-          "a_fr": "WordPress si votre équipe le connaît et publie souvent. Webflow si le design passe avant et que vous avez peu d'intégrations. Shopify si la vente en ligne est le cœur de l'activité. Un site codé si la performance, les intégrations et la maîtrise du code comptent le plus. Je tranche au cadrage, selon la personne qui fera vivre le site.",
+          "a_fr": "WordPress si votre équipe le connaît et publie souvent. Webflow si le design passe avant et que vous avez peu d'intégrations. Shopify si la vente en ligne est le cœur de l'activité. Un site codé si la performance, les intégrations et la maîtrise du code comptent le plus. Je tranche à l'audit, selon la personne qui fera vivre le site.",
           "q_en": "WordPress, Webflow, Shopify or a coded site: which to choose?",
-          "a_en": "WordPress if your team knows it and publishes often. Webflow if design comes first and you have few integrations. Shopify if online sales are the core of the business. A coded site if performance, integrations and code control matter most. We decide at scoping, based on who will run the site."
+          "a_en": "WordPress if your team knows it and publishes often. Webflow if design comes first and you have few integrations. Shopify if online sales are the core of the business. A coded site if performance, integrations and code control matter most. We decide at the audit, based on who will run the site."
         },
         {
           "q_fr": "Le site est-il conforme au RGPD ?",

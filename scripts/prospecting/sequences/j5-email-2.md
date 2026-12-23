@@ -13,7 +13,7 @@ Je reviens vers vous, sans relancer pour relancer.
 
 Le vrai sujet pour une structure comme {{entreprise}} : un site rapide, clair, que vous modifiez en parlant à une IA plutôt qu'en attendant un prestataire. {{quick_win}} entre typiquement dans ce cadre.
 
-Si c'est utile, on regarde ça ensemble en 30 minutes : {{lien_audit}}
+Si c'est utile, on regarde ça ensemble en 45 minutes : {{lien_audit}}
 
 {{signature}}
 
@@ -29,7 +29,7 @@ Trois frictions reviennent dans les équipes marketing : un site lent qui perd d
 
 Mon approche traite les trois ensemble. {{declencheur}} rend le sujet d'autant plus concret pour {{entreprise}}.
 
-30 minutes pour {{quick_win}} ? {{lien_audit}}
+45 minutes pour {{quick_win}} ? {{lien_audit}}
 
 {{signature}}
 
