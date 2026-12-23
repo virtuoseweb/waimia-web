@@ -5425,17 +5425,19 @@
     {
       "id": "idee-gemini-decision-2-classification",
       "type": "article",
-      "titreProvisoire": "Gemini Decision 2 : classer et trier dans vos automatisations sans modèle génératif",
+      "titreProvisoire": "Gemini Decision 2 : trier leads et tickets dans vos automatisations",
       "requeteCible": "gemini decision 2",
       "intention": "Savoir si un modèle de décision peut remplacer un appel LLM génératif pour trier des leads, des tickets ou des documents dans n8n ou Make.",
       "urlCible": "/blog/gemini-decision-2-automatisation",
-      "angle": "Hypothèse : aucun contenu français ne relie le modèle de décision (questions oui/non, choix, barème, 0,10 $ par million de jetons d'entrée, aucun jeton de sortie facturé) aux usages d'automatisation d'une PME (tri de leads, routage de tickets, contrôle de contrats). À confirmer en lisant la documentation de l'API Decisions et ses conditions (données, région) avant d'écrire.",
+      "angle": "Recherche du 23 décembre 2026 : les premiers résultats (lebigdata.fr, idlen.io, blog-nouvelles-technologies.fr, help.apiyi.com, glbgpt.com, eesel.ai) résument l'annonce (définition, prix, indice 79, latence) sans lien avec n8n, une PME ni le RGPD. Apport : tableau des tâches de tri où il remplace un appel génératif et celles où il est inadapté (extraction), exemple de coût illustratif face à Claude Haiku 5.5 et Gemini 3.1 Flash-Lite, montage n8n par HTTP Request (le nœud Gemini n'a pas l'opération), réglage du seuil de confiance sur 100 tickets étiquetés, données de l'offre gratuite, cas où ne pas l'utiliser.",
       "sourcesALire": [
-        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ (lu le 16 décembre 2026)",
-        "Documentation de l'API Gemini Decisions (Google AI Studio) et conditions de Gemini for business, à lire"
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ (lu le 23 décembre 2026)",
+        "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/ (lu le 23 décembre 2026)",
+        "https://ai.google.dev/gemini-api/docs/pricing (lu le 23 décembre 2026)",
+        "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-langchain.googlegemini/ (lu le 23 décembre 2026)"
       ],
       "semainePrevue": "2026-W52",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
       "mesureAttendue": "Page indexée et premières impressions sur « gemini decision », deux collectes après la mise en production.",
       "resultat": null,
@@ -5729,7 +5731,7 @@
         "https://claude.com/pricing"
       ],
       "semainePrevue": "2026-W52",
-      "statut": "planifié",
+      "statut": "en cours",
       "pr": null,
       "mesureAttendue": "/ressources/guides/quel-modele-claude-choisir, requête « claude opus » : valeur à relever dans la collecte du 27 décembre 2026. Attendu : position stable ou meilleure deux collectes après la révision.",
       "resultat": null,
@@ -5771,6 +5773,25 @@
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Veille du 22 décembre 2026 : Blog du Modérateur (21 décembre), iphonesoft.fr (18 décembre) et Le Monde Informatique sur la dictée de Claude dans les applications ; rg « Quick Write » dans src/content : 0. Volume non mesuré : à demander à Simon (Semrush)."
+    },
+    {
+      "id": "w02-revision-comparatif-vibe-offre-max",
+      "type": "révision",
+      "titreProvisoire": "Claude Code, Codex ou Vibe : ajouter l'offre Max de Mistral",
+      "requeteCible": "claude code vs codex vs vibe",
+      "intention": "Choisir un agent de code et son abonnement pour une équipe de PME.",
+      "urlCible": "/ressources/comparatifs/claude-code-vs-codex-vs-vibe",
+      "angle": "La page cite Vibe Pro (14,99 $ HT) et Team (24,99 $ HT) mais pas l'offre Max (74,99 $ HT par mois, cinq fois l'usage de Pro dans Vibe et l'API), qui se compare à Claude Max et ChatGPT Pro pour un usage intensif du code. Relire la page tarifs et la documentation des abonnements de Mistral avant d'écrire.",
+      "sourcesALire": [
+        "https://mistral.ai/pricing",
+        "https://docs.mistral.ai/admin/billing-usage/subscriptions"
+      ],
+      "semainePrevue": "2027-W02",
+      "statut": "planifié",
+      "pr": null,
+      "mesureAttendue": "Correction de contenu (offre manquante), pas de mesure de position attendue.",
+      "resultat": null,
+      "origine": "Veille du 23 décembre 2026 : Hacker News « Mistral launching new Max-Tier » (22 décembre 2026) ; https://mistral.ai/pricing et https://docs.mistral.ai/admin/billing-usage/subscriptions lus le 23 décembre 2026 ; rg « Max » dans le comparatif : offre absente. Plafond de 3 révisions atteint en 2026-W52, 2026-W53 et 2027-W01."
     }
   ]
 }
