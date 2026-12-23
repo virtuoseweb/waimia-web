@@ -2,7 +2,7 @@
 
 Date : 12/12/2026. Branche `docs/strategie-goal`, worktree `goal-excellence`. Demande de Simon : « tous les modèles de chaque page (accueil, lp, hub, etc.) tout sans exceptions », avec le contenu amélioré, le nouveau design, les recommandations du Drive SEO et des dernières PR, et des modèles créés « si besoin ». Ce fichier est l'inventaire ; il ne modifie ni 29-, ni 32-, ni 33-.
 
-Mis à jour le 23/12/2026 : l'ordre et les lots des quatre modèles « à faire », le secteur partenaire, les cas clients sans résultat mesuré et l'accent bleu suivent `32-strategie.md` (sections 3.3, 3.4, 3.5, 3.7, 3.9, 3.13 et 7). Le reste garde sa date.
+Mis à jour le 23/12/2026 : l'ordre et les lots des quatre modèles « à faire », le secteur partenaire, les cas clients sans résultat mesuré et l'accent bleu suivent `32-strategie.md` (sections 3.3, 3.4, 3.5, 3.7, 3.9, 3.13, 3.15 et 7) ; les formulaires, la page de remerciement, la clôture de `/tarifs/marketing-digital` et les offres de Claude suivent la PR #390 (commit `b5536192`). Le reste garde sa date.
 
 ## 0. Sources, conventions, limites
 
@@ -69,7 +69,7 @@ Statut : « maquette validée » = dernière version du canevas indiquée ; 
 | `landing` | landing page (LP) (6) | 6 dont 6 servie(s) et 0 non servie(s) (annexe A) | `/lp/implementation-ia` (landing-v4, canevas Conversion) | maquette validée (Conversion) | 13 emplacements de `LANDING_SLOTS`, cas après la méthode, ni délai par palier ni garantie, formulaire à deux champs, en-tête réduit au logo. Détail en 4.4. | L7b, V9, P1 ; DS2, DS15 (V2) |
 | `lp-orientation` | landing page (LP) (1) | 1 dont 1 servie(s) et 0 non servie(s) (`/lp/hub`) | proposé : `/lp` (clé de registre `/lp/hub`) | à faire (Conversion) | Aiguillage de campagne en 5 sections, quatre situations vers quatre LP filles, un seul CTA ; ordre propre (exception de 32-§3.9). Détail en 4.5. | L7b, V9, P1 |
 | `contact` | contact (1) | 1 dont 1 servie(s) et 0 non servie(s) (`/contact`) | `/contact` (contact-v4, canevas Conversion) | maquette validée (Conversion) | Rendez-vous d'abord, puis bloc de message à deux champs (e-mail professionnel, entreprise) ; libellé d'onglet à réécrire avec la validation serveur. Détail en 4.6. | L7c, V9, P1 |
-| `remerciement` | remerciement (post-conversion) (3) | 3 dont 3 servie(s) et 0 non servie(s) (`/bienvenue/contact`, `/bienvenue/livre-blanc`, `/bienvenue/newsletter`) | remerciement-v4 (canevas Conversion) ; page non nommée dans le brief, témoin du lot V : `/bienvenue/contact` (33-§4, V11) | maquette validée (Conversion) | Trois états (contact, livre blanc, newsletter) ; CTA `APPEL15`, jamais un second formulaire ; texte « un seul e-mail » à réaligner sur la relance J+3. Détail en 4.7. | L7e, V11, P5 |
+| `remerciement` | remerciement (post-conversion) (3) | 3 dont 3 servie(s) et 0 non servie(s) (`/bienvenue/contact`, `/bienvenue/livre-blanc`, `/bienvenue/newsletter`) | remerciement-v4 (canevas Conversion) ; page non nommée dans le brief, témoin du lot V : `/bienvenue/contact` (33-§4, V11) | maquette validée (Conversion) | Trois états (contact, livre blanc, newsletter) ; CTA `APPEL15`, jamais un second formulaire ; la page livre blanc ne promet plus « un seul e-mail » (relu le 23/12). Détail en 4.7. | L7e, V11, P5 |
 | `service-pilier` | service pilier (avec sous-services) (11) | 11 dont 11 servie(s) et 0 non servie(s) (annexe A) | `/services/agents-ia` (services-v4, canevas Services) | maquette validée (Services) | Recette G1 étendue : 9 à 11 sections, preuve avant la méthode, sous-services en cartes, prose en trop renvoyée aux guides. Détail en 4.8. | L2, V4, P1 |
 | `sous-service` | sous-service (27) | 27 dont 27 servie(s) et 0 non servie(s) (annexe A) | `/services/agent-qualification-leads` (services-v4) | maquette validée (Services) | G1 avec `hero-masthead-card` et photo ; accepte un H2 de requête secondaire. Détail en 4.9. | L2, V4, P1 |
 | `service-autonome` | service autonome (sans sous-service) (14) | 14 dont 14 servie(s) et 0 non servie(s) (annexe A) | `/services/agent-vocal-ia` (services-v4) | maquette validée (Services) | G1 ; H1 de 82 caractères à ramener à 3 lignes ; état « offre à prix affiché » (licences Claude Team, maintenance). Détail en 4.10. | L2, V4, P1 |
@@ -149,7 +149,7 @@ Chaque ligne : le cas, la décision, la justification sourcée. Le test de scis
 | `/ressources/templates-n8n`, `/ressources/exemples-landing-pages` | deux modèles (vague 2) | 32-§3.14 les traite par un seul ordre ; le brief prévoit deux maquettes, et leur ressource centrale diffère (dix modèles de workflows contre une galerie `site-showcase`). |
 | `/agence` contre `/agence/methode`, `/manifesto`, `/technologies` | `agence` et `agence-fond` | `/agence` est du top 10 GSC (non gelée, `29-` §15) et a sa maquette (agence-v3) ; les trois autres suivent la vague 2. |
 | `/cgv`, `/mentions-legales`, `/politique-confidentialite` | `legal` (vague 2) | texte opposable, CTA `AUCUN` ; `/plan-du-site` reste à part (utilitaire noindex). |
-| `/equipe/_index`, `/demonstrations/_index`, `/ressources/diagnostics/_index`, `/_expertise-claude`, `/_audit-site-web-intelligent` | `hors-refonte` | Hubs minces ou pages repliées : un seul auteur, une seule démonstration servie, un seul diagnostic servi ; `/expertise-claude` est redirigée vers `/services/integration-claude` (`astro.config.mjs:296`) ; écartés : aucune source n'en prévoit la republication. |
+| `/equipe/_index`, `/demonstrations/_index`, `/ressources/diagnostics/_index`, `/_expertise-claude`, `/_audit-site-web-intelligent` | `hors-refonte` | Hubs minces ou pages repliées : un seul auteur, une seule démonstration servie, un seul diagnostic servi ; `/expertise-claude` est redirigée vers `/services/integration-claude` (`astro.config.mjs:297`) ; écartés : aucune source n'en prévoit la republication. |
 | `/secteurs/_index` | `index-preuves`, route à décider | Le fichier existe (`sector-card-grid`), la vague 2 prévoit l'index des secteurs, `/secteurs` sert 404 aujourd'hui. |
 
 ## 4. Recommandations par modèle
@@ -191,15 +191,15 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 - Page pilier et money page du silo conformité, lead magnet `charte-ia-entreprise` (32-§4.1, l.1827) ; CTA `AUDIT`, étape considération (32-§1.1).
 - Ordre propre, en exception de 32-§3.3 : les dix rangs servis plus une preuve ; textes applicables datés et sourcés (`editorial-prose`, variante « sources datées », L9c).
-- Contenu actuel à montrer : calendrier AI Act, catégories d'usage, six questions RGPD, sources officielles, « ce que Waimia fait concrètement » (H2 mesurés, 1 932 mots, schéma `Article`).
+- Contenu actuel à montrer : calendrier AI Act, catégories d'usage, six questions RGPD, sources officielles, « ce que Waimia fait concrètement » (H2 mesurés, 1 937 mots au build du 23/12, schéma `Article`).
 - Requête « conformité ia » (32-§1.3). Schéma `Article` et `FAQPage`, pas de `Service` (pack:2850, 20.4, par analogie : à confirmer au portage).
 - Lots : V9, P1.
 
 ### 4.4 `landing`
 
 - 13 emplacements dans l'ordre : `hero-landing`, logos, douleurs, coût, inverse, offres, méthode, maintenance, cas, comparatif, FAQ, engagements, formulaire (32-§3.9, l.1619 ; `src/lib/templates/landing.ts:62`).
-- Décisions du 10/12 : cas client après la méthode, aucun délai par palier ni garantie, formulaire sans choix fermés, emplacement sans preuve omis (26-reponses, l.14 et 15). Trois LP portent `guarantee-block` : à réécrire sans garantie.
-- Formulaire de clôture à deux champs ; en-tête réduit au logo et à un seul bouton vers `#formulaire`, pied réduit aux liens légaux (33-§5, Q5 ; 33-§2.16, l.463 ; DS2, DS15).
+- Décisions du 10/12 : cas client après la méthode, aucun délai par palier ni garantie, formulaire sans choix fermés, emplacement sans preuve omis (26-reponses, l.14 et 15). Trois LP portent `guarantee-block` : à réécrire sans garantie. `/lp/systeme-ia-marketing` écrit déjà « Délai au devis » (PR #390, commit `b5536192`) ; `/lp/site-web-intelligent` promet encore « Un site exploitable en 4 à 8 semaines » et `/lp/systeme-acquisition` « Sortie propre sous 4 semaines » : à retirer au lot P1.
+- Formulaire de clôture à deux champs, la case de la lettre dessous, facultative et décochée (déjà dans la section `contact-form`, PR #390, commit `b5536192`, qu'aucune page n'affiche encore) ; en-tête réduit au logo et à un seul bouton vers `#formulaire`, pied réduit aux liens légaux (33-§5, Q5 ; 33-§2.16, l.463 ; DS2, DS15).
 - Message en miroir de l'annonce ou de l'e-mail, même promesse dans le H1 (pack:2812, G3) ; micro-interactions sobres, barres de coût qui se remplissent, pas d'animation de chiffres sur les prix (pack:2306, 16.6).
 - Coût interactif : variante de `cost-already-paid` (L9f) avec hypothèses écrites sinon omis (32-§3.16).
 - noindex ; H1 de `/lp/implementation-ia` à réécrire en 3 lignes au plus (L7b).
@@ -215,16 +215,16 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.6 `contact`
 
 - Ordre réel gardé (32-§3.4, l.1509) : bloc #rdv (audit de 45 minutes, calendrier), puis bloc #message ; CTA de tête `AUDIT`, principal `CONTACT`.
-- Bloc #message à deux champs (e-mail professionnel, entreprise) : sur une rangée à 1440, empilés à 390 ; l'onglet « Écrire un message » change de libellé avec le formulaire et la validation serveur (`src/pages/api/contact.ts:68-71`) (33-§2.18, l.485 ; écart 11, 33-§5).
+- Bloc #message à deux champs (e-mail professionnel, entreprise) : sur une rangée à 1440, empilés à 390 ; la case de la lettre dessous, facultative et décochée (en place, PR #390, commit `b5536192`) ; l'onglet « Écrire un message » change de libellé avec le formulaire et la validation serveur (`src/pages/api/contact.ts:74-77`) (33-§2.18, l.485 ; écart 11, 33-§5).
 - Embed du calendrier thémé si l'embed l'accepte, sinon cadre `--paper` (33-§2.18).
 - Photo et phrase d'appel déjà près du formulaire (#362).
 - Lots : L7c, V9, P1.
 
 ### 4.7 `remerciement`
 
-- Ordre de 32-§3.15 (l.1755) : `welcome-section` (ce qui arrive maintenant), `case-card-grid`, `related-links` (guide du silo), `cta-band` `APPEL15` ; jamais un second formulaire.
-- Trois états : demande reçue, livre blanc envoyé, inscription newsletter (H2 mesurés).
-- À réaligner : la page livre blanc dit « Un seul e-mail » et « Aucune série d'e-mails » (curl), alors que D31 annonce une relance J+3 dans la mention du formulaire (pack:8049, N.2 ; 32-§6.2, L7a).
+- Ordre de 32-§3.15 : `welcome-section` (ce qui est reçu), `process-steps` (ce qui arrive maintenant), `case-card-grid`, `related-links` (trois liens pour préparer l'échange), `cta-band` `APPEL15` ; jamais un second formulaire.
+- Trois états : demande reçue, livre blanc envoyé, inscription newsletter (H2 mesurés). La page s'ouvre après un envoi par `/contact` ou une inscription à la lettre, seulement si l'e-mail qu'elle annonce est parti ; sinon, la phrase du serveur s'affiche à sa place (PR #390, commit `b5536192`). Seul un message de `/contact` que l'anti-robot écarte l'ouvre sans accusé ; l'équipe le reçoit, marqué comme suspect. Les landings l'ouvriront avec leur formulaire (L7b) ; sous une ressource demandée, un lien y mènera (L7a).
+- Relu le 23/12 : la page livre blanc ne promet plus « un seul e-mail ». La phrase reste sous les formulaires de ressource tant que la relance J+3 (D31 ; pack:8049, N.2) est éteinte (`src/lib/relance.ts:109-110` ; 32-§6.2, L7a).
 - En-tête qui ne coupe plus l'icône (DS7) ; photo non imposée (33-§2.25, l.562).
 - Lots : L7e, V11, P5. Pages noindex.
 
@@ -268,7 +268,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - Structure actuelle : `masthead-bar`, `pricing-tabs-showcase`, `faq-accordion`, `footer-cta-band` ; quatre H2 identiques « Nos formules » (un par onglet, curl) à distinguer ; 1 811 mots.
 - Requête « prix site internet » (32-§1.3), étape décision, CTA `CONTACT`.
 - Prix par jetons `{{prix.*}}` de la source unique (`src/data/pricing.ts`, `applyPricingTokens`) ; réponse directe de fourchette sous le H1 (exception de 32-§3.4, qui garde « Aucun devis »).
-- Clôture « un appel de 30 minutes pour choisir la bonne grille » : cette durée n'est pas l'un des CTA de 32-§1.1 (`AUDIT` 45 min, `APPEL15`, `CONTACT`) ; le lot L7c la remplace par le formulaire de `/contact`.
+- Clôture servie depuis la PR #390 (commit `b5536192`) : l'audit gratuit de 45 minutes, bouton « Réserver l'audit gratuit », à la place d'un appel de 30 minutes ; le lot L7c met `CONTACT` en premier et garde l'audit en second (exception de 32-§3.4).
 - Lots : L7c, V9, P1 ; 33-§2.17 ne mesure que `/tarifs`.
 
 ### 4.14 `formation`
@@ -346,7 +346,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - 12 rangs de 32-§3.10 (l.1641) : `hero-essay` (`APPEL15`), `direct-answer`, « en bref » (variante liste de `editorial-callout`, L9b), corps, tableaux, `lead-capture-band` à mi-page, suite, `used-service-callout`, FAQ, `author-byline` (photo), `related-links`, clôture `cta-band` `LEAD`. Exception : trois guides closent par `footer-cta-band` `APPEL15` (`choisir-agence-ia-pme`, `cout-projet-ia-pme`, `accompagnement-ia-pme`).
 - Sommaire cliquable (`hero-summary-rail`, L9a) et sources datées (L9c) (32-§3.16, l.1796).
 - États : pilier de silo (`claude-ia` et 7 guides du silo, 32-§4.1) avec « quand faire appel à un prestataire » et lead magnet milieu et fin (pack:2833) ; satellite ; référence datée (`calendrier-sorties-claude`).
-- Recommandations de contenu à faire : « claude gratuit en français », tableau Free, Pro, Team (31-l.38) ; variantes de prix Claude en H2 et FAQ du hub (31-l.39) ; section « agent ia gratuit » (31-l.42) ; hébergeurs n8n (31-l.43).
+- Recommandations de contenu à faire : « claude gratuit en français », tableau Free, Pro, Team, où Free, Pro et Max restent exclus de l'usage professionnel en Europe (31-l.38) ; variantes de prix Claude en H2 et FAQ du hub (31-l.39) ; section « agent ia gratuit » (31-l.42) ; hébergeurs n8n (31-l.43).
 - Libellé du CTA de 15 minutes à adapter au sujet (33-§5, écart 4, DS10) ; signature avec photo (R5, P3).
 - Guides IA image et IA vidéo (#382 `432e5f62`) et publicité dans ChatGPT (#369) : deux piliers et un guide sourcés, illustrations du moteur B.
 - Lots : L4, V5, P3 ; L9a, L9b, L9c.
@@ -495,7 +495,7 @@ Briefs de lot à confier à un designer, dans l'ordre de valeur :
 
 | Sujet | Fait | Décision attendue |
 | --- | --- | --- |
-| `/demonstrations/avant-apres` et `/demonstrations/integration-claude` | 301 en vigueur (`src/data/depublished.ts:57` ; `astro.config.mjs:297`) ; maquettes de la vague 2 en cours | republier (lever la 301, 32-§1.3 les tient hors funnel) ou abandonner les maquettes |
+| `/demonstrations/avant-apres` et `/demonstrations/integration-claude` | 301 en vigueur (`src/data/depublished.ts:57` ; `astro.config.mjs:298`) ; maquettes de la vague 2 en cours | republier (lever la 301, 32-§1.3 les tient hors funnel) ou abandonner les maquettes |
 | `/secteurs` | sert un 404 (`curl`) ; `src/pages/secteurs/_index.astro` existe | renommer le fichier pour le router, ou abandonner l'index des secteurs de la vague 2 |
 | `/demonstrations`, `/equipe`, `/ressources/diagnostics` | fichiers `_index.astro` non routés, hubs minces | confirmer `hors-refonte` |
 | `/sources-methodologie` | 32-§3.15 la dit légale, le brief la groupe avec l'agence | conflit tranché ici en `agence-fond` sans clôture `AUDIT` : à confirmer |
