@@ -25,6 +25,7 @@ import CtaFinal from '../sections/CtaFinal.astro';
 import LeadCaptureBand from '../../sections/lead-capture-band/Component.astro';
 import HeroCentered from '../sections/HeroCentered.astro';
 import { buildArticle } from '../../lib/seo/schema-builder';
+import { lastmodFor } from '../../lib/seo/lastmod.mjs';
 import MastheadBar from '../sections/MastheadBar.astro';
 import TableOfContents from '../ui/molecules/TableOfContents.astro';
 import ShareButtons from '../ui/molecules/ShareButtons.astro';
@@ -247,6 +248,10 @@ const articleLd = buildArticle({
   articleSection,
   keywords: tags,
 });
+
+// Signature : la date du JSON-LD, donc celle de la page (lib/seo/lastmod.mjs). Une actualité garde la
+// sienne, saisie à la minute.
+const bylineUpdatedAt = news ? dateModified : (lastmodFor(Astro.url.pathname) ?? dateModified);
 ---
 <Base title={seoTitle ?? title} description={description} jsonLd={articleLd} noindex={noindex}>
   {breadcrumbItems && breadcrumbItems.length > 0 && (
@@ -277,7 +282,7 @@ const articleLd = buildArticle({
           </aside>
         )}
         <div class="essay-prose reveal">
-          <AuthorByline authorSlug={bylineAuthorSlug} date={publishedAt} updatedAt={dateModified} readingTime={readingTime} showTime={news} />
+          <AuthorByline authorSlug={bylineAuthorSlug} date={publishedAt} updatedAt={bylineUpdatedAt} readingTime={readingTime} showTime={news} />
           <Fragment set:html={bodyIntroHtml} />
           {midCtaData && (
             <div class="essay-mid-cta">

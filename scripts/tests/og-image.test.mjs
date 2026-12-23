@@ -7,13 +7,16 @@
  */
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
+import { registerHooks } from 'node:module';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { Resvg } from '@resvg/resvg-js';
+import { createContext } from 'astro/middleware';
 
 // Crochet de chargement partagé : extensions .ts, import.meta.env, JSON (cf _src-hooks.mjs).
 import './_src-hooks.mjs';
+registerHooks({ resolve: (nom, contexte, suite) => suite(nom === 'astro:middleware' ? 'astro/middleware' : nom, contexte) });
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const srcUrl = (p) => pathToFileURL(join(ROOT, 'src', p)).href;
@@ -119,4 +122,17 @@ test('cache : gardée au CDN, jamais « immutable » ; route hors ISR et ouverte
   const exclude = /isr:\s*\{[\s\S]*?exclude:\s*\[([^\]]*)\]/.exec(config)?.[1] ?? '';
   assert.match(exclude, /'\/api\/og\.png'/, 'astro.config.mjs : isr.exclude (l\'ISR retire titre et surtitre)');
   assert.match(config, /ROBOTS_ALLOW = \[[^\]]*'\/api\/og\.png'/);
+});
+
+test('aucun cookie sur l\'image : ni la route ni un middleware n\'en pose', async () => {
+  // Le CDN de Vercel ne garde pas une réponse qui porte un `set-cookie`. Astro ajoute cet en-tête
+  // après la réponse : le contexte réel est donc lu, en plus des en-têtes.
+  const contexte = createContext({ request: new Request('https://waimia.com/api/og.png?title=Agence%20IA') });
+  const middleware = ['middleware.ts', 'middleware.js', 'middleware.mjs', 'middleware/index.ts', 'middleware/index.js']
+    .map((fichier) => join(ROOT, 'src', fichier))
+    .find(existsSync);
+  const route = async () => GET(contexte);
+  const res = middleware ? await (await import(pathToFileURL(middleware).href)).onRequest(contexte, route) : await route();
+  assert.equal(res.status, 200);
+  assert.deepEqual([...res.headers.getSetCookie(), ...contexte.cookies.headers()], []);
 });

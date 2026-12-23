@@ -50,7 +50,7 @@
     },
     {
       "q": "À qui appartient le code, et où est-il hébergé ?",
-      "a": "À vous. Le code est dans un dépôt à votre nom, la base de données et l'hébergement sont sur vos comptes, et la documentation permet à un autre développeur de reprendre. Vous pouvez lever des fonds, recruter une équipe technique ou changer de prestataire sans repartir de zéro."
+      "a": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'application sans nous : vous pouvez recruter une équipe technique ou changer de prestataire sans repartir de zéro. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
     }
   ],
   "faq_en": [
@@ -80,7 +80,7 @@
     },
     {
       "q": "Who owns the code, and where is it hosted?",
-      "a": "You do. The code sits in a repository in your name, the database and hosting are on your accounts, and the documentation lets another developer take over. You can raise funds, hire a technical team or change provider without starting over."
+      "a": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the application over without us: you can hire a technical team or change provider without starting over. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
     }
   ],
   "sections": [
@@ -154,7 +154,7 @@
           "emphasis": false
         },
         {
-          "value": "À vous",
+          "value": "À votre nom",
           "label_fr": "code, base de données et hébergement remis",
           "label_en": "code, database and hosting handed over",
           "emphasis": false
@@ -521,8 +521,8 @@
           }
         }
       ],
-      "footnote_fr": "Le périmètre de la v0 se fixe au cadrage, et vous validez avant que nous construisions. Après la v0, les évolutions passent par l'abonnement SaaS ou par le développement en abonnement : Standard à {{prix.web.dev.standard}} € HT par mois, Pro à {{prix.web.dev.pro}} € HT (deux chantiers en parallèle, applications mobile et SaaS). Pas d'abonnement caché : le code, la base et l'hébergement restent à vous.",
-      "footnote_en": "The v0 scope is set at scoping and you approve before anything is built. After the v0, changes go through the SaaS subscription or the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, Pro at €{{prix.web.dev.pro.en}} (two projects in parallel, mobile apps and SaaS). No hidden subscription: you keep the code, the database and the hosting."
+      "footnote_fr": "Le périmètre de la v0 se fixe au cadrage, et vous validez avant que nous construisions. Après la v0, les évolutions passent par l'abonnement SaaS ou par le développement en abonnement : Standard à {{prix.web.dev.standard}} € HT par mois, Pro à {{prix.web.dev.pro}} € HT (deux chantiers en parallèle, applications mobile et SaaS). Pas d'abonnement caché : le code, la base et l'hébergement sont à votre nom.",
+      "footnote_en": "The v0 scope is set at scoping and you approve before anything is built. After the v0, changes go through the SaaS subscription or the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, Pro at €{{prix.web.dev.pro.en}} (two projects in parallel, mobile apps and SaaS). No hidden subscription: the code, the database and the hosting are in your name."
     },
     {
       "type": "eeat-panel",
@@ -576,8 +576,8 @@
         {
           "q_fr": "À qui appartient le code, et où est-il hébergé ?",
           "q_en": "Who owns the code, and where is it hosted?",
-          "a_fr": "À vous. Le code est dans un dépôt à votre nom, la base de données et l'hébergement sont sur vos comptes, et la documentation permet à un autre développeur de reprendre. Vous pouvez lever des fonds, recruter une équipe technique ou changer de prestataire sans repartir de zéro.",
-          "a_en": "You do. The code sits in a repository in your name, the database and hosting are on your accounts, and the documentation lets another developer take over. You can raise funds, hire a technical team or change provider without starting over."
+          "a_fr": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'application sans nous : vous pouvez recruter une équipe technique ou changer de prestataire sans repartir de zéro. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the application over without us: you can hire a technical team or change provider without starting over. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         }
       ]
     },

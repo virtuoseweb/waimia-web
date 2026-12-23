@@ -27,6 +27,8 @@ let n = 0;
       <p class="md-intro">Répondez pour l'entreprise telle qu'elle est aujourd'hui, pas telle que vous la voulez. Le résultat s'affiche sur cette page, sans e-mail.</p>
     </div>
 
+    <noscript><p class="cv-status">Le diagnostic a besoin de JavaScript pour calculer votre niveau. Activez-le, ou <a href={CONTACT_MESSAGE_HREF}>écrivez-nous</a>.</p></noscript>
+
     <form class="md-form" novalidate data-md-form data-form-local>
       {dimensions.map((d) => (
         <div class="md-dim">
@@ -301,6 +303,7 @@ let n = 0;
     margin: 0 0 var(--space-3);
   }
   .md-intro { margin: 0; font-size: var(--text-body); line-height: 1.6; color: var(--muted); }
+  .md .cv-status { margin-bottom: var(--space-6); }
 
   .md-dim {
     display: grid;

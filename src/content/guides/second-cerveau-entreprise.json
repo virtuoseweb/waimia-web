@@ -7,7 +7,7 @@
   "description_en": "Company second brain: definition, knowledge base and AI, public tool prices, when the project is worth its cost and when to avoid it.",
   "slug": "second-cerveau-entreprise",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-23",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
@@ -74,7 +74,7 @@
     },
     {
       "q": "Mes documents servent-ils à entraîner l'IA ?",
-      "a": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents."
+      "a": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max, dont les conditions européennes excluent l'usage professionnel. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents."
     }
   ],
   "faq_en": [
@@ -96,7 +96,7 @@
     },
     {
       "q": "Are my documents used to train the AI?",
-      "a": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans. Read the terms of the plan you buy before adding documents."
+      "a": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans, whose European terms exclude professional use. Read the terms of the plan you buy before adding documents."
     }
   ],
   "sections": [
@@ -232,7 +232,7 @@
         [
           "2. Projet Claude avec vos documents",
           "Les documents sont ajoutés à la connaissance d'un projet ; Claude répond avec eux.",
-          "Offre gratuite : jusqu'à 5 projets. Pro : 17 $ par mois avec abonnement annuel, 20 $ au mois. Team : siège standard à 20 $ par mois facturé à l'année, 25 $ au mois.",
+          "Team : siège standard à 20 $ par mois facturé à l'année, 25 $ au mois, à partir de deux membres. L'offre gratuite (5 projets au plus) et Pro ne servent qu'à un usage personnel : leurs conditions européennes excluent l'usage professionnel.",
           "Sous 200 000 jetons (environ 500 pages), tout tient dans le contexte ; sur offre payante, le mode RAG s'active seul près de la limite. Le partage d'un projet est réservé aux offres Team et Enterprise."
         ],
         [
@@ -252,7 +252,7 @@
         [
           "2. A Claude project with your documents",
           "Documents are added to a project's knowledge; Claude answers with them.",
-          "Free plan: up to 5 projects. Pro: $17 a month with an annual subscription, $20 monthly. Team: standard seat $20 a month billed annually, $25 monthly.",
+          "Team: standard seat $20 a month billed annually, $25 monthly, from two members. The free plan (up to 5 projects) and Pro are for personal use only: their European terms exclude professional use.",
           "Under 200,000 tokens (about 500 pages), everything fits in the context; on a paid plan, RAG mode switches on by itself near the limit. Sharing a project is reserved for Team and Enterprise plans."
         ],
         [
@@ -470,9 +470,9 @@
         },
         {
           "q_fr": "Mes documents servent-ils à entraîner l'IA ?",
-          "a_fr": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents.",
+          "a_fr": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max, dont les conditions européennes excluent l'usage professionnel. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents.",
           "q_en": "Are my documents used to train the AI?",
-          "a_en": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans. Read the terms of the plan you buy before adding documents."
+          "a_en": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans, whose European terms exclude professional use. Read the terms of the plan you buy before adding documents."
         }
       ]
     },

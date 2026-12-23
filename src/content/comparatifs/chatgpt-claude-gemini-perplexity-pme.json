@@ -8,7 +8,7 @@
   "description_en": "ChatGPT, Claude, Gemini or Perplexity for an SMB: grid by use, team plan prices and data conditions, read at the source on 16 October 2026.",
   "slug": "chatgpt-claude-gemini-perplexity-pme",
   "publishedAt": "2026-10-16T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-23",
   "category": "claude",
   "tags": [
     "quelle-ia-choisir",
@@ -41,7 +41,7 @@
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, page tarifs Business (sièges Standard et Premium, 2 à 200 employés), lue le 16 octobre 2026 par un index de recherche : la page refuse les requêtes directes",
+      "name": "OpenAI, page tarifs Business (sièges Standard et Premium, équipes de 1 à 200 personnes), relue le 23 décembre 2026 par un index de recherche : la page refuse les requêtes directes",
       "url": "https://openai.com/business/pricing/",
       "type": "enterprise"
     },
@@ -51,7 +51,7 @@
       "type": "enterprise"
     },
     {
-      "name": "OpenAI, aide : gérer la facturation de ChatGPT Business (minimum de 2 sièges, plafond de 200 sièges au 24 août 2026), lue le 16 octobre 2026 par un index de recherche",
+      "name": "OpenAI, aide : gérer la facturation de ChatGPT Business (un siège payant pour ouvrir un espace, plafond de 200 sièges depuis le 24 août 2026), relue le 23 décembre 2026 par un index de recherche",
       "url": "https://help.openai.com/en/articles/8792536-manage-billing-on-the-chatgpt-business-subscription-plan",
       "type": "enterprise"
     },
@@ -305,7 +305,7 @@
       "rows_fr": [
         [
           "Rédiger",
-          "GPT personnalisés, projets partagés, ChatGPT Work",
+          "Plugins, projets partagés, ChatGPT Work",
           "Projets partagés, Claude Docs, Slides et Design, extensions pour Microsoft 365",
           "Gemini dans Gmail, Docs et Meet avec Workspace Business Standard ; Canvas dans Gemini Enterprise Business",
           "Création de fichiers et d'apps : 50 requêtes par mois"
@@ -335,7 +335,7 @@
       "rows_en": [
         [
           "Drafting",
-          "Custom GPTs, shared projects, ChatGPT Work",
+          "Plugins, shared projects, ChatGPT Work",
           "Shared projects, Claude Docs, Slides and Design, Microsoft 365 add-ins",
           "Gemini in Gmail, Docs and Meet with Workspace Business Standard; Canvas in Gemini Enterprise Business",
           "File and app creation: 50 requests a month"
@@ -366,8 +366,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Perplexity ou ChatGPT : pourquoi la comparaison est biaisée ?</h2>\n<p>Comparer « Perplexity vs ChatGPT » revient à mettre face à face un moteur de réponses et un assistant. Selon <a href=\"https://www.perplexity.ai/enterprise/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">la page de Perplexity</a>, il orchestre des modèles de plusieurs éditeurs, dont ceux de ChatGPT, de Google Gemini et d'Anthropic Claude, et choisit le meilleur par requête ; chaque réponse porte des citations en ligne. ChatGPT est un assistant généraliste d'OpenAI, avec ses projets, ses GPT personnalisés et ses connecteurs.</p>\n<p>Je ne les mets donc pas en concurrence. Gardez ChatGPT Business ou Claude Team comme assistant de travail, et ajoutez quelques sièges Perplexity pour les personnes qui font de la veille. Perplexity permet de mélanger des sièges Enterprise Pro et Enterprise Max dans une même organisation. Une réponse citée reste à vérifier : ouvrez les sources avant de les reprendre dans un devis ou un rapport. Pour juger Claude seul, lisez <a href=\"/ressources/guides/claude-ia\">Claude en entreprise</a>.</p>\n<p>Si Claude figure dans votre sélection, lisez d'abord notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> : par où commencer selon votre profil, coût réel, risques, plan à 90 jours.</p>",
-      "html_en": "<h2>Perplexity or ChatGPT: why is the comparison skewed?</h2>\n<p>The query \"Perplexity vs ChatGPT\" compares two products of a different nature. According to <a href=\"https://www.perplexity.ai/enterprise/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Perplexity's page</a>, it orchestrates models from several vendors, including ChatGPT's, Google Gemini's and Anthropic's Claude, and picks the best one per query; every answer carries inline citations. ChatGPT is OpenAI's general-purpose assistant, with its projects, custom GPTs and connectors.</p>\n<p>Practical consequence, Waimia's reading: it is not an either-or choice. A team can keep ChatGPT Business or Claude Team as its working assistant and add a few Perplexity seats for people who do monitoring. Perplexity lets you mix Enterprise Pro and Enterprise Max seats in one organization. A cited answer still has to be checked: open the sources before reusing them in a quote or a report.</p>"
+      "html_fr": "<h2>Perplexity ou ChatGPT : pourquoi la comparaison est biaisée ?</h2>\n<p>Comparer « Perplexity vs ChatGPT » revient à mettre face à face un moteur de réponses et un assistant. Selon <a href=\"https://www.perplexity.ai/enterprise/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">la page de Perplexity</a>, il orchestre des modèles de plusieurs éditeurs, dont ceux de ChatGPT, de Google Gemini et d'Anthropic Claude, et choisit le meilleur par requête ; chaque réponse porte des citations en ligne. ChatGPT est un assistant généraliste d'OpenAI, avec ses projets, ses plugins et ses connecteurs.</p>\n<p>Je ne les mets donc pas en concurrence. Gardez ChatGPT Business ou Claude Team comme assistant de travail, et ajoutez quelques sièges Perplexity pour les personnes qui font de la veille. Perplexity permet de mélanger des sièges Enterprise Pro et Enterprise Max dans une même organisation. Une réponse citée reste à vérifier : ouvrez les sources avant de les reprendre dans un devis ou un rapport. Pour juger Claude seul, lisez <a href=\"/ressources/guides/claude-ia\">Claude en entreprise</a>.</p>\n<p>Si Claude figure dans votre sélection, lisez d'abord notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a> : par où commencer selon votre profil, coût réel, risques, plan à 90 jours.</p>",
+      "html_en": "<h2>Perplexity or ChatGPT: why is the comparison skewed?</h2>\n<p>The query \"Perplexity vs ChatGPT\" compares two products of a different nature. According to <a href=\"https://www.perplexity.ai/enterprise/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Perplexity's page</a>, it orchestrates models from several vendors, including ChatGPT's, Google Gemini's and Anthropic's Claude, and picks the best one per query; every answer carries inline citations. ChatGPT is OpenAI's general-purpose assistant, with its projects, plugins and connectors.</p>\n<p>Practical consequence, Waimia's reading: it is not an either-or choice. A team can keep ChatGPT Business or Claude Team as its working assistant and add a few Perplexity seats for people who do monitoring. Perplexity lets you mix Enterprise Pro and Enterprise Max seats in one organization. A cited answer still has to be checked: open the sources before reusing them in a quote or a report.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -394,7 +394,7 @@
         [
           "ChatGPT Business, siège Standard",
           "20 $ en annuel, 25 $ au mois ; siège Premium 100 $ ou 125 $",
-          "2 à 200 sièges",
+          "1 à 200 sièges",
           "ChatGPT, ChatGPT Work et Codex ; usage au-delà des limites par crédits"
         ],
         [
@@ -426,7 +426,7 @@
         [
           "ChatGPT Business, Standard seat",
           "$20 annually, $25 monthly; Premium seat $100 or $125",
-          "2 to 200 seats",
+          "1 to 200 seats",
           "ChatGPT, ChatGPT Work and Codex; usage beyond limits through credits"
         ],
         [
@@ -671,9 +671,9 @@
         ],
         [
           "Vous êtes dirigeant seul",
-          "Aucune offre d'équipe",
-          "ChatGPT Business et Claude Team exigent 2 sièges au minimum ; voir le guide sur Claude pour une TPE",
-          "Les conditions grand public d'un abonnement individuel"
+          "ChatGPT Business, avec un seul siège",
+          "Un seul siège payant suffit pour ouvrir l'espace, d'après l'aide d'OpenAI ; Claude Team en demande deux, et les conditions européennes de Claude Pro excluent l'usage professionnel",
+          "Le nombre de sièges au moment de souscrire : une page de la documentation d'OpenAI indique encore « 2+ users », deux utilisateurs au moins"
         ],
         [
           "Votre exigence est un hébergement dans l'Union européenne",
@@ -709,9 +709,9 @@
         ],
         [
           "You are a sole manager",
-          "No team plan",
-          "ChatGPT Business and Claude Team require 2 seats minimum; see the guide on Claude for a very small business",
-          "The consumer terms of an individual subscription"
+          "ChatGPT Business, with a single seat",
+          "A single paid seat is enough to open the workspace, according to OpenAI's help centre; Claude Team requires two, and the European terms of Claude Pro exclude professional use",
+          "The number of seats when you subscribe: one page of OpenAI's documentation still says \"2+ users\""
         ],
         [
           "Your requirement is hosting in the European Union",

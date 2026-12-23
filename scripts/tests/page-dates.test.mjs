@@ -3,6 +3,8 @@
  * La signature d'auteur (haut de page) et « Page mise à jour le » (bas de page) sont rendues par leurs
  * vrais composants, à l'adresse réelle de chaque page : elles disent la date de lib/seo/lastmod.mjs,
  * celle du JSON-LD et du sitemap. Le 23/12/2026, 54 signatures affichaient une date saisie et périmée.
+ * Les billets passent par une autre signature, celle d'EssayTemplate : leur page entière est rendue, et la
+ * date affichée comparée à celle du JSON-LD de la même page.
  * Usage : node --test scripts/tests/page-dates.test.mjs
  */
 import test from 'node:test';
@@ -13,6 +15,8 @@ import { dayLabel, lastmodFor, listRouteSources } from '../../src/lib/seo/lastmo
 
 const Signature = await importerAstro('components/sections/AuthorByline.astro');
 const BasDePage = await importerAstro('components/seo/PageUpdated.astro');
+const PageDeBillet = await importerAstro('components/templates/EssayTemplate.astro');
+const { buildEssayProps } = await import('../../src/lib/templates/essay.ts');
 const texte = (html) => html.replace(/<(style|script)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;|\s+/g, ' ');
 const DATE = String.raw`(\d{1,2}(?:er)? \p{L}+ \d{4})`;
 const dateDe = (t, avant) => t.match(new RegExp(`${avant} ${DATE}`, 'u'))?.[1] ?? null;
@@ -54,4 +58,40 @@ test('aucune date de mise à jour saisie dans une pastille de haut de page', () 
     sections.flatMap((s) => (s.badges ?? []).filter((b) => /mise? à jour le \d/i.test(b.label_fr ?? '')).map((b) => `${route} : ${b.label_fr}`)),
   );
   assert.deepEqual(saisies, []);
+});
+
+const billets = listRouteSources(process.cwd())
+  .filter(({ route, file }) => route.startsWith('/blog/') && file.endsWith('.json'))
+  .map(({ route, file }) => ({ route, data: JSON.parse(readFileSync(file, 'utf8')) }));
+
+/** Dernière date de la signature et `dateModified` du JSON-LD, lues dans la même page rendue. */
+async function datesDuBillet({ route, data }) {
+  const dates = { publishedAt: new Date(data.publishedAt), updatedAt: data.updatedAt && new Date(data.updatedAt) };
+  const props = buildEssayProps({ data: { ...data, ...dates }, lang: 'fr', authorSlug: data.author, readingTimeMin: 5, headings: [], relatedCards: [] });
+  const html = await rendre(PageDeBillet, props, `https://waimia.com${route}`, { headline: data.title_fr, lede: data.description_fr, body: '<p>Texte.</p>' });
+  const [signature] = html.match(/<div class="byline [\s\S]*?min de lecture/);
+  const article = [...html.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+    .flatMap(([, json]) => JSON.parse(json)['@graph'] ?? JSON.parse(json))
+    .find((bloc) => /Article$/.test(bloc['@type']));
+  return { affichee: [...signature.matchAll(/<time datetime="([^"]+)"/g)].at(-1)[1], jsonLd: article.dateModified };
+}
+
+test('billet : la signature dit la date du JSON-LD, sur chaque billet', async () => {
+  assert.ok(billets.length > 100, `${billets.length} billets trouvés`);
+  const ecarts = [];
+  for (const billet of billets) {
+    const { affichee, jsonLd } = await datesDuBillet(billet);
+    if (affichee !== jsonLd) ecarts.push(`${billet.route} : signature ${affichee}, JSON-LD ${jsonLd}`);
+  }
+  assert.deepEqual(ecarts, []);
+});
+
+test('billet : une date saisie trop ancienne ne s’affiche pas ; une actualité garde son jour et son heure', async () => {
+  const { route, data } = billets[0];
+  const ancien = await datesDuBillet({ route, data: { ...data, type: 'post', publishedAt: '2020-01-01', updatedAt: '2020-02-02' } });
+  assert.notEqual(ancien.jsonLd, '2020-02-02', 'la page est plus récente que la date saisie');
+  assert.equal(ancien.affichee, ancien.jsonLd);
+  const heure = '2020-02-02T17:30:00+01:00';
+  const actualite = await datesDuBillet({ route, data: { ...data, type: 'actualite', publishedAt: '2020-02-02T09:00:00+01:00', updatedAt: heure } });
+  assert.deepEqual(actualite, { affichee: heure, jsonLd: heure });
 });
