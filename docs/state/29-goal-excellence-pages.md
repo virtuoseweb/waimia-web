@@ -306,3 +306,34 @@ Cinq décisions de plus, prises par l'orchestrateur sous la même délégation, 
 - **Chaque bloc a une raison d'être à son rang.** Les ordres du chapitre 3 disent la question du visiteur à ce moment, et pourquoi le bloc bouge d'un type à l'autre. Les ordres eux-mêmes ne changent pas. La limite n'est pas au même rang partout : elle vient juste après ce qui la rend compréhensible, et juste avant la décision qu'elle peut bloquer.
 - **« Une preuve avant le milieu » vaut pour les pages qui vendent une offre.** Les index en sont exemptés nommément, parce qu'ils orientent ; `/formations`, qui vend elle-même, y reste soumise.
 - **Villes : l'étude du marché local est livrée** pour Lyon, Toulouse et Paris (Q33, commit `e6fa60f9` du 7/12). Lyon et Toulouse reçoivent au lot P2 les trois blocs qui leur manquent : une tâche type en tableau, un cas client, un prix. Dijon, Lille, Nantes et Strasbourg n'ont une étude que si une source Insee datée existe.
+
+## 17. Décisions de Simon des 22 et 23/12/2026 : direction visuelle, barre de qualité, juges neufs
+
+- **Direction visuelle.** Simon a comparé trois accueils, puis cinq polices et cinq palettes sur le canevas : « ok pour bleue de travail », « un vert plutot que l'orange serait til pas mieux », « je suis pas fan de l'écriture on a du mal à lire », puis « part sur ce que tu as dis pour le moment ». Retenus : Schibsted Grotesk pour les titres et le texte, palette Métiers (bleu dominant, vert anis pour ce qui agit, jaune pour la lumière, une couleur par métier). Police et palette restent des variables : la décision est réversible. Suite du même jour : « Bleu un peu plus sombre, avec un meilleur rythme visuel, de meilleur effets de contraste etc... avec plusieurs niveaux ( calques ) ou dimension […] sans nuir à la scannabilité a la recherche vite d'information par l'utilisateur ».
+- **Barre de qualité.** « Je veux le niveau d'exigence des sites awwwards […] un site qui est visité, qui fait beaucoup de click […] Ce qu'on cherche avant tout s'est convertir, être plus visible, remarquable, identifiable, unique, créatif ». Les notes suivent la grille publique d'Awwwards (design 40 %, ergonomie 30 %, créativité 20 %, contenu 10 %). Cible interne : 8,2. Ce sont des notes internes, qui classent nos versions entre elles ; elles ne prédisent pas celle d'un jury.
+- **Modèles réutilisables.** « Les modèles doivent être à la hauteur pour ensuite que le contenu s'intègre parfaitement […] pour pouvoir créer plein de nouvelle pages en modifiant juste le contenu ». Une page nouvelle ne demande aucun dessin, et chaque modèle se prouve avec trois contenus réels, un court, un moyen et un long.
+- **Juges neufs.** « il devrait voir chaque nouvelle itération comme si elle était complètement nouvelle ». Un juge ne note qu'une fois. Son message ne dit rien du passé : ni ancienne note, ni défauts relevés, ni corrections. La version précédente et un site primé sont glissés sans nom parmi les copies, et une note ne se compare qu'à une autre du même rapport. Un autre agent, qui ne note pas, vérifie les corrections. La même règle vaut pour le juge de la stratégie (`34-brief-juge.md`).
+- **Arrêt.** Lecture retenue de « itérer jusqu'à avoir la meilleur note de la part de chaque juge » : plus aucun défaut grave, et deux versions de suite sans gain chez un juge. On garde alors la meilleure des versions.
+- **Index.** « l'index est à jour avec tous les nouveaux modèles à jour ? » : chaque page entre dans l'index dès qu'elle est vérifiée, sans attendre les autres.
+
+Ce que ces décisions remplacent : l'essai d'un accent bleu sur une seule page (D28 de `R1-decisions.md`) ; la palette crème et terracotta et ses polices comme cible de la refonte (`33-refonte-visuelle.md`) ; la note 10 sur dix critères binaires comme condition de sortie d'une maquette (§14), remplacée par la grille et l'arrêt ci-dessus. Le site en ligne garde ses tokens jusqu'au lot qui portera les nouveaux, avec sa propre PR.
+
+Canevas de la version 2, au 23/12/2026 :
+
+| Canevas | Pages modernisées dans l'index | Lien |
+| --- | --- | --- |
+| Marque v2 | accueil-v13 | https://claude.ai/artifact/LuuQnup9dSPEb6q1svpApx |
+| Services v2 | service-pilier-v11 | https://claude.ai/artifact/4KncgCxuzgpDqDn8BXqyb5 |
+| Ressources v2 | billet-v12, guide-v7, comparatif-v7, actualite-v6, hub-ressources-v7, index-blog-v4, index-guides-v4, index-comparatifs-v3, index-outils-v3, index-actualites-v5, index-cas-clients-v6, index-cas-usages-v5, index-implantations-v5, index-formations-v7, templates-n8n-v5, exemples-landing-pages-v3, plan-du-site-v8 | https://claude.ai/artifact/QeAMR8jz37nt9gETbhJQT3 |
+
+La liste du §13, `33-` et `35-` passent à ces versions dans la même PR, une fois les autres modèles montés : les contrôles de l'annexe B de `32-` les comparent entre elles.
+
+### Décisions de l'orchestrateur du 23/12/2026, sous délégation, réversibles
+
+Prises en corrigeant les faits du site (PR #390 et #391) :
+
+1. GPT personnalisés retirés par OpenAI le 11 décembre 2026 : titres, H1 et étapes des pages concernées réécrits ; le niveau 2 de la formation ChatGPT enseigne projets et plugins.
+2. Claude Pro, Max et Ultra : leurs conditions grand public en Europe excluent l'usage professionnel. L'avis signé de `/blog/claude-pro-vs-team` devient « pour le travail, Team dès deux membres, ou une clé d'API si l'on est seul ». Title, H1 et H2 inchangés ; la page se compare au relevé GSC W52 à J+28.
+3. Pages d'applications : la réponse sur la propriété du code reprend l'article 9 des CGV.
+4. Connexion au CRM : option à 500 € HT sur le site à 1 900 €, comprise dans les formules supérieures.
+5. Google Ads : les promesses sur le Quality Score sont ramenées à ce que dit l'aide de Google.
