@@ -3,8 +3,8 @@
   "title_fr": "Agent IA de traitement de documents · Waimia",
   "seoTitle_fr": "Automatisation des factures par agent IA : devis, contrats",
   "title_en": "AI document processing agent · Waimia",
-  "description_fr": "Automatisation des factures : un agent IA lit factures, devis et contrats, extrait les champs, crée l'écriture, relecture humaine sous le seuil. Dès {{prix.sprint}} € HT.",
-  "description_en": "Invoice automation: an AI agent reads invoices, quotes and contracts, extracts fields, creates the entry, human review under the threshold. From €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "Automatisation des factures : un agent IA lit factures, devis, contrats, extrait les champs, crée l'écriture. Relecture humaine sous le seuil. Cadrage {{prix.sprint}} € HT.",
+  "description_en": "Invoice automation: an AI agent reads invoices, quotes, contracts, extracts fields, creates the entry. Human review below a threshold. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "agent-traitement-documents",
   "publishedAt": "2026-10-12T00:00:00.000Z",
   "updatedAt": "2026-12-23",
@@ -163,8 +163,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Que fait un agent de traitement de documents ?",
+      "kicker_en": "§ What does a document processing agent do?",
       "statement_fr": "Un <i class=\"acc\">agent de traitement de documents</i> lit un fichier (PDF, scan, e-mail avec pièce jointe), en extrait les champs utiles (émetteur, date, montant, lignes, échéance), contrôle leur cohérence, puis crée l'écriture ou la fiche. Quand il doute, il ne décide pas : le document part en relecture.",
       "statement_en": "A <i class=\"acc\">document processing agent</i> reads a file (PDF, scan, email with attachment), extracts the useful fields (issuer, date, amount, lines, due date), checks their consistency, then creates the entry or record. It does not decide alone when in doubt: the document goes to review.",
       "pills": [

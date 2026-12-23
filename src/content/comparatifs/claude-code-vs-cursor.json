@@ -1,12 +1,12 @@
 {
   "$schema": "../../schemas/generated/comparatifs.page.schema.json",
-  "title_fr": "Claude Code vs Cursor : lequel choisir en 2026 ?",
-  "title_en": "Claude Code vs Cursor: which one to pick in 2026?",
-  "description_fr": "Claude Code vs Cursor pour développer avec l'IA : agent en terminal ou éditeur augmenté, prix au 6 octobre 2026, garde-fous. Le comparatif et le verdict.",
-  "description_en": "Claude Code vs Cursor to build with AI: terminal agent or augmented editor, prices as of October 6, 2026, guardrails. The comparison and the verdict.",
+  "title_fr": "Claude Code vs Cursor (Grok Build) : lequel choisir ?",
+  "title_en": "Claude Code vs Cursor (Grok Build): which one to pick?",
+  "description_fr": "Claude Code vs Cursor, devenu Grok Build le 30 novembre 2026 : agent en terminal ou éditeur augmenté, prix de décembre 2026, garde-fous et verdict.",
+  "description_en": "Claude Code vs Cursor, renamed Grok Build on 30 November 2026: terminal agent or augmented editor, December 2026 prices, guardrails and verdict.",
   "slug": "claude-code-vs-cursor",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "claude",
   "tags": [
     "claude-code-vs-cursor",
@@ -24,12 +24,16 @@
       "a": "Cursor est un éditeur de code augmenté à l'IA : il complète, suggère et répond dans votre fenêtre, et vous gardez la main à chaque ligne. Claude Code est un agent en terminal qui prend une intention de haut niveau, lit le dépôt, planifie, édite plusieurs fichiers, lance les tests et itère seul. Cursor accélère la frappe, Claude Code exécute une tâche de bout en bout : ce n'est pas le même métier."
     },
     {
+      "q": "Cursor et Grok Build, est-ce le même outil ?",
+      "a": "Oui. Cursor s'appelle Grok Build depuis le 30 novembre 2026, après son rachat par SpaceX, bouclé en août. L'éditeur, les sessions d'agent et les modèles d'autres fournisseurs fonctionnent comme avant, d'après l'annonce. Si vous êtes déjà abonné, votre offre et son prix continuent (Pro à 20 $, Teams Standard à 40 $) tant que vous n'en changez pas. Un nouveau client passe par The X Subscription, qui réunit Grok, Grok Build et X, de 8 à 200 $ par mois. Je garde ici le nom Cursor pour que la comparaison reste lisible."
+    },
+    {
       "q": "Cursor n'a-t-il pas aussi un mode agent ?",
-      "a": "Si, et il est bon : sa documentation décrit des sous-agents lancés en parallèle, des Cloud Agents qui tournent dans des machines virtuelles isolées et une CLI pour les scripts. Son centre de gravité reste pourtant l'éditeur. Claude Code est né agent : il tourne en terminal, sans interface, ce qui le rend orchestrable, scriptable et lançable en arrière-plan. La différence tient à la posture de conception."
+      "a": "Si, et il est bon : sa documentation décrit des sous-agents lancés en parallèle, des Cloud Agents qui tournent dans des machines virtuelles isolées (à partir de l'offre Premium) et une version terminal, Grok Build TUI, utilisable dans un script. Son centre de gravité reste pourtant l'application et son éditeur. Claude Code est né agent : il tourne en terminal, sans interface, ce qui le rend orchestrable, scriptable et lançable en arrière-plan. La différence tient à la posture de conception."
     },
     {
       "q": "Qu'est-ce que l'orchestration multi-agents apporte concrètement ?",
-      "a": "Claude Code peut déléguer à des sous-agents : un qui explore, un qui code, un qui teste, un qui relit. Chacun travaille dans son contexte isolé et remonte un résultat. Sur une migration de 200 fichiers ou l'audit d'un dépôt entier, on change d'échelle : on lance une flotte au lieu de faire une tâche à la fois. Cursor propose aussi des sous-agents en parallèle ; chez Claude Code, leur rôle et leurs outils se décrivent dans des fichiers que l'équipe versionne et partage."
+      "a": "Claude Code peut déléguer à des sous-agents : un qui explore, un qui code, un qui teste, un qui relit. Chacun travaille dans son contexte isolé et remonte un résultat. Sur une migration de 200 fichiers ou l'audit d'un dépôt entier, on change d'échelle : on lance une flotte au lieu de faire une tâche à la fois. Cursor propose aussi des sous-agents en parallèle, et lit même ceux que votre dépôt décrit pour Claude Code."
     },
     {
       "q": "Lequel choisir si je débute avec l'IA dans mon code ?",
@@ -45,7 +49,7 @@
     },
     {
       "q": "Est-ce que le choix d'outil dépend du modèle sous-jacent ?",
-      "a": "En partie. Cursor est multi-modèles et vous laisse brancher plusieurs fournisseurs ; les modèles tiers y sont décomptés au tarif de l'API (Claude Opus 5.5 : 4 $ en entrée et 20 $ en sortie par million de jetons au 6 octobre 2026). Claude Code est conçu autour des modèles Claude et de leur grande fenêtre de contexte, inclus dans l'abonnement dans la limite du quota. L'écart de fond n'est pourtant pas le modèle mais l'architecture du produit : éditeur augmenté d'un côté, agent orchestrable de l'autre."
+      "a": "En partie. Cursor fait tourner ses modèles maison (Grok, Composer) et, à partir de l'offre Premium, ceux d'Anthropic, d'OpenAI ou de Google, payés en plus au tarif de l'API (Claude Opus 5.6 : 4 $ en entrée et 20 $ en sortie par million de jetons). Claude Code est conçu autour des modèles Claude et de leur grande fenêtre de contexte, inclus dans l'abonnement dans la limite du quota. L'écart de fond n'est pourtant pas le modèle mais l'architecture du produit : éditeur augmenté d'un côté, agent orchestrable de l'autre."
     },
     {
       "q": "Vous nous aidez à mettre en place lequel ?",
@@ -62,12 +66,16 @@
       "a": "Cursor is an AI-augmented code editor: it completes, suggests and answers inside your window, you keep your hand on every line. Claude Code is a terminal agent that takes a high-level intent, reads the repo, plans, edits multiple files, runs the tests and iterates on its own. Cursor speeds up your typing, Claude Code executes a task end to end. They aren't the same job."
     },
     {
+      "q": "Are Cursor and Grok Build the same tool?",
+      "a": "Yes. Cursor has been called Grok Build since 30 November 2026, after its acquisition by SpaceX, completed in August. The editor, agent sessions and other providers' models work as before, according to the announcement. If you already subscribe, your plan and its price continue (Pro at $20, Teams Standard at $40) until you change it. New customers go through The X Subscription, which bundles Grok, Grok Build and X, from $8 to $200 a month. I keep the name Cursor here so the comparison stays readable."
+    },
+    {
       "q": "Doesn't Cursor also have an agent mode?",
-      "a": "It does, and it's good: its documentation describes sub-agents launched in parallel, Cloud Agents running in isolated virtual machines and a CLI for scripts. But its center of gravity stays the editor. Claude Code was born an agent: it runs in the terminal, with no interface, and that's exactly what makes it orchestrable, scriptable and launchable in the background. The difference lies in the design stance."
+      "a": "It does, and it's good: its documentation describes sub-agents launched in parallel, Cloud Agents running in isolated virtual machines (from the Premium plan) and a terminal version, Grok Build TUI, usable in a script. But its center of gravity stays the app and its editor. Claude Code was born an agent: it runs in the terminal, with no interface, and that's exactly what makes it orchestrable, scriptable and launchable in the background. The difference lies in the design stance."
     },
     {
       "q": "What does multi-agent orchestration actually bring?",
-      "a": "Claude Code can delegate to sub-agents: one that explores, one that codes, one that tests, one that reviews. Each works in its own isolated context and reports back. On a 200-file migration or a whole-repo audit, it changes the scale: you no longer do one task at a time, you launch a fleet. Cursor also offers parallel sub-agents; in Claude Code, their role and tools are described in files the team versions and shares."
+      "a": "Claude Code can delegate to sub-agents: one that explores, one that codes, one that tests, one that reviews. Each works in its own isolated context and reports back. On a 200-file migration or a whole-repo audit, it changes the scale: you no longer do one task at a time, you launch a fleet. Cursor also offers parallel sub-agents, and even reads the ones your repository describes for Claude Code."
     },
     {
       "q": "Which should I pick if I'm starting with AI in my code?",
@@ -83,7 +91,7 @@
     },
     {
       "q": "Does the tool choice depend on the underlying model?",
-      "a": "Partly. Cursor is multi-model and lets you plug in several providers; third-party models are billed there at API rates (Claude Opus 5.5: $4 input and $20 output per million tokens as of October 6, 2026). Claude Code is built around Claude models and their large context window, included in the subscription within the quota. But the core gap isn't the model: it's the product architecture, augmented editor on one side, orchestrable agent on the other."
+      "a": "Partly. Cursor runs its own models (Grok, Composer) and, from the Premium plan, those of Anthropic, OpenAI or Google, billed on top at API rates (Claude Opus 5.6: $4 input and $20 output per million tokens). Claude Code is built around Claude models and their large context window, included in the subscription within the quota. But the core gap isn't the model: it's the product architecture, augmented editor on one side, orchestrable agent on the other."
     },
     {
       "q": "Which one do you help us set up?",
@@ -96,52 +104,70 @@
   ],
   "sources": [
     {
-      "name": "Cursor, page tarifs",
-      "url": "https://cursor.com/pricing",
+      "name": "Grok, « Cursor is now Grok Build »",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
       "type": "enterprise",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-11-30"
     },
     {
-      "name": "Cursor, documentation, offres et modèles",
-      "url": "https://cursor.com/docs/account/pricing",
+      "name": "Grok, page tarifs (The X Subscription)",
+      "url": "https://grok.com/pricing",
       "type": "enterprise",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-12-23"
     },
     {
-      "name": "Cursor, documentation, sous-agents",
+      "name": "Grok, aide : offres et anciens abonnements Cursor",
+      "url": "https://grok.com/help/account-and-billing/pricing",
+      "type": "enterprise",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "name": "Grok Build, documentation, offres et modèles",
+      "url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "type": "enterprise",
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "name": "Grok Build (ex-Cursor), documentation, sous-agents",
       "url": "https://cursor.com/docs/agent/subagents",
       "type": "enterprise",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-12-23"
     },
     {
-      "name": "Cursor, documentation, Cloud Agents",
+      "name": "Grok Build (ex-Cursor), documentation, Cloud Agents",
       "url": "https://cursor.com/docs/cloud-agent",
       "type": "enterprise",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-12-23"
     },
     {
-      "name": "Cursor, documentation, CLI non interactive",
+      "name": "Grok Build (ex-Cursor), documentation, CLI non interactive",
       "url": "https://cursor.com/docs/cli/headless",
       "type": "enterprise",
-      "publishedAt": "2026-10-06"
+      "publishedAt": "2026-12-23"
     },
     {
       "name": "Anthropic, page tarifs Claude",
       "url": "https://claude.com/pricing",
       "type": "enterprise",
-      "publishedAt": "2026-10-05"
+      "publishedAt": "2026-12-23"
+    },
+    {
+      "name": "Anthropic, conditions grand public, version européenne, clause « Non-commercial use only »",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "type": "enterprise",
+      "publishedAt": "2026-12-23"
     },
     {
       "name": "Anthropic, Claude Code, vue d'ensemble",
       "url": "https://code.claude.com/docs/en/overview",
       "type": "enterprise",
-      "publishedAt": "2026-10-05"
+      "publishedAt": "2026-12-23"
     },
     {
       "name": "Anthropic, Claude Code, coûts",
       "url": "https://code.claude.com/docs/en/costs",
       "type": "enterprise",
-      "publishedAt": "2026-10-05"
+      "publishedAt": "2026-12-23"
     },
     {
       "name": "Anthropic, Claude Code, sécurité",
@@ -165,8 +191,8 @@
       "media_alt_en": "A façade pierced with windows of different shapes, a person seated in each, another standing in front",
       "kicker_fr": "§ Comparatif · développer avec l'IA",
       "kicker_en": "§ Comparison · building with AI",
-      "h1_fr": "Claude Code <i class=\"acc\">vs</i> Cursor.",
-      "h1_en": "Claude Code <i class=\"acc\">vs</i> Cursor.",
+      "h1_fr": "Claude Code <i class=\"acc\">vs</i> Cursor, devenu Grok Build.",
+      "h1_en": "Claude Code <i class=\"acc\">vs</i> Cursor, now Grok Build.",
       "definition_kicker_fr": "Deux outils qui ne font pas le même métier",
       "definition_kicker_en": "Two philosophies, not two versions of the same tool",
       "lede_fr": "Cursor augmente votre éditeur : il complète, suggère, répond, et son agent sait aussi mener une tâche seul. Claude Code est un <i>agent</i> en terminal : il lit le dépôt, planifie, édite, teste et itère seul. Cursor sert le travail fin, Claude Code les missions longues déléguées ; le cadre d'un déploiement est dans notre <a href=\"/ressources/guides/claude-pme\">guide Claude pour les PME</a>.",
@@ -178,7 +204,7 @@
         },
         {
           "label_fr": "Prix publics en dollars",
-          "label_en": "Prices checked October 6, 2026"
+          "label_en": "Public prices in dollars"
         },
         {
           "label_fr": "Verdict par profil",
@@ -205,24 +231,24 @@
       "question_en": "Claude Code or Cursor: which to pick to build with AI?",
       "term_fr": "Claude Code vs Cursor",
       "term_en": "Claude Code vs Cursor",
-      "answer_fr": "Mon avis : Cursor si vous voulez accélérer votre frappe en gardant le contrôle ligne à ligne dans un éditeur familier, avec la courbe d'apprentissage la plus douce et le choix entre plusieurs fournisseurs de modèles. Claude Code si vous voulez déléguer des tâches entières à un agent qui lit le dépôt, planifie, édite plusieurs fichiers et lance les tests sans surveillance constante. Au 6 octobre 2026, Cursor Pro coûte 20 $ par mois ; Claude Code est inclus dans Claude Pro (20 $) et Team (25 $ par siège). Les deux ne s'excluent pas : je recommande de les combiner, Cursor pour le travail fin, Claude Code pour les missions longues déléguées.",
-      "answer_en": "Pick Cursor if you want to speed up your typing while keeping line-by-line control in a familiar editor: its learning curve is gentle, the feedback immediate, and you choose between several model providers. Pick Claude Code if you want to delegate whole tasks to an autonomous agent that reads the repo, plans, edits multiple files and runs the tests without constant supervision. As of October 6, 2026, Cursor Pro costs $20 a month; Claude Code is included in Claude Pro ($20) and Team ($25 per seat). The two aren't mutually exclusive: the most effective setup combines them, Cursor for fine work, Claude Code for long delegated missions."
+      "answer_fr": "Mon avis : Cursor si vous voulez accélérer votre frappe en gardant le contrôle ligne à ligne dans un éditeur familier, avec la courbe d'apprentissage la plus douce et le choix entre plusieurs fournisseurs de modèles. Claude Code si vous voulez déléguer des tâches entières à un agent qui lit le dépôt, planifie, édite plusieurs fichiers et lance les tests sans surveillance constante. Cursor, qui s'appelle Grok Build depuis le 30 novembre 2026, coûte 8 $ par mois avec ses modèles maison, et 30 $ pour y brancher Claude ou GPT, payés en plus. Claude Code est compris dans Claude Team, à 25 $ par siège ; Claude Pro (20 $) l'ouvre aussi, pour un usage personnel. Les deux outils ne s'excluent pas : je recommande de les combiner, Cursor pour le travail fin, Claude Code pour les missions longues déléguées.",
+      "answer_en": "Pick Cursor if you want to speed up your typing while keeping line-by-line control in a familiar editor: its learning curve is gentle, the feedback immediate, and you choose between several model providers. Pick Claude Code if you want to delegate whole tasks to an agent that reads the repo, plans, edits multiple files and runs the tests without constant supervision. Cursor, called Grok Build since 30 November 2026, costs $8 a month with its own models, and $30 to plug in Claude or GPT, billed on top. Claude Code is included in Claude Team, at $25 per seat; Claude Pro ($20) opens it too, for personal use. The two aren't mutually exclusive: I recommend combining them, Cursor for fine work, Claude Code for long delegated missions."
     },
     {
       "type": "comparison-table",
       "anchor": "comparatif",
       "background": "paper",
-      "h2_fr": "Claude Code face à Cursor, capacité par capacité (6 octobre 2026)",
-      "h2_en": "Claude Code against Cursor, capability by capability (October 6, 2026)",
+      "h2_fr": "Claude Code face à Cursor, capacité par capacité (décembre 2026)",
+      "h2_en": "Claude Code against Cursor, capability by capability (December 2026)",
       "column_headers_fr": [
         "Capacité",
         "Claude Code",
-        "Cursor"
+        "Cursor (Grok Build)"
       ],
       "column_headers_en": [
         "Capability",
         "Claude Code",
-        "Cursor"
+        "Cursor (Grok Build)"
       ],
       "rows": [
         {
@@ -270,7 +296,7 @@
           "feature_en": "Agents running in the cloud",
           "values": [
             true,
-            true
+            "dès Premium"
           ]
         },
         {
@@ -310,23 +336,23 @@
           "feature_en": "Model choice",
           "values": [
             "Claude · contexte large",
-            "multi-modèles"
+            "multi-modèles dès Premium"
           ]
         },
         {
           "feature_fr": "Offre individuelle d'entrée",
           "feature_en": "Entry individual plan",
           "values": [
-            "20 $ (Claude Pro)",
-            "20 $/mois (Pro)"
+            "20 $ (Claude Pro, usage personnel)",
+            "8 $ (Plus, modèles maison)"
           ]
         },
         {
           "feature_fr": "Offre équipe d'entrée",
           "feature_en": "Entry team plan",
           "values": [
-            "25 $/siège (Team)",
-            "40 $/utilisateur (Teams)"
+            "25 $/siège (Team)",
+            "30 $/siège (Premium)"
           ]
         },
         {
@@ -334,7 +360,7 @@
           "feature_en": "What the subscription also includes",
           "values": [
             "Chat, Cowork, Design",
-            "L'éditeur seul"
+            "Chat Grok, avantages X"
           ]
         }
       ]
@@ -376,8 +402,8 @@
           "kicker_en": "Fracture 02",
           "h3_fr": "Orchestration et passage à l'échelle",
           "h3_en": "Orchestration and scaling",
-          "body_fr": "Claude Code délègue à des sous-agents qui travaillent en parallèle, chacun dans son contexte isolé : un explore, un code, un teste, un relit. Prenez une migration de 200 fichiers ou l'audit d'un dépôt entier : on lance une flotte au lieu de traiter une tâche à la fois. Cursor a comblé ce retard, sa documentation décrivant des sous-agents lancés simultanément et des Cloud Agents qui tournent dans des machines virtuelles isolées. L'écart est ailleurs. Chez Claude Code, la flotte se cadre par des fichiers versionnés dans le dépôt (CLAUDE.md, skills, hooks), que toute l'équipe partage.",
-          "body_en": "Claude Code delegates to sub-agents working in parallel, each in its own isolated context: one explores, one codes, one tests, one reviews. On a 200-file migration or a whole-repo audit, you no longer handle one task at a time, you launch a fleet. Cursor has closed that gap: its documentation describes sub-agents launched simultaneously and Cloud Agents running in isolated virtual machines. The difference lies elsewhere: in Claude Code, the fleet is framed by files versioned in the repo (CLAUDE.md, skills, hooks) that the whole team shares.",
+          "body_fr": "Claude Code délègue à des sous-agents qui travaillent en parallèle, chacun dans son contexte isolé : un explore, un code, un teste, un relit. Prenez une migration de 200 fichiers ou l'audit d'un dépôt entier : on lance une flotte au lieu de traiter une tâche à la fois. Cursor a comblé ce retard : sa documentation décrit des sous-agents lancés simultanément, des Cloud Agents qui tournent dans des machines virtuelles isolées, et des rôles écrits dans des fichiers versionnés avec le dépôt, y compris ceux prévus pour Claude Code. Le compteur les sépare encore. Avec Claude Code, une flotte sur les modèles Claude puise dans le quota du siège ; dans Cursor, la même flotte se paie au jeton.",
+          "body_en": "Claude Code delegates to sub-agents working in parallel, each in its own isolated context: one explores, one codes, one tests, one reviews. Take a 200-file migration or a whole-repo audit: you launch a fleet instead of handling one task at a time. Cursor has closed that gap: its documentation describes sub-agents launched simultaneously, Cloud Agents running in isolated virtual machines, and roles written in files versioned with the repo, including those meant for Claude Code. The meter still sets them apart. With Claude Code, a fleet running on Claude models draws on the seat's quota; in Cursor, the same fleet is billed per token.",
           "points": [
             {
               "label_fr": "Sous-agents en contexte isolé",
@@ -388,8 +414,8 @@
               "label_en": "A fleet, not one task"
             },
             {
-              "label_fr": "Cursor le fait aussi, cadré autrement",
-              "label_en": "Cursor does it too, framed differently"
+              "label_fr": "Quota du siège, ou facture au jeton",
+              "label_en": "Seat quota, or a per-token bill"
             }
           ],
           "link_label_fr": "Claude Code en entreprise, le guide",
@@ -401,8 +427,8 @@
           "kicker_en": "Fracture 03",
           "h3_fr": "Terminal scriptable vs IDE",
           "h3_en": "Scriptable terminal vs IDE",
-          "body_fr": "Sans interface, Claude Code se branche partout : en arrière-plan, dans un script, dans une intégration continue (GitHub Actions, GitLab CI), lancé puis surveillé pendant que vous faites autre chose. Cette absence d'éditeur le rend orchestrable. Cursor met l'IDE au centre et y excelle pour le travail fin et interactif, même s'il propose aussi une CLI non interactive pour les scripts.",
-          "body_en": "With no interface, Claude Code plugs in everywhere: in the background, in a script, in continuous integration (GitHub Actions, GitLab CI), launched then watched while you do something else. That lack of an editor is what makes it orchestrable. Cursor, conversely, puts the IDE at the center and excels there for fine, interactive work, even though it also offers a non-interactive CLI for scripts.",
+          "body_fr": "Sans interface, Claude Code se branche partout : en arrière-plan, dans un script, dans une intégration continue (GitHub Actions, GitLab CI), lancé puis surveillé pendant que vous faites autre chose. Cette absence d'éditeur le rend orchestrable. Cursor met l'éditeur au centre et y excelle pour le travail fin et interactif. Il a aussi une version terminal, Grok Build TUI, qui se lance dans un script et reprend vos réglages Claude Code en une commande.",
+          "body_en": "With no interface, Claude Code plugs in everywhere: in the background, in a script, in continuous integration (GitHub Actions, GitLab CI), launched then watched while you do something else. That lack of an editor is what makes it orchestrable. Cursor puts the editor at the center and excels there for fine, interactive work. It also has a terminal version, Grok Build TUI, which runs in a script and imports your Claude Code settings in one command.",
           "points": [
             {
               "label_fr": "Lançable en arrière-plan",
@@ -448,23 +474,23 @@
           "kicker_en": "Fracture 05",
           "h3_fr": "Ce que vous payez, et pour qui",
           "h3_en": "What you pay, and for whom",
-          "body_fr": "Un siège Cursor Teams coûte 40 $ par mois et ne sert qu'aux développeurs. Un siège Claude Team Standard coûte 25 $ (20 $ en annuel) et donne aussi le chat, Cowork et Claude Design à la même personne. Sur une équipe de dix personnes dont trois développeurs, le calcul change : Cursor ne sert que les trois, le siège Claude sert les dix. Dans Cursor, les modèles Claude sont décomptés au tarif de l'API : 4 $ en entrée et 20 $ en sortie par million de jetons pour Claude Opus 5.5. Facturé à l'usage via l'API, Claude Code coûte en moyenne environ 13 $ par développeur et par jour actif, selon Anthropic. Prix hors taxes au 6 octobre 2026.",
-          "body_en": "A Cursor Teams seat costs $40 a month and only serves developers. A Claude Team Standard seat costs $25 ($20 billed annually) and also gives the same person chat, Cowork and Claude Design. On a ten-person team with three developers, the math changes. In Cursor, Claude models are billed at API rates: $4 input and $20 output per million tokens for Claude Opus 5.5. Billed by usage through the API, Claude Code averages about $13 per developer per active day, according to Anthropic. Prices excl. tax as of October 6, 2026.",
+          "body_fr": "Un siège d'équipe Cursor coûte au moins 30 $ par mois (offre Premium) et donne aussi Grok, l'assistant de la maison. Un siège Claude Team Standard coûte 25 $ (20 $ en annuel) et donne aussi le chat, Cowork et Claude Design : si toute l'équipe travaille déjà avec Claude, vos développeurs ont Claude Code sans siège de plus. Ce qui change la facture, ce sont les modèles. Chez Cursor, seuls les modèles maison sont compris. Claude, GPT ou Gemini se paient en plus, au tarif de l'API : pour Claude Opus 5.6, 4 $ en entrée et 20 $ en sortie par million de jetons, avec 0,25 $ de majoration par million sur un siège d'équipe. Avec Claude Code, les modèles Claude sont compris dans le siège, dans la limite du quota. Facturé à l'usage via l'API, Claude Code coûte en moyenne environ 13 $ par développeur et par jour actif, selon Anthropic. Prix hors taxes de décembre 2026.",
+          "body_en": "A Cursor team seat costs at least $30 a month (Premium plan) and also gives Grok, the in-house assistant. A Claude Team Standard seat costs $25 ($20 billed annually) and also gives chat, Cowork and Claude Design: if the whole team already works with Claude, your developers get Claude Code with no extra seat. What changes the bill is the models. In Cursor, only the in-house models are included. Claude, GPT or Gemini are paid on top, at API rates: for Claude Opus 5.6, $4 input and $20 output per million tokens, plus a $0.25 per million surcharge on a team seat. With Claude Code, Claude models are included in the seat, within the quota. Billed by usage through the API, Claude Code averages about $13 per developer per active day, according to Anthropic. December 2026 prices, excluding tax.",
           "link_label_fr": "Voir les tarifs d'intégration",
           "link_label_en": "See the integration pricing",
           "link_href": "/tarifs",
           "points": [
             {
-              "label_fr": "Cursor Teams : 40 $/utilisateur",
-              "label_en": "Cursor Teams: $40/user"
+              "label_fr": "Cursor en équipe : dès 30 $/siège",
+              "label_en": "Cursor for teams: from $30/seat"
             },
             {
               "label_fr": "Claude Team : 25 $/siège, tout Claude",
               "label_en": "Claude Team: $25/seat, all of Claude"
             },
             {
-              "label_fr": "Claude dans Cursor : tarif API",
-              "label_en": "Claude in Cursor: API rates"
+              "label_fr": "Claude dans Cursor : en plus, au tarif de l'API",
+              "label_en": "Claude in Cursor: extra, at API rates"
             }
           ]
         }
@@ -503,8 +529,8 @@
           "label_en": "The whole company already pays for Claude Team: try Claude Code first, it's already in the seat."
         },
         {
-          "label_fr": "Vous voulez comparer chaque semaine les modèles de plusieurs fournisseurs : Cursor.",
-          "label_en": "You want to compare models from several providers every week: Cursor."
+          "label_fr": "Vous voulez comparer chaque semaine les modèles de plusieurs fournisseurs : Cursor, à partir de l'offre Premium.",
+          "label_en": "You want to compare models from several providers every week: Cursor, from the Premium plan."
         },
         {
           "label_fr": "Vous voulez le meilleur des deux, c'est mon réglage conseillé : Cursor pour le fin, l'extension Claude Code dedans pour les missions déléguées, le dépôt git comme arbitre.",
@@ -566,16 +592,22 @@
           "a_en": "Cursor is an AI-augmented code editor: it completes, suggests and answers inside your window, you keep your hand on every line. Claude Code is a terminal agent that takes a high-level intent, reads the repo, plans, edits multiple files, runs the tests and iterates on its own. Cursor speeds up your typing, Claude Code executes a task end to end. They aren't the same job."
         },
         {
+          "q_fr": "Cursor et Grok Build, est-ce le même outil ?",
+          "q_en": "Are Cursor and Grok Build the same tool?",
+          "a_fr": "Oui. Cursor s'appelle Grok Build depuis le 30 novembre 2026, après son rachat par SpaceX, bouclé en août. L'éditeur, les sessions d'agent et les modèles d'autres fournisseurs fonctionnent comme avant, d'après l'annonce. Si vous êtes déjà abonné, votre offre et son prix continuent (Pro à 20 $, Teams Standard à 40 $) tant que vous n'en changez pas. Un nouveau client passe par The X Subscription, qui réunit Grok, Grok Build et X, de 8 à 200 $ par mois. Je garde ici le nom Cursor pour que la comparaison reste lisible.",
+          "a_en": "Yes. Cursor has been called Grok Build since 30 November 2026, after its acquisition by SpaceX, completed in August. The editor, agent sessions and other providers' models work as before, according to the announcement. If you already subscribe, your plan and its price continue (Pro at $20, Teams Standard at $40) until you change it. New customers go through The X Subscription, which bundles Grok, Grok Build and X, from $8 to $200 a month. I keep the name Cursor here so the comparison stays readable."
+        },
+        {
           "q_fr": "Cursor n'a-t-il pas aussi un mode agent ?",
           "q_en": "Doesn't Cursor also have an agent mode?",
-          "a_fr": "Si, et il est bon : sa documentation décrit des sous-agents lancés en parallèle, des Cloud Agents qui tournent dans des machines virtuelles isolées et une CLI pour les scripts. Son centre de gravité reste pourtant l'éditeur. Claude Code est né agent : il tourne en terminal, sans interface, ce qui le rend orchestrable, scriptable et lançable en arrière-plan. La différence tient à la posture de conception.",
-          "a_en": "It does, and it's good: its documentation describes sub-agents launched in parallel, Cloud Agents running in isolated virtual machines and a CLI for scripts. But its center of gravity stays the editor. Claude Code was born an agent: it runs in the terminal, with no interface, and that's exactly what makes it orchestrable, scriptable and launchable in the background. The difference lies in the design stance."
+          "a_fr": "Si, et il est bon : sa documentation décrit des sous-agents lancés en parallèle, des Cloud Agents qui tournent dans des machines virtuelles isolées (à partir de l'offre Premium) et une version terminal, Grok Build TUI, utilisable dans un script. Son centre de gravité reste pourtant l'application et son éditeur. Claude Code est né agent : il tourne en terminal, sans interface, ce qui le rend orchestrable, scriptable et lançable en arrière-plan. La différence tient à la posture de conception.",
+          "a_en": "It does, and it's good: its documentation describes sub-agents launched in parallel, Cloud Agents running in isolated virtual machines (from the Premium plan) and a terminal version, Grok Build TUI, usable in a script. But its center of gravity stays the app and its editor. Claude Code was born an agent: it runs in the terminal, with no interface, and that's exactly what makes it orchestrable, scriptable and launchable in the background. The difference lies in the design stance."
         },
         {
           "q_fr": "Qu'est-ce que l'orchestration multi-agents apporte concrètement ?",
           "q_en": "What does multi-agent orchestration actually bring?",
-          "a_fr": "Claude Code peut déléguer à des sous-agents : un qui explore, un qui code, un qui teste, un qui relit. Chacun travaille dans son contexte isolé et remonte un résultat. Sur une migration de 200 fichiers ou l'audit d'un dépôt entier, on change d'échelle : on lance une flotte au lieu de faire une tâche à la fois. Cursor propose aussi des sous-agents en parallèle ; chez Claude Code, leur rôle et leurs outils se décrivent dans des fichiers que l'équipe versionne et partage.",
-          "a_en": "Claude Code can delegate to sub-agents: one that explores, one that codes, one that tests, one that reviews. Each works in its own isolated context and reports back. On a 200-file migration or a whole-repo audit, it changes the scale: you no longer do one task at a time, you launch a fleet. Cursor also offers parallel sub-agents; in Claude Code, their role and tools are described in files the team versions and shares."
+          "a_fr": "Claude Code peut déléguer à des sous-agents : un qui explore, un qui code, un qui teste, un qui relit. Chacun travaille dans son contexte isolé et remonte un résultat. Sur une migration de 200 fichiers ou l'audit d'un dépôt entier, on change d'échelle : on lance une flotte au lieu de faire une tâche à la fois. Cursor propose aussi des sous-agents en parallèle, et lit même ceux que votre dépôt décrit pour Claude Code.",
+          "a_en": "Claude Code can delegate to sub-agents: one that explores, one that codes, one that tests, one that reviews. Each works in its own isolated context and reports back. On a 200-file migration or a whole-repo audit, it changes the scale: you no longer do one task at a time, you launch a fleet. Cursor also offers parallel sub-agents, and even reads the ones your repository describes for Claude Code."
         },
         {
           "q_fr": "Lequel choisir si je débute avec l'IA dans mon code ?",
@@ -598,8 +630,8 @@
         {
           "q_fr": "Est-ce que le choix d'outil dépend du modèle sous-jacent ?",
           "q_en": "Does the tool choice depend on the underlying model?",
-          "a_fr": "En partie. Cursor est multi-modèles et vous laisse brancher plusieurs fournisseurs ; les modèles tiers y sont décomptés au tarif de l'API (Claude Opus 5.5 : 4 $ en entrée et 20 $ en sortie par million de jetons au 6 octobre 2026). Claude Code est conçu autour des modèles Claude et de leur grande fenêtre de contexte, inclus dans l'abonnement dans la limite du quota. L'écart de fond n'est pourtant pas le modèle mais l'architecture du produit : éditeur augmenté d'un côté, agent orchestrable de l'autre.",
-          "a_en": "Partly. Cursor is multi-model and lets you plug in several providers; third-party models are billed there at API rates (Claude Opus 5.5: $4 input and $20 output per million tokens as of October 6, 2026). Claude Code is built around Claude models and their large context window, included in the subscription within the quota. But the core gap isn't the model: it's the product architecture, augmented editor on one side, orchestrable agent on the other."
+          "a_fr": "En partie. Cursor fait tourner ses modèles maison (Grok, Composer) et, à partir de l'offre Premium, ceux d'Anthropic, d'OpenAI ou de Google, payés en plus au tarif de l'API (Claude Opus 5.6 : 4 $ en entrée et 20 $ en sortie par million de jetons). Claude Code est conçu autour des modèles Claude et de leur grande fenêtre de contexte, inclus dans l'abonnement dans la limite du quota. L'écart de fond n'est pourtant pas le modèle mais l'architecture du produit : éditeur augmenté d'un côté, agent orchestrable de l'autre.",
+          "a_en": "Partly. Cursor runs its own models (Grok, Composer) and, from the Premium plan, those of Anthropic, OpenAI or Google, billed on top at API rates (Claude Opus 5.6: $4 input and $20 output per million tokens). Claude Code is built around Claude models and their large context window, included in the subscription within the quota. But the core gap isn't the model: it's the product architecture, augmented editor on one side, orchestrable agent on the other."
         },
         {
           "q_fr": "Vous nous aidez à mettre en place lequel ?",
@@ -609,8 +641,8 @@
         },
         {
           "q_fr": "Et Codex, l'agent de code d'OpenAI ?",
-          "a_fr": "Codex lit, modifie et exécute du code, depuis la ligne de commande, une extension d'éditeur (VS Code et la plupart de ses dérivés), l'application ChatGPT ou le web. Il est inclus dans les offres ChatGPT, avec un usage plafonné selon l'offre ; les tâches déléguées dans le cloud sont réservées aux offres éligibles, d'après l'aide d'OpenAI. Je le range du côté de Claude Code : un agent à qui on délègue une tâche, plus qu'un éditeur augmenté. Essayez-le en face de Claude Code sur votre propre dépôt avant de trancher.",
           "q_en": "What about Codex, OpenAI's coding agent?",
+          "a_fr": "Codex lit, modifie et exécute du code, depuis la ligne de commande, une extension d'éditeur (VS Code et la plupart de ses dérivés), l'application ChatGPT ou le web. Il est inclus dans les offres ChatGPT, avec un usage plafonné selon l'offre ; les tâches déléguées dans le cloud sont réservées aux offres éligibles, d'après l'aide d'OpenAI. Je le range du côté de Claude Code : un agent à qui on délègue une tâche, plus qu'un éditeur augmenté. Essayez-le en face de Claude Code sur votre propre dépôt avant de trancher.",
           "a_en": "Codex reads, edits and runs code from the command line, an editor extension (VS Code and most of its forks), the ChatGPT app or the web. It is included in ChatGPT plans, with usage capped by plan; delegated cloud tasks are limited to eligible plans, according to OpenAI's help centre read on 15 October 2026. In this comparison it sits on Claude Code's side: an agent you hand a task to, more than an augmented editor. Try it against Claude Code on your own repository before deciding."
         }
       ]

@@ -156,8 +156,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
         if (hasContextStatement) {
           return {
             type: 'problem-statement',
-            kicker_fr: 'Le contexte',
-            kicker_en: 'Context',
+            kicker_fr: `${data.client} : l'essentiel`,
+            kicker_en: `${data.client}: the essentials`,
             statement_fr: data.contextStatement_fr ?? data.contextStatement_en ?? '',
             statement_en: data.contextStatement_en ?? data.contextStatement_fr ?? '',
             ...(data.contextStats && data.contextStats.length > 0 ? { stats: data.contextStats } : {}),
@@ -335,8 +335,8 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
         return {
           section: {
             type: 'tech-stack-band',
-            kicker_fr: '04 · La stack',
-            kicker_en: '04 · The stack',
+            kicker_fr: `04 · ${data.client} : les outils utilisés`,
+            kicker_en: `04 · ${data.client}: the tools used`,
             lead_fr: leadFr,
             lead_en: leadEn,
             pills: data.stack.map((s) => ({ label_fr: s, label_en: s, kind: 'primary' as const })),

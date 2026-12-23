@@ -3,8 +3,8 @@
   "title_fr": "Agence WordPress pour PME : création et refonte · Waimia",
   "seoTitle_fr": "Agence WordPress : site à vous, maintenance facultative",
   "title_en": "WordPress agency for SMEs: build and redesign · Waimia",
-  "description_fr": "Agence WordPress pour PME : création, refonte, WooCommerce avec Stripe, formulaires reliés au CRM. Dès {{prix.web.solo.site}} € HT, maintenance facultative.",
-  "description_en": "WordPress agency for SMBs: build, redesign, WooCommerce with Stripe, forms connected to the CRM. From €{{prix.web.solo.site.en}} excl. VAT, maintenance optional.",
+  "description_fr": "Agence WordPress pour PME : création, refonte, WooCommerce avec Stripe. Dès {{prix.web.solo.site}} € HT, maintenance facultative ; connexion au CRM, {{prix.web.extra.outil}} € HT de plus.",
+  "description_en": "WordPress agency for SMBs: build, redesign, WooCommerce with Stripe. From €{{prix.web.solo.site.en}} excl. VAT, maintenance optional; CRM connection, €{{prix.web.extra.outil.en}} more.",
   "slug": "wordpress",
   "publishedAt": "2026-06-29T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -93,8 +93,8 @@
       "kicker_en": "§ WordPress agency · a tool in the system",
       "h1_fr": "Agence <i class=\"acc\">WordPress</i> : un site tenu à jour, que vous maîtrisez.",
       "h1_en": "WordPress agency: a site kept <i class=\"acc\">up to date</i>, that you control.",
-      "lede_fr": "Un WordPress laissé seul devient une dette : mises à jour oubliées, extensions que personne ne comprend, sauvegarde jamais restaurée. Agence WordPress, nous créons, reprenons et tenons à jour des sites pour PME, classiques, WooCommerce ou headless, reliés à votre CRM. Pour une boutique pure, nous vous orientons ailleurs.",
-      "lede_en": "WordPress is known to many teams, and without upkeep it ages badly. Waimia builds, redesigns and maintains WordPress sites for SMBs, classic, WooCommerce or headless, connected to your CRM. For a pure shop, we point you elsewhere.",
+      "lede_fr": "Un WordPress laissé seul devient une dette : mises à jour oubliées, extensions que personne ne comprend, sauvegarde jamais restaurée. Agence WordPress, nous créons, reprenons et tenons à jour des sites pour PME, classiques, WooCommerce ou headless. Les relier à votre CRM coûte {{prix.web.extra.outil}} € HT de plus sur le site à {{prix.web.solo.site}} € ; les formules TPE (CRM léger) et PME le comprennent. Pour une boutique pure, nous vous orientons ailleurs.",
+      "lede_en": "WordPress is known to many teams, and without upkeep it ages badly. Waimia builds, redesigns and maintains WordPress sites for SMBs, classic, WooCommerce or headless. Connecting them to your CRM costs €{{prix.web.extra.outil.en}} excl. VAT more on the €{{prix.web.solo.site.en}} site; the Small business (light CRM) and SME plans include it. For a pure shop, we point you elsewhere.",
       "badges": [
         {
           "label_fr": "Création et refonte",
@@ -109,8 +109,8 @@
           "label_en": "Optional maintenance"
         },
         {
-          "label_fr": "Formulaires reliés au CRM",
-          "label_en": "Forms connected to the CRM"
+          "label_fr": "Connexion au CRM possible",
+          "label_en": "CRM connection available"
         }
       ],
       "cta_sub_fr": "L'audit dure 45 minutes, en visio, sans frais : nous ouvrons votre site réel, sa vitesse sur mobile et ses formulaires, et vous repartez avec la liste de ce qu'il faut faire, classée.",
@@ -156,7 +156,7 @@
           "emphasis": false
         },
         {
-          "value": "À vous",
+          "value": "À votre nom",
           "label_fr": "site, base de données, hébergement et accès",
           "label_en": "site, database, hosting and access",
           "emphasis": false
@@ -166,8 +166,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Que fait une agence WordPress ?",
+      "kicker_en": "§ What does a WordPress agency do?",
       "statement_fr": "Une <i class=\"acc\">agence WordPress</i> crée, refond et entretient des sites sur WordPress, un CMS qui sépare le contenu, le thème et les extensions. Chez Waimia, le mode est choisi selon votre équipe : classique pour tout piloter dans WordPress, WooCommerce pour vendre, headless pour un site public rapide édité depuis WordPress.",
       "statement_en": "A <i class=\"acc\">WordPress agency</i> builds, redesigns and maintains sites on WordPress, a CMS that separates content, theme and extensions. At Waimia the mode is chosen according to your team: classic to run everything in WordPress, WooCommerce to sell, headless for a fast public site edited from WordPress.",
       "pills": [
@@ -439,7 +439,7 @@
           "label_fr": "Site sur mesure",
           "label_en": "Bespoke site",
           "meta_fr": "Du code et des intégrations que WordPress contourne mal",
-          "meta_en": "Code you own, business integrations, pages generated in advance",
+          "meta_en": "Code and integrations that WordPress handles poorly",
           "media_src": "/images/illustrations/ds/sur-mesure-headless-tailleur-mannequin-paper.webp",
           "media_alt_fr": "Illustration : un tailleur épingle l'ourlet d'un immense buste de couturière",
           "media_alt_en": "Illustration: a tailor pins the hem of a giant dress form",

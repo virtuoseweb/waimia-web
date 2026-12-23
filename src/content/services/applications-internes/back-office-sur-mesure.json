@@ -7,7 +7,7 @@
   "description_en": "Bespoke back office for SMBs: forms, approvals and dashboards that replace spreadsheets and retyping. From €{{prix.pilote.en}} excl. VAT, code handed over.",
   "slug": "back-office-sur-mesure",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "applications",
   "tags": [
     "back-office-sur-mesure",
@@ -50,7 +50,7 @@
     },
     {
       "q": "À qui appartient le code du back-office ?",
-      "a": "À vous. Le code est dans un dépôt à votre nom, la base de données et l'hébergement sont sur vos comptes, et la documentation permet à un autre développeur de reprendre l'outil."
+      "a": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'outil sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
     }
   ],
   "faq_en": [
@@ -80,7 +80,7 @@
     },
     {
       "q": "Who owns the back-office code?",
-      "a": "You do. The code sits in a repository in your name, the database and hosting are on your accounts, and the documentation lets another developer take the tool over."
+      "a": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the tool over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
     }
   ],
   "sections": [
@@ -154,7 +154,7 @@
           "emphasis": false
         },
         {
-          "value": "À vous",
+          "value": "À votre nom",
           "label_fr": "code, base de données et hébergement remis",
           "label_en": "code, database and hosting handed over",
           "emphasis": false
@@ -164,8 +164,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ À quoi sert un back-office sur mesure ?",
+      "kicker_en": "§ What is a bespoke back office for?",
       "statement_fr": "Un <i class=\"acc\">back-office sur mesure</i> est l'outil interne par lequel votre équipe saisit, valide et suit ce que l'entreprise produit : commandes, interventions, dossiers, demandes. Il remplace tableurs et e-mails par des formulaires contrôlés, des circuits de validation et des écrans de pilotage, sur une base de données unique.",
       "statement_en": "A <i class=\"acc\">bespoke back office</i> is the internal tool through which your team enters, approves and tracks what the company produces: orders, jobs, cases, requests. It replaces spreadsheets and emails with controlled forms, approval flows and operations screens, on a single database.",
       "pills": [
@@ -329,8 +329,8 @@
       "kicker_en": "§ Deliverables",
       "title_fr": "Ce que vous récupérez",
       "title_en": "What you get",
-      "lead_fr": "L'outil est à vous : un autre développeur peut le reprendre.",
-      "lead_en": "The tool is yours: another developer can take it over.",
+      "lead_fr": "L'outil est à votre nom, avec sa documentation : un autre développeur peut le reprendre.",
+      "lead_en": "The tool is in your name, with its documentation: another developer can take it over.",
       "items": [
         {
           "title_fr": "Les formulaires de saisie",
@@ -605,8 +605,8 @@
         {
           "q_fr": "À qui appartient le code du back-office ?",
           "q_en": "Who owns the back-office code?",
-          "a_fr": "À vous. Le code est dans un dépôt à votre nom, la base de données et l'hébergement sont sur vos comptes, et la documentation permet à un autre développeur de reprendre l'outil.",
-          "a_en": "You do. The code sits in a repository in your name, the database and hosting are on your accounts, and the documentation lets another developer take the tool over."
+          "a_fr": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'outil sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the tool over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         }
       ]
     },

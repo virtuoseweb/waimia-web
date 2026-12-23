@@ -7,17 +7,14 @@
 // contenu (cf src/lib/seo/lastmod.mjs), jamais de la date de build.
 // Rendu par Base.astro : une édition ici se propage à toutes les pages concernées.
 import { SITE } from '../../site.config';
+import { dayLabel } from '../../lib/seo/lastmod.mjs';
 
 interface Props {
   /** Date de dernière modification, format YYYY-MM-DD. */
   date: string;
 }
 const { date } = Astro.props;
-
-// Format long français, calculé en UTC pour ne pas glisser d'un jour selon le fuseau du build.
-const label = new Intl.DateTimeFormat('fr-FR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(
-  new Date(`${date}T00:00:00Z`),
-);
+const label = dayLabel(date);
 ---
 <div class="page-updated">
   <p class="wrap-wide">

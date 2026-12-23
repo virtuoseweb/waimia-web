@@ -2,8 +2,8 @@
   "$schema": "../../../schemas/generated/services.page.schema.json",
   "title_fr": "Centralisation des données pour PME : un socle unique · Waimia",
   "title_en": "Data centralisation for SMEs: one lean base · Waimia",
-  "description_fr": "Centralisation des données de PME : CRM, compta et tableurs réunis dans un socle unique, dédoublonné, avec droits d'accès et RGPD documenté. Dès {{prix.sprint}} € HT.",
-  "description_en": "SME data centralisation: CRM, accounting and spreadsheets gathered in one deduplicated base, with access rights and documented GDPR. From €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "Centralisation des données de PME : CRM, compta et tableurs réunis dans un socle unique, dédoublonné, avec droits d'accès et RGPD documenté. Cadrage {{prix.sprint}} € HT.",
+  "description_en": "SME data centralisation: CRM, accounting and spreadsheets gathered in one deduplicated base, with access rights and documented GDPR. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "centralisation-donnees",
   "publishedAt": "2026-10-12T00:00:00.000Z",
   "updatedAt": "2026-11-11",
@@ -158,8 +158,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Qu'est-ce qu'un socle de données ?",
+      "kicker_en": "§ What is a central data base?",
       "statement_fr": "Un <i class=\"acc\">socle de données</i> est une base unique et légère qui reçoit des copies régulières de vos outils, rapproche les enregistrements qui désignent la même chose (un client, un produit, une facture) et applique des droits d'accès. Vos logiciels restent l'endroit où l'on saisit ; le socle sert à lire, croiser et mesurer.",
       "statement_en": "A <i class=\"acc\">data base</i> is a single, light database that receives regular copies from your tools, matches records that designate the same thing (a customer, a product, an invoice) and applies access rights. Your software remains where data is entered; the base is for reading, crossing and measuring.",
       "pills": [

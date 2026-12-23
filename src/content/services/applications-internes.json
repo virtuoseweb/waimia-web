@@ -7,7 +7,7 @@
   "description_en": "Custom business application agency for SMBs, wired to your tools. Scoping sprint €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days.",
   "slug": "applications-internes",
   "publishedAt": "2026-07-13T00:00:00.000Z",
-  "updatedAt": "2026-12-10T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "applications",
   "tags": [
     "application-metier-interne",
@@ -37,7 +37,7 @@
     },
     {
       "q": "À qui appartient le code de l'application ?",
-      "a": "Le code vous appartient : il vit dans un dépôt à votre nom, avec l'hébergement et la base de données sur vos comptes. La documentation suffit à un autre développeur pour reprendre l'application sans nous."
+      "a": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'application sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
     },
     {
       "q": "Application métier et RGPD : qu'est-ce qui est prévu ?",
@@ -67,7 +67,7 @@
     },
     {
       "q": "Who owns the application code?",
-      "a": "You do. The code is in a repository in your name, hosting and database are on your accounts. The documentation lets another developer take the application over."
+      "a": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the application over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
     },
     {
       "q": "Business application and GDPR: what is planned?",
@@ -158,7 +158,7 @@
           "emphasis": false
         },
         {
-          "value": "À vous",
+          "value": "À votre nom",
           "label_fr": "code source, base de données, documentation",
           "label_en": "source code, database, documentation",
           "emphasis": false
@@ -171,8 +171,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Qu'est-ce qu'une application métier sur mesure ?",
+      "kicker_en": "§ What is a custom business application?",
       "statement_fr": "Une <i class=\"acc\">application métier sur mesure</i> est un logiciel taillé pour une entreprise précise, à l'inverse d'un logiciel standard vendu à tous. Elle reprend vos étapes, vos rôles et votre vocabulaire, range les données dans une base structurée et se branche à vos autres outils par API.",
       "statement_en": "A <i class=\"acc\">custom business application</i> is software designed for how one specific company works, as opposed to standard software sold to everyone. It follows your steps, roles and vocabulary, stores data in a structured database and connects to your other tools through APIs.",
       "pills": [
@@ -219,8 +219,8 @@
       "kicker_en": "§ What we deliver",
       "title_fr": "Ce que nous livrons, et ce qui vous reste",
       "title_en": "What we deliver, and what stays with you",
-      "lead_fr": "L'application vous appartient, et un autre développeur peut la reprendre.",
-      "lead_en": "You own the application. Another developer can take it over.",
+      "lead_fr": "L'application est à votre nom, avec sa documentation : un autre développeur peut la reprendre.",
+      "lead_en": "The application is in your name, with its documentation: another developer can take it over.",
       "items": [
         {
           "title_fr": "Une application web",
@@ -373,7 +373,7 @@
             "45 minutes en visio, gratuit et sans engagement",
             "On regarde le circuit que votre outil actuel ne tient plus",
             "Vous repartez avec un ou deux chantiers classés",
-            "Un avis net : faire, attendre ou ne pas faire"
+            "Un avis net : faire, attendre ou ne pas faire"
           ],
           "features_en": [
             "45 minutes by video call, free and with no commitment",
@@ -423,7 +423,7 @@
           "period_en": "per hour · ex VAT · on quote",
           "features_fr": [
             "Temps de projet estimé avec vous, validé avant exécution",
-            "Développement réalisé avec l'IA : nos agents orchestrent la construction",
+            "Développement réalisé avec l'IA : nos agents orchestrent la construction",
             "Accès par rôle, journal des modifications et sauvegardes",
             "Code, base de données et documentation remis, hébergement sur vos comptes"
           ],
@@ -588,9 +588,9 @@
         },
         {
           "q_fr": "À qui appartient le code de l'application ?",
-          "a_fr": "Le code vous appartient : il vit dans un dépôt à votre nom, avec l'hébergement et la base de données sur vos comptes. La documentation suffit à un autre développeur pour reprendre l'application sans nous.",
+          "a_fr": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'application sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
           "q_en": "Who owns the application code?",
-          "a_en": "You do. The code is in a repository in your name, hosting and database are on your accounts. The documentation lets another developer take the application over."
+          "a_en": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the application over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         },
         {
           "q_fr": "Application métier et RGPD : qu'est-ce qui est prévu ?",

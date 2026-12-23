@@ -98,11 +98,12 @@ const hasMarkdownMirror =
   !MD_EXCLUDED_PREFIXES.some((prefix) => pagePath === prefix || pagePath.startsWith(`${prefix}/`));
 const markdownHref = pagePath === '/' ? '/index.md' : `${pagePath}.md`;
 
-// T1.6b · OG image dynamique via /api/og.png si pas d'image fournie
-// Utilise title + kicker dérivé de la description (first sentence) pour le rendu SVG
-const ogTitle = encodeURIComponent(title.split('·')[0].trim().substring(0, 80));
+// T1.6b · OG image dynamique via /api/og.png si pas d'image fournie (la route borne les longueurs).
+// `v` : à augmenter quand le dessin change. Réseaux sociaux et navigateurs gardent l'image par adresse,
+// et celle d'avant le 23/12/2026, sans aucun texte, était servie pour un an.
+const ogTitle = encodeURIComponent(title.split('·')[0].trim());
 const ogKicker = encodeURIComponent(lang === 'fr' ? 'Studio IA pour PME' : 'AI studio for SMBs');
-const dynamicOgUrl = `${siteUrl}/api/og.png?title=${ogTitle}&kicker=${ogKicker}`;
+const dynamicOgUrl = `${siteUrl}/api/og.png?title=${ogTitle}&kicker=${ogKicker}&v=2`;
 const finalOgImage = ogImage ?? dynamicOgUrl;
 
 const pageLd = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];

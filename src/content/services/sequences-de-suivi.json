@@ -3,8 +3,8 @@
   "title_fr": "Relance automatique des devis et des factures · Waimia",
   "seoTitle_fr": "Relance automatique de devis et factures : étapes et pièges",
   "title_en": "Automated follow-ups for quotes and invoices · Waimia",
-  "description_fr": "Relance automatique des devis et des factures : l'ordre des vérifications avant chaque envoi, ce qui casse, un scénario illustratif. Dès {{prix.sprint}} € HT.",
-  "description_en": "Automated follow-ups for quotes and invoices: the order of checks before each send, what breaks, an illustrative scenario. From €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "Relance automatique des devis et des factures : l'ordre des vérifications avant chaque envoi, ce qui casse, un scénario illustratif. Cadrage à {{prix.sprint}} € HT.",
+  "description_en": "Automated follow-ups for quotes and invoices: the order of checks before each send, what breaks, an illustrative scenario. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "sequences-de-suivi",
   "publishedAt": "2026-07-13T00:00:00.000Z",
   "updatedAt": "2026-11-11T00:00:00.000Z",
@@ -172,8 +172,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Qu'est-ce qu'une séquence de relance ?",
+      "kicker_en": "§ What is a follow-up sequence?",
       "statement_fr": "Une <i class=\"acc\">séquence de relance</i> est une suite de messages programmés, lancés par un évènement (devis envoyé, devis ouvert, aucune réponse à J+5) et coupés dès que le client répond. Elle sert pour les devis en attente, les factures impayées et les contacts restés sans suite.",
       "statement_en": "A <i class=\"acc\">follow-up sequence</i> is a series of scheduled messages, triggered by an event (quote sent, quote opened, no reply at day 5) and stopped as soon as the client replies. It applies to pending quotes, unpaid invoices and contacts left without follow-up.",
       "pills": [

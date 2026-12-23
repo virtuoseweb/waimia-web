@@ -3,8 +3,8 @@
   "title_fr": "Agent IA de qualification de leads · Waimia",
   "seoTitle_fr": "Agent IA de qualification de leads : note expliquée, routage",
   "title_en": "AI lead qualification agent · Waimia",
-  "description_fr": "Agent IA qui lit vos demandes entrantes (formulaire, e-mail, chat), les note en une phrase, les route vers le bon commercial. Validation humaine. Dès {{prix.sprint}} € HT.",
-  "description_en": "AI agent that reads incoming requests (form, email, chat), scores them in one sentence and routes them to the right salesperson. Human approval. From €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "Agent IA qui lit vos demandes entrantes (formulaire, e-mail, chat), les note et les route vers le bon commercial. Validation humaine. Cadrage à {{prix.sprint}} € HT.",
+  "description_en": "AI agent that reads incoming requests (form, email, chat), scores them and routes them to the right salesperson. Human approval. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "agent-qualification-leads",
   "publishedAt": "2026-10-12T00:00:00.000Z",
   "updatedAt": "2026-12-23",
@@ -155,8 +155,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Que fait un agent de qualification de leads ?",
+      "kicker_en": "§ What does a lead qualification agent do?",
       "statement_fr": "Un <i class=\"acc\">agent de qualification de leads</i> lit une demande écrite en texte libre, la confronte aux critères que vous avez fixés (secteur, taille, besoin, urgence), propose une note justifiée et la route vers la bonne personne. Il propose ; une personne tranche les cas limites.",
       "statement_en": "A <i class=\"acc\">lead qualification agent</i> reads a request written in free text, compares it with the criteria you set (sector, size, need, urgency), proposes a score with its justification and routes it to the right person. It proposes, a person settles borderline cases.",
       "pills": [

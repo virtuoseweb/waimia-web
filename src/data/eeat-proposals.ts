@@ -265,7 +265,7 @@ export const EEAT_PACK: EeatPack = {
     { label: 'Avant tout engagement', detail: AUDIT_PROMISE.general.short.fr, audit: true },
     { label: 'Prix connu avant de signer', detail: 'Les prix sont publiés sur la page tarifs : vous savez ce que vous payez avant tout engagement.' },
     { label: 'Formation incluse', detail: 'Documentation et passation : votre équipe est autonome à la livraison.' },
-    { label: 'Zéro captivité', detail: 'Code, workflows et documentation transférés : vous gardez la main.' },
+    { label: 'Libre de changer de prestataire', detail: 'Code, workflows et documentation transférés : vous gardez la main.' },
   ],
   honestyNote: 'Chaque mission est documentée sur sa propre fiche.',
   credentials: [

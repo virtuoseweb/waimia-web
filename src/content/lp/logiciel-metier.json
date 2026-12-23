@@ -5,7 +5,7 @@
   "description_en": "Custom business software for SMEs: free 45-minute audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted if you sign within 30 days. Code handed over.",
   "slug": "logiciel-metier",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "gabarit": "landing",
   "category": "applications",
   "tags": [
@@ -188,8 +188,8 @@
         }
       ],
       "horizon_years": 5,
-      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours, puis la réalisation sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps que vous validez avant. Le code, la base et la documentation sont à vous.",
-      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days, then the build on quote, at €{{prix.horaire}} excl. VAT per hour, on a time you approve beforehand. The code, the database and the documentation are yours."
+      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours, puis la réalisation sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps que vous validez avant. Le code est dans un dépôt à votre nom, avec sa documentation, et la base est sur vos comptes.",
+      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days, then the build on quote, at €{{prix.horaire}} excl. VAT per hour, on a time you approve beforehand. The code is in a repository in your name, with its documentation, and the database is on your accounts."
     },
     {
       "type": "icon-trio",
@@ -212,8 +212,8 @@
           "body_en": "The software connects to your CRM or invoicing through their APIs. No more retyping from one tool to another."
         },
         {
-          "title_fr": "Un outil qui reste à vous",
-          "title_en": "A tool that stays yours",
+          "title_fr": "Un outil à votre nom",
+          "title_en": "A tool in your name",
           "body_fr": "Code, base de données et documentation vous sont remis. Un autre développeur peut reprendre sans nous.",
           "body_en": "Code, database and documentation are handed over. Another developer can take over without us."
         }
@@ -488,8 +488,8 @@
         {
           "q_fr": "Qui garde le code et les données ?",
           "q_en": "Who keeps the code and the data?",
-          "a_fr": "Vous. Le code source, la base de données et la documentation vous sont remis, et l'hébergement est souscrit à votre nom : vous réglez l'hébergeur directement. Un autre développeur peut reprendre le travail sans nous.",
-          "a_en": "You do. The source code, the database and the documentation are handed over, and the hosting is subscribed in your name: you pay the host directly. Another developer can take over without us."
+          "a_fr": "Vous. Le code source, la base de données et la documentation vous sont remis, et l'hébergement est souscrit à votre nom : vous réglez l'hébergeur directement. Un autre développeur peut reprendre le travail sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "You do. The source code, the database and the documentation are handed over, and the hosting is subscribed in your name: you pay the host directly. Another developer can take over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         },
         {
           "q_fr": "Quand vaut-il mieux garder un logiciel du marché ?",
@@ -514,10 +514,10 @@
       "h2_en": "What you keep, whatever happens",
       "commitments": [
         {
-          "title_fr": "Le code est à vous",
-          "title_en": "The code is yours",
-          "body_fr": "Le dépôt avec son historique complet, la base de données et la documentation vous sont remis.",
-          "body_en": "The repository with its full history, the database and the documentation are handed over."
+          "title_fr": "Le code reste chez vous",
+          "title_en": "The code stays with you",
+          "body_fr": "Le dépôt est à votre nom, avec son historique complet ; la base de données et la documentation vous sont remises.",
+          "body_en": "The repository is in your name, with its full history; the database and the documentation are handed over."
         },
         {
           "title_fr": "Un cadrage à prix fixe",

@@ -1,12 +1,12 @@
 {
   "title_fr": "Formation ChatGPT en entreprise · Waimia",
-  "seoTitle_fr": "Formation ChatGPT en entreprise : méthode, GPT et API",
+  "seoTitle_fr": "Formation ChatGPT en entreprise : méthode, plugins, API",
   "title_en": "ChatGPT training for companies · Waimia",
-  "description_fr": "Formation ChatGPT en entreprise, trois niveaux : méthode commune, GPT personnalisés, puis API OpenAI et Codex. Prix par session. Via Akigora (Qualiopi).",
-  "description_en": "In-company ChatGPT training, three levels: shared method, custom GPTs, then the OpenAI API and Codex. Priced per session. Via Akigora (Qualiopi).",
+  "description_fr": "Formation ChatGPT en entreprise, trois niveaux : méthode commune, projets et plugins, puis API OpenAI et Codex. Prix par session. Via Akigora (Qualiopi).",
+  "description_en": "In-company ChatGPT training, three levels: shared method, projects and plugins, then the OpenAI API and Codex. Priced per session. Via Akigora (Qualiopi).",
   "slug": "chatgpt",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "tags": [
     "formation-chatgpt",
     "formation-chatgpt-entreprise",
@@ -20,11 +20,11 @@
   "faq_fr": [
     {
       "q": "Quel niveau choisir pour la formation ChatGPT ?",
-      "a": "Niveau 1 : l'équipe a ChatGPT sur ses postes mais pas de méthode. Niveau 2 : elle veut ses propres GPT et des applications connectées. Niveau 3 : réservé aux profils techniques qui développent avec l'API d'OpenAI ou Codex. Le cadrage confirme le point de départ."
+      "a": "Niveau 1 : l'équipe a ChatGPT sur ses postes mais pas de méthode. Niveau 2 : elle veut ses propres plugins et des applications connectées. Niveau 3 : réservé aux profils techniques qui développent avec l'API d'OpenAI ou Codex. Le cadrage confirme le point de départ."
     },
     {
       "q": "Est-ce une formation IA générative ?",
-      "a": "Oui. ChatGPT est un outil d'IA générative, et la formation porte sur son usage au travail : rédiger de bonnes consignes (les prompts), analyser un fichier, chercher et vérifier des sources, construire des GPT. Elle ne traite pas la théorie des modèles. Chaque exercice part d'une tâche que votre équipe fait déjà."
+      "a": "Oui. ChatGPT est un outil d'IA générative, et la formation porte sur son usage au travail : rédiger de bonnes consignes (les prompts), analyser un fichier, chercher et vérifier des sources, construire un plugin. Elle ne traite pas la théorie des modèles. Chaque exercice part d'une tâche que votre équipe fait déjà."
     },
     {
       "q": "Formation ChatGPT ou formation Claude : laquelle choisir ?",
@@ -32,15 +32,15 @@
     },
     {
       "q": "Faut-il un abonnement payant à ChatGPT pour suivre la formation ?",
-      "a": "Il faut un accès à ChatGPT pour chaque participant. Au niveau 2, la création de GPT suppose un espace Business, Enterprise ou Edu : d'après l'aide d'OpenAI, les comptes personnels ne peuvent plus en créer. Le programme est ajusté à ce que vos comptes permettent réellement."
+      "a": "Il faut un accès à ChatGPT pour chaque participant. Au niveau 2, un espace Business ou Enterprise permet de partager un plugin entre collègues, d'après l'aide d'OpenAI. Le programme est ajusté à ce que vos comptes permettent réellement."
     },
     {
       "q": "Le niveau 3 s'adresse-t-il à des non-développeurs ?",
-      "a": "Non. Le niveau 3 suppose Git, un terminal et, pour le parcours plateforme, du code Python ou TypeScript. Les équipes métier s'arrêtent aux niveaux 1 et 2 : GPT personnalisés et tâches en plusieurs étapes, sans code."
+      "a": "Non. Le niveau 3 suppose Git, un terminal et, pour le parcours plateforme, du code Python ou TypeScript. Les équipes métier s'arrêtent aux niveaux 1 et 2 : projets, plugins et tâches en plusieurs étapes, sans code."
     },
     {
       "q": "Repart-on avec un agent IA en production ?",
-      "a": "Non. Aux niveaux 1 et 2, vous repartez avec des GPT, des consignes et des règles d'usage que l'équipe maintient seule. Le niveau 3 produit un prototype sur l'API Responses ou avec Codex, sur un de vos cas. La production, avec ses tests et sa supervision, relève d'une mission."
+      "a": "Non. Aux niveaux 1 et 2, vous repartez avec des projets, des plugins et des règles d'usage que l'équipe maintient seule. Le niveau 3 produit un prototype sur l'API Responses ou avec Codex, sur un de vos cas. La production, avec ses tests et sa supervision, relève d'une mission."
     },
     {
       "q": "Quelles données peut-on utiliser pendant la formation ?",
@@ -58,11 +58,11 @@
   "faq_en": [
     {
       "q": "Which level should we choose for the ChatGPT training?",
-      "a": "Level 1: the team has ChatGPT on its machines but no method. Level 2: it wants its own GPTs and connected apps. Level 3: reserved for technical profiles who develop with the OpenAI API or Codex. Scoping confirms the starting point."
+      "a": "Level 1: the team has ChatGPT on its machines but no method. Level 2: it wants its own plugins and connected apps. Level 3: reserved for technical profiles who develop with the OpenAI API or Codex. Scoping confirms the starting point."
     },
     {
       "q": "Is this a generative AI training?",
-      "a": "Yes. ChatGPT is a generative AI tool, and the training covers its use at work: writing good instructions (prompts), analysing a file, searching and checking sources, building GPTs. It does not cover model theory. Each exercise starts from a task your team already does."
+      "a": "Yes. ChatGPT is a generative AI tool, and the training covers its use at work: writing good instructions (prompts), analysing a file, searching and checking sources, building a plugin. It does not cover model theory. Each exercise starts from a task your team already does."
     },
     {
       "q": "ChatGPT training or Claude training: which one?",
@@ -70,15 +70,15 @@
     },
     {
       "q": "Do we need a paid ChatGPT subscription to attend?",
-      "a": "Each participant needs ChatGPT access. At level 2, creating GPTs requires a Business, Enterprise or Edu workspace: personal accounts can no longer create them (OpenAI help centre, 6 October 2026). The programme is adjusted to what your accounts actually allow."
+      "a": "Each participant needs ChatGPT access. At level 2, a Business or Enterprise workspace lets colleagues share a plugin, according to OpenAI's help centre. The programme is adjusted to what your accounts actually allow."
     },
     {
       "q": "Is level 3 for non-developers?",
-      "a": "No. Level 3 assumes Git, a terminal and, for the platform track, Python or TypeScript code. Business teams stop at levels 1 and 2: custom GPTs and multi-step tasks, with no code."
+      "a": "No. Level 3 assumes Git, a terminal and, for the platform track, Python or TypeScript code. Business teams stop at levels 1 and 2: projects, plugins and multi-step tasks, with no code."
     },
     {
       "q": "Do we leave with an AI agent in production?",
-      "a": "No. At levels 1 and 2, you leave with GPTs, instructions and usage rules the team maintains alone. Level 3 produces a prototype on the Responses API or with Codex, on one of your cases. Production, with its tests and supervision, is an engagement."
+      "a": "No. At levels 1 and 2, you leave with projects, plugins and usage rules the team maintains alone. Level 3 produces a prototype on the Responses API or with Codex, on one of your cases. Production, with its tests and supervision, is an engagement."
     },
     {
       "q": "Which data can be used during the training?",
@@ -107,8 +107,8 @@
       "kicker_en": "§ Training",
       "h1_fr": "Formation ChatGPT en entreprise",
       "h1_en": "ChatGPT training for companies",
-      "lede_fr": "ChatGPT est déjà ouvert sur les postes de votre équipe, rarement avec une méthode commune. La formation suit trois niveaux, de l'application à l'API : une pratique partagée, vos propres GPT, puis, pour les profils techniques, du développement avec OpenAI Platform ou avec Codex.",
-      "lede_en": "The ChatGPT training follows three levels, from the app to the API. Your teams move from ad hoc use to a shared method, build their own GPTs, then, for technical profiles, develop with OpenAI Platform or with Codex.",
+      "lede_fr": "ChatGPT est déjà ouvert sur les postes de votre équipe, rarement avec une méthode commune. La formation suit trois niveaux, de l'application à l'API : une pratique partagée, vos propres plugins, puis, pour les profils techniques, du développement avec OpenAI Platform ou avec Codex.",
+      "lede_en": "The ChatGPT training follows three levels, from the app to the API. Your teams move from ad hoc use to a shared method, build their own plugins, then, for technical profiles, develop with OpenAI Platform or with Codex.",
       "badges": [
         {
           "label_fr": "Intra-entreprise",
@@ -143,8 +143,8 @@
       "question_en": "Who is the ChatGPT training for?",
       "term_fr": "Public",
       "term_en": "Audience",
-      "answer_fr": "Aux entreprises où ChatGPT est déjà ouvert sur les postes, souvent sans règle ni méthode. Niveau 1 : une pratique commune pour les équipes métier. Niveau 2 : les utilisateurs réguliers apprennent à construire des GPT et à relier ChatGPT aux outils de l'entreprise. Niveau 3 : les développeurs qui construisent avec l'API d'OpenAI ou avec Codex. On choisit le niveau, ou l'enchaînement de deux, après l'audit de départ.",
-      "answer_en": "For companies where ChatGPT is already open on people's machines, often with no rules or method. Level 1 gives business teams a shared practice. Level 2 trains regular users to build GPTs and connect ChatGPT to the company's tools. Level 3 is for developers who build with the OpenAI API or with Codex. The level, or a sequence of two, is chosen after the starting audit."
+      "answer_fr": "Aux entreprises où ChatGPT est déjà ouvert sur les postes, souvent sans règle ni méthode. Niveau 1 : une pratique commune pour les équipes métier. Niveau 2 : les utilisateurs réguliers apprennent à construire des plugins et à relier ChatGPT aux outils de l'entreprise. Niveau 3 : les développeurs qui construisent avec l'API d'OpenAI ou avec Codex. On choisit le niveau, ou l'enchaînement de deux, après l'audit de départ.",
+      "answer_en": "For companies where ChatGPT is already open on people's machines, often with no rules or method. Level 1 gives business teams a shared practice. Level 2 trains regular users to build plugins and connect ChatGPT to the company's tools. Level 3 is for developers who build with the OpenAI API or with Codex. The level, or a sequence of two, is chosen after the starting audit."
     },
     {
       "type": "editorial-table-block",
@@ -182,7 +182,7 @@
           "Niveau 2 : étendre ChatGPT",
           "Utilisateurs réguliers, référents IA, responsables d'équipe",
           "Le niveau 1 ou une pratique régulière. Un espace de travail d'entreprise et les droits pour connecter des applications",
-          "Livrables : un GPT par participant ou par équipe, une tâche en plusieurs étapes documentée, des règles d'usage validées",
+          "Livrables : un plugin par participant ou par équipe, une tâche en plusieurs étapes documentée, des règles d'usage validées",
           "{{prix.formation.f1.heures}} heures si le niveau 1 est déjà en place, {{prix.formation.f2.heures}} heures pour traiter les niveaux 1 et 2 d'une traite"
         ],
         [
@@ -205,7 +205,7 @@
           "Level 2: extending ChatGPT",
           "Regular users, AI champions, team leads",
           "Level 1 or regular practice. A company workspace and rights to connect apps",
-          "Deliverables: one GPT per participant or team, one documented multi-step task, validated usage rules",
+          "Deliverables: one plugin per participant or team, one documented multi-step task, validated usage rules",
           "{{prix.formation.f1.heures}} hours if level 1 is already in place, {{prix.formation.f2.heures}} hours to cover levels 1 and 2 in one go"
         ],
         [
@@ -324,12 +324,12 @@
       "heading_en": "Level 2: by the end, you can extend ChatGPT",
       "items": [
         {
-          "label_fr": "Construire un GPT personnalisé pour une tâche récurrente, avec ses instructions et ses documents.",
-          "label_en": "Build a custom GPT for a recurring task, with its instructions and documents."
+          "label_fr": "Construire un plugin pour une tâche récurrente, avec ses consignes et ses documents.",
+          "label_en": "Build a plugin for a recurring task, with its instructions and documents."
         },
         {
-          "label_fr": "Partager ce GPT dans l'équipe et décider qui le maintient.",
-          "label_en": "Share that GPT within the team and decide who maintains it."
+          "label_fr": "Partager ce plugin dans l'équipe et décider qui le maintient.",
+          "label_en": "Share that plugin within the team and decide who maintains it."
         },
         {
           "label_fr": "Relier ChatGPT aux outils de l'entreprise par les applications connectées, et dire ce que chacune expose.",
@@ -356,27 +356,27 @@
       "numbered": true,
       "eyebrow_fr": "§ Niveau 2, programme",
       "eyebrow_en": "§ Level 2, programme",
-      "title_fr": "Programme du niveau 2 : étendre ChatGPT avec des GPT et des applications",
-      "title_en": "Level 2 programme: extending ChatGPT with GPTs and apps",
+      "title_fr": "Programme du niveau 2 : étendre ChatGPT avec des plugins et des applications",
+      "title_en": "Level 2 programme: extending ChatGPT with plugins and apps",
       "events": [
         {
           "num": "01",
-          "title_fr": "GPT personnalisés",
-          "title_en": "Custom GPTs",
-          "body_fr": "Instructions, documents de référence, tests sur des cas réels. Chaque participant construit un GPT pour une de ses tâches.",
-          "body_en": "Instructions, reference documents, tests on real cases. Each participant builds a GPT for one of their tasks."
+          "title_fr": "Projets et plugins",
+          "title_en": "Projects and plugins",
+          "body_fr": "Consignes, documents de référence, tests sur des cas réels. Chaque participant construit un plugin pour une de ses tâches, ou un projet quand des consignes et des fichiers suffisent.",
+          "body_en": "Instructions, reference documents, tests on real cases. Each participant builds a plugin for one of their tasks, or a project when instructions and files are enough."
         },
         {
           "num": "02",
-          "title_fr": "Partager et maintenir un GPT",
-          "title_en": "Sharing and maintaining a GPT",
+          "title_fr": "Partager et maintenir un plugin",
+          "title_en": "Sharing and maintaining a plugin",
           "body_fr": "Qui y a accès, qui le met à jour, comment on sait qu'il ne répond plus correctement.",
           "body_en": "Who has access, who updates it, how you know it has stopped answering correctly."
         },
         {
           "num": "03",
-          "title_fr": "Applications connectées et plugins",
-          "title_en": "Connected apps and plugins",
+          "title_fr": "Applications connectées",
+          "title_en": "Connected apps",
           "body_fr": "Relier la messagerie, les documents ou le CRM, seul ou via un plugin qui regroupe applications et skills : ce que ChatGPT peut alors lire, ce que l'administrateur doit régler.",
           "body_en": "Connecting email, documents or the CRM, on their own or through a plugin that bundles apps and skills: what ChatGPT can then read, what the administrator must set up."
         },
@@ -537,8 +537,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Formation ChatGPT en entreprise : partir de l'usage qui existe déjà</h2>\n<p>ChatGPT est souvent arrivé avant toute décision. Chacun a son compte, ses habitudes, et personne ne sait quelles données y passent. La formation part de cet état réel : on regarde ce que l'équipe fait déjà avec l'outil, on garde ce qui marche, et on pose une méthode et des règles communes, dont l'écriture des consignes, détaillée dans le guide <a href=\"/ressources/guides/prompt-engineering-pme\">prompt engineering en PME</a>. Si vous hésitez encore entre les deux assistants, lisez notre comparatif <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude vs ChatGPT : lequel choisir en entreprise</a>. Pour former toute l'entreprise, quel que soit l'assistant, voyez la <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a>.</p>\n<p>Un point change le programme. D'après l'<a href=\"https://help.openai.com/en/collections/3742473-chatgpt\" rel=\"noopener\">aide d'OpenAI</a>, les comptes personnels (Free, Go, Plus et Pro) ne permettent plus de créer ni de publier de nouveaux GPT ; la création reste ouverte dans les espaces Business, Enterprise et Edu, selon les réglages de l'administrateur. Pour le niveau 2, vérifiez donc ce que vos comptes autorisent : sans espace de travail d'entreprise, pas de GPT à construire.</p>\n<h2>Formation OpenAI Platform : construire avec l'API</h2>\n<p>Le parcours plateforme du niveau 3 s'adresse aux équipes qui branchent les modèles d'OpenAI sur leur produit ou sur leurs automatisations. Vous y travaillez l'API Responses, les sorties structurées, les outils donnés au modèle, puis l'Agents SDK pour assembler un agent dont chaque étape se suit.</p>\n<h2>Formation Codex : l'agent de code d'OpenAI</h2>\n<p>Codex est l'agent de code d'OpenAI. Sa version en ligne de commande s'exécute en local, dans le terminal, sur le dossier que vous lui ouvrez. Le parcours application et CLI se fait sur votre propre dépôt : donner le contexte du projet, régler ce que Codex fait sans demander, relire ses modifications. Pour construire et mettre en production un agent, voir notre service <a href=\"/services/agents-ia\">agents IA</a>.</p>\n<p>Pour automatiser des flux entre vos outils plutôt qu'apprendre à utiliser un assistant, voir la <a href=\"/formations/automatisation\">formation automatisation et IA</a>. Pour un restaurant ou un hôtel, voyez la <a href=\"/formations/ia-hotellerie-restauration\">formation IA pour l'hôtellerie et la restauration</a>.</p>\n<p>Sources : <a href=\"https://help.openai.com/en/collections/3742473-chatgpt\" rel=\"noopener\">l'aide d'OpenAI</a>, <a href=\"https://developers.openai.com/api/docs\" rel=\"noopener\">la documentation de l'API</a> et <a href=\"https://developers.openai.com/codex/cli\" rel=\"noopener\">celle de Codex</a>. Le programme est remis à jour au cadrage.</p>\n<p>La prise en charge dépend de votre OPCO. Nous la vérifions avec vous au cadrage ; le circuit général est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>.</p>",
-      "html_en": "<h2>ChatGPT training for companies: start from the use that already exists</h2>\n<p>Often, ChatGPT arrived before any decision was made. Everyone has their own account and habits, and nobody knows which data goes through it. The training starts from that real state: we look at what the team already does with the tool, keep what works, and set a shared method and rules, including how to write instructions, detailed in the <a href=\"/ressources/guides/prompt-engineering-pme\">prompt engineering for SMBs</a> guide. If you are still choosing between the two assistants, read our comparison <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude vs ChatGPT: which to choose in a company</a>. To train the whole company, whichever assistant you use, see the <a href=\"/formations/ia-entreprise\">in-company AI training</a>.</p>\n<p>A point that shapes the programme: as of 6 October 2026, according to OpenAI's help centre, personal accounts (Free, Go, Plus and Pro) can no longer create or publish new GPTs. Creation remains possible in Business, Enterprise and Edu workspaces, depending on the administrator's settings. For level 2, a company workspace is therefore a prerequisite, not a nice-to-have.</p>\n<h2>OpenAI Platform training: building with the API</h2>\n<p>The level 3 platform track is for teams that plug OpenAI models into their product or their automations. It covers the Responses API, structured outputs, the tools you give the model, then the Agents SDK to assemble an agent whose every step you can follow.</p>\n<h2>Codex training: OpenAI's coding agent</h2>\n<p>Codex is OpenAI's coding agent. Its command-line version runs locally, in the terminal, on the folder you open for it. The app and CLI track runs on your own repository: giving the project context, setting what Codex may do without asking, reviewing its changes. For building and shipping an agent, see our <a href=\"/services/agents-ia\">AI agents</a> service.</p>\n<p>Other topics: <a href=\"/formations/automatisation\">automation training</a> and AI. For a restaurant or a hotel, see the <a href=\"/formations/ia-hotellerie-restauration\">AI training for hotels and restaurants</a>.</p>\n<p>Sources checked on 6 October 2026 on OpenAI's help and documentation sites: <a href=\"https://help.openai.com/en/collections/3742473-chatgpt\" rel=\"noopener\">help.openai.com</a>, <a href=\"https://developers.openai.com/api/docs\" rel=\"noopener\">the API documentation</a> and <a href=\"https://developers.openai.com/codex/cli\" rel=\"noopener\">the Codex documentation</a>. These products change quickly: the programme is updated during scoping.</p>\n<p>Funding depends on your OPCO. We check funding with you at scoping. The general circuit is described in our guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training through an OPCO</a>.</p>"
+      "html_fr": "<h2>Formation ChatGPT en entreprise : partir de l'usage qui existe déjà</h2>\n<p>ChatGPT est souvent arrivé avant toute décision. Chacun a son compte, ses habitudes, et personne ne sait quelles données y passent. La formation part de cet état réel : on regarde ce que l'équipe fait déjà avec l'outil, on garde ce qui marche, et on pose une méthode et des règles communes, dont l'écriture des consignes, détaillée dans le guide <a href=\"/ressources/guides/prompt-engineering-pme\">prompt engineering en PME</a>. Si vous hésitez encore entre les deux assistants, lisez notre comparatif <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude vs ChatGPT : lequel choisir en entreprise</a>. Pour former toute l'entreprise, quel que soit l'assistant, voyez la <a href=\"/formations/ia-entreprise\">formation IA en entreprise</a>.</p>\n<p>Un point a changé le programme : OpenAI a <a href=\"https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq\" rel=\"noopener\">retiré les GPT personnalisés</a> le 11 décembre 2026, sur toutes ses offres. Au niveau 2, on construit donc des projets (consignes et documents) et des plugins, qui y ajoutent des applications connectées. Un espace Business ou Enterprise permet de les partager entre collègues : on vérifie avant la session ce que vos comptes autorisent. Si votre équipe avait des GPT, apportez leurs consignes et leurs fichiers, ce sont les premiers exercices.</p>\n<h2>Formation OpenAI Platform : construire avec l'API</h2>\n<p>Le parcours plateforme du niveau 3 s'adresse aux équipes qui branchent les modèles d'OpenAI sur leur produit ou sur leurs automatisations. Vous y travaillez l'API Responses, les sorties structurées, les outils donnés au modèle, puis l'Agents SDK pour assembler un agent dont chaque étape se suit.</p>\n<h2>Formation Codex : l'agent de code d'OpenAI</h2>\n<p>Codex est l'agent de code d'OpenAI. Sa version en ligne de commande s'exécute en local, dans le terminal, sur le dossier que vous lui ouvrez. Le parcours application et CLI se fait sur votre propre dépôt : donner le contexte du projet, régler ce que Codex fait sans demander, relire ses modifications. Pour construire et mettre en production un agent, voir notre service <a href=\"/services/agents-ia\">agents IA</a>.</p>\n<p>Pour automatiser des flux entre vos outils plutôt qu'apprendre à utiliser un assistant, voir la <a href=\"/formations/automatisation\">formation automatisation et IA</a>. Pour un restaurant ou un hôtel, voyez la <a href=\"/formations/ia-hotellerie-restauration\">formation IA pour l'hôtellerie et la restauration</a>.</p>\n<p>Sources : <a href=\"https://help.openai.com/en/collections/3742473-chatgpt\" rel=\"noopener\">l'aide d'OpenAI</a>, <a href=\"https://developers.openai.com/api/docs\" rel=\"noopener\">la documentation de l'API</a> et <a href=\"https://developers.openai.com/codex/cli\" rel=\"noopener\">celle de Codex</a>. Le programme est remis à jour au cadrage.</p>\n<p>La prise en charge dépend de votre OPCO. Nous la vérifions avec vous au cadrage ; le circuit général est décrit dans notre guide <a href=\"/ressources/guides/financement-formation-ia-opco\">financer une formation IA avec un OPCO</a>.</p>",
+      "html_en": "<h2>ChatGPT training for companies: start from the use that already exists</h2>\n<p>Often, ChatGPT arrived before any decision was made. Everyone has their own account and habits, and nobody knows which data goes through it. The training starts from that real state: we look at what the team already does with the tool, keep what works, and set a shared method and rules, including how to write instructions, detailed in the <a href=\"/ressources/guides/prompt-engineering-pme\">prompt engineering for SMBs</a> guide. If you are still choosing between the two assistants, read our comparison <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude vs ChatGPT: which to choose in a company</a>. To train the whole company, whichever assistant you use, see the <a href=\"/formations/ia-entreprise\">in-company AI training</a>.</p>\n<p>One point has changed the programme: OpenAI <a href=\"https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq\" rel=\"noopener\">retired custom GPTs</a> on December 11, 2026, on every plan. At level 2 we therefore build projects (instructions and documents) and plugins, which add connected apps. A Business or Enterprise workspace lets colleagues share them: we check before the session what your accounts allow. If your team had GPTs, bring their instructions and files, they make the first exercises.</p>\n<h2>OpenAI Platform training: building with the API</h2>\n<p>The level 3 platform track is for teams that plug OpenAI models into their product or their automations. It covers the Responses API, structured outputs, the tools you give the model, then the Agents SDK to assemble an agent whose every step you can follow.</p>\n<h2>Codex training: OpenAI's coding agent</h2>\n<p>Codex is OpenAI's coding agent. Its command-line version runs locally, in the terminal, on the folder you open for it. The app and CLI track runs on your own repository: giving the project context, setting what Codex may do without asking, reviewing its changes. For building and shipping an agent, see our <a href=\"/services/agents-ia\">AI agents</a> service.</p>\n<p>Other topics: <a href=\"/formations/automatisation\">automation training</a> and AI. For a restaurant or a hotel, see the <a href=\"/formations/ia-hotellerie-restauration\">AI training for hotels and restaurants</a>.</p>\n<p>Sources checked on 6 October 2026 on OpenAI's help and documentation sites: <a href=\"https://help.openai.com/en/collections/3742473-chatgpt\" rel=\"noopener\">help.openai.com</a>, <a href=\"https://developers.openai.com/api/docs\" rel=\"noopener\">the API documentation</a> and <a href=\"https://developers.openai.com/codex/cli\" rel=\"noopener\">the Codex documentation</a>. These products change quickly: the programme is updated during scoping.</p>\n<p>Funding depends on your OPCO. We check funding with you at scoping. The general circuit is described in our guide <a href=\"/ressources/guides/financement-formation-ia-opco\">funding AI training through an OPCO</a>.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -562,7 +562,7 @@
         ],
         [
           "Format",
-          "Intra-entreprise, en visioconférence ou chez vous. On part des conversations, des GPT et des habitudes que l'équipe a déjà dans ChatGPT, pas d'une démonstration générique."
+          "Intra-entreprise, en visioconférence ou chez vous. On part des conversations, des projets et des habitudes que l'équipe a déjà dans ChatGPT, pas d'une démonstration générique."
         ],
         [
           "Durée",
@@ -592,7 +592,7 @@
         ],
         [
           "Format",
-          "In-company, by video call or at your site. We start from the conversations, GPTs and habits the team already has in ChatGPT, not from a generic demo."
+          "In-company, by video call or at your site. We start from the conversations, projects and habits the team already has in ChatGPT, not from a generic demo."
         ],
         [
           "Duration",
@@ -682,14 +682,14 @@
         {
           "q_fr": "Quel niveau choisir pour la formation ChatGPT ?",
           "q_en": "Which level should we choose for the ChatGPT training?",
-          "a_fr": "Niveau 1 : l'équipe a ChatGPT sur ses postes mais pas de méthode. Niveau 2 : elle veut ses propres GPT et des applications connectées. Niveau 3 : réservé aux profils techniques qui développent avec l'API d'OpenAI ou Codex. Le cadrage confirme le point de départ.",
-          "a_en": "Level 1: the team has ChatGPT on its machines but no method. Level 2: it wants its own GPTs and connected apps. Level 3: reserved for technical profiles who develop with the OpenAI API or Codex. Scoping confirms the starting point."
+          "a_fr": "Niveau 1 : l'équipe a ChatGPT sur ses postes mais pas de méthode. Niveau 2 : elle veut ses propres plugins et des applications connectées. Niveau 3 : réservé aux profils techniques qui développent avec l'API d'OpenAI ou Codex. Le cadrage confirme le point de départ.",
+          "a_en": "Level 1: the team has ChatGPT on its machines but no method. Level 2: it wants its own plugins and connected apps. Level 3: reserved for technical profiles who develop with the OpenAI API or Codex. Scoping confirms the starting point."
         },
         {
           "q_fr": "Est-ce une formation IA générative ?",
           "q_en": "Is this a generative AI training?",
-          "a_fr": "Oui. ChatGPT est un outil d'IA générative, et la formation porte sur son usage au travail : rédiger de bonnes consignes (les prompts), analyser un fichier, chercher et vérifier des sources, construire des GPT. Elle ne traite pas la théorie des modèles. Chaque exercice part d'une tâche que votre équipe fait déjà.",
-          "a_en": "Yes. ChatGPT is a generative AI tool, and the training covers its use at work: writing good instructions (prompts), analysing a file, searching and checking sources, building GPTs. It does not cover model theory. Each exercise starts from a task your team already does."
+          "a_fr": "Oui. ChatGPT est un outil d'IA générative, et la formation porte sur son usage au travail : rédiger de bonnes consignes (les prompts), analyser un fichier, chercher et vérifier des sources, construire un plugin. Elle ne traite pas la théorie des modèles. Chaque exercice part d'une tâche que votre équipe fait déjà.",
+          "a_en": "Yes. ChatGPT is a generative AI tool, and the training covers its use at work: writing good instructions (prompts), analysing a file, searching and checking sources, building a plugin. It does not cover model theory. Each exercise starts from a task your team already does."
         },
         {
           "q_fr": "Formation ChatGPT ou formation Claude : laquelle choisir ?",
@@ -700,20 +700,20 @@
         {
           "q_fr": "Faut-il un abonnement payant à ChatGPT pour suivre la formation ?",
           "q_en": "Do we need a paid ChatGPT subscription to attend?",
-          "a_fr": "Il faut un accès à ChatGPT pour chaque participant. Au niveau 2, la création de GPT suppose un espace Business, Enterprise ou Edu : d'après l'aide d'OpenAI, les comptes personnels ne peuvent plus en créer. Le programme est ajusté à ce que vos comptes permettent réellement.",
-          "a_en": "Each participant needs ChatGPT access. At level 2, creating GPTs requires a Business, Enterprise or Edu workspace: personal accounts can no longer create them (OpenAI help centre, 6 October 2026). The programme is adjusted to what your accounts actually allow."
+          "a_fr": "Il faut un accès à ChatGPT pour chaque participant. Au niveau 2, un espace Business ou Enterprise permet de partager un plugin entre collègues, d'après l'aide d'OpenAI. Le programme est ajusté à ce que vos comptes permettent réellement.",
+          "a_en": "Each participant needs ChatGPT access. At level 2, a Business or Enterprise workspace lets colleagues share a plugin, according to OpenAI's help centre. The programme is adjusted to what your accounts actually allow."
         },
         {
           "q_fr": "Le niveau 3 s'adresse-t-il à des non-développeurs ?",
           "q_en": "Is level 3 for non-developers?",
-          "a_fr": "Non. Le niveau 3 suppose Git, un terminal et, pour le parcours plateforme, du code Python ou TypeScript. Les équipes métier s'arrêtent aux niveaux 1 et 2 : GPT personnalisés et tâches en plusieurs étapes, sans code.",
-          "a_en": "No. Level 3 assumes Git, a terminal and, for the platform track, Python or TypeScript code. Business teams stop at levels 1 and 2: custom GPTs and multi-step tasks, with no code."
+          "a_fr": "Non. Le niveau 3 suppose Git, un terminal et, pour le parcours plateforme, du code Python ou TypeScript. Les équipes métier s'arrêtent aux niveaux 1 et 2 : projets, plugins et tâches en plusieurs étapes, sans code.",
+          "a_en": "No. Level 3 assumes Git, a terminal and, for the platform track, Python or TypeScript code. Business teams stop at levels 1 and 2: projects, plugins and multi-step tasks, with no code."
         },
         {
           "q_fr": "Repart-on avec un agent IA en production ?",
           "q_en": "Do we leave with an AI agent in production?",
-          "a_fr": "Non. Aux niveaux 1 et 2, vous repartez avec des GPT, des consignes et des règles d'usage que l'équipe maintient seule. Le niveau 3 produit un prototype sur l'API Responses ou avec Codex, sur un de vos cas. La production, avec ses tests et sa supervision, relève d'une mission.",
-          "a_en": "No. At levels 1 and 2, you leave with GPTs, instructions and usage rules the team maintains alone. Level 3 produces a prototype on the Responses API or with Codex, on one of your cases. Production, with its tests and supervision, is an engagement."
+          "a_fr": "Non. Aux niveaux 1 et 2, vous repartez avec des projets, des plugins et des règles d'usage que l'équipe maintient seule. Le niveau 3 produit un prototype sur l'API Responses ou avec Codex, sur un de vos cas. La production, avec ses tests et sa supervision, relève d'une mission.",
+          "a_en": "No. At levels 1 and 2, you leave with projects, plugins and usage rules the team maintains alone. Level 3 produces a prototype on the Responses API or with Codex, on one of your cases. Production, with its tests and supervision, is an engagement."
         },
         {
           "q_fr": "Quelles données peut-on utiliser pendant la formation ?",

@@ -145,8 +145,8 @@
       "kicker_en": "§ Shopify agency · a tool in the system",
       "h1_fr": "Agence <i class=\"acc\">Shopify</i> : création, refonte, migration et maintenance de votre site.",
       "h1_en": "Shopify agency: an online shop <i class=\"acc\">built</i>, redesigned or migrated.",
-      "lede_fr": "Une commande recopiée dans un tableur, une rupture que le client découvre avant vous, un SAV qui cherche la commande dans trois onglets : voilà ce que notre agence Shopify retire d'une boutique. Nous la créons, la refondons ou la migrons sur Shopify, puis nous la branchons au CRM, aux alertes de stock et au SAV.",
-      "lede_en": "Waimia builds, redesigns and migrates Shopify shops for SMBs, then automates what follows the order: support replies, stock alerts, customer records in the CRM. No conversion figure promised: we measure before and after.",
+      "lede_fr": "Une commande recopiée dans un tableur, une rupture que le client découvre avant vous, un SAV qui cherche la commande dans trois onglets : voilà ce que notre agence Shopify retire d'une boutique. Nous la créons, la refondons ou la migrons sur Shopify. Relier un outil hors formule, un CRM par exemple, coûte {{prix.web.extra.outil}} € HT ; les automatisations de SAV et de stock se cadrent à part.",
+      "lede_en": "Waimia builds, redesigns and migrates Shopify shops for SMBs, then automates what follows the order: support replies, stock alerts, customer records in the CRM. Connecting a tool outside your plan, such as a CRM, costs €{{prix.web.extra.outil.en}} excl. VAT; support and stock automations are scoped separately. No conversion figure promised: we measure before and after.",
       "badges": [
         {
           "label_fr": "Création et refonte de thème",
@@ -161,8 +161,8 @@
           "label_en": "Automated support and stock"
         },
         {
-          "label_fr": "Branchement CRM",
-          "label_en": "CRM connection"
+          "label_fr": "Connexion au CRM possible",
+          "label_en": "CRM connection available"
         }
       ],
       "cta_sub_fr": "45 minutes en visio, sans frais : apportez votre boutique, vos commandes du mois et vos demandes de SAV. Vous repartez avec la liste des chantiers, dans l'ordre.",
@@ -218,8 +218,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Que fait une agence Shopify ?",
+      "kicker_en": "§ What does a Shopify agency do?",
       "statement_fr": "Une <i class=\"acc\">agence Shopify</i> crée, refond et migre des boutiques sur Shopify, plateforme qui héberge le catalogue, le panier, le paiement et la gestion des commandes. Chez Waimia, la boutique ne reste pas isolée : elle alimente le CRM, prévient quand un stock baisse et prépare les réponses du SAV.",
       "statement_en": "A <i class=\"acc\">Shopify agency</i> builds, redesigns and migrates shops on Shopify, a platform that provides catalogue, payment, orders and hosting. At Waimia the shop is connected to what surrounds it: customer records in the CRM, stock alerts, support replies prepared from the order.",
       "pills": [
@@ -483,7 +483,7 @@
           "label_fr": "Site sur mesure",
           "label_en": "Bespoke site",
           "meta_fr": "Des règles de prix ou de commande que Shopify ne sait pas exprimer",
-          "meta_en": "Particular pricing and ordering rules, code you own",
+          "meta_en": "Pricing or ordering rules that Shopify cannot express",
           "media_src": "/images/illustrations/ds/sur-mesure-headless-tailleur-mannequin-paper.webp",
           "media_alt_fr": "Illustration : un tailleur épingle l'ourlet d'un immense buste de couturière",
           "media_alt_en": "Illustration: a tailor pins the hem of a giant dress form",
