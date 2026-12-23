@@ -8,7 +8,7 @@
   "description_en": "Claude Managed Agents, the agent hosted by Anthropic: what it is, $0.08 per hour plus tokens, beta, no zero data retention. Checked on 15 October 2026.",
   "slug": "claude-managed-agents",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-23",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -39,12 +39,12 @@
       "publishedAt": "2026-11-12"
     },
     {
-      "name": "Anthropic, Claude Managed Agents : vue d'ensemble, lue le 15 octobre 2026",
+      "name": "Anthropic, Claude Managed Agents : vue d'ensemble, lue le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/managed-agents/overview",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, tarification de l'API Claude, section Claude Managed Agents, lue le 4 décembre 2026",
+      "name": "Anthropic, tarification de l'API Claude, section Claude Managed Agents, lue le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "type": "enterprise"
     },
@@ -146,7 +146,7 @@
     },
     {
       "q": "Combien coûte Claude Managed Agents ?",
-      "a": "Deux postes : les jetons, au tarif du modèle choisi (Sonnet 5.5 à 2 $ en entrée et 10 $ en sortie par million de jetons, Opus 5.5 à 4 $ et 20 $), et 0,08 $ par heure de session active. L'attente d'un message ne compte pas. Exemple d'Anthropic : une heure sur Opus 5.5 avec 50 000 jetons en entrée et 15 000 en sortie coûte 0,58 $. Le service étant en bêta, Anthropic peut modifier ces tarifs."
+      "a": "Deux postes : les jetons, au tarif du modèle choisi (Sonnet 5.6 à 2 $ en entrée et 10 $ en sortie par million de jetons, Opus 5.6 à 4 $ et 20 $), et 0,08 $ par heure de session active. L'attente d'un message ne compte pas. Exemple d'Anthropic : une heure sur Opus 5.6 avec 50 000 jetons en entrée et 15 000 en sortie coûte 0,58 $. Le service étant en bêta, Anthropic peut modifier ces tarifs."
     },
     {
       "q": "Les données restent-elles en Europe ? Est-ce conforme au RGPD ?",
@@ -180,7 +180,7 @@
     },
     {
       "q": "How much does Claude Managed Agents cost?",
-      "a": "Two items: tokens, at the chosen model's rate (Sonnet 5.5 at $2 input and $10 output per million tokens, Opus 5.5 at $4 and $20), and $0.08 per hour of active session. Waiting for a message does not count. Anthropic's example: one hour on Opus 5.5 with 50,000 input tokens and 15,000 output tokens costs $0.58. Checked on 15 October 2026; as the service is in beta, rates may change."
+      "a": "Two items: tokens, at the chosen model's rate (Sonnet 5.6 at $2 input and $10 output per million tokens, Opus 5.6 at $4 and $20), and $0.08 per hour of active session. Waiting for a message does not count. Anthropic's example: one hour on Opus 5.6 with 50,000 input tokens and 15,000 output tokens costs $0.58. As the service is in beta, Anthropic may change these rates."
     },
     {
       "q": "Does the data stay in Europe? Is it GDPR-compliant?",
@@ -218,7 +218,7 @@
         },
         {
           "label_fr": "Jetons plus 0,08 $ l'heure de session",
-          "label_en": "Checked on 15 October 2026"
+          "label_en": "Tokens plus $0.08 per session hour"
         },
         {
           "label_fr": "Sources Anthropic",
@@ -247,7 +247,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "23 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -276,8 +276,8 @@
         },
         {
           "value": "0,58 $",
-          "label_fr": "une heure sur Opus 5.5, avec 50 000 jetons en entrée et 15 000 en sortie (exemple d'Anthropic)",
-          "label_en": "one hour on Opus 5.5 with 50,000 input and 15,000 output tokens (Anthropic's example)"
+          "label_fr": "une heure sur Opus 5.6, avec 50 000 jetons en entrée et 15 000 en sortie (exemple d'Anthropic)",
+          "label_en": "one hour on Opus 5.6 with 50,000 input and 15,000 output tokens (Anthropic's example)"
         },
         {
           "value": "8 Go / 10 Go",
@@ -411,7 +411,7 @@
       "heading_fr": "Quels sont les postes de coût de Managed Agents ?",
       "heading_en": "What are the cost items of Managed Agents?",
       "caption_fr": "Source : Anthropic, tarification de l'API Claude (section Claude Managed Agents) et page tarifs de Claude. Prix en dollars. Service en bêta : les tarifs peuvent changer.",
-      "caption_en": "Source: Anthropic, Claude API pricing (Claude Managed Agents section) and Claude pricing page, read on 15 October 2026. Prices in dollars. Beta service: rates may change.",
+      "caption_en": "Source: Anthropic, Claude API pricing (Claude Managed Agents section) and Claude pricing page. Prices in dollars. Beta service: rates may change.",
       "columns_fr": [
         "Poste",
         "Tarif",
@@ -426,7 +426,7 @@
         [
           "Jetons du modèle",
           "Prix du modèle choisi",
-          "Sonnet 5.5 : 2 $ en entrée et 10 $ en sortie par million de jetons ; Opus 5.5 : 4 $ et 20 $. Les multiplicateurs du cache s'appliquent comme sur l'API."
+          "Sonnet 5.6 : 2 $ en entrée et 10 $ en sortie par million de jetons ; Opus 5.6 : 4 $ et 20 $. Les multiplicateurs du cache s'appliquent comme sur l'API."
         ],
         [
           "Durée de session",
@@ -453,7 +453,7 @@
         [
           "Model tokens",
           "Chosen model's price",
-          "Sonnet 5.5: $2 input and $10 output per million tokens; Opus 5.5: $4 and $20. Cache multipliers apply as on the API."
+          "Sonnet 5.6: $2 input and $10 output per million tokens; Opus 5.6: $4 and $20. Cache multipliers apply as on the API."
         ],
         [
           "Session time",
@@ -480,8 +480,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Combien coûte Managed Agents en pratique ?</h2>\n<p>L'exemple d'Anthropic porte sur une heure de session sur Claude Opus 5.5, avec 50 000 jetons en entrée et 15 000 en sortie. L'entrée coûte 50 000 × 4 $ / 1 000 000 = 0,20 $, la sortie 15 000 × 20 $ / 1 000 000 = 0,30 $, la session 1 heure × 0,08 $ = 0,08 $. Total : <strong>0,58 $</strong>. Avec 40 000 jetons d'entrée lus dans le cache, Anthropic arrive à 0,428 $.</p>\n<p>Un second exemple, plus léger : 15 minutes sur Sonnet 5.5, avec 100 000 jetons en entrée et 20 000 en sortie. Entrée : 100 000 × 2 $ / 1 000 000 = 0,20 $. Sortie : 20 000 × 10 $ / 1 000 000 = 0,20 $. Session : 0,25 heure × 0,08 $ = 0,02 $. Total : <strong>0,42 $</strong>. Dans les deux cas, la durée de session pèse peu et les jetons font l'essentiel de la note.</p>\n<p>Ces montants ne sont pas le coût du projet, qui comprend aussi l'intégration, les tests sur vos cas et le suivi : le guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA en PME</a> les chiffre. Pour choisir le modèle de l'agent, lisez <a href=\"/ressources/guides/quel-modele-claude-choisir\">quel modèle Claude choisir</a>.</p>",
-      "html_en": "<h2>What does Managed Agents cost in practice?</h2>\n<p>Anthropic's example: one session hour on Claude Opus 5.5, with 50,000 input tokens and 15,000 output tokens. Input tokens: 50,000 × $4 / 1,000,000 = $0.20. Output tokens: 15,000 × $20 / 1,000,000 = $0.30. Session time: 1 hour × $0.08 = $0.08. Total: <strong>$0.58</strong>. With 40,000 input tokens read from the cache, Anthropic gets $0.428.</p>\n<p>Our illustration, an assumption and not a measurement: a 15-minute task on Sonnet 5.5, with 100,000 input tokens and 20,000 output tokens. Input: 100,000 × $2 / 1,000,000 = $0.20. Output: 20,000 × $10 / 1,000,000 = $0.20. Session: 0.25 hour × $0.08 = $0.02. Total: <strong>$0.42</strong>. In both calculations session time weighs little; most of the cost comes from tokens.</p>\n<p>These amounts are not the project cost. Add the integration work, tests on your cases and monitoring, detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>. To pick the agent's model, see <a href=\"/ressources/guides/quel-modele-claude-choisir\">which Claude model to choose</a>.</p>"
+      "html_fr": "<h2>Combien coûte Managed Agents en pratique ?</h2>\n<p>L'exemple d'Anthropic porte sur une heure de session sur Claude Opus 5.6, avec 50 000 jetons en entrée et 15 000 en sortie. L'entrée coûte 50 000 × 4 $ / 1 000 000 = 0,20 $, la sortie 15 000 × 20 $ / 1 000 000 = 0,30 $, la session 1 heure × 0,08 $ = 0,08 $. Total : <strong>0,58 $</strong>. Avec 40 000 jetons d'entrée lus dans le cache, Anthropic arrive à 0,428 $.</p>\n<p>Un second exemple, plus léger : 15 minutes sur Sonnet 5.6, avec 100 000 jetons en entrée et 20 000 en sortie, réflexion comprise. Entrée : 100 000 × 2 $ / 1 000 000 = 0,20 $. Sortie : 20 000 × 10 $ / 1 000 000 = 0,20 $. Session : 0,25 heure × 0,08 $ = 0,02 $. Total : <strong>0,42 $</strong>. Dans les deux cas, la durée de session pèse peu et les jetons font l'essentiel de la note.</p>\n<p>Ces montants ne sont pas le coût du projet, qui comprend aussi l'intégration, les tests sur vos cas et le suivi : le guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA en PME</a> les chiffre. Pour choisir le modèle de l'agent, lisez <a href=\"/ressources/guides/quel-modele-claude-choisir\">quel modèle Claude choisir</a>.</p>",
+      "html_en": "<h2>What does Managed Agents cost in practice?</h2>\n<p>Anthropic's example: one session hour on Claude Opus 5.6, with 50,000 input tokens and 15,000 output tokens. Input tokens: 50,000 × $4 / 1,000,000 = $0.20. Output tokens: 15,000 × $20 / 1,000,000 = $0.30. Session time: 1 hour × $0.08 = $0.08. Total: <strong>$0.58</strong>. With 40,000 input tokens read from the cache, Anthropic gets $0.428.</p>\n<p>Our illustration, an assumption and not a measurement: a 15-minute task on Sonnet 5.6, with 100,000 input tokens and 20,000 output tokens, thinking included. Input: 100,000 × $2 / 1,000,000 = $0.20. Output: 20,000 × $10 / 1,000,000 = $0.20. Session: 0.25 hour × $0.08 = $0.02. Total: <strong>$0.42</strong>. In both calculations session time weighs little; most of the cost comes from tokens.</p>\n<p>These amounts are not the project cost. Add the integration work, tests on your cases and monitoring, detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>. To pick the agent's model, see <a href=\"/ressources/guides/quel-modele-claude-choisir\">which Claude model to choose</a>.</p>"
     },
     {
       "type": "editorial-prose",
@@ -608,9 +608,9 @@
         },
         {
           "q_fr": "Combien coûte Claude Managed Agents ?",
-          "a_fr": "Deux postes : les jetons, au tarif du modèle choisi (Sonnet 5.5 à 2 $ en entrée et 10 $ en sortie par million de jetons, Opus 5.5 à 4 $ et 20 $), et 0,08 $ par heure de session active. L'attente d'un message ne compte pas. Exemple d'Anthropic : une heure sur Opus 5.5 avec 50 000 jetons en entrée et 15 000 en sortie coûte 0,58 $. Le service étant en bêta, Anthropic peut modifier ces tarifs.",
+          "a_fr": "Deux postes : les jetons, au tarif du modèle choisi (Sonnet 5.6 à 2 $ en entrée et 10 $ en sortie par million de jetons, Opus 5.6 à 4 $ et 20 $), et 0,08 $ par heure de session active. L'attente d'un message ne compte pas. Exemple d'Anthropic : une heure sur Opus 5.6 avec 50 000 jetons en entrée et 15 000 en sortie coûte 0,58 $. Le service étant en bêta, Anthropic peut modifier ces tarifs.",
           "q_en": "How much does Claude Managed Agents cost?",
-          "a_en": "Two items: tokens, at the chosen model's rate (Sonnet 5.5 at $2 input and $10 output per million tokens, Opus 5.5 at $4 and $20), and $0.08 per hour of active session. Waiting for a message does not count. Anthropic's example: one hour on Opus 5.5 with 50,000 input tokens and 15,000 output tokens costs $0.58. Checked on 15 October 2026; as the service is in beta, rates may change."
+          "a_en": "Two items: tokens, at the chosen model's rate (Sonnet 5.6 at $2 input and $10 output per million tokens, Opus 5.6 at $4 and $20), and $0.08 per hour of active session. Waiting for a message does not count. Anthropic's example: one hour on Opus 5.6 with 50,000 input tokens and 15,000 output tokens costs $0.58. As the service is in beta, Anthropic may change these rates."
         },
         {
           "q_fr": "Les données restent-elles en Europe ? Est-ce conforme au RGPD ?",

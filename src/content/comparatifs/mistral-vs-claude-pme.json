@@ -7,7 +7,7 @@
   "description_en": "Mistral AI or Claude for an SMB: EU hosting, GDPR, training on your data, API and team plan prices, read at the source on 15 October 2026.",
   "slug": "mistral-vs-claude-pme",
   "publishedAt": "2026-10-15T00:00:00.000Z",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-23",
   "category": "claude",
   "tags": [
     "mistral-vs-claude",
@@ -79,12 +79,12 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Claude Platform, tarifs de l'API (lus le 15 octobre 2026)",
+      "name": "Anthropic, Claude Platform, tarifs de l'API (lus le 23 décembre 2026)",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Claude Platform, models overview (lu le 15 octobre 2026)",
+      "name": "Anthropic, Claude Platform, models overview (lu le 23 décembre 2026)",
       "url": "https://platform.claude.com/docs/en/models/overview",
       "type": "enterprise"
     },
@@ -107,6 +107,11 @@
     {
       "name": "AWS, Amazon Bedrock : fiche du modèle Claude Sonnet 5, profils d'inférence UE (lue le 15 octobre 2026)",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html",
+      "type": "enterprise"
+    },
+    {
+      "name": "AWS, Amazon Bedrock : fiche du modèle Claude Sonnet 5.6, sans profil d'inférence UE à sa sortie (lue le 23 décembre 2026)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html",
       "type": "enterprise"
     },
     {
@@ -140,7 +145,7 @@
     },
     {
       "q": "Combien coûte Mistral AI par rapport à Claude ?",
-      "a": "Aux tarifs de novembre 2026, Vibe Team coûte 24,99 dollars par utilisateur et par mois, et Claude Team 20 dollars par siège en facturation annuelle ou 25 dollars en mensuelle, hors taxes. Côté API, Mistral Small 4 est à 0,15 et 0,60 dollar par million de tokens en entrée et en sortie, Claude Haiku 5.5 à 0,10 et 0,50, Mistral Large 4 à 0,70 et 2,10, Claude Sonnet 5.5 à 2 et 10. Les écarts se comptent en dollars par mois à 500 demandes : la facture du modèle pèse moins que le reste du projet."
+      "a": "Aux tarifs de fin 2026, Vibe Team coûte 24,99 dollars par utilisateur et par mois, et Claude Team 20 dollars par siège en facturation annuelle ou 25 dollars en mensuelle, hors taxes. Côté API, Mistral Small 4 est à 0,15 et 0,60 dollar par million de tokens en entrée et en sortie, Claude Haiku 5.5 à 0,10 et 0,50, Mistral Large 4 à 0,70 et 2,10, Claude Sonnet 5.6 à 2 et 10. Les écarts se comptent en dollars par mois à 500 demandes : la facture du modèle pèse moins que le reste du projet."
     },
     {
       "q": "Peut-on auto-héberger un modèle Mistral ?",
@@ -148,7 +153,7 @@
     },
     {
       "q": "Peut-on changer de modèle plus tard ?",
-      "a": "Oui, si le projet est construit pour. Gardez les consignes et un jeu de questions de test dans vos fichiers, branchez les outils par un standard ouvert quand il existe, et évitez de dépendre d'une fonction propre à un éditeur. Le cycle de vie des modèles compte : la page des modèles de Mistral AI liste Mistral Medium 3.1 retiré le 31 août 2026, tandis qu'Anthropic s'engage sur une date de retrait « pas avant » septembre 2027 pour Sonnet 5.5."
+      "a": "Oui, si le projet est construit pour. Gardez les consignes et un jeu de questions de test dans vos fichiers, branchez les outils par un standard ouvert quand il existe, et évitez de dépendre d'une fonction propre à un éditeur. Le cycle de vie des modèles compte : la page des modèles de Mistral AI liste Mistral Medium 3.1 retiré le 31 août 2026, tandis qu'Anthropic s'engage sur une date de retrait « pas avant » le 21 décembre 2027 pour Sonnet 5.6."
     },
     {
       "q": "Le Chat de Mistral AI existe-t-il encore ?",
@@ -170,7 +175,7 @@
     },
     {
       "q": "How much does Mistral AI cost compared with Claude?",
-      "a": "At the prices shown on 11 November 2026, Vibe Team costs $24.99 per user per month, and Claude Team $20 per seat on annual billing or $25 monthly, excluding tax. On the API, Mistral Small 4 is $0.15 and $0.60 per million input and output tokens, Claude Haiku 5.5 $0.10 and $0.50, Mistral Large 4 $0.70 and $2.10, Claude Sonnet 5.5 $2 and $10. At 500 requests the gaps are counted in dollars a month: the model bill weighs less than the rest of the project."
+      "a": "At late 2026 prices, Vibe Team costs $24.99 per user per month, and Claude Team $20 per seat on annual billing or $25 monthly, excluding tax. On the API, Mistral Small 4 is $0.15 and $0.60 per million input and output tokens, Claude Haiku 5.5 $0.10 and $0.50, Mistral Large 4 $0.70 and $2.10, Claude Sonnet 5.6 $2 and $10. At 500 requests the gaps are counted in dollars a month: the model bill weighs less than the rest of the project."
     },
     {
       "q": "Can a Mistral model be self-hosted?",
@@ -178,7 +183,7 @@
     },
     {
       "q": "Can we switch models later?",
-      "a": "Yes, if the project is built for it. Keep the instructions and a set of test questions in your files, connect tools through an open standard where one exists, and avoid depending on a vendor-specific feature. Model lifecycle matters: Mistral AI's models page lists Mistral Medium 3.1 retired on 31 August 2026, whereas Anthropic commits to a retirement date \"no sooner than\" September 2027 for Sonnet 5.5 (read on 15 October 2026)."
+      "a": "Yes, if the project is built for it. Keep the instructions and a set of test questions in your files, connect tools through an open standard where one exists, and avoid depending on a vendor-specific feature. Model lifecycle matters: Mistral AI's models page lists Mistral Medium 3.1 retired on 31 August 2026, whereas Anthropic commits to a retirement date \"no sooner than\" 21 December 2027 for Sonnet 5.6."
     },
     {
       "q": "Does Mistral AI's Le Chat still exist?",
@@ -203,8 +208,8 @@
           "label_en": "Facts checked at the source"
         },
         {
-          "label_fr": "Prix de novembre 2026",
-          "label_en": "Reread on 11 November 2026"
+          "label_fr": "Prix de fin 2026",
+          "label_en": "Late 2026 prices"
         },
         {
           "label_fr": "Données, prix, qualité",
@@ -254,8 +259,8 @@
       "kicker_en": "§ Criterion by criterion",
       "heading_fr": "Mistral AI vs Claude : hébergement, données, prix, modèles",
       "heading_en": "Mistral AI vs Claude: hosting, data, price, models",
-      "caption_fr": "Faits tirés de mistral.ai, docs.mistral.ai, help.mistral.ai, claude.com, platform.claude.com et privacy.claude.com en octobre 2026. Prix en dollars, hors taxes. Vibe est le nouveau nom de Le Chat (centre d'aide de Mistral AI, 12 août 2026).",
-      "caption_en": "Facts read at the source on 15 October 2026: mistral.ai, docs.mistral.ai, help.mistral.ai, claude.com, platform.claude.com, privacy.claude.com. Prices in dollars, excluding tax. Vibe is the new name of Le Chat (Mistral AI help centre, 12 August 2026).",
+      "caption_fr": "Faits tirés de mistral.ai, docs.mistral.ai, help.mistral.ai, claude.com, platform.claude.com et privacy.claude.com en octobre 2026, et en décembre pour les modèles Claude. Prix en dollars, hors taxes. Vibe est le nouveau nom de Le Chat (centre d'aide de Mistral AI, 12 août 2026).",
+      "caption_en": "Facts taken from mistral.ai, docs.mistral.ai, help.mistral.ai, claude.com, platform.claude.com and privacy.claude.com in October 2026, and in December for the Claude models. Prices in dollars, excluding tax. Vibe is the new name of Le Chat (Mistral AI help centre, 12 August 2026).",
       "columns_fr": [
         "Critère",
         "Mistral AI",
@@ -290,7 +295,7 @@
         [
           "Région choisie via un cloud partenaire",
           "Non applicable : l'éditeur héberge, ou vous hébergez le modèle",
-          "Sur Amazon Bedrock, la fiche de Claude Sonnet 5 liste un profil d'inférence « UE » qui route entre régions européennes ; relisez la fiche du modèle visé"
+          "Sur Amazon Bedrock, la fiche de Claude Sonnet 5 liste un profil d'inférence « UE » qui route entre régions européennes ; celles d'Opus 5.6 et de Sonnet 5.6 n'en listaient pas à leur sortie ; relisez la fiche du modèle visé"
         ],
         [
           "Entraînement sur vos données",
@@ -305,12 +310,12 @@
         [
           "Fenêtre de contexte",
           "Mistral Large 4 : 1 million de tokens",
-          "1 million de tokens pour Opus 5.5, Sonnet 5.5 et Haiku 5.5"
+          "1 million de tokens pour Opus 5.6, Sonnet 5.6 et Haiku 5.5"
         ],
         [
           "Date de retrait des modèles",
           "Mistral Large 3 et Mistral Medium 3.5 dépréciés le 31 octobre 2026, retrait le 30 avril 2027 ; Mistral Medium 3.1 retiré le 31 août 2026",
-          "Engagement « pas avant » : Opus 5.5 le 22 septembre 2027, Sonnet 5.5 le 28 septembre 2027, Haiku 5.5 le 7 octobre 2027"
+          "Engagement « pas avant » : Opus 5.6 et Sonnet 5.6 le 21 décembre 2027, Haiku 5.5 le 7 octobre 2027"
         ],
         [
           "Ce que Waimia déploie",
@@ -342,7 +347,7 @@
         [
           "Region chosen through a partner cloud",
           "Not applicable: the vendor hosts, or you host the model",
-          "On Amazon Bedrock, the Claude Sonnet 5 card lists an \"EU\" inference profile that routes between European regions; to be checked for the target model"
+          "On Amazon Bedrock, the Claude Sonnet 5 card lists an \"EU\" inference profile that routes between European regions; the Opus 5.6 and Sonnet 5.6 cards listed none at launch; to be checked for the target model"
         ],
         [
           "Training on your data",
@@ -357,12 +362,12 @@
         [
           "Context window",
           "Mistral Large 4: 1 million tokens",
-          "1 million tokens for Opus 5.5, Sonnet 5.5 and Haiku 5.5"
+          "1 million tokens for Opus 5.6, Sonnet 5.6 and Haiku 5.5"
         ],
         [
           "Model retirement date",
           "Mistral Large 3 and Mistral Medium 3.5 deprecated on 31 October 2026, retired on 30 April 2027; Mistral Medium 3.1 retired on 31 August 2026",
-          "\"No sooner than\" commitment: Opus 5.5 on 22 September 2027, Sonnet 5.5 on 28 September 2027, Haiku 5.5 on 7 October 2027"
+          "\"No sooner than\" commitment: Opus 5.6 and Sonnet 5.6 on 21 December 2027, Haiku 5.5 on 7 October 2027"
         ],
         [
           "What Waimia deploys",
@@ -376,8 +381,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Qu'est-ce que « européen » garantit pour le RGPD, et qu'est-ce qu'il ne garantit pas ?</h2><p>Mistral AI est une société constituée à Paris. C'est un fait de contrat, pas une garantie sur le trajet de vos données, et mon conseil est de ne pas décider sur l'adresse du siège. Ce qui compte se lit ailleurs. Le <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">centre d'aide de Mistral AI</a> écrit que les données sont hébergées dans l'Union européenne par défaut, qu'elles peuvent transiter temporairement hors de l'Union selon la fonction, avec des clauses contractuelles types, et que l'offre Enterprise peut désactiver certaines de ces fonctions. Son <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">addendum de traitement des données</a> le désigne comme sous-traitant et prévoit l'entraînement de ses modèles sauf refus du client.</p><p>Chez Anthropic, le <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité</a> écrit que les données sont stockées aux États-Unis et que le trafic peut être routé vers des pays des États-Unis, d'Europe, d'Asie et d'Australie. Sur l'API directe, la <a href=\"https://platform.claude.com/docs/en/manage-claude/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de résidence des données</a> ne propose que l'inférence « global » ou « us » (avec une majoration de 10 % pour « us » sur les modèles récents) et une zone de stockage « us ». Une exigence d'inférence européenne passe donc par un cloud partenaire : la <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">fiche AWS de Claude Sonnet 5</a> liste sur Amazon Bedrock un profil d'inférence « UE » qui route entre régions européennes. Pour le modèle que vous visez, relisez la fiche le jour de l'achat.</p><p>La CNIL, dans ses <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses sur l'IA générative</a>, pose le cadre pour les deux : si des données personnelles risquent de sortir de l'Union, l'organisation doit encadrer leur traitement par le destinataire. Avec un service par API, la maîtrise du système est quasi exclusivement entre les mains du fournisseur, d'où une attention particulière aux conditions contractuelles et aux transferts hors de l'Union. Pour des données sensibles, la CNIL juge plus sûr un déploiement sur site, tout en notant qu'un système hébergé, sous contrat de sous-traitance, est souvent plus aisé à mettre en œuvre. La méthode complète (registre, analyse d'impact, données à ne pas envoyer) est dans le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>.</p>",
-      "html_en": "<h2>What does \"European\" guarantee for GDPR, and what does it not guarantee?</h2><p>Mistral AI is a company incorporated in Paris. That is a contractual fact, not a guarantee about the path your data takes. What matters is read elsewhere. <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI's help centre</a> states that data is hosted in the European Union by default, that it can transit temporarily outside the Union depending on the feature, under standard contractual clauses, and that the Enterprise plan can switch off some of these features. Its <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">data processing addendum</a> names it as a processor and provides for training its models unless the customer opts out.</p><p>At Anthropic, the <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">privacy centre</a> states that data is stored in the United States and that traffic may be routed to countries in the United States, Europe, Asia and Australia; on the direct API, the <a href=\"https://platform.claude.com/docs/en/manage-claude/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">data residency documentation</a> only offers \"global\" or \"us\" inference (with a 10% surcharge for \"us\" on recent models) and a \"us\" storage geography. A requirement for European inference goes through a partner cloud: the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">AWS card for Claude Sonnet 5</a> lists on Amazon Bedrock an \"EU\" inference profile that routes between European regions. For the model you are targeting, re-read the card on the day you buy.</p><p>The CNIL, in its <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">Q&A on generative AI</a>, sets the framework for both: if personal data may leave the Union, the organisation must frame its processing by the recipient; with an API service, control of the system is almost entirely in the provider's hands, hence particular attention to contractual terms and to transfers outside the Union. For sensitive data it considers an on-premises deployment safer, while noting that a hosted system, under a processing contract, is often easier to implement. The full method (register, impact assessment, data not to send) is in the <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> guide.</p>"
+      "html_fr": "<h2>Qu'est-ce que « européen » garantit pour le RGPD, et qu'est-ce qu'il ne garantit pas ?</h2><p>Mistral AI est une société constituée à Paris. C'est un fait de contrat, pas une garantie sur le trajet de vos données, et mon conseil est de ne pas décider sur l'adresse du siège. Ce qui compte se lit ailleurs. Le <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">centre d'aide de Mistral AI</a> écrit que les données sont hébergées dans l'Union européenne par défaut, qu'elles peuvent transiter temporairement hors de l'Union selon la fonction, avec des clauses contractuelles types, et que l'offre Enterprise peut désactiver certaines de ces fonctions. Son <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">addendum de traitement des données</a> le désigne comme sous-traitant et prévoit l'entraînement de ses modèles sauf refus du client.</p><p>Chez Anthropic, le <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité</a> écrit que les données sont stockées aux États-Unis et que le trafic peut être routé vers des pays des États-Unis, d'Europe, d'Asie et d'Australie. Sur l'API directe, la <a href=\"https://platform.claude.com/docs/en/manage-claude/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de résidence des données</a> ne propose que l'inférence « global » ou « us » (avec une majoration de 10 % pour « us » sur les modèles récents) et une zone de stockage « us ». Une exigence d'inférence européenne passe donc par un cloud partenaire : la <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">fiche AWS de Claude Sonnet 5</a> liste sur Amazon Bedrock un profil d'inférence « UE » qui route entre régions européennes. <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html\" rel=\"noopener noreferrer\" target=\"_blank\">Celle de Sonnet 5.6</a> n'en listait aucun à sa sortie, le 21 décembre 2026, et celle d'Opus 5.6 non plus. Pour le modèle que vous visez, relisez la fiche le jour de l'achat.</p><p>La CNIL, dans ses <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses sur l'IA générative</a>, pose le cadre pour les deux : si des données personnelles risquent de sortir de l'Union, l'organisation doit encadrer leur traitement par le destinataire. Avec un service par API, la maîtrise du système est quasi exclusivement entre les mains du fournisseur, d'où une attention particulière aux conditions contractuelles et aux transferts hors de l'Union. Pour des données sensibles, la CNIL juge plus sûr un déploiement sur site, tout en notant qu'un système hébergé, sous contrat de sous-traitance, est souvent plus aisé à mettre en œuvre. La méthode complète (registre, analyse d'impact, données à ne pas envoyer) est dans le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>.</p>",
+      "html_en": "<h2>What does \"European\" guarantee for GDPR, and what does it not guarantee?</h2><p>Mistral AI is a company incorporated in Paris. That is a contractual fact, not a guarantee about the path your data takes. What matters is read elsewhere. <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI's help centre</a> states that data is hosted in the European Union by default, that it can transit temporarily outside the Union depending on the feature, under standard contractual clauses, and that the Enterprise plan can switch off some of these features. Its <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">data processing addendum</a> names it as a processor and provides for training its models unless the customer opts out.</p><p>At Anthropic, the <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">privacy centre</a> states that data is stored in the United States and that traffic may be routed to countries in the United States, Europe, Asia and Australia; on the direct API, the <a href=\"https://platform.claude.com/docs/en/manage-claude/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">data residency documentation</a> only offers \"global\" or \"us\" inference (with a 10% surcharge for \"us\" on recent models) and a \"us\" storage geography. A requirement for European inference goes through a partner cloud: the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">AWS card for Claude Sonnet 5</a> lists on Amazon Bedrock an \"EU\" inference profile that routes between European regions. <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html\" rel=\"noopener noreferrer\" target=\"_blank\">The Sonnet 5.6 card</a> listed none when the model was released on 21 December 2026, nor did the Opus 5.6 card. For the model you are targeting, re-read the card on the day you buy.</p><p>The CNIL, in its <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">Q&A on generative AI</a>, sets the framework for both: if personal data may leave the Union, the organisation must frame its processing by the recipient; with an API service, control of the system is almost entirely in the provider's hands, hence particular attention to contractual terms and to transfers outside the Union. For sensitive data it considers an on-premises deployment safer, while noting that a hosted system, under a processing contract, is often easier to implement. The full method (register, impact assessment, data not to send) is in the <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> guide.</p>"
     },
     {
       "type": "editorial-callout",
@@ -401,8 +406,8 @@
       "kicker_en": "§ Illustrative example · not a client case",
       "heading_fr": "Le même scénario d'API chez Mistral AI et chez Claude",
       "heading_en": "The same API scenario at Mistral AI and at Claude",
-      "caption_fr": "Prix de catalogue de novembre 2026, en dollars par million de tokens, hors taxes, tarif standard. Scénario : 500 demandes par mois, 1,5 million de tokens en entrée, 0,2 million en sortie ; coût = 1,5 × entrée + 0,2 × sortie. À texte égal, les modèles Claude depuis la version 4.7 comptent environ 30 % de tokens de plus : Sonnet 5.5 approcherait 6,50 dollars, Opus 5.5 13 dollars. Le décompte de tokens varie selon l'éditeur et selon vos textes : lisez ces montants comme des ordres de grandeur.",
-      "caption_en": "List prices read on 11 November 2026, in dollars per million tokens, excluding tax, standard tier. Scenario: 500 requests a month, 1.5 million input tokens, 0.2 million output tokens; cost = 1.5 × input + 0.2 × output. For the same text, Claude models since version 4.7 count about 30% more tokens: Sonnet 5.5 would approach $6.50, Opus 5.5 $13. Mistral's token count on your texts is not measured here: only orders of magnitude are reliable.",
+      "caption_fr": "Prix de catalogue de novembre 2026 (décembre pour Claude), en dollars par million de tokens, hors taxes, tarif standard. Scénario : 500 demandes par mois, 1,5 million de tokens en entrée, 0,2 million en sortie, réflexion comprise ; coût = 1,5 × entrée + 0,2 × sortie. À texte égal, les modèles Claude depuis la version 4.7 comptent environ 30 % de tokens de plus : Sonnet 5.6 approcherait 6,50 dollars, Opus 5.6 13 dollars. Le décompte de tokens varie selon l'éditeur et selon vos textes : lisez ces montants comme des ordres de grandeur.",
+      "caption_en": "List prices from November 2026 (December for Claude), in dollars per million tokens, excluding tax, standard tier. Scenario: 500 requests a month, 1.5 million input tokens, 0.2 million output tokens, thinking included; cost = 1.5 × input + 0.2 × output. For the same text, Claude models since version 4.7 count about 30% more tokens: Sonnet 5.6 would approach $6.50, Opus 5.6 $13. Mistral's token count on your texts is not measured here: only orders of magnitude are reliable.",
       "columns_fr": [
         "Modèle",
         "Entrée",
@@ -435,13 +440,13 @@
           "0,25 $"
         ],
         [
-          "Claude Sonnet 5.5",
+          "Claude Sonnet 5.6",
           "2 $",
           "10 $",
           "5,00 $"
         ],
         [
-          "Claude Opus 5.5",
+          "Claude Opus 5.6",
           "4 $",
           "20 $",
           "10,00 $"
@@ -467,13 +472,13 @@
           "$0.25"
         ],
         [
-          "Claude Sonnet 5.5",
+          "Claude Sonnet 5.6",
           "$2",
           "$10",
           "$5.00"
         ],
         [
-          "Claude Opus 5.5",
+          "Claude Opus 5.6",
           "$4",
           "$20",
           "$10.00"
@@ -485,8 +490,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Quel modèle est le meilleur sur votre tâche ?</h2><p>Je ne publie aucun classement : ce que chaque éditeur dit de ses modèles est un positionnement commercial. Mistral AI décrit Mistral Small 4 comme un modèle qui réunit instruction, raisonnement et code, et Mistral Large 4 comme un modèle généraliste multimodal à poids ouverts (<a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de Mistral AI</a>). Anthropic décrit Claude Opus 5.5 pour le code et le travail de connaissance de longue durée, Claude Sonnet 5.5 comme le meilleur compromis entre vitesse et intelligence, Claude Haiku 5.5 pour le gros volume (<a href=\"https://platform.claude.com/docs/en/models/overview\" rel=\"noopener noreferrer\" target=\"_blank\">documentation d'Anthropic</a>).</p><p>Ce qui départage, c'est votre tâche, dans votre langue de travail. Prenez un échantillon de vos documents réels, faites traiter les mêmes par les deux modèles visés, et faites noter les résultats en aveugle par la personne qui fait cette tâche aujourd'hui. Le test coûte quelques heures. Il remplace tout classement publié, le mien compris.</p><p>Si la crainte est de s'enfermer dans un modèle, l'architecture compte autant que le choix. Les moteurs d'agent ouverts séparent l'agent du modèle : Hermes Agent se branche sur Nous Portal, OpenRouter, OpenAI ou un point d'accès personnalisé, et OpenClaw traite les modèles comme des plugins interchangeables, selon leurs dépôts GitHub. Changer de modèle ne change alors ni l'agent ni le jeu de test. Vérifiez sur la version installée que le modèle visé est pris en charge avant de vous engager. Les deux moteurs sont comparés dans <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent ou OpenClaw</a>.</p><p>Si votre contrainte est l'Europe ou l'auto-hébergement, nous cadrons le choix et l'<a href=\"/services/integration-mistral-ai\">intégration de Mistral AI</a>. Si l'enjeu est d'équiper vos équipes avec des connecteurs, des droits limités et des règles d'usage, c'est l'<a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p>",
-      "html_en": "<h2>What can be stated about quality by task, and what cannot?</h2><p>We have found no independent, dated measurement that ranks Mistral AI and Claude on SMB tasks, so we publish no ranking. What vendors say about their models is positioning, not measurement: Mistral AI describes Mistral Small 4 as a model unifying instruct, reasoning and coding, and Mistral Large 4 as an open-weight general-purpose multimodal model (<a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI documentation</a>); Anthropic describes Claude Opus 5.5 for long-running agentic coding and knowledge work, Claude Sonnet 5.5 as the best combination of speed and intelligence, Claude Haiku 5.5 for high-volume work (<a href=\"https://platform.claude.com/docs/en/models/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic documentation</a>).</p><p>What tells them apart is your task, in your working language. Take a sample of your real documents, have both target models process the same ones, and have the results scored blind by the person who does that task today. The test takes a few hours. It replaces any published ranking, ours included.</p><p>If the worry is getting locked into a model, architecture matters as much as the choice. Open agent engines separate the agent from the model: according to their repositories read on 24 October 2026, Hermes Agent connects to Nous Portal, OpenRouter, OpenAI or a custom endpoint, and OpenClaw treats models as interchangeable plugins. Changing the model then changes neither the agent nor the test set. Check on the installed version that the model you want is supported: we have not checked it for Mistral AI or for Claude. The two engines are compared in <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent or OpenClaw</a>.</p>"
+      "html_fr": "<h2>Quel modèle est le meilleur sur votre tâche ?</h2><p>Je ne publie aucun classement : ce que chaque éditeur dit de ses modèles est un positionnement commercial. Mistral AI décrit Mistral Small 4 comme un modèle qui réunit instruction, raisonnement et code, et Mistral Large 4 comme un modèle généraliste multimodal à poids ouverts (<a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de Mistral AI</a>). Anthropic décrit Claude Opus 5.6 pour le code et le travail de connaissance de longue durée, Claude Sonnet 5.6 comme le meilleur compromis entre vitesse et intelligence, Claude Haiku 5.5 pour le gros volume (<a href=\"https://platform.claude.com/docs/en/models/overview\" rel=\"noopener noreferrer\" target=\"_blank\">documentation d'Anthropic</a>).</p><p>Ce qui départage, c'est votre tâche, dans votre langue de travail. Prenez un échantillon de vos documents réels, faites traiter les mêmes par les deux modèles visés, et faites noter les résultats en aveugle par la personne qui fait cette tâche aujourd'hui. Le test coûte quelques heures. Il remplace tout classement publié, le mien compris.</p><p>Si la crainte est de s'enfermer dans un modèle, l'architecture compte autant que le choix. Les moteurs d'agent ouverts séparent l'agent du modèle : Hermes Agent se branche sur Nous Portal, OpenRouter, OpenAI ou un point d'accès personnalisé, et OpenClaw traite les modèles comme des plugins interchangeables, selon leurs dépôts GitHub. Changer de modèle ne change alors ni l'agent ni le jeu de test. Vérifiez sur la version installée que le modèle visé est pris en charge avant de vous engager. Les deux moteurs sont comparés dans <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent ou OpenClaw</a>.</p><p>Si votre contrainte est l'Europe ou l'auto-hébergement, nous cadrons le choix et l'<a href=\"/services/integration-mistral-ai\">intégration de Mistral AI</a>. Si l'enjeu est d'équiper vos équipes avec des connecteurs, des droits limités et des règles d'usage, c'est l'<a href=\"/services/integration-claude\">intégration de Claude en entreprise</a>.</p>",
+      "html_en": "<h2>What can be stated about quality by task, and what cannot?</h2><p>We have found no independent, dated measurement that ranks Mistral AI and Claude on SMB tasks, so we publish no ranking. What vendors say about their models is positioning, not measurement: Mistral AI describes Mistral Small 4 as a model unifying instruct, reasoning and coding, and Mistral Large 4 as an open-weight general-purpose multimodal model (<a href=\"https://docs.mistral.ai/getting-started/models/models_overview/\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI documentation</a>); Anthropic describes Claude Opus 5.6 for long-running agentic coding and knowledge work, Claude Sonnet 5.6 as the best combination of speed and intelligence, Claude Haiku 5.5 for high-volume work (<a href=\"https://platform.claude.com/docs/en/models/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic documentation</a>).</p><p>What tells them apart is your task, in your working language. Take a sample of your real documents, have both target models process the same ones, and have the results scored blind by the person who does that task today. The test takes a few hours. It replaces any published ranking, ours included.</p><p>If the worry is getting locked into a model, architecture matters as much as the choice. Open agent engines separate the agent from the model: according to their repositories read on 24 October 2026, Hermes Agent connects to Nous Portal, OpenRouter, OpenAI or a custom endpoint, and OpenClaw treats models as interchangeable plugins. Changing the model then changes neither the agent nor the test set. Check on the installed version that the model you want is supported: we have not checked it for Mistral AI or for Claude. The two engines are compared in <a href=\"/ressources/comparatifs/hermes-agent-vs-openclaw\">Hermes Agent or OpenClaw</a>.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -495,8 +500,8 @@
       "kicker_en": "§ Announced positioning",
       "heading_fr": "Ce que chaque éditeur annonce, tâche par tâche",
       "heading_en": "What each vendor announces, task by task",
-      "caption_fr": "Descriptions publiées par les éditeurs en novembre 2026 : ce sont des positionnements. Seule la ligne sur les documents scannés compare deux faits chiffrés.",
-      "caption_en": "Vendor descriptions, reread on 11 November 2026: these are positioning, not measurements. Only the row on scanned documents compares two verifiable facts.",
+      "caption_fr": "Descriptions publiées par les éditeurs en novembre et décembre 2026 : ce sont des positionnements. Seule la ligne sur les documents scannés compare deux faits chiffrés.",
+      "caption_en": "Vendor descriptions from November and December 2026: these are positioning, not measurements. Only the row on scanned documents compares two verifiable facts.",
       "columns_fr": [
         "Tâche",
         "Mistral AI",
@@ -516,12 +521,12 @@
         [
           "Rédaction et analyse courantes",
           "Mistral Large 4, annoncé généraliste et multimodal",
-          "Claude Sonnet 5.5, annoncé comme le meilleur compromis entre vitesse et intelligence"
+          "Claude Sonnet 5.6, annoncé comme le meilleur compromis entre vitesse et intelligence"
         ],
         [
           "Code et agents de longue durée",
           "Mistral Small 4, annoncé pour l'instruction, le raisonnement et le code ; Mistral Large 4 pour les tâches les plus lourdes",
-          "Claude Opus 5.5, annoncé pour le code et le travail de connaissance de longue durée"
+          "Claude Opus 5.6, annoncé pour le code et le travail de connaissance de longue durée"
         ],
         [
           "Documents scannés et PDF",
@@ -538,12 +543,12 @@
         [
           "Everyday writing and analysis",
           "Mistral Large 4, announced as general-purpose and multimodal",
-          "Claude Sonnet 5.5, announced as the best combination of speed and intelligence"
+          "Claude Sonnet 5.6, announced as the best combination of speed and intelligence"
         ],
         [
           "Code and long-running agents",
           "Mistral Small 4, announced for instruct, reasoning and coding; Mistral Large 4 for the heaviest tasks",
-          "Claude Opus 5.5, announced for long-running agentic coding and knowledge work"
+          "Claude Opus 5.6, announced for long-running agentic coding and knowledge work"
         ],
         [
           "Scanned documents and PDFs",
@@ -707,8 +712,8 @@
         {
           "q_fr": "Combien coûte Mistral AI par rapport à Claude ?",
           "q_en": "How much does Mistral AI cost compared with Claude?",
-          "a_fr": "Aux tarifs de novembre 2026, Vibe Team coûte 24,99 dollars par utilisateur et par mois, et Claude Team 20 dollars par siège en facturation annuelle ou 25 dollars en mensuelle, hors taxes. Côté API, Mistral Small 4 est à 0,15 et 0,60 dollar par million de tokens en entrée et en sortie, Claude Haiku 5.5 à 0,10 et 0,50, Mistral Large 4 à 0,70 et 2,10, Claude Sonnet 5.5 à 2 et 10. Les écarts se comptent en dollars par mois à 500 demandes : la facture du modèle pèse moins que le reste du projet.",
-          "a_en": "At the prices shown on 11 November 2026, Vibe Team costs $24.99 per user per month, and Claude Team $20 per seat on annual billing or $25 monthly, excluding tax. On the API, Mistral Small 4 is $0.15 and $0.60 per million input and output tokens, Claude Haiku 5.5 $0.10 and $0.50, Mistral Large 4 $0.70 and $2.10, Claude Sonnet 5.5 $2 and $10. At 500 requests the gaps are counted in dollars a month: the model bill weighs less than the rest of the project."
+          "a_fr": "Aux tarifs de fin 2026, Vibe Team coûte 24,99 dollars par utilisateur et par mois, et Claude Team 20 dollars par siège en facturation annuelle ou 25 dollars en mensuelle, hors taxes. Côté API, Mistral Small 4 est à 0,15 et 0,60 dollar par million de tokens en entrée et en sortie, Claude Haiku 5.5 à 0,10 et 0,50, Mistral Large 4 à 0,70 et 2,10, Claude Sonnet 5.6 à 2 et 10. Les écarts se comptent en dollars par mois à 500 demandes : la facture du modèle pèse moins que le reste du projet.",
+          "a_en": "At late 2026 prices, Vibe Team costs $24.99 per user per month, and Claude Team $20 per seat on annual billing or $25 monthly, excluding tax. On the API, Mistral Small 4 is $0.15 and $0.60 per million input and output tokens, Claude Haiku 5.5 $0.10 and $0.50, Mistral Large 4 $0.70 and $2.10, Claude Sonnet 5.6 $2 and $10. At 500 requests the gaps are counted in dollars a month: the model bill weighs less than the rest of the project."
         },
         {
           "q_fr": "Peut-on auto-héberger un modèle Mistral ?",
@@ -719,8 +724,8 @@
         {
           "q_fr": "Peut-on changer de modèle plus tard ?",
           "q_en": "Can we switch models later?",
-          "a_fr": "Oui, si le projet est construit pour. Gardez les consignes et un jeu de questions de test dans vos fichiers, branchez les outils par un standard ouvert quand il existe, et évitez de dépendre d'une fonction propre à un éditeur. Le cycle de vie des modèles compte : la page des modèles de Mistral AI liste Mistral Medium 3.1 retiré le 31 août 2026, tandis qu'Anthropic s'engage sur une date de retrait « pas avant » septembre 2027 pour Sonnet 5.5.",
-          "a_en": "Yes, if the project is built for it. Keep the instructions and a set of test questions in your files, connect tools through an open standard where one exists, and avoid depending on a vendor-specific feature. Model lifecycle matters: Mistral AI's models page lists Mistral Medium 3.1 retired on 31 August 2026, whereas Anthropic commits to a retirement date \"no sooner than\" September 2027 for Sonnet 5.5 (read on 15 October 2026)."
+          "a_fr": "Oui, si le projet est construit pour. Gardez les consignes et un jeu de questions de test dans vos fichiers, branchez les outils par un standard ouvert quand il existe, et évitez de dépendre d'une fonction propre à un éditeur. Le cycle de vie des modèles compte : la page des modèles de Mistral AI liste Mistral Medium 3.1 retiré le 31 août 2026, tandis qu'Anthropic s'engage sur une date de retrait « pas avant » le 21 décembre 2027 pour Sonnet 5.6.",
+          "a_en": "Yes, if the project is built for it. Keep the instructions and a set of test questions in your files, connect tools through an open standard where one exists, and avoid depending on a vendor-specific feature. Model lifecycle matters: Mistral AI's models page lists Mistral Medium 3.1 retired on 31 August 2026, whereas Anthropic commits to a retirement date \"no sooner than\" 21 December 2027 for Sonnet 5.6."
         },
         {
           "q_fr": "Le Chat de Mistral AI existe-t-il encore ?",
