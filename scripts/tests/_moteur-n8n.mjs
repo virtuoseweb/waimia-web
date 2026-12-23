@@ -5,7 +5,8 @@
  * extérieurs sont des doublures (Gmail, Slack, Google Sheets, RSS, HTTP, lecture de PDF) : aucun réseau.
  * Les règles reprises viennent du code source de n8n 3.7.4 : expression fermée au premier « }} », branche
  * la plus haute d'abord et jusqu'au bout (ordre v1), lien entre éléments (pairedItem), « Execute Once »,
- * « On Error », « Simplify » de Gmail, correspondance des colonnes de Google Sheets.
+ * « Always Output Data », « Retry On Fail », « On Error », « Loop Over Items », « Simplify » de Gmail,
+ * correspondance des colonnes de Google Sheets.
  * Un type de nœud ou un réglage inconnu lève une erreur : la doublure ne laisse rien passer en silence.
  * Limite : n8n n'est pas lancé. L'import dans l'éditeur et les vrais services ne sont pas éprouvés ici.
  */
@@ -15,6 +16,13 @@ import { join } from 'node:path';
 const AsyncFunction = Object.getPrototypeOf(async () => {}).constructor;
 const copie = (v) => (v === undefined ? undefined : JSON.parse(JSON.stringify(v)));
 const P = 'n8n-nodes-base.';
+/** Réglages de nœud que ce moteur suit ou peut ignorer sans fausser un test. */
+const REGLAGES = [
+  'id', 'name', 'type', 'typeVersion', 'position', 'parameters', 'credentials', 'webhookId',
+  'onError', 'executeOnce', 'alwaysOutputData', 'retryOnFail', 'maxTries', 'waitBetweenTries',
+];
+/** Lien direct vers l'élément d'origine, pour les tours de boucle. */
+const SOURCE = Symbol('source');
 
 export const charger = (dossier, slug) => JSON.parse(readFileSync(join(dossier, `${slug}.json`), 'utf8'));
 export const utiles = (modele) => modele.nodes.filter((n) => n.type !== `${P}stickyNote`);
@@ -111,7 +119,7 @@ function evaluer(valeur, contexte, fautives) {
  * @param o.flux        flux RSS, { url: [articles] }
  * @param o.http        doublure des appels HTTP : (requete) => ({ statut, corps }), ou lève (réseau coupé)
  * @param o.memoire     données statiques du workflow, gardées seulement si l'exécution réussit
- * @param o.panne       (noeud, parametres) => message d'erreur ou undefined, pour simuler un service en panne
+ * @param o.panne       (noeud, parametres) => message d'erreur ou undefined, pour simuler Gmail ou Sheets en panne
  */
 export async function executer(modele, o) {
   const maintenant = (o.maintenant ?? new Date()).getTime();
@@ -122,6 +130,7 @@ export async function executer(modele, o) {
   const journal = { effets: [], erreurs: [], fautives: [], executes: [], refuse: false };
   const sorties = new Map(); // nom du nœud → sorties de sa dernière exécution
   const origine = new WeakMap(); // élément → { noeud, parent }
+  const boucles = new Map(); // nom du nœud « Loop Over Items » → { reste, faits }
   const memoire = copie(o.memoire ?? {});
 
   /** Remonte le lien entre éléments jusqu'au nœud demandé, comme $('Nœud').item. */
@@ -150,6 +159,11 @@ export async function executer(modele, o) {
   const inconnus = (noeud, objet, connus) => {
     const autres = Object.keys(objet ?? {}).filter((k) => !connus.includes(k));
     if (autres.length) throw new Error(`Réglage non modélisé dans « ${noeud.name} » : ${autres.join(', ')}`);
+  };
+  /** Le nœud Gmail refuse une adresse sans « @ », y compris dans une liste séparée par des virgules. */
+  const verifierAdresses = (v) => {
+    const fautive = String(v ?? '').split(',').find((a) => !a.includes('@'));
+    if (fautive !== undefined) throw new Error(`Invalid email address : « ${fautive.trim()} »`);
   };
 
   /** Chaque nœud : (noeud, elements, lire, entrees) => sorties. `lire(i)` évalue les paramètres pour l'élément i. */
@@ -224,6 +238,22 @@ export async function executer(modele, o) {
       return [vrai, faux];
     },
 
+    /**
+     * Le premier appel fixe la liste. Les suivants ne lisent plus leur entrée que pour la sortie « done » :
+     * ils servent la suite de la liste, chaque élément restant lié à celui d'origine. Sortie 0 : « done », 1 : « loop ».
+     */
+    async splitInBatches(noeud, elements) {
+      inconnus(noeud, noeud.parameters, ['batchSize', 'options']);
+      inconnus(noeud, noeud.parameters.options, []);
+      const lier = (e) => ({ json: e.json, binary: e.binary, [SOURCE]: e });
+      const boucle = boucles.get(noeud.name);
+      if (boucle) boucle.faits.push(...elements.map(lier));
+      else boucles.set(noeud.name, { reste: [...elements], faits: [] });
+      const { reste, faits } = boucles.get(noeud.name);
+      const lot = reste.splice(0, noeud.parameters.batchSize ?? 1).map(lier);
+      return lot.length ? [[], lot] : [faits, []];
+    },
+
     async merge(noeud, _elements, _lire, entrees) {
       inconnus(noeud, noeud.parameters, ['mode', 'numberInputs']);
       if ((noeud.parameters.mode ?? 'append') !== 'append') throw new Error('Seul le mode Append est modélisé');
@@ -258,10 +288,12 @@ export async function executer(modele, o) {
         if (panne) throw new Error(panne);
         if (action === 'draft.create') {
           inconnus(noeud, p.options, ['sendTo', 'threadId']);
+          if (p.options.sendTo) verifierAdresses(p.options.sendTo); // une case vide donne un brouillon sans destinataire
           effet(noeud, 'brouillon', { a: p.options.sendTo, objet: p.subject, texte: p.message, fil: p.options.threadId, format: p.emailType ?? 'text' });
           out.push({ json: { id: 'r-1', message: { id: 'b-1', threadId: p.options.threadId, labelIds: ['DRAFT'] } }, pairedItem: { item: i } });
         } else if (action === 'message.send') {
           inconnus(noeud, p.options, ['appendAttribution']);
+          verifierAdresses(p.sendTo);
           effet(noeud, 'envoi', { a: p.sendTo, objet: p.subject, texte: p.message, format: p.emailType ?? 'html' });
           out.push({ json: { id: 'e-1', labelIds: ['SENT'] }, pairedItem: { item: i } });
         } else if (action === 'thread.get') {
@@ -287,6 +319,10 @@ export async function executer(modele, o) {
     },
 
     async googleSheets(noeud, elements, lire) {
+      // Toutes les lignes d'une mise à jour partent dans un seul appel : en panne, aucune n'est écrite.
+      const panne = o.panne?.(noeud, lire(0));
+      if (panne && noeud.onError === 'continueRegularOutput') return [[{ json: { error: panne } }]];
+      if (panne) throw new Error(panne);
       const out = [];
       for (const [i, e] of elements.entries()) {
         const p = lire(i);
@@ -339,14 +375,14 @@ export async function executer(modele, o) {
     for (const liste of sorties1) {
       liste.forEach((e, i) => {
         const nEntree = entrees[0]?.length ?? 0;
-        let lien = e.pairedItem;
+        let lien = Array.isArray(e.pairedItem) ? (e.pairedItem.length === 1 ? e.pairedItem[0] : {}) : e.pairedItem;
         if (lien === undefined && entrees.length === 1) {
           if (nEntree === 1) lien = { item: 0 };
           else if (sorties1.length === 1 && liste.length === nEntree) lien = { item: i };
           else if (sorties1.length === 1 && liste.length === 1) lien = { item: 0 };
         }
         const { item, input = 0 } = typeof lien === 'number' ? { item: lien } : (lien ?? {});
-        origine.set(e, { noeud: noeud.name, parent: item === undefined ? undefined : entrees[input]?.[item] });
+        origine.set(e, { noeud: noeud.name, parent: e[SOURCE] ?? (item === undefined ? undefined : entrees[input]?.[item]) });
       });
     }
     sorties.set(noeud.name, sorties1);
@@ -394,17 +430,33 @@ export async function executer(modele, o) {
     elements.forEach((e, i) => { e.pairedItem = { item: i }; }); // n8n numérote les éléments à l'entrée du nœud
     const type = TYPES[noeud.type.slice(P.length)];
     if (!type) throw new Error(`Type de nœud non modélisé : ${noeud.type}`);
+    inconnus(noeud, noeud, REGLAGES);
     const lire = (i) => evaluer(noeud.parameters, contexte(elements[i]), journal.fautives);
     journal.executes.push(noeud.name);
-    try {
-      const resultat = (await type(noeud, elements, lire, entrees)).map((l) => l.map((e) => ({ ...e, json: copie(e.json) })));
-      poser(noeud, resultat, entrees);
-      suivre(noeud.name, resultat);
-    } catch (e) {
-      if (/non modélisé|^Test :/.test(e.message)) throw e;
-      journal.erreurs.push({ noeud: noeud.name, message: e.message });
+    // « Retry On Fail » : 2 à 5 essais. n8n réessaie aussi quand le premier élément rendu porte une erreur.
+    const essais = noeud.retryOnFail ? Math.min(5, Math.max(2, noeud.maxTries || 3)) : 1;
+    let brut;
+    let echec;
+    for (let essai = 1; essai <= essais; essai++) {
+      echec = undefined;
+      try {
+        brut = await type(noeud, elements, lire, entrees);
+        if (!brut[0]?.[0]?.json.error) break;
+      } catch (e) {
+        if (/non modélisé|^Test :/.test(e.message)) throw e;
+        echec = e;
+      }
+    }
+    if (echec) {
+      if (noeud.onError) throw new Error(`« On Error » non modélisé pour « ${noeud.name} » : ${echec.message}`);
+      journal.erreurs.push({ noeud: noeud.name, message: echec.message });
       break; // « Stop Workflow » : tout s'arrête, y compris les branches qui restaient
     }
+    // « Always Output Data » : sans aucune donnée, la première sortie rend un élément vide.
+    if (noeud.alwaysOutputData && !brut.some((l) => l.length)) brut = [[{ json: {}, pairedItem: elements.map((_e, item) => ({ item })) }]];
+    const resultat = brut.map((l) => l.map((e) => ({ ...e, json: copie(e.json) })));
+    poser(noeud, resultat, entrees);
+    suivre(noeud.name, resultat);
   }
   // n8n n'enregistre les données statiques que si l'exécution réussit.
   return { ...journal, memoire: journal.erreurs.length ? copie(o.memoire ?? {}) : copie(memoire) };

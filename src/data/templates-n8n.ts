@@ -41,7 +41,7 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     declencheur: 'Du lundi au vendredi à 9 h',
     probleme:
       "Un devis resté sans réponse se perd dans une boîte de réception : le client n'a pas dit non, il n'a pas répondu. Le workflow prépare un brouillon de relance à J+3 puis à J+7, s'arrête quand le client a répondu et signale le devis à appeler après la deuxième relance.",
-    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'Gmail (Get a thread)', 'IF', 'Gmail (Create a draft)', 'Google Sheets (Update)'],
+    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'Gmail (Get a thread)', 'IF', 'Loop Over Items', 'Gmail (Create a draft)', 'Google Sheets (Update)'],
     prerequis: [
       'Un compte Gmail',
       'Une feuille avec un onglet « Devis » et ces colonnes : numero, email, objet_devis, date_envoi, statut, relances, fil_gmail',
@@ -49,7 +49,7 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
       'Des dates écrites JJ/MM/AAAA ou AAAA-MM-JJ',
     ],
     lie: { href: '/blog/automatiser-relance-devis-n8n', label: 'Automatiser la relance de devis avec n8n, pas à pas' },
-    erreurs: "Ce modèle n'appelle pas Claude : le texte de relance est un gabarit à réécrire. Un message reçu dans le fil après l'envoi du devis arrête les relances, même une réponse automatique d'absence ; vos propres messages ne comptent pas. Une date illisible, un numéro en double ou un fil introuvable est signalé dans la colonne « probleme » de la feuille. La relance est comptée dès que son brouillon est créé, et les jours fériés ne sont pas exclus. Une relance automatique qui échoue sans prévenir est pire que pas de relance, donc branchez le workflow d'erreur avant de publier.",
+    erreurs: "Ce modèle n'appelle pas Claude : le texte de relance est un gabarit à réécrire. Un message reçu dans le fil après l'envoi du devis arrête les relances, même une réponse automatique d'absence ; vos propres messages ne comptent pas. Une date illisible, une adresse absente ou sans « @ », un numéro en double ou un fil introuvable est signalé dans la colonne « probleme » de la feuille. Chaque relance est comptée dès que son brouillon est créé, avant de passer à la suivante : si le workflow s'arrête en route, un seul brouillon peut se retrouver en double. Une ligne que Gmail refuse arrête le workflow et bloque la suite tant qu'elle n'est pas corrigée. Les jours fériés ne sont pas exclus. Si la feuille est vide, le workflow s'arrête avec une erreur. Une relance automatique qui échoue sans prévenir est pire que pas de relance, donc branchez le workflow d'erreur avant de publier.",
   },
   {
     slug: 'relance-factures-impayees',
@@ -57,7 +57,7 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     declencheur: 'Chaque lundi à 8 h',
     probleme:
       "Les factures échues se relancent quand quelqu'un y pense, et le ton change d'une personne à l'autre. Le workflow repère les retards, écarte les dossiers en litige, fait rédiger un brouillon par Claude selon le palier (1 jour, 15 jours, 30 jours) et le laisse dans Gmail pour relecture.",
-    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'IF', 'HTTP Request (API Anthropic)', 'Gmail (Create a draft)', 'Google Sheets (Update)'],
+    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'IF', 'HTTP Request (API Anthropic)', 'Loop Over Items', 'Gmail (Create a draft)', 'Google Sheets (Update)'],
     prerequis: [
       'Un compte Gmail',
       "Une clé d'API Anthropic",
@@ -65,7 +65,7 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
       'Des dates écrites JJ/MM/AAAA ou AAAA-MM-JJ',
     ],
     lie: { href: '/blog/relance-factures-impayees-automatique-pme', label: 'Relancer les factures impayées automatiquement' },
-    erreurs: "Le calendrier et l'arrêt restent des règles dans le nœud Code. Toute mention dans la colonne « litige », sauf « non », bloque la relance. Si Claude ne rédige pas, le motif va dans la colonne « probleme » et la facture repasse le lundi suivant. Le litige, le gros compte et la mise en demeure restent à une personne : le modèle ne fait que rédiger.",
+    erreurs: "Le calendrier et l'arrêt restent des règles dans le nœud Code. Toute mention dans la colonne « litige », sauf « non », bloque la relance. Si Claude ne rédige pas, le motif va dans la colonne « probleme » et la facture repasse le lundi suivant. Une échéance illisible, une adresse absente ou sans « @ » et un numéro en double y sont signalés aussi. Chaque relance est comptée dès que son brouillon est créé, avant de passer à la suivante : si le workflow s'arrête en route, un seul brouillon peut se retrouver en double. Une ligne que Gmail refuse arrête le workflow et bloque la suite tant qu'elle n'est pas corrigée. Si la feuille est vide, le workflow s'arrête avec une erreur. Le litige, le gros compte et la mise en demeure restent à une personne : le modèle ne fait que rédiger.",
   },
   {
     slug: 'saisie-factures-fournisseurs',
@@ -111,14 +111,14 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     declencheur: 'Chaque lundi à 8 h',
     probleme:
       "Le point de lundi commence par quelqu'un qui recopie des chiffres dans un message. Le workflow lit votre feuille d'indicateurs, compare à la semaine précédente, fait commenter l'écart par Claude en trois phrases et poste le tout dans un canal Slack.",
-    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'HTTP Request (API Anthropic)', 'Slack'],
+    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'IF', 'HTTP Request (API Anthropic)', 'Slack'],
     prerequis: [
       'Une feuille avec un onglet « KPI » : une ligne par semaine, une colonne « semaine » avec une date (JJ/MM/AAAA ou AAAA-MM-JJ), puis une colonne par indicateur',
       "Une clé d'API Anthropic",
       'Un espace Slack et un canal',
     ],
     lie: { href: '/ressources/guides/roi-automatisation', label: "Guide du ROI d'une automatisation" },
-    erreurs: "Les écarts sont calculés dans le nœud Code, pas par Claude, qui ne fait que les commenter. Si Claude ne répond pas, les chiffres partent sans commentaire. Si la feuille est vide, le workflow s'arrête sans rien poster ; si une date est illisible, il s'arrête et dit laquelle.",
+    erreurs: "Les écarts sont calculés dans le nœud Code, pas par Claude, qui ne fait que les commenter. Si Claude ne répond pas, les chiffres partent sans commentaire. Si la feuille est vide, un message Slack le dit ; si une date est illisible, le workflow s'arrête et dit laquelle.",
   },
   {
     slug: 'onboarding-salarie',
@@ -151,7 +151,7 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
       'Un espace Slack',
     ],
     lie: { href: '/cas-usages/support-sav', label: 'Automatisation du service client : par où commencer' },
-    erreurs: "Le workflow prépare un brouillon, il n'envoie rien. Claude lit vos fiches dans l'ordre, jusqu'à 100 000 caractères ; si la base est plus longue et que la réponse manque, l'alerte Slack dit combien de fiches ont été lues. Tant qu'une personne relit et envoie, le client parle à une personne ; si vous le faites répondre seul, la transparence sur l'IA devient une obligation.",
+    erreurs: "Le workflow prépare un brouillon, il n'envoie rien. Claude lit vos fiches dans l'ordre, jusqu'à 100 000 caractères ; si la base est plus longue et que la réponse manque, l'alerte Slack dit combien de fiches ont été lues. Si la base est vide ou inaccessible, chaque message est signalé sur Slack avec ce motif, sans passer par Claude. Tant qu'une personne relit et envoie, le client parle à une personne ; si vous le faites répondre seul, la transparence sur l'IA devient une obligation.",
   },
   {
     slug: 'publication-linkedin-relecture',
@@ -159,16 +159,19 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     declencheur: 'Chaque lundi à 9 h',
     probleme:
       "Les idées de posts dorment dans un tableur faute de temps pour les rédiger. Le workflow prend la première idée, fait écrire un brouillon par Claude à partir des faits que vous fournissez, le range « à relire » et prévient la personne qui relit.",
-    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'HTTP Request (API Anthropic)', 'Google Sheets (Update)', 'Slack'],
+    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'IF', 'HTTP Request (API Anthropic)', 'Google Sheets (Update)', 'Slack'],
     prerequis: ['Une feuille avec un onglet « Idees » et ces colonnes : id, idee, faits, statut', "Une clé d'API Anthropic", 'Un espace Slack'],
     lie: { href: '/services/automatisation-n8n', label: 'Agence n8n' },
-    erreurs: "Le modèle ne publie rien : la publication reste un geste humain après la relecture. Claude a pour consigne d'écrire les faits manquants entre crochets, sans les inventer. S'il ne rédige pas, Slack donne le motif et l'idée repasse le lundi suivant.",
+    erreurs: "Le modèle ne publie rien : la publication reste un geste humain après la relecture. Claude a pour consigne d'écrire les faits manquants entre crochets, sans les inventer. S'il ne rédige pas, Slack donne le motif et l'idée repasse le lundi suivant. Quand il n'y a plus d'idée à rédiger, Slack le dit aussi.",
   },
 ];
 
 export const TEMPLATES_N8N_SOURCES: { name: string; url: string }[] = [
   { name: 'Documentation n8n, exporter et importer des workflows, lue le 23 décembre 2026', url: 'https://docs.n8n.io/build/manage-workflows/export-and-import' },
   { name: "Documentation n8n, réglages d'un workflow (fuseau horaire, workflow d'erreur), lue le 23 décembre 2026", url: 'https://docs.n8n.io/build/manage-workflows/configure-workflow-settings' },
+  { name: "Documentation n8n, réglages d'un nœud, lue le 23 décembre 2026", url: 'https://docs.n8n.io/build/understand-workflows/workflow-components/work-with-nodes' },
+  { name: 'Documentation n8n, relancer une exécution en échec, lue le 23 décembre 2026', url: 'https://docs.n8n.io/build/understand-workflows/understand-executions/view-all-executions' },
+  { name: 'Documentation n8n, nœud Loop Over Items, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.splitinbatches' },
   { name: 'Documentation n8n, nœud HTTP Request, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest' },
   { name: 'Documentation n8n, nœud Schedule Trigger, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger' },
   { name: 'Documentation n8n, nœud Webhook, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook' },
@@ -218,7 +221,8 @@ export const templatesIntroHtml = fr(
       "Une réponse de Claude coupée, refusée ou illisible n'est jamais utilisée : le workflow en donne le motif, dans votre feuille, sur Slack ou par e-mail.",
       "L'import ne reprend ni le fuseau horaire ni le nom des identifiants. Dans les réglages du workflow (Settings), mettez Timezone sur Europe/Paris, sinon les heures suivent le fuseau de votre n8n. Vérifiez aussi l'identifiant choisi dans chaque nœud.",
       "Les deux modèles qui partent d'un formulaire exigent un en-tête secret. Il doit venir de votre serveur ou de votre outil de formulaire, jamais du code d'une page web, où tout le monde peut le lire. Donnez au Webhook son propre identifiant : à l'import, n8n peut y mettre votre clé Anthropic.",
-      "Trois modèles mettent à jour une feuille (devis, factures impayées, LinkedIn). Après avoir choisi la vôtre, vérifiez le champ Column to Match On : n8n peut l'avoir vidé.",
+      "Trois modèles mettent à jour une feuille (devis, factures impayées, LinkedIn). Après avoir choisi la vôtre, vérifiez le champ Column to Match On de chaque nœud qui y écrit : n8n peut l'avoir vidé.",
+      "Trois modèles partent d'un e-mail (tri, factures fournisseurs, SAV) et ne lisent chaque message qu'une fois. Si une erreur arrête l'un d'eux, relancez l'exécution depuis l'onglet Executions (« Retry execution »). L'étape en échec recommence alors pour tous les messages relevés en même temps : supprimez d'abord les brouillons qu'elle a déjà créés.",
       "Aucun modèle n'envoie de message tout seul à un client : ils préparent des brouillons ou alertent une personne. Ce qui part seul va à votre équipe : l'e-mail de veille et les messages Slack.",
     ]),
     `<p>Pour installer n8n lui-même, voyez <a href="/ressources/guides/installer-n8n">installer n8n avec Docker</a> ; pour comprendre l'outil, <a href="/blog/n8n-c-est-quoi">n8n, c'est quoi</a>.</p>`,
