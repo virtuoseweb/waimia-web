@@ -1,10 +1,14 @@
 /**
  * API · POST /api/contact
- * Form contact → 2 emails (client confirmation + équipe alert).
+ * Form contact → 2 emails (client confirmation + équipe alert). La demande est reçue dès que
+ * l'alerte à l'équipe est partie : rien d'autre (accusé, audience, lettre) ne la fait échouer.
  */
 import type { APIRoute } from "astro";
 import { sendEmail, EMAIL_INTERNAL_TO, emitEvent } from "../../lib/resend";
 import { upsertSubscriber } from "../../lib/mailerlite";
+import { sendLettreAlert } from "../../lib/lettre-alert";
+import { maskEmail } from "../../lib/mask-email";
+import { answerForm } from "../../lib/native-form";
 import ContactConfirmation from "../../lib/emails/ContactConfirmation";
 import InternalLeadAlert, { internalLeadSubject } from "../../lib/emails/InternalLeadAlert";
 import { z } from "zod";
@@ -38,6 +42,7 @@ const MSGS = {
     too_many_requests: "Trop de tentatives. Veuillez patienter.",
     invalid_body: "Corps de la requête invalide.",
     not_configured: `Le formulaire est indisponible pour le moment. Écrivez-nous à ${SITE.email}.`,
+    received: "Votre message est bien arrivé. Nous vous répondons par e-mail, sous 24 h ouvrées.",
   },
   en: {
     missing_email: "Missing or invalid email.",
@@ -48,6 +53,7 @@ const MSGS = {
     too_many_requests: "Too many attempts. Please wait.",
     invalid_body: "Invalid request body.",
     not_configured: `The form is unavailable right now. Write to ${SITE.email}.`,
+    received: "Your message has arrived. We will reply by email within 24 business hours.",
   },
 } as const;
 
@@ -87,11 +93,7 @@ const ContactSchema = z.object({
   source: LeadSourceSchema,
 });
 
-// Bug @astrojs/vercel@10 adapter : `export const POST` exclu du bundle SSR
-// monorepo. Workaround validé empiriquement : utiliser `ALL` + dispatch
-// méthode interne. Cf docs/known-issues.md #1. Reverser en POST direct
-// quand le bug upstream sera fixé.
-export const ALL: APIRoute = async ({ request }) => {
+const handle = async (request: Request): Promise<Response> => {
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS_HEADERS });
   if (request.method !== "POST") {
     return new Response(null, { status: 405, headers: { Allow: "POST" } });
@@ -115,20 +117,22 @@ export const ALL: APIRoute = async ({ request }) => {
     return Response.json({ ok: false, error: msg("invalid_body") }, { status: 400, headers: CORS_HEADERS });
   }
 
+  const rawLang: Lang = (rawPayload as Record<string, unknown> | null)?.lang === "en" ? "en" : "fr";
+
   // Anti-robots (champ piège `website`, soumission trop rapide ou sans horodatage `_t`) : faux
   // succès, AVANT toute validation et tout e-mail au visiteur. La demande part quand même à
-  // l'équipe, marquée [Suspect] : une vraie personne n'est jamais perdue en silence.
+  // l'équipe, marquée [Suspect] : une vraie personne n'est jamais perdue en silence. Si cette alerte
+  // ne part pas, la demande n'est nulle part : on répond une erreur.
   if (isBotSubmission(rawPayload) || !hasTiming(rawPayload)) {
-    await sendSuspectAlert("contact", rawPayload);
-    return Response.json({ ok: true }, { status: 200, headers: CORS_HEADERS });
+    if (await sendSuspectAlert("contact", rawPayload)) return Response.json({ ok: true }, { status: 200, headers: CORS_HEADERS });
+    return Response.json({ ok: false, code: "send_failed", error: msg("send_failed", rawLang) }, { status: 500, headers: CORS_HEADERS });
   }
 
   const parsed = ContactSchema.safeParse(rawPayload);
   if (!parsed.success) {
-    const rawLang = (rawPayload as Record<string, string>).lang === "en" ? "en" : "fr";
     const fields = [...new Set(parsed.error.issues.map((i) => String(i.path[0])))];
     return Response.json(
-      { ok: false, code: "invalid_fields", fields, error: msg("missing_fields", rawLang as Lang) },
+      { ok: false, code: "invalid_fields", fields, error: msg("missing_fields", rawLang) },
       { status: 400, headers: CORS_HEADERS },
     );
   }
@@ -152,34 +156,26 @@ export const ALL: APIRoute = async ({ request }) => {
   }
   const firstName = name?.split(" ")[0] ?? undefined;
   try {
-    const [, internal] = await Promise.all([
-      sendEmail({
-        to: email,
-        subject: "Votre message est arrivé · Waimia",
-        html: ContactConfirmation({ firstName, brief }),
-        tags: [{ name: "event", value: "contact_submitted" }],
-        replyTo: EMAIL_INTERNAL_TO,
+    // L'équipe d'abord : le visiteur ne reçoit un accusé que si sa demande est arrivée.
+    const internal = await sendEmail({
+      to: EMAIL_INTERNAL_TO,
+      subject: internalLeadSubject(subject ? `contact ${subject}` : "contact", email),
+      replyTo: email,
+      html: InternalLeadAlert({
+        source: "contact",
+        email,
+        company,
+        role,
+        brief,
+        details,
+        tags: [subject, offer].filter((t): t is string => Boolean(t)),
       }),
-      sendEmail({
-        to: EMAIL_INTERNAL_TO,
-        subject: internalLeadSubject(subject ? `contact ${subject}` : "contact", email),
-        replyTo: email,
-        html: InternalLeadAlert({
-          source: "contact",
-          email,
-          company,
-          role,
-          brief,
-          details,
-          tags: [subject, offer].filter((t): t is string => Boolean(t)),
-        }),
-        tags: [
-          { name: "event", value: "contact_submitted" },
-          { name: "kind", value: "internal" },
-          leadCanalTag(source),
-        ],
-      }),
-    ]);
+      tags: [
+        { name: "event", value: "contact_submitted" },
+        { name: "kind", value: "internal" },
+        leadCanalTag(source),
+      ],
+    });
     // Pas de clé d'envoi : la demande n'a atteint personne. On le dit, pas de faux succès.
     if (internal.skipped) {
       console.error("[api/contact] RESEND_API_KEY absente : demande non transmise");
@@ -188,13 +184,23 @@ export const ALL: APIRoute = async ({ request }) => {
         { status: 503, headers: CORS_HEADERS },
       );
     }
+    // L'équipe a la demande : un accusé refusé au visiteur ne la fait pas passer pour perdue.
+    try {
+      await sendEmail({
+        to: email,
+        subject: "Votre message est arrivé · Waimia",
+        html: ContactConfirmation({ firstName, brief }),
+        tags: [{ name: "event", value: "contact_submitted" }],
+        replyTo: EMAIL_INTERNAL_TO,
+      });
+    } catch (err) {
+      console.error(`[api/contact] accusé non envoyé au visiteur (${maskEmail(email)})`, err);
+    }
     // Audience et lettre : UNIQUEMENT si la case a été cochée. La demande est déjà partie : un échec
-    // ici se lit dans le journal, il ne la fait jamais passer pour perdue.
+    // ici ne la fait jamais passer pour perdue. L'équipe reçoit l'adresse à inscrire à la main.
     if (optIn) {
-      await Promise.all([
-        emitEvent("contact_submitted", { email, firstName, ...leadAttribution(source) }).catch((err) =>
-          console.error("[api/contact] audience non mise à jour", err),
-        ),
+      const [, subscriber] = await Promise.all([
+        emitEvent("contact_submitted", { email, firstName, ...leadAttribution(source) }),
         upsertSubscriber({
           email,
           name: firstName,
@@ -206,12 +212,21 @@ export const ALL: APIRoute = async ({ request }) => {
           groups: ["114701253078942792"],
         }),
       ]);
+      if (!subscriber.ok) await sendLettreAlert({ email, firstName, origin: "formulaire de contact", reason: subscriber.reason });
     }
-    const maskedEmail = email.replace(/(?<=.{3}).(?=.*@)/g, "*");
-    console.log(JSON.stringify({ ts: new Date().toISOString(), action: "contact_submitted", ...leadSourceLog(source, page), ip, email: maskedEmail }));
+    console.log(JSON.stringify({ ts: new Date().toISOString(), action: "contact_submitted", ...leadSourceLog(source, page), ip, email: maskEmail(email) }));
     return Response.json({ ok: true, redirect: "/bienvenue/contact" }, { status: 200, headers: CORS_HEADERS });
   } catch (err) {
     console.error("[api/contact] error", err);
     return Response.json({ ok: false, error: msg("send_failed", lang) }, { status: 500, headers: CORS_HEADERS });
   }
 };
+
+// Bug @astrojs/vercel@10 adapter : `export const POST` exclu du bundle SSR
+// monorepo. Workaround validé empiriquement : utiliser `ALL` + dispatch
+// méthode interne. Cf docs/known-issues.md #1. Reverser en POST direct
+// quand le bug upstream sera fixé.
+// Sans JavaScript, la demande part en [Suspect], donc sans accusé : le visiteur lit une phrase exacte,
+// pas la page de remerciement qui annonce un e-mail.
+export const ALL: APIRoute = ({ request }) =>
+  answerForm(request, handle, (body, lang) => (body.redirect ? { redirect: body.redirect } : { message: msg("received", lang) }));

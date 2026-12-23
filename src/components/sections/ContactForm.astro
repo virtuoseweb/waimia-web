@@ -46,8 +46,9 @@ const details = data.details ?? [];
       )}
     </div>
 
-    <form class="contact-form__form" action={action} method="post" novalidate data-cf-form>
+    <form class="contact-form__form" action={action} method="post" novalidate data-cf-form data-astro-reload>
       <FormGuard />
+      <input type="hidden" name="lang" value={lang} />
       <div class="contact-form__field">
         <label for="cf-name">{nameLabel}</label>
         <input id="cf-name" name="name" type="text" autocomplete="name" required class="contact-form__input" aria-describedby="cf-error" />
@@ -72,7 +73,7 @@ const details = data.details ?? [];
       <button type="submit" class="contact-form__btn" data-mag="0.15">{submit}</button>
       {hint && <p class="contact-form__hint u-hint-mono">{hint}</p>}
       <p class="contact-form__confirm" aria-live="polite" hidden data-cf-confirm>
-        {isFr ? '✓ Message envoyé. On revient vers vous sous 24h.' : '✓ Message sent. We reply within 24h.'}
+        {isFr ? '✓ Message envoyé. On revient vers vous sous 24 h ouvrées.' : '✓ Message sent. We reply within 24 business hours.'}
       </p>
     </form>
   </div>

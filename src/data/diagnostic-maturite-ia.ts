@@ -193,9 +193,17 @@ export interface DiagLevel {
   name: string;
   reading: string;
   next: string;
+  /** Titre de la proposition d'audit, quand celui d'AUDIT_NEXT contredirait `next`. */
+  auditTitle?: string;
   /** Niveau qui dit de se passer d'audit : la page, le PDF et les e-mails proposent CONTACT_NEXT à la place. */
   noAudit?: true;
 }
+
+/** Proposition d'audit sous le résultat, à l'écran et dans le PDF. */
+export const AUDIT_NEXT = {
+  title: 'Passer du niveau au premier chantier',
+  body: "L'audit IA reprend ces réponses et descend au niveau des tâches : 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.",
+};
 
 export const CONTACT_NEXT = {
   title: 'Un sujet précis bloque ?',
@@ -209,6 +217,7 @@ export const levels: DiagLevel[] = [
     level: 1, min: 0, max: 6, name: 'Exploration',
     reading: "Curiosité sans passage à l'action. Pas d'outil utilisé régulièrement, des données et des process peu formalisés.",
     next: "Ne lancez pas de projet IA maintenant. Écrivez vos tâches récurrentes, centralisez les données clients, et testez un assistant sur un seul métier.",
+    auditTitle: 'Écrire vos tâches avec nous, sans lancer de projet',
   },
   {
     level: 2, min: 7, max: 13, name: 'Expérimentation',

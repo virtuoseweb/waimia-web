@@ -15,7 +15,7 @@
 // le résultat reçoit le focus et son titre est annoncé.
 import './form.css';
 import LeadCaptureBand from '../../../../sections/lead-capture-band/Component.astro';
-import { CONTACT_NEXT, dimensions, levels, MAX_SCORE, QUESTION_COUNT } from '../../../../data/diagnostic-maturite-ia';
+import { AUDIT_NEXT, CONTACT_NEXT, dimensions, levels, MAX_SCORE, QUESTION_COUNT } from '../../../../data/diagnostic-maturite-ia';
 import { AUDIT_BOOKING_HREF, AUDIT_PAGE_HREF, AUDIT_BOOKING_LABEL, CONTACT_MESSAGE_HREF } from '../../../../data/conversion';
 
 let n = 0;
@@ -103,8 +103,8 @@ let n = 0;
 
       <div class="md-res-cta" data-md-cta="audit">
         <div>
-          <p class="md-res-cta-t">Passer du niveau au premier chantier</p>
-          <p class="md-res-cta-b">L'audit IA reprend ces réponses et descend au niveau des tâches : 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.</p>
+          <p class="md-res-cta-t" data-md-audit-title>{AUDIT_NEXT.title}</p>
+          <p class="md-res-cta-b">{AUDIT_NEXT.body}</p>
         </div>
         <div class="md-res-cta-btns">
           <a class="btn btn-primary btn-lg" href={AUDIT_BOOKING_HREF}>{AUDIT_BOOKING_LABEL.fr}</a>
@@ -136,6 +136,7 @@ let n = 0;
   // Calcul : src/lib/lead-tools (source unique, partagée avec l'API, le PDF et les e-mails).
   // Script traité (module) et non `is:inline` : il importe computeDiagnostic.
   import { computeDiagnostic, DIAGNOSTIC_QUESTION_IDS, type DiagnosticAnswers, type DiagnosticResult } from '../../../../lib/lead-tools/diagnostic';
+  import { AUDIT_NEXT } from '../../../../data/diagnostic-maturite-ia';
 
   const KEY = 'waimia:diagnostic-maturite-ia:v1';
   const ids = DIAGNOSTIC_QUESTION_IDS;
@@ -209,6 +210,7 @@ let n = 0;
         link.appendChild(a); link.hidden = false;
       } else link.hidden = true;
       root.querySelector('[data-md-order]')!.textContent = r.order;
+      root.querySelector('[data-md-audit-title]')!.textContent = r.level.auditTitle ?? AUDIT_NEXT.title;
       const cta = r.level.noAudit ? 'contact' : 'audit';
       root.querySelectorAll<HTMLElement>('[data-md-cta]').forEach((el) => { el.hidden = el.dataset.mdCta !== cta; });
     }

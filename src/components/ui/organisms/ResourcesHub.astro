@@ -253,7 +253,7 @@ const listTitle = activeKind
           Notes longues, cas concrets, recettes pratiques. Désabonnement en 1 clic, RGPD-compliant.
         </p>
       </div>
-      <form class="hub-nl-form" method="POST" action="/api/newsletter" data-newsletter-form novalidate>
+      <form class="hub-nl-form" method="POST" action="/api/newsletter" data-newsletter-form novalidate data-astro-reload>
         <FormGuard />
         <input type="hidden" name="lang" value={lang} />
         <label for="nl-email" class="sr-only">Email professionnel</label>
@@ -261,6 +261,7 @@ const listTitle = activeKind
         <Button as="button" type="submit" variant="primary" size="md">S'abonner →</Button>
         <p class="form-error-global" role="alert" aria-live="assertive" hidden data-newsletter-error></p>
       </form>
+      <p class="hub-nl-confirm" role="status" hidden data-newsletter-confirm></p>
       <p class="nl-hint" id="nl-hint">
         <Bi fr="Sans spam · Désinscription en 1 clic" en="No spam · Unsubscribe anytime" />
         {' · '}
@@ -778,6 +779,8 @@ const listTitle = activeKind
     margin: 0;
   }
 
+  .hub-nl-confirm { margin: 0; font-size: var(--text-body); line-height: var(--leading-body); }
+
   @media (max-width: 800px) {
     .hub-nl-wrap { grid-template-columns: 1fr; }
   }
@@ -795,6 +798,7 @@ const listTitle = activeKind
     var lang = langInput ? langInput.value : 'fr';
     var emailInput = form.querySelector('input[name="email"]');
     var errorEl = form.querySelector('[data-newsletter-error]');
+    var confirmEl = form.parentElement.querySelector('[data-newsletter-confirm]');
     var btn = form.querySelector('button[type="submit"]');
 
     function showError(msg) {
@@ -833,7 +837,12 @@ const listTitle = activeKind
         var data = await res.json();
         if (data.ok) {
           document.cookie = 'waimia_newsletter_signed=true; path=/; max-age=31536000; SameSite=Lax';
-          if (data.redirect) {
+          if (data.message) {
+            // Pas encore inscrite, ou bienvenue non partie : le serveur donne la phrase exacte.
+            form.style.display = 'none';
+            confirmEl.textContent = data.message;
+            confirmEl.removeAttribute('hidden');
+          } else if (data.redirect) {
             window.location.href = data.redirect;
           }
         } else {

@@ -297,9 +297,9 @@ const T = () => String(Date.now() - 60_000);
 const post = (url, body) =>
   new Request(`http://localhost${url}`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-forwarded-for': `10.0.0.${Math.floor(Math.random() * 250)}` }, body: JSON.stringify(body) });
 
-test('endpoints newsletter, contact, devis : honeypot = faux succès, rien au robot, [Suspect] à l’équipe pour contact et devis', async () => {
+test('endpoints newsletter, contact : honeypot = faux succès, rien au robot, [Suspect] à l’équipe pour contact', async () => {
   reset();
-  for (const name of ['newsletter', 'contact', 'devis']) {
+  for (const name of ['newsletter', 'contact']) {
     const { ALL } = await import(srcUrl(`pages/api/${name}.ts`));
     const res = await ALL({ request: post(`/api/${name}`, { email: 'bot@example.com', website: 'http://spam', name: 'x', brief: 'y', slug: 'z' }) });
     assert.equal(res.status, 200, name);
@@ -308,9 +308,9 @@ test('endpoints newsletter, contact, devis : honeypot = faux succès, rien au ro
     assert.equal(fast.status, 200, name);
     assert.deepEqual(await fast.json(), { ok: true }, name);
   }
-  assert.equal(received.length, 4, 'deux alertes [Suspect] pour contact, deux pour devis, aucune pour la newsletter');
+  assert.equal(received.length, 2, 'deux alertes [Suspect] pour contact, aucune pour la newsletter');
   for (const r of received) {
-    assert.ok(/^\[Suspect\] (contact|devis) · bot@example\.com · /.test(r.body.subject), r.body.subject);
+    assert.ok(/^\[Suspect\] contact · bot@example\.com · /.test(r.body.subject), r.body.subject);
     assert.notEqual(r.body.to[0], 'bot@example.com', 'rien ne part chez le robot');
   }
 });
@@ -377,7 +377,7 @@ test('newsletter sans clé Resend : 503 honnête (plus de faux succès)', async 
   console.error = () => {};
   let res;
   try {
-    res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com' }) });
+    res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com', _t: T() }) });
   } finally {
     console.error = orig;
   }
@@ -386,13 +386,31 @@ test('newsletter sans clé Resend : 503 honnête (plus de faux succès)', async 
   process.env.RESEND_API_KEY = 'test_key_factice';
 });
 
-test('newsletter sans clé MailerLite : 503 honnête, aucun e-mail de bienvenue', async () => {
+test('newsletter sans clé MailerLite : 503 honnête, aucun e-mail de bienvenue, adresse masquée dans le journal', async (t) => {
   reset();
+  const journal = [];
+  for (const m of ['warn', 'error']) t.mock.method(console, m, (...a) => journal.push(JSON.stringify(a)));
   const { ALL } = await import(srcUrl('pages/api/newsletter.ts'));
-  const res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com' }) });
+  const res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com', _t: T() }) });
   assert.equal(res.status, 503);
   assert.equal((await res.json()).code, 'newsletter_not_configured');
   assert.equal(received.length, 0);
+  assert.match(journal.join(), /vra\*@example\.com/);
+  assert.doesNotMatch(journal.join(), /vrai@example\.com/);
+});
+
+test('contact et ressource, case cochée sans clé MailerLite : la demande arrive, l’équipe reçoit l’adresse à inscrire', async () => {
+  const { ALL } = await import(srcUrl('pages/api/contact.ts'));
+  const contact = async () => (await ALL({ request: post('/api/contact', { email: good.email, name: 'Claire Martin', brief: 'Un besoin réel.', phone: '06 12 34 56 78', newsletter: true, _t: T() }) })).status;
+  const livraison = async () => (await processLeadMagnet({ ...good, newsletter: true }, deps)).status;
+  for (const [origine, envoyer] of [['formulaire de contact', contact], ['ressource faux-guide', livraison]]) {
+    reset();
+    assert.equal(await envoyer(), 200, origine);
+    assert.equal(received.length, 3, `${origine} : visiteur, alerte interne, adresse à inscrire`);
+    const { subject, html } = received[2].body;
+    assert.match(subject, /^Lettre\s: à inscrire à la main · visiteur@example\.com$/);
+    for (const s of [origine, 'clé MailerLite absente', 'Claire']) assert.ok(html.includes(s), `${origine} : « ${s} » dans l'alerte`);
+  }
 });
 
 test('slug d’outil sans result : 400 invalid_result, rien envoyé, même avec headline et summary clients', async () => {

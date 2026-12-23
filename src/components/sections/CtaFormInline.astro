@@ -37,8 +37,11 @@ const relance = Boolean(leadMagnet) && relanceEnabled();
       {body && <p class="cta-form__body">{body}</p>}
     </div>
 
-    <form class="cta-form__form" action={action} method="post" novalidate data-nl-form data-lead-magnet={leadMagnet}>
+    <form class="cta-form__form" action={action} method="post" novalidate data-nl-form data-lead-magnet={leadMagnet} data-astro-reload>
       <FormGuard />
+      {/* Lus par la route quand le navigateur envoie le formulaire sans JavaScript. */}
+      <input type="hidden" name="lang" value={lang} />
+      {leadMagnet && <input type="hidden" name="slug" value={leadMagnet} />}
       <div class="cta-form__row" data-lead={leadMagnet ? '' : undefined}>
         <label for="cta-form-email" class="sr-only">{leadMagnet ? (isFr ? 'E-mail professionnel' : 'Work email') : 'Email'}</label>
         <input
@@ -251,6 +254,8 @@ const relance = Boolean(leadMagnet) && relanceEnabled();
           window.wmTrack && window.wmTrack('newsletter_signup');
           form.style.display = 'none';
           var confirm = section && section.querySelector('[data-nl-confirm]');
+          // Pas encore inscrite, ou bienvenue non partie : le serveur donne la phrase exacte.
+          if (confirm && data.message) confirm.textContent = data.message;
           if (confirm) confirm.removeAttribute('hidden');
         } else {
           var msg = data.error;

@@ -20,7 +20,7 @@ import {
   SOFT,
 } from "./_layout";
 import { SITE } from "../../site.config";
-import { CONTACT_NEXT } from "../../data/diagnostic-maturite-ia";
+import { AUDIT_NEXT, CONTACT_NEXT } from "../../data/diagnostic-maturite-ia";
 
 const SERIF = "'Instrument Serif', Georgia, 'Times New Roman', serif";
 
@@ -74,6 +74,8 @@ export interface ReportEmail {
   bookingUrl: string;
   /** Formulaire de contact, à la place du rendez-vous : niveau du diagnostic qui dit de se passer d'audit. */
   contactUrl?: string;
+  /** Consigne du niveau 1 du diagnostic (aucun projet), à la place de la phrase sur le premier chantier. */
+  levelNext?: string;
 }
 
 function ReportDelivery(report: ReportEmail, pageUrl: string, refusUrl?: string): string {
@@ -93,7 +95,9 @@ function ReportDelivery(report: ReportEmail, pageUrl: string, refusUrl?: string)
   const next = report.contactUrl
     ? { text: `${CONTACT_NEXT.title} ${CONTACT_NEXT.body}`, url: report.contactUrl, button: CONTACT_NEXT.button }
     : {
-        text: "Pour passer de ce résultat à un premier chantier, l'audit IA dure 45 minutes en visio. Il est gratuit et se termine par une cartographie écrite.",
+        text: report.levelNext
+          ? `${report.levelNext} ${AUDIT_NEXT.body}`
+          : "Pour passer de ce résultat à un premier chantier, l'audit IA dure 45 minutes en visio. Il est gratuit et se termine par une cartographie écrite.",
         url: report.bookingUrl,
         button: "Réserver l'audit IA",
       };

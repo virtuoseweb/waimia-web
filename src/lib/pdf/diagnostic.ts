@@ -4,7 +4,7 @@
 // Tous les textes de restitution viennent de src/data/diagnostic-maturite-ia.ts (via le résultat).
 import type { DiagnosticResult } from '../lead-tools/diagnostic';
 import { AUDIT_RDV_URL, CONTACT_MESSAGE_URL } from '../lead-tools/links';
-import { CONTACT_NEXT } from '../../data/diagnostic-maturite-ia';
+import { AUDIT_NEXT, CONTACT_NEXT } from '../../data/diagnostic-maturite-ia';
 import { SITE } from '../../site.config';
 import {
   C,
@@ -255,8 +255,8 @@ export async function renderDiagnosticPdf(res: DiagnosticResult, ctx: ReportCont
           }
         : {
             kicker: 'Audit IA gratuit · 45 minutes',
-            title: 'Passer du niveau au premier chantier',
-            body: 'L’audit IA reprend ces réponses et descend au niveau des tâches : 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.',
+            title: res.level.auditTitle ?? AUDIT_NEXT.title,
+            body: AUDIT_NEXT.body,
             button: 'Réserver l’audit IA',
             url: AUDIT_RDV_URL,
             facts: ['45 minutes en visio', 'Gratuit', 'Cartographie écrite'],

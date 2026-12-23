@@ -27,8 +27,10 @@ const uid = `${variant}-${Math.random().toString(36).slice(2, 8)}`;
       </p>
     </>
   )}
-  <form class="nl-form" novalidate data-nl-form>
+  {/* `action` et `method` : sans JavaScript, l'adresse part à la route, jamais dans l'URL de la page. */}
+  <form class="nl-form" action="/api/newsletter" method="post" novalidate data-nl-form data-astro-reload>
     <FormGuard />
+    <input type="hidden" name="lang" value={lang} />
     <div class="nl-row">
       <label for={`nl-email-${uid}`} class="sr-only">Email</label>
       <input
@@ -182,10 +184,9 @@ const uid = `${variant}-${Math.random().toString(36).slice(2, 8)}`;
       if (emailInput) emailInput.classList.remove('nl-input--error');
     }
 
-    if (emailInput) {
-      emailInput.addEventListener('input', clearError);
-      emailInput.addEventListener('focus', clearError);
-    }
+    // Effacement à la saisie seulement : un écouteur `focus` effaçait le message à l'instant où
+    // le script redonne le focus au champ fautif (l'erreur n'était jamais visible).
+    if (emailInput) emailInput.addEventListener('input', clearError);
 
     form.addEventListener('submit', async function (e) {
       e.preventDefault();
@@ -220,6 +221,8 @@ const uid = `${variant}-${Math.random().toString(36).slice(2, 8)}`;
           document.cookie = 'waimia_newsletter_signed=true; path=/; max-age=31536000; SameSite=Lax';
           form.style.display = 'none';
           var confirm = section && section.querySelector('[data-nl-confirm]');
+          // Pas encore inscrite, ou bienvenue non partie : le serveur donne la phrase exacte.
+          if (confirm && data.message) confirm.textContent = data.message;
           if (confirm) confirm.removeAttribute('hidden');
           if (data.redirect) {
             setTimeout(function () { window.location.href = data.redirect; }, 1200);

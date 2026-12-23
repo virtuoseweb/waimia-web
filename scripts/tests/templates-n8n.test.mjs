@@ -450,6 +450,17 @@ test(`${IMPAYES} · une facture pas encore échue n'est pas relancée`, async ()
   sain(r);
   assert.equal(de(r, 'http').length, 0);
 });
+// Les trois paliers de la fiche (1, 15 et 30 jours), la veille et le jour de chacun.
+for (const [jours, palier] of [[0, 0], [1, 1], [14, 1], [15, 2], [29, 2], [30, 3]]) {
+  test(`${IMPAYES} · retard de ${jours} j : ${palier ? `palier ${palier}` : 'aucune relance'}`, async () => {
+    const Factures = [facture({ echeance: new Date(LUNDI.getTime() - jours * JOUR).toISOString().slice(0, 10) })];
+    const r = await jouer(IMPAYES, { feuilles: { Factures } });
+    sain(r);
+    assert.equal(de(r, 'brouillon').length, palier ? 1 : 0);
+    if (palier) assert.match(demande(r), new RegExp(`Palier : ${palier}\\b`));
+    assert.equal(Factures[0].paliers_envoyes, palier);
+  });
+}
 test(`${IMPAYES} · une échéance illisible est signalée, les autres factures partent`, async () => {
   const Factures = [facture({ echeance: 'fin décembre' }), facture({ numero: 'F-13', email: 'b@exemple.fr' })];
   const r = await jouer(IMPAYES, { feuilles: { Factures } });
@@ -847,6 +858,13 @@ for (const slug of SLUGS) {
     if (contient(/\.webhook /)) assert.match(note, /Header Auth à part/);
     if (contient(/googleSheets .*update/)) assert.match(note, /Column to Match On/);
   });
+  // Le moteur de test ne rejoue pas un appel : ce réglage se lit dans le fichier.
+  const appels = noeuds.filter((n) => n.type.endsWith('.httpRequest'));
+  if (appels.length) {
+    test(`${slug} · un appel à Claude ou à HubSpot qui échoue est tenté une seconde fois`, () => {
+      for (const n of appels) assert.ok(n.retryOnFail === true && n.maxTries >= 2, n.name);
+    });
+  }
   const ecritures = noeuds.filter((n) => n.type.endsWith('googleSheets') && n.parameters.operation !== 'read');
   if (ecritures.length) {
     test(`${slug} · l'écriture dans la feuille survit au choix de la feuille dans l'éditeur, et n'exécute aucune formule`, () => {

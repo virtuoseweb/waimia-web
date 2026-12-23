@@ -23,7 +23,7 @@ const { gmailComposeUrl, digestLeadTool, replyDraft } = await import(src('lib/le
 const { AUDIT_RDV_URL } = await import(src('lib/lead-tools/links.ts'));
 const { renderLeadToolPdf } = await import(src('lib/pdf/index.ts'));
 const { fr } = await import(src('lib/pdf/kit.ts'));
-const { levels, dimensions } = await import(src('data/diagnostic-maturite-ia.ts'));
+const { AUDIT_NEXT, levels, dimensions } = await import(src('data/diagnostic-maturite-ia.ts'));
 const { processLeadMagnet } = await import(src('lib/lead-magnet-delivery.ts'));
 
 const RDV = 'https://waimia.com/contact?offer=audit-ia-pme&intent=audit#rdv';
@@ -427,8 +427,8 @@ test('digest diagnostic : niveau 5 à 30/30, aucun faux point faible ni « bloca
   assert.ok(!/—/.test(all));
 });
 
-test('digest diagnostic : dimensions toutes égales (hors maximum), aucune dimension en retrait', () => {
-  for (const fx of [DIAG.uniforme, DIAG.faible]) {
+test('digest diagnostic : notes toutes égales à 3 ou plus (hors maximum), aucune dimension en retrait', () => {
+  for (const fx of [DIAG.uniforme, { tool: 'diagnostic-maturite-ia', answers: notes(3, 3, 3, 3, 3) }]) {
     const res = computeLeadTool(fx);
     const { d, all, draft } = digestText(res);
     assert.ok(!/la plus faible|point faible|bloque|À traiter en premier/.test(all), all);
@@ -439,12 +439,36 @@ test('digest diagnostic : dimensions toutes égales (hors maximum), aucune dimen
   }
 });
 
-test('digest diagnostic : un vrai point faible garde l’angle et la question habituels', () => {
-  const res = computeLeadTool(DIAG.competences);
-  const { d, draft } = digestText(res);
-  assert.ok(d.angle[0].includes('la dimension la plus faible est Compétences'));
-  assert.ok(d.headline.includes('point faible : Compétences'));
-  assert.ok(draft.includes('Qu\'est-ce qui bloque'));
+test('digest diagnostic : un point faible est nommé partout, qu’il soit seul ou à égalité', () => {
+  for (const [scores, nom, ordre] of [
+    [[0, 0, 0, 0, 0], 'Données', `${ETATS.niveau1} ${ETATS.egalite}`],
+    [[1, 1, 1, 1, 1], 'Données', `${ETATS.niveau1} ${ETATS.egalite}`],
+    [[2, 2, 2, 2, 2], 'Données', `${ETATS.ordre} ${ETATS.egalite}`],
+    [[4, 4, 1, 4, 4], 'Compétences', ETATS.ordre], // une seule faiblesse
+  ]) {
+    const { d, all, draft } = digestText(computeLeadTool({ tool: 'diagnostic-maturite-ia', answers: notes(...scores) }));
+    assert.ok(plat(d.headline).endsWith(`à traiter en premier : ${nom}`), d.headline);
+    assert.deepEqual(d.metrics[2], { label: 'À traiter en premier', value: nom });
+    assert.deepEqual(d.sections[0].rows.filter((r) => r.emphasis).map((r) => r.label), [`${nom} (à traiter en premier)`]);
+    assert.ok(plat(d.angle[0]).includes(`À traiter en premier : ${nom} (`), d.angle[0]);
+    assert.ok(plat(d.angle[2]).includes(`« ${ordre} `), `${scores} : l'équipe lit la même consigne que la personne : ${d.angle[2]}`);
+    assert.ok(draft.includes(`avec ${nom} comme point à traiter en premier`) && draft.includes('Qu\'est-ce qui bloque'), draft);
+    assert.doesNotMatch(all, /la plus faible|en retrait|au même niveau|premier chantier (visé|que vous avez)/, `${scores}`);
+  }
+});
+
+test('brouillon de niveau 1 : la consigne passe avant la question, et tient toujours dans le lien Gmail', () => {
+  for (const faible of dimensions.keys()) {
+    const res = computeLeadTool({ tool: 'diagnostic-maturite-ia', answers: notes(...dimensions.map((_, i) => (i === faible ? 0 : 1))) });
+    const { subject, paragraphs } = replyDraft(res);
+    assert.equal(res.level.level, 1);
+    assert.equal(paragraphs[2], levels[0].next, res.weak.name);
+    const lien = (adresse) => decodeURIComponent(gmailComposeUrl(adresse, subject, paragraphs));
+    assert.ok(lien('claire.martin@atelier-durand.fr').endsWith(paragraphs.join('\n\n')), `${res.weak.name} : aucun paragraphe perdu`);
+    assert.ok(lien(LONG_EMAIL).includes(levels[0].next), `${res.weak.name} : la consigne reste, même avec une adresse de 200 signes`);
+  }
+  // Aux autres niveaux, la consigne reste dans le rapport : le brouillon ne la répète pas.
+  assert.ok(!replyDraft(computeLeadTool(DIAG.competences)).paragraphs.includes(levels[1].next));
 });
 
 test('digest ROI : budget négatif, jamais de montant négatif ni « à ne pas dépasser »', () => {
@@ -525,13 +549,15 @@ test('API : PDF absent, l’aperçu de l’e-mail visiteur n’annonce pas de pi
 const PAGE_DIAGNOSTIC = 'components/ui/organisms/conversion/MaturityDiagnostic.astro';
 const Diagnostic = await importerAstro(PAGE_DIAGNOSTIC);
 const { ALL: routeLeadMagnet } = await import(src('pages/api/lead-magnet.ts'));
-// Script et style traités par Vite, absents du HTML rendu : pris dans le source (types retirés, import fourni par la fenêtre).
+// Script et style traités par Vite, absents du HTML rendu : pris dans le source (types retirés, imports fournis par la fenêtre).
 const source = readFileSync(join(ROOT, 'src', PAGE_DIAGNOSTIC), 'utf8');
-const scriptDiagnostic = stripTypeScriptTypes(source.match(/<script>([^]*?)<\/script>/)[1].replace(/^\s*import .*$/m, ''));
+const scriptDiagnostic = stripTypeScriptTypes(source.match(/<script>([^]*?)<\/script>/)[1].replace(/^\s*import .*$/gm, ''));
 const styleDiagnostic = source.match(/<style>[^]*?<\/style>/)[0];
 
+let visites = 0; // une adresse IP par visite : la route n'accepte que cinq envois par adresse
 /** Ouvre la page ; `repondre` coche dix réponses, valide, et rend ce qui est alors visible (style calculé) sous le formulaire. */
 async function ouvrirDiagnostic() {
+  const ip = `198.51.100.${++visites}`;
   let recue;
   const envoi = new Promise((ok) => (recue = ok));
   const { window } = new JSDOM(`${styleDiagnostic}${await rendre(Diagnostic)}`, {
@@ -542,13 +568,13 @@ async function ouvrirDiagnostic() {
       w.matchMedia = () => ({ matches: true });
       w.Element.prototype.scrollIntoView = () => {};
       w.fetch = async (url, { body, headers }) => {
-        const r = await routeLeadMagnet({ request: new Request(new URL(url, w.location.href), { method: 'POST', body, headers: { 'content-type': headers['Content-Type'] } }) });
+        const r = await routeLeadMagnet({ request: new Request(new URL(url, w.location.href), { method: 'POST', body, headers: { 'content-type': headers['Content-Type'], 'x-forwarded-for': ip } }) });
         recue({ reponse: r.clone(), envoye: JSON.parse(body) });
         return r;
       };
     },
   });
-  Object.assign(window, { computeDiagnostic, DIAGNOSTIC_QUESTION_IDS });
+  Object.assign(window, { computeDiagnostic, DIAGNOSTIC_QUESTION_IDS, AUDIT_NEXT });
   window.eval(`(() => {${scriptDiagnostic}})()`);
   const { document } = window;
   const cache = (el) => Boolean(el) && (window.getComputedStyle(el).display === 'none' || cache(el.parentElement));
@@ -557,12 +583,14 @@ async function ouvrirDiagnostic() {
   return {
     document,
     envoi,
+    ecran: () => lire(document.querySelector('[data-md-result]')),
     repondre(...scores) {
       for (const [id, v] of Object.entries(notes(...scores))) document.querySelector(`input[name="${id}"][value="${v}"]`).click();
       document.querySelector('[data-md-form] [type="submit"]').click();
       const resultat = document.querySelector('[data-md-result]');
       assert.equal(cache(resultat), false);
       return {
+        titre: visibles(resultat, '.md-res-cta-t').map((el) => plat(el.textContent)).join(),
         niveau: resultat.querySelector('[data-md-level]').textContent,
         priorite: lire(resultat.querySelector('.md-res-next')),
         accent: [...resultat.querySelectorAll('.is-weak')].map((li) => li.firstChild.textContent),
@@ -573,6 +601,8 @@ async function ouvrirDiagnostic() {
   };
 }
 const AUDIT = ['/contact?offer=audit-ia-pme&intent=audit', '/audit-ia-pme'];
+const TITRE = 'Passer du niveau au premier chantier';
+const TITRE_NIVEAU1 = 'Écrire vos tâches avec nous, sans lancer de projet';
 
 test('page du diagnostic : chaque état du résultat, et le passage de l’un à l’autre', async () => {
   const page = await ouvrirDiagnostic();
@@ -583,20 +613,20 @@ test('page du diagnostic : chaque état du résultat, et le passage de l’un à
 
   // Le maximum partout : aucun point faible, aucun audit.
   assert.deepEqual(page.repondre(6, 6, 6, 6, 6), {
-    niveau: '5', priorite: `${premier} aucun ${ETATS.rien} ${suite} ${n5}`, accent: [], suites: ['/contact?intent=message'], liens: [],
+    titre: 'Un sujet précis bloque ?', niveau: '5', priorite: `${premier} aucun ${ETATS.rien} ${suite} ${n5}`, accent: [], suites: ['/contact?intent=message'], liens: [],
   });
   // La personne corrige ses réponses : le point faible, son lien et l'audit reviennent.
   const deux = page.repondre(2, 2, 2, 1, 2);
-  assert.deepEqual([deux.niveau, deux.accent, deux.suites, deux.liens], ['2', ['Gouvernance'], AUDIT, ['/ressources/outils/charte-ia-entreprise']]);
+  assert.deepEqual([deux.titre, deux.niveau, deux.accent, deux.suites, deux.liens], [TITRE, '2', ['Gouvernance'], AUDIT, ['/ressources/outils/charte-ia-entreprise']]);
   assert.equal(deux.priorite, `${premier} Gouvernance ${conseil(3)} ${dimensions[3].link.label} ${ETATS.ordre} ${suite} ${n2}`);
-  // Niveau 1, Direction : rien à lancer, aucun lien vers un calcul de budget.
+  // Niveau 1, Direction : rien à lancer, ni lien vers un calcul de budget, ni « premier chantier » au-dessus de l'audit.
   const un = page.repondre(1, 1, 1, 1, 0);
-  assert.deepEqual([un.niveau, un.accent, un.suites, un.liens], ['1', ['Direction'], AUDIT, []]);
+  assert.deepEqual([un.titre, un.niveau, un.accent, un.suites, un.liens], [TITRE_NIVEAU1, '1', ['Direction'], AUDIT, []]);
   assert.equal(un.priorite, `${premier} Direction ${plat(computeDiagnostic(notes(1, 1, 1, 1, 0)).weak.advice)} ${ETATS.niveau1} ${suite} ${n1}`);
-  // Égalité, puis niveau 3 sans point faible : l'audit reste proposé.
+  // Égalité, puis niveau 3 sans point faible : l'audit reste proposé, sous son titre habituel.
   assert.ok(page.repondre(2, 1, 2, 1, 2).priorite.includes(`${ETATS.ordre} ${ETATS.egalite} ${suite}`));
   assert.deepEqual(page.repondre(3, 3, 4, 3, 3), {
-    niveau: '3', priorite: `${premier} aucun ${ETATS.rien} ${suite} ${n3}`, accent: [], suites: AUDIT, liens: [],
+    titre: TITRE, niveau: '3', priorite: `${premier} aucun ${ETATS.rien} ${suite} ${n3}`, accent: [], suites: AUDIT, liens: [],
   });
 });
 
@@ -614,39 +644,75 @@ test('bande du rapport, en français et en anglais : point faible et audit annon
   }
 });
 
-test('du questionnaire à l’e-mail : au niveau 5 ni point faible ni audit, chez la personne comme dans le brouillon de réponse', async () => {
-  for (const [scores, sansAudit] of [[[6, 6, 6, 6, 6], true], [[6, 6, 6, 6, 4], true], [[5, 4, 6, 5, 4], false], [[2, 2, 2, 1, 2], false]]) {
+test('du questionnaire à l’e-mail : écran, PDF, e-mail, alerte et brouillon nomment le même point et donnent la même consigne', { timeout: 60_000 }, async () => {
+  for (const [scores, niveau, faible] of [
+    [[6, 6, 6, 6, 6], 5, null],
+    [[6, 6, 6, 6, 4], 5, null],
+    [[5, 4, 6, 5, 4], 4, null],
+    [[3, 3, 3, 3, 3], 3, null],
+    [[2, 2, 2, 2, 2], 2, 0],
+    [[1, 1, 1, 1, 1], 1, 0],
+    [[0, 0, 0, 0, 0], 1, 0],
+    [[4, 4, 1, 4, 4], 3, 2], // une seule faiblesse
+    [[2, 2, 2, 1, 2], 2, 3],
+  ]) {
     received = [];
-    const { document, envoi, repondre } = await ouvrirDiagnostic();
-    repondre(...scores);
-    const bande = document.querySelector('[data-lcb]');
+    const page = await ouvrirDiagnostic();
+    const affiche = page.repondre(...scores);
+    assert.equal(affiche.niveau, String(niveau), `${scores}`);
+    const bande = page.document.querySelector('[data-lcb]');
     assert.equal(bande.hidden, false, 'la bande du rapport paraît avec le résultat');
     bande.querySelector('[name="email"]').value = 'claire.martin@atelier-durand.fr';
     bande.querySelector('[name="_t"]').value = String(Date.now() - 60_000);
     bande.querySelector('[type="submit"]').click();
-    const { reponse, envoye } = await envoi;
+    const { reponse, envoye } = await page.envoi;
     const recap = envoye.summary.map((l) => ({ ...l, value: plat(l.value) }));
     assert.equal(recap.length, 19, 'niveau, score, cinq notes, priorité, étape, dix réponses');
-    assert.deepEqual(recap[7], Math.min(...scores) > 2
+    assert.deepEqual(recap[7], faible === null
       ? { label: 'À traiter en premier', value: ETATS.rien }
-      : { label: 'À traiter en premier : Gouvernance', value: plat(dimensions[3].advice) });
+      : { label: `À traiter en premier : ${dimensions[faible].name}`, value: plat(dimensions[faible].advice) });
     assert.equal(reponse.status, 200, `${scores} : ${await reponse.clone().text()}`);
     assert.equal((await reponse.json()).delivered, true, `${scores}`);
 
     const visiteur = toVisitor();
     const lu = plat(new JSDOM(visiteur.html).window.document.body.textContent);
     const { links } = await inspect(Buffer.from(visiteur.attachments[0].content, 'base64'));
-    const brouillon = decodeURIComponent(toTeam().html.match(/href="(https:\/\/mail\.google\.com[^"]+)"/)[1].replace(/&amp;/g, '&'));
+    const pdf = await textePdf(envoye.result);
+    const brouillon = plat(decodeURIComponent(toTeam().html.match(/href="(https:\/\/mail\.google\.com[^"]+)"/)[1].replace(/&amp;/g, '&')));
     const equipe = plat(new JSDOM(toTeam().html).window.document.body.textContent);
+
+    // L'audit : partout, sauf au niveau 5 qui propose un message.
+    const sansAudit = niveau === 5;
     assert.equal(visiteur.html.includes(RDV.replace('&', '&amp;')) || visiteur.html.includes(RDV), !sansAudit, `${scores} : audit dans l'e-mail`);
     assert.equal(visiteur.html.includes(MESSAGE), sansAudit, `${scores} : formulaire de contact dans l'e-mail`);
-    assert.equal(/réserver|premier chantier/i.test(lu), !sansAudit, `${scores} : ${lu}`);
+    assert.equal(/réserver/i.test(lu), !sansAudit, `${scores} : ${lu}`);
     assert.equal(links.some((l) => l.uri === RDV), !sansAudit, `${scores} : audit dans le PDF joint`);
     assert.equal(brouillon.includes('45 minutes en visio'), !sansAudit, `${scores} : audit dans le brouillon : ${brouillon}`);
-    if (Math.min(...scores) > 2) {
+
+    // Le point à traiter en premier : le même partout, ou aucun partout.
+    if (faible === null) {
+      assert.deepEqual(affiche.accent, [], `${scores}`);
       assert.doesNotMatch(`${lu} ${equipe} ${brouillon}`, /à traiter en premier|la plus faible|point faible :/i, `${scores}`);
     } else {
-      assert.match(lu, /À traiter en premier ?Gouvernance/i);
+      const { name } = dimensions[faible];
+      assert.deepEqual(affiche.accent, [name], `${scores} : écran`);
+      assert.ok(pdf[3].includes(name) && /À TRAITER EN PREMIER/.test(pdf[1]), `${scores} : PDF : ${pdf[3]}`);
+      assert.match(lu, new RegExp(`À traiter en premier ?${name}`, 'i'), `${scores} : e-mail`);
+      assert.ok(equipe.includes(`${name} (à traiter en premier)`), `${scores} : alerte : ${equipe}`);
+      assert.ok(brouillon.includes(`avec ${name} comme point à traiter en premier`), `${scores} : brouillon : ${brouillon}`);
+    }
+
+    // Niveau 1 : aucun projet, nulle part. Aux autres niveaux, l'audit mène au premier chantier.
+    const partout = { écran: page.ecran(), PDF: pdf.join(' '), 'e-mail': lu, alerte: equipe, brouillon };
+    for (const [ou, texte] of Object.entries(partout)) {
+      assert.equal(texte.includes('Ne lancez pas de projet IA maintenant'), niveau === 1, `${scores}, ${ou} : ${texte}`);
+      if (niveau === 1) assert.doesNotMatch(texte, /(au|à un|quel est le) premier chantier|chantier visé/i, `${scores}, ${ou}`);
+    }
+    if (!sansAudit) {
+      const titre = niveau === 1 ? TITRE_NIVEAU1 : TITRE;
+      assert.equal(affiche.titre, titre, `${scores} : écran`);
+      assert.ok(pdf[3].includes(titre), `${scores} : PDF : ${pdf[3]}`);
+      assert.equal(lu.includes('Pour passer de ce résultat à un premier chantier'), niveau !== 1, `${scores} : e-mail : ${lu}`);
     }
   }
 });
