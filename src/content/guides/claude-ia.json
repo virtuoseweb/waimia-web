@@ -8,7 +8,7 @@
   "description_en": "Claude AI: what it is, where to open it, how to talk to it, what not to hand it. The complete guide to using Claude well.",
   "slug": "claude-ia",
   "publishedAt": "2026-11-11",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-23",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -105,7 +105,7 @@
     },
     {
       "q": "Claude peut-il agir sur mon ordinateur sans me demander ?",
-      "a": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Pour les gestes irréversibles, envoyer, payer, supprimer, laissez l'approbation manuelle active : Claude Duet demande lui-même votre accord avant ceux-là."
+      "a": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Pour les gestes irréversibles, envoyer, payer, supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes."
     },
     {
       "q": "Quelle différence entre Claude et Claude Code ?",
@@ -139,7 +139,7 @@
     },
     {
       "q": "Can Claude act on my computer without asking me?",
-      "a": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. For irreversible actions, sending, paying, deleting, leave manual approval on: Claude Duet itself asks for your consent before those."
+      "a": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. For irreversible actions, sending, paying, deleting, leave manual approval on: Claude Duet itself is designed to ask for your approval before important actions."
     },
     {
       "q": "What is the difference between Claude and Claude Code?",
@@ -280,7 +280,7 @@
         [
           "Claude Duet",
           "Agent proactif : prépare un récapitulatif matinal et garde un œil sur vos applications",
-          "Ouvert en aperçu de recherche depuis le 21 octobre 2026, sur liste d'attente"
+          "Ouvert dans plus de 150 pays depuis le 10 décembre 2026, pas encore en France : liste d'attente seulement"
         ],
         [
           "Claude Tag",
@@ -322,7 +322,7 @@
         [
           "Claude Duet",
           "Proactive agent: prepares a morning recap and keeps an eye on your applications",
-          "Open as a research preview since 21 October 2026, waitlist only"
+          "Open in more than 150 countries since 10 December 2026, not in France yet: waitlist only"
         ],
         [
           "Claude Tag",
@@ -744,8 +744,8 @@
         {
           "q_fr": "Claude peut-il agir sur mon ordinateur sans me demander ?",
           "q_en": "Can Claude act on my computer without asking me?",
-          "a_fr": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Pour les gestes irréversibles, envoyer, payer, supprimer, laissez l'approbation manuelle active : Claude Duet demande lui-même votre accord avant ceux-là.",
-          "a_en": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. For irreversible actions, sending, paying, deleting, leave manual approval on: Claude Duet itself asks for your consent before those."
+          "a_fr": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Pour les gestes irréversibles, envoyer, payer, supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes.",
+          "a_en": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. For irreversible actions, sending, paying, deleting, leave manual approval on: Claude Duet itself is designed to ask for your approval before important actions."
         },
         {
           "q_fr": "Quelle différence entre Claude et Claude Code ?",
