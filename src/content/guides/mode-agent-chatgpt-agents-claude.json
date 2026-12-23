@@ -8,7 +8,7 @@
   "description_en": "ChatGPT agent mode no longer exists: ChatGPT Work replaced it. What Work and Claude agents do in an SMB, and when n8n does better.",
   "slug": "mode-agent-chatgpt-agents-claude",
   "publishedAt": "2026-12-07",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-23",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
@@ -416,14 +416,14 @@
       "avoid_title_fr": "À ne pas confier",
       "avoid_title_en": "Not to hand over",
       "avoid_items_fr": [
-        "Un paiement, un achat ou un envoi à un client sans validation humaine",
+        "Un paiement, un achat, ou un envoi à un client que vous n'avez pas relu",
         "Les comptes bancaires, la paie, les données de santé et les données personnelles de tiers",
         "Des identifiants d'administrateur, ou un compte partagé par toute l'équipe",
         "Une tâche identique chaque jour sur un outil qui a une API : c'est le rôle d'un workflow",
         "Un site qui bloque les navigateurs automatisés : l'agent s'y arrêtera"
       ],
       "avoid_items_en": [
-        "A payment, a purchase or a message to a customer with no human approval",
+        "A payment, a purchase, or a message to a customer you have not reviewed",
         "Bank accounts, payroll, health data and other people's personal data",
         "Administrator credentials, or an account shared by the whole team",
         "A task that is identical every day on a tool that has an API: that is a workflow's job",

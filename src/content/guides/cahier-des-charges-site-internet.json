@@ -8,7 +8,7 @@
   "description_en": "Website specification: the ten sections, an example brief to fill in, the technical choices and a grid to compare your quotes. Checked on 16 October 2026.",
   "slug": "cahier-des-charges-site-internet",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-23",
   "category": "web",
   "tags": [
     "cahier-des-charges",
@@ -71,7 +71,7 @@
     },
     {
       "q": "Combien coûte un site chez Waimia ?",
-      "a": "Le prix est fixe et suit la taille de votre structure, sans devis : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages (solopreneur ou micro-entreprise), {{prix.web.tpe.site}} € HT pour un site de 6 à 12 pages (TPE de 3 à 10 personnes), {{prix.web.pme.site}} € HT pour un site corporate ou une refonte d'environ 20 pages (PME de plus de 10 personnes). Une boutique coûte {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille. Un appel de cadrage de 30 minutes sert à choisir la grille ; le détail est sur la page création et refonte de site."
+      "a": "Le prix est fixe et suit la taille de votre structure, sans devis : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages (solopreneur ou micro-entreprise), {{prix.web.tpe.site}} € HT pour un site de 6 à 12 pages (TPE de 3 à 10 personnes), {{prix.web.pme.site}} € HT pour un site corporate ou une refonte d'environ 20 pages (PME de plus de 10 personnes). Une boutique coûte {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille. L'audit gratuit de 45 minutes en visio sert à choisir la grille ; le détail est sur la page création et refonte de site."
     }
   ],
   "faq_en": [
@@ -97,7 +97,7 @@
     },
     {
       "q": "How much does a site cost at Waimia?",
-      "a": "The price is fixed and follows the size of your business, with no quote: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site (solopreneur or micro-business), €{{prix.web.tpe.site.en}} for a 6-to-12-page site (small business of 3 to 10 people), €{{prix.web.pme.site.en}} for a corporate site or a redesign of about 20 pages (SME of more than 10 people). A shop costs €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size. A 30-minute scoping call is enough to pick the grid; the details are on the website creation and redesign page."
+      "a": "The price is fixed and follows the size of your business, with no quote: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site (solopreneur or micro-business), €{{prix.web.tpe.site.en}} for a 6-to-12-page site (small business of 3 to 10 people), €{{prix.web.pme.site.en}} for a corporate site or a redesign of about 20 pages (SME of more than 10 people). A shop costs €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size. The free 45-minute audit by video call is enough to pick the grid; the details are on the website creation and redesign page."
     }
   ],
   "sections": [
@@ -152,7 +152,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "23 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -851,8 +851,8 @@
       "kicker_en": "§ The grid",
       "heading_fr": "Combien coûte un site chez Waimia, selon votre taille ?",
       "heading_en": "How much does a site cost at Waimia, by the size of your business?",
-      "caption_fr": "Prix fixes, sans devis : un appel de cadrage de 30 minutes sert à choisir la ligne. Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, 100 produits {{prix.web.extra.produits}} €, outil relié {{prix.web.extra.outil}} € HT. Textes, photos, nom de domaine et abonnements aux outils restent à la charge du client.",
-      "caption_en": "Fixed prices, with no quote: a 30-minute scoping call is enough to pick the row. Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, 100 products €{{prix.web.extra.produits.en}}, connected tool €{{prix.web.extra.outil.en}} excl. VAT. Copy, photos, domain name and tool subscriptions remain at the client's expense.",
+      "caption_fr": "Prix fixes, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir la ligne. Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, 100 produits {{prix.web.extra.produits}} €, outil relié {{prix.web.extra.outil}} € HT. Textes, photos, nom de domaine et abonnements aux outils restent à la charge du client.",
+      "caption_en": "Fixed prices, with no quote: the free 45-minute audit by video call is enough to pick the row. Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, 100 products €{{prix.web.extra.produits.en}}, connected tool €{{prix.web.extra.outil.en}} excl. VAT. Copy, photos, domain name and tool subscriptions remain at the client's expense.",
       "columns_fr": [
         "Formule",
         "Pour qui",
@@ -1045,9 +1045,9 @@
         },
         {
           "q_fr": "Combien coûte un site chez Waimia ?",
-          "a_fr": "Le prix est fixe et suit la taille de votre structure, sans devis : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages (solopreneur ou micro-entreprise), {{prix.web.tpe.site}} € HT pour un site de 6 à 12 pages (TPE de 3 à 10 personnes), {{prix.web.pme.site}} € HT pour un site corporate ou une refonte d'environ 20 pages (PME de plus de 10 personnes). Une boutique coûte {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille. Un appel de cadrage de 30 minutes sert à choisir la grille ; le détail est sur la page création et refonte de site.",
+          "a_fr": "Le prix est fixe et suit la taille de votre structure, sans devis : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages (solopreneur ou micro-entreprise), {{prix.web.tpe.site}} € HT pour un site de 6 à 12 pages (TPE de 3 à 10 personnes), {{prix.web.pme.site}} € HT pour un site corporate ou une refonte d'environ 20 pages (PME de plus de 10 personnes). Une boutique coûte {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille. L'audit gratuit de 45 minutes en visio sert à choisir la grille ; le détail est sur la page création et refonte de site.",
           "q_en": "How much does a site cost at Waimia?",
-          "a_en": "The price is fixed and follows the size of your business, with no quote: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site (solopreneur or micro-business), €{{prix.web.tpe.site.en}} for a 6-to-12-page site (small business of 3 to 10 people), €{{prix.web.pme.site.en}} for a corporate site or a redesign of about 20 pages (SME of more than 10 people). A shop costs €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size. A 30-minute scoping call is enough to pick the grid; the details are on the website creation and redesign page."
+          "a_en": "The price is fixed and follows the size of your business, with no quote: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site (solopreneur or micro-business), €{{prix.web.tpe.site.en}} for a 6-to-12-page site (small business of 3 to 10 people), €{{prix.web.pme.site.en}} for a corporate site or a redesign of about 20 pages (SME of more than 10 people). A shop costs €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size. The free 45-minute audit by video call is enough to pick the grid; the details are on the website creation and redesign page."
         }
       ]
     },

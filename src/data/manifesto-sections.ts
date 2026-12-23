@@ -86,8 +86,8 @@ export function manifestoSections(lang: Lang) {
     label_en: 'The reckoning',
     sub_fr: 'Acte I',
     sub_en: 'Act I',
-    text_fr: "Les abonnements s'empilent, les prototypes impressionnent en réunion, et les équipes continuent de ressaisir les mêmes données d'un outil à l'autre. Le goulot n'est presque jamais le modèle. Ce sont les données, les règles, et l'humain qui sait quand débrancher.",
-    text_en: "AI is everywhere and nowhere. Subscriptions pile up, prototypes impress in meetings, and teams keep re-keying the same data from one tool to the next. The bottleneck is almost never the model. It's the data, the rules, and the human who knows when to unplug.",
+    text_fr: "Les abonnements s'empilent, les prototypes impressionnent en réunion, et les équipes continuent de ressaisir les mêmes données d'un outil à l'autre. Le modèle ne suffit pas. Il faut des données, des règles, et un humain qui sait quand débrancher.",
+    text_en: "AI is everywhere and nowhere. Subscriptions pile up, prototypes impress in meetings, and teams keep re-keying the same data from one tool to the next. The model is not enough. You need data, rules, and a human who knows when to unplug.",
     tone: 'ink',
     stats: [
       { k: '45 min', label_fr: 'd’audit gratuit pour classer un ou deux chantiers.', label_en: 'of free audit to rank one or two projects.' },
@@ -143,10 +143,10 @@ export function manifestoSections(lang: Lang) {
     kicker_html_fr: '<span style="color:var(--accent-text)">III.</span> Sous le capot',
     kicker_html_en: '<span style="color:var(--accent-text)">III.</span> Under the hood',
     texture: 'signature-grid',
-    h2_fr: 'Notre outil <i class="accent">interne</i>.<br />Le cadre de travail du studio.',
-    h2_en: 'Waimia <i class="accent">OS</i>.<br />The studio’s working framework.',
-    subtitle_fr: 'Il enregistre chaque action des agents et les coordonne, et sert de base de travail aux missions. Ce qui est construit pour vous reste chez vous.',
-    subtitle_en: 'The studio’s internal tool: it records every agent action and coordinates the agents. It serves as the working base for engagements. What is built for you stays with you.',
+    h2_fr: 'Notre outil <i class="accent">interne</i>.<br />En construction.',
+    h2_en: 'Waimia <i class="accent">OS</i>.<br />Under construction.',
+    subtitle_fr: 'Il enregistre chaque action des agents et les coordonne. Nous le construisons d’abord pour nous, avec les principes que nous suivons en mission. Ce qui est construit pour vous reste chez vous.',
+    subtitle_en: 'The studio’s internal tool: it records every agent action and coordinates the agents. We are building it for ourselves first, on the principles we follow in engagements. What is built for you stays with you.',
     buttons: [
       {
         label_fr: 'Voir la méthode →',

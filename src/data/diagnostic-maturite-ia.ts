@@ -14,12 +14,25 @@ export interface DiagDimension {
   key: 'donnees' | 'process' | 'competences' | 'gouvernance' | 'direction';
   name: string;
   why: string;
-  /** Conseil affiché si la dimension est la plus faible (score ≤ 3 sur 6). */
+  /** Conseil affiché si la dimension est le point faible (la plus basse, à WEAK_MAX au plus). */
   advice: string;
+  /** Le même conseil sans projet ni budget, pour le niveau 1 qui dit de ne rien lancer ; le lien tombe avec. */
+  adviceLevel1?: string;
   /** Lien interne utile pour cette dimension (facultatif). */
   link?: { href: string; label: string };
   questions: [DiagQuestion, DiagQuestion];
 }
+
+/** Note sur 6 jusqu'à laquelle une dimension est un point faible : à partir de 3, elle ne bloque pas un projet. */
+export const WEAK_MAX = 2;
+
+/** Ce que le résultat dit de la priorité, selon l'état. */
+export const PRIORITY = {
+  first: "Commencez par ce point. L'étape de votre niveau vient ensuite.",
+  level1: "Aucun projet pour l'instant. Préparez d'abord ce point.",
+  tie: "D'autres points ont la même note : traitez-les dans l'ordre du questionnaire.",
+  none: `Aucune note à ${WEAK_MAX} ou moins : rien ne bloque.`,
+};
 
 const o = (labels: [string, string, string, string]): DiagOption[] =>
   labels.map((label, i) => ({ value: i as 0 | 1 | 2 | 3, label }));
@@ -29,7 +42,7 @@ export const dimensions: DiagDimension[] = [
     key: 'donnees',
     name: 'Données',
     why: "Un agent ou une automatisation travaille avec ce qu'on lui donne. Des données éparpillées donnent des résultats faux, quel que soit l'outil.",
-    advice: "Commencez par là. Tant que les données clients et commandes ne vivent pas dans un outil central et à jour, une automatisation ne fera que propager les erreurs. Le premier chantier est un nettoyage et une source unique, pas un agent.",
+    advice: "Tant que les données clients et commandes ne vivent pas dans un outil central et à jour, une automatisation ne fera que propager les erreurs. Le premier chantier est un nettoyage et une source unique, pas un agent.",
     link: { href: '/services/donnees-reporting', label: 'Données et reporting' },
     questions: [
       {
@@ -87,7 +100,8 @@ export const dimensions: DiagDimension[] = [
     key: 'competences',
     name: 'Compétences',
     why: "L'adoption suit la compétence. Un outil que personne ne sait vérifier reste sur l'étagère ou produit des erreurs qui passent inaperçues.",
-    advice: "Le frein est humain, pas technique. Fournissez un outil d'entreprise (pas des comptes personnels), formez une première équipe sur ses propres cas et désignez une personne référente avec du temps dédié.",
+    advice: "Le frein est humain. Fournissez un outil d'entreprise à la place des comptes personnels, formez une première équipe sur ses propres cas et désignez une personne référente, avec du temps dédié. La formation IA en entreprise se fait sur vos tâches.",
+    link: { href: '/formations/ia-entreprise', label: 'Formation IA en entreprise' },
     questions: [
       {
         id: 'q5',
@@ -115,7 +129,7 @@ export const dimensions: DiagDimension[] = [
     key: 'gouvernance',
     name: 'Gouvernance',
     why: "Quelles données peuvent passer par une IA, et qui valide ce qu'elle fait : sans réponse écrite, chacun improvise.",
-    advice: "Posez la règle avant d'étendre les usages : une charte d'une page qui dit quelles données ne passent jamais par une IA, quels outils sont autorisés et quelles actions exigent une validation humaine. Le modèle de charte est fait pour ça.",
+    advice: "Posez la règle avant d'étendre les usages : une charte qui dit quelles données ne passent jamais par une IA, quels outils sont autorisés et quelles actions exigent une validation humaine. Le modèle de charte IA pour PME est fait pour ça.",
     link: { href: '/ressources/outils/charte-ia-entreprise', label: 'Modèle de charte IA pour PME' },
     questions: [
       {
@@ -145,6 +159,7 @@ export const dimensions: DiagDimension[] = [
     name: 'Direction',
     why: "Sans cas en production, sans budget et sans responsable, l'IA reste une série d'essais.",
     advice: "Il manque un cap. Choisissez un seul cas d'usage, donnez-lui un responsable et une enveloppe, et mesurez avant et après. Le calculateur de temps récupérable donne l'ordre de grandeur du budget à ne pas dépasser.",
+    adviceLevel1: "Il manque un cap. Nommez une personne responsable, et demandez-lui d'écrire vos tâches récurrentes. Le cas d'usage et le budget viendront après.",
     link: { href: '/ressources/outils/calculateur-roi-ia', label: 'Calculateur de temps récupérable' },
     questions: [
       {
@@ -178,7 +193,23 @@ export interface DiagLevel {
   name: string;
   reading: string;
   next: string;
+  /** Titre de la proposition d'audit, quand celui d'AUDIT_NEXT contredirait `next`. */
+  auditTitle?: string;
+  /** Niveau qui dit de se passer d'audit : la page, le PDF et les e-mails proposent CONTACT_NEXT à la place. */
+  noAudit?: true;
 }
+
+/** Proposition d'audit sous le résultat, à l'écran et dans le PDF. */
+export const AUDIT_NEXT = {
+  title: 'Passer du niveau au premier chantier',
+  body: "L'audit IA reprend ces réponses et descend au niveau des tâches : 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.",
+};
+
+export const CONTACT_NEXT = {
+  title: 'Un sujet précis bloque ?',
+  body: 'Votre message arrive directement dans la boîte de Simon. Il répond sous 24 h ouvrées.',
+  button: 'Écrire un message',
+};
 
 /** Bornes sur 30. Affichées telles quelles sous le résultat. */
 export const levels: DiagLevel[] = [
@@ -186,6 +217,7 @@ export const levels: DiagLevel[] = [
     level: 1, min: 0, max: 6, name: 'Exploration',
     reading: "Curiosité sans passage à l'action. Pas d'outil utilisé régulièrement, des données et des process peu formalisés.",
     next: "Ne lancez pas de projet IA maintenant. Écrivez vos tâches récurrentes, centralisez les données clients, et testez un assistant sur un seul métier.",
+    auditTitle: 'Écrire vos tâches avec nous, sans lancer de projet',
   },
   {
     level: 2, min: 7, max: 13, name: 'Expérimentation',
@@ -195,7 +227,7 @@ export const levels: DiagLevel[] = [
   {
     level: 3, min: 14, max: 20, name: 'Adoption',
     reading: "Un à trois cas d'usage actifs, des premiers résultats mesurés, des données en partie structurées.",
-    next: "Le socle est là. Le bon moment pour cartographier l'ensemble des tâches et choisir les deux chantiers suivants par volume, pas par envie.",
+    next: "Cartographiez l'ensemble des tâches, puis choisissez les deux chantiers suivants d'après leur volume. L'audit IA pour PME commence ce travail : 45 minutes en visio, gratuit, un ou deux chantiers classés.",
   },
   {
     level: 4, min: 21, max: 26, name: 'Intégration',
@@ -204,8 +236,9 @@ export const levels: DiagLevel[] = [
   },
   {
     level: 5, min: 27, max: 30, name: 'Transformation',
-    reading: "L'IA est au cœur de l'activité, pilotée avec des objectifs et un budget.",
+    reading: "L'IA est présente dans toute l'activité, pilotée avec des objectifs et un budget.",
     next: "Vous n'avez pas besoin d'un audit de découverte. Si un sujet précis bloque, décrivez-le directement par le formulaire de contact.",
+    noAudit: true,
   },
 ];
 

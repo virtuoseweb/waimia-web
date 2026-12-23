@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1456 624" width="1456" height="624">
+  <!-- Waimia · moteur B · « un grand cadran à aiguille domine un mur percé de trois portes ;
+       des feuilles avancent sur un chemin qui se partage vers les portes, un employé
+       relève une feuille arrêtée devant le cadran ». Gemini Decision 2 : un modèle qui
+       ne rédige rien, il pèse des réponses prévues et donne sa confiance. -->
+  <defs>
+    <g id="man">
+      <circle cx="0" cy="-90" r="7.5" fill="{{subject}}"/>
+      <path d="M-7.5 -93 Q0 -101 7.5 -93 L7 -90 Q0 -95 -7 -90 Z" fill="{{subject}}"/>
+      <path d="M-11 -80 Q0 -84 11 -80 L13 -42 L-13 -42 Z" fill="{{subject}}"/>
+      <path d="M2 -80 L6 -72 L8 -80 Z" fill="{{light}}"/>
+      <path d="M-12 -44 L0 -44 L-10 -2 L-20 -2 Z" fill="{{subject}}"/>
+      <path d="M-1 -44 L12 -44 L18 -2 L8 -2 Z" fill="{{subject}}"/>
+      <rect x="-21" y="-3" width="14" height="3" rx="1.5" fill="{{subject}}"/>
+      <rect x="8" y="-3" width="14" height="3" rx="1.5" fill="{{subject}}"/>
+    </g>
+    <g id="sheet">
+      <rect x="-14" y="-18" width="28" height="18" fill="{{light}}"/>
+      <rect x="-14" y="-18" width="28" height="3" fill="{{soft}}"/>
+    </g>
+  </defs>
+
+  <rect width="1456" height="624" fill="{{field}}"/>
+  <rect y="440" width="1456" height="184" fill="{{ground}}"/>
+  <rect y="440" width="1456" height="4" fill="{{deep}}" opacity="0.35"/>
+
+  <!-- Mur bas et trois portes -->
+  <rect x="760" y="300" width="560" height="140" fill="{{deep}}"/>
+  <rect x="800" y="336" width="96" height="104" fill="{{shadow}}"/>
+  <rect x="992" y="336" width="96" height="104" fill="{{shadow}}"/>
+  <rect x="1184" y="336" width="96" height="104" fill="{{shadow}}"/>
+  <rect x="1000" y="344" width="80" height="96" fill="{{light}}" opacity="0.85"/>
+
+  <!-- Grand cadran au-dessus du mur -->
+  <rect x="1028" y="250" width="24" height="54" fill="{{shadow}}"/>
+  <circle cx="1040" cy="170" r="132" fill="{{shape}}"/>
+  <circle cx="1040" cy="170" r="104" fill="{{light}}" opacity="0.25"/>
+  <path d="M940 196 A104 104 0 0 1 1140 196" fill="none" stroke="{{shadow}}" stroke-width="8"/>
+  <rect x="936" y="190" width="10" height="22" fill="{{shadow}}"/>
+  <rect x="1035" y="62" width="10" height="24" fill="{{shadow}}"/>
+  <rect x="1134" y="190" width="10" height="22" fill="{{shadow}}"/>
+  <path d="M1040 176 L1112 104" stroke="{{subject}}" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="1040" cy="176" r="16" fill="{{subject}}"/>
+
+  <!-- Chemin des feuilles, qui se partage vers les portes -->
+  <path d="M0 560 L620 520 L848 444 L872 444 L640 540 L0 590 Z" fill="{{soft}}" opacity="0.55"/>
+  <path d="M620 520 L1040 444 L1064 444 L650 534 Z" fill="{{soft}}" opacity="0.7"/>
+  <path d="M630 528 L1232 444 L1256 444 L660 540 Z" fill="{{soft}}" opacity="0.55"/>
+  <use href="#sheet" transform="translate(120 566)"/>
+  <use href="#sheet" transform="translate(250 556)"/>
+  <use href="#sheet" transform="translate(380 548)"/>
+  <use href="#sheet" transform="translate(760 488) scale(0.8)"/>
+  <use href="#sheet" transform="translate(940 466) scale(0.7)"/>
+  <use href="#sheet" transform="translate(1120 466) scale(0.7)"/>
+
+  <!-- Employé qui relève une feuille arrêtée -->
+  <use href="#man" transform="translate(540 560) scale(1.7)"/>
+  <rect x="554" y="438" width="34" height="22" fill="{{light}}"/>
+  <path d="M548 452 L560 448" stroke="{{subject}}" stroke-width="9" stroke-linecap="round"/>
+</svg>

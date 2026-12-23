@@ -8,17 +8,17 @@
       "typeVersion": 1,
       "position": [
         0,
-        -200
+        -480
       ],
       "parameters": {
-        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n",
-        "height": 180,
+        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n\n\n**Onglet « Devis »** : numero (unique), email, objet_devis, date_envoi, statut, relances, fil_gmail. Seules les lignes au statut « envoyé » sont suivies. Dates en JJ/MM/AAAA ou AAAA-MM-JJ. objet_devis et fil_gmail viennent de l'e-mail où le devis est parti : son objet exact, et son fil (le champ threadId que rend un nœud Gmail de n8n). Le modèle ajoute relance_le et probleme. Quand votre feuille est choisie dans « Signaler dans la feuille » et « Enregistrer la relance », vérifiez que Column to Match On vaut numero : n8n peut avoir vidé ce champ.\n\n**Boucle** : à partir de « Une relance à la fois », chaque brouillon est noté dans la feuille avant de passer au suivant. Si le workflow s'arrête en route, ce qui est noté n'est pas refait.\n\n**Heure** : dans Settings, réglez Timezone sur Europe/Paris. L'import ne reprend pas ce réglage ; sans lui, n8n suit le fuseau de votre instance.",
+        "height": 540,
         "width": 460
       }
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000010",
-      "name": "Chaque jour ouvré à 9 h",
+      "name": "Du lundi au vendredi à 9 h",
       "type": "n8n-nodes-base.scheduleTrigger",
       "typeVersion": 1.2,
       "position": [
@@ -29,9 +29,17 @@
         "rule": {
           "interval": [
             {
-              "field": "days",
-              "daysInterval": 1,
-              "triggerAtHour": 9
+              "field": "weeks",
+              "weeksInterval": 1,
+              "triggerAtDay": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "triggerAtHour": 9,
+              "triggerAtMinute": 0
             }
           ]
         }
@@ -64,7 +72,8 @@
         "googleSheetsOAuth2Api": {
           "name": "Votre compte Google Sheets"
         }
-      }
+      },
+      "alwaysOutputData": true
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000012",
@@ -77,12 +86,12 @@
       ],
       "parameters": {
         "mode": "runOnceForAllItems",
-        "jsCode": "const jour = (d) => Math.floor((Date.now() - new Date(d).getTime()) / 86400000);\nconst out = [];\nfor (const it of $input.all()) {\n  const d = it.json;\n  if (d.statut !== 'envoyé') continue;\n  const j = jour(d.date_envoi);\n  const n = Number(d.relances || 0);\n  const etape = n === 0 && j >= 3 ? 1 : n === 1 && j >= 7 ? 2 : 0;\n  if (etape) out.push({ json: { ...d, etape, jours: j } });\n}\nreturn out;"
+        "jsCode": "// Lit 05/12/2026 (jour/mois/année) ou 2026-12-05. Toute autre écriture rend null.\nconst lireDate = (v) => {\n  const s = String(v ?? '').trim();\n  const fr = s.match(/^(\\d{1,2})[\\/.-](\\d{1,2})[\\/.-](\\d{4})(?!\\d)/);\n  const iso = s.match(/^(\\d{4})-(\\d{2})-(\\d{2})/);\n  const [a, m, j] = fr ? [fr[3], fr[2], fr[1]] : iso ? iso.slice(1) : [];\n  const d = new Date(Date.UTC(+a, m - 1, +j));\n  return d.getUTCDate() === +j && d.getUTCMonth() === m - 1 ? d : null;\n};\n// « Envoyé », « ENVOYÉ » et « envoye » comptent comme « envoyé ».\nconst pareil = (a, b) => String(a ?? '').trim().localeCompare(b, 'fr', { sensitivity: 'base' }) === 0;\nconst jours = (date) => Math.floor((Date.now() - date) / 86400000);\n\nconst lignes = $input.all().map((i) => i.json);\n// Onglet vide : n8n envoie une ligne sans colonne (réglage « Always Output Data » de la lecture).\nif (!Object.keys(lignes[0]).length) throw new Error(\"Onglet Devis : aucune ligne lue. Vérifiez la feuille et l'onglet choisis.\");\n\nconst out = [];\nfor (const d of lignes) {\n  if (!pareil(d.statut, 'envoyé')) continue;\n  // La feuille est mise à jour par numero : il doit être rempli et unique.\n  if (!d.numero) throw new Error(\"Onglet Devis : une ligne « envoyé » n'a pas de numero.\");\n  const envoi = lireDate(d.date_envoi);\n  let probleme = '';\n  if (!String(d.email ?? '').split(',').every((a) => a.includes('@'))) probleme = 'email absent ou mal écrit';\n  if (!envoi) probleme = 'date_envoi illisible : écrivez JJ/MM/AAAA';\n  if (lignes.filter((l) => String(l.numero) === String(d.numero)).length > 1) probleme = 'numero en double';\n  if (probleme) { out.push({ json: { ...d, probleme } }); continue; }\n\n  const age = jours(envoi);\n  const relances = Number(d.relances || 0);\n  const derniere = lireDate(d.relance_le);\n  // Première relance à J+3. Seconde à J+7, trois jours au moins après la première.\n  const etape = relances === 0 && age >= 3 ? 1\n    : relances === 1 && age >= 7 && (!derniere || jours(derniere) >= 3) ? 2 : 0;\n  if (etape) out.push({ json: { ...d, probleme: '', etape, envoi: envoi.getTime() } });\n}\nreturn out;"
       }
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000013",
-      "name": "Lire le fil de l'envoi",
+      "name": "Lire le fil Gmail",
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
@@ -93,22 +102,37 @@
         "resource": "thread",
         "operation": "get",
         "threadId": "={{ $json.fil_gmail }}",
-        "simple": true,
+        "simple": false,
         "options": {}
       },
       "credentials": {
         "gmailOAuth2": {
           "name": "Votre compte Gmail"
         }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000086",
+      "name": "Décider de la suite",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1040,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Une réponse du client est un message reçu après l'envoi du devis.\n// Nos propres messages (SENT) et les brouillons (DRAFT) n'en sont pas.\nconst d = $('Calculer l\\'étape').item.json;\nconst fil = $input.item.json;\nconst numero = d.numero;\nif (d.probleme) return { json: { numero, probleme: d.probleme } };\nif (fil.error || !fil.messages?.length) return { json: { numero, probleme: 'fil_gmail vide ou introuvable dans Gmail' } };\n\nconst porte = (msg, libelle) => (msg.labels ?? []).some((l) => l.id === libelle);\nconst date = (msg) => Number(msg.internalDate);\nconst messages = fil.messages.filter((msg) => !porte(msg, 'DRAFT'));\nconst envois = messages.filter((msg) => porte(msg, 'SENT') && date(msg) >= d.envoi).map(date);\nconst envoiDuDevis = envois.length ? Math.min(...envois) : d.envoi;\nconst repondu = messages.some((msg) => !porte(msg, 'SENT') && date(msg) >= envoiDuDevis);\n\nreturn { json: repondu ? { numero, statut: 'réponse reçue', probleme: '' } : { numero, probleme: '' } };"
       }
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000015",
-      "name": "Le client a répondu ?",
+      "name": "Relance à faire ?",
       "type": "n8n-nodes-base.if",
       "typeVersion": 2.2,
       "position": [
-        1040,
+        1300,
         200
       ],
       "parameters": {
@@ -121,7 +145,7 @@
           "conditions": [
             {
               "id": "c0nd-0000-4000-8000-000000000014",
-              "leftValue": "={{ ($json.messages ?? []).length > 1 }}",
+              "leftValue": "={{ !$json.probleme && !$json.statut }}",
               "rightValue": "",
               "operator": {
                 "type": "boolean",
@@ -136,38 +160,27 @@
       }
     },
     {
-      "id": "a1b2c3d4-0000-4000-8000-000000000016",
-      "name": "Brouillon de relance",
-      "type": "n8n-nodes-base.gmail",
-      "typeVersion": 2.1,
+      "id": "a1b2c3d4-0000-4000-8000-000000000102",
+      "name": "Une relance à la fois",
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
       "position": [
-        1300,
-        290
+        1560,
+        110
       ],
       "parameters": {
-        "resource": "draft",
-        "operation": "create",
-        "subject": "={{ 'Re : ' + $('Calculer l\\'étape').item.json.objet_devis }}",
-        "message": "={{ 'Bonjour,\\n\\nJe me permets de revenir vers vous au sujet du devis ' + $('Calculer l\\'étape').item.json.numero + '. Souhaitez-vous que nous en parlions ?\\n\\nBien cordialement' }}",
-        "options": {
-          "sendTo": "={{ $('Calculer l\\'étape').item.json.email }}",
-          "threadId": "={{ $('Calculer l\\'étape').item.json.fil_gmail }}"
-        }
-      },
-      "credentials": {
-        "gmailOAuth2": {
-          "name": "Votre compte Gmail"
-        }
+        "batchSize": 1,
+        "options": {}
       }
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000017",
-      "name": "Noter la relance",
+      "name": "Signaler dans la feuille",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
       "position": [
         1560,
-        290
+        -100
       ],
       "parameters": {
         "operation": "update",
@@ -182,18 +195,16 @@
           "mode": "name"
         },
         "columns": {
-          "mappingMode": "defineBelow",
-          "value": {
-            "numero": "={{ $('Calculer l\\'étape').item.json.numero }}",
-            "relances": "={{ $('Calculer l\\'étape').item.json.etape }}",
-            "statut": "={{ $('Calculer l\\'étape').item.json.etape === 2 ? 'à appeler' : 'envoyé' }}"
-          },
+          "mappingMode": "autoMapInputData",
+          "value": {},
           "matchingColumns": [
             "numero"
           ],
           "schema": []
         },
-        "options": {}
+        "options": {
+          "cellFormat": "RAW"
+        }
       },
       "credentials": {
         "googleSheetsOAuth2Api": {
@@ -202,12 +213,51 @@
       }
     },
     {
-      "id": "a1b2c3d4-0000-4000-8000-000000000018",
-      "name": "Marquer « réponse reçue »",
+      "id": "a1b2c3d4-0000-4000-8000-000000000016",
+      "name": "Brouillon de relance",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        1820,
+        110
+      ],
+      "parameters": {
+        "resource": "draft",
+        "operation": "create",
+        "subject": "={{ 'Re: ' + $('Calculer l\\'étape').item.json.objet_devis }}",
+        "message": "={{ 'Bonjour,\\n\\nJe me permets de revenir vers vous au sujet du devis ' + $('Calculer l\\'étape').item.json.numero + '. Souhaitez-vous que nous en parlions ?\\n\\nBien cordialement' }}",
+        "options": {
+          "sendTo": "={{ $('Calculer l\\'étape').item.json.email }}",
+          "threadId": "={{ $('Calculer l\\'étape').item.json.fil_gmail }}"
+        }
+      },
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Votre compte Gmail"
+        }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000087",
+      "name": "Noter la relance",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2080,
+        110
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const d = $('Calculer l\\'étape').item.json;\nreturn {\n  json: {\n    numero: d.numero,\n    relances: d.etape,\n    statut: d.etape === 2 ? 'à appeler' : 'envoyé',\n    relance_le: new Date().toLocaleDateString('fr-FR', { timeZone: 'Europe/Paris' }),\n    probleme: '',\n  },\n};"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000103",
+      "name": "Enregistrer la relance",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
       "position": [
-        1300,
+        2340,
         110
       ],
       "parameters": {
@@ -223,27 +273,29 @@
           "mode": "name"
         },
         "columns": {
-          "mappingMode": "defineBelow",
-          "value": {
-            "numero": "={{ $('Calculer l\\'étape').item.json.numero }}",
-            "statut": "réponse reçue"
-          },
+          "mappingMode": "autoMapInputData",
+          "value": {},
           "matchingColumns": [
             "numero"
           ],
           "schema": []
         },
-        "options": {}
+        "options": {
+          "cellFormat": "RAW"
+        }
       },
       "credentials": {
         "googleSheetsOAuth2Api": {
           "name": "Votre compte Google Sheets"
         }
-      }
+      },
+      "retryOnFail": true,
+      "maxTries": 5,
+      "waitBetweenTries": 5000
     }
   ],
   "connections": {
-    "Chaque jour ouvré à 9 h": {
+    "Du lundi au vendredi à 9 h": {
       "main": [
         [
           {
@@ -269,33 +321,56 @@
       "main": [
         [
           {
-            "node": "Lire le fil de l'envoi",
+            "node": "Lire le fil Gmail",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Lire le fil de l'envoi": {
+    "Lire le fil Gmail": {
       "main": [
         [
           {
-            "node": "Le client a répondu ?",
+            "node": "Décider de la suite",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Le client a répondu ?": {
+    "Décider de la suite": {
       "main": [
         [
           {
-            "node": "Marquer « réponse reçue »",
+            "node": "Relance à faire ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Relance à faire ?": {
+      "main": [
+        [
+          {
+            "node": "Une relance à la fois",
             "type": "main",
             "index": 0
           }
         ],
+        [
+          {
+            "node": "Signaler dans la feuille",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Une relance à la fois": {
+      "main": [
+        [],
         [
           {
             "node": "Brouillon de relance",
@@ -315,11 +390,34 @@
           }
         ]
       ]
+    },
+    "Noter la relance": {
+      "main": [
+        [
+          {
+            "node": "Enregistrer la relance",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Enregistrer la relance": {
+      "main": [
+        [
+          {
+            "node": "Une relance à la fois",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "pinData": {},
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris"
   },
   "tags": [],
   "meta": {

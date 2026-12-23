@@ -610,8 +610,8 @@ const RESSOURCES: MegaMenuSection = {
     kicker: { fr: 'CAS VEDETTE', en: 'FEATURED CASE' },
     label: { fr: 'Amploi', en: 'Amploi' },
     body: {
-      fr: 'Livré en 6 semaines : capture des demandes et routage automatique dans HubSpot, site structuré pour être cité par les moteurs IA.',
-      en: 'Delivered in 6 weeks: lead capture and automatic routing into HubSpot, site structured to be cited by AI engines.',
+      fr: 'Livré en 6 semaines : capture des demandes et routage automatique dans HubSpot, site balisé en schema.org pour les moteurs de recherche.',
+      en: 'Delivered in 6 weeks: lead capture and automatic routing into HubSpot, site marked up in schema.org for search engines.',
     },
     cta: { fr: 'Lire le cas Amploi →', en: 'Read the Amploi case →' },
     href: '/cas-clients/amploi',

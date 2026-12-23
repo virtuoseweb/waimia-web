@@ -8,7 +8,7 @@
   "description_en": "Receipt, reading, matching, allocation: what an AI does on a supplier invoice, the controls to keep and the test before a quote.",
   "slug": "automatisation-factures-fournisseurs-pme",
   "publishedAt": "2026-10-16",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-23",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
@@ -37,12 +37,12 @@
       "type": "enterprise"
     },
     {
-      "name": "Direction générale des Finances publiques, guide pratique de la facturation électronique (juillet 2026), réponses 3 et 14 (factures reçues par mail, PDF ou papier ; canal alternatif), lu le 16 octobre 2026",
+      "name": "Direction générale des Finances publiques, guide pratique de démarrage de la facturation électronique (mise à jour décembre 2026), réponses 3 et 14 (factures reçues par mail, PDF ou papier ; canal alternatif), lu le 23 décembre 2026",
       "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/guide_pratique_facturation_electronique.pdf",
       "type": "state"
     },
     {
-      "name": "Direction générale des Finances publiques, « Je consulte la liste des plateformes agréées » (page modifiée le 23 novembre 2026) et listes PDF des opérateurs immatriculés, lue le 6 décembre 2026",
+      "name": "Direction générale des Finances publiques, « Je consulte la liste des plateformes agréées » (page modifiée le 18 décembre 2026) et sa liste PDF, lues le 23 décembre 2026",
       "url": "https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees",
       "type": "state"
     },
@@ -137,12 +137,12 @@
       "type": "enterprise"
     },
     {
-      "name": "Libeo, Fonctionnalités, lue le 6 décembre 2026",
+      "name": "Libeo, Fonctionnalités, lue le 23 décembre 2026",
       "url": "https://libeo.io/fonctionnalites",
       "type": "enterprise"
     },
     {
-      "name": "Libeo, Factures fournisseurs, lue le 6 décembre 2026",
+      "name": "Libeo, Factures fournisseurs, lue le 23 décembre 2026",
       "url": "https://libeo.io/fonctionnalites/factures-fournisseurs",
       "type": "enterprise"
     },
@@ -152,7 +152,7 @@
       "type": "enterprise"
     },
     {
-      "name": "Libeo, Tarifs, lue le 6 décembre 2026",
+      "name": "Libeo, Tarifs, lue le 23 décembre 2026",
       "url": "https://libeo.io/tarifs",
       "type": "enterprise"
     }
@@ -171,7 +171,7 @@
     },
     {
       "q": "Faut-il valider chaque facture à la main ?",
-      "a": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Le paiement reste approuvé par une personne dans tous les cas. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur."
+      "a": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Dans tous les cas, vous faites le paiement vous-même. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur."
     },
     {
       "q": "Logiciel du marché ou agent IA sur mesure ?",
@@ -195,7 +195,7 @@
     },
     {
       "q": "Les factures PDF vont-elles disparaître ?",
-      "a": "Pas du jour au lendemain. La fiche de la DGFiP indique qu'un PDF ordinaire n'est plus conforme à la réglementation, et que les PME n'ont l'obligation d'émettre des factures électroniques qu'au 1er septembre 2027. Le guide pratique de la DGFiP (juillet 2026) précise qu'une facture reçue par mail, en PDF ou sur papier ne doit pas être écartée pour ce seul motif si elle correspond à une opération réelle et comporte les éléments nécessaires. Prévoyez donc un parcours qui lise les deux formes."
+      "a": "Pas du jour au lendemain. La fiche de la DGFiP indique qu'un PDF ordinaire n'est plus conforme à la réglementation, et que les PME n'ont l'obligation d'émettre des factures électroniques qu'au 1er septembre 2027. Le guide pratique de la DGFiP (décembre 2026) précise qu'une facture reçue par mail, en PDF ou sur papier ne doit pas être écartée pour ce seul motif si elle correspond à une opération réelle et comporte les éléments nécessaires. Prévoyez donc un parcours qui lise les deux formes."
     }
   ],
   "faq_en": [
@@ -209,7 +209,7 @@
     },
     {
       "q": "Must every invoice be approved by hand?",
-      "a": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. Payment stays approved by a person in all cases. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
+      "a": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. In every case, you make the payment yourself. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
     },
     {
       "q": "Off-the-shelf software or a custom AI agent?",
@@ -233,7 +233,7 @@
     },
     {
       "q": "Will PDF invoices disappear?",
-      "a": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (July 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
+      "a": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (December 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
     }
   ],
   "sections": [
@@ -288,7 +288,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
-      "updatedDate": "7 décembre 2026"
+      "updatedDate": "23 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -441,8 +441,8 @@
       "kicker_en": "§ The comparison",
       "heading_fr": "Ce que chaque outil affiche pour une facture fournisseur",
       "heading_en": "What each tool shows for a supplier invoice",
-      "caption_fr": "Sources : pages produit, tarifs et centre d'aide de chaque éditeur ; liste des plateformes agréées de la DGFiP (page mise à jour le 23 novembre 2026). Prix hors taxes, tels qu'affichés : ils changent.",
-      "caption_en": "Sources: product, pricing and help-centre pages of each vendor; DGFiP list of approved platforms (page updated 23 November 2026). Prices excluding VAT, as displayed: they change.",
+      "caption_fr": "Sources : pages produit, tarifs et centre d'aide de chaque éditeur ; liste des plateformes agréées de la DGFiP (page mise à jour le 18 décembre 2026). Prix hors taxes, tels qu'affichés : ils changent.",
+      "caption_en": "Sources: product, pricing and help-centre pages of each vendor; DGFiP list of approved platforms (page updated 18 December 2026). Prices excluding VAT, as displayed: they change.",
       "columns_fr": [
         "Outil",
         "Réception et lecture",
@@ -478,7 +478,7 @@
           "Libeo",
           "L'OCR capte montants, échéances et coordonnées bancaires. L'outil associe la facture à ses avoirs, bons de commande, bons de livraison et devis, attribue le compte de charge et de TVA d'après votre historique, et signale les doublons.",
           "Virement depuis Libeo, programmé ou en masse. IBAN contrôlé contre le SIREN du fournisseur, alerte en cas de changement d'IBAN. Circuits d'approbation par catégorie, montant ou fournisseur.",
-          "Absente des deux listes de plateformes agréées de la DGFiP ; Libeo se dit compatible avec la facture électronique. Prix sur devis."
+          "Absente de la liste des plateformes agréées de la DGFiP ; Libeo dit collaborer avec Sérès, qui y figure. Prix sur devis."
         ]
       ],
       "rows_en": [
@@ -504,7 +504,7 @@
           "Libeo",
           "OCR captures amounts, due dates and bank details. The tool links the invoice to its credit notes, purchase orders, delivery notes and quotes, assigns the expense and VAT account from your history, and flags duplicates.",
           "Transfer from Libeo, scheduled or in bulk. IBAN checked against the supplier's SIREN, alert on an IBAN change. Approval flows by category, amount or supplier.",
-          "Absent from both DGFiP lists of approved platforms; Libeo says it is compatible with e-invoicing. Price on quote."
+          "Absent from the DGFiP list of approved platforms; Libeo says it works with Sérès, which is on it. Price on quote."
         ]
       ],
       "variant": "editorial"
@@ -740,8 +740,8 @@
         {
           "q_fr": "Faut-il valider chaque facture à la main ?",
           "q_en": "Must every invoice be approved by hand?",
-          "a_fr": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Le paiement reste approuvé par une personne dans tous les cas. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur.",
-          "a_en": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. Payment stays approved by a person in all cases. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
+          "a_fr": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Dans tous les cas, vous faites le paiement vous-même. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur.",
+          "a_en": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. In every case, you make the payment yourself. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
         },
         {
           "q_fr": "Logiciel du marché ou agent IA sur mesure ?",
@@ -776,8 +776,8 @@
         {
           "q_fr": "Les factures PDF vont-elles disparaître ?",
           "q_en": "Will PDF invoices disappear?",
-          "a_fr": "Pas du jour au lendemain. La fiche de la DGFiP indique qu'un PDF ordinaire n'est plus conforme à la réglementation, et que les PME n'ont l'obligation d'émettre des factures électroniques qu'au 1er septembre 2027. Le guide pratique de la DGFiP (juillet 2026) précise qu'une facture reçue par mail, en PDF ou sur papier ne doit pas être écartée pour ce seul motif si elle correspond à une opération réelle et comporte les éléments nécessaires. Prévoyez donc un parcours qui lise les deux formes.",
-          "a_en": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (July 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
+          "a_fr": "Pas du jour au lendemain. La fiche de la DGFiP indique qu'un PDF ordinaire n'est plus conforme à la réglementation, et que les PME n'ont l'obligation d'émettre des factures électroniques qu'au 1er septembre 2027. Le guide pratique de la DGFiP (décembre 2026) précise qu'une facture reçue par mail, en PDF ou sur papier ne doit pas être écartée pour ce seul motif si elle correspond à une opération réelle et comporte les éléments nécessaires. Prévoyez donc un parcours qui lise les deux formes.",
+          "a_en": "The DGFiP factsheet states that an ordinary PDF is no longer compliant, and that SMBs are only required to issue electronic invoices on 1 September 2027. The DGFiP practical guide (December 2026) answers yes: an invoice received by email, as a PDF or on paper must not be rejected on that ground alone if it matches a real transaction and carries the necessary details. So plan a flow that reads both forms."
         }
       ]
     },

@@ -6,7 +6,7 @@
   "description_en": "Website and WordPress maintenance for SMEs: from €{{prix.web.maintenance.essentielle.en}} a month excl. VAT, no commitment. Updates, backups, security, small edits. Bordeaux.",
   "slug": "maintenance-growth",
   "publishedAt": "2026-06-22T00:00:00.000Z",
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "acquisition",
   "tags": [
     "maintenance-growth",
@@ -29,7 +29,7 @@
     },
     {
       "q": "Quelle différence avec la création du site ?",
-      "a": "La création est un chantier ponctuel, à prix fixe selon la taille de votre structure : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Beaucoup de sites meurent faute du second : c'est exactement ce qu'on évite. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.solo}} € HT par mois avec un engagement de 24 mois."
+      "a": "La création est un chantier ponctuel, à prix fixe selon la taille de votre structure : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.solo}} € HT par mois avec un engagement de 24 mois."
     },
     {
       "q": "Qu'est-ce qui est inclus dans la formule Essentielle, à {{prix.web.maintenance.essentielle}} € par mois ?",
@@ -61,7 +61,7 @@
     },
     {
       "q": "Vous êtes basés où, et faut-il être à Bordeaux ?",
-      "a": "Le studio est à Bordeaux et accompagne des PME en local comme à distance. Le suivi, le reporting et les points réguliers se font en visio ou sur site selon votre préférence. La proximité aide pour les premiers ateliers, mais elle n'est pas une condition."
+      "a": "Le studio est à Bordeaux et accompagne des PME en local comme à distance. Le suivi, le reporting et les points réguliers se font en visio, ou sur site si le devis le prévoit. La proximité aide pour les premiers ateliers, mais elle n'est pas une condition."
     },
     {
       "q": "Vous gérez l'hébergement Vercel de mon site ?",
@@ -75,7 +75,7 @@
     },
     {
       "q": "How is this different from building the site?",
-      "a": "The build is a one-off project, at a fixed price set by the size of your organisation: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Many sites die for lack of the second: that's exactly what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.solo.en}} excl. VAT a month with a 24-month commitment."
+      "a": "The build is a one-off project, at a fixed price set by the size of your organisation: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Without it, a site ages and nobody notices: that is what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.solo.en}} excl. VAT a month with a 24-month commitment."
     },
     {
       "q": "What's included in the Essential plan, at €{{prix.web.maintenance.essentielle.en}} a month?",
@@ -107,7 +107,7 @@
     },
     {
       "q": "Where are you based, and do we need to be in Bordeaux?",
-      "a": "The studio is in Bordeaux and supports SMBs locally and remotely. Follow-up, reporting and regular reviews happen by video or on site depending on your preference. Proximity helps for the first workshops, but it isn't a condition."
+      "a": "The studio is in Bordeaux and supports SMBs locally and remotely. Follow-up, reporting and regular reviews happen by video, or on site if the quote provides for it. Proximity helps for the first workshops, but it isn't a condition."
     },
     {
       "q": "Do you manage the Vercel hosting of my site?",
@@ -336,8 +336,8 @@
       "kicker_en": "§ Maturity",
       "h2_fr": "Les 6 niveaux d'un site entretenu",
       "h2_en": "The 6 levels of a tended site",
-      "lede_fr": "Du site abandonné au système en amélioration continue, six paliers. La plupart des PME campent au deuxième. On vous situe, puis on vous fait monter d'un cran.",
-      "lede_en": "From an abandoned site to a system in continuous improvement, six tiers. Most SMEs camp at the second. We place you, then move you up a notch.",
+      "lede_fr": "Du site abandonné au système en amélioration continue, six paliers. On vous situe, puis on vous fait monter d'un cran.",
+      "lede_en": "From an abandoned site to a system in continuous improvement, six tiers. We place you, then move you up a notch.",
       "steps": [
         {
           "title_fr": "Livré puis oublié",
@@ -662,8 +662,8 @@
           "sector_en": "HR and occupational health",
           "duration": "Suivi continu",
           "stack": "GEO · Maintenance · Évolutions",
-          "impact_fr": "Site créé avec formulaires branchés HubSpot et balisage schema.org pensé pour les citations IA, tenu et enrichi dans la durée (Perplexity, ChatGPT, Claude).",
-          "impact_en": "Site built with HubSpot-connected forms and schema.org markup designed for AI citations, maintained and enriched over time (Perplexity, ChatGPT, Claude).",
+          "impact_fr": "Site livré avec ses formulaires branchés à HubSpot, un graphe schema.org et un fichier llm.md.",
+          "impact_en": "Site delivered with HubSpot-connected forms, a schema.org graph and an llm.md file.",
           "href": "/cas-clients/amploi",
           "media_src": "/images/illustrations/ds/super-girl-ink.webp",
           "media_alt_fr": "Une femme en lunettes de soleil au milieu d'une foule d'hommes en costume, dont plusieurs portent des lunettes sombres.",
@@ -681,8 +681,8 @@
       "kicker_en": "§ Light maintenance",
       "h2_fr": "Combien coûte la maintenance de votre site",
       "h2_en": "How much your site maintenance costs",
-      "lede_fr": "Trois formules mensuelles, sans engagement et sans devis : {{prix.web.maintenance.essentielle}}, {{prix.web.maintenance.boutique}} ou {{prix.web.maintenance.serenite}} € HT par mois. Un appel de cadrage de 30 minutes suffit à choisir.",
-      "lede_en": "Three monthly plans, with no commitment and no quote: €{{prix.web.maintenance.essentielle.en}}, €{{prix.web.maintenance.boutique.en}} or €{{prix.web.maintenance.serenite.en}} excl. VAT a month. A 30-minute scoping call is enough to choose.",
+      "lede_fr": "Trois formules mensuelles, sans engagement et sans devis : {{prix.web.maintenance.essentielle}}, {{prix.web.maintenance.boutique}} ou {{prix.web.maintenance.serenite}} € HT par mois. L'audit gratuit de 45 minutes en visio suffit à choisir.",
+      "lede_en": "Three monthly plans, with no commitment and no quote: €{{prix.web.maintenance.essentielle.en}}, €{{prix.web.maintenance.boutique.en}} or €{{prix.web.maintenance.serenite.en}} excl. VAT a month. The free 45-minute audit by video call is enough to choose.",
       "tiers": [
         {
           "name_fr": "Essentielle",
@@ -827,16 +827,16 @@
             "Exchanges on WhatsApp, weekly check-in"
           ],
           "cta": {
-            "label_fr": "Cadrer le chantier →",
-            "label_en": "Scope the work →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=maintenance-growth&intent=developpement-pro",
             "variant": "ghost"
           },
           "featured": false
         }
       ],
-      "footnote_fr": "Prix HT, par mois. Un appel de cadrage de 30 minutes suffit à choisir entre maintenance légère et développement.",
-      "footnote_en": "Prices excl. VAT, per month. A 30-minute scoping call is enough to choose between light maintenance and development."
+      "footnote_fr": "Prix HT, par mois. L'audit gratuit de 45 minutes en visio suffit à choisir entre maintenance légère et développement.",
+      "footnote_en": "Prices excl. VAT, per month. The free 45-minute audit by video call is enough to choose between light maintenance and development."
     },
     {
       "type": "eeat-panel",
@@ -860,8 +860,8 @@
         {
           "q_fr": "Quelle différence avec la création du site ?",
           "q_en": "How is this different from building the site?",
-          "a_fr": "La création est un chantier ponctuel, à prix fixe selon la taille de votre structure : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Beaucoup de sites meurent faute du second : c'est exactement ce qu'on évite. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.solo}} € HT par mois avec un engagement de 24 mois.",
-          "a_en": "The build is a one-off project, at a fixed price set by the size of your organisation: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Many sites die for lack of the second: that's exactly what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.solo.en}} excl. VAT a month with a 24-month commitment."
+          "a_fr": "La création est un chantier ponctuel, à prix fixe selon la taille de votre structure : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.solo}} € HT par mois avec un engagement de 24 mois.",
+          "a_en": "The build is a one-off project, at a fixed price set by the size of your organisation: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Without it, a site ages and nobody notices: that is what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.solo.en}} excl. VAT a month with a 24-month commitment."
         },
         {
           "q_fr": "Qu'est-ce qui est inclus dans la formule Essentielle, à {{prix.web.maintenance.essentielle}} € par mois ?",
@@ -908,8 +908,8 @@
         {
           "q_fr": "Vous êtes basés où, et faut-il être à Bordeaux ?",
           "q_en": "Where are you based, and do we need to be in Bordeaux?",
-          "a_fr": "Le studio est à Bordeaux et accompagne des PME en local comme à distance. Le suivi, le reporting et les points réguliers se font en visio ou sur site selon votre préférence. La proximité aide pour les premiers ateliers, mais elle n'est pas une condition.",
-          "a_en": "The studio is in Bordeaux and supports SMBs locally and remotely. Follow-up, reporting and regular reviews happen by video or on site depending on your preference. Proximity helps for the first workshops, but it isn't a condition."
+          "a_fr": "Le studio est à Bordeaux et accompagne des PME en local comme à distance. Le suivi, le reporting et les points réguliers se font en visio, ou sur site si le devis le prévoit. La proximité aide pour les premiers ateliers, mais elle n'est pas une condition.",
+          "a_en": "The studio is in Bordeaux and supports SMBs locally and remotely. Follow-up, reporting and regular reviews happen by video, or on site if the quote provides for it. Proximity helps for the first workshops, but it isn't a condition."
         },
         {
           "q_fr": "Vous gérez l'hébergement Vercel de mon site ?",

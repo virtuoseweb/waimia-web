@@ -28,6 +28,12 @@
  */
 
 import { SITE } from "../site.config";
+import { maskEmail } from "./mask-email";
+
+/** Au-delà, Resend est tenu pour en panne : un service muet ne retient jamais le formulaire. */
+const SEND_TIMEOUT_MS = 10_000;
+/** L'audience n'est qu'un complément de l'e-mail : elle attend moins. */
+const AUDIENCE_TIMEOUT_MS = 5_000;
 
 // Clé et URL lus AU MOMENT DE L'APPEL (pas à l'import) : même comportement en production
 // (Astro/Vite remplace `import.meta.env.X` à la compilation) et testable sous node avec un
@@ -40,7 +46,7 @@ function resendApiUrl(): string {
     "https://api.resend.com"
   );
 }
-function resendApiKey(): string | undefined {
+export function resendApiKey(): string | undefined {
   return (import.meta.env.RESEND_API_KEY as string | undefined) || undefined;
 }
 
@@ -104,7 +110,7 @@ export async function sendEmail({
 }: SendArgs) {
   const apiKey = resendApiKey();
   if (!apiKey) {
-    console.warn("[resend] skipped (no API key)", { to, subject });
+    console.warn("[resend] skipped (no API key)", { to: maskEmail(String(to)), subject: maskEmail(subject) });
     return { id: "dev-no-send", skipped: true };
   }
 
@@ -127,10 +133,11 @@ export async function sendEmail({
       "Content-Type": "application/json",
     },
     body: JSON.stringify(body),
+    signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
   });
 
   if (!response.ok) {
-    const errBody = await response.text();
+    const errBody = maskEmail(await response.text());
     console.error("[resend] send error", response.status, errBody);
     throw new Error(`Resend API ${response.status}: ${errBody.slice(0, 200)}`);
   }
@@ -150,6 +157,7 @@ export async function cancelEmail(id: string): Promise<{ ok: boolean }> {
     const response = await fetch(`${resendApiUrl()}/emails/${encodeURIComponent(id)}/cancel`, {
       method: "POST",
       headers: { Authorization: `Bearer ${apiKey}` },
+      signal: AbortSignal.timeout(SEND_TIMEOUT_MS),
     });
     if (!response.ok) {
       console.error("[resend] cancel error", response.status);
@@ -164,7 +172,9 @@ export async function cancelEmail(id: string): Promise<{ ok: boolean }> {
 
 /* ───── Helper · événement Automations ─────
    Ajoute le contact à l'audience Resend (déclenche les Automations dashboard
-   qui écoutent sur audience + tags d'email). Cf docs/09-integrations.md. */
+   qui écoutent sur audience + tags d'email). Cf docs/09-integrations.md.
+   Ne lève jamais : appelé une fois l'essentiel fait (demande transmise, fichier livré), son échec
+   se lit dans le journal et ne fait pas passer l'envoi pour perdu. */
 type EventName =
   | "lead_magnet_downloaded"
   | "academy_completed"
@@ -181,7 +191,7 @@ interface EventPayload {
 export async function emitEvent(name: EventName, payload: EventPayload) {
   const apiKey = resendApiKey();
   if (!apiKey) {
-    console.warn("[resend] event skipped (no API key)", { name, payload });
+    console.warn("[resend] event skipped (no API key)", { name, email: maskEmail(payload.email) });
     return { skipped: true };
   }
 
@@ -189,7 +199,7 @@ export async function emitEvent(name: EventName, payload: EventPayload) {
   if (!audienceId) {
     console.info("[resend] no audience configured, event tag-only", {
       name,
-      email: payload.email,
+      email: maskEmail(payload.email),
     });
     return { skipped: false, audienceless: true };
   }
@@ -201,23 +211,27 @@ export async function emitEvent(name: EventName, payload: EventPayload) {
       : {}),
   };
 
-  const response = await fetch(
-    `${resendApiUrl()}/audiences/${audienceId}/contacts`,
-    {
-      method: "POST",
-      headers: {
-        Authorization: `Bearer ${apiKey}`,
-        "Content-Type": "application/json",
+  try {
+    const response = await fetch(
+      `${resendApiUrl()}/audiences/${audienceId}/contacts`,
+      {
+        method: "POST",
+        headers: {
+          Authorization: `Bearer ${apiKey}`,
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(body),
+        signal: AbortSignal.timeout(AUDIENCE_TIMEOUT_MS),
       },
-      body: JSON.stringify(body),
-    },
-  );
+    );
 
-  // Idempotent : Resend retourne 200 OK pour duplicate, ou 422 selon version
-  if (!response.ok && response.status !== 422) {
-    const errBody = await response.text();
-    console.warn("[resend] event error (non-fatal)", response.status, errBody);
-    return { skipped: false, idempotent: true };
+    // Idempotent : Resend retourne 200 OK pour duplicate, ou 422 selon version
+    if (!response.ok && response.status !== 422) {
+      console.warn("[resend] event error (non-fatal)", response.status, maskEmail(await response.text()));
+      return { skipped: false, idempotent: true };
+    }
+  } catch (err) {
+    console.warn("[resend] event failed (non-fatal)", err);
   }
 
   return { skipped: false };

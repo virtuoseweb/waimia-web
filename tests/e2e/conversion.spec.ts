@@ -71,6 +71,32 @@ test.describe("contact · paramètres d'URL", () => {
     }
     expect(apiCalls).toBe(0);
   });
+
+  test("lettre : case décochée, 24 px au moins, au clavier, envoyée seulement si elle est cochée", async ({ page }) => {
+    const sent: Record<string, unknown>[] = [];
+    // Un 500 laisse la page en place : on lit ce que le formulaire envoie, sans et avec la case.
+    await page.route("**/api/contact", (route) => {
+      sent.push(route.request().postDataJSON());
+      return route.fulfill({ status: 500, contentType: "application/json", body: '{"ok":false}' });
+    });
+    await page.goto("/contact?intent=message");
+    const form = page.locator('form[name="contact"]');
+    const letter = form.getByLabel("Je veux aussi recevoir la lettre de Waimia, une fois par mois au plus.");
+    await expect(letter).not.toBeChecked();
+    const box = (await letter.boundingBox())!;
+    expect(Math.min(box.width, box.height)).toBeGreaterThanOrEqual(24);
+    await form.locator('[name="name"]').fill("Prospect Test");
+    await form.locator('[name="email"]').fill("prospect@example.com");
+    await form.locator('[name="phone"]').fill("06 12 34 56 78");
+    await form.locator('[name="brief"]').fill("Un besoin réel.");
+    await page.locator("[data-contact-submit]").click();
+    await expect(page.locator("[data-contact-status]")).toBeVisible();
+    await letter.focus();
+    await page.keyboard.press("Space");
+    await expect(letter).toBeChecked();
+    await page.locator("[data-contact-submit]").click();
+    await expect.poll(() => sent.map((s) => s.newsletter)).toEqual([undefined, "on"]);
+  });
 });
 
 test("audit-ia-pme : h1, exemple étiqueté, CTA vers la prise de RDV", async ({ page }) => {
@@ -108,6 +134,19 @@ test("diagnostic maturité IA : questions → score → restitution → CTA audi
   const band = page.locator('[data-lcb][data-slug="diagnostic-maturite-ia"]');
   await expect(band).toBeVisible();
   await expect(band.locator('input[name="email"]')).toHaveValue("");
+});
+
+test("diagnostic maturité IA au niveau 5 : ni point faible ni audit, le formulaire de contact à la place", async ({ page }) => {
+  await page.goto("/ressources/diagnostics/maturite-ia");
+  for (let i = 1; i <= 10; i++) await page.locator(`input[name="q${i}"][value="3"]`).check();
+  await page.locator("[data-md-form] button[type=submit]").click();
+  const result = page.locator("[data-md-result]");
+  await expect(result.locator("[data-md-level]")).toHaveText("5");
+  await expect(result.locator("[data-md-weak-name]")).toHaveText("aucun");
+  await expect(result.locator("[data-md-order]")).toContainText("rien ne bloque");
+  await expect(result.locator(".is-weak")).toHaveCount(0);
+  await expect(result.locator(`a[href="${AUDIT_BOOKING}"]`)).toBeHidden();
+  await expect(result.locator('a[href="/contact?intent=message"]')).toBeVisible();
 });
 
 test("grille des tâches : calcul et classement", async ({ page }) => {

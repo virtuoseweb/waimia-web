@@ -15,7 +15,10 @@
  *    jamais stocké. Échec du PDF : e-mail sans pièce jointe, alerte marquée, `pdf: null` + `warning`
  *    (décision Simon, 11 octobre 2026) ;
  *  - honeypot `website`, soumission trop rapide ou sans horodatage : faux succès, AVANT toute
- *    validation, lecture de fichier ou e-mail au visiteur ; la demande part à l'équipe en [Suspect].
+ *    validation, lecture de fichier ou e-mail au visiteur ; la demande part à l'équipe en [Suspect],
+ *    et si cette alerte ne part pas, la réponse est une erreur ;
+ *  - une fois le fichier livré, un échec de l'audience ou de la lettre ne le fait jamais passer pour
+ *    perdu : l'équipe reçoit l'adresse à inscrire à la main.
  *
  * Lecture des fichiers privés (fonction Vercel). Les fichiers de `private/telechargements/`
  * sont déclarés à la fonction par `adapter: vercel({ includeFiles })` (astro.config.mjs) :
@@ -34,6 +37,8 @@ import { sendEmail, cancelEmail, EMAIL_INTERNAL_TO, emitEvent } from "./resend";
 import { isPersonalMailbox, RELANCE_DELAY_MS, refusUrl, relanceEnabled } from "./relance";
 import RelanceJ3, { relanceHeaders, relanceSubject } from "./emails/RelanceJ3";
 import { upsertSubscriber } from "./mailerlite";
+import { sendLettreAlert } from "./lettre-alert";
+import { maskEmail } from "./mask-email";
 import { hasTiming, isBotSubmission } from "./honeypot";
 import { sendSuspectAlert } from "./suspect-alert";
 import { isValidPhone } from "./phone";
@@ -45,7 +50,7 @@ import { computeLeadTool, type LeadToolPayload, type LeadToolResult } from "./le
 import { LeadToolPayloadSchema } from "./lead-tools/schema";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, leadSourceRows } from "./lead-source";
 import { digestLeadTool, gmailComposeUrl, replyDraft } from "./lead-tools/digest";
-import { AUDIT_RDV_URL } from "./lead-tools/links";
+import { AUDIT_RDV_URL, CONTACT_MESSAGE_URL } from "./lead-tools/links";
 import { renderLeadToolPdf } from "./pdf";
 
 export const MSGS = {
@@ -59,6 +64,7 @@ export const MSGS = {
     resource_unavailable: `Ce fichier est momentanément indisponible. Écrivez-nous à ${SITE.email}, nous vous l'envoyons.`,
     invalid_result: "Les réponses envoyées sont incomplètes ou hors limites. Vérifiez le formulaire et réessayez.",
     invalid_fields: "Un champ est invalide (entreprise trop longue ou téléphone mal formé).",
+    received: "Votre demande est bien arrivée, mais l'envoi automatique n'a pas pu se faire. Nous vous répondons par e-mail.",
   },
   en: {
     invalid_email: "Invalid email address.",
@@ -70,6 +76,7 @@ export const MSGS = {
     resource_unavailable: `This file is temporarily unavailable. Write to ${SITE.email} and we will send it to you.`,
     invalid_result: "The answers sent are incomplete or out of range. Check the form and try again.",
     invalid_fields: "A field is invalid (company too long or malformed phone).",
+    received: "Your request has arrived, but the automatic delivery could not run. We will reply by email.",
   },
 } as const;
 
@@ -188,13 +195,13 @@ async function readPrivateFile(rel: string, baseDirs: string[]): Promise<Buffer 
 export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps = {}): Promise<DeliveryResult> {
   // 1. Anti-robots : avant TOUT (validation, lecture de fichier, e-mail, appel externe).
   // Faux succès sans rien lire ni envoyer au visiteur ; l'équipe reçoit la demande en [Suspect].
+  const rawLang = (rawPayload as Record<string, unknown> | null)?.lang === "en" ? "en" : "fr";
   if (isBotSubmission(rawPayload, deps.now) || !hasTiming(rawPayload)) {
-    await sendSuspectAlert("lead-magnet", rawPayload, deps.now);
-    return { status: 200, body: { ok: true } };
+    if (await sendSuspectAlert("lead-magnet", rawPayload, deps.now)) return { status: 200, body: { ok: true } };
+    return { status: 502, body: { ok: false, code: "send_failed", error: msg("send_failed", rawLang) } };
   }
 
   // 2. Validation.
-  const rawLang = (rawPayload as Record<string, unknown> | null)?.lang === "en" ? "en" : "fr";
   const parsed = LeadMagnetSchema.safeParse(rawPayload);
   if (!parsed.success) {
     const fields = [...new Set(parsed.error.issues.map((i) => String(i.path[0])))];
@@ -334,6 +341,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         pageUrl,
         attachments: attachments.map((a) => ({ filename: a.filename, sizeBytes: a.sizeBytes })),
         lang,
+        note: magnet.note?.[lang],
         summary: isToolSlug ? undefined : summary,
         auditUrl: `${SITE.url}${AUDIT_BOOKING_HREF}`,
         ...(refus ? { refusUrl: refus } : {}),
@@ -345,6 +353,8 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
                 preview: digest.preview,
                 pdf: report ? { filename: report.filename, sizeBytes: report.sizeBytes, pages: digest.pages } : null,
                 bookingUrl: AUDIT_RDV_URL,
+                ...(toolResult?.tool === "diagnostic-maturite-ia" && toolResult.level.noAudit ? { contactUrl: CONTACT_MESSAGE_URL } : {}),
+                ...(toolResult?.tool === "diagnostic-maturite-ia" && toolResult.level.level === 1 ? { levelNext: toolResult.level.next } : {}),
               },
             }
           : {}),
@@ -419,16 +429,18 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
 
     // 6. Audience et automatisations marketing : UNIQUEMENT si la case a été cochée. Le nom suit
     // l'adresse (personnalisation de la lettre) ; le téléphone ne quitte jamais l'alerte interne.
+    let subscribed = false;
     if (optIn) {
-      await Promise.all([
+      const [, subscriber] = await Promise.all([
         emitEvent("lead_magnet_downloaded", { email, firstName, slug, ...leadAttribution(source) }),
         // Groupe MailerLite « newsletter » (le même que /api/newsletter) : le consentement porte sur la lettre.
         upsertSubscriber({ email, name: firstName, fields: lastName ? { last_name: lastName } : undefined, groups: ["114701253078942792"] }),
       ]);
+      subscribed = subscriber.ok;
+      if (!subscriber.ok) await sendLettreAlert({ email, firstName, origin: `ressource ${slug}`, reason: subscriber.reason, refused: subscriber.refused });
     }
-    const maskedEmail = email.replace(/(?<=.{3}).(?=.*@)/g, "*");
     console.log(
-      JSON.stringify({ ts: new Date().toISOString(), action: "lead_magnet_delivered", slug, ...leadSourceLog(source, deps.page), ip: deps.ip, email: maskedEmail, files: attachments.length + (report ? 1 : 0), pdf: toolResult ? Boolean(report) : undefined }),
+      JSON.stringify({ ts: new Date().toISOString(), action: "lead_magnet_delivered", slug, ...leadSourceLog(source, deps.page), ip: deps.ip, email: maskEmail(email), files: attachments.length + (report ? 1 : 0), pdf: toolResult ? Boolean(report) : undefined }),
     );
     return {
       status: 200,
@@ -437,7 +449,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         delivered: true,
         slug,
         attached: hasFiles,
-        subscribed: optIn,
+        subscribed,
         relance: relanceId !== null,
         ...(toolResult
           ? {

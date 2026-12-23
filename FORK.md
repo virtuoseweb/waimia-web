@@ -79,7 +79,7 @@ les lit (`src/lib/resend.ts`, `src/lib/mailerlite.ts`, `astro.config.mjs`) :
 | `EMAIL_FROM` | Expéditeur transactionnel (`"Nom <email@domaine>"`, domaine vérifié Resend) | Fallback = `SITE.emailFrom` si absente/vide/malformée (`src/lib/resend.ts` `resolveEnvOrSite`) |
 | `EMAIL_REPLY_TO` | Adresse reply-to humaine | Fallback = `SITE.email` |
 | `EMAIL_INTERNAL_TO` | Adresse interne pour alertes lead chaud | Idem pattern fallback |
-| `MAILERLITE_API_KEY` | Clé API MailerLite (upsert audience/drip, non-bloquant) | Si absente : `src/lib/mailerlite.ts` skip proprement, pas d'erreur |
+| `MAILERLITE_API_KEY` | Clé API MailerLite (inscription à la lettre) | Si absente : `/api/newsletter` répond 503 ; contact et ressources partent sans inscrire |
 | `PUBLIC_CAL_USERNAME` / `PUBLIC_CAL_EVENT_TYPE` / `PUBLIC_CAL_NAMESPACE` | ⚠️ **Vestiges**, plus lues par le code depuis le 2026-06-12 | `CalEmbed.astro:36-42` : ces env vars ont introduit un bug de parsing (`\n` littéral saisi dans l'UI Vercel, URL cassée) et ont été remplacées par `SITE.cal.*` (constantes TS versionnées, 0 env var). `.env.example` ne les a pas retirées, ignore-les et édite `SITE.cal` dans `site.config.ts` à la place |
 | `PUBLIC_SITE_URL` | URL canonique utilisée dans les liens des emails transactionnels | `src/lib/emails/*.ts` |
 | `NOTION_TOKEN` | Optionnel, pipeline Notion → Astro (si tu l'actives) | n/a |

@@ -70,7 +70,7 @@ const relance = relanceEnabled();
 ---
 <div id={anchorId} class:list={[band && 'lc-band']}><div class:list={[band && 'wrap-wide']}>
 <div class:list={['lc', bare && 'lc--bare']} data-lead-capture data-slug={slug} data-required={required ? '1' : undefined} hidden={initiallyHidden}>
-  <form class="lc-form" method="POST" action="/api/lead-magnet" novalidate data-lead-form>
+  <form class="lc-form" method="POST" action="/api/lead-magnet" data-lead-form data-astro-reload>
     {!bare && (
       <div class="lc-text">
         <p class="lc-title">{title}</p>
@@ -93,7 +93,7 @@ const relance = relanceEnabled();
     <p class="cv-error" id={`${fid}-err`} role="alert" data-lead-error hidden></p>
     <label class="lc-optin">
       <input type="checkbox" name="newsletter" />
-      <span>Recevoir aussi la lettre mensuelle de Waimia (un envoi par mois, désinscription en un clic).</span>
+      <span>Recevoir aussi la lettre de Waimia (une fois par mois au plus, désinscription en un clic).</span>
     </label>{relance && (
       <label class="lc-optin">
         <input type="checkbox" name="no_followup" />
@@ -118,6 +118,8 @@ const relance = relanceEnabled();
     if (root.dataset.bound) return;
     root.dataset.bound = '1';
     var form = root.querySelector('[data-lead-form]');
+    // La validation du navigateur sert sans JavaScript ; ici, la nôtre nomme le champ à corriger.
+    form.noValidate = true;
     var input = form.querySelector('input[name="email"]');
     var company = form.querySelector('input[name="company"]');
     var fields = [input, company];

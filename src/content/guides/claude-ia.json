@@ -93,7 +93,7 @@
     },
     {
       "q": "Comment utiliser Claude ?",
-      "a": "Créez un compte gratuit sur claude.ai : rien à installer. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue."
+      "a": "Pour un essai personnel, créez un compte gratuit sur claude.ai : rien à installer. Pour l'entreprise, prenez une offre Team : en Europe, les conditions de Free, Pro et Max excluent l'usage professionnel. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue."
     },
     {
       "q": "Pourquoi Claude m'annonce-t-il une limite alors que j'ai peu écrit ?",
@@ -105,7 +105,7 @@
     },
     {
       "q": "Claude peut-il agir sur mon ordinateur sans me demander ?",
-      "a": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Pour les gestes irréversibles, envoyer, payer, supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes."
+      "a": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Payez et signez vous-même. Pour envoyer ou supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes."
     },
     {
       "q": "Quelle différence entre Claude et Claude Code ?",
@@ -127,7 +127,7 @@
     },
     {
       "q": "How do you use Claude?",
-      "a": "Create a free account on claude.ai: nothing to install. Put a document you know by heart in a project, then ask a question you already have the answer to. You see where Claude goes wrong. Then ask for a file rather than a text, and review it as you would a colleague's."
+      "a": "For a personal trial, create a free account on claude.ai: nothing to install. For the company, take a Team plan: in Europe, the terms of Free, Pro and Max exclude business use. Put a document you know by heart in a project, then ask a question you already have the answer to. You see where Claude goes wrong. Then ask for a file rather than a text, and review it as you would a colleague's."
     },
     {
       "q": "Why does Claude announce a limit when I have hardly written anything?",
@@ -139,7 +139,7 @@
     },
     {
       "q": "Can Claude act on my computer without asking me?",
-      "a": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. For irreversible actions, sending, paying, deleting, leave manual approval on: Claude Duet itself is designed to ask for your approval before important actions."
+      "a": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. Pay and sign yourself. For sending or deleting, leave manual approval on: Claude Duet itself is designed to ask for your approval before important actions."
     },
     {
       "q": "What is the difference between Claude and Claude Code?",
@@ -208,7 +208,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "11 novembre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "23 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -351,14 +351,14 @@
         {
           "title_fr": "Ouvrez le compte gratuit",
           "title_en": "Open the free account",
-          "body_fr": "Rendez-vous sur claude.ai et inscrivez-vous avec une adresse e-mail. Free suffit : Sonnet et Haiku y sont accessibles, dans la limite d'un usage mesuré par tranches de 5 heures.",
-          "body_en": "Go to claude.ai and sign up with an email address. Free is enough: Sonnet and Haiku are available, within usage measured in 5-hour slices."
+          "body_fr": "Rendez-vous sur claude.ai et inscrivez-vous avec une adresse e-mail. Free suffit pour cet essai personnel : Sonnet et Haiku y sont accessibles, dans la limite d'un usage mesuré par tranches de 5 heures. En Europe, ses conditions excluent l'usage professionnel : pour l'entreprise, faites le même essai sur une offre Team.",
+          "body_en": "Go to claude.ai and sign up with an email address. Free is enough for this personal trial: Sonnet and Haiku are available, within usage measured in 5-hour slices. In Europe, its terms exclude business use: for the company, run the same trial on a Team plan."
         },
         {
           "title_fr": "Créez un projet d'essai et déposez-y un document que vous connaissez par cœur",
           "title_en": "Create a trial project and drop in a document you know by heart",
-          "body_fr": "Un devis, un compte rendu, un contrat type. Dans un projet, le document reste disponible pour toute la série de questions.",
-          "body_en": "A quote, meeting minutes, a standard contract. In a project, the document stays available for the whole series of questions."
+          "body_fr": "Un texte public ou fictif, jamais une pièce de l'entreprise sur un compte gratuit. Dans un projet, le document reste disponible pour toute la série de questions.",
+          "body_en": "A public or made-up text, never a company document on a free account. In a project, the document stays available for the whole series of questions."
         },
         {
           "title_fr": "Posez une question dont vous avez la réponse",
@@ -384,8 +384,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"parler-a-claude\">Relire sa consigne avec les yeux de quelqu'un qui découvre le dossier</h2>\n<p>Le critère d'Anthropic tient en une phrase, dans sa <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\" target=\"_blank\" rel=\"noopener noreferrer\">documentation pour développeurs</a> : si un collègue sans contexte hésite devant votre consigne, Claude hésitera aussi. Il ne connaît ni vos clients, ni vos habitudes, ni ce que « bien » veut dire chez vous.</p>\n<p>Quand j'audite l'usage de Claude dans une équipe, je commence par relire les consignes à voix haute. La plupart échouent pour la même raison : elles supposent un contexte que Claude n'a pas. Dites pour qui est le texte, ce que son lecteur en fera, le ton voulu, et collez un exemple de ce que vous jugez réussi. Anthropic constate que quelques bons exemples améliorent la justesse et la régularité des réponses.</p>",
-      "html_en": "<h2 id=\"parler-a-claude\">Reread your prompt through the eyes of someone new to the file</h2>\n<p>Anthropic's test fits in one sentence, in its <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\" target=\"_blank\" rel=\"noopener noreferrer\">developer documentation</a>: if a colleague with no context hesitates over your prompt, Claude will too. It knows neither your customers, nor your habits, nor what \"good\" means in your company.</p>\n<p>When I audit how a team uses Claude, I start by reading the prompts aloud. Most fail for the same reason: they assume context Claude does not have. Say who the text is for, what its reader will do with it, the tone you want, and paste an example of what you consider a success. Anthropic finds that a few good examples improve the accuracy and consistency of answers.</p>"
+      "html_fr": "<h2 id=\"parler-a-claude\">Relire sa consigne avec les yeux de quelqu'un qui découvre le dossier</h2>\n<p>Le critère d'Anthropic tient en une phrase, dans sa <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\" target=\"_blank\" rel=\"noopener noreferrer\">documentation pour développeurs</a> : si un collègue sans contexte hésite devant votre consigne, Claude hésitera aussi. Il ne connaît ni vos clients, ni vos habitudes, ni ce que « bien » veut dire chez vous.</p>\n<p>Quand j'audite l'usage de Claude dans une équipe, je commence par relire les consignes à voix haute. Une consigne peut échouer parce qu'elle suppose un contexte que Claude n'a pas. Dites pour qui est le texte, ce que son lecteur en fera, le ton voulu, et collez un exemple de ce que vous jugez réussi. Anthropic constate que quelques bons exemples améliorent la justesse et la régularité des réponses.</p>",
+      "html_en": "<h2 id=\"parler-a-claude\">Reread your prompt through the eyes of someone new to the file</h2>\n<p>Anthropic's test fits in one sentence, in its <a href=\"https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices\" target=\"_blank\" rel=\"noopener noreferrer\">developer documentation</a>: if a colleague with no context hesitates over your prompt, Claude will too. It knows neither your customers, nor your habits, nor what \"good\" means in your company.</p>\n<p>When I audit how a team uses Claude, I start by reading the prompts aloud. A prompt can fail because it assumes context Claude does not have. Say who the text is for, what its reader will do with it, the tone you want, and paste an example of what you consider a success. Anthropic finds that a few good examples improve the accuracy and consistency of answers.</p>"
     },
     {
       "type": "comparison-duo",
@@ -434,15 +434,15 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"noms-des-modeles\">Haiku, Sonnet, Opus, Fable : lire les noms de la liste déroulante</h2>\n<p>Quatre noms, quatre allures. Haiku file le plus vite, Sonnet abat le travail courant, Opus encaisse les dossiers longs et touffus, Fable est gardé pour les cas les plus durs. Au catalogue : Haiku 5.5, Sonnet 5.5, Opus 5.5 et Fable 5.2. Mythos 5.2 reste hors de portée d'une PME, réservé à des organisations vérifiées.</p>\n<p>Quelle version pour quelle tâche, et à quel tarif par l'API : une page entière y est consacrée, <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide des versions de Claude</a>.</p>",
-      "html_en": "<h2 id=\"noms-des-modeles\">Haiku, Sonnet, Opus, Fable: reading the names in the drop-down list</h2>\n<p>Four names, four paces. Haiku runs fastest, Sonnet gets the everyday work done, Opus handles long, tangled files, Fable is kept for the hardest cases. In the catalogue: Haiku 5.5, Sonnet 5.5, Opus 5.5 and Fable 5.2. Mythos 5.2 is out of reach for an SMB, reserved for vetted organisations.</p>\n<p>Which version for which task, and at what API rate: a whole page covers it, <a href=\"/ressources/guides/quel-modele-claude-choisir\">the guide to Claude versions</a>.</p>"
+      "html_fr": "<h2 id=\"noms-des-modeles\">Haiku, Sonnet, Opus, Fable : lire les noms de la liste déroulante</h2>\n<p>Quatre noms, quatre allures. Haiku file le plus vite, Sonnet abat le travail courant, Opus encaisse les dossiers longs et touffus, Fable est gardé pour les cas les plus durs. Au catalogue : Haiku 5.5, Sonnet 5.6, Opus 5.6 et Fable 5.2. Mythos 5.2 reste hors de portée d'une PME, réservé à des organisations vérifiées.</p>\n<p>Quelle version pour quelle tâche, et à quel tarif par l'API : une page entière y est consacrée, <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide des versions de Claude</a>.</p>",
+      "html_en": "<h2 id=\"noms-des-modeles\">Haiku, Sonnet, Opus, Fable: reading the names in the drop-down list</h2>\n<p>Four names, four paces. Haiku runs fastest, Sonnet gets the everyday work done, Opus handles long, tangled files, Fable is kept for the hardest cases. In the catalogue: Haiku 5.5, Sonnet 5.6, Opus 5.6 and Fable 5.2. Mythos 5.2 is out of reach for an SMB, reserved for vetted organisations.</p>\n<p>Which version for which task, and at what API rate: a whole page covers it, <a href=\"/ressources/guides/quel-modele-claude-choisir\">the guide to Claude versions</a>.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2 id=\"du-gratuit-a-l-equipe\">Du compte gratuit à l'abonnement d'équipe : où poser la limite</h2>\n<p>Free sert à juger. Pro, première marche payante, coûte 20 $ par mois et ajoute Claude Code ; Max et Ultra visent celui qui y passe ses journées. Tous trois sont des comptes individuels. Dès que deux personnes y déposent des documents de l'entreprise, la bonne marche s'appelle Team, et Enterprise commence quand il faut tracer les accès.</p>\n<p>Pour la grille complète, le quota partagé et le coût par siège, lisez <a href=\"/ressources/guides/claude-fonctionnalites-pme\">le guide des offres et des prix de Claude</a>. Deux cas ont leur page : <a href=\"/ressources/guides/claude-gratuit\">ce que l'offre gratuite permet</a> et <a href=\"/ressources/guides/claude-pme\">Claude dans une très petite structure</a>.</p>",
-      "html_en": "<h2 id=\"du-gratuit-a-l-equipe\">From the free account to the team plan: where to draw the line</h2>\n<p>Free is for judging. Pro, the first paid step, costs $20 a month and adds Claude Code; Max and Ultra aim at people who live in it. All three are individual accounts. As soon as two people put company documents in, the right step is called Team, and Enterprise starts when access has to be traced.</p>\n<p>For the full grid, the shared quota and the cost per seat, read the <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide to Claude plans and pricing</a>. Two cases have their own page: <a href=\"/ressources/guides/claude-gratuit\">what the free plan allows</a> and <a href=\"/ressources/guides/claude-pme\">Claude in a very small business</a>.</p>"
+      "html_fr": "<h2 id=\"du-gratuit-a-l-equipe\">Du compte gratuit à l'abonnement d'équipe : où poser la limite</h2>\n<p>Free sert à juger. Pro, première marche payante, coûte 20 $ par mois et ajoute Claude Code ; Max et Ultra visent celui qui y passe ses journées. Tous trois sont des comptes individuels, et leurs conditions européennes excluent l'usage professionnel. Pour des documents de l'entreprise, la bonne marche s'appelle Team, dès deux personnes, et Enterprise commence quand il faut tracer les accès.</p>\n<p>Pour la grille complète, le quota partagé et le coût par siège, lisez <a href=\"/ressources/guides/claude-fonctionnalites-pme\">le guide des offres et des prix de Claude</a>. Deux cas ont leur page : <a href=\"/ressources/guides/claude-gratuit\">ce que l'offre gratuite permet</a> et <a href=\"/ressources/guides/claude-pme\">Claude dans une très petite structure</a>.</p>",
+      "html_en": "<h2 id=\"du-gratuit-a-l-equipe\">From the free account to the team plan: where to draw the line</h2>\n<p>Free is for judging. Pro, the first paid step, costs $20 a month and adds Claude Code; Max and Ultra aim at people who live in it. All three are individual accounts, and their European terms exclude business use. For company documents, the right step is called Team, from two people, and Enterprise starts when access has to be traced.</p>\n<p>For the full grid, the shared quota and the cost per seat, read the <a href=\"/ressources/guides/claude-fonctionnalites-pme\">guide to Claude plans and pricing</a>. Two cases have their own page: <a href=\"/ressources/guides/claude-gratuit\">what the free plan allows</a> and <a href=\"/ressources/guides/claude-pme\">Claude in a very small business</a>.</p>"
     },
     {
       "type": "decision-list",
@@ -726,8 +726,8 @@
         {
           "q_fr": "Comment utiliser Claude ?",
           "q_en": "How do you use Claude?",
-          "a_fr": "Créez un compte gratuit sur claude.ai : rien à installer. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue.",
-          "a_en": "Create a free account on claude.ai: nothing to install. Put a document you know by heart in a project, then ask a question you already have the answer to. You see where Claude goes wrong. Then ask for a file rather than a text, and review it as you would a colleague's."
+          "a_fr": "Pour un essai personnel, créez un compte gratuit sur claude.ai : rien à installer. Pour l'entreprise, prenez une offre Team : en Europe, les conditions de Free, Pro et Max excluent l'usage professionnel. Déposez dans un projet un document que vous connaissez par cœur, puis posez une question dont vous avez la réponse. Vous voyez où Claude se trompe. Demandez ensuite un fichier plutôt qu'un texte, et relisez-le comme celui d'un collègue.",
+          "a_en": "For a personal trial, create a free account on claude.ai: nothing to install. For the company, take a Team plan: in Europe, the terms of Free, Pro and Max exclude business use. Put a document you know by heart in a project, then ask a question you already have the answer to. You see where Claude goes wrong. Then ask for a file rather than a text, and review it as you would a colleague's."
         },
         {
           "q_fr": "Pourquoi Claude m'annonce-t-il une limite alors que j'ai peu écrit ?",
@@ -744,8 +744,8 @@
         {
           "q_fr": "Claude peut-il agir sur mon ordinateur sans me demander ?",
           "q_en": "Can Claude act on my computer without asking me?",
-          "a_fr": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Pour les gestes irréversibles, envoyer, payer, supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes.",
-          "a_en": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. For irreversible actions, sending, paying, deleting, leave manual approval on: Claude Duet itself is designed to ask for your approval before important actions."
+          "a_fr": "Il ne touche que les dossiers et les outils que vous lui ouvrez, et Anthropic décrit des réglages de permission pour approuver ses plans. Payez et signez vous-même. Pour envoyer ou supprimer, laissez l'approbation manuelle active : Claude Duet est lui-même conçu pour demander votre accord avant les actions importantes.",
+          "a_en": "It only touches the folders and tools you open to it, and Anthropic describes permission settings to approve its plans. Pay and sign yourself. For sending or deleting, leave manual approval on: Claude Duet itself is designed to ask for your approval before important actions."
         },
         {
           "q_fr": "Quelle différence entre Claude et Claude Code ?",

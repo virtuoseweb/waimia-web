@@ -30,7 +30,7 @@ const COPY = {
     failTitle: "Demande non traitée",
     fail: (mail: string) => `Nous n'avons pas pu traiter votre demande (e-mail déjà parti ou service indisponible). Écrivez à ${mail} et nous nous en occupons.`,
     doneTitle: "C'est noté",
-    done: "Vous ne recevrez pas l'e-mail de Simon. La lettre mensuelle, si vous l'avez demandée, reste indépendante.",
+    done: "Vous ne recevrez pas l'e-mail de Simon. La lettre de Waimia, si vous l'avez demandée, reste indépendante.",
   },
   en: {
     invalidTitle: "Invalid link",
@@ -41,7 +41,7 @@ const COPY = {
     failTitle: "Request not processed",
     fail: (mail: string) => `We could not process your request (email already sent or service unavailable). Write to ${mail} and we will take care of it.`,
     doneTitle: "Done",
-    done: "You will not receive Simon's email. The monthly newsletter, if you asked for it, is independent.",
+    done: "You will not receive Simon's email. The Waimia newsletter, if you asked for it, is independent.",
   },
 } as const;
 

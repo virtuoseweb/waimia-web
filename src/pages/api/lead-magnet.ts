@@ -7,11 +7,14 @@
  *
  * Honnêteté du retour : 503 si l'envoi n'est pas configuré ou si le fichier manque, 502 si
  * Resend échoue ; jamais de faux succès (sauf honeypot, volontairement silencieux).
+ * Sans JavaScript, la demande est tenue pour suspecte : l'équipe la reçoit, rien ne part au
+ * visiteur. Il lit donc une phrase exacte, pas la page de remerciement qui dit « C'est envoyé ».
  */
 import type { APIRoute } from "astro";
 import { SITE } from "../../site.config";
 import { msg, processLeadMagnet } from "../../lib/lead-magnet-delivery";
 import { refererPath } from "../../lib/lead-source";
+import { answerForm } from "../../lib/native-form";
 
 export const prerender = false;
 
@@ -32,8 +35,7 @@ const CORS_HEADERS = {
   "Access-Control-Allow-Headers": "Content-Type",
 } as const;
 
-// Workaround bug @astrojs/vercel@10 (POST exclu du bundle). Cf known-issues #1.
-export const ALL: APIRoute = async ({ request }) => {
+const handle = async (request: Request): Promise<Response> => {
   if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS_HEADERS });
   if (request.method !== "POST") {
     return new Response(null, { status: 405, headers: { Allow: "POST" } });
@@ -57,3 +59,7 @@ export const ALL: APIRoute = async ({ request }) => {
   const { status, body } = await processLeadMagnet(rawPayload, { ip, page: refererPath(request) });
   return Response.json(body, { status, headers: CORS_HEADERS });
 };
+
+// Workaround bug @astrojs/vercel@10 (POST exclu du bundle). Cf known-issues #1.
+export const ALL: APIRoute = ({ request }) =>
+  answerForm(request, handle, (body, lang) => (body.delivered ? { redirect: "/bienvenue/livre-blanc" } : { message: msg("received", lang) }));

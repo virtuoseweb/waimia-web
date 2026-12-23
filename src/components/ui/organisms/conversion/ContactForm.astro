@@ -13,7 +13,7 @@ import DirectCallNote from '../../molecules/DirectCallNote.astro';
 // de la page (/contact) à partir de l'URL : ?offer=audit-ia-pme&intent=audit.
 import './form.css';
 import { CONTACT_SUBJECTS } from '../../../../data/conversion';
-import { CONTACT_BESOINS, CONTACT_BUDGETS } from '../../../../data/contact-choices';
+import { CONTACT_BESOINS, CONTACT_BUDGETS, LETTRE_LABEL } from '../../../../data/contact-choices';
 import { SITE } from '../../../../site.config';
 
 interface Props {
@@ -29,7 +29,7 @@ const id = (k: string) => `${idPrefix}-${k}`;
   action="/api/contact"
   name="contact"
   data-contact-form
-  novalidate
+  data-astro-reload
 >
   <FormGuard />
   <input type="hidden" name="lang" value="fr" />
@@ -101,6 +101,11 @@ const id = (k: string) => `${idPrefix}-${k}`;
     <p class="cv-error" id={id('brief-err')} data-error-for="brief" hidden>Décrivez votre demande en quelques mots.</p>
   </div>
 
+  <label class="cf-optin cf-full">
+    <input type="checkbox" name="newsletter" />
+    <span>{LETTRE_LABEL.fr}</span>
+  </label>
+
   {/* S95 : la personne qui lira et rappellera, au-dessus du bouton d'envoi. */}
   <div class="cf-full">
     <DirectCallNote />
@@ -110,7 +115,7 @@ const id = (k: string) => `${idPrefix}-${k}`;
 
   <div class="cf-actions cf-full">
     <button class="btn btn-primary btn-lg cv-btn" type="submit" data-contact-submit data-label="Envoyer la demande" data-label-busy="Envoi en cours…">Envoyer la demande</button>
-    <p class="cv-note">Réponse de Simon Beros sous 24 h ouvrées. Vos données servent à vous répondre, rien d'autre : <a href="/politique-confidentialite">politique de confidentialité</a>.</p>
+    <p class="cv-note">Réponse de Simon Beros sous 24 h ouvrées. Vos données servent à vous répondre, et à vous envoyer la lettre si vous cochez la case : <a href="/politique-confidentialite">politique de confidentialité</a>.</p>
   </div>
 </form>
 
@@ -123,6 +128,8 @@ const id = (k: string) => `${idPrefix}-${k}`;
   function bind(form) {
     if (form.dataset.bound) return;
     form.dataset.bound = '1';
+    // La validation du navigateur sert sans JavaScript ; ici, la nôtre nomme le champ à corriger.
+    form.noValidate = true;
     var status = form.querySelector('[data-contact-status]');
     var btn = form.querySelector('[data-contact-submit]');
 
@@ -183,6 +190,13 @@ const id = (k: string) => `${idPrefix}-${k}`;
         var data = await res.json().catch(function () { return {}; });
         if (res.ok && data.ok) {
           window.wmTrack && window.wmTrack('contact_submitted');
+          // Accusé refusé : la page de remerciement annoncerait un e-mail qui ne viendra pas.
+          if (data.message) {
+            busy(false);
+            if (btn) btn.disabled = true;
+            showStatus('success', data.message);
+            return;
+          }
           showStatus('success', 'Demande envoyée. Redirection…');
           window.location.href = data.redirect || '/bienvenue/contact';
           return;
@@ -223,6 +237,9 @@ const id = (k: string) => `${idPrefix}-${k}`;
     position: relative;
   }
   .cf-full { grid-column: 1 / -1; }
+  .cf-optin { display: flex; align-items: flex-start; gap: var(--space-2); font-size: var(--text-small); line-height: var(--leading-body); color: var(--ink); cursor: pointer; }
+  .cf-optin input { margin: 0; width: 24px; height: 24px; flex-shrink: 0; accent-color: var(--ink); }
+  .cf-optin input:focus-visible { outline: 2px solid var(--accent-text); outline-offset: 2px; }
   .cf-actions {
     display: flex;
     flex-wrap: wrap;

@@ -79,14 +79,14 @@ export function afterSubmitLead(lang: "fr" | "en" = "fr"): string {
   if (lang === "en") {
     return (
       (on
-        ? "Simon writes to you once, three days later, with a single question, unless you tick the opt-out box in the form; a link in the delivery email also lets you decline. Nothing else follows unless you tick the monthly newsletter box"
-        : "No other email follows unless you tick the monthly newsletter box") + " (one send a month, unsubscribe in one click)."
+        ? "Simon writes to you once, three days later, with a single question, unless you tick the opt-out box in the form; a link in the delivery email also lets you decline. Nothing else follows unless you tick the Waimia newsletter box"
+        : "No other email follows unless you tick the Waimia newsletter box") + " (once a month at most, unsubscribe in one click)."
     );
   }
   return (
     (on
-      ? "Simon vous écrit une fois, trois jours plus tard, avec une seule question, sauf si vous cochez la case de refus du formulaire ; un lien dans l'e-mail de livraison permet aussi de refuser. Rien d'autre ne suit, sauf si vous cochez la case de la lettre mensuelle"
-      : "Aucun autre e-mail ne suit, sauf si vous cochez la case de la lettre mensuelle") + " (un envoi par mois, désinscription en un clic)."
+      ? "Simon vous écrit une fois, trois jours plus tard, avec une seule question, sauf si vous cochez la case de refus du formulaire ; un lien dans l'e-mail de livraison permet aussi de refuser. Rien d'autre ne suit, sauf si vous cochez la case de la lettre de Waimia"
+      : "Aucun autre e-mail ne suit, sauf si vous cochez la case de la lettre de Waimia") + " (une fois par mois au plus, désinscription en un clic)."
   );
 }
 

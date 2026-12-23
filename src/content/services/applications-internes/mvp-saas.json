@@ -7,7 +7,7 @@
   "description_en": "SaaS MVP development for SMEs and founders: a first sellable product with sign-up, separate accounts and payment. €{{prix.web.app.mvp.en}} excl. VAT, code handed over.",
   "slug": "mvp-saas",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "applications",
   "tags": [
     "developpement-mvp-saas",
@@ -30,7 +30,7 @@
     },
     {
       "q": "Combien coûte un MVP SaaS ?",
-      "a": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : un appel de cadrage de 30 minutes fixe le parcours à construire. Une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois."
+      "a": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois."
     },
     {
       "q": "Quelle différence entre un MVP SaaS et un outil interne ?",
@@ -60,7 +60,7 @@
     },
     {
       "q": "How much does a SaaS MVP cost?",
-      "a": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: a 30-minute scoping call sets the journey to build. An iOS and Android mobile app costs €{{prix.web.app.mobile.en}} excl. VAT. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
+      "a": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose the journey to build. An iOS and Android mobile app costs €{{prix.web.app.mobile.en}} excl. VAT. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
     },
     {
       "q": "What is the difference between a SaaS MVP and an internal tool?",
@@ -424,8 +424,8 @@
       "kicker_en": "§ The range",
       "h2_fr": "Combien coûte un MVP SaaS",
       "h2_en": "How much does a SaaS MVP cost",
-      "lede_fr": "Mise en place à prix fixe, sans devis : un appel de cadrage de 30 minutes fixe le parcours de la v0. Ensuite, le produit peut se construire et s'exploiter en abonnement.",
-      "lede_en": "Setup at a fixed price, with no quote: a 30-minute scoping call sets the v0 journey. After that, the product can be built and run by subscription.",
+      "lede_fr": "Mise en place à prix fixe, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours de la v0. Ensuite, le produit peut se construire et s'exploiter en abonnement.",
+      "lede_en": "Setup at a fixed price, with no quote: the free 45-minute audit by video call is enough to choose the v0 journey. After that, the product can be built and run by subscription.",
       "tiers": [
         {
           "name_fr": "MVP web ou SaaS",
@@ -470,8 +470,8 @@
             "Code handed over, in your name"
           ],
           "cta": {
-            "label_fr": "Cadrer une application mobile →",
-            "label_en": "Scope a mobile app →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=mvp-saas&intent=mobile",
             "variant": "ghost"
           }
@@ -493,8 +493,8 @@
             "Code, database and hosting on your side"
           ],
           "cta": {
-            "label_fr": "Cadrer un SaaS Build →",
-            "label_en": "Scope a SaaS Build →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=mvp-saas&intent=build",
             "variant": "ghost"
           }
@@ -514,8 +514,8 @@
             "Code, database and hosting on your side: no lock-in"
           ],
           "cta": {
-            "label_fr": "Cadrer un SaaS Manage →",
-            "label_en": "Scope a SaaS Manage →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=mvp-saas&intent=manage",
             "variant": "ghost"
           }
@@ -546,8 +546,8 @@
         {
           "q_fr": "Combien coûte un MVP SaaS ?",
           "q_en": "How much does a SaaS MVP cost?",
-          "a_fr": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : un appel de cadrage de 30 minutes fixe le parcours à construire. Une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois.",
-          "a_en": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: a 30-minute scoping call sets the journey to build. An iOS and Android mobile app costs €{{prix.web.app.mobile.en}} excl. VAT. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
+          "a_fr": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois.",
+          "a_en": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose the journey to build. An iOS and Android mobile app costs €{{prix.web.app.mobile.en}} excl. VAT. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
         },
         {
           "q_fr": "Quelle différence entre un MVP SaaS et un outil interne ?",

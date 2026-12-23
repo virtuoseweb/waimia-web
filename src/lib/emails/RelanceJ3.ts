@@ -1,6 +1,6 @@
 // Email · RelanceJ3 · planifié par Resend 3 jours après la livraison d'une ressource.
 // Texte personnel de Simon, une seule question, réponse par retour d'e-mail. Un seul envoi par
-// téléchargement : le pied le dit (la lettre mensuelle n'est envoyée que si la case a été cochée).
+// téléchargement : le pied le dit (la lettre de Waimia n'est envoyée que si la case a été cochée).
 import { wrapEmail, escapeHtml, pStyle, mutedStyle, accentLinkStyle } from "./_layout";
 import { SITE } from "../../site.config";
 
@@ -23,14 +23,14 @@ export default function RelanceJ3({ title, lang = "fr" }: Props): string {
     `<p style="${pStyle}">Une seule question : qu'est-ce que vous cherchiez à régler en le téléchargeant ?</p>` +
     `<p style="${pStyle}">Répondez simplement à cet e-mail. Je lis chaque réponse.</p>` +
     `<p style="${pStyle}margin:0 0 2px;">Simon</p>` +
-    `<p style="${mutedStyle}margin-top:24px;">Vous recevez ce message parce que vous avez téléchargé cette ressource. Je ne vous écris qu'une fois pour ce téléchargement ; la lettre mensuelle n'est envoyée que si vous avez coché la case. Pour ne rien recevoir d'autre, écrivez « désinscription » à ${mail}. ${politique}.</p>`;
+    `<p style="${mutedStyle}margin-top:24px;">Vous recevez ce message parce que vous avez téléchargé cette ressource. Je ne vous écris qu'une fois pour ce téléchargement ; la lettre de Waimia n'est envoyée que si vous avez coché la case. Pour ne rien recevoir d'autre, écrivez « désinscription » à ${mail}. ${politique}.</p>`;
   const en =
     `<p style="${pStyle}">Hello,</p>` +
     `<p style="${pStyle}">Three days ago you downloaded "${t}" on waimia.com. I am Simon, I run Waimia.</p>` +
     `<p style="${pStyle}">One question: what were you trying to solve when you downloaded it?</p>` +
     `<p style="${pStyle}">Just reply to this email. I read every answer.</p>` +
     `<p style="${pStyle}margin:0 0 2px;">Simon</p>` +
-    `<p style="${mutedStyle}margin-top:24px;">You receive this message because you downloaded this resource. I write to you only once for this download; the monthly newsletter is only sent if you ticked the box. To receive nothing else, write "unsubscribe" to ${mail}. ${politique}.</p>`;
+    `<p style="${mutedStyle}margin-top:24px;">You receive this message because you downloaded this resource. I write to you only once for this download; the Waimia newsletter is only sent if you ticked the box. To receive nothing else, write "unsubscribe" to ${mail}. ${politique}.</p>`;
   return wrapEmail(lang === "en" ? en : fr, lang === "en" ? "One question, reply to this email." : "Une seule question, répondez à cet e-mail.");
 }
 
