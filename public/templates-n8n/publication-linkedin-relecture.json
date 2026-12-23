@@ -8,11 +8,11 @@
       "typeVersion": 1,
       "position": [
         0,
-        -200
+        -340
       ],
       "parameters": {
-        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n",
-        "height": 180,
+        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n\n\n**Onglet « Idees »** : id (unique), idee, faits, statut. Le modèle prend la première ligne au statut « idée ». Il ajoute texte et probleme. Quand votre feuille est choisie dans « Mettre à jour la feuille », vérifiez que Column to Match On vaut id : n8n peut avoir vidé ce champ.\n\n**Claude** : identifiant Header Auth, en-tête x-api-key, valeur : votre clé API Anthropic.\n\n**Heure** : dans Settings, réglez Timezone sur Europe/Paris. L'import ne reprend pas ce réglage ; sans lui, n8n suit le fuseau de votre instance.",
+        "height": 400,
         "width": 460
       }
     },
@@ -34,7 +34,8 @@
               "triggerAtDay": [
                 1
               ],
-              "triggerAtHour": 9
+              "triggerAtHour": 9,
+              "triggerAtMinute": 0
             }
           ]
         }
@@ -80,7 +81,7 @@
       ],
       "parameters": {
         "mode": "runOnceForAllItems",
-        "jsCode": "const idee = $input.all().map((i) => i.json).find((l) => l.statut === 'idée');\nreturn idee ? [{ json: idee }] : [];"
+        "jsCode": "// « Idée », « IDÉE » et « idee » comptent comme « idée ».\nconst pareil = (a, b) => String(a ?? '').trim().localeCompare(b, 'fr', { sensitivity: 'base' }) === 0;\n\nconst lignes = $input.all().map((i) => i.json);\nconst idee = lignes.find((l) => pareil(l.statut, 'idée'));\nif (!idee) return [];\n// La feuille est mise à jour par id : il doit être rempli et unique.\nif (!idee.id || lignes.filter((l) => String(l.id) === String(idee.id)).length > 1) {\n  throw new Error('Onglet Idees : la colonne id est vide ou en double pour « ' + idee.idee + ' ».');\n}\nreturn [{ json: idee }];"
       }
     },
     {
@@ -112,9 +113,9 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 700, system: \"Tu rédiges un post LinkedIn en français pour le dirigeant d'une PME, à partir de l'idée et des faits fournis. Phrases courtes, ton direct, première personne, 900 caractères au plus, sans hashtags en rafale ni formule d'accroche toute faite. N'invente aucun chiffre, aucun client, aucun résultat : si un fait manque, écris-le entre crochets pour que l'auteur le complète.\", messages: [{ role: 'user', content: 'Idée : ' + $json.idee + '\\nFaits fournis : ' + ($json.faits ?? '') }] }) }}",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-6', max_tokens: 8000, system: \"Tu rédiges un post LinkedIn en français pour le dirigeant d'une PME, à partir de l'idée et des faits fournis. Phrases courtes, ton direct, première personne, 900 caractères au plus, sans hashtags en rafale ni formule d'accroche toute faite. N'invente aucun chiffre, aucun client, aucun résultat : si un fait manque, écris-le entre crochets pour que l'auteur le complète.\", messages: [{ role: 'user', content: 'Idée : ' + $json.idee + '\\nFaits fournis : ' + ($json.faits ?? '') }] }) }}",
         "options": {
-          "timeout": 60000
+          "timeout": 300000
         }
       },
       "credentials": {
@@ -124,15 +125,30 @@
       },
       "retryOnFail": true,
       "maxTries": 2,
-      "waitBetweenTries": 5000
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000101",
+      "name": "Lire la réponse",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1040,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Claude réfléchit parfois avant d'écrire : on garde les blocs de texte, jamais « le premier bloc ».\nconst rep = $input.item.json;\nconst texte = (rep.content ?? []).filter((b) => b.type === 'text').map((b) => b.text).join('').trim();\n// Une réponse coupée, refusée ou vide n'est jamais utilisée : motif dit pourquoi.\nlet motif = '';\nif (rep.error) motif = \"l'appel à Claude a échoué (détail dans l'exécution n8n)\";\nelse if (rep.stop_reason === 'max_tokens') motif = 'réponse coupée : augmentez max_tokens';\nelse if (rep.stop_reason === 'refusal') motif = 'Claude a refusé de répondre';\nelse if (rep.stop_reason !== 'end_turn') motif = 'réponse inachevée (' + (rep.stop_reason ?? 'raison inconnue') + ')';\nelse if (!texte) motif = 'réponse sans texte';\n\n// En cas d'échec, le statut reste « idée » : elle sera reprise lundi prochain.\nconst { id } = $('Prendre la première idée').item.json;\nreturn { json: motif ? { id, probleme: motif } : { id, statut: 'à relire', texte, probleme: '' } };"
+      }
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000083",
-      "name": "Enregistrer « à relire »",
+      "name": "Mettre à jour la feuille",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
       "position": [
-        1040,
+        1300,
         200
       ],
       "parameters": {
@@ -148,18 +164,16 @@
           "mode": "name"
         },
         "columns": {
-          "mappingMode": "defineBelow",
-          "value": {
-            "id": "={{ $('Prendre la première idée').item.json.id }}",
-            "statut": "à relire",
-            "texte": "={{ $json.content[0].text }}"
-          },
+          "mappingMode": "autoMapInputData",
+          "value": {},
           "matchingColumns": [
             "id"
           ],
           "schema": []
         },
-        "options": {}
+        "options": {
+          "cellFormat": "RAW"
+        }
       },
       "credentials": {
         "googleSheetsOAuth2Api": {
@@ -173,7 +187,7 @@
       "type": "n8n-nodes-base.slack",
       "typeVersion": 2.3,
       "position": [
-        1300,
+        1560,
         200
       ],
       "parameters": {
@@ -183,7 +197,7 @@
           "value": "#contenu",
           "mode": "name"
         },
-        "text": "={{ 'Un post LinkedIn attend votre relecture dans la feuille Idees (ligne ' + $('Prendre la première idée').item.json.id + '). Rien n\\'est publié tant que vous n\\'avez pas changé le statut.' }}",
+        "text": "={{ $('Lire la réponse').item.json.probleme ? 'Post LinkedIn non rédigé (idée ' + $('Lire la réponse').item.json.id + ') : ' + $('Lire la réponse').item.json.probleme + '. Nouvel essai lundi prochain.' : 'Un post LinkedIn attend votre relecture dans la feuille Idees (idée ' + $('Lire la réponse').item.json.id + '). Ce workflow ne publie rien : la publication reste à faire à la main.' }}",
         "otherOptions": {}
       },
       "credentials": {
@@ -231,14 +245,25 @@
       "main": [
         [
           {
-            "node": "Enregistrer « à relire »",
+            "node": "Lire la réponse",
             "type": "main",
             "index": 0
           }
         ]
       ]
     },
-    "Enregistrer « à relire »": {
+    "Lire la réponse": {
+      "main": [
+        [
+          {
+            "node": "Mettre à jour la feuille",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Mettre à jour la feuille": {
       "main": [
         [
           {
@@ -252,7 +277,8 @@
   },
   "pinData": {},
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris"
   },
   "tags": [],
   "meta": {

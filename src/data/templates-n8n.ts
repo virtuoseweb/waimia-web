@@ -4,7 +4,10 @@
 // Décision de Simon du 7 décembre 2026 (Q19) : modèles publiés SANS preuve d'exécution, indexés.
 // Aucune mention « testé » ou « éprouvé » : la page dit que le modèle est à importer puis à adapter
 // et qu'il n'a pas été exécuté sur les comptes du lecteur. Aucun coût d'exécution chiffré.
-// Sources lues le 7 décembre 2026 : voir TEMPLATES_N8N_SOURCES.
+// Sources lues le 23 décembre 2026 : voir TEMPLATES_N8N_SOURCES.
+//
+// scripts/tests/templates-n8n.test.mjs exécute les nœuds Code et les expressions des dix fichiers et
+// compare chaque liste `noeuds` au fichier : changer un modèle, c'est changer sa fiche ici.
 
 export interface TemplateN8n {
   slug: string;
@@ -28,20 +31,25 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     probleme:
       "Une boîte commune reçoit des demandes de devis, du support, des factures et du démarchage dans le même flux, et quelqu'un trie à la main chaque matin. Le workflow classe chaque message, prépare un brouillon quand la catégorie s'y prête et ne l'envoie jamais.",
     noeuds: ['Gmail Trigger', 'Code', 'HTTP Request (API Anthropic)', 'IF', 'Gmail (Create a draft)', 'Google Sheets (Append)'],
-    prerequis: ['Un compte Gmail ou Google Workspace', 'Une clé d\'API Anthropic', 'Une feuille Google Sheets pour les messages à traiter à la main'],
+    prerequis: ['Un compte Gmail ou Google Workspace', "Une clé d'API Anthropic", 'Une feuille Google Sheets avec un onglet « A traiter », même vide'],
     lie: { href: '/blog/trier-emails-entrant-claude-n8n', label: 'Trier ses e-mails entrants avec Claude et n8n' },
-    erreurs: "Si Claude ne répond pas en JSON lisible, le message part dans la feuille « à traiter à la main » au lieu de se perdre.",
+    erreurs: "Quand Claude ne répond pas, répond de travers ou ne propose pas de brouillon, le message part dans la feuille « A traiter » avec le motif, au lieu de se perdre. Claude lit le texte du message jusqu'à 20 000 caractères, sans les pièces jointes.",
   },
   {
     slug: 'relance-devis',
     nom: 'Relance automatique des devis',
-    declencheur: 'Chaque jour à 9 h',
+    declencheur: 'Du lundi au vendredi à 9 h',
     probleme:
-      "Un devis resté sans réponse se perd dans une boîte de réception : le client n'a pas dit non, il n'a pas répondu. Le workflow relance à J+3 puis J+7, s'arrête dès que le client répond et signale le devis à appeler après la deuxième relance.",
+      "Un devis resté sans réponse se perd dans une boîte de réception : le client n'a pas dit non, il n'a pas répondu. Le workflow prépare un brouillon de relance à J+3 puis à J+7, s'arrête quand le client a répondu et signale le devis à appeler après la deuxième relance.",
     noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'Gmail (Get a thread)', 'IF', 'Gmail (Create a draft)', 'Google Sheets (Update)'],
-    prerequis: ['Un compte Gmail', 'Une feuille de suivi des devis (numéro, e-mail, date d\'envoi, statut, relances, identifiant du fil Gmail)'],
+    prerequis: [
+      'Un compte Gmail',
+      'Une feuille avec un onglet « Devis » et ces colonnes : numero, email, objet_devis, date_envoi, statut, relances, fil_gmail',
+      "L'identifiant du fil Gmail où chaque devis est parti (le champ threadId que rend un nœud Gmail de n8n)",
+      'Des dates écrites JJ/MM/AAAA ou AAAA-MM-JJ',
+    ],
     lie: { href: '/blog/automatiser-relance-devis-n8n', label: 'Automatiser la relance de devis avec n8n, pas à pas' },
-    erreurs: "Ce modèle n'appelle pas Claude : le texte de relance est un gabarit à réécrire. Une relance automatique qui échoue sans prévenir est pire que pas de relance, donc branchez le workflow d'erreur avant d'activer.",
+    erreurs: "Ce modèle n'appelle pas Claude : le texte de relance est un gabarit à réécrire. Un message reçu dans le fil après l'envoi du devis arrête les relances, même une réponse automatique d'absence ; vos propres messages ne comptent pas. Une date illisible, un numéro en double ou un fil introuvable est signalé dans la colonne « probleme » de la feuille. La relance est comptée dès que son brouillon est créé, et les jours fériés ne sont pas exclus. Une relance automatique qui échoue sans prévenir est pire que pas de relance, donc branchez le workflow d'erreur avant de publier.",
   },
   {
     slug: 'relance-factures-impayees',
@@ -49,32 +57,42 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     declencheur: 'Chaque lundi à 8 h',
     probleme:
       "Les factures échues se relancent quand quelqu'un y pense, et le ton change d'une personne à l'autre. Le workflow repère les retards, écarte les dossiers en litige, fait rédiger un brouillon par Claude selon le palier (1 jour, 15 jours, 30 jours) et le laisse dans Gmail pour relecture.",
-    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'HTTP Request (API Anthropic)', 'Gmail (Create a draft)', 'Google Sheets (Update)'],
-    prerequis: ['Un compte Gmail', 'Une clé d\'API Anthropic', 'Une feuille des factures (numéro, client, e-mail, montant, échéance, statut, litige, paliers envoyés)'],
+    noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'IF', 'HTTP Request (API Anthropic)', 'Gmail (Create a draft)', 'Google Sheets (Update)'],
+    prerequis: [
+      'Un compte Gmail',
+      "Une clé d'API Anthropic",
+      'Une feuille avec un onglet « Factures » et ces colonnes : numero, client, email, montant, echeance, statut, litige, paliers_envoyes',
+      'Des dates écrites JJ/MM/AAAA ou AAAA-MM-JJ',
+    ],
     lie: { href: '/blog/relance-factures-impayees-automatique-pme', label: 'Relancer les factures impayées automatiquement' },
-    erreurs: "Le calendrier et l'arrêt restent des règles dans le nœud Code. Le litige, le gros compte et la mise en demeure restent à une personne : le modèle ne fait que rédiger.",
+    erreurs: "Le calendrier et l'arrêt restent des règles dans le nœud Code. Toute mention dans la colonne « litige », sauf « non », bloque la relance. Si Claude ne rédige pas, le motif va dans la colonne « probleme » et la facture repasse le lundi suivant. Le litige, le gros compte et la mise en demeure restent à une personne : le modèle ne fait que rédiger.",
   },
   {
     slug: 'saisie-factures-fournisseurs',
     nom: 'Saisie des factures fournisseurs',
     declencheur: 'Nouvel e-mail avec un PDF en pièce jointe',
     probleme:
-      "Les factures fournisseurs arrivent par e-mail en PDF et se ressaisissent à la main, avec le risque d'une erreur de montant ou d'un doublon. Le workflow lit le PDF, demande à Claude d'en extraire les champs, applique des contrôles simples et range la facture « à valider » ou « à vérifier ».",
-    noeuds: ['Gmail Trigger', 'Extract From File (PDF)', 'HTTP Request (API Anthropic)', 'Code', 'IF', 'Google Sheets (Append)'],
-    prerequis: ['Un compte Gmail', 'Une clé d\'API Anthropic', 'Une feuille de saisie des factures fournisseurs'],
+      "Les factures fournisseurs arrivent par e-mail en PDF et se ressaisissent à la main, avec le risque d'une erreur de montant. Le workflow lit le PDF, demande à Claude d'en extraire les champs, applique des contrôles simples et range la facture « à valider » ou « à vérifier ».",
+    noeuds: ['Gmail Trigger', 'Extract From File (PDF)', 'HTTP Request (API Anthropic)', 'Code', 'Google Sheets (Append)'],
+    prerequis: ['Un compte Gmail', "Une clé d'API Anthropic", 'Une feuille avec un onglet « Factures fournisseurs », même vide'],
     lie: { href: '/blog/saisie-automatique-factures-pme', label: 'Saisie automatique des factures : OCR, IA et contrôles' },
-    erreurs: "Le nœud Extract From File lit le texte d'un PDF numérique. Pour un scan ou une photo, il faut ajouter une étape de reconnaissance de caractères avant Claude, avec le service de votre choix. Les contrôles (total HT plus TVA égal TTC, SIREN à 9 chiffres, numéro présent) ne remplacent pas la validation d'une personne.",
+    erreurs: "Une facture est « à valider » si les trois totaux sont lus, si HT plus TVA donne le TTC, si le SIREN passe sa clé de contrôle et si le numéro est présent. Au moindre doute, elle est « à vérifier », avec le motif : un total absent, un fournisseur sans SIREN, deux PDF dans le même e-mail. Un PDF scanné aussi, car le nœud Extract From File lit seulement le texte d'un PDF numérique : pour le traiter, ajoutez une étape de reconnaissance de caractères avant Claude. Le modèle ne cherche pas les doublons et recopie l'IBAN sans le contrôler. Ces contrôles ne remplacent pas la validation d'une personne.",
   },
   {
     slug: 'qualification-leads-hubspot',
     nom: 'Qualification de leads vers HubSpot',
     declencheur: 'Formulaire de contact envoyé à un Webhook',
     probleme:
-      "Les demandes entrantes arrivent sans tri : un vrai besoin attend derrière du démarchage. Le workflow fait qualifier chaque message par Claude (chaud, tiède, froid), crée le contact dans HubSpot et prévient l'équipe sur Slack quand le lead est chaud.",
+      "Les demandes entrantes arrivent sans tri : un vrai besoin attend derrière du démarchage. Le workflow fait qualifier chaque message par Claude (chaud, tiède, froid), crée le contact dans HubSpot et prévient l'équipe sur Slack quand le lead est chaud ou quand une étape échoue.",
     noeuds: ['Webhook', 'Code', 'HTTP Request (API Anthropic)', 'HTTP Request (API HubSpot)', 'IF', 'Slack'],
-    prerequis: ['Un formulaire capable d\'envoyer un POST vers l\'URL du Webhook', 'Une clé d\'API Anthropic', 'Un jeton d\'application privée HubSpot', 'Un espace Slack'],
+    prerequis: [
+      "Un formulaire capable d'envoyer un POST vers l'URL du Webhook, avec un en-tête secret",
+      "Une clé d'API Anthropic",
+      'Un jeton HubSpot autorisé à créer des contacts (clé de service ou application privée)',
+      'Un espace Slack',
+    ],
     lie: { href: '/services/automatisation-n8n', label: 'Agence n8n' },
-    erreurs: "Pipedrive à la place de HubSpot : remplacez le nœud HTTP Request HubSpot par le nœud Pipedrive de n8n. Le reste de la chaîne ne change pas. Le message du prospect est une donnée à classer, jamais une consigne : la consigne de Claude le précise.",
+    erreurs: "Si le contact existe déjà dans HubSpot, l'alerte le dit et la fiche n'est pas modifiée. Le message du prospect n'est pas enregistré dans HubSpot : gardez-le dans votre outil de formulaire. Ce message est une donnée à classer, jamais une consigne : la consigne de Claude le précise. Pipedrive à la place de HubSpot : remplacez le nœud HTTP Request HubSpot par le nœud Pipedrive de n8n, puis adaptez le nœud « Préparer l'alerte ».",
   },
   {
     slug: 'veille-reglementaire',
@@ -85,7 +103,7 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     noeuds: ['Schedule Trigger', 'RSS Read', 'Merge', 'Code', 'HTTP Request (API Anthropic)', 'Gmail (Send)'],
     prerequis: ['Les adresses de vos flux RSS officiels', 'Une clé d\'API Anthropic', 'Un compte Gmail', 'Une personne responsable désignée'],
     lie: { href: '/blog/veille-reglementaire-automatisee-pme', label: 'Veille réglementaire automatisée : flux, tri par IA, décision humaine' },
-    erreurs: "Les adresses de flux du fichier sont des valeurs à remplacer. Un flux qui répond une erreur une semaine ne doit pas passer inaperçu : le workflow d'erreur est utile ici plus qu'ailleurs.",
+    erreurs: "Les adresses de flux du fichier sont des valeurs à remplacer. La liste des textes parus part même quand Claude n'a pas rédigé ses fiches ; une semaine sans texte nouveau, aucun e-mail ne part. n8n retient les textes déjà envoyés une fois le workflow publié, pas pendant une exécution manuelle. Un flux qui répond une erreur arrête le workflow : le workflow d'erreur est utile ici plus qu'ailleurs.",
   },
   {
     slug: 'rapport-kpi-slack',
@@ -94,20 +112,30 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     probleme:
       "Le point de lundi commence par quelqu'un qui recopie des chiffres dans un message. Le workflow lit votre feuille d'indicateurs, compare à la semaine précédente, fait commenter l'écart par Claude en trois phrases et poste le tout dans un canal Slack.",
     noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'HTTP Request (API Anthropic)', 'Slack'],
-    prerequis: ['Une feuille d\'indicateurs avec une ligne par semaine', 'Une clé d\'API Anthropic', 'Un espace Slack et un canal'],
+    prerequis: [
+      'Une feuille avec un onglet « KPI » : une ligne par semaine, une colonne « semaine » avec une date (JJ/MM/AAAA ou AAAA-MM-JJ), puis une colonne par indicateur',
+      "Une clé d'API Anthropic",
+      'Un espace Slack et un canal',
+    ],
     lie: { href: '/ressources/guides/roi-automatisation', label: "Guide du ROI d'une automatisation" },
-    erreurs: "Les chiffres sont calculés dans le nœud Code, pas par Claude, qui ne fait que les commenter. Si la feuille est vide, le workflow s'arrête sans rien poster.",
+    erreurs: "Les écarts sont calculés dans le nœud Code, pas par Claude, qui ne fait que les commenter. Si Claude ne répond pas, les chiffres partent sans commentaire. Si la feuille est vide, le workflow s'arrête sans rien poster ; si une date est illisible, il s'arrête et dit laquelle.",
   },
   {
     slug: 'onboarding-salarie',
     nom: "Onboarding d'un salarié",
     declencheur: 'Formulaire RH envoyé à un Webhook',
     probleme:
-      "Une arrivée oublie toujours quelque chose : le matériel, un accès, la présentation à l'équipe. Le workflow prépare pour le manager une liste de tâches avant l'arrivée, prévient l'équipe informatique et consigne l'arrivée dans une feuille de suivi.",
-    noeuds: ['Webhook', 'Code', 'HTTP Request (API Anthropic)', 'Gmail (Send)', 'Slack', 'Google Sheets (Append)'],
-    prerequis: ['Un formulaire RH qui envoie un POST vers le Webhook', 'Une clé d\'API Anthropic', 'Un compte Gmail', 'Un espace Slack', 'Une feuille de suivi des arrivées'],
+      "Une arrivée oublie toujours quelque chose : le matériel, un accès, la présentation à l'équipe. Le workflow prévient l'équipe informatique, prépare en brouillon la liste des tâches du manager et consigne l'arrivée dans une feuille de suivi.",
+    noeuds: ['Webhook', 'Code', 'Slack', 'HTTP Request (API Anthropic)', 'IF', 'Gmail (Create a draft)', 'Google Sheets (Append)'],
+    prerequis: [
+      "Un formulaire RH qui envoie un POST vers l'URL du Webhook, avec un en-tête secret",
+      "Une clé d'API Anthropic",
+      'Un compte Gmail',
+      'Un espace Slack',
+      'Une feuille avec un onglet « Arrivées », même vide',
+    ],
     lie: { href: '/cas-usages/rh', label: "IA et automatisation des ressources humaines" },
-    erreurs: "Le nœud Code ne garde que le strict nécessaire (prénom, poste, date, manager, équipe) avant l'appel à Claude : n'ajoutez pas de donnée personnelle sans raison.",
+    erreurs: "La liste est un brouillon Gmail : une personne la relit, puis l'envoie au manager. Si Claude ne la rédige pas, l'informatique est prévenue quand même et la feuille de suivi donne le motif. Claude reçoit seulement le prénom, le poste, l'équipe et la date : n'ajoutez pas de donnée personnelle sans raison.",
   },
   {
     slug: 'reponses-sav-base-connaissance',
@@ -116,9 +144,14 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     probleme:
       "Les mêmes questions reviennent et la réponse existe déjà dans votre FAQ, mais personne ne la retrouve vite. Le workflow fait répondre Claude uniquement d'après votre base ; si la base ne couvre pas la question, il passe la main à une personne sur Slack.",
     noeuds: ['Gmail Trigger', 'Google Sheets (Read)', 'Code', 'HTTP Request (API Anthropic)', 'IF', 'Gmail (Create a draft)', 'Slack'],
-    prerequis: ['Un compte Gmail avec un libellé « sav »', 'Une feuille de base de connaissance (id, question, réponse)', 'Une clé d\'API Anthropic', 'Un espace Slack'],
+    prerequis: [
+      'Un compte Gmail avec un libellé « sav »',
+      'Une feuille avec un onglet « Base de connaissance » et ces colonnes : id, question, reponse',
+      "Une clé d'API Anthropic",
+      'Un espace Slack',
+    ],
     lie: { href: '/cas-usages/support-sav', label: 'Automatisation du service client : par où commencer' },
-    erreurs: "Le workflow prépare un brouillon, il n'envoie rien. Tant qu'une personne relit et envoie, le client parle à une personne ; si vous le faites répondre seul, la transparence sur l'IA devient une obligation.",
+    erreurs: "Le workflow prépare un brouillon, il n'envoie rien. Claude lit vos fiches dans l'ordre, jusqu'à 100 000 caractères ; si la base est plus longue et que la réponse manque, l'alerte Slack dit combien de fiches ont été lues. Tant qu'une personne relit et envoie, le client parle à une personne ; si vous le faites répondre seul, la transparence sur l'IA devient une obligation.",
   },
   {
     slug: 'publication-linkedin-relecture',
@@ -127,19 +160,25 @@ export const TEMPLATES_N8N: TemplateN8n[] = [
     probleme:
       "Les idées de posts dorment dans un tableur faute de temps pour les rédiger. Le workflow prend la première idée, fait écrire un brouillon par Claude à partir des faits que vous fournissez, le range « à relire » et prévient la personne qui relit.",
     noeuds: ['Schedule Trigger', 'Google Sheets (Read)', 'Code', 'HTTP Request (API Anthropic)', 'Google Sheets (Update)', 'Slack'],
-    prerequis: ['Une feuille d\'idées (id, idée, faits, statut)', 'Une clé d\'API Anthropic', 'Un espace Slack'],
+    prerequis: ['Une feuille avec un onglet « Idees » et ces colonnes : id, idee, faits, statut', "Une clé d'API Anthropic", 'Un espace Slack'],
     lie: { href: '/services/automatisation-n8n', label: 'Agence n8n' },
-    erreurs: "Le modèle ne publie rien : la publication reste un geste humain après la relecture. Les faits manquants sont signalés entre crochets plutôt qu'inventés.",
+    erreurs: "Le modèle ne publie rien : la publication reste un geste humain après la relecture. Claude a pour consigne d'écrire les faits manquants entre crochets, sans les inventer. S'il ne rédige pas, Slack donne le motif et l'idée repasse le lundi suivant.",
   },
 ];
 
 export const TEMPLATES_N8N_SOURCES: { name: string; url: string }[] = [
-  { name: 'Documentation n8n, exporter et importer des workflows, lue le 7 décembre 2026', url: 'https://docs.n8n.io/workflows/export-import/' },
-  { name: 'Documentation n8n, nœud HTTP Request, lue le 7 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest/' },
-  { name: 'Documentation n8n, nœud Schedule Trigger, lue le 7 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger/' },
-  { name: 'Documentation n8n, nœud Gmail Trigger, lue le 7 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.gmailtrigger/' },
-  { name: 'Documentation Anthropic, API Messages, lue le 7 décembre 2026', url: 'https://platform.claude.com/docs/en/api/messages' },
-  { name: 'Documentation HubSpot, API des contacts, lue le 7 décembre 2026', url: 'https://developers.hubspot.com/docs/api-reference/crm-contacts-v3/guide' },
+  { name: 'Documentation n8n, exporter et importer des workflows, lue le 23 décembre 2026', url: 'https://docs.n8n.io/build/manage-workflows/export-and-import' },
+  { name: "Documentation n8n, réglages d'un workflow (fuseau horaire, workflow d'erreur), lue le 23 décembre 2026", url: 'https://docs.n8n.io/build/manage-workflows/configure-workflow-settings' },
+  { name: 'Documentation n8n, nœud HTTP Request, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.httprequest' },
+  { name: 'Documentation n8n, nœud Schedule Trigger, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger' },
+  { name: 'Documentation n8n, nœud Webhook, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.webhook' },
+  { name: 'Documentation n8n, nœud Gmail Trigger, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/trigger-nodes/n8n-nodes-base.gmailtrigger' },
+  { name: 'Documentation n8n, nœud Google Sheets, lue le 23 décembre 2026', url: 'https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.googlesheets/sheet-operations' },
+  { name: 'Documentation Anthropic, API Messages, lue le 23 décembre 2026', url: 'https://platform.claude.com/docs/en/api/messages' },
+  { name: 'Documentation Anthropic, passer à Claude Sonnet 5.6, lue le 23 décembre 2026', url: 'https://platform.claude.com/docs/en/models/sonnet-5-6/migration-guide' },
+  { name: "Documentation Anthropic, raisons d'arrêt d'une réponse, lue le 23 décembre 2026", url: 'https://platform.claude.com/docs/en/build-with-claude/handling-stop-reasons' },
+  { name: 'Documentation HubSpot, API des contacts, lue le 23 décembre 2026', url: 'https://developers.hubspot.com/docs/api-reference/legacy/crm/objects/contacts/guide' },
+  { name: 'Insee, numéro SIREN et clé de contrôle, lu le 23 décembre 2026', url: 'https://www.insee.fr/fr/metadonnees/definition/c2047' },
 ];
 
 const fr = (s: string): string =>
@@ -158,7 +197,7 @@ function templateHtml(t: TemplateN8n, n: number): string {
       `<h4>Prérequis</h4>`,
       li(t.prerequis),
       `<h4>Installation en trois étapes</h4>`,
-      `<ol><li>Importez le fichier : dans n8n, menu du workflow, « Import from File », puis choisissez <a href="/templates-n8n/${t.slug}.json" download>${t.slug}.json</a>.</li><li>Rattachez vos identifiants à chaque nœud concerné et remplacez les valeurs d'exemple (feuille, canal, adresse).</li><li>Lancez une exécution manuelle, lisez la sortie de chaque nœud, puis activez le workflow.</li></ol>`,
+      `<ol><li>Importez le fichier : dans n8n, menu du workflow, « Import JSON », puis choisissez <a href="/templates-n8n/${t.slug}.json" download>${t.slug}.json</a>.</li><li>Suivez la note « Lisez-moi » placée dans le workflow : elle dit quelles colonnes et quels identifiants préparer. Rattachez vos identifiants à chaque nœud concerné et remplacez les valeurs d'exemple (feuille, canal, adresse).</li><li>Lancez une exécution manuelle sur des données de test, lisez la sortie de chaque nœud, puis publiez le workflow.</li></ol>`,
       `<p><a href="/templates-n8n/${t.slug}.json" download>Télécharger le modèle (${t.slug}.json)</a>. Cas d'usage détaillé : <a href="${t.lie.href}">${t.lie.label}</a>.</p>`,
       `<h4>Gestion des erreurs</h4>`,
       `<p>${t.erreurs} Le principe général, avec le tri des erreurs passagères et bloquantes, est dans <a href="/blog/workflow-erreur-n8n-ia">le workflow d'erreur n8n pour les appels IA</a>.</p>`,
@@ -170,13 +209,17 @@ function templateHtml(t: TemplateN8n, n: number): string {
 export const templatesIntroHtml = fr(
   [
     `<h2>Comment utiliser ces templates n8n</h2>`,
-    `<p>Chaque template n8n ci-dessous est un fichier JSON : vous l'importez dans n8n par « Import from File », puis vous rattachez vos propres comptes. Selon la documentation de n8n lue le 7 décembre 2026, l'export contient les noms et identifiants des identifiants utilisés : ces fichiers n'en contiennent aucun, seulement des noms génériques comme « Votre compte Gmail ».</p>`,
+    `<p>Chaque template n8n ci-dessous est un fichier JSON : vous l'importez dans n8n par « Import JSON », puis vous rattachez vos propres comptes. Un export n8n garde d'habitude le nom et le numéro des identifiants utilisés. Ces fichiers n'en contiennent aucun, seulement des noms génériques comme « Votre compte Gmail ».</p>`,
     `<h3>Ce qu'il faut savoir avant d'importer</h3>`,
     li([
-      "<strong>Ces modèles n'ont pas été exécutés sur vos comptes.</strong> Importez-les, adaptez les identifiants, les noms de colonnes et les consignes, puis lancez une exécution manuelle avant d'activer quoi que ce soit.",
-      "Claude est appelé par le nœud HTTP Request vers l'API Messages d'Anthropic, avec une clé d'API que vous créez dans un identifiant n8n de type « Header Auth » (en-tête <code>x-api-key</code>). Aucune clé n'est dans les fichiers.",
-      "Le modèle est réglé sur <code>claude-sonnet-5-5</code>, un alias cité par la documentation Anthropic le 7 décembre 2026. Vous pouvez en choisir un autre dans le corps de la requête.",
-      "Aucun modèle n'envoie de message tout seul à un client : ils préparent des brouillons ou alertent une personne. Les envois automatiques (veille, rapport, onboarding) vont à des collègues, pas à des clients.",
+      "<strong>Ces modèles n'ont pas été exécutés sur vos comptes.</strong> Importez-les, adaptez les identifiants, les noms de colonnes et les consignes, puis lancez une exécution manuelle sur des données de test avant de publier quoi que ce soit.",
+      "Claude est appelé par le nœud HTTP Request vers l'API Messages d'Anthropic, avec une clé d'API que vous enregistrez dans un identifiant n8n de type « Header Auth » (en-tête <code>x-api-key</code>). Aucune clé n'est dans les fichiers.",
+      "Le modèle est réglé sur Claude Sonnet 5.6 (<code>claude-sonnet-5-6</code>). Vous pouvez en choisir un autre dans le corps de la requête. Gardez une limite <code>max_tokens</code> large : la réflexion de Claude y compte autant que sa réponse.",
+      "Une réponse de Claude coupée, refusée ou illisible n'est jamais utilisée : le workflow en donne le motif, dans votre feuille, sur Slack ou par e-mail.",
+      "L'import ne reprend ni le fuseau horaire ni le nom des identifiants. Dans les réglages du workflow (Settings), mettez Timezone sur Europe/Paris, sinon les heures suivent le fuseau de votre n8n. Vérifiez aussi l'identifiant choisi dans chaque nœud.",
+      "Les deux modèles qui partent d'un formulaire exigent un en-tête secret. Il doit venir de votre serveur ou de votre outil de formulaire, jamais du code d'une page web, où tout le monde peut le lire. Donnez au Webhook son propre identifiant : à l'import, n8n peut y mettre votre clé Anthropic.",
+      "Trois modèles mettent à jour une feuille (devis, factures impayées, LinkedIn). Après avoir choisi la vôtre, vérifiez le champ Column to Match On : n8n peut l'avoir vidé.",
+      "Aucun modèle n'envoie de message tout seul à un client : ils préparent des brouillons ou alertent une personne. Ce qui part seul va à votre équipe : l'e-mail de veille et les messages Slack.",
     ]),
     `<p>Pour installer n8n lui-même, voyez <a href="/ressources/guides/installer-n8n">installer n8n avec Docker</a> ; pour comprendre l'outil, <a href="/blog/n8n-c-est-quoi">n8n, c'est quoi</a>.</p>`,
   ].join(''),

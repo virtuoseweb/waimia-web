@@ -8,11 +8,11 @@
       "typeVersion": 1,
       "position": [
         0,
-        -200
+        -380
       ],
       "parameters": {
-        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n",
-        "height": 180,
+        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n\n\n**Onglet « Factures »** : numero (unique), client, email, montant, echeance, statut, litige, paliers_envoyes. Seules les lignes au statut « à encaisser » sont suivies. Dates en JJ/MM/AAAA ou AAAA-MM-JJ. Le modèle ajoute probleme. Quand votre feuille est choisie dans « Mettre à jour la feuille », vérifiez que Column to Match On vaut numero : n8n peut avoir vidé ce champ.\n\n**Claude** : identifiant Header Auth, en-tête x-api-key, valeur : votre clé API Anthropic.\n\n**Heure** : dans Settings, réglez Timezone sur Europe/Paris. L'import ne reprend pas ce réglage ; sans lui, n8n suit le fuseau de votre instance.",
+        "height": 440,
         "width": 460
       }
     },
@@ -34,7 +34,8 @@
               "triggerAtDay": [
                 1
               ],
-              "triggerAtHour": 8
+              "triggerAtHour": 8,
+              "triggerAtMinute": 0
             }
           ]
         }
@@ -80,7 +81,40 @@
       ],
       "parameters": {
         "mode": "runOnceForAllItems",
-        "jsCode": "const out = [];\nfor (const it of $input.all()) {\n  const f = it.json;\n  if (f.statut !== 'à encaisser' || f.litige === 'oui') continue;\n  const retard = Math.floor((Date.now() - new Date(f.echeance).getTime()) / 86400000);\n  const palier = retard >= 30 ? 3 : retard >= 15 ? 2 : retard >= 1 ? 1 : 0;\n  if (palier && palier > Number(f.paliers_envoyes || 0)) out.push({ json: { ...f, retard, palier } });\n}\nreturn out;"
+        "jsCode": "// Lit 05/12/2026 (jour/mois/année) ou 2026-12-05. Toute autre écriture rend null.\nconst lireDate = (v) => {\n  const s = String(v ?? '').trim();\n  const fr = s.match(/^(\\d{1,2})[\\/.-](\\d{1,2})[\\/.-](\\d{4})(?!\\d)/);\n  const iso = s.match(/^(\\d{4})-(\\d{2})-(\\d{2})/);\n  const [a, m, j] = fr ? [fr[3], fr[2], fr[1]] : iso ? iso.slice(1) : [];\n  const d = new Date(Date.UTC(+a, m - 1, +j));\n  return d.getUTCDate() === +j && d.getUTCMonth() === m - 1 ? d : null;\n};\n// « À encaisser » et « a encaisser » comptent comme « à encaisser ».\nconst pareil = (a, b) => String(a ?? '').trim().localeCompare(b, 'fr', { sensitivity: 'base' }) === 0;\n// Toute mention dans litige bloque la relance, sauf « non » et une case vide.\nconst enLitige = (v) => !['', 'non', 'false'].includes(String(v ?? '').trim().toLowerCase());\n\nconst lignes = $input.all().map((i) => i.json);\nconst out = [];\nfor (const f of lignes) {\n  if (!pareil(f.statut, 'à encaisser') || enLitige(f.litige)) continue;\n  // La feuille est mise à jour par numero : il doit être rempli et unique.\n  if (!f.numero) throw new Error(\"Onglet Factures : une ligne « à encaisser » n'a pas de numero.\");\n  const echeance = lireDate(f.echeance);\n  let probleme = '';\n  if (!echeance) probleme = 'echeance illisible : écrivez JJ/MM/AAAA';\n  if (lignes.filter((l) => String(l.numero) === String(f.numero)).length > 1) probleme = 'numero en double';\n  if (probleme) { out.push({ json: { numero: f.numero, probleme } }); continue; }\n\n  const retard = Math.floor((Date.now() - echeance) / 86400000);\n  const palier = retard >= 30 ? 3 : retard >= 15 ? 2 : retard >= 1 ? 1 : 0;\n  if (palier > Number(f.paliers_envoyes || 0)) out.push({ json: { ...f, probleme: '', retard, palier } });\n}\nreturn out;"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000088",
+      "name": "Ligne utilisable ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        780,
+        200
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "c0nd-0000-4000-8000-000000000089",
+              "leftValue": "={{ !$json.probleme }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
       }
     },
     {
@@ -89,8 +123,8 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        780,
-        200
+        1040,
+        110
       ],
       "parameters": {
         "method": "POST",
@@ -112,9 +146,9 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 600, system: \"Tu rédiges, pour une PME française, un e-mail de relance de facture impayée. Ton : courtois au palier 1, ferme et factuel au palier 2, dernier rappel avant échange téléphonique au palier 3. N'invente aucun montant, aucune date, aucune pénalité : utilise seulement les données fournies. Pas de menace. Réponds uniquement avec le texte de l'e-mail, sans objet.\", messages: [{ role: 'user', content: 'Palier : ' + $json.palier + '\\nClient : ' + $json.client + '\\nFacture : ' + $json.numero + '\\nMontant : ' + $json.montant + '\\nÉchéance : ' + $json.echeance + '\\nJours de retard : ' + $json.retard }] }) }}",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-6', max_tokens: 8000, system: \"Tu rédiges, pour une PME française, un e-mail de relance de facture impayée. Ton : courtois au palier 1, ferme et factuel au palier 2, dernier rappel avant échange téléphonique au palier 3. N'invente aucun montant, aucune date, aucune pénalité : utilise seulement les données fournies. Pas de menace. Réponds uniquement avec le texte de l'e-mail, sans objet.\", messages: [{ role: 'user', content: 'Palier : ' + $json.palier + '\\nClient : ' + $json.client + '\\nFacture : ' + $json.numero + '\\nMontant : ' + $json.montant + '\\nÉchéance : ' + $json.echeance + '\\nJours de retard : ' + $json.retard }] }) }}",
         "options": {
-          "timeout": 60000
+          "timeout": 300000
         }
       },
       "credentials": {
@@ -124,7 +158,55 @@
       },
       "retryOnFail": true,
       "maxTries": 2,
-      "waitBetweenTries": 5000
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000090",
+      "name": "Lire la réponse",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1300,
+        110
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Claude réfléchit parfois avant d'écrire : on garde les blocs de texte, jamais « le premier bloc ».\nconst rep = $input.item.json;\nconst texte = (rep.content ?? []).filter((b) => b.type === 'text').map((b) => b.text).join('').trim();\n// Une réponse coupée, refusée ou vide n'est jamais utilisée : motif dit pourquoi.\nlet motif = '';\nif (rep.error) motif = \"l'appel à Claude a échoué (détail dans l'exécution n8n)\";\nelse if (rep.stop_reason === 'max_tokens') motif = 'réponse coupée : augmentez max_tokens';\nelse if (rep.stop_reason === 'refusal') motif = 'Claude a refusé de répondre';\nelse if (rep.stop_reason !== 'end_turn') motif = 'réponse inachevée (' + (rep.stop_reason ?? 'raison inconnue') + ')';\nelse if (!texte) motif = 'réponse sans texte';\n\nconst { numero } = $('Repérer les retards').item.json;\nreturn { json: motif ? { numero, probleme: 'relance non rédigée : ' + motif } : { numero, texte } };"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000091",
+      "name": "Texte prêt ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1560,
+        110
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "c0nd-0000-4000-8000-000000000092",
+              "leftValue": "={{ !$json.probleme }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      }
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000024",
@@ -132,14 +214,14 @@
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
-        1040,
-        200
+        1820,
+        110
       ],
       "parameters": {
         "resource": "draft",
         "operation": "create",
         "subject": "={{ 'Facture ' + $('Repérer les retards').item.json.numero + ' : rappel d\\'échéance' }}",
-        "message": "={{ $json.content[0].text }}",
+        "message": "={{ $json.texte }}",
         "options": {
           "sendTo": "={{ $('Repérer les retards').item.json.email }}"
         }
@@ -151,12 +233,26 @@
       }
     },
     {
-      "id": "a1b2c3d4-0000-4000-8000-000000000025",
+      "id": "a1b2c3d4-0000-4000-8000-000000000093",
       "name": "Noter le palier",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2080,
+        110
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "const f = $('Repérer les retards').item.json;\nreturn { json: { numero: f.numero, paliers_envoyes: f.palier, probleme: '' } };"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000025",
+      "name": "Mettre à jour la feuille",
       "type": "n8n-nodes-base.googleSheets",
       "typeVersion": 4.5,
       "position": [
-        1300,
+        2340,
         200
       ],
       "parameters": {
@@ -172,17 +268,16 @@
           "mode": "name"
         },
         "columns": {
-          "mappingMode": "defineBelow",
-          "value": {
-            "numero": "={{ $('Repérer les retards').item.json.numero }}",
-            "paliers_envoyes": "={{ $('Repérer les retards').item.json.palier }}"
-          },
+          "mappingMode": "autoMapInputData",
+          "value": {},
           "matchingColumns": [
             "numero"
           ],
           "schema": []
         },
-        "options": {}
+        "options": {
+          "cellFormat": "RAW"
+        }
       },
       "credentials": {
         "googleSheetsOAuth2Api": {
@@ -218,7 +313,25 @@
       "main": [
         [
           {
+            "node": "Ligne utilisable ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ligne utilisable ?": {
+      "main": [
+        [
+          {
             "node": "Claude : rédiger la relance",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Mettre à jour la feuille",
             "type": "main",
             "index": 0
           }
@@ -229,7 +342,36 @@
       "main": [
         [
           {
+            "node": "Lire la réponse",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Lire la réponse": {
+      "main": [
+        [
+          {
+            "node": "Texte prêt ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Texte prêt ?": {
+      "main": [
+        [
+          {
             "node": "Brouillon de relance",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Mettre à jour la feuille",
             "type": "main",
             "index": 0
           }
@@ -246,11 +388,23 @@
           }
         ]
       ]
+    },
+    "Noter le palier": {
+      "main": [
+        [
+          {
+            "node": "Mettre à jour la feuille",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
     }
   },
   "pinData": {},
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris"
   },
   "tags": [],
   "meta": {

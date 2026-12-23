@@ -36,9 +36,9 @@ const sections = [
     kicker_fr: '§ Ressources · Templates n8n',
     h1_fr: 'Templates n8n : <i class="acc">dix workflows à importer et à adapter</i>',
     lede_fr: nb(
-      "Ces templates n8n sont dix workflows pour PME, en fichiers JSON à importer dans n8n : tri des e-mails, relance des devis et des factures, qualification de leads, veille, rapport de KPI, onboarding, SAV et publication LinkedIn. Ils appellent Claude quand le texte change à chaque fois. Ils n'ont pas été exécutés sur vos comptes : on les importe, on les adapte, on les essaie à la main.",
+      "Ces templates n8n sont dix workflows pour PME, en fichiers JSON à importer : tri des e-mails, relance des devis et des impayés, saisie des factures, qualification de leads, veille, rapport de KPI, onboarding, SAV et publication LinkedIn. Ils appellent Claude quand le texte change à chaque fois. Ils n'ont pas été exécutés sur vos comptes : on les importe, on les adapte, on les essaie à la main.",
     ),
-    badges: [{ label_fr: 'Fichiers JSON sans identifiant' }, { label_fr: 'Documentation lue le 7 décembre 2026' }, { label_fr: '10 modèles' }],
+    badges: [{ label_fr: 'Fichiers JSON sans identifiant' }, { label_fr: 'Aucun envoi automatique à un client' }, { label_fr: '10 modèles' }],
     cta_primary: { label_fr: 'Réserver l\'audit gratuit', href: '/contact?offer=audit-ia-pme&intent=audit', variant: 'primary' },
     cta_secondary: { label_fr: 'On l\'installe pour vous', href: '/services/automatisation-n8n', variant: 'ghost' },
     illustration: {
@@ -57,7 +57,7 @@ const sections = [
     role_en: 'Founder of Waimia · AI and automation engineer',
     profileHref: '/equipe/simon-beros',
     publishedDate: '7 décembre 2026',
-    updatedDate: '7 décembre 2026',
+    updatedDate: '23 décembre 2026',
   },
   {
     type: 'direct-answer',
@@ -65,7 +65,7 @@ const sections = [
     question_fr: 'Où trouver des templates n8n pour une PME française ?',
     term_fr: 'Réponse courte',
     answer_fr: nb(
-      "Ici : dix templates n8n en JSON, à télécharger un par un. Chacun décrit le problème métier, les nœuds, les prérequis et l'installation en trois étapes. Importez le fichier, rattachez vos comptes, lancez une exécution manuelle puis activez. Les modèles n'ont pas été exécutés sur vos comptes : ils sont à adapter, et rien n'y part chez un client sans relecture.",
+      "Ici : dix templates n8n en JSON, à télécharger un par un. Chacun décrit le problème métier, les nœuds, les prérequis et l'installation en trois étapes. Importez le fichier, rattachez vos comptes, lancez une exécution manuelle, puis publiez le workflow. Les modèles n'ont pas été exécutés sur vos comptes : ils sont à adapter, et rien n'y part chez un client sans relecture.",
     ),
   },
   { type: 'editorial-prose', background: 'paper', html_fr: templatesIntroHtml },
@@ -92,11 +92,11 @@ const sections = [
     items: [
       {
         q_fr: 'Comment importer un template n8n ?',
-        a_fr: nb("Téléchargez le fichier JSON, ouvrez n8n, créez un workflow, puis menu du workflow et « Import from File ». L'import par adresse a été retiré dans n8n 3.0, selon la documentation lue le 7 décembre 2026."),
+        a_fr: nb("Téléchargez le fichier JSON, ouvrez n8n, créez un workflow, puis menu du workflow et « Import JSON ». Vous pouvez aussi copier le contenu du fichier et le coller dans l'éditeur. L'import par adresse a été retiré dans n8n 3.0. Réglez ensuite le fuseau horaire et les identifiants : l'import ne les reprend pas."),
       },
       {
         q_fr: 'Ces templates n8n ont-ils été exécutés ?',
-        a_fr: nb("Non, pas sur vos comptes : ce sont des modèles à importer puis à adapter (identifiants, comptes, colonnes, consignes). Lancez toujours une exécution manuelle sur une donnée de test avant d'activer le workflow."),
+        a_fr: nb("Non, pas sur vos comptes : ce sont des modèles à importer puis à adapter (identifiants, comptes, colonnes, consignes). Lancez toujours une exécution manuelle sur une donnée de test avant de publier le workflow."),
       },
       {
         q_fr: 'Faut-il une clé d\'API pour utiliser Claude dans ces workflows ?',
@@ -128,7 +128,7 @@ const articleLd = buildArticle({
   headline: 'Templates n8n : 10 workflows à télécharger (JSON)',
   description,
   datePublished: '2026-12-07',
-  dateModified: '2026-12-07',
+  dateModified: '2026-12-23',
   mainEntityOfPage: `${SITE.url}/ressources/templates-n8n`,
   articleSection: 'Automatisation',
   citation: TEMPLATES_N8N_SOURCES.map((s) => s.url),
