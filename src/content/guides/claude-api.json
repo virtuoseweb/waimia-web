@@ -8,7 +8,7 @@
   "description_en": "Claude API: get a key, make a first curl call, per-token pricing, how it differs from a subscription and when to use an integrator.",
   "slug": "claude-api",
   "publishedAt": "2026-12-06",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-23",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, Get started with Claude, lu le 6 décembre 2026",
+      "name": "Anthropic, Get started with Claude, lu le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/get-started",
       "type": "enterprise"
     },
@@ -37,22 +37,22 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Models overview, lu le 6 décembre 2026",
+      "name": "Anthropic, Models overview, lu le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Pricing, lu le 6 décembre 2026",
+      "name": "Anthropic, Pricing, lu le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, Rate limits, lu le 6 décembre 2026",
+      "name": "Anthropic, Rate limits, lu le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/api/rate-limits",
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, API credits for Max, Ultra, and Team plans, lu le 6 décembre 2026",
+      "name": "Anthropic, API credits for Max, Ultra, and Team plans, lu le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/about-claude/api-credits-for-subscribers",
       "type": "enterprise"
     },
@@ -62,7 +62,7 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, API and data retention, lu le 6 décembre 2026",
+      "name": "Anthropic, API and data retention, lu le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention",
       "type": "enterprise"
     },
@@ -104,7 +104,7 @@
     },
     {
       "q": "Combien coûte l'API Claude ?",
-      "a": "Elle se paie au jeton, en dollars, avec des crédits prépayés. Au 6 décembre 2026, Sonnet 5.5 coûte 2 $ par million de jetons en entrée et 10 $ en sortie. L'API de traitement par lots retire 50 % du prix, pour les tâches qui peuvent attendre."
+      "a": "Elle se paie au jeton, en dollars, avec des crédits prépayés. Au 23 décembre 2026, Sonnet 5.6 coûte 2 $ par million de jetons en entrée et 10 $ en sortie. L'API de traitement par lots retire 50 % du prix, pour les tâches qui peuvent attendre."
     },
     {
       "q": "Un abonnement Pro ou Team donne-t-il accès à l'API ?",
@@ -116,7 +116,7 @@
     },
     {
       "q": "Quels modèles puis-je appeler avec l'API Claude ?",
-      "a": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) et Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 existe aussi, en accès limité aux organisations vérifiées."
+      "a": "Fable 5.2 (claude-fable-5-2), Opus 5.6 (claude-opus-5-6), Sonnet 5.6 (claude-sonnet-5-6) et Haiku 5.5 (claude-haiku-5-5). Opus 5.5 et Sonnet 5.5 répondent toujours. Mythos 5.2 existe aussi, en accès limité aux organisations vérifiées."
     }
   ],
   "faq_en": [
@@ -126,7 +126,7 @@
     },
     {
       "q": "How much does the Claude API cost?",
-      "a": "It is billed per token, in dollars, with prepaid credits. As of 6 December 2026, Sonnet 5.5 costs $2 per million input tokens and $10 output. The batch API takes 50% off, for tasks that can wait."
+      "a": "It is billed per token, in dollars, with prepaid credits. As of 23 December 2026, Sonnet 5.6 costs $2 per million input tokens and $10 output. The batch API takes 50% off, for tasks that can wait."
     },
     {
       "q": "Does a Pro or Team subscription include API access?",
@@ -138,7 +138,7 @@
     },
     {
       "q": "Which models can I call with the Claude API?",
-      "a": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) and Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 also exists, with limited access for verified organizations."
+      "a": "Fable 5.2 (claude-fable-5-2), Opus 5.6 (claude-opus-5-6), Sonnet 5.6 (claude-sonnet-5-6) and Haiku 5.5 (claude-haiku-5-5). Opus 5.5 and Sonnet 5.5 still answer. Mythos 5.2 also exists, with limited access for verified organizations."
     }
   ],
   "sections": [
@@ -153,8 +153,8 @@
       "lede_en": "The Claude API lets your own code use Claude's artificial intelligence models, through requests sent to api.anthropic.com. It is not the Claude app: you open it from the Claude Console, with a secret key, and pay per token, separately from any subscription.",
       "badges": [
         {
-          "label_fr": "Prix au 6 décembre 2026",
-          "label_en": "Prices as of 6 December 2026"
+          "label_fr": "Prix au 23 décembre 2026",
+          "label_en": "Prices as of 23 December 2026"
         },
         {
           "label_fr": "Sources Anthropic",
@@ -183,7 +183,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 décembre 2026",
-      "updatedDate": "6 décembre 2026"
+      "updatedDate": "23 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -277,9 +277,9 @@
           "text": "  -d '{"
         },
         {
-          "text": "    \"model\": \"claude-opus-5-5\",",
-          "comment_fr": "ou claude-sonnet-5-5, moitié prix",
-          "comment_en": "or claude-sonnet-5-5, half the price"
+          "text": "    \"model\": \"claude-opus-5-6\",",
+          "comment_fr": "ou claude-sonnet-5-6, moitié prix",
+          "comment_en": "or claude-sonnet-5-6, half the price"
         },
         {
           "text": "    \"max_tokens\": 1000,"
@@ -316,8 +316,8 @@
       "kicker_en": "§ Models",
       "heading_fr": "Quel modèle appeler, à quel prix par million de jetons ?",
       "heading_en": "Which model to call, at what price per million tokens?",
-      "caption_fr": "Prix en dollars au 6 décembre 2026, d'après Anthropic. Haiku 5.5 passe à 0,50 $ et 2,50 $ au-delà de 100 000 jetons par requête. Fenêtre de 1 M de jetons pour les quatre.",
-      "caption_en": "Prices in dollars as of 6 December 2026, from Anthropic. Haiku 5.5 rises to $0.50 and $2.50 beyond 100,000 tokens per request. 1M-token window for all four.",
+      "caption_fr": "Prix en dollars au 23 décembre 2026, d'après Anthropic. Haiku 5.5 passe à 0,50 $ et 2,50 $ au-delà de 100 000 jetons par requête. Fenêtre de 1 M de jetons pour les quatre.",
+      "caption_en": "Prices in dollars as of 23 December 2026, from Anthropic. Haiku 5.5 rises to $0.50 and $2.50 beyond 100,000 tokens per request. 1M-token window for all four.",
       "columns_fr": [
         "Modèle",
         "Identifiant API",
@@ -338,14 +338,14 @@
           "Raisonnement exigeant, tâches d'agent longues"
         ],
         [
-          "Opus 5.5",
-          "claude-opus-5-5",
+          "Opus 5.6",
+          "claude-opus-5-6",
           "4 $ / 20 $",
           "Tâches longues de code et de connaissance"
         ],
         [
-          "Sonnet 5.5",
-          "claude-sonnet-5-5",
+          "Sonnet 5.6",
+          "claude-sonnet-5-6",
           "2 $ / 10 $",
           "Meilleur compromis vitesse et intelligence"
         ],
@@ -364,14 +364,14 @@
           "Demanding reasoning, long agentic tasks"
         ],
         [
-          "Opus 5.5",
-          "claude-opus-5-5",
+          "Opus 5.6",
+          "claude-opus-5-6",
           "$4 / $20",
           "Long coding and knowledge tasks"
         ],
         [
-          "Sonnet 5.5",
-          "claude-sonnet-5-5",
+          "Sonnet 5.6",
+          "claude-sonnet-5-6",
           "$2 / $10",
           "Best combination of speed and intelligence"
         ],
@@ -387,8 +387,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Combien coûte l'API Claude, et comment éviter la mauvaise surprise ?</h2><p>Vous payez des jetons, des fragments de mots, en entrée (ce que vous envoyez) et en sortie (ce que Claude écrit), cette dernière coûtant cinq fois plus. Exemple illustratif : 1 000 requêtes de 2 000 jetons en entrée et 500 en sortie sur Sonnet 5.5, soit 2 M de jetons à 2 $ et 0,5 M à 10 $ : 9 $, ou 4,50 $ par l'API de lots, asynchrone.</p>\n<p>Anthropic a publié Claude Opus 5.6 et Sonnet 5.6 le 21 décembre 2026, au même prix que les versions 5.5. Avant de changer d'identifiant, lisez <a href=\"/blog/claude-opus-5-6-sonnet-5-6\">ce que les modèles 5.6 cassent dans une intégration existante</a>.</p><p>La documentation d'Anthropic conseille de partir d'Opus 5.5. Je commence plutôt par Sonnet 5.5, deux fois moins cher, et je ne monte que si mon jeu de test échoue ; <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide du choix de modèle</a> détaille la méthode. Depuis Claude 4.7, le même texte donne environ 30 % de jetons en plus : un devis fait sur un ancien modèle ne se compare pas tel quel.</p><p>Seules les requêtes réussies sont facturées. Chaque palier a un plafond de dépense mensuel, 500 $ pour Start ; une organisation neuve peut démarrer avec des limites de débit plus basses. Le plafond atteint, l'API répond en erreur jusqu'au mois suivant. Posez votre propre plafond dans la Console.</p>",
-      "html_en": "<h2>How much does the Claude API cost, and how to avoid a bad surprise?</h2><p>You pay for tokens, word fragments, on input (what you send) and on output (what Claude writes), the latter costing five times more. Illustrative example: 1,000 requests of 2,000 input tokens and 500 output tokens on Sonnet 5.5, that is 2M tokens at $2 and 0.5M at $10: $9. Or $4.50 through the asynchronous batch API.</p>\n<p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026, at the same price as the 5.5 versions. Before changing the identifier, read <a href=\"/blog/claude-opus-5-6-sonnet-5-6\">what the 5.6 models break in an existing integration</a>.</p><p>Anthropic's documentation suggests starting with Opus 5.5. I start with Sonnet 5.5 instead, half the price, and only move up if my test set fails; <a href=\"/ressources/guides/quel-modele-claude-choisir\">the model choice guide</a> details the method. Since Claude 4.7, the same text gives about 30% more tokens: a quote made on an older model is not directly comparable.</p><p>Only successful requests are billed. Each tier has a monthly spend cap, $500 for Start; a new organization may start with lower rate limits. Once the cap is reached, the API returns errors until the next month. Set your own limit in the Console.</p>"
+      "html_fr": "<h2>Combien coûte l'API Claude, et comment éviter la mauvaise surprise ?</h2><p>Vous payez des jetons, des fragments de mots, en entrée (ce que vous envoyez) et en sortie (ce que Claude écrit), cette dernière coûtant cinq fois plus. Exemple illustratif : 1 000 requêtes de 2 000 jetons en entrée et 500 en sortie sur Sonnet 5.6, réflexion comprise, soit 2 M de jetons à 2 $ et 0,5 M à 10 $ : 9 $, ou 4,50 $ par l'API de lots, asynchrone.</p>\n<p>Anthropic a publié Claude Opus 5.6 et Sonnet 5.6 le 21 décembre 2026, au même prix que les versions 5.5. Avant de changer d'identifiant, lisez <a href=\"/blog/claude-opus-5-6-sonnet-5-6\">ce que les modèles 5.6 cassent dans une intégration existante</a>.</p><p>La documentation d'Anthropic conseille de partir d'Opus 5.6. Je commence plutôt par Sonnet 5.6, deux fois moins cher, et je ne monte que si mon jeu de test échoue ; <a href=\"/ressources/guides/quel-modele-claude-choisir\">le guide du choix de modèle</a> détaille la méthode. Depuis Claude 4.7, le même texte donne environ 30 % de jetons en plus : un devis fait sur un ancien modèle ne se compare pas tel quel.</p><p>Seules les requêtes réussies sont facturées. Chaque palier a un plafond de dépense mensuel, 500 $ pour Start ; une organisation neuve peut démarrer avec des limites de débit plus basses. Le plafond atteint, l'API répond en erreur jusqu'au mois suivant. Posez votre propre plafond dans la Console.</p>",
+      "html_en": "<h2>How much does the Claude API cost, and how to avoid a bad surprise?</h2><p>You pay for tokens, word fragments, on input (what you send) and on output (what Claude writes), the latter costing five times more. Illustrative example: 1,000 requests of 2,000 input tokens and 500 output tokens on Sonnet 5.6, thinking included, that is 2M tokens at $2 and 0.5M at $10: $9. Or $4.50 through the asynchronous batch API.</p>\n<p>Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December 2026, at the same price as the 5.5 versions. Before changing the identifier, read <a href=\"/blog/claude-opus-5-6-sonnet-5-6\">what the 5.6 models break in an existing integration</a>.</p><p>Anthropic's documentation suggests starting with Opus 5.6. I start with Sonnet 5.6 instead, half the price, and only move up if my test set fails; <a href=\"/ressources/guides/quel-modele-claude-choisir\">the model choice guide</a> details the method. Since Claude 4.7, the same text gives about 30% more tokens: a quote made on an older model is not directly comparable.</p><p>Only successful requests are billed. Each tier has a monthly spend cap, $500 for Start; a new organization may start with lower rate limits. Once the cap is reached, the API returns errors until the next month. Set your own limit in the Console.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -458,8 +458,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Que deviennent vos données quand vous passez par l'API ?</h2><p>Par défaut, Anthropic n'entraîne pas ses modèles sur les entrées et sorties de ses produits commerciaux, dont l'API, sauf retour explicite de votre part. Son centre de confidentialité annonce leur suppression sous 30 jours, sauf accord contraire, et jusqu'à 2 ans pour un contenu signalé.</p><p>La rétention zéro se demande aux équipes commerciales d'Anthropic, organisation par organisation. Elle ne couvre ni la Console ni le playground, et Fable 5.2 en est exclu sauf autorisation d'Anthropic : il impose 30 jours de rétention.</p><p>L'inférence se règle sur « global » (par défaut) ou « us », ce dernier coûtant 10 % de plus ; le stockage au repos n'existe qu'en « us ». La page de résidence des données ne propose pas de zone européenne : si vos données doivent y rester, voyez <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">le comparatif des plateformes</a>. Pour les données personnelles, lisez d'abord <a href=\"/ressources/guides/claude-rgpd-pme\">notre guide RGPD de Claude</a>.</p>",
-      "html_en": "<h2>What happens to your data when you go through the API?</h2><p>By default, Anthropic does not train its models on the inputs and outputs of its commercial products, the API included, unless you explicitly send feedback. Its privacy center states they are deleted within 30 days, unless otherwise agreed, and kept up to 2 years for flagged content.</p><p>Zero retention is requested from Anthropic's sales team, organization by organization. It covers neither the Console nor the playground, and Fable 5.2 is excluded unless Anthropic authorizes it: it requires 30-day retention.</p><p>Inference is set to \"global\" (default) or \"us\", the latter costing 10% more; storage at rest exists only in \"us\". The data residency page offers no European region: if your data must stay there, see <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">the platform comparison</a>. For personal data, first read <a href=\"/ressources/guides/claude-rgpd-pme\">our Claude GDPR guide</a>.</p>"
+      "html_fr": "<h2>Que deviennent vos données quand vous passez par l'API ?</h2><p>Par défaut, Anthropic n'entraîne pas ses modèles sur les entrées et sorties de ses produits commerciaux, dont l'API, sauf retour explicite de votre part. Son centre de confidentialité annonce leur suppression sous 30 jours, sauf accord contraire, et jusqu'à 2 ans pour un contenu signalé.</p><p>La rétention zéro se demande aux équipes commerciales d'Anthropic, organisation par organisation. Elle ne couvre ni la Console ni le playground. Opus 5.6 et Fable 5.2 en sont exclus sauf autorisation d'Anthropic : ils imposent 30 jours de rétention.</p><p>L'inférence se règle sur « global » (par défaut) ou « us », ce dernier coûtant 10 % de plus ; le stockage au repos n'existe qu'en « us ». La page de résidence des données ne propose pas de zone européenne : si vos données doivent y rester, voyez <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">le comparatif des plateformes</a>. Pour les données personnelles, lisez d'abord <a href=\"/ressources/guides/claude-rgpd-pme\">notre guide RGPD de Claude</a>.</p>",
+      "html_en": "<h2>What happens to your data when you go through the API?</h2><p>By default, Anthropic does not train its models on the inputs and outputs of its commercial products, the API included, unless you explicitly send feedback. Its privacy center states they are deleted within 30 days, unless otherwise agreed, and kept up to 2 years for flagged content.</p><p>Zero retention is requested from Anthropic's sales team, organization by organization. It covers neither the Console nor the playground. Opus 5.6 and Fable 5.2 are excluded unless Anthropic authorizes it: they require 30-day retention.</p><p>Inference is set to \"global\" (default) or \"us\", the latter costing 10% more; storage at rest exists only in \"us\". The data residency page offers no European region: if your data must stay there, see <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">the platform comparison</a>. For personal data, first read <a href=\"/ressources/guides/claude-rgpd-pme\">our Claude GDPR guide</a>.</p>"
     },
     {
       "type": "tech-when-dual",
@@ -487,13 +487,13 @@
       "avoid_items_fr": [
         "Personne ne peut surveiller la clé, les erreurs et les plafonds une fois l'outil en production.",
         "L'outil doit lire et écrire dans votre ERP, votre CRM ou votre messagerie, avec reprise sur erreur : c'est de l'intégration, pas un appel d'API.",
-        "Le modèle doit se choisir sur vos cas réels, puis se migrer : Sonnet 5.5 ne sera pas retiré avant le 28 septembre 2027.",
+        "Le modèle doit se choisir sur vos cas réels, puis se migrer : Sonnet 5.6 ne sera pas retiré avant le 21 décembre 2027.",
         "La clé, les données et le code doivent rester chez vous. Un prestataire qui disparaît ne doit rien emporter."
       ],
       "avoid_items_en": [
         "Nobody can watch the key, errors and spend caps once the tool is in production.",
         "The tool must read and write in your ERP, CRM or mailbox, with recovery on error: that is integration work, not an API call.",
-        "The model must be picked on your real cases, then migrated: Sonnet 5.5 will not be retired before 28 September 2027.",
+        "The model must be picked on your real cases, then migrated: Sonnet 5.6 will not be retired before 21 December 2027.",
         "The key, the data and the code must stay with you. A provider who disappears should take nothing with them."
       ]
     },
@@ -559,8 +559,8 @@
         {
           "q_fr": "Combien coûte l'API Claude ?",
           "q_en": "How much does the Claude API cost?",
-          "a_fr": "Elle se paie au jeton, en dollars, avec des crédits prépayés. Au 6 décembre 2026, Sonnet 5.5 coûte 2 $ par million de jetons en entrée et 10 $ en sortie. L'API de traitement par lots retire 50 % du prix, pour les tâches qui peuvent attendre.",
-          "a_en": "It is billed per token, in dollars, with prepaid credits. As of 6 December 2026, Sonnet 5.5 costs $2 per million input tokens and $10 output. The batch API takes 50% off, for tasks that can wait."
+          "a_fr": "Elle se paie au jeton, en dollars, avec des crédits prépayés. Au 23 décembre 2026, Sonnet 5.6 coûte 2 $ par million de jetons en entrée et 10 $ en sortie. L'API de traitement par lots retire 50 % du prix, pour les tâches qui peuvent attendre.",
+          "a_en": "It is billed per token, in dollars, with prepaid credits. As of 23 December 2026, Sonnet 5.6 costs $2 per million input tokens and $10 output. The batch API takes 50% off, for tasks that can wait."
         },
         {
           "q_fr": "Un abonnement Pro ou Team donne-t-il accès à l'API ?",
@@ -577,8 +577,8 @@
         {
           "q_fr": "Quels modèles puis-je appeler avec l'API Claude ?",
           "q_en": "Which models can I call with the Claude API?",
-          "a_fr": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) et Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 existe aussi, en accès limité aux organisations vérifiées.",
-          "a_en": "Fable 5.2 (claude-fable-5-2), Opus 5.5 (claude-opus-5-5), Sonnet 5.5 (claude-sonnet-5-5) and Haiku 5.5 (claude-haiku-5-5). Mythos 5.2 also exists, with limited access for verified organizations."
+          "a_fr": "Fable 5.2 (claude-fable-5-2), Opus 5.6 (claude-opus-5-6), Sonnet 5.6 (claude-sonnet-5-6) et Haiku 5.5 (claude-haiku-5-5). Opus 5.5 et Sonnet 5.5 répondent toujours. Mythos 5.2 existe aussi, en accès limité aux organisations vérifiées.",
+          "a_en": "Fable 5.2 (claude-fable-5-2), Opus 5.6 (claude-opus-5-6), Sonnet 5.6 (claude-sonnet-5-6) and Haiku 5.5 (claude-haiku-5-5). Opus 5.5 and Sonnet 5.5 still answer. Mythos 5.2 also exists, with limited access for verified organizations."
         }
       ]
     },
