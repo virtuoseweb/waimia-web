@@ -80,7 +80,7 @@ Une entrée par semaine, la plus récente en haut. Écrit par la session Claude 
 - Offre Max de Mistral : pas d'actualité, révision du comparatif en 2027-W02. Pour défaire : avancer `semainePrevue`.
 - Article de silo non livré faute de `docs/state/32-strategie.md` sur `main`. Pour défaire : fusionner la source de la table 8.2, la session suivante reprend le skill.
 
-**CI et production** : voir le suivi ci-dessous.
+**CI et production** : `origin/main` avait avancé pendant la session (collecte relancée, `d0477ebd`, uniquement `docs/seo/data/`) : rebase sans nouveau build. Push direct sur `main` de `4f3c7019` (contenu, https://github.com/virtuoseweb/waimia-web/commit/4f3c7019ce900fc90d3787615eed741528473c6a). Run CI 51274489943 : Build (astro) `success`, SEO (build de production) `success`, E2E (Playwright, build servi) `success`. waimia.com après déploiement (Playwright, `fetch` sans cache, après la page « Vercel Security Checkpoint » du premier passage) : `/` 200 · `/blog/gemini-decision-2-automatisation` 200 avec le H1 attendu (page qui n'existe que dans ce lot, marqueur du commit) · `/ressources/guides/quel-modele-claude-choisir` 200 avec le texte révisé · illustration 200. Aucun revert. La collecte relancée est arrivée à 06:44 UTC : `freshness.mjs` répond « FRAÎCHE · semaine 2026-W52 », non lue en détail aujourd'hui (session de production) ; le lundi suivant la lira.
 
 ### 2026-12-22 (session de production du mardi, 2026-W52, collecte du 20 décembre 2026)
 
