@@ -7,7 +7,7 @@
   "description_en": "How much an AI project costs an SMB: audit, scoping, development, API, hosting, maintenance, training, internal time. Public prices checked on 15 October 2026.",
   "slug": "cout-projet-ia-pme",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-23",
   "category": "conseil",
   "cluster": "conseil",
   "tags": [
@@ -22,7 +22,7 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, tarification de l'API Claude (Haiku 5.5, Sonnet 5.5, Opus 5.5, lots, cache), lue le 15 octobre 2026",
+      "name": "Anthropic, tarification de l'API Claude (Haiku 5.5, Sonnet 5.6, Opus 5.6, lots, cache), lue le 23 décembre 2026",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
       "type": "enterprise"
     },
@@ -62,7 +62,7 @@
     },
     {
       "q": "Combien coûte l'API de Claude pour une PME ?",
-      "a": "Au volume de texte traité, par million de jetons, avec un prix pour l'entrée et un autre pour la sortie. En octobre 2026 : Haiku 5.5 à 0,10 $ et 0,50 $, Sonnet 5.5 à 2 $ et 10 $, Opus 5.5 à 4 $ et 20 $. Trier 1 000 e-mails de 2 000 jetons revient à 0,45 $ avec Haiku 5.5 et à 9 $ avec Sonnet 5.5, selon les hypothèses du guide des modèles. Le traitement par lots retire 50 %."
+      "a": "Au volume de texte traité, par million de jetons, avec un prix pour l'entrée et un autre pour la sortie. En décembre 2026 : Haiku 5.5 à 0,10 $ et 0,50 $, Sonnet 5.6 à 2 $ et 10 $, Opus 5.6 à 4 $ et 20 $. Trier 1 000 e-mails de 2 000 jetons revient à 0,45 $ avec Haiku 5.5 et à 9 $ avec Sonnet 5.6, selon les hypothèses du guide des modèles. Le traitement par lots retire 50 %."
     },
     {
       "q": "Un abonnement Claude Team suffit-il pour automatiser un processus ?",
@@ -100,7 +100,7 @@
     },
     {
       "q": "How much does the Claude API cost an SMB?",
-      "a": "It is paid for the text processed, per million tokens, input and output: Haiku 5.5 $0.10 and $0.50, Sonnet 5.5 $2 and $10, Opus 5.5 $4 and $20, checked on 15 October 2026. Classifying 1,000 emails of 2,000 tokens costs $0.45 with Haiku 5.5 and $9 with Sonnet 5.5, under the model guide's assumptions. Batch processing takes 50% off."
+      "a": "It is paid for the text processed, per million tokens, input and output: Haiku 5.5 $0.10 and $0.50, Sonnet 5.6 $2 and $10, Opus 5.6 $4 and $20 in December 2026. Classifying 1,000 emails of 2,000 tokens costs $0.45 with Haiku 5.5 and $9 with Sonnet 5.6, under the model guide's assumptions. Batch processing takes 50% off."
     },
     {
       "q": "Is a Claude Team subscription enough to automate a process?",
@@ -149,8 +149,8 @@
       "lede_en": "An AI project in an SMB has eight cost items: audit, scoping, development, licences and API, hosting, maintenance, training and internal time. Public prices (API, subscriptions, server) are read in dollars or euros a month; most of the budget goes into hours. At Waimia: free audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour.",
       "badges": [
         {
-          "label_fr": "Prix publics d'octobre 2026",
-          "label_en": "Public prices checked on 15 October 2026"
+          "label_fr": "Prix publics de fin 2026",
+          "label_en": "Public prices, late 2026"
         },
         {
           "label_fr": "Tarifs Waimia publiés sur la page tarifs",
@@ -183,7 +183,7 @@
       "role_en": "Founder of Waimia · AI and automation engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
-      "updatedDate": "11 novembre 2026"
+      "updatedDate": "23 décembre 2026"
     },
     {
       "type": "direct-answer",
@@ -352,8 +352,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Quels sont les prix publics à connaître avant de demander un devis ?</h2>\n<p>Deux postes ont un prix affiché : le modèle de langage et l'orchestration. Les relever, c'est pouvoir lire un devis sans se laisser impressionner et voir ce qui relève du travail humain. Les montants ci-dessous viennent des pages des éditeurs en octobre 2026, en dollars hors taxes pour Anthropic, en euros pour n8n et OVHcloud. Pour le déroulé d'un accompagnement, de l'audit à la mise en service, voyez notre <a href=\"/ressources/guides/accompagnement-ia-pme\">guide de l'accompagnement IA en PME</a>.</p>\n<p>Côté modèle, l'API se paie au texte traité. Anthropic distingue l'entrée (ce que vous envoyez) de la sortie (ce que le modèle écrit) et facture chacune au million de jetons. Le traitement par lots retire 50 %, et relire un contexte déjà mis en cache coûte 5 % du prix d'entrée de base sur Sonnet 5.5 et Opus 5.5. Exemple : trier 1 000 e-mails de 2 000 jetons, avec 500 jetons de réponse, coûte 0,45 $ avec Haiku 5.5 et 9 $ avec Sonnet 5.5. Le <a href=\"/ressources/guides/quel-modele-claude-choisir\">guide du choix de modèle</a> donne les hypothèses.</p>\n<p>L'abonnement, lui, se paie par personne. Un siège Claude Team Standard coûte 20 $ par mois facturé à l'année (25 $ au mois), un siège Premium 100 $ ou 125 $. Claude Enterprise affiche 20 $ par siège et par mois à l'année, 20 sièges minimum, l'usage en plus. Une automatisation sans personne derrière passe par l'API, jamais par un abonnement : le <a href=\"/ressources/guides/cout-integration-claude-pme\">guide du coût d'une intégration Claude</a> développe ce point.</p>\n<p>Pour orchestrer, on loue ou on héberge. n8n Cloud Starter coûte 20 € par mois facturé à l'année (2 500 exécutions), Pro 50 € par mois (10 000 exécutions), et l'offre Business, à 667 € par mois, n'existe qu'en auto-hébergement. La version communautaire s'auto-héberge sans licence, avec serveur, mises à jour et sauvegardes à votre charge ; un serveur privé virtuel OVHcloud démarre à 3,81 € HT par mois. L'hébergement touche aussi aux données personnelles : lisez <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">n8n auto-hébergé ou cloud, que change le RGPD</a>.</p>\n<p>Certains agents de service client se facturent au résultat, par exemple 0,99 $ par « outcome » chez Intercom. Le <a href=\"/ressources/guides/agent-sav-architecture\">guide de l'architecture d'un agent de service client</a> dit ce que recouvre ce mot et comment mesurer une résolution.</p>",
-      "html_en": "<h2>Which public prices should you know before asking for a quote?</h2>\n<p>Two items have a price displayed by the vendor: the language model and the orchestration. Looking them up lets you read a quote without being overawed, and spot what is human work. All the amounts below were checked on 15 October 2026 on the vendors' pages, in dollars excluding tax for Anthropic, in euros for n8n and OVHcloud.</p>\n<p><strong>The API bills the text processed.</strong> Anthropic bills input (what you send) and output (what the model writes) separately, per million tokens. Batch processing takes 50% off; re-reading an already cached context costs 5% of the base input price on Sonnet 5.5 and Opus 5.5. For the same job, classifying 1,000 emails of 2,000 tokens with 500 tokens of reply costs $0.45 with Haiku 5.5 and $9 with Sonnet 5.5: see the <a href=\"/ressources/guides/quel-modele-claude-choisir\">model choice guide</a> for the assumptions.</p>\n<p><strong>A subscription bills the person.</strong> A Claude Team Standard seat costs $20 a month billed annually, $25 monthly; the Premium seat $100 or $125. Claude Enterprise shows $20 per seat per month billed annually, with a 20-seat minimum, usage billed on top. A subscription is not what runs an automation with nobody in the loop: the API does that. The <a href=\"/ressources/guides/cout-integration-claude-pme\">cost of a Claude integration guide</a> details this distinction.</p>\n<p><strong>Orchestration is a subscription or a server.</strong> n8n Cloud Starter costs €20 a month billed annually (2,500 executions), Pro €50 a month (10,000 executions); the Business plan, at €667 a month, exists only self-hosted. The community edition of n8n can be self-hosted without a licence, but the server, updates and backups are on you: an OVHcloud virtual private server starts at €3.81 excl. VAT a month. Hosting also changes the personal data question: see <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">self-hosted n8n or cloud, what the GDPR changes</a>.</p>\n<p>A turnkey customer service agent is sometimes billed per result, for example $0.99 per \"outcome\" at Intercom; the <a href=\"/ressources/guides/agent-sav-architecture\">customer service agent architecture guide</a> explains what that word covers and how to measure a resolution.</p>"
+      "html_fr": "<h2>Quels sont les prix publics à connaître avant de demander un devis ?</h2>\n<p>Deux postes ont un prix affiché : le modèle de langage et l'orchestration. Les relever, c'est pouvoir lire un devis sans se laisser impressionner et voir ce qui relève du travail humain. Les montants ci-dessous viennent des pages des éditeurs, en décembre 2026 pour l'API d'Anthropic et en octobre pour le reste, en dollars hors taxes pour Anthropic, en euros pour n8n et OVHcloud. Pour le déroulé d'un accompagnement, de l'audit à la mise en service, voyez notre <a href=\"/ressources/guides/accompagnement-ia-pme\">guide de l'accompagnement IA en PME</a>.</p>\n<p>Côté modèle, l'API se paie au texte traité. Anthropic distingue l'entrée (ce que vous envoyez) de la sortie (ce que le modèle écrit) et facture chacune au million de jetons. Le traitement par lots retire 50 %, et relire un contexte déjà mis en cache coûte 5 % du prix d'entrée de base sur Sonnet 5.6 et Opus 5.6. Exemple : trier 1 000 e-mails de 2 000 jetons, avec 500 jetons de sortie, réflexion comprise, coûte 0,45 $ avec Haiku 5.5 et 9 $ avec Sonnet 5.6. Le <a href=\"/ressources/guides/quel-modele-claude-choisir\">guide du choix de modèle</a> donne les hypothèses.</p>\n<p>L'abonnement, lui, se paie par personne. Un siège Claude Team Standard coûte 20 $ par mois facturé à l'année (25 $ au mois), un siège Premium 100 $ ou 125 $. Claude Enterprise affiche 20 $ par siège et par mois à l'année, 20 sièges minimum, l'usage en plus. Une automatisation sans personne derrière passe par l'API, jamais par un abonnement : le <a href=\"/ressources/guides/cout-integration-claude-pme\">guide du coût d'une intégration Claude</a> développe ce point.</p>\n<p>Pour orchestrer, on loue ou on héberge. n8n Cloud Starter coûte 20 € par mois facturé à l'année (2 500 exécutions), Pro 50 € par mois (10 000 exécutions), et l'offre Business, à 667 € par mois, n'existe qu'en auto-hébergement. La version communautaire s'auto-héberge sans licence, avec serveur, mises à jour et sauvegardes à votre charge ; un serveur privé virtuel OVHcloud démarre à 3,81 € HT par mois. L'hébergement touche aussi aux données personnelles : lisez <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">n8n auto-hébergé ou cloud, que change le RGPD</a>.</p>\n<p>Certains agents de service client se facturent au résultat, par exemple 0,99 $ par « outcome » chez Intercom. Le <a href=\"/ressources/guides/agent-sav-architecture\">guide de l'architecture d'un agent de service client</a> dit ce que recouvre ce mot et comment mesurer une résolution.</p>",
+      "html_en": "<h2>Which public prices should you know before asking for a quote?</h2>\n<p>Two items have a price displayed by the vendor: the language model and the orchestration. Looking them up lets you read a quote without being overawed, and spot what is human work. All the amounts below come from the vendors' pages, in December 2026 for the Anthropic API and October for the rest, in dollars excluding tax for Anthropic, in euros for n8n and OVHcloud.</p>\n<p><strong>The API bills the text processed.</strong> Anthropic bills input (what you send) and output (what the model writes) separately, per million tokens. Batch processing takes 50% off; re-reading an already cached context costs 5% of the base input price on Sonnet 5.6 and Opus 5.6. For the same job, classifying 1,000 emails of 2,000 tokens with 500 output tokens, thinking included, costs $0.45 with Haiku 5.5 and $9 with Sonnet 5.6: see the <a href=\"/ressources/guides/quel-modele-claude-choisir\">model choice guide</a> for the assumptions.</p>\n<p><strong>A subscription bills the person.</strong> A Claude Team Standard seat costs $20 a month billed annually, $25 monthly; the Premium seat $100 or $125. Claude Enterprise shows $20 per seat per month billed annually, with a 20-seat minimum, usage billed on top. A subscription is not what runs an automation with nobody in the loop: the API does that. The <a href=\"/ressources/guides/cout-integration-claude-pme\">cost of a Claude integration guide</a> details this distinction.</p>\n<p><strong>Orchestration is a subscription or a server.</strong> n8n Cloud Starter costs €20 a month billed annually (2,500 executions), Pro €50 a month (10,000 executions); the Business plan, at €667 a month, exists only self-hosted. The community edition of n8n can be self-hosted without a licence, but the server, updates and backups are on you: an OVHcloud virtual private server starts at €3.81 excl. VAT a month. Hosting also changes the personal data question: see <a href=\"/ressources/guides/n8n-auto-heberge-rgpd\">self-hosted n8n or cloud, what the GDPR changes</a>.</p>\n<p>A turnkey customer service agent is sometimes billed per result, for example $0.99 per \"outcome\" at Intercom; the <a href=\"/ressources/guides/agent-sav-architecture\">customer service agent architecture guide</a> explains what that word covers and how to measure a resolution.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -362,8 +362,8 @@
       "kicker_en": "§ Public prices",
       "heading_fr": "Quels sont les ordres de grandeur publics des licences, API et hébergement ?",
       "heading_en": "What are the public orders of magnitude for licences, API and hosting?",
-      "caption_fr": "Sources : pages tarifaires d'Anthropic (API et claude.com/pricing), de n8n, d'OVHcloud et d'Intercom, octobre 2026. Dollars hors taxes chez Anthropic et Intercom ; euros chez n8n et OVHcloud, hors taxes chez OVHcloud. Haiku 5.5 monte à 0,50 $ en entrée et 2,50 $ en sortie au-delà de 100 000 jetons par requête. Ces prix changent : relisez la page de l'éditeur avant de signer.",
-      "caption_en": "Sources: Anthropic's pricing pages (API and claude.com/pricing), n8n's, OVHcloud's and Intercom's, read on 15 October 2026. Dollars excluding tax for Anthropic and Intercom; euros for n8n and OVHcloud, excluding tax at OVHcloud. Haiku 5.5 moves to $0.50 input and $2.50 output above 100,000 tokens per request. Make is not included: its pricing page could not be read today. Prices change: reread the vendor's page before signing.",
+      "caption_fr": "Sources : pages tarifaires d'Anthropic (API et claude.com/pricing), de n8n, d'OVHcloud et d'Intercom, octobre 2026 (décembre pour l'API d'Anthropic). Dollars hors taxes chez Anthropic et Intercom ; euros chez n8n et OVHcloud, hors taxes chez OVHcloud. Haiku 5.5 monte à 0,50 $ en entrée et 2,50 $ en sortie au-delà de 100 000 jetons par requête. Ces prix changent : relisez la page de l'éditeur avant de signer.",
+      "caption_en": "Sources: Anthropic's pricing pages (API and claude.com/pricing), n8n's, OVHcloud's and Intercom's, October 2026 (December for the Anthropic API). Dollars excluding tax for Anthropic and Intercom; euros for n8n and OVHcloud, excluding tax at OVHcloud. Haiku 5.5 moves to $0.50 input and $2.50 output above 100,000 tokens per request. Prices change: reread the vendor's page before signing.",
       "columns_fr": [
         "Poste",
         "Offre",
@@ -385,13 +385,13 @@
         ],
         [
           "API Anthropic",
-          "Claude Sonnet 5.5",
+          "Claude Sonnet 5.6",
           "2 $ en entrée, 10 $ en sortie par million de jetons",
           "Point de départ de la plupart des tâches en plusieurs étapes"
         ],
         [
           "API Anthropic",
-          "Claude Opus 5.5",
+          "Claude Opus 5.6",
           "4 $ en entrée, 20 $ en sortie par million de jetons",
           "Tâches longues ou complexes où Sonnet a échoué"
         ],
@@ -465,13 +465,13 @@
         ],
         [
           "Anthropic API",
-          "Claude Sonnet 5.5",
+          "Claude Sonnet 5.6",
           "$2 input, $10 output per million tokens",
           "Starting point for most multi-step tasks"
         ],
         [
           "Anthropic API",
-          "Claude Opus 5.5",
+          "Claude Opus 5.6",
           "$4 input, $20 output per million tokens",
           "Long or complex tasks where Sonnet has fallen short"
         ],
@@ -654,8 +654,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2 id=\"cout-agent-ia\">Combien coûte un agent IA, en particulier ?</h2>\n<p>Un agent IA n'ajoute pas de poste aux huit : il en mobilise cinq, le modèle, l'orchestration, l'intégration, la maintenance et la supervision humaine. Le modèle se paie à l'API, au jeton, jamais par abonnement, et sur des tâches de tri ou d'extraction c'est la ligne la plus petite : l'exemple des 1 000 e-mails, plus haut, le chiffre. L'intégration pèse presque toujours le plus lourd. Il faut brancher l'agent à vos outils, écrire ses consignes, définir quand il s'arrête et passe la main, puis le tester sur vos cas réels. Cela se compte en heures.</p>\n<p>L'orchestration réserve une surprise d'unité. Chez Make, <a href=\"/ressources/comparatifs/n8n-vs-make\">chaque action d'un module consomme un crédit</a> ; n8n compte un lancement complet du workflow. Un agent de dix étapes use donc environ dix crédits chez Make, une exécution chez n8n. Selon la <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page tarifs de Make</a>, l'entrée de gamme (Core) est à 9 $ par mois pour 10 000 crédits. Le guide des <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a> détaille l'autre côté.</p>\n<p>La supervision est le poste que les devis oublient, parce qu'elle se planifie au lieu de se facturer : c'est le temps de quelqu'un chez vous. Comptez les actions que l'agent prépare par semaine, gardez celles qui ne se rattrapent pas (envoi à un client, paiement, suppression), et multipliez par les minutes de relecture, mesurées sur vingt cas réels. Je déconseille de tout valider comme de ne rien valider : une validation humaine sur les actions irréversibles, un contrôle par échantillon sur les autres, et une règle d'escalade écrite. Pour voir ce qu'est un agent avant de le chiffrer, lisez <a href=\"/ressources/guides/agent-ia-definition\">sa définition et ses limites</a> ; la page <a href=\"/services/agents-ia\">agents IA pour entreprise</a> dit ce que nous livrons.</p>",
-      "html_en": "<h2 id=\"cout-agent-ia\">How much does an AI agent cost, specifically?</h2>\n<p>An AI agent does not add an item to the eight: it draws on five of them, the model, orchestration, integration, maintenance and human supervision. The model is paid through the API, per token, never by subscription, and on sorting or extraction tasks it is the smallest line: the 1,000-email example above prices it. Integration almost always weighs the most. The agent has to be connected to your tools, given its instructions, told when to stop and hand over, then tested on your real cases. That is counted in hours.</p>\n<p>Orchestration holds a surprise in its unit. On Make, <a href=\"/ressources/comparatifs/n8n-vs-make\">every module action uses a credit</a>; n8n counts one full workflow run. A ten-step agent therefore uses about ten credits on Make and one execution on n8n. According to <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Make's pricing page</a>, the entry plan (Core) is $9 a month for 10,000 credits. The <a href=\"/ressources/guides/n8n-prix\">n8n pricing guide</a> covers the other side.</p>\n<p>Supervision is the item quotes forget, because it is planned rather than invoiced: it is someone's time on your side. Count the actions the agent prepares each week, keep those that cannot be undone (sending to a customer, a payment, a deletion), and multiply by the minutes of review, measured on twenty real cases. I advise against validating everything and against validating nothing: human approval on irreversible actions, sample checks on the rest, and a written escalation rule. To see what an agent is before pricing it, read <a href=\"/ressources/guides/agent-ia-definition\">its definition and limits</a>; the <a href=\"/services/agents-ia\">AI agents for business</a> page says what we deliver.</p>",
+      "html_fr": "<h2 id=\"cout-agent-ia\">Combien coûte un agent IA, en particulier ?</h2>\n<p>Un agent IA n'ajoute pas de poste aux huit : il en mobilise cinq, le modèle, l'orchestration, l'intégration, la maintenance et la supervision humaine. Le modèle se paie à l'API, au jeton, jamais par abonnement, et sur des tâches de tri ou d'extraction c'est la ligne la plus petite : l'exemple des 1 000 e-mails, plus haut, le chiffre. L'intégration pèse presque toujours le plus lourd. Il faut brancher l'agent à vos outils, écrire ses consignes, définir quand il s'arrête et passe la main, puis le tester sur vos cas réels. Cela se compte en heures.</p>\n<p>L'orchestration réserve une surprise d'unité. Chez Make, <a href=\"/ressources/comparatifs/n8n-vs-make\">chaque action d'un module consomme un crédit</a> ; n8n compte un lancement complet du workflow. Un agent de dix étapes use donc environ dix crédits chez Make, une exécution chez n8n. Selon la <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">page tarifs de Make</a>, l'entrée de gamme (Core) est à 9 $ par mois pour 10 000 crédits. Le guide des <a href=\"/ressources/guides/n8n-prix\">prix de n8n</a> détaille l'autre côté.</p>\n<p>La supervision est le poste que les devis oublient, parce qu'elle se planifie au lieu de se facturer : c'est le temps de quelqu'un chez vous. Comptez les actions que l'agent prépare par semaine, gardez celles qui ne se rattrapent pas (envoi à un client, suppression), et multipliez par les minutes de relecture, mesurées sur vingt cas réels. Je déconseille de tout valider comme de ne rien valider : une validation humaine sur les actions irréversibles, un contrôle par échantillon sur les autres, et une règle d'escalade écrite. Pour voir ce qu'est un agent avant de le chiffrer, lisez <a href=\"/ressources/guides/agent-ia-definition\">sa définition et ses limites</a> ; la page <a href=\"/services/agents-ia\">agents IA pour entreprise</a> dit ce que nous livrons.</p>",
+      "html_en": "<h2 id=\"cout-agent-ia\">How much does an AI agent cost, specifically?</h2>\n<p>An AI agent does not add an item to the eight: it draws on five of them, the model, orchestration, integration, maintenance and human supervision. The model is paid through the API, per token, never by subscription, and on sorting or extraction tasks it is the smallest line: the 1,000-email example above prices it. Integration almost always weighs the most. The agent has to be connected to your tools, given its instructions, told when to stop and hand over, then tested on your real cases. That is counted in hours.</p>\n<p>Orchestration holds a surprise in its unit. On Make, <a href=\"/ressources/comparatifs/n8n-vs-make\">every module action uses a credit</a>; n8n counts one full workflow run. A ten-step agent therefore uses about ten credits on Make and one execution on n8n. According to <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">Make's pricing page</a>, the entry plan (Core) is $9 a month for 10,000 credits. The <a href=\"/ressources/guides/n8n-prix\">n8n pricing guide</a> covers the other side.</p>\n<p>Supervision is the item quotes forget, because it is planned rather than invoiced: it is someone's time on your side. Count the actions the agent prepares each week, keep those that cannot be undone (sending to a customer, a deletion), and multiply by the minutes of review, measured on twenty real cases. I advise against validating everything and against validating nothing: human approval on irreversible actions, sample checks on the rest, and a written escalation rule. To see what an agent is before pricing it, read <a href=\"/ressources/guides/agent-ia-definition\">its definition and limits</a>; the <a href=\"/services/agents-ia\">AI agents for business</a> page says what we deliver.</p>",
       "figures": []
     },
     {
@@ -817,8 +817,8 @@
           "label_en": "The volume processed: it drives the API bill and the orchestration tier, rarely the rest."
         },
         {
-          "label_fr": "Sonnet 5.5 coûte 20 fois plus que Haiku 5.5 en entrée comme en sortie. Testez le plus léger sur vingt cas réels avant de payer plus.",
-          "label_en": "The choice of model: Haiku 5.5 costs 20 times less than Sonnet 5.5, on input and output; test the lightest on twenty real cases before paying more."
+          "label_fr": "Sonnet 5.6 coûte 20 fois plus que Haiku 5.5 en entrée comme en sortie. Testez le plus léger sur vingt cas réels avant de payer plus.",
+          "label_en": "The choice of model: Haiku 5.5 costs 20 times less than Sonnet 5.6, on input and output; test the lightest on twenty real cases before paying more."
         },
         {
           "label_fr": "Anthropic annonce ses retraits de modèles avec préavis, mais un identifiant retiré fait échouer l'appel : prévoyez une ligne de maintenance.",
@@ -893,9 +893,9 @@
         },
         {
           "q_fr": "Combien coûte l'API de Claude pour une PME ?",
-          "a_fr": "Au volume de texte traité, par million de jetons, avec un prix pour l'entrée et un autre pour la sortie. En octobre 2026 : Haiku 5.5 à 0,10 $ et 0,50 $, Sonnet 5.5 à 2 $ et 10 $, Opus 5.5 à 4 $ et 20 $. Trier 1 000 e-mails de 2 000 jetons revient à 0,45 $ avec Haiku 5.5 et à 9 $ avec Sonnet 5.5, selon les hypothèses du guide des modèles. Le traitement par lots retire 50 %.",
+          "a_fr": "Au volume de texte traité, par million de jetons, avec un prix pour l'entrée et un autre pour la sortie. En décembre 2026 : Haiku 5.5 à 0,10 $ et 0,50 $, Sonnet 5.6 à 2 $ et 10 $, Opus 5.6 à 4 $ et 20 $. Trier 1 000 e-mails de 2 000 jetons revient à 0,45 $ avec Haiku 5.5 et à 9 $ avec Sonnet 5.6, selon les hypothèses du guide des modèles. Le traitement par lots retire 50 %.",
           "q_en": "How much does the Claude API cost an SMB?",
-          "a_en": "It is paid for the text processed, per million tokens, input and output: Haiku 5.5 $0.10 and $0.50, Sonnet 5.5 $2 and $10, Opus 5.5 $4 and $20, checked on 15 October 2026. Classifying 1,000 emails of 2,000 tokens costs $0.45 with Haiku 5.5 and $9 with Sonnet 5.5, under the model guide's assumptions. Batch processing takes 50% off."
+          "a_en": "It is paid for the text processed, per million tokens, input and output: Haiku 5.5 $0.10 and $0.50, Sonnet 5.6 $2 and $10, Opus 5.6 $4 and $20 in December 2026. Classifying 1,000 emails of 2,000 tokens costs $0.45 with Haiku 5.5 and $9 with Sonnet 5.6, under the model guide's assumptions. Batch processing takes 50% off."
         },
         {
           "q_fr": "Un abonnement Claude Team suffit-il pour automatiser un processus ?",

@@ -37,8 +37,11 @@ const relance = Boolean(leadMagnet) && relanceEnabled();
       {body && <p class="cta-form__body">{body}</p>}
     </div>
 
-    <form class="cta-form__form" action={action} method="post" novalidate data-nl-form data-lead-magnet={leadMagnet}>
+    <form class="cta-form__form" action={action} method="post" data-nl-form data-lead-magnet={leadMagnet} data-astro-reload>
       <FormGuard />
+      {/* Lus par la route quand le navigateur envoie le formulaire sans JavaScript. */}
+      <input type="hidden" name="lang" value={lang} />
+      {leadMagnet && <input type="hidden" name="slug" value={leadMagnet} />}
       <div class="cta-form__row" data-lead={leadMagnet ? '' : undefined}>
         <label for="cta-form-email" class="sr-only">{leadMagnet ? (isFr ? 'E-mail professionnel' : 'Work email') : 'Email'}</label>
         <input
@@ -62,7 +65,7 @@ const relance = Boolean(leadMagnet) && relanceEnabled();
       {leadMagnet && (
         <label class="cta-form__optin">
           <input type="checkbox" name="newsletter" />
-          <span>{isFr ? 'Recevoir aussi la lettre (un envoi par mois, désinscription en un clic)' : 'Also get the newsletter (one email a month, unsubscribe in one click)'}</span>
+          <span>{isFr ? 'Recevoir aussi la lettre de Waimia (une fois par mois au plus, désinscription en un clic)' : 'Also get the Waimia newsletter (once a month at most, unsubscribe in one click)'}</span>
         </label>
       )}{relance && (
         <label class="cta-form__optin">
@@ -194,6 +197,8 @@ const relance = Boolean(leadMagnet) && relanceEnabled();
   function bind(form) {
     if (form.dataset.ctaFormBound) return;
     form.dataset.ctaFormBound = '1';
+    // La validation du navigateur sert sans JavaScript ; ici, la nôtre nomme le champ à corriger.
+    form.noValidate = true;
     var section = form.closest('[data-nl-lang]');
     var lang = section ? section.dataset.nlLang : 'fr';
     var email = form.querySelector('input[name="email"]');
@@ -251,6 +256,8 @@ const relance = Boolean(leadMagnet) && relanceEnabled();
           window.wmTrack && window.wmTrack('newsletter_signup');
           form.style.display = 'none';
           var confirm = section && section.querySelector('[data-nl-confirm]');
+          // Pas encore inscrite, ou bienvenue non partie : le serveur donne la phrase exacte.
+          if (confirm && data.message) confirm.textContent = data.message;
           if (confirm) confirm.removeAttribute('hidden');
         } else {
           var msg = data.error;

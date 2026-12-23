@@ -60,8 +60,8 @@
                 "Two rounds of feedback, onboarding training"
               ],
               "cta": {
-                "label_fr": "Cadrer mon projet →",
-                "label_en": "Scope my project →",
+                "label_fr": "Réserver l'audit gratuit →",
+                "label_en": "Book the free audit →",
                 "href": "/contact?offer=marketing-digital&intent=site-solo",
                 "variant": "ghost"
               }
@@ -89,8 +89,8 @@
                 "Three rounds of feedback, team training"
               ],
               "cta": {
-                "label_fr": "Cadrer mon projet →",
-                "label_en": "Scope my project →",
+                "label_fr": "Réserver l'audit gratuit →",
+                "label_en": "Book the free audit →",
                 "href": "/contact?offer=marketing-digital&intent=site-tpe",
                 "variant": "ghost"
               },
@@ -119,8 +119,8 @@
                 "In-depth scoping, acceptance testing with your teams"
               ],
               "cta": {
-                "label_fr": "Cadrer mon projet →",
-                "label_en": "Scope my project →",
+                "label_fr": "Réserver l'audit gratuit →",
+                "label_en": "Book the free audit →",
                 "href": "/contact?offer=marketing-digital&intent=site-pme",
                 "variant": "ghost"
               }
@@ -156,8 +156,8 @@
           "note": {
             "kicker_fr": "Extras à prix fixe",
             "kicker_en": "Fixed-price extras",
-            "title_fr": "Aucun devis : un appel de 30 minutes pour choisir la grille",
-            "title_en": "No quote: a 30-minute call to pick the grid",
+            "title_fr": "Aucun devis : l'audit gratuit de 45 minutes en visio pour choisir la grille",
+            "title_en": "No quote: the free 45-minute audit by video call to pick the grid",
             "body_fr": "Page supplémentaire {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, 100 produits {{prix.web.extra.produits}} €, outil relié {{prix.web.extra.outil}} € HT. Textes, photos, nom de domaine et abonnements aux outils (Webflow, Framer, Shopify) restent à votre charge. La maintenance du site se choisit ensuite, en option.",
             "body_en": "Extra page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, 100 products €{{prix.web.extra.produits.en}}, connected tool €{{prix.web.extra.outil.en}} ex VAT. Copy, photos, domain name and tool subscriptions (Webflow, Framer, Shopify) remain at your expense. Website maintenance is then an option.",
             "cta": {
@@ -515,8 +515,8 @@
                 "Connectors, APIs and Stripe payments"
               ],
               "cta": {
-                "label_fr": "Cadrer mon projet →",
-                "label_en": "Scope my project →",
+                "label_fr": "Réserver l'audit gratuit →",
+                "label_en": "Book the free audit →",
                 "href": "/contact?offer=marketing-digital&intent=mvp",
                 "variant": "ghost"
               }
@@ -532,18 +532,18 @@
               "period_fr": "HT · une fois",
               "period_en": "ex VAT · one-off",
               "features_fr": [
-                "Cadrage et périmètre fixés à l'appel de 30 minutes",
+                "Périmètre fixé à l'audit gratuit de 45 minutes en visio",
                 "Prototype rapide puis version de production",
                 "Connecteurs, API et paiement Stripe"
               ],
               "features_en": [
-                "Scope set during the 30-minute call",
+                "Scope set during the free 45-minute audit by video call",
                 "Fast prototype, then production release",
                 "Connectors, APIs and Stripe payments"
               ],
               "cta": {
-                "label_fr": "Cadrer mon projet →",
-                "label_en": "Scope my project →",
+                "label_fr": "Réserver l'audit gratuit →",
+                "label_en": "Book the free audit →",
                 "href": "/contact?offer=marketing-digital&intent=mobile",
                 "variant": "ghost"
               }
@@ -640,8 +640,8 @@
         {
           "q_fr": "Y a-t-il des devis ?",
           "q_en": "Are there quotes?",
-          "a_fr": "Non. Chaque grille décrit son périmètre et son prix. Les extras ont un prix fixe : page supplémentaire {{prix.web.extra.page}} € HT, langue supplémentaire {{prix.web.extra.langue}} € HT, 100 produits supplémentaires {{prix.web.extra.produits}} € HT, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Un MVP ou une application mobile hors du périmètre décrit est cadré lors d'un appel de 30 minutes, puis son prix fixe est écrit avant le démarrage.",
-          "a_en": "No. Each grid states its scope and its price. Extras have a fixed price: extra page €{{prix.web.extra.page.en}} ex VAT, extra language €{{prix.web.extra.langue.en}} ex VAT, 100 extra products €{{prix.web.extra.produits.en}} ex VAT, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} ex VAT. An MVP or mobile app outside the described scope is scoped on a 30-minute call, then its fixed price is written down before work starts."
+          "a_fr": "Non. Chaque grille décrit son périmètre et son prix. Les extras ont un prix fixe : page supplémentaire {{prix.web.extra.page}} € HT, langue supplémentaire {{prix.web.extra.langue}} € HT, 100 produits supplémentaires {{prix.web.extra.produits}} € HT, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un MVP ou une application mobile hors du périmètre décrit, l'audit gratuit de 45 minutes en visio sert à préciser ce qu'il faut construire, puis le prix fixe est écrit avant le démarrage.",
+          "a_en": "No. Each grid states its scope and its price. Extras have a fixed price: extra page €{{prix.web.extra.page.en}} ex VAT, extra language €{{prix.web.extra.langue.en}} ex VAT, 100 extra products €{{prix.web.extra.produits.en}} ex VAT, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} ex VAT. For an MVP or mobile app outside the described scope, the free 45-minute audit by video call serves to pin down what has to be built, then the fixed price is written down before work starts."
         },
         {
           "q_fr": "Quelle offre pour quelle taille d'entreprise ?",
@@ -702,10 +702,10 @@
       "rounded": true,
       "kicker_fr": "§ Première étape",
       "kicker_en": "§ First step",
-      "h2_fr": "Un appel de 30 minutes pour choisir la <i>bonne grille</i>.",
-      "h2_en": "A 30-minute call to pick the <i>right grid</i>.",
-      "subtitle_fr": "Ce n'est pas un devis : le prix reste celui affiché. L'appel sert à choisir entre le site, la maintenance, un pack ou une application.",
-      "subtitle_en": "It is not a quote: the price stays the one shown. The call is for choosing between a site, maintenance, a pack or an application.",
+      "h2_fr": "Un audit gratuit de 45 minutes pour choisir la <i>bonne grille</i>.",
+      "h2_en": "A free 45-minute audit to pick the <i>right grid</i>.",
+      "subtitle_fr": "Ce n'est pas un devis : le prix reste celui affiché. L'audit se fait en visio et sert à choisir entre le site, la maintenance, un pack ou une application.",
+      "subtitle_en": "It is not a quote: the price stays the one shown. The audit takes place by video call and is for choosing between a site, maintenance, a pack or an application.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",

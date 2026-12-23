@@ -1,8 +1,10 @@
 // Rapport PDF du diagnostic de maturité IA (4 pages A4).
-// 1. couverture · 2. lecture par dimension · 3. réponses détaillées · 4. priorité, étape, audit.
+// 1. couverture · 2. lecture par dimension · 3. réponses détaillées · 4. priorité, étape, audit
+// (ou formulaire de contact, au niveau qui dit de se passer d'audit).
 // Tous les textes de restitution viennent de src/data/diagnostic-maturite-ia.ts (via le résultat).
 import type { DiagnosticResult } from '../lead-tools/diagnostic';
-import { AUDIT_RDV_URL } from '../lead-tools/links';
+import { AUDIT_RDV_URL, CONTACT_MESSAGE_URL } from '../lead-tools/links';
+import { AUDIT_NEXT, CONTACT_NEXT } from '../../data/diagnostic-maturite-ia';
 import { SITE } from '../../site.config';
 import {
   C,
@@ -100,7 +102,7 @@ export async function renderDiagnosticPdf(res: DiagnosticResult, ctx: ReportCont
       hline(p, ys, { color: C.rule });
       const cw5 = COL_W / res.dims.length;
       res.dims.forEach((d, i) => {
-        const weak = d.key === res.weak.key;
+        const weak = d.key === res.weak?.key;
         const x = M_X + i * cw5;
         label(p, d.name, { x, yTop: ys + 12, size: 6.6, color: weak ? C.accent : C.muted, bold: weak });
         text(p, `${d.score}/${d.max}`, { x, yTop: ys + 26, font: f.monoBold, size: 12, color: weak ? C.accent : C.ink, raw: true });
@@ -119,7 +121,7 @@ export async function renderDiagnosticPdf(res: DiagnosticResult, ctx: ReportCont
     const p = new Pager(r);
     runningHead(p, DOC_LABEL);
     sectionTitle(p, '01', 'Lecture par dimension', 'Où en est chaque dimension');
-    para(p, 'Chaque dimension est notée sur 6 : deux questions, de 0 à 3 points chacune. La plus basse est le point à traiter en premier.', {
+    para(p, `Chaque dimension est notée sur 6 : deux questions, de 0 à 3 points chacune. ${res.weak ? 'La plus basse est le point à traiter en premier.' : res.order}`, {
       size: 10,
       color: C.muted,
       w: COL_W * 0.86,
@@ -131,7 +133,7 @@ export async function renderDiagnosticPdf(res: DiagnosticResult, ctx: ReportCont
     const valW = 44;
     const barW = COL_W - nameW - 12 - valW;
     res.dims.forEach((d) => {
-      const weak = d.key === res.weak.key;
+      const weak = d.key === res.weak?.key;
       const whyH = paraHeight(f.sans, 8.6, d.why, barW, 12.2);
       const rowH = Math.max(22 + whyH, 40) + 16;
       p.ensure(rowH);
@@ -186,7 +188,7 @@ export async function renderDiagnosticPdf(res: DiagnosticResult, ctx: ReportCont
     const qx = M_X + 24;
     const qw = COL_W - 24 - 40;
     res.dims.forEach((d) => {
-      const weak = d.key === res.weak.key;
+      const weak = d.key === res.weak?.key;
       p.ensure(24 + 40);
       const y = p.y;
       rect(p, M_X, y, COL_W, 19, weak ? C.ink : C.soft);
@@ -215,45 +217,51 @@ export async function renderDiagnosticPdf(res: DiagnosticResult, ctx: ReportCont
   {
     const p = new Pager(r);
     runningHead(p, DOC_LABEL);
-    sectionTitle(p, '03', 'Le point à traiter en premier', res.weak.name, 30);
-    // encart conseil
-    const advH = paraHeight(f.sans, 10.6, res.weak.advice, COL_W - 40, 16.4);
-    const linkH = res.weak.link ? 26 : 0;
-    p.ensure(advH + linkH + 34);
-    const y0 = p.y;
-    rect(p, M_X, y0, COL_W, advH + linkH + 32, C.soft);
-    rect(p, M_X, y0, 3, advH + linkH + 32, C.accent);
-    para(p, res.weak.advice, { x: M_X + 20, yTop: y0 + 16, w: COL_W - 40, size: 10.6, lead: 16.4 });
-    if (res.weak.link) {
-      const url = `${SITE.url}${res.weak.link.href}`;
-      const lw = text(p, `Ressource utile : ${res.weak.link.label}`, { x: M_X + 20, yTop: y0 + 20 + advH + 4, font: f.sansBold, size: 9.6, color: C.accent });
-      hline(p, y0 + 20 + advH + 16, { x: M_X + 20, w: lw, color: C.accent, t: 0.6 });
-      link(p, M_X + 18, y0 + 20 + advH, lw + 4, 18, url);
+    const { weak } = res;
+    sectionTitle(p, '03', 'Le point à traiter en premier', weak ? weak.name : res.order, 30);
+    if (weak) {
+      // encart conseil, puis l'ordre des étapes
+      const advH = paraHeight(f.sans, 10.6, weak.advice, COL_W - 40, 16.4);
+      const linkH = weak.link ? 26 : 0;
+      p.ensure(advH + linkH + 34);
+      const y0 = p.y;
+      rect(p, M_X, y0, COL_W, advH + linkH + 32, C.soft);
+      rect(p, M_X, y0, 3, advH + linkH + 32, C.accent);
+      para(p, weak.advice, { x: M_X + 20, yTop: y0 + 16, w: COL_W - 40, size: 10.6, lead: 16.4 });
+      if (weak.link) {
+        const url = `${SITE.url}${weak.link.href}`;
+        const lw = text(p, `Ressource utile : ${weak.link.label}`, { x: M_X + 20, yTop: y0 + 20 + advH + 4, font: f.sansBold, size: 9.6, color: C.accent });
+        hline(p, y0 + 20 + advH + 16, { x: M_X + 20, w: lw, color: C.accent, t: 0.6 });
+        link(p, M_X + 18, y0 + 20 + advH, lw + 4, 18, url);
+      }
+      p.y = y0 + advH + linkH + 32 + 14;
+      para(p, res.order, { size: 10.6, lead: 16.4 });
     }
-    p.y = y0 + advH + linkH + 32 + 26;
+    p.y += 24;
 
     label(p, 'La prochaine étape à votre niveau', { x: M_X, yTop: p.y, color: C.accent, bold: true });
     p.y += 18;
     para(p, res.level.next, { font: f.serif, size: 16.5, lead: 21.5, w: COL_W * 0.94 });
     p.y += 26;
 
-    ctaBlock(p, {
-      kicker: 'Audit IA gratuit · 45 minutes',
-      // Niveau le plus haut : la source dit « pas besoin d'un audit de découverte » ; le bloc
-      // propose donc le même créneau pour un sujet précis (pas de contradiction avec la page).
-      ...(res.level.level === res.levels[res.levels.length - 1].level
+    ctaBlock(
+      p,
+      res.level.noAudit
         ? {
-            title: 'Un sujet précis bloque ?',
-            body: 'Le créneau de l’audit sert aussi à ça : on part de votre sujet plutôt que d’une découverte. 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.',
+            kicker: 'Formulaire de contact',
+            ...CONTACT_NEXT,
+            url: CONTACT_MESSAGE_URL,
+            facts: ['Réponse sous 24 h ouvrées'],
           }
         : {
-            title: 'Passer du niveau au premier chantier',
-            body: 'L’audit IA reprend ces réponses et descend au niveau des tâches : 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.',
-          }),
-      button: 'Réserver l’audit IA',
-      url: AUDIT_RDV_URL,
-      facts: ['45 minutes en visio', 'Gratuit', 'Cartographie écrite'],
-    });
+            kicker: 'Audit IA gratuit · 45 minutes',
+            title: res.level.auditTitle ?? AUDIT_NEXT.title,
+            body: AUDIT_NEXT.body,
+            button: 'Réserver l’audit IA',
+            url: AUDIT_RDV_URL,
+            facts: ['45 minutes en visio', 'Gratuit', 'Cartographie écrite'],
+          },
+    );
     p.y += 20;
 
     // Note de méthode (barème lu dans les niveaux de la source)

@@ -7,7 +7,7 @@
   "description_en": "Shopify agency for SMBs: shop build, theme redesign, migration from WooCommerce or PrestaShop. Shop from €{{prix.web.solo.boutique.en}} excl. VAT.",
   "slug": "shopify",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "web",
   "tags": [
     "shopify",
@@ -104,7 +104,7 @@
     },
     {
       "q": "Combien de temps et combien ça coûte ?",
-      "a": "Le délai dépend du périmètre, fixé à l'appel de cadrage de 30 minutes : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe et suit la taille de votre structure : boutique jusqu'à 50 produits à {{prix.web.solo.boutique}} € HT, jusqu'à 200 produits avec import du catalogue à {{prix.web.tpe.boutique}} € HT, jusqu'à 500 produits avec deux intégrations à {{prix.web.pme.boutique}} € HT ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, engagement 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix."
+      "a": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe et suit la taille de votre structure : boutique jusqu'à 50 produits à {{prix.web.solo.boutique}} € HT, jusqu'à 200 produits avec import du catalogue à {{prix.web.tpe.boutique}} € HT, jusqu'à 500 produits avec deux intégrations à {{prix.web.pme.boutique}} € HT ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, engagement 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix."
     }
   ],
   "faq_en": [
@@ -134,7 +134,7 @@
     },
     {
       "q": "How long and how much?",
-      "a": "The timeline depends on scope, set during the 30-minute scoping call: catalogue size and your content weigh most. The price is fixed and follows the size of your business: shop up to 50 products at €{{prix.web.solo.boutique.en}} excl. VAT, up to 200 products with catalogue import at €{{prix.web.tpe.boutique.en}}, up to 500 products with two integrations at €{{prix.web.pme.boutique.en}}; each extra batch of 100 products costs €{{prix.web.extra.produits.en}}. With no upfront cost, the shop subscription starts at €{{prix.web.waas.boutique.en}} excl. VAT a month, 24-month commitment. The Shopify subscription and payment fees are on your side, outside these prices."
+      "a": "The timeline depends on scope, set during the free 45-minute audit by video call: catalogue size and your content weigh most. The price is fixed and follows the size of your business: shop up to 50 products at €{{prix.web.solo.boutique.en}} excl. VAT, up to 200 products with catalogue import at €{{prix.web.tpe.boutique.en}}, up to 500 products with two integrations at €{{prix.web.pme.boutique.en}}; each extra batch of 100 products costs €{{prix.web.extra.produits.en}}. With no upfront cost, the shop subscription starts at €{{prix.web.waas.boutique.en}} excl. VAT a month, 24-month commitment. The Shopify subscription and payment fees are on your side, outside these prices."
     }
   ],
   "sections": [
@@ -543,8 +543,8 @@
       "kicker_en": "§ The grid",
       "h2_fr": "Combien coûte une boutique Shopify",
       "h2_en": "How much a Shopify shop costs",
-      "lede_fr": "Trois tailles de boutique à prix fixe, ou un abonnement sans mise de départ. Ce que vous payez suit la taille de votre structure et de votre catalogue, pas Shopify en lui-même. Pas de devis : un appel de cadrage de 30 minutes sert à choisir la grille.",
-      "lede_en": "Three shop sizes at a fixed price, or a subscription with no upfront cost. What you pay follows the size of your business and catalogue, not Shopify itself. No quote: a 30-minute scoping call is enough to pick the grid.",
+      "lede_fr": "Trois tailles de boutique à prix fixe, ou un abonnement sans mise de départ. Ce que vous payez suit la taille de votre structure et de votre catalogue, pas Shopify en lui-même. Pas de devis : l'audit gratuit de 45 minutes en visio sert à choisir la grille.",
+      "lede_en": "Three shop sizes at a fixed price, or a subscription with no upfront cost. What you pay follows the size of your business and catalogue, not Shopify itself. No quote: the free 45-minute audit by video call is enough to pick the grid.",
       "tiers": [
         {
           "name_fr": "Boutique solopreneur",
@@ -565,8 +565,8 @@
             "Two rounds of feedback, training"
           ],
           "cta": {
-            "label_fr": "Cadrer une boutique →",
-            "label_en": "Scope a shop →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=shopify&intent=solo",
             "variant": "ghost"
           }
@@ -616,8 +616,8 @@
             "Post-switch check"
           ],
           "cta": {
-            "label_fr": "Cadrer une boutique PME →",
-            "label_en": "Scope an SME shop →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=shopify&intent=pme",
             "variant": "ghost"
           }
@@ -702,9 +702,9 @@
         },
         {
           "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Le délai dépend du périmètre, fixé à l'appel de cadrage de 30 minutes : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe et suit la taille de votre structure : boutique jusqu'à 50 produits à {{prix.web.solo.boutique}} € HT, jusqu'à 200 produits avec import du catalogue à {{prix.web.tpe.boutique}} € HT, jusqu'à 500 produits avec deux intégrations à {{prix.web.pme.boutique}} € HT ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, engagement 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix.",
+          "a_fr": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe et suit la taille de votre structure : boutique jusqu'à 50 produits à {{prix.web.solo.boutique}} € HT, jusqu'à 200 produits avec import du catalogue à {{prix.web.tpe.boutique}} € HT, jusqu'à 500 produits avec deux intégrations à {{prix.web.pme.boutique}} € HT ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, engagement 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix.",
           "q_en": "How long and how much?",
-          "a_en": "The timeline depends on scope, set during the 30-minute scoping call: catalogue size and your content weigh most. The price is fixed and follows the size of your business: shop up to 50 products at €{{prix.web.solo.boutique.en}} excl. VAT, up to 200 products with catalogue import at €{{prix.web.tpe.boutique.en}}, up to 500 products with two integrations at €{{prix.web.pme.boutique.en}}; each extra batch of 100 products costs €{{prix.web.extra.produits.en}}. With no upfront cost, the shop subscription starts at €{{prix.web.waas.boutique.en}} excl. VAT a month, 24-month commitment. The Shopify subscription and payment fees are on your side, outside these prices."
+          "a_en": "The timeline depends on scope, set during the free 45-minute audit by video call: catalogue size and your content weigh most. The price is fixed and follows the size of your business: shop up to 50 products at €{{prix.web.solo.boutique.en}} excl. VAT, up to 200 products with catalogue import at €{{prix.web.tpe.boutique.en}}, up to 500 products with two integrations at €{{prix.web.pme.boutique.en}}; each extra batch of 100 products costs €{{prix.web.extra.produits.en}}. With no upfront cost, the shop subscription starts at €{{prix.web.waas.boutique.en}} excl. VAT a month, 24-month commitment. The Shopify subscription and payment fees are on your side, outside these prices."
         }
       ]
     },
@@ -729,8 +729,8 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Cadrer une boutique Shopify →",
-          "label_en": "Scope a Shopify shop →",
+          "label_fr": "Parler de ma boutique Shopify →",
+          "label_en": "Talk about my Shopify shop →",
           "href": "/contact?offer=shopify&intent=cadrage",
           "variant": "ghost"
         }

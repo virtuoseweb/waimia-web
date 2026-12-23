@@ -21,7 +21,8 @@ export function suspectSubject(form: string, email: string, reason: string): str
   return `[Suspect] ${clean(form)} · ${clean(email).slice(0, 120) || "sans e-mail"} · ${clean(reason)}`;
 }
 
-export async function sendSuspectAlert(form: string, rawPayload: unknown, now: number = Date.now()): Promise<void> {
+/** Vrai si l'équipe a reçu l'alerte. Faux : la demande n'est nulle part ; contact et ressources rendent alors une erreur. */
+export async function sendSuspectAlert(form: string, rawPayload: unknown, now: number = Date.now()): Promise<boolean> {
   const reason = botReason(rawPayload, now) ?? "raison inconnue";
   const fields =
     rawPayload && typeof rawPayload === "object" ? Object.entries(rawPayload as Record<string, unknown>) : [];
@@ -43,7 +44,7 @@ export async function sendSuspectAlert(form: string, rawPayload: unknown, now: n
 <table style="border-collapse:collapse">${rows || '<tr><td>Aucun champ reçu.</td></tr>'}</table>
 </div>`;
   try {
-    await sendEmail({
+    const sent = await sendEmail({
       to: EMAIL_INTERNAL_TO,
       subject: suspectSubject(form, email, reason),
       html,
@@ -53,7 +54,9 @@ export async function sendSuspectAlert(form: string, rawPayload: unknown, now: n
         { name: "kind", value: "internal" },
       ],
     });
+    return !sent.skipped;
   } catch (err) {
     console.error(`[api/${form}] alerte suspecte non envoyée`, err);
+    return false;
   }
 }

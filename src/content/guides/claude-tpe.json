@@ -83,7 +83,7 @@
   "faq_fr": [
     {
       "q": "Claude est-il adapté à une TPE ?",
-      "a": "Oui pour la rédaction, la lecture de documents et les tableaux, à deux conditions : un contrat adapté à un usage professionnel et une relecture humaine. Claude peut produire une réponse plausible mais fausse, rappelle la CNIL. Ne lui confiez ni décision sur une personne, ni envoi, ni paiement sans relecture."
+      "a": "Oui pour la rédaction, la lecture de documents et les tableaux, à deux conditions : un contrat adapté à un usage professionnel et une relecture humaine. Claude peut produire une réponse plausible mais fausse, rappelle la CNIL. Ne lui confiez ni paiement, ni décision sur une personne, et relisez tout envoi."
     },
     {
       "q": "Quel abonnement Claude choisir pour une TPE ?",
@@ -91,7 +91,7 @@
     },
     {
       "q": "L'abonnement Pro suffit-il pour une TPE ?",
-      "a": "Pour l'usage, souvent oui. Pour le contrat, c'est moins net : Pro relève des conditions grand public, et la version européenne, conclue avec Anthropic Ireland, Limited, contient une clause « Usage non commercial uniquement ». Si vous êtes seul, faites valider la solution par un conseil juridique avant d'y mettre un document client."
+      "a": "Non, pas pour un usage professionnel. Pro relève des conditions grand public, et la version européenne, conclue avec Anthropic Ireland, Limited, contient une clause « Usage non commercial uniquement ». À deux personnes ou plus, prenez Team. Si vous êtes seul, faites valider la solution par un conseil juridique avant d'y mettre un document client."
     },
     {
       "q": "Combien coûte Claude pour une TPE de cinq personnes ?",
@@ -103,7 +103,7 @@
     },
     {
       "q": "Que ne faut-il pas confier à Claude dans une TPE ?",
-      "a": "Les données personnelles de clients ou de salariés sur un compte grand public, les secrets d'affaires, toute décision visant une personne, tout envoi ou paiement sans relecture, et les avis juridiques, fiscaux ou comptables définitifs. Mots de passe et clés d'accès restent hors de la conversation."
+      "a": "Les données personnelles de clients ou de salariés sur un compte grand public, les secrets d'affaires, toute décision visant une personne, tout paiement, tout envoi sans relecture, et les avis juridiques, fiscaux ou comptables définitifs. Mots de passe et clés d'accès restent hors de la conversation."
     },
     {
       "q": "Faut-il former une TPE à l'usage de Claude ?",
@@ -113,7 +113,7 @@
   "faq_en": [
     {
       "q": "Is Claude suited to a very small business?",
-      "a": "Yes for drafting, reading documents and spreadsheets, on two conditions: a contract suited to professional use and human review. Claude can produce an answer that is plausible but wrong, the CNIL reminds us. Do not leave decisions about people, sending or payments to it without review. Checked on 15 October 2026."
+      "a": "Yes for drafting, reading documents and spreadsheets, on two conditions: a contract suited to professional use and human review. Claude can produce an answer that is plausible but wrong, the CNIL reminds us. Do not leave payments or decisions about people to it, and review anything that gets sent. Checked on 15 October 2026."
     },
     {
       "q": "Which Claude plan should a very small business choose?",
@@ -121,7 +121,7 @@
     },
     {
       "q": "Is the Pro plan enough for a very small business?",
-      "a": "For the usage, often yes. For the contract, it is less clear: Pro falls under consumer terms, and the European version, concluded with Anthropic Ireland, Limited, contains a \"Non-commercial use only\" clause. A sole manager should have a legal adviser check the setup before putting a client document in. This is not legal advice."
+      "a": "No, not for business use. Pro falls under consumer terms, and the European version, concluded with Anthropic Ireland, Limited, contains a \"Non-commercial use only\" clause. With two people or more, take Team. A sole manager should have a legal adviser check the setup before putting a client document in. This is not legal advice."
     },
     {
       "q": "How much does Claude cost a five-person business?",
@@ -133,7 +133,7 @@
     },
     {
       "q": "What should a very small business not entrust to Claude?",
-      "a": "Personal data of clients or employees on a consumer account, trade secrets, any decision about a person, any sending or payment without review, and final legal, tax or accounting opinions. Passwords and access keys stay out of the conversation."
+      "a": "Personal data of clients or employees on a consumer account, trade secrets, any decision about a person, any payment, any sending without review, and final legal, tax or accounting opinions. Passwords and access keys stay out of the conversation."
     },
     {
       "q": "Does a very small business need to train its people to use Claude?",
@@ -363,7 +363,7 @@
         "Les données personnelles de clients ou de salariés, sur un compte grand public",
         "Les secrets d'affaires et les informations soumises à confidentialité, hors cadre contractuel",
         "Toute décision visant une personne : recrutement, évaluation, refus d'un client",
-        "L'envoi d'un courrier, d'un devis ou d'un paiement sans relecture humaine",
+        "Un paiement, ou l'envoi d'un courrier ou d'un devis que personne n'a relu",
         "Un avis juridique, fiscal ou comptable définitif, sans professionnel",
         "Mots de passe, codes bancaires et clés d'accès"
       ],
@@ -371,7 +371,7 @@
         "Personal data of clients or employees, on a consumer account",
         "Trade secrets and information under confidentiality, outside a contractual framework",
         "Any decision about a person: hiring, appraisal, refusing a client",
-        "Sending a letter, a quote or a payment without human review",
+        "A payment, or a letter or quote sent without anyone reviewing it",
         "A final legal, tax or accounting opinion, without a professional",
         "Passwords, bank codes and access keys"
       ]
@@ -491,9 +491,9 @@
       "items": [
         {
           "q_fr": "Claude est-il adapté à une TPE ?",
-          "a_fr": "Oui pour la rédaction, la lecture de documents et les tableaux, à deux conditions : un contrat adapté à un usage professionnel et une relecture humaine. Claude peut produire une réponse plausible mais fausse, rappelle la CNIL. Ne lui confiez ni décision sur une personne, ni envoi, ni paiement sans relecture.",
+          "a_fr": "Oui pour la rédaction, la lecture de documents et les tableaux, à deux conditions : un contrat adapté à un usage professionnel et une relecture humaine. Claude peut produire une réponse plausible mais fausse, rappelle la CNIL. Ne lui confiez ni paiement, ni décision sur une personne, et relisez tout envoi.",
           "q_en": "Is Claude suited to a very small business?",
-          "a_en": "Yes for drafting, reading documents and spreadsheets, on two conditions: a contract suited to professional use and human review. Claude can produce an answer that is plausible but wrong, the CNIL reminds us. Do not leave decisions about people, sending or payments to it without review. Checked on 15 October 2026."
+          "a_en": "Yes for drafting, reading documents and spreadsheets, on two conditions: a contract suited to professional use and human review. Claude can produce an answer that is plausible but wrong, the CNIL reminds us. Do not leave payments or decisions about people to it, and review anything that gets sent. Checked on 15 October 2026."
         },
         {
           "q_fr": "Quel abonnement Claude choisir pour une TPE ?",
@@ -503,9 +503,9 @@
         },
         {
           "q_fr": "L'abonnement Pro suffit-il pour une TPE ?",
-          "a_fr": "Pour l'usage, souvent oui. Pour le contrat, c'est moins net : Pro relève des conditions grand public, et la version européenne, conclue avec Anthropic Ireland, Limited, contient une clause « Usage non commercial uniquement ». Si vous êtes seul, faites valider la solution par un conseil juridique avant d'y mettre un document client.",
+          "a_fr": "Non, pas pour un usage professionnel. Pro relève des conditions grand public, et la version européenne, conclue avec Anthropic Ireland, Limited, contient une clause « Usage non commercial uniquement ». À deux personnes ou plus, prenez Team. Si vous êtes seul, faites valider la solution par un conseil juridique avant d'y mettre un document client.",
           "q_en": "Is the Pro plan enough for a very small business?",
-          "a_en": "For the usage, often yes. For the contract, it is less clear: Pro falls under consumer terms, and the European version, concluded with Anthropic Ireland, Limited, contains a \"Non-commercial use only\" clause. A sole manager should have a legal adviser check the setup before putting a client document in. This is not legal advice."
+          "a_en": "No, not for business use. Pro falls under consumer terms, and the European version, concluded with Anthropic Ireland, Limited, contains a \"Non-commercial use only\" clause. With two people or more, take Team. A sole manager should have a legal adviser check the setup before putting a client document in. This is not legal advice."
         },
         {
           "q_fr": "Combien coûte Claude pour une TPE de cinq personnes ?",
@@ -521,9 +521,9 @@
         },
         {
           "q_fr": "Que ne faut-il pas confier à Claude dans une TPE ?",
-          "a_fr": "Les données personnelles de clients ou de salariés sur un compte grand public, les secrets d'affaires, toute décision visant une personne, tout envoi ou paiement sans relecture, et les avis juridiques, fiscaux ou comptables définitifs. Mots de passe et clés d'accès restent hors de la conversation.",
+          "a_fr": "Les données personnelles de clients ou de salariés sur un compte grand public, les secrets d'affaires, toute décision visant une personne, tout paiement, tout envoi sans relecture, et les avis juridiques, fiscaux ou comptables définitifs. Mots de passe et clés d'accès restent hors de la conversation.",
           "q_en": "What should a very small business not entrust to Claude?",
-          "a_en": "Personal data of clients or employees on a consumer account, trade secrets, any decision about a person, any sending or payment without review, and final legal, tax or accounting opinions. Passwords and access keys stay out of the conversation."
+          "a_en": "Personal data of clients or employees on a consumer account, trade secrets, any decision about a person, any payment, any sending without review, and final legal, tax or accounting opinions. Passwords and access keys stay out of the conversation."
         },
         {
           "q_fr": "Faut-il former une TPE à l'usage de Claude ?",

@@ -12,6 +12,8 @@
 
 export const AUDIT_BOOKING_HREF = '/contact?offer=audit-ia-pme&intent=audit';
 export const AUDIT_PAGE_HREF = '/audit-ia-pme';
+/** Formulaire de contact en premier (sans audit ni offre). */
+export const CONTACT_MESSAGE_HREF = '/contact?intent=message';
 /** Libellé de référence du bouton de prise de rendez-vous (décision du 15 octobre 2026).
  *  Les pages JSON, qui ne peuvent pas importer, recopient ce texte mot pour mot. */
 export const AUDIT_BOOKING_LABEL = { fr: "Réserver l'audit gratuit", en: 'Book the free audit' } as const;
@@ -100,7 +102,15 @@ export interface LeadMagnetEntry {
   title: string;
   path: string;
   attachments?: readonly LeadMagnetAttachment[];
+  /** Précision propre à cette ressource, reprise dans l'e-mail de livraison. */
+  note?: Readonly<Record<'fr' | 'en', string>>;
 }
+
+/** Le PDF de la charte part vierge : la version à signer est le fichier Word, rempli sur la page de la charte. */
+const CHARTE_A_SIGNER = {
+  fr: 'La version à compléter puis à faire signer est le fichier Word, à télécharger sur la page du modèle.',
+  en: 'The version to complete and then have signed is the Word file, to download from the template page.',
+} as const;
 
 /** Lead magnets servis par POST /api/lead-magnet (clé = `slug` du payload). */
 export const LEAD_MAGNETS = {
@@ -118,6 +128,7 @@ export const LEAD_MAGNETS = {
     attachments: [
       { file: 'private/telechargements/charte-ia-pme-modele-waimia.pdf', filename: 'charte-ia-pme-modele-waimia.pdf' },
     ],
+    note: { fr: `Le PDF joint est le modèle vierge. ${CHARTE_A_SIGNER.fr}`, en: `The attached PDF is the blank template. ${CHARTE_A_SIGNER.en}` },
   },
   'grille-taches-a-automatiser': {
     title: 'Votre grille des tâches à automatiser',
@@ -332,9 +343,9 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
       body: "Le résultat reste affiché sur cette page. Le rapport PDF, joint à l'e-mail, vous en garde le détail, à relire ou à transférer avant d'en parler en interne.",
       benefits: [
         'Votre niveau sur 5, votre score total et la note de chaque dimension',
-        'Le point à traiter en premier et la prochaine étape à votre niveau',
+        "Le point à traiter en premier, s'il y en a un, et la prochaine étape à votre niveau",
         'Vos dix réponses, telles que vous les avez données',
-        "Le lien pour revenir au diagnostic, et l'audit gratuit de 45 minutes, réservable depuis le PDF",
+        "Le lien pour revenir au diagnostic et, du niveau 1 au niveau 4, l'audit gratuit de 45 minutes, réservable depuis le PDF",
       ],
       submit: 'Recevoir mon rapport',
       cover: { kicker: 'PDF · diagnostic', title: 'Votre rapport de maturité IA', meta: 'Niveau, scores, lecture par dimension, prochaine étape' },
@@ -345,9 +356,9 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
       body: 'The result stays on this page. The PDF report attached to the email keeps the detail for you, to reread or forward before discussing it internally.',
       benefits: [
         'Your level out of 5, your total score and the score of each dimension',
-        'The first point to work on and the next step at your level',
+        'The first point to work on, if there is one, and the next step at your level',
         'Your ten answers, as you gave them',
-        'The link back to the assessment, and the free 45-minute audit, bookable from the PDF',
+        'The link back to the assessment and, from level 1 to level 4, the free 45-minute audit, bookable from the PDF',
       ],
       submit: 'Get my report',
       cover: { kicker: 'PDF · assessment', title: 'Your AI maturity report', meta: 'Level, scores, reading by dimension, next step' },
@@ -415,10 +426,10 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: 'PDF · envoyé par e-mail',
-      h2: 'Recevez la charte en PDF, prête à faire signer',
-      body: "Vous recevez le PDF par e-mail, prêt à imprimer.",
+      h2: "Recevez le modèle de charte IA en PDF, avec ses notes d'adaptation",
+      body: `Vous recevez par e-mail le modèle vierge, en PDF. ${CHARTE_A_SIGNER.fr}`,
       benefits: [
-        'Le modèle complet en neuf articles, mis en page pour être imprimé et signé',
+        'Le modèle complet en neuf articles, à compléter dans sa version Word avant de le faire signer',
         "Les notes d'adaptation pour l'ajuster à votre entreprise",
         'Envoyé par e-mail, sans inscription à une liste',
       ],
@@ -427,10 +438,10 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     },
     en: {
       kicker: 'PDF · sent by email',
-      h2: 'Get the policy as a PDF, ready to sign',
-      body: 'You receive the PDF by email, ready to print.',
+      h2: 'Get the AI policy template as a PDF, with its adaptation notes',
+      body: `You receive the blank template by email, as a PDF. ${CHARTE_A_SIGNER.en}`,
       benefits: [
-        'The full template in nine articles, laid out to print and sign',
+        'The full template in nine articles, to complete in its Word version before you have it signed',
         'Adaptation notes to fit it to your company',
         'Sent by email, no mailing list',
       ],

@@ -7,7 +7,7 @@
   "description_en": "Lovable agency for SMBs: we take over your prototype, secure the database and go live. Site from €{{prix.web.solo.site.en}}, MVP €{{prix.web.app.mvp.en}} excl. VAT.",
   "slug": "lovable",
   "publishedAt": "2026-11-11T00:00:00.000Z",
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "web",
   "tags": [
     "lovable",
@@ -98,7 +98,7 @@
     },
     {
       "q": "Combien ça coûte ?",
-      "a": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Une vraie application ou un SaaS relève du MVP, à {{prix.web.app.mvp}} € HT ; une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pas de devis : l'appel de cadrage de 30 minutes dit quelle grille s'applique. L'abonnement Lovable, le domaine et l'hébergement sont à votre nom et ne figurent pas dans ces prix."
+      "a": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Une vraie application ou un SaaS relève du MVP, à {{prix.web.app.mvp}} € HT ; une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pas de devis : l'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable, le domaine et l'hébergement sont à votre nom et ne figurent pas dans ces prix."
     }
   ],
   "faq_en": [
@@ -128,7 +128,7 @@
     },
     {
       "q": "How much does it cost?",
-      "a": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). A real application or a SaaS is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT; an iOS and Android mobile app costs €{{prix.web.app.mobile.en}}. No quote: the 30-minute scoping call tells which grid applies. The Lovable subscription, domain and hosting are in your name and not included in these prices."
+      "a": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). A real application or a SaaS is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT; an iOS and Android mobile app costs €{{prix.web.app.mobile.en}}. No quote: the free 45-minute audit by video call tells which grid applies. The Lovable subscription, domain and hosting are in your name and not included in these prices."
     }
   ],
   "sections": [
@@ -522,8 +522,8 @@
       "kicker_en": "§ The range",
       "h2_fr": "Combien coûte un site ou une application Lovable",
       "h2_en": "How much a Lovable site or app costs",
-      "lede_fr": "Un site Lovable suit la même grille que nos autres sites : prix fixe selon la taille de votre structure. Une vraie application ou un SaaS relève du MVP. Pas de devis : un appel de cadrage de 30 minutes sert à choisir la grille.",
-      "lede_en": "A Lovable site follows the same grid as our other sites: a fixed price by the size of your business. A real application or a SaaS is an MVP. No quote: a 30-minute scoping call is enough to pick the grid.",
+      "lede_fr": "Un site Lovable suit la même grille que nos autres sites : prix fixe selon la taille de votre structure. Une vraie application ou un SaaS relève du MVP. Pas de devis : l'audit gratuit de 45 minutes en visio sert à choisir la grille.",
+      "lede_en": "A Lovable site follows the same grid as our other sites: a fixed price by the size of your business. A real application or a SaaS is an MVP. No quote: the free 45-minute audit by video call is enough to pick the grid.",
       "tiers": [
         {
           "name_fr": "Site solopreneur",
@@ -544,8 +544,8 @@
             "Domain, HTTPS and one handover session"
           ],
           "cta": {
-            "label_fr": "Cadrer mon site →",
-            "label_en": "Scope my site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=lovable&intent=solo",
             "variant": "ghost"
           }
@@ -595,8 +595,8 @@
             "In-depth scoping and acceptance testing"
           ],
           "cta": {
-            "label_fr": "Cadrer un site PME →",
-            "label_en": "Scope an SME site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=lovable&intent=pme",
             "variant": "ghost"
           }
@@ -681,9 +681,9 @@
         },
         {
           "q_fr": "Combien ça coûte ?",
-          "a_fr": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Une vraie application ou un SaaS relève du MVP, à {{prix.web.app.mvp}} € HT ; une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pas de devis : l'appel de cadrage de 30 minutes dit quelle grille s'applique. L'abonnement Lovable, le domaine et l'hébergement sont à votre nom et ne figurent pas dans ces prix.",
+          "a_fr": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Une vraie application ou un SaaS relève du MVP, à {{prix.web.app.mvp}} € HT ; une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pas de devis : l'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable, le domaine et l'hébergement sont à votre nom et ne figurent pas dans ces prix.",
           "q_en": "How much does it cost?",
-          "a_en": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). A real application or a SaaS is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT; an iOS and Android mobile app costs €{{prix.web.app.mobile.en}}. No quote: the 30-minute scoping call tells which grid applies. The Lovable subscription, domain and hosting are in your name and not included in these prices."
+          "a_en": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). A real application or a SaaS is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT; an iOS and Android mobile app costs €{{prix.web.app.mobile.en}}. No quote: the free 45-minute audit by video call tells which grid applies. The Lovable subscription, domain and hosting are in your name and not included in these prices."
         }
       ]
     },

@@ -123,11 +123,13 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
       build: ({ data, lang }) => {
         const isFirstParty = data.provenance !== 'second-party';
         const isInternal = data.kind === 'interne';
+        // Même règle que l'index (CaseFeaturedGrid) : une fiche « En cours » ne se dit pas « réalisée ».
+        const inProgress = /^en cours$/i.test(data.duration);
         return {
           type: 'provenance-chip',
           variant: isFirstParty ? 'solid' : 'outline',
-          label_fr: isInternal ? 'Projet interne · Waimia' : isFirstParty ? 'Projet réalisé · Waimia' : 'Étude · sources tierces',
-          label_en: isInternal ? 'Internal project · Waimia' : isFirstParty ? 'Completed project · Waimia' : 'Study · third-party sources',
+          label_fr: isInternal ? 'Projet interne · Waimia' : !isFirstParty ? 'Étude · sources tierces' : inProgress ? 'Projet en cours · Waimia' : 'Projet réalisé · Waimia',
+          label_en: isInternal ? 'Internal project · Waimia' : !isFirstParty ? 'Study · third-party sources' : inProgress ? 'Project in progress · Waimia' : 'Completed project · Waimia',
           href: localizeHref('/sources-methodologie', lang),
         } satisfies SectionByType<'provenance-chip'>;
       },

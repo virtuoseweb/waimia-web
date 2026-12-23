@@ -13,7 +13,7 @@ Simon, de Waimia, agence IA à Bordeaux. {{declencheur}} : c'est souvent le sign
 
 Un exemple de ce qui est faisable : {{preuve_locale}}.
 
-Je vous propose {{quick_win}}, en 30 minutes, sans engagement. Vous repartez avec les pistes même si on ne travaille pas ensemble.
+Je vous propose {{quick_win}}, en 45 minutes, sans engagement. Vous repartez avec les pistes même si on ne travaille pas ensemble.
 
 On en cale un ? {{lien_audit}}
 
@@ -33,7 +33,7 @@ Simon, de Waimia. J'aide les équipes marketing à transformer leur site en cana
 
 Une preuve plutôt qu'une promesse : {{preuve_locale}}.
 
-30 minutes pour {{quick_win}} ? {{lien_audit}}
+45 minutes pour {{quick_win}} ? {{lien_audit}}
 
 {{signature}}
 

@@ -97,6 +97,11 @@ jobs:
       - name: Test · livraison lead magnet (faux Resend)
         run: node --test scripts/tests/lead-magnet-delivery.test.mjs
 
+      # Lettre : inscrite seulement si la case est cochée, jamais confirmée sans inscription réelle.
+      # Outils gratuits : calcul, page du diagnostic, PDF et e-mails.
+      - name: Test · lettre et outils gratuits (faux Resend, faux MailerLite)
+        run: node --test scripts/tests/lettre.test.mjs scripts/tests/lead-tools.test.mjs
+
       # H2 (Q24, Q25) : prix = heures × taux horaire, sprint jamais additionné.
       - name: Test · estimateur sur mesure
         run: npx tsx --test scripts/tests/custom-estimate.test.mjs
@@ -104,6 +109,11 @@ jobs:
       # A4 et P4 (Q5, Q9) : lastmod ne bouge qu'aux vraies modifications ; actualités > 90 j sans impression hors sitemap.
       - name: Test · hygiène du sitemap (lastmod, actualités)
         run: node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs
+
+      # Dix modèles n8n téléchargeables : le code des nœuds et les expressions sont exécutés avec des
+      # réponses de Claude simulées, puis comparés à la fiche de /ressources/templates-n8n.
+      - name: Test · modèles n8n téléchargeables
+        run: node --test scripts/tests/templates-n8n.test.mjs
 
       # Règle de build Vercel (ignoreCommand) : aucune preview, pas de build pour
       # un changement que le build ne lit pas. Un faux `curl` y simule l'API GitHub.

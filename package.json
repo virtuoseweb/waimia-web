@@ -51,6 +51,7 @@
     "test:lead-magnet": "node --test scripts/tests/lead-magnet-delivery.test.mjs",
     "test:lead-source": "node --test scripts/tests/lead-source.test.mjs",
     "test:lead-tools": "node --test scripts/tests/lead-tools.test.mjs",
+    "test:lettre": "node --test scripts/tests/lettre.test.mjs",
     "gen:pdf-assets": "node scripts/gen-pdf-assets.mjs",
     "check:semantic": "node scripts/check-semantic-coherence.mjs",
     "check:board": "node scripts/check-board.mjs",
@@ -87,7 +88,8 @@
     "check:jargon": "node scripts/check-jargon.mjs",
     "test:claude-hooks": "node --test \"scripts/claude/tests/*.test.mjs\"",
     "test:table-labels": "node --test scripts/tests/table-labels.test.mjs",
-    "test:sitemap": "node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs"
+    "test:sitemap": "node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs",
+    "test:templates-n8n": "node --test scripts/tests/templates-n8n.test.mjs"
   },
   "dependencies": {
     "@waimia/ds-kernel": "workspace:*",

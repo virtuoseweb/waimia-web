@@ -8,7 +8,7 @@
   "description_en": "Claude for an SMB's finance function: which tasks, which product, who approves; supplier invoices, closing, cash, e-invoicing. Checked on 15 October 2026.",
   "slug": "claude-finance-pme",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-23",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -108,11 +108,11 @@
   "faq_fr": [
     {
       "q": "Claude peut-il faire la comptabilité d'une PME ?",
-      "a": "Il prépare, il ne tient pas les comptes. Claude lit des factures, propose des imputations et des rapprochements, rédige une note de clôture et construit une prévision de trésorerie. Une personne valide les écritures, les déclarations et les paiements, et le dernier mot sur l'imputation comme sur le fiscal revient à votre expert-comptable."
+      "a": "Il prépare, il ne tient pas les comptes. Claude lit des factures, propose des imputations et des rapprochements, rédige une note de clôture et construit une prévision de trésorerie. Vous validez les écritures et les déclarations, et vous faites les paiements ; le dernier mot sur l'imputation comme sur le fiscal revient à votre expert-comptable."
     },
     {
       "q": "Claude peut-il lire des factures fournisseurs ?",
-      "a": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu'à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d'image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande et faites approuver le paiement par une personne."
+      "a": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu'à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d'image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande, puis approuvez et payez vous-même."
     },
     {
       "q": "La facture électronique rend-elle Claude inutile pour les factures ?",
@@ -138,11 +138,11 @@
   "faq_en": [
     {
       "q": "Can Claude do an SMB's accounting?",
-      "a": "It prepares, it does not keep the books. Claude reads invoices, proposes allocations and reconciliations, drafts a closing note and builds a cash forecast. A person approves entries, filings and payments. This guide gives neither accounting nor tax advice. Checked on 15 October 2026."
+      "a": "It prepares, it does not keep the books. Claude reads invoices, proposes allocations and reconciliations, drafts a closing note and builds a cash forecast. You approve entries and filings, and you make the payments. This guide gives neither accounting nor tax advice. Checked on 15 October 2026."
     },
     {
       "q": "Can Claude read supplier invoices?",
-      "a": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, and have a person approve the payment."
+      "a": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, then approve and pay yourself."
     },
     {
       "q": "Does e-invoicing make Claude useless for invoices?",
@@ -226,8 +226,8 @@
       "question_en": "What can Claude do for an SMB's finance function?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Claude prépare le travail et ne le signe jamais : il lit des factures, propose des imputations et des rapprochements, bâtit une prévision de trésorerie, rédige une note de clôture. Le bon outil dépend du volume : chat, Claude pour Excel, Cowork ou API. Une personne valide écritures, déclarations et paiements. Avec la facture électronique, les données arrivent déjà structurées : Claude contrôle plus qu'il ne lit.",
-      "answer_en": "Prepare the work, never sign it: read invoices, propose allocations and reconciliations, build a cash forecast, draft a closing note. The right product depends on volume: chat, Claude for Excel, Cowork or the API. A person approves entries, filings and payments. With e-invoicing, the data received is already structured: Claude checks more than it reads. Checked on 15 October 2026."
+      "answer_fr": "Claude prépare le travail et ne le signe jamais : il lit des factures, propose des imputations et des rapprochements, bâtit une prévision de trésorerie, rédige une note de clôture. Le bon outil dépend du volume : chat, Claude pour Excel, Cowork ou API. Vous validez écritures et déclarations, et vous faites les paiements. Avec la facture électronique, les données arrivent déjà structurées : Claude contrôle plus qu'il ne lit.",
+      "answer_en": "Prepare the work, never sign it: read invoices, propose allocations and reconciliations, build a cash forecast, draft a closing note. The right product depends on volume: chat, Claude for Excel, Cowork or the API. You approve entries and filings, and you make the payments. With e-invoicing, the data received is already structured: Claude checks more than it reads. Checked on 15 October 2026."
     },
     {
       "type": "key-metric-grid",
@@ -482,15 +482,15 @@
       "items": [
         {
           "q_fr": "Claude peut-il faire la comptabilité d'une PME ?",
-          "a_fr": "Il prépare, il ne tient pas les comptes. Claude lit des factures, propose des imputations et des rapprochements, rédige une note de clôture et construit une prévision de trésorerie. Une personne valide les écritures, les déclarations et les paiements, et le dernier mot sur l'imputation comme sur le fiscal revient à votre expert-comptable.",
+          "a_fr": "Il prépare, il ne tient pas les comptes. Claude lit des factures, propose des imputations et des rapprochements, rédige une note de clôture et construit une prévision de trésorerie. Vous validez les écritures et les déclarations, et vous faites les paiements ; le dernier mot sur l'imputation comme sur le fiscal revient à votre expert-comptable.",
           "q_en": "Can Claude do an SMB's accounting?",
-          "a_en": "It prepares, it does not keep the books. Claude reads invoices, proposes allocations and reconciliations, drafts a closing note and builds a cash forecast. A person approves entries, filings and payments. This guide gives neither accounting nor tax advice. Checked on 15 October 2026."
+          "a_en": "It prepares, it does not keep the books. Claude reads invoices, proposes allocations and reconciliations, drafts a closing note and builds a cash forecast. You approve entries and filings, and you make the payments. This guide gives neither accounting nor tax advice. Checked on 15 October 2026."
         },
         {
           "q_fr": "Claude peut-il lire des factures fournisseurs ?",
-          "a_fr": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu'à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d'image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande et faites approuver le paiement par une personne.",
+          "a_fr": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu'à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d'image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande, puis approuvez et payez vous-même.",
           "q_en": "Can Claude read supplier invoices?",
-          "a_en": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, and have a person approve the payment."
+          "a_en": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, then approve and pay yourself."
         },
         {
           "q_fr": "La facture électronique rend-elle Claude inutile pour les factures ?",

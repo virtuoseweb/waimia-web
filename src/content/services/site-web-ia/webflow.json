@@ -7,7 +7,7 @@
   "description_en": "Webflow agency for SMBs: build or redesign, forms connected to the CRM, content your team edits. From €{{prix.web.solo.site.en}} excl. VAT, account in your name.",
   "slug": "webflow",
   "publishedAt": "2026-06-29T00:00:00.000Z",
-  "updatedAt": "2026-11-23T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "web",
   "tags": [
     "webflow",
@@ -38,7 +38,7 @@
     },
     {
       "q": "Webflow ou WordPress : lequel choisir ?",
-      "a": "Webflow si la mise en page et la vitesse de mise en ligne passent avant, avec peu d'extensions à gérer. WordPress si vous avez besoin d'un écosystème d'extensions (réservation, adhésion, boutique) ou si votre équipe le maîtrise déjà. Les deux se relient à un CRM : la décision se prend sur vos besoins d'extensions et sur les habitudes de votre équipe, et nous la tranchons avec vous au cadrage."
+      "a": "Webflow si la mise en page et la vitesse de mise en ligne passent avant, avec peu d'extensions à gérer. WordPress si vous avez besoin d'un écosystème d'extensions (réservation, adhésion, boutique) ou si votre équipe le maîtrise déjà. Les deux se relient à un CRM : la décision se prend sur vos besoins d'extensions et sur les habitudes de votre équipe, et nous la tranchons avec vous à l'audit."
     },
     {
       "q": "Peut-on quitter Webflow plus tard ?",
@@ -50,7 +50,7 @@
     },
     {
       "q": "Vous reprenez un site Webflow existant ?",
-      "a": "Oui. Première étape : un état des lieux de la structure des collections, des redirections, du balisage, des formulaires et de la mesure. Le plus souvent, nous corrigeons l'existant sans refaire le design. La refonte n'est proposée que si la structure du site bloque votre équipe."
+      "a": "Oui. Première étape : un état des lieux de la structure des collections, des redirections, du balisage, des formulaires et de la mesure. Nous corrigeons d'abord l'existant, sans refaire le design. La refonte n'est proposée que si la structure du site bloque votre équipe."
     },
     {
       "q": "Webflow est-il bon pour le référencement et les moteurs IA ?",
@@ -58,7 +58,7 @@
     },
     {
       "q": "Combien de temps et combien ça coûte ?",
-      "a": "Nous annonçons le délai après l'appel de cadrage de 30 minutes, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT pour un solopreneur, site de 6 à 12 pages à {{prix.web.tpe.site}} € HT pour une TPE, site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT pour une PME. L'abonnement Webflow est à votre nom et n'est pas inclus."
+      "a": "Nous annonçons le délai après l'audit gratuit de 45 minutes en visio, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT pour un solopreneur, site de 6 à 12 pages à {{prix.web.tpe.site}} € HT pour une TPE, site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT pour une PME. L'abonnement Webflow est à votre nom et n'est pas inclus."
     }
   ],
   "faq_en": [
@@ -68,7 +68,7 @@
     },
     {
       "q": "Webflow or WordPress: which one?",
-      "a": "Webflow if design and speed to launch come first, with few extensions to manage. WordPress if you need a wide ecosystem of extensions (booking, membership, shop) or if your team already masters it. Both connect to a CRM. We decide with you at scoping, based on who will run the site."
+      "a": "Webflow if design and speed to launch come first, with few extensions to manage. WordPress if you need a wide ecosystem of extensions (booking, membership, shop) or if your team already masters it. Both connect to a CRM. We decide with you at the audit, based on who will run the site."
     },
     {
       "q": "Can we leave Webflow later?",
@@ -80,7 +80,7 @@
     },
     {
       "q": "Do you take over an existing Webflow site?",
-      "a": "Yes. We start with a technical review: collection structure, redirects, markup, forms, measurement. Most of the time we fix what exists without redoing the design. A rebuild is only proposed if the site's structure blocks your team."
+      "a": "Yes. We start with a technical review: collection structure, redirects, markup, forms, measurement. We fix what exists first, without redoing the design. A rebuild is only proposed if the site's structure blocks your team."
     },
     {
       "q": "Is Webflow good for SEO and AI engines?",
@@ -88,7 +88,7 @@
     },
     {
       "q": "How long and how much?",
-      "a": "The timeline is set after the 30-minute scoping call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT for a solopreneur, 6-to-12-page site at €{{prix.web.tpe.site.en}} for a small business, corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}} for an SME. The Webflow subscription is in your name and not included."
+      "a": "The timeline is set after the free 45-minute audit by video call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT for a solopreneur, 6-to-12-page site at €{{prix.web.tpe.site.en}} for a small business, corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}} for an SME. The Webflow subscription is in your name and not included."
     }
   ],
   "sections": [
@@ -150,9 +150,9 @@
           "emphasis": true
         },
         {
-          "value": "Fixé au cadrage",
-          "label_fr": "le délai suit le périmètre et l'arrivée de vos contenus, il est annoncé après l'appel de cadrage de 30 minutes",
-          "label_en": "the timeline follows scope and your content, set after the 30-minute scoping call",
+          "value": "Fixé après l'audit",
+          "label_fr": "le délai suit le périmètre et l'arrivée de vos contenus, il est annoncé après l'audit gratuit de 45 minutes en visio",
+          "label_en": "the timeline follows scope and your content, set after the free 45-minute audit by video call",
           "emphasis": false
         },
         {
@@ -449,8 +449,8 @@
       "kicker_en": "§ The grid",
       "h2_fr": "Combien coûte un site Webflow",
       "h2_en": "How much a Webflow site costs",
-      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, puis maintenance en abonnement. Ce que vous payez suit la taille du site, pas Webflow en lui-même. Pas de devis : un appel de cadrage de 30 minutes sert à choisir la grille.",
-      "lede_en": "Setup at a fixed price by the size of your business, then maintenance by subscription. What you pay follows the size of the site, not Webflow itself. No quote: a 30-minute scoping call is enough to pick the grid.",
+      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, puis maintenance en abonnement. Ce que vous payez suit la taille du site, pas Webflow en lui-même. Pas de devis : l'audit gratuit de 45 minutes en visio sert à choisir la grille.",
+      "lede_en": "Setup at a fixed price by the size of your business, then maintenance by subscription. What you pay follows the size of the site, not Webflow itself. No quote: the free 45-minute audit by video call is enough to pick the grid.",
       "tiers": [
         {
           "name_fr": "Solopreneur et micro-entreprise",
@@ -471,8 +471,8 @@
             "Your team trained to publish"
           ],
           "cta": {
-            "label_fr": "Cadrer mon site →",
-            "label_en": "Scope my site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=webflow&intent=solo",
             "variant": "ghost"
           }
@@ -522,8 +522,8 @@
             "In-depth scoping and acceptance testing"
           ],
           "cta": {
-            "label_fr": "Cadrer un site PME →",
-            "label_en": "Scope an SME site →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=webflow&intent=pme",
             "variant": "ghost"
           }
@@ -578,9 +578,9 @@
         },
         {
           "q_fr": "Webflow ou WordPress : lequel choisir ?",
-          "a_fr": "Webflow si la mise en page et la vitesse de mise en ligne passent avant, avec peu d'extensions à gérer. WordPress si vous avez besoin d'un écosystème d'extensions (réservation, adhésion, boutique) ou si votre équipe le maîtrise déjà. Les deux se relient à un CRM : la décision se prend sur vos besoins d'extensions et sur les habitudes de votre équipe, et nous la tranchons avec vous au cadrage.",
+          "a_fr": "Webflow si la mise en page et la vitesse de mise en ligne passent avant, avec peu d'extensions à gérer. WordPress si vous avez besoin d'un écosystème d'extensions (réservation, adhésion, boutique) ou si votre équipe le maîtrise déjà. Les deux se relient à un CRM : la décision se prend sur vos besoins d'extensions et sur les habitudes de votre équipe, et nous la tranchons avec vous à l'audit.",
           "q_en": "Webflow or WordPress: which one?",
-          "a_en": "Webflow if design and speed to launch come first, with few extensions to manage. WordPress if you need a wide ecosystem of extensions (booking, membership, shop) or if your team already masters it. Both connect to a CRM. We decide with you at scoping, based on who will run the site."
+          "a_en": "Webflow if design and speed to launch come first, with few extensions to manage. WordPress if you need a wide ecosystem of extensions (booking, membership, shop) or if your team already masters it. Both connect to a CRM. We decide with you at the audit, based on who will run the site."
         },
         {
           "q_fr": "Peut-on quitter Webflow plus tard ?",
@@ -596,9 +596,9 @@
         },
         {
           "q_fr": "Vous reprenez un site Webflow existant ?",
-          "a_fr": "Oui. Première étape : un état des lieux de la structure des collections, des redirections, du balisage, des formulaires et de la mesure. Le plus souvent, nous corrigeons l'existant sans refaire le design. La refonte n'est proposée que si la structure du site bloque votre équipe.",
+          "a_fr": "Oui. Première étape : un état des lieux de la structure des collections, des redirections, du balisage, des formulaires et de la mesure. Nous corrigeons d'abord l'existant, sans refaire le design. La refonte n'est proposée que si la structure du site bloque votre équipe.",
           "q_en": "Do you take over an existing Webflow site?",
-          "a_en": "Yes. We start with a technical review: collection structure, redirects, markup, forms, measurement. Most of the time we fix what exists without redoing the design. A rebuild is only proposed if the site's structure blocks your team."
+          "a_en": "Yes. We start with a technical review: collection structure, redirects, markup, forms, measurement. We fix what exists first, without redoing the design. A rebuild is only proposed if the site's structure blocks your team."
         },
         {
           "q_fr": "Webflow est-il bon pour le référencement et les moteurs IA ?",
@@ -608,9 +608,9 @@
         },
         {
           "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Nous annonçons le délai après l'appel de cadrage de 30 minutes, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT pour un solopreneur, site de 6 à 12 pages à {{prix.web.tpe.site}} € HT pour une TPE, site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT pour une PME. L'abonnement Webflow est à votre nom et n'est pas inclus.",
+          "a_fr": "Nous annonçons le délai après l'audit gratuit de 45 minutes en visio, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT pour un solopreneur, site de 6 à 12 pages à {{prix.web.tpe.site}} € HT pour une TPE, site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT pour une PME. L'abonnement Webflow est à votre nom et n'est pas inclus.",
           "q_en": "How long and how much?",
-          "a_en": "The timeline is set after the 30-minute scoping call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT for a solopreneur, 6-to-12-page site at €{{prix.web.tpe.site.en}} for a small business, corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}} for an SME. The Webflow subscription is in your name and not included."
+          "a_en": "The timeline is set after the free 45-minute audit by video call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT for a solopreneur, 6-to-12-page site at €{{prix.web.tpe.site.en}} for a small business, corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}} for an SME. The Webflow subscription is in your name and not included."
         }
       ]
     },
@@ -635,8 +635,8 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Cadrer un site Webflow →",
-          "label_en": "Scope a Webflow site →",
+          "label_fr": "Parler de mon site Webflow →",
+          "label_en": "Talk about my Webflow site →",
           "href": "/contact?offer=webflow&intent=cadrage",
           "variant": "ghost"
         }

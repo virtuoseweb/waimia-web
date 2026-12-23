@@ -7,7 +7,7 @@
   "description_en": "Claude Code for business: surfaces, 10 features, cost ($13 per active day per Anthropic), security, training and when to outsource the rollout.",
   "slug": "claude-code-entreprise",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-12-19T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "claude",
   "cluster": "claude",
   "tags": [
@@ -536,19 +536,19 @@
           "Free",
           "Non inclus",
           "0 $",
-          "Chat seulement. Pour essayer Claude Code, il faut au minimum Pro."
+          "Chat seulement. Claude Code commence à l'offre Pro ; une entreprise prend Team."
         ],
         [
           "Pro",
           "Inclus",
           "20 $ par mois, ou 17 $ par mois en annuel (200 $ par an)",
-          "Conditions grand public : l'entraînement sur vos échanges dépend d'un réglage de confidentialité, à couper pour un usage professionnel. Suffisant pour découvrir, vite limité en usage intensif."
+          "Conditions grand public : en Europe, elles excluent l'usage professionnel, et l'entraînement sur vos échanges dépend d'un réglage. Suffisant pour découvrir à titre personnel, vite limité en usage intensif."
         ],
         [
           "Max",
           "Inclus",
           "À partir de 100 $ par mois (5 ou 20 fois l'usage de Pro)",
-          "Usage quotidien intensif sur un poste individuel. Conditions grand public."
+          "Usage personnel intensif. Mêmes conditions que Pro."
         ],
         [
           "Team Standard",
@@ -580,19 +580,19 @@
           "Free",
           "Not included",
           "$0",
-          "Chat only. To try Claude Code you need at least Pro."
+          "Chat only. Claude Code starts with the Pro plan; a company takes Team."
         ],
         [
           "Pro",
           "Included",
           "$20 a month, or $17 a month billed annually ($200 a year)",
-          "Consumer terms: training on your exchanges depends on a privacy setting, which you should turn off for business use. Enough to explore, quickly limited for heavy use."
+          "Consumer terms: in Europe they exclude business use, and training on your exchanges depends on a setting. Enough to explore for yourself, quickly limited for heavy use."
         ],
         [
           "Max",
           "Included",
           "From $100 a month (5 or 20 times Pro usage)",
-          "Heavy daily use on an individual workstation. Consumer terms."
+          "Heavy personal use. Same terms as Pro."
         ],
         [
           "Team Standard",
@@ -823,8 +823,8 @@
       "h2_en": "Claude's changes, sorted for an SMB",
       "body_fr": "Claude Code, Cowork, offres et prix bougent chaque mois. Une lettre courte : ce qui a changé, ce que ça change pour vous, sources à l'appui.",
       "body_en": "Claude Code, Cowork, plans and prices move every month. A short letter: what changed, what it means for you, with sources.",
-      "hint_fr": "Désinscription en un clic.",
-      "hint_en": "Unsubscribe in one click."
+      "hint_fr": "Une fois par mois au plus. Désinscription en un clic.",
+      "hint_en": "Once a month at most. Unsubscribe in one click."
     },
     {
       "type": "related-cards-band",

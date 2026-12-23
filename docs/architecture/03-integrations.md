@@ -85,9 +85,9 @@ Orchestration **dans le dashboard Resend** (pas de code Astro). Triggers émis v
 
 #### Séquence C · `contact_submitted`
 
-- **Trigger** : `event.type === 'contact_submitted'` émis par `/api/contact`
-- **Step 1** · J+0 : confirmation client
-- **Step 2** · J+0 : alerte équipe Waimia (parallèle)
+- **Trigger** : `event.type === 'contact_submitted'` émis par `/api/contact`, seulement si la case de la lettre est cochée (sans accord, la personne n'entre dans aucune audience)
+- **Step 1** · J+0 : confirmation client (envoyée par la route, avec ou sans accord)
+- **Step 2** · J+0 : alerte équipe Waimia (parallèle, envoyée par la route, avec ou sans accord)
 - **Step 3** · J+2 : si pas répondu équipe → escalade
 
 ### 4. Custom Tracking Domain (Day 4 launch)

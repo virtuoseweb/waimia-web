@@ -8,11 +8,11 @@
       "typeVersion": 1,
       "position": [
         0,
-        -200
+        -320
       ],
       "parameters": {
-        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n",
-        "height": 180,
+        "content": "**Modèle non exécuté sur vos comptes.** À importer puis à adapter : identifiants, comptes, noms de colonnes, consignes. Aucun identifiant ni clé n'est fourni dans ce fichier. Waimia, waimia.com/ressources/templates-n8n\n\n**À remplacer** : les deux adresses de flux et l'adresse de la personne responsable. La mémoire des textes déjà envoyés ne sert qu'une fois le workflow publié : une exécution manuelle renvoie tout.\n\n**Claude** : identifiant Header Auth, en-tête x-api-key, valeur : votre clé API Anthropic.\n\n**Heure** : dans Settings, réglez Timezone sur Europe/Paris. L'import ne reprend pas ce réglage ; sans lui, n8n suit le fuseau de votre instance.",
+        "height": 380,
         "width": 460
       }
     },
@@ -34,7 +34,8 @@
               "triggerAtDay": [
                 1
               ],
-              "triggerAtHour": 7
+              "triggerAtHour": 7,
+              "triggerAtMinute": 0
             }
           ]
         }
@@ -92,7 +93,7 @@
       ],
       "parameters": {
         "mode": "runOnceForAllItems",
-        "jsCode": "const vus = $getWorkflowStaticData('global');\nvus.liens = vus.liens ?? [];\nconst nouveaux = [];\nfor (const it of $input.all()) {\n  const l = it.json.link;\n  if (l && !vus.liens.includes(l)) { vus.liens.push(l); nouveaux.push({ json: { titre: it.json.title, lien: l, extrait: String(it.json.contentSnippet ?? '').slice(0, 800) } }); }\n}\nvus.liens = vus.liens.slice(-2000);\nreturn nouveaux.length ? [{ json: { textes: nouveaux.map((n) => n.json) } }] : [];"
+        "jsCode": "// n8n garde les liens déjà envoyés d'une semaine à l'autre, une fois le workflow publié.\nconst dejaVus = $getWorkflowStaticData('global').liens ?? [];\nconst textes = [];\nfor (const { json: a } of $input.all()) {\n  if (!a.link || dejaVus.includes(a.link) || textes.some((t) => t.lien === a.link)) continue;\n  textes.push({ titre: a.title ?? 'Sans titre', lien: a.link, extrait: String(a.contentSnippet ?? '').slice(0, 800) });\n}\nreturn textes.length ? [{ json: { textes } }] : [];"
       }
     },
     {
@@ -124,9 +125,9 @@
         },
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-5', max_tokens: 1500, system: \"Tu prépares une fiche de veille réglementaire pour le responsable d'une PME. Pour chaque texte : titre, lien, résumé en deux phrases, extrait cité tel quel entre guillemets, et question à trancher. Tu ne décides jamais si le texte s'applique à l'entreprise : cette décision revient à la personne nommée. Tu ne cites que ce qui figure dans les données fournies. Présente le résultat en texte simple.\", messages: [{ role: 'user', content: JSON.stringify($json.textes) }] }) }}",
+        "jsonBody": "={{ JSON.stringify({ model: 'claude-sonnet-5-6', max_tokens: 16000, system: \"Tu prépares une fiche de veille réglementaire pour le responsable d'une PME. Pour chaque texte : titre, lien, résumé en deux phrases, extrait cité tel quel entre guillemets, et question à trancher. Tu ne décides jamais si le texte s'applique à l'entreprise : cette décision revient à la personne nommée. Tu ne cites que ce qui figure dans les données fournies. Présente le résultat en texte simple.\", messages: [{ role: 'user', content: JSON.stringify($json.textes) }] }) }}",
         "options": {
-          "timeout": 60000
+          "timeout": 300000
         }
       },
       "credentials": {
@@ -136,7 +137,22 @@
       },
       "retryOnFail": true,
       "maxTries": 2,
-      "waitBetweenTries": 5000
+      "waitBetweenTries": 5000,
+      "onError": "continueRegularOutput"
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000095",
+      "name": "Préparer l'e-mail",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1300,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Claude réfléchit parfois avant d'écrire : on garde les blocs de texte, jamais « le premier bloc ».\nconst rep = $input.item.json;\nconst texte = (rep.content ?? []).filter((b) => b.type === 'text').map((b) => b.text).join('').trim();\n// Une réponse coupée, refusée ou vide n'est jamais utilisée : motif dit pourquoi.\nlet motif = '';\nif (rep.error) motif = \"l'appel à Claude a échoué (détail dans l'exécution n8n)\";\nelse if (rep.stop_reason === 'max_tokens') motif = 'réponse coupée : augmentez max_tokens';\nelse if (rep.stop_reason === 'refusal') motif = 'Claude a refusé de répondre';\nelse if (rep.stop_reason !== 'end_turn') motif = 'réponse inachevée (' + (rep.stop_reason ?? 'raison inconnue') + ')';\nelse if (!texte) motif = 'réponse sans texte';\n\n// La liste des textes part toujours, même quand Claude n'a pas rendu ses fiches.\nconst { textes } = $('Écarter les textes déjà vus').item.json;\nconst liste = textes.map((t) => '- ' + t.titre + '\\n  ' + t.lien).join('\\n');\nreturn { json: { message: (motif ? 'Fiches non rédigées : ' + motif + '.' : texte) + '\\n\\nTextes parus :\\n' + liste } };"
+      }
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000053",
@@ -144,7 +160,7 @@
       "type": "n8n-nodes-base.gmail",
       "typeVersion": 2.1,
       "position": [
-        1300,
+        1560,
         200
       ],
       "parameters": {
@@ -152,13 +168,28 @@
         "operation": "send",
         "sendTo": "responsable@exemple.invalid",
         "subject": "Veille réglementaire de la semaine",
-        "message": "={{ $json.content[0].text }}",
+        "emailType": "text",
+        "message": "={{ $json.message }}",
         "options": {}
       },
       "credentials": {
         "gmailOAuth2": {
           "name": "Votre compte Gmail"
         }
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000096",
+      "name": "Retenir les textes envoyés",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1820,
+        200
+      ],
+      "parameters": {
+        "mode": "runOnceForAllItems",
+        "jsCode": "// Après l'envoi seulement : si l'e-mail n'est pas parti, les mêmes textes reviendront lundi prochain.\nconst memoire = $getWorkflowStaticData('global');\nconst envoyes = $('Écarter les textes déjà vus').first().json.textes.map((t) => t.lien);\nmemoire.liens = [...(memoire.liens ?? []), ...envoyes].slice(-2000);\nreturn $input.all();"
       }
     }
   ],
@@ -196,7 +227,7 @@
           {
             "node": "Réunir les flux",
             "type": "main",
-            "index": 0
+            "index": 1
           }
         ]
       ]
@@ -227,7 +258,29 @@
       "main": [
         [
           {
+            "node": "Préparer l'e-mail",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Préparer l'e-mail": {
+      "main": [
+        [
+          {
             "node": "Envoyer à la personne responsable",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Envoyer à la personne responsable": {
+      "main": [
+        [
+          {
+            "node": "Retenir les textes envoyés",
             "type": "main",
             "index": 0
           }
@@ -237,7 +290,8 @@
   },
   "pinData": {},
   "settings": {
-    "executionOrder": "v1"
+    "executionOrder": "v1",
+    "timezone": "Europe/Paris"
   },
   "tags": [],
   "meta": {

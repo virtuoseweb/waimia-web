@@ -297,20 +297,18 @@ const T = () => String(Date.now() - 60_000);
 const post = (url, body) =>
   new Request(`http://localhost${url}`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-forwarded-for': `10.0.0.${Math.floor(Math.random() * 250)}` }, body: JSON.stringify(body) });
 
-test('endpoints newsletter, contact, devis : honeypot = faux succès, rien au robot, [Suspect] à l’équipe pour contact et devis', async () => {
+test('endpoints newsletter, contact : champ piège ou envoi trop rapide, rien au robot ; [Suspect] à l’équipe pour contact, refus lisible pour la lettre', async () => {
   reset();
-  for (const name of ['newsletter', 'contact', 'devis']) {
+  for (const [name, status, ok] of [['newsletter', 400, false], ['contact', 200, true]]) {
     const { ALL } = await import(srcUrl(`pages/api/${name}.ts`));
-    const res = await ALL({ request: post(`/api/${name}`, { email: 'bot@example.com', website: 'http://spam', name: 'x', brief: 'y', slug: 'z' }) });
-    assert.equal(res.status, 200, name);
-    assert.deepEqual(await res.json(), { ok: true }, name);
-    const fast = await ALL({ request: post(`/api/${name}`, { email: 'bot@example.com', _t: String(Date.now() - 100), name: 'x', brief: 'y', slug: 'z' }) });
-    assert.equal(fast.status, 200, name);
-    assert.deepEqual(await fast.json(), { ok: true }, name);
+    for (const suspect of [{ website: 'http://spam' }, { _t: String(Date.now() - 100) }]) {
+      const res = await ALL({ request: post(`/api/${name}`, { email: 'bot@example.com', name: 'x', brief: 'y', slug: 'z', ...suspect }) });
+      assert.deepEqual([res.status, (await res.json()).ok], [status, ok], `${name}, ${Object.keys(suspect)}`);
+    }
   }
-  assert.equal(received.length, 4, 'deux alertes [Suspect] pour contact, deux pour devis, aucune pour la newsletter');
+  assert.equal(received.length, 2, 'deux alertes [Suspect] pour contact, aucune pour la newsletter');
   for (const r of received) {
-    assert.ok(/^\[Suspect\] (contact|devis) · bot@example\.com · /.test(r.body.subject), r.body.subject);
+    assert.ok(/^\[Suspect\] contact · bot@example\.com · /.test(r.body.subject), r.body.subject);
     assert.notEqual(r.body.to[0], 'bot@example.com', 'rien ne part chez le robot');
   }
 });
@@ -377,13 +375,42 @@ test('newsletter sans clé Resend : 503 honnête (plus de faux succès)', async 
   console.error = () => {};
   let res;
   try {
-    res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com' }) });
+    res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com', _t: T() }) });
   } finally {
     console.error = orig;
   }
   assert.equal(res.status, 503);
   assert.equal((await res.json()).code, 'email_not_configured');
   process.env.RESEND_API_KEY = 'test_key_factice';
+});
+
+test('newsletter sans clé MailerLite : 503 honnête, aucun e-mail de bienvenue, l’équipe prévenue, adresse masquée dans le journal', async (t) => {
+  reset();
+  const journal = [];
+  for (const m of ['warn', 'error']) t.mock.method(console, m, (...a) => journal.push(JSON.stringify(a)));
+  const { ALL } = await import(srcUrl('pages/api/newsletter.ts'));
+  const res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com', _t: T() }) });
+  assert.equal(res.status, 503);
+  assert.equal((await res.json()).code, 'newsletter_not_configured');
+  assert.equal(received.length, 1);
+  assert.notEqual(received[0].body.to[0], 'vrai@example.com', 'rien ne part chez le visiteur');
+  assert.match(received[0].body.html, /clé MailerLite absente/);
+  assert.match(journal.join(), /vra\*@example\.com/);
+  assert.doesNotMatch(journal.join(), /vrai@example\.com/);
+});
+
+test('contact et ressource, case cochée sans clé MailerLite : la demande arrive, l’équipe reçoit l’adresse à inscrire', async () => {
+  const { ALL } = await import(srcUrl('pages/api/contact.ts'));
+  const contact = async () => (await ALL({ request: post('/api/contact', { email: good.email, name: 'Claire Martin', brief: 'Un besoin réel.', phone: '06 12 34 56 78', newsletter: true, _t: T() }) })).status;
+  const livraison = async () => (await processLeadMagnet({ ...good, newsletter: true }, deps)).status;
+  for (const [origine, envoyer] of [['formulaire de contact', contact], ['ressource faux-guide', livraison]]) {
+    reset();
+    assert.equal(await envoyer(), 200, origine);
+    assert.equal(received.length, 3, `${origine} : visiteur, alerte interne, adresse à inscrire`);
+    const { subject, html } = received[2].body;
+    assert.match(subject, /^Lettre\s: à inscrire à la main · visiteur@example\.com$/);
+    for (const s of [origine, 'clé MailerLite absente', 'Claire']) assert.ok(html.includes(s), `${origine} : « ${s} » dans l'alerte`);
+  }
 });
 
 test('slug d’outil sans result : 400 invalid_result, rien envoyé, même avec headline et summary clients', async () => {
@@ -621,17 +648,17 @@ test('route de refus : seule `ALL` est exportée, GET et POST servis, OPTIONS 20
   delete process.env.RELANCE_SECRET;
 });
 
-test('page de refus : « Rien d’autre » retiré, lettre mensuelle indépendante, version EN selon lang', async () => {
+test('page de refus : « Rien d’autre » retiré, lettre de Waimia indépendante, version EN selon lang', async () => {
   reset();
   process.env.RELANCE_SECRET = SECRET;
   const sig = signRelanceId('fake-id');
   const fr = await (await refusReq(`id=fake-id&sig=${sig}`)).text();
   assert.ok(!fr.includes('Rien d'), 'plus de « Rien d’autre ne vous sera envoyé »');
-  assert.ok(fr.includes('La lettre mensuelle, si vous l&#39;avez demandée') || fr.includes("La lettre mensuelle, si vous l'avez demandée, reste indépendante."));
+  assert.ok(fr.includes('La lettre de Waimia, si vous l&#39;avez demandée') || fr.includes("La lettre de Waimia, si vous l'avez demandée, reste indépendante."));
   const en = await refusReq(`id=fake-id&sig=${sig}&lang=en`);
   const enHtml = await en.text();
   assert.match(enHtml, /<html lang="en">/);
-  assert.match(enHtml, /monthly newsletter, if you asked for it, is independent/);
+  assert.match(enHtml, /Waimia newsletter, if you asked for it, is independent/);
   const enGet = await (await refusGet(`id=fake-id&sig=${sig}&lang=en`)).text();
   assert.match(enGet, /name="lang" value="en"/, 'la langue survit au bouton de confirmation');
   // Le lien de refus porte lang=en seulement pour une demande en anglais.
@@ -657,7 +684,7 @@ test('page de ressource : la promesse de relance J+3 n’est affichée que si la
   for (const lang of ['fr', 'en']) {
     const t = afterSubmitLead(lang);
     assert.doesNotMatch(t, /trois jours|three days|refus|opt-out|decline/, `inactif ${lang} : aucune promesse`);
-    assert.match(t, lang === 'fr' ? /lettre mensuelle/ : /monthly newsletter/, 'la mention de la lettre reste');
+    assert.match(t, lang === 'fr' ? /lettre de Waimia/ : /Waimia newsletter/, 'la mention de la lettre reste');
   }
   // Câblage : le gabarit n'a plus de texte de relance en dur et passe par la fonction.
   const tpl = readFileSync(join(ROOT, 'src/components/templates/LeadMagnetLanding.astro'), 'utf8');
@@ -762,8 +789,8 @@ test('garde : aucun texte fixe lié à une ressource ne compte les e-mails (il i
     'A single email, no mailing list', 'One email: the PDF.', 'A one-off email, no newsletter sign-up', 'It triggers a single message.', 'No other email follows', 'No email sequence',
   ]) assert.ok(compteEnvois(t), `la garde ne voit pas : ${t}`);
   for (const t of [
-    'Envoyé par e-mail, sans inscription à une liste', 'Le PDF par e-mail. La lettre mensuelle seulement si vous cochez la case.', 'un envoi par mois, désinscription en un clic',
-    'Sent by email, no mailing list', 'The PDF is sent by email only, as an attachment.', 'one email a month, unsubscribe in one click',
+    'Envoyé par e-mail, sans inscription à une liste', 'Le PDF par e-mail. La lettre de Waimia seulement si vous cochez la case.', 'une fois par mois au plus, désinscription en un clic',
+    'Sent by email, no mailing list', 'The PDF is sent by email only, as an attachment.', 'once a month at most, unsubscribe in one click',
   ]) assert.equal(compteEnvois(t), null, `la garde accuse à tort : ${t}`);
 
   const lu = [];
@@ -806,7 +833,7 @@ const depuis = (paquet) => createRequire(realpathSync(join(ROOT, 'node_modules',
 const { transform } = depuis('astro')('@astrojs/compiler');
 const { JSDOM } = depuis('@4hse/astro-llms-txt')('jsdom');
 const compiles = new Map();
-for (const p of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'components/ui/atoms/FormGuard', 'components/ui/atoms/Kicker']) {
+for (const p of ['components/ui/organisms/conversion/LeadCapture', 'components/sections/CtaFormInline', 'sections/lead-capture-band/Component', 'components/ui/atoms/FormGuard', 'components/ui/atoms/Kicker']) {
   const filename = join(ROOT, 'src', `${p}.astro`);
   const { code } = await transform(readFileSync(filename, 'utf8'), { filename, compact: true, internalURL: 'astro/compiler-runtime', resolvePath: async (s) => s });
   compiles.set(pathToFileURL(filename).href, code);
@@ -819,6 +846,7 @@ registerHooks({
 });
 const { default: LeadCapture } = await import(srcUrl('components/ui/organisms/conversion/LeadCapture.astro'));
 const { default: CtaFormInline } = await import(srcUrl('components/sections/CtaFormInline.astro'));
+const { default: LeadCaptureBand } = await import(srcUrl('sections/lead-capture-band/Component.astro'));
 const conteneur = await experimental_AstroContainer.create();
 
 const ressource = 'charte-ia-entreprise';
@@ -1055,4 +1083,49 @@ test('garde : une section annonce le nombre de pages du PDF joint, et son titre 
   }
   assert.ok(comptees >= 40 && titres.size >= 60, `garde devenue creuse : ${comptees} nombres de pages, ${titres.size} titres`);
   assert.deepEqual(fautes, [], 'Le texte de la section doit décrire la ressource de son `lead_magnet`');
+});
+
+// ───── La charte : le PDF envoyé est vierge, la version à faire signer est le fichier Word ─────
+/** Phrase qui dit la charte à signer sans dire qu'elle se complète d'abord ; null s'il n'y en a pas. « Signer
+ * avec un prestataire » et « sign-up » parlent d'autre chose. */
+const SIGNER = /\bsign(?:er|ez|ed|ing)?(?![\w-]| avec\b| with\b)/i;
+const vierge = (t) => plat(t.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')).split(/(?<=[.!?])\s+/).find((p) => SIGNER.test(p) && !/compléter|complete|adapt/i.test(p)) ?? null;
+
+test('charte : le PDF n’est jamais dit prêt à signer ; la page et l’e-mail nomment la version Word à compléter', async () => {
+  for (const t of ['Recevez la charte en PDF, prête à faire signer', 'Le modèle complet en neuf articles, mis en page pour être imprimé et signé', 'A template each user can sign']) assert.ok(vierge(t), `la garde ne voit pas : ${t}`);
+  for (const t of ["Vos règles d'usage, à adapter et à faire signer.", 'Avant de signer avec qui que ce soit', 'Sent by email, no newsletter sign-up']) assert.equal(vierge(t), null, `la garde accuse à tort : ${t}`);
+
+  // 1. Textes : la copie partagée, les sections qui posent le formulaire de la charte, les cartes vers sa page.
+  const lu = [['src/data/conversion.ts', LEAD_CAPTURE_COPY[ressource]], ...sectionsDeRessource().filter(([, o]) => o.lead_magnet === ressource)];
+  const sections = lu.length - 1;
+  for (const f of readdirSync(join(ROOT, 'src/content'), { recursive: true }).filter((f) => f.endsWith('.json'))) {
+    JSON.parse(readFileSync(join(ROOT, 'src/content', f), 'utf8'), (_, o) => (o?.href === LEAD_MAGNETS[ressource].path && lu.push([`src/content/${f}`, o]), o));
+  }
+  assert.ok(sections >= 20 && lu.length >= sections + 6, `découverte cassée : ${sections} sections, ${lu.length} textes`);
+  const page = readFileSync(join(ROOT, `src/pages${LEAD_MAGNETS[ressource].path}.astro`), 'utf8');
+  lu.push([`src/pages${LEAD_MAGNETS[ressource].path}.astro`, page]);
+  assert.deepEqual(lu.flatMap(([source, o]) => chaines(o).filter(vierge).map((t) => `${source} : ${t}`)), []);
+
+  // 2. La bande telle qu'elle est servie (formulaire et mention légale compris), puis l'e-mail de la vraie route.
+  const MOT = { fr: /à compléter puis à faire signer est le fichier Word/, en: /to complete and then have signed is the Word file/ };
+  const lire = (html) => new JSDOM(sansScript(html).replace(/<style[^]*?<\/style>/g, '')).window.document.body.textContent.replace(/\s+/g, ' ');
+  assert.match(page, MOT.fr, 'page du modèle');
+  for (const lang of ['fr', 'en']) {
+    const bande = lire(await rendre({ de: LeadCaptureBand, props: { lang, data: { type: 'lead-capture-band', lead_magnet: ressource } } }, true));
+    assert.equal(vierge(bande), null, `bande ${lang}`);
+    assert.match(bande, MOT[lang], `bande ${lang}`);
+    for (const summary of [undefined, [{ label: 'Entreprise', value: 'Atelier Durand' }]]) {
+      reset();
+      const r = await appeler(JSON.stringify({ ...good, slug: ressource, lang, summary }), 'application/json');
+      assert.equal(r.status, 200);
+      const email = lire(auVisiteur()[0].body.html);
+      assert.equal(vierge(email), null, `e-mail ${lang}`);
+      assert.match(email, MOT[lang], `e-mail ${lang}, champs personnalisés : ${Boolean(summary)}`);
+      assert.ok(email.includes(LEAD_MAGNETS[ressource].path), `e-mail ${lang} : lien vers la page du modèle`);
+    }
+  }
+  // Une ressource sans version Word ne dit rien de tel.
+  reset();
+  await processLeadMagnet(good, deps);
+  assert.doesNotMatch(auVisiteur()[0].body.html, /Word/);
 });
