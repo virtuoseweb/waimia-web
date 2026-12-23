@@ -24,7 +24,7 @@ source: "Copie du fichier R1-decisions.md du dossier Drive du pack (1XvlqqYpapqe
 | D14 | Menu « Offres » | en attente | variante légère |
 | D15 | Étape 3 de la fusion (301 VirtuoseWeb) | en attente de la PR #200 | dès la fusion |
 | D16 | Bibliothèque de composants | **tranchée** : tout garder, marquer « catalogue » | - |
-| D17 | Page application mobile | en attente | si le service est vendu |
+| D17 | Page application mobile | **condition remplie, relevé du 22/12/2026** : le site vend l'offre à 16 900 € HT sur quatre pages (`/services/sur-mesure-headless`, `/services/mvp-saas`, `/services/lovable`, `/tarifs/marketing-digital`). Page `/services/application-mobile` inscrite en 1.4 de `32-strategie.md`, sans client ni référence. Décision de l'orchestrateur, réversible, que Simon n'a pas prononcée (`29-goal-excellence-pages.md` §16) | si le service est vendu |
 | D18 | Axe data et BI | en attente | non |
 | D19 | Avis et tarifs des outils intégrés | en attente | oui, 6 au printemps |
 | D20 | Liste des outils réellement branchés | **à fournir** | - |
