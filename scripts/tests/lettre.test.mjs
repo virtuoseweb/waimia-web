@@ -104,11 +104,13 @@ async function lireJournal(action) {
   }
 }
 
-/** Seconde alerte à l'équipe : elle suffit pour inscrire la personne à la main. */
+/** Seconde alerte à l'équipe : elle suffit pour inscrire la personne à la main, sauf une adresse que MailerLite refuse. */
 function verifierAlerteLettre(nom, alerte, { adresse, prenom = 'non donné', origine, motif }) {
-  assert.ok(alerte, `${nom} : l'équipe doit recevoir l'adresse à inscrire`);
+  assert.ok(alerte, `${nom} : l'équipe doit recevoir l'adresse`);
   assert.deepEqual(alerte.to, [EQUIPE], nom);
-  assert.match(alerte.subject, /^Lettre\s: à inscrire à la main/, nom);
+  const [sujet, consigne] = nom in REFUS ? [/^Lettre\s: adresse refusée/, /ne pas la réinscrire sans réponse/] : [/^Lettre\s: à inscrire à la main/, /À ajouter à la main/];
+  assert.match(alerte.subject, sujet, nom);
+  assert.match(texte(alerte.html), consigne, nom);
   const lignes = Object.fromEntries([...new JSDOM(alerte.html).window.document.querySelectorAll('tr')].map((l) => [...l.cells].map((c) => c.textContent)));
   assert.deepEqual([lignes.Adresse, lignes['Prénom'], lignes.Origine], [adresse, prenom, origine], nom);
   assert.match(lignes.Motif, motif, nom);
@@ -191,7 +193,7 @@ test('contact : seul l’échec de l’alerte interne est annoncé ; un accusé 
   const refuser = (adresse) => (init) => (JSON.parse(init.body).to[0] === adresse ? boom() : envoye());
   resend = refuser('prospect@example.com');
   const accuse = await lireJournal(() => appeler(routeContact, demande()));
-  assert.deepEqual([accuse.reponse.status, await accuse.reponse.json()], [200, { ok: true, redirect: '/bienvenue/contact' }], 'accusé refusé, demande reçue');
+  assert.deepEqual([accuse.reponse.status, await accuse.reponse.json()], [200, { ok: true, message: PHRASES.fr.contactRecu }], 'accusé refusé, demande reçue : la page de remerciement, qui annonce un e-mail, ne s’ouvre pas');
   assert.match(accuse.journal, /accusé non envoyé/);
 
   resend = refuser(EQUIPE);
@@ -226,6 +228,44 @@ test('tout formulaire qui appelle /api/contact porte la case : facultative, déc
     assert.deepEqual([box.checked, box.required, box.disabled, box.tabIndex], [false, false, false, 0], `${nom} : décochée, facultative, atteinte au clavier`);
     assert.deepEqual([...box.labels].map((l) => l.textContent.trim()), [LETTRE[lang]], `${nom} : étiquette liée`);
   }
+});
+
+test('formulaires : sans script, le navigateur exige une adresse bien écrite ; avec, nos messages nomment le champ', () => {
+  for (const { nom, html } of formulaires) {
+    const ouvrir = (scripts) => new JSDOM(html, { url: 'https://waimia.com/', ...(scripts && { runScripts: 'dangerously' }) }).window.document.querySelector('form:has([name="email"])');
+    const brut = ouvrir(false);
+    assert.deepEqual([brut.noValidate, ouvrir(true).noValidate], [false, true], nom);
+    const email = brut.querySelector('[name="email"]');
+    for (const faux of ['', 'pas-une-adresse']) {
+      email.value = faux;
+      assert.equal(email.checkValidity(), false, `${nom} : « ${faux} » bloque l'envoi`);
+    }
+  }
+});
+
+test('contact : accusé refusé, le formulaire affiche la phrase du serveur et reste sur la page', { timeout: 30_000 }, async () => {
+  const { nom, html } = formulairesContact.find((f) => f.nom.includes('organisms/conversion'));
+  let fini;
+  const lue = new Promise((ok) => (fini = ok));
+  const { document } = new JSDOM(html, {
+    url: 'https://waimia.com/',
+    runScripts: 'dangerously',
+    beforeParse: (fenetre) => void (fenetre.fetch = async () => (setTimeout(fini, 20), Response.json({ ok: true, message: PHRASES.fr.contactRecu }))),
+  }).window;
+  const { _t, email, name, phone, brief } = demande();
+  for (const [champ, valeur] of Object.entries({ _t, email, name, phone, brief })) document.querySelector(`[name="${champ}"]`).value = valeur;
+  const bouton = document.querySelector('[type="submit"]');
+  bouton.click();
+  await lue;
+  const statut = document.querySelector('[data-contact-status]');
+  assert.deepEqual([statut.hidden, statut.textContent, bouton.disabled], [false, PHRASES.fr.contactRecu, true], nom);
+});
+
+test('contact et lettre : une espace dans le champ piège ne perd pas la demande', async () => {
+  await verifierDemande(await appeler(routeContact, { ...demande(), website: ' ' }), 'contact');
+  appels = [];
+  assert.equal((await appeler(routeNewsletter, inscription({ website: ' ' }))).status, 200);
+  assert.equal(abonnes().length, 1);
 });
 
 test('formulaire de contact envoyé par son script : la case décide, et elle seule', { timeout: 30_000 }, async () => {
@@ -299,16 +339,27 @@ const inscription = (champs = {}) => ({ email: ABONNE, lang: 'fr', website: '', 
 const RESSOURCE = 'charte-ia-entreprise';
 const telechargement = (champs = {}) => ({ email: ABONNE, slug: RESSOURCE, lang: 'fr', website: '', _t: T(), ...champs });
 
-test('/api/newsletter : MailerLite en panne, la personne lit de réessayer et aucun e-mail ne part', async () => {
-  for (const [nom, [reponse]] of Object.entries(PANNES)) {
+test('/api/newsletter : MailerLite en panne, la personne lit de réessayer, l’équipe reçoit l’adresse et le motif', async () => {
+  for (const [nom, [reponse, motif]] of Object.entries(PANNES)) {
     for (const lang of LANGUES) {
       appels = [];
       mailerlite = reponse;
       const r = await appeler(routeNewsletter, inscription({ lang }));
       assert.deepEqual([r.status, await r.json()], [502, { ok: false, code: 'subscription_failed', error: PHRASES[lang].panne }], `${nom}, ${lang}`);
-      assert.deepEqual([emails(), audience()], [[], []], `${nom} : ni « Vous êtes inscrit·e », ni audience, ni alerte`);
+      assert.deepEqual([emails().length, audience().length], [1, 0], `${nom} : l'alerte à l'équipe, ni « Vous êtes inscrit·e », ni audience`);
+      verifierAlerteLettre(nom, emails()[0], { adresse: ABONNE, origine: 'formulaire de la lettre', motif });
     }
   }
+});
+
+test('/api/newsletter : champ piège rempli ou envoi en moins de 2 s, personne n’est inscrit et la phrase propose de réessayer', async () => {
+  for (const suspecte of [{ website: 'http://spam.example' }, { _t: String(Date.now()) }]) {
+    for (const lang of LANGUES) {
+      const r = await appeler(routeNewsletter, inscription({ lang, ...suspecte }));
+      assert.deepEqual([r.status, await r.json()], [400, { ok: false, code: 'subscription_failed', error: PHRASES[lang].panne }], `${Object.keys(suspecte)}, ${lang}`);
+    }
+  }
+  assert.deepEqual(appels, []);
 });
 
 test('/api/newsletter : adresse que MailerLite n’accepte pas, phrase neutre à l’écran, motif à l’équipe seulement', async () => {
@@ -407,7 +458,7 @@ test('/api/lead-magnet : fichier livré, audience Resend en panne, personne ne l
   }
 });
 
-test('alerte « à inscrire à la main » en panne : la réponse au visiteur ne change pas, le journal le dit', async () => {
+test('alerte de la lettre en panne : la réponse au visiteur ne change pas, le journal le dit', async () => {
   for (const [nom, route, corps, attendu] of [
     ['contact', routeContact, { ...demande(), newsletter: true }, [200, true]],
     ['ressource', routeLeadMagnet, telechargement({ newsletter: true }), [200, true]],
@@ -417,7 +468,7 @@ test('alerte « à inscrire à la main » en panne : la réponse au visiteur ne 
     resend = (init, chemin) => (chemin === '/emails' && JSON.parse(init.body).subject.startsWith('Lettre') ? boom() : envoye());
     const { reponse, journal } = await lireJournal(() => appeler(route, corps));
     assert.deepEqual([reponse.status, (await reponse.json()).ok], attendu, nom);
-    assert.match(journal, /alerte « à inscrire à la main » non envoyée/, nom);
+    assert.match(journal, /\[lettre\] alerte à l'équipe non envoyée/, nom);
   }
 });
 

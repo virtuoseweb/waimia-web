@@ -5,6 +5,7 @@
  * Deux signaux, tous deux traités par un FAUX SUCCÈS (le robot ne sait pas qu'il est repéré ;
  * aucun e-mail au visiteur, aucune lecture de fichier, aucun abonnement). La demande n'est pas
  * jetée pour autant : `src/lib/suspect-alert.ts` la transmet à l'équipe, marquée « [Suspect] ».
+ * Exception, la lettre (/api/newsletter) : elle répond que rien n'est enregistré, sans alerter l'équipe.
  *  1. `website` : champ piège caché hors écran. Un humain ne le voit pas, un robot le remplit.
  *  2. `_t` : horodatage (ms epoch) posé par le JS de la page au chargement. Une soumission moins
  *     de MIN_FILL_MS après ce moment est un robot. Champ absent ou illisible : la demande est

@@ -1,7 +1,8 @@
 /**
- * Alerte interne « Lettre : à inscrire à la main ». Une personne a demandé la lettre et MailerLite ne
- * l'a pas enregistrée : l'équipe l'ajoute elle-même. L'échec de cette alerte se lit dans le journal,
- * il ne fait jamais échouer la demande qui l'a déclenchée.
+ * Alerte interne de la lettre : MailerLite n'a pas enregistré une adresse. En panne, l'équipe l'ajoute
+ * elle-même. Refusée (ancien désabonné, adresse rejetée), elle ne la réinscrit pas d'office : n'importe
+ * qui peut saisir l'adresse d'une autre personne. L'échec de cette alerte se lit dans le journal, il ne
+ * fait jamais échouer la demande qui l'a déclenchée.
  */
 import { sendEmail, EMAIL_INTERNAL_TO } from "./resend";
 import { escapeHtml } from "./emails/_layout";
@@ -14,9 +15,23 @@ interface LettreAlert {
   origin: string;
   /** Motif rendu par `upsertSubscriber`. */
   reason?: string;
+  /** MailerLite ne veut pas de cette adresse (voir `UpsertResult.refused`). */
+  refused?: boolean;
 }
 
-export async function sendLettreAlert({ email, firstName, origin, reason = "motif inconnu" }: LettreAlert): Promise<void> {
+const COPY = {
+  down: {
+    subject: "Lettre : à inscrire à la main",
+    body: "<strong>Cette personne a demandé la lettre, MailerLite ne l'a pas enregistrée.</strong> À ajouter à la main au groupe de la lettre.",
+  },
+  refused: {
+    subject: "Lettre : adresse refusée, lui écrire d'abord",
+    body: "<strong>MailerLite refuse cette adresse : ne pas la réinscrire sans réponse de la personne.</strong> Elle s'est peut-être désinscrite, et quelqu'un d'autre a pu saisir son adresse.",
+  },
+} as const;
+
+export async function sendLettreAlert({ email, firstName, origin, reason = "motif inconnu", refused = false }: LettreAlert): Promise<void> {
+  const { subject, body } = refused ? COPY.refused : COPY.down;
   const rows = [
     ["Adresse", email],
     ["Prénom", firstName || "non donné"],
@@ -28,9 +43,9 @@ export async function sendLettreAlert({ email, firstName, origin, reason = "moti
   try {
     await sendEmail({
       to: EMAIL_INTERNAL_TO,
-      subject: `Lettre : à inscrire à la main · ${email}`,
+      subject: `${subject} · ${email}`,
       html: `<div style="font-family:Arial,sans-serif;font-size:14px;line-height:1.5;color:#1d1d1b">
-<p><strong>Cette personne a demandé la lettre, MailerLite ne l'a pas enregistrée.</strong> À ajouter à la main au groupe de la lettre.</p>
+<p>${body}</p>
 <table style="border-collapse:collapse">${rows}</table>
 </div>`,
       replyTo: email,
@@ -40,6 +55,6 @@ export async function sendLettreAlert({ email, firstName, origin, reason = "moti
       ],
     });
   } catch (err) {
-    console.error(`[lettre] alerte « à inscrire à la main » non envoyée (${origin}, ${maskEmail(email)})`, err);
+    console.error(`[lettre] alerte à l'équipe non envoyée (${origin}, ${maskEmail(email)})`, err);
   }
 }

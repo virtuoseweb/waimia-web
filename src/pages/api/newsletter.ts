@@ -2,7 +2,8 @@
  * API · POST /api/newsletter
  * Inscription à la lettre (MailerLite), puis e-mail de bienvenue et audience Resend. Rien n'est
  * confirmé, ni à l'écran ni par e-mail, tant que MailerLite n'a pas enregistré l'adresse.
- * Sans JavaScript, l'horodatage `_t` est vide : personne n'est inscrit, et la page le dit.
+ * Demande écartée par l'anti-robot, ou sans JavaScript (horodatage `_t` vide) : personne n'est inscrit,
+ * et la réponse le dit.
  */
 import type { APIRoute } from "astro";
 import { sendEmail, emitEvent, resendApiKey } from "../../lib/resend";
@@ -81,7 +82,6 @@ const NewsletterSchema = z.object({
   email: z.string().email(),
   firstName: z.string().trim().max(80).regex(FIRST_NAME).optional(),
   lang: z.enum(["fr", "en"]).optional().default("fr"),
-  website: z.string().optional(),
   /** Provenance tenue en mémoire par le navigateur (src/lib/lead-source.ts). */
   source: LeadSourceSchema,
 });
@@ -107,14 +107,15 @@ const handle = async (request: Request): Promise<Response> => {
     return Response.json({ ok: false, error: msg("invalid_body") }, { status: 400, headers: CORS_HEADERS });
   }
 
-  // Anti-robots (champ piège `website`, soumission trop rapide `_t`) : faux succès silencieux,
-  // AVANT toute validation, tout e-mail et tout appel externe.
-  if (isBotSubmission(rawPayload)) {
-    return Response.json({ ok: true }, { status: 200, headers: CORS_HEADERS });
-  }
+  // Anti-robots, AVANT toute validation, tout e-mail et tout appel externe. Personne n'est inscrit, et
+  // la réponse le dit : derrière une demande écartée il y a parfois une vraie personne, qui attendrait
+  // une lettre qui ne viendra pas.
   const rawLang: Lang = (rawPayload as Record<string, unknown> | null)?.lang === "en" ? "en" : "fr";
-  // Pas d'horodatage : robot qui écrit à la route, ou navigateur sans JavaScript. Ni inscription, ni
-  // faux succès : une vraie personne attendrait une lettre qui ne viendra pas.
+  // Champ piège `website` rempli (parfois par le navigateur), ou envoi en moins de 2 s : un nouvel essai peut passer.
+  if (isBotSubmission(rawPayload)) {
+    return Response.json({ ok: false, code: "subscription_failed", error: msg("subscription_failed", rawLang) }, { status: 400, headers: CORS_HEADERS });
+  }
+  // Pas d'horodatage : robot qui écrit à la route, ou navigateur sans JavaScript.
   if (!hasTiming(rawPayload)) {
     return Response.json({ ok: false, code: "not_saved", error: msg("not_saved", rawLang) }, { status: 400, headers: CORS_HEADERS });
   }
@@ -124,11 +125,7 @@ const handle = async (request: Request): Promise<Response> => {
     const key = parsed.error.issues[0].path[0] === "firstName" ? "invalid_first_name" : "invalid_email";
     return Response.json({ ok: false, error: msg(key, rawLang) }, { status: 400, headers: CORS_HEADERS });
   }
-  const { email, firstName, lang, website, source } = parsed.data;
-  // Honeypot : un bot a rempli le champ caché → faux succès silencieux
-  if (website) {
-    return Response.json({ ok: true }, { status: 200, headers: CORS_HEADERS });
-  }
+  const { email, firstName, lang, source } = parsed.data;
 
   // Pas de clé d'envoi : rien ne partirait. Réponse honnête, pas de faux succès, pas d'inscription.
   if (!resendApiKey()) {
@@ -142,20 +139,21 @@ const handle = async (request: Request): Promise<Response> => {
   try {
     // L'inscription d'abord (une adresse déjà inscrite est un succès) : l'e-mail de bienvenue l'affirme.
     const subscriber = await upsertSubscriber({ email, name: firstName, groups: ["114701253078942792"] });
-    if (subscriber.skipped) {
-      console.error("[api/newsletter] MAILERLITE_API_KEY absente : inscription non traitée");
-      return Response.json(
-        { ok: false, code: "newsletter_not_configured", error: msg("not_configured", lang) },
-        { status: 503, headers: CORS_HEADERS },
-      );
-    }
-    // Adresse que MailerLite n'accepte pas (ancien désabonné, adresse invalide) : réessayer n'y
-    // changerait rien. La phrase ne dit rien de l'adresse, l'équipe reçoit le motif.
-    if (subscriber.refused) {
-      await sendLettreAlert({ email, firstName, origin: "formulaire de la lettre", reason: subscriber.reason });
-      return Response.json({ ok: false, code: "not_saved", error: msg("not_saved", lang) }, { status: 422, headers: CORS_HEADERS });
-    }
+    // Non enregistrée : l'équipe reçoit toujours l'adresse et le motif, sans quoi une panne ne se
+    // verrait qu'à l'écran du visiteur.
     if (!subscriber.ok) {
+      await sendLettreAlert({ email, firstName, origin: "formulaire de la lettre", reason: subscriber.reason, refused: subscriber.refused });
+      if (subscriber.skipped) {
+        console.error("[api/newsletter] MAILERLITE_API_KEY absente : inscription non traitée");
+        return Response.json(
+          { ok: false, code: "newsletter_not_configured", error: msg("not_configured", lang) },
+          { status: 503, headers: CORS_HEADERS },
+        );
+      }
+      // Ancien désabonné, adresse invalide : réessayer n'y changerait rien. La phrase ne dit rien de l'adresse.
+      if (subscriber.refused) {
+        return Response.json({ ok: false, code: "not_saved", error: msg("not_saved", lang) }, { status: 422, headers: CORS_HEADERS });
+      }
       return Response.json(
         { ok: false, code: "subscription_failed", error: msg("subscription_failed", lang) },
         { status: 502, headers: CORS_HEADERS },

@@ -28,7 +28,7 @@ const uid = `${variant}-${Math.random().toString(36).slice(2, 8)}`;
     </>
   )}
   {/* `action` et `method` : sans JavaScript, l'adresse part à la route, jamais dans l'URL de la page. */}
-  <form class="nl-form" action="/api/newsletter" method="post" novalidate data-nl-form data-astro-reload>
+  <form class="nl-form" action="/api/newsletter" method="post" data-nl-form data-astro-reload>
     <FormGuard />
     <input type="hidden" name="lang" value={lang} />
     <div class="nl-row">
@@ -162,6 +162,8 @@ const uid = `${variant}-${Math.random().toString(36).slice(2, 8)}`;
     // Les formulaires de CtaFormInline portent aussi data-nl-form mais ont leur propre gestionnaire.
     if (form.dataset.nlBound || form.closest('.cta-form')) return;
     form.dataset.nlBound = '1';
+    // La validation du navigateur sert sans JavaScript ; ici, la nôtre nomme le champ à corriger.
+    form.noValidate = true;
 
     var section = form.closest('[data-nl-lang]');
     var lang = section ? section.dataset.nlLang : 'fr';

@@ -253,7 +253,7 @@ const listTitle = activeKind
           Notes longues, cas concrets, recettes pratiques. Désabonnement en 1 clic, RGPD-compliant.
         </p>
       </div>
-      <form class="hub-nl-form" method="POST" action="/api/newsletter" data-newsletter-form novalidate data-astro-reload>
+      <form class="hub-nl-form" method="POST" action="/api/newsletter" data-newsletter-form data-astro-reload>
         <FormGuard />
         <input type="hidden" name="lang" value={lang} />
         <label for="nl-email" class="sr-only">Email professionnel</label>
@@ -793,6 +793,8 @@ const listTitle = activeKind
   function bindForm(form) {
     if (form.dataset.nlBound) return;
     form.dataset.nlBound = '1';
+    // La validation du navigateur sert sans JavaScript ; ici, la nôtre nomme le champ à corriger.
+    form.noValidate = true;
 
     var langInput = form.querySelector('input[name="lang"]');
     var lang = langInput ? langInput.value : 'fr';

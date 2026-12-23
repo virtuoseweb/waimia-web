@@ -297,16 +297,14 @@ const T = () => String(Date.now() - 60_000);
 const post = (url, body) =>
   new Request(`http://localhost${url}`, { method: 'POST', headers: { 'content-type': 'application/json', 'x-forwarded-for': `10.0.0.${Math.floor(Math.random() * 250)}` }, body: JSON.stringify(body) });
 
-test('endpoints newsletter, contact : honeypot = faux succès, rien au robot, [Suspect] à l’équipe pour contact', async () => {
+test('endpoints newsletter, contact : champ piège ou envoi trop rapide, rien au robot ; [Suspect] à l’équipe pour contact, refus lisible pour la lettre', async () => {
   reset();
-  for (const name of ['newsletter', 'contact']) {
+  for (const [name, status, ok] of [['newsletter', 400, false], ['contact', 200, true]]) {
     const { ALL } = await import(srcUrl(`pages/api/${name}.ts`));
-    const res = await ALL({ request: post(`/api/${name}`, { email: 'bot@example.com', website: 'http://spam', name: 'x', brief: 'y', slug: 'z' }) });
-    assert.equal(res.status, 200, name);
-    assert.deepEqual(await res.json(), { ok: true }, name);
-    const fast = await ALL({ request: post(`/api/${name}`, { email: 'bot@example.com', _t: String(Date.now() - 100), name: 'x', brief: 'y', slug: 'z' }) });
-    assert.equal(fast.status, 200, name);
-    assert.deepEqual(await fast.json(), { ok: true }, name);
+    for (const suspect of [{ website: 'http://spam' }, { _t: String(Date.now() - 100) }]) {
+      const res = await ALL({ request: post(`/api/${name}`, { email: 'bot@example.com', name: 'x', brief: 'y', slug: 'z', ...suspect }) });
+      assert.deepEqual([res.status, (await res.json()).ok], [status, ok], `${name}, ${Object.keys(suspect)}`);
+    }
   }
   assert.equal(received.length, 2, 'deux alertes [Suspect] pour contact, aucune pour la newsletter');
   for (const r of received) {
@@ -386,7 +384,7 @@ test('newsletter sans clé Resend : 503 honnête (plus de faux succès)', async 
   process.env.RESEND_API_KEY = 'test_key_factice';
 });
 
-test('newsletter sans clé MailerLite : 503 honnête, aucun e-mail de bienvenue, adresse masquée dans le journal', async (t) => {
+test('newsletter sans clé MailerLite : 503 honnête, aucun e-mail de bienvenue, l’équipe prévenue, adresse masquée dans le journal', async (t) => {
   reset();
   const journal = [];
   for (const m of ['warn', 'error']) t.mock.method(console, m, (...a) => journal.push(JSON.stringify(a)));
@@ -394,7 +392,9 @@ test('newsletter sans clé MailerLite : 503 honnête, aucun e-mail de bienvenue,
   const res = await ALL({ request: post('/api/newsletter', { email: 'vrai@example.com', _t: T() }) });
   assert.equal(res.status, 503);
   assert.equal((await res.json()).code, 'newsletter_not_configured');
-  assert.equal(received.length, 0);
+  assert.equal(received.length, 1);
+  assert.notEqual(received[0].body.to[0], 'vrai@example.com', 'rien ne part chez le visiteur');
+  assert.match(received[0].body.html, /clé MailerLite absente/);
   assert.match(journal.join(), /vra\*@example\.com/);
   assert.doesNotMatch(journal.join(), /vrai@example\.com/);
 });

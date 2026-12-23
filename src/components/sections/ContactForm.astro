@@ -46,7 +46,7 @@ const details = data.details ?? [];
       )}
     </div>
 
-    <form class="contact-form__form" action={action} method="post" novalidate data-cf-form data-astro-reload>
+    <form class="contact-form__form" action={action} method="post" data-cf-form data-astro-reload>
       <FormGuard />
       <input type="hidden" name="lang" value={lang} />
       <div class="contact-form__field">
@@ -216,6 +216,8 @@ const details = data.details ?? [];
   function bind(form) {
     if (form.dataset.cfBound) return;
     form.dataset.cfBound = '1';
+    // La validation du navigateur sert sans JavaScript ; ici, la nôtre nomme le champ à corriger.
+    form.noValidate = true;
     var section = form.closest('[data-cf-lang]');
     var lang = section ? section.dataset.cfLang : 'fr';
     var name = form.querySelector('input[name="name"]');

@@ -88,7 +88,6 @@ const ContactSchema = z.object({
   offer: z.string().regex(/^[a-z0-9-]{1,60}$/).optional().or(z.literal("")),
   intent: z.string().regex(/^[a-z0-9-]{1,40}$/).optional().or(z.literal("")),
   lang: z.enum(["fr", "en"]).optional().default("fr"),
-  website: z.string().optional(),
   /** Provenance tenue en mémoire par le navigateur (src/lib/lead-source.ts). */
   source: LeadSourceSchema,
 });
@@ -136,7 +135,7 @@ const handle = async (request: Request): Promise<Response> => {
       { status: 400, headers: CORS_HEADERS },
     );
   }
-  const { email, lang, name, brief, phone, company, role, website, subject, besoin, budget, newsletter, offer, intent, source } = parsed.data;
+  const { email, lang, name, brief, phone, company, role, subject, besoin, budget, newsletter, offer, intent, source } = parsed.data;
   const optIn = Boolean(newsletter);
   const page = refererPath(request);
   const details = [
@@ -150,10 +149,6 @@ const handle = async (request: Request): Promise<Response> => {
     { label: "Lettre mensuelle", value: optIn ? "inscription demandée" : "non (ne pas ajouter à une liste)" },
     ...leadSourceRows(source, page),
   ];
-  // Honeypot : un bot a rempli le champ caché → faux succès silencieux
-  if (website) {
-    return Response.json({ ok: true }, { status: 200, headers: CORS_HEADERS });
-  }
   const firstName = name?.split(" ")[0] ?? undefined;
   try {
     // L'équipe d'abord : le visiteur ne reçoit un accusé que si sa demande est arrivée.
@@ -184,7 +179,9 @@ const handle = async (request: Request): Promise<Response> => {
         { status: 503, headers: CORS_HEADERS },
       );
     }
-    // L'équipe a la demande : un accusé refusé au visiteur ne la fait pas passer pour perdue.
+    // L'équipe a la demande : un accusé refusé au visiteur ne la fait pas passer pour perdue. La page de
+    // remerciement annonce cet accusé : sans lui, le visiteur lit une phrase exacte à la place.
+    let acknowledged = true;
     try {
       await sendEmail({
         to: email,
@@ -194,6 +191,7 @@ const handle = async (request: Request): Promise<Response> => {
         replyTo: EMAIL_INTERNAL_TO,
       });
     } catch (err) {
+      acknowledged = false;
       console.error(`[api/contact] accusé non envoyé au visiteur (${maskEmail(email)})`, err);
     }
     // Audience et lettre : UNIQUEMENT si la case a été cochée. La demande est déjà partie : un échec
@@ -212,10 +210,13 @@ const handle = async (request: Request): Promise<Response> => {
           groups: ["114701253078942792"],
         }),
       ]);
-      if (!subscriber.ok) await sendLettreAlert({ email, firstName, origin: "formulaire de contact", reason: subscriber.reason });
+      if (!subscriber.ok) await sendLettreAlert({ email, firstName, origin: "formulaire de contact", reason: subscriber.reason, refused: subscriber.refused });
     }
     console.log(JSON.stringify({ ts: new Date().toISOString(), action: "contact_submitted", ...leadSourceLog(source, page), ip, email: maskEmail(email) }));
-    return Response.json({ ok: true, redirect: "/bienvenue/contact" }, { status: 200, headers: CORS_HEADERS });
+    return Response.json(
+      acknowledged ? { ok: true, redirect: "/bienvenue/contact" } : { ok: true, message: msg("received", lang) },
+      { status: 200, headers: CORS_HEADERS },
+    );
   } catch (err) {
     console.error("[api/contact] error", err);
     return Response.json({ ok: false, error: msg("send_failed", lang) }, { status: 500, headers: CORS_HEADERS });

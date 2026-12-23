@@ -30,7 +30,6 @@ const id = (k: string) => `${idPrefix}-${k}`;
   name="contact"
   data-contact-form
   data-astro-reload
-  novalidate
 >
   <FormGuard />
   <input type="hidden" name="lang" value="fr" />
@@ -129,6 +128,8 @@ const id = (k: string) => `${idPrefix}-${k}`;
   function bind(form) {
     if (form.dataset.bound) return;
     form.dataset.bound = '1';
+    // La validation du navigateur sert sans JavaScript ; ici, la nôtre nomme le champ à corriger.
+    form.noValidate = true;
     var status = form.querySelector('[data-contact-status]');
     var btn = form.querySelector('[data-contact-submit]');
 
@@ -189,6 +190,13 @@ const id = (k: string) => `${idPrefix}-${k}`;
         var data = await res.json().catch(function () { return {}; });
         if (res.ok && data.ok) {
           window.wmTrack && window.wmTrack('contact_submitted');
+          // Accusé refusé : la page de remerciement annoncerait un e-mail qui ne viendra pas.
+          if (data.message) {
+            busy(false);
+            if (btn) btn.disabled = true;
+            showStatus('success', data.message);
+            return;
+          }
           showStatus('success', 'Demande envoyée. Redirection…');
           window.location.href = data.redirect || '/bienvenue/contact';
           return;

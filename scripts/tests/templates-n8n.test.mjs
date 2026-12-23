@@ -560,6 +560,13 @@ for (const [slug, { onglet, ligne, services, attendu, note, suivant }] of Object
     sain(reprise);
     assert.deepEqual([clients(reprise), notes(feuilles)], [['b', 'c'], [apres, apres, apres]]);
   });
+  test(`${slug} · Gmail refuse le premier brouillon : l'adresse à corriger est quand même signalée dans la feuille`, async () => {
+    const feuilles = lot({ b: { email: 'b.exemple.fr' } });
+    const r = await jouer(slug, { feuilles, ...services, panne: (_n, p) => (p.options?.sendTo ? 'Gmail indisponible' : undefined) });
+    assert.equal(r.erreurs.length, 1);
+    assert.deepEqual(clients(r), []);
+    assert.match(feuilles[onglet][1].probleme, /email/);
+  });
   const ecriture = (n, p) => n.type.endsWith('googleSheets') && p.operation === 'update';
   test(`${slug} · la feuille refuse une écriture, puis répond : aucun brouillon en double`, async () => {
     const feuilles = lot();

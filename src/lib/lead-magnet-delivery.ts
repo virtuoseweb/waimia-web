@@ -437,7 +437,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         upsertSubscriber({ email, name: firstName, fields: lastName ? { last_name: lastName } : undefined, groups: ["114701253078942792"] }),
       ]);
       subscribed = subscriber.ok;
-      if (!subscriber.ok) await sendLettreAlert({ email, firstName, origin: `ressource ${slug}`, reason: subscriber.reason });
+      if (!subscriber.ok) await sendLettreAlert({ email, firstName, origin: `ressource ${slug}`, reason: subscriber.reason, refused: subscriber.refused });
     }
     console.log(
       JSON.stringify({ ts: new Date().toISOString(), action: "lead_magnet_delivered", slug, ...leadSourceLog(source, deps.page), ip: deps.ip, email: maskEmail(email), files: attachments.length + (report ? 1 : 0), pdf: toolResult ? Boolean(report) : undefined }),
