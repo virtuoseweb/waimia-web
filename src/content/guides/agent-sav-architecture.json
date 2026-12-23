@@ -7,7 +7,7 @@
   "description_en": "Architecture of an AI customer service agent: channels, knowledge base, tools, human escalation, safeguards and measures, step by step.",
   "slug": "agent-sav-architecture",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-23",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "cluster": "agents",
@@ -364,12 +364,12 @@
       "heading_en": "Which safeguards should a customer service agent have?",
       "items": [
         {
-          "label_fr": "Périmètre : une liste écrite des sujets que l'agent traite (statut de commande, horaires, retours, questions produit) et de ceux qui partent à l'humain (litige, remboursement hors règle écrite, réclamation formelle).",
-          "label_en": "Scope: a written list of the topics the agent handles (order status, hours, returns, product questions) and those that go to a human (dispute, refund outside the written rule, formal complaint)."
+          "label_fr": "Périmètre : une liste écrite des sujets que l'agent traite (statut de commande, horaires, retours, questions produit) et de ceux qui partent à l'humain (litige, remboursement, réclamation formelle).",
+          "label_en": "Scope: a written list of the topics the agent handles (order status, hours, returns, product questions) and those that go to a human (dispute, refund, formal complaint)."
         },
         {
-          "label_fr": "Moindre privilège : l'agent consulte avant d'agir. Tant que vous n'avez pas relu ses conversations, toute action qui modifie quelque chose (annulation, remboursement) passe par une validation humaine. Anthropic recommande de limiter l'accès aux données et aux actions sensibles pour qu'une injection réussie fasse peu de dégâts.",
-          "label_en": "Least privilege: the agent looks before it acts. Until you have reviewed its conversations, any action that changes something (cancellation, refund) goes through human approval. Anthropic recommends limiting access to sensitive data and actions so that a successful injection does little damage."
+          "label_fr": "Moindre privilège : l'agent consulte avant d'agir. Tant que vous n'avez pas relu ses conversations, toute action qui modifie quelque chose (une annulation, par exemple) passe par une validation humaine ; le remboursement reste fait par votre équipe. Anthropic recommande de limiter l'accès aux données et aux actions sensibles pour qu'une injection réussie fasse peu de dégâts.",
+          "label_en": "Least privilege: the agent looks before it acts. Until you have reviewed its conversations, any action that changes something (a cancellation, for example) goes through human approval; your team issues the refunds. Anthropic recommends limiting access to sensitive data and actions so that a successful injection does little damage."
         },
         {
           "label_fr": "Refus : l'agent a le droit de répondre « je ne sais pas » et de transmettre. Il écarte les conseils juridiques ou médicaux, les sujets hors périmètre et les engagements qu'il n'est pas autorisé à prendre (remise, geste commercial, délai garanti), un point que le guide support d'Anthropic cite parmi ses garde-fous.",

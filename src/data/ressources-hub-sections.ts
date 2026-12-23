@@ -123,8 +123,8 @@ export const RESOURCE_VIEWS: Record<ResourceView, {
     label_en: 'Blog',
     h1_fr: 'Blog <i>IA</i> et automatisation en PME.',
     h1_en: 'Notes <i>slowly</i> from the field.',
-    lede_fr: 'Ce blog IA pour PME réunit nos notes de terrain, avec une newsletter mensuelle et jamais de promotion. Tout ce qu\'on aurait voulu lire avant de commencer un chantier. <a href="/ressources#newsletter" class="hub-inline-cta">S\'abonner à la newsletter →</a> <a href="/actualites" class="hub-inline-cta">Actualités →</a>',
-    lede_en: 'A monthly newsletter, never any promotion. Everything we wished we had read before starting a project. <a href="/ressources#newsletter" class="hub-inline-cta">Subscribe to the newsletter →</a>',
+    lede_fr: 'Ce blog IA pour PME réunit nos notes de terrain, avec une newsletter, une fois par mois au plus, et jamais de promotion. Tout ce qu\'on aurait voulu lire avant de commencer un chantier. <a href="/ressources#newsletter" class="hub-inline-cta">S\'abonner à la newsletter →</a> <a href="/actualites" class="hub-inline-cta">Actualités →</a>',
+    lede_en: 'A newsletter, once a month at most, never any promotion. Everything we wished we had read before starting a project. <a href="/ressources#newsletter" class="hub-inline-cta">Subscribe to the newsletter →</a>',
     collection_name_fr: 'Blog IA et automatisation pour PME : notes de terrain',
     collection_name_en: 'AI and automation blog for SMEs: field notes',
     collection_desc_fr: "Notes de terrain de Simon Beros sur l'IA et l'automatisation en PME : agents IA, n8n, Claude, CRM, pilotage. Méthodes, comparatifs, coûts datés et sourcés.",
@@ -276,7 +276,7 @@ const G9: Record<G9View, {
     intro_h2_fr: 'Un blog IA PME écrit depuis le terrain',
     intro_html_fr: `<p>Ce blog IA PME réunit les notes de terrain de Simon Beros sur l'intelligence artificielle et l'automatisation : agents IA, n8n, Claude, CRM, conformité. Chaque article est daté, signé et sourcé, avec les coûts et les limites quand ils comptent.</p>
 <p>On y trouve des tutoriels pas à pas, comme la <a href="/blog/automatiser-relance-devis-n8n">relance de devis avec n8n</a> ; des comparatifs d'offres, comme <a href="/blog/claude-chatgpt-mistral-offres-equipe">Claude Team, ChatGPT Business et Mistral Vibe Team</a> ; des grilles de lecture de textes, comme l'<a href="/blog/ai-act-pme-utilisatrice-ia">AI Act pour une PME qui utilise ChatGPT ou Claude</a> ; et des essais, comme le calcul entre développer un outil sur mesure et acheter un SaaS.</p>
-<p>Les articles se regroupent par thème, avec un guide pilier pour chacun. Les actualités de l'IA ont leur propre page, avec l'heure et les sources de chaque billet. Une <a href="#newsletter">newsletter mensuelle</a> reprend l'essentiel, sans promotion. Pour savoir ce qui s'applique à votre entreprise, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> part de vos tâches réelles.</p>`,
+<p>Les articles se regroupent par thème, avec un guide pilier pour chacun. Les actualités de l'IA ont leur propre page, avec l'heure et les sources de chaque billet. Une <a href="#newsletter">newsletter</a>, une fois par mois au plus, reprend l'essentiel, sans promotion. Pour savoir ce qui s'applique à votre entreprise, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> part de vos tâches réelles.</p>`,
     selection_kicker_fr: '§ La sélection',
     selection_kicker_en: '§ Editor’s picks',
     selection_h2_fr: 'Six articles à lire en premier',

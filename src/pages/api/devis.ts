@@ -74,7 +74,7 @@ const DevisSchema = z.object({
 
 const OFFERS: Record<string, string> = {
   "site-web-ia": "Site web IA-native (Astro+React 95% IA)",
-  "poc-mvp-sprint": "POC MVP Sprint · agent en prod en 4 sem",
+  "poc-mvp-sprint": "POC MVP Sprint",
   "audit-maturite-ia": "Audit de maturité IA · 10 jours fixes",
 };
 

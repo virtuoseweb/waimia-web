@@ -630,17 +630,17 @@ test('route de refus : seule `ALL` est exportée, GET et POST servis, OPTIONS 20
   delete process.env.RELANCE_SECRET;
 });
 
-test('page de refus : « Rien d’autre » retiré, lettre mensuelle indépendante, version EN selon lang', async () => {
+test('page de refus : « Rien d’autre » retiré, lettre de Waimia indépendante, version EN selon lang', async () => {
   reset();
   process.env.RELANCE_SECRET = SECRET;
   const sig = signRelanceId('fake-id');
   const fr = await (await refusReq(`id=fake-id&sig=${sig}`)).text();
   assert.ok(!fr.includes('Rien d'), 'plus de « Rien d’autre ne vous sera envoyé »');
-  assert.ok(fr.includes('La lettre mensuelle, si vous l&#39;avez demandée') || fr.includes("La lettre mensuelle, si vous l'avez demandée, reste indépendante."));
+  assert.ok(fr.includes('La lettre de Waimia, si vous l&#39;avez demandée') || fr.includes("La lettre de Waimia, si vous l'avez demandée, reste indépendante."));
   const en = await refusReq(`id=fake-id&sig=${sig}&lang=en`);
   const enHtml = await en.text();
   assert.match(enHtml, /<html lang="en">/);
-  assert.match(enHtml, /monthly newsletter, if you asked for it, is independent/);
+  assert.match(enHtml, /Waimia newsletter, if you asked for it, is independent/);
   const enGet = await (await refusGet(`id=fake-id&sig=${sig}&lang=en`)).text();
   assert.match(enGet, /name="lang" value="en"/, 'la langue survit au bouton de confirmation');
   // Le lien de refus porte lang=en seulement pour une demande en anglais.
@@ -666,7 +666,7 @@ test('page de ressource : la promesse de relance J+3 n’est affichée que si la
   for (const lang of ['fr', 'en']) {
     const t = afterSubmitLead(lang);
     assert.doesNotMatch(t, /trois jours|three days|refus|opt-out|decline/, `inactif ${lang} : aucune promesse`);
-    assert.match(t, lang === 'fr' ? /lettre mensuelle/ : /monthly newsletter/, 'la mention de la lettre reste');
+    assert.match(t, lang === 'fr' ? /lettre de Waimia/ : /Waimia newsletter/, 'la mention de la lettre reste');
   }
   // Câblage : le gabarit n'a plus de texte de relance en dur et passe par la fonction.
   const tpl = readFileSync(join(ROOT, 'src/components/templates/LeadMagnetLanding.astro'), 'utf8');
@@ -771,8 +771,8 @@ test('garde : aucun texte fixe lié à une ressource ne compte les e-mails (il i
     'A single email, no mailing list', 'One email: the PDF.', 'A one-off email, no newsletter sign-up', 'It triggers a single message.', 'No other email follows', 'No email sequence',
   ]) assert.ok(compteEnvois(t), `la garde ne voit pas : ${t}`);
   for (const t of [
-    'Envoyé par e-mail, sans inscription à une liste', 'Le PDF par e-mail. La lettre mensuelle seulement si vous cochez la case.', 'un envoi par mois, désinscription en un clic',
-    'Sent by email, no mailing list', 'The PDF is sent by email only, as an attachment.', 'one email a month, unsubscribe in one click',
+    'Envoyé par e-mail, sans inscription à une liste', 'Le PDF par e-mail. La lettre de Waimia seulement si vous cochez la case.', 'une fois par mois au plus, désinscription en un clic',
+    'Sent by email, no mailing list', 'The PDF is sent by email only, as an attachment.', 'once a month at most, unsubscribe in one click',
   ]) assert.equal(compteEnvois(t), null, `la garde accuse à tort : ${t}`);
 
   const lu = [];

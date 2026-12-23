@@ -6,7 +6,7 @@
   "description_en": "Automated quote follow-up for SMEs: email and SMS sequences triggered on pending quotes, all the way to signature. No quote left behind.",
   "slug": "relance-devis",
   "publishedAt": "2026-07-16T00:00:00.000Z",
-  "updatedAt": "2026-07-16T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "commercial",
   "tags": [
     "relance-devis",
@@ -28,7 +28,7 @@
     },
     {
       "q": "En quoi c'est différent d'une relance à la main ?",
-      "a": "À la main, le commercial relance seulement quand il y pense, débordé, il oublie la moitié des devis, et aucune trace ne dit lesquels. La séquence relance systématiquement, à la cadence qui convertit, sans oubli et sans harceler. La plupart des ventes se jouent dans les relances, pas au premier envoi. Une relance oubliée, c'est un devis signé chez le concurrent qui a rappelé."
+      "a": "À la main, le commercial relance seulement quand il y pense. Débordé, il oublie des devis, et aucune trace ne dit lesquels. La séquence relance systématiquement, à la cadence qui convertit, sans oubli et sans harceler. Une relance oubliée, c'est parfois un devis signé chez le concurrent qui a rappelé."
     },
     {
       "q": "Sur quels canaux part la relance ?",
@@ -54,7 +54,7 @@
     },
     {
       "q": "How is it different from a manual follow-up?",
-      "a": "By hand, the rep follows up only when they remember, overloaded, they forget half the quotes, and no trace says which. The sequence follows up systematically, at the cadence that converts, with no oversight and no hounding. Most sales happen in the follow-ups, not the first send. A forgotten follow-up is a quote signed with the competitor who called back."
+      "a": "By hand, the rep follows up only when they remember. Overloaded, they forget some quotes, and no trace says which. The sequence follows up systematically, at the cadence that converts, with no oversight and no hounding. A forgotten follow-up is sometimes a quote signed with the competitor who called back."
     },
     {
       "q": "Which channels does the follow-up run on?",
@@ -233,8 +233,8 @@
           "severity": "high",
           "title_fr": "La relance à la main oubliée",
           "title_en": "The forgotten manual follow-up",
-          "desc_fr": "Le commercial relance seulement quand il y pense. Débordé, il oublie la moitié des devis, et aucune trace ne dit lesquels attendent encore une réponse.",
-          "desc_en": "The rep follows up only when they remember. Overloaded, they forget half the quotes, and no trace says which still await a reply.",
+          "desc_fr": "Le commercial relance seulement quand il y pense. Débordé, il oublie des devis, et aucune trace ne dit lesquels attendent encore une réponse.",
+          "desc_en": "The rep follows up only when they remember. Overloaded, they forget some quotes, and no trace says which ones still await a reply.",
           "fix_fr": "Cadence systématique, sans oubli.",
           "fix_en": "Systematic cadence, no oversight."
         },
@@ -308,8 +308,8 @@
       "kicker_en": "§ Maturity",
       "h2_fr": "Les 6 niveaux d'une relance de devis",
       "h2_en": "The 6 levels of quote follow-up",
-      "lede_fr": "De l'absence de relance à la séquence multicanal qui s'affine seule, six paliers. La plupart des PME calent au deuxième : on relance de tête, entre deux chantiers. On situe votre niveau, puis on vous fait passer au cran supérieur.",
-      "lede_en": "From no follow-up to a multichannel sequence that sharpens itself, six tiers. Most SMEs get stuck at the second: following up from memory, between two jobs. We locate your level, then move you to the next tier.",
+      "lede_fr": "De l'absence de relance à la séquence multicanal qui s'affine seule, six paliers. Au deuxième, on relance de tête, entre deux chantiers. On situe votre niveau, puis on vous fait passer au cran supérieur.",
+      "lede_en": "From no follow-up to a multichannel sequence that sharpens itself, six tiers. At the second, you follow up from memory, between two jobs. We locate your level, then move you to the next tier.",
       "steps": [
         {
           "title_fr": "Pas de relance",
@@ -606,8 +606,8 @@
       "kicker_en": "§ After launch",
       "h2_fr": "La relance continue de s'affiner après le lancement",
       "h2_en": "Follow-up keeps sharpening after launch",
-      "lede_fr": "Une séquence qu'on lance n'est pas une séquence terminée. La plupart des relances automatiques tournent une fois puis s'éteignent. Ici, la relance de devis devient un actif : des rappels qui apprennent des réponses, une délivrabilité tenue à l'œil, un pilotage en direct et la main entière sur vos séquences.",
-      "lede_en": "A sequence you launch is not a finished sequence. Most automated follow-ups run once then fade. Here, quote follow-up becomes an asset: reminders that learn from replies, deliverability kept in check, live steering and full control of your sequences.",
+      "lede_fr": "Une séquence qu'on lance n'est pas une séquence terminée. Une relance automatique que personne ne suit finit par s'éteindre. Ici, la relance de devis devient un actif : des rappels qui apprennent des réponses, une délivrabilité tenue à l'œil, un pilotage en direct et la main entière sur vos séquences.",
+      "lede_en": "A sequence you launch is not a finished sequence. An automated follow-up nobody watches ends up fading out. Here, quote follow-up becomes an asset: reminders that learn from replies, deliverability kept in check, live steering and full control of your sequences.",
       "rows": [
         {
           "kicker_fr": "Après · 01",
@@ -862,8 +862,8 @@
         {
           "q_fr": "En quoi c'est différent d'une relance à la main ?",
           "q_en": "How is it different from a manual follow-up?",
-          "a_fr": "À la main, le commercial relance seulement quand il y pense, débordé, il oublie la moitié des devis, et aucune trace ne dit lesquels. La séquence relance systématiquement, à la cadence qui convertit, sans oubli et sans harceler. La plupart des ventes se jouent dans les relances, pas au premier envoi. Une relance oubliée, c'est un devis signé chez le concurrent qui a rappelé.",
-          "a_en": "By hand, the rep follows up only when they remember, overloaded, they forget half the quotes, and no trace says which. The sequence follows up systematically, at the cadence that converts, with no oversight and no hounding. Most sales happen in the follow-ups, not the first send. A forgotten follow-up is a quote signed with the competitor who called back."
+          "a_fr": "À la main, le commercial relance seulement quand il y pense. Débordé, il oublie des devis, et aucune trace ne dit lesquels. La séquence relance systématiquement, à la cadence qui convertit, sans oubli et sans harceler. Une relance oubliée, c'est parfois un devis signé chez le concurrent qui a rappelé.",
+          "a_en": "By hand, the rep follows up only when they remember. Overloaded, they forget some quotes, and no trace says which. The sequence follows up systematically, at the cadence that converts, with no oversight and no hounding. A forgotten follow-up is sometimes a quote signed with the competitor who called back."
         },
         {
           "q_fr": "Sur quels canaux part la relance ?",

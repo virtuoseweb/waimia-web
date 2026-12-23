@@ -8,7 +8,7 @@
   "description_en": "What AI handles in an accounting firm, what stays with the chartered accountant, professional secrecy, and the steps to start.",
   "slug": "finance-comptabilite",
   "publishedAt": "2026-10-05T00:00:00.000Z",
-  "updatedAt": "2026-11-11T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "automatisation",
   "tags": [
     "finance-comptabilite",
@@ -116,7 +116,7 @@
     },
     {
       "q": "Claude peut-il lire des factures fournisseurs ?",
-      "a": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu’à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d’image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande et faites approuver le paiement par une personne."
+      "a": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu’à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d’image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande, puis approuvez et payez vous-même."
     },
     {
       "q": "Combien coûte la lecture de 1 000 factures par l’API de Claude ?",
@@ -162,7 +162,7 @@
     },
     {
       "q": "Can Claude read supplier invoices?",
-      "a": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, and have a person approve the payment."
+      "a": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, then approve and pay yourself."
     },
     {
       "q": "How much does reading 1,000 invoices through Claude’s API cost?",
@@ -371,8 +371,8 @@
         {
           "title_fr": "Vérifier ce que le logiciel permet",
           "title_en": "Check what the software allows",
-          "body_fr": "Tout dépend de l’ouverture de votre logiciel comptable : import, export, API. C’est la première cause d’abandon d’un projet, donc nous la vérifions avant de promettre quoi que ce soit.",
-          "body_en": "Everything depends on how open your accounting software is: import, export, API. It is the first reason projects are dropped, so it is checked before promising anything.",
+          "body_fr": "Tout dépend de l’ouverture de votre logiciel comptable : import, export, API. Un logiciel fermé peut arrêter un projet, donc nous vérifions ce point avant de promettre quoi que ce soit.",
+          "body_en": "Everything depends on how open your accounting software is: import, export, API. A closed system can stop a project, so it is checked before promising anything.",
           "meta_fr": "Avant le devis",
           "meta_en": "Before the quote"
         },
@@ -432,14 +432,14 @@
       "avoid_items_fr": [
         "La validation des écritures et la signature des comptes",
         "Les déclarations fiscales et sociales",
-        "Un paiement émis sans validation",
+        "L’émission d’un paiement",
         "Les traitements inhabituels : provisions, litiges, opérations exceptionnelles",
         "Le conseil au dirigeant"
       ],
       "avoid_items_en": [
         "Approving entries and signing the accounts",
         "Tax and social filings",
-        "Issuing a payment without approval",
+        "Issuing a payment",
         "Unusual treatments: provisions, disputes, exceptional items",
         "Advice to the owner"
       ]
@@ -627,9 +627,9 @@
         },
         {
           "q_fr": "Claude peut-il lire des factures fournisseurs ?",
-          "a_fr": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu’à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d’image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande et faites approuver le paiement par une personne.",
+          "a_fr": "Oui, PDF compris : Anthropic accepte les PDF standards jusqu’à 32 Mo et 600 pages par requête, 100 pages seulement quand la fenêtre de contexte est inférieure à 1 million de jetons. La lecture d’image peut en revanche se tromper sur un scan de mauvaise qualité, pivoté ou très petit. Recalculez les totaux par un tableur ou du code, rapprochez du bon de commande, puis approuvez et payez vous-même.",
           "q_en": "Can Claude read supplier invoices?",
-          "a_en": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, and have a person approve the payment."
+          "a_en": "Yes, including PDFs: Anthropic accepts standard PDFs up to 32 MB, 100 pages per request under 1 million tokens of context. But image reading can go wrong on a poor-quality, rotated or very small scan. Recompute totals with a spreadsheet or code, match against the purchase order, then approve and pay yourself."
         },
         {
           "q_fr": "Combien coûte la lecture de 1 000 factures par l’API de Claude ?",

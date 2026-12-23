@@ -171,7 +171,7 @@
     },
     {
       "q": "Faut-il valider chaque facture à la main ?",
-      "a": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Le paiement reste approuvé par une personne dans tous les cas. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur."
+      "a": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Dans tous les cas, vous faites le paiement vous-même. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur."
     },
     {
       "q": "Logiciel du marché ou agent IA sur mesure ?",
@@ -209,7 +209,7 @@
     },
     {
       "q": "Must every invoice be approved by hand?",
-      "a": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. Payment stays approved by a person in all cases. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
+      "a": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. In every case, you make the payment yourself. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
     },
     {
       "q": "Off-the-shelf software or a custom AI agent?",
@@ -740,8 +740,8 @@
         {
           "q_fr": "Faut-il valider chaque facture à la main ?",
           "q_en": "Must every invoice be approved by hand?",
-          "a_fr": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Le paiement reste approuvé par une personne dans tous les cas. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur.",
-          "a_en": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. Payment stays approved by a person in all cases. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
+          "a_fr": "Non, mais deux seuils se règlent. Un seuil de confiance : sous lui, la facture part en relecture. Un seuil de montant : au-dessus, une seconde personne approuve. Dans tous les cas, vous faites le paiement vous-même. Fixez ces seuils à partir d'une mesure sur vos propres factures, pas d'un chiffre d'éditeur.",
+          "a_en": "No, but two thresholds are set. A confidence threshold: below it, the invoice goes to review. An amount threshold: above it, a second person approves. In every case, you make the payment yourself. These thresholds are set from a measurement on your own invoices, not from a vendor figure."
         },
         {
           "q_fr": "Logiciel du marché ou agent IA sur mesure ?",
