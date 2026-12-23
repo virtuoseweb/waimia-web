@@ -40,7 +40,7 @@ function resendApiUrl(): string {
     "https://api.resend.com"
   );
 }
-function resendApiKey(): string | undefined {
+export function resendApiKey(): string | undefined {
   return (import.meta.env.RESEND_API_KEY as string | undefined) || undefined;
 }
 

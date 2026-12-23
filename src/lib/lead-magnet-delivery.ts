@@ -45,7 +45,7 @@ import { computeLeadTool, type LeadToolPayload, type LeadToolResult } from "./le
 import { LeadToolPayloadSchema } from "./lead-tools/schema";
 import { LeadSourceSchema, leadAttribution, leadCanalTag, leadSourceLog, leadSourceRows } from "./lead-source";
 import { digestLeadTool, gmailComposeUrl, replyDraft } from "./lead-tools/digest";
-import { AUDIT_RDV_URL } from "./lead-tools/links";
+import { AUDIT_RDV_URL, CONTACT_MESSAGE_URL } from "./lead-tools/links";
 import { renderLeadToolPdf } from "./pdf";
 
 export const MSGS = {
@@ -334,6 +334,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         pageUrl,
         attachments: attachments.map((a) => ({ filename: a.filename, sizeBytes: a.sizeBytes })),
         lang,
+        note: magnet.note?.[lang],
         summary: isToolSlug ? undefined : summary,
         auditUrl: `${SITE.url}${AUDIT_BOOKING_HREF}`,
         ...(refus ? { refusUrl: refus } : {}),
@@ -345,6 +346,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
                 preview: digest.preview,
                 pdf: report ? { filename: report.filename, sizeBytes: report.sizeBytes, pages: digest.pages } : null,
                 bookingUrl: AUDIT_RDV_URL,
+                ...(toolResult?.tool === "diagnostic-maturite-ia" && toolResult.level.noAudit ? { contactUrl: CONTACT_MESSAGE_URL } : {}),
               },
             }
           : {}),
@@ -419,12 +421,14 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
 
     // 6. Audience et automatisations marketing : UNIQUEMENT si la case a été cochée. Le nom suit
     // l'adresse (personnalisation de la lettre) ; le téléphone ne quitte jamais l'alerte interne.
+    let subscribed = false;
     if (optIn) {
-      await Promise.all([
+      const [, subscriber] = await Promise.all([
         emitEvent("lead_magnet_downloaded", { email, firstName, slug, ...leadAttribution(source) }),
         // Groupe MailerLite « newsletter » (le même que /api/newsletter) : le consentement porte sur la lettre.
         upsertSubscriber({ email, name: firstName, fields: lastName ? { last_name: lastName } : undefined, groups: ["114701253078942792"] }),
       ]);
+      subscribed = subscriber.ok;
     }
     const maskedEmail = email.replace(/(?<=.{3}).(?=.*@)/g, "*");
     console.log(
@@ -437,7 +441,7 @@ export async function processLeadMagnet(rawPayload: unknown, deps: DeliveryDeps 
         delivered: true,
         slug,
         attached: hasFiles,
-        subscribed: optIn,
+        subscribed,
         relance: relanceId !== null,
         ...(toolResult
           ? {

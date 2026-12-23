@@ -1,9 +1,10 @@
 /**
  * API · POST /api/newsletter
- * Newsletter signup → welcome email + tag pour Resend Automations.
+ * Inscription à la lettre (MailerLite), puis e-mail de bienvenue et audience Resend. Rien n'est
+ * confirmé, ni à l'écran ni par e-mail, tant que MailerLite n'a pas enregistré l'adresse.
  */
 import type { APIRoute } from "astro";
-import { sendEmail, emitEvent } from "../../lib/resend";
+import { sendEmail, emitEvent, resendApiKey } from "../../lib/resend";
 import { upsertSubscriber } from "../../lib/mailerlite";
 import WelcomeNewsletter from "../../lib/emails/WelcomeNewsletter";
 import { z } from "zod";
@@ -34,6 +35,7 @@ const MSGS = {
     too_many_requests: "Trop de tentatives. Veuillez patienter.",
     invalid_body: "Corps de la requête invalide.",
     not_configured: `L'inscription est indisponible pour le moment. Écrivez-nous à ${SITE.email}.`,
+    subscription_failed: `Votre inscription n'a pas été enregistrée. Réessayez dans quelques minutes, ou écrivez-nous à ${SITE.email}.`,
   },
   en: {
     missing_email: "Missing or invalid email.",
@@ -44,6 +46,7 @@ const MSGS = {
     too_many_requests: "Too many attempts. Please wait.",
     invalid_body: "Invalid request body.",
     not_configured: `Signup is unavailable right now. Write to ${SITE.email}.`,
+    subscription_failed: `Your subscription was not saved. Try again in a few minutes, or write to ${SITE.email}.`,
   },
 } as const;
 
@@ -110,23 +113,38 @@ export const ALL: APIRoute = async ({ request }) => {
   }
   const { firstName } = rawPayload as Record<string, string>;
 
+  // Pas de clé d'envoi : rien ne partirait. Réponse honnête, pas de faux succès, pas d'inscription.
+  if (!resendApiKey()) {
+    console.error("[api/newsletter] RESEND_API_KEY absente : inscription non traitée");
+    return Response.json(
+      { ok: false, code: "email_not_configured", error: msg("not_configured", lang) },
+      { status: 503, headers: CORS_HEADERS },
+    );
+  }
+
   try {
-    const welcome = await sendEmail({
+    // L'inscription d'abord (une adresse déjà inscrite est un succès) : l'e-mail de bienvenue l'affirme.
+    const subscriber = await upsertSubscriber({ email, name: firstName, groups: ["114701253078942792"] });
+    if (subscriber.skipped) {
+      console.error("[api/newsletter] MAILERLITE_API_KEY absente : inscription non traitée");
+      return Response.json(
+        { ok: false, code: "newsletter_not_configured", error: msg("not_configured", lang) },
+        { status: 503, headers: CORS_HEADERS },
+      );
+    }
+    if (!subscriber.ok) {
+      return Response.json(
+        { ok: false, code: "subscription_failed", error: msg("subscription_failed", lang) },
+        { status: 502, headers: CORS_HEADERS },
+      );
+    }
+    await sendEmail({
       to: email,
       subject: "Bienvenue · Waimia",
       html: WelcomeNewsletter({ firstName }),
       tags: [{ name: "event", value: "newsletter_signup" }, leadCanalTag(source)],
     });
-    // Pas de clé d'envoi : rien n'est parti. Réponse honnête, pas de faux succès, pas d'inscription.
-    if (welcome.skipped) {
-      console.error("[api/newsletter] RESEND_API_KEY absente : inscription non traitée");
-      return Response.json(
-        { ok: false, code: "email_not_configured", error: msg("not_configured", lang) },
-        { status: 503, headers: CORS_HEADERS },
-      );
-    }
     await emitEvent("contact_submitted", { email, firstName, ...leadAttribution(source) });
-    await upsertSubscriber({ email, name: firstName, groups: ["114701253078942792"] });
     const maskedEmail = email.replace(/(?<=.{3}).(?=.*@)/g, "*");
     console.log(JSON.stringify({ ts: new Date().toISOString(), action: "newsletter_signup", ...leadSourceLog(source, refererPath(request)), ip, email: maskedEmail }));
     return Response.json({

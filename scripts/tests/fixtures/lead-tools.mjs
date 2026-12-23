@@ -7,9 +7,10 @@ const all = (v) => Object.fromEntries(ids.map((id) => [id, v]));
 
 export const DIAG = {
   faible: { tool: 'diagnostic-maturite-ia', answers: all(0) },
+  // Niveau 3, notes de 3 et 4 sur 6 : aucun point faible.
   moyen: { tool: 'diagnostic-maturite-ia', answers: { q1: 2, q2: 1, q3: 2, q4: 1, q5: 2, q6: 2, q7: 1, q8: 2, q9: 2, q10: 1 } },
   fort: { tool: 'diagnostic-maturite-ia', answers: all(3) },
-  // Niveau 2, point faible « Compétences » (seule dimension sans lien de ressource).
+  // Niveau 2, point faible « Compétences ».
   competences: { tool: 'diagnostic-maturite-ia', answers: { ...all(1), q5: 0, q6: 0 } },
   // q2 = 0 et q1 = 0 : la plus faible est « Données » (égalités tranchées dans l'ordre).
   // 10 réponses à 2 : toutes les dimensions au même niveau (4 sur 6), niveau intermédiaire.

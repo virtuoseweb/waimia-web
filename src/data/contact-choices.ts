@@ -34,5 +34,13 @@ const choixFerme = <T extends readonly { value: string }[]>(liste: T) =>
 export const BesoinSchema = choixFerme(CONTACT_BESOINS);
 export const BudgetSchema = choixFerme(CONTACT_BUDGETS);
 
+/** Case facultative de la lettre dans les formulaires de contact (`newsletter`), jamais cochée d'avance. */
+export const LETTRE_LABEL = {
+  fr: 'Je veux aussi recevoir la lettre de Waimia, une fois par mois au plus.',
+  en: 'I also want to receive the Waimia newsletter, once a month at most.',
+} as const;
+/** `true`, ou « on » d'un formulaire. Une valeur inattendue vaut un refus : la demande part quand même. */
+export const LettreSchema = z.union([z.boolean(), z.literal('on'), z.literal('true')]).optional().catch(undefined);
+
 export const libelleBesoin = (v?: string) => CONTACT_BESOINS.find((o) => o.value === v)?.label;
 export const libelleBudget = (v?: string) => CONTACT_BUDGETS.find((o) => o.value === v)?.label;

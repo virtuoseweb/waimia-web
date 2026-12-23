@@ -1,7 +1,7 @@
 // Calcul du diagnostic de maturité IA · fonction PURE (sans zod, sans DOM), importée par la
 // page (script de MaturityDiagnostic), par l'API (recalcul serveur), le PDF et les e-mails.
 // Barème, niveaux et libellés : src/data/diagnostic-maturite-ia.ts (source unique, rien en dur).
-import { dimensions, levels, MAX_SCORE, type DiagDimension, type DiagLevel } from '../../data/diagnostic-maturite-ia';
+import { dimensions, levels, MAX_SCORE, PRIORITY, WEAK_MAX, type DiagDimension, type DiagLevel } from '../../data/diagnostic-maturite-ia';
 
 export const DIAGNOSTIC_TOOL = 'diagnostic-maturite-ia' as const;
 
@@ -36,8 +36,10 @@ export interface DiagnosticResult {
   level: DiagLevel;
   levels: DiagLevel[];
   dims: DiagnosticDimensionResult[];
-  /** Dimension la plus faible (première en cas d'égalité, du socle vers le pilotage). */
-  weak: DiagnosticDimensionResult;
+  /** Point faible : la note la plus basse (première en cas d'égalité, du socle vers le pilotage), null au-dessus de WEAK_MAX. */
+  weak: DiagnosticDimensionResult | null;
+  /** Par quoi commencer, ou « rien ne bloque » (PRIORITY). */
+  order: string;
 }
 
 /** Ids des questions, dans l'ordre du questionnaire. */
@@ -68,9 +70,18 @@ export function computeDiagnostic(answers: DiagnosticAnswers): DiagnosticResult 
   });
   const level = levels.find((l) => total >= l.min && total <= l.max);
   if (!level) throw new Error(`diagnostic : aucun niveau pour le score ${total}`);
+  if (level.level === 1) {
+    dims.forEach((d, i) => {
+      const { adviceLevel1 } = dimensions[i];
+      if (adviceLevel1) { d.advice = adviceLevel1; d.link = null; }
+    });
+  }
   // Même règle qu'à l'écran depuis l'origine : tri stable, premier minimum dans l'ordre des dimensions.
-  const weak = dims.slice().sort((x, y) => x.score - y.score)[0];
+  const lowest = dims.slice().sort((x, y) => x.score - y.score)[0];
+  const weak = lowest.score <= WEAK_MAX ? lowest : null;
+  const tie = dims.some((d) => d !== lowest && d.score === lowest.score);
+  const order = weak ? `${level.level === 1 ? PRIORITY.level1 : PRIORITY.first}${tie ? ` ${PRIORITY.tie}` : ''}` : PRIORITY.none;
   const clean: DiagnosticAnswers = {};
   for (const id of DIAGNOSTIC_QUESTION_IDS) clean[id] = answers[id];
-  return { tool: DIAGNOSTIC_TOOL, answers: clean, total, max: MAX_SCORE, level, levels, dims, weak };
+  return { tool: DIAGNOSTIC_TOOL, answers: clean, total, max: MAX_SCORE, level, levels, dims, weak, order };
 }

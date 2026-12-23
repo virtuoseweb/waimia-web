@@ -20,6 +20,8 @@
 
 const apiKey = import.meta.env.MAILERLITE_API_KEY;
 const BASE = "https://connect.mailerlite.com/api";
+/** Au-delà, MailerLite est tenu pour en panne : un service muet ne retient jamais le formulaire. */
+const TIMEOUT_MS = 5000;
 
 export interface UpsertArgs {
   email: string;
@@ -56,6 +58,7 @@ export async function upsertSubscriber(
         Accept: "application/json",
       },
       body: JSON.stringify(body),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
     });
 
     if (!response.ok) {

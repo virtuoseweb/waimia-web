@@ -51,6 +51,7 @@
     "test:lead-magnet": "node --test scripts/tests/lead-magnet-delivery.test.mjs",
     "test:lead-source": "node --test scripts/tests/lead-source.test.mjs",
     "test:lead-tools": "node --test scripts/tests/lead-tools.test.mjs",
+    "test:lettre": "node --test scripts/tests/lettre.test.mjs",
     "gen:pdf-assets": "node scripts/gen-pdf-assets.mjs",
     "check:semantic": "node scripts/check-semantic-coherence.mjs",
     "check:board": "node scripts/check-board.mjs",
