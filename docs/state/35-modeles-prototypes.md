@@ -158,11 +158,11 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 ### 4.0 Transverses, à reprendre dans tous les prototypes
 
-- **Règle commune d'ordre** : requête principale dans le H1 et les 100 premiers mots, réponse directe en tête (40 à 60 mots), preuve avant le milieu des pages commerciales, CTA principal en tête et en clôture (32-§3, l.1437).
+- **Règle commune d'ordre** : requête principale dans le H1 et les 100 premiers mots, réponse directe en tête (40 à 60 mots), preuve avant le milieu sur une page qui vend une offre (les index, qui orientent, en sont exemptés), CTA principal en tête et en clôture (32-§3).
 - **Neuf règles visuelles** R1 à R9 (33-§1.6, l.162) : premier écran (H1, lede unique, CTA, puis preuves) ; fonds par rôle, un climax ink et une clôture ink, jamais deux ink adjacents ; H1 au token en 3 lignes au plus ; CTA au-dessus du bandeau cookies ; **visage** (photo et prénom de Simon à 160 px au plus du CTA de tête sur les pages `AUDIT` ou `CONTACT` qui vendent) ; aucun titre en italique, six italiques au plus dans le corps, aucun « § » ; contraste AA et focus ; cibles de 24 px au moins ; budget de hauteur à 390.
 - **Décisions de Simon du 3/12 (D28 à D34)** (pack:8138) : audit de 45 min sur l'accueil et les services, appel de 15 min sur les contenus ; formulaire à deux champs (e-mail professionnel obligatoire, entreprise facultative), aucun blocage des adresses personnelles ; photo et prénom près des boutons ; relance J+3 annoncée dans la mention du formulaire ; D32 : retrait de l'italique décoratif, des « § », du bandeau décoratif de l'accueil et des flèches de ligne ; D30 : offre Claude Team à prix publié en bout des actualités Claude. D28 (accent bleu) : la direction visuelle des 22 et 23/12/2026 remplace la question ; 33- sera réécrit après le choix du prototype.
 - **Direction de création du 12/12** (29-§13, l.197 et suivantes) : calques et plans superposés, images de `public/images/illustrations/ds/` ou SVG nouveaux du moteur B (jamais l'API d'images), récit qui guide la lecture, DA éditoriale-tech suisse non appliquée en gabarit ; cible de rebond sous 20 % après mise en production.
-- **Contenu réel seulement** : aucun témoignage tant qu'aucune citation exacte n'est fournie (32-§3, l.1437, S98) ; aucun chiffre sans source ; aucune preuve locale inventée ; ni délai par palier ni garantie sur les LP (32-§3.9).
+- **Contenu réel seulement** : aucun témoignage tant qu'aucune citation exacte n'est fournie (32-§3, S98) ; aucun chiffre sans source ; aucune preuve locale inventée ; ni délai par palier ni garantie sur les LP (32-§3.9).
 - **En-tête commun déjà en production** : menu à six entrées avec les panneaux « Modèles IA » (LLM, IA image, IA vidéo, IA audio) et « Ressources » (cas clients, tarifs, bande des études de cas du marché) ; les formations passent sous Claude, Automatisation et Agents IA (#377, commit `71b9de71` ; `44244ca2` ; `84ab920f`). Les prototypes reprennent cet en-tête.
 - **Photo** : S95 a posé la photo et la phrase d'appel direct près des CTA de rendez-vous et du formulaire (#362, `fe8ce6c2`) ; la fiche auteur a un portrait qui remplit la carte (#372 `effc2e00`, #379 `c3fc7ecf`) ; le champ `founder` des héros existe (#368 `a020ed5b`).
 - **Billets et guides** : toutes les `body_sections` d'un billet sont rendues (#383, `0d68b492`) : le prototype admet plusieurs blocs de prose avec leurs ancres.
@@ -276,7 +276,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - Ordre de 32-§3.2 avec CTA `CONTACT` : vente sur devis (Q28, 25-reponses l.34) ; pas de prix ni de date inventés ; ne pas écrire « certifiante » (Qualiopi qualifie l'organisme) (32-§6.2, P1).
 - Bloc « Anthropic Academy ou formation accompagnée ? » sur `/formations/claude` (« anthropic academy » 2 400, KD 26) (31-l.40 ; 31-l.124).
 - « Finançable par votre OPCO » dans les CTA des actualités Claude et sur `/formations/claude` (pack:8100, N.5 C2 ; S104).
-- Schéma `Course` et `Offer` (pack:2850). `/formations/ia-entreprise` prend « formation ia dirigeant » (32-§6.2, P1).
+- Schéma `Course` et `Offer` (pack:2850). `/formations/ia-entreprise` ajoute « formation ia dirigeant » à son title et à son H1, sans en retirer « Formation IA en entreprise » (32-§6.2, P1).
 - Étalon G1 : `/formations/claude` (photo à 94 px du CTA) (33-§2.20, l.507).
 - Lots : L2, V4, P1.
 
@@ -293,7 +293,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - Cas : études de cas du marché sourcées (`market-cases`) tant qu'aucun cas client du métier n'existe (25-reponses Q1, Q34).
 - États : avec offre (8 secteurs) et sans offre (7) ; variante `/secteurs/agence` (ordre propre et clôture `CONTACT`).
 - Ouvrir sur le process douloureux du métier, H2 « Agent IA pour [métier] », réglementation propre au métier (secret professionnel, HDS), cas réel ou de marché clairement distingués (pack:2843, G10 ; pack:2540, 18.4).
-- H1 de `/secteurs/comptabilite` réécrit en 3 lignes au plus ; fusion du guide comptable en 301 (L5). Fil d'Ariane du secteur à corriger (33-§5, écart 3).
+- H1 de `/secteurs/comptabilite` réécrit en 3 lignes au plus ; fusion du guide comptable en 301 suspendue tant que Google n'a pas lu le secteur (32-§2.3, seconde PR de L5). Fil d'Ariane du secteur à corriger (33-§5, écart 3).
 - Lots : L5, V6, P2 ; L9e.
 
 ### 4.17 `implantation`
