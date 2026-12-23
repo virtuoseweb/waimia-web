@@ -513,6 +513,86 @@ test(`${IMPAYES} · une facture sans numéro arrête le workflow avec un message
   assert.match(r.erreurs[0].message, /numero/);
 });
 
+// ─── un lot de relances interrompu ───────────────────────────────────────────────────────
+const TROIS = ['a', 'b', 'c'];
+const LOTS = {
+  [DEVIS]: {
+    onglet: 'Devis',
+    ligne: (x) => devis({ numero: `D-${x}`, email: `${x}@exemple.fr`, objet_devis: `Devis D-${x}`, fil_gmail: `fil-${x}` }),
+    services: { fils: Object.fromEntries(TROIS.map((x) => [`fil-${x}`, fil(ENVOI)])) },
+    attendu: (x) => ({ objet: `Re: Devis D-${x}`, fil: `fil-${x}` }),
+    note: { colonne: 'relances', avant: 0, apres: 1 },
+    suivant: new Date(LUNDI.getTime() + JOUR),
+  },
+  [IMPAYES]: {
+    onglet: 'Factures',
+    ligne: (x) => facture({ numero: `F-${x}`, client: `Client ${x}`, email: `${x}@exemple.fr` }),
+    services: { claude: (q) => ok(`Pour F-${q.corps.messages[0].content.match(/F-(\w)/)[1]}`) },
+    attendu: (x) => ({ texte: `Pour F-${x}` }),
+    note: { colonne: 'paliers_envoyes', avant: 0, apres: 2 },
+    suivant: new Date(LUNDI.getTime() + 7 * JOUR),
+  },
+};
+for (const [slug, { onglet, ligne, services, attendu, note, suivant }] of Object.entries(LOTS)) {
+  const lot = (corrections = {}) => ({ [onglet]: TROIS.map((x) => ({ ...ligne(x), ...corrections[x] })) });
+  const clients = (r) => de(r, 'brouillon').map((b) => String(b.a).charAt(0));
+  const notes = (feuilles) => feuilles[onglet].map((l) => l[note.colonne]);
+  const { avant, apres } = note;
+
+  test(`${slug} · trois relances : chacune est notée juste après son brouillon, avant la suivante`, async () => {
+    const r = await jouer(slug, { feuilles: lot(), ...services });
+    sain(r);
+    const suite = visibles(r).map((e) => (e.type === 'brouillon' ? `brouillon ${e.a.charAt(0)}` : `note ${e.ligne.numero.slice(-1)}`));
+    assert.deepEqual(suite, TROIS.flatMap((x) => [`brouillon ${x}`, `note ${x}`]));
+    de(r, 'brouillon').forEach((b, i) => assert.deepEqual(b, { ...b, ...attendu(TROIS[i]) }, 'chaque client reçoit son propre texte'));
+    assert.deepEqual(notes(r.monde.feuilles), [apres, apres, apres]);
+  });
+  test(`${slug} · Gmail refuse le deuxième brouillon : au passage suivant, le premier n'est pas refait`, async () => {
+    const feuilles = lot();
+    const panne = (_n, p) => (p.options?.sendTo === 'b@exemple.fr' ? 'Gmail indisponible' : undefined);
+    // Tant que Gmail refuse cette ligne, elle bloque la suite : la page le dit.
+    for (const [maintenant, faits] of [[LUNDI, ['a']], [suivant, []]]) {
+      const coupe = await jouer(slug, { feuilles, ...services, maintenant, panne });
+      assert.equal(coupe.erreurs.length, 1, 'l’arrêt est visible dans n8n');
+      assert.deepEqual([clients(coupe), notes(feuilles)], [faits, [apres, avant, avant]]);
+    }
+    const reprise = await jouer(slug, { feuilles, ...services, maintenant: suivant });
+    sain(reprise);
+    assert.deepEqual([clients(reprise), notes(feuilles)], [['b', 'c'], [apres, apres, apres]]);
+  });
+  const ecriture = (n, p) => n.type.endsWith('googleSheets') && p.operation === 'update';
+  test(`${slug} · la feuille refuse une écriture, puis répond : aucun brouillon en double`, async () => {
+    const feuilles = lot();
+    let refus = 0;
+    const r = await jouer(slug, { feuilles, ...services, panne: (n, p) => (ecriture(n, p) && refus++ === 0 ? 'Quota exceeded' : undefined) });
+    sain(r);
+    assert.deepEqual([clients(r), notes(feuilles)], [TROIS, [apres, apres, apres]]);
+  });
+  test(`${slug} · la feuille ne répond plus : le workflow s'arrête après un seul brouillon`, async () => {
+    const r = await jouer(slug, { feuilles: lot(), ...services, panne: (n, p) => (ecriture(n, p) ? 'Service indisponible' : undefined) });
+    assert.equal(r.erreurs.length, 1);
+    assert.deepEqual(clients(r), ['a'], 'un seul brouillon peut être refait au passage suivant');
+  });
+  // Une adresse sans « @ » arrête le nœud Gmail ; une case vide y crée un brouillon sans destinataire.
+  for (const email of ['b.exemple.fr', '', undefined, 'b@exemple.fr, compta']) {
+    test(`${slug} · adresse ${JSON.stringify(email)} : signalée, les deux autres relances partent`, async () => {
+      const feuilles = lot({ b: { email } });
+      const r = await jouer(slug, { feuilles, ...services });
+      sain(r);
+      assert.deepEqual([clients(r), notes(feuilles)], [['a', 'c'], [apres, avant, apres]]);
+      assert.match(feuilles[onglet][1].probleme, /email/);
+      feuilles[onglet][1].email = 'b@exemple.fr';
+      const corrigee = await jouer(slug, { feuilles, ...services, maintenant: suivant });
+      assert.deepEqual([clients(corrigee), feuilles[onglet][1].probleme], [['b'], '']);
+    });
+  }
+  test(`${slug} · des lignes, mais aucune à relancer : rien ne part et rien n'échoue`, async () => {
+    const r = await jouer(slug, { feuilles: { [onglet]: [{ ...ligne('a'), statut: 'payée' }, { ...ligne('b'), statut: '' }] }, ...services });
+    sain(r);
+    assert.deepEqual(r.effets, []);
+  });
+}
+
 // ─── factures fournisseurs ───────────────────────────────────────────────────────────────
 const SAISIE = 'saisie-factures-fournisseurs';
 const saisir = async (f, pieces = [pdf(TEXTE_PDF)]) => {
@@ -739,6 +819,28 @@ test(`${SAV} · une base trop longue pour être lue en entier : le message le di
   assert.match(de(r, 'slack')[0].texte, new RegExp(`${envoyees} fiches lues sur 2000`));
   assert.doesNotMatch(de(await jouer(SAV, { claude: basse }), 'slack')[0].texte, /fiches lues/);
 });
+const BASE = 'Base de connaissance';
+for (const [nom, base, panne] of [
+  ['base vide', []],
+  ['colonnes mal nommées', [{ ref: 3, texte: 'Appuyer dix secondes.' }]],
+  ['fiches sans réponse', [{ id: 3, question: 'Réinitialiser', reponse: '' }, { id: 4, question: 'Garantie' }]],
+  ['feuille inaccessible', fiches(3), (n) => (n.type.endsWith('googleSheets') ? 'The caller does not have permission' : undefined)],
+]) {
+  test(`${SAV} · ${nom} : chaque message du client va vers une personne, avec le motif, sans appel à Claude`, async () => {
+    const courrier = ['a', 'b'].map((x) => courriel({ id: x, de: `${x}@exemple.fr`, objet: `Panne ${x}` }));
+    const r = await jouer(SAV, { courrier, feuilles: { [BASE]: base }, panne });
+    sain(r);
+    assert.deepEqual(r.effets.map((e) => e.type), ['slack', 'slack']);
+    ['a', 'b'].forEach((x, i) => {
+      for (const motif of [`Panne ${x}`, `${x}@exemple.fr`, 'aucune fiche lue dans la base']) assert.ok(r.effets[i].texte.includes(motif), motif);
+    });
+  });
+}
+test(`${SAV} · une fiche sans réponse n'est pas envoyée à Claude`, async () => {
+  const r = await jouer(SAV, { feuilles: { [BASE]: [{ id: 3, question: 'Réinitialiser', reponse: 'Appuyer dix secondes.' }, { id: 4, question: 'Garantie' }] } });
+  sain(r);
+  assert.deepEqual(demande(r).match(/^\[.*$/gm), ['[3] Réinitialiser => Appuyer dix secondes.']);
+});
 // Le nœud Google Sheets lit la feuille une fois par élément reçu : avec deux messages, la base serait doublée.
 test(`${SAV} · deux e-mails dans le même relevé : chaque fiche de la base part une seule fois`, async () => {
   const r = await jouer(SAV, { courrier: [courriel({ id: 'a' }), courriel({ id: 'b' })], feuilles: { 'Base de connaissance': fiches(3) } });
@@ -761,6 +863,15 @@ test(`${POST} · après un échec, l'idée est reprise le lundi suivant`, async 
   assert.equal(feuilles.Idees[0].statut, 'à relire');
   assert.match(de(r, 'slack')[0].texte, /relecture/);
 });
+test(`${POST} · plus aucune idée à rédiger : Slack le dit, sans appel à Claude ni changement dans la feuille`, async () => {
+  const Idees = [{ id: 6, idee: 'x', statut: 'publié' }, { id: 7, idee: 'y', statut: '' }];
+  const r = await jouer(POST, { feuilles: { Idees } });
+  sain(r);
+  assert.deepEqual(r.effets.map((e) => e.type), ['slack']);
+  assert.match(r.effets[0].texte, /aucune ligne au statut « idée »/);
+  Idees[1].statut = 'idée';
+  assert.match(de(await jouer(POST, { feuilles: { Idees } }), 'slack')[0].texte, /relecture/, 'une idée ajoutée repart la semaine suivante');
+});
 for (const [nom, Idees] of [
   ['une idée sans id', [{ idee: 'y', statut: 'idée' }]],
   ['deux lignes au même id', [{ id: 7, idee: 'x', statut: 'publié' }, { id: 7, idee: 'y', statut: 'idée' }]],
@@ -769,6 +880,32 @@ for (const [nom, Idees] of [
     const r = await jouer(POST, { feuilles: { Idees } });
     assert.deepEqual(r.effets, []);
     assert.match(r.erreurs[0].message, /colonne id/);
+  });
+}
+
+// ─── feuille vide ────────────────────────────────────────────────────────────────────────
+// Un nœud qui ne rend rien arrête la suite sans erreur : l'exécution paraît réussie et personne n'est prévenu.
+const VIDES = {
+  [SAV]: ['slack', /aucune fiche lue dans la base/],
+  [POST]: ['slack', /aucune ligne au statut « idée » dans l'onglet Idees/],
+  [KPI]: ['slack', /aucune ligne dans l'onglet KPI/],
+  [DEVIS]: ['erreur', /Onglet Devis : aucune ligne lue/],
+  [IMPAYES]: ['erreur', /Onglet Factures : aucune ligne lue/],
+};
+test('chaque modèle qui lit une feuille dit ce qu\'il fait quand elle est vide', () => {
+  const lecteurs = SLUGS.filter((slug) => utiles(charger(DOSSIER, slug)).some((n) => n.type.endsWith('googleSheets') && n.parameters.operation === 'read'));
+  assert.deepEqual(lecteurs, Object.keys(VIDES).sort());
+});
+for (const [slug, [ou, dit]] of Object.entries(VIDES)) {
+  test(`${slug} · feuille vide : le workflow ne se tait pas (${ou}), et rien d'autre ne part`, async () => {
+    const onglet = utiles(charger(DOSSIER, slug)).find((n) => n.parameters.operation === 'read').parameters.sheetName.value;
+    const r = await jouer(slug, { feuilles: { [onglet]: [] } });
+    const slack = de(r, 'slack').map((e) => e.texte);
+    const erreurs = r.erreurs.map((e) => e.message);
+    assert.equal(r.effets.length, slack.length, 'ni Claude, ni brouillon, ni écriture');
+    const [dits, reste] = ou === 'slack' ? [slack, erreurs] : [erreurs, slack];
+    assert.deepEqual([dits.length, reste], [1, []]);
+    assert.match(dits[0], dit);
   });
 }
 
@@ -800,7 +937,7 @@ for (const [slug, attendu] of [
 /** Nom que la fiche de la page donne à chaque nœud. */
 const LIBELLE = {
   gmailTrigger: () => 'Gmail Trigger', scheduleTrigger: () => 'Schedule Trigger', webhook: () => 'Webhook', code: () => 'Code',
-  if: () => 'IF', merge: () => 'Merge', rssFeedRead: () => 'RSS Read', slack: () => 'Slack', extractFromFile: () => 'Extract From File (PDF)',
+  if: () => 'IF', merge: () => 'Merge', splitInBatches: () => 'Loop Over Items', rssFeedRead: () => 'RSS Read', slack: () => 'Slack', extractFromFile: () => 'Extract From File (PDF)',
   httpRequest: (p) => `HTTP Request (API ${p.url === CLAUDE ? 'Anthropic' : 'HubSpot'})`,
   googleSheets: (p) => `Google Sheets (${{ read: 'Read', append: 'Append', update: 'Update' }[p.operation]})`,
   gmail: (p) => `Gmail (${{ 'draft.create': 'Create a draft', 'thread.get': 'Get a thread', 'message.send': 'Send' }[`${p.resource}.${p.operation}`]})`,

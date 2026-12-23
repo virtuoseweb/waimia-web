@@ -68,7 +68,8 @@
         "googleSheetsOAuth2Api": {
           "name": "Votre compte Google Sheets"
         }
-      }
+      },
+      "alwaysOutputData": true
     },
     {
       "id": "a1b2c3d4-0000-4000-8000-000000000057",
@@ -81,7 +82,40 @@
       ],
       "parameters": {
         "mode": "runOnceForAllItems",
-        "jsCode": "// Lit 05/12/2026 (jour/mois/année) ou 2026-12-05. Toute autre écriture rend null.\nconst lireDate = (v) => {\n  const s = String(v ?? '').trim();\n  const fr = s.match(/^(\\d{1,2})[\\/.-](\\d{1,2})[\\/.-](\\d{4})(?!\\d)/);\n  const iso = s.match(/^(\\d{4})-(\\d{2})-(\\d{2})/);\n  const [a, m, j] = fr ? [fr[3], fr[2], fr[1]] : iso ? iso.slice(1) : [];\n  const d = new Date(Date.UTC(+a, m - 1, +j));\n  return d.getUTCDate() === +j && d.getUTCMonth() === m - 1 ? d : null;\n};\n// « 12,5 », « 1 250 € » et « 8 % » sont des nombres. Un texte ou une case vide n'en est pas un.\nconst nombre = (v) => {\n  const s = String(v ?? '').replace(/[\\s€%]/g, '').replace(',', '.');\n  return s === '' || isNaN(s) ? null : Number(s);\n};\n\nconst lignes = $input.all().map(({ json }) => {\n  const date = lireDate(json.semaine);\n  if (!date) throw new Error('Onglet KPI : semaine « ' + json.semaine + ' » illisible. Écrivez la date du lundi, JJ/MM/AAAA.');\n  return { date, valeurs: json };\n}).sort((a, b) => b.date - a.date);\nif (!lignes.length) return [];\n\nconst cette = lignes[0].valeurs;\nconst avant = lignes[1]?.valeurs ?? {};\nconst kpi = Object.keys({ ...avant, ...cette })\n  .filter((nom) => !['semaine', 'row_number'].includes(nom))\n  .map((nom) => {\n    const valeur = nombre(cette[nom]);\n    const precedente = nombre(avant[nom]);\n    const ecart = valeur === null || !precedente ? null : Math.round((valeur - precedente) / Math.abs(precedente) * 1000) / 10;\n    return { nom, valeur, precedente, ecart_pourcent: ecart };\n  })\n  .filter((k) => k.valeur !== null || k.precedente !== null);\nif (!kpi.length) throw new Error('Onglet KPI : aucun indicateur chiffré pour la semaine du ' + cette.semaine + '.');\nreturn [{ json: { semaine: cette.semaine, kpi } }];"
+        "jsCode": "// Lit 05/12/2026 (jour/mois/année) ou 2026-12-05. Toute autre écriture rend null.\nconst lireDate = (v) => {\n  const s = String(v ?? '').trim();\n  const fr = s.match(/^(\\d{1,2})[\\/.-](\\d{1,2})[\\/.-](\\d{4})(?!\\d)/);\n  const iso = s.match(/^(\\d{4})-(\\d{2})-(\\d{2})/);\n  const [a, m, j] = fr ? [fr[3], fr[2], fr[1]] : iso ? iso.slice(1) : [];\n  const d = new Date(Date.UTC(+a, m - 1, +j));\n  return d.getUTCDate() === +j && d.getUTCMonth() === m - 1 ? d : null;\n};\n// « 12,5 », « 1 250 € » et « 8 % » sont des nombres. Un texte ou une case vide n'en est pas un.\nconst nombre = (v) => {\n  const s = String(v ?? '').replace(/[\\s€%]/g, '').replace(',', '.');\n  return s === '' || isNaN(s) ? null : Number(s);\n};\n\n// Onglet vide : n8n envoie une ligne sans colonne (réglage « Always Output Data » de la lecture).\nif (!Object.keys($input.first().json).length) {\n  return [{ json: { message: \"Pas de rapport cette semaine : aucune ligne dans l'onglet KPI. Vérifiez la feuille choisie.\" } }];\n}\nconst lignes = $input.all().map(({ json }) => {\n  const date = lireDate(json.semaine);\n  if (!date) throw new Error('Onglet KPI : semaine « ' + json.semaine + ' » illisible. Écrivez la date du lundi, JJ/MM/AAAA.');\n  return { date, valeurs: json };\n}).sort((a, b) => b.date - a.date);\n\nconst cette = lignes[0].valeurs;\nconst avant = lignes[1]?.valeurs ?? {};\nconst kpi = Object.keys({ ...avant, ...cette })\n  .filter((nom) => !['semaine', 'row_number'].includes(nom))\n  .map((nom) => {\n    const valeur = nombre(cette[nom]);\n    const precedente = nombre(avant[nom]);\n    const ecart = valeur === null || !precedente ? null : Math.round((valeur - precedente) / Math.abs(precedente) * 1000) / 10;\n    return { nom, valeur, precedente, ecart_pourcent: ecart };\n  })\n  .filter((k) => k.valeur !== null || k.precedente !== null);\nif (!kpi.length) throw new Error('Onglet KPI : aucun indicateur chiffré pour la semaine du ' + cette.semaine + '.');\nreturn [{ json: { semaine: cette.semaine, kpi } }];"
+      }
+    },
+    {
+      "id": "a1b2c3d4-0000-4000-8000-000000000110",
+      "name": "Des chiffres à commenter ?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        780,
+        200
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "conditions": [
+            {
+              "id": "c0nd-0000-4000-8000-000000000111",
+              "leftValue": "={{ !$json.message }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
       }
     },
     {
@@ -90,8 +124,8 @@
       "type": "n8n-nodes-base.httpRequest",
       "typeVersion": 4.2,
       "position": [
-        780,
-        200
+        1040,
+        110
       ],
       "parameters": {
         "method": "POST",
@@ -134,8 +168,8 @@
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
       "position": [
-        1040,
-        200
+        1300,
+        110
       ],
       "parameters": {
         "mode": "runOnceForEachItem",
@@ -148,7 +182,7 @@
       "type": "n8n-nodes-base.slack",
       "typeVersion": 2.3,
       "position": [
-        1300,
+        1560,
         200
       ],
       "parameters": {
@@ -195,7 +229,25 @@
       "main": [
         [
           {
+            "node": "Des chiffres à commenter ?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Des chiffres à commenter ?": {
+      "main": [
+        [
+          {
             "node": "Claude : commenter les chiffres",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Poster dans Slack",
             "type": "main",
             "index": 0
           }
