@@ -110,6 +110,11 @@ jobs:
       - name: Test · hygiène du sitemap (lastmod, actualités)
         run: node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs
 
+      # Dix modèles n8n téléchargeables : le code des nœuds et les expressions sont exécutés avec des
+      # réponses de Claude simulées, puis comparés à la fiche de /ressources/templates-n8n.
+      - name: Test · modèles n8n téléchargeables
+        run: node --test scripts/tests/templates-n8n.test.mjs
+
       # Règle de build Vercel (ignoreCommand) : aucune preview, pas de build pour
       # un changement que le build ne lit pas. Un faux `curl` y simule l'API GitHub.
       - name: Test · règle de build Vercel (ignoreCommand)
