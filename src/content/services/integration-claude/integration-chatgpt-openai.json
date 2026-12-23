@@ -1,13 +1,13 @@
 {
   "$schema": "../../../schemas/generated/services.page.schema.json",
   "title_fr": "Intégration ChatGPT et OpenAI aux outils métier · Waimia",
-  "seoTitle_fr": "ChatGPT en entreprise : GPT perso, API OpenAI, encadrement",
+  "seoTitle_fr": "ChatGPT en entreprise : plugins, API OpenAI, encadrement",
   "title_en": "ChatGPT and OpenAI integration with business tools · Waimia",
-  "description_fr": "ChatGPT en entreprise : API OpenAI et GPT personnalisés dans vos outils métier, automatisations, agents. On dit quand Claude convient mieux. Dès {{prix.sprint}} € HT.",
-  "description_en": "ChatGPT and OpenAI API integration with your business tools: custom GPTs, automations, agents. We say when Claude fits better. From €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "ChatGPT en entreprise : plugins et API OpenAI dans vos outils métier, automatisations, agents. On dit quand Claude convient mieux. Cadrage à {{prix.sprint}} € HT.",
+  "description_en": "ChatGPT and OpenAI API integration with your business tools: plugins, automations, agents. We say when Claude fits better. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "integration-chatgpt-openai",
   "publishedAt": "2026-10-12T00:00:00.000Z",
-  "updatedAt": "2026-11-11",
+  "updatedAt": "2026-12-23",
   "category": "claude",
   "tags": [
     "integration-chatgpt",
@@ -25,7 +25,7 @@
   "faq_fr": [
     {
       "q": "Peut-on intégrer ChatGPT à ses outils métier ?",
-      "a": "Oui, à trois niveaux : l'application d'équipe avec ses connecteurs et des GPT personnalisés, des automatisations qui appellent l'API d'OpenAI depuis n8n ou Make, ou une application ou un agent sur mesure construit sur l'API. Le bon niveau dépend de qui lance la tâche : une personne qui relit, ou un traitement qui tourne seul."
+      "a": "Oui, à trois niveaux : l'application d'équipe avec ses connecteurs, ses projets et ses plugins, des automatisations qui appellent l'API d'OpenAI depuis n8n ou Make, ou une application ou un agent sur mesure construit sur l'API. Le bon niveau dépend de qui lance la tâche : une personne qui relit, ou un traitement qui tourne seul."
     },
     {
       "q": "ChatGPT ou Claude : lequel choisir pour une PME ?",
@@ -44,8 +44,8 @@
       "a": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, puis {{prix.horaire}} € HT de l'heure selon le nombre d'outils à connecter. S'ajoutent les abonnements d'équipe, ou l'usage de l'API facturé par OpenAI au volume : nous l'estimons avec vous avant le lancement."
     },
     {
-      "q": "Un GPT personnalisé suffit-il pour automatiser une tâche ?",
-      "a": "Pour une tâche qu'une personne lance et relit, souvent oui : des consignes partagées, quelques documents, un format de sortie. Pas pour un traitement qui doit tourner seul sur un flux entrant, ni pour écrire dans vos outils avec des droits précis. Traitez aussi le contenu d'un GPT comme lisible par toute personne qui peut l'utiliser."
+      "q": "Par quoi remplacer un GPT personnalisé ?",
+      "a": "Par un projet ou un plugin ChatGPT, puisqu'OpenAI a retiré les GPT personnalisés le 11 décembre 2026. Pour une tâche qu'une personne lance et relit, des consignes partagées, quelques documents et un format de sortie suffisent souvent. Pas pour un traitement qui doit tourner seul sur un flux entrant, ni pour écrire dans vos outils avec des droits précis. Les actions d'un ancien GPT ne sont pas reprises : elles se refont à part."
     },
     {
       "q": "Peut-on utiliser ChatGPT et Claude ensemble ?",
@@ -55,7 +55,7 @@
   "faq_en": [
     {
       "q": "Can ChatGPT be integrated with business tools?",
-      "a": "Yes, at three levels: the team app with its connectors and custom GPTs, automations that call the OpenAI API from n8n or Make, or a custom application or agent built on the API. The right level depends on who starts the task: a person who reviews, or a process that runs on its own."
+      "a": "Yes, at three levels: the team app with its connectors, projects and plugins, automations that call the OpenAI API from n8n or Make, or a custom application or agent built on the API. The right level depends on who starts the task: a person who reviews, or a process that runs on its own."
     },
     {
       "q": "ChatGPT or Claude: which one for an SMB?",
@@ -74,8 +74,8 @@
       "a": "Design starts with a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} per hour excl. VAT depending on the number of tools to connect. Add team subscriptions, or API usage billed by the vendor by volume, estimated before launch. Public prices move: we re-read them on the purchase date."
     },
     {
-      "q": "Is a custom GPT enough to automate a task?",
-      "a": "For a task a person starts and reviews, often yes: shared instructions, a few documents, an output format. Not for a process that must run on its own on an incoming flow, nor for writing to your tools with precise rights. Also treat the content of a GPT as readable by anyone who can use it."
+      "q": "What replaces a custom GPT?",
+      "a": "A ChatGPT project or plugin, since OpenAI retired custom GPTs on December 11, 2026. For a task a person starts and reviews, shared instructions, a few documents and an output format are often enough. Not for a process that must run on its own on an incoming flow, nor for writing to your tools with precise rights. The actions of a former GPT do not carry over: they are rebuilt separately."
     },
     {
       "q": "Can ChatGPT and Claude be used together?",
@@ -96,12 +96,12 @@
       "kicker_en": "§ ChatGPT and OpenAI integration",
       "h1_fr": "Intégrer <i class=\"acc\">ChatGPT et OpenAI</i> en entreprise, dans vos outils métier",
       "h1_en": "Integrating <i class=\"acc\">ChatGPT and OpenAI</i> with your business tools",
-      "lede_fr": "Vos équipes utilisent déjà ChatGPT en entreprise, ou vous voulez brancher l'API d'OpenAI à vos logiciels. Nous encadrons l'usage et l'intégrons à vos outils (GPT personnalisés, automatisations, agents), et nous disons franchement quand Claude ferait mieux.",
-      "lede_en": "Your teams already use ChatGPT, or you want to connect the OpenAI API to your software. Waimia governs the use and integrates it with your tools (custom GPTs, automations, agents), and says when Claude would fit better.",
+      "lede_fr": "Vos équipes utilisent déjà ChatGPT en entreprise, ou vous voulez brancher l'API d'OpenAI à vos logiciels. Nous encadrons l'usage et l'intégrons à vos outils (plugins, automatisations, agents), et nous disons franchement quand Claude ferait mieux.",
+      "lede_en": "Your teams already use ChatGPT, or you want to connect the OpenAI API to your software. Waimia governs the use and integrates it with your tools (plugins, automations, agents), and says when Claude would fit better.",
       "badges": [
         {
-          "label_fr": "GPT personnalisés",
-          "label_en": "Custom GPTs"
+          "label_fr": "Projets et plugins",
+          "label_en": "Projects and plugins"
         },
         {
           "label_fr": "API d'OpenAI",
@@ -155,8 +155,8 @@
         },
         {
           "value": "À vous",
-          "label_fr": "consignes, GPT, jeux de test et connecteurs remis",
-          "label_en": "instructions, GPTs, test sets and connectors handed over",
+          "label_fr": "consignes, plugins, jeux de test et connecteurs remis",
+          "label_en": "instructions, plugins, test sets and connectors handed over",
           "emphasis": false
         }
       ]
@@ -164,18 +164,18 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
-      "statement_fr": "L'<i class=\"acc\">intégration de ChatGPT ou d'OpenAI</i> relie les modèles d'OpenAI à vos outils métier, par l'application d'équipe (connecteurs, GPT personnalisés) ou par l'API (automatisations, agents), avec des consignes écrites, des droits limités et un journal. Tout part d'une question : qui lance la tâche, une personne qui relit ou un traitement qui tourne seul ?",
-      "statement_en": "<i class=\"acc\">ChatGPT or OpenAI integration</i> means connecting OpenAI's models to your business tools, through the team app (connectors, custom GPTs) or the API (automations, agents), with written instructions, limited rights and a log. It starts with one question: who starts the task, a person who reviews, or a process that runs on its own?",
+      "kicker_fr": "§ En quoi consiste l'intégration de ChatGPT ou d'OpenAI ?",
+      "kicker_en": "§ What does ChatGPT or OpenAI integration involve?",
+      "statement_fr": "L'<i class=\"acc\">intégration de ChatGPT ou d'OpenAI</i> relie les modèles d'OpenAI à vos outils métier, par l'application d'équipe (connecteurs, projets, plugins) ou par l'API (automatisations, agents), avec des consignes écrites, des droits limités et un journal. Tout part d'une question : qui lance la tâche, une personne qui relit ou un traitement qui tourne seul ?",
+      "statement_en": "<i class=\"acc\">ChatGPT or OpenAI integration</i> means connecting OpenAI's models to your business tools, through the team app (connectors, projects, plugins) or the API (automations, agents), with written instructions, limited rights and a log. It starts with one question: who starts the task, a person who reviews, or a process that runs on its own?",
       "pills": [
         {
           "label_fr": "Application d'équipe",
           "label_en": "Team app"
         },
         {
-          "label_fr": "GPT personnalisés",
-          "label_en": "Custom GPTs"
+          "label_fr": "Projets et plugins",
+          "label_en": "Projects and plugins"
         },
         {
           "label_fr": "API d'OpenAI",
@@ -217,8 +217,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que recouvre « intégrer ChatGPT »</h2>\n<p>Trois niveaux, qu'on ne confond pas. Le premier est l'application d'équipe : ChatGPT sur une offre professionnelle, avec ses connecteurs, ses applications et des GPT personnalisés partagés. Le deuxième, l'automatisation, appelle un modèle d'OpenAI par l'API depuis un workflow <a href=\"/services/automatisation-n8n\">n8n</a> ou <a href=\"/services/automatisation-make\">Make</a>, à chaque événement. Le troisième, l'agent ou l'application sur mesure, est un programme qui utilise l'API pour lire, choisir et agir dans vos logiciels, sur le modèle d'un <a href=\"/services/agents-ia\">agent IA</a>. Le premier niveau suffit à beaucoup de PME ; les deux autres demandent quelqu'un qui maintiendra l'intégration.</p>\n<h2>Quand c'est le bon choix</h2>\n<p>Choisissez OpenAI quand vos équipes l'utilisent déjà : l'adoption est acquise, et encadrer vaut mieux que changer. Choisissez-le aussi quand le projet demande de l'image ou de la voix, présentes au catalogue d'OpenAI, ou quand une exigence de région européenne directe est satisfaite par les conditions d'OpenAI. Le <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">comparatif des plateformes Claude et OpenAI</a> donne ces critères, sourcés ; le <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">comparatif Claude vs ChatGPT</a> traite les applications d'équipe.</p>\n<h2>Quand nous recommandons plutôt Claude</h2>\n<p>Nous déployons Claude par défaut : nous travaillons chaque jour avec lui, avec Claude Code et le protocole MCP, et nous les connaissons mieux. Si vous partez de zéro avec l'objectif d'agents connectés à vos outils, c'est notre point de départ (voir l'<a href=\"/services/integration-claude\">intégration de Claude</a> et notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a>). Si vos équipes utilisent déjà ChatGPT, nous ne vous demandons pas de changer. Je déconseille en revanche de cumuler les deux : un assistant bien encadré rend plus de services que deux sans cadre.</p>\n<h2>Ce qui demande du soin</h2>\n<ul>\n<li>Les comptes personnels. Tant que des collaborateurs travaillent sur un compte gratuit, vos données ne sont pas couvertes par le contrat de l'entreprise : on passe l'équipe sur l'offre d'équipe et on ferme les comptes personnels pour le travail.</li>\n<li>Les GPT personnalisés. Leur contenu est lisible par toute personne qui peut les utiliser : n'y déposez pas de documents que chacun ne doit pas voir.</li>\n<li>Les versions de modèles. Elles changent sans prévenir ; un jeu de test rejoué à chaque changement vous le montre.</li>\n<li>Le coût. L'abonnement d'équipe est facturé par siège, l'API au volume ; nous estimons les deux avant de choisir. Pour les sièges d'une petite équipe, le calcul est dans <a href=\"/blog/chatgpt-pro-ou-business-petite-equipe\">ChatGPT Pro ou Business</a>.</li>\n</ul>\n<h2>Combien de temps</h2>\n<p>Le temps part dans les consignes et les tests sur vos cas, pas dans la connexion. Le premier cas d'usage tient dans le sprint de cadrage ; les suivants se chiffrent avec vous avant de démarrer.</p>\n<p>Côté données et conformité, le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a> et le <a href=\"/blog/ai-act-pme-utilisatrice-ia\">calendrier de l'AI Act</a> valent quel que soit le modèle. Pour trancher sur votre cas, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>\n<h2>ChatGPT dots, les agents toujours actifs d'OpenAI</h2>\n<p>OpenAI a annoncé les <a href=\"/ressources/guides/chatgpt-dots\">dots</a> le 29 septembre 2026 : des agents « toujours actifs », chacun sur sa propre machine cloud, avec son navigateur et les applications que vous lui connectez. Notre guide détaille la disponibilité par région et les offres concernées, et le <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">comparatif Claude Duet et ChatGPT dots</a> met les deux côte à côte.</p>",
-      "html_en": "<h2>What \"integrating ChatGPT\" covers</h2>\n<p>Three levels, not to be confused. The team app: ChatGPT on a business plan, with its connectors, apps and shared custom GPTs. Automation: an OpenAI model called through the API from an <a href=\"/services/automatisation-n8n\">n8n</a> or <a href=\"/services/automatisation-make\">Make</a> workflow, on each event. The custom agent or application: a program that uses the API to read, choose and act in your software, on the model of an <a href=\"/services/agents-ia\">AI agent</a>. The first level is enough for many SMBs; the other two need someone who will maintain the integration.</p>\n<h2>When it is the right choice</h2>\n<p>When your teams already use it: adoption is a given, and governing beats switching. When the project needs image or voice, present in OpenAI's catalogue. When a requirement for a direct European region is met by OpenAI's conditions. The <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude and OpenAI platform comparison</a> gives these criteria, sourced and dated; the <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude vs ChatGPT comparison</a> covers the team apps.</p>\n<h2>When we recommend Claude instead</h2>\n<p>We deploy Claude by default, because we work with it every day, with Claude Code and the MCP protocol, and know them better. If you start from scratch aiming at agents connected to your tools, that is our starting point: see <a href=\"/services/integration-claude\">Claude integration</a>. If your teams already use ChatGPT, we do not ask you to switch. And we do not recommend stacking both: one well-governed assistant does more than two with no framework.</p>\n<h2>What needs care</h2>\n<p>Personal accounts: as long as staff work on a free account, your data is not covered by the company's contract. Custom GPTs: treat their content as readable by anyone who can use them, and do not give them documents that not everyone should see. Model versions: they change, a test set lets you notice. Cost: the team subscription is billed per seat, the API by volume; we estimate both before choosing. For a small team's seats, the calculation is in <a href=\"/blog/chatgpt-pro-ou-business-petite-equipe\">ChatGPT Pro or Business</a>.</p>\n<h2>How long</h2>\n<p>A few days to scope and govern existing use, a few weeks for a first use case connected to your tools. Time goes into instructions and tests on your cases, not into the connection.</p>\n<p>For data and compliance method, the guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> and the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act calendar</a> apply whatever the model; the former's detailed settings are Claude's, to transpose. If your goal is to fill and qualify a sales pipeline, the model matters less than the <a href=\"/services/systeme-acquisition\">acquisition system</a> around it. If your teams want to learn to use it, the <a href=\"/formations/chatgpt\">ChatGPT training for business</a> covers prompts, custom GPTs and the API. To settle your case, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>\n<h2>ChatGPT dots, OpenAI's always-on agents</h2>\n<p>OpenAI announced <a href=\"/ressources/guides/chatgpt-dots\">dots</a> on 29 September 2026: \"always-on\" agents, each on its own cloud machine, with its own browser and the apps you connect to it. Since 2 December 2026, OpenAI opens dots in the European Economic Area, Switzerland and the UK, on Plus, Pro and Business Standard and Premium seats, subject to workspace eligibility for Business. Prices and the Pro tier concerned are still to be checked with the vendor before any purchase. Our <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet vs ChatGPT dots comparison</a> puts the two side by side. To connect OpenAI models to your tools now, through the API, see our <a href=\"/services/agents-ia\">AI agents</a>.</p>"
+      "html_fr": "<h2>Ce que recouvre « intégrer ChatGPT »</h2>\n<p>Trois niveaux, qu'on ne confond pas. Le premier est l'application d'équipe : ChatGPT sur une offre professionnelle, avec ses connecteurs, ses projets et des plugins partagés. Le deuxième, l'automatisation, appelle un modèle d'OpenAI par l'API depuis un workflow <a href=\"/services/automatisation-n8n\">n8n</a> ou <a href=\"/services/automatisation-make\">Make</a>, à chaque événement. Le troisième, l'agent ou l'application sur mesure, est un programme qui utilise l'API pour lire, choisir et agir dans vos logiciels, sur le modèle d'un <a href=\"/services/agents-ia\">agent IA</a>. Le premier niveau suffit à beaucoup de PME ; les deux autres demandent quelqu'un qui maintiendra l'intégration.</p>\n<h2>Quand c'est le bon choix</h2>\n<p>Choisissez OpenAI quand vos équipes l'utilisent déjà : l'adoption est acquise, et encadrer vaut mieux que changer. Choisissez-le aussi quand le projet demande de l'image ou de la voix, présentes au catalogue d'OpenAI, ou quand une exigence de région européenne directe est satisfaite par les conditions d'OpenAI. Le <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">comparatif des plateformes Claude et OpenAI</a> donne ces critères, sourcés ; le <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">comparatif Claude vs ChatGPT</a> traite les applications d'équipe.</p>\n<h2>Quand nous recommandons plutôt Claude</h2>\n<p>Nous déployons Claude par défaut : nous travaillons chaque jour avec lui, avec Claude Code et le protocole MCP, et nous les connaissons mieux. Si vous partez de zéro avec l'objectif d'agents connectés à vos outils, c'est notre point de départ (voir l'<a href=\"/services/integration-claude\">intégration de Claude</a> et notre <a href=\"/ressources/guides/claude-pme\">guide pour déployer Claude en PME</a>). Si vos équipes utilisent déjà ChatGPT, nous ne vous demandons pas de changer. Je déconseille en revanche de cumuler les deux : un assistant bien encadré rend plus de services que deux sans cadre.</p>\n<h2>Ce qui demande du soin</h2>\n<ul>\n<li>Les comptes personnels. Tant que des collaborateurs travaillent sur un compte gratuit, vos données ne sont pas couvertes par le contrat de l'entreprise : on passe l'équipe sur l'offre d'équipe et on ferme les comptes personnels pour le travail.</li>\n<li>Les projets et les plugins partagés. Traitez leur contenu comme lisible par toute personne qui peut les utiliser : n'y déposez pas de documents que chacun ne doit pas voir.</li>\n<li>Les versions de modèles. Elles changent sans prévenir ; un jeu de test rejoué à chaque changement vous le montre.</li>\n<li>Le coût. L'abonnement d'équipe est facturé par siège, l'API au volume ; nous estimons les deux avant de choisir. Pour les sièges d'une petite équipe, le calcul est dans <a href=\"/blog/chatgpt-pro-ou-business-petite-equipe\">ChatGPT Pro ou Business</a>.</li>\n</ul>\n<h2>Combien de temps</h2>\n<p>Le temps part dans les consignes et les tests sur vos cas, pas dans la connexion. Le premier cas d'usage tient dans le sprint de cadrage ; les suivants se chiffrent avec vous avant de démarrer.</p>\n<p>Côté données et conformité, le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a> et le <a href=\"/blog/ai-act-pme-utilisatrice-ia\">calendrier de l'AI Act</a> valent quel que soit le modèle. Pour trancher sur votre cas, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>\n<h2>ChatGPT dots, les agents toujours actifs d'OpenAI</h2>\n<p>OpenAI a annoncé les <a href=\"/ressources/guides/chatgpt-dots\">dots</a> le 29 septembre 2026 : des agents « toujours actifs », chacun sur sa propre machine cloud, avec son navigateur et les applications que vous lui connectez. Notre guide détaille la disponibilité par région et les offres concernées, et le <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">comparatif Claude Duet et ChatGPT dots</a> met les deux côte à côte.</p>",
+      "html_en": "<h2>What \"integrating ChatGPT\" covers</h2>\n<p>Three levels, not to be confused. The team app: ChatGPT on a business plan, with its connectors, projects and shared plugins. Automation: an OpenAI model called through the API from an <a href=\"/services/automatisation-n8n\">n8n</a> or <a href=\"/services/automatisation-make\">Make</a> workflow, on each event. The custom agent or application: a program that uses the API to read, choose and act in your software, on the model of an <a href=\"/services/agents-ia\">AI agent</a>. The first level is enough for many SMBs; the other two need someone who will maintain the integration.</p>\n<h2>When it is the right choice</h2>\n<p>When your teams already use it: adoption is a given, and governing beats switching. When the project needs image or voice, present in OpenAI's catalogue. When a requirement for a direct European region is met by OpenAI's conditions. The <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude and OpenAI platform comparison</a> gives these criteria, sourced and dated; the <a href=\"/ressources/comparatifs/claude-vs-chatgpt-pme\">Claude vs ChatGPT comparison</a> covers the team apps.</p>\n<h2>When we recommend Claude instead</h2>\n<p>We deploy Claude by default, because we work with it every day, with Claude Code and the MCP protocol, and know them better. If you start from scratch aiming at agents connected to your tools, that is our starting point: see <a href=\"/services/integration-claude\">Claude integration</a>. If your teams already use ChatGPT, we do not ask you to switch. And we do not recommend stacking both: one well-governed assistant does more than two with no framework.</p>\n<h2>What needs care</h2>\n<p>Personal accounts: as long as staff work on a free account, your data is not covered by the company's contract. Shared projects and plugins: treat their content as readable by anyone who can use them, and do not give them documents that not everyone should see. Model versions: they change, a test set lets you notice. Cost: the team subscription is billed per seat, the API by volume; we estimate both before choosing. For a small team's seats, the calculation is in <a href=\"/blog/chatgpt-pro-ou-business-petite-equipe\">ChatGPT Pro or Business</a>.</p>\n<h2>How long</h2>\n<p>A few days to scope and govern existing use, a few weeks for a first use case connected to your tools. Time goes into instructions and tests on your cases, not into the connection.</p>\n<p>For data and compliance method, the guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> and the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act calendar</a> apply whatever the model; the former's detailed settings are Claude's, to transpose. If your goal is to fill and qualify a sales pipeline, the model matters less than the <a href=\"/services/systeme-acquisition\">acquisition system</a> around it. If your teams want to learn to use it, the <a href=\"/formations/chatgpt\">ChatGPT training for business</a> covers prompts, projects, plugins and the API. To settle your case, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>\n<h2>ChatGPT dots, OpenAI's always-on agents</h2>\n<p>OpenAI announced <a href=\"/ressources/guides/chatgpt-dots\">dots</a> on 29 September 2026: \"always-on\" agents, each on its own cloud machine, with its own browser and the apps you connect to it. Since 2 December 2026, OpenAI opens dots in the European Economic Area, Switzerland and the UK, on Plus, Pro and Business Standard and Premium seats, subject to workspace eligibility for Business. Prices and the Pro tier concerned are still to be checked with the vendor before any purchase. Our <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet vs ChatGPT dots comparison</a> puts the two side by side. To connect OpenAI models to your tools now, through the API, see our <a href=\"/services/agents-ia\">AI agents</a>.</p>"
     },
     {
       "type": "editorial-table-block",
@@ -244,7 +244,7 @@
       "rows_fr": [
         [
           "Application d'équipe",
-          "ChatGPT sur une offre professionnelle, avec connecteurs, applications et GPT personnalisés",
+          "ChatGPT sur une offre professionnelle, avec connecteurs, projets et plugins",
           "Rédaction, analyse, recherche ; peu d'outils à relier",
           "Une personne lance la tâche : rien ne tourne seul"
         ],
@@ -264,7 +264,7 @@
       "rows_en": [
         [
           "Team app",
-          "ChatGPT on a business plan, with connectors, apps and custom GPTs",
+          "ChatGPT on a business plan, with connectors, projects and plugins",
           "Writing, analysis, research; few tools to link",
           "A person starts the task: nothing runs on its own"
         ],
@@ -298,13 +298,13 @@
         "Vos équipes l'utilisent déjà au quotidien et vous voulez l'encadrer plutôt que changer",
         "Le projet a besoin d'image ou de voix, que le catalogue d'OpenAI couvre",
         "Une exigence de région européenne directe est satisfaite par les conditions d'OpenAI",
-        "Des GPT personnalisés partagés suffisent à standardiser les tâches de vos équipes"
+        "Des projets et des plugins partagés suffisent à standardiser les tâches de vos équipes"
       ],
       "use_items_en": [
         "Your teams already use it daily and you want to govern it rather than switch",
         "The project needs image or voice, which OpenAI's catalogue covers",
         "A requirement for a direct European region is met by OpenAI's conditions",
-        "Shared custom GPTs are enough to standardise your teams' tasks"
+        "Shared projects and plugins are enough to standardise your teams' tasks"
       ],
       "avoid_title_fr": "Préférez Claude si",
       "avoid_title_en": "Prefer Claude if",
@@ -360,8 +360,8 @@
           "text_en": "The team moves to the team plan, with written data rules."
         },
         {
-          "text_fr": "Les meilleures consignes deviennent des GPT personnalisés partagés.",
-          "text_en": "The best instructions become shared custom GPTs."
+          "text_fr": "Les meilleures consignes deviennent des projets ou des plugins partagés.",
+          "text_en": "The best instructions become shared projects or plugins."
         },
         {
           "text_fr": "Le CRM est branché avec des droits limités : lecture d'abord, écriture validée.",
@@ -392,12 +392,12 @@
           "format_en": "RULES"
         },
         {
-          "title_fr": "Les GPT et les consignes",
-          "title_en": "GPTs and instructions",
+          "title_fr": "Les plugins et les consignes",
+          "title_en": "Plugins and instructions",
           "body_fr": "Des consignes testées par métier, partagées, versionnées dans vos fichiers.",
           "body_en": "Tested instructions per job, shared, versioned in your own files.",
-          "format_fr": "GPT",
-          "format_en": "GPT"
+          "format_fr": "PLUGIN",
+          "format_en": "PLUGIN"
         },
         {
           "title_fr": "Les connecteurs et automatisations",
@@ -559,9 +559,9 @@
       "items": [
         {
           "q_fr": "Peut-on intégrer ChatGPT à ses outils métier ?",
-          "a_fr": "Oui, à trois niveaux : l'application d'équipe avec ses connecteurs et des GPT personnalisés, des automatisations qui appellent l'API d'OpenAI depuis n8n ou Make, ou une application ou un agent sur mesure construit sur l'API. Le bon niveau dépend de qui lance la tâche : une personne qui relit, ou un traitement qui tourne seul.",
+          "a_fr": "Oui, à trois niveaux : l'application d'équipe avec ses connecteurs, ses projets et ses plugins, des automatisations qui appellent l'API d'OpenAI depuis n8n ou Make, ou une application ou un agent sur mesure construit sur l'API. Le bon niveau dépend de qui lance la tâche : une personne qui relit, ou un traitement qui tourne seul.",
           "q_en": "Can ChatGPT be integrated with business tools?",
-          "a_en": "Yes, at three levels: the team app with its connectors and custom GPTs, automations that call the OpenAI API from n8n or Make, or a custom application or agent built on the API. The right level depends on who starts the task: a person who reviews, or a process that runs on its own."
+          "a_en": "Yes, at three levels: the team app with its connectors, projects and plugins, automations that call the OpenAI API from n8n or Make, or a custom application or agent built on the API. The right level depends on who starts the task: a person who reviews, or a process that runs on its own."
         },
         {
           "q_fr": "ChatGPT ou Claude : lequel choisir pour une PME ?",
@@ -588,10 +588,10 @@
           "a_en": "Design starts with a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} per hour excl. VAT depending on the number of tools to connect. Add team subscriptions, or API usage billed by the vendor by volume, estimated before launch. Public prices move: we re-read them on the purchase date."
         },
         {
-          "q_fr": "Un GPT personnalisé suffit-il pour automatiser une tâche ?",
-          "a_fr": "Pour une tâche qu'une personne lance et relit, souvent oui : des consignes partagées, quelques documents, un format de sortie. Pas pour un traitement qui doit tourner seul sur un flux entrant, ni pour écrire dans vos outils avec des droits précis. Traitez aussi le contenu d'un GPT comme lisible par toute personne qui peut l'utiliser.",
-          "q_en": "Is a custom GPT enough to automate a task?",
-          "a_en": "For a task a person starts and reviews, often yes: shared instructions, a few documents, an output format. Not for a process that must run on its own on an incoming flow, nor for writing to your tools with precise rights. Also treat the content of a GPT as readable by anyone who can use it."
+          "q_fr": "Par quoi remplacer un GPT personnalisé ?",
+          "a_fr": "Par un projet ou un plugin ChatGPT, puisqu'OpenAI a retiré les GPT personnalisés le 11 décembre 2026. Pour une tâche qu'une personne lance et relit, des consignes partagées, quelques documents et un format de sortie suffisent souvent. Pas pour un traitement qui doit tourner seul sur un flux entrant, ni pour écrire dans vos outils avec des droits précis. Les actions d'un ancien GPT ne sont pas reprises : elles se refont à part.",
+          "q_en": "What replaces a custom GPT?",
+          "a_en": "A ChatGPT project or plugin, since OpenAI retired custom GPTs on December 11, 2026. For a task a person starts and reviews, shared instructions, a few documents and an output format are often enough. Not for a process that must run on its own on an incoming flow, nor for writing to your tools with precise rights. The actions of a former GPT do not carry over: they are rebuilt separately."
         },
         {
           "q_fr": "Peut-on utiliser ChatGPT et Claude ensemble ?",

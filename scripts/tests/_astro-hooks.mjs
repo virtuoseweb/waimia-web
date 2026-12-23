@@ -41,4 +41,5 @@ export async function importerAstro(chemin) {
 }
 
 const conteneur = await experimental_AstroContainer.create();
-export const rendre = (Composant, props = {}) => conteneur.renderToString(Composant, { props });
+/** `url` : adresse de la page, pour un composant qui lit Astro.url. */
+export const rendre = (Composant, props = {}, url) => conteneur.renderToString(Composant, { props, ...(url ? { request: new Request(url) } : {}) });

@@ -281,6 +281,75 @@ const defaultDiagnosticStages = [
   },
 ];
 
+// ── TITRES PAR SECTEUR · la section des difficultés et la bande d'engagements nomment le métier de la
+//    page, au lieu d'un intitulé d'atelier commun aux 15 (« Là où ça bloque. », « Réassurance »). ──
+const SECTOR_TITLES: Record<string, { pains_fr: string; pains_en: string; public_fr: string; public_en: string }> = {
+  agence: {
+    pains_fr: 'Ce qui bloque une agence à qui l\'on demande de l\'IA.', pains_en: 'What holds back an agency when clients ask for AI.',
+    public_fr: 'les agences', public_en: 'agencies',
+  },
+  batiment: {
+    pains_fr: 'Ce qui fait perdre des chantiers à un artisan.', pains_en: 'What costs a craftsman jobs.',
+    public_fr: 'les artisans du bâtiment', public_en: 'craftsmen',
+  },
+  comptabilite: {
+    pains_fr: 'Ce qui prend du temps dans un cabinet comptable.', pains_en: 'What takes up time in an accounting firm.',
+    public_fr: 'les cabinets comptables', public_en: 'accounting firms',
+  },
+  conseil: {
+    pains_fr: 'Ce qui éloigne vos consultants du conseil.', pains_en: 'What keeps your consultants away from advising.',
+    public_fr: 'les cabinets de conseil', public_en: 'consulting firms',
+  },
+  'e-commerce': {
+    pains_fr: 'Ce qui fait perdre du temps à une boutique en ligne.', pains_en: 'What costs an online shop time.',
+    public_fr: 'les boutiques en ligne', public_en: 'online shops',
+  },
+  esn: {
+    pains_fr: 'Ce qui ralentit une ESN, de l\'appel d\'offres à l\'usage de l\'IA.', pains_en: 'What slows down an IT services firm, from tenders to AI use.',
+    public_fr: 'les ESN', public_en: 'IT services firms',
+  },
+  formation: {
+    pains_fr: 'Ce qui alourdit le travail d\'un organisme de formation.', pains_en: 'What weighs on a training provider.',
+    public_fr: 'les organismes de formation', public_en: 'training providers',
+  },
+  immobilier: {
+    pains_fr: 'Ce qui se perd dans une agence immobilière.', pains_en: 'What gets lost in an estate agency.',
+    public_fr: 'les agences immobilières', public_en: 'estate agencies',
+  },
+  'industrie-logistique': {
+    pains_fr: 'Ce qui freine une PME industrielle, du site web à l\'ERP.', pains_en: 'What holds back an industrial SMB, from the website to the ERP.',
+    public_fr: 'les PME industrielles', public_en: 'industrial SMBs',
+  },
+  juridique: {
+    pains_fr: 'Ce qui pèse sur un cabinet d\'avocats ou une étude notariale.', pains_en: 'What weighs on a law firm or a notary\'s office.',
+    public_fr: 'les avocats et les notaires', public_en: 'lawyers and notaries',
+  },
+  'liberal-independant': {
+    pains_fr: 'Ce qui prend vos soirées quand vous exercez seul.', pains_en: 'What takes up your evenings when you work alone.',
+    public_fr: 'les indépendants', public_en: 'independent professionals',
+  },
+  'rh-recrutement': {
+    pains_fr: 'Ce qui ralentit un recrutement, et ce qui vous engage.', pains_en: 'What slows down hiring, and what you answer for.',
+    public_fr: 'les recruteurs', public_en: 'recruiters',
+  },
+  'services-b2b': {
+    pains_fr: 'Ce qui retarde vos devis et vos relances.', pains_en: 'What delays your quotes and follow-ups.',
+    public_fr: 'les sociétés de services', public_en: 'service companies',
+  },
+  'startup-logiciel': {
+    pains_fr: 'Ce qui freine une startup ou un éditeur de logiciel.', pains_en: 'What holds back a startup or a software vendor.',
+    public_fr: 'les éditeurs de logiciel', public_en: 'software vendors',
+  },
+  therapeutes: {
+    pains_fr: 'Ce que le téléphone coûte à un thérapeute.', pains_en: 'What the phone costs a therapist.',
+    public_fr: 'les thérapeutes', public_en: 'therapists',
+  },
+};
+const DEFAULT_TITLES = {
+  pains_fr: 'Ce qui vous fait perdre du temps.', pains_en: 'What costs you time.',
+  public_fr: 'les PME', public_en: 'SMBs',
+};
+
 // ── DÉFAUT PARTAGÉ · stack Waimia (2 groupes : modèles Claude + intégration/infra).
 //    Génériques, vrais composants de la stack, jamais de claim client chiffré. ──
 const defaultStackPills = [
@@ -384,13 +453,13 @@ export const sectorTemplate = defineTemplate<SectorContext>({
     // 2 · pain-severity-list (ink) · friction, bascule contraste tôt
     {
       id: 'pains',
-      build: ({ data }) => ({
+      build: ({ data, slug }) => ({
         type: 'pain-severity-list',
         background: 'ink',
-        kicker_fr: 'Friction',
-        kicker_en: 'Friction',
-        h2_fr: 'Là où ça bloque.',
-        h2_en: 'Where it stalls.',
+        kicker_fr: 'Les difficultés',
+        kicker_en: 'The difficulties',
+        h2_fr: (SECTOR_TITLES[slug] ?? DEFAULT_TITLES).pains_fr,
+        h2_en: (SECTOR_TITLES[slug] ?? DEFAULT_TITLES).pains_en,
         items: data.pains_fr.slice(0, 6).map((p, i) => ({
           severity: SEVERITY_BY_INDEX[i] ?? 'medium',
           title_fr: p.title,
@@ -575,15 +644,15 @@ export const sectorTemplate = defineTemplate<SectorContext>({
       },
     },
 
-    // 12 · trust-badges-band (paper-3) · réassurance finale · défaut partagé
+    // 12 · trust-badges-band (paper-3) · réassurance finale · badges partagés, titre au nom du métier
     {
       id: 'trust',
-      build: () => ({
+      build: ({ slug }) => ({
         type: 'trust-badges-band',
         background: 'paper-3',
         variant: 'strip',
-        kicker_fr: 'Réassurance',
-        kicker_en: 'Reassurance',
+        kicker_fr: `Nos engagements envers ${(SECTOR_TITLES[slug] ?? DEFAULT_TITLES).public_fr}`,
+        kicker_en: `Our commitments to ${(SECTOR_TITLES[slug] ?? DEFAULT_TITLES).public_en}`,
         badges: defaultTrustBadges,
       } satisfies SectionByType<'trust-badges-band'>),
     },

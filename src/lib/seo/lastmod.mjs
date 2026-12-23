@@ -134,6 +134,19 @@ export function loadLastmodMap(root = process.cwd()) {
 }
 
 /**
+ * « 23 décembre 2026 » pour un jour 'YYYY-MM-DD' : libellé commun de toutes les dates visibles
+ * tirées de ce module. Calculé en UTC pour ne pas glisser d'un jour selon le fuseau du build.
+ */
+export function dayLabel(day, lang = 'fr') {
+  return new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'fr-FR', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  }).format(new Date(`${day}T00:00:00Z`));
+}
+
+/**
  * Date de dernière modification d'une route, ou null si inconnue (dans ce cas on n'émet
  * PAS de lastmod plutôt que d'inventer une date).
  */

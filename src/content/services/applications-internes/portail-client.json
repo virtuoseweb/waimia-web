@@ -46,7 +46,7 @@
     },
     {
       "q": "À qui appartient le code du portail ?",
-      "a": "À vous. Le code est dans un dépôt à votre nom, la base de données et l'hébergement sont sur vos comptes, et la documentation permet à un autre développeur de reprendre le portail."
+      "a": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre le portail sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
     },
     {
       "q": "Quelle différence avec un MVP SaaS ?",
@@ -76,7 +76,7 @@
     },
     {
       "q": "Who owns the portal code?",
-      "a": "You do. The code sits in a repository in your name, the database and hosting are on your accounts, and the documentation lets another developer take the portal over."
+      "a": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the portal over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
     },
     {
       "q": "What is the difference with a SaaS MVP?",
@@ -164,8 +164,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ À quoi sert un portail client ?",
+      "kicker_en": "§ What is a client portal for?",
       "statement_fr": "Un <i class=\"acc\">portail client</i> est une application web réservée à vos clients, reliée aux données que vous gérez déjà. Chaque client s'y connecte avec son compte et n'y voit que ce qui le concerne : l'avancement de ses dossiers, ses documents, ses devis, ses échanges. Il ne vend rien et ne remplace pas votre CRM : il en expose une partie, de façon contrôlée.",
       "statement_en": "A <i class=\"acc\">client portal</i> is a web application reserved for your customers, linked to the data you already manage. Each customer signs in with their own account and only sees what concerns them: the progress of their cases, their documents, their quotes, their exchanges. It sells nothing and does not replace your CRM: it exposes part of it, in a controlled way.",
       "pills": [
@@ -598,8 +598,8 @@
         {
           "q_fr": "À qui appartient le code du portail ?",
           "q_en": "Who owns the portal code?",
-          "a_fr": "À vous. Le code est dans un dépôt à votre nom, la base de données et l'hébergement sont sur vos comptes, et la documentation permet à un autre développeur de reprendre le portail.",
-          "a_en": "You do. The code sits in a repository in your name, the database and hosting are on your accounts, and the documentation lets another developer take the portal over."
+          "a_fr": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre le portail sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the portal over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         },
         {
           "q_fr": "Quelle différence avec un MVP SaaS ?",

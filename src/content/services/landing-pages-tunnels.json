@@ -3,8 +3,8 @@
   "title_fr": "Landing page de site web et tunnel de conversion · Waimia",
   "title_en": "Website landing pages and conversion funnels · Waimia",
   "seoTitle_fr": "Création de landing page pour PME : des leads triés",
-  "description_fr": "Landing page pour PME : une page par offre, un formulaire qui qualifie, des leads triés dans votre CRM. {{prix.web.extra.page}} € HT la page, prix fixe.",
-  "description_en": "Landing pages and conversion funnels for SMBs: one page per offer, a form that qualifies, leads sorted in your CRM. €{{prix.web.extra.page.en}} per page excl. VAT.",
+  "description_fr": "Landing page pour PME : une page par offre et un formulaire qui trie les demandes. {{prix.web.extra.page}} € HT la page, prix fixe ; {{prix.web.extra.outil}} € HT de plus pour la relier à votre CRM.",
+  "description_en": "Landing pages for SMBs: one page per offer and a form that sorts requests. €{{prix.web.extra.page.en}} excl. VAT per page, fixed price; €{{prix.web.extra.outil.en}} more to connect it to your CRM.",
   "slug": "landing-pages-tunnels",
   "publishedAt": "2026-06-22T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -80,8 +80,8 @@
       "kicker_en": "§ Landing pages",
       "h1_fr": "Création de landing page pour PME : une page qui <i class=\"acc\">convertit</i> et trie vos leads.",
       "h1_en": "A website landing page that <i class=\"acc\">converts</i> and sorts your leads.",
-      "lede_fr": "Une landing page ne sert qu'une offre et qu'une action. Dès sa création, nous y ajoutons un formulaire qui trie les demandes, branché à votre CRM : la demande arrive notée, affectée et suivie. Une page de plus sur votre site : {{prix.web.extra.page}} € HT, prix fixe ; audit préalable gratuit.",
-      "lede_en": "A landing page is devoted to one offer and one action. Waimia adds a qualification funnel that sorts requests, then connects it all to your CRM: the request is scored, assigned and tracked. One more page on your site: €{{prix.web.extra.page.en}} excl. VAT, fixed price; free audit first.",
+      "lede_fr": "Une landing page ne sert qu'une offre et qu'une action. Dès sa création, nous y ajoutons un formulaire qui trie les demandes. Une page de plus sur votre site : {{prix.web.extra.page}} € HT, prix fixe. La relier à votre CRM, pour que chaque réponse crée une fiche, coûte {{prix.web.extra.outil}} € HT de plus. L'audit préalable est gratuit.",
+      "lede_en": "A landing page is devoted to one offer and one action. We add a form that sorts requests. One more page on your site: €{{prix.web.extra.page.en}} excl. VAT, fixed price. Connecting it to your CRM, so that each answer creates a record, costs €{{prix.web.extra.outil.en}} excl. VAT more. The audit beforehand is free.",
       "badges": [
         {
           "label_fr": "Une offre, une page",
@@ -92,8 +92,8 @@
           "label_en": "Qualification questions"
         },
         {
-          "label_fr": "Leads notés dans le CRM",
-          "label_en": "Leads scored in the CRM"
+          "label_fr": "Connexion au CRM en option",
+          "label_en": "CRM connection as an extra"
         },
         {
           "label_fr": "Mesure des conversions",
@@ -132,9 +132,9 @@
           "emphasis": false
         },
         {
-          "value": "CRM branché",
-          "label_fr": "chaque réponse du formulaire alimente la fiche",
-          "label_en": "each form answer feeds the record",
+          "value": "{{prix.web.extra.outil}} €",
+          "label_fr": "HT de plus pour relier le formulaire à votre CRM, prix fixe",
+          "label_en": "excl. VAT more to connect the form to your CRM, fixed price",
           "emphasis": false
         },
         {
@@ -148,8 +148,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Qu'est-ce qu'un tunnel de qualification ?",
+      "kicker_en": "§ What is a qualification funnel?",
       "statement_fr": "Un <i class=\"acc\">tunnel de qualification</i> est une courte suite de questions posées au visiteur avant la prise de contact (besoin, taille, échéance, budget). Les réponses sont enregistrées dans le CRM et servent à classer la demande : vos commerciaux passent moins de temps sur les demandes hors cible.",
       "statement_en": "A <i class=\"acc\">qualification funnel</i> is a short series of questions asked before contact (need, size, timing, budget) whose answers are stored in the CRM and used to rank the request. It cuts time spent on off-target requests.",
       "pills": [
@@ -259,8 +259,8 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui vous reste à la fin",
       "title_en": "What you keep at the end",
-      "lead_fr": "Les pages sont sur votre site, les données dans votre CRM.",
-      "lead_en": "The pages are on your site, the data in your CRM.",
+      "lead_fr": "Les pages sont sur votre site, les données sont à vous.",
+      "lead_en": "The pages are on your site, the data is yours.",
       "items": [
         {
           "title_fr": "Les landing pages",
@@ -279,10 +279,10 @@
           "format_en": "FORMULAIRE"
         },
         {
-          "title_fr": "La connexion au CRM",
-          "title_en": "The CRM connection",
-          "body_fr": "Chaque réponse enregistrée dans la fiche, documentée.",
-          "body_en": "Each answer stored in the record, documented.",
+          "title_fr": "La connexion au CRM, en option",
+          "title_en": "The CRM connection, as an extra",
+          "body_fr": "Chaque réponse enregistrée dans la fiche, documentée : extra à {{prix.web.extra.outil}} € HT.",
+          "body_en": "Each answer stored in the record, documented: €{{prix.web.extra.outil.en}} excl. VAT extra.",
           "format_fr": "CRM",
           "format_en": "CRM"
         },

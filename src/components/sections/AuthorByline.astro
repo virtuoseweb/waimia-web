@@ -4,6 +4,7 @@
 // + dates (publication / mise à jour) + lien « Voir le profil ». Beaucoup plus léger
 // qu'un hero auteur. Champs inline (authorId résolu côté page ultérieurement).
 import type { SectionByType } from '@waimia/ds-kernel';
+import { dayLabel, lastmodFor } from '../../lib/seo/lastmod.mjs';
 
 interface Props {
   data: SectionByType<'author-byline'>;
@@ -17,6 +18,17 @@ const photoAlt = (isFr ? data.photoAlt_fr : data.photoAlt_en) ?? data.name;
 const profileLabel = isFr ? 'Voir le profil' : 'View profile';
 const publishedLabel = isFr ? 'Publié le' : 'Published';
 const updatedLabel = isFr ? 'Mis à jour le' : 'Updated';
+
+// « Mis à jour le » : même source que la fin de page, le JSON-LD et le sitemap (lib/seo/lastmod.mjs),
+// sinon la page porte deux dates. `updatedDate` allume la mention ; son texte ne sert que si la route
+// n'a pas de date connue (aperçu du catalogue).
+let lastmod: string | null = null;
+try {
+  lastmod = lastmodFor(Astro.url.pathname);
+} catch {
+  lastmod = null;
+}
+const updatedDate = data.updatedDate && lastmod ? dayLabel(lastmod, lang) : data.updatedDate;
 ---
 
 <section class="author-byline" data-bg={data.background} data-density={data.density}>
@@ -29,13 +41,13 @@ const updatedLabel = isFr ? 'Mis à jour le' : 'Updated';
         <span class="author-byline__name">{data.name}</span>
         <span class="author-byline__role u-label-sm">{role}</span>
       </div>
-      {(data.publishedDate || data.updatedDate) && (
+      {(data.publishedDate || updatedDate) && (
         <div class="author-byline__dates">
           {data.publishedDate && (
             <span class="author-byline__date">{publishedLabel} {data.publishedDate}</span>
           )}
-          {data.updatedDate && (
-            <span class="author-byline__date">{updatedLabel} {data.updatedDate}</span>
+          {updatedDate && (
+            <span class="author-byline__date">{updatedLabel} {updatedDate}</span>
           )}
         </div>
       )}
