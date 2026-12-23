@@ -1,113 +1,275 @@
 {
-  "$comment": "Requêtes du pack du 6/12 (I1, K8, M8) hors de keywords.json parce que leur page n'existe pas : chacune entre avec la tâche qui crée sa page. Source : rapport-complet.md, ligne citée par entrée.",
+  "$comment": "Requêtes dont la page n'existe pas encore : pages à créer (32-strategie.md, 1.4) et contenus à créer (8.2). Lu par le script de l'annexe B de 32-strategie.md (contrôles C et CO). Quand la page est en ligne, son entrée passe dans docs/seo/keywords.json et quitte ce fichier. volume = volume prudent et difficulty = KD Semrush, définis dans docs/seo/keywords.json ; null = non mesuré.",
   "en_attente_de_page": [
     {
-      "query": "formation ia certifiante",
+      "query": "développement application mobile",
+      "volume": 996,
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
+      "priority": 1,
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 9"
+    },
+    {
+      "query": "agence application mobile",
+      "volume": 1000,
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
+      "priority": 1,
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 13"
+    },
+    {
+      "query": "entreprise développement application mobile",
       "volume": 700,
-      "difficulty": 17,
-      "target": "/formations/ia-entreprise",
-      "cluster": "formation",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4845 (tâche I1)"
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 19"
     },
     {
-      "query": "claude code pricing",
-      "volume": 3500,
-      "difficulty": 5,
-      "target": "/blog/claude-code-prix",
-      "cluster": "claude",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:5152 (tâche I1)"
+      "query": "développeur application mobile",
+      "volume": 549,
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 2"
     },
     {
-      "query": "claude desktop",
-      "volume": 9400,
-      "difficulty": 0,
-      "target": "/ressources/guides/claude-desktop",
-      "cluster": "claude",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:5148 (tâche I1)"
+      "query": "agence développement application mobile",
+      "volume": 500,
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 4"
     },
     {
-      "query": "claude api",
-      "volume": 6600,
-      "difficulty": 0,
-      "target": "/ressources/guides/claude-api",
-      "cluster": "claude",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:5149 (tâche I1)"
-    },
-    {
-      "query": "codex vs claude code",
-      "volume": 1100,
-      "difficulty": 2,
-      "target": "/ressources/comparatifs/claude-code-vs-cursor",
-      "cluster": "claude",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:5172 (tâche I1)"
-    },
-    {
-      "query": "n8n templates",
+      "query": "création application mobile",
       "volume": 450,
-      "difficulty": 1,
-      "target": "/ressources/templates-n8n",
-      "cluster": "n8n",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:5258 (tâche I1)"
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 7"
     },
     {
-      "query": "erp sur mesure",
-      "volume": 350,
-      "difficulty": 0,
-      "target": "/services/erp-crm-sur-mesure",
+      "query": "prix application mobile",
+      "volume": 194,
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 4"
+    },
+    {
+      "query": "créer une application mobile",
+      "volume": 414,
+      "difficulty": null,
+      "target": "/services/application-mobile",
       "cluster": "application-metier",
       "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4185 (tâche I1)"
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 9"
     },
     {
-      "query": "ia immobilier",
-      "volume": 450,
-      "difficulty": 2,
-      "target": "/secteurs/immobilier",
-      "cluster": "secteurs",
+      "query": "application mobile",
+      "volume": 3908,
+      "difficulty": null,
+      "target": "/services/application-mobile",
+      "cluster": "application-metier",
       "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4400 (tâche I1)"
+      "source": "Page à créer au lot P1 (32-, 1.4) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 5"
     },
     {
-      "query": "avocat ia",
-      "volume": 450,
-      "difficulty": 6,
-      "target": "/secteurs/juridique",
-      "cluster": "secteurs",
+      "query": "modèles ia",
+      "volume": null,
+      "difficulty": null,
+      "target": "/modeles-ia",
+      "cluster": "conseil",
       "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4399 (tâche I1)"
+      "source": "Page à créer au lot L15 (32-, 1.4) ; absente des deux outils"
     },
     {
-      "query": "ia recrutement",
+      "query": "plateforme agréée facturation électronique",
+      "volume": 6600,
+      "difficulty": 28,
+      "target": "/ressources/comparatifs/plateforme-agreee-facturation-electronique-pme",
+      "cluster": "automatisation",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "logiciel facturation électronique",
+      "volume": 2900,
+      "difficulty": 54,
+      "target": "/ressources/comparatifs/plateforme-agreee-facturation-electronique-pme",
+      "cluster": "automatisation",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "plateforme facturation électronique",
+      "volume": 880,
+      "difficulty": 44,
+      "target": "/ressources/comparatifs/plateforme-agreee-facturation-electronique-pme",
+      "cluster": "automatisation",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "logiciel gestion pme",
+      "volume": 2100,
+      "difficulty": null,
+      "target": "/ressources/comparatifs/logiciel-gestion-pme",
+      "cluster": "application-metier",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 35"
+    },
+    {
+      "query": "logiciel gestion entreprise",
+      "volume": 900,
+      "difficulty": null,
+      "target": "/ressources/comparatifs/logiciel-gestion-pme",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 10"
+    },
+    {
+      "query": "logiciel de gestion commercial",
+      "volume": 800,
+      "difficulty": null,
+      "target": "/ressources/comparatifs/logiciel-gestion-pme",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 2"
+    },
+    {
+      "query": "logiciel gestion client",
+      "volume": 600,
+      "difficulty": null,
+      "target": "/ressources/comparatifs/logiciel-gestion-pme",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 5"
+    },
+    {
+      "query": "meilleure agence seo",
+      "volume": 1600,
+      "difficulty": 35,
+      "target": "/ressources/guides/choisir-agence-seo-pme",
+      "cluster": "seo",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 0"
+    },
+    {
+      "query": "meilleur consultant seo",
+      "volume": 400,
+      "difficulty": 20,
+      "target": "/ressources/guides/choisir-agence-seo-pme",
+      "cluster": "seo",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 6"
+    },
+    {
+      "query": "comment choisir son agence seo",
+      "volume": 170,
+      "difficulty": 9,
+      "target": "/ressources/guides/choisir-agence-seo-pme",
+      "cluster": "seo",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "ia claude avis",
+      "volume": 260,
+      "difficulty": null,
+      "target": "/blog/claude-avis",
+      "cluster": "claude",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 0"
+    },
+    {
+      "query": "claude ai avis",
+      "volume": 500,
+      "difficulty": null,
+      "target": "/blog/claude-avis",
+      "cluster": "claude",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "claude avis",
+      "volume": 170,
+      "difficulty": null,
+      "target": "/blog/claude-avis",
+      "cluster": "claude",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "application web",
+      "volume": 1300,
+      "difficulty": null,
+      "target": "/blog/application-web-definition",
+      "cluster": "application-metier",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 3"
+    },
+    {
+      "query": "application web et site web",
+      "volume": 150,
+      "difficulty": null,
+      "target": "/blog/application-web-definition",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "lead magnet",
+      "volume": 1600,
+      "difficulty": 21,
+      "target": "/blog/lead-magnet-pme",
+      "cluster": "commercial",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "maillage interne",
+      "volume": 1600,
+      "difficulty": 22,
+      "target": "/blog/maillage-interne-seo",
+      "cluster": "seo",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "arborescence site web",
+      "volume": 1600,
+      "difficulty": 27,
+      "target": "/blog/arborescence-site-web",
+      "cluster": "web",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026"
+    },
+    {
+      "query": "tableau de bord rh",
+      "volume": 1200,
+      "difficulty": 19,
+      "target": "/blog/tableau-de-bord-rh-pme",
+      "cluster": "donnees",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 2"
+    },
+    {
+      "query": "agent conversationnel",
       "volume": 350,
-      "difficulty": 3,
-      "target": "/secteurs/rh-recrutement",
-      "cluster": "secteurs",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4401 (tâche I1)"
-    },
-    {
-      "query": "ia logistique",
-      "volume": 200,
-      "difficulty": 2,
-      "target": "/secteurs/industrie-logistique",
-      "cluster": "secteurs",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4411 (tâche I1)"
-    },
-    {
-      "query": "ia marketing",
-      "volume": 450,
-      "difficulty": 16,
-      "target": "/services/ia-marketing",
-      "cluster": "agence",
-      "priority": 3,
-      "source": "Pack SEO/GEO du 6/12/2026, rapport-complet.md:4506 (tâche K8)"
+      "difficulty": null,
+      "target": "/blog/agent-conversationnel",
+      "cluster": "agents-ia",
+      "priority": 1,
+      "source": "Contenu à créer (32-, 8.2) ; exports Ahrefs et Semrush du 23/11 au 2/12/2026 ; KD Ahrefs 7"
     }
   ]
 }
