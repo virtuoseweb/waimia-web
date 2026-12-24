@@ -2,9 +2,9 @@
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Générer des leads B2B qualifiés · outils de visibilité web",
   "title_en": "Generate qualified B2B leads · web visibility tooling",
-  "seoTitle_fr": "Acquisition client B2B : générer des leads, site et SEO",
-  "description_fr": "Générer des leads B2B : site rapide, référencement Google et IA, publicité en ligne, branchés à votre CRM. Prix fixes, sans devis. Réservez l'audit gratuit.",
-  "description_en": "Generate B2B leads: fast website, Google and AI-engine visibility, online advertising, connected to your CRM. Fixed prices, no quote. Book the free audit.",
+  "seoTitle_fr": "Agence de génération de leads : site, SEO, publicité, prix",
+  "description_fr": "Agence de génération de leads : votre site dès {{prix.web.solo.site}} € HT, puis un pack mensuel dès {{prix.web.pack.visibilite}} € HT pour le référencement et la publicité. Audit gratuit.",
+  "description_en": "Lead generation agency: your website from €{{prix.web.solo.site.en}} excl. VAT, then a monthly pack from €{{prix.web.pack.visibilite.en}} for search and advertising. Free audit.",
   "slug": "systeme-acquisition",
   "publishedAt": "2026-06-29T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -95,32 +95,28 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Marketing digital",
-      "kicker_en": "§ Digital marketing",
-      "h1_fr": "Acquisition client B2B : des outils de <i class=\"acc\">visibilité</i> web pour générer des leads.",
-      "h1_en": "Web <i class=\"acc\">visibility</i> tools to generate B2B leads.",
-      "lede_fr": "Générer des leads B2B, c'est d'abord de l'acquisition client : un site qu'on trouve, qui se lit vite et qui capte un contact propre. Nous construisons le site, son référencement sur Google et dans les moteurs IA, les landing pages et la publicité en ligne, puis nous branchons le tout à votre CRM. Nouveau site dès {{prix.web.solo.site}} € HT, packs mensuels dès {{prix.web.pack.visibilite}} € HT : le site d'Amploi est sorti en 6 semaines.",
-      "lede_en": "Generating B2B leads starts with a site people find, read quickly and that captures a clean contact. We build the site, its visibility on Google and in AI engines, the landing pages and online advertising, then connect it all to your CRM. New site from €{{prix.web.solo.site.en}} excl. VAT, monthly packs from €{{prix.web.pack.visibilite.en}} excl. VAT: Amploi's site shipped in 6 weeks.",
+      "kicker_fr": "§ Système d'acquisition : site, référencement, publicité",
+      "kicker_en": "§ Acquisition system: website, search, advertising",
+      "h1_fr": "Agence de génération de leads : un site, puis un pack qui le <i class=\"acc\">fait trouver</i>",
+      "h1_en": "Lead generation agency: a website, then a pack that gets it <i class=\"acc\">found</i>",
+      "lede_fr": "Votre site est en ligne, et personne ne vous écrit. S'il est dépassé, nous commençons par le refaire, dès {{prix.web.solo.site}} € HT, une fois. S'il est bon, un pack mensuel le fait trouver : {{prix.web.pack.visibilite}} € HT pour le référencement et l'entretien, {{prix.web.pack.acquisition}} € HT avec la publicité en plus.",
+      "lede_en": "Your website is online, and nobody writes to you. If it is out of date, we start by rebuilding it, from €{{prix.web.solo.site.en}} excl. VAT, once. If it is sound, a monthly pack gets it found: €{{prix.web.pack.visibilite.en}} excl. VAT for search visibility and maintenance, €{{prix.web.pack.acquisition.en}} excl. VAT with advertising added.",
       "badges": [
         {
-          "label_fr": "Création de site",
-          "label_en": "Website creation"
+          "label_fr": "TPE et PME, jusqu'à 250 personnes",
+          "label_en": "Businesses of up to 250 people"
         },
         {
-          "label_fr": "SEO, GEO et contenu",
-          "label_en": "SEO, GEO and content"
+          "label_fr": "Prix fixes, sans devis",
+          "label_en": "Fixed prices, no quote"
         },
         {
-          "label_fr": "Publicité en ligne",
-          "label_en": "Online advertising"
-        },
-        {
-          "label_fr": "Branché au CRM",
-          "label_en": "Connected to the CRM"
+          "label_fr": "Packs : trois mois d'engagement",
+          "label_en": "Packs: three-month commitment"
         }
       ],
-      "cta_sub_fr": "Audit de 45 minutes, gratuit et sans engagement. Avant l'appel, notre <a href=\"/ressources/guides/audit-geo-pme\">guide de l'audit GEO</a> donne les contrôles à faire seul.",
-      "cta_sub_en": "45-min audit, free and with no commitment.",
+      "cta_sub_fr": "45 minutes en visio, gratuites : un compte rendu écrit vous dit s'il faut refaire le site ou prendre un pack. Avant l'appel, notre <a href=\"/ressources/guides/audit-geo-pme\">guide de l'audit GEO</a> vous fait vérifier seul si les IA vous citent.",
+      "cta_sub_en": "45 minutes by video call, free: a written report tells you whether to rebuild the website or take a pack. Before the call, our <a href=\"/ressources/guides/audit-geo-pme\">GEO audit guide</a> lets you check on your own whether AI assistants quote you.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
         "label_en": "Book the free audit →",
@@ -128,8 +124,8 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir les outils",
-        "label_en": "See the tools",
+        "label_fr": "Voir ce qui est compris",
+        "label_en": "See what is included",
         "href": "#modules",
         "variant": "ghost"
       },
@@ -140,31 +136,42 @@
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
-      "kicker_en": "§ At a glance",
+      "kicker_fr": "§ Par quoi commencer, et à quel prix",
+      "kicker_en": "§ Where to start, and at what price",
       "metrics": [
         {
-          "value": "Web + IA",
-          "label_fr": "création de site et automatisation, dans un même système",
-          "label_en": "site creation and automation, in one system",
+          "value": "{{prix.web.solo.site}} €",
+          "label_fr": "HT, une fois : un site neuf de cinq pages, le premier prix",
+          "label_en": "excl. VAT, once: a new five-page website, the entry price",
           "emphasis": true
         },
         {
-          "value": "{{prix.web.solo.site}} €",
-          "label_fr": "HT, prix fixe d'un nouveau site vitrine de 5 pages",
-          "label_en": "excl. VAT, fixed price of a new 5-page showcase site"
+          "value": "{{prix.web.pack.visibilite}} €",
+          "label_fr": "HT par mois : référencement et entretien, pack Visibilité",
+          "label_en": "excl. VAT per month: search visibility and maintenance, Visibility pack",
+          "emphasis": false
         },
         {
-          "value": "1 base",
-          "label_fr": "partagée avec le CRM et les automatisations",
-          "label_en": "shared with the CRM and the automations"
+          "value": "{{prix.web.pack.acquisition}} €",
+          "label_fr": "HT par mois : la publicité et LinkedIn en plus, pack Acquisition",
+          "label_en": "excl. VAT per month: advertising and LinkedIn added, Acquisition pack",
+          "emphasis": false
         },
         {
-          "value": "Transfert",
-          "label_fr": "code et contenu remis au client",
-          "label_en": "code and content handed to the client"
+          "value": "{{prix.web.pack.toutenun}} €",
+          "label_fr": "HT par mois : vos e-mails, devis et stocks gérés en plus, pack Tout-en-un",
+          "label_en": "excl. VAT per month: your emails, quotes and stock handled too, All-in-one pack",
+          "emphasis": false
         }
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "anchor": "modules",
+      "html_fr": "<h2>Un site d'abord, un pack ensuite : ce que chaque prix comprend</h2>\n<p>Votre site manque ou date ? Commencez par lui. Il est bon ? Prenez le pack Visibilité, et gardez la publicité pour la suite.</p>\n<table><thead><tr><th>Ce que l'offre réunit</th><th>Ce qui est compris</th><th>Dans quel prix, hors taxes</th></tr></thead><tbody><tr><td><a href=\"/services/site-web-ia\">Votre site</a></td><td>Les pages, un formulaire et la mesure d'audience. Textes, photos et nom de domaine se paient en plus.</td><td>À part, une fois : {{prix.web.solo.site}} € pour une structure d'une à deux personnes, {{prix.web.tpe.site}} € de trois à dix, {{prix.web.pme.site}} € au-delà</td></tr><tr><td><a href=\"/services/seo-geo-contenu\">Son référencement</a></td><td>Trois pages améliorées et deux articles par mois, trente mots-clés suivis</td><td>Les trois packs, dès {{prix.web.pack.visibilite}} € par mois</td></tr><tr><td><a href=\"/services/maintenance-growth\">Son entretien</a></td><td>Mises à jour, sauvegardes, sécurité, petites modifications et {{prix.hebergement}} € d'hébergement</td><td>Les trois packs</td></tr><tr><td><a href=\"/services/publicite-en-ligne\">La publicité</a></td><td>Deux canaux, leurs pages et deux tests par mois ; quatre canaux avec Tout-en-un. Le budget des annonces se paie en plus.</td><td>Acquisition, {{prix.web.pack.acquisition}} € par mois, et Tout-en-un</td></tr><tr><td>LinkedIn, visuels et vidéo</td><td>Deux posts par semaine, quatre visuels et une vidéo par mois</td><td>Acquisition et Tout-en-un</td></tr><tr><td>Vos demandes du quotidien</td><td>E-mails, devis, fournisseurs, stock et service après-vente, jusqu'à 150 demandes par mois</td><td>Tout-en-un, {{prix.web.pack.toutenun}} € par mois</td></tr></tbody></table>\n<p>Les packs s'engagent sur trois mois, puis vous arrêtez quand vous voulez. Vous vendez à d'autres entreprises ? L'acquisition client B2B passe aussi par la prospection et la relance des devis : voyez le <a href=\"/services/systeme-commercial\">système commercial B2B</a>.</p>",
+      "html_en": "<h2>A website first, then a pack: what each price includes</h2>\n<p>No website, or an outdated one? Start there. Is it sound? Take the Visibility pack, and keep advertising for later.</p>\n<table><thead><tr><th>What the offer brings together</th><th>What is included</th><th>In which price, excl. VAT</th></tr></thead><tbody><tr><td><a href=\"/services/site-web-ia\">Your website</a></td><td>The pages, a form and audience measurement. Copy, photos and domain name are paid on top.</td><td>Separate, once: €{{prix.web.solo.site.en}} for a business of one or two people, €{{prix.web.tpe.site.en}} for three to ten, €{{prix.web.pme.site.en}} beyond that</td></tr><tr><td><a href=\"/services/seo-geo-contenu\">Its search visibility</a></td><td>Three pages improved and two articles a month, thirty keywords tracked</td><td>All three packs, from €{{prix.web.pack.visibilite.en}} a month</td></tr><tr><td><a href=\"/services/maintenance-growth\">Its maintenance</a></td><td>Updates, backups, security, small changes and €{{prix.hebergement}} of hosting</td><td>All three packs</td></tr><tr><td><a href=\"/services/publicite-en-ligne\">Advertising</a></td><td>Two channels, their landing pages and two tests a month; four channels with All-in-one. The ad budget is paid on top.</td><td>Acquisition, €{{prix.web.pack.acquisition.en}} a month, and All-in-one</td></tr><tr><td>LinkedIn, visuals and video</td><td>Two posts a week, four visuals and one video a month</td><td>Acquisition and All-in-one</td></tr><tr><td>Your day-to-day requests</td><td>Emails, quotes, suppliers, stock and after-sales, up to 150 requests a month</td><td>All-in-one, €{{prix.web.pack.toutenun.en}} a month</td></tr></tbody></table>\n<p>Packs run for at least three months, then you stop whenever you want. Do you sell to other companies? B2B client acquisition also runs through prospecting and quote follow-ups: see the <a href=\"/services/systeme-commercial\">B2B sales system</a>.</p>"
     },
     {
       "type": "definition-extract",
@@ -215,49 +222,6 @@
         {
           "label_fr": "Passation au système commercial",
           "label_en": "Handover to the commercial system"
-        }
-      ]
-    },
-    {
-      "type": "feature-grid",
-      "anchor": "modules",
-      "background": "paper",
-      "kicker_fr": "§ Les outils",
-      "kicker_en": "§ The tools",
-      "h2_fr": "Quatre outils, branchés au reste",
-      "h2_en": "Four tools, connected to the rest",
-      "lede_fr": "Le site, le contenu, les landing pages et la publicité amènent la demande et la captent. Ensuite, le CRM, les relances et la prospection prennent le relais côté commercial, et l'automatisation traite ce qui entre.",
-      "lede_en": "The site, content, landing pages and advertising bring and capture demand. The CRM, follow-ups and prospecting then take over on the sales side, and automation processes what comes in.",
-      "columns": "2",
-      "fillMedia": "services-layer.svg",
-      "features": [
-        {
-          "icon": "design",
-          "title_fr": "Création de site",
-          "title_en": "Website creation",
-          "body_fr": "La base de tout : un site rapide, structuré pour le SEO et le GEO, mesuré et branché au CRM. Le reste se câble dessus.",
-          "body_en": "The base: a fast site, SEO and GEO structured, instrumented and CRM-wired. Everything plugs into it."
-        },
-        {
-          "icon": "contenu",
-          "title_fr": "Contenu SEO et GEO",
-          "title_en": "SEO and GEO content",
-          "body_fr": "Des articles balisés schema.org, écrits pour votre client cible et tissés en maillage interne : la marque devient visible, et citable par les assistants IA.",
-          "body_en": "Schema.org articles, ICP-targeted, woven into internal linking: the brand becomes visible and AI-citable."
-        },
-        {
-          "icon": "qualif",
-          "title_fr": "Landing pages et tunnels",
-          "title_en": "Landing pages and funnels",
-          "body_fr": "Des pages par persona et des tunnels de qualification : chaque visite est captée, notée et orientée vers ce qui convertit.",
-          "body_en": "Per-persona pages and qualification funnels: every visit is captured, scored and steered toward what converts."
-        },
-        {
-          "icon": "tracking",
-          "title_fr": "Publicité en ligne",
-          "title_en": "Online advertising",
-          "body_fr": "Campagnes sur Google, Meta, TikTok ou Pinterest, visuels, landing pages et tests A/B. Le budget publicitaire se paie directement aux plateformes.",
-          "body_en": "Campaigns on Google, Meta, TikTok or Pinterest, visuals, landing pages and A/B tests. The ad budget is paid directly to the platforms."
         }
       ]
     },
@@ -328,8 +292,8 @@
       "background": "paper",
       "kicker_fr": "§ Les prix",
       "kicker_en": "§ Pricing",
-      "h2_fr": "Un <i class=\"acc\">site</i>, puis trois packs pour le faire trouver",
-      "h2_en": "A <i class=\"acc\">website</i>, then three packs to get it found",
+      "h2_fr": "Les quatre <i class=\"acc\">prix</i>, ligne par ligne",
+      "h2_en": "The four <i class=\"acc\">prices</i>, line by line",
       "lede_fr": "Le site se paie une fois, à prix fixe selon la taille de votre structure. Les packs mensuels réunissent ensuite maintenance, référencement, publicité et communication. Pas de devis : l'audit gratuit de 45 minutes en visio suffit pour choisir. Le détail complet est sur la page tarifs.",
       "lede_en": "The site is paid once, at a fixed price based on the size of your business. The monthly packs then combine maintenance, SEO, advertising and communication. No quote: the free 45-minute audit by video call is enough to choose. Full details are on the pricing page.",
       "tiers": [
@@ -543,5 +507,6 @@
         }
       ]
     }
-  ]
+  ],
+  "seoTitle_en": "Lead generation agency: website, SEO, ads and prices"
 }
