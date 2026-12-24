@@ -1,7 +1,8 @@
 import { teinte } from '../../kit-v15/teintes.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs'; import { lignesDe } from '../../kit-v15/lignes.mjs'; import { nu } from '../../kit-v15/textes.mjs';
 import { F, T, n, GENS, cycliste, debout, brasDevant } from './formation15-gens.mjs'; import { defsCour, paves, portail, lanterne, ombre, lointain, tuiles, briques } from './formation15-cour.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 
-const vues = new Map(), T0 = 60.6;
+const vues = new Map(), T0 = 60.6; garde(vues);
 export const largeEm = (t) => { if (!vues.has(t)) { const s = `I ${t}`; let a = 0, b = 90 * (s.length + 3); while (b - a > .4) { const c = (a + b) / 2; if (lignesDe(s, 100, c, 800) > 1) a = c; else b = c; } vues.set(t, (b - T0) / 100); } return vues.get(t); };
 const FAIBLE = /(?:^|\s)(?:à|a|de|du|des|le|la|les|un|une|en|et|ou|où|au|aux|se|sa|son|ses|ce|sur|par|pour|dans|avec|sans|qui|que|dont|votre|notre|vos|nos)$/i;
 export function chaux(mots, L, H, kmax, { il = .97, max = 400, ec = 1.55 } = {}) { let r = null;

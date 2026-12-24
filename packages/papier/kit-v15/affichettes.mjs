@@ -1,6 +1,7 @@
 import { theatre, cssTheatre, tirage } from './theatre.mjs'; import { titreAffiche } from './scenes/abribus.mjs';
+import { garde } from './compteurs.mjs';
 const L = 400;
-let n = 0;
+let n = 0; garde(() => n, (v) => { n = v; });
 export function affichette({ slug, nom = 'bleu', court = '', ratio = .75, heure = 'jour', pfx }) {
   const H = Math.round(L / ratio), t = court && ratio <= .9 ? titreAffiche(court, 344, H * .33, 68) : null, id = pfx || `cf${++n}`;
   const mot = t ? `<svg class="af-titre" viewBox="0 0 ${L} ${H}" aria-hidden="true" focusable="false">${t.li.map((x, i) => `<text x="24" y="${(24 + t.c * (.76 + i * .98)).toFixed(1)}" font-size="${t.c.toFixed(1)}">${x}</text>`).join('')}</svg>` : '';

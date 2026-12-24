@@ -10,6 +10,7 @@ import { prix, accordDe, questions, jsQuestions, cssDecision, mouvementDecision 
 import { laFin, cssFin, mouvementFin } from './sous-service16-fin.mjs';
 import { ailleurs, vignettes, cssAilleurs } from './sous-service16-ailleurs.mjs';
 import { cssOuverture, cssCorps, cssMouvement } from './sous-service16-css.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 export const ouvre = Object.assign((m) => ({ ...ouverture(m), script: [jsFils, jsQuestions] }), { h: ouverture.h });
 const nu1 = (rend) => ({ fond: 'papier', h: [0, 0], visuel: 0, rend: (s, u) => rend(s, u) });
 export const propres = {
@@ -39,4 +40,4 @@ export const finir = (S, { M, mod }) => { const L = mod.sections, de = (id) => L
   for (const k of Object.keys(S)) S[k] = S[k].replace(/<!--tm:[\w:-]+-->/g, '');
   if (!charge(mod).some((c) => c.g === 'cv')) for (const k of Object.keys(S)) S[k] = S[k].replaceAll(dessin('cv'), dessin('feuille')); };
 const FEUILLE = `.page{--grain:url(${GRAIN.uri})}` + cssGens + cssOutils + cssOuverture + cssCorps + cssExemple + cssExercice + cssSuite + cssPreuve + cssErreur + cssDecision + cssFin + cssAilleurs + cssMouvement.replace('/*tm:suite*/', () => mouvementExemple + mouvementPreuve + mouvementErreur + mouvementSuite + mouvementDecision + mouvementFin);
-export let css = FEUILLE;
+export let css = FEUILLE; garde(() => css, (v) => { css = v; });

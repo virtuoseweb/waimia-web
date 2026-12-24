@@ -1,10 +1,11 @@
 import { decoupe } from './papier.mjs';
+import { garde } from './compteurs.mjs';
 const n = (x) => +x.toFixed(2);
 const rr = (x, y, w, h, r) => `M${n(x + r)} ${n(y)}h${n(w - 2 * r)}a${r} ${r} 0 0 1 ${r} ${r}v${n(h - 2 * r)}a${r} ${r} 0 0 1 ${-r} ${r}h${n(2 * r - w)}a${r} ${r} 0 0 1 ${-r} ${-r}v${n(2 * r - h)}a${r} ${r} 0 0 1 ${r} ${-r}z`;
 const rond = (x, y, r) => `M${n(x - r)} ${n(y)}a${r} ${r} 0 1 0 ${2 * r} 0a${r} ${r} 0 1 0 ${-2 * r} 0z`;
 const barres = (l) => l.map(([x, y, w, h = 9]) => `M${n(x)} ${n(y)}h${n(w)}v${h}h${n(-w)}z`).join('');
 const tourne = (a, x, y, h) => { const r = (-a * Math.PI) / 180, c = Math.cos(r), s = Math.sin(r), t = (X, Y) => [n(X * c - Y * s), n(X * s + Y * c)], [ox, oy] = t(-.55, .8), [tx, ty] = t(1.3, -2); return `<g transform="rotate(${a} ${x} ${y})" style="--ox:${ox};--oy:${oy};--tx:${tx}px;--ty:${ty}px">${h}</g>`; };
-let k = 0;
+let k = 0; garde(() => k, (v) => { k = v; });
 const p = (d, f, z = 10, o = {}) => decoupe(`ob${k++}`, d, { z, fond: f, tr: o.tr ?? `color-mix(in srgb,${f} 62%,#fff)`, ...o });
 const t = (d, f, c = '') => `<path${c ? ` class="${c}"` : ''} d="${d}" fill="${f}"/>`, l = (d, f, w, c = '') => `<path${c ? ` class="${c}"` : ''} d="${d}" fill="none" stroke="${f}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const g = (c, h, s = '') => `<g class="${c}"${s ? ` style="${s}"` : ''}>${h}</g>`;

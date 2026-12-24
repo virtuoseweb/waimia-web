@@ -4,6 +4,7 @@ import { vitre, bande, RAME, cssVitre } from './implantation16-vitre.mjs';
 import { voyageur, tasse, attend, cssGens, cssQui, RAIES } from './implantation16-gens.mjs'; import { couverture } from './implantation16-objets.mjs';
 import { geste, cssMoments } from './implantation16-moments.mjs';
 import { projets, cssWagon } from './implantation16-wagon.mjs'; import { quai, cssQuai } from './implantation16-quai.mjs'; import { tarif, cssPrix } from './implantation16-prix.mjs'; import { cssFin } from './implantation16-fin.mjs'; import { cssVoie, neuf } from './implantation16-voie.mjs'; import { cssMouvement, script as pas } from './implantation16-mouvement.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 export { place, finir } from './implantation16-fin.mjs';
 PAGES.implantation.teinte = 'bleu';
 PAGES.implantation.voisines = ['/cas-clients/desangles-peinture', '/secteurs/industrie-logistique'];
@@ -13,7 +14,7 @@ PLAN.implantation = { ...avantHier,
   prix: (s) => une(s, 'tarif', { lignes: s.lignes, note: s.note }),
   projets: (s) => une(s, 'vitres', { texte: s.texte, raison: s.raison, cartes: s.cartes, passage: s.passage }),
   plan: (s) => une(s, 'quai', { texte: s.texte, clause: s.clause, suite: s.suite, metiers: s.metiers, appel: s.appel, boutons: s.boutons, mention: s.mention }) };
-let ici = null;
+let ici = null; garde(() => ici, (v) => { ici = v; });
 const usage = (v, vb = '-20 -450 1040 460', cls = '') => `<svg class="${cls}" viewBox="${vb}" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false"><use href="#iv-${v.dessin}"/></svg>`;
 
 const gens = (cls, dedans, vb) => `<svg class="ip-gens ${cls}" viewBox="${vb}" aria-hidden="true" focusable="false">${dedans}</svg>`;

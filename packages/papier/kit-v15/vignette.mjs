@@ -1,6 +1,7 @@
 import { theatre } from './theatre.mjs';
+import { garde } from './compteurs.mjs';
 const S = 'https://waimia.com', ROT = [-1.7, 1.3, -.9, 1.8, -1.2];
-let n = 0;
+let n = 0; garde(() => n, (v) => { n = v; });
 export const vignette = ({ slug, nom = 'bleu', heure = 'jour', href = '', titre = '', genre = '', raison = '', ratio = 1.5 }) => { const i = n++, [b, a] = href ? ['a', ` href="${href.startsWith('/') ? S + href : href}"`] : ['div', ' aria-hidden="true"'];
   return `<${b} class="vg${href ? '' : ' vg-nue'}"${a} style="--r:${ROT[i % 5]}deg"><span class="vg-o"><span class="vg-f" data-visuel>${theatre({ slug, pfx: `vg${i}`, ratio, nom, heure, cadre: 'foyer', zoom: 1.1 })}</span></span>${titre ? `<span class="vg-t">${genre ? `<span>${genre}</span>` : ''}<b>${titre}</b>${raison ? `<span class="mo-vr">${raison}</span>` : ''}</span>` : ''}</${b}>`; };
 export const cssVignette = `

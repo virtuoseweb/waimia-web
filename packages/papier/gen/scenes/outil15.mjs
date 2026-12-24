@@ -2,6 +2,7 @@ import { riche } from '../../kit-v15/textes.mjs';
 import { ouvre, cssOuverture } from './outil15-ouverture.mjs'; import { cssPlomb } from './outil15-plomb.mjs'; import { cssBuste } from './outil15-buste.mjs'; import { cssGens, cssTablier } from './outil15-gens.mjs';
 import { remplir, feuilleSeule, cssFeuille, jsFeuille } from './outil15-feuille.mjs'; import { envoi, laPage, pageSeule, dessine, cssEnvoi } from './outil15-envoi.mjs'; import { articles, tirer, interdits, cssArticles } from './outil15-articles.mjs';
 import { calcul, cssCalcul, jsCalcul } from './outil15-calcul.mjs'; import { pourqui, loi, cssRegles } from './outil15-regles.mjs'; import { finale, cssFin } from './outil15-fin.mjs'; import { cssMouvement } from './outil15-mouvement.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 const jour = ['conseil', 'jour'], passe = (o) => (typeof o === 'string' ? riche(o) : Array.isArray(o) ? o.map(passe) : o && typeof o === 'object' ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, passe(v)])) : o);
 const note = (c) => ({ fond: 'papier', rend: (s, u) => `<div class="${c}" id="${s.id}">${s.corps.map((b) => u.paras(b.p)).join('')}</div>`, h: [120, 90] });
 export { ouvre };
@@ -27,5 +28,5 @@ export function finir(S, { mod }) {
   if (R && S[R]) { vers[R] = reste[R] || S[R]; delete reste[R]; }
   for (const k of Object.keys(S)) delete S[k]; Object.assign(S, vers, reste);
 }
-export let css = [cssPlomb, cssBuste, cssGens, cssTablier, cssOuverture, cssFeuille, cssEnvoi, cssArticles, cssRegles, cssFin, cssMouvement, '.fl-bord,.fl-ligne{display:none!important}'].join('\n');
+export let css = [cssPlomb, cssBuste, cssGens, cssTablier, cssOuverture, cssFeuille, cssEnvoi, cssArticles, cssRegles, cssFin, cssMouvement, '.fl-bord,.fl-ligne{display:none!important}'].join('\n'); garde(() => css, (v) => { css = v; });
 export const script = [jsFeuille];

@@ -4,6 +4,7 @@ import { partie, questions, cloture, temoin, tableau, bouton, appel } from '../.
 import { abribus, cssAbribus, STYLE_ABRI, titreAffiche } from '../../kit-v15/scenes/abribus.mjs'; import { ligne, quai, cssLigne } from '../../kit-v15/scenes/ligne.mjs';
 import { regler, vitre, carton, vues, detail } from './billet-affiches.mjs';
 import { bref, tri, exemples, boulier, type, distributeur, decision, note, rang, barrees, risques, cssBillet } from './billet.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 const LISTE = (() => { try { return JSON.parse(fs.readFileSync(new URL('../../donnees/courts.json', import.meta.url), 'utf8')); } catch { return {}; } })();
 const NUIT = teinte('bleu', 'nuit'), CAT = Object.fromEntries(JSON.parse(fs.readFileSync(new URL('../../donnees/catalogue.json', import.meta.url), 'utf8')).map((x) => [x.url, { ...x, liste: LISTE[x.url] || {}, h1: (x.h1 || '').replace(/([’'])\s+/g, '$1').replace(/\s+([.,])/g, '$1') }]));
 const IMG = { avatar: '/_blob/783a37e1c787f91a04c42ed89d31bd62', simon: '/_blob/bc7dd80439284e33239c66b0a9e32f48' }, SITE = 'https://waimia.com';
@@ -171,7 +172,7 @@ const table = (tb, titre, sans, al) => (al === 'plie' ? replie(tb.ferme) : (x) =
 const tabler = ({ legende, tetes, lignes, scene }, titre, sans, al) => `<div class="bi-large${scene ? ' bi-types' : ` bi-tab bi-c${tetes.length}${al ? ` bi-${al}` : ''}`}">${tableau({ legende: legende || `<span class="vh">${titre}</span>`, tetes, lignes: lignes.map((l, i) => l.map((c, k) => { const m = !k && /^<b>(.+?)<\/b>\s+(.+)$/.exec(c); return scene ? (k ? c : type(scene[i], m[1], m[2], sans)) : k ? ouiNon(c) : m ? `${m[1]}<span class="bi-sous">${m[2]}</span>` : c.replace(/^<b>(.+)<\/b>$/, '$1'); })) })}</div>`;
 const FIGURES = { tri, exemples, boulier, risques: (b) => risques(b.lignes), client: (b) => `<div class="bi-large bi-client">${temoin({ img: b.img, l: 1600, h: 1000, alt: b.alt, nom: b.nom, chiffre: b.chiffre, fait: b.fait, texte: b.textes.map((x) => `<p>${x}</p>`).join('') })}</div>`,
   decision: (b) => decision({ ...b, verdicts: Object.fromEntries(Object.entries(b.verdicts).map(([k, v]) => [k, { ...v, bouton: (v.boutons || []).map(([x, h]) => bouton(x, h, 1)).join('') }])) }) };
-let nc = 0;
+let nc = 0; garde(() => nc, (v) => { nc = v; });
 function corps(blocs, p, sans) {
   let out = '', txt = [], marge = '', apres = [], suit = 0;
   const ferme = () => { if (txt.length || marge) out += rang(txt.join(''), marge, apres.join('')); txt = []; marge = ''; apres = []; };

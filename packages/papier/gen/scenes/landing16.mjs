@@ -4,9 +4,10 @@ import { tasHeros, listing, fondTiroir, cartographie, lectrice, enveloppe, ton, 
 import { elle, POSES } from './landing16-elle.mjs';
 import { enTrois, troisTiroirs, extrait, passages } from './landing16-reponse.mjs'; import { choix } from './landing16-choix.mjs'; import { clients, derriere } from './landing16-preuve.mjs'; import { cout, etapes, cartes } from './landing16-prix.mjs'; import { pieces } from './landing16-pieces.mjs'; import { salle, finSemaine, reponses } from './landing16-fin.mjs';
 import { cssLanding } from './landing16-css.mjs'; import { jsLanding } from './landing16-geste.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 
 const JOUR = /\b(lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\b/i, brut = (h) => String(h).replace(/<[^>]+>/g, ''), attr = (t) => brut(riche(t)).replace(/&nbsp;/g, '\u00a0').replace(/"/g, '&quot;');
-let P = {};
+let P = {}; garde(() => P, (v) => { P = v; });
 const signetsDe = (h) => [...(h || '').matchAll(/<a href="(#[^"]+)">([^<]+)<\/a>/g)].map((m) => ({ a: m[1], mot: m[2] }));
 const paras = (t) => String(t || '').split('\n\n').filter(Boolean).map((p) => `<p>${riche(p).replace(/([.?!:]\s(?:La|Le|Les|Un|Une|Il|Elle)) /g, '$1&nbsp;')}</p>`).join('');
 const bois = () => teinte(P.nom, 'nuit');

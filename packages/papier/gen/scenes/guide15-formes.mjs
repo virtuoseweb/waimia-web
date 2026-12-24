@@ -1,8 +1,9 @@
 import { cotes, ht, som } from './billet-modele.mjs'; import { FORMES, COTES } from './guide-formes.mjs'; import { bouge } from './guide-classeur.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 
 const lignes = (l) => l.map((x, i) => `<path class="gc-t" d="M24 ${76 + i * 20}h${x}v8h${-x}Z"/>`).join('');
 export const feuillet = (i = 0) => `<svg viewBox="0 0 220 300" focusable="false"><path class="gc-p" d="M0 0H220V300H0Z"/><path class="gc-s" d="M16 ${i === 1 ? 88 : 24}h${[136, 178, 96][i % 3]}v${i === 1 ? 24 : 26}h${-[136, 178, 96][i % 3]}Z"/><path class="gc-e" d="M24 32h${[108, 126, 84][i % 3]}v10h${-[108, 126, 84][i % 3]}Z"/>${lignes([[168, 132, 150, 96], [150, 164, 120, 140], [120, 92, 134, 70]][i % 3])}</svg>`;
-let nc = 0;
+let nc = 0; garde(() => nc, (v) => { nc = v; });
 export const chemises = (b, piece = feuillet) => { const id = `gc${++nc}`; return `<div class="bi-large gu-chemises gc" style="--n:${b.liste.length}" data-visuel>${b.liste.map((x, i) => `<section class="gu-ch" style="--i:${i}"><span class="gc-dos" aria-hidden="true"></span><span class="gc-f" aria-hidden="true"><span class="gc-in"></span><span class="gc-in"></span><span class="gc-pi">${piece(i)}</span></span><h3><label><input type="radio" name="${id}"><span>${x.t}</span></label></h3><ul class="puces">${x.l.map((y) => `<li><p>${y}</p></li>`).join('')}</ul></section>`).join('')}</div>`; };
 
 export const depot = ({ id, titre, textes, agir, couverture, attache, classe = '', style = '' }) => `<section class="partie gu-f gu-carte${classe}" id="${id}" aria-labelledby="t-${id}" data-ressource style="${style}">${attache}<div class="gu-res-t"><h2 class="titre" id="t-${id}">${titre}</h2>${textes}${agir}</div><div class="gu-res-v" data-visuel aria-hidden="true"><span></span><span></span>${couverture}<span class="gu-pince"></span></div></section>`;

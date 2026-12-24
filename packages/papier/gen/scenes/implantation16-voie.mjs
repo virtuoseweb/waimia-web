@@ -1,8 +1,9 @@
 import { teinte } from '../../kit-v15/teintes.mjs';
 import { PAYS } from './implantation16-vitre.mjs'; import { cliente, simon, p } from './implantation16-gens.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 const ROUTES = { toulouse: ['vignes', 'plaine', 'canal'], montpellier: ['vignes', 'canal', 'garrigue'], marseille: ['vignes', 'canal', 'garrigue'], lyon: ['vignes', 'bocage', 'monts'], dijon: ['vignes', 'plaine', 'bocage'], strasbourg: ['vignes', 'plaine', 'sapins'], paris: ['vignes', 'bocage', 'plaine'], lille: ['vignes', 'bocage', 'plaine'], nantes: ['vignes', 'plaine', 'bocage'], bordeaux: ['vignes', 'plaine', 'bocage'] };
 export const route = (v) => ROUTES[v.dessin] || ['vignes', 'plaine', 'bocage'];
-const faits = new Set(); export const neuf = () => faits.clear();
+const faits = new Set(); export const neuf = () => faits.clear(); garde(faits);
 export const pays = (v, k) => { if (k === v.pays && !v.siege) return '<use href="#iw-lepays"/>'; if (faits.has(k)) return `<use href="#ip-p-${k}"/>`; faits.add(k); return `<g id="ip-p-${k}">${PAYS[k]()}</g>`; };
 const SOLEIL = [[1290, 240, 56], [980, 276, 62], [760, 300, 66]], HAUTS = { plaine: 146, sapins: 150 };
 export function voie(v, i, { ciel = 'var(--fond)' } = {}) {

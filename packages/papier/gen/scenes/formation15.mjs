@@ -1,9 +1,10 @@
 import { ouvre as laOuverture, cssOuverture } from './formation15-ouverture.mjs'; import { cssPapiers } from './formation15-gens.mjs'; import { cssCour } from './formation15-cour.mjs'; import { btns, paras, texteDe } from './formation15-outils.mjs'; import { riche } from '../../kit-v15/textes.mjs';
 import { frise, friseTexte, enNiveaux, cssChoix, cssNiveaux, jsNiveaux } from './formation15-niveaux.mjs'; import { tache, cssTache } from './formation15-tache.mjs'; import { prix, tarif, estTarif, cssPrix, cssPrixChoix } from './formation15-prix.mjs'; import { laFin, cssFin } from './formation15-fin.mjs';
 import { consigne, cssConsigne } from './formation15-consigne.mjs'; import { atelier, cssAtelier } from './formation15-atelier.mjs'; import { poteau, cssPoteau } from './formation15-poteau.mjs'; import { slalom, cssSlalom } from './formation15-slalom.mjs'; import { avecPompe, cssPompe } from './formation15-pompe.mjs';
-let photo = '';
+import { garde } from '../../kit-v15/compteurs.mjs';
+let photo = ''; garde(() => photo, (v) => { photo = v; });
 export const ouvre = Object.assign((m) => { photo = m.photo || ''; return laOuverture(m); }, { h: laOuverture.h });
-export const propres = {};
+export const propres = {}; garde(propres);
 export const place = () => '';
 const groupe = (mod, id) => { const L = mod.sections, i = L.findIndex((s) => s.id === id); if (i < 0) return []; let j = i + 1; while (j < L.length && L[j].bloc !== 'suite' && !L[j].h2 && !(L[j].bloc === 'cloture' && !/-\d+$/.test(L[j].id || ''))) j++; return L.slice(i, j); };
 const demande = (x) => `<div class="ve-dem"><div><h3>${riche(x.h2 || x.titre)}</h3>${paras(x.texte || '')}</div><div><div class="ctas">${btns(x.boutons)}</div>${x.mot || x.mention ? `<p>${riche(x.mot || x.mention)}</p>` : ''}</div></div>`;

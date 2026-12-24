@@ -1,5 +1,6 @@
 import { cap, plie, raies, laMain, tete as laTete, simon } from './formation15-corps.mjs';
-export const n = (x) => +(+x).toFixed(1); const D = Math.PI / 180; let no = 0;
+import { garde } from '../../kit-v15/compteurs.mjs';
+export const n = (x) => +(+x).toFixed(1); const D = Math.PI / 180; let no = 0; garde(() => no, (v) => { no = v; });
 export const F = (c, d, x = '') => `<path class="ve-${c}"${x} d="${d}"/>`;
 export const T = (c, d, e, x = '') => `<path class="ve-t ve-t${c}" style="stroke-width:${e}"${x} d="${d}"/>`;
 const rond = (c, x, y, r) => `<circle class="ve-${c}" cx="${n(x)}" cy="${n(y)}" r="${n(r)}"/>`;

@@ -4,6 +4,7 @@ import * as PA from './papeterie.mjs'; import * as FI from './fichier.mjs'; impo
 import { heros, planH, cadreH, anneaux, fil, signature } from './heros.mjs'; import { entete } from './base.mjs'; import { pied } from './pied.mjs';
 import { theatre, cssTheatre } from './theatre.mjs'; import { vignette, cssVignette } from './vignette.mjs'; import { objet, objetPour, cssObjets } from './objets.mjs'; import { TEINTES } from './teintes.mjs';
 import { riche as richeKit, nu, TECHNIQUES } from './textes.mjs'; import { ht, lignesDe } from './lignes.mjs'; import { cssMoteur, cssDessin } from './moteur-css.mjs';
+import { garde } from './compteurs.mjs';
 const riche = (t, adr = false) => richeKit(t, adr);
 const lis = (f, d) => { try { return JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8')); } catch { return d; } };
 const CAT = lis('../donnees/catalogue.json', []), PAR = new Map(CAT.map((p) => [p.url, p])), RUB = lis('../donnees/rubriques.json', {}), COURTS = { ...lis('../donnees/courts.json', {}), ...RUB }, REGLAGE = lis('./hauteurs.json', {}), CADRES = lis('./cadrages.json', {});
@@ -41,7 +42,7 @@ const maj = (t) => (/^[a-zà-ÿœ][a-zà-ÿœ’' ]/.test(t) ? t[0].toUpperCase(
 const nom1 = (x) => { const g = /^\*\*([^*]{2,60}?)\s*([:.])?\*\*\s*([:.])?\s+(\S[\s\S]*)$/.exec(x), s = g && (g[2] || g[3]) ? [g[1], g[4]] : (/^([A-ZÀ-Ý0-9«][^:.!?[\]*`]{2,45}?) ?: (\S[\s\S]*)$/.exec(x) || []).slice(1); return s.length ? { t: s[0], d: maj(s[1]).replace(/\s*[;,]$/, '.') } : null; };
 const noms = (l) => l.map((x) => (typeof x === 'string' ? nom1(x) : x.t ? { t: x.t, d: x.d || '' } : null));
 
-let nImg = 0;
+let nImg = 0; garde(() => nImg, (v) => { nImg = v; });
 const slugDe = (src) => { const m = /\/ds\/([\w-]+?)(?:-(?:paper|ink))?\.(?:webp|png|jpg|svg)$/.exec(src || ''); return m && CADRES[m[1]] ? m[1] : ''; };
 const SERVIE = /^\/(?:images\/cases|logos)\/[\w./-]+$/, photoDe = (u = '', { images = {}, servies } = {}) => images[u] || (/^\/_blob\//.test(u) ? u : SERVIE.test(u) ? (servies?.add(u), u) : '');
 const image = ({ img, src, alt = '', legende = '' }, x = {}) => { const u = img || src, s = slugDe(u), v = s ? '' : photoDe(u, x), nom = x.nom || 'bleu'; if (!s && !v) return ''; return `<figure class="mo-fig" data-visuel>${s ? theatre({ slug: s, pfx: `mf${++nImg}`, ratio: 1.6, nom, cadre: 'foyer' }) : `<img src="${v}" alt="${nu(riche(alt))}" loading="lazy">`}${legende ? `<figcaption>${riche(legende)}</figcaption>` : ''}</figure>`; };

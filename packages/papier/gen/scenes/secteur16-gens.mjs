@@ -1,5 +1,6 @@
+import { garde } from '../../kit-v15/compteurs.mjs';
 const n = (x) => +(+x).toFixed(1);
-let no = 0; const neuf = (p) => `${p}${++no}`;
+let no = 0; const neuf = (p) => `${p}${++no}`; garde(() => no, (v) => { no = v; });
 const D = Math.PI / 180;
 const cap = ([x1, y1], a, [x2, y2], b) => { const d = Math.hypot(x2 - x1, y2 - y1) || .01, t = Math.atan2(y2 - y1, x2 - x1), k = Math.acos(Math.max(-1, Math.min(1, (a - b) / d))), p = (x, y, r, q) => `${n(x + r * Math.cos(q))} ${n(y + r * Math.sin(q))}`; return `M${p(x1, y1, a, t + k)}L${p(x2, y2, b, t + k)}A${n(b)} ${n(b)} 0 ${k > Math.PI / 2 ? 1 : 0} 0 ${p(x2, y2, b, t - k)}L${p(x1, y1, a, t - k)}A${n(a)} ${n(a)} 0 ${k > Math.PI / 2 ? 0 : 1} 0 ${p(x1, y1, a, t + k)}Z`; };
 const plie = (a, b, l1, l2, s) => { const d = Math.hypot(b[0] - a[0], b[1] - a[1]) || .01, m = Math.max(Math.min(d, l1 + l2 - .4), Math.abs(l1 - l2) + .4), u = [(b[0] - a[0]) / d, (b[1] - a[1]) / d], x = (l1 * l1 - l2 * l2 + m * m) / (2 * m), h = Math.sqrt(Math.max(0, l1 * l1 - x * x)); return { c: [a[0] + u[0] * x - s * u[1] * h, a[1] + u[1] * x + s * u[0] * h], f: [a[0] + u[0] * m, a[1] + u[1] * m] }; };

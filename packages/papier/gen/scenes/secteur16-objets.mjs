@@ -1,5 +1,6 @@
 import { figure } from './secteur16-gens.mjs'; import { chemin } from './secteur16-pieces.mjs';
 import { mainGauche, manche, silhouette, tientDessous, tientDessus, bordManche } from './rival-mains.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 export const n = (x) => +(+x).toFixed(1);
 export const svg = (vb, c, cl = '', at = '') => `<svg${cl ? ` class="${cl}"` : ''} viewBox="${vb}" aria-hidden="true" focusable="false"${at}>${c}</svg>`;
 export const MOTIFS = ['hachure', 'croise', 'ecaille', 'grain'];
@@ -48,11 +49,11 @@ export const crayon = (L = 420, e = 30) => { const a = L - e * 2.3; return `${P(
 const BANDE = `M62 92V15${Array.from({ length: 8 }, (_, i) => `L${68 + i * 12} 9L${74 + i * 12} 15`).join('')}V92Z`, CORPS = 'M26 76H214Q226 76 226 88V142H14V88Q14 76 26 76Z';
 export const laMachine = (fantome = 0) => svg('0 0 240 150', `<g class="ma">${fantome ? P('ma-c', CORPS) + P('ma-c', BANDE.replace(/V92Z$/, 'V76').replace(/^M62 92/, 'M62 76')) : `${P('ma-o', 'M4 86H210V150H4Z')}${P('ma-p', BANDE)}${P('ma-t', b(74, 25, 40, 6))}${P('ma-l', [0, 1, 2].map((i) => b(88, 38 + i * 12, 30, 5) + b(130, 38 + i * 12, 16, 5)).join(''))}${P('ma-h', [0, 1, 2].map((i) => b(74, 36.500 + i * 12, 7, 8)).join(''))}${P('ma-c', CORPS)}${P('ma-c2', 'M26 76H214Q226 76 226 88V90H14V88Q14 76 26 76Z')}${P('ma-f', 'M52 80H168V87H52Z')}${P('ma-k', [0, 1, 2].map((r) => [0, 1, 2, 3, 4].map((c) => `M${32 + c * 20} ${100 + r * 13}h14v8h-14Z`).join('')).join(''))}${P('ma-e', 'M146 99H212V130H146Z')}${P('ma-h', b(154, 105, 13, 19))}`}</g>`, 'gl-mac');
 
-let nt = 0;
+let nt = 0; garde(() => nt, (v) => { nt = v; });
 export const trou = (w, h, contenu = '', { forme = 'ticket', N, a, z = [.93, .86, .8], cx = w / 2, cy = h / 2, levre = 5, fond = 'gl-tf' } = {}) => { const id = `gl-tr${++nt}`, d = contour(forme, w, h, { ...(N ? { N } : {}), ...(a ? { a } : {}) }), G = `M${-w} ${-h}H${2 * w}V${2 * h}H${-w}Z`;
   return `<clipPath id="${id}"><path d="${d}"/></clipPath>${levre ? `<path class="gl-lv" d="${d}" stroke-width="${levre * 2}"/>` : ''}<g clip-path="url(#${id})">${P(fond, `M0 0H${w}V${h}H0Z`)}${contenu}${z.map((e, i) => `<g transform="translate(${n(cx)} ${n(cy)}) scale(${e}) translate(${n(-cx)} ${n(-cy)})">${`<path class="gl-f${i + 1}" fill-rule="evenodd" d="${G}${d}"/>`}${P(`gl-f${i + 1}o`, `M${-w} ${-h}H${2 * w}L${w} 0H0ZM${2 * w} ${-h}V${2 * h}L${w} ${h}V0Z`, ` clip-path="url(#${id}h)"`)}</g>`).reverse().join('')}</g><clipPath id="${id}h"><path clip-rule="evenodd" d="${G}${d}"/></clipPath>`; };
 
-let nm = 0;
+let nm = 0; garde(() => nm, (v) => { nm = v; });
 const mancheSombre = (L) => { const d = bordManche(L, { de: 34 }); return `<path class="gl-ms" d="${d}"/><path class="gl-ms2" d="M-49 60Q0 52 49 60L52 92Q0 84 -50 92Z"/><path class="gl-mp" d="M-47 34Q0 25 47 34L49 66Q0 57 -49 66Z"/><circle class="gl-mb" cx="30" cy="48" r="4"/>`; };
 export const ecrit = ({ L = 330, e = 21, angle = 226, qui = 'raye', bras = 1000 } = {}) => { const px = -36, py = -66, r = angle * Math.PI / 180, av = 92, tx = px + Math.cos(r) * av, ty = py + Math.sin(r) * av, id = `gl-ec${++nm}`;
   const dessous = tientDessous().replace(/^<g class="ri-om" transform="[^"]*">([\s\S]*?)<\/g>/, (_, x) => `<g class="gl-omb" transform="translate(-20 17) scale(-1 1)">${x}</g>`), haut = tientDessus(), i = haut.indexOf('<g transform="translate(-50 112) rotate(7)">'), pouce = haut.slice(0, i);

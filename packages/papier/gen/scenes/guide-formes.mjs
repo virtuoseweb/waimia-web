@@ -1,11 +1,12 @@
 import { ht, som, cotes } from './billet-modele.mjs'; import { vitre, carton } from './billet-affiches.mjs';
 import fs from 'node:fs'; const CADRES = JSON.parse(fs.readFileSync(new URL('../../donnees/cadrages-lecture.json', import.meta.url), 'utf8'));
+import { garde } from '../../kit-v15/compteurs.mjs';
 const court = (s) => s.replace(/<[^>]+>/g, '');
 export const slugDe = (img) => { const s = /([^/]+?)(?:-paper)?\.\w+$/.exec(img || '')?.[1]; return s && CADRES[s] ? s : ''; };
 const coche = '<svg class="gu-coche" viewBox="0 0 44 44" aria-hidden="true" focusable="false"><path class="gc-b" d="M4 6H38V40H4Z"/><path class="gc-v" pathLength="1" d="M11 22L20 32L40 5"/></svg>';
 const croix = '<svg class="gu-croix" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M9 9L31 31M31 9L9 31"/></svg>';
 const tete = (x) => x.replace(/^((?:(?!<b>).){10,170}?)(&nbsp;:|\s:) /, '<b>$1</b>$2 ');
-let np = 0;
+let np = 0; garde(() => np, (v) => { np = v; });
 export const FORMES = {
   marches: (b) => { const n = b.liste.length, rang = n > 4; return `<ol class="bi-large gu-marches${rang ? ' gu-m-rangs' : ''}" style="--n:${n}" data-visuel>${b.liste.map((x, i) => `<li style="--i:${i}"><div class="gu-m-f"><h3>${x.t}</h3><div>${x.p.map((y) => `<p>${y}</p>`).join('')}</div></div></li>`).join('')}</ol>`; },
   cocher: (b) => (b.signe === 'non' ? `<ul class="bi-large gu-nons puces">${b.liste.map((x) => `<li>${croix}<p>${tete(x)}</p></li>`).join('')}</ul>` : `<div class="bi-large gu-bloc" data-visuel><span class="gu-pince" aria-hidden="true"></span><ul class="gu-cases puces">${b.liste.map((x) => `<li><label><input type="checkbox">${coche}<span>${x}</span></label></li>`).join('')}</ul></div>`),

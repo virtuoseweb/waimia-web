@@ -4,6 +4,7 @@ import { cssBillet } from './billet.mjs'; import { carton, detail } from './bill
 import { ouverture, decoupeTitre, corpsDesNoms, varsDe, cssCalques, bouge } from './comparatif-calques.mjs'; import { FORMES_C, cite, depotC, cssFormesC } from './comparatif-formes.mjs';
 import { ranger, colle, distinctes, voisine, comble, litSuite, nomSuite, cssCorps } from './comparatif-modele.mjs';
 import { regle, niveau, cssRegle } from './comparatif15-regle.mjs'; import { FORMES_15C, COTES_15C, affiches15, finC, cssFormes15C } from './comparatif15-formes.mjs';
+import { garde } from '../../kit-v15/compteurs.mjs';
 const HORS = /\.(?:heros|quai|q-(?!tete|liste)\w+|ligne|ligne-m|rame|ra-\w+|sommaire|som-m|article|ab-(?!peau)\w+|abri|entete|fil|bi-promesse|bi-ou|bi-som|bi-gain|bi-dis|pied-qui)\b|#sommaire/, CLASSEUR = /\.(?:gu-etage|gu-cl\b|gu-cl-\w|gu-fin|fv-|gu-nuit|gu-res-|gu-faq|gu-dense|gu-carte)/, OMBRE = 'color-mix(in srgb,var(--nuit) 26%,transparent)';
 const jour = (s) => { const m = /(\d{1,2})(?:er)? (\p{L}+) (\d{4})/u.exec(s || ''), k = m && ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'].indexOf(m[2]) + 1; return k ? `${m[3]}-${String(k).padStart(2, '0')}-${m[1].padStart(2, '0')}` : ''; };
 
@@ -22,7 +23,7 @@ const hRep = ({ rep, points, reste }) => OUVRE({ rep, points }).h - 90 + som(res
 const courte = (p) => !p.ressource && p.corps.length < 3 && p.corps.every((b) => b.p !== undefined) && som(p.corps, (b) => nMots(b.p)) < 95;
 const debut = (p) => { const k = p.corps.findIndex((b) => b.p === undefined); return k < 0 ? p.corps.length : k; }, nue = (p) => !p.ressource && !courte(p) && debut(p) > 1 && som(p.corps.slice(0, debut(p)), (b) => nMots(b.p)) > 74 && !p.corps.some((b) => b.note || b.correspondance || b.detail || b.table || (b.forme && b.forme !== 'cases'));
 const LIEN = /^\s*\[[^\]]+\]\([^)]+\)\s*$/, vivants = (b, avant) => b.puces?.length > 2 && avant?.puces?.length === b.puces.length && avant.puces.every((x) => LIEN.test(x)) && !b.puces.every((x) => LIEN.test(x)) ? { ...b, puces: b.puces.filter((x) => LIEN.test(x)) } : b;
-let nm = 0; const marge = (b) => `<div class="bi-detail cq-marge" aria-hidden="true" data-visuel>${detail({ slug: b.slug, nom: b.metier, vue: 0, pfx: `mg${++nm}` })}</div>`;
+let nm = 0; const marge = (b) => `<div class="bi-detail cq-marge" aria-hidden="true" data-visuel>${detail({ slug: b.slug, nom: b.metier, vue: 0, pfx: `mg${++nm}` })}</div>`; garde(() => nm, (v) => { nm = v; });
 export async function monter(modele, { adapte = (s) => s, formes = {}, cotesDe = {}, plus = '', dire = console.log } = {}) {
   const brute = (await lire(modele)).sections, D = decoupeTitre(brute.find((s) => s.id === 'heros').h1), noms = D.noms, notes = [], place = ranger(noms, brute.map(adapte), (x) => notes.push(x));
   const { P, de, commun, voir, C, H, nom, slug, court, rep, reste, points, parties, suites: suites0, Q, src, R } = await preparer(modele, { formes: { ...FORMES_15C, ...formes }, cotesDe: { ...COTES_15C, ...cotesDe }, nomme: () => noms.join(' ou '), ouverture: OUVRE, queue: QUEUE, adapte: (s0) => { const s = adapte(s0), avant = brute.find((x) => x.id === s0.id)?.corps; return s.corps ? { ...s, corps: s.corps.map((b, j) => place(vivants(b, avant?.[j]), `${s.id}/${j}`)) } : s; } });
