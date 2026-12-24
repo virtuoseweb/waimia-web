@@ -92,6 +92,18 @@ test('publishedAt sert de repli sans instantané ; route inconnue : null, aucune
   assert.equal(lastmodFor('/blog/b', sansDate), null, 'fichier sans date ni instantané : pas de lastmod');
 });
 
+test('page dont le texte vit dans src/data/pages : ce fichier date la route', () => {
+  const r = mkRoot({
+    'src/pages/tarifs.astro': "---\nimport rawData from '../data/pages/tarifs.json';\n---\n<main />",
+    'src/pages/tarifs/marketing-digital.astro': "---\nimport d from '../../data/pages/tarifs-marketing-digital.json';\n---\n<main />",
+    'src/data/pages/tarifs.json': { updatedAt: '2026-12-24' },
+    'src/data/pages/tarifs-marketing-digital.json': { updatedAt: '2026-12-20' },
+    'src/data/lastmod.generated.json': snapshot({ '/tarifs': '2026-10-04', '/tarifs/marketing-digital': '2026-10-04' }),
+  });
+  assert.equal(lastmodFor('/tarifs', r), '2026-12-24');
+  assert.equal(lastmodFor('/tarifs/marketing-digital', r), '2026-12-20');
+});
+
 test('hub : suit ses enfants ; l accueil ne porte pas la date du site', () => {
   const r = mkRoot({
     ...base(),
