@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-15",
   "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "automatisation",
+  "lead_magnet": "grille-taches-a-automatiser",
   "tags": [
     "make",
     "tutoriel",
@@ -82,7 +83,7 @@
     },
     {
       "q": "Combien coûte la mise en place par Waimia ?",
-      "a": "Un audit gratuit de 45 minutes, puis un sprint de cadrage à {{prix.sprint}} € HT pour 10 heures : cadrage de la tâche et premier scénario Make prototypé. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure ou sur devis. L'abonnement Make reste à votre nom et à votre charge. Le détail est sur la page de notre agence d'automatisation Make."
+      "a": "Un audit gratuit de 45 minutes, puis la mise en production avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, cadre d'abord la tâche et prototype un premier scénario Make. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. L'abonnement Make est à votre charge, au coût réel, sans marge ; si vous avez déjà un compte, nous travaillons dessus. Le détail est sur la page de notre agence d'automatisation Make."
     }
   ],
   "faq_en": [
@@ -108,7 +109,7 @@
     },
     {
       "q": "How much does Waimia's setup cost?",
-      "a": "A free 45-minute audit, then a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours: scoping the task and a first Make scenario prototyped; going live is part of the pilot, from €{{prix.pilote.en}} excl. VAT. What follows is billed €{{prix.horaire}} excl. VAT per hour or on a quote. The Make subscription is in your name and paid by you. Details are on the Make agency page."
+      "a": "A free 45-minute audit, then going live with the pilot, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT first scopes the task and prototypes a first Make scenario. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. The Make subscription is at your expense, at actual cost, with no margin; if you already have an account, we work on it. Details are on the Make agency page."
     }
   ],
   "sections": [
@@ -159,8 +160,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -250,7 +251,7 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Gérer les erreurs</h2>\n<p>Par défaut, une erreur arrête l'exécution et Make annule ce qui peut l'être (Rollback). Une action sans transaction ne s'annule pas : la documentation cite Gmail « Send an email » parmi elles. Après plusieurs exécutions en erreur de suite, Make peut aussi désactiver le scénario ; le nombre d'erreurs tolérées se règle dans les paramètres du scénario (« Errors before deactivation »).</p>\n<p>Cinq réglages couvrent l'essentiel.</p>\n<ul>\n<li>Activez « Store incomplete executions » (désactivé par défaut). L'exécution en échec est conservée avec ses données, que vous reprenez à la main ou que Make reprend seul. Make relance alors de lui-même les erreurs de connexion et de limite de débit (<code>ConnectionError</code>, <code>RateLimitError</code>). Les exécutions stockées comptent dans le stockage de votre offre.</li>\n<li>Sur le module Claude, posez un gestionnaire Resume. Il remplace la sortie du module en échec par une valeur prévue d'avance (catégorie <code>a_verifier</code>, brouillon vide), et l'e-mail suit la route de repli au lieu de bloquer le lot.</li>\n<li>Sur Gmail et Google Sheets, posez un gestionnaire Retry : il met le message en attente et le réessaie, la documentation donnant en exemple trois essais à quinze minutes d'écart. Si l'échec persiste, l'exécution reste dans l'onglet « Incomplete executions ».</li>\n<li>Évitez Skip ici. Il écarte le message de la chaîne et marque l'exécution comme réussie malgré l'erreur : réservez-le aux données dont la perte est acceptable, ce qui n'est pas le cas d'un e-mail client.</li>\n<li>« Keep data confidential » empêche Make de conserver les données traitées dans ses journaux. C'est utile pour des e-mails sensibles, mais la documentation prévient qu'il reste très peu de moyens de résoudre une erreur.</li>\n</ul>\n<p>Resume et Retry transforment l'erreur en succès ou en avertissement : une panne de Claude peut donc passer inaperçue dans le statut du scénario. Quand j'audite un scénario Make, je commence par là. Quelqu'un compte-t-il chaque semaine les lignes « a_verifier » du journal et ouvre-t-il l'onglet « Incomplete executions » ? Sinon, ce sera un client qui signalera la panne.</p>\n<p>Un scénario qui tourne se monte vite ; un scénario qui tient dans la durée demande ces réglages et un responsable nommé. C'est le travail de notre <a href=\"/services/automatisation-make\">agence d'automatisation Make</a> : scénarios conçus, mis en production et documentés dans votre compte.</p>",
+      "html_fr": "<h2>Gérer les erreurs</h2>\n<p>Par défaut, une erreur arrête l'exécution et Make annule ce qui peut l'être (Rollback). Une action sans transaction ne s'annule pas : la documentation cite Gmail « Send an email » parmi elles. Après plusieurs exécutions en erreur de suite, Make peut aussi désactiver le scénario ; le nombre d'erreurs tolérées se règle dans les paramètres du scénario (« Errors before deactivation »).</p>\n<p>Cinq réglages couvrent l'essentiel.</p>\n<ul>\n<li>Activez « Store incomplete executions » (désactivé par défaut). L'exécution en échec est conservée avec ses données, que vous reprenez à la main ou que Make reprend seul. Make relance alors de lui-même les erreurs de connexion et de limite de débit (<code>ConnectionError</code>, <code>RateLimitError</code>). Les exécutions stockées comptent dans le stockage de votre offre.</li>\n<li>Sur le module Claude, posez un gestionnaire Resume. Il remplace la sortie du module en échec par une valeur prévue d'avance (catégorie <code>a_verifier</code>, brouillon vide), et l'e-mail suit la route de repli au lieu de bloquer le lot.</li>\n<li>Sur Gmail et Google Sheets, posez un gestionnaire Retry : il met le message en attente et le réessaie, la documentation donnant en exemple trois essais à quinze minutes d'écart. Si l'échec persiste, l'exécution reste dans l'onglet « Incomplete executions ».</li>\n<li>Évitez Skip ici. Il écarte le message de la chaîne et marque l'exécution comme réussie malgré l'erreur : réservez-le aux données dont la perte est acceptable, ce qui n'est pas le cas d'un e-mail client.</li>\n<li>« Keep data confidential » empêche Make de conserver les données traitées dans ses journaux. C'est utile pour des e-mails sensibles, mais la documentation prévient qu'il reste très peu de moyens de résoudre une erreur.</li>\n</ul>\n<p>Resume et Retry transforment l'erreur en succès ou en avertissement : une panne de Claude peut donc passer inaperçue dans le statut du scénario. Quand j'audite un scénario Make, je commence par là. Quelqu'un compte-t-il chaque semaine les lignes « a_verifier » du journal et ouvre-t-il l'onglet « Incomplete executions » ? Sinon, ce sera un client qui signalera la panne.</p>\n<p>Un scénario qui tourne se monte vite ; un scénario qui tient dans la durée demande ces réglages et un responsable nommé. C'est le travail de notre <a href=\"/services/automatisation-make\">agence d'automatisation Make</a> : scénarios conçus, mis en production et documentés, dans votre compte si vous en avez déjà un.</p>",
       "html_en": "<h2>Handling errors</h2>\n<p>Without an error handler, an error stops the run and Make rolls back what can be rolled back: this is the default behaviour (Rollback). It cannot undo an action without transactions: the documentation lists Gmail “Send an email” among them. After several runs in error in a row, Make can deactivate the scenario; the number of errors tolerated is set in the scenario settings (“Errors before deactivation”).</p>\n<p>Five settings cover the essentials:</p>\n<ul>\n<li><strong>Turn on “Store incomplete executions”</strong> (off by default). The failed run is kept with its data; you resume it by hand or Make resumes it itself. With this setting, Make retries connection and rate-limit errors on its own (<code>ConnectionError</code>, <code>RateLimitError</code>). Stored executions count against your plan's storage.</li>\n<li><strong>On the Claude module: Resume handler.</strong> It replaces the failed module's output with a value planned in advance (category <code>a_verifier</code>, empty draft). The email then follows the fallback route instead of blocking the batch.</li>\n<li><strong>On Gmail and Google Sheets: Retry handler.</strong> It sets the message aside and tries again; the documentation gives three attempts, fifteen minutes apart, as an example. If the failure persists, the run stays in the “Incomplete executions” tab.</li>\n<li><strong>Avoid Skip here.</strong> It removes the message from the chain and marks the run as successful even when there is an error: keep it for data whose loss is acceptable.</li>\n<li><strong>“Keep data confidential”</strong>: Make then keeps none of the processed data in its logs. Useful for sensitive emails; the documentation warns, however, that very few options remain to solve an error.</li>\n</ul>\n<p>A trap: Resume and Retry turn the error into a success or a warning. A Claude outage can therefore go unnoticed in the scenario status. Make it a weekly habit to count the “a_verifier” rows in the log and to look at the “Incomplete executions” tab.</p>"
     },
     {
@@ -502,8 +503,8 @@
           "kicker_en": "Service",
           "title_fr": "Agence d'automatisation Make pour PME",
           "title_en": "Make automation agency for SMBs",
-          "lead_fr": "Scénarios conçus, mis en production et documentés dans votre compte Make.",
-          "lead_en": "Scenarios designed, put into production and documented in your Make account.",
+          "lead_fr": "Scénarios conçus, mis en production et documentés, dans votre compte Make si vous en avez déjà un.",
+          "lead_en": "Scenarios designed, put into production and documented, in your Make account if you already have one.",
           "href": "/services/automatisation-make"
         }
       ]
@@ -546,9 +547,9 @@
         },
         {
           "q_fr": "Combien coûte la mise en place par Waimia ?",
-          "a_fr": "Un audit gratuit de 45 minutes, puis un sprint de cadrage à {{prix.sprint}} € HT pour 10 heures : cadrage de la tâche et premier scénario Make prototypé. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure ou sur devis. L'abonnement Make reste à votre nom et à votre charge. Le détail est sur la page de notre agence d'automatisation Make.",
+          "a_fr": "Un audit gratuit de 45 minutes, puis la mise en production avec le pilote, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, cadre d'abord la tâche et prototype un premier scénario Make. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. L'abonnement Make est à votre charge, au coût réel, sans marge ; si vous avez déjà un compte, nous travaillons dessus. Le détail est sur la page de notre agence d'automatisation Make.",
           "q_en": "How much does Waimia's setup cost?",
-          "a_en": "A free 45-minute audit, then a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours: scoping the task and a first Make scenario prototyped; going live is part of the pilot, from €{{prix.pilote.en}} excl. VAT. What follows is billed €{{prix.horaire}} excl. VAT per hour or on a quote. The Make subscription is in your name and paid by you. Details are on the Make agency page."
+          "a_en": "A free 45-minute audit, then going live with the pilot, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT first scopes the task and prototypes a first Make scenario. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. The Make subscription is at your expense, at actual cost, with no margin; if you already have an account, we work on it. Details are on the Make agency page."
         }
       ]
     },

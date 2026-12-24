@@ -2,8 +2,8 @@
   "$schema": "../../../schemas/generated/services.page.schema.json",
   "title_fr": "Centralisation des données pour PME : un socle unique · Waimia",
   "title_en": "Data centralisation for SMEs: one lean base · Waimia",
-  "description_fr": "Centralisation des données de PME : CRM, compta et tableurs réunis dans un socle unique, dédoublonné, avec droits d'accès et RGPD documenté. Dès {{prix.sprint}} € HT.",
-  "description_en": "SME data centralisation: CRM, accounting and spreadsheets gathered in one deduplicated base, with access rights and documented GDPR. From €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "Centralisation des données de PME : CRM, compta et tableurs réunis dans un socle unique, dédoublonné, avec droits d'accès et RGPD documenté. Cadrage {{prix.sprint}} € HT.",
+  "description_en": "SME data centralisation: CRM, accounting and spreadsheets gathered in one deduplicated base, with access rights and documented GDPR. Scoping €{{prix.sprint.en}} excl. VAT.",
   "slug": "centralisation-donnees",
   "publishedAt": "2026-10-12T00:00:00.000Z",
   "updatedAt": "2026-11-11",
@@ -24,7 +24,7 @@
   "faq_fr": [
     {
       "q": "Faut-il une base de données pour centraliser ses données ?",
-      "a": "Oui, une petite base relationnelle, à votre nom, nourrie de copies de vos outils. La saisie ne bouge pas."
+      "a": "Oui, une petite base relationnelle, nourrie de copies de vos outils ; la saisie ne bouge pas. Par défaut, elle tourne sur nos comptes, en Europe si vous le demandez ; sur demande, sur des comptes à votre nom."
     },
     {
       "q": "Quels outils peut-on connecter ?",
@@ -48,13 +48,13 @@
     },
     {
       "q": "Combien de temps pour brancher une source ?",
-      "a": "Cela tient à ce que la source expose : une API propre se branche vite, un export à nettoyer prend plus de temps. Nous estimons chaque source à l'audit ; au-delà du sprint de cadrage, le travail se facture en régie."
+      "a": "Cela tient à ce que la source expose : une API propre se branche vite, un export à nettoyer prend plus de temps. Nous estimons chaque source à l'audit ; son branchement est au prix du devis."
     }
   ],
   "faq_en": [
     {
       "q": "Do you need a database to centralise your data?",
-      "a": "Yes, but a light one: usually a relational database hosted in your name, receiving copies from your tools. Your software remains where data is entered; the base is for reading, crossing and measuring."
+      "a": "Yes, but a light one: usually a relational database, receiving copies from your tools. Your software remains where data is entered; the base is for reading, crossing and measuring. By default it runs on our accounts, in Europe if you ask for it; on request, on accounts in your name."
     },
     {
       "q": "Which tools can be connected?",
@@ -78,7 +78,7 @@
     },
     {
       "q": "How long does it take to connect a source?",
-      "a": "It depends on what the source exposes: a clean API connects faster than an export that needs cleaning. The time is estimated source by source at the audit, then billed at €{{prix.horaire}} per hour excl. VAT beyond the scoping sprint."
+      "a": "It depends on what the source exposes: a clean API connects faster than an export that needs cleaning. Each source is estimated at the audit; connecting it is at the price on the quote."
     }
   ],
   "sections": [
@@ -131,8 +131,8 @@
       "metrics": [
         {
           "value": "10 h",
-          "label_fr": "de sprint de cadrage : premières sources branchées, règles de rapprochement écrites",
-          "label_en": "10-hour scoping sprint: priority sources connected, matching rules written",
+          "label_fr": "de sprint de cadrage, facultatif : premières sources branchées, règles de rapprochement écrites",
+          "label_en": "optional 10-hour scoping sprint: priority sources connected, matching rules written",
           "emphasis": true
         },
         {
@@ -149,8 +149,8 @@
         },
         {
           "value": "À vous",
-          "label_fr": "base, connecteurs et documentation à votre nom",
-          "label_en": "database, connectors and documentation in your name",
+          "label_fr": "données, connecteurs et documentation vous sont remis",
+          "label_en": "data, connectors and documentation are handed over to you",
           "emphasis": false
         }
       ]
@@ -158,8 +158,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Qu'est-ce qu'un socle de données ?",
+      "kicker_en": "§ What is a central data base?",
       "statement_fr": "Un <i class=\"acc\">socle de données</i> est une base unique et légère qui reçoit des copies régulières de vos outils, rapproche les enregistrements qui désignent la même chose (un client, un produit, une facture) et applique des droits d'accès. Vos logiciels restent l'endroit où l'on saisit ; le socle sert à lire, croiser et mesurer.",
       "statement_en": "A <i class=\"acc\">data base</i> is a single, light database that receives regular copies from your tools, matches records that designate the same thing (a customer, a product, an invoice) and applies access rights. Your software remains where data is entered; the base is for reading, crossing and measuring.",
       "pills": [
@@ -262,16 +262,16 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Un socle léger, pas un entrepôt de données</h2>\n<p>Un entrepôt de données d'entreprise se justifie avec de nombreuses sources et une équipe pour l'exploiter. Une PME n'a besoin ni de l'un ni de l'autre. Je pars de la question inverse : quel est le plus petit socle qui tienne ? Le même client existe à trois endroits, alors on le rassemble en une fiche, dans une base relationnelle hébergée à votre nom, alimentée par quelques connecteurs que vous pouvez lire, avec un schéma que vous pouvez comprendre. Si cinq tables suffisent, il n'y en aura pas vingt.</p>\n<p>Avant de lancer le chantier, mesurez ce que la dispersion vous coûte en heures : le guide sur le <a href=\"/ressources/guides/roi-automatisation\">retour sur investissement d'une automatisation</a> donne la méthode de calcul.</p>\n<h2>Les connecteurs</h2>\n<p>Chaque source est reliée par le moyen le plus stable qu'elle propose : une API, un export planifié ou, à défaut, une lecture directe de la base. Les workflows sont le plus souvent construits avec <a href=\"/services/automatisation-n8n\">n8n</a>, hébergés chez vous, et alertent quand une source ne répond plus.</p>\n<h2>Nettoyage et dédoublonnage</h2>\n<p>Le rapprochement suit des règles écrites. Quand deux fiches se ressemblent sans être sûrement la même, personne ne devine : le cas arrive dans une file et quelqu'un chez vous tranche. Les champs vides ou mal typés sont signalés, pas corrigés au hasard.</p>\n<h2>Droits d'accès et RGPD</h2>\n<p>Chacun ne voit que ce que son métier exige, et chaque accès est nominatif et révocable. Le socle copie des données personnelles, donc nous documentons lesquelles, pourquoi, pour combien de temps et où elles sont hébergées. Vous obtenez la base de votre registre des traitements ; la validation juridique se fait avec votre juriste ou votre DPO. Le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et le RGPD en PME</a> et la page <a href=\"/conformite-ia\">conformité IA</a> cadrent le sujet côté IA.</p>\n<h2>Ce qu'il faut avoir de votre côté</h2>\n<p>La qualité de la donnée à la source reste le prérequis : un socle propre copie fidèlement des saisies sales. Il faut aussi quelqu'un chez vous pour trancher les fusions ambiguës. Si vous cherchez d'abord à comprendre le problème, lisez le cas d'usage <a href=\"/cas-usages/centraliser-donnees\">centraliser ses données et automatiser le reporting</a>. Si le tableur est devenu la base de votre métier, lisez <a href=\"/blog/remplacer-excel-par-une-application\">comment remplacer Excel par une application</a>.</p>\n<p>Une fois posé, le socle alimente un tableau de bord de direction ou un reporting automatisé. Le cadre général, avec ces deux déclinaisons, se trouve sur la page <a href=\"/services/donnees-reporting\">données et reporting</a>.</p>",
-      "html_en": "<h2>A lean base, not a data warehouse</h2>\n<p>An enterprise data warehouse is justified with many sources and a team to run it. For an SME we aim for the opposite: a few priority sources, a relational database hosted in your name, connectors you can read and a schema you can understand. If five tables are enough, there will not be twenty.</p>\n<h2>The connectors</h2>\n<p>Each source is linked by the most stable means it offers: an API, a scheduled export or, failing that, a direct read of the database. Workflows are most often built with <a href=\"/services/automatisation-n8n\">n8n</a>, hosted on your side, and alert when a source stops responding. Tools that expose no usable data are listed at the audit, with the workaround.</p>\n<h2>Cleaning and deduplication</h2>\n<p>Matching follows written rules: a key (email, company ID, internal reference), merge rules, and a report of ambiguous cases that someone settles by hand. A doubtful case is never merged silently. Empty or badly typed fields are flagged rather than corrected at random.</p>\n<h2>Access rights and GDPR</h2>\n<p>Rights are defined by role and by data set: payroll is not readable by the sales team. Access is named and revocable. The base copies personal data, so we document which, why, for how long and where it is hosted. It is a basis for your record of processing activities, not a legal guarantee: what is a legal matter is validated with your lawyer or DPO. The guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMEs</a> and the <a href=\"/conformite-ia\">AI compliance</a> page frame the subject on the AI side.</p>\n<h2>Prerequisites and limits</h2>\n<p>Source data quality remains the prerequisite: a clean base faithfully copies dirty entries. You also need someone on your side who settles ambiguous merges. The problem, seen from the usage side, is described in the use case <a href=\"/cas-usages/centraliser-donnees\">centralise your data and automate reporting</a>; this page describes the service. If a spreadsheet has become the base of your trade, read <a href=\"/blog/remplacer-excel-par-une-application\">how to replace Excel with an application</a>.</p>\n<p>Once in place, the base feeds a management dashboard, automated reporting or a <a href=\"/services/applications-internes\">business application</a>. Inbound requests from the site join it from the <a href=\"/services/systeme-acquisition\">acquisition system</a>. The general frame, with the dashboard and reporting, is on the <a href=\"/services/donnees-reporting\">data and reporting</a> page.</p>"
+      "html_fr": "<h2>Un socle léger, pas un entrepôt de données</h2>\n<p>Un entrepôt de données d'entreprise se justifie avec de nombreuses sources et une équipe pour l'exploiter. Une PME n'a besoin ni de l'un ni de l'autre. Je pars de la question inverse : quel est le plus petit socle qui tienne ? Le même client existe à trois endroits, alors on le rassemble en une fiche, dans une base relationnelle, alimentée par quelques connecteurs que vous pouvez lire, avec un schéma que vous pouvez comprendre. Si cinq tables suffisent, il n'y en aura pas vingt.</p>\n<p>Avant de lancer le chantier, mesurez ce que la dispersion vous coûte en heures : le guide sur le <a href=\"/ressources/guides/roi-automatisation\">retour sur investissement d'une automatisation</a> donne la méthode de calcul.</p>\n<h2>Les connecteurs</h2>\n<p>Chaque source est reliée par le moyen le plus stable qu'elle propose : une API, un export planifié ou, à défaut, une lecture directe de la base. Les workflows sont le plus souvent construits avec <a href=\"/services/automatisation-n8n\">n8n</a>, et alertent quand une source ne répond plus.</p>\n<h2>Nettoyage et dédoublonnage</h2>\n<p>Le rapprochement suit des règles écrites. Quand deux fiches se ressemblent sans être sûrement la même, personne ne devine : le cas arrive dans une file et quelqu'un chez vous tranche. Les champs vides ou mal typés sont signalés, pas corrigés au hasard.</p>\n<h2>Droits d'accès et RGPD</h2>\n<p>Chacun ne voit que ce que son métier exige, et chaque accès est nominatif et révocable. Le socle copie des données personnelles, donc nous documentons lesquelles, pourquoi, pour combien de temps et où elles sont hébergées. Vous obtenez la base de votre registre des traitements ; la validation juridique se fait avec votre juriste ou votre DPO. Le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et le RGPD en PME</a> et la page <a href=\"/conformite-ia\">conformité IA</a> cadrent le sujet côté IA.</p>\n<h2>Ce qu'il faut avoir de votre côté</h2>\n<p>La qualité de la donnée à la source reste le prérequis : un socle propre copie fidèlement des saisies sales. Il faut aussi quelqu'un chez vous pour trancher les fusions ambiguës. Si vous cherchez d'abord à comprendre le problème, lisez le cas d'usage <a href=\"/cas-usages/centraliser-donnees\">centraliser ses données et automatiser le reporting</a>. Si le tableur est devenu la base de votre métier, lisez <a href=\"/blog/remplacer-excel-par-une-application\">comment remplacer Excel par une application</a>.</p>\n<p>Une fois posé, le socle alimente un tableau de bord de direction ou un reporting automatisé. Le cadre général, avec ces deux déclinaisons, se trouve sur la page <a href=\"/services/donnees-reporting\">données et reporting</a>.</p>",
+      "html_en": "<h2>A lean base, not a data warehouse</h2>\n<p>An enterprise data warehouse is justified with many sources and a team to run it. For an SME we aim for the opposite: a few priority sources, a relational database, connectors you can read and a schema you can understand. If five tables are enough, there will not be twenty.</p>\n<h2>The connectors</h2>\n<p>Each source is linked by the most stable means it offers: an API, a scheduled export or, failing that, a direct read of the database. Workflows are most often built with <a href=\"/services/automatisation-n8n\">n8n</a>, and alert when a source stops responding. Tools that expose no usable data are listed at the audit, with the workaround.</p>\n<h2>Cleaning and deduplication</h2>\n<p>Matching follows written rules: a key (email, company ID, internal reference), merge rules, and a report of ambiguous cases that someone settles by hand. A doubtful case is never merged silently. Empty or badly typed fields are flagged rather than corrected at random.</p>\n<h2>Access rights and GDPR</h2>\n<p>Rights are defined by role and by data set: payroll is not readable by the sales team. Access is named and revocable. The base copies personal data, so we document which, why, for how long and where it is hosted. It is a basis for your record of processing activities, not a legal guarantee: what is a legal matter is validated with your lawyer or DPO. The guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMEs</a> and the <a href=\"/conformite-ia\">AI compliance</a> page frame the subject on the AI side.</p>\n<h2>Prerequisites and limits</h2>\n<p>Source data quality remains the prerequisite: a clean base faithfully copies dirty entries. You also need someone on your side who settles ambiguous merges. The problem, seen from the usage side, is described in the use case <a href=\"/cas-usages/centraliser-donnees\">centralise your data and automate reporting</a>; this page describes the service. If a spreadsheet has become the base of your trade, read <a href=\"/blog/remplacer-excel-par-une-application\">how to replace Excel with an application</a>.</p>\n<p>Once in place, the base feeds a management dashboard, automated reporting or a <a href=\"/services/applications-internes\">business application</a>. Inbound requests from the site join it from the <a href=\"/services/systeme-acquisition\">acquisition system</a>. The general frame, with the dashboard and reporting, is on the <a href=\"/services/donnees-reporting\">data and reporting</a> page.</p>"
     },
     {
       "type": "method-stepline",
       "background": "paper-3",
       "kicker_fr": "§ Méthode",
       "kicker_en": "§ Method",
-      "duration_fr": "Sprint de cadrage, puis source par source",
-      "duration_en": "Scoping sprint, then source by source",
+      "duration_fr": "Source par source, délai écrit au devis",
+      "duration_en": "Source by source, timeline written in the quote",
       "h2_fr": "De l'inventaire au socle, en cinq étapes",
       "h2_en": "From inventory to base, in five steps",
       "lede_fr": "On avance source par source, par ordre d'utilité : une source branchée et propre vaut mieux que dix à moitié.",
@@ -372,8 +372,8 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui vous reste à la fin",
       "title_en": "What you keep at the end",
-      "lead_fr": "Le socle est à votre nom, avec de quoi le comprendre et le faire évoluer sans nous.",
-      "lead_en": "The base is in your name, with what you need to understand it and evolve it without us.",
+      "lead_fr": "Le socle vous est remis avec de quoi le comprendre et le faire évoluer sans nous.",
+      "lead_en": "The base is handed over with what you need to understand it and evolve it without us.",
       "items": [
         {
           "title_fr": "Le schéma des données",
@@ -473,25 +473,25 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix d'une centralisation de données",
       "h2_en": "Price of a data centralisation",
-      "lede_fr": "On démarre par un sprint de cadrage à prix fixe : inventaire des sources, mesure de leur qualité et premières sources branchées sur une base à votre nom. La suite se cale sur devis, source par source.",
-      "lede_en": "We start with a fixed-price scoping sprint: inventory of sources, measure of their quality and first sources connected to a base in your name. What follows is quoted: we estimate the time needed source by source together, validate it, then run it in sprints within the time and materials frame. You keep your base, your access and the documentation.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : inventaire des sources, mesure de leur qualité et premières sources branchées sur une base unique. Le projet se cale sur devis, source par source.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: inventory of sources, measure of their quality and first sources connected to a single base. The project is quoted: we work out the price source by source with you, you approve it, then we work in sprints. You keep your base, your access and the documentation.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Inventaire des sources et mesure de leur qualité",
             "Règles de rapprochement écrites",
-            "Premières sources branchées sur une base à votre nom",
+            "Premières sources branchées sur une base unique",
             "Droits d'accès et registre des données personnelles posés"
           ],
           "features_en": [
             "Inventory of sources and measure of their quality",
             "Matching rules written",
-            "First sources connected to a base in your name",
+            "First sources connected to a single base",
             "Access rights and personal data register in place"
           ],
           "cta": {
@@ -503,33 +503,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps estimé source par source, puis validé",
-            "Exécuté en sprints, facturés en régie",
+            "Prix établi source par source, puis validé",
+            "Réalisé par sprints, au prix du devis",
             "Sources et règles ajoutées sur preuve d'usage",
             "Vous gardez base, accès et documentation"
           ],
           "features_en": [
-            "Time estimated source by source, then validated",
-            "Run in sprints, time and materials frame",
+            "Price worked out source by source, then approved",
+            "Run in sprints, at the price on the quote",
             "Sources and rules added on proof of use",
             "You keep the base, access and documentation"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=centralisation-donnees&intent=suite",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Chaque source supplémentaire est estimée avec vous, validée, puis exécutée en sprints en régie, à {{prix.horaire}} € de l'heure, non dégressif. Pas d'abonnement, pas de captivité.",
-      "footnote_en": "The scoping sprint is fixed-price, {{prix.sprint.en}} € ex VAT for 10 hours: inventory of sources, matching rules and first sources connected, with a base that runs by the end. What follows is quoted: we estimate together the time of each additional source, validate it, then run it in sprints within the time and materials frame, at {{prix.horaire}} € an hour, non-degressive. No subscription, no lock-in: at the end, your base, your access and the documentation are yours."
+      "footnote_fr": "Chaque source supplémentaire est chiffrée avec vous, puis branchée au prix du devis validé. Pas d'abonnement, pas de captivité.",
+      "footnote_en": "The scoping sprint is optional and fixed-price, {{prix.sprint.en}} € ex VAT for 10 hours: inventory of sources, matching rules and first sources connected, with a base that runs by the end. Each additional source is quoted with you, then connected at the price on the approved quote. No subscription, no lock-in: at the end, your base, your access and the documentation are yours."
     },
     {
       "type": "eeat-panel",
@@ -560,9 +560,9 @@
       "items": [
         {
           "q_fr": "Faut-il une base de données pour centraliser ses données ?",
-          "a_fr": "Oui, une petite base relationnelle, à votre nom, nourrie de copies de vos outils. La saisie ne bouge pas.",
+          "a_fr": "Oui, une petite base relationnelle, nourrie de copies de vos outils ; la saisie ne bouge pas. Par défaut, elle tourne sur nos comptes, en Europe si vous le demandez ; sur demande, sur des comptes à votre nom.",
           "q_en": "Do you need a database to centralise your data?",
-          "a_en": "Yes, but a light one: usually a relational database hosted in your name, receiving copies from your tools. Your software remains where data is entered; the base is for reading, crossing and measuring."
+          "a_en": "Yes, but a light one: usually a relational database, receiving copies from your tools. Your software remains where data is entered; the base is for reading, crossing and measuring. By default it runs on our accounts, in Europe if you ask for it; on request, on accounts in your name."
         },
         {
           "q_fr": "Quels outils peut-on connecter ?",
@@ -596,9 +596,9 @@
         },
         {
           "q_fr": "Combien de temps pour brancher une source ?",
-          "a_fr": "Cela tient à ce que la source expose : une API propre se branche vite, un export à nettoyer prend plus de temps. Nous estimons chaque source à l'audit ; au-delà du sprint de cadrage, le travail se facture en régie.",
+          "a_fr": "Cela tient à ce que la source expose : une API propre se branche vite, un export à nettoyer prend plus de temps. Nous estimons chaque source à l'audit ; son branchement est au prix du devis.",
           "q_en": "How long does it take to connect a source?",
-          "a_en": "It depends on what the source exposes: a clean API connects faster than an export that needs cleaning. The time is estimated source by source at the audit, then billed at €{{prix.horaire}} per hour excl. VAT beyond the scoping sprint."
+          "a_en": "It depends on what the source exposes: a clean API connects faster than an export that needs cleaning. Each source is estimated at the audit; connecting it is at the price on the quote."
         }
       ]
     },
@@ -623,9 +623,9 @@
           "variant": "primary"
         },
         {
-          "label_fr": "Cadrer la centralisation",
-          "label_en": "Scope the centralisation",
-          "href": "/contact?offer=centralisation-donnees&intent=cadrage",
+          "label_fr": "Voir données et reporting",
+          "label_en": "See data and reporting",
+          "href": "/services/donnees-reporting",
           "variant": "ghost"
         }
       ]

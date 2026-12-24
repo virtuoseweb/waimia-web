@@ -45,8 +45,7 @@ const t = isFr
       liveTag: 'Votre estimation',
       hours: 'Temps de projet estimé',
       price: 'Prix de la réalisation',
-      rateLine: `Soit des heures de projet à ${formatEur(est.rate)} HT de l’heure.`,
-      sprintLine: `Pour commencer : sprint de cadrage à ${formatEur(est.sprint)} HT, déduit du projet signé sous 30 jours.`,
+      sprintLine: `Si le périmètre reste flou : sprint de cadrage facultatif à ${formatEur(est.sprint)} HT, déduit du projet signé sous 30 jours.`,
       noJs: 'Activez JavaScript pour répondre aux trois questions et affiner cette fourchette.',
       resultLabel: 'Résultat de l’estimation',
     }
@@ -55,8 +54,7 @@ const t = isFr
       liveTag: 'Your estimate',
       hours: 'Estimated project time',
       price: 'Build price',
-      rateLine: `That is project hours at ${formatEurEn(est.rate)} excl. VAT an hour.`,
-      sprintLine: `To start: a scoping sprint at ${formatEurEn(est.sprint)} excl. VAT, deducted from the project if you sign within 30 days.`,
+      sprintLine: `If the scope is still unclear: an optional scoping sprint at ${formatEurEn(est.sprint)} excl. VAT, deducted from the project if you sign within 30 days.`,
       noJs: 'Turn on JavaScript to answer the three questions and refine this range.',
       resultLabel: 'Estimate result',
     };
@@ -111,7 +109,6 @@ const t = isFr
           <dd data-est-price>{formatPriceRange(est.build, lang)}</dd>
         </div>
       </dl>
-      <p class="pe__note">{t.rateLine}</p>
       <p class="pe__note">{t.sprintLine}</p>
       <p class="pe__note pe__nojs" data-est-nojs>{t.noJs}</p>
       <p class="pe__disclaimer">{disclaimer}</p>

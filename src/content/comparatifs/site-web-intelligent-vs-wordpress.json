@@ -39,7 +39,7 @@
     },
     {
       "q": "Le coût total est-il vraiment plus bas qu'un WordPress ?",
-      "a": "À l'achat, un WordPress monté vite peut sembler moins cher. Sur trois ans, le calcul s'inverse : hébergement musclé, licences de plugins premium, maintenance récurrente, correctifs de sécurité et refonte quand la pile devient ingérable. Le Site Web Intelligent coûte plus à poser et beaucoup moins à porter. Nos projets démarrent à 2 000 € HT, et l'audit chiffre votre cas réel plutôt qu'une moyenne."
+      "a": "À l'achat, un WordPress monté vite peut sembler moins cher. Sur trois ans, le calcul s'inverse : hébergement musclé, licences de plugins premium, maintenance récurrente, correctifs de sécurité et refonte quand la pile devient ingérable. Le Site Web Intelligent coûte plus à poser et beaucoup moins à porter. Nos sites démarrent à {{prix.web.site.vitrine}} € HT, et l'audit chiffre votre cas réel plutôt qu'une moyenne."
     },
     {
       "q": "Le Site Web Intelligent est-il citable par les IA comme ChatGPT ou Perplexity ?",
@@ -73,7 +73,7 @@
     },
     {
       "q": "Is the total cost really lower than WordPress?",
-      "a": "Upfront, a quickly assembled WordPress can look cheaper. Over three years, the maths flips: beefy hosting, premium plugin licences, recurring maintenance, security fixes and a rebuild when the stack becomes unmanageable. The Intelligent Website costs more to lay down and far less to carry. Our projects start at €2,000 excl. tax, and the audit prices your real case rather than an average."
+      "a": "Upfront, a quickly assembled WordPress can look cheaper. Over three years, the maths flips: beefy hosting, premium plugin licences, recurring maintenance, security fixes and a rebuild when the stack becomes unmanageable. The Intelligent Website costs more to lay down and far less to carry. Our websites start at €{{prix.web.site.vitrine.en}} excl. tax, and the audit prices your real case rather than an average."
     },
     {
       "q": "Is the Intelligent Website citable by AIs like ChatGPT or Perplexity?",
@@ -479,8 +479,8 @@
           "kicker_en": "Service",
           "title_fr": "Site web intelligent",
           "title_en": "Intelligent website",
-          "lead_fr": "Le détail de l'offre : création ou refonte, instrumentation, SEO/GEO et CRM, à partir de 2 000 € HT.",
-          "lead_en": "The full offer: build or rebuild, instrumentation, SEO/GEO and CRM, from €2,000 excl. tax.",
+          "lead_fr": "Le détail de l'offre : création ou refonte dès {{prix.web.site.vitrine}} € HT, CRM et SEO/GEO en option.",
+          "lead_en": "The full offer: build or rebuild from €{{prix.web.site.vitrine.en}} excl. tax, CRM and SEO/GEO as options.",
           "href": "/services/site-web-ia"
         },
         {
@@ -538,8 +538,8 @@
         {
           "q_fr": "Le coût total est-il vraiment plus bas qu'un WordPress ?",
           "q_en": "Is the total cost really lower than WordPress?",
-          "a_fr": "À l'achat, un WordPress monté vite peut sembler moins cher. Sur trois ans, le calcul s'inverse : hébergement musclé, licences de plugins premium, maintenance récurrente, correctifs de sécurité et refonte quand la pile devient ingérable. Le Site Web Intelligent coûte plus à poser et beaucoup moins à porter. Nos projets démarrent à 2 000 € HT, et l'audit chiffre votre cas réel plutôt qu'une moyenne.",
-          "a_en": "Upfront, a quickly assembled WordPress can look cheaper. Over three years, the maths flips: beefy hosting, premium plugin licences, recurring maintenance, security fixes and a rebuild when the stack becomes unmanageable. The Intelligent Website costs more to lay down and far less to carry. Our projects start at €2,000 excl. tax, and the audit prices your real case rather than an average."
+          "a_fr": "À l'achat, un WordPress monté vite peut sembler moins cher. Sur trois ans, le calcul s'inverse : hébergement musclé, licences de plugins premium, maintenance récurrente, correctifs de sécurité et refonte quand la pile devient ingérable. Le Site Web Intelligent coûte plus à poser et beaucoup moins à porter. Nos sites démarrent à {{prix.web.site.vitrine}} € HT, et l'audit chiffre votre cas réel plutôt qu'une moyenne.",
+          "a_en": "Upfront, a quickly assembled WordPress can look cheaper. Over three years, the maths flips: beefy hosting, premium plugin licences, recurring maintenance, security fixes and a rebuild when the stack becomes unmanageable. The Intelligent Website costs more to lay down and far less to carry. Our websites start at €{{prix.web.site.vitrine.en}} excl. tax, and the audit prices your real case rather than an average."
         },
         {
           "q_fr": "Le Site Web Intelligent est-il citable par les IA comme ChatGPT ou Perplexity ?",

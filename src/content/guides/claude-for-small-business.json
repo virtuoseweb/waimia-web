@@ -8,6 +8,7 @@
   "publishedAt": "2026-10-06",
   "updatedAt": "2026-12-23",
   "category": "claude",
+  "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
   "tags": [
     "claude",
@@ -138,7 +139,7 @@
     },
     {
       "q": "Faut-il un abonnement Team ou Enterprise pour l'utiliser ?",
-      "a": "Non. Le 15 septembre 2026, Anthropic écrit que le plugin est disponible sur chaque offre payante et recommande Team dès que l'entreprise compte plus d'une personne. Le tutoriel d'installation cite Pro, Max, Team et Enterprise. Team et Enterprise ne sont pas requis pour installer, mais ils comptent pour les données : ce sont les offres où Anthropic n'entraîne pas ses modèles sur vos contenus par défaut."
+      "a": "Pas pour l'installer. Le 15 septembre 2026, Anthropic écrit que le plugin est disponible sur chaque offre payante et recommande Team dès que l'entreprise compte plus d'une personne. Le tutoriel d'installation cite Pro, Max, Team et Enterprise. En Europe, une entreprise prend pourtant Team : les conditions de Pro et de Max excluent l'usage professionnel, et sur Team Anthropic n'entraîne pas ses modèles sur vos contenus par défaut."
     },
     {
       "q": "Combien coûte Claude for Small Business ?",
@@ -150,7 +151,7 @@
     },
     {
       "q": "Mes données comptables servent-elles à entraîner Claude ?",
-      "a": "Sur Team et Enterprise, non par défaut : l'annonce et la page tarifs le disent. Sur Pro et Max, la page tarifs indique un entraînement en « opt-out », donc un réglage à désactiver vous-même. Dès que des chiffres de clients ou de salariés passent dans Claude, prenez Team, ou coupez le réglage le jour de l'ouverture du compte."
+      "a": "Sur Team et Enterprise, non par défaut : l'annonce et la page tarifs le disent. Sur Pro et Max, la page tarifs indique un entraînement en « opt-out », donc un réglage à désactiver vous-même. Dès que des chiffres de clients ou de salariés passent dans Claude, prenez Team : en Europe, les conditions de Pro et de Max excluent l'usage professionnel."
     },
     {
       "q": "Pennylane, Qonto ou Pipedrive fonctionnent-ils avec le plugin ?",
@@ -162,7 +163,7 @@
     },
     {
       "q": "Quand faut-il faire appel à un prestataire ?",
-      "a": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un sprint de cadrage de {{prix.sprint}} € HT chez Waimia décide quels connecteurs et quels skills valent d'être construits, avant tout engagement."
+      "a": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un sprint de cadrage de 10 heures chez Waimia, à {{prix.sprint}} € HT, permet de décider quels connecteurs et quels skills valent d'être construits, avant tout engagement."
     }
   ],
   "faq_en": [
@@ -172,7 +173,7 @@
     },
     {
       "q": "Do I need a Team or Enterprise plan to use it?",
-      "a": "No. On 15 September 2026 Anthropic wrote that the plugin is available on every paid plan and recommends Team as soon as the business has more than one person. The install tutorial lists Pro, Max, Team and Enterprise. Team and Enterprise are not required to install; they matter for data, because they are the plans where Anthropic does not train on your content by default."
+      "a": "Not to install it. On 15 September 2026 Anthropic wrote that the plugin is available on every paid plan and recommends Team as soon as the business has more than one person. The install tutorial lists Pro, Max, Team and Enterprise. In Europe, a company should still take Team: the terms of Pro and Max exclude business use, and on Team Anthropic does not train on your content by default."
     },
     {
       "q": "How much does Claude for Small Business cost?",
@@ -184,7 +185,7 @@
     },
     {
       "q": "Is my accounting data used to train Claude?",
-      "a": "On Team and Enterprise, not by default: it says so in the announcement and on the pricing page. On Pro and Max, the pricing page shows training as opt-out: you have to switch the setting off yourself. As soon as client or employee figures go through Claude, take Team, or turn the setting off the day you open the account."
+      "a": "On Team and Enterprise, not by default: it says so in the announcement and on the pricing page. On Pro and Max, the pricing page shows training as opt-out: you have to switch the setting off yourself. As soon as client or employee figures go through Claude, take Team: in Europe, the terms of Pro and Max exclude business use."
     },
     {
       "q": "Do Pennylane, Qonto or Pipedrive work with the plugin?",
@@ -243,8 +244,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "6 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -621,8 +622,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "figures": [],
-      "html_fr": "<h2>Ce que ça coûte vraiment</h2><p>Le plugin n'a pas de prix séparé. Vous payez Claude, plus les offres de vos outils, plus le temps de mise en route. Tarifs d'Anthropic, en dollars, hors TVA et taux de change.</p><ul><li>Pro coûte 20 $ par mois, ou 17 $ en annuel (200 $ payés d'avance), pour une personne seule.</li><li>Max coûte 100 $ par mois pour un usage intensif, et Ultra 200 $ par mois pour les journées de tâches longues.</li><li>Team, de 2 à 150 personnes, propose un siège Standard à 25 $ par mois (20 $ en annuel) et un siège Premium à 125 $ (100 $ en annuel) pour cinq fois plus d'usage. On peut mélanger les deux.</li></ul><p>Anthropic recommande Pro pour une personne et Team dès qu'il y a plus d'une personne. Je suis d'accord, pour une raison que la page tarifs résume en un mot : sur Pro, l'entraînement est en « opt-out », sur Team il est coupé par défaut. Une réserve pour un dirigeant seul : Pro relève des conditions grand public, et leur version européenne contient une clause « Usage non commercial uniquement ». Faites valider ce choix par un conseil juridique avant d'y mettre un document client ; le <a href=\"/ressources/guides/claude-pme\">guide Claude pour une TPE</a> détaille ce point.</p><h3>Un exemple, pour fixer les idées</h3><p>Exemple : une entreprise de cinq personnes prend cinq sièges Team Standard en annuel, soit 5 × 20 $ = 100 $ par mois, hors TVA. Sa compta est dans Pennylane, dont le serveur MCP demande l'offre Essentiel, qu'elle a peut-être déjà. Sa banque est Qonto : le connecteur se branche sans abonnement Claude particulier, et ce qu'il peut faire dépend de son rôle et de son offre Qonto. Si l'offre Essentiel est déjà prise, le surcoût logiciel se limite à l'abonnement Claude.</p><p>Le vrai coût est ailleurs : le temps passé à réécrire <code>/close-month</code> pour qu'il lise Pennylane au lieu de QuickBooks, à vérifier le premier mois ligne par ligne, et à décider qui valide quoi. Comptez-le avant de comparer à « 20 $ par mois ».</p><p>Pour un budget complet par taille d'équipe, voyez notre guide <a href=\"/ressources/guides/cout-integration-claude-pme\">coût d'une intégration Claude en PME</a> et la page <a href=\"/tarifs\">tarifs Waimia</a>. Les quotas sont partagés entre le chat, Cowork et Claude Code : un dirigeant qui code aussi avec Claude consomme le même compteur.</p><p>Vous ne savez pas où vous en êtes ? L'<a href=\"/audit-ia-pme\">audit IA pour PME</a> fait l'inventaire de vos outils et de ce que Claude peut en tirer, et vous pouvez <a href=\"/contact?offer=audit-ia-pme&intent=audit\">réserver les 45 minutes gratuites ici</a>. Si l'équipe doit d'abord apprendre à déléguer à Claude, la <a href=\"/formations/claude\">formation Claude</a> est le bon point de départ.</p>",
-      "html_en": "<h2>What it really costs</h2><p>The plugin has no separate price. What you pay for is Claude, plus your tools' plans, plus setup time. Prices taken from Anthropic's pricing page on 6 October 2026, in dollars, excluding VAT and exchange rate:</p><ul><li><strong>Pro</strong>: $20 a month, or $17 a month billed annually ($200 up front). For one person.</li><li><strong>Team</strong>, 2 to 150 people: Standard seat at $25 a month, $20 annually; Premium seat at $125, $100 annually, for five times the usage. Seats can be mixed.</li><li><strong>Max</strong>: from $100 a month, for heavy use.</li></ul><p>Anthropic recommends Pro for one person and Team as soon as there is more than one. I agree, for a reason the pricing page sums up in one word: on Pro, training is opt-out; on Team it is off by default.</p><h3>An example, to make it concrete</h3><p>A scenario built for illustration, not a client. A five-person business takes five Team Standard seats annually: 5 × $20 = $100 a month, excluding VAT. Its books are in Pennylane: the MCP server requires the Essentiel plan, which it may already have. It banks with Qonto: the connector needs no special Claude plan, and what it can do depends on its role and Qonto plan. If the Essentiel plan is already in place, the extra software cost is the Claude subscription alone.</p><p>The real cost is elsewhere. It is the time spent rewriting <code>/close-month</code> so it reads Pennylane instead of QuickBooks, checking the first month line by line, and deciding who approves what. Count it before comparing with \"$20 a month\".</p><p>For a full budget by team size, see our guide to <a href=\"/ressources/guides/cout-integration-claude-pme\">the cost of a Claude integration in an SMB</a> and the <a href=\"/tarifs\">Waimia pricing page</a>. Quotas are shared between chat, Cowork and Claude Code: an owner who also codes with Claude draws on the same meter.</p><p>Not sure where you stand? The <a href=\"/audit-ia-pme\">SMB AI audit</a> inventories your tools and what Claude can get out of them, and you can <a href=\"/contact?offer=audit-ia-pme&intent=audit\">book the free 45 minutes here</a>. If the team first needs to learn to delegate to Claude, the <a href=\"/formations/claude\">Claude training</a> is the right starting point.</p>"
+      "html_fr": "<h2>Ce que ça coûte vraiment</h2><p>Le plugin n'a pas de prix séparé. Vous payez Claude, plus les offres de vos outils, plus le temps de mise en route. Tarifs d'Anthropic, en dollars, hors TVA et taux de change.</p><ul><li>Pro coûte 20 $ par mois, ou 17 $ en annuel (200 $ payés d'avance), pour un usage personnel.</li><li>Max coûte 100 $ par mois pour un usage personnel intensif, et Ultra 200 $ par mois pour les journées de tâches longues.</li><li>Team, de 2 à 150 personnes, propose un siège Standard à 25 $ par mois (20 $ en annuel) et un siège Premium à 125 $ (100 $ en annuel) pour cinq fois plus d'usage. On peut mélanger les deux.</li></ul><p>Anthropic recommande Pro pour une personne et Team dès qu'il y a plus d'une personne. En Europe, je ne retiens que la seconde moitié du conseil : Pro relève des conditions grand public, et leur version européenne contient une clause « Usage non commercial uniquement ». Une entreprise prend donc Team, à partir de deux sièges, où l'entraînement sur vos données est coupé par défaut. Un dirigeant seul est un cas à part, puisque Team commence à deux : faites valider la solution par un conseil juridique avant d'y mettre un document client ; le <a href=\"/ressources/guides/claude-pme\">guide Claude pour une TPE</a> détaille ce point.</p><h3>Un exemple, pour fixer les idées</h3><p>Exemple : une entreprise de cinq personnes prend cinq sièges Team Standard en annuel, soit 5 × 20 $ = 100 $ par mois, hors TVA. Sa compta est dans Pennylane, dont le serveur MCP demande l'offre Essentiel, qu'elle a peut-être déjà. Sa banque est Qonto : le connecteur se branche sans abonnement Claude particulier, et ce qu'il peut faire dépend de son rôle et de son offre Qonto. Si l'offre Essentiel est déjà prise, le surcoût logiciel se limite à l'abonnement Claude.</p><p>Le vrai coût est ailleurs : le temps passé à réécrire <code>/close-month</code> pour qu'il lise Pennylane au lieu de QuickBooks, à vérifier le premier mois ligne par ligne, et à décider qui valide quoi. Comptez-le avant de comparer à « 20 $ par mois ».</p><p>Pour un budget complet par taille d'équipe, voyez notre guide <a href=\"/ressources/guides/cout-integration-claude-pme\">coût d'une intégration Claude en PME</a> et la page <a href=\"/tarifs\">tarifs Waimia</a>. Les quotas sont partagés entre le chat, Cowork et Claude Code : un dirigeant qui code aussi avec Claude consomme le même compteur.</p><p>Vous ne savez pas où vous en êtes ? L'<a href=\"/audit-ia-pme\">audit IA pour PME</a> fait l'inventaire de vos outils et de ce que Claude peut en tirer, et vous pouvez <a href=\"/contact?offer=audit-ia-pme&intent=audit\">réserver les 45 minutes gratuites ici</a>. Si l'équipe doit d'abord apprendre à déléguer à Claude, la <a href=\"/formations/claude\">formation Claude</a> est le bon point de départ.</p>",
+      "html_en": "<h2>What it really costs</h2><p>The plugin has no separate price. What you pay for is Claude, plus your tools' plans, plus setup time. Prices taken from Anthropic's pricing page on 6 October 2026, in dollars, excluding VAT and exchange rate:</p><ul><li><strong>Pro</strong>: $20 a month, or $17 a month billed annually ($200 up front). For personal use.</li><li><strong>Team</strong>, 2 to 150 people: Standard seat at $25 a month, $20 annually; Premium seat at $125, $100 annually, for five times the usage. Seats can be mixed.</li><li><strong>Max</strong>: from $100 a month, for heavy personal use.</li></ul><p>Anthropic recommends Pro for one person and Team as soon as there is more than one. In Europe, I keep only the second half of that advice: Pro falls under the consumer terms, and their European version contains a \"Non-commercial use only\" clause. A company therefore takes Team, from two seats, where training on your data is off by default. A sole manager is a case apart, since Team starts at two: have a legal adviser check the setup before putting a client document in.</p><h3>An example, to make it concrete</h3><p>A scenario built for illustration, not a client. A five-person business takes five Team Standard seats annually: 5 × $20 = $100 a month, excluding VAT. Its books are in Pennylane: the MCP server requires the Essentiel plan, which it may already have. It banks with Qonto: the connector needs no special Claude plan, and what it can do depends on its role and Qonto plan. If the Essentiel plan is already in place, the extra software cost is the Claude subscription alone.</p><p>The real cost is elsewhere. It is the time spent rewriting <code>/close-month</code> so it reads Pennylane instead of QuickBooks, checking the first month line by line, and deciding who approves what. Count it before comparing with \"$20 a month\".</p><p>For a full budget by team size, see our guide to <a href=\"/ressources/guides/cout-integration-claude-pme\">the cost of a Claude integration in an SMB</a> and the <a href=\"/tarifs\">Waimia pricing page</a>. Quotas are shared between chat, Cowork and Claude Code: an owner who also codes with Claude draws on the same meter.</p><p>Not sure where you stand? The <a href=\"/audit-ia-pme\">SMB AI audit</a> inventories your tools and what Claude can get out of them, and you can <a href=\"/contact?offer=audit-ia-pme&intent=audit\">book the free 45 minutes here</a>. If the team first needs to learn to delegate to Claude, the <a href=\"/formations/claude\">Claude training</a> is the right starting point.</p>"
     },
     {
       "type": "editorial-prose",
@@ -704,7 +705,7 @@
           "title_fr": "Audit gratuit de 45 minutes",
           "title_en": "Free 45-minute audit",
           "body_fr": "Nous listons vos outils, ce que le plugin lit déjà, ce qui manque et ce qui doit rester hors de portée de Claude. Ce que nous écrivons à l'issue vous appartient, que nous travaillions ensuite ensemble ou non.",
-          "body_en": "We list your tools, what the plugin already reads, what is missing and what must stay out of Claude's reach. You leave with a written task map and one or two ranked projects, whether or not you work with us.",
+          "body_en": "We list your tools, what the plugin already reads, what is missing and what must stay out of Claude's reach. Within three business days, you receive a written task map and one or two ranked projects, whether or not you work with us.",
           "meta_fr": "Gratuit",
           "meta_en": "Free"
         },
@@ -713,16 +714,16 @@
           "title_en": "Scoping sprint",
           "body_fr": "Installation du plugin, branchement des connecteurs officiels existants (Pennylane, Qonto, Pipedrive selon votre pile), réécriture des deux ou trois skills qui comptent, et spécification des connecteurs à construire.",
           "body_en": "Plugin installation, connection of existing official connectors (Pennylane, Qonto, Pipedrive depending on your stack), rewrite of the two or three skills that matter, and spec of the connectors to build.",
-          "meta_fr": "{{prix.sprint}} € HT · 10 h",
-          "meta_en": "€{{prix.sprint.en}} excl. VAT · 10 h"
+          "meta_fr": "Facultatif · {{prix.sprint}} € HT · 10 h",
+          "meta_en": "Optional · €{{prix.sprint.en}} excl. VAT · 10 h"
         },
         {
           "title_fr": "Connecteurs sur mesure",
           "title_en": "Custom connectors",
           "body_fr": "Développement des connecteurs manquants sur les API des éditeurs, en lecture d'abord, testés sur un mois réel de vos données avant toute écriture.",
           "body_en": "Building the missing connectors on the vendors' APIs, read-only first, tested on a real month of your data before any write access.",
-          "meta_fr": "Régie · {{prix.horaire}} € HT/h",
-          "meta_en": "Time and materials · €99 excl. VAT/h"
+          "meta_fr": "Sur devis validé",
+          "meta_en": "On an approved quote"
         },
         {
           "title_fr": "Passation",
@@ -795,9 +796,9 @@
         },
         {
           "q_fr": "Faut-il un abonnement Team ou Enterprise pour l'utiliser ?",
-          "a_fr": "Non. Le 15 septembre 2026, Anthropic écrit que le plugin est disponible sur chaque offre payante et recommande Team dès que l'entreprise compte plus d'une personne. Le tutoriel d'installation cite Pro, Max, Team et Enterprise. Team et Enterprise ne sont pas requis pour installer, mais ils comptent pour les données : ce sont les offres où Anthropic n'entraîne pas ses modèles sur vos contenus par défaut.",
+          "a_fr": "Pas pour l'installer. Le 15 septembre 2026, Anthropic écrit que le plugin est disponible sur chaque offre payante et recommande Team dès que l'entreprise compte plus d'une personne. Le tutoriel d'installation cite Pro, Max, Team et Enterprise. En Europe, une entreprise prend pourtant Team : les conditions de Pro et de Max excluent l'usage professionnel, et sur Team Anthropic n'entraîne pas ses modèles sur vos contenus par défaut.",
           "q_en": "Do I need a Team or Enterprise plan to use it?",
-          "a_en": "No. On 15 September 2026 Anthropic wrote that the plugin is available on every paid plan and recommends Team as soon as the business has more than one person. The install tutorial lists Pro, Max, Team and Enterprise. Team and Enterprise are not required to install; they matter for data, because they are the plans where Anthropic does not train on your content by default."
+          "a_en": "Not to install it. On 15 September 2026 Anthropic wrote that the plugin is available on every paid plan and recommends Team as soon as the business has more than one person. The install tutorial lists Pro, Max, Team and Enterprise. In Europe, a company should still take Team: the terms of Pro and Max exclude business use, and on Team Anthropic does not train on your content by default."
         },
         {
           "q_fr": "Combien coûte Claude for Small Business ?",
@@ -813,9 +814,9 @@
         },
         {
           "q_fr": "Mes données comptables servent-elles à entraîner Claude ?",
-          "a_fr": "Sur Team et Enterprise, non par défaut : l'annonce et la page tarifs le disent. Sur Pro et Max, la page tarifs indique un entraînement en « opt-out », donc un réglage à désactiver vous-même. Dès que des chiffres de clients ou de salariés passent dans Claude, prenez Team, ou coupez le réglage le jour de l'ouverture du compte.",
+          "a_fr": "Sur Team et Enterprise, non par défaut : l'annonce et la page tarifs le disent. Sur Pro et Max, la page tarifs indique un entraînement en « opt-out », donc un réglage à désactiver vous-même. Dès que des chiffres de clients ou de salariés passent dans Claude, prenez Team : en Europe, les conditions de Pro et de Max excluent l'usage professionnel.",
           "q_en": "Is my accounting data used to train Claude?",
-          "a_en": "On Team and Enterprise, not by default: it says so in the announcement and on the pricing page. On Pro and Max, the pricing page shows training as opt-out: you have to switch the setting off yourself. As soon as client or employee figures go through Claude, take Team, or turn the setting off the day you open the account."
+          "a_en": "On Team and Enterprise, not by default: it says so in the announcement and on the pricing page. On Pro and Max, the pricing page shows training as opt-out: you have to switch the setting off yourself. As soon as client or employee figures go through Claude, take Team: in Europe, the terms of Pro and Max exclude business use."
         },
         {
           "q_fr": "Pennylane, Qonto ou Pipedrive fonctionnent-ils avec le plugin ?",
@@ -831,7 +832,7 @@
         },
         {
           "q_fr": "Quand faut-il faire appel à un prestataire ?",
-          "a_fr": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un sprint de cadrage de {{prix.sprint}} € HT chez Waimia décide quels connecteurs et quels skills valent d'être construits, avant tout engagement.",
+          "a_fr": "Quand la valeur est dans un outil que le plugin ne lit pas, ou quand une erreur coûte cher : clôture, paie, relances clients. Seul avec QuickBooks, Stripe et Gmail, vous n'avez probablement besoin de personne. Avec une pile française, un sprint de cadrage de 10 heures chez Waimia, à {{prix.sprint}} € HT, permet de décider quels connecteurs et quels skills valent d'être construits, avant tout engagement.",
           "q_en": "When should I bring in a provider?",
           "a_en": "When the value sits in a tool the plugin does not read, or when mistakes are expensive: month-end close, payroll, customer reminders. Alone with QuickBooks, Stripe and Gmail, you probably need nobody. With a French stack, a €{{prix.sprint.en}} excl. VAT scoping sprint at Waimia is for deciding which connectors and skills are worth building, before committing to anything."
         }

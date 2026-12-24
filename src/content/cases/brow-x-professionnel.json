@@ -1,8 +1,8 @@
 {
-  "title_fr": "Brow.X : agent IA pour le SAV (en cours)",
-  "title_en": "Brow.X Professionnel: AI agent for after-sales (ongoing)",
-  "description_fr": "Brow.X, automatisation du SAV d'une boutique Shopify : agent sur Claude Managed Agents, Gmail, Shopify, transporteurs, validation humaine avant envoi. En cours.",
-  "description_en": "Brow.X, after-sales automation for a Shopify store: an agent on Claude Managed Agents, Gmail, Shopify, carriers, human validation before sending. In progress.",
+  "title_fr": "Brow.X : agent IA pour le SAV (en test)",
+  "title_en": "Brow.X Professionnel: AI agent for after-sales (in testing)",
+  "description_fr": "Brow.X, automatisation du SAV d'une boutique Shopify : agent sur Claude Managed Agents, Gmail, Shopify, transporteurs, validation humaine avant envoi. En test.",
+  "description_en": "Brow.X, after-sales automation for a Shopify store: an agent on Claude Managed Agents, Gmail, Shopify, carriers, human validation before sending. In testing.",
   "slug": "brow-x-professionnel",
   "kind": "client",
   "publishedAt": "2026-10-05",
@@ -27,8 +27,8 @@
     "Transporteurs",
     "Skills et base de connaissance"
   ],
-  "impact_fr": "Nous construisons un agent IA qui prépare les réponses aux demandes SAV rattachées à une commande ; une personne validera chacune avant envoi. Le projet est en cours : volume de demandes traitées, délai de réponse et taux de validation seront publiés quand le client les aura relevés.",
-  "impact_en": "We are building an AI agent that prepares the replies to after-sales requests tied to an order; a person will validate each one before it is sent. The project is in progress: the volume of requests handled, the response time and the validation rate will be published once the client has recorded them.",
+  "impact_fr": "L'agent IA est en test chez Brow.X, en conditions réelles : il prépare les réponses aux demandes SAV rattachées à une commande, et une personne valide chacune avant envoi. Volume de demandes traitées, délai de réponse et taux de validation seront publiés quand le client les aura relevés.",
+  "impact_en": "The AI agent is in testing at Brow.X, under real conditions: it prepares the replies to after-sales requests tied to an order, and a person validates each one before it is sent. The volume of requests handled, the response time and the validation rate will be published once the client has recorded them.",
   "impactKicker_fr": "§ Où en est le projet",
   "impactKicker_en": "§ Where the project stands",
   "showcase": {
@@ -47,18 +47,18 @@
         "alt_fr": "Page d'accueil de la boutique Brow.X Professionnel.",
         "alt_en": "Home page of the Brow.X Professionnel shop.",
         "kind": "frame",
-        "caption_fr": "La boutique Shopify de Brow.X Professionnel, dont les demandes SAV alimenteront l'agent en construction.",
-        "caption_en": "The Brow.X Professionnel Shopify shop, whose after-sales requests will feed the agent under construction."
+        "caption_fr": "La boutique Shopify de Brow.X Professionnel, dont les demandes SAV alimentent l'agent en test.",
+        "caption_en": "The Brow.X Professionnel Shopify shop, whose after-sales requests feed the agent in testing."
       }
     ]
   },
   "author": "simon-beros",
   "featured": false,
-  "contextStatement_fr": "Brow.X Professionnel, basé à Montpellier, vend en ligne des produits pour cils et sourcils destinés aux professionnels, sur une boutique Shopify. Pour répondre à une demande de service après-vente, il faut croiser le message reçu dans Gmail, la commande dans Shopify, le portail logistique et le suivi du transporteur. Waimia construit le système qui prépare cette réponse ; la décision reste à l'équipe.",
-  "contextStatement_en": "Brow.X Professionnel, based in Montpellier, sells lash and brow products for professionals online, on a Shopify store. Answering an after-sales request means cross-checking the message received in Gmail, the order in Shopify, the logistics portal and the carrier's tracking. Waimia is building the system that prepares this reply; the decision stays with the team.",
+  "contextStatement_fr": "Brow.X Professionnel, basé à Montpellier, vend en ligne des produits pour cils et sourcils destinés aux professionnels, sur une boutique Shopify. Pour répondre à une demande de service après-vente, il faut croiser le message reçu dans Gmail, la commande dans Shopify, le portail logistique et le suivi du transporteur. Le système construit par Waimia prépare cette réponse ; la décision reste à l'équipe.",
+  "contextStatement_en": "Brow.X Professionnel, based in Montpellier, sells lash and brow products for professionals online, on a Shopify store. Answering an after-sales request means cross-checking the message received in Gmail, the order in Shopify, the logistics portal and the carrier's tracking. The system built by Waimia prepares this reply; the decision stays with the team.",
   "contextStats": [
     {
-      "value": "En cours",
+      "value": "En test",
       "label_fr": "État du projet",
       "label_en": "Project status"
     },
@@ -176,10 +176,10 @@
   ],
   "bottlenecksHeading_fr": "Trois contraintes de départ.",
   "bottlenecksHeading_en": "Three starting constraints.",
-  "approachHeading_fr": "Ce qui se construit, dans l'ordre.",
-  "approachHeading_en": "What is being built, in order.",
-  "deliverablesKicker_fr": "§ En construction",
-  "deliverablesKicker_en": "§ Under construction",
+  "approachHeading_fr": "Ce que nous avons construit, dans l'ordre.",
+  "approachHeading_en": "What we built, in order.",
+  "deliverablesKicker_fr": "§ En test",
+  "deliverablesKicker_en": "§ In testing",
   "deliverablesHeading_fr": "Les briques du système.",
   "deliverablesHeading_en": "The building blocks.",
   "stackLead_fr": "Claude Managed Agents pour l'agent, Gmail et Shopify pour les demandes et les commandes, le portail logistique et les transporteurs pour l'état des colis.",
@@ -194,8 +194,8 @@
     "sector_en": "E-commerce · Shopify",
     "title_fr": "Brow.X Professionnel",
     "title_en": "Brow.X Professionnel",
-    "headline_fr": "Un agent IA, en construction, préparera les réponses SAV ; une personne validera avant envoi.",
-    "headline_en": "An AI agent, under construction, will prepare after-sales replies; a person will validate before sending.",
+    "headline_fr": "Un agent IA, en test, prépare les réponses SAV ; une personne valide avant envoi.",
+    "headline_en": "An AI agent, in testing, prepares after-sales replies; a person validates before sending.",
     "duration_fr": "En cours",
     "duration_en": "In progress"
   },
@@ -210,7 +210,7 @@
     },
     {
       "q": "Y a-t-il des résultats chiffrés ?",
-      "a": "Pas encore : le projet est en cours. Volume de demandes traitées, délai de réponse et taux de validation seront publiés quand le client les aura relevés."
+      "a": "Pas encore : l'agent est en test, en conditions réelles. Volume de demandes traitées, délai de réponse et taux de validation seront publiés quand le client les aura relevés."
     }
   ],
   "faq_en": [
@@ -224,7 +224,7 @@
     },
     {
       "q": "Are there measured results?",
-      "a": "Not yet: the project is in progress. The volume of requests handled, the response time and the validation rate will be published once the client has recorded them."
+      "a": "Not yet: the agent is in testing, under real conditions. The volume of requests handled, the response time and the validation rate will be published once the client has recorded them."
     }
   ],
   "body_sections": [
@@ -232,8 +232,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Volet IA (Waimia)</h2>\n<p>Le volet IA porte sur l'automatisation du service après-vente. Le système réunit un agent métier sur Claude Managed Agents, des intégrations (Gmail, Shopify, portail logistique, transporteurs), des règles métier, une base de connaissance et des Skills. C'est le type de projet décrit sur la page <a href=\"/services/agent-support-client\">agent de support client</a>. Le cas d'usage <a href=\"/cas-usages/support-sav\">automatiser le service client et le SAV</a> explique par quelles demandes commencer, et ce qu'il ne faut pas automatiser.</p>\n<h2>Ce que la boutique promet au client</h2>\n<p>Le site de la boutique annonce des commandes express préparées sous 48 heures et un délai de 14 jours pour les retours et les échanges (<a href=\"https://browxprofessionnel.com/\" rel=\"noopener\">browxprofessionnel.com</a>). Ces engagements sont publics : une réponse de SAV qui s'en écarte engage l'entreprise, d'où la validation humaine avant chaque envoi.</p>\n<h2>Une demande, du message à la réponse</h2>\n<p>Exemple : un client demande où en est sa commande. L'agent lit le message dans Gmail, retrouve la commande dans Shopify, regarde l'état du colis côté portail logistique et transporteur, puis rédige la réponse selon les règles de l'entreprise. Une exception, elle, est escaladée à quelqu'un de l'équipe.</p>\n<p>Les garde-fous tiennent en trois points : une V1 limitée aux demandes rattachées à une commande, des règles métier et une base de connaissance qui cadrent chaque réponse, l'escalade des exceptions. Le système est en construction ; rien n'est encore livré.</p>",
-      "html_en": "<h2>AI strand (Waimia)</h2>\n<p>The AI strand covers after-sales automation. The system brings together a business agent on Claude Managed Agents, integrations (Gmail, Shopify, logistics portal, carriers), business rules, a knowledge base and Skills. It is the kind of project described on the <a href=\"/services/agent-support-client\">customer support agent</a> page. The use case <a href=\"/cas-usages/support-sav\">automating customer service and after-sales</a> explains which requests to start with, and what not to automate.</p>\n<h2>What the shop promises its customers</h2>\n<p>The shop's website announces express orders prepared within 48 hours and a 14-day window for returns and exchanges (<a href=\"https://browxprofessionnel.com/\" rel=\"noopener\">browxprofessionnel.com</a>). These commitments are public: an after-sales reply that departs from them commits the company, hence the human validation before every send.</p>\n<h2>One request, from message to reply</h2>\n<p>Example: a customer asks where their order is. The agent reads the message in Gmail, finds the order in Shopify, checks the state of the parcel on the logistics portal and with the carrier, then writes the reply according to the company's rules. An exception is escalated to someone on the team.</p>\n<p>The guardrails come down to three points: a V1 limited to requests tied to an order, business rules and a knowledge base that frame every reply, and escalation of exceptions. The system is under construction; nothing has been delivered yet.</p>"
+      "html_fr": "<h2>Volet IA (Waimia)</h2>\n<p>Le volet IA porte sur l'automatisation du service après-vente. Le système réunit un agent métier sur Claude Managed Agents, des intégrations (Gmail, Shopify, portail logistique, transporteurs), des règles métier, une base de connaissance et des Skills. C'est le type de projet décrit sur la page <a href=\"/services/agent-support-client\">agent de support client</a>. Le cas d'usage <a href=\"/cas-usages/support-sav\">automatiser le service client et le SAV</a> explique par quelles demandes commencer, et ce qu'il ne faut pas automatiser.</p>\n<h2>Ce que la boutique promet au client</h2>\n<p>Le site de la boutique annonce des commandes express préparées sous 48 heures et un délai de 14 jours pour les retours et les échanges (<a href=\"https://browxprofessionnel.com/\" rel=\"noopener\">browxprofessionnel.com</a>). Ces engagements sont publics : une réponse de SAV qui s'en écarte engage l'entreprise, d'où la validation humaine avant chaque envoi.</p>\n<h2>Une demande, du message à la réponse</h2>\n<p>Exemple : un client demande où en est sa commande. L'agent lit le message dans Gmail, retrouve la commande dans Shopify, regarde l'état du colis côté portail logistique et transporteur, puis rédige la réponse selon les règles de l'entreprise. Une exception, elle, est escaladée à quelqu'un de l'équipe.</p>\n<p>Les garde-fous tiennent en trois points : une V1 limitée aux demandes rattachées à une commande, des règles métier et une base de connaissance qui cadrent chaque réponse, l'escalade des exceptions. Le système tourne chez Brow.X, en test ; nous le corrigeons encore.</p>",
+      "html_en": "<h2>AI strand (Waimia)</h2>\n<p>The AI strand covers after-sales automation. The system brings together a business agent on Claude Managed Agents, integrations (Gmail, Shopify, logistics portal, carriers), business rules, a knowledge base and Skills. It is the kind of project described on the <a href=\"/services/agent-support-client\">customer support agent</a> page. The use case <a href=\"/cas-usages/support-sav\">automating customer service and after-sales</a> explains which requests to start with, and what not to automate.</p>\n<h2>What the shop promises its customers</h2>\n<p>The shop's website announces express orders prepared within 48 hours and a 14-day window for returns and exchanges (<a href=\"https://browxprofessionnel.com/\" rel=\"noopener\">browxprofessionnel.com</a>). These commitments are public: an after-sales reply that departs from them commits the company, hence the human validation before every send.</p>\n<h2>One request, from message to reply</h2>\n<p>Example: a customer asks where their order is. The agent reads the message in Gmail, finds the order in Shopify, checks the state of the parcel on the logistics portal and with the carrier, then writes the reply according to the company's rules. An exception is escalated to someone on the team.</p>\n<p>The guardrails come down to three points: a V1 limited to requests tied to an order, business rules and a knowledge base that frame every reply, and escalation of exceptions. The system runs at Brow.X, in testing; we are still making corrections.</p>"
     }
   ],
   "seoTitle_fr": "Brow.X : agent IA pour le SAV d'une boutique Shopify",

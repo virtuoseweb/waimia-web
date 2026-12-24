@@ -74,7 +74,7 @@
     },
     {
       "q": "Un chatbot immobilier doit-il dire qu'il est une IA ?",
-      "a": "Dans la plupart des cas, oui. L'article 50, paragraphe 1, de l'AI Act demande aux fournisseurs de concevoir un système destiné à interagir directement avec des personnes de façon qu'elles soient informées qu'elles parlent à une IA, sauf si cela ressort clairement du point de vue d'une personne normalement informée, compte tenu des circonstances. L'information doit être donnée au plus tard à la première interaction. Nous prévoyons la mention dès le cadrage."
+      "a": "Dans la plupart des cas, oui. L'article 50, paragraphe 1, de l'AI Act demande aux fournisseurs de concevoir un système destiné à interagir directement avec des personnes de façon qu'elles soient informées qu'elles parlent à une IA, sauf si cela ressort clairement du point de vue d'une personne normalement informée, compte tenu des circonstances. L'information doit être donnée au plus tard à la première interaction. Nous prévoyons la mention avant la mise en service."
     },
     {
       "q": "Peut-on faire noter les candidats locataires par une IA ?",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Combien coûte l'IA pour une agence immobilière ?",
-      "a": "L'audit est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur une tâche choisie ensemble. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour la suite."
+      "a": "L'audit est gratuit. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour les évolutions après la livraison. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, livre d'abord un prototype testé sur une tâche choisie ensemble."
     }
   ],
   "faq_en": [
@@ -100,7 +100,7 @@
     },
     {
       "q": "Must a real estate chatbot say it is an AI?",
-      "a": "In most cases, yes. Article 50(1) of the AI Act asks providers to design a system intended to interact directly with people so that they are informed they are talking to an AI, unless this is clear from the point of view of a reasonably well-informed person given the circumstances. The information must be given at the latest at the first interaction. We plan the notice from the scoping stage."
+      "a": "In most cases, yes. Article 50(1) of the AI Act asks providers to design a system intended to interact directly with people so that they are informed they are talking to an AI, unless this is clear from the point of view of a reasonably well-informed person given the circumstances. The information must be given at the latest at the first interaction. We plan the notice before going live."
     },
     {
       "q": "Can an AI score rental applicants?",
@@ -116,7 +116,7 @@
     },
     {
       "q": "How much does AI cost for a real estate agency?",
-      "a": "The audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on a task chosen together. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT per hour for what follows."
+      "a": "The audit is free. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT an hour for changes after delivery. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT first delivers a prototype tested on a task chosen together."
     }
   ],
   "body_sections": [
@@ -131,8 +131,8 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Agent IA pour l'immobilier : agent et chatbot, ce qu'ils font, ce qu'ils annoncent</h2>\n<p>Un exemple concret d'agent IA pour une agence : il est 21 h, un visiteur écrit sur un portail « le T3 de la rue des Tilleuls est-il encore disponible ? ». L'agent retrouve la fiche du bien dans votre logiciel métier, constate qu'il est disponible, répond avec les conditions de visite, crée la fiche de demande affectée au bon négociateur et lui prépare le rappel du lendemain. Si la question porte sur un prix à négocier ou sur un conseil juridique, il passe la main. Il s'appuie sur nos <a href=\"/services/agents-ia\">agents IA</a> branchés sur votre logiciel métier.</p>\n<p>Un agent IA immobilier lit une demande, la résume, la classe et prépare la réponse ou la relance ; un négociateur valide avant l'envoi. Un chatbot immobilier répond sur le site à des questions déjà tranchées : conditions de visite, pièces à fournir, honoraires affichés. Il ne chiffre pas un bien et ne donne aucun conseil juridique ou fiscal individuel.</p>\n<p>Le chatbot parle à des particuliers, il doit donc se déclarer. L'<a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">article 50, paragraphe 1, de l'AI Act</a> demande aux fournisseurs de concevoir un système destiné à interagir directement avec des personnes de façon qu'elles sachent qu'elles parlent à une IA, sauf si c'est évident vu les circonstances ; le paragraphe 5 fixe le moment : au plus tard à la première interaction. Le règlement s'applique depuis le 2 août 2026. Nous prévoyons cette mention dès le cadrage. Le guide sur <a href=\"/ressources/guides/chatbot-transparence-article-50\">l'obligation de transparence des chatbots</a> détaille le point.</p>",
-      "html_en": "<h2>AI agent for real estate: agent and chatbot, what they do, what they declare</h2>\n<p>A concrete example of an AI agent for an agency: it is 9 pm, a visitor writes on a portal \"is the three-room flat on rue des Tilleuls still available?\". The agent finds the property record in your business software, sees it is available, replies with the viewing conditions, creates the request record assigned to the right negotiator and prepares the next-day callback. If the question is about a price to negotiate or about legal advice, it hands over. It rests on our <a href=\"/services/agents-ia\">AI agents</a> connected to your business software.</p>\n<p>A real estate AI agent reads a request, summarises it, classifies it and prepares the reply or the reminder; an agent validates before it goes out. A real estate chatbot answers on the website questions that are already settled: viewing conditions, documents to provide, displayed fees. It does not price a property and gives no individual legal or tax advice.</p>\n<p>The chatbot talks to private individuals, so it must declare itself. <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">Article 50(1) of the AI Act</a> asks providers to design a system intended to interact directly with people so that they know they are talking to an AI, unless it is obvious given the circumstances; paragraph 5 sets the moment: at the latest at the first interaction. The regulation has applied since 2 August 2026. We plan this notice from the scoping stage. The guide on <a href=\"/ressources/guides/chatbot-transparence-article-50\">transparency obligations for chatbots</a> covers the point.</p>"
+      "html_fr": "<h2>Agent IA pour l'immobilier : agent et chatbot, ce qu'ils font, ce qu'ils annoncent</h2>\n<p>Un exemple concret d'agent IA pour une agence : il est 21 h, un visiteur écrit sur un portail « le T3 de la rue des Tilleuls est-il encore disponible ? ». L'agent retrouve la fiche du bien dans votre logiciel métier, constate qu'il est disponible, répond avec les conditions de visite, crée la fiche de demande affectée au bon négociateur et lui prépare le rappel du lendemain. Si la question porte sur un prix à négocier ou sur un conseil juridique, il passe la main. Il s'appuie sur nos <a href=\"/services/agents-ia\">agents IA</a> branchés sur votre logiciel métier.</p>\n<p>Un agent IA immobilier lit une demande, la résume, la classe et prépare la réponse ou la relance ; un négociateur valide avant l'envoi. Un chatbot immobilier répond sur le site à des questions déjà tranchées : conditions de visite, pièces à fournir, honoraires affichés. Il ne chiffre pas un bien et ne donne aucun conseil juridique ou fiscal individuel.</p>\n<p>Le chatbot parle à des particuliers, il doit donc se déclarer. L'<a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">article 50, paragraphe 1, de l'AI Act</a> demande aux fournisseurs de concevoir un système destiné à interagir directement avec des personnes de façon qu'elles sachent qu'elles parlent à une IA, sauf si c'est évident vu les circonstances ; le paragraphe 5 fixe le moment : au plus tard à la première interaction. Le règlement s'applique depuis le 2 août 2026. Nous prévoyons cette mention avant la mise en service. Le guide sur <a href=\"/ressources/guides/chatbot-transparence-article-50\">l'obligation de transparence des chatbots</a> détaille le point.</p>",
+      "html_en": "<h2>AI agent for real estate: agent and chatbot, what they do, what they declare</h2>\n<p>A concrete example of an AI agent for an agency: it is 9 pm, a visitor writes on a portal \"is the three-room flat on rue des Tilleuls still available?\". The agent finds the property record in your business software, sees it is available, replies with the viewing conditions, creates the request record assigned to the right negotiator and prepares the next-day callback. If the question is about a price to negotiate or about legal advice, it hands over. It rests on our <a href=\"/services/agents-ia\">AI agents</a> connected to your business software.</p>\n<p>A real estate AI agent reads a request, summarises it, classifies it and prepares the reply or the reminder; an agent validates before it goes out. A real estate chatbot answers on the website questions that are already settled: viewing conditions, documents to provide, displayed fees. It does not price a property and gives no individual legal or tax advice.</p>\n<p>The chatbot talks to private individuals, so it must declare itself. <a href=\"https://eur-lex.europa.eu/eli/reg/2024/1689/oj\" rel=\"noopener noreferrer\" target=\"_blank\">Article 50(1) of the AI Act</a> asks providers to design a system intended to interact directly with people so that they know they are talking to an AI, unless it is obvious given the circumstances; paragraph 5 sets the moment: at the latest at the first interaction. The regulation has applied since 2 August 2026. We plan this notice before going live. The guide on <a href=\"/ressources/guides/chatbot-transparence-article-50\">transparency obligations for chatbots</a> covers the point.</p>"
     },
     {
       "type": "editorial-prose",
@@ -187,8 +187,8 @@
     },
     {
       "num": "02",
-      "label_fr": "Sprint de cadrage : un prototype sur la tâche la moins sensible",
-      "label_en": "Scoping sprint: a prototype on the least sensitive task",
+      "label_fr": "Sprint de cadrage, facultatif : un prototype sur la tâche la moins sensible",
+      "label_en": "Optional scoping sprint: a prototype on the least sensitive task",
       "body_fr": "Dix heures pour cadrer la première tâche, par exemple le contrôle des mentions d'une annonce ou le tri des demandes, et la faire tourner sur des fiches de biens ou des demandes sans pièces personnelles. Vous recevez un prototype testé et une fiche qui dit ce que l'outil lit, où va le résultat, ce qui est conservé et combien de temps.",
       "body_en": "Ten hours to scope the first task, for example checking a listing's mentions or sorting requests, and run it on property records or requests with no personal documents. You receive a tested prototype and a sheet saying what the tool reads, where the result goes, what is kept and for how long."
     },
@@ -217,26 +217,26 @@
       "kicker_en": "§ From prototype to production",
       "h2_fr": "Prix de l'IA pour une agence immobilière ou un cabinet de gestion",
       "h2_en": "Price of AI for a real estate agency or a property management firm",
-      "lede_fr": "Un sprint de cadrage à prix fixe, sur la tâche la moins sensible. Le pilote ne démarre que si le prototype tient.",
-      "lede_en": "A fixed-price scoping sprint first, on the least sensitive task. The pilot only goes ahead if the prototype holds.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe vient d'abord, sur la tâche la moins sensible : le pilote ne démarre que si le prototype tient.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint comes first, on the least sensitive task: the pilot only goes ahead if the prototype holds.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage de la première tâche : contrôle des mentions, tri des demandes ou relances",
             "Un prototype testé sur des fiches de biens ou des demandes sans pièces personnelles",
             "Ce que l'outil lit, où va le résultat et ce qui est conservé, par écrit dès le cadrage",
-            "Un plan et un temps estimé pour la mise en production"
+            "Un plan qui chiffre la mise en production"
           ],
           "features_en": [
             "Scoping of the first task: checking mentions, sorting requests or reminders",
             "A prototype tested on property records or requests with no personal documents",
             "What the tool reads, where the result goes and what is kept, in writing from the scoping stage",
-            "A plan and an estimated time for going into production"
+            "A plan that prices going into production"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -255,18 +255,18 @@
           "features_fr": [
             "La tâche en production, branchée à vos outils",
             "Validation par un négociateur avant toute publication ou tout envoi, journal des actions",
-            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
             "Vous gardez les workflows, les accès et les données"
           ],
           "features_en": [
             "The task in production, wired to your tools",
             "Validation by an agent before anything is published or sent, action log",
-            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "Changes after delivery: {{prix.horaire}} € ex VAT an hour, no forced subscription",
             "You keep the workflows, the access and the data"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=agents-ia&intent=suite",
             "variant": "ghost"
           }

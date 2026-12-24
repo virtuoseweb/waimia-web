@@ -57,11 +57,6 @@ const caseCovers: Record<string, { src: string; alt_fr: string; alt_en: string }
     alt_fr: "Illustration éditoriale : l'artisan visible en référencement local.",
     alt_en: 'Editorial illustration: the craftsman made visible in local search.',
   },
-  'isabelle-diaz-naturopathe': {
-    src: '/images/editorial/image-computer-health.webp',
-    alt_fr: 'Illustration éditoriale : une présence en ligne crédible pour la santé.',
-    alt_en: 'Editorial illustration: a credible online presence for health.',
-  },
 };
 
 type CaseEntry = (typeof caseEntries)[number];
@@ -103,7 +98,7 @@ const introData = {
   maxWidth: 'prose' as const,
   html_fr: `<h2>Des réalisations IA : ce qui est mesuré, ce qui ne l'est pas</h2>
 <p>Ces réalisations IA se rangent en deux familles. Les réalisations clients sont des missions pour des clients nommés : chaque fiche sépare le volet site et marketing du volet IA, dit ce que fait l'IA et ce que valide une personne, et indique ce qui est mesuré. Les projets internes sont ce que le studio construit pour lui-même : des systèmes d'exploitation à agents IA et des prototypes, présentés avec leur état réel, en construction, prototype ou remplacé.</p>
-<p>Un chiffre n'apparaît que s'il est mesuré sur les données du client. Quand rien n'est mesuré, la fiche le dit, et aucun témoignage n'est mis en scène. Les réalisations vont d'un site deux fois plus rapide à un agent IA en construction pour le SAV, dont une personne validera chaque réponse, en passant par un artisan visible en référencement local.</p>
+<p>Un chiffre est mesuré, donné par le client ou estimé, et la fiche dit lequel. Quand rien n'est mesuré, elle le dit aussi, et aucun témoignage n'est mis en scène. Les réalisations vont d'un site deux fois plus rapide à un agent IA en test pour le SAV, dont une personne valide chaque réponse, en passant par un artisan visible en référencement local.</p>
 <p>Pour savoir quel chantier câbler chez vous, l'<a href="/audit-ia-pme">audit IA gratuit de 45 minutes</a> classe vos tâches. Les <a href="/services">services</a> détaillent ensuite ce que nous livrons.</p>`,
 } satisfies SectionByType<'editorial-prose'>;
 
@@ -211,22 +206,18 @@ const spotlightData = {
   type: 'case-spotlight' as const,
   background: 'ink' as const,
   variant: 'media-right' as const,
-  kicker_fr: 'Un cas concret',
-  kicker_en: 'A concrete case',
-  title_fr: 'Site en ligne en six semaines, plus de 35 abonnés payants à trois mois',
-  title_en: 'From no online presence to a paying community',
+  kicker_fr: 'Un cas concret · Les Carnets de Montpellier',
+  kicker_en: 'A concrete case · Les Carnets de Montpellier',
+  title_fr: 'Un historien expose ses nouvelles et ses romans sur un site qui fait connaître son nom',
+  title_en: 'A historian presents his short stories and novels on a site that makes his name known',
   media_src: '/images/editorial/bandshowingtv.webp',
   media_alt: lang === 'fr'
     ? 'Les Carnets de Montpellier : un média local qui prend la parole.'
     : 'Les Carnets de Montpellier: a local media outlet finding its voice.',
-  quote_fr: 'Je vis enfin de ma passion. Le site est élégant, l’abonnement fonctionne, et j’ai une vraie communauté qui échange avec moi chaque semaine.',
-  quote_en: 'Six weeks to go from idea to a monetized site, with a real community.',
-  attribution_fr: 'Fabrice Bertrand, Les Carnets de Montpellier',
-  attribution_en: 'Les Carnets de Montpellier · heritage and local media',
   metrics: [
-    { k: '40+', label_fr: 'Articles publiés', label_en: 'Articles published' },
-    { k: '150+', label_fr: 'Membres de la communauté', label_en: 'Community members' },
-    { k: '35+', label_fr: 'Abonnés payants en 3 mois', label_en: 'Paying subscribers in 3 months' },
+    { k: '4 000+', label_fr: 'Inscrits à la lettre (décembre 2026)', label_en: 'Newsletter subscribers (December 2026)' },
+    { k: '2 000', label_fr: 'Membres (décembre 2026)', label_en: 'Members (December 2026)' },
+    { k: '+425 %', label_fr: 'Page Facebook en trois mois (relevé du 10 juillet 2026)', label_en: 'Facebook page in three months (measured on 10 July 2026)' },
   ],
   cta_href: '/cas-clients/les-carnets-de-montpellier',
   cta_label_fr: 'Lire le cas Les Carnets de Montpellier →',
@@ -246,8 +237,8 @@ const mastheadData = {
   kicker_en: 'Work · client cases and internal projects',
   h1_fr: '<span><i>Réalisations</i> IA :</span><br/><span>ce qui est construit, ce qui est en cours.</span>',
   h1_en: '<span><i>AI work</i>:</span><br/><span>what is built, what is in progress.</span>',
-  lede_fr: "Nos réalisations IA : un site deux fois plus rapide, un artisan visible en référencement local, un agent IA branché sur Notion. Voici ce qui a été construit, pour des clients nommés et pour nous-mêmes. Un chiffre est toujours mesuré sur les données du client. Quand rien n'est mesuré, la fiche le dit.",
-  lede_en: 'Two sections. Client work: real engagements, with their site strand and their AI strand. Internal projects: what the studio builds for itself. When a result is quantified, it is measured on the client’s own data. When nothing is measured, the page says so. No staged testimonial.',
+  lede_fr: "Nos réalisations IA : un site deux fois plus rapide, un artisan visible en référencement local, un agent IA branché sur Notion. Voici ce qui a été construit, pour des clients nommés et pour nous-mêmes. Un chiffre est mesuré, donné par le client ou estimé, et la fiche dit lequel. Quand rien n'est mesuré, elle le dit aussi.",
+  lede_en: 'Two sections. Client work: real engagements, with their site strand and their AI strand. Internal projects: what the studio builds for itself. A figure is measured, given by the client or estimated, and the page says which. When nothing is measured, it says so too. No staged testimonial.',
   transition_id: transitionIdFromHref(Astro.url.pathname),
 } satisfies SectionByType<'hero-hub-masthead'>;
 ---

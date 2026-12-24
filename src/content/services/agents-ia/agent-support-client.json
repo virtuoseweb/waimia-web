@@ -4,7 +4,7 @@
   "seoTitle_fr": "Chatbot service client et SAV : agent IA, relais humain",
   "title_en": "Chatbot and AI customer service agent agency · Waimia",
   "description_fr": "Chatbot SAV : un agent IA répond à vos clients depuis votre documentation et votre CRM, crée le ticket et passe la main à un humain. Audit gratuit.",
-  "description_en": "Customer service chatbot and AI agent: it answers from your knowledge base, creates the ticket, hands over to a human. From €{{prix.sprint.en}} excl. VAT. Free audit.",
+  "description_en": "Customer service chatbot and AI agent: it answers from your knowledge base, creates the ticket, hands over to a human. Scoping €{{prix.sprint.en}} excl. VAT. Free audit.",
   "slug": "agent-support-client",
   "publishedAt": "2026-07-16T00:00:00.000Z",
   "updatedAt": "2026-12-23",
@@ -25,7 +25,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte un chatbot de service client pour une PME ?",
-      "a": "Un sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis le pilote qui met l'agent en production, dès {{prix.pilote}} € HT. Au-delà, {{prix.horaire}} € HT de l'heure selon le nombre de sources et d'outils à connecter. L'éditeur du modèle facture l'usage à part, selon le volume de conversations ; nous l'estimons avant le lancement."
+      "a": "Dès {{prix.pilote}} € HT pour le pilote, qui met l'agent en production ; le prix du devis dépend du nombre de sources et d'outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle dépend du volume de conversations : il est refacturé au coût réel, sans marge, et estimé avant le lancement."
     },
     {
       "q": "Chatbot scripté ou agent IA : quelle différence ?",
@@ -45,7 +45,7 @@
     },
     {
       "q": "Agence chatbot ou logiciel de chatbot : que choisir pour son service client ?",
-      "a": "Un logiciel de chatbot s'installe vite, mais il répond à partir de ce qu'on y a saisi, et vos équipes le configurent. Une agence branche l'agent sur vos vraies sources (documentation, CRM, suivi de commandes), règle l'escalade vers une personne et suit les réponses après la mise en ligne. Si vos demandes sont simples et peu nombreuses, prenez un logiciel : nous vous le disons au cadrage. Si votre service client vit déjà dans HubSpot et que vos demandes sont courantes, essayez d'abord son agent : nous vous le disons au cadrage."
+      "a": "Un logiciel de chatbot s'installe vite, mais il répond à partir de ce qu'on y a saisi, et vos équipes le configurent. Une agence branche l'agent sur vos vraies sources (documentation, CRM, suivi de commandes), règle l'escalade vers une personne et suit les réponses après la mise en ligne. Si vos demandes sont simples et peu nombreuses, prenez un logiciel. Si votre service client vit déjà dans HubSpot et que vos demandes sont courantes, essayez d'abord son agent. Dans les deux cas, nous vous le disons dès l'audit gratuit."
     },
     {
       "q": "Quand déconseillez-vous un chatbot de service client ?",
@@ -55,7 +55,7 @@
   "faq_en": [
     {
       "q": "How much does a customer service chatbot cost for an SMB?",
-      "a": "A scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} per hour excl. VAT depending on the number of sources and tools to connect. Add model usage, billed by the vendor based on conversation volume, estimated before launch."
+      "a": "From €{{prix.pilote.en}} excl. VAT for the pilot, which puts the agent into production; the price on the quote depends on the number of sources and tools to connect. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Add model usage, which depends on conversation volume: it is passed on at actual cost, with no margin, and estimated before launch."
     },
     {
       "q": "Scripted chatbot or AI agent: what is the difference?",
@@ -75,7 +75,7 @@
     },
     {
       "q": "Chatbot agency or chatbot software: which to pick for customer service?",
-      "a": "Chatbot software installs quickly, but it answers from what was typed into it and your teams still have to configure it. A chatbot agency wires the agent to your real sources (documentation, CRM, order tracking), sets the handover to a human and monitors the answers after launch. If your requests are simple and few, software is enough: we tell you at scoping. If your customer service already lives in HubSpot and your requests are routine, try its agent first: we tell you at scoping."
+      "a": "Chatbot software installs quickly, but it answers from what was typed into it and your teams still have to configure it. A chatbot agency wires the agent to your real sources (documentation, CRM, order tracking), sets the handover to a human and monitors the answers after launch. If your requests are simple and few, software is enough. If your customer service already lives in HubSpot and your requests are routine, try its agent first. In both cases, we tell you at the free audit."
     },
     {
       "q": "When do you advise against a customer service chatbot?",
@@ -110,8 +110,8 @@
           "label_en": "Escalation rate tracked"
         }
       ],
-      "cta_sub_fr": "Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
-      "cta_sub_en": "Free 45-minute audit by video call. You leave with a written task map and one or two ranked projects.",
+      "cta_sub_fr": "Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "cta_sub_en": "Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
         "label_en": "Book the free audit →",
@@ -144,8 +144,8 @@
       "metrics": [
         {
           "value": "10 h",
-          "label_fr": "de sprint de cadrage à prix fixe : vos demandes cartographiées, un premier agent testé",
-          "label_en": "10-hour scoping sprint, then €{{prix.horaire}} per hour excl. VAT",
+          "label_fr": "de sprint de cadrage facultatif, à prix fixe : vos demandes cartographiées, un premier agent testé",
+          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
@@ -223,8 +223,8 @@
         {
           "title_fr": "L'agent et ses règles",
           "title_en": "The agent and its rules",
-          "body_fr": "Consignes, périmètre, règles d'escalade et connexions, sur vos comptes. Le modèle peut être Claude ou OpenAI.",
-          "body_en": "Instructions, scope, escalation rules and connections, on your accounts. The model can be Claude or OpenAI.",
+          "body_fr": "Consignes, périmètre, règles d'escalade et connexions, remis avec leur documentation. Le modèle peut être Claude ou OpenAI.",
+          "body_en": "Instructions, scope, escalation rules and connections, handed over with their documentation. The model can be Claude or OpenAI.",
           "format_fr": "AGENT",
           "format_en": "AGENT"
         },
@@ -284,15 +284,15 @@
           "title_en": "Free audit",
           "meta_fr": "45 minutes",
           "meta_en": "45 minutes",
-          "body_fr": "Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
-          "body_en": "You leave with a written map and one or two ranked projects."
+          "body_fr": "Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+          "body_en": "Within three business days, you receive a written map and one or two ranked projects."
         },
         {
           "num": "02",
           "title_fr": "Sprint de cadrage",
           "title_en": "Scoping sprint",
-          "meta_fr": "10 h",
-          "meta_en": "10 h",
+          "meta_fr": "Facultatif · 10 h",
+          "meta_en": "Optional · 10 h",
           "body_fr": "Vos demandes récurrentes sont cartographiées, le premier canal choisi et les règles d'escalade écrites avec vous.",
           "body_en": "Your recurring requests are mapped, the first channel chosen and the escalation rules written with you."
         },
@@ -311,8 +311,8 @@
           "title_en": "Going live",
           "meta_fr": "Pilote",
           "meta_en": "Pilot",
-          "body_fr": "Une mesure de départ sur quatre semaines précède le lancement. L'agent passe ensuite en production sur un premier lot de demandes.",
-          "body_en": "A four-week baseline comes before launch. The agent then goes into production on a first batch of requests."
+          "body_fr": "Une mesure de départ précède le lancement. L'agent passe ensuite en production sur un premier lot de demandes.",
+          "body_en": "A baseline comes before launch. The agent then goes into production on a first batch of requests."
         },
         {
           "num": "05",
@@ -334,15 +334,15 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix d'un chatbot de service client",
       "h2_en": "Price of a customer service chatbot",
-      "lede_fr": "On commence par un sprint de cadrage à prix fixe. Vient ensuite le pilote : la mise en production du premier agent sur un premier lot de demandes.",
-      "lede_en": "We start with a fixed-price scoping sprint. The pilot follows: putting the first agent into production on a first batch of requests.",
+      "lede_fr": "Le pilote met en production le premier agent, sur un premier lot de demandes. Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit d'abord.",
+      "lede_en": "The pilot puts the first agent into production, on a first batch of requests. If the scope is still unclear, a fixed-price scoping sprint writes it down first.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage des demandes récurrentes à traiter",
             "Un premier agent de support branché à vos outils via MCP",
@@ -365,32 +365,32 @@
         },
         {
           "name_fr": "Pilote, puis la suite",
-          "name_en": "Next steps on quote",
+          "name_en": "Pilot, then the rest",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
             "Pilote : mise en production du premier agent, dès {{prix.pilote}} € HT",
-            "Ensuite {{prix.horaire}} € HT de l'heure, temps estimé et validé avant chaque sprint",
+            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sur un temps validé avec vous",
             "Nouveaux types de demandes couverts sur preuve",
             "Vous gardez l'agent, les accès et la documentation"
           ],
           "features_en": [
-            "Time needed estimated together, then validated",
-            "Run in sprints, time and materials frame",
+            "Pilot: the first agent goes into production, from €{{prix.pilote.en}} excl. VAT",
+            "Changes after delivery: €{{prix.horaire}} excl. VAT an hour, on a time you approve",
             "New request types covered on proof",
             "You keep the agent, access and documentation"
           ],
           "cta": {
-            "label_fr": "Cadrer la mise en production →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=agent-support-client&intent=suite",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Le modèle est facturé par son éditeur selon le volume de conversations, et nous estimons cette dépense avant le lancement. Pas d'abonnement, pas de captivité.",
-      "footnote_en": "What follows is billed on a time and materials basis, at {{prix.horaire}} € ex VAT an hour, non-degressive. No subscription, no lock-in."
+      "footnote_fr": "L'usage du modèle dépend du volume de conversations : il est refacturé au coût réel, sans marge, et nous estimons cette dépense avant le lancement. Pas d'abonnement, pas de captivité.",
+      "footnote_en": "The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. No subscription, no lock-in."
     },
     {
       "type": "cost-already-paid",
@@ -455,8 +455,8 @@
         }
       ],
       "horizon_years": 5,
-      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, puis le pilote qui met l'agent en production, dès {{prix.pilote}} € HT. Ce que l'agent ne sait pas traiter passe à une personne de votre équipe, avec l'historique.",
-      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, then the pilot that puts the agent into production, from €{{prix.pilote.en}} excl. VAT. What the agent cannot handle goes to a person on your team, with the history."
+      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT si le périmètre reste flou, puis le pilote qui met l'agent en production, dès {{prix.pilote}} € HT. Ce que l'agent ne sait pas traiter passe à une personne de votre équipe, avec l'historique.",
+      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT if the scope is still unclear, then the pilot that puts the agent into production, from €{{prix.pilote.en}} excl. VAT. What the agent cannot handle goes to a person on your team, with the history."
     },
     {
       "type": "logo-marquee",
@@ -491,8 +491,8 @@
         {
           "q_fr": "Combien coûte un chatbot de service client pour une PME ?",
           "q_en": "How much does a customer service chatbot cost for an SMB?",
-          "a_fr": "Un sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis le pilote qui met l'agent en production, dès {{prix.pilote}} € HT. Au-delà, {{prix.horaire}} € HT de l'heure selon le nombre de sources et d'outils à connecter. L'éditeur du modèle facture l'usage à part, selon le volume de conversations ; nous l'estimons avant le lancement.",
-          "a_en": "A scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} per hour excl. VAT depending on the number of sources and tools to connect. Add model usage, billed by the vendor based on conversation volume, estimated before launch."
+          "a_fr": "Dès {{prix.pilote}} € HT pour le pilote, qui met l'agent en production ; le prix du devis dépend du nombre de sources et d'outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle dépend du volume de conversations : il est refacturé au coût réel, sans marge, et estimé avant le lancement.",
+          "a_en": "From €{{prix.pilote.en}} excl. VAT for the pilot, which puts the agent into production; the price on the quote depends on the number of sources and tools to connect. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Add model usage, which depends on conversation volume: it is passed on at actual cost, with no margin, and estimated before launch."
         },
         {
           "q_fr": "Chatbot scripté ou agent IA : quelle différence ?",
@@ -521,8 +521,8 @@
         {
           "q_fr": "Agence chatbot ou logiciel de chatbot : que choisir pour son service client ?",
           "q_en": "Chatbot agency or chatbot software: which to pick for customer service?",
-          "a_fr": "Un logiciel de chatbot s'installe vite, mais il répond à partir de ce qu'on y a saisi, et vos équipes le configurent. Une agence branche l'agent sur vos vraies sources (documentation, CRM, suivi de commandes), règle l'escalade vers une personne et suit les réponses après la mise en ligne. Si vos demandes sont simples et peu nombreuses, prenez un logiciel : nous vous le disons au cadrage. Si votre service client vit déjà dans HubSpot et que vos demandes sont courantes, essayez d'abord son agent : nous vous le disons au cadrage.",
-          "a_en": "Chatbot software installs quickly, but it answers from what was typed into it and your teams still have to configure it. A chatbot agency wires the agent to your real sources (documentation, CRM, order tracking), sets the handover to a human and monitors the answers after launch. If your requests are simple and few, software is enough: we tell you at scoping. If your customer service already lives in HubSpot and your requests are routine, try its agent first: we tell you at scoping."
+          "a_fr": "Un logiciel de chatbot s'installe vite, mais il répond à partir de ce qu'on y a saisi, et vos équipes le configurent. Une agence branche l'agent sur vos vraies sources (documentation, CRM, suivi de commandes), règle l'escalade vers une personne et suit les réponses après la mise en ligne. Si vos demandes sont simples et peu nombreuses, prenez un logiciel. Si votre service client vit déjà dans HubSpot et que vos demandes sont courantes, essayez d'abord son agent. Dans les deux cas, nous vous le disons dès l'audit gratuit.",
+          "a_en": "Chatbot software installs quickly, but it answers from what was typed into it and your teams still have to configure it. A chatbot agency wires the agent to your real sources (documentation, CRM, order tracking), sets the handover to a human and monitors the answers after launch. If your requests are simple and few, software is enough. If your customer service already lives in HubSpot and your requests are routine, try its agent first. In both cases, we tell you at the free audit."
         },
         {
           "q_fr": "Quand déconseillez-vous un chatbot de service client ?",

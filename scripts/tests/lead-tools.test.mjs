@@ -630,6 +630,13 @@ test('page du diagnostic : chaque état du résultat, et le passage de l’un à
   });
 });
 
+test('page du diagnostic sans JavaScript : un message le dit et renvoie vers le contact', async () => {
+  // Fenêtre sans exécution de script : le contenu de <noscript> y est rendu, comme dans le navigateur.
+  const { document } = new JSDOM(await rendre(Diagnostic)).window;
+  assert.match(plat(document.querySelector('noscript').textContent), /a besoin de JavaScript/);
+  assert.equal(document.querySelector('noscript a').getAttribute('href'), '/contact?intent=message');
+});
+
 test('bande du rapport, en français et en anglais : point faible et audit annoncés sous condition', async () => {
   // La bande suit le résultat, à tous les niveaux : ses textes sont fixes, ils doivent rester vrais au niveau 5.
   assert.deepEqual(levels.filter((l) => !l.noAudit).map((l) => l.level), [1, 2, 3, 4]);

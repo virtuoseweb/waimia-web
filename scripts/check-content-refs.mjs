@@ -263,8 +263,10 @@ const caseIds = new Set(
     .filter((f) => f.endsWith('.json'))
     .map((f) => f.replace(/\.json$/, '')),
 );
+// Dossier vide ou absent : aucun témoignage publié, ce qui est permis. Un pointeur vers cette source échoue alors.
+const testimonialsDir = join(ROOT, 'src/content/testimonials');
 const testimonialIds = new Set(
-  readdirSync(join(ROOT, 'src/content/testimonials'))
+  (existsSync(testimonialsDir) ? readdirSync(testimonialsDir) : [])
     .filter((f) => f.endsWith('.json'))
     .map((f) => f.replace(/\.json$/, '')),
 );
@@ -290,7 +292,6 @@ const REF_IDS = {
 };
 if (logoIds.size === 0) fail('src/data/logos.ts : 0 clé de logo parsée (regex à revoir)');
 if (caseIds.size === 0) fail('src/content/cases : 0 fichier de cas');
-if (testimonialIds.size === 0) fail('src/content/testimonials : 0 fichier de testimonial');
 if (partnerIds.size === 0) fail('src/data/partners.ts : 0 slug de partenaire parsé (regex à revoir)');
 if (pricingIds.size === 0) fail('src/data/pricing.ts : 0 palier tarifaire parsé (regex à revoir)');
 

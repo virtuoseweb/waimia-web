@@ -71,7 +71,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte un consultant IA pour une PME ?",
-      "a": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : état des lieux d'une équipe et cadrage d'un premier chantier. Une feuille de route sur plusieurs services s'estime en heures, vous la validez, puis elle se facture {{prix.horaire}} € HT de l'heure. Rien ne part en production pendant le conseil ; un chantier retenu passe ensuite en pilote, dès {{prix.pilote}} € HT."
+      "a": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : état des lieux d'une équipe et cadrage d'un premier chantier. Une feuille de route sur plusieurs services fait l'objet d'un devis, que vous validez avant de commencer. Rien ne part en production pendant le conseil ; un chantier retenu passe ensuite en pilote, dès {{prix.pilote}} € HT."
     },
     {
       "q": "Consultant IA ou freelance IA : quelle différence ?",
@@ -95,7 +95,7 @@
     },
     {
       "q": "Combien de temps dure une mission de conseil IA ?",
-      "a": "Comptez quelques jours pour l'état des lieux d'une équipe, quelques semaines pour une feuille de route qui couvre plusieurs services. Des personnes à interroger indisponibles retardent l'étude : réservez-leur du temps avant le démarrage."
+      "a": "Le délai est écrit dans votre devis. L'état des lieux d'une équipe va plus vite qu'une feuille de route qui couvre plusieurs services. Des personnes à interroger indisponibles retardent l'étude : réservez-leur du temps avant le démarrage."
     },
     {
       "q": "Le conseil couvre-t-il le RGPD et l'AI Act ?",
@@ -111,7 +111,7 @@
     },
     {
       "q": "Accompagnement intelligence artificielle : jusqu'où va la mission ?",
-      "a": "Le conseil s'arrête à la décision. L'accompagnement continue : comités réguliers pour piloter les chantiers retenus, conduite du changement, montée en compétence des équipes. Il s'estime en heures, vous le validez, puis il se facture en régie. Le travail technique, lui, passe par l'intégration."
+      "a": "Le conseil s'arrête à la décision. L'accompagnement continue : comités réguliers pour piloter les chantiers retenus, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis, que vous validez avant de commencer. Le travail technique, lui, passe par l'intégration."
     },
     {
       "q": "Pourquoi une mission de conseil IA échoue-t-elle ?",
@@ -121,7 +121,7 @@
   "faq_en": [
     {
       "q": "How much does an AI consultant cost for an SMB?",
-      "a": "The scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: assessment of one team and scoping of a first project. A full multi-department roadmap is estimated in hours, approved by you, then billed €{{prix.horaire}} per hour excl. VAT. No project goes into production during the advisory phase: a chosen project then moves to a pilot, from €{{prix.pilote.en}} excl. VAT."
+      "a": "The scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: assessment of one team and scoping of a first project. A full multi-department roadmap gets a quote, which you approve before we start. No project goes into production during the advisory phase: a chosen project then moves to a pilot, from €{{prix.pilote.en}} excl. VAT."
     },
     {
       "q": "AI consultant or AI freelancer: what is the difference?",
@@ -145,7 +145,7 @@
     },
     {
       "q": "How long does an AI consulting engagement last?",
-      "a": "A few days for an assessment of one team, a few weeks for a multi-department roadmap. It depends mostly on the availability of the people to interview."
+      "a": "The timeline is written in your quote. Assessing one team is quicker than a multi-department roadmap. It depends mostly on the availability of the people to interview."
     },
     {
       "q": "Does the advice cover GDPR and the AI Act?",
@@ -161,7 +161,7 @@
     },
     {
       "q": "AI support and advisory: how far does the engagement go?",
-      "a": "Consulting stops at the decision: assessment, roadmap, usage rules. Support goes further: steering the chosen projects with regular reviews, change management and skill-up for the teams. It is estimated in hours, approved by you, then billed on a time-and-materials basis; technical implementation moves to integration."
+      "a": "Consulting stops at the decision: assessment, roadmap, usage rules. Support goes further: steering the chosen projects with regular reviews, change management and skill-up for the teams. It gets a quote, which you approve before we start; technical implementation moves to integration."
     },
     {
       "q": "Why does an AI consulting engagement fail?",
@@ -182,8 +182,8 @@
       "kicker_en": "§ AI consultant",
       "h1_fr": "Consultant IA <i class=\"acc\">indépendant</i> pour PME",
       "h1_en": "<i class=\"acc\">Independent</i> AI consultant for SMEs",
-      "lede_fr": "Consultant IA, nous disons à la direction d'une PME ou ETI (10 à 250 personnes) où l'IA vaut son prix, et où elle ne le vaut pas : état des lieux, cas d'usage chiffrés, feuille de route. Sprint de cadrage de 10 h à {{prix.sprint}} € HT, audit préalable gratuit.",
-      "lede_en": "An AI consultant helps the management of an SMB or mid-size company (10 to 250 people) decide where AI is worth the money. The consultant delivers an assessment, costed use cases and a roadmap; Simon Beros builds afterwards.",
+      "lede_fr": "Consultant IA, nous disons à la direction d'une TPE ou d'une PME où l'IA vaut son prix, et où elle ne le vaut pas : état des lieux, cas d'usage chiffrés, feuille de route. Sprint de cadrage de 10 h à {{prix.sprint}} € HT, audit préalable gratuit.",
+      "lede_en": "An AI consultant helps the management of a small or mid-size business decide where AI is worth the money. The consultant delivers an assessment, costed use cases and a roadmap; Simon Beros builds afterwards.",
       "badges": [
         {
           "label_fr": "Indépendant",
@@ -223,20 +223,20 @@
       "metrics": [
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, puis {{prix.horaire}} € HT de l'heure",
-          "label_en": "10-hour scoping sprint, then €{{prix.horaire}} per hour excl. VAT",
+          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
+          "label_en": "10-hour scoping sprint, deducted from the project signed within 30 days",
           "emphasis": true
         },
         {
-          "value": "Quelques jours",
-          "label_fr": "pour l'état des lieux et les entretiens",
-          "label_en": "for the assessment and interviews",
+          "value": "Écrit au devis",
+          "label_fr": "le délai : il dépend des personnes à interroger",
+          "label_en": "the timeline: it depends on the people to interview",
           "emphasis": false
         },
         {
-          "value": "Quelques semaines",
-          "label_fr": "pour la feuille de route complète",
-          "label_en": "for the full roadmap",
+          "value": "3 chantiers au plus",
+          "label_fr": "chiffrés et classés dans la feuille de route",
+          "label_en": "three projects at most, costed and ranked in the roadmap",
           "emphasis": false
         },
         {
@@ -250,8 +250,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Que fait un consultant IA ?",
+      "kicker_en": "§ What does an AI consultant do?",
       "statement_fr": "Un <i class=\"acc\">consultant IA</i> (ou expert IA) est un intervenant extérieur chargé d'accompagner les entreprises dans trois décisions : où l'IA fait gagner un temps mesurable, dans quel ordre s'y attaquer et sous quelles règles. Il livre cette décision argumentée, pas un outil.",
       "statement_en": "An <i class=\"acc\">AI consultant</i> (or AI expert) is an outside adviser who supports companies in identifying the tasks where artificial intelligence brings a measurable gain, ranks them by value and feasibility, and sets usage rules. The deliverable is a reasoned decision, not a tool.",
       "pills": [
@@ -298,15 +298,15 @@
       "question_en": "What does an AI consultant do, and what does it cost?",
       "term_fr": "Consultant IA",
       "term_en": "AI consultant",
-      "answer_fr": "Un consultant IA repère où l'IA vaut un investissement, chiffre chaque piste, fixe les règles d'usage et remet une feuille de route. Chez Waimia, l'audit de 45 minutes est gratuit et le sprint de cadrage de 10 heures coûte {{prix.sprint}} € HT. Le temps supplémentaire, estimé puis validé par vous, se facture {{prix.horaire}} € HT de l'heure. Rien ne part en production pendant le conseil : un pilote est un chantier distinct, dès {{prix.pilote}} € HT. Pour situer ces prix, Studeria, un organisme de formation, annonce 600 à 900 € par jour pour un consultant IA confirmé en France.",
-      "answer_en": "It spots where AI is worth an investment, costs each lead, sets usage rules and hands over a roadmap. At Waimia, the audit is free (45 minutes), the 10-hour scoping sprint costs €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT an hour on a time estimate you approve. Nothing goes into production during the advisory phase: a pilot is a separate project, from €{{prix.pilote.en}} excl. VAT. For comparison, according to Studeria (a training provider, article updated on 5 October 2026, read on 16 October 2026), the daily rate of an experienced AI consultant in France is €600 to €900, a range whose method the publisher does not detail."
+      "answer_fr": "Un consultant IA repère où l'IA vaut un investissement, chiffre chaque piste, fixe les règles d'usage et remet une feuille de route. Chez Waimia, l'audit de 45 minutes est gratuit et le sprint de cadrage de 10 heures coûte {{prix.sprint}} € HT. Au-delà, le prix est celui d'un devis que vous validez. Rien ne part en production pendant le conseil : un pilote est un chantier distinct, dès {{prix.pilote}} € HT. Pour situer ces prix, Studeria, un organisme de formation, annonce 600 à 900 € par jour pour un consultant IA confirmé en France.",
+      "answer_en": "It spots where AI is worth an investment, costs each lead, sets usage rules and hands over a roadmap. At Waimia, the audit is free (45 minutes), the 10-hour scoping sprint costs €{{prix.sprint.en}} excl. VAT; beyond that, the price is the one on a quote you approve. Nothing goes into production during the advisory phase: a pilot is a separate project, from €{{prix.pilote.en}} excl. VAT. For comparison, according to Studeria (a training provider, article updated on 5 October 2026, read on 16 October 2026), the daily rate of an experienced AI consultant in France is €600 to €900, a range whose method the publisher does not detail."
     },
     {
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que fait un consultant IA, concrètement</h2>\n<p>Il passe du temps avec les personnes qui font le travail. Pour chaque équipe, il liste les tâches récurrentes, le temps qu'elles prennent, les outils et les données en jeu. Il écarte ce qui ne mérite pas d'investissement, garde quelques cas qui peuvent améliorer l'efficacité d'une équipe, avec un gain estimable et une mise en œuvre réaliste, puis chiffre chacun : temps gagné, coût de construction, coût d'usage, risque. Pour nous comparer à d'autres prestataires, lisez <a href=\"/ressources/guides/choisir-agence-ia-pme\">choisir une agence IA</a>.</p>\n<p>Le livrable tient en quelques pages : la liste classée, le premier chantier détaillé, les règles d'usage, et ce qu'il ne faut pas faire. Notre <a href=\"/ressources/guides/accompagnement-ia-pme\">guide de l'accompagnement IA en PME</a> compare les formes que prend une mission et aide à choisir la vôtre. Pour mesurer votre point de départ, le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> prend quelques minutes ; pour repérer les candidats, la <a href=\"/ressources/outils/grille-taches-a-automatiser\">grille des tâches à automatiser</a> les classe en heures par mois.</p>\n<h2>Consultant, expert, freelance ou cabinet : qui choisir</h2>\n<p>Un cabinet apporte une équipe et une méthode, à un tarif calibré pour les grands comptes. Un freelance IA est le plus souvent un développeur qu'on engage sur une réalisation déjà décidée. Waimia est un studio d'une personne, basé à <a href=\"/implantations/bordeaux\">Bordeaux</a> : je cadre, puis je construis. L'avantage est simple, aucune recommandation ne sort sans que je sache ce qu'elle coûte à réaliser. La limite aussi : un seul chantier majeur à la fois par client, et je préfère vous le dire avant la signature.</p>\n<h2>Les règles d'usage, RGPD et AI Act compris</h2>\n<p>Chaque mission inclut une charte d'usage de l'IA : quelles données peuvent être soumises à un modèle, quels usages exigent une relecture humaine, qui décide d'un nouveau cas d'usage. Nous recensons les traitements de données personnelles concernés pour votre registre RGPD et situons vos usages au regard de l'AI Act.</p>\n<h2>Combien de temps, et quel budget derrière</h2>\n<p>Comptez quelques jours pour l'état des lieux, quelques semaines pour une feuille de route dans une entreprise de plusieurs services. Le sprint de cadrage de 10 heures couvre un périmètre volontairement étroit : une équipe, ses tâches, un premier chantier cadré. Pour le coût de ce qui suit, le <a href=\"/ressources/guides/cout-projet-ia-pme\">guide du coût d'un projet IA en PME</a> détaille les huit postes, et celui des <a href=\"/ressources/guides/aides-financement-projet-ia\">aides et financements d'un projet IA</a> dit ce qui peut être pris en charge.</p>\n<h2>Ce qui fait échouer une mission</h2>\n<p>Une feuille de route qui dort dans un tiroir : chaque cas retenu reçoit un responsable interne et une date. Une liste où tout est prioritaire : nous retenons trois chantiers au plus. Une décision prise sans les équipes : nous les interrogeons dès le départ, parce que ce sont elles qui utiliseront l'outil.</p>\n<p>La suite logique, c'est la réalisation : <a href=\"/services/automatisations\">automatisation des processus</a>, <a href=\"/services/agents-ia\">agents IA</a> ou <a href=\"/services/integration-claude\">déploiement de Claude</a>. Pour un premier échange sans engagement, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> dure 45 minutes. Il vous dit si une mission de conseil vous sert, ou si vous pouvez passer directement à la réalisation. L'article sur <a href=\"/blog/architecte-ia-role-pme\">le rôle d'architecte IA en PME</a> aide à savoir si vous avez besoin de quelqu'un à demeure.</p>",
-      "html_en": "<h2>What an AI consultant does, concretely</h2>\n<p>They spend time with the people who do the work. For each team, they list recurring tasks, the time they take, the tools used and the data handled. They discard what does not deserve investment and keep a few cases that can improve a team's efficiency, with an estimable gain and realistic delivery. They cost it: estimated time saved, build cost, usage cost, risk.</p>\n<p>The deliverable fits in a few pages: the prioritised list, the first project in detail, usage rules and what not to do. You can measure your starting point with the <a href=\"/ressources/diagnostics/maturite-ia\">AI maturity diagnostic</a>, and spot candidates with the <a href=\"/ressources/outils/grille-taches-a-automatiser\">grid of tasks to automate</a>.</p>\n<h2>Consultant, expert, freelancer or AI consulting firm</h2>\n<p>A consulting firm brings a team and a method, priced for large accounts. An AI freelancer is most often a developer brought in on a build already decided. Waimia is a one-person studio, based in <a href=\"/implantations/bordeaux\">Bordeaux</a>, that does both: scoping, then building. The benefit is that no recommendation is made without knowing what it costs to build. The limit is capacity: one major project at a time per client.</p>\n<h2>The rules: GDPR and AI Act</h2>\n<p>The engagement includes an AI usage policy: which data may be submitted to a model, which uses require human review, who decides on a new use case. We list the personal data processing involved for your GDPR register and place your uses with regard to the AI Act.</p>\n<h2>How long</h2>\n<p>A few days for the assessment, a few weeks for a full roadmap in a multi-department company. The 10-hour scoping sprint covers a narrow scope: one team, its tasks, a first scoped project.</p>\n<h2>What can go wrong</h2>\n<p>A roadmap left in a drawer: every retained case has an internal owner and a date. Too long a list: we keep three projects at most. A decision made without the teams: they are interviewed from the start, because they will use the tool.</p>\n<p>The logical next step is delivery: <a href=\"/services/automatisations\">process automation</a>, <a href=\"/services/agents-ia\">AI agents</a> or <a href=\"/services/integration-claude\">Claude rollout</a>. For a first no-commitment conversation, the <a href=\"/audit-ia-pme\">free AI audit</a> lasts 45 minutes.</p>"
+      "html_fr": "<h2>Ce que fait un consultant IA, concrètement</h2>\n<p>Il passe du temps avec les personnes qui font le travail. Pour chaque équipe, il liste les tâches récurrentes, le temps qu'elles prennent, les outils et les données en jeu. Il écarte ce qui ne mérite pas d'investissement, garde quelques cas qui peuvent améliorer l'efficacité d'une équipe, avec un gain estimable et une mise en œuvre réaliste, puis chiffre chacun : temps gagné, coût de construction, coût d'usage, risque. Pour nous comparer à d'autres prestataires, lisez <a href=\"/ressources/guides/choisir-agence-ia-pme\">choisir une agence IA</a>.</p>\n<p>Le livrable tient en quelques pages : la liste classée, le premier chantier détaillé, les règles d'usage, et ce qu'il ne faut pas faire. Notre <a href=\"/ressources/guides/accompagnement-ia-pme\">guide de l'accompagnement IA en PME</a> compare les formes que prend une mission et aide à choisir la vôtre. Pour mesurer votre point de départ, le <a href=\"/ressources/diagnostics/maturite-ia\">diagnostic de maturité IA</a> prend quelques minutes ; pour repérer les candidats, la <a href=\"/ressources/outils/grille-taches-a-automatiser\">grille des tâches à automatiser</a> les classe en heures par mois.</p>\n<h2>Consultant, expert, freelance ou cabinet : qui choisir</h2>\n<p>Un cabinet apporte une équipe et une méthode, à un tarif calibré pour les grands comptes. Un freelance IA est le plus souvent un développeur qu'on engage sur une réalisation déjà décidée. Waimia est un studio d'une personne, basé à <a href=\"/implantations/bordeaux\">Bordeaux</a> : je cadre, puis je construis. L'avantage est simple, aucune recommandation ne sort sans que je sache ce qu'elle coûte à réaliser. La limite aussi : un seul chantier majeur à la fois par client, et je préfère vous le dire avant la signature.</p>\n<h2>Les règles d'usage, RGPD et AI Act compris</h2>\n<p>Chaque mission inclut une charte d'usage de l'IA : quelles données peuvent être soumises à un modèle, quels usages exigent une relecture humaine, qui décide d'un nouveau cas d'usage. Nous recensons les traitements de données personnelles concernés pour votre registre RGPD et situons vos usages au regard de l'AI Act.</p>\n<h2>Combien de temps, et quel budget derrière</h2>\n<p>Le délai est écrit dans votre devis : l'état des lieux d'une équipe va plus vite qu'une feuille de route dans une entreprise de plusieurs services. Le sprint de cadrage de 10 heures couvre un périmètre volontairement étroit : une équipe, ses tâches, un premier chantier cadré. Pour le coût de ce qui suit, le <a href=\"/ressources/guides/cout-projet-ia-pme\">guide du coût d'un projet IA en PME</a> détaille les huit postes, et celui des <a href=\"/ressources/guides/aides-financement-projet-ia\">aides et financements d'un projet IA</a> dit ce qui peut être pris en charge.</p>\n<h2>Ce qui fait échouer une mission</h2>\n<p>Une feuille de route qui dort dans un tiroir : chaque cas retenu reçoit un responsable interne et une date. Une liste où tout est prioritaire : nous retenons trois chantiers au plus. Une décision prise sans les équipes : nous les interrogeons dès le départ, parce que ce sont elles qui utiliseront l'outil.</p>\n<p>La suite logique, c'est la réalisation : <a href=\"/services/automatisations\">automatisation des processus</a>, <a href=\"/services/agents-ia\">agents IA</a> ou <a href=\"/services/integration-claude\">déploiement de Claude</a>. Pour un premier échange sans engagement, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> dure 45 minutes. Il vous dit si une mission de conseil vous sert, ou si vous pouvez passer directement à la réalisation. L'article sur <a href=\"/blog/architecte-ia-role-pme\">le rôle d'architecte IA en PME</a> aide à savoir si vous avez besoin de quelqu'un à demeure.</p>",
+      "html_en": "<h2>What an AI consultant does, concretely</h2>\n<p>They spend time with the people who do the work. For each team, they list recurring tasks, the time they take, the tools used and the data handled. They discard what does not deserve investment and keep a few cases that can improve a team's efficiency, with an estimable gain and realistic delivery. They cost it: estimated time saved, build cost, usage cost, risk.</p>\n<p>The deliverable fits in a few pages: the prioritised list, the first project in detail, usage rules and what not to do. You can measure your starting point with the <a href=\"/ressources/diagnostics/maturite-ia\">AI maturity diagnostic</a>, and spot candidates with the <a href=\"/ressources/outils/grille-taches-a-automatiser\">grid of tasks to automate</a>.</p>\n<h2>Consultant, expert, freelancer or AI consulting firm</h2>\n<p>A consulting firm brings a team and a method, priced for large accounts. An AI freelancer is most often a developer brought in on a build already decided. Waimia is a one-person studio, based in <a href=\"/implantations/bordeaux\">Bordeaux</a>, that does both: scoping, then building. The benefit is that no recommendation is made without knowing what it costs to build. The limit is capacity: one major project at a time per client.</p>\n<h2>The rules: GDPR and AI Act</h2>\n<p>The engagement includes an AI usage policy: which data may be submitted to a model, which uses require human review, who decides on a new use case. We list the personal data processing involved for your GDPR register and place your uses with regard to the AI Act.</p>\n<h2>How long</h2>\n<p>The timeline is written in your quote: assessing one team is quicker than a full roadmap in a multi-department company. The 10-hour scoping sprint covers a narrow scope: one team, its tasks, a first scoped project.</p>\n<h2>What can go wrong</h2>\n<p>A roadmap left in a drawer: every retained case has an internal owner and a date. Too long a list: we keep three projects at most. A decision made without the teams: they are interviewed from the start, because they will use the tool.</p>\n<p>The logical next step is delivery: <a href=\"/services/automatisations\">process automation</a>, <a href=\"/services/agents-ia\">AI agents</a> or <a href=\"/services/integration-claude\">Claude rollout</a>. For a first no-commitment conversation, the <a href=\"/audit-ia-pme\">free AI audit</a> lasts 45 minutes.</p>"
     },
     {
       "type": "feature-zigzag",
@@ -607,8 +607,8 @@
       "kicker_en": "§ How it runs",
       "h2_fr": "Comment se déroule une mission de conseil IA",
       "h2_en": "How an AI consulting engagement runs",
-      "intro_fr": "Durées indicatives : elles dépendent surtout de la disponibilité des personnes à interroger.",
-      "intro_en": "Indicative durations: they depend mostly on the availability of the people to interview.",
+      "intro_fr": "Le délai est écrit dans votre devis. Il dépend surtout de la disponibilité des personnes à interroger.",
+      "intro_en": "The timeline is written in your quote. It depends mostly on the availability of the people to interview.",
       "steps": [
         {
           "title_fr": "Audit gratuit",
@@ -621,8 +621,8 @@
         {
           "title_fr": "Entretiens par équipe",
           "title_en": "Interviews per team",
-          "meta_fr": "Quelques jours",
-          "meta_en": "A few days",
+          "meta_fr": "Avec vos équipes",
+          "meta_en": "With your teams",
           "body_fr": "Les personnes qui font le travail : tâches récurrentes, temps passé, outils, données manipulées.",
           "body_en": "The people who do the work: recurring tasks, time spent, tools, data handled."
         },
@@ -661,8 +661,8 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Combien coûte un accompagnement IA",
       "h2_en": "How much does AI advisory cost",
-      "lede_fr": "Nous démarrons par un sprint de cadrage à prix fixe : diagnostic de maturité et feuille de route chiffrée en main. La suite se règle sur devis : nous estimons ensemble le temps nécessaire, vous le validez, puis nous l'exécutons en sprints en régie. Si vous décidez de construire, la mise en œuvre bascule sur l'intégration, avec un pilote en production dès {{prix.pilote}} € HT.",
-      "lede_en": "We start with a fixed-price scoping sprint: a maturity diagnostic and a costed roadmap in hand. What follows is quoted: we estimate the time needed together, validate it, then run it in sprints within the time and materials frame. Technical implementation, if decided, moves to integration, with a pilot in production from €{{prix.pilote.en}} excl. VAT.",
+      "lede_fr": "Le sprint de cadrage, à prix fixe, couvre une équipe : diagnostic de maturité et feuille de route chiffrée en main. Pour plusieurs services, la mission se chiffre sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints. Si vous décidez de construire, la mise en œuvre bascule sur l'intégration, avec un pilote en production dès {{prix.pilote}} € HT.",
+      "lede_en": "The fixed-price scoping sprint covers one team: a maturity diagnostic and a costed roadmap in hand. For several departments, the engagement is quoted: we work out the price with you, you approve it, then we work in sprints. Technical implementation, if decided, moves to integration, with a pilot in production from €{{prix.pilote.en}} excl. VAT.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
@@ -691,33 +691,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Mission sur devis",
+          "name_en": "Engagement on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps nécessaire estimé ensemble, puis validé",
-            "Exécuté en sprints, facturés en régie",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
             "Pilotage des chantiers et comités réguliers",
             "Conduite du changement et montée en compétence"
           ],
           "features_en": [
-            "Time needed estimated together, then validated",
-            "Run in sprints, time and materials frame",
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
             "Project steering and regular reviews",
             "Change management and skill-up"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=consultant-ia-claude&intent=suite",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Au-delà du sprint, la régie coûte {{prix.horaire}} € de l'heure, non dégressif, sur un temps estimé avec vous. Pas d'abonnement, pas de captivité. Si vous décidez de construire, le travail technique passe par l'intégration.",
-      "footnote_en": "What follows is billed on a time-and-materials basis at {{prix.horaire}} € an hour, non-degressive, on a time estimate made with you. No subscription, no lock-in: technical implementation, if decided, moves to integration."
+      "footnote_fr": "Au-delà du sprint, le conseil est au prix d'un devis que vous validez avant de commencer. Pas d'abonnement, pas de captivité. Si vous décidez de construire, le travail technique passe par l'intégration.",
+      "footnote_en": "Beyond the sprint, advice is at the price on a quote you approve before we start. No subscription, no lock-in: technical implementation, if decided, moves to integration."
     },
     {
       "type": "eeat-panel",
@@ -734,9 +734,9 @@
       "items": [
         {
           "q_fr": "Combien coûte un consultant IA pour une PME ?",
-          "a_fr": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : état des lieux d'une équipe et cadrage d'un premier chantier. Une feuille de route sur plusieurs services s'estime en heures, vous la validez, puis elle se facture {{prix.horaire}} € HT de l'heure. Rien ne part en production pendant le conseil ; un chantier retenu passe ensuite en pilote, dès {{prix.pilote}} € HT.",
+          "a_fr": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : état des lieux d'une équipe et cadrage d'un premier chantier. Une feuille de route sur plusieurs services fait l'objet d'un devis, que vous validez avant de commencer. Rien ne part en production pendant le conseil ; un chantier retenu passe ensuite en pilote, dès {{prix.pilote}} € HT.",
           "q_en": "How much does an AI consultant cost for an SMB?",
-          "a_en": "The scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: assessment of one team and scoping of a first project. A full multi-department roadmap is estimated in hours, approved by you, then billed €{{prix.horaire}} per hour excl. VAT. No project goes into production during the advisory phase: a chosen project then moves to a pilot, from €{{prix.pilote.en}} excl. VAT."
+          "a_en": "The scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: assessment of one team and scoping of a first project. A full multi-department roadmap gets a quote, which you approve before we start. No project goes into production during the advisory phase: a chosen project then moves to a pilot, from €{{prix.pilote.en}} excl. VAT."
         },
         {
           "q_fr": "Consultant IA ou freelance IA : quelle différence ?",
@@ -770,9 +770,9 @@
         },
         {
           "q_fr": "Combien de temps dure une mission de conseil IA ?",
-          "a_fr": "Comptez quelques jours pour l'état des lieux d'une équipe, quelques semaines pour une feuille de route qui couvre plusieurs services. Des personnes à interroger indisponibles retardent l'étude : réservez-leur du temps avant le démarrage.",
+          "a_fr": "Le délai est écrit dans votre devis. L'état des lieux d'une équipe va plus vite qu'une feuille de route qui couvre plusieurs services. Des personnes à interroger indisponibles retardent l'étude : réservez-leur du temps avant le démarrage.",
           "q_en": "How long does an AI consulting engagement last?",
-          "a_en": "A few days for an assessment of one team, a few weeks for a multi-department roadmap. It depends mostly on the availability of the people to interview."
+          "a_en": "The timeline is written in your quote. Assessing one team is quicker than a multi-department roadmap. It depends mostly on the availability of the people to interview."
         },
         {
           "q_fr": "Le conseil couvre-t-il le RGPD et l'AI Act ?",
@@ -794,9 +794,9 @@
         },
         {
           "q_fr": "Accompagnement intelligence artificielle : jusqu'où va la mission ?",
-          "a_fr": "Le conseil s'arrête à la décision. L'accompagnement continue : comités réguliers pour piloter les chantiers retenus, conduite du changement, montée en compétence des équipes. Il s'estime en heures, vous le validez, puis il se facture en régie. Le travail technique, lui, passe par l'intégration.",
+          "a_fr": "Le conseil s'arrête à la décision. L'accompagnement continue : comités réguliers pour piloter les chantiers retenus, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis, que vous validez avant de commencer. Le travail technique, lui, passe par l'intégration.",
           "q_en": "AI support and advisory: how far does the engagement go?",
-          "a_en": "Consulting stops at the decision: assessment, roadmap, usage rules. Support goes further: steering the chosen projects with regular reviews, change management and skill-up for the teams. It is estimated in hours, approved by you, then billed on a time-and-materials basis; technical implementation moves to integration."
+          "a_en": "Consulting stops at the decision: assessment, roadmap, usage rules. Support goes further: steering the chosen projects with regular reviews, change management and skill-up for the teams. It gets a quote, which you approve before we start; technical implementation moves to integration."
         },
         {
           "q_fr": "Pourquoi une mission de conseil IA échoue-t-elle ?",
@@ -852,8 +852,8 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Par quoi commencer, et que laisser de côté ?",
       "h2_en": "Where to start, and what to leave aside?",
-      "subtitle_fr": "Nous y répondons en 45 minutes, gratuitement, sur un périmètre restreint. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
-      "subtitle_en": "The free 45-minute audit answers that question on a narrow scope. You leave with a written task map and one or two ranked projects.",
+      "subtitle_fr": "Nous y répondons en 45 minutes, gratuitement, sur un périmètre restreint. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "The free 45-minute audit answers that question on a narrow scope. Within three business days, you receive a written task map and one or two ranked projects.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",

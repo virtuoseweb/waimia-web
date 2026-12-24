@@ -65,7 +65,6 @@ src/
 ├── data/             Données structurées partagées
 ├── actions/          Astro Actions
 ├── integrations/     Intégrations Astro custom
-├── middleware.ts     Middleware Astro
 └── styles/           Tokens CSS + styles globaux (Tailwind 4, @theme)
 ```
 

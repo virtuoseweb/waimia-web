@@ -55,7 +55,7 @@
     },
     {
       "q": "Combien coûte votre intervention ?",
-      "a": "Un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours : inventaire des usages, choix de l'offre et du nombre de sièges, plan de configuration. La configuration et la formation se chiffrent sur devis, à {{prix.horaire}} € HT de l'heure, sur une estimation validée avant de commencer. Les licences restent facturées par Anthropic, hors de notre devis."
+      "a": "La configuration et la formation sont au prix du devis, que vous validez avant de commencer. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit : inventaire des usages, choix de l'offre et du nombre de sièges, plan de configuration. Il est déduit du projet s'il est signé sous 30 jours. Les licences restent facturées par Anthropic, hors de notre devis."
     }
   ],
   "faq_en": [
@@ -77,7 +77,7 @@
     },
     {
       "q": "How much does your intervention cost?",
-      "a": "A 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days: inventory of uses, plan and seat count, configuration plan. Configuration and training are quoted, at €{{prix.horaire}} per hour excl. VAT, on an estimate validated before we start. Licences remain billed by Anthropic, outside our quote."
+      "a": "Configuration and training are at the price on the quote, which you approve before we start. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down: inventory of uses, plan and seat count, configuration plan. It is deducted from the project if signed within 30 days. Licences remain billed by Anthropic, outside our quote."
     }
   ],
   "sections": [
@@ -94,8 +94,8 @@
       "kicker_en": "§ Claude in business",
       "h1_fr": "Licences <i class=\"acc\">Claude Team et Enterprise</i> : configuration et gouvernance",
       "h1_en": "<i class=\"acc\">Claude Team and Enterprise</i> licences: configuration and governance",
-      "lede_fr": "Vous achetez vos licences Claude directement chez Anthropic, à votre nom. Nous ne les revendons pas : nous configurons l'organisation, les accès et les règles pour que le déploiement tienne. Cadrage à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours.",
-      "lede_en": "You buy your Claude licences directly from Anthropic, in your name. We do not resell them: we configure the organisation, access and rules so that the rollout holds. Scoping at €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
+      "lede_fr": "Vous achetez vos licences Claude directement chez Anthropic, à votre nom. Nous ne les revendons pas : nous configurons l'organisation, les accès et les règles pour que le déploiement tienne. Cadrage facultatif à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours.",
+      "lede_en": "You buy your Claude licences directly from Anthropic, in your name. We do not resell them: we configure the organisation, access and rules so that the rollout holds. Optional scoping at €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
       "badges": [
         {
           "label_fr": "Licences achetées chez Anthropic",
@@ -153,8 +153,8 @@
         },
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
-          "label_en": "10-hour scoping sprint, deducted from the project if signed within 30 days",
+          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": false
         }
       ]
@@ -268,8 +268,8 @@
       "kicker_en": "§ How we go about it",
       "h2_fr": "Du choix des sièges à l'administrateur formé",
       "h2_en": "From seat choice to a trained administrator",
-      "intro_fr": "Les durées dépendent du nombre de personnes, des outils à connecter et de la vitesse à laquelle la direction tranche sur les données autorisées. Elles s'écrivent au cadrage.",
-      "intro_en": "Durations depend on headcount, the tools to connect and how fast management decides on permitted data. They are written down during scoping.",
+      "intro_fr": "Les durées dépendent du nombre de personnes, des outils à connecter et de la vitesse à laquelle la direction tranche sur les données autorisées. Elles s'écrivent dans votre devis.",
+      "intro_en": "Durations depend on headcount, the tools to connect and how fast management decides on permitted data. They are written in your quote.",
       "steps": [
         {
           "title_fr": "Audit gratuit",
@@ -282,18 +282,18 @@
         {
           "title_fr": "Sprint de cadrage",
           "title_en": "Scoping sprint",
-          "meta_fr": "10 heures · {{prix.sprint}} € HT",
-          "meta_en": "10 hours · €{{prix.sprint.en}} excl. VAT",
+          "meta_fr": "Facultatif · 10 heures · {{prix.sprint}} € HT",
+          "meta_en": "Optional · 10 hours · €{{prix.sprint.en}} excl. VAT",
           "body_fr": "Inventaire des usages, offre et nombre de sièges retenus, budget des licences écrit, plan de configuration. Le montant est déduit du projet s'il est signé sous 30 jours.",
           "body_en": "Inventory of uses, plan and seat count chosen, licence budget written down, configuration plan. The amount is deducted from the project if signed within 30 days."
         },
         {
           "title_fr": "Configuration",
           "title_en": "Configuration",
-          "meta_fr": "{{prix.horaire}} € HT de l'heure",
-          "meta_en": "€{{prix.horaire}} per hour excl. VAT",
-          "body_fr": "L'organisation s'ouvre, l'authentification et les rôles se règlent, les plafonds de dépense se posent, les comptes personnels se ferment. Le temps est estimé avec vous, réalisé avec l'IA, et validé avant de commencer.",
-          "body_en": "The organisation opens, authentication and roles are set, spending limits are put in place, personal accounts are closed. Time is estimated with you, delivered with AI, and validated before we start."
+          "meta_fr": "Sur devis",
+          "meta_en": "On quote",
+          "body_fr": "L'organisation s'ouvre, l'authentification et les rôles se règlent, les plafonds de dépense se posent, les comptes personnels se ferment. Le prix est établi avec vous, et vous validez le devis avant de commencer.",
+          "body_en": "The organisation opens, authentication and roles are set, spending limits are put in place, personal accounts are closed. The price is worked out with you, and you approve the quote before we start."
         },
         {
           "title_fr": "Formation et passation",
@@ -384,15 +384,15 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Combien coûte la configuration de vos licences Claude",
       "h2_en": "How much configuring your Claude licences costs",
-      "lede_fr": "Les licences sont facturées par Anthropic. Notre part commence par un sprint de cadrage à prix fixe, déduit du projet signé sous 30 jours ; la configuration se chiffre ensuite sur devis.",
-      "lede_en": "Licences are billed by Anthropic. Our part starts with a fixed-price scoping sprint, deducted from the project if signed within 30 days; configuration is then quoted.",
+      "lede_fr": "Les licences sont facturées par Anthropic. Notre part, la configuration et la formation, se chiffre sur devis. Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit ; il est déduit du projet signé sous 30 jours.",
+      "lede_en": "Licences are billed by Anthropic. Our part, configuration and training, is quoted. If the scope is still unclear, a fixed-price scoping sprint writes it down; it is deducted from the project if signed within 30 days.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Inventaire des usages et des comptes existants",
             "Offre et nombre de sièges retenus",
@@ -420,20 +420,20 @@
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps de projet estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement",
-            "{{prix.horaire}} € HT de l'heure, estimation validée avant de commencer",
+            "Prix établi avec vous",
+            "Devis validé par vous avant de commencer",
             "Licences facturées par Anthropic, hors de notre devis",
             "Vous gardez l'organisation, les accès et la documentation"
           ],
           "features_en": [
-            "Project time estimated with you and delivered with AI: our agents orchestrate the development",
-            "€{{prix.horaire}} per hour excl. VAT, estimate validated before we start",
+            "Price worked out with you",
+            "Quote approved by you before we start",
             "Licences billed by Anthropic, outside our quote",
             "You keep the organisation, the access and the documentation"
           ],
           "cta": {
-            "label_fr": "Cadrer la configuration →",
-            "label_en": "Scope the configuration →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=licences-claude-team-enterprise&intent=suite",
             "variant": "ghost"
           }
@@ -481,9 +481,9 @@
         },
         {
           "q_fr": "Combien coûte votre intervention ?",
-          "a_fr": "Un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours : inventaire des usages, choix de l'offre et du nombre de sièges, plan de configuration. La configuration et la formation se chiffrent sur devis, à {{prix.horaire}} € HT de l'heure, sur une estimation validée avant de commencer. Les licences restent facturées par Anthropic, hors de notre devis.",
+          "a_fr": "La configuration et la formation sont au prix du devis, que vous validez avant de commencer. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit : inventaire des usages, choix de l'offre et du nombre de sièges, plan de configuration. Il est déduit du projet s'il est signé sous 30 jours. Les licences restent facturées par Anthropic, hors de notre devis.",
           "q_en": "How much does your intervention cost?",
-          "a_en": "A 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days: inventory of uses, plan and seat count, configuration plan. Configuration and training are quoted, at €{{prix.horaire}} per hour excl. VAT, on an estimate validated before we start. Licences remain billed by Anthropic, outside our quote."
+          "a_en": "Configuration and training are at the price on the quote, which you approve before we start. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down: inventory of uses, plan and seat count, configuration plan. It is deducted from the project if signed within 30 days. Licences remain billed by Anthropic, outside our quote."
         }
       ]
     },

@@ -2,8 +2,8 @@
   "$schema": "../../../schemas/generated/services.page.schema.json",
   "title_fr": "Landing page Google Ads pour PME · convertir le trafic payant",
   "title_en": "Google Ads landing page for SMEs · convert paid traffic",
-  "description_fr": "Votre budget Google Ads part sans convertir ? Landing page Google Ads dédiée : message match, vitesse, tracking et Quality Score, branchée à votre CRM.",
-  "description_en": "Your Google Ads budget leaves without converting? A dedicated Google Ads landing page: message match, speed, tracking and Quality Score, wired to your CRM.",
+  "description_fr": "Landing page Google Ads dédiée à chaque campagne : fidèle à l'annonce, rapide, conversions mesurées. {{prix.web.extra.page}} € HT la page, ou comprise avec vos campagnes.",
+  "description_en": "A Google Ads landing page for each campaign: true to the ad, fast, conversions measured. €{{prix.web.extra.page.en}} excl. VAT per page, or included with your campaigns.",
   "slug": "landing-page-google-ads",
   "publishedAt": "2026-07-16T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -14,6 +14,18 @@
     "landing-pages-tunnels",
     "conversion",
     "acquisition-ia"
+  ],
+  "sources": [
+    {
+      "name": "Aide Google Ads, « À propos du niveau de qualité pour les campagnes sur le Réseau de Recherche » (lue le 23 décembre 2026)",
+      "url": "https://support.google.com/google-ads/answer/6167118",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Ads, « À propos du classement des annonces » (lue le 23 décembre 2026)",
+      "url": "https://support.google.com/google-ads/answer/1722122",
+      "type": "enterprise"
+    }
   ],
   "seo": {
     "noindex": false,
@@ -28,11 +40,11 @@
     },
     {
       "q": "Qu'est-ce que le message match, et pourquoi ça compte ?",
-      "a": "Le message match, c'est la continuité entre le mot-clé, l'annonce et la landing : le visiteur retrouve exactement ce qu'on lui a promis en cliquant. Quand la page tient la promesse de l'annonce, le taux de conversion monte et le coût par lead baisse. Une seule page générique pour dix annonces différentes casse cette continuité : on crée une landing accordée à chaque campagne et à son audience."
+      "a": "Le message match, c'est la continuité entre le mot-clé, l'annonce et la landing : le visiteur retrouve exactement ce qu'on lui a promis en cliquant. Une seule page générique pour dix annonces différentes casse cette continuité, et le visiteur repart sans avoir vu ce qu'il cherchait. Nous créons une landing par campagne et par audience, puis nous comparons le taux de conversion avant et après. L'écart dépend de votre offre et de votre trafic : nous le mesurons, nous ne l'annonçons pas d'avance."
     },
     {
       "q": "Une landing dédiée améliore-t-elle le Quality Score ?",
-      "a": "Oui, indirectement. Google évalue l'expérience de la page de destination dans le Quality Score, qui pèse sur votre coût par clic et votre position. Une page rapide, pertinente et alignée sur l'annonce améliore cette composante. Résultat : à budget égal, vous payez moins cher le clic et vous en convertissez plus. On travaille la vitesse, la pertinence et la clarté de l'action dans ce but."
+      "a": "Elle agit sur l'un de ses trois critères. Le Quality Score (« niveau de qualité » dans Google Ads) est un outil de diagnostic que Google calcule sur le taux de clic attendu, la pertinence de l'annonce et l'expérience sur la page de destination. La note elle-même n'entre pas dans les enchères, mais la qualité des annonces et de la page y compte, et Google indique que des annonces de meilleure qualité peuvent souvent faire baisser le coût par clic. Nous travaillons donc la vitesse, la pertinence et la clarté de l'action, sans promettre de baisse de coût."
     },
     {
       "q": "Comment mesure-t-on les conversions issues des Ads ?",
@@ -48,7 +60,7 @@
     },
     {
       "q": "Combien coûte une landing page Google Ads ?",
-      "a": "Une landing Google Ads n'a pas de prix à part, parce qu'elle ne vaut que reliée à sa campagne. Elle est comprise dans la gestion de business en ligne, avec les tests A/B et la gestion de vos annonces : Essentiel à {{prix.web.ads.essentiel}} € HT par mois (deux canaux, dont Google Ads), Croissance à {{prix.web.ads.croissance}} € HT par mois (quatre canaux). Si vous voulez seulement une page de plus sur votre site existant, c'est un extra à prix fixe : {{prix.web.extra.page}} € HT, sans gestion des campagnes ni tests. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Le budget des enchères Google reste séparé, payé à Google, et vous appartient."
+      "a": "Une landing Google Ads n'a pas de prix à part, parce qu'elle ne vaut que reliée à sa campagne. Elle est comprise dans la gestion de business en ligne, avec les tests A/B et la gestion de vos annonces : Essentiel à {{prix.web.ads.essentiel}} € HT par mois (deux canaux, dont Google Ads), Croissance à {{prix.web.ads.croissance}} € HT par mois (quatre canaux). Si vous voulez seulement une page de plus sur votre site existant, c'est une option à prix fixe : {{prix.web.extra.page}} € HT, sans gestion des campagnes ni tests. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Le budget des enchères Google reste séparé, payé à Google, et vous appartient."
     },
     {
       "q": "Vous êtes basés où, et faut-il être à Bordeaux ?",
@@ -62,11 +74,11 @@
     },
     {
       "q": "What is message match, and why does it matter?",
-      "a": "Message match is the continuity between keyword, ad and landing: the visitor finds exactly what was promised when clicking. When the page holds the ad's promise, conversion rate rises and cost per lead falls. A single generic page for ten different ads breaks that continuity: we build a landing matched to each campaign and its audience."
+      "a": "Message match is the continuity between keyword, ad and landing: the visitor finds exactly what was promised when clicking. A single generic page for ten different ads breaks that continuity, and the visitor leaves without seeing what they came for. We build one landing per campaign and per audience, then compare the conversion rate before and after. The gap depends on your offer and your traffic: we measure it, we do not announce it in advance."
     },
     {
       "q": "Does a dedicated landing improve the Quality Score?",
-      "a": "Yes, indirectly. Google rates the landing page experience in the Quality Score, which weighs on your cost per click and position. A fast, relevant page aligned with the ad improves that component. As a result, at equal budget, you pay less per click and convert more. We work speed, relevance and clarity of the action to that end."
+      "a": "It acts on one of its three components. The Quality Score is a diagnostic tool that Google computes from the expected click-through rate, the ad relevance and the landing page experience. The score itself is not an input in the auction, but the quality of the ads and of the page counts there, and Google says higher quality ads can often lead to a lower cost per click. So we work on speed, relevance and clarity of the action, without promising a lower cost."
     },
     {
       "q": "How do you measure conversions from the Ads?",
@@ -82,7 +94,7 @@
     },
     {
       "q": "How much does a Google Ads landing page cost?",
-      "a": "A Google Ads landing has no separate price, because it is only worth something tied to its campaign. It is included in online business management, with A/B tests and the running of your ads: Essential at €{{prix.web.ads.essentiel.en}} excl. VAT per month (two channels, Google Ads among them), Growth at €{{prix.web.ads.croissance.en}} excl. VAT per month (four channels). If you only want one more page on your existing site, it is a fixed-price extra: €{{prix.web.extra.page.en}} excl. VAT, without campaign management or tests. No quote: the free 45-minute audit by video call is enough to choose. The Google bidding budget stays separate, paid to Google, and belongs to you."
+      "a": "A Google Ads landing has no separate price, because it is only worth something tied to its campaign. It is included in online business management, with A/B tests and the running of your ads: Essential at €{{prix.web.ads.essentiel.en}} excl. VAT per month (two channels, Google Ads among them), Growth at €{{prix.web.ads.croissance.en}} excl. VAT per month (four channels). If you only want one more page on your existing site, it is a fixed-price option: €{{prix.web.extra.page.en}} excl. VAT, without campaign management or tests. No quote: the free 45-minute audit by video call is enough to choose. The Google bidding budget stays separate, paid to Google, and belongs to you."
     },
     {
       "q": "Where are you based, and do we need to be in Bordeaux?",
@@ -95,10 +107,10 @@
       "background": "paper",
       "kicker_fr": "§ Landing page Google Ads · étage conversion du système d'acquisition",
       "kicker_en": "§ Google Ads landing page · conversion layer of the acquisition system",
-      "h1_fr": "Une landing page Google <i class=\"acc\">Ads</i> qui transforme le clic payé en lead.",
-      "h1_en": "A Google <i class=\"acc\">Ads</i> landing page that turns the paid click into a lead.",
-      "lede_fr": "Vous payez le clic, il arrive sur votre page d'accueil, regarde et repart. Le budget Google Ads se dépense, la conversion ne suit pas. Waimia inverse ça : une landing page dédiée par campagne, qui tient la promesse de l'annonce, charge vite, mesure chaque conversion et remonte le lead à votre CRM. C'est l'étage conversion de votre système d'acquisition, celui qui rentabilise le trafic que vous payez. La gestion des campagnes elles-mêmes fait partie de notre offre de <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.",
-      "lede_en": "You pay for the click, it lands on your homepage, looks and leaves. The Google Ads budget spends, the conversion doesn't follow. Waimia flips that: a landing page dedicated per campaign, holding the ad's promise, loading fast, measuring each conversion and surfacing the lead to your CRM. It is the conversion layer of your acquisition system, the one that pays off the traffic you buy. Running the campaigns themselves is part of our <a href=\"/services/publicite-en-ligne\">online advertising</a> offer.",
+      "h1_fr": "Landing page Google <i class=\"acc\">Ads</i> : une page par campagne, fidèle à l'annonce.",
+      "h1_en": "Google <i class=\"acc\">Ads</i> landing page: one page per campaign, true to the ad.",
+      "lede_fr": "Quand un clic payé arrive sur votre page d'accueil, la promesse de l'annonce se perd. Nous écrivons une page par campagne : elle reprend les mots de l'annonce, se charge vite et mesure chaque conversion. Nous suivons le taux de conversion avec vous, nous n'en promettons aucun. La gestion des campagnes elles-mêmes fait partie de notre offre de <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.",
+      "lede_en": "When a paid click lands on your homepage, the ad's promise gets lost. We write one page per campaign: it repeats the ad's wording, loads fast and measures each conversion. We track the conversion rate with you, we promise none. Running the campaigns themselves is part of our <a href=\"/services/publicite-en-ligne\">online advertising</a> offer.",
       "badges": [
         {
           "label_fr": "Message match par campagne",
@@ -113,8 +125,8 @@
           "label_en": "Conversion tracking"
         },
         {
-          "label_fr": "Branchée à votre CRM",
-          "label_en": "Wired to your CRM"
+          "label_fr": "Connexion au CRM possible",
+          "label_en": "CRM connection available"
         }
       ],
       "cta_sub_fr": "Audit de 45 min, gratuit et sans engagement : on regarde vos campagnes et où le clic payé se perd.",
@@ -167,10 +179,10 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition · format extractible",
-      "kicker_en": "§ Definition · extractable format",
-      "statement_fr": "Une <i class=\"acc\">landing page Google Ads</i> est une page dédiée conçue pour convertir le trafic d'une campagne payante : elle reprend la promesse de l'annonce (message match), va droit à l'action, charge vite et mesure chaque conversion. Une page rapide et pertinente améliore le Quality Score, donc baisse le coût par clic. C'est le dispositif que Waimia branche au CRM des PME pour rentabiliser le budget Ads déjà dépensé.",
-      "statement_en": "A <i class=\"acc\">Google Ads landing page</i> is a dedicated page designed to convert traffic from a paid campaign: it carries the ad's promise (message match), goes straight to the action, loads fast and measures each conversion. A fast, relevant page improves the Quality Score, so it lowers the cost per click. It is the setup Waimia wires to the CRM of SMEs to pay off the Ads budget already spent.",
+      "kicker_fr": "§ À quoi sert une landing page Google Ads ?",
+      "kicker_en": "§ What is a Google Ads landing page for?",
+      "statement_fr": "Une <i class=\"acc\">landing page Google Ads</i> est une page dédiée conçue pour convertir le trafic d'une campagne payante : elle reprend la promesse de l'annonce (message match), va droit à l'action, charge vite et mesure chaque conversion. L'expérience sur cette page est l'un des trois critères du Quality Score, l'outil de diagnostic de Google Ads.",
+      "statement_en": "A <i class=\"acc\">Google Ads landing page</i> is a dedicated page designed to convert traffic from a paid campaign: it carries the ad's promise (message match), goes straight to the action, loads fast and measures each conversion. The experience on that page is one of the three components of the Quality Score, Google Ads' diagnostic tool.",
       "pills": [
         {
           "label_fr": "Message match",
@@ -189,8 +201,8 @@
           "label_en": "Conversion tracking"
         },
         {
-          "label_fr": "Branchée au CRM",
-          "label_en": "CRM-connected"
+          "label_fr": "CRM en option",
+          "label_en": "CRM as an option"
         }
       ],
       "specs": [
@@ -235,10 +247,10 @@
         },
         {
           "severity": "high",
-          "title_fr": "Une page lente qui plombe le Quality Score",
-          "title_en": "A slow page that drags the Quality Score down",
-          "desc_fr": "La page met plusieurs secondes à s'afficher sur mobile, l'expérience est jugée médiocre par Google, le Quality Score baisse et le coût par clic grimpe. Vous payez plus cher un trafic qui, en plus, convertit moins.",
-          "desc_en": "The page takes several seconds to show on mobile, the experience is rated poor by Google, the Quality Score drops and the cost per click climbs. You pay more for traffic that, on top, converts less.",
+          "title_fr": "Une page lente, que Google note mal",
+          "title_en": "A slow page that Google rates poorly",
+          "desc_fr": "La page met plusieurs secondes à s'afficher sur mobile. Une partie des visiteurs repart avant d'avoir vu votre offre, et l'expérience sur la page est l'un des trois critères du Quality Score de Google Ads.",
+          "desc_en": "The page takes several seconds to show on mobile. Some visitors leave before seeing your offer, and the landing page experience is one of the three components of the Google Ads Quality Score.",
           "fix_fr": "Landing rapide, Core Web Vitals travaillés.",
           "fix_en": "Fast landing, Core Web Vitals worked."
         },
@@ -270,8 +282,8 @@
           "text_en": "The paid click lands on a generic page and dilutes."
         },
         {
-          "text_fr": "La page lente fait grimper le coût par clic via le Quality Score.",
-          "text_en": "The slow page raises the cost per click via the Quality Score."
+          "text_fr": "La page lente fait repartir une partie des visiteurs que vous avez payés.",
+          "text_en": "The slow page sends away some of the visitors you paid for."
         },
         {
           "text_fr": "La plateforme optimise sur les clics, pas sur les leads qualifiés.",
@@ -292,8 +304,8 @@
           "text_en": "Each campaign has its landing, the ad's promise is held."
         },
         {
-          "text_fr": "La page rapide et pertinente améliore le Quality Score et baisse le coût.",
-          "text_en": "The fast, relevant page improves the Quality Score and lowers the cost."
+          "text_fr": "La page rapide et pertinente soigne l'un des trois critères du Quality Score.",
+          "text_en": "The fast, relevant page takes care of one of the three components of the Quality Score."
         },
         {
           "text_fr": "La plateforme optimise sur les vrais leads grâce au tracking server-side.",
@@ -360,14 +372,14 @@
       "kicker_en": "§ Deliverables",
       "title_fr": "Ce qu'on branche chez vous",
       "title_en": "What we wire at your side",
-      "lead_fr": "Une landing qui convertit le clic payé et un tracking fiable, pas un tableau de bord de plus. Vous gardez la stack quand on part.",
-      "lead_en": "A landing that converts the paid click and reliable tracking, not one more dashboard. You keep the stack when we leave.",
+      "lead_fr": "Une page par campagne et un tracking fiable, pas un tableau de bord de plus. Vous gardez la page et le tracking quand on part.",
+      "lead_en": "One page per campaign and reliable tracking, not one more dashboard. You keep the page and the tracking when we leave.",
       "items": [
         {
           "title_fr": "Landing dédiée par campagne",
           "title_en": "Dedicated landing per campaign",
-          "body_fr": "Une page par campagne et par audience, message match tenu, action claire, rapide et déployée en production, branchée au CRM.",
-          "body_en": "A page per campaign and audience, message match held, clear action, fast and deployed to production, wired to the CRM.",
+          "body_fr": "Une page par campagne et par audience, message match tenu, action claire, rapide et déployée en production.",
+          "body_en": "A page per campaign and audience, message match held, clear action, fast and deployed to production.",
           "format_fr": "CODE + LIVE",
           "format_en": "CODE + LIVE"
         },
@@ -382,8 +394,8 @@
         {
           "title_fr": "Vitesse et Quality Score",
           "title_en": "Speed and Quality Score",
-          "body_fr": "Core Web Vitals travaillés, page rapide sur mobile : une meilleure expérience de destination pour améliorer le Quality Score et baisser le coût par clic.",
-          "body_en": "Core Web Vitals worked, fast page on mobile: a better landing experience to improve the Quality Score and lower the cost per click.",
+          "body_fr": "Core Web Vitals travaillés, page rapide sur mobile : l'expérience sur la page de destination est l'un des trois critères que Google note.",
+          "body_en": "Core Web Vitals worked, fast page on mobile: the landing page experience is one of the three components Google rates.",
           "format_fr": "PERF",
           "format_en": "PERF"
         },
@@ -421,8 +433,8 @@
       "kicker_en": "§ The building blocks",
       "h2_fr": "Les briques d'une landing qui convertit le clic payé",
       "h2_en": "The building blocks of a landing that converts the paid click",
-      "lede_fr": "Sept briques, une seule page qui convertit. On active celles qui servent, quand elles servent. Pas de gadget qu'on vous facture pour rien.",
-      "lede_en": "Seven building blocks, a single page that converts. We activate the ones that serve, when they serve. No gadget billed to you for nothing.",
+      "lede_fr": "Sept briques pour une seule page. Nous activons celles qui servent, quand elles servent, et nous ne facturons pas les autres.",
+      "lede_en": "Seven building blocks for a single page. We activate the ones that serve, when they serve, and we do not bill the others.",
       "columns": "4",
       "fillMedia": "services-layer.svg",
       "features": [
@@ -430,8 +442,8 @@
           "icon": "qualif",
           "title_fr": "Message match",
           "title_en": "Message match",
-          "body_fr": "Une landing accordée à chaque campagne : le visiteur retrouve la promesse de l'annonce, la conversion monte, le coût par lead baisse.",
-          "body_en": "A landing matched to each campaign: the visitor finds the ad's promise, conversion rises, cost per lead falls."
+          "body_fr": "Une landing accordée à chaque campagne : le visiteur retrouve la promesse de l'annonce, avec les mêmes mots, dès le haut de la page.",
+          "body_en": "A landing matched to each campaign: the visitor finds the ad's promise, in the same words, at the top of the page."
         },
         {
           "icon": "contenu",
@@ -444,8 +456,8 @@
           "icon": "design",
           "title_fr": "Vitesse et Quality Score",
           "title_en": "Speed and Quality Score",
-          "body_fr": "Page rapide sur mobile, Core Web Vitals travaillés : une meilleure expérience de destination qui améliore le Quality Score.",
-          "body_en": "Fast page on mobile, Core Web Vitals worked: a better landing experience that improves the Quality Score."
+          "body_fr": "Page rapide sur mobile, Core Web Vitals travaillés : l'expérience sur la page est l'un des trois critères du Quality Score.",
+          "body_en": "Fast page on mobile, Core Web Vitals worked: the landing page experience is one of the three components of the Quality Score."
         },
         {
           "icon": "tracking",
@@ -465,8 +477,8 @@
           "icon": "crm",
           "title_fr": "Connexion CRM",
           "title_en": "CRM connection",
-          "body_fr": "Le lead capté remonte sur sa fiche CRM via les connexions standards, sans nouvel écran à adopter pour votre équipe.",
-          "body_en": "The captured lead surfaces on its CRM record through standard links, no new screen for your team to adopt."
+          "body_fr": "Le lead capté remonte sur sa fiche CRM via les connexions standards, sans nouvel écran pour votre équipe. Avec une page seule, c'est une option à {{prix.web.extra.outil}} € HT.",
+          "body_en": "The captured lead surfaces on its CRM record through standard connections, with no new screen for your team. With a single page, it is a €{{prix.web.extra.outil.en}} excl. VAT option."
         },
         {
           "icon": "ia",
@@ -487,8 +499,8 @@
       "meta_en": "AdsLoop · v1",
       "h2_fr": "Comment un clic payé devient un lead",
       "h2_en": "How a paid click becomes a lead",
-      "lede_fr": "Les briques ne s'empilent pas au hasard. Elles forment un circuit qui rentabilise chaque clic. Chaque maillon transforme un clic payé en conversion mesurée, puis renvoie la mesure à la plateforme pour optimiser la campagne suivante.",
-      "lede_en": "The blocks don't stack at random. They form a circuit that pays off each click. Each link turns a paid click into a measured conversion, then feeds the measurement back to the platform to optimise the next campaign.",
+      "lede_fr": "Chaque maillon a un rôle : l'annonce promet, la page tient la promesse, la mesure repart vers la plateforme pour régler la campagne suivante.",
+      "lede_en": "Each link has a role: the ad promises, the page keeps the promise, the measurement goes back to the platform to tune the next campaign.",
       "steps": [
         {
           "title_fr": "Annonce",
@@ -554,8 +566,8 @@
           "sector_en": "Eco-friendly e-commerce",
           "duration": "8 sem.",
           "stack": "Refonte · Conversion · Perf",
-          "impact_fr": "Migration vers WordPress : chargement mobile de 5,2 à 2,4 secondes, rétention des visiteurs de 32 % à 43 %, coût de maintenance mensuel de 500 à 80 euros.",
-          "impact_en": "WordPress migration: mobile load time from 5.2 to 2.4 seconds, visitor retention from 32% to 43%, monthly maintenance cost from 500 to 80 euros.",
+          "impact_fr": "Migration vers WordPress : chargement mobile de 5,2 à 2,4 secondes, coût de maintenance mensuel de 500 à 80 euros.",
+          "impact_en": "WordPress migration: mobile load time from 5.2 to 2.4 seconds, monthly maintenance cost from 500 to 80 euros.",
           "href": "/cas-clients/balzeo",
           "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-ink.webp",
           "media_alt_fr": "Une boutique en coupe : la salle de vente et la réserve de la boutique écoresponsable refondue.",
@@ -580,8 +592,8 @@
           "sector_en": "Heritage and local media",
           "duration": "6 sem.",
           "stack": "Création · Audience · Conversion",
-          "impact_fr": "Site créé de zéro : plus de 40 articles publiés, plus de 150 membres et plus de 35 abonnés payants en 3 mois, et un Top 10 sur « histoire montpellier ».",
-          "impact_en": "Built from scratch: over 40 articles published, over 150 members and over 35 paying subscribers in 3 months, and a Top 10 on “histoire montpellier”.",
+          "impact_fr": "Site créé de zéro : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
+          "impact_en": "Built from scratch: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
           "media_alt_fr": "Quatre personnes vues de dos regardent un téléviseur à antenne.",
@@ -601,8 +613,8 @@
       "kicker_en": "§ Two ways to do it",
       "h2_fr": "Deux façons de faire convertir vos clics Ads",
       "h2_en": "Two ways to make your Ads clicks convert",
-      "lede_fr": "Pas de prix « landing seule » : une landing Google Ads est comprise dans la gestion de vos campagnes, avec les tests A/B. Si vous gérez déjà vos annonces, une page de plus sur votre site existant est un extra à prix fixe. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Vous gardez la landing, le tracking et les comptes.",
-      "lede_en": "No \"landing only\" price: a Google Ads landing is included in the running of your campaigns, with A/B tests. If you already run your ads, one more page on your existing site is a fixed-price extra. No quote: the free 45-minute audit by video call is enough to choose. You keep the landing, the tracking and the accounts.",
+      "lede_fr": "Pas de prix « landing seule » : une landing Google Ads est comprise dans la gestion de vos campagnes, avec les tests A/B. Si vous gérez déjà vos annonces, une page de plus sur votre site existant est une option à prix fixe. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Vous gardez la landing, le tracking et les comptes.",
+      "lede_en": "No \"landing only\" price: a Google Ads landing is included in the running of your campaigns, with A/B tests. If you already run your ads, one more page on your existing site is a fixed-price option. No quote: the free 45-minute audit by video call is enough to choose. You keep the landing, the tracking and the accounts.",
       "tiers": [
         {
           "name_fr": "Campagnes et landings · Essentiel",
@@ -639,11 +651,13 @@
           "features_fr": [
             "Une page ajoutée à votre site existant",
             "Prix fixe, sans devis",
+            "Formulaire relié à votre CRM : {{prix.web.extra.outil}} € HT de plus",
             "Gestion des campagnes et tests A/B non compris"
           ],
           "features_en": [
             "One page added to your existing site",
             "Fixed price, no quote",
+            "Form connected to your CRM: €{{prix.web.extra.outil.en}} excl. VAT extra",
             "Campaign management and A/B tests not included"
           ],
           "cta": {
@@ -680,14 +694,14 @@
         {
           "q_fr": "Qu'est-ce que le message match, et pourquoi ça compte ?",
           "q_en": "What is message match, and why does it matter?",
-          "a_fr": "Le message match, c'est la continuité entre le mot-clé, l'annonce et la landing : le visiteur retrouve exactement ce qu'on lui a promis en cliquant. Quand la page tient la promesse de l'annonce, le taux de conversion monte et le coût par lead baisse. Une seule page générique pour dix annonces différentes casse cette continuité : on crée une landing accordée à chaque campagne et à son audience.",
-          "a_en": "Message match is the continuity between keyword, ad and landing: the visitor finds exactly what was promised when clicking. When the page holds the ad's promise, conversion rate rises and cost per lead falls. A single generic page for ten different ads breaks that continuity: we build a landing matched to each campaign and its audience."
+          "a_fr": "Le message match, c'est la continuité entre le mot-clé, l'annonce et la landing : le visiteur retrouve exactement ce qu'on lui a promis en cliquant. Une seule page générique pour dix annonces différentes casse cette continuité, et le visiteur repart sans avoir vu ce qu'il cherchait. Nous créons une landing par campagne et par audience, puis nous comparons le taux de conversion avant et après. L'écart dépend de votre offre et de votre trafic : nous le mesurons, nous ne l'annonçons pas d'avance.",
+          "a_en": "Message match is the continuity between keyword, ad and landing: the visitor finds exactly what was promised when clicking. A single generic page for ten different ads breaks that continuity, and the visitor leaves without seeing what they came for. We build one landing per campaign and per audience, then compare the conversion rate before and after. The gap depends on your offer and your traffic: we measure it, we do not announce it in advance."
         },
         {
           "q_fr": "Une landing dédiée améliore-t-elle le Quality Score ?",
           "q_en": "Does a dedicated landing improve the Quality Score?",
-          "a_fr": "Oui, indirectement. Google évalue l'expérience de la page de destination dans le Quality Score, qui pèse sur votre coût par clic et votre position. Une page rapide, pertinente et alignée sur l'annonce améliore cette composante. Résultat : à budget égal, vous payez moins cher le clic et vous en convertissez plus. On travaille la vitesse, la pertinence et la clarté de l'action dans ce but.",
-          "a_en": "Yes, indirectly. Google rates the landing page experience in the Quality Score, which weighs on your cost per click and position. A fast, relevant page aligned with the ad improves that component. As a result, at equal budget, you pay less per click and convert more. We work speed, relevance and clarity of the action to that end."
+          "a_fr": "Elle agit sur l'un de ses trois critères. Le Quality Score (« niveau de qualité » dans Google Ads) est un outil de diagnostic que Google calcule sur le taux de clic attendu, la pertinence de l'annonce et l'expérience sur la page de destination. La note elle-même n'entre pas dans les enchères, mais la qualité des annonces et de la page y compte, et Google indique que des annonces de meilleure qualité peuvent souvent faire baisser le coût par clic. Nous travaillons donc la vitesse, la pertinence et la clarté de l'action, sans promettre de baisse de coût.",
+          "a_en": "It acts on one of its three components. The Quality Score is a diagnostic tool that Google computes from the expected click-through rate, the ad relevance and the landing page experience. The score itself is not an input in the auction, but the quality of the ads and of the page counts there, and Google says higher quality ads can often lead to a lower cost per click. So we work on speed, relevance and clarity of the action, without promising a lower cost."
         },
         {
           "q_fr": "Comment mesure-t-on les conversions issues des Ads ?",
@@ -710,8 +724,8 @@
         {
           "q_fr": "Combien coûte une landing page Google Ads ?",
           "q_en": "How much does a Google Ads landing page cost?",
-          "a_fr": "Une landing Google Ads n'a pas de prix à part, parce qu'elle ne vaut que reliée à sa campagne. Elle est comprise dans la gestion de business en ligne, avec les tests A/B et la gestion de vos annonces : Essentiel à {{prix.web.ads.essentiel}} € HT par mois (deux canaux, dont Google Ads), Croissance à {{prix.web.ads.croissance}} € HT par mois (quatre canaux). Si vous voulez seulement une page de plus sur votre site existant, c'est un extra à prix fixe : {{prix.web.extra.page}} € HT, sans gestion des campagnes ni tests. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Le budget des enchères Google reste séparé, payé à Google, et vous appartient.",
-          "a_en": "A Google Ads landing has no separate price, because it is only worth something tied to its campaign. It is included in online business management, with A/B tests and the running of your ads: Essential at €{{prix.web.ads.essentiel.en}} excl. VAT per month (two channels, Google Ads among them), Growth at €{{prix.web.ads.croissance.en}} excl. VAT per month (four channels). If you only want one more page on your existing site, it is a fixed-price extra: €{{prix.web.extra.page.en}} excl. VAT, without campaign management or tests. No quote: the free 45-minute audit by video call is enough to choose. The Google bidding budget stays separate, paid to Google, and belongs to you."
+          "a_fr": "Une landing Google Ads n'a pas de prix à part, parce qu'elle ne vaut que reliée à sa campagne. Elle est comprise dans la gestion de business en ligne, avec les tests A/B et la gestion de vos annonces : Essentiel à {{prix.web.ads.essentiel}} € HT par mois (deux canaux, dont Google Ads), Croissance à {{prix.web.ads.croissance}} € HT par mois (quatre canaux). Si vous voulez seulement une page de plus sur votre site existant, c'est une option à prix fixe : {{prix.web.extra.page}} € HT, sans gestion des campagnes ni tests. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Le budget des enchères Google reste séparé, payé à Google, et vous appartient.",
+          "a_en": "A Google Ads landing has no separate price, because it is only worth something tied to its campaign. It is included in online business management, with A/B tests and the running of your ads: Essential at €{{prix.web.ads.essentiel.en}} excl. VAT per month (two channels, Google Ads among them), Growth at €{{prix.web.ads.croissance.en}} excl. VAT per month (four channels). If you only want one more page on your existing site, it is a fixed-price option: €{{prix.web.extra.page.en}} excl. VAT, without campaign management or tests. No quote: the free 45-minute audit by video call is enough to choose. The Google bidding budget stays separate, paid to Google, and belongs to you."
         },
         {
           "q_fr": "Vous êtes basés où, et faut-il être à Bordeaux ?",
@@ -732,8 +746,8 @@
       "kicker_en": "§ Ready to convert your paid traffic?",
       "h2_fr": "Convertissez le trafic que vous <i>payez</i>.",
       "h2_en": "Convert the traffic you <i>pay</i> for.",
-      "subtitle_fr": "Un audit de 45 min, gratuit et sans engagement : on regarde vos campagnes, où atterrit le clic payé et pourquoi il ne convertit pas, et vous repartez avec une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup, on vous le dit. En face, le fondateur qui cadre et branche lui-même, pas un pool de sous-traitants.",
-      "subtitle_en": "A 45-min audit, free and with no commitment: we look at your campaigns, where the paid click lands and why it doesn't convert, and you leave with a written map and one or two ranked projects. If nothing is worth doing, we tell you. Across the table, the founder who frames and wires it himself, not a pool of subcontractors.",
+      "subtitle_fr": "Un audit de 45 min, gratuit et sans engagement : on regarde vos campagnes, où atterrit le clic payé et pourquoi il ne convertit pas, et vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup, on vous le dit. En face, le fondateur, qui cadre et branche lui-même.",
+      "subtitle_en": "A 45-min audit, free and with no commitment: we look at your campaigns, where the paid click lands and why it doesn't convert, and within three business days you receive a written map and one or two ranked projects. If nothing is worth doing, we tell you. Across the table, the founder, who frames and wires it himself.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",

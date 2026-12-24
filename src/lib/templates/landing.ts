@@ -71,7 +71,7 @@ export const LANDING_SLOTS: readonly LandingSlot[] = [
   { id: 'cas', rang: 9, types: ['case-split', 'case-card-grid', 'case-spotlight'], note: '2 ou 3 études de cas aux chiffres vérifiables.' },
   { id: 'comparatif', rang: 10, types: ['comparison-table', 'versus-competitors', 'feature-comparison-grid'], note: 'Logiciel du marché, agence classique, Waimia.' },
   { id: 'faq', rang: 11, types: ['faq-accordion'], note: '6 questions d\'objections (FAQPage émis par la section).' },
-  { id: 'engagements', rang: 12, types: ['commitments-grid', 'guarantee-block'], note: 'Code à vous, prix ferme, garantie 30 jours, hébergement sur vos comptes.' },
+  { id: 'engagements', rang: 12, types: ['commitments-grid', 'guarantee-block'], note: 'Code remis, prix ferme, garantie 30 jours, hébergement sur nos comptes ou sur ceux du client à sa demande.' },
   { id: 'formulaire', rang: 13, required: true, types: ['contact-form', 'cta-form-inline', 'cta-final', 'footer-cta-band'], note: 'Besoin et budget en choix fermés (manque catalogue : contact-form n\'a que nom, e-mail, message).' },
 ];
 

@@ -155,8 +155,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -537,8 +537,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Quelle formation au prompt engineering pour une équipe ?</h2>\n<p>Un guide transmet la méthode, une formation la fait pratiquer sur vos tâches. Le niveau 1 de la <a href=\"/formations/chatgpt\">formation ChatGPT</a> et celui de la <a href=\"/formations/claude\">formation Claude</a> consacrent un module à l'écriture de la consigne : contexte, exemple, format attendu, puis correction en quelques échanges, sur une tâche que le participant fait déjà. Les livrables prévus sont des consignes réutilisables (ChatGPT) ou une bibliothèque de consignes et un projet configuré (Claude), avec une fiche de règles d'usage. Choisissez celle de l'outil que votre entreprise utilise : selon ces pages, les principes se transposent de l'un à l'autre. Les prix par session sont sur chaque page de formation, et <a href=\"/formations\">toutes nos formations</a> sont réunies au même endroit.</p>\n<p>Si les consignes doivent alimenter un workflow (devis, tri d'e-mails), l'étape suivante est un audit gratuit de 45 minutes, puis un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, à prix fixe, qui livre un prototype testé. La mise en production relève du pilote, dès {{prix.pilote}} € HT, comme sur la page <a href=\"/tarifs\">Tarifs</a>.</p>",
-      "html_en": "<h2>Which prompt engineering training for a team?</h2>\n<p>A guide passes on the method; a training has people practise it on your tasks. Level 1 of the <a href=\"/formations/chatgpt\">ChatGPT training</a> and of the <a href=\"/formations/claude\">Claude training</a> devote a module to writing the instruction: context, example, expected format, then correction over a few exchanges, on a task the participant already does. The planned deliverables are reusable instructions (ChatGPT) or an instruction library and a configured project (Claude), with a usage-rules sheet. Choose the one for the tool your company uses: according to these pages, the principles carry over from one to the other. Prices per session are on each training page.</p>\n<p>If the instructions must feed a workflow (quotes, email sorting), the next step is a free 45-minute audit, then a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, fixed price, which delivers a tested prototype. Going live is the pilot, from €{{prix.pilote.en}} excl. VAT, as on the <a href=\"/tarifs\">Pricing</a> page.</p>"
+      "html_fr": "<h2>Quelle formation au prompt engineering pour une équipe ?</h2>\n<p>Un guide transmet la méthode, une formation la fait pratiquer sur vos tâches. Le niveau 1 de la <a href=\"/formations/chatgpt\">formation ChatGPT</a> et celui de la <a href=\"/formations/claude\">formation Claude</a> consacrent un module à l'écriture de la consigne : contexte, exemple, format attendu, puis correction en quelques échanges, sur une tâche que le participant fait déjà. Les livrables prévus sont des consignes réutilisables (ChatGPT) ou une bibliothèque de consignes et un projet configuré (Claude), avec une fiche de règles d'usage. Choisissez celle de l'outil que votre entreprise utilise : selon ces pages, les principes se transposent de l'un à l'autre. Les prix par session sont sur chaque page de formation, et <a href=\"/formations\">toutes nos formations</a> sont réunies au même endroit.</p>\n<p>Si les consignes doivent alimenter un workflow (devis, tri d'e-mails), l'étape suivante est un audit gratuit de 45 minutes. La mise en production relève ensuite du pilote, dès {{prix.pilote}} € HT, comme sur la page <a href=\"/tarifs\">Tarifs</a> ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, livre d'abord un prototype testé.</p>",
+      "html_en": "<h2>Which prompt engineering training for a team?</h2>\n<p>A guide passes on the method; a training has people practise it on your tasks. Level 1 of the <a href=\"/formations/chatgpt\">ChatGPT training</a> and of the <a href=\"/formations/claude\">Claude training</a> devote a module to writing the instruction: context, example, expected format, then correction over a few exchanges, on a task the participant already does. The planned deliverables are reusable instructions (ChatGPT) or an instruction library and a configured project (Claude), with a usage-rules sheet. Choose the one for the tool your company uses: according to these pages, the principles carry over from one to the other. Prices per session are on each training page.</p>\n<p>If the instructions must feed a workflow (quotes, email sorting), the next step is a free 45-minute audit. Going live is then the pilot, from €{{prix.pilote.en}} excl. VAT, as on the <a href=\"/tarifs\">Pricing</a> page; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT first delivers a tested prototype.</p>"
     },
     {
       "type": "related-cards-band",
@@ -551,8 +551,8 @@
           "kicker_en": "Training",
           "title_fr": "Formation ChatGPT en entreprise",
           "title_en": "ChatGPT training for business",
-          "lead_fr": "Trois niveaux : méthode commune, GPT personnalisés, puis API OpenAI et Codex.",
-          "lead_en": "Three levels: shared method, custom GPTs, then the OpenAI API and Codex.",
+          "lead_fr": "Trois niveaux : méthode commune, projets et plugins, puis API OpenAI et Codex.",
+          "lead_en": "Three levels: shared method, projects and plugins, then the OpenAI API and Codex.",
           "href": "/formations/chatgpt"
         },
         {

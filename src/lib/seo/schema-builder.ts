@@ -9,7 +9,7 @@
 
 import { SITE } from '../../site.config';
 import founderData from '../../content/authors/simon-beros.json';
-import { ENGAGEMENT_OFFERS, TRAINING_PRICE_NOTE, type EngagementPricing } from '../../data/pricing';
+import { ENGAGEMENT_OFFERS, SCOPING_SPRINT_EUR, TRAINING_PRICE_NOTE, engagementOffer, type EngagementPricing } from '../../data/pricing';
 
 const SITE_URL = SITE.url;
 
@@ -123,7 +123,7 @@ export const SCHEMA_IDS = {
 
 /** Description courte de l'entreprise (positionnement du brief, pas une identité « Claude »). */
 export const ORGANIZATION_DESCRIPTION =
-  "Waimia est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les PME et ETI. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.";
+  "Waimia est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les TPE et PME. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.";
 
 /** Zone desservie : missions à distance ou sur site dans ces villes, et partout en France. */
 export const AREA_SERVED: JsonLdObject[] = [
@@ -398,6 +398,8 @@ function priceFields(pricing: EngagementPricing): JsonLdObject {
  * Offre d'une page service à partir de ses prix affichés (`seo.priceMin` / `seo.priceMax`,
  * `seo.priceRange` pour l'unité). « Dès X € » → `minPrice` seul : jamais de plafond inventé.
  * Une fourchette mensuelle (« €/mois ») sort en `UnitPriceSpecification` (unitCode MON).
+ * Exception : le prix du sprint de cadrage ne paie que le cadrage. L'offre porte alors son nom et
+ * son prix fixe ; la réalisation est sur devis, donc sans prix balisé.
  */
 function buildServiceOffer(input: {
   name: string;
@@ -408,6 +410,15 @@ function buildServiceOffer(input: {
 }): JsonLdObject | undefined {
   if (input.priceMin == null && input.priceMax == null) return undefined;
   const monthly = /\/\s*mois/i.test(input.priceRange ?? '');
+  if (input.priceMin === SCOPING_SPRINT_EUR && input.priceMax == null && !monthly) {
+    const sprint = engagementOffer('sprint-cadrage');
+    return {
+      '@type': 'Offer',
+      name: sprint.name,
+      ...(input.url ? { url: input.url } : {}),
+      ...priceFields(sprint.pricing),
+    };
+  }
   return {
     '@type': 'Offer',
     name: input.name,

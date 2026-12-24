@@ -7,7 +7,7 @@
   "description_en": "Company second brain: definition, knowledge base and AI, public tool prices, when the project is worth its cost and when to avoid it.",
   "slug": "second-cerveau-entreprise",
   "publishedAt": "2026-10-15",
-  "updatedAt": "2026-12-06",
+  "updatedAt": "2026-12-23",
   "category": "agents",
   "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
@@ -74,7 +74,7 @@
     },
     {
       "q": "Mes documents servent-ils à entraîner l'IA ?",
-      "a": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents."
+      "a": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max, dont les conditions européennes excluent l'usage professionnel. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents."
     }
   ],
   "faq_en": [
@@ -96,7 +96,7 @@
     },
     {
       "q": "Are my documents used to train the AI?",
-      "a": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans. Read the terms of the plan you buy before adding documents."
+      "a": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans, whose European terms exclude professional use. Read the terms of the plan you buy before adding documents."
     }
   ],
   "sections": [
@@ -147,8 +147,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -190,8 +190,8 @@
         },
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "le sprint de cadrage de 10 heures, à prix fixe, chez Waimia",
-          "label_en": "the 10-hour scoping sprint, at a fixed price, at Waimia"
+          "label_fr": "le sprint de cadrage de 10 heures, facultatif et à prix fixe, chez Waimia",
+          "label_en": "the optional 10-hour scoping sprint, at a fixed price, at Waimia"
         }
       ]
     },
@@ -232,13 +232,13 @@
         [
           "2. Projet Claude avec vos documents",
           "Les documents sont ajoutés à la connaissance d'un projet ; Claude répond avec eux.",
-          "Offre gratuite : jusqu'à 5 projets. Pro : 17 $ par mois avec abonnement annuel, 20 $ au mois. Team : siège standard à 20 $ par mois facturé à l'année, 25 $ au mois.",
+          "Team : siège standard à 20 $ par mois facturé à l'année, 25 $ au mois, à partir de deux membres. L'offre gratuite (5 projets au plus) et Pro ne servent qu'à un usage personnel : leurs conditions européennes excluent l'usage professionnel.",
           "Sous 200 000 jetons (environ 500 pages), tout tient dans le contexte ; sur offre payante, le mode RAG s'active seul près de la limite. Le partage d'un projet est réservé aux offres Team et Enterprise."
         ],
         [
           "3. Base indexée sur vos sources",
           "Documents découpés et indexés, droits d'accès repris, réponses citées (RAG).",
-          "Sur devis. Chez Waimia : audit gratuit, puis sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis {{prix.horaire}} € HT de l'heure.",
+          "Sur devis. Chez Waimia : audit gratuit, puis la réalisation au prix du devis, dès {{prix.pilote}} € HT ; sprint de cadrage facultatif à {{prix.sprint}} € HT pour 10 heures.",
           "Développement, hébergement et maintenance à prévoir. La qualité des réponses suit celle des documents."
         ]
       ],
@@ -252,13 +252,13 @@
         [
           "2. A Claude project with your documents",
           "Documents are added to a project's knowledge; Claude answers with them.",
-          "Free plan: up to 5 projects. Pro: $17 a month with an annual subscription, $20 monthly. Team: standard seat $20 a month billed annually, $25 monthly.",
+          "Team: standard seat $20 a month billed annually, $25 monthly, from two members. The free plan (up to 5 projects) and Pro are for personal use only: their European terms exclude professional use.",
           "Under 200,000 tokens (about 500 pages), everything fits in the context; on a paid plan, RAG mode switches on by itself near the limit. Sharing a project is reserved for Team and Enterprise plans."
         ],
         [
           "3. An index built on your sources",
           "Documents split and indexed, access rights reused, answers cited (RAG).",
-          "On quote. At Waimia: free audit, then a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} excl. VAT per hour.",
+          "On quote. At Waimia: free audit, then the build at the price on the quote, from €{{prix.pilote.en}} excl. VAT; optional scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours.",
           "Development, hosting and maintenance to plan for. Answer quality follows document quality."
         ]
       ]
@@ -330,8 +330,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Quels sont les cinq postes de coût ?</h2>\n<ol>\n<li>Les abonnements, dont les prix publics figurent dans le tableau ci-dessus. Ils pèsent peu face aux postes suivants.</li>\n<li>Le tri et la rédaction des documents. Votre équipe passe des heures à choisir le document qui fait foi, réécrire ce qui est obscur et supprimer ce qui est périmé. Aucun prix public ne le chiffre : mesurez-le sur un service pilote.</li>\n<li>La mise en place, pour une base indexée seulement. Chez Waimia : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis {{prix.horaire}} € HT de l'heure ou devis après l'audit.</li>\n<li>La tenue à jour. Une base sans responsable vieillit ; on la paie en heures internes ou en forfait mensuel, et notre palier d'entrée, « {{prix.maintenance.p1.nom}} », coûte {{prix.maintenance.p1}} € HT par mois.</li>\n<li>L'usage du modèle, facturé au texte traité. Pour une petite base placée en entier dans la requête, Anthropic indique que la mise en cache d'une invite fréquente réduit la latence de plus de moitié et les coûts jusqu'à 90 % (septembre 2024). Les prix de l'API sont détaillés dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme\">combien coûte un projet IA en PME</a>.</li>\n</ol>\n<p>Le tri des documents est le poste le plus facile à oublier, donc je le chiffre en premier. Pour savoir si le projet rapportera plus qu'il ne coûte, suivez la méthode du guide <a href=\"/ressources/guides/roi-automatisation\">mesurer le ROI d'une automatisation</a> : une mesure de départ, un coût complet, puis un seuil de rentabilité.</p>",
-      "html_en": "<h2>What are the five cost lines?</h2>\n<ol>\n<li><strong>Subscriptions.</strong> Public prices are in the table above. They weigh little next to the following lines.</li>\n<li><strong>Sorting and writing the documents.</strong> These are hours of your team: choosing the authoritative document, rewriting what is unclear, deleting what is outdated. No public price says what it costs, and we put forward no figure: measure it on a pilot department.</li>\n<li><strong>Setup</strong>, only for an indexed base. At Waimia: a free 45-minute audit, a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} excl. VAT per hour or a quote after the audit.</li>\n<li><strong>Keeping it up to date.</strong> A base with no owner ages. It is paid in internal hours or through a monthly flat fee: Waimia's entry tier, “{{prix.maintenance.p1.nom.en}}”, costs €{{prix.maintenance.p1}} excl. VAT per month.</li>\n<li><strong>Model usage.</strong> Tokens are paid for the text processed. For a small base placed whole in the request, Anthropic states that caching a frequent prompt cuts latency by more than half and costs by up to 90% (September 2024). API prices are detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme\">how much an AI project costs an SMB</a>.</li>\n</ol>\n<p>To know whether the project will bring in more than it costs, the method is in the guide <a href=\"/ressources/guides/roi-automatisation\">measuring automation ROI</a>: a baseline measurement, a full cost, then a break-even point.</p>"
+      "html_fr": "<h2>Quels sont les cinq postes de coût ?</h2>\n<ol>\n<li>Les abonnements, dont les prix publics figurent dans le tableau ci-dessus. Ils pèsent peu face aux postes suivants.</li>\n<li>Le tri et la rédaction des documents. Votre équipe passe des heures à choisir le document qui fait foi, réécrire ce qui est obscur et supprimer ce qui est périmé. Aucun prix public ne le chiffre : mesurez-le sur un service pilote.</li>\n<li>La mise en place, pour une base indexée seulement. Chez Waimia : audit gratuit de 45 minutes, puis réalisation au prix du devis ; un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, sert quand le périmètre reste flou.</li>\n<li>La tenue à jour. Une base sans responsable vieillit ; on la paie en heures internes ou en forfait mensuel, et notre palier d'entrée, « {{prix.maintenance.p1.nom}} », coûte {{prix.maintenance.p1}} € HT par mois.</li>\n<li>L'usage du modèle, facturé au texte traité. Pour une petite base placée en entier dans la requête, Anthropic indique que la mise en cache d'une invite fréquente réduit la latence de plus de moitié et les coûts jusqu'à 90 % (septembre 2024). Les prix de l'API sont détaillés dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme\">combien coûte un projet IA en PME</a>.</li>\n</ol>\n<p>Le tri des documents est le poste le plus facile à oublier, donc je le chiffre en premier. Pour savoir si le projet rapportera plus qu'il ne coûte, suivez la méthode du guide <a href=\"/ressources/guides/roi-automatisation\">mesurer le ROI d'une automatisation</a> : une mesure de départ, un coût complet, puis un seuil de rentabilité.</p>",
+      "html_en": "<h2>What are the five cost lines?</h2>\n<ol>\n<li><strong>Subscriptions.</strong> Public prices are in the table above. They weigh little next to the following lines.</li>\n<li><strong>Sorting and writing the documents.</strong> These are hours of your team: choosing the authoritative document, rewriting what is unclear, deleting what is outdated. No public price says what it costs, and we put forward no figure: measure it on a pilot department.</li>\n<li><strong>Setup</strong>, only for an indexed base. At Waimia: a free 45-minute audit, then the build at the price on the quote; a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT helps when the scope is still unclear.</li>\n<li><strong>Keeping it up to date.</strong> A base with no owner ages. It is paid in internal hours or through a monthly flat fee: Waimia's entry tier, “{{prix.maintenance.p1.nom.en}}”, costs €{{prix.maintenance.p1}} excl. VAT per month.</li>\n<li><strong>Model usage.</strong> Tokens are paid for the text processed. For a small base placed whole in the request, Anthropic states that caching a frequent prompt cuts latency by more than half and costs by up to 90% (September 2024). API prices are detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme\">how much an AI project costs an SMB</a>.</li>\n</ol>\n<p>To know whether the project will bring in more than it costs, the method is in the guide <a href=\"/ressources/guides/roi-automatisation\">measuring automation ROI</a>: a baseline measurement, a full cost, then a break-even point.</p>"
     },
     {
       "type": "editorial-prose",
@@ -470,9 +470,9 @@
         },
         {
           "q_fr": "Mes documents servent-ils à entraîner l'IA ?",
-          "a_fr": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents.",
+          "a_fr": "Cela dépend de l'offre. Notion écrit ne pas utiliser vos données pour entraîner ses modèles sans votre accord. Anthropic indique qu'aucun entraînement n'est fait par défaut sur le contenu de l'offre Team, et prévoit une option de refus sur les offres Free, Pro et Max, dont les conditions européennes excluent l'usage professionnel. Lisez les conditions de l'offre que vous achetez avant d'y verser des documents.",
           "q_en": "Are my documents used to train the AI?",
-          "a_en": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans. Read the terms of the plan you buy before adding documents."
+          "a_en": "It depends on the plan. Notion writes that it does not use your data to train its models unless you agree. Anthropic states, for the Team plan, that no training is done on your content by default, and provides an opt-out on the Free, Pro and Max plans, whose European terms exclude professional use. Read the terms of the plan you buy before adding documents."
         }
       ]
     },

@@ -30,7 +30,7 @@ export const phases = [
   {
     n: '04',
     label_fr: 'Transfert',
-    body_fr: "Le code, les workflows et la documentation vous sont remis, dans vos comptes. Vos équipes sont formées pour faire évoluer le système. Vous pouvez continuer sans le studio ; l'accompagnement continu reste une option.",
+    body_fr: "Le code, les workflows et la documentation vous sont remis : vous pouvez les modifier ou les confier à quelqu'un d'autre. Vos équipes sont formées pour faire évoluer le système. Vous pouvez continuer sans le studio ; l'accompagnement continu reste une option.",
   },
 ];
 
@@ -42,8 +42,8 @@ export const cadenceData = {
   kicker_en: '§ Markers',
   specs: [
     { label_fr: 'Audit', label_en: 'Audit', value: '45 min · gratuit' },
-    { label_fr: 'Sprint de cadrage', label_en: 'Scoping sprint', value: '10 h · 999 € HT' },
+    { label_fr: 'Sprint de cadrage', label_en: 'Scoping sprint', value: 'Facultatif · 10 h · 999 € HT' },
     { label_fr: 'Pilote', label_en: 'Pilot', value: 'Un système en production' },
-    { label_fr: 'Transfert', label_en: 'Handover', value: 'Code et workflows à vous' },
+    { label_fr: 'Transfert', label_en: 'Handover', value: 'Code et workflows remis' },
   ],
 } satisfies SectionByType<'spec-bar'>;

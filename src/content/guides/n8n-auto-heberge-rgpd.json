@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-15T00:00:00.000Z",
   "updatedAt": "2026-12-06T00:00:00.000Z",
   "category": "conformite",
+  "lead_magnet": "grille-cadrage-agent-ia",
   "tags": [
     "n8n",
     "rgpd",
@@ -181,8 +182,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -409,18 +410,11 @@
       ]
     },
     {
-      "type": "cta-final",
+      "type": "lead-capture-band",
+      "lead_magnet": "grille-cadrage-agent-ia",
       "background": "paper-2",
-      "h2_fr": "Classez vos tâches avant de choisir le premier cas",
-      "h2_en": "Classez vos tâches avant de choisir le premier cas",
-      "body_fr": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "body_en": "Dix minutes, un classement par priorité en heures par mois : la grille vous le donne tout de suite, sans inscription. Vous pouvez ensuite la recevoir par e-mail pour la garder.",
-      "cta_primary": {
-        "label_fr": "Classer mes tâches",
-        "label_en": "Classer mes tâches",
-        "href": "/ressources/outils/grille-taches-a-automatiser",
-        "variant": "primary"
-      }
+      "h2_fr": "Écrivez ce que vos workflows lisent, et qui valide : recevez la grille de cadrage",
+      "h2_en": "Write what your workflows read, and who approves: get the scoping grid"
     },
     {
       "type": "related-cards-band",

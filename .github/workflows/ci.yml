@@ -107,8 +107,16 @@ jobs:
         run: npx tsx --test scripts/tests/custom-estimate.test.mjs
 
       # A4 et P4 (Q5, Q9) : lastmod ne bouge qu'aux vraies modifications ; actualités > 90 j sans impression hors sitemap.
-      - name: Test · hygiène du sitemap (lastmod, actualités)
-        run: node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs
+      - name: Test · hygiène du sitemap (lastmod, actualités) et date de mise à jour visible
+        run: node --test scripts/tests/sitemap-lastmod.test.mjs scripts/tests/sitemap-actualites.test.mjs scripts/tests/page-dates.test.mjs
+
+      # Image de partage : la vraie route est rendue sans police système (comme sur Vercel) et l'encre comptée.
+      - name: Test · image de partage (texte réellement dessiné)
+        run: node --test scripts/tests/og-image.test.mjs
+
+      # 999 € HT paie le sprint de cadrage : l'offre balisée, les descriptions et les badges le nomment.
+      - name: Test · prix balisé des pages de service
+        run: node --test scripts/tests/service-offer.test.mjs
 
       # Dix modèles n8n téléchargeables : le code des nœuds et les expressions sont exécutés avec des
       # réponses de Claude simulées, puis comparés à la fiche de /ressources/templates-n8n.

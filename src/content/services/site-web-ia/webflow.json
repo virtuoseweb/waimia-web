@@ -3,8 +3,8 @@
   "title_fr": "Agence Webflow pour PME : création et refonte · Waimia",
   "seoTitle_fr": "Agence Webflow : un site que votre équipe édite seule",
   "title_en": "Webflow agency for SMEs: build and redesign · Waimia",
-  "description_fr": "Agence Webflow pour PME : création ou refonte, formulaires reliés au CRM, contenus édités par votre équipe. Dès {{prix.web.solo.site}} € HT, compte à votre nom.",
-  "description_en": "Webflow agency for SMBs: build or redesign, forms connected to the CRM, content your team edits. From €{{prix.web.solo.site.en}} excl. VAT, account in your name.",
+  "description_fr": "Agence Webflow pour PME : création ou refonte, contenus édités par votre équipe, compte à votre nom. Dès {{prix.web.site.vitrine}} € HT ; connexion au CRM, {{prix.web.extra.outil}} € HT de plus.",
+  "description_en": "Webflow agency for SMBs: build or redesign, content your team edits, account in your name. From €{{prix.web.site.vitrine.en}} excl. VAT; CRM connection, €{{prix.web.extra.outil.en}} more.",
   "slug": "webflow",
   "publishedAt": "2026-06-29T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -27,8 +27,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Agence Webflow : création, refonte, instrumentation et migration de sites pour PME",
-    "priceRange": "1900-8900€",
-    "priceMin": 1900,
+    "priceRange": "2000-8900€",
+    "priceMin": 2000,
     "priceMax": 8900
   },
   "faq_fr": [
@@ -46,7 +46,7 @@
     },
     {
       "q": "Vous branchez Webflow à un CRM ?",
-      "a": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Salesforce par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site."
+      "a": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Odoo par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site. Sur le site vitrine, c'est une option à {{prix.web.extra.outil}} € HT ; le site complet le comprend."
     },
     {
       "q": "Vous reprenez un site Webflow existant ?",
@@ -58,7 +58,7 @@
     },
     {
       "q": "Combien de temps et combien ça coûte ?",
-      "a": "Nous annonçons le délai après l'audit gratuit de 45 minutes en visio, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT pour un solopreneur, site de 6 à 12 pages à {{prix.web.tpe.site}} € HT pour une TPE, site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT pour une PME. L'abonnement Webflow est à votre nom et n'est pas inclus."
+      "a": "Nous annonçons le délai après l'audit gratuit de 45 minutes en visio, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait ; une page de plus coûte {{prix.web.extra.page}} € HT. L'abonnement Webflow est à votre nom et n'est pas inclus."
     }
   ],
   "faq_en": [
@@ -76,7 +76,7 @@
     },
     {
       "q": "Do you connect Webflow to a CRM?",
-      "a": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Salesforce through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site."
+      "a": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Odoo through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site. On the showcase website it is a €{{prix.web.extra.outil.en}} excl. VAT option; the complete website includes it."
     },
     {
       "q": "Do you take over an existing Webflow site?",
@@ -88,7 +88,7 @@
     },
     {
       "q": "How long and how much?",
-      "a": "The timeline is set after the free 45-minute audit by video call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT for a solopreneur, 6-to-12-page site at €{{prix.web.tpe.site.en}} for a small business, corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}} for an SME. The Webflow subscription is in your name and not included."
+      "a": "The timeline is set after the free 45-minute audit by video call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt; one more page costs €{{prix.web.extra.page.en}}. The Webflow subscription is in your name and not included."
     }
   ],
   "sections": [
@@ -99,16 +99,16 @@
       "kicker_en": "§ Webflow agency · a tool in the system",
       "h1_fr": "Agence <i class=\"acc\">Webflow</i> : un site que votre équipe fait vivre.",
       "h1_en": "Webflow agency: a site your team keeps <i class=\"acc\">alive</i>.",
-      "lede_fr": "Votre équipe corrige un texte ou publie un article sans attendre un développeur : c'est ce que Webflow fait de mieux. Agence Webflow, nous créons, refondons ou reprenons votre site, puis nous le relions au CRM, aux relances et à la mesure. Quand Webflow n'est pas le bon outil, nous vous le disons.",
-      "lede_en": "Webflow lets your team edit the site without a developer. Waimia builds, redesigns or takes over your site and connects it to the CRM, follow-up and measurement; we say when Webflow is the wrong tool.",
+      "lede_fr": "Votre équipe corrige un texte ou publie un article sans attendre un développeur : c'est ce que Webflow fait de mieux. Agence Webflow, nous créons, refondons ou reprenons votre site, mesure d'audience comprise. Le relier à votre CRM coûte {{prix.web.extra.outil}} € HT de plus sur le site vitrine ; le site complet le comprend. Quand Webflow n'est pas le bon outil, nous vous le disons.",
+      "lede_en": "Webflow lets your team edit the site without a developer. Waimia builds, redesigns or takes over your site, analytics included. Connecting it to your CRM costs €{{prix.web.extra.outil.en}} excl. VAT more on the showcase website; the complete website includes it. We say when Webflow is the wrong tool.",
       "badges": [
         {
           "label_fr": "Création et refonte",
           "label_en": "Build and redesign"
         },
         {
-          "label_fr": "Formulaires reliés au CRM",
-          "label_en": "Forms connected to the CRM"
+          "label_fr": "Connexion au CRM possible",
+          "label_en": "CRM connection available"
         },
         {
           "label_fr": "Reprise d'un site existant",
@@ -144,9 +144,9 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Dès {{prix.web.solo.site}} € HT",
-          "label_fr": "site vitrine de 5 pages pour un solopreneur, la grille par taille suit plus bas",
-          "label_en": "5-page showcase site for a solopreneur; the grid by size is below",
+          "value": "Dès {{prix.web.site.vitrine}} € HT",
+          "label_fr": "site vitrine de 5 pages, les autres prix suivent plus bas",
+          "label_en": "5-page showcase website; the other prices are below",
           "emphasis": true
         },
         {
@@ -156,9 +156,9 @@
           "emphasis": false
         },
         {
-          "value": "CRM branché",
-          "label_fr": "chaque demande crée une fiche avec sa page d'origine",
-          "label_en": "each request creates a record with its source page",
+          "value": "CRM en option",
+          "label_fr": "{{prix.web.extra.outil}} € HT de plus sur le site vitrine ; compris dans le site complet",
+          "label_en": "€{{prix.web.extra.outil.en}} excl. VAT more on the showcase website; included in the complete website",
           "emphasis": false
         },
         {
@@ -172,8 +172,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Que fait une agence Webflow ?",
+      "kicker_en": "§ What does a Webflow agency do?",
       "statement_fr": "Une <i class=\"acc\">agence Webflow</i> conçoit, construit et fait évoluer des sites dans Webflow, un outil visuel qui produit le code, héberge le site et donne un éditeur de contenu à l'équipe. Chez Waimia, le site est relié au reste : formulaires vers le CRM, balisage pour les moteurs et les assistants IA, mesure d'audience avec consentement.",
       "statement_en": "A <i class=\"acc\">Webflow agency</i> designs, builds and evolves sites in Webflow, a visual tool that produces the code, hosts the site and gives the team a content editor. At Waimia the site is connected to the rest: forms into the CRM, markup for search engines and AI assistants, audience measurement with consent.",
       "pills": [
@@ -200,8 +200,8 @@
           "label_en": "Content editor"
         },
         {
-          "label_fr": "HubSpot, Pipedrive, Salesforce",
-          "label_en": "HubSpot, Pipedrive, Salesforce"
+          "label_fr": "HubSpot, Pipedrive, Odoo",
+          "label_en": "HubSpot, Pipedrive, Odoo"
         },
         {
           "label_fr": "n8n et webhooks",
@@ -229,8 +229,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que Webflow fait bien</h2>\n<p>Webflow donne un contrôle fin de la mise en page sans écrire le code à la main. Un designer obtient le rendu qu'il a dessiné ; les collections (articles, références, équipe) alimentent des pages modèles ; votre équipe corrige un texte ou publie un article depuis l'éditeur. L'hébergement est inclus dans l'outil, donc la mise en ligne ne dépend de personne d'autre.</p>\n<h2>Ce que nous faisons dessus</h2>\n<p>Nous créons le site ou reprenons l'existant : structure des collections, pages modèles, redirections depuis l'ancien site, balisage. Nous branchons ensuite les formulaires au CRM par webhook ou par un scénario n8n, pour que chaque demande arrive avec sa page d'origine. Le site est l'entrée du <a href=\"/services/systeme-acquisition\">système d'acquisition</a> ; notre <a href=\"/services/site-web-ia\">offre agence site web</a> couvre aussi WordPress, Shopify et le sur mesure.</p>\n<h2>Quatre risques, et ce que nous faisons d'abord</h2>\n<ul>\n<li>Nous transférons le compte Webflow à votre nom avant de commencer : un compte resté chez l'ancien prestataire vous rend dépendant de lui.</li>\n<li>Nous construisons les contenus répétés en collections : sans elles, chaque article est une page unique, copiée à la main.</li>\n<li>Nous redirigeons chaque ancienne adresse : sans redirections, le référencement repart de zéro.</li>\n<li>Nous fixons dès le départ qui écrit quoi : des contenus qui n'arrivent pas bloquent la mise en ligne.</li>\n</ul>\n<p>Pour savoir lequel de ces risques touche votre site, l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a> commence par l'ouvrir.</p>",
-      "html_en": "<h2>What Webflow does well</h2>\n<p>Webflow gives fine control over layout without hand-writing the code. A designer gets a precise result, collections (articles, references, team) feed template pages, and your team fixes a text or publishes an article from the editor. Going live is quick because hosting is built into the tool.</p>\n<h2>What we do on it</h2>\n<p>We build the site or take over the existing one: collection structure, template pages, redirects from the old site, markup. Then we connect the forms to the CRM through a webhook or an n8n scenario, so each request arrives with its source page. The site is the entry to the <a href=\"/services/systeme-acquisition\">acquisition system</a>; Webflow is only one of the platforms in our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>\n<h2>What can go wrong</h2>\n<p>A site built without collections: every article is a one-off page, copied by hand. An old site whose addresses are not redirected: search visibility restarts from zero. A Webflow account opened in the previous vendor's name: we transfer it before starting. Content that never arrives: we settle who writes what from day one.</p>\n<p>To look at your real site, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
+      "html_fr": "<h2>Ce que Webflow fait bien</h2>\n<p>Webflow donne un contrôle fin de la mise en page sans écrire le code à la main. Un designer obtient le rendu qu'il a dessiné ; les collections (articles, références, équipe) alimentent des pages modèles ; votre équipe corrige un texte ou publie un article depuis l'éditeur. L'hébergement est inclus dans l'outil, donc la mise en ligne ne dépend de personne d'autre.</p>\n<h2>Ce que nous faisons dessus</h2>\n<p>Nous créons le site ou reprenons l'existant : structure des collections, pages modèles, redirections depuis l'ancien site, balisage. Si la connexion au CRM est prévue, nous branchons ensuite les formulaires par webhook ou par un scénario n8n, pour que chaque demande arrive avec sa page d'origine. Le site est l'entrée du <a href=\"/services/systeme-acquisition\">système d'acquisition</a> ; notre <a href=\"/services/site-web-ia\">offre agence site web</a> couvre aussi WordPress, Shopify et le sur mesure.</p>\n<h2>Quatre risques, et ce que nous faisons d'abord</h2>\n<ul>\n<li>Nous transférons le compte Webflow à votre nom avant de commencer : un compte resté chez l'ancien prestataire vous rend dépendant de lui.</li>\n<li>Nous construisons les contenus répétés en collections : sans elles, chaque article est une page unique, copiée à la main.</li>\n<li>Nous redirigeons chaque ancienne adresse : sans redirections, le référencement repart de zéro.</li>\n<li>Nous fixons dès le départ qui écrit quoi : des contenus qui n'arrivent pas bloquent la mise en ligne.</li>\n</ul>\n<p>Pour savoir lequel de ces risques touche votre site, l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a> commence par l'ouvrir.</p>",
+      "html_en": "<h2>What Webflow does well</h2>\n<p>Webflow gives fine control over layout without hand-writing the code. A designer gets a precise result, collections (articles, references, team) feed template pages, and your team fixes a text or publishes an article from the editor. Going live is quick because hosting is built into the tool.</p>\n<h2>What we do on it</h2>\n<p>We build the site or take over the existing one: collection structure, template pages, redirects from the old site, markup. If the CRM connection is planned, we then connect the forms through a webhook or an n8n scenario, so each request arrives with its source page. The site is the entry to the <a href=\"/services/systeme-acquisition\">acquisition system</a>; Webflow is only one of the platforms in our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>\n<h2>What can go wrong</h2>\n<p>A site built without collections: every article is a one-off page, copied by hand. An old site whose addresses are not redirected: search visibility restarts from zero. A Webflow account opened in the previous vendor's name: we transfer it before starting. Content that never arrives: we settle who writes what from day one.</p>\n<p>To look at your real site, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
     },
     {
       "type": "tech-when-dual",
@@ -347,8 +347,8 @@
         {
           "title_fr": "Les formulaires reliés",
           "title_en": "The connected forms",
-          "body_fr": "Webhooks ou scénarios n8n vers votre CRM, avec la page d'origine, décrits dans un document.",
-          "body_en": "Webhooks or n8n scenarios into your CRM, with the source page, described in a document.",
+          "body_fr": "Quand la connexion est prévue : webhooks ou scénarios n8n vers votre CRM, avec la page d'origine, décrits dans un document.",
+          "body_en": "When the connection is planned: webhooks or n8n scenarios into your CRM, with the source page, described in a document.",
           "format_fr": "CRM",
           "format_en": "CRM"
         },
@@ -414,7 +414,7 @@
           "label_fr": "Site sur mesure",
           "label_en": "Bespoke site",
           "meta_fr": "Un espace client ou une logique que Webflow ne couvre pas",
-          "meta_en": "Code you own, business integrations, pages generated in advance",
+          "meta_en": "A customer area or logic that Webflow does not cover",
           "media_src": "/images/illustrations/ds/sur-mesure-headless-tailleur-mannequin-paper.webp",
           "media_alt_fr": "Illustration : un tailleur épingle l'ourlet d'un immense buste de couturière",
           "media_alt_en": "Illustration: a tailor pins the hem of a giant dress form",
@@ -449,51 +449,28 @@
       "kicker_en": "§ The grid",
       "h2_fr": "Combien coûte un site Webflow",
       "h2_en": "How much a Webflow site costs",
-      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, puis maintenance en abonnement. Ce que vous payez suit la taille du site, pas Webflow en lui-même. Pas de devis : l'audit gratuit de 45 minutes en visio sert à choisir la grille.",
-      "lede_en": "Setup at a fixed price by the size of your business, then maintenance by subscription. What you pay follows the size of the site, not Webflow itself. No quote: the free 45-minute audit by video call is enough to pick the grid.",
+      "lede_fr": "Mise en place à prix fixe, puis maintenance en abonnement. Ce que vous payez suit la taille du site, pas Webflow en lui-même. Pas de devis : l'audit gratuit de 45 minutes en visio sert à choisir.",
+      "lede_en": "Setup at a fixed price, then maintenance by subscription. What you pay follows the size of the site, not Webflow itself. No quote: the free 45-minute audit by video call is enough to choose.",
       "tiers": [
         {
-          "name_fr": "Solopreneur et micro-entreprise",
-          "name_en": "Solopreneur and micro-business",
-          "price": "{{prix.web.solo.site}} €",
-          "period_fr": "1 à 2 personnes · HT",
-          "period_en": "1 to 2 people · excl. VAT",
+          "name_fr": "Site vitrine",
+          "name_en": "Showcase website",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · one-off",
           "features_fr": [
-            "Site vitrine de 5 pages dessiné dans Webflow",
-            "Formulaire, RGPD et mesure d'audience",
-            "Deux séries de retours",
-            "Votre équipe formée à publier"
+            "Cinq pages dessinées dans Webflow",
+            "Une maquette à valider avant la construction",
+            "Formulaire de contact, RGPD et mesure d'audience",
+            "Deux tours de retouches, votre équipe formée à publier",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "5-page showcase site designed in Webflow",
-            "Form, GDPR and analytics",
-            "Two rounds of feedback",
-            "Your team trained to publish"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=webflow&intent=solo",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "TPE",
-          "name_en": "Small business",
-          "price": "{{prix.web.tpe.site}} €",
-          "period_fr": "3 à 10 personnes · HT",
-          "period_en": "3 to 10 people · excl. VAT",
-          "features_fr": [
-            "Site de 6 à 12 pages, collections pour les contenus répétés",
-            "Blog, rendez-vous ou réservation, pages par prestation",
-            "Connexion à vos outils : agenda, facturation, CRM léger",
-            "Trois séries de retours"
-          ],
-          "features_en": [
-            "6-to-12-page site, collections for repeated content",
-            "Blog, appointments or booking, one page per service",
-            "Connection to your tools: calendar, invoicing, light CRM",
-            "Three rounds of feedback"
+            "Five pages designed in Webflow",
+            "One mock-up to approve before the build",
+            "Contact form, GDPR and analytics",
+            "Two rounds of changes, your team trained to publish",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -504,27 +481,31 @@
           "featured": true
         },
         {
-          "name_fr": "PME",
-          "name_en": "SME",
-          "price": "{{prix.web.pme.site}} €",
-          "period_fr": "plus de 10 personnes · HT",
-          "period_en": "more than 10 people · excl. VAT",
+          "name_fr": "Site complet",
+          "name_en": "Complete website",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · one-off",
           "features_fr": [
-            "Site corporate ou refonte, environ 20 pages",
-            "Deux langues, redirections des anciennes URL, migration de contenu",
-            "Intégration CRM ou ERP",
-            "Cadrage approfondi et recette"
+            "Environ 20 pages, site neuf ou refonte, en deux langues, collections pour les contenus répétés",
+            "Stratégie, cinq illustrations et un écran animé",
+            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
+            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées",
+            "Cadrage approfondi, trois tours de retouches, essais avec vos équipes",
+            "SEO et GEO : l'étude et dix pages"
           ],
           "features_en": [
-            "Corporate site or redesign, about 20 pages",
-            "Two languages, old-URL redirects, content migration",
-            "CRM or ERP integration",
-            "In-depth scoping and acceptance testing"
+            "About 20 pages, new site or redesign, in two languages, collections for repeated content",
+            "Strategy, five illustrations and one animated screen",
+            "Design kit for your social media, future illustrations, flyers and other print",
+            "Connected to your CRM or ERP, content migrated, old addresses redirected",
+            "In-depth scoping, three rounds of changes, testing with your teams",
+            "SEO and GEO: the study and ten pages"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=webflow&intent=pme",
+            "href": "/contact?offer=webflow&intent=site-complet",
             "variant": "ghost"
           }
         },
@@ -536,13 +517,13 @@
           "period_en": "per month, from · ex VAT",
           "features_fr": [
             "Essentielle : mises à jour, sauvegardes, sécurité, supervision, deux petites modifications par mois",
-            "Boutique et TPE, {{prix.web.maintenance.boutique}} € : suivi SEO mensuel, quatre modifications par mois",
+            "Boutique, {{prix.web.maintenance.boutique}} € : suivi SEO mensuel, quatre modifications par mois",
             "Sérénité, {{prix.web.maintenance.serenite}} € : deux heures d'intervention incluses par mois",
             "Sans engagement"
           ],
           "features_en": [
             "Essential: updates, backups, security, monitoring, two small changes a month",
-            "Shop and small business, €{{prix.web.maintenance.boutique.en}}: monthly SEO follow-up, four changes a month",
+            "Shop, €{{prix.web.maintenance.boutique.en}}: monthly SEO follow-up, four changes a month",
             "Peace of mind, €{{prix.web.maintenance.serenite.en}}: two hours of work included each month",
             "No commitment"
           ],
@@ -554,8 +535,8 @@
           }
         }
       ],
-      "footnote_fr": "Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. L'abonnement Webflow, le domaine, les textes et les photos sont à votre charge : vous les souscrivez ou les fournissez à votre nom.",
-      "footnote_en": "Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. The Webflow subscription, domain, copy and photos are on your side: you take them out or provide them in your name."
+      "footnote_fr": "Options à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT ; les autres sont sur la page tarifs. L'abonnement Webflow, le domaine, les textes et les photos sont à votre charge : vous les souscrivez ou les fournissez à votre nom.",
+      "footnote_en": "Fixed-price options: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT; the others are on the pricing page. The Webflow subscription, domain, copy and photos are on your side: you take them out or provide them in your name."
     },
     {
       "type": "eeat-panel",
@@ -590,9 +571,9 @@
         },
         {
           "q_fr": "Vous branchez Webflow à un CRM ?",
-          "a_fr": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Salesforce par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site.",
+          "a_fr": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Odoo par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site. Sur le site vitrine, c'est une option à {{prix.web.extra.outil}} € HT ; le site complet le comprend.",
           "q_en": "Do you connect Webflow to a CRM?",
-          "a_en": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Salesforce through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site."
+          "a_en": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Odoo through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site. On the showcase website it is a €{{prix.web.extra.outil.en}} excl. VAT option; the complete website includes it."
         },
         {
           "q_fr": "Vous reprenez un site Webflow existant ?",
@@ -608,9 +589,9 @@
         },
         {
           "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Nous annonçons le délai après l'audit gratuit de 45 minutes en visio, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe et suit la taille de votre structure : site vitrine de 5 pages à {{prix.web.solo.site}} € HT pour un solopreneur, site de 6 à 12 pages à {{prix.web.tpe.site}} € HT pour une TPE, site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT pour une PME. L'abonnement Webflow est à votre nom et n'est pas inclus.",
+          "a_fr": "Nous annonçons le délai après l'audit gratuit de 45 minutes en visio, une fois le périmètre fixé ; il dépend surtout de la vitesse à laquelle vos contenus arrivent. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait ; une page de plus coûte {{prix.web.extra.page}} € HT. L'abonnement Webflow est à votre nom et n'est pas inclus.",
           "q_en": "How long and how much?",
-          "a_en": "The timeline is set after the free 45-minute audit by video call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed and follows the size of your business: 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT for a solopreneur, 6-to-12-page site at €{{prix.web.tpe.site.en}} for a small business, corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}} for an SME. The Webflow subscription is in your name and not included."
+          "a_en": "The timeline is set after the free 45-minute audit by video call, once the scope is fixed; it mostly depends on how fast your content arrives. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt; one more page costs €{{prix.web.extra.page.en}}. The Webflow subscription is in your name and not included."
         }
       ]
     },

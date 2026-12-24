@@ -119,8 +119,9 @@ export default defineConfig({
       expiration: 3600, // TTL par défaut 1h pour les futures routes SSR cachables
       bypassToken: process.env.ISR_BYPASS_TOKEN, // secret Vercel env var (preview bypass)
       // API routes exclues de l'ISR : données live, webhooks, forms — toujours fresh
-      // (l'ISR retire en plus les paramètres d'adresse : le lien signé de refus y perdrait `id` et `sig`)
-      exclude: ['/api/contact', '/api/newsletter', '/api/academy', '/api/devis', '/api/lead-magnet', '/api/healthcheck', '/api/relance/refus'],
+      // (l'ISR retire en plus les paramètres d'adresse : le lien signé de refus y perdrait `id` et `sig`,
+      // l'image de partage son titre ; elle porte son propre cache CDN, cf src/pages/api/og.png.ts)
+      exclude: ['/api/contact', '/api/newsletter', '/api/academy', '/api/devis', '/api/lead-magnet', '/api/healthcheck', '/api/relance/refus', '/api/og.png'],
     },
   }),
   // Refonte C 2026-10 · préchargement au survol/toucher, plus à l'entrée dans le viewport :

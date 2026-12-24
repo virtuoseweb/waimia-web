@@ -58,7 +58,6 @@ export const REINFORCED_PAGES: ReadonlySet<string> = new Set([
   '/formations/automatisation',
   '/cas-usages/centraliser-donnees',
   '/cas-clients/amploi',
-  '/cas-clients/isabelle-diaz-naturopathe',
   '/cas-clients/les-carnets-de-montpellier',
   '/equipe/simon-beros',
   '/blog/forward-deployed-engineer',
@@ -232,8 +231,8 @@ const PAGES: Record<string, PageDef> = {
   '/services/integration-chatgpt-openai': { label_fr: 'Intégration ChatGPT et OpenAI aux outils métier', label_en: 'ChatGPT and OpenAI integration for business tools', kind: 'service', topics: ['claude', 'agents'] },
   '/ressources/guides/claude-ia': { label_fr: 'Claude IA : le guide complet', label_en: 'Claude AI: the complete guide', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/chatgpt-business': { label_fr: 'ChatGPT Business : prix, sièges et réglages', label_en: 'ChatGPT Business: price, seats and settings', kind: 'guide', topics: ['claude', 'conseil'] },
-  '/blog/gpt-actions-personnalisees-mcp': { label_fr: 'Reconstruire les actions des GPT avant le 11 décembre', label_en: 'Rebuilding GPT custom actions before December 11', kind: 'article', topics: ['claude', 'agents'] },
-  '/blog/fusionner-chatgpt-personnel-business': { label_fr: 'Fusionner un ChatGPT personnel dans Business', label_en: 'Merging a personal ChatGPT into Business', kind: 'article', topics: ['claude', 'conformite'] },
+  '/blog/gpt-actions-personnalisees-mcp': { label_fr: 'Refaire les actions des GPT personnalisés', label_en: 'Rebuilding custom GPT actions', kind: 'article', topics: ['claude', 'agents'] },
+  '/blog/fusionner-chatgpt-personnel-business': { label_fr: 'Migrer un compte ChatGPT personnel vers Business', label_en: 'Moving a personal ChatGPT to Business', kind: 'article', topics: ['claude', 'conformite'] },
   '/ressources/guides/chatgpt': { label_fr: 'ChatGPT : le guide complet', label_en: 'ChatGPT: the complete guide', kind: 'guide', topics: ['claude'] },
   '/ressources/guides/mistral-ai': { label_fr: 'Mistral AI et Le Chat : le guide', label_en: 'Mistral AI and Le Chat: the guide', kind: 'guide', topics: ['claude', 'conformite'] },
   '/blog/gems-gemini-competences-workspace': { label_fr: 'Gems Gemini remplacés par les compétences sur Workspace', label_en: 'Gemini Gems replaced by skills on Workspace', kind: 'article', topics: ['claude', 'conformite'] },
@@ -303,13 +302,14 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/comparatifs/mistral-vs-claude-pme': { label_fr: 'Mistral AI ou Claude pour une PME', label_en: 'Mistral AI or Claude for an SMB', kind: 'comparatif', topics: ['claude', 'conformite'] },
   '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme': { label_fr: 'ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir', label_en: 'ChatGPT, Claude, Gemini or Perplexity: which AI to choose', kind: 'comparatif', topics: ['claude', 'conseil'] },
   '/ressources/comparatifs/claude-platform-vs-openai-platform': { label_fr: 'Claude Platform ou OpenAI Platform', label_en: 'Claude Platform or OpenAI Platform', kind: 'comparatif', topics: ['claude', 'agents'] },
-  '/cas-clients/isabelle-diaz-naturopathe': { label_fr: 'Cas client : Isabelle Diaz', label_en: 'Case: Isabelle Diaz', kind: 'cas-client', topics: ['agents', 'acquisition'] },
+  '/cas-clients/createca': { label_fr: 'Cas client : Createca', label_en: 'Case: Createca', kind: 'cas-client', topics: ['web', 'agents'] },
   '/ressources/comparatifs/claude-code-vs-codex-vs-vibe': { label_fr: 'Claude Code, Codex ou Mistral Vibe', label_en: 'Claude Code, Codex or Mistral Vibe', kind: 'comparatif', topics: ['claude', 'applications'] },
   '/ressources/comparatifs/claude-code-vs-cursor': { label_fr: 'Claude Code ou Cursor', label_en: 'Claude Code or Cursor', kind: 'comparatif', topics: ['claude', 'applications'] },
 
   // ── Applications métier et données ──
   '/services/applications-internes': { label_fr: 'Application métier sur mesure', label_en: 'Custom business application', kind: 'service', topics: ['applications'] },
   '/services/mvp-saas': { label_fr: 'Développement de MVP SaaS', label_en: 'SaaS MVP development', kind: 'service', topics: ['applications'] },
+  '/services/application-mobile': { label_fr: "Développement d'application mobile", label_en: 'Mobile app development', kind: 'service', topics: ['applications'] },
   '/services/portail-client': { label_fr: 'Portail client sur mesure', label_en: 'Custom client portal', kind: 'service', topics: ['applications'] },
   '/services/back-office-sur-mesure': { label_fr: 'Back-office sur mesure', label_en: 'Custom back office', kind: 'service', topics: ['applications'] },
   '/services/developpement-sur-mesure': { label_fr: "Développement de logiciel sur mesure", label_en: "Custom software development", kind: 'service', topics: ['applications'] },
@@ -332,7 +332,7 @@ const PAGES: Record<string, PageDef> = {
   // ── Commercial : prospection, CRM, suivi ──
   '/blog/cnil-email-professionnel-devine-prospection': { label_fr: "E-mail pro deviné : ce que la CNIL autorise", label_en: 'Guessed work emails: what the CNIL allows', kind: 'article', topics: ['commercial', 'conformite'] },
   '/services/systeme-commercial': { label_fr: 'Système commercial', label_en: 'Sales system', kind: 'service', topics: ['commercial'] },
-  '/services/ia-marketing': { label_fr: "IA marketing pour PME", label_en: "AI marketing for SMBs", kind: 'service', topics: ['acquisition'] },
+  '/services/ia-marketing': { label_fr: "Agence IA marketing", label_en: "AI marketing agency", kind: 'service', topics: ['acquisition'] },
   '/services/prospection-automatisee': { label_fr: 'Prospection automatisée', label_en: 'Automated prospecting', kind: 'service', topics: ['commercial'] },
   '/services/prospection-linkedin': { label_fr: 'Prospection LinkedIn B2B', label_en: 'B2B LinkedIn prospecting', kind: 'service', topics: ['commercial'] },
   '/services/social-selling-ia': { label_fr: "Social selling avec l'IA", label_en: 'Social selling with AI', kind: 'service', topics: ['commercial'] },
@@ -400,6 +400,9 @@ const PAGES: Record<string, PageDef> = {
   '/services/shopify': { label_fr: 'Agence Shopify', label_en: 'Shopify agency', kind: 'service', topics: ['web'] },
   '/services/lovable': { label_fr: 'Agence Lovable', label_en: 'Lovable agency', kind: 'service', topics: ['web'] },
   '/services/sur-mesure-headless': { label_fr: 'Site sur mesure : Astro et CMS headless', label_en: 'Custom website: Astro and headless CMS', kind: 'service', topics: ['web'] },
+  '/services/site-internet-artisan': { label_fr: 'Création de site internet pour artisan', label_en: 'Website design for tradespeople', kind: 'service', topics: ['web'] },
+  '/services/site-internet-avocat': { label_fr: 'Création de site internet pour avocat', label_en: 'Website design for lawyers', kind: 'service', topics: ['web'] },
+  '/services/site-internet-expert-comptable': { label_fr: 'Création de site internet pour expert-comptable', label_en: 'Website design for accountants', kind: 'service', topics: ['web'] },
   '/services/landing-pages-tunnels': { label_fr: 'Landing pages et tunnels', label_en: 'Landing pages and funnels', kind: 'service', topics: ['web'] },
   '/ressources/exemples-landing-pages': { label_fr: 'Landing page exemple : six pages réelles analysées', label_en: 'Landing page examples: six real pages analysed', kind: 'guide', topics: ['web'] },
   '/secteurs/agence': { label_fr: 'Site web et IA pour les agences', label_en: 'Website and AI for agencies', kind: 'secteur', topics: ['web'], emit: false },
@@ -437,6 +440,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-auto-hebergee-open-webui-pme': { label_fr: 'IA auto-hébergée avec Open WebUI : pour quelle PME', label_en: 'Self-hosted AI with Open WebUI: for which SMB', kind: 'article', topics: ['conformite', 'claude'] },
   '/blog/audit-site-internet-pme': { label_fr: 'Audit de site internet : la grille avant refonte', label_en: 'Website audit: the grid before a redesign', kind: 'article', topics: ['web'] },
   '/blog/formation-ia-generative-pme': { label_fr: 'Formation IA générative : le programme à exiger', label_en: 'Generative AI training: the programme to ask for', kind: 'article', topics: ['formation', 'conformite'] },
+  '/blog/impulsion-ia-2027-dialogue-social': { label_fr: 'Impulsion IA 2027 : ce que le plan change pour une PME', label_en: 'Impulsion IA 2027: what the plan means for an SME', kind: 'article', topics: ['formation', 'conformite'] },
   '/blog/formation-ia-rh-pme': { label_fr: 'Formation IA pour une équipe RH', label_en: 'AI training for HR teams', kind: 'article', topics: ['formation', 'conformite'] },
   '/blog/relance-factures-impayees-automatique-pme': { label_fr: 'Relancer les factures impayées automatiquement', label_en: 'Automate unpaid invoice reminders', kind: 'article', topics: ['automatisation', 'commercial'] },
   '/blog/saisie-automatique-factures-pme': { label_fr: 'Saisie automatique des factures : OCR, IA, contrôles', label_en: 'Automatic invoice entry: OCR, AI, checks', kind: 'article', topics: ['automatisation', 'agents'] },
@@ -446,7 +450,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-cabinet-conseil': { label_fr: 'IA en cabinet de conseil : propositions, synthèses, slides', label_en: 'AI for consulting firms: proposals, slides', kind: 'article', topics: ['conseil', 'commercial'] },
   '/blog/ia-cabinet-comptable': { label_fr: 'IA en cabinet comptable : balance, pièces, bilan', label_en: 'AI for accounting firms: balance, documents', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/claude-cowork-windows': { label_fr: 'Claude Cowork sur Windows : installation et limites', label_en: 'Claude Cowork on Windows: installation and limits', kind: 'article', topics: ['claude', 'conformite'] },
-  '/blog/claude-max-pme': { label_fr: 'Claude Max en PME : pour qui, et quand Pro suffit', label_en: 'Claude Max for an SMB: who it is for', kind: 'article', topics: ['claude', 'conseil'] },
+  '/blog/claude-max-pme': { label_fr: 'Claude Max : le prix, et l\'offre à prendre en entreprise', label_en: 'Claude Max: the price, and the plan a business should take', kind: 'article', topics: ['claude', 'conseil'] },
   '/blog/ia-organisme-de-formation': { label_fr: 'IA en organisme de formation : programmes, quiz, AI Act', label_en: 'AI for training providers: programmes, quizzes', kind: 'article', topics: ['conseil', 'conformite'] },
   '/blog/ia-equipe-commerciale': { label_fr: 'IA pour équipe commerciale : RDV, prospection, CRM', label_en: 'AI for sales teams: meetings, prospecting, CRM', kind: 'article', topics: ['commercial', 'conseil'] },
   '/blog/ia-agence-communication': { label_fr: 'IA en agence de communication : briefs, visuels, AI Act', label_en: 'AI for agencies: briefs, visuals, AI Act', kind: 'article', topics: ['conseil', 'acquisition'] },
@@ -614,7 +618,7 @@ function buildGraph(root: string): Graph {
   // Un cas client ne lie pas un autre cas client depuis ce bloc : le gabarit pose déjà la
   // bande « Autres cas » juste au-dessus (sinon les deux blocs listent les mêmes pages).
   // Un cas client n'est jamais proposé depuis une page d'implantation : elle ne
-  // partage avec lui qu'un thème très large (`acquisition`), d'où un cas de naturopathe sur
+  // partage avec lui qu'un thème très large (`acquisition`), d'où un cas sans rapport sur
   // la page de Lille ou de Dijon. Mieux vaut ne rien proposer qu'un cas hors sujet.
   const allowed = (from: string, to: string) =>
     !(PAGES[from].kind === 'cas-client' && PAGES[to].kind === 'cas-client') &&
@@ -758,6 +762,9 @@ const HUB_GROUPS: Record<string, Array<{ label_fr: string; label_en: string; hre
         '/services/lovable',
         '/services/sur-mesure-headless',
         '/services/landing-pages-tunnels',
+        '/services/site-internet-artisan',
+        '/services/site-internet-avocat',
+        '/services/site-internet-expert-comptable',
       ],
     },
     {
@@ -880,7 +887,7 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
     { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/prototypes-internes', '/cas-clients/waimia-os'] },
   ],
   [S + 'applications-internes']: [
-    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'mvp-saas', S + 'portail-client', S + 'back-office-sur-mesure'] },
+    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'mvp-saas', S + 'application-mobile', S + 'portail-client', S + 'back-office-sur-mesure'] },
     { label_fr: 'À lire avant de décider', label_en: 'Read before deciding', hrefs: [B + 'application-metier-exemples-pme', B + 'applications-internes-build-vs-buy-pme', G + 'refonte-logiciel-metier'] },
     { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/prototypes-internes'] },
   ],
@@ -1149,9 +1156,9 @@ export const TUNNEL_SERVICE_CALL: Record<Topic, { fr: string; label_fr: string; 
     label_en: 'See our website approach',
   },
   applications: {
-    fr: "Quand un tableur fait tourner l'entreprise, la panne n'est qu'une question de temps. Nous construisons l'application qui le remplace, et le code vous appartient.",
+    fr: "Quand un tableur fait tourner l'entreprise, la panne n'est qu'une question de temps. Nous construisons l'application qui le remplace, et nous vous remettons le code avec sa documentation.",
     label_fr: 'Voir les applications internes',
-    en: 'When a spreadsheet runs the company, the failure is only a matter of time. We build the app that replaces it, and you own the code.',
+    en: 'When a spreadsheet runs the company, the failure is only a matter of time. We build the app that replaces it, and we hand over the code with its documentation.',
     label_en: 'See internal apps',
   },
   commercial: {
@@ -1351,7 +1358,8 @@ const SECTEUR_CASE: Record<string, string> = {
   'liberal-independant': '/cas-clients/les-carnets-de-montpellier',
   'services-b2b': '/cas-clients/amploi',
   'startup-logiciel': '/cas-clients/amploi',
-  therapeutes: '/cas-clients/isabelle-diaz-naturopathe',
+  // Createca : centre d'art-thérapie, le cas publié le plus proche du métier.
+  therapeutes: '/cas-clients/createca',
 };
 
 /**

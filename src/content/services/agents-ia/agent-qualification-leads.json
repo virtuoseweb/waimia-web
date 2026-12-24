@@ -3,8 +3,8 @@
   "title_fr": "Agent IA de qualification de leads · Waimia",
   "seoTitle_fr": "Agent IA de qualification de leads : note expliquée, routage",
   "title_en": "AI lead qualification agent · Waimia",
-  "description_fr": "Agent IA qui lit vos demandes entrantes (formulaire, e-mail, chat), les note en une phrase, les route vers le bon commercial. Validation humaine. Dès {{prix.sprint}} € HT.",
-  "description_en": "AI agent that reads incoming requests (form, email, chat), scores them in one sentence and routes them to the right salesperson. Human approval. From €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "Agent IA qui lit vos demandes entrantes (formulaire, e-mail, chat), les note et les route vers le bon commercial. Validation humaine. Cadrage à {{prix.sprint}} € HT.",
+  "description_en": "AI agent that reads incoming requests (form, email, chat), scores them and routes them to the right salesperson. Human approval. Scoping at €{{prix.sprint.en}} excl. VAT.",
   "slug": "agent-qualification-leads",
   "publishedAt": "2026-10-12T00:00:00.000Z",
   "updatedAt": "2026-12-23",
@@ -29,7 +29,7 @@
     },
     {
       "q": "Combien coûte un agent de qualification de leads ?",
-      "a": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures. La suite se facture {{prix.horaire}} € HT de l'heure, selon le nombre de canaux et d'outils à connecter. S'y ajoute l'usage du modèle, facturé par l'éditeur au volume de demandes ; nous l'estimons avant le lancement."
+      "a": "Le prix est celui du devis, dès {{prix.pilote}} € HT, selon le nombre de canaux et d'outils à connecter. S'y ajoute l'usage du modèle, refacturé au coût réel, sans marge ; nous l'estimons avant le lancement. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord ; il est déduit du projet signé sous 30 jours. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure."
     },
     {
       "q": "Agent de qualification ou scoring à règles : lequel choisir ?",
@@ -45,7 +45,7 @@
     },
     {
       "q": "Avec quels CRM et sur quels canaux ?",
-      "a": "Avec ceux de notre page automatisation CRM (HubSpot, Pipedrive, Salesforce), et par API ou n8n pour un autre outil : c'est vérifié au cadrage. Nous commençons par un seul canal, celui qui concentre le plus de demandes en texte libre : formulaire de contact, boîte e-mail ou chat du site."
+      "a": "Avec ceux de notre page automatisation CRM (HubSpot, Pipedrive, Odoo), et par API ou n8n pour un autre outil : c'est vérifié au cadrage. Nous commençons par un seul canal, celui qui concentre le plus de demandes en texte libre : formulaire de contact, boîte e-mail ou chat du site."
     }
   ],
   "faq_en": [
@@ -55,7 +55,7 @@
     },
     {
       "q": "How much does a lead qualification agent cost?",
-      "a": "Design starts with a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} per hour excl. VAT depending on the number of channels and tools to connect. Add model usage, billed by the vendor by request volume, estimated before launch."
+      "a": "The price is the one on the quote, from €{{prix.pilote.en}} excl. VAT, depending on the number of channels and tools to connect. Add model usage, passed on at actual cost, with no margin; we estimate it before launch. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first; it is deducted from the project if you sign within 30 days. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour."
     },
     {
       "q": "Qualification agent or rule-based scoring: which one?",
@@ -71,7 +71,7 @@
     },
     {
       "q": "With which CRMs and on which channels?",
-      "a": "With those on our CRM automation page (HubSpot, Pipedrive, Salesforce), and through API or n8n for another tool: this is checked at scoping. We start with one channel, the one with the most free-text requests: contact form, mailbox or site chat."
+      "a": "With those on our CRM automation page (HubSpot, Pipedrive, Odoo), and through API or n8n for another tool: this is checked at scoping. We start with one channel, the one with the most free-text requests: contact form, mailbox or site chat."
     }
   ],
   "sections": [
@@ -128,8 +128,8 @@
       "metrics": [
         {
           "value": "10 h",
-          "label_fr": "sprint de cadrage à prix fixe, avant toute suite",
-          "label_en": "10-hour scoping sprint, then €{{prix.horaire}} per hour excl. VAT",
+          "label_fr": "sprint de cadrage à prix fixe, facultatif",
+          "label_en": "fixed-price scoping sprint, optional",
           "emphasis": true
         },
         {
@@ -155,8 +155,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Que fait un agent de qualification de leads ?",
+      "kicker_en": "§ What does a lead qualification agent do?",
       "statement_fr": "Un <i class=\"acc\">agent de qualification de leads</i> lit une demande écrite en texte libre, la confronte aux critères que vous avez fixés (secteur, taille, besoin, urgence), propose une note justifiée et la route vers la bonne personne. Il propose ; une personne tranche les cas limites.",
       "statement_en": "A <i class=\"acc\">lead qualification agent</i> reads a request written in free text, compares it with the criteria you set (sector, size, need, urgency), proposes a score with its justification and routes it to the right person. It proposes, a person settles borderline cases.",
       "pills": [
@@ -208,7 +208,7 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce qu'il fait, et ce qu'il ne fait pas</h2>\n<p>Il lit le message et relève ce qui s'y trouve : l'activité, la taille de l'entreprise, le besoin exprimé, le délai, le budget quand il est cité. Il rapproche l'entreprise d'une fiche du CRM, propose une note et désigne un commercial. Si l'essentiel manque, il peut poser une ou deux questions de précision, à condition que vous l'autorisiez. Il ne chiffre aucun devis, ne promet aucun délai et ne répond jamais sur le fond à un prospect sans validation.</p>\n<p>C'est un cas particulier d'<a href=\"/ressources/guides/agent-ia-definition\">agent IA</a> : une mission, un périmètre écrit, un journal de ce qu'il a fait. Notre <a href=\"/services/agents-ia\">service agents IA</a> pose le cadre général.</p>\n<h2>Agent ou scoring à règles ?</h2>\n<p>Je déconseille l'agent quand vos demandes arrivent par un formulaire à cases (taille, secteur, budget dans une liste). Un scoring à règles suffit et se trompe moins : c'est le sujet de l'<a href=\"/services/crm-scoring-routing\">automatisation CRM, scoring et routage</a>. L'agent devient utile quand l'information est noyée dans une phrase, un e-mail transféré ou une conversation. Les deux se combinent : l'agent transforme le texte en champs, les règles notent et affectent.</p>\n<h2>Où il s'insère</h2>\n<p>Il prend la suite du formulaire ou de la page de capture et précède la prise de rendez-vous. Il a sa place dans un <a href=\"/services/systeme-acquisition\">système d'acquisition</a>, pas tout seul. Les <a href=\"/services/systeme-commercial\">relances et le suivi commercial</a> prennent ensuite le relais.</p>\n<h2>Claude, OpenAI ou un modèle chez vous</h2>\n<p>Par défaut, nous appelons Claude ou OpenAI par API : c'est la voie la plus courte pour un agent qui lit des demandes et écrit dans votre CRM. Si ces demandes ne doivent pas quitter votre infrastructure, l'agent peut tourner sur un moteur ouvert hébergé chez vous, avec un modèle local ; nous testons alors sa qualité sur vos demandes passées avant de nous engager. Le détail est sur notre page <a href=\"/services/agents-ia-open-source\">agents IA open source</a>.</p>\n<h2>Le vrai chantier : les critères</h2>\n<p>Un modèle qui note vos leads reproduit ce que vous lui avez écrit. Si personne n'a défini ce qu'est un bon lead, il reproduira votre flou, quelle que soit sa puissance. Je commence donc par les critères, jamais par le choix du modèle : nous passons une heure avec votre responsable commercial pour séparer le lead à rappeler le jour même, celui à planifier et celui à écarter. Nous testons ensuite sur quelques dizaines de demandes passées que vos commerciaux ont déjà classées, et nous comparons.</p>\n<h2>Ce que couvrent les 10 heures</h2>\n<p>Le sprint de cadrage couvre les critères écrits, l'échantillon de test et un premier agent branché à votre CRM sur un seul canal. Le délai de sa mise en production est écrit dans votre devis. Deux chiffres décident ensuite de l'élargissement : la part des demandes classées sans intervention, et l'écart avec la décision de vos commerciaux. Chaque canal de plus se chiffre à part.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Le premier risque est une note que l'équipe ne croit pas. Elle doit donc tenir en une phrase, et l'écart avec les décisions humaines se mesure. Vient ensuite le bon prospect écarté à tort : tout ce qui est douteux part vers une personne, rien n'est supprimé. Les données personnelles demandent un cadre : nous limitons ce qui part vers le modèle et nous le documentons pour votre registre. Le dernier risque ne vient pas de l'agent : un lead qualifié en une minute et rappelé trois jours plus tard n'a rien gagné.</p>\n<p>Pour savoir si vos demandes justifient un agent, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_fr": "<h2>Ce qu'il fait, et ce qu'il ne fait pas</h2>\n<p>Il lit le message et relève ce qui s'y trouve : l'activité, la taille de l'entreprise, le besoin exprimé, le délai, le budget quand il est cité. Il rapproche l'entreprise d'une fiche du CRM, propose une note et désigne un commercial. Si l'essentiel manque, il peut poser une ou deux questions de précision, à condition que vous l'autorisiez. Il ne chiffre aucun devis, ne promet aucun délai et ne répond jamais sur le fond à un prospect sans validation.</p>\n<p>C'est un cas particulier d'<a href=\"/ressources/guides/agent-ia-definition\">agent IA</a> : une mission, un périmètre écrit, un journal de ce qu'il a fait. Notre <a href=\"/services/agents-ia\">service agents IA</a> pose le cadre général.</p>\n<h2>Agent ou scoring à règles ?</h2>\n<p>Je déconseille l'agent quand vos demandes arrivent par un formulaire à cases (taille, secteur, budget dans une liste). Un scoring à règles suffit et se trompe moins : c'est le sujet de l'<a href=\"/services/crm-scoring-routing\">automatisation CRM, scoring et routage</a>. L'agent devient utile quand l'information est noyée dans une phrase, un e-mail transféré ou une conversation. Les deux se combinent : l'agent transforme le texte en champs, les règles notent et affectent.</p>\n<h2>Où il s'insère</h2>\n<p>Il prend la suite du formulaire ou de la page de capture et précède la prise de rendez-vous. Il a sa place dans un <a href=\"/services/systeme-acquisition\">système d'acquisition</a>, pas tout seul. Les <a href=\"/services/systeme-commercial\">relances et le suivi commercial</a> prennent ensuite le relais.</p>\n<h2>Claude, OpenAI ou un modèle chez vous</h2>\n<p>Par défaut, nous appelons Claude ou OpenAI par API : c'est la voie la plus courte pour un agent qui lit des demandes et écrit dans votre CRM. Si ces demandes ne doivent pas quitter votre infrastructure, l'agent peut tourner sur un moteur ouvert hébergé chez vous, avec un modèle local ; nous testons alors sa qualité sur vos demandes passées avant de nous engager. Le détail est sur notre page <a href=\"/services/agents-ia-open-source\">agents IA open source</a>.</p>\n<h2>Le vrai chantier : les critères</h2>\n<p>Un modèle qui note vos leads reproduit ce que vous lui avez écrit. Si personne n'a défini ce qu'est un bon lead, il reproduira votre flou, quelle que soit sa puissance. Je commence donc par les critères, jamais par le choix du modèle : nous passons une heure avec votre responsable commercial pour séparer le lead à rappeler le jour même, celui à planifier et celui à écarter. Nous testons ensuite sur quelques dizaines de demandes passées que vos commerciaux ont déjà classées, et nous comparons.</p>\n<h2>Ce que couvrent les 10 heures</h2>\n<p>Le sprint de cadrage, facultatif, couvre les critères écrits, l'échantillon de test et un premier agent branché à votre CRM sur un seul canal. Le délai de sa mise en production est écrit dans votre devis. Deux chiffres décident ensuite de l'élargissement : la part des demandes classées sans intervention, et l'écart avec la décision de vos commerciaux. Chaque canal de plus se chiffre à part.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Le premier risque est une note que l'équipe ne croit pas. Elle doit donc tenir en une phrase, et l'écart avec les décisions humaines se mesure. Vient ensuite le bon prospect écarté à tort : tout ce qui est douteux part vers une personne, rien n'est supprimé. Les données personnelles demandent un cadre : nous limitons ce qui part vers le modèle et nous le documentons pour votre registre. Le dernier risque ne vient pas de l'agent : un lead qualifié en une minute et rappelé trois jours plus tard n'a rien gagné.</p>\n<p>Pour savoir si vos demandes justifient un agent, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
       "html_en": "<h2>What it does, and what it does not</h2>\n<p>It reads the message, picks out what is there (activity, company size, stated need, deadline, budget if mentioned), matches the company to an existing CRM record, proposes a score and a salesperson. When the essentials are missing, it can ask one or two clarifying questions, if you allow it. It does not price a quote, promises no deadline and does not answer a prospect on the substance without approval.</p>\n<p>It is a specific kind of <a href=\"/services/agents-ia\">AI agent</a>: one mission, a written scope, a log.</p>\n<h2>Agent or rule-based scoring</h2>\n<p>If your requests come through a form with fields (size, sector, budget in a list), rule-based scoring is enough and makes fewer mistakes. That is the subject of <a href=\"/services/crm-scoring-routing\">CRM automation, scoring and routing</a>. The agent is for when the information sits in a sentence, a forwarded email or a conversation. The two combine: the agent turns text into fields, rules score and assign.</p>\n<h2>Where it fits</h2>\n<p>It follows the form or capture page and precedes the booking of a meeting. It is one piece of the <a href=\"/services/systeme-acquisition\">acquisition system</a>, not an isolated project: without a quick follow-up by a salesperson, qualifying faster changes nothing. <a href=\"/services/systeme-commercial\">Follow-ups and sales tracking</a> take over from there.</p>\n<p><strong>Which engine.</strong> Claude or OpenAI by default, called by API: it is the simplest route for an agent that reads requests and writes to your CRM. If your prospects' requests must not leave your infrastructure, the agent can run on an open engine hosted on your premises, such as Hermes Agent or OpenClaw, with a local model; that model's quality is then tested on your past requests before choosing. See <a href=\"/services/agents-ia-open-source\">open source AI agents</a>.</p>\n<h2>The real work: the criteria</h2>\n<p>The quality of qualification depends on written criteria, not on the model. We spend an hour with your sales lead: what is a good lead, a lead to call back the same day, a lead to drop? Without that work, the agent reproduces your vagueness. We then test on a few dozen past requests your salespeople have already sorted, and compare.</p>\n<h2>How long</h2>\n<p>The timeline is written in your quote: first the criteria and the sample, then an agent connected to your CRM on one channel. We widen channel by channel, watching two figures: the share of requests classified without intervention and the gap with your salespeople's decisions.</p>\n<h2>What can go wrong</h2>\n<p>A score the team does not believe: it must be explainable in one sentence, and the gap with human decisions is measured. A good prospect wrongly discarded: anything doubtful goes to a person, nothing is deleted. Personal data: we limit what is sent to the model and document it for your register. And speed: a lead qualified in one minute and called back three days later gains nothing.</p>\n<p>None of our published work is a lead qualification by agent: the two projects below are the closest. To find out whether your requests justify an agent, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
     },
     {
@@ -288,8 +288,8 @@
         {
           "title_fr": "L'agent et ses consignes",
           "title_en": "The agent and its instructions",
-          "body_fr": "Mission, périmètre, ce qu'il fait seul et ce qu'il soumet, sur vos comptes et versionné.",
-          "body_en": "Mission, scope, what it does alone and what it submits, on your accounts and versioned.",
+          "body_fr": "Mission, périmètre, ce qu'il fait seul et ce qu'il soumet. Le tout est versionné et vous est remis.",
+          "body_en": "Mission, scope, what it does alone and what it submits. All of it is versioned and handed over to you.",
           "format_fr": "AGENT",
           "format_en": "AGENT"
         },
@@ -378,15 +378,15 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix d'un agent de qualification de leads",
       "h2_en": "Price of a lead qualification agent",
-      "lede_fr": "On démarre par un sprint de cadrage à prix fixe, puis on chiffre la suite avec vous.",
-      "lede_en": "We start with a fixed-price scoping sprint: criteria written with your sales lead and a first agent on one channel. What follows is quoted: we estimate the time needed together, validate it, then run it in sprints within the time and materials frame. You keep your agent, your access and the documentation.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit. Le projet se chiffre avec vous.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: criteria set with your sales lead and a first agent on one channel. The project is quoted: you approve the price before we start. You keep your agent, your access and the documentation.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Critères de qualification écrits avec votre responsable commercial",
             "Un premier agent sur un canal, branché à votre CRM",
@@ -408,33 +408,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps nécessaire estimé ensemble, puis validé",
-            "Exécuté en sprints, facturés en régie",
+            "Prix établi ensemble, dès {{prix.pilote}} € HT, puis validé",
+            "Exécuté en sprints, au prix du devis",
             "Nouveaux canaux ajoutés sur preuve",
             "Vous gardez l'agent, les accès et la documentation"
           ],
           "features_en": [
-            "Time needed estimated together, then validated",
-            "Run in sprints, time and materials frame",
+            "Price worked out together, from €{{prix.pilote.en}} excl. VAT, then approved",
+            "Run in sprints, at the price on the quote",
             "New channels added on proof",
             "You keep the agent, access and documentation"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=agent-qualification-leads&intent=suite",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "La suite se facture {{prix.horaire}} € HT de l'heure, non dégressif, sur une estimation que vous validez avant de commencer. L'usage du modèle est facturé par l'éditeur au volume ; nous l'estimons avant le lancement. Sans abonnement ni captivité : votre agent, vos accès et la documentation vous appartiennent.",
-      "footnote_en": "The scoping sprint is fixed-price, €{{prix.sprint.en}} excl. VAT for 10 hours: qualification criteria, a first agent on one channel connected to your CRM, tested on your past requests. What follows is quoted: we estimate together the time new channels require, validate it, then run it in sprints within the time and materials frame, at €{{prix.horaire}} excl. VAT an hour, non-degressive. Model usage is billed by the vendor by volume, estimated before launch. No subscription, no lock-in: at the end, your agent, your access and the documentation are yours."
+      "footnote_fr": "Le projet est au prix du devis, que vous validez avant de commencer. L'usage du modèle est refacturé au coût réel, sans marge ; nous l'estimons avant le lancement. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Sans abonnement ni captivité : vous gardez votre agent, vos accès et la documentation.",
+      "footnote_en": "The scoping sprint is optional and fixed-price, €{{prix.sprint.en}} excl. VAT for 10 hours: qualification criteria, a first agent on one channel connected to your CRM, tested on your past requests. The project is at the price on the quote, which you approve before we start. Model usage is passed on at actual cost, with no margin; we estimate it before launch. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. No subscription, no lock-in: you keep your agent, your access and the documentation."
     },
     {
       "type": "eeat-panel",
@@ -471,9 +471,9 @@
         },
         {
           "q_fr": "Combien coûte un agent de qualification de leads ?",
-          "a_fr": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures. La suite se facture {{prix.horaire}} € HT de l'heure, selon le nombre de canaux et d'outils à connecter. S'y ajoute l'usage du modèle, facturé par l'éditeur au volume de demandes ; nous l'estimons avant le lancement.",
+          "a_fr": "Le prix est celui du devis, dès {{prix.pilote}} € HT, selon le nombre de canaux et d'outils à connecter. S'y ajoute l'usage du modèle, refacturé au coût réel, sans marge ; nous l'estimons avant le lancement. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord ; il est déduit du projet signé sous 30 jours. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure.",
           "q_en": "How much does a lead qualification agent cost?",
-          "a_en": "Design starts with a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} per hour excl. VAT depending on the number of channels and tools to connect. Add model usage, billed by the vendor by request volume, estimated before launch."
+          "a_en": "The price is the one on the quote, from €{{prix.pilote.en}} excl. VAT, depending on the number of channels and tools to connect. Add model usage, passed on at actual cost, with no margin; we estimate it before launch. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first; it is deducted from the project if you sign within 30 days. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour."
         },
         {
           "q_fr": "Agent de qualification ou scoring à règles : lequel choisir ?",
@@ -495,9 +495,9 @@
         },
         {
           "q_fr": "Avec quels CRM et sur quels canaux ?",
-          "a_fr": "Avec ceux de notre page automatisation CRM (HubSpot, Pipedrive, Salesforce), et par API ou n8n pour un autre outil : c'est vérifié au cadrage. Nous commençons par un seul canal, celui qui concentre le plus de demandes en texte libre : formulaire de contact, boîte e-mail ou chat du site.",
+          "a_fr": "Avec ceux de notre page automatisation CRM (HubSpot, Pipedrive, Odoo), et par API ou n8n pour un autre outil : c'est vérifié au cadrage. Nous commençons par un seul canal, celui qui concentre le plus de demandes en texte libre : formulaire de contact, boîte e-mail ou chat du site.",
           "q_en": "With which CRMs and on which channels?",
-          "a_en": "With those on our CRM automation page (HubSpot, Pipedrive, Salesforce), and through API or n8n for another tool: this is checked at scoping. We start with one channel, the one with the most free-text requests: contact form, mailbox or site chat."
+          "a_en": "With those on our CRM automation page (HubSpot, Pipedrive, Odoo), and through API or n8n for another tool: this is checked at scoping. We start with one channel, the one with the most free-text requests: contact form, mailbox or site chat."
         }
       ]
     },

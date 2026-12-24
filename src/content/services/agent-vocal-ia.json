@@ -4,8 +4,8 @@
   "title_en": "AI voice agent for SMBs: scoping and rollout · Waimia",
   "seoTitle_fr": "Agent vocal IA en PME : ce qu'il fait, cadre légal",
   "seoTitle_en": "AI voice agent for SMBs: what it does, legal framework",
-  "description_fr": "Agent vocal IA pour PME : il décroche, répond depuis vos sources, passe la main à une personne. Cadre légal, limites, cadrage {{prix.sprint}} € HT, sur devis.",
-  "description_en": "AI voice agent for SMBs: it picks up, answers from your sources, hands over to a person. Legal framework, limits, scoping €{{prix.sprint.en}} excl. VAT, on quote.",
+  "description_fr": "Agent vocal IA pour PME : il décroche, répond depuis vos sources, passe la main à une personne. Cadre légal, limites, dès {{prix.pilote}} € HT, sur devis.",
+  "description_en": "AI voice agent for SMBs: it picks up, answers from your sources, hands over to a person. Legal framework, limits, from €{{prix.pilote.en}} excl. VAT, on quote.",
   "slug": "agent-vocal-ia",
   "publishedAt": "2026-12-07T00:00:00.000Z",
   "updatedAt": "2026-12-07",
@@ -80,7 +80,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte un agent vocal IA ?",
-      "a": "Nous ne publions pas de prix d'agent vocal : il dépend du nombre d'appels, de la téléphonie et des outils à connecter. Le point de départ est un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours. La suite se chiffre sur devis, à {{prix.horaire}} € HT de l'heure, sur une estimation validée avec vous. La voix et la téléphonie sont facturées à part par leurs éditeurs, selon votre volume d'appels."
+      "a": "Dès {{prix.pilote}} € HT, sur un devis que vous validez avant le début des travaux : le prix dépend du nombre d'appels, de la téléphonie et des outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet s'il est signé sous 30 jours. La voix et la téléphonie sont facturées à part par leurs éditeurs, selon votre volume d'appels."
     },
     {
       "q": "Faut-il dire à l'appelant qu'il parle à une IA ?",
@@ -92,7 +92,7 @@
     },
     {
       "q": "Peut-on enregistrer les appels ?",
-      "a": "Si vous enregistrez ou écoutez les appels, la CNIL demande d'informer l'appelant au moment de l'appel : objectif, destinataires, droit d'opposition, droit d'accès, par un message en début d'appel complété par un renvoi vers votre site. Elle écarte l'enregistrement déclenché par défaut sur tous les appels quand il sert à prouver un contrat. Nous fixons pendant le cadrage ce qui est gardé et combien de temps."
+      "a": "Si vous enregistrez ou écoutez les appels, la CNIL demande d'informer l'appelant au moment de l'appel : objectif, destinataires, droit d'opposition, droit d'accès, par un message en début d'appel complété par un renvoi vers votre site. Elle écarte l'enregistrement déclenché par défaut sur tous les appels quand il sert à prouver un contrat. Nous fixons avec vous, avant la mise en service, ce qui est gardé et combien de temps."
     },
     {
       "q": "Un agent vocal remplace-t-il mon standard ?",
@@ -106,7 +106,7 @@
   "faq_en": [
     {
       "q": "How much does an AI voice agent cost?",
-      "a": "We do not publish a price for voice agents: it depends on call volume, telephony and the tools to connect. The starting point is a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if it is signed within 30 days. What follows is quoted, at €{{prix.horaire}} per hour excl. VAT, on an estimate we validate with you. Voice and telephony are billed separately by their vendors, based on your call volume."
+      "a": "From €{{prix.pilote.en}} excl. VAT, on a quote you approve before work starts: the price depends on call volume, telephony and the tools to connect. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if it is signed within 30 days. Voice and telephony are billed separately by their vendors, based on your call volume."
     },
     {
       "q": "Must the caller be told they are talking to an AI?",
@@ -118,7 +118,7 @@
     },
     {
       "q": "Can calls be recorded?",
-      "a": "If you record or listen to calls, the CNIL asks you to inform the caller at the time of the call: purpose, recipients, right to object, right of access, through a message at the start of the call and a pointer to your website. It rules out recording triggered by default on every call when it serves to prove a contract. During scoping we decide what is kept and for how long."
+      "a": "If you record or listen to calls, the CNIL asks you to inform the caller at the time of the call: purpose, recipients, right to object, right of access, through a message at the start of the call and a pointer to your website. It rules out recording triggered by default on every call when it serves to prove a contract. Before going live, we decide with you what is kept and for how long."
     },
     {
       "q": "Does a voice agent replace my switchboard?",
@@ -143,8 +143,8 @@
       "kicker_en": "§ AI voice agent",
       "h1_fr": "<i class=\"acc\">Agent vocal IA</i> pour PME : un standard qui décroche, une personne qui garde la main",
       "h1_en": "<i class=\"acc\">AI voice agent</i> for SMBs: a switchboard that picks up, a person who stays in charge",
-      "lede_fr": "Un agent vocal IA, ou agent téléphonique IA, décroche à votre place, comprend la demande, répond depuis vos sources et passe l'appel à une personne quand il ne sait pas. Page sur devis : le cadrage coûte {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours.",
-      "lede_en": "An AI voice agent, or AI telephone agent, picks up for you, understands the request, answers from your sources and hands the call to a person when it does not know. On quote: scoping costs €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
+      "lede_fr": "Un agent vocal IA, ou agent téléphonique IA, décroche à votre place, comprend la demande, répond depuis vos sources et passe l'appel à une personne quand il ne sait pas. Dès {{prix.pilote}} € HT, sur devis ; le cadrage, facultatif, coûte {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours.",
+      "lede_en": "An AI voice agent, or AI telephone agent, picks up for you, understands the request, answers from your sources and hands the call to a person when it does not know. From €{{prix.pilote.en}} excl. VAT, on quote; scoping is optional and costs €{{prix.sprint.en}} excl. VAT, deducted from the project if signed within 30 days.",
       "badges": [
         {
           "label_fr": "Appels entrants d'abord",
@@ -183,15 +183,15 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Sur devis",
-          "label_fr": "pas de prix d'agent vocal affiché : il dépend du volume d'appels et des outils",
-          "label_en": "no listed voice agent price: it depends on call volume and tools",
+          "value": "{{prix.pilote}} € HT",
+          "label_fr": "prix de départ, sur devis : il dépend du volume d'appels et des outils",
+          "label_en": "starting price, on quote: it depends on call volume and tools",
           "emphasis": true
         },
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
-          "label_en": "10-hour scoping sprint, deducted from the project if signed within 30 days",
+          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": false
         },
         {
@@ -334,8 +334,8 @@
       "kicker_en": "§ How we scope a project",
       "h2_fr": "Du premier appel à l'agent en service",
       "h2_en": "From the first call to the agent in service",
-      "intro_fr": "Aucune durée n'est promise ici : elle dépend du nombre de scénarios d'appel et des outils à connecter, et elle s'écrit au cadrage.",
-      "intro_en": "No duration is promised here: it depends on the number of call scenarios and the tools to connect, and it is written down during scoping.",
+      "intro_fr": "Aucune durée n'est promise ici : elle dépend du nombre de scénarios d'appel et des outils à connecter, et elle s'écrit dans votre devis.",
+      "intro_en": "No duration is promised here: it depends on the number of call scenarios and the tools to connect, and it is written in your quote.",
       "steps": [
         {
           "title_fr": "Audit gratuit",
@@ -348,18 +348,18 @@
         {
           "title_fr": "Sprint de cadrage",
           "title_en": "Scoping sprint",
-          "meta_fr": "10 heures · {{prix.sprint}} € HT",
-          "meta_en": "10 hours · €{{prix.sprint.en}} excl. VAT",
+          "meta_fr": "Facultatif · 10 heures · {{prix.sprint}} € HT",
+          "meta_en": "Optional · 10 hours · €{{prix.sprint.en}} excl. VAT",
           "body_fr": "Scénarios d'appel écrits, règles de passage à une personne, annonce de l'IA et information de l'appelant rédigées, choix de la voix et de la téléphonie avec vous, premier scénario essayé sur des appels de test. Le montant est déduit du projet s'il est signé sous 30 jours.",
           "body_en": "Written call scripts, handover rules, AI disclosure and caller information drafted, voice and telephony chosen with you, first scenario tried on test calls. The amount is deducted from the project if signed within 30 days."
         },
         {
           "title_fr": "Devis",
           "title_en": "Quote",
-          "meta_fr": "{{prix.horaire}} € HT de l'heure",
-          "meta_en": "€{{prix.horaire}} per hour excl. VAT",
-          "body_fr": "Le temps de projet est estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement. Vous validez l'estimation avant chaque sprint.",
-          "body_en": "Project time is estimated with you and delivered with AI: our agents orchestrate the development. You validate the estimate before each sprint."
+          "meta_fr": "Dès {{prix.pilote}} € HT, sur devis",
+          "meta_en": "From €{{prix.pilote.en}} excl. VAT, on quote",
+          "body_fr": "Le devis écrit le prix, le périmètre et le délai. Vous le validez avant le début des travaux.",
+          "body_en": "The quote states the price, the scope and the lead time. You approve it before work starts."
         },
         {
           "title_fr": "Mise en service progressive",
@@ -422,17 +422,17 @@
       "colRatio": "2-3",
       "kicker_fr": "§ Deux façons d'engager",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Prix d'un agent vocal IA : le cadrage, puis un devis",
-      "h2_en": "Price of an AI voice agent: scoping, then a quote",
-      "lede_fr": "Nous ne publions pas de prix d'agent vocal, parce qu'il dépend du volume d'appels, de la téléphonie et des outils branchés. Ce qui est fixe : le sprint de cadrage, déduit du projet signé sous 30 jours.",
-      "lede_en": "We do not publish a voice agent price, because it depends on call volume, telephony and connected tools. What is fixed: the scoping sprint, deducted from the project if signed within 30 days.",
+      "h2_fr": "Prix d'un agent vocal IA : sur devis, cadrage facultatif",
+      "h2_en": "Price of an AI voice agent: on quote, optional scoping",
+      "lede_fr": "Un agent vocal démarre à {{prix.pilote}} € HT, sur devis : le prix dépend du volume d'appels, de la téléphonie et des outils branchés. Ce qui est fixe : le prix du sprint de cadrage, facultatif et déduit du projet signé sous 30 jours.",
+      "lede_en": "A voice agent starts at €{{prix.pilote.en}} excl. VAT, on quote: the price depends on call volume, telephony and connected tools. What is fixed: the price of the scoping sprint, optional and deducted from the project if signed within 30 days.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Scénarios d'appel et règles de passage écrits",
             "Annonce de l'IA et information de l'appelant rédigées",
@@ -456,24 +456,24 @@
         {
           "name_fr": "Agent en service",
           "name_en": "Agent in service",
-          "price": "Sur devis",
-          "period_fr": "estimé avec vous · HT",
-          "period_en": "estimated with you · ex VAT",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "from, on quote · ex VAT",
           "features_fr": [
-            "Temps de projet estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement",
-            "{{prix.horaire}} € HT de l'heure, estimation validée avant chaque sprint",
+            "Prix établi avec vous",
+            "Prix écrit dans le devis, validé avant le début des travaux",
             "Voix et téléphonie facturées par leurs éditeurs, selon votre volume d'appels",
             "Vous gardez les scénarios, les accès et la documentation"
           ],
           "features_en": [
-            "Project time estimated with you and delivered with AI: our agents orchestrate the development",
-            "€{{prix.horaire}} per hour excl. VAT, estimate validated before each sprint",
+            "Price worked out with you",
+            "Price stated in the quote, approved before work starts",
             "Voice and telephony billed by their vendors, based on your call volume",
             "You keep the scripts, the access and the documentation"
           ],
           "cta": {
-            "label_fr": "Cadrer l'agent en service →",
-            "label_en": "Scope the agent in service →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=agent-vocal-ia&intent=suite",
             "variant": "ghost"
           }
@@ -497,9 +497,9 @@
       "items": [
         {
           "q_fr": "Combien coûte un agent vocal IA ?",
-          "a_fr": "Nous ne publions pas de prix d'agent vocal : il dépend du nombre d'appels, de la téléphonie et des outils à connecter. Le point de départ est un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, déduit du projet s'il est signé sous 30 jours. La suite se chiffre sur devis, à {{prix.horaire}} € HT de l'heure, sur une estimation validée avec vous. La voix et la téléphonie sont facturées à part par leurs éditeurs, selon votre volume d'appels.",
+          "a_fr": "Dès {{prix.pilote}} € HT, sur un devis que vous validez avant le début des travaux : le prix dépend du nombre d'appels, de la téléphonie et des outils à connecter. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet s'il est signé sous 30 jours. La voix et la téléphonie sont facturées à part par leurs éditeurs, selon votre volume d'appels.",
           "q_en": "How much does an AI voice agent cost?",
-          "a_en": "We do not publish a price for voice agents: it depends on call volume, telephony and the tools to connect. The starting point is a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if it is signed within 30 days. What follows is quoted, at €{{prix.horaire}} per hour excl. VAT, on an estimate we validate with you. Voice and telephony are billed separately by their vendors, based on your call volume."
+          "a_en": "From €{{prix.pilote.en}} excl. VAT, on a quote you approve before work starts: the price depends on call volume, telephony and the tools to connect. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if it is signed within 30 days. Voice and telephony are billed separately by their vendors, based on your call volume."
         },
         {
           "q_fr": "Faut-il dire à l'appelant qu'il parle à une IA ?",
@@ -515,9 +515,9 @@
         },
         {
           "q_fr": "Peut-on enregistrer les appels ?",
-          "a_fr": "Si vous enregistrez ou écoutez les appels, la CNIL demande d'informer l'appelant au moment de l'appel : objectif, destinataires, droit d'opposition, droit d'accès, par un message en début d'appel complété par un renvoi vers votre site. Elle écarte l'enregistrement déclenché par défaut sur tous les appels quand il sert à prouver un contrat. Nous fixons pendant le cadrage ce qui est gardé et combien de temps.",
+          "a_fr": "Si vous enregistrez ou écoutez les appels, la CNIL demande d'informer l'appelant au moment de l'appel : objectif, destinataires, droit d'opposition, droit d'accès, par un message en début d'appel complété par un renvoi vers votre site. Elle écarte l'enregistrement déclenché par défaut sur tous les appels quand il sert à prouver un contrat. Nous fixons avec vous, avant la mise en service, ce qui est gardé et combien de temps.",
           "q_en": "Can calls be recorded?",
-          "a_en": "If you record or listen to calls, the CNIL asks you to inform the caller at the time of the call: purpose, recipients, right to object, right of access, through a message at the start of the call and a pointer to your website. It rules out recording triggered by default on every call when it serves to prove a contract. During scoping we decide what is kept and for how long."
+          "a_en": "If you record or listen to calls, the CNIL asks you to inform the caller at the time of the call: purpose, recipients, right to object, right of access, through a message at the start of the call and a pointer to your website. It rules out recording triggered by default on every call when it serves to prove a contract. Before going live, we decide with you what is kept and for how long."
         },
         {
           "q_fr": "Un agent vocal remplace-t-il mon standard ?",

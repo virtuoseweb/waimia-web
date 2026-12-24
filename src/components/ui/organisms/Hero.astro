@@ -1,7 +1,7 @@
 ---
 /**
  * @home-only
- * Section · Hero · business-first PME/ETI · FR/EN
+ * Section · Hero · business-first TPE/PME · FR/EN
  *
  * ⚠️ ORGANISM RÉSERVÉ HOME : NE PAS utiliser hors `/` et `/en/`.
  * Pour autres pages, préférer les sections W6 :
@@ -47,7 +47,7 @@ const offers = [
   },
 ];
 const facts = [
-  { label: fr ? 'Pour qui' : 'For whom', items: fr ? 'PME et ETI · 10 à 250 pers.' : 'SMEs · 10 to 250 people' },
+  { label: fr ? 'Pour qui' : 'For whom', items: fr ? "TPE et PME · jusqu'à 250 pers." : 'SMEs · up to 250 people' },
   { label: fr ? 'Méthode' : 'Method', items: fr ? 'Audit · pilote · mesure · transfert' : 'Audit · pilot · measure · handover' },
   { label: fr ? 'Propriété' : 'Ownership', items: fr ? 'Code et workflows transférés' : 'Code and workflows handed over' },
   { label: fr ? 'Contrôle' : 'Control', items: fr ? 'Validation humaine des actions sensibles' : 'Human validation of sensitive actions' },
@@ -70,18 +70,18 @@ const pageTransitionId = Astro.url.pathname
     {/* S97 (décision D32, 3 décembre 2026) : bandeau décoratif « Accueil · FR · Édition
         française · Disponible » retiré. La molécule MastheadRow reste au catalogue. */}
     {/* Headline · S99 (reprend S74) : la requête visée, « agence IA », ouvre le H1 ; cible
-        « PME et ETI » choisie par Simon le 6 décembre 2026. La suite reprend la définition du
+        « TPE et PME » décidée par Simon le 24 décembre 2026 (elle remplace « PME et ETI » du 6). La suite reprend la définition du
         métier (sitemap.ts, mega-menu.ts). Un seul accent terracotta. */}
     <h1 id="hero-heading" class="hero-headline reveal-mask-up" transition:name={`hero-h1-${pageTransitionId}`}>
       {lang === 'fr' ? (
         <>
-          Agence IA pour PME et ETI :<br />
+          Agence IA pour TPE et PME :<br />
           studio de développement<br />
           et cabinet d'<i class="acc">automatisation</i>.
         </>
       ) : (
         <>
-          AI agency for SMEs and mid-sized companies:<br />
+          AI agency for small and mid-size businesses:<br />
           development studio<br />
           and <i class="acc">automation</i> practice.
         </>

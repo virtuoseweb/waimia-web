@@ -35,7 +35,7 @@
     },
     {
       "q": "Combien coûte une prestation SEO ?",
-      "a": "Le référencement continu se vend en pack mensuel, à prix fixe et sans devis. Visibilité, {{prix.web.pack.visibilite}} € HT par mois : 3 pages optimisées et 2 articles par mois, 30 mots-clés suivis, 8 inscriptions annuaires et opportunités par mois. Acquisition ({{prix.web.pack.acquisition}} € HT) ajoute netlinking et publicité, Tout-en-un ({{prix.web.pack.toutenun}} € HT) la gestion des opérations. Engagement de 3 mois, puis résiliable. Le suivi SEO mensuel existe aussi dans la maintenance Boutique et TPE, à {{prix.web.maintenance.boutique}} € HT par mois."
+      "a": "Le référencement continu se vend en pack mensuel, à prix fixe et sans devis. Visibilité, {{prix.web.pack.visibilite}} € HT par mois : 3 pages optimisées et 2 articles par mois, 30 mots-clés suivis, 8 inscriptions annuaires et opportunités par mois. Acquisition ({{prix.web.pack.acquisition}} € HT) ajoute netlinking et publicité, Tout-en-un ({{prix.web.pack.toutenun}} € HT) la gestion des opérations. Engagement de 3 mois, puis résiliable. Le suivi SEO mensuel existe aussi dans la maintenance Boutique, à {{prix.web.maintenance.boutique}} € HT par mois."
     },
     {
       "q": "Faut-il refaire mon site avant de faire du SEO ?",
@@ -65,7 +65,7 @@
     },
     {
       "q": "How much does an SEO engagement cost?",
-      "a": "Ongoing SEO is sold as a monthly pack, at a fixed price with no quote. Visibility, €{{prix.web.pack.visibilite.en}} excl. VAT a month: 3 optimised pages and 2 articles a month, 30 tracked keywords, 8 directory listings and opportunities a month. Acquisition (€{{prix.web.pack.acquisition.en}} excl. VAT) adds link building and advertising, All-in-one (€{{prix.web.pack.toutenun.en}} excl. VAT) adds operations management. 3-month commitment, then cancellable. Monthly SEO monitoring is also part of the Shop and Small business maintenance plan, at €{{prix.web.maintenance.boutique.en}} excl. VAT a month."
+      "a": "Ongoing SEO is sold as a monthly pack, at a fixed price with no quote. Visibility, €{{prix.web.pack.visibilite.en}} excl. VAT a month: 3 optimised pages and 2 articles a month, 30 tracked keywords, 8 directory listings and opportunities a month. Acquisition (€{{prix.web.pack.acquisition.en}} excl. VAT) adds link building and advertising, All-in-one (€{{prix.web.pack.toutenun.en}} excl. VAT) adds operations management. 3-month commitment, then cancellable. Monthly SEO monitoring is also part of the Shop maintenance plan, at €{{prix.web.maintenance.boutique.en}} excl. VAT a month."
     },
     {
       "q": "Do I need to rebuild my site before doing SEO?",
@@ -173,8 +173,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Qu'est-ce que le référencement naturel ?",
+      "kicker_en": "§ What is organic search?",
       "statement_fr": "Le <i class=\"acc\">référencement naturel</i> (SEO) rend vos pages trouvables, et pertinentes, sur les requêtes de vos clients, sans payer le clic. Associé à un contenu utile et au suivi des demandes, il fait de l'inbound marketing : le client vous trouve, au lieu que vous le sollicitiez.",
       "statement_en": "Organic search (<i class=\"acc\">SEO</i>) means making your pages findable and relevant for your customers' queries, without paying for the click. Combined with useful content and request tracking, it forms inbound marketing: the customer finds you, instead of you soliciting them.",
       "pills": [
@@ -441,14 +441,14 @@
           "period_en": "per month · ex VAT",
           "features_fr": [
             "Tout le pack Acquisition",
-            "Maintenance Boutique et TPE, avec suivi SEO mensuel",
+            "Maintenance Boutique, avec suivi SEO mensuel",
             "Publicité et conversion sur les 4 canaux, 4 tests A/B par mois",
             "Gestion des opérations : e-mails, devis, fournisseurs, catalogue, stock, SAV",
             "Jusqu'à 150 demandes et 40 fiches produits par mois"
           ],
           "features_en": [
             "Everything in the Acquisition pack",
-            "Shop and Small business maintenance, with monthly SEO monitoring",
+            "Shop maintenance, with monthly SEO monitoring",
             "Advertising and conversion on all 4 channels, 4 A/B tests a month",
             "Operations management: emails, quotes, suppliers, catalogue, stock, after-sales",
             "Up to 150 requests and 40 product pages a month"
@@ -461,8 +461,8 @@
           }
         }
       ],
-      "footnote_fr": "Chaque pack coûte 14 à 18 % de moins que ses éléments pris séparément. Option netlinking : {{prix.web.option.netlinking}} € HT le lot de 3 liens sponsorisés, marqués rel=\"sponsored\". Sans pack, le suivi SEO mensuel (positions, Search Console, conseils écrits) est inclus dans la maintenance Boutique et TPE à {{prix.web.maintenance.boutique}} € HT par mois. Nous ne promettons aucune position précise. Le budget publicitaire se paie directement aux plateformes.",
-      "footnote_en": "Each pack costs 14 to 18% less than its parts bought separately. Link building option: €{{prix.web.option.netlinking.en}} excl. VAT per batch of 3 sponsored links, marked rel=\"sponsored\". Without a pack, monthly SEO monitoring (rankings, Search Console, written advice) is part of the Shop and Small business maintenance plan at €{{prix.web.maintenance.boutique.en}} excl. VAT a month. We promise no specific ranking. The ad budget is paid directly to the platforms."
+      "footnote_fr": "Chaque pack coûte 14 à 18 % de moins que ses éléments pris séparément. Option netlinking : {{prix.web.option.netlinking}} € HT le lot de 3 liens sponsorisés, marqués rel=\"sponsored\". Sans pack, le suivi SEO mensuel (positions, Search Console, conseils écrits) est inclus dans la maintenance Boutique à {{prix.web.maintenance.boutique}} € HT par mois. Nous ne promettons aucune position précise. Le budget publicitaire se paie directement aux plateformes.",
+      "footnote_en": "Each pack costs 14 to 18% less than its parts bought separately. Link building option: €{{prix.web.option.netlinking.en}} excl. VAT per batch of 3 sponsored links, marked rel=\"sponsored\". Without a pack, monthly SEO monitoring (rankings, Search Console, written advice) is part of the Shop maintenance plan at €{{prix.web.maintenance.boutique.en}} excl. VAT a month. We promise no specific ranking. The ad budget is paid directly to the platforms."
     },
     {
       "type": "testimonial-block",
@@ -506,8 +506,8 @@
         {
           "q_fr": "Combien coûte une prestation SEO ?",
           "q_en": "How much does an SEO engagement cost?",
-          "a_fr": "Le référencement continu se vend en pack mensuel, à prix fixe et sans devis. Visibilité, {{prix.web.pack.visibilite}} € HT par mois : 3 pages optimisées et 2 articles par mois, 30 mots-clés suivis, 8 inscriptions annuaires et opportunités par mois. Acquisition ({{prix.web.pack.acquisition}} € HT) ajoute netlinking et publicité, Tout-en-un ({{prix.web.pack.toutenun}} € HT) la gestion des opérations. Engagement de 3 mois, puis résiliable. Le suivi SEO mensuel existe aussi dans la maintenance Boutique et TPE, à {{prix.web.maintenance.boutique}} € HT par mois.",
-          "a_en": "Ongoing SEO is sold as a monthly pack, at a fixed price with no quote. Visibility, €{{prix.web.pack.visibilite.en}} excl. VAT a month: 3 optimised pages and 2 articles a month, 30 tracked keywords, 8 directory listings and opportunities a month. Acquisition (€{{prix.web.pack.acquisition.en}} excl. VAT) adds link building and advertising, All-in-one (€{{prix.web.pack.toutenun.en}} excl. VAT) adds operations management. 3-month commitment, then cancellable. Monthly SEO monitoring is also part of the Shop and Small business maintenance plan, at €{{prix.web.maintenance.boutique.en}} excl. VAT a month."
+          "a_fr": "Le référencement continu se vend en pack mensuel, à prix fixe et sans devis. Visibilité, {{prix.web.pack.visibilite}} € HT par mois : 3 pages optimisées et 2 articles par mois, 30 mots-clés suivis, 8 inscriptions annuaires et opportunités par mois. Acquisition ({{prix.web.pack.acquisition}} € HT) ajoute netlinking et publicité, Tout-en-un ({{prix.web.pack.toutenun}} € HT) la gestion des opérations. Engagement de 3 mois, puis résiliable. Le suivi SEO mensuel existe aussi dans la maintenance Boutique, à {{prix.web.maintenance.boutique}} € HT par mois.",
+          "a_en": "Ongoing SEO is sold as a monthly pack, at a fixed price with no quote. Visibility, €{{prix.web.pack.visibilite.en}} excl. VAT a month: 3 optimised pages and 2 articles a month, 30 tracked keywords, 8 directory listings and opportunities a month. Acquisition (€{{prix.web.pack.acquisition.en}} excl. VAT) adds link building and advertising, All-in-one (€{{prix.web.pack.toutenun.en}} excl. VAT) adds operations management. 3-month commitment, then cancellable. Monthly SEO monitoring is also part of the Shop maintenance plan, at €{{prix.web.maintenance.boutique.en}} excl. VAT a month."
         },
         {
           "q_fr": "Faut-il refaire mon site avant de faire du SEO ?",

@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-15",
   "updatedAt": "2026-12-23",
   "category": "claude",
+  "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
   "tags": [
     "claude",
@@ -246,8 +247,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "23 décembre 2026"
@@ -738,16 +739,16 @@
           "title_en": "A twenty-case test set",
           "body_fr": "Vingt cas réels, avec la réponse attendue et les cas limites : le seul moyen honnête de comparer Haiku, Sonnet et Opus.",
           "body_en": "Twenty real cases, with the expected answer and edge cases: the only honest way to compare Haiku, Sonnet and Opus.",
-          "meta_fr": "Sprint de cadrage : {{prix.sprint}} € HT pour 10 heures",
-          "meta_en": "€{{prix.sprint.en}} excl. VAT for 10 hours"
+          "meta_fr": "Sprint de cadrage, facultatif : {{prix.sprint}} € HT pour 10 heures",
+          "meta_en": "Optional scoping sprint: €{{prix.sprint.en}} excl. VAT for 10 hours"
         },
         {
           "title_fr": "Choix et réglage de l'effort",
           "title_en": "Choice and effort setting",
           "body_fr": "Un modèle par étape, l'effort réglé, les remises Batch et cache appliquées là où elles servent.",
           "body_en": "One model per step, effort set, Batch and cache discounts applied where they help.",
-          "meta_fr": "{{prix.horaire}} € HT de l'heure",
-          "meta_en": "€{{prix.horaire}} excl. VAT per hour"
+          "meta_fr": "Sur devis",
+          "meta_en": "On quote"
         },
         {
           "title_fr": "Suivi des retraits de modèles",

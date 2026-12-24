@@ -142,7 +142,7 @@ export const session = [
 
 export const fit = {
   yes: [
-    "Votre entreprise compte entre 10 et 250 personnes et des tâches reviennent chaque semaine : saisie, relances, rapprochements, reporting, réponses aux mêmes questions.",
+    "Votre entreprise compte jusqu'à 250 personnes et des tâches reviennent chaque semaine : saisie, relances, rapprochements, reporting, réponses aux mêmes questions.",
     "Vous avez plusieurs idées d'usage de l'IA et vous ne savez pas laquelle traiter en premier.",
     "Vous avez testé ChatGPT, Claude ou Copilot en interne et rien n'est passé en production.",
     "Une personne qui connaît les process au quotidien peut participer aux 45 minutes, pas seulement la direction.",
@@ -160,7 +160,7 @@ export const fit = {
 export const after = [
   {
     title: 'Vous gardez la cartographie',
-    body: "Elle vous est envoyée par e-mail après l'échange, que l'on travaille ensemble ou non. Vous pouvez la confier à votre équipe ou à un autre prestataire : elle est écrite pour ça.",
+    body: "Elle vous est envoyée par e-mail sous trois jours ouvrés, que l'on travaille ensemble ou non. Vous pouvez la confier à votre équipe ou à un autre prestataire : elle est écrite pour ça.",
   },
   {
     title: 'Si un chantier se dégage, un devis',

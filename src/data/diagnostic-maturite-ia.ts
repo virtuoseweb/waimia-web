@@ -202,7 +202,7 @@ export interface DiagLevel {
 /** Proposition d'audit sous le résultat, à l'écran et dans le PDF. */
 export const AUDIT_NEXT = {
   title: 'Passer du niveau au premier chantier',
-  body: "L'audit IA reprend ces réponses et descend au niveau des tâches : 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.",
+  body: "L'audit IA reprend ces réponses et descend au niveau des tâches : 45 minutes en visio, gratuit, avec une cartographie écrite sous trois jours ouvrés.",
 };
 
 export const CONTACT_NEXT = {

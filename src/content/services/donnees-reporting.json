@@ -1,10 +1,10 @@
 {
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Données et pilotage d'activité pour PME · Waimia",
-  "seoTitle_fr": "Reporting PME : tableau de bord fiable en 2 à 6 semaines",
+  "seoTitle_fr": "Reporting PME : tableau de bord fiable, données réunies",
   "title_en": "Data and business steering for SMBs · Waimia",
-  "description_fr": "Reporting PME : vos sources réunies, des indicateurs définis une fois, des chiffres fiables. Sprint de cadrage à {{prix.sprint}} € HT, puis sur devis.",
-  "description_en": "Data and steering for SMBs: your sources gathered, indicators defined once, reliable figures to decide on. Three offers, from €{{prix.sprint.en}} excl. VAT.",
+  "description_fr": "Reporting PME : vos sources réunies, des indicateurs définis une fois, des chiffres fiables. Sur devis, sprint de cadrage facultatif à {{prix.sprint}} € HT.",
+  "description_en": "Data and steering for SMBs: your sources gathered, indicators defined once, reliable figures to decide on. Scoping sprint at €{{prix.sprint.en}} excl. VAT.",
   "slug": "donnees-reporting",
   "publishedAt": "2026-07-13T00:00:00.000Z",
   "updatedAt": "2026-11-11T00:00:00.000Z",
@@ -25,7 +25,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte la mise en place d'un pilotage par les données pour une PME ?",
-      "a": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : vos indicateurs prioritaires, les premières sources branchées, un premier tableau en ligne. Ensuite, chaque source ou indicateur ajouté s'estime en heures avec vous, puis se facture {{prix.horaire}} € HT de l'heure. L'outil de tableaux de bord et la base de données sont ouverts à votre nom."
+      "a": "Le prix est celui du devis, dès {{prix.pilote}} € HT, que vous validez avant que nous commencions. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : vos indicateurs prioritaires, les premières sources branchées, un premier tableau en ligne. Ensuite, chaque source ou indicateur ajouté fait l'objet d'un devis. Par défaut, la base et les tableaux tournent sur nos comptes ; sur demande, sur des comptes à votre nom, au même prix de maintenance."
     },
     {
       "q": "Peut-on automatiser un reporting fait sur Excel ?",
@@ -33,7 +33,7 @@
     },
     {
       "q": "Combien de temps pour mettre en place un tableau de bord ?",
-      "a": "Un premier tableau tient en 2 à 6 semaines sur un périmètre restreint. Deux choses font varier le délai : l'état des données sources, et la rapidité avec laquelle la direction valide les définitions."
+      "a": "Le délai est écrit dans votre devis, pour un premier tableau sur un périmètre restreint. Deux choses le font varier : l'état des données sources, et la rapidité avec laquelle la direction valide les définitions."
     },
     {
       "q": "Quels indicateurs suivre dans une PME ?",
@@ -45,7 +45,7 @@
     },
     {
       "q": "Où sont stockées les données du reporting ?",
-      "a": "Vos données vivent dans une base ouverte à votre nom, chez l'hébergeur que vous choisissez. Nous documentons les données personnelles qu'elle contient et fixons les droits d'accès tableau par tableau."
+      "a": "Vos données vivent dans une base que nous hébergeons, en Europe si vous le demandez, ou sur des comptes ouverts à votre nom. Elles restent les vôtres. Nous documentons les données personnelles qu'elle contient et fixons les droits d'accès tableau par tableau."
     },
     {
       "q": "L'IA peut-elle commenter les chiffres à notre place ?",
@@ -55,7 +55,7 @@
   "faq_en": [
     {
       "q": "How much does setting up data-driven management cost for an SMB?",
-      "a": "The scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: priority indicators, first sources connected, a first dashboard online. Further sources and indicators are estimated in hours then billed €{{prix.horaire}} per hour excl. VAT. The dashboard tool and database hosting are in your name."
+      "a": "The price is the one on the quote, from €{{prix.pilote.en}} excl. VAT, which you approve before we start. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: priority indicators, first sources connected, a first dashboard online. Each source or indicator added afterwards gets a quote. By default, the database and the dashboards run on our accounts; on request, on accounts in your name, at the same maintenance price."
     },
     {
       "q": "Can reporting done in Excel be automated?",
@@ -63,7 +63,7 @@
     },
     {
       "q": "How long does it take to set up a dashboard?",
-      "a": "Usually 2 to 6 weeks for a first dashboard on a narrow scope. It depends on source data quality and on the time management needs to approve definitions."
+      "a": "The timeline is written in your quote, for a first dashboard on a narrow scope. It depends on source data quality and on the time management needs to approve definitions."
     },
     {
       "q": "Which indicators should an SMB track?",
@@ -75,7 +75,7 @@
     },
     {
       "q": "Where is the reporting data stored?",
-      "a": "In a database opened in your name, at the host of your choice. We document the personal data it contains and access rights per dashboard."
+      "a": "In a database we host, in Europe if you ask for it, or on accounts opened in your name. The data stays yours. We document the personal data it contains and access rights per dashboard."
     },
     {
       "q": "Can AI comment on the figures for us?",
@@ -96,7 +96,7 @@
       "kicker_en": "§ Data and steering",
       "h1_fr": "Reporting PME et <i class=\"acc\">pilotage</i> par la donnée, sans tableur refait à la main.",
       "h1_en": "<i class=\"acc\">Steering</i> by data, with no spreadsheet rebuilt by hand.",
-      "lede_fr": "Vos chiffres ne concordent pas d'un outil à l'autre, et la direction attend un export. Nous réunissons les données de votre PME dans une base unique, fixons une définition par indicateur et tenons le reporting à jour. Sprint de cadrage de 10 h à {{prix.sprint}} € HT, audit gratuit.",
+      "lede_fr": "Vos chiffres ne concordent pas d'un outil à l'autre, et la direction attend un export. Nous réunissons les données de votre PME dans une base unique, fixons une définition par indicateur et tenons le reporting à jour. Audit gratuit, sprint de cadrage facultatif de 10 h à {{prix.sprint}} € HT.",
       "lede_en": "Steering by data means reading the same figures, with the same definition, without waiting for an export. We gather the data from your tools into a single base, fix each indicator and keep the tracking up to date.",
       "badges": [
         {
@@ -112,8 +112,8 @@
           "label_en": "Automatic refresh"
         },
         {
-          "label_fr": "Données chez vous",
-          "label_en": "Data on your side"
+          "label_fr": "Vos données restent à vous",
+          "label_en": "Your data stays yours"
         }
       ],
       "cta_primary": {
@@ -137,14 +137,14 @@
       "metrics": [
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, puis {{prix.horaire}} € HT de l'heure",
-          "label_en": "10-hour scoping sprint, then €{{prix.horaire}} per hour excl. VAT",
+          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": true
         },
         {
-          "value": "2 à 6 semaines",
-          "label_fr": "délai habituel pour un premier tableau de bord en ligne",
-          "label_en": "usual lead time for a first dashboard online",
+          "value": "Écrit au devis",
+          "label_fr": "le délai : il dépend de l'état de vos données",
+          "label_en": "the timeline: it depends on the state of your data",
           "emphasis": false
         },
         {
@@ -164,8 +164,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ Qu'est-ce que le pilotage par la donnée ?",
+      "kicker_en": "§ What does steering by data mean?",
       "statement_fr": "Le <i class=\"acc\">pilotage par la donnée</i>, ou business intelligence, se compose de trois pièces. Des connexions récupèrent à intervalle régulier les données de vos logiciels. Une base les stocke, avec une définition unique par indicateur. Un outil de reporting, sous forme de tableaux de bord ou de rapports, lit cette base. Aucun chiffre n'est ressaisi.",
       "statement_en": "<i class=\"acc\">Steering by data</i>, or business intelligence, is a three-part setup: connections that fetch data from your software at regular intervals, a base that stores it with a single definition per indicator, and a reporting tool, as dashboards or reports, that reads that base. No figure is retyped.",
       "pills": [
@@ -217,8 +217,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Pourquoi vos chiffres ne concordent pas</h2>\n<p>Parce que chaque outil compte à sa façon. Le CRM compte un client à la signature, la facturation à la première facture, le tableur du commercial à la poignée de main. Rien de technique là-dedans : personne n'a écrit ce que veulent dire « un client » ou « le chiffre d'affaires du mois ». Notre premier travail est donc un dictionnaire des indicateurs de performance, une définition par indicateur, validée par la direction. Pour chiffrer ensuite ce que le pilotage vous rapporte, notre guide du <a href=\"/ressources/guides/roi-automatisation\">ROI de l'automatisation et de l'IA</a> donne la méthode de calcul.</p>\n<h2>Ce que nous mettons en place</h2>\n<p>Des connexions vers vos sources (CRM, facturation, e-commerce, tableurs, outil métier), le plus souvent avec <a href=\"/services/automatisation-n8n\">n8n</a>. Une base de données qui conserve l'historique. Des tableaux de bord limités à ce qui se décide : cinq à dix indicateurs par destinataire, pas cinquante. Pour les choisir, l'article <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">tableau de bord PME : les données qui comptent</a> fait le tri. Quand un tableur sert encore de source, nous le gardons tant qu'il est fiable, puis nous le remplaçons par une <a href=\"/services/applications-internes\">application métier</a> quand il ne l'est plus. Pour savoir quand c'est le cas, lisez <a href=\"/blog/remplacer-excel-par-une-application\">comment remplacer Excel par une application</a>.</p>\n<p>Une synthèse rédigée par un modèle d'IA, c'est possible : un commentaire hebdomadaire qui signale les écarts. Je ne l'installe pas par défaut. Elle n'a de valeur que si quelqu'un la lit.</p>\n<h2>Un premier tableau en 2 à 6 semaines</h2>\n<p>Un premier tableau de bord est habituellement en ligne en 2 à 6 semaines, sur un périmètre restreint : une fonction, quelques indicateurs. La durée dépend de la qualité des données sources. Des fiches clients en double ou des dates saisies en texte se corrigent avant d'être affichées.</p>\n<h2>Ce que le tableau de bord ne répare pas</h2>\n<p>Un tableau de bord rend visibles des données sources sales, il ne les répare pas : le nettoyage entre dans le projet. Trop d'indicateurs, et personne ne regarde. C'est pourquoi chaque écran a un lecteur nommé et une décision associée, faute de quoi le tableau n'a pas de destinataire. Le cas d'usage <a href=\"/cas-usages/centraliser-donnees\">centraliser ses données</a> montre la démarche de bout en bout.</p>\n<h2>Une déclinaison selon votre besoin</h2>\n<p>La <a href=\"/services/centralisation-donnees\">centralisation des données</a> sert quand elles sont éparpillées entre vos outils. Le tableau de bord de direction et le reporting automatisé sont détaillés plus bas. Si le tableur est devenu la vraie base, regardez aussi les <a href=\"/services/applications-internes\">applications internes</a>.</p>\n<p>Pour savoir quelles sources brancher en premier, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>Why your figures do not match</h2>\n<p>Because each tool counts its own way. The CRM counts a customer at signature, invoicing at the first invoice, the salesperson's spreadsheet at the handshake. The problem is not technical: nobody wrote down what \"a customer\" or \"this month's revenue\" means. The first job is a dictionary of performance indicators: one definition per indicator, approved by management.</p>\n<h2>What we set up</h2>\n<p>Connections to your sources (CRM, invoicing, e-commerce, spreadsheets, business tool), most often with <a href=\"/services/automatisation-n8n\">n8n</a>. A database that keeps history. Dashboards limited to what gets decided: five to ten indicators per reader, not fifty. The article <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">SMB dashboard: the data that matters</a> helps choose. When a spreadsheet still acts as a source, we keep it while it is reliable and replace it with a <a href=\"/services/applications-internes\">business application</a> when it is not. To tell when that is, read <a href=\"/blog/remplacer-excel-par-une-application\">how to replace Excel with an application</a>.</p>\n<p>We can add a summary written by an AI model: a weekly comment flagging deviations. It is useful if someone reads it; we do not install it by default.</p>\n<h2>How long</h2>\n<p>A first dashboard is usually online within 2 to 6 weeks, on a narrow scope: one function, a few indicators. It depends on source data quality. Duplicate customer records or dates typed as text are fixed before being displayed.</p>\n<h2>What can go wrong</h2>\n<p>Dirty source data: a dashboard makes it visible, it does not repair it. Too many indicators: nobody looks. A dashboard with no reader: each screen has a named reader and an associated decision. The approach is detailed in the use case <a href=\"/cas-usages/centraliser-donnees\">centralising your data</a>.</p>\n<h2>One variation, depending on your need</h2>\n<p><a href=\"/services/centralisation-donnees\">Data centralisation</a> is for data scattered across your tools. The management dashboard and automated reporting are covered further down this page. If the spreadsheet has become the real database, see also <a href=\"/services/applications-internes\">internal applications</a>. To understand the problem before choosing, read the use case <a href=\"/cas-usages/centraliser-donnees\">centralise your data</a>.</p>\n<p>To know which sources to connect first, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
+      "html_fr": "<h2>Pourquoi vos chiffres ne concordent pas</h2>\n<p>Parce que chaque outil compte à sa façon. Le CRM compte un client à la signature, la facturation à la première facture, le tableur du commercial à la poignée de main. Rien de technique là-dedans : personne n'a écrit ce que veulent dire « un client » ou « le chiffre d'affaires du mois ». Notre premier travail est donc un dictionnaire des indicateurs de performance, une définition par indicateur, validée par la direction. Pour chiffrer ensuite ce que le pilotage vous rapporte, notre guide du <a href=\"/ressources/guides/roi-automatisation\">ROI de l'automatisation et de l'IA</a> donne la méthode de calcul.</p>\n<h2>Ce que nous mettons en place</h2>\n<p>Des connexions vers vos sources (CRM, facturation, e-commerce, tableurs, outil métier), le plus souvent avec <a href=\"/services/automatisation-n8n\">n8n</a>. Une base de données qui conserve l'historique. Des tableaux de bord limités à ce qui se décide : cinq à dix indicateurs par destinataire, pas cinquante. Pour les choisir, l'article <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">tableau de bord PME : les données qui comptent</a> fait le tri. Quand un tableur sert encore de source, nous le gardons tant qu'il est fiable, puis nous le remplaçons par une <a href=\"/services/applications-internes\">application métier</a> quand il ne l'est plus. Pour savoir quand c'est le cas, lisez <a href=\"/blog/remplacer-excel-par-une-application\">comment remplacer Excel par une application</a>.</p>\n<p>Une synthèse rédigée par un modèle d'IA, c'est possible : un commentaire hebdomadaire qui signale les écarts. Je ne l'installe pas par défaut. Elle n'a de valeur que si quelqu'un la lit.</p>\n<h2>Combien de temps pour un premier tableau</h2>\n<p>Le premier tableau de bord porte sur un périmètre restreint : une fonction, quelques indicateurs. Son délai est écrit dans votre devis et dépend de la qualité des données sources. Des fiches clients en double ou des dates saisies en texte se corrigent avant d'être affichées.</p>\n<h2>Ce que le tableau de bord ne répare pas</h2>\n<p>Un tableau de bord rend visibles des données sources sales, il ne les répare pas : le nettoyage entre dans le projet. Trop d'indicateurs, et personne ne regarde. C'est pourquoi chaque écran a un lecteur nommé et une décision associée, faute de quoi le tableau n'a pas de destinataire. Le cas d'usage <a href=\"/cas-usages/centraliser-donnees\">centraliser ses données</a> montre la démarche de bout en bout.</p>\n<h2>Une déclinaison selon votre besoin</h2>\n<p>La <a href=\"/services/centralisation-donnees\">centralisation des données</a> sert quand elles sont éparpillées entre vos outils. Le tableau de bord de direction et le reporting automatisé sont détaillés plus bas. Si le tableur est devenu la vraie base, regardez aussi les <a href=\"/services/applications-internes\">applications internes</a>.</p>\n<p>Pour savoir quelles sources brancher en premier, commencez par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>.</p>",
+      "html_en": "<h2>Why your figures do not match</h2>\n<p>Because each tool counts its own way. The CRM counts a customer at signature, invoicing at the first invoice, the salesperson's spreadsheet at the handshake. The problem is not technical: nobody wrote down what \"a customer\" or \"this month's revenue\" means. The first job is a dictionary of performance indicators: one definition per indicator, approved by management.</p>\n<h2>What we set up</h2>\n<p>Connections to your sources (CRM, invoicing, e-commerce, spreadsheets, business tool), most often with <a href=\"/services/automatisation-n8n\">n8n</a>. A database that keeps history. Dashboards limited to what gets decided: five to ten indicators per reader, not fifty. The article <a href=\"/blog/tableau-de-bord-pme-quelles-donnees-suivre\">SMB dashboard: the data that matters</a> helps choose. When a spreadsheet still acts as a source, we keep it while it is reliable and replace it with a <a href=\"/services/applications-internes\">business application</a> when it is not. To tell when that is, read <a href=\"/blog/remplacer-excel-par-une-application\">how to replace Excel with an application</a>.</p>\n<p>We can add a summary written by an AI model: a weekly comment flagging deviations. It is useful if someone reads it; we do not install it by default.</p>\n<h2>How long</h2>\n<p>The first dashboard covers a narrow scope: one function, a few indicators. Its timeline is written in your quote and depends on source data quality. Duplicate customer records or dates typed as text are fixed before being displayed.</p>\n<h2>What can go wrong</h2>\n<p>Dirty source data: a dashboard makes it visible, it does not repair it. Too many indicators: nobody looks. A dashboard with no reader: each screen has a named reader and an associated decision. The approach is detailed in the use case <a href=\"/cas-usages/centraliser-donnees\">centralising your data</a>.</p>\n<h2>One variation, depending on your need</h2>\n<p><a href=\"/services/centralisation-donnees\">Data centralisation</a> is for data scattered across your tools. The management dashboard and automated reporting are covered further down this page. If the spreadsheet has become the real database, see also <a href=\"/services/applications-internes\">internal applications</a>. To understand the problem before choosing, read the use case <a href=\"/cas-usages/centraliser-donnees\">centralise your data</a>.</p>\n<p>To know which sources to connect first, start with the <a href=\"/audit-ia-pme\">free AI audit</a>.</p>"
     },
     {
       "type": "editorial-prose",
@@ -297,8 +297,8 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui vous reste à la fin",
       "title_en": "What you keep at the end",
-      "lead_fr": "Les données restent les vôtres, dans une base que vous contrôlez.",
-      "lead_en": "The data stays yours, in a base you control.",
+      "lead_fr": "Les données restent les vôtres, et le système vous est remis avec sa documentation.",
+      "lead_en": "The data stays yours, and the system is handed over with its documentation.",
       "items": [
         {
           "title_fr": "Le dictionnaire des indicateurs",
@@ -311,8 +311,8 @@
         {
           "title_fr": "La base de données",
           "title_en": "The database",
-          "body_fr": "Hébergée sur votre compte, avec l'historique conservé.",
-          "body_en": "Hosted on your account, with history kept.",
+          "body_fr": "Hébergée sur nos comptes, ou sur les vôtres si vous le demandez, avec l'historique conservé.",
+          "body_en": "Hosted on our accounts, or on yours if you ask, with history kept.",
           "format_fr": "DONNÉES",
           "format_en": "DONNÉES"
         },
@@ -367,17 +367,17 @@
       "colRatio": "2-3",
       "kicker_fr": "§ Deux façons d'engager",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Prix : un sprint de cadrage, puis sur devis",
-      "h2_en": "Pricing: a scoping sprint, then a quote",
-      "lede_fr": "Le sprint de cadrage est à prix fixe : vos KPI prioritaires cadrés et un premier tableau de bord en ligne. Le reste se chiffre sur devis : nous estimons ensemble le temps nécessaire, vous le validez, nous l'exécutons en sprints en régie. Vous gardez vos données, vos accès et votre socle.",
-      "lede_en": "We start with a fixed-price scoping sprint: scoping of the priority KPIs and a first dashboard online. What follows is quoted: we estimate the time needed together, validate it, then run it in sprints within the time and materials frame. You keep your data, your access and your base.",
+      "h2_fr": "Prix : sur devis, avec un sprint de cadrage facultatif",
+      "h2_en": "Pricing: on quote, with an optional scoping sprint",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : vos KPI prioritaires cadrés et un premier tableau de bord en ligne. Le projet se chiffre sur devis : nous établissons le prix avec vous, vous le validez, puis nous travaillons par sprints. Vous gardez vos données, vos accès et votre socle.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: priority KPIs scoped and a first dashboard online. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep your data, your access and your base.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage des KPI prioritaires à suivre",
             "Sources branchées et tableau mis en ligne",
@@ -399,33 +399,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps nécessaire estimé ensemble, puis validé",
-            "Exécuté en sprints, facturés en régie",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
             "Nouveaux indicateurs et sources ajoutés",
             "Vous gardez données, accès et socle"
           ],
           "features_en": [
-            "Time needed estimated together, then validated",
-            "Run in sprints, time and materials frame",
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
             "New indicators and sources added",
             "You keep the data, access and base"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=donnees-reporting&intent=suite",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Passé le sprint, la régie coûte {{prix.horaire}} € de l'heure, non dégressif. Aucun abonnement, aucune captivité : à la fin, vos données, vos accès et votre socle vous appartiennent.",
-      "footnote_en": "What follows is billed on a time-and-materials basis at {{prix.horaire}} € an hour, non-degressive. No subscription, no lock-in: at the end, your data, your access and your base are yours."
+      "footnote_fr": "La réalisation est au prix du devis ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Aucun abonnement, aucune captivité : à la fin, vos données, vos accès et votre socle vous appartiennent.",
+      "footnote_en": "The build is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € excl. VAT an hour. No subscription, no lock-in: at the end, your data, your access and your base are yours."
     },
     {
       "type": "eeat-panel",
@@ -456,9 +456,9 @@
       "items": [
         {
           "q_fr": "Combien coûte la mise en place d'un pilotage par les données pour une PME ?",
-          "a_fr": "Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures : vos indicateurs prioritaires, les premières sources branchées, un premier tableau en ligne. Ensuite, chaque source ou indicateur ajouté s'estime en heures avec vous, puis se facture {{prix.horaire}} € HT de l'heure. L'outil de tableaux de bord et la base de données sont ouverts à votre nom.",
+          "a_fr": "Le prix est celui du devis, dès {{prix.pilote}} € HT, que vous validez avant que nous commencions. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : vos indicateurs prioritaires, les premières sources branchées, un premier tableau en ligne. Ensuite, chaque source ou indicateur ajouté fait l'objet d'un devis. Par défaut, la base et les tableaux tournent sur nos comptes ; sur demande, sur des comptes à votre nom, au même prix de maintenance.",
           "q_en": "How much does setting up data-driven management cost for an SMB?",
-          "a_en": "The scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: priority indicators, first sources connected, a first dashboard online. Further sources and indicators are estimated in hours then billed €{{prix.horaire}} per hour excl. VAT. The dashboard tool and database hosting are in your name."
+          "a_en": "The price is the one on the quote, from €{{prix.pilote.en}} excl. VAT, which you approve before we start. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: priority indicators, first sources connected, a first dashboard online. Each source or indicator added afterwards gets a quote. By default, the database and the dashboards run on our accounts; on request, on accounts in your name, at the same maintenance price."
         },
         {
           "q_fr": "Peut-on automatiser un reporting fait sur Excel ?",
@@ -468,9 +468,9 @@
         },
         {
           "q_fr": "Combien de temps pour mettre en place un tableau de bord ?",
-          "a_fr": "Un premier tableau tient en 2 à 6 semaines sur un périmètre restreint. Deux choses font varier le délai : l'état des données sources, et la rapidité avec laquelle la direction valide les définitions.",
+          "a_fr": "Le délai est écrit dans votre devis, pour un premier tableau sur un périmètre restreint. Deux choses le font varier : l'état des données sources, et la rapidité avec laquelle la direction valide les définitions.",
           "q_en": "How long does it take to set up a dashboard?",
-          "a_en": "Usually 2 to 6 weeks for a first dashboard on a narrow scope. It depends on source data quality and on the time management needs to approve definitions."
+          "a_en": "The timeline is written in your quote, for a first dashboard on a narrow scope. It depends on source data quality and on the time management needs to approve definitions."
         },
         {
           "q_fr": "Quels indicateurs suivre dans une PME ?",
@@ -486,9 +486,9 @@
         },
         {
           "q_fr": "Où sont stockées les données du reporting ?",
-          "a_fr": "Vos données vivent dans une base ouverte à votre nom, chez l'hébergeur que vous choisissez. Nous documentons les données personnelles qu'elle contient et fixons les droits d'accès tableau par tableau.",
+          "a_fr": "Vos données vivent dans une base que nous hébergeons, en Europe si vous le demandez, ou sur des comptes ouverts à votre nom. Elles restent les vôtres. Nous documentons les données personnelles qu'elle contient et fixons les droits d'accès tableau par tableau.",
           "q_en": "Where is the reporting data stored?",
-          "a_en": "In a database opened in your name, at the host of your choice. We document the personal data it contains and access rights per dashboard."
+          "a_en": "In a database we host, in Europe if you ask for it, or on accounts opened in your name. The data stays yours. We document the personal data it contains and access rights per dashboard."
         },
         {
           "q_fr": "L'IA peut-elle commenter les chiffres à notre place ?",

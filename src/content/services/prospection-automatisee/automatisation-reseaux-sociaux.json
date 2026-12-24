@@ -132,8 +132,8 @@
     {
       "type": "definition-extract",
       "background": "paper",
-      "kicker_fr": "§ Définition",
-      "kicker_en": "§ Definition",
+      "kicker_fr": "§ En quoi consiste l'automatisation des réseaux sociaux ?",
+      "kicker_en": "§ What does social media automation involve?",
       "statement_fr": "L'<i class=\"acc\">automatisation des réseaux sociaux</i> pour une PME est la chaîne qui mène d'un contenu source à ses publications. Vous écrivez un article ; le post LinkedIn, la légende Instagram et la publication Facebook sont préparés, vous relisez, tout part aux dates choisies. Elle ne remplace ni la décision de ce qu'on dit, ni la relecture, ni la réponse aux personnes.",
       "statement_en": "<i class=\"acc\">Social media automation</i> for an SME means tooling the chain that goes from a source piece (an article, a project, a piece of news) to the posts: adaptation per network, scheduling, moderation and measurement. It replaces neither the decision of what to say, nor the review, nor replying to people."
     },
@@ -319,9 +319,9 @@
       "fig_title_fr": "Réalisation voisine",
       "fig_title_en": "Related work",
       "spec_fr": "Réalisation · données reprises de la fiche publiée",
-      "spec_en": "Work · data taken from the published pages",
-      "h2_fr": "Un chantier où le contenu devient des posts publiés avec l'IA",
-      "h2_en": "Two projects where content is produced and published with AI",
+      "spec_en": "Work · data taken from the published page",
+      "h2_fr": "Un média local dont l'IA prépare une partie du contenu",
+      "h2_en": "A local media site where AI prepares part of the content",
       "case_label_fr": "CAS",
       "case_label_en": "CASE",
       "sector_label_fr": "Secteur · État",
@@ -330,7 +330,7 @@
       "impact_label_en": "What the page says",
       "cases": [
         {
-          "ref": "cases/isabelle-diaz-naturopathe"
+          "ref": "cases/les-carnets-de-montpellier"
         }
       ],
       "all_label_fr": "Voir toutes les réalisations →",
@@ -400,15 +400,15 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix de l'automatisation des réseaux sociaux",
       "h2_en": "Price of social media automation",
-      "lede_fr": "Nous démarrons par un sprint de cadrage à prix fixe : charte éditoriale, calendrier, circuit de relecture et premières déclinaisons planifiées. La suite se cale sur devis.",
-      "lede_en": "We start with a fixed-price scoping sprint: editorial guidelines, calendar, review circuit and first adaptations scheduled. What follows is quoted. You keep the guidelines, calendar, templates and your access.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : charte éditoriale, calendrier, circuit de relecture et premières déclinaisons planifiées. Le projet se cale sur devis.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: editorial guidelines, calendar, review circuit and first adaptations scheduled. The project is quoted. You keep the guidelines, calendar, templates and your access.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Charte éditoriale et formats par réseau",
             "Calendrier et circuit de relecture en place",
@@ -430,33 +430,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps estimé ensemble, puis validé",
-            "Exécuté par sprints, facturés à l'heure",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
             "Réseaux et formats ajoutés sur preuve",
             "Vous gardez la charte, les modèles et les accès"
           ],
           "features_en": [
-            "Time estimated together, then validated",
-            "Run in sprints, time and materials",
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
             "Networks and formats added on proof",
             "You keep the guidelines, templates and access"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=automatisation-reseaux-sociaux&intent=suite",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Chaque réseau ou format ajouté après le sprint est estimé avec vous, validé, puis facturé à {{prix.horaire}} € HT de l'heure.",
-      "footnote_en": "€{{prix.sprint.en}} excl. VAT for 10 hours of scoping, fixed price. Each network or format added afterwards is estimated with you, validated, then billed on a time-and-materials basis at €{{prix.horaire}} excl. VAT per hour. The guidelines, calendar, templates and access are yours."
+      "footnote_fr": "Chaque réseau ou format ajouté ensuite est chiffré avec vous, puis facturé au prix du devis validé.",
+      "footnote_en": "€{{prix.sprint.en}} excl. VAT for 10 hours of scoping: optional, at a fixed price. Each network or format added afterwards is quoted with you, then billed at the price on the approved quote. The guidelines, calendar, templates and access are yours."
     },
     {
       "type": "eeat-panel",

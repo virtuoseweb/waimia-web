@@ -1,11 +1,11 @@
 {
   "title_fr": "Logiciel métier sur mesure : votre process, pas un éditeur",
   "title_en": "Custom business software: your process, not a vendor's",
-  "description_fr": "Logiciel métier sur mesure pour PME : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT déduit du projet signé sous 30 jours. Code remis.",
-  "description_en": "Custom business software for SMEs: free 45-minute audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted if you sign within 30 days. Code handed over.",
+  "description_fr": "Logiciel métier sur mesure pour PME : audit gratuit de 45 minutes, sprint de cadrage facultatif à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours. Code remis.",
+  "description_en": "Custom business software for SMEs: free 45-minute audit, optional scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted if you sign within 30 days. Code handed over.",
   "slug": "logiciel-metier",
   "publishedAt": "2026-12-07T00:00:00.000Z",
-  "updatedAt": "2026-12-07T00:00:00.000Z",
+  "updatedAt": "2026-12-23T00:00:00.000Z",
   "gabarit": "landing",
   "category": "applications",
   "tags": [
@@ -35,8 +35,8 @@
           "label_en": "Source code handed over"
         },
         {
-          "label_fr": "Hébergement à votre nom",
-          "label_en": "Hosting in your name"
+          "label_fr": "Hébergement en Europe possible",
+          "label_en": "Hosting in Europe available"
         },
         {
           "label_fr": "Audit de 45 minutes, sans engagement",
@@ -188,8 +188,8 @@
         }
       ],
       "horizon_years": 5,
-      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours, puis la réalisation sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps que vous validez avant. Le code, la base et la documentation sont à vous.",
-      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days, then the build on quote, at €{{prix.horaire}} excl. VAT per hour, on a time you approve beforehand. The code, the database and the documentation are yours."
+      "offer_fr": "En face : la réalisation au prix du devis, que vous validez avant de commencer. Si le périmètre reste flou, un sprint de cadrage à {{prix.sprint}} € HT l'écrit ; il est déduit du projet signé sous 30 jours. Le code vous est remis avec sa documentation : vous pouvez le confier à un autre développeur.",
+      "offer_en": "Opposite: the build at the price on the quote, which you approve before we start. If the scope is still unclear, a scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if you sign within 30 days. The code is handed over with its documentation: you can give it to another developer."
     },
     {
       "type": "icon-trio",
@@ -212,8 +212,8 @@
           "body_en": "The software connects to your CRM or invoicing through their APIs. No more retyping from one tool to another."
         },
         {
-          "title_fr": "Un outil qui reste à vous",
-          "title_en": "A tool that stays yours",
+          "title_fr": "Un outil que vous pouvez reprendre",
+          "title_en": "A tool you can take over",
           "body_fr": "Code, base de données et documentation vous sont remis. Un autre développeur peut reprendre sans nous.",
           "body_en": "Code, database and documentation are handed over. Another developer can take over without us."
         }
@@ -228,8 +228,8 @@
         {
           "objection_fr": "Un logiciel sur mesure coûte une fortune.",
           "objection_en": "Custom software costs a fortune.",
-          "response_fr": "Le prix suit le temps de projet, pas un forfait gonflé. Le sprint de cadrage est à prix fixe, {{prix.sprint}} € HT. La réalisation se chiffre ensuite à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant que nous commencions. Nos agents orchestrent le développement : vous payez le temps du projet.",
-          "response_en": "The price follows project time, not an inflated flat fee. The scoping sprint is fixed-price, €{{prix.sprint.en}} excl. VAT. The build is then quoted at €{{prix.horaire}} excl. VAT per hour, on a time estimated with you and approved before we start. Our agents orchestrate the development: you pay for project time."
+          "response_fr": "Le prix est celui du devis, et vous le connaissez avant de signer. Une première version en production démarre à {{prix.pilote}} € HT. Le sprint de cadrage, facultatif, est à prix fixe : {{prix.sprint}} € HT. Le développement se fait avec l'IA ; une personne relit et teste.",
+          "response_en": "The price is the one on the quote, and you know it before you sign. A first version in production starts at €{{prix.pilote.en}} excl. VAT. The optional scoping sprint is fixed-price: €{{prix.sprint.en}} excl. VAT. The development is done with AI; a person reviews and tests."
         },
         {
           "objection_fr": "Et si je ne suis pas convaincu après le cadrage ?",
@@ -240,8 +240,8 @@
         {
           "objection_fr": "Je veux un délai avant de signer.",
           "objection_en": "I want a timeline before I sign.",
-          "response_fr": "Vous l'aurez, mais pas avant le périmètre. Nous ne donnons pas de délai type : le délai s'écrit à la fin du sprint, sur un périmètre fixé, et vous le lisez avant de signer.",
-          "response_en": "You will have one, but not before the scope. We give no standard timeline: it is written at the end of the sprint, on a fixed scope, and you read it before signing."
+          "response_fr": "Vous l'aurez, mais pas avant le périmètre. Nous ne donnons pas de délai type : le délai est écrit dans votre devis, sur un périmètre fixé, et vous le lisez avant de signer.",
+          "response_en": "You will have one, but not before the scope. We give no standard timeline: it is written in your quote, on a fixed scope, and you read it before signing."
         }
       ]
     },
@@ -252,10 +252,10 @@
       "columns": "3",
       "kicker_fr": "§ Les prix",
       "kicker_en": "§ The prices",
-      "h2_fr": "Trois façons de commencer, un seul taux horaire",
-      "h2_en": "Three ways to start, one hourly rate",
-      "lede_fr": "Le sprint de cadrage est à prix fixe. La réalisation se chiffre sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps que vous validez avant exécution.",
-      "lede_en": "The scoping sprint is fixed-price. The build is quoted, at €{{prix.horaire}} excl. VAT per hour, on a time you approve before work starts.",
+      "h2_fr": "Trois façons de commencer, au prix du devis",
+      "h2_en": "Three ways to start, at the price on the quote",
+      "lede_fr": "Le sprint de cadrage, à prix fixe, sert quand le périmètre reste flou. La réalisation est au prix du devis, que vous validez avant de commencer.",
+      "lede_en": "The scoping sprint, at a fixed price, helps when the scope is still unclear. The build is at the price on the quote, which you approve before we start.",
       "tiers": [
         {
           "name_fr": "Pilote",
@@ -266,20 +266,20 @@
           "features_fr": [
             "Pour qui : un seul process à sortir du tableur, avec une première version à essayer sur le terrain",
             "Ce qu'on livre : une première version en production, branchée à vos outils, avec accès par rôle et journal des actions",
-            "Délai : écrit à la fin du sprint de cadrage, avant que vous signiez",
-            "Votre protection : périmètre et temps estimé validés avant exécution, code remis",
+            "Délai : écrit dans votre devis, que vous lisez avant de signer",
+            "Votre protection : périmètre et prix validés avant de commencer, code remis",
             "Maintenance en option, dès {{prix.maintenance.p1}} € HT par mois"
           ],
           "features_en": [
             "For whom: a single process to move out of the spreadsheet, with a first version to try in the field",
             "What we deliver: a first version in production, connected to your tools, with role-based access and an action log",
-            "Timeline: written at the end of the scoping sprint, before you sign",
-            "Your protection: scope and estimated time approved before work starts, code handed over",
+            "Timeline: written in your quote, which you read before signing",
+            "Your protection: scope and price approved before we start, code handed over",
             "Optional maintenance, from €{{prix.maintenance.p1}} excl. VAT a month"
           ],
           "cta": {
-            "label_fr": "Cadrer un pilote →",
-            "label_en": "Scope a pilot →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=pilote",
             "variant": "primary"
           },
@@ -289,20 +289,20 @@
           "name_fr": "Système",
           "name_en": "System",
           "price": "Sur devis",
-          "period_fr": "{{prix.horaire}} € HT de l'heure",
-          "period_en": "€{{prix.horaire}} excl. VAT per hour",
+          "period_fr": "estimé avec vous · HT",
+          "period_en": "estimated with you · excl. VAT",
           "features_fr": [
             "Pour qui : plusieurs équipes ou plusieurs process qui doivent partager les mêmes données",
             "Ce qu'on livre : plusieurs modules sur un socle commun, des connexions à vos logiciels, une supervision et un tableau de mesure du temps rendu",
-            "Délai : écrit à la fin du sprint de cadrage, avant que vous signiez",
-            "Votre protection : chaque lot estimé en heures et validé avant d'être construit",
+            "Délai : écrit dans votre devis, que vous lisez avant de signer",
+            "Votre protection : chaque lot chiffré et validé avant d'être construit",
             "Maintenance en option, dès {{prix.maintenance.p1}} € HT par mois"
           ],
           "features_en": [
             "For whom: several teams or several processes that must share the same data",
             "What we deliver: several modules on a shared base, connections to your software, supervision and a dashboard measuring the time given back",
-            "Timeline: written at the end of the scoping sprint, before you sign",
-            "Your protection: each batch estimated in hours and approved before it is built",
+            "Timeline: written in your quote, which you read before signing",
+            "Your protection: each batch priced and approved before it is built",
             "Optional maintenance, from €{{prix.maintenance.p1}} excl. VAT a month"
           ],
           "cta": {
@@ -317,20 +317,20 @@
           "name_fr": "Sur-mesure",
           "name_en": "Fully custom",
           "price": "Sur devis",
-          "period_fr": "{{prix.horaire}} € HT de l'heure",
-          "period_en": "€{{prix.horaire}} excl. VAT per hour",
+          "period_fr": "estimé avec vous · HT",
+          "period_en": "estimated with you · excl. VAT",
           "features_fr": [
             "Pour qui : un besoin qui ne rentre ni dans un pilote ni dans un système, avec un périmètre atypique ou des règles métier particulières",
-            "Ce qu'on livre : le périmètre se fixe au sprint de cadrage, écran par écran, puis la réalisation suit",
-            "Délai : écrit à la fin du sprint de cadrage, avant que vous signiez",
-            "Votre protection : hébergement à votre nom, code, base de données et documentation remis",
+            "Ce qu'on livre : le périmètre s'écrit avec vous, écran par écran, puis la réalisation suit",
+            "Délai : écrit dans votre devis, que vous lisez avant de signer",
+            "Votre protection : code, base de données et documentation remis, comptes à votre nom si vous le demandez",
             "Maintenance en option, dès {{prix.maintenance.p1}} € HT par mois"
           ],
           "features_en": [
             "For whom: a need that fits neither a pilot nor a system, with an unusual scope or specific business rules",
-            "What we deliver: the scope is fixed at the scoping sprint, screen by screen, then the build follows",
-            "Timeline: written at the end of the scoping sprint, before you sign",
-            "Your protection: hosting in your name, code, database and documentation handed over",
+            "What we deliver: the scope is written with you, screen by screen, then the build follows",
+            "Timeline: written in your quote, which you read before signing",
+            "Your protection: code, database and documentation handed over, accounts in your name if you ask",
             "Optional maintenance, from €{{prix.maintenance.p1}} excl. VAT a month"
           ],
           "cta": {
@@ -367,19 +367,19 @@
           "num": "02",
           "label_fr": "Sprint de cadrage",
           "label_en": "Scoping sprint",
-          "meta_fr": "10 h · {{prix.sprint}} € HT",
-          "meta_en": "10 h · €{{prix.sprint.en}} excl. VAT",
-          "body_fr": "On écrit le périmètre de la première version, écran par écran, avec les données à reprendre et les outils à brancher. → Vous lisez le délai et le temps estimé avant de signer.",
-          "body_en": "We write down the scope of the first version, screen by screen, with the data to carry over and the tools to connect. → You read the timeline and the estimated time before signing."
+          "meta_fr": "Facultatif · 10 h · {{prix.sprint}} € HT",
+          "meta_en": "Optional · 10 h · €{{prix.sprint.en}} excl. VAT",
+          "body_fr": "On écrit le périmètre de la première version, écran par écran, avec les données à reprendre et les outils à brancher. → Vous lisez le délai et le prix avant de signer.",
+          "body_en": "We write down the scope of the first version, screen by screen, with the data to carry over and the tools to connect. → You read the timeline and the price before signing."
         },
         {
           "num": "03",
           "label_fr": "Réalisation",
           "label_en": "Build",
-          "meta_fr": "Sur devis, à l'heure",
-          "meta_en": "On quote, hourly",
-          "body_fr": "Chaque lot est estimé en heures et validé par vous avant d'être construit. → Vous obtenez une première version utilisable, en production sur votre hébergement.",
-          "body_en": "Each batch is estimated in hours and approved by you before it is built. → You get a usable first version, in production on your hosting."
+          "meta_fr": "Sur devis",
+          "meta_en": "On quote",
+          "body_fr": "Chaque lot est chiffré et validé par vous avant d'être construit. → Vous obtenez une première version utilisable, en production.",
+          "body_en": "Each batch is priced and approved by you before it is built. → You get a usable first version, in production."
         },
         {
           "num": "04",
@@ -387,8 +387,8 @@
           "label_en": "Handover and what follows",
           "meta_fr": "Sans engagement de durée",
           "meta_en": "No minimum term",
-          "body_fr": "Le code, la base de données et la documentation passent à votre nom. → Vous gardez la main : maintenance au mois si vous la voulez, reprise possible par un autre prestataire.",
-          "body_en": "The code, the database and the documentation pass to your name. → You keep control: monthly maintenance if you want it, another provider can take over."
+          "body_fr": "Le code, la base de données et la documentation vous sont remis. → Vous gardez la main : maintenance au mois si vous la voulez, reprise possible par un autre prestataire.",
+          "body_en": "The code, the database and the documentation are handed over. → You keep control: monthly maintenance if you want it, another provider can take over."
         }
       ]
     },
@@ -445,7 +445,7 @@
           "feature_en": "Code and data",
           "values": [
             "Chez l'éditeur, selon son contrat",
-            "Chez vous : code, base et documentation remis"
+            "Remis : code, base et documentation"
           ]
         },
         {
@@ -470,14 +470,14 @@
         {
           "q_fr": "Combien coûte un logiciel métier sur mesure ?",
           "q_en": "How much does custom business software cost?",
-          "a_fr": "Le prix n'est pas posé à l'avance : il suit le temps de projet. L'audit est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution. Une première version en production démarre à {{prix.pilote}} € HT.",
-          "a_en": "The price is not set in advance: it follows project time. The audit is free. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. The build is then quoted, at €{{prix.horaire}} excl. VAT per hour, on a time estimated with you and approved before work starts. A first version in production starts at €{{prix.pilote.en}} excl. VAT."
+          "a_fr": "Le prix est celui du devis, établi après l'audit gratuit. Une première version en production démarre à {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet si vous signez sous 30 jours. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure.",
+          "a_en": "The price is the one on the quote, drawn up after the free audit. A first version in production starts at €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if you sign within 30 days. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour."
         },
         {
           "q_fr": "En combien de temps ?",
           "q_en": "How long does it take?",
-          "a_fr": "Nous ne donnons pas de délai type : sans périmètre écrit, ce serait une promesse sans appui. Le délai se fixe à la fin du sprint de cadrage, et vous le lisez avant de signer.",
-          "a_en": "We give no standard timeline: without a written scope, it would be a promise with nothing behind it. The timeline is set at the end of the scoping sprint, and you read it before signing."
+          "a_fr": "Nous ne donnons pas de délai type : sans périmètre écrit, ce serait une promesse sans appui. Le délai est écrit dans votre devis, que vous lisez avant de signer.",
+          "a_en": "We give no standard timeline: without a written scope, it would be a promise with nothing behind it. The timeline is written in your quote, which you read before signing."
         },
         {
           "q_fr": "Le sprint de cadrage est-il déduit du projet ?",
@@ -488,8 +488,8 @@
         {
           "q_fr": "Qui garde le code et les données ?",
           "q_en": "Who keeps the code and the data?",
-          "a_fr": "Vous. Le code source, la base de données et la documentation vous sont remis, et l'hébergement est souscrit à votre nom : vous réglez l'hébergeur directement. Un autre développeur peut reprendre le travail sans nous.",
-          "a_en": "You do. The source code, the database and the documentation are handed over, and the hosting is subscribed in your name: you pay the host directly. Another developer can take over without us."
+          "a_fr": "Vous. Le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à un autre développeur, et vos données vous sont rendues avec. Par défaut, le logiciel et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.maintenance.p1}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "You do. The code is handed over with its documentation: you can change it or give it to another developer, and your data comes with it. By default, the software and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from €{{prix.maintenance.p1}} excl. VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         },
         {
           "q_fr": "Quand vaut-il mieux garder un logiciel du marché ?",
@@ -500,8 +500,8 @@
         {
           "q_fr": "Que se passe-t-il après la livraison ?",
           "q_en": "What happens after delivery?",
-          "a_fr": "Le logiciel tourne chez vous. Si vous voulez que nous nous en occupions, la maintenance se prend au mois, dès {{prix.maintenance.p1}} € HT, sans engagement de durée. Les interventions hors forfait coûtent {{prix.horaire}} € HT de l'heure.",
-          "a_en": "The software runs on your side. If you want us to look after it, maintenance is monthly, from €{{prix.maintenance.p1}} excl. VAT, with no minimum term. Interventions outside the plan cost €{{prix.horaire}} excl. VAT per hour."
+          "a_fr": "Si vous voulez que nous nous en occupions, la maintenance se prend au mois, dès {{prix.maintenance.p1}} € HT, sans engagement de durée. Le forfait comprend {{prix.hebergement}} € de frais d'hébergement par mois, assez pour la plupart des projets ; au-delà, vous payez le coût réel, sans marge. Les interventions hors forfait coûtent {{prix.horaire}} € HT de l'heure.",
+          "a_en": "If you want us to look after it, maintenance is monthly, from €{{prix.maintenance.p1}} excl. VAT, with no minimum term. The plan includes €{{prix.hebergement}} of hosting costs a month, enough for most projects; beyond that, you pay the actual cost, with no margin. Interventions outside the plan cost €{{prix.horaire}} excl. VAT per hour."
         }
       ]
     },
@@ -514,28 +514,28 @@
       "h2_en": "What you keep, whatever happens",
       "commitments": [
         {
-          "title_fr": "Le code est à vous",
-          "title_en": "The code is yours",
-          "body_fr": "Le dépôt avec son historique complet, la base de données et la documentation vous sont remis.",
-          "body_en": "The repository with its full history, the database and the documentation are handed over."
+          "title_fr": "Le code vous est remis",
+          "title_en": "The code is handed over",
+          "body_fr": "Avec son historique complet, la base de données et la documentation. Vous pouvez le modifier ou le confier à quelqu'un d'autre.",
+          "body_en": "With its full history, the database and the documentation. You can change it or give it to someone else."
         },
         {
-          "title_fr": "Un cadrage à prix fixe",
-          "title_en": "A fixed-price scoping",
-          "body_fr": "Le sprint coûte {{prix.sprint}} € HT, déduit du projet signé sous 30 jours. La réalisation est estimée en heures et validée par vous avant exécution.",
-          "body_en": "The sprint costs €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days. The build is estimated in hours and approved by you before work starts."
+          "title_fr": "Un cadrage facultatif, à prix fixe",
+          "title_en": "Optional scoping, at a fixed price",
+          "body_fr": "Le sprint coûte {{prix.sprint}} € HT, déduit du projet signé sous 30 jours. La réalisation est au prix du devis, que vous validez avant de commencer.",
+          "body_en": "The sprint costs €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days. The build is at the price on the quote, which you approve before we start."
         },
         {
           "title_fr": "Un délai écrit avant la signature",
           "title_en": "A timeline in writing before you sign",
-          "body_fr": "Le délai de la réalisation s'écrit à la fin du sprint, sur un périmètre fixé.",
-          "body_en": "The build timeline is written at the end of the sprint, on a fixed scope."
+          "body_fr": "Le délai de la réalisation est écrit dans votre devis, sur un périmètre fixé.",
+          "body_en": "The build timeline is written in your quote, on a fixed scope."
         },
         {
-          "title_fr": "Un hébergement à votre nom",
-          "title_en": "Hosting in your name",
-          "body_fr": "L'application tourne sur vos comptes : vous réglez l'hébergeur directement, sans intermédiaire.",
-          "body_en": "The application runs on your accounts: you pay the host directly, with no middleman."
+          "title_fr": "L'hébergement sans marge",
+          "title_en": "Hosting with no margin",
+          "body_fr": "L'application tourne sur nos comptes, ou sur les vôtres si vous le demandez. Au-delà des frais compris dans la maintenance, vous payez le coût réel.",
+          "body_en": "The application runs on our accounts, or on yours if you ask. Beyond the costs included in maintenance, you pay the actual cost."
         }
       ]
     },
