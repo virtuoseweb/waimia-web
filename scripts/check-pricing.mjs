@@ -64,7 +64,7 @@ const OPTION_TABLES = ['src/data/pages/tarifs-marketing-digital.json', 'src/cont
 const SP = '[ \\u00a0\\u202f]';
 // Jetons, montants et formules de l'ancienne grille par taille d'entreprise.
 const OLD_TOKEN = /prix\.web\.(?:waas\.)?(?:solo|tpe|pme)\b/g;
-const OLD_AMOUNT = new RegExp(`(?<![\\d.,])[12347][ \\u00a0\\u202f,.]?900(?!\\d)`, 'g');
+const OLD_AMOUNT = new RegExp(`(?<![\\d.,])(?:[12347]|16)[ \\u00a0\\u202f,.]?900(?!\\d)`, 'g');
 const BY_SIZE = new RegExp(
   `(?:selon|suit)${SP}(?:la|votre)${SP}taille(?!${SP}du${SP})|grille${SP}par${SP}taille|taille${SP}de${SP}votre${SP}structure|(?:1${SP}à${SP}2|3${SP}à${SP}10|plus${SP}de${SP}10|une${SP}à${SP}deux|trois${SP}à${SP}dix)${SP}personnes|by${SP}(?:company${SP})?size\\b|size${SP}of${SP}your${SP}(?:business|organisation)|(?:1${SP}to${SP}2|3${SP}to${SP}10|more${SP}than${SP}10|one${SP}or${SP}two|three${SP}to${SP}ten)${SP}people`,
   'gi',

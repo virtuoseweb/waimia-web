@@ -52,7 +52,7 @@
     },
     {
       "q": "Combien de temps et combien ça coûte ?",
-      "a": "Nous fixons le délai à l'audit gratuit de 45 minutes en visio, une fois le périmètre connu. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.boutique}} € HT pour une boutique WooCommerce avec Stripe jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait. L'hébergement et le nom de domaine sont à votre nom."
+      "a": "Nous fixons le délai à l'audit gratuit de 45 minutes en visio, une fois le périmètre connu. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.boutique}} € HT pour une boutique WooCommerce avec Stripe jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait. Le nom de domaine est à votre nom ; l'hébergement aussi, si vous le demandez, et nous le gérons au même prix."
     }
   ],
   "faq_en": [
@@ -82,7 +82,7 @@
     },
     {
       "q": "How long and how much?",
-      "a": "The timeline is set during the free 45-minute audit by video call, once the scope is known. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.boutique.en}} for a WooCommerce shop with Stripe up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt. Hosting and domain are in your name."
+      "a": "The timeline is set during the free 45-minute audit by video call, once the scope is known. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.boutique.en}} for a WooCommerce shop with Stripe up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt. The domain is in your name; so is the hosting, if you ask, and we manage it at the same price."
     }
   ],
   "sections": [
@@ -157,8 +157,8 @@
         },
         {
           "value": "À votre nom",
-          "label_fr": "site, base de données, hébergement et accès",
-          "label_en": "site, database, hosting and access",
+          "label_fr": "le nom de domaine ; l'hébergement aussi, si vous le demandez",
+          "label_en": "the domain name; the hosting too, if you ask",
           "emphasis": false
         }
       ]
@@ -333,8 +333,8 @@
         {
           "title_fr": "Le site WordPress",
           "title_en": "The WordPress site",
-          "body_fr": "Créé, repris ou refondu dans le mode choisi, déployé sur un hébergement à votre nom.",
-          "body_en": "Built, taken over or rebuilt in the chosen mode, deployed on hosting in your name.",
+          "body_fr": "Créé, repris ou refondu dans le mode choisi, déployé sur un hébergement que nous gérons, à votre nom si vous le demandez.",
+          "body_en": "Built, taken over or rebuilt in the chosen mode, deployed on hosting that we manage, in your name if you ask.",
           "format_fr": "SITE",
           "format_en": "SITE"
         },
@@ -667,9 +667,9 @@
         },
         {
           "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Nous fixons le délai à l'audit gratuit de 45 minutes en visio, une fois le périmètre connu. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.boutique}} € HT pour une boutique WooCommerce avec Stripe jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait. L'hébergement et le nom de domaine sont à votre nom.",
+          "a_fr": "Nous fixons le délai à l'audit gratuit de 45 minutes en visio, une fois le périmètre connu. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.boutique}} € HT pour une boutique WooCommerce avec Stripe jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait. Le nom de domaine est à votre nom ; l'hébergement aussi, si vous le demandez, et nous le gérons au même prix.",
           "q_en": "How long and how much?",
-          "a_en": "The timeline is set during the free 45-minute audit by video call, once the scope is known. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.boutique.en}} for a WooCommerce shop with Stripe up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt. Hosting and domain are in your name."
+          "a_en": "The timeline is set during the free 45-minute audit by video call, once the scope is known. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.boutique.en}} for a WooCommerce shop with Stripe up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt. The domain is in your name; so is the hosting, if you ask, and we manage it at the same price."
         }
       ]
     },
