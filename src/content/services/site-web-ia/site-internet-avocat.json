@@ -1,0 +1,562 @@
+{
+  "$schema": "../../../schemas/generated/services.page.schema.json",
+  "title_fr": "Création de site internet pour avocat · Waimia",
+  "seoTitle_fr": "Création de site internet pour avocat : prix, règles, SEO",
+  "title_en": "Website design for lawyers · Waimia",
+  "seoTitle_en": "Website design for lawyers in France: price, rules, SEO",
+  "description_fr": "Création de site internet pour avocat : cinq pages, dès {{prix.web.solo.site}} € HT. Ce que le RIN permet d'écrire, ce qu'il interdit, et le sort des messages reçus.",
+  "description_en": "Website design for lawyers in France: five pages, from €{{prix.web.solo.site.en}} excl. VAT. What the bar's rules allow, what they forbid, and what happens to messages.",
+  "slug": "site-internet-avocat",
+  "publishedAt": "2026-12-24T00:00:00.000Z",
+  "updatedAt": "2026-12-24T00:00:00.000Z",
+  "category": "web",
+  "tags": [
+    "creation-site-internet-avocat",
+    "site-internet-avocat",
+    "seo-avocat",
+    "agence-web-avocat",
+    "communication-avocat-rin"
+  ],
+  "sources": [
+    {
+      "name": "Conseil national des barreaux, Règlement intérieur national de la profession d'avocat, version consolidée au 5 novembre 2026 (articles 2, 4, 10 et 11), lu le 24 décembre 2026",
+      "url": "https://cnb.avocat.fr/medias/rinconsolide-final---maj-05112026-6aee010904c353.80943467.pdf",
+      "type": "state",
+      "publishedAt": "2026-11-05"
+    },
+    {
+      "name": "Conseil national des barreaux, Vade-mecum de la communication des avocats, 3e édition, octobre 2023 (avis de la commission Règles et usages), lu le 24 décembre 2026",
+      "url": "https://cnb.avocat.fr/medias/cnb-vademecum-communication-des-avocats-2023-68f7815619c912.87094910.pdf",
+      "type": "state",
+      "publishedAt": "2023-10-01"
+    },
+    {
+      "name": "Légifrance, code de commerce, article L444-4 (affichage des tarifs des avocats sur leur site internet), version en vigueur depuis le 22 novembre 2023, lue le 24 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048445170",
+      "type": "state",
+      "publishedAt": "2023-11-22"
+    },
+    {
+      "name": "Service Public Entreprendre, Médiation des litiges de la consommation (vérifié le 16 octobre 2026), lu le 24 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33338",
+      "type": "state",
+      "publishedAt": "2026-10-16"
+    }
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Création de site internet pour avocat et cabinet d'avocats",
+    "priceRange": "{{prix.web.solo.site}} €",
+    "priceMin": 1900
+  },
+  "faq_fr": [
+    {
+      "q": "Puis-je rappeler quelqu'un qui a rempli mon formulaire ?",
+      "a": "Oui. Le CNB décrit la sollicitation comme une offre faite à qui ne vous a rien demandé. Celui qui remplit votre formulaire vous a écrit : appelez le numéro qu'il a laissé."
+    },
+    {
+      "q": "Publicité, SEO, liens sponsorisés : un avocat y a-t-il droit ?",
+      "a": "Oui aux trois, si l'information est sincère et l'activité bien la vôtre (RIN, 10.3 ; avis 2012-032). Toute publicité se communique sans délai au conseil de l'Ordre ; un article qui explique l'état du droit, non. À une agence de SEO pour avocats, demandez combien d'appels viennent du site, et de quelles pages."
+    },
+    {
+      "q": "Un client m'a laissé un avis sur Google. Que répondre ?",
+      "a": "Rien qui confirme qu'il a été votre client : le secret couvre le nom des clients (RIN, 2.2). Répondez d'une phrase neutre, sans un mot du dossier, même si l'avis est injuste."
+    },
+    {
+      "q": "Mon nom de domaine ne contient pas mon nom. Dois-je en changer ?",
+      "a": "Oui. L'article 10.5 veut le nom de l'avocat ou du cabinet. La cour d'appel de Paris a jugé en 2014 qu'un usage ancien ne donne aucun droit. Le changement se prépare, pour que Google suive. Demandez à votre Ordre combien de temps l'ancienne adresse peut encore renvoyer vers la nouvelle."
+    },
+    {
+      "q": "Mes dossiers viennent du bouche-à-oreille. À quoi me sert un site ?",
+      "a": "À confirmer ce qu'on a dit de vous. La personne à qui un confrère donne votre nom le tape dans Google avant d'appeler."
+    },
+    {
+      "q": "Combien de temps avant la mise en ligne ?",
+      "a": "Vos textes en décident plus que notre travail ; le délai se fixe à l'audit. Ajoutez le temps de réponse de votre Ordre. Repère : le site d'Amploi, formulaires et CRM (le fichier clients) compris, a été livré en six semaines."
+    },
+    {
+      "q": "Qui tient le site ensuite, et si nous nous séparons ?",
+      "a": "Nous, pour {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, deux petites modifications et {{prix.hebergement}} € d'hébergement. La maintenance s'arrête quand vous voulez. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "May I call back someone who filled in my form?",
+      "a": "Yes. The CNB describes solicitation as an offer made to someone who asked you for nothing. The person who fills in your form has written to you: call the number they left."
+    },
+    {
+      "q": "Advertising, SEO, sponsored links: is a lawyer allowed to use them?",
+      "a": "Yes to all three, if the information is sincere and the activity really is yours (RIN, 10.3; opinion 2012-032). Any advertising is reported to the bar council without delay; an article explaining the state of the law is not. Ask any SEO agency working for lawyers how many calls come from the website, and from which pages."
+    },
+    {
+      "q": "A client left me a review on Google. What should I reply?",
+      "a": "Nothing that confirms they were your client: secrecy covers clients' names (RIN, 2.2). Reply with one neutral sentence and not a word about the case, even if the review is unfair."
+    },
+    {
+      "q": "My domain name does not contain my name. Do I have to change it?",
+      "a": "Yes. Article 10.5 requires the name of the lawyer or the firm. The Paris court of appeal ruled in 2014 that long use gives no right. The change needs preparing, so that Google follows. Ask your bar how long the old address may still redirect to the new one."
+    },
+    {
+      "q": "My cases come by word of mouth. What use is a website to me?",
+      "a": "To confirm what was said about you. The person to whom a colleague gives your name types it into Google before calling."
+    },
+    {
+      "q": "How long before the website goes live?",
+      "a": "Your texts decide more than our work does; the timeline is set at the audit. Add the time your bar takes to answer. A reference point: the Amploi website, including forms and CRM (the customer file), was delivered in six weeks."
+    },
+    {
+      "q": "Who looks after the website afterwards, and what if we part ways?",
+      "a": "We do, for €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, two small changes and €{{prix.hebergement}} of hosting. Maintenance stops whenever you like. You can take the code, change it and hand it to someone else."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/support-sav-v3-pupitre-paper.webp",
+        "alt_fr": "Illustration : une personne relit une longue feuille posée sur un pupitre, à côté d'une lourde porte fermée par un cadenas",
+        "alt_en": "Illustration: a person reads through a long sheet on a lectern, next to a heavy padlocked door",
+        "side": "right"
+      },
+      "kicker_fr": "§ Site internet d'avocat",
+      "kicker_en": "§ Website for lawyers",
+      "h1_fr": "Création de <i class=\"acc\">site internet</i> pour avocat, dans les règles de la profession",
+      "h1_en": "<i class=\"acc\">Website design</i> for lawyers, within the rules of the profession",
+      "lede_fr": "L'assignation est arrivée ce matin. Ce soir, celui qui l'a reçue lit des sites d'avocats jusqu'à minuit. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit le vôtre : cinq pages, dès {{prix.web.solo.site}} € HT.",
+      "lede_en": "The summons arrived this morning. Tonight, the person who received it reads lawyers' websites until midnight. Our <a href=\"/services/site-web-ia\">web agency</a> builds yours: five pages, from €{{prix.web.solo.site.en}} excl. VAT.",
+      "badges": [
+        {
+          "label_fr": "Prix fixe, sans devis",
+          "label_en": "Fixed price, no quote needed"
+        },
+        {
+          "label_fr": "Comptes au nom du cabinet",
+          "label_en": "Accounts in the firm's name"
+        },
+        {
+          "label_fr": "Relance par e-mail seulement",
+          "label_en": "Follow-up by email only"
+        },
+        {
+          "label_fr": "Référencement en option",
+          "label_en": "Search visibility as an option"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme#site-web-logiciel",
+        "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon Beros, ingénieur en systèmes IA",
+        "line_fr": "Appel direct avec Simon, sans commercial. 45 minutes en visio, puis, par écrit, ce qu'il faut corriger ou créer.",
+        "line_en": "A direct call with Simon, no salesperson. 45 minutes by video call, then, in writing, what to fix or to create."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Combien coûte un site internet d'avocat, et que peut-il dire ?",
+      "question_en": "How much does a lawyer's website cost, and what may it say?",
+      "answer_fr": "La création d'un site internet pour avocat coûte {{prix.web.solo.site}} € HT chez Waimia, à prix fixe : cinq pages, pour une structure d'une à deux personnes. Le site donne votre barreau, trois domaines dominants au plus et le calcul de vos honoraires. Le RIN, règlement intérieur national, interdit de se comparer, de citer un client ou de se dire spécialiste sans certificat.",
+      "answer_en": "At Waimia, a lawyer's website costs €{{prix.web.solo.site.en}} excl. VAT, at a fixed price: five pages, for a business of one or two people. The website states your bar, three main practice areas at most and how you calculate your fees. The RIN, the French bar's national rules, forbids comparing yourself, naming a client or calling yourself a specialist without a certificate."
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ At a glance",
+      "metrics": [
+        {
+          "value": "{{prix.web.solo.site}} €",
+          "label_fr": "HT : cinq pages, pour une structure d'une à deux personnes",
+          "label_en": "excl. VAT: five pages, for a business of one or two people",
+          "emphasis": true
+        },
+        {
+          "value": "+ {{prix.web.extra.page}} €",
+          "label_fr": "HT la page de plus, pour un associé ou un domaine",
+          "label_en": "excl. VAT per extra page, for a partner or a practice area",
+          "emphasis": false
+        },
+        {
+          "value": "10.5",
+          "label_fr": "l'article du RIN à connaître : un site neuf ou refait se déclare à l'Ordre, sans délai",
+          "label_en": "the RIN article to know: a new or rebuilt website is reported to the bar without delay",
+          "emphasis": false
+        },
+        {
+          "value": "45 min",
+          "label_fr": "d'audit gratuit en visio, votre site actuel sous les yeux",
+          "label_en": "for the free audit by video call, with your current website on screen",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2>Ce que le site d'un avocat peut dire, et ce qu'il ne peut pas</h2>\n<p>La publicité est permise, si elle est sincère. Les huit points du tableau viennent <a href=\"https://cnb.avocat.fr/medias/rinconsolide-final---maj-05112026-6aee010904c353.80943467.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">du RIN</a> et <a href=\"https://cnb.avocat.fr/medias/cnb-vademecum-communication-des-avocats-2023-68f7815619c912.87094910.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">des avis</a> du Conseil national des barreaux, le CNB.</p>\n<table><thead><tr><th>Sujet</th><th>Votre site peut</th><th>Il ne peut pas</th><th>La règle</th></tr></thead><tbody>\n<tr><td>Nom de domaine</td><td>votrenom-avocat.fr, nomducabinet-avocats.fr</td><td>avocat-divorce.com, avocat-votreville.com</td><td>RIN, 10.5</td></tr>\n<tr><td>Domaines d'activité</td><td>Trois domaines dominants, que vous pratiquez vraiment</td><td>Un quatrième domaine dit dominant, ou celui que vous aimeriez développer</td><td>RIN, 10.2</td></tr>\n<tr><td>Le mot « spécialiste »</td><td>L'écrire, avec le signe du CNB, si vous avez le certificat</td><td>« Spécialisé en » sans certificat ; « expert » non plus</td><td>RIN, 10.2 ; avis 2023-017</td></tr>\n<tr><td>Vos confrères</td><td>Dire comment vous travaillez, et dans quelles langues</td><td>« Le premier cabinet de la ville », « moins cher qu'ailleurs »</td><td>RIN, 10.2</td></tr>\n<tr><td>Vos clients</td><td>Décrire des situations où personne n'est reconnaissable</td><td>Citer un client, même avec son accord</td><td>RIN, 2.2 ; avis 2013-023</td></tr>\n<tr><td>Les avis</td><td>Montrer vos publications et vos enseignements</td><td>Publier des commentaires élogieux de clients, ou y renvoyer par un lien</td><td>Avis 2015-019</td></tr>\n<tr><td>Vos honoraires</td><td>Expliquer votre calcul, la convention écrite, le recours au bâtonnier</td><td>« Vous ne payez que si vous gagnez »</td><td>RIN, 11.1 à 11.3</td></tr>\n<tr><td>La relance</td><td>Un e-mail, qui dit comment se calculent vos honoraires</td><td>Un SMS, un appel ou une visite à qui n'a rien demandé</td><td>RIN, 10.3</td></tr>\n</tbody></table>\n<p>Aucun encart publicitaire, sauf ceux de la profession (RIN, 10.5). Des particuliers parmi vos clients ? Nommez aussi le <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33338\" rel=\"noopener noreferrer\" target=\"_blank\">médiateur de la consommation</a>, avec son adresse.</p>\n<p>Un doute sur une phrase ? Votre Ordre tranche. Mieux vaut le lui demander avant qu'un confrère ne le fasse.</p>",
+      "html_en": "<h2>What a lawyer's website may say, and what it may not</h2>\n<p>Advertising is allowed, as long as it is sincere. The eight points in the table come from <a href=\"https://cnb.avocat.fr/medias/rinconsolide-final---maj-05112026-6aee010904c353.80943467.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">the RIN</a> and from <a href=\"https://cnb.avocat.fr/medias/cnb-vademecum-communication-des-avocats-2023-68f7815619c912.87094910.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">the opinions</a> of the CNB, the French national bar council (in French).</p>\n<table><thead><tr><th>Subject</th><th>Your website may</th><th>It may not</th><th>The rule</th></tr></thead><tbody>\n<tr><td>Domain name</td><td>yourname-avocat.fr, firmname-avocats.fr</td><td>avocat-divorce.com, avocat-yourtown.com</td><td>RIN, 10.5</td></tr>\n<tr><td>Practice areas</td><td>Three main areas, which you really practise</td><td>A fourth “main” area, or the one you would like to develop</td><td>RIN, 10.2</td></tr>\n<tr><td>The word “specialist”</td><td>Use it, with the CNB emblem, if you hold the certificate</td><td>“Specialised in” without a certificate; nor “expert”</td><td>RIN, 10.2; opinion 2023-017</td></tr>\n<tr><td>Other lawyers</td><td>Say how you work, and in which languages</td><td>“The leading firm in town”, “cheaper than elsewhere”</td><td>RIN, 10.2</td></tr>\n<tr><td>Your clients</td><td>Describe situations in which nobody is recognisable</td><td>Name a client, even with their consent</td><td>RIN, 2.2; opinion 2013-023</td></tr>\n<tr><td>Reviews</td><td>Show your publications and your teaching</td><td>Publish clients' flattering comments, or link to them</td><td>Opinion 2015-019</td></tr>\n<tr><td>Your fees</td><td>Explain your calculation, the written agreement, the appeal to the head of the bar</td><td>“No win, no fee”</td><td>RIN, 11.1 to 11.3</td></tr>\n<tr><td>Follow-up</td><td>An email that says how your fees are calculated</td><td>A text message, a call or a visit to someone who asked for nothing</td><td>RIN, 10.3</td></tr>\n</tbody></table>\n<p>No advertising banner, except those of the profession (RIN, 10.5). Are some of your clients private individuals? Name the <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33338\" rel=\"noopener noreferrer\" target=\"_blank\">consumer ombudsman</a> too, with their address.</p>\n<p>Unsure about a sentence? Your bar decides. Better to ask before another lawyer does.</p>"
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper",
+      "kicker_fr": "§ Les cinq pages",
+      "kicker_en": "§ The five pages",
+      "title_fr": "Cinq pages : ce qu'un futur client lit avant de vous appeler",
+      "title_en": "Five pages: what a future client reads before calling you",
+      "lead_fr": "Votre barreau, votre structure, votre adresse et votre téléphone figurent sur chacune.",
+      "lead_en": "Your bar, your firm, your address and your phone number appear on each of them.",
+      "items": [
+        {
+          "title_fr": "L'accueil",
+          "title_en": "Home",
+          "body_fr": "Vos domaines, votre ville, un numéro. Celui qui vient de recevoir une assignation lit peu : ces lignes tiennent sur le premier écran de son téléphone.",
+          "body_en": "Your practice areas, your town, a number. Someone who has just received a summons reads little: these lines fit on the first screen of their phone.",
+          "format_fr": "PREMIER ÉCRAN",
+          "format_en": "FIRST SCREEN"
+        },
+        {
+          "title_fr": "Vos domaines d'activité",
+          "title_en": "Your practice areas",
+          "body_fr": "Pour chacun : quand consulter, quel délai court, quels papiers apporter. Le droit expliqué, sans jamais annoncer une issue.",
+          "body_en": "For each one: when to see a lawyer, which deadline is running, which papers to bring. The law explained, without ever predicting an outcome.",
+          "format_fr": "LE DROIT",
+          "format_en": "THE LAW"
+        },
+        {
+          "title_fr": "Le cabinet",
+          "title_en": "The firm",
+          "body_fr": "Votre parcours, votre année de serment, vos langues. Si vous exercez seul, le site le dit : le CNB le demande.",
+          "body_en": "Your background, the year you were sworn in, your languages. If you practise alone, the website says so: the CNB asks for it.",
+          "format_fr": "QUI VOUS ÊTES",
+          "format_en": "WHO YOU ARE"
+        },
+        {
+          "title_fr": "Les honoraires",
+          "title_en": "Fees",
+          "body_fr": "Votre calcul, dit avant qu'on le demande. Pour les saisies immobilières, partages, licitations et sûretés judiciaires, la loi impose d'y afficher vos tarifs (code de commerce, L444-4).",
+          "body_en": "Your calculation, stated before anyone asks. For property seizures, partitions, court-ordered sales and judicial securities, French law requires you to display your rates there (Commercial Code, L444-4).",
+          "format_fr": "SANS SURPRISE",
+          "format_en": "NO SURPRISES"
+        },
+        {
+          "title_fr": "Le contact",
+          "title_en": "Contact",
+          "body_fr": "Quatre champs, aucune pièce jointe. Sous le bouton, une mention dit qui lit le message et combien de temps il est gardé.",
+          "body_en": "Four fields, no attachments. Under the button, a notice says who reads the message and how long it is kept.",
+          "format_fr": "FORMULAIRE",
+          "format_en": "FORM"
+        },
+        {
+          "title_fr": "Ce que vous écrivez",
+          "title_en": "What you write",
+          "body_fr": "Vos textes, et surtout vos mentions légales : le CNB recommande aux avocats de les rédiger eux-mêmes. Nous vous signalons les phrases à montrer à votre Ordre.",
+          "body_en": "Your texts, and above all your legal notice: the CNB recommends that lawyers draft their own. We point out the sentences to show your bar.",
+          "format_fr": "DE VOTRE CÔTÉ",
+          "format_en": "ON YOUR SIDE"
+        }
+      ]
+    },
+    {
+      "type": "case-split",
+      "kicker_fr": "§ Un site livré, dans un autre métier",
+      "kicker_en": "§ A delivered website, in another field",
+      "title_fr": "Createca, à Bordeaux : l'ancien site s'affichait « Non sécurisé »",
+      "title_en": "Createca, in Bordeaux: the old website was flagged “Not secure”",
+      "body_fr": "Aucun cabinet d'avocats parmi nos sites livrés, à ce jour : d'où le tableau plus haut, et la lecture par votre Ordre avant l'ouverture. Ce site-ci présente un organisme de formation.",
+      "body_en": "No law firm among the websites we have delivered so far: hence the table above, and a review by your bar before the website opens. This one presents a training organisation.",
+      "cta_label_fr": "Lire le cas Createca →",
+      "cta_label_en": "Read the Createca case →",
+      "cta_href": "/cas-clients/createca",
+      "results": [
+        {
+          "value": "HTTPS",
+          "label_fr": "connexion sécurisée, à la place de l'avertissement du navigateur",
+          "label_en": "a secure connection, instead of the browser's warning"
+        },
+        {
+          "value": "100",
+          "label_fr": "sur 100 en accessibilité, pages mesurées par Lighthouse le 21 octobre 2026",
+          "label_en": "out of 100 for accessibility, pages measured with Lighthouse on 21 October 2026"
+        },
+        {
+          "value": "99",
+          "label_fr": "sur 100 en vitesse sur téléphone, page d'accueil, même mesure",
+          "label_en": "out of 100 for speed on a phone, home page, same reading"
+        }
+      ]
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Comment ça se passe",
+      "kicker_en": "§ How it works",
+      "h2_fr": "Votre Ordre peut lire le site avant tout le monde",
+      "h2_en": "Your bar can read the website before anyone else",
+      "intro_fr": "Le CNB conseille de prévenir le bâtonnier avant la mise en ligne, pour ne pas avoir de reprises à payer.",
+      "intro_en": "The CNB advises telling the head of your bar before going live, so that you do not pay for rework.",
+      "steps": [
+        {
+          "title_fr": "L'audit",
+          "title_en": "The audit",
+          "meta_fr": "45 minutes, gratuit, en visio",
+          "meta_en": "45 minutes, free, by video call",
+          "body_fr": "Nous lisons votre site avec vous. Pas de site ? Nous regardons ce que Google montre pour votre domaine et votre ville. Réponse écrite sous trois jours ouvrés.",
+          "body_en": "We read your website with you. No website? We look at what Google shows for your field and your town. Written answer within three business days."
+        },
+        {
+          "title_fr": "Vos domaines, votre adresse web",
+          "title_en": "Your areas, your web address",
+          "meta_fr": "Votre part",
+          "meta_en": "Your part",
+          "body_fr": "Vous choisissez les domaines à afficher et le nom de domaine. Vous recevez le plan des cinq pages, à remplir.",
+          "body_en": "You choose the practice areas to display and the domain name. You get the outline of the five pages, ready to fill in."
+        },
+        {
+          "title_fr": "La construction",
+          "title_en": "The build",
+          "meta_fr": "WordPress, Webflow ou Framer",
+          "meta_en": "WordPress, Webflow or Framer",
+          "body_fr": "Nous choisissons l'outil selon la personne qui tiendra le site au cabinet. Une première version arrive, avec deux séries de corrections.",
+          "body_en": "We choose the tool according to who will look after the website at the firm. A first version arrives, with two rounds of corrections."
+        },
+        {
+          "title_fr": "Le passage à l'Ordre",
+          "title_en": "Review by the bar",
+          "meta_fr": "Avant la mise en ligne",
+          "meta_en": "Before going live",
+          "body_fr": "Le site fini reste derrière un mot de passe. Vous transmettez l'adresse au bâtonnier ou à son délégué : une remarque se corrige avant que Google ne passe.",
+          "body_en": "The finished website stays behind a password. You send the address to the head of the bar or their delegate: any remark is fixed before Google comes by."
+        },
+        {
+          "title_fr": "La mise en ligne",
+          "title_en": "Going live",
+          "meta_fr": "Prise en main comprise",
+          "meta_en": "Handover session included",
+          "body_fr": "Le site ouvre sur les comptes du cabinet. Votre secrétariat sait changer un horaire ou publier un article sans nous appeler.",
+          "body_en": "The website opens on the firm's accounts. Your office can change opening hours or publish an article without calling us."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "kicker_fr": "§ L'offre complète",
+      "kicker_en": "§ The full offer",
+      "h2_fr": "Prix d'un site d'avocat, avec ou sans référencement",
+      "h2_en": "Price of a lawyer's website, with or without search visibility",
+      "lede_fr": "Un cabinet qui vit de recommandations s'arrête à la première carte. Celui qu'on doit trouver en tapant « avocat » et une ville ajoute la troisième.",
+      "lede_en": "A firm that lives on referrals stops at the first card. One that must be found by typing “avocat” and a town adds the third.",
+      "tiers": [
+        {
+          "name_fr": "Le site",
+          "name_en": "The website",
+          "price": "{{prix.web.solo.site}} €",
+          "period_fr": "HT · une fois · 1 à 2 personnes",
+          "period_en": "excl. VAT · once · 1 to 2 people",
+          "features_fr": [
+            "Les cinq pages",
+            "Formulaire, information sur les données, mesure d'audience",
+            "Deux séries de corrections et la prise en main",
+            "Hors du prix : textes, photos, nom de domaine et abonnement à l'outil",
+            "D'abord l'audit, gratuit : 45 minutes et un écrit, avant de vous engager"
+          ],
+          "features_en": [
+            "The five pages",
+            "Form, data notice, audience measurement",
+            "Two rounds of corrections and the handover session",
+            "Not in the price: texts, photos, domain name and tool subscription",
+            "The audit comes first, free: 45 minutes, and something in writing to read before you commit"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Relié à votre agenda",
+          "name_en": "Connected to your calendar",
+          "price": "+ {{prix.web.extra.outil}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · once",
+          "features_fr": [
+            "La demande de rendez-vous s'inscrit d'elle-même",
+            "Ou bien votre logiciel de cabinet, s'il accepte d'être relié",
+            "Le secret couvre l'agenda et le nom des clients : vous choisissez l'outil, après avoir lu son contrat"
+          ],
+          "features_en": [
+            "The appointment request books itself in",
+            "Or your practice software, if it accepts a connection",
+            "Professional secrecy covers the diary and clients' names: you choose the tool, once you have read its contract"
+          ],
+          "cta": {
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "See all prices",
+            "href": "/tarifs/marketing-digital",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Référencement (SEO) : pack Visibilité",
+          "name_en": "SEO: Visibility pack",
+          "price": "{{prix.web.pack.visibilite}} €",
+          "period_fr": "HT par mois",
+          "period_en": "excl. VAT per month",
+          "features_fr": [
+            "Deux articles de droit par mois, que vous relisez avant parution, et trois pages améliorées",
+            "Votre accord avant chaque inscription dans un annuaire",
+            "L'entretien du site compris",
+            "Trois mois d'engagement, aucune place promise dans Google"
+          ],
+          "features_en": [
+            "Two legal articles a month, which you review before publication, and three pages improved",
+            "Your approval before each directory listing",
+            "Website upkeep included",
+            "Three-month commitment, no position promised in Google"
+          ],
+          "cta": {
+            "label_fr": "Voir l'agence SEO",
+            "label_en": "See the SEO agency",
+            "href": "/services/seo-geo-contenu",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Relance des demandes",
+          "name_en": "Following up requests",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "from, on quote · excl. VAT",
+          "features_fr": [
+            "Un e-mail à la personne qui vous a écrit, puis n'a plus répondu",
+            "L'envoi s'arrête à sa première réponse",
+            "Confier cet envoi à un tiers est permis (avis 2015-013)",
+            "Nos relances savent partir en SMS : pour un avocat, l'option reste éteinte"
+          ],
+          "features_en": [
+            "An email to the person who wrote to you, then went silent",
+            "It stops at their first reply",
+            "Entrusting this to a third party is allowed (opinion 2015-013)",
+            "Our follow-ups can go out by text message: for a lawyer, that option stays off"
+          ],
+          "cta": {
+            "label_fr": "Voir la relance automatique",
+            "label_en": "See automated follow-ups",
+            "href": "/services/sequences-de-suivi",
+            "variant": "ghost"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "figures": [
+        {
+          "src": "/images/illustrations/ds/tri-emails-coffre-cle-paper.webp",
+          "alt_fr": "Illustration : un grand coffre verrouillé, deux lettres volent au-dessus, une personne se tient à côté, la clé à la main",
+          "alt_en": "Illustration: a large locked chest, two letters fly above it, one person stands beside it, key in hand",
+          "side": "right"
+        }
+      ],
+      "html_fr": "<h2>Le message d'un inconnu mérite déjà le secret professionnel</h2>\n<p>« Mon associé détourne de l'argent. » On écrit ce genre de phrase dans un formulaire d'avocat, à onze heures du soir.</p>\n<p>Toute confidence reçue dans l'exercice du métier est couverte, sur tout support (RIN, 2.2). Vous répondez de ceux qui coopèrent avec vous (2.3) : comptez-y celui qui tient votre site.</p>\n<p>Demandez peu : un nom, un numéro, le sujet en une ligne et la partie adverse, pour repérer un conflit d'intérêts avant de rappeler.</p>\n<p>Refusez les pièces. Une plainte ou un contrat se remet au rendez-vous, pas à l'outil d'un site.</p>\n<p>Le message passe par l'outil du site, puis par votre messagerie. Chacun peut en garder une copie : faites écrire où, et jusqu'à quand, par tout prestataire, nous compris.</p>\n<p>Quand nous entretenons un site, il tourne d'ordinaire sur nos comptes. Pour un cabinet, nous conseillons l'inverse : des comptes à votre nom.</p>\n<p>Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables. Préférez WordPress, hébergé en Europe : Webflow et Framer gardent des données aux États-Unis.</p>\n<p>Dans l'offre de cinq pages, aucun assistant d'IA ne lit ces messages. Si vous en voulez un, lisez d'abord notre page <a href=\"/secteurs/juridique\">IA pour avocats et notaires</a>.</p>\n<p>Pour préparer vos textes, partez du <a href=\"/ressources/guides/cahier-des-charges-site-internet\">cahier des charges de site internet</a>. Pour juger votre site actuel, prenez la <a href=\"/ressources/outils/grille-audit-site-internet\">grille d'audit de site internet</a>.</p>",
+      "html_en": "<h2>A stranger's message already deserves professional secrecy</h2>\n<p>“My business partner is siphoning off money.” People write that kind of sentence in a lawyer's contact form, at eleven at night.</p>\n<p>Every confidence received in the course of practice is covered, on any medium (RIN, 2.2). You are answerable for those who work with you (2.3): count whoever runs your website among them.</p>\n<p>Ask for little: a name, a number, the subject in one line and the opposing party, so that you can spot a conflict of interest before calling back.</p>\n<p>Refuse documents. A complaint or a contract is handed over at the appointment, not to a website tool.</p>\n<p>The message goes through the website tool, then through your mailbox. Either may keep a copy: have any provider, including us, state in writing where, and until when.</p>\n<p>When we look after a website, it usually runs on our accounts. For a law firm we advise the opposite: accounts in your name.</p>\n<p>We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, and we remain responsible for them. Choose WordPress, hosted in Europe: Webflow and Framer keep data in the United States.</p>\n<p>In the five-page offer, no AI assistant reads these messages. If you want one, read our page on <a href=\"/secteurs/juridique\">AI for lawyers and notaries</a> first.</p>\n<p>To prepare your texts, start from the <a href=\"/ressources/guides/cahier-des-charges-site-internet\">website specification guide</a>. To judge your current website, use the <a href=\"/ressources/outils/grille-audit-site-internet\">website audit grid</a>.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequent questions",
+      "h2_fr": "Site internet d'avocat : vos questions",
+      "h2_en": "Lawyer's website: your questions",
+      "items": [
+        {
+          "q_fr": "Puis-je rappeler quelqu'un qui a rempli mon formulaire ?",
+          "q_en": "May I call back someone who filled in my form?",
+          "a_fr": "Oui. Le CNB décrit la sollicitation comme une offre faite à qui ne vous a rien demandé. Celui qui remplit votre formulaire vous a écrit : appelez le numéro qu'il a laissé.",
+          "a_en": "Yes. The CNB describes solicitation as an offer made to someone who asked you for nothing. The person who fills in your form has written to you: call the number they left."
+        },
+        {
+          "q_fr": "Publicité, SEO, liens sponsorisés : un avocat y a-t-il droit ?",
+          "q_en": "Advertising, SEO, sponsored links: is a lawyer allowed to use them?",
+          "a_fr": "Oui aux trois, si l'information est sincère et l'activité bien la vôtre (RIN, 10.3 ; avis 2012-032). Toute publicité se communique sans délai au conseil de l'Ordre ; un article qui explique l'état du droit, non. À une agence de SEO pour avocats, demandez combien d'appels viennent du site, et de quelles pages.",
+          "a_en": "Yes to all three, if the information is sincere and the activity really is yours (RIN, 10.3; opinion 2012-032). Any advertising is reported to the bar council without delay; an article explaining the state of the law is not. Ask any SEO agency working for lawyers how many calls come from the website, and from which pages."
+        },
+        {
+          "q_fr": "Un client m'a laissé un avis sur Google. Que répondre ?",
+          "q_en": "A client left me a review on Google. What should I reply?",
+          "a_fr": "Rien qui confirme qu'il a été votre client : le secret couvre le nom des clients (RIN, 2.2). Répondez d'une phrase neutre, sans un mot du dossier, même si l'avis est injuste.",
+          "a_en": "Nothing that confirms they were your client: secrecy covers clients' names (RIN, 2.2). Reply with one neutral sentence and not a word about the case, even if the review is unfair."
+        },
+        {
+          "q_fr": "Mon nom de domaine ne contient pas mon nom. Dois-je en changer ?",
+          "q_en": "My domain name does not contain my name. Do I have to change it?",
+          "a_fr": "Oui. L'article 10.5 veut le nom de l'avocat ou du cabinet. La cour d'appel de Paris a jugé en 2014 qu'un usage ancien ne donne aucun droit. Le changement se prépare, pour que Google suive. Demandez à votre Ordre combien de temps l'ancienne adresse peut encore renvoyer vers la nouvelle.",
+          "a_en": "Yes. Article 10.5 requires the name of the lawyer or the firm. The Paris court of appeal ruled in 2014 that long use gives no right. The change needs preparing, so that Google follows. Ask your bar how long the old address may still redirect to the new one."
+        },
+        {
+          "q_fr": "Mes dossiers viennent du bouche-à-oreille. À quoi me sert un site ?",
+          "q_en": "My cases come by word of mouth. What use is a website to me?",
+          "a_fr": "À confirmer ce qu'on a dit de vous. La personne à qui un confrère donne votre nom le tape dans Google avant d'appeler.",
+          "a_en": "To confirm what was said about you. The person to whom a colleague gives your name types it into Google before calling."
+        },
+        {
+          "q_fr": "Combien de temps avant la mise en ligne ?",
+          "q_en": "How long before the website goes live?",
+          "a_fr": "Vos textes en décident plus que notre travail ; le délai se fixe à l'audit. Ajoutez le temps de réponse de votre Ordre. Repère : le site d'Amploi, formulaires et CRM (le fichier clients) compris, a été livré en six semaines.",
+          "a_en": "Your texts decide more than our work does; the timeline is set at the audit. Add the time your bar takes to answer. A reference point: the Amploi website, including forms and CRM (the customer file), was delivered in six weeks."
+        },
+        {
+          "q_fr": "Qui tient le site ensuite, et si nous nous séparons ?",
+          "q_en": "Who looks after the website afterwards, and what if we part ways?",
+          "a_fr": "Nous, pour {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, deux petites modifications et {{prix.hebergement}} € d'hébergement. La maintenance s'arrête quand vous voulez. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.",
+          "a_en": "We do, for €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, two small changes and €{{prix.hebergement}} of hosting. Maintenance stops whenever you like. You can take the code, change it and hand it to someone else."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit gratuit",
+      "kicker_en": "§ Free audit",
+      "h2_fr": "Que faut-il reprendre sur votre site actuel ?",
+      "h2_en": "What needs fixing on your current website?",
+      "subtitle_fr": "Donnez-nous son adresse : nous le lisons ensemble, 45 minutes en visio, sans rien payer. Vous recevez par écrit les phrases à montrer à votre Ordre.",
+      "subtitle_en": "Give us its address: we read it together, 45 minutes by video call, at no cost. You receive in writing the sentences to show your bar.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        }
+      ]
+    }
+  ]
+}

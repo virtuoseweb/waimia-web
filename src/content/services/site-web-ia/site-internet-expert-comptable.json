@@ -1,0 +1,582 @@
+{
+  "$schema": "../../../schemas/generated/services.page.schema.json",
+  "title_fr": "Création de site internet pour expert-comptable · Waimia",
+  "seoTitle_fr": "Création de site internet pour expert-comptable : prix, SEO",
+  "title_en": "Website design for accountants · Waimia",
+  "seoTitle_en": "Website design for accountants in France: price and SEO",
+  "description_fr": "Création de site internet pour expert-comptable : cinq pages, dès {{prix.web.solo.site}} € HT. Prix, logiciels, délai : ce qu'un dirigeant compare, et ce que permet le décret.",
+  "description_en": "Website design for accountants in France: five pages, from €{{prix.web.solo.site.en}} excl. VAT. What business owners compare, and what the profession's rules allow.",
+  "slug": "site-internet-expert-comptable",
+  "publishedAt": "2026-12-24T00:00:00.000Z",
+  "updatedAt": "2026-12-24T00:00:00.000Z",
+  "category": "web",
+  "tags": [
+    "creation-site-internet-expert-comptable",
+    "site-internet-expert-comptable",
+    "seo-expert-comptable",
+    "agence-seo-expert-comptable",
+    "site-cabinet-comptable"
+  ],
+  "sources": [
+    {
+      "name": "Légifrance, décret n° 2012-432 du 30 mars 2012 relatif à l'exercice de l'activité d'expertise comptable (articles 151 à 154 et 158), version en vigueur au 8 décembre 2026, lue le 24 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000025596222",
+      "type": "state",
+      "publishedAt": "2012-03-30"
+    },
+    {
+      "name": "Légifrance, arrêté du 6 mars 2024 portant agrément du règlement intérieur de l'Ordre des experts-comptables (articles 306 et 307, compétences spécialisées), lu le 24 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000049252359",
+      "type": "state",
+      "publishedAt": "2024-03-06"
+    },
+    {
+      "name": "Ordre des experts-comptables Paris Île-de-France, Le Francilien, Droit de communication et publicité, 15 mars 2022, lu le 24 décembre 2026",
+      "url": "https://lefrancilien.oec-paris.fr/reglementation/droit-communication-publicite-expert-comptable/",
+      "type": "state",
+      "publishedAt": "2022-03-15"
+    },
+    {
+      "name": "Légifrance, ordonnance n° 45-2138 du 19 septembre 1945, article 21 (secret professionnel), lu le 24 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033678954",
+      "type": "state",
+      "publishedAt": "1945-09-19"
+    },
+    {
+      "name": "Légifrance, ordonnance n° 45-2138 du 19 septembre 1945, article 18 (titre suivi de la circonscription d'inscription), lu le 24 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033678971",
+      "type": "state",
+      "publishedAt": "1945-09-19"
+    },
+    {
+      "name": "Service Public Entreprendre, Mentions obligatoires sur le site internet d'une entreprise (professions réglementées), vérifié le 13 octobre 2026, lu le 24 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351",
+      "type": "state",
+      "publishedAt": "2026-10-13"
+    },
+    {
+      "name": "DGFiP, fiche 3 TPE, « À partir de quelle date mon entreprise doit-elle être prête à recevoir des factures électroniques ? Et à en émettre ? », mise à jour d'octobre 2026, lue le 24 décembre 2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-3_tpe_a-partir-de-quand-mon-entreprise-doit-etre-prete.pdf",
+      "type": "state",
+      "publishedAt": "2026-10-01"
+    }
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Création de site internet et référencement pour expert-comptable et cabinet d'expertise comptable",
+    "priceRange": "{{prix.web.solo.site}} €",
+    "priceMin": 1900
+  },
+  "faq_fr": [
+    {
+      "q": "Un expert-comptable peut-il faire de la publicité ?",
+      "a": "Oui, si elle apporte au public une information utile. Le décret du 30 mars 2012 la veut « décente et empreinte de retenue ». Il permet même d'écrire à une entreprise qui ne vous a rien demandé, dans le respect de votre déontologie (article 152)."
+    },
+    {
+      "q": "Faut-il vraiment afficher des prix ?",
+      "a": "Nous le conseillons, en fourchettes. Un dirigeant qui ne voit aucun chiffre imagine le pire, ou va vers un cabinet en ligne qui affiche le sien. La fourchette écarte aussi les dossiers trop petits pour vous, avant le premier appel."
+    },
+    {
+      "q": "Comment être trouvé en tapant « expert-comptable » et ma ville ?",
+      "a": "Avec une page par métier ou par ville où vous travaillez vraiment, des articles sur les échéances, et une fiche Google à jour. Le pack Visibilité couvre les pages et les articles ; la fiche relève du SEO local. Fuyez l'agence de SEO pour expert-comptable qui vous garantit la première place."
+    },
+    {
+      "q": "Mes clients pourront-ils déposer leurs factures sur le site ?",
+      "a": "Mieux vaut qu'ils passent par le portail de votre logiciel, que votre équipe ouvre déjà tous les jours. Si aucun ne vous convient, un espace client se construit à part : c'est un autre projet, avec son devis."
+    },
+    {
+      "q": "Un fournisseur me propose un site clé en main. Je signe ?",
+      "a": "Oui, si vous voulez seulement une adresse et un numéro en ligne. Avant de signer, copiez une phrase de ses textes dans Google : si dix cabinets l'affichent déjà, votre page aura du mal à sortir. Demandez aussi à qui appartient le nom de domaine."
+    },
+    {
+      "q": "Combien de temps faut-il ?",
+      "a": "Vos textes en décident plus que notre travail, et le délai se fixe à l'audit. Un départ en juin vous laisse l'été pour écrire, loin de la période fiscale."
+    },
+    {
+      "q": "Qui met à jour les échéances et les horaires ?",
+      "a": "Votre équipe, ou nous : l'entretien coûte {{prix.web.maintenance.essentielle}} € HT par mois, avec les sauvegardes, la sécurité, deux petites modifications et {{prix.hebergement}} € de frais d'hébergement. La maintenance s'arrête quand vous voulez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "May an accountant advertise in France?",
+      "a": "Yes, if it gives the public useful information. The decree of 30 March 2012 wants it “decent and marked by restraint”. It even allows you to write to a business that asked you for nothing, within your code of ethics (article 152)."
+    },
+    {
+      "q": "Do I really have to show prices?",
+      "a": "We recommend it, as ranges. A business owner who sees no figure imagines the worst, or goes to an online firm that shows its own. A range also filters out clients that are too small for you, before the first call."
+    },
+    {
+      "q": "How do I get found by typing “expert-comptable” and my town?",
+      "a": "With one page per trade or town where you really work, articles on deadlines, and an up-to-date Google profile. The Visibility pack covers the pages and the articles; the profile belongs to local SEO. Avoid any SEO agency for accountants that guarantees you first place."
+    },
+    {
+      "q": "Will my clients be able to upload invoices to the website?",
+      "a": "They are better off using your software's portal, which your team already opens every day. If none suits you, a client area can be built separately: that is another project, with its own quote."
+    },
+    {
+      "q": "A supplier offers me a turnkey website. Should I sign?",
+      "a": "Yes, if you only want an address and a number online. Before signing, paste a sentence from its texts into Google: if ten firms already display it, your page will struggle to come up. Also ask who owns the domain name."
+    },
+    {
+      "q": "How long does it take?",
+      "a": "Your texts decide more than our work does, and the timeline is set at the audit. Starting in June leaves you the summer for writing, well away from tax season."
+    },
+    {
+      "q": "Who updates deadlines and opening hours?",
+      "a": "Your team, or us: upkeep costs €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with backups, security, two small changes and €{{prix.hebergement}} of hosting costs. Maintenance stops whenever you like. Would you rather have accounts in your own name? We manage them at the same price, and we remain responsible for them. You can take the code, change it and hand it to someone else."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/formation-finance-registre-paper.webp",
+        "alt_fr": "Illustration : un registre géant ouvert sur une table, trois silhouettes penchées dessus, l'une montre une ligne",
+        "alt_en": "Illustration: a giant ledger open on a table, three figures leaning over it, one of them pointing at a line",
+        "side": "right"
+      },
+      "kicker_fr": "§ Site internet d'expert-comptable",
+      "kicker_en": "§ Website for accountants",
+      "h1_fr": "Création de <i class=\"acc\">site internet</i> et référencement pour expert-comptable",
+      "h1_en": "<i class=\"acc\">Website design</i> and search visibility for accountants",
+      "lede_fr": "Fin avril, personne ne décroche : toute l'équipe est sur les liasses. Un créateur d'entreprise ouvre trois sites de cabinets. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit celui qui lui répond : cinq pages, dès {{prix.web.solo.site}} € HT.",
+      "lede_en": "Late April, nobody picks up: the whole team is on year-end filings. A founder opens three accountants' websites. Our <a href=\"/services/site-web-ia\">web agency</a> builds the one that answers: five pages, from €{{prix.web.solo.site.en}} excl. VAT.",
+      "badges": [
+        {
+          "label_fr": "Prix fixe, sans devis",
+          "label_en": "Fixed price, no quote needed"
+        },
+        {
+          "label_fr": "Demandes triées par le formulaire",
+          "label_en": "Requests sorted by the form"
+        },
+        {
+          "label_fr": "Un bouton vers votre portail client",
+          "label_en": "A button to your client portal"
+        },
+        {
+          "label_fr": "Référencement en option",
+          "label_en": "Search visibility as an option"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme#site-web-logiciel",
+        "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon Beros, ingénieur en systèmes IA",
+        "line_fr": "Appel direct avec Simon, sans commercial. 45 minutes en visio, puis un compte rendu écrit, à lire entre deux dossiers.",
+        "line_en": "A direct call with Simon, no salesperson. 45 minutes by video call, then a written report to read between two files."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Combien coûte le site internet d'un expert-comptable, et que doit-il dire ?",
+      "question_en": "How much does an accountant's website cost, and what should it say?",
+      "answer_fr": "La création d'un site internet pour expert-comptable coûte {{prix.web.solo.site}} € HT chez Waimia, à prix fixe : cinq pages, pour une structure d'une à deux personnes. De trois à dix personnes, comptez {{prix.web.tpe.site}} € HT. Sur le site, un dirigeant trouve vos missions, un ordre de prix, vos logiciels et votre délai de réponse. Le référencement s'ajoute si vous cherchez des clients.",
+      "answer_en": "At Waimia, an accountant's website costs €{{prix.web.solo.site.en}} excl. VAT, at a fixed price: five pages, for a business of one or two people. For three to ten people, allow €{{prix.web.tpe.site.en}} excl. VAT. On the website, a business owner finds your services, a price range, your software and how fast you reply. Search visibility is added if you are looking for clients."
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ At a glance",
+      "metrics": [
+        {
+          "value": "{{prix.web.solo.site}} €",
+          "label_fr": "HT à prix fixe : cinq pages, pour une structure d'une à deux personnes",
+          "label_en": "excl. VAT, fixed price: five pages, for a business of one or two people",
+          "emphasis": true
+        },
+        {
+          "value": "+ {{prix.web.extra.outil}} €",
+          "label_fr": "HT pour que les demandes entrent dans l'outil du cabinet",
+          "label_en": "excl. VAT for requests to land in the firm's own tool",
+          "emphasis": false
+        },
+        {
+          "value": "152",
+          "label_fr": "l'article du décret de 2012 à garder sous les yeux : retenue, exactitude, aucune comparaison",
+          "label_en": "the article of the 2012 decree to keep in view: restraint, accuracy, no comparison",
+          "emphasis": false
+        },
+        {
+          "value": "45 min",
+          "label_fr": "d'audit gratuit en visio, votre site lu avec les yeux d'un dirigeant",
+          "label_en": "for the free audit by video call, your website read through a business owner's eyes",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2>Un dirigeant compare avant d'appeler : ce que votre site doit lui dire</h2>\n<p>Il arrive avec une société de six mois, une boîte à chaussures pleine de tickets et cinq questions.</p>\n<table><thead><tr><th>Sa question</th><th>Ce que votre site répond</th><th>Ce que la règle en dit</th></tr></thead><tbody>\n<tr><td>Combien par mois ?</td><td>Une fourchette par profil : micro-entreprise, société sans salarié, société avec paie</td><td>Honoraires libres, puis un contrat écrit, la lettre de mission (<a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000025596222\" rel=\"noopener noreferrer\" target=\"_blank\">décret du 30 mars 2012</a>, articles 158 et 151)</td></tr>\n<tr><td>Connaissez-vous mon métier ?</td><td>Les secteurs que vous suivez, et la question que chacun vous pose toujours</td><td>Une compétence spécialisée s'affiche une fois reconnue par votre conseil régional, sur 120 heures de formation récente ou 10 % de votre activité (<a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000049252359\" rel=\"noopener noreferrer\" target=\"_blank\">règlement intérieur</a>, article 306)</td></tr>\n<tr><td>Avec quel logiciel ?</td><td>Vos outils par leur nom, et ce qu'il aura à faire : photographier, déposer, valider</td><td>Le nom du logiciel, oui ; « cabinet certifié », non : <a href=\"https://lefrancilien.oec-paris.fr/reglementation/droit-communication-publicite-expert-comptable/\" rel=\"noopener noreferrer\" target=\"_blank\">l'Ordre de Paris l'interdit</a></td></tr>\n<tr><td>Quand répondez-vous ?</td><td>Un délai que vous tenez encore en avril</td><td>Rien d'inexact ni de trompeur (décret, article 152)</td></tr>\n<tr><td>Pourquoi vous ?</td><td>La personne qui suivra le dossier : un prénom, une photo, une ligne directe</td><td>Aucune comparaison (décret, article 152) ; « premier réseau » en est une, pour l'Ordre de Paris</td></tr>\n</tbody></table>\n<p>Votre titre s'écrit <a href=\"https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033678971\" rel=\"noopener noreferrer\" target=\"_blank\">suivi de la circonscription</a> où vous êtes inscrit. Vos mentions légales rappellent aussi <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37351\" rel=\"noopener noreferrer\" target=\"_blank\">votre Ordre et vos règles professionnelles</a>.</p>",
+      "html_en": "<h2>Business owners compare before calling: what your website should say</h2>\n<p>They come with a six-month-old company, a shoebox full of receipts and five questions.</p>\n<table><thead><tr><th>Their question</th><th>What your website answers</th><th>What the rule says</th></tr></thead><tbody>\n<tr><td>How much a month?</td><td>A range per profile: sole trader, company with no employees, company with payroll</td><td>Fees are freely set, then a written contract, the engagement letter (<a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000025596222\" rel=\"noopener noreferrer\" target=\"_blank\">decree of 30 March 2012</a>, articles 158 and 151)</td></tr>\n<tr><td>Do you know my trade?</td><td>The sectors you follow, and the question each one always asks you</td><td>A specialised skill may be displayed once your regional council has recognised it, based on 120 hours of recent training or 10% of your activity (<a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000049252359\" rel=\"noopener noreferrer\" target=\"_blank\">internal rules</a>, article 306)</td></tr>\n<tr><td>With which software?</td><td>Your tools by name, and what they will have to do: photograph, upload, approve</td><td>The software's name, yes; “certified firm”, no: <a href=\"https://lefrancilien.oec-paris.fr/reglementation/droit-communication-publicite-expert-comptable/\" rel=\"noopener noreferrer\" target=\"_blank\">the Paris order of accountants forbids it</a></td></tr>\n<tr><td>When do you reply?</td><td>A response time you still keep in April</td><td>Nothing inaccurate or misleading (decree, article 152)</td></tr>\n<tr><td>Why you?</td><td>The person who will handle the file: a first name, a photo, a direct line</td><td>No comparison (decree, article 152); “leading network” is one, according to the Paris order</td></tr>\n</tbody></table>\n<p>Your title is written <a href=\"https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000033678971\" rel=\"noopener noreferrer\" target=\"_blank\">followed by the district</a> where you are registered. Your legal notice must also mention <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37351\" rel=\"noopener noreferrer\" target=\"_blank\">your professional order and its rules</a>.</p>"
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper",
+      "kicker_fr": "§ Les cinq pages",
+      "kicker_en": "§ The five pages",
+      "title_fr": "Cinq pages, et deux publics : les futurs clients et les vôtres",
+      "title_en": "Five pages for two audiences: future clients and current ones",
+      "lead_fr": "Vos clients actuels ouvrent aussi le site, ne serait-ce que pour retrouver l'adresse du portail.",
+      "lead_en": "Your current clients open the website too, if only to find the portal address again.",
+      "items": [
+        {
+          "title_fr": "L'accueil",
+          "title_en": "Home",
+          "body_fr": "Qui vous accompagnez, dans quelle ville, avec quels outils. Puis deux boutons : « Devenir client » et « Déposer mes pièces ».",
+          "body_en": "Who you work for, in which town, with which tools. Then two buttons: “Become a client” and “Upload my documents”.",
+          "format_fr": "DEUX PORTES",
+          "format_en": "TWO DOORS"
+        },
+        {
+          "title_fr": "Les missions",
+          "title_en": "Services",
+          "body_fr": "Chacune commence par la phrase du client : « je crée ma société », « j'embauche », « je vends ». Puis ce qui est compris, et ce qui s'ajoute.",
+          "body_en": "Each one starts with the client's own words: “I am setting up a company”, “I am hiring”, “I am selling”. Then what is included, and what is extra.",
+          "format_fr": "DITES EN CLAIR",
+          "format_en": "IN PLAIN WORDS"
+        },
+        {
+          "title_fr": "Les honoraires",
+          "title_en": "Fees",
+          "body_fr": "Des fourchettes, et ce qui les fait monter : le nombre de factures, les fiches de paie, les pièces rendues en retard.",
+          "body_en": "Ranges, and what pushes them up: the number of invoices, payslips, documents handed in late.",
+          "format_fr": "FOURCHETTES",
+          "format_en": "RANGES"
+        },
+        {
+          "title_fr": "L'équipe",
+          "title_en": "The team",
+          "body_fr": "Chaque collaborateur, son visage, ses dossiers types. Le candidat que vous cherchez à recruter passe par là avant de vous écrire.",
+          "body_en": "Each team member, their face, the kind of files they handle. The candidate you are trying to hire stops here before writing to you.",
+          "format_fr": "CLIENTS ET CANDIDATS",
+          "format_en": "CLIENTS AND CANDIDATES"
+        },
+        {
+          "title_fr": "Le contact",
+          "title_en": "Contact",
+          "body_fr": "Quatre questions : statut, activité, date de clôture, logiciel actuel. Aucune pièce jointe. La réponse dit déjà si le dossier est pour vous.",
+          "body_en": "Four questions: legal status, activity, year-end date, current software. No attachments. The answers already say whether the file is for you.",
+          "format_fr": "LE TRI",
+          "format_en": "SORTING"
+        },
+        {
+          "title_fr": "Ce que vous apportez",
+          "title_en": "What you bring",
+          "body_fr": "Vos textes, vos photos, vos fourchettes. Le nom de domaine et l'abonnement à l'outil du site se paient en plus, à leur éditeur.",
+          "body_en": "Your texts, your photos, your price ranges. The domain name and the website tool subscription are paid separately, to their providers.",
+          "format_fr": "DE VOTRE CÔTÉ",
+          "format_en": "ON YOUR SIDE"
+        }
+      ]
+    },
+    {
+      "type": "case-split",
+      "kicker_fr": "§ Livré à une entreprise, pas à un cabinet",
+      "kicker_en": "§ Delivered to a company, not to a firm",
+      "title_fr": "Chez Amploi, chaque demande du site arrive déjà rangée",
+      "title_en": "At Amploi, every request from the website arrives already filed",
+      "body_fr": "Aucun cabinet comptable parmi nos sites livrés, à ce jour : d'où un plan tiré des questions de votre standard. Amploi accompagne de grandes entreprises sur leurs obligations RH : visites médicales, paie, données.",
+      "body_en": "No accounting firm among the websites we have delivered so far: hence an outline drawn from the questions your front desk hears. Amploi supports large companies with their HR obligations: medical check-ups, payroll, data.",
+      "cta_label_fr": "Lire le cas Amploi →",
+      "cta_label_en": "Read the Amploi case →",
+      "cta_href": "/cas-clients/amploi",
+      "results": [
+        {
+          "value": "6",
+          "label_fr": "semaines, du cadrage à la mise en ligne",
+          "label_en": "weeks, from scoping to launch"
+        },
+        {
+          "value": "0",
+          "label_fr": "ressaisie : le formulaire écrit dans HubSpot, son fichier clients",
+          "label_en": "retyping: the form writes into HubSpot, its customer file"
+        },
+        {
+          "value": "100",
+          "label_fr": "sur 100 au test PageSpeed de Google, sur téléphone, le 5 octobre 2026",
+          "label_en": "out of 100 on Google's PageSpeed test, on a phone, on 5 October 2026"
+        }
+      ]
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Comment ça se passe",
+      "kicker_en": "§ How it works",
+      "h2_fr": "Un site de cabinet se commence en juin, loin des liasses",
+      "h2_en": "The time to start a firm's website is June, well away from year-end filings",
+      "intro_fr": "Si vous écrivez en mars, nous fixons l'audit après les liasses. Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation.",
+      "intro_en": "If you write in March, we set the audit after your filings. Want to hear from a client? Ask Simon: he checks with them, then puts you in touch.",
+      "steps": [
+        {
+          "title_fr": "L'audit",
+          "title_en": "The audit",
+          "meta_fr": "45 minutes, gratuit, en visio",
+          "meta_en": "45 minutes, free, by video call",
+          "body_fr": "Nous lisons votre site comme un créateur d'entreprise : trouve-t-on un prix, un logiciel, un prénom ? Les manques vous reviennent par écrit, sous trois jours ouvrés.",
+          "body_en": "We read your website the way a founder would: is there a price, a software name, a first name? You get the gaps in writing within three business days."
+        },
+        {
+          "title_fr": "Vos dix questions",
+          "title_en": "Your ten questions",
+          "meta_fr": "Votre part",
+          "meta_en": "Your part",
+          "body_fr": "Votre standard note les dix questions qui reviennent au téléphone. Elles donnent le plan des pages, que vous validez.",
+          "body_en": "Your front desk writes down the ten questions that keep coming up on the phone. They give the outline of the pages, which you approve."
+        },
+        {
+          "title_fr": "La construction",
+          "title_en": "The build",
+          "meta_fr": "WordPress, Webflow ou Framer",
+          "meta_en": "WordPress, Webflow or Framer",
+          "body_fr": "Vous ouvrez une première version sur votre téléphone. Deux séries de corrections sont comprises.",
+          "body_en": "You open a first version on your phone. Two rounds of corrections are included."
+        },
+        {
+          "title_fr": "L'essai du formulaire",
+          "title_en": "Testing the form",
+          "meta_fr": "Avec des cas connus",
+          "meta_en": "With familiar cases",
+          "body_fr": "Un auto-entrepreneur, une SCI, une société de quinze salariés : nous remplissons le formulaire pour chacun. Vous voyez ce qui arrive au cabinet.",
+          "body_en": "A sole trader, a property company, a business with fifteen employees: we fill in the form for each. You see what reaches the firm."
+        },
+        {
+          "title_fr": "La mise en ligne",
+          "title_en": "Going live",
+          "meta_fr": "Prise en main comprise",
+          "meta_en": "Handover session included",
+          "body_fr": "Le site ouvre. Un collaborateur sait annoncer une échéance ou fermer la prise de nouveaux dossiers pour un mois.",
+          "body_en": "The website opens. A team member can announce a deadline, or stop taking new clients for a month."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "kicker_fr": "§ L'offre complète",
+      "kicker_en": "§ The full offer",
+      "h2_fr": "Prix du site et du référencement d'un cabinet comptable",
+      "h2_en": "Price of an accounting firm's website and of its search visibility",
+      "lede_fr": "Portefeuille plein ? La première carte suffit : le site sert alors à trier et à recruter. Pour gagner des dossiers dans une ville ou un métier, voyez la troisième.",
+      "lede_en": "Client list full? The first card is enough: the website then serves to sort requests and to hire. To win clients in a given town or trade, see the third.",
+      "tiers": [
+        {
+          "name_fr": "Le site",
+          "name_en": "The website",
+          "price": "{{prix.web.solo.site}} €",
+          "period_fr": "HT · une fois · 1 à 2 personnes",
+          "period_en": "excl. VAT · once · 1 to 2 people",
+          "features_fr": [
+            "Cinq pages et un formulaire qui trie",
+            "De trois à dix personnes : {{prix.web.tpe.site}} € HT, pour un site de six à douze pages",
+            "Les règles sur les données personnelles et la mesure d'audience",
+            "Deux séries de corrections, puis la prise en main",
+            "Une page de plus, pour un métier ou un second bureau : {{prix.web.extra.page}} € HT",
+            "L'audit passe avant la facture : 45 minutes, et par écrit ce qui manque à votre site"
+          ],
+          "features_en": [
+            "Five pages and a form that sorts",
+            "Three to ten people: €{{prix.web.tpe.site.en}} excl. VAT, for a website of six to twelve pages",
+            "Personal data rules and audience measurement",
+            "Two rounds of corrections, then the handover session",
+            "One more page, for a trade or a second office: €{{prix.web.extra.page.en}} excl. VAT",
+            "The audit comes before the invoice: 45 minutes, and in writing what your website lacks"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Relié à l'outil du cabinet",
+          "name_en": "Connected to the firm's tool",
+          "price": "+ {{prix.web.extra.outil}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · once",
+          "features_fr": [
+            "La demande entre dans votre agenda ou votre suivi des prospects",
+            "Le statut et la date de clôture la suivent",
+            "Il faut que l'outil ait une API, une porte prévue pour les autres logiciels : nous le vérifions à l'audit"
+          ],
+          "features_en": [
+            "The request enters your calendar or your prospect tracking",
+            "The legal status and year-end date come with it",
+            "The tool needs an API, a door meant for other software: we check it at the audit"
+          ],
+          "cta": {
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "See all prices",
+            "href": "/tarifs/marketing-digital",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Référencement (SEO) : pack Visibilité",
+          "name_en": "SEO: Visibility pack",
+          "price": "{{prix.web.pack.visibilite}} €",
+          "period_fr": "HT par mois",
+          "period_en": "excl. VAT per month",
+          "features_fr": [
+            "Trois pages travaillées par mois : un métier, une ville, une mission",
+            "Deux articles par mois, relus par vous",
+            "L'entretien du site compris",
+            "Trois mois au minimum, sans place promise dans Google"
+          ],
+          "features_en": [
+            "Three pages improved a month: a trade, a town, a service",
+            "Two articles a month, reviewed by you",
+            "Website upkeep included",
+            "Three months at least, with no position promised in Google"
+          ],
+          "cta": {
+            "label_fr": "Voir l'agence SEO",
+            "label_en": "See the SEO agency",
+            "href": "/services/seo-geo-contenu",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Relance des propositions",
+          "name_en": "Following up proposals",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "from, on quote · excl. VAT",
+          "features_fr": [
+            "La lettre de mission envoyée en février se rappelle au client, même en pleine période fiscale",
+            "Vous relisez chaque message, ou vous laissez partir les plus simples",
+            "Les rappels cessent dès sa réponse",
+            "Même condition que la deuxième carte : un outil qui a une API"
+          ],
+          "features_en": [
+            "The engagement letter sent in February gets its reminder, even at the height of filing season",
+            "You read each message first, or let the simplest ones go out",
+            "Reminders stop as soon as they reply",
+            "Same condition as the second card: a tool with an API"
+          ],
+          "cta": {
+            "label_fr": "Voir la relance automatique",
+            "label_en": "See automated follow-ups",
+            "href": "/services/sequences-de-suivi",
+            "variant": "ghost"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "figures": [
+        {
+          "src": "/images/illustrations/ds/claude-code-entreprise-nuit-paper.webp",
+          "alt_fr": "Illustration : la nuit, une seule fenêtre éclairée où l'on travaille encore, un employé rentre chez lui sous la lune",
+          "alt_en": "Illustration: at night, a single lit window where someone is still working, an employee walks home under the moon",
+          "side": "right"
+        }
+      ],
+      "html_fr": "<h2>De janvier à mai, le site tient la réception du cabinet</h2>\n<p>Personne ne décroche pendant les liasses. Les demandes, elles, continuent d'arriver.</p>\n<p>Le site annonce une date de rappel plutôt qu'un « au plus vite ». Il dit aussi si vous prenez encore des dossiers.</p>\n<p>Il traite la question de l'année, la facture électronique. Une page courte vous évite de tout réexpliquer à chaque appel : partez de notre article sur <a href=\"/blog/facture-electronique-reception-pme\">la réception en PME</a>.</p>\n<p><a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-3_tpe_a-partir-de-quand-mon-entreprise-doit-etre-prete.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Selon la DGFiP</a>, vos clients TPE et PME doivent pouvoir en recevoir depuis le 1er septembre 2026. Ils devront en émettre au plus tard le 1er septembre 2027.</p>\n<p>Le site ne reçoit aucune pièce. Vous êtes <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033678954\" rel=\"noopener noreferrer\" target=\"_blank\">tenu au secret professionnel</a> : factures, relevés et bulletins passent par le portail de votre logiciel, et un bouton y mène.</p>\n<p>Collecte des pièces, saisie, relances : la suite se joue dans vos outils. Notre page sur <a href=\"/secteurs/comptabilite\">l'automatisation comptable pour les cabinets</a> dit ce qui s'automatise et ce qui reste à relire.</p>\n<p>Vous écrivez vos textes ? Le <a href=\"/ressources/guides/cahier-des-charges-site-internet\">cahier des charges de site internet</a> vous donne la trame. Avant de refaire un site qui existe, passez-le à la <a href=\"/ressources/outils/grille-audit-site-internet\">grille d'audit de site internet</a>.</p>",
+      "html_en": "<h2>From January to May, the website runs the firm's front desk</h2>\n<p>Nobody picks up during year-end filings. Requests keep coming in all the same.</p>\n<p>The website gives a call-back date rather than “as soon as possible”. It also says whether you are still taking on clients.</p>\n<p>It deals with the question of the year, e-invoicing. A short page saves you from explaining it all again on every call: start from our article on <a href=\"/blog/facture-electronique-reception-pme\">receiving e-invoices in a small business</a>.</p>\n<p><a href=\"https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/fiche-3_tpe_a-partir-de-quand-mon-entreprise-doit-etre-prete.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">According to the French tax administration</a>, your small-business clients have had to be able to receive e-invoices since 1 September 2026. They will have to issue them by 1 September 2027 at the latest.</p>\n<p>The website receives no documents. You are <a href=\"https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033678954\" rel=\"noopener noreferrer\" target=\"_blank\">bound by professional secrecy</a>: invoices, statements and payslips go through your software's portal, and a button leads there.</p>\n<p>Collecting documents, data entry, reminders: the rest happens in your own tools. Our page on <a href=\"/secteurs/comptabilite\">accounting automation for firms</a> says what can be automated and what still needs reviewing.</p>\n<p>Writing your own texts? The <a href=\"/ressources/guides/cahier-des-charges-site-internet\">website specification guide</a> gives you the outline. Before rebuilding a website that exists, run it through the <a href=\"/ressources/outils/grille-audit-site-internet\">website audit grid</a>.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequent questions",
+      "h2_fr": "Site internet d'expert-comptable : vos questions",
+      "h2_en": "Accountant's website: your questions",
+      "items": [
+        {
+          "q_fr": "Un expert-comptable peut-il faire de la publicité ?",
+          "q_en": "May an accountant advertise in France?",
+          "a_fr": "Oui, si elle apporte au public une information utile. Le décret du 30 mars 2012 la veut « décente et empreinte de retenue ». Il permet même d'écrire à une entreprise qui ne vous a rien demandé, dans le respect de votre déontologie (article 152).",
+          "a_en": "Yes, if it gives the public useful information. The decree of 30 March 2012 wants it “decent and marked by restraint”. It even allows you to write to a business that asked you for nothing, within your code of ethics (article 152)."
+        },
+        {
+          "q_fr": "Faut-il vraiment afficher des prix ?",
+          "q_en": "Do I really have to show prices?",
+          "a_fr": "Nous le conseillons, en fourchettes. Un dirigeant qui ne voit aucun chiffre imagine le pire, ou va vers un cabinet en ligne qui affiche le sien. La fourchette écarte aussi les dossiers trop petits pour vous, avant le premier appel.",
+          "a_en": "We recommend it, as ranges. A business owner who sees no figure imagines the worst, or goes to an online firm that shows its own. A range also filters out clients that are too small for you, before the first call."
+        },
+        {
+          "q_fr": "Comment être trouvé en tapant « expert-comptable » et ma ville ?",
+          "q_en": "How do I get found by typing “expert-comptable” and my town?",
+          "a_fr": "Avec une page par métier ou par ville où vous travaillez vraiment, des articles sur les échéances, et une fiche Google à jour. Le pack Visibilité couvre les pages et les articles ; la fiche relève du SEO local. Fuyez l'agence de SEO pour expert-comptable qui vous garantit la première place.",
+          "a_en": "With one page per trade or town where you really work, articles on deadlines, and an up-to-date Google profile. The Visibility pack covers the pages and the articles; the profile belongs to local SEO. Avoid any SEO agency for accountants that guarantees you first place."
+        },
+        {
+          "q_fr": "Mes clients pourront-ils déposer leurs factures sur le site ?",
+          "q_en": "Will my clients be able to upload invoices to the website?",
+          "a_fr": "Mieux vaut qu'ils passent par le portail de votre logiciel, que votre équipe ouvre déjà tous les jours. Si aucun ne vous convient, un espace client se construit à part : c'est un autre projet, avec son devis.",
+          "a_en": "They are better off using your software's portal, which your team already opens every day. If none suits you, a client area can be built separately: that is another project, with its own quote."
+        },
+        {
+          "q_fr": "Un fournisseur me propose un site clé en main. Je signe ?",
+          "q_en": "A supplier offers me a turnkey website. Should I sign?",
+          "a_fr": "Oui, si vous voulez seulement une adresse et un numéro en ligne. Avant de signer, copiez une phrase de ses textes dans Google : si dix cabinets l'affichent déjà, votre page aura du mal à sortir. Demandez aussi à qui appartient le nom de domaine.",
+          "a_en": "Yes, if you only want an address and a number online. Before signing, paste a sentence from its texts into Google: if ten firms already display it, your page will struggle to come up. Also ask who owns the domain name."
+        },
+        {
+          "q_fr": "Combien de temps faut-il ?",
+          "q_en": "How long does it take?",
+          "a_fr": "Vos textes en décident plus que notre travail, et le délai se fixe à l'audit. Un départ en juin vous laisse l'été pour écrire, loin de la période fiscale.",
+          "a_en": "Your texts decide more than our work does, and the timeline is set at the audit. Starting in June leaves you the summer for writing, well away from tax season."
+        },
+        {
+          "q_fr": "Qui met à jour les échéances et les horaires ?",
+          "q_en": "Who updates deadlines and opening hours?",
+          "a_fr": "Votre équipe, ou nous : l'entretien coûte {{prix.web.maintenance.essentielle}} € HT par mois, avec les sauvegardes, la sécurité, deux petites modifications et {{prix.hebergement}} € de frais d'hébergement. La maintenance s'arrête quand vous voulez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.",
+          "a_en": "Your team, or us: upkeep costs €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with backups, security, two small changes and €{{prix.hebergement}} of hosting costs. Maintenance stops whenever you like. Would you rather have accounts in your own name? We manage them at the same price, and we remain responsible for them. You can take the code, change it and hand it to someone else."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit gratuit",
+      "kicker_en": "§ Free audit",
+      "h2_fr": "Votre site donne-t-il un prix, un logiciel et un prénom ?",
+      "h2_en": "Does your website show a price, a software name and a first name?",
+      "subtitle_fr": "Nous l'ouvrons avec vous, 45 minutes en visio, gratuitement. Vous gardez la liste écrite de ce qu'un dirigeant n'y trouve pas.",
+      "subtitle_en": "We open it with you, 45 minutes by video call, free of charge. You keep the written list of what a business owner cannot find there.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        }
+      ]
+    }
+  ]
+}

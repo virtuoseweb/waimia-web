@@ -1,0 +1,583 @@
+{
+  "$schema": "../../../schemas/generated/services.page.schema.json",
+  "title_fr": "Développement d'application mobile iOS et Android · Waimia",
+  "seoTitle_fr": "Développement d'application mobile iOS et Android : prix",
+  "title_en": "Mobile app development for iOS and Android · Waimia",
+  "seoTitle_en": "Mobile app development for iOS and Android: price",
+  "description_fr": "Développement d'application mobile iOS et Android dès {{prix.web.app.mobile}} € HT : ce que le prix comprend, et le tableau pour savoir si une page web suffit.",
+  "description_en": "Mobile app development for iOS and Android from €{{prix.web.app.mobile.en}} excl. VAT: what the price covers, and a table to tell whether a web page is enough.",
+  "slug": "application-mobile",
+  "publishedAt": "2026-12-24T00:00:00.000Z",
+  "updatedAt": "2026-12-24T00:00:00.000Z",
+  "category": "applications",
+  "tags": [
+    "developpement-application-mobile",
+    "agence-application-mobile",
+    "creation-application-mobile",
+    "application-ios-android",
+    "application-web-installable"
+  ],
+  "sources": [
+    {
+      "name": "Apple Developer, Become a member (99 USD par an, numéro D-U-N-S, site et e-mail au nom de domaine de l'entreprise), lu le 24 décembre 2026",
+      "url": "https://developer.apple.com/programs/enroll/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Apple Developer, App Review (délais d'examen et motifs de refus fréquents), lu le 24 décembre 2026",
+      "url": "https://developer.apple.com/distribute/app-review/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Apple Developer, App Review Guidelines (règles 3.1.3, 4.2 et 4.5.4), lues le 24 décembre 2026",
+      "url": "https://developer.apple.com/app-store/review/guidelines/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Apple Developer, Changes for apps in the European Union (commissions en vigueur depuis le 1er octobre 2026), lu le 24 décembre 2026",
+      "url": "https://developer.apple.com/support/apps-in-the-eu/",
+      "type": "enterprise",
+      "publishedAt": "2026-10-01"
+    },
+    {
+      "name": "Apple, App Store Connect Help, Manage European Union Digital Services Act trader requirements (coordonnées du vendeur affichées), lu le 24 décembre 2026",
+      "url": "https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Apple Developer, Unlisted app distribution (application ouverte par un lien direct), lu le 24 décembre 2026",
+      "url": "https://developer.apple.com/support/unlisted-app-distribution/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Play Console, Premiers pas avec la Play Console (inscription : 25 USD, une fois), lue le 24 décembre 2026",
+      "url": "https://support.google.com/googleplay/android-developer/answer/6112435?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Play Console, Choisir un type de compte de développeur (numéro D-U-N-S gratuit), lue le 24 décembre 2026",
+      "url": "https://support.google.com/googleplay/android-developer/answer/13634885?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Play Console, Frais de service (barème de l'Espace économique européen depuis le 30 juin 2026), lue le 24 décembre 2026",
+      "url": "https://support.google.com/googleplay/android-developer/answer/112622?hl=fr",
+      "type": "enterprise",
+      "publishedAt": "2026-06-30"
+    },
+    {
+      "name": "Aide Google Play Console, Exigences liées au niveau d'API cible pour les applications Google Play (Android 16 depuis le 31 août 2026), lue le 24 décembre 2026",
+      "url": "https://support.google.com/googleplay/android-developer/answer/11926878?hl=fr",
+      "type": "enterprise",
+      "publishedAt": "2026-08-31"
+    },
+    {
+      "name": "Aide Google Play Console, Publier des applications privées, lue le 24 décembre 2026",
+      "url": "https://support.google.com/googleplay/android-developer/answer/9874937?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "WebKit (Apple), Updates to Storage Policy (données d'une page web effaçables par le téléphone), 10 août 2023, lu le 24 décembre 2026",
+      "url": "https://webkit.org/blog/14403/updates-to-storage-policy/",
+      "type": "enterprise",
+      "publishedAt": "2023-08-10"
+    },
+    {
+      "name": "WebKit (Apple), Tracking Prevention in WebKit (Bluetooth, NFC et position en arrière-plan non proposés), lu le 24 décembre 2026",
+      "url": "https://webkit.org/tracking-prevention/",
+      "type": "enterprise"
+    },
+    {
+      "name": "CNIL, Applications mobiles : la CNIL publie ses recommandations pour mieux protéger la vie privée, 24 septembre 2024, mises à jour le 8 avril 2025, lues le 24 décembre 2026",
+      "url": "https://www.cnil.fr/fr/recommandations-applications-mobiles",
+      "type": "state",
+      "publishedAt": "2025-04-08"
+    }
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Développement d'application mobile iOS et Android pour TPE et PME",
+    "priceRange": "{{prix.web.app.mobile}} €",
+    "priceMin": 3000
+  },
+  "faq_fr": [
+    {
+      "q": "Une application à {{prix.web.app.mobile}} €, est-ce du bricolage ?",
+      "a": "Non, tant qu'elle ne fait qu'une chose. À ce prix, n'attendez ni réseau social, ni place de marché. Un devis plus élevé couvre souvent plusieurs parcours. Avant de choisir une agence ou un développeur d'application mobile, comparez ce que chaque devis contient."
+    },
+    {
+      "q": "iPhone, Android, natif, hybride : que faut-il choisir ?",
+      "a": "Pour vos clients, iPhone et Android : vous ne choisissez pas leur téléphone. Pour votre équipe, regardez ce qu'elle a en poche : si tout le monde est sous Android, un seul magasin suffit. « Natif » veut dire écrit une fois par système, « hybride », une seule fois pour les deux. Le devis dit lequel, et pourquoi."
+    },
+    {
+      "q": "L'application est réservée à mon équipe. Passe-t-elle quand même par les magasins ?",
+      "a": "Chez Apple, oui : elle est examinée, puis s'ouvre par un lien, sans apparaître dans les recherches. Chez Google, une application privée passe par Google Play d'entreprise, pour votre seule organisation. Au bureau, une page web évite les deux."
+    },
+    {
+      "q": "Faut-il un site internet en plus de l'application ?",
+      "a": "Oui, même court. Pour inscrire une société, Apple demande un site en ligne à son nom de domaine. Une page de réseau social ne compte pas. Ce site donne aussi le lien de téléchargement et vos règles sur les données personnelles."
+    },
+    {
+      "q": "Puis-je commencer par une page web avant de créer une application mobile ?",
+      "a": "C'est souvent le bon ordre : la page vous montre si les gens reviennent. Les comptes et les données peuvent resservir ensuite ; les écrans du téléphone sont à refaire. Dites-le à l'audit, pour que la première version le prévoie."
+    },
+    {
+      "q": "Combien coûte une application mobile chaque mois, une fois en ligne ?",
+      "a": "La maintenance, dès {{prix.maintenance.p1}} € HT par mois. L'adhésion à Apple s'y ajoute, une fois par an. Le forfait comprend {{prix.hebergement}} € de frais d'hébergement par mois, assez pour la plupart des projets. Au-delà, vous payez le coût réel, sans marge. Vous préférez un hébergement à votre nom ? Nous le gérons au même prix, et nous en restons responsables."
+    },
+    {
+      "q": "Combien de temps prend la création d'une application mobile ?",
+      "a": "Le délai est écrit dans votre devis. Repère : le site d'Amploi, formulaires et CRM (le fichier clients) compris, a été livré en six semaines. Ajoutez l'ouverture des comptes et l'examen d'Apple et de Google."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Is a €{{prix.web.app.mobile.en}} app too cheap to be serious?",
+      "a": "No, as long as it does one thing. At that price, expect neither a social network nor a marketplace. A higher quote often covers several journeys. Before choosing an agency or a mobile app developer, compare what each quote contains."
+    },
+    {
+      "q": "iPhone, Android, native, hybrid: which should I choose?",
+      "a": "For your customers, iPhone and Android: you do not choose their phone. For your team, look at what they carry: if everyone is on Android, one store is enough. “Native” means written once per system, “hybrid”, written once for both. The quote says which one, and why."
+    },
+    {
+      "q": "The app is for my team only. Does it still go through the stores?",
+      "a": "With Apple, yes: it is reviewed, then opens through a link, without showing up in searches. With Google, a private app goes through managed Google Play, for your organisation only. In the office, a web page avoids both."
+    },
+    {
+      "q": "Do I need a website on top of the app?",
+      "a": "Yes, even a short one. To enrol a company, Apple asks for a live website on its own domain name. A social media page does not count. That website also gives the download link and your rules on personal data."
+    },
+    {
+      "q": "Can I start with a web page before building a mobile app?",
+      "a": "It is often the right order: the page shows you whether people come back. Accounts and data can be reused afterwards; the phone screens have to be redone. Say so at the audit, so that the first version plans for it."
+    },
+    {
+      "q": "How much does a mobile app cost each month, once it is live?",
+      "a": "Maintenance, from €{{prix.maintenance.p1}} excl. VAT a month. The Apple membership comes on top, once a year. The plan includes €{{prix.hebergement}} of hosting costs a month, enough for most projects. Beyond that, you pay the actual cost, with no margin. Would you rather have the hosting in your own name? We manage it at the same price, and we remain responsible for it."
+    },
+    {
+      "q": "How long does it take to build a mobile app?",
+      "a": "The timeline is written in your quote. A reference point: the Amploi website, including forms and CRM (the customer file), was delivered in six weeks. Add the opening of the accounts and the review by Apple and Google."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/claude-vs-chatgpt-pme-v2-deux-portes-paper.webp",
+        "alt_fr": "Illustration : deux portes identiques seules sur une plaine, une personne de dos hésite entre elles",
+        "alt_en": "Illustration: two identical doors alone on a plain, a person seen from behind hesitates between them",
+        "side": "right"
+      },
+      "kicker_fr": "§ Application mobile",
+      "kicker_en": "§ Mobile app",
+      "h1_fr": "Développement d'<i class=\"acc\">application mobile</i> iOS et Android",
+      "h1_en": "<i class=\"acc\">Mobile app</i> development for iOS and Android",
+      "lede_fr": "Suivre un trajet écran éteint demande une application, dès {{prix.web.app.mobile}} € HT. Pour réserver une table, une page web suffit. Nous tranchons ensemble, puis construisons votre <a href=\"/services/applications-internes\">application métier sur mesure</a>.",
+      "lede_en": "Following a route with the screen off takes an app, from €{{prix.web.app.mobile.en}} excl. VAT. To book a table, a web page is enough. We settle it together, then build your <a href=\"/services/applications-internes\">custom business application</a>.",
+      "badges": [
+        {
+          "label_fr": "iPhone et Android",
+          "label_en": "iPhone and Android"
+        },
+        {
+          "label_fr": "Devis écrit après l'audit",
+          "label_en": "Written quote after the audit"
+        },
+        {
+          "label_fr": "Code remis",
+          "label_en": "Code handed over"
+        },
+        {
+          "label_fr": "Une page web, si elle suffit",
+          "label_en": "A web page, if it does the job"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme#site-web-logiciel",
+        "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon Beros, ingénieur en systèmes IA",
+        "line_fr": "Appel direct avec Simon, sans commercial. 45 minutes en visio, puis, par écrit, ce que votre application doit faire en premier.",
+        "line_en": "A direct call with Simon, no salesperson. 45 minutes by video call, then, in writing, what your app must do first."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Combien coûte le développement d'une application mobile, et que comprend le prix ?",
+      "question_en": "How much does mobile app development cost, and what does the price cover?",
+      "answer_fr": "Le développement d'une application mobile démarre à {{prix.web.app.mobile}} € HT chez Waimia, sur devis. Ce prix paie un seul parcours, sur iPhone et sur Android : réserver, commander ou remplir un bon. Le code vous est remis. Si une page web installée sur le téléphone fait l'affaire, nous vous le disons avant le devis.",
+      "answer_en": "At Waimia, mobile app development starts at €{{prix.web.app.mobile.en}} excl. VAT, on quote. That price pays for a single journey, on iPhone and on Android: book, order or fill in a job sheet. The code is handed over to you. If a web page installed on the phone does the job, we tell you before quoting."
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ Ce que vous payez, et à qui",
+      "kicker_en": "§ What you pay, and to whom",
+      "metrics": [
+        {
+          "value": "{{prix.web.app.mobile}} €",
+          "label_fr": "HT à Waimia, prix de départ du développement, sur devis",
+          "label_en": "excl. VAT to Waimia, starting price of the development, on quote",
+          "emphasis": true
+        },
+        {
+          "value": "99 $",
+          "label_fr": "par an à Apple, pour publier sur l'App Store (tarif public, décembre 2026)",
+          "label_en": "a year to Apple, to publish on the App Store (public price, December 2026)",
+          "emphasis": false
+        },
+        {
+          "value": "25 $",
+          "label_fr": "une seule fois à Google, pour le Play Store (tarif public, décembre 2026)",
+          "label_en": "once to Google, for the Play Store (public price, December 2026)",
+          "emphasis": false
+        },
+        {
+          "value": "45 min",
+          "label_fr": "d'audit gratuit en visio, avec notre avis écrit : application ou page web",
+          "label_en": "for the free audit by video call, with our opinion in writing: app or web page",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2>Une application se justifie quand une page web ne sait pas faire</h2>\n<p>Une page web s'installe aussi, on parle alors de PWA : une icône sur l'écran d'accueil, sans magasin, <a href=\"https://support.apple.com/fr-fr/guide/iphone/iphea86e5236/ios\" rel=\"noopener noreferrer\" target=\"_blank\">sur iPhone</a> comme <a href=\"https://support.google.com/chrome/answer/9658361?hl=fr&amp;co=GENIE.Platform%3DAndroid\" rel=\"noopener noreferrer\" target=\"_blank\">sur Android</a>.</p>\n<table><thead><tr><th>Ce qu'il vous faut</th><th>Une page web installée</th><th>Une application</th></tr></thead><tbody>\n<tr><td>Prévenir par une notification</td><td>Oui, si la personne accepte ; sur iPhone, <a href=\"https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/\" rel=\"noopener noreferrer\" target=\"_blank\">une fois la page ajoutée</a> à l'écran d'accueil</td><td>Oui, si la personne accepte</td></tr>\n<tr><td>Saisir toute une journée sans réseau</td><td>Possible si la page est prévue pour cela ; sinon, le téléphone peut <a href=\"https://webkit.org/blog/14403/updates-to-storage-policy/\" rel=\"noopener noreferrer\" target=\"_blank\">effacer ce qu'elle garde</a></td><td>Oui, l'envoi attend le retour du réseau</td></tr>\n<tr><td>Lire une puce sans contact, parler à un appareil Bluetooth, suivre un trajet écran éteint</td><td>Non sur iPhone : <a href=\"https://webkit.org/tracking-prevention/\" rel=\"noopener noreferrer\" target=\"_blank\">Safari ne le propose pas</a></td><td>Oui, avec l'accord de la personne</td></tr>\n<tr><td>Figurer dans l'App Store et le Play Store</td><td>Non : un lien ou un QR code l'ouvre</td><td>Oui, après un examen</td></tr>\n<tr><td>Corriger une erreur</td><td>Tout de suite, pour tout le monde</td><td>Après un nouvel examen, puis téléphone par téléphone</td></tr>\n<tr><td>Servir aussi sur un ordinateur</td><td>Oui, à la même adresse</td><td>Mal : prévoyez une page web en plus</td></tr>\n</tbody></table>\n<p>Il vous faut une des lignes où la page web échoue ? Prenez l'application. Sinon, commencez par la page : un <a href=\"/services/portail-client\">portail client sur mesure</a> s'ouvre ainsi sur tous les téléphones.</p>\n<p>Vous avez déjà un prototype, fait avec Lovable par exemple ? C'est une application web : notre <a href=\"/services/lovable\">agence Lovable</a> repart de là.</p>\n<p>Vous voulez vendre l'accès à vos propres clients, par abonnement ? C'est un autre projet, le <a href=\"/services/mvp-saas\">développement de MVP SaaS</a>.</p>",
+      "html_en": "<h2>An app is justified when a web page cannot do the job</h2>\n<p>A web page can be installed too, and is then called a PWA: an icon on the home screen, no store, <a href=\"https://support.apple.com/fr-fr/guide/iphone/iphea86e5236/ios\" rel=\"noopener noreferrer\" target=\"_blank\">on iPhone</a> and <a href=\"https://support.google.com/chrome/answer/9658361?hl=fr&amp;co=GENIE.Platform%3DAndroid\" rel=\"noopener noreferrer\" target=\"_blank\">on Android</a> alike (guides in French).</p>\n<table><thead><tr><th>What you need</th><th>An installed web page</th><th>An app</th></tr></thead><tbody>\n<tr><td>Alert people with a notification</td><td>Yes, if the person agrees; on iPhone, <a href=\"https://webkit.org/blog/13878/web-push-for-web-apps-on-ios-and-ipados/\" rel=\"noopener noreferrer\" target=\"_blank\">once the page is added</a> to the home screen</td><td>Yes, if the person agrees</td></tr>\n<tr><td>Enter data for a whole day with no signal</td><td>Possible if the page is built for it; otherwise the phone may <a href=\"https://webkit.org/blog/14403/updates-to-storage-policy/\" rel=\"noopener noreferrer\" target=\"_blank\">erase what it stores</a></td><td>Yes, sending waits until the signal is back</td></tr>\n<tr><td>Read a contactless tag, talk to a Bluetooth device, follow a route with the screen off</td><td>Not on iPhone: <a href=\"https://webkit.org/tracking-prevention/\" rel=\"noopener noreferrer\" target=\"_blank\">Safari does not offer it</a></td><td>Yes, with the person's consent</td></tr>\n<tr><td>Be listed on the App Store and the Play Store</td><td>No: a link or a QR code opens it</td><td>Yes, after a review</td></tr>\n<tr><td>Fix a mistake</td><td>Right away, for everyone</td><td>After another review, then phone by phone</td></tr>\n<tr><td>Work on a computer too</td><td>Yes, at the same address</td><td>Poorly: plan a web page as well</td></tr>\n</tbody></table>\n<p>If you need one of the lines where the web page fails, go for the app. Otherwise start with the page: a <a href=\"/services/portail-client\">custom client portal</a> opens that way on every phone.</p>\n<p>Do you already have a prototype, made with Lovable for instance? It is a web application: our <a href=\"/services/lovable\">Lovable agency</a> starts from there.</p>\n<p>Do you want to sell access to your own customers, by subscription? That is another project, <a href=\"/services/mvp-saas\">SaaS MVP development</a>.</p>"
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper",
+      "kicker_fr": "§ Dans le devis",
+      "kicker_en": "§ In the quote",
+      "title_fr": "Ce que le prix de départ comprend, et ce qui se paie à part",
+      "title_en": "What the starting price covers, and what is paid separately",
+      "lead_fr": "Un parcours, c'est ce que la personne vient faire, du premier écran au dernier.",
+      "lead_en": "A journey is what the person comes to do, from the first screen to the last.",
+      "items": [
+        {
+          "title_fr": "Un parcours entier",
+          "title_en": "One full journey",
+          "body_fr": "Votre client choisit un créneau et reçoit sa confirmation. Ou votre équipe remplit un bon, et il arrive au bureau avant elle.",
+          "body_en": "Your customer picks a slot and gets a confirmation. Or your team fills in a job sheet, and it reaches the office before they do.",
+          "format_fr": "COMPRIS",
+          "format_en": "INCLUDED"
+        },
+        {
+          "title_fr": "iPhone et Android",
+          "title_en": "iPhone and Android",
+          "body_fr": "Une application pour chacun, dans le même devis. Personne ne changera de téléphone pour vous faire plaisir.",
+          "body_en": "An app for each, in the same quote. Nobody will change phones just to please you.",
+          "format_fr": "COMPRIS",
+          "format_en": "INCLUDED"
+        },
+        {
+          "title_fr": "Un prototype d'abord",
+          "title_en": "A prototype first",
+          "body_fr": "Il s'essaie avant la version de production. C'est le moment de tout contester.",
+          "body_en": "You try it before the production release. That is the time to question everything.",
+          "format_fr": "COMPRIS",
+          "format_en": "INCLUDED"
+        },
+        {
+          "title_fr": "Le code",
+          "title_en": "The code",
+          "body_fr": "Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.",
+          "body_en": "You can take the code, change it and hand it to someone else.",
+          "format_fr": "REMIS",
+          "format_en": "HANDED OVER"
+        },
+        {
+          "title_fr": "Les branchements",
+          "title_en": "Connections",
+          "body_fr": "Un paiement par carte avec Stripe, un agenda, votre logiciel de gestion : chacun dépend du parcours. Le devis les nomme un par un.",
+          "body_en": "Card payment with Stripe, a calendar, your business software: each depends on the journey. The quote names them one by one.",
+          "format_fr": "AU DEVIS",
+          "format_en": "IN THE QUOTE"
+        },
+        {
+          "title_fr": "Ce qui se paie à part",
+          "title_en": "What is paid separately",
+          "body_fr": "Les comptes Apple et Google, l'entretien après la sortie (hébergement compris), tout parcours de plus. Le devis dit aussi qui publie l'application.",
+          "body_en": "The Apple and Google accounts, upkeep after release (hosting included), any further journey. The quote also says who publishes the app.",
+          "format_fr": "EN PLUS",
+          "format_en": "EXTRA"
+        }
+      ]
+    },
+    {
+      "type": "cta-band",
+      "text_fr": "Aucune application mobile publiée chez nous, à ce jour : jugez-nous sur le prototype.",
+      "text_en": "No mobile app published by us so far: judge us on the prototype.",
+      "cta": {
+        "label_fr": "Voir nos applications métier sur mesure →",
+        "label_en": "See our custom business applications →",
+        "href": "/services/applications-internes",
+        "variant": "ghost"
+      },
+      "background": "paper-3"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Comment ça se passe",
+      "kicker_en": "§ How it works",
+      "h2_fr": "Vous tenez le prototype en main avant que le vrai travail commence",
+      "h2_en": "You hold the prototype in your hand before the real work begins",
+      "intro_fr": "Vous parlez à celui qui construit. S'il faut un autre savoir-faire, Simon fait appel à un partenaire.",
+      "intro_en": "You talk to the person who builds. If another skill is needed, Simon calls on a partner.",
+      "steps": [
+        {
+          "title_fr": "L'audit",
+          "title_en": "The audit",
+          "meta_fr": "45 minutes, gratuit, en visio",
+          "meta_en": "45 minutes, free, by video call",
+          "body_fr": "Qui s'en sert, où, combien de fois par semaine ? Notre avis vous arrive par écrit, sous trois jours ouvrés : une application, une page web, ou ni l'une ni l'autre.",
+          "body_en": "Who uses it, where, how many times a week? Our opinion reaches you in writing within three business days: an app, a web page, or neither."
+        },
+        {
+          "title_fr": "Le prototype",
+          "title_en": "The prototype",
+          "meta_fr": "Avec des données d'essai",
+          "meta_en": "With test data",
+          "body_fr": "Les écrans s'ouvrent sur votre téléphone. Tendez-le à un client sans rien lui expliquer, et regardez où il s'arrête.",
+          "body_en": "The screens open on your phone. Hand it to a customer without explaining anything, and watch where they stop."
+        },
+        {
+          "title_fr": "La version de production",
+          "title_en": "The production release",
+          "meta_fr": "Le gros du travail",
+          "meta_en": "Most of the work",
+          "body_fr": "Nous construisons les écrans que vous avez validés, puis les branchements écrits au devis. Vous l'essayez avant tout le monde.",
+          "body_en": "We build the screens you approved, then the connections written in the quote. You try it before anyone else."
+        },
+        {
+          "title_fr": "Les comptes",
+          "title_en": "The accounts",
+          "meta_fr": "Votre part",
+          "meta_en": "Your part",
+          "body_fr": "Ouvrez les comptes Apple et Google au nom de votre entreprise, dès la signature. Un papier qui manque peut retarder la sortie plus que le code.",
+          "body_en": "Open the Apple and Google accounts in your company's name as soon as you sign. A missing document can delay the release more than the code."
+        },
+        {
+          "title_fr": "La sortie",
+          "title_en": "The release",
+          "meta_fr": "Après l'examen d'Apple et de Google",
+          "meta_en": "After review by Apple and Google",
+          "body_fr": "L'application arrive sur les téléphones. Les premières remarques décident de la suite : un second parcours, ou une simple retouche.",
+          "body_en": "The app reaches people's phones. The first remarks decide what comes next: a second journey, or just a tweak."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "kicker_fr": "§ L'offre complète",
+      "kicker_en": "§ The full offer",
+      "h2_fr": "Prix d'une application mobile, et de la page web qui peut la remplacer",
+      "h2_en": "Price of a mobile app, and of the web page that can replace it",
+      "lede_fr": "Trois choses font monter un devis : un second parcours, un logiciel à relier, des droits différents selon les personnes.",
+      "lede_en": "Three things push a quote up: a second journey, software to connect, rights that differ from one person to another.",
+      "tiers": [
+        {
+          "name_fr": "Application mobile",
+          "name_en": "Mobile app",
+          "price": "{{prix.web.app.mobile}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "from, on quote · excl. VAT",
+          "features_fr": [
+            "Un parcours, sur iPhone et Android",
+            "Un prototype, puis la version de production",
+            "Code remis",
+            "Le devis vient après l'audit gratuit : 45 minutes, et un avis écrit"
+          ],
+          "features_en": [
+            "One journey, on iPhone and Android",
+            "A prototype, then the production release",
+            "Code handed over",
+            "The quote comes after the free audit: 45 minutes, and a written opinion"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Page web qui s'installe",
+          "name_en": "Web page you can install",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "from, on quote · excl. VAT",
+          "features_fr": [
+            "Un espace client ou un outil d'équipe, jusqu'à {{prix.systeme}} € HT",
+            "Une icône sur l'écran d'accueil, ni magasin ni examen",
+            "La même adresse sur ordinateur"
+          ],
+          "features_en": [
+            "A client area or a team tool, up to €{{prix.systeme.en}} excl. VAT",
+            "An icon on the home screen, no store, no review",
+            "The same address on a computer"
+          ],
+          "cta": {
+            "label_fr": "Voir le portail client",
+            "label_en": "See the client portal",
+            "href": "/services/portail-client",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "La garder en ligne",
+          "name_en": "Keeping it online",
+          "price": "{{prix.maintenance.p1}} €",
+          "period_fr": "à partir de · HT par mois",
+          "period_en": "from · excl. VAT per month",
+          "features_fr": [
+            "Un suivi chaque mois, {{prix.hebergement}} € de frais d'hébergement compris",
+            "Une correction ou un ajout : {{prix.horaire}} € HT de l'heure",
+            "La maintenance s'arrête quand vous voulez"
+          ],
+          "features_en": [
+            "A monthly check, with €{{prix.hebergement}} of hosting costs included",
+            "A fix or an addition: €{{prix.horaire}} excl. VAT an hour",
+            "Maintenance stops whenever you like"
+          ],
+          "cta": {
+            "label_fr": "Voir la page Tarifs",
+            "label_en": "See the Pricing page",
+            "href": "/tarifs",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Manage : nous l'exploitons",
+          "name_en": "Manage: we run it",
+          "price": "{{prix.web.saas.manage}} €",
+          "period_fr": "HT par mois",
+          "period_en": "excl. VAT per month",
+          "features_fr": [
+            "Hébergement, supervision, sauvegardes et sécurité",
+            "Corrections et nouveautés, une demande à la fois",
+            "Deux demandes à la fois : développement Pro, {{prix.web.dev.pro}} € HT par mois"
+          ],
+          "features_en": [
+            "Hosting, monitoring, backups and security",
+            "Fixes and new features, one request at a time",
+            "Two requests at a time: Pro development, €{{prix.web.dev.pro.en}} excl. VAT a month"
+          ],
+          "cta": {
+            "label_fr": "Voir les tarifs marketing digital",
+            "label_en": "See digital marketing pricing",
+            "href": "/tarifs/marketing-digital",
+            "variant": "ghost"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2>Apple et Google ont leur mot à dire, avant et après la sortie</h2>\n<p>Règles et barèmes de décembre 2026. Ils changent souvent : prévoyez une mise à jour par an.</p>\n<table><thead><tr><th>À prévoir</th><th>Apple, App Store</th><th>Google, Play Store</th></tr></thead><tbody>\n<tr><td>Le compte d'une société</td><td>Un numéro D-U-N-S (identifiant d'entreprise), un e-mail et un site <a href=\"https://developer.apple.com/programs/enroll/\" rel=\"noopener noreferrer\" target=\"_blank\">à votre nom de domaine</a></td><td>Le même numéro. Il est gratuit : <a href=\"https://support.google.com/googleplay/android-developer/answer/13634885?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google met en garde</a> contre ceux qui le facturent</td></tr>\n<tr><td>Le compte d'un indépendant</td><td>Votre nom légal s'affiche, pas votre marque</td><td>Avec un compte personnel, <a href=\"https://support.google.com/googleplay/android-developer/answer/14151465?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">12 testeurs pendant 14 jours</a> avant la première sortie</td></tr>\n<tr><td>L'examen</td><td><a href=\"https://developer.apple.com/distribute/app-review/\" rel=\"noopener noreferrer\" target=\"_blank\">Neuf dossiers sur dix</a> vus en moins de 48 heures</td><td><a href=\"https://support.google.com/googleplay/android-developer/answer/9859751?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Jusqu'à sept jours</a> pour certains comptes, parfois plus</td></tr>\n<tr><td>Un abonnement ou un contenu numérique vendu par leur achat intégré</td><td>En Europe, <a href=\"https://developer.apple.com/support/apps-in-the-eu/\" rel=\"noopener noreferrer\" target=\"_blank\">15 % de commission</a> pour une petite entreprise inscrite à son programme, 26 % sinon</td><td><a href=\"https://support.google.com/googleplay/android-developer/answer/112622?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">15 % aussi</a>, frais de facturation compris, sur le premier million de dollars de l'année</td></tr>\n<tr><td>Rester disponible</td><td>Retrait possible après <a href=\"https://developer.apple.com/help/app-review/safe-and-trusted-store/app-store-improvements\" rel=\"noopener noreferrer\" target=\"_blank\">trois ans sans mise à jour</a> et presque aucun téléchargement</td><td>Restée sous Android 14, l'application <a href=\"https://support.google.com/googleplay/android-developer/answer/11926878?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">n'est plus proposée</a> aux téléphones plus récents</td></tr>\n</tbody></table>\n<p>Un repas, un objet ou un rendez-vous payé dans l'application échappe à ces commissions : le client règle par carte.</p>\n<p>Chez Apple, <a href=\"https://developer.apple.com/distribute/app-review/\" rel=\"noopener noreferrer\" target=\"_blank\">plus de 40 % des points bloquants</a> tiennent à un travail inachevé : un plantage, un écran vide, un renseignement absent.</p>\n<p>Un site glissé tel quel dans une application est refusé aussi (<a href=\"https://developer.apple.com/app-store/review/guidelines/\" rel=\"noopener noreferrer\" target=\"_blank\">règle 4.2</a>).</p>\n<p>Une notification publicitaire demande un accord, et un bouton pour l'arrêter (règle 4.5.4). Gardez les notifications pour ce que la personne attend : un rendez-vous, une commande prête.</p>\n<p>En Europe, l'App Store affiche <a href=\"https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/\" rel=\"noopener noreferrer\" target=\"_blank\">l'adresse, le téléphone et l'e-mail du vendeur</a>. Vous travaillez de chez vous, inscrit en votre nom ? Une boîte postale peut remplacer l'adresse affichée.</p>\n<p>Ne demandez ni position ni contacts si le parcours s'en passe : la CNIL <a href=\"https://www.cnil.fr/fr/recommandations-applications-mobiles\" rel=\"noopener noreferrer\" target=\"_blank\">a annoncé des contrôles</a> dès 2025.</p>\n<p>Pour préparer l'audit, lisez <a href=\"/blog/application-metier-exemples-pme\">Application métier : définition, types et exemples</a>. Puis remplissez le <a href=\"/ressources/outils/modele-cahier-des-charges-application-metier\">modèle de cahier des charges d'une application métier (PDF)</a>.</p>",
+      "html_en": "<h2>Apple and Google have their say, before and after release</h2>\n<p>Rules and fees as of December 2026. They change often: plan for one update a year. Google's and the CNIL's pages are linked in French.</p>\n<table><thead><tr><th>To plan for</th><th>Apple, App Store</th><th>Google, Play Store</th></tr></thead><tbody>\n<tr><td>A company's account</td><td>A D-U-N-S number (a business identifier), an email and a website <a href=\"https://developer.apple.com/programs/enroll/\" rel=\"noopener noreferrer\" target=\"_blank\">on your own domain name</a></td><td>The same number. It is free: <a href=\"https://support.google.com/googleplay/android-developer/answer/13634885?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google warns</a> against those who charge for it</td></tr>\n<tr><td>A sole trader's account</td><td>Your legal name is displayed, not your brand</td><td>With a personal account, <a href=\"https://support.google.com/googleplay/android-developer/answer/14151465?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">12 testers for 14 days</a> before the first release</td></tr>\n<tr><td>The review</td><td><a href=\"https://developer.apple.com/distribute/app-review/\" rel=\"noopener noreferrer\" target=\"_blank\">Nine submissions out of ten</a> seen in under 48 hours</td><td><a href=\"https://support.google.com/googleplay/android-developer/answer/9859751?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Up to seven days</a> for some accounts, sometimes longer</td></tr>\n<tr><td>A subscription or digital content sold through their in-app purchase</td><td>In the EU, <a href=\"https://developer.apple.com/support/apps-in-the-eu/\" rel=\"noopener noreferrer\" target=\"_blank\">15% commission</a> for a small business enrolled in its programme, 26% otherwise</td><td><a href=\"https://support.google.com/googleplay/android-developer/answer/112622?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">15% too</a>, billing fee included, on the first million dollars of the year</td></tr>\n<tr><td>Staying available</td><td>May be removed after <a href=\"https://developer.apple.com/help/app-review/safe-and-trusted-store/app-store-improvements\" rel=\"noopener noreferrer\" target=\"_blank\">three years without an update</a> and almost no downloads</td><td>Left on Android 14, the app <a href=\"https://support.google.com/googleplay/android-developer/answer/11926878?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">is no longer offered</a> to more recent phones</td></tr>\n</tbody></table>\n<p>A meal, an object or an appointment paid for in the app is exempt from these commissions: the customer pays by card.</p>\n<p>At Apple, <a href=\"https://developer.apple.com/distribute/app-review/\" rel=\"noopener noreferrer\" target=\"_blank\">over 40% of unresolved issues</a> come down to unfinished work: a crash, an empty screen, missing information.</p>\n<p>A website dropped as is into an app is rejected too (<a href=\"https://developer.apple.com/app-store/review/guidelines/\" rel=\"noopener noreferrer\" target=\"_blank\">guideline 4.2</a>).</p>\n<p>A promotional notification requires consent, and a button to stop it (guideline 4.5.4). Keep notifications for what people are waiting for: an appointment, an order that is ready.</p>\n<p>In Europe, the App Store displays <a href=\"https://developer.apple.com/help/app-store-connect/manage-compliance-information/manage-european-union-digital-services-act-trader-requirements/\" rel=\"noopener noreferrer\" target=\"_blank\">the seller's address, phone number and email</a>. Do you work from home, enrolled in your own name? A P.O. box can replace the address on display.</p>\n<p>Do not ask for someone's location or contacts if the journey works without them: the CNIL, the French data protection authority, <a href=\"https://www.cnil.fr/fr/recommandations-applications-mobiles\" rel=\"noopener noreferrer\" target=\"_blank\">announced inspections</a> from 2025.</p>\n<p>To prepare for the audit, read <a href=\"/blog/application-metier-exemples-pme\">Business application: definition, types and examples</a>. Then fill in the <a href=\"/ressources/outils/modele-cahier-des-charges-application-metier\">business app specification template (PDF)</a>.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequent questions",
+      "h2_fr": "Application mobile : vos questions",
+      "h2_en": "Mobile app: your questions",
+      "items": [
+        {
+          "q_fr": "Une application à {{prix.web.app.mobile}} €, est-ce du bricolage ?",
+          "q_en": "Is a €{{prix.web.app.mobile.en}} app too cheap to be serious?",
+          "a_fr": "Non, tant qu'elle ne fait qu'une chose. À ce prix, n'attendez ni réseau social, ni place de marché. Un devis plus élevé couvre souvent plusieurs parcours. Avant de choisir une agence ou un développeur d'application mobile, comparez ce que chaque devis contient.",
+          "a_en": "No, as long as it does one thing. At that price, expect neither a social network nor a marketplace. A higher quote often covers several journeys. Before choosing an agency or a mobile app developer, compare what each quote contains."
+        },
+        {
+          "q_fr": "iPhone, Android, natif, hybride : que faut-il choisir ?",
+          "q_en": "iPhone, Android, native, hybrid: which should I choose?",
+          "a_fr": "Pour vos clients, iPhone et Android : vous ne choisissez pas leur téléphone. Pour votre équipe, regardez ce qu'elle a en poche : si tout le monde est sous Android, un seul magasin suffit. « Natif » veut dire écrit une fois par système, « hybride », une seule fois pour les deux. Le devis dit lequel, et pourquoi.",
+          "a_en": "For your customers, iPhone and Android: you do not choose their phone. For your team, look at what they carry: if everyone is on Android, one store is enough. “Native” means written once per system, “hybrid”, written once for both. The quote says which one, and why."
+        },
+        {
+          "q_fr": "L'application est réservée à mon équipe. Passe-t-elle quand même par les magasins ?",
+          "q_en": "The app is for my team only. Does it still go through the stores?",
+          "a_fr": "Chez Apple, oui : elle est examinée, puis s'ouvre par un lien, sans apparaître dans les recherches. Chez Google, une application privée passe par Google Play d'entreprise, pour votre seule organisation. Au bureau, une page web évite les deux.",
+          "a_en": "With Apple, yes: it is reviewed, then opens through a link, without showing up in searches. With Google, a private app goes through managed Google Play, for your organisation only. In the office, a web page avoids both."
+        },
+        {
+          "q_fr": "Faut-il un site internet en plus de l'application ?",
+          "q_en": "Do I need a website on top of the app?",
+          "a_fr": "Oui, même court. Pour inscrire une société, Apple demande un site en ligne à son nom de domaine. Une page de réseau social ne compte pas. Ce site donne aussi le lien de téléchargement et vos règles sur les données personnelles.",
+          "a_en": "Yes, even a short one. To enrol a company, Apple asks for a live website on its own domain name. A social media page does not count. That website also gives the download link and your rules on personal data."
+        },
+        {
+          "q_fr": "Puis-je commencer par une page web avant de créer une application mobile ?",
+          "q_en": "Can I start with a web page before building a mobile app?",
+          "a_fr": "C'est souvent le bon ordre : la page vous montre si les gens reviennent. Les comptes et les données peuvent resservir ensuite ; les écrans du téléphone sont à refaire. Dites-le à l'audit, pour que la première version le prévoie.",
+          "a_en": "It is often the right order: the page shows you whether people come back. Accounts and data can be reused afterwards; the phone screens have to be redone. Say so at the audit, so that the first version plans for it."
+        },
+        {
+          "q_fr": "Combien coûte une application mobile chaque mois, une fois en ligne ?",
+          "q_en": "How much does a mobile app cost each month, once it is live?",
+          "a_fr": "La maintenance, dès {{prix.maintenance.p1}} € HT par mois. L'adhésion à Apple s'y ajoute, une fois par an. Le forfait comprend {{prix.hebergement}} € de frais d'hébergement par mois, assez pour la plupart des projets. Au-delà, vous payez le coût réel, sans marge. Vous préférez un hébergement à votre nom ? Nous le gérons au même prix, et nous en restons responsables.",
+          "a_en": "Maintenance, from €{{prix.maintenance.p1}} excl. VAT a month. The Apple membership comes on top, once a year. The plan includes €{{prix.hebergement}} of hosting costs a month, enough for most projects. Beyond that, you pay the actual cost, with no margin. Would you rather have the hosting in your own name? We manage it at the same price, and we remain responsible for it."
+        },
+        {
+          "q_fr": "Combien de temps prend la création d'une application mobile ?",
+          "q_en": "How long does it take to build a mobile app?",
+          "a_fr": "Le délai est écrit dans votre devis. Repère : le site d'Amploi, formulaires et CRM (le fichier clients) compris, a été livré en six semaines. Ajoutez l'ouverture des comptes et l'examen d'Apple et de Google.",
+          "a_en": "The timeline is written in your quote. A reference point: the Amploi website, including forms and CRM (the customer file), was delivered in six weeks. Add the opening of the accounts and the review by Apple and Google."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit gratuit",
+      "kicker_en": "§ Free audit",
+      "h2_fr": "Qui ouvrira votre application, et où sera-t-il à ce moment-là ?",
+      "h2_en": "Who will open your app, and where will they be at that moment?",
+      "subtitle_fr": "Racontez-nous la scène en visio : 45 minutes, gratuites. Vous choisissez un créneau, vous recevez le lien, puis notre avis écrit.",
+      "subtitle_en": "Tell us the scene by video call: 45 minutes, free of charge. You pick a time, you get the link, then our opinion in writing.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        }
+      ]
+    }
+  ]
+}
