@@ -13,6 +13,11 @@
 //  5. Système commercial (SALES_SYSTEM_FLOOR_EUR) : le prix d'entrée mensuel ne s'écrit pas
 //     en dur dans le contenu (jeton `{{prix.commercial}}`), `seo.priceMin` des pages qui
 //     l'utilisent vaut la source, et la page bâtie n'affiche jamais « Dès 0 € ».
+//  6. Sites internet (WEB_PRICING_EUR.site) : l'ancienne grille par taille d'entreprise ne revient
+//     pas. Dans src/, aucun jeton `prix.web.solo`, `.tpe` ou `.pme`. Dans le contenu qui cite la
+//     grille des sites, ni ancien montant en dur, ni prix « selon votre taille ». Sur les pages de
+//     vente de sites, prix des cartes par jeton et `seo.priceMin` égal à la source. Chaque option
+//     de `extra` figure dans les deux tableaux d'options.
 //
 // Usage : node scripts/check-pricing.mjs
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
@@ -42,7 +47,28 @@ if (formats.length === 0 || !Number.isFinite(salesFloor)) {
   process.exit(1);
 }
 
+// Sites : `site: { vitrine: 2000, … }` et `extra: { page: 150, … }` de WEB_PRICING_EUR.
+const group = (name) =>
+  Object.fromEntries(
+    [...(new RegExp(`^  ${name}: \\{([^}]*)\\}`, 'm').exec(pricingSrc)?.[1] ?? '').matchAll(/(\w+): (\d+)/g)].map((m) => [m[1], Number(m[2])]),
+  );
+const site = group('site');
+const options = Object.keys(group('extra'));
+if (!site.vitrine || !site.boutique || !site.complet || options.length === 0) {
+  console.error('check-pricing : WEB_PRICING_EUR.site ou .extra introuvable dans src/data/pricing.ts');
+  process.exit(1);
+}
+const SITE_SALES = /^src\/content\/(?:services\/site-web-ia|lp\/(?:site-web-intelligent|systeme-acquisition)\.json)/;
+const OPTION_TABLES = ['src/data/pages/tarifs-marketing-digital.json', 'src/content/services/site-web-ia.json'];
+
 const SP = '[ \\u00a0\\u202f]';
+// Jetons, montants et formules de l'ancienne grille par taille d'entreprise.
+const OLD_TOKEN = /prix\.web\.(?:waas\.)?(?:solo|tpe|pme)\b/g;
+const OLD_AMOUNT = new RegExp(`(?<![\\d.,])[12347][ \\u00a0\\u202f,.]?900(?!\\d)`, 'g');
+const BY_SIZE = new RegExp(
+  `(?:selon|suit)${SP}(?:la|votre)${SP}taille(?!${SP}du${SP})|grille${SP}par${SP}taille|taille${SP}de${SP}votre${SP}structure|(?:1${SP}à${SP}2|3${SP}à${SP}10|plus${SP}de${SP}10|une${SP}à${SP}deux|trois${SP}à${SP}dix)${SP}personnes|by${SP}(?:company${SP})?size\\b|size${SP}of${SP}your${SP}(?:business|organisation)|(?:1${SP}to${SP}2|3${SP}to${SP}10|more${SP}than${SP}10|one${SP}or${SP}two|three${SP}to${SP}ten)${SP}people`,
+  'gi',
+);
 // « 80 € HT de l'heure », « 80 €/h », « 80 € an hour », « €80 per hour », « 80 euros de l'heure »…
 const HOURLY = new RegExp(
   `(?:(\\d[\\d ]*|\\{\\{prix\\.horaire\\}\\})${SP}(?:€|euros)(?:${SP}HT|${SP}ex[ -]VAT)?(?:${SP}de l['’]heure|${SP}l['’]heure|${SP}an hour|${SP}per hour|${SP}?/ ?h\\b))|(?:€(\\d+|\\{\\{prix\\.horaire\\}\\})${SP}per hour)`,
@@ -77,7 +103,27 @@ for (const file of walk(join(ROOT, 'src'), ['.json', '.ts', '.astro', '.md', '.m
   if (SKIP.test(rel)) continue;
   const source = readFileSync(file, 'utf8');
   const lines = source.split('\n');
+  lines.forEach((line, i) => {
+    for (const m of line.matchAll(OLD_TOKEN)) errors.push(`${rel}:${i + 1} jeton de l'ancienne grille « ${m[0]} » : utiliser prix.web.site.* ou prix.web.waas.*`);
+  });
   if (isContent(rel)) {
+    if (source.includes('{{prix.web.site.')) {
+      lines.forEach((line, i) => {
+        for (const m of line.matchAll(OLD_AMOUNT)) errors.push(`${rel}:${i + 1} ancien prix de site « ${m[0]} » : utiliser {{prix.web.site.*}}`);
+        for (const m of line.matchAll(BY_SIZE)) errors.push(`${rel}:${i + 1} prix selon la taille d'entreprise « ${m[0]} » : le prix suit le type de site`);
+      });
+    }
+    if (SITE_SALES.test(rel)) {
+      lines.forEach((line, i) => {
+        if (/"price":\s*"[^"{]*\d/.test(line)) errors.push(`${rel}:${i + 1} prix de carte en dur : utiliser {{prix.web.site.*}}`);
+      });
+      const min = Number(/"priceMin":\s*(\d+)/.exec(source)?.[1]);
+      const expected = rel.endsWith('/shopify.json') ? site.boutique : site.vitrine;
+      if (min !== expected) errors.push(`${rel} seo.priceMin ${min} ≠ ${expected} (WEB_PRICING_EUR.site)`);
+    }
+    if (OPTION_TABLES.includes(rel)) {
+      for (const id of options) if (!source.includes(`"{{prix.web.extra.${id}.nom}}"`)) errors.push(`${rel} option « ${id} » absente du tableau d'options`);
+    }
     lines.forEach((line, i) => {
       for (const m of line.matchAll(TRAINING)) if (!isSprint(m)) errors.push(`${rel}:${i + 1} format de formation en dur « ${m[0]} » : utiliser {{prix.formation.*}}`);
       for (const m of line.matchAll(SALES)) errors.push(`${rel}:${i + 1} prix d'entrée commercial en dur « ${m[0]} » : utiliser {{prix.commercial}}`);
@@ -138,5 +184,5 @@ if (errors.length) {
   process.exit(1);
 }
 console.log(
-  `✓ check-pricing : taux horaire ${rate} € HT, ${formats.length} formats de formation (${formats.map((f) => `${f.hours} h / ${f.price} €`).join(', ')}) et prix d'entrée commercial ${salesFloor} € HT à source unique (src/ ${DIST ? `+ ${scanned} fichiers bâtis` : ', dist/ absent'}).`,
+  `✓ check-pricing : taux horaire ${rate} € HT, ${formats.length} formats de formation (${formats.map((f) => `${f.hours} h / ${f.price} €`).join(', ')}), prix d'entrée commercial ${salesFloor} € HT, sites ${site.vitrine} / ${site.boutique} / ${site.complet} € et ${options.length} options à source unique (src/ ${DIST ? `+ ${scanned} fichiers bâtis` : ', dist/ absent'}).`,
 );

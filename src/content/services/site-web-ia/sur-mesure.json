@@ -20,8 +20,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Développement web sur mesure : Astro et CMS headless pour PME",
-    "priceRange": "1900-12900€",
-    "priceMin": 1900,
+    "priceRange": "2000-12900€",
+    "priceMin": 2000,
     "priceMax": 12900
   },
   "faq_fr": [
@@ -51,7 +51,7 @@
     },
     {
       "q": "Combien de temps et combien ça coûte ?",
-      "a": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio. Des intégrations métier ou un espace restreint l'allongent : planning et jalons sont écrits avant signature. Le prix est fixe et suit la taille de votre structure : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages, {{prix.web.tpe.site}} € HT pour un site de TPE de 6 à 12 pages, {{prix.web.pme.site}} € HT pour un site de PME d'environ 20 pages. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis ; un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT."
+      "a": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio. Des intégrations métier ou un espace restreint l'allongent : planning et jalons sont écrits avant signature. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis ; un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT."
     }
   ],
   "faq_en": [
@@ -81,7 +81,7 @@
     },
     {
       "q": "How long and how much?",
-      "a": "The timeline depends on scope, set during the free 45-minute audit by video call. With business integrations or a restricted area it gets longer: the schedule and milestones are written before signing. The price is fixed and follows the size of your business: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site, €{{prix.web.tpe.site.en}} for a small-business site of 6 to 12 pages, €{{prix.web.pme.site.en}} for an SME site of about 20 pages. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, on quote; software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT."
+      "a": "The timeline depends on scope, set during the free 45-minute audit by video call. With business integrations or a restricted area it gets longer: the schedule and milestones are written before signing. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, €{{prix.web.extra.page.en}} for one more page. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, on quote; software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT."
     }
   ],
   "sections": [
@@ -137,9 +137,9 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Dès {{prix.web.solo.site}} € HT",
-          "label_fr": "site vitrine de 5 pages pour un solopreneur, la grille par taille suit plus bas",
-          "label_en": "5-page showcase site for a solopreneur; the grid by size is below",
+          "value": "Dès {{prix.web.site.vitrine}} € HT",
+          "label_fr": "site vitrine de 5 pages, les autres prix suivent plus bas",
+          "label_en": "5-page showcase website; the other prices are below",
           "emphasis": true
         },
         {
@@ -478,51 +478,28 @@
       "kicker_en": "§ The grid",
       "h2_fr": "Combien coûte un site sur mesure",
       "h2_en": "How much a bespoke site costs",
-      "lede_fr": "Un site sur mesure suit la même grille que nos autres sites : prix fixe selon la taille de votre structure, sans devis. L'audit gratuit de 45 minutes en visio sert à choisir la grille ; un logiciel que vous vendez à vos propres clients relève du MVP.",
-      "lede_en": "A bespoke site follows the same grid as our other sites: a fixed price by the size of your business, with no quote. The free 45-minute audit by video call is enough to pick the grid; software you sell to your own customers is an MVP.",
+      "lede_fr": "Un site sur mesure a le prix de nos autres sites : fixe, sans devis. L'audit gratuit de 45 minutes en visio sert à choisir ; un logiciel que vous vendez à vos propres clients relève du MVP.",
+      "lede_en": "A bespoke site has the same price as our other sites: fixed, with no quote. The free 45-minute audit by video call is enough to choose; software you sell to your own customers is an MVP.",
       "tiers": [
         {
-          "name_fr": "Solopreneur et micro-entreprise",
-          "name_en": "Solopreneur and micro-business",
-          "price": "{{prix.web.solo.site}} €",
-          "period_fr": "1 à 2 personnes · HT",
-          "period_en": "1 to 2 people · excl. VAT",
+          "name_fr": "Site vitrine",
+          "name_en": "Showcase website",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · one-off",
           "features_fr": [
-            "Site vitrine de 5 pages en Astro, généré à l'avance",
+            "Cinq pages en Astro, générées à l'avance",
             "Contenu en Markdown dans GitHub, édité dans un CMS git ou avec Claude ou ChatGPT",
-            "Formulaire, RGPD et mesure d'audience",
-            "Deux séries de retours, formation"
+            "Une maquette à valider, formulaire de contact, RGPD et mesure d'audience",
+            "Deux tours de retouches, formation à la prise en main",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "5-page showcase site in Astro, generated in advance",
+            "Five pages in Astro, generated in advance",
             "Markdown content in GitHub, edited in a git-based CMS or with Claude or ChatGPT",
-            "Form, GDPR and analytics",
-            "Two rounds of feedback, training"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=sur-mesure-headless&intent=solo",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "TPE",
-          "name_en": "Small business",
-          "price": "{{prix.web.tpe.site}} €",
-          "period_fr": "3 à 10 personnes · HT",
-          "period_en": "3 to 10 people · excl. VAT",
-          "features_fr": [
-            "Site de 6 à 12 pages assemblé en sections réutilisables",
-            "CMS headless au choix (TinaCMS, Keystatic, Decap)",
-            "Blog, rendez-vous ou réservation ; connexion agenda, facturation, CRM léger",
-            "Trois séries de retours"
-          ],
-          "features_en": [
-            "6-to-12-page site assembled from reusable sections",
-            "Headless CMS of choice (TinaCMS, Keystatic, Decap)",
-            "Blog, appointments or booking; calendar, invoicing and light CRM connected",
-            "Three rounds of feedback"
+            "One mock-up to approve, contact form, GDPR and analytics",
+            "Two rounds of changes, onboarding training",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -533,27 +510,31 @@
           "featured": true
         },
         {
-          "name_fr": "PME",
-          "name_en": "SME",
-          "price": "{{prix.web.pme.site}} €",
-          "period_fr": "plus de 10 personnes · HT",
-          "period_en": "more than 10 people · excl. VAT",
+          "name_fr": "Site complet",
+          "name_en": "Complete website",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · one-off",
           "features_fr": [
-            "Site corporate ou refonte, environ 20 pages",
-            "Deux langues, redirections des anciennes URL, migration de contenu",
-            "Intégration CRM ou ERP ; CMS par API (Contentful, Strapi, Sanity) si le volume le demande",
-            "Cadrage approfondi et recette"
+            "Environ 20 pages en sections réutilisables, site neuf ou refonte, en deux langues",
+            "Stratégie, cinq illustrations et un écran animé",
+            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
+            "CMS headless au choix (TinaCMS, Keystatic, Decap), ou par API (Contentful, Strapi, Sanity) si le volume le demande",
+            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées, essais avec vos équipes",
+            "SEO et GEO : l'étude et dix pages"
           ],
           "features_en": [
-            "Corporate site or redesign, about 20 pages",
-            "Two languages, old-URL redirects, content migration",
-            "CRM or ERP integration; API-based CMS (Contentful, Strapi, Sanity) if volume calls for it",
-            "In-depth scoping and acceptance testing"
+            "About 20 pages in reusable sections, new site or redesign, in two languages",
+            "Strategy, five illustrations and one animated screen",
+            "Design kit for your social media, future illustrations, flyers and other print",
+            "Headless CMS of your choice (TinaCMS, Keystatic, Decap), or API-based (Contentful, Strapi, Sanity) if volume calls for it",
+            "Connected to your CRM or ERP, content migrated, old addresses redirected, testing with your teams",
+            "SEO and GEO: the study and ten pages"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=sur-mesure-headless&intent=pme",
+            "href": "/contact?offer=sur-mesure-headless&intent=site-complet",
             "variant": "ghost"
           }
         },
@@ -581,8 +562,8 @@
           }
         }
       ],
-      "footnote_fr": "Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Autres applications, sur devis : application mobile dès {{prix.web.app.mobile}} € HT, espace client ou intranet de {{prix.pilote}} à {{prix.systeme}} € HT. Nom de domaine, CMS éventuel, textes et photos restent à votre charge. Après la livraison, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement, {{prix.hebergement}} € de frais d'hébergement compris.",
-      "footnote_en": "Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. Other applications, on quote: mobile app from €{{prix.web.app.mobile.en}} excl. VAT, customer area or intranet from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT. Domain, any CMS, copy and photos remain at your expense. After delivery, maintenance from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with no commitment, €{{prix.hebergement}} of hosting costs included."
+      "footnote_fr": "Options à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT ; les autres sont sur la page tarifs. Autres applications, sur devis : application mobile dès {{prix.web.app.mobile}} € HT, espace client ou intranet de {{prix.pilote}} à {{prix.systeme}} € HT. Nom de domaine, CMS éventuel, textes et photos restent à votre charge. Après la livraison, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement, {{prix.hebergement}} € de frais d'hébergement compris.",
+      "footnote_en": "Fixed-price options: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT; the others are on the pricing page. Other applications, on quote: mobile app from €{{prix.web.app.mobile.en}} excl. VAT, customer area or intranet from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT. Domain, any CMS, copy and photos remain at your expense. After delivery, maintenance from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with no commitment, €{{prix.hebergement}} of hosting costs included."
     },
     {
       "type": "eeat-panel",
@@ -635,9 +616,9 @@
         },
         {
           "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio. Des intégrations métier ou un espace restreint l'allongent : planning et jalons sont écrits avant signature. Le prix est fixe et suit la taille de votre structure : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages, {{prix.web.tpe.site}} € HT pour un site de TPE de 6 à 12 pages, {{prix.web.pme.site}} € HT pour un site de PME d'environ 20 pages. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis ; un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT.",
+          "a_fr": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio. Des intégrations métier ou un espace restreint l'allongent : planning et jalons sont écrits avant signature. Le prix est fixe : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, sur devis ; un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT.",
           "q_en": "How long and how much?",
-          "a_en": "The timeline depends on scope, set during the free 45-minute audit by video call. With business integrations or a restricted area it gets longer: the schedule and milestones are written before signing. The price is fixed and follows the size of your business: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site, €{{prix.web.tpe.site.en}} for a small-business site of 6 to 12 pages, €{{prix.web.pme.site.en}} for an SME site of about 20 pages. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, on quote; software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT."
+          "a_en": "The timeline depends on scope, set during the free 45-minute audit by video call. With business integrations or a restricted area it gets longer: the schedule and milestones are written before signing. The price is fixed: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, €{{prix.web.extra.page.en}} for one more page. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, on quote; software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT."
         }
       ]
     },

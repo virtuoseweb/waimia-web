@@ -216,8 +216,8 @@
           {
             "label_fr": "Créer un site",
             "label_en": "Build a website",
-            "price_fr": "dès {{prix.web.solo.site}} € HT, ou {{prix.web.waas.solo}} € HT/mois",
-            "price_en": "from €{{prix.web.solo.site.en}} ex VAT, or €{{prix.web.waas.solo.en}} ex VAT/month",
+            "price_fr": "{{prix.web.site.vitrine}}, {{prix.web.site.boutique}} ou {{prix.web.site.complet}} € HT",
+            "price_en": "€{{prix.web.site.vitrine.en}}, €{{prix.web.site.boutique.en}} or €{{prix.web.site.complet.en}} ex VAT",
             "href": "/tarifs/marketing-digital"
           },
           {
@@ -378,9 +378,9 @@
           "sector_fr": "Média local",
           "sector_en": "Local media",
           "duration": "6 sem.",
-          "stack": "Abonnements · Paiement récurrent",
-          "impact_fr": "Abonnements à trois niveaux, paiement récurrent et gestion automatisée des membres.",
-          "impact_en": "Three-tier subscriptions, recurring payment and automated member management.",
+          "stack": "WordPress · Espace membre",
+          "impact_fr": "Site créé de zéro, avec espace membre et gestion automatisée des inscriptions : 2 000 membres (décembre 2026).",
+          "impact_en": "Site built from scratch, with a member area and automated sign-ups: 2,000 members (December 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier"
         },
         {
@@ -439,8 +439,8 @@
         {
           "q_fr": "Et si j'ai seulement besoin d'un site web ou de prospection ?",
           "q_en": "What if I only need a website or prospecting?",
-          "a_fr": "Oui. Un site se met en place à prix fixe selon la taille de votre structure : dès {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages, {{prix.web.tpe.site}} € HT pour une TPE, {{prix.web.pme.site}} € HT pour une PME, ou en abonnement dès {{prix.web.waas.solo}} € HT par mois sans frais de mise en place. La maintenance démarre à {{prix.web.maintenance.essentielle}} € HT par mois. La prospection automatisée est en abonnement, dès {{prix.commercial}} € HT par mois, engagement de trois mois. Point d'entrée : un essai gratuit de {{prix.commercial.essai}} leads, à 0 €. Le détail complet est sur la page Tarifs marketing digital.",
-          "a_en": "Yes. A website is set up at a fixed price depending on the size of your business: from €{{prix.web.solo.site.en}} ex VAT for a 5-page showcase site, €{{prix.web.tpe.site.en}} ex VAT for a small team, €{{prix.web.pme.site.en}} ex VAT for an SME, or as a subscription from €{{prix.web.waas.solo.en}} ex VAT a month with no setup fee. Maintenance starts at €{{prix.web.maintenance.essentielle.en}} ex VAT a month. Automated prospecting is a subscription, from {{prix.commercial}} € ex VAT a month, with a three-month commitment. Entry point: a free trial of {{prix.commercial.essai}} leads, at 0 €. The full detail is on the Digital marketing pricing page."
+          "a_fr": "Oui. Un site se met en place à prix fixe, le même pour une TPE et une PME : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne, {{prix.web.site.complet}} € HT pour un site complet. Vous y ajoutez des options, chacune à prix fixe. Il existe aussi en abonnement, dès {{prix.web.waas.vitrine}} € HT par mois, sans frais de mise en place. La maintenance démarre à {{prix.web.maintenance.essentielle}} € HT par mois. La prospection automatisée est en abonnement, dès {{prix.commercial}} € HT par mois, engagement de trois mois. Point d'entrée : un essai gratuit de {{prix.commercial.essai}} leads, à 0 €. Le tableau des options et deux exemples de calcul sont sur la page Tarifs marketing digital.",
+          "a_en": "Yes. A website is set up at a fixed price, the same for a small business and a larger one: €{{prix.web.site.vitrine.en}} ex VAT for a 5-page showcase website, €{{prix.web.site.boutique.en}} ex VAT for an online shop, €{{prix.web.site.complet.en}} ex VAT for a complete website. You add options, each at a fixed price. It also comes as a subscription, from €{{prix.web.waas.vitrine.en}} ex VAT a month, with no setup fee. Maintenance starts at €{{prix.web.maintenance.essentielle.en}} ex VAT a month. Automated prospecting is a subscription, from {{prix.commercial}} € ex VAT a month, with a three-month commitment. Entry point: a free trial of {{prix.commercial.essai}} leads, at 0 €. The options table and two worked examples are on the Digital marketing pricing page."
         }
       ]
     },

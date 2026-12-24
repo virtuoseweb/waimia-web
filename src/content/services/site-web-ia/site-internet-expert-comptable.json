@@ -4,8 +4,8 @@
   "seoTitle_fr": "Création de site internet pour expert-comptable : prix, SEO",
   "title_en": "Website design for accountants · Waimia",
   "seoTitle_en": "Website design for accountants in France: price and SEO",
-  "description_fr": "Création de site internet pour expert-comptable : cinq pages, dès {{prix.web.solo.site}} € HT. Prix, logiciels, délai : ce qu'un dirigeant compare, et ce que permet le décret.",
-  "description_en": "Website design for accountants in France: five pages, from €{{prix.web.solo.site.en}} excl. VAT. What business owners compare, and what the profession's rules allow.",
+  "description_fr": "Création de site internet pour expert-comptable : cinq pages, {{prix.web.site.vitrine}} € HT. Prix, logiciels, délai : ce qu'un dirigeant compare, et ce que permet le décret.",
+  "description_en": "Website design for accountants in France: five pages, €{{prix.web.site.vitrine.en}} excl. VAT. What business owners compare, and what the profession's rules allow.",
   "slug": "site-internet-expert-comptable",
   "publishedAt": "2026-12-24T00:00:00.000Z",
   "updatedAt": "2026-12-24T00:00:00.000Z",
@@ -64,8 +64,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Création de site internet et référencement pour expert-comptable et cabinet d'expertise comptable",
-    "priceRange": "{{prix.web.solo.site}} €",
-    "priceMin": 1900
+    "priceRange": "{{prix.web.site.vitrine}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
@@ -141,8 +141,8 @@
       "kicker_en": "§ Website for accountants",
       "h1_fr": "Création de <i class=\"acc\">site internet</i> et référencement pour expert-comptable",
       "h1_en": "<i class=\"acc\">Website design</i> and search visibility for accountants",
-      "lede_fr": "Fin avril, personne ne décroche : toute l'équipe est sur les liasses. Un créateur d'entreprise ouvre trois sites de cabinets. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit celui qui lui répond : cinq pages, dès {{prix.web.solo.site}} € HT.",
-      "lede_en": "Late April, nobody picks up: the whole team is on year-end filings. A founder opens three accountants' websites. Our <a href=\"/services/site-web-ia\">web agency</a> builds the one that answers: five pages, from €{{prix.web.solo.site.en}} excl. VAT.",
+      "lede_fr": "Fin avril, personne ne décroche : toute l'équipe est sur les liasses. Un créateur d'entreprise ouvre trois sites de cabinets. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit celui qui lui répond : cinq pages, {{prix.web.site.vitrine}} € HT.",
+      "lede_en": "Late April, nobody picks up: the whole team is on year-end filings. A founder opens three accountants' websites. Our <a href=\"/services/site-web-ia\">web agency</a> builds the one that answers: five pages, €{{prix.web.site.vitrine.en}} excl. VAT.",
       "badges": [
         {
           "label_fr": "Prix fixe, sans devis",
@@ -187,8 +187,8 @@
       "background": "paper-2",
       "question_fr": "Combien coûte le site internet d'un expert-comptable, et que doit-il dire ?",
       "question_en": "How much does an accountant's website cost, and what should it say?",
-      "answer_fr": "La création d'un site internet pour expert-comptable coûte {{prix.web.solo.site}} € HT chez Waimia, à prix fixe : cinq pages, pour une structure d'une à deux personnes. De trois à dix personnes, comptez {{prix.web.tpe.site}} € HT. Sur le site, un dirigeant trouve vos missions, un ordre de prix, vos logiciels et votre délai de réponse. Le référencement s'ajoute si vous cherchez des clients.",
-      "answer_en": "At Waimia, an accountant's website costs €{{prix.web.solo.site.en}} excl. VAT, at a fixed price: five pages, for a business of one or two people. For three to ten people, allow €{{prix.web.tpe.site.en}} excl. VAT. On the website, a business owner finds your services, a price range, your software and how fast you reply. Search visibility is added if you are looking for clients."
+      "answer_fr": "La création d'un site internet pour expert-comptable coûte {{prix.web.site.vitrine}} € HT chez Waimia, à prix fixe, pour cinq pages. Un dirigeant y trouve vos missions, un ordre de prix, vos logiciels et votre délai de réponse. Le formulaire demande son statut et sa date de clôture : vous savez qui rappeler d'abord. Le référencement s'ajoute si vous cherchez des clients.",
+      "answer_en": "At Waimia, an accountant's website costs €{{prix.web.site.vitrine.en}} excl. VAT, at a fixed price, for five pages. A business owner finds your services, a price range, your software and how fast you reply. The form asks for their legal status and year-end date: you know whom to call back first. Search visibility is added if you are looking for clients."
     },
     {
       "type": "proof-bar",
@@ -197,9 +197,9 @@
       "kicker_en": "§ At a glance",
       "metrics": [
         {
-          "value": "{{prix.web.solo.site}} €",
-          "label_fr": "HT à prix fixe : cinq pages, pour une structure d'une à deux personnes",
-          "label_en": "excl. VAT, fixed price: five pages, for a business of one or two people",
+          "value": "{{prix.web.site.vitrine}} €",
+          "label_fr": "HT à prix fixe : cinq pages et leur formulaire",
+          "label_en": "excl. VAT, fixed price: five pages and their form",
           "emphasis": true
         },
         {
@@ -384,12 +384,11 @@
         {
           "name_fr": "Le site",
           "name_en": "The website",
-          "price": "{{prix.web.solo.site}} €",
-          "period_fr": "HT · une fois · 1 à 2 personnes",
-          "period_en": "excl. VAT · once · 1 to 2 people",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · once",
           "features_fr": [
             "Cinq pages et un formulaire qui trie",
-            "De trois à dix personnes : {{prix.web.tpe.site}} € HT, pour un site de six à douze pages",
             "Les règles sur les données personnelles et la mesure d'audience",
             "Deux séries de corrections, puis la prise en main",
             "Une page de plus, pour un métier ou un second bureau : {{prix.web.extra.page}} € HT",
@@ -397,7 +396,6 @@
           ],
           "features_en": [
             "Five pages and a form that sorts",
-            "Three to ten people: €{{prix.web.tpe.site.en}} excl. VAT, for a website of six to twelve pages",
             "Personal data rules and audience measurement",
             "Two rounds of corrections, then the handover session",
             "One more page, for a trade or a second office: €{{prix.web.extra.page.en}} excl. VAT",

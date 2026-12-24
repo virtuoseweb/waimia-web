@@ -3,7 +3,7 @@
 // Source : private/lead-magnets-src/grille-audit-site-internet/index.html ; génération :
 // node scripts/gen-lead-pdf.mjs grille-audit-site-internet --footer "Grille d'audit de site internet · waimia.com"
 // Faits : documentation Google, web.dev, OpenAI, Service-Public et CNIL, lues le 16 octobre 2026 ;
-// prix Waimia relevés le 14 octobre 2026 (src/data/pricing.ts), cités dans le PDF uniquement.
+// prix Waimia relevés le 24 décembre 2026 (src/data/pricing.ts), cités dans le PDF uniquement.
 import type { LeadMagnetPage } from './types';
 
 export const data: LeadMagnetPage = {
@@ -34,7 +34,7 @@ export const data: LeadMagnetPage = {
     { title: 'Ce qui se corrige, ce qui pèse vers la refonte', desc: "Par axe, les défauts dont la mise en œuvre se fait sans refonte et ceux qui tiennent à la plateforme." },
     { title: 'Une notation simple', desc: 'Une lettre par axe, une règle de décision et les trois critères de refonte, avec les conseils de Google pour une migration.' },
     { title: 'Choisir la solution technique', desc: 'Site statique, rendu serveur, hybride, puis WordPress, Webflow, CMS headless, Lovable ou site sur mesure : quand choisir chacun, et la limite à connaître.' },
-    { title: 'La méthode Waimia', desc: "Premier rendez-vous, audit gratuit de 45 minutes, style, pièces à réunir, maquette validée avant développement, et les deux packs d'heures." },
+    { title: 'La méthode Waimia', desc: "Premier rendez-vous, audit gratuit de 45 minutes, style, pièces à réunir, maquette validée avant développement, et les trois sites à prix fixe." },
   ],
   inside_en: [
     { title: 'How to use the grid', desc: 'The 45-minute routine, the "fix first, remeasure after" rule and what the grid does not cover.' },
@@ -42,7 +42,7 @@ export const data: LeadMagnetPage = {
     { title: 'What can be fixed, what points to a rebuild', desc: 'For each axis, the defects that are fixed without a rebuild and those that come from the platform.' },
     { title: 'A simple scoring', desc: 'One letter per axis, a decision rule and the three rebuild criteria, with Google\'s advice for a migration.' },
     { title: 'Choosing the technical solution', desc: 'Static site, server rendering, hybrid, then WordPress, Webflow, headless CMS, Lovable or custom site: when to choose what, which limit to know.' },
-    { title: 'The Waimia method', desc: 'First meeting, free 45-minute audit, style, materials to gather, mockup approved before development, and the two hour packs.' },
+    { title: 'The Waimia method', desc: 'First meeting, free 45-minute audit, style, materials to gather, mockup approved before development, and the three websites at a fixed price.' },
   ],
   extract_fr:
     "<p><strong>Extrait de l'axe 2 : vitesse.</strong> Trois seuils à relever sur mobile, selon web.dev :</p>" +
@@ -71,7 +71,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'La grille dit-elle combien coûte une refonte ?',
-      a: "Non. Elle sert à décider s'il faut refaire. Le dernier chapitre présente les deux packs d'heures de Waimia avec leurs prix ; aucun prix de marché n'y figure.",
+      a: "Non. Elle sert à décider s'il faut refaire. Le dernier chapitre présente les trois sites de Waimia, avec leur prix fixe ; aucun prix de marché n'y figure.",
     },
     {
       q: 'Que devient mon adresse e-mail ?',
@@ -89,7 +89,7 @@ export const data: LeadMagnetPage = {
     },
     {
       q: 'Does the grid say how much a rebuild costs?',
-      a: "No. It helps decide whether to rebuild. The last chapter recalls Waimia's two hour packs, with the prices read on the date stated in the PDF. No market price is given.",
+      a: "No. It helps decide whether to rebuild. The last chapter presents Waimia's three websites, with their fixed price on the date stated in the PDF. No market price is given.",
     },
     {
       q: 'What happens to my email address?',

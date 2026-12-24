@@ -3,8 +3,8 @@
   "title_fr": "Agence Lovable pour PME : du prototype à la production · Waimia",
   "seoTitle_fr": "Agence Lovable : du prototype à un outil en production",
   "title_en": "Lovable agency for SMEs: from prototype to production · Waimia",
-  "description_fr": "Agence Lovable pour PME : nous reprenons votre prototype, sécurisons la base et mettons en production. Site dès {{prix.web.solo.site}} € HT, MVP {{prix.web.app.mvp}} € HT.",
-  "description_en": "Lovable agency for SMBs: we take over your prototype, secure the database and go live. Site from €{{prix.web.solo.site.en}}, MVP €{{prix.web.app.mvp.en}} excl. VAT.",
+  "description_fr": "Agence Lovable pour PME : nous reprenons votre prototype, sécurisons la base et mettons en production. Site dès {{prix.web.site.vitrine}} € HT, MVP {{prix.web.app.mvp}} € HT.",
+  "description_en": "Lovable agency for SMBs: we take over your prototype, secure the database and go live. Site from €{{prix.web.site.vitrine.en}}, MVP €{{prix.web.app.mvp.en}} excl. VAT.",
   "slug": "lovable",
   "publishedAt": "2026-11-11T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -67,8 +67,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Agence Lovable : prototype, reprise de code, sécurisation et mise en production pour PME",
-    "priceRange": "1900-12900€",
-    "priceMin": 1900,
+    "priceRange": "2000-12900€",
+    "priceMin": 2000,
     "priceMax": 12900
   },
   "faq_fr": [
@@ -98,7 +98,7 @@
     },
     {
       "q": "Combien ça coûte ?",
-      "a": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement."
+      "a": "Un site Lovable coûte {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle offre convient. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement."
     }
   ],
   "faq_en": [
@@ -128,7 +128,7 @@
     },
     {
       "q": "How much does it cost?",
-      "a": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). Software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, an iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, both on quote. The free 45-minute audit by video call tells which grid applies. The Lovable subscription and the domain are in your name and not included in these prices; maintenance, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, includes €{{prix.hebergement}} of hosting costs."
+      "a": "A Lovable site costs €{{prix.web.site.vitrine.en}} excl. VAT for five pages, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, €{{prix.web.extra.page.en}} for one more page. Software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, an iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, both on quote. The free 45-minute audit by video call tells which plan fits. The Lovable subscription and the domain are in your name and not included in these prices; maintenance, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, includes €{{prix.hebergement}} of hosting costs."
     }
   ],
   "sections": [
@@ -184,9 +184,9 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Dès {{prix.web.solo.site}} € HT",
-          "label_fr": "un site Lovable selon votre taille ; un SaaS vendu à vos clients : MVP à {{prix.web.app.mvp}} € HT",
-          "label_en": "a Lovable site by company size; a SaaS sold to your customers: MVP at €{{prix.web.app.mvp.en}} excl. VAT",
+          "value": "Dès {{prix.web.site.vitrine}} € HT",
+          "label_fr": "un site Lovable de cinq pages ; un SaaS vendu à vos clients : MVP à {{prix.web.app.mvp}} € HT",
+          "label_en": "a five-page Lovable site; a SaaS sold to your customers: MVP at €{{prix.web.app.mvp.en}} excl. VAT",
           "emphasis": true
         },
         {
@@ -522,51 +522,26 @@
       "kicker_en": "§ The range",
       "h2_fr": "Combien coûte un site ou une application Lovable",
       "h2_en": "How much a Lovable site or app costs",
-      "lede_fr": "Un site Lovable suit la même grille que nos autres sites : prix fixe selon la taille de votre structure, sans devis. Un logiciel vendu à vos propres clients (SaaS) relève du MVP, à prix fixe lui aussi. L'audit gratuit de 45 minutes en visio sert à choisir la grille.",
-      "lede_en": "A Lovable site follows the same grid as our other sites: a fixed price by the size of your business, with no quote. Software sold to your own customers (SaaS) is an MVP, also at a fixed price. The free 45-minute audit by video call is enough to pick the grid.",
+      "lede_fr": "Un site Lovable a le prix de nos autres sites : fixe, sans devis. Un logiciel vendu à vos propres clients (SaaS) relève du MVP, à prix fixe lui aussi. L'audit gratuit de 45 minutes en visio sert à choisir.",
+      "lede_en": "A Lovable site has the same price as our other sites: fixed, with no quote. Software sold to your own customers (SaaS) is an MVP, also at a fixed price. The free 45-minute audit by video call is enough to choose.",
       "tiers": [
         {
-          "name_fr": "Site solopreneur",
-          "name_en": "Solopreneur site",
-          "price": "{{prix.web.solo.site}} €",
-          "period_fr": "1 à 2 personnes · HT",
-          "period_en": "1 to 2 people · excl. VAT",
+          "name_fr": "Site vitrine",
+          "name_en": "Showcase website",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · one-off",
           "features_fr": [
-            "Site vitrine de 5 pages sur Lovable, code repris et relu",
+            "Cinq pages sur Lovable, code repris et relu",
             "Code synchronisé sur GitHub et remis",
-            "Formulaire, RGPD et mesure d'audience",
+            "Formulaire de contact, RGPD et mesure d'audience",
             "Domaine, HTTPS et une session de prise en main"
           ],
           "features_en": [
-            "5-page showcase site on Lovable, code taken over and reviewed",
+            "Five pages on Lovable, code taken over and reviewed",
             "Code synced to GitHub and handed over",
-            "Form, GDPR and analytics",
+            "Contact form, GDPR and analytics",
             "Domain, HTTPS and one handover session"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=lovable&intent=solo",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "Site TPE",
-          "name_en": "Small-business site",
-          "price": "{{prix.web.tpe.site}} €",
-          "period_fr": "3 à 10 personnes · HT",
-          "period_en": "3 to 10 people · excl. VAT",
-          "features_fr": [
-            "Site de 6 à 12 pages",
-            "Base sécurisée : règles d'accès relues, secrets hors du navigateur",
-            "Connexion à vos outils (agenda, facturation, CRM léger), par webhook ou n8n",
-            "Trois séries de retours"
-          ],
-          "features_en": [
-            "6-to-12-page site",
-            "Secured database: access rules reviewed, secrets kept out of the browser",
-            "Connection to your tools (calendar, invoicing, light CRM), by webhook or n8n",
-            "Three rounds of feedback"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -577,27 +552,31 @@
           "featured": true
         },
         {
-          "name_fr": "Site PME",
-          "name_en": "SME site",
-          "price": "{{prix.web.pme.site}} €",
-          "period_fr": "plus de 10 personnes · HT",
-          "period_en": "more than 10 people · excl. VAT",
+          "name_fr": "Site complet",
+          "name_en": "Complete website",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · one-off",
           "features_fr": [
-            "Site corporate ou refonte, environ 20 pages",
-            "Deux langues, redirections des anciennes URL, migration de contenu",
-            "Intégration CRM ou ERP",
-            "Cadrage approfondi et recette"
+            "Environ 20 pages, site neuf ou refonte, en deux langues",
+            "Stratégie, cinq illustrations et un écran animé",
+            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
+            "Base sécurisée : règles d'accès relues, secrets hors du navigateur",
+            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées",
+            "SEO et GEO : l'étude et dix pages"
           ],
           "features_en": [
-            "Corporate site or redesign, about 20 pages",
-            "Two languages, old-URL redirects, content migration",
-            "CRM or ERP integration",
-            "In-depth scoping and acceptance testing"
+            "About 20 pages, new site or redesign, in two languages",
+            "Strategy, five illustrations and one animated screen",
+            "Design kit for your social media, future illustrations, flyers and other print",
+            "Secured database: access rules reviewed, secrets kept out of the browser",
+            "Connected to your CRM or ERP, content migrated, old addresses redirected",
+            "SEO and GEO: the study and ten pages"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=lovable&intent=pme",
+            "href": "/contact?offer=lovable&intent=site-complet",
             "variant": "ghost"
           }
         },
@@ -625,8 +604,8 @@
           }
         }
       ],
-      "footnote_fr": "Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Autres applications, sur devis : application mobile dès {{prix.web.app.mobile}} € HT, espace client ou intranet de {{prix.pilote}} à {{prix.systeme}} € HT. Après la mise en ligne, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement, {{prix.hebergement}} € de frais d'hébergement compris. L'abonnement Lovable, le domaine, les textes et les photos sont à votre charge.",
-      "footnote_en": "Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. Other applications, on quote: mobile app from €{{prix.web.app.mobile.en}} excl. VAT, customer area or intranet from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT. After launch, maintenance from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with no commitment, €{{prix.hebergement}} of hosting costs included. The Lovable subscription, domain, copy and photos are at your expense."
+      "footnote_fr": "Options à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT ; les autres sont sur la page tarifs. Autres applications, sur devis : application mobile dès {{prix.web.app.mobile}} € HT, espace client ou intranet de {{prix.pilote}} à {{prix.systeme}} € HT. Après la mise en ligne, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement, {{prix.hebergement}} € de frais d'hébergement compris. L'abonnement Lovable, le domaine, les textes et les photos sont à votre charge.",
+      "footnote_en": "Fixed-price options: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT; the others are on the pricing page. Other applications, on quote: mobile app from €{{prix.web.app.mobile.en}} excl. VAT, customer area or intranet from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT. After launch, maintenance from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with no commitment, €{{prix.hebergement}} of hosting costs included. The Lovable subscription, domain, copy and photos are at your expense."
     },
     {
       "type": "eeat-panel",
@@ -679,9 +658,9 @@
         },
         {
           "q_fr": "Combien ça coûte ?",
-          "a_fr": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement.",
+          "a_fr": "Un site Lovable coûte {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, {{prix.web.extra.page}} € HT pour une page de plus. Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle offre convient. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement.",
           "q_en": "How much does it cost?",
-          "a_en": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). Software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, an iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, both on quote. The free 45-minute audit by video call tells which grid applies. The Lovable subscription and the domain are in your name and not included in these prices; maintenance, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, includes €{{prix.hebergement}} of hosting costs."
+          "a_en": "A Lovable site costs €{{prix.web.site.vitrine.en}} excl. VAT for five pages, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, €{{prix.web.extra.page.en}} for one more page. Software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, an iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, both on quote. The free 45-minute audit by video call tells which plan fits. The Lovable subscription and the domain are in your name and not included in these prices; maintenance, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, includes €{{prix.hebergement}} of hosting costs."
         }
       ]
     },

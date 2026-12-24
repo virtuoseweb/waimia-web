@@ -4,8 +4,8 @@
   "seoTitle_fr": "Création de site internet pour avocat : prix, règles, SEO",
   "title_en": "Website design for lawyers · Waimia",
   "seoTitle_en": "Website design for lawyers in France: price, rules, SEO",
-  "description_fr": "Création de site internet pour avocat : cinq pages, dès {{prix.web.solo.site}} € HT. Ce que le RIN permet d'écrire, ce qu'il interdit, et le sort des messages reçus.",
-  "description_en": "Website design for lawyers in France: five pages, from €{{prix.web.solo.site.en}} excl. VAT. What the bar's rules allow, what they forbid, and what happens to messages.",
+  "description_fr": "Création de site internet pour avocat : cinq pages, {{prix.web.site.vitrine}} € HT. Ce que le RIN permet d'écrire, ce qu'il interdit, et le sort des messages reçus.",
+  "description_en": "Website design for lawyers in France: five pages, €{{prix.web.site.vitrine.en}} excl. VAT. What the bar's rules allow, what they forbid, and what happens to messages.",
   "slug": "site-internet-avocat",
   "publishedAt": "2026-12-24T00:00:00.000Z",
   "updatedAt": "2026-12-24T00:00:00.000Z",
@@ -46,8 +46,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Création de site internet pour avocat et cabinet d'avocats",
-    "priceRange": "{{prix.web.solo.site}} €",
-    "priceMin": 1900
+    "priceRange": "{{prix.web.site.vitrine}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
@@ -123,8 +123,8 @@
       "kicker_en": "§ Website for lawyers",
       "h1_fr": "Création de <i class=\"acc\">site internet</i> pour avocat, dans les règles de la profession",
       "h1_en": "<i class=\"acc\">Website design</i> for lawyers, within the rules of the profession",
-      "lede_fr": "L'assignation est arrivée ce matin. Ce soir, celui qui l'a reçue lit des sites d'avocats jusqu'à minuit. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit le vôtre : cinq pages, dès {{prix.web.solo.site}} € HT.",
-      "lede_en": "The summons arrived this morning. Tonight, the person who received it reads lawyers' websites until midnight. Our <a href=\"/services/site-web-ia\">web agency</a> builds yours: five pages, from €{{prix.web.solo.site.en}} excl. VAT.",
+      "lede_fr": "L'assignation est arrivée ce matin. Ce soir, celui qui l'a reçue lit des sites d'avocats jusqu'à minuit. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit le vôtre : cinq pages, {{prix.web.site.vitrine}} € HT.",
+      "lede_en": "The summons arrived this morning. Tonight, the person who received it reads lawyers' websites until midnight. Our <a href=\"/services/site-web-ia\">web agency</a> builds yours: five pages, €{{prix.web.site.vitrine.en}} excl. VAT.",
       "badges": [
         {
           "label_fr": "Prix fixe, sans devis",
@@ -169,8 +169,8 @@
       "background": "paper-2",
       "question_fr": "Combien coûte un site internet d'avocat, et que peut-il dire ?",
       "question_en": "How much does a lawyer's website cost, and what may it say?",
-      "answer_fr": "La création d'un site internet pour avocat coûte {{prix.web.solo.site}} € HT chez Waimia, à prix fixe : cinq pages, pour une structure d'une à deux personnes. Le site donne votre barreau, trois domaines dominants au plus et le calcul de vos honoraires. Le RIN, règlement intérieur national, interdit de se comparer, de citer un client ou de se dire spécialiste sans certificat.",
-      "answer_en": "At Waimia, a lawyer's website costs €{{prix.web.solo.site.en}} excl. VAT, at a fixed price: five pages, for a business of one or two people. The website states your bar, three main practice areas at most and how you calculate your fees. The RIN, the French bar's national rules, forbids comparing yourself, naming a client or calling yourself a specialist without a certificate."
+      "answer_fr": "La création d'un site internet pour avocat coûte {{prix.web.site.vitrine}} € HT chez Waimia, à prix fixe, pour cinq pages. Le site donne votre barreau, trois domaines dominants au plus et le calcul de vos honoraires. Le RIN, règlement intérieur national, interdit de se comparer, de citer un client ou de se dire spécialiste sans certificat.",
+      "answer_en": "At Waimia, a lawyer's website costs €{{prix.web.site.vitrine.en}} excl. VAT, at a fixed price, for five pages. The website states your bar, three main practice areas at most and how you calculate your fees. The RIN, the French bar's national rules, forbids comparing yourself, naming a client or calling yourself a specialist without a certificate."
     },
     {
       "type": "proof-bar",
@@ -179,9 +179,9 @@
       "kicker_en": "§ At a glance",
       "metrics": [
         {
-          "value": "{{prix.web.solo.site}} €",
-          "label_fr": "HT : cinq pages, pour une structure d'une à deux personnes",
-          "label_en": "excl. VAT: five pages, for a business of one or two people",
+          "value": "{{prix.web.site.vitrine}} €",
+          "label_fr": "HT, à prix fixe, pour les cinq pages du cabinet",
+          "label_en": "excl. VAT, fixed price, for the firm's five pages",
           "emphasis": true
         },
         {
@@ -366,9 +366,9 @@
         {
           "name_fr": "Le site",
           "name_en": "The website",
-          "price": "{{prix.web.solo.site}} €",
-          "period_fr": "HT · une fois · 1 à 2 personnes",
-          "period_en": "excl. VAT · once · 1 to 2 people",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · once",
           "features_fr": [
             "Les cinq pages",
             "Formulaire, information sur les données, mesure d'audience",

@@ -4,8 +4,8 @@
   "seoTitle_fr": "Création de site internet pour artisan : prix et exemple",
   "title_en": "Website design for tradespeople · Waimia",
   "seoTitle_en": "Website design for tradespeople: price and a real example",
-  "description_fr": "Création de site internet pour artisan : cinq pages, dès {{prix.web.solo.site}} € HT, sans devis. Un peintre passé en page 1 de Google, et ce qu'il a pris en plus.",
-  "description_en": "Website design for tradespeople: five pages, from €{{prix.web.solo.site.en}} excl. VAT, no quote. How a painter reached page 1 of Google, and what he added.",
+  "description_fr": "Création de site internet pour artisan : cinq pages, {{prix.web.site.vitrine}} € HT, sans devis. Un peintre passé en page 1 de Google, et ce qu'il a pris en plus.",
+  "description_en": "Website design for tradespeople: five pages, €{{prix.web.site.vitrine.en}} excl. VAT, no quote. How a painter reached page 1 of Google, and what he added.",
   "slug": "site-internet-artisan",
   "publishedAt": "2026-12-24T00:00:00.000Z",
   "updatedAt": "2026-12-24T00:00:00.000Z",
@@ -73,8 +73,8 @@
   "seo": {
     "noindex": false,
     "serviceType": "Création de site internet pour artisan : plombier, électricien, peintre, maçon, menuisier",
-    "priceRange": "{{prix.web.solo.site}} €",
-    "priceMin": 1900
+    "priceRange": "{{prix.web.site.vitrine}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
@@ -87,7 +87,7 @@
     },
     {
       "q": "Peut-on étaler le paiement du site ?",
-      "a": "Oui, avec le site par abonnement : {{prix.web.waas.solo}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil."
+      "a": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil."
     },
     {
       "q": "Faut-il le même site pour un plombier, un électricien et un maçon ?",
@@ -117,7 +117,7 @@
     },
     {
       "q": "Can I spread the cost of the website?",
-      "a": "Yes, with the subscription website: €{{prix.web.waas.solo.en}} excl. VAT a month, nothing up front, with hosting, upkeep and small changes included. The commitment is 24 months, then you stop whenever you like. Paid for once, the website then only costs you upkeep (€{{prix.web.maintenance.essentielle.en}} excl. VAT a month, hosting included), its domain name and the tool subscription."
+      "a": "Yes, with the subscription website: €{{prix.web.waas.vitrine.en}} excl. VAT a month, nothing up front, with hosting, upkeep and small changes included. The commitment is 24 months, then you stop whenever you like. Paid for once, the website then only costs you upkeep (€{{prix.web.maintenance.essentielle.en}} excl. VAT a month, hosting included), its domain name and the tool subscription."
     },
     {
       "q": "Do a plumber, an electrician and a bricklayer need the same website?",
@@ -150,8 +150,8 @@
       "kicker_en": "§ Website for tradespeople",
       "h1_fr": "Création de <i class=\"acc\">site internet</i> pour artisan : cinq pages, un prix fixe",
       "h1_en": "<i class=\"acc\">Website design</i> for tradespeople: five pages, one fixed price",
-      "lede_fr": "Vingt heures, le chauffe-eau fuit. Votre client tape « plombier » et sa commune sur son téléphone. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit les pages qui le décident à appeler, dès {{prix.web.solo.site}} € HT.",
-      "lede_en": "Eight in the evening, the water heater is leaking. Your customer types “plumber” and the name of their town into a phone. Our <a href=\"/services/site-web-ia\">web agency</a> builds the pages that make them call, from €{{prix.web.solo.site.en}} excl. VAT.",
+      "lede_fr": "Vingt heures, le chauffe-eau fuit. Votre client tape « plombier » et sa commune sur son téléphone. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit les pages qui le décident à appeler, pour {{prix.web.site.vitrine}} € HT.",
+      "lede_en": "Eight in the evening, the water heater is leaking. Your customer types “plumber” and the name of their town into a phone. Our <a href=\"/services/site-web-ia\">web agency</a> builds the pages that make them call, for €{{prix.web.site.vitrine.en}} excl. VAT.",
       "badges": [
         {
           "label_fr": "Prix fixe, sans devis",
@@ -196,8 +196,8 @@
       "background": "paper-2",
       "question_fr": "Combien coûte un site internet d'artisan, et que contient-il ?",
       "question_en": "How much does a tradesperson's website cost, and what is in it?",
-      "answer_fr": "La création d'un site internet pour artisan coûte {{prix.web.solo.site}} € HT chez Waimia, à prix fixe, pour une structure d'une à deux personnes. Le site tient en cinq pages : accueil, prestations, chantiers en photos, entreprise, demande de devis. Dès le premier écran, il dit votre métier, vos communes, et votre numéro s'appelle d'un doigt.",
-      "answer_en": "At Waimia, a tradesperson's website costs €{{prix.web.solo.site.en}} excl. VAT, at a fixed price, for a business of one or two people. It comes down to five pages: home, services, past jobs in photos, the business, quote request. The first screen states your trade and the towns you cover, and your number can be called with one tap."
+      "answer_fr": "La création d'un site internet pour artisan coûte {{prix.web.site.vitrine}} € HT chez Waimia, une fois, à prix fixe. Le site tient en cinq pages : accueil, prestations, chantiers en photos, entreprise, demande de devis. Dès le premier écran, il dit votre métier, vos communes, et votre numéro s'appelle d'un doigt.",
+      "answer_en": "At Waimia, a tradesperson's website costs €{{prix.web.site.vitrine.en}} excl. VAT, once, at a fixed price. It comes down to five pages: home, services, past jobs in photos, the business, quote request. The first screen states your trade and the towns you cover, and your number can be called with one tap."
     },
     {
       "type": "proof-bar",
@@ -206,9 +206,9 @@
       "kicker_en": "§ At a glance",
       "metrics": [
         {
-          "value": "{{prix.web.solo.site}} €",
-          "label_fr": "HT, une fois : cinq pages, pour une structure d'une à deux personnes",
-          "label_en": "excl. VAT, once: five pages, for a business of one or two people",
+          "value": "{{prix.web.site.vitrine}} €",
+          "label_fr": "HT, une fois, pour les cinq pages, sans attendre de devis",
+          "label_en": "excl. VAT, once, for the five pages, with no quote to wait for",
           "emphasis": true
         },
         {
@@ -393,9 +393,9 @@
         {
           "name_fr": "Le site",
           "name_en": "The website",
-          "price": "{{prix.web.solo.site}} €",
-          "period_fr": "HT · une fois · 1 à 2 personnes",
-          "period_en": "excl. VAT · once · 1 to 2 people",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois, à prix fixe",
+          "period_en": "excl. VAT · once, fixed price",
           "features_fr": [
             "Les cinq pages, lisibles sur un téléphone",
             "Formulaire, règles sur les données personnelles et mesure d'audience",
@@ -527,8 +527,8 @@
         {
           "q_fr": "Peut-on étaler le paiement du site ?",
           "q_en": "Can I spread the cost of the website?",
-          "a_fr": "Oui, avec le site par abonnement : {{prix.web.waas.solo}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil.",
-          "a_en": "Yes, with the subscription website: €{{prix.web.waas.solo.en}} excl. VAT a month, nothing up front, with hosting, upkeep and small changes included. The commitment is 24 months, then you stop whenever you like. Paid for once, the website then only costs you upkeep (€{{prix.web.maintenance.essentielle.en}} excl. VAT a month, hosting included), its domain name and the tool subscription."
+          "a_fr": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil.",
+          "a_en": "Yes, with the subscription website: €{{prix.web.waas.vitrine.en}} excl. VAT a month, nothing up front, with hosting, upkeep and small changes included. The commitment is 24 months, then you stop whenever you like. Paid for once, the website then only costs you upkeep (€{{prix.web.maintenance.essentielle.en}} excl. VAT a month, hosting included), its domain name and the tool subscription."
         },
         {
           "q_fr": "Faut-il le même site pour un plombier, un électricien et un maçon ?",

@@ -25,11 +25,11 @@
   "faq_fr": [
     {
       "q": "C'est quoi la maintenance de site web chez Waimia ?",
-      "a": "C'est l'abonnement mensuel qui garde votre site sain et utile après la mise en ligne : mises à jour, sauvegardes, sécurité, supervision, certificat HTTPS et petites modifications. Trois formules sans engagement, selon ce que votre site porte : Essentielle, Boutique et TPE, Sérénité. Pour des chantiers plus lourds, un abonnement de développement prend le relais. Le site ne se fige pas à la livraison : il reste à jour pendant que vous l'utilisez."
+      "a": "C'est l'abonnement mensuel qui garde votre site sain et utile après la mise en ligne : mises à jour, sauvegardes, sécurité, supervision, certificat HTTPS et petites modifications. Trois formules sans engagement, selon ce que votre site porte : Essentielle, Boutique, Sérénité. Pour des chantiers plus lourds, un abonnement de développement prend le relais. Le site ne se fige pas à la livraison : il reste à jour pendant que vous l'utilisez."
     },
     {
       "q": "Quelle différence avec la création du site ?",
-      "a": "La création est un chantier ponctuel, à prix fixe selon la taille de votre structure : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.solo}} € HT par mois avec un engagement de 24 mois."
+      "a": "La création est un chantier ponctuel, à prix fixe : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.vitrine}} € HT par mois avec un engagement de 24 mois."
     },
     {
       "q": "Qu'est-ce qui est inclus dans la formule Essentielle, à {{prix.web.maintenance.essentielle}} € par mois ?",
@@ -37,23 +37,23 @@
     },
     {
       "q": "Quelles différences entre les trois formules ?",
-      "a": "Essentielle, {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois, support par e-mail. Boutique et TPE, {{prix.web.maintenance.boutique}} € HT par mois : tout cela, plus un suivi SEO mensuel (positions, Search Console, conseils écrits), le contrôle du paiement, des commandes et des formulaires, le suivi de la vitesse et des erreurs, quatre modifications par mois et le support sur WhatsApp. Sérénité, {{prix.web.maintenance.serenite}} € HT par mois : en plus, deux heures d'intervention comprises chaque mois, vos demandes revues sous 48 h ouvrées, du contenu à la demande jusqu'à 4 h par mois et un support prioritaire. Les trois sont sans engagement."
+      "a": "Essentielle, {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois, support par e-mail. Boutique, {{prix.web.maintenance.boutique}} € HT par mois : tout cela, plus un suivi SEO mensuel (positions, Search Console, conseils écrits), le contrôle du paiement, des commandes et des formulaires, le suivi de la vitesse et des erreurs, quatre modifications par mois et le support sur WhatsApp. Sérénité, {{prix.web.maintenance.serenite}} € HT par mois : en plus, deux heures d'intervention comprises chaque mois, vos demandes revues sous 48 h ouvrées, du contenu à la demande jusqu'à 4 h par mois et un support prioritaire. Les trois sont sans engagement."
     },
     {
       "q": "Vous gérez le SEO dans la durée, ou juste la technique ?",
-      "a": "Les deux, selon la formule. La maintenance technique (mises à jour, sécurité, sauvegardes, supervision) est la base de toutes. La formule Boutique et TPE ajoute un suivi SEO mensuel : positions, Search Console et conseils écrits. Pour produire du contenu et du référencement en continu, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois, engagement de 3 mois) réunit la maintenance Essentielle, trois pages optimisées et deux articles par mois. Le référencement se cultive, et nous ne promettons aucune position précise."
+      "a": "Les deux, selon la formule. La maintenance technique (mises à jour, sécurité, sauvegardes, supervision) est la base de toutes. La formule Boutique ajoute un suivi SEO mensuel : positions, Search Console et conseils écrits. Pour produire du contenu et du référencement en continu, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois, engagement de 3 mois) réunit la maintenance Essentielle, trois pages optimisées et deux articles par mois. Le référencement se cultive, et nous ne promettons aucune position précise."
     },
     {
       "q": "Comment je sais que l'abonnement sert à quelque chose ?",
-      "a": "Par ce que vous voyez chaque mois : les mises à jour et sauvegardes faites, les modifications traitées et, dès la formule Boutique et TPE, un suivi SEO avec vos positions et la Search Console, accompagné de conseils écrits. Vous pilotez sur la donnée, pas sur une impression. Et vous gardez la main : la maintenance est sans engagement, elle s'arrête quand vous voulez."
+      "a": "Par ce que vous voyez chaque mois : les mises à jour et sauvegardes faites, les modifications traitées et, dès la formule Boutique, un suivi SEO avec vos positions et la Search Console, accompagné de conseils écrits. Vous pilotez sur la donnée, pas sur une impression. Et vous gardez la main : la maintenance est sans engagement, elle s'arrête quand vous voulez."
     },
     {
       "q": "Et si j'ai besoin de plus que de petites modifications ?",
-      "a": "Deux voies, sans devis. Pour un ajout ponctuel, les extras à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un flux continu de demandes, l'abonnement de développement : Standard à {{prix.web.dev.standard}} € HT par mois, une demande à la fois, avec WhatsApp et un point hebdomadaire sur Google Meet ; Pro à {{prix.web.dev.pro}} € HT par mois, deux chantiers en parallèle, applications mobile et SaaS, en priorité. L'essai est gratuit sur une première demande."
+      "a": "Deux voies, sans devis. Pour un ajout ponctuel, les options à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un flux continu de demandes, l'abonnement de développement : Standard à {{prix.web.dev.standard}} € HT par mois, une demande à la fois, avec WhatsApp et un point hebdomadaire sur Google Meet ; Pro à {{prix.web.dev.pro}} € HT par mois, deux chantiers en parallèle, applications mobile et SaaS, en priorité. L'essai est gratuit sur une première demande."
     },
     {
       "q": "Vous traitez les demandes vite ?",
-      "a": "Selon la formule. En Sérénité, vos demandes sont revues sous 48 h ouvrées, avec un support prioritaire et deux heures d'intervention comprises chaque mois. En Essentielle et en Boutique et TPE, la supervision repère ce qui casse et le support passe par e-mail ou par WhatsApp. Nous ne promettons pas de délai que la formule ne prévoit pas."
+      "a": "Selon la formule. En Sérénité, vos demandes sont revues sous 48 h ouvrées, avec un support prioritaire et deux heures d'intervention comprises chaque mois. En Essentielle et en Boutique, la supervision repère ce qui casse et le support passe par e-mail ou par WhatsApp. Nous ne promettons pas de délai que la formule ne prévoit pas."
     },
     {
       "q": "Faut-il que vous ayez créé le site pour le maintenir ?",
@@ -71,11 +71,11 @@
   "faq_en": [
     {
       "q": "What is website maintenance at Waimia?",
-      "a": "It's the monthly subscription that keeps your site healthy and useful after launch: updates, backups, security, monitoring, HTTPS certificate and small edits. Three plans with no commitment, depending on what your site carries: Essential, Shop and Small Business, Peace of Mind. For heavier work, a development subscription takes over. The site doesn't freeze at delivery: it stays current while you use it."
+      "a": "It's the monthly subscription that keeps your site healthy and useful after launch: updates, backups, security, monitoring, HTTPS certificate and small edits. Three plans with no commitment, depending on what your site carries: Essential, Shop, Peace of Mind. For heavier work, a development subscription takes over. The site doesn't freeze at delivery: it stays current while you use it."
     },
     {
       "q": "How is this different from building the site?",
-      "a": "The build is a one-off project, at a fixed price set by the size of your organisation: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Without it, a site ages and nobody notices: that is what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.solo.en}} excl. VAT a month with a 24-month commitment."
+      "a": "The build is a one-off project, at a fixed price: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Without it, a site ages and nobody notices: that is what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.vitrine.en}} excl. VAT a month with a 24-month commitment."
     },
     {
       "q": "What's included in the Essential plan, at €{{prix.web.maintenance.essentielle.en}} a month?",
@@ -83,23 +83,23 @@
     },
     {
       "q": "How do the three plans differ?",
-      "a": "Essential, €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small edits a month, email support. Shop and Small Business, €{{prix.web.maintenance.boutique.en}} excl. VAT a month: all of that, plus a monthly SEO follow-up (rankings, Search Console, written advice), checks on payment, orders and forms, speed and error tracking, four edits a month and support on WhatsApp. Peace of Mind, €{{prix.web.maintenance.serenite.en}} excl. VAT a month: on top, two hours of work included each month, your requests reviewed within 48 business hours, content on demand up to 4 hours a month and priority support. All three come with no commitment."
+      "a": "Essential, €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small edits a month, email support. Shop, €{{prix.web.maintenance.boutique.en}} excl. VAT a month: all of that, plus a monthly SEO follow-up (rankings, Search Console, written advice), checks on payment, orders and forms, speed and error tracking, four edits a month and support on WhatsApp. Peace of Mind, €{{prix.web.maintenance.serenite.en}} excl. VAT a month: on top, two hours of work included each month, your requests reviewed within 48 business hours, content on demand up to 4 hours a month and priority support. All three come with no commitment."
     },
     {
       "q": "Do you handle SEO over time, or just the technical side?",
-      "a": "Both, depending on the plan. Technical maintenance (updates, security, backups, monitoring) is the base of all three. The Shop and Small Business plan adds a monthly SEO follow-up: rankings, Search Console and written advice. To produce content and SEO continuously, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month, 3-month commitment) combines Essential maintenance, three optimised pages and two articles a month. Ranking is cultivated, and we promise no specific position."
+      "a": "Both, depending on the plan. Technical maintenance (updates, security, backups, monitoring) is the base of all three. The Shop plan adds a monthly SEO follow-up: rankings, Search Console and written advice. To produce content and SEO continuously, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month, 3-month commitment) combines Essential maintenance, three optimised pages and two articles a month. Ranking is cultivated, and we promise no specific position."
     },
     {
       "q": "How do I know the subscription is worth it?",
-      "a": "Through what you see each month: the updates and backups done, the edits handled and, from the Shop and Small Business plan, an SEO follow-up with your rankings and Search Console, with written advice. You steer on data, not on a feeling. And you keep control: maintenance has no commitment, it stops whenever you want."
+      "a": "Through what you see each month: the updates and backups done, the edits handled and, from the Shop plan, an SEO follow-up with your rankings and Search Console, with written advice. You steer on data, not on a feeling. And you keep control: maintenance has no commitment, it stops whenever you want."
     },
     {
       "q": "What if I need more than small edits?",
-      "a": "Two routes, no quote. For a one-off addition, fixed-price extras: a page €{{prix.web.extra.page.en}} excl. VAT, a language €{{prix.web.extra.langue.en}} excl. VAT, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. For a steady flow of requests, the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, one request at a time, with WhatsApp and a weekly Google Meet check-in; Pro at €{{prix.web.dev.pro.en}} excl. VAT a month, two workstreams in parallel, mobile apps and SaaS, with priority. The trial is free on a first request."
+      "a": "Two routes, no quote. For a one-off addition, fixed-price options: a page €{{prix.web.extra.page.en}} excl. VAT, a language €{{prix.web.extra.langue.en}} excl. VAT, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. For a steady flow of requests, the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, one request at a time, with WhatsApp and a weekly Google Meet check-in; Pro at €{{prix.web.dev.pro.en}} excl. VAT a month, two workstreams in parallel, mobile apps and SaaS, with priority. The trial is free on a first request."
     },
     {
       "q": "Do you handle requests fast?",
-      "a": "Depending on the plan. In Peace of Mind, your requests are reviewed within 48 business hours, with priority support and two hours of work included each month. In Essential and Shop and Small Business, monitoring spots what breaks and support goes through email or WhatsApp. We don't promise a turnaround the plan doesn't include."
+      "a": "Depending on the plan. In Peace of Mind, your requests are reviewed within 48 business hours, with priority support and two hours of work included each month. In Essential and Shop, monitoring spots what breaks and support goes through email or WhatsApp. We don't promise a turnaround the plan doesn't include."
     },
     {
       "q": "Do you need to have built the site to maintain it?",
@@ -164,8 +164,8 @@
       "metrics": [
         {
           "value": "{{prix.web.maintenance.essentielle}} €",
-          "label_fr": "HT par mois, formule Essentielle ; Boutique et TPE à {{prix.web.maintenance.boutique}} €, Sérénité à {{prix.web.maintenance.serenite}} €",
-          "label_en": "excl. VAT per month, Essential plan; Shop and Small Business at €{{prix.web.maintenance.boutique.en}}, Peace of Mind at €{{prix.web.maintenance.serenite.en}}",
+          "label_fr": "HT par mois, formule Essentielle ; Boutique à {{prix.web.maintenance.boutique}} €, Sérénité à {{prix.web.maintenance.serenite}} €",
+          "label_en": "excl. VAT per month, Essential plan; Shop at €{{prix.web.maintenance.boutique.en}}, Peace of Mind at €{{prix.web.maintenance.serenite.en}}",
           "emphasis": true
         },
         {
@@ -316,8 +316,8 @@
           "text_en": "The site is kept every month: updates, backups, security and monitoring."
         },
         {
-          "text_fr": "Dès la formule Boutique et TPE, un suivi SEO mensuel lit vos positions et la Search Console.",
-          "text_en": "From the Shop and Small Business plan, a monthly SEO follow-up reads your rankings and Search Console."
+          "text_fr": "Dès la formule Boutique, un suivi SEO mensuel lit vos positions et la Search Console.",
+          "text_en": "From the Shop plan, a monthly SEO follow-up reads your rankings and Search Console."
         },
         {
           "text_fr": "Le référencement gagné au lancement est surveillé, avec des conseils écrits pour le garder.",
@@ -390,8 +390,8 @@
         {
           "title_fr": "Suivi SEO mensuel",
           "title_en": "Monthly SEO follow-up",
-          "body_fr": "Positions, Search Console et conseils écrits chaque mois, dès la formule Boutique et TPE.",
-          "body_en": "Rankings, Search Console and written advice every month, from the Shop and Small Business plan.",
+          "body_fr": "Positions, Search Console et conseils écrits chaque mois, dès la formule Boutique.",
+          "body_en": "Rankings, Search Console and written advice every month, from the Shop plan.",
           "format_fr": "SEO",
           "format_en": "SEO"
         },
@@ -414,8 +414,8 @@
         {
           "title_fr": "Petites modifications",
           "title_en": "Small edits",
-          "body_fr": "2 par mois en Essentielle, 4 en Boutique et TPE comme en Sérénité, qui ajoute 2 h d'intervention comprises chaque mois.",
-          "body_en": "2 a month in Essential, 4 in Shop and Small Business as in Peace of Mind, which adds 2 hours of work included each month.",
+          "body_fr": "2 par mois en Essentielle, 4 en Boutique comme en Sérénité, qui ajoute 2 h d'intervention comprises chaque mois.",
+          "body_en": "2 a month in Essential, 4 in Shop as in Peace of Mind, which adds 2 hours of work included each month.",
           "format_fr": "MODIFS",
           "format_en": "EDITS"
         },
@@ -430,8 +430,8 @@
         {
           "title_fr": "Contrôles boutique",
           "title_en": "Shop checks",
-          "body_fr": "Dès la formule Boutique et TPE : paiement, commandes et formulaires contrôlés, vitesse et erreurs suivies.",
-          "body_en": "From the Shop and Small Business plan: payment, orders and forms checked, speed and errors tracked.",
+          "body_fr": "Dès la formule Boutique : paiement, commandes et formulaires contrôlés, vitesse et erreurs suivies.",
+          "body_en": "From the Shop plan: payment, orders and forms checked, speed and errors tracked.",
           "format_fr": "CONTRÔLE",
           "format_en": "CHECKS"
         }
@@ -454,29 +454,29 @@
           "icon": "contenu",
           "title_fr": "Suivi SEO mensuel",
           "title_en": "Monthly SEO follow-up",
-          "body_fr": "Positions, Search Console et conseils écrits chaque mois, dès Boutique et TPE. Pour produire pages et articles en continu, le pack Visibilité.",
-          "body_en": "Rankings, Search Console and written advice every month, from Shop and Small Business. To produce pages and articles continuously, the Visibility pack."
+          "body_fr": "Positions, Search Console et conseils écrits chaque mois, dès la formule Boutique. Pour produire pages et articles en continu, le pack Visibilité.",
+          "body_en": "Rankings, Search Console and written advice every month, from the Shop plan. To produce pages and articles continuously, the Visibility pack."
         },
         {
           "icon": "tracking",
           "title_fr": "Supervision",
           "title_en": "Monitoring",
-          "body_fr": "Le site est surveillé : disponibilité, certificat HTTPS, puis vitesse et erreurs dès Boutique et TPE. Ce qui casse se voit avant que vos clients le signalent.",
-          "body_en": "The site is monitored: uptime, HTTPS certificate, then speed and errors from Shop and Small Business. What breaks shows up before your customers report it."
+          "body_fr": "Le site est surveillé : disponibilité, certificat HTTPS, puis vitesse et erreurs dès la formule Boutique. Ce qui casse se voit avant que vos clients le signalent.",
+          "body_en": "The site is monitored: uptime, HTTPS certificate, then speed and errors from the Shop plan. What breaks shows up before your customers report it."
         },
         {
           "icon": "pilotage",
           "title_fr": "Contrôles boutique",
           "title_en": "Shop checks",
-          "body_fr": "Paiement, commandes et formulaires contrôlés dès la formule Boutique et TPE : une vente perdue ne passe pas inaperçue.",
-          "body_en": "Payment, orders and forms checked from the Shop and Small Business plan: a lost sale doesn't go unnoticed."
+          "body_fr": "Paiement, commandes et formulaires contrôlés dès la formule Boutique : une vente perdue ne passe pas inaperçue.",
+          "body_en": "Payment, orders and forms checked from the Shop plan: a lost sale doesn't go unnoticed."
         },
         {
           "icon": "ia",
           "title_fr": "Petites modifications",
           "title_en": "Small edits",
-          "body_fr": "Deux par mois en Essentielle, quatre en Boutique et TPE et en Sérénité : un texte, une image, un horaire, sans devis.",
-          "body_en": "Two a month in Essential, four in Shop and Small Business and in Peace of Mind: a text, an image, opening hours, with no quote."
+          "body_fr": "Deux par mois en Essentielle, quatre en Boutique et en Sérénité : un texte, une image, un horaire, sans devis.",
+          "body_en": "Two a month in Essential, four in Shop and in Peace of Mind: a text, an image, opening hours, with no quote."
         },
         {
           "icon": "design",
@@ -636,8 +636,8 @@
           "sector_en": "Heritage and local media",
           "duration": "6 sem.",
           "stack": "SEO continu · Contenu · Reporting",
-          "impact_fr": "Site créé puis tenu en cadence éditoriale : plus de 150 membres et plus de 35 abonnés payants en 3 mois (WooCommerce Analytics, relevé en 2026).",
-          "impact_en": "Built then kept on editorial cadence: over 150 members and over 35 paying subscribers in 3 months (WooCommerce Analytics, measured in 2026).",
+          "impact_fr": "Site créé puis tenu en cadence éditoriale : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
+          "impact_en": "Built then kept on editorial cadence: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
           "media_alt_fr": "Quatre personnes vues de dos regardent un téléviseur à antenne.",
@@ -711,8 +711,8 @@
           "featured": false
         },
         {
-          "name_fr": "Boutique et TPE",
-          "name_en": "Shop and Small Business",
+          "name_fr": "Boutique",
+          "name_en": "Shop",
           "price": "{{prix.web.maintenance.boutique}} €",
           "period_fr": "/ mois · HT",
           "period_en": "/ month · excl. VAT",
@@ -747,14 +747,14 @@
           "period_fr": "/ mois · HT",
           "period_en": "/ month · excl. VAT",
           "features_fr": [
-            "Tout ce que comprend Boutique et TPE",
+            "Tout ce que comprend la formule Boutique",
             "2 h d'intervention comprises chaque mois",
             "Demandes revues sous 48 h ouvrées",
             "Contenu à la demande, jusqu'à 4 h par mois",
             "Support prioritaire"
           ],
           "features_en": [
-            "Everything in Shop and Small Business",
+            "Everything in Shop",
             "2 hours of work included each month",
             "Requests reviewed within 48 business hours",
             "Content on demand, up to 4 hours a month",
@@ -769,8 +769,8 @@
           "featured": false
         }
       ],
-      "footnote_fr": "Prix HT, sans engagement : la maintenance s'arrête quand vous le décidez et vous gardez le site. Vous avez aussi un agent IA suivi par nous ? Vous ne payez qu'un forfait, celui de l'agent. Au-delà des modifications comprises, des extras à prix fixe : une page {{prix.web.extra.page}} €, une langue {{prix.web.extra.langue}} €, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Site que nous n'avons pas créé ? On commence par un audit, puis on choisit la formule avec vous.",
-      "footnote_en": "Prices excl. VAT, no commitment: maintenance stops when you decide and you keep the site. Do we also look after an AI agent for you? You pay for one plan only, the agent's. Beyond the included edits, fixed-price extras: a page €{{prix.web.extra.page.en}}, a language €{{prix.web.extra.langue.en}}, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. A site we didn't build? We start with an audit, then choose the plan with you."
+      "footnote_fr": "Prix HT, sans engagement : la maintenance s'arrête quand vous le décidez et vous gardez le site. Vous avez aussi un agent IA suivi par nous ? Vous ne payez qu'un forfait, celui de l'agent. Au-delà des modifications comprises, des options à prix fixe : une page {{prix.web.extra.page}} €, une langue {{prix.web.extra.langue}} €, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Site que nous n'avons pas créé ? On commence par un audit, puis on choisit la formule avec vous.",
+      "footnote_en": "Prices excl. VAT, no commitment: maintenance stops when you decide and you keep the site. Do we also look after an AI agent for you? You pay for one plan only, the agent's. Beyond the included edits, fixed-price options: a page €{{prix.web.extra.page.en}}, a language €{{prix.web.extra.langue.en}}, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. A site we didn't build? We start with an audit, then choose the plan with you."
     },
     {
       "type": "pricing-cards",
@@ -854,14 +854,14 @@
         {
           "q_fr": "C'est quoi la maintenance de site web chez Waimia ?",
           "q_en": "What is website maintenance at Waimia?",
-          "a_fr": "C'est l'abonnement mensuel qui garde votre site sain et utile après la mise en ligne : mises à jour, sauvegardes, sécurité, supervision, certificat HTTPS et petites modifications. Trois formules sans engagement, selon ce que votre site porte : Essentielle, Boutique et TPE, Sérénité. Pour des chantiers plus lourds, un abonnement de développement prend le relais. Le site ne se fige pas à la livraison : il reste à jour pendant que vous l'utilisez.",
-          "a_en": "It's the monthly subscription that keeps your site healthy and useful after launch: updates, backups, security, monitoring, HTTPS certificate and small edits. Three plans with no commitment, depending on what your site carries: Essential, Shop and Small Business, Peace of Mind. For heavier work, a development subscription takes over. The site doesn't freeze at delivery: it stays current while you use it."
+          "a_fr": "C'est l'abonnement mensuel qui garde votre site sain et utile après la mise en ligne : mises à jour, sauvegardes, sécurité, supervision, certificat HTTPS et petites modifications. Trois formules sans engagement, selon ce que votre site porte : Essentielle, Boutique, Sérénité. Pour des chantiers plus lourds, un abonnement de développement prend le relais. Le site ne se fige pas à la livraison : il reste à jour pendant que vous l'utilisez.",
+          "a_en": "It's the monthly subscription that keeps your site healthy and useful after launch: updates, backups, security, monitoring, HTTPS certificate and small edits. Three plans with no commitment, depending on what your site carries: Essential, Shop, Peace of Mind. For heavier work, a development subscription takes over. The site doesn't freeze at delivery: it stays current while you use it."
         },
         {
           "q_fr": "Quelle différence avec la création du site ?",
           "q_en": "How is this different from building the site?",
-          "a_fr": "La création est un chantier ponctuel, à prix fixe selon la taille de votre structure : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.solo}} € HT par mois avec un engagement de 24 mois.",
-          "a_en": "The build is a one-off project, at a fixed price set by the size of your organisation: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Without it, a site ages and nobody notices: that is what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.solo.en}} excl. VAT a month with a 24-month commitment."
+          "a_fr": "La création est un chantier ponctuel, à prix fixe : design, contenu, structure, mise en ligne. La maintenance est le récurrent qui prend le relais : on garde l'actif livré à jour, on traite les petites demandes et on surveille ce qui casse. Sans ce relais, un site vieillit sans que personne s'en aperçoive : c'est ce que nous évitons. Si vous préférez tout réunir, le site par abonnement comprend création, hébergement, maintenance et petites modifications, dès {{prix.web.waas.vitrine}} € HT par mois avec un engagement de 24 mois.",
+          "a_en": "The build is a one-off project, at a fixed price: design, content, structure, launch. Maintenance is the recurring work that takes over: we keep the delivered asset current, handle small requests and watch for what breaks. Without it, a site ages and nobody notices: that is what we prevent. If you'd rather have it all in one, the website subscription covers build, hosting, maintenance and small edits, from €{{prix.web.waas.vitrine.en}} excl. VAT a month with a 24-month commitment."
         },
         {
           "q_fr": "Qu'est-ce qui est inclus dans la formule Essentielle, à {{prix.web.maintenance.essentielle}} € par mois ?",
@@ -872,32 +872,32 @@
         {
           "q_fr": "Quelles différences entre les trois formules ?",
           "q_en": "How do the three plans differ?",
-          "a_fr": "Essentielle, {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois, support par e-mail. Boutique et TPE, {{prix.web.maintenance.boutique}} € HT par mois : tout cela, plus un suivi SEO mensuel (positions, Search Console, conseils écrits), le contrôle du paiement, des commandes et des formulaires, le suivi de la vitesse et des erreurs, quatre modifications par mois et le support sur WhatsApp. Sérénité, {{prix.web.maintenance.serenite}} € HT par mois : en plus, deux heures d'intervention comprises chaque mois, vos demandes revues sous 48 h ouvrées, du contenu à la demande jusqu'à 4 h par mois et un support prioritaire. Les trois sont sans engagement.",
-          "a_en": "Essential, €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small edits a month, email support. Shop and Small Business, €{{prix.web.maintenance.boutique.en}} excl. VAT a month: all of that, plus a monthly SEO follow-up (rankings, Search Console, written advice), checks on payment, orders and forms, speed and error tracking, four edits a month and support on WhatsApp. Peace of Mind, €{{prix.web.maintenance.serenite.en}} excl. VAT a month: on top, two hours of work included each month, your requests reviewed within 48 business hours, content on demand up to 4 hours a month and priority support. All three come with no commitment."
+          "a_fr": "Essentielle, {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois, support par e-mail. Boutique, {{prix.web.maintenance.boutique}} € HT par mois : tout cela, plus un suivi SEO mensuel (positions, Search Console, conseils écrits), le contrôle du paiement, des commandes et des formulaires, le suivi de la vitesse et des erreurs, quatre modifications par mois et le support sur WhatsApp. Sérénité, {{prix.web.maintenance.serenite}} € HT par mois : en plus, deux heures d'intervention comprises chaque mois, vos demandes revues sous 48 h ouvrées, du contenu à la demande jusqu'à 4 h par mois et un support prioritaire. Les trois sont sans engagement.",
+          "a_en": "Essential, €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small edits a month, email support. Shop, €{{prix.web.maintenance.boutique.en}} excl. VAT a month: all of that, plus a monthly SEO follow-up (rankings, Search Console, written advice), checks on payment, orders and forms, speed and error tracking, four edits a month and support on WhatsApp. Peace of Mind, €{{prix.web.maintenance.serenite.en}} excl. VAT a month: on top, two hours of work included each month, your requests reviewed within 48 business hours, content on demand up to 4 hours a month and priority support. All three come with no commitment."
         },
         {
           "q_fr": "Vous gérez le SEO dans la durée, ou juste la technique ?",
           "q_en": "Do you handle SEO over time, or just the technical side?",
-          "a_fr": "Les deux, selon la formule. La maintenance technique (mises à jour, sécurité, sauvegardes, supervision) est la base de toutes. La formule Boutique et TPE ajoute un suivi SEO mensuel : positions, Search Console et conseils écrits. Pour produire du contenu et du référencement en continu, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois, engagement de 3 mois) réunit la maintenance Essentielle, trois pages optimisées et deux articles par mois. Le référencement se cultive, et nous ne promettons aucune position précise.",
-          "a_en": "Both, depending on the plan. Technical maintenance (updates, security, backups, monitoring) is the base of all three. The Shop and Small Business plan adds a monthly SEO follow-up: rankings, Search Console and written advice. To produce content and SEO continuously, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month, 3-month commitment) combines Essential maintenance, three optimised pages and two articles a month. Ranking is cultivated, and we promise no specific position."
+          "a_fr": "Les deux, selon la formule. La maintenance technique (mises à jour, sécurité, sauvegardes, supervision) est la base de toutes. La formule Boutique ajoute un suivi SEO mensuel : positions, Search Console et conseils écrits. Pour produire du contenu et du référencement en continu, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois, engagement de 3 mois) réunit la maintenance Essentielle, trois pages optimisées et deux articles par mois. Le référencement se cultive, et nous ne promettons aucune position précise.",
+          "a_en": "Both, depending on the plan. Technical maintenance (updates, security, backups, monitoring) is the base of all three. The Shop plan adds a monthly SEO follow-up: rankings, Search Console and written advice. To produce content and SEO continuously, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month, 3-month commitment) combines Essential maintenance, three optimised pages and two articles a month. Ranking is cultivated, and we promise no specific position."
         },
         {
           "q_fr": "Comment je sais que l'abonnement sert à quelque chose ?",
           "q_en": "How do I know the subscription is worth it?",
-          "a_fr": "Par ce que vous voyez chaque mois : les mises à jour et sauvegardes faites, les modifications traitées et, dès la formule Boutique et TPE, un suivi SEO avec vos positions et la Search Console, accompagné de conseils écrits. Vous pilotez sur la donnée, pas sur une impression. Et vous gardez la main : la maintenance est sans engagement, elle s'arrête quand vous voulez.",
-          "a_en": "Through what you see each month: the updates and backups done, the edits handled and, from the Shop and Small Business plan, an SEO follow-up with your rankings and Search Console, with written advice. You steer on data, not on a feeling. And you keep control: maintenance has no commitment, it stops whenever you want."
+          "a_fr": "Par ce que vous voyez chaque mois : les mises à jour et sauvegardes faites, les modifications traitées et, dès la formule Boutique, un suivi SEO avec vos positions et la Search Console, accompagné de conseils écrits. Vous pilotez sur la donnée, pas sur une impression. Et vous gardez la main : la maintenance est sans engagement, elle s'arrête quand vous voulez.",
+          "a_en": "Through what you see each month: the updates and backups done, the edits handled and, from the Shop plan, an SEO follow-up with your rankings and Search Console, with written advice. You steer on data, not on a feeling. And you keep control: maintenance has no commitment, it stops whenever you want."
         },
         {
           "q_fr": "Et si j'ai besoin de plus que de petites modifications ?",
           "q_en": "What if I need more than small edits?",
-          "a_fr": "Deux voies, sans devis. Pour un ajout ponctuel, les extras à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un flux continu de demandes, l'abonnement de développement : Standard à {{prix.web.dev.standard}} € HT par mois, une demande à la fois, avec WhatsApp et un point hebdomadaire sur Google Meet ; Pro à {{prix.web.dev.pro}} € HT par mois, deux chantiers en parallèle, applications mobile et SaaS, en priorité. L'essai est gratuit sur une première demande.",
-          "a_en": "Two routes, no quote. For a one-off addition, fixed-price extras: a page €{{prix.web.extra.page.en}} excl. VAT, a language €{{prix.web.extra.langue.en}} excl. VAT, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. For a steady flow of requests, the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, one request at a time, with WhatsApp and a weekly Google Meet check-in; Pro at €{{prix.web.dev.pro.en}} excl. VAT a month, two workstreams in parallel, mobile apps and SaaS, with priority. The trial is free on a first request."
+          "a_fr": "Deux voies, sans devis. Pour un ajout ponctuel, les options à prix fixe : une page {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un flux continu de demandes, l'abonnement de développement : Standard à {{prix.web.dev.standard}} € HT par mois, une demande à la fois, avec WhatsApp et un point hebdomadaire sur Google Meet ; Pro à {{prix.web.dev.pro}} € HT par mois, deux chantiers en parallèle, applications mobile et SaaS, en priorité. L'essai est gratuit sur une première demande.",
+          "a_en": "Two routes, no quote. For a one-off addition, fixed-price options: a page €{{prix.web.extra.page.en}} excl. VAT, a language €{{prix.web.extra.langue.en}} excl. VAT, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. For a steady flow of requests, the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, one request at a time, with WhatsApp and a weekly Google Meet check-in; Pro at €{{prix.web.dev.pro.en}} excl. VAT a month, two workstreams in parallel, mobile apps and SaaS, with priority. The trial is free on a first request."
         },
         {
           "q_fr": "Vous traitez les demandes vite ?",
           "q_en": "Do you handle requests fast?",
-          "a_fr": "Selon la formule. En Sérénité, vos demandes sont revues sous 48 h ouvrées, avec un support prioritaire et deux heures d'intervention comprises chaque mois. En Essentielle et en Boutique et TPE, la supervision repère ce qui casse et le support passe par e-mail ou par WhatsApp. Nous ne promettons pas de délai que la formule ne prévoit pas.",
-          "a_en": "Depending on the plan. In Peace of Mind, your requests are reviewed within 48 business hours, with priority support and two hours of work included each month. In Essential and Shop and Small Business, monitoring spots what breaks and support goes through email or WhatsApp. We don't promise a turnaround the plan doesn't include."
+          "a_fr": "Selon la formule. En Sérénité, vos demandes sont revues sous 48 h ouvrées, avec un support prioritaire et deux heures d'intervention comprises chaque mois. En Essentielle et en Boutique, la supervision repère ce qui casse et le support passe par e-mail ou par WhatsApp. Nous ne promettons pas de délai que la formule ne prévoit pas.",
+          "a_en": "Depending on the plan. In Peace of Mind, your requests are reviewed within 48 business hours, with priority support and two hours of work included each month. In Essential and Shop, monitoring spots what breaks and support goes through email or WhatsApp. We don't promise a turnaround the plan doesn't include."
         },
         {
           "q_fr": "Faut-il que vous ayez créé le site pour le maintenir ?",

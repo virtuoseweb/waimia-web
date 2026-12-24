@@ -72,7 +72,7 @@
     },
     {
       "q": "Combien coûte un site chez Waimia ?",
-      "a": "Le prix est fixe et suit la taille de votre structure, sans devis : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages (solopreneur ou micro-entreprise), {{prix.web.tpe.site}} € HT pour un site de 6 à 12 pages (TPE de 3 à 10 personnes), {{prix.web.pme.site}} € HT pour un site corporate ou une refonte d'environ 20 pages (PME de plus de 10 personnes). Une boutique coûte {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille. L'audit gratuit de 45 minutes en visio sert à choisir la grille ; le détail est sur la page création et refonte de site."
+      "a": "Le prix est fixe, sans devis : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait. Les options s'ajoutent, chacune à prix fixe : une page de plus coûte {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT. L'audit gratuit de 45 minutes en visio sert à choisir l'offre ; le détail est sur la page création et refonte de site."
     }
   ],
   "faq_en": [
@@ -98,7 +98,7 @@
     },
     {
       "q": "How much does a site cost at Waimia?",
-      "a": "The price is fixed and follows the size of your business, with no quote: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site (solopreneur or micro-business), €{{prix.web.tpe.site.en}} for a 6-to-12-page site (small business of 3 to 10 people), €{{prix.web.pme.site.en}} for a corporate site or a redesign of about 20 pages (SME of more than 10 people). A shop costs €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size. The free 45-minute audit by video call is enough to pick the grid; the details are on the website creation and redesign page."
+      "a": "The price is fixed, with no quote: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.boutique.en}} for an online shop of up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt. Options are added, each at a fixed price: one more page costs €{{prix.web.extra.page.en}}, one language €{{prix.web.extra.langue.en}}. The free 45-minute audit by video call is enough to choose; the details are on the website creation and redesign page."
     }
   ],
   "sections": [
@@ -774,8 +774,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Ce que l'IA change au temps de production d'un site</h2>\n<p>Les assistants de code accélèrent la fabrication : modèles de pages, intégration d'une maquette, table de redirections, balisage. Ils n'accélèrent pas ce qui dépend de vous : fournir les contenus, trancher une direction de style, valider, tester sur de vrais appareils.</p>\n<p>Pour un site vitrine de quelques pages, avec des contenus prêts et une direction validée, mon ordre de grandeur se situe entre 10 et 20 heures de travail. Chez Waimia, le prix ne dépend pas de ces heures : il est fixe et suit la taille de votre structure (grille ci-dessous).</p>\n<p>Ce qui fait déborder : des contenus à écrire, des intégrations (CRM, agenda, paiement), une version en plusieurs langues, un grand nombre de modèles de pages, une table de redirections longue, des tours de corrections répétés. Si un devis annonce nettement plus d'heures pour le même périmètre, demandez ce que contiennent ces heures.</p>",
-      "html_en": "<h2>What AI changes in the production time of a site</h2>\n<p>Waimia's estimate, not a market measurement or a commitment. Code assistants speed up building: page templates, integrating a mockup, the redirect table, markup. They do not speed up what depends on you: supplying content, deciding a style direction, approving, testing on real devices.</p>\n<p>For a showcase site of a few pages, with content ready and a direction approved, Waimia's order of magnitude is between 10 and 20 hours of work. At Waimia, the price does not depend on those hours: it is fixed and follows the size of your business (grid below).</p>\n<p>What pushes it over: content to write, integrations (CRM, calendar, payment), several languages, a large number of page templates, a long redirect table, repeated rounds of fixes. If a quote announces clearly more hours for the same scope, ask what those hours contain.</p>"
+      "html_fr": "<h2>Ce que l'IA change au temps de production d'un site</h2>\n<p>Les assistants de code accélèrent la fabrication : modèles de pages, intégration d'une maquette, table de redirections, balisage. Ils n'accélèrent pas ce qui dépend de vous : fournir les contenus, trancher une direction de style, valider, tester sur de vrais appareils.</p>\n<p>Pour un site vitrine de quelques pages, avec des contenus prêts et une direction validée, mon ordre de grandeur se situe entre 10 et 20 heures de travail. Chez Waimia, le prix ne dépend pas de ces heures : il est fixe et suit le site que vous demandez (grille ci-dessous).</p>\n<p>Ce qui fait déborder : des contenus à écrire, des intégrations (CRM, agenda, paiement), une version en plusieurs langues, un grand nombre de modèles de pages, une table de redirections longue, des tours de corrections répétés. Si un devis annonce nettement plus d'heures pour le même périmètre, demandez ce que contiennent ces heures.</p>",
+      "html_en": "<h2>What AI changes in the production time of a site</h2>\n<p>Waimia's estimate, not a market measurement or a commitment. Code assistants speed up building: page templates, integrating a mockup, the redirect table, markup. They do not speed up what depends on you: supplying content, deciding a style direction, approving, testing on real devices.</p>\n<p>For a showcase site of a few pages, with content ready and a direction approved, Waimia's order of magnitude is between 10 and 20 hours of work. At Waimia, the price does not depend on those hours: it is fixed and follows the site you ask for (grid below).</p>\n<p>What pushes it over: content to write, integrations (CRM, calendar, payment), several languages, a large number of page templates, a long redirect table, repeated rounds of fixes. If a quote announces clearly more hours for the same scope, ask what those hours contain.</p>"
     },
     {
       "type": "process-steps",
@@ -850,10 +850,10 @@
       "background": "paper-2",
       "kicker_fr": "§ La grille",
       "kicker_en": "§ The grid",
-      "heading_fr": "Combien coûte un site chez Waimia, selon votre taille ?",
-      "heading_en": "How much does a site cost at Waimia, by the size of your business?",
-      "caption_fr": "Prix fixes, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir la ligne. Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, 100 produits {{prix.web.extra.produits}} €, outil relié {{prix.web.extra.outil}} € HT. Textes, photos, nom de domaine et abonnements aux outils restent à la charge du client.",
-      "caption_en": "Fixed prices, with no quote: the free 45-minute audit by video call is enough to pick the row. Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, 100 products €{{prix.web.extra.produits.en}}, connected tool €{{prix.web.extra.outil.en}} excl. VAT. Copy, photos, domain name and tool subscriptions remain at the client's expense.",
+      "heading_fr": "Combien coûte un site chez Waimia ?",
+      "heading_en": "How much does a site cost at Waimia?",
+      "caption_fr": "Prix fixes, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir la ligne. Options à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, 100 produits {{prix.web.extra.produits}} €, outil relié {{prix.web.extra.outil}} € HT ; les autres sont sur la page tarifs. Textes, photos, nom de domaine et abonnements aux outils restent à la charge du client.",
+      "caption_en": "Fixed prices, with no quote: the free 45-minute audit by video call is enough to pick the row. Fixed-price options: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, 100 products €{{prix.web.extra.produits.en}}, connected tool €{{prix.web.extra.outil.en}} excl. VAT; the others are on the pricing page. Copy, photos, domain name and tool subscriptions remain at the client's expense.",
       "columns_fr": [
         "Formule",
         "Pour qui",
@@ -869,26 +869,26 @@
       "rows_fr": [
         [
           "Site vitrine",
-          "Solopreneur ou micro-entreprise (1 à 2 personnes)",
-          "{{prix.web.solo.site}} € ; boutique jusqu'à 50 produits {{prix.web.solo.boutique}} €",
-          "5 pages, design Webflow, Framer ou WordPress, formulaire, RGPD, mesure d'audience, deux séries de retours, formation."
+          "Présenter son activité, recevoir des demandes",
+          "{{prix.web.site.vitrine}} €",
+          "5 pages, design Webflow, Framer ou WordPress, une maquette, formulaire, RGPD, mesure d'audience, deux tours de retouches, formation."
         ],
         [
-          "Site TPE",
-          "TPE de 3 à 10 personnes",
-          "{{prix.web.tpe.site}} € ; boutique jusqu'à 200 produits {{prix.web.tpe.boutique}} €",
-          "6 à 12 pages, blog, rendez-vous ou réservation, connexion à vos outils (agenda, facturation, CRM léger), trois séries de retours."
+          "Boutique en ligne",
+          "Vendre en ligne",
+          "{{prix.web.site.boutique}} €",
+          "200 produits, catalogue importé, paiement et livraison configurés, un outil relié (agenda, facturation ou CRM léger), trois tours de retouches."
         ],
         [
-          "Site PME",
-          "PME de plus de 10 personnes",
-          "{{prix.web.pme.site}} € ; boutique jusqu'à 500 produits {{prix.web.pme.boutique}} €",
-          "Site corporate ou refonte d'environ 20 pages, deux langues, redirections des anciennes URL, migration de contenu, intégration CRM ou ERP, recette."
+          "Site complet",
+          "Site neuf ou refonte d'environ 20 pages",
+          "{{prix.web.site.complet}} €",
+          "Stratégie, cinq illustrations, un écran animé, kit design, étude SEO et GEO avec dix pages, deux langues, redirections des anciennes URL, migration de contenu, intégration CRM ou ERP, essais avec vos équipes."
         ],
         [
           "Site par abonnement",
           "Sans mise de départ",
-          "dès {{prix.web.waas.solo}} € par mois",
+          "dès {{prix.web.waas.vitrine}} € par mois",
           "Création, hébergement, maintenance et petites modifications, engagement 24 mois."
         ],
         [
@@ -899,34 +899,34 @@
         ],
         [
           "Option SEO et GEO",
-          "Référencement continu",
-          "Pack Visibilité, {{prix.web.pack.visibilite}} € par mois",
-          "Maintenance Essentielle, 3 pages optimisées et 2 articles par mois, 30 mots-clés suivis, engagement 3 mois."
+          "Être trouvé sur Google, cité par les assistants IA",
+          "{{prix.web.extra.seo}} €, une fois ; ou pack Visibilité, {{prix.web.pack.visibilite}} € par mois",
+          "Une fois : l'étude, et jusqu'à dix pages du site réécrites. Par mois : maintenance Essentielle, 3 pages optimisées et 2 articles, 30 mots-clés suivis, engagement 3 mois."
         ]
       ],
       "rows_en": [
         [
-          "Showcase site",
-          "Solopreneur or micro-business (1 to 2 people)",
-          "€{{prix.web.solo.site.en}}; shop up to 50 products €{{prix.web.solo.boutique.en}}",
-          "5 pages, designed on Webflow, Framer or WordPress, form, GDPR, analytics, two rounds of feedback, training."
+          "Showcase website",
+          "Present your business, receive enquiries",
+          "€{{prix.web.site.vitrine.en}}",
+          "5 pages, designed on Webflow, Framer or WordPress, one mock-up, form, GDPR, analytics, two rounds of changes, training."
         ],
         [
-          "Small-business site",
-          "Small business of 3 to 10 people",
-          "€{{prix.web.tpe.site.en}}; shop up to 200 products €{{prix.web.tpe.boutique.en}}",
-          "6 to 12 pages, blog, appointments or booking, connection to your tools (calendar, invoicing, light CRM), three rounds of feedback."
+          "Online shop",
+          "Sell online",
+          "€{{prix.web.site.boutique.en}}",
+          "200 products, catalogue imported, payment and shipping set up, one connected tool (calendar, invoicing or light CRM), three rounds of changes."
         ],
         [
-          "SME site",
-          "SME of more than 10 people",
-          "€{{prix.web.pme.site.en}}; shop up to 500 products €{{prix.web.pme.boutique.en}}",
-          "Corporate site or redesign of about 20 pages, two languages, old-URL redirects, content migration, CRM or ERP integration, acceptance testing."
+          "Complete website",
+          "New site or redesign of about 20 pages",
+          "€{{prix.web.site.complet.en}}",
+          "Strategy, five illustrations, one animated screen, design kit, SEO and GEO study with ten pages, two languages, old-URL redirects, content migration, CRM or ERP integration, testing with your teams."
         ],
         [
           "Website subscription",
           "No upfront cost",
-          "from €{{prix.web.waas.solo.en}} a month",
+          "from €{{prix.web.waas.vitrine.en}} a month",
           "Creation, hosting, maintenance and small changes, 24-month commitment."
         ],
         [
@@ -937,17 +937,17 @@
         ],
         [
           "SEO and GEO option",
-          "Ongoing search visibility",
-          "Visibility pack, €{{prix.web.pack.visibilite.en}} a month",
-          "Essential maintenance, 3 optimised pages and 2 articles a month, 30 tracked keywords, 3-month commitment."
+          "Be found on Google, cited by AI assistants",
+          "€{{prix.web.extra.seo.en}}, once; or Visibility pack, €{{prix.web.pack.visibilite.en}} a month",
+          "Once: the study, and up to ten pages of the site rewritten. Monthly: Essential maintenance, 3 optimised pages and 2 articles, 30 tracked keywords, 3-month commitment."
         ]
       ]
     },
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<p>Les prix sont fixes et publiés : la grille par taille figure sur la page <a href=\"/services/site-web-ia\">création et refonte de site</a>, et la grille complète sur la page <a href=\"/tarifs/marketing-digital\">tarifs</a>.</p>\n<h2>Un site s'intègre dans un système, il ne vit pas à côté</h2>\n<p>Un cahier des charges qui s'arrête aux pages oublie ce qui se passe après le clic. Le site est l'entrée d'un système : le CMS où l'équipe publie, le CRM qui reçoit chaque demande, les e-mails qui relancent, la ressource gratuite contre un contact, la landing page d'une offre, le branding, les réseaux sociaux.</p>\n<p>Côté fabrication, la <a href=\"/services/site-web-ia\">création et refonte de site</a> se fait sur <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/shopify\">Shopify</a>, <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/lovable\">Lovable</a> ou <a href=\"/services/sur-mesure-headless\">un site sur mesure</a>. Chaque formulaire doit créer une fiche dans le <a href=\"/services/crm-scoring-routing\">CRM</a>, puis déclencher des <a href=\"/services/sequences-de-suivi\">séquences de suivi</a>. La <a href=\"/services/landing-pages-tunnels\">landing page</a> d'une offre se construit à part, et les campagnes qui y envoient du trafic relèvent de la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>. Le <a href=\"/services/seo-geo-contenu\">référencement</a> et l'<a href=\"/services/automatisation-reseaux-sociaux\">automatisation des réseaux sociaux</a> complètent le système. Pour la ressource gratuite contre un contact, nos <a href=\"/ressources/outils\">ressources et outils</a> montrent le principe.</p>\n<p>Les <a href=\"/services/automatisations\">automatisations IA</a> ne s'ajoutent que là où elles font gagner du temps : tri des demandes, relances, reporting. Ajoutez à votre brief une rubrique « ce qui se passe après le clic ». C'est elle qui évite le site refait dont les demandes attendent toujours autant.</p>",
-      "html_en": "<p>Prices are fixed and published: the grid by size is on the <a href=\"/services/site-web-ia\">website creation and redesign</a> page, and the full grid on the <a href=\"/tarifs/marketing-digital\">pricing</a> page.</p>\n<h2>A site fits into a system, it does not live on the side</h2>\n<p>A specification that stops at the pages forgets what happens after the click. The site is the entry point of a system: the CMS where the team publishes, the CRM that receives each request, the e-mails that follow up, the free resource in exchange for a contact, the landing page of an offer, the advertising that sends traffic to it, the branding, the social networks.</p>\n<ul><li><strong>Site and CMS</strong>: <a href=\"/services/site-web-ia\">website creation and redesign</a>, with <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/shopify\">Shopify</a>, <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/lovable\">Lovable</a> or <a href=\"/services/sur-mesure-headless\">a custom site</a>.</li><li><strong>CRM</strong>: <a href=\"/services/crm-scoring-routing\">CRM, scoring and routing</a>, so that each form creates a record.</li><li><strong>Follow-up e-mails</strong>: <a href=\"/services/sequences-de-suivi\">follow-up sequences</a>.</li><li><strong>Free resource in exchange for a contact</strong>: Waimia's <a href=\"/ressources/outils\">resources and tools</a> show the principle.</li><li><strong>Landing page and funnel</strong>: <a href=\"/services/landing-pages-tunnels\">landing pages and funnels</a>. The campaigns that send it traffic are covered by <a href=\"/services/publicite-en-ligne\">online advertising</a>.</li><li><strong>Search visibility</strong>: <a href=\"/services/seo-geo-contenu\">SEO, GEO and content</a>.</li><li><strong>Social networks</strong>: <a href=\"/services/automatisation-reseaux-sociaux\">social network automation</a>.</li></ul>\n<p>AI automations are added only where they save time: sorting requests, follow-ups, reporting, with <a href=\"/services/automatisations\">automations</a>. Add an \"what happens after the click\" section to your brief. It is what prevents the rebuilt site whose requests still wait as long as before.</p>"
+      "html_fr": "<p>Les prix sont fixes et publiés : la grille des sites figure sur la page <a href=\"/services/site-web-ia\">création et refonte de site</a>, et la grille complète sur la page <a href=\"/tarifs/marketing-digital\">tarifs</a>.</p>\n<h2>Un site s'intègre dans un système, il ne vit pas à côté</h2>\n<p>Un cahier des charges qui s'arrête aux pages oublie ce qui se passe après le clic. Le site est l'entrée d'un système : le CMS où l'équipe publie, le CRM qui reçoit chaque demande, les e-mails qui relancent, la ressource gratuite contre un contact, la landing page d'une offre, le branding, les réseaux sociaux.</p>\n<p>Côté fabrication, la <a href=\"/services/site-web-ia\">création et refonte de site</a> se fait sur <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/shopify\">Shopify</a>, <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/lovable\">Lovable</a> ou <a href=\"/services/sur-mesure-headless\">un site sur mesure</a>. Chaque formulaire doit créer une fiche dans le <a href=\"/services/crm-scoring-routing\">CRM</a>, puis déclencher des <a href=\"/services/sequences-de-suivi\">séquences de suivi</a>. La <a href=\"/services/landing-pages-tunnels\">landing page</a> d'une offre se construit à part, et les campagnes qui y envoient du trafic relèvent de la <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>. Le <a href=\"/services/seo-geo-contenu\">référencement</a> et l'<a href=\"/services/automatisation-reseaux-sociaux\">automatisation des réseaux sociaux</a> complètent le système. Pour la ressource gratuite contre un contact, nos <a href=\"/ressources/outils\">ressources et outils</a> montrent le principe.</p>\n<p>Les <a href=\"/services/automatisations\">automatisations IA</a> ne s'ajoutent que là où elles font gagner du temps : tri des demandes, relances, reporting. Ajoutez à votre brief une rubrique « ce qui se passe après le clic ». C'est elle qui évite le site refait dont les demandes attendent toujours autant.</p>",
+      "html_en": "<p>Prices are fixed and published: the website grid is on the <a href=\"/services/site-web-ia\">website creation and redesign</a> page, and the full grid on the <a href=\"/tarifs/marketing-digital\">pricing</a> page.</p>\n<h2>A site fits into a system, it does not live on the side</h2>\n<p>A specification that stops at the pages forgets what happens after the click. The site is the entry point of a system: the CMS where the team publishes, the CRM that receives each request, the e-mails that follow up, the free resource in exchange for a contact, the landing page of an offer, the advertising that sends traffic to it, the branding, the social networks.</p>\n<ul><li><strong>Site and CMS</strong>: <a href=\"/services/site-web-ia\">website creation and redesign</a>, with <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/shopify\">Shopify</a>, <a href=\"/services/webflow\">Webflow</a>, <a href=\"/services/lovable\">Lovable</a> or <a href=\"/services/sur-mesure-headless\">a custom site</a>.</li><li><strong>CRM</strong>: <a href=\"/services/crm-scoring-routing\">CRM, scoring and routing</a>, so that each form creates a record.</li><li><strong>Follow-up e-mails</strong>: <a href=\"/services/sequences-de-suivi\">follow-up sequences</a>.</li><li><strong>Free resource in exchange for a contact</strong>: Waimia's <a href=\"/ressources/outils\">resources and tools</a> show the principle.</li><li><strong>Landing page and funnel</strong>: <a href=\"/services/landing-pages-tunnels\">landing pages and funnels</a>. The campaigns that send it traffic are covered by <a href=\"/services/publicite-en-ligne\">online advertising</a>.</li><li><strong>Search visibility</strong>: <a href=\"/services/seo-geo-contenu\">SEO, GEO and content</a>.</li><li><strong>Social networks</strong>: <a href=\"/services/automatisation-reseaux-sociaux\">social network automation</a>.</li></ul>\n<p>AI automations are added only where they save time: sorting requests, follow-ups, reporting, with <a href=\"/services/automatisations\">automations</a>. Add an \"what happens after the click\" section to your brief. It is what prevents the rebuilt site whose requests still wait as long as before.</p>"
     },
     {
       "type": "lead-capture-band",
@@ -1046,9 +1046,9 @@
         },
         {
           "q_fr": "Combien coûte un site chez Waimia ?",
-          "a_fr": "Le prix est fixe et suit la taille de votre structure, sans devis : {{prix.web.solo.site}} € HT pour un site vitrine de 5 pages (solopreneur ou micro-entreprise), {{prix.web.tpe.site}} € HT pour un site de 6 à 12 pages (TPE de 3 à 10 personnes), {{prix.web.pme.site}} € HT pour un site corporate ou une refonte d'environ 20 pages (PME de plus de 10 personnes). Une boutique coûte {{prix.web.solo.boutique}}, {{prix.web.tpe.boutique}} ou {{prix.web.pme.boutique}} € HT selon la taille. L'audit gratuit de 45 minutes en visio sert à choisir la grille ; le détail est sur la page création et refonte de site.",
+          "a_fr": "Le prix est fixe, sans devis : {{prix.web.site.vitrine}} € HT pour un site vitrine de 5 pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, neuf ou refait. Les options s'ajoutent, chacune à prix fixe : une page de plus coûte {{prix.web.extra.page}} € HT, une langue {{prix.web.extra.langue}} € HT. L'audit gratuit de 45 minutes en visio sert à choisir l'offre ; le détail est sur la page création et refonte de site.",
           "q_en": "How much does a site cost at Waimia?",
-          "a_en": "The price is fixed and follows the size of your business, with no quote: €{{prix.web.solo.site.en}} excl. VAT for a 5-page showcase site (solopreneur or micro-business), €{{prix.web.tpe.site.en}} for a 6-to-12-page site (small business of 3 to 10 people), €{{prix.web.pme.site.en}} for a corporate site or a redesign of about 20 pages (SME of more than 10 people). A shop costs €{{prix.web.solo.boutique.en}}, €{{prix.web.tpe.boutique.en}} or €{{prix.web.pme.boutique.en}} excl. VAT depending on size. The free 45-minute audit by video call is enough to pick the grid; the details are on the website creation and redesign page."
+          "a_en": "The price is fixed, with no quote: €{{prix.web.site.vitrine.en}} excl. VAT for a 5-page showcase website, €{{prix.web.site.boutique.en}} for an online shop of up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, new or rebuilt. Options are added, each at a fixed price: one more page costs €{{prix.web.extra.page.en}}, one language €{{prix.web.extra.langue.en}}. The free 45-minute audit by video call is enough to choose; the details are on the website creation and redesign page."
         }
       ]
     },
