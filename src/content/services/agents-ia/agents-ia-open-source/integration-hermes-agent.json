@@ -82,7 +82,7 @@
     },
     {
       "q": "Pouvez-vous installer Hermes Agent pour nous ?",
-      "a": "Oui, c'est le cœur de la prestation. L'installation tient en un script ; le travail porte sur tout le reste : machine dédiée, backend isolé, canal de mises à jour stable, version épinglée, comptes de service, secrets rangés dans un coffre, approbation des commandes active, journal exporté. Tout se crée sur vos comptes et votre infrastructure, puis se documente : si vous changez de prestataire, vous gardez la main."
+      "a": "Oui, c'est le cœur de la prestation. L'installation tient en un script ; le travail porte sur tout le reste : machine dédiée, backend isolé, canal de mises à jour stable, version épinglée, comptes de service, secrets rangés dans un coffre, approbation des commandes active, journal exporté. L'agent tourne sur nos comptes, ou sur les vôtres si vous le demandez, et tout est documenté : si vous changez de prestataire, vous gardez la main."
     },
     {
       "q": "Hermes Agent est-il prêt pour la production ?",
@@ -116,7 +116,7 @@
     },
     {
       "q": "Can you install Hermes Agent for us?",
-      "a": "Yes, that is the core of the service. The installation itself is one script; the work is everything else: dedicated machine, isolated backend, stable update channel, pinned version, service accounts, secrets stored in a vault, command approval switched on and an exported log. Everything is created on your accounts and your infrastructure, then documented: if you change provider, you stay in control."
+      "a": "Yes, that is the core of the service. The installation itself is one script; the work is everything else: dedicated machine, isolated backend, stable update channel, pinned version, service accounts, secrets stored in a vault, command approval switched on and an exported log. The agent runs on our accounts, or on yours if you ask, and everything is documented: if you change provider, you stay in control."
     },
     {
       "q": "Is Hermes Agent ready for production?",
@@ -396,8 +396,8 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui vous reste à la fin",
       "title_en": "What you keep at the end",
-      "lead_fr": "Un agent sur moteur ouvert, c'est une configuration, des accès et une méthode d'exploitation. Tout vous est remis, sur vos comptes.",
-      "lead_en": "An agent on an open engine is a configuration, access rights and an operating method. All of it is handed over, on your accounts.",
+      "lead_fr": "Un agent sur moteur ouvert, c'est une configuration, des accès et une méthode d'exploitation. Tout vous est remis, et passe sur vos comptes si vous le demandez.",
+      "lead_en": "An agent on an open engine is a configuration, access rights and an operating method. All of it is handed over, and moves to your accounts if you ask.",
       "items": [
         {
           "title_fr": "La note de cadrage",
@@ -598,9 +598,9 @@
         },
         {
           "q_fr": "Pouvez-vous installer Hermes Agent pour nous ?",
-          "a_fr": "Oui, c'est le cœur de la prestation. L'installation tient en un script ; le travail porte sur tout le reste : machine dédiée, backend isolé, canal de mises à jour stable, version épinglée, comptes de service, secrets rangés dans un coffre, approbation des commandes active, journal exporté. Tout se crée sur vos comptes et votre infrastructure, puis se documente : si vous changez de prestataire, vous gardez la main.",
+          "a_fr": "Oui, c'est le cœur de la prestation. L'installation tient en un script ; le travail porte sur tout le reste : machine dédiée, backend isolé, canal de mises à jour stable, version épinglée, comptes de service, secrets rangés dans un coffre, approbation des commandes active, journal exporté. L'agent tourne sur nos comptes, ou sur les vôtres si vous le demandez, et tout est documenté : si vous changez de prestataire, vous gardez la main.",
           "q_en": "Can you install Hermes Agent for us?",
-          "a_en": "Yes, that is the core of the service. The installation itself is one script; the work is everything else: dedicated machine, isolated backend, stable update channel, pinned version, service accounts, secrets stored in a vault, command approval switched on and an exported log. Everything is created on your accounts and your infrastructure, then documented: if you change provider, you stay in control."
+          "a_en": "Yes, that is the core of the service. The installation itself is one script; the work is everything else: dedicated machine, isolated backend, stable update channel, pinned version, service accounts, secrets stored in a vault, command approval switched on and an exported log. The agent runs on our accounts, or on yours if you ask, and everything is documented: if you change provider, you stay in control."
         },
         {
           "q_fr": "Hermes Agent est-il prêt pour la production ?",

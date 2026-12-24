@@ -830,6 +830,12 @@
           "a_en": "In one case only: the mobile app, which is quoted after the free audit, from €{{prix.web.app.mobile.en}} ex VAT. For everything else, each plan states its scope and its price. Website options have a fixed price, written in the table: a page, a language, an illustration, an SEO and GEO study, a connected tool. For an MVP outside the described scope, the free 45-minute audit by video call serves to pin down what has to be built, then the fixed price is written down before work starts."
         },
         {
+          "q_fr": "Quand faut-il payer un site ?",
+          "q_en": "When do I pay for a website?",
+          "a_fr": "La moitié à la commande, l'autre moitié à la livraison. Un bon de commande reprend le prix affiché, vos options et le délai. Si vous arrêtez avant la livraison, vous ne devez pas la seconde moitié.",
+          "a_en": "Half when you order, the other half on delivery. An order form states the displayed price, your options and the timeline. If you stop before delivery, the second half is not due."
+        },
+        {
           "q_fr": "Le prix dépend-il de la taille de mon entreprise ?",
           "q_en": "Does the price depend on how big my company is?",
           "a_fr": "Non : à site égal, une TPE et une PME paient le même prix. Comptez {{prix.web.site.vitrine}} € HT pour une vitrine, {{prix.web.site.boutique}} € HT pour une boutique, {{prix.web.site.complet}} € HT pour un site complet, puis vos options. Application : MVP web ou SaaS dès {{prix.web.app.mvp}} € HT, application mobile à partir de {{prix.web.app.mobile}} € HT, sur devis.",
@@ -856,8 +862,8 @@
         {
           "q_fr": "Les liens achetés sont-ils autorisés ?",
           "q_en": "Are paid links allowed?",
-          "a_fr": "Les liens payés qui transmettent du classement vont à l'encontre des règles de Google. Nous proposons des articles sponsorisés clairement identifiés (mention « sponsorisé » et lien marqué comme tel), sur des sites choisis pour leur qualité, à {{prix.web.option.netlinking}} € HT par mois pour un lot de trois.",
-          "a_en": "Paid links that pass ranking go against Google's rules. We offer clearly identified sponsored articles (a \"sponsored\" mention and a link marked as such) on sites chosen for their quality, at €{{prix.web.option.netlinking.en}} ex VAT a month for a batch of three."
+          "a_fr": "Les liens payés qui transmettent du classement vont à l'encontre des règles de Google. Nous proposons des articles sponsorisés clairement identifiés (mention « sponsorisé » et lien marqué comme tel), sur des sites choisis pour leur qualité, à {{prix.web.option.netlinking}} € HT le lot de trois.",
+          "a_en": "Paid links that pass ranking go against Google's rules. We offer clearly identified sponsored articles (a \"sponsored\" mention and a link marked as such) on sites chosen for their quality, at €{{prix.web.option.netlinking.en}} ex VAT per batch of three."
         },
         {
           "q_fr": "Gérez-vous mon compte LinkedIn ?",
