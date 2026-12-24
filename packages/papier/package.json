@@ -1,0 +1,11 @@
+{
+  "name": "@waimia/papier",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Le nouveau design du site : textes, scènes et pièces communes, montés en pages HTML complètes. 0 dépendance.",
+  "scripts": {
+    "rendre": "node rendre.mjs",
+    "verifier": "node rendre.mjs --verifier"
+  }
+}

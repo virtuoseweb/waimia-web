@@ -1,0 +1,16 @@
+import { ecrire } from '../kit-v15/page.mjs'; import { entete } from '../kit-v15/base.mjs'; import { pied } from '../kit-v15/pied.mjs'; import { fil } from '../kit-v15/heros.mjs'; import { reserve, cssPapier } from '../kit-v15/papier.mjs'; import { cssAffichettes } from '../kit-v15/affichettes.mjs'; import { cssChat } from '../kit-v15/scenes/chat.mjs'; import { textes, lire } from '../kit-v15/textes.mjs';
+import { contenus, filtre, jsFiltre, cssFiltre, cssRangs, cssOuverture } from './scenes/liste15.mjs'; import { cssDessin } from './scenes/liste-dessin.mjs';
+import { symbolesGare, cssGare, jsHeure } from './scenes/index-comparatifs15-gare.mjs'; import { heros, cssHeros, jsRegard } from './scenes/index-comparatifs15-heros.mjs'; import { DUELS, prepare, liste, jsQuai, cssTri } from './scenes/index-comparatifs15-tri.mjs'; import { suite, cssSuite } from './scenes/index-comparatifs15-suite.mjs';
+const M = 'index-comparatifs', T = await textes(M), brut = Object.fromEntries((await lire(M)).sections.map((s) => [s.id, s]));
+const I = { avatar: '/_blob/783a37e1c787f91a04c42ed89d31bd62', simon: '/_blob/bc7dd80439284e33239c66b0a9e32f48' };
+const L = brut.verdicts.lignes, ordre = Object.keys(DUELS), tous = contenus('comparatifs');
+for (const e of tous) if (!L[e.slug]) throw new Error('comparatif sans verdict : ' + e.slug); for (const s of Object.keys(L)) if (!tous.some((e) => e.slug === s)) throw new Error('verdict sans comparatif : ' + s);
+const E = tous.map((e) => prepare({ ...e, criteres: L[e.slug].source.criteres, l: T.verdicts.lignes[e.slug] })).sort((a, b) => ordre.indexOf(a.slug) - ordre.indexOf(b.slug)), un = (slug) => { const e = E.find((x) => x.slug === slug); if (!e) throw new Error('comparatif absent : ' + slug); return e; };
+const dit = { ...T.verdicts.filtre, defaut: T.verdicts.filtre.defaut.replace(', le dernier relu en haut', '') }; if (dit.defaut === T.verdicts.filtre.defaut) throw new Error('phrase par défaut changée : relire l’ordre des lignes');
+const F = filtre({ p: 'qc', brut: brut.verdicts.filtre, dit, entrees: E }), cles = brut.verdicts.filtre.criteres[0].choix.map(([, q]) => q.split('=')[1]);
+const duels = T.heros.entrees.map((d) => ({ ...d, ...un(d.slug) }));
+const vers = cles.map((k) => { const i = duels.findIndex((d) => d.criteres[0] === k); return i < 0 ? Math.max(0, duels.findIndex((d) => d.criteres.includes(k))) : i; });
+const hero = `${reserve(['grain'], symbolesGare())}${entete({ actif: 'Ressources', sur: 'clair' })}${heros({ H: T.heros, duels, F, fil: fil([['Accueil', '/'], ['Ressources', '/ressources'], ['Comparatifs']]) })}`;
+const MOIS = /(\d{1,2}) (janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)\b/g, dates = (o) => Object.fromEntries(Object.entries(o).map(([k, h]) => [k, h.replace(MOIS, '$1&nbsp;$2')]));
+const sections = { hero, verdicts: liste({ T: T.verdicts, E, F }), ...dates(suite({ T, un, I })), pied: pied({ photo: I.avatar }) };
+ecrire({ modele: M, version: 4, nom: 'IndexComparatifs', titre: T.page.title, classe: 'pg', sections, script: [jsFiltre(), jsHeure, jsQuai, jsRegard], css: `${cssPapier}\n${cssAffichettes}\n${cssChat}\n${cssFiltre}\n${cssRangs}\n${F.css}\n${cssOuverture}\n${cssDessin}\n${cssGare}\n${cssHeros(F, vers)}\n${cssTri(F, cles, E.length)}\n${cssSuite()}` });

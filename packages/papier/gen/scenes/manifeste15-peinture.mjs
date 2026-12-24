@@ -1,0 +1,42 @@
+export const alea = (g) => () => { g = (g + 0x6D2B79F5) | 0; let t = Math.imul(g ^ (g >>> 15), 1 | g); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const f1 = (x) => +x.toFixed(1);
+const bruit = (g) => { const r = alea(g), v = Array.from({ length: 256 }, () => r() * 2 - 1); return (x) => { const i = Math.floor(x), f = x - i, u = f * f * (3 - 2 * f); return v[i & 255] * (1 - u) + v[(i + 1) & 255] * u; }; };
+const chemin = (pts) => { const P = [], n = pts.length; if (n === 2) { for (let i = 0; i <= 60; i++) P.push([pts[0][0] + (pts[1][0] - pts[0][0]) * i / 60, pts[0][1] + (pts[1][1] - pts[0][1]) * i / 60]); } else for (let i = 0; i < n - 1; i++) { const p0 = pts[i - 1] || pts[i], p1 = pts[i], p2 = pts[i + 1], p3 = pts[i + 2] || pts[i + 1]; for (let k = i ? 1 : 0; k <= 16; k++) { const t = k / 16, a = t * t, b = a * t; P.push([0, 1].map((j) => .5 * (2 * p1[j] + (p2[j] - p0[j]) * t + (2 * p0[j] - 5 * p1[j] + 4 * p2[j] - p3[j]) * a + (3 * p1[j] - p0[j] - 3 * p2[j] + p3[j]) * b))); } }
+  const L = [0]; for (let i = 1; i < P.length; i++) L.push(L[i - 1] + Math.hypot(P[i][0] - P[i - 1][0], P[i][1] - P[i - 1][1])); const T = L.at(-1);
+  return { T, en: (s, o = 0) => { let i = 1; const q = Math.max(0, Math.min(T, s)); while (i < L.length - 1 && L[i] < q) i++; const a = P[i - 1], b = P[i], d = L[i] - L[i - 1] || 1, t = (s - L[i - 1]) / d, ux = (b[0] - a[0]) / d, uy = (b[1] - a[1]) / d; return [a[0] + (b[0] - a[0]) * t - uy * o, a[1] + (b[1] - a[1]) * t + ux * o]; } }; };
+export function coup({ pts, l = 60, g = 1, deb = l * .16, fin = l * .8, sec = [.1, .6], coule = [], pas = l * .3, nb = Math.max(7, Math.round(l / 6)), bord = 1, trous = 1 }) {
+  const C = chemin(pts), r = alea(g * 97 + 5), b1 = bruit(g), b2 = bruit(g + 40), h = l / 2, S = C.T, out = [], pt = (s, o) => { const [x, y] = C.en(s, o); return `${f1(x)} ${f1(y)}`; };
+  const ht = (s, c) => { const e = Math.min(1, .72 + s / (l * .8)); return h * e * (1 + bord * (.055 * (c ? b1 : b2)(s / (l * 1.1)) + .03 * (c ? b2 : b1)(s / (l * .22)))); };
+  const dents = (prof, base, sens) => { const q = []; for (let i = 0; i < nb; i++) { const k = i / nb, o0 = -h + l * k, o1 = o0 + l / nb, m = 1 - Math.abs((k + .5 / nb) * 2 - 1) ** 3 * .35, e = prof * (.25 + .75 * r()) * m, v = i ? prof * (.05 + .3 * r()) * m : 0; q.push([base - sens * (prof - v), o0 + l / nb * .08], [base - sens * (prof - e), o0 + l / nb * .28], [base - sens * (prof - e * .985), o1 - l / nb * .26]); } return q; };
+  const A = dents(deb, 0, -1).map(([s, o]) => [Math.max(0, deb - (s < 0 ? 0 : s)), o]), Z = dents(fin, S, 1).map(([s, o]) => [Math.min(S, s), o]), k0 = deb * .8, k1 = S - fin * .95, haut = [], bas = []; for (let s = k0; s < k1; s += pas * (.7 + .6 * r())) haut.push([s, -ht(s, 0)]); for (let s = k1; s > k0; s -= pas * (.7 + .6 * r())) bas.push([s, ht(s, 1)]);
+  out.push(`M${[...haut, ...Z, ...bas, ...A.reverse()].map(([s, o]) => pt(s, o)).join('L')}Z`);
+  const nt = Math.round(trous * S / l * 2.1 * (sec[0] + sec[1])); for (let i = 0; i < nt; i++) { const t = r(), d = sec[0] + (sec[1] - sec[0]) * t; if (r() > d * 1.25) continue; const o = (r() * 2 - 1) * h * .93, lg = l * (.5 + 3.4 * r() * d + .4), s0 = Math.max(k0 * .6, t * S - lg / 2), s1 = Math.min(S - fin * .1, s0 + lg), e = l * (.01 + .034 * r() * (d + .3)), q = []; if (s1 - s0 < l * .3) continue; const N = Math.max(2, Math.min(5, Math.round((s1 - s0) / (l * 1.3)))); for (let j = 0; j <= N; j++) { const s = s0 + (s1 - s0) * j / N; q.push([s, o + e * (j && j < N ? 1 : 0) * (.6 + .7 * r())]); } for (let j = N - 1; j > 0; j--) { const s = s0 + (s1 - s0) * j / N; q.push([s, o - e * (.6 + .7 * r())]); } out.push(`M${q.map(([s, u]) => pt(s, u)).join('L')}Z`); }
+  for (let i = 0; i < Math.round(S / l * .9 * bord); i++) { const s0 = r() * S * .8 + S * .08, lg = l * (.4 + 1.4 * r()), c = r() > .5 ? 1 : -1, o = c * h * (1.05 + .07 * r()), e = l * .012 * (1 + r()); if (s0 + lg > S) continue; out.push(`M${[[s0, o], [s0 + lg * .5, o - e], [s0 + lg, o], [s0 + lg * .5, o + e]].map(([s, u]) => pt(s, u)).join('L')}Z`); }
+  for (const [t, lg, w = l * .13] of coule) { const [x, y] = C.en(S * t, h * .5), k = w / 2; out.push(`M${f1(x + k * 1.8)} ${f1(y)}Q${f1(x + k)} ${f1(y + lg * .2)} ${f1(x + k)} ${f1(y + lg * .5)}V${f1(y + lg - k)}A${f1(k * 1.16)} ${f1(k * 1.3)} 0 0 1 ${f1(x - k)} ${f1(y + lg - k)}V${f1(y + lg * .5)}Q${f1(x - k)} ${f1(y + lg * .2)} ${f1(x - k * 1.8)} ${f1(y)}Z`); }
+  return out.join('');
+}
+export const masque = (L, H, d) => `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${L} ${H}' preserveAspectRatio='none'%3E%3Cpath d='${d}'/%3E%3C/svg%3E")`;
+
+export const T = {
+  t1: [1400, 130, { pts: [[6, 36], [380, 31], [800, 40], [1180, 33], [1394, 36]], l: 30, g: 11, deb: 8, fin: 34, sec: [.05, .7], coule: [[.0085, 88, 19], [.021, 46, 6], [.262, 40, 6], [.274, 22, 4], [.655, 34, 5.500]] }],
+  ta: [400, 90, { pts: [[4, 26], [140, 22], [280, 28], [396, 24]], l: 13.5, g: 17, deb: 6, fin: 22, sec: [.08, .8], coule: [[.4, 30, 4.5], [.76, 18, 3.5]] }],
+  tb: [260, 90, { pts: [[4, 26], [90, 23], [180, 28], [256, 25]], l: 18, g: 29, deb: 7, fin: 16, sec: [.04, .5], coule: [[.34, 34, 5]] }],
+  tv: [40, 1000, { pts: [[20, 0], [17, 170], [22, 390], [18.500, 640], [21, 1000]], l: 30, g: 71, deb: 0, fin: 14, sec: [.12, .4], nb: 3, bord: 2.6, pas: 20 }],
+  t2: [1400, 44, { pts: [[4, 23], [420, 19], [900, 25], [1396, 21]], l: 27, g: 23, deb: 8, fin: 26, sec: [.25, .6] }],
+  t3: [1400, 44, { pts: [[4, 21], [500, 25], [960, 19], [1396, 23]], l: 26, g: 34, deb: 10, fin: 60, sec: [.6, 1] }],
+  t4: [1400, 44, { pts: [[4, 23], [460, 19], [1010, 25], [1396, 21]], l: 25, g: 47, deb: 18, fin: 190, sec: [.9, 1.5], trous: 1.5, nb: 9 }],
+  tq: [1400, 300, { pts: [[4, 34], [300, 24], [820, 33], [1290, 25], [1374, 62], [1372, 170], [1340, 262], [1180, 276], [700, 268], [240, 279], [4, 270]], l: 22, g: 63, deb: 8, fin: 30, sec: [.5, .95], trous: 1.1, nb: 6 }],
+  tr: [400, 420, { pts: [[3, 24], [120, 17], [300, 24], [378, 40], [389, 130], [383, 300], [378, 386], [300, 402], [130, 396], [3, 402]], l: 13, g: 64, deb: 6, fin: 20, sec: [.5, .9], trous: 1, nb: 5 }],
+  tx: [700, 44, { pts: [[4, 22], [210, 18], [470, 25], [696, 20]], l: 25, g: 82, deb: 8, fin: 42, sec: [.05, .6] }],
+  ty: [700, 44, { pts: [[4, 20], [240, 25], [450, 18], [696, 23]], l: 24, g: 91, deb: 9, fin: 60, sec: [.1, .8] }],
+  tg: [1600, 330, { pts: [[-30, 122], [420, 108], [960, 130], [1330, 112], [1596, 118]], l: 206, g: 105, deb: 4, fin: 96, sec: [.05, .5], nb: 30, trous: 3.4, coule: [[.13, 104, 15], [.155, 48, 8], [.37, 66, 10], [.53, 116, 17], [.56, 38, 7], [.79, 74, 11]] }],
+  th: [400, 260, { pts: [[-14, 84], [120, 74], [260, 92], [396, 80]], l: 132, g: 112, deb: 3, fin: 44, sec: [.05, .45], nb: 18, trous: 3, coule: [[.2, 84, 12], [.24, 36, 6], [.61, 98, 13], [.9, 44, 8]] }],
+  te: [460, 120, { pts: [[60, 26], [190, 12], [350, 16], [446, 44], [430, 86], [280, 106], [110, 102], [18, 76], [26, 40], [120, 18], [250, 10]], l: 9.5, g: 141, deb: 4, fin: 40, sec: [.1, .9], nb: 5, trous: .8 }],
+  tp: [600, 120, { pts: [[2, 40], [150, 52], [400, 44], [560, 34], [586, 52], [500, 78], [330, 84], [250, 92], [360, 100], [470, 96]], l: 11, g: 131, deb: 4, fin: 46, sec: [.1, 1.1], nb: 5, trous: 1 }],
+  t5: [1400, 20, { pts: [[2, 10], [460, 8], [900, 12], [1398, 10]], l: 9, g: 58, deb: 4, fin: 40, sec: [.06, .3], nb: 4, trous: .5 }],
+};
+export const ligne = (pts, o = 0) => { const C = chemin(pts), n = Math.round(C.T / 26); return `M${Array.from({ length: n + 1 }, (_, i) => C.en(C.T * i / n, o).map((x) => Math.round(x)).join(' ')).join('L')}`; };
+const POILS = [[-1.1, 1.1, 1.9], [-.42, .56, .3], [0, .46, 1.3], [.42, .56, 0], [1.1, 1.1, 1.5]];
+export const SUIVIS = new Set(['tq', 'tr', 'te', 'tp']);
+export const suivi = (k) => { const [L, H, o] = T[k]; return `<svg class="tc tc-${k}" viewBox="0 0 ${L} ${H}" preserveAspectRatio="none" aria-hidden="true" focusable="false"><mask id="mf-${k}" maskUnits="userSpaceOnUse" x="-60" y="-60" width="${L + 120}" height="${H + 120}">${POILS.map(([e, w, d]) => `<path class="tc-m" style="--d:${(d * o.l * 1.1 / chemin(o.pts).T).toFixed(4)}px" pathLength="1" stroke-width="${f1(w * o.l / 2)}" d="${ligne(o.pts, e * o.l / 2)}"/>`).join('')}</mask><path class="tc-p" mask="url(#mf-${k})" d="${coup(o)}"/></svg>`; };
+export const varsTraits = Object.entries(T).filter(([k]) => !SUIVIS.has(k)).map(([k, [L, H, o]]) => `--k-${k}:${masque(L, H, coup(o))}`).join(';');

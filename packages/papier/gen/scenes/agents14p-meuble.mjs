@@ -1,0 +1,24 @@
+const n = (x) => +x.toFixed(1);
+export const tiroirs = (liste, k = 1) => { const C = {}, plus = (cl, d) => { C[cl] = (C[cl] || '') + d; }, R = (a, b, c, d) => `M${n(a)} ${n(b)}H${n(c)}V${n(d)}H${n(a)}Z`;
+  for (const [a, b, c, d, L = 1, p = 'c', cote = 0] of liste) { const x0 = a + 3 * k, y0 = b + 3 * k, x1 = c - 3 * k, y1 = d - 3 * k, cx = (x0 + x1) / 2, w = 25 * k, y = p === 'c' ? y0 + Math.min((y1 - y0) * .46, 70 * k) : 0;
+    plus(`a-mz-f${L}`, R(x0, y0, x1, y1)); plus(`b-mz-h${L}`, R(x0, y0, x1, y0 + 4 * k)); if (cote) plus(`b-mz-h${L}`, cote > 0 ? R(x1 - 4 * k, y0, x1, y1) : R(x0, y0, x0 + 4 * k, y1));
+    if (p === 'c') { plus('d-mz-o', `M${n(cx - w - 3 * k)} ${n(y + 13 * k)}V${n(y + 2 * k)}A${n(w)} ${n(18 * k)} 0 0 1 ${n(cx + w - 3 * k)} ${n(y + 2 * k)}V${n(y + 13 * k)}Z`); plus(`e-mz-p${L}`, `M${n(cx - w)} ${n(y + 8 * k)}V${n(y)}A${n(w)} ${n(18 * k)} 0 0 1 ${n(cx + w)} ${n(y)}V${n(y + 8 * k)}Z`); plus(`f-mz-q${L}`, `M${n(cx - w + 4 * k)} ${n(y - 3 * k)}A${n(w - 4 * k)} ${n(13 * k)} 0 0 1 ${n(cx + w - 4 * k)} ${n(y - 3 * k)}`); } }
+  return Object.entries(C).sort(([a], [b]) => (a < b ? -1 : 1)).map(([c, d]) => `<path class="${c.slice(2)}" d="${d}"/>`).join(''); };
+export const CASE = { x0: 706, x1: 1143, y1: 620 }, PIED = 876, LIENS = [[40, 256], [259, 475], [478, 694]], RANG = [662, 870];
+const col = (x, pas, sens, m) => Array.from({ length: m }, (_, i) => (sens > 0 ? [x + i * pas, x + (i + 1) * pas] : [x - (i + 1) * pas, x - i * pas]));
+const Y = [-60, 88, 219, 350, 506, 662, 870];
+export const meuble = () => { const { x0, x1, y1 } = CASE, g = col(40, 219, -1, 5), d = col(1396, 219, 1, 4), rangs = (cs, L) => cs.flatMap(([a, b], i) => Y.slice(0, -1).map((y, j) => [a, y, b, Y[j + 1], L - (i > 0 ? 1 : 0)]));
+  return `<path class="mz-n" fill-rule="evenodd" d="M-1400 -200H2900V900H-1400ZM${x0} -200V${y1}H${x1}V-200Z"/>${tiroirs([...rangs(g, 1), [40, 84, 694, 356, 1, '', 1], [40, 356, 694, 662, 1, '', 1], [1155, 84, 1396, 350, 1, '', -1], [1155, 350, 1276, 506, 2, 'c', -1], [1276, 350, 1396, 506, 1], [1155, 506, 1276, 662, 2, 'c', -1], [1276, 506, 1396, 662, 1], [694, 636, 925, 753, 3], [925, 636, 1155, 753, 3], [694, 753, 925, 870, 2], [925, 753, 1155, 870, 2], [1155, 662, 1396, 870, 1], ...rangs(d, 1)])}
+<path class="mz-j" d="M${x0 - 12} -200H${x0}V${y1 + 14}H${x0 - 12}ZM${x1} -200H${x1 + 12}V${y1 + 14}H${x1}ZM${x0 - 26} ${y1}H${x1 + 26}V${y1 + 15}H${x0 - 26}Z"/><path class="mz-l" d="M${x0 - 3} -200H${x0}V${y1}H${x0 - 3}ZM${x1} -200H${x1 + 3}V${y1}H${x1}ZM${x0 - 26} ${y1}H${x1 + 26}V${y1 + 4}H${x0 - 26}Z"/>
+<path class="mz-s" d="M-1400 ${PIED}H2900V900H-1400Z"/><path class="mz-h2" d="M-1400 ${PIED}H2900V${PIED + 4}H-1400Z"/>`; };
+export const lumiere = () => { const { x0, x1, y1 } = CASE; return `<path class="mz-lu" d="M${x0 - 4} -200H${x1 + 4}V${y1 + 4}H${x0 - 4}Z"/><path class="mz-ep" d="M${x1 - 15} -200H${x1 + 4}V${y1}H${x1 - 15}Z"/>`; };
+export const TIROIR = { x0: 1240, x1: 1530, y: 792 };
+export const tiroirDos = () => { const { x0, x1, y } = TIROIR; return `<path class="mz-om" d="M${x0 - 18} ${y + 14}H${x0 + 40}V900H${x0 - 18}Z"/><path class="mz-n" d="M${x0 + 26} ${y - 46}H${x1 - 26}L${x1 - 8} ${y + 8}H${x0 + 8}Z"/><path class="mz-e1" d="M${x0 + 44} ${y - 78}L${x0 + 128} ${y - 86}L${x0 + 134} ${y + 6}H${x0 + 44}Z"/><path class="mz-e2" d="M${x0 + 30} ${y - 44}H${x0 + 110}V${y + 6}H${x0 + 30}Z"/><path class="mz-e2" d="M${x0 + 196} ${y - 64}L${x0 + 282} ${y - 56}L${x0 + 276} ${y + 6}H${x0 + 196}Z"/>`; };
+export const tiroirFace = () => { const { x0, x1, y } = TIROIR; return `<path class="mz-n" d="M${x0 - 3} ${y - 3}H${x1 + 3}V900H${x0 - 3}Z"/>${tiroirs([[x0 - 3, y - 3, x1 + 3, 900, 3, 'c', -1]])}`; };
+export const rangTel = () => `<path class="mz-n" d="M-300 -10H700V110H-300Z"/>${tiroirs([[-150, -6, 8, 108, 0], [8, -6, 382, 108, 1, ''], [382, -6, 540, 108, 0]], .8)}`;
+export const caseTel = (h) => `<path class="mz-n" fill-rule="evenodd" d="M-500 -6H900V${h + 4}H-500ZM22 -6V${h - 26}H368V-6Z"/>${tiroirs([[-150, 0, 10, h, 1], [380, 0, 540, h, 1]], .8)}<path class="mz-j" d="M12 -6H22V${h - 26}H12ZM368 -6H378V${h - 26}H368ZM4 ${h - 26}H386V${h - 14}H4Z"/><path class="mz-l" d="M20 -6H22V${h - 26}H20ZM368 -6H370V${h - 26}H368ZM4 ${h - 26}H386V${h - 23}H4Z"/>`;
+export const cssMeuble = `
+.mz-n{fill:#0A031F}.mz-f0{fill:#12062B}.mz-f1{fill:#1C0B40}.mz-f2{fill:#210E49}.mz-f3{fill:#331E65}.mz-h0{fill:#1C0B40}.mz-h1{fill:#331E65}.mz-h2{fill:#45317F}.mz-h3{fill:#5D4A9D}
+.mz-o{fill:#0A031F;fill-opacity:.6}.mz-p0{fill:#210E49}.mz-p1{fill:#331E65}.mz-p2{fill:#45317F}.mz-p3{fill:#5D4A9D}.mz-q0,.mz-q1,.mz-q2,.mz-q3{fill:none;stroke-width:3;stroke-linecap:round}.mz-q0{stroke:#331E65}.mz-q1{stroke:#5D4A9D}.mz-q2{stroke:#6A5AAA}.mz-q3{stroke:#A99CDD}
+.mz-j{fill:#5D4A9D}.mz-l{fill:#FFF7DC}.mz-s{fill:#160835}.mz-lu{fill:var(--lum)}.mz-ep{fill:#F0C869}.mz-om{fill:#0A031F;fill-opacity:.5}.mz-e1{fill:#8172C2}.mz-e2{fill:#5D4A9D}
+`;

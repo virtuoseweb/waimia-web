@@ -1,0 +1,10 @@
+const MOIS = ['janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'septembre', 'octobre', 'novembre', 'décembre'];
+export const jsMe = () => `(()=>{const P=document.querySelector('.page.me'),$=(s,r)=>(r||P).querySelector(s);if(!P)return;
+const L=$('.me-inter');if(L)L.addEventListener('click',()=>{L.setAttribute('aria-pressed',String(!P.classList.toggle('eteint')))});
+const E=$('.me-pli'),fin=()=>{if(scrollY<60)return;removeEventListener('scroll',fin);E.getAnimations({subtree:true}).forEach(a=>{if(a.timeline===document.timeline)a.finish()})};addEventListener('scroll',fin,{passive:true});fin();
+const C=$('.me-cal');if(!C)return;const M=${JSON.stringify(MOIS)},d=new Date(),c=(d.getDay()+6)%7,j=(i)=>new Date(d.getFullYear(),d.getMonth(),d.getDate()-c-7+i),t=j(10+c);
+C.querySelectorAll('.me-jours>span').forEach((s,i)=>{s.textContent=j(i).getDate();s.className=i<7+c?'me-av':i===7+c?'me-ce':i===10+c&&$('.me-mot',C)?'me-du':''});
+$('.me-mois',C).textContent=t.getMonth()===d.getMonth()?M[d.getMonth()]+' '+d.getFullYear():M[d.getMonth()]+', puis '+M[t.getMonth()];
+const m=$('.me-mot',C),o=$('.me-ouvert',C),s=$('[role=status]',C);if(!m)return;m.style.setProperty('--cc',(10+c)%7+1);m.style.setProperty('--cr',Math.floor((10+c)/7)+2);
+const dit=$('.me-dit',m),A=dit.textContent,B='Remettre ce mot dans le calendrier.',va=()=>{const r=m.getBoundingClientRect(),k=C.getBoundingClientRect();m.style.setProperty('--mx',Math.round(k.left+k.width*.5-r.left-r.width/2));m.style.setProperty('--my',Math.round(k.bottom+40-r.top));const x=P.classList.toggle('retire');m.setAttribute('aria-pressed',String(x));dit.textContent=x?B:A;s.textContent=x?'Mot retiré du calendrier. Il demande : '+o.textContent+' Pour refuser le message, le lien est dans l’e-mail.':'Mot remis dans le calendrier.'};
+m.addEventListener('click',va);o.addEventListener('click',va)})();`;

@@ -1,0 +1,66 @@
+import { textes } from '../../kit-v15/textes.mjs'; import { teinte } from '../../kit-v15/teintes.mjs'; import { tableau, questions as lesQ } from '../../kit-v15/blocs.mjs'; import { adresse } from '../../kit-v15/textes.mjs';
+import { traverse, droite } from './methode15-piste.mjs'; import { pers, boite, roule, corps, ombre, acteur } from './methode15-gens.mjs'; import * as O from './methode15-objets.mjs';
+import { css as leCss } from './methode15-css.mjs'; import { js } from './methode15-js.mjs';
+const T = await textes('methode'); export const css = leCss, script = js;
+
+const LARG = Object.fromEntries('a56 b61 c56 d61 e58 f34 g61 h59 i26 j27 k57 l26 m88 n59 o59 p61 q61 r38 s52 t36 u59 v54 w80 x55 y54 z52 A67 B65 C70 D71 E60 F57 G74 H73 I28 J56 K67 L55 M88 N74 O76 P63 Q76 R65 S63 T62 U72 V66 W98 X65 Y64 Z62 .27 ,27 :28 ;28 ?54 !28 ’25 -38 «52 »52'.split(' ').map((x) => [x[0], +x.slice(1)]));
+const nu = (h) => h.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, '\u00a0'), larg = (t) => [...nu(t)].reduce((s, c) => s + (LARG[c] ?? LARG[c.normalize('NFD')[0]] ?? (/\s/.test(c) ? 26 : 58)), 0) / 100, PETIT = /^(à|au|aux|avec|chez|dans|de|des|du|d’|en|est|et|la|le|les|ou|par|pour|que|qui|sans|sur|un|une)$/i;
+export const lignes = (t, k) => { const M = t.split(' '), f = M.length; let best = [1e9, null]; const peine = (d, suite) => (/[,.:;?!»]$/.test(nu(d)) ? 0 : PETIT.test(nu(d)) ? 9 : PETIT.test(nu(suite)) ? .6 : 2);
+  (function va(i, reste, fait, max, p) { if (max + p >= best[0]) return; if (reste === 1) { const c = Math.max(max, larg(M.slice(i).join(' '))) + p; if (c < best[0]) best = [c, [...fait, M.slice(i).join(' ')]]; return; } for (let j = i + 1; j <= f - reste + 1; j++) va(j, reste - 1, [...fait, M.slice(i, j).join(' ')], Math.max(max, larg(M.slice(i, j).join(' '))), p + peine(M[j - 1], M[j])); })(0, Math.min(k, f), [], 0, 0); return best[1]; };
+const blocs = (l, c = '') => l.map((x) => `<span${c ? ` class="${c}"` : ''}>${x}</span>`).join(' ');
+const N = teinte('conseil', 'nuit'), h2 = (id, t, c = '') => `<h2 class="titre${c ? ` ${c}` : ''}" id="t-${id}">${t}</h2>`;
+const etape = (t, i) => `<p class="me-et"><span class="me-et-n" aria-hidden="true">${i}</span>${t}</p>`;
+const S = (id, c, corps) => `<section class="s me-s sombre ${c}" id="${id}" aria-labelledby="t-${id}" style="${N}">${corps}</section>`;
+const btn = (l) => l.map(([t, h], i) => `<a class="btn${i ? ' btn-2' : ''}" href="${h.replace(/&(?!amp;)/g, '&amp;')}">${t}</a>`).join('');
+const paras = (l) => l.map((x) => `<p>${x}</p>`).join('');
+const fort = (t) => t.replace(/^((?:<[^>]*>|[^<.!?])*[.!?])\s+/, '<b class="me-gr">$1</b> ');
+const deux = (a, b) => `<g class="me-av">${a}</g><g class="me-apr">${b}</g>`;
+const PC = { cl: 'me-pc' }, NUIT = { ang: -160 }, num = (c, x, y) => boite(x, y, [-40, -40, 80, 80], O.numero(c), 'me-pc'), scene = (cl, dedans) => `<div class="me-tel me-sc ${cl}">${dedans}</div>`, clos = (c, t) => `<div class="me-cl me-cl-${c}">${t}</div>`;
+
+export const ouvre = (m) => {
+  const l = lignes(m.h1, 4), h = T.heros;
+  return { signets: false, heros: `${m.entete}<section class="heros sombre me-s me-he" id="heros" style="${N}"><div class="texte-haut me-ht" id="contenu" tabindex="-1">${m.fil}
+<div class="me-th">${traverse('E', 'g', 1)}<h1 class="titre">${blocs(l)}</h1>${boite('var(--xg)', 'var(--ro)', [-60, -110, 440, 480], deux(pers('e', 'tend', { x: 280, y: 6, temoin: 1 }) + pers('l', 'prend', { x: 280, y: 172, role: 'part' }), pers('e', 'attend', { x: 280, y: 6 })), 'me-duo me-pc')}${boite('100%', '1.5*var(--L)', [-200, -230, 420, 460], O.projecteur(), 'me-lampe')}</div>
+<div class="me-creux"><p class="lede">${h.reponse}</p><div class="ctas">${m.ctas}</div><p class="me-me">${h.mention}</p></div></div>
+${scene('me-sc1', `${clos('b', traverse('g', 'd', 1))}${boite('50%', '0px', [-250, -20, 520, 370], deux(pers('e', 'tend', { x: -50, y: 40, dir: 'e', temoin: 1, ...NUIT }) + pers('l', 'prend', { x: 116, y: 40, dir: 'e', role: 'part', ...NUIT }), pers('e', 'attend', { x: -50, y: 40, dir: 'e', ...NUIT })))}`)}
+<div class="me-dep">${boite('var(--xg)', '0px', [0, -6, 320, 110], O.depart('s'), 'me-ld me-pc')}<p class="me-suite">${h.suite}</p></div></section>` };
+};
+
+const refus = (t) => t.replace(/(,\s*)(nous refusons[^.;:]*[.;:]?)/, '$1<b class="me-rf">$2</b>'), mini = (q, dir) => `<svg class="me-mi" viewBox="-60 -60 120 120" aria-hidden="true" focusable="false"><g transform="${dir ? 'translate(0 26) rotate(180)' : 'translate(0 -26)'} scale(1.250)">${corps(q, 'tend')}</g></svg>`;
+const relais = () => { const s = T.relais, L = s.libelles, pile = (k) => `<div class="me-pi">${s.choix.map((c, i) => `<p class="me-c${i + 1}">${c[k]}</p>`).join('')}</div>`;
+  return S('relais', 'me-re me-lu', `${droite('d', 1)}<div class="me-col">${h2('relais', s.h2)}<div class="me-in"><p>${refus(s.intro)}</p></div></div>
+<div class="me-zo">${traverse('g', 'E', 1, 1, PC)}<div class="me-fe" data-visuel role="radiogroup" aria-labelledby="t-relais"><span class="me-ro" aria-hidden="true"></span><div class="me-no">${mini('l', 0)}<h3>${L.nous}</h3>${pile('nous')}</div>
+<div class="me-co">${s.choix.map((c, i) => `<label class="me-lb"><input type="radio" name="me-etape" value="${i + 1}"${i ? '' : ' checked'}><span class="me-nb" aria-hidden="true">${i + 1}</span><span class="me-nm">${c.t}</span> <span class="me-tp">${c.temps}</span></label>`).join('')}<svg class="me-cu" viewBox="-9 -34 18 68" aria-hidden="true" focusable="false">${roule(0, 0, 180, 68, 9)}</svg></div>
+<div class="me-vo">${mini('e', 1)}<h3>${L.vous}</h3>${pile('vous')}</div><div class="me-de"><h3>${L.decision}</h3>${pile('decision')}</div></div></div>`); };
+
+const troisFois = (note, lignes) => { const m = /^(.+? payez) (.+?,) (puis .+?,) (puis .+?\.) (.+)$/.exec(note), k = lignes.map((l) => (nu(l.join(' ')).match(/\d+(?=.?%)/g) || []).map(Number)).find((l) => l.length === 3 && l[0] + l[1] + l[2] === 100); if (!m || !k) return ['', note];
+  return [`<div class="me-ts" style="${k.map((x, i) => `--b${i + 1}:${x}fr;--n${i + 1}:${x}`).join(';')}">${O.sautoir(k)}<p><span class="me-t0">${m[1]}</span> <span class="me-t1">${O.planche()}${m[2]}</span> <span class="me-t2">${O.appui(0)}${m[3]}</span> <span class="me-t3">${O.appui(1)}${m[4]}</span></p>${O.sable()}</div>`, m[5]]; };
+const prix = () => { const s = T.prix, [saut, note] = troisFois(s.note, s.table.lignes); return S('prix', 'me-px', `${droite('d', 1)}${h2('prix', s.h2)}${tableau({ legende: s.table.legende, tetes: s.table.tetes, lignes: s.table.lignes })}${saut}
+<div class="me-ba"><p class="me-nt">${note}</p><div class="me-ap"><h3>${s.appel}</h3><div class="ctas">${btn(s.boutons)}</div><p class="me-me">${s.mention}</p></div></div>`); };
+
+const audit = () => { const s = T.audit; return S('audit', 'me-au me-lu', `${traverse('E', 'g', 1, 1, PC)}${boite('var(--marge) + 8.200*var(--L)', '3.500*var(--L)', [-190, -60, 240, 150], `<g data-r="haie">${O.haie()}</g>`, 'me-haie me-pc')}${num(1, 'var(--marge) + 11.500*var(--L)', '3.500*var(--L)')}
+${scene('me-sc4', `${traverse('d', 'g', 1)}${boite('50%', '0px', [-250, -60, 520, 500], `<g transform="translate(-86 280)" data-r="haie">${O.haie(64, -160)}</g>${O.numero(1, 176, 280)}` + pers('e', 'question', { x: 150, y: -6, dir: 'o', ...NUIT }))}`)}
+<div class="me-col">${etape(s.etape, 1)}${h2('audit', s.h2)}<div class="me-qz"><p class="me-q titre">${blocs(lignes(s.question, 2))}</p>${boite('-1.150*var(--L)', '1.100*var(--L)', [-370, -120, 400, 260], pers('e', 'question', { dir: 'n' }), 'me-leve me-pc')}</div><div class="me-tx">${paras(s.texte)}</div></div>`); };
+
+const pilote = () => { const s = T.pilote; return S('pilote', 'me-pt', `<div class="me-col">${etape(s.etape, 2)}${h2('pilote', s.h2)}<div class="me-tx">${paras([s.annonce])}</div></div>
+${scene('me-sc5', `${traverse('g', 'd', 1, 2)}${boite('50%', '0px', [-270, -60, 540, 520], O.numero(2, -186, 120) + pers('l', 'repos', { x: -96, y: 120, dir: 'e', temoin: 1, cl: 'me-pose-l', ...NUIT }) + deux(pers('e', 'juge', { x: 120, y: -6, dir: 'o', role: 'juge', ...NUIT }), pers('e', 'attend', { x: 120, y: -6, dir: 'o', ...NUIT })))}`)}
+<div class="me-ca"><div class="me-cp"><img src="/_blob/local-createca" alt="Page d’accueil de Createca, centre d’art-thérapie à Bordeaux." width="1440" height="900" loading="lazy"></div></div>
+<div class="me-zp"><div class="me-cl me-pc">${traverse('g', 'm', 1, 2)}</div><table class="me-pa"><thead><tr>${s.colonnes.map((c) => `<th scope="col">${c}</th>`).join('')}</tr></thead><tbody>${s.paires.map((q) => `<tr>${q.map((x) => `<td>${x}</td>`).join('')}</tr>`).join('')}</tbody></table>${boite('var(--xm) + var(--W) - .200*var(--L)', 'var(--W) + 2.100*var(--L)', [-390, -110, 420, 280], deux(pers('e', 'juge', { dir: 'n', role: 'juge' }), pers('e', 'attend', { dir: 'n' })), 'me-juge me-pc')}</div>
+<div class="me-zq"><div class="me-cl me-pc">${traverse('m', 'O', 2)}</div>${num(2, 'var(--xm) + 2.500*var(--L)', '.300*var(--L)')}${boite('var(--xg) + 3.600*var(--L)', '100% - 3.500*var(--L)', [-190, -130, 240, 260], O.tigre(), 'me-chat me-pc')}<div class="me-tx">${paras(s.texte)}</div></div>`); };
+
+const mesure = () => { const s = T.mesure, l = lignes(s.h2, 3); return S('mesure', 'me-ms me-lu', `${droite('d', 2)}${etape(s.etape, 3)}<div class="me-rl"><div class="me-ff me-f1" data-visuel>${O.releve(0)}<svg class="me-cy" viewBox="-14 -4 234 40" aria-hidden="true" focusable="false">${O.crayon()}</svg></div><div class="me-ff me-f2" data-visuel>${O.releve(1)}<svg class="me-ch" viewBox="-110 -200 400 330" aria-hidden="true" focusable="false">${O.chronometre()}</svg></div>${h2('mesure', blocs(l))}<div class="me-tx">${paras(s.texte)}</div></div>
+<div class="me-is">${traverse('O', 'E', 3, 3, PC)}<div class="me-pan me-pc" aria-hidden="true"></div>${boite('100% - var(--marge) - .300*var(--L)', '-.350*var(--L)', [-330, -80, 380, 220], pers('e', 'compte', { dir: 'n' }), 'me-compte me-pc')}<ol data-visuel>${s.issues.map(([a, b], i) => `<li class="me-i${i + 1}"><h3>${a}</h3><p>${b}</p></li>`).join('')}</ol></div>
+<div class="me-pv">${paras([s.preuve, s.aveu])}</div>`); };
+
+const transfert = () => { const s = T.transfert; return S('transfert', 'me-tf', `<div class="me-fl me-pc" aria-hidden="true"></div><div class="me-ze me-pc">${traverse('E', 'd', 4)}${num(4, '100% - var(--xd) - 3.500*var(--L)', '64%')}</div><div class="me-zg me-pc">${boite('100% - var(--xd) - var(--W)', '0px', [-330, -90, 700, 320], pers('l', 'souffle', { x: 40, y: 60, role: 'fin' }), 'me-lui')}${boite('100% - var(--xd) - var(--W)', '0px', [-330, -90, 700, 320], pers('e', 'marche', { x: 40, y: 60, temoin: 1, role: 'elle' }), 'me-elle')}</div>
+<div class="me-st me-st1">${etape(s.etape, 4)}${h2('transfert', s.h2)}<div class="me-tx">${paras([fort(s.texte[0])])}</div></div>
+${scene('me-sc8', `<div class="me-fl"></div>${clos('h', traverse('E', 'g', 4))}${clos('b', traverse('g', 'd', 4))}<div class="me-fl me-fh"></div>${boite('50%', '0px', [-200, -40, 420, 460], O.numero(4, 170, 40) + pers('l', 'souffle', { x: 60, y: 40, dir: 'o', role: 'fin', ...NUIT }))}${boite('50%', '6.500*var(--L)', [-250, 200, 520, 420], pers('e', 'marche', { x: 60, y: 280, dir: 'e', temoin: 1, role: 'elle', ...NUIT }), 'me-elle')}`)}<div class="me-st me-st2"><div class="me-tx">${paras(s.texte.slice(1).map(fort))}</div></div><div class="me-st me-st3"><div class="me-tx">${paras([fort(s.exemple)])}</div></div>
+<div class="me-zs me-pc"><div class="me-cl">${traverse('d', 'O', 4)}</div></div><div class="me-fl me-fh me-pc" aria-hidden="true"></div>`); };
+
+const questions = () => lesQ({ id: 'questions', titre: T.questions.h2, intro: O.gradins(), liste: T.questions.questions.map((q) => ({ q: q.q, r: paras(q.r) })), fond: 'pale' });
+const fin = () => `<div class="me-fin" aria-hidden="true">${traverse('E', 'O', 1)}${boite('46%', '0px', [-110, 0, 130, 320], O.depart('o'), 'me-ld')}${boite('100% - 3.350*var(--L)', '3.500*var(--L)', [-44, -40, 88, 80], `<path class="gt-o" transform="translate(-9 6) rotate(76)" d="M-5 -30H5V30H-5Z"/>${roule(0, 0, 76, 60, 9)}`, 'me-pose')}${boite('100% + .300*var(--L)', '.940*var(--L)', [-470, -90, 520, 420], `<path class="gt-o" transform="rotate(-105) scale(-3.300 4.400)" d="${ombre('l', 'invite')}"/>`, 'me-vous')}</div>`;
+
+const rend = { relais, prix, audit, pilote, mesure, transfert, questions }, H = { relais: [1200, 1000], prix: [1500, 900], audit: [1100, 1100], pilote: [1400, 1400], mesure: [1500, 1300], transfert: [1400, 1500], questions: [900, 800] };
+export const propres = Object.fromEntries([...Object.keys(rend).map((k) => [k, { fond: 'papier', rend: () => rend[k](), h: H[k], visuel: 1 }]), ...Object.keys(rend).flatMap((k) => [2, 3, 4, 5].map((i) => [`${k}-${i}`, { fond: 'papier', rend: () => '', h: [0, 0] }]))]);
+export const place = () => '';
+export const finir = (S1) => { for (const k of Object.keys(S1)) if (/^(relais|prix|audit|pilote|mesure|transfert|questions)-\d/.test(k) && !/<section[^>]* id="(audit|cloture)"/.test(S1[k])) delete S1[k]; else if (k === 'relais') S1[k] = `<div class="me-cou" aria-hidden="true" style="${N}">${acteur('l')}${acteur('e')}</div>${S1[k]}`; else if (/<section[^>]* id="cloture"/.test(S1[k])) S1[k] = S1[k].replace(/<section[^>]* id="cloture"[^>]*>/, (x) => x + fin()); };

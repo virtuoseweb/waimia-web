@@ -3,6 +3,8 @@
    Tempo contemplatif (reveals var(--dur-slow)). Tout token = tokens.css. */
 
 @import "tailwindcss";
+/* Le nouveau design (packages/papier) a ses propres styles : ses mots ne doivent pas ajouter de classes ici. */
+@source not "../../packages/papier";
 @import "../../packages/ds-tokens/fonts.css";
 @import "../../packages/ds-tokens/tokens.css";
 @import "./layouts.css";

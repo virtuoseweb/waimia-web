@@ -1,0 +1,16 @@
+import { decoupe } from '../../kit-v15/papier.mjs'; import { perso } from './billet-pantins.mjs';
+export const n1 = (x) => +(+x).toFixed(1);
+export const courbe = (pts, pas = 14) => { const o = []; let L = 0; for (let i = 0; i < pts.length - 1; i++) { const [a, b, c, d] = [pts[i - 1] || pts[i], pts[i], pts[i + 1], pts[i + 2] || pts[i + 1]], n = Math.max(2, Math.ceil(Math.hypot(c[0] - b[0], c[1] - b[1]) / pas));
+  for (let k = i ? 1 : 0; k <= n; k++) { const t = k / n, f = (j) => .5 * (2 * b[j] + (c[j] - a[j]) * t + (2 * a[j] - 5 * b[j] + 4 * c[j] - d[j]) * t * t + (3 * b[j] - a[j] - 3 * c[j] + d[j]) * t ** 3), p = [f(0), f(1), (b[2] || 0) + ((c[2] || 0) - (b[2] || 0)) * t]; if (o.length) L += Math.hypot(p[0] - o.at(-1)[0], p[1] - o.at(-1)[1]); o.push([...p, L]); } } return o; };
+export const trait = (l) => l.map(([x, y], i) => `${i ? 'L' : 'M'}${n1(x)} ${n1(y)}`).join('');
+export const ruban = (pts, k = .62) => { const l = courbe(pts), g = [], dr = []; l.forEach(([x, y, w], i) => { const [ax, ay] = l[Math.max(0, i - 1)], [bx, by] = l[Math.min(l.length - 1, i + 1)], m = Math.hypot(bx - ax, by - ay) || 1, nx = -(by - ay) / m, ny = (bx - ax) / m; g.push([x + nx * w / 2, y + ny * w / 2 * k]); dr.unshift([x - nx * w / 2, y - ny * w / 2 * k]); }); return { d: `${trait([...g, ...dr])}Z`, axe: trait(l), points: l }; };
+export const pierre = (id, x, y, l, { f = 0, z = 5 } = {}) => { const S = [[[0, 0], [.06, -.4], [.3, -.72], [.62, -.66], [.92, -.36], [1, 0]], [[0, 0], [.1, -.52], [.42, -.62], [.78, -.5], [.95, -.2], [1, 0]], [[0, 0], [.16, -.62], [.5, -.86], [.8, -.6], [.9, -.24], [1, 0]]][f % 3], P = (l0) => l0.map(([a, b], i) => `${i ? 'L' : 'M'}${n1(x + a * l)} ${n1(y + b * l)}`).join('') + 'Z', [, a, b, c] = S, m = [.44, -.3];
+  return `${decoupe(id, P(S), { z, fond: 'var(--pi,var(--mi))', tr: 'var(--pi-t,var(--objet-2))' })}<path d="${P([a, b, c, m])}" style="fill:var(--pi-h,var(--objet))"/><path d="${P([c, S[4], S[5], m])}" style="fill:var(--pi-o,var(--avant))" opacity=".5"/>`; };
+export const lanterne = (x, y, h = 40, classe = '') => { const e = h / 40; return `<g class="lan ${classe}" transform="translate(${n1(x)} ${n1(y)}) scale(${n1(e * 100) / 100})"><path class="lan-a" d="M-7 -34A8 8 0 0 1 7 -34" fill="none"/><path class="lan-c" d="M-11 -30L-7 -36H7L11 -30V-26H-11ZM-12 -5H12V0H-12Z"/><path class="lan-f" d="M-9 -26H9V-5H-9Z"/><path class="lan-c" d="M-10 -26h3v21h-3ZM7 -26h3v21h-3Z"/><path class="lan-m" d="M0 -20C4 -15 5 -13 5 -11A5 5 0 0 1 -5 -11C-5 -13 -4 -15 0 -20Z"/></g>`; };
+export { perso, decoupe };
+export const cssDessin = `
+.lan-a{stroke:var(--avant);stroke-width:3.5}.lan-c{fill:var(--avant)}.lan-f{fill:var(--fl,var(--lum))}.lan-m{fill:var(--papier)}
+.bp-cs,.bp-ch{fill:var(--avant)}.bp-co{fill:var(--lum)}.bp-co2{fill:var(--sol-s)}.ab-peau{fill:#F3C9A8}
+.bp-elle{--ha:var(--b76);--ma:var(--b90);--ma2:var(--b64);--ba:var(--nuit);--ba2:var(--avant)}.bp-lui{--ha:var(--papier);--ma:var(--b90);--ma2:var(--b76);--ba:var(--nuit);--ba2:var(--avant)}.bp-tech{--ha:var(--b52);--ma:var(--b64);--ma2:var(--b45);--ba:var(--nuit);--ba2:var(--avant)}
+.bp-ha{fill:var(--ha)}.bp-ma{fill:var(--ma)}.bp-ma2{fill:var(--ma2)}.bp-ba{fill:var(--ba)}.bp-ba2{fill:var(--ba2)}
+`;
