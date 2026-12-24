@@ -15,7 +15,7 @@
 // JS pur, 0 dépendance : importé par astro.config.mjs, Base.astro et les scripts.
 
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
-import { join, relative, sep } from 'node:path';
+import { dirname, join, relative, sep } from 'node:path';
 
 /** Collection de contenu → préfixe de route (`''` = page de premier niveau `/<id>`). */
 export const COLLECTION_ROUTE_PREFIX = {
@@ -84,6 +84,8 @@ export function routeForPageFile(root, file) {
   return route.length > 1 ? route.replace(/\/$/, '') : '/';
 }
 
+const PAGE_DATA_IMPORT = /from\s+['"]((?:\.\.\/)+data\/pages\/[\w-]+\.json)['"]/g;
+
 /** Fichiers sources qui portent une route : [{ route, file }]. */
 export function listRouteSources(root) {
   const out = [];
@@ -94,7 +96,12 @@ export function listRouteSources(root) {
   }
   for (const file of walk(join(root, 'src', 'pages'))) {
     const route = routeForPageFile(root, file);
-    if (route) out.push({ route, file });
+    if (!route) continue;
+    out.push({ route, file });
+    // Une page dont le texte vit dans `src/data/pages/*.json` (Tarifs) change avec ce fichier.
+    for (const [, data] of readFileSync(file, 'utf8').matchAll(PAGE_DATA_IMPORT)) {
+      out.push({ route, file: join(dirname(file), data) });
+    }
   }
   return out;
 }
