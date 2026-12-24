@@ -2,7 +2,7 @@
 
 Date : 12/12/2026. Branche `docs/strategie-goal`, worktree `goal-excellence`. Demande de Simon : « tous les modèles de chaque page (accueil, lp, hub, etc.) tout sans exceptions », avec le contenu amélioré, le nouveau design, les recommandations du Drive SEO et des dernières PR, et des modèles créés « si besoin ». Ce fichier est l'inventaire ; il ne modifie ni 29-, ni 32-, ni 33-.
 
-Mis à jour le 23/12/2026 : l'ordre et les lots des quatre modèles « à faire », le secteur partenaire, les cas clients sans résultat mesuré et l'accent bleu suivent `32-strategie.md` (sections 3.3, 3.4, 3.5, 3.7, 3.9, 3.13, 3.15 et 7) ; les formulaires, la page de remerciement, la clôture de `/tarifs/marketing-digital` et les offres de Claude suivent la PR #390 (commit `b5536192`). Le reste garde sa date.
+Mis à jour le 24/12/2026 : l'ordre et les lots des quatre modèles dérivés, le secteur partenaire, les cas clients sans résultat mesuré et l'accent bleu suivent `32-strategie.md` (sections 3.3, 3.4, 3.5, 3.7, 3.9, 3.13, 3.15 et 7) ; les formulaires, la page de remerciement, la clôture de `/tarifs/marketing-digital` et les offres de Claude suivent la PR #390 (commit `b5536192`) ; le menu, la mise en ligne du nouveau design, la notation, les modèles dérivés, `/secteurs`, le bon de commande et les déplacements suivent les décisions de Simon du 24/12/2026 (`29-` §19). Un lot L ou V nommé ici est un cahier des charges : son travail part dans le lot n° de `32-` 6.1 qui met la page en ligne. Le reste garde sa date.
 
 ## 0. Sources, conventions, limites
 
@@ -41,7 +41,7 @@ Le brief donne l'état des canevas Claude Design au 12/12 ; il prime sur 29-§1
 
 ### 0.4 Règle des routes non servies
 
-Une route redirigée en 301 ou un fichier `src/pages/**/_*.astro` n'a pas de page à prototyper : elle va dans le pseudo-modèle `hors-refonte` (4.39). Trois exceptions, rattachées au modèle de la maquette qui les concerne et listées en section 6 comme décisions qu'aucune source ne tranche : `/demonstrations/avant-apres` et `/demonstrations/integration-claude` (301 en vigueur, vague 2 en cours), `/secteurs/_index` (`/secteurs` sert un 404 aujourd'hui).
+Une route redirigée en 301 ou un fichier `src/pages/**/_*.astro` n'a pas de page à prototyper : elle va dans le pseudo-modèle `hors-refonte` (4.39). Trois exceptions, rattachées au modèle de la maquette qui les concerne et listées en section 6 : `/demonstrations/avant-apres` et `/demonstrations/integration-claude` (301 en vigueur, vague 2 en cours, aucune source ne tranche), `/secteurs/_index` (`/secteurs` redirige aujourd'hui vers `/services` ; la liste des métiers est à créer, décision du 24/12/2026).
 
 ### 0.5 Limites
 
@@ -52,8 +52,8 @@ Une route redirigée en 301 ou un fichier `src/pages/**/_*.astro` n'a pas de pag
 ## 1. Résultat
 
 - **400 routes** du registre (30-§4), dont 2 ajoutées le 14/12 (section 7), **28 types**, affectées à **39 modèles de page** plus un pseudo-modèle `hors-refonte` : 356 routes servies (dont celles en noindex), 38 en 301, 6 fichiers non routés. `hors-refonte` en reçoit 41.
-- Statuts des 39 modèles : **25 maquettes validées**, **10 en vague 2**, **4 à faire**. Aucune version n'est remplacée : une version suivante est une nouvelle page du canevas (29-§13, l.204).
-- **Quatre modèles créés** (« à faire ») : `audit-conformite`, `lp-orientation`, `tarifs-onglets`, `outil-calculateur`. Raisons en section 3.
+- Statuts des 39 modèles : **25 maquettes validées**, **10 en vague 2**, **4 à faire**, à dessiner après le 31/12/2026. Aucune version n'est remplacée : une version suivante est une nouvelle page du canevas (29-§13, l.204).
+- **Quatre modèles créés** (« à faire »), dérivés d'un modèle existant (`29-` §19) : `audit-conformite` de l'audit, `lp-orientation` de la landing page, `tarifs-onglets` des tarifs, `outil-calculateur` de l'outil. Raisons en section 3. S'ils ne sont pas prêts le jour de leur lot, leurs pages passent après lui (`32-` 6.1).
 - **Huit modèles issus du découpage des types « hub / index » et « autre »** du registre, déjà annoncés par le brief : `hub-services`, `hub-ressources`, `hub-formations`, `index-cas-clients`, `index-preuves`, `index-editorial`, `ressource-templates-n8n`, `ressource-galerie-lp` ; `agence` et `plan-du-site` sont séparés de `agence-fond` et de `legal` par le même brief.
 - Le modèle `erreur-404` a 0 route du registre (la 404 n'en fait pas partie) ; le contrôle de l'annexe B l'exclut.
 
@@ -61,9 +61,9 @@ Une route redirigée en 301 ou un fichier `src/pages/**/_*.astro` n'a pas de pag
 
 Statut : « maquette validée » = dernière version du canevas indiquée ; la famille est le canevas Claude Design. Lots : L et P de 32-§6.2 (l.2094), V de 33-§4 (l.625). Pour les quatre modèles « à faire », 32-§3 donne depuis le 23/12/2026 l'ordre et le lot de chaque page (3.3, 3.4, 3.9, 3.13).
 
-| Identifiant | Type du registre | Routes (servies, non servies) | Page témoin du prototype | Statut | Recommandations clés | Lot de portage |
+| Identifiant | Type du registre | Routes (servies, non servies) | Page témoin du prototype | Statut | Recommandations clés | Lots (fiches de 32- et de 33-) |
 | --- | --- | --- | --- | --- | --- | --- |
-| `accueil` | accueil (1) | 1 dont 1 servie(s) et 0 non servie(s) (`/`) | `/` (accueil-v4, canevas Conversion) | maquette validée (Conversion) | 9 rangs de 32-§3.1 avec réponse directe de 40 à 60 mots ajoutée au rang 2 ; photo et prénom sous les boutons ; sans défilant ni rangée « Édition française » ; H1 et title modifiables avec la mesure du 14/12 (page protégée, `29-` §15). Détail en 4.1. | P1, V1 (bascule `hero-home`), V2 (champ `founder`) |
+| `accueil` | accueil (1) | 1 dont 1 servie(s) et 0 non servie(s) (`/`) | `/` (accueil-v4, canevas Conversion) | maquette validée (Conversion) | 9 rangs de 32-§3.1 avec réponse directe de 40 à 60 mots ajoutée au rang 2 ; photo et prénom sous les boutons ; sans défilant ni rangée « Édition française » ; H1 et title modifiables avec la mesure du 14/12 (page protégée, `29-` §15). Détail en 4.1. | P1, V1, V2 (lot n° 14 de `32-` 6.1) |
 | `audit` | page audit (1) | 1 dont 1 servie(s) et 0 non servie(s) (`/audit-ia-pme`) | `/audit-ia-pme` (audit-v4, canevas Conversion) | maquette validée (Conversion) | Hero avec photo, quatre faits et extrait de cartographie ; H1 « audit ia » en 3 lignes au plus, promesse d'audit mot pour mot dans le lede ; « pour qui, pas pour qui » ; déroulé des 45 minutes. Détail en 4.2. | L7c, V9, P1 |
 | `audit-conformite` | page audit (1) | 1 dont 1 servie(s) et 0 non servie(s) (`/conformite-ia`) | proposé : `/conformite-ia` (aucune maquette) | à faire (Conversion) | Page pilier et money page du silo conformité (32-§4.1) : calendrier AI Act, catégories d'usage, sources officielles datées, CTA `AUDIT`. Détail en 4.3. | V9, P1 (ordre propre : exception de 32-§3.3) |
 | `landing` | landing page (LP) (6) | 6 dont 6 servie(s) et 0 non servie(s) (annexe A) | `/lp/implementation-ia` (landing-v4, canevas Conversion) | maquette validée (Conversion) | 13 emplacements de `LANDING_SLOTS`, cas après la méthode, ni délai par palier ni garantie, formulaire à deux champs, en-tête réduit au logo. Détail en 4.4. | L7b, V9, P1 ; DS2, DS15 (V2) |
@@ -84,7 +84,7 @@ Statut : « maquette validée » = dernière version du canevas indiquée ; 
 | `cas-usage` | cas d'usage (6) | 6 dont 6 servie(s) et 0 non servie(s) (annexe A) | `/cas-usages/support-sav` (cas-usage-v3, canevas Preuves) | maquette validée (Preuves) | 9 rangs de 32-§3.8 ; preuve avant le milieu ; plus de CTA de mi-page. Détail en 4.19. | L7d, V10, P2 |
 | `demonstration` | démonstration (3) | 3 dont 1 servie(s) et 2 non servie(s) (`/demonstrations/avant-apres`, `/demonstrations/integration-claude`, `/demonstrations/site-web-intelligent`) | `/demonstrations/site-web-intelligent` (démonstration-v3, canevas Preuves) ; vague 2 en cours pour avant/après et intégration Claude | maquette validée (Preuves) | 4 rangs de 32-§3.8 ; la démonstration en climax ink ; hors index. Détail en 4.20. | L7d, V10 |
 | `index-cas-clients` | hub / index (1) | 1 dont 1 servie(s) et 0 non servie(s) (`/cas-clients`) | index-cas-clients-v2 (canevas Preuves, vague 2 ; page confiée au designer de la famille Preuves) | vague 2 en cours (Preuves) | Index mixte : cas Waimia et études de cas du marché au même niveau, provenance visible sur chaque carte, filtre « réalisés par Waimia » / « cas du marché » (décision de Simon du 12/12). Détail en 4.21. | L7e, V11, P5 (hubs) ; aucun lot nommé pour l'ajout des cas du marché |
-| `index-preuves` | hub / index (2) ; fichier non routé (préfixe _) (1) | 3 dont 2 servie(s) et 1 non servie(s) (`/cas-usages`, `/implantations`, `/secteurs/_index`) | index cas d'usage, implantations et secteurs (vague 2) ; aucune page de canevas nommée dans le brief | vague 2 en cours (Preuves) | Hubs de preuves sans cas du marché mêlés : clôture `AUDIT`, liste complète filtrable, `/secteurs` à router ou abandonner. Détail en 4.21 bis. | L7e, V11, P5 (hubs) ; `/secteurs` : aucun lot nommé |
+| `index-preuves` | hub / index (2) ; fichier non routé (préfixe _) (1) | 3 dont 2 servie(s) et 1 non servie(s) (`/cas-usages`, `/implantations`, `/secteurs/_index`) | index cas d'usage, implantations et secteurs (vague 2) ; aucune page de canevas nommée dans le brief | vague 2 en cours (Preuves) | Hubs de preuves sans cas du marché mêlés : clôture `AUDIT`, liste complète filtrable ; `/secteurs`, la liste des métiers, est à créer. Détail en 4.21 bis. | L7e, V11, P5 (hubs) ; `/secteurs` : L7e, lot n° 6 |
 | `guide` | guide (63) ; outil / lead magnet (1) | 64 dont 64 servie(s) et 0 non servie(s) (annexe A) | guide-v3 (canevas Guide) ; page non nommée dans le brief, témoin du lot V : `/ressources/guides/agent-ia-definition` (33-§4, V5) | maquette validée (Ressources) | 12 rangs de 32-§3.10 ; sommaire cliquable, « en bref », sources datées ; états pilier de silo, satellite, référence datée. Détail en 4.22. | L4, V5, P3 ; L9a, L9b, L9c |
 | `comparatif` | comparatif (16) ; billet de blog (1) | 17 dont 17 servie(s) et 0 non servie(s) (annexe A) | `/ressources/comparatifs/claude-vs-chatgpt-pme` (comparatif-v4, canevas Ressources) | maquette validée (Ressources) | Verdict par profil au premier écran, tableau, prix datés ; état « avis d'outil » (`type: avis`). Détail en 4.23. | L4, V5, P3 ; L9c |
 | `billet` | billet de blog (102) | 102 dont 102 servie(s) et 0 non servie(s) (annexe A) | billet-v3 (canevas Billet) ; page non nommée dans le brief, témoin du lot V : `/blog/agent-ia-gratuit` (33-§4, V5) | maquette validée (Billet) | 7 rangs de 32-§3.12 avec réponse directe ; plusieurs blocs de prose admis ; états essai, tutoriel, note. Détail en 4.24. | L3, V5, P4 ; L9b, L9c |
@@ -114,7 +114,7 @@ Chaque ligne : le cas, la décision, la justification sourcée. Le test de scis
 | --- | --- | --- |
 | `/conformite-ia` contre `/audit-ia-pme` | sous-modèle `audit-conformite`, à faire | Le registre les range ensemble (30-§4.19), mais `/conformite-ia` est le pilier et la money page du silo conformité (32-§4.1, l.1827), son ordre est propre (exception de 32-§3.3), elle émet `Article` et non `Service` ni `Offer` (JSON-LD relevé par `curl`), et audit-v4 a été dessiné sur `/audit-ia-pme`. Le classer en guide changerait son CTA `AUDIT` (32-§1.1) : écarté. |
 | `/audit-site-web-intelligent` | pas de modèle, 301 vers `/audit-ia-pme` | `src/data/depublished.ts` ; sa source `_audit-site-web-intelligent.astro` est non routée : `hors-refonte`. |
-| `/tarifs/marketing-digital` contre `/tarifs` | sous-modèle `tarifs-onglets`, à faire | Structure différente (`src/data/pages/tarifs-marketing-digital.json` : `masthead-bar`, `pricing-tabs-showcase`, `faq-accordion`, `footer-cta-band`, contre `engagement-ledger`, `pricing-cards`, `case-card-grid` pour `/tarifs`) ; la fiche 33-§2.17 ne décrit que `/tarifs` ; 32-§3.4 donne à cette page son ordre propre. Même étape et même CTA (`décision`, `CONTACT`, 32-§1.3), donc même famille Services. |
+| `/tarifs/marketing-digital` contre `/tarifs` | sous-modèle `tarifs-onglets`, à faire | Structure différente (`src/data/pages/tarifs-marketing-digital.json` : `masthead-bar`, `pricing-tabs-showcase`, deux `editorial-table-block` depuis la PR #393, `faq-accordion`, `footer-cta-band`, contre `engagement-ledger`, `pricing-cards`, `case-card-grid` pour `/tarifs`) ; la fiche 33-§2.17 ne décrit que `/tarifs` ; 32-§3.4 donne à cette page son ordre propre. Même étape et même CTA (`décision`, `CONTACT`, 32-§1.3), donc même famille Services. |
 | `/lp/hub` (servi à `/lp`) contre les LP | sous-modèle `lp-orientation`, à faire | 5 sections (`hero-centered`, `feature-grid`, `proof-bar`, `case-card-grid`, `footer-cta-band`), sans offre ni formulaire : il ne peut pas suivre `LANDING_SLOTS` (emplacement `offres` obligatoire, `src/lib/templates/landing.ts:62`) ; 32-§3.9 lui donne son ordre propre. Rôle : aiguiller « quel système freine votre croissance ? » (`src/content/lp/hub.json`). |
 | calculateurs contre documents téléchargeables | sous-modèle `outil-calculateur`, à faire | Type `calculator` avec `inputs` et `outputs` rendus par `ToolWidget` dans `EssayTemplate` (`src/pages/ressources/outils/[...slug].astro`), contre 7 pages `.astro` dédiées de type `template` ou `checklist` ; outil-v4 est dessiné sur un document (charte IA). Option L13 de 32-§6.2 (mini-outils générateurs) : le modèle servirait aussi, sans décision de Simon. |
 
@@ -149,8 +149,8 @@ Chaque ligne : le cas, la décision, la justification sourcée. Le test de scis
 | `/ressources/templates-n8n`, `/ressources/exemples-landing-pages` | deux modèles (vague 2) | 32-§3.14 les traite par un seul ordre ; le brief prévoit deux maquettes, et leur ressource centrale diffère (dix modèles de workflows contre une galerie `site-showcase`). |
 | `/agence` contre `/agence/methode`, `/manifesto`, `/technologies` | `agence` et `agence-fond` | `/agence` est du top 10 GSC (non gelée, `29-` §15) et a sa maquette (agence-v3) ; les trois autres suivent la vague 2. |
 | `/cgv`, `/mentions-legales`, `/politique-confidentialite` | `legal` (vague 2) | texte opposable, CTA `AUCUN` ; `/plan-du-site` reste à part (utilitaire noindex). |
-| `/equipe/_index`, `/demonstrations/_index`, `/ressources/diagnostics/_index`, `/_expertise-claude`, `/_audit-site-web-intelligent` | `hors-refonte` | Hubs minces ou pages repliées : un seul auteur, une seule démonstration servie, un seul diagnostic servi ; `/expertise-claude` est redirigée vers `/services/integration-claude` (`astro.config.mjs:297`) ; écartés : aucune source n'en prévoit la republication. |
-| `/secteurs/_index` | `index-preuves`, route à décider | Le fichier existe (`sector-card-grid`), la vague 2 prévoit l'index des secteurs, `/secteurs` sert 404 aujourd'hui. |
+| `/equipe/_index`, `/demonstrations/_index`, `/ressources/diagnostics/_index`, `/_expertise-claude`, `/_audit-site-web-intelligent` | `hors-refonte` | Hubs minces ou pages repliées : un seul auteur, une seule démonstration servie, un seul diagnostic servi ; `/expertise-claude` est redirigée vers `/services/integration-claude` (`astro.config.mjs:298`) ; écartés : aucune source n'en prévoit la republication. |
+| `/secteurs/_index` | `index-preuves`, page à créer | La liste des métiers est une porte du nouveau menu (`29-` §19) ; le fichier existe (`sector-card-grid`), la vague 2 prévoit son index, l'adresse redirige aujourd'hui vers `/services`. |
 
 ## 4. Recommandations par modèle
 
@@ -160,15 +160,15 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 - **Règle commune d'ordre** : requête principale dans le H1 et les 100 premiers mots, réponse directe en tête (40 à 60 mots), preuve avant le milieu sur une page qui vend une offre (les index, qui orientent, en sont exemptés), CTA principal en tête et en clôture (32-§3).
 - **Neuf règles visuelles** R1 à R9 (33-§1.6, l.162) : premier écran (H1, lede unique, CTA, puis preuves) ; fonds par rôle, un climax ink et une clôture ink, jamais deux ink adjacents ; H1 au token en 3 lignes au plus ; CTA au-dessus du bandeau cookies ; **visage** (photo et prénom de Simon à 160 px au plus du CTA de tête sur les pages `AUDIT` ou `CONTACT` qui vendent) ; aucun titre en italique, six italiques au plus dans le corps, aucun « § » ; contraste AA et focus ; cibles de 24 px au moins ; budget de hauteur à 390.
-- **Décisions de Simon du 3/12 (D28 à D34)** (pack:8138) : audit de 45 min sur l'accueil et les services, appel de 15 min sur les contenus ; formulaire à deux champs (e-mail professionnel obligatoire, entreprise facultative), aucun blocage des adresses personnelles ; photo et prénom près des boutons ; relance J+3 annoncée dans la mention du formulaire ; D32 : retrait de l'italique décoratif, des « § », du bandeau décoratif de l'accueil et des flèches de ligne ; D30 : offre Claude Team à prix publié en bout des actualités Claude. D28 (accent bleu) : la direction visuelle des 22 et 23/12/2026 remplace la question ; 33- sera réécrit après le choix du prototype.
+- **Décisions de Simon du 3/12 (D28 à D34)** (pack:8138) : audit de 45 min sur l'accueil et les services, appel de 15 min sur les contenus ; formulaire à deux champs (e-mail professionnel obligatoire, entreprise facultative), aucun blocage des adresses personnelles ; photo et prénom près des boutons ; relance J+3 annoncée dans la mention du formulaire ; D32 : retrait de l'italique décoratif, des « § », du bandeau décoratif de l'accueil et des flèches de ligne ; D30 : offre Claude Team à prix publié en bout des actualités Claude. D28 (accent bleu) : la direction visuelle des 22 et 23/12/2026 remplace la question (33-§5, Q4).
 - **Direction de création du 12/12** (29-§13, l.197 et suivantes) : calques et plans superposés, images de `public/images/illustrations/ds/` ou SVG nouveaux du moteur B (jamais l'API d'images), récit qui guide la lecture, DA éditoriale-tech suisse non appliquée en gabarit ; cible de rebond sous 20 % après mise en production.
 - **Contenu réel seulement** : aucun témoignage tant qu'aucune citation exacte n'est fournie (32-§3, S98) ; aucun chiffre sans source ; aucune preuve locale inventée ; ni délai par palier ni garantie sur les LP (32-§3.9).
-- **En-tête commun déjà en production** : menu à six entrées avec les panneaux « Modèles IA » (LLM, IA image, IA vidéo, IA audio) et « Ressources » (cas clients, tarifs, bande des études de cas du marché) ; les formations passent sous Claude, Automatisation et Agents IA (#377, commit `71b9de71` ; `44244ca2` ; `84ab920f`). Les prototypes reprennent cet en-tête.
+- **En-tête commun** : en production, menu à six entrées avec les panneaux « Modèles IA » (LLM, IA image, IA vidéo, IA audio) et « Ressources » (cas clients, tarifs, bande des études de cas du marché) ; les formations passent sous Claude, Automatisation et Agents IA (#377, commit `71b9de71` ; `44244ca2` ; `84ab920f`). Les prototypes portent le menu décidé le 24/12/2026, à cinq portes : Services, Métiers, Tarifs, Cas clients, Ressources ; Formations y passe dans Ressources (`29-` §19 ; 32-§6.2, L14).
 - **Photo** : S95 a posé la photo et la phrase d'appel direct près des CTA de rendez-vous et du formulaire (#362, `fe8ce6c2`) ; la fiche auteur a un portrait qui remplit la carte (#372 `effc2e00`, #379 `c3fc7ecf`) ; le champ `founder` des héros existe (#368 `a020ed5b`).
 - **Billets et guides** : toutes les `body_sections` d'un billet sont rendues (#383, `0d68b492`) : le prototype admet plusieurs blocs de prose avec leurs ancres.
 - **Gabarit G1 appliqué** à `seo-geo-contenu`, `agent-support-client`, `formations/claude` et `n8n` (#364, #368) : ce sont les étalons de mesure de service-pilier, service-autonome et formation.
-- **Outillage de design retiré** (#384 `5736109b`, #385 `cc95cea0`) : une maquette validée se porte en composant de page, les sections inutilisées sont retirées au fil des portages (29-§13, l.204).
-- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici. L'annexe A reste celle du 12/12 : le registre de 30- compte 417 routes au 22/12 (les trois billets `*-avis-prix` de la PR #339, six pages d'outil de la PR #387, trois billets et cinq actualités publiés par la routine du 15 au 22/12), et le contrôle 1 de l'annexe B donne « ENSEMBLES DIFFERENTS » depuis le 14/12 ; seule la route `/ressources/comparatifs/n8n-vs-make-vs-zapier` change d'état, redirigée en 301 vers `/ressources/comparatifs/n8n-vs-make` le 21/12 (`src/data/depublished.ts:124`). Les six pages d'outil prennent le modèle `outil-document` ; les billets, `billet` ; les actualités, `actualite`.
+- **Outillage de design retiré** (#384 `5736109b`, #385 `cc95cea0`) : le générateur des pages met en ligne une maquette arrêtée, et les sections inutilisées sortent avec l'ancien design, au lot n° 19 (`29-` §19 ; 32-§6.1).
+- **Hors des 400** : la PR #339 (ouverte au 14/12, fusionnée par l'orchestrateur après preuve) apporte des billets `*-avis-prix` et la PR #330 la relance J+3 (32-§7 ; 32-§6.2, L7a) ; ni l'une ni l'autre n'est affectée ici. L'annexe A reste celle du 12/12 : le registre de 30- compte 423 routes au 24/12 (les trois billets `*-avis-prix` de la PR #339, six pages d'outil de la PR #387, quatre pages de service de la PR #393, quatre billets et six actualités publiés par la routine du 15 au 24/12), et le contrôle 1 de l'annexe B donne « ENSEMBLES DIFFERENTS » depuis le 14/12 ; deux routes changent d'état : `/ressources/comparatifs/n8n-vs-make-vs-zapier`, redirigée en 301 vers `/ressources/comparatifs/n8n-vs-make` le 21/12 (`src/data/depublished.ts:124`), et la fiche `/cas-clients/isabelle-diaz-naturopathe`, retirée et redirigée vers `/cas-clients` le 24/12 (`src/data/depublished.ts:126`). Les six pages d'outil prennent le modèle `outil-document` ; les quatre pages de service, `sous-service` ; les billets, `billet` ; les actualités, `actualite`.
 
 ### 4.1 `accueil`
 
@@ -177,7 +177,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - Page protégée : H1 « agence ia » et title modifiables avec la mesure du 14/12 (`29-` §15) (requête « claude ia » en position 7,3) (32-§3.1 ; 33-§2.1, l.293).
 - Photo et prénom sous les boutons par `founder` (Q1), et dans la clôture ; défilant `FooterMarquee` et rangée « Édition française » retirés (Q2, Q3) (33-§5, l.651).
 - Suite de fonds cible P, P2, I, P, I, P, I, P, I (33-§2.1, l.298). Effet « fait par une IA » (italique, « § », bandeau, flèches) : pack:8063 (N.3).
-- Lots : P1, V1, V2 (32-§6.2 ; 33-§4).
+- Lots : P1, V1, V2 (32-§6.2 ; 33-§4), au lot n° 14 de 32-§6.1, dessin et texte ensemble.
 
 ### 4.2 `audit`
 
@@ -187,25 +187,25 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - Texte actuel de la page : 11 H2, 2 932 mots, schémas `Service` et `Offer` (curl) ; à tenir dans le budget de hauteur (33-§1.6, R9).
 - Lots : L7c, V9, P1.
 
-### 4.3 `audit-conformite` (nouveau)
+### 4.3 `audit-conformite` (dérivé de `audit`, à dessiner après le 31/12/2026)
 
 - Page pilier et money page du silo conformité, lead magnet `charte-ia-entreprise` (32-§4.1, l.1827) ; CTA `AUDIT`, étape considération (32-§1.1).
 - Ordre propre, en exception de 32-§3.3 : les dix rangs servis plus une preuve ; textes applicables datés et sourcés (`editorial-prose`, variante « sources datées », L9c).
 - Contenu actuel à montrer : calendrier AI Act, catégories d'usage, six questions RGPD, sources officielles, « ce que Waimia fait concrètement » (H2 mesurés, 1 937 mots au build du 23/12, schéma `Article`).
-- Requête « conformité ia » (32-§1.3). Schéma `Article` et `FAQPage`, pas de `Service` (pack:2850, 20.4, par analogie : à confirmer au portage).
+- Requête « conformité ia » (32-§1.3). Schéma `Article` et `FAQPage`, pas de `Service` (pack:2850, 20.4, par analogie : à confirmer à la mise en ligne).
 - Lots : V9, P1.
 
 ### 4.4 `landing`
 
 - 13 emplacements dans l'ordre : `hero-landing`, logos, douleurs, coût, inverse, offres, méthode, maintenance, cas, comparatif, FAQ, engagements, formulaire (32-§3.9, l.1619 ; `src/lib/templates/landing.ts:62`).
-- Décisions du 10/12 : cas client après la méthode, aucun délai par palier ni garantie, formulaire sans choix fermés, emplacement sans preuve omis (26-reponses, l.14 et 15). Trois LP portent `guarantee-block` : à réécrire sans garantie. `/lp/systeme-ia-marketing` écrit déjà « Délai au devis » (PR #390, commit `b5536192`) ; `/lp/site-web-intelligent` promet encore « Un site exploitable en 4 à 8 semaines » et `/lp/systeme-acquisition` « Sortie propre sous 4 semaines » : à retirer au lot P1.
+- Décisions du 10/12 : cas client après la méthode, aucun délai par palier ni garantie, formulaire sans choix fermés, emplacement sans preuve omis (26-reponses, l.14 et 15). Trois LP portent `guarantee-block` : à réécrire sans garantie. Aucune ne promet plus de délai de réalisation depuis les PR #390 et #393.
 - Formulaire de clôture à deux champs, la case de la lettre dessous, facultative et décochée (déjà dans la section `contact-form`, PR #390, commit `b5536192`, qu'aucune page n'affiche encore) ; en-tête réduit au logo et à un seul bouton vers `#formulaire`, pied réduit aux liens légaux (33-§5, Q5 ; 33-§2.16, l.463 ; DS2, DS15).
 - Message en miroir de l'annonce ou de l'e-mail, même promesse dans le H1 (pack:2812, G3) ; micro-interactions sobres, barres de coût qui se remplissent, pas d'animation de chiffres sur les prix (pack:2306, 16.6).
 - Coût interactif : variante de `cost-already-paid` (L9f) avec hypothèses écrites sinon omis (32-§3.16).
 - noindex ; H1 de `/lp/implementation-ia` à réécrire en 3 lignes au plus (L7b).
 - Lots : L7b, V9, P1.
 
-### 4.5 `lp-orientation` (nouveau)
+### 4.5 `lp-orientation` (dérivé de `landing`, à dessiner après le 31/12/2026)
 
 - État : `/lp` sert la page ; la clé de registre est `/lp/hub` (`src/pages/lp/[...slug].astro:18-25` ; `curl` : `/lp` 200, `/lp/hub` 404).
 - Contenu actuel : H1 « Quel système freine votre croissance ? », une grille de situations, une barre de preuves, trois cas, clôture « on vous oriente en 45 minutes » ; quatre problèmes, quatre systèmes (description du JSON).
@@ -263,11 +263,11 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - Photo près du CTA d'en-tête (champ `founder` d'`engagement-ledger`, DS2).
 - Lots : L7c, V9, P1.
 
-### 4.13 `tarifs-onglets` (nouveau)
+### 4.13 `tarifs-onglets` (dérivé de `tarifs`, à dessiner après le 31/12/2026)
 
-- Structure actuelle : `masthead-bar`, `pricing-tabs-showcase`, `faq-accordion`, `footer-cta-band` ; quatre H2 identiques « Nos formules » (un par onglet, curl) à distinguer ; 1 811 mots.
+- Structure servie depuis la PR #393 (commit `dc8305e8`) : `masthead-bar`, `pricing-tabs-showcase`, deux `editorial-table-block` (les onze options, deux exemples calculés), `faq-accordion`, `footer-cta-band` ; quatre H2 identiques « Nos formules » (un par onglet) à distinguer.
 - Requête « prix site internet » (32-§1.3), étape décision, CTA `CONTACT`.
-- Prix par jetons `{{prix.*}}` de la source unique (`src/data/pricing.ts`, `applyPricingTokens`) ; réponse directe de fourchette sous le H1 (exception de 32-§3.4, qui garde « Aucun devis », sauf pour l'application mobile).
+- Prix par jetons `{{prix.*}}` de la source unique (`src/data/pricing.ts`, `applyPricingTokens`) ; réponse directe de fourchette sous le H1. Sept sections (exception de 32-§3.4) : trois sites 2 000, 5 000 et 8 900 € HT à prix fixe, contenu écrit ; un bon de commande à la place du devis, sauf pour l'application mobile ; options à prix fixe ; paiement en deux moitiés (`29-` §19).
 - Clôture servie depuis la PR #390 (commit `b5536192`) : l'audit gratuit de 45 minutes, bouton « Réserver l'audit gratuit », à la place d'un appel de 30 minutes ; le lot L7c met `CONTACT` en premier et garde l'audit en second (exception de 32-§3.4).
 - Lots : L7c, V9, P1 ; 33-§2.17 ne mesure que `/tarifs`.
 
@@ -283,7 +283,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.15 `hub-formations`
 
 - Page protégée (title et H1 modifiables avec la mesure du 14/12, `29-` §15) ; pilier et money page du silo formation, guide du silo `financement-formation-ia-opco`, lead magnet `diagnostic-maturite-ia` (32-§4.1) ; CTA `CONTACT`, étape décision (32-§1.2).
-- Catalogue au rang 4 bis de l'ordre 3.2 (32-§3.2, l.1473), non l'ordre 3.14 ; formations passées sous Claude, Automatisation et Agents IA dans le menu, pages en ligne et au pied de page (#377).
+- Catalogue au rang 4 bis de l'ordre 3.2 (32-§3.2, l.1473), non l'ordre 3.14 ; formations passées sous Claude, Automatisation et Agents IA dans le menu servi, pages en ligne et au pied de page (#377) ; dans le menu décidé le 24/12/2026, elles sont dans Ressources (`29-` §19).
 - Requête « formation ia » (32-§1.3). Schéma `Course` par entrée (pack:2850).
 - Lots : V4 (33-§4), P1. Écart : 33-§2.20 le couvre par formation-v4 ; le brief le met en vague 2.
 
@@ -299,7 +299,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.17 `implantation`
 
 - Ordre de 32-§3.6 (l.1556) : `hero-split-media` (H1 « agence ia [ville] »), `direct-answer` (qui, où, comment), `deliverables-grid`, preuve, zone d'intervention, `pricing-cards`, FAQ, `related-cards-band`, `footer-cta-band` `AUDIT`.
-- États : siège (Bordeaux : version locale courte, photo de Simon, étude du marché local sourcée, #367 `9ae4b751`) ; à distance (Toulouse, Marseille, Lille : intervention depuis Bordeaux, déplacement chiffré au devis, décision D29) ; marché local sourcé (Toulouse, Lyon, Paris : « sans faux client local », 25-reponses Q33).
+- États : siège (Bordeaux : version locale courte, photo de Simon, étude du marché local sourcée, #367 `9ae4b751`) ; à distance (Toulouse, Marseille, Lille : intervention depuis Bordeaux, décision D29 ; la journée sur place est facturée, au prix écrit sur le devis, `29-` §19) ; marché local sourcé (Toulouse, Lyon, Paris : « sans faux client local », 25-reponses Q33).
 - Preuve locale réelle seulement (variante L9d) ; `LocalBusiness` uniquement avec une adresse réelle, sinon `Service` et `areaServed` ; pas de page ville supplémentaire (pack:2846, G11).
 - Lots : L7d, V10, P2 ; L9d.
 
@@ -337,9 +337,9 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.21 bis `index-preuves`
 
 - Couvre `/cas-usages`, `/implantations` et `/secteurs/_index` ; clôture `AUDIT` (32-§1.2 : « solutions par problème métier », « choisir une agence locale »). Liste complète filtrable, tout le HTML servi, sans pagination (33-§2.24 ; pack:2839, G9).
-- `/secteurs` : `src/pages/secteurs/_index.astro` pose `sector-card-grid` (carte, douleur en une phrase, « vous ne voyez pas votre secteur ? ») ; la route sert un 404 aujourd'hui, routage à décider (section 6).
+- `/secteurs`, la liste des métiers, une des cinq portes du menu (`29-` §19) : à créer au lot n° 6 ; son modèle est en cours de dessin. L'adresse redirige aujourd'hui vers `/services` (`src/data/depublished.ts:79`) ; `src/pages/secteurs/_index.astro`, non routé, pose `sector-card-grid` (carte, douleur en une phrase, « vous ne voyez pas votre secteur ? »).
 - Les études de cas du marché de la décision du 12/12 concernent l'index des cas clients (4.21), pas ces trois index ; aucune source ne dit qu'elles y figurent aussi.
-- Lots : L7e, V11, P5 (hubs) ; aucun lot nommé pour `/secteurs`.
+- Lots : L7e (`/secteurs` au lot n° 6), V11, P5 (hubs).
 
 ### 4.22 `guide`
 
@@ -384,7 +384,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 - Sept pages : charte IA, checklist 90 jours Claude, grille d'audit de site, grille des tâches à automatiser, guide d'achat Claude, kit de conformité, pack de skills.
 - Lots : L7a, V8, P3 ; L9g.
 
-### 4.27 `outil-calculateur` (nouveau)
+### 4.27 `outil-calculateur` (dérivé de `outil-document`, à dessiner après le 31/12/2026)
 
 - Structure actuelle : `EssayTemplate` avec `ToolWidget` ; `calculateur-roi-ia` a 10 H2, un formulaire, 1 671 mots ; `prix-llm-pme` est un tableau de prix daté (6 décembre 2026), sans formulaire.
 - Résultat affiché sans e-mail, puis rapport PDF par e-mail (`lead-capture-band` en mode ouvert, `src/pages/ressources/outils/[...slug].astro`) ; hypothèses et formule écrites (H2 mesurés).
@@ -460,7 +460,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 ### 4.38 `erreur-404`
 
 - Page `src/pages/404.astro`, noindex, H1 « Cette page n'existe pas (encore). » (curl).
-- 32- et 33- ne contiennent aucune recommandation pour elle. Proposition de ma part, non sourcée : orienter vers `/services`, `/ressources` et `/plan-du-site`, car quatre URL de hubs servent un 404 aujourd'hui (`/secteurs`, `/demonstrations`, `/equipe`, `/ressources/diagnostics`).
+- 32- et 33- ne contiennent aucune recommandation pour elle. Proposition de ma part, non sourcée : orienter vers `/services`, `/ressources` et `/plan-du-site`. Les quatre adresses d'anciens hubs n'y mènent pas : `/secteurs`, `/demonstrations`, `/equipe` et `/ressources/diagnostics` sont redirigées (`src/data/depublished.ts`).
 - Aucun lot nommé.
 
 ### 4.39 `hors-refonte`
@@ -470,9 +470,9 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 ## 5. Lots de maquettes, par famille de canevas
 
-Sortie attendue de chaque lot : une nouvelle page du canevas (`<modèle>-vN`), sans remplacer la version publiée (29-§13, l.204). Le designer lit d'abord 4.0, puis la fiche du modèle. Dans le tableau, « à faire » = modèle neuf ; « vague 2 » = maquette déjà confiée ; « états » = compléments à vérifier sur la maquette validée.
+Sortie attendue de chaque lot : une nouvelle page du canevas (`<modèle>-vN`), sans remplacer la version publiée (29-§13, l.204). Le designer lit d'abord 4.0, puis la fiche du modèle. Dans le tableau, « à faire » = modèle dérivé, à dessiner après le 31/12/2026 ; « vague 2 » = maquette déjà confiée ; « états » = compléments à vérifier sur la maquette validée.
 
-| Famille | À faire (modèle neuf) | Vague 2 en cours | États à vérifier ou ajouter dans la version suivante |
+| Famille | À faire (modèle dérivé) | Vague 2 en cours | États à vérifier ou ajouter dans la version suivante |
 | --- | --- | --- | --- |
 | Billet | aucun | aucun | billet-v3 : état tutoriel (33 billets), plusieurs blocs de prose (#383), clôtures `APPEL15` et `LEAD`, date et surtitre d'actualité (actualité-v3 est sur Ressources) |
 | Guide | aucun | aucun | guide-v3 : pilier de silo (sommaire, « quand faire appel à un prestataire », lead magnet milieu et fin), satellite, référence datée (tableaux de dates), clôture `APPEL15` |
@@ -483,7 +483,7 @@ Sortie attendue de chaque lot : une nouvelle page du canevas (`<modèle>-vN`), 
 | Ressources | `outil-calculateur` (4.27) | index blog, actualités, guides, comparatifs, outils ; `/ressources/templates-n8n` ; `/ressources/exemples-landing-pages` | comparatif-v4 : état « avis » ; actualité-v3 : clôture `OFFRE_D30` ; outil-v4 : 7 pages |
 | Marque | aucun | `/agence/methode`, `/manifesto`, `/technologies`, `/sources-methodologie` ; modèle légal commun ; `/plan-du-site` ; 404 ; index `/formations` | formation-v4 : devis, OPCO, bloc Academy |
 
-Briefs de lot à confier à un designer, dans l'ordre de valeur :
+Briefs de lot à confier à un designer, dans l'ordre de valeur ; les quatre premiers attendent le 31/12/2026 :
 
 1. **Conversion, `audit-conformite`** : page `/conformite-ia`, ordre propre de 32-§3.3 (exception), variante de sources datées, CTA `AUDIT`. Entrées : 4.3, 4.0. Preuve : maquette publiée en `audit-conformite-v1` sur le canevas Conversion.
 2. **Conversion, `lp-orientation`** : page `/lp`, cinq sections, en-tête réduit de la LP. Entrées : 4.5, 4.4.
@@ -495,19 +495,19 @@ Briefs de lot à confier à un designer, dans l'ordre de valeur :
 
 | Sujet | Fait | Décision attendue |
 | --- | --- | --- |
-| `/demonstrations/avant-apres` et `/demonstrations/integration-claude` | 301 en vigueur (`src/data/depublished.ts:57` ; `astro.config.mjs:298`) ; maquettes de la vague 2 en cours | republier (lever la 301, 32-§1.3 les tient hors funnel) ou abandonner les maquettes |
-| `/secteurs` | sert un 404 (`curl`) ; `src/pages/secteurs/_index.astro` existe | renommer le fichier pour le router, ou abandonner l'index des secteurs de la vague 2 |
+| `/demonstrations/avant-apres` et `/demonstrations/integration-claude` | 301 en vigueur (`src/data/depublished.ts:57` ; `astro.config.mjs:299`) ; maquettes de la vague 2 en cours | republier (lever la 301, 32-§1.3 les tient hors funnel) ou abandonner les maquettes |
+| `/secteurs` | redirige vers `/services` (`src/data/depublished.ts:79`) ; `src/pages/secteurs/_index.astro` existe | aucune : la page est à créer, décision du 24/12/2026 (`29-` §19 ; L7e, lot n° 6) |
 | `/demonstrations`, `/equipe`, `/ressources/diagnostics` | fichiers `_index.astro` non routés, hubs minces | confirmer `hors-refonte` |
 | `/sources-methodologie` | 32-§3.15 la dit légale, le brief la groupe avec l'agence | conflit tranché ici en `agence-fond` sans clôture `AUDIT` : à confirmer |
-| `/conformite-ia` | 32-§3.3 lui donne son ordre propre ; 33-§2.19 la traite encore comme `/audit-ia-pme` | sous-modèle `audit-conformite` gardé ; fiche à écrire quand 33- sera réécrit |
+| `/conformite-ia` | 32-§3.3 lui donne son ordre propre | aucune : modèle dérivé de l'audit, à dessiner après le 31/12/2026 (`29-` §19 ; 33-§2.19) |
 | `/blog/avis-n8n-vs-zapier-2026` | billet à rattacher au comparatif | critère `type: avis` ; les fiches d'avis de #339 restent à décider |
-| accent bleu (D28) | question remplacée par la direction visuelle des 22 et 23/12/2026 | aucune ; 33- sera réécrit après le choix du prototype |
+| accent bleu (D28) | question remplacée par la direction visuelle des 22 et 23/12/2026 | aucune (33-§5, Q4) |
 
 ## 7. Versions finales (VF) au 14/12/2026
 
-Demande de Simon du 14/12/2026 (`29-goal-excellence-pages.md` §15). Le design se fait en artefact (`29-` §13) ; chaque modèle de l'index des prototypes (https://claude.ai/artifact/CYEMwjyocHRcLoXMSzkGX8, `29-` §14) a une dernière version, notée par le juge adversarial de l'index sur 10 critères binaires. **VF** : la dernière version a la note 10. **VF en cours** : la dernière version a moins de 10, ou aucune note du juge (accueil, secteur et navigation globale n'en ont pas dans le fichier de notes de l'index, `notes.json`, tenu hors dépôt dans le dossier de travail de l'index et relevé le 14/12/2026 avec ses fichiers `sources/*.json`). Le compte au 14/12/2026 : 46 modèles, 30 VF, 16 VF en cours. **Depuis les 22 et 23/12/2026**, la note 10 n'est plus la condition de sortie d'une maquette : `29-` §17 la remplace par la grille d'Awwwards, notée par des juges neufs, et par un arrêt, plus aucun défaut grave et deux versions de suite sans gain chez un juge. Les versions du tableau passent aux nouvelles dans la même PR que `29-` §13 et `33-`, une fois les autres modèles montés. Les noms de modèle des sections 2 à 5 et de l'annexe A sont ceux du 12/12/2026 ; ce registre les remplace pour les versions, les notes et les lots. L'ordre des sections est celui du chapitre 3 de `32-`, réécrit le 23/12/2026 : il l'emporte sur les rangs des sections 3 et 4, relevés le 12/12/2026 ; la fiche secteur (4.16) le suit depuis le 24/12/2026. La VF sert de spécification au portage (lots V de `33-` §4 et L9a à L9g de `32-` 6.2) : une PR par modèle, une page témoin ; la PR d'une VF en cours attend cet arrêt. Limite : la note est celle du juge de l'index, pas une mesure sur le site ; la page du canevas n'a pas été relue section par section pour ce registre.
+Demande de Simon du 14/12/2026 (`29-goal-excellence-pages.md` §15). Le design se fait en artefact (`29-` §13) ; chaque modèle de l'index des prototypes (https://claude.ai/artifact/CYEMwjyocHRcLoXMSzkGX8, `29-` §14) a une dernière version, notée par le juge adversarial de l'index sur 10 critères binaires. **VF** : la dernière version a la note 10. **VF en cours** : la dernière version a moins de 10, ou aucune note du juge (accueil, secteur et navigation globale n'en ont pas dans le fichier de notes de l'index, `notes.json`, tenu hors dépôt dans le dossier de travail de l'index et relevé le 14/12/2026 avec ses fichiers `sources/*.json`). Le compte au 14/12/2026 : 46 modèles, 30 VF, 16 VF en cours. **Ces notes ne valident plus une maquette** (`29-` §17). Un modèle se note désormais sur une grille de 240 points, par des jurés neufs à chaque version, et sa note se lit en trois : la page, l'ensemble, le site (Simon, 24/12/2026, `29-` §19). Toutes les pages sont notées d'abord ; les améliorations reprennent le 31/12/2026. L'arrêt est celui de `29-` §17 : plus aucun défaut grave, et deux versions de suite sans gain chez un juge. Les versions du tableau passent aux nouvelles dans la même PR que `29-` §13 et `33-`, une fois les autres modèles montés. Les noms de modèle des sections 2 à 5 et de l'annexe A sont ceux du 12/12/2026 ; ce registre les remplace pour les versions, les notes et les lots. L'ordre des sections est celui du chapitre 3 de `32-`, réécrit le 23/12/2026 : il l'emporte sur les rangs des sections 3 et 4, relevés le 12/12/2026 ; la fiche secteur (4.16) le suit depuis le 24/12/2026. La VF sert de spécification à la mise en ligne : les lots V de `33-` §4 et L9a à L9g de `32-` 6.2 disent ce qu'elle doit tenir, et le travail part dans les dix-neuf lots de `32-` 6.1, une PR chacun ; un modèle n'entre dans son lot qu'à cet arrêt. Limite : la note est celle du juge de l'index, pas une mesure sur le site ; la page du canevas n'a pas été relue section par section pour ce registre.
 
-| Modèle | Canevas | Dernière version | Note du juge | État | Page témoin du portage | Lot |
+| Modèle | Canevas | Dernière version | Note du juge | État | Page témoin | Lot |
 | --- | --- | --- | --- | --- | --- | --- |
 | Billet de blog (`billet`) | Billet | `billet-v11` | 10 | VF | `/blog/agent-ia-gratuit` | V5 |
 | Guide (`guide`) | Guide | `guide-v6` | 10 | VF | `/ressources/guides/agent-ia-definition` | V5 |
@@ -529,7 +529,7 @@ Demande de Simon du 14/12/2026 (`29-goal-excellence-pages.md` §15). Le design s
 | Index cas clients (`index-cas-clients`) | Preuves | `index-cas-clients-v5` | 10 | VF | `/cas-clients` | V11 |
 | Index cas d'usage (`index-cas-usages`) | Preuves | `index-cas-usages-v4` | 10 | VF | `/cas-usages` | V11 |
 | Index implantations (`index-implantations`) | Preuves | `index-implantations-v3` | 10 | VF | `/implantations` | V11 |
-| Index secteurs (`index-secteurs`) | Preuves | `index-secteurs-v4` | 10 | VF | `/secteurs` (non servie aujourd'hui : décision ouverte de 35- §6) | V11 |
+| Index secteurs (`index-secteurs`) | Preuves | `index-secteurs-v4` | 10 | VF | `/secteurs` (à créer au lot n° 6 ; modèle en cours de dessin, `29-` §19) | V11 |
 | Hub ressources (`hub-ressources`) | Ressources | `hub-ressources-v6` | 10 | VF | `/ressources` | V11 |
 | Comparatif (`comparatif`) | Ressources | `comparatif-v6` | 10 | VF | `/ressources/comparatifs/n8n-vs-make` | V5 |
 | Outil (document) (`outil`) | Ressources | `outil-v5` | 10 | VF | `/ressources/outils/grille-taches-a-automatiser` | V8 |
@@ -556,7 +556,7 @@ Demande de Simon du 14/12/2026 (`29-goal-excellence-pages.md` §15). Le design s
 | Page 404 (`404`) | Marque | `404-v3` | 7 | VF en cours | `/404` | V11 |
 | Navigation globale (en-tête, menu, pied) (`navigation-globale`) | Marque | `navigation-globale-v4` | aucune | VF en cours | `/` (en-tête et pied de toutes les pages) | V1 |
 
-Les pages du site n'ont pas de VF : seul le modèle en a une. Un modèle sans ligne ici n'a pas de page dans les canevas : `audit-conformite`, `lp-orientation`, `tarifs-onglets` et `outil-calculateur` (section 1, « à faire »).
+Les pages du site n'ont pas de VF : seul le modèle en a une. Un modèle sans ligne ici n'a pas de page dans les canevas : `audit-conformite`, `lp-orientation`, `tarifs-onglets` et `outil-calculateur`, les quatre modèles dérivés, à dessiner après le 31/12/2026 (section 1).
 
 ## Annexe A. Affectation des 400 routes à un modèle
 
