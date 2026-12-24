@@ -25,23 +25,24 @@ export const AUDIT_PAGE_LABEL = { fr: "Comment se passe l'audit", en: 'How the a
  * Noyau commun : 45 minutes, visio, gratuit, sans engagement, un ou deux chantiers classés.
  * Variante `web` pour les pages site web et logiciel (groupe « Site web » de HUB_GROUPS,
  * colonne « Applications métier » du méga-menu) ; variante `general` partout ailleurs.
- * Interdits dans toute promesse d'audit : « trois », « au moins deux », « rentables »,
+ * La cartographie arrive par e-mail sous trois jours ouvrés (Simon, 24 décembre 2026).
+ * Interdits dans toute promesse d'audit : « trois » chantiers, « au moins deux », « rentables »,
  * « chiffrés » (sauf heures), « plan d'action », « budget », « diagnostic », « offert ».
  * Les pages JSON ne peuvent pas importer : elles recopient ces chaînes mot pour mot.
  */
 export const AUDIT_PROMISE = {
   general: {
     short: {
-      fr: 'Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.',
-      en: 'Free 45-minute audit by video call. You leave with a written task map and one or two ranked projects.',
+      fr: 'Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.',
+      en: 'Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects.',
     },
     tiny: {
       fr: 'Gratuit, 45 minutes : un ou deux chantiers classés.',
       en: 'Free, 45 minutes: one or two ranked projects.',
     },
     medium: {
-      fr: "Quarante-cinq minutes en visio, gratuites et sans engagement. On passe vos process en revue tâche par tâche et vous repartez avec une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup aujourd'hui, on vous le dit.",
-      en: "Forty-five minutes on a call, free and with no commitment. We go through your processes task by task and you leave with a written task map and one or two ranked projects. If nothing is worth it today, we tell you.",
+      fr: "Quarante-cinq minutes en visio, gratuites et sans engagement. On passe vos process en revue tâche par tâche et vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup aujourd'hui, on vous le dit.",
+      en: "Forty-five minutes on a call, free and with no commitment. We go through your processes task by task and within three business days you receive a written task map and one or two ranked projects. If nothing is worth it today, we tell you.",
     },
   },
   web: {
@@ -56,7 +57,7 @@ export const AUDIT_PROMISE = {
   },
   /** Méta description de /audit-ia-pme (160 caractères, plafond 160 de `check:head`). */
   meta: {
-    fr: "Audit IA entreprise de 45 min pour PME et ETI : process, site ou logiciel passés en revue, cartographie écrite, un ou deux chantiers classés. Gratuit, en visio.",
+    fr: "Audit IA entreprise de 45 min pour TPE et PME : process, site ou logiciel passés en revue, cartographie écrite, un ou deux chantiers classés. Gratuit, en visio.",
     en: '45-min AI audit for SMBs: processes, website or software reviewed, a written map and one or two ranked projects. Free, by video call.',
   },
 } as const;
@@ -278,8 +279,8 @@ export const AUDIT_CTA_TEXT = {
     en: 'Check what this changes for you: 45 minutes, free, no commitment.',
   },
   middle: {
-    fr: 'Ce que vous emportez : une cartographie écrite de vos tâches, avec les chantiers à lancer en premier.',
-    en: 'What you take away: a written map of your tasks, with the projects to start first.',
+    fr: 'Ce que vous recevez sous trois jours ouvrés : une cartographie écrite de vos tâches, avec les chantiers à lancer en premier.',
+    en: 'What you receive within three business days: a written map of your tasks, with the projects to start first.',
   },
 } as const;
 
@@ -426,7 +427,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: 'PDF · envoyé par e-mail',
-      h2: "Recevez le modèle de charte IA en PDF, avec ses notes d'adaptation",
+      h2: "Écrivez ce que l'équipe peut confier à l'IA : recevez le modèle de charte",
       body: `Vous recevez par e-mail le modèle vierge, en PDF. ${CHARTE_A_SIGNER.fr}`,
       benefits: [
         'Le modèle complet en neuf articles, à compléter dans sa version Word avant de le faire signer',
@@ -453,7 +454,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: 'PDF · envoyé par e-mail',
-      h2: 'Recevez la checklist en PDF pour votre réunion de lancement',
+      h2: "Suivez le déploiement semaine après semaine : recevez la checklist des 90 jours",
       body: "Vous recevez la version vierge par e-mail, en PDF, prête à imprimer pour la réunion.",
       benefits: [
         'Les six prérequis et les douze semaines, une case par action',
@@ -482,7 +483,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: 'PDF · 14 pages · envoyé par e-mail',
-      h2: "Recevez le guide d'achat Claude dans votre boîte mail",
+      h2: "Choisissez la formule et le nombre de sièges : recevez le guide d'achat Claude",
       body: "Vous le recevez par e-mail, en PDF.",
       benefits: [
         'La grille Claude en une page, prix en dollars',
@@ -511,7 +512,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: 'PDF · 10 pages · envoyé par e-mail',
-      h2: "Recevez la grille d'audit de site internet dans votre boîte mail",
+      h2: "Décidez s'il faut corriger ou refaire votre site : recevez la grille d'audit",
       body: "Vous la recevez par e-mail, en PDF.",
       benefits: [
         'Huit axes à cocher, du formulaire de contact à la citabilité par les IA',
@@ -540,7 +541,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: 'ZIP et PDF · envoyés par e-mail',
-      h2: 'Recevez les 8 skills Claude prêts à installer',
+      h2: "Installez une première consigne toute prête : recevez le pack de huit skills",
       body: "Vous le recevez par e-mail : les skills en ZIP et le mode d'emploi en PDF.",
       benefits: [
         'Huit skills en ZIP : devis, compte rendu, relance de facture, fiche de poste, veille et trois autres',
@@ -569,7 +570,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: 'PDF · 11 pages · envoyé par e-mail',
-      h2: 'Recevez le kit conformité Claude pour votre administrateur',
+      h2: "Vérifiez les réglages avant d'inviter l'équipe : recevez le kit d'administration de Claude",
       body: "Vous le recevez par e-mail, en PDF.",
       benefits: [
         "Les réglages d'administration à vérifier, avec la valeur par défaut et notre recommandation",
@@ -598,8 +599,8 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: "PDF · 9 pages · envoyé par e-mail",
-      h2: "Recevez la grille de cadrage d'un premier agent IA dans votre boîte mail",
-      body: "Vous le recevez par e-mail, en PDF.",
+      h2: "Écrivez ce que l'agent fait seul et ce que vous validez : recevez la grille de cadrage",
+      body: "Vous la recevez par e-mail, en PDF.",
       benefits: [
         "Cinq blocs : le cas, les données, les droits, les garde-fous, la mesure",
         "Le test qui distingue un agent d'une automatisation",
@@ -627,7 +628,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: "PDF · 8 pages · envoyé par e-mail",
-      h2: "Recevez le modèle de cahier des charges d'une application métier dans votre boîte mail",
+      h2: "Décrivez votre besoin avant de demander un devis : recevez le modèle de cahier des charges",
       body: "Vous le recevez par e-mail, en PDF.",
       benefits: [
         "Dix rubriques à remplir avec les futurs utilisateurs",
@@ -656,8 +657,8 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: "PDF · 9 pages · envoyé par e-mail",
-      h2: "Recevez la checklist d'un système commercial automatisé dans votre boîte mail",
-      body: "Vous le recevez par e-mail, en PDF.",
+      h2: "Trouvez l'étape commerciale à réparer en premier : recevez la checklist",
+      body: "Vous la recevez par e-mail, en PDF.",
       benefits: [
         "Cinq maillons : demandes, CRM, relances, devis, mesure",
         "Pour chaque point, la vérification et le signal d'alerte",
@@ -685,7 +686,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: "PDF · 7 pages · envoyé par e-mail",
-      h2: "Recevez le modèle de tableau de bord PME dans votre boîte mail",
+      h2: "Décidez quels chiffres suivre chaque semaine : recevez le modèle de tableau de bord",
       body: "Vous le recevez par e-mail, en PDF.",
       benefits: [
         "La fiche d'un indicateur en huit lignes",
@@ -714,7 +715,7 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: "PDF · 9 pages · envoyé par e-mail",
-      h2: "Recevez le plan de montée en compétence IA d'une équipe dans votre boîte mail",
+      h2: "Décidez qui former, et sur quelle tâche : recevez le plan de montée en compétence",
       body: "Vous le recevez par e-mail, en PDF.",
       benefits: [
         "Un inventaire des tâches et quatre niveaux cibles par rôle",
@@ -743,8 +744,8 @@ export const LEAD_CAPTURE_COPY: Record<LeadMagnetSlug, LeadCaptureCopy> = {
     mode: 'required',
     fr: {
       kicker: "PDF · 8 pages · envoyé par e-mail",
-      h2: "Recevez la grille d'audit de visibilité dans les moteurs IA dans votre boîte mail",
-      body: "Vous le recevez par e-mail, en PDF.",
+      h2: "Vérifiez si les assistants vous citent : recevez la grille d'audit de visibilité",
+      body: "Vous la recevez par e-mail, en PDF.",
       benefits: [
         "Trois blocs : accès des robots, contenu, réponses des assistants",
         "Ce que dit chaque éditeur de ses robots, et six contrôles",

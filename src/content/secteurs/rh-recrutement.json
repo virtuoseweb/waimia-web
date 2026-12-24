@@ -90,7 +90,7 @@
     },
     {
       "q": "Combien coûte l'automatisation du recrutement ?",
-      "a": "L'audit est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur une tâche choisie ensemble, accusés de réception ou planning d'entretiens par exemple. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour la suite."
+      "a": "L'audit est gratuit. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour les évolutions après la livraison. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, livre d'abord un prototype testé sur une tâche choisie ensemble, accusés de réception ou planning d'entretiens par exemple."
     }
   ],
   "faq_en": [
@@ -116,7 +116,7 @@
     },
     {
       "q": "How much does recruitment automation cost?",
-      "a": "The audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on a task chosen together, such as acknowledgements or interview scheduling. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT per hour for what follows."
+      "a": "The audit is free. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT an hour for changes after delivery. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT first delivers a prototype tested on a task chosen together, such as acknowledgements or interview scheduling."
     }
   ],
   "body_sections": [
@@ -189,13 +189,13 @@
       "num": "01",
       "label_fr": "Audit gratuit de 45 minutes",
       "label_en": "Free 45-minute audit",
-      "body_fr": "On suit une offre de sa publication à la signature : où arrivent les candidatures, qui répond, où traînent les CV. Vous repartez avec une carte écrite des étapes que l'IA peut prendre et de celles qui restent à une personne, même si nous ne travaillons pas ensemble.",
-      "body_en": "We follow a job opening from posting to signature: where applications arrive, who replies, where CVs sit. You leave with a written map of the steps AI can take on and those that stay with a person, even if we do not work together."
+      "body_fr": "On suit une offre de sa publication à la signature : où arrivent les candidatures, qui répond, où traînent les CV. Vous recevez sous trois jours ouvrés une carte écrite des étapes que l'IA peut prendre et de celles qui restent à une personne, même si nous ne travaillons pas ensemble.",
+      "body_en": "We follow a job opening from posting to signature: where applications arrive, who replies, where CVs sit. Within three business days, you receive a written map of the steps AI can take on and those that stay with a person, even if we do not work together."
     },
     {
       "num": "02",
-      "label_fr": "Sprint de cadrage : un prototype sur une tâche de logistique",
-      "label_en": "Scoping sprint: a prototype on a logistics task",
+      "label_fr": "Sprint de cadrage, facultatif : un prototype sur une tâche de logistique",
+      "label_en": "Optional scoping sprint: a prototype on a logistics task",
       "body_fr": "Dix heures pour cadrer la première tâche, accusés de réception ou planning d'entretiens, et la faire tourner sur de vrais échanges. Vous repartez avec un prototype testé, la liste de ce que l'outil lit, la durée de conservation prévue et la manière dont le candidat est informé.",
       "body_en": "Ten hours to scope the first task, acknowledgements or interview scheduling, and run it on real exchanges. You leave with a tested prototype, a list of what the tool reads, the planned retention period and how the candidate is informed."
     },
@@ -224,26 +224,26 @@
       "kicker_en": "§ From prototype to production",
       "h2_fr": "Prix de l'automatisation du recrutement par l'IA",
       "h2_en": "Price of AI recruitment automation",
-      "lede_fr": "Un sprint de cadrage à prix fixe d'abord, sur une tâche de logistique. Le pilote ne s'engage que si le prototype tient.",
-      "lede_en": "We start with a fixed-price scoping sprint on a logistics task. Going into production is part of the pilot. You keep everything.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe vient d'abord, sur une tâche de logistique : le pilote ne s'engage que si le prototype tient.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint comes first, on a logistics task. Going into production is part of the pilot. You keep everything.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage de la première tâche : accusés de réception, planning d'entretiens ou premier jet d'offre",
             "Un prototype testé sur de vrais échanges avec des candidats",
             "Information des candidats et durée de conservation notées dès le cadrage",
-            "Un plan et un temps estimé pour la mise en production"
+            "Un plan qui chiffre la mise en production"
           ],
           "features_en": [
             "Scoping of the first task: acknowledgements, interview scheduling or first draft of the job ad",
             "A prototype tested on real exchanges with candidates",
             "Candidate information and retention period noted at scoping",
-            "A plan and an estimated time for going into production"
+            "A plan that prices going into production"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -262,18 +262,18 @@
           "features_fr": [
             "La tâche en production, branchée à vos outils",
             "Validation humaine avant tout envoi sensible, journal des actions",
-            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
             "Vous gardez les workflows, les accès et les données"
           ],
           "features_en": [
             "The task in production, wired to your tools",
             "Human approval before anything sensitive goes out, action log",
-            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "Changes after delivery: {{prix.horaire}} € ex VAT an hour, no forced subscription",
             "You keep the workflows, the access and the data"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=automatisations&intent=suite",
             "variant": "ghost"
           }

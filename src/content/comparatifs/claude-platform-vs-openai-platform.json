@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-05T00:00:00.000Z",
   "updatedAt": "2026-12-23",
   "category": "claude",
+  "lead_magnet": "guide-achat-claude-pme",
   "tags": [
     "claude-platform",
     "openai-platform",
@@ -253,8 +254,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
       "updatedDate": "23 décembre 2026"
@@ -552,9 +553,10 @@
       ]
     },
     {
-      "type": "cta-form-inline",
+      "type": "lead-capture-band",
+      "lead_magnet": "guide-achat-claude-pme",
       "background": "paper-2",
-      "anchor": "guide-achat",
+      "anchor_id": "guide-achat",
       "kicker_fr": "§ Guide d'achat · PDF gratuit",
       "kicker_en": "§ Buyer's guide · free PDF",
       "h2_fr": "Abonnement, API, Bedrock ou Vertex : recevez le guide d'achat Claude (PDF, 14 pages)",
@@ -562,10 +564,7 @@
       "body_fr": "Un chapitre entier dit quand l'abonnement ne suffit plus et quand l'API n'est pas la réponse : résidence en Europe, intégration à vos outils, traitements en lot. Le reste du guide chiffre l'abonnement d'équipe : trois budgets calculés pour 5, 15 et 40 personnes, douze pièges d'achat, les questions à poser avant de signer. Le fichier arrive par e-mail, en pièce jointe.",
       "body_en": "A full chapter says when the subscription is no longer enough and when the API is not the answer: European residency, integration with your tools, batch processing. The rest of the guide costs the team subscription: three budgets worked out for 5, 15 and 40 people, twelve buying traps, the questions to ask before signing. The file arrives by email, as an attachment.",
       "submit_label_fr": "Recevoir le guide d'achat →",
-      "submit_label_en": "Get the buyer's guide →",
-      "hint_fr": "Le PDF par e-mail. La lettre de Waimia seulement si vous cochez la case.",
-      "hint_en": "The PDF by email. The Waimia newsletter only if you tick the box.",
-      "lead_magnet": "guide-achat-claude-pme"
+      "submit_label_en": "Get the buyer's guide →"
     },
     {
       "type": "editorial-prose",

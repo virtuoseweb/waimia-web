@@ -97,7 +97,7 @@
       "definition_kicker_fr": "En une phrase",
       "definition_kicker_en": "In one sentence",
       "lede_fr": "Où est ma commande ? Comment retourner un article ? Où trouver ma facture ? Si votre équipe répond chaque semaine aux mêmes questions, l'automatisation du service client commence là : un agent IA peut préparer les réponses à partir de vos données. Ce qui engage l'entreprise reste décidé par un humain. Cela concerne les PME qui reçoivent ces demandes par e-mail, formulaire ou chat.",
-      "lede_en": "Automating customer service means having an AI agent prepare replies to recurring requests (where is my order, how do I return an item, where is my invoice) from your data, and letting a person approve whatever commits the company. This page is for SMBs and mid-caps that receive the same requests every week by email, form or chat.",
+      "lede_en": "Automating customer service means having an AI agent prepare replies to recurring requests (where is my order, how do I return an item, where is my invoice) from your data, and letting a person approve whatever commits the company. This page is for small and mid-size businesses that receive the same requests every week by email, form or chat.",
       "badges": [
         {
           "label_fr": "Demandes récurrentes",
@@ -366,12 +366,12 @@
       "bodyHtml": true,
       "kicker_fr": "§ Réalisations Waimia",
       "kicker_en": "§ Waimia work",
-      "h2_fr": "Un agent SAV en construction pour une boutique Shopify",
-      "h2_en": "One project in progress, no published result yet",
-      "body1_fr": "Nous construisons un agent de SAV pour un site e-commerce sur Shopify. Bâti sur Claude Managed Agents, il lira la boîte Gmail du support, la commande dans Shopify, le portail logistique et le suivi des transporteurs, puis préparera la réponse. Une personne validera avant chaque envoi.",
-      "body1_en": "Waimia is currently building an after-sales agent for a Shopify e-commerce site. Built on Claude Managed Agents, it will read the support Gmail inbox, the order in Shopify, the logistics portal and carrier tracking, then prepare the reply. A person will approve before each send.",
-      "body2_fr": "La première version reste volontairement étroite : elle ne traitera que les demandes rattachées à un numéro de commande. Le projet est en cours, rien n'est encore livré. La fiche <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> décrit le périmètre et les garde-fous. Le service correspondant est présenté sur la page <a href=\"/services/agent-support-client\">agent de service client</a>.",
-      "body2_en": "The scope of the first version is deliberately narrow: only requests tied to an order number will be handled. The project is in progress and nothing has been delivered yet: the <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> page describes the scope and the guardrails, and we publish no figure until something has been measured in production. The matching service is described on the <a href=\"/services/agent-support-client\">customer service agent</a> page."
+      "h2_fr": "Un agent SAV en test pour une boutique Shopify",
+      "h2_en": "An after-sales agent in testing for a Shopify store",
+      "body1_fr": "Nous avons construit un agent de SAV pour un site e-commerce sur Shopify. Il tourne en conditions réelles, et nous le corrigeons encore. Bâti sur Claude Managed Agents, il lit la boîte Gmail du support, la commande dans Shopify, le portail logistique et le suivi des transporteurs, puis prépare la réponse. Une personne valide avant chaque envoi.",
+      "body1_en": "We built an after-sales agent for a Shopify e-commerce site. It runs under real conditions, and we are still making corrections. Built on Claude Managed Agents, it reads the support Gmail inbox, the order in Shopify, the logistics portal and carrier tracking, then prepares the reply. A person approves before each send.",
+      "body2_fr": "La première version reste volontairement étroite : elle ne traite que les demandes rattachées à un numéro de commande. Aucun chiffre n'est encore publié. La fiche <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> décrit le périmètre et les garde-fous. Le service correspondant est présenté sur la page <a href=\"/services/agent-support-client\">agent de service client</a>.",
+      "body2_en": "The scope of the first version is deliberately narrow: it only handles requests tied to an order number. The <a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> page describes the scope and the guardrails, and we publish no figure until something has been measured in production. The matching service is described on the <a href=\"/services/agent-support-client\">customer service agent</a> page."
     },
     {
       "type": "market-cases",
@@ -395,8 +395,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
       "updatedDate": "23 décembre 2026"

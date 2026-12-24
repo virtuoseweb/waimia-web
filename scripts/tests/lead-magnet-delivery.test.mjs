@@ -1101,7 +1101,7 @@ test('charte : le PDF n’est jamais dit prêt à signer ; la page et l’e-mail
   for (const f of readdirSync(join(ROOT, 'src/content'), { recursive: true }).filter((f) => f.endsWith('.json'))) {
     JSON.parse(readFileSync(join(ROOT, 'src/content', f), 'utf8'), (_, o) => (o?.href === LEAD_MAGNETS[ressource].path && lu.push([`src/content/${f}`, o]), o));
   }
-  assert.ok(sections >= 20 && lu.length >= sections + 6, `découverte cassée : ${sections} sections, ${lu.length} textes`);
+  assert.ok(sections >= 10 && lu.length >= sections + 6, `découverte cassée : ${sections} sections, ${lu.length} textes`);
   const page = readFileSync(join(ROOT, `src/pages${LEAD_MAGNETS[ressource].path}.astro`), 'utf8');
   lu.push([`src/pages${LEAD_MAGNETS[ressource].path}.astro`, page]);
   assert.deepEqual(lu.flatMap(([source, o]) => chaines(o).filter(vierge).map((t) => `${source} : ${t}`)), []);

@@ -59,7 +59,6 @@ const ROUTES = [
   "/cas-clients/waimia-os",
   "/cas-clients/virtuoseos",
   "/cas-clients/prototypes-internes",
-  "/cas-clients/isabelle-diaz-naturopathe",
   // Articles de fond (2026-10-05) : quatre guides et un comparatif.
   "/ressources/guides/roi-automatisation",
   "/ressources/guides/taches-a-automatiser-pme",

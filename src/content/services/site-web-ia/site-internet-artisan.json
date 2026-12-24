@@ -1,0 +1,582 @@
+{
+  "$schema": "../../../schemas/generated/services.page.schema.json",
+  "title_fr": "Création de site internet pour artisan · Waimia",
+  "seoTitle_fr": "Création de site internet pour artisan : prix et exemple",
+  "title_en": "Website design for tradespeople · Waimia",
+  "seoTitle_en": "Website design for tradespeople: price and a real example",
+  "description_fr": "Création de site internet pour artisan : cinq pages, {{prix.web.site.vitrine}} € HT, sans devis. Un peintre passé en page 1 de Google, et ce qu'il a pris en plus.",
+  "description_en": "Website design for tradespeople: five pages, €{{prix.web.site.vitrine.en}} excl. VAT, no quote. How a painter reached page 1 of Google, and what he added.",
+  "slug": "site-internet-artisan",
+  "publishedAt": "2026-12-24T00:00:00.000Z",
+  "updatedAt": "2026-12-24T00:00:00.000Z",
+  "category": "web",
+  "tags": [
+    "creation-site-internet-artisan",
+    "site-internet-artisan",
+    "creation-site-internet-plombier",
+    "creation-site-internet-electricien",
+    "creation-site-internet-btp",
+    "site-internet-peintre"
+  ],
+  "sources": [
+    {
+      "name": "Légifrance, arrêté du 24 janvier 2017 relatif à la publicité des prix des prestations de dépannage, de réparation et d'entretien dans le secteur du bâtiment et de l'équipement de la maison, version en vigueur au 8 décembre 2026, lue le 24 décembre 2026",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000033935513/",
+      "type": "state",
+      "publishedAt": "2017-01-24"
+    },
+    {
+      "name": "Service Public Entreprendre, Mentions obligatoires sur le site internet d'une entreprise (vérifié le 13 octobre 2026), lu le 24 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351",
+      "type": "state",
+      "publishedAt": "2026-10-13"
+    },
+    {
+      "name": "Service Public Entreprendre, Médiation des litiges de la consommation (vérifié le 16 octobre 2026), lu le 24 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33338",
+      "type": "state",
+      "publishedAt": "2026-10-16"
+    },
+    {
+      "name": "Service Public, Garantie décennale des constructeurs (vérifié le 10 avril 2026), lu le 24 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2034",
+      "type": "state",
+      "publishedAt": "2026-04-10"
+    },
+    {
+      "name": "Service Public Entreprendre, Documents commerciaux d'une société (assurance de l'artisan sur ses devis et ses factures), vérifié le 8 décembre 2025, lu le 24 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37371",
+      "type": "state",
+      "publishedAt": "2025-12-08"
+    },
+    {
+      "name": "Aide Google Business Profile, Conseils pour améliorer votre classement local sur Google, lue le 24 décembre 2026",
+      "url": "https://support.google.com/business/answer/7091?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Business Profile, Gérer vos zones desservies pour les établissements de services de proximité (jusqu'à 20 zones, adresse à retirer), lue le 24 décembre 2026",
+      "url": "https://support.google.com/business/answer/9157481?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Business Profile, Conseils pour obtenir plus d'avis, lue le 24 décembre 2026",
+      "url": "https://support.google.com/business/answer/3474122?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Business Profile, Gérer vos services sur votre fiche d'établissement, lue le 24 décembre 2026",
+      "url": "https://support.google.com/business/answer/9455399?hl=fr",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Création de site internet pour artisan : plombier, électricien, peintre, maçon, menuisier",
+    "priceRange": "{{prix.web.site.vitrine}} €",
+    "priceMin": 2000
+  },
+  "faq_fr": [
+    {
+      "q": "Ai-je besoin d'un site si le bouche-à-oreille me suffit ?",
+      "a": "Pas tout de suite. Carnet plein et chantiers choisis, gardez votre argent et remplissez la fiche Google, elle est gratuite. Le site devient utile quand vous visez une autre commune ou d'autres travaux. Il l'est aussi quand un client à qui l'on donne votre nom vous cherche, et ne trouve rien."
+    },
+    {
+      "q": "Pourquoi payer ce prix quand on trouve des sites à 500 € ?",
+      "a": "Si vous avez le temps de monter les pages vous-même, un outil de création en ligne suffit et coûte moins cher que nous. Ici, vous payez le plan des pages, la demande de devis, la liste des lignes obligatoires, deux séries de corrections et quelqu'un à appeler. Avant de comparer deux prix, regardez ce que chacun laisse à votre charge."
+    },
+    {
+      "q": "Peut-on étaler le paiement du site ?",
+      "a": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil."
+    },
+    {
+      "q": "Faut-il le même site pour un plombier, un électricien et un maçon ?",
+      "a": "Non. Le plombier, l'électricien et le serrurier dépannent : numéro et prix de l'heure en haut de l'écran. Le peintre et le menuisier se choisissent sur photos. Le maçon et le couvreur vendent un chantier long : l'assurance, le déroulé et les références du BTP passent devant."
+    },
+    {
+      "q": "Combien de temps faut-il pour créer le site ?",
+      "a": "Cela dépend surtout du jour où vos photos arrivent ; nous fixons le délai avec vous, à l'audit. Repère : le site d'Amploi, formulaires et CRM (le fichier clients) compris, a été livré en six semaines."
+    },
+    {
+      "q": "Qui s'occupe du site une fois en ligne ?",
+      "a": "Vous ajoutez vos chantiers, l'entretien couvre le reste : mises à jour, sauvegardes, sécurité, deux petites modifications et {{prix.hebergement}} € de frais d'hébergement par mois. La maintenance s'arrête quand vous voulez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables."
+    },
+    {
+      "q": "Et si je veux changer de prestataire ?",
+      "a": "Le nom de domaine et la fiche Google sont à votre nom : ils partent avec vous. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Do I need a website if word of mouth is enough?",
+      "a": "Not right away. If your diary is full and you pick your jobs, keep your money and fill in the Google profile, which is free. A website becomes useful when you aim for another town or another kind of work. The same goes when a customer who was given your name looks you up and finds nothing."
+    },
+    {
+      "q": "Why pay this price when there are websites for €500?",
+      "a": "If you have time to put the pages together yourself, an online website builder is enough and costs less than we do. Here you pay for the outline of the pages, the quote request, the list of mandatory lines, two rounds of corrections and someone to call. Before comparing two prices, look at what each one leaves for you to do."
+    },
+    {
+      "q": "Can I spread the cost of the website?",
+      "a": "Yes, with the subscription website: €{{prix.web.waas.vitrine.en}} excl. VAT a month, nothing up front, with hosting, upkeep and small changes included. The commitment is 24 months, then you stop whenever you like. Paid for once, the website then only costs you upkeep (€{{prix.web.maintenance.essentielle.en}} excl. VAT a month, hosting included), its domain name and the tool subscription."
+    },
+    {
+      "q": "Do a plumber, an electrician and a bricklayer need the same website?",
+      "a": "No. Plumbers, electricians and locksmiths handle emergencies: number and hourly rate at the top of the screen. Painters and joiners are chosen on photos. Bricklayers and roofers sell a long job: insurance, sequence of work and building references come first."
+    },
+    {
+      "q": "How long does it take to build the website?",
+      "a": "It mostly depends on the day your photos arrive; we set the timeline with you at the audit. A reference point: the Amploi website, including forms and CRM (the customer file), was delivered in six weeks."
+    },
+    {
+      "q": "Who looks after the website once it is live?",
+      "a": "You add your jobs, upkeep covers the rest: updates, backups, security, two small changes and €{{prix.hebergement}} of hosting costs a month. Maintenance stops whenever you like. Would you rather have accounts in your own name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, and we remain responsible for them."
+    },
+    {
+      "q": "What if I want to change provider?",
+      "a": "The domain name and the Google profile are in your name: they leave with you. You can take the code, change it and hand it to someone else."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/n8n-prix-v3-toit-repare-paper.webp",
+        "alt_fr": "Illustration : sur une échelle, une personne remplace les tuiles d'une petite maison, une autre lui tend une tuile",
+        "alt_en": "Illustration: on a ladder, a person replaces the tiles of a small house while another hands one up",
+        "side": "right"
+      },
+      "kicker_fr": "§ Site internet d'artisan",
+      "kicker_en": "§ Website for tradespeople",
+      "h1_fr": "Création de <i class=\"acc\">site internet</i> pour artisan : cinq pages, un prix fixe",
+      "h1_en": "<i class=\"acc\">Website design</i> for tradespeople: five pages, one fixed price",
+      "lede_fr": "Vingt heures, le chauffe-eau fuit. Votre client tape « plombier » et sa commune sur son téléphone. Notre <a href=\"/services/site-web-ia\">agence site web</a> construit les pages qui le décident à appeler, pour {{prix.web.site.vitrine}} € HT.",
+      "lede_en": "Eight in the evening, the water heater is leaking. Your customer types “plumber” and the name of their town into a phone. Our <a href=\"/services/site-web-ia\">web agency</a> builds the pages that make them call, for €{{prix.web.site.vitrine.en}} excl. VAT.",
+      "badges": [
+        {
+          "label_fr": "Prix fixe, sans devis",
+          "label_en": "Fixed price, no quote needed"
+        },
+        {
+          "label_fr": "Vos chantiers en photos",
+          "label_en": "Your jobs in photos"
+        },
+        {
+          "label_fr": "Un numéro qui s'appelle d'un doigt",
+          "label_en": "A number you call with one tap"
+        },
+        {
+          "label_fr": "Référencement en option",
+          "label_en": "Search visibility as an option"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Book the free audit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "How the audit works",
+        "href": "/audit-ia-pme#site-web-logiciel",
+        "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Simon Beros, ingénieur en systèmes IA",
+        "line_fr": "Appel direct avec Simon, sans commercial. 45 minutes en visio, puis un avis écrit, même si votre fiche Google suffit.",
+        "line_en": "A direct call with Simon, no salesperson. 45 minutes by video call, then a written opinion, even if your Google profile is enough."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Combien coûte un site internet d'artisan, et que contient-il ?",
+      "question_en": "How much does a tradesperson's website cost, and what is in it?",
+      "answer_fr": "La création d'un site internet pour artisan coûte {{prix.web.site.vitrine}} € HT chez Waimia, une fois, à prix fixe. Le site tient en cinq pages : accueil, prestations, chantiers en photos, entreprise, demande de devis. Dès le premier écran, il dit votre métier, vos communes, et votre numéro s'appelle d'un doigt.",
+      "answer_en": "At Waimia, a tradesperson's website costs €{{prix.web.site.vitrine.en}} excl. VAT, once, at a fixed price. It comes down to five pages: home, services, past jobs in photos, the business, quote request. The first screen states your trade and the towns you cover, and your number can be called with one tap."
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "§ En bref",
+      "kicker_en": "§ At a glance",
+      "metrics": [
+        {
+          "value": "{{prix.web.site.vitrine}} €",
+          "label_fr": "HT, une fois, pour les cinq pages, sans attendre de devis",
+          "label_en": "excl. VAT, once, for the five pages, with no quote to wait for",
+          "emphasis": true
+        },
+        {
+          "value": "45 min",
+          "label_fr": "d'audit gratuit en visio, avant tout paiement",
+          "label_en": "for the free audit by video call, before you pay for anything",
+          "emphasis": false
+        },
+        {
+          "value": "Page 1",
+          "label_fr": "de Google pour un peintre du Gers parti de la page 6, avec un site de plus de cinq pages (relevé en 2026)",
+          "label_en": "of Google for a painter in the Gers who started on page 6, with a website of more than five pages (measured in 2026)",
+          "emphasis": false
+        },
+        {
+          "value": "+ {{prix.web.extra.page}} €",
+          "label_fr": "HT la page de plus, pour une commune ou un autre métier",
+          "label_en": "excl. VAT per extra page, for another town or another trade",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2>La fiche Google vous fait trouver, le site vous fait choisir</h2>\n<p>La fiche est gratuite, et c'est elle que l'on voit d'abord. Le site prend la suite, quand le client hésite entre deux noms.</p>\n<table><thead><tr><th>Ce que votre client veut savoir</th><th>Sur la fiche Google</th><th>Sur votre site</th></tr></thead><tbody>\n<tr><td>Est-il près de chez moi ?</td><td>La carte, vos zones (vingt au plus), le bouton d'appel</td><td>Vos communes en toutes lettres, avec un chantier dans chacune</td></tr>\n<tr><td>A-t-il déjà fait ce travail ?</td><td>Vos photos, les unes derrière les autres</td><td>Avant, après, la commune, et ce qui coinçait</td></tr>\n<tr><td>Les autres en sont-ils contents ?</td><td>Les avis et la note</td><td>Un lien vers ces avis, sans les recopier</td></tr>\n<tr><td>Combien ça va me coûter ?</td><td>Vos services et leur prix, en liste</td><td>Le prix de l'heure, le déplacement, ce qui fait varier le devis</td></tr>\n<tr><td>Qui vais-je faire entrer ?</td><td>Un nom, des horaires, un numéro</td><td>Votre visage, vos années de métier, votre assureur</td></tr>\n</tbody></table>\n<p>Payer ne fait pas monter une fiche : <a href=\"https://support.google.com/business/answer/7091?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google classe les résultats locaux</a> selon la pertinence, la distance et la popularité. Les avis y comptent. Demandez-les en fin de chantier, <a href=\"https://support.google.com/business/answer/3474122?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">sans rien offrir en échange</a> : Google l'interdit.</p>\n<p>Vous ne recevez personne chez vous ? <a href=\"https://support.google.com/business/answer/9157481?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google demande alors de retirer votre adresse</a> et d'indiquer vos zones.</p>\n<p>Tenir la fiche à jour et sortir commune par commune, c'est le <a href=\"/services/seo-local\">SEO local</a>, le référencement sur une zone. Prenez-le plus tard, si le téléphone ne sonne pas assez.</p>",
+      "html_en": "<h2>Your Google profile gets you found, your website gets you chosen</h2>\n<p>The profile is free, and it is what people see first. The website takes over when the customer hesitates between two names.</p>\n<table><thead><tr><th>What your customer wants to know</th><th>On the Google profile</th><th>On your website</th></tr></thead><tbody>\n<tr><td>Are they near me?</td><td>The map, your areas (twenty at most), the call button</td><td>Your towns written out in full, with one job in each</td></tr>\n<tr><td>Have they done this kind of work?</td><td>Your photos, one after another</td><td>Before, after, the town, and what made the job tricky</td></tr>\n<tr><td>Are other people happy with them?</td><td>Reviews and the rating</td><td>A link to those reviews, without copying them</td></tr>\n<tr><td>What will it cost me?</td><td>Your services and their prices, as a list</td><td>The hourly rate, the call-out charge, what makes a quote vary</td></tr>\n<tr><td>Who am I letting into my home?</td><td>A name, opening hours, a number</td><td>Your face, your years in the trade, your insurer</td></tr>\n</tbody></table>\n<p>You cannot pay to move a profile up: <a href=\"https://support.google.com/business/answer/7091?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google ranks local results</a> on relevance, distance and popularity. Reviews count. Ask for them at the end of a job, <a href=\"https://support.google.com/business/answer/3474122?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">without offering anything in return</a>: Google forbids it.</p>\n<p>Customers never come to your address? <a href=\"https://support.google.com/business/answer/9157481?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google then asks you to remove it</a> and to list the areas you cover.</p>\n<p>Keeping the profile up to date and showing up town by town is <a href=\"/services/seo-local\">local SEO</a>, search visibility over a given area. It can come later, if the phone does not ring enough.</p>"
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper",
+      "kicker_fr": "§ Les cinq pages",
+      "kicker_en": "§ The five pages",
+      "title_fr": "Cinq pages, chacune répond à une question de votre client",
+      "title_en": "Five pages, each answering one of your customer's questions",
+      "lead_fr": "Votre numéro reste affiché en haut de l'écran, sur les cinq.",
+      "lead_en": "Your number stays at the top of the screen on all five.",
+      "items": [
+        {
+          "title_fr": "L'accueil",
+          "title_en": "Home",
+          "body_fr": "« Il fait quoi, et il vient chez moi ? » Votre métier, vos communes et votre numéro, avant même de faire défiler.",
+          "body_en": "“What do they do, and do they come to my place?” Your trade, your towns and your number, before any scrolling.",
+          "format_fr": "PREMIER ÉCRAN",
+          "format_en": "FIRST SCREEN"
+        },
+        {
+          "title_fr": "Les prestations",
+          "title_en": "Services",
+          "body_fr": "« Il fait ça aussi ? » Une rubrique par travail, avec les mots du client : fuite sous l'évier, tableau électrique, façade qui cloque.",
+          "body_en": "“Do they do that too?” One entry per type of work, in the customer's words: leak under the sink, fuse box, blistering render.",
+          "format_fr": "VOS TRAVAUX",
+          "format_en": "YOUR WORK"
+        },
+        {
+          "title_fr": "Les chantiers",
+          "title_en": "Past jobs",
+          "body_fr": "« Il l'a déjà fait ? » Vos photos prises au téléphone : avant, après, la commune, et ce qui posait problème.",
+          "body_en": "“Have they done it before?” Your own phone photos: before, after, the town, and what the problem was.",
+          "format_fr": "PREUVE",
+          "format_en": "PROOF"
+        },
+        {
+          "title_fr": "L'entreprise",
+          "title_en": "The business",
+          "body_fr": "« Je fais entrer qui ? » Votre visage, depuis quand vous exercez, votre assureur décennale et la zone qu'il couvre.",
+          "body_en": "“Who am I letting in?” Your face, how long you have been working, your ten-year liability insurer and the area it covers.",
+          "format_fr": "CONFIANCE",
+          "format_en": "TRUST"
+        },
+        {
+          "title_fr": "La demande de devis",
+          "title_en": "Quote request",
+          "body_fr": "« Combien, et quand ? » Quatre questions : le travail, la commune, une photo, un numéro où rappeler. Rien de plus.",
+          "body_en": "“How much, and when?” Four questions: the work, the town, a photo, a number to call back. Nothing more.",
+          "format_fr": "FORMULAIRE",
+          "format_en": "FORM"
+        },
+        {
+          "title_fr": "Ce que vous apportez",
+          "title_en": "What you bring",
+          "body_fr": "Vos photos, vos textes, votre logo, l'attestation de votre assureur. Sans photo de chantier, un site d'artisan perd son meilleur argument.",
+          "body_en": "Your photos, your texts, your logo, your insurance certificate. Without photos of past jobs, a tradesperson's website loses its best argument.",
+          "format_fr": "DE VOTRE CÔTÉ",
+          "format_en": "ON YOUR SIDE"
+        }
+      ]
+    },
+    {
+      "type": "case-split",
+      "kicker_fr": "§ Un peintre dans le Gers",
+      "kicker_en": "§ A painter in the Gers",
+      "title_fr": "« On me trouve enfin sur Google quand on cherche un peintre dans le coin. »",
+      "title_en": "“People finally find me on Google when they look for a painter nearby.”",
+      "body_fr": "Desangles Peinture a pris plus que cinq pages : une par ville, une par prestation, sa fiche Google reprise. « Le site me ramène des demandes, ce qu'il ne faisait pas avant. »",
+      "body_en": "Desangles Peinture took more than five pages: one per town, one per service, and the Google profile reworked. “The site brings me inquiries, which it never did before.”",
+      "cta_label_fr": "Lire le cas Desangles Peinture →",
+      "cta_label_en": "Read the Desangles Peinture case →",
+      "cta_href": "/cas-clients/desangles-peinture",
+      "results": [
+        {
+          "value": "6 → 1",
+          "label_fr": "page de Google sur de nombreuses recherches locales (relevé en 2026)",
+          "label_en": "Google page on many local searches (measured in 2026)"
+        },
+        {
+          "value": "10",
+          "label_fr": "semaines, de l'audit au suivi des positions, entièrement à distance",
+          "label_en": "weeks, from the audit to rank tracking, entirely remotely"
+        },
+        {
+          "value": "5,0",
+          "label_fr": "la note de sa fiche, sur 12 avis",
+          "label_en": "his profile's rating, from 12 reviews"
+        }
+      ]
+    },
+    {
+      "type": "process-steps",
+      "background": "paper-2",
+      "kicker_fr": "§ Comment ça se passe",
+      "kicker_en": "§ How it works",
+      "h2_fr": "Cinq étapes, que vous suivez entre deux chantiers",
+      "h2_en": "Five steps you can follow between two jobs",
+      "intro_fr": "Votre part : vos photos, vos textes, deux relectures, un oui.",
+      "intro_en": "Your part: your photos, your texts, two read-throughs, a yes.",
+      "steps": [
+        {
+          "title_fr": "L'appel",
+          "title_en": "The call",
+          "meta_fr": "45 minutes, gratuit, en visio",
+          "meta_en": "45 minutes, free, by video call",
+          "body_fr": "Nous tapons votre métier et votre commune dans Google, devant vous. Sous trois jours ouvrés, vous savez par écrit ce qui manque : une fiche, un site, ou rien.",
+          "body_en": "We type your trade and your town into Google in front of you. Within three business days you know, in writing, what is missing: a profile, a website, or nothing."
+        },
+        {
+          "title_fr": "Les photos et les mots",
+          "title_en": "Photos and words",
+          "meta_fr": "Votre part",
+          "meta_en": "Your part",
+          "body_fr": "Vous choisissez vos chantiers et racontez ce qui coinçait dans chacun. Vous recevez le plan des cinq pages.",
+          "body_en": "You pick your jobs and say what made each one tricky. You get the outline of the five pages."
+        },
+        {
+          "title_fr": "La construction",
+          "title_en": "The build",
+          "meta_fr": "Webflow, Framer ou WordPress",
+          "meta_en": "Webflow, Framer or WordPress",
+          "body_fr": "L'outil dépend de ce que vous voudrez changer seul. Vous recevez une première version, à ouvrir sur votre téléphone.",
+          "body_en": "The tool depends on what you will want to change yourself. You get a first version to open on your phone."
+        },
+        {
+          "title_fr": "Les corrections",
+          "title_en": "Corrections",
+          "meta_fr": "Deux séries de retours comprises",
+          "meta_en": "Two rounds of feedback included",
+          "body_fr": "Vous rayez ce qui sonne faux : le métier, c'est vous. Nous corrigeons, puis vous relisez une dernière fois.",
+          "body_en": "You cross out what sounds wrong: you are the one who knows the trade. We correct it, then you read it one last time."
+        },
+        {
+          "title_fr": "La mise en ligne",
+          "title_en": "Going live",
+          "meta_fr": "Prise en main comprise",
+          "meta_en": "Handover session included",
+          "body_fr": "Le site part en ligne et nous vous montrons comment ajouter un chantier. La fois suivante, vous le faites sans nous.",
+          "body_en": "The website goes live and we show you how to add a job. The next time, you do it without us."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "kicker_fr": "§ L'offre complète",
+      "kicker_en": "§ The full offer",
+      "h2_fr": "Prix d'un site d'artisan : le site se prend seul, le reste s'ajoute",
+      "h2_en": "Price of a tradesperson's website: take the site alone, add the rest if you need it",
+      "lede_fr": "Un artisan qui débute en ligne commence par le premier prix. Le site seul ne fait pas grimper dans Google : c'est l'objet du troisième.",
+      "lede_en": "A tradesperson starting out online begins with the first price. A website alone does not climb in Google: that is what the third is for.",
+      "tiers": [
+        {
+          "name_fr": "Le site",
+          "name_en": "The website",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois, à prix fixe",
+          "period_en": "excl. VAT · once, fixed price",
+          "features_fr": [
+            "Les cinq pages, lisibles sur un téléphone",
+            "Formulaire, règles sur les données personnelles et mesure d'audience",
+            "Deux séries de retours et la prise en main",
+            "À votre charge : textes, photos, nom de domaine et abonnement à l'outil",
+            "Ce bouton réserve l'audit, il ne commande rien : 45 minutes, puis notre avis écrit"
+          ],
+          "features_en": [
+            "The five pages, readable on a phone",
+            "Form, personal data rules and audience measurement",
+            "Two rounds of feedback and the handover session",
+            "On your side: texts, photos, domain name and tool subscription",
+            "This button books the audit, it orders nothing: 45 minutes, then our written opinion"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "featured": true
+        },
+        {
+          "name_fr": "Relié à votre logiciel de devis",
+          "name_en": "Connected to your quoting software",
+          "price": "+ {{prix.web.extra.outil}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "excl. VAT · once",
+          "features_fr": [
+            "La demande arrive dans votre logiciel, avec la photo et la commune",
+            "Rien à recopier le soir",
+            "À une condition : que le logiciel accepte d'être relié. Nous le vérifions à l'audit"
+          ],
+          "features_en": [
+            "The request lands in your software, with the photo and the town",
+            "Nothing to retype in the evening",
+            "On one condition: the software must accept a connection. We check it at the audit"
+          ],
+          "cta": {
+            "label_fr": "Voir tous les tarifs",
+            "label_en": "See all prices",
+            "href": "/tarifs/marketing-digital",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Être trouvé : pack Visibilité",
+          "name_en": "Being found: Visibility pack",
+          "price": "{{prix.web.pack.visibilite}} €",
+          "period_fr": "HT par mois",
+          "period_en": "excl. VAT per month",
+          "features_fr": [
+            "Chaque mois, trois pages retravaillées et deux articles",
+            "L'entretien du site compris",
+            "Trois mois d'engagement, puis vous arrêtez quand vous voulez",
+            "Aucune place promise dans Google : personne n'en vend"
+          ],
+          "features_en": [
+            "Every month, three pages reworked and two articles",
+            "Website upkeep included",
+            "Three-month commitment, then you stop whenever you like",
+            "No position promised in Google: nobody can sell one"
+          ],
+          "cta": {
+            "label_fr": "Voir le SEO local",
+            "label_en": "See local SEO",
+            "href": "/services/seo-local",
+            "variant": "ghost"
+          },
+          "featured": false
+        },
+        {
+          "name_fr": "Relancer les devis",
+          "name_en": "Following up quotes",
+          "price": "{{prix.pilote}} €",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "from, on quote · excl. VAT",
+          "features_fr": [
+            "Un message part quand un devis reste sans réponse, puis plus rien dès que le client répond ou signe",
+            "Vous relisez chaque message avant l'envoi, ou vous laissez partir les plus simples",
+            "Même condition : un logiciel de devis qui accepte d'être relié",
+            "Moins de cinq devis par mois ? Un rappel dans l'agenda suffit"
+          ],
+          "features_en": [
+            "A message goes out when a quote gets no answer, then nothing more once the customer replies or signs",
+            "You read each message before it goes, or let the simplest ones leave on their own",
+            "Same condition: quoting software that accepts a connection",
+            "Fewer than five quotes a month? A reminder in your diary is enough"
+          ],
+          "cta": {
+            "label_fr": "Voir la relance automatique",
+            "label_en": "See automated follow-ups",
+            "href": "/services/sequences-de-suivi",
+            "variant": "ghost"
+          },
+          "featured": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2>Plombier, électricien, peintre : ce que la loi demande d'afficher</h2>\n<p>Si vous travaillez chez des particuliers, votre site doit afficher deux choses, et trois si vous dépannez.</p>\n<table><thead><tr><th>À écrire sur le site</th><th>Qui est concerné</th><th>La règle</th></tr></thead><tbody>\n<tr><td>Taux horaire TTC, forfaits, déplacement, devis gratuit ou payant</td><td>Dépannage, réparation et entretien : plomberie, électricité, serrurerie, peinture</td><td><a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000033935513/\" rel=\"noopener noreferrer\" target=\"_blank\">Arrêté du 24 janvier 2017</a>, articles 2 et 3</td></tr>\n<tr><td>Nom, adresse et site du médiateur de la consommation</td><td>Tout artisan qui a des clients particuliers</td><td><a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33338\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a> : jusqu'à 3 000 € d'amende en entreprise individuelle, 15 000 € en société</td></tr>\n<tr><td>Votre nom suivi de « EI » ; pour une société, sa dénomination, sa forme, son capital et son siège. Adresse, e-mail, téléphone, numéro RNE (registre national des entreprises), numéro de TVA éventuel, hébergeur</td><td>Toutes les entreprises ; « EI » pour les entrepreneurs individuels</td><td><a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37351\" rel=\"noopener noreferrer\" target=\"_blank\">Mentions obligatoires</a> d'un site professionnel</td></tr>\n</tbody></table>\n<p>Vos devis ont leurs lignes à eux. Pour un dépannage, une réparation ou un entretien : la date, le lieu, le prix et la quantité de chaque prestation. Puis le déplacement, le total TTC et la durée de validité (même arrêté, article 4).</p>\n<p>Votre métier impose une <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2034\" rel=\"noopener noreferrer\" target=\"_blank\">assurance décennale</a>, comme la plomberie ? Devis et factures <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37371\" rel=\"noopener noreferrer\" target=\"_blank\">doivent la mentionner</a>, avec l'assureur et la zone couverte ; l'attestation se joint aux deux.</p>\n<p>Vous avez déjà un site ? Notre <a href=\"/ressources/outils/grille-audit-site-internet\">grille d'audit de site internet</a> aide à trancher entre corriger et refaire. Pour un site neuf, partez du <a href=\"/ressources/guides/cahier-des-charges-site-internet\">cahier des charges de site internet</a>.</p>\n<p>Les demandes arrivent et les devis s'empilent ? La suite, c'est l'<a href=\"/secteurs/batiment\">automatisation des devis dans le bâtiment</a>.</p>",
+      "html_en": "<h2>Plumber, electrician, painter: what French law asks you to display</h2>\n<p>If you work in private homes, your website must display two things, and three if you do repairs.</p>\n<table><thead><tr><th>What the website must state</th><th>Who it concerns</th><th>The rule</th></tr></thead><tbody>\n<tr><td>Hourly rate incl. VAT, fixed fees, call-out charge, free or paid quote</td><td>Repairs and maintenance: plumbing, electricity, locksmithing, painting</td><td><a href=\"https://www.legifrance.gouv.fr/loda/id/JORFTEXT000033935513/\" rel=\"noopener noreferrer\" target=\"_blank\">Order of 24 January 2017</a>, articles 2 and 3</td></tr>\n<tr><td>Name, address and website of the consumer ombudsman</td><td>Any tradesperson with private customers</td><td><a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33338\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a>: a fine of up to €3,000 for a sole trader, €15,000 for a company</td></tr>\n<tr><td>Your name followed by “EI”; for a company, its name, legal form, share capital and registered office. Address, email, phone, RNE number (national business register), VAT number if any, hosting provider</td><td>Every business; “EI” for sole traders</td><td><a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37351\" rel=\"noopener noreferrer\" target=\"_blank\">Mandatory information</a> on a professional website</td></tr>\n</tbody></table>\n<p>Your quotes have mandatory lines of their own. For a repair or maintenance job: the date, the place, the price and quantity of each service. Then the call-out charge, the total including VAT and how long the offer holds (same order, article 4).</p>\n<p>Does your trade require <a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F2034\" rel=\"noopener noreferrer\" target=\"_blank\">ten-year liability insurance</a>, as plumbing does? Quotes and invoices <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37371\" rel=\"noopener noreferrer\" target=\"_blank\">must mention it</a>, with the insurer and the area covered; the certificate is attached to both.</p>\n<p>Already have a website? Our <a href=\"/ressources/outils/grille-audit-site-internet\">website audit grid</a> helps you decide between fixing and rebuilding. For a new one, start from the <a href=\"/ressources/guides/cahier-des-charges-site-internet\">website specification guide</a>.</p>\n<p>Requests are coming in and quotes are piling up? What comes next is <a href=\"/secteurs/batiment\">quote automation in construction</a>.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "§ Questions fréquentes",
+      "kicker_en": "§ Frequent questions",
+      "h2_fr": "Site internet d'artisan : vos questions",
+      "h2_en": "Tradesperson's website: your questions",
+      "items": [
+        {
+          "q_fr": "Ai-je besoin d'un site si le bouche-à-oreille me suffit ?",
+          "q_en": "Do I need a website if word of mouth is enough?",
+          "a_fr": "Pas tout de suite. Carnet plein et chantiers choisis, gardez votre argent et remplissez la fiche Google, elle est gratuite. Le site devient utile quand vous visez une autre commune ou d'autres travaux. Il l'est aussi quand un client à qui l'on donne votre nom vous cherche, et ne trouve rien.",
+          "a_en": "Not right away. If your diary is full and you pick your jobs, keep your money and fill in the Google profile, which is free. A website becomes useful when you aim for another town or another kind of work. The same goes when a customer who was given your name looks you up and finds nothing."
+        },
+        {
+          "q_fr": "Pourquoi payer ce prix quand on trouve des sites à 500 € ?",
+          "q_en": "Why pay this price when there are websites for €500?",
+          "a_fr": "Si vous avez le temps de monter les pages vous-même, un outil de création en ligne suffit et coûte moins cher que nous. Ici, vous payez le plan des pages, la demande de devis, la liste des lignes obligatoires, deux séries de corrections et quelqu'un à appeler. Avant de comparer deux prix, regardez ce que chacun laisse à votre charge.",
+          "a_en": "If you have time to put the pages together yourself, an online website builder is enough and costs less than we do. Here you pay for the outline of the pages, the quote request, the list of mandatory lines, two rounds of corrections and someone to call. Before comparing two prices, look at what each one leaves for you to do."
+        },
+        {
+          "q_fr": "Peut-on étaler le paiement du site ?",
+          "q_en": "Can I spread the cost of the website?",
+          "a_fr": "Oui, avec le site par abonnement : {{prix.web.waas.vitrine}} € HT par mois, sans mise de départ, hébergement, entretien et petites modifications compris. L'engagement est de 24 mois, puis vous arrêtez quand vous voulez. Payé une fois, le site ne vous coûte ensuite que l'entretien ({{prix.web.maintenance.essentielle}} € HT par mois, hébergement compris), son nom de domaine et l'abonnement à l'outil.",
+          "a_en": "Yes, with the subscription website: €{{prix.web.waas.vitrine.en}} excl. VAT a month, nothing up front, with hosting, upkeep and small changes included. The commitment is 24 months, then you stop whenever you like. Paid for once, the website then only costs you upkeep (€{{prix.web.maintenance.essentielle.en}} excl. VAT a month, hosting included), its domain name and the tool subscription."
+        },
+        {
+          "q_fr": "Faut-il le même site pour un plombier, un électricien et un maçon ?",
+          "q_en": "Do a plumber, an electrician and a bricklayer need the same website?",
+          "a_fr": "Non. Le plombier, l'électricien et le serrurier dépannent : numéro et prix de l'heure en haut de l'écran. Le peintre et le menuisier se choisissent sur photos. Le maçon et le couvreur vendent un chantier long : l'assurance, le déroulé et les références du BTP passent devant.",
+          "a_en": "No. Plumbers, electricians and locksmiths handle emergencies: number and hourly rate at the top of the screen. Painters and joiners are chosen on photos. Bricklayers and roofers sell a long job: insurance, sequence of work and building references come first."
+        },
+        {
+          "q_fr": "Combien de temps faut-il pour créer le site ?",
+          "q_en": "How long does it take to build the website?",
+          "a_fr": "Cela dépend surtout du jour où vos photos arrivent ; nous fixons le délai avec vous, à l'audit. Repère : le site d'Amploi, formulaires et CRM (le fichier clients) compris, a été livré en six semaines.",
+          "a_en": "It mostly depends on the day your photos arrive; we set the timeline with you at the audit. A reference point: the Amploi website, including forms and CRM (the customer file), was delivered in six weeks."
+        },
+        {
+          "q_fr": "Qui s'occupe du site une fois en ligne ?",
+          "q_en": "Who looks after the website once it is live?",
+          "a_fr": "Vous ajoutez vos chantiers, l'entretien couvre le reste : mises à jour, sauvegardes, sécurité, deux petites modifications et {{prix.hebergement}} € de frais d'hébergement par mois. La maintenance s'arrête quand vous voulez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables.",
+          "a_en": "You add your jobs, upkeep covers the rest: updates, backups, security, two small changes and €{{prix.hebergement}} of hosting costs a month. Maintenance stops whenever you like. Would you rather have accounts in your own name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, and we remain responsible for them."
+        },
+        {
+          "q_fr": "Et si je veux changer de prestataire ?",
+          "q_en": "What if I want to change provider?",
+          "a_fr": "Le nom de domaine et la fiche Google sont à votre nom : ils partent avec vous. Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.",
+          "a_en": "The domain name and the Google profile are in your name: they leave with you. You can take the code, change it and hand it to someone else."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "§ Audit gratuit",
+      "kicker_en": "§ Free audit",
+      "h2_fr": "Que trouve-t-on quand on tape votre métier et votre commune ?",
+      "h2_en": "What comes up when someone types your trade and your town?",
+      "subtitle_fr": "Choisissez un créneau, la recherche se fait ensemble : 45 minutes en visio, gratuites, et la réponse par écrit.",
+      "subtitle_en": "Pick a time and we run the search together: 45 minutes by video call, free, with the answer in writing.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Book the free audit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        }
+      ]
+    }
+  ]
+}

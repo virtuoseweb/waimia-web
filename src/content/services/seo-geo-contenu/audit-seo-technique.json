@@ -34,7 +34,7 @@
     },
     {
       "q": "Combien coûte un audit SEO technique ?",
-      "a": "L'audit technique n'est pas vendu seul : il ouvre le référencement continu des packs mensuels, à prix fixe et sans devis. Le pack Visibilité, à {{prix.web.pack.visibilite}} € HT par mois, part de l'audit, puis optimise 3 pages et publie 2 articles chaque mois, avec 30 mots-clés suivis dans la Search Console. Engagement de 3 mois, puis résiliable. Pour un simple suivi, la maintenance Boutique et TPE ({{prix.web.maintenance.boutique}} € HT par mois) comprend un suivi SEO mensuel. L'audit gratuit de 45 minutes dit si votre site en a besoin."
+      "a": "L'audit technique n'est pas vendu seul : il ouvre le référencement continu des packs mensuels, à prix fixe et sans devis. Le pack Visibilité, à {{prix.web.pack.visibilite}} € HT par mois, part de l'audit, puis optimise 3 pages et publie 2 articles chaque mois, avec 30 mots-clés suivis dans la Search Console. Engagement de 3 mois, puis résiliable. Pour un simple suivi, la maintenance Boutique ({{prix.web.maintenance.boutique}} € HT par mois) comprend un suivi SEO mensuel. L'audit gratuit de 45 minutes dit si votre site en a besoin."
     },
     {
       "q": "Faut-il auditer le site avant de produire du contenu ?",
@@ -60,7 +60,7 @@
     },
     {
       "q": "How much does a technical SEO audit cost?",
-      "a": "The technical audit is not sold on its own: it opens the ongoing SEO of the monthly packs, at a fixed price with no quote. The Visibility pack, at €{{prix.web.pack.visibilite.en}} excl. VAT a month, starts from the audit, then optimises 3 pages and publishes 2 articles each month, with 30 keywords tracked in Search Console. 3-month commitment, then cancellable. For simple monitoring, the Shop and Small business maintenance plan (€{{prix.web.maintenance.boutique.en}} excl. VAT a month) includes monthly SEO monitoring. The free 45-minute audit tells you whether your site needs it."
+      "a": "The technical audit is not sold on its own: it opens the ongoing SEO of the monthly packs, at a fixed price with no quote. The Visibility pack, at €{{prix.web.pack.visibilite.en}} excl. VAT a month, starts from the audit, then optimises 3 pages and publishes 2 articles each month, with 30 keywords tracked in Search Console. 3-month commitment, then cancellable. For simple monitoring, the Shop maintenance plan (€{{prix.web.maintenance.boutique.en}} excl. VAT a month) includes monthly SEO monitoring. The free 45-minute audit tells you whether your site needs it."
     },
     {
       "q": "Should the site be audited before producing content?",
@@ -504,8 +504,8 @@
           "featured": true
         },
         {
-          "name_fr": "Maintenance Boutique et TPE",
-          "name_en": "Shop and Small business maintenance",
+          "name_fr": "Maintenance Boutique",
+          "name_en": "Shop maintenance",
           "price": "{{prix.web.maintenance.boutique}} €",
           "period_fr": "par mois · HT",
           "period_en": "per month · ex VAT",
@@ -562,8 +562,8 @@
         {
           "q_fr": "Combien coûte un audit SEO technique ?",
           "q_en": "How much does a technical SEO audit cost?",
-          "a_fr": "L'audit technique n'est pas vendu seul : il ouvre le référencement continu des packs mensuels, à prix fixe et sans devis. Le pack Visibilité, à {{prix.web.pack.visibilite}} € HT par mois, part de l'audit, puis optimise 3 pages et publie 2 articles chaque mois, avec 30 mots-clés suivis dans la Search Console. Engagement de 3 mois, puis résiliable. Pour un simple suivi, la maintenance Boutique et TPE ({{prix.web.maintenance.boutique}} € HT par mois) comprend un suivi SEO mensuel. L'audit gratuit de 45 minutes dit si votre site en a besoin.",
-          "a_en": "The technical audit is not sold on its own: it opens the ongoing SEO of the monthly packs, at a fixed price with no quote. The Visibility pack, at €{{prix.web.pack.visibilite.en}} excl. VAT a month, starts from the audit, then optimises 3 pages and publishes 2 articles each month, with 30 keywords tracked in Search Console. 3-month commitment, then cancellable. For simple monitoring, the Shop and Small business maintenance plan (€{{prix.web.maintenance.boutique.en}} excl. VAT a month) includes monthly SEO monitoring. The free 45-minute audit tells you whether your site needs it."
+          "a_fr": "L'audit technique n'est pas vendu seul : il ouvre le référencement continu des packs mensuels, à prix fixe et sans devis. Le pack Visibilité, à {{prix.web.pack.visibilite}} € HT par mois, part de l'audit, puis optimise 3 pages et publie 2 articles chaque mois, avec 30 mots-clés suivis dans la Search Console. Engagement de 3 mois, puis résiliable. Pour un simple suivi, la maintenance Boutique ({{prix.web.maintenance.boutique}} € HT par mois) comprend un suivi SEO mensuel. L'audit gratuit de 45 minutes dit si votre site en a besoin.",
+          "a_en": "The technical audit is not sold on its own: it opens the ongoing SEO of the monthly packs, at a fixed price with no quote. The Visibility pack, at €{{prix.web.pack.visibilite.en}} excl. VAT a month, starts from the audit, then optimises 3 pages and publishes 2 articles each month, with 30 keywords tracked in Search Console. 3-month commitment, then cancellable. For simple monitoring, the Shop maintenance plan (€{{prix.web.maintenance.boutique.en}} excl. VAT a month) includes monthly SEO monitoring. The free 45-minute audit tells you whether your site needs it."
         },
         {
           "q_fr": "Faut-il auditer le site avant de produire du contenu ?",

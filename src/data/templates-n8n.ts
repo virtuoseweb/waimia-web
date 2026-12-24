@@ -204,7 +204,7 @@ function templateHtml(t: TemplateN8n, n: number): string {
       `<p><a href="/templates-n8n/${t.slug}.json" download>Télécharger le modèle (${t.slug}.json)</a>. Cas d'usage détaillé : <a href="${t.lie.href}">${t.lie.label}</a>.</p>`,
       `<h4>Gestion des erreurs</h4>`,
       `<p>${t.erreurs} Le principe général, avec le tri des erreurs passagères et bloquantes, est dans <a href="/blog/workflow-erreur-n8n-ia">le workflow d'erreur n8n pour les appels IA</a>.</p>`,
-      `<p>Pas le temps de l'adapter ? <a href="/services/automatisation-n8n">On l'installe pour vous</a> sur vos comptes, avec vos données.</p>`,
+      `<p>Pas le temps de l'adapter ? <a href="/services/automatisation-n8n">On l'installe pour vous</a>, avec vos données, sur votre compte n8n si vous en avez déjà un.</p>`,
     ].join(''),
   );
 }

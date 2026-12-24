@@ -56,7 +56,7 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
   href: '/services',
   lead: {
     en: 'AI development studio and process automation practice for SMEs: automations, AI agents, business applications, advisory and training.',
-    fr: "Studio de développement IA et cabinet d'automatisation des processus pour PME et ETI : automatisations, agents IA, applications métier, conseil et formation.",
+    fr: "Studio de développement IA et cabinet d'automatisation des processus pour TPE et PME : automatisations, agents IA, applications métier, conseil et formation.",
   },
   cols: [
     {
@@ -86,6 +86,7 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
       items: [
         { href: '/services/applications-internes', label: { en: 'Internal applications', fr: 'Applications internes' } },
         { href: '/services/mvp-saas', label: { en: 'SaaS MVP', fr: 'MVP SaaS' } },
+        { href: '/services/application-mobile', label: { en: 'Mobile app', fr: 'Application mobile' } },
         { href: '/services/portail-client', label: { en: 'Client portal', fr: 'Portail client' } },
         { href: '/services/back-office-sur-mesure', label: { en: 'Custom back office', fr: 'Back-office sur mesure' } },
         { href: '/services/donnees-reporting', label: { en: 'Data and reporting', fr: 'Données et reporting' } },
@@ -104,6 +105,9 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
         { href: '/services/lovable', label: { en: 'Lovable agency', fr: 'Agence Lovable' } },
         { href: '/services/sur-mesure-headless', label: { en: 'Custom website', fr: 'Site sur mesure' } },
         { href: '/services/landing-pages-tunnels', label: { en: 'Landing pages and funnels', fr: 'Landing pages et tunnels' } },
+        { href: '/services/site-internet-artisan', label: { en: 'Website for tradespeople', fr: 'Site internet pour artisan' } },
+        { href: '/services/site-internet-avocat', label: { en: 'Website for lawyers', fr: 'Site internet pour avocat' } },
+        { href: '/services/site-internet-expert-comptable', label: { en: 'Website for accountants', fr: 'Site internet pour expert-comptable' } },
         { href: '/services/seo-geo-contenu', label: { en: 'SEO and organic search agency', fr: 'Agence SEO et référencement naturel' } },
         { href: '/services/audit-seo-technique', label: { en: 'Technical SEO audit', fr: 'Audit SEO technique' } },
         { href: '/services/referencement-ia', label: { en: 'GEO agency: get cited by AI', fr: 'Agence GEO : être cité par les IA' } },
@@ -204,7 +208,6 @@ export const MM_CASES_NEW: MegaMenu = {
       items: [
         { href: '/cas-clients/brow-x-professionnel', label: { en: 'Brow.X Professionnel', fr: 'Brow.X Professionnel' } },
         { href: '/cas-clients/inbound-value', label: { en: 'Inbound Value', fr: 'Inbound Value' } },
-        { href: '/cas-clients/isabelle-diaz-naturopathe', label: { en: 'Isabelle Diaz, naturopath', fr: 'Isabelle Diaz, naturopathe' } },
         { href: '/cas-clients/les-carnets-de-montpellier', label: { en: 'Les Carnets de Montpellier', fr: 'Les Carnets de Montpellier' } },
         { href: '/cas-clients/amploi', label: { en: 'Amploi', fr: 'Amploi' } },
         { href: '/cas-clients/balzeo', label: { en: 'Balzeo', fr: 'Balzeo' } },
@@ -229,8 +232,8 @@ export const MM_TECH: MegaMenu = {
   label: { en: 'Pricing and method', fr: 'Tarifs et méthode' },
   href: '/tarifs',
   lead: {
-    en: 'Free audit, scoping sprint, pilot in production, custom rollout, ongoing support. Prices shown.',
-    fr: 'Audit gratuit, sprint de cadrage, pilote en production, déploiement sur mesure, accompagnement continu. Prix affichés.',
+    en: 'Free audit, optional scoping sprint, pilot in production, custom rollout, ongoing support. Prices shown.',
+    fr: 'Audit gratuit, sprint de cadrage facultatif, pilote en production, déploiement sur mesure, accompagnement continu. Prix affichés.',
   },
   cols: [
     {

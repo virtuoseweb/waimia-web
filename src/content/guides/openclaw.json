@@ -164,9 +164,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Recevoir le modèle de charte IA",
-        "label_en": "Get the AI policy template",
-        "href": "#charte-openclaw",
+        "label_fr": "Recevoir la grille de cadrage",
+        "label_en": "Get the scoping grid",
+        "href": "#grille-openclaw",
         "variant": "ghost"
       },
       "illustration": {
@@ -414,25 +414,11 @@
     },
     {
       "type": "lead-capture-band",
-      "lead_magnet": "charte-ia-entreprise",
+      "lead_magnet": "grille-cadrage-agent-ia",
       "background": "ink",
-      "anchor_id": "charte-openclaw",
-      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
-      "kicker_en": "§ AI policy · free PDF template",
-      "h2_fr": "Avant de brancher un agent sur vos messageries : écrivez les règles. Recevez le modèle de charte IA en PDF",
-      "h2_en": "Before plugging an agent into your messaging apps: write the rules. Get the AI policy template as a PDF",
-      "body_fr": "Un modèle de charte en neuf articles, à adapter : outils autorisés, données interdites, validation humaine. Vous recevez le PDF par e-mail.",
-      "body_en": "A nine-article policy template to adapt: approved tools, banned data, human approval. The PDF is sent by email only, as an attachment.",
-      "benefits_fr": [
-        "Le modèle complet en neuf articles, à compléter dans sa version Word avant de le faire signer",
-        "Les notes d'adaptation pour l'ajuster à votre entreprise",
-        "Envoyé par e-mail, sans inscription à une liste"
-      ],
-      "benefits_en": [
-        "The full template in nine articles, to complete in its Word version before you have it signed",
-        "Adaptation notes to fit it to your company",
-        "Sent by email, no mailing list"
-      ]
+      "anchor_id": "grille-openclaw",
+      "h2_fr": "Avant de brancher un agent sur vos messageries, écrivez ses droits : recevez la grille de cadrage",
+      "h2_en": "Before plugging an agent into your messaging apps, write its permissions: get the scoping grid"
     },
     {
       "type": "tech-when-dual",
@@ -495,8 +481,8 @@
       "kicker_en": "§ Waimia method",
       "h2_fr": "Mettre OpenClaw en service en quatre étapes",
       "h2_en": "Putting OpenClaw into service in four steps",
-      "intro_fr": "L'audit de 45 minutes est gratuit ; le sprint de cadrage est à {{prix.sprint}} € HT pour 10 heures, puis {{prix.horaire}} € HT de l'heure.",
-      "intro_en": "Waimia's recommendations, based on sources read on 24 October 2026. The 45-minute audit is free; the scoping sprint is {{prix.sprint.en}} € ex VAT for 10 hours, then {{prix.horaire}} € ex VAT per hour.",
+      "intro_fr": "L'audit de 45 minutes est gratuit ; le sprint de cadrage, facultatif, est à {{prix.sprint}} € HT pour 10 heures ; la réalisation est au prix du devis, dès {{prix.pilote}} € HT.",
+      "intro_en": "Waimia's recommendations, based on sources read on 24 October 2026. The 45-minute audit is free; the optional scoping sprint is {{prix.sprint.en}} € ex VAT for 10 hours; the build is at the price on the quote, from {{prix.pilote.en}} € ex VAT.",
       "steps": [
         {
           "title_fr": "Fixer le périmètre de confiance",
@@ -602,11 +588,11 @@
         {
           "kicker_fr": "Outil",
           "kicker_en": "Tool",
-          "title_fr": "Modèle de charte IA",
-          "title_en": "AI policy template",
-          "lead_fr": "Outils autorisés, données interdites, validation humaine, en neuf articles.",
-          "lead_en": "Approved tools, banned data, human approval, in nine articles.",
-          "href": "/ressources/outils/charte-ia-entreprise"
+          "title_fr": "Grille de cadrage d'un premier agent IA",
+          "title_en": "First AI agent scoping grid",
+          "lead_fr": "La tâche, les données, les droits, les garde-fous et la mesure, à écrire avant l'essai.",
+          "lead_en": "Task, data, permissions, guardrails and measurement, to write before the trial.",
+          "href": "/ressources/outils/grille-cadrage-agent-ia"
         }
       ]
     },
@@ -686,8 +672,8 @@
       "kicker_en": "§ Open source agents",
       "h2_fr": "Savoir si OpenClaw convient à votre usage, et ce qu'il faut durcir avant.",
       "h2_en": "Find out whether OpenClaw suits your use, and what to harden first.",
-      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
-      "subtitle_en": "A free 45-minute video audit. You leave with a written map and one or two ranked projects.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "A free 45-minute video audit. Within three business days, you receive a written map and one or two ranked projects.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

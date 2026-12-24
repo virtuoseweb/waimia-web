@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-05",
   "updatedAt": "2026-12-23",
   "category": "claude",
+  "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
   "tags": [
     "claude",
@@ -222,7 +223,7 @@
     },
     {
       "q": "Qui configure Claude dans une PME, et combien de temps faut-il ?",
-      "a": "Une équipe de quelques personnes sans connecteur sensible peut configurer Team elle-même, guide en main. Dès qu'il faut relier un CRM ou un ERP, diffuser des plugins ou écrire des règles d'usage, un accompagnement fait gagner du temps. Chez Waimia, l'audit dure 45 minutes et ne coûte rien, puis le sprint de 10 heures est à {{prix.sprint}} € HT."
+      "a": "Une équipe de quelques personnes sans connecteur sensible peut configurer Team elle-même, guide en main. Dès qu'il faut relier un CRM ou un ERP, diffuser des plugins ou écrire des règles d'usage, un accompagnement fait gagner du temps. Chez Waimia, l'audit dure 45 minutes et ne coûte rien ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit."
     }
   ],
   "faq_en": [
@@ -272,7 +273,7 @@
     },
     {
       "q": "Who sets up Claude in an SMB, and how long does it take?",
-      "a": "A small team with no sensitive connector can set up Team itself by following this guide. Once you need to connect a CRM or ERP, distribute plugins or write usage rules, outside help saves time. At Waimia: a free 45-minute audit, then a 10-hour sprint at €{{prix.sprint.en}} excl. VAT."
+      "a": "A small team with no sensitive connector can set up Team itself by following this guide. Once you need to connect a CRM or ERP, distribute plugins or write usage rules, outside help saves time. At Waimia, the 45-minute audit is free; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down."
     }
   ],
   "sections": [
@@ -323,8 +324,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
       "updatedDate": "10 décembre 2026"
@@ -1005,8 +1006,8 @@
       "kicker_en": "§ Waimia's method",
       "h2_fr": "Comment Waimia déploie Claude dans une PME",
       "h2_en": "How Waimia deploys Claude in an SMB",
-      "intro_fr": "Quatre étapes, un prix fixe pour démarrer, puis à l'heure. Le détail est sur la page intégration Claude.",
-      "intro_en": "Four steps, a fixed price to start, then hourly. Details on the Claude integration page.",
+      "intro_fr": "Quatre étapes, un prix fixe pour démarrer, puis un devis. Le détail est sur la page intégration Claude.",
+      "intro_en": "Four steps, a fixed price to start, then a quote. Details on the Claude integration page.",
       "steps": [
         {
           "title_fr": "Audit gratuit",
@@ -1021,16 +1022,16 @@
           "title_en": "Scoping sprint",
           "body_fr": "Cartographie des cas d'usage, répartition Standard et Premium, choix des connecteurs, premières règles d'usage.",
           "body_en": "Use-case map, Standard and Premium split, connector choice, first usage rules.",
-          "meta_fr": "{{prix.sprint}} € HT pour 10 heures",
-          "meta_en": "€{{prix.sprint.en}} excl. VAT for 10 hours"
+          "meta_fr": "Facultatif · {{prix.sprint}} € HT pour 10 heures",
+          "meta_en": "Optional · €{{prix.sprint.en}} excl. VAT for 10 hours"
         },
         {
           "title_fr": "Configuration et référent",
           "title_en": "Setup and internal lead",
           "body_fr": "Organisation, plafonds de crédits, connecteurs, projets de référence, plugins ; formation d'un référent interne.",
           "body_en": "Organisation, credit caps, connectors, reference projects, plugins; training of an internal lead.",
-          "meta_fr": "{{prix.horaire}} € HT de l'heure",
-          "meta_en": "€{{prix.horaire}} excl. VAT per hour"
+          "meta_fr": "Sur devis",
+          "meta_en": "On quote"
         },
         {
           "title_fr": "Mesure à 90 jours",
@@ -1163,9 +1164,9 @@
         },
         {
           "q_fr": "Qui configure Claude dans une PME, et combien de temps faut-il ?",
-          "a_fr": "Une équipe de quelques personnes sans connecteur sensible peut configurer Team elle-même, guide en main. Dès qu'il faut relier un CRM ou un ERP, diffuser des plugins ou écrire des règles d'usage, un accompagnement fait gagner du temps. Chez Waimia, l'audit dure 45 minutes et ne coûte rien, puis le sprint de 10 heures est à {{prix.sprint}} € HT.",
+          "a_fr": "Une équipe de quelques personnes sans connecteur sensible peut configurer Team elle-même, guide en main. Dès qu'il faut relier un CRM ou un ERP, diffuser des plugins ou écrire des règles d'usage, un accompagnement fait gagner du temps. Chez Waimia, l'audit dure 45 minutes et ne coûte rien ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit.",
           "q_en": "Who sets up Claude in an SMB, and how long does it take?",
-          "a_en": "A small team with no sensitive connector can set up Team itself by following this guide. Once you need to connect a CRM or ERP, distribute plugins or write usage rules, outside help saves time. At Waimia: a free 45-minute audit, then a 10-hour sprint at €{{prix.sprint.en}} excl. VAT."
+          "a_en": "A small team with no sensitive connector can set up Team itself by following this guide. Once you need to connect a CRM or ERP, distribute plugins or write usage rules, outside help saves time. At Waimia, the 45-minute audit is free; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down."
         }
       ]
     },

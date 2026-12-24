@@ -218,11 +218,11 @@ const art = (...ids: string[]): EeatLink[] => ids.map((id) => ARTICLE_LINKS[id])
 export const EEAT_PACK: EeatPack = {
   author: {
     name: 'Simon Beros',
-    role: 'Fondateur de Waimia · ingénieur IA et automatisation',
+    role: 'Fondateur de Waimia · ingénieur en systèmes IA',
     location: 'Bordeaux, France',
     profileHref: '/equipe/simon-beros',
     initials: 'SB',
-    bio: "Studio solo. Simon conçoit, câble et suit lui-même chaque mission : pas de junior qui découvre le sujet en même temps que vous, pas de pool de sous-traitants entre vous et le travail.",
+    bio: "Studio solo. Simon conçoit, câble et suit lui-même chaque mission : vous parlez à celui qui construit. S'il faut un autre savoir-faire, il fait appel à un partenaire.",
     signature: 'Conçu, câblé et tenu en production par Simon Beros · Waimia, Bordeaux.',
   },
   expertise: [

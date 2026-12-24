@@ -2,7 +2,7 @@
 // Home LIVE · données des sections rendues par SectionsRenderer
 // ─────────────────────────────────────────────────────────────────────────────
 // Refonte positionnement 2026-10 : la home dit le métier (studio de développement IA et
-// cabinet d'automatisation des processus pour PME et ETI) et présente l'offre DANS SON ORDRE :
+// cabinet d'automatisation des processus pour TPE et PME) et présente l'offre DANS SON ORDRE :
 // (1) automatisation et agents IA, (2) applications métier, (3) conseil et formation, puis
 // (4) sites web et outils commerciaux. Fusion VirtuoseWeb dans Waimia (décision de Simon du
 // 23 novembre 2026) : le web, le SEO et la publicité reviennent, en dernier onglet, l'IA reste en tête.
@@ -97,8 +97,8 @@ export const offerRail = {
           tag_en: 'Development',
           title_fr: 'Applications internes',
           title_en: 'Internal applications',
-          body_fr: 'L’application métier sur mesure, avec de l’IA là où elle sert : une interface simple, branchée à vos données et à vos automatisations. Le code est livré et hébergé chez vous.',
-          body_en: 'The custom business application, with AI where it helps: a simple interface, connected to your data and your automations. The code is delivered and hosted on your side.',
+          body_fr: 'L’application métier sur mesure, avec de l’IA là où elle sert : une interface simple, branchée à vos données et à vos automatisations. Le code vous est remis ; l’application tourne sur nos comptes, ou sur les vôtres si vous le demandez.',
+          body_en: 'The custom business application, with AI where it helps: a simple interface, connected to your data and your automations. The code is handed over; the application runs on our accounts, or on yours if you ask.',
           points_fr: ['Interface conçue avec les utilisateurs', 'Branchée aux données et aux workflows', 'Vous gardez le code'],
           points_en: ['Interface designed with its users', 'Connected to data and workflows', 'You keep the code'],
           link_label_fr: 'Voir les applications internes →',
@@ -136,10 +136,10 @@ export const offerRail = {
           tag_en: 'Advisory',
           title_fr: 'Audit et feuille de route',
           title_en: 'Audit and roadmap',
-          body_fr: 'On passe vos processus en revue et on classe un ou deux projets IA. Le sprint de cadrage, 10 heures, transforme le premier en plan chiffré, avec un premier livrable en main.',
-          body_en: `${AUDIT_PROMISE.general.short.en} The scoping sprint (10 h, 999 € ex VAT) turns the first project into a costed plan, with a first deliverable in hand.`,
-          points_fr: ['Audit IA gratuit, 45 min', 'Sprint de cadrage, 10 h', 'RGPD et AI Act regardés au cadrage'],
-          points_en: ['Free AI audit, 45 min', 'Scoping sprint, 10 h', 'GDPR and AI Act reviewed during scoping'],
+          body_fr: 'On passe vos processus en revue et on classe un ou deux projets IA. Si le périmètre du premier reste flou, un sprint de cadrage de 10 heures l’écrit et le chiffre, avec un premier résultat testé.',
+          body_en: `${AUDIT_PROMISE.general.short.en} If the scope of the first project is still unclear, a scoping sprint (10 h, 999 € ex VAT) writes it down and costs it, with a first tested result.`,
+          points_fr: ['Audit IA gratuit, 45 min', 'Sprint de cadrage facultatif, 10 h', 'RGPD et AI Act regardés avant le pilote'],
+          points_en: ['Free AI audit, 45 min', 'Optional scoping sprint, 10 h', 'GDPR and AI Act reviewed before the pilot'],
           link_label_fr: 'En savoir plus sur l’audit →',
           link_label_en: 'More about the audit →',
           link_href: '/audit-ia-pme',
@@ -150,7 +150,7 @@ export const offerRail = {
           title_fr: 'Formation IA et automatisation',
           title_en: 'AI and automation training',
           accent: 'complement',
-          body_fr: 'Vos équipes apprennent n8n, Make et Claude sur vos propres processus. Les formations passent par Akigora, organisme certifié Qualiopi, et peuvent être prises en charge par votre OPCO : on le vérifie avec vous au cadrage.',
+          body_fr: 'Vos équipes apprennent n8n, Make et Claude sur vos propres processus. Les formations passent par Akigora, organisme certifié Qualiopi, et peuvent être prises en charge par votre OPCO : on le vérifie avec vous avant tout engagement.',
           body_en: 'Train your teams in n8n, Make and Claude from your own processes. Training delivered through Akigora, a Qualiopi-certified body. Funding possible depending on your situation.',
           points_fr: ['Ateliers sur vos cas réels', 'Programme défini après l’audit', 'Référent IA accompagné en interne'],
           points_en: ['Workshops on your real cases', 'Programme defined after the audit', 'In-house AI lead supported'],

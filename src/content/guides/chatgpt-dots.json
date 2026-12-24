@@ -249,9 +249,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Recevoir la charte IA en PDF",
-        "label_en": "Get the AI policy template",
-        "href": "#charte-chatgpt-dots",
+        "label_fr": "Recevoir la grille de cadrage",
+        "label_en": "Get the scoping grid",
+        "href": "#grille-chatgpt-dots",
         "variant": "ghost"
       },
       "illustration": {
@@ -266,8 +266,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "24 octobre 2026",
       "updatedDate": "23 décembre 2026"
@@ -633,30 +633,16 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Construire un équivalent sur vos outils</h2><p>Si dots n'est pas ouvert à votre offre, ou si vous préférez garder la main sur l'hébergement et les accès, l'idée reste bonne : un agent qui suit un objectif dans la durée, branché à vos outils, qui vous sollicite au bon moment. Elle se construit autrement.</p><p>Sur les modèles d'OpenAI, par API, le service <a href=\"/services/integration-chatgpt-openai\">intégration ChatGPT et OpenAI aux outils métier</a> branche les modèles à vos outils, avec des règles que vous écrivez : ce que l'agent lit, ce qu'il prépare, ce qu'il soumet à validation. Pour situer l'API d'OpenAI face à celle d'Anthropic, lisez le comparatif <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform ou OpenAI Platform</a>.</p><p>Notre préférence va à un agent par mission, tel que nous le construisons sur la page <a href=\"/services/agents-ia\">agents IA pour entreprise</a> : tri des demandes, relances, reporting, chacun avec une validation humaine sur ce qui engage l'entreprise et un journal de chaque action. Le modèle est choisi selon la tâche (Claude par défaut, OpenAI ou Mistral), l'orchestration peut passer par n8n, les connexions par MCP. Vos agents, vos accès et la documentation restent à vous.</p><p>Pour garder l'agent chez vous, deux logiciels libres sous licence MIT reviennent souvent : <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a>, de Nous Research, et <a href=\"/ressources/guides/openclaw\">OpenClaw</a>. Aucun des deux n'est clé en main : bac à sable, secrets, droits, journal et mises à jour sont à prendre en charge. C'est l'objet de notre offre <a href=\"/services/agents-ia#agents-open-source\">agents IA sur des outils ouverts</a>. Le billet <a href=\"/blog/agents-ia-toujours-actifs-pme\">agents IA toujours actifs : propriétaire ou open source</a> aide à trancher.</p><p>Pour décider quelles missions confier à un agent, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> dure 45 minutes, en visio, sans engagement : vous repartez avec une cartographie écrite et un ou deux chantiers classés.</p>",
-      "html_en": "<h2>Building an equivalent on your tools</h2><p>If dots is not open to your plan, or if you prefer to keep control of hosting and access, the idea still holds: an agent that pursues a goal over time, wired to your tools, that asks for you at the right moment. It can be built another way.</p><p><strong>On OpenAI models, through the API.</strong> The <a href=\"/services/integration-chatgpt-openai\">ChatGPT and OpenAI integration for business tools</a> service connects OpenAI models to your tools, with rules you write: what the agent reads, what it prepares, what it submits for approval. To place OpenAI's API against Anthropic's, see the <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform or OpenAI Platform</a> comparison.</p><p><strong>One agent per mission.</strong> This is what Waimia builds, as described on the <a href=\"/services/agents-ia\">AI agents for business</a> page: request triage, follow-ups, reporting, each with human approval on anything that binds the company and a log of every action. The model is chosen per task (Claude by default, OpenAI or Mistral), orchestration can go through n8n, connections through MCP. Your agents, your access and the documentation stay yours.</p><p><strong>On an open engine.</strong> To keep the agent on your side, two free MIT-licensed programs come up often: <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a>, by Nous Research, and <a href=\"/ressources/guides/openclaw\">OpenClaw</a>. Neither is turnkey: sandbox, secrets, permissions, logging and updates have to be handled. That is the purpose of our <a href=\"/services/agents-ia#agents-open-source\">AI agents on open tools</a> offer. The post <a href=\"/blog/agents-ia-toujours-actifs-pme\">always-on AI agents: proprietary or open source</a> helps decide.</p><p>Not sure where to start? The <a href=\"/audit-ia-pme\">free AI audit</a> lasts 45 minutes, by video, with no commitment. You leave with a written map and one or two ranked projects.</p>"
+      "html_fr": "<h2>Construire un équivalent sur vos outils</h2><p>Si dots n'est pas ouvert à votre offre, ou si vous préférez garder la main sur l'hébergement et les accès, l'idée reste bonne : un agent qui suit un objectif dans la durée, branché à vos outils, qui vous sollicite au bon moment. Elle se construit autrement.</p><p>Sur les modèles d'OpenAI, par API, le service <a href=\"/services/integration-chatgpt-openai\">intégration ChatGPT et OpenAI aux outils métier</a> branche les modèles à vos outils, avec des règles que vous écrivez : ce que l'agent lit, ce qu'il prépare, ce qu'il soumet à validation. Pour situer l'API d'OpenAI face à celle d'Anthropic, lisez le comparatif <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform ou OpenAI Platform</a>.</p><p>Notre préférence va à un agent par mission, tel que nous le construisons sur la page <a href=\"/services/agents-ia\">agents IA pour entreprise</a> : tri des demandes, relances, reporting, chacun avec une validation humaine sur ce qui engage l'entreprise et un journal de chaque action. Le modèle est choisi selon la tâche (Claude par défaut, OpenAI ou Mistral), l'orchestration peut passer par n8n, les connexions par MCP. Vos agents, vos accès et la documentation restent à vous.</p><p>Pour garder l'agent chez vous, deux logiciels libres sous licence MIT reviennent souvent : <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a>, de Nous Research, et <a href=\"/ressources/guides/openclaw\">OpenClaw</a>. Aucun des deux n'est clé en main : bac à sable, secrets, droits, journal et mises à jour sont à prendre en charge. C'est l'objet de notre offre <a href=\"/services/agents-ia#agents-open-source\">agents IA sur des outils ouverts</a>. Le billet <a href=\"/blog/agents-ia-toujours-actifs-pme\">agents IA toujours actifs : propriétaire ou open source</a> aide à trancher.</p><p>Pour décider quelles missions confier à un agent, l'<a href=\"/audit-ia-pme\">audit IA gratuit</a> dure 45 minutes, en visio, sans engagement : vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.</p>",
+      "html_en": "<h2>Building an equivalent on your tools</h2><p>If dots is not open to your plan, or if you prefer to keep control of hosting and access, the idea still holds: an agent that pursues a goal over time, wired to your tools, that asks for you at the right moment. It can be built another way.</p><p><strong>On OpenAI models, through the API.</strong> The <a href=\"/services/integration-chatgpt-openai\">ChatGPT and OpenAI integration for business tools</a> service connects OpenAI models to your tools, with rules you write: what the agent reads, what it prepares, what it submits for approval. To place OpenAI's API against Anthropic's, see the <a href=\"/ressources/comparatifs/claude-platform-vs-openai-platform\">Claude Platform or OpenAI Platform</a> comparison.</p><p><strong>One agent per mission.</strong> This is what Waimia builds, as described on the <a href=\"/services/agents-ia\">AI agents for business</a> page: request triage, follow-ups, reporting, each with human approval on anything that binds the company and a log of every action. The model is chosen per task (Claude by default, OpenAI or Mistral), orchestration can go through n8n, connections through MCP. Your agents, your access and the documentation stay yours.</p><p><strong>On an open engine.</strong> To keep the agent on your side, two free MIT-licensed programs come up often: <a href=\"/ressources/guides/hermes-agent\">Hermes Agent</a>, by Nous Research, and <a href=\"/ressources/guides/openclaw\">OpenClaw</a>. Neither is turnkey: sandbox, secrets, permissions, logging and updates have to be handled. That is the purpose of our <a href=\"/services/agents-ia#agents-open-source\">AI agents on open tools</a> offer. The post <a href=\"/blog/agents-ia-toujours-actifs-pme\">always-on AI agents: proprietary or open source</a> helps decide.</p><p>Not sure where to start? The <a href=\"/audit-ia-pme\">free AI audit</a> lasts 45 minutes, by video, with no commitment. Within three business days, you receive a written map and one or two ranked projects.</p>"
     },
     {
       "type": "lead-capture-band",
-      "lead_magnet": "charte-ia-entreprise",
+      "lead_magnet": "grille-cadrage-agent-ia",
       "background": "ink",
-      "anchor_id": "charte-chatgpt-dots",
-      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
-      "kicker_en": "§ AI policy · free PDF template",
-      "h2_fr": "Écrivez ce que l'agent peut faire seul avant de lui confier une mission : recevez le modèle de charte IA en PDF",
-      "h2_en": "Before handing a mission to an always-on agent: write what it may do alone. Get the AI policy template as a PDF",
-      "body_fr": "Un modèle de charte en neuf articles, à adapter : outils autorisés, données interdites, validation humaine. Vous recevez le PDF par e-mail.",
-      "body_en": "A nine-article policy template to adapt: approved tools, banned data, human approval. The PDF is sent by email only, as an attachment.",
-      "benefits_fr": [
-        "Le modèle complet en neuf articles, à compléter dans sa version Word avant de le faire signer",
-        "Les notes d'adaptation pour l'ajuster à votre entreprise",
-        "Envoyé par e-mail, sans inscription à une liste"
-      ],
-      "benefits_en": [
-        "The full template in nine articles, to complete in its Word version before you have it signed",
-        "Adaptation notes to fit it to your company",
-        "Sent by email, no mailing list"
-      ]
+      "anchor_id": "grille-chatgpt-dots",
+      "h2_fr": "Écrivez ce que l'agent peut faire seul avant de lui confier une mission : recevez la grille de cadrage",
+      "h2_en": "Write what the agent may do alone before handing it a mission: get the scoping grid"
     },
     {
       "type": "process-steps",
@@ -665,8 +651,8 @@
       "kicker_en": "§ Waimia method",
       "h2_fr": "Tester un agent toujours actif sans risque, en quatre étapes",
       "h2_en": "Testing an always-on agent safely, in four steps",
-      "intro_fr": "Cette méthode vaut pour un dot comme pour tout agent qui travaille en continu. Pour être accompagné : audit gratuit de 45 minutes, puis sprint de cadrage à {{prix.sprint}} € HT pour 10 heures et {{prix.horaire}} € HT de l'heure ensuite.",
-      "intro_en": "Waimia's recommendations, valid for a dot as for any agent that works continuously. For support: a free 45-minute audit, then a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours and €{{prix.horaire}} excl. VAT per hour afterwards.",
+      "intro_fr": "Cette méthode vaut pour un dot comme pour tout agent qui travaille en continu. Pour être accompagné : audit gratuit de 45 minutes, puis réalisation au prix du devis, dès {{prix.pilote}} € HT ; un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, sert quand le périmètre reste flou.",
+      "intro_en": "Waimia's recommendations, valid for a dot as for any agent that works continuously. For support: a free 45-minute audit, then the build at the price on the quote, from €{{prix.pilote.en}} excl. VAT; a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT helps when the scope is still unclear.",
       "steps": [
         {
           "title_fr": "Un compte dédié",
@@ -854,8 +840,8 @@
       "kicker_en": "§ AI agents for SMBs",
       "h2_fr": "Un agent qui suit vos dossiers, avec des règles que vous écrivez.",
       "h2_en": "An agent that follows your files, with rules you write.",
-      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
-      "subtitle_en": "Free 45-minute video audit. You leave with a written map and one or two ranked projects.",
+      "subtitle_fr": "Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "Free 45-minute video audit. Within three business days, you receive a written map and one or two ranked projects.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

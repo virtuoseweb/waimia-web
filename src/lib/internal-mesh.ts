@@ -58,7 +58,6 @@ export const REINFORCED_PAGES: ReadonlySet<string> = new Set([
   '/formations/automatisation',
   '/cas-usages/centraliser-donnees',
   '/cas-clients/amploi',
-  '/cas-clients/isabelle-diaz-naturopathe',
   '/cas-clients/les-carnets-de-montpellier',
   '/equipe/simon-beros',
   '/blog/forward-deployed-engineer',
@@ -303,13 +302,14 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/comparatifs/mistral-vs-claude-pme': { label_fr: 'Mistral AI ou Claude pour une PME', label_en: 'Mistral AI or Claude for an SMB', kind: 'comparatif', topics: ['claude', 'conformite'] },
   '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme': { label_fr: 'ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir', label_en: 'ChatGPT, Claude, Gemini or Perplexity: which AI to choose', kind: 'comparatif', topics: ['claude', 'conseil'] },
   '/ressources/comparatifs/claude-platform-vs-openai-platform': { label_fr: 'Claude Platform ou OpenAI Platform', label_en: 'Claude Platform or OpenAI Platform', kind: 'comparatif', topics: ['claude', 'agents'] },
-  '/cas-clients/isabelle-diaz-naturopathe': { label_fr: 'Cas client : Isabelle Diaz', label_en: 'Case: Isabelle Diaz', kind: 'cas-client', topics: ['agents', 'acquisition'] },
+  '/cas-clients/createca': { label_fr: 'Cas client : Createca', label_en: 'Case: Createca', kind: 'cas-client', topics: ['web', 'agents'] },
   '/ressources/comparatifs/claude-code-vs-codex-vs-vibe': { label_fr: 'Claude Code, Codex ou Mistral Vibe', label_en: 'Claude Code, Codex or Mistral Vibe', kind: 'comparatif', topics: ['claude', 'applications'] },
   '/ressources/comparatifs/claude-code-vs-cursor': { label_fr: 'Claude Code ou Cursor', label_en: 'Claude Code or Cursor', kind: 'comparatif', topics: ['claude', 'applications'] },
 
   // ── Applications métier et données ──
   '/services/applications-internes': { label_fr: 'Application métier sur mesure', label_en: 'Custom business application', kind: 'service', topics: ['applications'] },
   '/services/mvp-saas': { label_fr: 'Développement de MVP SaaS', label_en: 'SaaS MVP development', kind: 'service', topics: ['applications'] },
+  '/services/application-mobile': { label_fr: "Développement d'application mobile", label_en: 'Mobile app development', kind: 'service', topics: ['applications'] },
   '/services/portail-client': { label_fr: 'Portail client sur mesure', label_en: 'Custom client portal', kind: 'service', topics: ['applications'] },
   '/services/back-office-sur-mesure': { label_fr: 'Back-office sur mesure', label_en: 'Custom back office', kind: 'service', topics: ['applications'] },
   '/services/developpement-sur-mesure': { label_fr: "Développement de logiciel sur mesure", label_en: "Custom software development", kind: 'service', topics: ['applications'] },
@@ -332,7 +332,7 @@ const PAGES: Record<string, PageDef> = {
   // ── Commercial : prospection, CRM, suivi ──
   '/blog/cnil-email-professionnel-devine-prospection': { label_fr: "E-mail pro deviné : ce que la CNIL autorise", label_en: 'Guessed work emails: what the CNIL allows', kind: 'article', topics: ['commercial', 'conformite'] },
   '/services/systeme-commercial': { label_fr: 'Système commercial', label_en: 'Sales system', kind: 'service', topics: ['commercial'] },
-  '/services/ia-marketing': { label_fr: "IA marketing pour PME", label_en: "AI marketing for SMBs", kind: 'service', topics: ['acquisition'] },
+  '/services/ia-marketing': { label_fr: "Agence IA marketing", label_en: "AI marketing agency", kind: 'service', topics: ['acquisition'] },
   '/services/prospection-automatisee': { label_fr: 'Prospection automatisée', label_en: 'Automated prospecting', kind: 'service', topics: ['commercial'] },
   '/services/prospection-linkedin': { label_fr: 'Prospection LinkedIn B2B', label_en: 'B2B LinkedIn prospecting', kind: 'service', topics: ['commercial'] },
   '/services/social-selling-ia': { label_fr: "Social selling avec l'IA", label_en: 'Social selling with AI', kind: 'service', topics: ['commercial'] },
@@ -400,6 +400,9 @@ const PAGES: Record<string, PageDef> = {
   '/services/shopify': { label_fr: 'Agence Shopify', label_en: 'Shopify agency', kind: 'service', topics: ['web'] },
   '/services/lovable': { label_fr: 'Agence Lovable', label_en: 'Lovable agency', kind: 'service', topics: ['web'] },
   '/services/sur-mesure-headless': { label_fr: 'Site sur mesure : Astro et CMS headless', label_en: 'Custom website: Astro and headless CMS', kind: 'service', topics: ['web'] },
+  '/services/site-internet-artisan': { label_fr: 'Création de site internet pour artisan', label_en: 'Website design for tradespeople', kind: 'service', topics: ['web'] },
+  '/services/site-internet-avocat': { label_fr: 'Création de site internet pour avocat', label_en: 'Website design for lawyers', kind: 'service', topics: ['web'] },
+  '/services/site-internet-expert-comptable': { label_fr: 'Création de site internet pour expert-comptable', label_en: 'Website design for accountants', kind: 'service', topics: ['web'] },
   '/services/landing-pages-tunnels': { label_fr: 'Landing pages et tunnels', label_en: 'Landing pages and funnels', kind: 'service', topics: ['web'] },
   '/ressources/exemples-landing-pages': { label_fr: 'Landing page exemple : six pages réelles analysées', label_en: 'Landing page examples: six real pages analysed', kind: 'guide', topics: ['web'] },
   '/secteurs/agence': { label_fr: 'Site web et IA pour les agences', label_en: 'Website and AI for agencies', kind: 'secteur', topics: ['web'], emit: false },
@@ -615,7 +618,7 @@ function buildGraph(root: string): Graph {
   // Un cas client ne lie pas un autre cas client depuis ce bloc : le gabarit pose déjà la
   // bande « Autres cas » juste au-dessus (sinon les deux blocs listent les mêmes pages).
   // Un cas client n'est jamais proposé depuis une page d'implantation : elle ne
-  // partage avec lui qu'un thème très large (`acquisition`), d'où un cas de naturopathe sur
+  // partage avec lui qu'un thème très large (`acquisition`), d'où un cas sans rapport sur
   // la page de Lille ou de Dijon. Mieux vaut ne rien proposer qu'un cas hors sujet.
   const allowed = (from: string, to: string) =>
     !(PAGES[from].kind === 'cas-client' && PAGES[to].kind === 'cas-client') &&
@@ -759,6 +762,9 @@ const HUB_GROUPS: Record<string, Array<{ label_fr: string; label_en: string; hre
         '/services/lovable',
         '/services/sur-mesure-headless',
         '/services/landing-pages-tunnels',
+        '/services/site-internet-artisan',
+        '/services/site-internet-avocat',
+        '/services/site-internet-expert-comptable',
       ],
     },
     {
@@ -881,7 +887,7 @@ export const PILLAR_GROUPS: Record<string, PillarGroup[]> = {
     { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/prototypes-internes', '/cas-clients/waimia-os'] },
   ],
   [S + 'applications-internes']: [
-    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'mvp-saas', S + 'portail-client', S + 'back-office-sur-mesure'] },
+    { label_fr: 'Réalisations', label_en: 'What we build', hrefs: [S + 'mvp-saas', S + 'application-mobile', S + 'portail-client', S + 'back-office-sur-mesure'] },
     { label_fr: 'À lire avant de décider', label_en: 'Read before deciding', hrefs: [B + 'application-metier-exemples-pme', B + 'applications-internes-build-vs-buy-pme', G + 'refonte-logiciel-metier'] },
     { label_fr: 'Preuves', label_en: 'Proof', hrefs: ['/cas-clients/prototypes-internes'] },
   ],
@@ -1150,9 +1156,9 @@ export const TUNNEL_SERVICE_CALL: Record<Topic, { fr: string; label_fr: string; 
     label_en: 'See our website approach',
   },
   applications: {
-    fr: "Quand un tableur fait tourner l'entreprise, la panne n'est qu'une question de temps. Nous construisons l'application qui le remplace, dans un dépôt à votre nom, avec sa documentation.",
+    fr: "Quand un tableur fait tourner l'entreprise, la panne n'est qu'une question de temps. Nous construisons l'application qui le remplace, et nous vous remettons le code avec sa documentation.",
     label_fr: 'Voir les applications internes',
-    en: 'When a spreadsheet runs the company, the failure is only a matter of time. We build the app that replaces it, in a repository in your name, with its documentation.',
+    en: 'When a spreadsheet runs the company, the failure is only a matter of time. We build the app that replaces it, and we hand over the code with its documentation.',
     label_en: 'See internal apps',
   },
   commercial: {
@@ -1352,7 +1358,8 @@ const SECTEUR_CASE: Record<string, string> = {
   'liberal-independant': '/cas-clients/les-carnets-de-montpellier',
   'services-b2b': '/cas-clients/amploi',
   'startup-logiciel': '/cas-clients/amploi',
-  therapeutes: '/cas-clients/isabelle-diaz-naturopathe',
+  // Createca : centre d'art-thérapie, le cas publié le plus proche du métier.
+  therapeutes: '/cas-clients/createca',
 };
 
 /**

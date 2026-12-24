@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-15",
   "updatedAt": "2026-12-23",
   "category": "claude",
+  "lead_magnet": "guide-achat-claude-pme",
   "cluster": "claude",
   "tags": [
     "claude",
@@ -204,8 +205,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "23 décembre 2026"
@@ -529,8 +530,8 @@
       "kicker_en": "§ Waimia's method",
       "h2_fr": "Comment sortir des comptes gratuits avec Waimia ?",
       "h2_en": "How do you move off free accounts with Waimia?",
-      "intro_fr": "Quatre étapes : la première est gratuite, la deuxième à prix fixe, le reste se facture à l'heure.",
-      "intro_en": "Four steps, a fixed price to start, then hourly. Details on the Claude integration page.",
+      "intro_fr": "Quatre étapes : la première est gratuite, la deuxième facultative et à prix fixe, la suite au prix du devis.",
+      "intro_en": "Four steps: the first is free, the second optional and fixed-price, the rest on quote. Details on the Claude integration page.",
       "steps": [
         {
           "title_fr": "Audit gratuit",
@@ -545,16 +546,16 @@
           "title_en": "Scoping sprint",
           "body_fr": "Règle d'usage écrite : ce qui peut passer dans Claude, ce qui ne passe jamais. Choix de l'offre et du nombre de sièges.",
           "body_en": "A written usage rule: what may go into Claude, what never does. Choice of plan and number of seats.",
-          "meta_fr": "{{prix.sprint}} € HT pour 10 heures",
-          "meta_en": "€{{prix.sprint.en}} excl. VAT for 10 hours"
+          "meta_fr": "Facultatif · {{prix.sprint}} € HT pour 10 heures",
+          "meta_en": "Optional · €{{prix.sprint.en}} excl. VAT for 10 hours"
         },
         {
           "title_fr": "Configuration et formation",
           "title_en": "Setup and training",
           "body_fr": "Nous ouvrons l'organisation Team, réglons l'administration, posons les projets de référence et formons un référent interne.",
           "body_en": "Team organisation, administration, reference projects, and training of an internal lead.",
-          "meta_fr": "{{prix.horaire}} € HT de l'heure",
-          "meta_en": "€{{prix.horaire}} excl. VAT per hour"
+          "meta_fr": "Sur devis",
+          "meta_en": "On quote"
         },
         {
           "title_fr": "Mesure à 90 jours",

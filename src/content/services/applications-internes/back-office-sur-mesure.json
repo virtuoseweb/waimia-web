@@ -50,7 +50,7 @@
     },
     {
       "q": "À qui appartient le code du back-office ?",
-      "a": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'outil sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
+      "a": "Le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à un autre développeur. Par défaut, l'outil et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.maintenance.p1}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
     }
   ],
   "faq_en": [
@@ -80,7 +80,7 @@
     },
     {
       "q": "Who owns the back-office code?",
-      "a": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the tool over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
+      "a": "The code is handed over with its documentation: you can change it or give it to another developer. By default, the tool and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from {{prix.maintenance.p1}} € excl. VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
     }
   ],
   "sections": [
@@ -154,9 +154,9 @@
           "emphasis": false
         },
         {
-          "value": "À votre nom",
-          "label_fr": "code, base de données et hébergement remis",
-          "label_en": "code, database and hosting handed over",
+          "value": "Transférable",
+          "label_fr": "le code vous est remis : vous pouvez le modifier ou le confier à quelqu'un d'autre",
+          "label_en": "the code is handed over: you can change it or give it to someone else",
           "emphasis": false
         }
       ]
@@ -226,7 +226,7 @@
         }
       ],
       "html_fr": "<h2>Ce qu'il remplace</h2>\n<p>Tableurs et e-mails tiennent un process tant qu'une seule personne le porte. Dès que l'équipe grandit, quatre habitudes coûtent cher : la ressaisie d'une même information dans deux ou trois outils, la validation qui se perd dans les e-mails, le chiffre de pilotage reconstruit à la main avant chaque réunion, l'outil que seule une personne comprend. Un back-office les retire, dans cet ordre. Des cas concrets figurent dans nos <a href=\"/blog/application-metier-exemples-pme\">exemples d'applications métier</a> en PME. Pour passer d'un classeur à une application, lisez <a href=\"/blog/remplacer-excel-par-une-application\">comment remplacer Excel par une application</a>.</p>\n<h2>Ce que nous construisons</h2>\n<p>Des formulaires qui contrôlent la saisie : champs obligatoires, valeurs possibles, pièces jointes. Des circuits de validation où chaque étape a un état et un responsable. Des tableaux de pilotage tournés vers l'action : ce qui attend, ce qui traîne, ce qui se valide aujourd'hui. Un historique de chaque modification. Ce sont des écrans de travail, pas du reporting de direction ; pour les indicateurs consolidés, lisez notre page sur le <a href=\"/services/donnees-reporting\">tableau de bord automatisé</a>.</p>\n<h2>D'abord vérifier qu'un outil du marché ne suffit pas</h2>\n<p>Je commence toujours par là. Un tableur partagé bien tenu, un outil de formulaires, un gestionnaire de tâches ou les modules de votre ERP ou de votre CRM couvrent beaucoup de besoins. S'ils font le travail sans contournement, achetez-les : c'est moins cher, et nous vous le dirons à l'audit. Le sur mesure se justifie quand le circuit est propre à votre métier, ou quand vous contournez l'outil tous les jours. Pour trancher, notre article <a href=\"/blog/applications-internes-build-vs-buy-pme\">développer ou acheter son outil interne</a> donne la grille, et le guide sur la <a href=\"/ressources/guides/refonte-logiciel-metier\">refonte d'un logiciel métier</a> aide à décider s'il faut garder, réécrire ou remplacer l'existant. Si le besoin se réduit à faire circuler des données entre deux outils, une <a href=\"/services/automatisations\">automatisation</a> coûte moins cher. Si c'est l'ERP ou le CRM lui-même qui ne suit plus, voyez l'<a href=\"/services/erp-crm-sur-mesure\">ERP et CRM sur mesure</a>.</p>\n<h2>Une déclinaison de l'application métier</h2>\n<p>Le back-office est une déclinaison du <a href=\"/services/applications-internes\">logiciel sur mesure et de l'application métier</a>, avec les mêmes règles de remise et de reprise. Il se tourne vers votre équipe. Vos clients ont besoin d'un <a href=\"/services/portail-client\">portail client</a> ; un marché, d'un <a href=\"/services/mvp-saas\">MVP SaaS</a>. Pour un logiciel plus large, voyez notre <a href=\"/services/developpement-sur-mesure\">développement de logiciel sur mesure</a>.</p>",
-      "html_en": "<h2>What it replaces</h2>\n<p>Three habits, in the order they cost most: retyping the same information into two or three tools; approval by email, where nobody knows which stage things are at; the management figure rebuilt by hand before every meeting. To move from a workbook to an application, read <a href=\"/blog/remplacer-excel-par-une-application\">how to replace Excel with an application</a>.</p>\n<h2>What we build</h2>\n<p>Forms that control entry: mandatory fields, allowed values, attachments. Approval flows with a status and an owner at each stage. Operations screens: what is pending, late, to approve today. A history of every change. These are working screens, not management reporting: for consolidated indicators, see the <a href=\"/services/donnees-reporting\">automated dashboard</a>.</p>\n<h2>First check that an off-the-shelf tool is not enough</h2>\n<p>Many back-office needs are covered by an off-the-shelf tool: a well-kept shared spreadsheet, a forms tool, a task manager, the modules of your ERP or CRM. If one of them does the job without workarounds, take it. Bespoke is justified when the flow is specific to your trade, or when you work around the tool every day. The method is detailed in <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy your internal tool</a>. And if the need boils down to moving data between two tools, an <a href=\"/services/automatisations\">automation</a> costs less. If the ERP or the CRM itself no longer keeps up, see the <a href=\"/services/erp-crm-sur-mesure\">custom ERP and CRM</a>.</p>\n<h2>A variant of the business application</h2>\n<p>The back office follows the same rules as the <a href=\"/services/applications-internes\">bespoke software and business application</a>: code, database and hosting in your name, handover documentation. Its particularity is to face your team, not your customers (see the <a href=\"/services/portail-client\">client portal</a>) nor a market (see the <a href=\"/services/mvp-saas\">SaaS MVP</a>). For wider software, see our <a href=\"/services/developpement-sur-mesure\">custom software development</a>.</p>"
+      "html_en": "<h2>What it replaces</h2>\n<p>Three habits, in the order they cost most: retyping the same information into two or three tools; approval by email, where nobody knows which stage things are at; the management figure rebuilt by hand before every meeting. To move from a workbook to an application, read <a href=\"/blog/remplacer-excel-par-une-application\">how to replace Excel with an application</a>.</p>\n<h2>What we build</h2>\n<p>Forms that control entry: mandatory fields, allowed values, attachments. Approval flows with a status and an owner at each stage. Operations screens: what is pending, late, to approve today. A history of every change. These are working screens, not management reporting: for consolidated indicators, see the <a href=\"/services/donnees-reporting\">automated dashboard</a>.</p>\n<h2>First check that an off-the-shelf tool is not enough</h2>\n<p>Many back-office needs are covered by an off-the-shelf tool: a well-kept shared spreadsheet, a forms tool, a task manager, the modules of your ERP or CRM. If one of them does the job without workarounds, take it. Bespoke is justified when the flow is specific to your trade, or when you work around the tool every day. The method is detailed in <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy your internal tool</a>. And if the need boils down to moving data between two tools, an <a href=\"/services/automatisations\">automation</a> costs less. If the ERP or the CRM itself no longer keeps up, see the <a href=\"/services/erp-crm-sur-mesure\">custom ERP and CRM</a>.</p>\n<h2>A variant of the business application</h2>\n<p>The back office follows the same rules as the <a href=\"/services/applications-internes\">bespoke software and business application</a>, handover and takeover included. Its particularity is to face your team, not your customers (see the <a href=\"/services/portail-client\">client portal</a>) nor a market (see the <a href=\"/services/mvp-saas\">SaaS MVP</a>). For wider software, see our <a href=\"/services/developpement-sur-mesure\">custom software development</a>.</p>"
     },
     {
       "type": "pain-severity-list",
@@ -317,8 +317,8 @@
         {
           "title_fr": "Passation",
           "title_en": "Handover",
-          "sub_fr": "Code, base, hébergement et documentation remis",
-          "sub_en": "Code, database, hosting and documentation handed over"
+          "sub_fr": "Code et documentation remis, hébergement en place",
+          "sub_en": "Code and documentation handed over, hosting in place"
         }
       ]
     },
@@ -329,8 +329,8 @@
       "kicker_en": "§ Deliverables",
       "title_fr": "Ce que vous récupérez",
       "title_en": "What you get",
-      "lead_fr": "L'outil est à votre nom, avec sa documentation : un autre développeur peut le reprendre.",
-      "lead_en": "The tool is in your name, with its documentation: another developer can take it over.",
+      "lead_fr": "Le code vous est remis avec sa documentation : un autre développeur peut reprendre l'outil.",
+      "lead_en": "The code is handed over with its documentation: another developer can take the tool over.",
       "items": [
         {
           "title_fr": "Les formulaires de saisie",
@@ -375,8 +375,8 @@
         {
           "title_fr": "Code, base et hébergement",
           "title_en": "Code, database and hosting",
-          "body_fr": "Dépôt à votre nom, base de données et hébergement sur vos comptes, documentation de reprise.",
-          "body_en": "Repository in your name, database and hosting on your accounts, handover documentation.",
+          "body_fr": "Le code et sa documentation de reprise vous sont remis. L'outil et sa base tournent sur nos comptes, ou sur les vôtres si vous le demandez.",
+          "body_en": "The code and its handover documentation are delivered to you. The tool and its database run on our accounts, or on yours if you ask.",
           "format_fr": "CODE",
           "format_en": "CODE"
         }
@@ -445,8 +445,8 @@
       "kicker_en": "§ The range",
       "h2_fr": "Combien coûte un back-office sur mesure",
       "h2_en": "How much does a bespoke back office cost",
-      "lede_fr": "Quatre paliers, du premier écran au socle complet. Nous partons d'un cadrage et livrons un outil en production, avec ses formulaires, ses validations et son historique. Les évolutions se facturent à l'heure, en sprints.",
-      "lede_en": "Four tiers by scope. We start from scoping and ship a tool in production, with its forms, approvals and history. Changes are billed hourly, in sprints.",
+      "lede_fr": "Quatre paliers, du premier écran au socle complet. Nous partons de votre besoin, écrit avec vous, et livrons un outil en production, avec ses formulaires, ses validations et son historique. Les évolutions se facturent à l'heure, en sprints.",
+      "lede_en": "Four tiers by scope. We start from your needs, written down with you, and ship a tool in production, with its forms, approvals and history. Changes are billed hourly, in sprints.",
       "tiers": [
         {
           "name_fr": "Premier écran",
@@ -458,17 +458,17 @@
             "Pour une ressaisie qui vous bloque : le formulaire ou l'écran qui la supprime, en production",
             "Une base de données propre à la place du tableur",
             "Accès par rôle, historique et sauvegardes",
-            "Code livré et hébergé chez vous"
+            "Code remis, que vous pouvez confier à quelqu'un d'autre"
           ],
           "features_en": [
             "The form or screen that costs the most retyping, in production",
             "A clean database in place of the spreadsheet",
             "Role-based access, history and backups",
-            "Code delivered and hosted on your side"
+            "Code handed over, which you can give to someone else"
           ],
           "cta": {
-            "label_fr": "Cadrer un premier écran →",
-            "label_en": "Scope a first screen →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=back-office-sur-mesure&intent=premier-ecran",
             "variant": "ghost"
           }
@@ -518,8 +518,8 @@
             "Dashboard of tool usage"
           ],
           "cta": {
-            "label_fr": "Cadrer plusieurs process →",
-            "label_en": "Scope several processes →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=back-office-sur-mesure&intent=plusieurs-process",
             "variant": "ghost"
           }
@@ -534,24 +534,24 @@
             "Le socle interne complet, plusieurs modules orchestrés",
             "Intégrations métier lourdes, agents là où c'est utile",
             "Gouvernance des accès et journal durable",
-            "Code, base et hébergement chez vous : aucune captivité"
+            "Code remis, comptes à votre nom si vous le demandez : aucune captivité"
           ],
           "features_en": [
             "The full internal base, several modules orchestrated",
             "Heavy business integrations, agents where useful",
             "Access governance and durable log",
-            "Code, database and hosting on your side: no lock-in"
+            "Code handed over, accounts in your name if you ask: no lock-in"
           ],
           "cta": {
-            "label_fr": "Cadrer un socle sur mesure →",
-            "label_en": "Scope a bespoke base →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=back-office-sur-mesure&intent=sur-mesure",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Les paliers sont des repères : le périmètre et le budget se fixent au cadrage, et vous validez avant que nous construisions. Le sprint de cadrage dure 10 heures et coûte {{prix.sprint}} € HT. Les évolutions se facturent {{prix.horaire}} € HT de l'heure, en sprints : nous estimons le temps ensemble, vous validez, nous exécutons. Pas d'abonnement caché.",
-      "footnote_en": "The tiers are benchmarks: the scope is set during scoping and you approve before anything is built. The scoping sprint lasts 10 hours and costs {{prix.sprint.en}} € excl. VAT. Changes are billed {{prix.horaire}} € an hour excl. VAT, in sprints: we size the time together, you approve, we execute. No hidden subscription: you keep the code, the database and the hosting."
+      "footnote_fr": "Les paliers sont des repères : le périmètre et le prix sont écrits dans votre devis, que vous validez avant que nous construisions. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. Les évolutions se facturent {{prix.horaire}} € HT de l'heure, en sprints : nous estimons le temps ensemble, vous validez, nous exécutons. Pas d'abonnement caché.",
+      "footnote_en": "The tiers are benchmarks: the scope and the price are written in your quote, which you approve before anything is built. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € excl. VAT writes it down first. Changes are billed {{prix.horaire}} € an hour excl. VAT, in sprints: we size the time together, you approve, we execute. No hidden subscription."
     },
     {
       "type": "eeat-panel",
@@ -605,8 +605,8 @@
         {
           "q_fr": "À qui appartient le code du back-office ?",
           "q_en": "Who owns the back-office code?",
-          "a_fr": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'outil sans nous. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
-          "a_en": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the tool over without us. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
+          "a_fr": "Le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à un autre développeur. Par défaut, l'outil et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.maintenance.p1}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "The code is handed over with its documentation: you can change it or give it to another developer. By default, the tool and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from {{prix.maintenance.p1}} € excl. VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         }
       ]
     },

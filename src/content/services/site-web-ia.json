@@ -3,8 +3,8 @@
   "title_fr": "Agence site web pour PME : création et refonte · Waimia",
   "seoTitle_fr": "Création de site internet pour PME : prix fixes, sans devis",
   "title_en": "Web agency for SMEs: website creation and redesign · Waimia",
-  "description_fr": "Agence web : création de site internet pour PME et refonte sur Webflow, WordPress, Shopify ou sur mesure, à prix fixe selon votre taille. Dès {{prix.web.solo.site}} € HT.",
-  "description_en": "Web agency for SMBs: website creation and redesign on Webflow, WordPress, Shopify or bespoke, at a fixed price by company size. From €{{prix.web.solo.site.en}} excl. VAT.",
+  "description_fr": "Agence web : création de site internet pour PME et refonte sur Webflow, WordPress, Shopify ou sur mesure, à prix fixe, sans devis. Dès {{prix.web.site.vitrine}} € HT.",
+  "description_en": "Web agency for SMBs: website creation and redesign on Webflow, WordPress, Shopify or bespoke, at a fixed price, with no quote. From €{{prix.web.site.vitrine.en}} excl. VAT.",
   "slug": "site-web-ia",
   "publishedAt": "2026-06-13T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -26,19 +26,19 @@
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Agence site web : création, refonte et reprise de sites pour PME, à prix fixe selon la taille (WordPress, WooCommerce, Shopify, Webflow, Framer, Lovable, CMS headless)",
-    "priceRange": "1900-8900€",
-    "priceMin": 1900,
+    "serviceType": "Agence site web : création, refonte et reprise de sites pour PME, à prix fixe (WordPress, WooCommerce, Shopify, Webflow, Framer, Lovable, CMS headless)",
+    "priceRange": "2000-8900€",
+    "priceMin": 2000,
     "priceMax": 8900
   },
   "faq_fr": [
     {
       "q": "Combien coûte la création d'un site internet pour une PME ?",
-      "a": "Le prix suit la taille de votre structure, sans devis. Solopreneur ou micro-entreprise (1 à 2 personnes) : site vitrine de 5 pages à {{prix.web.solo.site}} € HT, boutique jusqu'à 50 produits à {{prix.web.solo.boutique}} € HT. TPE de 3 à 10 personnes : site de 6 à 12 pages à {{prix.web.tpe.site}} € HT, boutique jusqu'à 200 produits à {{prix.web.tpe.boutique}} € HT. PME de plus de 10 personnes : site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT, boutique jusqu'à 500 produits à {{prix.web.pme.boutique}} € HT. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.solo}} € HT par mois, hébergement et maintenance compris, engagement 24 mois."
+      "a": "Trois prix fixes, sans devis : {{prix.web.site.vitrine}} € HT pour un site vitrine de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, avec la stratégie, les illustrations, le motion design et un kit design. Vous ajoutez ensuite vos options, chacune à prix fixe. Exemple : un site de huit pages en deux langues coûte {{prix.web.site.vitrine}} € + 3 pages à {{prix.web.extra.page}} € + une langue à {{prix.web.extra.langue}} €, soit {{prix.web.exemple.vitrine}} € HT. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.vitrine}} € HT par mois, hébergement et maintenance compris, engagement 24 mois."
     },
     {
       "q": "Combien coûte la maintenance d'un site ?",
-      "a": "Trois abonnements, sans engagement. Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois et support par e-mail. Boutique et TPE à {{prix.web.maintenance.boutique}} € HT : en plus, suivi SEO mensuel, contrôle des paiements, commandes et formulaires, quatre modifications par mois et WhatsApp. Sérénité à {{prix.web.maintenance.serenite}} € HT : en plus, deux heures d'intervention incluses par mois, demandes revues sous 48 heures ouvrées et support prioritaire."
+      "a": "Trois abonnements, sans engagement. Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois et support par e-mail. Boutique à {{prix.web.maintenance.boutique}} € HT : en plus, suivi SEO mensuel, contrôle des paiements, commandes et formulaires, quatre modifications par mois et WhatsApp. Sérénité à {{prix.web.maintenance.serenite}} € HT : en plus, deux heures d'intervention incluses par mois, demandes revues sous 48 heures ouvrées et support prioritaire."
     },
     {
       "q": "Waimia est-elle une agence web ?",
@@ -60,11 +60,11 @@
   "faq_en": [
     {
       "q": "How much does it cost to create a website for an SMB?",
-      "a": "The price follows the size of your business, with no quote. Solopreneur or micro-business (1 to 2 people): 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT, shop up to 50 products at €{{prix.web.solo.boutique.en}}. Small business of 3 to 10 people: 6-to-12-page site at €{{prix.web.tpe.site.en}}, shop up to 200 products at €{{prix.web.tpe.boutique.en}}. SME of more than 10 people: corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}}, shop up to 500 products at €{{prix.web.pme.boutique.en}}. With no upfront cost, the website subscription starts at €{{prix.web.waas.solo.en}} excl. VAT a month, hosting and maintenance included, 24-month commitment."
+      "a": "Three fixed prices, with no quote: €{{prix.web.site.vitrine.en}} excl. VAT for a five-page showcase website, €{{prix.web.site.boutique.en}} for an online shop of up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, with strategy, illustrations, motion design and a design kit. You then add your options, each at a fixed price. Example: an eight-page site in two languages costs €{{prix.web.site.vitrine.en}} + 3 pages at €{{prix.web.extra.page.en}} + one language at €{{prix.web.extra.langue.en}}, or €{{prix.web.exemple.vitrine.en}} excl. VAT. With no upfront cost, the website subscription starts at €{{prix.web.waas.vitrine.en}} excl. VAT a month, hosting and maintenance included, 24-month commitment."
     },
     {
       "q": "How much does website maintenance cost?",
-      "a": "Three subscriptions, with no commitment. Essential at €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small changes a month and email support. Shop and small business at €{{prix.web.maintenance.boutique.en}}: on top, monthly SEO follow-up, checks on payments, orders and forms, four changes a month and WhatsApp. Peace of mind at €{{prix.web.maintenance.serenite.en}}: on top, two hours of work included each month, requests reviewed within 48 business hours and priority support."
+      "a": "Three subscriptions, with no commitment. Essential at €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small changes a month and email support. Shop at €{{prix.web.maintenance.boutique.en}}: on top, monthly SEO follow-up, checks on payments, orders and forms, four changes a month and WhatsApp. Peace of mind at €{{prix.web.maintenance.serenite.en}}: on top, two hours of work included each month, requests reviewed within 48 business hours and priority support."
     },
     {
       "q": "Is Waimia a web agency?",
@@ -91,8 +91,8 @@
       "kicker_en": "§ Web agency · a tool in the system",
       "h1_fr": "Création de site internet pour PME : un <i class=\"acc\">prix fixe</i>, et un site que votre équipe modifie seule.",
       "h1_en": "Web agency for SMBs: a <i class=\"acc\">fixed price</i>, and a site your team edits on its own.",
-      "lede_fr": "Nous assurons la création et la refonte de sites internet pour PME, avec un contenu structuré pour Google et les assistants IA. Prix fixe selon votre taille, dès {{prix.web.solo.site}} € HT, sans devis ; à ce premier prix, relier le formulaire à votre CRM coûte {{prix.web.extra.outil}} € HT de plus. La plateforme se choisit selon la personne qui fera vivre le site.",
-      "lede_en": "Waimia is a web agency and an automation studio: the content is structured for Google and AI engines. Fixed price by company size, from €{{prix.web.solo.site.en}} excl. VAT, with no quote; at that first price, connecting the form to your CRM costs €{{prix.web.extra.outil.en}} excl. VAT more. The platform is chosen according to who will run the site.",
+      "lede_fr": "Nous assurons la création et la refonte de sites internet pour PME, avec un contenu structuré pour Google et les assistants IA. Prix fixe, dès {{prix.web.site.vitrine}} € HT, sans devis ; à ce premier prix, relier le formulaire à votre CRM coûte {{prix.web.extra.outil}} € HT de plus. La plateforme se choisit selon la personne qui fera vivre le site.",
+      "lede_en": "Waimia is a web agency and an automation studio: the content is structured for Google and AI engines. Fixed price, from €{{prix.web.site.vitrine.en}} excl. VAT, with no quote; at that first price, connecting the form to your CRM costs €{{prix.web.extra.outil.en}} excl. VAT more. The platform is chosen according to who will run the site.",
       "badges": [
         {
           "label_fr": "Connexion au CRM possible",
@@ -136,9 +136,9 @@
       "kicker_en": "§ In short",
       "metrics": [
         {
-          "value": "Dès {{prix.web.solo.site}} € HT",
-          "label_fr": "prix fixe par taille : {{prix.web.solo.site}}, {{prix.web.tpe.site}} ou {{prix.web.pme.site}} € HT, sans devis",
-          "label_en": "fixed price by size: €{{prix.web.solo.site.en}}, €{{prix.web.tpe.site.en}} or €{{prix.web.pme.site.en}} excl. VAT, no quote",
+          "value": "Dès {{prix.web.site.vitrine}} € HT",
+          "label_fr": "prix fixe hors taxes : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique, {{prix.web.site.complet}} € le site complet, sans devis",
+          "label_en": "fixed price: €{{prix.web.site.vitrine.en}} showcase, €{{prix.web.site.boutique.en}} shop, €{{prix.web.site.complet.en}} complete, excl. VAT, no quote",
           "emphasis": true
         },
         {
@@ -149,14 +149,14 @@
         },
         {
           "value": "CRM en option",
-          "label_fr": "{{prix.web.extra.outil}} € HT de plus sur le site à {{prix.web.solo.site}} € ; compris dans les formules TPE (CRM léger) et PME",
-          "label_en": "€{{prix.web.extra.outil.en}} excl. VAT more on the €{{prix.web.solo.site.en}} site; included in the Small business (light CRM) and SME plans",
+          "label_fr": "{{prix.web.extra.outil}} € HT de plus sur le site vitrine ; compris dans la boutique (CRM léger) et le site complet",
+          "label_en": "€{{prix.web.extra.outil.en}} excl. VAT more on the showcase website; included in the shop (light CRM) and the complete website",
           "emphasis": false
         },
         {
-          "value": "À votre nom",
-          "label_fr": "code, contenus, nom de domaine et hébergement",
-          "label_en": "code, content, domain and hosting",
+          "value": "Transférable",
+          "label_fr": "code et contenus remis ; le nom de domaine est à votre nom",
+          "label_en": "code and content handed over; the domain name is in your name",
           "emphasis": false
         }
       ]
@@ -192,8 +192,8 @@
           "label_en": "WordPress, WooCommerce, Shopify, Webflow, Framer, Lovable or headless"
         },
         {
-          "label_fr": "HubSpot, Pipedrive, Salesforce",
-          "label_en": "HubSpot, Pipedrive, Salesforce"
+          "label_fr": "HubSpot, Pipedrive, Odoo",
+          "label_en": "HubSpot, Pipedrive, Odoo"
         },
         {
           "label_fr": "schema.org",
@@ -209,8 +209,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Ce que nous faisons, et ce que je déconseille</h2>\n<p>Nous créons, refondons et reprenons des sites de PME : site de services, boutique, landing page, dont la <a href=\"/services/landing-page-google-ads\">landing page de campagne Google Ads</a>. <a href=\"/ressources/exemples-landing-pages\">Six exemples de landing pages</a> montrent ce que nous regardons en premier. Le site est pensé avec ce qui vient après le formulaire (demandes de devis, prise de rendez-vous, support), jamais comme une page isolée. Je déconseille le site de quelques pages sans formulaire ni mesure : un outil de création en ligne fera aussi bien, pour moins cher.</p>\n<p>Un bon brief évite les allers-retours. Le <a href=\"/ressources/guides/cahier-des-charges-site-internet\">guide du cahier des charges d'un site internet</a> donne le plan, un exemple de brief et les choix techniques ; pour une refonte, les <a href=\"/blog/cahier-des-charges-refonte-site\">cinq annexes à ajouter au cahier des charges</a> comptent autant. Si le site existe déjà, la <a href=\"/blog/audit-site-internet-pme\">grille d'audit de site internet</a> dit s'il faut refondre ou seulement corriger.</p>\n<h2>Ce qui est livré</h2>\n<p>Un site rapide, que votre équipe modifie seule. Relié à votre CRM, il crée une fiche par demande, avec sa source : c'est compris dans les formules TPE (CRM léger) et PME, et c'est un extra à {{prix.web.extra.outil}} € HT sur le site à {{prix.web.solo.site}} €. Un balisage schema.org et une structure de contenu pensés pour le <a href=\"/services/seo-geo-contenu\">référencement sur Google</a> et pour la citation par les assistants IA : c'est notre travail d'<a href=\"/services/referencement-ia\">agence GEO</a>. La technologie suit la personne qui fera vivre le site : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.</p>\n<p>Côté cookies, nous appliquons la règle de la CNIL (FAQ mise à jour le 29 avril 2026) : refuser doit être aussi simple qu'accepter. La mesure d'audience peut se passer de consentement si elle reste limitée à des statistiques anonymes, pour le seul compte du site, sans suivi sur d'autres sites ni transmission à des tiers. C'est le réglage que nous visons par défaut.</p>\n<p>Trois projets relèvent de ce volet : <a href=\"/cas-clients/amploi\">Amploi</a> (site et HubSpot), <a href=\"/cas-clients/balzeo\">Balzeo</a> (boutique WooCommerce) et <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a> (référencement local).</p>\n<p>Deux autres sites relèvent aussi de ce volet : <a href=\"/cas-clients/createca\">Createca</a> (centre d'art-thérapie, site Astro et skills pour le mettre à jour avec un agent IA) et <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> (restaurant, site en français, anglais et arabe, en version de présentation).</p>\n<h2>Refonte de site internet : ce qui change, ce qui se garde</h2>\n<p>Une refonte reprend un site existant : nous gardons ce qui fonctionne, changeons ce qui bloque et redirigeons les anciennes adresses pour ne pas perdre le référencement. Le prix suit la même grille par taille : pour une PME, la refonte d'environ 20 pages, redirections des anciennes URL et migration de contenu comprises, est à {{prix.web.pme.site}} € HT. Pour préparer le projet, lisez le guide <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a> (étapes, coût, référencement à conserver) et la <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">liste de contrôle pour ne pas perdre son trafic</a>.</p>\n<h2>Quelle plateforme choisir</h2>\n<p>La plateforme se choisit selon la personne qui fera vivre le site, pas selon les préférences du prestataire. Cinq options, chacune avec sa page :</p>\n<ul>\n<li><a href=\"/services/webflow\">Agence Webflow</a> : un site soigné, édité par votre équipe, avec peu d'intégrations.</li>\n<li><a href=\"/services/wordpress\">Agence WordPress</a> : un écosystème d'extensions, une équipe qui le connaît, une maintenance à prévoir ; WooCommerce avec Stripe pour vendre.</li>\n<li><a href=\"/services/shopify\">Agence Shopify</a> : la vente en ligne est le cœur de l'activité.</li>\n<li><a href=\"/services/lovable\">Site Lovable</a> : un prototype repris, sécurisé et mis en production ; une vraie application relève du MVP.</li>\n<li><a href=\"/services/sur-mesure-headless\">Site sur mesure et CMS headless</a> : intégrations métier, performance, code dans un dépôt à votre nom.</li>\n</ul>\n<p>Pour une seule offre ou une campagne, une <a href=\"/services/landing-pages-tunnels\">landing page et son tunnel de qualification</a> suffit souvent, sans refaire le site.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Premier danger : les contenus qui n'arrivent pas. Ils retardent tout le projet, alors nous fixons dès le départ qui écrit quoi. Second danger : refaire le site sans toucher au process derrière. Les demandes arrivent mieux, et attendent toujours aussi longtemps. Pour regarder l'ensemble, commencez par l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>What we do, and what we advise against</h2>\n<p>We build, redesign and take over SME sites: service sites, shops, landing pages. <a href=\"/ressources/exemples-landing-pages\">Six landing page examples</a> show what we look at first. Our angle: the site is designed with what comes after the form (quote requests, appointment booking, support), not as an isolated page. We advise against a few-page site with no form and no measurement: an online builder will do as well, for less.</p>\n<h2>What is delivered</h2>\n<p>A fast site your team edits on its own. Connected to your CRM, it creates one record per request, with its source: this is included in the Small business (light CRM) and SME plans, and a €{{prix.web.extra.outil.en}} excl. VAT extra on the €{{prix.web.solo.site.en}} site. Schema.org markup and a content structure built for <a href=\"/services/seo-geo-contenu\">visibility on Google and in AI engines</a>. The technology depends on who will run the site: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.</p>\n<p>On cookies, we apply the CNIL rule as stated in its FAQ updated 29 April 2026 (read 6 October 2026): refusing must be as easy as accepting. Audience measurement can skip consent if it stays limited to anonymous statistics, for the site's own use, with no cross-site tracking and no sharing with third parties. That is the setup we aim for by default.</p>\n<p>The <a href=\"/cas-clients/amploi\">Amploi</a> (site and HubSpot), <a href=\"/cas-clients/balzeo\">Balzeo</a> (WooCommerce shop) and <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a> (local SEO) projects belong to this strand.</p>\n<p>Two other sites belong to this strand too: <a href=\"/cas-clients/createca\">Createca</a> (an art-therapy centre, an Astro site and skills to update it with an AI agent) and <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> (a restaurant, a site in French, English and Arabic, as a preview version).</p>\n<h2>Website redesign: what changes, what stays</h2>\n<p>A redesign takes over an existing site: we keep what works, change what blocks, and redirect the old addresses so the search ranking is not lost. The price follows the same grid by size: for an SME, a redesign of about 20 pages, old-URL redirects and content migration included, is €{{prix.web.pme.site.en}} excl. VAT. To prepare the project (steps, cost, search ranking to keep), read the guide on <a href=\"/ressources/guides/refonte-site-internet\">website redesign</a>.</p>\n<h2>Which platform to choose</h2>\n<p>The platform is chosen according to who will run the site, not according to our preferences. Five options, each with its own page:</p>\n<ul>\n<li><a href=\"/services/webflow\">Webflow agency</a>: a polished site, edited by your team, with few integrations.</li>\n<li><a href=\"/services/wordpress\">WordPress agency</a>: an extension ecosystem, a team that knows it, maintenance to plan for; WooCommerce with Stripe to sell.</li>\n<li><a href=\"/services/shopify\">Shopify agency</a>: online sales are the core of the business.</li>\n<li><a href=\"/services/lovable\">Lovable site</a>: a prototype taken over, secured and put into production; a real application is an MVP.</li>\n<li><a href=\"/services/sur-mesure-headless\">Bespoke site and headless CMS</a>: business integrations, performance, code in a repository in your name.</li>\n</ul>\n<p>For a single offer or a campaign, a <a href=\"/services/landing-pages-tunnels\">landing page and its qualification funnel</a> is often enough, without redoing the site.</p>\n<h2>What can go wrong</h2>\n<p>Content that never arrives holds up the whole project, so we settle who writes what from day one. A site rebuilt while the process behind it stays the same: requests arrive better and wait just as long. To look at the whole picture, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
+      "html_fr": "<h2>Ce que nous faisons, et ce que je déconseille</h2>\n<p>Nous créons, refondons et reprenons des sites de PME : site de services, boutique, landing page, dont la <a href=\"/services/landing-page-google-ads\">landing page de campagne Google Ads</a>. <a href=\"/ressources/exemples-landing-pages\">Six exemples de landing pages</a> montrent ce que nous regardons en premier. Le site est pensé avec ce qui vient après le formulaire (demandes de devis, prise de rendez-vous, support), jamais comme une page isolée. Je déconseille le site de quelques pages sans formulaire ni mesure : un outil de création en ligne fera aussi bien, pour moins cher.</p>\n<p>Un bon brief évite les allers-retours. Le <a href=\"/ressources/guides/cahier-des-charges-site-internet\">guide du cahier des charges d'un site internet</a> donne le plan, un exemple de brief et les choix techniques ; pour une refonte, les <a href=\"/blog/cahier-des-charges-refonte-site\">cinq annexes à ajouter au cahier des charges</a> comptent autant. Si le site existe déjà, la <a href=\"/blog/audit-site-internet-pme\">grille d'audit de site internet</a> dit s'il faut refondre ou seulement corriger.</p>\n<h2>Ce qui est livré</h2>\n<p>Un site rapide, que votre équipe modifie seule. Relié à votre CRM, il crée une fiche par demande, avec sa source : c'est compris dans la boutique (CRM léger) et le site complet, et c'est une option à {{prix.web.extra.outil}} € HT sur le site vitrine. Un balisage schema.org et une structure de contenu pensés pour le <a href=\"/services/seo-geo-contenu\">référencement sur Google</a> et pour la citation par les assistants IA : c'est notre travail d'<a href=\"/services/referencement-ia\">agence GEO</a>. La technologie suit la personne qui fera vivre le site : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.</p>\n<p>Côté cookies, nous appliquons la règle de la CNIL (FAQ mise à jour le 29 avril 2026) : refuser doit être aussi simple qu'accepter. La mesure d'audience peut se passer de consentement si elle reste limitée à des statistiques anonymes, pour le seul compte du site, sans suivi sur d'autres sites ni transmission à des tiers. C'est le réglage que nous visons par défaut.</p>\n<p>Trois projets relèvent de ce volet : <a href=\"/cas-clients/amploi\">Amploi</a> (site et HubSpot), <a href=\"/cas-clients/balzeo\">Balzeo</a> (boutique WooCommerce) et <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a> (référencement local).</p>\n<p>Deux autres sites relèvent aussi de ce volet : <a href=\"/cas-clients/createca\">Createca</a> (centre d'art-thérapie, site Astro et skills pour le mettre à jour avec un agent IA) et <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> (restaurant, site en français, anglais et arabe, en version de présentation).</p>\n<p>Artisan, avocat ou expert-comptable : vos clients ne posent pas les mêmes questions, et deux de ces métiers ont leurs règles de publicité. Chacun a donc sa page : <a href=\"/services/site-internet-artisan\">site internet d'artisan</a>, <a href=\"/services/site-internet-avocat\">site internet d'avocat</a>, <a href=\"/services/site-internet-expert-comptable\">site internet d'expert-comptable</a>.</p>\n<h2>Refonte de site internet : ce qui change, ce qui se garde</h2>\n<p>Une refonte reprend un site existant : nous gardons ce qui fonctionne, changeons ce qui bloque et redirigeons les anciennes adresses pour ne pas perdre le référencement. Le prix est celui d'un site neuf : {{prix.web.site.vitrine}} € HT pour cinq pages, contenus repris et anciennes adresses redirigées. Le site complet, à {{prix.web.site.complet}} € HT, reprend environ 20 pages, redirections des anciennes URL et migration de contenu comprises. Pour préparer le projet, lisez le guide <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a> (étapes, coût, référencement à conserver) et la <a href=\"/blog/refonte-site-seo-sans-perdre-trafic\">liste de contrôle pour ne pas perdre son trafic</a>.</p>\n<h2>Quelle plateforme choisir</h2>\n<p>La plateforme se choisit selon la personne qui fera vivre le site, pas selon les préférences du prestataire. Cinq options, chacune avec sa page :</p>\n<ul>\n<li><a href=\"/services/webflow\">Agence Webflow</a> : un site soigné, édité par votre équipe, avec peu d'intégrations.</li>\n<li><a href=\"/services/wordpress\">Agence WordPress</a> : un écosystème d'extensions, une équipe qui le connaît, une maintenance à prévoir ; WooCommerce avec Stripe pour vendre.</li>\n<li><a href=\"/services/shopify\">Agence Shopify</a> : la vente en ligne est le cœur de l'activité.</li>\n<li><a href=\"/services/lovable\">Site Lovable</a> : un prototype repris, sécurisé et mis en production ; un espace client se chiffre sur devis, un logiciel revendu à vos clients relève du MVP.</li>\n<li><a href=\"/services/sur-mesure-headless\">Site sur mesure et CMS headless</a> : intégrations métier, performance, code remis et transférable.</li>\n</ul>\n<p>Pour une seule offre ou une campagne, une <a href=\"/services/landing-pages-tunnels\">landing page et son tunnel de qualification</a> suffit souvent, sans refaire le site.</p>\n<h2>Ce qui peut mal tourner</h2>\n<p>Premier danger : les contenus qui n'arrivent pas. Ils retardent tout le projet, alors nous fixons dès le départ qui écrit quoi. Second danger : refaire le site sans toucher au process derrière. Les demandes arrivent mieux, et attendent toujours aussi longtemps. Pour regarder l'ensemble, commencez par l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a>.</p>",
+      "html_en": "<h2>What we do, and what we advise against</h2>\n<p>We build, redesign and take over SME sites: service sites, shops, landing pages. <a href=\"/ressources/exemples-landing-pages\">Six landing page examples</a> show what we look at first. Our angle: the site is designed with what comes after the form (quote requests, appointment booking, support), not as an isolated page. We advise against a few-page site with no form and no measurement: an online builder will do as well, for less.</p>\n<h2>What is delivered</h2>\n<p>A fast site your team edits on its own. Connected to your CRM, it creates one record per request, with its source: this is included in the shop (light CRM) and the complete website, and it is a €{{prix.web.extra.outil.en}} excl. VAT option on the showcase website. Schema.org markup and a content structure built for <a href=\"/services/seo-geo-contenu\">visibility on Google and in AI engines</a>. The technology depends on who will run the site: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.</p>\n<p>On cookies, we apply the CNIL rule as stated in its FAQ updated 29 April 2026 (read 6 October 2026): refusing must be as easy as accepting. Audience measurement can skip consent if it stays limited to anonymous statistics, for the site's own use, with no cross-site tracking and no sharing with third parties. That is the setup we aim for by default.</p>\n<p>The <a href=\"/cas-clients/amploi\">Amploi</a> (site and HubSpot), <a href=\"/cas-clients/balzeo\">Balzeo</a> (WooCommerce shop) and <a href=\"/cas-clients/desangles-peinture\">Desangles Peinture</a> (local SEO) projects belong to this strand.</p>\n<p>Two other sites belong to this strand too: <a href=\"/cas-clients/createca\">Createca</a> (an art-therapy centre, an Astro site and skills to update it with an AI agent) and <a href=\"/cas-clients/izakaya-marrakech\">Izakaya Marrakech</a> (a restaurant, a site in French, English and Arabic, as a preview version).</p>\n<p>Tradesperson, lawyer or accountant: your clients do not ask the same questions, and two of these professions have advertising rules of their own. So each has its page: <a href=\"/services/site-internet-artisan\">website design for tradespeople</a>, <a href=\"/services/site-internet-avocat\">website design for lawyers</a>, <a href=\"/services/site-internet-expert-comptable\">website design for accountants</a>.</p>\n<h2>Website redesign: what changes, what stays</h2>\n<p>A redesign takes over an existing site: we keep what works, change what blocks, and redirect the old addresses so the search ranking is not lost. The price is that of a new site: €{{prix.web.site.vitrine.en}} excl. VAT for five pages, content carried over and old addresses redirected. The complete website, at €{{prix.web.site.complet.en}} excl. VAT, takes over about 20 pages, old-URL redirects and content migration included. To prepare the project (steps, cost, search ranking to keep), read the guide on <a href=\"/ressources/guides/refonte-site-internet\">website redesign</a>.</p>\n<h2>Which platform to choose</h2>\n<p>The platform is chosen according to who will run the site, not according to our preferences. Five options, each with its own page:</p>\n<ul>\n<li><a href=\"/services/webflow\">Webflow agency</a>: a polished site, edited by your team, with few integrations.</li>\n<li><a href=\"/services/wordpress\">WordPress agency</a>: an extension ecosystem, a team that knows it, maintenance to plan for; WooCommerce with Stripe to sell.</li>\n<li><a href=\"/services/shopify\">Shopify agency</a>: online sales are the core of the business.</li>\n<li><a href=\"/services/lovable\">Lovable site</a>: a prototype taken over, secured and put into production; a client area is priced on quote, software resold to your own customers is an MVP.</li>\n<li><a href=\"/services/sur-mesure-headless\">Bespoke site and headless CMS</a>: business integrations, performance, code handed over and transferable.</li>\n</ul>\n<p>For a single offer or a campaign, a <a href=\"/services/landing-pages-tunnels\">landing page and its qualification funnel</a> is often enough, without redoing the site.</p>\n<h2>What can go wrong</h2>\n<p>Content that never arrives holds up the whole project, so we settle who writes what from day one. A site rebuilt while the process behind it stays the same: requests arrive better and wait just as long. To look at the whole picture, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
     },
     {
       "type": "comparison-duo",
@@ -263,30 +263,30 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui vous reste à la fin",
       "title_en": "What you keep at the end",
-      "lead_fr": "Le site est à votre nom ; la maintenance est un abonnement sans engagement.",
-      "lead_en": "The site is in your name; maintenance is a subscription with no commitment.",
+      "lead_fr": "Le site vous est remis ; la maintenance est un abonnement sans engagement.",
+      "lead_en": "The site is handed over to you; maintenance is a subscription with no commitment.",
       "items": [
         {
           "title_fr": "Le code et les contenus",
           "title_en": "Code and content",
-          "body_fr": "Dans un dépôt ou un CMS à votre nom.",
-          "body_en": "In a repository or CMS in your name.",
+          "body_fr": "Remis à la livraison : vous pouvez les modifier ou les confier à quelqu'un d'autre.",
+          "body_en": "Handed over at delivery: you can change them or give them to someone else.",
           "format_fr": "SITE",
           "format_en": "SITE"
         },
         {
           "title_fr": "Le nom de domaine et l'hébergement",
           "title_en": "Domain and hosting",
-          "body_fr": "Souscrits à votre nom, payés directement.",
-          "body_en": "Subscribed in your name, paid directly.",
+          "body_fr": "Le domaine est à votre nom. Le site tourne sur nos comptes. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables.",
+          "body_en": "The domain is in your name. The site runs on our accounts. Prefer accounts in your name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, and we remain responsible for them.",
           "format_fr": "INFRA",
           "format_en": "INFRA"
         },
         {
           "title_fr": "Les connexions",
           "title_en": "The connections",
-          "body_fr": "Formulaires reliés au CRM quand la formule ou l'extra le prévoit, documentés.",
-          "body_en": "Forms connected to the CRM when the plan or the extra covers it, documented.",
+          "body_fr": "Formulaires reliés au CRM quand l'offre ou l'option le prévoit, documentés.",
+          "body_en": "Forms connected to the CRM when the plan or the option covers it, documented.",
           "format_fr": "CRM",
           "format_en": "CRM"
         },
@@ -359,55 +359,30 @@
       "background": "paper",
       "kicker_fr": "§ La grille",
       "kicker_en": "§ The grid",
-      "h2_fr": "Combien coûte un site internet, selon votre taille",
-      "h2_en": "What a website costs, by the size of your business",
-      "lede_fr": "Mise en place à prix fixe selon la taille de votre structure, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir la bonne grille. Plateformes : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.",
-      "lede_en": "Setup at a fixed price by the size of your business, with no quote: the free 45-minute audit by video call is enough to pick the right grid. Platforms: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.",
+      "h2_fr": "Combien coûte un site internet",
+      "h2_en": "What a website costs",
+      "lede_fr": "Choisissez votre site, ajoutez les options dont vous avez besoin : le total est votre prix, hors taxes. Il ne dépend pas de la taille de votre entreprise. Un doute ? L'audit gratuit de 45 minutes en visio sert à choisir. Plateformes : WordPress, WooCommerce avec Stripe, Shopify, Webflow, Framer, Lovable ou CMS headless.",
+      "lede_en": "Choose your website, add the options you need: the total is your price, excl. VAT. It does not depend on how big your company is. Not sure? The free 45-minute audit by video call helps you choose. Platforms: WordPress, WooCommerce with Stripe, Shopify, Webflow, Framer, Lovable or a headless CMS.",
       "tiers": [
         {
-          "name_fr": "Solopreneur et micro-entreprise",
-          "name_en": "Solopreneur and micro-business",
-          "price": "{{prix.web.solo.site}} €",
-          "period_fr": "1 à 2 personnes · HT",
-          "period_en": "1 to 2 people · ex VAT",
+          "name_fr": "Site vitrine",
+          "name_en": "Showcase website",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Site vitrine de 5 pages, design Webflow, Framer ou WordPress",
-            "Formulaire, RGPD et mesure d'audience",
-            "Deux séries de retours, formation",
-            "Boutique jusqu'à 50 produits, paiement et livraison configurés : {{prix.web.solo.boutique}} € HT"
+            "Cinq pages, sur Webflow, Framer ou WordPress",
+            "Une maquette à valider avant la construction",
+            "Formulaire de contact, RGPD et mesure d'audience",
+            "Deux tours de retouches, formation à la prise en main",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "5-page showcase site, designed on Webflow, Framer or WordPress",
-            "Form, GDPR and analytics",
-            "Two rounds of feedback, training",
-            "Shop up to 50 products, payment and shipping configured: €{{prix.web.solo.boutique.en}} ex VAT"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=site-web-ia&intent=solo",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "TPE",
-          "name_en": "Small business",
-          "price": "{{prix.web.tpe.site}} €",
-          "period_fr": "3 à 10 personnes · HT",
-          "period_en": "3 to 10 people · ex VAT",
-          "features_fr": [
-            "Site de 6 à 12 pages",
-            "Blog, rendez-vous ou réservation, pages par prestation",
-            "Connexion à vos outils : agenda, facturation, CRM léger",
-            "Trois séries de retours",
-            "Boutique jusqu'à 200 produits, import du catalogue : {{prix.web.tpe.boutique}} € HT"
-          ],
-          "features_en": [
-            "6-to-12-page site",
-            "Blog, appointments or booking, one page per service",
-            "Connection to your tools: calendar, invoicing, light CRM",
-            "Three rounds of feedback",
-            "Shop up to 200 products, catalogue import: €{{prix.web.tpe.boutique.en}} ex VAT"
+            "Five pages, on Webflow, Framer or WordPress",
+            "One mock-up to approve before the build",
+            "Contact form, GDPR and analytics",
+            "Two rounds of changes, onboarding training",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -418,48 +393,77 @@
           "featured": true
         },
         {
-          "name_fr": "PME",
-          "name_en": "SME",
-          "price": "{{prix.web.pme.site}} €",
-          "period_fr": "plus de 10 personnes · HT",
-          "period_en": "more than 10 people · ex VAT",
+          "name_fr": "Boutique en ligne",
+          "name_en": "Online shop",
+          "price": "{{prix.web.site.boutique}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Site corporate ou refonte, environ 20 pages",
-            "Deux langues, redirections des anciennes URL, migration de contenu",
-            "Intégration CRM ou ERP",
-            "Cadrage approfondi et recette",
-            "Boutique jusqu'à 500 produits, deux intégrations : {{prix.web.pme.boutique}} € HT"
+            "Jusqu'à 200 produits, catalogue importé",
+            "Shopify, ou WooCommerce avec Stripe : paiement et livraison configurés",
+            "Reliée à un de vos outils : agenda, facturation ou CRM léger",
+            "Une maquette à valider, trois tours de retouches, formation de l'équipe",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "Corporate site or redesign, about 20 pages",
-            "Two languages, old-URL redirects, content migration",
-            "CRM or ERP integration",
-            "In-depth scoping and acceptance testing",
-            "Shop up to 500 products, two integrations: €{{prix.web.pme.boutique.en}} ex VAT"
+            "Up to 200 products, catalogue imported",
+            "Shopify, or WooCommerce with Stripe: payment and shipping set up",
+            "Connected to one of your tools: calendar, invoicing or light CRM",
+            "One mock-up to approve, three rounds of changes, team training",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
             "label_en": "Book the free audit →",
-            "href": "/contact?offer=site-web-ia&intent=pme",
+            "href": "/contact?offer=site-web-ia&intent=site-boutique",
+            "variant": "ghost"
+          }
+        },
+        {
+          "name_fr": "Site complet",
+          "name_en": "Complete website",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
+          "features_fr": [
+            "Environ 20 pages, site neuf ou refonte, en deux langues",
+            "Stratégie, cinq illustrations et un écran animé",
+            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
+            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées",
+            "Cadrage approfondi, trois tours de retouches, essais avec vos équipes",
+            "SEO et GEO : l'étude et dix pages"
+          ],
+          "features_en": [
+            "About 20 pages, new site or redesign, in two languages",
+            "Strategy, five illustrations and one animated screen",
+            "Design kit for your social media, future illustrations, flyers and other print",
+            "Connected to your CRM or ERP, content migrated, old addresses redirected",
+            "In-depth scoping, three rounds of changes, testing with your teams",
+            "SEO and GEO: the study and ten pages"
+          ],
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
+            "href": "/contact?offer=site-web-ia&intent=site-complet",
             "variant": "ghost"
           }
         },
         {
           "name_fr": "Site par abonnement",
           "name_en": "Website subscription",
-          "price": "{{prix.web.waas.solo}} €",
+          "price": "{{prix.web.waas.vitrine}} €",
           "period_fr": "par mois, dès · HT",
           "period_en": "per month, from · ex VAT",
           "features_fr": [
             "Création, hébergement, maintenance et petites modifications",
             "Sans frais de mise en place, engagement 24 mois puis résiliable",
-            "Vitrine Solo {{prix.web.waas.solo}} €, TPE {{prix.web.waas.tpe}} €, PME {{prix.web.waas.pme}} € HT par mois",
+            "Cinq pages {{prix.web.waas.vitrine}} €, 6 à 12 pages {{prix.web.waas.pages12}} €, environ 20 pages {{prix.web.waas.pages20}} € HT par mois",
             "Boutique Shopify ou WooCommerce avec Stripe, 200 produits : {{prix.web.waas.boutique}} € HT par mois"
           ],
           "features_en": [
             "Creation, hosting, maintenance and small changes",
             "No setup fee, 24-month commitment, then cancel anytime",
-            "Solo showcase €{{prix.web.waas.solo.en}}, small business €{{prix.web.waas.tpe.en}}, SME €{{prix.web.waas.pme.en}} ex VAT a month",
+            "Five pages €{{prix.web.waas.vitrine.en}}, 6 to 12 pages €{{prix.web.waas.pages12.en}}, about 20 pages €{{prix.web.waas.pages20.en}} ex VAT a month",
             "Shopify or WooCommerce shop with Stripe, 200 products: €{{prix.web.waas.boutique.en}} ex VAT a month"
           ],
           "cta": {
@@ -470,8 +474,143 @@
           }
         }
       ],
-      "footnote_fr": "Extras à prix fixe : page supplémentaire {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, 100 produits {{prix.web.extra.produits}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Textes, photos, nom de domaine et abonnements aux outils (Webflow, Framer, Shopify) restent à votre charge. Après la mise en ligne, la maintenance est un abonnement sans engagement, détaillé ci-dessous.",
-      "footnote_en": "Fixed-price extras: additional page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, 100 products €{{prix.web.extra.produits.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} ex VAT. Copy, photos, domain name and tool subscriptions (Webflow, Framer, Shopify) remain at your expense. After launch, maintenance is a subscription with no commitment, detailed below."
+      "footnote_fr": "Les options sont dans le tableau ci-dessous, chacune à prix fixe. Textes, photos, nom de domaine et abonnements aux outils (Webflow, Framer, Shopify) restent à votre charge. Après la mise en ligne, la maintenance est un abonnement sans engagement, détaillé plus bas.",
+      "footnote_en": "The options are in the table below, each at a fixed price. Copy, photos, domain name and tool subscriptions (Webflow, Framer, Shopify) remain at your expense. After launch, maintenance is a subscription with no commitment, detailed further down."
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "§ Options",
+      "kicker_en": "§ Options",
+      "heading_fr": "Les options d'un site, chacune à prix fixe",
+      "heading_en": "Website options, each at a fixed price",
+      "caption_fr": "Prix hors taxes, payés une fois, à ajouter au prix du site.",
+      "caption_en": "Prices excl. VAT, paid once, added to the price of the site.",
+      "columns_fr": [
+        "Option",
+        "Ce que vous recevez",
+        "Prix HT"
+      ],
+      "columns_en": [
+        "Option",
+        "What you get",
+        "Price excl. VAT"
+      ],
+      "rows_fr": [
+        [
+          "{{prix.web.extra.page.nom}}",
+          "{{prix.web.extra.page.recu}}",
+          "{{prix.web.extra.page}} €"
+        ],
+        [
+          "{{prix.web.extra.langue.nom}}",
+          "{{prix.web.extra.langue.recu}}",
+          "{{prix.web.extra.langue}} €"
+        ],
+        [
+          "{{prix.web.extra.produits.nom}}",
+          "{{prix.web.extra.produits.recu}}",
+          "{{prix.web.extra.produits}} €"
+        ],
+        [
+          "{{prix.web.extra.outil.nom}}",
+          "{{prix.web.extra.outil.recu}}",
+          "{{prix.web.extra.outil}} €"
+        ],
+        [
+          "{{prix.web.extra.maquette.nom}}",
+          "{{prix.web.extra.maquette.recu}}",
+          "{{prix.web.extra.maquette}} €"
+        ],
+        [
+          "{{prix.web.extra.retouches.nom}}",
+          "{{prix.web.extra.retouches.recu}}",
+          "{{prix.web.extra.retouches}} €"
+        ],
+        [
+          "{{prix.web.extra.seo.nom}}",
+          "{{prix.web.extra.seo.recu}}",
+          "{{prix.web.extra.seo}} €"
+        ],
+        [
+          "{{prix.web.extra.illustration.nom}}",
+          "{{prix.web.extra.illustration.recu}}",
+          "{{prix.web.extra.illustration}} €"
+        ],
+        [
+          "{{prix.web.extra.illustrations.nom}}",
+          "{{prix.web.extra.illustrations.recu}}",
+          "{{prix.web.extra.illustrations}} €"
+        ],
+        [
+          "{{prix.web.extra.motion.nom}}",
+          "{{prix.web.extra.motion.recu}}",
+          "{{prix.web.extra.motion}} €"
+        ],
+        [
+          "{{prix.web.extra.reseaux.nom}}",
+          "{{prix.web.extra.reseaux.recu}}",
+          "{{prix.web.extra.reseaux}} €"
+        ]
+      ],
+      "rows_en": [
+        [
+          "{{prix.web.extra.page.nom.en}}",
+          "{{prix.web.extra.page.recu.en}}",
+          "€{{prix.web.extra.page.en}}"
+        ],
+        [
+          "{{prix.web.extra.langue.nom.en}}",
+          "{{prix.web.extra.langue.recu.en}}",
+          "€{{prix.web.extra.langue.en}}"
+        ],
+        [
+          "{{prix.web.extra.produits.nom.en}}",
+          "{{prix.web.extra.produits.recu.en}}",
+          "€{{prix.web.extra.produits.en}}"
+        ],
+        [
+          "{{prix.web.extra.outil.nom.en}}",
+          "{{prix.web.extra.outil.recu.en}}",
+          "€{{prix.web.extra.outil.en}}"
+        ],
+        [
+          "{{prix.web.extra.maquette.nom.en}}",
+          "{{prix.web.extra.maquette.recu.en}}",
+          "€{{prix.web.extra.maquette.en}}"
+        ],
+        [
+          "{{prix.web.extra.retouches.nom.en}}",
+          "{{prix.web.extra.retouches.recu.en}}",
+          "€{{prix.web.extra.retouches.en}}"
+        ],
+        [
+          "{{prix.web.extra.seo.nom.en}}",
+          "{{prix.web.extra.seo.recu.en}}",
+          "€{{prix.web.extra.seo.en}}"
+        ],
+        [
+          "{{prix.web.extra.illustration.nom.en}}",
+          "{{prix.web.extra.illustration.recu.en}}",
+          "€{{prix.web.extra.illustration.en}}"
+        ],
+        [
+          "{{prix.web.extra.illustrations.nom.en}}",
+          "{{prix.web.extra.illustrations.recu.en}}",
+          "€{{prix.web.extra.illustrations.en}}"
+        ],
+        [
+          "{{prix.web.extra.motion.nom.en}}",
+          "{{prix.web.extra.motion.recu.en}}",
+          "€{{prix.web.extra.motion.en}}"
+        ],
+        [
+          "{{prix.web.extra.reseaux.nom.en}}",
+          "{{prix.web.extra.reseaux.recu.en}}",
+          "€{{prix.web.extra.reseaux.en}}"
+        ]
+      ],
+      "variant": "default"
     },
     {
       "type": "pricing-cards",
@@ -509,8 +648,8 @@
           }
         },
         {
-          "name_fr": "Boutique et TPE",
-          "name_en": "Shop and small business",
+          "name_fr": "Boutique",
+          "name_en": "Shop",
           "price": "{{prix.web.maintenance.boutique}} €",
           "period_fr": "par mois · HT",
           "period_en": "per month · ex VAT",
@@ -527,8 +666,8 @@
             "Four changes a month, WhatsApp support"
           ],
           "cta": {
-            "label_fr": "Choisir Boutique et TPE →",
-            "label_en": "Choose Shop and small business →",
+            "label_fr": "Choisir Boutique →",
+            "label_en": "Choose Shop →",
             "href": "/contact?offer=maintenance-growth&intent=boutique",
             "variant": "primary"
           },
@@ -541,13 +680,13 @@
           "period_fr": "par mois · HT",
           "period_en": "per month · ex VAT",
           "features_fr": [
-            "Tout Boutique et TPE",
+            "Toute la formule Boutique",
             "Deux heures d'intervention incluses par mois",
             "Demandes revues sous 48 heures ouvrées",
             "Contenu à la demande jusqu'à quatre heures par mois, support prioritaire"
           ],
           "features_en": [
-            "Everything in Shop and small business",
+            "Everything in Shop",
             "Two hours of work included each month",
             "Requests reviewed within 48 business hours",
             "Content on request up to four hours a month, priority support"
@@ -588,15 +727,15 @@
       "items": [
         {
           "q_fr": "Combien coûte la création d'un site internet pour une PME ?",
-          "a_fr": "Le prix suit la taille de votre structure, sans devis. Solopreneur ou micro-entreprise (1 à 2 personnes) : site vitrine de 5 pages à {{prix.web.solo.site}} € HT, boutique jusqu'à 50 produits à {{prix.web.solo.boutique}} € HT. TPE de 3 à 10 personnes : site de 6 à 12 pages à {{prix.web.tpe.site}} € HT, boutique jusqu'à 200 produits à {{prix.web.tpe.boutique}} € HT. PME de plus de 10 personnes : site corporate ou refonte d'environ 20 pages à {{prix.web.pme.site}} € HT, boutique jusqu'à 500 produits à {{prix.web.pme.boutique}} € HT. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.solo}} € HT par mois, hébergement et maintenance compris, engagement 24 mois.",
+          "a_fr": "Trois prix fixes, sans devis : {{prix.web.site.vitrine}} € HT pour un site vitrine de cinq pages, {{prix.web.site.boutique}} € HT pour une boutique en ligne jusqu'à 200 produits, {{prix.web.site.complet}} € HT pour un site complet d'environ 20 pages, avec la stratégie, les illustrations, le motion design et un kit design. Vous ajoutez ensuite vos options, chacune à prix fixe. Exemple : un site de huit pages en deux langues coûte {{prix.web.site.vitrine}} € + 3 pages à {{prix.web.extra.page}} € + une langue à {{prix.web.extra.langue}} €, soit {{prix.web.exemple.vitrine}} € HT. Sans mise de départ, le site par abonnement démarre à {{prix.web.waas.vitrine}} € HT par mois, hébergement et maintenance compris, engagement 24 mois.",
           "q_en": "How much does it cost to create a website for an SMB?",
-          "a_en": "The price follows the size of your business, with no quote. Solopreneur or micro-business (1 to 2 people): 5-page showcase site at €{{prix.web.solo.site.en}} excl. VAT, shop up to 50 products at €{{prix.web.solo.boutique.en}}. Small business of 3 to 10 people: 6-to-12-page site at €{{prix.web.tpe.site.en}}, shop up to 200 products at €{{prix.web.tpe.boutique.en}}. SME of more than 10 people: corporate site or redesign of about 20 pages at €{{prix.web.pme.site.en}}, shop up to 500 products at €{{prix.web.pme.boutique.en}}. With no upfront cost, the website subscription starts at €{{prix.web.waas.solo.en}} excl. VAT a month, hosting and maintenance included, 24-month commitment."
+          "a_en": "Three fixed prices, with no quote: €{{prix.web.site.vitrine.en}} excl. VAT for a five-page showcase website, €{{prix.web.site.boutique.en}} for an online shop of up to 200 products, €{{prix.web.site.complet.en}} for a complete website of about 20 pages, with strategy, illustrations, motion design and a design kit. You then add your options, each at a fixed price. Example: an eight-page site in two languages costs €{{prix.web.site.vitrine.en}} + 3 pages at €{{prix.web.extra.page.en}} + one language at €{{prix.web.extra.langue.en}}, or €{{prix.web.exemple.vitrine.en}} excl. VAT. With no upfront cost, the website subscription starts at €{{prix.web.waas.vitrine.en}} excl. VAT a month, hosting and maintenance included, 24-month commitment."
         },
         {
           "q_fr": "Combien coûte la maintenance d'un site ?",
           "q_en": "How much does website maintenance cost?",
-          "a_fr": "Trois abonnements, sans engagement. Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois et support par e-mail. Boutique et TPE à {{prix.web.maintenance.boutique}} € HT : en plus, suivi SEO mensuel, contrôle des paiements, commandes et formulaires, quatre modifications par mois et WhatsApp. Sérénité à {{prix.web.maintenance.serenite}} € HT : en plus, deux heures d'intervention incluses par mois, demandes revues sous 48 heures ouvrées et support prioritaire.",
-          "a_en": "Three subscriptions, with no commitment. Essential at €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small changes a month and email support. Shop and small business at €{{prix.web.maintenance.boutique.en}}: on top, monthly SEO follow-up, checks on payments, orders and forms, four changes a month and WhatsApp. Peace of mind at €{{prix.web.maintenance.serenite.en}}: on top, two hours of work included each month, requests reviewed within 48 business hours and priority support."
+          "a_fr": "Trois abonnements, sans engagement. Essentielle à {{prix.web.maintenance.essentielle}} € HT par mois : mises à jour, sauvegardes, sécurité, supervision, HTTPS, deux petites modifications par mois et support par e-mail. Boutique à {{prix.web.maintenance.boutique}} € HT : en plus, suivi SEO mensuel, contrôle des paiements, commandes et formulaires, quatre modifications par mois et WhatsApp. Sérénité à {{prix.web.maintenance.serenite}} € HT : en plus, deux heures d'intervention incluses par mois, demandes revues sous 48 heures ouvrées et support prioritaire.",
+          "a_en": "Three subscriptions, with no commitment. Essential at €{{prix.web.maintenance.essentielle.en}} excl. VAT a month: updates, backups, security, monitoring, HTTPS, two small changes a month and email support. Shop at €{{prix.web.maintenance.boutique.en}}: on top, monthly SEO follow-up, checks on payments, orders and forms, four changes a month and WhatsApp. Peace of mind at €{{prix.web.maintenance.serenite.en}}: on top, two hours of work included each month, requests reviewed within 48 business hours and priority support."
         },
         {
           "q_fr": "Waimia est-elle une agence web ?",

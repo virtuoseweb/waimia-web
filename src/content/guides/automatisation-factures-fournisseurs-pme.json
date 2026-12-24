@@ -191,7 +191,7 @@
     },
     {
       "q": "Combien coûte l'automatisation des factures fournisseurs ?",
-      "a": "Les éditeurs de logiciels donnent leurs tarifs sur leurs sites. Chez Waimia, un agent de traitement de documents démarre par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT par heure ; la mise en production relève du pilote, dès {{prix.pilote}} € HT. L'usage du modèle, facturé au volume, s'ajoute."
+      "a": "Les éditeurs de logiciels donnent leurs tarifs sur leurs sites. Chez Waimia, un agent de traitement de documents se met en production avec un pilote, dès {{prix.pilote}} € HT ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle s'ajoute, refacturé au coût réel, sans marge."
     },
     {
       "q": "Les factures PDF vont-elles disparaître ?",
@@ -229,7 +229,7 @@
     },
     {
       "q": "How much does supplier invoice automation cost?",
-      "a": "Software vendors list their prices on their sites. At Waimia, a document processing agent starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour; going into production is part of the pilot, from €{{prix.pilote.en}} excl. VAT. Model usage, billed by volume, comes on top."
+      "a": "Software vendors list their prices on their sites. At Waimia, a document processing agent goes into production with a pilot, from €{{prix.pilote.en}} excl. VAT; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Model usage comes on top, passed on at actual cost, with no margin."
     },
     {
       "q": "Will PDF invoices disappear?",
@@ -284,8 +284,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
       "updatedDate": "23 décembre 2026"
@@ -560,8 +560,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Que coûte l'automatisation des factures ?</h2>\n<p>Côté prix, un agent de traitement de documents démarre chez Waimia par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT par heure selon le nombre de types de documents et d'outils à connecter. S'ajoute l'usage du modèle, facturé au volume par son éditeur. Détail sur la page des <a href=\"/tarifs\">tarifs</a> et dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA en PME</a>.</p>\n<p>La fiche de la DGFiP vise les factures échangées entre professionnels en France. Avec un fournisseur établi à l'étranger, prévoyez de continuer à lire des PDF.</p>",
-      "html_en": "<h2>What does invoice automation cost?</h2>\n<p>On price, a document processing agent starts at Waimia with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour depending on the number of document types and tools to connect. Model usage, billed by volume by its vendor, comes on top. Details on the <a href=\"/tarifs\">pricing page</a> and in the guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>.</p>\n<p>The DGFiP factsheet covers invoices exchanged between professionals in France. With a supplier established abroad, plan to keep reading PDFs.</p>"
+      "html_fr": "<h2>Que coûte l'automatisation des factures ?</h2>\n<p>Côté prix, un agent de traitement de documents démarre chez Waimia avec un pilote, dès {{prix.pilote}} € HT, précédé d'un sprint de cadrage de 10 heures à {{prix.sprint}} € HT si le périmètre reste flou ; le prix du devis dépend du nombre de types de documents et d'outils à connecter. S'ajoute l'usage du modèle, refacturé au coût réel, sans marge. Détail sur la page des <a href=\"/tarifs\">tarifs</a> et dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">combien coûte un agent IA en PME</a>.</p>\n<p>La fiche de la DGFiP vise les factures échangées entre professionnels en France. Avec un fournisseur établi à l'étranger, prévoyez de continuer à lire des PDF.</p>",
+      "html_en": "<h2>What does invoice automation cost?</h2>\n<p>On price, a document processing agent starts at Waimia with a pilot, from €{{prix.pilote.en}} excl. VAT, preceded by a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT if the scope is still unclear; the price on the quote depends on the number of document types and tools to connect. Model usage comes on top, passed on at actual cost, with no margin. Details on the <a href=\"/tarifs\">pricing page</a> and in the guide <a href=\"/ressources/guides/cout-projet-ia-pme#cout-agent-ia\">how much an AI agent costs an SMB</a>.</p>\n<p>The DGFiP factsheet covers invoices exchanged between professionals in France. With a supplier established abroad, plan to keep reading PDFs.</p>"
     },
     {
       "type": "editorial-prose",
@@ -662,13 +662,11 @@
     },
     {
       "type": "lead-capture-band",
-      "lead_magnet": "charte-ia-entreprise",
+      "lead_magnet": "grille-cadrage-agent-ia",
       "background": "ink",
-      "anchor_id": "recevoir-charte-ia-factures",
-      "kicker_fr": "§ Charte IA · PDF gratuit",
-      "kicker_en": "§ AI charter · free PDF",
-      "h2_fr": "Avant d'envoyer vos factures à un modèle : fixez les données autorisées avec la charte IA",
-      "h2_en": "Before sending your invoices to a model: set the permitted data with the AI charter"
+      "anchor_id": "recevoir-grille-cadrage-factures",
+      "h2_fr": "Écrivez ce que l'outil propose et ce qu'une personne valide : recevez la grille de cadrage",
+      "h2_en": "Write what the tool suggests and what a person approves: get the scoping grid"
     },
     {
       "type": "cta-final",
@@ -770,8 +768,8 @@
         {
           "q_fr": "Combien coûte l'automatisation des factures fournisseurs ?",
           "q_en": "How much does supplier invoice automation cost?",
-          "a_fr": "Les éditeurs de logiciels donnent leurs tarifs sur leurs sites. Chez Waimia, un agent de traitement de documents démarre par un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT par heure ; la mise en production relève du pilote, dès {{prix.pilote}} € HT. L'usage du modèle, facturé au volume, s'ajoute.",
-          "a_en": "Software vendors list their prices on their sites. At Waimia, a document processing agent starts with a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour; going into production is part of the pilot, from €{{prix.pilote.en}} excl. VAT. Model usage, billed by volume, comes on top."
+          "a_fr": "Les éditeurs de logiciels donnent leurs tarifs sur leurs sites. Chez Waimia, un agent de traitement de documents se met en production avec un pilote, dès {{prix.pilote}} € HT ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord. L'usage du modèle s'ajoute, refacturé au coût réel, sans marge.",
+          "a_en": "Software vendors list their prices on their sites. At Waimia, a document processing agent goes into production with a pilot, from €{{prix.pilote.en}} excl. VAT; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first. Model usage comes on top, passed on at actual cost, with no margin."
         },
         {
           "q_fr": "Les factures PDF vont-elles disparaître ?",
@@ -789,8 +787,8 @@
       "kicker_en": "§ Before ordering a tool",
       "h2_fr": "Un échantillon de vos factures, un tableau d'écarts, une décision.",
       "h2_en": "A sample of your invoices, a table of errors, a decision.",
-      "subtitle_fr": "Quarante-cinq minutes en visio, gratuites et sans engagement. Le sprint de cadrage de 10 heures à {{prix.sprint}} € HT passe ensuite un échantillon de vos documents dans un prototype et fixe les seuils à partir de la mesure.",
-      "subtitle_en": "Forty-five minutes on a call, free and with no commitment. The 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT then runs a sample of your documents through a prototype and sets the thresholds from the measurement.",
+      "subtitle_fr": "Quarante-cinq minutes en visio, gratuites et sans engagement. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, passe un échantillon de vos documents dans un prototype et fixe les seuils à partir de la mesure.",
+      "subtitle_en": "Forty-five minutes on a call, free and with no commitment. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT runs a sample of your documents through a prototype and sets the thresholds from the measurement.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

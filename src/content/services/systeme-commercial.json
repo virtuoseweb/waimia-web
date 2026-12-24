@@ -2,9 +2,9 @@
   "$schema": "../../schemas/generated/services.page.schema.json",
   "title_fr": "Développement commercial B2B pour PME : système commercial",
   "title_en": "B2B sales development for SMEs: the commercial system",
-  "seoTitle_fr": "Système commercial B2B : dès {{prix.commercial}} € HT/mois",
-  "description_fr": "Développement commercial B2B pour PME : prospection, CRM avec scoring et relances sur une seule base que vous gardez. Dès {{prix.commercial}} € HT par mois, essai gratuit.",
-  "description_en": "B2B sales development for SMBs: prospecting, CRM with scoring and follow-ups on one base you keep. From €{{prix.commercial}} excl. VAT per month, free trial.",
+  "seoTitle_fr": "Développement commercial B2B : prospection à {{prix.commercial}} € HT/mois",
+  "description_fr": "Développement commercial B2B : prospection à {{prix.commercial}} € HT par mois après un essai gratuit ; tri des contacts et relance des devis dès {{prix.pilote}} € HT.",
+  "description_en": "B2B sales development: prospecting at €{{prix.commercial}} excl. VAT a month after a free trial; contact sorting and quote follow-ups from €{{prix.pilote.en}} excl. VAT.",
   "slug": "systeme-commercial",
   "publishedAt": "2026-07-14T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -37,7 +37,7 @@
     },
     {
       "q": "Vous branchez quels CRM et quels outils ?",
-      "a": "CRM : HubSpot, Salesforce et Pipedrive en priorité, en intégration native. Prospection : Apollo, Pharow, Lemlist, Instantly, et Twilio pour la voix et le SMS. IA : Claude et GPT en skills. Pour un autre outil, nous évaluons au cadrage."
+      "a": "CRM : HubSpot, Pipedrive et Odoo en priorité ; Salesforce par son API, après vérification. Prospection : Apollo, Pharow, Lemlist, Instantly, et Twilio pour la voix et le SMS. IA : Claude et GPT en skills. Pour un autre outil, nous évaluons au cadrage."
     },
     {
       "q": "Le système garantit-il des rendez-vous ?",
@@ -45,7 +45,7 @@
     },
     {
       "q": "Qui pilote le système une fois livré ?",
-      "a": "Vous gardez la main, l'IA fait le répétitif. En régie, à {{prix.horaire}} € HT de l'heure, nous lisons vos indicateurs et nous ajustons les séquences. Vous gardez la stack et la donnée, sans captivité."
+      "a": "Vous gardez la main, l'IA fait le répétitif. Après la livraison, nous lisons vos indicateurs et nous ajustons les séquences, à {{prix.horaire}} € HT de l'heure. Vous gardez la stack et la donnée, sans captivité."
     },
     {
       "q": "Quand faut-il externaliser son développement commercial ?",
@@ -71,7 +71,7 @@
     },
     {
       "q": "Which CRMs and tools do you wire in?",
-      "a": "CRM: HubSpot, Salesforce and Pipedrive first, native integration. Prospecting: Apollo, Pharow, Lemlist, Instantly, Twilio for voice and SMS. AI: Claude and GPT as skills. For another tool, we assess at scoping."
+      "a": "CRM: HubSpot, Pipedrive and Odoo first; Salesforce through its API, once checked. Prospecting: Apollo, Pharow, Lemlist, Instantly, Twilio for voice and SMS. AI: Claude and GPT as skills. For another tool, we assess at scoping."
     },
     {
       "q": "Does the system guarantee meetings?",
@@ -79,7 +79,7 @@
     },
     {
       "q": "Who pilots the system once delivered?",
-      "a": "You keep control, the AI does the repetitive work. On a growth retainer, at {{prix.horaire}} € ex VAT an hour, we read your indicators and adjust the sequences. You keep the stack and the data, no lock-in."
+      "a": "You keep control, the AI does the repetitive work. After delivery, we read your indicators and adjust the sequences, at {{prix.horaire}} € ex VAT an hour. You keep the stack and the data, no lock-in."
     },
     {
       "q": "When should you outsource your sales development?",
@@ -94,32 +94,32 @@
     {
       "type": "hero-masthead-card",
       "background": "paper",
-      "kicker_fr": "§ Outils commerciaux",
-      "kicker_en": "§ Sales tooling",
-      "h1_fr": "Un <i class=\"acc\">système commercial</i> B2B sur une seule base.",
-      "h1_en": "A B2B <i class=\"acc\">sales system</i> on one base.",
-      "lede_fr": "Quand l'équipe est prise ailleurs, la prospection s'arrête et le pipeline se vide. Un système commercial réunit sur une seule base la prospection automatisée, le CRM avec scoring et routage, et les relances. Nous le déployons et le supervisons pour les PME B2B, et vous gardez l'outil et la donnée. Essai gratuit de {{prix.commercial.essai}} leads, puis dès {{prix.commercial}} € HT par mois, engagé 3 mois puis résiliable.",
-      "lede_en": "A sales system brings prospecting automation, CRM with scoring and routing, and follow-ups onto one base. Waimia deploys and supervises it for B2B SMBs; you keep the tool and the data.",
+      "kicker_fr": "§ Système commercial B2B : prospection, tri, relances",
+      "kicker_en": "§ B2B sales system: prospecting, sorting, follow-ups",
+      "h1_fr": "Développement commercial B2B : des prospects trouvés, des devis <i class=\"acc\">relancés</i>",
+      "h1_en": "B2B sales development: prospects found, quotes <i class=\"acc\">followed up</i>",
+      "lede_fr": "Quand l'équipe est prise ailleurs, la prospection s'arrête et les devis attendent. Nous commençons par chercher vos prospects et leur écrire : {{prix.commercial}} € HT par mois, après un essai gratuit sur {{prix.commercial.essai}} contacts. Le tri des contacts et la relance des devis s'ajoutent ensuite, sur devis, dès {{prix.pilote}} € HT.",
+      "lede_en": "When the team is busy elsewhere, prospecting stops and quotes wait. We start by finding your prospects and writing to them: €{{prix.commercial}} excl. VAT a month, after a free trial on {{prix.commercial.essai}} contacts. Contact sorting and quote follow-ups are added next, on quote, from €{{prix.pilote.en}} excl. VAT.",
       "badges": [
         {
-          "label_fr": "Alimenter",
-          "label_en": "Feed"
+          "label_fr": "Pour vendre à d'autres entreprises",
+          "label_en": "For selling to other companies"
         },
         {
-          "label_fr": "Qualifier",
-          "label_en": "Qualify"
+          "label_fr": "TPE et PME, jusqu'à 250 personnes",
+          "label_en": "Businesses of up to 250 people"
         },
         {
-          "label_fr": "Relancer",
-          "label_en": "Follow up"
+          "label_fr": "Essai gratuit, sans carte",
+          "label_en": "Free trial, no card"
         },
         {
-          "label_fr": "Piloter",
-          "label_en": "Pilot"
+          "label_fr": "Trois mois, puis vous arrêtez quand vous voulez",
+          "label_en": "Three months, then you stop whenever you want"
         }
       ],
-      "cta_sub_fr": "Audit de 45 minutes, gratuit et sans engagement. Pour la partie devis, notre <a href=\"/ressources/guides/devis-automatise\">guide du devis automatisé</a> donne la méthode pas à pas.",
-      "cta_sub_en": "45-min audit, free and with no commitment.",
+      "cta_sub_fr": "45 minutes en visio, gratuites : un compte rendu écrit vous dit s'il faut d'abord prospecter ou relancer. Pour la partie devis, notre <a href=\"/ressources/guides/devis-automatise\">guide du devis automatisé</a> donne la méthode pas à pas.",
+      "cta_sub_en": "45 minutes by video call, free: a written report tells you whether to prospect or follow up first. For quotes, our <a href=\"/ressources/guides/devis-automatise\">automated quote guide</a> gives the method step by step.",
       "cta_primary": {
         "label_fr": "Réserver l'audit gratuit →",
         "label_en": "Book the free audit →",
@@ -127,8 +127,8 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Voir les leviers",
-        "label_en": "See the levers",
+        "label_fr": "Voir ce qui est compris",
+        "label_en": "See what is included",
         "href": "#modules",
         "variant": "ghost"
       },
@@ -139,31 +139,42 @@
     {
       "type": "proof-bar",
       "background": "paper",
-      "kicker_fr": "§ En bref",
-      "kicker_en": "§ At a glance",
+      "kicker_fr": "§ Par quoi commencer, et à quel prix",
+      "kicker_en": "§ Where to start, and at what price",
       "metrics": [
         {
-          "value": "Dès {{prix.commercial}} €",
-          "label_fr": "HT par mois, prix d'entrée ; essai gratuit : {{prix.commercial.essai}} leads, 0 €",
-          "label_en": "ex VAT a month, entry price; free trial: {{prix.commercial.essai}} leads, 0 €",
+          "value": "{{prix.commercial.essai}} contacts",
+          "label_fr": "offerts à l'essai, pour juger le ciblage avant de payer",
+          "label_en": "free during the trial, to judge the targeting before you pay",
           "emphasis": true
         },
         {
-          "value": "Chaque lead",
-          "label_fr": "noté, affecté, relancé",
-          "label_en": "scored, assigned, followed up"
+          "value": "{{prix.commercial}} €",
+          "label_fr": "HT par mois : la prospection, trois mois au moins",
+          "label_en": "excl. VAT per month: prospecting, for at least three months",
+          "emphasis": false
         },
         {
-          "value": "1 CRM, 1 base",
-          "label_fr": "prospection, scoring et relance sur la même donnée",
-          "label_en": "prospecting, scoring and follow-up on one dataset"
+          "value": "{{prix.pilote}} €",
+          "label_fr": "HT, premier prix sur devis : le tri des contacts ou la relance des devis",
+          "label_en": "excl. VAT, entry price on quote: contact sorting or quote follow-ups",
+          "emphasis": false
         },
         {
-          "value": "Multicanal",
-          "label_fr": "email, LinkedIn, voix et SMS",
-          "label_en": "email, LinkedIn, voice and SMS"
+          "value": "1 CRM",
+          "label_fr": "votre fichier clients, où tout arrive et que vous gardez",
+          "label_en": "your customer records, where everything lands and which you keep",
+          "emphasis": false
         }
       ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "anchor": "modules",
+      "html_fr": "<h2>La prospection d'abord ; le tri et la relance s'ajoutent</h2>\n<p>Chaque ligne se prend seule. Vos devis partent déjà, et personne ne les relance ? Commencez alors par la relance.</p>\n<table><thead><tr><th>Ce que l'offre réunit</th><th>Ce qui est compris</th><th>Prix, hors taxes</th></tr></thead><tbody><tr><td>L'essai</td><td>Une visio et une liste de {{prix.commercial.essai}} contacts, pour juger le ciblage. Ni carte ni engagement.</td><td>Gratuit</td></tr><tr><td><a href=\"/services/prospection-automatisee\">La prospection</a></td><td>Jusqu'à 400 contacts par mois et quatre séquences d'e-mails, rédigées et suivies. Sur LinkedIn, les messages partent à la main, après votre accord.</td><td>{{prix.commercial}} € par mois, trois mois au moins</td></tr><tr><td><a href=\"/services/crm-scoring-routing\">Le tri des contacts dans votre CRM</a></td><td>Doublons retirés, contacts notés selon vos critères, puis confiés au bon commercial</td><td>Dès {{prix.pilote}} €, sur devis</td></tr><tr><td><a href=\"/services/sequences-de-suivi\">La relance des devis</a></td><td>Trois messages au plus, que votre commercial valide ; tout s'arrête dès que le client répond</td><td>Dès {{prix.pilote}} €, sur devis</td></tr><tr><td>La prise en main</td><td>La documentation et la formation ; les listes, les séquences et le CRM vous sont remis</td><td>Comprise dans le devis</td></tr><tr><td>Ce qui reste à votre charge</td><td>L'abonnement de votre CRM ; au-delà du forfait, les envois et les crédits de recherche</td><td>Le prix de l'éditeur, ou le coût réel</td></tr></tbody></table>\n<p>Personne ne vous trouve encore en ligne ? Le site et le référencement sont dans le <a href=\"/services/systeme-acquisition\">système d'acquisition</a>.</p>",
+      "html_en": "<h2>Prospecting first; sorting and follow-ups come on top</h2>\n<p>Each row can be taken on its own. Your quotes already go out, and nobody follows them up? Then start with the follow-ups.</p>\n<table><thead><tr><th>What the offer brings together</th><th>What is included</th><th>Price, excl. VAT</th></tr></thead><tbody><tr><td>The trial</td><td>One video call and a list of {{prix.commercial.essai}} contacts, to judge the targeting. No card, no commitment.</td><td>Free</td></tr><tr><td><a href=\"/services/prospection-automatisee\">Prospecting</a></td><td>Up to 400 contacts a month and four email sequences, written and monitored. On LinkedIn, messages are sent by hand, once you agree.</td><td>€{{prix.commercial}} a month, for at least three months</td></tr><tr><td><a href=\"/services/crm-scoring-routing\">Contact sorting in your CRM</a></td><td>Duplicates removed, contacts scored on your criteria, then handed to the right salesperson</td><td>From €{{prix.pilote.en}}, on quote</td></tr><tr><td><a href=\"/services/sequences-de-suivi\">Quote follow-ups</a></td><td>Three messages at most, approved by your salesperson; everything stops as soon as the client replies</td><td>From €{{prix.pilote.en}}, on quote</td></tr><tr><td>Handover</td><td>Documentation and training; the lists, the sequences and the CRM are handed over to you</td><td>Included in the quote</td></tr><tr><td>What stays at your expense</td><td>Your CRM subscription; beyond the package, extra sends and search credits</td><td>The publisher's price, or actual cost</td></tr></tbody></table>\n<p>Nobody finds you online yet? The website and search visibility are in the <a href=\"/services/systeme-acquisition\">acquisition system</a>.</p>"
     },
     {
       "type": "definition-extract",
@@ -212,8 +223,8 @@
           "label_en": "CRM, scoring and routing"
         },
         {
-          "label_fr": "CRM (HubSpot, Salesforce)",
-          "label_en": "CRM (HubSpot, Salesforce)"
+          "label_fr": "CRM (HubSpot, Pipedrive)",
+          "label_en": "CRM (HubSpot, Pipedrive)"
         }
       ]
     },
@@ -272,7 +283,7 @@
       "kicker_en": "§ Deliverables",
       "title_fr": "Ce que vous récupérez concrètement",
       "title_en": "What you get concretely",
-      "lead_fr": "Tout est transféré : les listes, les séquences, le CRM et la documentation restent chez vous. Sur ce que l'IA change pour une équipe commerciale, lisez <a href=\"/blog/ia-equipe-commerciale\">préparer les rendez-vous et prospecter dans les règles</a>.",
+      "lead_fr": "Tout est transféré : les listes, les séquences, le CRM et la documentation vous sont remis. Sur ce que l'IA change pour une équipe commerciale, lisez <a href=\"/blog/ia-equipe-commerciale\">préparer les rendez-vous et prospecter dans les règles</a>.",
       "lead_en": "Everything is handed over: the lists, the sequences, the CRM and the documentation stay with you.",
       "items": [
         {
@@ -340,60 +351,6 @@
           "illustration_src": "/images/line-art/swi-livrable-mode-operatoire.svg",
           "illustration_alt_fr": "Un mode opératoire documenté pour rendre l'équipe autonome",
           "illustration_alt_en": "A documented operating manual to make the team autonomous"
-        }
-      ]
-    },
-    {
-      "type": "hover-reveal-list",
-      "anchor": "modules",
-      "background": "paper-3",
-      "reveal_mode": "cursor",
-      "kicker_fr": "§ Les leviers",
-      "kicker_en": "§ The levers",
-      "h2_fr": "Trois leviers, une même <i>base</i>",
-      "h2_en": "Three levers, one shared <i>base</i>",
-      "lede_fr": "Chaque levier existe seul et se branche sur le même CRM. Ouvrez celui qui vous concerne.",
-      "lede_en": "Each lever stands alone and connects to the same CRM. Open the one that concerns you.",
-      "items": [
-        {
-          "label_fr": "Prospection automatisée",
-          "label_en": "Automated prospecting",
-          "meta_fr": "Alimenter · l'outbound qui vise les comptes cibles",
-          "meta_en": "Feed · the outbound that targets the accounts",
-          "media_src": "/images/illustrations/ds/gentleman-craftsman-go-work-paper.webp",
-          "media_alt_fr": "Un homme en costume et casque de chantier tape sur un ordinateur portable devant des hommes en costume vus de dos.",
-          "media_alt_en": "A man in a suit and hard hat types on a laptop in front of men in suits seen from behind.",
-          "link_href": "/services/prospection-automatisee"
-        },
-        {
-          "label_fr": "CRM, scoring et routing",
-          "label_en": "CRM, scoring and routing",
-          "meta_fr": "Qualifier · le lead noté et routé au bon commercial",
-          "meta_en": "Qualify · the lead scored and routed to the right rep",
-          "media_src": "/images/illustrations/ds/chess-paper.webp",
-          "media_alt_fr": "Un plateau d'échecs dont les pièces s'envolent, une silhouette tombe parmi elles.",
-          "media_alt_en": "A chessboard whose pieces fly off, with a figure falling among them.",
-          "link_href": "/services/crm-scoring-routing"
-        },
-        {
-          "label_fr": "Séquences de suivi",
-          "label_en": "Follow-up sequences",
-          "meta_fr": "Relancer · les relances déclenchées automatiquement",
-          "meta_en": "Follow up · the reminders triggered automatically",
-          "media_src": "/images/illustrations/ds/woman-computer-paper.webp",
-          "media_alt_fr": "Une femme assise dans un fauteuil, un ordinateur portable sur les genoux, devant l'ombre agrandie d'une femme qui tape sur un portable.",
-          "media_alt_en": "A woman seated in an armchair with a laptop on her knees, in front of the enlarged shadow of a woman typing on a laptop.",
-          "link_href": "/services/sequences-de-suivi"
-        },
-        {
-          "label_fr": "Visibilité web",
-          "label_en": "Web visibility",
-          "meta_fr": "En amont · le site et le contenu qui amènent la demande",
-          "meta_en": "Upstream · the site and content that bring demand",
-          "media_src": "/images/illustrations/ds/car-on-the-road-paper.webp",
-          "media_alt_fr": "Vue du dessus d'une voiture blanche sur une route à deux voies.",
-          "media_alt_en": "Top view of a white car on a two-lane road.",
-          "link_href": "/services/systeme-acquisition"
         }
       ]
     },
@@ -486,9 +443,9 @@
           "sector_fr": "Patrimoine / Média local",
           "sector_en": "Heritage / Local media",
           "duration": "6 sem.",
-          "stack": "Création · Abonnement · SEO",
-          "impact_fr": "Site créé de zéro : plus de 40 articles publiés, plus de 150 membres et plus de 35 abonnés payants en 3 mois. Une base de contacts sur laquelle brancher des séquences.",
-          "impact_en": "Site built from scratch: 40+ articles published, 150+ members and 35+ paying subscribers in 3 months. A contact base to plug sequences into.",
+          "stack": "Création · Espace membre · SEO",
+          "impact_fr": "Site créé de zéro : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026). Une base de contacts sur laquelle brancher des séquences.",
+          "impact_en": "Built from scratch: 2,000 members and over 4,000 newsletter subscribers (December 2026). A contact base to plug sequences into.",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
           "media_alt_fr": "Quatre personnes de dos, mallette à la main, regardent un téléviseur accroché à un mur rouge.",
@@ -500,8 +457,8 @@
           "sector_en": "Eco-friendly e-commerce",
           "duration": "8 sem.",
           "stack": "Refonte · E-commerce · Perf",
-          "impact_fr": "Refonte complète : chargement mobile de 5,2 à 2,4 secondes, rétention des visiteurs de 32 % à 43 %, coût de maintenance mensuel de 500 à 80 euros.",
-          "impact_en": "Full rebuild: mobile load time from 5.2 to 2.4 seconds, visitor retention from 32% to 43%, monthly maintenance cost from 500 to 80 euros.",
+          "impact_fr": "Refonte complète : chargement mobile de 5,2 à 2,4 secondes, coût de maintenance mensuel de 500 à 80 euros.",
+          "impact_en": "Full rebuild: mobile load time from 5.2 to 2.4 seconds, monthly maintenance cost from 500 to 80 euros.",
           "href": "/cas-clients/balzeo",
           "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-ink.webp",
           "media_alt_fr": "Une boutique en coupe : la salle de vente et la réserve de la boutique écoresponsable refondue.",
@@ -519,8 +476,8 @@
       "kicker_en": "§ Pricing",
       "h2_fr": "Un essai gratuit, puis une formule pour alimenter votre <i class=\"acc\">pipeline</i>",
       "h2_en": "A free trial, then one plan to feed your <i class=\"acc\">pipeline</i>",
-      "lede_fr": "Nous entrons par la prospection : un essai gratuit de {{prix.commercial.essai}} leads, à 0 €, puis l'abonnement Prospection à {{prix.commercial}} € HT par mois, engagé 3 mois puis résiliable à tout moment. Il se prend seul ou s'ajoute à un pack marketing digital. Le CRM, le scoring et les séquences de suivi se câblent en régie growth. Pas de projet à cinq chiffres.",
-      "lede_en": "You enter through prospecting: a free trial of {{prix.commercial.essai}} leads, at 0 €, then the Prospecting subscription at €{{prix.commercial}} excl. VAT per month, with a 3-month minimum term, then cancel at any time. Take it on its own or add it to a digital marketing pack. The CRM, scoring and follow-up sequences wire in on a growth retainer. No five-figure project.",
+      "lede_fr": "Nous entrons par la prospection : un essai gratuit de {{prix.commercial.essai}} leads, à 0 €, puis l'abonnement Prospection à {{prix.commercial}} € HT par mois, engagé 3 mois puis résiliable à tout moment. Il se prend seul ou s'ajoute à un pack marketing digital. Le CRM, le scoring et les séquences de suivi se chiffrent sur devis, dès {{prix.pilote}} € HT.",
+      "lede_en": "You enter through prospecting: a free trial of {{prix.commercial.essai}} leads, at 0 €, then the Prospecting subscription at €{{prix.commercial}} excl. VAT per month, with a 3-month minimum term, then cancel at any time. Take it on its own or add it to a digital marketing pack. The CRM, scoring and follow-up sequences are quoted, from €{{prix.pilote.en}} excl. VAT.",
       "tiers": [
         {
           "name_fr": "Essai gratuit",
@@ -588,8 +545,8 @@
           "featured": true
         }
       ],
-      "footnote_fr": "L'essai est gratuit, sans engagement : une visio et {{prix.commercial.essai}} leads offerts. Prospection est un abonnement mensuel HT, engagé 3 mois puis résiliable à tout moment ; crédits supplémentaires et envois au-delà du forfait refacturés au coût réel. Le CRM, le scoring et les séquences de suivi se font en régie growth, {{prix.horaire}} € de l'heure, en sprints : nous estimons le temps ensemble, vous validez, nous exécutons. Un site web suit la grille à prix fixe de la page tarifs. Une application (CRM sur mesure, portail) se chiffre sur les 4 socles, de 2 000 à 10 000 € HT. Aucun abonnement caché, aucune captivité : à la fin, le système reste à votre nom, documenté et transférable.",
-      "footnote_en": "The trial is free, no commitment: a video call and {{prix.commercial.essai}} leads on us. Prospecting is a monthly ex-VAT subscription with a 3-month minimum term, then cancel at any time; extra credits and sends beyond the plan are rebilled at actual cost. The CRM, scoring and follow-up sequences run on a growth retainer, {{prix.horaire}} € an hour, in sprints: we size the time together, you validate, we execute. A website follows the fixed-price grid on the pricing page. An application (bespoke CRM, portal) is priced on the 4 tiers, from 2,000 to 10,000 € ex VAT. No hidden subscription, no lock-in: at the end, the system stays in your name, documented and transferable."
+      "footnote_fr": "L'essai est gratuit, sans engagement : une visio et {{prix.commercial.essai}} leads offerts. Prospection est un abonnement mensuel HT, engagé 3 mois puis résiliable à tout moment ; crédits supplémentaires et envois au-delà du forfait refacturés au coût réel. Le CRM, le scoring et les séquences de suivi sont au prix du devis, que vous validez avant de commencer ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Un site web suit la grille à prix fixe de la page tarifs. Une application (CRM sur mesure, portail) se chiffre sur les 4 socles, de 2 000 à 10 000 € HT. Aucun abonnement caché, aucune captivité : à la fin, le système vous est remis, documenté et transférable.",
+      "footnote_en": "The trial is free, no commitment: a video call and {{prix.commercial.essai}} leads on us. Prospecting is a monthly ex-VAT subscription with a 3-month minimum term, then cancel at any time; extra credits and sends beyond the plan are rebilled at actual cost. The CRM, scoring and follow-up sequences are at the price on the quote, which you approve before we start; after delivery, a change is billed at {{prix.horaire}} € ex VAT an hour. A website follows the fixed-price grid on the pricing page. An application (bespoke CRM, portal) is priced on the 4 tiers, from 2,000 to 10,000 € ex VAT. No hidden subscription, no lock-in: at the end, the system is handed over to you, documented and transferable."
     },
     {
       "type": "eeat-panel",
@@ -639,8 +596,8 @@
         {
           "q_fr": "Vous branchez quels CRM et quels outils ?",
           "q_en": "Which CRMs and tools do you wire in?",
-          "a_fr": "CRM : HubSpot, Salesforce et Pipedrive en priorité, en intégration native. Prospection : Apollo, Pharow, Lemlist, Instantly, et Twilio pour la voix et le SMS. IA : Claude et GPT en skills. Pour un autre outil, nous évaluons au cadrage.",
-          "a_en": "CRM: HubSpot, Salesforce and Pipedrive first, native integration. Prospecting: Apollo, Pharow, Lemlist, Instantly, Twilio for voice and SMS. AI: Claude and GPT as skills. For another tool, we assess at scoping."
+          "a_fr": "CRM : HubSpot, Pipedrive et Odoo en priorité ; Salesforce par son API, après vérification. Prospection : Apollo, Pharow, Lemlist, Instantly, et Twilio pour la voix et le SMS. IA : Claude et GPT en skills. Pour un autre outil, nous évaluons au cadrage.",
+          "a_en": "CRM: HubSpot, Pipedrive and Odoo first; Salesforce through its API, once checked. Prospecting: Apollo, Pharow, Lemlist, Instantly, Twilio for voice and SMS. AI: Claude and GPT as skills. For another tool, we assess at scoping."
         },
         {
           "q_fr": "Le système garantit-il des rendez-vous ?",
@@ -651,8 +608,8 @@
         {
           "q_fr": "Qui pilote le système une fois livré ?",
           "q_en": "Who pilots the system once delivered?",
-          "a_fr": "Vous gardez la main, l'IA fait le répétitif. En régie, à {{prix.horaire}} € HT de l'heure, nous lisons vos indicateurs et nous ajustons les séquences. Vous gardez la stack et la donnée, sans captivité.",
-          "a_en": "You keep control, the AI does the repetitive work. On a growth retainer, at {{prix.horaire}} € ex VAT an hour, we read your indicators and adjust the sequences. You keep the stack and the data, no lock-in."
+          "a_fr": "Vous gardez la main, l'IA fait le répétitif. Après la livraison, nous lisons vos indicateurs et nous ajustons les séquences, à {{prix.horaire}} € HT de l'heure. Vous gardez la stack et la donnée, sans captivité.",
+          "a_en": "You keep control, the AI does the repetitive work. After delivery, we read your indicators and adjust the sequences, at {{prix.horaire}} € ex VAT an hour. You keep the stack and the data, no lock-in."
         },
         {
           "q_fr": "Quand faut-il externaliser son développement commercial ?",
@@ -696,5 +653,6 @@
         }
       ]
     }
-  ]
+  ],
+  "seoTitle_en": "B2B sales development: prospecting at €{{prix.commercial}} a month"
 }

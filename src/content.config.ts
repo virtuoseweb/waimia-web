@@ -687,6 +687,8 @@ const authors = defineCollection({
           institution: z.string(),
           degree_fr: z.string(),
           degree_en: z.string(),
+          details_fr: z.string().optional(),
+          details_en: z.string().optional(),
           url: z.string().url().optional(),
         }),
       )

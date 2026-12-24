@@ -147,8 +147,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -190,8 +190,8 @@
         },
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "le sprint de cadrage de 10 heures, à prix fixe, chez Waimia",
-          "label_en": "the 10-hour scoping sprint, at a fixed price, at Waimia"
+          "label_fr": "le sprint de cadrage de 10 heures, facultatif et à prix fixe, chez Waimia",
+          "label_en": "the optional 10-hour scoping sprint, at a fixed price, at Waimia"
         }
       ]
     },
@@ -238,7 +238,7 @@
         [
           "3. Base indexée sur vos sources",
           "Documents découpés et indexés, droits d'accès repris, réponses citées (RAG).",
-          "Sur devis. Chez Waimia : audit gratuit, puis sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis {{prix.horaire}} € HT de l'heure.",
+          "Sur devis. Chez Waimia : audit gratuit, puis la réalisation au prix du devis, dès {{prix.pilote}} € HT ; sprint de cadrage facultatif à {{prix.sprint}} € HT pour 10 heures.",
           "Développement, hébergement et maintenance à prévoir. La qualité des réponses suit celle des documents."
         ]
       ],
@@ -258,7 +258,7 @@
         [
           "3. An index built on your sources",
           "Documents split and indexed, access rights reused, answers cited (RAG).",
-          "On quote. At Waimia: free audit, then a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} excl. VAT per hour.",
+          "On quote. At Waimia: free audit, then the build at the price on the quote, from €{{prix.pilote.en}} excl. VAT; optional scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours.",
           "Development, hosting and maintenance to plan for. Answer quality follows document quality."
         ]
       ]
@@ -330,8 +330,8 @@
     {
       "type": "editorial-prose",
       "background": "paper-2",
-      "html_fr": "<h2>Quels sont les cinq postes de coût ?</h2>\n<ol>\n<li>Les abonnements, dont les prix publics figurent dans le tableau ci-dessus. Ils pèsent peu face aux postes suivants.</li>\n<li>Le tri et la rédaction des documents. Votre équipe passe des heures à choisir le document qui fait foi, réécrire ce qui est obscur et supprimer ce qui est périmé. Aucun prix public ne le chiffre : mesurez-le sur un service pilote.</li>\n<li>La mise en place, pour une base indexée seulement. Chez Waimia : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis {{prix.horaire}} € HT de l'heure ou devis après l'audit.</li>\n<li>La tenue à jour. Une base sans responsable vieillit ; on la paie en heures internes ou en forfait mensuel, et notre palier d'entrée, « {{prix.maintenance.p1.nom}} », coûte {{prix.maintenance.p1}} € HT par mois.</li>\n<li>L'usage du modèle, facturé au texte traité. Pour une petite base placée en entier dans la requête, Anthropic indique que la mise en cache d'une invite fréquente réduit la latence de plus de moitié et les coûts jusqu'à 90 % (septembre 2024). Les prix de l'API sont détaillés dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme\">combien coûte un projet IA en PME</a>.</li>\n</ol>\n<p>Le tri des documents est le poste le plus facile à oublier, donc je le chiffre en premier. Pour savoir si le projet rapportera plus qu'il ne coûte, suivez la méthode du guide <a href=\"/ressources/guides/roi-automatisation\">mesurer le ROI d'une automatisation</a> : une mesure de départ, un coût complet, puis un seuil de rentabilité.</p>",
-      "html_en": "<h2>What are the five cost lines?</h2>\n<ol>\n<li><strong>Subscriptions.</strong> Public prices are in the table above. They weigh little next to the following lines.</li>\n<li><strong>Sorting and writing the documents.</strong> These are hours of your team: choosing the authoritative document, rewriting what is unclear, deleting what is outdated. No public price says what it costs, and we put forward no figure: measure it on a pilot department.</li>\n<li><strong>Setup</strong>, only for an indexed base. At Waimia: a free 45-minute audit, a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} excl. VAT per hour or a quote after the audit.</li>\n<li><strong>Keeping it up to date.</strong> A base with no owner ages. It is paid in internal hours or through a monthly flat fee: Waimia's entry tier, “{{prix.maintenance.p1.nom.en}}”, costs €{{prix.maintenance.p1}} excl. VAT per month.</li>\n<li><strong>Model usage.</strong> Tokens are paid for the text processed. For a small base placed whole in the request, Anthropic states that caching a frequent prompt cuts latency by more than half and costs by up to 90% (September 2024). API prices are detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme\">how much an AI project costs an SMB</a>.</li>\n</ol>\n<p>To know whether the project will bring in more than it costs, the method is in the guide <a href=\"/ressources/guides/roi-automatisation\">measuring automation ROI</a>: a baseline measurement, a full cost, then a break-even point.</p>"
+      "html_fr": "<h2>Quels sont les cinq postes de coût ?</h2>\n<ol>\n<li>Les abonnements, dont les prix publics figurent dans le tableau ci-dessus. Ils pèsent peu face aux postes suivants.</li>\n<li>Le tri et la rédaction des documents. Votre équipe passe des heures à choisir le document qui fait foi, réécrire ce qui est obscur et supprimer ce qui est périmé. Aucun prix public ne le chiffre : mesurez-le sur un service pilote.</li>\n<li>La mise en place, pour une base indexée seulement. Chez Waimia : audit gratuit de 45 minutes, puis réalisation au prix du devis ; un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, sert quand le périmètre reste flou.</li>\n<li>La tenue à jour. Une base sans responsable vieillit ; on la paie en heures internes ou en forfait mensuel, et notre palier d'entrée, « {{prix.maintenance.p1.nom}} », coûte {{prix.maintenance.p1}} € HT par mois.</li>\n<li>L'usage du modèle, facturé au texte traité. Pour une petite base placée en entier dans la requête, Anthropic indique que la mise en cache d'une invite fréquente réduit la latence de plus de moitié et les coûts jusqu'à 90 % (septembre 2024). Les prix de l'API sont détaillés dans le guide <a href=\"/ressources/guides/cout-projet-ia-pme\">combien coûte un projet IA en PME</a>.</li>\n</ol>\n<p>Le tri des documents est le poste le plus facile à oublier, donc je le chiffre en premier. Pour savoir si le projet rapportera plus qu'il ne coûte, suivez la méthode du guide <a href=\"/ressources/guides/roi-automatisation\">mesurer le ROI d'une automatisation</a> : une mesure de départ, un coût complet, puis un seuil de rentabilité.</p>",
+      "html_en": "<h2>What are the five cost lines?</h2>\n<ol>\n<li><strong>Subscriptions.</strong> Public prices are in the table above. They weigh little next to the following lines.</li>\n<li><strong>Sorting and writing the documents.</strong> These are hours of your team: choosing the authoritative document, rewriting what is unclear, deleting what is outdated. No public price says what it costs, and we put forward no figure: measure it on a pilot department.</li>\n<li><strong>Setup</strong>, only for an indexed base. At Waimia: a free 45-minute audit, then the build at the price on the quote; a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT helps when the scope is still unclear.</li>\n<li><strong>Keeping it up to date.</strong> A base with no owner ages. It is paid in internal hours or through a monthly flat fee: Waimia's entry tier, “{{prix.maintenance.p1.nom.en}}”, costs €{{prix.maintenance.p1}} excl. VAT per month.</li>\n<li><strong>Model usage.</strong> Tokens are paid for the text processed. For a small base placed whole in the request, Anthropic states that caching a frequent prompt cuts latency by more than half and costs by up to 90% (September 2024). API prices are detailed in the guide <a href=\"/ressources/guides/cout-projet-ia-pme\">how much an AI project costs an SMB</a>.</li>\n</ol>\n<p>To know whether the project will bring in more than it costs, the method is in the guide <a href=\"/ressources/guides/roi-automatisation\">measuring automation ROI</a>: a baseline measurement, a full cost, then a break-even point.</p>"
     },
     {
       "type": "editorial-prose",

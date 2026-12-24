@@ -49,7 +49,7 @@ const layers = [
       'Excel, Outlook, votre ERP et votre CRM (HubSpot, Salesforce, Pipedrive) restent en place.',
       'PostgreSQL centralise ce qui est dispersé, et des tableaux de bord alimentés automatiquement remplacent le reporting manuel.',
       'Pour une application sur mesure : interface web en React, conçue avec ceux qui s’en servent, données et authentification sur PostgreSQL.',
-      'Le code est versionné dans votre dépôt, hébergé sur vos comptes, avec la documentation et le mode opératoire.',
+      'Le code vous est remis avec son historique, la documentation et le mode opératoire ; l’application tourne sur nos comptes, ou sur les vôtres si vous le demandez.',
     ],
   },
   {

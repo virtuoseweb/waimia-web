@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-05T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "claude",
+  "lead_magnet": "checklist-90-jours-claude",
   "cluster": "claude",
   "tags": [
     "claude-code",
@@ -127,7 +128,7 @@
     },
     {
       "q": "Qui fait quoi si Waimia déploie Claude Code chez nous ?",
-      "a": "On commence par un audit gratuit de 45 minutes pour dire si Claude Code est le bon outil. Si oui, le sprint de cadrage ({{prix.sprint}} euros HT, 10 heures) cadre l'offre, écrit les règles du projet, pose les permissions et livre un premier outil relu et testé. Vous gardez les accès, la configuration et la documentation. La suite fait l'objet d'un devis, à {{prix.horaire}} euros HT de l'heure."
+      "a": "On commence par un audit gratuit de 45 minutes pour dire si Claude Code est le bon outil. Si oui, le projet se chiffre sur un devis que vous validez. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} euros HT, choisit d'abord l'offre, écrit les règles du projet, pose les permissions et livre un premier outil relu et testé. Vous gardez les accès, la configuration et la documentation."
     },
     {
       "q": "Existe-t-il une formation Claude Code, et combien coûte-t-elle ?",
@@ -161,7 +162,7 @@
     },
     {
       "q": "Who does what if Waimia deploys Claude Code for us?",
-      "a": "We start with a free 45-minute audit to tell you whether Claude Code is the right tool. If it is, the scoping sprint (€{{prix.sprint.en}} excl. VAT, 10 hours) scopes the plan, writes the project rules, sets the permissions and delivers a first reviewed and tested tool. You keep the access, the configuration and the documentation. What follows is quoted, at €{{prix.horaire}} per hour excl. VAT."
+      "a": "We start with a free 45-minute audit to tell you whether Claude Code is the right tool. If it is, the project is quoted, and you approve the quote. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT first picks the plan, writes the project rules, sets the permissions and delivers a first reviewed and tested tool. You keep the access, the configuration and the documentation."
     },
     {
       "q": "Is there Claude Code training, and what does it cost?",
@@ -736,7 +737,7 @@
         [
           "Faire faire",
           "Vous n'avez pas de profil technique, ou le chantier touche des données sensibles et des outils en production.",
-          "Sprint de cadrage à {{prix.sprint}} € HT pour 10 heures, puis {{prix.horaire}} € HT de l'heure sur devis validé.",
+          "Réalisation au prix du devis, dès {{prix.pilote}} € HT ; sprint de cadrage facultatif à {{prix.sprint}} € HT pour 10 heures.",
           "Sous-traiter sans récupérer la documentation, les accès et la configuration. Vous devez pouvoir changer de prestataire."
         ]
       ],
@@ -756,7 +757,7 @@
         [
           "Have it done",
           "You have no technical profile, or the project touches sensitive data and tools in production.",
-          "Scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} per hour excl. VAT on an approved quote.",
+          "Build at the price on the quote, from €{{prix.pilote.en}} excl. VAT; optional scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours.",
           "Outsourcing without getting the documentation, access and configuration back. You must be able to change contractor."
         ]
       ],
@@ -783,10 +784,10 @@
         {
           "title_fr": "Cadrage et configuration",
           "title_en": "Scoping and setup",
-          "body_fr": "Choix de l'offre et du mode de facturation, CLAUDE.md du projet, permissions, paramètres gérés, règle sur les secrets et sur les dépendances. Démarrage par le sprint de cadrage, {{prix.sprint}} € HT pour 10 heures.",
-          "body_en": "Choice of plan and billing model, project CLAUDE.md, permissions, managed settings, rules on secrets and dependencies. Starts with the scoping sprint, €{{prix.sprint.en}} excl. VAT for 10 hours.",
-          "meta_fr": "Sprint de cadrage",
-          "meta_en": "Scoping sprint"
+          "body_fr": "Choix de l'offre et du mode de facturation, CLAUDE.md du projet, permissions, paramètres gérés, règle sur les secrets et sur les dépendances. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, s'en charge.",
+          "body_en": "Choice of plan and billing model, project CLAUDE.md, permissions, managed settings, rules on secrets and dependencies. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT takes care of it.",
+          "meta_fr": "Sprint de cadrage si besoin",
+          "meta_en": "Scoping sprint if needed"
         },
         {
           "title_fr": "Un premier livrable relu et testé",
@@ -909,8 +910,8 @@
         {
           "q_fr": "Qui fait quoi si Waimia déploie Claude Code chez nous ?",
           "q_en": "Who does what if Waimia deploys Claude Code for us?",
-          "a_fr": "On commence par un audit gratuit de 45 minutes pour dire si Claude Code est le bon outil. Si oui, le sprint de cadrage ({{prix.sprint}} euros HT, 10 heures) cadre l'offre, écrit les règles du projet, pose les permissions et livre un premier outil relu et testé. Vous gardez les accès, la configuration et la documentation. La suite fait l'objet d'un devis, à {{prix.horaire}} euros HT de l'heure.",
-          "a_en": "We start with a free 45-minute audit to tell you whether Claude Code is the right tool. If it is, the scoping sprint (€{{prix.sprint.en}} excl. VAT, 10 hours) scopes the plan, writes the project rules, sets the permissions and delivers a first reviewed and tested tool. You keep the access, the configuration and the documentation. What follows is quoted, at €{{prix.horaire}} per hour excl. VAT."
+          "a_fr": "On commence par un audit gratuit de 45 minutes pour dire si Claude Code est le bon outil. Si oui, le projet se chiffre sur un devis que vous validez. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} euros HT, choisit d'abord l'offre, écrit les règles du projet, pose les permissions et livre un premier outil relu et testé. Vous gardez les accès, la configuration et la documentation.",
+          "a_en": "We start with a free 45-minute audit to tell you whether Claude Code is the right tool. If it is, the project is quoted, and you approve the quote. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT first picks the plan, writes the project rules, sets the permissions and delivers a first reviewed and tested tool. You keep the access, the configuration and the documentation."
         },
         {
           "q_fr": "Existe-t-il une formation Claude Code, et combien coûte-t-elle ?",

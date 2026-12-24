@@ -61,7 +61,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte une automatisation Make réalisée par Waimia ?",
-      "a": "Nous commençons par un audit gratuit de 45 minutes. Vient ensuite le sprint de cadrage à {{prix.sprint}} € HT pour 10 heures : la tâche prioritaire est cadrée et un premier scénario est prototypé et testé. La suite fait l'objet d'un devis établi après l'audit. L'abonnement Make est à votre nom et à votre charge, et le compte comme les scénarios vous appartiennent."
+      "a": "Nous commençons par un audit gratuit de 45 minutes, puis le projet fait l'objet d'un devis, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : la tâche prioritaire est cadrée et un premier scénario est prototypé et testé. L'abonnement Make est à votre charge, au coût réel, sans marge ; si vous avez déjà un compte, nous travaillons dessus. Les scénarios vous appartiennent."
     },
     {
       "q": "Make ou n8n : lequel recommandez-vous ?",
@@ -73,11 +73,11 @@
     },
     {
       "q": "Qui est propriétaire des scénarios à la fin de la mission ?",
-      "a": "Vous. Les scénarios sont construits dans votre organisation Make, avec vos connexions. En fin de mission, vous avez la documentation de chaque scénario et une personne formée chez vous, capable de lire l'historique d'exécution et de faire les modifications simples."
+      "a": "Vous. Les scénarios sont construits dans votre compte Make si vous en avez un, avec vos connexions ; sinon, vous reprenez le compte et les accès quand vous le demandez. En fin de mission, vous avez la documentation de chaque scénario et une personne formée chez vous, capable de lire l'historique d'exécution et de faire les modifications simples."
     },
     {
       "q": "Où sont hébergées les données qui passent par Make ?",
-      "a": "Make est un service cloud. Sa documentation API liste des zones en Europe (eu1, eu2) et aux États-Unis (us1, us2), et chaque organisation est rattachée à une zone. Nous vérifions la vôtre pendant le cadrage et nous réduisons au strict nécessaire les données personnelles qui traversent les scénarios."
+      "a": "Make est un service cloud. Sa documentation API liste des zones en Europe (eu1, eu2) et aux États-Unis (us1, us2), et chaque organisation est rattachée à une zone. Nous vérifions la vôtre avant tout branchement et nous réduisons au strict nécessaire les données personnelles qui traversent les scénarios."
     },
     {
       "q": "Peut-on mettre de l'IA dans un scénario Make ?",
@@ -85,13 +85,13 @@
     },
     {
       "q": "Agence Make, expert Make ou freelance : que choisir ?",
-      "a": "Un freelance Make convient pour un scénario isolé. Une agence d'automatisation Make cadre aussi le choix de l'outil, documente et forme un référent chez vous. Chez Waimia, la personne qui vous dit si Make convient construit ensuite les scénarios dans votre compte et vous les remet documentés : un seul interlocuteur, du cadrage à la remise."
+      "a": "Un freelance Make convient pour un scénario isolé. Une agence d'automatisation Make cadre aussi le choix de l'outil, documente et forme un référent chez vous. Chez Waimia, la personne qui vous dit si Make convient construit ensuite les scénarios et vous les remet documentés : un seul interlocuteur, du cadrage à la remise."
     }
   ],
   "faq_en": [
     {
       "q": "How much does a Make automation built by Waimia cost?",
-      "a": "We start with a free 45-minute audit. Then the scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: scoping the priority task and a first scenario prototyped and tested. Anything beyond is quoted after the audit. The Make subscription is in your name and paid by you: the account and the scenarios belong to you."
+      "a": "We start with a free 45-minute audit, then the project is quoted, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: the priority task is scoped and a first scenario prototyped and tested. The Make subscription is at your expense, at actual cost, with no margin; if you already have an account, we work on it. The scenarios belong to you."
     },
     {
       "q": "Make or n8n: which one do you recommend?",
@@ -103,11 +103,11 @@
     },
     {
       "q": "Who owns the scenarios at the end of the engagement?",
-      "a": "You do. Scenarios are built in your Make organization, with your connections. At the end you have documentation for each scenario and a person trained on your side to read the execution history and make simple changes."
+      "a": "You do. Scenarios are built in your Make account if you have one, with your connections; otherwise, you take over the account and the access whenever you ask. At the end you have documentation for each scenario and a person trained on your side to read the execution history and make simple changes."
     },
     {
       "q": "Where is the data that goes through Make hosted?",
-      "a": "Make is a cloud service. Its API documentation lists zones in Europe (eu1, eu2) and the United States (us1, us2), and each organization belongs to one zone. We check yours during scoping and keep the personal data flowing through scenarios to the strict minimum."
+      "a": "Make is a cloud service. Its API documentation lists zones in Europe (eu1, eu2) and the United States (us1, us2), and each organization belongs to one zone. We check yours before connecting anything and keep the personal data flowing through scenarios to the strict minimum."
     },
     {
       "q": "Can you put AI inside a Make scenario?",
@@ -115,7 +115,7 @@
     },
     {
       "q": "Make agency, Make expert or freelancer: which one?",
-      "a": "A Make freelancer suits one isolated scenario. A Make automation agency also scopes the choice of tool, documents the work and trains an owner on your side. At Waimia, the person who tells you whether Make fits then builds the scenarios in your Make account and hands them over with their documentation: one contact, from scoping to handover."
+      "a": "A Make freelancer suits one isolated scenario. A Make automation agency also scopes the choice of tool, documents the work and trains an owner on your side. At Waimia, the person who tells you whether Make fits then builds the scenarios and hands them over with their documentation: one contact, from scoping to handover."
     }
   ],
   "sections": [
@@ -183,20 +183,20 @@
         },
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h : cadrage et premier scénario prototypé",
-          "label_en": "10-hour scoping sprint: scoping and a first scenario prototyped and tested",
+          "label_fr": "sprint de cadrage de 10 h, facultatif : un premier scénario prototypé et testé",
+          "label_en": "optional 10-hour scoping sprint: a first scenario prototyped and tested",
           "emphasis": true
         },
         {
           "value": "Sur devis",
-          "label_fr": "la suite, établie après l'audit",
-          "label_en": "what follows, drawn up after the audit",
+          "label_fr": "le projet, chiffré après l'audit",
+          "label_en": "the project, priced after the audit",
           "emphasis": false
         },
         {
           "value": "À vous",
-          "label_fr": "compte Make, scénarios et documentation",
-          "label_en": "Make account, scenarios and documentation",
+          "label_fr": "scénarios, accès et documentation",
+          "label_en": "scenarios, access and documentation",
           "emphasis": false
         }
       ]
@@ -208,8 +208,8 @@
       "question_en": "Make automation agency: what does it actually do?",
       "term_fr": "Agence Make",
       "term_en": "Make agency",
-      "answer_fr": "Elle transforme une tâche répétitive en scénario Make fiable : un déclencheur, des modules reliés à vos outils, des filtres, une gestion des erreurs et une alerte quand quelque chose casse. Chez nous, il tourne dans votre compte, on mesure ce qu'il fait gagner, on le documente et on le confie à une personne de votre équipe.",
-      "answer_en": "It turns a repetitive task into a reliable Make scenario: a trigger, modules connected to your tools, filters, error handling and an alert when something breaks. At Waimia, it runs in your account, we measure what it saves, document it and hand it to someone on your team."
+      "answer_fr": "Elle transforme une tâche répétitive en scénario Make fiable : un déclencheur, des modules reliés à vos outils, des filtres, une gestion des erreurs et une alerte quand quelque chose casse. Chez nous, on mesure ce qu'il fait gagner, on le documente et on le confie à une personne de votre équipe.",
+      "answer_en": "It turns a repetitive task into a reliable Make scenario: a trigger, modules connected to your tools, filters, error handling and an alert when something breaks. At Waimia, we measure what it saves, document it and hand it to someone on your team."
     },
     {
       "type": "deliverables-grid",
@@ -219,14 +219,14 @@
       "kicker_en": "§ Deliverables",
       "title_fr": "Développement Make : ce que nous livrons",
       "title_en": "Make development: what is delivered",
-      "lead_fr": "Un scénario qui marche en démonstration ne suffit pas : tout est construit dans votre organisation Make. Rien ne reste chez nous.",
-      "lead_en": "A scenario that works in a demo is not enough: everything is built in your Make organization. Nothing stays with us.",
+      "lead_fr": "Un scénario qui marche en démonstration ne suffit pas : chacun est testé, documenté, puis remis avec ses accès.",
+      "lead_en": "A scenario that works in a demo is not enough: each one is tested, documented, then handed over with its access.",
       "items": [
         {
           "title_fr": "Scénarios en production",
           "title_en": "Scenarios in production",
-          "body_fr": "Construits dans votre compte avec vos connexions, testés sur des cas réels, puis activés.",
-          "body_en": "Built, tested on real cases and switched on in your account, with your connections."
+          "body_fr": "Construits avec vos connexions, testés sur des cas réels, puis activés.",
+          "body_en": "Built with your connections, tested on real cases, then switched on."
         },
         {
           "title_fr": "Gestion des erreurs",
@@ -311,15 +311,15 @@
           "title_en": "Scoping",
           "body_fr": "La tâche est décrite pas à pas : déclencheur, règles, exceptions, données qui circulent, personne qui valide.",
           "body_en": "The task is described step by step: trigger, rules, exceptions, data in transit, who approves.",
-          "meta_fr": "Sprint de 10 h",
-          "meta_en": "10-hour sprint"
+          "meta_fr": "Facultatif · sprint de 10 h",
+          "meta_en": "Optional · 10-hour sprint"
         },
         {
           "num": "03",
           "title_fr": "Pilote en production",
           "title_en": "Pilot in production",
-          "body_fr": "Un premier scénario tourne dans votre compte sur de vrais cas, avec sa gestion d'erreur.",
-          "body_en": "A first scenario runs in your account, on real cases, with its error handling.",
+          "body_fr": "Un premier scénario tourne sur de vrais cas, avec sa gestion d'erreur.",
+          "body_en": "A first scenario runs on real cases, with its error handling.",
           "meta_fr": "Sur de vrais cas",
           "meta_en": "On real cases"
         },
@@ -350,8 +350,8 @@
       "kicker_en": "§ Price and Make subscription",
       "h2_fr": "Prix d'une prestation Make",
       "h2_en": "Price of a Make engagement",
-      "lede_fr": "Nous démarrons par un audit gratuit, puis un sprint de cadrage à prix fixe. La suite se chiffre sur devis, estimée avec vous et validée avant exécution.",
-      "lede_en": "We start with a free audit, then a fixed-price scoping sprint. What follows is quoted, estimated with you and validated before we run it.",
+      "lede_fr": "L'audit est gratuit. Le projet se chiffre sur devis, validé avant exécution ; si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit d'abord.",
+      "lede_en": "The audit is free. The project is quoted and validated before we run it; if the scope is still unclear, a fixed-price scoping sprint writes it down first.",
       "tiers": [
         {
           "name_fr": "Audit gratuit",
@@ -382,8 +382,8 @@
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage de la tâche prioritaire à automatiser",
             "Un premier scénario Make conçu, branché à vos outils, prototypé et testé",
@@ -405,34 +405,34 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps nécessaire estimé ensemble, puis validé",
-            "Exécuté en sprints, facturés en régie",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
             "Nouveaux scénarios Make ajoutés et supervisés",
             "Vous gardez scénarios, accès et documentation"
           ],
           "features_en": [
-            "Time needed estimated together, then validated",
-            "Run in sprints, time and materials frame",
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
             "New Make scenarios added and supervised",
             "You keep the scenarios, access and documentation"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=automatisation-make&intent=suite",
             "variant": "ghost"
           },
           "featured": false
         }
       ],
-      "footnote_fr": "L'abonnement Make reste à votre nom et à votre charge : selon sa page tarifs, l'offre gratuite donne 1 000 crédits par mois, l'offre Core est affichée à 9 $ par mois pour 10 000 crédits. La suite se facture en régie à {{prix.horaire}} € de l'heure, sans dégressivité. Vous repartez avec scénarios, accès et documentation : le prestataire ne garde rien.",
-      "footnote_en": "The Make subscription stays in your name and at your cost: according to its pricing page, the free plan gives 1,000 credits a month, and the Core plan is listed at $9 a month for 10,000 credits. What follows is billed on a time-and-materials basis at €{{prix.horaire}} an hour, non-degressive. You leave with the scenarios, access and documentation: the provider keeps nothing."
+      "footnote_fr": "L'abonnement Make est à votre charge, au coût réel, sans marge : selon sa page tarifs, l'offre gratuite donne 1 000 crédits par mois, l'offre Core est affichée à 9 $ par mois pour 10 000 crédits. Le projet est au prix du devis ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Vous repartez avec scénarios, accès et documentation : le prestataire ne garde rien.",
+      "footnote_en": "The Make subscription is at your expense, at actual cost, with no margin: according to its pricing page, the free plan gives 1,000 credits a month, and the Core plan is listed at $9 a month for 10,000 credits. The project is at the price on the quote; after delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour. You leave with the scenarios, access and documentation: the provider keeps nothing."
     },
     {
       "type": "logo-marquee",
@@ -471,8 +471,8 @@
         {
           "q_fr": "Combien coûte une automatisation Make réalisée par Waimia ?",
           "q_en": "How much does a Make automation built by Waimia cost?",
-          "a_fr": "Nous commençons par un audit gratuit de 45 minutes. Vient ensuite le sprint de cadrage à {{prix.sprint}} € HT pour 10 heures : la tâche prioritaire est cadrée et un premier scénario est prototypé et testé. La suite fait l'objet d'un devis établi après l'audit. L'abonnement Make est à votre nom et à votre charge, et le compte comme les scénarios vous appartiennent.",
-          "a_en": "We start with a free 45-minute audit. Then the scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours: scoping the priority task and a first scenario prototyped and tested. Anything beyond is quoted after the audit. The Make subscription is in your name and paid by you: the account and the scenarios belong to you."
+          "a_fr": "Nous commençons par un audit gratuit de 45 minutes, puis le projet fait l'objet d'un devis, dès {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord : la tâche prioritaire est cadrée et un premier scénario est prototypé et testé. L'abonnement Make est à votre charge, au coût réel, sans marge ; si vous avez déjà un compte, nous travaillons dessus. Les scénarios vous appartiennent.",
+          "a_en": "We start with a free 45-minute audit, then the project is quoted, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first: the priority task is scoped and a first scenario prototyped and tested. The Make subscription is at your expense, at actual cost, with no margin; if you already have an account, we work on it. The scenarios belong to you."
         },
         {
           "q_fr": "Make ou n8n : lequel recommandez-vous ?",
@@ -489,14 +489,14 @@
         {
           "q_fr": "Qui est propriétaire des scénarios à la fin de la mission ?",
           "q_en": "Who owns the scenarios at the end of the engagement?",
-          "a_fr": "Vous. Les scénarios sont construits dans votre organisation Make, avec vos connexions. En fin de mission, vous avez la documentation de chaque scénario et une personne formée chez vous, capable de lire l'historique d'exécution et de faire les modifications simples.",
-          "a_en": "You do. Scenarios are built in your Make organization, with your connections. At the end you have documentation for each scenario and a person trained on your side to read the execution history and make simple changes."
+          "a_fr": "Vous. Les scénarios sont construits dans votre compte Make si vous en avez un, avec vos connexions ; sinon, vous reprenez le compte et les accès quand vous le demandez. En fin de mission, vous avez la documentation de chaque scénario et une personne formée chez vous, capable de lire l'historique d'exécution et de faire les modifications simples.",
+          "a_en": "You do. Scenarios are built in your Make account if you have one, with your connections; otherwise, you take over the account and the access whenever you ask. At the end you have documentation for each scenario and a person trained on your side to read the execution history and make simple changes."
         },
         {
           "q_fr": "Où sont hébergées les données qui passent par Make ?",
           "q_en": "Where is the data that goes through Make hosted?",
-          "a_fr": "Make est un service cloud. Sa documentation API liste des zones en Europe (eu1, eu2) et aux États-Unis (us1, us2), et chaque organisation est rattachée à une zone. Nous vérifions la vôtre pendant le cadrage et nous réduisons au strict nécessaire les données personnelles qui traversent les scénarios.",
-          "a_en": "Make is a cloud service. Its API documentation lists zones in Europe (eu1, eu2) and the United States (us1, us2), and each organization belongs to one zone. We check yours during scoping and keep the personal data flowing through scenarios to the strict minimum."
+          "a_fr": "Make est un service cloud. Sa documentation API liste des zones en Europe (eu1, eu2) et aux États-Unis (us1, us2), et chaque organisation est rattachée à une zone. Nous vérifions la vôtre avant tout branchement et nous réduisons au strict nécessaire les données personnelles qui traversent les scénarios.",
+          "a_en": "Make is a cloud service. Its API documentation lists zones in Europe (eu1, eu2) and the United States (us1, us2), and each organization belongs to one zone. We check yours before connecting anything and keep the personal data flowing through scenarios to the strict minimum."
         },
         {
           "q_fr": "Peut-on mettre de l'IA dans un scénario Make ?",
@@ -507,8 +507,8 @@
         {
           "q_fr": "Agence Make, expert Make ou freelance : que choisir ?",
           "q_en": "Make agency, Make expert or freelancer: which one?",
-          "a_fr": "Un freelance Make convient pour un scénario isolé. Une agence d'automatisation Make cadre aussi le choix de l'outil, documente et forme un référent chez vous. Chez Waimia, la personne qui vous dit si Make convient construit ensuite les scénarios dans votre compte et vous les remet documentés : un seul interlocuteur, du cadrage à la remise.",
-          "a_en": "A Make freelancer suits one isolated scenario. A Make automation agency also scopes the choice of tool, documents the work and trains an owner on your side. At Waimia, the person who tells you whether Make fits then builds the scenarios in your Make account and hands them over with their documentation: one contact, from scoping to handover."
+          "a_fr": "Un freelance Make convient pour un scénario isolé. Une agence d'automatisation Make cadre aussi le choix de l'outil, documente et forme un référent chez vous. Chez Waimia, la personne qui vous dit si Make convient construit ensuite les scénarios et vous les remet documentés : un seul interlocuteur, du cadrage à la remise.",
+          "a_en": "A Make freelancer suits one isolated scenario. A Make automation agency also scopes the choice of tool, documents the work and trains an owner on your side. At Waimia, the person who tells you whether Make fits then builds the scenarios and hands them over with their documentation: one contact, from scoping to handover."
         }
       ],
       "kicker_fr": "§ Questions fréquentes",
@@ -554,8 +554,8 @@
       "background": "ink",
       "h2_fr": "Commencez par la tâche qui vous coûte le plus d'heures.",
       "h2_en": "Start with the task that costs you the most hours.",
-      "body_fr": "L'audit dure 45 minutes et ne coûte rien. Vous repartez avec vos tâches automatisables cartographiées par écrit, un ou deux chantiers classés et l'outil recommandé, Make ou n8n.",
-      "body_en": "The audit takes 45 minutes and costs nothing. You leave with your automatable tasks mapped in writing, one or two ranked projects and the recommended tool, Make or n8n.",
+      "body_fr": "L'audit dure 45 minutes et ne coûte rien. Vous recevez sous trois jours ouvrés vos tâches cartographiées par écrit, un ou deux chantiers classés et l'outil recommandé, Make ou n8n.",
+      "body_en": "The audit takes 45 minutes and costs nothing. Within three business days, you receive your tasks mapped in writing, one or two ranked projects and the recommended tool, Make or n8n.",
       "reassurance_fr": "45 minutes en visio, sans engagement, cartographie écrite, que nous travaillions ensemble ou non.",
       "reassurance_en": "45 minutes by video call, no commitment, a written map, whether we work together or not.",
       "cta_primary": {

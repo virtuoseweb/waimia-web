@@ -30,7 +30,7 @@ const NUMBER_WORDS_FR = ['zéro', 'un', 'deux', 'trois', 'quatre', 'cinq', 'six'
 const eur = (value: number) => formatEur(value).replace(/[  ]/g, ' ');
 
 /** Résumé d'une phrase (citation en tête de llms.txt et de llms-full.txt). */
-export const LLMS_SUMMARY = `${SITE.name} est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les PME et ETI. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.`;
+export const LLMS_SUMMARY = `${SITE.name} est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les TPE et PME. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.`;
 
 /** Paragraphes de contexte, dans l'ordre : offre, parcours et prix, formations, garde-fous, contact. */
 export function llmsDetails(): string[] {
@@ -46,7 +46,7 @@ export function llmsDetails(): string[] {
   const training = TRAINING_FORMATS.map((f) => `${f.hours} heures pour ${eur(f.price)} HT`).join(' ou ');
   const path = [
     `- Audit IA : gratuit (${eur(0)}), ${AUDIT_DURATION_MIN} minutes en visio, sans engagement.`,
-    `- Sprint de cadrage : ${eur(SCOPING_SPRINT_EUR)} HT, ${SCOPING_SPRINT_HOURS} heures, prix fixe, déduit du projet signé sous 30 jours.`,
+    `- Sprint de cadrage, facultatif : ${eur(SCOPING_SPRINT_EUR)} HT, ${SCOPING_SPRINT_HOURS} heures, prix fixe, déduit du projet signé sous 30 jours.`,
     `- Pilote (un premier système en production) : dès ${eur(PILOT_FLOOR_EUR)} HT.`,
     `- Déploiement sur mesure : dès ${eur(DEPLOYMENT_FLOOR_EUR)} HT, devis ferme après audit.`,
     `- Maintenance (accompagnement continu), trois paliers mensuels :\n${maintenance}`,
@@ -59,7 +59,7 @@ export function llmsDetails(): string[] {
     `Le parcours et les prix d'entrée (hors taxes, détail sur ${SITE.url}/tarifs) :\n${path}`,
     `Formations : deux formats, ${training}. ${TRAINING_PRICE_NOTE.fr}. Formations dispensées via Akigora, organisme certifié Qualiopi. Prise en charge possible selon votre situation.`,
     'Garde-fous : RGPD et AI Act pris en compte dès la conception, validation humaine sur les actions sensibles, journal des actions, code et workflows transférés au client en fin de mission.',
-    `Qui : Simon Beros, fondateur, travaille seul avec les équipes métier du client (${SITE.url}/equipe/simon-beros).`,
+    `Qui : Simon Beros, fondateur, travaille avec les équipes métier du client et fait appel à un partenaire quand il faut un autre savoir-faire (${SITE.url}/equipe/simon-beros).`,
     `Contact : ${SITE.email}. Prise de rendez-vous pour l'audit gratuit : ${SITE.url}${AUDIT_BOOKING_HREF}`,
     `Chaque lien ci-dessous pointe la version markdown d'une page publique. L'URL canonique est la même sans l'extension .md. Contenu complet en un seul fichier : ${SITE.url}/llms-full.txt`,
   ];

@@ -25,7 +25,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte une landing page ?",
-      "a": "Il n'y a pas de prix « landing page seule » : une landing ne vaut que par le trafic qui y arrive et la suite donnée aux demandes. Trois cas. Une page de plus sur votre site existant : {{prix.web.extra.page}} € HT, prix fixe ; relier son formulaire à votre CRM est un extra « outil relié » à {{prix.web.extra.outil}} € HT. Avec vos campagnes : les landing pages et les tests A/B sont compris dans la gestion de business en ligne, dès {{prix.web.ads.essentiel}} € HT par mois (budget pub en plus), et dans les packs Acquisition et Tout-en-un. Pas encore de site : un site d'une seule page relève du site vitrine, dès {{prix.web.solo.site}} € HT."
+      "a": "Il n'y a pas de prix « landing page seule » : une landing ne vaut que par le trafic qui y arrive et la suite donnée aux demandes. Trois cas. Une page de plus sur votre site existant : {{prix.web.extra.page}} € HT, prix fixe ; relier son formulaire à votre CRM est une option, « outil relié », à {{prix.web.extra.outil}} € HT. Avec vos campagnes : les landing pages et les tests A/B sont compris dans la gestion de business en ligne, dès {{prix.web.ads.essentiel}} € HT par mois (budget pub en plus), et dans les packs Acquisition et Tout-en-un. Pas encore de site : un site d'une seule page relève du site vitrine, à {{prix.web.site.vitrine}} € HT."
     },
     {
       "q": "Quelle différence entre une landing page et une page de site ?",
@@ -47,7 +47,7 @@
   "faq_en": [
     {
       "q": "How much does a landing page cost?",
-      "a": "There is no \"landing page only\" price: a landing is only worth the traffic it receives and what happens to the requests. Three cases. One more page on your existing site: €{{prix.web.extra.page.en}} excl. VAT, fixed price; connecting its form to your CRM is a \"connected tool\" extra at €{{prix.web.extra.outil.en}} excl. VAT. With your campaigns: landing pages and A/B tests are included in online business management, from €{{prix.web.ads.essentiel.en}} excl. VAT per month (ad spend extra), and in the Acquisition and All-in-one packs. No site yet: a one-page site falls under the showcase website, from €{{prix.web.solo.site.en}} excl. VAT."
+      "a": "There is no \"landing page only\" price: a landing is only worth the traffic it receives and what happens to the requests. Three cases. One more page on your existing site: €{{prix.web.extra.page.en}} excl. VAT, fixed price; connecting its form to your CRM is an option, \"connected tool\", at €{{prix.web.extra.outil.en}} excl. VAT. With your campaigns: landing pages and A/B tests are included in online business management, from €{{prix.web.ads.essentiel.en}} excl. VAT per month (ad spend extra), and in the Acquisition and All-in-one packs. No site yet: a one-page site falls under the showcase website, at €{{prix.web.site.vitrine.en}} excl. VAT."
     },
     {
       "q": "What is the difference between a landing page and a site page?",
@@ -93,7 +93,7 @@
         },
         {
           "label_fr": "Connexion au CRM en option",
-          "label_en": "CRM connection as an extra"
+          "label_en": "CRM connection as an option"
         },
         {
           "label_fr": "Mesure des conversions",
@@ -176,8 +176,8 @@
           "label_en": "Landing pages per offer"
         },
         {
-          "label_fr": "HubSpot, Pipedrive, Salesforce",
-          "label_en": "HubSpot, Pipedrive, Salesforce"
+          "label_fr": "HubSpot, Pipedrive, Odoo",
+          "label_en": "HubSpot, Pipedrive, Odoo"
         },
         {
           "label_fr": "Mesure avec consentement",
@@ -280,9 +280,9 @@
         },
         {
           "title_fr": "La connexion au CRM, en option",
-          "title_en": "The CRM connection, as an extra",
-          "body_fr": "Chaque réponse enregistrée dans la fiche, documentée : extra à {{prix.web.extra.outil}} € HT.",
-          "body_en": "Each answer stored in the record, documented: €{{prix.web.extra.outil.en}} excl. VAT extra.",
+          "title_en": "The CRM connection, as an option",
+          "body_fr": "Chaque réponse enregistrée dans la fiche, documentée : une option à {{prix.web.extra.outil}} € HT.",
+          "body_en": "Each answer stored in the record, documented: a €{{prix.web.extra.outil.en}} excl. VAT option.",
           "format_fr": "CRM",
           "format_en": "CRM"
         },
@@ -327,8 +327,8 @@
       "kicker_en": "§ Two ways to do it",
       "h2_fr": "Prix d'une landing page et d'un tunnel",
       "h2_en": "Price of a landing page and funnel",
-      "lede_fr": "Il n'y a pas de prix « landing page seule ». Sans campagne, une page de plus sur votre site existant est un extra à prix fixe. Avec vos campagnes, les landing pages et les tests A/B sont compris dans la gestion de business en ligne. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Les pages et la donnée restent à vous.",
-      "lede_en": "There is no \"landing page only\" price. Without a campaign, one more page on your existing site is a fixed-price extra. With your campaigns, landing pages and A/B tests are included in online business management. No quote: the free 45-minute audit by video call is enough to choose. The pages and the data stay yours.",
+      "lede_fr": "Il n'y a pas de prix « landing page seule ». Sans campagne, une page de plus sur votre site existant est une option à prix fixe. Avec vos campagnes, les landing pages et les tests A/B sont compris dans la gestion de business en ligne. Pas de devis : l'audit gratuit de 45 minutes en visio suffit à choisir. Les pages et la donnée restent à vous.",
+      "lede_en": "There is no \"landing page only\" price. Without a campaign, one more page on your existing site is a fixed-price option. With your campaigns, landing pages and A/B tests are included in online business management. No quote: the free 45-minute audit by video call is enough to choose. The pages and the data stay yours.",
       "tiers": [
         {
           "name_fr": "Une page de plus",
@@ -339,13 +339,13 @@
           "features_fr": [
             "Une landing page ajoutée à votre site existant",
             "Prix fixe, sans devis",
-            "Formulaire relié à votre CRM : extra « outil relié », {{prix.web.extra.outil}} € HT",
+            "Formulaire relié à votre CRM : option « outil relié », {{prix.web.extra.outil}} € HT",
             "Gestion des campagnes et tests A/B non compris"
           ],
           "features_en": [
             "A landing page added to your existing site",
             "Fixed price, no quote",
-            "Form connected to your CRM: \"connected tool\" extra, €{{prix.web.extra.outil.en}} excl. VAT",
+            "Form connected to your CRM: \"connected tool\" option, €{{prix.web.extra.outil.en}} excl. VAT",
             "Campaign management and A/B tests not included"
           ],
           "cta": {
@@ -383,8 +383,8 @@
           "featured": true
         }
       ],
-      "footnote_fr": "Prix HT, fixes. La formule Croissance ({{prix.web.ads.croissance}} € HT par mois) ouvre les quatre canaux ; le budget pub est payé aux plateformes, en plus. Pour ajouter le référencement naturel, les packs Acquisition ({{prix.web.pack.acquisition}} € HT par mois, 2 tests A/B par mois) et Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois, 4 tests A/B) comprennent aussi les landing pages, avec un engagement de 3 mois puis résiliable. Un site d'une seule page relève du site vitrine, dès {{prix.web.solo.site}} € HT. Le scoring et le routage automatiques des demandes relèvent du CRM automatisé.",
-      "footnote_en": "Fixed prices, excl. VAT. The Growth plan (€{{prix.web.ads.croissance.en}} excl. VAT per month) opens all four channels; ad spend is paid to the platforms, on top. To add organic search, the Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month, 2 A/B tests a month) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month, 4 A/B tests) also include landing pages, with a 3-month commitment, then cancellable. A one-page site falls under the showcase website, from €{{prix.web.solo.site.en}} excl. VAT. Automatic scoring and routing of requests belong to the automated CRM."
+      "footnote_fr": "Prix HT, fixes. La formule Croissance ({{prix.web.ads.croissance}} € HT par mois) ouvre les quatre canaux ; le budget pub est payé aux plateformes, en plus. Pour ajouter le référencement naturel, les packs Acquisition ({{prix.web.pack.acquisition}} € HT par mois, 2 tests A/B par mois) et Tout-en-un ({{prix.web.pack.toutenun}} € HT par mois, 4 tests A/B) comprennent aussi les landing pages, avec un engagement de 3 mois puis résiliable. Un site d'une seule page relève du site vitrine, à {{prix.web.site.vitrine}} € HT. Le scoring et le routage automatiques des demandes relèvent du CRM automatisé.",
+      "footnote_en": "Fixed prices, excl. VAT. The Growth plan (€{{prix.web.ads.croissance.en}} excl. VAT per month) opens all four channels; ad spend is paid to the platforms, on top. To add organic search, the Acquisition pack (€{{prix.web.pack.acquisition.en}} excl. VAT per month, 2 A/B tests a month) and the All-in-one pack (€{{prix.web.pack.toutenun.en}} excl. VAT per month, 4 A/B tests) also include landing pages, with a 3-month commitment, then cancellable. A one-page site falls under the showcase website, at €{{prix.web.site.vitrine.en}} excl. VAT. Automatic scoring and routing of requests belong to the automated CRM."
     },
     {
       "type": "eeat-panel",
@@ -401,9 +401,9 @@
       "items": [
         {
           "q_fr": "Combien coûte une landing page ?",
-          "a_fr": "Il n'y a pas de prix « landing page seule » : une landing ne vaut que par le trafic qui y arrive et la suite donnée aux demandes. Trois cas. Une page de plus sur votre site existant : {{prix.web.extra.page}} € HT, prix fixe ; relier son formulaire à votre CRM est un extra « outil relié » à {{prix.web.extra.outil}} € HT. Avec vos campagnes : les landing pages et les tests A/B sont compris dans la gestion de business en ligne, dès {{prix.web.ads.essentiel}} € HT par mois (budget pub en plus), et dans les packs Acquisition et Tout-en-un. Pas encore de site : un site d'une seule page relève du site vitrine, dès {{prix.web.solo.site}} € HT.",
+          "a_fr": "Il n'y a pas de prix « landing page seule » : une landing ne vaut que par le trafic qui y arrive et la suite donnée aux demandes. Trois cas. Une page de plus sur votre site existant : {{prix.web.extra.page}} € HT, prix fixe ; relier son formulaire à votre CRM est une option, « outil relié », à {{prix.web.extra.outil}} € HT. Avec vos campagnes : les landing pages et les tests A/B sont compris dans la gestion de business en ligne, dès {{prix.web.ads.essentiel}} € HT par mois (budget pub en plus), et dans les packs Acquisition et Tout-en-un. Pas encore de site : un site d'une seule page relève du site vitrine, à {{prix.web.site.vitrine}} € HT.",
           "q_en": "How much does a landing page cost?",
-          "a_en": "There is no \"landing page only\" price: a landing is only worth the traffic it receives and what happens to the requests. Three cases. One more page on your existing site: €{{prix.web.extra.page.en}} excl. VAT, fixed price; connecting its form to your CRM is a \"connected tool\" extra at €{{prix.web.extra.outil.en}} excl. VAT. With your campaigns: landing pages and A/B tests are included in online business management, from €{{prix.web.ads.essentiel.en}} excl. VAT per month (ad spend extra), and in the Acquisition and All-in-one packs. No site yet: a one-page site falls under the showcase website, from €{{prix.web.solo.site.en}} excl. VAT."
+          "a_en": "There is no \"landing page only\" price: a landing is only worth the traffic it receives and what happens to the requests. Three cases. One more page on your existing site: €{{prix.web.extra.page.en}} excl. VAT, fixed price; connecting its form to your CRM is an option, \"connected tool\", at €{{prix.web.extra.outil.en}} excl. VAT. With your campaigns: landing pages and A/B tests are included in online business management, from €{{prix.web.ads.essentiel.en}} excl. VAT per month (ad spend extra), and in the Acquisition and All-in-one packs. No site yet: a one-page site falls under the showcase website, at €{{prix.web.site.vitrine.en}} excl. VAT."
         },
         {
           "q_fr": "Quelle différence entre une landing page et une page de site ?",

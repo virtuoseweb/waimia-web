@@ -4,8 +4,8 @@
   "seoTitle_fr": "Développement logiciel sur mesure : agence pour PME",
   "title_en": "Custom software development for SMEs · Waimia",
   "seoTitle_en": "Custom software development: agency for SMEs",
-  "description_fr": "Développement de logiciel sur mesure pour PME : application métier, portail, ERP, CRM, SaaS. Sur devis, après un sprint de cadrage de {{prix.sprint}} € HT.",
-  "description_en": "Custom software development for SMEs: business application, portal, ERP, CRM, SaaS. Quoted after a €{{prix.sprint.en}} excl. VAT scoping sprint.",
+  "description_fr": "Développement de logiciel sur mesure pour PME : application métier, portail client, ERP, CRM. Dès {{prix.pilote}} € HT, sur devis après un audit gratuit.",
+  "description_en": "Custom software development for SMEs: business application, client portal, ERP, CRM. From €{{prix.pilote.en}} excl. VAT, quoted after a free audit.",
   "slug": "developpement-sur-mesure",
   "publishedAt": "2026-12-07T00:00:00.000Z",
   "updatedAt": "2026-12-07T00:00:00.000Z",
@@ -20,25 +20,25 @@
   "seo": {
     "noindex": false,
     "serviceType": "Développement de logiciel sur mesure pour PME",
-    "priceRange": "dès {{prix.sprint}} €",
-    "priceMin": 999
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
   },
   "faq_fr": [
     {
       "q": "Combien coûte un logiciel sur mesure ?",
-      "a": "Sur devis, sans grille de prix par module. Nous commençons par un sprint de cadrage de {{prix.sprint}} € HT (10 h), déduit du projet signé sous 30 jours. Le projet est ensuite chiffré en heures, à {{prix.horaire}} € HT de l'heure."
+      "a": "Le prix est celui du devis, sans grille par module. Un premier outil démarre à {{prix.pilote}} € HT, un déploiement à {{prix.deploiement}} € HT ; un système complet coûte {{prix.systeme}} € HT et plus. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet signé sous 30 jours. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure."
     },
     {
       "q": "Comment le prix d'un développement sur mesure est-il calculé ?",
-      "a": "Nous estimons le temps de projet, réalisé avec l'IA : nos agents orchestrent le développement, facturé {{prix.horaire}} € HT de l'heure. Vous recevez l'estimation avant de signer, et les évolutions suivantes se facturent au même taux."
+      "a": "Il dépend du type d'outil, du nombre d'outils à brancher et du nombre d'utilisateurs ; notre estimateur en donne une fourchette. Le développement se fait avec l'IA ; une personne relit et teste. Vous recevez un devis et vous connaissez le prix avant de signer. Seules les évolutions demandées après la livraison sont facturées à l'heure, {{prix.horaire}} € HT."
     },
     {
       "q": "Combien de temps dure un développement de logiciel sur mesure ?",
-      "a": "Le délai se fixe au cadrage, quand le périmètre de la première version est arrêté. Nous n'en annonçons pas avant. Il dépend du nombre d'écrans, des connexions à vos outils et de la reprise de vos données."
+      "a": "Le délai est écrit dans votre devis, que vous lisez avant de signer. Nous n'en annonçons pas avant d'avoir fixé le périmètre avec vous : le délai dépend du nombre d'écrans, des connexions à vos outils et de la reprise de vos données."
     },
     {
       "q": "À qui appartient le code d'un logiciel sur mesure ?",
-      "a": "Sur demande, le dépôt et l'hébergement sont créés à votre nom ou sur vos propres comptes (CGV, article 16.3). Après paiement complet, vous acquérez les droits d'utilisation du code écrit pour vous (article 9 de nos conditions générales de vente) ; nos méthodes et composants réutilisables restent à nous."
+      "a": "Le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à un autre développeur. Par défaut, le logiciel et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.maintenance.p1}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos méthodes et composants réutilisables restent à nous (article 9 de nos conditions générales de vente)."
     },
     {
       "q": "L'IA rend-elle le logiciel moins fiable ?",
@@ -56,19 +56,19 @@
   "faq_en": [
     {
       "q": "How much does custom software cost?",
-      "a": "On quote, with no price list per module. We start with a scoping sprint of €{{prix.sprint.en}} excl. VAT (10 h), deducted from the project if you sign within 30 days. The project is then quoted in hours, at €{{prix.horaire}} excl. VAT an hour."
+      "a": "The price is the one on the quote, with no price list per module. A first tool starts at €{{prix.pilote.en}} excl. VAT, a deployment at €{{prix.deploiement.en}}; a complete system costs €{{prix.systeme.en}} or more. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if you sign within 30 days. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour."
     },
     {
       "q": "How is the price of custom development calculated?",
-      "a": "We estimate the project time, delivered with AI: our agents orchestrate the development, billed at €{{prix.horaire}} excl. VAT an hour. You get the estimate before you sign, and later changes are billed at the same rate."
+      "a": "It depends on the type of tool, the number of tools to connect and the number of users; our estimator gives a range. The development is done with AI; a person reviews and tests. You get a quote and know the price before you sign. Only the changes requested after delivery are billed by the hour, at €{{prix.horaire}} excl. VAT."
     },
     {
       "q": "How long does custom software development take?",
-      "a": "The lead time is set at scoping, once the scope of the first version is fixed. We do not announce one before. It depends on the number of screens, the connections to your tools and the takeover of your data."
+      "a": "The lead time is written in your quote, which you read before signing. We do not announce one before we have set the scope with you: the lead time depends on the number of screens, the connections to your tools and the takeover of your data."
     },
     {
       "q": "Who owns the code of custom software?",
-      "a": "On request, the repository and hosting are created in your name or on your own accounts (terms of sale, article 16.3). After full payment you acquire the rights to use the code written for you (article 9 of our terms of sale); our methods and reusable components stay ours."
+      "a": "The code is handed over with its documentation: you can change it or give it to another developer. By default, the software and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from €{{prix.maintenance.p1}} excl. VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our methods and reusable components stay ours (article 9 of our terms of sale)."
     },
     {
       "q": "Does AI make the software less reliable?",
@@ -97,8 +97,8 @@
       "kicker_en": "§ Custom development",
       "h1_fr": "Logiciel sur mesure : nous développons <i class=\"acc\">l'outil</i> que le marché ne vend pas",
       "h1_en": "Custom software: we build <i class=\"acc\">the tool</i> the market does not sell",
-      "lede_fr": "Le développement de logiciel sur mesure écrit l'outil pour votre seul process. Applications, portails, ERP, CRM ou SaaS, sur devis après un sprint de cadrage à {{prix.sprint}} € HT.",
-      "lede_en": "Custom software development writes the tool for your one process. Applications, portals, ERP, CRM or SaaS, quoted after a scoping sprint at €{{prix.sprint.en}} excl. VAT.",
+      "lede_fr": "Le développement de logiciel sur mesure écrit l'outil pour votre seul process. Applications, portails, ERP ou CRM, dès {{prix.pilote}} € HT, sur devis après un audit gratuit.",
+      "lede_en": "Custom software development writes the tool for your one process. Applications, portals, ERP or CRM, from €{{prix.pilote.en}} excl. VAT, quoted after a free audit.",
       "badges": [
         {
           "label_fr": "Sur devis",
@@ -138,26 +138,26 @@
       "metrics": [
         {
           "value": "Sur devis",
-          "label_fr": "chaque projet est chiffré après le cadrage, sans prix par module",
-          "label_en": "each project is quoted after scoping, with no price per module",
+          "label_fr": "chaque projet est chiffré avec vous, sans prix par module",
+          "label_en": "each project is priced with you, with no price per module",
           "emphasis": true
         },
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "sprint de cadrage de 10 h, déduit du projet signé sous 30 jours",
-          "label_en": "10-hour scoping sprint, deducted from the project if you sign within 30 days",
+          "label_fr": "sprint de cadrage de 10 h, facultatif, déduit du projet signé sous 30 jours",
+          "label_en": "optional 10-hour scoping sprint, deducted from the project if you sign within 30 days",
           "emphasis": false
         },
         {
           "value": "{{prix.horaire}} € HT / h",
-          "label_fr": "temps de projet réalisé avec l'IA, orchestré par nos agents",
-          "label_en": "project time delivered with AI, orchestrated by our agents",
+          "label_fr": "les évolutions après la livraison ; la réalisation est au prix du devis",
+          "label_en": "changes after delivery; the build is at the price on the quote",
           "emphasis": false
         },
         {
-          "value": "Fixé au cadrage",
-          "label_fr": "le délai, que nous n'annonçons pas avant",
-          "label_en": "the lead time, which we do not announce before",
+          "value": "Écrit au devis",
+          "label_fr": "le délai, que vous lisez avant de signer",
+          "label_en": "the lead time, which you read before signing",
           "emphasis": false
         }
       ]
@@ -176,8 +176,8 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Quand le sur mesure bat le logiciel du marché</h2>\n<p>Le marché gagne si votre process est standard. Comptabilité, paie, signature : achetez, nous vous le dirons à l'audit.</p>\n<p>Le sur mesure gagne dans trois cas. Vous contournez l'outil chaque jour. Vous payez des fonctions inutilisées. Ou votre façon de travailler vous distingue.</p>\n<p>Pour comparer sur trois ans, lisez <a href=\"/blog/applications-internes-build-vs-buy-pme\">développer ou acheter son outil métier</a> et le comparatif <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">Lovable ou développement sur mesure</a>.</p>\n<h2>Ne faites pas développer si</h2>\n<ul>\n<li>Un logiciel du marché fait le travail sans contournement.</li>\n<li>Le process bouge encore : vous construiriez un outil à refaire dans six mois.</li>\n<li>Le besoin tient dans une automatisation entre deux outils, qui coûte moins cher.</li>\n<li>Personne chez vous ne peut décider et tester pendant le projet.</li>\n</ul>\n<h2>La pile par défaut</h2>\n<p>Astro pour les sites, Next.js et PostgreSQL pour les applications. Nos projets Amploi et Waimia OS reposent sur ces briques.</p>\n<p>Si vous avez déjà une stack, nous en discutons au cadrage.</p>\n<p>L'IA accélère l'écriture du code, pas les décisions : architecture, accès et cas limites restent conçus et testés par une personne.</p>\n<p>Le cadrage, lui, ne se comprime pas. Nous le facturons à part, puis nous le déduisons du projet signé.</p>",
-      "html_en": "<h2>When custom beats off-the-shelf software</h2>\n<p>The market wins if your process is standard. Accounting, payroll, e-signature: buy, and we will tell you so at the audit.</p>\n<p>Custom wins in three cases. You work around the tool every day. You pay for unused features. Or the way you work sets you apart.</p>\n<p>To compare over three years, read <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy your business tool</a> and the comparison <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">Lovable or custom development</a>.</p>\n<h2>Do not commission custom software if</h2>\n<ul>\n<li>Off-the-shelf software does the job without workarounds.</li>\n<li>The process is still moving: you would build a tool to redo in six months.</li>\n<li>The need fits an automation between two tools, which costs less.</li>\n<li>Nobody on your side can decide and test during the project.</li>\n</ul>\n<h2>The default stack</h2>\n<p>Astro for websites, Next.js and PostgreSQL for applications. Our Amploi and Waimia OS projects rest on these building blocks.</p>\n<p>If you already have a stack, we discuss it at scoping.</p>\n<p>AI speeds up writing code, not decisions: architecture, access and edge cases are still designed and tested by a person.</p>\n<p>Scoping cannot be compressed. We bill it separately, then deduct it from the signed project.</p>"
+      "html_fr": "<h2>Quand le sur mesure bat le logiciel du marché</h2>\n<p>Le marché gagne si votre process est standard. Comptabilité, paie, signature : achetez, nous vous le dirons à l'audit.</p>\n<p>Le sur mesure gagne dans trois cas. Vous contournez l'outil chaque jour. Vous payez des fonctions inutilisées. Ou votre façon de travailler vous distingue.</p>\n<p>Pour comparer sur trois ans, lisez <a href=\"/blog/applications-internes-build-vs-buy-pme\">développer ou acheter son outil métier</a> et le comparatif <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">Lovable ou développement sur mesure</a>.</p>\n<h2>Ne faites pas développer si</h2>\n<ul>\n<li>Un logiciel du marché fait le travail sans contournement.</li>\n<li>Le process bouge encore : vous construiriez un outil à refaire dans six mois.</li>\n<li>Le besoin tient dans une automatisation entre deux outils, qui coûte moins cher.</li>\n<li>Personne chez vous ne peut décider et tester pendant le projet.</li>\n</ul>\n<h2>La pile par défaut</h2>\n<p>Astro pour les sites, Next.js et PostgreSQL pour les applications. Nos projets Amploi et Waimia OS reposent sur ces briques.</p>\n<p>Si vous avez déjà une stack, nous en discutons au cadrage.</p>\n<p>L'IA accélère l'écriture du code, pas les décisions : architecture, accès et cas limites restent conçus et testés par une personne.</p>\n<p>Le cadrage, lui, ne se comprime pas. S'il demande un sprint à part, nous le facturons, puis nous le déduisons du projet signé sous 30 jours.</p>",
+      "html_en": "<h2>When custom beats off-the-shelf software</h2>\n<p>The market wins if your process is standard. Accounting, payroll, e-signature: buy, and we will tell you so at the audit.</p>\n<p>Custom wins in three cases. You work around the tool every day. You pay for unused features. Or the way you work sets you apart.</p>\n<p>To compare over three years, read <a href=\"/blog/applications-internes-build-vs-buy-pme\">build or buy your business tool</a> and the comparison <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">Lovable or custom development</a>.</p>\n<h2>Do not commission custom software if</h2>\n<ul>\n<li>Off-the-shelf software does the job without workarounds.</li>\n<li>The process is still moving: you would build a tool to redo in six months.</li>\n<li>The need fits an automation between two tools, which costs less.</li>\n<li>Nobody on your side can decide and test during the project.</li>\n</ul>\n<h2>The default stack</h2>\n<p>Astro for websites, Next.js and PostgreSQL for applications. Our Amploi and Waimia OS projects rest on these building blocks.</p>\n<p>If you already have a stack, we discuss it at scoping.</p>\n<p>AI speeds up writing code, not decisions: architecture, access and edge cases are still designed and tested by a person.</p>\n<p>Scoping cannot be compressed. If it calls for a separate sprint, we bill it, then deduct it from the project if you sign within 30 days.</p>"
     },
     {
       "type": "deliverables-grid",
@@ -192,24 +192,24 @@
         {
           "title_fr": "Le code source",
           "title_en": "The source code",
-          "body_fr": "Dans un dépôt à votre nom, avec l'historique complet.",
-          "body_en": "In a repository in your name, with the full history.",
+          "body_fr": "Remis avec son historique complet : vous pouvez le modifier ou le confier à quelqu'un d'autre.",
+          "body_en": "Handed over with its full history: you can change it or give it to someone else.",
           "format_fr": "CODE",
           "format_en": "CODE"
         },
         {
           "title_fr": "La base de données",
           "title_en": "The database",
-          "body_fr": "Hébergée sur votre compte, sauvegardée, exportable.",
-          "body_en": "Hosted on your account, backed up, exportable.",
+          "body_fr": "Sauvegardée et exportable. Elle est hébergée sur nos comptes, ou sur les vôtres si vous le demandez.",
+          "body_en": "Backed up and exportable. It is hosted on our accounts, or on yours if you ask.",
           "format_fr": "DONNÉES",
           "format_en": "DATA"
         },
         {
           "title_fr": "Les accès",
           "title_en": "The access",
-          "body_fr": "Hébergeur, comptes d'administration et clés à votre nom.",
-          "body_en": "Host, admin accounts and keys in your name.",
+          "body_fr": "Les comptes d'administration du logiciel. L'hébergeur et les clés passent à votre nom si vous le demandez.",
+          "body_en": "The software's admin accounts. The host and the keys move to your name if you ask.",
           "format_fr": "INFRA",
           "format_en": "INFRA"
         },
@@ -268,8 +268,8 @@
       "kicker_en": "§ Waimia method",
       "h2_fr": "De l'audit à la mise en production, en cinq étapes",
       "h2_en": "From audit to production, in five steps",
-      "intro_fr": "Le cadrage est un sprint à prix fixe. La suite se chiffre avec vous, avant toute signature.",
-      "intro_en": "Scoping is a fixed-price sprint. What follows is quoted with you, before anything is signed.",
+      "intro_fr": "Le sprint de cadrage est facultatif : il sert quand le périmètre reste flou. Le projet se chiffre avec vous, avant toute signature.",
+      "intro_en": "The scoping sprint is optional: it helps when the scope is still unclear. The project is quoted with you, before anything is signed.",
       "steps": [
         {
           "title_fr": "Audit gratuit de 45 minutes",
@@ -282,8 +282,8 @@
         {
           "title_fr": "Sprint de cadrage",
           "title_en": "Scoping sprint",
-          "meta_fr": "{{prix.sprint}} € HT · 10 h",
-          "meta_en": "€{{prix.sprint.en}} excl. VAT · 10 h",
+          "meta_fr": "Facultatif · {{prix.sprint}} € HT · 10 h",
+          "meta_en": "Optional · €{{prix.sprint.en}} excl. VAT · 10 h",
           "body_fr": "Nous fixons le périmètre de la première version et prototypons un écran. → Vous validez avant la construction ; le montant est déduit du projet signé sous 30 jours.",
           "body_en": "We fix the scope of the first version and prototype a screen. → You approve before the build; the amount is deducted from the project if you sign within 30 days."
         },
@@ -292,24 +292,24 @@
           "title_en": "Quote",
           "meta_fr": "Estimation",
           "meta_en": "Estimate",
-          "body_fr": "Le temps de projet est estimé avec vous, au taux de {{prix.horaire}} € HT de l'heure. → Vous connaissez le total et le délai avant de signer.",
-          "body_en": "The project time is estimated with you, at €{{prix.horaire}} excl. VAT an hour. → You know the total and the lead time before you sign."
+          "body_fr": "Nous chiffrons la réalisation avec vous, dès {{prix.pilote}} € HT pour un premier outil. → Vous connaissez le prix et le délai avant de signer.",
+          "body_en": "We price the build with you, from €{{prix.pilote.en}} excl. VAT for a first tool. → You know the price and the lead time before you sign."
         },
         {
           "title_fr": "Construction par sprints",
           "title_en": "Build in sprints",
           "meta_fr": "Réalisation",
           "meta_en": "Delivery",
-          "body_fr": "Nos agents orchestrent le développement. Une personne cadre, relit et teste chaque sprint. → Vous voyez l'outil tourner à chaque étape.",
-          "body_en": "Our agents orchestrate the development. A person scopes, reviews and tests each sprint. → You see the tool running at each step."
+          "body_fr": "Le développement se fait avec l'IA. Une personne cadre, relit et teste chaque sprint. → Vous voyez l'outil tourner à chaque étape.",
+          "body_en": "The development is done with AI. A person scopes, reviews and tests each sprint. → You see the tool running at each step."
         },
         {
           "title_fr": "Mise en production et suite",
           "title_en": "Production and what follows",
           "meta_fr": "Livraison",
           "meta_en": "Handover",
-          "body_fr": "Hébergement sur vos comptes, documentation et accès remis. Les évolutions se facturent à l'heure. → Un autre développeur peut reprendre le projet.",
-          "body_en": "Hosting on your accounts, documentation and access handed over. Changes are billed by the hour. → Another developer can take the project over."
+          "body_fr": "Code, documentation et accès remis ; hébergement sur nos comptes, ou sur les vôtres si vous le demandez. Les évolutions se facturent à l'heure. → Un autre développeur peut reprendre le projet.",
+          "body_en": "Code, documentation and access handed over; hosting on our accounts, or on yours if you ask. Changes are billed by the hour. → Another developer can take the project over."
         }
       ]
     },
@@ -322,15 +322,15 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Combien coûte un logiciel sur mesure ?",
       "h2_en": "How much does custom software cost?",
-      "lede_fr": "Le prix se calcule sur le temps de projet, réalisé avec l'IA : nos agents orchestrent le développement, à {{prix.horaire}} € HT de l'heure.",
-      "lede_en": "The price is calculated on project time, delivered with AI: our agents orchestrate the development, at €{{prix.horaire}} excl. VAT an hour.",
+      "lede_fr": "La réalisation est au prix du devis : premier outil dès {{prix.pilote}} € HT, déploiement dès {{prix.deploiement}} € HT, système complet à {{prix.systeme}} € HT et plus.",
+      "lede_en": "The build is at the price on the quote: first tool from €{{prix.pilote.en}} excl. VAT, deployment from €{{prix.deploiement.en}}, complete system at €{{prix.systeme.en}} or more.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Périmètre de la première version fixé par écrit",
             "Un premier écran prototypé et testé",
@@ -358,14 +358,14 @@
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps de projet estimé ensemble, puis validé",
-            "Développement orchestré par nos agents",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Développement fait avec l'IA",
             "Livraison par sprints, testée par une personne",
             "Code, accès et documentation remis"
           ],
           "features_en": [
-            "Project time estimated together, then approved",
-            "Development orchestrated by our agents",
+            "Price worked out with you, then approved before we start",
+            "Built with AI",
             "Delivered in sprints, tested by a person",
             "Code, access and documentation handed over"
           ],
@@ -377,19 +377,19 @@
           }
         }
       ],
-      "footnote_fr": "Le sprint de cadrage ({{prix.sprint}} € HT) est déduit du projet signé sous 30 jours. Pas de prix par module ni d'abonnement : les évolutions suivantes se facturent {{prix.horaire}} € HT de l'heure.",
-      "footnote_en": "The scoping sprint (€{{prix.sprint.en}} excl. VAT) is deducted from the project if you sign within 30 days. No price per module, no subscription: later changes are billed at €{{prix.horaire}} excl. VAT an hour."
+      "footnote_fr": "Le sprint de cadrage ({{prix.sprint}} € HT) est déduit du projet signé sous 30 jours. Pas de prix par module : les évolutions suivantes se facturent {{prix.horaire}} € HT de l'heure.",
+      "footnote_en": "The scoping sprint (€{{prix.sprint.en}} excl. VAT) is deducted from the project if you sign within 30 days. No price per module: later changes are billed at €{{prix.horaire}} excl. VAT an hour."
     },
     {
       "type": "project-estimator",
       "background": "paper-3",
       "anchor_id": "estimer-mon-projet",
-      "kicker_fr": "§ Estimation à {{prix.horaire}} € de l'heure",
-      "kicker_en": "§ Estimate at €{{prix.horaire}} an hour",
+      "kicker_fr": "§ Estimer le prix",
+      "kicker_en": "§ Estimate the price",
       "h2_fr": "Estimer mon projet : <i class=\"acc\">une fourchette</i> en trois questions",
       "h2_en": "Estimate my project: <i class=\"acc\">a range</i> in three questions",
-      "lede_fr": "Choisissez le type d'outil, le nombre d'outils à brancher et le nombre d'utilisateurs. Vous obtenez un nombre d'heures de projet, et le prix qui en découle à {{prix.horaire}} € HT de l'heure.",
-      "lede_en": "Pick the type of tool, the number of tools to connect and the number of users. You get a number of project hours, and the price that follows at €{{prix.horaire}} excl. VAT an hour.",
+      "lede_fr": "Choisissez le type d'outil, le nombre d'outils à brancher et le nombre d'utilisateurs. Vous obtenez un ordre de grandeur, en temps de projet et en prix. Le prix de la réalisation est celui de votre devis.",
+      "lede_en": "Pick the type of tool, the number of tools to connect and the number of users. You get an order of magnitude, in project time and in price. The price of the build is the one on your quote.",
       "disclaimer_fr": "Estimation indicative : le devis fait foi.",
       "disclaimer_en": "Indicative estimate: the quote prevails.",
       "cta": {
@@ -409,27 +409,27 @@
       "items": [
         {
           "q_fr": "Combien coûte un logiciel sur mesure ?",
-          "a_fr": "Sur devis, sans grille de prix par module. Nous commençons par un sprint de cadrage de {{prix.sprint}} € HT (10 h), déduit du projet signé sous 30 jours. Le projet est ensuite chiffré en heures, à {{prix.horaire}} € HT de l'heure.",
+          "a_fr": "Le prix est celui du devis, sans grille par module. Un premier outil démarre à {{prix.pilote}} € HT, un déploiement à {{prix.deploiement}} € HT ; un système complet coûte {{prix.systeme}} € HT et plus. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet signé sous 30 jours. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure.",
           "q_en": "How much does custom software cost?",
-          "a_en": "On quote, with no price list per module. We start with a scoping sprint of €{{prix.sprint.en}} excl. VAT (10 h), deducted from the project if you sign within 30 days. The project is then quoted in hours, at €{{prix.horaire}} excl. VAT an hour."
+          "a_en": "The price is the one on the quote, with no price list per module. A first tool starts at €{{prix.pilote.en}} excl. VAT, a deployment at €{{prix.deploiement.en}}; a complete system costs €{{prix.systeme.en}} or more. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if you sign within 30 days. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour."
         },
         {
           "q_fr": "Comment le prix d'un développement sur mesure est-il calculé ?",
-          "a_fr": "Nous estimons le temps de projet, réalisé avec l'IA : nos agents orchestrent le développement, facturé {{prix.horaire}} € HT de l'heure. Vous recevez l'estimation avant de signer, et les évolutions suivantes se facturent au même taux.",
+          "a_fr": "Il dépend du type d'outil, du nombre d'outils à brancher et du nombre d'utilisateurs ; notre estimateur en donne une fourchette. Le développement se fait avec l'IA ; une personne relit et teste. Vous recevez un devis et vous connaissez le prix avant de signer. Seules les évolutions demandées après la livraison sont facturées à l'heure, {{prix.horaire}} € HT.",
           "q_en": "How is the price of custom development calculated?",
-          "a_en": "We estimate the project time, delivered with AI: our agents orchestrate the development, billed at €{{prix.horaire}} excl. VAT an hour. You get the estimate before you sign, and later changes are billed at the same rate."
+          "a_en": "It depends on the type of tool, the number of tools to connect and the number of users; our estimator gives a range. The development is done with AI; a person reviews and tests. You get a quote and know the price before you sign. Only the changes requested after delivery are billed by the hour, at €{{prix.horaire}} excl. VAT."
         },
         {
           "q_fr": "Combien de temps dure un développement de logiciel sur mesure ?",
-          "a_fr": "Le délai se fixe au cadrage, quand le périmètre de la première version est arrêté. Nous n'en annonçons pas avant. Il dépend du nombre d'écrans, des connexions à vos outils et de la reprise de vos données.",
+          "a_fr": "Le délai est écrit dans votre devis, que vous lisez avant de signer. Nous n'en annonçons pas avant d'avoir fixé le périmètre avec vous : le délai dépend du nombre d'écrans, des connexions à vos outils et de la reprise de vos données.",
           "q_en": "How long does custom software development take?",
-          "a_en": "The lead time is set at scoping, once the scope of the first version is fixed. We do not announce one before. It depends on the number of screens, the connections to your tools and the takeover of your data."
+          "a_en": "The lead time is written in your quote, which you read before signing. We do not announce one before we have set the scope with you: the lead time depends on the number of screens, the connections to your tools and the takeover of your data."
         },
         {
           "q_fr": "À qui appartient le code d'un logiciel sur mesure ?",
-          "a_fr": "Sur demande, le dépôt et l'hébergement sont créés à votre nom ou sur vos propres comptes (CGV, article 16.3). Après paiement complet, vous acquérez les droits d'utilisation du code écrit pour vous (article 9 de nos conditions générales de vente) ; nos méthodes et composants réutilisables restent à nous.",
+          "a_fr": "Le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à un autre développeur. Par défaut, le logiciel et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.maintenance.p1}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos méthodes et composants réutilisables restent à nous (article 9 de nos conditions générales de vente).",
           "q_en": "Who owns the code of custom software?",
-          "a_en": "On request, the repository and hosting are created in your name or on your own accounts (terms of sale, article 16.3). After full payment you acquire the rights to use the code written for you (article 9 of our terms of sale); our methods and reusable components stay ours."
+          "a_en": "The code is handed over with its documentation: you can change it or give it to another developer. By default, the software and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from €{{prix.maintenance.p1}} excl. VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our methods and reusable components stay ours (article 9 of our terms of sale)."
         },
         {
           "q_fr": "L'IA rend-elle le logiciel moins fiable ?",

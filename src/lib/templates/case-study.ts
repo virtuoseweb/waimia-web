@@ -289,7 +289,7 @@ export const caseStudyTemplate = defineTemplate<CaseStudyContext>({
     },
 
     // ── PROOF · une vraie citation du client (`pullQuote_fr`) → pull-quote-block attribué.
-    //    Sans citation réelle (amploi, isabelle), le résultat (`impact_fr`) est rendu comme un
+    //    Sans citation réelle (amploi), le résultat (`impact_fr`) est rendu comme un
     //    CONSTAT du studio (problem-statement, kicker « Le résultat »), jamais entre guillemets
     //    ni attribué au client : on ne fabrique pas un témoignage. ──
     {

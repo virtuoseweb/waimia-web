@@ -94,7 +94,7 @@
     },
     {
       "q": "Combien coûte un RAG pour une PME ?",
-      "a": "La DGE donne des ordres de grandeur évalués en juin 2024 : 10 000 à 100 000 euros par an pour un produit SaaS, environ 100 000 euros pour une installation par un intégrateur. Ils concernent des projets d'entreprise. Chez nous, l'audit de 45 minutes est gratuit, suivi d'un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis d'un devis. L'audit vérifie d'abord si une solution plus simple suffit."
+      "a": "La DGE donne des ordres de grandeur évalués en juin 2024 : 10 000 à 100 000 euros par an pour un produit SaaS, environ 100 000 euros pour une installation par un intégrateur. Ils concernent des projets d'entreprise. Chez nous, l'audit de 45 minutes est gratuit et vérifie d'abord si une solution plus simple suffit. Le projet est ensuite au prix du devis, dès {{prix.pilote}} € HT, précédé d'un sprint de cadrage de 10 heures à {{prix.sprint}} € HT si le périmètre reste flou."
     },
     {
       "q": "Mes données restent-elles protégées avec un RAG ?",
@@ -124,7 +124,7 @@
     },
     {
       "q": "How much does a RAG cost for an SMB?",
-      "a": "The DGE publishes orders of magnitude, estimated in June 2024: from 10,000 to 100,000 euros a year for a SaaS product, about 100,000 euros for an installation by an integrator. They target company projects. At Waimia, the 45-minute audit is free, then a 10-hour scoping sprint at {{prix.sprint.en}} excl. VAT; the rest is quoted. The audit first checks whether a simpler solution is enough."
+      "a": "The DGE publishes orders of magnitude, estimated in June 2024: from 10,000 to 100,000 euros a year for a SaaS product, about 100,000 euros for an installation by an integrator. They target company projects. At Waimia, the 45-minute audit is free and first checks whether a simpler solution is enough. The project is then at the price on the quote, from €{{prix.pilote.en}} excl. VAT, preceded by a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT if the scope is still unclear."
     },
     {
       "q": "Is my data protected with a RAG?",
@@ -175,8 +175,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "23 décembre 2026"
@@ -649,8 +649,8 @@
         {
           "q_fr": "Combien coûte un RAG pour une PME ?",
           "q_en": "How much does a RAG cost for an SMB?",
-          "a_fr": "La DGE donne des ordres de grandeur évalués en juin 2024 : 10 000 à 100 000 euros par an pour un produit SaaS, environ 100 000 euros pour une installation par un intégrateur. Ils concernent des projets d'entreprise. Chez nous, l'audit de 45 minutes est gratuit, suivi d'un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, puis d'un devis. L'audit vérifie d'abord si une solution plus simple suffit.",
-          "a_en": "The DGE publishes orders of magnitude, estimated in June 2024: from 10,000 to 100,000 euros a year for a SaaS product, about 100,000 euros for an installation by an integrator. They target company projects. At Waimia, the 45-minute audit is free, then a 10-hour scoping sprint at {{prix.sprint.en}} excl. VAT; the rest is quoted. The audit first checks whether a simpler solution is enough."
+          "a_fr": "La DGE donne des ordres de grandeur évalués en juin 2024 : 10 000 à 100 000 euros par an pour un produit SaaS, environ 100 000 euros pour une installation par un intégrateur. Ils concernent des projets d'entreprise. Chez nous, l'audit de 45 minutes est gratuit et vérifie d'abord si une solution plus simple suffit. Le projet est ensuite au prix du devis, dès {{prix.pilote}} € HT, précédé d'un sprint de cadrage de 10 heures à {{prix.sprint}} € HT si le périmètre reste flou.",
+          "a_en": "The DGE publishes orders of magnitude, estimated in June 2024: from 10,000 to 100,000 euros a year for a SaaS product, about 100,000 euros for an installation by an integrator. They target company projects. At Waimia, the 45-minute audit is free and first checks whether a simpler solution is enough. The project is then at the price on the quote, from €{{prix.pilote.en}} excl. VAT, preceded by a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT if the scope is still unclear."
         },
         {
           "q_fr": "Mes données restent-elles protégées avec un RAG ?",

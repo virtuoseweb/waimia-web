@@ -10,6 +10,7 @@
   "publishedAt": "2026-10-16",
   "updatedAt": "2026-11-11",
   "category": "conseil",
+  "lead_magnet": "diagnostic-maturite-ia",
   "cluster": "conseil",
   "tags": [
     "accompagnement-ia",
@@ -42,11 +43,11 @@
     },
     {
       "q": "Combien coûte un accompagnement IA en PME ?",
-      "a": "Cela dépend de la forme. Chez Waimia, les prix sont publics : audit gratuit, sprint de cadrage de 10 heures à {{prix.sprint}} € HT, pilote dès {{prix.pilote}} € HT, régie à {{prix.horaire}} € HT de l'heure. Un autre prestataire annonce des forfaits PME « autour de quelques dizaines de milliers d'euros » pour un diagnostic plus un déploiement initial. Comparez le nombre d'heures, le livrable et le plafond, pas l'étiquette."
+      "a": "Cela dépend de la forme. Chez Waimia, les prix sont publics : audit gratuit, sprint de cadrage facultatif de 10 heures à {{prix.sprint}} € HT, pilote dès {{prix.pilote}} € HT, évolutions après la livraison à {{prix.horaire}} € HT de l'heure. Un autre prestataire annonce des forfaits PME « autour de quelques dizaines de milliers d'euros » pour un diagnostic plus un déploiement initial. Comparez le nombre d'heures, le livrable et le plafond, pas l'étiquette."
     },
     {
       "q": "Quelle différence entre conseil et accompagnement ?",
-      "a": "Le conseil s'arrête à la décision : état des lieux, feuille de route, règles d'usage. L'accompagnement va plus loin : pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence des équipes. Il est estimé en heures, validé par vous, puis facturé en régie. La mise en œuvre technique relève de l'intégration."
+      "a": "Le conseil s'arrête à la décision : état des lieux, feuille de route, règles d'usage. L'accompagnement va plus loin : pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis que vous validez. La mise en œuvre technique relève de l'intégration."
     },
     {
       "q": "Un accompagnement IA peut-il être financé ?",
@@ -68,11 +69,11 @@
     },
     {
       "q": "How much does AI support cost for an SMB?",
-      "a": "It depends on the form. At Waimia, prices are public: free audit, 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, pilot from €{{prix.pilote.en}} excl. VAT, time-and-materials at €{{prix.horaire}} excl. VAT an hour. Another provider announces SMB packages \"around a few tens of thousands of euros\" for a diagnostic plus an initial rollout: compare the number of hours, the deliverable and the cap, not the label."
+      "a": "It depends on the form. At Waimia, prices are public: free audit, optional 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, pilot from €{{prix.pilote.en}} excl. VAT, changes after delivery at €{{prix.horaire}} excl. VAT an hour. Another provider announces SMB packages \"around a few tens of thousands of euros\" for a diagnostic plus an initial rollout: compare the number of hours, the deliverable and the cap, not the label."
     },
     {
       "q": "What is the difference between advice and support?",
-      "a": "Advice stops at the decision: snapshot, roadmap, usage rules. Support goes further: steering the chosen projects with regular committees, change management and upskilling of teams. It is estimated in hours, validated by you, then billed on a time-and-materials basis; technical implementation falls under integration."
+      "a": "Advice stops at the decision: snapshot, roadmap, usage rules. Support goes further: steering the chosen projects with regular committees, change management and upskilling of teams. It is quoted, and you approve the quote; technical implementation falls under integration."
     },
     {
       "q": "Can AI support be funded?",
@@ -101,8 +102,8 @@
       "kicker_en": "§ Guide",
       "h1_fr": "<i class=\"acc\">Accompagnement IA</i> en PME : quelle forme choisir, et où s'arrêter",
       "h1_en": "<i class=\"acc\">AI support</i> for SMBs: which form to choose, and where to stop",
-      "lede_fr": "Un accompagnement IA est une aide extérieure pour décider (audit), construire (sprint de cadrage, puis pilote), former les équipes ou faire évoluer ce qui tourne (régie, maintenance). Je conseille de partir de ce qui vous manque, de commencer par la forme la plus courte et de fixer où vous vous arrêtez avant de signer.",
-      "lede_en": "AI support is outside help to decide (audit), build (scoping sprint, then pilot), train teams or evolve what is running (time-and-materials, maintenance). Choose according to what you lack, start with the shortest form, and set where you stop before signing. Sources checked on 16 October 2026.",
+      "lede_fr": "Un accompagnement IA est une aide extérieure pour décider (audit), construire (pilote, après un sprint de cadrage si besoin), former les équipes ou faire évoluer ce qui tourne (régie, maintenance). Je conseille de partir de ce qui vous manque, de commencer par la forme la plus courte et de fixer où vous vous arrêtez avant de signer.",
+      "lede_en": "AI support is outside help to decide (audit), build (pilot, after a scoping sprint if needed), train teams or evolve what is running (time-and-materials, maintenance). Choose according to what you lack, start with the shortest form, and set where you stop before signing. Sources checked on 16 October 2026.",
       "badges": [
         {
           "label_fr": "Prix Waimia publics, page Tarifs",
@@ -135,8 +136,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -148,8 +149,8 @@
       "question_en": "Which form of AI support should an SMB choose?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Choisissez selon ce qui vous manque. Une décision à prendre : un audit, puis du conseil si besoin. Un système qui tourne : un sprint de cadrage, puis un pilote. Une équipe capable de s'en servir : une formation. Un système à faire évoluer : une régie. Chez Waimia, l'audit de 45 minutes est gratuit, le sprint de 10 heures coûte {{prix.sprint}} € HT, le pilote démarre à {{prix.pilote}} € HT et la régie est à {{prix.horaire}} € HT de l'heure.",
-      "answer_en": "It depends on what you lack. A decision: an audit, then advice if needed. A working system: a scoping sprint, then a pilot. A capable team: training. A system to evolve: time-and-materials. At Waimia, the 45-minute audit is free, the 10-hour sprint costs €{{prix.sprint.en}} excl. VAT, the pilot starts at €{{prix.pilote.en}} excl. VAT, time-and-materials is €{{prix.horaire}} excl. VAT an hour."
+      "answer_fr": "Choisissez selon ce qui vous manque. Une décision à prendre : un audit, puis du conseil si besoin. Un système qui tourne : un pilote, après un sprint de cadrage si le périmètre reste flou. Une équipe capable de s'en servir : une formation. Un système à faire évoluer : une régie. Chez Waimia, l'audit de 45 minutes est gratuit, le sprint de 10 heures coûte {{prix.sprint}} € HT, le pilote démarre à {{prix.pilote}} € HT et une évolution après la livraison est facturée {{prix.horaire}} € HT de l'heure.",
+      "answer_en": "It depends on what you lack. A decision: an audit, then advice if needed. A working system: a pilot, after a scoping sprint if the scope is still unclear. A capable team: training. A system to evolve: time-and-materials. At Waimia, the 45-minute audit is free, the 10-hour sprint costs €{{prix.sprint.en}} excl. VAT, the pilot starts at €{{prix.pilote.en}} excl. VAT, and a change after delivery is billed at €{{prix.horaire}} excl. VAT an hour."
     },
     {
       "type": "key-metric-grid",
@@ -178,8 +179,8 @@
         },
         {
           "value": "{{prix.horaire}} €/h",
-          "label_fr": "HT en régie, non dégressif, sur un temps estimé avec vous et validé avant exécution.",
-          "label_en": "excl. VAT on time-and-materials, not degressive, on a time estimated with you and validated before execution."
+          "label_fr": "HT pour les évolutions après la livraison, non dégressif, sur un temps estimé avec vous et validé avant exécution.",
+          "label_en": "excl. VAT for changes after delivery, not degressive, on a time estimated with you and validated before execution."
         }
       ]
     },
@@ -207,7 +208,7 @@
       "rows_fr": [
         [
           "Audit (gratuit, 45 minutes)",
-          "Une cartographie écrite envoyée par e-mail et un ou deux chantiers classés, avec ce qui est écarté.",
+          "Une cartographie écrite envoyée par e-mail sous trois jours ouvrés et un ou deux chantiers classés, avec ce qui est écarté.",
           "Vous avez plusieurs idées d'usage de l'IA et vous ne savez pas laquelle traiter en premier.",
           "Si rien ne mérite d'être automatisé, ou si ce n'est pas le moment, l'audit le dit et s'arrête là."
         ],
@@ -230,10 +231,10 @@
           "Après la mesure, avant de passer au chantier suivant."
         ],
         [
-          "Accompagnement en régie",
-          "Pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence. Heures estimées avec vous, validées avant exécution, à {{prix.horaire}} € HT.",
+          "Accompagnement dans la durée",
+          "Pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence. Au prix d'un devis que vous validez ; les évolutions sont à {{prix.horaire}} € HT de l'heure.",
           "Plusieurs chantiers à tenir ensemble, avec des équipes à embarquer.",
-          "Quand vous le décidez : les heures sont estimées et validées avant exécution."
+          "Quand vous le décidez : rien ne commence sans devis validé."
         ],
         [
           "Formation",
@@ -251,7 +252,7 @@
       "rows_en": [
         [
           "Audit (free, 45 minutes)",
-          "A written map sent by email and one or two ranked projects, with what is set aside.",
+          "A written map sent by email within three business days and one or two ranked projects, with what is set aside.",
           "You have several ideas for using AI and do not know which to handle first.",
           "If nothing deserves automating, or it is not the right time, the audit says so and stops there."
         ],
@@ -274,10 +275,10 @@
           "After the measurement, before moving on to the next project."
         ],
         [
-          "Support on time-and-materials",
-          "Steering of the chosen projects with regular committees, change management, upskilling. Hours estimated with you, validated before execution, at €{{prix.horaire}} excl. VAT.",
+          "Ongoing support",
+          "Steering of the chosen projects with regular committees, change management, upskilling. At the price on a quote you approve; changes are at €{{prix.horaire}} excl. VAT an hour.",
           "Several projects to hold together, with teams to bring on board.",
-          "Whenever you decide: hours are estimated and validated before execution."
+          "Whenever you decide: nothing starts without an approved quote."
         ],
         [
           "Training",
@@ -340,8 +341,8 @@
       "kicker_en": "§ Who does what",
       "title_fr": "Que confier à un prestataire, et que garder chez vous ?",
       "title_en": "What should you hand to a provider, and what should you keep in-house?",
-      "aside_fr": "Quelle que soit la forme choisie, la propriété ne se sous-traite pas : comptes, accès, règles et procédures écrites restent à votre nom.",
-      "aside_en": "Whatever form you choose, ownership is not outsourced: accounts, access, rules and written procedures stay in your name.",
+      "aside_fr": "Quelle que soit la forme choisie, la propriété ne se sous-traite pas : règles et procédures écrites restent chez vous, et le code, les comptes et les accès doivent pouvoir passer à votre nom quand vous le demandez.",
+      "aside_en": "Whatever form you choose, ownership is not outsourced: rules and written procedures stay with you, and the code, the accounts and the access must be transferable to your name whenever you ask.",
       "use_title_fr": "À confier à un prestataire",
       "use_title_en": "To hand to a provider",
       "use_items_fr": [
@@ -359,13 +360,13 @@
       "avoid_title_fr": "À garder chez vous",
       "avoid_title_en": "To keep in-house",
       "avoid_items_fr": [
-        "Les comptes, les accès et les règles écrites, à votre nom",
+        "Les règles écrites, et le droit de reprendre les comptes et les accès",
         "Un référent par chantier, qui apprend à faire évoluer le système",
         "La relecture des résultats : ce qui change tous les jours et touche vos données",
         "La décision de passer à l'étape suivante, prise sur une mesure"
       ],
       "avoid_items_en": [
-        "Accounts, access and written rules, in your name",
+        "Written rules, and the right to take over the accounts and the access",
         "A lead person per project, who learns to evolve the system",
         "Reviewing the results: what changes every day and touches your data",
         "The decision to move to the next stage, taken on a measurement"
@@ -390,8 +391,8 @@
           "meta_en": "Decision: is there a project, and is it the right time?"
         },
         {
-          "title_fr": "Cadrage : sprint de 10 heures",
-          "title_en": "Scoping: 10-hour sprint",
+          "title_fr": "Cadrage facultatif : sprint de 10 heures",
+          "title_en": "Optional scoping: 10-hour sprint",
           "body_fr": "Périmètre, données, outils à brancher, risques, et un prototype testé. Prix fixe de {{prix.sprint}} € HT. Rien n'est mis en production.",
           "body_en": "Scope, data, tools to connect, risks, and a tested prototype. Fixed price of €{{prix.sprint.en}} excl. VAT. Nothing goes live.",
           "meta_fr": "Décision : le prototype tient-il ?",
@@ -416,8 +417,8 @@
         {
           "title_fr": "Régie ou maintenance, si vous le voulez",
           "title_en": "Time-and-materials or maintenance, if you want it",
-          "body_fr": "Des heures estimées avec vous et validées avant exécution, à {{prix.horaire}} € HT, ou un forfait mensuel de maintenance. Sans engagement de durée.",
-          "body_en": "Hours estimated with you and validated before execution, at €{{prix.horaire}} excl. VAT, or a monthly maintenance fee. No commitment period.",
+          "body_fr": "Des évolutions estimées avec vous et validées avant exécution, à {{prix.horaire}} € HT de l'heure, ou un forfait mensuel de maintenance. Sans engagement de durée.",
+          "body_en": "Changes estimated with you and validated before execution, at €{{prix.horaire}} excl. VAT an hour, or a monthly maintenance fee. No commitment period.",
           "meta_fr": "Décision : on continue ce mois-ci ?",
           "meta_en": "Decision: do we continue this month?"
         }
@@ -498,15 +499,15 @@
         },
         {
           "q_fr": "Combien coûte un accompagnement IA en PME ?",
-          "a_fr": "Cela dépend de la forme. Chez Waimia, les prix sont publics : audit gratuit, sprint de cadrage de 10 heures à {{prix.sprint}} € HT, pilote dès {{prix.pilote}} € HT, régie à {{prix.horaire}} € HT de l'heure. Un autre prestataire annonce des forfaits PME « autour de quelques dizaines de milliers d'euros » pour un diagnostic plus un déploiement initial. Comparez le nombre d'heures, le livrable et le plafond, pas l'étiquette.",
+          "a_fr": "Cela dépend de la forme. Chez Waimia, les prix sont publics : audit gratuit, sprint de cadrage facultatif de 10 heures à {{prix.sprint}} € HT, pilote dès {{prix.pilote}} € HT, évolutions après la livraison à {{prix.horaire}} € HT de l'heure. Un autre prestataire annonce des forfaits PME « autour de quelques dizaines de milliers d'euros » pour un diagnostic plus un déploiement initial. Comparez le nombre d'heures, le livrable et le plafond, pas l'étiquette.",
           "q_en": "How much does AI support cost for an SMB?",
-          "a_en": "It depends on the form. At Waimia, prices are public: free audit, 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, pilot from €{{prix.pilote.en}} excl. VAT, time-and-materials at €{{prix.horaire}} excl. VAT an hour. Another provider announces SMB packages \"around a few tens of thousands of euros\" for a diagnostic plus an initial rollout: compare the number of hours, the deliverable and the cap, not the label."
+          "a_en": "It depends on the form. At Waimia, prices are public: free audit, optional 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, pilot from €{{prix.pilote.en}} excl. VAT, changes after delivery at €{{prix.horaire}} excl. VAT an hour. Another provider announces SMB packages \"around a few tens of thousands of euros\" for a diagnostic plus an initial rollout: compare the number of hours, the deliverable and the cap, not the label."
         },
         {
           "q_fr": "Quelle différence entre conseil et accompagnement ?",
-          "a_fr": "Le conseil s'arrête à la décision : état des lieux, feuille de route, règles d'usage. L'accompagnement va plus loin : pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence des équipes. Il est estimé en heures, validé par vous, puis facturé en régie. La mise en œuvre technique relève de l'intégration.",
+          "a_fr": "Le conseil s'arrête à la décision : état des lieux, feuille de route, règles d'usage. L'accompagnement va plus loin : pilotage des chantiers retenus avec des comités réguliers, conduite du changement, montée en compétence des équipes. Il fait l'objet d'un devis que vous validez. La mise en œuvre technique relève de l'intégration.",
           "q_en": "What is the difference between advice and support?",
-          "a_en": "Advice stops at the decision: snapshot, roadmap, usage rules. Support goes further: steering the chosen projects with regular committees, change management and upskilling of teams. It is estimated in hours, validated by you, then billed on a time-and-materials basis; technical implementation falls under integration."
+          "a_en": "Advice stops at the decision: snapshot, roadmap, usage rules. Support goes further: steering the chosen projects with regular committees, change management and upskilling of teams. It is quoted, and you approve the quote; technical implementation falls under integration."
         },
         {
           "q_fr": "Un accompagnement IA peut-il être financé ?",
@@ -536,8 +537,8 @@
       "kicker_en": "§ First step",
       "h2_fr": "Savoir quelle forme vous convient, avant de signer quoi que ce soit.",
       "h2_en": "Know which form suits you, before signing anything.",
-      "subtitle_fr": "L'audit de 45 minutes est gratuit, en visio. Vous repartez avec une cartographie écrite, un ou deux chantiers classés et un avis net sur la suite, que vous travailliez avec Waimia ou non. Si rien ne mérite d'être automatisé aujourd'hui, on vous le dit.",
-      "subtitle_en": "The 45-minute audit is free, by video. You leave with a written map, one or two ranked projects and a clear opinion on what next, whether or not you work with Waimia. If nothing deserves automating today, we tell you.",
+      "subtitle_fr": "L'audit de 45 minutes est gratuit, en visio. Vous recevez sous trois jours ouvrés une cartographie écrite, un ou deux chantiers classés et un avis net sur la suite, que vous travailliez avec Waimia ou non. Si rien ne mérite d'être automatisé aujourd'hui, on vous le dit.",
+      "subtitle_en": "The 45-minute audit is free, by video. Within three business days, you receive a written map, one or two ranked projects and a clear opinion on what next, whether or not you work with Waimia. If nothing deserves automating today, we tell you.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit",

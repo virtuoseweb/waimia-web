@@ -8,6 +8,7 @@
   "publishedAt": "2026-10-05",
   "updatedAt": "2026-12-23T00:00:00.000Z",
   "category": "claude",
+  "lead_magnet": "kit-conformite-claude-entreprise",
   "cluster": "claude",
   "tags": [
     "claude",
@@ -85,7 +86,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte un plugin Claude ?",
-      "a": "Rien de plus que l'abonnement : les plugins des marketplaces d'Anthropic sont inclus dans les offres payantes (Pro, Max, Team, Enterprise), sans supplément. Le coût réel est ailleurs : les sièges, le quota d'usage partagé, les licences des outils que les connecteurs relient et le temps de mise en place. Un plugin privé sur mesure se chiffre en heures de construction."
+      "a": "Rien de plus que l'abonnement : les plugins des marketplaces d'Anthropic sont inclus dans les offres payantes (Pro, Max, Team, Enterprise), sans supplément. Le coût réel est ailleurs : les sièges, le quota d'usage partagé, les licences des outils que les connecteurs relient et le temps de mise en place. Un plugin privé sur mesure se chiffre sur devis."
     },
     {
       "q": "Quelle différence entre un plugin, un skill et un connecteur ?",
@@ -109,7 +110,7 @@
     },
     {
       "q": "Combien de temps faut-il pour faire construire un plugin privé ?",
-      "a": "Tout dépend du nombre de skills et surtout des connecteurs : un connecteur officiel se branche, un serveur MCP pour un outil interne se développe. Chez Waimia, le sprint de cadrage de 10 heures ({{prix.sprint}} € HT) cadre le premier plugin et chiffre la suite en heures ; vous validez l'estimation avant tout travail en régie."
+      "a": "Tout dépend du nombre de skills et surtout des connecteurs : un connecteur officiel se branche, un serveur MCP pour un outil interne se développe. Chez Waimia, vous validez un devis avant tout travail ; si le périmètre du premier plugin reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et le chiffre."
     },
     {
       "q": "Faut-il être développeur pour utiliser ou créer un plugin ?",
@@ -119,7 +120,7 @@
   "faq_en": [
     {
       "q": "How much does a Claude plugin cost?",
-      "a": "Nothing beyond the subscription: the plugins in Anthropic's marketplaces are included in paid plans (Pro, Max, Team, Enterprise) at no extra charge. The real cost lies elsewhere: seats, the shared usage quota, licences for the tools the connectors reach, and set-up time. A custom private plugin is priced in build hours."
+      "a": "Nothing beyond the subscription: the plugins in Anthropic's marketplaces are included in paid plans (Pro, Max, Team, Enterprise) at no extra charge. The real cost lies elsewhere: seats, the shared usage quota, licences for the tools the connectors reach, and set-up time. A custom private plugin is priced on quote."
     },
     {
       "q": "What is the difference between a plugin, a skill and a connector?",
@@ -143,7 +144,7 @@
     },
     {
       "q": "How long does it take to have a private plugin built?",
-      "a": "It depends on the number of skills and above all on the connectors: an official connector is plugged in, an MCP server for an internal tool is developed. At Waimia, the 10-hour scoping sprint (€{{prix.sprint.en}} excl. VAT) scopes the first plugin and estimates the rest in hours; you approve the estimate before any time-and-materials work."
+      "a": "It depends on the number of skills and above all on the connectors: an official connector is plugged in, an MCP server for an internal tool is developed. At Waimia, you approve a quote before any work; if the scope of the first plugin is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down and costs it."
     },
     {
       "q": "Do you need to be a developer to use or create a plugin?",
@@ -198,8 +199,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "5 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -608,8 +609,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Faire construire un plugin privé : ce que contient la commande</h2><p>Faire construire un plugin privé, c'est faire écrire votre savoir-faire dans un format que Claude sait charger, et <a href=\"/blog/architecte-ia-role-pme\">faire relier vos outils avec des droits que vous avez décidés</a>. La commande contient cinq livrables.</p><ol><li>Les skills de l'entreprise, écrits à partir de vos documents réels : modèles, procédures, exemples bons et mauvais.</li><li>Les connecteurs : officiels quand ils existent, un serveur MCP sur mesure seulement pour l'outil qui n'en a pas, avec un compte de service limité.</li><li>Les garde-fous : hooks de validation et de journalisation là où Cowork et Claude Code tournent, consignes explicites ailleurs.</li><li>La marketplace privée et le plan de diffusion : quel plugin, quel niveau, pour quel groupe.</li><li>La gouvernance : un responsable nommé, une règle de mise à jour, une formation courte des utilisateurs et d'un référent.</li></ol><h3>Ce que ça coûte vraiment</h3><p>Trois postes, à ne pas confondre. Les licences Claude d'abord, aux prix affichés par Anthropic sur <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/pricing</a> début octobre 2026, en dollars, hors TVA et taux de change : Team Standard 25 $ par siège et par mois (20 $ en annuel), Team Premium 125 $ (100 $ en annuel), Enterprise 20 $ par siège et par mois en annuel, plus l'usage facturé au tarif de l'API. Le quota d'un siège est partagé entre chat, Cowork et Claude Code.</p><p>Viennent ensuite les outils reliés : un connecteur ne remplace pas la licence du CRM ou de l'outil métier, et il faut parfois un accès API que l'offre actuelle n'inclut pas. Reste la construction. Chez Waimia, le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, prix fixe : il cadre le premier plugin et chiffre la suite. Vient ensuite une régie à {{prix.horaire}} € HT de l'heure, sur estimation validée par vous. Le détail est sur la page <a href=\"/tarifs\">tarifs</a>.</p><p>La maintenance, elle, ne figure dans aucun de ces postes. Les plugins officiels changent, les outils reliés changent, les modèles changent. Un plugin sans responsable se périme en silence.</p><h3>Faire seul, se faire accompagner, ou faire faire</h3><p>Si vous avez en interne quelqu'un de technique et du temps, le dépôt open source et la documentation suffisent à monter un premier plugin, et la <a href=\"/formations/claude\">formation Claude</a> donne la méthode à ce référent. Si la question est d'abord de savoir quoi déployer, dans quel ordre et avec quelles règles, c'est un travail de <a href=\"/services/consultant-ia-claude\">conseil</a>. Si vous voulez le résultat livré et maintenu, c'est de l'<a href=\"/services/integration-claude\">intégration</a>. Le calendrier réglementaire à garder en tête est dans le <a href=\"/blog/ai-act-pme-utilisatrice-ia\">guide AI Act pour PME</a>.</p>",
-      "html_en": "<h2>Having a private plugin built: what the order contains</h2><p>Having a private plugin built means having your know-how written in a format Claude can load, and <a href=\"/blog/architecte-ia-role-pme\">your tools connected with rights you decided</a>. The order contains five deliverables.</p><ol><li><strong>The company's skills</strong>, written from your real documents: templates, procedures, good and bad examples.</li><li><strong>The connectors</strong>: official ones when they exist, a custom MCP server only for the tool that has none, with a limited service account.</li><li><strong>The safeguards</strong>: approval and logging hooks where Cowork and Claude Code run, explicit instructions elsewhere.</li><li><strong>The private marketplace</strong> and rollout plan: which plugin, which level, for which group.</li><li><strong>Governance</strong>: a named owner, an update rule, short training for users and an internal lead.</li></ol><h3>What it really costs</h3><p>Three cost lines, not to be confused.</p><ul><li><strong>Claude licences.</strong> Prices read on <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/pricing</a> on 5 October 2026, in dollars, excluding VAT and exchange rate: Team Standard $25 per seat per month ($20 annually), Team Premium $125 ($100 annually), Enterprise $20 per seat per month billed annually, plus usage at API rates. A seat's quota is shared between chat, Cowork and Claude Code.</li><li><strong>Connected tools.</strong> A connector does not replace the CRM or business tool licence; it sometimes needs API access your current plan does not include.</li><li><strong>The build.</strong> At Waimia: a fixed-price scoping sprint, €{{prix.sprint.en}} excl. VAT for 10 hours, which scopes the first plugin and estimates the rest; then time and materials at €{{prix.horaire}} excl. VAT an hour, on an estimate you approve. Details on the <a href=\"/tarifs\">pricing</a> page.</li></ul><p>Then there is maintenance, which none of these three lines covers. Official plugins change, connected tools change, models change. A plugin without an owner goes stale silently.</p><h3>Do it yourself, get guidance, or have it done</h3><p>If you have a technical person in-house and time, the open-source repository and documentation are enough to build a first plugin: the <a href=\"/formations/claude\">Claude training</a> gives that lead the method. If the question is first what to deploy, in what order and with which rules, that is <a href=\"/services/consultant-ia-claude\">consulting</a> work. If you want the result delivered and maintained, that is <a href=\"/services/integration-claude\">integration</a>. The regulatory timeline to keep in mind is in the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act guide for SMBs</a>.</p>"
+      "html_fr": "<h2>Faire construire un plugin privé : ce que contient la commande</h2><p>Faire construire un plugin privé, c'est faire écrire votre savoir-faire dans un format que Claude sait charger, et <a href=\"/blog/architecte-ia-role-pme\">faire relier vos outils avec des droits que vous avez décidés</a>. La commande contient cinq livrables.</p><ol><li>Les skills de l'entreprise, écrits à partir de vos documents réels : modèles, procédures, exemples bons et mauvais.</li><li>Les connecteurs : officiels quand ils existent, un serveur MCP sur mesure seulement pour l'outil qui n'en a pas, avec un compte de service limité.</li><li>Les garde-fous : hooks de validation et de journalisation là où Cowork et Claude Code tournent, consignes explicites ailleurs.</li><li>La marketplace privée et le plan de diffusion : quel plugin, quel niveau, pour quel groupe.</li><li>La gouvernance : un responsable nommé, une règle de mise à jour, une formation courte des utilisateurs et d'un référent.</li></ol><h3>Ce que ça coûte vraiment</h3><p>Trois postes, à ne pas confondre. Les licences Claude d'abord, aux prix affichés par Anthropic sur <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/pricing</a> début octobre 2026, en dollars, hors TVA et taux de change : Team Standard 25 $ par siège et par mois (20 $ en annuel), Team Premium 125 $ (100 $ en annuel), Enterprise 20 $ par siège et par mois en annuel, plus l'usage facturé au tarif de l'API. Le quota d'un siège est partagé entre chat, Cowork et Claude Code.</p><p>Viennent ensuite les outils reliés : un connecteur ne remplace pas la licence du CRM ou de l'outil métier, et il faut parfois un accès API que l'offre actuelle n'inclut pas. Reste la construction. Chez Waimia, elle est au prix d'un devis que vous validez. Si le périmètre du premier plugin reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, prix fixe, l'écrit et le chiffre d'abord. Le détail est sur la page <a href=\"/tarifs\">tarifs</a>.</p><p>La maintenance, elle, ne figure dans aucun de ces postes. Les plugins officiels changent, les outils reliés changent, les modèles changent. Un plugin sans responsable se périme en silence.</p><h3>Faire seul, se faire accompagner, ou faire faire</h3><p>Si vous avez en interne quelqu'un de technique et du temps, le dépôt open source et la documentation suffisent à monter un premier plugin, et la <a href=\"/formations/claude\">formation Claude</a> donne la méthode à ce référent. Si la question est d'abord de savoir quoi déployer, dans quel ordre et avec quelles règles, c'est un travail de <a href=\"/services/consultant-ia-claude\">conseil</a>. Si vous voulez le résultat livré et maintenu, c'est de l'<a href=\"/services/integration-claude\">intégration</a>. Le calendrier réglementaire à garder en tête est dans le <a href=\"/blog/ai-act-pme-utilisatrice-ia\">guide AI Act pour PME</a>.</p>",
+      "html_en": "<h2>Having a private plugin built: what the order contains</h2><p>Having a private plugin built means having your know-how written in a format Claude can load, and <a href=\"/blog/architecte-ia-role-pme\">your tools connected with rights you decided</a>. The order contains five deliverables.</p><ol><li><strong>The company's skills</strong>, written from your real documents: templates, procedures, good and bad examples.</li><li><strong>The connectors</strong>: official ones when they exist, a custom MCP server only for the tool that has none, with a limited service account.</li><li><strong>The safeguards</strong>: approval and logging hooks where Cowork and Claude Code run, explicit instructions elsewhere.</li><li><strong>The private marketplace</strong> and rollout plan: which plugin, which level, for which group.</li><li><strong>Governance</strong>: a named owner, an update rule, short training for users and an internal lead.</li></ol><h3>What it really costs</h3><p>Three cost lines, not to be confused.</p><ul><li><strong>Claude licences.</strong> Prices read on <a href=\"https://claude.com/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/pricing</a> on 5 October 2026, in dollars, excluding VAT and exchange rate: Team Standard $25 per seat per month ($20 annually), Team Premium $125 ($100 annually), Enterprise $20 per seat per month billed annually, plus usage at API rates. A seat's quota is shared between chat, Cowork and Claude Code.</li><li><strong>Connected tools.</strong> A connector does not replace the CRM or business tool licence; it sometimes needs API access your current plan does not include.</li><li><strong>The build.</strong> At Waimia, it is at the price on a quote you approve. If the scope of the first plugin is still unclear, a fixed-price 10-hour scoping sprint, at €{{prix.sprint.en}} excl. VAT, writes it down and costs it first. Details on the <a href=\"/tarifs\">pricing</a> page.</li></ul><p>Then there is maintenance, which none of these three lines covers. Official plugins change, connected tools change, models change. A plugin without an owner goes stale silently.</p><h3>Do it yourself, get guidance, or have it done</h3><p>If you have a technical person in-house and time, the open-source repository and documentation are enough to build a first plugin: the <a href=\"/formations/claude\">Claude training</a> gives that lead the method. If the question is first what to deploy, in what order and with which rules, that is <a href=\"/services/consultant-ia-claude\">consulting</a> work. If you want the result delivered and maintained, that is <a href=\"/services/integration-claude\">integration</a>. The regulatory timeline to keep in mind is in the <a href=\"/blog/ai-act-pme-utilisatrice-ia\">AI Act guide for SMBs</a>.</p>"
     },
     {
       "type": "process-steps",
@@ -625,25 +626,25 @@
           "title_fr": "Audit gratuit de 45 minutes",
           "title_en": "Free 45-minute audit",
           "body_fr": "Inventaire des usages actuels de Claude, des outils à relier et de ce qui doit rester hors de portée. Vous gardez un état des lieux écrit et deux chantiers au plus à lancer. Si les plugins officiels suffisent, nous vous le disons.",
-          "body_en": "We list current Claude usage, the tools to connect and what must stay out of reach. You leave with a written task map and one or two ranked projects. If the official plugins are enough, we tell you.",
+          "body_en": "We list current Claude usage, the tools to connect and what must stay out of reach. Within three business days, you receive a written task map and one or two ranked projects. If the official plugins are enough, we tell you.",
           "meta_fr": "Gratuit",
           "meta_en": "Free"
         },
         {
           "title_fr": "Sprint de cadrage",
           "title_en": "Scoping sprint",
-          "body_fr": "Lecture des plugins officiels utiles, choix d'un ou deux métiers, spécification du plugin privé : skills, connecteurs, droits, niveau de diffusion. La construction est estimée en heures.",
-          "body_en": "Review of the useful official plugins, choice of one or two functions, private plugin specification: skills, connectors, rights, rollout level. Build estimate in hours.",
-          "meta_fr": "{{prix.sprint}} € HT · 10 h",
-          "meta_en": "€{{prix.sprint.en}} excl. VAT · 10 h"
+          "body_fr": "Lecture des plugins officiels utiles, choix d'un ou deux métiers, spécification du plugin privé : skills, connecteurs, droits, niveau de diffusion. La construction est chiffrée par un devis.",
+          "body_en": "Review of the useful official plugins, choice of one or two functions, private plugin specification: skills, connectors, rights, rollout level. The build is quoted.",
+          "meta_fr": "Facultatif · {{prix.sprint}} € HT · 10 h",
+          "meta_en": "Optional · €{{prix.sprint.en}} excl. VAT · 10 h"
         },
         {
           "title_fr": "Construction",
           "title_en": "Build",
           "body_fr": "Écriture des skills avec vos documents, branchement des connecteurs officiels, serveur MCP seulement si un outil n'en a pas, hooks de validation. Tout est versionné dans votre marketplace privée.",
           "body_en": "Skills written from your documents, official connectors plugged in, an MCP server only if a tool has none, approval hooks. Everything versioned in your private marketplace.",
-          "meta_fr": "Régie, sur estimation validée",
-          "meta_en": "Time and materials, approved estimate"
+          "meta_fr": "Sur devis validé",
+          "meta_en": "On an approved quote"
         },
         {
           "title_fr": "Groupe pilote",
@@ -718,9 +719,9 @@
       "items": [
         {
           "q_fr": "Combien coûte un plugin Claude ?",
-          "a_fr": "Rien de plus que l'abonnement : les plugins des marketplaces d'Anthropic sont inclus dans les offres payantes (Pro, Max, Team, Enterprise), sans supplément. Le coût réel est ailleurs : les sièges, le quota d'usage partagé, les licences des outils que les connecteurs relient et le temps de mise en place. Un plugin privé sur mesure se chiffre en heures de construction.",
+          "a_fr": "Rien de plus que l'abonnement : les plugins des marketplaces d'Anthropic sont inclus dans les offres payantes (Pro, Max, Team, Enterprise), sans supplément. Le coût réel est ailleurs : les sièges, le quota d'usage partagé, les licences des outils que les connecteurs relient et le temps de mise en place. Un plugin privé sur mesure se chiffre sur devis.",
           "q_en": "How much does a Claude plugin cost?",
-          "a_en": "Nothing beyond the subscription: the plugins in Anthropic's marketplaces are included in paid plans (Pro, Max, Team, Enterprise) at no extra charge. The real cost lies elsewhere: seats, the shared usage quota, licences for the tools the connectors reach, and set-up time. A custom private plugin is priced in build hours."
+          "a_en": "Nothing beyond the subscription: the plugins in Anthropic's marketplaces are included in paid plans (Pro, Max, Team, Enterprise) at no extra charge. The real cost lies elsewhere: seats, the shared usage quota, licences for the tools the connectors reach, and set-up time. A custom private plugin is priced on quote."
         },
         {
           "q_fr": "Quelle différence entre un plugin, un skill et un connecteur ?",
@@ -754,9 +755,9 @@
         },
         {
           "q_fr": "Combien de temps faut-il pour faire construire un plugin privé ?",
-          "a_fr": "Tout dépend du nombre de skills et surtout des connecteurs : un connecteur officiel se branche, un serveur MCP pour un outil interne se développe. Chez Waimia, le sprint de cadrage de 10 heures ({{prix.sprint}} € HT) cadre le premier plugin et chiffre la suite en heures ; vous validez l'estimation avant tout travail en régie.",
+          "a_fr": "Tout dépend du nombre de skills et surtout des connecteurs : un connecteur officiel se branche, un serveur MCP pour un outil interne se développe. Chez Waimia, vous validez un devis avant tout travail ; si le périmètre du premier plugin reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et le chiffre.",
           "q_en": "How long does it take to have a private plugin built?",
-          "a_en": "It depends on the number of skills and above all on the connectors: an official connector is plugged in, an MCP server for an internal tool is developed. At Waimia, the 10-hour scoping sprint (€{{prix.sprint.en}} excl. VAT) scopes the first plugin and estimates the rest in hours; you approve the estimate before any time-and-materials work."
+          "a_en": "It depends on the number of skills and above all on the connectors: an official connector is plugged in, an MCP server for an internal tool is developed. At Waimia, you approve a quote before any work; if the scope of the first plugin is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down and costs it."
         },
         {
           "q_fr": "Faut-il être développeur pour utiliser ou créer un plugin ?",
