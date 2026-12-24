@@ -267,7 +267,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 - Structure actuelle : `masthead-bar`, `pricing-tabs-showcase`, `faq-accordion`, `footer-cta-band` ; quatre H2 identiques « Nos formules » (un par onglet, curl) à distinguer ; 1 811 mots.
 - Requête « prix site internet » (32-§1.3), étape décision, CTA `CONTACT`.
-- Prix par jetons `{{prix.*}}` de la source unique (`src/data/pricing.ts`, `applyPricingTokens`) ; réponse directe de fourchette sous le H1 (exception de 32-§3.4, qui garde « Aucun devis »).
+- Prix par jetons `{{prix.*}}` de la source unique (`src/data/pricing.ts`, `applyPricingTokens`) ; réponse directe de fourchette sous le H1 (exception de 32-§3.4, qui garde « Aucun devis », sauf pour l'application mobile).
 - Clôture servie depuis la PR #390 (commit `b5536192`) : l'audit gratuit de 45 minutes, bouton « Réserver l'audit gratuit », à la place d'un appel de 30 minutes ; le lot L7c met `CONTACT` en premier et garde l'audit en second (exception de 32-§3.4).
 - Lots : L7c, V9, P1 ; 33-§2.17 ne mesure que `/tarifs`.
 
@@ -343,7 +343,7 @@ Format : chaque ligne porte sa source. « États » = variantes que le protot
 
 ### 4.22 `guide`
 
-- 12 rangs de 32-§3.10 (l.1641) : `hero-essay` (`APPEL15`), `direct-answer`, « en bref » (variante liste de `editorial-callout`, L9b), corps, tableaux, `lead-capture-band` à mi-page, suite, `used-service-callout`, FAQ, `author-byline` (photo), `related-links`, clôture `cta-band` `LEAD`. Exception : trois guides closent par `footer-cta-band` `APPEL15` (`choisir-agence-ia-pme`, `cout-projet-ia-pme`, `accompagnement-ia-pme`).
+- 12 rangs de 32-§3.10 (l.1641) : `hero-essay` (`APPEL15`), `direct-answer`, « en bref » (variante liste de `editorial-callout`, L9b), corps, tableaux, `lead-capture-band` à mi-page, suite, `used-service-callout`, FAQ, `author-byline` (photo), `related-links`, clôture `cta-band` `LEAD`. Exception : quatre guides closent par `footer-cta-band` `APPEL15` (`choisir-agence-ia-pme`, `cout-projet-ia-pme`, `cout-integration-claude-pme`, `accompagnement-ia-pme`).
 - Sommaire cliquable (`hero-summary-rail`, L9a) et sources datées (L9c) (32-§3.16, l.1796).
 - États : pilier de silo (`claude-ia` et 7 guides du silo, 32-§4.1) avec « quand faire appel à un prestataire » et lead magnet milieu et fin (pack:2833) ; satellite ; référence datée (`calendrier-sorties-claude`).
 - Recommandations de contenu à faire : « claude gratuit en français », tableau Free, Pro, Team, où Free, Pro et Max restent exclus de l'usage professionnel en Europe (31-l.38) ; variantes de prix Claude en H2 et FAQ du hub (31-l.39) ; section « agent ia gratuit » (31-l.42) ; hébergeurs n8n (31-l.43).
