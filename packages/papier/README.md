@@ -18,13 +18,14 @@ node bin/importe.mjs services site-web-ia    # écrit le texte d'un contenu dans
 | `kit-v15/` | les pièces communes : couleurs, titres, en-tête, pied, trait, mouvement |
 | `donnees/` | le catalogue des pages, leurs titres courts, le cadrage des affiches |
 | `bin/` | le convertisseur de contenu et la lecture des affiches |
-| `images.json`, `images/` | l'image du site derrière chaque adresse `/_blob/…`, et les captures que le site n'a pas encore |
+| `rend.mjs` | `rend(modele, contenu)` : une page prête pour le site, avec ses images, ses liens relatifs et son `<main>` |
+| `images.json` | l'image du site derrière chaque adresse `/_blob/…` ; les captures ajoutées pour ce design sont dans `public/images/papier/` |
 
 Les affiches viennent de `scripts/illustrations/svg/` : modifier un dessin change les empreintes.
 
 ## Ce qui manque avant la mise en ligne
 
-- Les pages sortent dans l'enveloppe des maquettes : ni balises de référencement, ni données structurées, ni police hébergée, ni formulaire branché.
-- Les images portent encore leurs adresses de maquette (`/_blob/…`).
+- `rendre.mjs` sort les pages dans l'enveloppe des maquettes ; `rend.mjs` les prépare pour le site, mais aucun gabarit Astro ne les reçoit : ni balises de référencement, ni données structurées, ni police hébergée, ni formulaire branché.
+- `rend.mjs` ne monte pas encore les articles.
 - `donnees/catalogue.json` est un relevé du 24 décembre 2026, pas une lecture du site.
 - Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante.
