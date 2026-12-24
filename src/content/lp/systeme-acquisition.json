@@ -16,9 +16,9 @@
   "seo": {
     "noindex": true,
     "serviceType": "Système d'acquisition de leads B2B piloté par l'IA",
-    "priceRange": "2000-10000€",
+    "priceRange": "2000-8900€",
     "priceMin": 2000,
-    "priceMax": 10000
+    "priceMax": 8900
   },
   "sections": [
     {
@@ -359,13 +359,13 @@
           "sector_fr": "Patrimoine et média local",
           "sector_en": "Heritage / Local media",
           "duration": "6 sem.",
-          "stack": "Création · Abonnement · SEO",
-          "impact_fr": "Site créé de zéro avec du SEO local : plus de 150 membres et plus de 35 abonnés payants trois mois après le lancement (WooCommerce Analytics, relevé en 2026).",
-          "impact_en": "Site built from scratch with local SEO: over 150 members and over 35 paying subscribers three months after launch (WooCommerce Analytics, measured in 2026).",
+          "stack": "Création · Espace membre · SEO",
+          "impact_fr": "Site créé de zéro avec du SEO local : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
+          "impact_en": "Site built from scratch with local SEO: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/woman-and-people-paper.webp",
-          "media_alt_fr": "Une communauté qui se rassemble autour d'un média local et de ses abonnés.",
-          "media_alt_en": "A community gathering around a local media outlet and its subscribers."
+          "media_alt_fr": "Une communauté qui se rassemble autour d'un média local.",
+          "media_alt_en": "A community gathering around a local media outlet."
         }
       ]
     },
@@ -409,56 +409,33 @@
       "type": "pricing-cards",
       "background": "paper",
       "layout": "grid-uniform",
-      "columns": "4",
+      "columns": "3",
       "kicker_fr": "§ La gamme",
       "kicker_en": "§ The range",
-      "h2_fr": "Quatre socles pour lancer votre <i class=\"acc\">acquisition</i>",
-      "h2_en": "Four tiers to launch your <i class=\"acc\">acquisition</i>",
-      "lede_fr": "Le point d'entrée du système, c'est le site web IA, en quatre socles selon le périmètre. Autour, le contenu SEO et GEO, les landing pages et le CRM avancent par sprints, au prix du devis. La qualification profonde et la prospection relèvent du système commercial, que nous cadrons à l'audit.",
-      "lede_en": "The base of the system is the intelligent website: four tiers by scope. We assemble it, then the work around it (SEO and GEO content on cadence, landing pages, CRM setup) runs in sprints, at the price on the quote. Deep qualification and prospecting belong to the commercial system, scoped at the audit.",
+      "h2_fr": "Trois sites pour lancer votre <i class=\"acc\">acquisition</i>",
+      "h2_en": "Three websites to launch your <i class=\"acc\">acquisition</i>",
+      "lede_fr": "Le point d'entrée du système, c'est le site, à prix fixe : vitrine, boutique ou site complet. Autour, le contenu SEO et GEO, les landing pages et le CRM avancent par sprints, au prix du devis. La qualification profonde et la prospection relèvent du système commercial, que nous cadrons à l'audit.",
+      "lede_en": "The base of the system is the website, at a fixed price: showcase, shop or complete. We assemble it, then the work around it (SEO and GEO content on cadence, landing pages, CRM setup) runs in sprints, at the price on the quote. Deep qualification and prospecting belong to the commercial system, scoped at the audit.",
       "tiers": [
         {
-          "name_fr": "Landing",
-          "name_en": "Landing",
-          "price": "2 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
+          "name_fr": "Site vitrine",
+          "name_en": "Showcase website",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Point d'entrée : une landing instrumentée en ligne",
-            "SEO et GEO de base, Schema.org",
-            "Tracking first-party",
-            "Formulaire de capture branché"
+            "Cinq pages, sur Webflow, Framer ou WordPress",
+            "Une maquette à valider avant la construction",
+            "Formulaire de contact, RGPD et mesure d'audience",
+            "Deux tours de retouches, formation à la prise en main",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "Entry point: an instrumented landing online",
-            "Base SEO and GEO, Schema.org",
-            "First-party tracking",
-            "Capture form wired in"
-          ],
-          "cta": {
-            "label_fr": "Cartographier mon système →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "ghost"
-          }
-        },
-        {
-          "name_fr": "Site",
-          "name_en": "Site",
-          "price": "4 000 €",
-          "period_fr": "HT",
-          "period_en": "ex VAT",
-          "features_fr": [
-            "Site complet SEO et GEO, contenu de lancement",
-            "Landing par persona, scoring et capture",
-            "Tracking server-side, RGPD, hébergement",
-            "La base complète, de la capture au suivi"
-          ],
-          "features_en": [
-            "Full site SEO and GEO, launch content",
-            "Per-persona landings, scoring and capture",
-            "Server-side tracking, GDPR, hosting",
-            "The base that attracts, captures and qualifies"
+            "Five pages, on Webflow, Framer or WordPress",
+            "One mock-up to approve before the build",
+            "Contact form, GDPR and analytics",
+            "Two rounds of changes, onboarding training",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Cartographier mon système →",
@@ -469,22 +446,24 @@
           "featured": true
         },
         {
-          "name_fr": "Site premium",
-          "name_en": "Premium site",
-          "price": "7 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
+          "name_fr": "Boutique en ligne",
+          "name_en": "Online shop",
+          "price": "{{prix.web.site.boutique}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "DA sur mesure, système de contenu en cadence",
-            "Connexion IA (Claude, GPT) et premiers skills",
-            "Formulaires branchés au CRM, chatbot de qualification",
-            "Attribution multi-touch"
+            "Jusqu'à 200 produits, catalogue importé",
+            "Shopify, ou WooCommerce avec Stripe : paiement et livraison configurés",
+            "Reliée à un de vos outils : agenda, facturation ou CRM léger",
+            "Une maquette à valider, trois tours de retouches, formation de l'équipe",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "Bespoke art direction, content system on cadence",
-            "AI connection (Claude, GPT) and first skills",
-            "Forms wired to the CRM, qualification chatbot",
-            "Multi-touch attribution"
+            "Up to 200 products, catalogue imported",
+            "Shopify, or WooCommerce with Stripe: payment and shipping set up",
+            "Connected to one of your tools: calendar, invoicing or light CRM",
+            "One mock-up to approve, three rounds of changes, team training",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Cartographier mon système →",
@@ -494,22 +473,26 @@
           }
         },
         {
-          "name_fr": "Sur mesure",
-          "name_en": "Bespoke",
-          "price": "10 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
+          "name_fr": "Site complet",
+          "name_en": "Complete website",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Dashboard Analytics + Search Console",
-            "CRM branché (HubSpot, Pipedrive ou Odoo) et Stripe",
-            "Intégrations métier et pont vers le système commercial",
-            "Le socle d'acquisition complet, transférable"
+            "Environ 20 pages, site neuf ou refonte, en deux langues",
+            "Stratégie, cinq illustrations et un écran animé",
+            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
+            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées",
+            "Cadrage approfondi, trois tours de retouches, essais avec vos équipes",
+            "SEO et GEO : l'étude et dix pages"
           ],
           "features_en": [
-            "Analytics + Search Console dashboard",
-            "CRM wired (HubSpot, Pipedrive, Odoo) and Stripe",
-            "Business integrations and a bridge to the commercial system",
-            "The full acquisition foundation, transferable"
+            "About 20 pages, new site or redesign, in two languages",
+            "Strategy, five illustrations and one animated screen",
+            "Design kit for your social media, future illustrations, flyers and other print",
+            "Connected to your CRM or ERP, content migrated, old addresses redirected",
+            "In-depth scoping, three rounds of changes, testing with your teams",
+            "SEO and GEO: the study and ten pages"
           ],
           "cta": {
             "label_fr": "Cartographier mon système →",
@@ -520,7 +503,7 @@
         }
       ],
       "footnote_fr": "Le travail autour du socle (contenu SEO et GEO en cadence, landing pages, CRM et suivi commercial) se fait ensuite par sprints, au prix d'un devis que vous validez. Sans engagement de durée caché : à la fin, vous gardez un système autonome et transférable.",
-      "footnote_en": "The entry point, the intelligent website, starts from 2,000 € ex VAT: four tiers by scope (2,000, 4,000, 7,000, 10,000 € ex VAT). The work around it (SEO and GEO content on cadence, landing pages, CRM and commercial follow-up setup) then runs in sprints, at the price on a quote you approve. No hidden duration commitment: at the end, you keep an autonomous, transferable system."
+      "footnote_en": "The entry point, the website, has a fixed price: €{{prix.web.site.vitrine.en}}, €{{prix.web.site.boutique.en}} or €{{prix.web.site.complet.en}} ex VAT. The work around it (SEO and GEO content on cadence, landing pages, CRM and commercial follow-up setup) then runs in sprints, at the price on a quote you approve. No hidden duration commitment: at the end, you keep an autonomous, transferable system."
     },
     {
       "type": "guarantee-block",
@@ -570,8 +553,8 @@
         {
           "q_fr": "Par quoi commencer si mon budget est serré ?",
           "q_en": "Where do I start if my budget is tight?",
-          "a_fr": "Commencez par le site web IA, à partir de 2 000 euros HT. Nous étoffons le contenu et les landing pages une fois la base en place ; la qualification profonde et la prospection viennent dans un second temps. J'active le cran suivant quand le premier a payé.",
-          "a_en": "With the AI website, the entry point from 2,000 euros. We add content and landing pages once the base is in place. Deep qualification and prospecting belong to the commercial system, in a second step. We open the next tier once the first one has paid off."
+          "a_fr": "Commencez par le site, à partir de {{prix.web.site.vitrine}} € HT. Nous étoffons le contenu et les landing pages une fois la base en place ; la qualification profonde et la prospection viennent dans un second temps. J'active le cran suivant quand le premier a payé.",
+          "a_en": "With the website, from €{{prix.web.site.vitrine.en}} ex VAT. We add content and landing pages once the base is in place. Deep qualification and prospecting belong to the commercial system, in a second step. We open the next tier once the first one has paid off."
         },
         {
           "q_fr": "Quelle différence avec une agence classique ?",

@@ -16,9 +16,9 @@
   "seo": {
     "noindex": true,
     "serviceType": "Site web intelligent pour PME, piloté par l'IA",
-    "priceRange": "2000-10000€",
+    "priceRange": "2000-8900€",
     "priceMin": 2000,
-    "priceMax": 10000
+    "priceMax": 8900
   },
   "sections": [
     {
@@ -61,12 +61,12 @@
           "label_en": "maintenance cost · Balzeo"
         },
         {
-          "value": "150+",
-          "label_fr": "membres en 3 mois · Les Carnets (WooCommerce Analytics, relevé en 2026)",
-          "label_en": "members in 3 months · Les Carnets (WooCommerce Analytics, measured in 2026)"
+          "value": "2 000",
+          "label_fr": "membres · Les Carnets (décembre 2026)",
+          "label_en": "members · Les Carnets (December 2026)"
         },
         {
-          "value": "Dès 2 k€",
+          "value": "Dès {{prix.web.site.vitrine}} €",
           "label_fr": "le site, point d'entrée",
           "label_en": "the site, entry point",
           "emphasis": true
@@ -243,13 +243,13 @@
           "sector_fr": "Média local",
           "sector_en": "Local media",
           "duration": "6 sem.",
-          "stack": "Création · Abonnement · SEO",
-          "impact_fr": "Site créé de zéro : plus de 150 membres et plus de 35 abonnés payants en 3 mois (WooCommerce Analytics, relevé en 2026).",
-          "impact_en": "Built from scratch: over 150 members and over 35 paying subscribers in 3 months (WooCommerce Analytics, measured in 2026).",
+          "stack": "Création · Espace membre · SEO",
+          "impact_fr": "Site créé de zéro : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
+          "impact_en": "Built from scratch: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/woman-and-people-paper.webp",
-          "media_alt_fr": "Une communauté qui se rassemble autour d'un média local et de ses abonnés.",
-          "media_alt_en": "A community gathering around a local media outlet and its subscribers."
+          "media_alt_fr": "Une communauté qui se rassemble autour d'un média local.",
+          "media_alt_en": "A community gathering around a local media outlet."
         },
         {
           "client": "Balzeo",
@@ -375,56 +375,33 @@
       "type": "pricing-cards",
       "background": "paper",
       "layout": "grid-uniform",
-      "columns": "4",
+      "columns": "3",
       "kicker_fr": "§ La gamme",
       "kicker_en": "§ The range",
-      "h2_fr": "Quatre façons de construire votre <i class=\"acc\">site intelligent</i>.",
-      "h2_en": "Four ways to build your <i class=\"acc\">intelligent website</i>.",
+      "h2_fr": "Trois façons de construire votre <i class=\"acc\">site intelligent</i>.",
+      "h2_en": "Three ways to build your <i class=\"acc\">intelligent website</i>.",
       "lede_fr": "Chaque formule est un site intelligent : même base modulaire, même capture, même mesure. On vous situe, puis on monte d'un cran quand c'est rentable. Pas avant.",
       "lede_en": "Every plan is an intelligent website: same composable base, same capture, same measurement. We place you, then move up a notch when it pays off. Not before.",
       "tiers": [
         {
-          "name_fr": "Landing page",
-          "name_en": "Landing page",
-          "price": "2 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
-          "features_fr": [
-            "Landing 1 à 3 pages en ligne",
-            "SEO et GEO de base",
-            "Tracking first-party",
-            "Formulaire de capture branché"
-          ],
-          "features_en": [
-            "1-to-3-page landing, deployed",
-            "Base SEO and GEO",
-            "First-party tracking",
-            "Capture form wired in"
-          ],
-          "cta": {
-            "label_fr": "Réserver l'audit gratuit →",
-            "label_en": "Book the free audit →",
-            "href": "/contact?offer=audit-ia-pme&intent=audit",
-            "variant": "ghost"
-          }
-        },
-        {
           "name_fr": "Site vitrine",
-          "name_en": "Showcase site",
-          "price": "4 000 €",
-          "period_fr": "HT",
-          "period_en": "ex VAT",
+          "name_en": "Showcase website",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Site 3 à 5 pages créé ou refondu",
-            "SEO et GEO structurés + contenu de lancement",
-            "Landing par persona",
-            "Scoring et capture branchés"
+            "Cinq pages, sur Webflow, Framer ou WordPress",
+            "Une maquette à valider avant la construction",
+            "Formulaire de contact, RGPD et mesure d'audience",
+            "Deux tours de retouches, formation à la prise en main",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "3-to-5-page site, built or rebuilt",
-            "Structured SEO and GEO + launch content",
-            "Per-persona landings",
-            "Scoring and capture wired in"
+            "Five pages, on Webflow, Framer or WordPress",
+            "One mock-up to approve before the build",
+            "Contact form, GDPR and analytics",
+            "Two rounds of changes, onboarding training",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -435,22 +412,24 @@
           "featured": true
         },
         {
-          "name_fr": "Site premium",
-          "name_en": "Premium site",
-          "price": "7 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
+          "name_fr": "Boutique en ligne",
+          "name_en": "Online shop",
+          "price": "{{prix.web.site.boutique}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Site complet + DA sur mesure",
-            "Système de contenu en cadence",
-            "Connexion IA + skills",
-            "Formulaires CRM + chatbot de qualification"
+            "Jusqu'à 200 produits, catalogue importé",
+            "Shopify, ou WooCommerce avec Stripe : paiement et livraison configurés",
+            "Reliée à un de vos outils : agenda, facturation ou CRM léger",
+            "Une maquette à valider, trois tours de retouches, formation de l'équipe",
+            "Site neuf ou refonte : contenus repris, anciennes adresses redirigées"
           ],
           "features_en": [
-            "Full site + bespoke art direction",
-            "Content system on cadence",
-            "AI connection + skills",
-            "CRM forms + qualification chatbot"
+            "Up to 200 products, catalogue imported",
+            "Shopify, or WooCommerce with Stripe: payment and shipping set up",
+            "Connected to one of your tools: calendar, invoicing or light CRM",
+            "One mock-up to approve, three rounds of changes, team training",
+            "New site or redesign: content carried over, old addresses redirected"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -460,22 +439,26 @@
           }
         },
         {
-          "name_fr": "Sur-mesure",
-          "name_en": "Bespoke",
-          "price": "10 000 €",
-          "period_fr": "à partir de · HT",
-          "period_en": "from · ex VAT",
+          "name_fr": "Site complet",
+          "name_en": "Complete website",
+          "price": "{{prix.web.site.complet}} €",
+          "period_fr": "HT · une fois",
+          "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Tout le premium",
-            "IA sur mesure, agents, automatisations",
-            "Dashboard Analytics + Search Console",
-            "CRM + Stripe + intégrations métier"
+            "Environ 20 pages, site neuf ou refonte, en deux langues",
+            "Stratégie, cinq illustrations et un écran animé",
+            "Kit design pour vos réseaux sociaux, vos prochaines illustrations, vos flyers et autres imprimés",
+            "Relié à votre CRM ou ERP, contenus migrés, anciennes adresses redirigées",
+            "Cadrage approfondi, trois tours de retouches, essais avec vos équipes",
+            "SEO et GEO : l'étude et dix pages"
           ],
           "features_en": [
-            "Full premium",
-            "Bespoke AI, agents, automations",
-            "Analytics + Search Console dashboard",
-            "CRM + Stripe + business integrations"
+            "About 20 pages, new site or redesign, in two languages",
+            "Strategy, five illustrations and one animated screen",
+            "Design kit for your social media, future illustrations, flyers and other print",
+            "Connected to your CRM or ERP, content migrated, old addresses redirected",
+            "In-depth scoping, three rounds of changes, testing with your teams",
+            "SEO and GEO: the study and ten pages"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -485,8 +468,8 @@
           }
         }
       ],
-      "footnote_fr": "Chaque socle est un montant de départ borné : site, application, ou les deux. Après la livraison, une évolution que vous demandez est à {{prix.horaire}} € HT de l'heure, estimée et validée avant. Le périmètre exact se cadre à l'audit gratuit. À la fin, vous gardez un site autonome et transférable, sans engagement de durée caché.",
-      "footnote_en": "Each base is a bounded starting figure: site, application, or both. After delivery, a change you request is {{prix.horaire}} € an hour ex VAT, estimated and approved up front. The exact scope is set at the free audit. In the end, you keep an autonomous, transferable site, with no hidden duration commitment."
+      "footnote_fr": "Prix fixes, hors taxes. Les options (une page, une langue, un outil relié, une illustration) ont aussi un prix fixe, écrit sur la page tarifs. Un agent IA ou un espace client se chiffre à part, sur devis, dès {{prix.pilote}} € HT. Après la livraison, une évolution que vous demandez est à {{prix.horaire}} € HT de l'heure, estimée et validée avant. À la fin, vous gardez un site autonome et transférable, sans engagement de durée caché.",
+      "footnote_en": "Fixed prices, excl. VAT. The options (a page, a language, a connected tool, an illustration) have a fixed price too, written on the pricing page. An AI agent or a customer area is priced separately, on quote, from €{{prix.pilote.en}} ex VAT. After delivery, a change you request is {{prix.horaire}} € an hour ex VAT, estimated and approved up front. In the end, you keep an autonomous, transferable site, with no hidden duration commitment."
     },
     {
       "type": "guarantee-block",
@@ -554,8 +537,8 @@
         {
           "q_fr": "Qui rédige les contenus, et quel budget et délai prévoir ?",
           "q_en": "Who writes the content, and what budget and timeline?",
-          "a_fr": "Le contenu de lancement est inclus selon la formule ; on rédige, vous validez. Le délai est écrit dans votre devis. Les socles bornent le départ (2/4/7/10 k€) ; une évolution demandée après la livraison est à {{prix.horaire}} € HT de l'heure, estimée et validée avant.",
-          "a_en": "Launch content is included depending on the plan; we write, you approve. The timeline is written in your quote. The bases bound the start (2/4/7/10 k€); a change requested after delivery is {{prix.horaire}} € an hour ex VAT, estimated and approved up front."
+          "a_fr": "Les textes et les photos restent à votre charge. Le délai est écrit dans votre bon de commande. Le prix est fixe, hors taxes : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique, {{prix.web.site.complet}} € le site complet ; une évolution demandée après la livraison est à {{prix.horaire}} € HT de l'heure, estimée et validée avant.",
+          "a_en": "Copy and photos remain at your expense. The timeline is written in your order form. The price is fixed: €{{prix.web.site.vitrine.en}} ex VAT for a showcase, €{{prix.web.site.boutique.en}} for a shop, €{{prix.web.site.complet.en}} for a complete website; a change requested after delivery is {{prix.horaire}} € an hour ex VAT, estimated and approved up front."
         },
         {
           "q_fr": "Faites-vous aussi l'e-commerce ?",

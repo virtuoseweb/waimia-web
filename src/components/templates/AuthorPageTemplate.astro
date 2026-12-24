@@ -45,6 +45,8 @@ interface EducationItem {
   institution: string;
   degree_fr: string;
   degree_en: string;
+  details_fr?: string;
+  details_en?: string;
   url?: string;
 }
 
@@ -337,10 +339,11 @@ const curriculumEvents = [
     num: item.year,
     title_fr: item.degree_fr,
     title_en: item.degree_en,
-    meta_fr: `${item.institution} · ${item.year}`,
-    meta_en: `${item.institution} · ${yearLabel(item.year)}`,
-    body_fr: item.institution,
-    body_en: item.institution,
+    // `year` peut porter le diplôme quand la date n'est pas publiée : elle n'est pas répétée alors.
+    meta_fr: /^\d{4}/.test(item.year) ? `${item.institution} · ${item.year}` : item.institution,
+    meta_en: /^\d{4}/.test(item.year) ? `${item.institution} · ${yearLabel(item.year)}` : item.institution,
+    body_fr: item.details_fr ?? item.institution,
+    body_en: item.details_en ?? item.details_fr ?? item.institution,
   })),
   ...author.awards.map((item) => ({
     num: item.year,

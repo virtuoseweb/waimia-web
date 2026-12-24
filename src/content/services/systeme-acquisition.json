@@ -3,8 +3,8 @@
   "title_fr": "Générer des leads B2B qualifiés · outils de visibilité web",
   "title_en": "Generate qualified B2B leads · web visibility tooling",
   "seoTitle_fr": "Agence de génération de leads : site, SEO, publicité, prix",
-  "description_fr": "Agence de génération de leads : votre site dès {{prix.web.solo.site}} € HT, puis un pack mensuel dès {{prix.web.pack.visibilite}} € HT pour le référencement et la publicité. Audit gratuit.",
-  "description_en": "Lead generation agency: your website from €{{prix.web.solo.site.en}} excl. VAT, then a monthly pack from €{{prix.web.pack.visibilite.en}} for search and advertising. Free audit.",
+  "description_fr": "Agence de génération de leads : votre site dès {{prix.web.site.vitrine}} € HT, puis un pack mensuel dès {{prix.web.pack.visibilite}} € HT pour le référencement et la publicité. Audit gratuit.",
+  "description_en": "Lead generation agency: your website from €{{prix.web.site.vitrine.en}} excl. VAT, then a monthly pack from €{{prix.web.pack.visibilite.en}} for search and advertising. Free audit.",
   "slug": "systeme-acquisition",
   "publishedAt": "2026-06-29T00:00:00.000Z",
   "updatedAt": "2026-12-23T00:00:00.000Z",
@@ -30,7 +30,7 @@
     },
     {
       "q": "Par quoi commencer si mon budget est serré ?",
-      "a": "Par le site, s'il n'est pas solide : sans lui, le contenu et la publicité n'ont nulle part où atterrir. Un nouveau site vitrine de 5 pages coûte {{prix.web.solo.site}} € HT, à prix fixe, sans devis. Une fois la base en place, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) ajoute le référencement continu. La publicité et la prospection viennent après : on active le cran suivant quand le premier a payé."
+      "a": "Par le site, s'il n'est pas solide : sans lui, le contenu et la publicité n'ont nulle part où atterrir. Un nouveau site vitrine de 5 pages coûte {{prix.web.site.vitrine}} € HT, à prix fixe, sans devis. Une fois la base en place, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) ajoute le référencement continu. La publicité et la prospection viennent après : on active le cran suivant quand le premier a payé."
     },
     {
       "q": "Waimia est-elle une agence web ?",
@@ -64,7 +64,7 @@
     },
     {
       "q": "Where do I start if my budget is tight?",
-      "a": "With the site, if it is not solid: without it, content and advertising have nowhere to land. A new 5-page showcase site costs €{{prix.web.solo.site.en}} excl. VAT, at a fixed price, with no quote. Once the base is in place, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month) adds ongoing SEO. Advertising and prospecting come next: we open the next step once the first one has paid off."
+      "a": "With the site, if it is not solid: without it, content and advertising have nowhere to land. A new 5-page showcase site costs €{{prix.web.site.vitrine.en}} excl. VAT, at a fixed price, with no quote. Once the base is in place, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month) adds ongoing SEO. Advertising and prospecting come next: we open the next step once the first one has paid off."
     },
     {
       "q": "Is Waimia a web agency?",
@@ -99,8 +99,8 @@
       "kicker_en": "§ Acquisition system: website, search, advertising",
       "h1_fr": "Agence de génération de leads : un site, puis un pack qui le <i class=\"acc\">fait trouver</i>",
       "h1_en": "Lead generation agency: a website, then a pack that gets it <i class=\"acc\">found</i>",
-      "lede_fr": "Votre site est en ligne, et personne ne vous écrit. S'il est dépassé, nous commençons par le refaire, dès {{prix.web.solo.site}} € HT, une fois. S'il est bon, un pack mensuel le fait trouver : {{prix.web.pack.visibilite}} € HT pour le référencement et l'entretien, {{prix.web.pack.acquisition}} € HT avec la publicité en plus.",
-      "lede_en": "Your website is online, and nobody writes to you. If it is out of date, we start by rebuilding it, from €{{prix.web.solo.site.en}} excl. VAT, once. If it is sound, a monthly pack gets it found: €{{prix.web.pack.visibilite.en}} excl. VAT for search visibility and maintenance, €{{prix.web.pack.acquisition.en}} excl. VAT with advertising added.",
+      "lede_fr": "Votre site est en ligne, et personne ne vous écrit. S'il est dépassé, nous commençons par le refaire, dès {{prix.web.site.vitrine}} € HT, une fois. S'il est bon, un pack mensuel le fait trouver : {{prix.web.pack.visibilite}} € HT pour le référencement et l'entretien, {{prix.web.pack.acquisition}} € HT avec la publicité en plus.",
+      "lede_en": "Your website is online, and nobody writes to you. If it is out of date, we start by rebuilding it, from €{{prix.web.site.vitrine.en}} excl. VAT, once. If it is sound, a monthly pack gets it found: €{{prix.web.pack.visibilite.en}} excl. VAT for search visibility and maintenance, €{{prix.web.pack.acquisition.en}} excl. VAT with advertising added.",
       "badges": [
         {
           "label_fr": "TPE et PME, jusqu'à 250 personnes",
@@ -140,7 +140,7 @@
       "kicker_en": "§ Where to start, and at what price",
       "metrics": [
         {
-          "value": "{{prix.web.solo.site}} €",
+          "value": "{{prix.web.site.vitrine}} €",
           "label_fr": "HT, une fois : un site neuf de cinq pages, le premier prix",
           "label_en": "excl. VAT, once: a new five-page website, the entry price",
           "emphasis": true
@@ -170,8 +170,8 @@
       "background": "paper",
       "maxWidth": "wide",
       "anchor": "modules",
-      "html_fr": "<h2>Un site d'abord, un pack ensuite : ce que chaque prix comprend</h2>\n<p>Votre site manque ou date ? Commencez par lui. Il est bon ? Prenez le pack Visibilité, et gardez la publicité pour la suite.</p>\n<table><thead><tr><th>Ce que l'offre réunit</th><th>Ce qui est compris</th><th>Dans quel prix, hors taxes</th></tr></thead><tbody><tr><td><a href=\"/services/site-web-ia\">Votre site</a></td><td>Les pages, un formulaire et la mesure d'audience. Textes, photos et nom de domaine se paient en plus.</td><td>À part, une fois : {{prix.web.solo.site}} € pour une structure d'une à deux personnes, {{prix.web.tpe.site}} € de trois à dix, {{prix.web.pme.site}} € au-delà</td></tr><tr><td><a href=\"/services/seo-geo-contenu\">Son référencement</a></td><td>Trois pages améliorées et deux articles par mois, trente mots-clés suivis</td><td>Les trois packs, dès {{prix.web.pack.visibilite}} € par mois</td></tr><tr><td><a href=\"/services/maintenance-growth\">Son entretien</a></td><td>Mises à jour, sauvegardes, sécurité, petites modifications et {{prix.hebergement}} € d'hébergement</td><td>Les trois packs</td></tr><tr><td><a href=\"/services/publicite-en-ligne\">La publicité</a></td><td>Deux canaux, leurs pages et deux tests par mois ; quatre canaux avec Tout-en-un. Le budget des annonces se paie en plus.</td><td>Acquisition, {{prix.web.pack.acquisition}} € par mois, et Tout-en-un</td></tr><tr><td>LinkedIn, visuels et vidéo</td><td>Deux posts par semaine, quatre visuels et une vidéo par mois</td><td>Acquisition et Tout-en-un</td></tr><tr><td>Vos demandes du quotidien</td><td>E-mails, devis, fournisseurs, stock et service après-vente, jusqu'à 150 demandes par mois</td><td>Tout-en-un, {{prix.web.pack.toutenun}} € par mois</td></tr></tbody></table>\n<p>Les packs s'engagent sur trois mois, puis vous arrêtez quand vous voulez. Vous vendez à d'autres entreprises ? L'acquisition client B2B passe aussi par la prospection et la relance des devis : voyez le <a href=\"/services/systeme-commercial\">système commercial B2B</a>.</p>",
-      "html_en": "<h2>A website first, then a pack: what each price includes</h2>\n<p>No website, or an outdated one? Start there. Is it sound? Take the Visibility pack, and keep advertising for later.</p>\n<table><thead><tr><th>What the offer brings together</th><th>What is included</th><th>In which price, excl. VAT</th></tr></thead><tbody><tr><td><a href=\"/services/site-web-ia\">Your website</a></td><td>The pages, a form and audience measurement. Copy, photos and domain name are paid on top.</td><td>Separate, once: €{{prix.web.solo.site.en}} for a business of one or two people, €{{prix.web.tpe.site.en}} for three to ten, €{{prix.web.pme.site.en}} beyond that</td></tr><tr><td><a href=\"/services/seo-geo-contenu\">Its search visibility</a></td><td>Three pages improved and two articles a month, thirty keywords tracked</td><td>All three packs, from €{{prix.web.pack.visibilite.en}} a month</td></tr><tr><td><a href=\"/services/maintenance-growth\">Its maintenance</a></td><td>Updates, backups, security, small changes and €{{prix.hebergement}} of hosting</td><td>All three packs</td></tr><tr><td><a href=\"/services/publicite-en-ligne\">Advertising</a></td><td>Two channels, their landing pages and two tests a month; four channels with All-in-one. The ad budget is paid on top.</td><td>Acquisition, €{{prix.web.pack.acquisition.en}} a month, and All-in-one</td></tr><tr><td>LinkedIn, visuals and video</td><td>Two posts a week, four visuals and one video a month</td><td>Acquisition and All-in-one</td></tr><tr><td>Your day-to-day requests</td><td>Emails, quotes, suppliers, stock and after-sales, up to 150 requests a month</td><td>All-in-one, €{{prix.web.pack.toutenun.en}} a month</td></tr></tbody></table>\n<p>Packs run for at least three months, then you stop whenever you want. Do you sell to other companies? B2B client acquisition also runs through prospecting and quote follow-ups: see the <a href=\"/services/systeme-commercial\">B2B sales system</a>.</p>"
+      "html_fr": "<h2>Un site d'abord, un pack ensuite : ce que chaque prix comprend</h2>\n<p>Votre site manque ou date ? Commencez par lui. Il est bon ? Prenez le pack Visibilité, et gardez la publicité pour la suite.</p>\n<table><thead><tr><th>Ce que l'offre réunit</th><th>Ce qui est compris</th><th>Dans quel prix, hors taxes</th></tr></thead><tbody><tr><td><a href=\"/services/site-web-ia\">Votre site</a></td><td>Les pages, un formulaire et la mesure d'audience. Textes, photos et nom de domaine se paient en plus.</td><td>À part, une fois : {{prix.web.site.vitrine}} € la vitrine, {{prix.web.site.boutique}} € la boutique en ligne, {{prix.web.site.complet}} € le site complet</td></tr><tr><td><a href=\"/services/seo-geo-contenu\">Son référencement</a></td><td>Trois pages améliorées et deux articles par mois, trente mots-clés suivis</td><td>Les trois packs, dès {{prix.web.pack.visibilite}} € par mois</td></tr><tr><td><a href=\"/services/maintenance-growth\">Son entretien</a></td><td>Mises à jour, sauvegardes, sécurité, petites modifications et {{prix.hebergement}} € d'hébergement</td><td>Les trois packs</td></tr><tr><td><a href=\"/services/publicite-en-ligne\">La publicité</a></td><td>Deux canaux, leurs pages et deux tests par mois ; quatre canaux avec Tout-en-un. Le budget des annonces se paie en plus.</td><td>Acquisition, {{prix.web.pack.acquisition}} € par mois, et Tout-en-un</td></tr><tr><td>LinkedIn, visuels et vidéo</td><td>Deux posts par semaine, quatre visuels et une vidéo par mois</td><td>Acquisition et Tout-en-un</td></tr><tr><td>Vos demandes du quotidien</td><td>E-mails, devis, fournisseurs, stock et service après-vente, jusqu'à 150 demandes par mois</td><td>Tout-en-un, {{prix.web.pack.toutenun}} € par mois</td></tr></tbody></table>\n<p>Les packs s'engagent sur trois mois, puis vous arrêtez quand vous voulez. Vous vendez à d'autres entreprises ? L'acquisition client B2B passe aussi par la prospection et la relance des devis : voyez le <a href=\"/services/systeme-commercial\">système commercial B2B</a>.</p>",
+      "html_en": "<h2>A website first, then a pack: what each price includes</h2>\n<p>No website, or an outdated one? Start there. Is it sound? Take the Visibility pack, and keep advertising for later.</p>\n<table><thead><tr><th>What the offer brings together</th><th>What is included</th><th>In which price, excl. VAT</th></tr></thead><tbody><tr><td><a href=\"/services/site-web-ia\">Your website</a></td><td>The pages, a form and audience measurement. Copy, photos and domain name are paid on top.</td><td>Separate, once: €{{prix.web.site.vitrine.en}} for a showcase website, €{{prix.web.site.boutique.en}} for an online shop, €{{prix.web.site.complet.en}} for a complete website</td></tr><tr><td><a href=\"/services/seo-geo-contenu\">Its search visibility</a></td><td>Three pages improved and two articles a month, thirty keywords tracked</td><td>All three packs, from €{{prix.web.pack.visibilite.en}} a month</td></tr><tr><td><a href=\"/services/maintenance-growth\">Its maintenance</a></td><td>Updates, backups, security, small changes and €{{prix.hebergement}} of hosting</td><td>All three packs</td></tr><tr><td><a href=\"/services/publicite-en-ligne\">Advertising</a></td><td>Two channels, their landing pages and two tests a month; four channels with All-in-one. The ad budget is paid on top.</td><td>Acquisition, €{{prix.web.pack.acquisition.en}} a month, and All-in-one</td></tr><tr><td>LinkedIn, visuals and video</td><td>Two posts a week, four visuals and one video a month</td><td>Acquisition and All-in-one</td></tr><tr><td>Your day-to-day requests</td><td>Emails, quotes, suppliers, stock and after-sales, up to 150 requests a month</td><td>All-in-one, €{{prix.web.pack.toutenun.en}} a month</td></tr></tbody></table>\n<p>Packs run for at least three months, then you stop whenever you want. Do you sell to other companies? B2B client acquisition also runs through prospecting and quote follow-ups: see the <a href=\"/services/systeme-commercial\">B2B sales system</a>.</p>"
     },
     {
       "type": "definition-extract",
@@ -261,9 +261,9 @@
           "sector_fr": "Patrimoine / Média local",
           "sector_en": "Heritage / Local media",
           "duration": "6 sem.",
-          "stack": "Création · Abonnement · SEO",
-          "impact_fr": "Site créé de zéro : plus de 150 membres et plus de 35 abonnés payants en 3 mois (WooCommerce Analytics, relevé en 2026).",
-          "impact_en": "Site built from scratch: 150+ members and 35+ paying subscribers in 3 months (WooCommerce Analytics, measured in 2026).",
+          "stack": "Création · Espace membre · SEO",
+          "impact_fr": "Site créé de zéro : 2 000 membres et plus de 4 000 inscrits à la lettre (décembre 2026).",
+          "impact_en": "Built from scratch: 2,000 members and over 4,000 newsletter subscribers (December 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
           "media_alt_fr": "Quatre personnes de dos, mallette à la main, regardent un téléviseur accroché à un mur rouge.",
@@ -294,24 +294,24 @@
       "kicker_en": "§ Pricing",
       "h2_fr": "Les quatre <i class=\"acc\">prix</i>, ligne par ligne",
       "h2_en": "The four <i class=\"acc\">prices</i>, line by line",
-      "lede_fr": "Le site se paie une fois, à prix fixe selon la taille de votre structure. Les packs mensuels réunissent ensuite maintenance, référencement, publicité et communication. Pas de devis : l'audit gratuit de 45 minutes en visio suffit pour choisir. Le détail complet est sur la page tarifs.",
-      "lede_en": "The site is paid once, at a fixed price based on the size of your business. The monthly packs then combine maintenance, SEO, advertising and communication. No quote: the free 45-minute audit by video call is enough to choose. Full details are on the pricing page.",
+      "lede_fr": "Le site se paie une fois, à prix fixe. Les packs mensuels réunissent ensuite maintenance, référencement, publicité et communication. Pas de devis : l'audit gratuit de 45 minutes en visio suffit pour choisir. Le détail complet est sur la page tarifs.",
+      "lede_en": "The site is paid once, at a fixed price. The monthly packs then combine maintenance, SEO, advertising and communication. No quote: the free 45-minute audit by video call is enough to choose. Full details are on the pricing page.",
       "tiers": [
         {
           "name_fr": "Nouveau site",
           "name_en": "New website",
-          "price": "{{prix.web.solo.site}} €",
+          "price": "{{prix.web.site.vitrine}} €",
           "period_fr": "à partir de · HT",
           "period_en": "from · ex VAT",
           "features_fr": [
-            "Site vitrine 5 pages pour une structure de 1 à 2 personnes",
-            "Site de 6 à 12 pages dès {{prix.web.tpe.site}} € HT, site corporate dès {{prix.web.pme.site}} € HT",
+            "Site vitrine de 5 pages",
+            "Boutique en ligne {{prix.web.site.boutique}} € HT, site complet {{prix.web.site.complet}} € HT",
             "WordPress, Shopify, WooCommerce, Webflow, Framer, Lovable ou headless",
             "Formulaire, RGPD et mesure d'audience"
           ],
           "features_en": [
-            "5-page showcase site for a 1 to 2-person business",
-            "6 to 12-page site from €{{prix.web.tpe.site.en}} excl. VAT, corporate site from €{{prix.web.pme.site.en}} excl. VAT",
+            "5-page showcase website",
+            "Online shop €{{prix.web.site.boutique.en}} excl. VAT, complete website €{{prix.web.site.complet.en}} excl. VAT",
             "WordPress, Shopify, WooCommerce, Webflow, Framer, Lovable or headless",
             "Form, GDPR and audience measurement"
           ],
@@ -381,13 +381,13 @@
           "period_en": "per month · ex VAT",
           "features_fr": [
             "Tout le pack Acquisition",
-            "Maintenance Boutique et TPE",
+            "Maintenance Boutique",
             "Publicité et conversion sur 4 canaux, 4 tests A/B par mois",
             "Gestion des opérations jusqu'à 150 demandes par mois"
           ],
           "features_en": [
             "Everything in the Acquisition pack",
-            "Shop and Small business maintenance",
+            "Shop maintenance",
             "Advertising and conversion on 4 channels, 4 A/B tests a month",
             "Operations management up to 150 requests a month"
           ],
@@ -438,8 +438,8 @@
         {
           "q_fr": "Par quoi commencer si mon budget est serré ?",
           "q_en": "Where do I start if my budget is tight?",
-          "a_fr": "Par le site, s'il n'est pas solide : sans lui, le contenu et la publicité n'ont nulle part où atterrir. Un nouveau site vitrine de 5 pages coûte {{prix.web.solo.site}} € HT, à prix fixe, sans devis. Une fois la base en place, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) ajoute le référencement continu. La publicité et la prospection viennent après : on active le cran suivant quand le premier a payé.",
-          "a_en": "With the site, if it is not solid: without it, content and advertising have nowhere to land. A new 5-page showcase site costs €{{prix.web.solo.site.en}} excl. VAT, at a fixed price, with no quote. Once the base is in place, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month) adds ongoing SEO. Advertising and prospecting come next: we open the next step once the first one has paid off."
+          "a_fr": "Par le site, s'il n'est pas solide : sans lui, le contenu et la publicité n'ont nulle part où atterrir. Un nouveau site vitrine de 5 pages coûte {{prix.web.site.vitrine}} € HT, à prix fixe, sans devis. Une fois la base en place, le pack Visibilité ({{prix.web.pack.visibilite}} € HT par mois) ajoute le référencement continu. La publicité et la prospection viennent après : on active le cran suivant quand le premier a payé.",
+          "a_en": "With the site, if it is not solid: without it, content and advertising have nowhere to land. A new 5-page showcase site costs €{{prix.web.site.vitrine.en}} excl. VAT, at a fixed price, with no quote. Once the base is in place, the Visibility pack (€{{prix.web.pack.visibilite.en}} excl. VAT a month) adds ongoing SEO. Advertising and prospecting come next: we open the next step once the first one has paid off."
         },
         {
           "q_fr": "Waimia est-elle une agence web ?",

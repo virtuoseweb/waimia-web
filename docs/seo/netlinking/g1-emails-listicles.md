@@ -29,7 +29,7 @@ Ligne optionnelle de réalisations, à n'ajouter qu'avec l'accord de chaque clie
 
 > Réalisations publiées sur waimia.com/cas-clients : un serveur MCP pour l'agence Inbound Value `[client à confirmer]`, un agent IA sur Notion et une base de connaissance sur Drive pour Les Carnets de Montpellier `[client à confirmer]`, un site Astro livré en 6 semaines pour Amploi, PageSpeed 100/100 mesuré le 5 octobre 2026 `[client à confirmer]`. Un agent de service après-vente est en cours chez Brow.X Professionnel (e-commerce Shopify), avec validation humaine avant chaque envoi `[client à confirmer]`.
 
-Les chiffres des cas portent sur le site livré (Amploi) ; le cas Carnets de Montpellier chiffre aussi son volet site (40+ articles, 150+ membres, 35+ abonnés payants en 3 mois), pas l'agent IA. Ne pas les présenter comme des résultats d'IA.
+Les chiffres des cas portent sur le site livré (Amploi) ; le cas Carnets de Montpellier chiffre aussi son volet site (40+ articles, 2 000 membres et plus de 4 000 inscrits à la lettre en décembre 2026), pas l'agent IA. Ne pas les présenter comme des résultats d'IA.
 
 ## Les six e-mails
 
