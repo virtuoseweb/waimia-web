@@ -67,9 +67,9 @@
   "seo": {
     "noindex": false,
     "serviceType": "Agence Lovable : prototype, reprise de code, sécurisation et mise en production pour PME",
-    "priceRange": "1900-16900€",
+    "priceRange": "1900-12900€",
     "priceMin": 1900,
-    "priceMax": 16900
+    "priceMax": 12900
   },
   "faq_fr": [
     {
@@ -98,7 +98,7 @@
     },
     {
       "q": "Combien ça coûte ?",
-      "a": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Une vraie application ou un SaaS relève du MVP, à {{prix.web.app.mvp}} € HT ; une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pas de devis : l'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable, le domaine et l'hébergement sont à votre nom et ne figurent pas dans ces prix."
+      "a": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement."
     }
   ],
   "faq_en": [
@@ -128,7 +128,7 @@
     },
     {
       "q": "How much does it cost?",
-      "a": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). A real application or a SaaS is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT; an iOS and Android mobile app costs €{{prix.web.app.mobile.en}}. No quote: the free 45-minute audit by video call tells which grid applies. The Lovable subscription, domain and hosting are in your name and not included in these prices."
+      "a": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). Software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, an iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, both on quote. The free 45-minute audit by video call tells which grid applies. The Lovable subscription and the domain are in your name and not included in these prices; maintenance, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, includes €{{prix.hebergement}} of hosting costs."
     }
   ],
   "sections": [
@@ -185,8 +185,8 @@
       "metrics": [
         {
           "value": "Dès {{prix.web.solo.site}} € HT",
-          "label_fr": "un site Lovable selon votre taille ; une application ou un SaaS : MVP à {{prix.web.app.mvp}} € HT",
-          "label_en": "a Lovable site by company size; an app or a SaaS: MVP at €{{prix.web.app.mvp.en}} excl. VAT",
+          "label_fr": "un site Lovable selon votre taille ; un SaaS vendu à vos clients : MVP à {{prix.web.app.mvp}} € HT",
+          "label_en": "a Lovable site by company size; a SaaS sold to your customers: MVP at €{{prix.web.app.mvp.en}} excl. VAT",
           "emphasis": true
         },
         {
@@ -202,9 +202,9 @@
           "emphasis": false
         },
         {
-          "value": "À votre nom",
-          "label_fr": "dépôt, base, domaine et hébergement sur vos comptes",
-          "label_en": "repository, database, domain and hosting on your accounts",
+          "value": "Transférable",
+          "label_fr": "le code vous est remis : une autre personne peut reprendre le projet",
+          "label_en": "the code is handed over: someone else can take the project over",
           "emphasis": false
         }
       ]
@@ -269,8 +269,8 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que Lovable fait bien</h2>\n<p>Vous décrivez un écran ou une fonction, l'outil écrit l'interface, la base et les comptes. En quelques heures, vous avez quelque chose à cliquer. Pour montrer une idée à un client, tester un tunnel ou lancer un outil que trois collègues utiliseront, c'est exactement ce qu'il faut, et je ne vous conseillerai pas de commander un développement sur mesure à la place. Lovable <a href=\"https://docs.lovable.dev/introduction/faq\" rel=\"noopener\">héberge lui-même</a> l'application publiée, avec HTTPS, et un <a href=\"https://docs.lovable.dev/features/custom-domain\" rel=\"noopener\">domaine personnalisé</a> se branche sur les formules payantes.</p>\n<h2>Ce que nous faisons à partir de Lovable</h2>\n<p>Nous partons de Lovable pour aller vite, puis nous prenons le relais dans cet ordre. D'abord le code : le projet se <a href=\"https://docs.lovable.dev/integrations/github\" rel=\"noopener\">synchronise vers GitHub</a>, nous le relisons et l'organisons pour qu'on puisse le faire évoluer à plusieurs. Ensuite la sécurité : authentification, règles d'accès de la base (RLS) table par table, secrets hors du navigateur. Puis les données et les connexions : base à votre nom, CRM, scénarios n8n, relances. Enfin la mise en production, le référencement et la mesure. Le détail du moment où il faut reprendre un prototype est dans notre <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">comparatif Lovable et développement sur mesure</a> ; pour poser ce que doit faire le projet avant de commencer, notre <a href=\"/ressources/guides/cahier-des-charges-site-internet\">guide du cahier des charges d'un site internet</a>.</p>\n<h2>Ce qui casse en premier</h2>\n<p>Les règles d'accès. L'éditeur le dit lui-même : des règles manquantes sont la façon la plus courante d'exposer les données d'une application. Viennent ensuite la base intégrée, qu'on ne bascule pas d'un clic vers votre propre projet Supabase, et la synchronisation GitHub, qui crée toujours un nouveau dépôt. Sans oublier les applications créées avant mai 2026, dont le contenu se charge dans le navigateur : on vérifie leur rendu avant de compter sur elles pour le référencement. Pour un logiciel destiné à vos clients, voyez plutôt le <a href=\"/services/mvp-saas\">développement de MVP SaaS</a> ; pour un outil d'équipe, les <a href=\"/services/applications-internes\">applications métier</a>.</p>\n<p>Pour regarder votre prototype réel, commencez par l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a>.</p>",
-      "html_en": "<h2>What Lovable does well</h2>\n<p>You describe a screen or a function, the tool writes the interface, the database and the accounts. Within hours you have something to click. To show an idea to a client, test a funnel or launch a tool three colleagues will use, it is exactly what you need, and I will not tell you to commission custom development instead. Lovable <a href=\"https://docs.lovable.dev/introduction/faq\" rel=\"noopener\">hosts</a> the published app itself, with HTTPS, and a <a href=\"https://docs.lovable.dev/features/custom-domain\" rel=\"noopener\">custom domain</a> can be connected on paid plans.</p>\n<h2>What we do starting from Lovable</h2>\n<p>We start from Lovable to move fast, then take over in this order. First the code: the project <a href=\"https://docs.lovable.dev/integrations/github\" rel=\"noopener\">syncs to GitHub</a>, we read it and organise it so several people can evolve it. Then security: authentication, database access rules (RLS) table by table, secrets kept out of the browser. Then data and connections: a database in your name, CRM, n8n scenarios, follow-ups. Finally going live, search visibility and measurement. When a prototype should be taken over is detailed in our <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">Lovable versus custom development comparison</a>; to set out what the project must do before starting, see our <a href=\"/ressources/guides/cahier-des-charges-site-internet\">website specification guide</a>.</p>\n<h2>What breaks first</h2>\n<p>Access rules. The publisher says so itself: missing rules are the most common way an app exposes its data. Next come the built-in database, which cannot be switched in one click to your own Supabase project, and the GitHub sync, which always creates a new repository. And apps created before May 2026, whose content loads in the browser: we check their rendering before counting on them for search. For software aimed at your customers, look at <a href=\"/services/mvp-saas\">SaaS MVP development</a> instead; for a team tool, <a href=\"/services/applications-internes\">custom business applications</a>.</p>\n<p>To look at your real prototype, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
+      "html_fr": "<h2>Ce que Lovable fait bien</h2>\n<p>Vous décrivez un écran ou une fonction, l'outil écrit l'interface, la base et les comptes. En quelques heures, vous avez quelque chose à cliquer. Pour montrer une idée à un client, tester un tunnel ou lancer un outil que trois collègues utiliseront, c'est exactement ce qu'il faut, et je ne vous conseillerai pas de commander un développement sur mesure à la place. Lovable <a href=\"https://docs.lovable.dev/introduction/faq\" rel=\"noopener\">héberge lui-même</a> l'application publiée, avec HTTPS, et un <a href=\"https://docs.lovable.dev/features/custom-domain\" rel=\"noopener\">domaine personnalisé</a> se branche sur les formules payantes.</p>\n<h2>Ce que nous faisons à partir de Lovable</h2>\n<p>Nous partons de Lovable pour aller vite, puis nous prenons le relais dans cet ordre. D'abord le code : le projet se <a href=\"https://docs.lovable.dev/integrations/github\" rel=\"noopener\">synchronise vers GitHub</a>, nous le relisons et l'organisons pour qu'on puisse le faire évoluer à plusieurs. Ensuite la sécurité : authentification, règles d'accès de la base (RLS) table par table, secrets hors du navigateur. Puis les données et les connexions : base, CRM, scénarios n8n, relances. Enfin la mise en production, le référencement et la mesure. Le détail du moment où il faut reprendre un prototype est dans notre <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">comparatif Lovable et développement sur mesure</a> ; pour poser ce que doit faire le projet avant de commencer, notre <a href=\"/ressources/guides/cahier-des-charges-site-internet\">guide du cahier des charges d'un site internet</a>.</p>\n<h2>Ce qui casse en premier</h2>\n<p>Les règles d'accès. L'éditeur le dit lui-même : des règles manquantes sont la façon la plus courante d'exposer les données d'une application. Viennent ensuite la base intégrée, qu'on ne bascule pas d'un clic vers votre propre projet Supabase, et la synchronisation GitHub, qui crée toujours un nouveau dépôt. Sans oublier les applications créées avant mai 2026, dont le contenu se charge dans le navigateur : on vérifie leur rendu avant de compter sur elles pour le référencement. Pour un logiciel destiné à vos clients, voyez plutôt le <a href=\"/services/mvp-saas\">développement de MVP SaaS</a> ; pour un outil d'équipe, les <a href=\"/services/applications-internes\">applications métier</a>.</p>\n<p>Pour regarder votre prototype réel, commencez par l'<a href=\"/audit-ia-pme#site-web-logiciel\">audit IA gratuit</a>.</p>",
+      "html_en": "<h2>What Lovable does well</h2>\n<p>You describe a screen or a function, the tool writes the interface, the database and the accounts. Within hours you have something to click. To show an idea to a client, test a funnel or launch a tool three colleagues will use, it is exactly what you need, and I will not tell you to commission custom development instead. Lovable <a href=\"https://docs.lovable.dev/introduction/faq\" rel=\"noopener\">hosts</a> the published app itself, with HTTPS, and a <a href=\"https://docs.lovable.dev/features/custom-domain\" rel=\"noopener\">custom domain</a> can be connected on paid plans.</p>\n<h2>What we do starting from Lovable</h2>\n<p>We start from Lovable to move fast, then take over in this order. First the code: the project <a href=\"https://docs.lovable.dev/integrations/github\" rel=\"noopener\">syncs to GitHub</a>, we read it and organise it so several people can evolve it. Then security: authentication, database access rules (RLS) table by table, secrets kept out of the browser. Then data and connections: the database, CRM, n8n scenarios, follow-ups. Finally going live, search visibility and measurement. When a prototype should be taken over is detailed in our <a href=\"/ressources/comparatifs/lovable-vs-developpement-sur-mesure\">Lovable versus custom development comparison</a>; to set out what the project must do before starting, see our <a href=\"/ressources/guides/cahier-des-charges-site-internet\">website specification guide</a>.</p>\n<h2>What breaks first</h2>\n<p>Access rules. The publisher says so itself: missing rules are the most common way an app exposes its data. Next come the built-in database, which cannot be switched in one click to your own Supabase project, and the GitHub sync, which always creates a new repository. And apps created before May 2026, whose content loads in the browser: we check their rendering before counting on them for search. For software aimed at your customers, look at <a href=\"/services/mvp-saas\">SaaS MVP development</a> instead; for a team tool, <a href=\"/services/applications-internes\">custom business applications</a>.</p>\n<p>To look at your real prototype, start with the <a href=\"/audit-ia-pme#site-web-logiciel\">free AI audit</a>.</p>"
     },
     {
       "type": "tech-when-dual",
@@ -373,8 +373,8 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui vous reste à la fin",
       "title_en": "What you keep at the end",
-      "lead_fr": "Le dépôt, la base, le domaine et les abonnements sont à votre nom. Nous n'imposons aucun abonnement.",
-      "lead_en": "The repository, database, domain and subscriptions are in your name. We impose no subscription.",
+      "lead_fr": "Vous gardez le code, le domaine et votre abonnement Lovable. Nous n'imposons aucun abonnement.",
+      "lead_en": "You keep the code, the domain and your Lovable subscription. We impose no subscription.",
       "items": [
         {
           "title_fr": "Le code repris",
@@ -471,8 +471,8 @@
         {
           "label_fr": "Site sur mesure",
           "label_en": "Bespoke site",
-          "meta_fr": "Code dans un dépôt à votre nom, intégrations métier, pages générées à l'avance",
-          "meta_en": "Code in a repository in your name, business integrations, pages generated in advance",
+          "meta_fr": "Code remis, intégrations métier, pages générées à l'avance",
+          "meta_en": "Code handed over, business integrations, pages generated in advance",
           "media_src": "/images/illustrations/ds/sur-mesure-headless-tailleur-mannequin-paper.webp",
           "media_alt_fr": "Illustration : un tailleur épingle l'ourlet d'un immense buste de couturière",
           "media_alt_en": "Illustration: a tailor pins the hem of a giant dress form",
@@ -522,8 +522,8 @@
       "kicker_en": "§ The range",
       "h2_fr": "Combien coûte un site ou une application Lovable",
       "h2_en": "How much a Lovable site or app costs",
-      "lede_fr": "Un site Lovable suit la même grille que nos autres sites : prix fixe selon la taille de votre structure. Une vraie application ou un SaaS relève du MVP. Pas de devis : l'audit gratuit de 45 minutes en visio sert à choisir la grille.",
-      "lede_en": "A Lovable site follows the same grid as our other sites: a fixed price by the size of your business. A real application or a SaaS is an MVP. No quote: the free 45-minute audit by video call is enough to pick the grid.",
+      "lede_fr": "Un site Lovable suit la même grille que nos autres sites : prix fixe selon la taille de votre structure, sans devis. Un logiciel vendu à vos propres clients (SaaS) relève du MVP, à prix fixe lui aussi. L'audit gratuit de 45 minutes en visio sert à choisir la grille.",
+      "lede_en": "A Lovable site follows the same grid as our other sites: a fixed price by the size of your business, with no quote. Software sold to your own customers (SaaS) is an MVP, also at a fixed price. The free 45-minute audit by video call is enough to pick the grid.",
       "tiers": [
         {
           "name_fr": "Site solopreneur",
@@ -533,13 +533,13 @@
           "period_en": "1 to 2 people · excl. VAT",
           "features_fr": [
             "Site vitrine de 5 pages sur Lovable, code repris et relu",
-            "Code synchronisé sur GitHub, à votre nom",
+            "Code synchronisé sur GitHub et remis",
             "Formulaire, RGPD et mesure d'audience",
             "Domaine, HTTPS et une session de prise en main"
           ],
           "features_en": [
             "5-page showcase site on Lovable, code taken over and reviewed",
-            "Code synced to GitHub, in your name",
+            "Code synced to GitHub and handed over",
             "Form, GDPR and analytics",
             "Domain, HTTPS and one handover session"
           ],
@@ -608,14 +608,12 @@
           "period_fr": "MVP web ou SaaS · HT",
           "period_en": "web or SaaS MVP · excl. VAT",
           "features_fr": [
-            "Un prototype Lovable repris jusqu'à une vraie application",
-            "Application mobile iOS et Android : {{prix.web.app.mobile}} € HT",
+            "Un prototype Lovable repris pour en faire un logiciel que vous vendez",
             "SaaS en abonnement : Build {{prix.web.saas.build}} € HT par mois (6 mois minimum), Manage {{prix.web.saas.manage}} € HT par mois",
             "Plan de sortie des données"
           ],
           "features_en": [
-            "A Lovable prototype taken over into a real application",
-            "iOS and Android mobile app: €{{prix.web.app.mobile.en}} excl. VAT",
+            "A Lovable prototype taken over and turned into software you sell",
             "SaaS by subscription: Build €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), Manage €{{prix.web.saas.manage.en}} a month",
             "Data exit plan"
           ],
@@ -627,8 +625,8 @@
           }
         }
       ],
-      "footnote_fr": "Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Après la mise en ligne, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement. L'abonnement Lovable, le domaine, l'hébergement, les textes et les photos sont à votre nom et à votre charge.",
-      "footnote_en": "Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. After launch, maintenance from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with no commitment. The Lovable subscription, domain, hosting, copy and photos are in your name and on your side."
+      "footnote_fr": "Extras à prix fixe : page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Autres applications, sur devis : application mobile dès {{prix.web.app.mobile}} € HT, espace client ou intranet de {{prix.pilote}} à {{prix.systeme}} € HT. Après la mise en ligne, maintenance dès {{prix.web.maintenance.essentielle}} € HT par mois, sans engagement, {{prix.hebergement}} € de frais d'hébergement compris. L'abonnement Lovable, le domaine, les textes et les photos sont à votre charge.",
+      "footnote_en": "Fixed-price extras: page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. Other applications, on quote: mobile app from €{{prix.web.app.mobile.en}} excl. VAT, customer area or intranet from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT. After launch, maintenance from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, with no commitment, €{{prix.hebergement}} of hosting costs included. The Lovable subscription, domain, copy and photos are at your expense."
     },
     {
       "type": "eeat-panel",
@@ -681,9 +679,9 @@
         },
         {
           "q_fr": "Combien ça coûte ?",
-          "a_fr": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Une vraie application ou un SaaS relève du MVP, à {{prix.web.app.mvp}} € HT ; une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pas de devis : l'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable, le domaine et l'hébergement sont à votre nom et ne figurent pas dans ces prix.",
+          "a_fr": "Un site Lovable suit la grille par taille : {{prix.web.solo.site}} € HT pour un solopreneur (5 pages), {{prix.web.tpe.site}} € HT pour une TPE (6 à 12 pages), {{prix.web.pme.site}} € HT pour une PME (environ 20 pages). Un logiciel que vous vendez à vos propres clients (SaaS) relève du MVP, à {{prix.web.app.mvp}} € HT. Un espace client ou un intranet coûte de {{prix.pilote}} à {{prix.systeme}} € HT, une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, l'un et l'autre sur devis. L'audit gratuit de 45 minutes en visio dit quelle grille s'applique. L'abonnement Lovable et le domaine sont à votre nom et ne figurent pas dans ces prix ; la maintenance, dès {{prix.web.maintenance.essentielle}} € HT par mois, comprend {{prix.hebergement}} € de frais d'hébergement.",
           "q_en": "How much does it cost?",
-          "a_en": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). A real application or a SaaS is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT; an iOS and Android mobile app costs €{{prix.web.app.mobile.en}}. No quote: the free 45-minute audit by video call tells which grid applies. The Lovable subscription, domain and hosting are in your name and not included in these prices."
+          "a_en": "A Lovable site follows the grid by size: €{{prix.web.solo.site.en}} excl. VAT for a solopreneur (5 pages), €{{prix.web.tpe.site.en}} for a small business (6 to 12 pages), €{{prix.web.pme.site.en}} for an SME (about 20 pages). Software you sell to your own customers (SaaS) is an MVP, at €{{prix.web.app.mvp.en}} excl. VAT. A customer area or an intranet costs from €{{prix.pilote.en}} to €{{prix.systeme.en}} excl. VAT, an iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, both on quote. The free 45-minute audit by video call tells which grid applies. The Lovable subscription and the domain are in your name and not included in these prices; maintenance, from €{{prix.web.maintenance.essentielle.en}} excl. VAT a month, includes €{{prix.hebergement}} of hosting costs."
         }
       ]
     },

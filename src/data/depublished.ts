@@ -122,6 +122,8 @@ export const REDIRECTED_PATHS: Readonly<Record<string, string>> = {
   // choix, aucun n'était exploré par Google (« détectée » depuis octobre) ; colonne Zapier, hébergement et
   // verdict versés dans n8n-vs-make, qui recevait 11 liens internes contre 2. Fichier conservé (noindex).
   '/ressources/comparatifs/n8n-vs-make-vs-zapier': '/ressources/comparatifs/n8n-vs-make',
+  // Fiche retirée avec l'accord de Simon (24 décembre 2026) ; fichier de contenu supprimé.
+  '/cas-clients/isabelle-diaz-naturopathe': '/cas-clients',
 };
 
 /** Vrai si `pathname` est une page redirigée (donc ni générée, ni listée, ni liée). */

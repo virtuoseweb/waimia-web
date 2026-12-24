@@ -1,8 +1,8 @@
 {
   "title_fr": "Implémentation IA en entreprise : le parcours et les prix",
   "title_en": "AI implementation for business: the path and the prices",
-  "description_fr": "Implémentation IA en entreprise : audit gratuit de 45 minutes, sprint de cadrage à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT de l'heure. Aucun prix par module.",
-  "description_en": "AI implementation for business: free 45-minute audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour. No price per module.",
+  "description_fr": "Implémentation IA en entreprise : audit gratuit de 45 minutes, premier système dès {{prix.pilote}} € HT. Sprint de cadrage facultatif à {{prix.sprint}} € HT. Aucun prix par module.",
+  "description_en": "AI implementation for business: free 45-minute audit, first system from €{{prix.pilote.en}} excl. VAT. Optional scoping sprint at €{{prix.sprint.en}}. No price per module.",
   "slug": "implementation-ia",
   "publishedAt": "2026-12-07T00:00:00.000Z",
   "updatedAt": "2026-12-07T00:00:00.000Z",
@@ -28,8 +28,8 @@
       "kicker_en": "§ AI implementation",
       "h1_fr": "Implémentation IA en entreprise : de l'audit gratuit à un système qui <i class=\"acc\">tourne</i>",
       "h1_en": "AI implementation for business: from the free audit to a system that <i class=\"acc\">runs</i>",
-      "lede_fr": "Vous avez essayé des outils d'IA et le travail de l'équipe n'a pas changé. Notre implémentation IA part d'un process précis : l'IA est branchée à vos outils, avec un humain qui valide. Audit gratuit, sprint de cadrage à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT de l'heure.",
-      "lede_en": "You have tried AI tools and your team's work has not changed. Our AI implementation starts from a precise process: the AI is connected to your tools, with a human who approves. Free audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour.",
+      "lede_fr": "Vous avez essayé des outils d'IA et le travail de l'équipe n'a pas changé. Notre implémentation IA part d'un process précis : l'IA est branchée à vos outils, avec un humain qui valide. Audit gratuit, sprint de cadrage facultatif à {{prix.sprint}} € HT, premier système dès {{prix.pilote}} € HT, sur devis.",
+      "lede_en": "You have tried AI tools and your team's work has not changed. Our AI implementation starts from a precise process: the AI is connected to your tools, with a human who approves. Free audit, optional scoping sprint at €{{prix.sprint.en}} excl. VAT, first system from €{{prix.pilote.en}} excl. VAT, on quote.",
       "badges": [
         {
           "label_fr": "Audit gratuit de 45 minutes",
@@ -40,8 +40,8 @@
           "label_en": "No price per module"
         },
         {
-          "label_fr": "Code et workflows chez vous",
-          "label_en": "Code and workflows with you"
+          "label_fr": "Code et workflows remis",
+          "label_en": "Code and workflows handed over"
         }
       ],
       "cta_primary": {
@@ -191,8 +191,8 @@
         }
       ],
       "horizon_years": 5,
-      "offer_fr": "En face : un sprint de cadrage à {{prix.sprint}} € HT, déduit du projet signé sous 30 jours, puis la mise en œuvre à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution.",
-      "offer_en": "Opposite: a scoping sprint at €{{prix.sprint.en}} excl. VAT, deducted from the project if you sign within 30 days, then the build at €{{prix.horaire}} excl. VAT per hour, on a time estimated with you and approved before work starts."
+      "offer_fr": "En face : la mise en œuvre au prix du devis, dès {{prix.pilote}} € HT pour un premier système. Si le périmètre reste flou, un sprint de cadrage à {{prix.sprint}} € HT l'écrit ; il est déduit du projet signé sous 30 jours.",
+      "offer_en": "Opposite: the build at the price on the quote, from €{{prix.pilote.en}} excl. VAT for a first system. If the scope is still unclear, a scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if you sign within 30 days."
     },
     {
       "type": "icon-trio",
@@ -215,10 +215,10 @@
           "body_en": "It reads and writes in the software you already use, through APIs or MCP."
         },
         {
-          "title_fr": "Un système qui reste à vous",
-          "title_en": "A system that stays yours",
-          "body_fr": "Le code et les workflows sont livrés chez vous, avec le dépôt et l'hébergement à votre nom.",
-          "body_en": "The code and workflows are delivered to you, with the repository and hosting in your name."
+          "title_fr": "Un système que vous pouvez reprendre",
+          "title_en": "A system you can take over",
+          "body_fr": "Le code et les workflows vous sont remis avec leur documentation : vous pouvez les modifier ou les confier à quelqu'un d'autre.",
+          "body_en": "The code and workflows are handed over with their documentation: you can change them or give them to someone else."
         }
       ]
     },
@@ -231,8 +231,8 @@
         {
           "objection_fr": "Je veux un prix par module avant de m'engager.",
           "objection_en": "I want a price per module before I commit.",
-          "response_fr": "Un prix par module donnerait un total avant d'avoir regardé votre process, et ce total serait faux. Nous fixons d'abord le périmètre au sprint de cadrage, {{prix.sprint}} € HT à prix fixe. La réalisation se chiffre ensuite sur un temps estimé, à {{prix.horaire}} € HT de l'heure, que vous validez avant que nous commencions.",
-          "response_en": "A price per module would give a total before anyone has looked at your process, and that total would be wrong. We fix the scope first at the scoping sprint, €{{prix.sprint.en}} excl. VAT, fixed price. The build is then quoted on an estimated time, at €{{prix.horaire}} excl. VAT per hour, which you approve before we start."
+          "response_fr": "Un prix par module donnerait un total avant d'avoir regardé votre process, et ce total serait faux. Nous fixons d'abord le périmètre avec vous ; s'il reste flou, un sprint de cadrage à prix fixe, {{prix.sprint}} € HT, l'écrit. La réalisation est ensuite au prix du devis, que vous validez avant que nous commencions.",
+          "response_en": "A price per module would give a total before anyone has looked at your process, and that total would be wrong. We set the scope with you first; if it is still unclear, a fixed-price scoping sprint, €{{prix.sprint.en}} excl. VAT, writes it down. The build is then at the price on the quote, which you approve before we start."
         },
         {
           "objection_fr": "Et si l'IA se trompe ?",
@@ -243,8 +243,8 @@
         {
           "objection_fr": "Je ne veux pas dépendre d'un prestataire.",
           "objection_en": "I do not want to depend on a provider.",
-          "response_fr": "Le code et les workflows sont livrés chez vous, le dépôt et l'hébergement sont à votre nom. Un autre prestataire peut reprendre le travail sans nous.",
-          "response_en": "The code and workflows are delivered to you, and the repository and hosting are in your name. Another provider can take over without us."
+          "response_fr": "Le code et les workflows vous sont remis : vous pouvez les modifier ou les confier à un autre prestataire. Si vous le demandez, l'hébergement est ouvert à votre nom.",
+          "response_en": "The code and workflows are handed over: you can change them or give them to another provider. If you ask, the hosting is opened in your name."
         }
       ]
     },
@@ -256,8 +256,8 @@
       "kicker_en": "§ The modules",
       "h2_fr": "Sept modules, à combiner selon votre chantier",
       "h2_en": "Seven modules, to combine for your project",
-      "lede_fr": "Vous les retenez à l'audit ou au cadrage. Aucun n'a de prix propre : le prix suit le temps de projet, estimé avec vous.",
-      "lede_en": "You choose them at the audit or the scoping. None has a price of its own: the price follows project time, estimated with you.",
+      "lede_fr": "Vous les retenez à l'audit ou au cadrage. Aucun n'a de prix propre : le prix est celui du devis, établi avec vous.",
+      "lede_en": "You choose them at the audit or the scoping. None has a price of its own: the price is the one on the quote, worked out with you.",
       "features": [
         {
           "title_fr": "Automatisations",
@@ -312,8 +312,8 @@
       "kicker_en": "§ The prices",
       "h2_fr": "Un parcours, deux prix",
       "h2_en": "One path, two prices",
-      "lede_fr": "L'audit est gratuit et le sprint de cadrage est à prix fixe. La réalisation se chiffre sur devis, à {{prix.horaire}} € HT de l'heure. Aucun module n'a de prix propre.",
-      "lede_en": "The audit is free and the scoping sprint is fixed-price. The build is quoted, at €{{prix.horaire}} excl. VAT per hour. No module has a price of its own.",
+      "lede_fr": "L'audit est gratuit. Le sprint de cadrage, à prix fixe, sert quand le périmètre reste flou. La réalisation est au prix du devis, dès {{prix.pilote}} € HT pour un premier système. Aucun module n'a de prix propre.",
+      "lede_en": "The audit is free. The scoping sprint, at a fixed price, helps when the scope is still unclear. The build is at the price on the quote, from €{{prix.pilote.en}} excl. VAT for a first system. No module has a price of its own.",
       "tiers": [
         {
           "name_fr": "Audit IA",
@@ -322,12 +322,12 @@
           "period_fr": "45 min · visio",
           "period_en": "45 min · video call",
           "features_fr": [
-            "Pour qui : une PME ou une ETI qui veut savoir où l'IA a sa place",
+            "Pour qui : une TPE ou une PME qui veut savoir où l'IA a sa place",
             "Ce qu'on livre : une cartographie écrite, un ou deux chantiers classés, un avis net",
             "Sans engagement"
           ],
           "features_en": [
-            "For whom: an SME or mid-size company that wants to know where AI belongs",
+            "For whom: a small or mid-size business that wants to know where AI belongs",
             "What we deliver: a written task map, one or two ranked projects, a clear opinion",
             "No commitment"
           ],
@@ -343,16 +343,16 @@
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT · prix fixe",
-          "period_en": "10 h · excl. VAT · fixed price",
+          "period_fr": "Facultatif · 10 h · HT · prix fixe",
+          "period_en": "Optional · 10 h · excl. VAT · fixed price",
           "features_fr": [
             "Ce qu'on livre : le premier chantier fixé, avec périmètre, données, outils à brancher et risques",
-            "Délai et temps estimé de la réalisation, écrits avant que vous signiez",
+            "Délai et prix de la réalisation, écrits avant que vous signiez",
             "Déduit du projet si vous signez sous 30 jours"
           ],
           "features_en": [
             "What we deliver: the first project fixed, with scope, data, tools to connect and risks",
-            "Timeline and estimated build time, written before you sign",
+            "Timeline and price of the build, written before you sign",
             "Deducted from the project if you sign within 30 days"
           ],
           "cta": {
@@ -366,24 +366,24 @@
         {
           "name_fr": "Réalisation",
           "name_en": "Build",
-          "price": "{{prix.horaire}} €",
-          "period_fr": "de l'heure · HT · sur devis",
-          "period_en": "per hour · excl. VAT · on quote",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT · sur devis",
+          "period_en": "excl. VAT · on quote",
           "features_fr": [
-            "Temps de projet estimé avec vous, validé avant exécution",
-            "Développement fait avec l'IA : nos agents orchestrent la construction",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Développement fait avec l'IA, relu et testé par une personne",
             "Validation humaine et journal des actions",
-            "Code et workflows livrés chez vous"
+            "Code et workflows remis"
           ],
           "features_en": [
-            "Project time estimated with you, approved before work starts",
-            "Built with AI: our agents orchestrate the development",
+            "Price worked out with you, then approved before we start",
+            "Built with AI, reviewed and tested by a person",
             "Human approval and action log",
-            "Code and workflows delivered to you"
+            "Code and workflows handed over"
           ],
           "cta": {
-            "label_fr": "Cadrer mon projet →",
-            "label_en": "Scope my project →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
           },
@@ -410,24 +410,24 @@
           "label_en": "Free audit",
           "meta_fr": "45 minutes",
           "meta_en": "45 minutes",
-          "body_fr": "On passe vos process en revue, tâche par tâche. → Vous repartez avec une cartographie écrite, un ou deux chantiers classés et un avis net.",
-          "body_en": "We go through your processes task by task. → You leave with a written task map, one or two ranked projects and a clear opinion."
+          "body_fr": "On passe vos process en revue, tâche par tâche. → Vous recevez sous trois jours ouvrés une cartographie écrite, un ou deux chantiers classés et un avis net.",
+          "body_en": "We go through your processes task by task. → Within three business days, you receive a written task map, one or two ranked projects and a clear opinion."
         },
         {
           "num": "02",
           "label_fr": "Sprint de cadrage",
           "label_en": "Scoping sprint",
-          "meta_fr": "10 h · {{prix.sprint}} € HT",
-          "meta_en": "10 h · €{{prix.sprint.en}} excl. VAT",
-          "body_fr": "On fixe le premier chantier : périmètre, données, outils à brancher, risques. → Vous lisez le temps estimé et le délai avant de signer.",
-          "body_en": "We fix the first project: scope, data, tools to connect, risks. → You read the estimated time and the timeline before signing."
+          "meta_fr": "Facultatif · 10 h · {{prix.sprint}} € HT",
+          "meta_en": "Optional · 10 h · €{{prix.sprint.en}} excl. VAT",
+          "body_fr": "On fixe le premier chantier : périmètre, données, outils à brancher, risques. → Vous lisez le prix et le délai avant de signer.",
+          "body_en": "We fix the first project: scope, data, tools to connect, risks. → You read the price and the timeline before signing."
         },
         {
           "num": "03",
           "label_fr": "Implémentation",
           "label_en": "Implementation",
-          "meta_fr": "Sur devis, à l'heure",
-          "meta_en": "On quote, hourly",
+          "meta_fr": "Sur devis",
+          "meta_en": "On quote",
           "body_fr": "Le chantier est construit lot par lot et mis en production, branché à vos outils. Chaque lot est validé par vous avant d'être construit. → Vous obtenez un système en production, avec validation humaine et journal des actions.",
           "body_en": "The project is built batch by batch and put into production, connected to your tools. Each batch is approved by you before it is built. → You get a system in production, with human approval and an action log."
         },
@@ -454,20 +454,20 @@
         {
           "q_fr": "Combien coûte une implémentation IA ?",
           "q_en": "How much does an AI implementation cost?",
-          "a_fr": "L'audit de 45 minutes est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet si vous signez sous 30 jours. La réalisation se chiffre ensuite sur devis, à {{prix.horaire}} € HT de l'heure, sur un temps estimé avec vous et validé avant exécution. Il n'y a pas de prix par module.",
-          "a_en": "The 45-minute audit is free. The scoping sprint costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if you sign within 30 days. The build is then quoted, at €{{prix.horaire}} excl. VAT per hour, on a time estimated with you and approved before work starts. There is no price per module."
+          "a_fr": "L'audit de 45 minutes est gratuit. La réalisation est au prix du devis, que vous validez avant de commencer : un premier système démarre à {{prix.pilote}} € HT. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit ; il est déduit du projet si vous signez sous 30 jours. Il n'y a pas de prix par module. Après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure.",
+          "a_en": "The 45-minute audit is free. The build is at the price on the quote, which you approve before we start: a first system starts at €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down; it is deducted from the project if you sign within 30 days. There is no price per module. After delivery, a change is billed at €{{prix.horaire}} excl. VAT an hour."
         },
         {
           "q_fr": "Pourquoi n'y a-t-il pas de prix par module ?",
           "q_en": "Why is there no price per module?",
-          "a_fr": "Parce que le prix suit le temps de projet, pas la brique choisie. Nous fixons d'abord le périmètre, le délai et le temps estimé, puis la réalisation se chiffre sur ce temps.",
-          "a_en": "Because the price follows project time, not the brick chosen. We fix the scope, the timeline and the estimated time first, then the build is quoted on that time."
+          "a_fr": "Parce que le prix dépend de votre process et des outils à brancher, pas de la brique choisie. Nous fixons d'abord le périmètre, puis le devis donne le prix et le délai.",
+          "a_en": "Because the price depends on your process and the tools to connect, not on the brick chosen. We fix the scope first, then the quote gives the price and the timeline."
         },
         {
           "q_fr": "Combien de temps dure une implémentation ?",
           "q_en": "How long does an implementation take?",
-          "a_fr": "Nous ne donnons pas de délai type : sans périmètre écrit, ce serait une promesse sans appui. Le délai se fixe au sprint de cadrage, avant que vous signiez.",
-          "a_en": "We give no standard timeline: without a written scope, it would be a promise with nothing behind it. The timeline is set at the scoping sprint, before you sign."
+          "a_fr": "Nous ne donnons pas de délai type : sans périmètre écrit, ce serait une promesse sans appui. Le délai est écrit dans votre devis, que vous lisez avant de signer.",
+          "a_en": "We give no standard timeline: without a written scope, it would be a promise with nothing behind it. The timeline is written in your quote, which you read before signing."
         },
         {
           "q_fr": "Puis-je m'arrêter après l'audit ?",
@@ -478,8 +478,8 @@
         {
           "q_fr": "Qui garde le code et les workflows ?",
           "q_en": "Who keeps the code and the workflows?",
-          "a_fr": "Vous. Le code et les workflows sont livrés chez vous, avec le dépôt et l'hébergement à votre nom. Un autre prestataire peut reprendre le travail sans nous.",
-          "a_en": "You do. The code and workflows are delivered to you, with the repository and hosting in your name. Another provider can take over without us."
+          "a_fr": "Vous. Le code et les workflows vous sont remis avec leur documentation : vous pouvez les modifier ou les confier à un autre prestataire. Par défaut, le système et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.maintenance.p1}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "You do. The code and workflows are handed over with their documentation: you can change them or give them to another provider. By default, the system and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from €{{prix.maintenance.p1}} excl. VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         },
         {
           "q_fr": "Et après la mise en production ?",
@@ -498,16 +498,16 @@
       "h2_en": "What you keep, whatever happens",
       "commitments": [
         {
-          "title_fr": "Le code et les workflows restent chez vous",
-          "title_en": "The code and workflows stay with you",
-          "body_fr": "Livrés avec leur documentation, le dépôt et l'hébergement à votre nom.",
-          "body_en": "Delivered with their documentation, the repository and hosting in your name."
+          "title_fr": "Le code et les workflows vous sont remis",
+          "title_en": "The code and workflows are handed over",
+          "body_fr": "Avec leur documentation. Vous pouvez les modifier ou les confier à quelqu'un d'autre.",
+          "body_en": "With their documentation. You can change them or give them to someone else."
         },
         {
           "title_fr": "Aucun prix par module",
           "title_en": "No price per module",
-          "body_fr": "Le prix suit le temps de projet, estimé avec vous et validé avant exécution.",
-          "body_en": "The price follows project time, estimated with you and approved before work starts."
+          "body_fr": "Le prix est celui du devis, établi avec vous et validé avant de commencer.",
+          "body_en": "The price is the one on the quote, worked out with you and approved before we start."
         },
         {
           "title_fr": "Un humain valide, tout est consigné",

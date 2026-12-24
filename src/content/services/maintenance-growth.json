@@ -65,7 +65,7 @@
     },
     {
       "q": "Vous gérez l'hébergement Vercel de mon site ?",
-      "a": "Oui, pour les sites déployés sur Vercel : mise en place, déploiements, domaine, redirections, clés d'accès et surveillance. Le suivi de l'hébergement est compris dans les trois formules de maintenance. L'abonnement Vercel est facturé directement par Vercel au titulaire du compte, c'est-à-dire vous. Un site WordPress ou Shopify garde son propre hébergeur : nous suivons alors celui-là."
+      "a": "Oui, pour les sites déployés sur Vercel : mise en place, déploiements, domaine, redirections, clés d'accès et surveillance. Les trois formules de maintenance comprennent le suivi de l'hébergement et {{prix.hebergement}} € de frais d'hébergement par mois ; au-delà, vous payez le coût réel, sans marge. Par défaut, le site tourne sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € par mois, et nous en restons responsables. Un site WordPress ou Shopify garde son propre hébergeur : nous suivons alors celui-là. L'abonnement de votre outil (Webflow, Shopify) reste à votre charge."
     }
   ],
   "faq_en": [
@@ -111,7 +111,7 @@
     },
     {
       "q": "Do you manage the Vercel hosting of my site?",
-      "a": "Yes, for sites deployed on Vercel: setup, deployments, domain, redirects, access keys and monitoring. Hosting follow-up is included in all three maintenance plans. The Vercel subscription is billed directly by Vercel to the account holder, which is you. A WordPress or Shopify site keeps its own host: we then follow that one."
+      "a": "Yes, for sites deployed on Vercel: setup, deployments, domain, redirects, access keys and monitoring. All three maintenance plans include hosting follow-up and €{{prix.hebergement}} of hosting fees a month; beyond that, you pay the actual cost, with no margin. By default, the site runs on our accounts, in Europe if you ask for it. Would you rather have accounts in your name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} a month, and we remain responsible for them. A WordPress or Shopify site keeps its own host: we then follow that one. Your tool subscription (Webflow, Shopify) remains at your expense."
     }
   ],
   "sections": [
@@ -509,8 +509,8 @@
       "kicker_en": "§ Hosting",
       "h2_fr": "Votre site sur <i class=\"acc\">Vercel</i>, déployé et surveillé",
       "h2_en": "Your site on <i class=\"acc\">Vercel</i>, deployed and monitored",
-      "lede_fr": "Pour un site construit en code, l'hébergement est un métier à part : déploiements, variables d'environnement, domaine, redirections. Nous l'opérons sur Vercel, sur un compte à votre nom, et le suivi de l'hébergement fait partie des trois formules de maintenance.",
-      "lede_en": "For a site built in code, hosting is a craft of its own: deployments, environment variables, domain, redirects. We run it on Vercel, on an account in your name, and hosting follow-up is part of all three maintenance plans.",
+      "lede_fr": "Pour un site construit en code, l'hébergement est un métier à part : déploiements, variables d'environnement, domaine, redirections. Nous l'opérons sur Vercel, par défaut sur nos comptes, ou sur un compte à votre nom si vous le demandez, au même prix. Les trois formules de maintenance comprennent ce suivi et {{prix.hebergement}} € de frais d'hébergement par mois.",
+      "lede_en": "For a site built in code, hosting is a craft of its own: deployments, environment variables, domain, redirects. We run it on Vercel, on our accounts by default, or on an account in your name if you ask, at the same price. All three maintenance plans include this follow-up and €{{prix.hebergement}} of hosting fees a month.",
       "columns": "3",
       "fillMedia": "services-layer.svg",
       "features": [
@@ -539,8 +539,8 @@
           "icon": "crm",
           "title_fr": "Clés et accès rangés",
           "title_en": "Keys and access kept tidy",
-          "body_fr": "Jetons, clés d'API et accès d'équipe vivent dans l'espace du projet, jamais dans le code. Le compte est à votre nom : si nous partons, vous gardez tout.",
-          "body_en": "Tokens, API keys and team access live in the project settings, never in the code. The account is in your name: if we leave, you keep everything."
+          "body_fr": "Jetons, clés d'API et accès d'équipe vivent dans l'espace du projet, jamais dans le code. Si nous partons, le code et les accès vous sont transférés.",
+          "body_en": "Tokens, API keys and team access live in the project settings, never in the code. If we leave, the code and the access are transferred to you."
         },
         {
           "icon": "qualif",
@@ -553,8 +553,8 @@
           "icon": "contenu",
           "title_fr": "Trois montages possibles",
           "title_en": "Three possible setups",
-          "body_fr": "Compte créé à votre nom par nous, reprise du compte Vercel et GitHub que vous avez déjà, ou accès délégué en membre d'équipe. Vercel facture son abonnement directement au titulaire du compte.",
-          "body_en": "Account created in your name by us, takeover of the Vercel and GitHub accounts you already have, or delegated access as a team member. Vercel bills its subscription directly to the account holder."
+          "body_fr": "Nos comptes, par défaut ; un compte ouvert à votre nom ; ou le compte Vercel et GitHub que vous avez déjà. Le prix de la formule est le même dans les trois cas, et nous restons responsables des comptes.",
+          "body_en": "Our accounts, by default; an account opened in your name; or the Vercel and GitHub accounts you already have. The plan price is the same in all three cases, and we remain responsible for the accounts."
         }
       ]
     },
@@ -625,8 +625,8 @@
       "h2_en": "Kept alive in the field",
       "case_label_fr": "CAS",
       "case_label_en": "CASE",
-      "sector_label_fr": "Secteur · Durée",
-      "sector_label_en": "Sector · Duration",
+      "sector_label_fr": "Secteur · Durée du projet",
+      "sector_label_en": "Sector · Project duration",
       "impact_label_fr": "Impact",
       "impact_label_en": "Impact",
       "cases": [
@@ -634,10 +634,10 @@
           "client": "Les Carnets de Montpellier",
           "sector_fr": "Patrimoine et média local",
           "sector_en": "Heritage and local media",
-          "duration": "Suivi continu",
+          "duration": "6 sem.",
           "stack": "SEO continu · Contenu · Reporting",
-          "impact_fr": "Site créé puis tenu en cadence éditoriale : plus de 40 articles publiés, plus de 150 membres et plus de 35 abonnés payants en 3 mois, et un Top 10 sur « histoire montpellier ».",
-          "impact_en": "Built then kept on editorial cadence: over 40 articles published, over 150 members and over 35 paying subscribers in 3 months, and a Top 10 on “histoire montpellier”.",
+          "impact_fr": "Site créé puis tenu en cadence éditoriale : plus de 150 membres et plus de 35 abonnés payants en 3 mois (WooCommerce Analytics, relevé en 2026).",
+          "impact_en": "Built then kept on editorial cadence: over 150 members and over 35 paying subscribers in 3 months (WooCommerce Analytics, measured in 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/band-showing-tv-ink.webp",
           "media_alt_fr": "Quatre personnes vues de dos regardent un téléviseur à antenne.",
@@ -647,10 +647,10 @@
           "client": "Balzeo",
           "sector_fr": "E-commerce écoresponsable",
           "sector_en": "Eco-friendly e-commerce",
-          "duration": "Suivi continu",
-          "stack": "Maintenance · Perf · Rétention",
-          "impact_fr": "Migration vers WordPress : chargement mobile de 5,2 à 2,4 secondes, rétention des visiteurs de 32 % à 43 %, coût de maintenance mensuel de 500 à 80 euros.",
-          "impact_en": "WordPress migration: mobile load time from 5.2 to 2.4 seconds, visitor retention from 32% to 43%, monthly maintenance cost from 500 to 80 euros.",
+          "duration": "8 sem.",
+          "stack": "WordPress · WooCommerce · Performance",
+          "impact_fr": "Migration vers WordPress : chargement mobile de 5,2 à 2,4 secondes, coût de maintenance mensuel de 500 à 80 euros.",
+          "impact_en": "WordPress migration: mobile load time from 5.2 to 2.4 seconds, monthly maintenance cost from 500 to 80 euros.",
           "href": "/cas-clients/balzeo",
           "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-ink.webp",
           "media_alt_fr": "Une boutique en coupe : la salle de vente et la réserve de la boutique écoresponsable refondue.",
@@ -660,7 +660,7 @@
           "client": "Amploi · groupe Vigiscope",
           "sector_fr": "RH et santé au travail",
           "sector_en": "HR and occupational health",
-          "duration": "Suivi continu",
+          "duration": "6 sem.",
           "stack": "GEO · Maintenance · Évolutions",
           "impact_fr": "Site livré avec ses formulaires branchés à HubSpot, un graphe schema.org et un fichier llm.md.",
           "impact_en": "Site delivered with HubSpot-connected forms, a schema.org graph and an llm.md file.",
@@ -769,8 +769,8 @@
           "featured": false
         }
       ],
-      "footnote_fr": "Prix HT, sans engagement : la maintenance s'arrête quand vous le décidez et vous gardez le site. Au-delà des modifications comprises, des extras à prix fixe : une page {{prix.web.extra.page}} €, une langue {{prix.web.extra.langue}} €, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Site que nous n'avons pas créé ? On commence par un audit, puis on choisit la formule avec vous.",
-      "footnote_en": "Prices excl. VAT, no commitment: maintenance stops when you decide and you keep the site. Beyond the included edits, fixed-price extras: a page €{{prix.web.extra.page.en}}, a language €{{prix.web.extra.langue.en}}, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. A site we didn't build? We start with an audit, then choose the plan with you."
+      "footnote_fr": "Prix HT, sans engagement : la maintenance s'arrête quand vous le décidez et vous gardez le site. Vous avez aussi un agent IA suivi par nous ? Vous ne payez qu'un forfait, celui de l'agent. Au-delà des modifications comprises, des extras à prix fixe : une page {{prix.web.extra.page}} €, une langue {{prix.web.extra.langue}} €, un outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Site que nous n'avons pas créé ? On commence par un audit, puis on choisit la formule avec vous.",
+      "footnote_en": "Prices excl. VAT, no commitment: maintenance stops when you decide and you keep the site. Do we also look after an AI agent for you? You pay for one plan only, the agent's. Beyond the included edits, fixed-price extras: a page €{{prix.web.extra.page.en}}, a language €{{prix.web.extra.langue.en}}, a connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT. A site we didn't build? We start with an audit, then choose the plan with you."
     },
     {
       "type": "pricing-cards",
@@ -914,8 +914,8 @@
         {
           "q_fr": "Vous gérez l'hébergement Vercel de mon site ?",
           "q_en": "Do you manage the Vercel hosting of my site?",
-          "a_fr": "Oui, pour les sites déployés sur Vercel : mise en place, déploiements, domaine, redirections, clés d'accès et surveillance. Le suivi de l'hébergement est compris dans les trois formules de maintenance. L'abonnement Vercel est facturé directement par Vercel au titulaire du compte, c'est-à-dire vous. Un site WordPress ou Shopify garde son propre hébergeur : nous suivons alors celui-là.",
-          "a_en": "Yes, for sites deployed on Vercel: setup, deployments, domain, redirects, access keys and monitoring. Hosting follow-up is included in all three maintenance plans. The Vercel subscription is billed directly by Vercel to the account holder, which is you. A WordPress or Shopify site keeps its own host: we then follow that one."
+          "a_fr": "Oui, pour les sites déployés sur Vercel : mise en place, déploiements, domaine, redirections, clés d'accès et surveillance. Les trois formules de maintenance comprennent le suivi de l'hébergement et {{prix.hebergement}} € de frais d'hébergement par mois ; au-delà, vous payez le coût réel, sans marge. Par défaut, le site tourne sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € par mois, et nous en restons responsables. Un site WordPress ou Shopify garde son propre hébergeur : nous suivons alors celui-là. L'abonnement de votre outil (Webflow, Shopify) reste à votre charge.",
+          "a_en": "Yes, for sites deployed on Vercel: setup, deployments, domain, redirects, access keys and monitoring. All three maintenance plans include hosting follow-up and €{{prix.hebergement}} of hosting fees a month; beyond that, you pay the actual cost, with no margin. By default, the site runs on our accounts, in Europe if you ask for it. Would you rather have accounts in your name? We manage them at the same price, from €{{prix.web.maintenance.essentielle.en}} a month, and we remain responsible for them. A WordPress or Shopify site keeps its own host: we then follow that one. Your tool subscription (Webflow, Shopify) remains at your expense."
         }
       ]
     },
@@ -930,8 +930,8 @@
       "kicker_en": "§ Ready to keep your site alive?",
       "h2_fr": "Donnez à votre site une seconde vie, chaque mois.",
       "h2_en": "Give your site a second life, every month.",
-      "subtitle_fr": "Un audit de 45 min, gratuit et sans engagement : on regarde l'état de votre site et vous repartez avec une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup, on vous le dit. En face, le fondateur qui suit lui-même, pas un pool de sous-traitants.",
-      "subtitle_en": "A 45-min audit, free and with no commitment: we look at your site's state and you leave with a written map and one or two ranked projects. If nothing is worth doing, we tell you. Across the table, the founder who follows up himself, not a pool of subcontractors.",
+      "subtitle_fr": "Un audit de 45 min, gratuit et sans engagement : on regarde l'état de votre site et vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup, on vous le dit. En face, le fondateur, qui suit lui-même votre site.",
+      "subtitle_en": "A 45-min audit, free and with no commitment: we look at your site's state and within three business days you receive a written map and one or two ranked projects. If nothing is worth doing, we tell you. Across the table, the founder, who looks after your site himself.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",

@@ -74,7 +74,7 @@
     },
     {
       "q": "ChatGPT ou Claude suffisent-ils pour un cabinet ?",
-      "a": "Le guide du CNB recommande la plus grande prudence avec les IA génératives gratuites, qui ne garantissent pas la protection du secret professionnel. Un abonnement payant ne règle pas tout : il faut encore savoir ce que le fournisseur conserve, où il traite les données et si elles servent à l'entraînement. Nous le notons dès le cadrage."
+      "a": "Le guide du CNB recommande la plus grande prudence avec les IA génératives gratuites, qui ne garantissent pas la protection du secret professionnel. Un abonnement payant ne règle pas tout : il faut encore savoir ce que le fournisseur conserve, où il traite les données et si elles servent à l'entraînement. Nous le notons avant tout branchement."
     },
     {
       "q": "L'AI Act classe-t-il l'IA d'un cabinet d'avocats à haut risque ?",
@@ -90,7 +90,7 @@
     },
     {
       "q": "Combien coûte l'IA pour un cabinet ou une étude ?",
-      "a": "L'audit est gratuit. Le sprint de cadrage coûte {{prix.sprint}} € HT pour 10 heures et livre un prototype testé sur une tâche choisie ensemble. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour la suite."
+      "a": "L'audit est gratuit. La mise en production relève du pilote, dès {{prix.pilote}} € HT, puis {{prix.horaire}} € HT de l'heure pour les évolutions après la livraison. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, livre d'abord un prototype testé sur une tâche choisie ensemble."
     }
   ],
   "faq_en": [
@@ -100,7 +100,7 @@
     },
     {
       "q": "Are ChatGPT or Claude enough for a law firm?",
-      "a": "The CNB guide recommends great caution with free generative AI, which does not guarantee protection of professional secrecy. A paid subscription does not settle everything: you still need to know what the provider keeps, where it processes the data and whether it is used for training. We note it at scoping."
+      "a": "The CNB guide recommends great caution with free generative AI, which does not guarantee protection of professional secrecy. A paid subscription does not settle everything: you still need to know what the provider keeps, where it processes the data and whether it is used for training. We note it before connecting anything."
     },
     {
       "q": "Does the AI Act classify a law firm's AI as high-risk?",
@@ -116,7 +116,7 @@
     },
     {
       "q": "How much does AI cost for a firm or a notary office?",
-      "a": "The audit is free. The scoping sprint costs {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on a task chosen together. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT per hour for what follows."
+      "a": "The audit is free. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, then {{prix.horaire}} € ex VAT an hour for changes after delivery. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT first delivers a prototype tested on a task chosen together."
     }
   ],
   "body_sections": [
@@ -189,13 +189,13 @@
       "num": "01",
       "label_fr": "Audit gratuit de 45 minutes",
       "label_en": "Free 45-minute audit",
-      "body_fr": "On passe vos tâches répétitives en revue et, pour chacune, on note ce qu'elle touche : données publiques, modèles du cabinet ou pièces d'un dossier. Vous repartez avec une carte écrite de ce que l'IA peut prendre et de ce qui reste hors d'elle, même si nous ne travaillons pas ensemble.",
-      "body_en": "We go through your repetitive tasks and, for each, note what it touches: public data, firm templates or documents from a file. You leave with a written map of what AI can take on and what stays outside it, even if we do not work together."
+      "body_fr": "On passe vos tâches répétitives en revue et, pour chacune, on note ce qu'elle touche : données publiques, modèles du cabinet ou pièces d'un dossier. Vous recevez sous trois jours ouvrés une carte écrite de ce que l'IA peut prendre et de ce qui reste hors d'elle, même si nous ne travaillons pas ensemble.",
+      "body_en": "We go through your repetitive tasks and, for each, note what it touches: public data, firm templates or documents from a file. Within three business days, you receive a written map of what AI can take on and what stays outside it, even if we do not work together."
     },
     {
       "num": "02",
-      "label_fr": "Sprint de cadrage : un prototype sur la tâche la moins sensible",
-      "label_en": "Scoping sprint: a prototype on the least sensitive task",
+      "label_fr": "Sprint de cadrage, facultatif : un prototype sur la tâche la moins sensible",
+      "label_en": "Optional scoping sprint: a prototype on the least sensitive task",
       "body_fr": "Dix heures pour cadrer la première tâche et la faire tourner sur des données publiques ou des textes pseudonymisés. Vous repartez avec un prototype testé et la liste de ce que l'outil lit, de l'endroit où le résultat part et de ce qui est conservé.",
       "body_en": "Ten hours to scope the first task and run it on public data or pseudonymised texts. You leave with a tested prototype and a list of what the tool reads, where the result goes and what is kept."
     },
@@ -224,26 +224,26 @@
       "kicker_en": "§ From prototype to production",
       "h2_fr": "Prix de l'IA pour un cabinet d'avocats ou une étude notariale",
       "h2_en": "Price of AI for a law firm or a notary office",
-      "lede_fr": "Un sprint de cadrage à prix fixe d'abord, sur la tâche la moins sensible. Le pilote ne s'engage que si le prototype tient.",
-      "lede_en": "We start with a fixed-price scoping sprint on the least sensitive task. Going into production is part of the pilot. You keep everything.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe vient d'abord, sur la tâche la moins sensible : le pilote ne s'engage que si le prototype tient.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint comes first, on the least sensitive task. Going into production is part of the pilot. You keep everything.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage de la première tâche : veille, courriers type ou relances",
             "Un prototype testé sur des données publiques ou pseudonymisées",
             "Ce que l'outil lit, où le résultat part, ce qui est conservé : notés dès le cadrage",
-            "Un plan et un temps estimé pour la mise en production"
+            "Un plan qui chiffre la mise en production"
           ],
           "features_en": [
             "Scoping of the first task: monitoring, standard letters or reminders",
             "A prototype tested on public or pseudonymised data",
             "What the tool reads, where the result goes, what is kept: noted at scoping",
-            "A plan and an estimated time for going into production"
+            "A plan that prices going into production"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -262,18 +262,18 @@
           "features_fr": [
             "La tâche en production, branchée à vos outils",
             "Relecture par un juriste avant tout envoi, journal des actions",
-            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
             "Vous gardez les workflows, les accès et les données"
           ],
           "features_en": [
             "The task in production, wired to your tools",
             "Review by a lawyer before anything goes out, action log",
-            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "Changes after delivery: {{prix.horaire}} € ex VAT an hour, no forced subscription",
             "You keep the workflows, the access and the data"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=agents-ia&intent=suite",
             "variant": "ghost"
           }

@@ -45,8 +45,8 @@
       "metrics": [
         {
           "value": "10 h",
-          "label_fr": "sprint de cadrage à prix fixe, suite sur devis",
-          "label_en": "10-h scoping sprint · next steps on quote",
+          "label_fr": "sprint de cadrage facultatif, projet sur devis",
+          "label_en": "optional 10-h scoping sprint · project on quote",
           "emphasis": true
         },
         {
@@ -406,8 +406,8 @@
           "sector_en": "Local media",
           "duration": "6 sem.",
           "stack": "Agent IA · Notion · RAG",
-          "impact_fr": "Un système de création de contenu automatisé et un agent sur Notion, sur un site lancé de zéro : plus de 40 articles publiés en trois mois.",
-          "impact_en": "Repetitive editorial production assisted by an AI pipeline: 40 articles, 150 members, 35 paying subscribers and a top-10 local Google ranking in 3 months.",
+          "impact_fr": "Un système de création de contenu automatisé alimente le site, et un agent sur Notion va chercher dans les documents de l'historien avant de répondre.",
+          "impact_en": "An automated content creation system feeds the site, and an agent in Notion searches the historian's documents before answering.",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/woman-and-people-paper.webp",
           "media_alt_fr": "Une communauté qui se rassemble autour d'un média local et de ses abonnés.",
@@ -422,17 +422,17 @@
       "colRatio": "2-3",
       "kicker_fr": "§ Deux façons d'engager",
       "kicker_en": "§ Two ways to engage",
-      "h2_fr": "Un sprint à prix fixe, puis la suite chiffrée avec vous.",
-      "h2_en": "One offer, two ways forward.",
-      "lede_fr": "Nous démarrons par un sprint de cadrage : la tâche prioritaire cadrée et un premier workflow ou agent prototypé et testé sur vos données. La suite se chiffre avec vous, vous validez, puis nous avançons par sprints.",
-      "lede_en": "We start with a fixed-price scoping sprint: scoping of the priority task and a first workflow or agent prototyped and tested. What follows is quoted: we estimate the time needed together, validate it, then run it in sprints within the growth retainer frame. You keep your agents, your access and the documentation.",
+      "h2_fr": "Un projet chiffré avec vous, et un sprint s'il le faut.",
+      "h2_en": "A project priced with you, and a sprint if you need one.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage l'écrit : la tâche prioritaire cadrée et un premier workflow ou agent prototypé et testé sur vos données. Le projet se chiffre avec vous, vous validez, puis nous avançons par sprints.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: the priority task scoped and a first workflow or agent prototyped and tested. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep your agents, your access and the documentation.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage de la tâche prioritaire",
             "Un premier workflow ou agent branché via MCP, prototypé et testé sur vos données",
@@ -454,33 +454,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps nécessaire estimé ensemble, puis validé",
-            "Exécuté en sprints, à l'heure",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
             "Nouveaux agents déployés et supervisés",
             "Vous gardez agents, accès et documentation"
           ],
           "features_en": [
-            "Time needed estimated together, then validated",
-            "Run in sprints, growth retainer frame",
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
             "New agents deployed and supervised",
             "You keep agents, access and documentation"
           ],
           "cta": {
             "label_fr": "Cartographier les tâches à automatiser →",
-            "label_en": "Scope what follows →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "La suite se facture {{prix.horaire}} € HT de l'heure, non dégressif, sur un temps que nous estimons ensemble et que vous validez. Si la base du système est un outil ou une application à construire, elle démarre dès 2 000 € HT selon le périmètre. Sans abonnement ni captivité.",
-      "footnote_en": "The scoping sprint is fixed-price, {{prix.sprint.en}} € ex VAT for 10 hours: scoping of the priority task and a first workflow or agent prototyped and tested on your data. What follows is quoted: we estimate together the time the next agents require, validate it, then run it in sprints within the growth retainer frame, at {{prix.horaire}} € an hour, non-degressive. If the base of the system is a tool or an application to build, it starts from a bounded starting figure (2,000, 4,000, 7,000 or 10,000 € ex VAT by scope). No subscription, no lock-in: at the end, your agents, your access and the documentation are yours."
+      "footnote_fr": "Le projet est au prix du devis ; après la livraison, une évolution est facturée {{prix.horaire}} € HT de l'heure. Si la base du système est un outil ou une application à construire, elle démarre dès 2 000 € HT selon le périmètre. Sans abonnement ni captivité.",
+      "footnote_en": "The scoping sprint is optional and fixed-price, {{prix.sprint.en}} € ex VAT for 10 hours: scoping of the priority task and a first workflow or agent prototyped and tested on your data. The project is at the price on the quote; after delivery, a change is billed at {{prix.horaire}} € excl. VAT an hour. If the base of the system is a tool or an application to build, it starts from a bounded starting figure (2,000, 4,000, 7,000 or 10,000 € ex VAT by scope). No subscription, no lock-in: at the end, your agents, your access and the documentation are yours."
     },
     {
       "type": "guarantee-block",
@@ -493,10 +493,10 @@
           "body_en": "Every sensitive action goes through a human validation. The AI proposes, you decide, everything is traced and a stop is possible at any time."
         },
         {
-          "title_fr": "Vos données restent chez vous",
-          "title_en": "Your data stays with you",
-          "body_fr": "Le socle est hébergé sur une infrastructure que vous contrôlez, avec des accès par rôle. Rien ne part dans un outil tiers opaque.",
-          "body_en": "Base hosted on infrastructure you control, role-based access. Nothing goes into an opaque third-party tool."
+          "title_fr": "Vous savez où sont vos données",
+          "title_en": "You know where your data is",
+          "body_fr": "Le système tourne sur nos comptes, en Europe si vous le demandez, ou sur les vôtres. Les accès sont ouverts par rôle et rien ne part dans un outil tiers opaque.",
+          "body_en": "The system runs on our accounts, in Europe if you ask for it, or on yours. Access is granted by role and nothing goes into an opaque third-party tool."
         },
         {
           "title_fr": "Agents et code transférables",
@@ -536,8 +536,8 @@
         {
           "q_fr": "Nos données servent-elles à entraîner les modèles ?",
           "q_en": "Is our data used to train the models?",
-          "a_fr": "Le socle est hébergé sur une infra que vous contrôlez, avec des accès par rôle. Vos données ne partent pas dans un outil tiers opaque. Sur les offres entreprise et API, elles ne servent pas à l'entraînement par défaut, selon l'offre et le cloud retenus.",
-          "a_en": "The base is hosted on infrastructure you control, with role-based access. Your data doesn't go into an opaque third-party tool. On enterprise and API offers, it isn't used for training by default, depending on the offer and cloud chosen."
+          "a_fr": "Le socle tourne sur nos comptes, en Europe si vous le demandez, ou sur les vôtres, avec des accès par rôle. Vos données ne partent pas dans un outil tiers opaque. Sur les offres entreprise et API, elles ne servent pas à l'entraînement par défaut, selon l'offre et le cloud retenus.",
+          "a_en": "The base runs on our accounts, in Europe if you ask for it, or on yours, with role-based access. Your data doesn't go into an opaque third-party tool. On enterprise and API offers, it isn't used for training by default, depending on the offer and cloud chosen."
         },
         {
           "q_fr": "Claude ou OpenAI, lequel choisissez-vous ?",
@@ -566,8 +566,8 @@
         {
           "q_fr": "L'audit nous appartient-il si on ne poursuit pas ?",
           "q_en": "Is the audit ours if we don't continue?",
-          "a_fr": "Oui. Vous repartez avec la cartographie écrite de vos tâches et un ou deux chantiers classés, que nous travaillions ensemble ou non.",
-          "a_en": "Yes. You leave with a written map of your tasks and one or two ranked projects, whether we work together or not."
+          "a_fr": "Oui. Vous recevez sous trois jours ouvrés la cartographie écrite de vos tâches et un ou deux chantiers classés, que nous travaillions ensemble ou non.",
+          "a_en": "Yes. Within three business days, you receive a written map of your tasks and one or two ranked projects, whether we work together or not."
         }
       ]
     },
@@ -583,7 +583,7 @@
       "h2_fr": "Identifions les tâches qui méritent un système, et celles qui doivent <i class=\"acc\">rester humaines</i>.",
       "h2_en": "Let's identify the tasks worth a system, and the ones that must <i class=\"acc\">stay human</i>.",
       "subtitle_fr": "Nous cartographions vos tâches répétitives et les classons par le temps qu'elles brûlent. Vous repartez avec un ou deux chantiers classés. En face de vous, le fondateur, qui conçoit et supervise lui-même.",
-      "subtitle_en": "45 minutes, free, no commitment: we map your repetitive tasks and prioritise them by the time they burn. You leave with one or two ranked projects. Across the table, one contact, the founder who designs and supervises, not a pool of subcontractors.",
+      "subtitle_en": "45 minutes, free, no commitment: we map your repetitive tasks and prioritise them by the time they burn. You leave with one or two ranked projects. Across the table, the founder, who designs and supervises himself.",
       "buttons": [
         {
           "label_fr": "Cartographier les tâches à automatiser →",

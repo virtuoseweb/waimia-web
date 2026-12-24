@@ -142,7 +142,7 @@
         {
           "value": "Brief d'appel",
           "label_fr": "une page avant chaque rendez-vous",
-          "label_en": "10-hour scoping sprint, then €{{prix.horaire}} per hour excl. VAT",
+          "label_en": "10-hour scoping sprint, deducted from the project signed within 30 days",
           "emphasis": false
         }
       ]
@@ -468,15 +468,15 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Prix du social selling assisté par IA",
       "h2_en": "Price of AI-assisted social selling",
-      "lede_fr": "Nous démarrons par un sprint de cadrage à prix fixe : choix des sources et des signaux, modèle de fiche de compte, premiers brouillons et brief d'appel. La suite se cale sur devis.",
-      "lede_en": "We start with a fixed-price scoping sprint: choice of sources and signals, account-brief template, first drafts and call brief. What follows is quoted. You keep the sources, templates and access.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : choix des sources et des signaux, modèle de fiche de compte, premiers brouillons et brief d'appel. Le projet se cale sur devis.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: choice of sources and signals, account-brief template, first drafts and call brief. The project is quoted. You keep the sources, templates and access.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Liste de comptes et signaux à suivre, choisis avec vous",
             "Sources branchées et testées sur vos comptes",
@@ -498,33 +498,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps estimé ensemble, puis validé",
-            "Exécuté par sprints, facturés à l'heure",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
             "Nouveaux signaux ajoutés sur preuve",
             "Vous gardez les sources, les modèles et les accès"
           ],
           "features_en": [
-            "Time estimated together, then validated",
-            "Run in sprints, time and materials",
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
             "New signals added on proof",
             "You keep the sources, templates and access"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=social-selling-ia&intent=suite",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "Les sources et les signaux ajoutés après le sprint sont estimés avec vous, puis facturés à {{prix.horaire}} € HT de l'heure.",
-      "footnote_en": "Fixed price of €{{prix.sprint.en}} excl. VAT for 10 hours of scoping. Sources and signals added afterwards are estimated with you, then billed on a time-and-materials basis at €{{prix.horaire}} excl. VAT per hour. You keep the sources, templates and access."
+      "footnote_fr": "Les sources et les signaux ajoutés ensuite sont chiffrés avec vous, puis facturés au prix du devis validé.",
+      "footnote_en": "Optional scoping: a fixed price of €{{prix.sprint.en}} excl. VAT for 10 hours. Sources and signals added afterwards are quoted with you, then billed at the price on the approved quote. You keep the sources, templates and access."
     },
     {
       "type": "eeat-panel",

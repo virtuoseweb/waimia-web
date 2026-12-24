@@ -123,7 +123,7 @@ export const SCHEMA_IDS = {
 
 /** Description courte de l'entreprise (positionnement du brief, pas une identité « Claude »). */
 export const ORGANIZATION_DESCRIPTION =
-  "Waimia est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les PME et ETI. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.";
+  "Waimia est un studio IA français qui conçoit, intègre et fait tourner des agents IA, des automatisations et des logiciels sur mesure pour les TPE et PME. Il est spécialisé dans l'écosystème Claude (Anthropic) et dans n8n, et forme les équipes (formations dispensées sous la certification Qualiopi d'Akigora). Fondé par Simon Beros, basé à Bordeaux, il intervient dans toute la France.";
 
 /** Zone desservie : missions à distance ou sur site dans ces villes, et partout en France. */
 export const AREA_SERVED: JsonLdObject[] = [

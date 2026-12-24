@@ -58,7 +58,7 @@
   "faq_fr": [
     {
       "q": "Combien coûte un projet IA en PME ?",
-      "a": "Aucun prix moyen ne tient : tout dépend du périmètre. Un projet empile huit postes (audit, cadrage, développement, licences et API, hébergement, maintenance, formation, temps interne). Chez Waimia, l'audit est gratuit, le cadrage coûte {{prix.sprint}} € HT pour 10 heures, puis l'heure vaut {{prix.horaire}} € HT. Le fonctionnement mensuel se lit sur des prix publics, le reste se chiffre en heures."
+      "a": "Aucun prix moyen ne tient : tout dépend du périmètre. Un projet empile huit postes (audit, cadrage, développement, licences et API, hébergement, maintenance, formation, temps interne). Chez Waimia, l'audit est gratuit, le cadrage, facultatif, coûte {{prix.sprint}} € HT pour 10 heures, et la réalisation est au prix du devis, dès {{prix.pilote}} € HT. Le fonctionnement mensuel se lit sur des prix publics ; votre temps interne se compte en heures."
     },
     {
       "q": "Combien coûte l'API de Claude pour une PME ?",
@@ -96,7 +96,7 @@
   "faq_en": [
     {
       "q": "How much does an AI project cost an SMB?",
-      "a": "It depends on the scope, and no average price is honest. A project lines up eight cost items: audit, scoping, development, licences and API, hosting, maintenance, training, internal time. At Waimia, the audit is free, scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} excl. VAT per hour. Monthly running costs can be read from public prices; the rest is measured in hours."
+      "a": "It depends on the scope, and no average price is honest. A project lines up eight cost items: audit, scoping, development, licences and API, hosting, maintenance, training, internal time. At Waimia, the audit is free, scoping, which is optional, costs €{{prix.sprint.en}} excl. VAT for 10 hours, and the build is at the price on the quote, from €{{prix.pilote.en}} excl. VAT. Monthly running costs can be read from public prices; your internal time is counted in hours."
     },
     {
       "q": "How much does the Claude API cost an SMB?",
@@ -145,8 +145,8 @@
       "kicker_en": "§ Guide",
       "h1_fr": "Combien coûte un <i class=\"acc\">projet IA</i> en PME ? Les huit postes",
       "h1_en": "How much does an <i class=\"acc\">AI project</i> cost an SMB? The eight cost items",
-      "lede_fr": "Combien coûte un projet IA ? Huit postes le composent : audit, cadrage, développement, licences et API, hébergement, maintenance, formation, temps interne. Seuls l'API, les abonnements et le serveur ont un prix public, au mois ; le gros du budget part en heures. Chez Waimia : audit gratuit, sprint de cadrage à {{prix.sprint}} € HT, puis {{prix.horaire}} € HT de l'heure.",
-      "lede_en": "An AI project in an SMB has eight cost items: audit, scoping, development, licences and API, hosting, maintenance, training and internal time. Public prices (API, subscriptions, server) are read in dollars or euros a month; most of the budget goes into hours. At Waimia: free audit, scoping sprint at €{{prix.sprint.en}} excl. VAT, then €{{prix.horaire}} excl. VAT per hour.",
+      "lede_fr": "Combien coûte un projet IA ? Huit postes le composent : audit, cadrage, développement, licences et API, hébergement, maintenance, formation, temps interne. Seuls l'API, les abonnements et le serveur ont un prix public, au mois ; le gros du budget part en heures. Chez Waimia : audit gratuit, réalisation au prix du devis, dès {{prix.pilote}} € HT, et sprint de cadrage facultatif à {{prix.sprint}} € HT.",
+      "lede_en": "An AI project in an SMB has eight cost items: audit, scoping, development, licences and API, hosting, maintenance, training and internal time. Public prices (API, subscriptions, server) are read in dollars or euros a month; most of the budget goes into hours. At Waimia: free audit, build at the price on the quote, from €{{prix.pilote.en}} excl. VAT, and an optional scoping sprint at €{{prix.sprint.en}} excl. VAT.",
       "badges": [
         {
           "label_fr": "Prix publics de fin 2026",
@@ -179,8 +179,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "15 octobre 2026",
       "updatedDate": "23 décembre 2026"
@@ -192,8 +192,8 @@
       "question_en": "How much does an AI project cost an SMB?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Il n'y a pas de prix moyen honnête, parce que le coût suit le périmètre. Huit postes composent un projet IA, et deux seulement ont un prix public : le modèle avec ses abonnements, l'orchestration avec son serveur. Les autres se chiffrent en heures (cadrage, développement, maintenance, formation) ou en temps interne, le vôtre. Chez Waimia, le cadrage vaut {{prix.sprint}} € HT pour 10 heures ; sans périmètre écrit, nous ne donnons aucun chiffre.",
-      "answer_en": "There is no honest average price: the cost depends on the scope. An AI project lines up eight cost items, only two of which have a public price (model and subscriptions, orchestration and server). The others are measured in hours: scoping, development, maintenance, training, and your own time. At Waimia, scoping is €{{prix.sprint.en}} excl. VAT for 10 hours; without a written scope, we give no figure."
+      "answer_fr": "Il n'y a pas de prix moyen honnête, parce que le coût suit le périmètre. Huit postes composent un projet IA, et deux seulement ont un prix public : le modèle avec ses abonnements, l'orchestration avec son serveur. Les autres sont du travail : celui du prestataire (cadrage, développement, maintenance, formation) et le vôtre, en temps interne. Chez Waimia, le cadrage, facultatif, vaut {{prix.sprint}} € HT pour 10 heures ; sans périmètre écrit, nous ne donnons aucun total.",
+      "answer_en": "There is no honest average price: the cost depends on the scope. An AI project lines up eight cost items, only two of which have a public price (model and subscriptions, orchestration and server). The others are work: the supplier's (scoping, development, maintenance, training) and yours, as internal time. At Waimia, the optional scoping sprint is €{{prix.sprint.en}} excl. VAT for 10 hours; without a written scope, we give no total."
     },
     {
       "type": "key-metric-grid",
@@ -207,13 +207,13 @@
       "metrics": [
         {
           "value": "{{prix.sprint}} € HT",
-          "label_fr": "le sprint de cadrage de 10 heures, à prix fixe, chez Waimia",
-          "label_en": "the 10-hour scoping sprint, at a fixed price, at Waimia"
+          "label_fr": "le sprint de cadrage de 10 heures, facultatif et à prix fixe, chez Waimia",
+          "label_en": "the optional 10-hour scoping sprint, at a fixed price, at Waimia"
         },
         {
           "value": "{{prix.horaire}} € HT",
-          "label_fr": "l'heure en régie, pour la suite, chez Waimia",
-          "label_en": "per hour on a time-and-materials basis, afterwards, at Waimia"
+          "label_fr": "l'heure, pour les évolutions après la livraison, chez Waimia",
+          "label_en": "per hour, for changes after delivery, at Waimia"
         },
         {
           "value": "0,10 $ / 0,50 $",
@@ -259,13 +259,13 @@
           "2. Cadrage",
           "Écrire le périmètre, les règles, les cas limites et la mesure de départ",
           "Prix fixe",
-          "Sprint de {{prix.sprint}} € HT pour 10 heures"
+          "Sprint facultatif à {{prix.sprint}} € HT pour 10 heures"
         ],
         [
           "3. Développement et intégration",
           "Construire, brancher aux outils existants, tester sur des cas réels",
           "Forfait de pilote ou heures",
-          "Pilote à partir de {{prix.pilote}} € HT ; régie à {{prix.horaire}} € HT de l'heure"
+          "Pilote à partir de {{prix.pilote}} € HT ; évolutions à {{prix.horaire}} € HT de l'heure"
         ],
         [
           "4. Licences et API",
@@ -309,13 +309,13 @@
           "2. Scoping",
           "Writing the scope, the rules, the edge cases and the starting measurement",
           "Fixed price",
-          "€{{prix.sprint.en}} excl. VAT sprint for 10 hours"
+          "Optional 10-hour sprint at €{{prix.sprint.en}} excl. VAT"
         ],
         [
           "3. Development and integration",
           "Building, connecting to existing tools, testing on real cases",
           "Pilot package or hours",
-          "Pilot from €{{prix.pilote.en}} excl. VAT; time and materials at €{{prix.horaire}} excl. VAT per hour"
+          "Pilot from €{{prix.pilote.en}} excl. VAT; changes at €{{prix.horaire}} excl. VAT an hour"
         ],
         [
           "4. Licences and API",
@@ -573,9 +573,9 @@
           "Un premier cas construit, branché et testé, sur le périmètre écrit"
         ],
         [
-          "Régie",
+          "Évolutions après la livraison",
           "{{prix.horaire}} € HT de l'heure",
-          "Interventions hors forfait et travail à l'heure"
+          "Interventions hors forfait et changements demandés une fois le système livré"
         ],
         [
           "Maintenance, palier « {{prix.maintenance.p1.nom}} »",
@@ -620,9 +620,9 @@
           "A first case built, connected and tested, on the written scope"
         ],
         [
-          "Time and materials",
+          "Changes after delivery",
           "€{{prix.horaire}} excl. VAT per hour",
-          "Interventions outside the package and work by the hour"
+          "Interventions outside the package and changes requested once the system is delivered"
         ],
         [
           "Maintenance, \"{{prix.maintenance.p1.nom.en}}\" tier",
@@ -700,7 +700,7 @@
         ],
         [
           "3. Développement et intégration",
-          "Devis sur périmètre écrit : heures × taux",
+          "Devis sur périmètre écrit",
           "…",
           "sans objet"
         ],
@@ -750,7 +750,7 @@
         ],
         [
           "3. Development and integration",
-          "Quote on a written scope: hours × rate",
+          "Quote on a written scope",
           "…",
           "n/a"
         ],
@@ -887,9 +887,9 @@
       "items": [
         {
           "q_fr": "Combien coûte un projet IA en PME ?",
-          "a_fr": "Aucun prix moyen ne tient : tout dépend du périmètre. Un projet empile huit postes (audit, cadrage, développement, licences et API, hébergement, maintenance, formation, temps interne). Chez Waimia, l'audit est gratuit, le cadrage coûte {{prix.sprint}} € HT pour 10 heures, puis l'heure vaut {{prix.horaire}} € HT. Le fonctionnement mensuel se lit sur des prix publics, le reste se chiffre en heures.",
+          "a_fr": "Aucun prix moyen ne tient : tout dépend du périmètre. Un projet empile huit postes (audit, cadrage, développement, licences et API, hébergement, maintenance, formation, temps interne). Chez Waimia, l'audit est gratuit, le cadrage, facultatif, coûte {{prix.sprint}} € HT pour 10 heures, et la réalisation est au prix du devis, dès {{prix.pilote}} € HT. Le fonctionnement mensuel se lit sur des prix publics ; votre temps interne se compte en heures.",
           "q_en": "How much does an AI project cost an SMB?",
-          "a_en": "It depends on the scope, and no average price is honest. A project lines up eight cost items: audit, scoping, development, licences and API, hosting, maintenance, training, internal time. At Waimia, the audit is free, scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, then €{{prix.horaire}} excl. VAT per hour. Monthly running costs can be read from public prices; the rest is measured in hours."
+          "a_en": "It depends on the scope, and no average price is honest. A project lines up eight cost items: audit, scoping, development, licences and API, hosting, maintenance, training, internal time. At Waimia, the audit is free, scoping, which is optional, costs €{{prix.sprint.en}} excl. VAT for 10 hours, and the build is at the price on the quote, from €{{prix.pilote.en}} excl. VAT. Monthly running costs can be read from public prices; your internal time is counted in hours."
         },
         {
           "q_fr": "Combien coûte l'API de Claude pour une PME ?",

@@ -30,7 +30,7 @@
     },
     {
       "q": "Combien coûte l'IA marketing pour une PME ?",
-      "a": "Le cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet s'il est signé sous 30 jours. Les prix fixes du site et des packs mensuels sont publiés sur la page des tarifs du marketing digital. Le sur mesure, agents et automatisations, se chiffre sur devis à {{prix.horaire}} € HT de l'heure, sur un temps de projet estimé avec vous et réalisé avec l'IA."
+      "a": "Le cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet s'il est signé sous 30 jours. Les prix fixes du site et des packs mensuels sont publiés sur la page des tarifs du marketing digital. Le sur mesure, agents et automatisations, est au prix du devis, dès {{prix.pilote}} € HT pour un premier système."
     },
     {
       "q": "Mes contenus seront-ils écrits par l'IA ?",
@@ -52,7 +52,7 @@
     },
     {
       "q": "How much does AI marketing cost an SMB?",
-      "a": "Scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if signed within 30 days. Fixed prices for the website and monthly packs are published on the digital marketing pricing page. Custom work, agents and automations, is quoted at €{{prix.horaire}} per hour excl. VAT, on a project time estimated with you and delivered with AI."
+      "a": "Scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if signed within 30 days. Fixed prices for the website and monthly packs are published on the digital marketing pricing page. Custom work, agents and automations, is at the price on the quote, from €{{prix.pilote.en}} excl. VAT for a first system."
     },
     {
       "q": "Will my content be written by AI?",
@@ -134,8 +134,8 @@
         },
         {
           "value": "{{prix.horaire}} € HT",
-          "label_fr": "de l'heure pour le sur mesure, sur devis validé avant chaque sprint",
-          "label_en": "per hour for custom work, quote validated before each sprint",
+          "label_fr": "de l'heure pour les évolutions après la livraison ; le sur mesure est au prix du devis",
+          "label_en": "per hour for changes after delivery; custom work is at the price on the quote",
           "emphasis": false
         },
         {
@@ -257,10 +257,10 @@
         {
           "title_fr": "Mise en production",
           "title_en": "Production",
-          "meta_fr": "{{prix.horaire}} € HT de l'heure",
-          "meta_en": "€{{prix.horaire}} per hour excl. VAT",
-          "body_fr": "Le temps est estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement. Vous validez l'estimation avant chaque sprint.",
-          "body_en": "Time is estimated with you and delivered with AI: our agents orchestrate the development. You validate the estimate before each sprint."
+          "meta_fr": "Sur devis",
+          "meta_en": "On quote",
+          "body_fr": "Le prix est établi avec vous, au devis : nos agents orchestrent le développement. Vous validez le devis avant de commencer.",
+          "body_en": "The price is worked out with you, on the quote: our agents orchestrate the development. You approve the quote before we start."
         },
         {
           "title_fr": "Mesure avant et après",
@@ -318,14 +318,14 @@
           "period_en": "ex VAT",
           "features_fr": [
             "Site, maintenance, packs SEO et publicité : grille à prix fixe sur la page tarifs",
-            "Agents et automatisations sur mesure : devis, {{prix.horaire}} € HT de l'heure",
-            "Temps estimé avec vous, réalisé avec l'IA : nos agents orchestrent le développement",
+            "Agents et automatisations sur mesure : au prix du devis, dès {{prix.pilote}} € HT",
+            "Prix établi avec vous ; nos agents orchestrent le développement",
             "Vous gardez les accès, les contenus et la documentation"
           ],
           "features_en": [
             "Website, maintenance, SEO and advertising packs: fixed-price grid on the pricing page",
-            "Custom agents and automations: quote, €{{prix.horaire}} per hour excl. VAT",
-            "Time estimated with you and delivered with AI: our agents orchestrate the development",
+            "Custom agents and automations: at the price on the quote, from €{{prix.pilote.en}} excl. VAT",
+            "Price worked out with you; our agents orchestrate the development",
             "You keep the access, the content and the documentation"
           ],
           "cta": {
@@ -360,9 +360,9 @@
         },
         {
           "q_fr": "Combien coûte l'IA marketing pour une PME ?",
-          "a_fr": "Le cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet s'il est signé sous 30 jours. Les prix fixes du site et des packs mensuels sont publiés sur la page des tarifs du marketing digital. Le sur mesure, agents et automatisations, se chiffre sur devis à {{prix.horaire}} € HT de l'heure, sur un temps de projet estimé avec vous et réalisé avec l'IA.",
+          "a_fr": "Le cadrage coûte {{prix.sprint}} € HT pour 10 heures, déduit du projet s'il est signé sous 30 jours. Les prix fixes du site et des packs mensuels sont publiés sur la page des tarifs du marketing digital. Le sur mesure, agents et automatisations, est au prix du devis, dès {{prix.pilote}} € HT pour un premier système.",
           "q_en": "How much does AI marketing cost an SMB?",
-          "a_en": "Scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if signed within 30 days. Fixed prices for the website and monthly packs are published on the digital marketing pricing page. Custom work, agents and automations, is quoted at €{{prix.horaire}} per hour excl. VAT, on a project time estimated with you and delivered with AI."
+          "a_en": "Scoping costs €{{prix.sprint.en}} excl. VAT for 10 hours, deducted from the project if signed within 30 days. Fixed prices for the website and monthly packs are published on the digital marketing pricing page. Custom work, agents and automations, is at the price on the quote, from €{{prix.pilote.en}} excl. VAT for a first system."
         },
         {
           "q_fr": "Mes contenus seront-ils écrits par l'IA ?",

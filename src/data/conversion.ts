@@ -25,23 +25,24 @@ export const AUDIT_PAGE_LABEL = { fr: "Comment se passe l'audit", en: 'How the a
  * Noyau commun : 45 minutes, visio, gratuit, sans engagement, un ou deux chantiers classés.
  * Variante `web` pour les pages site web et logiciel (groupe « Site web » de HUB_GROUPS,
  * colonne « Applications métier » du méga-menu) ; variante `general` partout ailleurs.
- * Interdits dans toute promesse d'audit : « trois », « au moins deux », « rentables »,
+ * La cartographie arrive par e-mail sous trois jours ouvrés (Simon, 24 décembre 2026).
+ * Interdits dans toute promesse d'audit : « trois » chantiers, « au moins deux », « rentables »,
  * « chiffrés » (sauf heures), « plan d'action », « budget », « diagnostic », « offert ».
  * Les pages JSON ne peuvent pas importer : elles recopient ces chaînes mot pour mot.
  */
 export const AUDIT_PROMISE = {
   general: {
     short: {
-      fr: 'Audit gratuit de 45 minutes en visio. Vous repartez avec une cartographie écrite et un ou deux chantiers classés.',
-      en: 'Free 45-minute audit by video call. You leave with a written task map and one or two ranked projects.',
+      fr: 'Audit gratuit de 45 minutes en visio. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.',
+      en: 'Free 45-minute audit by video call. Within three business days, you receive a written task map and one or two ranked projects.',
     },
     tiny: {
       fr: 'Gratuit, 45 minutes : un ou deux chantiers classés.',
       en: 'Free, 45 minutes: one or two ranked projects.',
     },
     medium: {
-      fr: "Quarante-cinq minutes en visio, gratuites et sans engagement. On passe vos process en revue tâche par tâche et vous repartez avec une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup aujourd'hui, on vous le dit.",
-      en: "Forty-five minutes on a call, free and with no commitment. We go through your processes task by task and you leave with a written task map and one or two ranked projects. If nothing is worth it today, we tell you.",
+      fr: "Quarante-cinq minutes en visio, gratuites et sans engagement. On passe vos process en revue tâche par tâche et vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés. Si rien ne vaut le coup aujourd'hui, on vous le dit.",
+      en: "Forty-five minutes on a call, free and with no commitment. We go through your processes task by task and within three business days you receive a written task map and one or two ranked projects. If nothing is worth it today, we tell you.",
     },
   },
   web: {
@@ -56,7 +57,7 @@ export const AUDIT_PROMISE = {
   },
   /** Méta description de /audit-ia-pme (160 caractères, plafond 160 de `check:head`). */
   meta: {
-    fr: "Audit IA entreprise de 45 min pour PME et ETI : process, site ou logiciel passés en revue, cartographie écrite, un ou deux chantiers classés. Gratuit, en visio.",
+    fr: "Audit IA entreprise de 45 min pour TPE et PME : process, site ou logiciel passés en revue, cartographie écrite, un ou deux chantiers classés. Gratuit, en visio.",
     en: '45-min AI audit for SMBs: processes, website or software reviewed, a written map and one or two ranked projects. Free, by video call.',
   },
 } as const;
@@ -278,8 +279,8 @@ export const AUDIT_CTA_TEXT = {
     en: 'Check what this changes for you: 45 minutes, free, no commitment.',
   },
   middle: {
-    fr: 'Ce que vous emportez : une cartographie écrite de vos tâches, avec les chantiers à lancer en premier.',
-    en: 'What you take away: a written map of your tasks, with the projects to start first.',
+    fr: 'Ce que vous recevez sous trois jours ouvrés : une cartographie écrite de vos tâches, avec les chantiers à lancer en premier.',
+    en: 'What you receive within three business days: a written map of your tasks, with the projects to start first.',
   },
 } as const;
 

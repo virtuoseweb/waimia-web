@@ -191,14 +191,18 @@ const accentLastWord = (value: string) => {
   return { lead: parts.join(' '), accent };
 };
 
-// H1 dédié « Nom, intitulé » : le nom reste romain, l'intitulé porte l'accent. Sans h1_*, repli
-// historique (dernier mot du nom en accent).
+// H1 dédié « Nom, intitulé » ou « Nom + phrase » : le nom reste romain, la suite porte l'accent.
+// Sans h1_*, repli historique (dernier mot du nom en accent).
 const h1Text = (lang === 'fr' ? author.h1_fr : author.h1_en)?.trim();
 const h1Comma = h1Text ? h1Text.indexOf(',') : -1;
 const nameParts =
   h1Text && h1Comma > 0
     ? { lead: h1Text.slice(0, h1Comma + 1), accent: h1Text.slice(h1Comma + 1).trim() }
-    : accentLastWord(displayName);
+    : h1Text?.startsWith(`${displayName} `)
+      ? { lead: displayName, accent: h1Text.slice(displayName.length + 1) }
+      : accentLastWord(displayName);
+// L'intitulé ne se dit qu'une fois : quand le H1 le porte, le surtitre garde la seule fonction.
+const heroRole = (value: string) => (h1Comma > 0 ? value.split(' · ')[0] : value);
 // Lede du héros : paragraphe 1 de la bio. Les paragraphes suivants vont dans le corps de la page.
 const bioParagraphs = (bio: string) =>
   bio.trim().split(/\n\s*\n/).map((p) => p.replace(/\*\*/g, '').trim()).filter(Boolean);
@@ -218,8 +222,8 @@ const heroData = {
   name: displayName,
   name_lead: nameParts.lead,
   name_accent: nameParts.accent,
-  role_fr: author.role_fr,
-  role_en: author.role_en,
+  role_fr: heroRole(author.role_fr),
+  role_en: heroRole(author.role_en),
   lede_fr: ledeFr,
   lede_en: ledeEn,
 } satisfies SectionByType<'hero-author'>;

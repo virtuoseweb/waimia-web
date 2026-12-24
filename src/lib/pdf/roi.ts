@@ -253,7 +253,7 @@ export async function renderRoiPdf(res: RoiResult, ctx: ReportContext): Promise<
     ctaBlock(p, {
       kicker: 'Audit IA gratuit · 45 minutes',
       title: 'Passer du chiffre au chantier',
-      body: 'L’audit IA vérifie l’hypothèse la plus fragile, la part automatisable, en passant vos tâches en revue une par une : 45 minutes en visio, gratuit, avec une cartographie écrite à la fin.',
+      body: 'L’audit IA vérifie l’hypothèse la plus fragile, la part automatisable, tâche par tâche : 45 minutes en visio, gratuit, puis une cartographie écrite sous trois jours ouvrés.',
       button: 'Réserver l’audit IA',
       url: AUDIT_RDV_URL,
       facts: ['45 minutes en visio', 'Gratuit', 'Cartographie écrite'],

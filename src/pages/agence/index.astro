@@ -29,7 +29,7 @@ export const agenceSections: SectionData[] = [
     hub_num: '00',
     h1_fr: 'Un studio de développement IA.<br/><i>Solo</i>, et assumé.',
     h1_en: 'An AI development studio.<br/><i>Solo</i>, by choice.',
-    lede_fr: "Waimia est un studio de développement IA et un cabinet d'automatisation des processus pour PME et ETI. Un seul ingénieur, Simon Beros, audite, construit et transfère. Personne entre vous et celui qui fait le travail. Depuis le siège de l'<a href=\"/implantations/bordeaux\">agence IA à Bordeaux</a>, il intervient à distance ou, selon la mission, sur site dans <a href=\"/implantations\">dix villes en France</a>.",
+    lede_fr: "Waimia est un studio de développement IA et un cabinet d'automatisation des processus pour TPE et PME. Un seul ingénieur, Simon Beros, audite, construit et transfère. Personne entre vous et celui qui fait le travail. Depuis le siège de l'<a href=\"/implantations/bordeaux\">agence IA à Bordeaux</a>, il intervient à distance ou, selon la mission, sur site dans <a href=\"/implantations\">dix villes en France</a>.",
     lede_en: 'Waimia is an AI development studio and a process automation practice for SMEs. One engineer, Simon Beros, audits, builds and hands over. Nobody stands between you and the person doing the work. Based in <a href="/implantations/bordeaux">Bordeaux</a>, he works remotely or, depending on the engagement, on site in <a href="/implantations">ten cities across France</a>.',
     // CTA d'audit sous le lede : sans lui, le premier bouton arrivait à 1 773 px à 390×844.
     cta: {
@@ -41,8 +41,8 @@ export const agenceSections: SectionData[] = [
     stats: [
       { value: 'Solo', label_fr: 'un ingénieur, votre interlocuteur', label_en: 'one engineer, your contact', emphasis: true },
       { value: 'Bordeaux', label_fr: 'ancrage · missions à distance', label_en: 'based in · remote engagements', emphasis: false },
-      { value: 'PME · ETI', label_fr: '10 à 250 collaborateurs', label_en: '10 to 250 people', emphasis: false },
-      { value: 'Transfert', label_fr: 'code et workflows à votre nom', label_en: 'code and workflows in your name', emphasis: false },
+      { value: 'TPE · PME', label_fr: 'jusqu’à 250 personnes', label_en: 'up to 250 people', emphasis: false },
+      { value: 'Transfert', label_fr: 'code et workflows remis', label_en: 'code and workflows handed over', emphasis: false },
     ],
   },
 
@@ -51,7 +51,7 @@ export const agenceSections: SectionData[] = [
     type: 'manifesto-statement',
     kicker_fr: 'La conviction',
     kicker_en: 'The conviction',
-    text_fr: 'Un système qui tourne chez vous vaut mieux qu’une démo : <span class="acc">en production</span>, mesuré, puis remis avec son code.',
+    text_fr: 'Un système qui sert tous les jours vaut mieux qu’une démo : <span class="acc">en production</span>, mesuré, puis remis avec son code.',
     text_en: 'The studio ships <span class="acc">to production</span>, measures, then hands over the code.',
     tone: 'ink',
     show_grid: true,
@@ -76,7 +76,7 @@ export const agenceSections: SectionData[] = [
       { num: '01', label_fr: 'Audit', label_en: 'Audit', body_fr: 'On regarde vos processus réels, tâche par tâche : où part le temps, quelles données se ressaisissent. À la fin, un ou deux chantiers classés.', body_en: `We look at your real processes, task by task. ${AUDIT_PROMISE.general.tiny.en}` },
       { num: '02', label_fr: 'Pilote', label_en: 'Pilot', body_fr: 'Le pilote est un premier système en production, branché à vos outils : Excel, HubSpot, votre ERP. Pas de migration imposée.', body_en: 'A first system in production, connected to your tools: Excel, HubSpot, your ERP. No forced migration.' },
       { num: '03', label_fr: 'Mesure', label_en: 'Measure', body_fr: 'Chaque workflow a sa mesure avant et après, relevée sur vos données. Sans mesure, on ne peut pas décider d’étendre.', body_en: 'Every workflow has its before and after measurement, recorded on your data. Without it, there is no basis to extend.' },
-      { num: '04', label_fr: 'Transfert', label_en: 'Handover', body_fr: 'Le code et les workflows sont dans un dépôt à votre nom, avec leur documentation. Vos équipes sont formées pour continuer sans le studio.', body_en: 'The code and the workflows are in a repository in your name, with their documentation. Your teams are trained to carry on without the studio.' },
+      { num: '04', label_fr: 'Transfert', label_en: 'Handover', body_fr: 'Le code et les workflows vous sont remis avec leur documentation. Vos équipes sont formées pour continuer sans le studio.', body_en: 'The code and the workflows are handed over with their documentation. Your teams are trained to carry on without the studio.' },
     ],
   },
 
@@ -92,7 +92,7 @@ export const agenceSections: SectionData[] = [
     lead_en: 'Four pieces, transferable and readable by a developer other than us.',
     items: [
       { title_fr: "Un schéma de l'existant", title_en: 'A map of what exists', body_fr: 'Vos processus réels cartographiés : qui fait quoi, dans quel outil, avec quelle donnée.', body_en: 'Your real processes mapped: who does what, in which tool, with which data.' },
-      { title_fr: 'Le code et les workflows', title_en: 'The code and the workflows', body_fr: 'Livrés dans vos comptes, hébergés chez vous. Aucun composant ne dépend du studio pour tourner.', body_en: 'Delivered in your accounts, hosted on your side. No component depends on the studio to run.' },
+      { title_fr: 'Le code et les workflows', title_en: 'The code and the workflows', body_fr: 'Remis avec leur historique : vous pouvez les modifier ou les confier à quelqu’un d’autre.', body_en: 'Handed over with their history: you can change them or give them to someone else.' },
       { title_fr: 'Un journal des actions', title_en: 'An action log', body_fr: "Ce que chaque agent a fait, quand et sur quelle donnée. Les actions sensibles passent par une validation humaine.", body_en: 'What each agent did, when and on which data. Sensitive actions go through human validation.' },
       { title_fr: 'Une documentation et une formation', title_en: 'Documentation and training', body_fr: "Le mode opératoire écrit et une équipe formée à faire évoluer le système.", body_en: 'The written runbook and a team trained to evolve the system.' },
     ],
@@ -156,7 +156,7 @@ export const agenceSections: SectionData[] = [
       { label_fr: 'Forme', label_en: 'Structure', value: 'Studio solo · Waimia' },
       { label_fr: 'Fondateur', label_en: 'Founder', value: 'Simon Beros' },
       { label_fr: 'Métier', label_en: 'Trade', value: 'Automatisation, agents IA, applications métier, sites web, conseil et formation' },
-      { label_fr: 'Clients', label_en: 'Clients', value: 'PME et ETI françaises · 10 à 250 collaborateurs' },
+      { label_fr: 'Clients', label_en: 'Clients', value: 'TPE et PME françaises · jusqu’à 250 personnes' },
       { label_fr: 'Ancrage', label_en: 'Based in', value: 'Bordeaux · missions à distance ou sur site, dans dix villes en France' },
       { label_fr: 'Formation', label_en: 'Training', value: 'Formations dispensées via Akigora, organisme certifié Qualiopi' },
       { label_fr: 'Référencement', label_en: 'Listing', value: 'Activateur France Num' },

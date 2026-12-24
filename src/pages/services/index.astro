@@ -49,7 +49,7 @@ const introData = {
   html_fr: `<h2>Un prestataire IA pour PME : ce que nous faisons</h2>
 <p>Waimia est un prestataire IA pour PME : un studio de développement et une pratique d'automatisation des processus. Nous relions vos outils, développons les logiciels qui manquent, puis formons vos équipes pour qu'elles gardent la main.</p>
 <p>Les services IA pour PME se rangent par bloc. L'automatisation et les agents IA forment le cœur du travail : workflows sur n8n ou Make, agents sur Claude ou OpenAI, avec une validation humaine sur les actions sensibles. Les applications métier remplacent le tableur qui ne suffit plus, après vérification qu'un outil existant ne fait pas déjà le travail. Le conseil et la formation viennent avant et après le projet : audit, feuille de route, intégration de Claude, équipes formées via Akigora, organisme certifié Qualiopi. Le marketing digital regroupe le site web, le SEO et le GEO, et la publicité en ligne. Côté agents, contenus et leads, voyez l'<a href="/services/ia-marketing">IA marketing pour PME</a>.</p>
-<p>Un prestataire IA se juge sur ce qu'il livre et sur ce qu'il vous laisse. Chez Waimia, le code d'une application interne est livré et hébergé chez vous, les <a href="/tarifs">tarifs</a> sont affichés, et l'<a href="/audit-ia-pme">audit gratuit de 45 minutes</a> dit par où commencer, ou s'il vaut mieux ne rien faire.</p>`,
+<p>Un prestataire IA se juge sur ce qu'il livre et sur ce qu'il vous laisse. Chez Waimia, le code d'une application interne vous est remis, les <a href="/tarifs">tarifs</a> sont affichés, et l'<a href="/audit-ia-pme">audit gratuit de 45 minutes</a> dit par où commencer, ou s'il vaut mieux ne rien faire.</p>`,
 } satisfies SectionByType<'editorial-prose'>;
 
 // Sélection éditoriale : six pages, une phrase chacune, en deux groupes de trois (related-links).
@@ -74,7 +74,7 @@ const selectionData = {
       label_fr: 'Développer et conseiller',
       label_en: 'Build and advise',
       links: [
-        { label_fr: 'Applications internes', label_en: 'Internal applications', href: '/services/applications-internes', desc_fr: 'Une interface conçue avec ceux qui s’en servent, branchée à vos données, dont le code est livré chez vous.', desc_en: 'An interface designed with its users, connected to your data, with the code delivered to you.' },
+        { label_fr: 'Applications internes', label_en: 'Internal applications', href: '/services/applications-internes', desc_fr: 'Une interface conçue avec ceux qui s’en servent, branchée à vos données, dont le code vous est remis.', desc_en: 'An interface designed with its users, connected to your data, with the code handed over to you.' },
         { label_fr: 'Consultant IA', label_en: 'AI consultant', href: '/services/consultant-ia-claude', desc_fr: 'Un état des lieux par équipe, trois chantiers au plus et une charte d’usage de l’IA.', desc_en: 'An assessment per team, three projects at most and an AI usage policy.' },
         { label_fr: 'Audit IA PME', label_en: 'SME AI audit', href: '/audit-ia-pme', desc_fr: 'En visio, vos processus passés en revue tâche par tâche, sans qu’il vous en coûte un euro.', desc_en: 'On a video call, your processes reviewed task by task, at no cost.' },
       ],
@@ -164,8 +164,8 @@ const applicationsData = {
     title_en: 'Internal applications',
     sub_fr: 'Vous gardez le code.',
     sub_en: 'You keep the code.',
-    lead_fr: 'Une interface simple, conçue avec ceux qui s’en servent, branchée à vos données et à vos automatisations. Le code est livré et hébergé chez vous.',
-    lead_en: 'A simple interface, designed with its users, connected to your data and automations. The code is delivered and hosted on your side.',
+    lead_fr: 'Une interface simple, conçue avec ceux qui s’en servent, branchée à vos données et à vos automatisations. Le code vous est remis ; l’application tourne sur nos comptes, ou sur les vôtres si vous le demandez.',
+    lead_en: 'A simple interface, designed with its users, connected to your data and automations. The code is handed over; the application runs on our accounts, or on yours if you ask.',
     cta_fr: 'Remplacer votre tableur →',
     cta_en: 'See internal applications →',
     href: '/services/applications-internes',
@@ -249,8 +249,8 @@ const conseilData = {
       price_en: 'PRICING',
       title_fr: 'Tarifs',
       title_en: 'Pricing',
-      lead_fr: `Après l’audit gratuit, le sprint de cadrage coûte ${formatEur(SCOPING_SPRINT_EUR)} HT. Le pilote met en production un premier workflow ou outil, dès ${formatEur(PILOT_FLOOR_EUR)} HT. Ensuite, la maintenance démarre à ${MAINTENANCE_TIERS_EUR[0]} € HT par mois et les interventions se facturent ${HOURLY_RATE_EUR} € HT de l’heure.`,
-      lead_en: `Free audit, scoping sprint at 999 € ex VAT, pilot from 2,000 € ex VAT, maintenance from ${MAINTENANCE_TIERS_EUR[0]} € ex VAT a month, extra work at ${HOURLY_RATE_EUR} € ex VAT an hour.`,
+      lead_fr: `L’audit est gratuit. Le pilote met en production un premier workflow ou outil, dès ${formatEur(PILOT_FLOOR_EUR)} HT. Si le périmètre reste flou, un sprint de cadrage à ${formatEur(SCOPING_SPRINT_EUR)} HT l’écrit d’abord. Ensuite, la maintenance démarre à ${MAINTENANCE_TIERS_EUR[0]} € HT par mois et les interventions se facturent ${HOURLY_RATE_EUR} € HT de l’heure.`,
+      lead_en: `Free audit, pilot from 2,000 € ex VAT, optional scoping sprint at 999 € ex VAT, maintenance from ${MAINTENANCE_TIERS_EUR[0]} € ex VAT a month, extra work at ${HOURLY_RATE_EUR} € ex VAT an hour.`,
       cta_fr: 'Voir les tarifs →',
       cta_en: 'See pricing →',
       href: '/tarifs',
@@ -399,7 +399,7 @@ const sections = [
 ---
 <Base
   title="Prestataire IA pour PME : services, automatisation, agents"
-  description="Tous les services Waimia pour PME et ETI : automatisation, agents IA, applications métier, conseil, formation. Tarifs affichés, audit gratuit 45 min."
+  description="Tous les services Waimia pour TPE et PME : automatisation, agents IA, applications métier, conseil, formation. Tarifs affichés, audit gratuit 45 min."
   jsonLd={[solutionsJsonLd, collectionLd]}
 >
 

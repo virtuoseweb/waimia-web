@@ -105,11 +105,17 @@ export function tierPriceLabel(id: PricingTierId, lang: 'fr' | 'en' = 'fr'): str
 // chargement (loader des collections dans src/content.config.ts, et src/pages/tarifs.astro).
 // Changer un prix = changer une valeur ici. Gate : `node scripts/check-pricing.mjs`.
 
-/** Taux horaire unique, en euros HT (interventions hors forfait, travail à l'heure). */
+/** Taux horaire unique, en euros HT : évolutions et interventions après la livraison. La réalisation, elle, est au prix du devis. */
 export const HOURLY_RATE_EUR = 99 as const;
 
 /** Paliers mensuels de maintenance, en euros HT par mois (ordre croissant). */
 export const MAINTENANCE_TIERS_EUR = [99, 249, 449] as const;
+
+/**
+ * Frais d'hébergement compris dans chaque forfait de maintenance, en euros par mois (décision Simon du
+ * 24 décembre 2026) : Vercel et base de données. Au-delà, le client paie le coût réel, sans marge.
+ */
+export const HOSTING_INCLUDED_EUR = { vercel: 20, base: 10 } as const;
 
 // ─── Maintenance : contenu des trois paliers (précisions Simon 2026-10) · SOURCE UNIQUE ──
 // Nom, résumé et lignes incluses de chaque palier. /tarifs, la page maintenance, la FAQ,
@@ -178,8 +184,8 @@ export const MAINTENANCE_PLANS: readonly MaintenancePlan[] = [
     price: MAINTENANCE_TIERS_EUR[2],
     name: { fr: 'Optimisation continue', en: 'Continuous optimisation' },
     summary: {
-      fr: "Optimisation en continu ; nouveaux scénarios et nouvelles automatisations IA pertinentes pour votre activité, évolutions ; jusqu'à 5 heures d'intervention par mois ; priorité dans la file de traitement des erreurs, du débogage et de l'adaptation des scénarios aux nouvelles contraintes (nouveau modèle, nouvelles interfaces des applications tierces, etc.) ; intervention y compris le dimanche ; résolution des problèmes en moins de 24 heures.",
-      en: 'Continuous optimisation; new scenarios and new AI automations relevant to your business, upgrades; up to 5 hours of intervention a month; priority in the queue for errors, debugging and adapting scenarios to new constraints (new model, new interfaces of third-party applications, etc.); intervention including on Sundays; problems resolved in under 24 hours.',
+      fr: "Optimisation en continu ; nouveaux scénarios et nouvelles automatisations IA pertinentes pour votre activité, évolutions ; jusqu'à 5 heures d'intervention par mois ; priorité dans la file de traitement des erreurs, du débogage et de l'adaptation des scénarios aux nouvelles contraintes (nouveau modèle, nouvelles interfaces des applications tierces, etc.) ; intervention y compris le dimanche ; prise en charge des problèmes en moins de 24 heures.",
+      en: 'Continuous optimisation; new scenarios and new AI automations relevant to your business, upgrades; up to 5 hours of intervention a month; priority in the queue for errors, debugging and adapting scenarios to new constraints (new model, new interfaces of third-party applications, etc.); intervention including on Sundays; problems picked up in under 24 hours.',
     },
     includes: {
       fr: [
@@ -188,7 +194,7 @@ export const MAINTENANCE_PLANS: readonly MaintenancePlan[] = [
         "Jusqu'à 5 heures d'intervention par mois",
         'Priorité dans la file de traitement : erreurs, débogage, adaptation des scénarios aux nouvelles contraintes (nouveau modèle, nouvelles interfaces des applications tierces, etc.)',
         'Intervention y compris le dimanche',
-        'Problèmes résolus en moins de 24 heures',
+        'Problèmes pris en charge en moins de 24 heures',
       ],
       en: [
         'Continuous optimisation',
@@ -196,7 +202,7 @@ export const MAINTENANCE_PLANS: readonly MaintenancePlan[] = [
         'Up to 5 hours of intervention a month',
         'Priority in the processing queue: errors, debugging, adapting scenarios to new constraints (new model, new interfaces of third-party applications, etc.)',
         'Intervention including on Sundays',
-        'Problems resolved in under 24 hours',
+        'Problems picked up in under 24 hours',
       ],
     },
   },
@@ -239,7 +245,7 @@ export const SALES_SYSTEM_TRIAL_LEADS = 30 as const;
 // ─── Marketing digital : site web, SEO, publicité (fusion VirtuoseWeb, décision Simon 2026-11-23) ──
 // SOURCE UNIQUE des prix web. Reprise à l'identique de la grille de virtuoseweb.fr/tarifs/ (lue le
 // 23 novembre 2026), seule grille de l'organisation : mise en place à prix fixe selon la taille de
-// la structure, puis abonnement ; aucun devis, extras à prix fixe. Les pages /services du marketing
+// la structure, puis abonnement ; aucun devis (sauf l'application mobile), extras à prix fixe. Les pages /services du marketing
 // digital portent des jetons `{{prix.web.*}}` (montant seul, sans devise ; suffixe `.en` en anglais).
 // Quatre montants affichés en carte sur /tarifs/ sont repris des pages FAQ, maintenance-site-web,
 // site-web-par-abonnement et referencement-seo de virtuoseweb.fr (même date).
@@ -262,8 +268,12 @@ export const WEB_PRICING_EUR = {
   ads: { essentiel: 990, croissance: 1490 },
   /** Options à ajouter à un pack : prospection (par mois), netlinking (lot de 3 liens sponsorisés). */
   option: { prospection: 790, netlinking: 390 },
-  /** Application sur mesure, mise en place à prix fixe. */
-  app: { mvp: 12900, mobile: 16900 },
+  /**
+   * Application sur mesure. MVP web ou SaaS (logiciel revendu à ses propres clients) : prix fixe.
+   * Application mobile : prix d'entrée, sur devis (décision Simon du 24 décembre 2026) ; toujours
+   * l'afficher « à partir de », « dès » ou « démarre à ». Espace client et intranet : `prix.pilote` à `prix.systeme`.
+   */
+  app: { mvp: 12900, mobile: 3000 },
   /** SaaS construit puis exploité en abonnement, par mois. */
   saas: { build: 2990, manage: 1990 },
 } as const;
@@ -273,7 +283,7 @@ export const WEB_PRICING_EUR = {
  * « Prix en vigueur au… » : jetons `{{prix.maj}}` (fr) et `{{prix.maj.en}}` (en). À mettre à
  * jour à chaque changement de prix ou relecture de la grille.
  */
-export const PRICING_UPDATED_AT = '2026-11-23' as const;
+export const PRICING_UPDATED_AT = '2026-12-24' as const;
 
 /** Date longue d'un jour ISO : « 14 octobre 2026 » (fr) ou « 14 October 2026 » (en). */
 const longDate = (iso: string, lang: 'fr' | 'en') =>
@@ -306,6 +316,10 @@ export const PRICING_TOKENS: Readonly<Record<string, string>> = {
   'prix.maintenance.p1': String(MAINTENANCE_TIERS_EUR[0]),
   'prix.maintenance.p2': String(MAINTENANCE_TIERS_EUR[1]),
   'prix.maintenance.p3': String(MAINTENANCE_TIERS_EUR[2]),
+  // Hébergement compris dans chaque forfait : total et détail, montants seuls.
+  'prix.hebergement': String(HOSTING_INCLUDED_EUR.vercel + HOSTING_INCLUDED_EUR.base),
+  'prix.hebergement.vercel': String(HOSTING_INCLUDED_EUR.vercel),
+  'prix.hebergement.base': String(HOSTING_INCLUDED_EUR.base),
   // Contenu des paliers : nom, résumé, lignes incluses (numérotées à partir de 1).
   ...Object.fromEntries(
     MAINTENANCE_PLANS.flatMap((plan) => [
@@ -331,6 +345,11 @@ export const PRICING_TOKENS: Readonly<Record<string, string>> = {
   // Pilote : prix d'entrée (plancher de la grille), montant seul, sans devise.
   'prix.pilote': amount(PILOT_FLOOR_EUR, 'fr'),
   'prix.pilote.en': amount(PILOT_FLOOR_EUR, 'en'),
+  // Déploiement et système complet : prix d'entrée (paliers « avancé » et « système » de la grille).
+  'prix.deploiement': amount(tierById('avance').price as number, 'fr'),
+  'prix.deploiement.en': amount(tierById('avance').price as number, 'en'),
+  'prix.systeme': amount(tierById('systeme').price as number, 'fr'),
+  'prix.systeme.en': amount(tierById('systeme').price as number, 'en'),
   'prix.formation.base': TRAINING_PRICE_BASIS.fr,
   'prix.formation.base.en': TRAINING_PRICE_BASIS.en,
   'prix.formation.note': TRAINING_PRICE_NOTE.fr,
@@ -461,9 +480,10 @@ export function engagementOffer(id: string): EngagementOffer {
 }
 
 // ─── Sur mesure : estimation en heures (Q24, Q26, Q27 du 2026-12-07) · SOURCE UNIQUE ─────
-// Le sur mesure se vend sur devis, sans prix par module (Q26). Le mode de calcul qu'on peut
-// énoncer (Q24) : temps de projet réalisé avec l'IA, orchestration du développement par nos
-// agents, facturé au taux horaire. Une fourchette de prix n'est donc JAMAIS un montant saisi :
+// Le sur mesure se vend sur devis, sans prix par module (Q26). Depuis le 2026-12-23, l'heure à
+// 99 € HT ne vend que les évolutions après la livraison : la réalisation est au prix du devis.
+// Le calcul ci-dessous reste interne, il ne se montre pas au client comme une facturation à
+// l'heure. Une fourchette de prix n'est JAMAIS un montant saisi :
 //
 //   fourchette de prix = fourchette d'heures × HOURLY_RATE_EUR   (99 € HT de l'heure)
 //

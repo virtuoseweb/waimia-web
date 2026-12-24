@@ -39,8 +39,8 @@ export const NOINDEX_SITEMAP_PATHS: ReadonlySet<string> = new Set([
   // Secteurs noindex (seo.noindex:true frontmatter) → hors sitemap pour cohérence noindex↔crawl.
   // (2026-07-14 vague 1) complétés par les 6 autres secteurs noindex (politique index ⟺ caseRef
   // réel, cf strategy/14 §4) détectés par le gate check-seo noindex-not-in-sitemap.
-  // 2026-07-16 (post-audit #50) : batiment (caseRef desangles-peinture) et therapeutes (caseRef
-  // isabelle-diaz-naturopathe) repassés index ⟹ retirés de cette liste pour entrer au sitemap.
+  // 2026-07-16 (post-audit #50) : batiment (caseRef desangles-peinture) et therapeutes
+  // repassés index ⟹ retirés de cette liste pour entrer au sitemap.
   // F1 hygiène d'index 2026-07-17 : startup-logiciel était noindex (caseRef amploi hors-ICP SaaS).
   // 2026-10-16 · page réécrite (Amploi et Inbound Value, deux projets logiciels livrés, décision de
   // Simon du 2026-10-05), seo.noindex:false ⟹ retirée de cette liste pour entrer au sitemap.

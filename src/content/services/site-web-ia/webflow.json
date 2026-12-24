@@ -46,7 +46,7 @@
     },
     {
       "q": "Vous branchez Webflow à un CRM ?",
-      "a": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Salesforce par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site. Sur le site à {{prix.web.solo.site}} € HT, c'est un extra à {{prix.web.extra.outil}} € HT ; les formules TPE (CRM léger) et PME le comprennent."
+      "a": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Odoo par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site. Sur le site à {{prix.web.solo.site}} € HT, c'est un extra à {{prix.web.extra.outil}} € HT ; les formules TPE (CRM léger) et PME le comprennent."
     },
     {
       "q": "Vous reprenez un site Webflow existant ?",
@@ -76,7 +76,7 @@
     },
     {
       "q": "Do you connect Webflow to a CRM?",
-      "a": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Salesforce through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site. On the €{{prix.web.solo.site.en}} site it is a €{{prix.web.extra.outil.en}} excl. VAT extra; the Small business (light CRM) and SME plans include it."
+      "a": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Odoo through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site. On the €{{prix.web.solo.site.en}} site it is a €{{prix.web.extra.outil.en}} excl. VAT extra; the Small business (light CRM) and SME plans include it."
     },
     {
       "q": "Do you take over an existing Webflow site?",
@@ -200,8 +200,8 @@
           "label_en": "Content editor"
         },
         {
-          "label_fr": "HubSpot, Pipedrive, Salesforce",
-          "label_en": "HubSpot, Pipedrive, Salesforce"
+          "label_fr": "HubSpot, Pipedrive, Odoo",
+          "label_en": "HubSpot, Pipedrive, Odoo"
         },
         {
           "label_fr": "n8n et webhooks",
@@ -590,9 +590,9 @@
         },
         {
           "q_fr": "Vous branchez Webflow à un CRM ?",
-          "a_fr": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Salesforce par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site. Sur le site à {{prix.web.solo.site}} € HT, c'est un extra à {{prix.web.extra.outil}} € HT ; les formules TPE (CRM léger) et PME le comprennent.",
+          "a_fr": "Oui. Les formulaires envoient la demande, avec sa page d'origine, vers HubSpot, Pipedrive ou Odoo par webhook ou par un scénario n8n. La fiche se crée sans ressaisie et un commercial reçoit une tâche. Le branchement est documenté et remis avec le site. Sur le site à {{prix.web.solo.site}} € HT, c'est un extra à {{prix.web.extra.outil}} € HT ; les formules TPE (CRM léger) et PME le comprennent.",
           "q_en": "Do you connect Webflow to a CRM?",
-          "a_en": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Salesforce through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site. On the €{{prix.web.solo.site.en}} site it is a €{{prix.web.extra.outil.en}} excl. VAT extra; the Small business (light CRM) and SME plans include it."
+          "a_en": "Yes. Forms send the request, with its source page, to HubSpot, Pipedrive or Odoo through a webhook or an n8n scenario. The record is created with no retyping and a salesperson gets a task. The connection is documented and handed over with the site. On the €{{prix.web.solo.site.en}} site it is a €{{prix.web.extra.outil.en}} excl. VAT extra; the Small business (light CRM) and SME plans include it."
         },
         {
           "q_fr": "Vous reprenez un site Webflow existant ?",

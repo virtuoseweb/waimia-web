@@ -61,9 +61,9 @@
           "label_en": "maintenance cost · Balzeo"
         },
         {
-          "value": "Top 10",
-          "label_fr": "Google local en 3 mois · Les Carnets",
-          "label_en": "local Google in 3 months · Les Carnets"
+          "value": "150+",
+          "label_fr": "membres en 3 mois · Les Carnets (WooCommerce Analytics, relevé en 2026)",
+          "label_en": "members in 3 months · Les Carnets (WooCommerce Analytics, measured in 2026)"
         },
         {
           "value": "Dès 2 k€",
@@ -244,8 +244,8 @@
           "sector_en": "Local media",
           "duration": "6 sem.",
           "stack": "Création · Abonnement · SEO",
-          "impact_fr": "Site créé de zéro : 40 articles publiés, 150 membres, 35 abonnés payants et top 10 Google local en 3 mois.",
-          "impact_en": "Built from scratch: 40 articles, 150 members, 35 paying subscribers and a top-10 local Google ranking in 3 months.",
+          "impact_fr": "Site créé de zéro : plus de 150 membres et plus de 35 abonnés payants en 3 mois (WooCommerce Analytics, relevé en 2026).",
+          "impact_en": "Built from scratch: over 150 members and over 35 paying subscribers in 3 months (WooCommerce Analytics, measured in 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/woman-and-people-paper.webp",
           "media_alt_fr": "Une communauté qui se rassemble autour d'un média local et de ses abonnés.",
@@ -257,8 +257,8 @@
           "sector_en": "Eco-friendly e-commerce",
           "duration": "8 sem.",
           "stack": "Refonte · E-commerce · Perf",
-          "impact_fr": "Refonte complète : temps de chargement réduit de moitié (5,2 s à 2,4 s), rétention des visiteurs de 32 % à 43 %, coût de maintenance -84 %.",
-          "impact_en": "Full rebuild: load time halved (5.2s to 2.4s), visitor retention from 32% to 43%, maintenance cost cut by 84%.",
+          "impact_fr": "Refonte complète : temps de chargement réduit de moitié (5,2 s à 2,4 s), coût de maintenance -84 %.",
+          "impact_en": "Full rebuild: load time halved (5.2s to 2.4s), maintenance cost cut by 84%.",
           "href": "/cas-clients/balzeo",
           "media_src": "/images/illustrations/ds/shopify-boutique-en-coupe-paper.webp",
           "media_alt_fr": "Une boutique en coupe : la salle de vente et la réserve de la boutique écoresponsable refondue.",
@@ -485,8 +485,8 @@
           }
         }
       ],
-      "footnote_fr": "Chaque socle est un montant de départ borné : site, application, ou les deux. Au-delà, le travail à la carte passe par la régie growth, {{prix.horaire}} € de l'heure HT, non dégressif, estimé et validé avant, exécuté en sprints. Le périmètre exact se cadre à l'audit gratuit. À la fin, vous gardez un site autonome et transférable, sans engagement de durée caché.",
-      "footnote_en": "Each base is a bounded starting figure: site, application, or both. Beyond that, à la carte work runs on the growth retainer, {{prix.horaire}} € an hour ex VAT, flat rate, estimated and approved up front, executed in sprints. The exact scope is set at the free audit. In the end, you keep an autonomous, transferable site, with no hidden duration commitment."
+      "footnote_fr": "Chaque socle est un montant de départ borné : site, application, ou les deux. Après la livraison, une évolution que vous demandez est à {{prix.horaire}} € HT de l'heure, estimée et validée avant. Le périmètre exact se cadre à l'audit gratuit. À la fin, vous gardez un site autonome et transférable, sans engagement de durée caché.",
+      "footnote_en": "Each base is a bounded starting figure: site, application, or both. After delivery, a change you request is {{prix.horaire}} € an hour ex VAT, estimated and approved up front. The exact scope is set at the free audit. In the end, you keep an autonomous, transferable site, with no hidden duration commitment."
     },
     {
       "type": "guarantee-block",
@@ -499,10 +499,10 @@
           "body_en": "Everything documented, open, transferable. No black box, no lock-in."
         },
         {
-          "title_fr": "Le site est à votre nom",
-          "title_en": "The site is in your name",
-          "body_fr": "Code, accès et documentation : vous repartez avec tout. Aucun abonnement obligatoire pour rester en ligne.",
-          "body_en": "Code, access and documentation: you walk away with all of it. No mandatory subscription to stay online."
+          "title_fr": "Le code du site vous est remis",
+          "title_en": "The site code is handed over",
+          "body_fr": "Code, accès et documentation : vous repartez avec tout.",
+          "body_en": "Code, access and documentation: you walk away with all of it."
         },
         {
           "title_fr": "On mesure avant, on mesure après",
@@ -548,14 +548,14 @@
         {
           "q_fr": "À qui appartient le site à la fin ?",
           "q_en": "Who owns the site in the end?",
-          "a_fr": "Le code est dans un dépôt à votre nom, avec sa documentation, et les accès vous sont remis. Aucune captivité, aucun abonnement obligatoire pour garder votre site en ligne.",
-          "a_en": "The code is in a repository in your name, with its documentation, and the access is handed over to you. No lock-in, no mandatory subscription to keep your site online."
+          "a_fr": "À vous. Le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à quelqu'un d'autre. Par défaut, le site tourne sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, dès {{prix.web.maintenance.essentielle}} € HT par mois, et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "You do. The code is handed over with its documentation: you can change it or give it to someone else. By default, the site runs on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price, from {{prix.web.maintenance.essentielle.en}} € ex VAT a month, and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         },
         {
           "q_fr": "Qui rédige les contenus, et quel budget et délai prévoir ?",
           "q_en": "Who writes the content, and what budget and timeline?",
-          "a_fr": "Le contenu de lancement est inclus selon la formule ; on rédige, vous validez. Un site exploitable en 4 à 8 semaines. Les socles bornent le départ (2/4/7/10 k€), le reste se fait en régie growth à {{prix.horaire}} €/h, estimé et validé avant.",
-          "a_en": "Launch content is included depending on the plan; we write, you approve. A usable site in 4 to 8 weeks. The bases bound the start (2/4/7/10 k€), the rest runs on the growth retainer at {{prix.horaire}} €/h, estimated and approved up front."
+          "a_fr": "Le contenu de lancement est inclus selon la formule ; on rédige, vous validez. Le délai est écrit dans votre devis. Les socles bornent le départ (2/4/7/10 k€) ; une évolution demandée après la livraison est à {{prix.horaire}} € HT de l'heure, estimée et validée avant.",
+          "a_en": "Launch content is included depending on the plan; we write, you approve. The timeline is written in your quote. The bases bound the start (2/4/7/10 k€); a change requested after delivery is {{prix.horaire}} € an hour ex VAT, estimated and approved up front."
         },
         {
           "q_fr": "Faites-vous aussi l'e-commerce ?",

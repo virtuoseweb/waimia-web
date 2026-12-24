@@ -37,7 +37,7 @@
     },
     {
       "q": "Combien coûte l'automatisation d'une tâche administrative ?",
-      "a": "Le premier process se traite en sprint de cadrage à {{prix.sprint}} € HT pour 10 heures. Les suivants sont estimés en heures puis facturés {{prix.horaire}} € HT de l'heure."
+      "a": "Chaque process fait l'objet d'un devis, dès {{prix.pilote}} € HT pour un premier système. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord."
     }
   ],
   "faq_en": [
@@ -59,7 +59,7 @@
     },
     {
       "q": "How much does it cost to automate an administrative task?",
-      "a": "The first process is handled in a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours. The next ones are estimated in hours then billed €{{prix.horaire}} per hour excl. VAT."
+      "a": "Each process gets its own quote, from €{{prix.pilote.en}} excl. VAT for a first system. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first."
     }
   ],
   "sections": [
@@ -172,8 +172,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "26 juin 2026",
       "updatedDate": "11 novembre 2026"
@@ -261,9 +261,9 @@
         },
         {
           "q_fr": "Combien coûte l'automatisation d'une tâche administrative ?",
-          "a_fr": "Le premier process se traite en sprint de cadrage à {{prix.sprint}} € HT pour 10 heures. Les suivants sont estimés en heures puis facturés {{prix.horaire}} € HT de l'heure.",
+          "a_fr": "Chaque process fait l'objet d'un devis, dès {{prix.pilote}} € HT pour un premier système. Si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit d'abord.",
           "q_en": "How much does it cost to automate an administrative task?",
-          "a_en": "The first process is handled in a scoping sprint at €{{prix.sprint.en}} excl. VAT for 10 hours. The next ones are estimated in hours then billed €{{prix.horaire}} per hour excl. VAT."
+          "a_en": "Each process gets its own quote, from €{{prix.pilote.en}} excl. VAT for a first system. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first."
         }
       ]
     },
@@ -275,8 +275,8 @@
       "kicker_en": "§ Free AI audit",
       "h2_fr": "Quelle procédure ne tient que sur une personne ?",
       "h2_en": "Which procedure depends on a single person?",
-      "subtitle_fr": "En 45 minutes, on liste vos tâches administratives récurrentes et on repère celles qui méritent d'être écrites, puis automatisées. Gratuit et sans engagement : vous repartez avec une cartographie écrite et un ou deux chantiers classés.",
-      "subtitle_en": "In 45 minutes, we list your recurring admin tasks and spot those worth writing down, then automating. Free, no commitment: you leave with a written task map and one or two ranked projects.",
+      "subtitle_fr": "En 45 minutes, on liste vos tâches administratives récurrentes et on repère celles qui méritent d'être écrites, puis automatisées. Gratuit et sans engagement : vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "subtitle_en": "In 45 minutes, we list your recurring admin tasks and spot those worth writing down, then automating. Free, no commitment: within three business days you receive a written task map and one or two ranked projects.",
       "buttons": [
         {
           "label_fr": "Réserver l'audit gratuit →",

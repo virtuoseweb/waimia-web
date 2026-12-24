@@ -188,8 +188,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -451,8 +451,8 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Quand faut-il se faire accompagner ?</h2>\n<p>Pour une équipe qui veut gagner du temps sur quelques portails, les réglages ci-dessus et le centre d'aide d'Anthropic suffisent. L'accompagnement se justifie quand la tâche est répétée, traverse plusieurs logiciels ou touche des données sensibles. Un agent qui clique dans un navigateur est le moyen le moins prévisible d'automatiser, et je préfère un connecteur ou une automatisation branchée par API, qui se contrôle mieux (voir le <a href=\"/ressources/guides/mcp-claude\">guide MCP</a>). Si c'est toute l'équipe que vous voulez équiper de Claude, avec des comptes, des règles d'usage et des réglages posés une fois pour toutes, c'est le service <a href=\"/services/integration-claude\">Claude en entreprise</a>. Chez Waimia, un audit gratuit de 45 minutes ouvre la marche, puis un sprint de cadrage de 10 heures à {{prix.sprint}} € HT, à prix fixe, aboutit à un premier prototype testé. Le pilote de mise en production démarre à {{prix.pilote}} € HT (page <a href=\"/tarifs\">Tarifs</a>).</p>",
-      "html_en": "<h2>When should you get support?</h2>\n<p>For a team that wants to save time on a few portals, this guide and Anthropic's help centre are enough. Support is justified when the task is repeated, crosses several tools or touches sensitive data. Waimia's reading: an agent that clicks in a browser is the least predictable way to automate, and a connector or an automation wired through an API is easier to control (see the <a href=\"/ressources/guides/mcp-claude\">MCP guide</a>). At Waimia: a free 45-minute audit, then a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT, fixed price, which delivers a first tested prototype. Going live is the pilot, from €{{prix.pilote.en}} excl. VAT, as on the <a href=\"/tarifs\">Pricing</a> page.</p>"
+      "html_fr": "<h2>Quand faut-il se faire accompagner ?</h2>\n<p>Pour une équipe qui veut gagner du temps sur quelques portails, les réglages ci-dessus et le centre d'aide d'Anthropic suffisent. L'accompagnement se justifie quand la tâche est répétée, traverse plusieurs logiciels ou touche des données sensibles. Un agent qui clique dans un navigateur est le moyen le moins prévisible d'automatiser, et je préfère un connecteur ou une automatisation branchée par API, qui se contrôle mieux (voir le <a href=\"/ressources/guides/mcp-claude\">guide MCP</a>). Si c'est toute l'équipe que vous voulez équiper de Claude, avec des comptes, des règles d'usage et des réglages posés une fois pour toutes, c'est le service <a href=\"/services/integration-claude\">Claude en entreprise</a>. Chez Waimia, un audit gratuit de 45 minutes ouvre la marche. Le pilote de mise en production démarre à {{prix.pilote}} € HT (page <a href=\"/tarifs\">Tarifs</a>) ; si le périmètre reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, aboutit d'abord à un prototype testé.</p>",
+      "html_en": "<h2>When should you get support?</h2>\n<p>For a team that wants to save time on a few portals, this guide and Anthropic's help centre are enough. Support is justified when the task is repeated, crosses several tools or touches sensitive data. Waimia's reading: an agent that clicks in a browser is the least predictable way to automate, and a connector or an automation wired through an API is easier to control (see the <a href=\"/ressources/guides/mcp-claude\">MCP guide</a>). At Waimia: a free 45-minute audit. Going live is then the pilot, from €{{prix.pilote.en}} excl. VAT, as on the <a href=\"/tarifs\">Pricing</a> page; if the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT first delivers a tested prototype.</p>"
     },
     {
       "type": "lead-capture-band",

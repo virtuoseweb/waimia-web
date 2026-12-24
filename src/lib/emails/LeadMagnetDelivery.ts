@@ -97,7 +97,7 @@ function ReportDelivery(report: ReportEmail, pageUrl: string, refusUrl?: string)
     : {
         text: report.levelNext
           ? `${report.levelNext} ${AUDIT_NEXT.body}`
-          : "Pour passer de ce résultat à un premier chantier, l'audit IA dure 45 minutes en visio. Il est gratuit et se termine par une cartographie écrite.",
+          : "Pour passer de ce résultat à un premier chantier, l'audit IA dure 45 minutes en visio. Il est gratuit, et vous recevez sous trois jours ouvrés une cartographie écrite.",
         url: report.bookingUrl,
         button: "Réserver l'audit IA",
       };

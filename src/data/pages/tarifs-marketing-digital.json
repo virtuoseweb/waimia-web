@@ -1,8 +1,8 @@
 {
   "title_fr": "Prix d'un site internet et du marketing digital, sans devis",
   "title_en": "Digital marketing pricing: fixed prices, no quote",
-  "description_fr": "Tarifs marketing digital à prix fixe : site web dès {{prix.web.solo.site}} € HT, maintenance dès {{prix.web.maintenance.essentielle}} € HT/mois, packs SEO et publicité. Aucun devis.",
-  "description_en": "Digital marketing pricing at fixed prices: website from €{{prix.web.solo.site.en}} ex VAT, maintenance from €{{prix.web.maintenance.essentielle.en}} ex VAT/month, SEO and advertising packs. No quote.",
+  "description_fr": "Tarifs marketing digital à prix fixe : site web dès {{prix.web.solo.site}} € HT, maintenance dès {{prix.web.maintenance.essentielle}} € HT/mois, packs SEO et publicité. Application mobile sur devis.",
+  "description_en": "Digital marketing pricing at fixed prices: website from €{{prix.web.solo.site.en}} ex VAT, maintenance from €{{prix.web.maintenance.essentielle.en}} ex VAT/month, SEO and advertising packs. Mobile app on quote.",
   "sections": [
     {
       "type": "masthead-bar",
@@ -30,8 +30,8 @@
       "background": "paper",
       "kicker_fr": "§ Marketing digital",
       "kicker_en": "§ Digital marketing",
-      "lede_fr": "Un projet se paie une fois, à prix fixe. La maintenance, le développement et la gestion de votre activité en ligne se prennent en abonnement. Aucun devis : chaque prix est écrit.",
-      "lede_en": "A project is paid once, at a fixed price. Maintenance, development and running your online business come as subscriptions. No quote: every price is written down.",
+      "lede_fr": "Un projet a un prix fixe, sans abonnement. La maintenance, le développement et la gestion de votre activité en ligne se prennent en abonnement. Aucun devis, sauf pour l'application mobile : chaque prix est écrit.",
+      "lede_en": "A project has a fixed price, with no subscription. Maintenance, development and running your online business come as subscriptions. No quote, except for a mobile app: every price is written down.",
       "tabs": [
         {
           "label_fr": "Créer un site",
@@ -322,8 +322,8 @@
             "kicker_en": "No commitment",
             "title_fr": "Maintenance légère ou équipe de développement",
             "title_en": "Light maintenance or a development team",
-            "body_fr": "Les trois maintenances se résilient sans engagement de durée. Pour des évolutions plus larges, le développement as a service prend le relais, avec un essai gratuit sur une première demande. L'abonnement de votre hébergeur ou de votre outil reste à votre charge.",
-            "body_en": "The three maintenance plans can be cancelled with no minimum term. For larger changes, development as a service takes over, with a free trial on a first request. Your host or tool subscription remains at your expense.",
+            "body_fr": "Les trois maintenances se résilient sans engagement de durée. Chacune comprend {{prix.hebergement}} € de frais d'hébergement par mois ; au-delà, vous payez le coût réel, sans marge. Pour des évolutions plus larges, le développement as a service prend le relais, avec un essai gratuit sur une première demande. L'abonnement de votre outil (Webflow, Shopify) reste à votre charge.",
+            "body_en": "The three maintenance plans can be cancelled with no minimum term. Each includes €{{prix.hebergement}} of hosting costs a month; beyond that, you pay the actual cost, with no margin. For larger changes, development as a service takes over, with a free trial on a first request. Your tool subscription (Webflow, Shopify) remains at your expense.",
             "cta": {
               "label_fr": "Voir la maintenance →",
               "label_en": "See maintenance →",
@@ -522,24 +522,24 @@
               }
             },
             {
-              "eyebrow_fr": "Projet · prix fixe",
-              "eyebrow_en": "Project · fixed price",
+              "eyebrow_fr": "Projet · sur devis",
+              "eyebrow_en": "Project · on quote",
               "title_fr": "Application mobile",
               "title_en": "Mobile app",
-              "body_fr": "iOS et Android, à prix fixe.",
-              "body_en": "iOS and Android, at a fixed price.",
-              "price": "{{prix.web.app.mobile}} €",
+              "body_fr": "iOS et Android, chiffrée après l'audit.",
+              "body_en": "iOS and Android, priced after the audit.",
+              "price": "Dès {{prix.web.app.mobile}} €",
               "period_fr": "HT · une fois",
               "period_en": "ex VAT · one-off",
               "features_fr": [
                 "Périmètre fixé à l'audit gratuit de 45 minutes en visio",
                 "Prototype rapide puis version de production",
-                "Connecteurs, API et paiement Stripe"
+                "Connecteurs, API, paiement Stripe : nommés et chiffrés au devis"
               ],
               "features_en": [
                 "Scope set during the free 45-minute audit by video call",
                 "Fast prototype, then production release",
-                "Connectors, APIs and Stripe payments"
+                "Connectors, APIs, Stripe payments: named and priced in the quote"
               ],
               "cta": {
                 "label_fr": "Réserver l'audit gratuit →",
@@ -609,8 +609,8 @@
             "kicker_en": "Afterwards",
             "title_fr": "Maintenance ou Manage, au choix",
             "title_en": "Maintenance or Manage, your choice",
-            "body_fr": "Après la mise en place, l'application se maintient en abonnement : développement Pro pour la faire évoluer, ou Manage pour l'exploiter. Conditions de reprise du code précisées avant signature.",
-            "body_en": "After launch, the app is maintained by subscription: Pro development to evolve it, or Manage to run it. Code handover terms are set out before signing.",
+            "body_fr": "Après la mise en place, l'application se maintient en abonnement : développement Pro pour la faire évoluer, ou Manage pour l'exploiter. Le code vous est remis : vous pouvez le modifier ou le confier à quelqu'un d'autre.",
+            "body_en": "After launch, the app is maintained by subscription: Pro development to evolve it, or Manage to run it. You receive the code: you can change it or hand it to someone else.",
             "cta": {
               "label_fr": "Voir le MVP SaaS →",
               "label_en": "See the SaaS MVP →",
@@ -640,14 +640,14 @@
         {
           "q_fr": "Y a-t-il des devis ?",
           "q_en": "Are there quotes?",
-          "a_fr": "Non. Chaque grille décrit son périmètre et son prix. Les extras ont un prix fixe : page supplémentaire {{prix.web.extra.page}} € HT, langue supplémentaire {{prix.web.extra.langue}} € HT, 100 produits supplémentaires {{prix.web.extra.produits}} € HT, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un MVP ou une application mobile hors du périmètre décrit, l'audit gratuit de 45 minutes en visio sert à préciser ce qu'il faut construire, puis le prix fixe est écrit avant le démarrage.",
-          "a_en": "No. Each grid states its scope and its price. Extras have a fixed price: extra page €{{prix.web.extra.page.en}} ex VAT, extra language €{{prix.web.extra.langue.en}} ex VAT, 100 extra products €{{prix.web.extra.produits.en}} ex VAT, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} ex VAT. For an MVP or mobile app outside the described scope, the free 45-minute audit by video call serves to pin down what has to be built, then the fixed price is written down before work starts."
+          "a_fr": "Dans un seul cas : l'application mobile, qui se chiffre sur devis après l'audit gratuit, à partir de {{prix.web.app.mobile}} € HT. Pour tout le reste, chaque grille décrit son périmètre et son prix. Les extras ont un prix fixe : page supplémentaire {{prix.web.extra.page}} € HT, langue supplémentaire {{prix.web.extra.langue}} € HT, 100 produits supplémentaires {{prix.web.extra.produits}} € HT, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT. Pour un MVP hors du périmètre décrit, l'audit gratuit de 45 minutes en visio sert à préciser ce qu'il faut construire, puis le prix fixe est écrit avant le démarrage.",
+          "a_en": "In one case only: the mobile app, which is quoted after the free audit, from €{{prix.web.app.mobile.en}} ex VAT. For everything else, each grid states its scope and its price. Extras have a fixed price: extra page €{{prix.web.extra.page.en}} ex VAT, extra language €{{prix.web.extra.langue.en}} ex VAT, 100 extra products €{{prix.web.extra.produits.en}} ex VAT, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} ex VAT. For an MVP outside the described scope, the free 45-minute audit by video call serves to pin down what has to be built, then the fixed price is written down before work starts."
         },
         {
           "q_fr": "Quelle offre pour quelle taille d'entreprise ?",
           "q_en": "Which offer fits which company size?",
-          "a_fr": "Solopreneur et micro-entreprise (1 à 2 personnes) : site vitrine dès {{prix.web.solo.site}} € HT, boutique dès {{prix.web.solo.boutique}} € HT. TPE de 3 à 10 personnes : site dès {{prix.web.tpe.site}} € HT, boutique dès {{prix.web.tpe.boutique}} € HT. PME de plus de 10 personnes : site dès {{prix.web.pme.site}} € HT, boutique dès {{prix.web.pme.boutique}} € HT. Application : MVP web ou SaaS dès {{prix.web.app.mvp}} € HT, application mobile dès {{prix.web.app.mobile}} € HT.",
-          "a_en": "Solo business and micro-company (1 to 2 people): showcase site from €{{prix.web.solo.site.en}} ex VAT, shop from €{{prix.web.solo.boutique.en}} ex VAT. Small business of 3 to 10 people: site from €{{prix.web.tpe.site.en}} ex VAT, shop from €{{prix.web.tpe.boutique.en}} ex VAT. SME of more than 10 people: site from €{{prix.web.pme.site.en}} ex VAT, shop from €{{prix.web.pme.boutique.en}} ex VAT. Applications: web MVP or SaaS from €{{prix.web.app.mvp.en}} ex VAT, mobile app from €{{prix.web.app.mobile.en}} ex VAT."
+          "a_fr": "Solopreneur et micro-entreprise (1 à 2 personnes) : site vitrine dès {{prix.web.solo.site}} € HT, boutique dès {{prix.web.solo.boutique}} € HT. TPE de 3 à 10 personnes : site dès {{prix.web.tpe.site}} € HT, boutique dès {{prix.web.tpe.boutique}} € HT. PME de plus de 10 personnes : site dès {{prix.web.pme.site}} € HT, boutique dès {{prix.web.pme.boutique}} € HT. Application : MVP web ou SaaS dès {{prix.web.app.mvp}} € HT, application mobile à partir de {{prix.web.app.mobile}} € HT, sur devis.",
+          "a_en": "Solo business and micro-company (1 to 2 people): showcase site from €{{prix.web.solo.site.en}} ex VAT, shop from €{{prix.web.solo.boutique.en}} ex VAT. Small business of 3 to 10 people: site from €{{prix.web.tpe.site.en}} ex VAT, shop from €{{prix.web.tpe.boutique.en}} ex VAT. SME of more than 10 people: site from €{{prix.web.pme.site.en}} ex VAT, shop from €{{prix.web.pme.boutique.en}} ex VAT. Applications: web MVP or SaaS from €{{prix.web.app.mvp.en}} ex VAT, mobile app from €{{prix.web.app.mobile.en}} ex VAT, on quote."
         },
         {
           "q_fr": "Puis-je avoir un site sans payer de mise en place ?",

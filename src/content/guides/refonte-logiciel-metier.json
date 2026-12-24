@@ -77,7 +77,7 @@
     },
     {
       "q": "Combien coûte la refonte d'un logiciel métier ?",
-      "a": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, le sprint de cadrage dure 10 heures et coûte {{prix.sprint}} € HT ; il livre un prototype testé. La mise en production relève du pilote, dès {{prix.pilote}} € HT. Le périmètre de la première version est fixé au cadrage, par écrit, avant de construire."
+      "a": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, la mise en production relève du pilote, dès {{prix.pilote}} € HT, et le périmètre de la première version est fixé par écrit avant de construire. S'il reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé."
     },
     {
       "q": "L'IA permet-elle de refondre un logiciel plus vite ?",
@@ -85,7 +85,7 @@
     },
     {
       "q": "À qui appartient le code après la refonte ?",
-      "a": "Pour les applications métier que nous développons, le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut donc reprendre le travail. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente). Pour l'ancien logiciel, lisez le contrat d'origine : sans accès au code source, la réécriture à partir de l'existant est bloquée, et une clause floue mérite l'œil d'un juriste."
+      "a": "Pour les applications métier que nous développons, le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à un autre développeur. Par défaut, l'application et sa base de données tournent sur nos comptes ; sur demande, sur des comptes à votre nom. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente). Pour l'ancien logiciel, lisez le contrat d'origine : sans accès au code source, la réécriture à partir de l'existant est bloquée, et une clause floue mérite l'œil d'un juriste."
     },
     {
       "q": "Quand vaut-il mieux remplacer que réécrire ?",
@@ -107,7 +107,7 @@
     },
     {
       "q": "How much does it cost to overhaul business software?",
-      "a": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, the scoping sprint lasts 10 hours and costs {{prix.sprint.en}} € ex VAT; it delivers a tested prototype. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT. The scope of the first version is set at scoping, in writing, before building."
+      "a": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, and the scope of the first version is set in writing before building. If it is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype."
     },
     {
       "q": "Does AI let you overhaul software faster?",
@@ -115,7 +115,7 @@
     },
     {
       "q": "Who owns the code after the overhaul?",
-      "a": "For the business applications we build, the code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can therefore take over. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale). For the old software, read the original contract: without access to the source code, rewriting from the existing system is blocked. This is not legal advice."
+      "a": "For the business applications we build, the code is handed over with its documentation: you can change it or give it to another developer. By default, the application and its database run on our accounts; on request, on accounts in your name. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale). For the old software, read the original contract: without access to the source code, rewriting from the existing system is blocked. This is not legal advice."
     },
     {
       "q": "When is it better to replace than to rewrite?",
@@ -144,7 +144,7 @@
           "label_en": "No provider price reproduced"
         },
         {
-          "label_fr": "Code et base remis à votre nom",
+          "label_fr": "Code et base de données remis",
           "label_en": "Not legal advice"
         }
       ],
@@ -172,8 +172,8 @@
       "background": "paper",
       "authorId": "simon-beros",
       "name": "Simon Beros",
-      "role_fr": "Fondateur de Waimia · ingénieur IA et automatisation",
-      "role_en": "Founder of Waimia · AI and automation engineer",
+      "role_fr": "Fondateur de Waimia · ingénieur en systèmes IA",
+      "role_en": "Founder of Waimia · AI systems engineer",
       "profileHref": "/equipe/simon-beros",
       "publishedDate": "16 octobre 2026",
       "updatedDate": "11 novembre 2026"
@@ -369,8 +369,8 @@
         {
           "title_fr": "Livrer un premier morceau",
           "title_en": "Deliver a first piece",
-          "body_fr": "Un périmètre étroit, fixé par écrit. Chez nous : sprint de cadrage de 10 heures à {{prix.sprint}} € HT, qui livre un prototype testé.",
-          "body_en": "A narrow scope, set in writing. At Waimia: a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT, which delivers a tested prototype.",
+          "body_fr": "Un périmètre étroit, fixé par écrit. S'il reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé.",
+          "body_en": "A narrow scope, set in writing. If it is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype.",
           "meta_fr": "Périmètre étroit",
           "meta_en": "Narrow scope"
         },
@@ -405,12 +405,12 @@
       "use_title_en": "Entrust us with the overhaul if",
       "use_items_fr": [
         "Le logiciel est un outil interne dont le process est propre à votre métier : suivi de chantiers, de dossiers, de commandes",
-        "Vous voulez que le code, la base de données et la documentation de la nouvelle version soient remis à votre nom",
+        "Vous voulez que le code, la base de données et la documentation de la nouvelle version vous soient remis",
         "Vous acceptez de commencer par un périmètre étroit et de garder l'ancien outil en service le temps de la bascule"
       ],
       "use_items_en": [
         "The software is an internal tool whose process is specific to your business: tracking sites, files, orders",
-        "You want the code, database and documentation of the new version handed over in your name",
+        "You want the code, database and documentation of the new version handed over to you",
         "You accept starting with a narrow scope and keeping the old tool in service during the switch-over"
       ],
       "avoid_title_fr": "Achetez ou attendez si",
@@ -509,9 +509,9 @@
         },
         {
           "q_fr": "Combien coûte la refonte d'un logiciel métier ?",
-          "a_fr": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, le sprint de cadrage dure 10 heures et coûte {{prix.sprint}} € HT ; il livre un prototype testé. La mise en production relève du pilote, dès {{prix.pilote}} € HT. Le périmètre de la première version est fixé au cadrage, par écrit, avant de construire.",
+          "a_fr": "Cela dépend du périmètre, des dépendances et des données à reprendre, et je me méfie de toute fourchette annoncée avant d'avoir vu le code. Chez Waimia, la mise en production relève du pilote, dès {{prix.pilote}} € HT, et le périmètre de la première version est fixé par écrit avant de construire. S'il reste flou, un sprint de cadrage de 10 heures, à {{prix.sprint}} € HT, l'écrit et livre un prototype testé.",
           "q_en": "How much does it cost to overhaul business software?",
-          "a_en": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, the scoping sprint lasts 10 hours and costs {{prix.sprint.en}} € ex VAT; it delivers a tested prototype. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT. The scope of the first version is set at scoping, in writing, before building."
+          "a_en": "It depends on the scope, the dependencies and the data to carry over. We do not reproduce any provider's price range. At Waimia, going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, and the scope of the first version is set in writing before building. If it is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT writes it down and delivers a tested prototype."
         },
         {
           "q_fr": "L'IA permet-elle de refondre un logiciel plus vite ?",
@@ -521,9 +521,9 @@
         },
         {
           "q_fr": "À qui appartient le code après la refonte ?",
-          "a_fr": "Pour les applications métier que nous développons, le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut donc reprendre le travail. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente). Pour l'ancien logiciel, lisez le contrat d'origine : sans accès au code source, la réécriture à partir de l'existant est bloquée, et une clause floue mérite l'œil d'un juriste.",
+          "a_fr": "Pour les applications métier que nous développons, le code vous est remis avec sa documentation : vous pouvez le modifier ou le confier à un autre développeur. Par défaut, l'application et sa base de données tournent sur nos comptes ; sur demande, sur des comptes à votre nom. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente). Pour l'ancien logiciel, lisez le contrat d'origine : sans accès au code source, la réécriture à partir de l'existant est bloquée, et une clause floue mérite l'œil d'un juriste.",
           "q_en": "Who owns the code after the overhaul?",
-          "a_en": "For the business applications we build, the code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can therefore take over. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale). For the old software, read the original contract: without access to the source code, rewriting from the existing system is blocked. This is not legal advice."
+          "a_en": "For the business applications we build, the code is handed over with its documentation: you can change it or give it to another developer. By default, the application and its database run on our accounts; on request, on accounts in your name. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale). For the old software, read the original contract: without access to the source code, rewriting from the existing system is blocked. This is not legal advice."
         },
         {
           "q_fr": "Quand vaut-il mieux remplacer que réécrire ?",

@@ -19,9 +19,9 @@
   "seo": {
     "noindex": false,
     "serviceType": "Développement de MVP SaaS pour PME et fondateurs",
-    "priceRange": "12900-16900€",
+    "priceRange": "12900€",
     "priceMin": 12900,
-    "priceMax": 16900
+    "priceMax": 12900
   },
   "faq_fr": [
     {
@@ -30,7 +30,7 @@
     },
     {
       "q": "Combien coûte un MVP SaaS ?",
-      "a": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois."
+      "a": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, sur devis. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois."
     },
     {
       "q": "Quelle différence entre un MVP SaaS et un outil interne ?",
@@ -38,7 +38,7 @@
     },
     {
       "q": "Combien de temps faut-il pour sortir une v0 ?",
-      "a": "Le délai se fixe au cadrage, quand le parcours à construire est arrêté ; nous n'en annonçons pas avant. Ensuite, il dépend surtout de la rapidité de vos décisions."
+      "a": "Le délai est écrit dans votre devis, une fois le parcours à construire arrêté ; nous n'en annonçons pas avant. Ensuite, il dépend surtout de la rapidité de vos décisions."
     },
     {
       "q": "L'IA accélère le développement : le produit reste-t-il solide ?",
@@ -50,7 +50,7 @@
     },
     {
       "q": "À qui appartient le code, et où est-il hébergé ?",
-      "a": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'application sans nous : vous pouvez recruter une équipe technique ou changer de prestataire sans repartir de zéro. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
+      "a": "Le code vous est remis avec sa documentation : vous pouvez le modifier, recruter une équipe technique ou le confier à un autre prestataire sans repartir de zéro. Par défaut, le produit et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente)."
     }
   ],
   "faq_en": [
@@ -60,7 +60,7 @@
     },
     {
       "q": "How much does a SaaS MVP cost?",
-      "a": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose the journey to build. An iOS and Android mobile app costs €{{prix.web.app.mobile.en}} excl. VAT. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
+      "a": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose the journey to build. An iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, on quote. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
     },
     {
       "q": "What is the difference between a SaaS MVP and an internal tool?",
@@ -68,7 +68,7 @@
     },
     {
       "q": "How long does it take to ship a v0?",
-      "a": "It depends on the scope and on how available the decision-maker is. Scoping fixes the journey to build, and the time estimate comes at the end of it. We do not announce a lead time before."
+      "a": "It depends on the scope and on how available the decision-maker is. Once the journey to build is settled, the lead time is written in your quote. We do not announce one before."
     },
     {
       "q": "AI speeds up development: does the product stay solid?",
@@ -80,7 +80,7 @@
     },
     {
       "q": "Who owns the code, and where is it hosted?",
-      "a": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the application over without us: you can hire a technical team or change provider without starting over. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
+      "a": "The code is handed over with its documentation: you can change it, hire a technical team or give it to another provider without starting over. By default, the product and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
     }
   ],
   "sections": [
@@ -142,9 +142,9 @@
           "emphasis": true
         },
         {
-          "value": "{{prix.web.app.mobile}} € HT",
-          "label_fr": "pour une application mobile iOS et Android",
-          "label_en": "for an iOS and Android mobile app",
+          "value": "Dès {{prix.web.app.mobile}} € HT",
+          "label_fr": "sur devis, pour une application mobile iOS et Android",
+          "label_en": "on quote, for an iOS and Android mobile app",
           "emphasis": false
         },
         {
@@ -154,9 +154,9 @@
           "emphasis": false
         },
         {
-          "value": "À votre nom",
-          "label_fr": "code, base de données et hébergement remis",
-          "label_en": "code, database and hosting handed over",
+          "value": "Transférable",
+          "label_fr": "le code vous est remis : vous pouvez le modifier ou le confier à quelqu'un d'autre",
+          "label_en": "the code is handed over: you can change it or give it to someone else",
           "emphasis": false
         }
       ]
@@ -212,8 +212,8 @@
           "label_en": "Log and backups"
         },
         {
-          "label_fr": "Hébergé chez vous",
-          "label_en": "Hosted on your side"
+          "label_fr": "Hébergement en Europe possible",
+          "label_en": "Hosting in Europe available"
         }
       ]
     },
@@ -230,7 +230,7 @@
         }
       ],
       "html_fr": "<h2>Ce que contient la v0, et ce qu'elle laisse de côté</h2>\n<p>La v0 tient en un parcours : un visiteur s'inscrit, accomplit la tâche pour laquelle il vient, puis paie. Tout le reste attend une preuve d'usage : tableau d'administration étendu, notifications, import en masse, application mobile, rôles supplémentaires. Chaque fonction écartée entre dans une liste, avec le critère qui déclenchera sa construction. Si l'outil ne doit servir qu'à votre équipe, ce n'est pas un MVP : voyez le <a href=\"/services/applications-internes\">logiciel sur mesure interne</a>.</p>\n<h2>Ce que nous posons dès le départ</h2>\n<p>Trois choses se rajoutent mal après coup : la séparation des comptes entre clients, l'authentification et le paiement. Nous les posons dès la première version. Le reste se choisit au cadrage : e-mails, connexions à vos outils par API ou MCP, une fonction IA là où elle porte la valeur du produit.</p>\n<h2>Avec quelle technologie</h2>\n<p><a href=\"/cas-clients/waimia-os\">Waimia OS</a>, projet interne du studio, tourne sur Next.js et PostgreSQL. Pour un client, nous choisissons la technique selon ce que son équipe, ou un futur développeur, saura reprendre.</p>\n<h2>Ce qu'un MVP ne garantit pas</h2>\n<p>Un produit vendable ne se vend pas tout seul. Il lui faut un canal pour trouver ses premiers clients, et c'est l'affaire du <a href=\"/services/systeme-acquisition\">système d'acquisition</a>. Le MVP donne l'objet à vendre et la mesure de ce qui se passe. Je déconseille de signer avec qui vous promet un chiffre d'affaires ou un nombre d'inscrits avant le premier client.</p>",
-      "html_en": "<h2>What the v0 contains, and what it leaves out</h2>\n<p>The v0 fits in one journey: a visitor signs up, does the task they came for, then pays. Everything else waits for proof of use: extended admin panel, notifications, bulk import, mobile app, extra roles. They go on a list, with the criterion that triggers building each one.</p>\n<h2>What goes in from the start</h2>\n<p>Three things cannot be added cleanly afterwards: separation of accounts between customers, authentication and payment. They go in with the first version. The rest is chosen during scoping: emails, connections to your tools through API or MCP, an AI feature where it carries the value of the product.</p>\n<h2>With which technology</h2>\n<p><a href=\"/cas-clients/waimia-os\">Waimia OS</a>, an internal studio project, runs on Next.js and PostgreSQL. For a client, the stack is chosen according to what their team, or a future developer, can take over: the code, the database and the hosting are in your name.</p>\n<h2>What an MVP does not guarantee</h2>\n<p>A sellable product does not sell itself. It needs a channel to find its first customers, which is an acquisition matter: see the <a href=\"/services/systeme-acquisition\">acquisition system</a>. The MVP provides the thing to sell and the measurement of what happens. It promises neither revenue nor a number of sign-ups.</p>"
+      "html_en": "<h2>What the v0 contains, and what it leaves out</h2>\n<p>The v0 fits in one journey: a visitor signs up, does the task they came for, then pays. Everything else waits for proof of use: extended admin panel, notifications, bulk import, mobile app, extra roles. They go on a list, with the criterion that triggers building each one.</p>\n<h2>What goes in from the start</h2>\n<p>Three things cannot be added cleanly afterwards: separation of accounts between customers, authentication and payment. They go in with the first version. The rest is chosen during scoping: emails, connections to your tools through API or MCP, an AI feature where it carries the value of the product.</p>\n<h2>With which technology</h2>\n<p><a href=\"/cas-clients/waimia-os\">Waimia OS</a>, an internal studio project, runs on Next.js and PostgreSQL. For a client, the stack is chosen according to what their team, or a future developer, can take over.</p>\n<h2>What an MVP does not guarantee</h2>\n<p>A sellable product does not sell itself. It needs a channel to find its first customers, which is an acquisition matter: see the <a href=\"/services/systeme-acquisition\">acquisition system</a>. The MVP provides the thing to sell and the measurement of what happens. It promises neither revenue nor a number of sign-ups.</p>"
     },
     {
       "type": "method-stepline",
@@ -288,7 +288,7 @@
       "title_fr": "Ce que vous récupérez",
       "title_en": "What you get",
       "lead_fr": "Un autre développeur peut reprendre le produit sans repartir de zéro.",
-      "lead_en": "You keep the code, the database and the hosting. Another developer can take over.",
+      "lead_en": "Another developer can take the product over without starting from scratch.",
       "items": [
         {
           "title_fr": "Le cadrage du produit",
@@ -333,8 +333,8 @@
         {
           "title_fr": "Code, base et hébergement",
           "title_en": "Code, database and hosting",
-          "body_fr": "Dépôt à votre nom, base de données et hébergement sur vos comptes, documentation de reprise.",
-          "body_en": "Repository in your name, database and hosting on your accounts, handover documentation.",
+          "body_fr": "Le code et sa documentation de reprise vous sont remis. Le produit et sa base tournent sur nos comptes, ou sur les vôtres si vous le demandez.",
+          "body_en": "The code and its handover documentation are delivered to you. The product and its database run on our accounts, or on yours if you ask.",
           "format_fr": "CODE",
           "format_en": "CODE"
         }
@@ -424,8 +424,8 @@
       "kicker_en": "§ The range",
       "h2_fr": "Combien coûte un MVP SaaS",
       "h2_en": "How much does a SaaS MVP cost",
-      "lede_fr": "Mise en place à prix fixe, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours de la v0. Ensuite, le produit peut se construire et s'exploiter en abonnement.",
-      "lede_en": "Setup at a fixed price, with no quote: the free 45-minute audit by video call is enough to choose the v0 journey. After that, the product can be built and run by subscription.",
+      "lede_fr": "Le MVP web ou SaaS a un prix fixe, sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours de la v0. L'application mobile se chiffre sur devis. Ensuite, le produit peut se construire et s'exploiter en abonnement.",
+      "lede_en": "The web or SaaS MVP has a fixed price, with no quote: the free 45-minute audit by video call is enough to choose the v0 journey. The mobile app is priced on quote. After that, the product can be built and run by subscription.",
       "tiers": [
         {
           "name_fr": "MVP web ou SaaS",
@@ -437,13 +437,13 @@
             "Un parcours vendable, celui qui suffit à vendre",
             "Inscription, authentification et paiement en ligne",
             "Comptes séparés, mesure d'usage dès le premier utilisateur",
-            "Code documenté, livré et hébergé chez vous"
+            "Code documenté et remis, que vous pouvez confier à quelqu'un d'autre"
           ],
           "features_en": [
             "One sellable journey, the one that is enough to sell",
             "Sign-up, authentication and payment online",
             "Separate accounts, usage measurement from the first user",
-            "Documented code, delivered and hosted on your side"
+            "Documented code handed over, which you can give to someone else"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -457,17 +457,17 @@
           "name_fr": "Application mobile",
           "name_en": "Mobile app",
           "price": "{{prix.web.app.mobile}} €",
-          "period_fr": "prix fixe · HT",
-          "period_en": "fixed price · excl. VAT",
+          "period_fr": "à partir de, sur devis · HT",
+          "period_en": "from, on quote · excl. VAT",
           "features_fr": [
             "Application iOS et Android",
             "Le parcours vendable de la v0, sur mobile",
-            "Code remis, à votre nom"
+            "Code remis, modifiable et transférable"
           ],
           "features_en": [
             "iOS and Android app",
             "The v0's sellable journey, on mobile",
-            "Code handed over, in your name"
+            "Code handed over, editable and transferable"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -485,12 +485,12 @@
           "features_fr": [
             "Le produit construit en abonnement",
             "Les fonctions s'ajoutent quand l'usage mesuré les justifie",
-            "Code, base et hébergement chez vous"
+            "Code remis, modifiable et transférable"
           ],
           "features_en": [
             "The product built by subscription",
             "Features are added when measured usage justifies them",
-            "Code, database and hosting on your side"
+            "Code handed over, editable and transferable"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -507,11 +507,11 @@
           "period_en": "per month · excl. VAT",
           "features_fr": [
             "Le produit exploité en abonnement, une fois construit",
-            "Code, base et hébergement chez vous : aucune captivité"
+            "Comptes ouverts à votre nom si vous le demandez : aucune captivité"
           ],
           "features_en": [
             "The product run by subscription, once built",
-            "Code, database and hosting on your side: no lock-in"
+            "Accounts opened in your name if you ask: no lock-in"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -521,8 +521,8 @@
           }
         }
       ],
-      "footnote_fr": "Le périmètre de la v0 se fixe au cadrage, et vous validez avant que nous construisions. Après la v0, les évolutions passent par l'abonnement SaaS ou par le développement en abonnement : Standard à {{prix.web.dev.standard}} € HT par mois, Pro à {{prix.web.dev.pro}} € HT (deux chantiers en parallèle, applications mobile et SaaS). Pas d'abonnement caché : le code, la base et l'hébergement sont à votre nom.",
-      "footnote_en": "The v0 scope is set at scoping and you approve before anything is built. After the v0, changes go through the SaaS subscription or the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, Pro at €{{prix.web.dev.pro.en}} (two projects in parallel, mobile apps and SaaS). No hidden subscription: the code, the database and the hosting are in your name."
+      "footnote_fr": "Le périmètre de la v0 se fixe au cadrage, et vous validez avant que nous construisions. Après la v0, les évolutions passent par l'abonnement SaaS ou par le développement en abonnement : Standard à {{prix.web.dev.standard}} € HT par mois, Pro à {{prix.web.dev.pro}} € HT (deux chantiers en parallèle, applications mobile et SaaS). Pas d'abonnement caché : le code vous est remis.",
+      "footnote_en": "The v0 scope is set at scoping and you approve before anything is built. After the v0, changes go through the SaaS subscription or the development subscription: Standard at €{{prix.web.dev.standard.en}} excl. VAT a month, Pro at €{{prix.web.dev.pro.en}} (two projects in parallel, mobile apps and SaaS). No hidden subscription: the code is handed over to you."
     },
     {
       "type": "eeat-panel",
@@ -546,8 +546,8 @@
         {
           "q_fr": "Combien coûte un MVP SaaS ?",
           "q_en": "How much does a SaaS MVP cost?",
-          "a_fr": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android coûte {{prix.web.app.mobile}} € HT. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois.",
-          "a_en": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose the journey to build. An iOS and Android mobile app costs €{{prix.web.app.mobile.en}} excl. VAT. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
+          "a_fr": "Un MVP web ou SaaS coûte {{prix.web.app.mvp}} € HT, à prix fixe et sans devis : l'audit gratuit de 45 minutes en visio sert à choisir le parcours à construire. Une application mobile iOS et Android démarre à {{prix.web.app.mobile}} € HT, sur devis. Pour construire puis exploiter le produit en abonnement : Build à {{prix.web.saas.build}} € HT par mois (6 mois minimum), puis Manage à {{prix.web.saas.manage}} € HT par mois.",
+          "a_en": "A web or SaaS MVP costs €{{prix.web.app.mvp.en}} excl. VAT, at a fixed price with no quote: the free 45-minute audit by video call is enough to choose the journey to build. An iOS and Android mobile app starts at €{{prix.web.app.mobile.en}} excl. VAT, on quote. To build and then run the product by subscription: Build at €{{prix.web.saas.build.en}} excl. VAT a month (6 months minimum), then Manage at €{{prix.web.saas.manage.en}} a month."
         },
         {
           "q_fr": "Quelle différence entre un MVP SaaS et un outil interne ?",
@@ -558,8 +558,8 @@
         {
           "q_fr": "Combien de temps faut-il pour sortir une v0 ?",
           "q_en": "How long does it take to ship a v0?",
-          "a_fr": "Le délai se fixe au cadrage, quand le parcours à construire est arrêté ; nous n'en annonçons pas avant. Ensuite, il dépend surtout de la rapidité de vos décisions.",
-          "a_en": "It depends on the scope and on how available the decision-maker is. Scoping fixes the journey to build, and the time estimate comes at the end of it. We do not announce a lead time before."
+          "a_fr": "Le délai est écrit dans votre devis, une fois le parcours à construire arrêté ; nous n'en annonçons pas avant. Ensuite, il dépend surtout de la rapidité de vos décisions.",
+          "a_en": "It depends on the scope and on how available the decision-maker is. Once the journey to build is settled, the lead time is written in your quote. We do not announce one before."
         },
         {
           "q_fr": "L'IA accélère le développement : le produit reste-t-il solide ?",
@@ -576,8 +576,8 @@
         {
           "q_fr": "À qui appartient le code, et où est-il hébergé ?",
           "q_en": "Who owns the code, and where is it hosted?",
-          "a_fr": "Le code est dans un dépôt à votre nom, avec sa documentation ; l'hébergement et la base de données sont sur vos comptes. Un autre développeur peut reprendre l'application sans nous : vous pouvez recruter une équipe technique ou changer de prestataire sans repartir de zéro. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
-          "a_en": "The code is in a repository in your name, with its documentation; hosting and database are on your accounts. Another developer can take the application over without us: you can hire a technical team or change provider without starting over. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
+          "a_fr": "Le code vous est remis avec sa documentation : vous pouvez le modifier, recruter une équipe technique ou le confier à un autre prestataire sans repartir de zéro. Par défaut, le produit et sa base de données tournent sur nos comptes, en Europe si vous le demandez. Vous préférez des comptes à votre nom ? Nous les gérons au même prix et nous en restons responsables. Après paiement complet, vous avez les droits d'utilisation du code écrit pour vous ; nos composants réutilisables restent les nôtres (article 9 de nos conditions générales de vente).",
+          "a_en": "The code is handed over with its documentation: you can change it, hire a technical team or give it to another provider without starting over. By default, the product and its database run on our accounts, in Europe if you ask for it. Prefer accounts in your name? We manage them at the same price and we remain responsible for them. After full payment, you hold the rights to use the code written for you; our reusable components remain ours (article 9 of our terms of sale)."
         }
       ]
     },

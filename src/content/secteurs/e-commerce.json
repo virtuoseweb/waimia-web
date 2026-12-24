@@ -74,11 +74,11 @@
   "faq_fr": [
     {
       "q": "Un agent IA peut-il répondre seul à mes clients ?",
-      "a": "Pas au départ. Sur le projet Brow.X, en cours, l'agent préparera chaque réponse et une personne la validera avant l'envoi ; les exceptions remonteront à l'équipe. Le périmètre s'élargit quand les réponses sont justes. Réclamations, remboursements et gestes commerciaux restent humains."
+      "a": "Pas au départ. Chez Brow.X, où il est en test, l'agent prépare chaque réponse et une personne la valide avant l'envoi ; les exceptions remontent à l'équipe. Le périmètre s'élargit quand les réponses sont justes. Réclamations, remboursements et gestes commerciaux restent humains."
     },
     {
       "q": "Combien coûte un agent IA de service client pour une boutique en ligne ?",
-      "a": "Comptez {{prix.sprint}} € HT pour le sprint de cadrage : 10 heures, un prototype éprouvé sur vos messages. L'audit qui le précède est gratuit. L'agent en production relève du pilote, dès {{prix.pilote}} € HT, et la suite se facture {{prix.horaire}} € HT de l'heure."
+      "a": "L'audit est gratuit. L'agent en production relève du pilote, dès {{prix.pilote}} € HT, et les évolutions après la livraison se facturent {{prix.horaire}} € HT de l'heure. Si le périmètre reste flou, comptez d'abord {{prix.sprint}} € HT pour un sprint de cadrage : 10 heures, un prototype éprouvé sur vos messages."
     },
     {
       "q": "Faut-il changer de plateforme e-commerce ?",
@@ -116,11 +116,11 @@
   "faq_en": [
     {
       "q": "Can an AI agent answer my customers on its own?",
-      "a": "Not at first. On the Brow.X project, still in progress, every answer the agent prepares will be approved by a person before it is sent, and exceptions will be escalated. The scope only widens once answers are right. Complaints, refunds and goodwill gestures stay human."
+      "a": "Not at first. At Brow.X, where it is in testing, the agent prepares every answer and a person approves it before it is sent; exceptions are escalated to the team. The scope only widens once answers are right. Complaints, refunds and goodwill gestures stay human."
     },
     {
       "q": "How much does a customer service AI agent cost for an online shop?",
-      "a": "The 45-minute audit is free. The scoping sprint is {{prix.sprint.en}} € ex VAT for 10 hours and delivers a prototype tested on your messages. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT. What follows is billed at {{prix.horaire}} € ex VAT per hour. You keep the workflows, the access and the data."
+      "a": "The 45-minute audit is free. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT first delivers a prototype tested on your messages. Changes after delivery are billed at {{prix.horaire}} € ex VAT an hour. You keep the workflows, the access and the data."
     },
     {
       "q": "Do I need to change e-commerce platform?",
@@ -202,15 +202,15 @@
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
-      "html_fr": "<h2>Agence IA pour l'e-commerce : deux projets</h2>\n<p><a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> vend en ligne depuis Montpellier, sur Shopify. Une demande de SAV oblige à croiser Gmail, Shopify, le portail logistique et le suivi du transporteur : nous construisons l'agent qui prépare la réponse, sur Claude Managed Agents. La première version ne traite que les demandes rattachées à un numéro de commande. Le projet est en cours.</p>\n<p><a href=\"/cas-clients/balzeo\">Balzeo</a>, marque de gourdes écoresponsables, est notre cas côté site. Migration en huit semaines d'un headless CMS vers <a href=\"/services/wordpress\">WordPress et WooCommerce</a> : chargement mobile de 5,2 à 2,4 secondes, maintenance de 500 à 80 euros par mois. Le volet IA se limite à un fichier llms.txt et à une optimisation SEO et GEO.</p>",
-      "html_en": "<h2>AI agency for e-commerce: two projects</h2>\n<p><a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> sells online from Montpellier, on a Shopify shop. Waimia is building a customer service agent on Claude Managed Agents, connected to Gmail, Shopify, the logistics portal and the carriers. It prepares the answer, a person approves it before sending. The first version only handles requests tied to an order number. The project is in progress: nothing is announced as delivered, and no impact figure is published.</p>\n<p><a href=\"/cas-clients/balzeo\">Balzeo</a>, an eco-responsible water bottle brand, migrated to <a href=\"/services/wordpress\">WordPress and WooCommerce</a> in eight weeks. Site strand, built by VirtuoseWeb: mobile load time from 5.2 to 2.4 seconds, maintenance from 500 to 80 euros a month. AI strand: an llms.txt file and SEO and GEO optimisation, with no published measurement. No agent acts on this shop.</p>"
+      "html_fr": "<h2>Agence IA pour l'e-commerce : deux projets</h2>\n<p><a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> vend en ligne depuis Montpellier, sur Shopify. Une demande de SAV oblige à croiser Gmail, Shopify, le portail logistique et le suivi du transporteur : l'agent que nous avons construit sur Claude Managed Agents prépare la réponse. La première version ne traite que les demandes rattachées à un numéro de commande. Elle est en test, en conditions réelles.</p>\n<p><a href=\"/cas-clients/balzeo\">Balzeo</a>, marque de gourdes écoresponsables, est notre cas côté site. Migration en huit semaines d'un headless CMS vers <a href=\"/services/wordpress\">WordPress et WooCommerce</a> : chargement mobile de 5,2 à 2,4 secondes, maintenance de 500 à 80 euros par mois. Le volet IA se limite à un fichier llms.txt et à une optimisation SEO et GEO.</p>",
+      "html_en": "<h2>AI agency for e-commerce: two projects</h2>\n<p><a href=\"/cas-clients/brow-x-professionnel\">Brow.X Professionnel</a> sells online from Montpellier, on a Shopify shop. Waimia built a customer service agent on Claude Managed Agents, connected to Gmail, Shopify, the logistics portal and the carriers. It prepares the answer, a person approves it before sending. The first version only handles requests tied to an order number. It is in testing, under real conditions, and no impact figure is published.</p>\n<p><a href=\"/cas-clients/balzeo\">Balzeo</a>, an eco-responsible water bottle brand, migrated to <a href=\"/services/wordpress\">WordPress and WooCommerce</a> in eight weeks. Site strand, built by VirtuoseWeb: mobile load time from 5.2 to 2.4 seconds, maintenance from 500 to 80 euros a month. AI strand: an llms.txt file and SEO and GEO optimisation, with no published measurement. No agent acts on this shop.</p>"
     },
     {
       "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "prose",
       "html_fr": "<h2>Par où commencer</h2>\n<p>Par l'<a href=\"/audit-ia-pme\">audit IA gratuit</a>. Nous suivons une commande de la boutique au colis, puis une question client de la boîte mail à la réponse, et vous savez où le temps se perd. Les prix sont sur la page des <a href=\"/tarifs\">tarifs</a>. Avant l'audit, le <a href=\"/ressources/outils/calculateur-roi-ia\">calculateur ROI</a> donne un ordre de grandeur sur le temps perdu en ressaisies.</p>",
-      "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>, 45 minutes: the path of an order and of a customer question. The scoping sprint, {{prix.sprint.en}} € ex VAT for 10 hours, delivers a tested prototype. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, as on the <a href=\"/tarifs\">pricing</a> page.</p>"
+      "html_en": "<h2>Where to start</h2>\n<p>With the <a href=\"/audit-ia-pme\">free AI audit</a>, 45 minutes: the path of an order and of a customer question. If the scope is still unclear, a 10-hour scoping sprint at {{prix.sprint.en}} € ex VAT delivers a tested prototype. Going into production is part of the pilot, from {{prix.pilote.en}} € ex VAT, as on the <a href=\"/tarifs\">pricing</a> page.</p>"
     }
   ],
   "methodSteps": [
@@ -218,37 +218,29 @@
       "num": "01",
       "label_fr": "Audit gratuit de 45 minutes",
       "label_en": "Free 45-minute audit",
-      "body_fr": "Nous suivons le trajet d'une commande, puis celui d'une question client, chez vous. À la sortie : une cartographie écrite et un ou deux chantiers classés.",
-      "body_en": "We follow the path of an order and of a customer question in your shop. You leave with a written task map and one or two ranked projects.",
-      "meta_fr": "Semaine 0",
-      "meta_en": "Week 0"
+      "body_fr": "Nous suivons le trajet d'une commande, puis celui d'une question client, chez vous. Vous recevez sous trois jours ouvrés une cartographie écrite et un ou deux chantiers classés.",
+      "body_en": "We follow the path of an order and of a customer question in your shop. Within three business days, you receive a written task map and one or two ranked projects."
     },
     {
       "num": "02",
-      "label_fr": "Sprint de cadrage : un prototype testé",
-      "label_en": "Scoping sprint: a tested prototype",
+      "label_fr": "Sprint de cadrage, facultatif : un prototype testé",
+      "label_en": "Optional scoping sprint: a tested prototype",
       "body_fr": "Dix heures sur le premier chantier, flux de commande ou demandes liées à une commande, avec vos vrais messages comme banc d'essai. À la sortie : un prototype éprouvé et un plan.",
-      "body_en": "Ten hours to scope the first project (the order flow or order-related requests) and test it on your real messages. You leave with a tested prototype and a plan, not yet with a system in production.",
-      "meta_fr": "Semaines 1 et 2",
-      "meta_en": "Weeks 1 and 2"
+      "body_en": "Ten hours to scope the first project (the order flow or order-related requests) and test it on your real messages. You leave with a tested prototype and a plan, not yet with a system in production."
     },
     {
       "num": "03",
       "label_fr": "Pilote : l'agent de service client en production",
       "label_en": "Pilot: the customer service agent in production",
-      "body_fr": "L'agent est branché à votre messagerie, à votre boutique et à votre suivi de colis, avec un périmètre étroit au départ. Il s'élargit question par question, à mesure que les réponses se révèlent justes.",
-      "body_en": "Wired to your mailbox, your shop and your parcel tracking, limited at first to requests tied to an order. Every answer is approved before it is sent; the scope widens question by question. The pilot starts from {{prix.pilote.en}} € ex VAT.",
-      "meta_fr": "Semaines 3 à 6",
-      "meta_en": "Weeks 3 to 6"
+      "body_fr": "L'agent est branché à votre messagerie, à votre boutique et à votre suivi de colis, avec un périmètre étroit au départ. Il s'élargit question par question, à mesure que les réponses se révèlent justes. Le délai est écrit dans votre devis.",
+      "body_en": "Wired to your mailbox, your shop and your parcel tracking, limited at first to requests tied to an order. Every answer is approved before it is sent; the scope widens question by question. The pilot starts from {{prix.pilote.en}} € ex VAT. The timeline is written in your quote."
     },
     {
       "num": "04",
       "label_fr": "Catalogue et suivi",
       "label_en": "Catalogue and tracking",
       "body_fr": "Les fiches se complètent depuis les données fournisseurs. Un tableau des flux tient les comptes : commandes passées, erreurs, messages traités.",
-      "body_en": "Pages completed from supplier data, reviewed before publishing, and a flow dashboard: orders passed, errors, messages handled.",
-      "meta_fr": "Ensuite",
-      "meta_en": "Then"
+      "body_en": "Pages completed from supplier data, reviewed before publishing, and a flow dashboard: orders passed, errors, messages handled."
     }
   ],
   "offer_sections": [
@@ -278,26 +270,26 @@
       "kicker_en": "§ From prototype to production",
       "h2_fr": "Prix de l'IA et de l'automatisation pour une boutique en ligne",
       "h2_en": "Price of AI and automation for an online shop",
-      "lede_fr": "Un sprint à prix fixe pour éprouver l'agent ou le flux sur vos messages ; le pilote ne s'engage qu'ensuite.",
-      "lede_en": "We start with a fixed-price scoping sprint: it delivers a prototype tested on your orders and messages. Going into production is part of the pilot. You keep everything.",
+      "lede_fr": "Le pilote met l'agent ou le flux en production. Si le périmètre reste flou, un sprint à prix fixe l'éprouve d'abord sur vos messages.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint first delivers a prototype tested on your orders and messages. Going into production is part of the pilot. You keep everything.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Cadrage du premier chantier : flux de commande ou demandes liées à une commande",
             "Un prototype testé sur vos vrais messages",
             "Branché sur votre plateforme actuelle, sans migration",
-            "Un plan et un temps estimé pour la mise en production"
+            "Un plan qui chiffre la mise en production"
           ],
           "features_en": [
             "Scoping of the first project: order flow or order-related requests",
             "A prototype tested on your real messages",
             "Wired to your current platform, no migration",
-            "A plan and an estimated time for going into production"
+            "A plan that prices going into production"
           ],
           "cta": {
             "label_fr": "Réserver l'audit gratuit →",
@@ -316,18 +308,18 @@
           "features_fr": [
             "Agent de service client ou flux de commande en production",
             "Validation humaine avant l'envoi, journal des actions",
-            "Ensuite {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
+            "Évolutions après la livraison : {{prix.horaire}} € HT de l'heure, sans abonnement imposé",
             "Vous gardez les workflows, les accès et les données"
           ],
           "features_en": [
             "Customer service agent or order flow in production",
             "Human approval before sending, action log",
-            "Then {{prix.horaire}} € ex VAT per hour, no forced subscription",
+            "Changes after delivery: {{prix.horaire}} € ex VAT an hour, no forced subscription",
             "You keep the workflows, the access and the data"
           ],
           "cta": {
-            "label_fr": "Cadrer la suite →",
-            "label_en": "Scope what follows →",
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=automatisations&intent=suite",
             "variant": "ghost"
           }

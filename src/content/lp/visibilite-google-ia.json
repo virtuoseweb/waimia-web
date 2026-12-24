@@ -45,8 +45,8 @@
       "metrics": [
         {
           "value": "10 h",
-          "label_fr": "sprint de cadrage à prix fixe, suite sur devis",
-          "label_en": "10-h scoping sprint · next steps on quote",
+          "label_fr": "sprint de cadrage facultatif, projet sur devis",
+          "label_en": "optional 10-h scoping sprint · project on quote",
           "emphasis": true
         },
         {
@@ -364,8 +364,8 @@
           "sector_en": "Local media",
           "duration": "6 sem.",
           "stack": "Contenu · SEO local",
-          "impact_fr": "Site créé de zéro avec du SEO local : plus de 40 articles, plus de 150 membres, plus de 35 abonnés payants et un top 10 sur « histoire montpellier » trois mois après le lancement.",
-          "impact_en": "AI-assisted content and local SEO: 40 articles, 150 members, 35 paying subscribers and a top-10 local Google ranking in 3 months. The articles are picked up as a source by the AIs.",
+          "impact_fr": "Site créé de zéro avec du SEO local : plus de 150 membres et plus de 35 abonnés payants trois mois après le lancement (WooCommerce Analytics, relevé en 2026).",
+          "impact_en": "Site built from scratch with local SEO: over 150 members and over 35 paying subscribers three months after launch (WooCommerce Analytics, measured in 2026).",
           "href": "/cas-clients/les-carnets-de-montpellier",
           "media_src": "/images/illustrations/ds/woman-and-people-paper.webp",
           "media_alt_fr": "Une communauté qui se rassemble autour d'un média local et de ses abonnés.",
@@ -395,15 +395,15 @@
       "kicker_en": "§ Two ways to engage",
       "h2_fr": "Deux façons de reprendre votre <i class=\"acc\">visibilité</i>.",
       "h2_en": "Two ways to reclaim your <i class=\"acc\">visibility</i>.",
-      "lede_fr": "Nous démarrons par un sprint de cadrage à prix fixe : un audit de visibilité et les premières pages mises au format citable. La suite se chiffre avec vous, vous validez, puis nous avançons par sprints.",
-      "lede_en": "We start with a fixed-price scoping sprint: a visibility audit and the first pages put into citable format. What follows is quoted: we estimate the time needed together, validate it, then run it in sprints within the growth retainer frame. You keep the tagged pages and the measurement protocol.",
+      "lede_fr": "Si le périmètre reste flou, un sprint de cadrage à prix fixe l'écrit : un audit de visibilité et les premières pages mises au format citable. Le projet se chiffre avec vous, vous validez, puis nous avançons par sprints.",
+      "lede_en": "If the scope is still unclear, a fixed-price scoping sprint writes it down: a visibility audit and the first pages put into citable format. The project is quoted: we work out the price with you, you approve it, then we work in sprints. You keep the tagged pages and the measurement protocol.",
       "tiers": [
         {
           "name_fr": "Sprint de cadrage",
           "name_en": "Scoping sprint",
           "price": "{{prix.sprint}} €",
-          "period_fr": "10 h · HT",
-          "period_en": "10 h · ex VAT",
+          "period_fr": "Facultatif · 10 h · HT",
+          "period_en": "Optional · 10 h · ex VAT",
           "features_fr": [
             "Audit de visibilité SEO et citabilité IA",
             "Mise au format citable des pages prioritaires",
@@ -425,33 +425,33 @@
           "featured": true
         },
         {
-          "name_fr": "Suite sur devis",
-          "name_en": "Next steps on quote",
+          "name_fr": "Projet sur devis",
+          "name_en": "Project on quote",
           "price": "Sur devis",
           "period_fr": "estimé avec vous · HT",
           "period_en": "estimated with you · ex VAT",
           "features_fr": [
-            "Temps nécessaire estimé ensemble, puis validé",
-            "Exécuté en sprints, à l'heure",
+            "Prix établi avec vous, puis validé avant de commencer",
+            "Réalisé par sprints, au prix du devis",
             "Balisage étendu, contenu en cadence, monitoring et mesure",
             "Vous gardez les pages et le protocole"
           ],
           "features_en": [
-            "Time estimated together then validated",
-            "Run in sprints, growth retainer frame",
+            "Price worked out with you, then approved before we start",
+            "Run in sprints, at the price on the quote",
             "Extended markup, content on cadence, monitoring and measurement",
             "You keep the pages and the protocol"
           ],
           "cta": {
             "label_fr": "Tester ma visibilité →",
-            "label_en": "Scope what follows →",
+            "label_en": "Book the free audit →",
             "href": "/contact?offer=audit-ia-pme&intent=audit",
             "variant": "ghost"
           }
         }
       ],
-      "footnote_fr": "La suite se facture {{prix.horaire}} € HT de l'heure, non dégressif, sur un temps estimé avec vous : balisage étendu, contenu en cadence, monitoring, mesure. Sans abonnement : à la fin, vous gardez les pages balisées et le protocole de mesure.",
-      "footnote_en": "The scoping sprint is fixed-price, {{prix.sprint.en}} € ex VAT for 10 hours: visibility audit, citable format on priority pages and base markup, with a deliverable that produces by the end. What follows is quoted: we estimate together the time extended markup, content on cadence, monitoring and measurement require, validate it, then run it in sprints within the growth retainer frame, at {{prix.horaire}} € an hour, non-degressive. No subscription: at the end, you keep the tagged pages and the measurement protocol, autonomous and transferable."
+      "footnote_fr": "Le projet est au prix du devis : balisage étendu, contenu en cadence, monitoring, mesure. Sans abonnement : à la fin, vous gardez les pages balisées et le protocole de mesure.",
+      "footnote_en": "The scoping sprint is optional and fixed-price, {{prix.sprint.en}} € ex VAT for 10 hours: visibility audit, citable format on priority pages and base markup, with a deliverable that produces by the end. The project is at the price on the quote: extended markup, content on cadence, monitoring and measurement. No subscription: at the end, you keep the tagged pages and the measurement protocol, autonomous and transferable."
     },
     {
       "type": "faq-accordion",
@@ -524,7 +524,7 @@
       "h2_fr": "Mesurez ce qui manque à votre visibilité <i class=\"acc\">maintenant</i>.",
       "h2_en": "Don't prepare your visibility after the shift. Measure what's missing <i class=\"acc\">now</i>.",
       "subtitle_fr": "Nous testons votre socle, vos contenus et votre marque sur Google et dans les IA, et nous repérons ce qui bloque. Vous repartez avec un ou deux chantiers classés. En face de vous, le fondateur, qui cadre et exécute lui-même.",
-      "subtitle_en": "45 minutes, free, no commitment: we test your base, content and brand on Google and in the AIs and spot what blocks you. You leave with one or two ranked projects. Across the table, one contact, the founder who scopes and executes himself, not a pool of subcontractors.",
+      "subtitle_en": "45 minutes, free, no commitment: we test your base, content and brand on Google and in the AIs and spot what blocks you. You leave with one or two ranked projects. Across the table, the founder, who scopes and executes himself.",
       "buttons": [
         {
           "label_fr": "Tester ma visibilité →",

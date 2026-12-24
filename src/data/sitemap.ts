@@ -56,7 +56,7 @@ export const MM_SOLUTIONS_NEW: MegaMenu = {
   href: '/services',
   lead: {
     en: 'AI development studio and process automation practice for SMEs: automations, AI agents, business applications, advisory and training.',
-    fr: "Studio de développement IA et cabinet d'automatisation des processus pour PME et ETI : automatisations, agents IA, applications métier, conseil et formation.",
+    fr: "Studio de développement IA et cabinet d'automatisation des processus pour TPE et PME : automatisations, agents IA, applications métier, conseil et formation.",
   },
   cols: [
     {
@@ -204,7 +204,6 @@ export const MM_CASES_NEW: MegaMenu = {
       items: [
         { href: '/cas-clients/brow-x-professionnel', label: { en: 'Brow.X Professionnel', fr: 'Brow.X Professionnel' } },
         { href: '/cas-clients/inbound-value', label: { en: 'Inbound Value', fr: 'Inbound Value' } },
-        { href: '/cas-clients/isabelle-diaz-naturopathe', label: { en: 'Isabelle Diaz, naturopath', fr: 'Isabelle Diaz, naturopathe' } },
         { href: '/cas-clients/les-carnets-de-montpellier', label: { en: 'Les Carnets de Montpellier', fr: 'Les Carnets de Montpellier' } },
         { href: '/cas-clients/amploi', label: { en: 'Amploi', fr: 'Amploi' } },
         { href: '/cas-clients/balzeo', label: { en: 'Balzeo', fr: 'Balzeo' } },
@@ -229,8 +228,8 @@ export const MM_TECH: MegaMenu = {
   label: { en: 'Pricing and method', fr: 'Tarifs et méthode' },
   href: '/tarifs',
   lead: {
-    en: 'Free audit, scoping sprint, pilot in production, custom rollout, ongoing support. Prices shown.',
-    fr: 'Audit gratuit, sprint de cadrage, pilote en production, déploiement sur mesure, accompagnement continu. Prix affichés.',
+    en: 'Free audit, optional scoping sprint, pilot in production, custom rollout, ongoing support. Prices shown.',
+    fr: 'Audit gratuit, sprint de cadrage facultatif, pilote en production, déploiement sur mesure, accompagnement continu. Prix affichés.',
   },
   cols: [
     {

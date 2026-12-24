@@ -58,7 +58,6 @@ export const REINFORCED_PAGES: ReadonlySet<string> = new Set([
   '/formations/automatisation',
   '/cas-usages/centraliser-donnees',
   '/cas-clients/amploi',
-  '/cas-clients/isabelle-diaz-naturopathe',
   '/cas-clients/les-carnets-de-montpellier',
   '/equipe/simon-beros',
   '/blog/forward-deployed-engineer',
@@ -303,7 +302,7 @@ const PAGES: Record<string, PageDef> = {
   '/ressources/comparatifs/mistral-vs-claude-pme': { label_fr: 'Mistral AI ou Claude pour une PME', label_en: 'Mistral AI or Claude for an SMB', kind: 'comparatif', topics: ['claude', 'conformite'] },
   '/ressources/comparatifs/chatgpt-claude-gemini-perplexity-pme': { label_fr: 'ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir', label_en: 'ChatGPT, Claude, Gemini or Perplexity: which AI to choose', kind: 'comparatif', topics: ['claude', 'conseil'] },
   '/ressources/comparatifs/claude-platform-vs-openai-platform': { label_fr: 'Claude Platform ou OpenAI Platform', label_en: 'Claude Platform or OpenAI Platform', kind: 'comparatif', topics: ['claude', 'agents'] },
-  '/cas-clients/isabelle-diaz-naturopathe': { label_fr: 'Cas client : Isabelle Diaz', label_en: 'Case: Isabelle Diaz', kind: 'cas-client', topics: ['agents', 'acquisition'] },
+  '/cas-clients/createca': { label_fr: 'Cas client : Createca', label_en: 'Case: Createca', kind: 'cas-client', topics: ['web', 'agents'] },
   '/ressources/comparatifs/claude-code-vs-codex-vs-vibe': { label_fr: 'Claude Code, Codex ou Mistral Vibe', label_en: 'Claude Code, Codex or Mistral Vibe', kind: 'comparatif', topics: ['claude', 'applications'] },
   '/ressources/comparatifs/claude-code-vs-cursor': { label_fr: 'Claude Code ou Cursor', label_en: 'Claude Code or Cursor', kind: 'comparatif', topics: ['claude', 'applications'] },
 
@@ -614,7 +613,7 @@ function buildGraph(root: string): Graph {
   // Un cas client ne lie pas un autre cas client depuis ce bloc : le gabarit pose déjà la
   // bande « Autres cas » juste au-dessus (sinon les deux blocs listent les mêmes pages).
   // Un cas client n'est jamais proposé depuis une page d'implantation : elle ne
-  // partage avec lui qu'un thème très large (`acquisition`), d'où un cas de naturopathe sur
+  // partage avec lui qu'un thème très large (`acquisition`), d'où un cas sans rapport sur
   // la page de Lille ou de Dijon. Mieux vaut ne rien proposer qu'un cas hors sujet.
   const allowed = (from: string, to: string) =>
     !(PAGES[from].kind === 'cas-client' && PAGES[to].kind === 'cas-client') &&
@@ -1149,9 +1148,9 @@ export const TUNNEL_SERVICE_CALL: Record<Topic, { fr: string; label_fr: string; 
     label_en: 'See our website approach',
   },
   applications: {
-    fr: "Quand un tableur fait tourner l'entreprise, la panne n'est qu'une question de temps. Nous construisons l'application qui le remplace, dans un dépôt à votre nom, avec sa documentation.",
+    fr: "Quand un tableur fait tourner l'entreprise, la panne n'est qu'une question de temps. Nous construisons l'application qui le remplace, et nous vous remettons le code avec sa documentation.",
     label_fr: 'Voir les applications internes',
-    en: 'When a spreadsheet runs the company, the failure is only a matter of time. We build the app that replaces it, in a repository in your name, with its documentation.',
+    en: 'When a spreadsheet runs the company, the failure is only a matter of time. We build the app that replaces it, and we hand over the code with its documentation.',
     label_en: 'See internal apps',
   },
   commercial: {
@@ -1351,7 +1350,8 @@ const SECTEUR_CASE: Record<string, string> = {
   'liberal-independant': '/cas-clients/les-carnets-de-montpellier',
   'services-b2b': '/cas-clients/amploi',
   'startup-logiciel': '/cas-clients/amploi',
-  therapeutes: '/cas-clients/isabelle-diaz-naturopathe',
+  // Createca : centre d'art-thérapie, le cas publié le plus proche du métier.
+  therapeutes: '/cas-clients/createca',
 };
 
 /**
