@@ -437,6 +437,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/ia-auto-hebergee-open-webui-pme': { label_fr: 'IA auto-hébergée avec Open WebUI : pour quelle PME', label_en: 'Self-hosted AI with Open WebUI: for which SMB', kind: 'article', topics: ['conformite', 'claude'] },
   '/blog/audit-site-internet-pme': { label_fr: 'Audit de site internet : la grille avant refonte', label_en: 'Website audit: the grid before a redesign', kind: 'article', topics: ['web'] },
   '/blog/formation-ia-generative-pme': { label_fr: 'Formation IA générative : le programme à exiger', label_en: 'Generative AI training: the programme to ask for', kind: 'article', topics: ['formation', 'conformite'] },
+  '/blog/impulsion-ia-2027-dialogue-social': { label_fr: 'Impulsion IA 2027 : ce que le plan change pour une PME', label_en: 'Impulsion IA 2027: what the plan means for an SME', kind: 'article', topics: ['formation', 'conformite'] },
   '/blog/formation-ia-rh-pme': { label_fr: 'Formation IA pour une équipe RH', label_en: 'AI training for HR teams', kind: 'article', topics: ['formation', 'conformite'] },
   '/blog/relance-factures-impayees-automatique-pme': { label_fr: 'Relancer les factures impayées automatiquement', label_en: 'Automate unpaid invoice reminders', kind: 'article', topics: ['automatisation', 'commercial'] },
   '/blog/saisie-automatique-factures-pme': { label_fr: 'Saisie automatique des factures : OCR, IA, contrôles', label_en: 'Automatic invoice entry: OCR, AI, checks', kind: 'article', topics: ['automatisation', 'agents'] },
