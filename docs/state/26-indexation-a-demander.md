@@ -2,7 +2,7 @@
 
 Refaite le 23/12/2026 sur l'inspection du même jour (`docs/seo/data/2026-W52/gsc-index.json`, commit `d0477ebd` : 359 adresses, 270 indexées, 89 hors index). Elle remplace la liste du 22/12, dont Google a relu seize adresses les 21 et 22/12. Lot L12 de `32-strategie.md`.
 
-**Le geste** (Simon, compte Search Console) : coller l'adresse dans « Inspection de l'URL », puis cliquer sur « Demander une indexation ». Dix adresses par jour, à commencer tout de suite. Au premier refus de Google, s'arrêter et reprendre le lendemain à la même ligne. Une adresse déjà demandée avec la liste du 22/12 se saute.
+**Le geste** (Simon, compte Search Console) : coller l'adresse dans « Inspection de l'URL », puis cliquer sur « Demander une indexation ». Dix adresses par jour, une fois le nouveau site en ligne, pas avant (Simon, 24/12/2026). Au premier refus de Google, s'arrêter et reprendre le lendemain à la même ligne. Une adresse déjà demandée avec la liste du 22/12 se saute.
 
 **Pourquoi à la main.** C'est le seul geste dont un essai montre l'effet ici. Au 18/10, 60 pages étaient dans le même état, hors index et sans date de lecture : 6 des 8 demandées le lendemain étaient indexées le 25/10, et aucune des 52 autres. Ajouter des liens internes n'en a fait entrer aucune sur 13 (15/11), et 80 des 89 pages hors index ont déjà trois pages qui les lient : il n'y a plus de lien à attendre avant de demander. Limites : huit pages, en octobre ; une page indexée n'est pas encore une page classée ; et Google revient aussi sans qu'on le lui demande. Les 21 et 22/12, il a lu 105 pages et en a indexé 20 de plus : 5 étaient dans la liste du 22/12, 15 n'y étaient pas. Aucune demande n'est consignée pour ces deux jours ; la cause n'est pas connue.
 
