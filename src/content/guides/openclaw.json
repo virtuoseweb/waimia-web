@@ -164,9 +164,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Recevoir le modèle de charte IA",
-        "label_en": "Get the AI policy template",
-        "href": "#charte-openclaw",
+        "label_fr": "Recevoir la grille de cadrage",
+        "label_en": "Get the scoping grid",
+        "href": "#grille-openclaw",
         "variant": "ghost"
       },
       "illustration": {
@@ -414,25 +414,11 @@
     },
     {
       "type": "lead-capture-band",
-      "lead_magnet": "charte-ia-entreprise",
+      "lead_magnet": "grille-cadrage-agent-ia",
       "background": "ink",
-      "anchor_id": "charte-openclaw",
-      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
-      "kicker_en": "§ AI policy · free PDF template",
-      "h2_fr": "Avant de brancher un agent sur vos messageries : écrivez les règles. Recevez le modèle de charte IA en PDF",
-      "h2_en": "Before plugging an agent into your messaging apps: write the rules. Get the AI policy template as a PDF",
-      "body_fr": "Un modèle de charte en neuf articles, à adapter : outils autorisés, données interdites, validation humaine. Vous recevez le PDF par e-mail.",
-      "body_en": "A nine-article policy template to adapt: approved tools, banned data, human approval. The PDF is sent by email only, as an attachment.",
-      "benefits_fr": [
-        "Le modèle complet en neuf articles, à compléter dans sa version Word avant de le faire signer",
-        "Les notes d'adaptation pour l'ajuster à votre entreprise",
-        "Envoyé par e-mail, sans inscription à une liste"
-      ],
-      "benefits_en": [
-        "The full template in nine articles, to complete in its Word version before you have it signed",
-        "Adaptation notes to fit it to your company",
-        "Sent by email, no mailing list"
-      ]
+      "anchor_id": "grille-openclaw",
+      "h2_fr": "Avant de brancher un agent sur vos messageries, écrivez ses droits : recevez la grille de cadrage",
+      "h2_en": "Before plugging an agent into your messaging apps, write its permissions: get the scoping grid"
     },
     {
       "type": "tech-when-dual",
@@ -602,11 +588,11 @@
         {
           "kicker_fr": "Outil",
           "kicker_en": "Tool",
-          "title_fr": "Modèle de charte IA",
-          "title_en": "AI policy template",
-          "lead_fr": "Outils autorisés, données interdites, validation humaine, en neuf articles.",
-          "lead_en": "Approved tools, banned data, human approval, in nine articles.",
-          "href": "/ressources/outils/charte-ia-entreprise"
+          "title_fr": "Grille de cadrage d'un premier agent IA",
+          "title_en": "First AI agent scoping grid",
+          "lead_fr": "La tâche, les données, les droits, les garde-fous et la mesure, à écrire avant l'essai.",
+          "lead_en": "Task, data, permissions, guardrails and measurement, to write before the trial.",
+          "href": "/ressources/outils/grille-cadrage-agent-ia"
         }
       ]
     },

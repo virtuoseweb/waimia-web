@@ -8,6 +8,7 @@
   "publishedAt": "2026-06-29T00:00:00.000Z",
   "updatedAt": "2026-12-23",
   "category": "claude",
+  "lead_magnet": "guide-achat-claude-pme",
   "tags": [
     "claude-vs-chatgpt",
     "comparatif-ia",
@@ -496,9 +497,10 @@
       "html_en": "<h2>Your team plan against personal accounts</h2>\n<p>Before comparing Claude and ChatGPT, ask what your teams already use on personal accounts: quotes, contracts and client files may go through them outside any company contract. This risk does not depend on the vendor.</p>\n<p>At Anthropic, the Free, Pro and Max plans fall under consumer terms: a training setting exists; if it is on, data may be kept de-identified for up to five years, otherwise thirty days. The rule also applies to Claude Code used from those accounts. On Team, Enterprise and the API, no training by default. On the OpenAI side, the commitment quoted above also covers business plans, not your employees' Free or Plus accounts.</p>\n<p>The practical conclusion does not depend on the vendor: open a team plan, end use on personal accounts, write down what is forbidden. Claude plan details, with buying traps, are in the guide <a href=\"/ressources/guides/claude-fonctionnalites-pme\">Claude features, plans and prices</a>. Next, Claude now decides by itself whether to answer or carry out a task: read <a href=\"/ressources/guides/claude-cowork\">what the Cowork merger changes</a> before opening shared folders.</p>\n<h2>What tips the balance towards Claude, at equal price</h2>\n<ul><li><a href=\"/ressources/guides/claude-skills\">Claude skills</a> and <a href=\"/ressources/guides/claude-plugins-entreprise\">plugins</a> the administrator rolls out to a whole team, so a quote or meeting notes are done the same way everywhere.</li><li><a href=\"/ressources/guides/claude-code-entreprise\">Claude Code</a> included in Team, if you have developers.</li><li>An MCP ecosystem born at Anthropic, useful if you plan to connect your business tools and then build agents on them.</li></ul>\n<p>The other way round, ChatGPT has the edge if you need storage in Europe without going through the API, or if your teams live in Slack or Microsoft Teams, where ChatGPT joins the conversation. If none of these points concerns you, keep the tool your teams already adopted.</p>\n<h2>And always-on agents?</h2>\n<p>Since autumn 2026, each of the two vendors offers an agent that works continuously: ChatGPT dots, open in France since 2 December 2026, and Claude Duet, which only offers a waitlist there for now. Choosing the assistant does not settle the choice of agent. The <a href=\"/ressources/comparatifs/claude-duet-vs-chatgpt-dots\">Claude Duet vs ChatGPT dots comparison</a> covers that question separately.</p>"
     },
     {
-      "type": "cta-form-inline",
+      "type": "lead-capture-band",
+      "lead_magnet": "guide-achat-claude-pme",
       "background": "paper",
-      "anchor": "guide-achat",
+      "anchor_id": "guide-achat",
       "kicker_fr": "§ Guide d'achat · PDF gratuit",
       "kicker_en": "§ Buyer's guide · free PDF",
       "h2_fr": "Vous penchez pour Claude ? Recevez le guide d'achat pour PME (PDF, 14 pages)",
@@ -506,10 +508,7 @@
       "body_fr": "Pour passer de la comparaison à la commande sans erreur : les offres Claude sur une page, une matrice de décision pour huit profils d'entreprise, trois budgets calculés pour 5, 15 et 40 personnes, douze pièges d'achat, les questions à poser avant de signer et quand passer par l'API, Bedrock ou Vertex. Le fichier arrive par e-mail, en pièce jointe.",
       "body_en": "To go from comparison to order without mistakes: Claude plans on one page, a decision matrix for eight company profiles, three budgets worked out for 5, 15 and 40 people, twelve buying traps, the questions to ask before signing and when to go through the API, Bedrock or Vertex. The file arrives by email, as an attachment.",
       "submit_label_fr": "Recevoir le guide d'achat →",
-      "submit_label_en": "Get the buyer's guide →",
-      "hint_fr": "Le PDF par e-mail. La lettre de Waimia seulement si vous cochez la case.",
-      "hint_en": "The PDF by email. The Waimia newsletter only if you tick the box.",
-      "lead_magnet": "guide-achat-claude-pme"
+      "submit_label_en": "Get the buyer's guide →"
     },
     {
       "type": "decision-list",

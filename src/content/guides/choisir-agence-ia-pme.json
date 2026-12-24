@@ -9,6 +9,7 @@
   "publishedAt": "2026-10-05",
   "updatedAt": "2026-12-07",
   "category": "claude",
+  "lead_magnet": "charte-ia-entreprise",
   "cluster": "claude",
   "tags": [
     "claude",
@@ -760,21 +761,18 @@
       "html_en": "<h2>Six warning signs to spot at the first meeting</h2>\n<p>None is proof. Two or three together are enough to slow down.</p>\n<ol>\n<li><strong>The figure before the diagnosis.</strong> \"30% time saved\" announced without looking at your tasks. A gain is measured from a starting point, not a brochure.</li>\n<li>The tool before the problem. They talk about the solution from the first minute and about your processes in the last. Everything is possible, nothing is advised against.</li>\n<li><strong>Access created on their side, with no written handback.</strong> Account, workspace or API key in the supplier's name, with no way to move them to yours. You pay, they own.</li>\n<li>A black box. A \"house agent\" whose instructions you cannot read and whose configuration you cannot export. With Claude, skills are folders of readable files: a deliverable you cannot read is not a deliverable.</li>\n<li><strong>Fog about data.</strong> \"GDPR compliant\" without saying which plan, which contract, where data is stored. According to Anthropic, Claude apps store data in the United States by default; European residency goes through third-party clouds such as AWS Bedrock or Google Vertex. I found no hosting in France announced for the Claude app: a supplier who promises it must prove it in writing.</li>\n<li>Open-ended billing with no dated deliverable. Hours flowing by, a monthly report, nothing you could show your partner.</li>\n</ol>\n<p>The <a href=\"/conformite-ia\">AI compliance framework</a> details what a serious supplier should be able to explain about GDPR and the AI Act.</p>"
     },
     {
-      "type": "cta-form-inline",
-      "background": "paper-2",
+      "type": "lead-capture-band",
       "lead_magnet": "charte-ia-entreprise",
+      "background": "paper-2",
+      "anchor_id": "recevoir-charte-ia",
       "kicker_fr": "§ Avant de signer avec qui que ce soit",
       "kicker_en": "§ Before signing with anyone",
       "h2_fr": "Fixez vos règles d'usage de l'IA avant qu'un prestataire touche vos données",
       "h2_en": "Set your AI usage rules before a supplier touches your data",
       "body_fr": "Recevez par e-mail le modèle de charte IA pour PME : un PDF de 5 pages en neuf articles (outils autorisés, données interdites, validation humaine, responsable à contacter). Joint en annexe d'un devis, il dit au prestataire ce qu'il a le droit de manipuler. Une version en ligne et un fichier Word existent sans e-mail sur la page de l'outil.",
       "body_en": "Get the AI policy template for SMBs by email: a 5-page PDF in nine articles (permitted tools, forbidden data, human review, who to contact). Attached to a quote, it tells the supplier what it may handle. An online version and a Word file are available without email on the tool page.",
-      "placeholder_fr": "votre@entreprise.fr",
-      "placeholder_en": "you@company.com",
       "submit_label_fr": "Recevoir la charte (PDF) →",
-      "submit_label_en": "Get the policy (PDF) →",
-      "hint_fr": "Le PDF par e-mail. Pas d'inscription à la lettre sans votre accord.",
-      "hint_en": "The PDF by email. No newsletter sign-up without your consent. This template is not legal advice."
+      "submit_label_en": "Get the policy (PDF) →"
     },
     {
       "type": "editorial-prose",

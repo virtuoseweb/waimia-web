@@ -694,18 +694,11 @@
       "html_en": "<h2>What does Waimia do for a customer service, and what does it not promise?</h2>\n<p>Waimia scopes, builds and monitors customer service agents connected to your tools: the <a href=\"/services/agent-support-client\">AI customer service agent</a> page describes the offer, and the <a href=\"/cas-usages/support-sav\">automating customer service</a> page gives the starting point by type of request, with sourced market case studies. The audit is free. The pilot is at the price on the quote, from €{{prix.pilote.en}} excl. VAT. If the scope is still unclear, a 10-hour scoping sprint at €{{prix.sprint.en}} excl. VAT writes it down first.</p>\n<p>Waimia promises no resolution rate, no time saved, no savings. Those figures exist only after the starting measurement and the measurement after, in your company.</p>"
     },
     {
-      "type": "cta-final",
+      "type": "lead-capture-band",
+      "lead_magnet": "grille-cadrage-agent-ia",
       "background": "ink",
-      "h2_fr": "Où en est votre entreprise avec l'IA ?",
-      "h2_en": "Où en est votre entreprise avec l'IA ?",
-      "body_fr": "Le diagnostic de maturité prend quelques minutes et donne un niveau et une première piste. Le résultat s'affiche tout de suite ; vous pouvez le recevoir par e-mail.",
-      "body_en": "Le diagnostic de maturité prend quelques minutes et donne un niveau et une première piste. Le résultat s'affiche tout de suite ; vous pouvez le recevoir par e-mail.",
-      "cta_primary": {
-        "label_fr": "Faire le diagnostic",
-        "label_en": "Faire le diagnostic",
-        "href": "/ressources/diagnostics/maturite-ia",
-        "variant": "primary"
-      }
+      "h2_fr": "Écrivez ce que l'agent répond, refuse et transmet : recevez la grille de cadrage",
+      "h2_en": "Write what the agent answers, refuses and hands over: get the scoping grid"
     },
     {
       "type": "related-cards-band",

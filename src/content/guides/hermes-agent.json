@@ -180,9 +180,9 @@
         "variant": "primary"
       },
       "cta_secondary": {
-        "label_fr": "Recevoir la charte IA en PDF",
-        "label_en": "Get the AI policy template",
-        "href": "#charte-hermes-agent",
+        "label_fr": "Recevoir la grille de cadrage",
+        "label_en": "Get the scoping grid",
+        "href": "#grille-hermes-agent",
         "variant": "ghost"
       },
       "illustration": {
@@ -507,25 +507,11 @@
     },
     {
       "type": "lead-capture-band",
-      "lead_magnet": "charte-ia-entreprise",
+      "lead_magnet": "grille-cadrage-agent-ia",
       "background": "ink",
-      "anchor_id": "charte-hermes-agent",
-      "kicker_fr": "§ Charte IA · modèle PDF gratuit",
-      "kicker_en": "§ AI policy · free PDF template",
-      "h2_fr": "Avant de choisir un moteur d'agent : écrivez les règles. Recevez le modèle de charte IA en PDF",
-      "h2_en": "Before choosing an agent engine: write the rules. Get the AI policy template as a PDF",
-      "body_fr": "Neuf articles à adapter à votre entreprise : outils autorisés, données interdites, validation humaine. Le PDF arrive par e-mail, en pièce jointe, et nulle part ailleurs.",
-      "body_en": "A nine-article policy template to adapt: approved tools, banned data, human approval. The PDF is sent by email only, as an attachment.",
-      "benefits_fr": [
-        "Le modèle complet en neuf articles, à compléter dans sa version Word avant de le faire signer",
-        "Les notes d'adaptation pour l'ajuster à votre entreprise",
-        "Envoyé par e-mail, sans inscription à une liste"
-      ],
-      "benefits_en": [
-        "The full template in nine articles, to complete in its Word version before you have it signed",
-        "Adaptation notes to fit it to your company",
-        "Sent by email, no mailing list"
-      ]
+      "anchor_id": "grille-hermes-agent",
+      "h2_fr": "Avant de choisir un moteur d'agent, écrivez la tâche et ses limites : recevez la grille de cadrage",
+      "h2_en": "Before choosing an agent engine, write the task and its limits: get the scoping grid"
     },
     {
       "type": "tech-when-dual",
