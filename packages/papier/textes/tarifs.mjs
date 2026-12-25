@@ -1,7 +1,7 @@
 // tarifs.mjs : la page /tarifs. Chaque prix vient de src/data/pricing.ts, les totaux se calculent ici : un prix changé là-bas change partout.
 // Deux sortes de montants restent écrits : ceux des autres (abonnement, première question), relevés à la date dite, et ceux d'un client (preuve).
 import { duSite, euros } from '../donnees/code.mjs';
-const { AUDIT_DURATION_MIN: MIN, SCOPING_SPRINT_EUR: CADRAGE, SCOPING_SPRINT_HOURS, PILOT_FLOOR_EUR: PREMIER, DEPLOYMENT_FLOOR_EUR: RELIES, HOURLY_RATE_EUR, MAINTENANCE_TIERS_EUR: FORFAITS, HOSTING_INCLUDED_EUR: HEBERGEMENT, TRAINING_FORMATS: FORMATIONS, SALES_SYSTEM_TRIAL_LEADS, WEB_PRICING_EUR: WEB, PRICING_TOKENS, tierById } = await duSite();
+const { AUDIT_DURATION_MIN: MIN, SCOPING_SPRINT_EUR: CADRAGE, SCOPING_SPRINT_HOURS, PILOT_FLOOR_EUR: PREMIER, DEPLOYMENT_FLOOR_EUR: RELIES, HOURLY_RATE_EUR, MAINTENANCE_TIERS_EUR: FORFAITS, HOSTING_INCLUDED_EUR: HEBERGEMENT, TRAINING_FORMATS: FORMATIONS, SALES_SYSTEM_TRIAL_LEADS, CLAUDE_TEAM_SETUP: EQUIPE, WEB_PRICING_EUR: WEB, PRICING_TOKENS, tierById } = await duSite();
 const e = euros, ht = (n) => `${e(n)} HT`, [MIEUX, SYSTEME] = ['standard', 'systeme'].map((x) => tierById(x).price), { site: SITES, extra: OPTION } = WEB, nu = (n) => e(n).slice(0, -2);
 const ANNEE = [0, CADRAGE, PREMIER, -CADRAGE, 12 * FORFAITS[0]], AN = ht(ANNEE.reduce((a, b) => a + b)), COMPRIS = Object.values(HEBERGEMENT).reduce((a, b) => a + b);
 
@@ -28,7 +28,7 @@ export default {
 
     { id: 'compris', fond: 'pâle', 
       h2: "Le devis couvre notre travail. L'usage de l'IA et vos logiciels se paient à part",
-      dedans: { h3: 'Dans le devis', l: ['Le branchement à vos outils, les essais sur vos données.', "La mise en service, la formation d'une personne de chez vous.", 'Un journal : qui a fait quoi, et quand.', "Le code et sa documentation, à confier à qui vous voulez.", "Vos informations gardées confidentielles, jusqu'à 2 ans après le contrat."] },
+      dedans: { h3: 'Dans le devis', l: ['Le branchement à vos outils, les essais sur vos données.', "La mise en service, la formation d'une personne de chez vous.", 'Un journal : qui a fait quoi, et quand.', "Le code et sa documentation, à confier à qui vous voulez.", "Vos informations gardées confidentielles jusqu'à 2 ans après le contrat, sans limite de durée si vous êtes avocat, notaire ou professionnel de santé."] },
       dehors: { h3: "En plus du devis", l: ["L'usage du modèle d'IA, au coût réel : moins de 10 dollars par mois pour 300 messages ([le calcul](/services/agents-ia)).", "S'il faut n8n pour relier vos logiciels : un serveur réservé pour vous, au coût réel, sans marge, ou un compte à votre nom. Nous gérons les deux.", `L'hébergement et la maintenance du système, dès ${ht(FORFAITS[0])} par mois ; dès ${e(WEB.maintenance.essentielle)} pour un site.`, "Hors de Bordeaux Métropole, une journée sur place, au prix écrit sur le devis.", 'Vos logiciels : comptabilité, téléphonie, suivi client.'] },
       temps: { h3: 'Et votre temps', p: "Quelqu'un chez vous répond à nos questions et relit les essais." } },
 
@@ -89,13 +89,14 @@ export default {
       h2: `Une formation à ${ht(FORMATIONS[0].price)} : nos autres prix`,
       table: { legende: 'Hors taxes', tetes: ['Vous voulez', 'Prix HT', 'Bon à savoir'], lignes: [
         ['[Formations IA](/formations)', FORMATIONS.map(({ price, hours }) => `${e(price)} les ${hours} heures`).join(', '), 'Par session de 8 personnes au plus, via Akigora, certifié Qualiopi'],
+        ["[L'installation de Claude Team](/services/licences-claude-team-enterprise)", e(EQUIPE.price), `Prix fixe, jusqu'à ${EQUIPE.people} personnes. L'abonnement se paie à Anthropic`],
         ['[Un agent vocal IA](/services/agent-vocal-ia)', `Dès ${e(PREMIER)}`, 'Sur devis'],
         ['[Une application mobile](/services/application-mobile)', `Dès ${e(WEB.app.mobile)}`, 'Sur devis'],
-        ['Être trouvé sur Google et par les IA', `Dès ${e(WEB.pack.visibilite)} par mois`, 'Engagement de 3 mois'],
-        ['Des annonces sur Google et Meta', `Dès ${e(WEB.ads.essentiel)} par mois`, "Le budget des annonces s'ajoute"],
+        ['Être trouvé sur Google et par les IA', `Dès ${e(WEB.seo.leger)} par mois`, `${WEB.seo.articles} articles par mois ; ${WEB.seo.articlesVisibilite} à ${e(WEB.pack.visibilite)}, travail sur le site compris. Engagement de 3 mois`],
+        ['Des annonces sur Google, Meta ou ChatGPT', `Dès ${e(WEB.ads.leger)} par mois`, `Un canal, engagement de 3 mois. S'ajoutent ${e(WEB.ads.reglage)} de réglage au départ et le budget des annonces`],
         ['Une prospection automatisée', `${e(WEB.option.prospection)} par mois`, `Essai gratuit sur ${SALES_SYSTEM_TRIAL_LEADS} contacts, engagement de 3 mois`],
-      ], note: "Le détail des trois dernières lignes : [tarifs marketing digital](/tarifs/marketing-digital)" },
-      options: { h3: "Options d'un site fait ou suivi par nous, à prix fixe", l: [['Page de plus', e(OPTION.page)], ['Tour de retouches', e(OPTION.retouches)], ['Illustration', `${e(OPTION.illustration)}, ${e(OPTION.illustrations)} les cinq`], ['Maquette de plus', e(OPTION.maquette)], ['Lot de produits', e(OPTION.produits)], ['Écran animé', e(OPTION.motion)], ['Outil relié', e(OPTION.outil)], ['Langue', e(OPTION.langue)], ['Kit réseaux sociaux', e(OPTION.reseaux)], ['SEO et GEO, dix pages', e(OPTION.seo)]] } },
+      ], note: `Installer Claude Team met un outil en service : sièges ouverts, sécurité réglée, règles d'usage écrites, trois skills (des modes d'emploi que Claude suit), deux heures de prise en main. Le cadrage, à ${e(CADRAGE)} lui aussi, précède un projet sur mesure : un premier résultat testé sur vos données, la suite chiffrée. Le détail des trois dernières lignes : [tarifs marketing digital](/tarifs/marketing-digital)` },
+      options: { h3: "Options d'un site fait ou suivi par nous, à prix fixe", l: [['Page de plus', e(OPTION.page)], ['Page écrite et illustrée par nous', `${e(OPTION.contenu)} de plus`], ['Tour de retouches', e(OPTION.retouches)], ['Illustration', `${e(OPTION.illustration)}, ${e(OPTION.illustrations)} les cinq`], ['Maquette de plus', e(OPTION.maquette)], ['Lot de produits', e(OPTION.produits)], ['Écran animé', e(OPTION.motion)], ['Outil relié', e(OPTION.outil)], ['Langue', e(OPTION.langue)], ['Kit réseaux sociaux', e(OPTION.reseaux)], ['SEO et GEO, dix pages', e(OPTION.seo)]] } },
 
     { id: 'questions', fond: 'pâle', 
       h2: 'Le devis ne grimpe pas sans votre accord',

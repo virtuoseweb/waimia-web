@@ -19,6 +19,8 @@
 //                 pour « metier », trois notions du métier du client, deux ou trois phrases chacune, avec leur source.
 //   Avec repli  : « decision », le choix qui a compté et sa raison ; sinon la section tombe. « mesure », valeur, avant, après, outil et date ; en partie mesuré, les deux moitiés ; rien de mesuré, la version ci-dessous, une seule fois, et une mesure proposée par manque avoué.
 //   Si vide, on retire : durée, citation (accord écrit, nom et fonction), seconde capture. Projet interne : provenance « Projet interne », et pas un mot sur un client.
+import { duSite, euros } from '../donnees/code.mjs';
+const { WEB_PRICING_EUR: { extra: OPTIONS } } = await duSite();
 export default {
   page: { modele: 'cas-client', route: '/cas-clients/sprinkable-airess', requete: 'sprinkable', title: 'Sprinkable et Airess : site et blog protection incendie' },
 
@@ -70,7 +72,7 @@ export default {
       scene: 'La conduite entre dans le bâtiment et se partage à la première vanne : une branche vers la façade, une autre vers l’atelier. Elles ne se rejoindront qu’en bas de page. Une seule adresse du client s’ouvre, celle du blog, plus bas ; le site du groupe est nommé, sans adresse ni lien.',
       h2: 'Sprinkable se présente, Airess explique : un site et un blog',
       reponse: "Waimia, agence IA à Bordeaux, a construit de A à Z le site WordPress du groupe Sprinkable, spécialiste de la protection incendie. Elle a aussi mis en place le blog d'Airess, qui installe sprinklers, colonnes incendie et RIA (robinets d'incendie armés). Ce blog explique aux entreprises la réglementation de la sécurité incendie.",
-      suite: "Le blog s'ouvre plus bas. Pour parcourir un site entier, voyez [la démonstration d'amploi.fr](/demonstrations/site-web-intelligent). Et ce que vous gardez à la fin : [notre travail sur WordPress](/services/wordpress)." },
+      suite: "Le blog s'ouvre plus bas. Pour parcourir un site entier, voyez [la démonstration d'amploi.fr](/demonstrations/site-web-intelligent). Vous avez déjà un WordPress ? [Le garder, le réparer ou partir](/services/wordpress)." },
 
     { id: 'metier', fond: 'clair', forme: 'coupe du bâtiment à toucher, trois réponses',
       scene: 'Le geste de la page. La coupe du bâtiment, comme un plan d’architecte, avec ses trois réseaux déjà lisibles ; en toucher un l’allume de la rue à son point d’arrivée et affiche sa réponse. Au téléphone, trois boutons au-dessus de la coupe ; sans script, les trois réponses se suivent.',
@@ -124,15 +126,15 @@ export default {
 
     { id: 'prix', fond: 'papier', forme: 'tableau de prix, puis pour et contre',
       scene: 'Rien ne bouge, et aucun prix ne s’anime. Une vanne à deux positions, posée entre la colonne « Compris » et la colonne « En plus ».',
-      h2: 'Votre site vitrine sous WordPress : 2 000 € HT, prix fixe',
+      h2: 'Votre site vitrine : 2 000 € HT, prix fixe',
       table: { legende: 'Un site vitrine à 2 000 € HT', tetes: ['Poste', 'Compris', 'En plus'], lignes: [
         ['Les pages', '5 pages et un formulaire', 'Une page de plus : 150 € HT'],
         ['Les mesures', 'Les visites', 'Les demandes, dans votre CRM : 500 € HT'],
-        ['Le contenu', 'Deux séries de retours', 'Vos textes et vos photos'],
+        ['Le contenu', 'Deux séries de retours', `Écrit et illustré par nous : ${euros(OPTIONS.contenu)} HT par page`],
         ['La suite', 'Une session pour apprendre à publier', "L'entretien, facultatif : dès 79 € HT par mois"],
-      ], note: "L'hébergement, le nom de domaine et les extensions payantes s'ajoutent aux 2 000 €. Boutique ou site complet : [tous nos tarifs](/tarifs)." },
-      pour: { h3: 'Choisissez WordPress quand', l: ['Votre équipe le connaît déjà et publie souvent : articles, actualités, pages.', 'Il vous faut des extensions éprouvées : réservation, adhésion, multilingue, annuaire.'] },
-      contre: { h3: 'Évitez WordPress quand', l: ["Vous n'avez personne pour les mises à jour et refusez toute maintenance : le site vieillira mal."] },
+      ], note: "Un site neuf est maintenant écrit en code : votre équipe le modifie en parlant à un assistant IA. Vous fournissez les textes, les images et le nom de domaine. Boutique ou site complet : [tous nos tarifs](/tarifs)." },
+      pour: { h3: 'Gardez votre WordPress quand', l: ['Votre équipe le connaît et publie souvent : articles, actualités, pages.', 'Ses extensions font le travail : réservation, adhésion, multilingue, annuaire.'] },
+      contre: { h3: 'Quittez-le quand', l: ["Personne ne fait les mises à jour, et vous refusez toute maintenance : il vieillira mal."] },
       suite: "Notre [maintenance de site web](/services/maintenance-growth) s'arrête quand vous voulez. Un autre prestataire peut reprendre le site." },
 
     { id: 'questions', fond: 'clair', forme: 'portrait de Simon à gauche, questions à droite',

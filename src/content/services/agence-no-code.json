@@ -1,0 +1,586 @@
+{
+  "$schema": "../../schemas/generated/services.page.schema.json",
+  "title_fr": "Agence no-code pour TPE et PME · Waimia",
+  "seoTitle_fr": "Agence no-code : Make, n8n, Claude, ou du vrai code",
+  "title_en": "No-code agency for small businesses · Waimia",
+  "seoTitle_en": "No-code agency: Make, n8n, Claude, or real code",
+  "description_fr": "Agence no-code pour TPE et PME : Make, n8n, Airtable, Notion ou Claude selon votre besoin, et du code quand il en faut. Dès {{prix.pilote}} € HT, sur devis.",
+  "description_en": "No-code agency for small businesses in France: Make, n8n, Airtable, Notion or Claude depending on the need, and code when it takes code. From €{{prix.pilote.en}} excl. VAT, on quote.",
+  "slug": "agence-no-code",
+  "publishedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "category": "applications",
+  "tags": [
+    "agence-no-code",
+    "agence-nocode",
+    "agence-low-code",
+    "outils-no-code",
+    "artefacts-claude"
+  ],
+  "sources": [
+    {
+      "name": "Anthropic, centre d'aide Claude : ce que sont les artefacts, leurs offres et leurs limites (lu le 25 décembre 2026)",
+      "url": "https://support.claude.com/fr/articles/17153992-que-sont-les-artefacts-et-comment-les-utiliser",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide Claude : partager un artefact, dans l'entreprise et au-dehors (lu le 25 décembre 2026)",
+      "url": "https://support.claude.com/fr/articles/9547008-partager-des-artefacts",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide Claude : installer un artefact en tant qu'application (lu le 25 décembre 2026)",
+      "url": "https://support.claude.com/fr/articles/18516354-installer-un-artefact-en-tant-qu-application",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide Claude : Claude Data, les tableaux de bord (lu le 25 décembre 2026)",
+      "url": "https://support.claude.com/fr/articles/17454700-commencer-avec-claude-data",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide Claude : Claude Sheets, les feuilles de calcul (lu le 25 décembre 2026)",
+      "url": "https://support.claude.com/fr/articles/18324300-commencer-avec-claude-sheets",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide Claude : Claude Docs, les documents (lu le 25 décembre 2026)",
+      "url": "https://support.claude.com/fr/articles/16923645-commencer-avec-claude-docs",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, centre d'aide Claude : Claude Design, maquettes et prototypes (lu le 25 décembre 2026)",
+      "url": "https://support.claude.com/fr/articles/14604416-commencer-avec-claude-design",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, prix de Claude, offre Team (lus le 25 décembre 2026)",
+      "url": "https://claude.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "Anthropic, conditions grand public pour l'Europe : usage non commercial seulement (lues le 25 décembre 2026)",
+      "url": "https://www.anthropic.com/legal/consumer-terms",
+      "type": "enterprise"
+    },
+    {
+      "name": "Make, grille des abonnements (lue le 25 décembre 2026)",
+      "url": "https://www.make.com/en/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "n8n, page des tarifs (lue le 25 décembre 2026)",
+      "url": "https://n8n.io/pricing/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Airtable, comparatif des offres : prix, lignes par base, sièges (lu le 25 décembre 2026)",
+      "url": "https://support.airtable.com/articles/2277136852-airtable-plans-overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Notion, prix et contenu des offres (lus le 25 décembre 2026)",
+      "url": "https://www.notion.com/fr/pricing",
+      "type": "enterprise"
+    },
+    {
+      "name": "WordPress.com, aide : modifier son site avec Claude, y compris un WordPress hébergé ailleurs et relié par Jetpack (lue le 25 décembre 2026)",
+      "url": "https://wordpress.com/support/mcp/connect-claude/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Wix, documentation : le connecteur officiel pour Claude, ChatGPT, Gemini et Codex (lue le 25 décembre 2026)",
+      "url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+      "type": "enterprise"
+    },
+    {
+      "name": "Webflow, documentation : le serveur MCP officiel, ses droits et son journal (lue le 25 décembre 2026)",
+      "url": "https://developers.webflow.com/mcp/reference/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Lovable, documentation : piloter ses projets depuis Claude, ChatGPT ou Codex (lue le 25 décembre 2026)",
+      "url": "https://docs.lovable.dev/integrations/lovable-mcp-server",
+      "type": "enterprise"
+    },
+    {
+      "name": "Google, aide de Gemini : les applications personnalisées, pays et comptes acceptés (lue le 25 décembre 2026)",
+      "url": "https://support.google.com/gemini/answer/17209137?hl=en",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Outils sans code pour TPE et PME : automatisations, bases partagées, tableaux de bord et petites applications",
+    "priceRange": "dès {{prix.pilote}} €",
+    "priceMin": 2000
+  },
+  "faq_fr": [
+    {
+      "q": "No-code, low-code, sur mesure : quelle différence ?",
+      "a": "Le no-code, ou nocode, s'assemble à la souris, ou en écrivant ce que l'on veut. Le low-code ajoute quelques lignes de programme là où l'outil s'arrête. Le sur-mesure s'écrit en entier. Prenez le premier tant que votre façon de faire bouge encore, et le dernier le jour où elle est stable et où l'entreprise en dépend."
+    },
+    {
+      "q": "Peut-on créer une application métier sans code ?",
+      "a": "Oui, pour une équipe et des règles simples : un suivi, une validation, un calcul. Elle cale quand les droits se croisent, quand les lignes se comptent par dizaines de milliers, ou quand un client doit s'y connecter. Ce premier outil n'est pas perdu : il montre à un développeur ce qu'il faut construire."
+    },
+    {
+      "q": "Quels sont les principaux outils no-code ?",
+      "a": "Pour relier des logiciels : Make, n8n, Zapier. Pour ranger des données : Airtable, Notion. Pour un site : Webflow, Wix. Pour une application : Lovable, Bubble. Claude prend une partie de chaque case, et c'est par lui que nous commençons. Prenez-en le moins possible : à quatre abonnements, personne ne sait plus où est la bonne liste."
+    },
+    {
+      "q": "À qui sont l'outil et les données ?",
+      "a": "L'abonnement est au nom de votre entreprise, et vos données s'exportent : un fichier CSV depuis Airtable, un classeur Excel depuis Claude. Les règles, elles, ne déménagent pas. Passer de Make à n8n, ou d'Airtable à un logiciel, c'est reconstruire. Nous les écrivons donc sur une page, hors de l'outil."
+    },
+    {
+      "q": "Où vont nos données avec ces outils ?",
+      "a": "Cela dépend de l'éditeur. n8n en ligne les garde à Francfort. Make fait choisir l'Europe ou les États-Unis à l'ouverture du compte, sans retour. Claude les garde aux États-Unis. Pour des données de santé, de paie ou couvertes par un secret professionnel, parlez-nous-en avant le premier essai : l'outil change."
+    },
+    {
+      "q": "Freelance no-code ou agence no-code : que choisir ?",
+      "a": "Un freelance no-code convient quand vous savez déjà quel outil vous voulez. Une agence sert tant que la question reste « lequel ? ». La nôtre est petite, à Bordeaux, et travaille à distance partout en France : Simon Beros choisit l'outil avec vous, puis le monte lui-même."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "No-code, low-code, sur mesure : quelle différence ?",
+      "a": "Le no-code, ou nocode, s'assemble à la souris, ou en écrivant ce que l'on veut. Le low-code ajoute quelques lignes de programme là où l'outil s'arrête. Le sur-mesure s'écrit en entier. Prenez le premier tant que votre façon de faire bouge encore, et le dernier le jour où elle est stable et où l'entreprise en dépend."
+    },
+    {
+      "q": "Peut-on créer une application métier sans code ?",
+      "a": "Oui, pour une équipe et des règles simples : un suivi, une validation, un calcul. Elle cale quand les droits se croisent, quand les lignes se comptent par dizaines de milliers, ou quand un client doit s'y connecter. Ce premier outil n'est pas perdu : il montre à un développeur ce qu'il faut construire."
+    },
+    {
+      "q": "Quels sont les principaux outils no-code ?",
+      "a": "Pour relier des logiciels : Make, n8n, Zapier. Pour ranger des données : Airtable, Notion. Pour un site : Webflow, Wix. Pour une application : Lovable, Bubble. Claude prend une partie de chaque case, et c'est par lui que nous commençons. Prenez-en le moins possible : à quatre abonnements, personne ne sait plus où est la bonne liste."
+    },
+    {
+      "q": "À qui sont l'outil et les données ?",
+      "a": "L'abonnement est au nom de votre entreprise, et vos données s'exportent : un fichier CSV depuis Airtable, un classeur Excel depuis Claude. Les règles, elles, ne déménagent pas. Passer de Make à n8n, ou d'Airtable à un logiciel, c'est reconstruire. Nous les écrivons donc sur une page, hors de l'outil."
+    },
+    {
+      "q": "Où vont nos données avec ces outils ?",
+      "a": "Cela dépend de l'éditeur. n8n en ligne les garde à Francfort. Make fait choisir l'Europe ou les États-Unis à l'ouverture du compte, sans retour. Claude les garde aux États-Unis. Pour des données de santé, de paie ou couvertes par un secret professionnel, parlez-nous-en avant le premier essai : l'outil change."
+    },
+    {
+      "q": "Freelance no-code ou agence no-code : que choisir ?",
+      "a": "Un freelance no-code convient quand vous savez déjà quel outil vous voulez. Une agence sert tant que la question reste « lequel ? ». La nôtre est petite, à Bordeaux, et travaille à distance partout en France : Simon Beros choisit l'outil avec vous, puis le monte lui-même."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/claude-skills-etabli-paper.webp",
+        "alt_fr": "Illustration : six outils accrochés au-dessus d'un long établi, une femme tend la main vers eux",
+        "alt_en": "Illustration : six outils accrochés au-dessus d'un long établi, une femme tend la main vers eux",
+        "side": "right"
+      },
+      "kicker_fr": "Agence no-code",
+      "kicker_en": "Agence no-code",
+      "h1_fr": "Agence <i class=\"acc\">no-code</i> : l'outil simple d'abord, le code s'il le faut",
+      "h1_en": "Agence <i class=\"acc\">no-code</i> : l'outil simple d'abord, le code s'il le faut",
+      "lede_fr": "Les demandes arrivent par e-mail, le planning vit dans un tableur, et quelqu'un recopie de l'un à l'autre. Vous cherchez un outil, sans embaucher de développeur. Nous disons lequel suffit, nous le montons sur vos données, et nous prévenons quand il ne tiendra pas.",
+      "lede_en": "Les demandes arrivent par e-mail, le planning vit dans un tableur, et quelqu'un recopie de l'un à l'autre. Vous cherchez un outil, sans embaucher de développeur. Nous disons lequel suffit, nous le montons sur vos données, et nous prévenons quand il ne tiendra pas.",
+      "badges": [
+        {
+          "label_fr": "Dès {{prix.pilote}} € HT, sur devis",
+          "label_en": "Dès {{prix.pilote}} € HT, sur devis"
+        },
+        {
+          "label_fr": "Claude par défaut, Make ou n8n pour relier",
+          "label_en": "Claude par défaut, Make ou n8n pour relier"
+        },
+        {
+          "label_fr": "Vos abonnements à votre nom, sans marge",
+          "label_en": "Vos abonnements à votre nom, sans marge"
+        },
+        {
+          "label_fr": "Du code quand il en faut",
+          "label_en": "Du code quand il en faut"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Réserver l'audit gratuit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Voir quel outil suffit",
+        "label_en": "Voir quel outil suffit",
+        "href": "#quel-outil",
+        "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo de Simon Beros",
+        "name": "Simon Beros, ingénieur en systèmes IA",
+        "line_fr": "Décrivez-moi la tâche avant l'outil. Si un abonnement à 20 € suffit, je vous le dis.",
+        "line_en": "Décrivez-moi la tâche avant l'outil. Si un abonnement à 20 € suffit, je vous le dis."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "anchor": "reponse",
+      "question_fr": "Que fait une agence no-code ?",
+      "question_en": "Que fait une agence no-code ?",
+      "answer_fr": "Une agence no-code monte vos outils sans écrire de programme : une automatisation, une base partagée, un tableau de bord, une petite application. Waimia prend le plus simple qui tienne : souvent Claude, sinon Make, n8n, Airtable ou Notion. Un premier outil coûte dès {{prix.pilote}} € HT, sur devis. S'il faut du code, nous le disons avant.",
+      "answer_en": "Une agence no-code monte vos outils sans écrire de programme : une automatisation, une base partagée, un tableau de bord, une petite application. Waimia prend le plus simple qui tienne : souvent Claude, sinon Make, n8n, Airtable ou Notion. Un premier outil coûte dès {{prix.pilote}} € HT, sur devis. S'il faut du code, nous le disons avant."
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "En bref",
+      "kicker_en": "En bref",
+      "metrics": [
+        {
+          "value": "Dès {{prix.pilote}} € HT",
+          "label_fr": "Un premier outil, monté sur vos données",
+          "label_en": "Un premier outil, monté sur vos données",
+          "emphasis": true
+        },
+        {
+          "value": "De 0 à 20 $",
+          "label_fr": "Le premier abonnement, par mois et par personne, payé à l'éditeur",
+          "label_en": "Le premier abonnement, par mois et par personne, payé à l'éditeur",
+          "emphasis": false
+        },
+        {
+          "value": "Plus de 6 h",
+          "label_fr": "Gagnées par semaine avec un agent dans Notion, chez un historien (notre estimation, décembre 2026)",
+          "label_en": "Gagnées par semaine avec un agent dans Notion, chez un historien (notre estimation, décembre 2026)",
+          "emphasis": false
+        },
+        {
+          "value": "10 modèles",
+          "label_fr": "Pour n8n, gratuits, tous essayés sur un vrai compte",
+          "label_en": "Pour n8n, gratuits, tous essayés sur un vrai compte",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2 id=\"quel-outil\">Quel outil no-code choisir : partez du besoin, lisez la limite</h2>\n<p>Partez de la ligne qui ressemble à votre problème. Les prix sont ceux des éditeurs, hors taxes, payés à l'année (décembre 2026) ; notre travail s'y ajoute, dès {{prix.pilote}} € HT, sur devis.</p>\n<table>\n<caption>Sept besoins, et l'outil le plus simple pour chacun</caption>\n<thead><tr><th>Votre besoin</th><th>L'outil</th><th>Prix de départ</th><th>Ce que vous ne pourrez pas faire</th></tr></thead>\n<tbody>\n<tr><td>Une commande qui crée sa facture toute seule</td><td><a href=\"/services/automatisation-make\">Make</a></td><td>Gratuit pour essayer, puis <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">11 $ par mois</a></td><td>Répéter une action sur des milliers de lignes sans voir la facture monter</td></tr>\n<tr><td>Un enchaînement long, ou des données à garder chez vous</td><td><a href=\"/services/automatisation-n8n\">n8n</a></td><td><a href=\"https://n8n.io/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">20 € par mois</a> en ligne, ou votre serveur</td><td>L'oublier : un serveur se met à jour tous les mois</td></tr>\n<tr><td>Une liste tenue à plusieurs : clients, stock, matériel</td><td>Airtable</td><td>Gratuit jusqu'à 1 000 lignes, puis <a href=\"https://support.airtable.com/articles/2277136852-airtable-plans-overview\" rel=\"noopener noreferrer\" target=\"_blank\">20 $ par personne et par mois</a></td><td>Dépasser 50 000 lignes à ce prix</td></tr>\n<tr><td>Des procédures et des projets, au même endroit</td><td>Notion</td><td>Gratuit seul, puis <a href=\"https://www.notion.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">9,50 € par personne et par mois</a></td><td>Cacher une ligne à un collègue avant l'offre à 19,50 €</td></tr>\n<tr><td>Un tableau de bord, un document, un petit outil d'équipe</td><td><a href=\"#claude\">Claude</a></td><td><a href=\"https://claude.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">20 $ par personne et par mois</a>, à deux au moins</td><td>Y faire saisir vos clients : par un lien, ils regardent seulement</td></tr>\n<tr><td>Un site neuf, que vous corrigez vous-même</td><td><a href=\"/services/site-web-ia\">Un site Astro</a>, modifié en écrivant à un assistant IA</td><td>{{prix.web.site.vitrine}} € HT, chez nous, prix fixe, plus l'abonnement à l'assistant</td><td>Y ajouter seul un paiement ou un espace client</td></tr>\n<tr><td>Des clients qui se connectent, déposent, paient</td><td>Du code : une <a href=\"/services/applications-internes\">application métier</a></td><td>Dès {{prix.pilote}} € HT, chez nous, sur devis</td><td>Changer un écran sans développeur</td></tr>\n</tbody>\n</table>\n<p>Deux lignes à la fois ? C'est courant : Airtable garde la liste, Make fait la copie. Et un tableur que chacun comprend reste un bon outil : lisez d'abord <a href=\"/blog/remplacer-excel-par-une-application\">quand remplacer Excel</a>.</p>",
+      "html_en": "<h2 id=\"quel-outil\">Quel outil no-code choisir : partez du besoin, lisez la limite</h2>\n<p>Partez de la ligne qui ressemble à votre problème. Les prix sont ceux des éditeurs, hors taxes, payés à l'année (décembre 2026) ; notre travail s'y ajoute, dès {{prix.pilote}} € HT, sur devis.</p>\n<table>\n<caption>Sept besoins, et l'outil le plus simple pour chacun</caption>\n<thead><tr><th>Votre besoin</th><th>L'outil</th><th>Prix de départ</th><th>Ce que vous ne pourrez pas faire</th></tr></thead>\n<tbody>\n<tr><td>Une commande qui crée sa facture toute seule</td><td><a href=\"/services/automatisation-make\">Make</a></td><td>Gratuit pour essayer, puis <a href=\"https://www.make.com/en/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">11 $ par mois</a></td><td>Répéter une action sur des milliers de lignes sans voir la facture monter</td></tr>\n<tr><td>Un enchaînement long, ou des données à garder chez vous</td><td><a href=\"/services/automatisation-n8n\">n8n</a></td><td><a href=\"https://n8n.io/pricing/\" rel=\"noopener noreferrer\" target=\"_blank\">20 € par mois</a> en ligne, ou votre serveur</td><td>L'oublier : un serveur se met à jour tous les mois</td></tr>\n<tr><td>Une liste tenue à plusieurs : clients, stock, matériel</td><td>Airtable</td><td>Gratuit jusqu'à 1 000 lignes, puis <a href=\"https://support.airtable.com/articles/2277136852-airtable-plans-overview\" rel=\"noopener noreferrer\" target=\"_blank\">20 $ par personne et par mois</a></td><td>Dépasser 50 000 lignes à ce prix</td></tr>\n<tr><td>Des procédures et des projets, au même endroit</td><td>Notion</td><td>Gratuit seul, puis <a href=\"https://www.notion.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">9,50 € par personne et par mois</a></td><td>Cacher une ligne à un collègue avant l'offre à 19,50 €</td></tr>\n<tr><td>Un tableau de bord, un document, un petit outil d'équipe</td><td><a href=\"#claude\">Claude</a></td><td><a href=\"https://claude.com/fr/pricing\" rel=\"noopener noreferrer\" target=\"_blank\">20 $ par personne et par mois</a>, à deux au moins</td><td>Y faire saisir vos clients : par un lien, ils regardent seulement</td></tr>\n<tr><td>Un site neuf, que vous corrigez vous-même</td><td><a href=\"/services/site-web-ia\">Un site Astro</a>, modifié en écrivant à un assistant IA</td><td>{{prix.web.site.vitrine}} € HT, chez nous, prix fixe, plus l'abonnement à l'assistant</td><td>Y ajouter seul un paiement ou un espace client</td></tr>\n<tr><td>Des clients qui se connectent, déposent, paient</td><td>Du code : une <a href=\"/services/applications-internes\">application métier</a></td><td>Dès {{prix.pilote}} € HT, chez nous, sur devis</td><td>Changer un écran sans développeur</td></tr>\n</tbody>\n</table>\n<p>Deux lignes à la fois ? C'est courant : Airtable garde la liste, Make fait la copie. Et un tableur que chacun comprend reste un bon outil : lisez d'abord <a href=\"/blog/remplacer-excel-par-une-application\">quand remplacer Excel</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2 id=\"claude\">Claude d'abord : un tableau de bord ou un petit outil, sans logiciel de plus</h2>\n<p>Claude est l'assistant d'intelligence artificielle d'Anthropic. Vous lui décrivez un outil, il le fabrique à côté de la conversation : c'est un <a href=\"https://support.claude.com/fr/articles/17153992-que-sont-les-artefacts-et-comment-les-utiliser\" rel=\"noopener noreferrer\" target=\"_blank\">artefact</a>. Si l'équipe a déjà l'abonnement, le suivi du matériel ou le calcul d'une remise n'en demande pas un deuxième.</p>\n<table>\n<caption>Ce que l'on demande à Claude, et où il s'arrête</caption>\n<thead><tr><th>Vous demandez</th><th>Vous obtenez</th><th>La limite</th></tr></thead>\n<tbody>\n<tr><td>« Les ventes par région, comparées au mois dernier »</td><td>Un <a href=\"https://support.claude.com/fr/articles/17454700-commencer-avec-claude-data\" rel=\"noopener noreferrer\" target=\"_blank\">tableau de bord</a> relié à vos données, où chaque graphique montre son calcul</td><td>Il se met à jour quand on l'ouvre. Pour chaque nuit, voyez le <a href=\"/services/donnees-reporting\">reporting</a></td></tr>\n<tr><td>« Un suivi du matériel prêté, à remplir par l'équipe »</td><td>Un petit outil qui <a href=\"https://support.claude.com/fr/articles/9547008-partager-des-artefacts\" rel=\"noopener noreferrer\" target=\"_blank\">garde ce que chacun saisit</a></td><td>25 000 fiches par outil, et l'offre Team pour saisir à plusieurs</td></tr>\n<tr><td>« Le budget de l'année, avec les formules »</td><td>Une <a href=\"https://support.claude.com/fr/articles/18324300-commencer-avec-claude-sheets\" rel=\"noopener noreferrer\" target=\"_blank\">feuille de calcul</a>, à reprendre dans Excel si vous voulez</td><td>Ni macros ni VBA, les petits programmes d'Excel ; pas encore ouverte à tous les comptes</td></tr>\n<tr><td>« Le compte rendu, puis cinq diapositives »</td><td>Un <a href=\"https://support.claude.com/fr/articles/16923645-commencer-avec-claude-docs\" rel=\"noopener noreferrer\" target=\"_blank\">document</a> écrit à plusieurs et une présentation, exportés en Word et PowerPoint</td><td>Un graphique n'y change que si vous le demandez</td></tr>\n<tr><td>« L'écran que verrait un client »</td><td>Un schéma au tableau blanc, puis un <a href=\"https://support.claude.com/fr/articles/14604416-commencer-avec-claude-design\" rel=\"noopener noreferrer\" target=\"_blank\">prototype</a> où l'on clique</td><td>Un développeur doit encore construire l'écran ; le tableau blanc s'ouvre peu à peu</td></tr>\n</tbody>\n</table>\n<p>Un petit outil peut aussi <a href=\"https://support.claude.com/fr/articles/18516354-installer-un-artefact-en-tant-qu-application\" rel=\"noopener noreferrer\" target=\"_blank\">s'installer comme une application</a>, avec son icône sur l'ordinateur. C'est encore une version bêta : il faut être en ligne, et cela ne marche ni au téléphone, ni pour ce qui part d'un modèle de Claude, comme un tableau de bord, un document ou une feuille de calcul. L'article sur les <a href=\"/blog/claude-artefacts-applications-bureau\">artefacts installés en application</a> dit quoi régler avant.</p>\n<p>En entreprise, comptez l'offre Team, dès deux personnes : en Europe, <a href=\"https://www.anthropic.com/legal/consumer-terms\" rel=\"noopener noreferrer\" target=\"_blank\">les conditions d'Anthropic</a> excluent l'usage professionnel des offres personnelles, même payantes. Vos données sont gardées aux États-Unis. Le guide des <a href=\"/ressources/guides/claude-fonctionnalites-pme\">prix de Claude en euros</a> dit ce que chaque offre ouvre.</p>",
+      "html_en": "<h2 id=\"claude\">Claude d'abord : un tableau de bord ou un petit outil, sans logiciel de plus</h2>\n<p>Claude est l'assistant d'intelligence artificielle d'Anthropic. Vous lui décrivez un outil, il le fabrique à côté de la conversation : c'est un <a href=\"https://support.claude.com/fr/articles/17153992-que-sont-les-artefacts-et-comment-les-utiliser\" rel=\"noopener noreferrer\" target=\"_blank\">artefact</a>. Si l'équipe a déjà l'abonnement, le suivi du matériel ou le calcul d'une remise n'en demande pas un deuxième.</p>\n<table>\n<caption>Ce que l'on demande à Claude, et où il s'arrête</caption>\n<thead><tr><th>Vous demandez</th><th>Vous obtenez</th><th>La limite</th></tr></thead>\n<tbody>\n<tr><td>« Les ventes par région, comparées au mois dernier »</td><td>Un <a href=\"https://support.claude.com/fr/articles/17454700-commencer-avec-claude-data\" rel=\"noopener noreferrer\" target=\"_blank\">tableau de bord</a> relié à vos données, où chaque graphique montre son calcul</td><td>Il se met à jour quand on l'ouvre. Pour chaque nuit, voyez le <a href=\"/services/donnees-reporting\">reporting</a></td></tr>\n<tr><td>« Un suivi du matériel prêté, à remplir par l'équipe »</td><td>Un petit outil qui <a href=\"https://support.claude.com/fr/articles/9547008-partager-des-artefacts\" rel=\"noopener noreferrer\" target=\"_blank\">garde ce que chacun saisit</a></td><td>25 000 fiches par outil, et l'offre Team pour saisir à plusieurs</td></tr>\n<tr><td>« Le budget de l'année, avec les formules »</td><td>Une <a href=\"https://support.claude.com/fr/articles/18324300-commencer-avec-claude-sheets\" rel=\"noopener noreferrer\" target=\"_blank\">feuille de calcul</a>, à reprendre dans Excel si vous voulez</td><td>Ni macros ni VBA, les petits programmes d'Excel ; pas encore ouverte à tous les comptes</td></tr>\n<tr><td>« Le compte rendu, puis cinq diapositives »</td><td>Un <a href=\"https://support.claude.com/fr/articles/16923645-commencer-avec-claude-docs\" rel=\"noopener noreferrer\" target=\"_blank\">document</a> écrit à plusieurs et une présentation, exportés en Word et PowerPoint</td><td>Un graphique n'y change que si vous le demandez</td></tr>\n<tr><td>« L'écran que verrait un client »</td><td>Un schéma au tableau blanc, puis un <a href=\"https://support.claude.com/fr/articles/14604416-commencer-avec-claude-design\" rel=\"noopener noreferrer\" target=\"_blank\">prototype</a> où l'on clique</td><td>Un développeur doit encore construire l'écran ; le tableau blanc s'ouvre peu à peu</td></tr>\n</tbody>\n</table>\n<p>Un petit outil peut aussi <a href=\"https://support.claude.com/fr/articles/18516354-installer-un-artefact-en-tant-qu-application\" rel=\"noopener noreferrer\" target=\"_blank\">s'installer comme une application</a>, avec son icône sur l'ordinateur. C'est encore une version bêta : il faut être en ligne, et cela ne marche ni au téléphone, ni pour ce qui part d'un modèle de Claude, comme un tableau de bord, un document ou une feuille de calcul. L'article sur les <a href=\"/blog/claude-artefacts-applications-bureau\">artefacts installés en application</a> dit quoi régler avant.</p>\n<p>En entreprise, comptez l'offre Team, dès deux personnes : en Europe, <a href=\"https://www.anthropic.com/legal/consumer-terms\" rel=\"noopener noreferrer\" target=\"_blank\">les conditions d'Anthropic</a> excluent l'usage professionnel des offres personnelles, même payantes. Vos données sont gardées aux États-Unis. Le guide des <a href=\"/ressources/guides/claude-fonctionnalites-pme\">prix de Claude en euros</a> dit ce que chaque offre ouvre.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "prose",
+      "figures": [],
+      "html_fr": "<h2 id=\"site-existant\">Déjà sur WordPress, Wix, Webflow ou Lovable ? Gardez-le, et parlez-lui</h2>\n<p>Ces outils ont maintenant un connecteur officiel : <a href=\"https://wordpress.com/support/mcp/connect-claude/\" rel=\"noopener noreferrer\" target=\"_blank\">WordPress</a> (hébergé ailleurs, par l'extension Jetpack), <a href=\"https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp\" rel=\"noopener noreferrer\" target=\"_blank\">Wix</a>, <a href=\"https://developers.webflow.com/mcp/reference/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a> et <a href=\"https://docs.lovable.dev/integrations/lovable-mcp-server\" rel=\"noopener noreferrer\" target=\"_blank\">Lovable</a>. Nous y branchons un agent, dès {{prix.pilote}} € HT, sur devis. Rien ne déménage.</p>\n<p>Vous lui demandez vos changements depuis ChatGPT, Codex, Claude ou Mistral, selon ce que l'outil accepte. Avec Gemini, il faut Antigravity, sur ordinateur : l'application Gemini <a href=\"https://support.google.com/gemini/answer/17209137?hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">ne le permet qu'aux États-Unis</a>. Le détail, abonnement par abonnement, est à la page <a href=\"/services/wordpress#quel-assistant\">WordPress</a>.</p>\n<p>La limite : un agent peut faire tout ce que peut faire le compte qu'on lui prête, publier compris. Quand l'outil le permet, nous lui ouvrons un compte à part et il commence en lecture seule. Vous préférez le brancher seul ? La marche à suivre est dans <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress ou à Shopify</a>.</p>\n<p>Lovable, lui, donne accès à tous vos projets à la fois. Et si votre application garde les données de vraies personnes, <a href=\"/services/mvp-saas#lovable\">faites-la d'abord relire</a>.</p>\n<p>Pour un site neuf, nous misons sur une autre base que WordPress ou Lovable : des fichiers écrits avec Astro, un dépôt Git qui garde chaque version, un assistant qui publie après votre accord. Votre site actuel peut y passer, contenus et adresses repris, au même prix : {{prix.web.site.vitrine}} € HT les cinq pages.</p>",
+      "html_en": "<h2 id=\"site-existant\">Déjà sur WordPress, Wix, Webflow ou Lovable ? Gardez-le, et parlez-lui</h2>\n<p>Ces outils ont maintenant un connecteur officiel : <a href=\"https://wordpress.com/support/mcp/connect-claude/\" rel=\"noopener noreferrer\" target=\"_blank\">WordPress</a> (hébergé ailleurs, par l'extension Jetpack), <a href=\"https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp\" rel=\"noopener noreferrer\" target=\"_blank\">Wix</a>, <a href=\"https://developers.webflow.com/mcp/reference/overview\" rel=\"noopener noreferrer\" target=\"_blank\">Webflow</a> et <a href=\"https://docs.lovable.dev/integrations/lovable-mcp-server\" rel=\"noopener noreferrer\" target=\"_blank\">Lovable</a>. Nous y branchons un agent, dès {{prix.pilote}} € HT, sur devis. Rien ne déménage.</p>\n<p>Vous lui demandez vos changements depuis ChatGPT, Codex, Claude ou Mistral, selon ce que l'outil accepte. Avec Gemini, il faut Antigravity, sur ordinateur : l'application Gemini <a href=\"https://support.google.com/gemini/answer/17209137?hl=en\" rel=\"noopener noreferrer\" target=\"_blank\">ne le permet qu'aux États-Unis</a>. Le détail, abonnement par abonnement, est à la page <a href=\"/services/wordpress#quel-assistant\">WordPress</a>.</p>\n<p>La limite : un agent peut faire tout ce que peut faire le compte qu'on lui prête, publier compris. Quand l'outil le permet, nous lui ouvrons un compte à part et il commence en lecture seule. Vous préférez le brancher seul ? La marche à suivre est dans <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress ou à Shopify</a>.</p>\n<p>Lovable, lui, donne accès à tous vos projets à la fois. Et si votre application garde les données de vraies personnes, <a href=\"/services/mvp-saas#lovable\">faites-la d'abord relire</a>.</p>\n<p>Pour un site neuf, nous misons sur une autre base que WordPress ou Lovable : des fichiers écrits avec Astro, un dépôt Git qui garde chaque version, un assistant qui publie après votre accord. Votre site actuel peut y passer, contenus et adresses repris, au même prix : {{prix.web.site.vitrine}} € HT les cinq pages.</p>"
+    },
+    {
+      "type": "decision-list",
+      "background": "paper",
+      "kicker_fr": "Quand il faut du code",
+      "kicker_en": "Quand il faut du code",
+      "heading_fr": "Passez au vrai code dès que l'une de ces phrases est la vôtre",
+      "heading_en": "Passez au vrai code dès que l'une de ces phrases est la vôtre",
+      "items": [
+        {
+          "label_fr": "Nos clients s'y connecteront, et chacun ne doit voir que son dossier.",
+          "label_en": "Nos clients s'y connecteront, et chacun ne doit voir que son dossier."
+        },
+        {
+          "label_fr": "On y paiera, on y signera, ou on y déposera une pièce d'identité.",
+          "label_en": "On y paiera, on y signera, ou on y déposera une pièce d'identité."
+        },
+        {
+          "label_fr": "Il servira sur un chantier sans réseau : voyez l'<a href=\"/services/application-mobile\">application mobile</a>.",
+          "label_en": "Il servira sur un chantier sans réseau : voyez l'<a href=\"/services/application-mobile\">application mobile</a>."
+        },
+        {
+          "label_fr": "Il remplacera le logiciel où vivent nos ventes et nos stocks : voyez le <a href=\"/services/erp-crm-sur-mesure\">CRM ou l'ERP sur mesure</a>.",
+          "label_en": "Il remplacera le logiciel où vivent nos ventes et nos stocks : voyez le <a href=\"/services/erp-crm-sur-mesure\">CRM ou l'ERP sur mesure</a>."
+        },
+        {
+          "label_fr": "Nous voulons le vendre à d'autres : c'est un <a href=\"/services/mvp-saas\">MVP SaaS</a>, à {{prix.web.app.mvp}} € HT, prix fixe.",
+          "label_en": "Nous voulons le vendre à d'autres : c'est un <a href=\"/services/mvp-saas\">MVP SaaS</a>, à {{prix.web.app.mvp}} € HT, prix fixe."
+        },
+        {
+          "label_fr": "Nous passons plus de temps à contourner l'outil qu'à nous en servir.",
+          "label_en": "Nous passons plus de temps à contourner l'outil qu'à nous en servir."
+        }
+      ]
+    },
+    {
+      "type": "case-card-grid",
+      "background": "ink",
+      "reveal_mode": "cursor",
+      "fig_num": "Fig. 02",
+      "fig_title_fr": "Réalisations",
+      "fig_title_en": "Réalisations",
+      "h2_fr": "Ce qui tourne chez nos clients, et ce que nous n'avons pas encore livré",
+      "h2_en": "Ce qui tourne chez nos clients, et ce que nous n'avons pas encore livré",
+      "spec_fr": "Aucun de nos cas clients ne montre encore une base Airtable, une application faite dans Claude, ni un agent branché sur un site WordPress ou Wix. Vous jugerez donc sur vos propres données : la seconde moitié du prix n'est due qu'à la livraison.",
+      "spec_en": "Aucun de nos cas clients ne montre encore une base Airtable, une application faite dans Claude, ni un agent branché sur un site WordPress ou Wix. Vous jugerez donc sur vos propres données : la seconde moitié du prix n'est due qu'à la livraison.",
+      "case_label_fr": "CAS",
+      "case_label_en": "CAS",
+      "sector_label_fr": "Secteur · État",
+      "sector_label_en": "Secteur · État",
+      "impact_label_fr": "Ce que dit la fiche",
+      "impact_label_en": "Ce que dit la fiche",
+      "cases": [
+        {
+          "client": "Les Carnets de Montpellier",
+          "sector_fr": "Patrimoine et média local",
+          "sector_en": "Patrimoine et média local",
+          "duration": "Livré",
+          "stack": "Notion",
+          "href": "/cas-clients/les-carnets-de-montpellier",
+          "media_src": "/images/cases/les-carnets-de-montpellier/home.webp",
+          "media_alt_fr": "Page d'accueil des Carnets de Montpellier",
+          "media_alt_en": "Page d'accueil des Carnets de Montpellier",
+          "impact_fr": "Un agent dans Notion fouille les documents de l'historien : plus de six heures gagnées par semaine (notre estimation, décembre 2026).",
+          "impact_en": "Un agent dans Notion fouille les documents de l'historien : plus de six heures gagnées par semaine (notre estimation, décembre 2026)."
+        },
+        {
+          "client": "Inbound Value",
+          "sector_fr": "Agence partenaire",
+          "sector_en": "Agence partenaire",
+          "duration": "Livré",
+          "stack": "Lovable",
+          "href": "/cas-clients/inbound-value",
+          "media_src": "/images/cases/inbound-value/home.webp",
+          "media_alt_fr": "Page d'accueil du site de l'agence Inbound Value",
+          "media_alt_en": "Page d'accueil du site de l'agence Inbound Value",
+          "impact_fr": "Dans leur espace Lovable, un outil change les preuves de l'agence en pages de cas clients. Le temps gagné n'est pas mesuré.",
+          "impact_en": "Dans leur espace Lovable, un outil change les preuves de l'agence en pages de cas clients. Le temps gagné n'est pas mesuré."
+        },
+        {
+          "client": "Createca",
+          "sector_fr": "Art-thérapie et formation",
+          "sector_en": "Art-thérapie et formation",
+          "duration": "Livré",
+          "stack": "Claude ou Codex",
+          "href": "/cas-clients/createca",
+          "media_src": "/images/cases/createca/home.webp",
+          "media_alt_fr": "Page d'accueil du site de Createca",
+          "media_alt_en": "Page d'accueil du site de Createca",
+          "impact_fr": "L'équipe écrit ce qu'elle veut changer sur son site. L'agent le fait, vérifie, attend l'accord, puis publie.",
+          "impact_en": "L'équipe écrit ce qu'elle veut changer sur son site. L'agent le fait, vérifie, attend l'accord, puis publie."
+        }
+      ],
+      "all_label_fr": "Voir toutes les réalisations",
+      "all_label_en": "Voir toutes les réalisations",
+      "all_href": "/cas-clients"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "Étape par étape",
+      "kicker_en": "Étape par étape",
+      "h2_fr": "Vous essayez l'outil sur vos données avant de payer la seconde moitié",
+      "h2_en": "Vous essayez l'outil sur vos données avant de payer la seconde moitié",
+      "steps": [
+        {
+          "title_fr": "Montrer la tâche",
+          "title_en": "Montrer la tâche",
+          "meta_fr": "45 minutes en visio, gratuit",
+          "meta_en": "45 minutes en visio, gratuit",
+          "body_fr": "Vous ouvrez le tableur ou la boîte mail. Notre avis suit par écrit, sous trois jours ouvrés : un outil, un réglage de ce que vous avez déjà, ou rien.",
+          "body_en": "Vous ouvrez le tableur ou la boîte mail. Notre avis suit par écrit, sous trois jours ouvrés : un outil, un réglage de ce que vous avez déjà, ou rien."
+        },
+        {
+          "title_fr": "Choisir l'outil",
+          "title_en": "Choisir l'outil",
+          "meta_fr": "Avant de signer",
+          "meta_en": "Avant de signer",
+          "body_fr": "Le devis dit lequel, le prix de son abonnement, ce qu'il ne fera pas, et le délai.",
+          "body_en": "Le devis dit lequel, le prix de son abonnement, ce qu'il ne fera pas, et le délai."
+        },
+        {
+          "title_fr": "Monter, puis essayer",
+          "title_en": "Monter, puis essayer",
+          "meta_fr": "Sur vos vraies données",
+          "meta_en": "Sur vos vraies données",
+          "body_fr": "Vos fichiers entrent, doublons réglés. Ceux qui s'en serviront l'essaient, et ce qui coince se corrige avant la mise en service.",
+          "body_en": "Vos fichiers entrent, doublons réglés. Ceux qui s'en serviront l'essaient, et ce qui coince se corrige avant la mise en service."
+        },
+        {
+          "title_fr": "Vous le remettre",
+          "title_en": "Vous le remettre",
+          "meta_fr": "À la livraison",
+          "meta_en": "À la livraison",
+          "body_fr": "Les accès, une fiche d'une page, une personne de chez vous formée. Elle change ensuite un champ ou un texte sans nous.",
+          "body_en": "Les accès, une fiche d'une page, une personne de chez vous formée. Elle change ensuite un champ ou un texte sans nous."
+        }
+      ]
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper-2",
+      "anchor": "prix",
+      "kicker_fr": "Prix",
+      "kicker_en": "Prix",
+      "h2_fr": "Un outil no-code coûte dès {{prix.pilote}} € HT, abonnement à part",
+      "h2_en": "Un outil no-code coûte dès {{prix.pilote}} € HT, abonnement à part",
+      "lede_fr": "Deux factures : l'abonnement, que vous payez à l'éditeur, et le montage, que vous nous payez. Nous ne prenons rien sur la première.",
+      "lede_en": "Deux factures : l'abonnement, que vous payez à l'éditeur, et le montage, que vous nous payez. Nous ne prenons rien sur la première.",
+      "tiers": [
+        {
+          "name_fr": "Un premier outil",
+          "name_en": "Un premier outil",
+          "price": "Dès {{prix.pilote}} €",
+          "period_fr": "HT, sur devis",
+          "period_en": "HT, sur devis",
+          "featured": true,
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "features_fr": [
+            "Une automatisation, une base partagée, un tableau de bord ou une petite application",
+            "Monté sur vos données, essayé par ceux qui s'en serviront",
+            "Le mode d'emploi, et une personne formée"
+          ],
+          "features_en": [
+            "Une automatisation, une base partagée, un tableau de bord ou une petite application",
+            "Monté sur vos données, essayé par ceux qui s'en serviront",
+            "Le mode d'emploi, et une personne formée"
+          ]
+        },
+        {
+          "name_fr": "Claude Team, installé",
+          "name_en": "Claude Team, installé",
+          "price": "{{prix.claude.team}} €",
+          "period_fr": "HT, prix fixe, jusqu'à {{prix.claude.team.personnes}} personnes",
+          "period_en": "HT, prix fixe, jusqu'à {{prix.claude.team.personnes}} personnes",
+          "featured": false,
+          "cta": {
+            "label_fr": "Voir l'installation de Claude →",
+            "label_en": "Voir l'installation de Claude →",
+            "href": "/services/licences-claude-team-enterprise",
+            "variant": "ghost"
+          },
+          "features_fr": [
+            "Les sièges ouverts, la sécurité réglée, les règles d'usage écrites",
+            "Trois skills, des consignes que Claude réutilise, faits avec l'équipe",
+            "Deux heures de prise en main",
+            "Un tableau de bord ou un outil à construire se chiffre à part"
+          ],
+          "features_en": [
+            "Les sièges ouverts, la sécurité réglée, les règles d'usage écrites",
+            "Trois skills, des consignes que Claude réutilise, faits avec l'équipe",
+            "Deux heures de prise en main",
+            "Un tableau de bord ou un outil à construire se chiffre à part"
+          ]
+        },
+        {
+          "name_fr": "Le suivi",
+          "name_en": "Le suivi",
+          "price": "Dès {{prix.maintenance.p1}} €",
+          "period_fr": "HT par mois",
+          "period_en": "HT par mois",
+          "featured": false,
+          "cta": {
+            "label_fr": "Voir les forfaits d'entretien →",
+            "label_en": "Voir les forfaits d'entretien →",
+            "href": "/services/maintenance-growth",
+            "variant": "ghost"
+          },
+          "features_fr": [
+            "Un contrôle par mois, avec son compte rendu",
+            "Une évolution : {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez",
+            "Sans engagement de durée"
+          ],
+          "features_en": [
+            "Un contrôle par mois, avec son compte rendu",
+            "Une évolution : {{prix.horaire}} € HT de l'heure, sur une estimation que vous validez",
+            "Sans engagement de durée"
+          ]
+        }
+      ],
+      "footnote_fr": "La moitié à la commande, l'autre moitié à la livraison. Vous préférez le monter vous-même ? Nos <a href=\"/ressources/templates-n8n\">dix modèles n8n</a> sont gratuits, et la <a href=\"/formations/make\">formation Make</a> part de vos propres tâches.",
+      "footnote_en": "La moitié à la commande, l'autre moitié à la livraison. Vous préférez le monter vous-même ? Nos <a href=\"/ressources/templates-n8n\">dix modèles n8n</a> sont gratuits, et la <a href=\"/formations/make\">formation Make</a> part de vos propres tâches."
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Agence no-code : vos questions avant de choisir",
+      "h2_en": "Agence no-code : vos questions avant de choisir",
+      "items": [
+        {
+          "q_fr": "No-code, low-code, sur mesure : quelle différence ?",
+          "q_en": "No-code, low-code, sur mesure : quelle différence ?",
+          "a_fr": "Le no-code, ou nocode, s'assemble à la souris, ou en écrivant ce que l'on veut. Le low-code ajoute quelques lignes de programme là où l'outil s'arrête. Le sur-mesure s'écrit en entier. Prenez le premier tant que votre façon de faire bouge encore, et le dernier le jour où elle est stable et où l'entreprise en dépend.",
+          "a_en": "Le no-code, ou nocode, s'assemble à la souris, ou en écrivant ce que l'on veut. Le low-code ajoute quelques lignes de programme là où l'outil s'arrête. Le sur-mesure s'écrit en entier. Prenez le premier tant que votre façon de faire bouge encore, et le dernier le jour où elle est stable et où l'entreprise en dépend."
+        },
+        {
+          "q_fr": "Peut-on créer une application métier sans code ?",
+          "q_en": "Peut-on créer une application métier sans code ?",
+          "a_fr": "Oui, pour une équipe et des règles simples : un suivi, une validation, un calcul. Elle cale quand les droits se croisent, quand les lignes se comptent par dizaines de milliers, ou quand un client doit s'y connecter. Ce premier outil n'est pas perdu : il montre à un développeur ce qu'il faut construire.",
+          "a_en": "Oui, pour une équipe et des règles simples : un suivi, une validation, un calcul. Elle cale quand les droits se croisent, quand les lignes se comptent par dizaines de milliers, ou quand un client doit s'y connecter. Ce premier outil n'est pas perdu : il montre à un développeur ce qu'il faut construire."
+        },
+        {
+          "q_fr": "Quels sont les principaux outils no-code ?",
+          "q_en": "Quels sont les principaux outils no-code ?",
+          "a_fr": "Pour relier des logiciels : Make, n8n, Zapier. Pour ranger des données : Airtable, Notion. Pour un site : Webflow, Wix. Pour une application : Lovable, Bubble. Claude prend une partie de chaque case, et c'est par lui que nous commençons. Prenez-en le moins possible : à quatre abonnements, personne ne sait plus où est la bonne liste.",
+          "a_en": "Pour relier des logiciels : Make, n8n, Zapier. Pour ranger des données : Airtable, Notion. Pour un site : Webflow, Wix. Pour une application : Lovable, Bubble. Claude prend une partie de chaque case, et c'est par lui que nous commençons. Prenez-en le moins possible : à quatre abonnements, personne ne sait plus où est la bonne liste."
+        },
+        {
+          "q_fr": "À qui sont l'outil et les données ?",
+          "q_en": "À qui sont l'outil et les données ?",
+          "a_fr": "L'abonnement est au nom de votre entreprise, et vos données s'exportent : un fichier CSV depuis Airtable, un classeur Excel depuis Claude. Les règles, elles, ne déménagent pas. Passer de Make à n8n, ou d'Airtable à un logiciel, c'est reconstruire. Nous les écrivons donc sur une page, hors de l'outil.",
+          "a_en": "L'abonnement est au nom de votre entreprise, et vos données s'exportent : un fichier CSV depuis Airtable, un classeur Excel depuis Claude. Les règles, elles, ne déménagent pas. Passer de Make à n8n, ou d'Airtable à un logiciel, c'est reconstruire. Nous les écrivons donc sur une page, hors de l'outil."
+        },
+        {
+          "q_fr": "Où vont nos données avec ces outils ?",
+          "q_en": "Où vont nos données avec ces outils ?",
+          "a_fr": "Cela dépend de l'éditeur. n8n en ligne les garde à Francfort. Make fait choisir l'Europe ou les États-Unis à l'ouverture du compte, sans retour. Claude les garde aux États-Unis. Pour des données de santé, de paie ou couvertes par un secret professionnel, parlez-nous-en avant le premier essai : l'outil change.",
+          "a_en": "Cela dépend de l'éditeur. n8n en ligne les garde à Francfort. Make fait choisir l'Europe ou les États-Unis à l'ouverture du compte, sans retour. Claude les garde aux États-Unis. Pour des données de santé, de paie ou couvertes par un secret professionnel, parlez-nous-en avant le premier essai : l'outil change."
+        },
+        {
+          "q_fr": "Freelance no-code ou agence no-code : que choisir ?",
+          "q_en": "Freelance no-code ou agence no-code : que choisir ?",
+          "a_fr": "Un freelance no-code convient quand vous savez déjà quel outil vous voulez. Une agence sert tant que la question reste « lequel ? ». La nôtre est petite, à Bordeaux, et travaille à distance partout en France : Simon Beros choisit l'outil avec vous, puis le monte lui-même.",
+          "a_en": "Un freelance no-code convient quand vous savez déjà quel outil vous voulez. Une agence sert tant que la question reste « lequel ? ». La nôtre est petite, à Bordeaux, et travaille à distance partout en France : Simon Beros choisit l'outil avec vous, puis le monte lui-même."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "Audit gratuit",
+      "kicker_en": "Audit gratuit",
+      "h2_fr": "Quel fichier votre équipe ouvre-t-elle dix fois par jour ?",
+      "h2_en": "Quel fichier votre équipe ouvre-t-elle dix fois par jour ?",
+      "subtitle_fr": "Montrez-le-nous, 45 minutes en visio, gratuites. Vous saurez par écrit quel outil le remplace, à quel prix, ou pourquoi le garder.",
+      "subtitle_en": "Montrez-le-nous, 45 minutes en visio, gratuites. Vous saurez par écrit quel outil le remplace, à quel prix, ou pourquoi le garder.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Réserver l'audit gratuit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        }
+      ]
+    }
+  ]
+}

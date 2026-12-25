@@ -1,0 +1,433 @@
+{
+  "$schema": "../../schemas/generated/guides.page.schema.json",
+  "title_fr": "Site statique ou dynamique : SSG, SSR, CSR, ISR et PPR expliqués",
+  "title_en": "Site statique ou dynamique : SSG, SSR, CSR, ISR et PPR expliqués",
+  "seoTitle_fr": "Site statique ou dynamique : SSG, SSR, CSR, ISR et PPR",
+  "seoTitle_en": "Site statique ou dynamique : SSG, SSR, CSR, ISR et PPR",
+  "description_fr": "Site statique ou dynamique : quel mode pour une vitrine, une boutique ou un espace client ? Sept cas de PME, 24 mots expliqués et les questions à poser.",
+  "description_en": "Site statique ou dynamique : quel mode pour une vitrine, une boutique ou un espace client ? Sept cas de PME, 24 mots expliqués et les questions à poser.",
+  "slug": "site-statique-ou-dynamique",
+  "publishedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "category": "web",
+  "lead_magnet": "grille-audit-site-internet",
+  "tags": [
+    "site-statique",
+    "site-dynamique",
+    "rendu",
+    "site-web",
+    "seo",
+    "guide-pme"
+  ],
+  "sources": [
+    {
+      "name": "web.dev, « Rendering on the Web », les modes de rendu comparés (mis à jour le 5 janvier 2026)",
+      "url": "https://web.dev/articles/rendering-on-the-web",
+      "type": "enterprise",
+      "publishedAt": "2026-01-05"
+    },
+    {
+      "name": "web.dev, « Time to First Byte », seuils de 0,8 et 1,8 seconde (mis à jour le 18 novembre 2025)",
+      "url": "https://web.dev/articles/ttfb",
+      "type": "enterprise",
+      "publishedAt": "2025-11-18"
+    },
+    {
+      "name": "MDN, fiche du glossaire « Rendu côté serveur (SSR) », lue le 25 décembre 2026",
+      "url": "https://developer.mozilla.org/fr/docs/Glossary/SSR",
+      "type": "enterprise"
+    },
+    {
+      "name": "MDN, fiche du glossaire « Rendu côté client (CSR) », lue le 25 décembre 2026",
+      "url": "https://developer.mozilla.org/fr/docs/Glossary/CSR",
+      "type": "enterprise"
+    },
+    {
+      "name": "MDN, fiche du glossaire « Générateur de site statique (SSG) », lue le 25 décembre 2026",
+      "url": "https://developer.mozilla.org/fr/docs/Glossary/SSG",
+      "type": "enterprise"
+    },
+    {
+      "name": "MDN, page « Cache-Control », consigne stale-while-revalidate, lue le 25 décembre 2026",
+      "url": "https://developer.mozilla.org/fr/docs/Web/HTTP/Reference/Headers/Cache-Control",
+      "type": "enterprise"
+    },
+    {
+      "name": "Next.js, documentation, « Incremental Static Regeneration » (mise à jour le 14 octobre 2026)",
+      "url": "https://nextjs.org/docs/app/guides/incremental-static-regeneration",
+      "type": "enterprise",
+      "publishedAt": "2026-10-14"
+    },
+    {
+      "name": "Next.js, documentation, « cacheComponents », qui remplace le réglage du PPR (mise à jour le 12 octobre 2026)",
+      "url": "https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheComponents",
+      "type": "enterprise",
+      "publishedAt": "2026-10-12"
+    },
+    {
+      "name": "Next.js, documentation, « Streaming » (mise à jour le 15 décembre 2026)",
+      "url": "https://nextjs.org/docs/app/guides/streaming",
+      "type": "enterprise",
+      "publishedAt": "2026-12-15"
+    },
+    {
+      "name": "Astro, documentation, « Rendu à la demande », lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/fr/guides/on-demand-rendering/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation, « Architecture en îlots », lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/fr/concepts/islands/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation, « Îlots de serveur », lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/fr/guides/server-islands/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation, « Mise en cache des routes », depuis la version 7.0, lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/fr/guides/caching/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Astro, documentation, « Components », sur les fichiers .astro, lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/en/basics/astro-components/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Nuxt 4, documentation, « Rendering Modes », lue le 25 décembre 2026",
+      "url": "https://nuxt.com/docs/4.x/guide/concepts/rendering",
+      "type": "enterprise"
+    },
+    {
+      "name": "Vercel, documentation, « Edge Runtime », avec le conseil de passer à Node.js (mise à jour le 14 décembre 2026)",
+      "url": "https://vercel.com/docs/functions/runtimes/edge",
+      "type": "enterprise",
+      "publishedAt": "2026-12-14"
+    },
+    {
+      "name": "Vercel et MERJ, « The rise of the AI crawler », mesures des robots des IA, 17 décembre 2024",
+      "url": "https://vercel.com/blog/the-rise-of-the-ai-crawler",
+      "type": "enterprise",
+      "publishedAt": "2024-12-17"
+    },
+    {
+      "name": "Search Engine World, essai de douze assistants IA sur une page en JavaScript, 9 juin 2026",
+      "url": "https://www.searchengineworld.com/do-ai-assistants-actually-render-your-javascript-when-grounding-we-put-it-to-the-test",
+      "type": "enterprise",
+      "publishedAt": "2026-06-09"
+    },
+    {
+      "name": "Google Search Central, « Principes de base du SEO JavaScript » (mis à jour le 8 décembre 2026)",
+      "url": "https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics?hl=fr",
+      "type": "enterprise",
+      "publishedAt": "2026-12-08"
+    },
+    {
+      "name": "Gatsby, versions publiées, dont 5.16.2 le 22 décembre 2026",
+      "url": "https://github.com/gatsbyjs/gatsby/releases",
+      "type": "enterprise",
+      "publishedAt": "2026-12-22"
+    },
+    {
+      "name": "Eleventy, « Build Awesome », annonce du changement de nom, 3 mars 2026",
+      "url": "https://www.11ty.dev/blog/build-awesome/",
+      "type": "enterprise",
+      "publishedAt": "2026-03-03"
+    },
+    {
+      "name": "Jekyll, nouvelles du projet, dernière version le 29 janvier 2025, lue le 25 décembre 2026",
+      "url": "https://jekyllrb.com/news/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Jamstack.org, « What is Jamstack? », origine du mot, lue le 25 décembre 2026",
+      "url": "https://jamstack.org/what-is-jamstack/",
+      "type": "enterprise"
+    },
+    {
+      "name": "MDX, documentation, « What is MDX? », lue le 25 décembre 2026",
+      "url": "https://mdxjs.com/docs/what-is-mdx/",
+      "type": "enterprise"
+    },
+    {
+      "name": "WordPress, documentation, « Cache », lue le 25 décembre 2026",
+      "url": "https://developer.wordpress.org/advanced-administration/performance/cache/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify, documentation des thèmes, pages fabriquées à chaque demande, lue le 25 décembre 2026",
+      "url": "https://shopify.dev/docs/storefronts/themes/best-practices/performance",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Un site statique peut-il avoir un formulaire ?",
+      "a": "Oui. La page est statique, et l'envoi part vers une fonction serverless ou un service extérieur : c'est ainsi que marche le formulaire de contact de ce site. Un paiement suit le même chemin, confié à un service spécialisé."
+    },
+    {
+      "q": "WordPress est-il statique ou dynamique ?",
+      "a": "Dynamique : il assemble chaque page à partir d'une base de données. Une extension de cache peut <a href=\"https://developer.wordpress.org/advanced-administration/performance/cache/\" rel=\"noopener noreferrer\" target=\"_blank\">en garder des copies</a>, servies ensuite comme de simples fichiers. Vous vous rapprochez alors du statique, avec une extension de plus à tenir à jour."
+    },
+    {
+      "q": "SSR ou CSR : lequel est le plus rapide ?",
+      "a": "Pour lire une première page, le SSR : elle arrive complète, alors qu'en CSR le téléphone doit charger puis exécuter le code avant d'afficher un texte. Le CSR prend sa revanche dans un outil que l'on garde ouvert, où un clic ne recharge pas toute la page."
+    },
+    {
+      "q": "Un site statique coûte-t-il moins cher ?",
+      "a": "À construire, non : le prix suit le nombre de pages et les textes. À héberger, souvent oui, puisque rien ne se calcule à chaque visite. Chez Waimia, l'entretien est facultatif, dès {{prix.web.maintenance.essentielle}} € HT par mois, {{prix.hebergement}} € d'hébergement compris."
+    },
+    {
+      "q": "Mon site est en CSR : faut-il le refaire ?",
+      "a": "Pas toujours. Si seules des pages privées se construisent dans le navigateur, rien ne presse. Si vos pages publiques arrivent vides, demandez d'abord leur prérendu, c'est-à-dire leur fabrication à l'avance avec le même outil. Refaire se discute quand il ne sait pas le faire."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "Guide, site web",
+      "kicker_en": "Guide, site web",
+      "h1_fr": "Site statique ou dynamique : que veulent dire SSG, SSR, CSR, ISR et PPR ?",
+      "h1_en": "Site statique ou dynamique : que veulent dire SSG, SSR, CSR, ISR et PPR ?",
+      "lede_fr": "Le devis annonce « du SSG, un peu d'ISR, et du SSR pour l'espace client ». Vous vouliez un site. Ces sigles parlent tous du moment où l'on fabrique la page. Un journal est imprimé avant votre arrivée ; un écrivain public rédige pendant que vous attendez. Un site sait faire l'un, l'autre, ou les deux.",
+      "lede_en": "Le devis annonce « du SSG, un peu d'ISR, et du SSR pour l'espace client ». Vous vouliez un site. Ces sigles parlent tous du moment où l'on fabrique la page. Un journal est imprimé avant votre arrivée ; un écrivain public rédige pendant que vous attendez. Un site sait faire l'un, l'autre, ou les deux.",
+      "badges": [
+        {
+          "label_fr": "Sept cas de PME, un mode pour chacun",
+          "label_en": "Sept cas de PME, un mode pour chacun"
+        },
+        {
+          "label_fr": "24 mots du devis, expliqués un par un",
+          "label_en": "24 mots du devis, expliqués un par un"
+        },
+        {
+          "label_fr": "Sept questions à poser, et la réponse à entendre",
+          "label_en": "Sept questions à poser, et la réponse à entendre"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Aller au lexique",
+        "label_en": "Aller au lexique",
+        "href": "#lexique",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/site-statique-kiosque-paper.webp",
+        "alt_fr": "Sous une horloge géante, un kiosque plein de journaux déjà imprimés et un écrivain public qui rédige pour un client",
+        "alt_en": "Sous une horloge géante, un kiosque plein de journaux déjà imprimés et un écrivain public qui rédige pour un client",
+        "side": "left"
+      }
+    },
+    {
+      "type": "author-byline",
+      "background": "paper",
+      "authorId": "simon-beros",
+      "name": "Simon Beros",
+      "role_fr": "Ingénieur en systèmes IA",
+      "role_en": "Ingénieur en systèmes IA",
+      "profileHref": "/equipe/simon-beros",
+      "publishedDate": "25 décembre 2026",
+      "updatedDate": "25 décembre 2026"
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Site statique ou dynamique : lequel pour une PME ?",
+      "question_en": "Site statique ou dynamique : lequel pour une PME ?",
+      "term_fr": "Réponse courte",
+      "term_en": "Réponse courte",
+      "answer_fr": "Pour le site vitrine d'une PME, prenez des pages statiques (SSG) : préparées à l'avance, elles s'ouvrent vite, car rien ne se calcule à la visite. Le même site peut garder du rendu à la demande (SSR) là où l'information change d'une personne ou d'une minute à l'autre : un compte client, un stock.",
+      "answer_en": "Pour le site vitrine d'une PME, prenez des pages statiques (SSG) : préparées à l'avance, elles s'ouvrent vite, car rien ne se calcule à la visite. Le même site peut garder du rendu à la demande (SSR) là où l'information change d'une personne ou d'une minute à l'autre : un compte client, un stock."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"cas\">Quel mode pour votre site ? Sept cas de PME</h2>\n<p>Le choix se fait page par page. Si deux visiteurs doivent lire la même chose au même moment, la page peut être préparée d'avance.</p>\n<table><thead><tr><th>Votre cas</th><th>Le mode</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>Site vitrine : services, réalisations, contact</td><td>Statique (SSG)</td><td>Tout le monde lit la même page, et elle change quelques fois par an</td></tr>\n<tr><td>Carte de restaurant</td><td>Statique, refaite à chaque changement</td><td>Un plat retiré à midi : la page est reconstruite et remplacée</td></tr>\n<tr><td>Blog, conseils, actualités</td><td>Statique (SSG)</td><td>Un article publié ne bouge plus, inutile de le recalculer à chaque lecture</td></tr>\n<tr><td>Prix ou stock affichés</td><td>Page refaite (ISR), ou à la demande (SSR)</td><td>ISR si le chiffre d'il y a une heure suffit, SSR s'il doit être exact</td></tr>\n<tr><td>Boutique en ligne</td><td>À la demande (SSR), avec des copies en réserve</td><td>Le catalogue est à tous, le panier et le paiement à chacun</td></tr>\n<tr><td>Espace client</td><td>À la demande (SSR), après connexion</td><td>Chaque client ne doit voir que ses dossiers</td></tr>\n<tr><td>Simulateur, calculateur</td><td>Page statique, calcul dans le navigateur (CSR)</td><td>Le texte reste lisible par Google, la réponse est immédiate</td></tr>\n</tbody></table>\n<p>Le stock est le piège. Avec l'ISR, le premier visiteur après le délai voit encore l'ancien chiffre : pour une pièce unique ou la dernière chambre d'un hôtel, demandez du SSR. Quant à la boutique, ne la faites pas écrire de zéro. <a href=\"/services/shopify\">Shopify</a> fabrique déjà ses pages <a href=\"https://shopify.dev/docs/storefronts/themes/best-practices/performance\" rel=\"noopener noreferrer\" target=\"_blank\">à chaque demande</a>.</p>\n<p>Le prix, lui, suit le type de site. Chez Waimia, il est fixe : {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € HT pour une boutique, avec le détail à la page <a href=\"/services/site-web-ia\">création de site internet</a>.</p>",
+      "html_en": "<h2 id=\"cas\">Quel mode pour votre site ? Sept cas de PME</h2>\n<p>Le choix se fait page par page. Si deux visiteurs doivent lire la même chose au même moment, la page peut être préparée d'avance.</p>\n<table><thead><tr><th>Votre cas</th><th>Le mode</th><th>Pourquoi</th></tr></thead><tbody>\n<tr><td>Site vitrine : services, réalisations, contact</td><td>Statique (SSG)</td><td>Tout le monde lit la même page, et elle change quelques fois par an</td></tr>\n<tr><td>Carte de restaurant</td><td>Statique, refaite à chaque changement</td><td>Un plat retiré à midi : la page est reconstruite et remplacée</td></tr>\n<tr><td>Blog, conseils, actualités</td><td>Statique (SSG)</td><td>Un article publié ne bouge plus, inutile de le recalculer à chaque lecture</td></tr>\n<tr><td>Prix ou stock affichés</td><td>Page refaite (ISR), ou à la demande (SSR)</td><td>ISR si le chiffre d'il y a une heure suffit, SSR s'il doit être exact</td></tr>\n<tr><td>Boutique en ligne</td><td>À la demande (SSR), avec des copies en réserve</td><td>Le catalogue est à tous, le panier et le paiement à chacun</td></tr>\n<tr><td>Espace client</td><td>À la demande (SSR), après connexion</td><td>Chaque client ne doit voir que ses dossiers</td></tr>\n<tr><td>Simulateur, calculateur</td><td>Page statique, calcul dans le navigateur (CSR)</td><td>Le texte reste lisible par Google, la réponse est immédiate</td></tr>\n</tbody></table>\n<p>Le stock est le piège. Avec l'ISR, le premier visiteur après le délai voit encore l'ancien chiffre : pour une pièce unique ou la dernière chambre d'un hôtel, demandez du SSR. Quant à la boutique, ne la faites pas écrire de zéro. <a href=\"/services/shopify\">Shopify</a> fabrique déjà ses pages <a href=\"https://shopify.dev/docs/storefronts/themes/best-practices/performance\" rel=\"noopener noreferrer\" target=\"_blank\">à chaque demande</a>.</p>\n<p>Le prix, lui, suit le type de site. Chez Waimia, il est fixe : {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € HT pour une boutique, avec le détail à la page <a href=\"/services/site-web-ia\">création de site internet</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"tester\">Votre site actuel est-il statique ou dynamique ?</h2>\n<p>Dans Chrome, ouvrez une de vos pages, faites un clic droit, puis « Afficher le code source de la page ». Cherchez-y une phrase que vous lisez à l'écran.</p>\n<ul>\n<li><b>La phrase y est.</b> La page est arrivée toute faite, préparée d'avance ou fabriquée à la demande. Google et les assistants IA peuvent la lire.</li>\n<li><b>Elle n'y est pas.</b> Votre navigateur vient de construire la page : c'est du CSR. Un robot qui n'exécute pas de code n'y trouve presque rien.</li>\n</ul>\n<p>Ce test ne sépare pas le statique du SSR, qui livrent tous deux un texte complet. Là, seul votre prestataire peut répondre.</p>",
+      "html_en": "<h2 id=\"tester\">Votre site actuel est-il statique ou dynamique ?</h2>\n<p>Dans Chrome, ouvrez une de vos pages, faites un clic droit, puis « Afficher le code source de la page ». Cherchez-y une phrase que vous lisez à l'écran.</p>\n<ul>\n<li><b>La phrase y est.</b> La page est arrivée toute faite, préparée d'avance ou fabriquée à la demande. Google et les assistants IA peuvent la lire.</li>\n<li><b>Elle n'y est pas.</b> Votre navigateur vient de construire la page : c'est du CSR. Un robot qui n'exécute pas de code n'y trouve presque rien.</li>\n</ul>\n<p>Ce test ne sépare pas le statique du SSR, qui livrent tous deux un texte complet. Là, seul votre prestataire peut répondre.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"lexique\">SSG, SSR, CSR, ISR, PPR : quand la page est-elle fabriquée ?</h2>\n<p>Huit mots pour un seul choix, du plus courant au plus récent.</p>\n<h3 id=\"site-statique\">Site statique</h3>\n<p>Un site statique est un site dont les pages sont fabriquées à l'avance, en HTML, le langage que lit tout navigateur. Tous les visiteurs reçoivent le même fichier. Statique ne veut pas dire figé : la page peut porter un menu, une vidéo, un formulaire.</p>\n<h3 id=\"site-dynamique\">Site dynamique</h3>\n<p>Un site dynamique fabrique la page au moment de la visite, le plus souvent à partir d'une base de données. Il peut montrer à chacun un contenu différent, comme un panier ou une facture. En échange, un serveur travaille à chaque visite.</p>\n<h3 id=\"site-hybride\">Site hybride</h3>\n<p>Un site hybride réunit les deux : ses pages publiques sont préparées d'avance, ses pages personnelles calculées à la demande. Astro, Next.js et Nuxt laissent choisir page par page.</p>\n<h3 id=\"ssg\">SSG, la génération statique</h3>\n<p>Le SSG (static site generation) prépare toutes les pages en une fois, avant la mise en ligne ; le serveur n'a plus qu'à les envoyer. Un texte corrigé demande une nouvelle construction. Le sigle désigne aussi l'outil qui s'en charge, comme Hugo ou Astro.</p>\n<h3 id=\"ssr\">SSR, le rendu côté serveur</h3>\n<p>Le SSR (server-side rendering) fabrique le HTML à chaque demande, sur un serveur, avec les données du moment. Le visiteur reçoit une page complète et à jour, un peu plus tard qu'une page déjà prête.</p>\n<h3 id=\"csr\">CSR, le rendu côté client</h3>\n<p>Le CSR (client-side rendering) envoie une page presque vide et du code JavaScript ; le navigateur du visiteur l'exécute pour construire l'écran. Il convient à un outil, comme un simulateur, et mal à un texte que l'on doit trouver sur Google.</p>\n<h3 id=\"isr\">ISR, la régénération statique incrémentale</h3>\n<p>L'ISR (incremental static regeneration) sert une page statique et la refait en coulisses, au bout d'un délai ou quand un signal le demande. Passé ce délai, le visiteur suivant lit encore l'ancienne version pendant que la nouvelle se prépare. Next.js conseille <a href=\"https://nextjs.org/docs/app/guides/incremental-static-regeneration\" rel=\"noopener noreferrer\" target=\"_blank\">une heure plutôt qu'une seconde</a>.</p>\n<h3 id=\"ppr\">PPR, le prérendu partiel</h3>\n<p>Le PPR (partial prerendering) envoie tout de suite la partie fixe de la page, sa coquille, puis les morceaux propres au visiteur, dès qu'ils sont prêts. Le terme vient de Next.js, qui l'active aujourd'hui avec <a href=\"https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheComponents\" rel=\"noopener noreferrer\" target=\"_blank\">Cache Components</a>.</p>",
+      "html_en": "<h2 id=\"lexique\">SSG, SSR, CSR, ISR, PPR : quand la page est-elle fabriquée ?</h2>\n<p>Huit mots pour un seul choix, du plus courant au plus récent.</p>\n<h3 id=\"site-statique\">Site statique</h3>\n<p>Un site statique est un site dont les pages sont fabriquées à l'avance, en HTML, le langage que lit tout navigateur. Tous les visiteurs reçoivent le même fichier. Statique ne veut pas dire figé : la page peut porter un menu, une vidéo, un formulaire.</p>\n<h3 id=\"site-dynamique\">Site dynamique</h3>\n<p>Un site dynamique fabrique la page au moment de la visite, le plus souvent à partir d'une base de données. Il peut montrer à chacun un contenu différent, comme un panier ou une facture. En échange, un serveur travaille à chaque visite.</p>\n<h3 id=\"site-hybride\">Site hybride</h3>\n<p>Un site hybride réunit les deux : ses pages publiques sont préparées d'avance, ses pages personnelles calculées à la demande. Astro, Next.js et Nuxt laissent choisir page par page.</p>\n<h3 id=\"ssg\">SSG, la génération statique</h3>\n<p>Le SSG (static site generation) prépare toutes les pages en une fois, avant la mise en ligne ; le serveur n'a plus qu'à les envoyer. Un texte corrigé demande une nouvelle construction. Le sigle désigne aussi l'outil qui s'en charge, comme Hugo ou Astro.</p>\n<h3 id=\"ssr\">SSR, le rendu côté serveur</h3>\n<p>Le SSR (server-side rendering) fabrique le HTML à chaque demande, sur un serveur, avec les données du moment. Le visiteur reçoit une page complète et à jour, un peu plus tard qu'une page déjà prête.</p>\n<h3 id=\"csr\">CSR, le rendu côté client</h3>\n<p>Le CSR (client-side rendering) envoie une page presque vide et du code JavaScript ; le navigateur du visiteur l'exécute pour construire l'écran. Il convient à un outil, comme un simulateur, et mal à un texte que l'on doit trouver sur Google.</p>\n<h3 id=\"isr\">ISR, la régénération statique incrémentale</h3>\n<p>L'ISR (incremental static regeneration) sert une page statique et la refait en coulisses, au bout d'un délai ou quand un signal le demande. Passé ce délai, le visiteur suivant lit encore l'ancienne version pendant que la nouvelle se prépare. Next.js conseille <a href=\"https://nextjs.org/docs/app/guides/incremental-static-regeneration\" rel=\"noopener noreferrer\" target=\"_blank\">une heure plutôt qu'une seconde</a>.</p>\n<h3 id=\"ppr\">PPR, le prérendu partiel</h3>\n<p>Le PPR (partial prerendering) envoie tout de suite la partie fixe de la page, sa coquille, puis les morceaux propres au visiteur, dès qu'ils sont prêts. Le terme vient de Next.js, qui l'active aujourd'hui avec <a href=\"https://nextjs.org/docs/app/api-reference/config/next-config-js/cacheComponents\" rel=\"noopener noreferrer\" target=\"_blank\">Cache Components</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"mise-a-jour\">D'où part la page, et comment reste-t-elle à jour ?</h2>\n<h3 id=\"build\">Build</h3>\n<p>Le build est la construction du site : un programme lit les textes et les gabarits, puis produit les fichiers à mettre en ligne. Un contrôle peut y refuser un lien cassé ou une page sans titre, avant qu'un client ne les voie.</p>\n<h3 id=\"cdn\">CDN</h3>\n<p>Un CDN (content delivery network) est un réseau de serveurs installés en de nombreux endroits, qui gardent chacun une copie de vos pages. Le visiteur est servi par le plus proche. Le réseau encaisse aussi mieux une pointe de visites.</p>\n<h3 id=\"ttfb\">TTFB</h3>\n<p>Le TTFB (time to first byte) mesure l'attente entre le clic et l'arrivée des premières données de la page. Google, sur son site web.dev, conseille <a href=\"https://web.dev/articles/ttfb\" rel=\"noopener noreferrer\" target=\"_blank\">0,8 seconde au plus</a> et juge mauvais ce qui dépasse 1,8 seconde.</p>\n<h3 id=\"stale-while-revalidate\">Stale-while-revalidate</h3>\n<p>Stale-while-revalidate est une consigne donnée au cache, la réserve de copies : servir l'ancienne version tout de suite, et chercher la nouvelle pendant ce temps. Personne n'attend, mais un visiteur peut lire une information un peu dépassée.</p>\n<h3 id=\"revalidation\">Revalidation à la demande</h3>\n<p>La revalidation à la demande refait une page dès qu'un signal arrive, sans attendre la fin d'un délai. Vous corrigez un prix dans votre outil de rédaction ; il prévient le site par un webhook, un message automatique entre logiciels.</p>\n<h3 id=\"serverless\">Fonction serverless</h3>\n<p>Une fonction serverless est un petit programme, posé chez un hébergeur, qui ne tourne que lorsqu'on l'appelle, par exemple pour recevoir un formulaire. Un serveur existe bien, mais vous n'avez pas à l'entretenir, et la facture suit l'usage.</p>\n<h3 id=\"edge\">Edge, le rendu en périphérie</h3>\n<p>Le rendu en périphérie (edge) exécute le code sur des serveurs proches du visiteur ; une fonction edge est une fonction serverless installée là. Nuxt y voit <a href=\"https://nuxt.com/docs/4.x/guide/concepts/rendering\" rel=\"noopener noreferrer\" target=\"_blank\">un lieu plus qu'un mode de rendu</a>. Le gain fond si la base de données, elle, reste loin.</p>",
+      "html_en": "<h2 id=\"mise-a-jour\">D'où part la page, et comment reste-t-elle à jour ?</h2>\n<h3 id=\"build\">Build</h3>\n<p>Le build est la construction du site : un programme lit les textes et les gabarits, puis produit les fichiers à mettre en ligne. Un contrôle peut y refuser un lien cassé ou une page sans titre, avant qu'un client ne les voie.</p>\n<h3 id=\"cdn\">CDN</h3>\n<p>Un CDN (content delivery network) est un réseau de serveurs installés en de nombreux endroits, qui gardent chacun une copie de vos pages. Le visiteur est servi par le plus proche. Le réseau encaisse aussi mieux une pointe de visites.</p>\n<h3 id=\"ttfb\">TTFB</h3>\n<p>Le TTFB (time to first byte) mesure l'attente entre le clic et l'arrivée des premières données de la page. Google, sur son site web.dev, conseille <a href=\"https://web.dev/articles/ttfb\" rel=\"noopener noreferrer\" target=\"_blank\">0,8 seconde au plus</a> et juge mauvais ce qui dépasse 1,8 seconde.</p>\n<h3 id=\"stale-while-revalidate\">Stale-while-revalidate</h3>\n<p>Stale-while-revalidate est une consigne donnée au cache, la réserve de copies : servir l'ancienne version tout de suite, et chercher la nouvelle pendant ce temps. Personne n'attend, mais un visiteur peut lire une information un peu dépassée.</p>\n<h3 id=\"revalidation\">Revalidation à la demande</h3>\n<p>La revalidation à la demande refait une page dès qu'un signal arrive, sans attendre la fin d'un délai. Vous corrigez un prix dans votre outil de rédaction ; il prévient le site par un webhook, un message automatique entre logiciels.</p>\n<h3 id=\"serverless\">Fonction serverless</h3>\n<p>Une fonction serverless est un petit programme, posé chez un hébergeur, qui ne tourne que lorsqu'on l'appelle, par exemple pour recevoir un formulaire. Un serveur existe bien, mais vous n'avez pas à l'entretenir, et la facture suit l'usage.</p>\n<h3 id=\"edge\">Edge, le rendu en périphérie</h3>\n<p>Le rendu en périphérie (edge) exécute le code sur des serveurs proches du visiteur ; une fonction edge est une fonction serverless installée là. Nuxt y voit <a href=\"https://nuxt.com/docs/4.x/guide/concepts/rendering\" rel=\"noopener noreferrer\" target=\"_blank\">un lieu plus qu'un mode de rendu</a>. Le gain fond si la base de données, elle, reste loin.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"interactivite\">Hydratation et îlots : d'où vient ce qui bouge à l'écran ?</h2>\n<h3 id=\"hydratation\">Hydratation</h3>\n<p>L'hydratation est le moment où le JavaScript se branche sur une page déjà affichée, pour que ses boutons répondent. Tant qu'elle n'est pas finie, la page a l'air prête <a href=\"https://web.dev/articles/rendering-on-the-web\" rel=\"noopener noreferrer\" target=\"_blank\">et ne réagit pas</a>, surtout sur un téléphone.</p>\n<h3 id=\"ilots\">Hydratation partielle et îlots</h3>\n<p>L'hydratation partielle ne branche du code que sur les pièces qui en ont besoin, comme un carrousel ou un calculateur. Ces pièces sont des îlots ; autour d'elles, la page reste du HTML léger. C'est <a href=\"https://docs.astro.build/fr/concepts/islands/\" rel=\"noopener noreferrer\" target=\"_blank\">le modèle d'Astro</a>.</p>\n<h3 id=\"ilot-de-serveur\">Îlot de serveur</h3>\n<p>Un îlot de serveur (server island, chez Astro) est une pièce fabriquée à part, à la demande, dans une page déjà prête, comme un prénom ou un panier. La page s'affiche <a href=\"https://docs.astro.build/fr/guides/server-islands/\" rel=\"noopener noreferrer\" target=\"_blank\">sans l'attendre</a>, avec un contenu provisoire à la place.</p>\n<h3 id=\"streaming\">SSR en flux, ou streaming</h3>\n<p>Le SSR en flux envoie la page par morceaux, à mesure que le serveur les termine. Le titre et le texte s'affichent d'abord ; la partie lente, comme un stock lu dans un autre logiciel, arrive ensuite.</p>",
+      "html_en": "<h2 id=\"interactivite\">Hydratation et îlots : d'où vient ce qui bouge à l'écran ?</h2>\n<h3 id=\"hydratation\">Hydratation</h3>\n<p>L'hydratation est le moment où le JavaScript se branche sur une page déjà affichée, pour que ses boutons répondent. Tant qu'elle n'est pas finie, la page a l'air prête <a href=\"https://web.dev/articles/rendering-on-the-web\" rel=\"noopener noreferrer\" target=\"_blank\">et ne réagit pas</a>, surtout sur un téléphone.</p>\n<h3 id=\"ilots\">Hydratation partielle et îlots</h3>\n<p>L'hydratation partielle ne branche du code que sur les pièces qui en ont besoin, comme un carrousel ou un calculateur. Ces pièces sont des îlots ; autour d'elles, la page reste du HTML léger. C'est <a href=\"https://docs.astro.build/fr/concepts/islands/\" rel=\"noopener noreferrer\" target=\"_blank\">le modèle d'Astro</a>.</p>\n<h3 id=\"ilot-de-serveur\">Îlot de serveur</h3>\n<p>Un îlot de serveur (server island, chez Astro) est une pièce fabriquée à part, à la demande, dans une page déjà prête, comme un prénom ou un panier. La page s'affiche <a href=\"https://docs.astro.build/fr/guides/server-islands/\" rel=\"noopener noreferrer\" target=\"_blank\">sans l'attendre</a>, avec un contenu provisoire à la place.</p>\n<h3 id=\"streaming\">SSR en flux, ou streaming</h3>\n<p>Le SSR en flux envoie la page par morceaux, à mesure que le serveur les termine. Le titre et le texte s'affichent d'abord ; la partie lente, comme un stock lu dans un autre logiciel, arrive ensuite.</p>"
+    },
+    {
+      "type": "lead-capture-band",
+      "lead_magnet": "grille-audit-site-internet",
+      "background": "ink",
+      "anchor_id": "recevoir-grille-audit-site",
+      "kicker_fr": "Grille d'audit, PDF gratuit",
+      "kicker_en": "Grille d'audit, PDF gratuit",
+      "h2_fr": "Votre site est-il à refaire ? Notez-le avec la grille",
+      "h2_en": "Votre site est-il à refaire ? Notez-le avec la grille"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"contenus\">CMS headless, JAMstack, MDX : où vivent vos textes ?</h2>\n<h3 id=\"cms-headless\">CMS headless</h3>\n<p>Un CMS est le logiciel où l'on écrit les pages d'un site. Headless, « sans tête », il ne garde que l'écran de rédaction et envoie les textes au site, qui les met en forme. Contentful, Strapi et Sanity travaillent ainsi.</p>\n<h3 id=\"jamstack\">JAMstack</h3>\n<p>La JAMstack est une façon de construire un site avec des pages préparées d'avance, complétées par du JavaScript et par des API, les portes d'entrée d'autres logiciels. <a href=\"https://jamstack.org/what-is-jamstack/\" rel=\"noopener noreferrer\" target=\"_blank\">Le mot est né</a> chez l'hébergeur Netlify.</p>\n<h3 id=\"markdown\">Markdown (.md)</h3>\n<p>Le Markdown est une façon d'écrire un texte avec des signes simples : un dièse pour un titre, un tiret pour une liste. Le fichier s'ouvre dans n'importe quel éditeur et se transforme en page HTML.</p>\n<h3 id=\"mdx\">MDX (.mdx)</h3>\n<p>Le MDX est du Markdown qui accepte aussi des composants, des pièces prêtes comme un graphique ou un bouton de réservation. L'auteur écrit son texte, puis appelle la pièce par son nom.</p>\n<h3 id=\"astro\">Fichier .astro</h3>\n<p>Un fichier .astro est un gabarit d'Astro : il décrit la mise en page d'un type de page. Son code s'exécute à la construction ou sur le serveur, et le visiteur reçoit <a href=\"https://docs.astro.build/en/basics/astro-components/\" rel=\"noopener noreferrer\" target=\"_blank\">du HTML</a>, sauf pour les pièces que l'on choisit d'animer.</p>",
+      "html_en": "<h2 id=\"contenus\">CMS headless, JAMstack, MDX : où vivent vos textes ?</h2>\n<h3 id=\"cms-headless\">CMS headless</h3>\n<p>Un CMS est le logiciel où l'on écrit les pages d'un site. Headless, « sans tête », il ne garde que l'écran de rédaction et envoie les textes au site, qui les met en forme. Contentful, Strapi et Sanity travaillent ainsi.</p>\n<h3 id=\"jamstack\">JAMstack</h3>\n<p>La JAMstack est une façon de construire un site avec des pages préparées d'avance, complétées par du JavaScript et par des API, les portes d'entrée d'autres logiciels. <a href=\"https://jamstack.org/what-is-jamstack/\" rel=\"noopener noreferrer\" target=\"_blank\">Le mot est né</a> chez l'hébergeur Netlify.</p>\n<h3 id=\"markdown\">Markdown (.md)</h3>\n<p>Le Markdown est une façon d'écrire un texte avec des signes simples : un dièse pour un titre, un tiret pour une liste. Le fichier s'ouvre dans n'importe quel éditeur et se transforme en page HTML.</p>\n<h3 id=\"mdx\">MDX (.mdx)</h3>\n<p>Le MDX est du Markdown qui accepte aussi des composants, des pièces prêtes comme un graphique ou un bouton de réservation. L'auteur écrit son texte, puis appelle la pièce par son nom.</p>\n<h3 id=\"astro\">Fichier .astro</h3>\n<p>Un fichier .astro est un gabarit d'Astro : il décrit la mise en page d'un type de page. Son code s'exécute à la construction ou sur le serveur, et le visiteur reçoit <a href=\"https://docs.astro.build/en/basics/astro-components/\" rel=\"noopener noreferrer\" target=\"_blank\">du HTML</a>, sauf pour les pièces que l'on choisit d'animer.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"outils\">Astro, Next.js, Hugo : quel outil fait quoi ?</h2>\n<p>Choisissez le mode d'abord. La plupart des outils savent aujourd'hui en changer d'une page à l'autre.</p>\n<table><thead><tr><th>L'outil</th><th>Ce qu'il fait</th><th>Ce qu'il faut savoir</th></tr></thead><tbody>\n<tr><td>Hugo, Jekyll, Eleventy</td><td>Du statique seulement</td><td>Jekyll : aucune version depuis janvier 2025. Eleventy devient Build Awesome</td></tr>\n<tr><td>Astro</td><td>Du statique par défaut, à la demande là où il le faut</td><td>Pensé pour les sites de contenu, libre et gratuit</td></tr>\n<tr><td>Next.js</td><td>Les cinq modes</td><td>Pensé pour les applications ; demande un développeur React</td></tr>\n<tr><td>Nuxt</td><td>À la demande par défaut, réglable page par page</td><td>Le cousin de Next.js, pour les développeurs Vue</td></tr>\n<tr><td>Gatsby</td><td>Du statique, et à la demande depuis sa version 4</td><td>Presque à l'arrêt : aucune version majeure depuis 2022</td></tr>\n<tr><td>Rails, Django, Laravel</td><td>À la demande (SSR)</td><td>Faits pour un logiciel relié à une base de données</td></tr>\n</tbody></table>\n<h3 id=\"conseils-perimes\">Quatre conseils périmés que l'on vous donnera encore</h3>\n<ul>\n<li><b>« Astro ne fait que du statique. »</b> Il fabrique aussi des pages <a href=\"https://docs.astro.build/fr/guides/on-demand-rendering/\" rel=\"noopener noreferrer\" target=\"_blank\">à la demande</a> et des îlots de serveur. Depuis sa version 7, sortie en juin 2026, il sait garder ces pages <a href=\"https://docs.astro.build/fr/guides/caching/\" rel=\"noopener noreferrer\" target=\"_blank\">en réserve et les rafraîchir</a>.</li>\n<li><b>« Prenez Gatsby pour un site hybride. »</b> Il <a href=\"https://github.com/gatsbyjs/gatsby/releases\" rel=\"noopener noreferrer\" target=\"_blank\">reçoit encore des correctifs</a>, le dernier en décembre 2026. Je ne commencerais plus rien avec lui.</li>\n<li><b>« Activez le PPR. »</b> Next.js a retiré ce réglage : Cache Components l'a remplacé, et un projet neuf l'a d'office.</li>\n<li><b>« Mettez tout sur l'edge. »</b> Vercel <a href=\"https://vercel.com/docs/functions/runtimes/edge\" rel=\"noopener noreferrer\" target=\"_blank\">recommande maintenant de quitter</a> son moteur Edge pour Node.js, plus rapide et plus fiable selon lui. Le CDN garde tout son intérêt pour les pages déjà prêtes.</li>\n</ul>",
+      "html_en": "<h2 id=\"outils\">Astro, Next.js, Hugo : quel outil fait quoi ?</h2>\n<p>Choisissez le mode d'abord. La plupart des outils savent aujourd'hui en changer d'une page à l'autre.</p>\n<table><thead><tr><th>L'outil</th><th>Ce qu'il fait</th><th>Ce qu'il faut savoir</th></tr></thead><tbody>\n<tr><td>Hugo, Jekyll, Eleventy</td><td>Du statique seulement</td><td>Jekyll : aucune version depuis janvier 2025. Eleventy devient Build Awesome</td></tr>\n<tr><td>Astro</td><td>Du statique par défaut, à la demande là où il le faut</td><td>Pensé pour les sites de contenu, libre et gratuit</td></tr>\n<tr><td>Next.js</td><td>Les cinq modes</td><td>Pensé pour les applications ; demande un développeur React</td></tr>\n<tr><td>Nuxt</td><td>À la demande par défaut, réglable page par page</td><td>Le cousin de Next.js, pour les développeurs Vue</td></tr>\n<tr><td>Gatsby</td><td>Du statique, et à la demande depuis sa version 4</td><td>Presque à l'arrêt : aucune version majeure depuis 2022</td></tr>\n<tr><td>Rails, Django, Laravel</td><td>À la demande (SSR)</td><td>Faits pour un logiciel relié à une base de données</td></tr>\n</tbody></table>\n<h3 id=\"conseils-perimes\">Quatre conseils périmés que l'on vous donnera encore</h3>\n<ul>\n<li><b>« Astro ne fait que du statique. »</b> Il fabrique aussi des pages <a href=\"https://docs.astro.build/fr/guides/on-demand-rendering/\" rel=\"noopener noreferrer\" target=\"_blank\">à la demande</a> et des îlots de serveur. Depuis sa version 7, sortie en juin 2026, il sait garder ces pages <a href=\"https://docs.astro.build/fr/guides/caching/\" rel=\"noopener noreferrer\" target=\"_blank\">en réserve et les rafraîchir</a>.</li>\n<li><b>« Prenez Gatsby pour un site hybride. »</b> Il <a href=\"https://github.com/gatsbyjs/gatsby/releases\" rel=\"noopener noreferrer\" target=\"_blank\">reçoit encore des correctifs</a>, le dernier en décembre 2026. Je ne commencerais plus rien avec lui.</li>\n<li><b>« Activez le PPR. »</b> Next.js a retiré ce réglage : Cache Components l'a remplacé, et un projet neuf l'a d'office.</li>\n<li><b>« Mettez tout sur l'edge. »</b> Vercel <a href=\"https://vercel.com/docs/functions/runtimes/edge\" rel=\"noopener noreferrer\" target=\"_blank\">recommande maintenant de quitter</a> son moteur Edge pour Node.js, plus rapide et plus fiable selon lui. Le CDN garde tout son intérêt pour les pages déjà prêtes.</li>\n</ul>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"google-ia\">Google et les IA : que lisent-ils de votre page ?</h2>\n<p>Google sait lire une page construite dans le navigateur, mais en deux temps : elle attend dans une file, quelques secondes ou davantage. Il <a href=\"https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">recommande toujours</a> de livrer la page déjà faite, et rappelle que « tous les robots n'utilisent pas forcément JavaScript ».</p>\n<p>Ceux des intelligences artificielles, par exemple. En décembre 2024, <a href=\"https://vercel.com/blog/the-rise-of-the-ai-crawler\" rel=\"noopener noreferrer\" target=\"_blank\">Vercel et MERJ ont mesuré</a> que les robots d'OpenAI, d'Anthropic et de Perplexity lisent le HTML reçu sans exécuter le code.</p>\n<p>Les assistants font de même quand on leur donne un lien. Dans <a href=\"https://www.searchengineworld.com/do-ai-assistants-actually-render-your-javascript-when-grounding-we-put-it-to-the-test\" rel=\"noopener noreferrer\" target=\"_blank\">un essai de Search Engine World</a>, en juin 2026, ChatGPT, Claude, Perplexity et même Gemini n'ont lu que ce HTML. Mistral, lui, a exécuté le code.</p>\n<p>La frontière ne passe donc pas entre statique et dynamique. SSG, ISR et SSR livrent tous un texte complet. Le CSR présente à ces robots une page vide, et un îlot de serveur leur échappe aussi, parce qu'<a href=\"https://docs.astro.build/fr/guides/server-islands/\" rel=\"noopener noreferrer\" target=\"_blank\">un script va le chercher</a> : n'y mettez rien que vous voulez voir cité.</p>\n<p>Être statique ne fait pas monter une page dans Google, mais la rend plus facile à garder rapide.</p>\n<p>Votre site est-il lu ? Faites vous-même <a href=\"/ressources/guides/audit-geo-pme\">les contrôles d'un audit GEO</a>, celui de votre visibilité dans les réponses des IA.</p>",
+      "html_en": "<h2 id=\"google-ia\">Google et les IA : que lisent-ils de votre page ?</h2>\n<p>Google sait lire une page construite dans le navigateur, mais en deux temps : elle attend dans une file, quelques secondes ou davantage. Il <a href=\"https://developers.google.com/search/docs/crawling-indexing/javascript/javascript-seo-basics?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">recommande toujours</a> de livrer la page déjà faite, et rappelle que « tous les robots n'utilisent pas forcément JavaScript ».</p>\n<p>Ceux des intelligences artificielles, par exemple. En décembre 2024, <a href=\"https://vercel.com/blog/the-rise-of-the-ai-crawler\" rel=\"noopener noreferrer\" target=\"_blank\">Vercel et MERJ ont mesuré</a> que les robots d'OpenAI, d'Anthropic et de Perplexity lisent le HTML reçu sans exécuter le code.</p>\n<p>Les assistants font de même quand on leur donne un lien. Dans <a href=\"https://www.searchengineworld.com/do-ai-assistants-actually-render-your-javascript-when-grounding-we-put-it-to-the-test\" rel=\"noopener noreferrer\" target=\"_blank\">un essai de Search Engine World</a>, en juin 2026, ChatGPT, Claude, Perplexity et même Gemini n'ont lu que ce HTML. Mistral, lui, a exécuté le code.</p>\n<p>La frontière ne passe donc pas entre statique et dynamique. SSG, ISR et SSR livrent tous un texte complet. Le CSR présente à ces robots une page vide, et un îlot de serveur leur échappe aussi, parce qu'<a href=\"https://docs.astro.build/fr/guides/server-islands/\" rel=\"noopener noreferrer\" target=\"_blank\">un script va le chercher</a> : n'y mettez rien que vous voulez voir cité.</p>\n<p>Être statique ne fait pas monter une page dans Google, mais la rend plus facile à garder rapide.</p>\n<p>Votre site est-il lu ? Faites vous-même <a href=\"/ressources/guides/audit-geo-pme\">les contrôles d'un audit GEO</a>, celui de votre visibilité dans les réponses des IA.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"questions-prestataire\">Que demander à votre prestataire avant de signer ?</h2>\n<table><thead><tr><th>Votre question</th><th>Ce qu'il faut entendre</th></tr></thead><tbody>\n<tr><td>Quelles pages ne seront pas statiques, et pourquoi ?</td><td>Une courte liste, avec une raison pour chacune</td></tr>\n<tr><td>Je corrige un prix à 10 h : quand mes clients le voient-ils ?</td><td>Un délai en minutes, et le geste qui le déclenche</td></tr>\n<tr><td>Quels textes restent visibles sans JavaScript ?</td><td>Tous ceux que Google et les IA doivent lire</td></tr>\n<tr><td>Quel est le TTFB de trois sites que vous avez livrés ?</td><td>Moins de 0,8 seconde, mesuré devant vous</td></tr>\n<tr><td>Si le logiciel de stock tombe en panne, que voit le visiteur ?</td><td>La page, avec un message à la place du chiffre</td></tr>\n<tr><td>De quand date la dernière version de l'outil ?</td><td>De moins d'un an, avec une adresse pour le vérifier</td></tr>\n<tr><td>Combien coûte l'hébergement si les visites doublent ?</td><td>Un montant, et ce qui le ferait bouger</td></tr>\n</tbody></table>\n<p>« Ne vous inquiétez pas, c'est technique » est aussi une réponse. Elle vous apprend qui décidera à votre place. Pour le reste du projet, du budget à la livraison, recopiez <a href=\"/ressources/guides/cahier-des-charges-site-internet\">le cahier des charges rempli</a>.</p>",
+      "html_en": "<h2 id=\"questions-prestataire\">Que demander à votre prestataire avant de signer ?</h2>\n<table><thead><tr><th>Votre question</th><th>Ce qu'il faut entendre</th></tr></thead><tbody>\n<tr><td>Quelles pages ne seront pas statiques, et pourquoi ?</td><td>Une courte liste, avec une raison pour chacune</td></tr>\n<tr><td>Je corrige un prix à 10 h : quand mes clients le voient-ils ?</td><td>Un délai en minutes, et le geste qui le déclenche</td></tr>\n<tr><td>Quels textes restent visibles sans JavaScript ?</td><td>Tous ceux que Google et les IA doivent lire</td></tr>\n<tr><td>Quel est le TTFB de trois sites que vous avez livrés ?</td><td>Moins de 0,8 seconde, mesuré devant vous</td></tr>\n<tr><td>Si le logiciel de stock tombe en panne, que voit le visiteur ?</td><td>La page, avec un message à la place du chiffre</td></tr>\n<tr><td>De quand date la dernière version de l'outil ?</td><td>De moins d'un an, avec une adresse pour le vérifier</td></tr>\n<tr><td>Combien coûte l'hébergement si les visites doublent ?</td><td>Un montant, et ce qui le ferait bouger</td></tr>\n</tbody></table>\n<p>« Ne vous inquiétez pas, c'est technique » est aussi une réponse. Elle vous apprend qui décidera à votre place. Pour le reste du projet, du budget à la livraison, recopiez <a href=\"/ressources/guides/cahier-des-charges-site-internet\">le cahier des charges rempli</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"notre-choix\">Pourquoi je choisis Astro, Git et un assistant qui publie</h2>\n<p>Chez Waimia, un site neuf est statique par défaut, et je ne le fais plus sur WordPress, Webflow ou Framer. Je l'écris avec Astro. Vos textes sont des fichiers, rangés dans un dépôt Git, l'outil qui garde chaque version. Un assistant IA y est branché : vous écrivez ce qui change, il prépare la page, et rien ne part sans votre accord.</p>\n<p>La preuve est sous vos yeux. Ce site comptait 276 pages le 25 décembre 2026, toutes prêtes en HTML. Ce jour-là, au test mobile de Google, notre page <a href=\"/services/systemes-operationnels-ia\">automatisation IA</a> et celle de <a href=\"/implantations/bordeaux\">Bordeaux</a> affichaient leur contenu principal en 1,3 seconde ; l'accueil, plus illustré, en 1,7. <a href=\"https://pagespeed.web.dev/\" rel=\"noopener noreferrer\" target=\"_blank\">Refaites la mesure</a>, puis lancez-la sur votre site.</p>\n<p>Ce choix a ses limites. Une correction n'apparaît qu'une fois le site reconstruit. Il n'y a pas d'écran de rédaction par défaut : il s'ajoute, avec un CMS headless, comme chez Amploi. Et un nouveau type de page reste un travail de développeur. Si cela vous bloque, gardez votre outil : un assistant se branche aussi sur <a href=\"/services/wordpress#agent-wordpress\">un site WordPress</a>.</p>\n<p>La chaîne complète, avec ses prix, est à la page <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>. Vous partez d'un prototype Lovable ? Voyez <a href=\"/services/mvp-saas#lovable\">ce qui se garde et ce qui se reprend</a>. Vous hésitez entre WordPress, Webflow et Shopify ? Lisez <a href=\"/services/site-web-ia#plateforme\">ce que nous prenons pour un site neuf</a>.</p>",
+      "html_en": "<h2 id=\"notre-choix\">Pourquoi je choisis Astro, Git et un assistant qui publie</h2>\n<p>Chez Waimia, un site neuf est statique par défaut, et je ne le fais plus sur WordPress, Webflow ou Framer. Je l'écris avec Astro. Vos textes sont des fichiers, rangés dans un dépôt Git, l'outil qui garde chaque version. Un assistant IA y est branché : vous écrivez ce qui change, il prépare la page, et rien ne part sans votre accord.</p>\n<p>La preuve est sous vos yeux. Ce site comptait 276 pages le 25 décembre 2026, toutes prêtes en HTML. Ce jour-là, au test mobile de Google, notre page <a href=\"/services/systemes-operationnels-ia\">automatisation IA</a> et celle de <a href=\"/implantations/bordeaux\">Bordeaux</a> affichaient leur contenu principal en 1,3 seconde ; l'accueil, plus illustré, en 1,7. <a href=\"https://pagespeed.web.dev/\" rel=\"noopener noreferrer\" target=\"_blank\">Refaites la mesure</a>, puis lancez-la sur votre site.</p>\n<p>Ce choix a ses limites. Une correction n'apparaît qu'une fois le site reconstruit. Il n'y a pas d'écran de rédaction par défaut : il s'ajoute, avec un CMS headless, comme chez Amploi. Et un nouveau type de page reste un travail de développeur. Si cela vous bloque, gardez votre outil : un assistant se branche aussi sur <a href=\"/services/wordpress#agent-wordpress\">un site WordPress</a>.</p>\n<p>La chaîne complète, avec ses prix, est à la page <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>. Vous partez d'un prototype Lovable ? Voyez <a href=\"/services/mvp-saas#lovable\">ce qui se garde et ce qui se reprend</a>. Vous hésitez entre WordPress, Webflow et Shopify ? Lisez <a href=\"/services/site-web-ia#plateforme\">ce que nous prenons pour un site neuf</a>.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Site statique ou dynamique : vos questions",
+      "h2_en": "Site statique ou dynamique : vos questions",
+      "items": [
+        {
+          "q_fr": "Un site statique peut-il avoir un formulaire ?",
+          "q_en": "Un site statique peut-il avoir un formulaire ?",
+          "a_fr": "Oui. La page est statique, et l'envoi part vers une fonction serverless ou un service extérieur : c'est ainsi que marche le formulaire de contact de ce site. Un paiement suit le même chemin, confié à un service spécialisé.",
+          "a_en": "Oui. La page est statique, et l'envoi part vers une fonction serverless ou un service extérieur : c'est ainsi que marche le formulaire de contact de ce site. Un paiement suit le même chemin, confié à un service spécialisé."
+        },
+        {
+          "q_fr": "WordPress est-il statique ou dynamique ?",
+          "q_en": "WordPress est-il statique ou dynamique ?",
+          "a_fr": "Dynamique : il assemble chaque page à partir d'une base de données. Une extension de cache peut <a href=\"https://developer.wordpress.org/advanced-administration/performance/cache/\" rel=\"noopener noreferrer\" target=\"_blank\">en garder des copies</a>, servies ensuite comme de simples fichiers. Vous vous rapprochez alors du statique, avec une extension de plus à tenir à jour.",
+          "a_en": "Dynamique : il assemble chaque page à partir d'une base de données. Une extension de cache peut <a href=\"https://developer.wordpress.org/advanced-administration/performance/cache/\" rel=\"noopener noreferrer\" target=\"_blank\">en garder des copies</a>, servies ensuite comme de simples fichiers. Vous vous rapprochez alors du statique, avec une extension de plus à tenir à jour."
+        },
+        {
+          "q_fr": "SSR ou CSR : lequel est le plus rapide ?",
+          "q_en": "SSR ou CSR : lequel est le plus rapide ?",
+          "a_fr": "Pour lire une première page, le SSR : elle arrive complète, alors qu'en CSR le téléphone doit charger puis exécuter le code avant d'afficher un texte. Le CSR prend sa revanche dans un outil que l'on garde ouvert, où un clic ne recharge pas toute la page.",
+          "a_en": "Pour lire une première page, le SSR : elle arrive complète, alors qu'en CSR le téléphone doit charger puis exécuter le code avant d'afficher un texte. Le CSR prend sa revanche dans un outil que l'on garde ouvert, où un clic ne recharge pas toute la page."
+        },
+        {
+          "q_fr": "Un site statique coûte-t-il moins cher ?",
+          "q_en": "Un site statique coûte-t-il moins cher ?",
+          "a_fr": "À construire, non : le prix suit le nombre de pages et les textes. À héberger, souvent oui, puisque rien ne se calcule à chaque visite. Chez Waimia, l'entretien est facultatif, dès {{prix.web.maintenance.essentielle}} € HT par mois, {{prix.hebergement}} € d'hébergement compris.",
+          "a_en": "À construire, non : le prix suit le nombre de pages et les textes. À héberger, souvent oui, puisque rien ne se calcule à chaque visite. Chez Waimia, l'entretien est facultatif, dès {{prix.web.maintenance.essentielle}} € HT par mois, {{prix.hebergement}} € d'hébergement compris."
+        },
+        {
+          "q_fr": "Mon site est en CSR : faut-il le refaire ?",
+          "q_en": "Mon site est en CSR : faut-il le refaire ?",
+          "a_fr": "Pas toujours. Si seules des pages privées se construisent dans le navigateur, rien ne presse. Si vos pages publiques arrivent vides, demandez d'abord leur prérendu, c'est-à-dire leur fabrication à l'avance avec le même outil. Refaire se discute quand il ne sait pas le faire.",
+          "a_en": "Pas toujours. Si seules des pages privées se construisent dans le navigateur, rien ne presse. Si vos pages publiques arrivent vides, demandez d'abord leur prérendu, c'est-à-dire leur fabrication à l'avance avec le même outil. Refaire se discute quand il ne sait pas le faire."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "Pour aller plus loin",
+      "kicker_en": "Pour aller plus loin",
+      "cards": [
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Développement web sur mesure",
+          "title_en": "Développement web sur mesure",
+          "lead_fr": "Notre base Astro, les sites faits avec, et ce qu'elle coûte.",
+          "lead_en": "Notre base Astro, les sites faits avec, et ce qu'elle coûte.",
+          "href": "/services/sur-mesure-headless"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Cahier des charges de site internet",
+          "title_en": "Cahier des charges de site internet",
+          "lead_fr": "Dix rubriques à remplir, et la grille pour comparer les devis.",
+          "lead_en": "Dix rubriques à remplir, et la grille pour comparer les devis.",
+          "href": "/ressources/guides/cahier-des-charges-site-internet"
+        },
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Refonte de site internet",
+          "title_en": "Refonte de site internet",
+          "lead_fr": "Quand corriger suffit, quand refaire, et vos places sur Google.",
+          "lead_en": "Quand corriger suffit, quand refaire, et vos places sur Google.",
+          "href": "/ressources/guides/refonte-site-internet"
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "rounded": true,
+      "kicker_fr": "Avant de signer un devis",
+      "kicker_en": "Avant de signer un devis",
+      "h2_fr": "Un sigle vous arrête ? Ouvrons votre site ensemble",
+      "h2_en": "Un sigle vous arrête ? Ouvrons votre site ensemble",
+      "subtitle_fr": "Je regarde avec vous ce que vos pages livrent à Google et aux IA, 45 minutes en visio, gratuitement. Vous savez ensuite, par écrit, lesquelles garder, lesquelles changer de mode, et si un site neuf se justifie.",
+      "subtitle_en": "Je regarde avec vous ce que vos pages livrent à Google et aux IA, 45 minutes en visio, gratuitement. Vous savez ensuite, par écrit, lesquelles garder, lesquelles changer de mode, et si un site neuf se justifie.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Réserver l'audit gratuit",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        },
+        {
+          "label_fr": "Voir le prix d'un site",
+          "label_en": "Voir le prix d'un site",
+          "href": "/tarifs/marketing-digital",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

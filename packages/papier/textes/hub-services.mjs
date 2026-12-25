@@ -2,12 +2,15 @@
 // a disparu n'est pas montrée ; un service publié sans ligne prend la sienne dans son contenu (voir `rayons`). Les prix viennent de src/data/pricing.ts.
 import LISTE from '../donnees/catalogue.mjs';
 import { duSite, euros } from '../donnees/code.mjs';
-const { AUDIT_DURATION_MIN: MIN, PILOT_FLOOR_EUR, SCOPING_SPRINT_EUR, SCOPING_SPRINT_HOURS, HOSTING_INCLUDED_EUR, TRAINING_FORMATS: [SESSION], WEB_PRICING_EUR: WEB } = await duSite();
+const { AUDIT_DURATION_MIN: MIN, PILOT_FLOOR_EUR, SCOPING_SPRINT_EUR, SCOPING_SPRINT_HOURS, HOSTING_INCLUDED_EUR, TRAINING_FORMATS: [SESSION], CLAUDE_TEAM_SETUP: EQUIPE, WEB_PRICING_EUR: WEB } = await duSite();
 
 const des = (n, ...suite) => [`Dès ${euros(n)} HT`, suite.join(', ')];
 const DEVIS = des(PILOT_FLOOR_EUR, 'une fois', 'sur devis'), CADRAGE = [`${euros(SCOPING_SPRINT_EUR)} HT`, `une fois, pour ${SCOPING_SPRINT_HOURS} heures`], FORMATION = des(SESSION.price, 'une fois', 'la session'), GRATUIT = ['Gratuit', `${MIN} minutes en visio`];
 const SITE = des(WEB.site.vitrine, 'une fois', 'à prix fixe'), BOUTIQUE = des(WEB.site.boutique, 'une fois', 'à prix fixe'), MVP = [`${euros(WEB.app.mvp)} HT`, 'une fois, à prix fixe'], MOBILE = des(WEB.app.mobile, 'une fois', 'sur devis'), PAGE = [`${euros(WEB.extra.page)} HT`, 'une fois, par page'];
-const ENTRETIEN = des(WEB.maintenance.essentielle, 'par mois', 'sans engagement'), VISIBILITE = des(WEB.pack.visibilite, 'par mois', '3 mois minimum'), PROSPECTION = des(WEB.option.prospection, 'par mois', '3 mois minimum'), ANNONCES = des(WEB.ads.essentiel, 'par mois', 'budget des annonces en plus');
+const ENTRETIEN = des(WEB.maintenance.essentielle, 'par mois', 'sans engagement'), VISIBILITE = des(WEB.pack.visibilite, 'par mois', '3 mois minimum'), PROSPECTION = des(WEB.option.prospection, 'par mois', '3 mois minimum'), ANNONCES = des(WEB.ads.leger, 'par mois', 'budget des annonces en plus');
+const INSTALLATION = [`${euros(EQUIPE.price)} HT`, `une fois, jusqu'à ${EQUIPE.people} personnes`]; // même prix que le cadrage, autre travail : chaque ligne dit ce qu'elle livre
+const REFERENCEMENT = des(WEB.seo.leger, 'par mois', '3 mois minimum'); // SEO et GEO Léger ; le pack Visibilité retravaille aussi le site
+const DEUX_VOIES = des(PILOT_FLOOR_EUR, 'une fois', 'sur devis ou à prix fixe'); // garder le site avec un agent : sur devis ; le quitter : à prix fixe
 
 const PROBLEMES = [
   { id: 'ressaisie', t: "On ressaisit d'un outil à l'autre",
@@ -19,6 +22,7 @@ const PROBLEMES = [
   { id: 'tableur', t: 'Le tableur ne suffit plus',
     premier: { nom: 'Logiciel métier sur mesure', slug: 'applications-internes', gain: "Un écran conçu avec ceux qui s'en servent.", prix: DEVIS }, services: [
     { slug: 'erp-crm-sur-mesure', dit: 'Aucun ERP ne suit notre façon de travailler.', nom: 'CRM et ERP sur mesure', sert: 'ventes, stocks, compta et clients', gain: 'Réunis, module par module.', prix: DEVIS },
+    { slug: 'agence-no-code', dit: 'Un outil simple suffirait, sans développeur.', nom: 'Agence no-code', sert: 'Claude, Make, Airtable ou Notion', gain: "L'outil qui suffit, monté sur vos données.", prix: DEVIS },
     { slug: 'mvp-saas', dit: "J'ai une idée de logiciel, ou déjà un prototype Lovable.", nom: 'MVP SaaS', sert: 'première version vendue par abonnement', gain: 'Comptes et paiement compris.', prix: MVP },
     { slug: 'application-mobile', dit: 'Sur le terrain, on remplit encore des bons papier.', nom: 'Application mobile', sert: 'sur iPhone et Android', gain: "Le bon arrive au bureau avant l'équipe.", prix: MOBILE }] },
   { id: 'reponses', t: 'On répond trop tard',
@@ -37,29 +41,30 @@ const PROBLEMES = [
     { slug: 'prospection-linkedin', dit: 'LinkedIn nous mange la matinée.', nom: 'Prospection LinkedIn', gain: 'Les messages sont prêts, vous les envoyez.', prix: PROSPECTION }] },
   { id: 'site', t: 'Notre site ne rapporte rien',
     premier: { nom: 'Création de site internet', slug: 'site-web-ia', gain: 'Vitrine, boutique ou site complet, à prix fixe.', prix: SITE }, services: [
-    { slug: 'wordpress', dit: "Mettre à jour notre WordPress nous fait peur.", nom: 'WordPress', sert: "l'outil pour publier votre site", gain: 'Repris, sauvegardé, tenu à jour. Livré chez Balzeo.', prix: SITE },
+    { slug: 'wordpress', dit: "Mettre à jour notre WordPress nous fait peur.", nom: 'WordPress', sert: 'le garder et lui parler, ou le quitter', gain: "S'il part, vos contenus et vos adresses suivent.", prix: DEUX_VOIES },
     { slug: 'shopify', dit: 'Chaque commande de la boutique finit dans un tableur.', nom: 'Shopify', sert: "l'outil pour vendre en ligne", gain: 'Boutique créée ou migrée, reliée au stock.', prix: BOUTIQUE },
-    { slug: 'webflow', dit: 'Il faut un développeur pour changer un mot.', nom: 'Webflow', sert: 'un site modifiable sans développeur', gain: 'Votre équipe corrige et publie seule.', prix: SITE },
-    { slug: 'sur-mesure-headless', dit: 'WordPress et Shopify sont trop étroits pour nous.', nom: 'Développement web sur mesure', gain: 'Un site codé, que votre équipe édite. Livré chez Amploi.', prix: SITE },
+    { slug: 'webflow', dit: "Notre site Webflow, personne n'ose y toucher.", nom: 'Webflow, Framer ou Wix', sert: 'lui parler, ou passer à notre système', gain: "Un agent IA à la place de l'écran d'administration.", prix: DEUX_VOIES },
+    { slug: 'sur-mesure-headless', dit: "On voudrait un site que l'équipe modifie sans apprendre un logiciel.", nom: 'Développement web sur mesure', gain: 'Un site Astro, modifié en parlant. Livré chez Createca.', prix: SITE },
     { slug: 'site-internet-artisan', dit: "On tape mon métier et ma commune : je n'y suis pas.", nom: "Site internet d'artisan", gain: 'Vos chantiers en photos, un numéro à toucher.', prix: SITE },
     { slug: 'site-internet-avocat', dit: "Que puis-je écrire sans froisser l'Ordre ?", nom: "Site internet d'avocat", gain: 'Cinq pages, dans les règles de la profession.', prix: SITE },
     { slug: 'site-internet-expert-comptable', dit: 'Un créateur compare trois cabinets, puis en appelle un.', nom: "Site internet d'expert-comptable", gain: 'Vos prix, vos logiciels, votre délai de réponse.', prix: SITE },
+    { slug: 'site-internet-restaurant', dit: "Notre carte en ligne date de l'été dernier.", nom: 'Site internet de restaurant', gain: 'La carte, les horaires, une table demandée en direct.', prix: SITE },
     { slug: 'landing-pages-tunnels', dit: 'Nous lançons une offre, il lui faut sa page.', nom: 'Création de landing page', gain: 'Une offre, une page, un formulaire.', prix: PAGE },
     { slug: 'maintenance-growth', dit: "Si le site tombe, qui s'en occupe ?", nom: 'Maintenance de site web', gain: `Mises à jour, sauvegardes et ${euros(HOSTING_INCLUDED_EUR.vercel + HOSTING_INCLUDED_EUR.base)} d'hébergement compris.`, prix: ENTRETIEN }],
     repere: "Repère : le site d'Amploi, formulaires et CRM compris, livré en six semaines." },
   { id: 'visibilite', t: 'On ne nous trouve pas',
-    premier: { nom: 'Agence SEO pour PME', slug: 'seo-geo-contenu', sert: 'vos pages trouvées sur Google', gain: 'Des pages et des articles, chaque mois.', prix: VISIBILITE }, services: [
+    premier: { nom: 'Agence SEO pour PME', slug: 'seo-geo-contenu', sert: 'vos pages trouvées sur Google', gain: `${WEB.seo.articles} articles par mois, ou ${WEB.seo.articlesVisibilite} et le site retravaillé.`, prix: REFERENCEMENT }, services: [
     { slug: 'seo-local', dit: 'Dans notre ville, les autres sortent avant nous.', nom: 'SEO local', gain: 'Fiche Google, pages par ville. Livré chez Desangles Peinture.', prix: VISIBILITE },
-    { slug: 'referencement-ia', dit: 'ChatGPT cite nos concurrents.', nom: 'Référencement IA', gain: 'Des pages citables, mesurées avant et après.', prix: VISIBILITE },
-    { slug: 'redaction-seo-contenu', dit: 'Notre blog est arrêté depuis deux ans.', nom: 'Rédaction SEO', gain: 'Des articles relus, signés et datés.', prix: VISIBILITE },
+    { slug: 'referencement-ia', dit: 'ChatGPT cite nos concurrents.', nom: 'Référencement IA', gain: 'Vos citations relevées, des articles faits pour être cités.', prix: REFERENCEMENT },
+    { slug: 'redaction-seo-contenu', dit: 'Notre blog est arrêté depuis deux ans.', nom: 'Rédaction SEO', gain: 'Des articles relus, signés et datés.', prix: REFERENCEMENT },
     { slug: 'audit-seo-technique', dit: 'Nos pages existent, Google les ignore.', nom: 'Audit SEO technique', gain: 'Un rapport lisible, des correctifs classés.', prix: VISIBILITE },
-    { slug: 'publicite-en-ligne', dit: 'Il nous faut des demandes dès maintenant.', nom: 'Google Ads et Meta Ads', sert: 'annonces sur Google et Instagram', gain: 'Des campagnes reliées à votre CRM.', prix: ANNONCES },
+    { slug: 'publicite-en-ligne', dit: 'Il nous faut des demandes dès maintenant.', nom: 'Google Ads et Meta Ads', sert: 'annonces sur Google, Instagram ou ChatGPT', gain: 'Léger, Essentiel, Croissance : un, deux ou quatre canaux.', prix: ANNONCES },
     { slug: 'ia-marketing', dit: "Le marketing, c'est moi, le dimanche soir.", nom: 'Agence IA marketing', gain: 'Des agents préparent, vous validez.', prix: DEVIS }] },
   { id: 'commencer', t: 'On ne sait pas par où commencer',
     premier: { nom: 'Audit IA gratuit', lien: '/audit-ia-pme', gain: 'Vos tâches classées, par écrit.', prix: GRATUIT }, services: [
-    { slug: 'consultant-ia-claude', dit: "L'IA, d'accord, mais pour quoi faire chez nous ?", nom: 'Consultant IA indépendant', gain: 'État des lieux et feuille de route.', prix: CADRAGE },
+    { slug: 'consultant-ia-claude', dit: "L'IA, d'accord, mais pour quoi faire chez nous ?", nom: 'Consultant IA indépendant', gain: 'Avant un projet : un premier essai, la suite chiffrée.', prix: CADRAGE },
     { slug: 'integration-claude', dit: 'Chacun utilise Claude sur son compte personnel.', nom: 'Intégration de Claude', sert: "l'assistant IA de l'éditeur Anthropic", gain: "Une offre d'équipe, vos outils connectés, un référent formé.", prix: DEVIS },
-    { slug: 'licences-claude-team-enterprise', dit: 'Team ou Enterprise, quelle licence prendre ?', nom: 'Licences Claude', sert: "les abonnements d'équipe à Claude", gain: 'Vous les achetez chez Anthropic, nous réglons les accès.', prix: CADRAGE },
+    { slug: 'licences-claude-team-enterprise', dit: "Nous voulons Claude pour l'équipe, bien réglé.", nom: 'Installation de Claude Team', sert: "l'abonnement d'équipe à Claude", gain: 'Sièges, sécurité, règles écrites, trois skills.', prix: INSTALLATION },
     { slug: 'integration-chatgpt-openai', dit: "Toute l'équipe est déjà sur ChatGPT.", nom: 'ChatGPT en entreprise', sert: "l'assistant IA de l'éditeur OpenAI", gain: 'Des consignes communes, vos outils reliés.', prix: DEVIS },
     { slug: 'integration-mistral-ai', dit: 'Je préfère un modèle européen.', nom: 'Intégration Mistral AI', sert: "l'éditeur européen de modèles d'IA", gain: 'Contrat lu, modèle essayé sur vos documents.', prix: DEVIS }],
     plus: { dit: "Je veux que l'équipe sache s'en servir.", lien: ['Formations IA', '/formations'], gain: `${SESSION.hours} heures, huit personnes au plus.`, prix: FORMATION } }];
@@ -145,6 +150,6 @@ export default {
         { metier: 'auto', type: "Cas d'usage", titre: "Cas d'usage IA en TPE et PME", raison: "Partir d'une tâche de votre semaine.", href: '/cas-usages' },
         { metier: 'conseil', type: 'Diagnostic', titre: 'Diagnostic IA gratuit en dix questions', raison: 'Vous situer seul, avant de nous parler.', href: '/ressources/diagnostics/maturite-ia' },
         { metier: 'conseil', type: 'Tarifs', titre: 'Tarif agence IA', raison: 'Une facture entière, ligne par ligne.', href: '/tarifs' }],
-      maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
+      maj: 'Page mise à jour le 25 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },
   ],
 };

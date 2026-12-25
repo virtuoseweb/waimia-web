@@ -1,0 +1,587 @@
+{
+  "$schema": "../../../schemas/generated/services.page.schema.json",
+  "title_fr": "Création de site internet pour restaurant · Waimia",
+  "seoTitle_fr": "Création de site internet de restaurant : {{prix.web.site.vitrine}} € HT",
+  "title_en": "Website design for restaurants · Waimia",
+  "seoTitle_en": "Restaurant website design in France: menu, bookings, price",
+  "description_fr": "Site internet pour restaurant : carte lisible au téléphone, réservation, horaires, plusieurs langues. Cinq pages, {{prix.web.site.vitrine}} € HT, prix fixe, ou au mois.",
+  "description_en": "Website design for restaurants in France: a menu that reads on a phone, bookings, opening hours, several languages. Five pages, €{{prix.web.site.vitrine.en}} excl. VAT, fixed price.",
+  "slug": "site-internet-restaurant",
+  "publishedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "category": "web",
+  "tags": [
+    "creation-site-internet-restaurant",
+    "site-internet-restaurant",
+    "site-web-restaurant",
+    "refonte-site-restaurant",
+    "carte-restaurant-en-ligne"
+  ],
+  "sources": [
+    {
+      "name": "Service Public, Réglementation dans un bar ou un restaurant : prix, origine des viandes, allergènes, « fait maison » (vérifié le 18 février 2025), lu le 25 décembre 2026",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F22387",
+      "type": "state",
+      "publishedAt": "2025-02-18"
+    },
+    {
+      "name": "Service Public Entreprendre, Quels allergènes doivent être mentionnés sur un produit alimentaire ? (vérifié le 23 octobre 2025), lu le 25 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F32192",
+      "type": "state",
+      "publishedAt": "2025-10-23"
+    },
+    {
+      "name": "Règlement (UE) n° 1169/2011 sur l'information des consommateurs, articles 14 (vente à distance) et 44 (denrées non préemballées), lu le 25 décembre 2026",
+      "url": "https://eur-lex.europa.eu/eli/reg/2011/1169/oj/fra",
+      "type": "state",
+      "publishedAt": "2011-10-25"
+    },
+    {
+      "name": "Service Public Entreprendre, Mentions obligatoires sur le site internet d'une entreprise (vérifié le 13 octobre 2026), lu le 25 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F37351",
+      "type": "state",
+      "publishedAt": "2026-10-13"
+    },
+    {
+      "name": "Service Public Entreprendre, Médiation des litiges de la consommation (vérifié le 16 octobre 2026), lu le 25 décembre 2026",
+      "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F33338",
+      "type": "state",
+      "publishedAt": "2026-10-16"
+    },
+    {
+      "name": "Aide Google Business Profile, Définir des horaires d'ouverture exceptionnels, lue le 25 décembre 2026",
+      "url": "https://support.google.com/business/answer/6303076?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Business Profile, À propos de l'éditeur de menu, lue le 25 décembre 2026",
+      "url": "https://support.google.com/business/answer/9455840?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Business Profile, Gérer les liens de votre établissement local (lien préféré, plateformes à masquer), lue le 25 décembre 2026",
+      "url": "https://support.google.com/business/answer/6218037?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "Aide Google Business Profile, Conseils pour améliorer votre classement local sur Google, lue le 25 décembre 2026",
+      "url": "https://support.google.com/business/answer/7091?hl=fr",
+      "type": "enterprise"
+    },
+    {
+      "name": "TheFork Manager, tarification (commission par client apporté), lue le 25 décembre 2026",
+      "url": "https://www.theforkmanager.com/fr/logiciel-restauration-prix",
+      "type": "enterprise"
+    },
+    {
+      "name": "Zenchef, formules et prix, lus le 25 décembre 2026",
+      "url": "https://www.zenchef.com/fr/formules",
+      "type": "enterprise"
+    }
+  ],
+  "seo": {
+    "noindex": false,
+    "serviceType": "Création de site internet pour restaurant : carte, réservation, langues",
+    "priceRange": "{{prix.web.site.vitrine}} €",
+    "priceMin": 2000
+  },
+  "faq_fr": [
+    {
+      "q": "Comment créer un site internet de restaurant soi-même ?",
+      "a": "Avec un outil de création en ligne et quelques heures au calme. Un nom de domaine à votre nom, la carte en texte, les horaires en haut, puis un essai sur un téléphone : pour une petite carte qui change peu, cela suffit. Nous devenons utiles pour plusieurs langues, une réservation reliée ou un site à refaire."
+    },
+    {
+      "q": "Peut-on prendre des réservations en ligne sans commission ?",
+      "a": "Oui. Le formulaire de votre site vous envoie la demande, vous confirmez, personne ne prélève rien. Sur votre fiche Google, désignez votre lien comme préféré et masquez les plateformes dont vous ne voulez plus. Le téléphone sonne encore en plein service ? Un agent vocal peut décrocher ; nous n'en avons livré aucun à ce jour."
+    },
+    {
+      "q": "Comment garder les bons horaires partout, jours fériés compris ?",
+      "a": "Commencez par la fiche Google : elle accepte des horaires exceptionnels, jusqu'à six jours de suite, et Google conseille de confirmer les jours fériés même quand rien ne change. Corrigez ensuite le site, la plateforme et la porte. La liste tient sur un papier près de la caisse."
+    },
+    {
+      "q": "Mon restaurant sortira-t-il en premier sur Google ?",
+      "a": "Personne ne peut vous le promettre. Google classe les résultats d'un quartier selon la pertinence, la distance et la popularité, avis compris. Un site clair aide la première, vos clients font la troisième. Si la salle reste vide le mardi, le SEO local, le référencement sur une zone, y travaille chaque mois : {{prix.web.pack.visibilite}} € HT."
+    },
+    {
+      "q": "Refonte d'un site de restaurant : faut-il quitter WordPress, Wix ou Webflow ?",
+      "a": "Pas forcément. Gardez votre site, et nous y branchons un assistant par son connecteur officiel, dès {{prix.pilote}} € HT, sur devis. Ou passez au nôtre, pour {{prix.web.site.vitrine}} € HT, prix fixe : textes et photos repris, chaque ancienne adresse mène à la nouvelle, et le QR code collé sur les tables marche encore. Notre guide de la refonte de site internet aide à choisir."
+    },
+    {
+      "q": "Et pour un hôtel, une pizzeria ou un traiteur ?",
+      "a": "Pour cinq pages, le prix est le même. Une pizzeria met en tête le numéro où commander ; faire payer en ligne demande la boutique. Un traiteur montre ses formules et ses délais ; un hôtel, ses chambres et son moteur de réservation, à relier pour {{prix.web.extra.outil}} € HT. Nous avons livré un site de restaurant ; aucun site d'hôtel à ce jour."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Comment créer un site internet de restaurant soi-même ?",
+      "a": "Avec un outil de création en ligne et quelques heures au calme. Un nom de domaine à votre nom, la carte en texte, les horaires en haut, puis un essai sur un téléphone : pour une petite carte qui change peu, cela suffit. Nous devenons utiles pour plusieurs langues, une réservation reliée ou un site à refaire."
+    },
+    {
+      "q": "Peut-on prendre des réservations en ligne sans commission ?",
+      "a": "Oui. Le formulaire de votre site vous envoie la demande, vous confirmez, personne ne prélève rien. Sur votre fiche Google, désignez votre lien comme préféré et masquez les plateformes dont vous ne voulez plus. Le téléphone sonne encore en plein service ? Un agent vocal peut décrocher ; nous n'en avons livré aucun à ce jour."
+    },
+    {
+      "q": "Comment garder les bons horaires partout, jours fériés compris ?",
+      "a": "Commencez par la fiche Google : elle accepte des horaires exceptionnels, jusqu'à six jours de suite, et Google conseille de confirmer les jours fériés même quand rien ne change. Corrigez ensuite le site, la plateforme et la porte. La liste tient sur un papier près de la caisse."
+    },
+    {
+      "q": "Mon restaurant sortira-t-il en premier sur Google ?",
+      "a": "Personne ne peut vous le promettre. Google classe les résultats d'un quartier selon la pertinence, la distance et la popularité, avis compris. Un site clair aide la première, vos clients font la troisième. Si la salle reste vide le mardi, le SEO local, le référencement sur une zone, y travaille chaque mois : {{prix.web.pack.visibilite}} € HT."
+    },
+    {
+      "q": "Refonte d'un site de restaurant : faut-il quitter WordPress, Wix ou Webflow ?",
+      "a": "Pas forcément. Gardez votre site, et nous y branchons un assistant par son connecteur officiel, dès {{prix.pilote}} € HT, sur devis. Ou passez au nôtre, pour {{prix.web.site.vitrine}} € HT, prix fixe : textes et photos repris, chaque ancienne adresse mène à la nouvelle, et le QR code collé sur les tables marche encore. Notre guide de la refonte de site internet aide à choisir."
+    },
+    {
+      "q": "Et pour un hôtel, une pizzeria ou un traiteur ?",
+      "a": "Pour cinq pages, le prix est le même. Une pizzeria met en tête le numéro où commander ; faire payer en ligne demande la boutique. Un traiteur montre ses formules et ses délais ; un hôtel, ses chambres et son moteur de réservation, à relier pour {{prix.web.extra.outil}} € HT. Nous avons livré un site de restaurant ; aucun site d'hôtel à ce jour."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "illustration": {
+        "src": "/images/illustrations/ds/landing-pages-tunnels-v3-porte-chemin-paper.webp",
+        "alt_fr": "Illustration : une personne franchit une porte ; un chemin de pierres mène à une maison où quelqu'un l'attend",
+        "alt_en": "Illustration : une personne franchit une porte ; un chemin de pierres mène à une maison où quelqu'un l'attend",
+        "side": "right"
+      },
+      "kicker_fr": "Site internet de restaurant",
+      "kicker_en": "Site internet de restaurant",
+      "h1_fr": "Création de <i class=\"acc\">site internet</i> pour restaurant : la carte, les horaires, la réservation",
+      "h1_en": "Création de <i class=\"acc\">site internet</i> pour restaurant : la carte, les horaires, la réservation",
+      "lede_fr": "Samedi, 19 h 10. Quatre amis cherchent où dîner, et l'un d'eux ouvre votre carte sur son téléphone : un PDF de l'été dernier, qu'il agrandit avec deux doigts. Notre <a href=\"/services/site-web-ia\">agence web</a> construit cinq pages qui lui répondent tout de suite, pour {{prix.web.site.vitrine}} € HT.",
+      "lede_en": "Samedi, 19 h 10. Quatre amis cherchent où dîner, et l'un d'eux ouvre votre carte sur son téléphone : un PDF de l'été dernier, qu'il agrandit avec deux doigts. Notre <a href=\"/services/site-web-ia\">agence web</a> construit cinq pages qui lui répondent tout de suite, pour {{prix.web.site.vitrine}} € HT.",
+      "badges": [
+        {
+          "label_fr": "Prix fixe, sans devis",
+          "label_en": "Prix fixe, sans devis"
+        },
+        {
+          "label_fr": "Une carte qui se lit au téléphone",
+          "label_en": "Une carte qui se lit au téléphone"
+        },
+        {
+          "label_fr": "Un plat se change en une phrase",
+          "label_en": "Un plat se change en une phrase"
+        },
+        {
+          "label_fr": "Plusieurs langues, en option",
+          "label_en": "Plusieurs langues, en option"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit →",
+        "label_en": "Réserver l'audit gratuit →",
+        "href": "/contact?offer=audit-ia-pme&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Comment se passe l'audit",
+        "label_en": "Comment se passe l'audit",
+        "href": "/audit-ia-pme#site-web-logiciel",
+        "variant": "ghost"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo de Simon Beros",
+        "name": "Simon Beros, ingénieur en systèmes IA",
+        "line_fr": "Appel direct avec Simon, sans commercial. 45 minutes en visio, entre deux services, puis un compte rendu écrit.",
+        "line_en": "Appel direct avec Simon, sans commercial. 45 minutes en visio, entre deux services, puis un compte rendu écrit."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Combien coûte la création d'un site internet de restaurant ?",
+      "question_en": "Combien coûte la création d'un site internet de restaurant ?",
+      "answer_fr": "La création d'un site internet de restaurant coûte {{prix.web.site.vitrine}} € HT chez Waimia, une fois, à prix fixe. Il tient en cinq pages : accueil, carte, réservation, maison, accès et horaires. La carte se lit sur un téléphone sans agrandir, la demande de table part en quelques champs. Une langue de plus coûte {{prix.web.extra.langue}} € HT.",
+      "answer_en": "La création d'un site internet de restaurant coûte {{prix.web.site.vitrine}} € HT chez Waimia, une fois, à prix fixe. Il tient en cinq pages : accueil, carte, réservation, maison, accès et horaires. La carte se lit sur un téléphone sans agrandir, la demande de table part en quelques champs. Une langue de plus coûte {{prix.web.extra.langue}} € HT."
+    },
+    {
+      "type": "proof-bar",
+      "background": "paper",
+      "kicker_fr": "En bref",
+      "kicker_en": "En bref",
+      "metrics": [
+        {
+          "value": "{{prix.web.site.vitrine}} €",
+          "label_fr": "HT, une fois, pour les cinq pages",
+          "label_en": "HT, une fois, pour les cinq pages",
+          "emphasis": true
+        },
+        {
+          "value": "3 langues",
+          "label_fr": "pour le site livré à Izakaya Marrakech : français, anglais et arabe",
+          "label_en": "pour le site livré à Izakaya Marrakech : français, anglais et arabe",
+          "emphasis": false
+        },
+        {
+          "value": "99 sur 100",
+          "label_fr": "la vitesse de sa page française sur téléphone, notée par l'outil de Google (10 décembre 2026)",
+          "label_en": "la vitesse de sa page française sur téléphone, notée par l'outil de Google (10 décembre 2026)",
+          "emphasis": false
+        },
+        {
+          "value": "45 min",
+          "label_fr": "d'audit gratuit, avant tout paiement",
+          "label_en": "d'audit gratuit, avant tout paiement",
+          "emphasis": false
+        }
+      ]
+    },
+    {
+      "type": "site-showcase",
+      "background": "paper",
+      "kicker_fr": "Un restaurant livré",
+      "kicker_en": "Un restaurant livré",
+      "h2_fr": "Izakaya Marrakech : la carte et la table, dès le premier écran",
+      "h2_en": "Izakaya Marrakech : la carte et la table, dès le premier écran",
+      "lede_fr": "Le <a href=\"/cas-clients/izakaya-marrakech\">site d'Izakaya Marrakech</a> s'ouvre sur une phrase, « Pas de sushis, jamais. », et deux boutons : voir la carte, réserver une table. Dessous, 27 plats et boissons avec leur prix, les horaires jour par jour, un plan qui ne se charge qu'au clic. Il est livré en trois langues, une page par langue. Ses visites et ses réservations ne sont pas mesurées.",
+      "lede_en": "Le <a href=\"/cas-clients/izakaya-marrakech\">site d'Izakaya Marrakech</a> s'ouvre sur une phrase, « Pas de sushis, jamais. », et deux boutons : voir la carte, réserver une table. Dessous, 27 plats et boissons avec leur prix, les horaires jour par jour, un plan qui ne se charge qu'au clic. Il est livré en trois langues, une page par langue. Ses visites et ses réservations ne sont pas mesurées.",
+      "url": "https://izakaya-marrakech.vercel.app/fr/",
+      "url_label_fr": "Ouvrir le site d'Izakaya Marrakech",
+      "url_label_en": "Ouvrir le site d'Izakaya Marrakech",
+      "screens": [
+        {
+          "src": "/images/cases/izakaya-marrakech/home.webp",
+          "alt_fr": "Page d'accueil d'Izakaya Marrakech en français, avec les boutons « Voir la carte » et « Réserver une table »",
+          "alt_en": "Page d'accueil d'Izakaya Marrakech en français, avec les boutons « Voir la carte » et « Réserver une table »",
+          "kind": "frame",
+          "caption_fr": "L'accueil : la carte, la table, le quartier",
+          "caption_en": "L'accueil : la carte, la table, le quartier"
+        },
+        {
+          "src": "/images/cases/izakaya-marrakech/arabe.webp",
+          "alt_fr": "La même page d'accueil en arabe, mise en page de droite à gauche",
+          "alt_en": "La même page d'accueil en arabe, mise en page de droite à gauche",
+          "kind": "frame",
+          "addr": "izakaya-marrakech.vercel.app/ar",
+          "caption_fr": "En arabe, toute la page se retourne",
+          "caption_en": "En arabe, toute la page se retourne"
+        },
+        {
+          "src": "/images/cases/izakaya-marrakech/mobile.webp",
+          "alt_fr": "La page d'accueil sur un écran de téléphone, en français puis en arabe",
+          "alt_en": "La page d'accueil sur un écran de téléphone, en français puis en arabe",
+          "kind": "frame",
+          "addr": "izakaya-marrakech.vercel.app",
+          "caption_fr": "Au téléphone, les deux boutons tiennent dans le premier écran",
+          "caption_en": "Au téléphone, les deux boutons tiennent dans le premier écran"
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2 id=\"google-plateforme-site\">Fiche Google, plateforme, site : trois rôles, et un seul est gratuit</h2>\n<p>La fiche et la plateforme vous font trouver. Le site prend la suite, quand le client choisit.</p>\n<table>\n<caption>Ce que fait chaque outil, et ce qu'il coûte</caption>\n<thead><tr><th>L'outil</th><th>Ce qu'il fait bien</th><th>Ce qu'il coûte</th><th>Ce qu'il ne fait pas</th></tr></thead>\n<tbody>\n<tr><td>La fiche Google</td><td>Vous faire trouver, avec vos horaires, vos avis et votre menu</td><td>Rien</td><td>Montrer la salle, les groupes, ce que vous privatisez</td></tr>\n<tr><td>Une plateforme, comme <a href=\"https://www.theforkmanager.com/fr/logiciel-restauration-prix\" rel=\"noopener noreferrer\" target=\"_blank\">TheFork</a></td><td>Vous amener des clients qui ne vous connaissent pas</td><td>Une commission par client apporté, sur votre ticket moyen</td><td>Vous dire d'avance ce que coûtera le mois</td></tr>\n<tr><td>Un logiciel de réservation, comme <a href=\"https://www.zenchef.com/fr/formules\" rel=\"noopener noreferrer\" target=\"_blank\">Zenchef</a></td><td>Tenir les réservations et le plan de salle</td><td>De 129 à 249 € par mois, sans commission, un an au moins</td><td>Présenter la maison et la carte</td></tr>\n<tr><td>Votre site</td><td>Montrer la carte et la salle, recevoir la demande en direct</td><td>{{prix.web.site.vitrine}} € HT, une fois</td><td>Faire venir des inconnus à lui seul</td></tr>\n</tbody>\n</table>\n<p>Votre menu entre dans la fiche Google à partir d'<a href=\"https://support.google.com/business/answer/9455840?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">une photo ou d'un PDF</a> ; la fonction est expérimentale, relisez les prix. Le module de TheFork, posé sur votre propre site, ne prend pas de commission.</p>\n<p>Salle pleine tous les soirs ? Tenez la fiche Google, et gardez votre budget pour la cuisine.</p>",
+      "html_en": "<h2 id=\"google-plateforme-site\">Fiche Google, plateforme, site : trois rôles, et un seul est gratuit</h2>\n<p>La fiche et la plateforme vous font trouver. Le site prend la suite, quand le client choisit.</p>\n<table>\n<caption>Ce que fait chaque outil, et ce qu'il coûte</caption>\n<thead><tr><th>L'outil</th><th>Ce qu'il fait bien</th><th>Ce qu'il coûte</th><th>Ce qu'il ne fait pas</th></tr></thead>\n<tbody>\n<tr><td>La fiche Google</td><td>Vous faire trouver, avec vos horaires, vos avis et votre menu</td><td>Rien</td><td>Montrer la salle, les groupes, ce que vous privatisez</td></tr>\n<tr><td>Une plateforme, comme <a href=\"https://www.theforkmanager.com/fr/logiciel-restauration-prix\" rel=\"noopener noreferrer\" target=\"_blank\">TheFork</a></td><td>Vous amener des clients qui ne vous connaissent pas</td><td>Une commission par client apporté, sur votre ticket moyen</td><td>Vous dire d'avance ce que coûtera le mois</td></tr>\n<tr><td>Un logiciel de réservation, comme <a href=\"https://www.zenchef.com/fr/formules\" rel=\"noopener noreferrer\" target=\"_blank\">Zenchef</a></td><td>Tenir les réservations et le plan de salle</td><td>De 129 à 249 € par mois, sans commission, un an au moins</td><td>Présenter la maison et la carte</td></tr>\n<tr><td>Votre site</td><td>Montrer la carte et la salle, recevoir la demande en direct</td><td>{{prix.web.site.vitrine}} € HT, une fois</td><td>Faire venir des inconnus à lui seul</td></tr>\n</tbody>\n</table>\n<p>Votre menu entre dans la fiche Google à partir d'<a href=\"https://support.google.com/business/answer/9455840?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">une photo ou d'un PDF</a> ; la fonction est expérimentale, relisez les prix. Le module de TheFork, posé sur votre propre site, ne prend pas de commission.</p>\n<p>Salle pleine tous les soirs ? Tenez la fiche Google, et gardez votre budget pour la cuisine.</p>"
+    },
+    {
+      "type": "deliverables-grid",
+      "background": "paper",
+      "kicker_fr": "Les cinq pages",
+      "kicker_en": "Les cinq pages",
+      "title_fr": "Cinq pages, dans l'ordre des questions d'un client qui a faim",
+      "title_en": "Cinq pages, dans l'ordre des questions d'un client qui a faim",
+      "lead_fr": "Le bouton de réservation et votre numéro restent en haut de l'écran, sur les cinq.",
+      "lead_en": "Le bouton de réservation et votre numéro restent en haut de l'écran, sur les cinq.",
+      "items": [
+        {
+          "title_fr": "L'accueil",
+          "title_en": "L'accueil",
+          "format_fr": "Premier écran",
+          "format_en": "Premier écran",
+          "body_fr": "« C'est quoi comme cuisine, et c'est loin ? » Votre cuisine, votre quartier, une photo de la salle, et deux boutons.",
+          "body_en": "« C'est quoi comme cuisine, et c'est loin ? » Votre cuisine, votre quartier, une photo de la salle, et deux boutons."
+        },
+        {
+          "title_fr": "La carte",
+          "title_en": "La carte",
+          "format_fr": "Du texte",
+          "format_en": "Du texte",
+          "body_fr": "« Qu'est-ce qu'on mange, et pour combien ? » Des rubriques, des prix, les plats végétariens signalés. On la lit sans agrandir, et Google la lit aussi.",
+          "body_en": "« Qu'est-ce qu'on mange, et pour combien ? » Des rubriques, des prix, les plats végétariens signalés. On la lit sans agrandir, et Google la lit aussi."
+        },
+        {
+          "title_fr": "La réservation",
+          "title_en": "La réservation",
+          "format_fr": "Formulaire",
+          "format_en": "Formulaire",
+          "body_fr": "« Il reste une table pour six ? » Une demande en quelques champs, qui vous arrive par e-mail. Votre logiciel de réservation peut prendre sa place.",
+          "body_en": "« Il reste une table pour six ? » Une demande en quelques champs, qui vous arrive par e-mail. Votre logiciel de réservation peut prendre sa place."
+        },
+        {
+          "title_fr": "La maison",
+          "title_en": "La maison",
+          "format_fr": "Ambiance",
+          "format_en": "Ambiance",
+          "body_fr": "« On peut y fêter un anniversaire ? » Le chef, la salle, la terrasse, les groupes, ce que vous privatisez.",
+          "body_en": "« On peut y fêter un anniversaire ? » Le chef, la salle, la terrasse, les groupes, ce que vous privatisez."
+        },
+        {
+          "title_fr": "L'accès et les horaires",
+          "title_en": "L'accès et les horaires",
+          "format_fr": "Avant de partir",
+          "format_en": "Avant de partir",
+          "body_fr": "« Vous êtes ouverts le lundi ? » Les horaires jour par jour, le dernier service, les congés, le parking, le plan.",
+          "body_en": "« Vous êtes ouverts le lundi ? » Les horaires jour par jour, le dernier service, les congés, le parking, le plan."
+        },
+        {
+          "title_fr": "Ce que vous apportez",
+          "title_en": "Ce que vous apportez",
+          "format_fr": "Votre part",
+          "format_en": "Votre part",
+          "body_fr": "La carte du moment, les horaires, vos textes et vos photos. Pas le temps d'écrire ? Nous créons la page, texte, illustration et animation, pour {{prix.web.extra.contenu}} € HT de plus. La photo de vos assiettes, elle, ne se dessine pas.",
+          "body_en": "La carte du moment, les horaires, vos textes et vos photos. Pas le temps d'écrire ? Nous créons la page, texte, illustration et animation, pour {{prix.web.extra.contenu}} € HT de plus. La photo de vos assiettes, elle, ne se dessine pas."
+        }
+      ]
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2 id=\"changer-la-carte\">Un plat change : vous l'écrivez en une phrase, ou vous nous le dites</h2>\n<p>« Remplace la daurade par le bar, à 24 €. » Vous l'écrivez en français à votre assistant d'intelligence artificielle, Claude, Codex, Mistral ou Gemini. Il corrige la carte, vous montre le changement, et publie quand vous dites oui. Chaque version est gardée : un plat retiré par erreur revient.</p>\n<p>Aucune interface à apprendre : nos <a href=\"/services/site-web-ia#modifier\">sites neufs</a> sont des fichiers, écrits avec Astro, où l'assistant travaille directement. <a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie de Bordeaux, tient le sien ainsi depuis octobre 2026, avec Claude ou Codex ; avec Mistral et Gemini, nous n'avons encore rien livré.</p>\n<p>La limite : il faut un assistant relié à ces fichiers, ce que nous réglons à la livraison. Une simple conversation écrit la carte sans la publier.</p>\n<table>\n<caption>Qui change quoi, et pour combien</caption>\n<thead><tr><th>Ce qui change</th><th>Qui s'en charge</th><th>Le prix</th></tr></thead>\n<tbody>\n<tr><td>Un plat, un prix, un horaire</td><td>Vous, avec l'assistant</td><td>Votre abonnement à cet assistant</td></tr>\n<tr><td>La même chose, quand le temps manque</td><td>Nous : deux petites modifications par mois, dans l'<a href=\"/services/maintenance-growth\">entretien du site</a></td><td>Dès {{prix.web.maintenance.essentielle}} € HT par mois, dont {{prix.hebergement}} € d'hébergement</td></tr>\n<tr><td>Une page de plus : traiteur, brunch, privatisation</td><td>Nous, avec vos textes et vos photos</td><td>{{prix.web.extra.page}} € HT, et {{prix.web.extra.contenu}} € de plus si nous la créons</td></tr>\n</tbody>\n</table>\n<p>Une exception, les allergènes : vous les écrivez, l'assistant les recopie, sans jamais les déduire d'une recette. Notre <a href=\"/formations/ia-hotellerie-restauration\">formation IA pour l'hôtellerie et la restauration</a> y consacre un module.</p>",
+      "html_en": "<h2 id=\"changer-la-carte\">Un plat change : vous l'écrivez en une phrase, ou vous nous le dites</h2>\n<p>« Remplace la daurade par le bar, à 24 €. » Vous l'écrivez en français à votre assistant d'intelligence artificielle, Claude, Codex, Mistral ou Gemini. Il corrige la carte, vous montre le changement, et publie quand vous dites oui. Chaque version est gardée : un plat retiré par erreur revient.</p>\n<p>Aucune interface à apprendre : nos <a href=\"/services/site-web-ia#modifier\">sites neufs</a> sont des fichiers, écrits avec Astro, où l'assistant travaille directement. <a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie de Bordeaux, tient le sien ainsi depuis octobre 2026, avec Claude ou Codex ; avec Mistral et Gemini, nous n'avons encore rien livré.</p>\n<p>La limite : il faut un assistant relié à ces fichiers, ce que nous réglons à la livraison. Une simple conversation écrit la carte sans la publier.</p>\n<table>\n<caption>Qui change quoi, et pour combien</caption>\n<thead><tr><th>Ce qui change</th><th>Qui s'en charge</th><th>Le prix</th></tr></thead>\n<tbody>\n<tr><td>Un plat, un prix, un horaire</td><td>Vous, avec l'assistant</td><td>Votre abonnement à cet assistant</td></tr>\n<tr><td>La même chose, quand le temps manque</td><td>Nous : deux petites modifications par mois, dans l'<a href=\"/services/maintenance-growth\">entretien du site</a></td><td>Dès {{prix.web.maintenance.essentielle}} € HT par mois, dont {{prix.hebergement}} € d'hébergement</td></tr>\n<tr><td>Une page de plus : traiteur, brunch, privatisation</td><td>Nous, avec vos textes et vos photos</td><td>{{prix.web.extra.page}} € HT, et {{prix.web.extra.contenu}} € de plus si nous la créons</td></tr>\n</tbody>\n</table>\n<p>Une exception, les allergènes : vous les écrivez, l'assistant les recopie, sans jamais les déduire d'une recette. Notre <a href=\"/formations/ia-hotellerie-restauration\">formation IA pour l'hôtellerie et la restauration</a> y consacre un module.</p>"
+    },
+    {
+      "type": "pricing-cards",
+      "background": "paper",
+      "kicker_fr": "Prix",
+      "kicker_en": "Prix",
+      "h2_fr": "Prix d'un site de restaurant : payé une fois, ou chaque mois",
+      "h2_en": "Prix d'un site de restaurant : payé une fois, ou chaque mois",
+      "lede_fr": "Prenez l'une des deux premières cartes ; les deux autres s'y ajoutent. Toutes les options sont dans les <a href=\"/tarifs/marketing-digital\">prix d'un site internet</a>.",
+      "lede_en": "Prenez l'une des deux premières cartes ; les deux autres s'y ajoutent. Toutes les options sont dans les <a href=\"/tarifs/marketing-digital\">prix d'un site internet</a>.",
+      "tiers": [
+        {
+          "name_fr": "Le site, payé une fois",
+          "name_en": "Le site, payé une fois",
+          "price": "{{prix.web.site.vitrine}} €",
+          "period_fr": "HT, une fois, à prix fixe",
+          "period_en": "HT, une fois, à prix fixe",
+          "featured": true,
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "primary"
+          },
+          "features_fr": [
+            "Cinq pages lisibles sur un téléphone, neuves ou refaites",
+            "Une maquette, deux séries de retours, la prise en main",
+            "La demande de table, les lignes obligatoires, la mesure d'audience",
+            "À votre charge : textes, photos, nom de domaine et abonnement à l'assistant"
+          ],
+          "features_en": [
+            "Cinq pages lisibles sur un téléphone, neuves ou refaites",
+            "Une maquette, deux séries de retours, la prise en main",
+            "La demande de table, les lignes obligatoires, la mesure d'audience",
+            "À votre charge : textes, photos, nom de domaine et abonnement à l'assistant"
+          ]
+        },
+        {
+          "name_fr": "Le site par abonnement",
+          "name_en": "Le site par abonnement",
+          "price": "{{prix.web.waas.vitrine}} €",
+          "period_fr": "HT par mois",
+          "period_en": "HT par mois",
+          "featured": false,
+          "cta": {
+            "label_fr": "Voir tous les tarifs →",
+            "label_en": "Voir tous les tarifs →",
+            "href": "/tarifs/marketing-digital",
+            "variant": "ghost"
+          },
+          "features_fr": [
+            "Rien à verser au départ, 24 mois d'engagement",
+            "Hébergement, entretien et petites modifications compris",
+            "Le site reste à Waimia",
+            "Après 24 mois, vous l'achetez {{prix.web.waas.rachat}} € HT, une fois, ou vous continuez ; si vous arrêtez, il s'éteint"
+          ],
+          "features_en": [
+            "Rien à verser au départ, 24 mois d'engagement",
+            "Hébergement, entretien et petites modifications compris",
+            "Le site reste à Waimia",
+            "Après 24 mois, vous l'achetez {{prix.web.waas.rachat}} € HT, une fois, ou vous continuez ; si vous arrêtez, il s'éteint"
+          ]
+        },
+        {
+          "name_fr": "Une langue de plus",
+          "name_en": "Une langue de plus",
+          "price": "+ {{prix.web.extra.langue}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
+          "featured": false,
+          "cta": {
+            "label_fr": "Voir le cas Izakaya Marrakech →",
+            "label_en": "Voir le cas Izakaya Marrakech →",
+            "href": "/cas-clients/izakaya-marrakech",
+            "variant": "ghost"
+          },
+          "features_fr": [
+            "Votre site dans une autre langue, carte comprise",
+            "Un choix de langue en haut de page",
+            "À faire relire par une personne dont c'est la langue"
+          ],
+          "features_en": [
+            "Votre site dans une autre langue, carte comprise",
+            "Un choix de langue en haut de page",
+            "À faire relire par une personne dont c'est la langue"
+          ]
+        },
+        {
+          "name_fr": "La réservation reliée",
+          "name_en": "La réservation reliée",
+          "price": "+ {{prix.web.extra.outil}} €",
+          "period_fr": "HT, une fois",
+          "period_en": "HT, une fois",
+          "featured": false,
+          "cta": {
+            "label_fr": "Réserver l'audit gratuit →",
+            "label_en": "Réserver l'audit gratuit →",
+            "href": "/contact?offer=audit-ia-pme&intent=audit",
+            "variant": "ghost"
+          },
+          "features_fr": [
+            "Votre logiciel de réservation, branché au site",
+            "À une condition : qu'il accepte d'être relié. Nous le vérifions à l'audit",
+            "Son abonnement se paie à l'éditeur, sans marge pour nous"
+          ],
+          "features_en": [
+            "Votre logiciel de réservation, branché au site",
+            "À une condition : qu'il accepte d'être relié. Nous le vérifions à l'audit",
+            "Son abonnement se paie à l'éditeur, sans marge pour nous"
+          ]
+        }
+      ],
+      "footnote_fr": "Le site acheté se paie en deux fois : la moitié à la commande, l'autre moitié à la livraison. Sur deux ans, entretien compris : 3 896 € HT à l'achat, 3 576 € en abonnement, 4 576 € si vous rachetez le site ensuite. Vendre des repas ou des bons cadeaux en ligne demande une boutique : {{prix.web.site.boutique}} € HT.",
+      "footnote_en": "Le site acheté se paie en deux fois : la moitié à la commande, l'autre moitié à la livraison. Sur deux ans, entretien compris : 3 896 € HT à l'achat, 3 576 € en abonnement, 4 576 € si vous rachetez le site ensuite. Vendre des repas ou des bons cadeaux en ligne demande une boutique : {{prix.web.site.boutique}} € HT."
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "figures": [],
+      "html_fr": "<h2 id=\"obligations\">Prix, viandes, allergènes : ce que la carte doit dire, en salle et en ligne</h2>\n<table>\n<caption>Les lignes à prévoir</caption>\n<thead><tr><th>À écrire</th><th>En salle</th><th>Sur votre site</th></tr></thead>\n<tbody>\n<tr><td>Le prix des plats et de toutes les boissons</td><td>Sur la carte, et dehors pendant le service</td><td>Les mêmes qu'en salle : l'écart se verrait à l'addition</td></tr>\n<tr><td>L'origine des viandes</td><td>« Origine : France », ou né, élevé et abattu, sur la carte ou une affichette</td><td>À côté du plat : la règle vaut aussi à distance</td></tr>\n<tr><td>Les 14 allergènes</td><td>Par écrit, sur la carte ou dans un cahier à disposition</td><td>Avant l'achat, si l'on commande en ligne. Sinon, nous conseillons de les écrire</td></tr>\n<tr><td>Qui vous êtes</td><td>Nom et adresse, sur l'addition</td><td>Nom, adresse, e-mail, téléphone, immatriculation, hébergeur</td></tr>\n<tr><td>Votre médiateur de la consommation</td><td>Sur vos documents commerciaux, ou affiché</td><td>Son nom, son adresse et son site</td></tr>\n</tbody>\n</table>\n<p><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F22387\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a> donne les règles de la carte, « fait maison » compris : la mention se réserve aux plats qui en remplissent les conditions. Voyez aussi la <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F32192\" rel=\"noopener noreferrer\" target=\"_blank\">liste des quatorze allergènes</a> et, pour la vente à distance, l'article 14 du <a href=\"https://eur-lex.europa.eu/eli/reg/2011/1169/oj/fra\" rel=\"noopener noreferrer\" target=\"_blank\">règlement européen 1169/2011</a>.</p>\n<p>L'oubli se paie : jusqu'à 7 500 € pour l'origine des viandes, 15 000 € pour le <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33338\" rel=\"noopener noreferrer\" target=\"_blank\">médiateur</a>, 375 000 € pour les <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37351\" rel=\"noopener noreferrer\" target=\"_blank\">mentions légales</a> d'une société. Votre site prévoit la place de chaque ligne ; son contenu reste sous votre responsabilité.</p>",
+      "html_en": "<h2 id=\"obligations\">Prix, viandes, allergènes : ce que la carte doit dire, en salle et en ligne</h2>\n<table>\n<caption>Les lignes à prévoir</caption>\n<thead><tr><th>À écrire</th><th>En salle</th><th>Sur votre site</th></tr></thead>\n<tbody>\n<tr><td>Le prix des plats et de toutes les boissons</td><td>Sur la carte, et dehors pendant le service</td><td>Les mêmes qu'en salle : l'écart se verrait à l'addition</td></tr>\n<tr><td>L'origine des viandes</td><td>« Origine : France », ou né, élevé et abattu, sur la carte ou une affichette</td><td>À côté du plat : la règle vaut aussi à distance</td></tr>\n<tr><td>Les 14 allergènes</td><td>Par écrit, sur la carte ou dans un cahier à disposition</td><td>Avant l'achat, si l'on commande en ligne. Sinon, nous conseillons de les écrire</td></tr>\n<tr><td>Qui vous êtes</td><td>Nom et adresse, sur l'addition</td><td>Nom, adresse, e-mail, téléphone, immatriculation, hébergeur</td></tr>\n<tr><td>Votre médiateur de la consommation</td><td>Sur vos documents commerciaux, ou affiché</td><td>Son nom, son adresse et son site</td></tr>\n</tbody>\n</table>\n<p><a href=\"https://www.service-public.gouv.fr/particuliers/vosdroits/F22387\" rel=\"noopener noreferrer\" target=\"_blank\">Service Public</a> donne les règles de la carte, « fait maison » compris : la mention se réserve aux plats qui en remplissent les conditions. Voyez aussi la <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F32192\" rel=\"noopener noreferrer\" target=\"_blank\">liste des quatorze allergènes</a> et, pour la vente à distance, l'article 14 du <a href=\"https://eur-lex.europa.eu/eli/reg/2011/1169/oj/fra\" rel=\"noopener noreferrer\" target=\"_blank\">règlement européen 1169/2011</a>.</p>\n<p>L'oubli se paie : jusqu'à 7 500 € pour l'origine des viandes, 15 000 € pour le <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F33338\" rel=\"noopener noreferrer\" target=\"_blank\">médiateur</a>, 375 000 € pour les <a href=\"https://entreprendre.service-public.gouv.fr/vosdroits/F37351\" rel=\"noopener noreferrer\" target=\"_blank\">mentions légales</a> d'une société. Votre site prévoit la place de chaque ligne ; son contenu reste sous votre responsabilité.</p>"
+    },
+    {
+      "type": "process-steps",
+      "background": "paper",
+      "kicker_fr": "Comment ça se passe",
+      "kicker_en": "Comment ça se passe",
+      "h2_fr": "Quatre étapes, calées entre deux services",
+      "h2_en": "Quatre étapes, calées entre deux services",
+      "intro_fr": "De votre côté : la carte, une matinée de photos, deux relectures. Le délai est écrit dans votre bon de commande ; repère, six semaines pour le site d'Amploi.",
+      "intro_en": "De votre côté : la carte, une matinée de photos, deux relectures. Le délai est écrit dans votre bon de commande ; repère, six semaines pour le site d'Amploi.",
+      "steps": [
+        {
+          "title_fr": "L'appel",
+          "title_en": "L'appel",
+          "meta_fr": "45 minutes en visio, gratuit",
+          "meta_en": "45 minutes en visio, gratuit",
+          "body_fr": "Nous tapons votre nom, puis votre cuisine et votre quartier, et nous lisons ce qu'un client y trouve. Sous trois jours ouvrés, vous savez par écrit ce qui manque : des horaires, un site, ou rien.",
+          "body_en": "Nous tapons votre nom, puis votre cuisine et votre quartier, et nous lisons ce qu'un client y trouve. Sous trois jours ouvrés, vous savez par écrit ce qui manque : des horaires, un site, ou rien."
+        },
+        {
+          "title_fr": "La carte et les photos",
+          "title_en": "La carte et les photos",
+          "meta_fr": "Votre part",
+          "meta_en": "Votre part",
+          "body_fr": "Envoyez la carte telle qu'elle est, même en photo. Photographiez la salle avant l'ouverture, et trois assiettes près d'une fenêtre.",
+          "body_en": "Envoyez la carte telle qu'elle est, même en photo. Photographiez la salle avant l'ouverture, et trois assiettes près d'une fenêtre."
+        },
+        {
+          "title_fr": "La maquette, puis le site",
+          "title_en": "La maquette, puis le site",
+          "meta_fr": "Votre accord",
+          "meta_en": "Votre accord",
+          "body_fr": "Vous voyez les pages dessinées avant leur construction : c'est le moment de mettre la terrasse devant. Vous ouvrez ensuite le site sur votre téléphone, assis à une table, comme un client. Deux séries de retours sont comprises.",
+          "body_en": "Vous voyez les pages dessinées avant leur construction : c'est le moment de mettre la terrasse devant. Vous ouvrez ensuite le site sur votre téléphone, assis à une table, comme un client. Deux séries de retours sont comprises."
+        },
+        {
+          "title_fr": "La mise en ligne",
+          "title_en": "La mise en ligne",
+          "meta_fr": "L'autre moitié du prix",
+          "meta_en": "L'autre moitié du prix",
+          "body_fr": "Son adresse va sur votre fiche Google, et vous changez votre premier plat avec nous.",
+          "body_en": "Son adresse va sur votre fiche Google, et vous changez votre premier plat avec nous."
+        }
+      ]
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper-2",
+      "kicker_fr": "Questions fréquentes",
+      "kicker_en": "Questions fréquentes",
+      "h2_fr": "Site internet de restaurant : vos questions",
+      "h2_en": "Site internet de restaurant : vos questions",
+      "items": [
+        {
+          "q_fr": "Comment créer un site internet de restaurant soi-même ?",
+          "q_en": "Comment créer un site internet de restaurant soi-même ?",
+          "a_fr": "Avec un outil de création en ligne et quelques heures au calme. Un nom de domaine à votre nom, la carte en texte, les horaires en haut, puis un essai sur un téléphone : pour une petite carte qui change peu, cela suffit. Nous devenons utiles pour plusieurs langues, une réservation reliée ou un site à refaire.",
+          "a_en": "Avec un outil de création en ligne et quelques heures au calme. Un nom de domaine à votre nom, la carte en texte, les horaires en haut, puis un essai sur un téléphone : pour une petite carte qui change peu, cela suffit. Nous devenons utiles pour plusieurs langues, une réservation reliée ou un site à refaire."
+        },
+        {
+          "q_fr": "Peut-on prendre des réservations en ligne sans commission ?",
+          "q_en": "Peut-on prendre des réservations en ligne sans commission ?",
+          "a_fr": "Oui. Le formulaire de votre site vous envoie la demande, vous confirmez, personne ne prélève rien. Sur votre fiche Google, <a href=\"https://support.google.com/business/answer/6218037?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">désignez votre lien comme préféré</a> et masquez les plateformes dont vous ne voulez plus. Le téléphone sonne encore en plein service ? Un <a href=\"/services/agent-vocal-ia\">agent vocal</a> peut décrocher ; nous n'en avons livré aucun à ce jour.",
+          "a_en": "Oui. Le formulaire de votre site vous envoie la demande, vous confirmez, personne ne prélève rien. Sur votre fiche Google, <a href=\"https://support.google.com/business/answer/6218037?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">désignez votre lien comme préféré</a> et masquez les plateformes dont vous ne voulez plus. Le téléphone sonne encore en plein service ? Un <a href=\"/services/agent-vocal-ia\">agent vocal</a> peut décrocher ; nous n'en avons livré aucun à ce jour."
+        },
+        {
+          "q_fr": "Comment garder les bons horaires partout, jours fériés compris ?",
+          "q_en": "Comment garder les bons horaires partout, jours fériés compris ?",
+          "a_fr": "Commencez par la fiche Google : elle accepte des <a href=\"https://support.google.com/business/answer/6303076?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">horaires exceptionnels</a>, jusqu'à six jours de suite, et Google conseille de confirmer les jours fériés même quand rien ne change. Corrigez ensuite le site, la plateforme et la porte. La liste tient sur un papier près de la caisse.",
+          "a_en": "Commencez par la fiche Google : elle accepte des <a href=\"https://support.google.com/business/answer/6303076?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">horaires exceptionnels</a>, jusqu'à six jours de suite, et Google conseille de confirmer les jours fériés même quand rien ne change. Corrigez ensuite le site, la plateforme et la porte. La liste tient sur un papier près de la caisse."
+        },
+        {
+          "q_fr": "Mon restaurant sortira-t-il en premier sur Google ?",
+          "q_en": "Mon restaurant sortira-t-il en premier sur Google ?",
+          "a_fr": "Personne ne peut vous le promettre. <a href=\"https://support.google.com/business/answer/7091?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google classe les résultats d'un quartier</a> selon la pertinence, la distance et la popularité, avis compris. Un site clair aide la première, vos clients font la troisième. Si la salle reste vide le mardi, le <a href=\"/services/seo-local\">SEO local</a>, le référencement sur une zone, y travaille chaque mois : {{prix.web.pack.visibilite}} € HT.",
+          "a_en": "Personne ne peut vous le promettre. <a href=\"https://support.google.com/business/answer/7091?hl=fr\" rel=\"noopener noreferrer\" target=\"_blank\">Google classe les résultats d'un quartier</a> selon la pertinence, la distance et la popularité, avis compris. Un site clair aide la première, vos clients font la troisième. Si la salle reste vide le mardi, le <a href=\"/services/seo-local\">SEO local</a>, le référencement sur une zone, y travaille chaque mois : {{prix.web.pack.visibilite}} € HT."
+        },
+        {
+          "q_fr": "Refonte d'un site de restaurant : faut-il quitter WordPress, Wix ou Webflow ?",
+          "q_en": "Refonte d'un site de restaurant : faut-il quitter WordPress, Wix ou Webflow ?",
+          "a_fr": "Pas forcément. Gardez votre site, et nous y <a href=\"/services/agence-no-code#site-existant\">branchons un assistant par son connecteur officiel</a>, dès {{prix.pilote}} € HT, sur devis. Ou passez au nôtre, pour {{prix.web.site.vitrine}} € HT, prix fixe : textes et photos repris, chaque ancienne adresse mène à la nouvelle, et le QR code collé sur les tables marche encore. Notre guide de la <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a> aide à choisir.",
+          "a_en": "Pas forcément. Gardez votre site, et nous y <a href=\"/services/agence-no-code#site-existant\">branchons un assistant par son connecteur officiel</a>, dès {{prix.pilote}} € HT, sur devis. Ou passez au nôtre, pour {{prix.web.site.vitrine}} € HT, prix fixe : textes et photos repris, chaque ancienne adresse mène à la nouvelle, et le QR code collé sur les tables marche encore. Notre guide de la <a href=\"/ressources/guides/refonte-site-internet\">refonte de site internet</a> aide à choisir."
+        },
+        {
+          "q_fr": "Et pour un hôtel, une pizzeria ou un traiteur ?",
+          "q_en": "Et pour un hôtel, une pizzeria ou un traiteur ?",
+          "a_fr": "Pour cinq pages, le prix est le même. Une pizzeria met en tête le numéro où commander ; faire payer en ligne demande la boutique. Un traiteur montre ses formules et ses délais ; un hôtel, ses chambres et son moteur de réservation, à relier pour {{prix.web.extra.outil}} € HT. Nous avons livré un site de restaurant ; aucun site d'hôtel à ce jour.",
+          "a_en": "Pour cinq pages, le prix est le même. Une pizzeria met en tête le numéro où commander ; faire payer en ligne demande la boutique. Un traiteur montre ses formules et ses délais ; un hôtel, ses chambres et son moteur de réservation, à relier pour {{prix.web.extra.outil}} € HT. Nous avons livré un site de restaurant ; aucun site d'hôtel à ce jour."
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "layout": "stacked",
+      "contentAlign": "center",
+      "actionsAlign": "center",
+      "rounded": true,
+      "kicker_fr": "Audit gratuit",
+      "kicker_en": "Audit gratuit",
+      "h2_fr": "Cherchons votre restaurant comme un client, un samedi à 19 h",
+      "h2_en": "Cherchons votre restaurant comme un client, un samedi à 19 h",
+      "subtitle_fr": "Sur un téléphone, pendant 45 minutes de visio, gratuites. Vous recevez notre avis par écrit, même s'il est de ne rien refaire.",
+      "subtitle_en": "Sur un téléphone, pendant 45 minutes de visio, gratuites. Vous recevez notre avis par écrit, même s'il est de ne rien refaire.",
+      "buttons": [
+        {
+          "label_fr": "Réserver l'audit gratuit →",
+          "label_en": "Réserver l'audit gratuit →",
+          "href": "/contact?offer=audit-ia-pme&intent=audit",
+          "variant": "primary"
+        }
+      ]
+    }
+  ]
+}

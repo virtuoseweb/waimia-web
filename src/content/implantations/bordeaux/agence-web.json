@@ -1,0 +1,395 @@
+{
+  "$schema": "../../../schemas/generated/implantations.page.schema.json",
+  "title_fr": "Agence web à Bordeaux : prix fixes et un seul interlocuteur · Waimia",
+  "seoTitle_fr": "Agence web à Bordeaux : site dès {{prix.web.site.vitrine}} € HT, prix fixes",
+  "title_en": "Agence web à Bordeaux : prix fixes et un seul interlocuteur · Waimia",
+  "seoTitle_en": "Agence web à Bordeaux : site dès {{prix.web.site.vitrine}} € HT, prix fixes",
+  "description_fr": "Agence web à Bordeaux pour TPE et PME : vitrine {{prix.web.site.vitrine}} € HT, boutique {{prix.web.site.boutique}} € HT, sans devis. Un seul interlocuteur, déplacement compris, code remis.",
+  "description_en": "Agence web à Bordeaux pour TPE et PME : vitrine {{prix.web.site.vitrine}} € HT, boutique {{prix.web.site.boutique}} € HT, sans devis. Un seul interlocuteur, déplacement compris, code remis.",
+  "slug": "bordeaux/agence-web",
+  "publishedAt": "2026-12-25T00:00:00.000Z",
+  "updatedAt": "2026-12-25T00:00:00.000Z",
+  "category": "web",
+  "tags": [
+    "agence-web-bordeaux",
+    "creation-site-internet-bordeaux",
+    "refonte-site-internet-bordeaux",
+    "agence-digitale-bordeaux",
+    "gironde"
+  ],
+  "sources": [
+    {
+      "name": "Région Nouvelle-Aquitaine, Guide des aides, Aide à la transformation numérique des entreprises, lue le 25 décembre 2026",
+      "url": "https://les-aides.nouvelle-aquitaine.fr/gda-fiche-pdf/6027",
+      "type": "state"
+    },
+    {
+      "name": "Région Nouvelle-Aquitaine, Guide des aides, Aide aux commerces, TPE et services du quotidien, avec la liste des communes éligibles (10 décembre 2024), lue le 25 décembre 2026",
+      "url": "https://les-aides.nouvelle-aquitaine.fr/amenagement-du-territoire/aide-aux-commerces-tpe-services-du-quotidien",
+      "type": "state"
+    },
+    {
+      "name": "Région Nouvelle-Aquitaine, Guide des aides, Programme « Défis numériques » des très petites entreprises, lu le 25 décembre 2026",
+      "url": "https://les-aides.nouvelle-aquitaine.fr/amenagement-du-territoire/programme-les-defis-numeriques-des-tres-petites-entreprises-tpe",
+      "type": "state"
+    }
+  ],
+  "seo": {
+    "noindex": false
+  },
+  "faq_fr": [
+    {
+      "q": "Que préparer avant de vous appeler ?",
+      "a": "Trois choses. L'adresse de votre site, s'il existe. Deux sites qui vous plaisent, même loin de votre métier. Et la question que vos clients vous posent le plus au téléphone : elle fait souvent la première page."
+    },
+    {
+      "q": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
+      "a": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page WordPress : garder, réparer ou partir aide à choisir."
+    },
+    {
+      "q": "Faites-vous aussi la publicité Google à Bordeaux ?",
+      "a": "Oui. C'est ce qu'on appelle une agence Ads, ou SEA : des annonces payées sur les recherches de vos clients. Comptez {{prix.web.ads.leger}} € HT par mois pour un canal et un petit budget, avec {{prix.web.ads.reglage}} € HT de réglage au départ et trois mois d'engagement. Les annonces se paient à Google, à part. Les autres formules sont sur la page publicité en ligne."
+    },
+    {
+      "q": "Et pour être trouvé sans payer d’annonces ?",
+      "a": "Chaque page livrée a son titre et une structure que Google sait lire. Sur une recherche disputée, cela ne suffit pas : il faut des pages écrites pour elle. Avec un site neuf, c'est une option à {{prix.web.extra.seo}} € HT. Pour un travail suivi, dès {{prix.web.seo.leger}} € HT par mois, voyez notre consultant SEO à Bordeaux."
+    },
+    {
+      "q": "Peut-on payer son site chaque mois ?",
+      "a": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
+    },
+    {
+      "q": "Agence web, agence digitale, agence de communication : laquelle appeler ?",
+      "a": "Une agence web fait le site. Une agence digitale y ajoute la publicité et le référencement : nous faisons les trois. Une agence de communication part de votre image, du logo à l'affiche. Ce n'est pas notre métier, et Bordeaux n'en manque pas."
+    }
+  ],
+  "faq_en": [
+    {
+      "q": "Que préparer avant de vous appeler ?",
+      "a": "Trois choses. L'adresse de votre site, s'il existe. Deux sites qui vous plaisent, même loin de votre métier. Et la question que vos clients vous posent le plus au téléphone : elle fait souvent la première page."
+    },
+    {
+      "q": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
+      "a": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page WordPress : garder, réparer ou partir aide à choisir."
+    },
+    {
+      "q": "Faites-vous aussi la publicité Google à Bordeaux ?",
+      "a": "Oui. C'est ce qu'on appelle une agence Ads, ou SEA : des annonces payées sur les recherches de vos clients. Comptez {{prix.web.ads.leger}} € HT par mois pour un canal et un petit budget, avec {{prix.web.ads.reglage}} € HT de réglage au départ et trois mois d'engagement. Les annonces se paient à Google, à part. Les autres formules sont sur la page publicité en ligne."
+    },
+    {
+      "q": "Et pour être trouvé sans payer d’annonces ?",
+      "a": "Chaque page livrée a son titre et une structure que Google sait lire. Sur une recherche disputée, cela ne suffit pas : il faut des pages écrites pour elle. Avec un site neuf, c'est une option à {{prix.web.extra.seo}} € HT. Pour un travail suivi, dès {{prix.web.seo.leger}} € HT par mois, voyez notre consultant SEO à Bordeaux."
+    },
+    {
+      "q": "Peut-on payer son site chaque mois ?",
+      "a": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
+    },
+    {
+      "q": "Agence web, agence digitale, agence de communication : laquelle appeler ?",
+      "a": "Une agence web fait le site. Une agence digitale y ajoute la publicité et le référencement : nous faisons les trois. Une agence de communication part de votre image, du logo à l'affiche. Ce n'est pas notre métier, et Bordeaux n'en manque pas."
+    }
+  ],
+  "sections": [
+    {
+      "type": "hero-split-media",
+      "background": "paper",
+      "kicker_fr": "§ Bordeaux · Sites internet",
+      "kicker_en": "§ Bordeaux · Sites internet",
+      "h1_fr": "Agence web à Bordeaux : un prix fixe, un ingénieur qui vient vous voir",
+      "h1_en": "Agence web à Bordeaux : un prix fixe, un ingénieur qui vient vous voir",
+      "lede_fr": "Celui qui vient parler de votre site est aussi celui qui le dessine et le construit. Vous n'expliquez votre métier qu'une fois. Vitrine, boutique ou site complet : le prix est écrit plus bas, et il ne bouge pas.",
+      "lede_en": "Celui qui vient parler de votre site est aussi celui qui le dessine et le construit. Vous n'expliquez votre métier qu'une fois. Vitrine, boutique ou site complet : le prix est écrit plus bas, et il ne bouge pas.",
+      "badges": [
+        {
+          "label_fr": "Trois prix fixes, sans devis",
+          "label_en": "Trois prix fixes, sans devis"
+        },
+        {
+          "label_fr": "Un seul interlocuteur",
+          "label_en": "Un seul interlocuteur"
+        },
+        {
+          "label_fr": "Rendez-vous chez vous, sans frais",
+          "label_en": "Rendez-vous chez vous, sans frais"
+        },
+        {
+          "label_fr": "Code remis à la livraison",
+          "label_en": "Code remis à la livraison"
+        }
+      ],
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=site-web-ia&intent=audit",
+        "variant": "primary"
+      },
+      "cta_secondary": {
+        "label_fr": "Écrire à Simon",
+        "label_en": "Écrire à Simon",
+        "href": "/contact?offer=site-web-ia&intent=message",
+        "variant": "ghost"
+      },
+      "illustration": {
+        "src": "/images/illustrations/ds/bordeaux-v3-velo-paper.webp",
+        "alt_fr": "Une personne à vélo, caisse à outils sur le porte-bagages, roule vers des ateliers au soleil couchant",
+        "alt_en": "A person on a bicycle, toolbox on the rear rack, rides towards workshops at sunset",
+        "side": "right"
+      },
+      "founder": {
+        "photo": "/images/simon/simon-beros-avatar.webp",
+        "alt_fr": "Photo de Simon Beros",
+        "alt_en": "Photo of Simon Beros",
+        "name": "Appel direct avec Simon",
+        "line_fr": "45 minutes en visio, gratuites. Votre site actuel à l'écran, ou celui d'un confrère.",
+        "line_en": "45 minutes en visio, gratuites. Votre site actuel à l'écran, ou celui d'un confrère."
+      }
+    },
+    {
+      "type": "direct-answer",
+      "background": "paper-2",
+      "question_fr": "Une agence web à Bordeaux, à quel prix et avec qui ?",
+      "question_en": "Une agence web à Bordeaux, à quel prix et avec qui ?",
+      "answer_fr": "Waimia est une agence web installée à Bordeaux, avenue de la République. Simon Beros, ingénieur en systèmes IA, y conçoit et construit lui-même des sites pour TPE et PME. Comptez {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € HT pour une boutique, {{prix.web.site.complet}} € HT pour un site complet. À la livraison, le code vous est remis.",
+      "answer_en": "Waimia est une agence web installée à Bordeaux, avenue de la République. Simon Beros, ingénieur en systèmes IA, y conçoit et construit lui-même des sites pour TPE et PME. Comptez {{prix.web.site.vitrine}} € HT pour cinq pages, {{prix.web.site.boutique}} € HT pour une boutique, {{prix.web.site.complet}} € HT pour un site complet. À la livraison, le code vous est remis."
+    },
+    {
+      "type": "tech-when-dual",
+      "background": "paper",
+      "kicker_fr": "Organisation",
+      "kicker_en": "Organisation",
+      "title_fr": "Chez vous pour décider, à distance pour construire",
+      "title_en": "Chez vous pour décider, à distance pour construire",
+      "aside_fr": "Trois moments se règlent autour d'une table. Le reste avance sans vous déranger.",
+      "aside_en": "Trois moments se règlent autour d'une table. Le reste avance sans vous déranger.",
+      "use_title_fr": "À distance",
+      "use_title_en": "À distance",
+      "use_items_fr": [
+        "L'audit de 45 minutes, votre site actuel à l'écran",
+        "La construction et les essais, à ouvrir sur votre téléphone",
+        "Les retouches que vous avez notées",
+        "La surveillance du site, si vous prenez l'entretien"
+      ],
+      "use_items_en": [
+        "L'audit de 45 minutes, votre site actuel à l'écran",
+        "La construction et les essais, à ouvrir sur votre téléphone",
+        "Les retouches que vous avez notées",
+        "La surveillance du site, si vous prenez l'entretien"
+      ],
+      "avoid_title_fr": "Chez vous",
+      "avoid_title_en": "Chez vous",
+      "avoid_items_fr": [
+        "Le cadrage du site, vos brochures et vos photos sur la table",
+        "Le choix de la maquette, avec ceux qui s'en serviront réunis devant l'écran",
+        "La passation, sur votre ordinateur : changer un horaire, une photo, une page"
+      ],
+      "avoid_items_en": [
+        "Le cadrage du site, vos brochures et vos photos sur la table",
+        "Le choix de la maquette, avec ceux qui s'en serviront réunis devant l'écran",
+        "La passation, sur votre ordinateur : changer un horaire, une photo, une page"
+      ]
+    },
+    {
+      "type": "editorial-table-block",
+      "background": "paper",
+      "kicker_fr": "Tableau",
+      "kicker_en": "Tableau",
+      "heading_fr": "Ce que huit pages d'agences web de Bordeaux laissent à demander",
+      "heading_en": "Ce que huit pages d'agences web de Bordeaux laissent à demander",
+      "caption_fr": "Huit pages trouvées en cherchant « agence web bordeaux », en décembre 2026. Une page ne dit pas tout : posez ces quatre questions à chacune, et à nous.",
+      "caption_en": "Huit pages trouvées en cherchant « agence web bordeaux », en décembre 2026. Une page ne dit pas tout : posez ces quatre questions à chacune, et à nous.",
+      "columns_fr": [
+        "À demander",
+        "Sur les huit pages",
+        "Chez Waimia"
+      ],
+      "columns_en": [
+        "À demander",
+        "Sur les huit pages",
+        "Chez Waimia"
+      ],
+      "rows_fr": [
+        [
+          "Quel prix ?",
+          "Trois en donnent un, au départ : de moins de 1 000 € à 3 000 €",
+          "{{prix.web.site.vitrine}}, {{prix.web.site.boutique}} ou {{prix.web.site.complet}} € HT, fixes"
+        ],
+        [
+          "Quel délai ?",
+          "Deux en donnent un : de trois semaines à deux mois",
+          "Écrit dans votre bon de commande. Repères : six semaines pour Amploi, huit pour Balzeo"
+        ],
+        [
+          "Qui construit ?",
+          "Une équipe, de 18 à 330 personnes quand le nombre est écrit. Une page précise que tout est produit dans une autre région",
+          "Une personne, à Bordeaux, du premier rendez-vous à la mise en ligne"
+        ],
+        [
+          "Qui change un horaire ensuite ?",
+          "Vous, après une formation à l'outil, quand la page en parle",
+          "Vous, en l'écrivant à un assistant IA. Son abonnement est à votre charge"
+        ]
+      ],
+      "rows_en": [
+        [
+          "Quel prix ?",
+          "Trois en donnent un, au départ : de moins de 1 000 € à 3 000 €",
+          "{{prix.web.site.vitrine}}, {{prix.web.site.boutique}} ou {{prix.web.site.complet}} € HT, fixes"
+        ],
+        [
+          "Quel délai ?",
+          "Deux en donnent un : de trois semaines à deux mois",
+          "Écrit dans votre bon de commande. Repères : six semaines pour Amploi, huit pour Balzeo"
+        ],
+        [
+          "Qui construit ?",
+          "Une équipe, de 18 à 330 personnes quand le nombre est écrit. Une page précise que tout est produit dans une autre région",
+          "Une personne, à Bordeaux, du premier rendez-vous à la mise en ligne"
+        ],
+        [
+          "Qui change un horaire ensuite ?",
+          "Vous, après une formation à l'outil, quand la page en parle",
+          "Vous, en l'écrivant à un assistant IA. Son abonnement est à votre charge"
+        ]
+      ],
+      "variant": "editorial"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"createca\">Createca, à Caudéran : mêmes textes, nouveau site, et ce qu'on ignore</h2>\n<p>L'ancien site se coupait à droite sur un téléphone, et le navigateur affichait « Non sécurisé ». Les portes ouvertes, les expositions et les sessions de formation se partageaient un petit cadre, sur une seule page.</p>\n<p>En octobre 2026, <a href=\"/cas-clients/createca\">ce centre d'art-thérapie</a> a gardé ses textes et ses images. Chaque annonce a maintenant sa page. L'équipe la demande en français à un assistant d'intelligence artificielle, qui la prépare, attend son accord, puis la publie.</p>\n<p>C'est ainsi que nous faisons un site neuf. Astro donne des pages rapides, Git garde chaque version, et un assistant IA publie quand vous avez dit oui. Nous misons sur cette base, à la place de WordPress et des autres logiciels de gestion de site. Voici <a href=\"/services/site-web-ia#modifier\">comment un site se modifie en parlant</a>.</p>\n<p>Ce que nous ne savons pas : si les inscriptions ont augmenté. Personne ne les a comptées. Sur votre site, la mesure d'audience est posée dès l'ouverture, pour que vous puissiez répondre.</p>\n<p>Vous préférez ne pas toucher à votre site ? <a href=\"/services/maintenance-growth\">L'entretien</a> comprend deux petites modifications par mois. Et le code vous est remis : un autre développeur peut le reprendre.</p>",
+      "html_en": "<h2 id=\"createca\">Createca, à Caudéran : mêmes textes, nouveau site, et ce qu'on ignore</h2>\n<p>L'ancien site se coupait à droite sur un téléphone, et le navigateur affichait « Non sécurisé ». Les portes ouvertes, les expositions et les sessions de formation se partageaient un petit cadre, sur une seule page.</p>\n<p>En octobre 2026, <a href=\"/cas-clients/createca\">ce centre d'art-thérapie</a> a gardé ses textes et ses images. Chaque annonce a maintenant sa page. L'équipe la demande en français à un assistant d'intelligence artificielle, qui la prépare, attend son accord, puis la publie.</p>\n<p>C'est ainsi que nous faisons un site neuf. Astro donne des pages rapides, Git garde chaque version, et un assistant IA publie quand vous avez dit oui. Nous misons sur cette base, à la place de WordPress et des autres logiciels de gestion de site. Voici <a href=\"/services/site-web-ia#modifier\">comment un site se modifie en parlant</a>.</p>\n<p>Ce que nous ne savons pas : si les inscriptions ont augmenté. Personne ne les a comptées. Sur votre site, la mesure d'audience est posée dès l'ouverture, pour que vous puissiez répondre.</p>\n<p>Vous préférez ne pas toucher à votre site ? <a href=\"/services/maintenance-growth\">L'entretien</a> comprend deux petites modifications par mois. Et le code vous est remis : un autre développeur peut le reprendre.</p>"
+    },
+    {
+      "type": "cta-final",
+      "h2_fr": "Votre site vous a-t-il amené un client ce mois-ci ?",
+      "h2_en": "Votre site vous a-t-il amené un client ce mois-ci ?",
+      "body_fr": "Ouvrons-le ensemble. Vous saurez s'il faut le refaire, le corriger ou le laisser tranquille.",
+      "body_en": "Ouvrons-le ensemble. Vous saurez s'il faut le refaire, le corriger ou le laisser tranquille.",
+      "cta_primary": {
+        "label_fr": "Réserver l'audit gratuit",
+        "label_en": "Réserver l'audit gratuit",
+        "href": "/contact?offer=site-web-ia&intent=audit",
+        "variant": "primary"
+      },
+      "reassurance_fr": "45 minutes en visio, gratuites. Notre avis suit par écrit, sous trois jours ouvrés.",
+      "reassurance_en": "45 minutes en visio, gratuites. Notre avis suit par écrit, sous trois jours ouvrés.",
+      "background": "ink"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"une-personne\">Une seule personne, donc un seul site en chantier à la fois</h2>\n<p>Waimia, c'est Simon. Il ne construit qu'un site à la fois : demandez-lui une date de départ dès le premier appel. S'il termine celui d'un autre, vous saurez combien de semaines attendre.</p>\n<p>S'il est absent, un partenaire prend le relais, avec le code et la documentation.</p>\n<p>Prenez une agence plus grande dans trois cas :</p>\n<ul>\n<li>vous avez plusieurs sites à livrer en même temps ;</li>\n<li>le site s'accompagne d'une campagne d'affichage ou d'un film ;</li>\n<li>il vous faut quelqu'un dans vos bureaux chaque semaine.</li>\n</ul>",
+      "html_en": "<h2 id=\"une-personne\">Une seule personne, donc un seul site en chantier à la fois</h2>\n<p>Waimia, c'est Simon. Il ne construit qu'un site à la fois : demandez-lui une date de départ dès le premier appel. S'il termine celui d'un autre, vous saurez combien de semaines attendre.</p>\n<p>S'il est absent, un partenaire prend le relais, avec le code et la documentation.</p>\n<p>Prenez une agence plus grande dans trois cas :</p>\n<ul>\n<li>vous avez plusieurs sites à livrer en même temps ;</li>\n<li>le site s'accompagne d'une campagne d'affichage ou d'un film ;</li>\n<li>il vous faut quelqu'un dans vos bureaux chaque semaine.</li>\n</ul>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper",
+      "maxWidth": "prose",
+      "html_fr": "<h2 id=\"aides\">Aide régionale pour un site à Bordeaux : rien pour la plupart des TPE</h2>\n<p>La Région aide des projets plus gros, ou des commerces installés ailleurs. Un site à {{prix.web.site.vitrine}} € HT reste sous ses deux planchers. Il vous reste du temps offert par un conseiller : prenez-le.</p>\n<table><caption>Fiches de la Région Nouvelle-Aquitaine, décembre 2026</caption><thead><tr><th>L'aide de la Région</th><th>Qui y a droit</th><th>Pour un site à {{prix.web.site.vitrine}} € HT</th></tr></thead><tbody><tr><td><a href=\"https://les-aides.nouvelle-aquitaine.fr/gda-fiche-pdf/6027\" rel=\"noopener noreferrer\" target=\"_blank\">Transformation numérique</a></td><td>Dix salariés au moins, 30 000 € HT de dépenses au moins. Jusqu'à 50 %. Exclus : bâtiment, transport, hôtels, restaurants et professions réglementées</td><td>Non</td></tr><tr><td><a href=\"https://les-aides.nouvelle-aquitaine.fr/amenagement-du-territoire/aide-aux-commerces-tpe-services-du-quotidien\" rel=\"noopener noreferrer\" target=\"_blank\">Commerces et services du quotidien</a></td><td>Moins de dix salariés, 8 000 € HT de dépenses au moins. Jusqu'à 50 %, plafond de 15 000 €. À Bordeaux, seulement dans un quartier prioritaire</td><td>Non</td></tr><tr><td><a href=\"https://les-aides.nouvelle-aquitaine.fr/amenagement-du-territoire/programme-les-defis-numeriques-des-tres-petites-entreprises-tpe\" rel=\"noopener noreferrer\" target=\"_blank\">Défis numériques des TPE</a></td><td>Moins de dix salariés et de 2 millions d'euros de chiffre d'affaires</td><td>Jusqu'à quatre jours avec un conseiller de votre chambre, sans rien payer</td></tr></tbody></table>\n<p>Pour un projet qui dépasse ces seuils, déposez le dossier avant de signer : pour l'aide aux commerces, une dépense déjà engagée ne compte plus.</p>",
+      "html_en": "<h2 id=\"aides\">Aide régionale pour un site à Bordeaux : rien pour la plupart des TPE</h2>\n<p>La Région aide des projets plus gros, ou des commerces installés ailleurs. Un site à {{prix.web.site.vitrine}} € HT reste sous ses deux planchers. Il vous reste du temps offert par un conseiller : prenez-le.</p>\n<table><caption>Fiches de la Région Nouvelle-Aquitaine, décembre 2026</caption><thead><tr><th>L'aide de la Région</th><th>Qui y a droit</th><th>Pour un site à {{prix.web.site.vitrine}} € HT</th></tr></thead><tbody><tr><td><a href=\"https://les-aides.nouvelle-aquitaine.fr/gda-fiche-pdf/6027\" rel=\"noopener noreferrer\" target=\"_blank\">Transformation numérique</a></td><td>Dix salariés au moins, 30 000 € HT de dépenses au moins. Jusqu'à 50 %. Exclus : bâtiment, transport, hôtels, restaurants et professions réglementées</td><td>Non</td></tr><tr><td><a href=\"https://les-aides.nouvelle-aquitaine.fr/amenagement-du-territoire/aide-aux-commerces-tpe-services-du-quotidien\" rel=\"noopener noreferrer\" target=\"_blank\">Commerces et services du quotidien</a></td><td>Moins de dix salariés, 8 000 € HT de dépenses au moins. Jusqu'à 50 %, plafond de 15 000 €. À Bordeaux, seulement dans un quartier prioritaire</td><td>Non</td></tr><tr><td><a href=\"https://les-aides.nouvelle-aquitaine.fr/amenagement-du-territoire/programme-les-defis-numeriques-des-tres-petites-entreprises-tpe\" rel=\"noopener noreferrer\" target=\"_blank\">Défis numériques des TPE</a></td><td>Moins de dix salariés et de 2 millions d'euros de chiffre d'affaires</td><td>Jusqu'à quatre jours avec un conseiller de votre chambre, sans rien payer</td></tr></tbody></table>\n<p>Pour un projet qui dépasse ces seuils, déposez le dossier avant de signer : pour l'aide aux commerces, une dépense déjà engagée ne compte plus.</p>"
+    },
+    {
+      "type": "faq-accordion",
+      "background": "paper",
+      "h2_fr": "Préparation, refonte, publicité, paiement : vos questions",
+      "h2_en": "Préparation, refonte, publicité, paiement : vos questions",
+      "items": [
+        {
+          "q_fr": "Que préparer avant de vous appeler ?",
+          "q_en": "Que préparer avant de vous appeler ?",
+          "a_fr": "Trois choses. L'adresse de votre site, s'il existe. Deux sites qui vous plaisent, même loin de votre métier. Et la question que vos clients vous posent le plus au téléphone : elle fait souvent la première page.",
+          "a_en": "Trois choses. L'adresse de votre site, s'il existe. Deux sites qui vous plaisent, même loin de votre métier. Et la question que vos clients vous posent le plus au téléphone : elle fait souvent la première page."
+        },
+        {
+          "q_fr": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
+          "q_en": "Faites-vous la refonte d’un site WordPress, Wix, Webflow ou Lovable ?",
+          "a_fr": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page <a href=\"/services/wordpress\">WordPress : garder, réparer ou partir</a> aide à choisir.",
+          "a_en": "Oui, au prix d'un site neuf : contenus repris, anciennes adresses redirigées. Mais vous n'êtes pas obligé d'en partir. Gardez-le, et parlez-lui depuis ChatGPT, Codex, Gemini, Claude ou Mistral : nous branchons l'assistant par le connecteur officiel de votre outil. Notre page <a href=\"/services/wordpress\">WordPress : garder, réparer ou partir</a> aide à choisir."
+        },
+        {
+          "q_fr": "Faites-vous aussi la publicité Google à Bordeaux ?",
+          "q_en": "Faites-vous aussi la publicité Google à Bordeaux ?",
+          "a_fr": "Oui. C'est ce qu'on appelle une agence Ads, ou SEA : des annonces payées sur les recherches de vos clients. Comptez {{prix.web.ads.leger}} € HT par mois pour un canal et un petit budget, avec {{prix.web.ads.reglage}} € HT de réglage au départ et trois mois d'engagement. Les annonces se paient à Google, à part. Les autres formules sont sur la page <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>.",
+          "a_en": "Oui. C'est ce qu'on appelle une agence Ads, ou SEA : des annonces payées sur les recherches de vos clients. Comptez {{prix.web.ads.leger}} € HT par mois pour un canal et un petit budget, avec {{prix.web.ads.reglage}} € HT de réglage au départ et trois mois d'engagement. Les annonces se paient à Google, à part. Les autres formules sont sur la page <a href=\"/services/publicite-en-ligne\">publicité en ligne</a>."
+        },
+        {
+          "q_fr": "Et pour être trouvé sans payer d’annonces ?",
+          "q_en": "Et pour être trouvé sans payer d’annonces ?",
+          "a_fr": "Chaque page livrée a son titre et une structure que Google sait lire. Sur une recherche disputée, cela ne suffit pas : il faut des pages écrites pour elle. Avec un site neuf, c'est une option à {{prix.web.extra.seo}} € HT. Pour un travail suivi, dès {{prix.web.seo.leger}} € HT par mois, voyez notre <a href=\"/implantations/bordeaux/consultant-seo\">consultant SEO à Bordeaux</a>.",
+          "a_en": "Chaque page livrée a son titre et une structure que Google sait lire. Sur une recherche disputée, cela ne suffit pas : il faut des pages écrites pour elle. Avec un site neuf, c'est une option à {{prix.web.extra.seo}} € HT. Pour un travail suivi, dès {{prix.web.seo.leger}} € HT par mois, voyez notre <a href=\"/implantations/bordeaux/consultant-seo\">consultant SEO à Bordeaux</a>."
+        },
+        {
+          "q_fr": "Peut-on payer son site chaque mois ?",
+          "q_en": "Peut-on payer son site chaque mois ?",
+          "a_fr": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer.",
+          "a_en": "Oui : un abonnement de 24 mois, dès {{prix.web.waas.vitrine}} € HT par mois pour cinq pages, avec l'hébergement et l'entretien. Pendant ces deux ans, le site appartient à Waimia. Après, trois choix : le racheter {{prix.web.waas.rachat}} € HT, garder l'abonnement, ou le laisser fermer."
+        },
+        {
+          "q_fr": "Agence web, agence digitale, agence de communication : laquelle appeler ?",
+          "q_en": "Agence web, agence digitale, agence de communication : laquelle appeler ?",
+          "a_fr": "Une agence web fait le site. Une agence digitale y ajoute la publicité et le référencement : nous faisons les trois. Une agence de communication part de votre image, du logo à l'affiche. Ce n'est pas notre métier, et Bordeaux n'en manque pas.",
+          "a_en": "Une agence web fait le site. Une agence digitale y ajoute la publicité et le référencement : nous faisons les trois. Une agence de communication part de votre image, du logo à l'affiche. Ce n'est pas notre métier, et Bordeaux n'en manque pas."
+        }
+      ]
+    },
+    {
+      "type": "related-cards-band",
+      "background": "paper-2",
+      "kicker_fr": "Pour aller plus loin",
+      "kicker_en": "Pour aller plus loin",
+      "cards": [
+        {
+          "kicker_fr": "Guide",
+          "kicker_en": "Guide",
+          "title_fr": "Cahier des charges d’un site",
+          "title_en": "Cahier des charges d’un site",
+          "lead_fr": "Ce qu’il faut écrire avant de demander un prix, à nous ou à un autre.",
+          "lead_en": "Ce qu’il faut écrire avant de demander un prix, à nous ou à un autre.",
+          "href": "/ressources/guides/cahier-des-charges-site-internet"
+        },
+        {
+          "kicker_fr": "Outil",
+          "kicker_en": "Outil",
+          "title_fr": "Grille d’audit de site",
+          "title_en": "Grille d’audit de site",
+          "lead_fr": "Notez votre site actuel avant de décider s’il faut le refaire.",
+          "lead_en": "Notez votre site actuel avant de décider s’il faut le refaire.",
+          "href": "/ressources/outils/grille-audit-site-internet"
+        },
+        {
+          "kicker_fr": "Service",
+          "kicker_en": "Service",
+          "title_fr": "Création de site internet",
+          "title_en": "Création de site internet",
+          "lead_fr": "Les étapes, les options et leurs prix, pour toute la France.",
+          "lead_en": "Les étapes, les options et leurs prix, pour toute la France.",
+          "href": "/services/site-web-ia"
+        }
+      ]
+    },
+    {
+      "type": "footer-cta-band",
+      "background": "ink",
+      "h2_fr": "Dites-nous ce que votre site devrait faire",
+      "h2_en": "Dites-nous ce que votre site devrait faire",
+      "subtitle_fr": "Trois lignes suffisent : votre métier, votre adresse internet si vous en avez une, ce qui manque. Simon vous répond sous 24 heures ouvrées.",
+      "subtitle_en": "Trois lignes suffisent : votre métier, votre adresse internet si vous en avez une, ce qui manque. Simon vous répond sous 24 heures ouvrées.",
+      "buttons": [
+        {
+          "label_fr": "Écrire à Simon",
+          "label_en": "Écrire à Simon",
+          "href": "/contact?offer=site-web-ia&intent=message",
+          "variant": "accent"
+        },
+        {
+          "label_fr": "Réserver l'audit gratuit",
+          "label_en": "Réserver l'audit gratuit",
+          "href": "/contact?offer=site-web-ia&intent=audit",
+          "variant": "ghost"
+        }
+      ]
+    }
+  ]
+}

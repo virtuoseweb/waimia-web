@@ -2,8 +2,8 @@
   "$schema": "../../schemas/generated/guides.page.schema.json",
   "title_fr": "Prix de Claude en 2026 : Pro, Max, Team et Enterprise pour une PME",
   "title_en": "Claude pricing in 2026: Pro, Max, Team and Enterprise for an SMB",
-  "seoTitle_fr": "Prix de Claude 2026 : abonnement Pro, Max, Team, Enterprise",
-  "description_fr": "Combien coûte l'abonnement Claude ? Prix de chaque offre (Free, Pro, Max, Ultra, Team, Enterprise), Claude Code inclus ou non, et laquelle choisir en PME.",
+  "seoTitle_fr": "Prix de Claude en euros : Pro, Max, Ultra, Team, Enterprise",
+  "description_fr": "Prix de Claude : gratuit, Pro, Max, Ultra, Team, Enterprise et API, en euros. Ce que paie une équipe de cinq ou dix, et l'offre qui suffit.",
   "description_en": "Claude pricing 2026: Free, Pro, Max, Team and Enterprise in dollars, what each plan includes, the shared quota and your data. The guide to choose.",
   "slug": "claude-fonctionnalites-pme",
   "publishedAt": "2026-10-05",
@@ -250,7 +250,7 @@
       "question_en": "How much does Claude cost for an SMB?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Claude est gratuit pour essayer. Pour une personne, l'abonnement coûte 21,60 € par mois en Pro, 108 € en Max et 216 € en Ultra. Pour une équipe, un siège Team Standard coûte 25,25 € au mois, ou 21,60 € par mois payé à l'année. Ces prix sont ceux affichés en France le 25 décembre 2026, TVA comprise.",
+      "answer_fr": "Claude est gratuit pour essayer. Pour une personne, l'abonnement coûte 21,60 € par mois en Pro, 108 € en Max et 216 € en Ultra. Pour une équipe, un siège Team Standard coûte 25,25 € au mois, ou 21,60 € par mois payé à l'année. Ces prix sont ceux affichés en France le 25 décembre 2026, TVA comprise. En plus de l'abonnement, <a href=\"/services/licences-claude-team-enterprise\">notre installation de Claude Team</a> coûte {{prix.claude.team}} € HT, une fois, à prix fixe, jusqu'à dix personnes : sièges, sécurité, règles d'usage, trois skills et deux heures de prise en main.",
       "answer_en": "Claude is free on Free. Pro costs $20 a month ($17 billed annually), Max $100 and Ultra $200. For a team, a Team Standard seat costs $25 a month ($20 billed annually) from 2 seats, a Premium seat $125 ($100). Enterprise: $20 per seat per month billed annually, 20-seat minimum, plus usage at API rates. US prices excluding tax, rechecked on 6 December 2026."
     },
     {
@@ -621,7 +621,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2 id=\"licences\">Qui règle les sièges, les plafonds et les accès ?</h2>\n<p>À moins de dix, sans logiciel à relier, faites-le vous-même : le centre d'aide d'Anthropic suffit. Au-delà, il faut décider qui reçoit quel siège, qui peut dépenser plus, et ce que devient le compte d'un salarié qui part.</p>\n<p>C'est ce que nous réglons avec les <a href=\"/services/licences-claude-team-enterprise\">licences Claude Team et Enterprise</a>. Vous les achetez à Anthropic, à votre nom ; nous ne les revendons pas.</p>",
+      "html_fr": "<h2 id=\"licences\">Qui règle les sièges, les plafonds et les accès ?</h2>\n<p>À moins de cinq, si l'un de vous a le temps de lire le centre d'aide d'Anthropic, faites-le vous-même. Plus nombreux, il faut décider qui reçoit quel siège, qui peut dépenser plus, et ce que devient le compte d'un salarié qui part.</p>\n<p>C'est l'objet de l'installation à {{prix.claude.team}} € HT. Au-delà de dix personnes, ou pour Enterprise, le prix se fait sur devis. Vous achetez les <a href=\"/services/licences-claude-team-enterprise\">licences Claude Team et Enterprise</a> à Anthropic, à votre nom ; nous ne les revendons pas.</p>",
       "html_en": "<h2 id=\"licences\">Qui règle les sièges, les plafonds et les accès ?</h2>\n<p>À moins de dix, sans logiciel à relier, faites-le vous-même : le centre d'aide d'Anthropic suffit. Au-delà, il faut décider qui reçoit quel siège, qui peut dépenser plus, et ce que devient le compte d'un salarié qui part.</p>\n<p>C'est ce que nous réglons avec les <a href=\"/services/licences-claude-team-enterprise\">licences Claude Team et Enterprise</a>. Vous les achetez à Anthropic, à votre nom ; nous ne les revendons pas.</p>"
     },
     {

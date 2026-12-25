@@ -95,7 +95,7 @@
       "type": "enterprise"
     },
     {
-      "name": "Anthropic, centre de confidentialité : où sont stockées et traitées les données (lu le 15 octobre 2026)",
+      "name": "Anthropic, centre de confidentialité : où sont stockées et traitées les données (lu le 25 décembre 2026)",
       "url": "https://privacy.claude.com/en/articles/7996890",
       "type": "enterprise"
     },
@@ -106,12 +106,12 @@
       "publishedAt": "2026-08-18"
     },
     {
-      "name": "AWS, Amazon Bedrock : fiche du modèle Claude Sonnet 5, profils d'inférence UE (lue le 15 octobre 2026)",
-      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html",
+      "name": "AWS, Amazon Bedrock : fiche du modèle Claude Sonnet 5.5, profil d'inférence UE (lue le 25 décembre 2026)",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html",
       "type": "enterprise"
     },
     {
-      "name": "AWS, Amazon Bedrock : fiche du modèle Claude Sonnet 5.6, sans profil d'inférence UE à sa sortie (lue le 23 décembre 2026)",
+      "name": "AWS, Amazon Bedrock : fiche du modèle Claude Sonnet 5.6, sans profil d'inférence UE (lue le 25 décembre 2026)",
       "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html",
       "type": "enterprise"
     },
@@ -126,6 +126,11 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "type": "enterprise",
       "publishedAt": "2026-12-17"
+    },
+    {
+      "name": "Google Cloud, lieu de traitement des modèles Claude, zone Union européenne (lu le 25 décembre 2026)",
+      "url": "https://docs.cloud.google.com/gemini/platform/resources/data-residency",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -134,7 +139,7 @@
   "faq_fr": [
     {
       "q": "Mistral AI ou Claude : lequel choisir en entreprise ?",
-      "a": "Celui dont le contrat et les réglages répondent à votre contrainte de données, et qui réussit le mieux sur votre tâche. Mistral AI convient si vous voulez un hébergement dans l'Union européenne par défaut ou un modèle auto-hébergé. Claude convient si l'entraînement désactivé par défaut sur l'offre pro et vos outils déjà en place pèsent plus. Nous déployons Claude par défaut, par choix d'outillage et non par classement : testez les deux sur vos documents."
+      "a": "Celui dont le contrat et les réglages répondent à votre contrainte de données, et qui réussit le mieux sur votre tâche. Mistral AI convient si vous voulez un hébergement dans l'Union européenne par défaut ou un modèle auto-hébergé. Claude convient si l'entraînement désactivé par défaut sur l'offre pro et vos outils déjà en place pèsent plus. Nous déployons Claude par défaut : Simon s'en sert tous les jours et le trouve meilleur. C'est un avis d'utilisateur, pas une mesure : testez les deux sur vos documents."
     },
     {
       "q": "Mistral AI est-il conforme au RGPD ?",
@@ -243,7 +248,7 @@
       "question_en": "Mistral AI or Claude: which one to choose?",
       "term_fr": "Réponse courte",
       "term_en": "Short answer",
-      "answer_fr": "Choisissez Mistral AI si l'hébergement en Europe est une exigence écrite de vos clients, ou si vous voulez un modèle chez vous. Choisissez Claude si vos équipes s'en servent déjà ou si l'entraînement doit être coupé d'office, en acceptant un stockage aux États-Unis, encadré par contrat. Le prix ne départage pas : essayez-les sur dix de vos documents.",
+      "answer_fr": "Choisissez Mistral AI si vous voulez l'Europe d'office, ou un modèle chez vous. Choisissez Claude si vos équipes s'en servent déjà ou si l'entraînement doit être coupé d'office : un compte stocke aux États-Unis, l'Europe demande de passer par Amazon Bedrock ou Google Cloud. Le prix ne départage pas : essayez-les sur dix de vos documents.",
       "answer_en": "Neither is better in the absolute. Choose Mistral AI if you want hosting in the European Union by default or a model you can self-host. Choose Claude if training disabled by default on the business plan and your tools already in place weigh more, accepting data storage in the United States under Anthropic's contract. In both cases, test both on a sample of your documents before signing."
     },
     {
@@ -296,7 +301,7 @@
         [
           "Région choisie via un cloud partenaire",
           "Non applicable : l'éditeur héberge, ou vous hébergez le modèle",
-          "Sur Amazon Bedrock, la fiche de Claude Sonnet 5 liste un profil d'inférence « UE » qui route entre régions européennes ; celles d'Opus 5.6 et de Sonnet 5.6 n'en listaient pas à leur sortie ; relisez la fiche du modèle visé"
+          "Oui, chez Amazon Bedrock (Claude Opus, Sonnet et Haiku 5.5, pas encore les modèles 5.6) et chez Google Cloud (5.6 compris), dans une zone limitée à l'Union européenne"
         ],
         [
           "Entraînement sur vos données",
@@ -382,7 +387,7 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "prose",
-      "html_fr": "<h2>Qu'est-ce que « européen » garantit pour le RGPD, et qu'est-ce qu'il ne garantit pas ?</h2><p>Mistral AI est une société constituée à Paris. C'est un fait de contrat, pas une garantie sur le trajet de vos données, et mon conseil est de ne pas décider sur l'adresse du siège. Ce qui compte se lit ailleurs. Le <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">centre d'aide de Mistral AI</a> écrit que les données sont hébergées dans l'Union européenne par défaut, qu'elles peuvent transiter temporairement hors de l'Union selon la fonction, avec des clauses contractuelles types, et que l'offre Enterprise peut désactiver certaines de ces fonctions. Son <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">addendum de traitement des données</a> le désigne comme sous-traitant et prévoit l'entraînement de ses modèles sauf refus du client.</p><p>Chez Anthropic, le <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité</a> écrit que les données sont stockées aux États-Unis et que le trafic peut être routé vers des pays des États-Unis, d'Europe, d'Asie et d'Australie. Sur l'API directe, la <a href=\"https://platform.claude.com/docs/en/manage-claude/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de résidence des données</a> ne propose que l'inférence « global » ou « us » (avec une majoration de 10 % pour « us » sur les modèles récents) et une zone de stockage « us ». Une exigence d'inférence européenne passe donc par un cloud partenaire : la <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">fiche AWS de Claude Sonnet 5</a> liste sur Amazon Bedrock un profil d'inférence « UE » qui route entre régions européennes. <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html\" rel=\"noopener noreferrer\" target=\"_blank\">Celle de Sonnet 5.6</a> n'en listait aucun à sa sortie, le 21 décembre 2026, et celle d'Opus 5.6 non plus. Pour le modèle que vous visez, relisez la fiche le jour de l'achat.</p><p>La CNIL, dans ses <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses sur l'IA générative</a>, pose le cadre pour les deux : si des données personnelles risquent de sortir de l'Union, l'organisation doit encadrer leur traitement par le destinataire. Avec un service par API, la maîtrise du système est quasi exclusivement entre les mains du fournisseur, d'où une attention particulière aux conditions contractuelles et aux transferts hors de l'Union. Pour des données sensibles, la CNIL juge plus sûr un déploiement sur site, tout en notant qu'un système hébergé, sous contrat de sous-traitance, est souvent plus aisé à mettre en œuvre. La méthode complète (registre, analyse d'impact, données à ne pas envoyer) est dans le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>.</p>",
+      "html_fr": "<h2>Qu'est-ce que « européen » garantit pour le RGPD, et qu'est-ce qu'il ne garantit pas ?</h2><p>Mistral AI est une société constituée à Paris. C'est un fait de contrat, pas une garantie sur le trajet de vos données, et mon conseil est de ne pas décider sur l'adresse du siège. Ce qui compte se lit ailleurs. Le <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">centre d'aide de Mistral AI</a> écrit que les données sont hébergées dans l'Union européenne par défaut, qu'elles peuvent transiter temporairement hors de l'Union selon la fonction, avec des clauses contractuelles types, et que l'offre Enterprise peut désactiver certaines de ces fonctions. Son <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">addendum de traitement des données</a> le désigne comme sous-traitant et prévoit l'entraînement de ses modèles sauf refus du client.</p><p>Chez Anthropic, le <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">centre de confidentialité</a> écrit que les données sont stockées aux États-Unis et que le trafic peut être routé vers des pays des États-Unis, d'Europe, d'Asie et d'Australie. Sur l'API directe, la <a href=\"https://platform.claude.com/docs/en/manage-claude/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">documentation de résidence des données</a> ne propose que l'inférence « global » ou « us » (avec une majoration de 10 % pour « us » sur les modèles récents) et une zone de stockage « us ». Pour traiter en Europe, on passe donc par un cloud partenaire. Chez Amazon Bedrock, la <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">fiche de Claude Sonnet 5.5</a> liste un profil « UE » qui reste entre régions européennes, comme celles d'Opus 5.5 et de Haiku 5.5 ; <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html\" rel=\"noopener noreferrer\" target=\"_blank\">celle de Sonnet 5.6</a> n'en liste pas encore, celle d'Opus 5.6 non plus. Google Cloud propose <a href=\"https://docs.cloud.google.com/gemini/platform/resources/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">une zone limitée aux États membres</a>, modèles 5.6 compris. Relisez la fiche du modèle visé le jour de l'achat.</p><p>La CNIL, dans ses <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">questions-réponses sur l'IA générative</a>, pose le cadre pour les deux : si des données personnelles risquent de sortir de l'Union, l'organisation doit encadrer leur traitement par le destinataire. Avec un service par API, la maîtrise du système est quasi exclusivement entre les mains du fournisseur, d'où une attention particulière aux conditions contractuelles et aux transferts hors de l'Union. Pour des données sensibles, la CNIL juge plus sûr un déploiement sur site, tout en notant qu'un système hébergé, sous contrat de sous-traitance, est souvent plus aisé à mettre en œuvre. La méthode complète (registre, analyse d'impact, données à ne pas envoyer) est dans le guide <a href=\"/ressources/guides/claude-rgpd-pme\">Claude et RGPD en PME</a>.</p>",
       "html_en": "<h2>What does \"European\" guarantee for GDPR, and what does it not guarantee?</h2><p>Mistral AI is a company incorporated in Paris. That is a contractual fact, not a guarantee about the path your data takes. What matters is read elsewhere. <a href=\"https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data\" rel=\"noopener noreferrer\" target=\"_blank\">Mistral AI's help centre</a> states that data is hosted in the European Union by default, that it can transit temporarily outside the Union depending on the feature, under standard contractual clauses, and that the Enterprise plan can switch off some of these features. Its <a href=\"https://legal.mistral.ai/terms/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">data processing addendum</a> names it as a processor and provides for training its models unless the customer opts out.</p><p>At Anthropic, the <a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">privacy centre</a> states that data is stored in the United States and that traffic may be routed to countries in the United States, Europe, Asia and Australia; on the direct API, the <a href=\"https://platform.claude.com/docs/en/manage-claude/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">data residency documentation</a> only offers \"global\" or \"us\" inference (with a 10% surcharge for \"us\" on recent models) and a \"us\" storage geography. A requirement for European inference goes through a partner cloud: the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">AWS card for Claude Sonnet 5</a> lists on Amazon Bedrock an \"EU\" inference profile that routes between European regions. <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-6.html\" rel=\"noopener noreferrer\" target=\"_blank\">The Sonnet 5.6 card</a> listed none when the model was released on 21 December 2026, nor did the Opus 5.6 card. For the model you are targeting, re-read the card on the day you buy.</p><p>The CNIL, in its <a href=\"https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative\" rel=\"noopener noreferrer\" target=\"_blank\">Q&A on generative AI</a>, sets the framework for both: if personal data may leave the Union, the organisation must frame its processing by the recipient; with an API service, control of the system is almost entirely in the provider's hands, hence particular attention to contractual terms and to transfers outside the Union. For sensitive data it considers an on-premises deployment safer, while noting that a hosted system, under a processing contract, is often easier to implement. The full method (register, impact assessment, data not to send) is in the <a href=\"/ressources/guides/claude-rgpd-pme\">Claude and GDPR for SMBs</a> guide.</p>"
     },
     {
@@ -566,7 +571,7 @@
       "kicker_en": "§ Waimia view",
       "title_fr": "Quand choisir Mistral AI, quand choisir Claude",
       "title_en": "When to choose Mistral AI, when to choose Claude",
-      "aside_fr": "Nous déployons Claude par défaut, par choix d'outillage et non par classement. Un modèle se choisit sur vos contraintes et sur un test.",
+      "aside_fr": "Nous déployons Claude par défaut, parce que nous le trouvons meilleur au quotidien. C'est un avis d'utilisateur : un modèle se choisit sur vos contraintes et sur un test.",
       "aside_en": "Waimia's reading. We deploy Claude by default, as a tooling choice, not a ranking: a model is chosen on your constraints and on a test.",
       "use_title_fr": "Choisissez Mistral AI si",
       "use_title_en": "Choose Mistral AI if",
@@ -695,7 +700,7 @@
         {
           "q_fr": "Mistral AI ou Claude : lequel choisir en entreprise ?",
           "q_en": "Mistral AI or Claude: which one for a business?",
-          "a_fr": "Celui dont le contrat et les réglages répondent à votre contrainte de données, et qui réussit le mieux sur votre tâche. Mistral AI convient si vous voulez un hébergement dans l'Union européenne par défaut ou un modèle auto-hébergé. Claude convient si l'entraînement désactivé par défaut sur l'offre pro et vos outils déjà en place pèsent plus. Nous déployons Claude par défaut, par choix d'outillage et non par classement : testez les deux sur vos documents.",
+          "a_fr": "Celui dont le contrat et les réglages répondent à votre contrainte de données, et qui réussit le mieux sur votre tâche. Mistral AI convient si vous voulez un hébergement dans l'Union européenne par défaut ou un modèle auto-hébergé. Claude convient si l'entraînement désactivé par défaut sur l'offre pro et vos outils déjà en place pèsent plus. Nous déployons Claude par défaut : Simon s'en sert tous les jours et le trouve meilleur. C'est un avis d'utilisateur, pas une mesure : testez les deux sur vos documents.",
           "a_en": "The one whose contract and settings meet your data constraint, and that does best on your task. Mistral AI fits if you want hosting in the European Union by default or a self-hosted model. Claude fits if training disabled by default on the business plan and your existing tools weigh more. We deploy Claude by default, as a tooling choice, not a ranking: test both on your documents."
         },
         {

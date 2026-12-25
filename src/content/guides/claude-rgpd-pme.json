@@ -24,16 +24,16 @@
   ],
   "sources": [
     {
-      "name": "Anthropic, conformité et résidence des données (claude.com/regional-compliance), lue le 5 octobre 2026",
+      "name": "Anthropic, conformité et résidence des données (claude.com/regional-compliance), lue le 25 décembre 2026",
       "url": "https://claude.com/regional-compliance",
       "type": "enterprise",
-      "publishedAt": "2026-10-05"
+      "publishedAt": "2026-12-25"
     },
     {
-      "name": "Anthropic, centre de confidentialité : localisation des données (article 7996890, mis à jour le 15 juin 2026), lu le 5 octobre 2026",
+      "name": "Anthropic, centre de confidentialité : localisation des données (article 7996890, mis à jour le 15 juin 2026), lu le 25 décembre 2026",
       "url": "https://privacy.claude.com/en/articles/7996890",
       "type": "enterprise",
-      "publishedAt": "2026-10-05"
+      "publishedAt": "2026-12-25"
     },
     {
       "name": "Anthropic, centre de confidentialité : entraînement et rétention des comptes grand public (article 10023548), lu le 5 octobre 2026",
@@ -100,6 +100,30 @@
       "url": "https://www.anthropic.com/legal/commercial-terms",
       "type": "enterprise",
       "publishedAt": "2026-10-14"
+    },
+    {
+      "name": "Amazon Bedrock, fiche de Claude Sonnet 5.5 : profil européen et régions, lue le 25 décembre 2026",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html",
+      "type": "enterprise",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "name": "Google Cloud, lieu de traitement des modèles Claude, zone Union européenne, lu le 25 décembre 2026",
+      "url": "https://docs.cloud.google.com/gemini/platform/resources/data-residency",
+      "type": "enterprise",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "name": "Anthropic, documentation : l'application de bureau branchée sur un fournisseur de cloud, lue le 25 décembre 2026",
+      "url": "https://claude.com/docs/third-party/claude-desktop/overview",
+      "type": "enterprise",
+      "publishedAt": "2026-12-25"
+    },
+    {
+      "name": "Microsoft Learn, modèles Claude dans Microsoft Copilot, réglage européen du 9 décembre 2026, lu le 25 décembre 2026",
+      "url": "https://learn.microsoft.com/fr-fr/copilot/implement/connect-to-ai-subprocessor",
+      "type": "enterprise",
+      "publishedAt": "2026-12-25"
     }
   ],
   "seo": {
@@ -176,7 +200,7 @@
       "columns": 4,
       "eyebrow_fr": "§ Quatre faits à retenir",
       "eyebrow_en": "§ Four facts to remember",
-      "title_fr": "Ce qu'Anthropic établit, début octobre 2026",
+      "title_fr": "Ce qu'Anthropic garde, combien de temps, et où",
       "title_en": "What Anthropic establishes, as of 5 October 2026",
       "metrics": [
         {
@@ -191,12 +215,12 @@
         },
         {
           "value": "États-Unis",
-          "label_fr": "lieu de stockage par défaut des données des applications Claude",
+          "label_fr": "le pays où un compte Claude stocke vos données",
           "label_en": "default storage location for Claude app data"
         },
         {
           "value": "UE : non",
-          "label_fr": "pas d'hébergement européen pour claude.ai ; l'UE passe par AWS Bedrock ou Google Vertex, et Microsoft Foundry y est annoncé",
+          "label_fr": "pour un compte claude.ai ; oui si Claude tourne chez Amazon Bedrock ou Google Cloud, ou dans Microsoft Copilot, avec le bon réglage",
           "label_en": "no European hosting for claude.ai; the EU goes through AWS Bedrock or Google Vertex, with Microsoft Foundry announced"
         }
       ]
@@ -295,7 +319,7 @@
     {
       "type": "editorial-prose",
       "background": "paper",
-      "html_fr": "<h2>Où sont les données, qui les traite, et le contrat qui l'encadre</h2>\n<h3>Le lieu</h3>\n<p>La page de confidentialité d'Anthropic (<a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">privacy.claude.com, article 7996890</a>, mise à jour le 15 juin 2026) est claire : les données sont stockées aux États-Unis. Le trafic peut être routé vers des pays des États-Unis, d'Europe, d'Asie et d'Australie, sauf accord contraire. Les offres Enterprise facturées à l'usage peuvent limiter l'inférence aux États-Unis ; <a href=\"/blog/claude-microsoft-copilot-pme\">il n'existe pas d'option « Europe seulement » pour l'application claude.ai</a>.</p>\n<p>La résidence européenne existe, mais par un fournisseur de cloud. Début octobre 2026, la page de conformité d'Anthropic (<a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/regional-compliance</a>) marque l'Europe comme incluse pour AWS Bedrock et Google Vertex, et « coming soon » pour Microsoft Foundry : Foundry n'est donc pas une option européenne aujourd'hui. Sur Bedrock, on choisit une inférence limitée à l'UE (profil géographique, pas « Global ») ; d'après la <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html\" rel=\"noopener noreferrer\" target=\"_blank\">documentation AWS</a>, Anthropic n'a accès ni aux journaux ni aux prompts.</p>\n<p>Si un client ou un appel d'offres exige que les données restent dans l'Union, je ne déploie donc pas claude.ai. On construit une intégration par Bedrock ou Vertex, et c'est le travail de l'<a href=\"/services/integration-claude\">intégration de Claude</a>.</p>\n<h3>Le transfert</h3>\n<p>Un stockage aux États-Unis est un transfert hors de l'Union, encadré par le chapitre V du RGPD. Le <a href=\"https://www.anthropic.com/legal/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">DPA d'Anthropic</a> (en vigueur depuis le 24 février 2025) s'appuie sur les clauses contractuelles types de la Commission européenne, module 2 (responsable vers sous-traitant) et module 3 (sous-traitant vers sous-traitant), soumises au droit irlandais. C'est le mécanisme de l'article 46, paragraphe 2, point c. Le DPA ne s'appuie pas sur le cadre de protection des données UE-États-Unis, et votre DPO a donc un texte précis à examiner.</p>\n<h3>Les sous-traitants</h3>\n<p>Anthropic est votre sous-traitant au sens de l'article 28. Son DPA renvoie à une <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener noreferrer\" target=\"_blank\">liste publique de sous-traitants ultérieurs</a>. Quand un nouveau s'ajoute, vous êtes prévenu et vous avez 15 jours pour vous y opposer ; passé ce délai, vous êtes réputé accepter. En cas de violation de données, Anthropic s'engage à vous prévenir par écrit sous 48 heures au plus, et l'article 33 vous donne de votre côté 72 heures, si possible, pour notifier la CNIL. Écrivez ces deux délais dans votre procédure d'incident.</p>\n<p>Chaque connecteur ou plugin ajoute un flux, parfois un sous-traitant, que le registre doit nommer. L'examen d'Anthropic s'arrête à l'annuaire et ne va pas jusqu'aux serveurs MCP : ce contrôle vous revient (voir le guide <a href=\"/ressources/guides/mcp-claude\">Claude et MCP</a>). Si l'hébergement dans l'Union européenne est un critère bloquant, le comparatif <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI ou Claude</a> met les deux offres face à face sur ce point.</p>",
+      "html_fr": "<h2>Où sont les données, qui les traite, et le contrat qui l'encadre</h2>\n<h3>Le lieu</h3>\n<p>La page de confidentialité d'Anthropic (<a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">privacy.claude.com, article 7996890</a>, mise à jour le 15 juin 2026) est claire : les données sont stockées aux États-Unis. Le trafic peut être routé vers des pays des États-Unis, d'Europe, d'Asie et d'Australie, sauf accord contraire. Les offres Enterprise facturées à l'usage peuvent limiter l'inférence aux États-Unis ; il n'existe pas d'option « Europe seulement » pour un compte claude.ai.</p>\n<p>L'Europe est possible, mais par un fournisseur de cloud. La page de conformité d'Anthropic (<a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/regional-compliance</a>) marque l'Europe comme incluse chez Amazon Bedrock et Google Cloud, et « coming soon » chez Microsoft Foundry : Foundry n'est donc pas une option européenne aujourd'hui.</p>\n<p>Chez Bedrock, on choisit un profil limité à l'Union, et non « Global » : il existe pour <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-anthropic-claude-sonnet-5-5.html\" rel=\"noopener noreferrer\" target=\"_blank\">Claude Opus, Sonnet et Haiku 5.5</a>, pas encore pour les modèles 5.6. Chez Google Cloud, <a href=\"https://docs.cloud.google.com/gemini/platform/resources/data-residency\" rel=\"noopener noreferrer\" target=\"_blank\">la zone « eu »</a> garde le traitement dans les États membres, modèles 5.6 compris. D'après la <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html\" rel=\"noopener noreferrer\" target=\"_blank\">documentation AWS</a>, Anthropic n'a accès ni aux journaux ni aux prompts.</p>\n<p>Dans <a href=\"/blog/claude-microsoft-copilot-pme\">Microsoft Copilot</a>, votre administrateur peut garder Claude Opus 5.5 et Sonnet 5.5 dans la zone européenne de Microsoft depuis le 9 décembre 2026.</p>\n<p>Si un client ou un appel d'offres exige que les données restent dans l'Union, je n'ouvre donc pas de comptes claude.ai. On fait tourner Claude chez Bedrock ou Google Cloud, <a href=\"https://claude.com/docs/third-party/claude-desktop/overview\" rel=\"noopener noreferrer\" target=\"_blank\">y compris avec l'application de bureau</a>, et c'est le travail de l'<a href=\"/services/integration-claude\">intégration de Claude</a>.</p>\n<h3>Le transfert</h3>\n<p>Un stockage aux États-Unis est un transfert hors de l'Union, encadré par le chapitre V du RGPD. Le <a href=\"https://www.anthropic.com/legal/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">DPA d'Anthropic</a> (en vigueur depuis le 24 février 2025) s'appuie sur les clauses contractuelles types de la Commission européenne, module 2 (responsable vers sous-traitant) et module 3 (sous-traitant vers sous-traitant), soumises au droit irlandais. C'est le mécanisme de l'article 46, paragraphe 2, point c. Le DPA ne s'appuie pas sur le cadre de protection des données UE-États-Unis, et votre DPO a donc un texte précis à examiner.</p>\n<h3>Les sous-traitants</h3>\n<p>Anthropic est votre sous-traitant au sens de l'article 28. Son DPA renvoie à une <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener noreferrer\" target=\"_blank\">liste publique de sous-traitants ultérieurs</a>. Quand un nouveau s'ajoute, vous êtes prévenu et vous avez 15 jours pour vous y opposer ; passé ce délai, vous êtes réputé accepter. En cas de violation de données, Anthropic s'engage à vous prévenir par écrit sous 48 heures au plus, et l'article 33 vous donne de votre côté 72 heures, si possible, pour notifier la CNIL. Écrivez ces deux délais dans votre procédure d'incident.</p>\n<p>Chaque connecteur ou plugin ajoute un flux, parfois un sous-traitant, que le registre doit nommer. L'examen d'Anthropic s'arrête à l'annuaire et ne va pas jusqu'aux serveurs MCP : ce contrôle vous revient (voir le guide <a href=\"/ressources/guides/mcp-claude\">Claude et MCP</a>). Si l'hébergement dans l'Union européenne est un critère bloquant, le comparatif <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI ou Claude</a> met les deux offres face à face sur ce point.</p>",
       "html_en": "<h2>Where the data is, who processes it, and the contract around it</h2> <p><strong>The place.</strong> Anthropic's privacy page (<a href=\"https://privacy.claude.com/en/articles/7996890\" rel=\"noopener noreferrer\" target=\"_blank\">privacy.claude.com, article 7996890</a>, updated 15 June 2026, reread on 6 October 2026) is plain: data is stored in the US. Traffic can be routed to countries in the US, Europe, Asia and Australia unless agreed otherwise. Enterprise plans billed by usage can restrict inference to the US; there is no \"Europe only\" option for the claude.ai app.</p> <p>European residency exists, but through a cloud provider. As of 6 October 2026, Anthropic's compliance page (<a href=\"https://claude.com/regional-compliance\" rel=\"noopener noreferrer\" target=\"_blank\">claude.com/regional-compliance</a>) lists Europe as included for AWS Bedrock and Google Vertex, and \"coming soon\" for Microsoft Foundry. Foundry is therefore not a European option today. On Bedrock you select EU-limited inference (a geographic profile, not \"Global\"); according to the <a href=\"https://docs.aws.amazon.com/bedrock/latest/userguide/data-protection.html\" rel=\"noopener noreferrer\" target=\"_blank\">AWS documentation</a>, Anthropic has no access to the logs or the prompts.</p> <p>The consequence: if a client or a tender requires data to stay in the Union, you do not roll out claude.ai. You build an integration through Bedrock or Vertex, which is the work of the <a href=\"/services/integration-claude\">Claude integration</a> service.</p> <p><strong>The transfer.</strong> US storage is a transfer outside the Union, governed by chapter V of GDPR. <a href=\"https://www.anthropic.com/legal/data-processing-addendum\" rel=\"noopener noreferrer\" target=\"_blank\">Anthropic's DPA</a> (effective 24 February 2025) relies on the European Commission's standard contractual clauses, Module Two (controller to processor) and Module Three (processor to processor), under Irish law. That is the Article 46(2)(c) mechanism. The DPA does not rely on the EU-US Data Privacy Framework. Your DPO has a precise text to review.</p> <p><strong>The subprocessors.</strong> Anthropic is your processor under Article 28. Its DPA points to a <a href=\"https://trust.anthropic.com/subprocessors\" rel=\"noopener noreferrer\" target=\"_blank\">public subprocessor list</a>. When one is added, you are notified and have 15 days to object; after that you are deemed to accept. In a data breach, Anthropic commits to notify you in writing within 48 hours at most. On your side, Article 33 gives you 72 hours, where feasible, to notify your supervisory authority. Put both deadlines in your incident procedure.</p> <p>Each connector or plugin adds a data flow, sometimes a processor, that the register must name. Anthropic reviews the connectors in its directory but does not audit the security of MCP servers: that check is yours (see the <a href=\"/ressources/guides/mcp-claude\">Claude and MCP</a> guide). If hosting in the European Union is a blocking criterion, the <a href=\"/ressources/comparatifs/mistral-vs-claude-pme\">Mistral AI or Claude comparison</a> sets both offers side by side on that point.</p>"
     },
     {
@@ -454,7 +478,7 @@
           "text_en": "Client contract under confidentiality without the client's written consent."
         },
         {
-          "text_fr": "Toute donnée qu'un client exige de garder dans l'Union : intégration par Bedrock ou Vertex, validée par votre conseil.",
+          "text_fr": "Toute donnée qu'un client exige de garder dans l'Union : Claude chez Amazon Bedrock ou Google Cloud, réglé pour l'Europe et validé par votre conseil.",
           "text_en": "Any data a client requires to keep in the Union: an integration through Bedrock or Vertex, validated by counsel."
         },
         {
@@ -616,7 +640,7 @@
         },
         {
           "q_fr": "Mes données restent-elles en Europe ?",
-          "a_fr": "Pas avec l'application claude.ai : Anthropic indique un stockage aux États-Unis, sans option européenne. La résidence européenne passe par AWS Bedrock ou Google Vertex, donc par une intégration. Microsoft Foundry est annoncé en Europe, mais ne l'était pas encore début octobre 2026.",
+          "a_fr": "Pas avec un compte claude.ai : Anthropic les stocke aux États-Unis. Elles peuvent rester en Europe si vous faites tourner Claude chez Amazon Bedrock ou Google Cloud, réglé pour l'Union européenne, y compris avec l'application de bureau. Dans Microsoft Copilot, c'est un réglage de votre administrateur, ouvert depuis le 9 décembre 2026. Microsoft Foundry ne le propose pas encore.",
           "q_en": "Does my data stay in Europe?",
           "a_en": "Not with the claude.ai app: Anthropic states US storage, with no European option. European residency goes through AWS Bedrock or Google Vertex, which means an integration. Microsoft Foundry is announced for Europe but not available as of 6 October 2026."
         },
@@ -695,7 +719,7 @@
     },
     {
       "q": "Mes données restent-elles en Europe ?",
-      "a": "Pas avec l'application claude.ai : Anthropic indique un stockage aux États-Unis, sans option européenne. La résidence européenne passe par AWS Bedrock ou Google Vertex, donc par une intégration. Microsoft Foundry est annoncé en Europe, mais ne l'était pas encore début octobre 2026."
+      "a": "Pas avec un compte claude.ai : Anthropic les stocke aux États-Unis. Elles peuvent rester en Europe si vous faites tourner Claude chez Amazon Bedrock ou Google Cloud, réglé pour l'Union européenne, y compris avec l'application de bureau. Dans Microsoft Copilot, c'est un réglage de votre administrateur, ouvert depuis le 9 décembre 2026. Microsoft Foundry ne le propose pas encore."
     },
     {
       "q": "Claude est-il une IA européenne ou américaine ?",

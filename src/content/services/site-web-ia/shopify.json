@@ -68,6 +68,16 @@
       "name": "Shopify.dev, « Identify and remove fake performance apps » (lu le 6 décembre 2026)",
       "url": "https://shopify.dev/docs/storefronts/themes/best-practices/performance/fake-performance-apps",
       "type": "enterprise"
+    },
+    {
+      "name": "Shopify, aide : connecteur pour Claude, ce qu'il fait et ce qu'il refuse (lue le 26 décembre 2026)",
+      "url": "https://help.shopify.com/fr/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify, aide : extension pour ChatGPT (lue le 26 décembre 2026)",
+      "url": "https://help.shopify.com/fr/manual/ai-powered-tools/connecting-ai-tools/shopify-plugin-for-chatgpt",
+      "type": "enterprise"
     }
   ],
   "seo": {
@@ -83,7 +93,7 @@
     },
     {
       "q": "Shopify ou WooCommerce ?",
-      "a": "Shopify si vous voulez une boutique qui tourne sans gérer hébergement, mises à jour et extensions. WooCommerce si vous avez déjà un site WordPress qui doit vendre, si votre besoin est très spécifique ou si vous tenez à tout contrôler, hébergement compris. Je ne conseille pas Shopify par réflexe."
+      "a": "Shopify pour une boutique neuve : ni hébergement, ni mises à jour, ni extensions à gérer. WooCommerce se garde quand elle marche et que votre équipe s'en sert. Nous n'en créons plus, mais nous l'entretenons, et nous pouvons y brancher un agent : la page WordPress dit <a href=\"/services/wordpress#woocommerce\">quand la garder, et ce qui passe d'un outil à l'autre</a>."
     },
     {
       "q": "Comment se passe une migration depuis WooCommerce ou PrestaShop ?",
@@ -103,7 +113,7 @@
     },
     {
       "q": "Combien de temps et combien ça coûte ?",
-      "a": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe : {{prix.web.site.boutique}} € HT pour une boutique jusqu'à 200 produits, import du catalogue ou migration depuis WooCommerce ou PrestaShop compris ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, engagement 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix."
+      "a": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe : {{prix.web.site.boutique}} € HT pour une boutique jusqu'à 200 produits, import du catalogue ou migration depuis WooCommerce ou PrestaShop compris ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, avec 24 mois d'engagement. Elle reste à nous tant que vous ne l'avez pas achetée : {{prix.web.waas.rachat}} € HT, au bout de ces 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix."
     }
   ],
   "faq_en": [
@@ -274,7 +284,7 @@
           "side": "right"
         }
       ],
-      "html_fr": "<h2>Ce que Shopify retire de votre quotidien, et ce qu'il facture</h2>\n<p>Pas de serveur à surveiller, pas d'extension à mettre à jour : c'est la vraie raison de choisir Shopify. Le revers tient en deux lignes. Chaque application ajoute un abonnement et du code que vous ne maîtrisez pas, et les commissions de paiement s'ajoutent à la facture. Je conseille de fixer un plafond d'applications avant le lancement, pas après la première mauvaise surprise.</p>\n<h2>Ce que nous faisons sur votre boutique</h2>\n<p>Nous créons la boutique ou refondons son thème, nous migrons le catalogue depuis WooCommerce ou PrestaShop, puis nous relions le tout au CRM : chaque achat crée ou met à jour une fiche client. Reste à y amener du monde : publicité, e-mails, relances, c'est le travail de notre <a href=\"/services/ia-marketing\">agence marketing IA</a>. Shopify n'est qu'une plateforme de notre <a href=\"/services/site-web-ia\">offre de création de site internet</a>, et c'est rarement la seule envisageable. Une boutique n'a presque jamais besoin d'une <a href=\"/services/application-mobile\">application mobile</a> : elle s'ouvre déjà sur tous les téléphones.</p>\n<h2>Ce que nous ne faisons pas</h2>\n<p>Nous ne promettons ni taux de conversion, ni position dans Google, ni chiffre d'affaires : ils dépendent de votre offre, de votre trafic et de vos prix. La publicité et la logistique restent hors mission. Notre travail : corriger le parcours, mesurer, retirer les tâches répétitives.</p>",
+      "html_fr": "<h2>Ce que Shopify retire de votre quotidien, et ce qu'il facture</h2>\n<p>Pas de serveur à surveiller, pas d'extension à mettre à jour : c'est la vraie raison de choisir Shopify. Le revers tient en deux lignes. Chaque application ajoute un abonnement et du code que vous ne maîtrisez pas, et les commissions de paiement s'ajoutent à la facture. Je conseille de fixer un plafond d'applications avant le lancement, pas après la première mauvaise surprise.</p>\n<h2>Ce que nous faisons sur votre boutique</h2>\n<p>Nous créons la boutique ou refondons son thème, nous migrons le catalogue depuis WooCommerce ou PrestaShop, puis nous relions le tout au CRM : chaque achat crée ou met à jour une fiche client. Reste à y amener du monde : publicité, e-mails, relances, c'est le travail de notre <a href=\"/services/ia-marketing\">agence marketing IA</a>. Shopify est la boutique de notre <a href=\"/services/site-web-ia\">offre de création de site internet</a> ; nos autres sites sont écrits <a href=\"/services/sur-mesure-headless\">avec Astro</a>. Une boutique n'a presque jamais besoin d'une <a href=\"/services/application-mobile\">application mobile</a> : elle s'ouvre déjà sur tous les téléphones.</p>\n<h2>Ce que nous ne faisons pas</h2>\n<p>Nous ne promettons ni taux de conversion, ni position dans Google, ni chiffre d'affaires : ils dépendent de votre offre, de votre trafic et de vos prix. La publicité et la logistique restent hors mission. Notre travail : corriger le parcours, mesurer, retirer les tâches répétitives.</p>",
       "html_en": "<h2>What Shopify does well</h2>\n<p>Shopify provides what is hard to build yourself: a catalogue, a cart, secure payment, order management and hosting. The team has no extensions to update and no server to watch. The theme defines the look; apps add features, at the price of one more subscription.</p>\n<h2>E-commerce agency: what we do on Shopify</h2>\n<p>We build the shop or redesign its theme, we migrate the catalogue from WooCommerce or PrestaShop, then we connect the shop to the CRM: each customer creates or updates a record. The shop is the entry to the <a href=\"/services/ia-marketing\">acquisition system</a>; Shopify is only one of the platforms in our <a href=\"/services/site-web-ia\">web agency offer</a>.</p>\n<h2>What we do not do</h2>\n<p>We promise no conversion figure, Google position or revenue. We do not manage your advertising or your logistics. We fix the journey, measure, and remove repetitive tasks.</p>"
     },
     {
@@ -306,10 +316,10 @@
       "avoid_title_en": "Avoid Shopify when",
       "avoid_items_fr": [
         "Vous vendez surtout des prestations chiffrées au cas par cas : un site vitrine avec formulaire suffit.",
-        "Votre site est d'abord éditorial et la vente accessoire : WordPress et WooCommerce s'y prêtent mieux.",
+        "Votre site est d'abord éditorial et la vente accessoire : si WordPress et WooCommerce font déjà le travail, restez-y.",
         "Vos règles de prix, de commande ou de B2B sont très particulières : un <a href=\"/services/sur-mesure-headless\">site sur mesure</a> peut s'imposer.",
         "Vous refusez tout abonnement et toute commission : une boutique auto-hébergée coûte moins en frais récurrents, plus en entretien.",
-        "Votre boutique WooCommerce tourne, charge vite et votre équipe s'en sert seule : je ne la migrerais pas, la bascule coûterait plus qu'elle ne rapporte."
+        "Votre boutique WooCommerce tourne, charge vite et votre équipe s'en sert seule : gardez-la, la bascule coûterait plus qu'elle ne rapporte."
       ],
       "avoid_items_en": [
         "You mostly sell services or quote-based work: a showcase site with a form is enough.",
@@ -378,7 +388,7 @@
       "kicker_en": "§ What you keep",
       "title_fr": "Ce qui reste à votre nom",
       "title_en": "What you keep at the end",
-      "lead_fr": "Boutique, compte Shopify et domaine sont à votre nom. Nous n'imposons aucun abonnement.",
+      "lead_fr": "Une boutique achetée est à vous, comme le compte Shopify et le domaine. Nous n'imposons aucun abonnement.",
       "lead_en": "The shop, the Shopify account and the domain are in your name. We impose no subscription.",
       "items": [
         {
@@ -443,7 +453,7 @@
           "side": "left"
         }
       ],
-      "html_fr": "<h2>Migrer depuis WooCommerce ou PrestaShop</h2>\n<p>Cinq temps, dans cet ordre : inventaire, import, thème, redirections, bascule. Le piège se cache dans les adresses. Shopify impose sa structure d'URL, donc chaque ancienne adresse doit pointer vers la nouvelle, sinon vos fiches produits repartent de zéro dans Google. Nous passons une vraie commande avec un vrai paiement avant la bascule, puis nous contrôlons les redirections.</p>\n<h2>SEO Shopify</h2>\n<p>Shopify génère seul le sitemap.xml et le robots.txt, ajoute des balises canoniques aux pages et intègre le balisage produit à ses thèmes, selon son aide. Ce qui reste à surveiller tient en quatre sujets : les adresses et leurs doublons, les données structurées, la vitesse et les redirections.</p>\n<p>Shopify fixe les chemins /products et /collections. L'identifiant d'URL de chaque produit et de chaque collection se règle dans le bloc de référencement de la fiche ; choisissez-le une fois, car l'aide de Shopify déconseille de modifier trop souvent celui d'une collection. Un même produit peut répondre à plusieurs adresses : /products/mon-produit, /collections/ma-collection/products/mon-produit quand le lien passe par le filtre within, et /products/mon-produit?variant=… pour une variante. La documentation développeur de Shopify avertit que la page produit a le même contenu sur ces adresses séparées et demande d'en mesurer l'effet SEO. Les balises canoniques automatiques sont là pour éviter ces doublons dans les résultats de recherche ; nous vérifions quand même, sur le thème retenu, vers quelle adresse pointent les liens des listes de produits.</p>\n<p>Quand le thème s'appuie sur le filtre structured_data, il sort un Product, ou un ProductGroup si le produit a des variantes, à partir des données de la fiche, si bien qu'un prix ou une disponibilité faux se corrigent dans l'admin, pas dans le thème. Avant d'ajouter notre propre JSON-LD, nous comptons les blocs Product dans le HTML rendu, pour ne pas doubler celui du thème ou d'une application.</p>\n<p>Google utilise les Core Web Vitals comme signal de classement, rappelle Shopify, et le JavaScript, celui du thème comme celui des applications installées, est l'une des premières causes d'un INP dégradé et d'un LCP retardé. Un thème admis au Theme Store a obtenu au moins 60 de moyenne au Lighthouse sur une boutique de test de Shopify. C'est un plancher, pas la mesure de votre boutique chargée d'applications. Je commence par retirer les applications inutiles, en double ou remplaçables par une fonction native, et je me méfie des services de « vitesse » qui trompent les outils de test ; Shopify recommande de les écarter.</p>\n<p>À la migration, une redirection Shopify ne part que d'une adresse en erreur : si l'ancienne adresse charge encore une page valide, elle ne s'applique pas. L'import par fichier CSV charge toute la table d'un coup, dans la limite de 100 000 redirections hors formule Plus. Quand vous changez l'identifiant d'une collection, Shopify propose de créer la redirection depuis l'ancienne adresse, et il vaut mieux l'accepter.</p>\n<h2>Ce qui tourne mal en premier</h2>\n<p>Une règle de stock mal pensée bloque des commandes valides : chaque automatisation de stock porte donc un seuil de sécurité. Côté SAV, nous préparons la réponse et une personne l'envoie, surtout quand il s'agit d'un remboursement ou d'un geste commercial. Dans une <a href=\"/secteurs/e-commerce\">boutique en ligne</a>, « où est ma commande ? » est souvent la première question à confier à l'IA.</p>",
+      "html_fr": "<h2 id=\"migration\">Migrer depuis WooCommerce ou PrestaShop</h2>\n<p>Cinq temps, dans cet ordre : inventaire, import, thème, redirections, bascule. Le piège se cache dans les adresses. Shopify impose sa structure d'URL, donc chaque ancienne adresse doit pointer vers la nouvelle, sinon vos fiches produits repartent de zéro dans Google. Nous passons une vraie commande avec un vrai paiement avant la bascule, puis nous contrôlons les redirections.</p>\n<h2 id=\"lui-parler\">Une IA pour votre boutique Shopify : lui parler depuis Claude ou ChatGPT</h2>\n<p>Vous avez déjà une boutique Shopify, et elle vous convient ? Gardez-la. Shopify a ouvert un branchement officiel <a href=\"https://help.shopify.com/fr/manual/ai-powered-tools/connecting-ai-tools/shopify-connector-for-claude\" rel=\"noopener noreferrer\" target=\"_blank\">pour Claude</a>, et un autre <a href=\"https://help.shopify.com/fr/manual/ai-powered-tools/connecting-ai-tools/shopify-plugin-for-chatgpt\" rel=\"noopener noreferrer\" target=\"_blank\">pour ChatGPT</a>. Avec votre accord, l'assistant modifie les produits, les collections, les stocks et le thème, et crée des codes de réduction. Il ne rembourse rien et n'annule aucune commande.</p>\n<p>Vous pouvez l'installer vous-même : le pas à pas est dans l'article <a href=\"/blog/connecter-claude-wordpress-shopify-mcp#shopify-pas-a-pas\">connecter Claude à Shopify</a>. Nous le mettons en service quand plusieurs personnes s'en servent, avec des droits réduits et des consignes écrites, dès {{prix.pilote}} € HT, sur devis. Aucun de nos cas publiés ne le montre encore.</p>\n<h2>SEO Shopify</h2>\n<p>Shopify génère seul le sitemap.xml et le robots.txt, ajoute des balises canoniques aux pages et intègre le balisage produit à ses thèmes, selon son aide. Ce qui reste à surveiller tient en quatre sujets : les adresses et leurs doublons, les données structurées, la vitesse et les redirections.</p>\n<p>Shopify fixe les chemins /products et /collections. L'identifiant d'URL de chaque produit et de chaque collection se règle dans le bloc de référencement de la fiche ; choisissez-le une fois, car l'aide de Shopify déconseille de modifier trop souvent celui d'une collection. Un même produit peut répondre à plusieurs adresses : /products/mon-produit, /collections/ma-collection/products/mon-produit quand le lien passe par le filtre within, et /products/mon-produit?variant=… pour une variante. La documentation développeur de Shopify avertit que la page produit a le même contenu sur ces adresses séparées et demande d'en mesurer l'effet SEO. Les balises canoniques automatiques sont là pour éviter ces doublons dans les résultats de recherche ; nous vérifions quand même, sur le thème retenu, vers quelle adresse pointent les liens des listes de produits.</p>\n<p>Quand le thème s'appuie sur le filtre structured_data, il sort un Product, ou un ProductGroup si le produit a des variantes, à partir des données de la fiche, si bien qu'un prix ou une disponibilité faux se corrigent dans l'admin, pas dans le thème. Avant d'ajouter notre propre JSON-LD, nous comptons les blocs Product dans le HTML rendu, pour ne pas doubler celui du thème ou d'une application.</p>\n<p>Google utilise les Core Web Vitals comme signal de classement, rappelle Shopify, et le JavaScript, celui du thème comme celui des applications installées, est l'une des premières causes d'un INP dégradé et d'un LCP retardé. Un thème admis au Theme Store a obtenu au moins 60 de moyenne au Lighthouse sur une boutique de test de Shopify. C'est un plancher, pas la mesure de votre boutique chargée d'applications. Je commence par retirer les applications inutiles, en double ou remplaçables par une fonction native, et je me méfie des services de « vitesse » qui trompent les outils de test ; Shopify recommande de les écarter.</p>\n<p>À la migration, une redirection Shopify ne part que d'une adresse en erreur : si l'ancienne adresse charge encore une page valide, elle ne s'applique pas. L'import par fichier CSV charge toute la table d'un coup, dans la limite de 100 000 redirections hors formule Plus. Quand vous changez l'identifiant d'une collection, Shopify propose de créer la redirection depuis l'ancienne adresse, et il vaut mieux l'accepter.</p>\n<h2>Ce qui tourne mal en premier</h2>\n<p>Une règle de stock mal pensée bloque des commandes valides : chaque automatisation de stock porte donc un seuil de sécurité. Côté SAV, nous préparons la réponse et une personne l'envoie, surtout quand il s'agit d'un remboursement ou d'un geste commercial. Dans une <a href=\"/secteurs/e-commerce\">boutique en ligne</a>, « où est ma commande ? » est souvent la première question à confier à l'IA.</p>",
       "html_en": "<h2>Migrating from WooCommerce or PrestaShop</h2>\n<p>A migration is prepared in five steps: inventory, import, theme, redirects, switch. The trap is in the addresses: Shopify imposes its structure, so every old URL must be redirected to the new one, otherwise product page visibility restarts from zero. We test a real order with payment before the switch, then check the redirects afterwards.</p>\n<h2>Shopify SEO</h2>\n<p>Shopify generates the sitemap.xml and robots.txt on its own, adds canonical tags to pages and builds product markup into its themes, according to its help centre. What is left to watch comes down to four topics: addresses and their duplicates, structured data, speed and redirects.</p>\n<p>Shopify fixes the /products and /collections paths. The URL handle of each product and collection is set in the search engine listing block of its page; pick it once, because Shopify's help centre advises against editing a collection's handle too often. The same product can answer on several addresses: /products/my-product, /collections/my-collection/products/my-product when the link goes through the within filter, and /products/my-product?variant=… for a variant. Shopify's developer documentation warns that the product page has the same content on these separate addresses and asks you to weigh the SEO effect. The automatic canonical tags are there to keep these duplicates out of search results; we still check, on the chosen theme, which address the links in product lists point to.</p>\n<p>When the theme relies on the structured_data filter, it outputs a Product, or a ProductGroup if the product has variants, from the data on the product page, so a wrong price or availability is fixed in the admin, not in the theme. Before adding our own JSON-LD, we count the Product blocks in the rendered HTML, so as not to double the one from the theme or an app.</p>\n<p>Google uses Core Web Vitals as a ranking signal, Shopify points out, and JavaScript, from the theme as much as from installed apps, is one of the main causes of a poor INP and a delayed LCP. A theme accepted in the Theme Store scored an average of at least 60 on Lighthouse on a Shopify test store. That is a floor, not a measure of your store loaded with apps. I start by removing unused apps, duplicates and those a native feature can replace, and I distrust \"speed\" services that fool test tools; Shopify recommends removing them.</p>\n<p>During a migration, a Shopify redirect only fires from a broken address: if the old address still loads a valid page, the redirect does not apply. Importing a CSV file loads the whole table at once, within a limit of 100,000 redirects outside the Plus plan. When you change a collection's handle, Shopify offers to create the redirect from the old address, and you should accept it.</p>\n<h2>What can go wrong</h2>\n<p>Too many apps: each adds a subscription and code. Automations with no safety threshold: a badly thought stock rule blocks valid orders. Automatic support with no approval: we prepare, we do not let it send alone on a refund or a commercial gesture.</p>"
     },
     {
@@ -455,13 +465,13 @@
       "kicker_en": "§ Other platforms",
       "h2_fr": "Shopify, ou une autre <i>base</i>",
       "h2_en": "Shopify, or another <i>base</i>",
-      "lede_fr": "Shopify ne gagne pas partout. Voici où nous orienterions votre projet à la place, une plateforme par ligne.",
+      "lede_fr": "Shopify ne gagne pas partout. Voici où nous vous enverrions à la place, une situation par ligne.",
       "lede_en": "The right choice depends on who will keep the site running. One platform per line: open its page for details.",
       "items": [
         {
           "label_fr": "WordPress et WooCommerce",
           "label_en": "WordPress and WooCommerce",
-          "meta_fr": "Un site éditorial riche qui vend à côté, hébergement et extensions à votre charge",
+          "meta_fr": "Une boutique WooCommerce qui marche : gardez-la, nous y branchons un agent",
           "meta_en": "Rich editorial site with a shop, hosting and extensions in your hands",
           "media_src": "/images/illustrations/ds/wordpress-coeur-et-extensions-paper.webp",
           "media_alt_fr": "Illustration : une rotonde centrale reliée à ses annexes, comme un WordPress et ses extensions",
@@ -469,9 +479,9 @@
           "link_href": "/services/wordpress"
         },
         {
-          "label_fr": "Webflow",
+          "label_fr": "Webflow, Framer ou Wix",
           "label_en": "Webflow",
-          "meta_fr": "Une vitrine soignée avec quelques produits, éditée visuellement",
+          "meta_fr": "Une petite vitrine qui existe déjà : la garder et lui parler, ou en partir",
           "meta_en": "Precise design, edited visually, few products",
           "media_src": "/images/illustrations/ds/webflow-colleur-affiches-paper.webp",
           "media_alt_fr": "Illustration : un colleur d'affiches pose de grandes feuilles sur un panneau",
@@ -479,7 +489,7 @@
           "link_href": "/services/webflow"
         },
         {
-          "label_fr": "Site sur mesure",
+          "label_fr": "Site sur mesure, avec Astro",
           "label_en": "Bespoke site",
           "meta_fr": "Des règles de prix ou de commande que Shopify ne sait pas exprimer",
           "meta_en": "Pricing or ordering rules that Shopify cannot express",
@@ -583,9 +593,9 @@
           "period_en": "per month · excl. VAT",
           "features_fr": [
             "Création, hébergement, maintenance et petites modifications",
-            "Shopify ou WooCommerce avec Stripe, 200 produits",
+            "Sur Shopify, jusqu'à 200 produits",
             "Sans frais de mise en place",
-            "Engagement 24 mois, puis résiliable"
+            "24 mois d'engagement, et la boutique reste à nous ; ensuite, vous l'achetez {{prix.web.waas.rachat}} € HT, vous continuez, ou vous arrêtez et elle s'éteint"
           ],
           "features_en": [
             "Creation, hosting, maintenance and small changes",
@@ -601,7 +611,7 @@
           }
         }
       ],
-      "footnote_fr": "Options à prix fixe : 100 produits {{prix.web.extra.produits}} €, page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT ; les autres sont sur la page tarifs. Après la mise en ligne, la maintenance Boutique coûte {{prix.web.maintenance.boutique}} € HT par mois, sans engagement. Abonnement Shopify, applications payantes, commissions de paiement, textes et photos restent à votre charge. Les automatisations de SAV et de stock se cadrent à part.",
+      "footnote_fr": "Options à prix fixe : 100 produits {{prix.web.extra.produits}} €, page {{prix.web.extra.page}} €, langue {{prix.web.extra.langue}} €, outil relié (CRM, ERP, agenda) {{prix.web.extra.outil}} € HT ; les autres sont sur la page tarifs. Après la mise en ligne, la maintenance Boutique coûte {{prix.web.maintenance.boutique}} € HT par mois, sans engagement. Abonnement Shopify, applications payantes et commissions de paiement restent à votre charge. Les textes et les images aussi, sauf à nous les confier : {{prix.web.extra.contenu}} € HT par page. Les automatisations de SAV et de stock se cadrent à part.",
       "footnote_en": "Fixed-price options: 100 products €{{prix.web.extra.produits.en}}, page €{{prix.web.extra.page.en}}, language €{{prix.web.extra.langue.en}}, connected tool (CRM, ERP, calendar) €{{prix.web.extra.outil.en}} excl. VAT; the others are on the pricing page. After launch, Shop maintenance costs €{{prix.web.maintenance.boutique.en}} excl. VAT a month, with no commitment. The Shopify subscription, paid apps, payment fees, copy and photos remain on your side. Support and stock automations are scoped separately."
     },
     {
@@ -625,7 +635,7 @@
         },
         {
           "q_fr": "Shopify ou WooCommerce ?",
-          "a_fr": "Shopify si vous voulez une boutique qui tourne sans gérer hébergement, mises à jour et extensions. WooCommerce si vous avez déjà un site WordPress qui doit vendre, si votre besoin est très spécifique ou si vous tenez à tout contrôler, hébergement compris. Je ne conseille pas Shopify par réflexe.",
+          "a_fr": "Shopify pour une boutique neuve : ni hébergement, ni mises à jour, ni extensions à gérer. WooCommerce se garde quand elle marche et que votre équipe s'en sert. Nous n'en créons plus, mais nous l'entretenons, et nous pouvons y brancher un agent : la page WordPress dit <a href=\"/services/wordpress#woocommerce\">quand la garder, et ce qui passe d'un outil à l'autre</a>.",
           "q_en": "Shopify or WooCommerce?",
           "a_en": "Shopify if you want a shop that runs without managing hosting, updates and extensions. WooCommerce if you already have a WordPress site that must sell, a very specific need, or a wish to control everything, hosting included. Our published e-commerce case, Balzeo, runs on WooCommerce: we do not recommend Shopify by reflex."
         },
@@ -655,7 +665,7 @@
         },
         {
           "q_fr": "Combien de temps et combien ça coûte ?",
-          "a_fr": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe : {{prix.web.site.boutique}} € HT pour une boutique jusqu'à 200 produits, import du catalogue ou migration depuis WooCommerce ou PrestaShop compris ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, engagement 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix.",
+          "a_fr": "Le délai dépend du périmètre, fixé à l'audit gratuit de 45 minutes en visio : la taille du catalogue et vos contenus pèsent le plus. Le prix est fixe : {{prix.web.site.boutique}} € HT pour une boutique jusqu'à 200 produits, import du catalogue ou migration depuis WooCommerce ou PrestaShop compris ; chaque lot de 100 produits en plus coûte {{prix.web.extra.produits}} € HT. Sans mise de départ, la boutique par abonnement démarre à {{prix.web.waas.boutique}} € HT par mois, avec 24 mois d'engagement. Elle reste à nous tant que vous ne l'avez pas achetée : {{prix.web.waas.rachat}} € HT, au bout de ces 24 mois. L'abonnement Shopify et les commissions de paiement restent à votre charge, hors de ces prix.",
           "q_en": "How long and how much?",
           "a_en": "The timeline depends on scope, set during the free 45-minute audit by video call: catalogue size and your content weigh most. The price is fixed: €{{prix.web.site.boutique.en}} excl. VAT for a shop of up to 200 products, catalogue import or migration from WooCommerce or PrestaShop included; each extra batch of 100 products costs €{{prix.web.extra.produits.en}}. With no upfront cost, the shop subscription starts at €{{prix.web.waas.boutique.en}} excl. VAT a month, 24-month commitment. The Shopify subscription and payment fees are on your side, outside these prices."
         }

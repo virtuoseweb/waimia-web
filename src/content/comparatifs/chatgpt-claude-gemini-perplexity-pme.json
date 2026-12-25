@@ -2,7 +2,7 @@
   "$schema": "../../schemas/generated/comparatifs.page.schema.json",
   "title_fr": "ChatGPT, Claude, Gemini ou Perplexity : quelle IA choisir en 2026 pour une PME · Waimia",
   "title_en": "ChatGPT, Claude, Gemini or Perplexity: which AI to choose in 2026 for an SMB · Waimia",
-  "seoTitle_fr": "Quelle IA pour une PME ? ChatGPT, Claude, Gemini, Perplexity",
+  "seoTitle_fr": "Quelle IA choisir ? ChatGPT, Claude, Gemini, Perplexity",
   "seoTitle_en": "Which AI to choose: ChatGPT, Claude, Gemini, Perplexity 2026",
   "description_fr": "ChatGPT, Claude, Gemini ou Perplexity pour une PME : grille par usage, prix des offres d'équipe et conditions sur vos données.",
   "description_en": "ChatGPT, Claude, Gemini or Perplexity for an SMB: grid by use, team plan prices and data conditions, read at the source on 16 October 2026.",
@@ -192,7 +192,7 @@
   "faq_fr": [
     {
       "q": "Claude Team ou ChatGPT Business : lequel est le moins cher ?",
-      "a": "Aucun, à quelques centimes près. En dollars, hors taxes, le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux. En France, Claude affiche 21,60 € et 25,25 €, TVA comprise ; OpenAI affiche 21 € et 26 €, sans préciser la TVA. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul."
+      "a": "Aucun, à quelques centimes près. En dollars, hors taxes, le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux. En France, Claude affiche 21,60 € et 25,25 €, TVA comprise ; OpenAI affiche 21 € et 26 €, sans préciser la TVA. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul. Pour la mise en route, notre installation de Claude Team coûte {{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes."
     },
     {
       "q": "Faut-il plusieurs abonnements ?",
@@ -204,7 +204,7 @@
     },
     {
       "q": "Laquelle héberge les données en Europe ?",
-      "a": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration, mais pas pour Gemini Team. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Claude stocke aux États-Unis."
+      "a": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration, mais pas pour Gemini Team. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Un compte Claude stocke aux États-Unis ; pour l'Europe, Claude passe par Amazon Bedrock, Google Cloud ou Microsoft Copilot, avec le bon réglage."
     },
     {
       "q": "Laquelle choisir pour analyser de gros fichiers ?",
@@ -808,7 +808,7 @@
         {
           "q_fr": "Claude Team ou ChatGPT Business : lequel est le moins cher ?",
           "q_en": "Claude Team ou ChatGPT Business : lequel est le moins cher ?",
-          "a_fr": "Aucun, à quelques centimes près. En dollars, hors taxes, le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux. En France, Claude affiche 21,60 € et 25,25 €, TVA comprise ; OpenAI affiche 21 € et 26 €, sans préciser la TVA. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul.",
+          "a_fr": "Aucun, à quelques centimes près. En dollars, hors taxes, le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux. En France, Claude affiche 21,60 € et 25,25 €, TVA comprise ; OpenAI affiche 21 € et 26 €, sans préciser la TVA. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul. Pour la mise en route, <a href=\"/services/licences-claude-team-enterprise\">notre installation de Claude Team</a> coûte {{prix.claude.team}} € HT, à prix fixe, jusqu'à dix personnes.",
           "a_en": "Aucun : le siège de base coûte 20 $ par mois en annuel et 25 $ au mois chez les deux, le siège Premium 100 $ ou 125 $. L'usage compris n'est pas le même d'une offre à l'autre, et c'est ce qu'il faut mesurer. Claude Team demande deux sièges au moins, ChatGPT Business un seul."
         },
         {
@@ -826,7 +826,7 @@
         {
           "q_fr": "Laquelle héberge les données en Europe ?",
           "q_en": "Laquelle héberge les données en Europe ?",
-          "a_fr": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration, mais pas pour Gemini Team. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Claude stocke aux États-Unis.",
+          "a_fr": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration, mais pas pour Gemini Team. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Un compte Claude stocke aux États-Unis ; pour l'Europe, Claude passe par Amazon Bedrock, Google Cloud ou Microsoft Copilot, avec le bon réglage.",
           "a_en": "Mistral le fait d'origine, avec des transferts possibles hors de l'Union selon la fonction. Google Workspace le permet à partir de Business Standard, dans la console d'administration. ChatGPT Business propose parfois une région à l'ouverture de l'espace. Claude stocke aux États-Unis."
         },
         {

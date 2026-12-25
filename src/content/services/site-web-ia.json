@@ -3,7 +3,7 @@
   "title_fr": "Agence site web pour PME : création et refonte · Waimia",
   "seoTitle_fr": "Création de site internet pour PME : dès {{prix.web.site.vitrine}} € HT",
   "title_en": "Web agency for SMEs: website creation and redesign · Waimia",
-  "description_fr": "Agence web : création de site internet pour PME et refonte sur Webflow, WordPress, Shopify ou sur mesure, à prix fixe, sans devis. Dès {{prix.web.site.vitrine}} € HT.",
+  "description_fr": "Agence web : création et refonte de site internet pour PME, à prix fixe, dès {{prix.web.site.vitrine}} € HT, sans devis. Votre équipe le modifie en parlant à un assistant IA.",
   "description_en": "Web agency for SMBs: website creation and redesign on Webflow, WordPress, Shopify or bespoke, at a fixed price, with no quote. From €{{prix.web.site.vitrine.en}} excl. VAT.",
   "slug": "site-web-ia",
   "publishedAt": "2026-06-13T00:00:00.000Z",
@@ -22,11 +22,41 @@
       "url": "https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ",
       "type": "state",
       "publishedAt": "2026-04-29"
+    },
+    {
+      "name": "Astro, documentation, « Rendu à la demande », lue le 25 décembre 2026",
+      "url": "https://docs.astro.build/fr/guides/on-demand-rendering/",
+      "type": "enterprise"
+    },
+    {
+      "name": "WordPress.com, aide : le serveur MCP, qui relie ChatGPT, Claude ou Codex à un site, lue le 25 décembre 2026",
+      "url": "https://wordpress.com/support/mcp/mcp-server/",
+      "type": "enterprise"
+    },
+    {
+      "name": "Webflow, documentation : le serveur MCP, lue le 25 décembre 2026",
+      "url": "https://developers.webflow.com/mcp/reference/overview",
+      "type": "enterprise"
+    },
+    {
+      "name": "Wix, documentation : le serveur MCP, lue le 25 décembre 2026",
+      "url": "https://dev.wix.com/docs/sdk/articles/use-the-wix-mcp/about-the-wix-mcp",
+      "type": "enterprise"
+    },
+    {
+      "name": "Shopify, aide : ce qu'un outil d'IA connecté peut modifier, lue le 25 décembre 2026",
+      "url": "https://help.shopify.com/fr/manual/ai-powered-tools/connecting-ai-tools/considerations",
+      "type": "enterprise"
+    },
+    {
+      "name": "Lovable, documentation : le serveur MCP, lue le 25 décembre 2026",
+      "url": "https://docs.lovable.dev/integrations/lovable-mcp-server",
+      "type": "enterprise"
     }
   ],
   "seo": {
     "noindex": false,
-    "serviceType": "Agence site web : création, refonte et reprise de sites pour PME, à prix fixe (WordPress, WooCommerce, Shopify, Webflow, Framer, Lovable, CMS headless)",
+    "serviceType": "Agence site web : création, refonte et migration de sites pour PME, à prix fixe (site Astro, boutique Shopify, reprise d'un site WordPress, Wix ou Webflow)",
     "priceRange": "2000-8900€",
     "priceMin": 2000,
     "priceMax": 8900
@@ -37,16 +67,16 @@
       "a": "Oui, pour quelques pages et si vous avez du temps. Réservez le nom de domaine à votre nom. Écrivez vos textes avant de choisir un modèle, montez les pages dans un outil en ligne comme Wix ou Framer, testez le formulaire depuis un téléphone, puis publiez. Nous devenons utiles quand il faut vendre en ligne, relier un logiciel ou reprendre un site existant."
     },
     {
+      "q": "Mon site sera-t-il fait avec WordPress ?",
+      "a": "Non, si vous partez de zéro : il est écrit avec Astro, et votre équipe le modifie en parlant à un assistant IA. Vous avez déjà un WordPress qui vous convient ? Gardez-le : nous l'entretenons, et un agent peut s'y brancher."
+    },
+    {
       "q": "Combien de temps faut-il pour créer un site ?",
-      "a": "Six semaines pour le site d'Amploi, formulaires et fichier clients reliés ; huit semaines pour la boutique de Balzeo. Le délai du vôtre est écrit dans votre bon de commande, à titre indicatif. Ce qui rallonge un projet, ce sont presque toujours les textes et les photos : plus tôt ils arrivent, plus tôt le site sort."
+      "a": "Six semaines pour le site d'Amploi, formulaires et fichier clients reliés ; huit semaines pour la boutique de Balzeo. Le délai du vôtre est écrit dans votre bon de commande, à titre indicatif. Ce qui rallonge un projet, ce sont presque toujours les textes et les images : plus tôt ils arrivent, plus tôt le site sort."
     },
     {
       "q": "Quel est le prix d'un site e-commerce ?",
       "a": "{{prix.web.site.boutique}} € HT jusqu'à 200 produits, paiement en ligne et livraison réglés. Cent produits de plus coûtent {{prix.web.extra.produits}} € HT. Avec cinq illustrations, un écran animé et le référencement, la même boutique revient à {{prix.web.exemple.boutique}} € HT. Refaire une boutique existante coûte le même prix, catalogue et anciennes adresses repris."
-    },
-    {
-      "q": "Acheter son site ou le prendre en abonnement : que choisir ?",
-      "a": "Comptez en mois. Acheté, un site de cinq pages coûte {{prix.web.site.vitrine}} € HT, puis {{prix.web.maintenance.essentielle}} € par mois si vous prenez l'entretien. En abonnement, c'est {{prix.web.waas.vitrine}} € par mois, rien au départ, pendant 24 mois au moins. L'abonnement revient moins cher les deux premières années. Au-delà de deux ans et demi, l'achat l'emporte."
     },
     {
       "q": "Mon site sera-t-il visible sur Google dès sa mise en ligne ?",
@@ -58,7 +88,7 @@
     },
     {
       "q": "Waimia est-elle une agence web ?",
-      "a": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à Bordeaux ou à distance. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail."
+      "a": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à distance ou sur place : pour la Gironde, voyez l'<a href=\"/implantations/bordeaux/agence-web\">agence web à Bordeaux</a>. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail."
     }
   ],
   "faq_en": [
@@ -95,7 +125,7 @@
       "kicker_en": "§ Web agency · a tool in the system",
       "h1_fr": "Création de site internet pour PME : un <i class=\"acc\">prix fixe</i>, et un site que votre équipe modifie seule.",
       "h1_en": "Web agency for SMBs: a <i class=\"acc\">fixed price</i>, and a site your team edits on its own.",
-      "lede_fr": "Trois devis, trois prix, et aucun ne compte la même chose. Ici, vous connaissez votre prix avant le premier appel : le site, les options, le total. Et le jour où un tarif change, votre équipe le corrige sans nous appeler.",
+      "lede_fr": "Trois devis, trois prix, et aucun ne compte la même chose. Ici, vous connaissez votre prix avant le premier appel : le site, les options, le total. Et le jour où un tarif change, votre équipe le demande en français à un assistant IA, sans nous appeler.",
       "lede_en": "Waimia is a web agency and an automation studio: the content is structured for Google and AI engines. Fixed price, from €{{prix.web.site.vitrine.en}} excl. VAT, with no quote; at that first price, connecting the form to your CRM costs €{{prix.web.extra.outil.en}} excl. VAT more. The platform is chosen according to who will run the site.",
       "badges": [
         {
@@ -191,13 +221,15 @@
           "period_fr": "HT, une fois",
           "period_en": "ex VAT · one-off",
           "features_fr": [
-            "Pour être trouvé et recevoir des demandes : cinq pages, sur Webflow, Framer ou WordPress",
+            "Pour être trouvé et recevoir des demandes : cinq pages",
+            "Écrit avec Astro, dans un dépôt Git : votre équipe le modifie en parlant à un assistant IA",
             "Une maquette à valider avant la construction",
             "Formulaire de contact, règles sur les données personnelles et mesure d'audience",
             "Deux tours de retouches, puis une séance de prise en main"
           ],
           "features_en": [
-            "Pour être trouvé et recevoir des demandes : cinq pages, sur Webflow, Framer ou WordPress",
+            "Pour être trouvé et recevoir des demandes : cinq pages",
+            "Écrit avec Astro, dans un dépôt Git : votre équipe le modifie en parlant à un assistant IA",
             "Une maquette à valider avant la construction",
             "Formulaire de contact, règles sur les données personnelles et mesure d'audience",
             "Deux tours de retouches, puis une séance de prise en main"
@@ -220,13 +252,13 @@
           "period_en": "ex VAT · one-off",
           "features_fr": [
             "Pour vendre en ligne : jusqu'à 200 produits, que nous importons",
-            "Paiement en ligne et livraison réglés, sur Shopify ou sur WooCommerce, la boutique de WordPress",
+            "Paiement en ligne et livraison réglés, sur Shopify",
             "Reliée à un de vos outils : agenda, facturation ou fichier clients",
             "Une maquette à valider, trois tours de retouches"
           ],
           "features_en": [
             "Pour vendre en ligne : jusqu'à 200 produits, que nous importons",
-            "Paiement en ligne et livraison réglés, sur Shopify ou sur WooCommerce, la boutique de WordPress",
+            "Paiement en ligne et livraison réglés, sur Shopify",
             "Reliée à un de vos outils : agenda, facturation ou fichier clients",
             "Une maquette à valider, trois tours de retouches"
           ],
@@ -247,6 +279,7 @@
           "period_en": "ex VAT · one-off",
           "features_fr": [
             "Pour tout refaire d'un coup : une vingtaine de pages, en deux langues",
+            "Écrit avec Astro, dans un dépôt Git : votre équipe le modifie en parlant à un assistant IA",
             "Le cadrage de votre stratégie, cinq illustrations et un écran animé",
             "Relié à votre CRM (le fichier de vos clients) ou à votre ERP (ventes, stocks et comptabilité)",
             "L'étude et dix pages écrites pour Google (SEO) et pour les réponses des IA (GEO)",
@@ -255,6 +288,7 @@
           ],
           "features_en": [
             "Pour tout refaire d'un coup : une vingtaine de pages, en deux langues",
+            "Écrit avec Astro, dans un dépôt Git : votre équipe le modifie en parlant à un assistant IA",
             "Le cadrage de votre stratégie, cinq illustrations et un écran animé",
             "Relié à votre CRM (le fichier de vos clients) ou à votre ERP (ventes, stocks et comptabilité)",
             "L'étude et dix pages écrites pour Google (SEO) et pour les réponses des IA (GEO)",
@@ -277,14 +311,16 @@
           "period_fr": "HT par mois, pour cinq pages",
           "period_en": "per month, from · ex VAT",
           "features_fr": [
-            "Pour ne rien avancer : 24 mois d'engagement, puis vous arrêtez quand vous voulez. Ce que devient le site ce jour-là est écrit dans le contrat",
-            "Hébergement, entretien et petites modifications compris",
+            "Pour ne rien avancer : 24 mois d'engagement, et le site reste à nous",
+            "Ensuite, vous l'achetez {{prix.web.waas.rachat}} € HT, vous continuez, ou vous arrêtez et il s'éteint",
+            "Le site vitrine, écrit avec Astro : hébergement, entretien et petites modifications compris",
             "De six à douze pages : {{prix.web.waas.pages12}} € ; une vingtaine : {{prix.web.waas.pages20}} €",
             "Boutique de 200 produits : {{prix.web.waas.boutique}} €"
           ],
           "features_en": [
-            "Pour ne rien avancer : 24 mois d'engagement, puis vous arrêtez quand vous voulez",
-            "Hébergement, entretien et petites modifications compris",
+            "Pour ne rien avancer : 24 mois d'engagement, et le site reste à nous",
+            "Ensuite, vous l'achetez {{prix.web.waas.rachat}} € HT, vous continuez, ou vous arrêtez et il s'éteint",
+            "Le site vitrine, écrit avec Astro : hébergement, entretien et petites modifications compris",
             "De six à douze pages : {{prix.web.waas.pages12}} € ; une vingtaine : {{prix.web.waas.pages20}} €",
             "Boutique de 200 produits : {{prix.web.waas.boutique}} €"
           ],
@@ -298,7 +334,7 @@
           "description_en": "Pour ne rien avancer."
         }
       ],
-      "footnote_fr": "Entre deux formules, l'audit gratuit tranche : 45 minutes en visio, et la réponse par écrit. À votre charge : les textes (sauf les dix pages du Site complet), les photos, le nom de domaine et l'abonnement à l'outil (Webflow, Framer, Shopify). Avec l'entretien, facultatif, la première année d'un site de cinq pages revient à 2 948 € HT : {{prix.web.site.vitrine}} €, puis douze fois {{prix.web.maintenance.essentielle}} €.",
+      "footnote_fr": "Entre deux formules, l'audit gratuit tranche : 45 minutes en visio, et la réponse par écrit. À votre charge : le nom de domaine, l'abonnement à votre assistant IA, celui de Shopify pour une boutique, les textes et les images, sauf <a href=\"#etapes\">à nous les confier</a> (dans le Site complet, dix pages sont écrites par nous).",
       "footnote_en": "The options are in the table below, each at a fixed price. Copy, photos, domain name and tool subscriptions (Webflow, Framer, Shopify) remain at your expense. After launch, maintenance is a subscription with no commitment, detailed further down.",
       "anchor": "prix"
     },
@@ -309,7 +345,7 @@
       "kicker_en": "§ Options",
       "heading_fr": "Les options d'un site, chacune à prix fixe",
       "heading_en": "Website options, each at a fixed price",
-      "caption_fr": "Prix hors taxes, payés une fois. Exemple : un site de huit pages en deux langues coûte {{prix.web.site.vitrine}} € + trois pages à {{prix.web.extra.page}} € + une langue à {{prix.web.extra.langue}} €, soit {{prix.web.exemple.vitrine}} € HT.",
+      "caption_fr": "Prix hors taxes, payés une fois. Une page de plus coûte {{prix.web.extra.page}} € avec vos textes et vos images, {{prix.web.extra.contenu}} € de plus si nous l'écrivons, l'illustrons et l'animons ; le dessin à {{prix.web.extra.illustration}} € et l'écran animé à {{prix.web.extra.motion}} € sont, eux, créés de zéro pour vous. Exemple : un site de huit pages en deux langues coûte {{prix.web.site.vitrine}} € + trois pages à {{prix.web.extra.page}} € + une langue à {{prix.web.extra.langue}} €, soit {{prix.web.exemple.vitrine}} € HT.",
       "caption_en": "Prices excl. VAT, paid once, added to the price of the site.",
       "columns_fr": [
         "Option",
@@ -326,6 +362,11 @@
           "{{prix.web.extra.page.nom}}",
           "{{prix.web.extra.page.recu}}",
           "{{prix.web.extra.page}} €"
+        ],
+        [
+          "{{prix.web.extra.contenu.nom}}",
+          "{{prix.web.extra.contenu.recu}}",
+          "{{prix.web.extra.contenu}} €"
         ],
         [
           "{{prix.web.extra.langue.nom}}",
@@ -385,6 +426,11 @@
           "€{{prix.web.extra.page.en}}"
         ],
         [
+          "{{prix.web.extra.contenu.nom.en}}",
+          "{{prix.web.extra.contenu.recu.en}}",
+          "€{{prix.web.extra.contenu.en}}"
+        ],
+        [
           "{{prix.web.extra.langue.nom.en}}",
           "{{prix.web.extra.langue.recu.en}}",
           "€{{prix.web.extra.langue.en}}"
@@ -439,10 +485,24 @@
     },
     {
       "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"acheter-ou-abonnement\">Acheter ou s'abonner : à partir du 29e mois, l'achat coûte moins cher</h2>\n<table><caption>Un site de cinq pages, entretien compris, hors taxes. Calcul fait avec les prix des formules ci-dessus.</caption><thead><tr><th>Votre choix</th><th>Après 24 mois</th><th>Après 36 mois</th><th>Le site est à vous</th></tr></thead><tbody>\n<tr><td>Acheté {{prix.web.site.vitrine}} €, puis {{prix.web.maintenance.essentielle}} € d'entretien par mois</td><td>3 896 €</td><td>4 844 €</td><td>Dès la livraison</td></tr>\n<tr><td>Abonnement à {{prix.web.waas.vitrine}} € par mois</td><td>3 576 €</td><td>5 364 €</td><td>Non</td></tr>\n<tr><td>Abonnement, puis rachat à {{prix.web.waas.rachat}} € au bout de 24 mois</td><td>4 576 €</td><td>5 524 €</td><td>Après le rachat</td></tr>\n</tbody></table>\n<p>L'abonnement a une seule bonne raison : ne rien payer au départ. Sur deux ans, il coûte 320 € de moins que l'achat. Mais si vous rachetez le site ensuite, l'ensemble revient à 680 € de plus que de l'avoir acheté le premier jour.</p>\n<p>Au-delà de cinq pages, l'écart se creuse avant même la fin des 24 mois. Douze pages, entretien compris : 4 946 € à l'achat, 8 376 € en abonnement. Une boutique : 8 576 € contre 10 776 €. Achetez si vous le pouvez.</p>\n<p>Tant qu'il n'est pas racheté, le site pris en abonnement reste à nous. Si vous arrêtez sans l'acheter, il s'éteint, et vos textes et vos images vous sont rendus. Le nom de domaine, lui, est à vous depuis le premier jour.</p>",
+      "html_en": "<h2 id=\"acheter-ou-abonnement\">Acheter ou s'abonner : à partir du 29e mois, l'achat coûte moins cher</h2>\n<table><caption>Un site de cinq pages, entretien compris, hors taxes. Calcul fait avec les prix des formules ci-dessus.</caption><thead><tr><th>Votre choix</th><th>Après 24 mois</th><th>Après 36 mois</th><th>Le site est à vous</th></tr></thead><tbody>\n<tr><td>Acheté {{prix.web.site.vitrine}} €, puis {{prix.web.maintenance.essentielle}} € d'entretien par mois</td><td>3 896 €</td><td>4 844 €</td><td>Dès la livraison</td></tr>\n<tr><td>Abonnement à {{prix.web.waas.vitrine}} € par mois</td><td>3 576 €</td><td>5 364 €</td><td>Non</td></tr>\n<tr><td>Abonnement, puis rachat à {{prix.web.waas.rachat}} € au bout de 24 mois</td><td>4 576 €</td><td>5 524 €</td><td>Après le rachat</td></tr>\n</tbody></table>\n<p>L'abonnement a une seule bonne raison : ne rien payer au départ. Sur deux ans, il coûte 320 € de moins que l'achat. Mais si vous rachetez le site ensuite, l'ensemble revient à 680 € de plus que de l'avoir acheté le premier jour.</p>\n<p>Au-delà de cinq pages, l'écart se creuse avant même la fin des 24 mois. Douze pages, entretien compris : 4 946 € à l'achat, 8 376 € en abonnement. Une boutique : 8 576 € contre 10 776 €. Achetez si vous le pouvez.</p>\n<p>Tant qu'il n'est pas racheté, le site pris en abonnement reste à nous. Si vous arrêtez sans l'acheter, il s'éteint, et vos textes et vos images vous sont rendus. Le nom de domaine, lui, est à vous depuis le premier jour.</p>"
+    },
+    {
+      "type": "editorial-prose",
       "background": "paper",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"plateforme\">WordPress, Webflow, Shopify ou code : qui s'en servira décide</h2>\n<p>La plateforme, c'est l'écran que votre équipe ouvrira pour changer un horaire. Nous la choisissons donc avec la personne qui s'en chargera, et le prix n'entre pas en jeu : cinq pages coûtent {{prix.web.site.vitrine}} € HT sur Webflow, sur WordPress ou en sur mesure.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous prenons</th><th>Ce qu'il faut accepter</th></tr></thead><tbody>\n<tr><td>La mise en page compte, et l'équipe veut la retoucher à l'écran</td><td><a href=\"/services/webflow\">Webflow</a>, ou Framer</td><td>Un abonnement à l'outil</td></tr>\n<tr><td>Vous publiez souvent, ou votre équipe connaît déjà l'outil</td><td><a href=\"/services/wordpress\">WordPress</a></td><td>Des mises à jour toute l'année</td></tr>\n<tr><td>Vous vendez des produits en ligne</td><td><a href=\"/services/shopify\">Shopify</a>, ou WooCommerce si vous publiez aussi beaucoup</td><td>Un abonnement, et des frais sur les paiements</td></tr>\n<tr><td>Des logiciels métier à relier, des règles qu'aucun outil du commerce ne prévoit</td><td>Un <a href=\"/services/sur-mesure-headless\">site sur mesure</a></td><td>Un développeur pour chaque changement de structure</td></tr>\n</tbody></table>\n<p>Votre métier a ses propres questions, et parfois ses règles de publicité. Trois d'entre eux ont leur page : <a href=\"/services/site-internet-artisan\">site internet d'artisan</a>, <a href=\"/services/site-internet-avocat\">site internet d'avocat</a> et <a href=\"/services/site-internet-expert-comptable\">site internet d'expert-comptable</a>.</p>",
+      "html_fr": "<h2 id=\"plateforme\">WordPress, Webflow, Shopify ou Astro : ce que nous prenons pour un site neuf</h2>\n<p>Un site neuf est écrit avec Astro, et votre équipe <a href=\"#modifier\">le modifie en parlant</a>. Chez nous, ce système remplace WordPress, Webflow, Lovable et leurs écrans d'administration. Le prix n'entre pas en jeu : cinq pages coûtent {{prix.web.site.vitrine}} € HT, site neuf ou migration.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous prenons</th><th>Ce qu'il faut accepter</th></tr></thead><tbody>\n<tr><td>Vous partez de zéro</td><td>Un <a href=\"/services/sur-mesure-headless\">site écrit avec Astro</a></td><td>Un abonnement à un assistant IA</td></tr>\n<tr><td>Vous vendez des produits en ligne</td><td><a href=\"/services/shopify\">Shopify</a></td><td>Un abonnement, et des frais sur les paiements</td></tr>\n<tr><td>Vos clients doivent ouvrir un compte et suivre un dossier</td><td>Une <a href=\"/services/applications-internes\">application métier</a>, sur devis</td><td>Un développeur pour chaque écran de plus</td></tr>\n</tbody></table>\n<p>Votre métier a ses propres questions, et parfois ses règles de publicité. Quatre d'entre eux ont leur page : <a href=\"/services/site-internet-artisan\">site internet d'artisan</a>, <a href=\"/services/site-internet-restaurant\">de restaurant</a>, <a href=\"/services/site-internet-avocat\">d'avocat</a> et <a href=\"/services/site-internet-expert-comptable\">d'expert-comptable</a>.</p>",
       "html_en": "<h2 id=\"plateforme\">WordPress, Webflow, Shopify ou code : qui s'en servira décide</h2>\n<p>La plateforme, c'est l'écran que votre équipe ouvrira pour changer un horaire. Nous la choisissons donc avec la personne qui s'en chargera.</p>\n<table><thead><tr><th>Votre situation</th><th>Ce que nous prenons</th><th>Ce qu'il faut accepter</th></tr></thead><tbody>\n<tr><td>La mise en page compte, et l'équipe veut la retoucher à l'écran</td><td><a href=\"/services/webflow\">Webflow</a>, ou Framer</td><td>Un abonnement à l'outil</td></tr>\n<tr><td>Vous publiez souvent, ou votre équipe connaît déjà l'outil</td><td><a href=\"/services/wordpress\">WordPress</a></td><td>Des mises à jour toute l'année</td></tr>\n<tr><td>Vous vendez des produits en ligne</td><td><a href=\"/services/shopify\">Shopify</a>, ou WooCommerce si vous publiez aussi beaucoup</td><td>Un abonnement, et des frais sur les paiements</td></tr>\n<tr><td>Des logiciels métier à relier, des règles qu'aucun outil du commerce ne prévoit</td><td>Un <a href=\"/services/sur-mesure-headless\">site sur mesure</a></td><td>Un développeur pour chaque changement de structure</td></tr>\n</tbody></table>\n<p>Votre métier a ses propres questions, et parfois ses règles de publicité. Trois d'entre eux ont leur page : <a href=\"/services/site-internet-artisan\">site internet d'artisan</a>, <a href=\"/services/site-internet-avocat\">site internet d'avocat</a> et <a href=\"/services/site-internet-expert-comptable\">site internet d'expert-comptable</a>.</p>"
+    },
+    {
+      "type": "editorial-prose",
+      "background": "paper-2",
+      "maxWidth": "wide",
+      "html_fr": "<h2 id=\"deja-un-site\">Vous avez déjà un site ? Gardez-le et parlez-lui, ou passez au nôtre</h2>\n<table><thead><tr><th>Deux portes</th><th>Le garder et lui parler</th><th>Passer à notre système</th></tr></thead><tbody>\n<tr><td>Ce que nous faisons</td><td>Un agent IA branché sur votre site, par le connecteur officiel de l'outil</td><td>Vos textes, vos images et vos adresses passent sur Astro et Git</td></tr>\n<tr><td>Ce que vous y gagnez</td><td>Rien à refaire : vous demandez vos changements à ChatGPT, Codex, Gemini, Claude ou Mistral, <a href=\"/services/wordpress#quel-assistant\">selon l'outil</a></td><td>Plus d'écran d'administration, plus d'extensions à mettre à jour</td></tr>\n<tr><td>La limite</td><td>L'agent ne touche qu'à ce que l'outil lui ouvre. <a href=\"https://help.shopify.com/fr/manual/ai-powered-tools/connecting-ai-tools/considerations\" rel=\"noopener noreferrer\" target=\"_blank\">Chez Shopify</a>, les produits et les prix, mais ni les paiements ni les taxes</td><td>Le site est à refaire, maquette comprise</td></tr>\n<tr><td>Le prix</td><td>Dès {{prix.pilote}} € HT, sur devis</td><td>{{prix.web.site.vitrine}} € HT pour cinq pages, prix fixe</td></tr>\n</tbody></table>\n<p>La première porte vaut pour <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/webflow\">Webflow, Framer ou Wix</a>, <a href=\"/services/shopify\">Shopify</a> et <a href=\"/services/mvp-saas#lovable\">Lovable</a>. Nous n'en avons pas encore publié de cas client ; la méthode est décrite dans <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress ou à Shopify</a>. Createca a pris la seconde, expliquée à la page <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>.</p>",
+      "html_en": "<h2 id=\"deja-un-site\">Vous avez déjà un site ? Gardez-le et parlez-lui, ou passez au nôtre</h2>\n<table><thead><tr><th>Deux portes</th><th>Le garder et lui parler</th><th>Passer à notre système</th></tr></thead><tbody>\n<tr><td>Ce que nous faisons</td><td>Un agent IA branché sur votre site, par le connecteur officiel de l'outil</td><td>Vos textes, vos images et vos adresses passent sur Astro et Git</td></tr>\n<tr><td>Ce que vous y gagnez</td><td>Rien à refaire : vous demandez vos changements à ChatGPT, Codex, Gemini, Claude ou Mistral, <a href=\"/services/wordpress#quel-assistant\">selon l'outil</a></td><td>Plus d'écran d'administration, plus d'extensions à mettre à jour</td></tr>\n<tr><td>La limite</td><td>L'agent ne touche qu'à ce que l'outil lui ouvre. <a href=\"https://help.shopify.com/fr/manual/ai-powered-tools/connecting-ai-tools/considerations\" rel=\"noopener noreferrer\" target=\"_blank\">Chez Shopify</a>, les produits et les prix, mais ni les paiements ni les taxes</td><td>Le site est à refaire, maquette comprise</td></tr>\n<tr><td>Le prix</td><td>Dès {{prix.pilote}} € HT, sur devis</td><td>{{prix.web.site.vitrine}} € HT pour cinq pages, prix fixe</td></tr>\n</tbody></table>\n<p>La première porte vaut pour <a href=\"/services/wordpress\">WordPress</a>, <a href=\"/services/webflow\">Webflow, Framer ou Wix</a>, <a href=\"/services/shopify\">Shopify</a> et <a href=\"/services/mvp-saas#lovable\">Lovable</a>. Nous n'en avons pas encore publié de cas client ; la méthode est décrite dans <a href=\"/blog/connecter-claude-wordpress-shopify-mcp\">connecter Claude à WordPress ou à Shopify</a>. Createca a pris la seconde, expliquée à la page <a href=\"/services/sur-mesure-headless\">développement web sur mesure</a>.</p>"
     },
     {
       "type": "editorial-prose",
@@ -459,8 +519,8 @@
       "kicker_en": "Étape par étape",
       "h2_fr": "Créer un site internet en six étapes : votre part et la nôtre",
       "h2_en": "Créer un site internet en six étapes : votre part et la nôtre",
-      "intro_fr": "La technique est pour nous. Vos métiers, vos prix, vos réalisations : personne ne peut les écrire à votre place.",
-      "intro_en": "La technique est pour nous. Vos métiers, vos prix, vos réalisations : personne ne peut les écrire à votre place.",
+      "intro_fr": "La technique est pour nous. Vos métiers, vos prix, vos réalisations, vous seul les connaissez : même quand nous écrivons, il faut nous les raconter.",
+      "intro_en": "La technique est pour nous. Vos métiers, vos prix, vos réalisations, vous seul les connaissez : même quand nous écrivons, il faut nous les raconter.",
       "steps": [
         {
           "title_fr": "L'audit",
@@ -479,12 +539,12 @@
           "body_en": "Il reprend la formule, vos options et le délai. Si vous arrêtez avant la livraison, la seconde moitié n'est pas due."
         },
         {
-          "title_fr": "Les textes et les photos",
-          "title_en": "Les textes et les photos",
-          "meta_fr": "Votre part",
-          "meta_en": "Votre part",
-          "body_fr": "Vous recevez le plan des pages, avec ce qui manque dans chacune. Nommez une personne : c'est ici que les projets s'enlisent.",
-          "body_en": "Vous recevez le plan des pages, avec ce qui manque dans chacune. Nommez une personne : c'est ici que les projets s'enlisent."
+          "title_fr": "Les textes et les images",
+          "title_en": "Les textes et les images",
+          "meta_fr": "Votre part, ou la nôtre",
+          "meta_en": "Votre part, ou la nôtre",
+          "body_fr": "Vous recevez le plan des pages, avec ce qui manque dans chacune. Vous écrivez, ou nous nous en chargeons pour {{prix.web.extra.contenu}} € HT par page. Dans les deux cas, nommez une personne : c'est ici que les projets s'enlisent.",
+          "body_en": "Vous recevez le plan des pages, avec ce qui manque dans chacune. Vous écrivez, ou nous nous en chargeons pour {{prix.web.extra.contenu}} € HT par page. Dans les deux cas, nommez une personne : c'est ici que les projets s'enlisent."
         },
         {
           "title_fr": "La maquette",
@@ -507,8 +567,8 @@
           "title_en": "La mise en ligne",
           "meta_fr": "L'autre moitié, à la livraison",
           "meta_en": "L'autre moitié, à la livraison",
-          "body_fr": "Nous publions et nous testons chaque formulaire. Puis la personne nommée à la troisième étape apprend à changer une page.",
-          "body_en": "Nous publions et nous testons chaque formulaire. Puis la personne nommée à la troisième étape apprend à changer une page."
+          "body_fr": "Nous publions et nous testons chaque formulaire. Puis la personne nommée à la troisième étape apprend à demander un changement.",
+          "body_en": "Nous publions et nous testons chaque formulaire. Puis la personne nommée à la troisième étape apprend à demander un changement."
         }
       ]
     },
@@ -528,7 +588,7 @@
       "type": "editorial-prose",
       "background": "paper-2",
       "maxWidth": "wide",
-      "html_fr": "<h2 id=\"modifier\">Qui modifie le site ensuite ? Votre équipe, pour presque tout</h2>\n<table><thead><tr><th>Ce que vous voulez changer</th><th>Qui s'en occupe</th><th>Le prix</th></tr></thead><tbody>\n<tr><td>Un texte, un tarif, une photo</td><td>Votre équipe, après la prise en main</td><td>Rien</td></tr>\n<tr><td>Une actualité, un nouveau produit</td><td>Votre équipe, sur un modèle déjà prêt</td><td>Rien</td></tr>\n<tr><td>Les mises à jour, les sauvegardes, la surveillance</td><td>Nous, si vous prenez la <a href=\"/services/maintenance-growth\">maintenance du site</a></td><td>Dès {{prix.web.maintenance.essentielle}} € HT par mois, dont {{prix.hebergement}} € d'hébergement</td></tr>\n<tr><td>Une fonction nouvelle, un logiciel à relier</td><td>Nous, une fois le temps prévu accepté par vous</td><td>{{prix.horaire}} € HT de l'heure</td></tr>\n</tbody></table>\n<p>La maintenance est facultative et s'arrête quand vous voulez. Le nom de domaine est à votre nom dès le premier jour, comme le compte Shopify ou Webflow. Les autres sites tournent sur nos comptes ou, au même prix, sur des comptes à votre nom : dans les deux cas, nous en restons responsables.</p>\n<p>Vous pouvez aussi reprendre le site et le confier à quelqu'un d'autre. Une exception à connaître : quitter Webflow se prépare comme une migration, car son export donne les pages, pas l'outil qui sert à les modifier.</p>\n<p>Createca, un centre d'art-thérapie de Bordeaux, a choisi une autre façon de faire. L'équipe écrit ce qu'elle veut annoncer à un agent IA, un programme d'intelligence artificielle relié au site. Il prépare la page, elle donne son accord, il publie.</p>",
+      "html_fr": "<h2 id=\"modifier\">Un site que votre équipe modifie en parlant, sans interface d'administration</h2>\n<p>« Le tarif du samedi passe à 45 €. » Votre équipe l'écrit en français à Claude, Codex, Mistral ou Gemini. L'assistant trouve la page, prépare le changement, le montre, puis publie quand elle a dit oui. Aucun écran à apprendre, aucune extension à mettre à jour.</p>\n<p><a href=\"/cas-clients/createca\">Createca</a>, un centre d'art-thérapie de Bordeaux, a un site de ce genre depuis octobre 2026, avec Claude ou Codex. Cinq consignes couvrent les gestes de l'équipe : publier, modifier, supprimer, ajouter des photos, mettre en ligne. Le site que vous lisez est fait de la même façon. Avec Mistral et Gemini, la méthode ne change pas, mais nous n'avons encore rien livré.</p>\n<h3>Avec quoi c'est fait : Astro, des fichiers, un dépôt Git</h3>\n<p>Vos textes sont de simples fichiers (Markdown ou MDX). Le site, écrit avec Astro, vit dans un dossier où chaque changement est daté et peut être annulé : un dépôt Git. Votre assistant IA y est branché, et ne publie qu'après votre accord. Les pages sont prêtes à l'avance, en HTML : c'est le rendu statique, ou SSG. Un stock ou un prix qui bouge se refait dans la journée (ISR), un espace client se calcule à chaque visite (SSR) : le tableau de tous les cas est à la page <a href=\"/services/sur-mesure-headless#rendu\">développement web sur mesure</a>. Chaque sigle est défini dans le guide <a href=\"/ressources/guides/site-statique-ou-dynamique#lexique\">site statique ou dynamique</a>.</p>\n<p>Une limite : l'assistant doit avoir accès à ce dépôt. Une simple conversation rédige un texte, elle ne le met pas en ligne. Nous réglons cet accès et nous l'essayons avec votre équipe.</p>\n<h3>Qui change quoi, et à quel prix</h3>\n<table><thead><tr><th>Ce que vous voulez changer</th><th>Qui s'en occupe</th><th>Le prix</th></tr></thead><tbody>\n<tr><td>Un texte, un tarif, une photo, une actualité</td><td>Votre équipe, avec l'assistant</td><td>Rien, hors <a href=\"/services/wordpress#quel-assistant\">l'abonnement à l'assistant</a></td></tr>\n<tr><td>Un produit de la boutique</td><td>Votre équipe, dans Shopify</td><td>Rien</td></tr>\n<tr><td>Les mises à jour, les sauvegardes, la surveillance</td><td>Nous, si vous prenez la <a href=\"/services/maintenance-growth\">maintenance du site</a></td><td>Dès {{prix.web.maintenance.essentielle}} € HT par mois, dont {{prix.hebergement}} € d'hébergement</td></tr>\n<tr><td>Une fonction nouvelle, un logiciel à relier</td><td>Nous, une fois le temps prévu accepté par vous</td><td>{{prix.horaire}} € HT de l'heure</td></tr>\n</tbody></table>\n<p>La maintenance est facultative et s'arrête quand vous voulez. Le site tourne sur nos comptes ou, au même prix, sur des comptes à votre nom : dans les deux cas, nous en restons responsables. Une fois acheté, vous pouvez le reprendre et le confier à quelqu'un d'autre.</p>\n<p>Vous avez déjà un site ? Il peut passer à ce système, ou garder son outil et recevoir un agent : ce sont les <a href=\"#deja-un-site\">deux portes</a>.</p>",
       "html_en": "<h2 id=\"modifier\">Qui modifie le site ensuite ? Votre équipe, pour presque tout</h2>\n<table><thead><tr><th>Ce que vous voulez changer</th><th>Qui s'en occupe</th><th>Le prix</th></tr></thead><tbody>\n<tr><td>Un texte, un tarif, une photo</td><td>Votre équipe, après la prise en main</td><td>Rien</td></tr>\n<tr><td>Une actualité, un nouveau produit</td><td>Votre équipe, sur un modèle déjà prêt</td><td>Rien</td></tr>\n<tr><td>Les mises à jour, les sauvegardes, la surveillance</td><td>Nous, si vous prenez la <a href=\"/services/maintenance-growth\">maintenance du site</a></td><td>Dès {{prix.web.maintenance.essentielle}} € HT par mois, dont {{prix.hebergement}} € d'hébergement</td></tr>\n<tr><td>Une fonction nouvelle, un logiciel à relier</td><td>Nous, une fois le temps prévu accepté par vous</td><td>{{prix.horaire}} € HT de l'heure</td></tr>\n</tbody></table>\n<p>La maintenance est facultative et s'arrête quand vous voulez. Le nom de domaine est à vous dès le premier jour ; le site, lui, tourne sur nos comptes. Vous préférez des comptes à votre nom ? Nous les gérons au même prix, et nous en restons responsables.</p>\n<p>Vous pouvez aussi reprendre le code et le confier à quelqu'un d'autre. C'est votre site.</p>\n<p>Createca, un centre d'art-thérapie de Bordeaux, a choisi une autre façon de faire. L'équipe écrit à un agent IA, un programme d'intelligence artificielle relié au site, ce qu'elle veut annoncer. Il prépare la page, elle donne son accord, il publie.</p>"
     },
     {
@@ -589,8 +649,8 @@
           "label_en": "Vous cherchez d'abord un logo et une identité : voyez un graphiste, puis revenez avec sa charte."
         },
         {
-          "label_fr": "Personne chez vous ne peut fournir les textes et les photos : le site attendrait, à moitié vide.",
-          "label_en": "Personne chez vous ne peut fournir les textes et les photos : le site attendrait, à moitié vide."
+          "label_fr": "Personne chez vous n'a le temps de raconter votre métier et de relire : même écrites par nous, les pages attendraient.",
+          "label_en": "Personne chez vous n'a le temps de raconter votre métier et de relire : même écrites par nous, les pages attendraient."
         },
         {
           "label_fr": "Vos clients viennent du bouche-à-oreille et votre carnet est plein : tenez votre fiche Google, elle est gratuite.",
@@ -623,22 +683,22 @@
           "a_en": "Oui, pour quelques pages et si vous avez du temps. Réservez le nom de domaine à votre nom. Écrivez vos textes avant de choisir un modèle, montez les pages dans un outil en ligne comme Wix ou Framer, testez le formulaire depuis un téléphone, puis publiez. Nous devenons utiles quand il faut vendre en ligne, relier un logiciel ou reprendre un site existant."
         },
         {
+          "q_fr": "Mon site sera-t-il fait avec WordPress ?",
+          "q_en": "Mon site sera-t-il fait avec WordPress ?",
+          "a_fr": "Non, si vous partez de zéro : il est écrit avec Astro, et votre équipe le modifie en parlant à un assistant IA. Vous avez déjà un WordPress qui vous convient ? Gardez-le : nous l'entretenons, et un agent peut s'y brancher.",
+          "a_en": "Non, si vous partez de zéro : il est écrit avec Astro, et votre équipe le modifie en parlant à un assistant IA. Vous avez déjà un WordPress qui vous convient ? Gardez-le : nous l'entretenons, et un agent peut s'y brancher."
+        },
+        {
           "q_fr": "Combien de temps faut-il pour créer un site ?",
           "q_en": "Combien de temps faut-il pour créer un site ?",
-          "a_fr": "Six semaines pour le site d'Amploi, formulaires et fichier clients reliés ; huit semaines pour la boutique de Balzeo. Le délai du vôtre est écrit dans votre bon de commande, à titre indicatif. Ce qui rallonge un projet, ce sont presque toujours les textes et les photos : plus tôt ils arrivent, plus tôt le site sort.",
-          "a_en": "Le délai est écrit dans votre bon de commande. Un repère : le site d'Amploi, formulaires et fichier clients reliés, a été livré en six semaines. Ce qui rallonge un projet, ce sont presque toujours les textes et les photos. Plus tôt ils arrivent, plus tôt le site sort."
+          "a_fr": "Six semaines pour le site d'Amploi, formulaires et fichier clients reliés ; huit semaines pour la boutique de Balzeo. Le délai du vôtre est écrit dans votre bon de commande, à titre indicatif. Ce qui rallonge un projet, ce sont presque toujours les textes et les images : plus tôt ils arrivent, plus tôt le site sort.",
+          "a_en": "Le délai est écrit dans votre bon de commande. Un repère : le site d'Amploi, formulaires et fichier clients reliés, a été livré en six semaines. Ce qui rallonge un projet, ce sont presque toujours les textes et les images. Plus tôt ils arrivent, plus tôt le site sort."
         },
         {
           "q_fr": "Quel est le prix d'un site e-commerce ?",
           "q_en": "Quel est le prix d'un site e-commerce ?",
           "a_fr": "{{prix.web.site.boutique}} € HT jusqu'à 200 produits, paiement en ligne et livraison réglés. Cent produits de plus coûtent {{prix.web.extra.produits}} € HT. Avec cinq illustrations, un écran animé et le référencement, la même boutique revient à {{prix.web.exemple.boutique}} € HT. Refaire une boutique existante coûte le même prix, catalogue et anciennes adresses repris.",
           "a_en": "{{prix.web.site.boutique}} € HT jusqu'à 200 produits, paiement en ligne et livraison réglés. Cent produits de plus coûtent {{prix.web.extra.produits}} € HT. Avec cinq illustrations, un écran animé et le référencement, la même boutique revient à {{prix.web.exemple.boutique}} € HT. Refaire une boutique existante coûte le même prix, catalogue et anciennes adresses repris."
-        },
-        {
-          "q_fr": "Acheter son site ou le prendre en abonnement : que choisir ?",
-          "q_en": "Acheter son site ou le prendre en abonnement : que choisir ?",
-          "a_fr": "Comptez en mois. Acheté, un site de cinq pages coûte {{prix.web.site.vitrine}} € HT, puis {{prix.web.maintenance.essentielle}} € par mois si vous prenez l'entretien. En abonnement, c'est {{prix.web.waas.vitrine}} € par mois, rien au départ, pendant 24 mois au moins. L'abonnement revient moins cher les deux premières années. Au-delà de deux ans et demi, l'achat l'emporte.",
-          "a_en": "Comptez en mois. Acheté, un site de cinq pages coûte {{prix.web.site.vitrine}} € HT, puis {{prix.web.maintenance.essentielle}} € par mois si vous prenez l'entretien. En abonnement, c'est {{prix.web.waas.vitrine}} € par mois, rien au départ, pendant 24 mois au moins. L'abonnement revient moins cher les deux premières années. Au-delà de deux ans et demi, l'achat l'emporte."
         },
         {
           "q_fr": "Mon site sera-t-il visible sur Google dès sa mise en ligne ?",
@@ -655,8 +715,8 @@
         {
           "q_fr": "Waimia est-elle une agence web ?",
           "q_en": "Waimia est-elle une agence web ?",
-          "a_fr": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à Bordeaux ou à distance. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail.",
-          "a_en": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à Bordeaux ou à distance. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail."
+          "a_fr": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à distance ou sur place : pour la Gironde, voyez l'<a href=\"/implantations/bordeaux/agence-web\">agence web à Bordeaux</a>. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail.",
+          "a_en": "Oui, et une petite. Simon Beros, ingénieur en systèmes IA, conçoit et construit votre site lui-même, à distance ou sur place : pour la Gironde, voyez l'<a href=\"/implantations/bordeaux/agence-web\">agence web à Bordeaux</a>. S'il faut un autre savoir-faire, il fait appel à un partenaire. Notre spécialité commence après le formulaire : la demande crée une fiche dans votre fichier clients, au lieu de dormir dans une boîte mail."
         }
       ]
     },
