@@ -3,7 +3,9 @@ import { n, svg, piece, porteur, habit, laPoche, POCHE, ombre, index, ombreIndex
 
 export const enDeux = (t) => { const a = /^(.{4,60}?)\s?:\s+(.+)$/.exec(t); if (a) return [`${a[1]} :`, a[2]]; const b = /^(.{12,}?)\s+(pour\s.+)$/.exec(t); return b ? [b[1], b[2]] : [t, '']; };
 const corps = (t, large, l, max, min) => { const long = t.split(' ').reduce((a, b) => (b.length > a.length ? b : a), ''); for (let c = max; c >= min; c--) if (enLignes(t, c, large, 800) <= l && enLignes(`i ${long}`, c, large + c * .56, 800) === 1) return c; return 0; };
-export const tailles = (h) => { const [a, b] = enDeux(h), A = corps(a, 548, 2, 80, 50) || corps(a, 548, 3, 64, 40) || 40, T = corps(a, 334, 2, 45, 33) || corps(a, 334, 3, 38, 28) || 28; return { a, b, A, T, B: b.length > 44 ? 28 : 32 }; };
+// un mot écrit avec un trait d'union insécable et son deux-points ne se séparent pas : ils tiennent dans la page de gauche à 1280 px, et sur un téléphone de 320 px
+const etroit = (t, c, large) => { const m = /(\S*\u2011\S*) :$/.exec(t); while (m && c > 28 && enLignes(`i ${m[1].replace(/\u2011/g, '-')}\u00a0:`, c, large + c * .56, 800) > 1) c--; return c; };
+export const tailles = (h) => { const [a, b] = enDeux(h), A = etroit(a, corps(a, 548, 2, 80, 50) || corps(a, 548, 3, 64, 40) || 40, 520), T = etroit(a, corps(a, 334, 2, 45, 33) || corps(a, 334, 3, 38, 28) || 28, 320); return { a, b, A, T, B: b.length > 44 ? 28 : 32 }; };
 const nue = (t) => String(t || '').replace(/<[^>]+>/g, ''), hTel = (T) => enLignes(T.a, T.T, 333, 800) * T.T * .98 + (T.b ? 9 + enLignes(T.b, 26, 333, 700) * 28.7 : 0);
 
 const R = 8.54, ZM = 3.4, A0 = 3, A1 = 78, PAS = 20, doux = (q) => q - .08 * Math.sin(2 * Math.PI * q), monte = (p, a, b) => { const t = Math.max(0, Math.min(1, (p - a) / (b - a))); return t * t * (3 - 2 * t); }, m3 = (x) => +x.toFixed(3);

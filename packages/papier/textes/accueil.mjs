@@ -34,7 +34,7 @@ export default {
 
     { id: 'reponse', fond: 'papier', 
       h2: 'Que fait une agence IA comme Waimia ?',
-      reponse: "**Waimia est une agence IA pour TPE et PME, basée à Bordeaux** et active partout en France. Vous parlez à celui qui construit : Simon Beros met en production une automatisation, un agent IA ou une application métier, puis vous remet le code. **L'audit de 45 minutes est gratuit, le premier système démarre à 2 000 € HT, sur devis.**",
+      reponse: "**Waimia est une agence IA pour TPE et PME, [basée à Bordeaux](/implantations/bordeaux)** et active partout en France. Vous parlez à celui qui construit : Simon Beros met en production une automatisation, un agent IA ou une application métier, puis vous remet le code. **L'audit de 45 minutes est gratuit, le premier système démarre à 2 000 € HT, sur devis.**",
       suite: 'À voir tout de suite : [les prix](#prix) et [trois cas clients](#cas).',
       table: { legende: 'Trois façons de supprimer la ressaisie', tetes: ['Ce que nous construisons', 'Comment ça travaille', 'Quand le choisir'], lignes: [
         ['Automatisation', 'Elle suit des règles fixes. Un devis est accepté, sa facture part.', 'La tâche revient souvent, et toujours de la même façon.'],
@@ -89,7 +89,7 @@ export default {
           p: 'WordPress, Shopify ou sur mesure, selon qui fera vivre le site. En option, chaque demande arrive dans votre CRM, le logiciel de suivi client.',
           prix: 'Site vitrine : 2 000 € HT. Boutique en ligne : 5 000 € HT.',
           preuve: "Chez Createca, un centre d'art-thérapie, l'équipe demande en français, un agent modifie le site, attend l'accord, puis publie.",
-          liens: [['Agence site web', '/services/site-web-ia'], ['Automatisation CRM', '/services/crm-scoring-routing']] },
+          liens: [['Création de site internet', '/services/site-web-ia'], ['Intégration CRM', '/services/crm-scoring-routing']] },
       ] },
 
     { id: 'methode', fond: 'papier, table bleue', 

@@ -39,7 +39,7 @@ export default {
     { id: 'heros', fond: 'rue, fin de jour', 
       h1: 'Agence IA en France : où le studio intervient.',
       lede: `Une seule adresse, à Bordeaux. Le travail se fait à distance, et ${L(N)} villes ont leur page, de Bordeaux à Toulouse.`,
-      reponse: "Waimia est une agence IA basée à Bordeaux. Elle construit des automatisations et des agents d'intelligence artificielle pour des TPE et des PME, à distance, partout en France. Le studio se déplace pour suivre un travail sur place, réunir vos services ou former l'équipe, si le devis le prévoit. L'audit gratuit se fait en visio.",
+      reponse: "Waimia est une [agence IA pour PME](/) et TPE, basée à Bordeaux. Elle construit des automatisations et des agents d'intelligence artificielle, à distance, partout en France. Le [studio](/agence) se déplace pour suivre un travail sur place, réunir vos services ou former l'équipe, si le devis le prévoit. L'audit gratuit, lui, se fait en visio.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], [`Voir les ${L(N)} villes`, '#villes']],
       mention: `${MIN} minutes en visio, puis une cartographie écrite : vos tâches classées, la première à confier en tête.`,
       entrees: [

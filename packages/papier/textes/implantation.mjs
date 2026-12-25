@@ -45,7 +45,7 @@ export default {
   sections: [
     { id: 'heros', fond: 'rue, matin', 
       h1: 'Agence IA à Toulouse : automatisation, n8n et formation',
-      lede: "Vous cherchez une agence à Toulouse ; nous sommes à Bordeaux. **Avec n8n, l'outil qui relie vos logiciels, un mail arrive, un dossier se crée et la relance part à la bonne date, sans ressaisie.** Nous construisons à distance, et nous venons quand votre dossier le demande.",
+      lede: "Vous cherchez une agence à Toulouse ; [nous sommes à Bordeaux](/implantations/bordeaux). **Avec n8n, l'outil qui relie vos logiciels, un mail arrive, un dossier se crée et la relance part à la bonne date, sans ressaisie.** Nous construisons à distance, et nous venons quand votre dossier le demande.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ["Comment se passe l'audit", '/audit-ia-pme']],
       prixTel: "Audit gratuit, en visio. Un premier système : dès 2 000 € HT.",
       qui: "**Appel direct avec Simon, sans commercial.** 45 minutes en visio. Vous saurez, par écrit, quelle tâche automatiser d'abord, et s'il faut venir.",

@@ -301,7 +301,7 @@ export const MM_AGENCY_NEW: MegaMenu = {
       label: { en: 'The studio', fr: 'Le studio' },
       items: [
         { href: '/agence', label: { en: 'About Waimia', fr: 'À propos de Waimia' } },
-        { href: '/equipe/simon-beros', label: { en: 'Simon Beros, founder', fr: 'Simon Beros, fondateur' } },
+        { href: '/equipe/simon-beros', label: { en: 'Simon Beros, AI systems engineer', fr: 'Simon Beros, ingénieur en systèmes IA' } },
         { href: '/manifesto', label: { en: 'Manifesto', fr: 'Manifeste' } },
         { href: '/conformite-ia', label: { en: 'AI compliance', fr: 'Conformité IA' } },
         { href: '/contact', label: { en: 'Contact', fr: 'Contact' } },
@@ -399,7 +399,7 @@ export const FOOTER_COLS: FooterCol[] = [
     heading: { en: 'The studio', fr: 'Le studio' },
     items: [
       { href: '/agence', label: { en: 'About Waimia', fr: 'À propos' } },
-      { href: '/equipe/simon-beros', label: { en: 'Simon Beros, founder', fr: 'Simon Beros, fondateur' } },
+      { href: '/equipe/simon-beros', label: { en: 'Simon Beros, AI systems engineer', fr: 'Simon Beros, ingénieur en systèmes IA' } },
       { href: '/manifesto', label: { en: 'Manifesto', fr: 'Manifeste' } },
       { href: '/conformite-ia', label: { en: 'AI compliance', fr: 'Conformité IA' } },
       { href: '/cas-clients', label: { en: 'Work', fr: 'Réalisations' } },

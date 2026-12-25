@@ -13,7 +13,7 @@ export const DUELS = {
   'logiciel-gestion-chantier-btp': { titre: 'Six logiciels du bâtiment', noms: ['Tolteck ou Obat', 'Batappli ou Obat', 'Graneet, EBP ou Codial'], train: ['Seul', 'TPE', 'PME'], part: ['Seul', 'TPE', 'PME'] },
   'formateur-ia-organisme-freelance-agence': { noms: ['Organisme', 'indépendant', 'agence'] },
   'claude-duet-vs-chatgpt-dots': { noms: ['Claude Duet', 'ChatGPT dots'], part: ["n'est pas encore ouvert en France", 'en équipe'] },
-  'hermes-agent-vs-openclaw': { noms: ['Hermes Agent', 'OpenClaw'], dit: ['Hermes', 'OpenClaw'], part: ["s'il doit apprendre", "s'il répond sur Teams"], reste: 'Sans suivi, aucun.' },
+  'hermes-agent-vs-openclaw': { noms: ['Hermes Agent', 'OpenClaw'], dit: ['Hermes', 'OpenClaw'], part: ["s'il doit apprendre", "pour l'assistant d'une personne"], reste: 'Sans suivi, aucun.' },
   'lovable-vs-developpement-sur-mesure': { noms: ['Lovable', 'sur mesure'], dit: ['Lovable', ''], part: ['pour montrer', 'Un développeur dès que de vraies données y entrent'] },
   'claude-code-vs-cursor': { noms: ['Claude Code', 'Cursor'], part: ['pour déléguer', 'pour le travail fin'], reste: 'Les deux se combinent.' },
   'claude-code-vs-codex-vs-vibe': { noms: ['Claude Code', 'Codex', 'Mistral Vibe'] },

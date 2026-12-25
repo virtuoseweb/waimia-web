@@ -109,6 +109,7 @@ const COVERAGE = [
   [(p) => p !== '/', [['BreadcrumbList']], 'toute page sauf accueil'],
   [(p) => p === '/', [['ProfessionalService']], 'accueil'],
   [(p) => /^\/services\/.+/.test(p), [['Service']], 'page service'],
+  [(p) => /^\/secteurs\/.+/.test(p), [['Service']], 'page métier'],
   [(p) => /^\/formations\/.+/.test(p), [['Course']], 'page formation'],
   [(p) => /^\/blog\/.+/.test(p), [BLOG_ARTICLE_TYPES], 'article de blog'],
   [(p) => /^\/ressources\/(guides|comparatifs|diagnostics)\/.+/.test(p), [ARTICLE_TYPES], 'ressource éditoriale'],

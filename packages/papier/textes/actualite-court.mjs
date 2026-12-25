@@ -12,7 +12,7 @@ export default {
       h1: 'Claude Design : fermeture du site, pas du produit',
       lede: 'Le site claude.ai/design a fermé le 14 décembre 2026, pas Claude Design. Récupérer ses projets avant leur suppression, ce qui est perdu, la liste pour une PME.' },
     { id: 'reponse', h2: "Fermeture du site : non, Anthropic n'arrête pas Claude Design",
-      reponse: "Ce qui a fermé le 14 décembre 2026, c'est le site autonome claude.ai/design, celui où Claude Design est né en avril. L'outil, lui, continue : il vit désormais dans Claude, construit sur les artefacts, et il est disponible sur toutes les offres (Free, Pro, Max, Ultra, Team et Enterprise).",
+      reponse: "Ce qui a fermé le 14 décembre 2026, c'est le site autonome claude.ai/design, celui où Claude Design est né en avril. L'outil, lui, continue : il vit désormais dans Claude, construit sur les [artefacts](/blog/claude-artefacts-applications-bureau), et il est disponible sur toutes les offres (Free, Pro, Max, Ultra, Team et Enterprise).",
       corps: [
         { p: "Anthropic l'écrit dans [son centre d'aide](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude). Pour une PME qui fait ses decks et ses maquettes dans Claude depuis septembre, rien ne change. Pour celle qui a encore des projets sur l'ancien site, il reste un petit déménagement à faire, et il presse : Anthropic supprimera ce qui y est resté, sans annoncer de date." },
         { p: "Les fonctions de l'outil, elles, sont dans notre [guide Claude Design en PME](/ressources/guides/claude-design)." }] },

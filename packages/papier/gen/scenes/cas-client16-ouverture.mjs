@@ -18,7 +18,7 @@ const corps = (h) => { const P = h.match(/<p\b[\s\S]*?<\/p>/g) || []; return P.l
 const coche = '<svg class="cc-ck" viewBox="0 0 34 30" aria-hidden="true" focusable="false"><path pathLength="1" d="M4 16L13 25L30 4"/></svg>';
 export const attentes = (a, suite = '') => `<table class="cc-at"><thead><tr>${a.tetes.map((t) => `<th scope="col">${riche(t)}</th>`).join('')}</tr></thead><tbody>${a.lignes.map(([x, y]) => `<tr><td>${riche(x)}</td><td><b>${riche(y).replace(/[^\s<>]+$/, (m) => `<span class="cc-nc">${m}${coche}</span>`)}</b></td></tr>`).join('')}</tbody></table>${suite ? `<div class="cc-av">${suite}</div>` : ''}`;
 export const photo = (C, suite = '') => (C.mur ? `<div class="cc-pin1" data-visuel><img src="${C.mur.img}" alt="" width="${C.mur.w}" height="${C.mur.h}" loading="lazy" decoding="async">${svg('0 0 60 90', '<path class="cc-pce" d="M14 84V26Q14 8 30 8T46 26V66Q46 78 35 78T24 66V32"/>')}</div>` : '') + (suite ? `<div class="cc-av">${suite}</div>` : '');
-export const leMur = (C) => mur({ ...C, dit: C.adr ? `Ouvrir ${C.adr}` : '', cl: 'cc-m1' });
+export const leMur = (C) => mur({ ...C, dit: C.adr ? `Ouvrir ${C.adr}` : '', alt: C.vue, cl: 'cc-m1' });
 export const faits = (l) => `<dl class="cc-fts">${l.map(([a, b]) => `<div><dt>${riche(a)}</dt><dd>${riche(b)}</dd></div>`).join('')}</dl>`;
 
 export const reponse = (m) => { const D = m.D; if (!D) return ''; const sg = (/<p class="signe"[\s\S]*?<\/p>/.exec(D.texte) || [''])[0], som = (m.source.sommaire || []).map(([t, a]) => `<li><a href="${a}">${riche(t)}</a></li>`).join('');

@@ -175,7 +175,7 @@ const traits = (html) => {
 // nouveau design ; le site les précharge, chacune pour son écran (src/integrations/responsive-images.mjs)
 const TETES = [['cc-im cc-bd', '(min-width:901px)'], ['cc-im cc-bm', '(max-width:900px)'], ['cc-im cc-seul', 'all']];
 // Une capture de page entière ne montre que son début dans l'ouverture : la première image du téléphone prend sa version courte, la suite de la page garde la longue
-const COURTES = [['src="/images/papier/amploi-telephone-24-12.webp" alt="" width="390" height="4846"', 'src="/images/papier/amploi-telephone-haut-24-12.webp" alt="" width="390" height="975"']];
+const COURTES = [[/(src="\/images\/papier\/amploi-telephone)(-24-12\.webp" alt="[^"]*" width="390" height=")4846"/, (_, a, b) => `${a}-haut${b}975"`]];
 const enTete = (corps) => COURTES.reduce((c, [longue, courte]) => c.replace(longue, courte), TETES.reduce((c, [classe, media]) => c.replace(`<img class="${classe}"`, `<img data-tete="${media}" class="${classe}"`), corps));
 // Un dessin posé deux fois porte deux fois les mêmes identifiants : le second prend les siens, et ses propres renvois le suivent
 const idsSeuls = (html) => {

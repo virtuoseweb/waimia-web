@@ -63,7 +63,7 @@ export default {
               'Vous acceptez que la prise en charge se vérifie au cadrage avec Akigora et votre OPCO, sans promesse'] }, non: { t: 'Choisissez ailleurs si', l: [
               'Un salarié veut une certification reconnue à faire valoir : nous ne présentons pas nos sessions comme éligibles au CPF',
               'Vous cherchez une session ouverte à date fixe : toutes nos formations sont en intra-entreprise',
-              "Vous exigez un suivi écrit après la session : nos formations n'en incluent pas"] } },
+              "Vous exigez un suivi écrit après la session : nos formations n'en incluent pas ; le plan de [montée en compétence](/ressources/outils/plan-montee-en-competence-ia-equipe) se suit seul"] } },
         { p: 'Notre avis, avec les limites de ce que nous proposons.' }] },
     { id: 'six-questions-a-ecrire-dans', h2: 'Six questions à écrire dans votre demande de devis',
       corps: [
@@ -93,7 +93,8 @@ export default {
         { q: "Le numéro de déclaration d'activité est-il un gage de qualité ?", r: [
             "Non. Selon la DREETS Nouvelle-Aquitaine, le numéro de déclaration d'activité ne vaut ni agrément ni certification qualité, et l'État n'apporte aucune validation sur le contenu des actions proposées. Il prouve qu'une activité de formation est déclarée, pas qu'elle est bonne. Pour un financement par l'OPCO, c'est la certification Qualiopi qui compte."] },
         { q: "Comment vérifier qu'un organisme de formation est certifié Qualiopi ?", r: [
-            "Dans la liste publique des organismes de formation, publiée par le ministère du Travail sur data.gouv.fr. Chaque organisme y est identifié par son numéro de déclaration d'activité, rattaché à son SIREN. La liste ne signale que les certificats en cours de validité, et le producteur indique une mise à jour quotidienne."] },
+            "Dans la liste publique des organismes de formation, publiée par le ministère du Travail sur data.gouv.fr. Chaque organisme y est identifié par son numéro de déclaration d'activité, rattaché à son SIREN. La liste ne signale que les certificats en cours de validité, et le producteur indique une mise à jour quotidienne.",
+            "Vous dirigez vous-même un [organisme de formation](/secteurs/formation) ? Une autre page parle de vos propres papiers : conventions, convocations, devis."] },
         { q: 'Les formations Waimia sont-elles certifiées Qualiopi ?', r: [
             "Les formations Waimia sont dispensées via Akigora, organisme certifié Qualiopi. Waimia apporte le formateur et le contenu ; Akigora porte le cadre administratif de la formation. Une prise en charge est possible selon votre situation : on la vérifie avec vous et avec Akigora au cadrage, avant tout engagement, et nous n'en promettons aucune.",
             'Nous ne présentons pas ces sessions comme éligibles au CPF.'] },

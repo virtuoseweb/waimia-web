@@ -85,9 +85,9 @@ const SECTOR_COPY: Record<string, {
   workflowBodies_fr: string[]; workflowBodies_en: string[];
 }> = {
   agence: {
-    zigzagLede_fr: "Une agence vend sa façon de penser : on outille ce qui la montre, ce qui accélère la production et ce qui nourrit les briefs. Vos créatifs gardent la main sur le rendu.",
+    zigzagLede_fr: "Une agence vend sa façon de penser : nous outillons ce qui la montre, ce qui accélère la production et ce qui nourrit les briefs. Vos créatifs gardent la main sur le rendu.",
     zigzagLede_en: 'An agency sells how it thinks: we tool what shows it, what speeds up production and what feeds the briefs. Your creatives keep control of the output.',
-    ctaSubtitle_fr: "On regarde en 45 minutes un projet IA que vos clients vous demandent, et on vous dit ce que nous pouvons fabriquer pour vous en marque blanche.",
+    ctaSubtitle_fr: "Nous regardons en 45 minutes un projet IA que vos clients vous demandent, et nous vous disons ce que nous pouvons fabriquer pour vous en marque blanche.",
     ctaSubtitle_en: 'We look in 45 minutes at an AI project your clients are asking you for, and tell you what we can build for you in white label.',
     workflowBodies_fr: [
       "Vos cas, votre méthode et vos démonstrations sur un site que l'équipe met à jour sans développeur. Un prospect voit ce que vous faites avant de vous appeler.",
@@ -101,9 +101,9 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   conseil: {
-    zigzagLede_fr: "Un cabinet vend son expertise et sa mémoire : on outille ce qui les rend visibles et réutilisables, sans exposer les dossiers de vos clients.",
+    zigzagLede_fr: "Un cabinet vend son expertise et sa mémoire : nous outillons ce qui les rend visibles et réutilisables, sans exposer les dossiers de vos clients.",
     zigzagLede_en: "A consulting firm sells its expertise and its memory: we tool what makes them visible and reusable, without exposing your clients' files.",
-    ctaSubtitle_fr: "On regarde vos demandes entrantes et vos livrables en 45 minutes, et on vous dit ce qui peut être préparé avant que le consultant s'en saisisse.",
+    ctaSubtitle_fr: "Nous regardons vos demandes entrantes et vos livrables en 45 minutes, et nous vous disons ce qui peut être préparé avant que le consultant s'en saisisse.",
     ctaSubtitle_en: 'We look at your inbound requests and deliverables in 45 minutes, and tell you what can be prepared before a consultant picks it up.',
     workflowBodies_fr: [
       "Votre démarche expliquée pas à pas et des cas anonymisés que vous validez un par un. Le site parle comme vos consultants, sans révéler qui sont vos clients.",
@@ -119,9 +119,9 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   esn: {
-    zigzagLede_fr: "Une ESN recrute et vend des compétences : on outille ce qui les prouve en ligne, puis l'usage de l'IA chez vos consultants, avec un cadre.",
+    zigzagLede_fr: "Une ESN recrute et vend des compétences : nous outillons ce qui les prouve en ligne, puis l'usage de l'IA chez vos consultants, avec un cadre.",
     zigzagLede_en: 'An IT services firm hires and sells skills: we tool what proves them online, then AI use among your consultants, with a framework.',
-    ctaSubtitle_fr: "On suit une réponse à appel d'offres en 45 minutes, du dépôt au dossier envoyé, et on vous dit ce qu'un agent peut préparer et ce qui doit rester à une personne.",
+    ctaSubtitle_fr: "Nous suivons une réponse à appel d'offres en 45 minutes, du dépôt au dossier envoyé, et nous vous disons ce qu'un agent peut préparer et ce qui doit rester à une personne.",
     ctaSubtitle_en: 'We follow a tender response in 45 minutes, from the notice to the file sent, and tell you what an agent can prepare and what must stay with a person.',
     workflowBodies_fr: [
       "Les projets, la stack et la façon de travailler racontés par vos équipes. Un candidat sait à quoi ressemblera sa mission avant le premier entretien.",
@@ -137,9 +137,9 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   'industrie-logistique': {
-    zigzagLede_fr: "Un industriel vend des capacités et des délais tenus : on outille ce qui les montre aux acheteurs, ce qui capte leurs demandes, ce qui retrouve la bonne fiche technique et ce qui fait circuler les commandes jusqu'à l'expédition.",
+    zigzagLede_fr: "Un industriel vend des capacités et des délais tenus : nous outillons ce qui les montre aux acheteurs, ce qui capte leurs demandes, ce qui retrouve la bonne fiche technique et ce qui fait circuler les commandes jusqu'à l'expédition.",
     zigzagLede_en: 'A manufacturer sells capabilities and kept deadlines: we tool what shows them to buyers, captures their requests, finds the right technical sheet and moves orders through to shipping.',
-    ctaSubtitle_fr: "On regarde vos demandes de prix, votre documentation technique et vos flux de commandes en 45 minutes, et on vous dit ce qui peut être chiffré, retrouvé ou automatisé plus vite.",
+    ctaSubtitle_fr: "Nous regardons vos demandes de prix, votre documentation technique et vos flux de commandes en 45 minutes, et nous vous disons ce qui peut être chiffré, retrouvé ou automatisé plus vite.",
     ctaSubtitle_en: 'We look at your price requests, technical documentation and order flows in 45 minutes, and tell you what can be quoted, found or automated faster.',
     workflowBodies_fr: [
       "Procédés, parc machine, tolérances et certifications présentés comme un acheteur les cherche. Il sait si vous pouvez faire la pièce avant d'envoyer son plan.",
@@ -155,9 +155,9 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   batiment: {
-    zigzagLede_fr: 'On outille ce qui fait signer : capter la demande, chiffrer vite, relancer, faire parler les chantiers finis. Branché sur vos outils, tenu par votre équipe.',
+    zigzagLede_fr: 'Nous outillons ce qui fait signer : capter la demande, chiffrer vite, relancer, faire parler les chantiers finis. Branché sur vos outils, tenu par votre équipe.',
     zigzagLede_en: 'We tool what gets quotes signed: capture the request, quote fast, follow up, let finished jobs speak. Wired to your tools, run by your team.',
-    ctaSubtitle_fr: 'On regarde vos demandes entrantes et vos devis en 45 minutes, et on vous dit vite ce qui s\'automatise.',
+    ctaSubtitle_fr: 'Nous regardons vos demandes entrantes et vos devis en 45 minutes, et nous vous disons vite ce qui s\'automatise.',
     ctaSubtitle_en: 'We look at your inbound requests and quotes in 45 minutes, and tell you quickly what can be automated.',
     workflowBodies_fr: [
       'Formulaire, email, message vocal transcrit : chaque demande arrive dans une liste unique, avec le type de travaux, la commune, le budget et l\'urgence. Vous rappelez d\'abord celles qui valent le déplacement.',
@@ -171,9 +171,9 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   'e-commerce': {
-    zigzagLede_fr: 'On automatise l\'arrière-boutique, pas la vitrine : commandes, support, catalogue. Branché sur votre boutique actuelle, sans migration imposée.',
+    zigzagLede_fr: 'Nous automatisons l\'arrière-boutique, pas la vitrine : commandes, support, catalogue. Branché sur votre boutique actuelle, sans migration imposée.',
     zigzagLede_en: 'We automate the back office, not the storefront: orders, support, catalogue. Wired to your current shop, no forced migration.',
-    ctaSubtitle_fr: 'On suit une commande et une question client chez vous en 45 minutes, et on vous dit vite ce qui s\'automatise.',
+    ctaSubtitle_fr: 'Nous suivons une commande et une question client chez vous en 45 minutes, et nous vous disons vite ce qui s\'automatise.',
     ctaSubtitle_en: 'We follow an order and a customer question in 45 minutes, and tell you quickly what can be automated.',
     workflowBodies_fr: [
       'Chaque commande part de la boutique vers la facturation, le stock et le transporteur sans copier-coller. Si une étape échoue, une alerte arrive avant que le client ne s\'en aperçoive.',
@@ -187,9 +187,9 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   'liberal-independant': {
-    zigzagLede_fr: 'On construit l\'autorité, pas la brochure : être trouvé sur vos requêtes métier, rassurer, ouvrir un contact simple. Un actif qui vous appartient, hors plateformes.',
+    zigzagLede_fr: 'Nous construisons l\'autorité, pas la brochure : être trouvé sur vos requêtes métier, rassurer, ouvrir un contact simple. Un actif qui vous appartient, hors plateformes.',
     zigzagLede_en: 'We build authority, not a brochure: get found on your trade queries, reassure, open a simple contact. An asset you own, off-platform.',
-    ctaSubtitle_fr: 'On suit un de vos dossiers de l\'ouverture à la facture en 45 minutes, et on vous dit vite quelles tâches peuvent sortir de vos soirées.',
+    ctaSubtitle_fr: 'Nous suivons un de vos dossiers de l\'ouverture à la facture en 45 minutes, et nous vous disons vite quelles tâches peuvent sortir de vos soirées.',
     ctaSubtitle_en: 'We follow one of your files from opening to invoice in 45 minutes, and tell you quickly which tasks can leave your evenings.',
     workflowBodies_fr: [
       'Un site qui prouve votre expertise plutôt qu\'une fiche d\'annuaire interchangeable : votre angle, vos publications, vos références. Il travaille pendant vos rendez-vous.',
@@ -203,9 +203,9 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   therapeutes: {
-    zigzagLede_fr: 'On travaille la confiance et le créneau, pas le décor : expliquer votre approche, rassurer, rendre la prise de rendez-vous évidente. Sans dépendre d\'une plateforme.',
+    zigzagLede_fr: 'Nous travaillons la confiance et le créneau, pas le décor : expliquer votre approche, rassurer, rendre la prise de rendez-vous évidente. Sans dépendre d\'une plateforme.',
     zigzagLede_en: 'We work trust and the booking slot, not the decor: explain your approach, reassure, make booking obvious. Without depending on a platform.',
-    ctaSubtitle_fr: 'En 45 minutes, on reprend les appels d\'une semaine type, on liste les données qu\'un assistant verrait et on vous dit ce qui peut s\'automatiser.',
+    ctaSubtitle_fr: 'En 45 minutes, nous reprenons les appels d\'une semaine type, nous listons les données qu\'un assistant verrait et nous vous disons ce qui peut s\'automatiser.',
     ctaSubtitle_en: 'In 45 minutes, we go through the calls of a typical week, list the data an assistant would see and tell you what can be automated.',
     workflowBodies_fr: [
       'Votre approche expliquée sans jargon, votre cadre, vos avis : le nouveau patient hésitant est rassuré avant le premier échange, là où la décision se prend.',
@@ -219,14 +219,14 @@ const SECTOR_COPY: Record<string, {
     ],
   },
   'startup-logiciel': {
-    zigzagLede_fr: 'On outille le trajet du revenu : la demande, le support, la prospection. Branché sur votre CRM et votre documentation, transféré à votre équipe.',
+    zigzagLede_fr: 'Nous outillons le trajet du revenu : la demande, le support, la prospection. Branché sur votre CRM et votre documentation, transféré à votre équipe.',
     zigzagLede_en: 'We tool the revenue path: the request, support, prospecting. Wired to your CRM and documentation, handed over to your team.',
-    ctaSubtitle_fr: 'On suit le trajet d\'une demande de démo chez vous en 45 minutes, et on vous dit vite où elle se perd.',
+    ctaSubtitle_fr: 'Nous suivons le trajet d\'une demande de démo chez vous en 45 minutes, et nous vous disons vite où elle se perd.',
     ctaSubtitle_en: 'We follow a demo request through your company in 45 minutes, and tell you quickly where it gets lost.',
     workflowBodies_fr: [
       'Chaque demande de démonstration crée une fiche dans le CRM, enrichie, notée et affectée au bon interlocuteur le jour même. Le prospect reçoit un créneau, pas un simple accusé de réception.',
       'Un agent répond aux questions de prise en main depuis votre documentation et ouvre un ticket propre pour le reste. L\'équipe produit ne voit plus que ce qui demande vraiment un humain.',
-      'Des séquences régulières vers vos comptes cibles, personnalisées à partir de signaux publics, avec les réponses qui remontent dans le CRM. Le pipeline ne dépend plus de l\'agenda du fondateur.',
+      'Des séquences régulières vers vos comptes cibles, personnalisées à partir de signaux publics, avec les réponses qui remontent dans le CRM. Le suivi des comptes ne dépend plus des creux de l\'agenda.',
     ],
     workflowBodies_en: [
       'Every demo request creates a CRM record, enriched, scored and assigned to the right person the same day. The prospect gets a slot, not just an acknowledgement.',
@@ -274,7 +274,7 @@ const defaultDiagnosticStages = [
   {
     title_fr: 'Transformation',
     title_en: 'Transformation',
-    body_fr: "L'IA est au cœur du métier et procure un avantage durable. Stack complète, itération continue. Le très petit nombre d'entreprises au sommet.",
+    body_fr: "L'IA est au cœur du métier et procure un avantage durable. Vos logiciels se parlent, et l'équipe les améliore mois après mois. Le très petit nombre d'entreprises au sommet.",
     body_en: 'AI sits at the heart of the trade and gives a lasting edge. Full stack, continuous iteration. The very few companies at the top.',
     phase_fr: 'Niveau 5',
     phase_en: 'Level 5',
@@ -403,7 +403,7 @@ function workflowRowsFor(data: SectorData, slug: string) {
       kicker_en: String(i + 1).padStart(2, '0'),
       h3_fr: wf.charAt(0).toUpperCase() + wf.slice(1),
       h3_en: wf.charAt(0).toUpperCase() + wf.slice(1),
-      body_fr: sectorCopy?.workflowBodies_fr[i] ?? "On branche cette tâche sur vos outils actuels, avec votre équipe. Tout reste lisible et modifiable : vous gardez la main.",
+      body_fr: sectorCopy?.workflowBodies_fr[i] ?? "Nous branchons cette tâche sur vos outils actuels, avec votre équipe. Tout reste lisible et modifiable : vous gardez la main.",
       body_en: sectorCopy?.workflowBodies_en[i] ?? 'We connect this task to your current tools, with your team. Everything stays readable and editable: you keep control.',
       media_src: img.src,
       media_alt_fr: img.alt_fr,
@@ -479,11 +479,11 @@ export const sectorTemplate = defineTemplate<SectorContext>({
         return {
           type: 'feature-zigzag',
           background: 'paper',
-          kicker_fr: 'Ce qu\'on met en place',
+          kicker_fr: 'Ce que nous mettons en place',
           kicker_en: 'What we set up',
           h2_fr: 'Ce qui change <i>au quotidien</i>.',
           h2_en: 'What changes <i>day to day</i>.',
-          lede_fr: sectorCopy?.zigzagLede_fr ?? 'On met en place ce qui compte pour votre métier, relié à vos outils actuels et repris ensuite par votre équipe.',
+          lede_fr: sectorCopy?.zigzagLede_fr ?? 'Nous mettons en place ce qui compte pour votre métier, relié à vos outils actuels et repris ensuite par votre équipe.',
           lede_en: sectorCopy?.zigzagLede_en ?? 'We set up what matters for your trade, connected to your current tools and then taken over by your team.',
           rows: workflowRowsFor(data, slug),
         } satisfies SectionByType<'feature-zigzag'>;
@@ -499,7 +499,7 @@ export const sectorTemplate = defineTemplate<SectorContext>({
         background: 'paper-2',
         kicker_fr: 'Déroulé',
         kicker_en: 'How it runs',
-        h2_fr: 'Comment on travaille, étape par étape.',
+        h2_fr: 'Comment nous travaillons, étape par étape.',
         h2_en: 'How we work, step by step.',
         steps: data.methodSteps ?? [],
       } satisfies SectionByType<'method-timeline'>),
@@ -628,9 +628,9 @@ export const sectorTemplate = defineTemplate<SectorContext>({
           background: 'ink',
           kicker_fr: 'Premier échange',
           kicker_en: 'First conversation',
-          h2_fr: `${data.icp_fr} : on regarde votre <i>quotidien</i>.`,
+          h2_fr: `${data.icp_fr} : nous regardons votre <i>quotidien</i>.`,
           h2_en: `${data.icp_en}: we look at your <i>daily work</i>.`,
-          subtitle_fr: sectorCopy?.ctaSubtitle_fr ?? "On regarde votre contexte en 45 minutes et on vous dit ce qui peut s'automatiser.",
+          subtitle_fr: sectorCopy?.ctaSubtitle_fr ?? "Nous regardons votre contexte en 45 minutes et nous vous disons ce qui peut s'automatiser.",
           subtitle_en: sectorCopy?.ctaSubtitle_en ?? 'We look at your context in 45 minutes and tell you what can be automated.',
           buttons: [
             {

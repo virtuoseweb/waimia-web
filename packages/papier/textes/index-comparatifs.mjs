@@ -18,7 +18,7 @@ const VERDICTS = {
   'claude-vs-chatgpt-pme': ['Équiper vos bureaux', 'Claude ou ChatGPT', [['equipe', "ce qu'elle a déjà ouvert"], ['donnees', 'vos règles sur les données']], "Celui déjà ouvert. Sinon Claude pour un logiciel à vous, ChatGPT pour l'image."],
   'crm-sur-mesure-vs-crm-du-marche': ['Faire construire son CRM', 'CRM sur mesure ou du marché', [['equipe', 'sa manière de travailler'], ['prix', 'le prix par siège']], 'Celui du marché, avec du sur mesure autour, à trois exceptions près.'],
   'formateur-ia-organisme-freelance-agence': ['Se former', 'Organisme, indépendant ou agence', [['prix', 'qui finance']], "Un organisme Qualiopi si l'OPCO paie. Sinon, une pratique prouvée par écrit."],
-  'hermes-agent-vs-openclaw': ['Installer un agent chez vous', 'Hermes Agent ou OpenClaw', [['equipe', 'qui suivra les mises à jour']], "OpenClaw s'il répond sur Teams, Hermes s'il doit apprendre. Sans suivi, aucun."],
+  'hermes-agent-vs-openclaw': ['Installer un agent chez vous', 'Hermes Agent ou OpenClaw', [['equipe', 'qui suivra les mises à jour']], "OpenClaw pour l'assistant d'une personne, Hermes s'il doit apprendre. Sans suivi, aucun."],
 };
 // Un comparatif publié depuis n'a pas encore son verdict ici : ses outils se lisent dans son titre, sa description dit ce qu'il compare
 const enLice = (titre) => { for (const t of nu(titre).split(/\s+[:·]\s+/)) { const l = t.replace(/\s*\([^)]*\)/g, '').split(/\s+(?:vs\.?|ou|contre)\s+|,\s+(?:et\s+)?/i).filter((x) => !/^(?:qui|que|quel|quand|comment|lequel|laquelle|où)/i.test(x)); if (l.length > 1 && l.length < 5 && l.every((x) => x.length < 25)) return l; } return null; };
@@ -31,7 +31,7 @@ const premier = (c) => COMPARATIFS.filter((e) => e.criteres[0] === c).length;
 const lignes = Object.fromEntries(COMPARATIFS.map(({ slug, pour, options, decide, tranche, maj, publie }) => [slug, { pour, options, decide, tranche, revu: jour(maj || publie) }]));
 
 export default {
-  page: { modele: 'index-comparatifs', route: '/ressources/comparatifs', requete: 'comparatif ia', title: 'Comparatifs IA : Claude vs ChatGPT, n8n vs Make · Waimia',
+  page: { modele: 'index-comparatifs', route: '/ressources/comparatifs', requete: 'comparatif ia', title: 'Comparatifs IA pour PME : Claude, ChatGPT, n8n, Make',
     description: "Comparatifs outils IA pour PME\u00a0: Claude vs ChatGPT, n8n vs Make, Zapier. Les critères posés, les écarts documentés, l'arbitrage tranché pour décider.",
     collection: { nom: 'Comparatifs IA · Waimia', dit: 'Comparatifs objectifs pour trancher entre outils, approches et fournisseurs IA.' } },
 
@@ -87,9 +87,9 @@ export default {
       h2: "Trois verdicts qui vous disent d'attendre",
       etiquette: 'En attendant',
       citations: [
-        { sur: 'Les agents à installer chez vous', q: '« Si personne chez vous ne peut les exploiter chaque mois, je déconseille les deux. »', ou: '[Hermes Agent ou OpenClaw](/ressources/comparatifs/hermes-agent-vs-openclaw)', conseil: 'Regardez plutôt un agent tenu par son éditeur, ou fait pour vous.' },
+        { sur: 'Les agents à installer chez vous', q: '« Si personne ne peut les entretenir chaque mois, je déconseille les deux. »', ou: '[Hermes Agent ou OpenClaw](/ressources/comparatifs/hermes-agent-vs-openclaw)', conseil: 'Regardez plutôt un agent tenu par son éditeur, ou fait pour vous.' },
         { sur: 'Les outils qui écrivent du code', q: "« Personne dans l'entreprise ne relit de code : aucun des trois. »", ou: '[Claude Code, Codex ou Mistral Vibe](/ressources/comparatifs/claude-code-vs-codex-vs-vibe)', conseil: 'Ils font gagner du temps à un développeur, ils ne le remplacent pas. Trouvez le vôtre avant de vous abonner.' },
-        { sur: 'Les CRM', q: '« Aucun des trois ne répare un processus que vous ne savez pas écrire en une page. »', ou: '[Meilleur CRM pour PME](/ressources/comparatifs/meilleurs-crm-pme)', conseil: 'Écrivez cette page avec ceux qui vendent.' },
+        { sur: 'Les CRM', q: '« Vous recevez trois demandes par mois ? Gardez votre tableur. »', ou: '[Meilleur CRM pour PME](/ressources/comparatifs/meilleurs-crm-pme)', conseil: 'Changez le jour où deux versions du fichier circulent.' },
       ] },
 
     { id: 'absent', fond: 'papier', 

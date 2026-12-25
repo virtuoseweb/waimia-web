@@ -15,6 +15,7 @@
  *   8. /actualites liste chaque actualité ; /actualites/rss.xml porte son texte complet ;
  *   9. /rss.xml et /blog/rss.xml portent le texte complet (content:encoded) ;
  *  10. robots.txt déclare /sitemap-news.xml.
+ * Une actualité redirigée en 301 (src/data/depublished.ts) n'est plus attendue ; absente du build sans redirection, elle reste une erreur.
  *
  * Usage : node scripts/check-news.mjs
  * Exit  : 0 propre · 1 erreur(s) · 2 dist/client absent.
@@ -22,6 +23,7 @@
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { DIST, ROOT } from './lib/dist-scan.mjs';
+import { redirectedPaths } from './seo-routine/lib/targets.mjs';
 
 const HEADLINE_MAX = 110;
 const IMAGE_MIN_WIDTH = 1200;
@@ -49,7 +51,9 @@ const blogDir = join(ROOT, 'src', 'content', 'blog');
 const posts = readdirSync(blogDir)
   .filter((f) => f.endsWith('.json'))
   .map((f) => ({ file: f, data: JSON.parse(readFileSync(join(blogDir, f), 'utf8')) }));
-const news = posts.filter((p) => p.data.type === 'actualite');
+// Une actualité fondue dans une autre page garde son fichier et répond en 301 : elle n'est attendue nulle part dans le build.
+const redirigees = redirectedPaths();
+const news = posts.filter((p) => p.data.type === 'actualite' && !redirigees.has(`/blog/${p.data.slug ?? p.file.replace(/\.json$/, '')}`));
 const newsSlugs = new Set(news.map((p) => p.data.slug ?? p.file.replace(/\.json$/, '')));
 const now = Date.now();
 

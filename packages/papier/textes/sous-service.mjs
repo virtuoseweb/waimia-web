@@ -67,10 +67,10 @@ export default {
         ['Des phrases : e-mail, message, chat', '**Un agent IA**', "L'information est noyée dans le texte"],
         ['Les deux', 'Un agent, puis des règles', "L'agent remplit les champs, les règles notent et affectent"],
         ['Surtout des questions de vos clients', '[Un chatbot de service client](/services/agent-support-client)', 'Il répond avec vos documents et passe la main'],
-        ['Quelques demandes par semaine', 'Ni agent, ni règles', 'Un commercial les lit en dix minutes ; commencez par en [recevoir davantage](/services/ia-marketing)'],
+        ['Quelques demandes par semaine', 'Ni agent, ni règles', 'Un commercial les lit en dix minutes ; commencez par [le marketing](/services/ia-marketing), pour en recevoir davantage'],
       ] },
       pasBon: { titre: 'Un agent ne changera rien si', l: ["vous rappelez trois jours plus tard une demande lue en une minute ;", "vous n'avez pas une heure pour vos critères."] },
-      suite: "**Combien de demandes faut-il ?** Au moins 40 par semaine. Comptez 2 minutes par demande et 50 € pour une heure de travail : les lire coûte autant que l'agent la première année, suivi compris (notre estimation, décembre 2026). En dessous, seule l'urgence le justifie. Pour cadrer seul : [la grille d'un premier agent IA](/ressources/outils/grille-cadrage-agent-ia)." },
+      suite: "**Combien de demandes faut-il ?** Au moins 40 par semaine. Comptez 2 minutes par demande et 50 € pour une heure de travail : les lire coûte autant que l'agent la première année, suivi compris (notre estimation, décembre 2026). En dessous, seule l'urgence le justifie. Vos demandes arrivent surtout par téléphone ? Voyez l'[agent vocal](/services/agent-vocal-ia). Pour cadrer seul : [la grille d'un premier agent IA](/ressources/outils/grille-cadrage-agent-ia)." },
 
     { id: 'methode', fond: 'pâle', 
       h2: 'Une heure pour vos critères, un test sur vos anciennes demandes',
@@ -106,7 +106,7 @@ export default {
       boutons: [["Réserver l'audit gratuit", 'AUDIT']],
       mention: '45 minutes en visio. Sous trois jours ouvrés, vos tâches par écrit, et notre avis sur chacune.',
       portes: [
-        { metier: 'auto', type: 'Service', titre: 'Automatisation CRM et CRM IA pour PME', raison: 'Pour des demandes déjà en cases.', href: '/services/crm-scoring-routing' },
+        { metier: 'auto', type: 'Service', titre: 'Intégrateur CRM pour PME', raison: 'Pour des demandes déjà en cases.', href: '/services/crm-scoring-routing' },
         { metier: 'auto', type: 'Article', titre: 'Automatiser la relance de devis avec n8n', raison: 'Le devis est parti, le prospect se tait.', href: '/blog/automatiser-relance-devis-n8n' },
         { metier: 'agents', type: 'Service', titre: 'Chatbot de service client', raison: 'Pour les questions de vos clients.', href: '/services/agent-support-client' }],
       maj: 'Page mise à jour le 24 décembre 2026 par [Simon Beros](/equipe/simon-beros), ingénieur en systèmes IA.' },

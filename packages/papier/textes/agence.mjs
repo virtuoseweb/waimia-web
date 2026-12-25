@@ -12,7 +12,7 @@ export default {
     { id: 'heros', fond: 'rue, nuit (sombre)', img: '/images/simon/simon-beros.webp',
       fil: [['Accueil', '/'], ['Le studio']],
       h1: 'Un studio de développement IA. Solo, et assumé.',
-      reponse: "Waimia est une agence IA pour TPE et PME, basée à Bordeaux et active à distance partout en France. Simon Beros y travaille seul : il audite vos processus, construit vos outils d'intelligence artificielle et les met en production. **Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.**",
+      reponse: "Waimia est une [agence IA](/) pour TPE et PME, basée à Bordeaux et active à distance partout en France. Simon Beros y travaille seul : il audite vos processus, construit vos outils d'intelligence artificielle et les met en production. **Vous pouvez reprendre le code, le modifier et le confier à quelqu'un d'autre.**",
       suite: "Automatisations, agents IA et applications métier pour TPE et PME. Nous vous remettons les clés en cours de route.",
       boutons: [["Réserver l'audit gratuit", 'AUDIT'], ['Voir la méthode', '/agence/methode']],
       qui: '**Appel direct avec Simon, sans commercial.** 45 minutes en visio, puis une cartographie écrite.',
@@ -85,7 +85,7 @@ export default {
         { h3: 'Amploi publie sans nous', secteur: 'RH et santé au travail', p: "L'équipe confie un sujet à un agent Claude, il écrit, et le site se met à jour. Douze heures de publication tiennent en une heure d'échange (notre estimation, décembre 2026).", lien: "[Le cas Amploi](/cas-clients/amploi)" },
         { h3: "Createca demande en français, l'agent corrige", secteur: 'Art-thérapie et formation', p: "L'agent IA modifie le site, vérifie, puis attend l'accord de l'équipe. Un guide sans jargon dit comment annuler.", lien: '[Le site de Createca](/cas-clients/createca)' },
         { h3: "Inbound Value a l'outil chez elle", secteur: 'Agence B2B, cliente et partenaire', p: "La photo montre son site, fait par d'autres. Notre travail : une IA qui fabrique des pages de preuves.", lien: '[Le cas Inbound Value](/cas-clients/inbound-value)' }],
-      suite: "Chaque projet livré porte le nom de son client : [tous les cas clients](/cas-clients).",
+      suite: "Chaque projet livré porte le nom de son client : [tous les cas clients](/cas-clients). Vous êtes une agence ? Confiez-nous un projet en [marque blanche](/secteurs/agence).",
       avis: "Vous voulez l'avis d'un client ? Demandez-le à Simon : il lui pose la question, puis vous met en relation." },
 
     { id: 'questions', ancres: ['prix'], fond: 'papier', 

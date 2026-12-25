@@ -13,8 +13,9 @@ export const marge = (c = '') => `<span class="cc-tv ${c}" aria-hidden="true"></
 export const coude = `<span class="cc-cou" aria-hidden="true">${svg('0 0 90 70', `${tube('M96 20H33Q13 20 13 40V70', 26)}${collier(66, 20, 26, 'h')}${collier(13, 58, 26)}`)}</span>`;
 export const sortie = '<svg class="cc-so" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17L18 6M8.500 6H18V15.500"/></svg>';
 
-const cadre = (c, cl) => `<img class="${cl}"${c.cx ? ` style="--cx:${c.cx}${c.cz ? `;--cz:${c.cz}` : ''}"` : ''} src="${c.img}" alt="" width="${c.w}" height="${c.h}" decoding="async">`;
-export const mur = ({ adr = '', url = '', dit = '', mur: M, tel: T, cl = '' }) => { const haut = `<span class="cc-adr">${adr ? `<b style="--na:${adr.length}">${adr}</b>` : ''}${url ? sortie : ''}</span>`, vue = `<span class="cc-vue"${M?.bas ? ` style="background:linear-gradient(90deg,${M.bas})"` : ''}>${M ? cadre(M, T ? 'cc-im cc-bd' : 'cc-im cc-seul') : ''}${T ? cadre(T, 'cc-im cc-bm') : ''}</span>`;
+const cadre = (c, cl, alt) => `<img class="${cl}"${c.cx ? ` style="--cx:${c.cx}${c.cz ? `;--cz:${c.cz}` : ''}"` : ''} src="${c.img}" alt="${alt}" width="${c.w}" height="${c.h}" decoding="async">`;
+// alt : ce que montre la capture ; une capture reprise plus bas dans la page, en décor, reste sans texte
+export const mur = ({ adr = '', url = '', dit = '', alt = '', mur: M, tel: T, cl = '' }) => { const haut = `<span class="cc-adr">${adr ? `<b style="--na:${adr.length}">${adr}</b>` : ''}${url ? sortie : ''}</span>`, vue = `<span class="cc-vue"${M?.bas ? ` style="background:linear-gradient(90deg,${M.bas})"` : ''}>${M ? cadre(M, T ? 'cc-im cc-bd' : 'cc-im cc-seul', alt) : ''}${T ? cadre(T, 'cc-im cc-bm', alt) : ''}</span>`;
   return url ? `<a class="cc-mur ${cl}" href="${url}"${dit ? ` aria-label="${dit}"` : ''}>${haut}${vue}</a>` : `<div class="cc-mur ${cl}">${haut}${vue}</div>`; };
 
 export const cssTube = `

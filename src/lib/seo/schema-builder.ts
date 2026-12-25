@@ -22,6 +22,8 @@ interface BuildServiceInput {
   provider?: JsonLdObject;
   areaServed?: Array<string | JsonLdObject>;
   serviceType?: string;
+  /** Public visé, en clair (ex. « Cabinets d'expertise comptable »). */
+  audience?: string;
   /** URL absolue de la page service. */
   url?: string;
   offers?: JsonLdObject | JsonLdObject[];
@@ -397,7 +399,7 @@ function priceFields(pricing: EngagementPricing): JsonLdObject {
 /**
  * Offre d'une page service à partir de ses prix affichés (`seo.priceMin` / `seo.priceMax`,
  * `seo.priceRange` pour l'unité). « Dès X € » → `minPrice` seul : jamais de plafond inventé.
- * Une fourchette mensuelle (« €/mois ») sort en `UnitPriceSpecification` (unitCode MON).
+ * Un prix mensuel (« €/mois », « € HT par mois ») sort en `UnitPriceSpecification` (unitCode MON).
  * Exception : le prix du sprint de cadrage ne paie que le cadrage. L'offre porte alors son nom et
  * son prix fixe ; la réalisation est sur devis, donc sans prix balisé.
  */
@@ -409,7 +411,7 @@ function buildServiceOffer(input: {
   priceRange?: string;
 }): JsonLdObject | undefined {
   if (input.priceMin == null && input.priceMax == null) return undefined;
-  const monthly = /\/\s*mois/i.test(input.priceRange ?? '');
+  const monthly = /(?:\/|par)\s*mois/i.test(input.priceRange ?? '');
   if (input.priceMin === SCOPING_SPRINT_EUR && input.priceMax == null && !monthly) {
     const sprint = engagementOffer('sprint-cadrage');
     return {
@@ -532,6 +534,7 @@ function buildService(
     provider: input.provider ?? ORGANIZATION_REF,
     areaServed: input.areaServed ?? AREA_SERVED,
     serviceType: input.serviceType || input.name,
+    ...(input.audience ? { audience: { '@type': 'Audience', audienceType: input.audience } } : {}),
     ...(input.url ? { url: input.url } : {}),
     ...(offers ? { offers } : {}),
     ...(input.catalog && input.catalog.services.length > 0

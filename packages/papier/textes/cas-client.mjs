@@ -56,7 +56,7 @@ export default {
         { h3: 'Mesuré par Google', l: ['Performances', 'Accessibilité', 'Bonnes pratiques', 'Référencement'], v: '100', de: 'sur 100' },
         { h3: 'Pas encore compté', l: ['Les demandes reçues par le site', 'Les citations par les assistants IA'] },
         { h3: 'Estimé par nous', l: ["Douze heures de publication tiennent en une heure de discussion avec l'agent (notre estimation, décembre 2026)."], v: '1 h', de: 'pour 12 h' }],
-      outil: { p: "Google PageSpeed Insights, page d'accueil, mobile et ordinateur, 5 octobre 2026. En 4G lente, la page commence à s'afficher en 1,1 seconde.", lien: '[Refaire le test sur amploi.fr](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Famploi.fr%2F)', img: ['/_blob/local-pagespeed-mobile', '/_blob/local-pagespeed-ordinateur'], alt: "Rapport de Google pour amploi.fr, quatre notes de 100", vues: ['Rapport mobile', 'Rapport ordinateur'] },
+      outil: { p: "Google [PageSpeed](/sources-methodologie) Insights, page d'accueil, mobile et ordinateur, 5 octobre 2026. En 4G lente, la page commence à s'afficher en 1,1 seconde.", lien: '[Refaire le test sur amploi.fr](https://pagespeed.web.dev/analysis?url=https%3A%2F%2Famploi.fr%2F)', img: ['/_blob/local-pagespeed-mobile', '/_blob/local-pagespeed-ordinateur'], alt: "Rapport de Google pour amploi.fr, quatre notes de 100", vues: ['Rapport mobile', 'Rapport ordinateur'] },
       exiger: { h3: 'Ce que cela change pour vous',
         l: [['La vitesse', "Demandez un rapport daté, sur votre adresse. Le test est gratuit."], ['Les demandes', "Faites-les compter. Relié à votre CRM, le formulaire note la page d'où elles partent."]],
         p: "Exigez ces deux lignes, de nous comme d'un autre. Sans elles, personne ne saura si votre site a servi." },

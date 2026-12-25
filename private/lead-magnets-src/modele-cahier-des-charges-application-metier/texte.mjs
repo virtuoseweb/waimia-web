@@ -50,7 +50,7 @@ export default {
         si: "Si aucune case n'est cochée",
         alors: "Rien à faire développer pour l'instant. Gardez votre outil s'il tient, sinon cherchez un logiciel du marché.",
         rien: true,
-        lien: ["Acheter ou développer une application métier", "/blog/application-metier-exemples-pme"],
+        lien: ["Développer ou acheter un outil métier", "/blog/application-metier-exemples-pme"],
       },
       {
         si: "Si vous avez déjà un logiciel et que quelqu'un recopie des données à côté",

@@ -13,7 +13,7 @@ export default {
     { id: 'heros', fond: 'rue, jour (clair)', img: '/images/simon/simon-beros.webp',
       fil: [['Accueil', '/'], ['Le studio', '/agence'], ['Simon Beros']],
       h1: 'Simon Beros, ingénieur en systèmes IA',
-      reponse: "Je suis Simon Beros, fondateur de [Waimia](/). Je conçois et je construis des systèmes d'intelligence artificielle pour les TPE et PME : des automatisations, des agents IA, des applications métier, que je mets en production moi-même. Waimia est une agence IA basée à Bordeaux et active à distance partout en France.",
+      reponse: "Je suis Simon Beros, et [Waimia](/) est mon studio. Je conçois et je construis des systèmes d'intelligence artificielle pour les TPE et PME : des automatisations, des agents IA, des applications métier, que je mets en production moi-même. Waimia est une agence IA basée à Bordeaux et active à distance partout en France.",
       suite: "Vous venez sans doute d'un article que j'ai signé. Avant de me croire, lisez [ce que je vous déconseille de m'acheter](#contre).",
       boutons: [['15 min avec Simon', 'APPEL']],
       mention: 'Appel direct avec Simon, sans commercial. Gratuit, 15 minutes, pour une question précise.',
@@ -38,7 +38,7 @@ export default {
       question: "Que pensiez-vous m'acheter ?",
       libelles: { appel: 'Appelez-moi quand même si…' },
       choix: [
-        { t: 'Un agent IA', citation: '« Je déconseille de commencer par un agent. Si les étapes sont toujours les mêmes, une automatisation avec une étape de modèle sera plus fiable et moins chère ».', origine: "« Une étape de modèle » : l'IA lit un texte, une fois, entre deux règles fixes. [Agent IA Claude : quatre façons d'en construire un](/blog/creer-agent-ia-claude), 6 octobre 2026", appel: "le chemin change d'une demande à l'autre." },
+        { t: 'Un agent IA', citation: "« Je déconseille de commencer par un agent. Si les étapes sont toujours les mêmes, une automatisation avec l'IA, où le modèle ne fait qu'une étape, sera plus fiable et moins chère. »", origine: "Une étape : l'IA lit un texte, une fois, entre deux règles fixes. [Agent IA Claude : quatre façons d'en construire un](/blog/creer-agent-ia-claude), 6 octobre 2026", appel: "le chemin change d'une demande à l'autre." },
         { t: 'Un logiciel sur mesure', citation: '« Si un logiciel du marché fait le travail sans contournement, achetez-le. Si le process bouge encore, vous financeriez un outil à refaire. »', origine: '[Combien coûte un logiciel métier sur mesure](/blog/combien-coute-logiciel-metier-sur-mesure), 7 décembre 2026', appel: 'votre équipe contourne déjà le logiciel que vous payez.' },
         { t: 'Une formation', citation: "« Je déconseille de former une équipe qui n'a pas choisi son outil : elle apprendrait celui qu'elle n'utilisera pas. »", origine: '[Formation IA en entreprise](/formations/ia-entreprise)', appel: 'les comptes sont ouverts et vos règles sur les données sont écrites.' },
         { t: 'Être cité par ChatGPT', citation: '« Je déconseille donc de payer une « position garantie dans ChatGPT ». Personne ne peut la vendre ».', origine: '[Apparaître dans ChatGPT](/blog/apparaitre-dans-chatgpt-pme), 19 octobre 2026', appel: 'vos relevés montrent un concurrent cité à votre place.' },

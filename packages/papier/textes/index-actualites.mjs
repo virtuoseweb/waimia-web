@@ -63,8 +63,8 @@ const avant = BILLETS.filter((e) => e !== dernier && !FIL.some((x) => x.slug ===
 
 // Ce qui change sans rien faire : le jour, le changement, ce qui reste à faire. `apres` : ce qui reste à faire une fois ce jour passé ; `attend` : la date peut encore bouger
 const DATES = [
-  ['2026-11-10', "**Claude Team** : [Sheets, Whiteboards et Data](/ressources/guides/claude-ia) s'ouvrent à toute l'équipe", 'Choisir lesquels garder : tout couper casse les liens déjà partagés.'],
-  ['2026-11-12', '**Claude Team** : [Claude Meetings](/blog/transcription-reunions-ia-salaries) peut entrer dans un appel avec un client', 'Passer, ou non, en « réunions internes uniquement ».'],
+  ['2026-11-10', "**Claude Team** : [Sheets, Whiteboards et Data](/ressources/guides/claude-ia#nouveautes-team) s'ouvrent à toute l'équipe", 'Choisir lesquels garder : tout couper casse les liens déjà partagés.'],
+  ['2026-11-12', '**Claude Team** : [Claude Meetings](/blog/transcription-reunions-ia-salaries#claude-meetings) peut entrer dans un appel avec un client', 'Passer, ou non, en « réunions internes uniquement ».'],
   ['2026-11-24', "**Claude Team** : [un outil fait dans Claude](/blog/claude-artefacts-applications-bureau) (artefact) s'installe sur l'ordinateur", 'Nommer qui peut le modifier : il change alors sur tous les postes.'],
   ['2026-12-01', "**n8n sur votre serveur** : [la version 3](/blog/n8n-3-stable-migration) a pu s'installer seule", 'Lire son numéro. Si c\'est la 3, contrôler vos automatisations planifiées.'],
   ['2026-12-14', "**Claude Design** : [l'ancien site](/blog/claude-design-standalone-fermeture-14-decembre-2026) a fermé, et ce qui y reste sera supprimé", "Sortir vos projets maintenant : Anthropic ne dit pas quand il effacera."],
@@ -77,7 +77,7 @@ const DATES = [
   ['2027-01-31', "**n8n 1.x** : le support s'arrête (l'article est celui du 1er décembre)", "Passer d'abord en 2.x : aucun chemin direct ne mène à la 3."],
   ['2027-02-01', '**Gmail et Drive** : [les agents IA externes](/blog/google-workspace-agents-ia-mcp) passent par les serveurs de Google', "Demander à votre éditeur s'il sera prêt. Sinon, gare aux lenteurs.", { apres: ['2027-02-01', "Demander à votre éditeur s'il a migré. Sinon, gare aux lenteurs."] }],
   ['2027-03-01', "**Google Workspace** : [les Gems](/blog/gems-gemini-competences-workspace), assistants réglés dans Gemini, s'arrêtent", 'Refaire ceux de Gmail et Docs : il n\'en restera que des brouillons.', { note: 'au plus tôt', attend: true }],
-  ['2027-04-30', "**API de Mistral** : [Large 3 et Medium 3.5](/ressources/guides/mistral-ai) s'arrêtent", 'Changer le nom du modèle dans vos automatisations, puis retester.'],
+  ['2027-04-30', "**API de Mistral** : [Large 3 et Medium 3.5](/ressources/guides/mistral-ai#mistral-5) s'arrêtent", 'Changer le nom du modèle dans vos automatisations, puis retester.'],
 ];
 const passee = ([d, , , o = {}]) => d <= JOUR && !o.attend, rangees = [...DATES.filter(passee), ...DATES.filter((x) => !passee(x))], faites = DATES.filter(passee).length;
 const reste = ([, , r, o = {}]) => (o.apres && JOUR >= o.apres[0] ? o.apres[1] : r);

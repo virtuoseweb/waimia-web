@@ -5,20 +5,20 @@ import { duSite, euros } from '../donnees/code.mjs';
 const { AUDIT_DURATION_MIN: MIN, PILOT_FLOOR_EUR, SCOPING_SPRINT_EUR, SCOPING_SPRINT_HOURS, HOSTING_INCLUDED_EUR, TRAINING_FORMATS: [SESSION], WEB_PRICING_EUR: WEB } = await duSite();
 
 const des = (n, ...suite) => [`Dès ${euros(n)} HT`, suite.join(', ')];
-const DEVIS = des(PILOT_FLOOR_EUR, 'une fois', 'sur devis'), CADRAGE = des(SCOPING_SPRINT_EUR, 'une fois', `pour ${SCOPING_SPRINT_HOURS} heures`), FORMATION = des(SESSION.price, 'une fois', 'la session'), GRATUIT = ['Gratuit', `${MIN} minutes en visio`];
-const SITE = des(WEB.site.vitrine, 'une fois', 'à prix fixe'), BOUTIQUE = des(WEB.site.boutique, 'une fois', 'à prix fixe'), MVP = des(WEB.app.mvp, 'une fois', 'à prix fixe'), MOBILE = des(WEB.app.mobile, 'une fois', 'sur devis'), PAGE = des(WEB.extra.page, 'une fois', 'par page');
+const DEVIS = des(PILOT_FLOOR_EUR, 'une fois', 'sur devis'), CADRAGE = [`${euros(SCOPING_SPRINT_EUR)} HT`, `une fois, pour ${SCOPING_SPRINT_HOURS} heures`], FORMATION = des(SESSION.price, 'une fois', 'la session'), GRATUIT = ['Gratuit', `${MIN} minutes en visio`];
+const SITE = des(WEB.site.vitrine, 'une fois', 'à prix fixe'), BOUTIQUE = des(WEB.site.boutique, 'une fois', 'à prix fixe'), MVP = [`${euros(WEB.app.mvp)} HT`, 'une fois, à prix fixe'], MOBILE = des(WEB.app.mobile, 'une fois', 'sur devis'), PAGE = des(WEB.extra.page, 'une fois', 'par page');
 const ENTRETIEN = des(WEB.maintenance.essentielle, 'par mois', 'sans engagement'), VISIBILITE = des(WEB.pack.visibilite, 'par mois', '3 mois minimum'), PROSPECTION = des(WEB.option.prospection, 'par mois', '3 mois minimum'), ANNONCES = des(WEB.ads.essentiel, 'par mois', 'budget des annonces en plus');
 
 const PROBLEMES = [
   { id: 'ressaisie', t: "On ressaisit d'un outil à l'autre",
     premier: { nom: "Agence d'automatisation IA", slug: 'systemes-operationnels-ia', gain: 'Saisie une fois, la donnée circule seule.', prix: DEVIS }, services: [
-    { slug: 'agent-traitement-documents', dit: "Quelqu'un tape des factures toute la matinée.", nom: 'Automatisation des factures', gain: 'Un agent les saisit, les douteuses sont relues.', prix: DEVIS },
+    { slug: 'agent-traitement-documents', dit: "Quelqu'un tape des factures toute la matinée.", nom: 'Automatisation des documents', gain: 'Un agent les lit, les douteux sont relus.', prix: DEVIS },
     { slug: 'donnees-reporting', dit: 'Le rapport du lundi se refait à la main.', nom: 'Reporting pour PME', gain: 'Un tableau de bord à jour.', prix: DEVIS },
     { slug: 'automatisation-n8n', dit: 'Notre choix est fait, ce sera n8n.', nom: 'Automatisation n8n', sert: 'relie vos logiciels entre eux', gain: 'Vos workflows installés et surveillés.', prix: DEVIS },
     { slug: 'automatisation-make', dit: 'Nos scénarios Make plantent sans prévenir.', nom: 'Automatisation Make', sert: 'relie vos logiciels, en ligne', gain: 'Des scénarios courts et documentés.', prix: DEVIS }] },
   { id: 'tableur', t: 'Le tableur ne suffit plus',
-    premier: { nom: 'Application métier sur mesure', slug: 'applications-internes', gain: "Un écran conçu avec ceux qui s'en servent.", prix: DEVIS }, services: [
-    { slug: 'erp-crm-sur-mesure', dit: 'Aucun ERP ne suit notre façon de travailler.', nom: 'ERP et CRM sur mesure', sert: 'ventes, stocks, compta et clients', gain: 'Réunis, module par module.', prix: DEVIS },
+    premier: { nom: 'Logiciel métier sur mesure', slug: 'applications-internes', gain: "Un écran conçu avec ceux qui s'en servent.", prix: DEVIS }, services: [
+    { slug: 'erp-crm-sur-mesure', dit: 'Aucun ERP ne suit notre façon de travailler.', nom: 'CRM et ERP sur mesure', sert: 'ventes, stocks, compta et clients', gain: 'Réunis, module par module.', prix: DEVIS },
     { slug: 'mvp-saas', dit: "J'ai une idée de logiciel, ou déjà un prototype Lovable.", nom: 'MVP SaaS', sert: 'première version vendue par abonnement', gain: 'Comptes et paiement compris.', prix: MVP },
     { slug: 'application-mobile', dit: 'Sur le terrain, on remplit encore des bons papier.', nom: 'Application mobile', sert: 'sur iPhone et Android', gain: "Le bon arrive au bureau avant l'équipe.", prix: MOBILE }] },
   { id: 'reponses', t: 'On répond trop tard',
@@ -30,9 +30,9 @@ const PROBLEMES = [
     { slug: 'integration-hermes-agent', dit: 'Hermes Agent nous tente, ses droits nous inquiètent.', nom: 'Hermes Agent', sert: 'un agent IA à installer', gain: 'Sa machine à lui, des droits réduits.', prix: DEVIS },
     { slug: 'integration-openclaw', dit: 'Je voudrais un agent dans notre messagerie.', nom: 'OpenClaw', sert: 'un assistant dans vos messageries', gain: 'Installé à part et tenu à jour.', prix: DEVIS }] },
   { id: 'prospects', t: 'On laisse filer des prospects',
-    premier: { nom: 'Prospection automatisée', slug: 'prospection-automatisee', gain: "Jusqu'à 400 contacts qualifiés par mois, quatre séquences d'e-mails.", prix: PROSPECTION }, services: [
+    premier: { nom: 'Agence de prospection B2B', slug: 'prospection-automatisee', gain: "Jusqu'à 400 contacts qualifiés par mois, quatre séquences d'e-mails.", prix: PROSPECTION }, services: [
     { slug: 'sequences-de-suivi', dit: 'Les devis partent, personne ne relance.', nom: 'Relance automatique des devis', gain: 'Un message à date fixe, arrêté dès la réponse.', prix: DEVIS },
-    { slug: 'crm-scoring-routing', dit: 'Notre CRM est vide, faute de temps.', nom: 'Automatisation CRM', sert: 'le suivi de vos clients', gain: 'La fiche se crée seule. Livré chez Amploi.', prix: DEVIS },
+    { slug: 'crm-scoring-routing', dit: 'Notre CRM est vide, faute de temps.', nom: 'Intégration CRM', sert: 'le suivi de vos clients', gain: 'La fiche se crée seule. Livré chez Amploi.', prix: DEVIS },
     { slug: 'agent-qualification-leads', dit: 'Il faut tout lire pour trouver la bonne demande.', nom: "Qualification de leads par l'IA", sert: 'trier les demandes qui arrivent', gain: 'Chaque demande notée en une phrase.', prix: DEVIS },
     { slug: 'prospection-linkedin', dit: 'LinkedIn nous mange la matinée.', nom: 'Prospection LinkedIn', gain: 'Les messages sont prêts, vous les envoyez.', prix: PROSPECTION }] },
   { id: 'site', t: 'Notre site ne rapporte rien',
@@ -54,14 +54,14 @@ const PROBLEMES = [
     { slug: 'redaction-seo-contenu', dit: 'Notre blog est arrêté depuis deux ans.', nom: 'Rédaction SEO', gain: 'Des articles relus, signés et datés.', prix: VISIBILITE },
     { slug: 'audit-seo-technique', dit: 'Nos pages existent, Google les ignore.', nom: 'Audit SEO technique', gain: 'Un rapport lisible, des correctifs classés.', prix: VISIBILITE },
     { slug: 'publicite-en-ligne', dit: 'Il nous faut des demandes dès maintenant.', nom: 'Google Ads et Meta Ads', sert: 'annonces sur Google et Instagram', gain: 'Des campagnes reliées à votre CRM.', prix: ANNONCES },
-    { slug: 'ia-marketing', dit: "Le marketing, c'est moi, le dimanche soir.", nom: 'IA marketing', gain: 'Des agents préparent, vous validez.', prix: DEVIS }] },
+    { slug: 'ia-marketing', dit: "Le marketing, c'est moi, le dimanche soir.", nom: 'Agence IA marketing', gain: 'Des agents préparent, vous validez.', prix: DEVIS }] },
   { id: 'commencer', t: 'On ne sait pas par où commencer',
     premier: { nom: 'Audit IA gratuit', lien: '/audit-ia-pme', gain: 'Vos tâches classées, par écrit.', prix: GRATUIT }, services: [
     { slug: 'consultant-ia-claude', dit: "L'IA, d'accord, mais pour quoi faire chez nous ?", nom: 'Consultant IA indépendant', gain: 'État des lieux et feuille de route.', prix: CADRAGE },
-    { slug: 'integration-claude', dit: 'Chacun utilise Claude sur son compte personnel.', nom: 'Intégration de Claude', sert: "l'assistant IA de l'éditeur Anthropic", gain: "Une offre d'équipe, vos outils connectés, un référent formé.", prix: CADRAGE },
+    { slug: 'integration-claude', dit: 'Chacun utilise Claude sur son compte personnel.', nom: 'Intégration de Claude', sert: "l'assistant IA de l'éditeur Anthropic", gain: "Une offre d'équipe, vos outils connectés, un référent formé.", prix: DEVIS },
     { slug: 'licences-claude-team-enterprise', dit: 'Team ou Enterprise, quelle licence prendre ?', nom: 'Licences Claude', sert: "les abonnements d'équipe à Claude", gain: 'Vous les achetez chez Anthropic, nous réglons les accès.', prix: CADRAGE },
-    { slug: 'integration-chatgpt-openai', dit: "Toute l'équipe est déjà sur ChatGPT.", nom: 'ChatGPT en entreprise', sert: "l'assistant IA de l'éditeur OpenAI", gain: 'Des consignes communes, vos outils reliés.', prix: CADRAGE },
-    { slug: 'integration-mistral-ai', dit: 'Je préfère un modèle européen.', nom: 'Intégration Mistral AI', sert: "l'éditeur européen de modèles d'IA", gain: 'Contrat lu, modèle essayé sur vos documents.', prix: CADRAGE }],
+    { slug: 'integration-chatgpt-openai', dit: "Toute l'équipe est déjà sur ChatGPT.", nom: 'ChatGPT en entreprise', sert: "l'assistant IA de l'éditeur OpenAI", gain: 'Des consignes communes, vos outils reliés.', prix: DEVIS },
+    { slug: 'integration-mistral-ai', dit: 'Je préfère un modèle européen.', nom: 'Intégration Mistral AI', sert: "l'éditeur européen de modèles d'IA", gain: 'Contrat lu, modèle essayé sur vos documents.', prix: DEVIS }],
     plus: { dit: "Je veux que l'équipe sache s'en servir.", lien: ['Formations IA', '/formations'], gain: `${SESSION.hours} heures, huit personnes au plus.`, prix: FORMATION } }];
 
 const servis = new Map(LISTE.filter((p) => p.genre === 'services' && !p.noindex).map((p) => [p.url.slice('/services/'.length), p]));
@@ -110,7 +110,7 @@ export default {
       intro: "Exemple inventé : un fabricant de pergolas, cinq services reliés.",
       arrets: [
         { quand: 'Dimanche, 21 h', t: 'Une cliente cherche « pergola Libourne » et ouvre votre page.', par: 'SEO local' },
-        { quand: 'Dix minutes plus tard', t: 'Elle remplit le formulaire. Sa fiche se crée dans le CRM.', par: 'Automatisation CRM' },
+        { quand: 'Dix minutes plus tard', t: 'Elle remplit le formulaire. Sa fiche se crée dans le CRM.', par: 'Intégration CRM' },
         { quand: 'Dans la nuit', t: 'Un agent lit son message et prépare la réponse.', par: 'Agent IA' },
         { quand: 'Lundi, 8 h 30', t: 'Vous corrigez une phrase, puis vous envoyez.', par: 'Vous' },
         { quand: 'Mercredi', t: "Elle signe. Le devis devient une commande, sans ressaisie.", par: 'Automatisation' },

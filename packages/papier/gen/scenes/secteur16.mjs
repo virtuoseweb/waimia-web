@@ -1,6 +1,6 @@
 import { riche, nu } from '../../kit-v15/textes.mjs';
 import { ouvre as laOuverture, pose, cssOuverture } from './secteur16-ouverture.mjs'; import { choisit, choisitDans, lignesDe } from './secteur16-pieces.mjs'; import { cssMatiere } from './secteur16-css.mjs'; import { cssMains } from './rival-mains.mjs';
-import { onglet, cssLivre } from './secteur16-livre.mjs'; import { compte, lits, logiciel, editeurs, aCote, marche, cssPages } from './secteur16-pages.mjs'; import { casiers, laListe, message, etats, cssMois } from './secteur16-mois.mjs';
+import { onglet, cssLivre } from './secteur16-livre.mjs'; import { compte, lits, brouillons, logiciel, editeurs, aCote, marche, cssPages } from './secteur16-pages.mjs'; import { casiers, laListe, message, etats, cssMois } from './secteur16-mois.mjs';
 import { tableau, regles, secret, choix, engagement, lesFenetres, ordre, avant, cssTaches } from './secteur16-taches.mjs';
 import { coute, cssAutres } from './secteur16-autres.mjs';
 import { essai, laPage, apresEssai, questions, fin, scriptFin, cssFin } from './secteur16-fin.mjs';
@@ -8,7 +8,7 @@ export const ouvre = laOuverture;
 const bout = (rend, h = [120, 90]) => ({ fond: 'papier', h, rend }), garde = (nom, h) => bout((s) => `<!--gl:${nom}-->${JSON.stringify(s)}`, h);
 export const propres = {
   'compte-471': compte,
-  logiciel, 'logiciel-2': bout(aCote, [90, 90]),
+  'ia-cabinet': brouillons, 'ia-cabinet-2': bout(aCote, [90, 90]), logiciel, 'logiciel-2': bout(aCote, [90, 90]),
   'bloc:casiers': casiers, 'mois-2': garde('message', [360, 260]),
   'bloc:tableau': tableau, 'taches-2': bout(regles, [520, 330]),
   secret, 'secret-2': bout(ordre, [90, 90]), 'secret-3': bout(avant, [260, 230]),
@@ -36,7 +36,7 @@ export const finir = (S, { M, mod }) => {
   if (S['mois-2']) S['mois-2'] = message(JSON.parse(S['mois-2'].replace('<!--gl:message-->', '')), mois?.liste, mois?.message?.etats);
   if (S.secret) { const x = de('secret'); S.secret = S.secret.replace('<!--gl:choix-->', () => choix(x)).replace('<!--gl:fenetre-->', () => (q ? lesFenetres(q) : '')).replace('<!--gl:engagement-->', () => engagement(x)); }
   for (const k of Object.keys(S)) if (S[k].includes('<!--gl:registre-->')) S[k] = laPage(S[k], de('essai'));
-  for (const k of ['logiciel-2', 'marche-2', 'mois-2', 'taches-2', 'secret-2', 'secret-3', 'essai-2']) range(S, k);
+  for (const k of ['ia-cabinet-2', 'logiciel-2', 'marche-2', 'mois-2', 'taches-2', 'secret-2', 'secret-3', 'essai-2']) range(S, k);
   if (S['taches-3']) { const x = S['taches-3'], a = x.indexOf('<div class="mo-talon'), b = x.lastIndexOf('</section>'); S['taches-3'] = x.slice(a, b).replace(/^(<div class="mo-talon[^>]*)>/, '$1 id="taches-3">').trim(); range(S, 'taches-3'); }
   const so = [...(/<nav class="gl-so"[\s\S]*?<\/nav>/.exec(S.heros)?.[0] || '').matchAll(/<a href="#([^"]+)"><span>(.+?)<\/span><\/a>/g)];
   so.forEach(([, id, mot], i) => { const k = Object.keys(S).find((x) => S[x].includes(` id="${id}"`) && /^\s*(?:<!--[\s\S]*?-->\s*)*<section/.test(S[x])); if (!k || k === 'heros' || /<section[^>]* id="([^"]+)"/.exec(S[k])?.[1] !== id) return; S[k] = S[k].replace(/<section[^>]*>/, (x) => x + onglet(i, so.length, mot)); });

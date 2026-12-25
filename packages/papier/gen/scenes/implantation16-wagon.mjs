@@ -1,5 +1,5 @@
 import { teinte } from '../../kit-v15/teintes.mjs'; import { chat } from '../../kit-v15/scenes/chat.mjs';
-import { HEURE } from './implantation16-villes.mjs'; import { tasse, p } from './implantation16-gens.mjs'; import { route, pays } from './implantation16-voie.mjs';
+import { VUE } from './cas-client16-clients.mjs'; import { HEURE } from './implantation16-villes.mjs'; import { tasse, p } from './implantation16-gens.mjs'; import { route, pays } from './implantation16-voie.mjs';
 const svg = (vb, d, c = '', x = '') => `<svg${c ? ` class="${c}"` : ''} viewBox="${vb}"${x} aria-hidden="true" focusable="false">${d}</svg>`;
 const CADRES = [540, 1240, 860, 1560];
 export const fragment = (v, i, heure, niveau = 1, large = 0) => { const k = route(v)[(i + 2) % 3], W = large ? 1240 : 560, x = CADRES[(i + (i / 3 | 0)) % 4] - (large ? 200 : 0), y0 = large ? 150 : 60, h = 404 - y0;
@@ -12,7 +12,7 @@ const VUES = [[/desangles/, 'desangles'], [/carnets/, 'carnets-page'], [/brow-x/
 export function projets(s, u, { v }) {
   const nomme = (t) => { const i = t.indexOf(','); return i > 0 ? `<b>${u.passe(t.slice(0, i))}</b><span class="ip-hors">,</span> <span>${u.passe(t.slice(i + 1).trim())}</span>` : `<b>${u.passe(t)}</b>`; };
   const carte = (c, i) => { const h = /\]\(([^)]+)\)/.exec(c.lien)[1], img = VUES.find(([r]) => r.test(h))[1];
-    return `<li style="--i:${i}"><div class="iw" style="${HEURE.loin}"><div class="iw-trou">${svg('0 0 1300 420', v.siege ? '' : '<use href="#iw-lepays" x="-460"/>', 'ip-wg-p', ' preserveAspectRatio="xMidYMax slice"')}<img src="/_blob/local-${img}" alt="" width="1200" height="800" loading="lazy"></div><span class="iw-joint"></span></div><div class="ip-wt"><h3>${nomme(c.titre)}</h3><p>${u.passe(c.p)}</p><p>${u.passe(c.lien).replace(/<a ([^>]*)>([\s\S]*?)<\/a>/, '<a class="ip-ouvre" $1><span>$2</span></a>')}</p></div></li>`; };
+    return `<li style="--i:${i}"><div class="iw" style="${HEURE.loin}"><div class="iw-trou">${svg('0 0 1300 420', v.siege ? '' : '<use href="#iw-lepays" x="-460"/>', 'ip-wg-p', ' preserveAspectRatio="xMidYMax slice"')}<img src="/_blob/local-${img}" alt="${VUE[h.split('/').pop()] || ''}" width="1200" height="800" loading="lazy"></div><span class="iw-joint"></span></div><div class="ip-wt"><h3>${nomme(c.titre)}</h3><p>${u.passe(c.p)}</p><p>${u.passe(c.lien).replace(/<a ([^>]*)>([\s\S]*?)<\/a>/, '<a class="ip-ouvre" $1><span>$2</span></a>')}</p></div></li>`; };
   return `<section class="ip-p${s.commun ? ' ip-p-c' : ''}" id="${s.id}" aria-labelledby="t-${s.id}" style="${teinte('bleu', 'jour')}"><div class="ip-p-t"><h2 class="titre" id="t-${s.id}">${u.passe(s.h2)}</h2>${s.texte ? `<div class="prose">${u.paras(s.texte)}</div>` : ''}</div>
 <div class="ip-wg${s.raison && s.cartes.length === 3 ? ' ip-wg-r' : ''}"><ul class="ip-wag">${s.cartes.map(carte).join('')}</ul>${s.raison ? `<p class="ip-rai">${u.passe(s.raison)}</p>` : ''}</div>${s.passage ? `<div class="ip-voisin prose">${u.paras(s.passage)}</div>` : ''}${sieges()}</section>`;
 }

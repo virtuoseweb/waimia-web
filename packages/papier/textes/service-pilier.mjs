@@ -35,7 +35,7 @@ export default {
 
     { id: 'missions', fond: 'pâle', 
       h2: 'Douze missions pour un agent IA en entreprise',
-      intro: 'Commencez par la plus fréquente. Chatbot, standard et rendez-vous répondent en direct ; les autres missions préparent.',
+      intro: 'Commencez par la plus fréquente. Chatbot, standard et rendez-vous répondent en direct ; les autres missions préparent. Voyez aussi des exemples d’[agent IA en entreprise](/blog/agent-ia-entreprise-exemples).',
       table: { legende: 'Un agent par mission', tetes: ['Mission', "Ce que fait l'agent", 'Interventions humaines'], lignes: [
         ['[Chatbot de service client](/services/agent-support-client)', "Répond\u2060 d'après vos documents\u2060, crée le ticket", 'Reprend les cas non prévus'],
         ['[Qualification de leads](/services/agent-qualification-leads)', 'Trouve le bon commercial\u2060, lui résume la demande\u2060', 'Rappelle le prospect'],

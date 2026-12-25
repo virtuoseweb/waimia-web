@@ -66,6 +66,7 @@ export const PLAN = {
   },
   secteur: {
     reponse: (s) => [{ entiere: 1, id: s.id, bloc: 'direct', titre: s.h2, texte: s.reponse, faits: [] }, { entiere: 1, id: 'compte-471', bloc: 'partie', h2: s.attente.h3, corps: [{ p: s.attente.p }, { p: s.suite }] }],
+    'ia-cabinet': (s) => [P(s.reponse, s.texte, s.entreprise), H3(s.brouillons.h3), L(s.brouillons.l), aparte(s.retirer.h3, s.retirer.p.join('\n\n'))],
     logiciel: (s) => [P(s.texte), H3(s.reste.h3), L(s.reste.l), aparte(s.facture.h3, s.facture.p)],
     marche: (s) => [P(`**${s.etiquette}**`), bloc('depliant', { a: { t: s.cas[0].nom, corps: s.cas[0].p }, b: { t: s.cas[1].nom, corps: s.cas[1].p } }), P(s.chute)],
     mois: (s) => [P(s.intro), bloc('casiers', gesteDe(s.geste)), aparte(s.message.h3, `**${s.message.etiquette}**\n\n${s.message.p}\n\n${s.message.note}`)],

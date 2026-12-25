@@ -55,7 +55,7 @@ export default {
       legende: `**${M(metiers)} articles partent d'un métier précis.** Chacun donne cinq consignes à copier. La page du secteur est à côté, quand elle existe.`,
       tetes: ['Métier', "Ce que l'article traite", 'Lecture', 'Le secteur'],
       absent: { h3: "Votre métier n'y est pas ?", p: "Il a peut-être déjà [sa page parmi les métiers](/secteurs). Sinon, partez de la tâche, elle se ressemble de l'un à l'autre :",
-        portes: [['relancer un devis', '/blog/automatiser-relance-devis-n8n'], ['saisir les factures', '/ressources/guides/automatisation-comptable'], ['trier les e-mails', '/blog/trier-emails-entrant-claude-n8n']] } },
+        portes: [['relancer un devis', '/blog/automatiser-relance-devis-n8n'], ['déléguer la saisie comptable', '/ressources/guides/automatisation-comptable'], ['trier les e-mails', '/blog/trier-emails-entrant-claude-n8n']] } },
 
     { id: 'genres', fond: 'papier',
       h2: "Un blog d'intelligence artificielle, quatre sortes d'articles",

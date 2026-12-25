@@ -6,8 +6,8 @@ const e = euros, ht = (n) => `${e(n)} HT`, [MIEUX, SYSTEME] = ['standard', 'syst
 const ANNEE = [0, CADRAGE, PREMIER, -CADRAGE, 12 * FORFAITS[0]], AN = ht(ANNEE.reduce((a, b) => a + b)), COMPRIS = Object.values(HEBERGEMENT).reduce((a, b) => a + b);
 
 export default {
-  page: { modele: 'tarifs', route: '/tarifs', requete: 'tarif agence ia', title: `Tarif agence IA : audit gratuit, sprint de ${SCOPING_SPRINT_HOURS} h à ${ht(CADRAGE)}`,
-    description: `Audit IA gratuit de ${MIN} min, sprint de cadrage à ${ht(CADRAGE)}, pilote dès ${ht(PREMIER)}, maintenance dès ${ht(FORFAITS[0])}/mois. Devis ferme après l'audit.` },
+  page: { modele: 'tarifs', route: '/tarifs', requete: 'tarif agence ia', title: `Tarif agence IA : audit gratuit, projet dès ${ht(PREMIER)}`,
+    description: `Audit IA gratuit de ${MIN} min, premier système dès ${ht(PREMIER)}, cadrage facultatif à ${ht(CADRAGE)}, suivi dès ${ht(FORFAITS[0])} par mois. Le devis ferme suit l'audit.` },
 
   sections: [
     { id: 'heros', fond: 'bleu, jour', 
@@ -90,7 +90,7 @@ export default {
       table: { legende: 'Hors taxes', tetes: ['Vous voulez', 'Prix HT', 'Bon à savoir'], lignes: [
         ['[Formations IA](/formations)', FORMATIONS.map(({ price, hours }) => `${e(price)} les ${hours} heures`).join(', '), 'Par session de 8 personnes au plus, via Akigora, certifié Qualiopi'],
         ['[Un agent vocal IA](/services/agent-vocal-ia)', `Dès ${e(PREMIER)}`, 'Sur devis'],
-        ['Une application mobile', `Dès ${e(WEB.app.mobile)}`, 'Sur devis'],
+        ['[Une application mobile](/services/application-mobile)', `Dès ${e(WEB.app.mobile)}`, 'Sur devis'],
         ['Être trouvé sur Google et par les IA', `Dès ${e(WEB.pack.visibilite)} par mois`, 'Engagement de 3 mois'],
         ['Des annonces sur Google et Meta', `Dès ${e(WEB.ads.essentiel)} par mois`, "Le budget des annonces s'ajoute"],
         ['Une prospection automatisée', `${e(WEB.option.prospection)} par mois`, `Essai gratuit sur ${SALES_SYSTEM_TRIAL_LEADS} contacts, engagement de 3 mois`],
@@ -101,7 +101,7 @@ export default {
       h2: 'Le devis ne grimpe pas sans votre accord',
       qui: 'Celui qui chiffre est celui qui construit : Simon Beros, ingénieur en systèmes IA.',
       questions: [
-        { q: 'Combien coûte une agence IA pour une PME ?', r: [`Dès ${ht(PREMIER)} chez Waimia. Ailleurs, les prix d'entrée publiés vont de 200 € HT par mois (une automatisation) à 3 000 € HT (un audit) : [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme).`] },
+        { q: 'Combien coûte une agence IA pour une PME ?', r: [`Dès ${ht(PREMIER)} chez Waimia. Ailleurs, les prix d'entrée publiés vont de 200 € HT par mois (une automatisation) à 3 000 € HT (un audit) : [choisir une agence IA](/ressources/guides/choisir-agence-ia-pme). Pour une application entière, comparez le [prix d'un logiciel sur mesure](/blog/combien-coute-logiciel-metier-sur-mesure) chez trois prestataires.`] },
         { q: 'Le devis peut-il grimper en route ?', r: ['Pas sans vous : une demande non prévue passe par un nouveau devis.'] },
         { q: 'Quand faut-il payer ?', r: [`La moitié à la commande, l'autre moitié à la livraison. Si vous arrêtez en route, vous ne devez que la première. Les ${e(CADRAGE)} d'un cadrage s'en déduisent en entier ([conditions de vente](/cgv)).`] },
         { q: "Et si nous en restons à l'audit ?", r: ["Vous ne devez rien, et la cartographie reste à vous."] },
