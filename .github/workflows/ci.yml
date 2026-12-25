@@ -102,6 +102,11 @@ jobs:
       - name: Test · lettre et outils gratuits (faux Resend, faux MailerLite)
         run: node --test scripts/tests/lettre.test.mjs scripts/tests/lead-tools.test.mjs
 
+      # Nouveau design : de vrais contenus montés par packages/papier, leurs formulaires remplis dans jsdom
+      # et envoyés aux vraies routes. Un envoi joué, comme dans les maquettes, ne passe pas.
+      - name: Test · formulaires du nouveau design (faux Resend, faux MailerLite)
+        run: node --test scripts/tests/papier-formulaires.test.mjs
+
       # H2 (Q24, Q25) : prix = heures × taux horaire, sprint jamais additionné.
       - name: Test · estimateur sur mesure
         run: npx tsx --test scripts/tests/custom-estimate.test.mjs

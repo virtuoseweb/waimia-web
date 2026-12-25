@@ -20,6 +20,8 @@ export interface Site {
   computeReadingTime(texte: string): number;
   illustrations: unknown[];
   sharp: unknown;
+  /** Le site écrit-il une fois, trois jours après l'envoi d'une ressource ? Sinon la page ne le promet pas. */
+  relance?: boolean;
 }
 
 export interface Papier {

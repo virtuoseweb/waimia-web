@@ -21,6 +21,7 @@ const TARGETS = [
   { dir: 'src/components', extensions: new Set(['.astro']), ignoreComments: true },
   { dir: 'src/pages', extensions: new Set(['.astro']), ignoreComments: true },
   { dir: 'src/layouts', extensions: new Set(['.astro']), ignoreComments: true },
+  { dir: 'packages/papier', extensions: new Set(['.mjs', '.json']), ignoreComments: true },
 ];
 
 function walk(dir, extensions, files = []) {

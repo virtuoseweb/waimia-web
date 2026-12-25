@@ -5,12 +5,10 @@
 // Code 1 si une page ne se monte pas, si une phrase du contenu manque, si une image, une ancre ou un titre ne va pas. Demande Node 22.15 ou plus récent.
 import fs from 'node:fs';
 import path from 'node:path';
-import { createRequire } from 'node:module';
 import { pathToFileURL } from 'node:url';
 
-const ICI = import.meta.dirname, SITE = path.resolve(ICI, '../..'), AVEC_PAGE = process.argv.includes('--page');
+const ICI = import.meta.dirname, AVEC_PAGE = process.argv.includes('--page');
 const motif = new RegExp(process.argv.slice(2).find((a) => !a.startsWith('--')) || '.');
-const duSite = (f) => import(pathToFileURL(path.join(SITE, f)).href);
 
 // Ce qu'une page ne reprend pas, parce que le modèle l'écrit lui-même ou le garde pour la tête
 const PAR_LE_MODELE = new Set(['suite', 'cartes', 'ressource', 'cloture']);
@@ -63,18 +61,10 @@ function defauts({ sections }, { css, corps, script }) {
 }
 
 const debut = Date.now();
-const I = await import('./bin/importe.mjs').catch((e) => { console.error(/registerHooks/.test(e.message) ? `Node ${process.version} : il faut la version 22.15 ou plus récente.` : e); process.exit(2); });
-const { ouvre, COLLECTIONS } = await import('./site.mjs');
-const { computeReadingTime } = await duSite('src/lib/seo/reading-time.ts');
-const papier = await ouvre({
-  SITE, contenus: I.contenus, CODE: I.CODE, aimant: I.aimant, computeReadingTime,
-  illustrations: JSON.parse(fs.readFileSync(path.join(SITE, 'src/data/illustrations.json'), 'utf8')).illustrations,
-  sharp: createRequire(createRequire(path.join(SITE, 'package.json')).resolve('astro/package.json'))('sharp'),
-});
-const { MODELES } = await import('./rend.mjs'); // après ouvre() : les modèles rangent la liste des pages à leur chargement
+const { papier, contenus, SITE, COLLECTIONS, MODELES } = await import('./hors-build.mjs').catch((e) => { console.error(e.message); process.exit(2); });
 
 const compte = { montees: 0, attente: 0, seules: 0, 'non servies': 0 }; let faux = 0;
-for (const collection of COLLECTIONS) for (const { id } of I.contenus(collection)) {
+for (const collection of COLLECTIONS) for (const { id } of contenus(collection)) {
   const cle = `${collection}/${id}`; if (!motif.test(cle)) continue;
   try {
     const M = await papier.importe(collection, id);

@@ -26,6 +26,7 @@ import { listFormations } from './formations';
 import * as dessinsDeTete from './hero-illustrations';
 import { HREFLANG } from './i18n';
 import * as appel from './quick-call';
+import { relanceEnabled } from './relance';
 import * as references from './resolve-section-refs';
 import * as casDesMetiers from './sector-cases';
 import * as dates from './seo/lastmod.mjs';
@@ -81,6 +82,7 @@ async function prepare(): Promise<Papier> {
     computeReadingTime,
     illustrations: dessins.illustrations,
     sharp: depuisAstro('sharp'),
+    relance: relanceEnabled(),
   });
 }
 

@@ -214,8 +214,9 @@ for (const [fichier, variantes] of Object.entries(CONTACTS)) {
   for (const v of variantes) formulairesContact.push({ nom: `${fichier} (${v.lang})`, lang: v.lang, html: await rendre(de, v.props) });
 }
 
-/** Fichiers de src/ (hors routes) qui appellent ce point d'API : un nouveau venu doit entrer dans ces tests. */
-const appelants = (chemin) => readdirSync(join(ROOT, 'src'), { recursive: true }).filter((f) => /\.(astro|tsx?)$/.test(f) && !f.startsWith('pages/api/') && new RegExp(`['"]${chemin}['"]`).test(readFileSync(join(ROOT, 'src', f), 'utf8'))).sort();
+/** Fichiers de src/ (hors routes) qui appellent ce point d'API : un nouveau venu doit entrer dans ces tests.
+ *  Les pages du nouveau design ont les leurs : papier-formulaires.test.mjs. */
+const appelants = (chemin) => readdirSync(join(ROOT, 'src'), { recursive: true }).filter((f) => /\.(astro|tsx?)$/.test(f) && !f.startsWith('pages/api/') && f !== 'scripts/papier-formulaires.ts' && new RegExp(`['"]${chemin}['"]`).test(readFileSync(join(ROOT, 'src', f), 'utf8'))).sort();
 
 test('tout formulaire qui appelle /api/contact porte la case : facultative, décochée, étiquette liée, clavier', () => {
   assert.deepEqual(appelants('/api/contact'), Object.keys(CONTACTS).sort());

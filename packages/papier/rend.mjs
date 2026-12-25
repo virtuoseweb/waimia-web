@@ -8,6 +8,7 @@ import { remettre } from './kit-v15/compteurs.mjs';
 import LISTE, { ferme } from './donnees/catalogue.mjs';
 import CADRES from './donnees/cadrages.mjs';
 import { monte } from './kit-v15/moteur.mjs';
+import { lire } from './kit-v15/textes.mjs';
 import { ouverturePapier } from './kit-v15/scenes/papiers.mjs';
 import { PAGES } from './gen/scenes/plans15.mjs';
 import { remplacer7 } from './gen/scenes/nav7-monter.mjs';
@@ -28,6 +29,7 @@ import * as actualite from './gen/scenes/actualite15-modele.mjs';
 import { importe as lisArticle, texteDe as texteArticle } from './gen/scenes/billet-importe.mjs';
 import { texteDe as texteGuide } from './gen/scenes/guide-importe.mjs';
 import { FORMES_SITE, COTES_SITE, cssSite } from './gen/scenes/importe-formes.mjs';
+import { branche, demande } from './formulaires.mjs';
 
 ferme('rend.mjs');
 
@@ -100,28 +102,46 @@ async function article(modele, { page: p, sections }, donnees) {
   return { page: compose({ titre: y.titre, sections: y.sections, css: y.css, script: y.script, classe }), voir: [...voir, ...y.voir] };
 }
 
+// une page de campagne finit par la demande elle-même : deux champs, et ce qu'on a choisi plus haut. Ses mots sont ceux de la maquette, son bouton celui de la page ; ces pages font choisir une tâche ou un défaut, le feuillet dit donc « point de départ »
+const DEMANDE = (await lire('landing')).sections.find((s) => s.id === 'formulaire');
+const finirParLaDemande = (sections) => {
+  const C = sections.at(-1); if (C.bloc !== 'cloture' || !C.boutons?.length) return;
+  const [mail, entreprise] = DEMANDE.champs;
+  C.formulaire = { tache: { titre: 'Votre point de départ', choisie: 'Il part avec votre demande.', aucune: 'Pas encore choisi. Nous le chercherons ensemble.' }, bouton: C.boutons[0][0], mention: DEMANDE.mention, donnees: DEMANDE.donnees,
+    champs: [['email', mail.libelle, 'email', 'email', 1, mail.exemple], ['entreprise', entreprise.libelle, 'text', 'organization', 0]] };
+  C.etats = DEMANDE.etats;
+};
+
 function scene(modele, M) {
   const S = SCENES[modele], F = PAGES[modele] || {};
   M.page.theme ||= CATALOGUE.get(M.page.route)?.theme || '';
   if (F.teinte) M.page.teinte ??= F.teinte;
   // une page de campagne n'a ni menu ni pages voisines : un logo et un bouton. Il reprend celui de l'ouverture s'il tient à côté du logo sur un téléphone
   if (F.lp) { const b = M.sections[0].boutons?.[0]?.[0] || ''; M.page.lp ??= b && b.length <= 25 ? b : F.lp; }
+  if (modele === 'landing') finirParLaDemande(M.sections);
   S.prepare?.(M);
   const y = monte(M, { ouvre: S.ouvre || ouvertureCommune, ...(S.propres ? { propres: S.propres } : {}), ...(S.place ? { place: S.place } : {}), photo: PHOTO, avatar: AVATAR });
   S.finir?.(y.sections, { M, mod: M });
   return { page: compose({ titre: M.page.title, sections: y.sections, css: y.css + (S.css || '') + (S.cssSite || ''), script: [...y.script, ...[S.script || []].flat()] }), voir: y.aVoir };
 }
 
-// une page à la fois : les identifiants d'une page se comptent dans des variables communes, que remettre() ramène à zéro
+// slugDe : la ressource que demande un formulaire. Sur la page d'un outil, l'outil ; dans un article, celle du milieu ; sinon celle de sa section
+const slugDe = ({ page, sections }) => (id) => (id === 'f-ressource' && page.ressource)
+  || sections.find((s) => s.bloc === 'ressource' && s.slug && `f-${s.id}` === id)?.slug || page.slug;
+
+// une page à la fois : les identifiants d'une page se comptent dans des variables communes, que remettre() ramène à zéro.
+// ressources : { slug: { bouton, fichier } }, ce que le site envoie par e-mail ; relance : le site écrit-il trois jours plus tard ?
 let file = Promise.resolve();
-export function rend(nom, contenu, donnees) {
+export function rend(nom, contenu, donnees, { ressources = {}, relance = false } = {}) {
   if (!MODELES.includes(nom)) return Promise.reject(new Error(`modèle inconnu : ${nom}`));
   const modele = ALIAS[nom] || nom;
   const suite = file.then(async () => {
     remettre();
     const { route, title } = contenu.page, { page, voir } = ARTICLES[modele] ? await article(modele, contenu, donnees) : scene(modele, structuredClone({ page: contenu.page, sections: contenu.sections }));
     if (!page.titre) throw new Error(`${route} : page sans titre (${title})`);
-    return { ...enPage(navigation(page, route)), aVoir: [...(contenu.aVoir || []), ...voir] };
+    const assemblee = navigation(page, route);
+    if (ARTICLES[modele]) assemblee.corps = demande(assemblee.corps, { slug: contenu.page.ressource, ressources });
+    return { ...enPage(branche(assemblee, { slugDe: slugDe(contenu), ressources, relance })), aVoir: [...(contenu.aVoir || []), ...voir] };
   });
   file = suite.catch(() => {});
   return suite;

@@ -69,12 +69,22 @@ const CORS_HEADERS = {
   "Access-Control-Allow-Headers": "Content-Type",
 } as const;
 
+/** Une saisie vide vaut « absent » : un formulaire envoyé sans JavaScript poste aussi ses champs vides. */
+const facultatif = <T extends z.ZodTypeAny>(champ: T) =>
+  z.preprocess((v) => (typeof v === "string" && v.trim() === "" ? undefined : v), champ.optional());
+
 const ContactSchema = z.object({
   email: z.string().email(),
-  name: z.string().min(1).max(100),
-  brief: z.string().min(1).max(5000),
-  /** Téléphone obligatoire : sert à rappeler le prospect (9 à 15 chiffres, cf lib/phone.ts). */
-  phone: z.string().trim().max(30).refine(isValidPhone),
+  /**
+   * Seul l'e-mail est obligatoire ici. L'ancien formulaire demande encore le nom, le téléphone et le
+   * message (`required` dans la page) ; ceux du nouveau design n'ont que l'e-mail et l'entreprise.
+   */
+  name: facultatif(z.string().trim().max(100)),
+  brief: facultatif(z.string().max(5000)),
+  /** Téléphone : s'il est donné, 9 à 15 chiffres (cf lib/phone.ts). */
+  phone: facultatif(z.string().trim().max(30).refine(isValidPhone)),
+  /** Ce que la personne a choisi sur une page de campagne : une tâche, un défaut à régler. */
+  tache: facultatif(z.string().trim().max(200)),
   company: z.string().max(100).optional(),
   role: z.string().max(100).optional(),
   /** Objet choisi dans le formulaire (audit, projet, formation, autre). */
@@ -135,7 +145,7 @@ const handle = async (request: Request): Promise<Response> => {
       { status: 400, headers: CORS_HEADERS },
     );
   }
-  const { email, lang, name, brief, phone, company, role, subject, besoin, budget, newsletter, offer, intent, source } = parsed.data;
+  const { email, lang, name, brief, phone, tache, company, role, subject, besoin, budget, newsletter, offer, intent, source } = parsed.data;
   const optIn = Boolean(newsletter);
   const page = refererPath(request);
   const details = [
@@ -144,8 +154,9 @@ const handle = async (request: Request): Promise<Response> => {
     ...(budget ? [{ label: "Budget", value: libelleBudget(budget) ?? budget }] : []),
     ...(offer ? [{ label: "Offre (URL)", value: offer }] : []),
     ...(intent ? [{ label: "Intention (URL)", value: intent }] : []),
+    ...(tache ? [{ label: "Point de départ choisi", value: tache, emphasis: true }] : []),
     ...(name ? [{ label: "Nom", value: name }] : []),
-    { label: "Téléphone", value: phone, emphasis: true },
+    ...(phone ? [{ label: "Téléphone", value: phone, emphasis: true }] : []),
     { label: "Lettre mensuelle", value: optIn ? "inscription demandée" : "non (ne pas ajouter à une liste)" },
     ...leadSourceRows(source, page),
   ];
@@ -185,8 +196,8 @@ const handle = async (request: Request): Promise<Response> => {
     try {
       await sendEmail({
         to: email,
-        subject: "Votre message est arrivé · Waimia",
-        html: ContactConfirmation({ firstName, brief }),
+        subject: `${brief ? "Votre message est arrivé" : "Votre demande est arrivée"} · Waimia`,
+        html: ContactConfirmation({ firstName, brief, tache }),
         tags: [{ name: "event", value: "contact_submitted" }],
         replyTo: EMAIL_INTERNAL_TO,
       });

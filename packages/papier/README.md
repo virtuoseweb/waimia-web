@@ -21,6 +21,8 @@ node bin/importe.mjs services site-web-ia    # écrit le texte converti d'un con
 | `bin/` | le convertisseur de contenu, la liste des pages, la lecture des affiches |
 | `site.mjs` | la porte entre le site et le paquet : `ouvre()`, puis `page(collection, slug)` |
 | `rend.mjs` | une page prête pour le site : images servies, liens relatifs, `<main>`, menu et pied communs |
+| `formulaires.mjs` | où part chaque formulaire d'une page montée, et ses champs de garde |
+| `hors-build.mjs` | le même générateur ouvert sans construire le site, pour `essai.mjs` et les tests |
 | `images.json` | l'image du site derrière chaque adresse de maquette ; les captures ajoutées pour ce design sont dans `public/images/papier/` |
 
 Les affiches viennent de `scripts/illustrations/svg/` : modifier un dessin change les empreintes.
@@ -52,10 +54,25 @@ const { page, jsonLd } = await pagePapier('secteurs', slug);
 
 Tout le reste du texte doit se lire sur la page : `essai.mjs` le contrôle phrase par phrase.
 
+## Les formulaires
+
+Dans les maquettes, un envoi est joué. Sur le site, `formulaires.mjs` donne à chaque `<form>` sa route, le piège à robots, l'heure d'arrivée et ce que la route attend ; un formulaire qu'il ne connaît pas, ou un envoi encore joué, arrête la construction.
+
+| Formulaire | Route |
+| --- | --- |
+| la lettre du pied, sur toutes les pages sauf les pages de campagne | `/api/newsletter` |
+| la ressource au milieu d'un article, sur la page d'un outil ou d'un service | `/api/lead-magnet` |
+| la demande au bas d'une page de campagne, avec ce qu'on y a choisi | `/api/contact` |
+
+- `src/scripts/papier-formulaires.ts` les envoie et affiche la réponse du serveur. Sans JavaScript, le navigateur les envoie lui-même.
+- La phrase et la case sur la relance à trois jours ne paraissent que si `RELANCE_SECRET` est posé.
+- `src/components/seo/Provenance.astro` dit d'où vient la demande. Chaque page se charge en entier : on connaît la page précédente et la campagne, plus la page d'arrivée ni le parcours.
+- `scripts/tests/papier-formulaires.test.mjs` monte de vraies pages, remplit leurs formulaires et les envoie aux vraies routes.
+
 ## Ce qui manque avant la mise en ligne
 
-- Les formulaires (contact, ressource, lettre) ne partent pas encore vers `/api/`.
+- Les formulaires des pages uniques (contact, diagnostic, lettre des articles, ressources) se branchent avec leur page.
 - La police Schibsted Grotesk n'est pas dans `public/fonts/`.
 - `/secteurs` et `/modeles-ia` n'existent pas encore, et le menu y renvoie.
 - Six pages n'ont pas de modèle général : audit, conformité IA, diagnostic, page auteur, index des formations, index des landings. Deux calculateurs attendent le leur.
-- Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante ; `site.mjs`, `rend.mjs`, `essai.mjs` et `rendre.mjs` se modifient ici.
+- Les modules viennent d'une copie sans commentaires. Tant que les pages évoluent dans les maquettes, une correction faite ici serait perdue à la copie suivante ; `site.mjs`, `rend.mjs`, `formulaires.mjs`, `hors-build.mjs`, `essai.mjs` et `rendre.mjs` se modifient ici.

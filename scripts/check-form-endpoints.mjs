@@ -18,6 +18,11 @@
  *
  * Verification : pour chaque slug unique, cherche src/pages/api/<slug>.ts, .js ou .mjs.
  *
+ * Site construit (dist/client, s'il existe) : les pages du nouveau design sont montées par
+ * packages/papier, leurs formulaires ne se lisent donc pas dans src/. Chaque <form> servi doit poster
+ * vers une route qui existe, avec ses champs de garde (`website`, `_t`), ou dire qu'il n'envoie rien
+ * (data-form-local).
+ *
  * Exit : 1 si >= 1 violation (endpoint manquant) . 0 si PASS . 2 si 0 fichier scanne.
  */
 import { readdirSync, readFileSync, existsSync } from 'node:fs';
@@ -112,6 +117,35 @@ if (violations.length > 0) {
   );
   process.exit(1);
 }
+
+// Le site construit : ce que chaque page sert vraiment.
+const DIST = join(ROOT, 'dist', 'client');
+const servis = existsSync(DIST) ? readdirSync(DIST, { recursive: true }).filter((f) => f.endsWith('.html')).sort() : [];
+const routeExiste = (slug) => ['ts', 'js', 'mjs'].some((e) => existsSync(join(API_DIR, `${slug}.${e}`)));
+const defauts = new Map();
+let formulaires = 0;
+for (const f of servis) {
+  for (const [, attributs, dedans] of readFileSync(join(DIST, f), 'utf8').matchAll(/<form\b([^>]*)>([\s\S]*?)<\/form>/g)) {
+    formulaires++;
+    if (/\sdata-form-local\b/.test(attributs)) continue;
+    const slug = /\saction="\/api\/([a-z0-9-]+)"/.exec(attributs)?.[1];
+    const manque = [
+      !slug ? 'aucune route /api/ dans action' : !routeExiste(slug) && `route /api/${slug} absente`,
+      !/\smethod="post"/i.test(attributs) && 'method="post" absent : les champs partiraient dans l\'adresse',
+      ...['website', '_t'].map((n) => !dedans.includes(`name="${n}"`) && `champ de garde « ${n} » absent`),
+    ].filter(Boolean);
+    if (manque.length) {
+      const cle = `${/\sclass="([^"]*)"/.exec(attributs)?.[1] || '(sans classe)'} : ${manque.join(', ')}`;
+      defauts.set(cle, [...(defauts.get(cle) || []), f]);
+    }
+  }
+}
+if (defauts.size > 0) {
+  console.error(`\nGate FAIL : ${defauts.size} formulaire(s) du site construit n'envoie(nt) pas comme il faut.\n`);
+  for (const [cle, pages] of defauts) console.error(`  ${cle}\n    <- ${pages.slice(0, 5).join(', ')}${pages.length > 5 ? ` et ${pages.length - 5} autres` : ''}`);
+  process.exit(1);
+}
+console.log(servis.length ? `Site construit : ${formulaires} formulaires sur ${servis.length} pages, tous reliés à une route.` : 'Site non construit : seules les sources sont contrôlées.');
 
 const endpointList = [...slugRefs.keys()].sort().join(', ');
 console.log(

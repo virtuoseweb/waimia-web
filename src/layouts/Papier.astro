@@ -7,6 +7,7 @@ import type { PagePapier } from '@waimia/papier';
 import Analytics from '@vercel/analytics/astro';
 import Tete from '../components/seo/Tete.astro';
 import CookiesBanner from '../components/ui/organisms/CookiesBanner.astro';
+import Provenance from '../components/seo/Provenance.astro';
 import { teteDe, type TeteProps } from '../lib/seo/tete';
 import { HREFLANG } from '../lib/i18n';
 
@@ -20,6 +21,9 @@ const onVercel = Boolean(process.env.VERCEL);
 const police = `@font-face{font-family:'Schibsted Grotesk';src:url(/fonts/schibsted-grotesk.woff2) format('woff2');font-weight:400 900;font-style:normal;font-display:swap}`;
 // Le bandeau lit les variables de global.css : elles sont données ici, aux couleurs du nouveau design.
 const bandeau = `#cookies-banner{--paper:#FDFDFB;--paper-2:#FDFDFB;--ink:#0B194F;--ink-2:#3A4877;--hairline:#A9B6E0;--hairline-strong:#3B64BC;--space-2:8px;--space-3:12px;--space-4:18px;--text-small:15px;--leading-body:1.45;--leading-relaxed:1.55;--font-mono:inherit;--tracking-mono:0;--radius-xs:6px;--dur-fast:.16s;--fw-medium:650;font-family:'Schibsted Grotesk',sans-serif}#cookies-banner .wrap{margin-inline:auto;max-width:1440px;padding-inline:clamp(20px,4.45vw,64px);box-sizing:border-box}#cookies-banner .cb-btn{text-transform:none;min-height:44px}`;
+// Le piège des formulaires sort de l'écran (jamais display:none : certains robots l'ignorent alors), et la phrase
+// qui suit un envoi prend la place du formulaire.
+const formulaires = '.fg-trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}.fo-dit{grid-column:1/-1;order:9;font-weight:700;color:var(--t)}.fo-dit:empty{display:none}.fo-dit:focus{outline:none}.formulaire[data-etat=envoyee]>:not(.fo-dit){display:none}.formulaire button.btn{font-family:inherit;border:0;appearance:none;cursor:pointer}.formulaire [aria-disabled=true]{opacity:.7}.oe .champ+.champ{margin-top:12px}.champ [aria-invalid=true]{border-width:4px}';
 const fondu = '@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}';
 ---
 <!doctype html>
@@ -28,12 +32,16 @@ const fondu = '@media (prefers-reduced-motion:no-preference){@view-transition{na
     <Tete tete={tete}>
       <link slot="polices" rel="preload" as="font" type="font/woff2" href="/fonts/schibsted-grotesk.woff2" crossorigin />
     </Tete>
-    <style is:inline set:html={`${police}${fondu}${page.css}\n${bandeau}`}></style>
+    <style is:inline set:html={`${police}${fondu}${page.css}\n${bandeau}${formulaires}`}></style>
   </head>
   <body>
     <Fragment set:html={page.corps} />
     <CookiesBanner lang={tete.lang} />
+    <Provenance />
     <script is:inline set:html={`(()=>{${page.script}\n})()`}></script>
+    <script>
+      import '../scripts/papier-formulaires';
+    </script>
     {onVercel && <Analytics />}
   </body>
 </html>

@@ -1,0 +1,115 @@
+---
+// Provenance des demandes (src/lib/lead-source.ts) : page d'arrivée, source d'entrée, page précédente
+// et parcours de la visite, tenus EN MÉMOIRE (ni cookie ni stockage). Les formulaires lisent
+// window.wmLeadSource() au moment de l'envoi ; l'embed Cal la reçoit à son affichage (politique de
+// confidentialité v1.1). Le même script compte les clics d'appel à l'action et la lecture dans Umami.
+//
+// Partagé par layouts/Base.astro et layouts/Papier.astro. Avec Base, ClientRouter garde la page en vie :
+// toute la visite est connue. Avec Papier, chaque page se charge en entier : on connaît la page précédente
+// et la campagne (utm_*), que les liens emportent ; plus la page d'arrivée ni le parcours.
+---
+<script is:inline>
+      (() => {
+        if (typeof window === 'undefined' || window.wmLeadSource) return;
+        const state = { landing: location.pathname, entry: 'direct', prev: '', current: location.pathname, path: [location.pathname] };
+        try {
+          if (document.referrer) {
+            const u = new URL(document.referrer);
+            // Page chargée en entier depuis une autre page du site : la page d'arrivée n'est plus connue.
+            if (u.origin === location.origin) { state.entry = 'interne'; state.prev = u.pathname; state.landing = ''; }
+            else state.entry = u.hostname.replace(/^www\./, '');
+          }
+        } catch (_) { /* référent illisible : on garde « direct » */ }
+        // UTM de l'URL d'arrivée : première attribution conservée (le script ne tourne qu'une fois,
+        // la navigation Astro garde cet état). Chaîne simple de 80 caractères au plus, jamais interprétée.
+        try {
+          const q = new URLSearchParams(location.search);
+          ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach((k) => {
+            const v = (q.get(k) || '').trim().slice(0, 80);
+            if (/^[A-Za-z0-9][A-Za-z0-9 _.\-+]*$/.test(v)) state[k] = v;
+          });
+        } catch (_) { /* paramètres illisibles : on les ignore */ }
+        // Sans ClientRouter, la page suivante se charge en entier : les paramètres de campagne la suivent
+        // dans l'adresse du lien, au moment du clic. Rien n'est écrit sur l'appareil.
+        if (!document.querySelector('meta[name="astro-view-transitions-enabled"]')) {
+          document.addEventListener('click', (e) => {
+            const a = state.utm_source && e.target instanceof Element ? e.target.closest('a[href]') : null;
+            if (!a) return;
+            try {
+              const u = new URL(a.href);
+              if (u.origin !== location.origin || u.pathname === location.pathname || u.searchParams.has('utm_source')) return;
+              ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach((k) => { if (state[k]) u.searchParams.set(k, state[k]); });
+              a.href = u.href;
+            } catch (_) { /* adresse illisible : le lien part tel quel */ }
+          }, true);
+        }
+        document.addEventListener('astro:after-swap', () => {
+          if (location.pathname === state.current) return;
+          state.prev = state.current;
+          state.current = location.pathname;
+          // Parcours de la visite, dans l'ordre : 20 pages au plus (les plus récentes).
+          state.path.push(location.pathname);
+          if (state.path.length > 20) state.path.shift();
+        });
+        // Conversion vers Vercel Web Analytics (événement personnalisé, plan Pro) et Umami : page et canal
+        // UTM seulement, aucune donnée personnelle. Même file `va` que @vercel/analytics/track().
+        window.wmTrack = (name) => {
+          try {
+            window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+            const data = { page: location.pathname, landing: state.landing || '' };
+            if (state.utm_source) data.utm_source = state.utm_source;
+            window.va('event', { name, data });
+            if (window.umami && typeof window.umami.track === 'function') window.umami.track(name, data);
+          } catch (_) { /* mesure seulement : ne bloque jamais l'envoi */ }
+        };
+        // Clics d'appel à l'action, étape intermédiaire des entonnoirs Umami (docs/mesure-des-leads.md).
+        // Un seul écouteur délégué : aucun attribut à poser dans les sections cataloguées.
+        // Envoyé à Umami seulement : page, zone et cible du lien, aucune donnée personnelle.
+        const ctaOf = (a) => {
+          const href = a.getAttribute('href') || '';
+          if (/^(mailto|tel):/.test(href)) return 'cta_direct';
+          if (/cal\.com\//.test(href)) return 'cta_rdv';
+          let u;
+          try { u = new URL(href, location.href); } catch (_) { return null; }
+          if (u.origin !== location.origin) return null;
+          if (u.pathname === '/audit-ia-pme' || (u.pathname === '/contact' && /[?&](offer|intent)=/.test(u.search))) return 'cta_audit';
+          if (u.pathname === '/contact') return 'cta_contact';
+          if (u.pathname.startsWith('/ressources/') && u.pathname !== location.pathname) return 'cta_ressource';
+          return null;
+        };
+        document.addEventListener('click', (e) => {
+          try {
+            const a = e.target instanceof Element ? e.target.closest('a[href]') : null;
+            if (!a || !window.umami || typeof window.umami.track !== 'function') return;
+            // Blocs d'intention des billets (data-cta-intent, milieu et fin) : l'intention est jointe au clic,
+            // et un lien de service ou de formation, ignoré par ctaOf, est compté en `cta_intent`.
+            const box = a.closest('[data-cta-intent]');
+            const intent = box ? box.getAttribute('data-cta-intent') : null;
+            const name = ctaOf(a) || (intent ? 'cta_intent' : null);
+            if (!name) return;
+            const zone = a.closest('header') ? 'header' : a.closest('footer') ? 'footer' : 'page';
+            const data = { page: location.pathname, zone, cible: (a.getAttribute('href') || '').slice(0, 120) };
+            if (intent && box) { data.intent = intent; data.bloc = box.getAttribute('data-cta-slot') || ''; }
+            window.umami.track(name, data);
+          } catch (_) { /* mesure seulement */ }
+        }, true);
+        // Profondeur de lecture des articles et ressources (50 % puis 90 %), une fois par page :
+        // dit si les lecteurs atteignent les CTA et la bande de capture placés bas dans la page.
+        let lu = {};
+        document.addEventListener('astro:after-swap', () => { lu = {}; });
+        window.addEventListener('scroll', () => {
+          if (!/^\/(blog|ressources)\//.test(location.pathname) || !window.umami || typeof window.umami.track !== 'function') return;
+          const h = document.documentElement.scrollHeight - innerHeight;
+          if (h <= 0) return;
+          const p = scrollY / h;
+          [50, 90].forEach((s) => {
+            if (p >= s / 100 && !lu[s]) { lu[s] = 1; try { window.umami.track('lecture_' + s, { page: location.pathname }); } catch (_) {} }
+          });
+        }, { passive: true });
+        window.wmLeadSource = () => ({
+          landing: state.landing || undefined, entry: state.entry, prev: state.prev || undefined, path: state.path.slice(),
+          utm_source: state.utm_source, utm_medium: state.utm_medium,
+          utm_campaign: state.utm_campaign, utm_content: state.utm_content,
+        });
+      })();
+</script>
