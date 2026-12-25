@@ -52,6 +52,7 @@ function defauts({ sections }, { css, corps, script }) {
   else if (attendu && lettres(h1[0]) !== lettres(attendu.replace(/\*\*/g, ''))) r.push(`titre affiché : « ${h1[0]} »`);
   else if (/^\p{L} \p{L}{4,}/u.test(h1[0])) r.push(`titre coupé après sa première lettre : « ${h1[0]} »`);
   if ((corps.match(/<main\b/g) || []).length !== 1) r.push('pas un seul <main>');
+  sections.forEach((s, i) => { const avant = sections[i - 1], p = s.corps?.find((b) => b.p)?.p || ''; if (s.bloc === 'partie' && !s.h2 && avant?.bloc === 'partie' && avant.h2 && p.length > 120) r.push(`texte sans intertitre, il se lit sous « ${avant.h2} » : ${p.slice(0, 80)}`); });
   for (const [, u] of corps.matchAll(/\shref="([^"]*)"/g)) if (!u || u === '#' || u.startsWith('undefined')) r.push('lien vide'); else if (u[0] === '#' && !connus.has(decodeURIComponent(u.slice(1)))) r.push(`ancre morte : ${u}`);
   for (const u of new Set([...corps.matchAll(/\s(?:src|poster)="(\/[^"]+)"/g), ...css.matchAll(/url\(["']?(\/[^)"']+)/g)].map(([, x]) => decode(x)))) if (!fs.existsSync(path.join(SITE, 'public', u))) r.push(`image absente : ${u}`);
   const horsCode = affiche(corps.replace(/<(code|pre)\b[\s\S]*?<\/\1>/g, ''));

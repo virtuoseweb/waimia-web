@@ -58,7 +58,7 @@ Les pages voisines d'un métier se choisissent à la main, dans `SUITES_DU_METIE
 - Un troisième lien vers la même page redevient du texte, ou quitte la liste s'il y était seul.
 - Le trait d'union insécable des maquettes devient un trait ordinaire ; le style garde le mot entier (`.uni`).
 
-Tout le reste du texte doit se lire sur la page : `essai.mjs` le contrôle phrase par phrase.
+Tout le reste du texte doit se lire sur la page : `essai.mjs` le contrôle phrase par phrase. Il signale aussi une introduction sans intertitre, qui se rangerait sous le titre de la section d'avant.
 
 ## Les formulaires
 
