@@ -3,7 +3,13 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Le nouveau design du site : textes, scènes et pièces communes, montés en pages HTML complètes. 0 dépendance.",
+  "description": "Le nouveau design du site : textes, scènes et pièces communes, montés en pages HTML. 0 dépendance.",
+  "exports": {
+    ".": {
+      "types": "./rend.d.mts",
+      "default": "./rend.mjs"
+    }
+  },
   "scripts": {
     "rendre": "node rendre.mjs",
     "verifier": "node rendre.mjs --verifier"
