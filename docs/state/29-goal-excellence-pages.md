@@ -385,3 +385,13 @@ Demande de Simon, le matin du 25/12/2026 : « enchaine chaque modèle et chaque 
 - **Décidé sans Simon, réversible.** Contact ne demande plus que l'e-mail (D31) ; la politique de confidentialité passe en version 1.4, parce que le nouveau site ne recueille plus la liste des pages vues ; quatre phrases de `/services` sont de la main de l'agent.
 - **À surveiller.** Search Console à J+28, le 22/01/2027, contre le relevé W52 pris avant ; toute page protégée qui baisse revient à son ancien état.
 - **Reste.** Les améliorations des modèles reprennent le 31/12/2026, de la note la plus faible à la plus forte ; les textes des métiers et des villes sont à réécrire ; les anciens composants sans emploi sont à retirer du dépôt ; aucun essai sur un vrai iPhone, sous Firefox, dans Gmail ou dans Outlook.
+
+## 21. Une question, une page : le plan de pages appliqué (25/12/2026)
+
+Demande de Simon, le 25/12/2026 : « consolider la strat seo », avec « fusion suppression ajout réecriture ». Appliquée le jour même en deux lots, le premier en ligne à 20 h 17 (PR #400). Le détail et la suite sont dans `32-strategie.md`, 6.0.
+
+- **Fait.** 104 pages fondues dans celle qui répond le mieux à la même question, 75 réécrites, 24 complétées. Le site passe de 380 à 276 pages. `docs/seo/keywords.json` dit la page de chaque requête suivie.
+- **Ne bouge pas.** Le title, la description et le H1 des 26 pages qui font les clics, jusqu'au relevé du 22/01/2027.
+- **Change pour la routine.** Avant d'écrire un article, elle cherche la page qui répond déjà ; si elle existe, elle la complète (`docs/seo/ROUTINE.md`, section 4). La cadence quotidienne reste celle de Simon.
+- **Reste.** Deux articles à fondre quand Google aura lu les pages qui les reprennent, quatre pages que Simon doit décider, et dix adresses par jour à faire lire à Google (`26-indexation-a-demander.md`).
+- **Remplacé.** L'ordre du travail et les dix contenus à créer du §16 (points 3 et 7).

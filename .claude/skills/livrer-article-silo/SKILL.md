@@ -1,21 +1,20 @@
 ---
 name: livrer-article-silo
-description: Livrer l'article suivant du plan par silo de waimia.com (32- §8), avec le bon lead magnet et son tunnel complet. Appelé par la routine SEO quotidienne (ROUTINE.md 4.2), jamais par une seconde tâche planifiée.
+description: Livrer l'élément suivant du plan par silo de waimia.com (32- §8), en complétant la page qui répond déjà, avec le bon lead magnet et son tunnel complet. Appelé par la routine SEO quotidienne (ROUTINE.md 4.2), jamais par une seconde tâche planifiée.
 ---
 
 # Livrer l'article d'un silo
 
-Demande de Simon du 14/12/2026 : « livrer un article dans chaque sillo/cluster qui propose le bon lead magnet ». Ce skill choisit l'article, fixe son silo, son lead magnet et son maillage. L'écriture suit la routine (`docs/seo/ROUTINE.md` 4.2 et 5) : rien n'est dupliqué ici.
+Demande de Simon du 14/12/2026 : « livrer un article dans chaque sillo/cluster qui propose le bon lead magnet ». Depuis le 25/12/2026, une question a une page : ce skill complète la page qui répond déjà, et n'écrit un article neuf que si aucune ne répond (`docs/seo/ROUTINE.md`, 4). L'écriture suit la routine (4.2 et 5) : rien n'est dupliqué ici.
 
 ## 1. Choisir la ligne
 
-Source unique : `docs/state/32-strategie.md`, section « 8. Contenu à publier par silo et cluster », table 8.2. Lecture seule : la routine ne réécrit pas cette table.
+Source : `docs/state/32-strategie.md`, chapitre 8. D'abord la table 8.2 (sujets du calendrier et la page qui les prend), puis 8.5 (questions sans réponse).
 
-1. Écarte les lignes déjà livrées : le JSON de la page cible existe sous `src/content/`, ou l'entrée du calendrier `docs/seo/calendrier-editorial.json` est « publié » ou « abandonné ».
-2. Prends le rang le plus bas qui reste (1 avant 2, etc.). Les règles 4.0 (actualité du jour) et 4.1 (page qui perd) de la routine passent avant.
-3. À rang égal, **rotation des silos** : prends le silo dont le dernier contenu publié est le plus ancien (`git log -1 --format=%cs -- <fichiers du silo>`). Ainsi chaque silo reçoit un article avant qu'un autre en reçoive deux.
-4. Une ligne en gras (requête déjà portée par une autre page) ne s'écrit que sous une autre requête trouvée par la recherche (5.1). Sinon, l'entrée passe à « abandonné » avec sa raison.
-5. Une ligne « à créer » : crée l'entrée du calendrier (statut « planifié », semaine du jour), puis fixe la requête par la recherche en ligne (5.1). Elle ne doit être ni dans la table 2.2 de 32- ni dans `docs/seo/keywords.json` avec une autre cible.
+1. Écarte une ligne déjà livrée : la page porte la question dans un titre, ou l'entrée du calendrier est « publié » ou « abandonné ».
+2. **Rotation des silos** : prends le silo dont le dernier contenu modifié est le plus ancien (`git log -1 --format=%cs -- <fichiers du silo>`). Les règles 4.0 (actualité du jour) et 4.1 (page qui perd) de la routine passent avant.
+3. Ouvre la page nommée. Si elle répond déjà, passe à la ligne suivante. La table se lit, elle ne se modifie pas : la prochaine mise à jour de 32- retire les lignes livrées.
+4. Une ligne « aucune » n'a pas de page : elle attend une demande mesurée. Elle ne s'écrit pas avant.
 
 ## 2. Écrire
 
@@ -25,9 +24,9 @@ Suis 4.2 et 5 de la routine en entier : recherche en ligne, apport propre, sourc
 
 Le tunnel est le même pour tous les silos (32- §8.4). Ce skill garantit chacune de ses pièces :
 
-- `category` : la clé du silo de la ligne (`SILOS`, `src/data/taxonomies.ts`).
-- `lead_magnet` : la clé de la ligne. Elle doit être une clé de `LEAD_MAGNETS` (`src/data/conversion.ts`) et le lead magnet du silo. La garde `node scripts/check-lead-magnet-silo.mjs` vérifie que la clé existe et que le champ est présent ; l'égalité avec `SILOS[category].leadMagnet` se compare à la main avant le push.
-- Maillage : un lien contextuel dans le texte vers le pilier de la ligne et un vers son guide (colonne « Pilier et guide à mailler »), avec des ancres variées (32- §6.1). Ensuite, un lien entrant depuis le pilier ou le guide si la page en a moins de trois (`node scripts/check-entrants-contextuels.mjs`).
+- `category` : la clé du silo (`SILOS`, `src/data/taxonomies.ts`).
+- `lead_magnet` : une clé de `LEAD_MAGNETS` (`src/data/conversion.ts`), par défaut celle du silo. La garde `node scripts/check-lead-magnet-silo.mjs` vérifie que la clé existe et que le champ est présent ; l'égalité avec `SILOS[category].leadMagnet` se compare à la main avant le push.
+- Maillage : un lien contextuel dans le texte vers le pilier du silo et un vers son guide (32- 4.1), avec des ancres variées. Ensuite, un lien entrant depuis le pilier ou le guide si la page en a moins de trois (`node scripts/check-entrants-contextuels.mjs`).
 - Annonce de la ressource dans le corps, là où elle répond au problème de l'article, pas seulement dans le bandeau de fin.
 - CTA d'étape d'un contenu éditorial : l'appel gratuit de 15 minutes (`cal.com/simon-beros-eg1hc4/15min`), jamais `simonberos/30min`, `rdv1h` ni `15min` (payants).
 
@@ -53,4 +52,4 @@ Après le déploiement, sur waimia.com lue dans Chrome (`fetch` avec `cache: 'no
 
 ## 5. Tracer
 
-Calendrier : l'entrée passe à « publié », avec l'URL et la date. Journal (`docs/seo/journal.md`) : silo, requête, lead magnet, liens posés et preuve de production. Compte rendu à Simon : une ligne par article livré.
+Calendrier : l'entrée passe à « publié », avec l'URL du commit. Journal (`docs/seo/journal.md`) : silo, requête, lead magnet, liens posés et preuve de production. Compte rendu à Simon : une ligne par article livré.

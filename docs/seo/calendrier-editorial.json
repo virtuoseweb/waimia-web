@@ -436,7 +436,7 @@
       "titreProvisoire": "n8n ou Zapier : mettre l'article à jour",
       "requeteCible": "n8n vs zapier",
       "intention": "Choisir entre n8n et Zapier.",
-      "urlCible": "/blog/avis-n8n-vs-zapier-2026",
+      "urlCible": "/ressources/comparatifs/n8n-vs-make",
       "angle": "Hypothèse à vérifier en ligne : prix et fonctions relus chez les deux éditeurs, tableau de critères, verdict par cas d'usage. Vérifier le recouvrement avec le comparatif n8n vs Make et le guide « n8n prix ».",
       "sourcesALire": [
         "https://zapier.com/blog/feeds/latest/ et https://blog.n8n.io/rss/ (flux de feeds.json)",
@@ -772,7 +772,7 @@
       "titreProvisoire": "Coût d'une intégration Claude en PME",
       "requeteCible": "prix intégration claude",
       "intention": "Chiffrer licences, mise en place et maintenance.",
-      "urlCible": "/ressources/guides/cout-integration-claude-pme",
+      "urlCible": "/ressources/guides/cout-projet-ia-pme",
       "angle": "Publié le 6 octobre 2026 (audit SEO du 5 octobre, lot 2). Faits relus aux sources primaires le 6 octobre 2026.",
       "sourcesALire": [
         "Voir le champ sources de la page"
@@ -1137,7 +1137,7 @@
       "titreProvisoire": "ROI d'une automatisation : coût du modèle mis à jour",
       "requeteCible": "roi automatisation",
       "intention": "Chiffrer correctement le coût d'un modèle de langage dans un projet.",
-      "urlCible": "/ressources/guides/roi-automatisation",
+      "urlCible": "/ressources/outils/calculateur-roi-ia",
       "angle": "Règle 4.1-4 : remplacer les calculs faits avec Claude Haiku 4.5 par Claude Haiku 5.5 (0,10 $ / 0,50 $ sous 100 000 tokens, environ 30 % de tokens de plus pour un même texte), relire la grille d'Anthropic le jour de la révision, garder Haiku 4.5 en comparaison s'il est encore proposé.",
       "sourcesALire": [
         "https://platform.claude.com/docs/en/about-claude/pricing",
@@ -1569,7 +1569,7 @@
       "titreProvisoire": "Agent IA 24/7 pour une PME : ce qu'il tient seul, ce qui remonte à un humain",
       "requeteCible": "agent ia 24/7 pour pme",
       "intention": "Savoir ce qu'un agent IA peut traiter hors des heures de bureau et ce qui doit être escaladé.",
-      "urlCible": "/blog/agent-ia-24-7-pme",
+      "urlCible": "/blog/agents-ia-toujours-actifs-pme",
       "angle": "Le cas des heures hors bureau (demande entrante le soir, relance, tri) avec des règles d'escalade et la lecture de supervision du lendemain. Alimente /services/agents-ia, cible actuelle de la requête, sans reprendre les exemples de l'article agent IA en entreprise.",
       "sourcesALire": [
         "Premiers résultats de « agent ia 24/7 pour pme »",
@@ -1872,7 +1872,7 @@
       "titreProvisoire": "Claude Cowork sur Windows : installation, limites et usages en PME",
       "requeteCible": "claude cowork windows",
       "intention": "Savoir si Claude Cowork fonctionne sur Windows, comment l'installer et ce qui diffère du Mac.",
-      "urlCible": "/blog/claude-cowork-windows",
+      "urlCible": "/ressources/guides/claude-cowork",
       "angle": "Satellite du guide /ressources/guides/claude-cowork (lien contextuel obligatoire vers le guide dans le corps, sans le cannibaliser). Hypothèse à vérifier par la SERP du jour. Apporté : état réel de la disponibilité Windows relu sur la documentation officielle Anthropic du jour, pas à pas, différences constatées, réglages de sécurité pour un poste d'entreprise. Aucune fonctionnalité affirmée sans la page officielle relue.",
       "sourcesALire": [
         "Documentation officielle Anthropic sur Cowork (support.claude.com), version du jour",
@@ -2574,7 +2574,7 @@
       "titreProvisoire": "Agent IA toujours actif : sept missions pour une PME",
       "requeteCible": "agent ia toujours actif exemples",
       "intention": "Savoir quoi confier à un agent toujours actif.",
-      "urlCible": "/blog/agent-ia-toujours-actif-missions-pme",
+      "urlCible": "/blog/agents-ia-toujours-actifs-pme",
       "angle": "Sept missions en illustrations Waimia (aucun client ni résultat) ; tableau à quatre colonnes.",
       "sourcesALire": [
         "src/content/blog/agent-ia-24-7-pme.json"
@@ -2592,7 +2592,7 @@
       "titreProvisoire": "Combien coûte un agent IA toujours actif",
       "requeteCible": "coût agent ia toujours actif",
       "intention": "Comprendre le coût réel selon la famille d'agent.",
-      "urlCible": "/blog/cout-agent-ia-toujours-actif",
+      "urlCible": "/blog/agents-ia-toujours-actifs-pme",
       "angle": "Abonnement d'éditeur, moteur ouvert, sur mesure ; prix de tiers écrits à vérifier ; aucun total inventé.",
       "sourcesALire": [
         "src/content/guides/combien-coute-un-agent-ia-pme.json"
@@ -3268,7 +3268,7 @@
       "semainePrevue": "2026-W45",
       "statut": "publié",
       "pr": 158,
-      "mesureAttendue": "/ressources/comparatifs/claude-code-vs-codex-vs-vibe, requête « claude code vs codex » : page hors sitemap au 1er novembre 2026, requête sans impression. Attendu : page indexée et premières impressions, sans que /ressources/comparatifs/claude-code-vs-cursor perde les siennes. À juger à partir de 2026-W48.",
+      "mesureAttendue": "/ressources/comparatifs/claude-code-vs-codex-vs-vibe, requête « claude code vs codex » : page hors sitemap au 1er novembre 2026, requête sans impression. Attendu : page indexée et premières impressions, sans que /ressources/comparatifs/claude-code-vs-codex-vs-vibe perde les siennes. À juger à partir de 2026-W48.",
       "resultat": null,
       "origine": "Recherche en ligne du 1er novembre 2026 : la SERP de « ia éditeur de logiciel » renvoie des listes d'outils de code par IA (Clubic, Codeur, Blog du Modérateur), et les trois offres d'équipe lues le même jour incluent chacune un agent de code. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -3464,7 +3464,7 @@
       "titreProvisoire": "Navigateur cloud de ChatGPT en entreprise : réglages, sessions, ce qu'il garde",
       "requeteCible": "chatgpt navigateur cloud",
       "intention": "Savoir comment régler et encadrer le navigateur cloud de ChatGPT Work dans une équipe.",
-      "urlCible": "/ressources/guides/chatgpt-navigateur-cloud-entreprise",
+      "urlCible": "/ressources/guides/chatgpt-business",
       "angle": "Recherche du 14 décembre 2026 : la SERP française est tenue par l'aide et la documentation d'OpenAI (help.openai.com, learn.chatgpt.com) ; un seul article français (zefcomputers.com, 27 août 2026), périmé (Enterprise et Edu exclus du navigateur, alors que seule la connexion aux sites l'est) ; les analyses complètes sont en anglais (jazz.security, wavect.io, theweightedaverage.com). Apporté : tableau offre par offre (navigateur, connexion aux sites, qui règle), les trois navigateurs de ChatGPT et leurs réglages séparés, ordre des quatre interrupteurs d'administration, la session qui reste chez OpenAI et le départ d'un salarié, tableau de ce qui reste après une tâche, pilote en quatre temps, « ne l'ouvrez pas si ».",
       "sourcesALire": [
         "https://help.openai.com/fr-fr/articles/20001280-using-cloud-browser-in-chatgpt (lu le 14 décembre 2026)",
@@ -3598,7 +3598,7 @@
       "titreProvisoire": "Impulsion IA 2027 : ce que le plan change pour une PME en 2027",
       "requeteCible": "impulsion ia 2027",
       "intention": "Comprendre une règle ou un dispositif et décider quoi faire lundi.",
-      "urlCible": "/blog/impulsion-ia-2027-dialogue-social",
+      "urlCible": "/ressources/guides/aides-financement-projet-ia",
       "angle": "Recherche du 24 décembre 2026 : les cinq premiers résultats (digital-study.fr, cnfce.com, iagformation.fr, dialogue-social.fr, formagora.fr) recopient les 12 mesures ; aucun ne rapproche les dates d'ouverture de 2027 des obligations CSE déjà en vigueur (L2312-8, L2312-5), ni ne donne de procédure pour une PME ou ne dit ce que le plan ne finance pas. Apport : tableau des six mesures qui touchent une PME avec leur date annoncée, ce que le Code du travail impose déjà, procédure en cinq étapes calée sur Impulsion IA RH, ce que je déconseille d'ici mai 2027. Aucune promesse de financement.",
       "sourcesALire": [
         "https://travail-emploi.gouv.fr/impulsion-ia-2027",
@@ -3614,7 +3614,7 @@
       "semainePrevue": "2026-W52",
       "statut": "publié",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/243f5393c034898e86e147eb6a0b5407ef785415",
-      "mesureAttendue": "/blog/impulsion-ia-2027-dialogue-social, requête « impulsion ia 2027 » : 0 impression au 24 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, à juger à partir de 2027-W02.",
+      "mesureAttendue": "/ressources/guides/aides-financement-projet-ia, requête « impulsion ia 2027 » : 0 impression au 24 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, à juger à partir de 2027-W02.",
       "resultat": null,
       "origine": "Page Osez l'IA lue le 6 novembre 2026 (mise à jour du 28 septembre 2026) : elle cite « Impulsion IA 2027 », piloté par le ministère du Travail ; aucune page du site ne le traite et il touche la consultation du CSE. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -3624,7 +3624,7 @@
       "titreProvisoire": "Diagnostic IA financé par la Région : ce qui existe à côté de Bpifrance",
       "requeteCible": "diagnostic ia région financé",
       "intention": "Comprendre une règle ou un dispositif et décider quoi faire lundi.",
-      "urlCible": "/blog/aides-regionales-diagnostic-ia",
+      "urlCible": "/ressources/guides/aides-financement-projet-ia",
       "angle": "Tableau des diagnostics IA financés par les Régions, relevés sur leurs pages et règlements (Normandie 100 %, Grand Est 50 %, Pays de la Loire DIVA et PdL Conseil, Centre-Val de Loire CAP'TN, Région Sud suspendue) face au Diag Data IA ; écarts entre comparatifs et règlements, de minimis, procédure, reste à charge illustratif, délais et trésorerie, cas où ne pas demander. Ne suppose aucune présence locale de Waimia. Recherche du 25 décembre 2026 : les pages lues traitent une seule région ou recopient des fiches périmées (Région Sud listée ouverte, Grand Est annoncé à 100 %).",
       "sourcesALire": [
         "https://www.normandie.fr/sites/default/files/2026-03/dispositif_diagnostic_data_ia.pdf",
@@ -3637,18 +3637,18 @@
       "semainePrevue": "2026-W52",
       "statut": "publié",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/758ac2e2490caa0eb0805aa60b0865f511a9b52f",
-      "mesureAttendue": "/blog/aides-regionales-diagnostic-ia, requête « diagnostic ia région financé » : 0 impression au 25 décembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2027-W02.",
+      "mesureAttendue": "/ressources/guides/aides-financement-projet-ia, requête « diagnostic ia région financé » : 0 impression au 25 décembre 2026 (page neuve). Attendu : page indexée et premières impressions. À juger à partir de 2027-W02.",
       "resultat": null,
       "origine": "Recherche du 6 novembre 2026 : la Région Normandie finance à 100 % un diagnostic data et IA de 5 jours depuis le 1er mars 2026 (PDF lu ce jour) ; le guide des aides du site ne recense pas les dispositifs régionaux un par un. Volume non mesuré : à demander à Simon (Semrush)."
     },
     {
       "id": "idee-pret-boost-ia-bpifrance",
-      "type": "article",
-      "titreProvisoire": "Prêt Boost IA de Bpifrance : montant, conditions, pour quel projet",
+      "type": "révision",
+      "titreProvisoire": "Aides IA : le Prêt Boost IA de Bpifrance, conditions et remboursement",
       "requeteCible": "pret boost ia bpifrance",
       "intention": "Comprendre une règle ou un dispositif et décider quoi faire lundi.",
-      "urlCible": "/blog/pret-boost-ia-bpifrance",
-      "angle": "Conditions relevées sur la page de Bpifrance le jour de la rédaction ; quand un prêt a du sens pour un projet d'IA de PME, et quand non. Chiffres de plateya.fr à ne pas reprendre sans source primaire.",
+      "urlCible": "/ressources/guides/aides-financement-projet-ia",
+      "angle": "Une ligne du tableau des aides, relue à la source. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Conditions relevées sur la page de Bpifrance le jour de la rédaction ; quand un prêt a du sens pour un projet d'IA de PME, et quand non. Chiffres de plateya.fr à ne pas reprendre sans source primaire.",
       "sourcesALire": [
         "Page Bpifrance du Prêt Boost IA, à lire",
         "https://plateya.fr/blog/detail/aides-financieres-ia-entreprise-2026-osez-lia-bpifrance"
@@ -3656,7 +3656,7 @@
       "semainePrevue": null,
       "statut": "idée",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/aides-financement-projet-ia répond à « pret boost ia bpifrance » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Page plateya.fr lue le 6 novembre 2026 : elle présente le Prêt Boost IA (5 000 à 75 000 €) avec des conditions contradictoires et sans source ; aucune page du site ne le traite. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -3824,10 +3824,10 @@
         "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
       ],
       "semainePrevue": null,
-      "statut": "idée",
+      "statut": "abandonné",
       "pr": null,
       "mesureAttendue": "Page indexée deux collectes après la mise en production ; premières impressions sur la requête cible.",
-      "resultat": null,
+      "resultat": "Couvert le 25 décembre 2026 par /ressources/guides/ia-video-entreprise : avatar d'un salarié ou du dirigeant, accords à signer avant de filmer. Une question, une page (docs/seo/ROUTINE.md, 4).",
       "origine": "Recherche du 9 novembre 2026 pour /ressources/guides/chatbot-transparence-article-50 : « Avatar IA en entreprise : ce que dit la loi depuis le 2 août 2026 » (digitiz.fr) sort sur « lignes directrices article 50 hypertrucage publicité » ; obeevi.fr cite l'avatar IA en marque employeur sans règle. Volume non mesuré."
     },
     {
@@ -3860,10 +3860,10 @@
         "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
       ],
       "semainePrevue": null,
-      "statut": "idée",
+      "statut": "abandonné",
       "pr": null,
       "mesureAttendue": "Page indexée deux collectes après la mise en production ; premières impressions sur la requête cible.",
-      "resultat": null,
+      "resultat": "Couvert le 25 décembre 2026 par /ressources/guides/chatbot-transparence-article-50 : quand un texte publié se signale, et quand une relecture humaine suffit. Une question, une page (docs/seo/ROUTINE.md, 4).",
       "origine": "Recherche du 9 novembre 2026 : obeevi.fr et siecledigital.fr confondent les contenus visés ; la FAQ de la Commission lue le même jour définit le contrôle éditorial. Volume non mesuré."
     },
     {
@@ -3891,7 +3891,7 @@
       "titreProvisoire": "Fusionner un ChatGPT personnel dans l'espace Business de l'entreprise : ce qui passe, ce qui se perd",
       "requeteCible": "migrer compte chatgpt personnel vers business",
       "intention": "Décider s'il faut proposer aux salariés de fusionner leur espace ChatGPT personnel dans l'espace Business, et ce qu'ils doivent savoir avant.",
-      "urlCible": "/blog/fusionner-chatgpt-personnel-business",
+      "urlCible": "/ressources/guides/chatgpt-business",
       "angle": "Recherche du 21 novembre 2026 : la SERP française (« migrer compte chatgpt personnel vers business », « fusionner espace personnel chatgpt business », « chatgpt business fusion compte personnel ») ne montre que des pages d'aide d'OpenAI, en plusieurs versions qui se contredisent ; en anglais, netsysgroup.com et southwestaisolutions.com décrivent la procédure. Apporté : la version française de l'aide périmée sur trois points ; ce que l'entreprise récupère vraiment (projets et GPT, pas les conversations, d'après l'aide sur la rétention au départ d'un membre) ; l'ordre fusion puis migration des GPT en plugins avant le retrait du 11 décembre 2026 ; une règle par profil de salarié et un message à envoyer. Avancée de 2026-W48 à 2026-W47 (création du samedi).",
       "sourcesALire": [
         "https://help.openai.com/en/articles/8801890 (lu le 21 novembre 2026)",
@@ -3909,7 +3909,7 @@
       "semainePrevue": "2026-W47",
       "statut": "publié",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/c12a99710b2929ac1d4b5e7ec366adb47a9ff55f",
-      "mesureAttendue": "/blog/fusionner-chatgpt-personnel-business, requête « migrer compte chatgpt personnel vers business » : page neuve, aucune impression au 21 novembre 2026. Attendu : page indexée et premières impressions. À juger à partir de 2026-W49.",
+      "mesureAttendue": "/ressources/guides/chatgpt-business, requête « migrer compte chatgpt personnel vers business » : page neuve, aucune impression au 21 novembre 2026. Attendu : page indexée et premières impressions. À juger à partir de 2026-W49.",
       "resultat": null,
       "origine": "Question relevée pendant la recherche du 10 novembre 2026 pour /blog/comptes-ia-personnels-depart-salarie : l'aide d'OpenAI sur l'arrivée de salariés déjà équipés et l'article de netsysgroup.com en tête de « ChatGPT Business migration personal account ». Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -4291,7 +4291,7 @@
       "titreProvisoire": "Mods Claude Code : créer, installer et contrôler un mod",
       "requeteCible": "mods claude code",
       "intention": "Comprendre, installer et encadrer les mods de Claude Code.",
-      "urlCible": "/ressources/guides/claude-code-mods",
+      "urlCible": "/ressources/guides/claude-code-entreprise",
       "angle": "Demande de Simon du 19 novembre 2026 (un guide sur https://code.claude.com/docs/fr/plugins/mods/overview). Recherche du 19 novembre 2026 : aucune page française sur les mods ne se classe ; le site n'en parlait pas. Le guide apporte le choix mod, hook, skill ou MCP, la procédure en cinq étapes pour le faire écrire par Claude, où il s'exécute et comment le couper.",
       "sourcesALire": [
         "https://code.claude.com/docs/fr/plugins/mods/overview (lu le 19 novembre 2026)",
@@ -4311,7 +4311,7 @@
       "titreProvisoire": "Mods Claude Code en entreprise : les risques et la politique à poser",
       "requeteCible": "mods claude code sécurité",
       "intention": "Comprendre, installer et encadrer les mods de Claude Code.",
-      "urlCible": "/blog/mods-claude-code-securite-pme",
+      "urlCible": "/ressources/guides/claude-code-entreprise",
       "angle": "Demande de Simon du 19 novembre 2026 (un article sur les mods). Angle distinct du guide : la gouvernance pour une PME. La documentation d'Anthropic montre que le garde-fou intégré manque avec une clé d'API ou un fournisseur cloud sans paramètres gérés, et que les appels propres d'un mod échappent aux règles deny ; trois politiques et la revue par claude plugin validate.",
       "sourcesALire": [
         "https://code.claude.com/docs/fr/plugins/mods/overview (lu le 19 novembre 2026)",
@@ -4432,7 +4432,7 @@
       "titreProvisoire": "Fin des GPT personnalisés : reconstruire leurs actions avant le 11 décembre",
       "requeteCible": "actions personnalisées gpt plugin",
       "intention": "Savoir comment remplacer les actions personnalisées d'un GPT, qui ne migrent pas vers le plugin, avant le retrait.",
-      "urlCible": "/blog/gpt-actions-personnalisees-mcp",
+      "urlCible": "/ressources/guides/chatgpt-business",
       "angle": "Recherche du 22 novembre 2026 : six pages françaises (selectra.info, leconsultantdigital.fr, hire-balt.com, nocodetoulouse.fr, skuto.app, chatgpt-formations.fr, iagformation.fr) couvrent déjà date, ce qui migre, inventaire et tests ; aucune ne traite l'authentification des actions. Angle recentré : une action à clé API n'a pas d'équivalent direct (serveur MCP personnalisé : OAuth ou aucune authentification seulement), tableau par type d'action (Make, n8n, API maison, OAuth), exigences OAuth d'OpenAI, droits par offre, procédure et exemple illustratif.",
       "sourcesALire": [
         "https://help.openai.com/en/articles/20001519-custom-gpt-retirement-and-migration-faq (lu le 22 novembre 2026)",
@@ -4455,7 +4455,7 @@
       "titreProvisoire": "Gems Gemini remplacés par les compétences : ce que doit faire une entreprise sur Google Workspace",
       "requeteCible": "gems gemini compétences",
       "intention": "Savoir quand et comment ses Gems passent en compétences sur un compte Workspace, et ce que la conversion ne reprend pas.",
-      "urlCible": "/blog/gems-gemini-competences-workspace",
+      "urlCible": "/ressources/guides/gemini",
       "angle": "Confirmé par la recherche du 5 décembre 2026 : les pages lues (eesel.ai, remio.ai, selectra.info, wursta.com, scalevise.com) donnent les dates mais aucune ne dit en français que la migration de mars 2027 range les Gems en brouillons dans la seule application Gemini (rien dans Gmail ni Docs), ne traite les Gems de travail créés sur des comptes personnels (supprimés le 17 décembre 2026), ne donne les réglages de la console (création, partage externe, partage Drive des compétences), ni de tableau de tri par usage. selectra.info affirme à tort que les compétences exigent « Conserver l activité » (l aide de Google dit l inverse pour les comptes personnels ; les comptes Workspace relèvent du contrat Workspace). Calendrier Workspace confirmé à la source : 1er mars 2027 au plus tôt, pas « mars 2027 ».",
       "sourcesALire": [
         "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app/about-the-transition-to-skills?hl=fr (lu le 5 décembre 2026)",
@@ -4468,7 +4468,7 @@
       "semainePrevue": "2026-W49",
       "statut": "publié",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/7ceaa872a8ae8ab54d70b08abbd9c852f19d73a7",
-      "mesureAttendue": "/blog/gems-gemini-competences-workspace, requête « gems gemini compétences » : 0 impression au 5 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
+      "mesureAttendue": "/ressources/guides/gemini, requête « gems gemini compétences » : 0 impression au 5 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
       "resultat": null,
       "origine": "Recherche du 22 novembre 2026 pour /blog/gpt-actions-personnalisees-mcp : selectra.info (30 octobre 2026) rapporte la conversion des Gems en compétences, avec un calendrier distinct pour Workspace Business (mars 2027) ; sujet absent de src/content hors du guide Gemini. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -4662,14 +4662,14 @@
       "requeteCible": "le chat mistral",
       "intention": "Savoir ce qu'est Le Chat de Mistral et s'il convient à une PME.",
       "urlCible": "/ressources/guides/mistral-ai",
-      "angle": "Règle 4.1-1 : requête en position 11,2. Angle à décider après lecture des premiers résultats et des pages de Mistral AI du jour. Le 18 décembre 2026, la page a reçu la seule mise à jour de fait sur Mistral 5 (tableau des modèles, données en préversion) ; la révision sur la requête reste à faire. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit).",
+      "angle": "Règle 4.1-1 : requête en position 11,2. Angle à décider après lecture des premiers résultats et des pages de Mistral AI du jour. Le 18 décembre 2026, la page a reçu la seule mise à jour de fait sur Mistral 5 (tableau des modèles, données en préversion) ; la révision sur la requête reste à faire. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit). Fait le 25 décembre 2026 (PR #400) : le guide répond à « Le Chat de Mistral, c'est quoi ? » et dit son nouveau nom, Vibe. À juger deux collectes après.",
       "sourcesALire": [
         "Premiers résultats de « le chat mistral »",
         "Pages officielles de Mistral AI sur Le Chat, lues le jour de la révision"
       ],
-      "semainePrevue": "2027-W01",
-      "statut": "planifié",
-      "pr": null,
+      "semainePrevue": "2026-W52",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/pull/400",
       "mesureAttendue": "/ressources/guides/mistral-ai, requête « le chat mistral » : position 11,2 et 23 impressions sur 28 jours à la collecte du 30 novembre 2026. Attendu : position sous 10. À juger deux collectes après la mise en production.",
       "resultat": null,
       "origine": "docs/seo/data/latest.json, collecte du 30 novembre 2026, performance.strikingDistance (cinquième ligne)."
@@ -4796,7 +4796,7 @@
       "titreProvisoire": "n8n 3 passe en version stable : migrer maintenant ou rester en 2.x",
       "requeteCible": "n8n 3",
       "intention": "Savoir si n8n 3 est stable, si son instance a déjà basculé, ce qui casse et quand migrer.",
-      "urlCible": "/blog/n8n-3-stable-migration",
+      "urlCible": "/ressources/guides/n8n-auto-heberge-rgpd",
       "angle": "Actualité (runbook 4.0). Recherche du 3 décembre 2026 : les pages qui se classent (augmentes.fr, forgetaboutit.fr, cinfolog.com, integrationstars.com, ayautomate.com, docs.n8n.io) datent de la bêta et annoncent la version stable « début décembre » ; aucune ne dit que la 3.4.1 est stable depuis le 1er décembre, que les étiquettes Docker latest et stable pointent vers la 3 (une instance qui se met à jour seule a pu basculer, déclencheurs arrêtés sans erreur), que le support de la 1.x est repoussé au 31 janvier 2027 ni que la 2.x est maintenue jusqu'au 1er décembre 2027 au moins. Aucun concurrent de competitors.json sur le sujet. Apport : contrôle en quatre étapes, tableau des changements qui touchent une PME, verdict par situation.",
       "sourcesALire": [
         "https://blog.n8n.io/n8n-v3-is-here/ (lu le 3 décembre 2026)",
@@ -4816,7 +4816,7 @@
       "semainePrevue": "2026-W49",
       "statut": "publié",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/93727dc733bb74cbb464eccc3b86232f8d8e0873",
-      "mesureAttendue": "/blog/n8n-3-stable-migration, requête « n8n 3 » : 0 impression au 3 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
+      "mesureAttendue": "/ressources/guides/n8n-auto-heberge-rgpd, requête « n8n 3 » : 0 impression au 3 décembre 2026 (page neuve). Attendu : page indexée et premières impressions deux collectes après la mise en ligne. À juger à partir de 2026-W51.",
       "resultat": null,
       "origine": "Veille du 3 décembre 2026 (runbook 4.0) : flux « n8n Blog », « n8n v3 is here - what you need to know » (2 décembre 2026) ; aucune page du site sur la version stable. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -4849,12 +4849,12 @@
     },
     {
       "id": "idee-bloquer-agents-ia-messagerie-salaries",
-      "type": "article",
-      "titreProvisoire": "Agents IA branchés sur la messagerie des salariés : les voir et les encadrer dans Google Workspace et Microsoft 365",
+      "type": "révision",
+      "titreProvisoire": "Accès d'un agent IA : voir et limiter les outils branchés sur la messagerie",
       "requeteCible": "bloquer application tierce google workspace ia",
       "intention": "Savoir quels outils d'IA ont accès à la messagerie de l'entreprise et comment le limiter sans tout interdire.",
-      "urlCible": "/blog/agents-ia-messagerie-salaries-controle",
-      "angle": "À confirmer par la SERP : procédure pas à pas côté Google Workspace (API controls) et Microsoft Entra (consentement des utilisateurs), avec les agents personnels (dots, Claude) comme cas d'usage, et la règle à écrire dans la charte. Mise à jour du 17 décembre 2026 : le volet Google Workspace (API controls, règles d'approbation des agents externes) est couvert par /blog/google-workspace-agents-ia-mcp ; l'entrée garde Microsoft Entra et la règle de charte, avec un lien vers ce billet.",
+      "urlCible": "/blog/acces-agent-ia-identifiants-pme",
+      "angle": "Une partie sur Microsoft Entra ; le volet Google Workspace est dans /ressources/guides/gemini. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : À confirmer par la SERP : procédure pas à pas côté Google Workspace (API controls) et Microsoft Entra (consentement des utilisateurs), avec les agents personnels (dots, Claude) comme cas d'usage, et la règle à écrire dans la charte. Mise à jour du 17 décembre 2026 : le volet Google Workspace (API controls, règles d'approbation des agents externes) est couvert par /ressources/guides/gemini ; l'entrée garde Microsoft Entra et la règle de charte, avec un lien vers ce billet.",
       "sourcesALire": [
         "https://knowledge.workspace.google.com/admin/apps/control-which-apps-access-google-workspace-data (lu le 3 décembre 2026)",
         "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/configure-user-consent (lu le 3 décembre 2026)"
@@ -4862,7 +4862,7 @@
       "semainePrevue": null,
       "statut": "idée",
       "pr": null,
-      "mesureAttendue": "Page indexée deux collectes après la mise en production ; impressions sur la requête cible.",
+      "mesureAttendue": "/blog/acces-agent-ia-identifiants-pme répond à « bloquer application tierce google workspace ia » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 3 décembre 2026 pour la révision de /blog/chatgpt-dots-europe-disponibilite : ouverture des dots aux comptes Plus en Europe (OpenAI, 2 décembre 2026) ; relecture sceptique : « la page me dit de fermer la porte sans dire où elle se trouve ». Sujet absent de src/content. Volume non mesuré."
     },
@@ -4959,12 +4959,12 @@
     },
     {
       "id": "idee-zapier-erreurs-etapes-ia",
-      "type": "article",
-      "titreProvisoire": "Erreurs des étapes IA dans Zapier : Autoreplay, chemins d erreur et plafonds de dépense",
+      "type": "révision",
+      "titreProvisoire": "Erreurs d'automatisation : la partie Zapier, à côté de n8n et de Make",
       "requeteCible": "zapier gestion des erreurs",
       "intention": "Savoir quoi relancer et quoi arrêter quand une étape Zapier qui appelle Claude, OpenAI ou Mistral échoue.",
-      "urlCible": "/blog/zapier-erreurs-etapes-ia",
-      "angle": "Hypothèse à vérifier par la SERP : pendant Zapier des pages n8n et Make ; croiser les codes des éditeurs avec la relance automatique de Zapier (aide de Zapier à lire le jour de la rédaction), sans rien promettre de neuf.",
+      "urlCible": "/blog/workflow-erreur-n8n-ia",
+      "angle": "Une partie sur Zapier : relance automatique, chemins d'erreur, plafonds de dépense. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Hypothèse à vérifier par la SERP : pendant Zapier des pages n8n et Make ; croiser les codes des éditeurs avec la relance automatique de Zapier (aide de Zapier à lire le jour de la rédaction), sans rien promettre de neuf.",
       "sourcesALire": [
         "Aide de Zapier sur la relance automatique et la gestion des erreurs (à lire)",
         "https://docs.mistral.ai/resources/error-glossary (lu le 6 décembre 2026)"
@@ -4972,7 +4972,7 @@
       "semainePrevue": "2027-W01",
       "statut": "planifié",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/workflow-erreur-n8n-ia répond à « zapier gestion des erreurs » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 6 décembre 2026 pour /blog/workflow-erreur-n8n-ia : les pages lues (aedigitalagency.com, getbatch.fr, flowpaja.com) traitent Make seul ; le site couvre n8n (/blog/workflow-erreur-n8n-ia) et Make, pas Zapier, alors que Zapier publie dans les flux suivis (Zapier Blog, 4 décembre 2026)."
     },
@@ -5009,10 +5009,10 @@
         "Catalogue officiel d'Anthropic Academy, à lire"
       ],
       "semainePrevue": "2027-W01",
-      "statut": "planifié",
+      "statut": "abandonné",
       "pr": null,
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
-      "resultat": null,
+      "resultat": "Couvert le 25 décembre 2026 par /formations/claude : ce que valent les cours gratuits d'Anthropic, Claude Academy compris. Une question, une page (docs/seo/ROUTINE.md, 4).",
       "origine": "competitors.rows[].newUrls de la collecte du 7 décembre 2026 : tensoria.fr publie « Anthropic Academy : les cours gratuits sur Claude » et « Quelle formation Claude choisir » ; requête suivie « formation claude ia » en position 28."
     },
     {
@@ -5036,12 +5036,12 @@
     },
     {
       "id": "idee-bot-prise-notes-client-reunion",
-      "type": "article",
-      "titreProvisoire": "Le robot de prise de notes d'un client s'invite dans votre réunion : que faire",
+      "type": "révision",
+      "titreProvisoire": "Transcription de réunion : que faire du robot d'un client",
       "requeteCible": "bot prise de notes réunion client rgpd",
       "intention": "Savoir comment réagir quand l'outil de transcription d'un tiers (client, fournisseur) rejoint une réunion, et que dire à ses salariés.",
-      "urlCible": "/blog/bot-prise-notes-client-reunion",
-      "angle": "Hypothèse à vérifier par la SERP : les pages lues le 9 décembre 2026 traitent l'outil de l'employeur, pas celui d'un tiers qui s'invite. Réglages documentés pour refuser ou admettre un participant robot (Teams, Meet, Zoom), qui est responsable de traitement, phrase à dire en début de réunion. Aucune offre nouvelle.",
+      "urlCible": "/blog/transcription-reunions-ia-salaries",
+      "angle": "Une question : le robot de prise de notes d'un tiers rejoint la réunion. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Hypothèse à vérifier par la SERP : les pages lues le 9 décembre 2026 traitent l'outil de l'employeur, pas celui d'un tiers qui s'invite. Réglages documentés pour refuser ou admettre un participant robot (Teams, Meet, Zoom), qui est responsable de traitement, phrase à dire en début de réunion. Aucune offre nouvelle.",
       "sourcesALire": [
         "Aides officielles Teams, Google Meet et Zoom sur les participants externes et les robots de prise de notes",
         "Pages CNIL sur l'information des personnes"
@@ -5049,23 +5049,23 @@
       "semainePrevue": null,
       "statut": "idée",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/blog/transcription-reunions-ia-salaries répond à « bot prise de notes réunion client rgpd » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 9 décembre 2026 pour /blog/transcription-reunions-ia-salaries : la FAQ de leto.legal (réunion avec un client) et la relecture sceptique posent le cas du robot d'un tiers ; aucune page lue n'y répond ; Claude Meetings quitte un appel si un robot extérieur arrive (src/content/blog/claude-meetings-pme.json)."
     },
     {
-      "type": "article",
+      "type": "révision",
       "semainePrevue": null,
       "statut": "idée",
       "pr": null,
       "resultat": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/mcp-claude répond à « claude connecteur microsoft 365 » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "id": "idee-claude-connecteur-microsoft-365-ecriture",
-      "titreProvisoire": "Connecteur Microsoft 365 de Claude : régler les outils d'écriture (mails, Teams, fichiers) avant qu'ils s'ouvrent",
+      "titreProvisoire": "MCP et connecteurs de Claude : régler les droits d'écriture de Microsoft 365",
       "requeteCible": "claude connecteur microsoft 365",
       "intention": "Savoir ce que Claude peut faire dans Outlook, Teams et SharePoint et comment le limiter.",
-      "urlCible": "/blog/claude-connecteur-microsoft-365",
-      "angle": "Hypothèse à vérifier par la SERP : depuis le 9 décembre 2026, les outils d'écriture bloqués par défaut passent en « Always ask » pour les organisations qui ont ajouté le connecteur avant le 9 novembre ; procédure de réglage outil par outil, restriction Entra, étiquettes Purview. Aucune offre nouvelle.",
+      "urlCible": "/ressources/guides/mcp-claude",
+      "angle": "Une partie sur le connecteur Microsoft 365 : lire, écrire, demander à chaque fois. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Hypothèse à vérifier par la SERP : depuis le 9 décembre 2026, les outils d'écriture bloqués par défaut passent en « Always ask » pour les organisations qui ont ajouté le connecteur avant le 9 novembre ; procédure de réglage outil par outil, restriction Entra, étiquettes Purview. Aucune offre nouvelle.",
       "sourcesALire": [
         "https://support.claude.com/en/articles/12542951-set-up-the-microsoft-365-connector (lu le 10 décembre 2026)",
         "https://claude.com/changelog (entrée du 9 décembre 2026, lue le 10 décembre 2026)"
@@ -5075,9 +5075,9 @@
     {
       "type": "article",
       "semainePrevue": null,
-      "statut": "idée",
+      "statut": "abandonné",
       "pr": null,
-      "resultat": null,
+      "resultat": "Couvert le 25 décembre 2026 par /cas-usages/rh : entretien de parcours professionnel, qui a remplacé l'entretien professionnel, et comptes rendus. Une question, une page (docs/seo/ROUTINE.md, 4).",
       "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
       "id": "idee-ia-entretien-professionnel",
       "titreProvisoire": "IA et entretien professionnel : ce qui change par rapport à l'entretien annuel",
@@ -5192,12 +5192,12 @@
     },
     {
       "id": "idee-cnil-decisions-automatisees-pme",
-      "type": "article",
-      "titreProvisoire": "Décision automatisée par une IA dans une PME : quand l'article 22 du RGPD s'applique",
+      "type": "révision",
+      "titreProvisoire": "Conformité IA : quand une décision automatisée relève de l'article 22 du RGPD",
       "requeteCible": "décision automatisée rgpd ia",
       "intention": "Savoir si un tri de candidatures, un scoring de leads ou un refus de crédit fait par une IA relève des règles sur les décisions automatisées.",
-      "urlCible": "/blog/decision-automatisee-rgpd-ia-pme",
-      "angle": "Hypothèse à vérifier par la SERP : la CNIL a publié le 11 décembre 2026 une page pour savoir si les règles relatives aux décisions automatisées s'appliquent ; apport possible : appliquer sa grille aux automatisations courantes d'une PME (scoring de leads, tri de CV, relance de paiement) avec un « ne le faites pas sans » par cas.",
+      "urlCible": "/conformite-ia",
+      "angle": "Une question de plus sur la page : tri de candidatures, note d'un prospect, refus de crédit, avec la grille de la CNIL du 11 décembre 2026. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Hypothèse à vérifier par la SERP : la CNIL a publié le 11 décembre 2026 une page pour savoir si les règles relatives aux décisions automatisées s'appliquent ; apport possible : appliquer sa grille aux automatisations courantes d'une PME (scoring de leads, tri de CV, relance de paiement) avec un « ne le faites pas sans » par cas.",
       "sourcesALire": [
         "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
         "Premiers résultats de la requête cible"
@@ -5205,7 +5205,7 @@
       "semainePrevue": "2026-W53",
       "statut": "planifié",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête cible, deux collectes après la mise en production.",
+      "mesureAttendue": "/conformite-ia répond à « décision automatisée rgpd ia » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Flux CNIL du 11 décembre 2026 (« Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s'appliquent ? »), relevé par la veille du 12 décembre 2026 ; lien direct avec le silo conformité et les automatisations de scoring. Volume non mesuré : à demander à Simon (Semrush)."
     },
@@ -5248,10 +5248,10 @@
         "Premiers résultats de la requête, lus en entier"
       ],
       "semainePrevue": "2026-W53",
-      "statut": "planifié",
+      "statut": "abandonné",
       "pr": null,
       "mesureAttendue": "Page indexée deux collectes après la mise en ligne ; premières impressions sur la requête cible.",
-      "resultat": null,
+      "resultat": "Couvert le 25 décembre 2026 par /secteurs/juridique : tâches du cabinet et de l'étude, secret professionnel, IA juridique gratuite. Une question, une page (docs/seo/ROUTINE.md, 4).",
       "origine": "Série « IA par métier » : /secteurs/juridique republiée le 7 décembre 2026, sans billet de la série au 13 décembre 2026 (calendrier). Volume non mesuré, à demander à Simon (Semrush)."
     },
     {
@@ -5358,7 +5358,7 @@
       "titreProvisoire": "Claude Enterprise Auto : le routeur de modèles, à régler avant de l'activer",
       "requeteCible": "claude enterprise auto",
       "intention": "Savoir ce que le routeur Auto change pour une organisation Claude Enterprise et s'il faut l'activer.",
-      "urlCible": "/blog/claude-enterprise-auto-routeur-modeles",
+      "urlCible": "/ressources/guides/quel-modele-claude-choisir",
       "angle": "Actualité (runbook 4.0) : les articles français du 14 décembre (briefia.fr, davidlacour.com, unite.ai/fr, ia-actualites.com) résument l'annonce ; aucun ne relie le routeur à la facturation Enterprise à l'usage (tarif API), aucun ne donne de procédure de pilote ni de cas où ne pas l'activer ; ClaudIn et Tensoria couvrent le choix de modèle mais pas Auto. Apporté : qui est concerné (Enterprise seulement, exclusions), tableau des trois modèles avec prix et rôle, exemple illustratif chiffré, limites de modèle levées, 28 jours de conservation des demandes de routage, procédure en six étapes, « ne l'activez pas si ».",
       "sourcesALire": [
         "https://claude.com/resources/articles/auto-model-router (lu le 15 décembre 2026)",
@@ -5441,7 +5441,7 @@
       "titreProvisoire": "Gemini Decision 2 : trier leads et tickets dans vos automatisations",
       "requeteCible": "gemini decision 2",
       "intention": "Savoir si un modèle de décision peut remplacer un appel LLM génératif pour trier des leads, des tickets ou des documents dans n8n ou Make.",
-      "urlCible": "/blog/gemini-decision-2-automatisation",
+      "urlCible": "/ressources/guides/gemini",
       "angle": "Recherche du 23 décembre 2026 : les premiers résultats (lebigdata.fr, idlen.io, blog-nouvelles-technologies.fr, help.apiyi.com, glbgpt.com, eesel.ai) résument l'annonce (définition, prix, indice 79, latence) sans lien avec n8n, une PME ni le RGPD. Apport : tableau des tâches de tri où il remplace un appel génératif et celles où il est inadapté (extraction), exemple de coût illustratif face à Claude Haiku 5.5 et Gemini 3.1 Flash-Lite, montage n8n par HTTP Request (le nœud Gemini n'a pas l'opération), réglage du seuil de confiance sur 100 tickets étiquetés, données de l'offre gratuite, cas où ne pas l'utiliser.",
       "sourcesALire": [
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/ (lu le 23 décembre 2026)",
@@ -5462,7 +5462,7 @@
       "titreProvisoire": "Agents IA sur Gmail et Drive : la règle de Google du 1er février 2027 pour les PME",
       "requeteCible": "google workspace agents ia mcp",
       "intention": "Savoir si les outils d'IA branchés sur Gmail et Drive (Claude, n8n, Make, Zapier, prestataire) sont touchés par l'avenant de Google, qui doit agir et quoi régler avant février 2027.",
-      "urlCible": "/blog/google-workspace-agents-ia-mcp",
+      "urlCible": "/ressources/guides/gemini",
       "angle": "Événement majeur non couvert (runbook 4.0, obligation qui touche les PME). La SERP française (actu.ai, maccus.fr, apidog.com/fr, abondance.com, omarmaftouh.com, neoteo.com, leproia.com, nestinox.fr) explique le texte, la règle des 30 jours et les quotas, côté développeur ou SEO. Manquent : un tableau par montage de PME (connecteurs natifs de Claude, connecteur personnalisé, n8n auto-hébergé, n8n Cloud, Make, Zapier, prestataire) avec qui agit ; l'exception d'usage interne appliquée à n8n auto-hébergé ; les règles d'approbation par défaut de la console et leur limite pour les workflows sans surveillance ; le niveau Scaled déconseillé par précaution, chiffré ; quatre questions au prestataire.",
       "sourcesALire": [
         "https://workspace.google.com/terms/ai-tools/ ; https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html ; https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace (lus le 17 décembre 2026)",
@@ -5541,7 +5541,7 @@
       "titreProvisoire": "Gemini Helium : prix, PDF et factures, ce qu'il faut régler avant de changer de modèle",
       "requeteCible": "gemini helium",
       "intention": "Savoir ce que Gemini Helium change pour une PME qui utilise Gemini dans Workspace ou dans une automatisation.",
-      "urlCible": "/blog/gemini-helium-pme",
+      "urlCible": "/ressources/guides/gemini",
       "angle": "Les pages françaises lues le 19 décembre 2026 donnent prix et scores ; aucune ne dit que Helium ne reçoit plus par défaut le texte des PDF. Apport : effet sur les factures, coût chiffré sur 500 factures, tableau « qui doit agir », trois dates de Google, test d'une demi-journée.",
       "sourcesALire": [
         "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ (lu le 19 décembre 2026)",
@@ -5551,7 +5551,7 @@
       "semainePrevue": "2026-W51",
       "statut": "publié",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/1658558dda41756c9fe26c02d678b4c11ffb675f",
-      "mesureAttendue": "/blog/gemini-helium-pme, requête « gemini helium » : 0 impression au 19 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/gemini, requête « gemini helium » : 0 impression au 19 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Veille du 19 décembre 2026 : annonce de Google du 18 décembre (blog.google, Le Monde Informatique, Hacker News) ; grep « helium » dans src/content : 0."
     },
@@ -5576,12 +5576,12 @@
     },
     {
       "id": "idee-exporter-conversations-chatgpt-business",
-      "type": "article",
-      "titreProvisoire": "Exporter les conversations de ChatGPT Business, Claude Team et Vibe : qui peut, quoi, et ce qui manque",
+      "type": "révision",
+      "titreProvisoire": "ChatGPT Business : exporter les conversations d'un espace",
       "requeteCible": "exporter conversations chatgpt business",
       "intention": "Récupérer l'historique d'un espace d'équipe avant de changer d'outil ou de fermer un compte.",
-      "urlCible": "/blog/exporter-conversations-chatgpt-business",
-      "angle": "Hypothèse : procédure pas à pas par outil, contenu réel du ZIP et copie manuelle des consignes. OpenAI se contredit entre sa page sur les données (export par l'administrateur) et son aide : à trancher à la source avant d'écrire.",
+      "urlCible": "/ressources/guides/chatgpt-business",
+      "angle": "Une question : qui peut exporter, quoi, et ce qui manque. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Hypothèse : procédure pas à pas par outil, contenu réel du ZIP et copie manuelle des consignes. OpenAI se contredit entre sa page sur les données (export par l'administrateur) et son aide : à trancher à la source avant d'écrire.",
       "sourcesALire": [
         "https://openai.com/enterprise-privacy/",
         "https://support.claude.com/en/articles/13346720-export-your-organization-s-data",
@@ -5590,7 +5590,7 @@
       "semainePrevue": null,
       "statut": "idée",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/chatgpt-business répond à « exporter conversations chatgpt business » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Recherche du 20 décembre 2026 : plusieurs fils du forum OpenAI demandent l'export d'un espace ChatGPT Team ou Business (community.openai.com, 620984, 612857, 1090657) ; volume non mesuré."
     },
@@ -5601,7 +5601,7 @@
       "requeteCible": "claude pme",
       "intention": "Déployer Claude dans une PME : offres, réglages, usages.",
       "urlCible": "/ressources/guides/claude-pme",
-      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats de « claude pme », comparer à la révision du 6 décembre (w48-revision-guide-claude-pme), puis corriger ou défaire. Replanifiée le 22 décembre 2026 en 2026-W53 : règle 4.1-4 (pages Claude rendues fausses par Opus 5.6 et Sonnet 5.6) passée devant, plafond de 3 révisions par semaine ; la collecte du 27 décembre donnera une troisième mesure avant correction.",
+      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats de « claude pme », comparer à la révision du 6 décembre (w48-revision-guide-claude-pme), puis corriger ou défaire. Replanifiée le 22 décembre 2026 en 2026-W53 : règle 4.1-4 (pages Claude rendues fausses par Opus 5.6 et Sonnet 5.6) passée devant, plafond de 3 révisions par semaine ; la collecte du 27 décembre donnera une troisième mesure avant correction. Page gelée : title, description et H1 ne changent pas avant le relevé du 22 janvier 2027 ; seul le texte peut être repris.",
       "sourcesALire": [
         "Premiers résultats de « claude pme », lus le jour de la révision",
         "git log de src/content/guides/claude-pme.json"
@@ -5620,14 +5620,14 @@
       "requeteCible": "base de connaissance ia entreprise",
       "intention": "Mettre en place une base de connaissance interrogeable par IA.",
       "urlCible": "/services/base-de-connaissance-ia",
-      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats, comparer à la révision w49-revision-base-de-connaissance-ia, puis corriger ou défaire cette révision. Replanifiée le 22 décembre 2026 en 2026-W53 : règle 4.1-4 (pages Claude rendues fausses par Opus 5.6 et Sonnet 5.6) passée devant, plafond de 3 révisions par semaine ; la collecte du 27 décembre donnera une troisième mesure avant correction.",
+      "angle": "Règle 3 du runbook (perdu deux semaines de suite) : relire les premiers résultats, comparer à la révision w49-revision-base-de-connaissance-ia, puis corriger ou défaire cette révision. Replanifiée le 22 décembre 2026 en 2026-W53 : règle 4.1-4 (pages Claude rendues fausses par Opus 5.6 et Sonnet 5.6) passée devant, plafond de 3 révisions par semaine ; la collecte du 27 décembre donnera une troisième mesure avant correction. Fait le 25 décembre 2026 (PR #400) : page réécrite autour du chatbot interne d'entreprise. À juger deux collectes après.",
       "sourcesALire": [
         "Premiers résultats de « base de connaissance ia entreprise », lus le jour de la révision",
         "git log de src/content/services/base-de-connaissance-ia.json"
       ],
-      "semainePrevue": "2026-W53",
-      "statut": "planifié",
-      "pr": null,
+      "semainePrevue": "2026-W52",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/pull/400",
       "mesureAttendue": "Page : 98 impressions sur 28 jours, position 45,4 au 20 décembre 2026. Attendu : position sous 25. À juger deux collectes après la correction.",
       "resultat": null,
       "origine": "docs/seo/data/2026-W51/gsc-performance.json (collecte du 20 décembre 2026) : 273 puis 98 impressions, position 21,6 puis 45,4 ; premier « perdu » le 14 décembre. Ajouté le 21 décembre 2026."
@@ -5639,25 +5639,25 @@
       "requeteCible": "application métier sur mesure",
       "intention": "Trouver un prestataire pour une application métier sur mesure.",
       "urlCible": "/services/applications-internes",
-      "angle": "Règle 5 du runbook : le billet /blog/application-metier-exemples-pme est classé à la place de la page cible ; clarifier title et H1 des deux pages et le lien de l'une vers l'autre. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit).",
+      "angle": "Règle 5 du runbook : le billet /blog/application-metier-exemples-pme est classé à la place de la page cible ; clarifier title et H1 des deux pages et le lien de l'une vers l'autre. Replanifiée le 22 décembre 2026 en 2027-W01 (plafond de 3 révisions en 2026-W53 : deux corrections « perdu » et claude-gratuit). Fait le 25 décembre 2026 (PR #400) : le service et le billet ont chacun leur requête, leur title et leur H1 ; trois autres services rejoignent la page. À juger deux collectes après.",
       "sourcesALire": [
         "Premiers résultats de « application métier sur mesure »"
       ],
-      "semainePrevue": "2027-W01",
-      "statut": "planifié",
-      "pr": null,
+      "semainePrevue": "2026-W52",
+      "statut": "publié",
+      "pr": "https://github.com/virtuoseweb/waimia-web/pull/400",
       "mesureAttendue": "« application métier sur mesure » : position 18,4, 250 impressions sur 28 jours, page classée /blog/application-metier-exemples-pme au 20 décembre 2026. Attendu : page cible classée.",
       "resultat": null,
       "origine": "docs/seo/data/latest.json (20 décembre 2026) : performance.strikingDistance et keywords.rows (onTarget false, cannibalisation). Ajouté le 21 décembre 2026."
     },
     {
       "id": "idee-anonymiser-document-avant-ia",
-      "type": "article",
-      "titreProvisoire": "Anonymiser un contrat ou un dossier avant de le donner à ChatGPT ou Claude",
+      "type": "révision",
+      "titreProvisoire": "Checklist RGPD : retirer les données d'un document avant de le donner à l'IA",
       "requeteCible": "anonymiser document avant chatgpt",
       "intention": "Savoir quoi retirer d'un document avant de le coller dans un assistant IA.",
-      "urlCible": "/blog/anonymiser-document-avant-ia",
-      "angle": "Hypothèse : procédure pas à pas par type de document, avec la différence entre pseudonymisation et anonymisation selon la CNIL ; à confirmer par la recherche.",
+      "urlCible": "/ressources/guides/rgpd-agents-ia-checklist",
+      "angle": "Un point de la liste : pseudonymiser ou anonymiser, et comment le faire. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Hypothèse : procédure pas à pas par type de document, avec la différence entre pseudonymisation et anonymisation selon la CNIL ; à confirmer par la recherche.",
       "sourcesALire": [
         "https://tensoria.fr/blog/anonymiser-contrat-nda-avant-chatgpt-claude",
         "Pages CNIL sur l'anonymisation"
@@ -5665,7 +5665,7 @@
       "semainePrevue": null,
       "statut": "idée",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions deux collectes après la mise en ligne.",
+      "mesureAttendue": "/ressources/guides/rgpd-agents-ia-checklist répond à « anonymiser document avant chatgpt » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "docs/seo/data/latest.json (collecte du 20 décembre 2026) : competitors.rows[].newUrls, tensoria.fr/blog/anonymiser-contrat-nda-avant-chatgpt-claude. Ajouté le 21 décembre 2026."
     },
@@ -5694,7 +5694,7 @@
       "titreProvisoire": "Claude Opus 5.6 et Sonnet 5.6 : ce qui change pour une PME",
       "requeteCible": "claude opus 5.6",
       "intention": "Savoir ce que les nouveaux modèles changent pour une PME qui utilise Claude dans l'application ou dans une automatisation, et quoi vérifier avant de basculer.",
-      "urlCible": "/blog/claude-opus-5-6-sonnet-5-6",
+      "urlCible": "/ressources/guides/quel-modele-claude-choisir",
       "angle": "Les pages françaises lues le 22 décembre 2026 (lokan.fr, clubic.com) et siliconangle.com couvrent prix, accès, limites doublées, garde-fous et scores ; aucune ne parle du motif d'arrêt schema_enforcement_failed, de la conservation de 30 jours obligatoire pour Opus 5.6 ni de l'échéance Enterprise du 5 janvier. Apport : ce qui casse dans n8n, Make ou l'API, et la procédure avant bascule.",
       "sourcesALire": [
         "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 (lu le 22 décembre 2026)",
@@ -5707,7 +5707,7 @@
       "semainePrevue": "2026-W52",
       "statut": "publié",
       "pr": "https://github.com/virtuoseweb/waimia-web/commit/fe7b9a701e30889e796a92993eb843dc282c89cc",
-      "mesureAttendue": "/blog/claude-opus-5-6-sonnet-5-6, requête « claude opus 5.6 » : 0 impression au 22 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/quel-modele-claude-choisir, requête « claude opus 5.6 » : 0 impression au 22 décembre 2026 (page neuve). Attendu : page indexée et premières impressions, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Veille du 22 décembre 2026 : annonce Anthropic du 21 décembre 2026, en une de Hacker News (« Opus 5.6 and Sonnet 5.6 », flux du 21 décembre) ; rg « Opus 5.6|Sonnet 5.6 » dans src/content : 0."
     },
@@ -5771,19 +5771,19 @@
     },
     {
       "id": "idee-claude-quick-write-dictee",
-      "type": "article",
-      "titreProvisoire": "Quick Write : la dictée de Claude dans toutes les applications, ce qu'une PME peut en faire",
+      "type": "révision",
+      "titreProvisoire": "Claude Desktop : la dictée dans toutes les applications",
       "requeteCible": "claude dictée vocale",
       "intention": "Savoir si la dictée de Claude peut remplacer un outil de dictée en entreprise, et ce qu'elle fait des données.",
-      "urlCible": "/blog/claude-quick-write-dictee",
-      "angle": "Hypothèse : lire la page d'Anthropic et l'aide (offres concernées, systèmes, langues, données) et dire quand elle remplace un outil existant et quand non. À confirmer par la recherche en ligne.",
+      "urlCible": "/ressources/guides/claude-desktop",
+      "angle": "Une question courte sur Quick Write. Rangé le 25 décembre 2026 : cette page répond déjà à la question, elle se complète (docs/seo/ROUTINE.md, 4). Angle d'origine, pour un article à part : Hypothèse : lire la page d'Anthropic et l'aide (offres concernées, systèmes, langues, données) et dire quand elle remplace un outil existant et quand non. À confirmer par la recherche en ligne.",
       "sourcesALire": [
         "https://claude.com/fr/resources/articles/talk-instead-of-type"
       ],
       "semainePrevue": null,
       "statut": "idée",
       "pr": null,
-      "mesureAttendue": "Page indexée et premières impressions sur la requête, deux collectes après la mise en production.",
+      "mesureAttendue": "/ressources/guides/claude-desktop répond à « claude dictée vocale » dans un titre ; impressions de la page sur cette requête, deux collectes après la mise en production.",
       "resultat": null,
       "origine": "Veille du 22 décembre 2026 : Blog du Modérateur (21 décembre), iphonesoft.fr (18 décembre) et Le Monde Informatique sur la dictée de Claude dans les applications ; rg « Quick Write » dans src/content : 0. Volume non mesuré : à demander à Simon (Semrush)."
     },

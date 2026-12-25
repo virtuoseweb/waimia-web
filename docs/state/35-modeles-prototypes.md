@@ -1,6 +1,6 @@
 # 35. Modèles de page à prototyper : inventaire exhaustif avant la refonte
 
-**Au 25/12/2026, chaque modèle de cet inventaire est en ligne** (PR #397, `29-goal-excellence-pages.md` §20). Les 46 modèles et leur version sont dans `packages/papier/pages.json` ; les notes des jurés, dans l'index des prototypes.
+**Au 25/12/2026, chaque modèle de cet inventaire est en ligne** (PR #397, `29-goal-excellence-pages.md` §20). Les 46 modèles et leur version sont dans `packages/papier/pages.json` ; les notes des jurés, dans l'index des prototypes. La liste des pages par modèle date d'avant les fusions du même soir : l'état de chaque page est au registre, `30-registre-excellence.md`.
 
 Date : 12/12/2026. Branche `docs/strategie-goal`, worktree `goal-excellence`. Demande de Simon : « tous les modèles de chaque page (accueil, lp, hub, etc.) tout sans exceptions », avec le contenu amélioré, le nouveau design, les recommandations du Drive SEO et des dernières PR, et des modèles créés « si besoin ». Ce fichier est l'inventaire ; il ne modifie ni 29-, ni 32-, ni 33-.
 

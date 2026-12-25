@@ -1,138 +1,158 @@
 {
-  "$comment": "Lu par l'annexe B de 32-strategie.md. en_attente_de_page : requêtes des pages à créer (32-, 1.4) ; quand la page est en ligne, l'entrée passe dans docs/seo/keywords.json et quitte ce fichier. a_reporter_au_lot_L1 : requêtes de keywords.json qui changent de page sans suivre une fusion (from, target), puis requêtes nouvelles (from null) ; celles d'une page fusionnée suivent la table de 32-, 6.0. requetes_principales : page, puis requête principale décidée le 25/12/2026 quand elle diffère de 32-, 1.3. sans_page : requêtes mesurées qu'aucune page ne vise, avec la raison. volume = volume prudent et difficulty = KD Semrush, définis dans docs/seo/keywords.json ; null = non mesuré.",
+  "$comment": "Lu par l'annexe B de 32-strategie.md. en_attente_de_page : requêtes des quatre pages que Simon n'a pas encore décidées (32-, 1.4) ; le jour où une page est créée, ses requêtes passent dans docs/seo/keywords.json et quittent ce fichier. a_deplacer_a_la_creation : requêtes déjà suivies, portées en attendant par une page servie (from), et qui passeront à la page créée (target). sans_page : requêtes mesurées qu'aucune page ne vise, avec la raison. volume et difficulty : définis dans docs/seo/keywords.json ; null = non mesuré. Les listes a_reporter_au_lot_L1 et requetes_principales sont vides depuis le 25/12/2026 : tout est dans keywords.json.",
   "en_attente_de_page": [
-    {"query": "création site internet bordeaux", "volume": 500, "difficulty": 27, "target": "/implantations/bordeaux/agence-web", "cluster": "villes", "priority": 2, "source": "Page à créer (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 47"},
-    {"query": "création site internet restaurant", "volume": 250, "difficulty": 19, "target": "/services/site-internet-restaurant", "cluster": "web", "priority": 1, "source": "Page à créer (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 1"},
-    {"query": "création site internet hotel", "volume": 210, "difficulty": 19, "target": "/services/site-internet-restaurant", "cluster": "web", "priority": 2, "source": "Page à créer (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"}
+    {
+      "query": "création site internet bordeaux",
+      "volume": 500,
+      "difficulty": 27,
+      "target": "/implantations/bordeaux/agence-web",
+      "cluster": "villes",
+      "priority": 2,
+      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 47"
+    },
+    {
+      "query": "création site internet restaurant",
+      "volume": 250,
+      "difficulty": 19,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 1,
+      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 1"
+    },
+    {
+      "query": "création site internet hotel",
+      "volume": 210,
+      "difficulty": 19,
+      "target": "/services/site-internet-restaurant",
+      "cluster": "web",
+      "priority": 2,
+      "source": "Page à décider (32-, 1.4) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agence no code",
+      "volume": 1600,
+      "difficulty": 21,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 1,
+      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "agence nocode",
+      "volume": 720,
+      "difficulty": 25,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    },
+    {
+      "query": "freelance no code",
+      "volume": 140,
+      "difficulty": 12,
+      "target": "/services/agence-no-code",
+      "cluster": "application-metier",
+      "priority": 2,
+      "source": "Page à décider (32-, 1.4 ; A-D15) ; exports Ahrefs et Semrush du 10/11 au 2/12/2026"
+    }
   ],
-  "a_reporter_au_lot_L1": [
-    {"query": "ia pme", "from": "/", "target": "/blog/ia-pme-guide-complet-2026"},
-    {"query": "formation ia entreprise", "from": "/formations", "target": "/formations/ia-entreprise"},
-    {"query": "formation ia générative", "from": "/formations", "target": "/formations/ia-entreprise"},
-    {"query": "agence ia france", "from": "/", "target": "/implantations"},
-    {"query": "agence ads bordeaux", "from": "/implantations/bordeaux", "target": "/implantations/bordeaux/agence-web"},
-    {"query": "agence sea bordeaux", "from": "/implantations/bordeaux", "target": "/implantations/bordeaux/agence-web"},
-    {"query": "agence digital bordeaux", "from": "/implantations/bordeaux", "target": "/implantations/bordeaux/agence-web"},
-    {"query": "agence seo bordeaux", "from": "/implantations/bordeaux", "target": "/implantations/bordeaux/consultant-seo"},
-    {"query": "agence référencement bordeaux", "from": "/implantations/bordeaux", "target": "/implantations/bordeaux/consultant-seo"},
-    {"query": "automatisation comptable", "from": "/secteurs/comptabilite", "target": "/ressources/guides/automatisation-comptable"},
-    {"query": "automatisation comptabilité", "from": "/secteurs/comptabilite", "target": "/ressources/guides/automatisation-comptable"},
-    {"query": "chatgpt entreprise", "from": "/services/integration-chatgpt-openai", "target": "/ressources/guides/chatgpt-business"},
-    {"query": "automatisation des processus", "from": "/services/automatisations", "target": "/ressources/guides/taches-a-automatiser-pme"},
-    {"query": "automatisation des processus métiers", "from": "/services/automatisations", "target": "/ressources/guides/taches-a-automatiser-pme"},
-    {"query": "agence de génération de leads", "from": "/services/systeme-acquisition", "target": "/services/prospection-automatisee"},
-    {"query": "accès privilégiés agents ia", "from": null, "target": "/blog/acces-agent-ia-identifiants-pme", "volume": null, "difficulty": null, "source": "non mesurée"},
-    {"query": "exemple agent ia", "from": null, "target": "/blog/agent-ia-entreprise-exemples", "volume": 50, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "application web", "from": null, "target": "/blog/application-metier-exemples-pme", "volume": 1300, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 3"},
-    {"query": "application web et site web", "from": null, "target": "/blog/application-metier-exemples-pme", "volume": 150, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "artefact claude", "from": null, "target": "/blog/claude-artefacts-applications-bureau", "volume": 600, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "comment créer un agent ia", "from": null, "target": "/blog/creer-agent-ia-claude", "volume": 480, "difficulty": 45, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 4"},
-    {"query": "créer un agent ia", "from": null, "target": "/blog/creer-agent-ia-claude", "volume": 320, "difficulty": 35, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "plateforme agréée facturation électronique", "from": null, "target": "/blog/facture-electronique-reception-pme", "volume": 6600, "difficulty": 28, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "logiciel facturation électronique", "from": null, "target": "/blog/facture-electronique-reception-pme", "volume": 2900, "difficulty": 54, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "plateforme agréée facture électronique", "from": null, "target": "/blog/facture-electronique-reception-pme", "volume": 1300, "difficulty": 35, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "plateforme facturation électronique", "from": null, "target": "/blog/facture-electronique-reception-pme", "volume": 880, "difficulty": 44, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "logiciel seo ia", "from": null, "target": "/blog/logiciel-seo-ia-pme", "volume": 70, "difficulty": 23, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "copilot prix", "from": null, "target": "/blog/microsoft-365-copilot-avis-prix", "volume": 260, "difficulty": 15, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "tableau de bord rh", "from": null, "target": "/blog/tableau-de-bord-pme-quelles-donnees-suivre", "volume": 1200, "difficulty": 19, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 2"},
-    {"query": "tableau de bord entreprise", "from": null, "target": "/blog/tableau-de-bord-pme-quelles-donnees-suivre", "volume": 720, "difficulty": 32, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "ia compte rendu réunion", "from": null, "target": "/blog/transcription-reunions-ia-salaries", "volume": 200, "difficulty": 42, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 5"},
-    {"query": "logiciel gestion client", "from": null, "target": "/ressources/comparatifs/meilleurs-crm-pme", "volume": 600, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 5"},
-    {"query": "subvention ia", "from": null, "target": "/ressources/guides/aides-financement-projet-ia", "volume": 70, "difficulty": 25, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "ia comptabilité", "from": null, "target": "/ressources/guides/automatisation-comptable", "volume": 272, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 28"},
-    {"query": "claude ai avis", "from": null, "target": "/ressources/guides/claude-ia", "volume": 500, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "ia claude avis", "from": null, "target": "/ressources/guides/claude-ia", "volume": 260, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 0"},
-    {"query": "claude avis", "from": null, "target": "/ressources/guides/claude-ia", "volume": 170, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "devis ia", "from": null, "target": "/ressources/guides/devis-automatise", "volume": 100, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 0"},
-    {"query": "formation ia opco", "from": null, "target": "/ressources/guides/financement-formation-ia-opco", "volume": 50, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "comment faire un bon prompt ia", "from": null, "target": "/ressources/guides/prompt-engineering-pme", "volume": 70, "difficulty": 29, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "chatgpt ads", "from": null, "target": "/ressources/guides/publicite-chatgpt", "volume": 880, "difficulty": 28, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "crm btp", "from": null, "target": "/secteurs/batiment", "volume": 150, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 1"},
-    {"query": "crm artisan", "from": null, "target": "/secteurs/batiment", "volume": 100, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "ia comptable", "from": null, "target": "/secteurs/comptabilite", "volume": 94, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 10"},
-    {"query": "chatbot e-commerce", "from": null, "target": "/secteurs/e-commerce", "volume": 200, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 0"},
-    {"query": "agent conversationnel", "from": null, "target": "/services/agent-support-client", "volume": 350, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 7"},
-    {"query": "créer un chatbot", "from": null, "target": "/services/agent-support-client", "volume": 153, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 6"},
-    {"query": "chatbot whatsapp", "from": null, "target": "/services/agent-support-client", "volume": 131, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 5"},
-    {"query": "chatbot prix", "from": null, "target": "/services/agent-support-client", "volume": 90, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 1"},
-    {"query": "logiciel de gestion sur mesure", "from": null, "target": "/services/applications-internes", "volume": 177, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "chatbot interne", "from": null, "target": "/services/base-de-connaissance-ia", "volume": 110, "difficulty": 10, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "agence marketing ia", "from": null, "target": "/services/ia-marketing", "volume": 150, "difficulty": 36, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "cold email", "from": null, "target": "/services/prospection-automatisee", "volume": 480, "difficulty": 29, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "automatisation prospection", "from": null, "target": "/services/prospection-automatisee", "volume": 110, "difficulty": 19, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 0"},
-    {"query": "agence cold email", "from": null, "target": "/services/prospection-automatisee", "volume": 70, "difficulty": 9, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "ia prospection", "from": null, "target": "/services/prospection-automatisee", "volume": 60, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "création site internet électricien", "from": null, "target": "/services/site-internet-artisan", "volume": 170, "difficulty": 7, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 0"},
-    {"query": "création site internet paysagiste", "from": null, "target": "/services/site-internet-artisan", "volume": 110, "difficulty": 10, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "création site internet menuisier", "from": null, "target": "/services/site-internet-artisan", "volume": 106, "difficulty": 11, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "automatisation workflow", "from": null, "target": "/services/systemes-operationnels-ia", "volume": 179, "difficulty": null, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026 ; KD Ahrefs 0"},
-    {"query": "expert webflow", "from": null, "target": "/services/webflow", "volume": 210, "difficulty": 8, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"},
-    {"query": "freelance webflow", "from": null, "target": "/services/webflow", "volume": 110, "difficulty": 21, "source": "exports Ahrefs et Semrush du 10/11 au 2/12/2026"}
+  "a_deplacer_a_la_creation": [
+    {
+      "query": "agence web bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence ads bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence sea bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence digital bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/agence-web"
+    },
+    {
+      "query": "agence seo bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo"
+    },
+    {
+      "query": "agence référencement bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo"
+    },
+    {
+      "query": "consultant seo bordeaux",
+      "from": "/implantations/bordeaux",
+      "target": "/implantations/bordeaux/consultant-seo"
+    }
   ],
-  "requetes_principales": {
-    "/blog/acces-agent-ia-identifiants-pme": "accès privilégiés agents ia",
-    "/blog/agent-ia-entreprise-exemples": "exemple agent ia",
-    "/blog/agents-ia-toujours-actifs-pme": "agent ia 24/7 pour pme",
-    "/blog/ai-act-pme-utilisatrice-ia": "ai act pme",
-    "/blog/claude-artefacts-applications-bureau": "artefact claude",
-    "/blog/combien-coute-logiciel-metier-sur-mesure": "logiciel sur mesure prix",
-    "/blog/contenu-ia-seo-google-penalise": "contenu ia seo",
-    "/blog/facture-electronique-reception-pme": "plateforme agréée facturation électronique",
-    "/blog/ia-pme-guide-complet-2026": "ia pme",
-    "/blog/logiciel-seo-ia-pme": "logiciel seo ia",
-    "/blog/microsoft-365-copilot-avis-prix": "copilot prix",
-    "/blog/transcription-reunions-ia-salaries": "ia compte rendu réunion",
-    "/conformite-ia": "conformité ai act",
-    "/formations/automatisation": "formation automatisation",
-    "/formations/ia-entreprise": "formation ia entreprise",
-    "/implantations": "agence ia france",
-    "/ressources/comparatifs/claude-code-vs-codex-vs-vibe": "codex vs claude code",
-    "/ressources/comparatifs/geo-vs-seo": "geo seo",
-    "/ressources/comparatifs/meilleurs-crm-pme": "crm pme",
-    "/ressources/comparatifs/n8n-vs-make": "n8n vs zapier",
-    "/ressources/guides/aides-financement-projet-ia": "subvention ia",
-    "/ressources/guides/automatisation-comptable": "automatisation comptable",
-    "/ressources/guides/choisir-agence-ia-pme": "meilleure agence ia",
-    "/ressources/guides/claude-in-chrome-entreprise": "claude extension chrome",
-    "/ressources/guides/financement-formation-ia-opco": "formation ia opco",
-    "/ressources/guides/n8n-auto-heberge-rgpd": "installer n8n",
-    "/ressources/guides/publicite-chatgpt": "chatgpt ads",
-    "/ressources/outils/grille-audit-site-internet": "audit de site web",
-    "/ressources/outils/modele-tableau-de-bord-pme": "tableau de bord excel",
-    "/secteurs/comptabilite": "ia expert comptable",
-    "/services/agent-support-client": "chatbot service client",
-    "/services/agents-ia-open-source": "agent ia open source",
-    "/services/applications-internes": "logiciel sur mesure",
-    "/services/base-de-connaissance-ia": "chatbot interne entreprise",
-    "/services/crm-scoring-routing": "intégrateur crm",
-    "/services/donnees-reporting": "reporting financier",
-    "/services/erp-crm-sur-mesure": "crm sur mesure",
-    "/services/ia-marketing": "agence marketing ia",
-    "/services/integration-chatgpt-openai": "agence chatgpt",
-    "/services/integration-hermes-agent": "agence hermes agent",
-    "/services/redaction-seo-contenu": "agence content marketing",
-    "/services/seo-local": "consultant seo local",
-    "/services/shopify": "agence seo shopify",
-    "/services/systemes-operationnels-ia": "agence automatisation ia",
-    "/services/wordpress": "freelance wordpress"
-  },
   "sans_page": [
-    {"query": "agence seo marque blanche", "volume": 260, "difficulty": 8, "raison": "ira à /secteurs/agence quand le lot P2 l'ouvrira à l'indexation"},
-    {"query": "création site internet marque blanche", "volume": 100, "difficulty": 18, "raison": "ira à /secteurs/agence quand le lot P2 l'ouvrira à l'indexation"},
-    {"query": "agence web marque blanche", "volume": 80, "difficulty": null, "raison": "ira à /secteurs/agence quand le lot P2 l'ouvrira à l'indexation"},
-    {"query": "ia pour agences de communication", "volume": null, "difficulty": null, "raison": "ira à /secteurs/agence quand le lot P2 l'ouvrira à l'indexation"},
-    {"query": "agence no code", "volume": 1600, "difficulty": 21, "raison": "attend la décision de Simon sur le no-code (décision du 14/10/2026, A-D15)"},
-    {"query": "agence nocode", "volume": 720, "difficulty": 25, "raison": "attend la décision de Simon sur le no-code (décision du 14/10/2026, A-D15)"},
-    {"query": "freelance no code", "volume": 140, "difficulty": 12, "raison": "attend la décision de Simon sur le no-code (décision du 14/10/2026, A-D15)"},
-    {"query": "logiciel gestion pme", "volume": 2100, "difficulty": null, "raison": "attend le relevé du 15/04/2027 (comparatif, si la page « logiciel sur mesure » monte)"},
-    {"query": "logiciel gestion entreprise", "volume": 900, "difficulty": null, "raison": "attend le relevé du 15/04/2027 (même comparatif)"},
-    {"query": "logiciel de gestion commercial", "volume": 800, "difficulty": null, "raison": "attend le relevé du 15/04/2027 (même comparatif)"},
-    {"query": "meilleure agence seo", "volume": 1600, "difficulty": 35, "raison": "attend le relevé du 15/04/2027 (guide de choix, premières places tenues par des sites d'autorité 42 à 72)"},
-    {"query": "meilleur consultant seo", "volume": 400, "difficulty": 20, "raison": "attend le relevé du 15/04/2027 (même guide)"},
-    {"query": "comment choisir son agence seo", "volume": 170, "difficulty": 9, "raison": "attend le relevé du 15/04/2027 (même guide)"},
-    {"query": "création site internet thérapeute", "volume": 100, "difficulty": 6, "raison": "attend la décision de Simon sur la santé (24/12/2026)"},
-    {"query": "lead magnet", "volume": 1600, "difficulty": 21, "raison": "abandonnée, aucun client ne cherche ce mot"},
-    {"query": "maillage interne", "volume": 1600, "difficulty": 22, "raison": "abandonnée, public de référenceurs"},
-    {"query": "arborescence site web", "volume": 1600, "difficulty": 27, "raison": "abandonnée, public de concepteurs et d'étudiants"}
+    {
+      "query": "logiciel gestion pme",
+      "volume": 2100,
+      "difficulty": null,
+      "raison": "attend le relevé du 15/04/2027 (comparatif, si la page « logiciel sur mesure » monte)"
+    },
+    {
+      "query": "logiciel gestion entreprise",
+      "volume": 900,
+      "difficulty": null,
+      "raison": "attend le relevé du 15/04/2027 (même comparatif)"
+    },
+    {
+      "query": "logiciel de gestion commercial",
+      "volume": 800,
+      "difficulty": null,
+      "raison": "attend le relevé du 15/04/2027 (même comparatif)"
+    },
+    {
+      "query": "meilleure agence seo",
+      "volume": 1600,
+      "difficulty": 35,
+      "raison": "attend le relevé du 15/04/2027 (guide de choix, premières places tenues par des sites d'autorité 42 à 72)"
+    },
+    {
+      "query": "meilleur consultant seo",
+      "volume": 400,
+      "difficulty": 20,
+      "raison": "attend le relevé du 15/04/2027 (même guide)"
+    },
+    {
+      "query": "comment choisir son agence seo",
+      "volume": 170,
+      "difficulty": 9,
+      "raison": "attend le relevé du 15/04/2027 (même guide)"
+    },
+    {
+      "query": "création site internet thérapeute",
+      "volume": 100,
+      "difficulty": 6,
+      "raison": "attend la décision de Simon sur la santé (24/12/2026)"
+    },
+    {
+      "query": "lead magnet",
+      "volume": 1600,
+      "difficulty": 21,
+      "raison": "abandonnée, aucun client ne cherche ce mot"
+    },
+    {
+      "query": "maillage interne",
+      "volume": 1600,
+      "difficulty": 22,
+      "raison": "abandonnée, public de référenceurs"
+    },
+    {
+      "query": "arborescence site web",
+      "volume": 1600,
+      "difficulty": 27,
+      "raison": "abandonnée, public de concepteurs et d'étudiants"
+    }
   ]
 }
