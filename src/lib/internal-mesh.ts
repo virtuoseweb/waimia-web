@@ -431,6 +431,7 @@ const PAGES: Record<string, PageDef> = {
   '/blog/fiche-entreprise-chatgpt-business-hub': { label_fr: 'Fiche entreprise dans ChatGPT : Business Hub', label_en: 'Business profiles in ChatGPT: Business Hub', kind: 'article', topics: ['acquisition'] },
   '/blog/apparaitre-dans-chatgpt-pme': { label_fr: 'Apparaître dans ChatGPT : ce qu\'une PME contrôle', label_en: 'Appearing in ChatGPT: what an SMB controls', kind: 'article', topics: ['acquisition'] },
   '/ressources/guides/accompagnement-ia-pme': { label_fr: 'Accompagnement IA en PME : les formes et les critères', label_en: 'AI support for SMBs: formats and criteria', kind: 'guide', topics: ['conseil', 'formation'] },
+  '/blog/aides-regionales-diagnostic-ia': { label_fr: 'Diagnostic IA financé par la Région', label_en: 'Region-funded AI diagnostic', kind: 'article', topics: ['conseil'] },
   '/ressources/comparatifs/formateur-ia-organisme-freelance-agence': { label_fr: 'Formateur IA : organisme, indépendant ou agence', label_en: 'AI trainer: training body, freelancer or agency', kind: 'comparatif', topics: ['formation', 'conseil'] },
   '/ressources/guides/refonte-logiciel-metier': { label_fr: 'Refonte d\'un logiciel métier : garder, refondre, remplacer', label_en: 'Business software overhaul: keep, rebuild, replace', kind: 'guide', topics: ['applications'] },
   '/blog/formation-ia-marketing-pme': { label_fr: 'Formation IA marketing en PME', label_en: 'AI marketing training for SMBs', kind: 'article', topics: ['formation', 'acquisition'] },
